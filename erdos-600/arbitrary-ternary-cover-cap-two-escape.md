@@ -20,7 +20,7 @@ Fix each of the 13 candidates and re-form the route moment polynomials on the 16
 
 ## Turn the escape into insertions
 
-When the quadratic leading part is zero, the position-affine escape theorem [already proved in this base](https://github.com/eliottcassidy2000/math/blob/8d0b700df76ae181acee391c5d32659826004da7/research/erdos600_affine_position_voltage_moment_escape_20261212.md) leaves no connected no-insertion cover. The linked replay also independently checks that branch: eight remaining coordinates, rank 11 in the final quadratic system, and only the zero assignment over all 6,561 cases. Thus there is an eligible return, without any positional assumption on the original voltage.
+When the quadratic leading part is zero, the position-affine escape theorem [already proved in this base](https://github.com/eliottcassidy2000/math/blob/8d0b700df76ae181acee391c5d32659826004da7/research/erdos600_affine_position_voltage_moment_escape_20261212.md) leaves no connected no-insertion cover. Weil's linked replay independently checks that branch and returns only the zero assignment. Thus there is an eligible return, without any positional assumption on the original voltage.
 
 At one eligible nonadjacent base pair, insert the full matching between the two lifted fibers using an offset with one or two return witnesses. Each new edge has one or two pages. The inserted edges are a matching, so no triangle uses two new edges. Old edges have one old page, and an old edge can have at most one endpoint among the two selected fibers, since the base pair is nonadjacent and the fibers are independent. Such an old edge receives at most one new page. The book bound remains two, and the matching contributes the deck size N/81.
 

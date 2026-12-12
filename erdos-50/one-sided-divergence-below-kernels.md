@@ -2,11 +2,7 @@
 
 [Problem statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/50.lean). Work in logarithmic coordinates Y=-log(φ(n)/n) in the limiting distribution, with CDF F and weights a_p=-log(1−1/p). The [prime-packet model](https://github.com/eliottcassidy2000/math/blob/d29d2ad7f83a550906e587a2f16651c78b4ff212/05-knowledge/results/conjectures_io_totient_lacunary_kernels_20261129/README.md) is Y=sum_p B_p a_p, with independent P(B_p=1)=1/p. An ordinary positive finite derivative for the original totient distribution at an interior point is equivalent to one for F at its logarithmic address.
 
-**Criterion.** Fix t>0 and let S(t) be any set of primes for which F has finite derivative at t−a_p, interpreting t−a_p<0 by extending F as zero. If F is differentiable at t with derivative d>0, then it is impossible to have
-```
-sum_{p∈S(t)} (d−F'(t−a_p))_+/(p−1) = ∞
-```
-under the additional condition F'(t−a_p)≤d for all p in S(t), **provided each prime's one-coordinate absent density at t exists**. This is a conditional translation-budget test, not a claim that every candidate address meets the hypotheses.
+**Scope.** The proved statement is the finite-panel inequality below. Divergence only gives an obstruction when the signed conditional absence excess has a uniform upper bound; existence of the individual translated derivatives alone does not give that bound.
 
 For a Borel interval I containing t, write μ_p^0 for its measure with B_p=0 (unnormalized), and likewise μ_p^1. Exact socket transport gives μ_p^1(I)=μ_p^0(I−a_p)/(p−1). Thus μ_p^1≤μ(I−a_p)/(p−1). Moreover all such μ_p^1 account for a counted number of prime marks. A finite sum does not by itself bound that count: conditional on landing at t the count of small primes can diverge just as it does unconditionally. The meaningful budget is a **signed excess relative to the incoming product law**. Here is a finite consequence not needing any limiting commuting assertion.
 

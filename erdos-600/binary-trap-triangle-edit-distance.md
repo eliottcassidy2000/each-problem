@@ -1,0 +1,3 @@
+# Binary traps are separated in triangle edit distance
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/411336bd2f5e3cbccd4dd892794cbf577d142b28/05-knowledge/results/littlewood_erdos600_binary_trap_triangle_edit_distance_20261212.md). In the binary affine-polar cover model, two trapped triangle-flat signatures differ on at least ten triangles. Gauge at a single vertex gives sharpness for representatives; separation of different gauge classes could be stronger. Every nonzero edit on at most nine triangles therefore opens an eligible gap from a trap. Radius-four sphere packing bounds the trapped fraction by 1/17,628,173,371. This does not exclude connected traps or solve the unrestricted Erdős problem.

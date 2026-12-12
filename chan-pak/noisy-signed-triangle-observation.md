@@ -1,0 +1,3 @@
+# Noisy signed triangle observation
+
+This separates observing a tournament's count from realizing a target count. For one corrupt value, optimal fixed-bank reconstruction at every odd order 7–27 uses binomial(n,2) signed triangle probes. At orders 8,10 the exact optima are 30,47. A full-rank erasure certificate, one-bit sign geometry of cuts, and selected-edge flip lower bounds prove the claims. [Bank lists and exact verifier](https://github.com/eliottcassidy2000/math/blob/96a8590b0ba1e4d26e87788c4e304e5a18931dba/05-knowledge/results/littlewood_optimal_seven_port_noisy_triangle_bank_20261212.md). No claim about adaptive optimality or the Chan–Pak spectrum itself.

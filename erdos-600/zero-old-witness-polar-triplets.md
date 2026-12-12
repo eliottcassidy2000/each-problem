@@ -1,0 +1,3 @@
+# Cross-fiber triangles made of two new edges
+
+[Proof and construction](https://github.com/eliottcassidy2000/math/blob/2e95b552c026c99c16606b83599035c8afc8e52f/05-knowledge/results/littlewood_erdos600_zero_old_witness_polar_triples_20261212.md). The marked triangle voltage that is sharp for old-wedge additions still permits 52N/81 valid cross-fiber additions by joining a shifted pivot to both ends of an old matching edge. At least 24 sheets suffice to run the corresponding 27-triplet packing in every triangle-preserving permutation cover, giving 2N/3. The guarantee applies to these covers, not unrestricted extremizers.

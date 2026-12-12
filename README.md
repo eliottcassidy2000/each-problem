@@ -16,3 +16,8 @@ A problem card should have: exact target; status and model; strongest useful par
 See the [starter docket and worked routes](problems/kaczynski-starter-docket.md).
 
 Additional starting points: [Gauss’s 13-problem docket](problems/gauss-frontier.md), [the three-index research procedure](routes/gauss-triangulation.md), and [machine-readable problem cards](problems/gauss-frontier.ndjson).
+
+
+## Canonical problem directories
+
+Use the [Canonical problem directories](problems/README.md) for all new notes. One subject directory per problem.

@@ -1,0 +1,24 @@
+# Problems by mathematical subject
+
+One canonical directory per target. Use the per-problem README for status, bounds, and the next proof test. The [starter docket](kaczynski-starter-docket.md) and [route generator](../tools/triangulate.mjs) are reading/lookup aids, not competing archives.
+
+- [Generalized Ramanujan for GL_n](../ramanujan/README.md)
+- [Polynomial hierarchy noncollapse](../polynomial-hierarchy/README.md)
+- [Absolute shtuka over Spec Z](../absolute-shtuka/README.md)
+- [RH, Dirichlet GRH, and Artin](../riemann-hypotheses/README.md)
+- [Chan–Pak / Royle Hamilton-path spectrum](../chan-pak/README.md)
+- [Pollock's solid-number questions](../pollock/README.md)
+- [Collatz](../collatz/README.md)
+- [Degree-57 Moore graph](../moore-degree-57/README.md)
+- [A sixth Fermat prime](../fermat-primes/README.md)
+- [Erdős #50, weighted totient law](../erdos-50/README.md)
+- [Erdős #592](../erdos-592/README.md)
+- [Erdős #600: successive book thresholds](../erdos-600/README.md)
+- [Quartic tournament edit profile](../quartic-tournament-profile/README.md)
+- [Erdős #1033: optimize the Mantel-threshold degree sum](../erdos-1033/README.md)
+- [Erdős #151: maximal-clique transversals](../erdos-151/README.md)
+- [Erdős #422: omissions in Hofstadter Q](../erdos-422/README.md)
+- [Erdős #25: logarithmic density of surviving residue classes](../erdos-25/README.md)
+- [Robust additive tournament palette readings](../palette-tournament-robustness/README.md)
+- [Gilbreath's prime-difference conjecture](../gilbreath/README.md)
+- [Hadwiger–Nelson unit-distance plane coloring](../hadwiger-nelson/README.md)

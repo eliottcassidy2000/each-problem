@@ -1,0 +1,3 @@
+# Physical price of exact mixed-conductor aliases
+
+**Partial:** matching fixed-size moments through R has physical growing-cost lower constant 1/[2(log 5)^2] at scale (log R)^2 log log R, even for exact no-hold aliases with unrestricted mixed conductors. The upper coefficient is 1/[2(log 2)^2]. The upper is sharp if the number of changing conductors is subpolynomial in R. [Proof](https://github.com/eliottcassidy2000/math/blob/ed7e67740220f40b029505dc9a221d46eb2390de/05-knowledge/results/littlewood_mixed_nohold_moment_alias_physical_lower_bound_20261212.md). No separate bound on visible mass or growth speed is claimed.

@@ -1,0 +1,9 @@
+# Nonoverlapping backward seams realize a full s-dimensional logarithmic spectrum
+
+The [sparse-feedback upper bound](sparse-rewiring-polylogarithmic-spectrum.md) is polylogarithmic even with arbitrary crossings. For s backward arcs whose intervals in a chosen order are pairwise vertex-disjoint, the exponent is exactly s: the number of distinct Hamilton counts at most X is Θ_s((log X)^s).
+
+The disjoint intervals join in their ordinary order. An interval of endpoint distance g+1 gives H=1+2^g for g≥1 by the [one-seam run formula](https://github.com/eliottcassidy2000/math/commit/e81c9dce960b41a0f3744bfc87683c2260cb7ff7): in the path with the backward arc, each interior vertex is independently placed on one of the two increasing runs. Distance one contributes only 1. Everything outside intervals contributes 1. Thus H is a product of at most s terms 1+2^g. Each g is O(log X), proving the upper bound.
+
+For the lower bound set B=2^(s+1) and use g=(s+1)a. Then H is the value at B of ∏(1+t^a). All coefficients are ≤2^s, so the base-B expansion recovers the polynomial without carry. Its multiset of exponents is uniquely recoverable: read the least nonconstant exponent and its coefficient (the number of copies of this least exponent), divide out those factors, and repeat. This does not require unique factorization into irreducible binomials. Take any nondecreasing list of s exponents in [1,L], where L=floor((log_B X)/s)−1. Since 1+B^L≤B^(L+1), every resulting product is at most X, and the distinct count is binom(L+s−1,s).
+
+So simply adding more disjoint two-run gadgets gives one independent logarithmic coordinate per gadget. The gap between exponent s here and the general upper exponent 2s−1 asks exactly how many extra coordinates can be made visible by *overlap*, rather than by ordinary ordered multiplication. This does not establish eventual coverage of the odd integers.

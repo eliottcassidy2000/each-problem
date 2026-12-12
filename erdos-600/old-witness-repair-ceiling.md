@@ -1,0 +1,7 @@
+# Sharp old-witness repair ceiling
+
+**Status:** proved for cyclic progression hosts. The unrestricted Erdős #600 gap is open.
+
+An insertion has an old witness when it closes a path of two original edges. With cap going from one to two and all additions old-witnessed, the exact best relative gain over cyclic progression hosts is **5/12**, even if arbitrary individual cross-part edges are allowed. A four-step displacement gadget realizes it, and a carry-free lift preserves near-quadratic host size. The two ordered witnesses of an outer insertion consume two pages on each adjacent join; keeping only the displacement would miss that factor.
+
+[Full proof and replay](https://github.com/eliottcassidy2000/math/blob/fd5a9554bc4be67033cbffbdea3752d8159ab7a6/05-knowledge/results/nemenyi_erdos600_old_witness_sharp_five_twelfths_20261212.md). Compare [the one-join construction](three-direction-cyclic-repair.md), which gives 1/3, and [the translated-middle doubling](https://github.com/eliottcassidy2000/math/blob/19a6b8c1433b5b15a650de86a7be565803e0660b/05-knowledge/results/erdos600_book_cap_matched_outer_lift.md), which is not restricted to old witnesses. Any doubling of the same cyclic host must derive at least 7/12 of its additions without old witnesses.

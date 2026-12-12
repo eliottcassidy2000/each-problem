@@ -1,0 +1,3 @@
+# Complete local common-frame test for the four-port chart
+
+[Proof and integral replay](https://github.com/eliottcassidy2000/math/blob/66ce5537b8b7b63bf673797113f4af557e49e7fe/research/four-port-frobenius-subgroup-quotient-common-lift-table.md): all 30 pure port subgroups are accounted for by 11 quotient homology types with explicit projected windings. An arbitrary same-characteristic Frobenius comparison bank reduces to one twist on the quotient. The order-four row shows why integral torsion and its pullback matter even if the action on first homology looks like an ordinary reflection. No conclusion about gluing with transition gauges across places follows.

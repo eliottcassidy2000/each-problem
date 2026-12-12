@@ -173,3 +173,55 @@ store("e600QLiftFast",report);
 
 }
 if(load('e600QLiftFast').some(x=>!x.closed&&x.count!==0))throw Error('nonzero lift');
+
+// Independent audit of the zero-quadratic (affine) branch.
+{
+
+function subspace(rows,n){
+ const piv=new Map;for(const R of rows){const r=R.slice();for(let i=0;i<n;i++)if(r[i]){if(r[i]===2)for(let j=i;j<n;j++)r[j]=r[j]*2%3;const m=piv.get(i);if(!m){piv.set(i,r);break;}for(let j=i;j<n;j++)r[j]=mod(r[j]-m[j]);}}
+ return Array.from({length:n},(_,i)=>i).filter(i=>!piv.has(i)).map(j=>{const x=Array(n).fill(0);x[j]=1;for(let i=n-1;i>=0;i--){const r=piv.get(i);if(r)x[i]=mod(-r.reduce((s,u,k)=>k>i?s+u*x[k]:s,0));}return x;});
+}
+const O=[1,0].map(setup),low=2;
+let basis=Array.from({length:14},(_,i)=>Array.from({length:14},(_,j)=>+(i===j)));
+for(let round=1;round<=8;round++){
+ const b=basis.length,n=b+low;if(!b)break;
+ const pairs=Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat().sort((x,y)=>+(x[1]<b)- +(y[1]<b));
+ const M=makePivot(),bits=pairs.map((_,i)=>1n<<BigInt(i));
+ for(let d=0;d<30;d++)for(const x of id){
+  const q=new Int16Array(pairs.length);
+  for(let t=0;t<6;t++){const u=basis.map(v=>mod(v.reduce((s,a,i)=>s+a*O[0].tables[d][x][t][i],0))).concat(O.slice(1).flatMap(o=>o.tables[d][x][t]));for(let l=0;l<pairs.length;l++){const [i,j]=pairs[l];q[l]+=u[i]*u[j]*(i===j?1:2);}}
+  let a=0n,c=0n;for(let i=0;i<q.length;i++){const z=q[i]%3;if(z===1)a|=bits[i];if(z===2)c|=bits[i];}
+  M.push([a,c]);
+ }
+ const off=pairs.findIndex(([i,j])=>j<b),m2=pairs.slice(off),forms=m2.map((_,i)=>M.p.get(bits[off+i])).filter(Boolean);
+ const cub=[];for(let i=0;i<b;i++)for(let j=i;j<b;j++)for(let k=j;k<b;k++)if(i!==k)cub.push([i,j,k]);
+ const C=cub.length,map=new Map(cub.map((v,i)=>[v.join(),i])),bit=Array.from({length:C+b},(_,i)=>1n<<BigInt(i));
+ const index=m2.map(([i,j])=>Array.from({length:b},(_,k)=>i===k&&j===k?C+k:map.get([i,j,k].sort((a,b)=>a-b).join())));
+ const E=makePivot();
+ for(const A of forms){const q=m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0);
+ for(let k=0;k<b;k++){let a=0n,c=0n;for(let t=0;t<m2.length;t++){if(q[t]===1)a|=bit[index[t][k]];if(q[t]===2)c|=bit[index[t][k]];}E.push([a,c]);}}
+ const lin=[];for(let i=0;i<b;i++){const R=E.p.get(bit[C+i]);if(R)lin.push(bit.slice(C).map(t=>R[0]&t?1:R[1]&t?2:0));}
+ text({round,b,raw:M.p.size,pure:forms.length,cubic:E.p.size,lin:lin.length,newDim:b-lin.length});
+ store("e600AffineAudit",{basis,quadratics:forms.map(A=>m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0)),lin});
+ if(!lin.length)break;const S=subspace(lin,b);basis=S.map(v=>basis[0].map((_,j)=>mod(v.reduce((s,u,i)=>s+u*basis[i][j],0))));
+}
+
+}
+{
+
+const {basis}=load("e600AffineAudit"),A=setup(1),B=setup(0),n=basis.length+B.selected.length;
+const pairs=Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat(),E=makePivot(),bits=pairs.map((_,i)=>1n<<BigInt(i));
+for(let d=0;d<30;d++)for(const x of id){
+ const q=new Int16Array(pairs.length);
+ for(let j=0;j<6;j++){const a=A.tables[d][x][j],u=basis.map(v=>mod(v.reduce((s,t,k)=>s+t*a[k],0))).concat(B.tables[d][x][j]);for(let i=0;i<pairs.length;i++){const [b,c]=pairs[i];q[i]+=u[b]*u[c]*(b===c?1:2);}}
+ let p=0n,r=0n;for(let i=0;i<q.length;i++){if(q[i]%3===1)p|=bits[i];if(q[i]%3===2)r|=bits[i];}E.push([p,r]);
+}
+let good=[];
+for(let z=0;z<3**n;z++){const u=Array.from({length:n},(_,i)=>Math.floor(z/3**i)%3),m=pairs.map(([i,j])=>u[i]*u[j]);let ok=true;
+ for(const row of E.p.values()){let s=0;for(let i=0;i<m.length;i++){if(row[0]&bits[i])s+=m[i];if(row[1]&bits[i])s+=2*m[i];}if(s%3){ok=false;break;}}
+ if(ok)good.push(z);
+}
+text({n,rank:E.p.size,good});store("e600AffineFinal",good);
+
+}
+if(load('e600AffineFinal').join()!=='0')throw Error('nonzero affine solution');

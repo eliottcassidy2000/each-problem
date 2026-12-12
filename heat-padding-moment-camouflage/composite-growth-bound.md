@@ -1,0 +1,3 @@
+# Composite padding growth for matching many moments
+
+**Partial.** For a single repeated odd padding G and matched moments 0,…,R, the least feasible G has log G≥(1/log 5−o(1)) log R log log R. The previous lower constant was 1/log 8; the upper stays 1/log 2. [Proof](https://github.com/eliottcassidy2000/math/blob/e6589e21b98e5322c127f8dd2417afa15cc715a4/05-knowledge/results/littlewood_composite_padding_divisor_collision_weighted_bound_20261212.md). The unfiltered pair counts reduce by canceling the gcd and then weighting the reduced-scale divisor multiplicity. The estimate does not prove the exact composite moment rank or close the gap.

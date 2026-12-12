@@ -1,0 +1,5 @@
+# Erdős #50: no finite positive derivative
+
+[Exact formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/50.lean). For the asymptotic distribution of φ(n)/n, exclude a finite positive derivative at every address. Almost-everywhere singularity does not suffice.
+
+[Exact lacunary obstructions](https://github.com/eliottcassidy2000/math/blob/d29d2ad7f83a550906e587a2f16651c78b4ff212/05-knowledge/results/conjectures_io_totient_lacunary_kernels_20261129/README.md) provide dense families excluded by one-sided spikes. [Truncated finite-prime criterion](https://github.com/eliottcassidy2000/math/blob/d29d2ad7f83a550906e587a2f16651c78b4ff212/05-knowledge/results/erdos50_sharp_tail_cutoff_erdos_20261210.md) makes candidate derivatives a same-address finite-packet question. [Signed conditional panel](one-sided-divergence-below-kernels.md) records a separate pointwise necessary inequality. Next target: combine local spike and low-density tests at the same address so that all residual points are covered.

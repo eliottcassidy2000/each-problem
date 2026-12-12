@@ -1,0 +1,3 @@
+# Sparse heat marks from the first unshifted shell
+
+The first nonconstant shell's radius gives the surviving lcm G. Its amplitude is one positive product of cyclotomic factors. A primitive divisor of a Lehmer integer isolates a maximal reduced conductor and its signed phase by valuation; conductor three is read by its 1/2 factor. This recovers even overlapping reduced conductors, while the real aliases introduced by growing families remain. [Proof and finite separation bound](https://github.com/eliottcassidy2000/math/blob/af68c2974d9d6d606d8bf6a2755f08382087ff98/05-knowledge/results/heraclitus_tournament_heat_first_shell_lehmer_inverse_20261212.md). The data are exact limiting values, not finite noisy measurements or a global comparison construction.

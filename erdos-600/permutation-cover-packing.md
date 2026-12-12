@@ -1,0 +1,3 @@
+# Permutation-cover packing after escape
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/9db1b670a878637d192e9c5e5e18ac881ae27d95/05-knowledge/results/littlewood_erdos600_permutation_block_peeling_20261212.md). On the 81-point base, nonzero blocks of lifted (A+I)² modulo 3 are precisely base gaps admitting an insertion with one or two old witnesses. Singleton peeling gives a second compatible gap, with no hypotheses on the deck. Each gap contains an eligible matching of size at least two by the row and column sums of the six-route matrix. Thus one escape implies four simultaneous insertions even for nonregular covers, and 2N/81 for a regular cover. This does not rule out square-zero traps or resolve the unrestricted Erdős problem.

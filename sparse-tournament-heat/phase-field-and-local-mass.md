@@ -1,0 +1,3 @@
+# Phase field and local weight reads
+
+Cyclotomic automorphisms fix the first-shell amplitude exactly when they preserve the complete reduced phase-and-weight array. Without growing blocks, primes that share a conductor must choose signs together; the connected prime-support components give the phase-field factors. Separately the exact 2-adic valuation is minus the surviving weight, and the 3-adic valuation isolates a weighted sum of pure 3-power conductors. [Proof](https://github.com/eliottcassidy2000/math/blob/15daefb1e0e6b6e4523d725b19895288d887bc16/05-knowledge/results/heraclitus_heat_signature_phase_field_and_dyadic_mass_20261212.md). This does not settle simultaneous arrival at specified real critical times or recover invisible pre-reduction marks.

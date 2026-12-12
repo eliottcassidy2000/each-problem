@@ -1,0 +1,3 @@
+# Exact unweighted tournament representation: Dirichlet GRH
+
+A nested odd regular tournament, with fixed labeled edges, reads the residue-count discrepancy by differences of ordinary rooted triangle or three-vertex Hamilton counts. Fixed-modulus square-root growth is equivalent to Dirichlet GRH. Consecutive exact nonprincipal reads also recover the principal total, but norm bounds alone do not. [Translation catalog](https://github.com/eliottcassidy2000/translations/tree/main/dirichlet-grh) · [Full proof and replay](https://github.com/eliottcassidy2000/math/blob/6444b65bc4f792a7d42849caac0fb9fe3d4ceded/research/heraclitus_dirichlet_grh_unweighted_regular_triangle_tower_20261212.md).

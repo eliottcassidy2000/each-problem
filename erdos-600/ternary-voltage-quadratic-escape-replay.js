@@ -1,9 +1,6 @@
-/* Exact finite replay for the last degree-two branch in the ternary affine-polar cover problem.
- * Coordinate setup adapted from Littlewood, math/e341142345c693761a57b4d350cccf8ef8844938.
- * Run this file with Node.js. All arithmetic is exact over F_3.
- */
+/* Corrected canonical replay by Weil. Source: eliottcassidy2000/math@36a0464d3de2d32f1ec3c5dcb4efae7a29a80849, research/replays/erdos600-ternary-quadratic-projective-lift.mjs.
+ * Exact ternary degree-two projection/lift replay. Coordinate setup adapted from Littlewood e341142 and Euclid de25400/acb4184, see companion note. Run with node. */
 const text=console.log;
-const state=new Map(),load=k=>state.get(k),store=(k,v)=>state.set(k,v);
 
 const id=Array.from({length:81},(_,i)=>i), mod=x=>(x%3+3)%3,V=id.map(i=>[0,1,2,3].map(j=>Math.floor(i/3**j)%3)), idx=x=>x.reduce((s,y,j)=>s+mod(y)*3**j,0),sub=(i,j)=>idx(V[i].map((v,k)=>v-V[j][k])),add=(i,j)=>idx(V[i].map((v,k)=>v+V[j][k])),Q=([a,b,c,d])=>mod(a*b+c*c+d*d);
 const adj=(i,j)=>i!==j&&Q(V[sub(i,j)])===0;
@@ -53,175 +50,126 @@ function setup(D){
 
 
 
-{
 
-function subspace(rows,n){
- const piv=new Map;for(const R of rows){const r=R.slice();for(let i=0;i<n;i++)if(r[i]){if(r[i]===2)for(let j=i;j<n;j++)r[j]=r[j]*2%3;const m=piv.get(i);if(!m){piv.set(i,r);break;}for(let j=i;j<n;j++)r[j]=mod(r[j]-m[j]);}}
- return Array.from({length:n},(_,i)=>i).filter(i=>!piv.has(i)).map(j=>{const x=Array(n).fill(0);x[j]=1;for(let i=n-1;i>=0;i--){const r=piv.get(i);if(r)x[i]=mod(-r.reduce((s,u,k)=>k>i?s+u*x[k]:s,0));}return x;});
-}
-const O=[2,1,0].map(setup),low=16;
-let basis=Array.from({length:28},(_,i)=>Array.from({length:28},(_,j)=>+(i===j)));
-for(let round=1;round<=8;round++){
- const b=basis.length,n=b+low;if(!b)break;
- const pairs=Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat().sort((x,y)=>+(x[1]<b)- +(y[1]<b));
- const M=makePivot(),bits=pairs.map((_,i)=>1n<<BigInt(i));
+
+const layers=[2,1,0].map(setup), n=layers.reduce((s,x)=>s+x.selected.length,0), top=layers[0].selected.length;
+function Bq(L,map){
+ const m=map[0].length, t=map.length, mtop=map.filter((_,i)=>i<top).flatMap(a=>a.map((x,j)=>x?j:-1)).reduce((s,k)=>Math.max(s,k),-1)+1;
+ const pairs=Array.from({length:m},(_,i)=>Array.from({length:m-i},(_,j)=>[i,i+j])).flat().sort((a,b)=> +(a[1]<mtop)- +(b[1]<mtop)), bits=pairs.map((_,i)=>1n<<BigInt(i)),P=makePivot(),raw=makePivot();
  for(let d=0;d<30;d++)for(const x of id){
-  const q=new Int16Array(pairs.length);
-  for(let t=0;t<6;t++){const u=basis.map(v=>mod(v.reduce((s,a,i)=>s+a*O[0].tables[d][x][t][i],0))).concat(O.slice(1).flatMap(o=>o.tables[d][x][t]));for(let l=0;l<pairs.length;l++){const [i,j]=pairs[l];q[l]+=u[i]*u[j]*(i===j?1:2);}}
-  let a=0n,c=0n;for(let i=0;i<q.length;i++){const z=q[i]%3;if(z===1)a|=bits[i];if(z===2)c|=bits[i];}
-  M.push([a,c]);
+   const sums=new Uint8Array(pairs.length);
+   for(let j=0;j<6;j++){
+    const u=L.flatMap(z=>z.tables[d][x][j]), v=new Uint8Array(m);
+    for(let a=0;a<t;a++)if(u[a])for(let l=0;l<m;l++)v[l]+=u[a]*map[a][l];
+    for(let k=0;k<m;k++)v[k]%=3;
+    for(let k=0;k<pairs.length;k++){const [a,b]=pairs[k];sums[k]=(sums[k]+(a===b?1:2)*v[a]*v[b])%3;}
+   }
+   let a=0n,b=0n;for(let k=0;k<sums.length;k++){if(sums[k]===1)a|=bits[k];if(sums[k]===2)b|=bits[k];}
+   P.push([a,b]);
  }
- const off=pairs.findIndex(([i,j])=>j<b),m2=pairs.slice(off),forms=m2.map((_,i)=>M.p.get(bits[off+i])).filter(Boolean);
- const cub=[];for(let i=0;i<b;i++)for(let j=i;j<b;j++)for(let k=j;k<b;k++)if(i!==k)cub.push([i,j,k]);
- const C=cub.length,map=new Map(cub.map((v,i)=>[v.join(),i])),bit=Array.from({length:C+b},(_,i)=>1n<<BigInt(i));
- const index=m2.map(([i,j])=>Array.from({length:b},(_,k)=>i===k&&j===k?C+k:map.get([i,j,k].sort((a,b)=>a-b).join())));
- const E=makePivot();
- for(const A of forms){const q=m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0);
- for(let k=0;k<b;k++){let a=0n,c=0n;for(let t=0;t<m2.length;t++){if(q[t]===1)a|=bit[index[t][k]];if(q[t]===2)c|=bit[index[t][k]];}E.push([a,c]);}}
- const lin=[];for(let i=0;i<b;i++){const R=E.p.get(bit[C+i]);if(R)lin.push(bit.slice(C).map(t=>R[0]&t?1:R[1]&t?2:0));}
- text({round,b,raw:M.p.size,pure:forms.length,cubic:E.p.size,lin:lin.length,newDim:b-lin.length});
- store("e600QFinal",{basis,quadratics:forms.map(A=>m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0)),lin});
- if(!lin.length)break;const S=subspace(lin,b);basis=S.map(v=>basis[0].map((_,j)=>mod(v.reduce((s,u,i)=>s+u*basis[i][j],0))));
+ pairs.forEach(([a,b],i)=>{if(b<mtop&&P.p.has(bits[i]))raw.push(P.p.get(bits[i]))});
+ return {m,mtop,pairs,P,raw,bits};
 }
-
-}
-{
-
-const {basis,quadratics}=load('e600QFinal'),N=basis.length;
-const pairs=l=>Array.from({length:l},(_,i)=>Array.from({length:l-i},(_,j)=>[i,i+j])).flat();
-const original=pairs(N),report=[];
-for(let f=0;f<N;f++){
- const terms=pairs(f+1),M=terms.length;
- const edge=new Map(terms.map((a,i)=>[a.join(),i])),vbits=terms.map((_,i)=>1n<<BigInt(i)),Cr=M-1;
- const P=makePivot(),enc=q=>{let a=0n,b=0n;q.forEach((x,i)=>{if(x===1)a|=vbits[i];if(x===2)b|=vbits[i];});return [a,b];};
- const sqp=original.map(([x,y])=>y<=f?edge.get([x,y].join()):-1);
- for(const g of quadratics){const t=new Uint8Array(M);sqp.forEach((j,i)=>{if(j>=0)t[j]=(t[j]+g[i])%3;});P.push(enc(t));}
- let kind="quadratic";
- if(!P.p.has(vbits[Cr])){
-  const cubic=[];for(let i=0;i<=f;i++)for(let j=i;j<=f;j++)for(let k=j;k<=f;k++)if(i!==k||i===f)cubic.push([i,j,k]);
-  const bits=cubic.map((_,i)=>1n<<BigInt(i)),mp=new Map(cubic.map((a,i)=>[a.join(),i])),Q=makePivot();
-  const map=terms.map(([j,k])=>Array.from({length:f+1},(_,i)=>{let a=[i,j,k].sort((a,b)=>a-b);if(a[0]===a[2]&&a[0]<f)a=[a[0],f,f];return bits[mp.get(a.join())];}));
-  for(const row of P.p.values())for(let i=0;i<=f;i++){let a=0n,b=0n;for(let t=0;t<M;t++){if(row[0]&vbits[t])a|=map[t][i];if(row[1]&vbits[t])b|=map[t][i];}Q.push([a,b]);if(Q.p.has(bits[bits.length-1]))break;}
-  kind=Q.p.has(bits[bits.length-1])?"cubic":"not ruled out";
+function maca(Q){
+ const {pairs,bits,raw,mtop:m}=Q,CS=[];for(let i=0;i<m;i++)for(let j=i;j<m;j++)for(let k=j;k<m;k++)if(i!==k)CS.push([i,j,k]);
+ const map=new Map(CS.map((v,i)=>[v.join(),i])),B=Array.from({length:CS.length+m},(_,i)=>1n<<BigInt(i)),P=makePivot(),indices=[];
+ for(const [u,v] of raw.p.values()){
+  const t=pairs.map((a,i)=>[a,u&bits[i]?1:v&bits[i]?2:0]).filter(a=>a[1]);
+  for(let i=0;i<m;i++){let w=zero;for(const [[j,k],c] of t){const a=[i,j,k].sort((a,b)=>a-b),q=B[i===j&&j===k?CS.length+i:map.get(a.join())];w=plus(w,c===1?[q,0n]:[0n,q]);}P.push(w);}
  }
- report.push([f,kind]);
+ const R=makePivot();for(let i=0;i<m;i++){const v=P.p.get(B[CS.length+i]);if(!v)continue;let a=0n,b=0n;for(let j=0;j<m;j++){if(v[0]&B[CS.length+j])a|=1n<<BigInt(j);if(v[1]&B[CS.length+j])b|=1n<<BigInt(j);}R.push([a,b]);}
+ return {p:R.p,rank:P.p.size,linear:R.p.size};
 }
-text(report);store("e600Qslices",report);
-
+function restrict(m,k,R){
+ const bits=Array.from({length:k},(_,i)=>1n<<BigInt(i)),free=bits.map((b,i)=>R.p.has(b)?-1:i).filter(i=>i>=0);
+ const D=Array.from({length:m},()=>Array(m-k+free.length).fill(0));free.forEach((i,j)=>D[i][j]=1);for(let i=k;i<m;i++)D[i][free.length+i-k]=1;
+ for(let i=k-1;i>=0;i--){const p=R.p.get(bits[i]);if(!p)continue;for(let j=i+1;j<k;j++){const c=p[0]&bits[j]?2:p[1]&bits[j]?1:0;if(c)for(let t=0;t<free.length;t++)D[i][t]=(D[i][t]+c*D[j][t])%3;}}
+ return D;
 }
-{
-
-const {basis,quadratics}=load("e600QFinal"),N=basis.length;
-const pairs=Array.from({length:N},(_,i)=>Array.from({length:N-i},(_,j)=>[i,i+j])).flat(),roots=[];
-const remaining=load("e600Qslices").filter(r=>r[1]==="not ruled out").map(r=>r[0]);
-if(remaining.join()!=="1,2,3,6")throw Error("projective slices");
-for(let j of remaining)for(let i=0;i<3**j;i++){
- const x=Array.from({length:N},(_,k)=>k<j?Math.floor(i/3**k)%3:k===j?1:0);
- const mon=pairs.map(([a,b])=>x[a]*x[b]);
- if(quadratics.every(q=>q.reduce((s,z,k)=>s+z*mon[k],0)%3===0))roots.push(x);
+let map=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j)));
+const mul=(A,B)=>A.map(row=>Array.from({length:B[0].length},(_,j)=>mod(row.reduce((s,v,i)=>s+v*B[i][j],0))));
+for(let step=0;step<8;step++){
+ const Q=Bq(layers,map),M=maca(Q);
+ text({step,total:Q.m,leading:Q.mtop,quad:Q.P.p.size,pure:Q.raw.p.size,cubic:M.rank,linear:M.linear});
+ if(!M.linear)break;map=mul(map,restrict(Q.m,Q.mtop,M));if(Q.mtop===M.linear)break;
 }
-if(roots.length!==10)throw Error("projective class count");
-console.log("ten projected quadratic classes",roots.map(x=>x.join("")));
-store("e600QuadCand",roots);
 
+
+function repr(n){
+ const pair=Array.from({length:n+1},(_,i)=>Array.from({length:n+1-i},(_,j)=>[i,i+j])).flat().sort((a,b)=> +(a[1]===n)- +(b[1]===n)||a[0]-b[0]);
+ const bits=pair.map((_,i)=>1n<<BigInt(i)), el=new Map(pair.map((v,i)=>[v.join(),bits[i]])),lin=Array.from({length:n+1},(_,i)=>el.get([i,n].join()));
+ const bitval=(r,b)=>r[0]&b?1:r[1]&b?2:0;
+ const encode=a=>{let lo=0n,hi=0n;for(let i=0;i<a.length;i++){if(a[i]===1)lo|=bits[i];if(a[i]===2)hi|=bits[i]}return [lo,hi]};
+ return {n,pair,bits,el,lin,bitval,encode};
 }
-{
-
-const {basis}=load('e600QFinal'),C=setup(2),L=[1,0].map(setup), Xs=load('e600QuadCand'),n=16;
-const pairs=n=>Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat();
-const pats=pairs(n),N=pats.length+n+1,bits=Array.from({length:N},(_,i)=>1n<<BigInt(i));
-const get=(r,i)=>r[0]&bits[i]?1:r[1]&bits[i]?2:0;
-function enc(x,b){let p=0n,q=0n;for(let i=0;i<x.length;i++){if(x[i]===1)p|=b[i];if(x[i]===2)q|=b[i];}return [p,q];}
-const report=[];
-for(let ix=0;ix<Xs.length;ix++){
- const W=Xs[ix],v=Array.from({length:28},(_,i)=>mod(basis.reduce((s,z,k)=>s+z[i]*W[k],0)));
- const P=makePivot();
- const aa=Array.from({length:30},(_,d)=>id.map(x=>C.tables[d][x].map(t=>mod(t.reduce((s,u,i)=>s+u*v[i],0)))));
- for(let d=0;d<30;d++)for(const x of id){const z=new Int16Array(N);
- for(let t=0;t<6;t++){
- const a=aa[d][x][t],b=L.flatMap(o=>o.tables[d][x][t]);
- z[N-1]+=a*a;for(let i=0;i<n;i++)z[pats.length+i]+=2*a*b[i];for(let k=0;k<pats.length;k++){const [i,j]=pats[k];z[k]+=b[i]*b[j]*(i===j?1:2);}
- }P.push(enc(Array.from(z,mod),bits));}
- let ranks=[P.p.size];
- while(!P.p.has(bits[N-1])){
-  const old=P.p.size;
-  const lin=Array.from({length:n},(_,i)=>P.p.get(bits[pats.length+i])).filter(Boolean);
-  for(const row of lin)for(let i=0;i<n;i++){const t=new Uint8Array(N);pats.forEach(([j,k],m)=>{if(j===i||k===i)t[m]=get(row,pats.length+(j===i?k:j));});t[pats.length+i]=get(row,N-1);P.push(enc(t,bits));}
-  if(P.p.size===old)break; ranks.push(P.p.size);
+function reduce(P,F){let n=F.n;const lin=F.lin.slice(0,-1).map(x=>P.p.get(x)),free=lin.map((x,i)=>x?-1:i).filter(x=>x>=0),t=free.length;
+ const map=Array.from({length:n+1},()=>new Int16Array(t+1));
+ for(let k=0;k<t;k++)map[free[k]][k]=1;map[n][t]=1;
+ for(let i=n-1;i>=0;i--)if(lin[i])for(let j=i+1;j<=n;j++){const k=F.bitval(lin[i],F.lin[j]);if(k)for(let z=0;z<=t;z++)map[i][z]=(map[i][z]+(3-k)*map[j][z])%3;}
+ const D=repr(t),B=makePivot();
+ for(const row of P.p.values()){
+  const a=new Int32Array(D.pair.length);
+  for(let k=0;k<F.pair.length;k++){const c=F.bitval(row,F.bits[k]);if(!c)continue;const [u,v]=F.pair[k],U=map[u],V=map[v];
+   D.pair.forEach(([x,y],i)=>{a[i]+=c*(U[x]*V[y]+(x===y?0:U[y]*V[x]));});}
+  B.push(D.encode(Array.from(a,mod)));
  }
- let o={ix,v:v.join(''),ranks,closed:P.p.has(bits[N-1])};
- if(!o.closed){
- const aff=Array.from({length:n},(_,i)=>P.p.get(bits[pats.length+i]));
- const free=Array.from({length:n},(_,i)=>i).filter(i=>!aff[i]),c=free.length;
- const S=Array.from({length:n},()=>Array(c+1).fill(0));
- for(let i=n-1;i>=0;i--){const p=aff[i];if(!p){S[i][free.indexOf(i)]=1;continue;}
- S[i][c]=mod(-get(p,N-1));for(let j=i+1;j<n;j++){const a=get(p,pats.length+j);if(a)for(let u=0;u<=c;u++)S[i][u]=mod(S[i][u]-a*S[j][u]);}}
- const b2=pairs(c+1),bbits=b2.map((_,i)=>1n<<BigInt(i)),P2=makePivot();
- for(let d=0;d<30;d++)for(const x of id){const q=new Int16Array(b2.length);for(let t=0;t<6;t++){
-  const a=aa[d][x][t],b=L.flatMap(o=>o.tables[d][x][t]);const w=Array(c+1).fill(0);w[c]=a;
-  for(let i=0;i<n;i++)if(b[i])for(let j=0;j<=c;j++)w[j]+=b[i]*S[i][j];
-  for(let j=0;j<=c;j++)w[j]=mod(w[j]);
-  for(let i=0;i<b2.length;i++){const [j,k]=b2[i];q[i]+=w[j]*w[k]*(j===k?1:2);}
- }P2.push(enc(Array.from(q,mod),bbits));}
- let count=0;for(let i=0;i<3**c;i++){const w=Array.from({length:c+1},(_,j)=>j<c?Math.floor(i/3**j)%3:1);const vals=b2.map(([j,k])=>w[j]*w[k]);
-  let ok=true;for(const q of P2.p.values()){let s=0;for(let j=0;j<vals.length;j++){if(q[0]&bbits[j])s+=vals[j];if(q[1]&bbits[j])s+=2*vals[j];}if(s%3){ok=false;break;}}if(ok)count++;
- }o.free=c;o.quad=P2.p.size;o.count=count;
+ return [B,D,map];
+}
+function proof(F,P){
+ const hist=[];let track=Array.from({length:F.n+1},(_,i)=>Array.from({length:F.n+1},(_,j)=>+(i===j)));
+ for(let round=0;round<12;round++){
+  if(P.p.has(F.lin.at(-1)))return {closed:"quadratic-constant",n:F.n,hist};
+  if(F.lin.slice(0,-1).some(b=>P.p.has(b))){hist.push([F.n,P.p.size,"quadratic affine"]);{const z=reduce(P,F);P=z[0];F=z[1];track=mul(track,z[2]);}continue;}
+  const n=F.n, C=[];for(let i=0;i<=n;i++)for(let j=i;j<=n;j++)for(let k=j;k<=n;k++)if(i!==k||i===n)C.push([i,j,k]);
+  const pos=new Map(C.map((v,i)=>[v.join(),1n<<BigInt(i)])), M=Array.from({length:n+1},(_,i)=>pos.get([i,n,n].join())), L=makePivot();
+  for(const row of P.p.values()){
+   const t=F.pair.map((p,i)=>[p,F.bitval(row,F.bits[i])]).filter(([p,c])=>c);
+   for(let i=0;i<=n;i++){let out=zero;for(const [[j,k],c] of t){const a=[i,j,k].sort((a,b)=>a-b);const b=j===i&&k===i&&i<n?M[i]:pos.get(a.join());out=plus(out,c===1?[b,0n]:[0n,b]);}L.push(out);}
+  }
+  let l=M.reduce((s,b)=>s+ +(L.p.has(b)),0);
+  hist.push([n,P.p.size,L.p.size,l]);
+  if(L.p.has(M[n]))return {closed:"cubic-constant",n,hist};
+  if(!l){
+   if(n<=11){let count=0,sol=[];const form=[...P.p.values()].map(r=>F.pair.map((p,i)=>[p,F.bitval(r,F.bits[i])]).filter(x=>x[1]));
+   for(let a=0;a<3**n;a++){let v=Array.from({length:n+1},(_,i)=>i===n?1:Math.floor(a/3**i)%3);if(form.every(t=>t.reduce((s,[[i,j],c])=>s+c*v[i]*v[j],0)%3===0)){count++;sol.push(track.map(row=>mod(row.reduce((s,c,i)=>s+c*v[i],0))));}}
+   return {closed:count?false:"exhaustion",n,hist,count,sol};}
+   return {closed:false,n,hist};
+  }
+  for(const b of M){const r=L.p.get(b);if(!r)continue;let lo=0n,hi=0n;M.forEach((c,i)=>{if(r[0]&c)lo|=F.lin[i];if(r[1]&c)hi|=F.lin[i];});P.push([lo,hi]);}
  }
- text(o);report.push(o);
+ return {closed:false,n:F.n,hist};
 }
-store("e600QLiftFast",report);
-
-}
-if(load('e600QLiftFast').some(x=>!x.closed&&x.count!==0))throw Error('nonzero lift');
-
-// Independent audit of the zero-quadratic (affine) branch.
-{
-
-function subspace(rows,n){
- const piv=new Map;for(const R of rows){const r=R.slice();for(let i=0;i<n;i++)if(r[i]){if(r[i]===2)for(let j=i;j<n;j++)r[j]=r[j]*2%3;const m=piv.get(i);if(!m){piv.set(i,r);break;}for(let j=i;j<n;j++)r[j]=mod(r[j]-m[j]);}}
- return Array.from({length:n},(_,i)=>i).filter(i=>!piv.has(i)).map(j=>{const x=Array(n).fill(0);x[j]=1;for(let i=n-1;i>=0;i--){const r=piv.get(i);if(r)x[i]=mod(-r.reduce((s,u,k)=>k>i?s+u*x[k]:s,0));}return x;});
-}
-const O=[1,0].map(setup),low=2;
-let basis=Array.from({length:14},(_,i)=>Array.from({length:14},(_,j)=>+(i===j)));
-for(let round=1;round<=8;round++){
- const b=basis.length,n=b+low;if(!b)break;
- const pairs=Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat().sort((x,y)=>+(x[1]<b)- +(y[1]<b));
- const M=makePivot(),bits=pairs.map((_,i)=>1n<<BigInt(i));
- for(let d=0;d<30;d++)for(const x of id){
-  const q=new Int16Array(pairs.length);
-  for(let t=0;t<6;t++){const u=basis.map(v=>mod(v.reduce((s,a,i)=>s+a*O[0].tables[d][x][t][i],0))).concat(O.slice(1).flatMap(o=>o.tables[d][x][t]));for(let l=0;l<pairs.length;l++){const [i,j]=pairs[l];q[l]+=u[i]*u[j]*(i===j?1:2);}}
-  let a=0n,c=0n;for(let i=0;i<q.length;i++){const z=q[i]%3;if(z===1)a|=bits[i];if(z===2)c|=bits[i];}
-  M.push([a,c]);
+function branch(Q,at){
+ const n=Q.mtop-at-1,F=repr(n),P=makePivot();
+ for(const row of Q.raw.p.values()){
+  let out=zero;for(let i=0;i<Q.pairs.length;i++){const [j,k]=Q.pairs[i];if(j<at||k>=Q.mtop)continue;const c=row[0]&Q.bits[i]?1:row[1]&Q.bits[i]?2:0;if(!c)continue;
+   const a=[j===at?n:j-at-1,k===at?n:k-at-1].sort((a,b)=>a-b),b=F.el.get(a.join());out=plus(out,c===1?[b,0n]:[0n,b]);}
+  P.push(out);
  }
- const off=pairs.findIndex(([i,j])=>j<b),m2=pairs.slice(off),forms=m2.map((_,i)=>M.p.get(bits[off+i])).filter(Boolean);
- const cub=[];for(let i=0;i<b;i++)for(let j=i;j<b;j++)for(let k=j;k<b;k++)if(i!==k)cub.push([i,j,k]);
- const C=cub.length,map=new Map(cub.map((v,i)=>[v.join(),i])),bit=Array.from({length:C+b},(_,i)=>1n<<BigInt(i));
- const index=m2.map(([i,j])=>Array.from({length:b},(_,k)=>i===k&&j===k?C+k:map.get([i,j,k].sort((a,b)=>a-b).join())));
- const E=makePivot();
- for(const A of forms){const q=m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0);
- for(let k=0;k<b;k++){let a=0n,c=0n;for(let t=0;t<m2.length;t++){if(q[t]===1)a|=bit[index[t][k]];if(q[t]===2)c|=bit[index[t][k]];}E.push([a,c]);}}
- const lin=[];for(let i=0;i<b;i++){const R=E.p.get(bit[C+i]);if(R)lin.push(bit.slice(C).map(t=>R[0]&t?1:R[1]&t?2:0));}
- text({round,b,raw:M.p.size,pure:forms.length,cubic:E.p.size,lin:lin.length,newDim:b-lin.length});
- store("e600AffineAudit",{basis,quadratics:forms.map(A=>m2.map((_,i)=>A[0]&bits[off+i]?1:A[1]&bits[off+i]?2:0)),lin});
- if(!lin.length)break;const S=subspace(lin,b);basis=S.map(v=>basis[0].map((_,j)=>mod(v.reduce((s,u,i)=>s+u*basis[i][j],0))));
+ return proof(F,P);
 }
+const Q2=Bq(layers,map);
+if(Q2.mtop!==24||Q2.raw.p.size!==174)throw Error("new chart "+Q2.mtop+" "+Q2.raw.p.size);
 
+function lift(Q,v){
+ const n=Q.m-Q.mtop,F=repr(n),P=makePivot();
+ for(const row of Q.P.p.values()){
+  let w=zero;
+  Q.pairs.forEach(([j,k],i)=>{
+    const co=row[0]&Q.bits[i]?1:row[1]&Q.bits[i]?2:0;if(!co)return;
+    const a=j<Q.mtop?n:j-Q.mtop,b=k<Q.mtop?n:k-Q.mtop;
+    const c=mod(co*(j<Q.mtop?v[j]:1)*(k<Q.mtop?v[k]:1));if(!c)return;
+    const bit=F.el.get([a,b].sort((a,b)=>a-b).join());w=plus(w,c===1?[bit,0n]:[0n,bit]);
+  });P.push(w);
+ }
+ return proof(F,P);
 }
-{
+const all=[];let survivorCount=0, lifts=0,purePass=0;
+for(let i=Q2.mtop-1;i>=0;i--){
+ const x=branch(Q2,i),y=[];
+ for(const w of (x.sol??[])){const v=[...Array(i).fill(0),1,...w.slice(0,-1)];const okPure=[...Q2.raw.p.values()].every(r=>Q2.pairs.reduce((a,[j,k],i)=>a+(j<Q2.mtop&&k<Q2.mtop?v[j]*v[k]*((r[0]&Q2.bits[i])?1:(r[1]&Q2.bits[i])?2:0):0),0)%3===0);if(okPure)purePass++;const o=lift(Q2,v);if(!o.closed)lifts++;y.push({v,o});}
+ survivorCount+=y.length;
+ if(!x.closed&&(!x.sol||x.sol.length!==x.count))throw Error("unresolved projective branch "+i); text({i,projected:y.length,certificates:y.map(a=>[a.o.closed,a.o.n])});all.push([i,x,y]);
+}
+if(survivorCount!==13||lifts!==0)throw Error("unexpected certificate totals");const affine=lift(Q2,Array(Q2.mtop).fill(0)); if(affine.count!==1||affine.sol[0].slice(0,-1).some(Boolean))throw Error('unexpected affine result');text({survivorCount,purePass,lifts,affine});
 
-const {basis}=load("e600AffineAudit"),A=setup(1),B=setup(0),n=basis.length+B.selected.length;
-const pairs=Array.from({length:n},(_,i)=>Array.from({length:n-i},(_,j)=>[i,i+j])).flat(),E=makePivot(),bits=pairs.map((_,i)=>1n<<BigInt(i));
-for(let d=0;d<30;d++)for(const x of id){
- const q=new Int16Array(pairs.length);
- for(let j=0;j<6;j++){const a=A.tables[d][x][j],u=basis.map(v=>mod(v.reduce((s,t,k)=>s+t*a[k],0))).concat(B.tables[d][x][j]);for(let i=0;i<pairs.length;i++){const [b,c]=pairs[i];q[i]+=u[b]*u[c]*(b===c?1:2);}}
- let p=0n,r=0n;for(let i=0;i<q.length;i++){if(q[i]%3===1)p|=bits[i];if(q[i]%3===2)r|=bits[i];}E.push([p,r]);
-}
-let good=[];
-for(let z=0;z<3**n;z++){const u=Array.from({length:n},(_,i)=>Math.floor(z/3**i)%3),m=pairs.map(([i,j])=>u[i]*u[j]);let ok=true;
- for(const row of E.p.values()){let s=0;for(let i=0;i<m.length;i++){if(row[0]&bits[i])s+=m[i];if(row[1]&bits[i])s+=2*m[i];}if(s%3){ok=false;break;}}
- if(ok)good.push(z);
-}
-text({n,rank:E.p.size,good});store("e600AffineFinal",good);
-
-}
-if(load('e600AffineFinal').join()!=='0')throw Error('nonzero affine solution');

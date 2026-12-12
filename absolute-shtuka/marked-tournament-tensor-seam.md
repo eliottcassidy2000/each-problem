@@ -1,0 +1,5 @@
+# Marked tournament tensors and the arithmetic seam
+
+Five-vertex framed tilings mark the upper and lower halves of a 4×4 binary matrix, with the diagonal retained separately. An ordinary matrix product contracts a single shared index; the trace tensor has three four-symbol wires, costing 6 on the unit triangle in the Euclidean tensor geometry. Copying one of the 64 full tiling labels to all three corners costs 9 and has cut rank 64 rather than 16. The difference persists at tensor power and under subexponential sums of local images.
+
+In Z₂ on the regular six-bit flip lattice, the invariants-to-coinvariants map has depth 6r for r independent marks and depth 6 per orbit for one coherent mark. Retain relative labels and the integral comparison map; do not divide out the Smith data. [Proof and readings](https://github.com/eliottcassidy2000/math/blob/0d5cea7c064e7541d0afc47d692e7cc77329a90a/05-knowledge/results/heraclitus_tournament_tiling_tensor_wire_and_integral_seam_20261212.md). Open: produce an actual arithmetic base with local Frobenius registrations and prove its separate archimedean slope inequality.

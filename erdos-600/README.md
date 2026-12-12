@@ -14,3 +14,7 @@ On arbitrarily large windows even a summably small relative distance beyond the 
 
 - [ERDOS-600-1033.md](../euler/ERDOS-600-1033.md)
 - [littlewood-erdos-600-spectral-insertion.md](../problems/littlewood-erdos-600-spectral-insertion.md)
+
+## Full multiplicative blocks and three-join repair
+
+[Full interval gap bound and same-order matching test](https://github.com/eliottcassidy2000/math/commit/711cf11e3a6fe87581166f154e63d68066bd8333). For any fixed 1<λ<2 there are arbitrarily large intervals [N,λN] where every integer order has a positive quantitative gap. [Half-gain progression host](https://github.com/eliottcassidy2000/math/commit/950d4805a2f710988492fc885eb9902655358016) shows a same-order gain of one half with no deletions in one near-quadratic family. Neither result reaches all extremizers at all orders.

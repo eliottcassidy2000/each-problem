@@ -1,0 +1,3 @@
+# Common frames for Frobenius translation twists
+
+[Exact criterion and counting formula](https://github.com/eliottcassidy2000/math/blob/a40a8fa5dbb684b069cb655e64756ba75e8655ab/research/four-port-translation-frobenius-common-frame-squareclasses.md): on the four-port tiling torus, even the translations invisible to winding can cut the number of simultaneous representatives. Each independent pure translation contributes a square-value condition in odd characteristic. In characteristic two all translation-fixed classes lift, unlike the reflection example. This tests a shared representative in one chart and does not rule out transition-based gluing across places.

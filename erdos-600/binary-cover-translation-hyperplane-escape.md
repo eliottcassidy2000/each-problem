@@ -1,0 +1,23 @@
+# Binary covers with a translation hyperplane escape at book cap two
+
+**Restricted binary result.** For a connected triangle-preserving double cover of the 81-point affine-polar base, suppose its voltage class is fixed by a three-dimensional translation subspace, modulo gauge. Then it admits **N/3 simultaneous insertions** at book cap two. In fact a single nonsingular displacement has an entire polar layer of 27 eligible starts. The theorem does not assume the voltage is position-affine over F₃ (the voltage has values in F₂). The unrestricted binary cover and Erdős #600 remain open here.
+
+## Quotient by the translation hyperplane
+
+Write H for the translation hyperplane. The F₂ sum of all |H|=27 translates of a representative is H-invariant and remains in its original cohomology class, since that class is fixed and 27 is odd. Thus the voltage on a direction u is described by three bits, indexed by the F₃ quotient coordinate s of the base vertex.
+
+Use ten unoriented singular directions, each with a fixed positive orientation. If u lies in H, its oriented edge bit is constant along the three-edge line and triangle flatness forces that bit to vanish. Otherwise the direction steps around the three quotient residues; its bits are (a,b,a+b). The opposite orientation is the same bit at the opposite start (the deck is binary). A potential on the three quotient residues can set the two free bits to zero in the first direction outside H: the F₂ coboundary map for a triangle surjects onto the triples of even bit sum. This gives an exact chart of invariant voltage classes. If two invariant voltages differ by a general gauge, averaging that gauge over H gives a quotient potential, so the representation after normalization is unique.
+
+For the 40 hyperplanes, the chart consists of 30 cases of dimension ten and ten cases of dimension sixteen. Their counts use only the singular-direction test and the stated normalization. All 686,040 nonzero assignments in these charts represent connected covers: a nonzero gauge class in a binary cover means that some closed base walk has nonzero binary voltage.
+
+## Exact matched-layer test
+
+For every nonsingular displacement w, its six ordered two-step routes give binary voltages by taking XORs of the edge bits. At a start s, let k be the number of odd returns. The pair is eligible iff k is not a multiple of three, because otherwise the only two multiplicities k and 6−k are both multiples of three. The bit-test is independent of choice of representative start in the coset of H.
+
+The [exact replay](https://github.com/eliottcassidy2000/each-problem/blob/0d62d7a6607d206ae35e39733fa6bbda8cf774df/erdos-600/binary-cover-translation-hyperplane-replay.js) enumerates all 40 hyperplanes and all 686,040 nonzero words. In every case there is a displacement w with an entire eligible polar layer P(x,w)=constant. To check a layer without enumerating points individually: if P(·,w) is proportional to the quotient map defining H, each eligible quotient coset is a full polar layer. Otherwise each polar layer meets each quotient coset in nine sites, so three eligible quotient cosets are precisely what is needed. The replay stops on the first layer of size 27 and certifies that all nonzero assignments attain it.
+
+Insert one full deck matching on each of the 27 selected base pairs; the standard [single polar layer packing](https://github.com/eliottcassidy2000/math/blob/8d0b700df76ae181acee391c5d32659826004da7/research/erdos600_affine_position_voltage_moment_escape_20261212.md) proves that no vertex is matched twice, and that no old edge can receive two extra pages. It depends only on the base polar geometry and a nonempty return class of size at most two, not on the deck's characteristic. This inserts 27(N/81)=N/3 edges, the maximum number of disjoint pairs available in one fixed displacement (its translation lines have three sites each).
+
+## A matrix test for the unrestricted binary problem
+
+With no symmetry assumption, write B for the signed base adjacency, entries ±1 on old edges, zero otherwise, using the binary voltage as the sign. The cap-two trap is equivalent to (B+I)²=0 over F₃, provided triangle flatness holds. On a diagonal B² has value 20; on an old edge its unique two-step route gives the old sign by flatness; on a base nonedge its entry is 6−2k, divisible by three precisely under the trap condition. Thus B²=B+2I mod 3 characterizes failure to find an eligible pair. The signed square-zero condition and flat triangles are a different algebraic model from ternary voltages; the hyperplane theorem is one fully checked subclass.

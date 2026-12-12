@@ -1,0 +1,3 @@
+# Binary escape with a two-dimensional translation stabilizer
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/cca39ca44397e36d925e8a977cedfc72ca4c32d1/05-knowledge/results/littlewood_erdos600_binary_translation_two_plane_escape_20261212.md). Odd-order averaging and quotient gauge reduce all 130 translation two-planes to four nine-vertex types. For the 40-, 46-, 46- and 52-dimensional binary gauge spaces, branching on the eleven allowed route states leaves only the zero class. Thus every connected binary cover in this class escapes and packs two full matchings. The unrestricted binary case remains open.

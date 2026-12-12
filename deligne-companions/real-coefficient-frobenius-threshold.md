@@ -1,0 +1,5 @@
+# Frobenius powers: exact real threshold for pairwise coprime odd degrees
+
+For k odd, k≥3, and k pairwise coprime odd degrees greater than one, the first ambiguous real-coefficient rank is 3·2^(k−2). In particular degrees 3,5,7 determine every real spectrum of rank at most five and fail at six, even for distinct unit-circle roots and equal determinant. [Proof and explicit spectra](https://github.com/eliottcassidy2000/math/blob/dfad338b881fe1501e263191465f375cf135a220/research/deligne_real_power_spectra_coprime_odd_sharp_rank_20261212.md).
+
+The proof counts integer slices inside a torsion packet. Below that rank each coordinate occupies exactly two levels; conjugation swaps every level and reverses parity. At equality a symmetrized cube with two off-center axes avoids the obstruction. For rational coefficients with roots of unity and distinct prime degrees, the exact threshold is instead 2^(k−1)·Π(p−1). For arbitrary rational coefficients the same note gives examples of rank Π(p−1), only an upper bound. These are restrictions on unmarked power reads, not on the existence of descended companions.

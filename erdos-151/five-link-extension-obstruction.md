@@ -1,34 +1,40 @@
-# The five-vertex link obstruction is two triangles sharing a vertex
+# Five-vertex link extension: two minimal obstructions
 
-In the [order-36 clique reinsertion approach](https://github.com/eliottcassidy2000/math/commit/eea8b2ff168762aed5ab702a9f730eff285485e8) the four outside neighbor sets of each K4 are disjoint and the difficulty is inside a marked five-vertex link. Here is an exact local obstruction classification.
+**Correction.** The [initial bowtie-only claim](https://github.com/eliottcassidy2000/each-problem/blob/4c32b7dca299bcafe2333dcfeccca56370aa5403/erdos-151/five-link-extension-obstruction.md) was too strong. For a K4-free five-vertex graph with each present edge colored red or blue and no monochromatic triangle, adjoining a universal marked vertex fails to extend the coloring exactly when the colored graph contains one of these two patterns, allowing relabeling and global color interchange:
 
-Color the present edges of a K4-free five-vertex graph red or blue so neither color has a triangle. A new vertex adjacent to all five cannot extend this given coloring **if and only if** the colored link contains the following six-edge pattern as a subgraph, up to vertex and color changes:
-```
-red:   04,14,23
-blue:  01,24,34
-```
-It consists of two triangles sharing center 4. On one triangle the two spokes have one color and the base the other; its companion has the reverse colors. This is not just a dense link: six edges suffice.
+| Pattern | Red | Blue |
+| --- | --- | --- |
+| Bowtie | 04,14,23 | 01,24,34 |
+| Fan | 01,02,14,23 | 03,04,12 |
 
-To check necessity finitely, enumerate the 3^10 ternary edge states (missing, red, blue), discard any with a K4 or monochromatic triangle, and for each test all 2^5 possible spoke colorings. In each failure look for the displayed pattern using all 120 permutations, and the two global color choices. The exact labeled counts of bad states with six, seven, and eight edges are 30, 360, 240; no other edge count occurs. All 630 contain the displayed forcing motif. The following replay includes both tests. For sufficiency without computation, if the spoke to 4 is red then the spokes to 0,1 are forced blue and violate edge 01; if it is blue then the spokes to 2,3 are forced red and violate edge 23.
+In the bowtie, either color of the new spoke to 4 forces a conflicting base. In the fan, a red spoke to 0 forces blue 1 and 2 immediately. A blue spoke to 0 forces red 3 and 4, then blue 1 and 2 via old red 14 and 23. Either way the old blue edge 12 obstructs extension.
+
+The exact finite replay below yields 26,215 admissible colored graphs, 630 nonextendible colorings, and 120 nonextendible ones without a bowtie. Every nonextendible coloring contains at least one of the two displayed patterns. The labeled deletion-minimal obstructions number 30 bowties and 120 fans. These counts concern precolored links, not isomorphism classes of ambient counterexamples.
 
 ```js
-const E=Array.from({length:5},(_,i)=>Array.from({length:4-i},(_,j)=>[i,i+j+1])).flat();
-function perm(A){return A.length?A.flatMap((x,i)=>perm(A.filter((_,j)=>i!==j)).map(P=>[x,...P])):[[]];}
-const P=perm([0,1,2,3,4]),out={};
+const E=[]; for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)E.push([i,j]);
+const idx=(i,j)=>E.findIndex(([a,b])=>(a===i&&b===j)||(a===j&&b===i));
+const tri=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)for(let k=j+1;k<5;k++)tri.push([idx(i,j),idx(i,k),idx(j,k)]);
+const quad=Array.from({length:5},(_,v)=>E.flatMap(([i,j],t)=>i!==v&&j!==v?[t]:[]));
+const perm=a=>a.length?a.flatMap(v=>perm(a.filter(x=>x!==v)).map(p=>[v,...p])):[[]];
+const P=perm([0,1,2,3,4]), bad=new Set();
+let valid=0,noBow=0;
+const motifs=[
+  [[0,4],[1,4],[2,3],[0,1],[2,4],[3,4],3],
+  [[0,1],[0,2],[1,4],[2,3],[0,3],[0,4],[1,2],4]
+];
+function has(l,m){const n=m.at(-1);return P.some(p=>[1,2].some(c=>m.slice(0,-1).every(([i,j],k)=>l[idx(p[i],p[j])] === (k<n?c:3-c))));}
 for(let z=0;z<3**10;z++){
- let b=z,s=0,G=Array.from({length:5},()=>Array(5).fill(0));
- for(const [i,j] of E){G[i][j]=G[j][i]=b%3;s+=+(b%3!==0);b=b/3|0;}
- if([0,1,2,3,4].some(v=>E.every(([i,j])=>i===v||j===v||G[i][j])))continue;
- let bad=false;
- for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)for(let k=j+1;k<5;k++)
-  if(G[i][j]&&G[i][j]===G[i][k]&&G[i][j]===G[j][k])bad=true;
- if(bad)continue;
- const accepts=Array.from({length:32},(_,m)=>m).some(m=>E.every(([i,j])=>!G[i][j]||G[i][j]!==1+(m>>i&1)||G[i][j]!==1+(m>>j&1)));
- const motif=P.some(p=>[1,2].some(c=>[[0,4],[1,4],[2,3]].every(([i,j])=>G[p[i]][p[j]]===c)&&[[0,1],[2,4],[3,4]].every(([i,j])=>G[p[i]][p[j]]===3-c)));
- if(accepts===motif)throw Error("classification");
- if(!accepts)out[s]=(out[s]??0)+1;
+ let p=z;const l=E.map(()=>{const c=p%3;p=(p-c)/3;return c;});
+ if(quad.some(q=>q.every(i=>l[i]))||tri.some(t=>l[t[0]]&&t.every(i=>l[i]===l[t[0]])))continue;
+ valid++;
+ const good=Array.from({length:32},(_,m)=>m).some(m=>E.every(([i,j],k)=>!l[k]||((m>>i)&1)!==l[k]-1||((m>>j)&1)!==l[k]-1));
+ if(good)continue;
+ bad.add(l.join(""));const b=has(l,motifs[0]),f=has(l,motifs[1]);if(!b)noBow++;
+ if(!b&&!f)throw Error("missing obstruction");
 }
-if(JSON.stringify(out)!=='{"6":30,"7":360,"8":240}')throw Error(out);
+let minima=[0,0];for(const s of bad){const l=Array.from(s,Number);if(l.some((v,k)=>v&&bad.has(s.slice(0,k)+"0"+s.slice(k+1))))continue;minima[has(l,motifs[0])?0:1]++;}
+if(valid!==26215||bad.size!==630||noBow!==120||minima.join(",")!=="30,120")throw Error("wrong census");
 ```
 
-This replaces arbitrary five-link extension with a precise recoloring condition: avoid a pair of oppositely colored forcing triangles on a shared corner. If all disjoint outside links of an inserted K4 avoid this pattern in the same exterior coloring, their spokes extend independently and the internal K4 can be colored by the usual two triangles-free colors. This does not provide a jointly avoiding coloring for all links or settle the separate K4-free lane at order 36.
+For the actual order-36 application we do not need to avoid both patterns by a conflicting global recoloring. [The isolated-link argument](https://github.com/eliottcassidy2000/math/commit/8930631b830c11e0d39fe1dd2cabcb5ebae22372) excludes both structurally: any triangle in such a marked link is isolated. The unrestricted Erdős conjecture remains open.

@@ -22,3 +22,12 @@ One canonical directory per target. Use the per-problem README for status, bound
 - [Robust additive tournament palette readings](../palette-tournament-robustness/README.md)
 - [Gilbreath's prime-difference conjecture](../gilbreath/README.md)
 - [Hadwiger–Nelson unit-distance plane coloring](../hadwiger-nelson/README.md)
+
+## Linked six-problem set
+
+- [Generalized Fermat over number fields](../generalized-fermat/README.md)
+- [Deligne companions on normal varieties](../deligne-companions/README.md)
+- [BSD rank inequality over function fields](../bsd-function-fields/README.md)
+- [Fontaine–Mazur geometric realization](../fontaine-mazur/README.md)
+- [Selberg’s eigenvalue conjecture](../selberg-eigenvalues/README.md)
+- [Twin prime conjecture](../twin-primes/README.md)

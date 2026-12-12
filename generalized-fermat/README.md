@@ -11,3 +11,7 @@ Classify the number fields K in which x^n+y^n=z^n has no nonzero solutions for a
 ## Next proof test
 
 Find a restriction on the moving support that is uniform across exponents, or verify a residual modularity and level-lowering route on the actual Frey family. Keep the same projective mark when using valuations and torsion.
+
+## Exact branches proved
+
+[Fixed-support and imaginary quadratic classification](https://github.com/eliottcassidy2000/math/commit/17539d552ef514ce6a914fa7692d9bed83adb9a7). Effective S-unit enumeration and an integral power-lattice test determine every exponent at fixed support. Over an imaginary quadratic field, if one coordinate attains the minimum at every finite prime, only the torsion branch and the known quartic over Q(√−7) occur. This covers arbitrary two-prime support and forces three different nonempty colored defect sets in any new non-torsion solution. The unrestricted problem remains open.

@@ -1,0 +1,5 @@
+# Partial: exact decade contacts and measurable colorings
+
+The [proved local result](https://github.com/eliottcassidy2000/math/blob/ba583e0e7b9a8d3ceecc32751b3e4721034e3231/research/pi_67_cantor_exact_planar_distances_and_measurable_coloring_20261212.md) identifies distance 10^(−m) in the plane of 6/7 strings with a single flip at position m in one coordinate. The union over all m is ordinarily bipartite. Under independent fair digits it has no countable measurable coloring; for biased digits the exact criterion in the completed product measure is summability of the minorities' probabilities.
+
+This is **not** a proof that π has infinitely many digits outside {6,7}. In fact raw exact decade contacts cannot yield a witness on π's decimal orbit: their coordinate differences are integral affine functions of π, and a positive rational squared distance with a nonzero slope would contradict transcendence. Work with genuinely approximate violations or limit configurations instead; see the [sharp near-unit partial](./two-digit-cantor-sharp-near-unit-gap.md).

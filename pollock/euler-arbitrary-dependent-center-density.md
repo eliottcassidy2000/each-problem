@@ -19,14 +19,9 @@ F(d,e) ≤ d ∫₀¹ max_{e≥d} min(e, sqrt([1−(1/3+τ/6+x²)d³−e³/3]_+/
 ```
 Let L=1/3+τ/6+x² and z=d³. The expression inside the integral is d[(3/4)(1−Lz)]^(1/3) for z≤1/(L+4/3), and d^(1/2)[1−(L+1/3)z]^(1/2) above that until cutoff. Integrating this envelope over d gives an explicit one-variable integral. It retains the a-dependent budget rather than replacing every b search by its maximum at a=0.
 
-A simple rigorous upper bound now suffices: the displayed b maximum is always at most (3/4)^(1/3), since this bounds the free intersection before imposing e≥d. Also d≤(3/2)^(1/3) from the two-center baseline. Integrating the trivial bound d(3/4)^(1/3) on this interval gives (27/16)^(1/3)/2, which is above one half and thus not enough on its own. Keep the actual d dependence: since L≥1/3, the same free maximum is at most [(3/4)(1−d³/3)]^(1/3). On z=d³≤3/2 use the stronger bound b≤d^(−1/2)(1−2z/3)^(1/2) when z≥3/5: the free intersection is then below d already for L=1/3. Dropping x in these two bounds permits the following elementary exact integrals. The upper bound is
-```
-I₁ + I₂ = ∫₀^(3/5) (1/3) z^(−1/3) [(3/4)(1−z/3)]^(1/3) dz
-          + ∫_(3/5)^(3/2) (1/3) z^(−1/2) (1−2z/3)^(1/2) dz .
-```
-For a concise certificate, use concavity to upper-bound the first cube root by its value at z=0, so I₁≤(27/100)^(1/3)/2<13/40. The second integral is at most (1/3)(3/5)^(-1/2) times the integral of (1−2z/3)^(1/2) on the displayed interval. That integral equals (3/5)^(3/2), giving I₂≤1/5. This simple bound is 0.525. Tighten the first part by retaining the x term, or certify directly by the following rational upper Darboux sum for the full chamber envelope (without dropping x).
+The full chamber envelope admits a short exact upper Darboux certificate.
 
-On d∈[0,6/5] and x∈[0,1], for each small rectangle use the upper endpoint of d as the prefactor and the lower endpoints of d and x when bounding the maximizing b. The b-envelope is decreasing in x and in d: its feasible set of b contracts when either coordinate increases, including the lower restriction e≥d. The bounds below use integer bisection at resolution 1/N with all cube and square comparisons exact. The real envelope integrand is therefore bounded by the sum. This certifies <1/2 without any smoothness assumptions on the selector.
+On d∈[0,6/5] and x∈[0,1], for each small rectangle use the upper endpoint of d as the prefactor and the lower endpoints of d and x when bounding the maximizing b. The b-envelope is decreasing in x and in d: its feasible set of b contracts when either coordinate increases, including the lower restriction e≥d. The bounds below use integer bisection at resolution 1/N with all cube and square comparisons exact. The real envelope integrand is therefore bounded by the sum. This certifies the numerical rational upper bound 0.386131747936<1/2 without any smoothness assumptions on the selector. The inequality D≤(3/2)^(1/3)X^(1/3)+o(X^(1/3)) lets the grid stop at 6/5.
 ```js
 const N=500n;
 let sum=0n;

@@ -1,0 +1,3 @@
+# Sharp cycle costs for complementary coprime schedules
+
+For q_i>1 pairwise coprime, P their product and d_i=P/q_i, the exact local cycle cost of the degree schedule ∪d_i N is 1+(k−1)P−Σd_i. The lower bound telescopes along pure-type branches of the orbit tree; the residue-star rail construction attains it. This extends Ramanujan’s prime-bank bound and supersedes our provisional lower bound for 6/10/15: the answer is 30. [Proof](https://github.com/eliottcassidy2000/math/blob/2f0414eaa1a88d596070c806b9d716b6537e72a4/05-knowledge/results/heraclitus_exceptional_fiber_complementary_coprime_orbit_budget_20261212.md). It does not settle global companion descent.

@@ -1,0 +1,5 @@
+# The marked Fermat line over abelian and CM fields
+
+For odd primes p≥5, the only nontrivial points on X+Y=Z in an abelian or CM number field are the sixth-root pair and its swap, when available. [Proof and scope](https://github.com/eliottcassidy2000/math/blob/8762300ca865e95aebedcd9a13e6b0f5ba28cd9b/research/fermat_collinear_cm_cyclotomic_finite_test_20261212.md). This does not address points outside the marked line or classify fields for the ordinary Fermat equation.
+
+Monicity makes both marked ratios units. CM conjugate quotients are roots of unity; their pair reconstructs the original ratios in the cyclotomic subfield. Independently, the classical prime factor-invariance theorem, stated in [Karapetyan–Hambardzumyan, §4](https://arxiv.org/pdf/2510.00020#page=10), forces two noncommuting automorphisms of any nonexceptional root field. This rules out all abelian root fields. The linked proof also gives a direct prime-to-torsion argument and descends any hypothetical CM exception to Q(ζ_p) without that factor theorem. Exponent four is a different case: its marked nontrivial points lie in Q(√−7).

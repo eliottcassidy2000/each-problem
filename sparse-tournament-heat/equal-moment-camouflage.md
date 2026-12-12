@@ -1,0 +1,3 @@
+# Matching block moments does not stabilize the heat inverse
+
+With one common padding size, finite rational rank after reduced phase grouping gives minimal odd padding sizes 9,15,15,21,21,33 for matching powers through orders one to six (including block count). At G=15 the minimum mass for matching count, mass and squares is 405. Any finite list of consecutive ordinary size moments can be matched by a divisor-based construction. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b8c3cdbd73bb113556f34fe6cb66d55d4127aca1/05-knowledge/results/heraclitus_equal_moment_heat_camouflage_odd_padding_rank_20261212.md). Fixed residuals and single-size common padding are part of the scope.

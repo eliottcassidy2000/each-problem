@@ -1,0 +1,5 @@
+# The 81-point trap: directional abelian covers
+
+Every nontrivial connected triangle-preserving abelian **directional** voltage cover of the 81-point affine-polar graph admits at least (2N/27) insertions at cap two without deletions, where (N) is the number of lifted vertices. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/4273ba3051a992592ad03cce4a877206c97d64a2/research/erdos600_affine_polar_abelian_voltage_cover_escape_20261212.md).
+
+The six ordered two-step witnesses split into three pairs under order reversal. Commutative, position-independent voltages give each pair one return value, so the possible (3+3) obstruction disappears. An exact scalar quotient census and seven small independent-endpoint packs give six simultaneous deck matchings. An independent entire-graph check with three sheets has 243 vertices, adds 18 edges, and gives 2,358 one-page and 90 two-page edges. The next obligation is non-directional or nonabelian covers, not claiming this determines arbitrary extremizers. The conjecture remains open.

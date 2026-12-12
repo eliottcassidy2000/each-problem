@@ -1,0 +1,5 @@
+# Two simultaneous matchings in the 81-point cover model
+
+**Restricted result, not a resolution of Erdős #600.** Every connected triangle-preserving ternary cover of the affine-polar 81-point graph has at least 2N/81 cap-two insertions, no deletions. Both matchings lift through a connected cyclic three-block quotient. The same guarantee holds for every connected abelian cover with deck order greater than 2^660/3^183, including decks without such a quotient. [Proof and rank replay](https://github.com/eliottcassidy2000/math/blob/356393f9f9665123b7782115c7ea7b18eabb7a4c/05-knowledge/results/littlewood_erdos600_two_compatible_ternary_insertions_20261212.md).
+
+Use the corrected qualitative ternary escape theorem first. A nonzero commuting eligibility moment cannot be supported on the 290 conflicting gaps of a single chosen pair; hence two compatible gaps exist. Integral route equalities on the compatibility region give the same determinant threshold for large abelian decks. The unrestricted extremal-graph problem and smaller nonternary covers are not settled.

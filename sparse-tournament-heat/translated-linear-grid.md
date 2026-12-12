@@ -1,0 +1,3 @@
+# Translated heat inversion with a linear grid
+
+For surviving mass B and growing-lcm cap M, 8MB offsets at one calibrated time separate all distinct reduced signatures with exp(−O(B)) precision. A product of finite differences kills whole competing conductor periods; the actual mass budget bounds their total degree, avoiding a B² frequency-resolution window. [Proof](https://github.com/eliottcassidy2000/math/blob/f9334b69f2e4e1e842ed915cf732f114734b1276/05-knowledge/results/heraclitus_translated_heat_linear_grid_cyclotomic_annihilator_20261212.md). Genuine aliases and the general need for exponential precision remain.

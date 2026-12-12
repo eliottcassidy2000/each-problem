@@ -1,0 +1,5 @@
+# One-star extension: sharp triangle-free thresholds
+
+For a fixed precolored triangle-free link, every link on at most seven vertices extends over one new universal vertex. The smallest failing link size is eight vertices, and ten edges are necessary and sufficient. Two pentagons sharing two nonadjacent vertices with opposite forcing colors give a ten-edge witness. Path elimination gives the edge lower bound: each path contributes at most one forbidden endpoint pair, so a theta with three paths cannot make extension impossible. [Proof and replay](https://github.com/eliottcassidy2000/math/commit/d2790862456c6ac331e74e7988d89bbe4b5c4573). Compare [the independently checked seven-vertex threshold and another witness](https://github.com/eliottcassidy2000/math/commit/15fd76d00f580959f079ed8f68ebcf2bf10d3538).
+
+With disjoint external contacts at every K4, link triangles are isolated components. At maximum degree ten, such links can be reinserted from a correctly colored K4-free remainder. This leaves the initial coloring and overlapping contacts open; it does not establish a new unconditional order for [#151](README.md).

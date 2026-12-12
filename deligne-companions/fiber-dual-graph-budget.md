@@ -1,0 +1,3 @@
+# Dual-graph budget for exceptional fiber degree banks
+
+For connected nodal fibers with rational geometric component normalizations, degree availability is exactly the fixed-vertex set of powers on the incidence subdivision. Trees give all degrees, one cycle gives a single divisor, and rank two with no rational point forces the bank 2N∪3N. A branch-orbit budget gives at least nine cycles for the 6N∪10N∪15N bank. [Proof and realization](https://github.com/eliottcassidy2000/math/blob/62077d0278296a6f1bf45397868dab110d3a8283/05-knowledge/results/heraclitus_exceptional_fiber_graph_minimum_for_degree_schedules_20261212.md). This bound concerns one fiber; it is not a companion descent criterion.

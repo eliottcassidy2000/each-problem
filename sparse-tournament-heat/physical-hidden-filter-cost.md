@@ -1,0 +1,3 @@
+# Physical cost of a saturated hidden filter
+
+For fixed field degree and large prime conductor p, a minimum-visible-price signature forces every odd divisor up to p^(3/4−ε) into its growing filter. A short odd Burgess representative in each phase coset supplies the divisibility. For a given lcm, prime powers minimize both the largest block species and the one-copy footprint; these optimization objectives can disagree with minimum lcm across phase cosets, as at conductor 29. [Proof and exact examples](https://github.com/eliottcassidy2000/math/blob/f6298f598cee033da278c77a1a07434ffc826dab/05-knowledge/results/heraclitus_heat_hidden_filter_burgess_and_physical_cost_20261212.md). The result concerns the saturated minimum-visible model.

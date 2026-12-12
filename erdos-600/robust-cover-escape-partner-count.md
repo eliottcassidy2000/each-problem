@@ -1,0 +1,7 @@
+# Erdős #600: robust companion count for affine-polar cover escapes
+
+**Open.** This note concerns the fixed 81-point triangle-preserving affine-polar cover family only. A single eligible base gap implies that every eligible gap has at least two compatible partners, in regular decks and arbitrary finite permutation quotients. Thus no escaping compatibility graph has an isolated vertex or an isolated edge. It does not force three mutually compatible base gaps, increase the guaranteed simultaneous insertion count, or eliminate an empty eligible graph.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2df87d8bc3ce3222b424f69e594850c0a933cee0/research/erdos600_regular_deck_eligible_graph_minimum_degree_two_20261212.md) uses the support of the transport-square commutator. For each norm type the 2,140 supports consisting of the anchor's conflicts plus one compatible candidate all peel the anchor. The attempted extension for three simultaneous base gaps does not follow from singleton peeling alone: the union of two conflicts leaves the anchor live in 1,948 of the cases per norm type. These are surviving support instances, not physical counterexamples.
+
+A next falsifiable test is whether unit-transport two-term elimination or projection over binary and S₃ representations rules out the remaining shared-conflict supports, or whether one surviving support can be realized as an actual cover. The all-trap classification remains separate.

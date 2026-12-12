@@ -1,0 +1,3 @@
+# Growing one-bit corruption and erasure budgets
+
+Set b=2e+z for e bad reads and z erasures. For b≥3 and b=o(log² n), all odd orders have optimal leading extra fan count floor(sqrt(b/3)) log₂ n. The lower bound is the hidden three-petal sunflower; the upper uses a short row-difference check, growing-distance outer code, Weil-balanced labels and sparse two-tap repairs. Losing o(t log n) whole extra fans, t=floor(sqrt(b/3)), does not alter the leading coefficient. [Proof](https://github.com/eliottcassidy2000/math/blob/f9aae77955a6bc670ec04401a01595f2fcdb1406/05-knowledge/results/heraclitus_dyadic_fan_growing_error_budget_and_erasure_law_20261212.md). Not an exact finite fan count or an efficient optimal decoder at growing budgets.

@@ -1,5 +1,5 @@
 # Consecutive power staircase balance
 
-For equal-exponent neighboring blocks of lengths r+1 and r, the first term is r² for exponent 1, r(2r+1) for exponent 2. For p≥3 there is no solution when 2r≥p; cubic and quartic are excluded for all widths by elementary estimates, and the exact residual search excluding other narrow cases is checked through p=128. Open in this note: uniform treatment of 1≤2r<p at larger exponent, and positive distinct nonconsecutive p versus p−1 at arbitrary p. Keep these as separate questions.
+**Resolved in the literature.** [Felten and Müller-Stach, Theorem 1](https://ems.press/journals/em/articles/13269) prove that neighboring blocks of positive integers of lengths r+1 and r do not balance at equal exponent p≥3. At p=1 and p=2 the first terms are r² and r(2r+1), respectively. Their mechanism combines reflection, a real-root estimate and 2-adic valuation.
 
-[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/faebafafa2a57060086ea568cee24c500c45f3ab/05-knowledge/results/fermat_staircase_power_defect_and_odd_tournament_returns_20261212.md).
+[Fermat's reconstruction and separate tournament seam test](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/fermat_staircase_power_defect_and_odd_tournament_returns_20261212.md). The note includes disjoint nonconsecutive examples through p=6. Those use a different rule and do not imply all-exponent existence.

@@ -1,0 +1,3 @@
+# Rational recovery under a fixed cycle budget
+
+For any nonprincipal degree schedule of a nodal exceptional fiber with geometrically rational components, a budget-preserving prime replacement dominates the rational recovery threshold. An optimum includes 2, and exact optimization is the odd-prime knapsack with cost p and multiplier p−1, budget B+1. In particular at B=22 the optimum first failure is rank 240. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/945efaf69fed4439bd1a9fdeb4ccb0ea748abf84/05-knowledge/results/heraclitus_rational_frobenius_all_bank_cycle_knapsack_20261212.md). This is about rational local polynomials, not existence of companions or sharp ordinary realizability.

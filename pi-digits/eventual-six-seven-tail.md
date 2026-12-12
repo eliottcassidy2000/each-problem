@@ -1,0 +1,3 @@
+# A digit other than 6 or 7 infinitely often in π
+
+Open in this work. A hypothetical tail yields normalized digits in an extreme-digit Cantor set with an exact no-oblique-unit-distance window. Proving arbitrarily late witnesses is the unresolved step. Every finite prefix admits transcendental {6,7} continuations of irrationality exponent two, so finite checks plus that exponent do not settle the question. [Proofs](https://github.com/eliottcassidy2000/math/blob/6b0717e56f8e68577470dcb1738750db1a72cef2/05-knowledge/results/heraclitus_pi67_missing_digit_unit_distance_and_irrationality_control_20261212.md).

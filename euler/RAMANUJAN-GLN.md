@@ -1,9 +1,1 @@
-# Generalized Ramanujan for GL(n)
-
-A unitary-central-character cuspidal automorphic representation of GL(n) over a number field should have tempered local components at every place. Treat unramified, ramified and infinite places separately.
-
-**Benchmarks.** [Lafforgue](https://www.laurentlafforgue.org/math/fulltext.pdf) compares the essential constituent across three shtuka models: Hecke action, fixed-point counts, and trace formula. [Spherical local unitary dual](https://numdam.org/articles/10.5802/aif.1046/) provides complementary series, so local admissibility is genuinely weaker than the conjecture.
-
-**Exact footholds.** [Gram criterion](https://github.com/eliottcassidy2000/abstract-structures/blob/main/euler/RAMANUJAN-SIGNED-GRAM.md): each off-circle reciprocal pair contributes a negative direction. [Actual local unitary blind window](https://github.com/eliottcassidy2000/abstract-structures/blob/main/euler/RAMANUJAN-UNITARY-BLIND-WINDOW.md): two normalized local packets with identical determinant and early traces can differ in temperedness. [Late half-width coefficient test](https://github.com/eliottcassidy2000/math/commit/8cbc1cde040cd9d8040f667fc5e5418da4618c72): the absorbing factor is the exterior-pole count, not angular root spacing.
-
-**Number:** [2+√3](https://github.com/eliottcassidy2000/numerology/blob/main/3/satake-magnitude-and-fruit-pell-cutoff.md) limits radial escape for a particular rank-three magnitude test. **Mechanism:** [rotational lifting](https://github.com/eliottcassidy2000/abstract-structures/blob/main/euler/RAMANUJAN-MAGNITUDE-RING-LIFT.md) inserts exact blind scales by deleting all but a subsequence of power traces. **Next question:** derive a subexponential same-place envelope on half-width local coefficient blocks for actual global cuspidal data, after subtracting legitimate local height contributions. Neither local positivity of Rankin–Selberg coefficients nor descent to formal Satake polynomials gives that envelope by itself.
+This note moved to [ramanujan/generalized-ramanujan.md](../ramanujan/generalized-ramanujan.md).

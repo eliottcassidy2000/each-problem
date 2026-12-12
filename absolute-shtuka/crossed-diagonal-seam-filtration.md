@@ -1,0 +1,5 @@
+# Crossed diagonals test the embedded return filtration
+
+A reflexive chart and perpendicular chart are related by a marked middle permutation, not by equating their unframed tilings. Their union decomposes into alternating squares and a possible common middle edge. The square winding controls the terminal integral Smith digit.
+
+If a marked return commutes with the same reversal, characteristic-two spectra of all closed words factor through a quotient and miss a nilpotent layer. A single rank-one crossing *type* plus registered pre/post maps recovers the layer exactly. More generally a same-period permutation with p-power period contributes a whole return filtration invisible to spectra. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/b5673502c595fab58e2c2b270eeb8bb41a7bec9c/05-knowledge/results/heraclitus_two_diagonal_tournament_atlas_reversal_radical_20261212.md). An arithmetic construction still needs to glue those marked filtrations across places and control their archimedean measurements.

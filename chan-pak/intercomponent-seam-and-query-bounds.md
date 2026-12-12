@@ -1,0 +1,5 @@
+# Insert one backward arc between strong components
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/e81c9dce960b41a0f3744bfc87683c2260cb7ff7/05-knowledge/results/tournament_component_seam_hamilton_response_and_approximate_queries_20261212.md). A path using the new backward arc splits into two segments. Each traversed middle component contributes its total ordered two-path cover count; only the two end components need anchored path-cover factors. The one subtraction is for old Hamiltonian paths crossing the removed contact when the two components were adjacent.
+
+For transitive input and endpoint distance d≥2 the count is 1+2^(d−1). Any named rooted triangle can conceal an exponential jump after a cyclic rotation. Disjoint triangle banks similarly quantify the unsigned observer's approximation cost. These are constructions and query lower bounds, not a classification of attainable odd counts. Next test: compositions with multiple ordered backward contacts, where the local port statistic should become a marked path-cover tensor rather than just a scalar.

@@ -1,0 +1,225 @@
+{
+  "numbers": [
+    {
+      "id": "400:aliquot-square",
+      "integer": 400,
+      "domain": "divisor sums",
+      "tags": [
+        "joint-mark",
+        "boundary-budget"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/400"
+    },
+    {
+      "id": "36:reciprocal-rank-split",
+      "integer": 36,
+      "domain": "stable homotopy",
+      "tags": [
+        "finite-cutoff",
+        "baseline-normalization"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/36"
+    },
+    {
+      "id": "38:Pisano-Smith",
+      "integer": 38,
+      "domain": "Fibonacci dynamics",
+      "tags": [
+        "lossy-projection",
+        "local-valuation"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/38"
+    },
+    {
+      "id": "1000:decimal-radix",
+      "integer": 1000,
+      "domain": "decimal dynamics",
+      "tags": [
+        "finite-cutoff",
+        "tail-window"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/1000"
+    },
+    {
+      "id": "2:right-triangle-orientations",
+      "integer": 2,
+      "domain": "Gaussian integers",
+      "tags": [
+        "lossy-projection",
+        "joint-mark"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/2"
+    },
+    {
+      "id": "12:Golay-dimension",
+      "integer": 12,
+      "domain": "coding theory",
+      "tags": [
+        "lossy-projection",
+        "joint-mark",
+        "linear-rank"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/12"
+    },
+    {
+      "id": "70:Moore-excluded-weight",
+      "integer": 70,
+      "domain": "Moore graphs",
+      "tags": [
+        "finite-cutoff",
+        "local-valuation"
+      ],
+      "source": "https://github.com/eliottcassidy2000/numerology/tree/main/70"
+    }
+  ],
+  "moves": [
+    {
+      "id": "marked-cut-deficit",
+      "tags": [
+        "joint-mark",
+        "boundary-budget"
+      ],
+      "provides": [
+        "gauge-test"
+      ],
+      "test": "Hold all smaller cuts safe and check whether a legal k-hub lift pays the same deficit.",
+      "source": "https://github.com/eliottcassidy2000/math/commit/ecd36983f49b9340ab6a468df14c3334f60c3c1e"
+    },
+    {
+      "id": "Newton-Smith-baseline",
+      "tags": [
+        "local-valuation",
+        "baseline-normalization",
+        "lossy-projection"
+      ],
+      "provides": [
+        "same-frame-thickness",
+        "residue-lift"
+      ],
+      "test": "Remove the known factorial or slope floor and compute the extra joint Smith length in one frame.",
+      "source": "https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd"
+    },
+    {
+      "id": "radial-band-filter",
+      "tags": [
+        "tail-window",
+        "finite-cutoff",
+        "baseline-normalization"
+      ],
+      "provides": [
+        "same-place-envelope",
+        "raw-coefficient-blindness"
+      ],
+      "test": "Compare an entire marked consecutive block against a root-lift example, not a selected coefficient alone.",
+      "source": "https://github.com/eliottcassidy2000/abstract-structures/blob/main/cards/kaczynski-radial-cut-and-residue-phase.md"
+    },
+    {
+      "id": "planted-pivot-charge",
+      "tags": [
+        "linear-rank",
+        "lossy-projection",
+        "joint-mark"
+      ],
+      "provides": [
+        "adaptive-query-obstruction"
+      ],
+      "test": "Prove or refute that the proposed read remains linear after conditional changes of frame.",
+      "source": "https://github.com/eliottcassidy2000/abstract-structures/blob/main/cards/kaczynski-pivot-charging-for-adaptive-linear-probes.md"
+    },
+    {
+      "id": "fiber-ledger",
+      "tags": [
+        "joint-mark",
+        "boundary-budget",
+        "finite-cutoff"
+      ],
+      "provides": [
+        "fine-fiber-overlap",
+        "book-incidence"
+      ],
+      "test": "Restore the full short-cycle or page ledger, then search for overlap without changing it.",
+      "source": "https://github.com/eliottcassidy2000/math/blob/d04e2df7303383763f10870c42d265967b770203/05-knowledge/results/chanpak_vitali_short_fiber_capacity_20261209.md"
+    },
+    {
+      "id": "arithmetic-marked-proper-faces",
+      "tags": [
+        "linear-rank",
+        "local-valuation",
+        "lossy-projection"
+      ],
+      "provides": [
+        "same-address-height",
+        "same-frame-thickness"
+      ],
+      "test": "Construct two packets with identical proper faces, then see whether the proposed norm separates them.",
+      "source": "https://github.com/eliottcassidy2000/math/commit/c32339b42f1c827212b5e5b6be84154a300d83fd"
+    }
+  ],
+  "problems": [
+    {
+      "id": "quartic-edit-profile",
+      "domain": "tournament codes",
+      "needs": [
+        "gauge-test"
+      ],
+      "status": "proved through a limited band"
+    },
+    {
+      "id": "absolute-shtuka",
+      "domain": "arithmetic geometry",
+      "needs": [
+        "same-frame-thickness",
+        "residue-lift"
+      ],
+      "status": "candidate carrier; missing global object"
+    },
+    {
+      "id": "Ramanujan-GLn",
+      "domain": "automorphic representations",
+      "needs": [
+        "same-place-envelope",
+        "raw-coefficient-blindness"
+      ],
+      "status": "local recognition only; global target open"
+    },
+    {
+      "id": "PH-noncollapse",
+      "domain": "complexity theory",
+      "needs": [
+        "adaptive-query-obstruction"
+      ],
+      "status": "finite probe tests only; unrelativized target open"
+    },
+    {
+      "id": "Chan-Pak",
+      "domain": "tournaments",
+      "needs": [
+        "fine-fiber-overlap"
+      ],
+      "status": "fixed-interface interval is inadequate"
+    },
+    {
+      "id": "Erdos-600",
+      "domain": "extremal graphs",
+      "needs": [
+        "book-incidence"
+      ],
+      "status": "subsequence gains and finite host models only"
+    },
+    {
+      "id": "Collatz",
+      "domain": "integer dynamics",
+      "needs": [
+        "same-address-height"
+      ],
+      "status": "finite survivor clocks only"
+    }
+  ],
+  "done": [
+    [
+      "400:aliquot-square",
+      "marked-cut-deficit",
+      "quartic-edit-profile"
+    ]
+  ]
+}

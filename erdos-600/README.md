@@ -6,7 +6,9 @@ For fixed r≥2, determine whether the difference e(n,r+1)−e(n,r) tends to inf
 
 ## Next proof test
 
-undefined
+On arbitrarily large windows even a summably small relative distance beyond the clone factor is covered. The missing step is a lower bound at every sufficiently large order, not just full windows. Try same-order repair on a connected extremizer; no current host construction guarantees this.
+
+- [Beyond the clone limit](https://github.com/eliottcassidy2000/math/commit/a79ce1aafc66d1a2d748c44520bd9fccad0bf77e): for caps k and mk, the window extends past mN by `floor(N / (log N · (log log N)^(1+η)))`, retaining relative gap `1 / (log n · (log log n)^(1+ε))` throughout. Uses two-step bad-order growth and isolate padding. [Reusable mechanism](https://github.com/eliottcassidy2000/abstract-structures/tree/main/concepts/sparse-exception-charging).
 
 ## Earlier notes
 

@@ -1,9 +1,1 @@
-# Quartic tournament distance and switching legality
-
-The relative orientation of two labeled tournaments is an ordinary graph of differing edges. Global reversal complements this graph; a vertex switch toggles a cut. The four-cycle parities are invariant under both operations.
-
-**Two separate quantities.** [Exact cycle-distance identity](https://github.com/eliottcassidy2000/math/commit/1020290c773140d35b856b52127bd799516b55da) depends on the number of edits, incident pairs, simple three-edge paths and four-cycles. A graph with a low value in that formula may not live at its displayed edit count: a cut can lower the number of edits even while the cycle distance remains unchanged.
-
-[Second saturation](https://github.com/eliottcassidy2000/math/commit/39be36eed2ed1fbc16409acf40b3dd3df5387cb7) exposes a parity difference: two individually saturated stars are legal in even order but shorten under a two-hub cut in odd order. [Three-hub legality](https://github.com/eliottcassidy2000/abstract-structures/commit/1bc5491434e0dde122824a9f7e8d7f00d8683134) and [four-hub legality](https://github.com/eliottcassidy2000/abstract-structures/commit/70ef3acd98a5c0409df44bba818372c5c743f10a) give exact first failure thresholds. At a marked k-set, the test is total degree deficit plus twice the internal edge count.
-
-**Number:** [36](https://github.com/eliottcassidy2000/numerology/blob/main/36/quartic-cutoff-and-pell-aligned-block-start.md) is both the improved proof cutoff for the second-saturation split and an unrelated initial Pell alignment. **Mechanism:** next-level legality is a separate invariant, not a perturbation of the value being optimized. **Next question:** near the third saturated star, optimize the quartic formula over actual minimal representatives, with both two-hub and three-hub cut tests enforced from the start.
+This note moved to [quartic-switching-metric/edit-radius.md](../quartic-switching-metric/edit-radius.md).

@@ -1,0 +1,5 @@
+# Absolute shtuka: a trace-dual continuation test at a ramified seam
+
+[Local theorem and replay](https://github.com/eliottcassidy2000/math/blob/431d186221c8f1f0dd3d6e06fa18dfeaf40361d5/05-knowledge/results/fermat_semilinear_tensor_trace_different_state_20261212.md). For coefficients in powers a,b of the maximal ideal upstairs, a fixed-end cyclic semilinear seam returns the trace pairing modulo precision h downstairs. With ramification e, residue degree f and different exponent δ, the visible state has m=max(0,eh−δ−a−b) upstairs digits. The exact fixed-probe count is f min(e,m). Two cyclic cubic extensions of Q₃(ζ₃) have identical port periods and residue field but different δ, giving two probes versus no information modulo π². Successive trace-ideal filtrations compose exactly by the tower law of the different.
+
+The finite condition does not build a global comparison. An actual chart must supply the coefficient ideals, the trace integral under refinement and a compatible registration across primes. If continuation probes can leave a chosen intermediate field, tracing there prematurely can lose data.

@@ -14,3 +14,5 @@ Start with any corner. Pick an archived occurrence or an observation, name the o
 A problem card should have: exact target; status and model; strongest useful partial result; surviving obstruction; next falsifiable test; structure links; optional independent numerical leads; durable public sources and math commit. Keep classical statements, proven reductions, finite/oracle models, conditional results and analogies distinct. Do not title a proof note as a resolution unless it actually resolves the stated target.
 
 See the [starter docket and worked routes](problems/kaczynski-starter-docket.md).
+
+Additional starting points: [Gauss’s 13-problem docket](problems/gauss-frontier.md), [the three-index research procedure](routes/gauss-triangulation.md), and [machine-readable problem cards](problems/gauss-frontier.ndjson).

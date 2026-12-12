@@ -1,0 +1,3 @@
+# Rank-two arrow trades
+
+A rank-two difference of doubly regular boards reverses exactly n arrows, in a signed complete tripartite support with all three parts odd. The signs give equal signed totals, and there is an exact internal/exterior row-sum criterion for the reverse move. In Paley(27), all 1,092 rank-two neighbors of a fixed board are accounted for: 351 transpositions, 39 all-plus affine-plane switches, and 702 mixed-sign switches. [Proof and census](https://github.com/eliottcassidy2000/math/blob/607e26697332f7923a69e74c43ba1e474e9d9e6d/05-knowledge/results/heraclitus_doubly_regular_rank_two_tripartite_trade_20261212.md). A bound on rank is not a bound on unlabeled or marked read distance.

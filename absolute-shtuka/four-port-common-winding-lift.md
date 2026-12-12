@@ -1,0 +1,5 @@
+# A four-port common-lift test
+
+A simultaneous column permutation acts on the width-four winding lattice through S4/V4=S3. A reflection twist over F_q has a cyclic group of q²−1 fixed classes; a rotation twist has q²+q+1. For two distinct reflections and q,r powers of the same characteristic with q,r≡−1 mod 3, the two nontrivial common classes each lift to flat edge weights for either twist alone, but neither lifts to an edge system fixed by both. The obstruction is the winding of a path difference that any literal common representative must erase.
+
+[Proof and modular certificate](https://github.com/eliottcassidy2000/math/blob/cfaa282c7421f8cbc2fbd988e8f7b20674182626/05-knowledge/results/nemenyi_four_port_frobenius_fixed_winding_and_common_lift_obstruction_20261212.md). This tests a common representative in one marked chart, not all possible descent using transition gauges.

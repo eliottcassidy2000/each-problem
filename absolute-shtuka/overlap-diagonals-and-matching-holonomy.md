@@ -1,0 +1,3 @@
+# Overlapping tilings and the product of seam matchings
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/27f3ba1813a89e508b8bb71fd0ac611f9491bd0e/research/tournament-overlap-diagonals-matching-holonomy-matrix-actions.md): the two weak size-(n+2) tilings overlap on the matrix seam. Rotating to the perpendicular overlap changes its middle connector to reversal. After erasing selected seam matchings, the cyclic product of those matchings controls the support; at four ports a single reversed seam leaves one winding parameter instead of two. A candidate arithmetic comparison must preserve the registered cyclic product, not just the sizes of its overlaps. This is a finite tensor test, not an absolute shtuka.

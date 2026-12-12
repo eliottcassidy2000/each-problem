@@ -1,0 +1,5 @@
+# Sharp cap-two insertion count for the fixed-base cover family
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/4c724bd04153013226f8baa994493feb13db3382/research/erdos600_sharp_two_match_bound_triangle_voltage_20261212.md). Mark two outgoing sides of the old triangle (1,4,7) by the generator of any nontrivial cyclic deck. The connected triangle-preserving lift has exactly 72 eligible base gaps, each with one old witness at its single eligible offset. Every possible new edge charges one of the old lifted edges over those two marked sides, and each has budget for one added page. The two explicit full matchings attain exactly 2N/81; even insertion sets that are not matchings cannot improve it.
+
+At deck order three this is the physical realization of [Hadamard's final 72-gap template](https://github.com/eliottcassidy2000/each-problem/blob/d07a2431c9bdb071e4e2f5bd5928215a8c8bf757/erdos-600/ternary-third-match-one-moment-template.md). It closes the universal third-matching attempt negatively for this cover family; it neither rules out unrestricted binary or noncyclic three-block traps nor settles unrestricted Erdős #600.

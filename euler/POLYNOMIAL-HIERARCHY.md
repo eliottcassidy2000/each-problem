@@ -1,9 +1,1 @@
-# Unrelativized polynomial-hierarchy noncollapse
-
-The target is strictness of every ordinary level of PH. Encoding complete problems at every level is not a proof of strictness. A random-oracle result is also a different statement.
-
-[Rossman–Servedio–Tan](https://arxiv.org/pdf/1504.03398) arrange one random projection to satisfy three simultaneous constraints: it preserves the structure of the target, simplifies a shallower adversary, and composes back to uniform. [Baker–Gill–Solovay](https://epubs.siam.org/doi/abs/10.1137/0204037) show that oracle worlds already disagree on P=NP.
-
-**Exact transfers.** [Gauge-preserving uniform lift](https://github.com/eliottcassidy2000/abstract-structures/blob/main/euler/PH-TOURNAMENT-PROJECTION.md) embeds truth-table bits as tournament relations. [Adaptive local reads](https://github.com/eliottcassidy2000/abstract-structures/commit/f31805a83a7ee3a3bee660bc3fe67e213b3073f5) cannot cheaply find an unseen all-one row. [Dense parity reads](https://github.com/eliottcassidy2000/math/commit/d713b1fb99d4d1a55d80926f686684ea7a86455f) obey a related pivot-row bound despite global support. [Degree-B nonlinear probes](https://github.com/eliottcassidy2000/abstract-structures/blob/main/euler/PH-PROBE-DEGREE-BUDGET.md) separate exact from bounded-error query cost, when query evaluation is granted.
-
-**Number:** [2 as a query exponent versus a Fano multiplier](https://github.com/eliottcassidy2000/numerology/blob/main/2/parity-table-square-and-fano-doubling.md). **Mechanism:** price support, degree, witness uniformity, and precision separately. **Next question:** choose a specific family of succinct board verifiers and prove it simplifies under a projection that retains the marked alternation and can be applied to the same actual target distribution. Quantify evaluation time; a high-degree or globally defined query is not free in an unrelativized verifier.
+This note moved to [polynomial-hierarchy/noncollapse.md](../polynomial-hierarchy/noncollapse.md).

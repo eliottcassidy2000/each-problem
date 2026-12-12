@@ -9,3 +9,9 @@ Indeed each chart-pair cut sees six split coordinates, so its two possible total
 The exact nonadaptive budget is therefore three high bits, versus one adaptive bit. Among the 455 three-element banks of chart pairs, exactly 20 work: they are the triangles on the six marks. An odd cycle of length five works too if selected independently of shorter cycles. The obstruction is not vertex count or degree: it is whether the probe edges themselves admit a consistent two-coloring.
 
 This is a local recoverability theorem for the trap histogram, not a proof that a physical ternary or binary voltage trap exists.
+
+## One fixed aggregate bit suffices if the reads can be added before reporting
+
+For a fixed triangle of marks, sum the three cut totals before reading modulo four. Every split contributes either zero or two to this sum, so its low bit is fixed at zero. Under complement the sum changes from Y to 18−Y, hence changes by 2 modulo four. Thus one fixed aggregate high bit suffices, even though three individual fixed high-bit probes are required. In fact this aggregate is simply the parity of the number of selected splits that separate the triangle of marks nontrivially.
+
+More generally, for integral coefficients a on the fifteen pairs, the complement reverses a weighted total Y to 6Σa−Y. Its high bit flips for every binary histogram exactly when the odd-weight pairs have odd cardinality and form an Eulerian graph. Necessity follows by first setting the histogram to zero (so Σa must be odd), then activating a single split at a time (so the odd-weight graph must pair to zero against every balanced cut, hence against the whole cut space). Sufficiency follows from the same cut-space orthogonality: Y is always even, and the complemented value always differs by 2 modulo four. A triangle is the smallest such aggregate, and an even cycle contributes no complement information.

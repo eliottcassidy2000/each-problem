@@ -18,3 +18,11 @@ On arbitrarily large windows even a summably small relative distance beyond the 
 ## Full multiplicative blocks and three-join repair
 
 [Full interval gap bound and same-order matching test](https://github.com/eliottcassidy2000/math/commit/711cf11e3a6fe87581166f154e63d68066bd8333). For any fixed 1<λ<2 there are arbitrarily large intervals [N,λN] where every integer order has a positive quantitative gap. [Half-gain progression host](https://github.com/eliottcassidy2000/math/commit/950d4805a2f710988492fc885eb9902655358016) shows a same-order gain of one half with no deletions in one near-quadratic family. Neither result reaches all extremizers at all orders.
+
+## Full blocks and a three-join repair
+
+The [multiplicative-block result](https://github.com/eliottcassidy2000/math/commit/711cf11e3a6fe87581166f154e63d68066bd8333) keeps the positive internal-edge gain under doubling. For any 1<λ<2 it finds arbitrarily late intervals [N,λN] with a lower gap envelope at every order.
+
+The [same-order half-gain repair](https://github.com/eliottcassidy2000/math/commit/950d4805a2f710988492fc885eb9902655358016) uses an asymmetric low-tag table across all three joins. The all-new triangle is a controlled extra page, and every resulting edge has exactly two pages. It does not show that unrestricted extremizers have this pattern.
+
+The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071fd34e52f9cb722a069a6b2785331284ab8c1) gives a different target: bounded-gap extremizers must have a bounded cover of all low-positive-codegree missing edges. Neither this nor the host constructions settle an all-order limit.

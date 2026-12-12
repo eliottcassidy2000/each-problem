@@ -7,3 +7,7 @@
 ## Full exponent-range reverse tangent transfer
 
 [Fixed-power converse](https://github.com/eliottcassidy2000/math/commit/a393a108957bc0300f7f53fb5e0c3e6993e6291c). A flat tangent for any nonmonotone prefix schedule Y(M)≥M^α with α>30/43 is enough to recover the full tangent. [Elementary rate-free proof and rare-pattern transfer](https://github.com/eliottcassidy2000/math/commit/2b2cab93fb33a8f3c52d425b9619192939b34515). Neither excludes a tangent with positive slope. The next proof target is to contradict the truncated tangent directly.
+
+## Reverse local transfer: truncated prefixes already suffice
+
+[Fixed-power converse](https://github.com/eliottcassidy2000/math/commit/a393a108957bc0300f7f53fb5e0c3e6993e6291c). At any α>30/43, a flat tangent for prefixes through Y(M)≥M^α determines the tangent of the full distribution; the schedule need not be monotone. In the analytic step, charge only the endpoints of a single clipped prime interval. The resulting signed inverse contracts the local slope error. The [elementary rate-free route](https://github.com/eliottcassidy2000/math/commit/2b2cab93fb33a8f3c52d425b9619192939b34515) also handles rare finite tail patterns. Neither excludes a positive finite slope; the next test is to contradict the truncated tangent directly.

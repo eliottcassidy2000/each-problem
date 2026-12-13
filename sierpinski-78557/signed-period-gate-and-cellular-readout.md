@@ -1,0 +1,5 @@
+# 78,557: least cover period, not least multiplier
+
+[Proof, source archive, and replay](https://github.com/eliottcassidy2000/math/blob/8ff508290892345905ffeb05cd445071994541ee/research/ramanujan_sierpinski_78557_signed_gate_rule90_ternary_register_20261213.md). For a finite prime cover of k=78,557 with period L, the exponent −9 forces p | 78,557+2⁹=37·2137. The orders are 36 and 1068, so any L<1068 must be a multiple of 36. The conventional 36 cover works, and all seven primes have private addresses among primes of order dividing 36. The optional 109 only duplicates coverage.
+
+The modular 4×9 address chart survives as a precise comparison with binary Rule 90 and ternary within-rail differencing. Those operators are loss diagnostics and not proofs of least multiplier. For the five smaller candidates the analogue is to find rare signed witnesses, factor them, and keep several order alternatives if necessary. The [existing lower-period obstructions](https://github.com/eliottcassidy2000/math/blob/main/research/sierpinski_five_candidates_period_gcd_barrier_20261213.md) do not exclude all finite covers or unconditionally produce a prime witness.

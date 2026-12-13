@@ -1,0 +1,3 @@
+# Finite ordered response is impossible in a negative witness
+
+[General finite-profile theorem](https://github.com/eliottcassidy2000/math/blob/ddbbf16383be7a7242bdc016b0337f910a8b93a7/research/gauss_erdos592_finite_directed_profiles_arbitrary_equality_20261213.md) excludes any marked two-factor triangle-free negative example with a finite ordered off-diagonal response family on either factor. The diagonal responses may be infinite and different for every vertex. The proper mark is left/right incidence, not equality. Full red order type is assembled in the actual coefficient order. The unrestricted triangle relation remains open: there is no argument that an arbitrary negative graph has a full-type projection with finite profiles.

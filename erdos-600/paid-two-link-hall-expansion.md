@@ -1,0 +1,3 @@
+# First-gap route: paid two-link graft
+
+[Full proof and exact replay](https://github.com/eliottcassidy2000/math/blob/6106a32c832299bf3708eb19d177033bf10524ef/research/erdos600-two-link-paid-graft-hall-expansion.md). In a cap-one extremizer with first adjacent gap g, every ordered edge gives two disjoint matchings after removing the unique common triangle. The pair-contact bipartite graph must satisfy 2|S|≤3|N(S)|+g+3 for every donor subset, even if one endpoint had several old witnesses. The bound follows by a same-order graft at cap two. The full remaining expansion case is open; this does not resolve either Erdős #600 limit.

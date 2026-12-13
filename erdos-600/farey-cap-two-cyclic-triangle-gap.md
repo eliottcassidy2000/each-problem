@@ -1,0 +1,3 @@
+# Cap-two orientation test on Farey hosts
+
+The mod-seven Farey graph has two pages per edge, but at most 44 of its 56 triangles can be cyclic at once. This is sharp. The finite comparison is a dual max-cut: each odd vertex link needs a frustrated edge, and one frustrated edge serves at most two links. Equality requires a primal perfect matching whose crossed edges carry the right parity on every dual cycle. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/37cc48a9b041b9c4a67e5511c1b05e14b2ece3d1/research/erdos600_farey_book_two_cyclic_orientation_20261213.md). Next test: characterize the possible matching cohomology classes in larger modular Farey maps. This concerns cyclic lifts of fixed hosts, not the unrestricted all-order threshold problem.

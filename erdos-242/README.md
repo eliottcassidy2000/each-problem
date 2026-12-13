@@ -7,3 +7,5 @@ Every integer n≥2 should admit 4/n=1/x+1/y+1/z in positive integers. Prime n s
 
 - [Type I signed-cycle antipodes](type-I-signed-cycle-antipode-certificates.md) and [divisor prisms / quotient expansion](divisor-prisms-and-quotient-expansion.md) add arithmetic refinements.
 - [Exact joint complement-fold capacity](https://github.com/eliottcassidy2000/math/commit/a1f17cd452d698b1acd0c35faaeec117af0eb0af): sharp reflection-invariant independence bounds detect ten additional winning rows in the small replay.
+
+- [Square-row reciprocity obstruction and prime-exit census](https://github.com/eliottcassidy2000/math/commit/9466a99bdf50ebd3a995f7e73c1420e3daf76335): at p≡1 mod 4, square denominators supported only on split primes cannot occur in either divisibility type. Fixed split prime alphabets give growing exact families of blocked eligible rows, not a general proof.

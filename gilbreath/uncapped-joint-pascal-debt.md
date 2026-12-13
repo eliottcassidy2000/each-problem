@@ -1,0 +1,5 @@
+# Gilbreath: joint Pascal debt from marked wall observations
+
+Without a uniform height cap, prescribing a numerical wall gives a sharp all-sum Pascal upper envelope and an exact first gap below it. A saturated cell forbids all strict subtraction edges in its inverse cone. The union of those cones can be removed before computing the sharp conditional gap for a nonnegative objective on the remaining cells. Independent feasible coordinates cannot be glued: (1,0,3) and (1,2,3) have the same wall parity and same terminal top value but walls (1,1,2) and (1,1,0).
+
+The finite integer theorem does not establish saturation, or rule out late wall failure, on the actual prime tape. [Proof and checks](https://github.com/eliottcassidy2000/math/blob/b205214757ae23175aa2a60720086e5758fd86cc/research/gilbreath_uncapped_wall_blocks_pascal_debt_erdos_20261213.md).

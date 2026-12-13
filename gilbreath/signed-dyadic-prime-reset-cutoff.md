@@ -1,0 +1,3 @@
+# Exact prime-wheel cutoff for one even-phase reset family
+
+The signed-dyadic first-row lifts are fully admissible exactly at lengths 1–32 and 34, with one sign word at 34. Beyond the fixed five-prime wheel, an affine drift on multiplicative-order strands introduces a growing obstruction. Actual consecutive-prime packets in this family cannot be longer than 34; no occurrence at 34 or connection to the fixed wall is proved. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/810556a2d3dba79f074942686c3a856ddce651e5/research/gilbreath_signed_dyadic_finite_length_erdos_20261213.md).

@@ -1,0 +1,5 @@
+# Erdős–Straus: scale-one Paley rectangle contacts
+
+The target is 4/n as a sum of three positive unit fractions for all n≥2. The scale-one Type II chart is p=4uv−(u+v)/t. A marked divisor t of (q+1)/4 on a prime q≡3 mod 4 gives one contact p≡−1/(4t²) mod q. All contacts lie on one side of the Paley tournament and are distinct. Averaging the contact degree and applying the arithmetic large sieve gives an exp(−c√log X) saving in the count of missed primes for this narrow chart; it does not settle the exceptional set. [Proof](https://github.com/eliottcassidy2000/math/commit/0665ed1b4b0c8729ea87737ff163bcfb59b313c3).
+
+A separate exact replay verifies all odd primes below ten million using h in {1,2,3,5}; h in {1,2} misses exactly 3361, 7681 and 31081 there. [Finite replay](https://github.com/eliottcassidy2000/math/commit/a43a48a104d8296ed2f9eb26aefda3654344234d). Next pointwise test: find a first prime that fails the four scales, or derive arithmetic restrictions on failure of both scales 1 and 2.

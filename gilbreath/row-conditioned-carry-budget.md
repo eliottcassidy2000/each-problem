@@ -7,3 +7,5 @@
 **Next falsifiable test:** bound the height of, or cancellation among, the actual named wall comparisons. This is not supplied by a carry support count and an arbitrary high odd value can pass a mod-four test.
 
 [Proof and exact marked-row formula](https://github.com/eliottcassidy2000/math/commit/cd6de733e34ce7a32134e33561821603ed9c5c25).
+
+**Mod eight:** [The mask code](https://github.com/eliottcassidy2000/math/commit/78ccb19cf8b83c2b7463edf5dae85452fed31f17) precisely glues all off-wall XOR tests, with exact distance 2^(m−1). This controls admissible masks but does not supply the signed integer comparison values needed for the apex.

@@ -6,3 +6,4 @@ Every integer n≥2 should admit 4/n=1/x+1/y+1/z in positive integers. Prime n s
 - [Type II divisor-box expansion](https://github.com/eliottcassidy2000/math/commit/c9b6656d576fd35acde38c58a37d826131453178) and [safe-prime antipodal cycle](https://github.com/eliottcassidy2000/math/commit/a8736dde10628e0a7abd9dce588d81c7e97971e3) give complementary row criteria.
 
 - [Type I signed-cycle antipodes](type-I-signed-cycle-antipode-certificates.md) and [divisor prisms / quotient expansion](divisor-prisms-and-quotient-expansion.md) add arithmetic refinements.
+- [Exact joint complement-fold capacity](https://github.com/eliottcassidy2000/math/commit/a1f17cd452d698b1acd0c35faaeec117af0eb0af): sharp reflection-invariant independence bounds detect ten additional winning rows in the small replay.

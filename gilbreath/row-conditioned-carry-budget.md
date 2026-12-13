@@ -1,0 +1,9 @@
+# Marked-row carry budget
+
+**Target:** bound the actual anchored odd apex, not merely recover it modulo a large power of two.
+
+**Proved:** the dyadic comparison valuations have row center bit length minus popcount up to O(1). The bulk variance 3m/4 disintegrates as m/4 between centers plus m/2 within ordinary rows. The mixed-parent gate keeps only the wall in an unscaled raw-prime-gap cone modulo four.
+
+**Next falsifiable test:** bound the height of, or cancellation among, the actual named wall comparisons. This is not supplied by a carry support count and an arbitrary high odd value can pass a mod-four test.
+
+[Proof and exact marked-row formula](https://github.com/eliottcassidy2000/math/commit/cd6de733e34ce7a32134e33561821603ed9c5c25).

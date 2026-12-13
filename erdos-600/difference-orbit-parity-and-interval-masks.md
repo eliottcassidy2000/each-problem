@@ -1,0 +1,5 @@
+# Difference-orbit parity and sharp interval completions
+
+**Restricted result.** In the marked three-shore model for [Erdős #600](https://www.erdosproblems.com/600), let G have odd order m and let the symmetric omission mask have odd size s and maximum outside convolution H. In any tournament completion a kept arc has at least m−s+H+1 directed pages. The two opposite difference classes average s mixed pages, yet each orbit total is even, forcing the extra page even at a difference maximizing the marked book.
+
+Alternating Cayley signs attain the bound for cyclic intervals. An exact replay finds an attaining Cayley completion for all 131,054 symmetric masks at odd cyclic orders through 33. The all-order sign discrepancy problem remains open. An all-arc lower bound m and a sharp interval subrange are also covered in the [proof and replay](https://github.com/eliottcassidy2000/math/commit/2c572bc1b7df8100830c42855f89c719a1ad79ea). These are not claims about the unrestricted fixed-book-size gap.

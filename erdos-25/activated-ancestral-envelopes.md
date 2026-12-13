@@ -1,0 +1,5 @@
+# Fractional ancestral-cover density criterion
+
+**Restricted result.** Synthetic coarse CRT envelopes of finite reciprocal price and arbitrarily small Haar overhang suffice for natural and logarithmic density. This requires no private tags: there is a translated antichain of shared-tag semiprime moduli with divergent reciprocal sum covered by sparse coarser envelopes. Thinning original rules alone cannot yield that envelope by deleting contained cylinders.
+
+**Remaining step.** The common natural/log criterion cannot solve the unrestricted problem, since natural density can fail even for sets of multiples. The logarithmic-specific version isolates one marked premature representative per late-modulus cover cylinder. Control its total harmonic charge or find another late-hit bound. [Proof and separation](https://github.com/eliottcassidy2000/math/blob/616e98543d62c5e23a4724a2be9c60e877dd4600/research/ramanujan_erdos25_fractional_activated_ancestor_envelopes_20261213.md) · [Reusable mechanism](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/erdos25-activated-ancestral-envelopes.md).

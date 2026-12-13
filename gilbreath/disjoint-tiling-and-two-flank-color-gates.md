@@ -1,0 +1,7 @@
+# Disjoint tiling and the two-flank color gate
+
+**Disproved:** all actual prime orange cells can be covered by disjoint full input stairs entirely in x≥3t, x>0. At (21,7) and (24,8) two orange cells have overlapping input spans; the required single apex is at least as deep and as far left as (21,11). In fact the first failing prefix ends at top index 29. **Still open:** whether the *orange cells themselves* obey x≥3t and whether the left edge is binary forever. This obstruction does not disprove either.
+
+For a top cut, certifying every crossing cell binary requires only the two exposed flank comparisons per depth after the first crossing cell is checked. Split orange into exact 2 and ≥3: a 2 can survive against a neighboring 1; ≥3 always vetoes. Raw fixed residues do not determine this distinction; even parity with independently folded mod 3 and mod 5 aliases 2 and 8. Test new wall arguments against the exact two-flank gate before claiming a global cover. If keeping the slope, the finite obstruction forces a change of shape or permission to overlap, not a larger census.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/741ffd1cedee66b37fb06597d64047110ddb6daf/research/ramanujan_gilbreath_disjoint_hulls_cut_colors_and_wedge_phase_20261213.md) · [Reusable structure](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/disjoint-causal-hulls-and-signed-precision.md)

@@ -1,0 +1,5 @@
+# Shell-balanced rejection on a relaxed Lucas cap band
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/ce273bb741f393a34de07cfe353c78bb44333e23/research/ramanujan_lucas_fair_rejection_spare_marks_krawtchouk_20261213.md) · [Weighted interval counts](https://github.com/eliottcassidy2000/math/commit/b78279303fd63606c42b7957e9115c407cd5706b) · [Known cold-slot certificate](https://github.com/eliottcassidy2000/math/commit/289b615270ae0f68b1feeaab53ae21044e2f806a).
+
+With independent unknown-bias marks and an observer that reads the whole band and either returns the apex or rejects, the smaller output class in each total-weight layer gives the exact acceptance budget. A spare mark breaks both symmetric exceptions; additional spares have an exact Krawtchouk rejection law for XOR. This is useful as a stress test for marked compression, but says nothing about the distribution of actual prime-derived caps. The next Gilbreath test is to force an exact cold witness (or interval cancellations) from the integer prime cone, not replace it by a probabilistic claim about synthetic independent marks. This is also not an online AMM deadline extractor.

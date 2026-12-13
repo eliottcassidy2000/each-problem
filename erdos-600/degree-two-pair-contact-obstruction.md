@@ -1,0 +1,3 @@
+# The degree-two pair-contact graph must concentrate in sealed quadrangles
+
+When the pair-contact graph across a central edge has maximum degree two, move successive donor pairs in groups of two and delete only their shared middle recipient, skipping a separator. This gives g≥m/10+r−3, where m counts pair-vertices outside quadrangles and r counts quadrangles with a split eligible donor. Even perfect Hall expansion on long cycles does not avoid this gain. This is a new conditional restriction on cap-one extremizers, not an unrestricted all-order result. [Proof on math/main](https://github.com/eliottcassidy2000/math/blob/4bc940cf989e677dad6a0f71942af9b70dc98052/research/erdos600_degree_two_pair_contacts_except_sealed_quadrangles_20261213.md).

@@ -8,9 +8,7 @@ Let 1<=p,q<=a be center type sizes. Allow x=1,2 with max(1,p+q-a)<=x<=min(2,p,q)
     p m_p <= sum_(q,x) x e_pqx <= 2p m_p    for each p,
     q n_q <= sum_(p,x) x e_pqx <= 2q n_q    for each q.
 
-Maximize sum p m_p + sum q n_q + sum e_pqx. Its value L(a,b,c) is an upper bound by reading any physical chart. The lower inequalities count the first page on each center spoke; the upper count the second. Crucially, *every rational feasible allocation can be realized exactly after a common integer dilation*, without creating spurious pages. In particular
-`M(a,b,c)=L(a,b,c)+O_a(1)`
-uniformly over positive integers b,c, not just at fixed asymptotic ratio.
+Maximize sum p m_p + sum q n_q + sum e_pqx. Its value L(a,b,c) is an upper bound by reading any physical chart. The lower inequalities count the first page on each center spoke; the upper count the second. The aggregate LP is only an upper bound. The exact leading value, with a uniform bounded rounding error, comes from the local-menu LP below.
 
 ## The exact LP: use local menus on each shore
 

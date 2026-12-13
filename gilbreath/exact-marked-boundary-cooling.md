@@ -1,0 +1,3 @@
+# Exact cooling budgets for finite strips
+
+The hot-state graph precisely prices how many input ones a marked binary boundary must supply. Four columns with heights initially at most 5 require exactly 16 ones; at cap 10, exactly 36. No actual prime strip is claimed to satisfy the input promise beyond a verified binary window. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/3a5dad589ddebe1eb9cbbcfd3ede55a9fcc537d9/research/gilbreath_exact_binary_boundary_cooling_budgets_erdos_20261213.md).

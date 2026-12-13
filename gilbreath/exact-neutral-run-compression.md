@@ -1,0 +1,3 @@
+# Exact neutral-run compression
+
+An uninterrupted zero boundary may be compressed without changing a finite strip's state. At cap 5 and width 4 the optimal universal representative bound is 12, sharpened from a sufficient 42. Width three has exact bound 2H+1 at every cap H≥2. This concerns existing runs and neither proves they occur nor certifies a binary prime wall. [Proof](https://github.com/eliottcassidy2000/math/blob/833fa152317efb07ce17a93719b889581cc4745b/research/gilbreath_exact_neutral_clock_erdos_20261213.md).

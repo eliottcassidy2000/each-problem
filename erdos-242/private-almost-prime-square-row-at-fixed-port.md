@@ -1,0 +1,3 @@
+# Private positive square-denominator exits
+
+Every frozen odd prime q has infinitely many private almost-prime exits p with p+q a square and x=(p+q)/4 giving a positive unit-fraction row for 4/p. The prescription fixes 4d≡−1 mod q, forces d|x² and uses complementary divisors p²d and x²/d. Iwaniec supplies infinitely many almost-prime exits. This is not a result for prescribed p or infinitely many prime exits. [Proof and relay audit](https://github.com/eliottcassidy2000/math/blob/d169b84e15863686dc8d30bcf86e925de71afdd7/research/erdos_straus_fixed_port_private_almost_prime_solvable_rows_20261213.md).

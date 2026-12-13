@@ -1,0 +1,3 @@
+# Cap-one equality and a genuine extremizer repair barrier
+
+The point-triangle incidence deficit proves F₁(n)≤n(n+3)/6, with equality precisely at positive orders 3,9,15,27. The completed Petersen host attains 45 at order 15 and the known 48-edge repair therefore gives a genuine finite gap of at least three. The unique 27-line graph attains 135 and admits no improvement that deletes at most four edges; copying the maximal fifteen patch into its c-line core would consume at least six boundary deletions. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a44fa709bbae3ae9374bd6dc31eb809a8ce1ec69/research/erdos600-cap-one-equality-orders-and-schlafli-repair-obstruction.md). These exact finite statements do not settle either original #600 asymptotic question.

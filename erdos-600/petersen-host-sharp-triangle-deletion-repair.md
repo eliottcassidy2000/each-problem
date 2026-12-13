@@ -1,0 +1,3 @@
+# Sharp single-triangle repair in the completed Petersen host
+
+The completed Petersen determinant graph at order 15 has 45 edges at cap one and admits no addition at cap two with all old edges retained. If the three edges of any one triangle are deleted, exactly six old nonedges can be inserted, and both possible triangle types attain 48 final edges. Each insertion must touch a vertex of the deleted triangle and uses two surviving old spokes there. The proof is for this host and repair class, not for arbitrary extremizers or either limit of #600. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/476bf7d1958231c3e15617e07d69ecbea5ddb760/research/petersen-sheet-sections-and-sharp-triangle-repair.md).

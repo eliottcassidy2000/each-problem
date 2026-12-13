@@ -1,0 +1,3 @@
+# Erdős #25: one-sided fractional compatible-gcd charges
+
+Logarithmic density follows if one unit of each pair's gcd charge can be split between its endpoints with uniformly bounded per-rule label budget. Density is natural as well when the physical moduli have counting function o(X). High-degree centers can pay only two labels while having arbitrarily many actual compatible gcds. The fixed hit-mass optimization is a weighted fractional vertex cover on each marked face. The unrestricted price bound remains open. [Proof and barrier](https://github.com/eliottcassidy2000/math/blob/0f80b4d2bc7a0303b473a8183d5d6d41e272e94f/05-knowledge/results/erdos25_fractional_one_sided_gcd_charging_erdos_20261213.md).

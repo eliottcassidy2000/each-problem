@@ -1,0 +1,3 @@
+# Double-cover bound for weighted Catalan chart loss
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a7920a0575fd9291912a399c430d35f1f99455d2/research/erdos600_catalan_double_cover_weighted_triangle_free_20261213.md). Every d-regular shore graph loses at least d·ell(2W)/2 under prescribed normalized total residue W. For each even degree this is exact on a triangle-free family built by a one-vertex deletion and matching its former neighbors. The result concerns the marked one-page chart model, not unrestricted Erdős #600.

@@ -1,0 +1,3 @@
+# Bipartite heavy shores and exact pin elimination
+
+After fixing colors on edges with three or more triangle pages, unit propagation is a complete extension test: uncolored edges occur at most twice, and alternating paths with a single odd-cycle break finish every consistent residual. If heavy components are bipartite and no same-shore ambient triangle has two rims, taking heavy edges blue always passes. This proves #151 in that class and its independent blow-ups. A noncomplete connected heavy graph with no peelable edge is supplied. The unrestricted conjecture is open. [Proof and next obstruction](https://github.com/eliottcassidy2000/math/blob/a07b6a818ec249584bbc01a8210b4332886d3896/research/erdos151_bipartite_heavy_shores_and_exact_pin_elimination_20261213.md).

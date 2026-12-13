@@ -1,6 +1,6 @@
 # A power-residue filter for the large primes needed to cover 21,181
 
-**Restricted result.** If 21,181 has a finite covering set of prime divisors of 21181·2^n+1, that set contains at least **93,423,112,563,824,951,812** distinct primes congruent to 1 modulo 2·9,587,737³. Its largest prime is therefore at least **164,676,893,403,660,496,364,375,001,524,097,553,280,073** (over 1.64×10^41). This neither forbids finite covers of every size nor eliminates 21,181. It refines the [depth-three product argument](https://github.com/eliottcassidy2000/math/commit/b3209eab7109f99c41ec290c130129d1a22519e8) by keeping a power condition in the fixed exponent coordinates. It also strengthens the [first-digit size sieve](https://github.com/eliottcassidy2000/math/commit/579691da2a72380244a897e318653e9a87490904) as a separate calculation.
+**Restricted result.** If 21,181 has a finite covering set of prime divisors of 21181·2^n+1, that set contains at least **93,423,112,563,824,951,812** distinct primes congruent to 1 modulo 2·9,587,737³. Its largest prime is therefore at least **164,676,893,403,660,496,364,375,001,524,097,553,280,073** (over 1.64×10^41) from spacing alone, and **over 1.58×10^42** after the final small-prime sieve. This neither forbids finite covers of every size nor eliminates 21,181. It refines the [depth-three product argument](https://github.com/eliottcassidy2000/math/commit/b3209eab7109f99c41ec290c130129d1a22519e8) by keeping a power condition in the fixed exponent coordinates. It also strengthens the [first-digit size sieve](https://github.com/eliottcassidy2000/math/commit/579691da2a72380244a897e318653e9a87490904) as a separate calculation.
 
 ## Fixing the other digits imposes a power condition
 
@@ -48,3 +48,25 @@ console.log([C.toString(),low.toString()]);
 ```
 
 [The Filaseta–Finch–Kozek variant of Erdős #1113](https://conjectures.io/problems/erdos1113-erdos-1113-variants-filaseta-finch-kozek) is the separate step about the *existence* of finite covers for non-perfect-power Sierpiński numbers outside the specified exceptional progressions. The quantitative obstruction above would be relevant to that variant only with a way to exclude arbitrarily deep orders, not merely shallow budgets.
+
+## Size refinement at depth three and above
+
+All C counted deep primes are again subject to the quadratic cut and can be written q=2ℓ³t+1. The quadratic cut is periodic in t modulo W₀=42,362, with exactly R₀=20,764 accepted classes by CRT; the map t↦q is bijective onto the odd residues modulo 84,724. Add trial division by the 45 odd primes up to 211 other than 59. These moduli are coprime to W₀ and to 2ℓ³. For each accepted class and each subset of these primes, the corresponding divisibility conditions select one CRT class with modulus W₀ times the product of that subset. In a finite initial interval the error of counting one CRT class from its density is less than one. Inclusion–exclusion therefore gives the upper bound
+
+    ρT + R₀·2^45, where ρ=(R₀/W₀)·product (1−1/p).
+
+Every actual covering prime must pass this filter, since the smallest candidate q already exceeds 211. Exact rational arithmetic gives at most C−1 available slots up to T=898,930,771,507,973,746,898. Consequently some covering prime must be at least **1,584,545,010,055,786,504,418,372,141,018,555,749,422,295 (>1.58×10^42)**. This improves even the [concurrent depth-three interval-sieve bound](https://github.com/eliottcassidy2000/math/commit/b3209eab7109f99c41ec290c130129d1a22519e8) of about 1.06×10^42, by combining the larger mandatory population with its power-residue filter. It makes no assertion that the last survivor or any particular slot is prime.
+
+```js
+const ell=9587737n,C=93423112563824951812n;
+function prime(p){for(let j=2n;j*j<=p;j++)if(p%j===0n)return false;return p>1n;}
+const Q=[];for(let p=3n;p<=211n;p+=2n)if(p!==59n&&prime(p))Q.push(p);
+if(Q.length!==45)throw Error('wheel');
+let a=20764n,b=42362n;
+for(const p of Q){a*=p-1n;b*=p;}
+const err=20764n*(1n<<45n);
+const T=(C-err-1n)*b/a;
+const low=(T+1n)*2n*ell**3n+1n;
+if(T!==898930771507973746898n||low!==1584545010055786504418372141018555749422295n)throw Error('size');
+console.log(low.toString());
+```

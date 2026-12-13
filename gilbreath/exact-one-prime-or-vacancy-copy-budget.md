@@ -1,0 +1,3 @@
+# Exact one-prime OR bonus and tied-switch cost
+
+[Proof and finite check](https://github.com/eliottcassidy2000/math/blob/bdd80459db0021bbb4efcd629114b9c6e34588ca/research/gilbreath_one_prime_or_vacancy_tournament_budget_20261213.md). The cost of a vacancy subcube cover is the polarity maximum in each coordinate. A common-admissible unit OR bonus needs a disjoint cover, and saturated singleton ownership creates a regular tournament whose cyclic triples obstruct the half-budget. For four, five and six logical bits the minimum maximum copy counts are 2, 3 and 4. This applies to unbounded-gap one-cut switch programming, not to prime realizability or unrestricted Gilbreath.

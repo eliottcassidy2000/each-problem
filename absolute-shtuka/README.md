@@ -6,5 +6,7 @@ Carry one Tate extension, its marked discriminant thickness, good Frobenius, and
 
 ## Next proof test
 
-undefined
+Run the [five-vertex moving-cut comparison](https://github.com/eliottcassidy2000/math/commit/4d28cfed2b3350099ea3593c6902f6ef3ed892ae) with the marked order and first nonzero carry stored separately. Record three independent outcomes at each precision: whether the residue read is injective, whether the chosen marked section lifts under the prescribed transport, and how the local different grows. Use the [known height-versus-different counterexample](https://github.com/eliottcassidy2000/math/blob/29f26f3054a554244bf62fb62f892ceef814b5a4/research/heraclitus_moving_path_cut_different_versus_weil_height_20261212.md) as a negative control before attempting another chart.
+
+The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/blob/f2e67c7296f43b1b863b0cfab1ee3095b27ed976/research/marked_path_deck_single_field_read_20261213.md) is a positive control for residue injectivity, not for integral section existence or height. Compare the local-versus-global budgeting in [Arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf) and [Adelic comparison for tensors and Hodge filtrations](https://github.com/openai/math/blob/main/preprints/Adelic-comparison-for-tensors-and-Hodge-filtrations-December-11-2026/paper.pdf) without assuming a comparison theorem for this moving cut.
 

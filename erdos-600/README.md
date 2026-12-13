@@ -28,3 +28,5 @@ The [same-order half-gain repair](https://github.com/eliottcassidy2000/math/comm
 The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071fd34e52f9cb722a069a6b2785331284ab8c1) gives a different target: bounded-gap extremizers must have a bounded cover of all low-positive-codegree missing edges. Neither this nor the host constructions settle an all-order limit.
 
 - [One-join Hall criterion and sharp repair obstructions](unique-witness-capacity.md)
+
+- [Exact parity test for cyclic tournament lifts](oriented-repair-parity-obstruction.md): an odd signed constraint cycle blocks one of five simultaneous book-safe insertions; the gap scales in connected hosts.

@@ -1,0 +1,3 @@
+# Shared Catalan chart deletion and a regular parity gap
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/fe0f26063491f6523f6920886f69af0a8eb72d2b/research/erdos600_flexible_loose_chart_deletion_and_parity_20261213.md). With enough width flexibility, the exact minimum number of loose charts is a deletion problem: the modulus and the shore imbalances of retained bipartite components must have gcd dividing the desired total residue. With d-regularity and d-edge connectivity, odd d forces d loose charts, while even d admits examples attaining d/2. This does not price the sum of chart defects or prove the unrestricted Erdős #600 conjecture.

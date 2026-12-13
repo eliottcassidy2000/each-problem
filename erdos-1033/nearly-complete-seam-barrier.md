@@ -1,0 +1,5 @@
+# Near-complete seams cannot beat the classical slope
+
+[Elementary proof](https://github.com/eliottcassidy2000/math/blob/f06c8fb76672afe2469dfebb922639f69e0c8a21/research/fermat_erdos1033_nearly_complete_seam_barrier_20261213.md). Every super-Mantel graph admitting a nontrivial marked cut with at most n/5000 opposite non-neighbors per vertex has a triangle of degree sum above 2(√3−1)n. Near equality the smaller side is independent; the larger side has size n/√3+o(n) and internal degree variance o(n²). Near the optimal split the bound charges a *positive* linear penalty for missing cross incidences, after accounting for their replacement by internal edges.
+
+The matrix read is the named incidence Gram matrix: entries of XXᵀ count common opposite pages. This does not preserve the XOR constraints of [cyclic repair](../erdos-600/oriented-repair-parity-obstruction.md). The result is a restriction, not an unrestricted proof. The next target is the exceptional set of rows/columns whose missing degrees exceed the pointwise bound.

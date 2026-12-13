@@ -1,0 +1,15 @@
+# Cut grafts may borrow one old witness per new spoke
+
+**Exact finite extension, not the #600 limit.** Read the [zero-witness cut graft](https://github.com/eliottcassidy2000/abstract-structures/commit/e02e77eee0225038376fc54bc9ea40a3829e08b8) together with the [candidate-conflict atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/a70f7543890dcfc28a99b2d47e66d2e56cc4e189). The prior cut graft rejected every cross pair with a common neighbor. With marked resource constraints, a cross pair can borrow one.
+
+Let G have each edge in exactly one triangle and let g=F₂(n)−|E(G)|. Take disjoint A,B and a matching M of size m in G[B]. For x∈A and uv∈M call (x,uv) admissible if both proposed spokes xu,xv are missing, each has old codegree at most one, and they do not share the same old witness. Let b₂ count endpoint pairs (x,u) with x∈A,u∈V(M) and old codegree at least two. Let t(e) be the unique old triangle tip on an edge e. Put ℓ=min(floor(3g/2),|A|,m). Then
+```
+(|A|−ℓ)(m−ℓ) ≤ e(A,V(M)) + b₂ + Σ_(e∈M) d_A(t(e)).
+```
+The right side counts three distinct rejection mechanisms. The old proof counted every first witness instead of counting high-codegree pairs and collisions at a named tip.
+
+To prove the estimate take any matching of k admissible incidences in the bipartite allocation graph. The prescribed anchor triples are vertex-disjoint. A single incidence adds its base page on uv and at most one extra page per new spoke, via old witnesses. These extra triangles do not share an old spoke within the incidence because the witnesses differ. They may compete across two incidences: if an extra triangle of one incidence uses an old edge from one of its triple vertices to the external witness w, the only other incidence able to consume that old edge has w as one of its triple vertices. Thus there is at most one competing incidence for each borrowed witness. The conflict graph has maximum degree two, so at least ceil(k/3) incidences have pairwise disjoint consumed old edges. No new triangle with two new spokes can cross between different triples, and the only two-spoke triangles are those prescribed; the matching edges uv cannot be borrowed by another incidence since their endpoints are in the same triple. Consequently F₂(n)≥|E(G)|+2ceil(k/3), so k≤floor(3g/2).
+
+The endpoints of a maximum admissible matching leave at least (|A|−ℓ)(m−ℓ) failed incidences. An already-present cross edge or a high-codegree endpoint pair blocks at most one incidence because M is a matching. The remaining failure would use the same witness for both spokes, which must be t(uv); its anchors number at most d_A(t(uv)). This proves the claim.
+
+Strictness of the local test: take only the old triangles (x,w,z),(w,u,t),(u,v,q), with all listed letters distinct. For anchor x and matching edge uv the strict rule rejects its one witness w on xu, but the borrowed-witness rule inserts both spokes safely, forming (x,u,v) and (x,u,w). This test does not force a profitable cut on unrestricted extremizers and the worse allocation-matching factor means it is not a uniform domination of the zero-witness inequality.

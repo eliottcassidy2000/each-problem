@@ -1,0 +1,3 @@
+# Partial #600: three-center reciprocal charges
+
+For shores (3,b,c), b≤c, the local cap-two optimum is within an absolute additive constant of min(6b+2c,9b+c,15b). The balanced 8b bound is attained precisely at positive multiples of three starting at six, with two-subset types and regular unlike-type contacts. The exact c≥3b segment overlaps the [thick near-saturation result](thick-fibre-near-saturation.md); the new part is the sharp leading low-ratio line and balanced rigidity. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/0f441549c009558e28638d48260ec462c188cb3a/research/erdos600-three-center-fibre-reciprocal-charges.md). The fixed-mass allocation in a dense extremizer remains open.

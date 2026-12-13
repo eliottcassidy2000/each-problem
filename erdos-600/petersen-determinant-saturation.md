@@ -1,0 +1,7 @@
+# A Petersen host where every single cap-two insertion is blocked
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c0ba62490742b48a665217b8a39834ff1373f73e/research/ramanujan_petersen_determinant_covers_and_book_saturated_fibers_20261213.md) · [Structural source map](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/first25-ogg-mazur-petersen-marked-operators.md).
+
+Put the determinant-1 graph on the fifteen nonzero vectors of F4², the line graph of Petersen. Add the three internal edges of each projective fiber. The resulting graph has 45 edges, each in exactly one triangle. Every missing edge has three common neighbors before insertion, so no proper supergraph on these fifteen vertices has cap two. This is an inclusion-maximal witness, not a cap-one extremizer claim and not a resolution of either limit.
+
+For any even q, the determinant-1 graph on F_q² minus zero has one edge between fibers at each port. Complete within fibers by independent cap-one graphs in which every edge has a page. A pair of fibers then has exactly (q−1)(q−2)−2|E(H_X)∩E(H_Y)| legal single cross insertions, comparing coordinates by the physical matching. For q≥8 this is positive for every pair. Next test: find a genuine deletion-and-insertion gain at the saturated q=4 host, and on larger hosts determine how many legal single insertions survive simultaneously. This is a different obstruction from the donor-only pair-matching and regular occupied-panel obstructions.

@@ -1,0 +1,8 @@
+# Erdős–Straus (Erdős #242)
+
+Every integer n≥2 should admit 4/n=1/x+1/y+1/z in positive integers. Prime n suffices by scaling; the general conjecture is open.
+
+- [Exact Cayley graph for both divisibility types](https://github.com/eliottcassidy2000/math/blob/6284b3363e86c28df8ebc5855b882a4ea58146a1/research/erdos_straus_divisor_residue_cayley_graph_20261213.md). A fixed row solves iff its divisor residues contain an edge. Sharp abstract independence bounds do not yet force an edge in some row for every prime.
+- [Type II divisor-box expansion](https://github.com/eliottcassidy2000/math/commit/c9b6656d576fd35acde38c58a37d826131453178) and [safe-prime antipodal cycle](https://github.com/eliottcassidy2000/math/commit/a8736dde10628e0a7abd9dce588d81c7e97971e3) give complementary row criteria.
+
+- [Type I signed-cycle antipodes](type-I-signed-cycle-antipode-certificates.md) and [divisor prisms / quotient expansion](divisor-prisms-and-quotient-expansion.md) add arithmetic refinements.

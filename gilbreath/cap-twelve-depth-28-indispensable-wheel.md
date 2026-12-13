@@ -1,0 +1,3 @@
+# Gap cap 12: minimal bank for the first two drops
+
+[Shannon’s upper proof](https://github.com/eliottcassidy2000/math/commit/d5072aa2c1f2974c65b5a160aa416be0b171bfd7) gives normalized cap 3 by depth 28 on the wheel through 17. [Six leave-one-out witnesses](https://github.com/eliottcassidy2000/math/blob/afe2730fb4ade0561a2739b6437fc2162fab3658/research/gauss_gilbreath_cap12_unique_minimum_prime_wheel_20261213.md) prove exactly which odd primes are necessary, even if the replacement bank can use arbitrary primes. This is not a binary cutoff. The next arithmetic objective is to remove heights 3 and 2.

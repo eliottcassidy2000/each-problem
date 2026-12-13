@@ -1,0 +1,3 @@
+# An exact Rule 90 shadow for 78,557
+
+The period-36 cover and five smaller candidates admit an optimal shared two-bit XOR encoding for the coverage zero test at time zero. All six have transient two and period 28. The number 5,090,410,167, with one guard removed, does not cover the bank but agrees with 78,557 after just one step. Keeping four two-bit positional parities restores the two-step representation. This concerns the bank, not global leastness. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1d7f2f2a69af73169dbffe4a9a0c2450ff384133/research/petersen_physical_cycles_pollock_ternary_and_rule90_loss_20261213.md#3-rule-90-has-an-exact-78557-cover-shadow).

@@ -1,0 +1,21 @@
+# Erdős #600: single-spoke cover removes the low-contact donor obstruction
+
+**First adjacent book cap only. Neither limit is settled.** Start from the [marked-witness atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/a70f7543890dcfc28a99b2d47e66d2e56cc4e189/abstract-concepts/candidate-conflicts-prism-and-lost-witness-marks.md), the [exact two-link graft](https://github.com/eliottcassidy2000/math/blob/6106a32c832299bf3708eb19d177033bf10524ef/research/erdos600-two-link-paid-graft-hall-expansion.md), and the follow-ups on [sealed quadrangles](https://github.com/eliottcassidy2000/math/commit/4bc940cf989e677dad6a0f71942af9b70dc98052) and [parallel bundles](https://github.com/eliottcassidy2000/each-problem/commit/57d06cbea64d0a0111cad8d6bc639a3292ff390e). The missing move: insert one donor spoke and use a recipient contact as its first triangle, rather than requiring the donor-partner triangle.
+
+**Theorem.** Let G be cap-one extremal on n vertices, g=F₂(n)−F₁(n) in cap notation, and x,w any ordered old edge. Delete its unique central triangle hypothetically and form the two remaining link matchings A at x and B at w. Call a B-pair low if it contacts at most two A-pairs (including zero). If b counts the low B-pairs, then
+```
+4b ≤ 35(g+3).
+```
+No degree bound is required on the receiving shore or on the other donor pairs. In particular every bounded-gap extremizer has only boundedly many low pairs at *every* ordered old edge. The previously sealed quadrangles and neutral parallel bundles cannot accumulate, even in a host containing many high-contact pairs.
+
+## Three repairs
+
+Write h=g+3. Each repair pays the same central cost of three, but is performed on its own copy of the original graph. Every other old edge retains its original page unless its entire old triangle is purchased and deleted.
+
+1. For each nonisolated low donor choose one of its endpoints with a nonempty A-neighborhood. This representative touches one or two actual A endpoints because each pair panel is a matching. Greedily pack a maximal collection of representatives with disjoint actual A-neighborhoods. After deleting the central triangle, add the x-spoke of each representative in the packing and no other edges. There is no donor-partner triangle, as every donor provides at most one endpoint, and the w-link has no edges between different donor pairs. Every new spoke has one or two pages on its marked A-neighbors. Each old x-spoke gains at most one page by disjointness; any other old edge gains at most one new triangle, necessarily through x. Thus the packing size k is at most h. Let U be the A-pairs containing the marked neighbors of the selected representatives. Then |U|≤2k≤2h, and maximality shows every nonisolated low donor contacts U.
+2. Let V be the set of all A-pairs outside U contacted by nonisolated low donors. Pay for U. For each v in V move both spokes of one contacting low donor. Such a donor has at most one contact outside U: it meets U and has at most two contacts in total. Distinct v therefore use distinct donors, and the remaining contact graph is a matching on pair nodes, hence on actual endpoints. The gain is at least 2|V|−3|U|−3, so |V|≤(h+3|U|)/2. This step can also take all nonisolated low donors whose contacts are entirely inside U; not counting them simplifies the bound.
+3. Pay for U∪V and move both spokes of all low donors, including isolated ones. No contacts remain. Its gain 2b−3(|U|+|V|)−3 gives 2b≤h+3(2h+7h/2)=35h/2.
+
+The steps compare different repairs against the same extremal gap; they need not be executable sequentially. Deleting the central triangle removes xw and the third old x-neighbor before any new triangle count.
+
+**Useful contrapositive.** An extremizer with an ordered edge seeing b unbounded low donors gives a gap at least 4b/35−3. At a high-degree donor vertex on a bounded-gap subsequence, almost every surviving link pair must see at least three recipient pairs toward every central neighbor. This is a stronger obstruction, not yet a contradiction for the dense general case. A direct finite recount checked all 2,401 two-by-two partial-matching panel layouts (including 544 sealed quadrangles) and 4,500 larger constructed hosts, counting every edge's actual pages after each repair.

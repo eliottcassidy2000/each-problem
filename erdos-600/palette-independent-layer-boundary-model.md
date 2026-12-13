@@ -1,0 +1,14 @@
+# A bounded-palette class splits into a bounded number of RS boundary layers
+
+The [bounded-palette matching bound](https://github.com/eliottcassidy2000/math/commit/ea9e9f51bf4923e11bc5c1333cb4c93921fd23c0) supplies an induced-matching cap s for the palette graph H=G[U]. The [outside-tip argument](https://github.com/eliottcassidy2000/math/commit/b3ee515910eada7921a036333975087f13bd8f88) deals with large internal matchings. To profile the remaining large independent classes, retain the link matchings as incidences, not merely as degree totals.
+
+**Bounded number of layers.** Every such H admits an explicit proper coloring with at most 4s+2 colors. Take an inclusion-maximal induced matching of k≤s edges. Outside the closed neighborhood of its 2k endpoints there is no edge, since it would extend that induced matching. Assign the non-endpoint vertices in the open-neighborhood union to their first endpoint, and color each resulting matching with two dedicated colors. Color the matched endpoints with two more colors, and let the far independent set share either of these two colors since it has no contact with any endpoint. If the induced matching is empty one color is sufficient.
+
+**Exact boundary model of each independent layer I.** Put J=V(G)\I. For each i∈I take its link matching M_i, a set of edges of G[J]. The M_i are edge-disjoint because each base edge has one page, and each is induced in G[J] because it is an induced matching even in G. In fact their union R is triangle-free: a triangle inside R would already supply a second page to each of its edges. Thus this is a triangle-free graph on the actual outside labels, decomposed into a named family of induced matchings. The exact boundary identities are
+
+    |E(I,J)|=2 Σ_i |M_i|=2|E(R)|,
+    N_G(i)= endpoints(M_i).
+
+Conversely any triangle-free graph R partitioned into induced matchings yields a cap-one host of exactly this form: add one independent tip per matching and join it to the matching's endpoints. Inducedness ensures there are no extra triangles through a tip, edge-disjointness gives unique support on base edges, and triangle-free R gives no internal pages. In this model the host has precisely 3|E(R)| edges.
+
+For a boundary of a layer in a nearly regular host, each named matching is also large: under the [adjacent-retirement bound](https://github.com/eliottcassidy2000/each-problem/commit/ac919cde4cfb2d85b3d6a896653f2b3f6c7c9a59) every vertex has degree at least approximately 2Δ/3 in a bounded-gap extremizer. Consequently simply showing that a palette class is independent doesn't make it easy to graft: it can harbor an entire dense system of large, edge-disjoint induced matchings in the exterior. A solution along this route must show that the repeated *fixed witness palette relative to x* forces further alignment between those matchings. Nothing here proves such alignment or an unrestricted #600 limit.

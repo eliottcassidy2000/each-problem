@@ -1,0 +1,3 @@
+# Complete paired witnesses for the archived two-rotation family
+
+The archives classify five prime cofactors at heights 7p of the two rotating 7-block family. All five now have a physical p-board and a 7p-board on at most 14 vertices. Three supplied p-witnesses use 13 vertices. Their automorphism groups are trivial versus C7, by free action on ordered Hamilton paths. [Exact masks, count and primality replay](https://github.com/eliottcassidy2000/math/commit/d72bbf49b2292bc2b9bd80a458663aed708840de). The result does not cover other primes, assert minimal vertex orders, or construct a correspondence of Hamilton paths.

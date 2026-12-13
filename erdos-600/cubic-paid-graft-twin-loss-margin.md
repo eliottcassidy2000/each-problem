@@ -1,0 +1,3 @@
+# A cubic obstruction to the exact paid graft
+
+[Proof, sharp connected family, and finite control](https://github.com/eliottcassidy2000/math/blob/b38392494cdc5dd96db5163ebbd68c58f2edb764/research/erdos600_cubic_paid_graft_twin_margin_20261213.md). No central paid graft on the constructed cap-one host gains edges in either direction at the marked contact. The forward loss is at least 4/7 per moved pair before the central cost, attained arbitrarily far out. The reverse can be neutral. This strengthens the local cubic zero-ceiling test without asserting any obstruction to other moves or any extremality of the constructed hosts.

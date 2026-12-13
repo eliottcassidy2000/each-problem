@@ -1,0 +1,3 @@
+# Single spokes eliminate the neutral low-contact lane
+
+A low-contact donor endpoint can use an old recipient incidence as its supporting page. Maximal packing of disjoint recipient sets plus two paid pair repairs gives g≥4b/35−3, where b counts all donors with ≤2 pair contacts at the chosen ordered edge (other donor and recipient degrees arbitrary). This excludes unbounded neutral double- or triple-donor bundles. It does not control the cubic or dense contact lane. [Proof on main](https://github.com/eliottcassidy2000/math/blob/da3f19b3d10b18fd13125c149616480c621985bf/research/erdos600_single_spoke_closes_degree_two_donor_lane_20261213.md).

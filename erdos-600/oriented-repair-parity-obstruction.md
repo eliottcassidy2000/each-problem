@@ -52,3 +52,17 @@ const best=Math.max(...Array.from({length:64},(_,m)=>
  X.filter(([i,j,h])=>(((m>>i)^(m>>j))&1)===h).length));
 if(best!==4)throw Error('orientation gap');
 ```
+
+## Every such repair lifts after at most a connected double cover
+
+The parity obstruction above is exact on the original graph, but it can always be removed by doubling the vertices, while keeping every undirected page and every marked repair. Assume the same hypotheses: one old page per edge, a matching of proposed edges with unique witnesses, and distinct old repair legs.
+
+For each old triangle i and each of its vertices v choose a bit b(i,v). For a repair at witness c, request
+`b(i,c) xor b(j,c) = 1 xor h_i xor h_j`
+on the two old triangles supporting its legs. These equations are now independent between distinct witnesses. At a fixed witness c the signed constraint graph has degree at most two, since each old triangle has only two edges at c and the repair legs are distinct. On any constraint cycle at c, including a two-edge parallel cycle, each triangle uses both of its legs at c. In a cyclic orientation exactly one points out of c, so the XOR of all signs is the parity of the cycle length plus the same parity from the leg directions, hence zero. Therefore all the new equations are solvable.
+
+Lift each original vertex v to (v,0),(v,1). For old edge uv in triangle i use voltage b(i,u) xor b(i,v): a lift joins the two labels differing by that bit. Triangle voltages sum to zero, so every old triangle lifts as two triangles, with sheet label s given by vertex label xor b(i,v). Orient the s=0 copy as the reference and reverse the s=1 copy. At a lifted repair witness (c,z), the two sheet labels differ by b(i,c) xor b(j,c), precisely the bit needed for the two repair legs to point opposite ways. Insert the new lifted comparison with voltage equal to the XOR of its legs and give it the forced cyclic direction.
+
+This is a double cover of the fully repaired graph. Every old triangle lifts, every new triangle lifts, and there are no other triangles upstairs: a triangle projects to three distinct vertices of the base, which has exactly its old triangles and the specified unique-witness triangles (the added edges are a matching). Thus page counts are preserved exactly and all marked triangles are cyclic. One may complete the remaining comparisons arbitrarily to an ambient tournament. If the connected base had an obstruction, this cover must itself be connected. Otherwise its two components each project isomorphically to the base and either component would give the forbidden cyclic orientation. In particular, on connected hosts the minimum covering degree is exactly one for a consistent repair and two for an inconsistent one.
+
+This resolves the orientation obstruction under a change of order, not the same-order extremizer repair required by Erdős #600.

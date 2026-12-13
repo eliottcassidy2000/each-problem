@@ -1,0 +1,3 @@
+# Fixed-host refinement: odd-link blow-ups
+
+**Proved in the oriented fixed-host model, not an undirected bound for Erdős #600.** For a triangulated host with all links odd and a sharp base orientation, every optimal balanced t-blow-up has at most one variable neighbor fiber at each concrete clone. On a host with v vertices the log₂ orientation count is (v/2)t²+O_H(t). A matching of extreme edges realizes the leading degrees of freedom, and counting star rows with each edge charged twice bounds them from above. The mod-seven Farey host gives 44t³ cyclic faces, book size 2t, and leading entropy 12t². [Proof and replay](https://github.com/eliottcassidy2000/math/blob/968d015aeaddd184bd93df555a28b116d8193c5c/research/erdos600_odd_link_blowup_one_port_entropy_20261213.md).

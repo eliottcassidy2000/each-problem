@@ -1,0 +1,13 @@
+# Erdős #600: paying one endpoint per matched recipient edge suffices
+
+**Scope:** first gap g=F₂(n)−F₁(n) in cap notation, not a solution. Start from the [marked single-spoke atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/d95e54cfc441e19d2b13535bfd26496827225339/abstract-concepts/single-spoke-cover-and-rainbow-contact-alternation.md) and [Hardy's sharpened 29/4 bound](https://github.com/eliottcassidy2000/math/commit/f51bc517d99ceef42470eb75d02a986a8d95f064). At every ordered central edge of a cap-one extremizer, if b donor pairs have at most two recipient pair contacts, then
+```
+2b ≤ 13(g+3).
+```
+Neither remaining high-contact configurations nor the first gap's limit are resolved.
+
+Use the exact paid graft convention of the cited notes. Let b₀ count zero-contact donors. They can always move for two edges each, so put h=g+3−2b₀≥0, charging the central triangle only once. Encode one-contact donors as loops and two-contact donors as edges in a recipient multigraph L. Keep only active vertices. In a maximum matching M allowing loops, each matching edge admits a single-spoke insertion without payment, and each loop admits both spokes. Different matching elements use disjoint recipient pairs. Thus ν=|M|≤h. Write T for the endpoint set, so |T|≤2ν, and U for the remaining active vertices. By maximality U has no edges or loops internally.
+
+For a nonloop matched edge xy, if x and y both see vertices of U, their outside neighbor sets must be one and the same singleton: otherwise replace xy by two edges to distinct previously unmatched vertices. Consequently one of x,y suffices to retain **all** outside neighbors of that matched edge. For a matching loop take its sole endpoint. Paying the resulting set D, with |D|=ν, covers every vertex of U by a cross edge to D. Move one donor along such an edge for each vertex of U. These donors are distinct and each has just one surviving contact, with different recipients, so the real endpoint matching condition holds. After separating out the already-counted zero-contact donors and central cost, 2|U|−3ν≤h. Hence the number v of active recipients satisfies v≤2ν+(h+3ν)/2≤4h.
+
+Finally pay **all** active recipients and move every nonzero low donor. This gives 2(b−b₀)−3v≤h, so 2(b−b₀)≤13h. Adding zero-contact donors gives 2b≤13(g+3). The difference from the earlier 29/4 estimate is paying one selected endpoint per matching edge in the intermediate repair, rather than paying the entire endpoint set. It uses maximality for the cover and maximum cardinality for the exchange rule; the second does not follow from the first.

@@ -6,3 +6,4 @@ A positive odd k is Sierpiński if k·2^n+1 is composite for every positive inte
 
 - [Periods up to 512 and 2,520](period-512-and-2520-gcd-audit.md) and [period-36 classification](full-period-36-cover-classification.md) sharpen bounded-cover cases.
 - [CRT-digit prime-count bounds](https://github.com/eliottcassidy2000/math/commit/21b262a0053e41e80279020b25b5c207f1c2d7af) force at least 9,587,745 covering primes for 21,181; no candidate is eliminated.
+- [Prime-size bound for a finite cover of 21,181](https://github.com/eliottcassidy2000/math/commit/579691da2a72380244a897e318653e9a87490904): the CRT progression must supply a prime at least 2,941,368,852,395,339.

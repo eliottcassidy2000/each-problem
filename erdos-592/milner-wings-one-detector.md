@@ -1,0 +1,3 @@
+# Partial #592: one forward detector suffices
+
+In the two-axis ordinal tape model, classical Erdős–Milner supplies smaller red wings directly in arbitrary triangle-free equality graphs. A cross profile may be nonzero: it is enough that its forward image of any bounded source set is smaller than the full type. Finite forward probes need only hit profiles that violate this bounded-source condition. No second-axis chromatic cover or witness bank is needed. [Proof](https://github.com/eliottcassidy2000/math/blob/b8e30c43faa9cfb3bf50e4ef65d9021ec38c59d1/research/erdos592-milner-wings-bounded-source-leakage.md). The unrestricted coloring need not satisfy the surviving detector hypothesis, and #592 remains open.

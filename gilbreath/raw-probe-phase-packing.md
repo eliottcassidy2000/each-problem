@@ -1,0 +1,3 @@
+# Sparse cap-two contacts and raw wall probes
+
+The compulsory end flags are precisely the singleton inverses fitting the contact budget; this gives the exact full-read threshold. Complementary binary phases give a uniform positive-density omission schedule below the bulk threshold. Even widths split the finite raw budgets exactly into odd-width phase strands. None of these strip-model statements establishes a cap or sparsity for actual prime gaps. [Proof](https://github.com/eliottcassidy2000/math/blob/b2c8018fcc59b50472e6fc4a10d2f5d46e7107ae/research/gilbreath_sparse_wall_unit_density_threshold_erdos_20261213.md).

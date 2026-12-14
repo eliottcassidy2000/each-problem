@@ -9,3 +9,5 @@
 [Proof and exact marked-row formula](https://github.com/eliottcassidy2000/math/commit/cd6de733e34ce7a32134e33561821603ed9c5c25).
 
 **Mod eight:** [The mask code](https://github.com/eliottcassidy2000/math/commit/78ccb19cf8b83c2b7463edf5dae85452fed31f17) precisely glues all off-wall XOR tests, with exact distance 2^(m−1). This controls admissible masks but does not supply the signed integer comparison values needed for the apex.
+
+**Exact extremal mask:** [The maximum at depth 2^m](https://github.com/eliottcassidy2000/math/commit/7a471c85fe690329fae43a9849ec86219cf9b23f) is 2·3^(m−1)−floor(2^(m+1)/3). This closes the binary support optimization but gives no signs or cancellation of the surviving contributions.

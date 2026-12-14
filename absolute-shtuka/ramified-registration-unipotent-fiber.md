@@ -1,0 +1,3 @@
+# Nonsplit constant lines at the size prime
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/25436e7d06c7a7c303b09f44d2d5f38af7b5f7a4/research/tournament_registered_spectra_ramified_unipotent_fibers.md): at p dividing n, on the unit-total stratum registered spectra identify exactly the gauge I+tJ through every finite DVR precision. Just two coefficients at an integral anchor bank detect this fiber and one calibrated row-sum coordinate removes it. This supplies an actual finite arithmetic comparison, not descent across places. Next test: classify the nonunit-total fibers or exhibit a marked transition invariant that survives their enlargement.

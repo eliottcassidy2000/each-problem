@@ -1,0 +1,3 @@
+# Hall leakage at multiple gain hubs
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/ca41639942ca5dcf5cb3a62982ad46d7f3c80342/research/erdos600_hall_multiple_gain_hubs_terminal_ratios_erdos_20261214.md). For h supplied parent hubs whose deletion leaves consistent signed gains, the compact two-parent decoder is exact in 2^h h^O(h) (m+1)^[2 max(h−1,0)] times a polynomial. A tree of only the live hubs preserves all necessary boundary ratios. Two hubs require only a quadratic list of gain quotients, regardless of the number of faulty rows. XP in hub count, not FPT and not the fixed-order #600 conjecture.

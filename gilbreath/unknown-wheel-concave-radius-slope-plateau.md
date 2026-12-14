@@ -1,0 +1,3 @@
+# One concave wheel quota: first radius
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/36eeb53590ac1696066759e7d7de65b23eda1b08/research/gilbreath_unknown_wheel_concave_score_radius_inverse_plateau.md). Positive relaxed score slopes are quantized by the wheel; if score growth stops, freeze a plateau center and use sharp marked proximity. This bounds the search for an arbitrary crossing fixed-span system without fixing the wheel word, for one lower separable piecewise-linear concave quota. The result does not apply to exact score hits or bound the final Gilbreath wall.

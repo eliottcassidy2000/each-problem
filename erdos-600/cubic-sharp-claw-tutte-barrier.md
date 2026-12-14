@@ -1,0 +1,3 @@
+# Cubic-frame equality: localized claw repair
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/13e09d2139b4545eaf11013c62bf1cf6c6637a2c/research/erdos600_cubic_sharp_claws_tutte_barrier_localization_20261214.md): at matching deficiency k=4d with repair deficiency d, every maximizing Tutte barrier contains all claw leaves, isolates the d centers outside it, and separates their 6d remaining leaf-neighbors into distinct odd components. Existence at equality is exactly a disjoint-neighborhood packing of isolated centers whose deletion leaves a spanning 2-factor. This refines the cubic-frame benchmark only, not unrestricted Erdős #600.

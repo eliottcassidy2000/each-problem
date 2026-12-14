@@ -1,0 +1,5 @@
+# Gilbreath: no power-law-small anchored prime parity period
+
+**New unconditional reduction.** [Independent full Gaussian proof](https://github.com/eliottcassidy2000/math/blob/f9fca12cac1bc2f8fff5ce18f7e8f3e9326a8a8f/research/gilbreath_unconditional_anchored_prime_mismatch_gaussian_centering_20261214.md) shows that for any ε>0 the anchored odd-prime half-gap parity tape disagrees with its shift P within Oε(P^(1+ε)). Exact centering before the explicit formula handles even an unattained supremum equal to one. [Parallel cutoff proof for audit](https://github.com/eliottcassidy2000/math/blob/4717f0a752d37fe7e8097e4412296709505f6c46/research/gilbreath_unconditional_power_mismatch_spectral_filter_20261214.md).
+
+Together with the unconditional short-interval timing bound, this excludes all sufficiently late height-five orange arrivals. It also removes the spectral hypothesis from other branches already known to force a sublinear last-black depth. There is no effective numerical threshold here; the finite verified range does not automatically join the asymptotic one. The full conjecture and the moving height-six intermediary remain open.

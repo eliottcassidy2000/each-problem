@@ -1,0 +1,3 @@
+# Exact positive binary-weight Hall leakage floor
+
+[Proof and extremizer classification](https://github.com/eliottcassidy2000/math/blob/dfb12215887824e1d93f69978f3ecca390e644fd/research/erdos600_hall_sharp_positive_leakage_binary_coefficients_20261214.md): for simple graphs on n≥4 parents with exactly two entries in {1,2} per row, the smallest positive normalized leakage is 1/(2^(n−1)+1). A four-cycle and a doubling tail is the unique equality configuration up to labels. This is a sharp lower precision obstruction for an additive algorithm; it is not a lower complexity bound for relative approximation and does not settle either all-order #600 question.

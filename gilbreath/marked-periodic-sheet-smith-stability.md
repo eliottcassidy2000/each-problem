@@ -1,0 +1,3 @@
+# Marked periodic-sheet stability
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/f9225a499f6304394ddace014fb5b18925eb45ce/research/gilbreath_signed_cycle_smith_obstruction_and_marked_sheet_radius_20261214.md). Exact signed closure has an integer Smith obstruction of order two in the negative case, and a signed compatibility equation in the positive case. A strict negative itinerary has an exact simultaneous perturbation threshold. This concerns perturbing a repeated hot block, not whether actual prime launches always finish cooling. Next test: compare the robustness radii of periodic-looking blocks against their actual neighboring driver perturbations.

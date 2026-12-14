@@ -1,0 +1,3 @@
+# Finite negative control: norm ranking changes inside a field-sized step
+
+[Grassmann circuit proof](https://github.com/eliottcassidy2000/math/blob/c5ac5338dff8e689e72e4e94d2a25d6183402739/research/grassmann_circuit_precision_reversal_substep_law_20261214.md): a single fixed return bank yields a comparison that repeatedly reverses under precision, with an explicit logarithmic edge and raw p-adic substep distribution. The orbit units explain exactly what changing the precision does. This only tests a marked finite norm observer; a structure on the absolute base would need additional transport data.

@@ -11,3 +11,7 @@ At a shared prime control the union within each fixed residue before averaging c
 ## Fractional ownership with an unpaid baseline
 
 [Truncated conditional gcd budget](https://github.com/eliottcassidy2000/math/commit/4b7c8d7fdbcb36be707fb24e6a3d2dc465fea1ad): in a class with Haar tail mass β, low gcd labels up to D are absorbed into the quadratic term; only the excess on larger labels is charged. The sufficient class-average criterion uses (1+2B_D)β/(1−Dβ). Projective-plane pencil boards separate the bound quantitatively from the untruncated LP. The next falsifiable test is a board whose remaining excess budget fails to decay after every possible truncation and prefix conditioning.
+
+## Vanishing Haar exceptions still read the Turán constant
+
+[Critical-packet theorem](https://github.com/eliottcassidy2000/math/commit/857de5bf8874094d1497513eca9afa28553b4c0a): narrow guard costs grow logarithmically with exact integral and fractional coefficients. The integral coefficient for three-prime guards of four-prime rows is equivalent to the ordinary tetrahedron Turán constant. This is a statement about restricted certificates; the density theorem for arbitrary delayed residue rules remains open.

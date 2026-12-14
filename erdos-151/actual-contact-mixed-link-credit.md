@@ -1,0 +1,3 @@
+# Mixed-link credit at marked centers
+
+[Proof on main](https://github.com/eliottcassidy2000/math/blob/29c0768aeedf43bc53cc43414b6611031b07353e/research/erdos151_actual_contact_mixed_link_credit_and_tight_mate_slots_20261214.md). For d=9,n=45 with three or four isolates in a chosen degree-nine link, one surplus link edge or two ambient degree deficits suffice. More generally, each mixed link edge and each surplus link incidence at a nonsimple parent reduces the upper bound on nonsimple-side supports. The tight four- and five-mate branches yield additional crossed-edge bills. The general conjecture remains open.

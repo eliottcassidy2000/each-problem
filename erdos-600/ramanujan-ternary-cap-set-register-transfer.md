@@ -1,0 +1,3 @@
+# A progression host doubles as a marked register
+
+[Finite dictionary](https://github.com/eliottcassidy2000/math/blob/7e7dfc4003983823c5a5d52b2d50be6bf4a66f31/research/ramanujan_ternary_grassmann_probes_cap_sets_progression_hosts.md): a ternary shift set creates a cap-one progression graph iff its affine coefficient columns pass the three-column independence test. Conversely a chart of any such projective register yields a progression graph retaining at least two thirds of the marks. The logarithmic register exponent determines the edge exponent in the progression-host family through cap-set growth. This places no restriction on unrestricted extremizers.

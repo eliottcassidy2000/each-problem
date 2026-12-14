@@ -1,0 +1,3 @@
+# All numerators: attainable Type II rows and their fixed-prefix tail
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/68ea41a9cd03d0955ad412f4d01ff3c3ae353a7f/research/erdos_straus_all_numerators_fixed_prefix_row_count_prime_tail_erdos_20261214.md). For each fixed m≥4, the fixed +1 prefix attains (A_m+o(1))K/log K rows through K, where A_m=(m/φ(m))Σ_(s<m,(s,m)=1) 1/s. Almost every s·q lane works by a prime-factor test and sieve. Among primes counted with this same prescribed prefix at their first hit, relative prime density of rows ≥K has logarithm −(A_m+o(1))K. These are explicit prefix classes; neither the unrestricted first-hit distribution nor Erdős–Straus is settled.

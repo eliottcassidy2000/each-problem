@@ -1,0 +1,3 @@
+# Arbitrarily slowly growing near-quarter window
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/201264c587b3f4a566c15c6ecf9c958aa90074aa/research/ramanujan_erdos_straus_exact_totient_mass_and_arbitrary_window_20261214.md). Let L=log log X and let M→∞, M≤log X, with no lower bound on the growth rate. For every fixed c<1/(56ζ(3)), at most O(X exp(−c L(log M)^3)) primes in [X,2X] miss every certified solution with 0<4x−p≤M and x smallest. The two-divisor bank uses just the antipode and counts forbidden classes, not successful rows. Even (M) growing slower than any fixed iterated logarithm gives relative density one. A fixed-width theorem and the all-prime conjecture are not proved here.

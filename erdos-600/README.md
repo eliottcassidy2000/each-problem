@@ -4,6 +4,10 @@
 
 For fixed r≥2, determine whether the difference e(n,r+1)−e(n,r) tends to infinity, and separately whether their ratio tends to one. [Formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/600.lean). Both questions are open in this docket. Finite host repair, fixed-order gains, or estimates on a subsequence do not yet settle either limit. The related Mantel-threshold optimization has its own directory at [Erdős #1033](../erdos-1033/README.md).
 
+## Finite same-order comparison through 61
+
+[Local degree-charge proof and explicit witnesses](https://github.com/eliottcassidy2000/math/blob/182db5da1ca1be095e65274c8a04a70ea6b9a436/research/erdos600_same_order_gain_through_sixty_one_local_degree_charge_20261214.md): for the convention that every edge has one to `b` pages, `F₂(n)>F₁(n)` for `4 ≤ n ≤ 61`. Orders 59–61 have cap-two witnesses with 602, 618, 632 edges against unrestricted cap-one upper bounds 600, 615, 630. At order 62 the checked cap-two witness has 648 edges and the cap-one upper bound is 657. The comparison at 62 and the asymptotic problem remain open here.
+
 ## Next proof test
 
 On arbitrarily large windows even a summably small relative distance beyond the clone factor is covered. The missing step is a lower bound at every sufficiently large order, not just full windows. Try same-order repair on a connected extremizer; no current host construction guarantees this.

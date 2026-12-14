@@ -1,0 +1,5 @@
+# Level multiplicity and the reverse complete-sequence test
+
+[Proof and consecutive-prime replay](https://github.com/eliottcassidy2000/math/blob/77cbc34da0bc437b7cc79ea35910fe6602b38a0a/research/gilbreath_critical_escape_excess_fiber_profile_20261214.md). Excess multiplicity above one on the trial-gap ray has mass the sum of the drivers, exact support top the largest suffix deficit, and parity an indicator of levels below the endpoint. All 8,192 checked prefixes ending at prime 84,053 put the whole excess in the first band, a stronger finite certification than the wall bit. This reexpresses the known full-height-one basin and adds the whole coarea measure.
+
+**Open test.** Establish on actual primes that every right-edge driver is at most 1 plus its following sum, and that the next half-gap fits 1 plus the old right-edge sum; or show even pairing of the residual hot excess when that stronger support fails. Unrestricted induction fails: old edge (2,1) and seed 3 give new edge (3,1,0). The conjecture is not settled.

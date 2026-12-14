@@ -50,3 +50,5 @@ const replay=(K,m=4)=>{
 };
 console.log(replay(100000), replay(10000,7));
 ```
+
+[Exact exceptional tilt with pinned coordinates](https://github.com/eliottcassidy2000/math/blob/3a99f727f04394aa6a979b2c2fcdc970ed2ddec7/research/erdos_straus_type_ii_conditional_miss_exact_exceptional_character_20261214.md) integrates each unmarked conductor character over its miss set. Completely pinned conductors cancel after conditional normalization; without extra pins the exceptional correction alone decays faster than any fixed inverse logarithmic power, separately from Bonferroni truncation.

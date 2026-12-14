@@ -1,0 +1,3 @@
+# Partial triangle-packet repair by min-cut
+
+[Proof and explicit example](https://github.com/eliottcassidy2000/math/blob/3ffd10749b2fa2137c49c8550d52f412f441daf1/research/erdos600_partial_packet_clone_min_cut_20261214.md). For fixed nonadjacent receiver and donor, trade off keeping receiver packets versus copying donor pairs. If we impose no residual cross edge on their selected exclusive endpoints, maximize the same-order gain by a directed minimum cut. The larger packet family legally permits a residual matching. A cap-one example has keep-all donor gain zero, all-clear gain −2, and selective gain +4. Finding a pair with unbounded gain on true extremizers remains open.

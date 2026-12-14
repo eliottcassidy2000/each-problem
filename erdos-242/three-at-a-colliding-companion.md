@@ -1,0 +1,3 @@
+# Three decompositions at a doubly named companion
+
+[Proof and exact witness](https://github.com/eliottcassidy2000/math/blob/9c6ddd0ebfcaf2b40e5e4f737cd8147c7480402c/research/erdos242_collision_ports_force_three_full_representations_20261214.md): when the direct port r and its parent d are both present with r=2d+1, a compulsory dyadic factor forces at least three full representations at r for inputs P≡1 mod 24. This lower bound is unconditional, also for composite ports. On the hard mod-840 progression an actual prime attains full counts (1,3) at 131 and 263 respectively. Dickson would give infinitely many examples with that same count vector. This does not resolve [Erdős #242](https://www.erdosproblems.com/242).

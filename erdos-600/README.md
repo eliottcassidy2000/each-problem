@@ -36,3 +36,7 @@ The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071
 ### Weighted Catalan local decoder
 
 [Signed cycle-space loss decoder](https://github.com/eliottcassidy2000/math/commit/3948f8509eb8dd028d587e343643394f56f3bac3) solves the exact weighted marked chart cost on small-cycle-rank hosts. One odd chord per nonbipartite component fixes the root rather than adding a check. Remaining checks and the bipartite imbalance give g·p^(β−o) states. This does not settle the unrestricted threshold gap.
+
+## Higher holonomy in the marked decoder
+
+[Mixed-depth gain Smith test](https://github.com/eliottcassidy2000/math/commit/5a701c2ca1512435b254694484a9e100e87ac8c6) replaces the single odd-cycle parity seam by one local depth per component and keeps the jointly scaled quota columns. Verified at 800 finite instances. This applies to marked gain charts, not to unrestricted book thresholds.

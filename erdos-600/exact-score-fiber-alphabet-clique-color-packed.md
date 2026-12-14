@@ -1,4 +1,4 @@
-# Packing each color's three checks cuts the physical alphabet to k+6 sizes
+# Packing each color's three checks cuts the physical alphabet to k+5 sizes
 
 The [multicolored-clique reduction to compact star lifts](https://github.com/eliottcassidy2000/math/blob/17db613265c075264f14d3337a654562c1166496/research/erdos600_exact_score_fiber_alphabet_w1_hard_linear_clique_reduction_20261214.md) uses 3k+3 additive registers and up to 3k+7 physical sizes. Separate the *logical* constraints from their *physical* register count. There is a parsimonious reduction using at most **k+5 distinct sizes**, still in an actual cap-one lift with star-forest eligible graph and F(k)N^O(1) compact description size.
 

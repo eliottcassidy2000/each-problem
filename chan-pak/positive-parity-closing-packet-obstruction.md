@@ -1,0 +1,3 @@
+# Both closing gates can pass without packet gluing
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/820bef21a0c4fac111a83cebd7594ff8a9ee27a2/research/chanpak_closing_packets_positive_parity_cut_counterexample_sharp_nine_20261214.md). Simple oriented order seven is sharp for failure of both directed cut and parity tests; with an existing Hamilton cycle in the support, order nine is sharp. A circulant family and vertex-chain stretch preserve the obstruction. This does not decide the attainability of ordinary path counts.

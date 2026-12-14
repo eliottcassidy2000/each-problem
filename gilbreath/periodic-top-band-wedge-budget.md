@@ -1,3 +1,5 @@
 # Periodic top-band overlap budget
 
 [Exact periodic theorem](https://github.com/eliottcassidy2000/math/blob/c6cdb847c37b454190755d0cc72e413852d486aa/research/gilbreath_periodic_top_band_wedge_logarithmic_exact_cover_20261214.md): a nonconstant {0,M} tape of nondyadic least period has no wedge cover at all. In the dyadic case its last surviving row is uniformly M. If its depth is K−1, each grouping cut costs K(K−1)/2 and starts follow an explicit rounded geometric recurrence; overlap diverges logarithmically. Any intermediate symbol in the repeating word instead gives zero overlap on a sufficiently far tail. None of these alternatives classifies the prime-gap array or proves Gilbreath.
+
+[All-height benchmark at caps 10–14](https://github.com/eliottcassidy2000/math/blob/0baa73ead7599585cef0b0d2a745965900b68e15/research/gilbreath_caps_ten_through_fourteen_sharp_dyadic_lifetime_20261214.md): two renormalizing wraps and a final binary clock give sharp lifetime 3P−2. The full height-four band realizes the largest possible overlap coefficient for a palette marking every height ≥2. This synthetic cyclic witness imposes no prime-gap cap.

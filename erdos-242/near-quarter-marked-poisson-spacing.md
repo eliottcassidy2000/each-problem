@@ -1,0 +1,3 @@
+# Erdős #242: local spacing of certified near-quarter rows
+
+**Proved for a trimmed single-antipode witness family.** [Proof](https://github.com/eliottcassidy2000/math/blob/8c681a9fe1c49b3769eaa779fa1e78d8dc18a415/research/erdos_straus_near_quarter_poisson_gaps_and_factor_marks_20261214.md). Uniformly sampling primes in the hard mod-four class, the rescaled logarithmic positions of the marked residuals have independent Poisson counts in disjoint bounded windows. The witness prime sizes give independent uniform marks after log–log normalization. The limiting forward-gap tail is exponential. This describes a sparse certified subset and does not solve Erdős–Straus.

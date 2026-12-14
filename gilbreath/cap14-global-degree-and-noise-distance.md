@@ -1,0 +1,3 @@
+# Gilbreath: exact degree/window and raw-noise tradeoffs
+
+In the cap-14 mode-2 model, optimizing over all shortest windows lowers the 57-label degree budget: five taps for XOR and four for a quadratic. The 58-label minimums stay five and four. Separate exact raw second-bit distance results in the deepest charts handle any stipulated number of corruptions and erasures, with replication. Unrestricted Gilbreath remains open. Next falsifiable test: form collisions only for poses with different actual wall hazards and test if the repeated supports are still necessary. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/99b7f71cbce27f9cdc609ef428f40f0131ea387c/research/gilbreath_cap14_reflected_degree_and_noisy_tap_distance_20261214.md).

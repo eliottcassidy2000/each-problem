@@ -1,0 +1,3 @@
+# Exact capped cold-run ceilings
+
+[Proof, exact search and prime scan](https://github.com/eliottcassidy2000/math/blob/58b3d88ee0f434a3c65200add9c9b65265db310c/research/gilbreath_integer_height_wheel_exact_cold_runs_20261214.md). For full gap caps 14,16,…,32, the all-prime-admissible maximum runs of successive full-gap changes of magnitude 2 are respectively 26,32,32,32,51,51,59,72,72,82. The bounds apply to actual prime runs under the listed caps; the extremal patterns are not claimed on consecutive primes. Neither the cap-free wall nor the higher-depth inverse-theorem obstructions are settled.

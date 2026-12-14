@@ -1,0 +1,6 @@
+# Type II full-prefix overlap and cubic cutoff equality
+
+- [Square-divisible overlap](https://github.com/eliottcassidy2000/math/blob/d05962a00af71efc3c55d766390967e4ef42d74a/research/erdos_straus_overlap_square_divisibility_lucas_rigidity_20261214.md): for D|g², compatibility forces m=5, D=q², g=q and q a prime even-index Lucas number >5; the pair is unique up to order. Applies without a size cutoff; independently replayed 19,240 rows.
+- [Sharp cubic cutoff equality](https://github.com/eliottcassidy2000/math/blob/fc65926f56004ae806061fb8b5ac174cbc0ad394/research/erdos_straus_cubic_cutoff_equality_prime_square_plus_one_20261214.md): for a fresh power of exponent ≥3 at D=(m−1)³, compatibility holds exactly at m=q+1 with q=t²+1 prime and terminal pair (q−t,q+t). This classifies the known boundary construction without assuming that the sequence gives infinitely many primes.
+
+All assertions refer to the fixed +1 prefix. Neither is a new statement about unrestricted first hits or a proof of Erdős #242.

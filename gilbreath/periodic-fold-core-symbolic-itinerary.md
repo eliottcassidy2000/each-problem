@@ -1,0 +1,3 @@
+# Periodic fold core by symbolic itinerary
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a036217d8aaea7944a5548ff03f1b1608b014328/research/gilbreath_periodic_fold_core_strongly_polynomial_parametric_search_20261214.md). Recover the exact permanent interval in strongly polynomial arithmetic time, independent of driver magnitudes, without enumerating the periodic fold chart. This settles the fixed-center setup for radial acceleration; it does not show that any actual unbounded prime-gap suffix supplies a helpful periodic driver word. A next test is whether on-demand radial analysis can also avoid enumerating transient pieces.

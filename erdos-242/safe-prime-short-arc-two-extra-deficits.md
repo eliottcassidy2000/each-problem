@@ -1,0 +1,5 @@
+# Two exact extra deficits for the safe-prime divisor-box criterion
+
+[Proof in math main](https://github.com/eliottcassidy2000/math/commit/ef87168c553aebcdf160929c33aa5d40f971563e). Starting from [the one-short classification](safe-prime-critical-divisor-budget.md), for a fixed safe-prime port q=2r+1, r≥5 prime, define the deficit j=r−k from the number k of active factor copies. The classification by all squares or total least absolute generator log ≤r−1 holds through j=floor(r/3)+2. At the last threshold a majority of square factors can occur; tracking growth separately in the two sign layers forces all nonsquare outliers into one inverse pair whose square gives the majority direction up to inversion. The new generator still gives the short-arc certificate.
+
+[Cayley's q=23 counterexample](https://github.com/eliottcassidy2000/math/commit/ece3a12acb3284c2cf3dd8c861188c2c54c76fcc) one deficit later shows the additive +2 is uniformly sharp. This is still a fixed-port classification, not an existence theorem for a successful port for every prime input.

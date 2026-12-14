@@ -1,0 +1,3 @@
+# Two genuine periodic comparison walls
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/32e450ddbc8011bfbcf3029e2a525cf59f84cfd2/research/gilbreath_two_genuine_marked_fold_rows_clique_hardness_20261214.md). The unspecialized two-score hardness extends to simultaneous failure of two real comparison rows on a strict signed periodic fold sheet, using its contiguous-arc row flip. The baseline drivers, wheel and radius are bounded, and crossing exact span locks implement the graph. This is not a proof about literal iterates after the old sheet has failed, nor a lower-bound construction on consecutive primes.

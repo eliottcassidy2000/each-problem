@@ -1,0 +1,3 @@
+# Erdős #151: 109 no-touch free edges
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/00be15a58767e864f19325a73fdbd63c9aa0846f/research/erdos151_no_touch_109_bipartite_support_atlas_20261214.md). At n≥40, Δ=9 the safe ten-set exists when there are at most 109 free edges and none touches a degree-nine vertex. The dense charged supports are forced into near-complete bipartite graphs, leaving only one or two marked parents outside a small exact atlas. At cap 110 one eight-simple-mate chart is not settled by the present finite family of weights. That is a limitation of the bound, not a counterexample.

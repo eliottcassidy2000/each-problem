@@ -1,0 +1,3 @@
+# Erdős #242: swapped sheets and alternating anchor runs
+
+**Proved row certificate, not all-prime coverage.** [Formula, proof, and reproducible arithmetic scan](https://github.com/eliottcassidy2000/math/blob/5c299b9e425af4fef3943d5a51057eb3ecd245b2/research/erdos242_sheet_swapping_alternating_anchor_runs_20261214.md). For a swapped complement on two cyclic sheets, delete self-conflicting levels and count switches between the required rails. If L levels survive and c switches are forced, the exact independent capacity is 2(L−hc) at cross-radius h. At p=2741 and p=18917 the anchored capacity is six against eight observed residues, improving the unanchored test in both rows.

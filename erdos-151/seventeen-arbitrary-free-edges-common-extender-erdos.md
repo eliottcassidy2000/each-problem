@@ -1,0 +1,3 @@
+# Safe ten-set with seventeen arbitrarily placed free edges
+
+[Full proof and checked integer margins](https://github.com/eliottcassidy2000/math/blob/99366aefd010ee3d95a85ca772a9036fe20b6bad/research/erdos151_common_extender_swap_seventeen_arbitrary_free_edges_erdos_20261214.md): for n≥40, maximum degree nine and at most seventeen free edges, there is a safe ten-set, without regularity, placement or matching restrictions. If no free edge touches a maximum-degree vertex, twenty-seven are allowed. The common omitted endpoint certifies swaps across multiple link edges. This can change a neighborhood rather than extending it by one point; unrestricted #151 remains open.

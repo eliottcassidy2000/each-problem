@@ -23,3 +23,8 @@ At a shared prime control the union within each fixed residue before averaging c
 ## Overlapping prime supports with reciprocal links
 
 [Exact-intersection variance proof](https://github.com/eliottcassidy2000/math/blob/8b43581f152dab66d840098dcd1d401528b0d231/research/erdos25_overlapping_prime_supports_reciprocal_links_20261214.md): after conditioning on the core, bounded-size outside supports with uniformly bounded reciprocal links have covariance O(total row mass). Natural density equals Haar even for arbitrary exponents and finite delays. At support size two the weighted-degree condition allows cycles, infinite overlap, and the connected graph p<q<p². Arbitrary residue systems remain open.
+
+## Packing and summable-core reduction
+
+- [At most two outside primes](https://github.com/eliottcassidy2000/math/blob/f3ffa5c530afa7cb74fe1e33b3e7e57e90756a42/research/erdos25_two_outside_primes_no_overlap_restrictions_20261214.md): natural density for all arbitrary powers, residues, overlaps and finite delays with bounded core precision. Supports need not form a forest, packet system, or bounded reciprocal-link graph. Polynomial-root labels allow unbounded core precision.
+- [Bounded total outside prime multiplicity](https://github.com/eliottcassidy2000/math/blob/f0bc00035e6266565725dbf65c22ad5a01d5435a/research/erdos25_bounded_prime_multiplicity_divisor_packing_induction_20261214.md): natural density for any fixed bound on Ω, with arbitrary labels and overlap. Polynomial-root systems need only bound the number of distinct outside prime factors. Neither result settles the unrestricted problem.

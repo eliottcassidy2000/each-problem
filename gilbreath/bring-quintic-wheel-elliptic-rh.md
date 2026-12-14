@@ -7,3 +7,5 @@
 **Failed shortcut.** Rank zero handles the continued Abel constant but gives no Tauberian control over the literal sharp cutoff of signed terms. The balanced hit/miss product cancels the problematic linear trace rather than bounding it.
 
 **Next falsifiable test.** Derive a lower bound for the unmarked rational area at quartic cutoffs uniform in n, or find a reason this wheel representation provides new cancellation of its signed first moment rather than only a positive quadratic correction.
+
+**Compact and family variants:** [Separate Mellin widths](https://github.com/eliottcassidy2000/math/commit/2e4ea47a4babfdfaa25a2809de3d6d5415a12863) give a rational test on quartic cutoffs supported in [X/2^272,X]. [A fixed conductor counterterm](https://github.com/eliottcassidy2000/math/commit/c41c6b40c58a55a78e5af6bc0c76b8d104d94b5e) gives a single test for any finite family of elliptic curves, including CM; no input analytic ranks are needed. Positivity remains open.

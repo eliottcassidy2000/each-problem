@@ -51,3 +51,5 @@ function test(h,T){
 if(test(2,3)[1]!==-1||test(3,5)[1]!==-1||test(13,23)[1]!==4)throw Error("last-hit gates");
 if(JSON.stringify(test(7,11))!=="[[[6,5,7,8],[8,2,6,8],[8,3,7,8],[9,2,7,9],[10,2,7,10],[11,2,7,11]],0]")throw Error("seven gate");
 ```
+
+[Four-row extension to ≤8](https://github.com/eliottcassidy2000/math/blob/4bd6c00178448809b3c5312a4085b03d47e77187/research/erdos422_first_late_eight_four_row_gate.md): assuming a first hit after index 14, seven ordered parent triples survive, each forcing a previous late 9 or 10 with successor at least 17, and a deficit of at most one at n−5. Test those marked jumps before trying to prove permanence of the 7/8 gap. Neither legality nor infinite omission follows.

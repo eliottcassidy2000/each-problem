@@ -1,0 +1,5 @@
+# Gilbreath: shallow repairs and the remaining comparison-law gap
+
+For almost every p at distance N^α below N, α>17/30, a single freely signed layer on actual prime inputs repairs any starting scalar with N^(1−α+o(1)) flips despite any fixed fraction <1 of sites pinned after p. [Sparse repair theorem](https://github.com/eliottcassidy2000/math/blob/30f37c9adbc9d67d0f708cfddd52099362b97908/research/gilbreath_power_close_wall_sparse_flip_repairs_arbitrary_pins_20261214.md). Disjoint odd parity groups are exactly the binary linear constraints with universally syndrome-independent difference laws, so some joint signs can be prescribed too. [Parity classification](https://github.com/eliottcassidy2000/math/blob/50fe1ac0b7b29c8a5cf54582af1c63cbffd0f4e5/research/gilbreath_uniform_parity_conditioned_energy_odd_group_classification_20261214.md).
+
+**Open:** the actual prime inequalities choose one comparison board, not a repair. Need a transport or cancellation law selecting its residue; neither approximate support nor arbitrary pin resilience implies the conjecture.

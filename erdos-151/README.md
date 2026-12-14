@@ -15,3 +15,7 @@ A triangle-free edge selector that hits every maximal clique would suffice in th
 ## Prime-core reduction and a planar incidence class
 
 [Proof on math/main](https://github.com/eliottcassidy2000/math/commit/7a819da79905fe9401fb4e3539d759ef2baf6789). A proper module with an internal edge splits the clique-avoiding optimization into smaller orders. A minimal counterexample is thus an independent false-twin blow-up of a prime graph. The same note proves a planar peeled-incidence class and gives exact substitution; [the nonplanar degree-two core class](https://github.com/eliottcassidy2000/each-problem/commit/eb31471569f73268ee2955eb19f70b16bf0af) is complementary. The remaining target is the weighted prime core.
+
+## Arbitrarily large free matchings via a clean-twin exchange
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/82edb4202882b8ceecba7793216b69992118aa56/research/erdos151_free_matching_unbounded_budget_clean_twin_exchange_20261214.md): when the free edges form a matching, n≥ceil((d+1)(d+2)/3) suffices for a safe (d+1)-set at d≥3, and (18,6) also holds. Remove a common extender from the set and add its clean exterior sites; the extender remains in the host to keep their cliques nonmaximal. This permits any free matching at (40,9), not necessarily a one-site maximum-neighborhood extension. Unrestricted #151 remains open.

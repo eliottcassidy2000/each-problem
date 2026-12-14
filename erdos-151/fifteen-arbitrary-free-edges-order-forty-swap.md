@@ -1,0 +1,3 @@
+# Fifteen arbitrary free edges at order 40 (swap)
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/f52c9838d2730ca7e983b19c98c83562f0ca41c0/research/ramanujan_erdos151_fourteen_arbitrary_free_edges_order40_swap_20261214.md#addendum-fifteen-arbitrary-free-edges-suffice). At n≥40 and maximum degree 9, at most fifteen free edges allow a safe ten-set with no regularity, placement, or matching assumption. The final cases exploit that every free edge is already incident to the center or accounted for by an exceptional boundary site, so edges among the new outsiders are nonfree. This is a swap theorem, not a guarantee of extending an entire maximum-degree neighborhood, and not a proof of unrestricted Erdős #151.

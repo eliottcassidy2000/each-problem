@@ -1,0 +1,19 @@
+# Square-direction interval test for signed Erdős–Straus divisor boxes
+
+The [near-critical inverse theorem](https://github.com/eliottcassidy2000/math/blob/ece3a12acb3284c2cf3dd8c861188c2c54c76fcc/research/erdos-straus-safe-prime-short-arc-inverse-theorem.md) finds a short arc in a **full-group** generator at sufficiently small deficit. Outside its range a square direction can dominate instead. Keep the square-exponent interval and a separate sign sheet. This gives an exact criterion in another slice, with no active-copy budget and without requiring the odd part of the group order to be prime.
+
+Let the port m be prime with m≡3 mod 4, let r=(m−1)/2, and choose a generator a of the subgroup of squares. Every divisor factor copy reads uniquely as σa^j, with σ=±1 and j modulo r. Sort the least absolute exponents of the square copies, omitting zeros. Starting with B=0, add their exponents in that order, provided the next exponent e is at most 2B+1, or the interval already covers every residue (2B+1≥r). If all steps pass, their signed exponent sums cover exactly the reductions of [−B,B] modulo r, with B the sum of all their least absolute exponents.
+
+For each nonsquare copy write −a^(b_j). The box contains opposite divisors iff some odd-size support of nonsquare copies has a signed sum of the b_j in [−B,B] modulo r. In particular with **one or two nonsquare copies**, the criterion is just whether one of their least absolute b_j is ≤B. This is exact, not a character-only necessary condition. If the square test fails, use a residue reachability calculation; a failed completeness test does not itself imply any outcome.
+
+## Proof
+
+Ratios of divisors use one independent coefficient from {−1,0,1} for each prime-factor copy, and every such selection is realizable by moving positive coefficients to one divisor and negative coefficients to the other. On the square sheet, adjoining a step e replaces [−B,B] by its three translates by −e, 0, e. These meet or abut exactly when e≤2B+1; they then fill [−(B+e),B+e]. If the interval already covers the cyclic group it remains full. Thus the square contributions to the ratio are the specified interval. The nonsquare exponent sum uses the same signed coefficients, but the sign of the ratio is negative exactly on odd support, irrespective of the signs of those coefficients. To get the ratio −1, the exponent must be zero. With at most two nonsquare copies, odd support contains precisely one of them. This is why the interval and sign must be retained separately.
+
+## Calibration
+
+At m=23 take a=2, a generator of the square subgroup. For N=5²·131³ from the inverse theorem's hostile example, the three square copies are all 2^(−1) mod 23, so B=3. The two nonsquares are both −2⁴ mod 23, so the box fails by distance 4>3. No short arc in a full-group generator is needed.
+
+For a winning example at p=2521≡1 mod 840 and the two-multiple port m=23, N=(p+23)/4=636. The square least logs are 1,1,3, so B=5; the sole nonsquare least log is 4. Divisors 2 and 159 are opposite modulo 23; their complementary factors are 8 and 50562. The returned denominators 636, 70588, 5611746 satisfy the identity by integer cross multiplication. For p=21841≡1 mod 840, this *same* port fails: N=5466, square logs 1,3 give B=4, and the sole nonsquare lies at distance 5. Trial division verifies both p are prime. That failure gives no information about other ports for p=21841.
+
+A direct replay trial-factors the integers 1≤N<100000 coprime to 23, tests the completeness recurrence and one/two-nonsquare promise, and compares the criterion with explicit divisor-residue products. The 42755 qualifying boxes agree. The proof is the interval and sign argument above. The unresolved task in [Erdős #242](https://www.erdosproblems.com/242) is forcing any winning port for each p, not identifying winners within this slice.

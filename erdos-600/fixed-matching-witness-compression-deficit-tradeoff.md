@@ -1,0 +1,3 @@
+# Fixed matching number: deficit versus witness compression
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/22b99be738d7df28da27ff7ca7e1037ce5dea6d9/research/erdos600_near_extremal_witness_compression_deficit_tradeoff_erdos_20261214.md). Fix the triangle cap b and let k be the matching number, N the number of nonisolated vertices, and D the deficit from the exact fixed-matching edge maximum. In the near-extremal range, N(D+k) ≳₍b₎ k³. Near-optimal hosts recover induced-matching witness fibers after only O₍b₎(D+1) page removals. Every missing cross edge in the recovered chart can be charged by only O₍b₎(k) witnesses. In particular, O(k) edge deficit requires quadratically many vertices. This is a fixed-matching bound only.

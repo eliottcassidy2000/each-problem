@@ -8,7 +8,13 @@ Require each retained edge in a 4+4+4 tripartite graph to lie in exactly one tri
 
 If M≥11, each block has at most five nonedges, so k≤2 for every a, and M≤8, contradiction. If M=10, there are six nonedges and k≤3. The four k-values sum to ten, so at least two vertices have k=3. Each of those 3-by-3 rectangles contains all six missing entries in the opposite block. Every row and column of the rectangle contains a missing entry, so the six nonedges uniquely determine the rectangle. The two vertices therefore repeat its three retained edges as pages, again impossible. Thus M≤9.
 
-## Explicit optimum and finite rigidity replay
+## A direct uniqueness proof
+
+At M=9 there are seven nonedges in each pair block. Every vertex has split degree at most three. On any shore there cannot be two split-degree-three vertices: their 3-by-3 rectangles must each contain six missing entries, so those two sets of omissions would have to share at least five entries. If the rectangles differ, they share at most four omissions: changing only the row set leaves at most two common rows, with two omissions per row, and likewise for changing only the column set; changing both leaves at most a 2-by-2 intersection. If the rectangles are equal, they repeat pages. So each shore has exactly one split-degree-three vertex and three of split degree two, since the split degrees sum to nine.
+
+Use that unique vertex on A to label its 3-by-3 rectangle in B,C as a diagonal matching. Name the outside sites b*,c*. The other three B–C edges must include at least two at each of b* and c* (each site has degree two or three towards the other shore). Hence the three edges are exactly b*c*, b*c_i, b_jc*. The degree-two A rectangles each pair edges of this B–C graph. The central edge b*c* can pair with neither spoke, so it pairs with a diagonal edge k. That rectangle is induced only if k differs from i and j. The two spokes cannot be paired to one another: their rectangle would contain the extra central edge. So each spoke must pair with one of the two remaining diagonal edges. A spoke b*c_i cannot pair with diagonal i since they share a column, and similarly b_jc* cannot pair with diagonal j. If i=j, the diagonal at i could therefore not be paired at all. Thus i≠j, k is the third index, and the two remaining pairs are forced. Permuting the three matched indices takes every optimum to the same graph. This removes the need for the finite replay in the rigidity assertion.
+
+## Explicit optimum and independent finite replay
 
 Number positions on the B,C shores 0,1,2,3. The B–C rows are the sets {1,2,3}, {0,3}, {0,2}, {0,1}. For the four A vertices choose the following pairs of neighborhoods:
 
@@ -19,7 +25,7 @@ Number positions on the B,C shores 0,1,2,3. The B–C rows are the sets {1,2,3},
 
 Their induced matching rectangles partition all nine B–C edges. This realizes 27 edges, compared with 36 for the two-page optimum.
 
-The replay considers all masks with weight at least 8, generates their induced matching rectangles, and recursively partitions the edge mask into at most four of them, selecting the smallest remaining edge at every step. A zero-neighbor vertex contributes an empty rectangle, restored by padding before canonicalization. Independently permute the B,C labels and sort the A neighborhoods. The 192 optimal decompositions (counting labeled B,C, unlabelled A) have one canonical code. Every graph is counted because its four rows give exactly such a decomposition, and every decomposition builds a legal graph. The uniqueness statement is finite-certified; the numerical upper bound is the preceding rectangle proof.
+The replay considers all masks with weight at least 8, generates their induced matching rectangles, and recursively partitions the edge mask into at most four of them, selecting the smallest remaining edge at every step. A zero-neighbor vertex contributes an empty rectangle, restored by padding before canonicalization. Independently permute the B,C labels and sort the A neighborhoods. The 192 optimal decompositions (counting labeled B,C, unlabelled A) have one canonical code. Every graph is counted because its four rows give exactly such a decomposition, and every decomposition builds a legal graph. The replay independently reconfirms the direct uniqueness and upper-bound proofs.
 
 ```js
 function replay() {

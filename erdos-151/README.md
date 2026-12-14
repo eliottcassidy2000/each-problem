@@ -19,3 +19,7 @@ A triangle-free edge selector that hits every maximal clique would suffice in th
 ## Arbitrarily large free matchings via a clean-twin exchange
 
 [Proof](https://github.com/eliottcassidy2000/math/blob/82edb4202882b8ceecba7793216b69992118aa56/research/erdos151_free_matching_unbounded_budget_clean_twin_exchange_20261214.md): when the free edges form a matching, n≥ceil((d+1)(d+2)/3) suffices for a safe (d+1)-set at d≥3, and (18,6) also holds. Remove a common extender from the set and add its clean exterior sites; the extender remains in the host to keep their cliques nonmaximal. This permits any free matching at (40,9), not necessarily a one-site maximum-neighborhood extension. Unrestricted #151 remains open.
+
+## Fourteen arbitrary free edges at degree nine
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/2ef48f4dad696d71ba458227f3537ab13b96fa30/research/erdos151_fourteen_arbitrary_free_edges_order_forty_20261214.md): for n≥40 and d=9, a safe ten-set exists with up to fourteen free edges, without a matching assumption. Charge exceptional contacts only in the actual nonisolated link. A simple-mate pile and a receiving-center inequality handle large exposures; the last two-isolate case uses an exceptional insertion with at most one contact to the clean class. This is a safe set, not necessarily a full-neighborhood extension.

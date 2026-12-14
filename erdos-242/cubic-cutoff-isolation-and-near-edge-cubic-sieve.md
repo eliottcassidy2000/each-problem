@@ -1,0 +1,3 @@
+# Isolation of the fixed-prefix cubic cutoff
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/f3c4daa895a60f31d5b1cc52b7eef832bc82f4d3/research/erdos_straus_isolated_cubic_cutoff_near_edge_polynomial_lanes_erdos_20261214.md). Every nonboundary compatible higher-power terminal lies at least (3−o(1))(m−1)^(7/3) below the cubic cutoff. Within a constant multiple of that deficit scale, d=((m−q)^3−1)/m ranges over a bounded set of cubic prime-value lanes, giving O_B(X^(1/3)/log X) candidate numerators. The near-edge sieve gives only an upper bound. This does not settle Erdős–Straus.

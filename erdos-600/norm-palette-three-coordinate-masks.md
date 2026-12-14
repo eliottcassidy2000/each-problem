@@ -1,0 +1,3 @@
+# Norm-product eligibility: exact three-coordinate clique structure
+
+[Exact classifier and counts](https://github.com/eliottcassidy2000/math/blob/2310aa9ed84a093a8d8e6bb20703d3337728923d/research/erdos600_norm_palette_three_coordinate_mask_classification_20261214.md): maximum cliques either peel a globally constant mark, or are encoded by disjoint per-coordinate masks with arbitrary entries inside three rectangles. This classifies zero-loss clique placements in the norm-product test host. It concerns neither a full-volume placement of arbitrary cap-two templates nor the unrestricted asymptotic Erdős gap.

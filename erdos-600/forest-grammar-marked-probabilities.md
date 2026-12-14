@@ -1,0 +1,3 @@
+# Exact local observables of a compressed score witness
+
+[Proof and integer check](https://github.com/eliottcassidy2000/math/blob/bd26e39ed8b4abb1cee93584820f2c9e1303ee88/research/erdos600_forest_grammar_ledger_marked_exact_probabilities_20261214.md): one feasible transition ledger has an explicit factorial-product count. It permits exact joint reads and uniform conditional sampling at q named occurrences in 3^O(q) times a polynomial in the compact input length. The marks can share pools even across different roots. This does not sum the counts over all ledgers at a score or settle any unrestricted extremal problem.

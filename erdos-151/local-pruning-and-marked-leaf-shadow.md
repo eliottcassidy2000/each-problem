@@ -1,0 +1,3 @@
+# Transfer from an unmarked center and an uncapped marked-center test
+
+[Proof on main](https://github.com/eliottcassidy2000/math/blob/d9eb73a94243052f73434fc60e57047a742d3a8a/research/erdos151_marked_center_pruning_and_leaf_shadow_20261214.md). At n≥49 a single unmarked degree-nine center suffices, via deletion of an exterior transversal lowering the degree of its marked neighbors. At n≥40 marked centers can also be certified by the isolated-neighbor shadow inequality. Neither statement implies unrestricted Erdős #151. Use the wedge-square Hall rule inside the subchart of outsiders avoiding the retained isolates.

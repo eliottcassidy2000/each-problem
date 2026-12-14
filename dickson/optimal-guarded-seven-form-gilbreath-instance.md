@@ -1,0 +1,3 @@
+# Dickson: optimized seven-form Gilbreath packet
+
+[Reduced instance with exact guards](https://github.com/eliottcassidy2000/math/commit/59191d575ae1b0ccf2678bceabdca9510b3239bc). Use N=497458100147+7420738134810 n and the seven forms N+(0,24,30,42,54,60,84). They are admissible, and every other site in the ordinary offset interval is forced composite for large N. There are twenty starts of this kind at the minimum modulus; one yields a certified occurrence of the seven primes beginning at 145485817745729777. The outstanding goal is *infinitely many* simultaneous prime values for one start (already a Dickson case), not another finite occurrence. Translated packets do not settle the prime-3 apex.

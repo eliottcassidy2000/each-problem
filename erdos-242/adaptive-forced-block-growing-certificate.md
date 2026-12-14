@@ -1,0 +1,3 @@
+# All input phases: adaptive forced divisor certificates
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/fdf5d1f6b2e8f96be9d28e44ed3b704628198238). Replace the fixed 840 seed in the direct two-test certificate by F=gcd((p+q)/4,M), with M of small primes or truncated prime powers. This supplies explicit decompositions for passes without factoring the quotient. The negative log of the certified residual is asymptotic to a constant times (log log log Y)^2 log log Y, uniformly on the input phases before averaging, and using Y proportional to log log X also gives a joint prime-input limit. This is not a bound on actual unrestricted exceptions or a pointwise solution.

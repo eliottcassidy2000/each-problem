@@ -1,0 +1,3 @@
+# Order 62: five remaining degree profiles at 651
+
+**Partial.** The [analytic collapse and exact spectral certificate](https://github.com/eliottcassidy2000/math/blob/17f68754e5f2af565710e0c8c1478b732123cbd8/research/erdos600_order62_only_five_cap_one_degree_profiles_at_651_20261214.md) force maximum degree 22. The degree-22 count is 36 or 37. With 36, the absolute negative half-degree charges are either (1,1,1,1,1) or (1,1,1,2); with 37, they are (1,1,1,1,1,1), (1,1,1,1,2), or (1,1,1,3). No claim that any is realizable. Thus the unrestricted bracket still reads 648 ≤ F₂(62), F₁(62) ≤ 651. Larger repairs or a genuinely different construction remain possible.

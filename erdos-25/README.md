@@ -7,3 +7,7 @@ For arbitrary increasing positive moduli and residue labels (with activation onl
 ## Next proof test
 
 At a shared prime control the union within each fixed residue before averaging components; identify an additional bound sufficient for cycles in the private-prime incidence graph.
+
+## Fractional ownership with an unpaid baseline
+
+[Truncated conditional gcd budget](https://github.com/eliottcassidy2000/math/commit/4b7c8d7fdbcb36be707fb24e6a3d2dc465fea1ad): in a class with Haar tail mass β, low gcd labels up to D are absorbed into the quadratic term; only the excess on larger labels is charged. The sufficient class-average criterion uses (1+2B_D)β/(1−Dβ). Projective-plane pencil boards separate the bound quantitatively from the untruncated LP. The next falsifiable test is a board whose remaining excess budget fails to decay after every possible truncation and prefix conditioning.

@@ -1,0 +1,3 @@
+# Exact score: k+2 physical sizes on a star forest
+
+[Parsimonious compact-lift reduction](https://github.com/eliottcassidy2000/math/blob/94aa0b9291f0b477ffc3f0dea2913f5da723815a/research/ramanujan_erdos600_star_forest_exact_score_k_plus_two_alphabet_20261214.md): bundle the color-local endpoint constraints into one base-C number per color and the pair check into a bundle. Then use isolated movable sites of the already present center size for balance. They contribute no edge score and every sign is forced by the balance equation. Grouping any fixed b colors gives ceil(k/b)+2 sizes with F(k)N^O(b) description length. W[1]-hardness concerns exact score of compact physical lifts with a star-forest eligible graph, not approximate counting or the global #600 extremal gap.

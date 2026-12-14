@@ -1,0 +1,3 @@
+# All proper return subbanks can fail to detect the difference
+
+[Finite construction](https://github.com/eliottcassidy2000/math/blob/74363d69620ec79a5ca973ecf1416e19e6759154/research/ramanujan_grassmann_duality_arbitrary_arity_transvection_circuit_20261214.md). For any m≥2, in dimension 2m there are m commuting transvections whose k-plane and complementary actions are equivariantly identical on all proper labeled subbanks but not on the full bank. Even on the full bank each single word has the same cycle type. Matroid rank defects distinguish full shared frames from all proper restrictions. The absolute-shtuka problem still needs an actual geometric realization and compatibility over its base, not a higher finite arity alone.

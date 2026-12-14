@@ -1,0 +1,3 @@
+# Long alternating switches
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/db7e20ee143ad97e27af8d4a44af014957e62800/research/chanpak_long_switch_symmetric_interlace_dilation_and_fpt_decoder_20261214.md). Ordered anchor dilation gives an exact symmetric interlace carrier with one marked all-or-none chord block per long component. Enumerate those blocks and solve the rest by the pinned Pfaffian, giving 2^ell times cubic randomized time. Does not remove the requirement for a supplied Hamilton base or settle ordinary Chan–Pak totals.

@@ -1,0 +1,3 @@
+# Pruned wheel-chain inverse
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/004e7ca3ede890dde810b81df697f1ed88a4d374/research/gilbreath_wheel_chain_pareto_and_symbolic_radius_inverse_20261214.md). For one conserved span, a Pareto DP prunes by two lower group totals and nondominated upper bounds. One DP per saturation sector at the top radius phase is enough to invert all affine feasibility/target conditions, then only the winning block is refined. Dependence on the numerical wheel remains, but not the numerical span or optimal radius. This is a decoder of wheel-admissible warm-block perturbations, not the infinite Gilbreath cooling bound.

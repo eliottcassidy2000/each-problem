@@ -1,3 +1,7 @@
 # One common switch and two marked parity channels
 
 [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5f6f99932d484d6329027a9b97b209074e57a5b4/research/tournament_tied_pfaffian_characteristic_polynomial.md): a binary matrix characteristic polynomial is read by tying the Pfaffian switches along a registered matching. A single padded pair gives the parity absent from the induced smaller board. Keeping the anchor, pad, order, and signs is essential. The readout forgets individual off-diagonal information; it neither glues different residue places nor constructs an absolute shtuka. Next test: characterize the extra open data needed when this projection is composed with a Frobenius registration.
+
+## Open paths via marked feedback
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/02d37ecea7b6573024eae8632ebcda6bd08c764f/research/tournament_feedback_paths_open_transfer_bands.md): add equal-length return paths across prescribed marked ports. The characteristic polynomial of the augmented binary board separates the coefficients of the open transfer into disjoint degree bands; its top band gives the marked path determinant. In a DAG it measures signed disjoint routes, and random polynomial-length subdivisions using isolation prevent cancellation with one-sided error. The unweighted two-by-two board is a literal cancellation example. No complexity bound for evaluating the tournament averages, or descent across places, is claimed.

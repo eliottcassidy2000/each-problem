@@ -11,3 +11,5 @@
 **Mod eight:** [The mask code](https://github.com/eliottcassidy2000/math/commit/78ccb19cf8b83c2b7463edf5dae85452fed31f17) precisely glues all off-wall XOR tests, with exact distance 2^(m−1). This controls admissible masks but does not supply the signed integer comparison values needed for the apex.
 
 **Exact extremal mask:** [The maximum at depth 2^m](https://github.com/eliottcassidy2000/math/commit/7a471c85fe690329fae43a9849ec86219cf9b23f) is 2·3^(m−1)−floor(2^(m+1)/3). This closes the binary support optimization but gives no signs or cancellation of the surviving contributions.
+
+**Sieve scope:** [A near-subset-size obstruction](https://github.com/eliottcassidy2000/math/commit/8666861efb2896176180489fe90dcf709011d31f) rules out prescribing a shared mixed winner triangle by demanding it on every m-subset of a sufficiently wide candidate pool. It does not exclude mixed winners on actual prime input.

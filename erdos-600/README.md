@@ -40,3 +40,7 @@ The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071
 ## Higher holonomy in the marked decoder
 
 [Mixed-depth gain Smith test](https://github.com/eliottcassidy2000/math/commit/5a701c2ca1512435b254694484a9e100e87ac8c6) replaces the single odd-cycle parity seam by one local depth per component and keeps the jointly scaled quota columns. Verified at 800 finite instances. This applies to marked gain charts, not to unrestricted book thresholds.
+
+## Actual mod-five cost: third-relation extension
+
+[The physical extension theorem](https://github.com/eliottcassidy2000/math/commit/d0e658d46d3e5d0fc6d367e81ba02ca58a468320) shows that an eight-port two-relation chart needs four new ports for any third relation, and equality is three disjoint blocks. Any three-relation space has at least ten ports. The ten- and eleven-port possibilities reduce to projectively thin cases; unrestricted Erdős #600 is not claimed.

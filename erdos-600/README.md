@@ -32,3 +32,7 @@ The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071
 - [Exact parity test for cyclic tournament lifts](oriented-repair-parity-obstruction.md): an odd signed constraint cycle blocks one of five simultaneous book-safe insertions; the gap scales in connected hosts.
 
 - [Petersen determinant saturation](petersen-determinant-saturation.md): every single insertion is blocked, but exactly three deletions suffice for a net gain on this fixed fifteen-vertex host. [Exact trade certificate](https://github.com/eliottcassidy2000/math/blob/59de03dd2d37eaa488052e0998dc8acbf9102c70/research/ramanujan_petersen_fifteen_exact_trade_radius_20261213.md).
+
+### Weighted Catalan local decoder
+
+[Signed cycle-space loss decoder](https://github.com/eliottcassidy2000/math/commit/3948f8509eb8dd028d587e343643394f56f3bac3) solves the exact weighted marked chart cost on small-cycle-rank hosts. One odd chord per nonbipartite component fixes the root rather than adding a check. Remaining checks and the bipartite imbalance give g·p^(β−o) states. This does not settle the unrestricted threshold gap.

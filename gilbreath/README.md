@@ -25,3 +25,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Exact uncapped cooling-deadline index
 
 [Persistent reflection](https://github.com/eliottcassidy2000/math/commit/94fb982a61aa4ec5b822a6ad1be0f72c05775780) queries all suffix deadlines without paying for the height cap or the number of accepted intervals. It works on a supplied finite diagonal; it does not prove that the actual prime diagonal reaches its terminal target.
+
+## Sharp noiseless read densities below four contacts
+
+[The general-stencil result](https://github.com/eliottcassidy2000/math/commit/08d2e491bcc57f3a86841ab5cc11308f26a85010) closes the exact two- and three-contact comparison coefficients for every fixed nonconstant binary stencil. Two guarded payloads let one XOR serve both raw pins because the low-contact budget permits at most one active payload. The corresponding noisy coefficients and actual prime-contact prevalence are separate questions.

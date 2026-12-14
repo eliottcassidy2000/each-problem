@@ -89,3 +89,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Short unmarked endpoint law in the random wheel
 
 [Exact short-step and packet transition](https://github.com/eliottcassidy2000/math/commit/9aaf1cb4a89e6e5a8cac0cd68d86b2634bfb6adf): the conditional likelihood at a typical exposed unit converges to Poisson–Gamma shot noise (ordered Poisson integrals for packets), unlike the wrapped Gamma with the full wheel mark. A two-fiber CRT calculation is necessary for typical-start convergence. The two-sided cutoff transfers to the natural n-th exposure in the independent Granville set; no claim for actual prime gaps or the prime-3 edge.
+
+## Exact later parity from two measured antidiagonals
+
+[Affine minimum and replay](https://github.com/eliottcassidy2000/math/commit/e5fdd72d3c6f732eb5f12dab77c5acb4ad987f8f): calibrating the minimum odd-cell count over arbitrary later residue tapes certifies every paying band at ranks 32,768–65,536 from just two measured antidiagonals. A separate row-94 cap for the actual finite tape makes these ranks complete; the open step is to replace finite positivity of the affine distance and the finite height audit by genuine prime-side bounds.

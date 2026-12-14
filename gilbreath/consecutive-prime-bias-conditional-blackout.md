@@ -1,0 +1,5 @@
+# Gilbreath: a conditional test at two prime scales
+
+**Open.** [Proof and finite witness](https://github.com/eliottcassidy2000/math/blob/5b16b2285e491bb144f79544a72868f9691a33ea/research/gilbreath_dyadic_blackout_and_consecutive_prime_bias_20261214.md). A conjectural switch-frequency asymptotic for pairs of consecutive primes mod 4 implies that no anchored half-gap parity prefix of length N has a period at most N^θ at sufficiently large scales for any fixed θ<1. This contradicts the unconditional short-interval timing bound for a height-five arrival. Thus that one bias conjecture would imply at most finitely many height-five arrivals, without an effective cutoff; larger origins remain out of scope.
+
+Unconditionally the prefix test verifies a black wall bit at depth 4,194,304, making a residue-one strip of at least that length necessary at any later first wall failure attributed to origin 5. For unbounded depths, replace the conjectural bias by a rigorously varying statistic on whole periods; constant limiting frequency is not enough.

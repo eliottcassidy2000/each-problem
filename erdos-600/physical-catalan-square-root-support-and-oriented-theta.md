@@ -1,0 +1,5 @@
+# Fixed-table Catalan support and oriented theta paths
+
+For the actual common physical rounding table at fixed chart parameters, every minimum-loss assignment on a connected simple triangle-free shore has support at most floor((1+sqrt(beta)) ell(W)/eta), where beta is its full cycle rank, W its normalized total, and eta the smallest positive price. Putting the entire mass at a minimum-degree vertex bounds the optimum; complete bipartite shores with their disjoint perfect matchings show the order is sharp. A protected parallel-path construction separately realizes exact forward, reverse and symmetric kernels. Fractional parts of physical losses show the forward and reverse prices can differ. This does not address the missing marked-chart reduction in unrestricted #600.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/cd75ee531551d5eda4fd531eb700b904d7c0ae54) · [Concept card](https://github.com/eliottcassidy2000/abstract-structures/commit/f3dcf64c8ca77f92c088051850ec83549cee8510).

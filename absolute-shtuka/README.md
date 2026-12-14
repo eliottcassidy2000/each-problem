@@ -29,3 +29,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Dyadic diagonal repairs](https://github.com/eliottcassidy2000/math/commit/e45524cef202e15976d434365104f96dd7483cc5): in the finite linked experiment one anchor-dependent coordinate flag supplies a top-bit repair at every proper rank using only diagonal perturbations. The diagonal-only census is a connected-component polynomial and differs from the unrestricted symmetric census.
 
 [Finite noisy linked-anchor budgets](https://github.com/eliottcassidy2000/math/commit/302efad70489671f3f1310f4cd40f4e41ffb8f79): charge arbitrary erasures of full diagonal charts. For eight sites and rank-four marks, five is the maximum bank with any two sufficient, while twenty is the maximum with any three sufficient. The latter uses a projective pencil obstruction, not individual edge-error correction.
+
+[Complete eight-site survivor spectrum](https://github.com/eliottcassidy2000/math/commit/2ff9a8a0d53f07afd0d304a3eea07f3de428781c): pencil multiplicities unify the exact bank maxima for two through seven surviving marks: 5, 20, 35, 40, 55, 70.

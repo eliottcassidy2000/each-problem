@@ -1,0 +1,3 @@
+# Fixed-span prime-wheel radius
+
+[Proof and checked blocks](https://github.com/eliottcassidy2000/math/blob/b1ce92bf25ef5e95046f7d7578b7f836dffe396a/research/gilbreath_fixed_span_wheel_filtered_prime_block_witnesses_20261214.md). The fixed-span integer optimizer can propose a wall crossing disallowed by mod 3. In the genuine span-14 block at 23 the radius rises from one to two, with a genuine attained block at 1997. The span-10 block at 7 has no alternate admissible positive composition. The passage from finite wheel admissibility to infinitely recurring translated consecutive-prime blocks is conditional on Dickson, not a result on Gilbreath's infinite wall.

@@ -1,0 +1,3 @@
+# Laminar wheel inverse
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/65caa5d970bdd071bc3500cb62de9909dbf8c831/research/gilbreath_laminar_nested_span_wheel_inverse_tropical_slopes_20261214.md). Conserve zero perturbation in nested spans and pass each child's maximal comparison margin by entry phase. The first radius can be inverted with a bounded slope table and local saturation events rather than arranging all child envelope crossings. This does not give a symbolic inverse with arbitrary internal quotas, nor for crossing constraints or actual consecutive-prime realization.

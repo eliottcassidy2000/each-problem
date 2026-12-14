@@ -1,0 +1,3 @@
+# Linear-size clocks for invisible cofactor packing
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/23ebadb1a550dabafa22aa91c502a920f113c6d0/research/erdos242_linear_clock_invisible_mixed_radix_packing_gauss_20261214.md): on an admissible large companion chart, mixed-radix digits produce two opposite contiguous arithmetic progressions. A prime-order quotient clock of size greater than 37S+1 realizes an invisible cofactor with 2(S+1) divisors; the necessary size is at least 12(S+1)−1. A prescribed prime-power projection gives the same linear capacity with unconditionally chosen composite ports. A new certified squarefree four-factor prime input at 263 retains the three-solution floor. No arbitrary-input coverage or resolution of #242.

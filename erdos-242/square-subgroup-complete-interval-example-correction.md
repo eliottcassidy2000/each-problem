@@ -1,0 +1,3 @@
+# Coordinate correction to the square-subgroup calibration
+
+In the [square-interval note](https://github.com/eliottcassidy2000/each-problem/blob/b14baaaacf348db0aa698ad4ceca216d3696ffc2/erdos-242/square-subgroup-complete-interval-antipodal-test.md), the calibration for N=5²·131³ uses the square generator **a=16**, not a=2. Modulo 23, 131=16=a and 5=−a^(−4) (indeed a^(−4)=18). Thus the three square copies give B=3 and the two nonsquare copies each have absolute logarithm 4. The same no-opposite conclusion follows. The theorem, the other two examples using a=2, and the replay count are unchanged.

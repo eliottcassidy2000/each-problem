@@ -37,3 +37,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## When cyclotomic cover clocks can be separated
 
 [Positive clock splitting criterion](https://github.com/eliottcassidy2000/math/commit/fe67181134f6d94b97d63bd6eb4fc926496890e9): a junction tree is necessary and sufficient for every nonnegative compatible cover to split into nonnegative integral facet covers. All facet obstructions arise for actual binary inverse motifs. The next question is when an indecomposable cover changes the attainable *multiplicities*, rather than just the cover cone.
+
+## Mixed cyclotomic and Salem modes in noisy covers
+
+[The factor extraction theorem](https://github.com/eliottcassidy2000/math/commit/ae305ed58e07324f958d3b30731813fc7dad9c2f) forces a constant excess when the value at one of a unit-circle-free divisor fails to divide the noise multiplicity, even though other factors may have irrational circle roots. An explicit binary motif also has square-root, inverse-linear and exact regimes. This is an arithmetic classification inside the binary read model, not the prime-gap conjecture.

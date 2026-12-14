@@ -21,3 +21,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Where the wheel algorithm loses information
 
 [The prime-registry theorem](https://github.com/eliottcassidy2000/math/commit/a61842f59d7d96a64c4bdccc0bd661e0933ba4e9) distinguishes evaluating the missing-residue polynomial from extracting the expected CRT phase count. The latter is tractable at bounded registry-augmented width but #P-hard on disjoint physical stars alone. This reduction allows long CRT offsets; whether special short-span families avoid the obstruction is a separate geometric question.
+
+## Exact uncapped cooling-deadline index
+
+[Persistent reflection](https://github.com/eliottcassidy2000/math/commit/94fb982a61aa4ec5b822a6ad1be0f72c05775780) queries all suffix deadlines without paying for the height cap or the number of accepted intervals. It works on a supplied finite diagonal; it does not prove that the actual prime diagonal reaches its terminal target.

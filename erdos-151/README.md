@@ -23,3 +23,7 @@ A triangle-free edge selector that hits every maximal clique would suffice in th
 ## Fourteen arbitrary free edges at degree nine
 
 [Proof](https://github.com/eliottcassidy2000/math/blob/2ef48f4dad696d71ba458227f3537ab13b96fa30/research/erdos151_fourteen_arbitrary_free_edges_order_forty_20261214.md): for n≥40 and d=9, a safe ten-set exists with up to fourteen free edges, without a matching assumption. Charge exceptional contacts only in the actual nonisolated link. A simple-mate pile and a receiving-center inequality handle large exposures; the last two-isolate case uses an exceptional insertion with at most one contact to the clean class. This is a safe set, not necessarily a full-neighborhood extension.
+
+## Sixty-five total free edges in the no-touch case
+
+[Proof and integer ledger](https://github.com/eliottcassidy2000/math/blob/048303f08e35f476c750deaa2ce518b6ace97285/research/erdos151_no_touch_sixty_five_total_free_edges_forced_outside_charges_20261214.md): at order n≥40 and d=9, if no free edge touches maximum degree, up to 65 global free edges are allowed. A failed swap involving a double-free outsider forces a further free edge among its usable mates outside the original cut. This is a total-edge bound, not a 65-crossing-edge bound; the marked-center case remains separate.

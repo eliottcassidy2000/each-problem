@@ -8,3 +8,5 @@
 - [Critical moving-window transport](https://github.com/eliottcassidy2000/math/commit/0455781a3b98f2ce5a326757c387be2ac9c33395) with [shared guard deadlines](https://github.com/eliottcassidy2000/math/commit/7fce0565ebaecc0d9c26aecd7edb0071fcb55c4b): exact spatial profile region at a superlinear modulus budget, unrelated to a prefix-density counterexample.
 
 **Next falsifiable test.** Find a general decomposition into orderable or bounded-mark rows, plus a tail of summable verified activation cost; marginal convergence alone will not give it. A separate route must prove the relevant Abel phase limits, not just stability in an idealized tape.
+
+[One-owner refinement](https://github.com/eliottcassidy2000/math/commit/307ac97e48e53209b822ffa9153d42aa1e59e700): uniform convergence of all witness thresholds and residue charts extends to bounded one-sided compatible-gcd ownership and to countable mixtures with summable linear Haar charge. For natural density keep the global sparsity assumption on moduli.

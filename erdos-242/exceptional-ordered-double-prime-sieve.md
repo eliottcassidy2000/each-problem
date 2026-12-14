@@ -1,0 +1,3 @@
+# A sieve for primes above the ordinary ordering cutoff
+
+The [ordering clock](https://github.com/eliottcassidy2000/each-problem/blob/470ee5f366902d2e552469b09508af594c7e5818/erdos-242/ordered-type-ii-prime-size-clock.md) isolates a rare higher-rung branch. [The cubic and sieve proof](https://github.com/eliottcassidy2000/math/blob/07c0434927315eb232d7fb22a8e2408d4b405d05/research/erdos_straus_ordered_double_exception_prime_cubic_sieve_erdos_20261214.md) improves its prime count to Oₘ(P^(1/3)/log P) for every fixed even numerator m≥4. At m=4, first-higher-level exceptions are 23 mod 32. The 7 mod 32 branch can only come from the higher levels and has O(P^(1/5)) candidates. These bounds concern rows above the ordinary cutoff only, not whether a prime has a Type II witness.

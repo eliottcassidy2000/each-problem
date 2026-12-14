@@ -1,0 +1,5 @@
+# Prime-size bound for actual short Type II doubles
+
+[Exact ordering clock and replay](https://github.com/eliottcassidy2000/math/blob/d05dd79854c67aaf8a390fda3d8dab7d5ce1fc8c/research/ramanujan_erdos_straus_double_ordering_clock_and_prime_size_ceiling_20261214.md). Write L=floor((p+2m+1)/(m(m+1))). For 1≤K<p the count is at most K+floor(min(K,L)/m) plus O_m(log K) explicit exceptional higher-tier rows. The extra term is zero if p is not −(2m+1) mod m². For m=4 and K=p−1, the allowed surplus is p/80+O(log p), not p/4.
+
+There is also a uniform density-zero exceptional set: among primes p≤P, only O_m(P^(1/3)) can have *any* double row above L. In such a case p=P_j(N) exactly, and P_j(N)≥(m(m+1)−1)Y_j(N)−(m+1). The Pell growth bound Y_j(N)≥m^(4j+1)N^(2j+1) gives O_m(P^(1/3)) candidates for j=1, and O_m(P^(1/5)log P) candidates in all higher levels. This upper bound counts all candidate integers, without requiring a prime-value conjecture. Thus the log correction can be dropped for every K<p for almost all primes. It says nothing about existence of even a single witness.

@@ -1,0 +1,3 @@
+# Erdős #242: hyperbolic rational witness bank
+
+**Proved average, not all-prime coverage.** [Proof](https://github.com/eliottcassidy2000/math/blob/3eb5f53c6e28790ceaffceb0db07cc2952191771/research/erdos242_hyperbolic_fraction_bank_distinct_row_mean_20261214.md). Permit coprime divisor ratios of product at most m^beta at residual m, with beta<1. In the trimmed range the expected number of collisions from either common or different auxiliary primes is o(1), and the leading distinct-row mean is double that of the balanced square at the same maximum product. This does not increase the exceptional-set exponent by itself: no uniform CRT-cell collision bound is proved.

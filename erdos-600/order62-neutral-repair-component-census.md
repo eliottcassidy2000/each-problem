@@ -41,3 +41,9 @@ if(JSON.stringify(neutral)!=='{"1":[24,24],"2":[36,114],"3":[0,28],"5":[32,0]}')
 ```
 
 No conclusion for unrestricted order 62 or for #600 as a whole is implied.
+
+## Six-deletion update
+
+The [six-deletion eligibility census](https://github.com/eliottcassidy2000/math/blob/f8264407a6085a393f26e888f70a4653269e8cf1/research/erdos600_order62_six_deletion_joint_cap_obstruction_20261214.md) admits 400 connected deletion supports with exactly six individually eligible insertions, and 48 with seven. None gives even a neutral repair. For the former 400, test all six insertions: 144 give both a zero-page edge and a three-or-more-page edge; 256 give an overfull edge only. For the latter 48, test each of the seven six-insertion subsets: all 336 have an overfull edge and no zero-page edge. Thus within six deletions every neutral edit must still consist of certificate components of size at most three. As before, this does not assert separate legality for the components.
+
+To replay, use the [six-deletion script](https://github.com/eliottcassidy2000/math/blob/3cfed91d9f7a7a86df2b7ba7ded2240efe745362/research/erdos600_order62_six_deletion_joint_cap_obstruction_20261214.js), retaining equality when collecting the candidate supports. For each candidate at size six, choose all six eligible edges if exactly six occur, otherwise drop each of the seven edges in turn. Reuse its full page-check loop and tally the two flags (an overfull edge and a zero-page edge) instead of asserting positive gain.

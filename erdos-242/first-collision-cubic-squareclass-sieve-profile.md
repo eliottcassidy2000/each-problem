@@ -1,0 +1,3 @@
+# Exact squareclass sieve weights on the first collision state
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/5738b7df89e662de96504f2a3ad4a6a594b57090/research/ramanujan_straus_collision_plastic_unit_squareclass_frobenius.md): for fixed positive squarefree seed core d, the polynomial f(dm²t²+1) has no roots mod good primes inert in Q(sqrt(d)). Otherwise its root count is 2, 6, or 0, according to the class-field read for discriminant −23. The square core factors into two coprime cubics and supplies no attainable first states. This is a local obstruction and exact root-count law, not a prime-value theorem or a solution of #242.

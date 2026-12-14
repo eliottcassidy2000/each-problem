@@ -1,0 +1,3 @@
+# Exact fourteen-phase map on a forced odd companion core
+
+For prime d and r=2d+1>217 with r≡11 mod24, consider the row X=(P+r)/4=3dT with T prime, under P≡1 mod840. Ten input phases mod r give exactly one decomposition and four give exactly two; every other phase gives zero in this core. At r=227, actual prime witnesses for counts 0,1,2 are 234361, 7543201 and 43707721. Infinitude for each phase at 227 is conditional on Dickson. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/9a8f1f74c3595e49c03a6c39f634c7f063a9a6fe/research/erdos242_odd_companion_all_phase_exact_map_erdos_20261214.md).

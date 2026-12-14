@@ -1,0 +1,3 @@
+# Progressive and erasure geometry of the 35-lane certificate
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/263e553d9a70a67610df002477dd92538afe3dfc/research/gilbreath_pascal_saturated_lane_certificates_erasures_and_nested_orders_20261214.md). All-prefix optimal lane orders are the linear extensions of the fixed witness's inclusion poset. The original bucket coordinates give exact losses for any set of unread lanes by inverse-zeta columns. On the calibrated prime prefix a single erased lane can drop 35 to 19 guaranteed outputs; the worst pair drops it to three. This prices the observed board, not universal prime transport.

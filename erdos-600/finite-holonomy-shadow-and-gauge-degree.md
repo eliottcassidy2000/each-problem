@@ -1,0 +1,5 @@
+# Sparse Hall interface: finite marks and algebraic error thresholds
+
+[Exact marks](https://github.com/eliottcassidy2000/math/blob/29c0c21d27e7eb52d830e5d004c19228aebbfa91/research/ramanujan_hall_collatz_finite_holonomy_shadows_20261214.md): a composite modulus preserves every balanced-subgraph test, and protected subdivision applies the single-exponential group feedback solver without factoring. The same marked operation transfers to finite affine Collatz charts.
+
+[Best proxy error](https://github.com/eliottcassidy2000/math/blob/5c2a013136916e141f454765326db623a24ae224/research/ramanujan_hall_gauge_algebraic_degree_multivalent_proxy_20261214.md): choose the gauge by parametric LP; the optimum is attained and has degree at most the number of physical parent columns. The proxy can use any prescribed positive shape on each unmarked row, including higher valences. This does not by itself supply an exact higher-valence leakage decoder or an all-orders extremal gain. Next: does the algebraic degree bound remain sharp with just two parents per original exit as the number of columns grows?

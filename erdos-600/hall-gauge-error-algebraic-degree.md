@@ -1,0 +1,3 @@
+# Sparse Hall gauge approximation: exact-value obstruction
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/e5c183ae26862af1509676d3fb8651c21abf88c7/research/erdos600_hall_gauge_error_algebraic_degree_20261214.md). Rational trial LPs certify the best physical column error, but its exact value can have degree n−1 on an n-cycle; with N parents the degree is at most N. Keep a rational bracket and feasible proxy if an additive certificate suffices. This differs from exact leakage for a fixed rational exit matrix, which has a rational active-tree witness. Neither all-order limit in the [formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/600.lean) is settled.

@@ -1,0 +1,7 @@
+# Gilbreath: next-bit wall transport is an exact Boolean layer problem
+
+**Target:** distinguish the final positive odd prime-2 wall height 1 from 3 and higher. **Status:** open. A dyadic nominated wall receives large individually nonzero defect terms, but they cancel ([actual-prime theorem](https://github.com/eliottcassidy2000/math/blob/4896cc91cd2e16f1ca6b045bc34f532838fa1091/research/gilbreath_actual_prime_two_wall_dyadic_signed_cancellation_20261214.md)). For the next transport bit, any set of frozen comparison layers has exact rank equal to the number of masks in the union of its downsets. At N=2^s−1 all s maximal masks are necessary and sufficient to span every even correction vector. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/975102b06eb8d999e79c41f745d4556ad78f5652/research/gilbreath_signed_wall_next_bit_exact_layer_rank_20261214.md).
+
+**Failed shortcut:** the final backward layer only ties source addresses in adjacent pairs; complete control there cannot distinguish the two members. Full formal rank also does not imply actual prime configurations can choose these signs independently.
+
+**Next falsifiable test:** project the actual parity-weighted defect source onto the missing Bernstein coordinates of a truncated comparison bank. Establish a law or a counterexample for its signed read while retaining the prime-2 boundary; a generic rank or parity histogram alone is insufficient.

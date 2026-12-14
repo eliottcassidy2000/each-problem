@@ -1,0 +1,5 @@
+# Maximal four-vertex block packing: a finite private-witness bound
+
+For any maximal packing of L induced 2K₂/P₄ blocks in an e-edge cap-one graph, e ≤ 24L²+6L+3. This gives an elementary square-root rounding correction with a constant subtraction at every size; it does not require regularity or a maximum (rather than maximal) packing. After packing, the surviving triangle-free component is complete bipartite and each of its edges has a private deleted witness. If there is a surviving triangle, each deleted witness again supports at most one residual edge.
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/ff6680828e32bba4c8644a9dd94b4eabb694a2ef/research/erdos600_square_root_edge_packing_blowup_correction_erdos_20261214.md). The [discrepancy argument](https://github.com/eliottcassidy2000/math/blob/be646a5ef57db679ec82a7ccd125dba02025731f/research/erdos600_partial_blowup_positive_discrepancy_superlinear_correction_20261214.md) gives the stronger asymptotic interior-density correction, by a different mechanism. Neither disposes of uphill exceptional orders.

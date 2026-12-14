@@ -1,0 +1,3 @@
+# Period-two hot runs
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a42f62d6d218b4e8bcbeba28f9c3ad6a2b7e9a50/research/gilbreath_alternating_hot_run_exact_two_phase_transfer_20261214.md). Compress any alternating pair of fixed drivers with exact constant-size transfer and internal height queries. The shallow consecutive-prime scan through 609997 had 1,005 nonconstant alternating runs of at least four with both drivers hot, including ten alternating 3 and 15 at prime 114553. This compresses the warm trace but does not make the final binary tail pay for it. Next: test mixed exact descriptors at the actual rare largest warm launches.

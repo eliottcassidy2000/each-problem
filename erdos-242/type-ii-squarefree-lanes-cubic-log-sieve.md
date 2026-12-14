@@ -1,0 +1,3 @@
+# Type II: complete divisor indexing and a growing-bank bound
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/cec2ae8299d2a1f520343826da09f0b6c0d4864c/research/erdos242_type_ii_squarefree_lanes_cubic_log_sieve_20261214.md) extends the aligned graph to all Type II decompositions using the squarefree normalization of κ=d²t. The first K lanes contribute 9(log K)²/(8π²)+O(log K) prime-probe dimension. With K=(log X)^(2/3), an unconditional Bonferroni and Siegel–Walfisz argument bounds missed primes by X exp(−(1/(6π²)−o(1))(log log X)³). This is a budget for this short bank. Dickson still gives a conditional obstruction to every fixed bank; Type I is not excluded by it.

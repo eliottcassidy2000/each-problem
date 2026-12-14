@@ -1,0 +1,3 @@
+# One-sided spectral clone/delete bound
+
+[Proof and 4,000 finite checks](https://github.com/eliottcassidy2000/math/blob/03d20d76fcd6e1695fa0b314240cf1fed240cbc7/research/erdos600_clone_delete_one_sided_spectral_and_parity_barrier_20261214.md). In a regular one-page host, batch clone/delete gain has a one-sided spectral term minus a marked page charge. Where the positive nontrivial spectrum is o(degree), a successful batch must move nearly half the vertices and meet nearly every old triangle evenly on its deleted shore. A cap-one parabola graph realizes the small positive spectrum; its exact binary parity code is shore-constant. Robust parity stability and actual extremality are not proved.

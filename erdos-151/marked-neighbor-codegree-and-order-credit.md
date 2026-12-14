@@ -1,0 +1,7 @@
+# Untouched center: near-half marked-neighbor allowance
+
+At maximum degree d≥16 and order at least floor(d²/2), one untouched maximum-degree center with at most floor(d/2−sqrt(d)/4−4) touched maximum-degree neighbors gives a safe (d+1)-set. The finite codegree test is stronger in some degrees, for example it allows 44 at d=100. These are sufficient bounds for the untouched-center branch, not a solution of [Erdős #151](https://www.erdosproblems.com/151).
+
+[Closed-form and finite proofs](https://github.com/eliottcassidy2000/math/blob/00b659b5be9415da64bad11c416f3200e02d1fe9/research/erdos151_marked_neighbors_near_half_by_codegree_20261214.md). The six-cell wedge obstruction rules out K₂,₃ on the simple supports, and triangle-freeness counts common neighbors only on nonedges.
+
+The [order-credit proof](https://github.com/eliottcassidy2000/math/blob/deb52d359cf8d11b5e43d6b57d6c9d994d4a3647/research/erdos151_untouched_center_extra_order_tradeoff_20261214.md) trades each extra vertex above floor(d²/2) for two effective marks, with a one-edge density cost. For example at degree 100 it certifies 44, 46, 48, and 50 touched neighbors with zero, one, two, and three extra vertices, respectively. At four extra vertices the [stronger all-contact result](https://github.com/eliottcassidy2000/math/blob/352b6c1fa9a0bf9cdeb6b8e66b3955387bede055/research/hadamard_erdos151_unmarked_center_quadratic_plus4_20261214.md) removes the neighbor restriction entirely.

@@ -1,0 +1,3 @@
+# Bounded-rank #25 via projected rectangle packing
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/debb385797171acab5c22a79dba3d1187a34b763/research/erdos25_all_bounded_rank_bounded_depth_and_polynomial_roots_erdos_20261214.md). Every bounded outside-prime rank is admissible at bounded exponent depth, for arbitrary labels and delays, and the density equals unactivated Haar mass. For finitely many fixed polynomial-root label sources the exponent bound is unnecessary, with bounded rank still required. In the arbitrary-label case unbounded depths remain untreated at ranks three and higher by this method. The unrestricted conjecture remains open.

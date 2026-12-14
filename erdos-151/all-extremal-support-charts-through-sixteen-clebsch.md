@@ -1,0 +1,5 @@
+# Small extremal support charts all embed in Clebsch
+
+**Partial model result.** At every order from 1 to 16, every maximum-edge triangle-free K₂,₃-free support chart is induced in the Clebsch graph. The five top widths are rigid, with deletion sets empty, a vertex, an edge, a three-site path, or a square. At 10 there are two types, with seven and eight squares. [Classification and pinned replays](https://github.com/eliottcassidy2000/math/blob/822563f3e09e34a349a89dd3ce1dece14ef3ee07/research/erdos151_all_extremal_small_support_graphs_induced_in_clebsch_20261214.md).
+
+The [one-missing-root theorem](https://github.com/eliottcassidy2000/math/blob/5ee27eac216e64cfa587a88a95d72477e3dc7e13/research/erdos151_saturated_support_unique_missing_root_20261214.md) identifies the unique r-regular completion in the triangle-free, codegree-bounded setting when the edge count is exactly that of one vertex deleted from the saturated parameters. This classifies support charts only. It does not establish a marked host, settle the order-42 case, or solve [Erdős #151](https://www.erdosproblems.com/151).

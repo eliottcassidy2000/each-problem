@@ -1,0 +1,3 @@
+# Erdős #242: parity-aware triple packets
+
+**Partial, exact at a proposed row.** [Proof and executable replay](https://github.com/eliottcassidy2000/math/blob/97e8d48c24cf61bab6af79319e3c5b3b3d201320/research/erdos_straus_parity_packet_triples_and_quotients_20261214.md). Keeping both sign layers of disjoint packets and applying a finite additive-growth bound certifies 90 additional sampled rows beyond the parity-aware width-two size certificate. The strict example is 4/2357 = 1/595 + 1/65996 + 1/801380. Composite half-cycles admit a sufficient simultaneous quotient test with the same partition and parity choices throughout. This is not coverage of all primes.

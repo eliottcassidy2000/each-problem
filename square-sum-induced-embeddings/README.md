@@ -1,0 +1,7 @@
+# Induced square-sum embeddings
+
+The host has vertices 1,...,N and an edge exactly when two distinct labels sum to an integer square. This is not the graph-labeling convention that adds two squares.
+
+The universal one-subdivision height has the optimal quadratic exponent by counting the vertices of subdivided complete graphs. A [general quadratic construction](https://github.com/eliottcassidy2000/math/commit/d8ec75a306c3d339c32b564fc8e6c983dd893834) gives leading constant at most 64; [bipartite originals](https://github.com/eliottcassidy2000/math/blob/d616add5c2390ae3100868bd484fe92df40547a7/research/square_sum_bipartite_subdivision_parity_scale_20261214.md) have leading constant at most 12+8√2, or 16 for equal shores. These are upper constants, not optima. Neither proof embeds the unsubdivided original graph.
+
+The [near-quadratic forest argument](https://github.com/eliottcassidy2000/math/blob/ad88fbf125ad89613c6b19196929c26c0925d26c/05-knowledge/results/induced_square_forests_subdivisions_20261019/INDUCED_SQUARE_FORESTS.md) leaves a separate question: can every n-vertex forest be embedded **without subdivision** below Cn² for a universal constant C? Its greedy degree/codegree proof has a subpower loss. Next test: find a quadratic-scale reservoir where the occupied vertices have small aggregate common-neighbor load, rather than assume pointwise bounded codegree in the full interval.

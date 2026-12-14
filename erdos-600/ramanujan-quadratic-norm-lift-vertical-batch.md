@@ -1,0 +1,5 @@
+# Joint-only augmentation for a quadratic progression host
+
+[Proof and codegree table](https://github.com/eliottcassidy2000/math/blob/d4d71c0884555891cf31f27e7c12135e0c21c094/research/ramanujan_erdos600_quadratic_norm_lift_vertical_batch_20261214.md). In order 3q³, q a power of three, the cap-one host has 3q⁵ edges. Single-edge, arbitrary one-center and remote-center repair all fail. Nevertheless the optimal insertion-only gain is 3q²F₂(q), since every possible addition lies within one vertical fiber and no old triangle acquires a new page. The lower bound n uses disjoint vertical triples, which even preserve cap one.
+
+Thus three local necessary signals all vanish on a regular dense host that is far from locally optimal under coordinated additions. This does not yield a restriction on the actual cap-one extremizers because the construction itself is not extremal. Look for vertex classes in a real extremizer that are pairwise old-codegree zero and have at most one neighbor per class from outside; those are sufficient conditions for independent internal packings.

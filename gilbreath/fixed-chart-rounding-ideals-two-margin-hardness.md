@@ -1,0 +1,3 @@
+# Fixed-chart near-cell rounding and two margins
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2a40f0e36bf957ee6f72239e9d76f138a162f806/research/gilbreath_fixed_chart_rounding_ideals_two_margin_hardness_20261214.md). A common rounding phase explores only a chain of the exact implication ideals. Optimize one score by min cut; two arbitrary dense unit-weight signed inequalities are strongly NP-complete in a fixed overlapping chart, even with constant gap and radius. Next test: whether the coefficient restrictions on rows of a single genuine signed-cycle sheet restore tractability. No conclusion about the infinite prime wall.

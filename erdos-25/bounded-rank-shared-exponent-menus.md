@@ -1,0 +1,5 @@
+# Bounded rank and finite exponent menus at shared primes
+
+Natural density equals the unactivated Haar survivor mass for arbitrary labels and delays with activation at or after the modulus. Outside a bounded fixed core, the number of prime factors is bounded; only primes shared across *different* support sets need a bounded number of possible exponents. The numerical exponents in each menu can be arbitrarily large, and a prime private to one support has unrestricted powers. [Proof](https://github.com/eliottcassidy2000/math/blob/772b42062cc1996a559230527d0226adcde82408/research/ramanujan_erdos25_bounded_rank_finite_shared_exponent_menus_20261214.md).
+
+Different supports use the capacity on their exact common projection; identical supports use an exponent convolution. If fractional packing is bounded, duality gives a summable cover and finite truncations reduce the rank. Thus the result is not an energy-zero-only case. Rank two already has an arbitrary-power theorem, and a separate proof covers bounded-rank polynomial-root labels with arbitrary powers. Removing the menu condition for arbitrary labels in higher ranks is open here.

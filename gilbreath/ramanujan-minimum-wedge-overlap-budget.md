@@ -1,0 +1,3 @@
+# Exact wedge covering budget once the orange cells are supplied
+
+[Proof and implementation recurrence](https://github.com/eliottcassidy2000/math/blob/6d3fb6029f7bc4a9da9c20adee4153f62b0d3aa9/research/ramanujan_gilbreath_wedge_cover_exact_overlap_ledger_20261214.md). The minimum number of duplicated cells is a sum of triangular cut prices after a linear scan of sorted maximal dependency intervals. In the cap-two example where covering triangles cannot merge inside x>3t, one duplicate suffices. Infinite optimum is the supremum of finite-prefix optima. Missing piece for Gilbreath: prove enough about the actual prime-gap frontier to bound its requested intervals or certify a useful slope.

@@ -1,0 +1,3 @@
+# The least pure fifth-power three-count witness at 263
+
+q=541831 is least, with P=146825599153870334510261754666481. The hard phase makes the fifth-power CRT map invertible and leaves q≡7941 mod 9205. Five earlier prime bases yield inputs with witnessed base-two Fermat failure. The endpoint passes the recursive Lucas certificate and all centered-ratio counts. This fixes the least companion witness, not the least witness additionally requiring a one-triple parent. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bd99baa11b017ad0c08c7a873c497f70f71de2f0/research/ramanujan_erdos242_collision263_least_fifth_power_prime_20261214.md).

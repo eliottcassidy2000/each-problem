@@ -41,3 +41,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Mixed cyclotomic and Salem modes in noisy covers
 
 [The factor extraction theorem](https://github.com/eliottcassidy2000/math/commit/ae305ed58e07324f958d3b30731813fc7dad9c2f) forces a constant excess when the value at one of a unit-circle-free divisor fails to divide the noise multiplicity, even though other factors may have irrational circle roots. An explicit binary motif also has square-root, inverse-linear and exact regimes. This is an arithmetic classification inside the binary read model, not the prime-gap conjecture.
+
+[Five-cycle wheel cooling](https://github.com/eliottcassidy2000/math/commit/46a19835a51ce9b238b07f0a31ab780adfaf6b2d): cap-five cones wholly after 11 lose normalized height three by depth 41; the smaller wheel admits a periodic survivor. At cap six the wheel through 11 kills height four by depth 33. This is a local handoff, not control of actual cones anchored at 3 across larger prime gaps.

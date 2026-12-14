@@ -1,0 +1,3 @@
+# Gilbreath: transported checksum degree and output rank
+
+Exact on the 58-label seven-cell chart with the one-predecessor decision: the unique six-tap known-erasure support is quadratic, the hidden permanent-slot fill at the same support is cubic, and blind compaction requires rank four at the six-raw-tap optimum. Scalar affine compaction is impossible regardless of tap count. These are finite interface tests, not a prime-history bound. Next: price two older gaps and independent unknown corruption in a wider trusted window. [Proof and replays](https://github.com/eliottcassidy2000/math/blob/1d2293b9802f59a51954b3ca002eb3594947bf1f/research/gilbreath_cap14_transported_checksums_degree_and_affine_output_rank_20261214.md).

@@ -1,0 +1,3 @@
+# Six fibers are the first spectral blind spot in crown transport
+
+[Theorem and standalone replay](https://github.com/eliottcassidy2000/math/blob/b07a241cfbe1e956a62d0a02cf18a370ebe456b2/research/ramanujan_erdos600_crown_holonomy_first_spectral_blindness.md). All local crowns glue with page cap t−2. The full marked closed-walk read is faithful up to fiber relabeling for t≤5, and fails at t=6: the nine-site rook host yields two non-isomorphic cospectral 54-site cap-four graphs. A simultaneous two-loop read distinguishes them while all words tested separately agree. This is a fixed-host structural theorem. It does not settle the unrestricted cap-one/cap-two comparison at order 62 or the asymptotic question.

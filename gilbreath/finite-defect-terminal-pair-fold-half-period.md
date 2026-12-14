@@ -1,0 +1,3 @@
+# The finite-defect rail test halves its period
+
+[Theorem and exact replay](https://github.com/eliottcassidy2000/math/blob/94b62815484a4010a9c36ead203e96e212628775/research/ramanujan_gilbreath_global_half_period_by_terminal_pair_fold.md). For an arbitrary prescribed finite binary defect tape, let P be the next power of two after its final nonzero address. Outside the single-spike phase orbit, any infinitely clean rail is already periodic with period dividing P/2 from address zero. A rail that flips across P/2 occurs only at one explicit spike phase. This gives an exact smaller finite verifier. It does not establish that prime gaps fit any finite-defect model, nor does it settle Gilbreath's conjecture.

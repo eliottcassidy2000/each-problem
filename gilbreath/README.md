@@ -17,3 +17,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Extent of geometric independence in the fold model
 
 [Sharp bank-size threshold](https://github.com/eliottcassidy2000/math/commit/b57e99f29ab5e8dcb322162a0153d5ba14b3db37): geometric independence holds jointly for any sublinear bank. A positive fraction has Gaussian variance 1−ρ rather than 1 in the aggregate. This is an exact asymptotic for certified combinatorial words, not an actual prime-gap law. The transfer test is whether actual prime-profile weights preserve the same simplex curvature.
+
+## Where the wheel algorithm loses information
+
+[The prime-registry theorem](https://github.com/eliottcassidy2000/math/commit/a61842f59d7d96a64c4bdccc0bd661e0933ba4e9) distinguishes evaluating the missing-residue polynomial from extracting the expected CRT phase count. The latter is tractable at bounded registry-augmented width but #P-hard on disjoint physical stars alone. This reduction allows long CRT offsets; whether special short-span families avoid the obstruction is a separate geometric question.

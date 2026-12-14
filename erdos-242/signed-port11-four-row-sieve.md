@@ -1,0 +1,3 @@
+# A four-row sparsity bound in the hard progression
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/98b4d46627c9e7e69e16a255655c929db9c0c442). At p≡1 mod 840, the row with N=(p+11)/4 fails only for all-square active lists or the mixed multisets {3,2}, {3,6}, {3,2,6}. Together with the mod-23 classification and rows 3 and 7, the simultaneous failures of those four named forms number O(X (log log X)^4 / log^3 X). The safe-prime bank up to 467, with port 3 also included, covers the 6,556 hard-class primes through 20 million. Remaining task: force a winning row on every member of the infinitary sifted residual. This is not a complete proof of #242.

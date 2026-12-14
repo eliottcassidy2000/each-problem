@@ -9,3 +9,5 @@ The [near-quadratic forest argument](https://github.com/eliottcassidy2000/math/b
 ## Subdivided stars
 
 [Free center](https://github.com/eliottcassidy2000/math/blob/df1ce84961d2e01b9056bb59086d180a323cc1d3/research/square_sum_subdivided_star_free_center_sharp_constant_one_20261214.md): the exact leading height is r². Nonsquare CRT classes remove port conflicts by averaging the center, and a prime-multiple rough gap gives private leaves. [Center fixed at 2](https://github.com/eliottcassidy2000/math/blob/ea90b44964f5357d20b2ae6ea984e641c7689211/research/square_sum_center_two_subdivided_star_sharp_16_over_9_erdos_20261214.md): the exact leading coefficient is 16/9. These resolve the star cases only, not arbitrary forests.
+
+[Quantitative free-center bound](https://github.com/eliottcassidy2000/math/blob/ede3552dee031872dc2fc7b476040bb35318d8f6/research/square_sum_free_center_star_loglog_rate_20261214.md): r²+2r−2 ≤ H(r) ≤ r²+O(r²/(log log r)^(1/3)), by balancing the smallest allowed roots against the nonsquare center average and using the physical moving-window gap sieve.

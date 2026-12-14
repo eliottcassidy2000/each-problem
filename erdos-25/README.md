@@ -19,3 +19,7 @@ At a shared prime control the union within each fixed residue before averaging c
 ## Omitted-one pair guards: a single optimal cutoff
 
 [Convex prefix theorem](https://github.com/eliottcassidy2000/math/commit/20051a49bbaef589692c3e0a2e1db0e7d956da93): the arbitrary-weight fractional matching formula has one interval of minimizing prefixes. Binary search finds the cutoff, and arithmetic weights have an explicit square-root transition. This is an exact finite cost calculation, not a density criterion.
+
+## Overlapping prime supports with reciprocal links
+
+[Exact-intersection variance proof](https://github.com/eliottcassidy2000/math/blob/8b43581f152dab66d840098dcd1d401528b0d231/research/erdos25_overlapping_prime_supports_reciprocal_links_20261214.md): after conditioning on the core, bounded-size outside supports with uniformly bounded reciprocal links have covariance O(total row mass). Natural density equals Haar even for arbitrary exponents and finite delays. At support size two the weighted-degree condition allows cycles, infinite overlap, and the connected graph p<q<p². Arbitrary residue systems remain open.

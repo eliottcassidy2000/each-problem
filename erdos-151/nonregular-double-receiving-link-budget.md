@@ -1,0 +1,3 @@
+# Nonregular double receiving-link bound
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/6a30c36d29dc0d173992a0e3aec7c386d636404c/research/ramanujan_erdos151_two_receiving_links_with_degree_deficiency_20261214.md). At n=40,d=9, six free edges in arbitrary placement are allowed if there are at least 31 maximum-degree vertices, or seven if there are at least 36. No matching or no-touch hypothesis is needed for those examples. At n=50,d=10 with at least 49 maximum-degree vertices, thirteen free edges are allowed. The stronger inequality depends on distinct exposed outsiders, incident free edges, and their weighted contacts into the maximum-degree set. This is a neighborhood-extension theorem, not a solution of unrestricted Erdős #151.

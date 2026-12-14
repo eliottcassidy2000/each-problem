@@ -44,3 +44,7 @@ The [matching obstruction](https://github.com/eliottcassidy2000/math/commit/6071
 ## Actual mod-five cost: third-relation extension
 
 [The physical extension theorem](https://github.com/eliottcassidy2000/math/commit/d0e658d46d3e5d0fc6d367e81ba02ca58a468320) shows that an eight-port two-relation chart needs four new ports for any third relation, and equality is three disjoint blocks. Any three-relation space has at least ten ports. The ten- and eleven-port possibilities reduce to projectively thin cases; unrestricted Erdős #600 is not claimed.
+
+### Maximum packing stability and witness reuse
+
+[Coefficient three and stability](https://github.com/eliottcassidy2000/math/blob/ab8d1c0cb910e928e1f5d544b3e252e7860757a3/research/erdos600_maximum_packing_coefficient_three_20261214.md#stability-at-coefficient-3) give a near-complete balanced core, not an all-order gap. The [sharp missing-rectangle budget](https://github.com/eliottcassidy2000/math/blob/b49ce8b30cadf365af70606e4ada83c991f8d367/research/erdos600_witness_count_missing_rectangle_budget_20261214.md) charges each reused exterior witness to actual holes in the core cross matrix. With only linearly many holes, quadratically many distinct witnesses are necessary. The crown graph attains the sharper row-weighted bound.

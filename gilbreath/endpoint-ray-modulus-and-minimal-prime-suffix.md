@@ -1,0 +1,5 @@
+# Endpoint ray modulus and minimal prime suffix
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/d5a830ae9cc80197dbcfb22501022f55be8ee4dc/research/gilbreath_endpoint_ray_exact_modulus_and_minimum_prime_suffix_20261214.md) · [Transfer card](https://github.com/eliottcassidy2000/abstract-structures/blob/04ae056e39d296d0ae88c142d84878ffcc7fba3c/cards/marked-ray-escape/gilbreath-exact-ray-modulus-and-prime-suffix.md)
+
+With the earlier prefix fixed, the entire actual chart and the all-increasing endpoint ray match modulo M exactly when M divides twice the gcd of the outputs of the actual decreasing gates. For a mod-four match, the minimal number of free terminal labels for unbounded apex is one more than the number of trailing closed wall gates. One must still prove a restriction using consecutive primes, not just prime labels. The next test is to combine the ordered reflection contribution with the exact unit-height radius and ask which actual next gaps can reach its first forbidden interval.

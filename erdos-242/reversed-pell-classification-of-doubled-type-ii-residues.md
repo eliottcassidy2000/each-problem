@@ -1,0 +1,5 @@
+# Reversed Pell classification of doubled Type II residues
+
+**Partial structural result, not a solution of [Erdős #242](https://grandchallenge.ai/MATH-PROGRAMME/erdos/problems/0242/).** [Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/d64eb07d9dcb6d354709cd06caca73935f34e5ee/research/erdos_straus_complete_pell_rays_for_double_type_ii_rows_20261214.md). Building on the universal short Type II multiplicity bound, the weighted descent can be inverted uniquely. For numerator m≥4, choose squarefree b and H≥1, put M=mH, and begin (s,t)=(1,M). Apply (s,t)→(s+Mbt,t+M(s+Mbt)). At every iteration the row Y=Hbst has doubled divisor pairs (g s²,g b t²) for all g|H²b, and every doubled pair arises in this way. For p>mK² these are realized as ordered Type II witnesses precisely when the corresponding residue p≡−m g s² mod mY−1 is satisfied.
+
+The first higher Pell ray is at m(m²+1)(m²+2), hence 1224 for numerator 4. Higher rays supply O_(m,ε)(K^(1/3+ε)) doubled row–residue pairs through K. This says nothing about whether every prime has at least one solution.

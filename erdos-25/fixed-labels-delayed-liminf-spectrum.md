@@ -1,0 +1,3 @@
+# Fixed labels: exact delay interpolation
+
+For fixed moduli and labels and arbitrary additional finite activation delays, write λ for the fast lower logarithmic survivor density and δ for the Haar survivor mass. Every γ in [λ,δ] is attainable as the lower density, with upper density δ, by one nondecreasing delay schedule, and there are no other lower densities. The same holds separately with natural lower density. [Proof](https://github.com/eliottcassidy2000/math/blob/8d342bb4a3f88da3a54c868140a701ae44340c4e/research/erdos25_fixed_labels_exact_delay_liminf_spectrum_20261214.md). This characterizes robustness to added delays, conditionally on the fast/Haar discrepancy; the original #25 prescribed-first-term question remains open.

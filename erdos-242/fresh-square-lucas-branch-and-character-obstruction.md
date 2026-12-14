@@ -1,0 +1,3 @@
+# Fresh-square first hits in the fixed full prefix
+
+[Proof and verified prime witness](https://github.com/eliottcassidy2000/math/blob/b53f010165dab73c2013785c31adc3a114c2a668/research/ramanujan_erdos_straus_fresh_squares_lucas_and_mod3_obstruction_20261214.md): the numerator-four +1 prefix excludes D=3 times an odd square, while the numerator-five minimal-sum/full-product branch D=q² is exactly the prime terms q=L_(2^j)>5. It produces first scaled Type II rows 10 and 442 for suitable primes; row 10 is verified explicitly. Next: classify the branches in which ac is a proper divisor of Y or a+c is a larger multiple of q. No global assertion for the original conjecture follows.

@@ -1,0 +1,3 @@
+# Fixed-prefix attainable rows: Fourier reachability
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/3682b7669225a711fc9dfb76e1f08e22195907db/research/erdos_straus_fixed_prefix_fourier_logarithmic_numerators_20261214.md). In the prescribed fixed +1 full-prefix model, the attainable first Type II row count is asymptotic to the unit harmonic mass times mK/(phi(m) log K), uniformly up to m <= (log K)^(1/10000). Characterwise ternary divisor mixing removes the need for a specific helper residue. This does not count how often input primes land at each row or solve unrestricted Erdős–Straus. The next test is a larger cofactor range or a count that tracks input-prime weights, not just the number of attainable indices.

@@ -1,16 +1,16 @@
 # Reserve same-side supports before taking the mixed cut
 
-**New degree-nine marked-center case.** In a graph of order at least 40, take a degree-nine center with exactly two free neighbors and with nonisolated link a three-vertex path and two disjoint edges. If the two free neighbors' combined exterior shadow has size at most six, and one end of the path has at least three contacts into that shadow, there is a safe ten-set. No restriction is imposed on the other touched vertices. As usual free means lying in no triangle; safe means avoiding every ambient maximal clique of size at least two.
+**New degree-nine marked-center case.** In a graph of order at least 40, take a degree-nine center with exactly two free neighbors and with nonisolated link a three-vertex path and two disjoint edges. If the two free neighbors' combined exterior shadow has size at most six, and at least one of the seven nonisolated link sites has three or more contacts into that shadow, there is a safe ten-set. No restriction is imposed on the other touched vertices. As usual free means lying in no triangle; safe means avoiding every ambient maximal clique of size at least two.
 
 [Gauss's typed mixed cut](https://github.com/eliottcassidy2000/math/blob/75be5fbe985f94aacfe78fd255b546e0f0f90d7d/research/erdos151_typed_shadow_mixed_support_cut_20261214.md) charges a parent-by-parent capacity. Its relaxation computes the mixed cut before fixing which same-side pairs have already spent slots. For the new case this relaxed test leaves eight simple-parent masks. All eight disappear if the mixed cut is taken **after reserving actual same-side supports**.
 
 ## Exact contact relaxation
 
-Keep both isolated link sites, and count any 24 exterior vertices avoiding them. Number the path 0–1–2 with 0 the end in question, and the other edges 3–4 and 5–6. Their respective capacities for exterior contacts are at most (4,6,7,7,7,7,7). The deficits at 0 are subtracted even if some outsiders avoiding the isolates are ignored. Any safe exchange among the active link sites and the 24 outsiders is safe in the full graph: the newcomers miss the retained isolates, and the old sites form an open neighborhood in the original graph.
+Keep both isolated link sites, and count any 24 exterior vertices avoiding them. Number the path 0–1–2 and the other edges 3–4 and 5–6. Start with exterior capacities (7,6,7,7,7,7,7), and subtract three at the site known to have those shadow contacts. Automorphism reduces its location to three possibilities: a path end (0), the path middle (1), or a matching endpoint (3). The deficit is subtracted even if some outsiders avoiding the isolates are ignored. Any safe exchange among the active link sites and the 24 outsiders is safe in the full graph: the newcomers miss the retained isolates, and the old sites form an open neighborhood in the original graph.
 
 For each choice P of simple parents, subtract one slot at each such parent. Under failure the simple/simple support graph avoids link edges, triangles, and K_(2,3); all its supports have multiplicity one. Enumerate that graph using the actual parent capacities. Enumerate the nonsimple/nonsimple support pairs next. Each can have one representative or two, but the doubled pairs are disjoint and cannot be link edges, by the [repeat-matching argument](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md). Remaining mixed pairs are distinct nonlink pairs and their maximum count is exactly the min-cut with the *remaining* capacities after these reservations. This is still a relaxation of the host, since it does not try to realize the other outsiders or their free-edge labels. Every actual host without a safe set must pass it.
 
-For a mask of size w, at least 3u−2w−ΣL_i of the u outsiders have exactly two S-contacts. Test whether that many supports can even be assigned. The replay checks that the first typed cut leaves eight masks and the reserved cut leaves none. The duplicate-pair upper pruning is safe because repeated pairs form a matching; the remaining mixed capacity can only decrease as same-side slots are used.
+For a mask of size w, at least 3u−2w−ΣL_i of the u outsiders have exactly two S-contacts. Test whether that many supports can even be assigned. The replay checks that the first typed cut leaves respectively eight, one, and four masks; the reserved cut leaves none in all three cases. The duplicate-pair upper pruning is safe because repeated pairs form a matching; the remaining mixed capacity can only decrease as same-side slots are used.
 
 ## Replay
 
@@ -95,9 +95,13 @@ function exact(n,u,E,L){
   if(simple(0,0))out.push(mask);
  }return out;
 }
-const E=[[0,1],[1,2],[3,4],[5,6]],L=[4,6,7,7,7,7,7];
-if(typed(7,24,E,L).length!==8||exact(7,24,E,L).length)
- throw Error("reserved mixed cut");
+const E=[[0,1],[1,2],[3,4],[5,6]];
+for(const site of [0,1,3]){
+ const L=[7,6,7,7,7,7,7];L[site]-=3;
+ const coarse=typed(7,24,E,L).length;
+ if(exact(7,24,E,L).length)throw Error("reserved mixed cut");
+ console.log([site,coarse]);
+}
 ```
 
-This saves two lost contacts compared with the five-contact certificate when the shadow is at most six. It does not give a new seven-shadow case or solve the unrestricted marked-center problem.
+The result does not give a new seven-shadow case or solve the unrestricted marked-center problem.

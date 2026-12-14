@@ -1,0 +1,5 @@
+# Exact five-fiber cap-two mask and an 81-vertex lift
+
+**Partial.** The [proof and executable certificate](https://github.com/eliottcassidy2000/math/blob/164ec71c9c40aeb316a630f842f447c8814b9048/research/erdos600_uneven_81_vertex_lift_and_exact_five_fiber_mask_20261214.md) give the sharp 51-edge local mask on three independent fibers of size five at cap two, hence F₂(5n)≥17F₁(n). The cap-one value F₁(15)=45 gives an actual gap of at least 6 at order 15; the four-fiber construction gives a gap of at least 9 at order 12 using divisibility and the cap-one degree floor. These small sizes do not settle the asymptotic problem.
+
+An uneven 2/3/4 assignment on the 27-line host gives 969 edges at order 81, of which 150 have one page and 819 have two. The same-edge page property makes the patch local. The 969-edge construction was independently reported in [this parallel note](https://github.com/eliottcassidy2000/math/blob/a1ce39b2230d089c33d0362d560f27487200c716/research/erdos600_unequal_page_lift_969_edges_at_order_81_20261214.md), which also gives a different restricted optimization. No global extremality is asserted.

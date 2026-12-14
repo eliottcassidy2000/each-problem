@@ -1,0 +1,3 @@
+# Five-fiber optimum: 36 versus 51
+
+[Exact rectangle-partition certificate](https://github.com/eliottcassidy2000/math/blob/eccc2eeacf062a1dda5cc3b8888ac168d00d1f53/research/erdos600_five_fiber_one_page_optimum_and_two_page_rigidity_20261214.md): the 5×5×5 cap-one optimum is 36 edges with five types up to reordering shores and relabeling each shore. The cap-two optimum is 51, with one type and page split 15/36. The true local ratio is 17/12. Lifting the 27-line host gives 1,620 and 2,295 edges on 135 vertices respectively. These are comparisons within that specified template, not unrestricted extrema.

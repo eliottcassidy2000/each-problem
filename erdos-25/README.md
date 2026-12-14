@@ -15,3 +15,7 @@ At a shared prime control the union within each fixed residue before averaging c
 ## Vanishing Haar exceptions still read the Turán constant
 
 [Critical-packet theorem](https://github.com/eliottcassidy2000/math/commit/857de5bf8874094d1497513eca9afa28553b4c0a): narrow guard costs grow logarithmically with exact integral and fractional coefficients. The integral coefficient for three-prime guards of four-prime rows is equivalent to the ordinary tetrahedron Turán constant. This is a statement about restricted certificates; the density theorem for arbitrary delayed residue rules remains open.
+
+## Omitted-one pair guards: a single optimal cutoff
+
+[Convex prefix theorem](https://github.com/eliottcassidy2000/math/commit/20051a49bbaef589692c3e0a2e1db0e7d956da93): the arbitrary-weight fractional matching formula has one interval of minimizing prefixes. Binary search finds the cutoff, and arithmetic weights have an explicit square-root transition. This is an exact finite cost calculation, not a density criterion.

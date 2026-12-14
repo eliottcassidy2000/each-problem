@@ -1,0 +1,3 @@
+# Numerical correction: the seven-moment upper supremum is 1/7
+
+In [the all-orders formula and proof](https://github.com/eliottcassidy2000/each-problem/blob/42b9b3916f2ac01356aa690d7442ca93116dcd36/erdos-422/sharp-poisson-two-occupancy-moments-all-orders.md), the first paragraph misstates the seven-moment supremum. It is A_6=(S_6+S_7)/2=1/7, not 44/315. The sharp lower bound 2/15, the general formula, the degree-nine lower bound 71/525, and all finite histogram evaluations are unchanged. For reference, the exact seven-moment bracket is [2/15,1/7) and the nine-moment bracket is [71/525,11/81). The right endpoints are suprema, not attainable at those moment orders.

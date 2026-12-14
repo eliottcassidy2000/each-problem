@@ -1,0 +1,3 @@
+# Fixed-budget Pascal read relocation
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/abf59a13d20aa41928cc8b61f4e20ec222e24697/research/gilbreath_pascal_optimal_lane_relocation_meet_witnesses_20261214.md). Any alternate 35-read layout certifying 35 is meet-closed. A missing bit witness at each forbidden lane gives sharp structural retention bounds even when arbitrary new lanes are allowed. Forbidding 40 or 248 leaves at most 27 old lanes; forbidding both leaves at most 19. Parity feasibility of a full replacement remains separate.

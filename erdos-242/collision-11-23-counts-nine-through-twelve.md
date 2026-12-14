@@ -1,0 +1,3 @@
+# Low-count support at the hard 11→23 collision
+
+For prime P≡1 mod840 and P≡−1 mod253, the companion row at (P+23)/4 **never has exactly ten decompositions**. Counts 9, 11 and 12 do occur, with exact valuation-and-cofactor classes in the theorem table. The proof bounds the cofactor divisor shape from the favorable full residue deck before imposing the hard input phase. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/a18315819b911423315b51b011edeb9febdf5dd9/research/erdos242_collision23_exact_counts_9_to_12_erdos_20261214.md). Infinitude for the listed attainable strata is conditional on Dickson. This is local to the stated denominator and phase.

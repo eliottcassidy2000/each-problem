@@ -1,0 +1,5 @@
+# Two-way clone deficit at a marked nonedge
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/6e35f01c25ae479630aaf86f34e8658a24e150e4/research/erdos600_two_way_clone_tree_components_20261214.md). In a cap-one graph choose a nonedge u,v with s common neighbors. Mark their matched mates on both exclusive neighborhoods. Let m be the number of cross-neighborhood edges incident to at least one mark. The better of the two one-center, insertion-only repairs adds at least max(0,ceil((2s−m)/2)) edges at cap two. Each all-marked tree component provides one gain in one direction or the other by using a leaf or isolate; choices within either direction use disjoint live slots. A six-cycle demand graph realized in an actual cap-one host shows that equality m=2s need not give a clone gain for the marked pair.
+
+This is a local sufficient condition, not a solution of [Erdős #600](https://www.erdosproblems.com/600). For a cap-one extremizer with cap gap g, every such demand graph must have m≥2s−2g. The remaining task is to force a deficient pair or use a different repair in dense extremizers.

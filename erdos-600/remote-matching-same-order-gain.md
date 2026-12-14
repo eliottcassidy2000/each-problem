@@ -1,0 +1,3 @@
+# Same-order remote-matching gain
+
+[Proof and finite bound on math main](https://github.com/eliottcassidy2000/math/blob/2428948b41c13bf572a1641b7934eda7756ce418/research/erdos600_remote_triangle_matching_batched_same_order_gain_20261214.md). Let a=2Δ(Δ−1), where Δ is the cap-one host's maximum degree. Reserve a centers and preserve at least a fraction (n−a)(n−a−1)/(n(n−1)) of a maximum matching. A greedy list coloring assigns each surviving edge a center and adds two spokes, with no deletions. All old pages remain and exactly the old matching edges receive a second page. Therefore if cap-one extremizers have Δ=o(√n) along a subsequence, the corresponding adjacent extremal gap is Ω(n/Δ) along that subsequence. The dense high-degree regime remains open.

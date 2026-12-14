@@ -1,0 +1,3 @@
+# Two-page overlapping band budgets
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5d7d9d0a5ba2e06a147b4cbc9054def58cc7a6e7/research/gilbreath_two_page_overlapping_band_exact_dual_matching_20261214.md). General overlap budgets are NP-hard, but a bipartite crossing graph lets one compute the exact weighted lower bound and a matching witness. Two families may be nested internally yet cross across every pair. The computation begins after the prime bits have supplied all lane reads; it does not fund any unobserved next gap. Next test: find persistent projected band schedules whose nonlaminar reads stay two-page and improve tails funded from actual prime prefixes compared with laminar schedules of equal access cost.

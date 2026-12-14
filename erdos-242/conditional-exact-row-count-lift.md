@@ -1,0 +1,3 @@
+# Conditional lifting of exact decomposition counts
+
+Using any seed prime and finite bank of residuals below it, the [admissible affine construction](https://github.com/eliottcassidy2000/math/blob/d744190a908e2371d7c21235164ace5a8b991e3b/research/erdos242_exact_row_count_dickson_lift_erdos_20261214.md) preserves all zero counts and scales each row's exact integer count independently by 3(2e+1), conditional on Dickson. Offsets may be composite. At the two finite least-residual-83 witnesses, the count vectors end in 5 and 2 respectively, all twenty previous entries zero. Each gives a conditional family with least residual 83 and exactly 15(2e+1) or 6(2e+1) distinct decompositions at 83. These conclusions concern prescribed denominators and do not settle Erdős–Straus.

@@ -1,0 +1,5 @@
+# The neutral phase of a finite denominator bank
+
+[Proof and actual five-port miss](https://github.com/eliottcassidy2000/math/commit/b681b88fcd74c58e1da0bbedf037f15234374fe9). For finitely many positive offsets m≡3 mod 4, even composite ones, force p≡1 mod L with L divisible by m(m+1) at each port. Then (p+m)/4=((m+1)/4)(1+Ln/(m+1)), and all prime factors of (m+1)/4 have Jacobi symbol +1 at m by reciprocity. Exact valuations at any finite set of inspected primes can be fixed without introducing a nonsquare witness. The residual form is 1 mod m. Dickson's conjecture supplies simultaneous prime residual forms and prime p, giving infinitely many misses of the fixed bank, *conditional* on that conjecture. This does not say the actual all-square core is infinite unconditionally and does not touch other denominators.
+
+At p=1,748,041 all five ports 11,23,47,59,83 genuinely fail, while port 71 gives a decomposition. The [phase-stratified stabilizer sieve](https://github.com/eliottcassidy2000/math/commit/6f79641020679a4e9c25b80eb65a80a05b0e2b9e) saves more on nonsquare phases and is complementary, rather than a way to squeeze the neutral core.

@@ -1,0 +1,3 @@
+# Near-critical simultaneous full row count law
+
+[The final near-endpoint result](https://github.com/eliottcassidy2000/math/blob/1ade378028e8824ac177ab3d7cf1c2a93480c803/research/erdos242_critical_fourier_variable_depth_gauss_20261214.md) gives the full relative row law for a density-one set of primes, simultaneously through (log x)^β/V(x), β=4/9−√3/(3π), for arbitrarily slowly diverging V. The relative error and exceptional fraction are O(1/V). This strengthens the exact-circle-average, real-exception and three-window notes, without covering individual outlying inputs. Erdős #242 remains open.

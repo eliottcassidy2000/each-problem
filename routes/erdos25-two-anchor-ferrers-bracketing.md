@@ -1,0 +1,5 @@
+# Erdős #25: two-anchor Ferrers route
+
+**Partial theorem.** Distinct prime banks, arbitrary coprime support factors, and finitely many inclusion chains of right row profiles give the expected logarithmic density even when neither integer nor rational finite-anchor prime screens apply. [Proof](https://github.com/eliottcassidy2000/math/blob/f9a567ac841bcbf0b6902a5b2c890d29a7436ab1/research/gauss_erdos25_two_anchor_ferrers_profile_chains_20261214.md).
+
+**Missing test.** Obtain arbitrarily fine finite rectangle upper brackets for an unrestricted incoherent residue board, or show a genuinely diffuse collection of incomparable profiles can produce harmonic excess. An example with two prime banks and density 1/6 cleanly separates this result from the preceding summable phase-screen theorem. No proof of the full problem.

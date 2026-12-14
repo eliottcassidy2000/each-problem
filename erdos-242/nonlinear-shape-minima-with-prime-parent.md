@@ -1,0 +1,3 @@
+# Least nonlinear hidden shapes with a prime stripped parent
+
+With full 131→263 counts (1,3) and prime stripped parent cofactor T=262U−11, the least hard-progression inputs are 441532388223707761 for U=31³·68659² and 35432669791705717853588389608645759028081 for U=25726711⁵. All lower arithmetic candidates fail an exact Fermat divisibility test at T or P. The extra parent congruence U≡1 mod3 is essential. [Bounded scan and certified endpoints](https://github.com/eliottcassidy2000/math/blob/8afe56424325b26ca21d0e8461f8e3becb0200c7/research/erdos242_least_nonlinear_witnesses_with_prime_parent_erdos_20261214.md). No claim is made about the least (1,3) inputs without the extra primality condition on the parent.

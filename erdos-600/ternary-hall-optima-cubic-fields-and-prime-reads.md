@@ -1,0 +1,5 @@
+# Arithmetic of ternary proxy repair
+
+[Ordinary equal-shape ternary rows](https://github.com/eliottcassidy2000/math/blob/de758d1db6b7bb14bd9afe8964b457e3ddbe0c1a/research/ramanujan_hall_ternary_equal_shape_infinitely_many_cubic_fields_20261214.md) already recover full cubic degree and produce infinitely many nonisomorphic cubic fields on a fixed incidence pattern. [An elliptic Frobenius identity](https://github.com/eliottcassidy2000/math/blob/dd968d76e744e829a6891c12aac32c01315aeb27/research/ramanujan_hall_cubic_splitting_elliptic_frobenius_trace_20261214.md) counts all three splitting types over the varying modular parameter. The arithmetic tract belongs to the proxy radius, not the possibly hard exact Hall leakage, and does not advance the extremal gap by itself.
+
+Next test: refine the modular counts when the integer parameter is restricted by independently specified local conditions; do not infer prime distribution for one fixed number field from a finite parameter sweep.

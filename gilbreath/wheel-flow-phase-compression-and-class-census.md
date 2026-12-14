@@ -1,0 +1,3 @@
+# Wheel-flow radius compression
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ef1fe07a2dbf9885ef6878dd0be0316ad97143f4/research/gilbreath_wheel_flow_radius_phase_compression_and_class_census_20261214.md). One inverse solve per observed prefix class finds the first radius block; at most 2r+1 distinct radius phases remain inside it, with logarithmically many flow tests. Admissible prefix classes can be counted exactly before optimizing. This prices the finite wheel-filtered model and does not make the actual-prime existence claim unconditional.

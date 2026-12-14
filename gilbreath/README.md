@@ -103,3 +103,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Isolated edge splice escapes mod 15 but cools modulo 105
 
 [Exact sparse automaton](https://github.com/eliottcassidy2000/math/commit/135ad5c595093bb78acb4aaa20d4ad79fa31fdbe): one normalized gap 4 at the edge of a cap-three background can keep height 3 forever in wheel 15; wheel 105 cuts off the last hot apex at depth 15. A sieve through 20 million gives a real start 348421 hot at depth 7 for this shape. This is finite wheel/prime work and gives neither an interior splice bound nor a prime-3 theorem.
+
+## Interacting hot fours and a quantitative spacing criterion
+
+[Sharp splice table](https://github.com/eliottcassidy2000/math/commit/6e04fd55c848111119eb0fd47198d7d275f6fec4): modulo 105 two hot fours can survive to depth 30; all-moduli admissibility restricts that to 23. Arbitrarily many hot fours at spacing at least three cool by depth 33; forbidding 404 alone gives depth 35. Applicable only with a normalized cap four. The true-prime local census is finite, and a general height cap/spacing theorem remains open.

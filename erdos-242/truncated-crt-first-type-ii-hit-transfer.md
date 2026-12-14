@@ -1,0 +1,3 @@
+# First Type II hits beyond the full-period barrier
+
+For prime-row moduli mY−1, the short Type II miss probability agrees for actual primes and Haar units to relative o(1) if log K=O((log log X)^(1/3)). An upper bound exp(−c(log K)^2) persists up to K=exp(η(log X)^(1/3)). [Proof](https://github.com/eliottcassidy2000/math/blob/d60860c1542fc7c6eef0c15d2a70fc43ca7bd4b2/research/erdos_straus_first_hit_subbank_truncated_crt_prime_sieve_20261214.md). This gives a density result with a named restricted witness: short Y and a prime row modulus. It does not give a first witness for every p or a lower bound for misses of the full short bank.

@@ -1,0 +1,3 @@
+# Packed cutoff selection
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7a8912d99e74e4e5bf85cfb0190ec435cbff4eec/research/gilbreath_packed_pascal_cutoff_rank_select_20261214.md). Recover consecutive old binary drivers by wordwise Lucas projection and select the required one after an exact shallow launch. On 3,780,990 consecutive actual successors through 63999979 this removes 4,353,817 integral folds and uses 1,464,162 packed output blocks. The certificate returns no new odd wall reads. Next arithmetic target: show that every actual warm arrival can fund its rank request inside the old finite even edge.

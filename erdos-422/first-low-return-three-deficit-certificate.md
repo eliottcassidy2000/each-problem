@@ -53,3 +53,5 @@ if(JSON.stringify(test(7,11))!=="[[[6,5,7,8],[8,2,6,8],[8,3,7,8],[9,2,7,9],[10,2
 ```
 
 [Four-row extension to ≤8](https://github.com/eliottcassidy2000/math/blob/4bd6c00178448809b3c5312a4085b03d47e77187/research/erdos422_first_late_eight_four_row_gate.md): assuming a first hit after index 14, seven ordered parent triples survive, each forcing a previous late 9 or 10 with successor at least 17, and a deficit of at most one at n−5. Test those marked jumps before trying to prove permanence of the 7/8 gap. Neither legality nor infinite omission follows.
+
+[Two-sided certificate for thresholds 8–16](https://github.com/eliottcassidy2000/math/blob/8f3f741681a72455623c8c15f555a2fabe5f1192/research/erdos422_two_sided_deficit_gate_eight_to_sixteen.md): the extra backward read removes the early-parent branch except at 16, where it instead forces an alternate earlier 17 with a large successor. At threshold 8 the required successor rises to at least 20; at threshold 10 a previous value 11–15 needs successor at least 23. Resolving whether these jump types can occur would improve the first-return results, not yet resolve infinitely many omissions.

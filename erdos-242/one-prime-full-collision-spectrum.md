@@ -1,0 +1,3 @@
+# Full lower-bounded spectrum for selected collision pairs
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/fecec082a7be757a95866f969cf862caaf68fdc2/research/erdos242_collision_all_allowed_joint_counts_gauss_20261214.md) gives, under Dickson, any finite list of exact counts (a,b) with a≥1 and b≥3 at independently selected large d→2d+1 pairs on the hard progression. The local lattice formula is unconditional and uses one private prime per companion, together with a prescribed dyadic valuation. The direct row absorbs the dyadic change. Fixed ports may have stronger floors (e.g. 11→23), and this is not coverage of arbitrary p or a solution of #242.

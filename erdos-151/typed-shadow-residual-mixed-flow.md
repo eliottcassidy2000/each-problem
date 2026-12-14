@@ -10,7 +10,7 @@ Keep both isolated link sites, and count any 24 exterior vertices avoiding them.
 
 For each choice P of simple parents, subtract one slot at each such parent. Under failure the simple/simple support graph avoids link edges, triangles, and K_(2,3); all its supports have multiplicity one. Enumerate that graph using the actual parent capacities. Enumerate the nonsimple/nonsimple support pairs next. Each can have one representative or two, but the doubled pairs are disjoint and cannot be link edges, by the [repeat-matching argument](https://github.com/eliottcassidy2000/each-problem/blob/940a9148bc983ab49db263f3c8a3618557cfb822/erdos-151/marked-shadow-distinct-pairs-and-repeat-matching.md). Remaining mixed pairs are distinct nonlink pairs and their maximum count is exactly the min-cut with the *remaining* capacities after these reservations. This is still a relaxation of the host, since it does not try to realize the other outsiders or their free-edge labels. Every actual host without a safe set must pass it.
 
-For a mask of size w, at least 3u−2w−ΣL_i of the u outsiders have exactly two S-contacts. Test whether that many supports can even be assigned. The replay checks that the first typed cut leaves respectively eight, one, and four masks; the reserved cut leaves none in all three cases. The duplicate-pair upper pruning is safe because repeated pairs form a matching; the remaining mixed capacity can only decrease as same-side slots are used.
+For a mask of size w, at least 3u−2w−ΣL_i of the u outsiders have exactly two S-contacts. Test whether that many supports can even be assigned. The replay checks that the first typed cut leaves respectively eight, four, and five masks; the reserved cut leaves none in all three cases. The duplicate-pair upper pruning is safe because repeated pairs form a matching; the remaining mixed capacity can only decrease as same-side slots are used.
 
 ## Replay
 
@@ -96,10 +96,10 @@ function exact(n,u,E,L){
  }return out;
 }
 const E=[[0,1],[1,2],[3,4],[5,6]];
-for(const site of [0,1,3]){
+for(const [site,want] of [[0,8],[1,4],[3,5]]){
  const L=[7,6,7,7,7,7,7];L[site]-=3;
  const coarse=typed(7,24,E,L).length;
- if(exact(7,24,E,L).length)throw Error("reserved mixed cut");
+ if(coarse!==want||exact(7,24,E,L).length)throw Error("reserved mixed cut");
  console.log([site,coarse]);
 }
 ```

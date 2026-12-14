@@ -1,0 +1,3 @@
+# A completion rule for strongly regular support charts
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/d231dc2f1a76520ab5a3e4f32433ad911f1d32bc/research/ramanujan_named_two_step_deficit_erasure_decoder_20261214.md) and [related Clebsch classification](https://github.com/eliottcassidy2000/math/blob/822563f3e09e34a349a89dd3ce1dece14ef3ee07/research/erdos151_all_extremal_small_support_graphs_induced_in_clebsch_20261214.md). The named two-step deficit uniquely reconstructs r missing vertices if k>μ(r−1), or at equality for r≥5. Hoffman–Singleton permits eight; the six-visible Petersen case has two different registrations. This does not certify an arbitrary support chart, increase an order threshold, or solve #151.

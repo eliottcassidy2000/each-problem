@@ -1,0 +1,3 @@
+# Arbitrarily many later marked rows after one first Type II hit
+
+[Proof and verified prime square](https://github.com/eliottcassidy2000/math/blob/c5fd0a17b1af2687af0552b6616b94dee9369d1f/research/ramanujan_erdos_straus_lucas_first_hit_divisor_cube_20261214.md): exact marked divisor cubes exist in every Lucas first-hit branch and also at cubic cutoff equality. At p=2202684133890241 the same ordered pair witnesses four rows indexed by multipliers 1,101,151,15251. Earlier rows remain excluded, but off-spine representations are not controlled. This is a family of multiple Egyptian-fraction representations, not a statement about the unrestricted first-hit distribution or a proof for every input prime.

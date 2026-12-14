@@ -1,0 +1,3 @@
+# Near-cubic fixed-prefix finiteness via elliptic integral points
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/b756568cb3e22c851f14a5d08220b285fc9841c0/research/erdos_straus_near_cubic_boundary_elliptic_trace_finiteness_20261214.md). For each fixed positive displacement d=(t³−1)/m, the Type II witness lane ac=Y, a+c=2q maps injectively to integral points on V²=X³+4dX²+1 over Q(√d), with trace (0,1) over a nonsquare field. Thus it contributes finitely many rows in each bounded positive normalized near-cutoff band. Exact fixture: m=14, Y=9, p=3,644,200,995,795,361. This neither decides the least hit outside the prescribed +1 prefix nor excludes other witnesses. Next test: analyze proper-product and other sum multipliers while keeping d fixed.

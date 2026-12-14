@@ -1,0 +1,3 @@
+# Exact Newton repair geodesics
+
+[Proof and BFS checks](https://github.com/eliottcassidy2000/math/blob/98a8b85d908df070bced112e7425ffdd94956eb7/research/gilbreath_newton_repair_graph_geodesics_dyadic_packing_20261214.md). Between two minimum repairs of a prescribed periodic Newton label pattern, the least number of k-replacement moves equals the optimum dyadic packing of the first differing sum branches. This gives full component diameters, not just the connectivity threshold. It is a result on the exact combinatorial fiber; it does not control how often a prime tape enters that fiber. The next falsifiable arithmetic test is whether physically allowed prime changes cut out a sufficiently rich legal subset of the synthetic exchanges.

@@ -33,3 +33,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Noise thresholds and the cyclotomic motif test
 
 [Noisy sparse multicover](https://github.com/eliottcassidy2000/math/commit/bf3fe22f40df323ddd2fb23c2c559d0cf1781fd5) and [cyclotomic saturation](https://github.com/eliottcassidy2000/math/commit/cd6805b9742d2f1778af9071f5cd1ef5f9eb2d7d) give sharp noisy detection rates at two and three arbitrary-stencil contacts, and decide saturation at two via a finite integral period test. [Gauss's cached replay](https://github.com/eliottcassidy2000/math/commit/c41552aa9111869224b2988705f389b18d398ee0) upgrades detection to adaptive recovery at the same leading cost. None shows prime-contact sparsity.
+
+## When cyclotomic cover clocks can be separated
+
+[Positive clock splitting criterion](https://github.com/eliottcassidy2000/math/commit/fe67181134f6d94b97d63bd6eb4fc926496890e9): a junction tree is necessary and sufficient for every nonnegative compatible cover to split into nonnegative integral facet covers. All facet obstructions arise for actual binary inverse motifs. The next question is when an indecomposable cover changes the attainable *multiplicities*, rather than just the cover cone.

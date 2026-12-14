@@ -1,0 +1,3 @@
+# Fixed-prime Eisenstein ternary Hall proxy errors
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/59de31d919756e15c85ec6860f5346346af47746/research/erdos600_hall_ternary_fixed_prime_two_eisenstein_all_orders_erdos_20261214.md). For every n≥3, a unit-column, equal-shape ternary instance has optimal radius of degree n, with at most 3n+1 rows and coefficients O(n⁵). A regular nilpotent load matrix modulo 2 and one cofactor correction modulo 4 make the polynomial Eisenstein at the same prime for all n. Over the reals the load remains a small perturbation of a median-certified circulant. This concerns proxy repair only.

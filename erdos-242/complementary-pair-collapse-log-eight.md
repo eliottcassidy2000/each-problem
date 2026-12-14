@@ -1,0 +1,3 @@
+# Exact asymptotic strength of the large-port complementary certificate
+
+[Proof and explicit denominators](https://github.com/eliottcassidy2000/math/commit/0e7c399e3e584072d1540685964624fd09a7e5d5). For q≡3 mod 4 and sufficiently large, the universal paired-factor certificate on p≡1 mod 840 reduces to the two tests p in −S_F or −4F S_F, where F=gcd((q+1)/4,210) and S_F is the divisor-ratio set of F. For all sufficiently large q there are exactly 2·3^ω(F) certified classes. The residue coverage of ports through Y leaves relative prime density asymptotic to C/(log Y)^8. This does not count actual failures of those rows or prove all primes are covered.

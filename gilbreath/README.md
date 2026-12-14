@@ -93,3 +93,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Exact later parity from two measured antidiagonals
 
 [Affine minimum and replay](https://github.com/eliottcassidy2000/math/commit/e5fdd72d3c6f732eb5f12dab77c5acb4ad987f8f): calibrating the minimum odd-cell count over arbitrary later residue tapes certifies every paying band at ranks 32,768–65,536 from just two measured antidiagonals. A separate row-94 cap for the actual finite tape makes these ranks complete; the open step is to replace finite positivity of the affine distance and the finite height audit by genuine prime-side bounds.
+
+## Finite robust renewal and why a fixed cap does not suffice
+
+[Measured anchor](https://github.com/eliottcassidy2000/math/commit/430350728d4b5e52539ea533ff5c7a8854868b06): every bounded continuation of length 374 from rank 131,072, with normalized gaps ≤65, gives complete antidiagonals, from a separate finite binary cap and two exact affine parity budgets. [Adversarial control](https://github.com/eliottcassidy2000/math/commit/a13c287b5cccb4e9da6ef79321ad25dd4e9baf96): cap two allows a permanent barrier, but any prefix can be defeated at cap three, and bounded integer tapes can fail indefinitely while respecting an arbitrary fixed odd wheel. The all-order task must use more arithmetic than the fixed wheel and cap alone.

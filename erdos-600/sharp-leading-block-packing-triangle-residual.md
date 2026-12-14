@@ -1,0 +1,3 @@
+# Sharp leading constant for maximal good-block packing
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/dd99813e99cce51251f14dfc8712f5f0a414cede/research/erdos600_sharp_leading_constant_maximal_four_vertex_packing_20261214.md). For a maximal induced P₄/2K₂ packing of size L in a cap-one host, e≤12L²+9L for L≥1. When the residual graph contains a triangle, the exact bound is 12L²+3L+3 and is attained at every L. Triangle-stripping preserves intact block constraints and charges every damaged block against one deleted edge; leftover triangle spokes must use a single corner. This sharpens the finite elementary correction, not the stronger asymptotic discrepancy correction or the open fixed-order gap.

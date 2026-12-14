@@ -1,0 +1,3 @@
+# Exact algebraic Hall gauge repair
+
+[Proof on math main](https://github.com/eliottcassidy2000/math/blob/e87e2746229f7873e2ed0b7e218b73eb388a2c93/research/erdos600_hall_exact_algebraic_gauge_optimum_one_basis_erdos_20261214.md). For rational prescribed row shapes, arbitrary finite arity, and a fixed marked-row set, one can compute both the exact algebraic error and an attaining gauge in polynomial bit-time. A common determinant-root separation bound determines the bisection precision. One basis at the feasible endpoint yields the defining polynomial. A polynomial-bit box retains an optimum and allows removable-singularity extraction of the gauge. This is proxy repair, not exact leakage decoding or a fixed-order extremal theorem.

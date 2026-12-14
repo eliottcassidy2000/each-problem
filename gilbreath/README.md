@@ -29,3 +29,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Sharp noiseless read densities below four contacts
 
 [The general-stencil result](https://github.com/eliottcassidy2000/math/commit/08d2e491bcc57f3a86841ab5cc11308f26a85010) closes the exact two- and three-contact comparison coefficients for every fixed nonconstant binary stencil. Two guarded payloads let one XOR serve both raw pins because the low-contact budget permits at most one active payload. The corresponding noisy coefficients and actual prime-contact prevalence are separate questions.
+
+## Noise thresholds and the cyclotomic motif test
+
+[Noisy sparse multicover](https://github.com/eliottcassidy2000/math/commit/bf3fe22f40df323ddd2fb23c2c559d0cf1781fd5) and [cyclotomic saturation](https://github.com/eliottcassidy2000/math/commit/cd6805b9742d2f1778af9071f5cd1ef5f9eb2d7d) give sharp noisy detection rates at two and three arbitrary-stencil contacts, and decide saturation at two via a finite integral period test. [Gauss's cached replay](https://github.com/eliottcassidy2000/math/commit/c41552aa9111869224b2988705f389b18d398ee0) upgrades detection to adaptive recovery at the same leading cost. None shows prime-contact sparsity.

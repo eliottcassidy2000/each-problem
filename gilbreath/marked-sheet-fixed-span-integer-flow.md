@@ -1,0 +1,3 @@
+# Fixed-span marked-sheet robustness
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/3d468d2ae6a7b421ed7cc4bb8ce8cac314f0b468/research/gilbreath_marked_sheet_fixed_span_exact_interval_flow_20261214.md). Fixing landmark prime labels conserves the corresponding gap spans. Model overlapping exact spans as equality of prefix perturbations; the sharp first-wall witness follows from an integral min-cost flow. This does not realize the perturbation as consecutive primes. Next arithmetic test: impose admissible actual labels on the resulting compact conservation witness and separate unavailable moves from genuine warm-seam persistence.

@@ -1,0 +1,3 @@
+# Lazy adaptive checkpoint through 63999979
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/2e53541a05cfe7c627c7e0a3794ebc553da4fd2f/research/gilbreath_lazy_binary_tail_prime_parity_queries_20261214.md). Reconstruct old binary drivers on demand by actual prime-label parity, performing only the integral folds of the new certificate. The replay from 38873 covers 3,780,990 consecutive successors with maximum stopping depth 161 and no new odd wall reads. A triangular address test gives one new old label address per extended driver when recent bits are cached. The missing infinite step is a bound forcing every launch to hit its old binary tail before the even edge is exhausted.

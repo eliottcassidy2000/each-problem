@@ -85,3 +85,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ## Arbitrary-precision marked obstruction and random-wheel transition
 
 [All moduli and arbitrary depth](https://github.com/eliottcassidy2000/math/commit/4e31d14831aac5793c7b167b27327219c5f9746b): an admissible pattern programs opposite capped apices with just one changed correction, or an arbitrary width-w cap-two row with the whole residue tape unchanged. Consecutive-prime realization is conditional on Dickson. [Independent-retention transition](https://github.com/eliottcassidy2000/math/commit/048a6856afac663b0c3cdfd0186bf66c859b7d36): the residue law at critical resolution depends on which wheel classes are retained, with Poisson, CRT-masked lattice, and escaped-thinning regimes. This is an exact model theorem, not a proof for prime gaps.
+
+## Short unmarked endpoint law in the random wheel
+
+[Exact short-step and packet transition](https://github.com/eliottcassidy2000/math/commit/9aaf1cb4a89e6e5a8cac0cd68d86b2634bfb6adf): the conditional likelihood at a typical exposed unit converges to Poisson–Gamma shot noise (ordered Poisson integrals for packets), unlike the wrapped Gamma with the full wheel mark. A two-fiber CRT calculation is necessary for typical-start convergence. The two-sided cutoff transfers to the natural n-th exposure in the independent Granville set; no claim for actual prime gaps or the prime-3 edge.

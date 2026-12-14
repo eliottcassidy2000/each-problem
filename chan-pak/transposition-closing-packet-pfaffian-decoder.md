@@ -1,0 +1,3 @@
+# Two marked packets with transposition switches
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/bb2d0b6d9f1779e97137bf907f3ea41327d65fbb/research/chanpak_transposition_interlace_pfaffian_packet_decoder_20261214.md). Pack both complementary determinant tests into one Pfaffian; random evaluation tests existence and deterministic rank-two updates extract a verified split. The decoder allows pinned chord colors and runs in cubic field operations. It requires a supplied Hamilton base and two-row alternating components; long circuits and ordinary count attainability remain open.

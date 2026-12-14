@@ -1,0 +1,3 @@
+# Actual-prime tails for variation and shallow rows
+
+[Proof in math](https://github.com/eliottcassidy2000/math/blob/3ff349aac27af9a79e7c3214ae62c541b53ceeb5/research/gilbreath_near_logarithmic_prime_gap_variation_tail_20261214.md). For j=floor(log X/(10000 log log X)), the count of prime starts in [X,2X] with j successive full-gap changes of total absolute variation ≤2j is O(X exp(−j/2)), unconditionally and without a first-gap cap. For j=floor((log X)^θ), θ<1, the separate inverse-row result bounds starts of {0,d} blocks of width j uniformly through depths α log log X, for α<(1−θ)/log 2. It is a counting bound and does not supply the deeper, pointwise exclusions needed for Gilbreath.

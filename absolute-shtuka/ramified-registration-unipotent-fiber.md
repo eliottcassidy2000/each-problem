@@ -1,3 +1,7 @@
 # Nonsplit constant lines at the size prime
 
 [Proof](https://github.com/eliottcassidy2000/math/blob/25436e7d06c7a7c303b09f44d2d5f38af7b5f7a4/research/tournament_registered_spectra_ramified_unipotent_fibers.md): at p dividing n, on the unit-total stratum registered spectra identify exactly the gauge I+tJ through every finite DVR precision. Just two coefficients at an integral anchor bank detect this fiber and one calibrated row-sum coordinate removes it. This supplies an actual finite arithmetic comparison, not descent across places. Next test: classify the nonunit-total fibers or exhibit a marked transition invariant that survives their enlargement.
+
+## Zero-total strata
+
+[Complete residue-field classification and replay](https://github.com/eliottcassidy2000/math/blob/64fec9cd84ff0d9239101f8e3ce9d8e68b854de3/research/tournament_registered_spectra_complete_size_prime_fibres.md). With both margins nonconstant, exactly the unipotent gauge remains, but the third coefficient is essential at zero total: the first two leave an extra scalar J. The classification still lifts through every local precision when both margins remain nonconstant modulo the uniformizer. With one constant margin the field fiber is a zero-sum rank-one affine family; with two constant margins the only additional discrete choice is exchanging the two scalars at the ends of the nonsplit flag. The thickened constant-margin cases remain open.

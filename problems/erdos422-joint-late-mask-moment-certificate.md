@@ -1,0 +1,3 @@
+# Hofstadter Q: joint late-hit mask
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/b561456d309580ebfe53994f15ed6b716477d9e1). On band [2^20,2^21), measure binomial moments of counts up to 2^22, jointly with the bit for a subsequent visit through 2^24. A sharp capped degree-eight test leaves at least 13.484992% absent, versus 13.525581% observed. If mixed moments for the ever-late flag converge proportionally to the Poisson(2) moments, the sharp surviving hole fraction is bounded below by the unflagged proportion times the odd-order moment constant. No pointwise guard, global legality, or full moment/late-hit limit is yet proved.

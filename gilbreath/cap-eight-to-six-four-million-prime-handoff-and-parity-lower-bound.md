@@ -6,13 +6,15 @@ The sieve includes prime 2. Depth starts at the prime row. Replay the ordinary w
 
 ## Exact counts
 
-| Primes | Last prime | First cap 8 → cap 6 | Interval XOR hybrid | Arbitrary XOR hybrid | Late wall coordinate reads |
+| Primes | Last prime | First cap 8 → cap 6 | Interval XOR hybrid | Arbitrary XOR hybrid | Late wall coordinate reads (cap-six model) |
 |---:|---:|---:|---:|---:|---:|
 | 1,000,000 | 15,485,863 | 139 → 141 | 186,907 | 124,511 | 4 |
 | 2,000,000 | 32,452,843 | 159 → 161 | 374,230 | 249,626 | 7 |
 | 4,000,000 | 67,867,967 | 159 → 161 | 750,312 | 500,492 | 7 |
 
-At both larger prefixes the late certificate is literally the same: five forced zeros, then separator coordinates **5 and 45**. The two packed witness intervals are [0,5] and [6,45]; the maximum odd-time block is 25. The exact cap-drop fit at four million has 249,822 even runs of length at least three, 500,492 all-even triples, and two mixed runs. Going from two million to four million increases the early interval price by 376,082 but changes neither the entry depths nor any late witness. Coordinate 45 would absorb later odd-time blocks of length at most 46 on an extension of the **same** supplied cap-six row, not on a newly delayed row.
+At both larger prefixes the late certificate in the supplied cap-six model is literally the same: five forced zeros, then separator coordinates **5 and 45**. The two packed witness intervals are [0,5] and [6,45]; the maximum odd-time block is 25. The exact cap-drop fit at four million has 249,822 even runs of length at least three, 500,492 all-even triples, and two mixed runs. Going from two million to four million increases the early interval price by 376,082 but changes neither the entry depths nor any late witness. Coordinate 45 would absorb later odd-time blocks of length at most 46 on an extension of the **same** supplied cap-six row, not on a newly delayed row.
+
+[The independent stronger cap-four check](https://github.com/eliottcassidy2000/math/blob/af327b694ff62e649212d1824721c5bbb4390e86/research/gilbreath_cap_four_five_million_prime_prefix_and_all_prefix_certificates.md) proves the actual cap at depth 161 is four through five million, and reduces the late price to **five** on both larger prefixes under that stronger promise. The early cap-six-target costs in the table remain unchanged.
 
 ## Where supplied parity stops helping
 

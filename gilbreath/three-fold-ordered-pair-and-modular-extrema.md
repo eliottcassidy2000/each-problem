@@ -1,0 +1,3 @@
+# Keep the ordered common pair over three folds
+
+A shared difference is not a sufficient join key for overlapping Gilbreath cones. On true consecutive primes 389–431 the pooled-difference join predicts {0,2}, while using the same ordered pair leaves {0}. The exact extrema also admit a sorted modular scan including the final centered screen. [Proof](https://github.com/eliottcassidy2000/math/blob/50773cfe36550491a02b31ae150fc593beffb06e/research/gilbreath_shared_pair_three_fold_exact_filtered_extrema_20261215.md) · [76,652-window sample replay](https://github.com/eliottcassidy2000/math/blob/cdcdcb3e4915bf9719f43c32a68ba2d485d7ba8b/04-computation/gilbreath_three_fold_ordered_pair_centered_screen_replay_20261215.js). No wall conclusion.

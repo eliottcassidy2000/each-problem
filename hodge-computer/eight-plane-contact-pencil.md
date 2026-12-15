@@ -16,3 +16,5 @@ Target: produce a coniveau-one residue certificate for the fixed q=1 target X0³
 
 
 - [Nontrivial binary monodromy in the fixed net](https://github.com/eliottcassidy2000/math/blob/c20aa0fd095c702ea124e011824acb1e3bb37d41/research/eight-plane-fixed-net-binary-monodromy-nontrivial.md): the certified fixed ordinary node is antipodal on its vanishing sphere. A full-rank modular Jacobian certificate isolates all singularities; exchanged neighborhoods contribute a norm. The loop swaps the two isotropic lines in the marked mod-two plane. Next test: compute its action on a compatible integral target-specific comparison rather than infer a residue certificate from this binary character.
+
+- [Exactly one geometric node at the pinned witness](https://github.com/eliottcassidy2000/math/blob/a4ee63b5612337d08e9f226b4c2efd6363d3066a/research/eight-plane-fixed-witness-exactly-one-geometric-node.md): an affine commutator closure proves that the three mod-29 rational points are the complete reduced singular scheme; the two toric reductions have no displaced or central singular lift. Thus the actual integral return is one Picard–Lefschetz reflection.

@@ -1,0 +1,3 @@
+# 288-gap mod-192 guard: two batches
+
+**Finite exact.** In the one-spare-unit raw lift chart, the five-band decision with one arbitrary lie costs seven named reads in two batches. It also costs seven on the 535-good-placement optimal promise when physical repeats are forbidden. The lower bound treats all first-batch counts and solves the residual opposite-band interval multicover exactly. [Proof and executable certificate](https://github.com/eliottcassidy2000/math/blob/f77b8c4f6e575451df407d34b87dfd43ad022a1c/research/heraclitus_gilbreath_288_mod192_two_batch_named_labels_20261215.md). This does not establish a bound on the actual infinite Gilbreath wall.

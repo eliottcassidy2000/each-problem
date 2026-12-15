@@ -1,0 +1,3 @@
+# Short capped prime signatures: two fixed XORs
+
+For 3–10 raw half-gaps and specified centered seed/apex masks, the modulo-three wheel makes two fixed contiguous high-bit XORs sufficient at every starting prime above 3. Littlewood's actual cap-three square forces two. Before the wheel, fixed and adaptive costs already separate at seven raw gaps. [Exact scope and replay](https://github.com/eliottcassidy2000/math/blob/8de7fe7482dc81ddb6e25e4fc9dc59d6f5ec99a2/research/gilbreath_cap_three_short_prime_signatures_two_xor_upper_20261215.md). The cap is assumed; there is no statement on a growing-depth parity run or the infinite wall.

@@ -1,0 +1,3 @@
+# Exact sparse conditional reconstruction through 224743
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0d79b35d0f6c7bef3b0eba25203eb476a0bdd737/research/gilbreath_terminal_tie_minimum_sign_certificate_20261215.md): 52,979 comparisons including 19,996 named first ties reconstruct the tested prime prefix from the five-label seed. The optimality is for each endpoint with the known earlier labels and named first tie. Required next theorem: identify usable ties or a reset from the actual next-prime condition, without first computing the full board.

@@ -149,3 +149,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ### Moving Newton basis: turns versus odd tolls
 
 [Turn-count certificate](https://github.com/eliottcassidy2000/math/blob/da0a0b60b4c7fcd9f177d86325170d13f9e17e5c/research/gilbreath-moving-newton-basis-forces-thousands-of-turns.md): for either parity, an actual first-failure route with three units of total loss at depth at least 134,482,470 must make at least 4,093 direction changes before the compulsory final toll. Earlier straight paths are constrained more sharply by an aligned single-pulse rank count. Next test: bound the number of direction changes that a large height can survive at a fixed integer toll, using actual prime geometry rather than parity alone.
+
+### Stronger odd three-loss factor cutoff from a ranked odd row
+
+[Combined Bertrand and ranked two-motif test](https://github.com/eliottcassidy2000/math/blob/1aff76cc4a5ee173581174d3d30165da6e646cf1/research/gilbreath-odd-three-loss-factor-cutoff-from-ranked-odd-row.md): every prime divisor of G−1 must exceed **345,744,867,381** in an odd three-loss first failure. This supersedes the 29-bit factor cutoff for that route. It does not settle rougher G−1, higher tolls, or even arrivals.

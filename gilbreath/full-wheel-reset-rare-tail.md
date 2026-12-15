@@ -1,0 +1,3 @@
+# Rare full-wheel three-flip fractions
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/e96c0069edb91f94a2a6865dce329fdf5fe5f0ef/research/gilbreath-wheel-three-flip-double-exponential-left-tail.md): in the limiting odd-wheel law the at-most-three-flip fraction Z satisfies t² log log(1/Pr(Z≤t))→C²≈1.12503716. A moving-band version applies to odd D≤X while C²/t²≤(1−ε)log log X. Conditioning on the rare event forces the active prime powers to be asymptotically extremal for their own modulus. This is a result about the full-wheel sign-edit budget, not prime-label survival or Gilbreath's conjecture.

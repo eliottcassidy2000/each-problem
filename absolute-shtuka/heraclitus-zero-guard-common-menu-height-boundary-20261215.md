@@ -1,0 +1,3 @@
+# A common menu can cost height before any witness is solved
+
+[Exact two-line obstruction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/0fc6a42769260e74d3933d87ab2755ecadcca2f1/sources/heraclitus-zero-guard-common-row-hexagonal-height-20261215.md). Even with fixed evaluation, local binary coefficients and zero guard throughout, two prime packets with different marked lines force a common rank-preserving chart of growing coefficient height. This blocks inferring an intrinsic height bound solely from CRT realization and correct local ranks. It does not rule out a better actual arithmetic chart.

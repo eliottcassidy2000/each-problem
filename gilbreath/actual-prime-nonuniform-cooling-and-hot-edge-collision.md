@@ -1,0 +1,3 @@
+# Fixed-depth right rows are unbounded
+
+Pintz's large-endpoint-gap theorem combined with the linear boundary-driver cost gives arbitrarily large heights in every fixed-depth row of the infinite consecutive-prime half-gap tape. With two hot endpoints the common top driver cancels and the error at their first merger is at most (k−1)B. Under Dickson, a separately constructed admissible block realizes an exactly prescribed finite height at the chosen depth. None of these assertions implies a value at the prime-2 wall. [Proof, primary sources and replay](https://github.com/eliottcassidy2000/math/blob/382204e53c0ba4ddc1037e1b6ef744ff79fc7099/research/gilbreath_actual_prime_nonuniform_cooling_and_two_hot_edge_collision_20261215.md).

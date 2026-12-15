@@ -1,0 +1,3 @@
+# Marked Pascal tail for an actual-prime batch
+
+The [batch bound and examples](https://github.com/eliottcassidy2000/math/blob/a6748aa8ffa5317303a6027d7650f26e37d80da7/research/gilbreath-pascal-tail-batch-certificate.md) certify T genuine prime apices using the binary suffix mass at one marked edge and a ceiling H on the next half-gaps. At T=2ʰ the sufficient strict threshold is (H+2)3ʰ−3·2ʰ. A clipped Pascal shift retains one additive boundary charge per row. The full conjecture remains open; a replenishment inequality tying the certified binary suffix mass (not its unrestricted parity count) to future prime gaps is the next test.

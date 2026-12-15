@@ -1,0 +1,3 @@
+# Grouped driver residues in the free-branch tie model
+
+An exact residue filter on binary-sized drivers can be projected to the few distinct doubled residues under strict domination. Different solutions to the projected counts and different lifts inside the same count both produce distinct endpoints. The named tie is input, and the Hexagon preprints are assumptions for their algorithmic and arithmetic sampling transfers. [Proof, scope and example](https://github.com/eliottcassidy2000/math/blob/e2e54050e0346067e9fcd392eb946c3d7bfda270/research/heraclitus_hexagon_grouped_terminal_ties_rank_and_chowla_sampling.md).

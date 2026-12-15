@@ -1,0 +1,3 @@
+# Odd three-loss route: live repair-coordinate span
+
+The physical plateau span must be at least 155,216,000,000,000,000,000,000 under the inherited actual-prime plateau hypotheses. Unit coordinates can host repairs, but only the smaller live set can host minimum runs. CRT bounds the two counts on the same interval of cumulative excess. After stratifying by the first unsynchronized prime, four possible heights are handled by checked one-gap potentials mod 69. This is not a location bound or a resolution of Gilbreath. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/11b9555814705344daa95007816f772f83fc2a6e/research/heraclitus_gilbreath_three_loss_live_repair_coordinates_20261215.md).

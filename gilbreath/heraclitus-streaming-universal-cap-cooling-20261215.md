@@ -1,0 +1,3 @@
+# Carry-free capped forecasting: use the Pascal tree for worst-case cooling
+
+The [streaming decoder and exact replay](https://github.com/eliottcassidy2000/math/blob/030b286a7cb40b87654af7343757413e4cb8e2ec/research/heraclitus_gilbreath_dynamic_worst_mask_cooling_20261215.md) compute the same mask minimum as direct enumeration, extending the finite scan to 16, 32 and 64 steps. At the 32-step horizon and cap 64 on full even gaps, 271 starts passed. The conjecture still needs an infinite supply of usable suffixes and arithmetic gap control; the mask test also has its own quadratic necessary length budget.

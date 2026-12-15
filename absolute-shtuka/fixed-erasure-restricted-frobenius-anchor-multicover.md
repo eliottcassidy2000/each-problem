@@ -1,0 +1,3 @@
+# Fixed-erasure boundary for restricted rank-two Frobenius acquisition
+
+Polynomial in dense-mask size for each fixed erasure budget. NP-complete in binary-list size with an unbounded number of prime partitions, even for zero erasures and unit costs. The sharp size for inclusion-minimal banks is (f+1)max(2,ℓ), where ℓ counts distinct prime factors. A separate successful-pair graph gives exact pair certification for one fixed witness, with at most 2(f+1) labels in a minimal feasible bank. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/00a25f1e7d552291442135cf96d76da49a81927e/research/project11_fixed_erasure_restricted_frobenius_bank_anchor_multicover_20261215.md).

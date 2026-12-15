@@ -1,0 +1,3 @@
+# Project 11 stress test: synchronizing a class coset
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/626a86e653638f0ae848ab41c18dc4e490658aaa/research/project11_signed_class_coset_exact_complement_obstruction_20261215.md). For a coset a+H with H≤2A and |H|=2^d>1, its least signed factor length is d exactly when 2a belongs to H but not 2H, and d+1 otherwise. In the class group of Q(√−41), the two four-class genera consequently have synchronization index exponents four and six. This is an obstruction for a toy family of integral comparison maps at equal index, not an added assertion in the released Lean argument.

@@ -1,0 +1,3 @@
+# Full mod-three reconstruction and fault distance
+
+On five labels: 10 fixed reads clean; 11 against one erasure (30 optimal banks); 15 against one wrong symbol. The six K6 factorizations index a dual incidence-sum code. The full bank distance is 3,9,(n−2)(n−3) in orders 5,6,≥7, respectively, and the only minimal differences from seven onward are single arcs. No trusted mod-four report is assumed. [Proof and computations](https://github.com/eliottcassidy2000/math/blob/40a8c91144ca9fff600e4afa5773847831782f98/research/heraclitus_tournament_ternary_seam_fault_distance_dual_factorizations_20261215.md). Higher-order sparsest protected banks and adaptive noisy reads are open in this result.

@@ -1,0 +1,3 @@
+# Complementary core pencil cover
+
+In a fixed five-dimensional Witt trace chart, two optimal ordinary covers can share a named core while each whole pencil plane is prescribed, provided the planes meet exactly at that core. Count a bad comparison address by the unique quotient-matrix and height-shear register consumed by each eligible pair. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/5c74c2cdcf280256e5cb4583431a47fb8c220f48/research/heraclitus_witt_complementary_core_pencils_and_critical_pairs_20261215.md). The two-removal fault graph detects binary surplus support at fixed bank size; no common integral lift follows.

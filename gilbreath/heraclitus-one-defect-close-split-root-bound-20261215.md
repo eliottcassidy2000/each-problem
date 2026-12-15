@@ -1,0 +1,3 @@
+# The small split-root branch of the one-defect bound
+
+[Proof and census](https://github.com/eliottcassidy2000/math/blob/d38efbb63a0005164e1b7c6c32f1afd6599ea59f/research/heraclitus_gilbreath_one_defect_split_root_burgess_20261215.md): in the flat one-defect residue model, complete clean blocks satisfy J ≤ D(2B(q)−1), with D the least split-root separation and B(q) the longest constant Legendre sign run. Thus a bounded D gives Oε(q^(5/4+ε)) input residues by Burgess. The record at q=4001, seed 185, is nonsplit. This leaves the uniform one-defect exponent, nonsplit seeds, and actual consecutive-prime behavior outside the result.

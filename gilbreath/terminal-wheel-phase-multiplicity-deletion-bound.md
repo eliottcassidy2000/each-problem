@@ -1,0 +1,16 @@
+# When a wheel period supports every class but still cannot use every prime label
+
+The [piecewise deletion argument](https://github.com/eliottcassidy2000/each-problem/blob/fff539642d0a885f56ffa297b0533c3b2610a2c0/gilbreath/terminal-wheel-piecewise-periodic-linear-deletion-cost.md) prices periods shorter than the charge carried by the full unit alphabet. The [prime-power tariff](https://github.com/eliottcassidy2000/math/blob/cc922a62357f368297d7d448d959127a1e3265f6/research/gilbreath-prime-power-wheel-carried-period-exact-tariff.md) tests whether all classes can be covered. There is a separate **multiplicity** obstruction even when no class needs to be missing.
+
+Let an odd wheel modulus be W. On a subinterval of consecutive prime labels, consider a retained subsequence normalized by prime/2 mod W, with L-periodic successive increments and K complete blocks. Let δ be the sum of one block, g=gcd(δ,W) and u=φ(g). Count the KL phase labels and set aside the optional final endpoint. If K is at least the largest prime factor of W minus one, legality gives rad(W)|δ by the return-address lemma. Thus g has the same prime divisors as W. Set ν(c) to the number of phase starts in each unit class c modulo g. Each complete block then uses exactly the same multiset modulo g; ν(c) labels per round fall in c. Some c has ν(c)≥ceil(L/u).
+
+Suppose the original interval has N primes and each unit class mod W occurs N/φ(W)+o(N) times. It follows, uniformly over its divisors g, that
+```
+K ceil(L/u) ≤ N/u + o(N),
+KL/N ≤ L / (u ceil(L/u)) + o(1).
+```
+An optional final endpoint changes this by at most one label. This is a counting lower bound on the necessary deletions; it does not construct an actual prime subsequence of that size. It applies to the prime labels giving the periodic steps. If zero increments are compressed away, count the suppressed repeated-state labels among the deleted labels; the statement is not about the uncharged raw labels arbitrarily inserted between compressed steps.
+
+For a squarefree wheel, g=W. On W=15 a nine-phase word can visit all eight units but must repeat at least one twice. It can retain no more than 9/16+o(1) of actual labels, so at least 7/16−o(1) must be removed. This is **not** contradicted by abstract coverage: a zero-drift cycle with every unit once and one extra nonadjacent repeat exists in that wheel. The failure is caused by the uniform multiplicities of the prime labels, not by an explicit missing residue.
+
+The same bound applies on sufficiently long pieces of the terminal suffix used in the [piecewise deletion proof](https://github.com/eliottcassidy2000/each-problem/blob/fff539642d0a885f56ffa297b0533c3b2610a2c0/gilbreath/terminal-wheel-piecewise-periodic-linear-deletion-cost.md), by summing its uniform short-interval equidistribution bounds. With a fixed L and up to d^κ independent piece boundaries for fixed κ<5/12, take the suffix exponent sufficiently close to 1; the short pieces and the bounded-round endpoints cost o(N) there. Over a prime-power wheel different pieces may have different g; use the worst of the displayed bounds over the allowed marked drifts, or add the budget piece by piece if the drift is known. This concerns hypothetical terminal bands and does not decide which inputs feed the actual larger-parent route.

@@ -1,0 +1,3 @@
+# Two short Witt charts: partial obstruction
+
+The original M58460 proof preserves the off-slot exponent through the M36259 coefficient slice and combines one-slot weight bounds. For an independent short-chart test at length two, a named monic tail y−h(x) vanishes through weighted cutoff p−1 at two distinct heads iff h obeys two Hermite conditions. Its minimal degree is 2p−1. [Original call chain and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ea5a7eb06167a6998c50f42048fdf5e7227ad534/sources/heraclitus-project11-slot-slice-short-witt-jet-straightening-20261215.md). No absolute gluing or height theorem is inferred.

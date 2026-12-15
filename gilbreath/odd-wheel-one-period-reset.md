@@ -1,0 +1,3 @@
+# Odd-wheel one-period reset
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/b73039e63a610d3aba44e8b2d896bbe452683350/research/gilbreath-odd-wheel-one-period-reset.md). Every odd wheel D≥9 admits a reset from any label/gap pair to any other in one whole period, for unit scale and every entrance phase. Only D=3,5,7 need two whole periods. This replaces the D(D−1) reset used in the general affine-periodicity proof by D, sharpening the normalized price spread. The bridge can incur up to D nonunit labels. It does not give an actual prime packet or a wheel-clean reset.

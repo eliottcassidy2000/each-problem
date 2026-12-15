@@ -1,0 +1,3 @@
+# Exact one-missing-row robust view budget
+
+For λ−1 potentially lost checks, q-ary directions in k phases, and repetition allowed, the exact universal multiset size is λ+D, where D is the least integer with Σ_{j=1}^{k−1} floor(D/q^j)≥λ. Puncturing a maximum-weight codeword proves necessity; nested simplices and deletions attain it. [Proof and small multiset replay](https://github.com/eliottcassidy2000/math/blob/a95de40e427e21bf63571704c118795fb1b1f066/research/weil-gilbreath-one-missing-row-all-loss-budgets-anticode.md). Actual prime alignments and higher missing-rank attainment remain separate.

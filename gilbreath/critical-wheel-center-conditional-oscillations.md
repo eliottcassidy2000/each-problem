@@ -1,0 +1,3 @@
+# Smooth critical center: both signs under GRH
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/043003445c2ee4a5d93df3728920320f2e82010b/research/gilbreath-wheel-critical-center-grh-oscillations.md). Assuming RH for ζ and for the real character mod 3, the critical omission threshold is an absolutely convergent signed Fourier series of zero-ordinate multiplicities on scale 1/(sqrt(z) log z). It has zero mean and positive mean square, so the exact smooth sample target alternates feasibility infinitely often. No linear-independence assumption is required. This is a conditional residue-wheel statement, not a proof of GRH or Gilbreath.

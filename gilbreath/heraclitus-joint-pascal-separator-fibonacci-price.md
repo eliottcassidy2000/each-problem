@@ -1,0 +1,3 @@
+# Exact joint cap-six late-wall certificate without supplied parity
+
+Only two priced report types: an anchored Pascal XOR or one separator flag. Both free tails can be filled adversely at once. The exact minimum on the one-, two-, and four-million-prime handoffs is 31, 38, and 39 respectively. The last two attain the best-case Fibonacci bound with the respective forced negative prefixes. [Proof, full scope, and replay](https://github.com/eliottcassidy2000/math/blob/e29a91611135d997566ffb7dbc76ab07301ffda9/research/heraclitus_gilbreath_joint_odd_separator_fibonacci_certificate_20261215.md). A stronger known cap four gives a different six-read test. Neither verifies the early handoff or proves an infinite cap.

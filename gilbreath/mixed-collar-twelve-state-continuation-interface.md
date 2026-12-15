@@ -1,0 +1,3 @@
+# Twelve-state continuation interface for an actual-data mixed collar
+
+On the synthetic marked toggles of a finite prime-derived collar, an exact 12-state right-edge register is minimal for arbitrary continued cap tests. At a fixed appended height of 24, five raw XORs are required rather than three. This does not transfer the synthetic continuations to the prime tape. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0e2f151f8820f4027de54d3046d38041213e48f4/research/gilbreath-mixed-collar-minimal-continuation-state.md).

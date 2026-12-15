@@ -20,7 +20,7 @@ To probe the tail independently of the prefix, extrapolate the arithmetic gaps t
 
 To return to the genuine prefix, let L be the number of gaps up to r and splice at row n−(L+2m+1). At that row the edit has not touched the first L columns, which have cooled to values at most 2; the right-hand entries agree exactly with the extrapolated probe. Thus the apex error is at most 2·2^(L+2m+1) by the two-parent Lipschitz bound. Choose e above that fixed error, K_m and the symbolic sign threshold, with margin greater than one. This gives a true modified apex greater than 1; its odd parity is unchanged because its first gap is odd and all the others even. No choice grows with n.
 
-This remains a synthetic suffix, not a proof about consecutive primes, a Cramér gap estimate, or all-prime realizability of the extension.
+**Optional all-prime omission beyond the genuine prefix.** Enlarge the designated wheel by all odd primes ≤2(2m+1)+1 before choosing a,r,e. The quadratic tail omits at least (p−1)/2 classes at a prime outside the wheel. The earlier of the two synthetic anchors is one extra label, and the edit changes at most 2m cumulative labels. Hence the union of both synthetic suffixes still omits a common class at each prime outside the wheel; inside it they omit zero, and mod 2 both are odd. The genuine prefix is not included in this suffix-only admissibility statement. Unlike a constant-gap progression, the slope-two suffix can retain this all-prime omission. It still is not a proof about consecutive primes, a Cramér gap estimate, or prime realizability.
 
 ## Symbolic certification and concrete replay
 

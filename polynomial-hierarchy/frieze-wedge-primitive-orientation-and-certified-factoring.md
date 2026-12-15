@@ -1,0 +1,3 @@
+# A frieze read is not a complexity-class separation
+
+The wedge threshold is a certified decision interface, with a canonical complete factorization verifying either answer. A deterministic adaptive transcript of these queries can be absorbed by the last block in either polarity. Separately, shared arithmetic gates preserve genuinely alternating Boolean circuits, but that is an exact encoding, not noncollapse. The primitive and oriented wedge conditions have different geometric content. [Proof and examples](https://github.com/eliottcassidy2000/math/blob/53465712fb88a8864ab02e1a5d5d1ba75753ed64/research/heraclitus_frieze_eighth_wedge_factoring_ph_and_mc3_alias_20261215.md).

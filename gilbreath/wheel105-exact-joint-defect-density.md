@@ -1,0 +1,3 @@
+# Wheel 105: failure of clean CRT gluing
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/b177654e4bd625839b1a3891bbe56eefe244c6fc/research/gilbreath-wheel-105-exact-defect-density.md). Each proper divisor supports a clean cycle, but using one common sign word mod 105 gives a clean maximum of 70 labels and a sharp long-run defect density of 4/105. The full budget vectors at 16 and 20 differ by exactly 105 in every state, and a literal 210-step cycle attains eight defects. This excludes long clean ramps of the specified step type when the arithmetic scale is coprime to 3,5,7; it makes no claim about unconstrained prime gaps or Gilbreath's conjecture.

@@ -141,3 +141,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ### Odd three-loss, 29-bit factor certificate
 
 [Actual-prime replay and all-depth implication](https://github.com/eliottcassidy2000/math/blob/9f6ef240d57d10eee4f60ff7b1e1ff94270615ea/research/gilbreath-three-unit-odd-first-failure-29-bit-lucas-certificate.md): an odd first failure from G=h+3 cannot occur if G−1 has a prime factor at most 536,870,914. The new witness is 1101 at shift 2^29; the prefix maximum half-gap is 191. An all-scale mismatch theorem or a factor bound on every admissible G−1 is still missing. Even failures and routes losing more than three units are not covered.
+
+### Width-8192 interior odd mass
+
+[Two-selector rank and exact small-tile weights](https://github.com/eliottcassidy2000/math/blob/39649bcfa9288ab9876c6e80122f4b1448aae7b2/research/gilbreath-two-selector-8192-physical-collar-mass.md): any first failure at depth at least 134,482,470 requires a last earlier 1 at depth at least 67,108,864 and at least 260,401,513 actual odd cells in the terminal collar, whether the final height is odd or even. The charged ribbons omit the corrected endpoint. This gives a necessary condition, not a wall check to that depth. The next useful test is an upper bound tied to the size or toll of the actual larger-parent route.

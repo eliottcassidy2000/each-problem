@@ -1,0 +1,3 @@
+# Critical clock: robust center and sharp support edge
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8f52a21a8a12f4a1c29f3f97df060d721759a047/research/gilbreath-critical-clock-smooth-density-and-edge-large-deviation.md). Under the two RH hypotheses and LI of retained distinct ordinates, the clock density is smooth and strictly positive in its support interior. With simple and disjoint zero sets, the probability of coming within r of a support edge has negative log asymptotic to B² log²(1/r)/r, with B given by a modified Bessel integral. This describes logarithmic-clock frequencies, not first arrival or the actual prime-gap conjecture.

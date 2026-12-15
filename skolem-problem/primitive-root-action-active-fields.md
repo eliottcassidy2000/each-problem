@@ -1,0 +1,3 @@
+# When Project 03 grouping cannot shrink an active field
+
+Primitive composite-degree input has no root-of-unity quotient of distinct roots. If the rational recurrence is nonzero and the characteristic polynomial is irreducible, every phase keeps the original field. For odd prime degree the sole degeneracy is a pure binomial, and each nonzero residue class then has active field Q. This separates when ramification persists from when all original ramification disappears. [Proof and original declarations](https://github.com/eliottcassidy2000/absolute-shtuka/blob/8f171b19433c3f1f7c44498fce46bab0a8bbcdca/sources/heraclitus-project03-primitive-root-action-torsion-and-active-field-20261215.md).

@@ -1,0 +1,3 @@
+# Finite filtration comparison: the critical shuffle law
+
+The equal-count limits do not extrapolate to a half-weight ray. A fixed-count half-weight shuffle has expected residual √(πN/8)+O(log N), giving metric deviation of order N^−1/2 at the intrinsic midpoint. The compared scalar is a reflected bridge endpoint, within the largest minority excursion of the actual residual. A deterministic three-order median still returns the intrinsic result. [Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/e916dbdd0de8194dc0b15d4cdc6899657da625bc/notes/heraclitus-project11-tripod-half-weight-critical-bridge-20261215.md). No statement about the missing global definition or simultaneous lattice comparison.

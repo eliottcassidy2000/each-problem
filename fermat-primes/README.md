@@ -6,7 +6,7 @@ Test whether a new Pythagorean or finite-group orientation cuts *all* late branc
 
 ## Next proof test
 
-undefined
+The [Bernoulli and totient filters](https://github.com/eliottcassidy2000/math/blob/23cbb77a21ee7efd4c00ecbd0ae1dd7ad4c7e0b9/research/sixty-divisor-totient-bernoulli-symplectic-cutoffs.md) encode Fermat primality but do not prove compositeness for any remaining index. A finite bank of *fixed primes* cannot hit all candidate numbers: distinct Fermat numbers are pairwise coprime, so each fixed prime hits at most one index. Seek a divisor or factorization depending on the index, and distinguish a proof of that divisor from a recovery of a modular phase. The [regular Moore cycle field](https://github.com/eliottcassidy2000/math/blob/afc8b08020da8eab52bba6f6b11da593aea5d4c9/research/pythagorean-ternary-tree-rational-unit-components-and-moore-veto.md) is a geometric translation, not an exclusion argument.
 
 ## Distinguish phase recovery from primality
 

@@ -1,0 +1,3 @@
+# Exact first-column overflow screen near a dyadic modulus
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/b2c6bc1cbafab8067625f03e6c3e7ab985c5db0f/research/gilbreath_pascal_first_column_defect_sharp_five_colors_20261215.md). Below r=k the two exterior colors are forced at M=2^k−r; at r=k exactly five colors are attained in the nonnegative pinned-wall model. Need actual prime arithmetic to exclude candidate overflow sites; no wall step follows directly.

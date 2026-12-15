@@ -1,0 +1,9 @@
+# Actual composite completions: simultaneous growth frontier
+
+**Gilbreath's anchored conjecture is open.** The tape starts at 2 and its leftmost iterated differences are conjectured to be 1. No interior-panel result here implies that.
+
+- [Many fixed-target panels](https://github.com/eliottcassidy2000/math/blob/610b3291d6daae8a838e898e18333e20d8e5a948/research/gilbreath_many_logarithmic_actual_composite_exit_panels_20261215.md) have two genuine neighboring primes, logarithmically high winning collars, and both forced zero-completion candidates composite. The count is at least X^(1−η) disjoint panels for each fixed η>0 in all sufficiently large dyadic windows.
+- [Fixed prime-power marks](https://github.com/eliottcassidy2000/math/blob/cb446a6c2b0fadf374d33a46dab4c94efd113b01/research/gilbreath_partitioned_sieve_fixed_prime_power_phase_extension_20261215.md) use the original squarefree distribution anchor and a fixed thicker reduction class.
+- [Diagonal consequence](https://github.com/eliottcassidy2000/math/blob/3f3bba724e03e916fdb791b293aa76231bd64158/research/gilbreath_simultaneous_growing_mark_length_height_diagonal_20261215.md): for any diverging ω, one can make the length and maximum even modulus grow simultaneously, preserving any prescribed reduced class below that modulus ceiling, count X^(1−o(1)) and collar height at least log X/ω(X). The growth rates are not quantified.
+
+**Next test:** make the partitioned lower mass uniform for growing tuple size, or isolate an actual transfer from an interior nonzero meeting to the anchored wall. The ordinary uniform cluster theorem supplies a growing number of primes without marked occupancy on both sides, and the [direct CRT upper moment](https://github.com/eliottcassidy2000/math/blob/f84c1c57648a352ebf51154ec37a96d7ba9a0339/research/gilbreath_partitioned_sieve_same_phase_fourth_moment_crt_20261215.md) cannot replace the missing lower mass.

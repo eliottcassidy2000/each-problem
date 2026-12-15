@@ -1,0 +1,3 @@
+# Planar signed cut for precolored three-clique constraints
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/414809a19ab9b2cedca328aeab4b96ccb55c19db/research/erdos151-planar-signed-cut-beyond-hall.md). Pair disagreement exactly encodes every bichromatic triangle. Pin fields are net signed biases; when the graph augmented by a common reference is planar, a planar dual T-join finds an extension and the best weighted recoloring without choosing a route. The explicit 33-triangle 26-free-edge balanced example is outside the all-triangle Hall gate. For unrestricted augmented graphs no algorithm or existence theorem follows; Erdős #151 remains open.

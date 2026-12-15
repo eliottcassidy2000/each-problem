@@ -48,3 +48,7 @@ for each phase:
 retain the maximum across the phases
 ```
 At W=255255 the final maximum is attained at phase M=64 and starting residue 42242. The whole computation uses integer labels; the cyclic maxima can be maintained by a deque. This is a rotation-number calculation for a monotone arithmetic lift, not an assertion that the actual prime dynamics is a deterministic rotation.
+
+## Literal rotation coordinate and common cycle length
+
+There is an even shorter implementation using only one precomputed successor array for the entire wheel. Multiply the prime residue by (2M)^(-1) modulo W. The unit set is unchanged and the transformed next residue is (z+B+t), where (B=M^{-1}mod W) is chosen in (1,ldots,W-1). Thus on the integer lifts the map is (F_B(z)=\min\{y\ge z+B:\gcd(y,W)=1\}). Compute the distance to the next unit for each residue once, then obtain both (t) and the successor with one lookup at (z+Bmod W) in every phase. This is now a nondecreasing degree-one circle map in the *same* geometric order for every phase (the coordinate transform depends on M). Every orbit on residues eventually becomes periodic; every eventual cycle has the common rotation number ((B+\mu)/W). The restriction to a single cycle preserves its circular order, so it acts by a cyclic shift coprime to the number of vertices. Consequently **every greedy cycle has length exactly the denominator of ((B+\mu)/W) in lowest terms**. This is a stronger invariant than equality of average costs.

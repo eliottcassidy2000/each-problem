@@ -1,0 +1,3 @@
+# Point-coordinate precision versus a missing divided row
+
+[Original cut converse](https://github.com/eliottcassidy2000/absolute-shtuka/blob/c24e41659fb1ede9c17906b368f9bb63c840f5fd/sources/heraclitus-project11-exact-marked-precision-converse-20261215.md) and [sharp cyclic point test](https://github.com/eliottcassidy2000/math/blob/66f66039a245dc563c106281c8c4c63327582de8/research/heraclitus_cyclotomic_integer_point_observability_and_ghost_20261215.md). The whole positive-weight translated cut determines the marked Witt point; knowing all genuine integer-root evaluations of a cyclic row still misses its Fourier ghost. The released source does not identify a common chart equating these carriers.

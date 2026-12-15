@@ -1,0 +1,3 @@
+# Uniform Pascal repair: dyadic amplitude, not a prime prediction
+
+Near the deepest packet tests the code repeats a shorter binary code. Uniform sampling becomes a weighted sign maximum, with a Gaussian-width profile within each dyadic octave. The half- and three-quarter-base rates give different square-root coefficients. [Proof](https://github.com/eliottcassidy2000/math/blob/d39e4389d2dd995128f0dbc63262722d11b6c813/research/heraclitus_gilbreath_pascal_repair_log_periodic_endpoint_20261215.md). This measures the synthetic packet budget while leaving the actual incoming integer carries and genuine prime supply unresolved.

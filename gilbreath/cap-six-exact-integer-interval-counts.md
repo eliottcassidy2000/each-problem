@@ -1,0 +1,3 @@
+# Exact late decision costs in two supplied cap-six fixtures
+
+[Endpoint lower bound and singleton compression](https://github.com/eliottcassidy2000/math/blob/5dcac76b3ff478bcf6e463a31bd0820c16360796/research/gilbreath-cap-six-interval-sum-cut-budget.md) prove exactly 20 fixed normalized interval counts at two million primes. [Cauchy's pair test](https://github.com/eliottcassidy2000/math/blob/2d2a541afba5017d20c8f6988d9a79b331213d98/research/gilbreath-eight-million-24-fixed-counts-sharp.md) proves exactly 24 at eight million. These are universal across alternatives with the given cap/parity, not an infinite cap-entry proof.

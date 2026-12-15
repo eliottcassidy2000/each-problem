@@ -1,0 +1,7 @@
+# Eight-plane sextic: the residual contact discriminant
+
+Target: produce a coniveau-one residue certificate for the fixed q=1 target X0³Y0³. Status: open. See [upstream discussion](https://github.com/hodge-computer/sextics/discussions/176).
+
+- Ambient pencil: [6 nodes, 46 projective small resolutions, 8 equivariant](https://github.com/eliottcassidy2000/math/blob/c31bf7f7bdde1d22999fa606e4ca1ca2b5b5d9ee/research/eight-plane-toric-cube-projective-small-resolutions.md).
+- The fixed residual pencil has [3 paired contact lines and 9 paired A2 points](https://github.com/eliottcassidy2000/math/blob/7db0335a519073dd1b5bc8ee70a46544c9e7313d/research/eight-plane-contact-lines-double-monodromy-and-a2-points.md), with exact replay.
+- [The local contact discriminant](https://github.com/eliottcassidy2000/math/blob/b4eb01da35b4086f67e0135c353db3ba59fba281/research/eight-plane-paired-a2-discriminant-marked-root.md) distinguishes the named-root loop (no reflection) from its tangent branch (reflection on the unmarked pair). Test the vanishing-cycle cylinder against the target residue; a full support or primitive of the 4-form is still missing.

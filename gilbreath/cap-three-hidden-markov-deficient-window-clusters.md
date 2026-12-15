@@ -1,0 +1,3 @@
+# Cap-three: unanchored critical-window cluster sizes
+
+**Proved in the synthetic model.** One constant-depth record run on the strictly positive finite hidden Markov tape, with fixed erasure budget, gives Poisson(μ) anchors and asymptotically independent geometric cluster sizes of mean 1/(1−ρ). Thus the total deficient-window count is compound Poisson and the longest cluster has limiting CDF exp(−μρ^h). [Proof](https://github.com/eliottcassidy2000/math/blob/5c629d2c992a7084e522d7c63344d4199c2050eb/research/heraclitus_gilbreath_cap_three_hidden_markov_defect_clusters_20261215.md). This is not an actual-prime distribution or a growing-budget theorem.

@@ -1,0 +1,3 @@
+# Uniform square-root offset sparsity and seven high bands
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/955b63ff93a590b4f54ed82058b7586ad4dd8fa0/research/weil-fermat-offset-square-root-sieve-and-seven-bott-table-bands.md). The large sieve applied to all square-table residues rather than only h±1 gives a uniform O(√H) bound in any H-slot offset interval. At an odd prime not dividing F_j there are at most (p+3)/2 permitted offsets; the weighted cost of the Fermat divisors is bounded independently of j. The separately marked low/high table coordinates close v₂(b)≥m/2−6 for j≥4 and the noncanonical even spinor coordinate b, except the known F₅ point (20449,62264). Lower bands remain open; this is not a second-orientation or compositeness proof.

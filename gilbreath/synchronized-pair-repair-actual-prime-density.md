@@ -1,0 +1,17 @@
+# Unmatched prime labels force linear repairs in synchronized plateau windows
+
+The [synchronized cheap residue matching](https://github.com/eliottcassidy2000/each-problem/blob/587e09ce7ba8485c05542ccdeae9fb0bc5de04a9/gilbreath/synchronized-pair-repair-covering-tariff.md) gives a lower bound from covering every wheel class once. When actual primes are equidistributed in the window, **multiplicity** makes the charge linear.
+
+Let W be a fixed squarefree odd wheel divisible by 3, and assume H≡−2 mod W in the odd three-loss plateau model with half-gaps 1+Ht. Use normalized state P/2 and split into disjoint pairs of gaps; a repair is a pair with quotient sum >1. Put U=φ(W), P=∏_(p|W,p>3)(p−2), and η=(U−2P)/U. Exactly ηU unit classes are *unmatched*, i.e. do not belong to one of the P allowed minimum-cost pair orbits. Every minimum-cost pair has all three of its labels in its own matched orbit.
+
+If a pair-aligned subblock contains M pairs, R repairs, and T unmatched prime labels, then T≤2R+1. Count an unmatched intermediate with weight one at its pair; split each unmatched interior boundary label equally between its two adjoining pairs. No cheap pair receives any of that weight, each repair receives at most two, and the two outer endpoints can lose at most one combined. This uses actual multiplicities, not how many different residue classes occurred.
+
+For fixed W in a physical interval [X,X+X^θ], θ>7/12, the fixed-modulus short-interval distribution used in the [terminal Hall alphabet](https://github.com/eliottcassidy2000/each-problem/blob/e03872b419a23c5321d579d72fe605a27c046f5c/gilbreath/terminal-prime-band-hall-gap-alphabet.md) gives T=(η+o(1))(2M+1) when the whole interval lies inside the plateau. Trimming at most two prime labels to align complete pairs does not change the conclusion. Thus R/M≥η−o(1). At W=15,015, η=2790/5760=31/64: almost half the actual pairs in such a chunk must be repairs, not merely a bounded number of repairs per full distinct visit.
+
+One can combine this with the [cumulative repair-coordinate density floor](https://github.com/eliottcassidy2000/math/blob/989f14196ddac1b40c47c1ce23725a81a3f00817/research/gilbreath-three-loss-repair-coordinate-unit-density-floor.md). For clarity, a repair with quotient sum 1+u advances the boundary coordinate by −2u modulo W (in the P/2 normalization), and cumulative positive excess is monotone. The times of repair endpoints are restricted to φ(W) positions per W consecutive integers, since −2 is invertible. Hence the excess is at least (W/φ(W))R−O(W). The resulting normalized mean quotient per gap in any such actual-prime window is at least
+```
+1/2 + W η/(2φ(W)) − o(1).
+```
+For W=15,015 this is 1.131327… instead of the legal minimum-mean wheel cycle value 1/2. The exact additive term is 465465/737280.
+
+This is conditional on the synchronized plateau containing a whole sufficiently long short interval, with W fixed. It gives no effective improvement to the current explicit finite fences, can be vacuous where the short-interval density obstruction already rules out an entire window, and is not a claim about the selected larger-parent route. It supplies the missing order of magnitude for the repair cost in the regime where the actual residue frequencies can be used.

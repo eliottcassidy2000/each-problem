@@ -1,0 +1,7 @@
+# Actual-height overflow docket
+
+**Exact finite evidence.** From the 262,144 actual even gaps after 3 (last prime 3,681,151), a height index lists the earliest eligible inverse ambiguity for every fixed modulus. Inspect a diamond only when A≥B>0; arithmetic ambiguity is then M|2B. The first possible column in the pinned-wall model misses on these data for every M≥3 except 4. Mod 3 first has a local hit at column 24 rather than 4, mod 27 at 4522 rather than 7, and no site is eligible for 193 or 210. [Proof, census and replay](https://github.com/eliottcassidy2000/math/blob/516ca6a84f4c376495c59bd8b3f888a74e27a52a/research/gilbreath_actual_prime_first_local_overflow_all_moduli_20261215.md).
+
+**What is sharp.** Mod 5 first hits at column 30. The actual prefix through 127, with endpoints 131 and 151, gives two entire mod-5 charts with the same pinned wall; the terminal gaps 4 and 24 fold against 14 to the same 10. The latter skips prime labels. For the first mod-3 local hit, the corresponding one-label change does not extend once the earlier residues are required. A local eligibility index is not a global lift algorithm.
+
+**Next test.** Obtain a uniform arithmetic bound for the diameter of the peak of the actual off-wall triangle, or a local comparison record that certifies the next unseen wall without first computing it. The known finite cooling result bypasses the wall, but does not extrapolate to consecutive primes beyond the checked range.

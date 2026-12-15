@@ -22,5 +22,36 @@ For u>0 optimize λ, getting u≥log²(p/2)/8. If u=0 at most two histories occu
 
 ```js
 
-for (const p of [17,19,23]) console.log(scan(p));
+function layers(p,c,K){
+ const N=p*p, a=new Uint8Array(N*N),b=a.slice();
+ let A=a,B=b; A.fill(250);for(let j=0;j<N;j++)A[j*N+j]=0;
+ const out=[null];
+ for(let n=1;n<=K;n++){
+  B.fill(250);const h=(c+n)%p;
+  for(let g=0;g<p;g++)for(let y=0;y<p;y++)for(const s of [-1,1]){
+   const k=(g+s*h+p)%p,z=(y+k)%p,i=(g*p+y)*N,v=(k*p+z)*N,w=+(z===0);
+   for(let j=0;j<N;j++){const x=A[i+j]+w;if(x<B[v+j])B[v+j]=x;}
+  }
+  [A,B]=[B,A];
+  const F=new Uint8Array(N).fill(250),G=F.slice();
+  for(let i=0;i<N;i++)for(let j=0;j<N;j++){const x=A[i*N+j];if(x<F[j])F[j]=x;if(x<G[i])G[i]=x;}
+  const sep=A.every((x,k)=>x===F[k%N]+G[Math.floor(k/N)]);
+  out.push({F,G,sep});
+ }
+ return out;
+}
+const eq=(a,b)=>a.every((x,i)=>x===b[i]);
+const peak=(a,p)=>a.reduce((u,v,i)=>i%p?Math.max(u,v):u,0);
+for (const [p,K] of [[17,17],[19,19],[23,17]]){
+ const T=Array.from({length:p},(_,c)=>layers(p,c,K));
+ let a=0,b=0;
+ if(T.every(t=>t[K-1].sep))throw Error("missing sharp witness");
+ for(let c=0;c<p;c++){
+  const t=T[c];
+  if(!t[K].sep||!eq(t[K].F,t[3].F)||!eq(t[K].G,T[(c+K-5)%p][5].G)||!eq(t[6].G,T[(c+1)%p][5].G))throw Error("one-layer test");
+  a=Math.max(a,peak(t[3].F,p));b=Math.max(b,peak(t[5].G,p));
+ }
+ if(a+b!==2)throw Error("bad max charge");
+ console.log(p,K,3,5,a+b);
+}
 ```

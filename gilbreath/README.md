@@ -145,3 +145,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ### Width-8192 interior odd mass
 
 [Two-selector rank and exact small-tile weights](https://github.com/eliottcassidy2000/math/blob/39649bcfa9288ab9876c6e80122f4b1448aae7b2/research/gilbreath-two-selector-8192-physical-collar-mass.md): any first failure at depth at least 134,482,470 requires a last earlier 1 at depth at least 67,108,864 and at least 260,401,513 actual odd cells in the terminal collar, whether the final height is odd or even. The charged ribbons omit the corrected endpoint. This gives a necessary condition, not a wall check to that depth. The next useful test is an upper bound tied to the size or toll of the actual larger-parent route.
+
+### Moving Newton basis: turns versus odd tolls
+
+[Turn-count certificate](https://github.com/eliottcassidy2000/math/blob/da0a0b60b4c7fcd9f177d86325170d13f9e17e5c/research/gilbreath-moving-newton-basis-forces-thousands-of-turns.md): for either parity, an actual first-failure route with three units of total loss at depth at least 134,482,470 must make at least 4,093 direction changes before the compulsory final toll. Earlier straight paths are constrained more sharply by an aligned single-pulse rank count. Next test: bound the number of direction changes that a large height can survive at a fixed integer toll, using actual prime geometry rather than parity alone.

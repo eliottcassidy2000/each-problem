@@ -1,0 +1,5 @@
+# Prescribed depths: parity recovery solved, integer wall still open
+
+[Full proof and replay on math/main](https://github.com/eliottcassidy2000/math/commit/a0519e14ddcdb0f9b06694faae062009098d4581). For any k prescribed dyadic depths including zero on a block of N=2^m sites, a k-regular cube-spliced bank reads kN/2 cells. This is optimal for cut distance k and gives nontrivial cut 2k−2. If all early depths are missing, divide by the smallest stride in each residue class and retain the independent sign gauges. [Abstract construction](https://github.com/eliottcassidy2000/abstract-structures/commit/f38a54c841708346a11c3eceaf1b91dcb90fe9a9).
+
+**What to use it for:** select fault-tolerant reads from depth layers already available in a prime experiment, rather than choosing the layers for ease of decoding. **What is open:** showing that an actual prime-gap comparison is nonzero at the needed weight/depth, and transporting the integer carries to the anchored Gilbreath wall. Mod-4 parity does not supply either assertion.

@@ -1,0 +1,3 @@
+# Exact ranked translation cutoff at mod seven
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/06ad50b76e43ab762b56b9a3237ca3b28a34b37e/research/heraclitus_gilbreath_mod_seven_all_rank_translation_cutoff_20261215.md). The first K translations of the eventual lowest-slope shape strictly precede all other words from scale 1+12155(2+21 floor((119K−25)/21)) on. Word 12700 competes against 1639 at each last failure, on the same normalized CRT ray. The initializer is the peer-verified 336-exception scale law. Admissible envelopes only; no consecutive-prime realization or wall theorem.

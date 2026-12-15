@@ -1,0 +1,3 @@
+# Straight-rail rank tolls
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/c5042e961c0190ef02d395ccbaeb78ce090c32d8/research/gilbreath-straight-rail-prime-anchor-newton-block-tolls.md). A straight segment reads the actual sibling parities as Newton coefficients. The two anchored views force rank in both parities of age blocks, so a fully straight route to a hypothetical late terminal apex pays at least 8,190 units at width 4,096. A shorter segment loses one possible witness per unread age block. This does not transfer across a genuine bend without an additional change-of-chart estimate.

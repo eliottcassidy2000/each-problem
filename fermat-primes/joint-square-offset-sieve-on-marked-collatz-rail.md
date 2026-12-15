@@ -1,0 +1,3 @@
+# Joint marked rail, a necessary test not a propagated orientation
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/5b877acafc1bf7b9719fe2212db24fddb65d8beb/research/weil-fermat-joint-square-rail-and-twin-sandwich-matching.md). In a length-H window, requiring a square certificate at all L=j+k+1 positions of a prescribed two-sided 3/4 rail leaves O_L(1+(H/(4^j3^k))^(2^(-L))) offsets, uniformly in the Fermat rung. The root-chain proof controls prime collision exceptions without throwing away rung-dependent resultants. A single genuine Fermat spinor is not known to propagate along the rail; this does not prove a second orientation or rule out further Fermat primes.

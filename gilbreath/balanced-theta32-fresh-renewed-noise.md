@@ -1,0 +1,3 @@
+# Distinct-cell renewed-noise repair of the balanced theta
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/88a128c6709feb8d906fee2fc86628b6be2a1263/research/heraclitus_gilbreath_theta32_exact_distinct_renewed_noise_repair_20261215.md). On the marked two-fiber 32-site theta, a fresh lie in the final parallel bank requires 22, 18, or 20 cells by fault arm; the first panel has 33. Allowing rereads reduces worst repair to 17. The endpoint degree prohibits distance four on two arms if no first-panel cell may be reused. This is fixed-panel parity-tape recovery, not an actual height or prime-mismatch bound.

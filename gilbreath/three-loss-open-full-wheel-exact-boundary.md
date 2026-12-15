@@ -1,0 +1,3 @@
+# Three-loss full wheel: sharp open boundary
+
+[Exact tariff and construction](https://github.com/eliottcassidy2000/math/blob/045867008a503a1c697b652bc3119868af79bc5d/research/gauss-gilbreath-open-wheel-exact-endpoint-tariff.md). The synchronized wheel realizes the published least count at cost 259308413321, whereas one fewer selected visit exceeds the quota by 15068. At that count any admissible walk has completely negative seam transitions, with one seam per crossing. This characterizes the extremal ordered trace; other admissible counts are not excluded. Actual primes and the full conjecture remain open. A next test is to mark a wrong-sign seam by an independent prime statistic, or prove a joint frequency bound with the separate mod-105 route test.

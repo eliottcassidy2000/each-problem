@@ -1,0 +1,3 @@
+# Wide marked Witt banks
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/f1049404799ee91958a4dab8ea44843698d4eaaf/research/project11-witt-wide-mark-banks-dual-product-stopping.md) and [replay](https://github.com/eliottcassidy2000/math/blob/db880de8234894d0c76450acb2838d35b3152891/research/project11-witt-wide-mark-banks-replay.cjs): in one unramified precision, a wide initial bank and one surviving unit give the exact dual product obstruction for arbitrary scalar reads. A plateau alone is insufficient. To transfer to the released elimination comparison, specify the actual marked bank, prove a persistent unit survivor, and identify the resulting product lattice before comparing other primes. These conditions are not obtained in this finite model.

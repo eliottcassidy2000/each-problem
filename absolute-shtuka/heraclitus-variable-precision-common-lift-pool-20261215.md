@@ -1,0 +1,3 @@
+# Absolute shtuka: a metric precision menu, not exact descent
+
+[Original-source audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/4493744cd16e3d4197e83516cafa105aa9440aba/sources/heraclitus-project11-variable-precision-common-lift-pool-20261215.md). In Project 11 one can hold the entire witness family fixed while thinning the common prime pool to ask for more metric precision. The proof traces the errors before they are truncated, and gives both hard per-slot and chart-weighted bounds. This does not provide common monomial membership, extra Witt digits, or Frobenius transport across primes.

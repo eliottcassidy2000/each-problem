@@ -1,0 +1,3 @@
+# 128-cell prime-deletion cap threshold
+
+First 20,000 odd-prime starts, deletion-only parity repair at half-gap depth 127. Parity-zero minimum rises from 39 uncapped to 41 with the source window's own cap, solely at 4,297 (cap 32). Parity one remains 40; the starts 57,221 and 57,223 at cap 58 share 14,183,424,000 absolute deletion sets. All minimum-budget capped repairs keep both endpoints. Both the exact capped dynamic program and an independent uncapped replay are in [math/main](https://github.com/eliottcassidy2000/math/blob/0f2333c0d4f8163d6093c9ebd24c2a50c2dfbcc9/research/gilbreath_128_cell_own_cap_prime_deletion_minima_20261215.md). No wall claim.

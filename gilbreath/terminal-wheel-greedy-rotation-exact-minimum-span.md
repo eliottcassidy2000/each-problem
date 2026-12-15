@@ -1,5 +1,7 @@
 # The weighted terminal prime wheel is an ordered greedy process
 
+**Scope correction.** The [archived reverse-Lucas proof](https://github.com/eliottcassidy2000/abstract-structures/blob/cb665889ef48a52ff4f7cfe0b37ea9323e381e55/cards/marked-ray-escape/gilbreath-two-unit-mersenne-reverse-word.md#unconditional-exclusion-of-every-odd-two-unit-first-failure) already excludes every odd first wall failure with exactly two units of loss, without any cap, including this Mersenne specialization. The wheel inequalities here apply to arbitrary actual-prime residue bands, including unanchored bands; they do not open or close a remaining case in that anchored two-unit branch.
+
 Read [the actual-prime Mersenne terminal band and 15-wheel](https://github.com/eliottcassidy2000/each-problem/blob/2e52a07e74ece44f67c7c436ca86e615ff5ed6de/gilbreath/mersenne-two-unit-terminal-band-fifteen-wheel.md), [Fermat's strict eleven-wheel slack](https://github.com/eliottcassidy2000/math/blob/b0bcb0f8bdb96c4501c7d2410db3ccb23ceea929/research/gilbreath-terminal-band-eleven-wheel-strict-slack.md), and [Weil's capped three-letter path test](https://github.com/eliottcassidy2000/math/blob/d67be294ae5b544838138d634786ed3e5930bcdb/research/gilbreath-mersenne-terminal-band-third-unit-exact-wheel.md). The new operation optimizes the **sum** of quotients, not the number above a cutoff or the longest path with an alphabet restriction. It uses a monotone lift even though the residue graph alone looks like a weighted complete graph.
 
 ## Exact finite span and unique asymptotic mean

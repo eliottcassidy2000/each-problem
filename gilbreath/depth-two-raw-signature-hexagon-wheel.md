@@ -1,0 +1,3 @@
+# Signed depth-two decoder and prime-wheel caps
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/9318404148bb777096f29e7778f2fdd824242952/research/gilbreath_depth_two_signed_hexagon_wheel_and_real_caps_20261215.md). The raw (gcd, range, parity) signature is a primitive hexagon shell on adjacent signed differences. A path sharing those differences plus two consecutive prime residues gives exact wheel feasibility under unary seed pins. In 9,583 seven-prime windows below 100,000, mod 3 newly certifies 368 local terminal heights at most 1; at nine primes it adds 569 such certificates. At 74017–74099, mod 5 removes a height 1 alternative and certifies the actual local height 3. It does not certify the infinite wall or a uniform cooling depth.

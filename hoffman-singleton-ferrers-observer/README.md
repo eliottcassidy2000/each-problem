@@ -1,0 +1,9 @@
+# Hoffman–Singleton Ferrers observer
+
+**Solved for the 50-site guard.** Lasting balance is equivalent to leaving no induced cycle of length divisible by three. A moved pin deletes its own site and its neighbors; an unchanged pin deletes only itself. Known pins imposed freely and querying hidden colors have distinct costs.
+
+- **Six imposed pins**, by [the exhaustive lower bound and a tree witness](https://github.com/eliottcassidy2000/math/blob/4395e030d2fc659c5190bf8a02b946d8abfb22e2/research/moore-seven-hoffman-singleton-ferrers-exact-six-pin-repair.md).
+- **24 worst-case observations**, even adaptively. The all-unchanged transcript forces a fixed induced-cycle transversal, and [the 27-site shore census](https://github.com/eliottcassidy2000/math/blob/70f635af1a69c298b63dafaa00754fa5495deca8/research/hoffman-singleton-ferrers-observer-exact-twenty-four.md) verifies the lower bound. A shore plus one opposite vertex attains it.
+- **6,300 optimum fixed banks** in [one full automorphism orbit](https://github.com/eliottcassidy2000/math/blob/ec2e8761374a9e98f6ebdd1cfa6122d02b24eb2d/research/hoffman-singleton-all-optimal-ferrers-observers-one-orbit.md). Each leaves five pentagons attached to one apex. At a fixed apex and fixed omitted pair of neighbors, the six choices are labeled by the six cyclic subgroups of order five on the other five bridge attachments.
+
+The **degree-57** version remains conditional on existence of its Moore graph. Its [imposed-pin interval is 52–56](https://github.com/eliottcassidy2000/math/blob/88975d68d109d5ec117169afe0d4ded6ec16ba9e/research/moore-57-52-pin-overlap-second-moment.md), neither an optimum nor an observed-read bound. The named overlap profiles at budget 52 are numerical screens, not actual repairs. This guard model does not settle the twelve-orbit sextic or any Hodge residue question.

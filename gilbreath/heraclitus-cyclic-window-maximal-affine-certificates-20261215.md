@@ -1,0 +1,3 @@
+# Gilbreath boundary model: exact cyclic accepting flats
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7acc7c84cef0112661cae81c8778f7d91604a090/research/heraclitus_gilbreath_cyclic_window_affine_certificate_exact_20261215.md). In the cyclic window surrogate, maximum accepting affine dimension is n−ceil(n/w). Writing k=ceil(n/w), s=kw−n, such a flat must freeze at least max(0,k−s) coordinates to 1, with equality attainable. Exact tiling forces the w evenly spaced fixed registers. This is an accepting-certificate classification, not a proof that a prime tape is cyclic or a solution to Gilbreath.

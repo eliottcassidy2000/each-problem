@@ -1,0 +1,3 @@
+# Keep the chronological parity marks after the tournament current
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a5c745fecc97e15773713438c51ffc787ff4f615/research/tournament-circulation-entropy-and-gilbreath-order-sidecar.md). Closed four-ending currents have three independent coordinates; averaging the spanning-tree complement reads gives a sharp shared-prefix information factor of two. At a fixed directed transition table, reordering balanced detours with fixed multiplicities gives exactly binom(N,k) different depth-d parity rows once the common initial segment is fixed. Ranking the detour positions is an optimal sidecar for this family. These are formal words, not an assumption that every prescribed order occurs for consecutive primes.

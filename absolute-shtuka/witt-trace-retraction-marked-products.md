@@ -1,0 +1,5 @@
+# One-prime descent test: fixing old values is not preserving products
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/16f35518c72733dc5ab845e4f83de8f01a364c1a/notes/heraclitus-witt-trace-splittings-and-optimal-galois-mark-20261215.md) · [Translation](https://github.com/eliottcassidy2000/translations/blob/660fe32beb949e95b4a32e72568e50e3f8d9b490/absolute-shtuka/witt-trace-retraction-deck-and-marked-products.md). A coherent tower of Witt retractions with a chosen trace-one weight exists. Requiring each return to fix the old chart and commute with its full relative Frobenius fails as soon as p divides the field degree. The least number of conjugate states of a necessary mark is the p-part of that degree. Even in prime-to-p degree, a normalized return loses m−1 product directions for an extension of degree m.
+
+Next source test: locate whether the released coefficient box uses a single marked trace read or can keep the dual complement needed for a named two-input product. This is a local test, not an absolute object.

@@ -1,0 +1,3 @@
+# Two-budget exclusion of a positive penultimate subtraction
+
+Given integer half-gaps and two proposed deficit budgets, two parities and a pair of linear inequalities per depth can rule out a positive subtraction on the shared penultimate rail. The proof counts disjoint groups of Pascal paths through the two parents, even when their ancestor cones overlap. It works without a pinned wall. A mixed table on the first five prime half-gaps disproves charging the all-plus inputs directly. Passing the screen is not sufficient; it can miss local height obstructions. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/8cab35eecf38726abbb9e976079881c459696ff1/research/gilbreath_actual_half_gap_two_budget_penultimate_screen_20261215.md).

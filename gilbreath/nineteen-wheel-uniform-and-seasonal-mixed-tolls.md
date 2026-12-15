@@ -1,0 +1,3 @@
+# Nineteen-wheel span and mixed periodic collars
+
+[Main proof and replay](https://github.com/eliottcassidy2000/math/blob/4f0cbc5083faa66fc230bc9244ba840b93b27561/research/heraclitus_gilbreath_nineteen_uniform_toll_and_mixed_seasonal_rotation_20261215.md). On an unanchored band with half-gaps 1+2^k t, all 360 phases satisfy 54773 Σt ≥74923L−32389178. Coarse-wheel pruning verifies the bound with only 18 refined phases. For prescribed mixed periodic residues the same finite greedy domination applies after retaining the slot, and two words with the same multiset can have different least quotient tolls. None of this reinstates the excluded anchored odd two-unit route or proves that a first actual failure supplies a mixed word.

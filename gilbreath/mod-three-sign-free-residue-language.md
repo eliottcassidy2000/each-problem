@@ -1,0 +1,5 @@
+# Modulo-three zero runs force a residue-word restriction
+
+[Proof and 14,344 checks](https://github.com/eliottcassidy2000/math/blob/1983fd8853c5158a9ecc869265740b8be06f0f91/research/gilbreath_mod_three_exact_sign_relaxed_residue_language_20261215.md). A depth-d zero run with d≥2 in a hull of odd primes excluding 3 can occur only if the hull is wholly one mod-3 unit residue, or if no d+1 consecutive original prime sites are in the same residue class. At depth one it must be wholly constant. These conditions are exact for positive integer tapes with the fixed unit residue word and free signs; they do not select real consecutive-prime patterns.
+
+The deterministic mechanism is zero-patch rigidity: d zero gaps in the original row feed a zero into every supporting layer, and an entirely zero bottom forces equality above, so the whole original hull must be zero. The special mod-3 converse comes from alternating nonzero flags to realize OR-folds. An entropy bound using only the prime residue history (without conditioning on gap shapes) would imply typical-start avoidance. That sequential residue input and the prime-2 wall remain open.

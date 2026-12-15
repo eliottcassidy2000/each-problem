@@ -1,0 +1,3 @@
+# Which odd-wheel endpoints need four flips?
+
+[Proof and nine exact wheel replays](https://github.com/eliottcassidy2000/math/blob/c6d05d895d9dbb6c08887beddbb3f17c26b2932d/research/gilbreath-wheel-three-flip-endpoint-census.md). Multiply the local ordered-triple, two-equal and constant counts separately before applying inclusion–exclusion on the full CRT wheel. This tests every marked endpoint, including wheels with a factor of 3, and gives a closed four-flip fraction for inert prime powers of depth at least two. The finite test measures sign edits, not nonunit labels or consecutive primes.

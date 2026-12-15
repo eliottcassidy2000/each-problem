@@ -1,0 +1,6 @@
+# Cap-three critical survival and a finite arithmetic guard
+
+- [Hidden Markov critical law](https://github.com/eliottcassidy2000/math/blob/b790bbdb0c2c3b3e7108bb322547ea06adfc2cb6/research/gilbreath-cap-three-hidden-markov-critical-poisson-law.md): positive finite hidden transitions give the Perron persistence root and an exact rare-anchor prefactor. In rare finite windows with bounded limiting mean, anchored failures are asymptotically Poisson. Matching single-site density and the visible one-step conditional zero probability does not fix the long-run threshold.
+- [288-gap guard](https://github.com/eliottcassidy2000/math/blob/2820bf7202db04abd708090baabf8802caaddc4d/research/gilbreath-288-edge-toll-mod164-and-fresh-guard-frontier.md): a straight-edge toll of 14 gives an affine mod-four explanation for the +103 relocation at moduli 162 through 190. Under one lie the fresh named-label guard keeps at most 535 placements, attained in six adaptive or twelve fixed reads. A central 234-placement promise needs only five or six respectively.
+
+The first note is a tape model; the second is a named finite prime fixture with synthetic alternatives. Neither gives a global cap or a prime mixing bound. A concrete next prime-side test is a joint long-run persistence bound together with conditional controls for two distant deficient windows.

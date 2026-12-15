@@ -41,3 +41,11 @@ v.bank=v.bank.filter(z=>z.ok&&z.t<8);if(L<2*v.w||i+8>=P.length)continue;v.all++;
 return R.map(v=>({w:v.w,all:v.all,binary:v.binary,incomingPatterns:Object.keys(v.c).length,outgoingPatterns:Object.keys(v.r).length,bothConstant:v.bothConstant,nonconstantInConstantOut:v.nonconstantInConstantOut,base:v.base,charge:v.charge,optimal:v.optimal,min2:v.min2,hit2:v.hit2,maxExcess:v.maxExcess}));}
 console.log(scan(50000));
 ```
+
+## Matching boundary traces: charge on fixed slots and pairs
+
+[Neményi's equal-trace split](https://github.com/eliottcassidy2000/each-problem/blob/ac24f444382419479c35c17e42caadccc481221d/gilbreath/equal-boundary-trace-involution-and-width-parity.md) has a simple charge refinement in these coordinates. Put U=V, rotate the syndrome column back by L, and write the involution on positions as i↦T−1−L−i modulo T. Let f be the number of fixed slots (0 at even L, 2 at odd L, for T≥2), and let a=(T−f)/2 be the number of swapped pairs. A matching trace is possible iff the rotated syndrome is zero at fixed slots and equal across each swapped pair. If b pairs have syndrome 1, its charge enumerator is
+```
+2^b q^(2b) (1+q^4)^(a−b) (1+q²)^f.
+```
+Indeed at an active pair either choice gives a single occupied impulse in U and V alike. At an inactive pair both bits are off or both on, costing zero or four. At a fixed slot either choice is allowed, costing zero or two. Thus imposing equal traces can make the suffix infeasible, but when feasible does not raise the compatible minimum: it is again the syndrome weight. It does reduce and stratify the family of minimizing choices; this is still not about forcing an actual prime trace.

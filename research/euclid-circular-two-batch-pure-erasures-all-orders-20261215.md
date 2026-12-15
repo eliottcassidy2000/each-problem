@@ -25,7 +25,7 @@ Use the periodic extension in j. Every ℓ consecutive boundary types have total
 
 ## Intermediate arcs matter
 
-For ten bands, the three-gap term gives 2D−2floor(3t/5) plus the opening t. The one-gap term gives D−floor(t/5) plus t. Their continuous lower envelopes cross at t=D and force at least 9D/5, attained up to rounding by t=D. Thus the asymptotic coefficient is **9/5**, not the pair-versus-full-circle relaxation 5/3. For twelve bands, the three-gap term alone forces at least 2D for every t; t=D gives at most 2D+1, and exactly 2D when D is even. These statements price marked erasures in reusable pooled reports, not persistent errors on physical labels or the Gilbreath conjecture.
+For ten bands, the three-gap term gives 2D−2floor(3t/5) plus the opening t. The one-gap term gives D−floor(t/5) plus t. Their continuous lower envelopes cross at t=D and force at least 9D/5, attained up to rounding by t=D. Thus the asymptotic coefficient is **9/5**, not the pair-versus-full-circle relaxation 5/3. For twelve bands, the three-gap term alone forces at least 2D for every t; t=D gives at most 2D+1, and exactly 2D when D is even and at least four (the exact value for D=2 is five). These statements price marked erasures in reusable pooled reports, not persistent errors on physical labels or the Gilbreath conjecture.
 
 ```js
 function budget(r,D) {

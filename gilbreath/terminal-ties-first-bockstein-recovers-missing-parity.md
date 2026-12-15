@@ -36,3 +36,21 @@ for(let n=0;n<=N;n++){
 }
 console.log({prime:P[N],N,missing,ties:D.length,hit});
 ```
+
+## Addendum: the same edge certifies 1,513 labels
+
+Split the depth set modulo 2,048 into a lower half and an upper half shifted down by 1,024. Their union still lacks only 63. Their intersection has full Pascal prefix rank through width **489**, by the [residue-pair rank recursion](https://github.com/eliottcassidy2000/math/blob/0ed2b5ed3347ff9f05561c7032e9440f90c7ec74/research/gilbreath_terminal_tie_pascal_exact_rank_all_suffix_widths_20261215.md). Therefore the binary rank at width 1,513 is 1,023+489=1,512 and the kernel is still the original vector extended by zeros: subtracting pairs first forces all 489 additional coordinates to vanish. Here depths **17 and 2,065** are duplicates even modulo 2,048 and their responses to that same vector are **0 and 2** modulo four. Their divided difference certifies the full 1,513-column rank with one even Smith factor of valuation exactly 1. This is a certified width, not an upper bound on the actual signed matrix's recoverable width.
+
+For the intersection calculation, after the replay constructs D:
+```js
+const a=new Uint8Array(1024),b=new Uint8Array(1024);
+for(const d of D){const v=d&2047;if(v<1024)a[v]=1;else b[v-1024]=1;}
+function cap(z){
+ if(z.length===1)return z[0];
+ const q=z.length/2,U=[],I=[];
+ for(let i=0;i<q;i++){U[i]=z[i]|z[i+q];I[i]=z[i]&z[i+q];}
+ return U.every(Boolean)?q+cap(I):cap(U);
+}
+console.log(cap(Array.from(a,(x,i)=>x&b[i]))); // 489
+```
+To check depths 17 and 2,065 run the perturbation replay with the terminal duplicate key changed from `d&(S-1)` to `d&2047` (leave S=1024 in the perturbation and use 2048 slots in `first`).

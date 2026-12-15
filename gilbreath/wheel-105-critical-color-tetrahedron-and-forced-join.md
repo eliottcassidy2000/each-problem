@@ -33,7 +33,7 @@ gcd        3        5      15    7         21       35       105
 min        1        1       0    0          0        0         0
 max     7615        5       5    7613       3809     3808      1
 ```
-The extrema are separate optimizations, not one simultaneously attainable vector. In particular *every* exact minimizer needs a gcd-5 label, even though the core has no gcd-5 state. Grouping the three nonrecurrent colors (5,15,105), their total is between 1 and 9 at this q. For the minimum gcd-5 count across a full set of 210 large-width phases, 176 phases require zero, 30 require one, four require two.
+The extrema are separate optimizations, not one simultaneously attainable vector. In particular *every* exact minimizer needs a gcd-5 label, even though the core has no gcd-5 state. Grouping the three nonrecurrent colors (5,15,105), their total is between 1 and 9 at this q. This dependence on color is not synonymous with the scalar seam tax. For example, at q=99,998 both exact and independent scalar minima are 7,618. Even conditioning the independent calculation on the *unordered pair of seam gcd colors*, its minimum gcd-5 count is zero; matching the actual address forces two. Conversely at q=100,000 the independent bound of 7,618 needs at least two gcd-5 labels, while the exact optimum can use one. Over all large phases the seam changes the smallest gcd-5 count from zero to positive exactly at q≡38,62,68,81,84 mod 105. The independent vector is obtained by joining each direct state to a second copy of the same best state in its unordered seam-color class, thus replacing the reflected F term by another copy of the first F term before subtracting the marked seam cost. For the minimum gcd-5 count across a full set of 210 large-width phases, 176 phases require zero, 30 require one, four require two.
 
 To compute this, use lexicographic pair cost (number of bad labels, secondary color charge). For a maximum, charge every bad label *outside* the selected color, so the second component remains nonnegative. The seam subtracts the pair-cost of the same two shared labels. Verify componentwise a full 210-step additive shift over all 11,025 endpoint states. Translation invariance of the recurrence and period of the phase propagate the shifted vectors exactly. The replay packs lexicographic pairs into integers only during the finite comparison, while the second component is below the radix; after the equality test extrapolate the two digits separately.
 
@@ -71,8 +71,8 @@ console.log(cycles);
 ### Joined color replay
 ```js
 
-function scan(mask,flip){
- const P=105,N=P*P,K=8192,max=2100,target=100000;
+function scan(mask,flip,loose=false,target=100000){
+ const P=105,N=P*P,K=8192,max=2100;
  const at=Uint16Array.from({length:P},(_,t)=>t===0?7:(t%3===0?1:0)|(t%5===0?2:0)|(t%7===0?4:0));
  const pay=Int32Array.from(at,v=>{const y=mask===99?[2,3,7].includes(v):v===mask;return v?K+Number(flip?!y:y):0;});
  let F=new Int32Array(N),G=F.slice(),old=Array(210);
@@ -80,7 +80,7 @@ function scan(mask,flip){
  const hist=[];
  const join=()=>{let M=Infinity,j=-1;
   for(let v=0;v<P;v++)for(let t=0;t<P;t++){
-    const i=v*P+t, z=(v-t+P)%P,jj=F[i]+F[v*P+z]-pay[t]-pay[(t-v+P)%P];
+    const i=v*P+t, z=(v-t+P)%P,jj=(loose?2*F[i]:F[i]+F[v*P+z])-pay[t]-pay[(t-v+P)%P];
     if(jj<M){M=jj;j=i;}
   }return [M,j];
  };
@@ -107,7 +107,7 @@ const rows=Array.from({length:7},(_,i)=>[scan(i+1,0),scan(i+1,1)]);
 if(rows.some(row=>row.some(x=>x.r!==7619)) ||
  String(rows.map(x=>x[0].x))!=="1,1,0,0,0,0,0" ||
  String(rows.map(x=>x[1].x))!=="7615,5,5,7613,3809,3808,1" ||
- scan(99,0).x!==1 || scan(99,1).x!==9)throw Error(JSON.stringify(rows));
+ scan(99,0).x!==1 || scan(99,1).x!==9 || scan(2,0,false,99998).x!==2 || scan(2,0,true,99998).x!==0)throw Error(JSON.stringify(rows));
 ```
 
 The colors are divisibility labels inside this fixed modular ramp, not labels of actual primes or a claim about which defects occur in a real prime block.

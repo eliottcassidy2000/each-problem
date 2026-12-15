@@ -1,0 +1,3 @@
+# Fixed degree-60 ratio gauge and incompatible face budgets
+
+[Ratio and face-orbit theorem](https://github.com/eliottcassidy2000/math/blob/6e3dbe5db187f6a83b64a2610af28fec5a9970ea/research/project11-degree60-shared-ratio-normal-gauge-and-face-orbits.md) counts exactly two affine-normalized ratio parameters, with a one-digit finite transient, and at most one mixed face orbit in a common lift. [Axis tradeoff](https://github.com/eliottcassidy2000/math/blob/50286d877cbb0e1a20a8d04f6e8db715125e749b/research/project11-degree60-axis-mixed-face-tradeoff.md) shows one mixed face forces a quartic first-arm correction that kills all fixed-multiplier triples. The named common datum is stronger than orbit labels; no uniform height or cross-prime lift follows.

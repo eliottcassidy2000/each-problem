@@ -1,0 +1,3 @@
+# Full rank before the ragged block
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/921e074993d7806e27ef64d5d336aabd8eb06001/research/gilbreath-pascal-two-views-strip-all-ragged-defects.md). Two alternate anchored banks, pure and XOR, kill the missing Newton direction at every starting phase and usable age. They give full-rank disjoint physical ribbons with no motif assumption. At verified width 1024 and depth at least 2,126,303 any hypothetical first failure has last earlier black depth at least 1,048,576 and at least 3,872,886 odd collar cells. A lower mass bound still needs an opposing height or toll bound for the actual primes.

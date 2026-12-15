@@ -1,0 +1,3 @@
+# Containment of optimal genuine Witt obstructions
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/6df080785748bc85cd45c061b9918b77cdd915e8/research/project11-witt-optimal-repair-obstruction-contained-overlap-core.md): an optimum codimension-capped obstruction to s common marks must be contained in one (s+1)-dimensional dual chart even if the supplied ambient dimension is larger. Its projective excess is a single core. Verify for a source application that the actual omitted comparisons are genuine subproducts and the codimension cap is justified; the proof does not choose or bound a cross-prime mark.

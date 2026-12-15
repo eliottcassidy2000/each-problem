@@ -1,0 +1,5 @@
+# Boundary atoms and finite local comparison budgets
+
+[Original Project 11 / reading-edition window trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/a180da99140416841a88673ca0ff4de3ac3be7b3/sources/heraclitus-project11-frame-window-grid-atom-budget-20261215.md) identifies Z[1/p] as the actual cut set at every magnification and computes the diagonal boundary bill. The weakening is confined to the sampled binomial sub-argument.
+
+[The Dujella twist comparison](https://github.com/eliottcassidy2000/math/blob/bf29bf3e3da5ae130eb0c497b96e5513fbe44570/research/heraclitus_connell_dujella_local_twist_selected_dyadic_moments_20261215.md) gives unconditional actual mean log size after a local minimum selection and rules out any fixed finite global menu at the order-mean endpoint. Useful scope check for replacing local marked choices by finite global stock. Not a descent construction or absolute-shtuka definition.

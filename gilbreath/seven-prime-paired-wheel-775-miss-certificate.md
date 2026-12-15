@@ -1,28 +1,28 @@
-# The six-factor restriction survives 775 missed labels at width 100,000
+# The six-factor restriction survives 909 missed labels at width 100,000
 
-If the scale of a sharp tent is coprime to 15, the labels exceed 29, and fewer than **776** labels are composite, then at width parameter 100,000 at least six of \(\{7,11,13,17,19,23,29\}\) divide the scale. This is a sufficient wheel certificate, not the exact minimum of the missing-pair problem and not a prime-occurrence claim.
+If the scale of a sharp tent is coprime to 15, the labels exceed 29, and fewer than **910** labels are composite, then at width parameter 100,000 at least six of \(\{7,11,13,17,19,23,29\}\) divide the scale. This is a sufficient wheel certificate, not the exact minimum of the missing-pair problem and not a prime-occurrence claim.
 
-Combine [the weighted certificates](https://github.com/eliottcassidy2000/math/blob/81b2c2d56e4070be36aace288108d1f823c1e638/research/gilbreath-seven-prime-wheel-weighted-ramp-539-defects.md) with [the longest-wheel greedy windows](https://github.com/eliottcassidy2000/math/blob/2edf11e0d65e300e841bc7475a9c2179507a1e78/research/gilbreath-seven-prime-wheel-greedy-interior-ramp-packing.md), then add targeted windows where the resulting disjoint schedule is weakest. In a gap between retained witnesses both a direct window and its reflected copy can add weight, which is especially useful on the (13,29) and (17,23) wheels. Longer tests can improve a crowded schedule: on (23,29), [0,773] forces **five** bad labels and [1250,1945] forces **four**. These improvements use the actual multi-defect frontier, not an assumption that a window can renew independently after each observed fault.
+Combine [the weighted certificates](https://github.com/eliottcassidy2000/math/blob/81b2c2d56e4070be36aace288108d1f823c1e638/research/gilbreath-seven-prime-wheel-weighted-ramp-539-defects.md) with [the longest-wheel greedy windows](https://github.com/eliottcassidy2000/math/blob/2edf11e0d65e300e841bc7475a9c2179507a1e78/research/gilbreath-seven-prime-wheel-greedy-interior-ramp-packing.md), then add targeted windows where the resulting disjoint schedule is weakest. Finally union that candidate bank with [Weil’s independent four-miss bank](https://github.com/eliottcassidy2000/math/blob/629ee5290ae9d9fb718b9ed846d10c1445a690fd/research/weil_gilbreath_four_miss_ramp_windows_791_certificate.md). The two newer banks complement each other: taken with the earlier sources but without each other their guarantees are 775 and 791 allowed misses, while the merged weighted schedule handles 909. In a gap between retained witnesses both a direct window and its reflected copy can add weight, which is especially useful on the (13,29) and (17,23) wheels. Longer tests can improve a crowded schedule: on (23,29), [0,773] forces **five** bad labels and [1250,1945] forces **four**. These improvements use the actual multi-defect frontier, not an assumption that a window can renew independently after each observed fault.
 
 ## The final limiting wheels
 
 | Omitted pair | Wheel | Weight per full period per ramp | Remainder weight per ramp | Total distinct labels forced |
 |---|---:|---:|---:|---:|
-| 13,29 | 5655 | 22 | 14 | 776 |
-| 19,23 | 6555 | 26 | 7 | 794 |
-| 17,29 | 7395 | 30 | 15 | 810 |
-| 17,23 | 5865 | 24 | 1 | 818 |
-| 19,29 | 8265 | 34 | 3 | 822 |
-| 17,19 | 4845 | 20 | 12 | 824 |
-| 23,29 | 10005 | 42 | 37 | 830 |
+| 23,29 | 10005 | 46 | 41 | 910 |
+| 19,29 | 8265 | 40 | 4 | 968 |
+| 17,19 | 4845 | 24 | 14 | 988 |
+| 11,29 | 4785 | 24 | 20 | 1000 |
+| 17,29 | 7395 | 38 | 19 | 1026 |
+| 13,29 | 5655 | 30 | 18 | 1056 |
+| 13,23 | 4485 | 24 | 9 | 1074 |
 
-The other pairs give at least 842. Each candidate interval includes both endpoints. For each pair separately, the sorted-ending weighted interval recurrence takes the best of omitting the next interval or adjoining it to the best schedule whose ends are *strictly* before its start. Evaluate the whole period and the remainder independently; then double for the two disjoint ramps, as in the source derivation. The reflected interval of [h,h+L] is [P−h−L−2,P−h−2]. No labels are charged twice, and no charges from different candidate omitted pairs are added.
+The other pairs give at least 1158. Each candidate interval includes both endpoints. For each pair separately, the sorted-ending weighted interval recurrence takes the best of omitting the next interval or adjoining it to the best schedule whose ends are *strictly* before its start. Evaluate the whole period and the remainder independently; then double for the two disjoint ramps, as in the source derivation. The reflected interval of [h,h+L] is [P−h−L−2,P−h−2]. No labels are charged twice, and no charges from different candidate omitted pairs are added.
 
-The same finite schedules also give, at every width \(q\), a common affine lower bound \(44q/5655-84\) on the number of missed labels if any pair is omitted, by checking the full-period ratios and bounding the discarded last period. For exact quantitative use of these certificates the partial-period table is stronger.
+The same finite schedules also give, at every width \(q\), a common affine lower bound \(92q/10005-92\) on the number of missed labels if any pair is omitted, by checking the full-period ratios and bounding the discarded last period. For exact quantitative use of these certificates the partial-period table is stronger.
 
 ## Replay
 
-The original candidate arrays are from the two pinned source certificates above; the fresh table is checked directly by the finite bitset recurrence. A zero in a fresh table is never used as a certified interval.
+The inherited candidate arrays are from the three pinned source certificates above; the fresh table is checked directly by the finite bitset recurrence. A zero in a fresh table is never used as a certified interval.
 
 ```js
 const frontier=(ps,h0,cap,depth)=>{
@@ -63,8 +63,9 @@ for(const [a,b,h,...L] of fresh){
  const x=frontier([3,5,a,b],h,L.at(-1),L.length-1);
  if(String(x)!==String(L))throw Error(JSON.stringify([a,b,h,x,L]));
 }
-const Q=tally(100000,fresh);
-if(String(Q.slice(0,7).map(x=>x.force))!=="776,794,810,818,822,824,830"||
-   Q.some(x=>2*x.v*5655<44*x.P||2*x.v>84))throw Error("quota totals");
+const independentlyCertified=[[7,11,0,0,0,0,98],[7,13,0,0,0,0,102],[7,17,0,0,0,0,112],[7,19,0,0,0,0,117],[7,23,0,0,0,0,117],[7,29,0,0,0,0,117],[11,13,0,0,0,0,163],[11,17,0,0,0,0,172],[11,19,0,0,0,0,187],[11,23,0,0,0,0,204],[11,29,0,0,0,0,233],[13,17,0,0,0,0,202],[13,19,0,0,0,0,232],[13,23,0,0,0,0,251],[13,29,0,0,0,0,268],[17,19,0,0,0,0,319],[17,23,0,0,0,0,374],[17,29,0,0,0,0,447],[19,23,0,0,0,0,454],[19,29,0,0,0,0,595],[23,29,0,0,0,0,717],[23,29,1000,0,0,0,804],[23,29,2001,0,0,0,740],[23,29,3001,0,0,0,659],[23,29,4002,0,0,0,716],[19,29,826,0,0,0,539],[19,29,1653,0,0,0,564],[19,29,2479,0,0,0,647],[19,29,3306,0,0,0,575],[17,29,800,0,0,0,514],[17,29,1600,0,0,0,462],[17,29,2400,0,0,0,503],[19,23,655,0,0,0,480],[19,23,1311,0,0,0,469],[19,23,1966,0,0,0,489],[19,23,2622,0,0,0,430],[17,23,750,0,0,0,368],[17,23,1500,0,0,0,412],[13,29,700,0,0,0,266],[13,29,1400,0,0,0,304]];
+const Q=tally(100000,fresh.concat(independentlyCertified));
+if(String(Q.slice(0,7).map(x=>x.force))!=="910,968,988,1000,1026,1056,1074"||
+   Q.some(x=>2*x.v*10005<92*x.P||2*x.v>92))throw Error("quota totals");
 console.log(Q.map(({a,b,P,v,rem,force})=>[a,b,P,v,rem,force]));
 ```

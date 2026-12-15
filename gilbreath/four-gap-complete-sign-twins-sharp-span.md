@@ -1,0 +1,3 @@
+# Four-gap twins across the cap-four threshold
+
+With identical complete signs, mod-six raw chart, gap bag and unique maximum address, two actual five-prime windows give final heights 2 and 14. At most three gaps cannot collide, and span 62 is sharp modulo six even on wheel-compatible even tapes. The four-gap mod-ten and mod-thirty wheel minima are 78 and 206; not claimed prime-realized at those spans. This is a local observer obstruction and not a failure of the leading wall. [Detailed proof and replay](https://github.com/eliottcassidy2000/math/blob/420e45730e64c5edabdb5a80d64f74c84555fddf/research/heraclitus_gilbreath_shortest_complete_sign_wheel_twins_20261215.md).

@@ -1,0 +1,3 @@
+# One capped Project 11 collision bucket
+
+The X and Y caps cut a single equal-order segment to an explicit interval of literal polynomial words; no cancellation within that segment bypasses either cap. In the zero-increment third frame, k consecutive capped words give orders s,s+2,…,s+2(k−1) in the validated window. At p=7 the order-47 pivot already disappears when the Y cap is lowered by one. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/33c84b77cb933978d7c6ccd9ef7dc27360cbca58/research/project11_witt_collision_bucket_exact_axis_caps_and_jet_rank_20261215.md). Next: check interaction of neighboring collision buckets and actual capped membership.

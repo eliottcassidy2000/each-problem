@@ -6,7 +6,7 @@ This extends the [sharp weighted cutoff table through 13](https://github.com/eli
 
 Let W_n(c) be the full min-charge matrix starting at phase c. Let F_L(c) be the minimum over exits after L steps; let G_R(d) be the minimum over entrances for the last R steps **ending** at phase d. Suppose for every phase c the exact equality W_K(c)=F_L(c)+G_R(c+K) holds entrywise (the first term depends only on entrance, the second only on exit). If G_(R+1)(d)=G_R(d) for every d, then this exact factorization holds at every n≥K. Indeed the next min-plus transition acts only on the exit factor, propagating G_R(d) to G_(R+1)(d+1). Thus one joint layer and a short suffix fixed-point test replace checking a whole p-length band of joint matrices.
 
-The replay gives (K,L,R,max charge for nonzero endpoints) = (17,3,5,2) at p=17, (19,3,5,2) at p=19, and (17,3,5,2) at p=23. In each case K−1 is not additively separable. The max charge is attained because all entrance/end phase pairs occur eventually.
+The replay gives (K,L,R,max charge for nonzero endpoints) = (17,3,5,2) at p=17, (19,3,5,2) at p=19, (17,3,5,2) at p=23, (19,3,5,2) at p=29, and (18,3,5,2) at p=31. In each case K−1 is not additively separable. The max charge is attained because all entrance/end phase pairs occur eventually.
 
 ## Gluing length cannot be uniform or logarithmic in the wheel
 
@@ -42,7 +42,7 @@ function layers(p,c,K){
 }
 const eq=(a,b)=>a.every((x,i)=>x===b[i]);
 const peak=(a,p)=>a.reduce((u,v,i)=>i%p?Math.max(u,v):u,0);
-for (const [p,K] of [[17,17],[19,19],[23,17]]){
+for (const [p,K] of [[17,17],[19,19],[23,17],[29,19],[31,18]]){
  const T=Array.from({length:p},(_,c)=>layers(p,c,K));
  let a=0,b=0;
  if(T.every(t=>t[K-1].sep))throw Error("missing sharp witness");

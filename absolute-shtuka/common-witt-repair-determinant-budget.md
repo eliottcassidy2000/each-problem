@@ -1,0 +1,3 @@
+# Several marks for a punctured Witt comparison
+
+[Sharp universal total rank bound](https://github.com/eliottcassidy2000/math/blob/507eb44edcd2b7a453204eb6855fdadfbf8e933b/research/project11-witt-many-mark-determinant-budget.md): if each missing quotient separately admits a one-mark repair, s common marks suffice for total generator rank less than 1+q+...+q^s. Even when the forbidden tests are nonlinear, a nonzero product of selected minors survives on one rational s-space. For use in the released source, the comparison must first supply the actual same-product punctures and individual repairs. No common cross-prime height follows.

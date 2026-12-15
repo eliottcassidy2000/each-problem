@@ -1,0 +1,3 @@
+# Finite-progression endpoint singular mean
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/16518bca7be5de17a78fd2090a3b1a793283908a/research/heraclitus_gilbreath_endpoint_short_progression_singular_mean_20261215.md). For a fixed number of other offsets and polynomial span, the average normalized endpoint singular weight is the product of the pinned prime factors up to O(1/(log H log log H)), relatively when that factor is nonzero. At offsets (0,6,12), the progression 6t has pinned factor 3 and the progression 1+6t has factor 0. This is neither consecutive-prime realization nor an anchored first-column estimate.

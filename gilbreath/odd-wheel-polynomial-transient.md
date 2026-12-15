@@ -1,0 +1,3 @@
+# Polynomial onset for the general odd-wheel defect law
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/41615b6dcc5f5b7c1a48e46a2fe8fee87d2e186e/research/gilbreath-odd-wheel-polynomial-transient-critical-cycle-normal-form.md). Even when entrance and exit charges cannot be separated, the full min-plus wheel cost matrix is eventually reconstructed by a shortest-path ledger modulo the length of one critical cycle. The one-period complete reset and a bounded positive-cost count give an O(D⁶) onset in original ramp steps for each fixed odd modulus. This covers weighted named endpoints and does not assert the much sharper zero-core collar found on individual wheels. It does not produce actual primes.

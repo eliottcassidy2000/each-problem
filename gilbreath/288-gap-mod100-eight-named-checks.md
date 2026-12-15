@@ -1,0 +1,3 @@
+# Eight named checks for the 288-gap mod-100 folded certificate
+
+Two exterior anchors and the mod-100 chart plus eight named mod-three exclusions leave 124,215 lifts. A three-sector factorization certifies the same two depth-245 rows as the old twelve-check certificate, hence all contained cap-return profiles. Eight is sufficient, not proved minimal for this output; the twelve-check raw-family theorem is unaffected. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0135cb8b1de38aac94b73751055423e486e1052a/research/heraclitus_gilbreath_288_mod100_eight_checks_factorized_20261215.md).

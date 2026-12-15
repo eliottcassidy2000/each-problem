@@ -1,0 +1,3 @@
+# Odd series repair: the double-port split
+
+[Proof and finite census](https://github.com/eliottcassidy2000/math/commit/c9aaa58287788cb03f235a0c822aa4ba172ccd44). A minimum parallel repair bank has one double quotient vertex when there are an odd number of suspects. Split it into two adjacent ends in the order of their partners; the new signature was absent from the whole previous branch. Thus exact physical attainability is the existence of the one-double-port pattern whose split chords form a connected matching. In the Gray-tripod repair the two fresh side cells supply this port. The quotient test does not acquire arithmetic carries or show there is a fault on the actual prime tape.

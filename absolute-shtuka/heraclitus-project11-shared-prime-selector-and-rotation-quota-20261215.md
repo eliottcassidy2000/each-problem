@@ -1,0 +1,5 @@
+# Shared selector, not shared prime across distinct inputs
+
+[Project 11](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff94d4843d598f83019132a4fe605f38d7ee8b4d/sources/heraclitus-project11-shared-selector-log-prime-mass-20261215.md): exact original dependency trace for the reading edition’s shared abc/Roth selector. Fixed-data candidate prime log mass is >kJ. Squarefree union and a maximal stage threshold synchronize every weaker comparison only over the same base input. No bound on prime size from above and no reconstructed absolute shtuka.
+
+[Correlated comparison model](https://github.com/eliottcassidy2000/math/blob/080305e04e83efd2b2f29fd4c9da2a61176ff6c6/research/heraclitus_native_newton_correlated_offset_faults_20261215.md): exact quotient-anchor budget when full offset domains may fail together, including the extra cost of preserving rotations. This supplies a named finite distinction between cover by orbits and cover of every residue, not global arithmetic descent.

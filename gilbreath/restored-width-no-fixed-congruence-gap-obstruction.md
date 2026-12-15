@@ -1,0 +1,3 @@
+# No fixed wheel screens an attainable restored-width gap pattern
+
+In the pinned-wall color model, every attainable finite exact gap pattern persists with uniform width residues for any fixed compatible modulus. A binary carry cylinder determines the pattern; the high digit weights mix residues. This does not say how often real prime half-gap rows produce the parity patterns, nor whether any actual overflow follows. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/cd9c3af806e45bacd9aa57bf9f1c39831a46f6b2/research/heraclitus_gilbreath_restored_widths_modular_independence_of_gap_patterns.md).

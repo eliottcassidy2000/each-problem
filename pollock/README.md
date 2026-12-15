@@ -6,7 +6,7 @@ The published paper develops [both an analytic local-density/minor-arc route and
 
 ## Next proof test
 
-undefined
+The [prime-index pair construction and two-slot height obstruction](https://github.com/eliottcassidy2000/math/blob/24938dd0f8bdfd75d7c63fd82713c810b8488b1c/research/pollock-prime-index-local-pairs-and-divisor-braid-cluster-gap.md) separate congruence solvability from integral completion. Prime-index pairs hit every residue, yet the clustered divisor family has no exact two-slot representation at large scales. Preserve this separation at the five-slot budget: construct a compatible local representative *with a uniform height bound* and supply an integer completion (or a counterexample to the chosen completion mechanism). This does not resolve the tetrahedral conjecture. The octahedral seven-term target also remains open in this ledger.
 
 ## Earlier notes
 

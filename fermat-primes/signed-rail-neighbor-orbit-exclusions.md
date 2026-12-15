@@ -1,0 +1,3 @@
+# Neighbor exclusions on a marked 3/4 Fermat-offset rail
+
+The quadratic-character restrictions on h−1 and h+1 propagate backwards through the order of 3/4 modulo each odd prime. A packet of two or more offsets excludes both ±1 modulo 7 at every address. Requiring every state to pass its neighbor tests also needs one extra factor of two in the starting forward-rail divisibility. [Proof and complete residue-count formula](https://github.com/eliottcassidy2000/math/blob/87e6d96b10ce56dc5f66a103e0948606b2dd8ff8/research/weil-petersen-45-three-row-torsion-and-signed-rails.md). The full square equation is stronger; this does not show a second orientation or a sixth Fermat prime.

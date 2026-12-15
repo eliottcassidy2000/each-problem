@@ -1,0 +1,13 @@
+# Periodic restart of the two-end wheel defect certificate
+
+Use the [seven-prime wheel extinction table](https://github.com/eliottcassidy2000/math/blob/b6111c4426829e5c03fb40068ada025113b80745/research/weil_gilbreath_seven_prime_wheel_two_three_misses.md). For each pair a,b in {7,11,13,17,19,23,29}, set P=15ab and let E=E_(a,b) be the first width at which the *rising* exact layers with up to three nonunits are all empty. E≤717 and E+3≤P in every row. Assume gcd(s,15)=1, gcd(s,ab)=1, and all physical labels exceed 29. Then a full sharp tent of parameter q has at least
+```
+8 max(0,1+floor((q-E-1)/P))
+```
+distinct composite labels, without any primality condition on q. These are physical label counts, not counts of prime factors.
+
+**Restart.** Normalize by s modulo P, so the half-gap moves change by ±h and each label advances by twice the new half-gap. Initially the first two half-gaps agree. After the increment of height kP, the two successive half-gaps also agree modulo P, for either sign. The following E increments are ±1,…,±E modulo P. Thus this new block of E+3 labels is an exact fresh copy of the rising transfer, with arbitrary entrance and arbitrary signs. It contains at least four nonunits. Its indices on the ascending half are kP through kP+E+2 (the original tied flank is k=0). The blocks at successive multiples of P are disjoint because E+3≤P.
+
+The full tent has 2q+4 labels and the reflected/negated descending half satisfies the same rising description. Keep precisely the blocks satisfying kP+E+2≤q+1, so their reflected blocks start at index ≥q+2. The two ends are disjoint even when one kept block ends immediately before the seam. Sum the two sets of certificates. Every normalized nonunit is a physical nonunit since s is invertible on this wheel, and a label above 29 divisible by a wheel prime is composite. No independence between wheel primes or between signs is assumed.
+
+**Consequences.** If at most seven labels are composite, then at q≥455 the only pairs not certified forbidden by this method are (19,29) and (23,29); no triangle is possible, hence at least five scale primes divide s. At q≥718 all pairs are forbidden, so at least six scale primes divide s, giving s≥7,436,429. At any q≥718, omitting any pair forces at least 8(1+floor((q−718)/10005)) composites. In particular any family with at most εq defective labels for fixed ε<8/10005 has the six-factor restriction for all sufficiently large q. This is not the exact defect density or an existence result. The bound uses the same signed word at every restart and never adds costs for different wheels.

@@ -36,6 +36,18 @@ I checked 129,540 binary suffix/input cases, and separately used the full intege
 
 At T=8 an even-width feasible suffix allows 16 candidate words, an odd-width feasible one allows 32. The tendency toward half as many feasible starts does not imply half as many genuine equal packets. These fixed cuts overlap. No asymptotic estimate, guarantee of cheap cancellation, or proof of the prime-2 wall follows.
 
+## Dyadic charge: a reflected residue board
+
+For T a power of two at least 2, work in F₂[z]/(z^T+1), and use the [exact two-boundary charge coordinates](https://github.com/eliottcassidy2000/each-problem/blob/21affb15ff0f358920dfd5e6d14b856fd07301f6/gilbreath/dyadic-packet-optimal-charge-by-residue-fold.md). With the two traces equal, set A(z)=C(1+z)=R(1+z). Its composed charge is 2 wt(A). Put S=z^(-L)B(z) in the residue ring. The equation reduces to A(z)+z^(-L−1)A(z^(-1))=S. Thus the relevant permutation is the reflection j ↦ −L−1−j mod T. It has no fixed slots for even L, and two for odd L.
+
+An equal trace exists exactly when the folded word S is constant on reflected pairs and zero at fixed slots. If b reflected pairs carry ones, c pairs carry zeros, and f slots are fixed, then the full charge polynomial is
+
+    (2 q²)^b (1+q⁴)^c (1+q²)^f.
+
+A one-pair admits either orientation at cost two; a zero-pair allows 00 or 11, costing zero or four; each fixed slot is free with charge zero or two. In particular, if equality is feasible it never raises the optimum: the minimum is the unrestricted folded-weight floor wt(S)=2b. At even width all *excess* charges are multiples of four; at odd width, the two fixed slots permit excess two. Checked 4,240 reflected charge profiles exactly.
+
+Among the genuine eight-step equal traces in the table above, the numbers actually attaining this minimum at widths 64,65,256,257,512,513 were respectively **22,6,27,6,18,6**. This is a different outcome from how often equality itself occurs.
+
 ```js
 function replay(){
 let checks=0;
@@ -68,21 +80,43 @@ function census(N=200000,T=8){
  const a=new Uint8Array(N+1),P=[];for(let n=2;n<=N;n++)if(!a[n]){P.push(n);for(let j=n*n;j<=N;j+=n)a[j]=1;}
  const B=[64,65,256,257,512,513].map(w=>{let S=new Uint8Array(1<<T);
   for(let c=0;c<1<<T;c++){let y=0;for(let i=0;i<T;i++)if(c>>i&1)y^=(q[i+1]^p[w])<<i;S[y&mask]++;}
-  return {w,S,total:0,possible:0,real:0,pending:[]};
+  return {w,S,total:0,possible:0,real:0,optimal:0,pending:[]};
  });
+ const pop=x=>{let n=0;while(x){x&=x-1;n++;}return n;};const transform=x=>p.slice(0,T).reduce((s,y,j)=>s^(x>>j&1?y:0),0);
  const A=new Int32Array(P.length);let L=0;
  for(let n=2;n<P.length;n++){let x=(P[n]-P[n-1])/2,hot=-1;
   for(let j=0;j<L;j++){const prev=A[j];A[j]=x;if(x>1)hot=j;x=Math.abs(x-prev);}A[L++]=x;
   for(const o of B){
-   for(const v of o.pending){if(A[v.m]<=1&&A[v.m]===A[L-1])v.age++;else v.age=-1;if(v.age===T)o.real++;}
+   for(const v of o.pending){if(A[v.m]<=1&&A[v.m]===A[L-1]){v.c|=A[v.m]<<v.age;v.age++;}else v.age=-1;if(v.age===T){o.real++;o.optimal+=2*pop(transform(v.c))===pop(transform(v.b));}}
    o.pending=o.pending.filter(v=>v.age>=0&&v.age<T);
    if(L<2*o.w||n+T>=P.length)continue;
    const m=L-o.w; if(hot>=m||x>1)throw Error('nonbinary initial suffix');let b=0;
    for(let j=0;j<o.w;j++)if(A[m+j])b^=p[j];o.total++;
-   if(o.S[b]){o.possible++;o.pending.push({m,age:0});}
+   if(o.S[b]){o.possible++;o.pending.push({m,age:0,c:0,b});}
   }
  }
- return B.map(({w,total,possible,real})=>[w,total,possible,real]);
+ return B.map(({w,total,possible,real,optimal})=>[w,total,possible,real,optimal]);
 }
 console.log(census());
+
+function checkCharge(){
+ let tests=0;const pop=x=>{let n=0;while(x){x&=x-1;n++;}return n;};
+ for(const T of [2,4,8])for(let L=1;L<=2*T;L++){
+  const mod=x=>((x%T)+T)%T, v=1<<T, count=Array.from({length:v},()=>Array(2*T+1).fill(0)),pairs=[],fixed=[];
+  for(let j=0;j<T;j++){const i=mod(-L-1-j);if(i===j)fixed.push(i);if(i>j)pairs.push([j,i]);}
+  for(let A=0;A<v;A++){let s=A;for(let j=0;j<T;j++)if(A>>j&1)s^=1<<mod(-L-1-j);count[s][2*pop(A)]++;}
+  const pass=(s,j)=>s>>j&1;
+  for(let s=0;s<v;s++){let want=[1];
+   const legal=fixed.every(j=>!pass(s,j))&&pairs.every(([i,j])=>pass(s,i)===pass(s,j));
+   if(legal){
+    const mul=(v,b)=>{const w=Array(v.length+b.length-1).fill(0);for(let i=0;i<v.length;i++)for(let j=0;j<b.length;j++)w[i+j]+=v[i]*b[j];return w;};
+    for(const [j] of pairs)want=mul(want,pass(s,j)?[0,0,2]:[1,0,0,0,1]);
+    for(const j of fixed)want=mul(want,[1,0,1]);
+   }else want=[0];
+   if(count[s].some((n,i)=>n!==(want[i]??0)))throw Error('charge formula');tests++;
+  }
+ }
+ return tests;
+}
+console.log(checkCharge());
 ```

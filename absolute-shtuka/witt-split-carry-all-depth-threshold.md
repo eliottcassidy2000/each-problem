@@ -1,0 +1,3 @@
+# All-depth Witt carry threshold
+
+Source scope: a specified specialization of the Project 11 third frame. Ordinary total degree 1+j(p−1) is the first degree where output digit j distinguishes separated and merged head inputs generically. This is a precise obstruction to dropping a named local comparison; no assertion identifies it with the full weighted derivative test or supplies a common bounded integer pivot. [Source trace and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7f1c97303c79fa15e6bb647e6aa798a87cfc43c4/sources/heraclitus-project11-witt-head-split-carry-exact-delay-at-every-digit.md).

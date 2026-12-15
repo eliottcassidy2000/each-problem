@@ -1,0 +1,5 @@
+# A dyadic precision gate for comparison models
+
+[Project 08 audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f552233c4af4e6e0176f49c89842dff1d290ad3f/sources/heraclitus-project08-central-sign-eta-precision-20261215.md): pinned original eta-twist definition, central-element proof, and separate theta power consumer; fixed-lift cutoff N=m+v(u)+max Smith exponent of C-I. A normalizer sum can lose v(2) when converted to a half-report.
+
+[Project 04 graph model](https://github.com/eliottcassidy2000/math/blob/4dd31751db0af742640e8dab2d881678ede62a80/research/heraclitus_native_newton_bipartization_distance_petersen_20261215.md): exact pair-read distance is boundary size plus internal edge bipartization; Petersen attains optimal distance three without packing three odd cycles. Its scalar comparison needs precisely v(2) extra digits even when up to two erasures are allowed. Useful for comparing arithmetic and tournament dictionaries, not a construction of absolute shtuka.

@@ -1,0 +1,3 @@
+# Project 11 recursive grid refinement
+
+Keeping the sum of coefficient exponents in each Sylvester term gives the next rank ratio 8M² while retaining the original witness/translation quantifiers. On the one-variable depth-two test this beats the factorial cutoff by 6M+1; for larger ranks the factorial branch still wins by the displayed numeric comparison. Exact recursive sampling can use a simplex. [Proof and byte-checked source](https://github.com/eliottcassidy2000/absolute-shtuka/blob/da761ce425c8e6226166f1421cb4d8add4e477e5/sources/heraclitus-project11-sylvester-balanced-sharp-recursive-grid-20261215.md). Not a new Lean compilation or global envelope.

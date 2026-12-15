@@ -1,0 +1,3 @@
+# Width-2,048 three-view collar certificate
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/a6414019d59d5f08d479f325b62995c25a47e18d/research/heraclitus_gilbreath_three_view_rank_2048_and_projective_missing_row_budget_20261215.md). The binary parity prefix through prime 149,951,213 certifies full anchored rank on both pure and XOR windows in every alignment at width 2,048 and 2,060 paired rows. The stacked complete pure banks then have no common missing direction for a later hypothetical failure. This is a constraint on the terminal collar, not a check of the full integer wall. The shared-coefficient criterion also has a sharp finite projective generalization; odd characteristic requires an independent structure that the parity replay does not supply.

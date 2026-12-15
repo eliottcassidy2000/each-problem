@@ -34,3 +34,7 @@ Z_k(D)=max_(1≤j≤D) j Z_(k−1)(D−j+1).
 Thus Z_k(D) is the maximum product of k positive integers of sum D+k−1. Balancing any pair differing by at least two strictly increases the product. The optimal product is a^(k−b)(a+1)^b, proving the formula.
 
 This is an observer theorem for pure marked erasures on a circular guard. It does not extend to wrong replies or to an arithmetic statement about prime gaps.
+
+## Additive error for fixed budget
+
+The fixed-D asymptotic can be strengthened to F_k(r,D)=C_k(D)r^(1/k)+O_(k,D)(1). Use this as the induction statement, trivial at k=1. At a compact positive A-range, the optimal circle-size parameter in budget class j is jr/(2t)+O(1); evaluating its power β≤1 changes the unscaled value by O(1), and there are only D classes. The inducted additive tail errors are uniformly bounded across those classes. Thus the full envelope differs from r^(1/k) times the limiting envelope at A=t/r^(1/k) by O_(k,D)(1), uniformly on that compact range. The earlier confinement argument puts integer and continuous minimizers in this range for all large r. Rounding a minimizing opening to the nearest integer contributes O(1) by local Lipschitz continuity. This proves the stronger error bound.

@@ -1,0 +1,3 @@
+# Rational solubility of a prescribed prime orientation twist
+
+For p = 3 or 27 mod 40, the twist is everywhere locally soluble. It has a rational orientation exactly when y²=x(x+p)(x+5p) has rank one, equivalently when h²=−u⁴+6pu²v²−5p²v⁴ has a primitive rational solution. The rank never exceeds one. The case p=3 is proved; general rank-one existence is open here. A rank-zero counterexample would force an infinite 2-primary Tate–Shafarevich group, so this is not an ordinary finite Sha counterexample search. [Proof and variants](https://github.com/eliottcassidy2000/math/blob/4f76817e1fe18510d57488005b3ae19ac086e488/research/gauss-berggren-prime-twist-rank-one-equivalence.md).

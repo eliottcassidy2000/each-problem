@@ -1,0 +1,3 @@
+# Two-sided effective modulus for a supplied terminal tie
+
+Fixed modulus exact counting is polynomial, independently of the gap sizes. Certain variable moduli are also easy: if at most one doubled driver is nonzero mod M, at most two residues are active at every fold, by prefix and suffix CRT guards. Handles exact multiplicity, not just existence. An arbitrary varying modulus can still encode subset sum. Neither algorithm predicts a first tie or the next wall cell. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a9cd754a12d4a84ab21b769870b25c1fa32d7450/research/heraclitus_gilbreath_fixed_modulus_exact_terminal_tie_count_20261215.md).

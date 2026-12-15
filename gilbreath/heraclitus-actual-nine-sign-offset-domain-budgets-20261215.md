@@ -1,0 +1,3 @@
+# Actual nine-sign prime packets and correlated offset budgets
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/181e61eae9c06cf1bec23c0d85e6a60f320873f6/research/heraclitus_actual_prime_full_stripe_cube_and_offset_verdict_budget_20261215.md): the raw mod-3 word 12112212121 supports all eight stripe masks and every necessary one-name witness. Full word recovery and the all-equal verdict need respectively four and three singleton anchors at distance four, and nine at distance five. This is an exact result on one observed family with shared offset-channel failures, not an actual wall-height theorem.

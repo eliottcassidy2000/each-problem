@@ -1,0 +1,3 @@
+# Absolute shtuka: dense terminal fiber, not a comparison morphism
+
+[Fixed-frame terminal-prime bank in released Project 11](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f4d2d5aae7b0bae937355a265eb9f68e17ba36f3/sources/heraclitus-project11-fixed-frame-terminal-prime-density-20261215.md). A fixed authorized frame yields witnesses for all but at most 4 W H^6 plus clearing and divisor exceptions in its marked prime pool. Test next whether many first clearing choices give such fibers over the same marks. A dense family of fibers is still not a functor unless the witness choices admit compatible transitions.

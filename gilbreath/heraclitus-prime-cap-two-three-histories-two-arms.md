@@ -1,0 +1,3 @@
+# Three actual prime aliases price the last-arm pair
+
+Three nine-prime blocks starting at 1726913, 3427111 and 73916443 have the same ordinary parity and unclipped {0,2} centered masks from depth three, but give last-arm pairs (0,0),(0,2),(2,0). A deterministic record distinguishing the pair needs two bits; one endpoint XOR still distinguishes the apex. [Proof and sieve](https://github.com/eliottcassidy2000/math/blob/f7e67dd15333fc22cf3b5f85badb97a894765b7a/research/heraclitus_gilbreath_true_prime_cap_two_three_alias_histories_20261215.md). Not a prime-2 wall statement.

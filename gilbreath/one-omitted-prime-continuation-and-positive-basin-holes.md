@@ -47,4 +47,11 @@ const out={largest,badBase,nr,hist:[...hist],non1ByOffset:counts.map((v,i)=>[i,v
 
 if(String(out.hist)!=="3,7,1,262137"||String(out.non1ByOffset)!=="0,5,1,2"||
    String(out.violatedBasin)!=="0,1,1,1,2,1,7,1")throw Error(JSON.stringify(out));
+for(const [p,ell,want] of [[3,29,[0]],[23,31,[10,22]],[23,37,[26]],[31,37,[0]]]){
+ const u=P.filter(q=>q<=ell&&q!==p),e=new Int32Array(u.length);
+ for(let i=1;i<u.length;i++)feed(e,i-1,u[i]-u[i-1]);
+ let cap=2;for(let i=0;i<u.length-2;i++)cap+=e[i];
+ const holes=[];for(let x=0;x<=cap;x+=2){let y=x;for(let j=0;j<u.length-1;j++)y=Math.abs(y-e[j]);if(y!==1)holes.push(x);}
+ if(String(holes)!==String(want))throw Error([p,ell,holes,want].join("|"));
+}
 ```

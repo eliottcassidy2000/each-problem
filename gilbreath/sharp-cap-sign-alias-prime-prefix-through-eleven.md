@@ -1,0 +1,3 @@
+# The extremal sign-alias cap cannot carry the actual prefix through 11
+
+[Exact classification](https://github.com/eliottcassidy2000/math/blob/28430963a3ecd2bf81e369d5f00fa64ff5982d59/research/gilbreath_sharp_cap_binary_alias_classification_prime_prefix_20261215.md): cap M+4 allows arbitrary delay only in the binary track when the first even gap is shared. The shared prime gap 7→11 is not compatible. Next open cap M+6 for such a shared prefix; no general prime-gap bound or wall proof.

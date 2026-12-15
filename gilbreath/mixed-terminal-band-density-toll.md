@@ -1,0 +1,3 @@
+# Unprescribed mixed terminal word
+
+For half-gaps 1+b+2^k t on consecutive primes above 11, with b in {0,1}, let S be the total quotient and B the number of second letters. The eleven-wheel certifies 13S≥5L−81 in all phases and 2S−B≥L−20 for k≡6 mod 60. Fixed-word greedy domination reduces the search over all orders to two outgoing labeled edges per state. The affine slopes are sharp in that wheel. [Proof and executable certificate](https://github.com/eliottcassidy2000/math/blob/c4090f643d9739eeb4c96a3f1e9522cdb3daa3d3/research/weil-gilbreath-mixed-terminal-band-density-toll.md). No proof that the open wall route has this alphabet, and no prime-gap upper bound.

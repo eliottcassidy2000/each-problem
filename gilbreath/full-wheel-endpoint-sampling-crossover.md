@@ -1,0 +1,3 @@
+# A cutoff and physical distinctness change the all-failure law
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/0ffcc93a4a1e1e4ce88102ce34f385a99579c258/research/gilbreath-wheel-finite-cutoff-endpoint-sampling-crossover.md). With a single odd wheel sampled up to X and m independent endpoints, the negative logarithm of all-failure probability is asymptotic to C m/√min(log m, log log X). This avoids an iterated limit. Sampling distinct endpoints gives the same leading term for m=o(X²), but at m/X²→θ it replaces m by X² log(1/(1−θ)) and selects moduli D/X→1. This concerns sign edits across full wheels, not prime labels or proof of Gilbreath.

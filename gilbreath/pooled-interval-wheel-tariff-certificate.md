@@ -1,0 +1,5 @@
+# Same-window interval reports: exact integer wheel charge
+
+For the synchronized hypothetical odd three-loss route, choose the half-wheel mass minimum over all feasible completions of the reports. The largest minimum can be computed by a minimum cycle ratio; its floor is attained by simultaneous cumulative flooring. Consequently the guaranteed relaxed transport charge is exactly aN−W times that floored count (i.e. aN−W·floor(M*)). At W=15015 a particular single half-arc count at most 2874N/5760 certifies the previous 1033/64 per-move lower tariff without fine equidistribution. Unit support alone permits a synthetic cycle of mean 1/2.
+
+[Proof and scope](https://github.com/eliottcassidy2000/math/blob/9adaa6b7600b5e8833e26b2fba81ca56e2eeade7/research/weil-gilbreath-overlapping-arc-reports-exact-tariff.md). See also the [proper-CRT-margin blind spot](https://github.com/eliottcassidy2000/math/blob/4dd774611c0b89c342007abcd00ab46bfb6f84ab/research/gilbreath-full-conductor-blind-spot-in-proper-wheel-margins.md). No claim that the actual prime windows meet the necessary report threshold.

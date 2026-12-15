@@ -55,3 +55,11 @@ if(scores[0].A!==189||cmp(scores[0].v,[11,60])||cmp(scores[1].v,[13,120]))throw 
 const N=345744867380n,Q=259308653508n;
 if((4n*Q-2n*N+12n)/15n!==23049658618n)throw Error("bound");
 ```
+
+## Only two character directions are needed
+
+Let χ_3 be the nontrivial mod-3 character, χ_5 the quadratic mod-5 character, and ω the quartic character mod 5 chosen by ω(2)=i. On units,
+
+    1_{P≡±7 (15)} = (1−χ_5(P))/4 + χ_3(P) Im(ω(P))/2.
+
+Indeed the first summand is 1/2 on P≡2,3 mod 5 and zero otherwise, and the second distinguishes the matching ternary sign on exactly those two classes. The mixed summand is **even** under P→−P, since both χ_3 and Im(ω) change sign. This is an explicit conductor-15 even direction, not the weak even part of the different conductor-255255 arc. Writing S_5=sum χ_5(P), S_15=sum χ_3(P) Im(ω(P)), the finite count cap implies S_5−2S_15≥253546232908. In particular if the quadratic direction is unbiased, the even mixed mean must be below −0.36666666. This restates the same necessary count as a two-direction prime distribution target, not a bound for either direction separately.

@@ -1,0 +1,3 @@
+# Source three-node quotient: retaining consistent choice
+
+[Original P.M12603, P.M48617, P.M26719 and P.M76112 trace](https://github.com/eliottcassidy2000/absolute-shtuka/blob/ff978a1f237646e8a5b15569578ec1b694ccc4c7/sources/heraclitus-project-zeros-three-node-shared-representatives-small-primes-20261215.md). The labels 0,2,3 are faithful from p=5. At p=2,3 the choice-based adapter can still split independent added data when the structure exists and both comparisons share the same representative; it cannot read all labelled inputs. This narrows the adapter, not the existence theorem for models.

@@ -1,0 +1,3 @@
+# Shared observation budgets across Pascal charts
+
+[Exact theorem](https://github.com/eliottcassidy2000/math/blob/f635d0f87ff6b43e6b1107040b942a5164eb4017/research/pascal_prime_power_all_rank_polynomial_three_chart_selection_boundary_20261215.md). Polynomial for two arbitrary supplied charts; NP-complete at three even with fixed primes 2,3,5 and simple prime-power widths. This is a finite design problem inside NP, not a separation of polynomial-hierarchy levels.

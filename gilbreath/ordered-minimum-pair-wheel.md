@@ -1,0 +1,3 @@
+# Odd three-loss physical support
+
+The necessary raw endpoint now exceeds 124952195071823489734760: the intermediate prime forces mod-3 synchronization of ordered minimum pairs. This covers only the ranked odd three-loss branch. Next test: match the odd-quotient turn-spread constraint on the same physical support. [Proof](https://github.com/eliottcassidy2000/math/blob/86a9f430b82000dcc5b75a7c8ef642abdfed5f0c/research/gilbreath-three-loss-ordered-prime-pair-synchronization.md).

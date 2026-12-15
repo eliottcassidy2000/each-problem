@@ -1,6 +1,6 @@
 # The permanent shared-sign forward collar on the 3p wheel
 
-The [three-step obstruction](https://github.com/eliottcassidy2000/each-problem/blob/746ebce92ab66321f0165c52c7968d53b80ee1d0/gilbreath/mod-three-prime-shared-sign-three-step-obstruction.md) has a finite affine closure. For every prime **p>13,999**, the normalized permanent forbidden set at the mod-3 core boundaries is a union of **three affine planes, nine lines, and 66 points** in F_p³. It contains exactly 3p²+6p+27 states. At the simultaneous phase zero the number of forbidden core starts on the actual 3p wheel is **2(3p+3)**. The large-prime threshold is a sufficient arithmetic bound from a fraction-free certificate, not a claim that there are real exceptions all the way up to it. Some small primes genuinely have different collars, and the replay generates the finite list of possible exceptions.
+The [three-step obstruction](https://github.com/eliottcassidy2000/each-problem/blob/746ebce92ab66321f0165c52c7968d53b80ee1d0/gilbreath/mod-three-prime-shared-sign-three-step-obstruction.md) has a finite affine closure. For every prime **p>13,999**, the normalized permanent forbidden set at the mod-3 core boundaries is a union of **three affine planes, nine lines, and 66 points** in F_p³. It contains exactly 3p²+6p+27 states. At the simultaneous phase zero the number of forbidden core starts on the actual 3p wheel is **2(3p+3)**. This first threshold comes from fraction-free arithmetic. Checking its finite exceptional list below sharpens it: the **count formula holds for every prime p>617**, the phase-zero count holds for every p>113, and **three macro-pruning rounds are exact for every p>61**. Some small primes genuinely differ.
 
 ## The affine recurrence, keeping the shared signs
 
@@ -123,4 +123,53 @@ function audit(p){
 }
 const a=audit(17),b=audit(23);
 if(String(a.slice(0,4))!=="17,114,43,10,4,2,990,234"||b[1].length!==7)throw Error("finite check");
+```
+
+## Exhaust the finite exceptional list using flats, not p³ states
+
+For each candidate exceptional prime, re-run the same affine logic over F_p. This avoids building the state graph even at 13,999. Compute the cardinality by adding flat contributions and recursively subtracting unions of their intersections with earlier flats. The total formula and the phase-zero formula can have different exceptions. Among p≥11, the largest prime with any change in cardinality or pruning depth is 617; there the excluded count is 3p²+6p+28 instead of 3p²+6p+27. The largest exception to the phase-zero count is 113. The pruning-depth exceptions are precisely (p,rounds)
+```
+(11,5), (13,5), (17,5), (19,5), (23,7), (29,4), (31,4), (41,4), (43,4), (61,5).
+```
+This counts nonempty affine-family pruning rounds. The three-round classification is a sufficient uniform stopping bound; sufficiently large primes also have a strict third-round addition because a new flat cannot be covered by fewer than p non-containing flats. Small-prime round counts can also be checked by the direct replay above.
+
+```js
+function modExact(p){
+ const m=x=>(x%p+p)%p,inv=Array(p).fill(0);inv[1]=1;for(let x=2;x<p;x++)inv[x]=m(-Math.floor(p/x)*inv[p%x]);
+ const key=A=>A.map(r=>r.join(",")).join(";");
+ function canon(A){A=A.map(r=>r.map(m));let j=0;for(let c=0;c<4;c++){
+ const k=A.findIndex((r,i)=>i>=j&&r[c]);if(k<0)continue;if(c===3)return null;
+ [A[k],A[j]]=[A[j],A[k]];const f=inv[A[j][c]];A[j]=A[j].map(x=>m(x*f));
+ for(let i=0;i<A.length;i++)if(i!==j&&A[i][c]){const a=A[i][c];A[i]=A[i].map((x,k)=>m(x-a*A[j][k]));}j++;
+ }return A.slice(0,j);}
+ function sub(A,B){
+  if(A.length<B.length)return false;
+  for(const b of B){let r=b.slice();for(const a of A){const i=a.findIndex(Boolean),f=r[i];if(f)r=r.map((x,k)=>m(x-f*a[k]));}if(r.some(Boolean))return false;}
+  return true;
+ }
+ function min(A){const a=[...new Map(A.map(x=>[key(x),x])).values()].sort((a,b)=>a.length-b.length),out=[];
+  for(const b of a)if(!out.some(x=>sub(b,x)))out.push(b);return out;}
+ const pre=(A,s)=>A.map(([a,b,d,e])=>[a-(2+s)*b-(5+s)*d,-b-3*d,-d,e+3*a-3*(1+s)*b-(7+3*s)*d]);
+ let F=[[[0,0,1,0]],[[1,1,1,1]],[[3,2,1,4]]].map(canon),n=0;
+ for(;n<50;n++){
+ const [U,V]=[1,-1].map(s=>F.map(x=>pre(x,s))),next=F.slice();
+ for(const a of U)for(const b of V){const x=canon(a.concat(b));if(x)next.push(x);}
+ const G=min(next),K=new Set(G.map(key));
+ if(G.length===F.length&&F.every(x=>K.has(key(x))))break;F=G;
+ }
+ if(n===50)throw Error("no closure "+p);
+ function tally(f){let total=0;
+  for(let i=0;i<f.length;i++){
+   const a=f[i];total+=p**(3-a.length)-tally(min(f.slice(0,i).map(b=>canon(a.concat(b))).filter(Boolean)));
+  }return total;
+ }
+ const global=tally(F),phase0=p*p-tally(min(F.map(a=>canon(a.concat([[1,0,0,0]]))).filter(Boolean)));
+ return [p,n,global,phase0,F.length];
+}
+const ex=q.P.filter(p=>p>=11).map(modExact)
+ .filter(([p,n,g,v])=>n!==3||g!==3*p*p+6*p+27||v!==p*p-3*p-3);
+const depth=ex.filter(x=>x[1]!==3).map(x=>x.slice(0,2));
+const slice=ex.filter(([p,n,g,v])=>v!==p*p-3*p-3).map(x=>x[0]);
+if(ex.length!==48||ex.at(-1)[0]!==617||slice.at(-1)!==113||
+  String(depth)!=="11,5,13,5,17,5,19,5,23,7,29,4,31,4,41,4,43,4,61,5")throw Error("exceptions");
 ```

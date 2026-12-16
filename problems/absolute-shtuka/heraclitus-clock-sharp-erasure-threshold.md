@@ -1,0 +1,3 @@
+# Complete marked clock: first failure of winding and lattice generation
+
+[Proof and 5,907 exact checks](https://github.com/eliottcassidy2000/absolute-shtuka/blob/98d76ddcc8a90b25a3f932c04fb6dabe79021fb5/notes/heraclitus_marked_clock_sharp_slit_erasure_threshold.md). The smallest seam size is the exact winding deletion threshold. A split on two equal-cost adjacent seams loses one-vertex-per-label cycles, but a single interior move recovers a named-row basis. The lattice threshold under arbitrary erasures is the smaller of the seam size and the minimum vertex degree. This finite comparison model neither constructs nor obstructs a global absolute shtuka.

@@ -7,3 +7,7 @@ A single 132-support Witt bank gives both 66 and 132. Its complementary pairs fo
 ## Thirteen-prime frontier
 
 The two-witness mixed capacity lies in **[166,200]**. Incidences of zero 4-sets through named triples rule out the skew high profiles; the last 201-row case forces a universal low triple. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/research/gilbreath-thirteen-wheel-capacity-200-upper.md). Exactly thirteen primes are needed for 133–166 pairs in this compiler; the remaining capacity is open.
+
+### Thirteen-wheel followup
+
+The capacity is now [166–198](https://github.com/eliottcassidy2000/math/blob/ce95dd63782a9aac6ab9ff0d908c3416f0130830/research/gilbreath-thirteen-wheel-capacity-198-named-cross-deficit.md). On Brouwer's fixed 166-row bank, joining the exact complement cannot improve or produce a mixed optimum. Introducing a non-six row while removing at most twelve original rows loses at least four rows. [Matching contraction and exact exchange replay](https://github.com/eliottcassidy2000/math/blob/dcb645f15b1ad60d648307be182a55de8fb221a9/research/gilbreath-thirteen-wheel-166-bank-mixed-exchange-barriers.md). Next test: a larger exchange or a wholly different seed bank.

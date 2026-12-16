@@ -1,0 +1,3 @@
+# Finite carry kernel: exact cyclic orders
+
+The tournament trace/eñe dictionary now has an exact ordinary-multiplication ambiguity group, not just fiber size. For a p-free chain m p^j ending at j=L, an invisible clock has order p^L, with smaller clocks controlled by coefficient precision. The example mod 4 through degree 8 gives C8×C2³. CRT separates the coefficient groups, but a single marked physical routing still need not exist simultaneously. [Exact group and replay](https://github.com/eliottcassidy2000/math/blob/26d0c91c9c62c21d2c75d9cc84ba1fec8f14a09b/research/heraclitus_rh_witt_ghost_kernel_exact_cyclic_clocks.md). This does not establish prime cancellation or RH.

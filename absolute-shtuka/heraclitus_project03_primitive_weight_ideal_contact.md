@@ -1,0 +1,3 @@
+# Project 03 local contact checkpoint
+
+The original two-Witt-slot matrix pullback reverses composition and preserves exact weight; an invertible frame carries the full weight ideal isomorphically. Comparing two frames on the first axis gives a sharp first nonzero degree p^r ceil(T/p^r) and the entire monomial quotient, where r is the truncated determinant valuation. A scalar rank list does not retain this pairwise contact. [Original Lean declarations and proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f4b2efb8e19959c7c2552feaa7c05b644873de5f/sources/heraclitus_project03_witt_primitive_shear_transverse_weight_contact.md). The all-place comparison and archimedean control are not established.

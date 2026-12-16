@@ -1,0 +1,5 @@
+# 397-coclique: 27-cell core cannot have a filled heavy intersection
+
+Conditional on a degree-57 Moore graph with a 397-coclique in the marked edge grid. The negative-contact grid core has 27–31 sites after the [26-site exclusion](https://github.com/eliottcassidy2000/math/blob/50fa049365da141f97459c60666d0f8acc0ae271/research/moore57-negative-core26-excluded-by-a-bank.md). In the 27-site case there are five heavy lines per axis. Their 5×5 intersection cannot be full: two opposite wings leave the central intersection without neighbors, while two outer corners give a 15-pair transversal assignment that fails for both relative permutation types. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/72fc229583741a1478d89a8d46dcbbe974c2bb28/research/moore57-27-negative-core-cannot-fill-heavy-rectangle.md).
+
+**Next test:** enumerate the 27-site layouts with one or two missing intersections, keeping line-head defects in the local matching system. A restriction on this conditional core is not a nonexistence proof for a 397-coclique or for the graph.

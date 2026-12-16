@@ -1,0 +1,7 @@
+# Erdős #970: uniform Jacobsthal covering bound
+
+**Target.** If h(k) is the largest Jacobsthal function over integers with at most k distinct prime factors, bound the shortest length guaranteed to contain a survivor. By CRT the forbidden residue at each prime may be arbitrary. [Original formulation and formal statements](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/970.lean).
+
+**Status.** The quadratic question has a published research answer through [OpenAI's survivor theorem](https://github.com/openai/math/tree/main/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026), whose stated bound saves an iterated-log square. [New workshop deduction](https://github.com/eliottcassidy2000/math/blob/89f2dd5099dce68c605257e4a5bc164f7789762b/research/jacobsthal-log-power-saving-and-gilbreath-protected-cover.md): retaining prime reciprocal mass in the intermediate band gives an additional fixed power of log k in the denominator, while retaining the iterated-log square. This uses Theorem 1.2 and the progression upper sieve from the same source. It is a written, not Lean-replayed, extension. The true order remains open.
+
+**Next test.** Extract an explicit positive exponent from the survivor and progression constants, or improve the band-loss bound without weakening its uniformity in independently chosen residue classes. The same calculation strengthens the inverse prime-stock bound for the exact Gilbreath terminal wheel; this is about a residue cover, not about prime occurrence.

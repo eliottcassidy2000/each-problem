@@ -11,3 +11,5 @@ The two-witness mixed capacity lies in **[166,200]**. Incidences of zero 4-sets 
 ### Thirteen-wheel followup
 
 The capacity is now [166–198](https://github.com/eliottcassidy2000/math/blob/ce95dd63782a9aac6ab9ff0d908c3416f0130830/research/gilbreath-thirteen-wheel-capacity-198-named-cross-deficit.md). On Brouwer's fixed 166-row bank, joining the exact complement cannot improve or produce a mixed optimum. Introducing a non-six row while removing at most twelve original rows loses at least four rows. [Matching contraction and exact exchange replay](https://github.com/eliottcassidy2000/math/blob/dcb645f15b1ad60d648307be182a55de8fb221a9/research/gilbreath-thirteen-wheel-166-bank-mixed-exchange-barriers.md). Next test: a larger exchange or a wholly different seed bank.
+
+At least three non-six inserts, with at most 19, 20, 21, or 22 original deletions, permit exact best totals **150, 152, 153, 153** on Brouwer's fixed bank. All insert weights are charged to one deletion union. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e54d0b27dc204178f22e932fc95302a9144ccea6/research/gilbreath-thirteen-wheel-three-nonsix-full-replacement-budget.md).

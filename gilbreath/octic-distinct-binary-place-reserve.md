@@ -1,0 +1,3 @@
+# Distinct-site binary-place octic replay
+
+[Full patch and original coefficient checks](https://github.com/eliottcassidy2000/math/blob/b34c6ff7095efed6078baddbbcd5cd9a5fc8761d/research/heraclitus_gilbreath_octic_binary_digit_reserve_3096.md). Both specified frozen octics replay with 3096 reserved sites and 660/644 repair toggles, replacing high balanced-radix digits with individually weighted powers of two. The local stencil puts different powers of two on the lags and therefore cannot reuse a slot internally. This is a concrete validated step in the repair workflow, not a global optimum; subsequent one-orientation banks further improve it. Not a test on consecutive prime gaps.

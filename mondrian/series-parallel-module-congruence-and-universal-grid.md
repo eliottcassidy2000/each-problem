@@ -1,0 +1,3 @@
+# A forbidden seam module
+
+Any closed two-terminal series–parallel module with more than one equal-area tile forces congruence, even in a globally nonslicing tiling. Across all k-tile slicing profiles the exact universal integer clearing side is k!. [Proof](https://github.com/eliottcassidy2000/math/blob/a21c7c1a1037dc289e9e5a1ee7ea64385a315d11/research/heraclitus_mondrian_series_parallel_congruence_and_factorial_denominator.md). This restricts possible seam graphs, not a solution of the nonslicing search.

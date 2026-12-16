@@ -1,0 +1,3 @@
+# Verified counting savings, no new descent
+
+The archived period arguments both retain all theta ratios and enumerate all subsets of the finite residue module. A first-nonzero pivot and rank-many generators suffice, including for composite modulus. Both consumers were checked against their original declarations. The actual height, geometric period comparisons and global absolute-shtuka construction remain separate. [Verified proof-level audit](https://github.com/eliottcassidy2000/absolute-shtuka/blob/abf4b85fda5f7359aa62327f1efa14241d6e32fb/sources/heraclitus-theta-pivot-code-and-finite-lattice-overcount-20261216.md).

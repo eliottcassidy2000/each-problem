@@ -1,0 +1,3 @@
+# Shared reserves with post-erasure class choice
+
+[Exact theorem and replay](https://github.com/eliottcassidy2000/math/blob/ac3a47f23a4947e87d44cfc9c188089b871b1ae6/research/gilbreath-shift-fifteen-post-erasure-class-choice.md) for four sharp cap-109 shift-15 CRT classes: one common reserve bank, then choose a surviving class after learning the lost prime labels. Minimum counts for r=1,2,3,4 are 101,243,397,555; for r≥5 they are 161r−90. Two site-pair cuts carry all non-singleton failure tests. This is not an endpoint primality witness or a proof of Gilbreath. Next test: see whether other sharp cores with more completions have smaller shared failure-union costs, while screening them separately for actual ten-prime witnesses.

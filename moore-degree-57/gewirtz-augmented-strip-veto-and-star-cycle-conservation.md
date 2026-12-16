@@ -1,0 +1,3 @@
+# gewirtz augmented strip veto and star cycle conservation
+
+Two necessary tests are available: no seven or nine displacement-14 marked strips in a double-Gewirtz star, and an exact triangle/pentagon/hexagon budget in the 112-site star pair register. No conclusion about unrestricted existence. [Strip test](https://github.com/eliottcassidy2000/math/blob/31afb89b46230c26d4cffb7ea805eb6c4f1049a6/research/heraclitus_moore57_double_gewirtz_seven_nine_middle_strip_veto_20261216.md) · [Star-cycle budget](https://github.com/eliottcassidy2000/math/blob/fbc0a36e840b63497bc49962d7ba67b8ab80fef2/research/heraclitus_moore57_remote_pair_triangle_cycle_conservation_20261216.md).

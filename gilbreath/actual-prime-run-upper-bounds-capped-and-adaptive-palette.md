@@ -1,0 +1,6 @@
+# Upper bounds on actual structured prime runs
+
+- **Unconditional, pointwise:** at full gap cap 14 the true longest consecutive-prime run lies in [99,253]. A finite wheel recursion certified 253; the 99-prime run is 2 through 523. [Proof, general reduction and exact replay](https://github.com/eliottcassidy2000/math/blob/d5ac2404a39bad95223baffb66ce919d489da525/research/gilbreath-bounded-prime-runs-exact-finite-reduction-to-admissibility.md).
+- **Conditional sharpness:** the 253-site admissible witness has span 1790; Dickson after a CRT omission construction would realize it infinitely often. The finite method extends to arbitrary fixed G and gap-word predicates.
+- **Unconditional, uncapped density:** at fixed depth and any fixed palette size, absolute-difference words of growing length among actual consecutive primes have the [adaptive-palette sieve tail](https://github.com/eliottcassidy2000/math/blob/ddd5ff4da0faf76a8f50e46316f3a285dc23c532/research/gilbreath-actual-prime-runs-adaptive-palette-tail-and-gap-transfer.md). For constant absolute changes in half-gaps, at length sqrt(log X) the bound is X exp(−(1/6−o(1)) sqrt(log X) log log X). This does not bound the longest exceptional run.
+- **Remaining:** actual realization of the optimal wheel templates, any sharper unconditional global maximum at cap 14, and the unrestricted Gilbreath boundary.

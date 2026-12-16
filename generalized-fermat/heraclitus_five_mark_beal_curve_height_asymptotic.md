@@ -1,0 +1,3 @@
+# Height count on the five-mark Beal family
+
+The already marked elliptic progression gives an explicit lower family of distinct primitive positive reports with those same five marks. Its count is asymptotic to 0.02086 sqrt(log H), with exact constant in [the proof](https://github.com/eliottcassidy2000/math/blob/6acc0ff28e2794cf8d2bbb564e9bdf249612999d/research/heraclitus_beal_five_mark_elliptic_height_count.md). The full fixed-curve analogue is expressed in rank, canonical regulator and a finite-index coset proportion, not evaluated here. No claim about all generalized Fermat equations or the imported height bound.

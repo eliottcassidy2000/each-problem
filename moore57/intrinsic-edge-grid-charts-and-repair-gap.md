@@ -1,0 +1,3 @@
+# Degree-57 Moore graph: intrinsic edge-grid axes
+
+Open. A completion's 56-by-56 edge grid can be decoded from its adjacency without the two axes as input. [Exact criterion](https://github.com/eliottcassidy2000/math/blob/35fb7b48d4e3725929749aa25064d74bced06036/research/gauss-moore57-exact-two-chart-gap-and-edge-exchanges.md): only the row partition and column partition are perfect closed-neighborhood reads. The nearest different partition has squared defect 216 and is a single matched-edge exchange. This rules out a third exactly equivalent chart construction. Next test: when two different rooted constructions meet in a partial grid, quantify what part of the residual defect can be hidden outside the overlap.

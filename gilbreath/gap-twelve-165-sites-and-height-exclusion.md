@@ -1,0 +1,3 @@
+# Gap-cap twelve
+
+Partial bounded-run result: 165 is the global ceiling, with 32 wheel templates and 64 distinct addresses modulo 61#. Starts before 10^30 have at most 164 points, and a known 38-prime chain supplies a lower bound. No implication for the full Gilbreath wall is claimed. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/f121ba8b721a9ddc300c787cbdf8f383ce9d69ff/research/heraclitus_gap_twelve_165_ceiling_and_64_start_classes.md).

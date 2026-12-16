@@ -1,0 +1,3 @@
+# Independent stretches: all proper tests can pass
+
+[Proof and witness counts](https://github.com/eliottcassidy2000/math/blob/a1f059f7d782deda45aba89b5b20db8b42852f00/research/mondrian-independent-stretches-all-arity-odd-girth.md). Equal-area integer shape banks exhibit an induced odd collision cycle of any prescribed odd length, and deleting any of its named aspects makes even the full orbit bipartite. The exact orbit law also distinguishes a marked removed loop from a genuine pentagon. No step forces a fixed menu of layouts or solves P versus NP. A next distinction: simultaneous aspect feasibility actually asks for a maximum independent sub-bank, with only two aspects presently covered by the elementary path rule.

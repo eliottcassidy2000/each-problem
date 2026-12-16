@@ -1,0 +1,3 @@
+# One determinant replaces the full erased-row spectrum
+
+The evaluation det(2I−D) of a candidate exterior of two erased rows recovers cycle type of the hidden matching. All 75,547 derangement types on 56 labels give distinct normalized integers; a complementary Fibonacci primitive-divisor proof works at arbitrary permutation size. No existence or nonexistence inference follows just from the reconstruction. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/427f0eebf5cc90e4268f0239173227ab7c4ce174/research/heraclitus_moore57_one_integer_recovers_two_row_matching_cycle_type_20261216.md).

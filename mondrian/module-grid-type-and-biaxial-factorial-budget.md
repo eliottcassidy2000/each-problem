@@ -1,0 +1,3 @@
+# Partial: integer-grid payload of a module
+
+Keeping exact horizontal and vertical denominator lcms makes literal rectangular substitution an if-and-only-if integer test, alongside the usual area contraction. For weighted slicing profiles the product of the two denominator lcms divides the total-weight factorial. It does not provide a seam selector or solve SAT. [Proof](https://github.com/eliottcassidy2000/math/blob/3d63bb2f0aef0117b3c9e6ddfba93041ba816ffb/research/heraclitus_mondrian_module_grid_type_and_joint_factorial_budget.md).

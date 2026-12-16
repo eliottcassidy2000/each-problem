@@ -1,0 +1,3 @@
+# Partial: factorization-free fixed prototype decision
+
+Given a rational equal-area prototype, binary target area, and free axes, whether some integer aspect avoids all swapped tile collisions is polynomial-time decidable. A divisibility-minimal composite in the list of blocked divisors already certifies a missing allowable divisor without exhibiting it. This does not find a new prototype, choose a seam graph, or establish a SAT reduction. [Proof](https://github.com/eliottcassidy2000/math/blob/dc7b246fc0545859cdcbd732e3d9478af9da1a5c/research/heraclitus_mondrian_divisor_ports_decision_without_factorization.md).

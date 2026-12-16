@@ -7,3 +7,7 @@
 **Next test.** Apply the joint intersection screen to size 31 and retain both the upper edge-reuse and lower edge-coverage budget on every low-hole row and column. Separately test cross-page exchanges, where an edge can have a triangle outside its own page.
 
 [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a002004e161acf040918b01521e92b00f5f93efb/research/erdos600-order62-size32-mandatory-coverage.md) · [Observation/gluing atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/cards/kaczynski-observation-gluing-atlas.md)
+
+## Update: first the size-31 page, then the size-30 exterior
+
+[The reference-shape and nine-matching proof](https://github.com/eliottcassidy2000/math/blob/ef1b627513fbd9228a67a4105f2ef86400e165f2/research/erdos600-order62-size31-closed-reference-shape-and-matching-cap.md) and the independent complement-budget proof now close largest size 31 at 648. [The size-30 exterior theorem](https://github.com/eliottcassidy2000/math/blob/12417818fd01ea503135ca846c67e99933af2057/research/erdos600-order62-size30-all-exterior-cases-excluded.md) forces any improving largest-size-30 competitor onto a single triangle. Next target: the isolated size-30 pages. These restrictions still concern the fixed page-local host only.

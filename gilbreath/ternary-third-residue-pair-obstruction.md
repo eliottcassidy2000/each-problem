@@ -1,0 +1,3 @@
+# Ternary phase minimum plus one or two pairs
+
+[Proof, exact residue replays and scope](https://github.com/eliottcassidy2000/math/blob/82246e4ebcf007f9dea61a701101b105a32e73f9/research/heraclitus_gilbreath_ternary_one_pair_congruence_grade9_and_exclusion_11_41.md). Grade nine at 164 flips would require a named exceptional pair separated by 81 modulo 243 after orienting the main classes. For odd grades 11–41 one pair is excluded; for 11–19 two are excluded. Grade eleven requires at least 492 flips. All exclusions are for the frozen integral Taylor model and do not assert that the lower bounds are attained or pertain to consecutive primes.

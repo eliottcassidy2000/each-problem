@@ -1,0 +1,3 @@
+# Constant-tail fringe: existence versus density
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/6cc23422cb349a2338ce77938202b327cf159114/research/gilbreath-flat-tail-fringe-joint-density-and-shift-price.md). A fringe prime p with r tail holes admits exactly (r+1)(p−6)+1 slope/start pairs for p>265. Buying a fringe factor gives an almost linear gain in the endpoint singular series, up to polylogarithmic factors, among admissible shifts. This does not prove a prime packet. Next test: compare small locally admissible shifts by trailing interior-site losses as well as endpoint gain before choosing a search wheel.

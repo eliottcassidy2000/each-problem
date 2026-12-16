@@ -3,3 +3,7 @@
 Within the disjoint-tile compiler, the two-witness costs are 10 primes through 36 pairs (starting at 19), 11 primes from 37 through 66, and 12 primes from 67 through 132. The exact mixed-weight capacity is the known fault-tolerant decoder invariant from [Chee–Ling](https://arxiv.org/abs/0901.4694), not a new coding-theory bound.
 
 A single 132-support Witt bank gives both 66 and 132. Its complementary pairs form the edge set of K12; the 12 stars are the maximum three-witness subbanks. The star and physical-coordinate actions are inequivalent. Reverse compilation of the two dodecads reconstructs the extended binary Golay space. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/c61b4c0e7803f449c4cb796bd658585e9adab2a3/research/gilbreath-crown-golay-nested-rome-and-line-graph.md). These are synthetic local wheels, not a consecutive-prime or Gilbreath proof.
+
+## Thirteen-prime frontier
+
+The two-witness mixed capacity lies in **[166,200]**. Incidences of zero 4-sets through named triples rule out the skew high profiles; the last 201-row case forces a universal low triple. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/db4ac013b36d616446d5b608da89b3969e9d4226/research/gilbreath-thirteen-wheel-capacity-200-upper.md). Exactly thirteen primes are needed for 133–166 pairs in this compiler; the remaining capacity is open.

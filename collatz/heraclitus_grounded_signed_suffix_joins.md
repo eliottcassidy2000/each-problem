@@ -1,0 +1,3 @@
+# Grounded merge trees on both Collatz rails
+
+[Canonical proof and replay](https://github.com/eliottcassidy2000/math/blob/3db6e90ac4a3f326306c5349f7b0cf2535cea2c4/research/heraclitus_collatz_grounded_suffix_joins_both_signed_rails.md): power-target cylinder banks have one compatibility test, the same on both signs, shifting the winning exponent by half a period. The first true join is depth minus common suffix, because all arms have identical terminal time. It gives families lifting {3,4}, {10,11}, and {31,32} with first merges at 2,4,5 steps, not a statement about the original seeds, the square-join exclusion frontier, or global Collatz.

@@ -1,0 +1,3 @@
+# Valuation-two and valuation-three exits have different lateral join behavior
+
+[Exact theorem and replay](https://github.com/eliottcassidy2000/math/blob/edc61a8820ef5a4a66115a0fe6fb1b6a02906f2a/research/heraclitus_collatz_valuation_two_exit_unbounded_join_delay_table_boundary.md). At an all-valuation-one ascent, an independent 3^J guard rules out smaller arms with J spare odd steps at every named endpoint through the first valuation-two exit. The same guard admits valuation-three examples with a smaller joined arm. The signed table overlaps separately read the true first descent by top-row loss; that does not predict a crossing or a meeting for arbitrary seeds.

@@ -1,0 +1,13 @@
+# A prime witness gives a finite collision deadline for both Mondrian ladders
+
+The [Wallis shadow](https://github.com/eliottcassidy2000/math/blob/20ab70446206a7f7e786399acba3d4943e8d941e/research/mondrian-closure-irrational-walllis-shadow.md) proves that every rational pair eventually leaves the exceptional band in the transposed three-tile ladder. A different test gives an explicit deadline for *collisions*, without estimating the distance of a rational to π. It also applies to the [two-strip ladder](https://github.com/eliottcassidy2000/abstract-structures/blob/6fd8aa85ad604c50f9f46399d91c312ab1c3af41/concepts/guarded-computation/mondrian-integer-square-every-tile-count-from-42.md).
+
+Start a pair register S=A/B in lowest terms at tile count m. Set H=max(m+2, largest prime factor of AB), where the prime factor cutoff is zero for AB=1. One may replace the latter by max(A,B) without factoring. Write
+```
+R(m,k) = product over j=m,m+2,...,k−2 of (j+1)^2/[j(j+2)].
+```
+In the two-strip ladder collision at k is exactly S R(m,k)=1. For k≥2H+2, Bertrand's postulate gives an odd prime p in (floor(k/2),2 floor(k/2)), hence k/2<p<k and p>H. If m,k are even, p occurs in the squared numerator and no denominator. If m,k are odd, p occurs in the squared interior denominator and no numerator. These assertions use p>m+2 and 2p>k. Thus v_p(S R)=+2 or −2. In either parity a collision is impossible at every k≥2H+2.
+
+In the transposed three-tile ladder first assume m even. At even-numbered steps k=m+6r the two-inversion multiplier is exactly R(m,k), by the consecutive Wallis ratio. A collision there is handled by the same prime test. At the following odd-numbered step the collision would require S R(m,k)=F(k), where F(k)=k(k+2)^2/[(k+1)^2(k+3)]. Now use Bertrand with lower endpoint k/2+1. It gives a prime p>(k+2)/2 and p<k+2. If p≤k−1, the left side has valuation +2, while none of k,k+1,k+2,k+3 is divisible by p: even multiples already exceed k+2 and odd multiples other than p exceed k+3. Hence F(k) has valuation zero. If p=k+1, the left side has valuation zero and F(k) has valuation −2. Both alternatives rule out the odd step. Therefore an even seed needs only the audit at even-step base counts k<2H+2, including each corresponding next odd step. For an odd seed check the initial pair and apply this with the even seed m+3 and the updated fraction F(m)/S.
+
+This cutoff does not bound when a nearly critical rational exits the Wallis band. It gives a different guarantee: at sufficiently large stage a prime whose identity may move with the stage witnesses non-equality, even arbitrarily close to the real boundary. The cutoff is explicit but not polynomial in the input bit length, and it is useful only for the given ladder geometry.

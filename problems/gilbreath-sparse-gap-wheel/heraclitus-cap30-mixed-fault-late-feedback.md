@@ -1,0 +1,3 @@
+# Exact late-feedback mixed-fault budget
+
+The physical cap-30 seam admits one lie plus one flagged erasure with fourteen fixed early taps and no more than two late feedback taps. Under that architecture the smallest available pool has 21 depths (not a lower bound for general feedback). Puncturing a nonzero duplicated syndrome column gives a pair with one clean candidate or a four-candidate spent-lie set. A balanced split of the latter is the exact physical obstruction to a 20-depth pool. [Witness and exhaustive replay](https://github.com/eliottcassidy2000/math/blob/0d0c1d2dbef46f48385bc0c46258ca547565e24b/research/heraclitus_gilbreath_cap30_mixed_fault_fourteen_fixed_two_feedback_sharp_pool.md).

@@ -1,0 +1,3 @@
+# New rank-73 bank screen
+
+A nonconstant permanent bank requires seven distinct palettes, with eight required if one class contains 14 rows. The theorem does not determine the number of palettes permitted by rank 73. [Named agreement proof](https://github.com/eliottcassidy2000/math/blob/2e9e086c60c95b6ad5a53c7a12832ac7de73c5b8/research/heraclitus_double_gewirtz_nonconstant_bank_needs_seven_palettes_20261216.md).

@@ -1,0 +1,8 @@
+# Axis profiles, completions, and the fixed-piece decision problem
+
+**Target.** Perfect equal-area, pairwise noncongruent integer rectangle tilings of an integer square; distinguish finding the profile from completing a supplied profile.
+
+- **Proved:** each fixed piece count has an effective finite divisibility catalog for square sides. Each ordered pair of axis graphs determines at most one normalized layout by strict convexity. In the published 42-piece profile the two lcm denominators are 381150 and 2257920, their joint lcm is the given side, and the same profile cannot shrink. [Proof](https://github.com/eliottcassidy2000/math/blob/dfa49f77c3e69a16edfc40ae1e6fd8d86a2c4b06/research/mondrian-fixed-piece-periodicity-and-axis-flow.md)
+- **Exact labelled count:** supplying only the unembedded vertical intervals and widths of the witness leaves precisely two horizontal completions, reflected. The strip DP counts completions in fixed-parameter time for strip concurrency; it preserves the absolute prefix lengths of persistent rectangles across a seam. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/1d810cfdfba372dba657f92eab3d19a980e9b49d/research/mondrian-one-axis-overlap-orders-and-strip-dp.md)
+- **Related:** [real seam existence and irrational obstruction](fixed-seam-convex-existence-planar-dual-and-integer-obstruction.md), [one embedded axis polynomial integer test](fixed-plane-seam-integer-test-without-coordinate-fields.md).
+- **Open transfer:** a growing profile search or SAT encoding must respect equal products, saturated active widths, and global agreement of persistent rectangle positions. A fixed profile, a fixed count, or a solver for supplied profiles does not give P=NP.

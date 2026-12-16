@@ -1,0 +1,5 @@
+# Two verified tests for Moore-57 completions
+
+At least 30 rooted matchings must fail to transport any choice of equal-block partitions. The extension rules out the path-plus-pairs case in all mark dimensions; the companion cycle profile reduces to, and then fails for, bisections. [Proof](https://github.com/eliottcassidy2000/math/blob/13b169b890297d0817596654dfa8fc5a1629fa6a/research/heraclitus_moore57_equal_blocks_at_least_30_broken_matchings_20261216.md).
+
+Separately, the two-row compressed projector has exact 3- and 5-adic Smith losses from the matching cycles, by a two-by-two transfer matrix. This retains integral depth beyond real spectral counts and is different from the full grid cokernel. [Calculation](https://github.com/eliottcassidy2000/math/blob/da46d2555da2d02f3b5c93744c1b81bc481f7d4f/research/heraclitus_moore57_two_erased_rows_recover_matching_cycles_20261216.md). Neither test decides existence.

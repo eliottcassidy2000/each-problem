@@ -1,0 +1,3 @@
+# Collatz fixed-depth frontier and varying-depth construction
+
+[Repeated packet saturation](https://github.com/eliottcassidy2000/math/blob/19c4b09568bec8d5cf6e93c0c804e19b88d7f354/research/collatz-repeated-growth-ternary-saturation-and-finite-fresh-join-frontier.md) bounds the number of necessary landings at fixed reverse depth. [Interleaved joins](https://github.com/eliottcassidy2000/math/blob/ee426cead26e2d77486962db2e4929ecb2d93712/research/collatz-interleaved-fresh-join-linear-in-ternary-valuation.md) escape the one-switch exponential cost on the same actual seeds and give sharp linear order over favorable cylinders. Neither result controls every positive seed.

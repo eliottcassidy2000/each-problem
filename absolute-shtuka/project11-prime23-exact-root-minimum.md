@@ -1,0 +1,3 @@
+# Prime 23: 415 nonzero roots is sharp
+
+[Proof and replay](https://github.com/eliottcassidy2000/absolute-shtuka/blob/b847f9fb5db2b79f101df31326e857393adf3375/sources/project11-fully-split-wild-determinant-minimum-at-twenty-three.md). Eighteen packets and a spare are necessary and sufficient at every cluster depth. Nineteen packets are infeasible in this first-wild constant-transcript sector. Two charts close the finite proof: antiderivative information sets for low support, complementary logarithm flow for dense support. This does not settle terminal weighted auxiliary-polynomial nonvanishing.

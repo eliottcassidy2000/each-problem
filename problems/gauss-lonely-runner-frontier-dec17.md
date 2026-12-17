@@ -8,3 +8,7 @@ The general conjecture concerns every number of runners. With K positive distinc
 - [Our two-speed lap/weighted tensor](https://github.com/eliottcassidy2000/math/blob/a3f17548fb23a92aefa48c652de63058c53e57e1/research/gauss-lonely-runner-recursive-tensor-and-lap-bound.md) is a separate sixteen-runner structural test. Its 92-gate target is internal to its current shape constant; no individual gate clearance or new solved runner count is claimed.
 
 A frontier pass should read the K=18 prime-free cap and the actual gate partition before targeting K=19; keep a geometric statement, a computational gate certificate and a checked Lean implication as different deliverables. The general conjecture remains open.
+
+## Finite dyadic clock: integral cubic replay
+
+The [integral cubic frame](https://github.com/eliottcassidy2000/math/blob/52a1e50b24a4e0c84fe07b1c3b81b85197bc4e02/research/lonely-runner-integral-cubic-frame-kleene-replay.md) upgrades pointwise odd-characteristic witnesses to one integer identity per sign mask. At 64 phases at most six mask-dependent cubics and the singleton suffice. This is not a uniform fixed menu, a prime gate clearance, or a new solved runner count. The next falsifiable finite test is to count the exact maskwise minimum by covering only the bad Frobenius orbits; the orbit-incidence lists are explicit once the singleton norm is factored.

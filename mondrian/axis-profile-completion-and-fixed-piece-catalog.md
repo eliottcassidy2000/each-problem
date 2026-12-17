@@ -11,3 +11,8 @@
 
 - [Closed 107,046-tile square](https://github.com/eliottcassidy2000/math/blob/596d9d4ae44aa1fef60d7a3e004b4cb49a5180b4/research/mondrian-loaded-exact-one-closed-square-by-vertical-padding.md): cuts at −161 and 1207 turn the ten top/bottom columns into integer-area rectangles. The strip ladder fills them, and a modular test checks all cross-module shapes after the square stretch. The square contains a loaded exact-one adder/clause on marked input seams. It has no supplied way to share or expose those seams across instances.
 - [Sharp three-strip grid growth](https://github.com/eliottcassidy2000/math/blob/a8bfd1b552cfa08199e517ec1594c7fbdea90dc8/research/mondrian-three-strip-primitive-grid-exact-growth.md): largest odd primes each appear once; log side is k log 2 + theta(k) up to O(sqrt k), for this ladder only.
+
+## Smallest verified closure and weighted fixed-grid fanout
+
+- [56,653-tile closed square](https://github.com/eliottcassidy2000/math/blob/f715f21bb54468461a143d2c5afc23b8997dac3d/research/mondrian-loaded-clause-56653-square-one-weighted-compensator.md): one area-42 compensator and nine columns. This is a minimum only in the stated whole-column filler class.
+- [NP-complete marked weighted seam model](https://github.com/eliottcassidy2000/math/blob/a09543489e1f1b21127823fbb4681bceb66aa366/research/mondrian-weighted-integer-seam-fanout-and-positive-one-in-three.md): same bit vertices feed all incident clauses. Known accepting loads are exactly balanced; stiffness forces integer ports back to their selected settings. The model includes pinned terminals, discrete choices of weights, and a common fixed grid. There is no transfer yet to unmarked square tiling or P=NP.

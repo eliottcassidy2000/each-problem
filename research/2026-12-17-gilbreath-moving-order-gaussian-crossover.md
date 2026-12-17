@@ -1,0 +1,1 @@
+[Proof](https://github.com/eliottcassidy2000/math/blob/cafe6b27ed805e7643ed8ad830a5a154ec12a6fe/research/gilbreath-pascal-moving-order-gaussian-crossover.md): the capped-to-unrestricted minimum ratio has a half-normal square-root crossover and the integrated mass is sqrt(πR/2)+1/e+4/3+o(1). This is a discrete preselection result.

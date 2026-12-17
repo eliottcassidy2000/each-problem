@@ -33,4 +33,6 @@
 
 - [Nullity-three and nullity-four exponent gaps](https://github.com/eliottcassidy2000/math/blob/0a4308dc885a8a35b9bd8aec1dc2325b2f9050c9/research/parity-holder-nullities-three-four-sharp-exponent-gaps.md): exact ratios 2 and 11/5 for the low-tilt surrogate; the binary Hamming code attains the latter.
 
+- [Weighted code-ball nullity bound](https://github.com/eliottcassidy2000/math/blob/0310b221891eb911d5c5b109639cef89b5dfcf98/research/parity-holder-nullity-weighted-elias-bassalygo.md): the relative low-tilt coefficient lies asymptotically between about 0.12509 and 0.24125 per nullity. This calibrates the abstract certificate, not fixed Liouville.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

@@ -19,4 +19,6 @@
 
 - [Four-check Gaussian threshold](https://github.com/eliottcassidy2000/math/blob/237f83452c9d0b7423996eb2b4014772ce6742b8/research/random-chowla-rank-four-nine-stationary-uniform-bound.md): nine is exact (the simplex fails at eight); named incident parity and total masses avoid any rank-four census. This is a random-sign calibration only.
 
+- [Rank-five and asymptotic Gaussian bounds](https://github.com/eliottcassidy2000/math/blob/dab347d8c99b02aaeb8ad229b0b0a1906f593672/research/random-chowla-rank-five-eleven-and-linear-rate-lower-bound.md): eleven suffices in rank five; the optimized random-code obstruction gives asymptotic lower coefficient about 0.7167. Again this prices the surrogate, not actual Liouville.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

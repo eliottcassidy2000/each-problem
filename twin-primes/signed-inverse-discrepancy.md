@@ -17,4 +17,6 @@
 
 - [Three-check Gaussian threshold](https://github.com/eliottcassidy2000/math/blob/3086bcdf45aaa6e440069915308691bd1dc372f3/research/random-chowla-rank-three-seven-exact-gaussian-threshold.md): seven is exact for dimension-three dependency codes in the abstract sign model, versus six in dimension two. The stationary cap retains the nonincident checks forced by pairs; it does not prove deterministic cancellation.
 
+- [Four-check Gaussian threshold](https://github.com/eliottcassidy2000/math/blob/237f83452c9d0b7423996eb2b4014772ce6742b8/research/random-chowla-rank-four-nine-stationary-uniform-bound.md): nine is exact (the simplex fails at eight); named incident parity and total masses avoid any rank-four census. This is a random-sign calibration only.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

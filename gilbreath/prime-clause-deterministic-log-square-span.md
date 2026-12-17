@@ -1,0 +1,3 @@
+# The two-endpoint wheel diameter
+
+For an odd obstructing prime p, both eligible arities p−2 and p−1 have span Oε(p(log p)^(2+ε)), with a deterministic construction polynomial in p. [Two-stage probabilistic proof](https://github.com/eliottcassidy2000/math/blob/6d3afb018a9d431a3b158e0e41c285f26933f949/research/gilbreath-prime-clause-span-log-square-bounded-differences.md) · [Derandomization](https://github.com/eliottcassidy2000/math/blob/3c0c638b768fa5ce1515c88adeca7e3b1edb2dcf/research/gilbreath-prime-clause-log-square-deterministic-hole-choice.md). This does not bound or realize actual prime runs. The remaining diameter gap is from the previous Ω(p log p) lower bound.

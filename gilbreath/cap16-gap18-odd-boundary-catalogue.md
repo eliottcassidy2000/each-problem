@@ -20,3 +20,5 @@
 - [Guard placement and exact waiver budgets](https://github.com/eliottcassidy2000/math/blob/11c9a2a6922985d9c5ca035abc301aa6203f8e1c/research/gilbreath-quartic-guard-placement-retiming-and-eleven-waiver-profile.md): shifting handoffs gives an exact placement bijection for complete schedules. The 11-wheel waiver costs and the 21-wheel no-multilap guard are finite projected-wheel statements.
 
 - [Eleven-wheel no amortization](https://github.com/eliottcassidy2000/math/blob/e36f80bb41b96db25c279f41fd4fa97176df26b2/research/gilbreath-quartic-eleven-guard-no-amortization-and-seam.md): a min-plus return potential forces the same long-run averages as the optimal closed one-lap cost. The 28 pointwise-safe failures have an adjacent physical dead seam.
+
+- [Joint finite-run deficits](https://github.com/eliottcassidy2000/math/blob/0c1aaae40806b0454b692836f70d6e6ede73bcb5/research/gilbreath-quartic-eleven-joint-finite-deficit-frontiers.md): exact two-cost Pareto frontiers via phase-and-palette dominance; the historically sharp marginal deficits need not occur on the same window.

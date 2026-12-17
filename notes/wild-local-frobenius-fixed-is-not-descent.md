@@ -1,0 +1,3 @@
+# Absolute shtuka / local Frobenius descent gate
+
+[Local theorem](https://github.com/eliottcassidy2000/absolute-shtuka/blob/5fbc599a37d4b452872155f97d7a33e1c5937393/research/wild-prime-degree-frobenius-fixed-versus-descent-one-carry.md): on every different layer and full tame-label fiber fixed-target count equals original class pushforward. Actual descent fails in the central cyclic wild case when the unramified degree is divisible by p. The missing mark is the p-valued lift carry; a Q7 layer exhibits six fixed, nondescending classes with no missing tame labels. This does not settle any global transfer.

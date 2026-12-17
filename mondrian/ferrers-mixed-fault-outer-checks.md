@@ -1,0 +1,3 @@
+# Ferrers contact atlas: pooled mixed-fault protection
+
+With all physical reports retained, one lie plus one erasure needs two extra pooled bits without ties and five with ties. [Proof and two-lie bounds](https://github.com/eliottcassidy2000/math/blob/f2f6241e42cf95b2089f0a4c860a4320c652cd3a/research/mondrian-ferrers-outer-mixed-fault-sharp-and-two-lie-bounds.md). See also the [separate mixed-precision fixed bank classification](https://github.com/eliottcassidy2000/math/blob/7eabad8e60d463376741e3d50d932eca8f2b7690/research/mondrian-24-shifted-path-mixed-precision-fixed-banks-classification.md).

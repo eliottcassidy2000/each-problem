@@ -31,4 +31,6 @@
 
 - [Sharp low-tilt exponent ratio](https://github.com/eliottcassidy2000/math/blob/30becb3f5c567e28d2027493c451b1b82a7eb582/research/parity-holder-cheapest-exponent-sharp-simplex-ratio.md): the weighted simplex is the unique extremizer, and one absent type already changes the sharp ratio. This remains an abstract certificate comparison.
 
+- [Nullity-three and nullity-four exponent gaps](https://github.com/eliottcassidy2000/math/blob/0a4308dc885a8a35b9bd8aec1dc2325b2f9050c9/research/parity-holder-nullities-three-four-sharp-exponent-gaps.md): exact ratios 2 and 11/5 for the low-tilt surrogate; the binary Hamming code attains the latter.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

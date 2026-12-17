@@ -1,0 +1,3 @@
+# Shortened-core prime survivor tests
+
+[Exact endpoint, factor cap, and read-count frontier](https://github.com/eliottcassidy2000/math/blob/983cb2272dc09a63edbe435acbbe88910b542490/research/gilbreath-17-survivors-offset-factor-read-pareto.md). Seventeen named start/core survivors give 12 undominated static banks and a sharp minimum aggregate first-rejection cost of 44. This is a finite certificate for named starts, not a statement about future survivors or Gilbreath's conjecture.

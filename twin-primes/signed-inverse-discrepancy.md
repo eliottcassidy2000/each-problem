@@ -21,4 +21,6 @@
 
 - [Rank-five and asymptotic Gaussian bounds](https://github.com/eliottcassidy2000/math/blob/dab347d8c99b02aaeb8ad229b0b0a1906f593672/research/random-chowla-rank-five-eleven-and-linear-rate-lower-bound.md): eleven suffices in rank five; the optimized random-code obstruction gives asymptotic lower coefficient about 0.7167. Again this prices the surrogate, not actual Liouville.
 
+- [Distinct-support energy bound](https://github.com/eliottcassidy2000/math/blob/785e86dc9c1d573a08d7e29bf67c2ae299fbc99a/research/parity-gaussian-distinct-support-energy-linear-upper-bound.md): joint support separation lowers the abstract Gaussian upper coefficient to about 1.71756. This is a model threshold, not fixed-sign cancellation.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

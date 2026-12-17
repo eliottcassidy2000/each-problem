@@ -29,4 +29,6 @@
 
 - [Finite circuit comparison gap](https://github.com/eliottcassidy2000/math/blob/1e6ed2da3232504fc1ca12104850a6f1d043feb7/research/parity-holder-single-circuit-sharp-finite-loss.md): uniform type costs maximize the optimized Hölder loss for one circuit, with quantified approach to one bit. This is certificate calibration, not fixed-sign cancellation.
 
+- [Sharp low-tilt exponent ratio](https://github.com/eliottcassidy2000/math/blob/30becb3f5c567e28d2027493c451b1b82a7eb582/research/parity-holder-cheapest-exponent-sharp-simplex-ratio.md): the weighted simplex is the unique extremizer, and one absent type already changes the sharp ratio. This remains an abstract certificate comparison.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

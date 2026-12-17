@@ -11,3 +11,5 @@ Show infinitely many primes p with p+2 prime. Bounded gaps larger than two and c
 ## Next proof test
 
 Find a parity-sensitive signed estimate for the fixed shift 2 on weighted actual candidates; test it against a wheel or almost-prime model with the same low-order projections. No positive wheel result alone escapes this barrier.
+
+- [Exact one-hit Bernoulli criterion](https://github.com/eliottcassidy2000/math/blob/2f692a977b17b99451b1b3f0b0384b5e84c21b98/research/hardy-littlewood-one-hit-exact-bernoulli-marking.md): a single marking pass at a deterministic rate removes Poisson approximation and independent repeated trials. The normalized one-hit deficit gives the same sharp square-root inverse on dyadic shells. The underlying arithmetic one-hit estimate remains open.

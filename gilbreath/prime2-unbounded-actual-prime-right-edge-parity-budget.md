@@ -1,0 +1,3 @@
+# Every fixed right-edge tail budget is eventually forced
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/7860fadcb3221dc18d14f52fc2439b936651ba24/research/gilbreath-prime2-right-edge-odd-budget-diverges-unconditionally.md). For fixed T and K, one finite true prime prefix forces at least K odd half-gap right-edge controls at depths ≥T in every longer continuation. Sparse reversed Pascal atoms would make prime residues modulo 4 periodically approximable off density zero, contradicting Maynard's positive-density constant runs of both symbols. The remaining question is the rate versus growing gaps and late drivers.

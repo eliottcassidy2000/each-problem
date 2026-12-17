@@ -1,0 +1,3 @@
+# Same-exponent square-source obstructions
+
+[Exact atlas extension](https://github.com/eliottcassidy2000/math/blob/f2242d1ed7e2d37ada15557bf317cf8150c66a6c/research/collatz-pell-shared-phase-three-prime-cores-and-56-state-join.md). In the named prefix-repair atlas through length 83 and cap 97, 143 minimal three-prime cores survive all pair tests. The compressed join retains only shared clocks. Longer or different words and general descent remain open.

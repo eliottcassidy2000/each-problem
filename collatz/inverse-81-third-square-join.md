@@ -1,0 +1,3 @@
+# Collatz: named third raw-square join excluded through inverse length 81
+
+[Full proof, exact census and replay](https://github.com/eliottcassidy2000/math/blob/89c11686952d373d2fa06f77e843da43dfcf117c/research/heraclitus_collatz_third_square_join_exclusion_81_whole_initial_ascent.md). The genuine (32,32) pair persists. Over its entire initial repeated-110 ascent, no third fresh raw-square join from a smaller source exists through 81 reverse steps on any marked rung k≥7. Of 214,195 emitted tapes at the last unchecked address, 597 went to the full linked verifier and none remained. This is not a statement about arbitrary Collatz trajectories.

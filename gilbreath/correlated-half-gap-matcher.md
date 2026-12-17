@@ -1,0 +1,3 @@
+# Correlated half-gap matcher
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/42ebd713dba0381d44234602c754298eb119ef87/research/gilbreath-correlated-matcher-exact-variance-and-seam.md). Symmetric Markov persistence replaces the fair quadratic coefficient 1/4 by (1+ρ)/(4(1−ρ)). On a deterministic prime strip, the new falsifiable target is cancellation between the reflected position and the next sign innovation. Matching the lag-one mean is insufficient: the balanced four-period word has zero lag-one mean but no overflow. This does not prove the Gilbreath wall or the requisite arithmetic cancellation.

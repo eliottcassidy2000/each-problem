@@ -18,3 +18,5 @@
 - [No three-checkpoint multi-lap on the seven-wheel](https://github.com/eliottcassidy2000/math/blob/c10aa0f00a868b4d92c49a2ecf6733ace6174a14/research/gilbreath-quartic-seven-phase-toggle-cost-and-no-multilap-three-guard.md): guard length 3 excludes all schedule periods with gcd(period,15015)=7. The short-guard cost census is exact; other projected primes and actual Gilbreath remain separate.
 
 - [Guard placement and exact waiver budgets](https://github.com/eliottcassidy2000/math/blob/11c9a2a6922985d9c5ca035abc301aa6203f8e1c/research/gilbreath-quartic-guard-placement-retiming-and-eleven-waiver-profile.md): shifting handoffs gives an exact placement bijection for complete schedules. The 11-wheel waiver costs and the 21-wheel no-multilap guard are finite projected-wheel statements.
+
+- [Eleven-wheel no amortization](https://github.com/eliottcassidy2000/math/blob/e36f80bb41b96db25c279f41fd4fa97176df26b2/research/gilbreath-quartic-eleven-guard-no-amortization-and-seam.md): a min-plus return potential forces the same long-run averages as the optimal closed one-lap cost. The 28 pointwise-safe failures have an adjacent physical dead seam.

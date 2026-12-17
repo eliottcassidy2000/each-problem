@@ -14,3 +14,5 @@
 
 - [Local conflict/guard factorization](https://github.com/eliottcassidy2000/math/blob/90d1163cbab6fcc2121efcd0dc4c17035bb836a9/research/gilbreath-quartic-local-obstruction-conflict-and-guard-factorization.md): the ten-mark local obstruction consists of four disjoint global conflicts plus two guards.
 - [Fault-tolerant stop counts](https://github.com/eliottcassidy2000/math/blob/09baba6f19aabf6578db5c7765cb9d9aef6752db/research/gilbreath-quartic-alias-noisy-stop-count-diagnosis.md): two exact counts tolerate each within ±3; one arbitrary mistaken count needs four observations. Distinct from Boolean legality.
+
+- [No three-checkpoint multi-lap on the seven-wheel](https://github.com/eliottcassidy2000/math/blob/c10aa0f00a868b4d92c49a2ecf6733ace6174a14/research/gilbreath-quartic-seven-phase-toggle-cost-and-no-multilap-three-guard.md): guard length 3 excludes all schedule periods with gcd(period,15015)=7. The short-guard cost census is exact; other projected primes and actual Gilbreath remain separate.

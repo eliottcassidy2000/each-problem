@@ -1,3 +1,3 @@
 # 69 named survivors: mixed detector faults
 
-[Sharp endpoint 512](https://github.com/eliottcassidy2000/math/blob/64d9ba315caa435e7ad41d753dde3da96dd78378/research/gilbreath-69-mixed-lie-erasure-minimum-physical-endpoint.md): one lie plus one erasure requires four genuine available hits per record, and a ten-read adaptive strategy attains that endpoint without rereads. The depth at 512 is nine or ten. This is only the finite marked terminal audit.
+[Sharp endpoint 512 and sharp depth ten](https://github.com/eliottcassidy2000/math/blob/4c796811ba4766da1aed0f6a21025f7f393a336d/research/gilbreath-69-mixed-lie-erasure-minimum-physical-endpoint.md#nine-reads-at-512-are-impossible-a-28-row-lower-certificate): one lie plus one erasure requires four genuine available hits per record. At the earliest endpoint, a ten-read strategy works and 28 marked rows rule out depth nine. This is only the finite marked terminal audit.

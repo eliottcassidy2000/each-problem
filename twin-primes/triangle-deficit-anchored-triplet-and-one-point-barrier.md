@@ -1,0 +1,3 @@
+# Triangle deficit: anchored triplets and a one-point countermodel
+
+[Proof and scope](https://github.com/eliottcassidy2000/math/blob/e87e284d1780e9b4caeec320c6d47d5f0bbddd56/research/heraclitus-twin-triangle-deficit-anchored-triplet-and-one-point-barrier.md). The full defect bound is equivalent to one signed average of Hardy–Littlewood triplet counts with 0 and 2 retained. A subpower-accurate model for counts of individual labels in every fixed progression can have no twins, so those counts do not transfer. An exceptional-zero sequence of unbounded quality gives the deficit bound only along an unbounded subsequence. Full twin-prime asymptotics remain open.

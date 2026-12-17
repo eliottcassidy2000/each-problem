@@ -35,4 +35,6 @@
 
 - [Weighted code-ball nullity bound](https://github.com/eliottcassidy2000/math/blob/0310b221891eb911d5c5b109639cef89b5dfcf98/research/parity-holder-nullity-weighted-elias-bassalygo.md): the relative low-tilt coefficient lies asymptotically between about 0.12509 and 0.24125 per nullity. This calibrates the abstract certificate, not fixed Liouville.
 
+- [Graphic cycle-code genus law](https://github.com/eliottcassidy2000/math/blob/5eea923b9517573bbc310ca899865eb0d892f0c3/research/parity-holder-surface-cycle-codes-log-genus-gap.md): the worst low-tilt exponent ratio is logarithmic in orientable genus, via a weighted Moore walk and facial charges. This requires a realized graph code and is not a deterministic cancellation theorem.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

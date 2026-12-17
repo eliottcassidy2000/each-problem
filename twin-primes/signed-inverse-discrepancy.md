@@ -15,4 +15,6 @@
 
 - [Deterministic quadratic-character controls](https://github.com/eliottcassidy2000/math/blob/eae2e0116fd8742f259735f869c39b03409584cd/research/twin-chowla-deterministic-calibrated-quadratic-character-controls.md): two multiplicative signs agree with Liouville on all primes up to the subpower cutoff and obey every square-product constraint. One passes both odd-modulus energies, the other fails at q=1. A mod-4 split exposes the first sign's hidden bias. This is a test of what the structural information alone can prove, not a replacement for Liouville.
 
+- [Three-check Gaussian threshold](https://github.com/eliottcassidy2000/math/blob/3086bcdf45aaa6e440069915308691bd1dc372f3/research/random-chowla-rank-three-seven-exact-gaussian-threshold.md): seven is exact for dimension-three dependency codes in the abstract sign model, versus six in dimension two. The stationary cap retains the nonincident checks forced by pairs; it does not prove deterministic cancellation.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

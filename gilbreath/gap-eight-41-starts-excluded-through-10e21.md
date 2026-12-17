@@ -50,3 +50,5 @@ for(let j=0;j<T.length;j++){
 }
 ```
 Small starts at which a term could equal a wheel divisor are covered independently by the initial small-prime check in the cited cap-eight certificate. The published six-template list and forced addresses are the only precomputed inputs. Once the current CRT modulus exceeds MAX, every residue generates at most one address in range, so further primes simply delete addresses; no heuristic on independence is used.
+
+- [Marked patch extension costs](https://github.com/eliottcassidy2000/math/blob/e2c57c2791c0b1726fc6e7bbf87d2152f15f34e1/research/gilbreath-gap-eight-retaining-optimal-quintet-and-sextet.md): retaining optimal five or six wheel runs gives exact subsequent minimum spans. These do not improve the single-start finite height sieve or determine unrestricted seven-run spacing.

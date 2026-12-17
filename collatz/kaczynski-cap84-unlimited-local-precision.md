@@ -1,0 +1,3 @@
+# Named Collatz square-repair atlas, cap 84
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/fc053428c629a7b50f51a8874898badd27157d62/research/collatz-cap84-five-prime-budget-sharp-at-unbounded-precision.md). Five distinct primes are necessary in the named 23-prime menu even at unlimited p-adic precision. Every four-prime choice leaves at least two compatible rows with unit squares at all chosen places. Second digits veto many rows without lowering this minimum. This does not prove ordinary Collatz descent.

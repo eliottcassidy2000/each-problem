@@ -1,3 +1,5 @@
 # Same-exponent square-source obstructions
 
 [Exact atlas extension](https://github.com/eliottcassidy2000/math/blob/f2242d1ed7e2d37ada15557bf317cf8150c66a6c/research/collatz-pell-shared-phase-three-prime-cores-and-56-state-join.md). In the named prefix-repair atlas through length 83 and cap 97, 143 minimal three-prime cores survive all pair tests. The compressed join retains only shared clocks. Longer or different words and general descent remain open.
+
+[First ternary shortening prime](https://github.com/eliottcassidy2000/math/blob/92c37a3c85dfa0809c9ccb5322ee1dcc8ddc8b42/research/collatz-pell-first-ternary-period-shortening-at-square-plus-one-prime.md) is 19,131,877, with parent orders 9 and 36 and exact power lifting. [The square observable](https://github.com/eliottcassidy2000/math/blob/bfdb1054b4d7121f71c1ae81de43f4f80405aa5c/research/collatz-first-ternary-shortening-square-observable-and-veto-banks.md) loses 2,501 passing rows when their ternary marks are retained; with the expanded prime menu four checks are sharp and cap 89 first attains that size.

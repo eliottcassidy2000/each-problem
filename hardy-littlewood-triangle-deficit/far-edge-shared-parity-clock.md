@@ -1,0 +1,3 @@
+# Far-edge rectangle families
+
+[Full criterion and proof](https://github.com/eliottcassidy2000/math/blob/40c2af00d9176dfae921125c0ea65327296f81d2/research/hardy-littlewood-far-edge-rectangle-family-common-parity-clock.md). Any finite family of expected far-edge pair-of-twin-start asymptotics implies the Hardy–Littlewood twin main term unless its near/far delays all fit a shared even/odd clock. The excluded clock has monotone integer countermodels. For a nonresonant family with an exact opposite-parity delay collision, the recovery error is linear in the rectangle error. A conditional reduction only: the indicated actual-prime estimates are open.

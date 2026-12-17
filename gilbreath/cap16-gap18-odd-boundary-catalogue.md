@@ -16,3 +16,5 @@
 - [Fault-tolerant stop counts](https://github.com/eliottcassidy2000/math/blob/09baba6f19aabf6578db5c7765cb9d9aef6752db/research/gilbreath-quartic-alias-noisy-stop-count-diagnosis.md): two exact counts tolerate each within ±3; one arbitrary mistaken count needs four observations. Distinct from Boolean legality.
 
 - [No three-checkpoint multi-lap on the seven-wheel](https://github.com/eliottcassidy2000/math/blob/c10aa0f00a868b4d92c49a2ecf6733ace6174a14/research/gilbreath-quartic-seven-phase-toggle-cost-and-no-multilap-three-guard.md): guard length 3 excludes all schedule periods with gcd(period,15015)=7. The short-guard cost census is exact; other projected primes and actual Gilbreath remain separate.
+
+- [Guard placement and exact waiver budgets](https://github.com/eliottcassidy2000/math/blob/11c9a2a6922985d9c5ca035abc301aa6203f8e1c/research/gilbreath-quartic-guard-placement-retiming-and-eleven-waiver-profile.md): shifting handoffs gives an exact placement bijection for complete schedules. The 11-wheel waiver costs and the 21-wheel no-multilap guard are finite projected-wheel statements.

@@ -1,0 +1,3 @@
+# Lonely Runner: all-prime rank without a square basis of physical reads
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/e518e2d3695a0e7a28d5a9e6c66d6a6e14f8a660/research/lonely-runner-fixed-sixteenth-physical-primitive-bank-no-unit-minor.md). At radius 1/16, speed one on the 68×53 CRT clock gives 54 named rows that span Z^53, though precisely 54 reads are needed. The marked theta graph has winding magnitudes 2,3,5 and its shortest constant-one certificate costs 44; the shared path needs coefficient 2. Extends Gauss's abstract bank via the physical endpoint winding and recursive marked transport. This is a finite bank result, not a clearance of p=31 or a proof of the conjecture.

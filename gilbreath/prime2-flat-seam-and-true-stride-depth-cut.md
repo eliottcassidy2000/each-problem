@@ -1,0 +1,3 @@
+# True-stride terminal projection
+
+[Flat joint mask](https://github.com/eliottcassidy2000/math/blob/d1a5f9c58a054ce21517a577a596021492482398/research/gilbreath-prime2-flat-joint-pascal-mask-and-rank-veto.md) and [doubled cut proof](https://github.com/eliottcassidy2000/math/blob/728fe3154dc71eea9aa8d7c46c57c4ca4dc9076f/research/gilbreath-prime2-stride-doubles-terminal-corner-depth-cut.md). The actual physical bank advances by 2P, so one high difference kills 2P degrees. A prospective calibrated failure needs 984 clusters after depth 33,554,431 and at least one free odd turn after depth 98,025,471. Rank of the exact flattened mask must reach 3,933. No arithmetic exclusion of all such routes yet.

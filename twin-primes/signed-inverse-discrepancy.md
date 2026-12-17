@@ -25,4 +25,6 @@
 
 - [Local code-rate certificate](https://github.com/eliottcassidy2000/math/blob/9a5cbddb75e3c9de644d8896f3b3381a14cd6b1f/research/parity-gaussian-local-rate-fractional-information-bases.md): rate at most 10/49 on every named shortening suffices for a uniform Gaussian proxy; rate 1/4 can fail in the abstract model. Fractional information bases prove the sufficient side without fixed Liouville input.
 
+- [Exact pooled Hölder certificate](https://github.com/eliottcassidy2000/math/blob/9288985a5ecf6ff2863761ca927f6249c4bd9e0a/research/parity-gaussian-principal-partition-and-exact-holder.md): weighted principal partitions compute the optimal basis-marginal cost; the envelope equals the true positive codeword sum exactly for independent nonzero column types. Four sites already show why coordinatewise capacities can reject a valid fixed weighting.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

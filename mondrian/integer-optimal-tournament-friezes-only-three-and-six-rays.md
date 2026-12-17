@@ -1,0 +1,13 @@
+# Only three and six rays attain the one-chart tournament optimum integrally
+
+The [sharp real spread theorem and equality classification](https://github.com/eliottcassidy2000/math/blob/7d9e0779b56338e72612066142163934635b6795/research/tournament-frieze-sharp-determinant-distortion-golden-pentagon.md) give minimum spread max_r sin(rπ/n)/sin(π/n) for one-chart tournament signs. Despite the sharp nonzero lattice gaps at [four rays](https://github.com/eliottcassidy2000/math/blob/9b7b9ac16a6f3d04f51aaf0fc0b0df2a22464618/research/integer-tetrahedral-frieze-sharp-pell-gap.md) and [five rays](https://github.com/eliottcassidy2000/math/blob/83e8b154fb13002161b0df63e6acccb827ca67cd/research/integer-golden-pentagon-sharp-fibonacci-frieze-gap.md), at six rays the gap vanishes: **the real optimum has an integer chart for n≥3 exactly at n=3 and n=6.**
+
+Normalize adjacent determinants to one in the cyclic projective order. When n is odd or divisible by four, equality is rigid. The distance-two bracket is 2cos(π/n). It is an algebraic integer since it is the sum of two roots of unity. For n≥4 it lies strictly between 1 and 2, so it cannot be rational, as all normalized integral brackets must be. When n≡2 mod 4, the alternate stretch can change even distances but leaves odd distances unchanged. In particular the distance-three bracket is 1+2cos(2π/n), again an algebraic integer. For n>6 this is strictly between 2 and 3, ruling out rationality as well.
+
+At n=3 use (1,0),(0,1),(−1,1). At n=6 use
+```
+(1,0), (0,2), (−1,3), (−2,4), (−2,3), (−2,2).
+```
+All adjacent brackets have magnitude 2, distance-two brackets alternate 3 and 4, and all opposite brackets are 4. The spread is the real optimum 2, and the chart is primitive. It has the smallest possible maximum integer determinant among equality charts: if Q=1, the two alternating distance-two magnitudes would be integers between 1 and 2 with product 3, impossible.
+
+In fact the complete normalized rational equality profiles for six rays have adjacent brackets 1, opposite brackets 2, and alternating distance-two brackets a and 3/a with a rational in [3/2,2]. A rational realization follows by applying the second-order frieze recurrence with coefficients a,3/a alternately starting from (1,0),(0,1), or by an oriented rational basis change of the equality configurations. Clearing denominators gives the integral spread. Thus the alternate-label stretch at n≡2 mod 4 removes the irrational scale at n=6 but cannot remove the odd-distance obstruction beyond it. This concerns the one-chart frieze model, not general tournament representations or Mondrian seams.

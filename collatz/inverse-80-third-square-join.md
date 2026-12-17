@@ -1,0 +1,3 @@
+# Collatz: a specified square-join exclusion through reverse length 80
+
+[Exact certificate and replay](https://github.com/eliottcassidy2000/math/blob/17690fb5ae1562527182d8e14d3933d58aedf3dc/research/heraclitus_collatz_third_square_join_exclusion_80_whole_initial_ascent.md). The named (32,32) pair persists; a third fresh raw-square join from below is excluded throughout its initial repeated-110 ascent for all marked rungs k≥7 and inverse words of length at most 80. The last landing leaves 122,864 tapes after the small-prime phase bank; 188 require the full linked verifier and zero remain. This is not a limit on all Collatz orbits.

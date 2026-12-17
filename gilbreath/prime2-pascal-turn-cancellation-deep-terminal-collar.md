@@ -1,0 +1,3 @@
+# Pascal turn cancellation: the deep terminal fence
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/2751085811834ad3d46eb107cf9738a0c8a1f2b2/research/gilbreath-prime2-pascal-turn-cancellation-deep-terminal-collar.md). The two Pascal boundary terms at an odd turn combine to one degree-lowered term. With the verified width-8192 terminal rank and published half-gap cap, a prospective first failure must have at least 1,968 free odd turns strictly after age 16,777,215, and at least one after age 49,012,735. The counts apply inside the terminal collar alone. These are necessary conditions, not a proof of Gilbreath.

@@ -1,0 +1,3 @@
+# One-pair tournament tests for Dedekind GRH
+
+[Verified reduction and finite check](https://github.com/eliottcassidy2000/math/blob/7a2ad46496622d57f3c2559e2043d46a3751a3f9/research/heraclitus-dedekind-grh-single-pair-tournament-fixed-linear-threshold.md). At scale X an ordinary tournament on 2 floor(2√X)+7 vertices tests one field. The fixed-bound condition Δ_X≤X eventually is equivalent to Dedekind GRH for all number fields: each field is sampled at bounded gaps, and a smoothed prime-ideal Mellin transform detects an off-line pole. The analogous logarithmic average is equivalent only for the separate unclipped construction. No prime-ideal bound has been proved by the translation.

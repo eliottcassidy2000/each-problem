@@ -1,0 +1,3 @@
+# Small-prime affine-selector obstructions
+
+[Classification and integral examples](https://github.com/eliottcassidy2000/absolute-shtuka/blob/7bd576b7566812c405d42027bad92cc61fdec061/research/polynomial-selector-four-coordinate-small-prime-and-height-strata.md). The F5 frames split into blocks, F7 allows at most five bad points under the original tests, and a dense unimodular height-three array already fails at one integral marked point. These do not imply a global height estimate.

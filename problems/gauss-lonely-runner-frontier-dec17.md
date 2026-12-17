@@ -12,3 +12,5 @@ A frontier pass should read the K=18 prime-free cap and the actual gate partitio
 ## Finite dyadic clock: integral cubic replay
 
 The [integral cubic frame](https://github.com/eliottcassidy2000/math/blob/52a1e50b24a4e0c84fe07b1c3b81b85197bc4e02/research/lonely-runner-integral-cubic-frame-kleene-replay.md) upgrades pointwise odd-characteristic witnesses to one integer identity per sign mask. At 64 phases at most six mask-dependent cubics and the singleton suffice. This is not a uniform fixed menu, a prime gate clearance, or a new solved runner count. The next falsifiable finite test is to count the exact maskwise minimum by covering only the bad Frobenius orbits; the orbit-incidence lists are explicit once the singleton norm is factored.
+
+The [shared three-cubic bank](https://github.com/eliottcassidy2000/math/blob/f5aa3893871ecf44d5c2f78bd4405534498ee98f/research/lonely-runner-three-shared-cubics-with-characteristic193.md) is simultaneously valid at 193, 31, and all short-base characteristics. Three is optimal at 64 and among strided lifts. It leaves the two off-stride question on wider clocks open.

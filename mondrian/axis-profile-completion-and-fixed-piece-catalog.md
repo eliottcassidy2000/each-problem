@@ -34,3 +34,5 @@
 - [Joint reversal and lift-height optimum](https://github.com/eliottcassidy2000/math/blob/b589e17f7e499cf958667c3f08b9255a00225d0c/research/cyclic-thirteen-theta-minimal-reversal-height-tradeoff.md): with fixed ternary digits on three named supports, the two-reversal heights are 859/1678/1912 at 13/169/2197. Dropping the cap gives 506/859/1405. The winning support can change with precision. No statement over unmarked repairs or physical ports.
 
 - [Exact periodic-affine height law](https://github.com/eliottcassidy2000/math/blob/5f1a50beae2bd05dfc0ca1f56168f54db3edec62/research/cyclic-thirteen-theta-exact-eventual-affine-height-law.md): final-support response injectivity fixes all ternary digits; remaining circulation has phase-dependent exact optimal height, not an unmarked or physical result.
+
+- [Common two-reversal budget at all ternary depths](https://github.com/eliottcassidy2000/math/blob/6c161b354f39bd2dc727846b3b599b73ee4b5e3a/research/cyclic-thirteen-theta-two-reversal-twelve-phase-height-law.md): 5+1 wins all twelve phases, with exact affine height on the named supports.

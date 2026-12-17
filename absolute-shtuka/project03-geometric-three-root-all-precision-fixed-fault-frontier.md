@@ -1,0 +1,3 @@
+# Project03: exact rank-three uniform precision frontier
+
+**Status:** proved for known geometric roots at every prime. [Proof on math/main](https://github.com/eliottcassidy2000/math/blob/6a9231b4a3904bfcee12de322673a55b18c42ae5/research/project03-geometric-three-root-all-precision-fixed-fault-frontier.md). Consecutive times optimize every fixed bank size at every uniform precision. The obstruction is an occupied residue cylinder or a pair across a named fork; a single integral quadratic witnesses it. Next test: four roots, where both two-plus-two and three-plus-one branches must be priced. This is not an existence theorem for absolute shtukas.

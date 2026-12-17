@@ -1,10 +1,12 @@
-# Quartic alias wheel: the universal one-move period is 39
+# Quartic alias wheel: period 39 for the 0–left–right move graph
 
-The [period-seven switch](https://github.com/eliottcassidy2000/abstract-structures/blob/99c1c21e4153614e1319cd07dc1883b8888e0ed5/concepts/guarded-computation/gilbreath-quartic-palette-switch-least-period-seven.md) chooses a favorable intercept. Keeping the original quartic wheel and allowing **at most one local change per checkpoint**, what period suffices at **every** intercept? The exact answer is **39**. The schedule can depend on the intercept.
+The [period-seven switch](https://github.com/eliottcassidy2000/abstract-structures/blob/99c1c21e4153614e1319cd07dc1883b8888e0ed5/concepts/guarded-computation/gilbreath-quartic-palette-switch-least-period-seven.md) chooses a favorable intercept. Keeping the original quartic wheel and allowing **one neighboring move in the specific path 0–left–right** per checkpoint, what period suffices at **every** intercept? The exact answer is **39**. The schedule can depend on the intercept.
+
+**Correction.** The original prose described the wrong adjacency. The computations are unchanged, but the physical adjacency is left↔0↔right. For that graph, [Shannon’s opposite-sign seam](https://github.com/eliottcassidy2000/math/blob/2524baa3e771556fb320dce823096fa0c82aa0a8/research/gilbreath-quartic-period-39-one-bit-versus-ternary-move.md) rules out period 39. At intercept 3 there is no physical edge between the safe sets at phases 13 and 14.
 
 ## The moves and the two finite checks
 
-The legal maximal palettes form four ternary coordinates. At each pair, −,0,+ represent choosing the left request, neither request, or the right request, respectively. A move changes one coordinate by one (−↔0↔+), or stays put. A request on one side is never exchanged for the opposite request in one step. Write a palette as an eight-bit integer with bits in order 60,62,66,68,−30,−28,−24,−22.
+The legal maximal palettes form four ternary coordinates. At each pair, −,0,+ represent choosing the left request, neither request, or the right request, respectively. The executable path is 0↔left↔right. It permits left↔right directly and does not permit 0↔right directly. Every period and width result in this note is for that graph, not for a physical one-bit addition/removal. Write a palette as an eight-bit integer with bits in order 60,62,66,68,−30,−28,−24,−22.
 
 For the [fixed wheel](https://github.com/eliottcassidy2000/math/blob/452fb5d48fcaed01bce634019652b8c089512b5f/research/gilbreath-quartic-alias-sharp-checkpoint-waiting-times.md), take W=15015 and f(j)=j⁴+3j. There are 224 shift rows which can kill even the eight core offsets. In their named legality table, at shift s let A be the core-owner coverage by the primes other than 13 and B be the new-offset coverage by all wheel primes. Palette e is stopped exactly when 255 xor e is contained in A and e is contained in B.
 

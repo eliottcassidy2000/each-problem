@@ -27,4 +27,6 @@
 
 - [Exact pooled Hölder certificate](https://github.com/eliottcassidy2000/math/blob/9288985a5ecf6ff2863761ca927f6249c4bd9e0a/research/parity-gaussian-principal-partition-and-exact-holder.md): weighted principal partitions compute the optimal basis-marginal cost; the envelope equals the true positive codeword sum exactly for independent nonzero column types. Four sites already show why coordinatewise capacities can reject a valid fixed weighting.
 
+- [Finite circuit comparison gap](https://github.com/eliottcassidy2000/math/blob/1e6ed2da3232504fc1ca12104850a6f1d043feb7/research/parity-holder-single-circuit-sharp-finite-loss.md): uniform type costs maximize the optimized Hölder loss for one circuit, with quantified approach to one bit. This is certificate calibration, not fixed-sign cancellation.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

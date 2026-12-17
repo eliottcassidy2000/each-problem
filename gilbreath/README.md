@@ -153,3 +153,8 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 ### Stronger odd three-loss factor cutoff from a ranked odd row
 
 [Combined Bertrand and ranked two-motif test](https://github.com/eliottcassidy2000/math/blob/1aff76cc4a5ee173581174d3d30165da6e646cf1/research/gilbreath-odd-three-loss-factor-cutoff-from-ranked-odd-row.md): every prime divisor of G−1 must exceed **345,744,867,381** in an odd three-loss first failure. This supersedes the 29-bit factor cutoff for that route. It does not settle rougher G−1, higher tolls, or even arrivals.
+
+## Charge actual depth gaps, not carried origin wraps
+
+- [Dyadic lookback rank](https://github.com/eliottcassidy2000/math/blob/a2c803bfa515d8db9cbc4a9745a0e4e01403cae8/research/gilbreath-prime2-dyadic-carry-jump-lookback-rank.md): the two-band origin jump at consecutive depths is singly charged when the previous two cells supply the Frobenius correction. The three-bank first-failure screen strengthens to N+1+J−C≥3933. Genuine depth gaps still add two uncropped high rows. No arithmetic exclusion is known from this screen.
+- [Adaptive sparse edits in the Granville model](https://github.com/eliottcassidy2000/math/blob/31db75b0a4d25059d3f947b241f7c00c9caa66b4/research/gilbreath-granville-parity-normality-under-adaptive-sparse-edits.md): o(n) adversarial raw parity flips preserve right-antidiagonal word normality almost surely, without preserving actual integer folds. The next deterministic input must constrain marked prime gaps, not only these parity statistics.

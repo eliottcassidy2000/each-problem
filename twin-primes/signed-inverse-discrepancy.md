@@ -9,4 +9,6 @@
 
 - [Paired-endpoint trilinear cutoff](https://github.com/eliottcassidy2000/math/blob/554af7ca88a343aa1b0a099438553c9d9e0afefb/research/hardy-littlewood-inverse-paired-endpoint-frequency-gain.md): comparable boxes are removed unconditionally through product exponent 28/27; all shapes through 39/38 under Dirichlet GRH (both with fixed positive slack). A hypothetical Möbius progression level near one makes 28/27 hold at all ratios. The larger-product region is still open.
 
+- [Prime-free root-conditioned Chowla level](https://github.com/eliottcassidy2000/math/blob/795ad775e74b64bda13b8f2ffb7cdfef1b55d1ed/research/hardy-littlewood-twin-deficit-from-root-conditioned-chowla-level.md): a centered level above 37/38 for λ(n)λ(n+2) only at q|n(n+2), together with Dirichlet GRH, suffices for the full triangle bound. Alternatively the level threshold is 26/27 if unshifted Möbius has progression levels arbitrarily close to one. Both inputs remain unproved.
+
 **Next falsifiable test.** In a balanced divisor-product box after cutoff, prove a power or logarithmic saving in the signed sum of inverse-dependent interval occupancies, not merely in the smooth count or after averaging away the gap. Distinguish sums over all residue–interval pairs from the physically selected inverse cutoffs.

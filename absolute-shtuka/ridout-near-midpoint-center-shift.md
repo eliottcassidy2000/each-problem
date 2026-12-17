@@ -1,0 +1,3 @@
+# Ridout: the real center before prime rounding
+
+[Proof](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f52637aa6dfb04fd47fd3115979dcc9dc00ebcd5/sources/effective-ridout-near-midpoint-escaping-prime-all-depths.md). At fixed positive excess and balanced shores, the top weight p^r (r≥3) gives a universal order-one left shift 2/(r−1) before prime-gap skew. This is a dimension gate, not geometric descent. Next test: second correction at r=2 and robustness under off-grid marks.

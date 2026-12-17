@@ -1,0 +1,3 @@
+# Free-corner cones retain an exact arithmetic ideal
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/3d852b0e62aaa285761adce3a93a1851b336f7c2/research/gilbreath-free-odd-corners-divisible-cones-and-20-million-census.md). Gcd along an endpoint-growth path equals the gcd of the full starting interval. Free odd plateaus produce height-divisible cones, not necessarily two-valued ones. Eight free odd turns is the exact maximum over true prime hot cells through 20 million. An unanchored bounded-wheel model can realize arbitrarily many turns, so an exclusion must use the actual prime-2 anchor.

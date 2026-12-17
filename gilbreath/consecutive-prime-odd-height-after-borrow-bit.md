@@ -1,0 +1,3 @@
+# Consecutive-prime alias after the dyadic borrow bit
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c5609c5b42ef20752ee1c8dbe84c59a2985f6931/research/heraclitus_gilbreath_consecutive_prime_alias_after_dyadic_borrow_sharp_span.md). At the first odd depth 4, two actual interior half-gap cones have heights 1 and 9 with identical exact endpoints, span, input residues mod 4 and all comparison signs. Span 74 is minimal under these marks. Arbitrarily high dyadic-precision aliases are jointly admissible on every finite wheel, but general consecutive-prime realizability and the wall anchored at 2 remain open.

@@ -22,3 +22,5 @@
 - [Eleven-wheel no amortization](https://github.com/eliottcassidy2000/math/blob/e36f80bb41b96db25c279f41fd4fa97176df26b2/research/gilbreath-quartic-eleven-guard-no-amortization-and-seam.md): a min-plus return potential forces the same long-run averages as the optimal closed one-lap cost. The 28 pointwise-safe failures have an adjacent physical dead seam.
 
 - [Joint finite-run deficits](https://github.com/eliottcassidy2000/math/blob/0c1aaae40806b0454b692836f70d6e6ede73bcb5/research/gilbreath-quartic-eleven-joint-finite-deficit-frontiers.md): exact two-cost Pareto frontiers via phase-and-palette dominance; the historically sharp marginal deficits need not occur on the same window.
+
+- [Exact costs at each eleven-wheel horizon](https://github.com/eliottcassidy2000/math/blob/b6c36c240de7bcec311444f7e73b9024f77572c6/research/gilbreath-eleven-wheel-fixed-length-joint-optimality-and-exact-period.md): every fixed length has simultaneous coordinatewise minima, although optimizing over different lengths creates a Pareto tradeoff. The named-state recurrence has exact period eleven after a prefix of at most ten.

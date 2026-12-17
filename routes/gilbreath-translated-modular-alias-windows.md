@@ -1,0 +1,5 @@
+# Gilbreath: translated modular alias windows
+
+The target is still the prime-2 leading-one conjecture. The local opposite-depth witnesses begin at their own prime windows, not at 2. Two such windows with the same directed gram record and residue tape require hull at least 722 (four-grams mod 5) or 1220 (five-grams mod 15). These lower bounds include possible overlaps and the small-prime exceptions. The minimizing offset patterns are admissible, so equality follows conditionally on Dickson, not unconditionally. The concrete search targets have start shifts 480 and 930; an actual pair must certify both required primes and unwanted composites.
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/4389800eed7d85e0e98c65122b44a5f0b56ecfa6/research/gilbreath-modular-alias-sharp-two-window-hulls.md). [Reusable overlap rule](https://github.com/eliottcassidy2000/abstract-structures/blob/e23eeb2e15ee7ce872f18e14492a4e6b7e6f0710/abstract-concepts/translated-union-hull-and-induced-overlap.md).

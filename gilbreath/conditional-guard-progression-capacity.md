@@ -1,3 +1,5 @@
 # High-modulus guard coverage
 
 [Conditional capacity theorem](https://github.com/eliottcassidy2000/math/blob/3d87cbff47ebb5aa697d2b4b26ae5ee58f64ae98/research/gilbreath-high-modulus-guard-gap-forces-higher-middle-prime-scale.md). Apply the upper dimension-one sieve after restricting to a medium prime's proposed residue class. Skipping a fixed middle band can force a tail of guards beyond the square-root scale, provided singleton count is subleading. This is about CRT certificates, not prime realization.
+
+[Prime-supply density spectrum](https://github.com/eliottcassidy2000/math/blob/92808c1c06198f15d49bc1dcdd4ac1d11b589070/research/gilbreath-high-modulus-guard-density-spectrum.md): as the admissible guard-prime supply thins, shortened progression sieving keeps the leading constant and raises the forced exponent. Also quantified the singleton coefficient for a capped intermediate bank.

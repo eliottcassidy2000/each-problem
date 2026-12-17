@@ -7,3 +7,5 @@
 - [Quartic wheel companion](https://github.com/eliottcassidy2000/math/blob/5807d59fa90415c12a062e71bc944dd514ca5498/research/gilbreath-quartic-six-seven-tracks-four-primes-minimum-span.md): six/seven prescribed offset tracks have minimum span 14/34 on the four-prime bank, distinct from actual prime-gap cooling.
 
 - [Nine-track completion portfolios](https://github.com/eliottcassidy2000/math/blob/ad8d5022747169b056d36810781615a1dd5886f0/research/gilbreath-quartic-nine-track-completion-portfolios-and-sharp-horizon.md): Five span-32 layouts have sharp period horizon 15015. The outside pair needs a multi-offset use of 13 on seven base intercepts each; the other three never need it. Prescribed wheel only.
+
+- [Exact anchored sixty-class closure](https://github.com/eliottcassidy2000/math/blob/0b4a98db526845444478e3e062da0e71fd0845ff/research/gilbreath-quartic-twelve-track-exact-sixty-class-closure.md): retaining the named twelve offsets yields sixty classes simultaneously, with sharp next even-offset span 2340 and no sixty-first class. Not a global palette or actual-prime bound.

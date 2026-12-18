@@ -1,0 +1,3 @@
+# Nested shared-shift tomography
+
+The raw cubic E[e_fine e_coarse²] is δ³B₃(frac((a−b)/δ))/3. Exactly one physical signed two-grid cubic per Gram component is necessary and sufficient to recover its orientation. The actual common prime law is not established. [Proof](https://github.com/eliottcassidy2000/math/blob/814cdc52f6171f747682c01f10481996d5c9d77e/research/nested-grid-phase-signs-three-moment-complete-bank.md).

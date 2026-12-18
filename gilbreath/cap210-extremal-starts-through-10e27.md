@@ -1,0 +1,3 @@
+# Cap-210 extremal tapes excluded through 10^27
+
+Both 80-gap tapes are eliminated at every starting prime through 10^27 by a 128-bit lift register per CRT base residue. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d06400e3848df20d82abd5475d2fcc024c3fa80c/research/gilbreath-cap210-extremal-starts-excluded-10e27.md). The bound there is 79 gaps / 73 saturated depth-six windows. Actual longer starting heights and general Gilbreath remain open.

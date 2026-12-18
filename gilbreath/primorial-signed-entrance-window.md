@@ -1,0 +1,3 @@
+# Signed entrance and second coefficient at the primorial threshold
+
+Each sign has a separately exact entrance peak and drift multiplier. A logarithmic smooth-number simplex expansion shows the leading count sees just the signs; its next term sees their separate log drift charges. [Proof](https://github.com/eliottcassidy2000/math/blob/40e52ee362df4fcd5e08e0f1991f3e513bb5c1ac/research/gilbreath-primorial-signed-entrance-window-second-count.md). This counts admissible phases, not actual prime runs.

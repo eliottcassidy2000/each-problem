@@ -1,0 +1,3 @@
+# Absolute shtuka: coupled rank sum for two appended bits
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/cb1ed70f8139b5fac1f7285b90c5b3a22ef739f8/research/split-witt-two-coordinate-domino-affine-rank-gluing.md). For fixed projected support, multiplicities, and named contacts, branch only on one singleton parity per distance-one component. The remaining singleton phases and all domino axes and phases form one affine binary system; its ranks count lifts exactly. A double hub plus a singleton pentagon fails even though each component model separately passes and every rim deletion lifts. Finite cube comparison only.

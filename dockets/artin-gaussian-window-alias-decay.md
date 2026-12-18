@@ -1,0 +1,3 @@
+# Artin sign readout: exponential-scale alias suppression
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/77a301e7d48a3bed365b5ea0bf78115bf7ad510a/research/integer-valued-triangle-artin-gaussian-taper-exponential-alias.md). On the discrete logarithmic split clock, a positive Gaussian of variance N(log N)^a, truncated to [N/2,N], gives exp(−cN/(log N)^a) error on every fixed finite spectrum. A single rectangle controls the discrete alias and the endpoint loss. Neither unknown spectral tails nor incoming observation error inherit that rate. Artin location and positivity are not proved.

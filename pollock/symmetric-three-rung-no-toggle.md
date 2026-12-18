@@ -1,0 +1,3 @@
+# Pollock cubic ladder: no extra toggle slot
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/16cdfed4a4e556e522eaf3069a407d80cd855c1c/research/pollock-symmetric-three-rung-patch-no-toggle-slot.md): reuse three selector positions at the last three stages, using a symmetric pair at the middle scale and the unchanged high selector. Its endpoint moves by a square increment; overshoot O(h^1.25) is smaller than the available interval of order h^(4/3). This closes the fixed propagated hole set with distinct indices and no appended slot, for any of the five centered cubics satisfying the cited seed and growth hypotheses. The budget is still O(log log N), not a fixed Pollock bound.

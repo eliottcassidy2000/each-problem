@@ -1,0 +1,3 @@
+# Exact least drift at minimum initial height
+
+The peak 18 is attained at (12,18) with least positive drift 2^8 3^93 5^27 and mask 232. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/83e4bcd4197e318407038fefe14c54724bdce2ee/research/gilbreath-minimal-smooth-drift-at-height-18.md). A finite exponent search follows from the prime-factor restriction, and the uniform five-shift Weil bound certifies the tail. This does not supply an actual prime run. Next test: the Pareto frontier for smaller drift versus larger initial height.

@@ -1,0 +1,3 @@
+# Marked arithmetic extension test
+
+Distinguish persistent integral fiber-product defects from truncation-only defects. Equal conditional mutual information at all levels does not identify the tower. The largest overlap Smith exponent gives a sharp synchronization delay. [Proof and model examples](https://github.com/eliottcassidy2000/math/blob/6ce6f673ced5304e4689f481c4368591c0f6a46d/research/absolute-shtuka-markov-seam-persistent-and-truncation-defects.md). No claim that the released source supplies the candidate integral chart.

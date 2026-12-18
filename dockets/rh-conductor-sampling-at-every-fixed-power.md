@@ -1,0 +1,3 @@
+# RH: arbitrary fixed power samples of the integrated conductor
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/a0042bb05d4cb4af9138869d42fd69cf5374fa46/research/integer-valued-triangle-arbitrary-power-sampled-rh-criterion.md). An eventual sign at integer n^m, or even at prime p^m, for any fixed positive exponent m, is equivalent to RH. A sparse sign yields a partial zero-free region; its explicit-formula derivative bound makes the same interpolation cheaper, and finitely many rounds reach 1/2. The n^n schedule is only a conditional obstruction if the rightmost off-line real part is attained. No sampled sign proved unconditionally.

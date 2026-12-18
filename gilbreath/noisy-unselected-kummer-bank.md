@@ -1,0 +1,3 @@
+# Noisy unselected Kummer banks
+
+The nuisance subgroup splits in the rational-prime Kummer model; dropping a nuisance-killing constraint cannot improve the optimal bank length. For two marked cubic coordinates, exactly 384 of 531441 ordered length-four unselected banks correct one wrong report. [Proof and census](https://github.com/eliottcassidy2000/math/blob/c4e226b3d1399e22ddbad221eb08a8f4686e42ec/research/kummer-unselected-noisy-bank-splitting-and-exact-probabilities.md). This is not a result about actual primes in Gilbreath runs.

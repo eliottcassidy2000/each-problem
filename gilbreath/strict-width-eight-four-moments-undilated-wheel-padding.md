@@ -1,0 +1,3 @@
+# Four moments fail with strict signs at width eight
+
+A non-reflected degree-four Prouhet pair fits a common strict Gilbreath sign chamber and gives apices 1871 and 1815. Reflected ideal five-site pairs cannot do this even with ties. The admissible span-150 width-seven seed also extends to every larger width without dilating its old sites, retaining separate marginal histograms and the discrepancy at modulus 15. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c9ec62417bde453706c61f5448249cbb89e3fb67/research/gilbreath-width-eight-strict-four-moments-and-undilated-padding.md). These are templates, not actual prime windows.

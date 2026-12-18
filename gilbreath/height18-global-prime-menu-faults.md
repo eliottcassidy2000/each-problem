@@ -1,0 +1,3 @@
+# Global height-18 exclusion menu
+
+Exactly 14 prime tests, without fixing any preliminary screen. Twelve primes, including 7,11,13, are forced by singleton rivals. With independently repeated tests, k-fold coverage costs exactly 14k. [Proof, witnesses and weighted extension](https://github.com/eliottcassidy2000/math/blob/de501453845f17a9492386751877b05d68f472cd/research/gilbreath-affine-height18-global-prime-menu-faults.md). This is finite verification of a wheel optimum, not an actual-prime result.

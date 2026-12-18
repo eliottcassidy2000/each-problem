@@ -1,0 +1,3 @@
+# Gilbreath finite profile: wheel-compatible switches and outage reliability
+
+[Four-site switch test](https://github.com/eliottcassidy2000/math/blob/6eb6ce276660c464c4a93bafd432b3c995c1a1cf/research/gilbreath-cap42-wheel-compatible-four-site-prouhet-switches.md): two actual wheel-survivor pairs keep base-four colored first moments; these are not consecutive-prime starts. [Reliability comparison](https://github.com/eliottcassidy2000/math/blob/022b218f8e702d09b1b8c278ce915dff4a2bd81f/research/gilbreath-six-chunk-outage-reliability-and-single-flag-crossing.md): exact finite rank counts and one probability crossing with other faults adversarial.

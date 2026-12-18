@@ -1,0 +1,3 @@
+# Gilbreath finite shift-first label price
+
+[Four erasure corners](https://github.com/eliottcassidy2000/math/blob/f29655d2d6e150faefeb44d94dde98ef5d5ce6ac/research/gilbreath-six-chunk-shift-first-banks-all-erasure-corners.md) and [all shift–ceiling breakpoints](https://github.com/eliottcassidy2000/math/blob/2b108fbbfccf4f698d8f4bb5664557875b63a22d/research/gilbreath-six-chunk-complete-frontier-third-label-price.md) now have exact minimum prime-label counts and optimal-bank censuses. This determines the third price on the two-coordinate frontier for 62 fixed words; it is not the full three-coordinate frontier or a proof of the prime wall.

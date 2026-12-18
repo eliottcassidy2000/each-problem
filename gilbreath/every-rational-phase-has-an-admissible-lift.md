@@ -1,0 +1,3 @@
+# Rational phases: exact wheel eligibility and intermediate frontier
+
+Every nonzero rational phase lifts. The least drift is an explicit lcm using at most 31 bad primes. For masks 23/232, the drift≤10^6 frontier has peaks 523272, 127620, 180 at drifts 30, 60, 240. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/572182fe2ac12eb611305b61dd380e9575fba742/research/gilbreath-rational-phase-always-lifts-and-intermediate-frontier.md). Actual-prime Gilbreath remains open.

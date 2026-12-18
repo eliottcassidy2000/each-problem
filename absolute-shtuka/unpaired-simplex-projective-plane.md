@@ -1,0 +1,3 @@
+# Unpaired five-flag gluing is the projective plane
+
+[Proof and all-odd-order design formulation](https://github.com/eliottcassidy2000/math/blob/4e3838d0ff3a74e8b33a9705de6cf0417dc6f13c/research/project-zeros-unpaired-simplex-design-tetrahedron-projective-plane.md). This is an exact optional comparison model for Project Zeros, not a claim about the released arithmetic definitions. The first unpaired five-flag optimum is unique up to marking and its six-point design has no antipodal block pairs. Next test: impose a prescribed global mark on two overlapping designs and look for the minimum common refinement.

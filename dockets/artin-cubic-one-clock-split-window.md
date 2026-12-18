@@ -1,0 +1,3 @@
+# Artin cubic read: one deterministic clock, no enlarged window
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/c6ea55d0ac726c8160347e76dacf74f417115bf5/research/integer-valued-triangle-artin-cubic-one-clock-split-window.md). The triple at times t+s,t−√t,√t extracts the signed cubes from one averaging variable and stays inside the input interval up to the fixed lag. The separate √n drift in the discrete variant also defeats integer-time aliasing. Finite-window bounds depend explicitly on the spectral cutoff and separation. Positivity and divisor location remain separate open conditions.

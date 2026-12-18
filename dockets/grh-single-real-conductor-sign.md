@@ -1,0 +1,3 @@
+# Dirichlet GRH: one sparse lower conductor sign
+
+[Proof and modulus-five replay](https://github.com/eliottcassidy2000/math/blob/44dc6f2db907e6a5b42ddb4c21c6b8aceeb2cd4a/research/integer-valued-triangle-one-sided-dirichlet-grh-conductor.md). Averaging χ and its conjugate preserves every protected pole, with adding multiplicities and strictly negative residues at real zeros. Landau plus the derivative feedback proves one sparse lower sign suffices, with an explicit positive second conductor rail. Summing all nonprincipal characters further gives one integer class-one contrast for every primitive conductor dividing q. The eventual signs are not established unconditionally.

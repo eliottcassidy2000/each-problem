@@ -1,0 +1,3 @@
+# Marked Witt prescribed nonunit targets
+
+[Exact last-plane law](https://github.com/eliottcassidy2000/math/blob/a2d5976bcf77a930523ebcb99f3822b355f47827/research/frobenius-witt-prescribed-nonunit-wedge-source-Smith-law.md): prescribe one nonunit alternating block of valuation a and retain the conditional Smith type of its source. For two dyadic planes, one unit block and one at valuation a have exact mass (45/32)(1-2^(-(a+1)))2^(-6t). At a=2 the residual Smith types (1,1) and (0,2) occur in proportions 1/7 and 6/7, in the same Gram fiber. A local result; the next open step is to compute similarly transparent marked-source strata with two nonunit residual planes while preserving the comparison frame. No global height bound is obtained.

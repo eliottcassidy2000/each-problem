@@ -1,0 +1,3 @@
+# Hardy–Littlewood: microscopic calibrated moment model
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/ce6e7ce4baa97c2d0d7ce553b73d28fa1ebfa010/research/hardy-littlewood-microscopic-discrete-second-moment-frontier.md). A rare high plateau restricted to two adjacent integer heights prices the second-moment-constrained one-hit score up to exponential error. The phase first appears at inverse-cubic order. This is a best-case model envelope. The remaining task is to relate the actual arithmetical score and weighted deficit to calibrated block counts and their distribution, not merely to turn the model maximum into a prime estimate.

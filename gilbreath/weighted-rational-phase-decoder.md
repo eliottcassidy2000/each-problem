@@ -1,0 +1,3 @@
+# Weighted rational-phase reconstruction
+
+A single CRT integer and continued fractions reconstruct a bounded signed ratio under P>2ABF²E, after converting marked supports to residues. An exact three-way partition of the disagreement primes characterizes confusability for any fixed bank. [Proof and worked example](https://github.com/eliottcassidy2000/math/blob/b202da6b201a97ebe3b355123b22ad18e7d0ef41/research/gilbreath-wheel-rational-phase-weighted-crt-decoder.md). This recovers the phase, not raw heights or actual prime-run occurrence.

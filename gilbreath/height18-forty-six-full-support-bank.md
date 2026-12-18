@@ -1,0 +1,3 @@
+# Forty-six full-report primes and a uniform injectivity theorem
+
+Sharp fixed budget 2t+e+2 through 44 total errors measured as 2t+e for full start-set reports. Adaptive sharp for t≤44 with repeatable reads. Every prime above 18000 individually determines the signed drift residue from the marked support, permitting CRT distance bounds without a candidate search. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/94f6110da676428331ad9609218e8c45244dde25/research/gilbreath-full-support-injective-large-prime-forty-six-bank.md). These are properties of the wheel model only.

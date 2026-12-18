@@ -1,0 +1,3 @@
+# Four marked bits for the bounded drift verifier
+
+The winning drift is isolated by four normalized start-membership bits at primes 3917 and 3923. Two full support reports suffice and one cannot suffice in the range through 4096. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/58e3cf689423cff35a0363acd6513f80a347151a/research/gilbreath-height18-two-supports-four-marked-bits.md). Next tests: exact minimum for individual membership bits, and a distance-two bank that tolerates loss of an entire prime. These are not tests of actual consecutive-prime occurrence.

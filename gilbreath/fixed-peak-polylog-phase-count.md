@@ -1,0 +1,3 @@
+# Fixed peak produces polynomial growth in log drift
+
+For any fixed feasible physical peak cutoff, the distinct rational-phase count is asymptotic to an explicit constant times a power of log X. The exponent is the maximum feasible denominator prime-support size, equal to three at peak 18. [Proof](https://github.com/eliottcassidy2000/math/blob/7670d22533f2d0be3271b3de576f6560ac1c875c/research/gilbreath-fixed-peak-polylog-phase-count.md). This is a wheel count, not counting consecutive-prime runs.

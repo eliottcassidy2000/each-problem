@@ -1,0 +1,3 @@
+# Sharp degrees for all polynomial triangle conductors
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/188fa08c3a66bf14490dbf40f60b885e5b917607/research/integer-valued-triangle-sharp-all-prime-power-conductor-degrees.md). A p^e conductor first occurs at p^(e−1)[1+e(p−1)], in every number of variables. The upper and lower bounds are the top and bottom exponents of the same residue product on the p-typical Gauss slope. Prescribing an arbitrary conductor costs the maximum, not the sum, of its prime-power degrees. This settles the polynomial transport problem, not general arithmetic descent.

@@ -1,0 +1,3 @@
+# Intrinsic metric for a grazing visible layer
+
+Normalize the current positive-volume slice by a maximum inscribed simplex. Its shortest dual length then gives matching finite metric bounds and the relative count criterion. [Proof](https://github.com/eliottcassidy2000/math/blob/54da852dc200187ea4af03c2bceb85307f0e57b2/research/gilbreath-grazing-shell-layer-intrinsic-dual-metric.md). This concerns wheel verifiers and geometry, not actual consecutive-prime occurrence.

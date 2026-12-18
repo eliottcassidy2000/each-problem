@@ -1,0 +1,3 @@
+# RH: integrated maximal carry conductor
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/9a0d16bb7c720207c112af688d6e7c4b4e5bafeb/research/integer-valued-triangle-integrated-conductor-rh-criterion.md). RH is equivalent to the eventual integer-degree sign sum_{j<d} log C_j≤d²/2, where C_j is the proved maximal stabilized polynomial carry conductor. The delayed second prime digit supplies a positive margin larger than the absolute integrated zero contribution under RH. Conversely the Mellin transform's first band preserves every off-line zero and Landau excludes eventual positivity. This is an equivalence, not a proof of the sign.

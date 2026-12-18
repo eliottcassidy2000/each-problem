@@ -1,0 +1,3 @@
+# Faulty chord reader: sharp copy threshold
+
+The square-offset reader attached to the chord construction has [an exact leading fault-dependent cost](https://github.com/eliottcassidy2000/math/blob/36799f9dbda41c3d0853af17dcf0f1b0921f931d/research/chord-layer-square-reader-linear-fault-sharp-replication.md). The discrete switch is from one copy of every chosen prime to two at normalized budget 2√2. This is a sensor-bank theorem; it does not imply existence of more Hamilton paths. Next test: whether measurements with different mark dependencies can share a read without sacrificing the two distinct gcd labels in the adversarial collision.

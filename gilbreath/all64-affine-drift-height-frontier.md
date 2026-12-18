@@ -1,0 +1,3 @@
+# Complete all-mask affine wheel frontier
+
+All 64 valid masks give six nondominated points. Outside masks improve the peak-126 drift to 544320000 and the peak-108 drift to 22127616000; the remaining four points stay put. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/c6aa6a0c83644610bc0c792f87e73a4bd4f3a1a0/research/gilbreath-affine-all64-global-drift-height-frontier.md). This is an optimization of admissibility, not an actual-prime proof.

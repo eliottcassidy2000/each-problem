@@ -1,0 +1,3 @@
+# Fixed-parity full-wall repair
+
+[Exact interval predicate and optimal edits](https://github.com/eliottcassidy2000/math/blob/1edf2eda1e8947a9145d1996a75b63de32395f19/research/gilbreath-cap-three-full-wall-minimum-parity-preserving-edits.md), [actual-prime parity census](https://github.com/eliottcassidy2000/math/blob/98f26597ddfb0b0cbc4b20a512a48ad3864e7c19/research/gilbreath-actual-prime-pascal-plateaus-four-million.md), [zero-density universal repair on genuine prime parity with synthetic cap-three heights](https://github.com/eliottcassidy2000/math/blob/121cf61667c6278860212eb3bd4e2fe5d5bb898e/research/gilbreath-prime-parity-universal-zero-density-cap-three-repair.md). The intervention has density zero but is not proved redundant for the true height triangle.

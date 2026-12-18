@@ -1,0 +1,3 @@
+# Luminet's dodecahedral space and tournaments
+
+Binary-icosahedral cell comparisons orient every pair except the forced antipodal matching. Projective sections give a switching class, and the 120→240→480 arrangement counts mark the imaginary direction. The marked mirror comparison is a property of the model, not cosmological evidence. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/a0409bea4ae3f17c4a0f2394e4e14f61c0008e24/research/luminet-dodecahedral-tournament-holonomy-arrangements.md).

@@ -1,0 +1,3 @@
+# Direct Dedekind GRH and signed Artin comparison
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/52b29e99832891ae88fd29391f8cafe449247a8a/research/integer-valued-triangle-dedekind-direct-and-artin-signed-divisor-tests.md). Dedekind GRH for one field has a single integer product inequality on an arbitrary fixed power grid, with no separate rational RH assumption: subtract the smooth principal main term only. For irreducible nontrivial Artin factors, a sparse magnitude test locates the divisor and named signed Bohr means distinguish zeros from poles on the line. These are exact reformulations, not proofs of the conditional signs.

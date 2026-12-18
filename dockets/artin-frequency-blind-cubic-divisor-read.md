@@ -1,0 +1,3 @@
+# Frequency-blind Artin divisor signs
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/96d6a863941698740632680e5f8983a7365522e5/research/integer-valued-triangle-artin-cubic-correlation-and-fault-tolerant-toeplitz.md). After divisor location, the t,t²,t+t²+s cubic response average retains each real signed weight cubed, without named ordinates or an abstract almost periodic extraction. Dyadic Toeplitz positivity is therefore equivalent to nonnegative multiplicities. Isolating a negative atom gives an explicit finite polynomial witness with ℓ¹=1 and size-independent entrywise noise tolerance. This is a readout, not unconditional Artin holomorphy.

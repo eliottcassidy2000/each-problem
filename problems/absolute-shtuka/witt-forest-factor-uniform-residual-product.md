@@ -1,0 +1,5 @@
+# A uniform upper bound for the split residual Witt Euler product
+
+[Exact proof](https://github.com/eliottcassidy2000/math/blob/83e8d0d23d3a3e9aeafce7fd9994f8dafe110a14/research/frobenius-witt-graphic-forest-factor-uniform-euler-upper.md): cyclic endpoint differences turn the critical projected clade zonotope into a graphic zonotope, with lattice count the weighted unrooted forest polynomial. After the projective normalization all genuine clades have a decaying exponential that absorbs this polynomial. At sufficiently large primes each intrinsic factor is at most one, giving a global upper bound dependent on jet count only. This sharpens the earlier polynomial height upper bound for the split toy model; it is not a general absolute-shtuka height theorem. The single-pair family still rules out a positive configuration-independent local lower bound.
+
+Next test: understand whether the arithmetic comparison object has a corresponding genuine clade charge, or whether nonuniform extensions introduce positive exponents missing from the split model.

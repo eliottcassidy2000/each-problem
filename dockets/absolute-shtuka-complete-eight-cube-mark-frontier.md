@@ -1,0 +1,3 @@
+# Absolute shtuka: complete finite eight-cube comparison
+
+[Proof, certificates and replay](https://github.com/eliottcassidy2000/math/blob/27034ee395303d7d3ea35781eb4c991c6c31f061/research/split-witt-eight-cube-complete-frontier-and-one-sided-extension.md). Marks 14–16 permit 22 centers, 17–19 permit 21, 20 permits 20, and ≥21 are impossible. For a fixed first shore, at most c contacts is equivalent to extending b−c opposite holes to an entire b-shore. The one-sided compiler requires 512 residual tests where the previous 14-mark proof used 479,424 paired tests. Scope: mixed syndrome packing in dimension eight. Continue the dimension-d marked-frame problem, not further eight-cube frontier calculations.

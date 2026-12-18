@@ -1,0 +1,3 @@
+# Balanced septenary Fano transport
+
+The order-21 Singer normalizer admits precisely the positive scales at least three, allowing repeated permutations. Small witnesses at 3,4,5 give the full tail. Unrestricted 1 and 2 are not decided. [Proof and integer replay](https://github.com/eliottcassidy2000/math/blob/5a24d6c29418f50290fbbcd25c100048c235313e/research/septenary39-singer-normalizer-all-scales-from-three.md).

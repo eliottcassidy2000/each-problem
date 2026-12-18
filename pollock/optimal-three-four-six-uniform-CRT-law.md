@@ -1,0 +1,3 @@
+# Optimal large-prime-power Pollock slot counts
+
+[Final proof](https://github.com/eliottcassidy2000/math/blob/53c4ebb648995c4ea0922e0f5cd1dca844cac968/research/pollock-four-slot-first-moment-optimal-crt-opposite-pair-repair.md). The optimal exact uniform marginal budgets are 3 for the cubic total, 4 with index sum, and 6 with index sum and squared-index sum. The middle bound isolates a compulsory opposite pair and pays its marginal first; a quadratic-character operator handles the regular part. CRT products retain each physical marginal. This proves optimality for the local law, not the integer Pollock conjectures or a bound on the positive representatives.

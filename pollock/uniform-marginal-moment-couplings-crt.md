@@ -1,0 +1,3 @@
+# CRT couplings for Pollock moment constraints
+
+[Exact proof in math/main](https://github.com/eliottcassidy2000/math/blob/127f6ba560bc8964f4cb7c0b4c7743ae0bf1b998/research/pollock-uniform-marginal-four-six-eight-slot-crt-couplings.md). Four, six and eight marked indices solve the corresponding one-, two- and three-mark congruences with uniform physical marginals over arbitrary powers of sufficiently large primes; all coordinates remain liftable when one is pinned. A periodic bank of density >1−1/k then contains a solution with distinct indices. This does not bound any index in a positive real window.

@@ -1,0 +1,3 @@
+# All first-rung optimizer shapes on the triangular boundary
+
+At shore size R(R+1), every unrestricted optimum is a minimum-cross star bank; all labeled optima have count 2·binom(s,R)·s!/((R+1)!)^R. At s=k(k+1)−2, k≥4, exactly two families occur, with s and s+2 crosses. One opposite singleton cut removes the equality configuration that survives the two-site lower bound. [Proof and counts](https://github.com/eliottcassidy2000/math/blob/d02e3cf6a6a2f3b11cb5901dcc16f859222e063a/research/gilbreath-first-cross-rung-triangular-optimizers-and-label-count.md). The uncovered sizes still need an optimizer classification. This is a finite bank problem, not Gilbreath on the primes.

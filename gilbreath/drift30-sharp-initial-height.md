@@ -1,0 +1,3 @@
+# Sharp initial height at drift 30
+
+At fixed drift 30 the minimum peak initial gap is 523272 over all masks and distinct positive even heights, uniquely achieved at (18,523272,mask 23). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/40dede8d8ebe570be823566234213c7b89c8869d/research/gilbreath-affine-drift30-global-initial-height.md). For variable drift the low-wheel lower bound is 18; only (12,18) and masks 23/232 can attain it. Next test: possible drifts must have all prime divisors dividing the block sum 120, so test the joint 2,3,5 exponent register. Neither this nor the fixed-drift result concerns an actual observed run or settles the left wall.

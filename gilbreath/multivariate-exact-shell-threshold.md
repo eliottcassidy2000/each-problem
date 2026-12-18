@@ -1,0 +1,3 @@
+# Exact shell threshold for general support
+
+Uniform shrinking-shell counts are equivalent to a simultaneous Diophantine lower bound for the vector of logarithm ratios. Dual lattice geometry gives the upper count and a joint rational approximation yields empty shells. [Proof](https://github.com/eliottcassidy2000/math/blob/b9d6a5826feab5c0a3d883e8bcb206a85b9c2e71/research/gilbreath-multivariate-shell-exact-simultaneous-threshold.md). This is not an actual-prime result.

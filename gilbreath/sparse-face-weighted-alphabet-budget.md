@@ -1,0 +1,3 @@
+# Weighted heterogeneous sparse-face reads
+
+Every survivor-set exponent sum must exceed the clean packing exponent, and odd CRT clocks attain the entire feasible polyhedron. Arbitrary slot prices give an exact cheapest-active-tier formula. [Proof](https://github.com/eliottcassidy2000/math/blob/4bd2639de86cf442febd63311cc5630f485a303e/research/gilbreath-sparse-face-weighted-heterogeneous-alphabet-polytope.md). This treats wheel decision reads, not actual prime gaps.

@@ -1,0 +1,3 @@
+# Pollock: retain the reduced dyadic core in the height test
+
+For the common-centre seven-octahedral chart, let Q=(N−6O(c)−O(y))/(4c) and B=c−1. If admissible Q≤(3−ε)B² and its reduced dyadic core is sufficiently large, then seven positive distinct indices exist for that same c,y. Small cores can be checked by enumeration, scaling the original triples and checking the singleton. The normalized first miss in the selected chart has an eventual nonconstant dyadic profile; two-square tetrahedral charts instead have limiting ratio 1. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/26a8f8e7e6ad3528392022a39c12a8bd450087a5/research/pollock-moore-two-three-direction-square-box-height-law.md). Finding a fitting centre and singleton for every N remains open.

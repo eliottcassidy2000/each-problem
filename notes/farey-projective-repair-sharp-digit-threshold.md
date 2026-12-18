@@ -1,0 +1,3 @@
+# Farey projective repair: exact digit budget
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/44d99eb715463d28a3e9071929a0ffa7e2265248/research/first-25-farey-repair-sharp-digit-threshold-1440.md). Depth d can change the optimum content product with unit-weight marks only when at least (p+1)p^(d−1) rays are marked, and exactly one per depth-d direction forces the change at equality. Thus 24 rays can force the fourth binary digit, while the fifth takes 48. At most 25 rays therefore have a 144→1440 repair ratio exactly 5^m, m the least of the six mod-5 occupancies. Weighted support is a separate test: seven rays of unbounded weights can force binary depth five. This is a finite common-frame theorem, not a global Collatz or shtuka result.

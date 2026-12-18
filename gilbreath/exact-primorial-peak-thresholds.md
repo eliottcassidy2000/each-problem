@@ -1,0 +1,3 @@
+# Exact primorial phase thresholds
+
+Eventually the minimum peak permitting k denominator primes equals (P+30)/4 or (P+90)/4 according as P/2 is 1 or 3 mod 4. Fixed weight-four masks instead require P/2+3. [Proof](https://github.com/eliottcassidy2000/math/blob/08db8840d9ca6e6ae5642c988a3b2093b2809c9c/research/gilbreath-exact-primorial-peak-transition-heights.md). It is a statement about the logarithmic phase-count law in the wheel model, not actual prime occurrence.

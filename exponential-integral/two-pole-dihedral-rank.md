@@ -1,0 +1,3 @@
+# Two-pole exponential integral rank and endpoint probe
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/856ec57a1c91aaf8eee814cca7daac17b15de375/research/exponential-integral-laurent-dihedral-fiber-rank.md). For q=x^d+x^(-d), Laurent amplitudes of exponents 0<|k|<d have full rank 2(d−1) on a primitive rotation of a regular fiber, versus d−1 on a reflection. Each critical fiber has rank d−1, and ranks add across distinct fibers. The universal fixed primitive x+x² recognizes ordered nontrivial pairs for d≥3. These are constant algebraic linear relations at nonzero algebraic parameters, not nonlinear algebraic independence.

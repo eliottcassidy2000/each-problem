@@ -1,0 +1,3 @@
+# Sparse-prime Cantor sets of nonfinite slope
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/9e76eb41ed59d1876ef4c6b08a1af85f8215c59c/research/weil-erdos50-full-dimension-explicit-no-finite-slope-set.md). For each real A>2, choose one prime from each [P_j,2P_j] with P_(j+1)=P_j^A. The resulting log-totient centers form a compact set of dimension 1/(A−1). At every center the upper symmetric density is infinite, by a matched prime core and an independent small tail. This supplies a full-dimensional union in every open subinterval of (0,1) in the original ratio coordinate. It may have Lebesgue measure zero. No claim is made about a finite positive derivative at points outside these families, so Erdős 50 remains open.

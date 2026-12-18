@@ -1,0 +1,3 @@
+# Exact harmonic Artin clocks: span and atom count
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/520a828c0361f9c524992e9fd8a8396fcf2696cd/research/integer-valued-triangle-artin-shared-harmonic-exact-notch-span.md). A positive one-port clock killing v through mv requires exactly 2πm/[(m+1)v] span; arbitrary sufficiently fine grids add at most four mesh steps. A cubic clock for consecutive harmonics {0,…,m}v needs exactly ceil(3(m+1)^2/4) atoms. The even series is a cyclic hexagon quotient with explicit translated horizon, the odd series a three-coset clock. Globally optimal continuum horizons at general m are not claimed. Two close notches have exact span 4π/(v+w) for v<w≤3v.

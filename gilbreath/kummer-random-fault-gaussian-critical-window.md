@@ -1,0 +1,3 @@
+# Gaussian fault transition for random auxiliary banks
+
+The critical window is the Gaussian orthant of the minimum witness kernels. In the cubic two-mark case, central success tends to 1/4096. A precise linear subcritical prefactor is also given. [Proof](https://github.com/eliottcassidy2000/math/blob/23e5cf027b48575dd4ae002ef5837a11e60ba439/research/kummer-random-noisy-bank-gaussian-critical-window.md). This counts noisy auxiliary banks, not prime occurrences.

@@ -1,0 +1,3 @@
+# First two-row count-clock collapse
+
+2×3 unit-imbalance matching margins preserve the full ray-level lcm. A 2×4 clock cancels the primitive fourth-root poles: ray lcm 60, exact counting period 30. [Proof](https://github.com/eliottcassidy2000/math/blob/2afa32cbc57810459111a2daf3e2c3162f33f165/research/unit-imbalance-first-two-row-clock-collapse.md). Next test: carry the cancellation to globally balanced unmarked banks. This is not a phase-decoding or cost-period theorem.

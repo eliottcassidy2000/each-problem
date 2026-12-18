@@ -1,0 +1,3 @@
+# Absolute shtuka: compare marked parity shores in one frame
+
+[Proof, witnesses, and executable replay](https://github.com/eliottcassidy2000/math/blob/d50c30b188c5c04c12248022fdb305deccbb2bd4/research/split-witt-eight-cube-coupled-mark-frontier.md). On the eight-cube the exact center maxima for marks 7 through 13 are **26, 26, 25, 24, 24, 24, 23**. Marginal four-mark 13-shores attain joint 4+4; marginal eight-mark 12-shores have joint cap 12, via a single affine coordinate orbit and a residual clique test. Finite model only. Next: at 23 centers the 11+12 split needs a new joint classification, not a product of single-shore counts.

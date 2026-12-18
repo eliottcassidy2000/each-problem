@@ -1,0 +1,3 @@
+# Rectified chart: exact integral jet Smith factors
+
+The same marked input monomial has a precise comparison valuation, equal to the minimum binomial valuation over all pure Hasse orders that cross either physical slot boundary. [Proof and matrix replay](https://github.com/eliottcassidy2000/math/blob/19dc73b8ef3ac30386d12252bc3296a3433c4874/research/witt-integral-hasse-erosion-named-smith-factors.md). The rational, mod-p, and higher-precision tests are distinct. The remaining source test is whether the chosen rectification and named slot marks can be transported integrally to the original simultaneous filtration without losing this coordinate splitting.

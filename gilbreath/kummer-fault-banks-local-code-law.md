@@ -1,0 +1,3 @@
+# Noisy full Kummer recovery
+
+The optimum over auxiliary-prime banks equals the maximum local linear-code length on the socles. In rank two it is D+ceil(D/p). [Proof](https://github.com/eliottcassidy2000/math/blob/dfba0ea53b24510eb7e707e7a890b5b16b09e78d/research/kummer-full-recovery-fault-banks-local-code-law.md). This concerns wheel verifiers and geometry, not actual consecutive-prime occurrence.

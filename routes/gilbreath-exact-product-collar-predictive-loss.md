@@ -1,0 +1,3 @@
+# Gilbreath exit prediction after exact product collars
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/49aa85ba0a2a27639297cf9ce011fc910180a7df/research/gilbreath-product-collars-future-apex-information-lower-bound.md). On the binary and scaled-wheel model, even the old apex, both boundary collars and both exact mandatory products can miss the very next apex. Complete future prediction retains almost all free raw inputs. This gives a negative test for that particular compressed state, not for the finite 21-receipt bank or the true prime-2 wall. Next track: for actual-prime windows keep separate ordered signed collars, chosen residue precision, old apex and guarded-product collision keys.

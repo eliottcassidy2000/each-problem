@@ -1,0 +1,3 @@
+# Two covered shores: sharp first-rung band
+
+For even s≥8 and first cut demand 2s−1, the exact fully covered-shore cost is known at every admissible excess t from ceil(s/3) through s/2. Positive leaf omissions can occur on only one shore, and a parity correction loses one omission at odd t in the upper half of the band. The bound also excludes improvements over the minimum-cross bank through t=s/2+M, leaving a square-root-width interval below t=s. [Proof and constructions](https://github.com/eliottcassidy2000/math/blob/3f783a23e49ba757e20ebcb384ae1794682ec1f4/research/gilbreath-first-cross-rung-covered-shores-sharp-to-half.md). Nothing here forces the leading prime column or rules out cross-isolated optimizers.

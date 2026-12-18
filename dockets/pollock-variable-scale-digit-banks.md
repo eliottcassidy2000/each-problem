@@ -1,0 +1,3 @@
+# Fixed-moment digit banks
+
+15 choices in seven slots with repeats; 13 in eight pairwise distinct slots. Variable-scale concatenation reaches a cube-root height with 7 log₁₅ M or 8 log₁₃ M + O(1) slots. Does not settle a fixed-budget Pollock conjecture. [Proof](https://github.com/eliottcassidy2000/math/blob/42f61a2e34e85bfa843376085c9f025716d2be22/research/pollock-variable-scale-fifteen-digit-bank-and-distinct-thirteen.md).

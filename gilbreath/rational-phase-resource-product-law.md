@@ -1,0 +1,3 @@
+# Rational-phase resource product law
+
+The least scale has independent Bernoulli prime factors in the limiting denominator box. A physical drift budget applies the exact reciprocal-scale tilt. [Proof](https://github.com/eliottcassidy2000/math/blob/42fc908f4bd8e3072b8bd5a50169182e0fd827f8/research/gilbreath-rational-phase-resource-product-law.md). This does not prove the actual-prime Gilbreath wall.

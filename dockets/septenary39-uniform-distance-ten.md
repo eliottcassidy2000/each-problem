@@ -1,0 +1,3 @@
+# Balanced width-39 septenary bank
+
+Any attaining bank has uniform marked relabel distance at least ten. Order-three and order-seven four-run exclusions and an order-four seven-run cover obstruction raise the per-order bounds to (12,10,16,10). [Proof and replay](https://github.com/eliottcassidy2000/math/blob/d01473caf5cd65dc0c88d1d7f5d6328900735ea3/research/septenary39-four-exit-trades-and-order-four-cover.md). Feasibility remains open.

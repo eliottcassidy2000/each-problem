@@ -1,0 +1,3 @@
+# Balanced pair-XOR: exact low-band budgets and all minimizers
+
+For equal even shores of size s, threshold k≤2s−2 requires exactly sk/2 reads. Every optimum has no cross reads and consists of two regular graphs with odd-cut connectivity equal to their degrees. At k=2s−1 cross reads are necessary; the first universal bracket is s²−s/2+2 through s². [Proof](https://github.com/eliottcassidy2000/math/blob/1ef7e14769d04dc2e81ca3121b6b1abf741d2e53/research/gilbreath-balanced-pair-xor-complete-low-band-and-cross-edge-jump.md). This closes the balanced low band, not the higher unresolved gap or the Gilbreath conjecture.

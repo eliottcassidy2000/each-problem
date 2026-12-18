@@ -1,0 +1,3 @@
+# Balanced septenary rainbow width 39
+
+A hypothetical attaining bank has minimum marked distance at least eight among its 168 relabelings. The new order-seven case telescopes each selected orbit interval to two endpoints and excludes any trade with at most three exits. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/01a0debe3ee33909a9c4ca8ab544ee634e0d87f9/research/septenary39-singer-exit-trade-bound.md). No feasibility or sharpness claim.

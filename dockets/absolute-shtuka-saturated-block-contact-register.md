@@ -1,0 +1,3 @@
+# Absolute shtuka: contact gluing across saturated blocks
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/734a3e0b28a519aea7b5dea7aae5f78c18d443b1/research/split-witt-saturated-block-lifts-and-flip-registers.md). A k-bit block lift, k a power of two, has a sharp fiber cap 2^((k−1)d)/k. At saturation the parity quotient is legal and its matching lifts perfectly, even for nonlinear fibers. At each contact an independent affine flip-label distribution is programmable for k≥4 and d≥2. Below saturation, section-by-section defect accounting imports the complete eight-cube frontier and the sharp per-section coefficient 19/11. Scope: finite syndrome comparison; no global arithmetic construction claimed.

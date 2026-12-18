@@ -1,0 +1,3 @@
+# Discrete Artin sign read: nearly inverse-length mismatch
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/bfc94d55b38064ceba06bba171cc7f19cd6a949c/research/integer-valued-triangle-artin-cubic-nearly-inverse-discrete-clock.md). Use drifts n/(log n)^a and n/(log n)^b (a>b>0) with the one-clock cubic split. Nonaliases have bounded unnormalized sums; exact aliases cost O((log N)^a) by applying the first-derivative test directly to phase increments. The normalized error is O((log N)^a/N) on a fixed finite spectrum, with a pure alias attaining the order along a subsequence. This does not settle positivity or location.

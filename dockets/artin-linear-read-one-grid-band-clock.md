@@ -1,0 +1,3 @@
+# Artin cubic clock: frequency radius paid in mesh density
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/59ba09fcaeb900e2937bd36ccdd79c2bbf0ebc19/research/integer-valued-triangle-artin-linear-read-band-clock.md). Uniform positive steps on one fine grid give exp(−cN min(Δ²,1)) mismatch over a named radius-R band, with O((1+R)N) physical addresses and no extra observation time. A very slowly growing mesh density covers every fixed spectrum, and a concentration trim gives O((1+R)√[N log(1/ε)]) reads at additional head error O(ε). The spectral tail and Artin sign remain separate.

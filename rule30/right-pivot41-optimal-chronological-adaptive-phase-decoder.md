@@ -1,0 +1,3 @@
+# Depth-41 right pivot: exact chronological adaptive phase reads
+
+For the period-2^17 right-pivot word, optimal worst-case counts are 17 clean and 18 with a flagged erasure, without repeated offsets. The first read orients the half-period complement; each later read is the first future offset that splits the normalized candidates exactly in half. A complete finite replay checks all truthful and erasure branches. [Proof and code](https://github.com/eliottcassidy2000/math/blob/4546e6d6f5da00bfb2bea5134494649f7fb52660/research/rule30-pivot41-exact-adaptive-phase-budget-and-erasure.md). The new fixed one-erasure upper bound is 36; fixed optimality and one-lie adaptive optimality remain open. This is a right-edge phase observer, not a center-trace theorem.

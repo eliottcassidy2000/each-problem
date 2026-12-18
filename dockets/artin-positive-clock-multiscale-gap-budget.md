@@ -1,0 +1,3 @@
+# Artin readout: simultaneous gap-scale budget
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/0cde797014ea2bb82bda2ce4c2c78d035f30bc01/research/integer-valued-triangle-artin-multiscale-gap-budget.md). A positive clock's marginal obeys a logarithmic Fourier-integral budget controlled by its mean time. Even correlated inputs must satisfy sum_i b_i/δ_i≤πN/2 for dyadic-band log rejections b_i. A single-grid multiscale convolution attains this allocation up to absolute constants, showing a 1/L exponent penalty over L equally prioritized scales. This concerns readout only, after divisor location.

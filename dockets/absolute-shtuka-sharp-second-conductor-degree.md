@@ -1,0 +1,3 @@
+# Absolute shtuka: sharp degree of the second polynomial carry digit
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/11c85865d9feeba7219204021e731af0fe6e4997/research/integer-valued-triangle-sharp-second-conductor-degree.md). The least total degree for stabilized carry order divisible by p² is p(2p−1) for every prime, even allowing several variables and tilted period lattices. In an integral Artin–Hasse chart the first nonintegral term after exact lower-order cancellation locates the threshold, and a two-supported integral functional constructs a matching phase. No sharp claim at p³ or higher.

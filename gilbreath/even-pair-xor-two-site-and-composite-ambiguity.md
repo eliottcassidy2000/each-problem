@@ -1,0 +1,3 @@
+# Even pair-XOR and higher precision
+
+Exact fault budgets for every threshold in the benchmark with a two-site marked shore. At the literal four-site shore and threshold four, the sharp costs are 8, 9, 10 as the other shore has 4, 6, or at least 8 sites. Over composite moduli, the graph and trusted first moment leave a coset of exactly mg/D possible apex residues, where D is a gcd of the two-row component minors. [Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/d891f7c628a4da77e2b029c2ce51a384cfec4818/research/gilbreath-pair-xor-two-site-even-mask-and-composite-ambiguity.md). These are information bounds, not prime frequency or a prime-2 wall certificate.

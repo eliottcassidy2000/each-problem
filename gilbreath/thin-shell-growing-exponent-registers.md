@@ -1,0 +1,3 @@
+# Growing exponent registers
+
+Full residue registers can grow if m^(1+η)=o(ℓT^η); two free exponent anchors allow all other moduli to grow to o(T) without tightening the shell condition. [Proof](https://github.com/eliottcassidy2000/math/blob/42a3d8a58b8fa43750cea98cef1b2ace17a7a024/research/gilbreath-shrinking-shell-growing-exponent-registers.md). The induced bank law is joint and not generally independent prime by prime. This is not a prime-run result.

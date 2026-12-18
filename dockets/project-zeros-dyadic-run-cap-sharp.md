@@ -1,0 +1,3 @@
+# Exact run-cap bound for aligned rounding
+
+The shared-shift dyadic Gram least-eigenvalue infimum at run cap R equals a Robin path transform. Periodic maximal runs separated by a single omission approach equality. No claim of a shared law for distinct actual primes. [Proof](https://github.com/eliottcassidy2000/math/blob/7b20a6d7aca3df5f7306cbfeeafc0c8420cfb0ad/research/dyadic-rounding-sharp-run-cap-robin-bound.md).

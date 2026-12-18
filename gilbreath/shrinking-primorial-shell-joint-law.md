@@ -1,0 +1,3 @@
+# Shrinking widths for the primorial shell law
+
+A power-saving rotation discrepancy extends the joint uniform-depth and simplex law to log-widths ℓ≫T^−η with ℓT^η→∞. Elementary integer separation supplies ℓ log T→∞. [Proof](https://github.com/eliottcassidy2000/math/blob/f7d5fc8270dac0fdcb06f36ed384748ea5c9f734/research/gilbreath-shrinking-primorial-shell-power-saving.md). Fixed support and wheel phases only.

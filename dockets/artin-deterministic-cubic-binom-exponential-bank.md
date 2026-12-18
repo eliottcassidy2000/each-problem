@@ -1,0 +1,3 @@
+# Artin cubic read: deterministic exponential alias rejection
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/7a3bfc0442bbde2bfab16fcc4186a99269c6a3b9/research/integer-valued-triangle-artin-deterministic-cubic-binomial-clock.md). Three product-binomial increments with directions guarded by 1,∛2,∛4 eliminate every exact alias. The cubic norm gives an explicit finite-window separation, optimal in order for this bank. The largest time is N+|s| and the number of physical reads is O(N²), reducible to O(N log(1/ε)) with controlled binomial-tail error. This is a readout after location, not an Artin positivity proof.

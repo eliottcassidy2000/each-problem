@@ -1,0 +1,3 @@
+# Actual-prime ceiling 59 in the depth-six affine family
+
+At length 60 exactly 76 local words pass all wheels; no common marked start survives through the published 4×10^18 range. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/8887a5175269e6a72b757233ff02f0940cf77ecc/research/gilbreath-affine-no-sixty-gaps-through-4e18.md). Small starts separately use consecutive-prime differences. This does not establish attainment or the general wall.

@@ -1,0 +1,3 @@
+# Least all-wheel live affine drift
+
+Depth-six affine mask 23 has an infinite admissible tape at drift 30, proved by a finite prime replay and a uniform quadratic-character bound. [Proof](https://github.com/eliottcassidy2000/math/blob/168f4efe315f824f9dd6b1ee0aae8184e0b1172f/research/gilbreath-depth-six-infinite-admissible-affine-drift.md). The gap cap 100 and the actual-prime left-wall problem are unaffected. Next test: restrict the physical gaps as the depth grows, instead of bounding residue images alone.

@@ -1,0 +1,3 @@
+# Projective triangle bank: exact erasure subspace weights
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/11a6af2489668a7a06ad13aea22e55993accf5c2/research/split-witt-projective-triangle-generalized-erasure-weights.md). The generalized erasure weights are sL−binom(s,2) whenever this is below N²/18 (in particular through s=N/8). Extremizers are exactly the spans of named point flips at line-free supports. Signed Walsh cutoff and incidence force minimum point representatives into one linear frame. First full-bank pure-lie list after the pair window is four; one additional lie yields the N-candidate star. Scope: finite report code; no arithmetic gluing claim.

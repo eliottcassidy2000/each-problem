@@ -1,0 +1,3 @@
+# Twin digit models: averaged mixing and named joint holes
+
+[Almost-all modulus theorem without roughness](https://github.com/eliottcassidy2000/math/blob/0a757d05cf8f3fe76318b06e2cbe919338a3db7d/research/hardy-histogram-mixing-almost-all-moduli-without-roughness.md) for one fixed base. [Exact joint hole at two actual prime radices](https://github.com/eliottcassidy2000/math/blob/65b0fda59731f440818df6ca26888f41bde00b3b7/research/hardy-littlewood-joint-digit-hole-at-two-actual-prime-radices.md) for arbitrarily long words with selectable base. The statements have different quantifiers. Neither controls the prime-weighted remainder of the twin triangle.

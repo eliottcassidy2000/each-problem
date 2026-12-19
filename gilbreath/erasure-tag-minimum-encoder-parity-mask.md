@@ -1,0 +1,3 @@
+# Minimum parity seen by a binary span tag
+
+At width seven with one wrong comparison and one erased fresh second bit, two fresh queries suffice with a binary tag of raw span plus any of parity positions 1–3, or compressed span plus {2,6} or {3,6} (all indices zero-based). Exact minima on the cap-14 necessary wheel. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e0f7c6295effab97682bc9ca006cf43e0c8e735b/research/heraclitus-gilbreath-erasure-span-tag-minimum-parity-mask.md). No uncapped prime-2 wall claim.

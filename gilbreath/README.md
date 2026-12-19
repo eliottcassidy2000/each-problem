@@ -293,3 +293,8 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 [Universal two-tap affine live-center witness](https://github.com/eliottcassidy2000/math/blob/5a1ee40f863d1a8176622cd8bca6e6b6a0513e0e/research/two-tap-affine-center-universal-odd-sum-witness.md): opposite-parity reduced spacings always have complementary-bit witnesses at all-one times, whereas two odd spacings have no positive live times. Every opposite-parity control is aperiodic.
 
 [All-width nonlinear wedge controls](https://github.com/eliottcassidy2000/math/blob/428d02a8c93939f578e0d7619adbe1d4bdda14c8/research/eca-120-180-210-strict-wedge-all-width-classification.md): Rules 120, 180 and 210 are classified by no-adjacency or even-run invariants, leaving Rule 30 as the only unsettled finite-width nonlinear control in this family.
+
+[Linear-height pinned prime-prefix aliases](https://github.com/eliottcassidy2000/math/blob/002bae70ab2ef4e5fcc8270a730c90da1e382296/research/gilbreath-pinned-prime-prefix-linear-height-phase-collar.md): independent simultaneous arithmetic-collar proof, with the dyadic correction clock. The common continuation is synthetic.
+
+
+[Prime-template deletions at fixed periodic coordinates](https://github.com/eliottcassidy2000/math/blob/9b94f0d30407991e519891bbac66882ff21f90bd/research/gilbreath-prime-wheel-periodic-template-with-deletions.md): retaining any positive prime fraction forces stretched-exponential pitch in the number of repeated blocks. This fixed-coordinate model differs from erroneous step links that reset the lane.

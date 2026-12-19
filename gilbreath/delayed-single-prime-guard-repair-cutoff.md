@@ -1,0 +1,3 @@
+# Delayed one-prime repair after a fixed guard expires
+
+At the offset-84 failure, only 11 extends the best phase by 46 cold admissible appends; every other eligible new prime buys exactly four. The same finite prime cutoff also prices the offset-360 and offset-366 branches. The old first hits do not change. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/e2b9733b501bd736faa6e106ef59c64351026f12/research/heraclitus-gilbreath-expired-wheel-single-prime-refinement.md). These templates do not establish any continuation for the actual prime stream starting at 2.

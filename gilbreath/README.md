@@ -281,3 +281,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 [Finite-image Rule 30 check bits do not detect errors](https://github.com/eliottcassidy2000/math/blob/1d3bbbc3e89a6b8799daf3d44fe5c44f17146220/research/rule30-systematic-finite-image-code-minimum-distance-one.md): any prescribed finite output discrepancy lifts to equal-width finite seeds at any depth; width overhead O(t log t). Minimum Hamming distance one.
 
 [Deterministic linear-width error lift](https://github.com/eliottcassidy2000/math/blob/2cf84dca8552a303cffb82ab97a818ca0d5e8f9f/research/rule30-systematic-finite-image-code-minimum-distance-one.md#deterministic-improvement-a-fixed-alternating-background-gives-linear-overhead): a fixed alternating background supplies the inverse guard at every layer, improving the overhead to 7t+2.
+
+[Distance-one persistence bound](https://github.com/eliottcassidy2000/math/blob/709b8c570ae7e40f600748f38650d7a9bd4aaae8/research/rule30-distance-one-times-have-density-at-most-half.md): no Rule 30 pair stays distance one for three consecutive times; in N consecutive times at most floor((N+5)/2) are distance-one hits.

@@ -1,0 +1,3 @@
+# Partial height and layer results
+
+Exact one-prime fractional score in linear work on a built trie. Exact canonical transport statement conditional on the source height axiom; a one-row example blocks optimizer continuity across the source limit lemma. No arithmetic construction is inferred. [Prime trie](https://github.com/eliottcassidy2000/math/blob/1f9c96d838e644da8e871b4607af5f3ee3bd1883/research/heraclitus-source-fractional-layer-prime-tree-two-state-optimum.md) · [Source comparison](https://github.com/eliottcassidy2000/absolute-shtuka/blob/18238a88ef1c1bee3bcf6d22d488a688757b8d82/sources/heraclitus-project-zeros-canonical-height-transport-and-limit-gap.md).

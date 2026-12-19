@@ -4,6 +4,10 @@
 
 Is the least vertex set meeting every maximal clique of order at least two at most n−H(n), where H(n) is the minimum independence number of a triangle-free n-vertex graph? The general and K4-free cases are open here. [Formal statement](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/151.lean).
 
+### Sparse triangle label palettes
+
+[Six- and seven-label selector](https://github.com/eliottcassidy2000/math/blob/ddec42e9cfd9cd22a15270117964132e48f41aa9/research/erdos151-triangle-skeleton-six-seven-color-omitted-profiles.md): a six-label triangle-skeleton coloring with two absent types, or a seven-label coloring with at most sixteen occurring types, proves the safe-set bound. No condition on coloring edges outside triangles.
+
 ## Next proof test
 
 A triangle-free edge selector that hits every maximal clique would suffice in the K4-free case, but a proof that uses only this selector would have to address edge-Ramsey obstructions. Explore clique-avoidance sets directly and modular substitutions.

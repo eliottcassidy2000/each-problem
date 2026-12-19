@@ -84,3 +84,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Sharp single-hub wheel charge degree](https://github.com/eliottcassidy2000/math/blob/45edc5cbe90ec12945b29c896b1d3041ad584fa0/research/tournament-wheel-charge-degree-one-interior-vertex.md): nonzero return changes possible rim size to (p−1)p^(d−1), with a constructive translation-orbit proof.
 
 - [Sharp unbalanced bipartite charge plateau](https://github.com/eliottcassidy2000/math/blob/b213ccfb32d0a5d806eeb60de8618af272b420cc/research/graphic-charge-complete-bipartite-unbalanced-odd-prime-exact.md): a long shore forces a full additive line, leaving a zero-sum-free quotient test on the short shore.
+
+- [Many-apex binary rim charge law](https://github.com/eliottcassidy2000/math/blob/ff381f15f87460696c54b9507aaa434a517e934f/research/graphic-charge-many-apex-rim-binary-sharp.md): the large-rim degree depends on hub count and one hub-connectivity bit. Finite construction only.

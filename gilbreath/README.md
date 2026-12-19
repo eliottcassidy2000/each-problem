@@ -248,3 +248,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Exact signed bias counts without calibration](https://github.com/eliottcassidy2000/math/blob/4a982263e36997bad448379249a69c35de238340/research/gilbreath-uncalibrated-phase-ratio-exact-bias-count.md): first-visible site R allows 1, 2R+1 or 2R+2 biases, with a rank-zero spill test and sharp examples.
 
 - [Exact first runs for exceptional cross-sign calibration](https://github.com/eliottcassidy2000/math/blob/02d038b89df95ddd9a682b57be9ea3e1ce8db47b/research/gilbreath-rank-zero-cross-sign-exact-runs.md): reading site minus rank classifies the infinite rank-zero lift and shows where an all-ones ray is necessary.
+
+- [First threshold and exact one-address root gauge for exceptional sign lifts](https://github.com/eliottcassidy2000/math/blob/a0249c43dd1d0339e828bef311a3baa7afed5200/research/gilbreath-exceptional-cross-sign-collision-exact-log-gauge.md): the denominator-ray branch alone crosses; the root gauge is 1/log(1/t), with both sharp local bounds.

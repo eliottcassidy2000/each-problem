@@ -145,3 +145,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Wild fixed-edge Smith histogram](https://github.com/eliottcassidy2000/math/blob/60a4e666315e5795ba7c785504e28076d874887a/research/wild-fixed-edge-exact-smith-histogram.md): all totally ramified Galois degrees, with a finite trace horizon and exact phase/depth counts. This is local pointwise descent, not a global shtuka comparison.
 
 - [Affine residue matroid for the next digit](https://github.com/eliottcassidy2000/math/blob/9918f1abe37f2f4e1fcad9df4abba0ff38adca08/research/dvr-next-digit-affine-residue-matroid.md): deadline increments give representable ranks, partial increments contract the matroid, and signed circuits determine affine compatibility not visible in the marked minor valuations.
+
+- [Higher pullback relation modules](https://github.com/eliottcassidy2000/math/blob/bdbf959897bb7e616f6ef4c641b4e79a6eef0d39/research/dvr-higher-pullback-obstructions-relation-modules.md): exact compatibility obstructions surviving all proper subbank tests, with a fixed-frame construction independently realizing prescribed finite modules on marked subsets (paying source rank).

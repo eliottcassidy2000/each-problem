@@ -8,3 +8,5 @@
 - [Power-range sharp law](https://github.com/eliottcassidy2000/math/blob/879b5b3a0fff2e0bec191d5ccb666a83f07b8484/research/erdos-powerful-block-local-law-power-range.md): joint empirical total variation O(X^(−1/4+ε)), and the exact local tail holds through Y≤X^(1/2−δ).
 
 - [Log-share and marked prime distribution in large blocks](https://github.com/eliottcassidy2000/math/blob/95d78ed07545816fe77c5f48485f82dc4c93f1a9/research/erdos-powerful-block-tail-allocation-and-prime-tilt.md): uniform simplex allocation, independent overshoot, and half-power tilts at fixed primes.
+
+- [Sharp higher-full local tails and growing residue banks](https://github.com/eliottcassidy2000/math/blob/41e95a9c42fa6118ecd3dacf01cf947466ca79b7/research/erdos-higher-full-block-tail-and-power-range.md): all r≥2, empirical range Y≤X^(r/(r+1)−δ), with exact arithmetic constants.

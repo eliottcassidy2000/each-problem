@@ -449,3 +449,7 @@ A single full bad tape passes cuts 1, 2 and every cut from 1115 through 8192 whi
 ## All 1154-read optima on the five-row threshold panel
 
 Every minimum bank comprises the compulsory cuts 3–1114 and 42 of 1666 eligible extra addresses, with at most 16 chosen from cut 1791 onward. The extras form the bases of a truncated partition matroid; if k eligible extras are late the exact distance is `min(1112,1128−k)`. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/83f9c9a5bc3ba03dcfccd835d8ee681c230407d1/research/gilbreath-all-minimum-threshold-banks-partition-matroid.md).
+
+## Global threshold budget at all distances
+
+Minimum upper-threshold reads: d through 1069, 1071 at distance 1070, and 2d−1070 through the ceiling 1112. All optimum banks are characterized; the 1070 boundary has exactly 47,219,269 optima. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/756be9e7bf583c819428b105a81bcf54e0f54727/research/gilbreath-global-threshold-budget-for-every-distance.md). This is the finite five-row model.

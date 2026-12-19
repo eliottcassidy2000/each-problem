@@ -12,3 +12,5 @@
 - [Sharp higher-full local tails and growing residue banks](https://github.com/eliottcassidy2000/math/blob/41e95a9c42fa6118ecd3dacf01cf947466ca79b7/research/erdos-higher-full-block-tail-and-power-range.md): all r≥2, empirical range Y≤X^(r/(r+1)−δ), with exact arithmetic constants.
 
 - [Growing-width Gaussian conversion law](https://github.com/eliottcassidy2000/math/blob/e2abe13819ebb6a24773624e08344b0b8b4c3261/research/erdos-powerful-block-growing-width-typical-gaussian-seam.md): the exact linear gap below the supremum and the variance constant for uniform CRT and empirical starts.
+
+- [Exact maximum-class probability](https://github.com/eliottcassidy2000/math/blob/c93563b2b5e064503b2d442899701609b2063c6c/research/erdos-growing-width-exact-maximizer-probability.md): sharp endpoint exponential rate and its explicit series constant, including transfer to actual starts at logarithmic widths.

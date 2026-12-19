@@ -420,4 +420,4 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 
 - [Sparse uncolored tail schedule](https://github.com/eliottcassidy2000/math/blob/d31268b716f4425034ec73119f02be9a13478260/research/gilbreath-sparse-uncolored-cones-after-row-fifteen.md): after color row 15, only 2,965 cells require depth above two to reproduce all uniform-depth reference supports through reset at row 81; exactly 30 need depth sixteen. Verified independent schedule replay.
 
-- [Sharp 27-exception wall-only bank](https://github.com/eliottcassidy2000/math/blob/01e5ad19870c3b539127656de18e8a9a15394b16/research/gilbreath-wall-only-27-exceptions-sharp.md): among the 53 prescribed causal upgrades, 27 are compulsory and together sufficient to certify the wall through row 81. This is not a full-row reset certificate.
+- [Sharp 27-exception wall-only bank](https://github.com/eliottcassidy2000/math/blob/8e1caf0cc429f069b911c2134643feba2cad4575/research/gilbreath-wall-only-27-exceptions-sharp.md): the same 27 prescribed upgrades certify all 8,191 later wall cells. Necessity already appears inside the row-81 causal triangle. No full-row reset is asserted for this bank.

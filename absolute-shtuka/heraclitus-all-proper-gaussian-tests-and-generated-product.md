@@ -1,0 +1,3 @@
+# Proper Gaussian probes do not replace generated disjoint product
+
+[Exact result](https://github.com/eliottcassidy2000/math/blob/d98c46ea0b23e36b6054111cd09b6e19512ce7f5/research/heraclitus-all-proper-gaussian-flag-tests-hide-one-full-circuit.md): for every order n≥3 all binary states of each proper Gaussian subfamily are independent, and all its column ranks agree with that law, but the full-support row and the circuit disagree. A block-join product witnesses 2^(−n) at zero for every nontrivial bipartition. Under the actual scalar product hypothesis on disjoint ordinary flags, the finite grade basis does split. Overlapping arithmetic supports and Frobenius gluing remain unproved.

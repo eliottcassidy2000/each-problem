@@ -10,3 +10,5 @@
 - [Log-share and marked prime distribution in large blocks](https://github.com/eliottcassidy2000/math/blob/95d78ed07545816fe77c5f48485f82dc4c93f1a9/research/erdos-powerful-block-tail-allocation-and-prime-tilt.md): uniform simplex allocation, independent overshoot, and half-power tilts at fixed primes.
 
 - [Sharp higher-full local tails and growing residue banks](https://github.com/eliottcassidy2000/math/blob/41e95a9c42fa6118ecd3dacf01cf947466ca79b7/research/erdos-higher-full-block-tail-and-power-range.md): all r≥2, empirical range Y≤X^(r/(r+1)−δ), with exact arithmetic constants.
+
+- [Growing-width Gaussian conversion law](https://github.com/eliottcassidy2000/math/blob/e2abe13819ebb6a24773624e08344b0b8b4c3261/research/erdos-powerful-block-growing-width-typical-gaussian-seam.md): the exact linear gap below the supremum and the variance constant for uniform CRT and empirical starts.

@@ -457,3 +457,7 @@ Minimum upper-threshold reads: d through 1069, 1071 at distance 1070, and 2d−1
 ## Full endpoint values cannot improve the optimal threshold banks
 
 With arbitrary symbol errors scored by Hamming distance, exact endpoint values and true upper-threshold bits give the same singleton census, deadline distance, global minimum-size curve and classified minimum banks. An exact same-suffix bad tape matches every endpoint from 1115 and the actual six-slot state by 1120. [Exact-bitset proof and replay](https://github.com/eliottcassidy2000/math/blob/e6f122479a4ea251b2d8b60fd5b4f6c6e3b0fa70/research/gilbreath-exact-endpoints-same-optimal-threshold-banks.md).
+
+## Exact endpoint beats an upper comparison outside the eligible palette
+
+The bank {29,1985,5803} has upper-threshold distance zero and exact-endpoint distance one; every proper subset has exact distance zero. Only cut 1985 needs the exact read. Its single shallow state carries both endpoint excesses −16 and 0; the zero carry cannot pass the last upper threshold. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0bb2f0091695831cfa0d47d55f438e17812bfc09/research/gilbreath-exact-endpoint-beats-threshold-outside-eligible-palette.md).

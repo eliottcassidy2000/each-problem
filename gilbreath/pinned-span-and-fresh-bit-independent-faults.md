@@ -1,0 +1,3 @@
+# Independent span and fresh-bit faults on pinned cap-14 windows
+
+With trusted endpoints and parity/signs, at most one wrong physical span residue (5, 7), and separate fresh faults, the sharp full-plane cutoffs at widths 5, 6 and 7 are 6, 8 and 12. The two-candidate rule gives the exact transcript-selected read count; a finite multi-cover gives the fixed-bank table. Widths 5–6 match entirely with actual consecutive-prime pairs starting above 53; wider wheel-model bounds are separately scoped. [Full derivation and prime replay](https://github.com/eliottcassidy2000/math/blob/d271052bc126e82ffc61c2cb74d17a9f9525c1c4/research/heraclitus-gilbreath-pinned-noisy-residues-fresh-fault-frontier.md). No conclusion on the anchored prime-2 wall.

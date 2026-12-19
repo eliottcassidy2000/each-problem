@@ -113,3 +113,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Joint cap phase for shared-row reciprocal tests](https://github.com/eliottcassidy2000/math/blob/afd75f5744838e3696b70ebdcfcfbfaf85442341/research/principal-unit-shared-row-joint-cap-scaling.md): explicit scaling function; s extra precision levels reduce excess over the unlimited-bank failure law by order p^(-5s/3).
 
 [Exact large-field corank exponents for fixed-frame DVR lifts](https://github.com/eliottcassidy2000/math/blob/17a4be34ae31b8e410494757938aa9a07b6ed129/research/fixed-frame-dvr-rank-defect-large-q-allocation.md): the residue-rank defect law reduces to sorted slots with prefix quotas; the leading coefficient counts optimal defect profiles. Ordinary DVR gluing only.
+
+[Pure higher-order dependence of ordinary residue lifts](https://github.com/eliottcassidy2000/math/blob/05b98302f3bc2a31cfa62dfb8d363dc4cf4be9be/research/residue-lift-pure-higher-order-dependence-exact-formula.md): every proper subset of tests can be independent while a common diagonal relation determines an exact finite-field joint law and its first excess-failure exponent.

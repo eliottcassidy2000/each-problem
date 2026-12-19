@@ -435,3 +435,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Distance-five report census](https://github.com/eliottcassidy2000/math/blob/90e1fa6a0c97fec711cc9813e61f7229484924a3/research/gilbreath-distance-five-packet-budget-three-report-gap.md): 51,253–51,256 across the fixed packet frontier. Only cuts 13 and 15 remain open; among the 22 four-report cuts at distance three, cut 3362 alone needs six at distance five.
 
 - [Exact all-cut map with five color rows](https://github.com/eliottcassidy2000/math/blob/02d759fe9766bcb84522f5976cf9bc37071f72a1/research/gilbreath-five-row-upper-threshold-all-8192-cuts.md): one upper threshold works at 1,069 cuts, 45–1114 except 204. Late minima are computed only over bad prefixes with a compatible full suffix.
+
+- [Frozen Rule 210 widths for arbitrary run counts](https://github.com/eliottcassidy2000/math/blob/5356c1818aeb6ad6350eb40c0e4fd038985b91a6/research/rule210-frozen-carrier-arbitrary-run-weight-enumerator.md): a dyadic weighted enumerator gives the exact shortest span and minimizer count for every feasible run count. This is a separate Wolfram control lane, not a result for Rule 30.

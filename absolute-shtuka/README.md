@@ -86,3 +86,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Sharp unbalanced bipartite charge plateau](https://github.com/eliottcassidy2000/math/blob/b213ccfb32d0a5d806eeb60de8618af272b420cc/research/graphic-charge-complete-bipartite-unbalanced-odd-prime-exact.md): a long shore forces a full additive line, leaving a zero-sum-free quotient test on the short shore.
 
 - [Many-apex binary rim charge law](https://github.com/eliottcassidy2000/math/blob/ff381f15f87460696c54b9507aaa434a517e934f/research/graphic-charge-many-apex-rim-binary-sharp.md): the large-rim degree depends on hub count and one hub-connectivity bit. Finite construction only.
+
+- [All-width binary many-apex reduction](https://github.com/eliottcassidy2000/math/blob/85d92302b6e6abc8845c196626bcefc0c12c71b8/research/graphic-charge-many-apex-all-widths-connected-subset-invariant.md): three rim regimes reduce exactly to connected hub subset charges, with closed independent-hub and path-hub formulas.

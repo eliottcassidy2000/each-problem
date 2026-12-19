@@ -11,6 +11,11 @@ undefined
 
 - [Exact character coverage of residual Pell clocks](https://github.com/eliottcassidy2000/math/blob/b8c22f546801c9f8a7ff506843afdf7bdb82fb2b/research/collatz-pell-row-peel-exact-translate-coverage.md): four additional rows peel beyond the generic genus cutoff, giving 316 of 3,242 under nondegeneracy. The residual family still keeps 8191 and 17443, and width 86 is not closed.
 
+### Exact first-hit growth (certified basin only)
+
+- [Census comparison](https://github.com/eliottcassidy2000/math/blob/9cb1ba31575b1467c316f4ff8d93d1a7f98a8c46/research/collatz-exact-time-congruence-fibers-compare-full-census.md): arbitrary fixed congruence classes inherit the full census with bounded delay, height factor and multiplicity.
+- [Upper and lower growth certificates](https://github.com/eliottcassidy2000/math/blob/e9a8cd1ae427ec826cd59c54eb37bb009751b425/research/collatz-first-hit-growth-bracket-and-critical-regularity.md): bases 1.33273 and 1.33408. A locally constant or Lipschitz one-sided certificate cannot reach the critical base 4/3. Test a rough weight or a multistep certificate, not a larger finite-level weight at exact 4/3.
+
 ### Automorphism-loop constraints (not a Collatz reduction)
 
 - [Bounded congruence routing](https://github.com/eliottcassidy2000/math/blob/3ea905d46649fe88575b8b17595a9b6e4608d8fa/research/collatz-bounded-profinite-routing-tower-collapse.md): from every fixed source class, all positive targets coprime to 3 are reachable in either time parity within a target-independent bound. A deterministic tower label constant on a congruence class collapses all such targets to one fixed label.

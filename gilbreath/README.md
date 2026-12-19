@@ -349,3 +349,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Minimum prepared pools for fastest noiseless decoding](https://github.com/eliottcassidy2000/math/blob/df296eff93ce6a029fbe012f1a435c4bd854eea9/research/gilbreath-cap-twelve-optimal-fast-noiseless-prepared-pools.md): eleven sites for depth five with known phase, ten sites for depth six with unknown phase, verified across all ten-site pool classes.
 
 - [Joint eleven-site pool and nearest repairs](https://github.com/eliottcassidy2000/math/blob/a1b031d3e766262739e83c770fedd2e79bf5a9da/research/gilbreath-cap-twelve-joint-eleven-site-pool-repairs.md): both fastest noiseless deadlines coexist in eleven sites. Exactly 38 nearest repairs of the named ten-site installation work and none use a common optimal first query.
+
+- [Maximum common raw-query prefix](https://github.com/eliottcassidy2000/math/blob/a6ac64b8f8767806a59258c7dd95412b0d31b81f/research/gilbreath-cap-twelve-maximum-shared-mode-query-prefix.md): 11 prepared sites for one query before mode is revealed, 12 for two or three, and four is impossible even with all 165 sites while keeping both fastest deadlines.

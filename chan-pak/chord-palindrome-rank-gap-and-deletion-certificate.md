@@ -1,0 +1,3 @@
+# Chord-palindrome gap quantiles and deletion budget
+
+For this balanced palindromic family, every rank-distance-r score distribution admits an O(m³r) exact cumulative query. At a given threshold, pruning with at most e deletions can be decided in O(m³+em) integer operations without restricting the threshold scale. A greedy list and disjoint cliques certify the optimum on surviving conflict runs. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/ec424e71f6ec57aef2ee9d86d54ef677788e1456/research/heraclitus-chord-rank-distance-quantiles-budgeted-pruning.md). This concerns robust labels inside one explicit tournament family only; the general Hamilton-path coverage question is unchanged.

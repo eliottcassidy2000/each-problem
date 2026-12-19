@@ -1,0 +1,27 @@
+# Threshold 15: two pure anchors and a shared remainder-1 channel
+
+This tests the actual integer stratum underlying the [fractional-cover example](https://github.com/eliottcassidy2000/math/blob/0bcdbd6aa2253b18f4d628c03b38608647ab3634/research/hardy-erdos935-ramification-hypergraph-fractional-covers.md). Set all discarded cofactors equal to 1. At the three distinct offsets 0,1,2, require values in the menus
+```
+F = x^15 u^20       (nonzero remainder 5 only)
+C = y^15 v^18       (nonzero remainder 3 only)
+M = z^15 w^16       (nonzero remainder 1 only).
+```
+These models exactly represent the positive integers of the stated valuation types: an exponent divisible by 15 is assigned to the high-power base; a nonzero allowed residue starts at 15+s and uses its corresponding squarefree factor once. Over Z_p the local models impose the same allowed valuations; all witnesses below can take a remainder factor to have valuation 0 or 1.
+
+**Unmarked arbitrary-prime law.** Each of the six placements admits a solution in every Z_p, and hence modulo every finite modulus by CRT. For adjacent F,C an actual positive integer solution is nevertheless impossible: F is a fifth power and C is a cube, and [Catalan's theorem](https://webbut.unitbv.ro/index.php/Series_III/article/view/8768) leaves only 8 and 9 as consecutive nontrivial perfect powers. The case where one is 1 does not work either. If F,C are two apart, the anchor equation is a fixed genus-four curve Y³−X⁵=±2 (coprime degrees 3,5 and separable polynomial); this reduction does not classify its integral points with the desired valuation profiles.
+
+**Marked arbitrary finite banks.** Forcing v_p(M)=16 at any finite list of primes is locally and simultaneously possible iff each individual mark passes this exact test. At an odd p and M centered, it always passes. At an odd p and M at an endpoint, it passes iff 2 is a fifth power in Z_p^× when F is the far endpoint, and iff 2 is a cube in Z_p^× when C is the far endpoint. At p=2 it passes iff M is centered. Thus the forbidden endpoint marks cannot be rescued by a second nonzero remainder at M while retaining discard 1 and the two pure anchor menus: they already fail just from positioning the even/deeply divisible term there. This is a local statement, not a classification with nontrivial discarded cofactors.
+
+### Proof of the unmarked local claim
+
+On units the three images are respectively fifth powers, cubes and all units, by Bézout on exponents. At 3 put C=3^15 exactly and at 5 put F=5^15 exactly; the other two positions are units and their exponent restrictions are surjective there. At 2 put the center equal to 2^15 so the remaining two units solve the constraints, since odd powers act bijectively on 2-adic units.
+
+At p≥7, when at most one of 3,5 divides p−1, select a nonzero residue for that anchor in its power subgroup, or any nonzero residue if there is no restriction. If another site is zero, give it value p^15; the other sites are units and their specified power condition lifts by Hensel's lemma. If no site is zero, just lift the residue.
+
+If both divide p−1, write the two pure anchors as t and t+g with g∈{−2,−1,1,2}. Count nonzero t,t+g with t a fifth power and t+g a cube. Expanding the two subgroup indicators, the trivial pair contributes p−2 to 15 times the count. Six cross terms with just one nontrivial character each have modulus at most one. Eight terms with both nontrivial characters each have modulus √p, by the [Gauss–Jacobi identity](https://kconrad.math.uconn.edu/blurbs/gradnumthy/Gauss-Jacobi-sums.pdf#page=4), since the exact orders 3 and 5 are coprime. The lower bound (p−8−8√p)/15 is positive for p≥81. The only smaller eligible primes are 31 and 61. In g order (−2,−1,1,2), valid fifth-power residues t are (1,5,1,25) at 31 and (1,29,32,1) at 61, checked by listing cubes and fifth powers. A zero at M again can be lifted to p^15. All other required powers lift at every p in this case.
+
+### Proof of the marked law
+
+Set M=p^16. At odd p the other sites are units whose anchor positions are offsets ±1,±2 from M. The signs do not matter for odd powers; ±1 is always allowed. A prescribed unit belongs to the power subgroup iff its perturbation by a multiple of p^16 does. Indeed 1+p^16 Z_p is in the cube and fifth-power images, even at p=3 and p=5, by the strong form of Hensel's lemma. This proves necessity as well when merely v_p(M)=16 instead of fixing its exact unit. At 2 with endpoint M deeply even, the other endpoint has valuation exactly one, incompatible with either pure anchor menu. Centered M leaves both anchors odd. CRT combines any finite collection of these local witnesses, which does not force global valuation patterns at untested primes.
+
+The [March normalized integer DP](https://github.com/eliottcassidy2000/math/blob/d2a2deeb37457ec6277de33f0bd48df27598a8b0/04-computation/a000568_int_v2.py), [July cyclic support law](https://github.com/eliottcassidy2000/math/blob/64337c194b3ad7912d9b337941201febe2e15e0e/04-computation/exact_support_triple_sawtooth_codex_S51.py), and [October metagraph lift obstruction](https://github.com/eliottcassidy2000/math/blob/12aa833cda046efd540f9a2f0bf2d05a0aa318df/05-knowledge/results/metagraph_bucket_obstruction_20261023/AUDIT.md) are conceptual controls: retain the unit after removing valuation, keep the site offset rather than just its presence, and do not confuse compatible finite observations with a global lift.

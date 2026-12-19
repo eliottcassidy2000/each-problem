@@ -80,3 +80,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Sharp Petersen sparse charge degrees at all primes](https://github.com/eliottcassidy2000/math/blob/6f4831b8a563e62776a2df06dd614be02a1b1205/research/petersen-sparse-charge-all-characteristics-minor-bound.md): additive degrees 5,3,2,2 at 2,3,5,7 and one otherwise; marked K5 contraction plus exact finite replay. No global descent claim.
 
 - [Exact outerplanar charge reduction](https://github.com/eliottcassidy2000/math/blob/8e31076d03cae1312b93af8d9c30572cc4c71449/research/tournament-outerplanar-charge-exact-boundary-cycle.md): bonds are boundary intervals, with an explicit second bank for interior-only shores. Finite, not global descent.
+
+- [Sharp single-hub wheel charge degree](https://github.com/eliottcassidy2000/math/blob/45edc5cbe90ec12945b29c896b1d3041ad584fa0/research/tournament-wheel-charge-degree-one-interior-vertex.md): nonzero return changes possible rim size to (p−1)p^(d−1), with a constructive translation-orbit proof.

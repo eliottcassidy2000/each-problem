@@ -498,3 +498,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Cap-ten binary cutoff at 47 gaps](https://github.com/eliottcassidy2000/math/blob/acb7d634bddd496bb7bb3165fc59187c35580106/research/gilbreath-cap-ten-sharp-binary-cutoff-47.md).
 - [Sharp 47-prime blocker wheel for the 31-gap pentagon](https://github.com/eliottcassidy2000/math/blob/a77ee6c09138be9b9bd605b53aa5a6c8ddb188d4/research/gilbreath-pentagon-extremizer-sharp-composite-blocker-wheel.md).
 - [Signed one-address wheel rescue](https://github.com/eliottcassidy2000/math/blob/aab060b1a9624ffb82025d5c6d7e0b36cd37e9a8/research/gilbreath-one-missing-fold-address-wheel-rescue.md).
+
+- [Trusted-span four-error adaptive closure](https://github.com/eliottcassidy2000/math/blob/a0fb9b031872b323dd5c63c10a66cc457edecf06/research/gilbreath-frontier-four-error-adaptive-fourteen.md): exact spectrum 0, 2, 5, 9, 14 through four wrong physical reports, impossible at five. Only the exact row needs fourteen. This is a cap-ten inverse/readout result, not actual prime adjacency.

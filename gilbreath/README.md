@@ -347,3 +347,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Eleven parity inputs versus ten raw sites](https://github.com/eliottcassidy2000/math/blob/c8a41e3731cf0e7ba01388d702f10b61b0ac1f61/research/gilbreath-cap-twelve-unconditional-label-cost-and-ten-site-footprint.md): the optimal five-bit label total is eleven even without a fan-in cap; noiseless direct identification needs ten raw coordinates even with phase unknown.
 
 - [Minimum prepared pools for fastest noiseless decoding](https://github.com/eliottcassidy2000/math/blob/df296eff93ce6a029fbe012f1a435c4bd854eea9/research/gilbreath-cap-twelve-optimal-fast-noiseless-prepared-pools.md): eleven sites for depth five with known phase, ten sites for depth six with unknown phase, verified across all ten-site pool classes.
+
+- [Joint eleven-site pool and nearest repairs](https://github.com/eliottcassidy2000/math/blob/a1b031d3e766262739e83c770fedd2e79bf5a9da/research/gilbreath-cap-twelve-joint-eleven-site-pool-repairs.md): both fastest noiseless deadlines coexist in eleven sites. Exactly 38 nearest repairs of the named ten-site installation work and none use a common optimal first query.

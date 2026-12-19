@@ -401,3 +401,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Completed-cut Rule 30 boundary telescope](https://github.com/eliottcassidy2000/math/blob/06be81f12e7f1a3bd80cd29d0ff4913ba97bb0ee/research/rule30-completed-cut-boundary-telescope.md): the completed source census reduces to linearly many marked row bits by the Rule 90 adjoint. The incomplete Lucas cells still require control.
 
 - [Uncontracted integer anchor-gap frontier](https://github.com/eliottcassidy2000/math/blob/7972f36f41625dc1d0eb48cd29c559badcb37381/research/gilbreath-uncontracted-integer-anchor-gap-frontier.md): 137 nondominated budgets, including 16 not exposed at any linear price. Round Euler’s hull up, with five small corrections. Uses supplied colors and no withdrawn contraction.
+
+- [Wall-free deeper Gilbreath supports](https://github.com/eliottcassidy2000/math/blob/fa69f378c6d54ffe44aaca4eebd34a3ea426ae62/research/gilbreath-wall-free-variable-depth-supports.md): 16 literal shared-support levels reduce the measured panel to 10,735 off-wall mod-4 bits, no wall colors, with full binary reset at depth 64. Requires individual source caps.

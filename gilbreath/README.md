@@ -429,3 +429,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Two-erasure XOR packet census](https://github.com/eliottcassidy2000/math/blob/9fa52d2a290b7e2cdedc46585da438a6be00dfca/research/gilbreath-two-erasure-packet-census.md): 31,313–31,337 reports in the fixed per-cut model. Exact on 8,174 cuts; 22 length-four circuit fits, with triangle-free cut 6097 still needing five.
 
 - [Mixed startup erasure minima](https://github.com/eliottcassidy2000/math/blob/ba02fce4b8c7bcc02b84be5135962f84b9fa0327/research/gilbreath-startup-mixed-erasure-menu-exact.md): with nine fixed supplied off-wall rows, the nine-item startup menu has exact costs 4, 6, 8 for zero, one, two flagged losses across prime sites or extra color bits; three losses are impossible in the menu.
+
+- [Seven raw startup bits are sharp](https://github.com/eliottcassidy2000/math/blob/6ec814f321f8acb111381fd789c53c60f0554dd7/research/gilbreath-eight-row-seven-color-bits-global-menu-minimum.md): under the simultaneous loss of one of the five prime sites and one extra color bit, 18 witness masks rule out six bits even when none of the original positions is kept fixed.

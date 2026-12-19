@@ -41,3 +41,5 @@
 - [Step-uniform singleton transfer and sparse progression packing](https://github.com/eliottcassidy2000/math/blob/566ee99457f0d0cba084cbcc104f2f28ad435531/research/erdos935-step-uniform-singleton-fractional-packing.md): on the announced height theorem, retain the same singleton exponent at arbitrary steps with explicit h^(5/3) loss.
 
 - [Prime-truncated Dickman simplex and exact cutoff knots](https://github.com/eliottcassidy2000/math/blob/0935ac20c2e3c8d7d7bfbffaef56184ea7211e4e/research/erdos367-935-prime-truncated-dickman-simplex.md): fixed sitewise window with cutoff Y=X^θ and threshold T=X^a. Exact leading factor and independent Pareto overshoot, transferring when a+θ<1. The kth-order departure at the first knot does not bound untruncated maxima.
+
+- [All ordered-path cutoff interactions](https://github.com/eliottcassidy2000/math/blob/b5232a627906b402c469332df1fdc2e10dbb5f26/research/erdos-powerful-path-all-cap-interactions.md): exact all-subset Taylor coefficients from independent order-statistic ratios. Limiting cover-face density only; the pointwise upper bounds remain separate.

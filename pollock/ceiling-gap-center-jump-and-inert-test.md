@@ -1,0 +1,3 @@
+# Center jump and inert norm obstruction
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/07242e891cabbf55fbfbf605a974a8606575e75d/research/pollock-ceiling-gap-center-jump.md): for the fixed near-ceiling forbidden family, any within-chart repair must increase the center by order at least a^(1/3). Even the first center meeting the full same-parity arithmetic test can fail: infinite separate tetrahedral and octahedral families force Q/4≡11 mod 121. Gauss also exhibits a represented norm for which the first tested center fails the orientation cut. This leaves unrestricted representation open. Next test: can two or more consecutive arithmetic candidate centers fail systematically for a shared target?

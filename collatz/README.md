@@ -10,3 +10,9 @@ undefined
 
 
 - [Exact character coverage of residual Pell clocks](https://github.com/eliottcassidy2000/math/blob/b8c22f546801c9f8a7ff506843afdf7bdb82fb2b/research/collatz-pell-row-peel-exact-translate-coverage.md): four additional rows peel beyond the generic genus cutoff, giving 316 of 3,242 under nondegeneracy. The residual family still keeps 8191 and 17443, and width 86 is not closed.
+
+### Automorphism-loop constraints (not a Collatz reduction)
+
+- [One split phase propagates](https://github.com/eliottcassidy2000/math/blob/a88ce1f01a4aa883b2437f3b14eb52579bb185f8/research/automorphism-loop-one-split-phase-twisted-kernel.md): constant complete stable factor and exact shear–automorphism update on the killed group.
+- [Primewise center budget](https://github.com/eliottcassidy2000/math/blob/dec251162b7c33e5a7197c7b188312d972491faf/research/automorphism-loop-primewise-twisted-center-budget.md): for nontrivial shear source D, some center exponent in a nonconstant split loop must exceed |D|.
+- [Cyclic-only shared source for abelian return](https://github.com/eliottcassidy2000/math/blob/7dcb0e5a2ec1f36265a8192a2ef9e7ee64ff1df0/research/automorphism-loop-abelian-phase-shear-source-must-be-cyclic.md): noncyclic D and D=C₂ exclude every abelian phase of the nonconstant twisted 2-kernel recurrence.

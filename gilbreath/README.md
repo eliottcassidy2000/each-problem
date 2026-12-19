@@ -375,3 +375,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Rule 126 inner and outer collar amplitudes](https://github.com/eliottcassidy2000/math/blob/eca0539da2fca9b26410e2ace0083ed68db25610/research/rule126-inner-outer-collar-amplitudes-strict-phase-order.md): after normalizing the dyadic prefactors, the inner opening exceeds the outer closing at every non-dyadic phase. The strict inequality survives Laplace smoothing at every phase.
 
 - [Uniform Rule 126 contact mantissa](https://github.com/eliottcassidy2000/math/blob/9fa5c718af83020a1a42c0fdc0959b5766843bd7/research/rule126-uniform-two-sided-touchdown-mantissa.md): left and right logarithmic departures share the same reflected mantissa at arbitrary scales, with limiting right/left ratio ρ−1.
+
+- [Sharp Rule 126 contact-correction range](https://github.com/eliottcassidy2000/math/blob/de261d00da5c31b39e8f8ccebe3a8a5084c6e6df/research/rule126-sharp-logarithmic-contact-correction-range.md): the first logarithmic correction ranges from 0.711552… at mantissa 21/32 to 1.171164… at dyadic mantissas. The extrema are exact algebraic numbers.

@@ -473,3 +473,5 @@ With 29–44 true gaps prescribed, 2124, 2125 and 2762 are the only individually
 ## Exact row-73 XOR noise budget at every distance
 
 The finite five-dimensional splice reduction gives minimum report count `sum(i=0..4,ceil(d/2^i)) + 1[d=3,4,5,6]` for all positive distances. Exact constructions use the seven published physical cells; the six-cell question remains open. [Proof and matrix replay](https://github.com/eliottcassidy2000/math/blob/61b47a9dbc8e240cc1f8e50014b5cd0c25398303/research/gilbreath-row73-all-noisy-report-distances.md).
+
+[Six-hole outer action and minimum mark repairs](https://github.com/eliottcassidy2000/math/blob/a0c054d210734185cf316254124731ab1c38984f/research/gilbreath-six-wheel-holes-s6-incidence-and-unpaid-replay.md): the actual zero-payment branch goes 2→6→11 holes and then both directions charge. The middle step is a straddling duad against a divisor matching. The lift's matching reads hide five directions; exactly 1,512 five-duad banks repair them integrally. This is not a global bound on unpaid branches.

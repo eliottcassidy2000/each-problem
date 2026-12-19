@@ -345,3 +345,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Sharp asymptotic parity reports](https://github.com/eliottcassidy2000/math/blob/1aa7ec4489524266811a07de9eb3e2c0b6183d2b/research/gilbreath-cap-twelve-simplex-sharp-asymptotic-parity-rates.md): an 11-site five-bit simplex label gives optimal rates 31/16 and 63/32 (known and unknown phase), with eventual exact additivity periods 16 and 32.
 
 - [Eleven parity inputs versus ten raw sites](https://github.com/eliottcassidy2000/math/blob/c8a41e3731cf0e7ba01388d702f10b61b0ac1f61/research/gilbreath-cap-twelve-unconditional-label-cost-and-ten-site-footprint.md): the optimal five-bit label total is eleven even without a fan-in cap; noiseless direct identification needs ten raw coordinates even with phase unknown.
+
+- [Minimum prepared pools for fastest noiseless decoding](https://github.com/eliottcassidy2000/math/blob/df296eff93ce6a029fbe012f1a435c4bd854eea9/research/gilbreath-cap-twelve-optimal-fast-noiseless-prepared-pools.md): eleven sites for depth five with known phase, ten sites for depth six with unknown phase, verified across all ten-site pool classes.

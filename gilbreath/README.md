@@ -267,3 +267,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 [Stride-two ordinary Gilbreath collision law](https://github.com/eliottcassidy2000/math/blob/2254d44e66766f51ce816f9de3020ac28540d388/research/rule30-stride-two-gilbreath-collision-fibonacci.md): a complement discrepancy becomes OR of neighboring differences, leaving two independent no-adjacent-zero tracks. Exact Fibonacci count and sharp base φ/2 for second-row reconstruction.
 
 [Stride-four through seven collision entropies](https://github.com/eliottcassidy2000/math/blob/93fbd81458045fd064e0c99a5b0e0e791fdb88d1/research/rule30-stride-four-through-seven-collision-entropy.md): exact 3/5 renewal plateau at the tested odd strides; different degree-eight polynomial at four, rigorous bound at six. Random-row collisions only.
+
+[Stride nine breaks the apparent odd plateau](https://github.com/eliottcassidy2000/math/blob/c5d5c593263b3d6e223f6a2a13aa6b13a4e9c568/research/rule30-stride-four-through-seven-collision-entropy.md#update-stride-nine-breaks-the-odd-stride-pattern): the merge branch keeps the exact 3/5 renewal rate, but the complement branch overtakes it.

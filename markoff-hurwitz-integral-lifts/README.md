@@ -11,3 +11,5 @@ Open in this track: general comparison across nonunit valuation strata and the c
 - [Exact two-scale wild mixed normal form](https://github.com/eliottcassidy2000/math/blob/a9c8189532f804864e50c7774ae222beef68627c/research/markoff-hurwitz-critical-wild-mixed-two-scale-normal-form.md): the singular marked ball contains a deep branch with free critical value, a square and a delayed split plane. A regular sibling can lift while the deep branch fails.
 
 - [All-depth law for every activated critical value](https://github.com/eliottcassidy2000/math/blob/20682202a8248f1bff794d717f8fb5da6c1a3d53/research/markoff-hurwitz-wild-activated-critical-values-all-depths.md): square class survives on one valuation parity and a one-digit scale shift reverses that parity. Exact finite recursion, directly checked through modulus 27.
+
+- [Actual dyadic triangular normal form](https://github.com/eliottcassidy2000/math/blob/54f838f2e3233270afdb8bd12659e2bf2553a5b1/research/markoff-hurwitz-actual-dyadic-square-product-chart.md): a parity-split chart realizes the 1/5/3 mod 8 gate, with a nontrivial square-unit factor at m=2. Checked through modulus 512.

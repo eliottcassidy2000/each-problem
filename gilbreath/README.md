@@ -437,3 +437,7 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Exact all-cut map with five color rows](https://github.com/eliottcassidy2000/math/blob/02d759fe9766bcb84522f5976cf9bc37071f72a1/research/gilbreath-five-row-upper-threshold-all-8192-cuts.md): one upper threshold works at 1,069 cuts, 45–1114 except 204. Late minima are computed only over bad prefixes with a compatible full suffix.
 
 - [Frozen Rule 210 widths for arbitrary run counts](https://github.com/eliottcassidy2000/math/blob/5356c1818aeb6ad6350eb40c0e4fd038985b91a6/research/rule210-frozen-carrier-arbitrary-run-weight-enumerator.md): a dyadic weighted enumerator gives the exact shortest span and minimizer count for every feasible run count. This is a separate Wolfram control lane, not a result for Rule 30.
+
+## Disjoint paired thresholds improve the exact noisy deadline
+
+For the finite five-row cap-36 model the largest worst-case report distance using distinct physical cuts by deadline D is `max(0,D−44)` through cut 1152. A bad tape agreeing at cut 44 supplies the upper bound; disjoint pairs of individually inconclusive cuts supply all 39 extra disagreements after the successful singleton menu ends. At cut 204 distance 160 needs 161 reads. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/fc3f539fcd8ea8e7a970422b7ee0a6bfcc1ee6dd/research/gilbreath-threshold-disjoint-pair-deadlines.md). Baseline colors remain exact; this is not the infinite wall.

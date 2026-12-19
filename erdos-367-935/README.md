@@ -6,3 +6,5 @@
 - [Sharp local distribution and block tail](https://github.com/eliottcassidy2000/math/blob/e8d8b9e37c578179e301e42943b838460061c0b9/research/erdos-367-935-local-powerful-block-tail-law.md): exact Euler constants and an unconditional asymptotic for growing logarithmic thresholds.
 
 - [Power-range sharp law](https://github.com/eliottcassidy2000/math/blob/879b5b3a0fff2e0bec191d5ccb666a83f07b8484/research/erdos-powerful-block-local-law-power-range.md): joint empirical total variation O(X^(−1/4+ε)), and the exact local tail holds through Y≤X^(1/2−δ).
+
+- [Log-share and marked prime distribution in large blocks](https://github.com/eliottcassidy2000/math/blob/95d78ed07545816fe77c5f48485f82dc4c93f1a9/research/erdos-powerful-block-tail-allocation-and-prime-tilt.md): uniform simplex allocation, independent overshoot, and half-power tilts at fixed primes.

@@ -1,0 +1,3 @@
+# Exact-height split-prime packets
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ad5e57ee3333d303d5bb5567c6992a6733f2dfc1/research/pollock-split-prime-hexagonal-positivity-49-91.md): for the split-center quartet, represented Q<27a² gives positive indices if 49|Q or 91|Q. Both transfers preserve the tetrahedral and octahedral sums exactly. The mixed condition includes Q=27a²; repeated 7 alone does not. At Q=4a² the exact distinct nonzero count is half of the product of split-prime exponent factors minus one-half. Scope: one quartet chart, not global additive coverage. Next test: quantify contiguous height coverage after combining these packet families with the marked singleton.

@@ -6,3 +6,5 @@
 - [Norm-coset conditioned density](https://github.com/eliottcassidy2000/math/blob/76d0914cbf8eaa621c59938e75a8fbb60fe8933a/research/cubic-different-cube-density-conditioned-on-norm-cosets.md) gives bounds on cube roots of the different and explicit tame cyclic discriminant gates. This is a consequence of source means, not an exact density result.
 
 - [Full unramified unit bank](https://github.com/eliottcassidy2000/math/blob/fcf6f9167163b0a29704b56d2197f5d3393f6245/research/cubic-three-torsion-full-unit-bank-one-third-distance.md): a product generating function puts all marked nonzero weights near one third of the bank, in the fixed-bank order of limits.
+
+- [Empirical dual register](https://github.com/eliottcassidy2000/math/blob/dd39e095408cae59a48baf1e265b1ad6d21651dc/research/cubic-three-torsion-dual-register-empirical-law.md): named Hamming weights reconstruct projective functionals; Parseval gives a rank-free mean total-variation bound.

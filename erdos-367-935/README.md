@@ -18,3 +18,5 @@
 - [Sharp minimum-conversion probability](https://github.com/eliottcassidy2000/math/blob/e9daf4cdf6db14e5cbc11924ab3d57e358f35f45/research/erdos-growing-width-exact-minimum-rare-prime-square-law.md): the k/log k correction vanishes by cancellation, and the attained minimum lies below the ordinary lower tail endpoint.
 
 - [Conditional ABC witness sharpening](https://github.com/eliottcassidy2000/math/blob/7ae2cbfceadbf81353875388a69fc4d59a93a434/research/erdos-367-935-abc-stencil-exact-height-budget.md): source-level assumption audit, exact two-side height, and primitive-stencil optimality.
+
+- [Fixed extra-site stencil optimum](https://github.com/eliottcassidy2000/math/blob/0fff906a2aa2a0d296c78da09fec522c1f31c416/research/erdos-abc-stencil-fixed-extra-sites-hermite-optimum.md): eventual uniqueness for every fixed s, and an explicit Hermite-moment weight constant. This is a conditional witness refinement.

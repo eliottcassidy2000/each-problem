@@ -399,3 +399,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Moving-cut Rule 30 Fibonacci kernel](https://github.com/eliottcassidy2000/math/blob/a47b23aa7e64b665b48b1f2cf064a0f6c3231a40/research/rule30-moving-center-cuts-fibonacci-residue-kernel.md): summing center shifts gives a spatial mod-3 stencil on completed source cells and a named truncated Lucas read on the boundary. The aggregate is exact; interior nonvanishing remains open.
 
 - [Completed-cut Rule 30 boundary telescope](https://github.com/eliottcassidy2000/math/blob/06be81f12e7f1a3bd80cd29d0ff4913ba97bb0ee/research/rule30-completed-cut-boundary-telescope.md): the completed source census reduces to linearly many marked row bits by the Rule 90 adjoint. The incomplete Lucas cells still require control.
+
+- [Uncontracted integer anchor-gap frontier](https://github.com/eliottcassidy2000/math/blob/7972f36f41625dc1d0eb48cd29c559badcb37381/research/gilbreath-uncontracted-integer-anchor-gap-frontier.md): 137 nondominated budgets, including 16 not exposed at any linear price. Round Euler’s hull up, with five small corrections. Uses supplied colors and no withdrawn contraction.

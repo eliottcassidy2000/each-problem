@@ -336,3 +336,6 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Sharp adaptive residue budgets](https://github.com/eliottcassidy2000/math/blob/15574153fa48b82cc5e763354e52e25a074228f8/research/gilbreath-cap-twelve-optimal-adaptive-nine-ten.md): one wrong residue costs exactly nine adaptive reads with known phase, ten with unknown phase even for shape-only output. Both use a minimum thirty-site prepared pool.
 
 - [Unannounced either/or residue noise](https://github.com/eliottcassidy2000/math/blob/e5542a9126fb4060c78d4fe49fa0bccd6c300b56/research/gilbreath-cap-twelve-unannounced-noise-separate-deadlines.md): in the named 30-site pool, sharp wrong-bit/erasure deadlines are (9,8) with known phase and (10,9) with unknown phase when keeping the wrong-bit deadline optimal. Not a simultaneous mixed-fault claim.
+
+
+- [Sharp parity augmentation](https://github.com/eliottcassidy2000/math/blob/7b1f33898d5a5343819bea933b2f8fb5a87a2270/research/gilbreath-cap-twelve-sharp-parity-augmentation.md): at distance D=4 through 24, D−3 separately reported parity checks are optimal, with an exact total fan-in and matching maximum fan-in at the minimum number of checks.

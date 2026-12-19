@@ -141,3 +141,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Prime-degree wild rank-two defect](https://github.com/eliottcassidy2000/math/blob/6e733df161db36086fcd39b54965b271aa301b26/research/prime-degree-wild-projective-descent-break-sharp-tree-defect.md): the stable vertices are the break-depth tube around the subdivided base tree; the exact worst overhead is lower break plus floor(p/2).
 
 [Zero Smith ranks in minimizing ramified phases](https://github.com/eliottcassidy2000/math/blob/43acaf7ef4d7a0556c363f6cfaf1c530595b9600/research/totally-ramified-phase-zero-rank-and-different-overhead.md): at least ceil(r/e) zero exponents at any optimal determinant phase in the totally ramified model, giving the rank-dependent different bound.
+
+- [Wild fixed-edge Smith histogram](https://github.com/eliottcassidy2000/math/blob/60a4e666315e5795ba7c785504e28076d874887a/research/wild-fixed-edge-exact-smith-histogram.md): all totally ramified Galois degrees, with a finite trace horizon and exact phase/depth counts. This is local pointwise descent, not a global shtuka comparison.

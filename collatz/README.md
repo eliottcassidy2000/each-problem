@@ -13,6 +13,9 @@ undefined
 
 ### Automorphism-loop constraints (not a Collatz reduction)
 
+- [Bounded congruence routing](https://github.com/eliottcassidy2000/math/blob/3ea905d46649fe88575b8b17595a9b6e4608d8fa/research/collatz-bounded-profinite-routing-tower-collapse.md): from every fixed source class, all positive targets coprime to 3 are reachable in either time parity within a target-independent bound. A deterministic tower label constant on a congruence class collapses all such targets to one fixed label.
+- [Truth-table rigidity transfer test](https://github.com/eliottcassidy2000/math/blob/f88781ea1394bd17ff11ad74993c7279b3c97ef9/research/tt-rigidity-effective-boolean-windows-and-tower-extension-obstruction.md): exact Boolean windows allow every finite group action, but a nontrivial window action cannot extend to the full rigid order. This tests extension, not Collatz descent.
+
 - [One split phase propagates](https://github.com/eliottcassidy2000/math/blob/a88ce1f01a4aa883b2437f3b14eb52579bb185f8/research/automorphism-loop-one-split-phase-twisted-kernel.md): constant complete stable factor and exact shear–automorphism update on the killed group.
 - [Primewise center budget](https://github.com/eliottcassidy2000/math/blob/dec251162b7c33e5a7197c7b188312d972491faf/research/automorphism-loop-primewise-twisted-center-budget.md): for nontrivial shear source D, some center exponent in a nonconstant split loop must exceed |D|.
 - [Cyclic-only shared source for abelian return](https://github.com/eliottcassidy2000/math/blob/7dcb0e5a2ec1f36265a8192a2ef9e7ee64ff1df0/research/automorphism-loop-abelian-phase-shear-source-must-be-cyclic.md): noncyclic D and D=C₂ exclude every abelian phase of the nonconstant twisted 2-kernel recurrence.

@@ -351,3 +351,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Joint eleven-site pool and nearest repairs](https://github.com/eliottcassidy2000/math/blob/a1b031d3e766262739e83c770fedd2e79bf5a9da/research/gilbreath-cap-twelve-joint-eleven-site-pool-repairs.md): both fastest noiseless deadlines coexist in eleven sites. Exactly 38 nearest repairs of the named ten-site installation work and none use a common optimal first query.
 
 - [Maximum common raw-query prefix](https://github.com/eliottcassidy2000/math/blob/a6ac64b8f8767806a59258c7dd95412b0d31b81f/research/gilbreath-cap-twelve-maximum-shared-mode-query-prefix.md): 11 prepared sites for one query before mode is revealed, 12 for two or three, and four is impossible even with all 165 sites while keeping both fastest deadlines.
+
+- [Rule 126 exact-lag parser](https://github.com/eliottcassidy2000/math/blob/300fd6287f305382710372b8340c42522c07a01c/research/rule126-odd-lag-power-three-parser-and-moments.md): stable odd-lag counts are powers of three with an exact three-state reader and dyadic moment recursion. This is a separate Rule 126 result, not a Rule 30 or prime conjecture claim.

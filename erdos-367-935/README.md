@@ -20,3 +20,4 @@
 - [Conditional ABC witness sharpening](https://github.com/eliottcassidy2000/math/blob/7ae2cbfceadbf81353875388a69fc4d59a93a434/research/erdos-367-935-abc-stencil-exact-height-budget.md): source-level assumption audit, exact two-side height, and primitive-stencil optimality.
 
 - [Fixed extra-site stencil optimum](https://github.com/eliottcassidy2000/math/blob/0fff906a2aa2a0d296c78da09fec522c1f31c416/research/erdos-abc-stencil-fixed-extra-sites-hermite-optimum.md): eventual uniqueness for every fixed s, and an explicit Hermite-moment weight constant. This is a conditional witness refinement.
+- [Global higher-full remainder and its secondary tail](https://github.com/eliottcassidy2000/math/blob/d73455f21c7fbb35f7e405a24b9b65f16d80e7bf/research/erdos-higher-full-remainder-second-layer-tail.md): total variation after the first block exceedance, another exact tail with power −1/r and log power k(r−1)−1, and an exact second tilt retaining each residue channel.

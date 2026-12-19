@@ -269,3 +269,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 [Stride-four through seven collision entropies](https://github.com/eliottcassidy2000/math/blob/93fbd81458045fd064e0c99a5b0e0e791fdb88d1/research/rule30-stride-four-through-seven-collision-entropy.md): exact 3/5 renewal plateau at the tested odd strides; different degree-eight polynomial at four, rigorous bound at six. Random-row collisions only.
 
 [Stride nine breaks the apparent odd plateau](https://github.com/eliottcassidy2000/math/blob/c5d5c593263b3d6e223f6a2a13aa6b13a4e9c568/research/rule30-stride-four-through-seven-collision-entropy.md#update-stride-nine-breaks-the-odd-stride-pattern): the merge branch keeps the exact 3/5 renewal rate, but the complement branch overtakes it.
+
+[Delayed complement merges through ring size 23](https://github.com/eliottcassidy2000/math/blob/42e6e33c7c67135937851a805749844930b8d1ac/research/rule30-delayed-complement-mergers-periodic-rings-through-23.md): an exact functional-graph census gives sharp first merger 4208 at spatial period 23. New finite periodic merge orbits do not imply growth of the dominant merge entropy.

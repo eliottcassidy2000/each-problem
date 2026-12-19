@@ -494,3 +494,7 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Near-halving marked origin](https://github.com/eliottcassidy2000/math/blob/4d6732faa208325c9d09459cc03c468bdffd91f9/research/gilbreath-near-halving-crease-defect-and-marked-origin.md).
 - [One missing inverse-fold address](https://github.com/eliottcassidy2000/math/blob/11090ad5707897134d33846a5dbe8b9f99d29446/research/gilbreath-fold-single-missing-address-sharp-span.md).
 - [Disjoint actual-prime Hankel witnesses](https://github.com/eliottcassidy2000/math/blob/ba7b71f908937855e71e16401fb56af39410674d/research/gilbreath-many-disjoint-prime-exits-and-robust-hankel-rank.md).
+
+- [Cap-ten binary cutoff at 47 gaps](https://github.com/eliottcassidy2000/math/blob/acb7d634bddd496bb7bb3165fc59187c35580106/research/gilbreath-cap-ten-sharp-binary-cutoff-47.md).
+- [Sharp 47-prime blocker wheel for the 31-gap pentagon](https://github.com/eliottcassidy2000/math/blob/a77ee6c09138be9b9bd605b53aa5a6c8ddb188d4/research/gilbreath-pentagon-extremizer-sharp-composite-blocker-wheel.md).
+- [Signed one-address wheel rescue](https://github.com/eliottcassidy2000/math/blob/aab060b1a9624ffb82025d5c6d7e0b36cd37e9a8/research/gilbreath-one-missing-fold-address-wheel-rescue.md).

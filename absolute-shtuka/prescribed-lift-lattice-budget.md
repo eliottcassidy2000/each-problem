@@ -1,0 +1,3 @@
+# Exact retention cost for proposed integral lifts
+
+Inside each named atom pay the saturation length of the fixed projected columns. Over one DVR, a finite menu admits a nested optimal selection using Smith valuation pivots. Over ℤ the nested conclusion fails even in rank two. [Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/0f68afab478c104d24640130697a0338fe9afab1/research/heraclitus-absolute-shtuka-prescribed-flag-lifts-nested-smith-budget.md). Scope: ordinary flagged lattices, not Frobenius gluing.

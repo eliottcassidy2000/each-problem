@@ -109,3 +109,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Full first-cap distribution for inversion](https://github.com/eliottcassidy2000/math/blob/a834b8615c6d115e57c6c0346cb2290ebf2736c8/research/principal-unit-reciprocal-first-cap-generating-function.md): exact generating function with a three-phase tail and independent geometric decomposition at two.
 
 [Shared-row reciprocal-minor bank](https://github.com/eliottcassidy2000/math/blob/f39fb78a4fe95abbd3e27987a7ce9d6b4aaa9a11/research/principal-unit-reciprocal-shared-row-bank-exact-law.md): exact failure law with three equal positive-depth channels, including cancellation at equal valuations; order 1/N with a nonconstant logarithmic phase. Local named-minor test only.
+
+[Joint cap phase for shared-row reciprocal tests](https://github.com/eliottcassidy2000/math/blob/afd75f5744838e3696b70ebdcfcfbfaf85442341/research/principal-unit-shared-row-joint-cap-scaling.md): explicit scaling function; s extra precision levels reduce excess over the unlimited-bank failure law by order p^(-5s/3).

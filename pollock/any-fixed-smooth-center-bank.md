@@ -1,3 +1,5 @@
 # Every fixed finite prime bank can miss both solid targets
 
 [Proof and checks](https://github.com/eliottcassidy2000/math/blob/fd417a6530f310697bc56d73ff1078a9e011d51a/research/pollock-any-fixed-smooth-center-bank-both-solids.md). In the 1:3 split-center chart, for any fixed finite set of primes supporting replacement centers, one intercept selected by CRT supplies infinitely many dyadic starting centers whose tetrahedral and octahedral targets both evade the bank. This extends Euler's fixed-intercept proof, which omitted prime 137. The intercept now depends on the bank. Next test: determine what varying a fifth index can repair, rather than enlarging a fixed bank of centers.
+
+[Base-one refinement](https://github.com/eliottcassidy2000/math/blob/2a62d2e9e631725c2b7320b32a25d581efb78f0f/research/pollock-deep-split-smooth-bank-base-one.md): simultaneously prescribe every split-prime depth in the old norm without adding auxiliary inert primes. Both possible replacement ratios fail the exact 3-adic norm-integrality test.

@@ -298,3 +298,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 
 
 [Prime-template deletions at fixed periodic coordinates](https://github.com/eliottcassidy2000/math/blob/9b94f0d30407991e519891bbac66882ff21f90bd/research/gilbreath-prime-wheel-periodic-template-with-deletions.md): retaining any positive prime fraction forces stretched-exponential pitch in the number of repeated blocks. This fixed-coordinate model differs from erroneous step links that reset the lane.
+
+[Sharp width-six all-prime alias with two moments](https://github.com/eliottcassidy2000/math/blob/62ca75a2ac7edc8bd553df890094df26c6d207bc/research/gilbreath-prime-2-fixed-span-two-moments-width-six.md): pins 2,3 and the endpoint, then preserves full parity/signs and gap moments through order two. With 5 also pinned, widths through nine are impossible for an apex change of two on the same sign sheet.

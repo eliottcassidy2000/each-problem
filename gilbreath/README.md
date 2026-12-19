@@ -271,3 +271,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 [Stride nine breaks the apparent odd plateau](https://github.com/eliottcassidy2000/math/blob/c5d5c593263b3d6e223f6a2a13aa6b13a4e9c568/research/rule30-stride-four-through-seven-collision-entropy.md#update-stride-nine-breaks-the-odd-stride-pattern): the merge branch keeps the exact 3/5 renewal rate, but the complement branch overtakes it.
 
 [Delayed complement merges through ring size 23](https://github.com/eliottcassidy2000/math/blob/42e6e33c7c67135937851a805749844930b8d1ac/research/rule30-delayed-complement-mergers-periodic-rings-through-23.md): an exact functional-graph census gives sharp first merger 4208 at spatial period 23. New finite periodic merge orbits do not imply growth of the dominant merge entropy.
+
+[Rule 30 immediate-predecessor fibres](https://github.com/eliottcassidy2000/math/blob/7abded40ae4aefac7524ac61a909ce33bca62376/research/rule30-all-one-step-merge-fibres-and-ring-image-count.md): at most three on the full line; three exactly for outputs with an eventually all-one right tail. Exact finite-ring image counts via weighted three-state spacing grammar.

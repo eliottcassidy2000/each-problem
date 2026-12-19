@@ -365,3 +365,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Separate first-cap stationary shares](https://github.com/eliottcassidy2000/math/blob/69c958157d9588d0e01fe2977d3d88466acb689e/research/rule126-first-cap-left-right-stationary-certified-shares.md): left 21.74669–21.76609%, right 45.09785–45.10012%, together 66.84454–66.86621% of all triples. The available common mass is strictly larger on both components.
 
 - [Four-window Rule 126 loss certificate](https://github.com/eliottcassidy2000/math/blob/c6466a19161bb8b9e945e7dbccace8f143181e54/research/rule126-first-cap-four-window-loss-certificate.md): one left window and three overlapping right windows explain at least 99.29% and 99.89%, respectively, of the stationary loss outside the tight gap.
+
+- [Rule 126 minimum local dimension addresses](https://github.com/eliottcassidy2000/math/blob/d933134ffba9a61f64f337c7b187eb90a5e61d51/research/rule126-local-dimension-rare-repeat-classification.md): the least local dimension occurs exactly at binary addresses of zero adjacent-repeat density. The uncountable extremal set has Hausdorff dimension zero.

@@ -250,3 +250,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Exact first runs for exceptional cross-sign calibration](https://github.com/eliottcassidy2000/math/blob/02d038b89df95ddd9a682b57be9ea3e1ce8db47b/research/gilbreath-rank-zero-cross-sign-exact-runs.md): reading site minus rank classifies the infinite rank-zero lift and shows where an all-ones ray is necessary.
 
 - [First threshold and exact one-address root gauge for exceptional sign lifts](https://github.com/eliottcassidy2000/math/blob/a0249c43dd1d0339e828bef311a3baa7afed5200/research/gilbreath-exceptional-cross-sign-collision-exact-log-gauge.md): the denominator-ray branch alone crosses; the root gauge is 1/log(1/t), with both sharp local bounds.
+
+- [Exact exceptional-root gauge measure and staircase](https://github.com/eliottcassidy2000/math/blob/f19a59511ccd9daf8b189c0fa512c58753087b72/research/gilbreath-exceptional-root-gauge-exact-measure-staircase.md): the gauge equals fair tail measure weighted by the inverse logarithm of the root. Normalized first-crossing mass has liminf 1/2 and limsup 1.

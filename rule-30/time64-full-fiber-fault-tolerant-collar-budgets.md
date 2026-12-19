@@ -1,0 +1,3 @@
+# Full time-64 inherited fiber: fault-tolerant collar reads
+
+[Exact replay](https://github.com/eliottcassidy2000/math/blob/2db33f6c4ad3d57a28500db058c84e73402363a7/research/rule30-time64-full-fiber-fault-tolerant-collar-banks.md). Depth 9 needs eight named reads for one erasure, and no bank corrects one wrong read at that depth. Depths 10 and 11 first permit one and two wrong reports, requiring nine and twelve fixed reads, respectively. The supports come from the full ambient inherited fiber and trusted compact inverse depth. This is classification of the genuine cut versus alternatives, not unbounded center prediction or a Rule 30 prize solution.

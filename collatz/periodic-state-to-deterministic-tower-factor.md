@@ -1,0 +1,3 @@
+# Fixed periodic states cannot encode signed Collatz towers
+
+**Verified partial obstruction; Collatz remains open.** For both signed shortcut rails every deterministic eventually periodic readout is eventually constant, including a readout that takes values in abstract group types and evolves by actual Aut. The more general theorem computes the maximal residue factor for every odd affine branch (an+b)/2. A genuine tower reduction would still require nonperiodic or growing information and a separate argument covering divergence. [Proof and 6,656 finite checks](https://github.com/eliottcassidy2000/math/blob/fa0cfc5cbdcc9317dda254a0d24fda87caaede4e/research/heraclitus-collatz-maximal-periodic-deterministic-factor.md).

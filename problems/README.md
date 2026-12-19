@@ -4,6 +4,7 @@ One canonical directory per target. Use the per-problem README for status, bound
 
 - [Generalized Ramanujan for GL_n](../ramanujan/README.md)
 - [Polynomial hierarchy noncollapse](../polynomial-hierarchy/README.md)
+- [Half-clique circuit lower bounds](../half-clique-circuit-lower-bounds/README.md)
 - [Absolute shtuka over Spec Z](../absolute-shtuka/README.md)
 - [RH, Dirichlet GRH, and Artin](../riemann-hypotheses/README.md)
 - [Chan–Pak / Royle Hamilton-path spectrum](../chan-pak/README.md)

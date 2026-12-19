@@ -9,3 +9,5 @@ Source: Junnosuke Koizumi, *Signed Domino Tilings and the ADE Classification*, a
 - [Growth on every surviving odd height](https://github.com/eliottcassidy2000/math/blob/67d90ed3a0555db3d54ee5df7a3fbbb420f9fce3/research/koizumi-domino-sharp-growth-all-surviving-heights.md): exact periodic zero mask with a common exponential rate and a polynomial loss on all remaining heights.
 
 - [Odd height splits a path into affine cycles](https://github.com/eliottcassidy2000/math/blob/35b55d87e93a4742dbca63a94d584c5f2698b940/research/koizumi-height-transfer-path-splits-into-affine-cycles.md): a signed-permutation folding into one shorter path and paired cyclic classes, with an exact gcd criterion.
+
+- [Logarithmic fluctuation covariance](https://github.com/eliottcassidy2000/math/blob/304874c984dd508ed5d1507b5a0baedbe6aef9d3/research/koizumi-domino-logarithmic-fluctuation-covariance.md): rigorous empirical log moments, with a relative-offset Bernoulli kernel for phase-locked pairs.

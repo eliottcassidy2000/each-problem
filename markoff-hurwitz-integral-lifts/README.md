@@ -4,4 +4,6 @@ Source: [Abdón et al., arXiv:2612.27711v1, §5](https://arxiv.org/html/2612.277
 
 - [Marked integral unit lifts](https://github.com/eliottcassidy2000/math/blob/ea42f9a199ffae8cda0e0a9ba50e8fe57d4cc58a/research/markoff-hurwitz-star-equivalence-integral-lift-thickness.md): tame and principal-unit exponent kernels classify the marked monomial distribution on unit tuples. An explicit triangular family over Z₃ has exact congruence counts at all depths and can kill every lift after an arbitrarily long delay, despite total-star equivalence over F₃.
 
-Open in this track: comparison across nonunit valuation strata and repeated residue collisions for the mixed monomial. This is a local extension, not an absolute-shtuka or height theorem.
+Open in this track: general comparison across nonunit valuation strata and the critical mixed coefficient where it can cancel a controlling derivative.
+
+- [Exact affine lift count with a nonzero mixed term](https://github.com/eliottcassidy2000/math/blob/42fef15e3abc7b67e22eaed60b6144820ecfc73f/research/markoff-hurwitz-affine-lift-split-mixed-term.md): seven mod-3 balls split six-to-one at mod 9, and the count at every depth follows by a conditional unit isometry.

@@ -8,6 +8,8 @@ Is the least vertex set meeting every maximal clique of order at least two at mo
 
 [Six- and seven-label selector](https://github.com/eliottcassidy2000/math/blob/ddec42e9cfd9cd22a15270117964132e48f41aa9/research/erdos151-triangle-skeleton-six-seven-color-omitted-profiles.md): a six-label triangle-skeleton coloring with two absent types, or a seven-label coloring with at most sixteen occurring types, proves the safe-set bound. No condition on coloring edges outside triangles.
 
+[Heavy-edge co-occurrence](https://github.com/eliottcassidy2000/math/blob/bc767b14d93f414d1b49ca747e71f4145adb8df2/research/erdos151-unbounded-spine-book-palette-signed-paths.md): #151 holds for unbounded books when the heavy co-occurrence graph is bipartite; the ordinary seam reduces to signed two-occurrence constraints.
+
 ## Next proof test
 
 A triangle-free edge selector that hits every maximal clique would suffice in the K4-free case, but a proof that uses only this selector would have to address edge-Ramsey obstructions. Explore clique-avoidance sets directly and modular substitutions.

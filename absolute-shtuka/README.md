@@ -92,3 +92,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Exact cograph hub charge recursion](https://github.com/eliottcassidy2000/math/blob/8ced5e6c781e184de179e846697cb45d3ce953e0/research/graphic-charge-cograph-hub-connected-subsets-exact.md): one part may carry dependence at a join; at a union reuse dimensions and keep the marked total. Computes every rim width for cograph hubs.
 
 - [Exact subdivided-star charge degree for all arm lengths and primes](https://github.com/eliottcassidy2000/math/blob/e56fb2e9016c260206f75ee35d8e890ff3fc762f/research/graphic-charge-subdivided-stars-exact-all-arms-all-primes.md): Kneser's quotient inequality and a matching base-p prefix construction give a closed floor formula.
+
+- [Two-center corridor charge budget](https://github.com/eliottcassidy2000/math/blob/2e3e4dac039baf8de55d74295edb772d27479345/research/graphic-charge-double-star-corridor-exact-budget.md): disjointness of two translated center menus and a corridor mark set yields one exact capacity inequality.

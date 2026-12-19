@@ -465,3 +465,7 @@ The bank {29,1985,5803} has upper-threshold distance zero and exact-endpoint dis
 ## Unique middle upgrade, with arbitrary later banks
 
 For any fixed true prefix through cut 0–44, the only effective middle endpoint upgrade is 1985 with at least 29 gaps fixed. A suffix bank detects it precisely when it hits 5803–5871 and avoids cuts below 5803. Separate full bad tapes match every exact endpoint from 5803 and 5872 for the cheaper and exact carries, respectively. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/74a8ec77288be633dcfe2f570503c8278637f462/research/gilbreath-unique-endpoint-pivot-and-arbitrary-suffix-banks.md).
+
+## Three independent companions protect a noisy pivot
+
+With 29–44 true gaps prescribed, 2124, 2125 and 2762 are the only individually inconclusive single companions making the 1985 pivot plus a window read survive one erasure. All three plus two window reads and the exact pivot give distance four. [Exact compatibility graph and replay](https://github.com/eliottcassidy2000/math/blob/fc0c8fafa933c277a6829be7592717bfb9517bbd/research/gilbreath-three-backup-cuts-protect-the-noisy-pivot.md).

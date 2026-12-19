@@ -353,3 +353,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Maximum common raw-query prefix](https://github.com/eliottcassidy2000/math/blob/a6ac64b8f8767806a59258c7dd95412b0d31b81f/research/gilbreath-cap-twelve-maximum-shared-mode-query-prefix.md): 11 prepared sites for one query before mode is revealed, 12 for two or three, and four is impossible even with all 165 sites while keeping both fastest deadlines.
 
 - [Rule 126 exact-lag parser](https://github.com/eliottcassidy2000/math/blob/300fd6287f305382710372b8340c42522c07a01c/research/rule126-odd-lag-power-three-parser-and-moments.md): stable odd-lag counts are powers of three with an exact three-state reader and dyadic moment recursion. This is a separate Rule 126 result, not a Rule 30 or prime conjecture claim.
+
+- [Rule 126 bottleneck column transport](https://github.com/eliottcassidy2000/math/blob/150689ae4a53f2d38217d08d837ae6694d232906/research/rule126-crossing-panel-bottleneck-all-scale-bracket.md): all-scale normalized bracket of width 2⁻¹⁹ and exact cost 73,160 at width 2¹⁹. Separate from mean transport and from Rule 30.

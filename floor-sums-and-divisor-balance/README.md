@@ -12,3 +12,5 @@ The cubic-floor and inverse-cubic staircase formulas hold at precisely the squar
 ## Next test
 
 When transporting a balance to a new observer, specify whether it counts divisor types, gcd-weighted rows, additive-order-weighted rows, or complete transfer slots. The zero sets coincide only in the stated prime and squarefree regimes.
+
+[Weighted divisor-board slots](https://github.com/eliottcassidy2000/math/blob/9e16335932b48bff00b0530b516a653e506e3bbf/research/floor-zero-product-block-weighted-smith-and-proper-rank.md): exact Smith factors on the complete board and residue rank after deleting the endpoints. [Mixed-power extension](https://github.com/eliottcassidy2000/math/blob/e88d5da2a95b0dd2d75788fbc907e57a854e2d03/research/floor-mixed-power-weighted-smith-and-endpoint-seams.md): adjacent weighted seam products give every integer slot; four inverse-corner entries decide the exact rank of the proper observer.

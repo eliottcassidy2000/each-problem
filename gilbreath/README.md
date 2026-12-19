@@ -469,3 +469,7 @@ For any fixed true prefix through cut 0–44, the only effective middle endpoint
 ## Three independent companions protect a noisy pivot
 
 With 29–44 true gaps prescribed, 2124, 2125 and 2762 are the only individually inconclusive single companions making the 1985 pivot plus a window read survive one erasure. All three plus two window reads and the exact pivot give distance four. [Exact compatibility graph and replay](https://github.com/eliottcassidy2000/math/blob/fc0c8fafa933c277a6829be7592717bfb9517bbd/research/gilbreath-three-backup-cuts-protect-the-noisy-pivot.md).
+
+## Exact row-73 XOR noise budget at every distance
+
+The finite five-dimensional splice reduction gives minimum report count `sum(i=0..4,ceil(d/2^i)) + 1[d=3,4,5,6]` for all positive distances. Exact constructions use the seven published physical cells; the six-cell question remains open. [Proof and matrix replay](https://github.com/eliottcassidy2000/math/blob/61b47a9dbc8e240cc1f8e50014b5cd0c25398303/research/gilbreath-row73-all-noisy-report-distances.md).

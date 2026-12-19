@@ -111,3 +111,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Shared-row reciprocal-minor bank](https://github.com/eliottcassidy2000/math/blob/f39fb78a4fe95abbd3e27987a7ce9d6b4aaa9a11/research/principal-unit-reciprocal-shared-row-bank-exact-law.md): exact failure law with three equal positive-depth channels, including cancellation at equal valuations; order 1/N with a nonconstant logarithmic phase. Local named-minor test only.
 
 [Joint cap phase for shared-row reciprocal tests](https://github.com/eliottcassidy2000/math/blob/afd75f5744838e3696b70ebdcfcfbfaf85442341/research/principal-unit-shared-row-joint-cap-scaling.md): explicit scaling function; s extra precision levels reduce excess over the unlimited-bank failure law by order p^(-5s/3).
+
+[Exact large-field corank exponents for fixed-frame DVR lifts](https://github.com/eliottcassidy2000/math/blob/17a4be34ae31b8e410494757938aa9a07b6ed129/research/fixed-frame-dvr-rank-defect-large-q-allocation.md): the residue-rank defect law reduces to sorted slots with prefix quotas; the leading coefficient counts optimal defect profiles. Ordinary DVR gluing only.

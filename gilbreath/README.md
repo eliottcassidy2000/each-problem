@@ -433,3 +433,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Seven raw startup bits are sharp](https://github.com/eliottcassidy2000/math/blob/6ec814f321f8acb111381fd789c53c60f0554dd7/research/gilbreath-eight-row-seven-color-bits-global-menu-minimum.md): under the simultaneous loss of one of the five prime sites and one extra color bit, 18 witness masks rule out six bits even when none of the original positions is kept fixed.
 
 - [Distance-five report census](https://github.com/eliottcassidy2000/math/blob/90e1fa6a0c97fec711cc9813e61f7229484924a3/research/gilbreath-distance-five-packet-budget-three-report-gap.md): 51,253–51,256 across the fixed packet frontier. Only cuts 13 and 15 remain open; among the 22 four-report cuts at distance three, cut 3362 alone needs six at distance five.
+
+- [Exact all-cut map with five color rows](https://github.com/eliottcassidy2000/math/blob/02d759fe9766bcb84522f5976cf9bc37071f72a1/research/gilbreath-five-row-upper-threshold-all-8192-cuts.md): one upper threshold works at 1,069 cuts, 45–1114 except 204. Late minima are computed only over bad prefixes with a compatible full suffix.

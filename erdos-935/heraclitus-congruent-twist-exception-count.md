@@ -1,0 +1,3 @@
+# Congruent-number bound for small-cubic-kernel exceptions
+
+[Proof and source audit](https://github.com/eliottcassidy2000/math/blob/ad1ca85b0366abc3b4f44012d3a5108934dfb60a/research/heraclitus-erdos-367-935-congruent-twist-exception-count.md). The squarefree kernel of a triple is the singleton product times the squarefree odd-at-least-three part. Chan's integral-point average counts starts with these factors bounded, without a height cutoff. Along any fixed-fraction exceptional sequence, each consecutive triple needs an odd-at-least-three prime above any fixed cutoff. These are unconditional necessary restrictions, not the pointwise limit.

@@ -8,6 +8,10 @@ For fixed r≥2, determine whether the difference e(n,r+1)−e(n,r) tends to inf
 
 [Local degree-charge proof and explicit witnesses](https://github.com/eliottcassidy2000/math/blob/182db5da1ca1be095e65274c8a04a70ea6b9a436/research/erdos600_same_order_gain_through_sixty_one_local_degree_charge_20261214.md): for the convention that every edge has one to `b` pages, `F₂(n)>F₁(n)` for `4 ≤ n ≤ 61`. Orders 59–61 have cap-two witnesses with 602, 618, 632 edges against unrestricted cap-one upper bounds 600, 615, 630. At order 62 the checked cap-two witness has 648 edges, and the [missed-page Gram bound](https://github.com/eliottcassidy2000/math/blob/13012b5dc87f1fd603d680e4d4b46057553222ec/research/erdos600_order62_cap_one_upper_651_20261214.md) improves the unrestricted cap-one upper bound to 651. A 652-edge cap-two witness would settle that order. The comparison at 62 and the asymptotic problem remain open here.
 
+### Odd-shore two-port host
+
+[Exact phase gluing](https://github.com/eliottcassidy2000/math/blob/a7d5f8d709e928285aebe2d0623a4a395fa73356/research/erdos600-1033-odd-shore-two-port-exact-phase-gluing.md): exact book cap and coverage criteria, individually and jointly except one parity obstruction. This solves the shared-class host problem only, not the uniform #600 limit or the balanced C-degree objective.
+
 ## Next proof test
 
 On arbitrarily large windows even a summably small relative distance beyond the clone factor is covered. The missing step is a lower bound at every sufficiently large order, not just full windows. Try same-order repair on a connected extremizer; no current host construction guarantees this.

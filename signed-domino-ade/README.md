@@ -11,3 +11,5 @@ Source: Junnosuke Koizumi, *Signed Domino Tilings and the ADE Classification*, a
 - [Odd height splits a path into affine cycles](https://github.com/eliottcassidy2000/math/blob/35b55d87e93a4742dbca63a94d584c5f2698b940/research/koizumi-height-transfer-path-splits-into-affine-cycles.md): a signed-permutation folding into one shorter path and paired cyclic classes, with an exact gcd criterion.
 
 - [Logarithmic fluctuation covariance](https://github.com/eliottcassidy2000/math/blob/304874c984dd508ed5d1507b5a0baedbe6aef9d3/research/koizumi-domino-logarithmic-fluctuation-covariance.md): rigorous empirical log moments, with a relative-offset Bernoulli kernel for phase-locked pairs.
+
+- [Negative seam fold and full Smith defect](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md): weighted D reflection sectors explain the square identity, and the original strip has exactly gcd(h,n)−1 order-two factors.

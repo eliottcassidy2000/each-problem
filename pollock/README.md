@@ -16,3 +16,7 @@ The [prime-index pair construction and two-slot height obstruction](https://gith
 - [littlewood-taller-center-arbitrary-envelope.md](littlewood-taller-center-arbitrary-envelope.md)
 
 [Petersen five-piece slice and positive local lift](https://github.com/eliottcassidy2000/math/blob/9ea739b3856ce26b7d692e49b70f27c95a31d13f/research/pollock-petersen-five-sum-balanced-all-moduli.md): the ten pair indices satisfy (A+2I)y=h·1 and reconstruct five integers of total 3h. Two pairs plus one singleton cover every residue at fixed total index, with positive representatives of height within 110hM² of the balanced center for h≥25M. The next proof test is exact-height control, not a larger congruence bank.
+
+[Cross-shell coprime-center overlap](https://github.com/eliottcassidy2000/math/blob/4d1c7725786c2c6bbfc2121f8d80c903ed82eabf/research/pollock-cross-shell-coprime-prime-centers-near-full-support.md): two different five-term shells sharing one prime center have only O(H^(1+ε)) collision records; H shells give Ω(H^(3−ε)) support in any fixed relative interval. This is not exact coverage.
+
+[Split-center octahedral norm criterion](https://github.com/eliottcassidy2000/math/blob/3173769dfbdfb8f9a48f48ab341cf2eba23c41f1/research/pollock-octahedral-split-center-exact-norm-and-radius-budget.md): a binary norm gives exact positive heights for a fixed ratio, but CRT forces a growing radius menu for covering its full window.

@@ -15,3 +15,5 @@ Open in this track: general comparison across nonunit valuation strata and the c
 - [Actual dyadic triangular normal form](https://github.com/eliottcassidy2000/math/blob/54f838f2e3233270afdb8bd12659e2bf2553a5b1/research/markoff-hurwitz-actual-dyadic-square-product-chart.md): a parity-split chart realizes the 1/5/3 mod 8 gate, with a nontrivial square-unit factor at m=2. Checked through modulus 512.
 
 - [Full affine dyadic count](https://github.com/eliottcassidy2000/math/blob/a5af6d073e01e55307ccb8060d59f93cd9c622fc/research/markoff-hurwitz-dyadic-full-affine-count.md): two unit and two nonunit carriers lie in distinct classes modulo 4·2^m. The first even coordinate needs one trailing bit to fix its output coset.
+
+- [Finite-depth dyadic maximizers and resonance deficit](https://github.com/eliottcassidy2000/math/blob/1769331fa80b73ac158f2a9122cc263fbc9587e7/research/markoff-dyadic-finite-depth-maximizers-resonance-deficit.md): the limiting maximum is attained at finite depth, but never by the exact resonant target after activation. Square competitors stabilize at their third unit digit.

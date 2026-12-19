@@ -489,3 +489,8 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Sharp unequal-jump wake](https://github.com/eliottcassidy2000/math/blob/94028b006e6c1e8f7b8fbfcd9aa2ee8e46512c48/research/gilbreath-two-unequal-splices-sharp-wake-uncertainty.md): two pulses need only square-root wall support, unlike equal pulses.
 - [Sparse dependent carry moments](https://github.com/eliottcassidy2000/math/blob/112a6bb559b257abe312fe769a55e2dae69b5706/research/zeckendorf-carry-gap-sparse-moment-recursion.md): 38-decimal collision certificate and the entropy correction.
 - [Deepest carry atom law](https://github.com/eliottcassidy2000/math/blob/298be74c3a7c9e177df48d5330ba154b656b710b/research/zeckendorf-carry-stack-superlacunary-and-deepest-atom-law.md): exact child subtraction and uniform relative rare-event transfer to rough tapes.
+
+- [Finite crease budgets](https://github.com/eliottcassidy2000/math/blob/816765915e8469e0b61c8a8db56bbee10f18c132/research/gilbreath-fold-budget-and-multilevel-boundary-obstruction.md).
+- [Near-halving marked origin](https://github.com/eliottcassidy2000/math/blob/4d6732faa208325c9d09459cc03c468bdffd91f9/research/gilbreath-near-halving-crease-defect-and-marked-origin.md).
+- [One missing inverse-fold address](https://github.com/eliottcassidy2000/math/blob/11090ad5707897134d33846a5dbe8b9f99d29446/research/gilbreath-fold-single-missing-address-sharp-span.md).
+- [Disjoint actual-prime Hankel witnesses](https://github.com/eliottcassidy2000/math/blob/ba7b71f908937855e71e16401fb56af39410674d/research/gilbreath-many-disjoint-prime-exits-and-robust-hankel-rank.md).

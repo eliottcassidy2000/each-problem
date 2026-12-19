@@ -341,3 +341,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Sharp parity augmentation](https://github.com/eliottcassidy2000/math/blob/7b1f33898d5a5343819bea933b2f8fb5a87a2270/research/gilbreath-cap-twelve-sharp-parity-augmentation.md): at distance D=4 through 24, D−3 separately reported parity checks are optimal, with an exact total fan-in and matching maximum fan-in at the minimum number of checks.
 
 - [Parity distances 25–30](https://github.com/eliottcassidy2000/math/blob/72442c136b07172d487f0faf981455e67f3bd2e8/research/gilbreath-cap-twelve-parity-triangle-sharp-25-through-30.md): an XOR triangle changes the minimum report count at 25, while Euler’s fan-in surcharge first applies at 29. Both minima are attained simultaneously at every listed distance.
+
+- [Sharp asymptotic parity reports](https://github.com/eliottcassidy2000/math/blob/1aa7ec4489524266811a07de9eb3e2c0b6183d2b/research/gilbreath-cap-twelve-simplex-sharp-asymptotic-parity-rates.md): an 11-site five-bit simplex label gives optimal rates 31/16 and 63/32 (known and unknown phase), with eventual exact additivity periods 16 and 32.

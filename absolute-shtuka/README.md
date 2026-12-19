@@ -137,3 +137,7 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Sharp determinant overhead in wild quadratic descent](https://github.com/eliottcassidy2000/math/blob/ee601181250e27ec516e3094121e1fc3e6a22e63/research/wild-quadratic-sharp-rank-dependent-different-overhead.md): after charging orbit instability, the worst rank-r extra primitive determinant depth is floor(r/2) times the different, attained by direct sums of quadratic blocks.
 
 [Sharp worst tame cyclic projective cuts](https://github.com/eliottcassidy2000/math/blob/385117a8a98d6be0728f0e7dcbdf3c2f779a4dc1/research/tame-cyclic-descent-sharp-worst-projective-cut-cost.md): one balanced Smith residue sequence simultaneously attains the worst best determinant and spread, via a congruence-average argument.
+
+[Prime-degree wild rank-two defect](https://github.com/eliottcassidy2000/math/blob/6e733df161db36086fcd39b54965b271aa301b26/research/prime-degree-wild-projective-descent-break-sharp-tree-defect.md): the stable vertices are the break-depth tube around the subdivided base tree; the exact worst overhead is lower break plus floor(p/2).
+
+[Zero Smith ranks in minimizing ramified phases](https://github.com/eliottcassidy2000/math/blob/43acaf7ef4d7a0556c363f6cfaf1c530595b9600/research/totally-ramified-phase-zero-rank-and-different-overhead.md): at least ceil(r/e) zero exponents at any optimal determinant phase in the totally ramified model, giving the rank-dependent different bound.

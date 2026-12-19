@@ -143,3 +143,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 [Zero Smith ranks in minimizing ramified phases](https://github.com/eliottcassidy2000/math/blob/43acaf7ef4d7a0556c363f6cfaf1c530595b9600/research/totally-ramified-phase-zero-rank-and-different-overhead.md): at least ceil(r/e) zero exponents at any optimal determinant phase in the totally ramified model, giving the rank-dependent different bound.
 
 - [Wild fixed-edge Smith histogram](https://github.com/eliottcassidy2000/math/blob/60a4e666315e5795ba7c785504e28076d874887a/research/wild-fixed-edge-exact-smith-histogram.md): all totally ramified Galois degrees, with a finite trace horizon and exact phase/depth counts. This is local pointwise descent, not a global shtuka comparison.
+
+- [Affine residue matroid for the next digit](https://github.com/eliottcassidy2000/math/blob/9918f1abe37f2f4e1fcad9df4abba0ff38adca08/research/dvr-next-digit-affine-residue-matroid.md): deadline increments give representable ranks, partial increments contract the matroid, and signed circuits determine affine compatibility not visible in the marked minor valuations.

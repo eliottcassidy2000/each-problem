@@ -1,0 +1,3 @@
+# Distinct cubic support across disjoint triples
+
+[Unconditional restricted theorem](https://github.com/eliottcassidy2000/math/blob/d95d2e35e527dd5048f90f1399f50a01c0dbe14b/research/erdos-935-disjoint-triple-logarithmic-odd-cube-fence.md). At any fixed positive lower fraction of powerful mass, each triple in a fixed window forces a large prime of odd valuation at least three. Such primes cannot be reused in disjoint triples, so their witnesses number at least ⌊k/3⌋. The proof uses a fixed cubic and a moving squarefree multiplier, making the lower bound on the required support effective and quantitative. It does not settle #935(iii) or the common #367/#935 upper bound.

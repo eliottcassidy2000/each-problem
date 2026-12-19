@@ -19,3 +19,5 @@ Open in this track: general comparison across nonunit valuation strata and the c
 - [Finite-depth dyadic maximizers and resonance deficit](https://github.com/eliottcassidy2000/math/blob/1769331fa80b73ac158f2a9122cc263fbc9587e7/research/markoff-dyadic-finite-depth-maximizers-resonance-deficit.md): the limiting maximum is attained at finite depth, but never by the exact resonant target after activation. Square competitors stabilize at their third unit digit.
 
 - [Full dyadic density law and all moments](https://github.com/eliottcassidy2000/math/blob/7c6cc34a8de8dde291e260d0450f10659f11f1b0/research/markoff-dyadic-uniform-target-full-distribution-and-moments.md): exact two-digit random restart, large-delay inverse-square tail, and critical moment order two.
+
+- [Size-biased output law and entropy](https://github.com/eliottcassidy2000/math/blob/1e931907077c0add5cf7c8609bdd32ef885077ec/research/markoff-delayed-plane-solution-sampling-and-entropy.md): sampling solutions changes the tail exponent to one, while the relative entropy tends to a fixed constant with an exact contraction law.

@@ -9,3 +9,5 @@ Open in this track: general comparison across nonunit valuation strata and the c
 - [Exact affine lift count with a nonzero mixed term](https://github.com/eliottcassidy2000/math/blob/42fef15e3abc7b67e22eaed60b6144820ecfc73f/research/markoff-hurwitz-affine-lift-split-mixed-term.md): seven mod-3 balls split six-to-one at mod 9, and the count at every depth follows by a conditional unit isometry.
 
 - [Exact two-scale wild mixed normal form](https://github.com/eliottcassidy2000/math/blob/a9c8189532f804864e50c7774ae222beef68627c/research/markoff-hurwitz-critical-wild-mixed-two-scale-normal-form.md): the singular marked ball contains a deep branch with free critical value, a square and a delayed split plane. A regular sibling can lift while the deep branch fails.
+
+- [All-depth law for every activated critical value](https://github.com/eliottcassidy2000/math/blob/20682202a8248f1bff794d717f8fb5da6c1a3d53/research/markoff-hurwitz-wild-activated-critical-values-all-depths.md): square class survives on one valuation parity and a one-digit scale shift reverses that parity. Exact finite recursion, directly checked through modulus 27.

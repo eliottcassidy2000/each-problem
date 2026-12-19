@@ -332,3 +332,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Five-error puncturing at row 109](https://github.com/eliottcassidy2000/math/blob/30a89cd0eb4b168e39f579592ca3a71491a8696a/research/gilbreath-cap-twelve-five-error-optimal-puncture.md): exactly 41 row-position reads, with 153 optimal banks. The least individual Lucas-stencil footprint is 163 prime residues; independent source errors obey a different distance bound.
 
 - [Exact raw one-error source bank](https://github.com/eliottcassidy2000/math/blob/e4a195260120776e7ed0394a4e6268df72aa974f/research/gilbreath-cap-twelve-exact-thirty-raw-source-reads.md): thirty fixed taps are necessary and sufficient, with or without a known first-prime residue. A three-witness column deletion plus a finite search closes the lower bound.
+
+- [Sharp adaptive residue budgets](https://github.com/eliottcassidy2000/math/blob/15574153fa48b82cc5e763354e52e25a074228f8/research/gilbreath-cap-twelve-optimal-adaptive-nine-ten.md): one wrong residue costs exactly nine adaptive reads with known phase, ten with unknown phase even for shape-only output. Both use a minimum thirty-site prepared pool.

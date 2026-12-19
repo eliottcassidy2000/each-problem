@@ -246,3 +246,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [One sharp Taylor read for synthetic phase ratios](https://github.com/eliottcassidy2000/math/blob/eedebd2b8e0921c63eaf8b1c732a98ebcc067f6a/research/gilbreath-phase-ratio-single-taylor-read-sharp-margin.md): a marked departure pins both ranks on an excursion, reducing the first difference to at most two amplitudes. Exact least separation at each depth, with finite witnesses.
 
 - [Exact signed bias counts without calibration](https://github.com/eliottcassidy2000/math/blob/4a982263e36997bad448379249a69c35de238340/research/gilbreath-uncalibrated-phase-ratio-exact-bias-count.md): first-visible site R allows 1, 2R+1 or 2R+2 biases, with a rank-zero spill test and sharp examples.
+
+- [Exact first runs for exceptional cross-sign calibration](https://github.com/eliottcassidy2000/math/blob/02d038b89df95ddd9a682b57be9ea3e1ce8db47b/research/gilbreath-rank-zero-cross-sign-exact-runs.md): reading site minus rank classifies the infinite rank-zero lift and shows where an all-ones ray is necessary.

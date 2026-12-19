@@ -445,3 +445,7 @@ For the finite five-row cap-36 model the largest worst-case report distance usin
 ## Sharp full-panel threshold ceiling and earliest bank size
 
 A single full bad tape passes cuts 1, 2 and every cut from 1115 through 8192 while failing exactly 3 through 1114. The best all-address distance is `min(1112,max(0,D−44))`; distance 1112 first occurs at 1156, with exactly 1154 physical threshold reads needed. The exact earliest-deadline count follows from the joint pass profile. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/560fd20b2cbc148504224d8aed13b68c3a2d0ff2/research/gilbreath-five-row-threshold-absolute-ceiling.md). Exact five-row baseline; no infinite Gilbreath assertion.
+
+## All 1154-read optima on the five-row threshold panel
+
+Every minimum bank comprises the compulsory cuts 3–1114 and 42 of 1666 eligible extra addresses, with at most 16 chosen from cut 1791 onward. The extras form the bases of a truncated partition matroid; if k eligible extras are late the exact distance is `min(1112,1128−k)`. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/83f9c9a5bc3ba03dcfccd835d8ee681c230407d1/research/gilbreath-all-minimum-threshold-banks-partition-matroid.md).

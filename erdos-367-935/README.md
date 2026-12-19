@@ -14,3 +14,5 @@
 - [Growing-width Gaussian conversion law](https://github.com/eliottcassidy2000/math/blob/e2abe13819ebb6a24773624e08344b0b8b4c3261/research/erdos-powerful-block-growing-width-typical-gaussian-seam.md): the exact linear gap below the supremum and the variance constant for uniform CRT and empirical starts.
 
 - [Exact maximum-class probability](https://github.com/eliottcassidy2000/math/blob/c93563b2b5e064503b2d442899701609b2063c6c/research/erdos-growing-width-exact-maximizer-probability.md): sharp endpoint exponential rate and its explicit series constant, including transfer to actual starts at logarithmic widths.
+
+- [Sharp minimum-conversion probability](https://github.com/eliottcassidy2000/math/blob/e9daf4cdf6db14e5cbc11924ab3d57e358f35f45/research/erdos-growing-width-exact-minimum-rare-prime-square-law.md): the k/log k correction vanishes by cancellation, and the attained minimum lies below the ordinary lower tail endpoint.

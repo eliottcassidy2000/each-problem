@@ -373,3 +373,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Exact Rule 126 symmetric-collar range](https://github.com/eliottcassidy2000/math/blob/40b605545a676d3e1d4a12560ad608a8f611a767/research/rule126-central-symmetric-collar-maximal-and-opening-laws.md): radii at most 1/8 and the whole panel are the only equality cases. The two boundary openings obey exact dyadic power laws.
 
 - [Rule 126 inner and outer collar amplitudes](https://github.com/eliottcassidy2000/math/blob/eca0539da2fca9b26410e2ace0083ed68db25610/research/rule126-inner-outer-collar-amplitudes-strict-phase-order.md): after normalizing the dyadic prefactors, the inner opening exceeds the outer closing at every non-dyadic phase. The strict inequality survives Laplace smoothing at every phase.
+
+- [Uniform Rule 126 contact mantissa](https://github.com/eliottcassidy2000/math/blob/9fa5c718af83020a1a42c0fdc0959b5766843bd7/research/rule126-uniform-two-sided-touchdown-mantissa.md): left and right logarithmic departures share the same reflected mantissa at arbitrary scales, with limiting right/left ratio ρ−1.

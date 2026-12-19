@@ -88,3 +88,5 @@ The [one-value finite path-deck read](https://github.com/eliottcassidy2000/math/
 - [Many-apex binary rim charge law](https://github.com/eliottcassidy2000/math/blob/ff381f15f87460696c54b9507aaa434a517e934f/research/graphic-charge-many-apex-rim-binary-sharp.md): the large-rim degree depends on hub count and one hub-connectivity bit. Finite construction only.
 
 - [All-width binary many-apex reduction](https://github.com/eliottcassidy2000/math/blob/85d92302b6e6abc8845c196626bcefc0c12c71b8/research/graphic-charge-many-apex-all-widths-connected-subset-invariant.md): three rim regimes reduce exactly to connected hub subset charges, with closed independent-hub and path-hub formulas.
+
+- [Exact cograph hub charge recursion](https://github.com/eliottcassidy2000/math/blob/8ced5e6c781e184de179e846697cb45d3ce953e0/research/graphic-charge-cograph-hub-connected-subsets-exact.md): one part may carry dependence at a join; at a union reuse dimensions and keep the marked total. Computes every rim width for cograph hubs.

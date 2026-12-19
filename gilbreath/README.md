@@ -453,3 +453,7 @@ Every minimum bank comprises the compulsory cuts 3–1114 and 42 of 1666 eligibl
 ## Global threshold budget at all distances
 
 Minimum upper-threshold reads: d through 1069, 1071 at distance 1070, and 2d−1070 through the ceiling 1112. All optimum banks are characterized; the 1070 boundary has exactly 47,219,269 optima. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/756be9e7bf583c819428b105a81bcf54e0f54727/research/gilbreath-global-threshold-budget-for-every-distance.md). This is the finite five-row model.
+
+## Full endpoint values cannot improve the optimal threshold banks
+
+With arbitrary symbol errors scored by Hamming distance, exact endpoint values and true upper-threshold bits give the same singleton census, deadline distance, global minimum-size curve and classified minimum banks. An exact same-suffix bad tape matches every endpoint from 1115 and the actual six-slot state by 1120. [Exact-bitset proof and replay](https://github.com/eliottcassidy2000/math/blob/e6f122479a4ea251b2d8b60fd5b4f6c6e3b0fa70/research/gilbreath-exact-endpoints-same-optimal-threshold-banks.md).

@@ -1,0 +1,3 @@
+# Near-ceiling integral gaps at any split depth
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/blob/06fae1c1da124037db41f4cfb27ad6a28af44825/research/pollock-near-ceiling-integral-shell-deep-split-obstructions.md). The first two positive fixed-center defects are 20a−4 and 24a−12. A represented norm gives defect 24a−48 between them at a≥12, simultaneously divisible by any prescribed finite product of split-prime powers. This complements Euler's fractional-inset repair and distinct corner fence; it is not a global representation obstruction. Next test: whether an alternate center or singleton changes this particular family into a usable certificate while keeping the target fixed.

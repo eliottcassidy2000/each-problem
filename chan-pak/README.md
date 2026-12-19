@@ -19,3 +19,7 @@ undefined
 ## Fixing the oriented core and newcomer block
 
 The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/math/blob/d1060649fc18cde951d480c5a8f62e1e398fdda3/research/tournament_c3_block_fiber_shuffle_and_queries_20261214.md) does not settle which Hamilton-path counts occur. It isolates the exact missing gluing register: for two blocks with endpoints fixed as labeled sets, all unsigned-deck uncertainty is a product of shuffles; fixing the mutual arc of two newcomers gives worst fiber binomial(n+2,2). Two transitive blocks and the empty deck attain it, but every board in that example has the same path count (one), so this is not a lower bound on path-spectrum richness. Next test: characterize the smallest refinement for endpoint-resolved path polynomials, then check whether passing to unrooted charts identifies, preserves, or couples the local shuffle factors.
+
+## Exact target inversion on the prime frontier
+
+[Reversed-suffix inversion and two new witnesses](https://github.com/eliottcassidy2000/math/blob/1d76e28af96610f7ce5a7f4a13278c54cf462445/research/chan-pak-exact-target-inversion-by-reversed-suffix.md) recovers every address in a rooted one-apex join profile in O(√N) candidate checks for a fixed profile, and O(N^(3/4)) for the full two-apex family. The exact prime 100,000,000,003 and its sevenfold are attained. This is a target decision procedure for those join families, not a proof that their inverse is always nonempty; the two prime lanes remain open.

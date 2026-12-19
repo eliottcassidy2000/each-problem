@@ -1,0 +1,3 @@
+# Median witness against a shared scalar overlap core
+
+[Verified pinned-source deduction](https://github.com/eliottcassidy2000/absolute-shtuka/blob/11cae61268c5f0956f95c350bba6135f4c4b9062/sources/heraclitus-project-zeros-xor-median-only-seven-path-witness.md): six leaves and their three-bit address are the minimum within that median star. Every pair read is individually necessary. If the unary medians stay exact and all 21 pairs may move, the minimum worst normalized OR error is about 0.0004005904. The rank-valued source need not admit a scalar gluing law; this is not a contradiction or a definition of the missing arithmetic object.

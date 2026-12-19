@@ -461,3 +461,7 @@ With arbitrary symbol errors scored by Hamming distance, exact endpoint values a
 ## Exact endpoint beats an upper comparison outside the eligible palette
 
 The bank {29,1985,5803} has upper-threshold distance zero and exact-endpoint distance one; every proper subset has exact distance zero. Only cut 1985 needs the exact read. Its single shallow state carries both endpoint excesses −16 and 0; the zero carry cannot pass the last upper threshold. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/0bb2f0091695831cfa0d47d55f438e17812bfc09/research/gilbreath-exact-endpoint-beats-threshold-outside-eligible-palette.md).
+
+## Unique middle upgrade, with arbitrary later banks
+
+For any fixed true prefix through cut 0–44, the only effective middle endpoint upgrade is 1985 with at least 29 gaps fixed. A suffix bank detects it precisely when it hits 5803–5871 and avoids cuts below 5803. Separate full bad tapes match every exact endpoint from 5803 and 5872 for the cheaper and exact carries, respectively. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/74a8ec77288be633dcfe2f570503c8278637f462/research/gilbreath-unique-endpoint-pivot-and-arbitrary-suffix-banks.md).

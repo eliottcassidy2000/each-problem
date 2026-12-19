@@ -1,0 +1,3 @@
+# Twice-prime squarefree kernels
+
+[Classification](https://github.com/eliottcassidy2000/math/blob/ca2a1942ce7283a8499fe1877e4c979b38d18002/research/heraclitus-erdos935-twice-prime-kernel-one-remaining-pell-rail.md) and [index roughness](https://github.com/eliottcassidy2000/math/blob/cb3dc9e231e116806451dd713d5a3182e34f3ce4/research/heraclitus-erdos935-pell-companion-index-roughness.md). The odd starts are 1 and 7, and the reverse even nonsquare-center starts are 2 and 98. The previously solved square-center start is 48. The only remaining family has a norm-one companion Pell center whose prime squareclass is unknown; each fixed odd divisor of its index eventually fails, and 7 fails outright. These restrict a named sector, not all #935 outliers.

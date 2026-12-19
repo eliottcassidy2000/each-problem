@@ -389,3 +389,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Finite-depth all-spares plateau](https://github.com/eliottcassidy2000/math/blob/c2745b5fffaa82a6af1437d4ec12ff6de39de39a/research/rule126-outlier-plateau-uniform-finite-depth.md): the exact local classification holds uniformly even for growing outlier count e if N+b−2e≥4096 and every shifted reading depth is at least 8.
 
 - [Nonlinear growing-outlier minimax](https://github.com/eliottcassidy2000/math/blob/77a719997dee4a290bd90dd5077e1b435de6b92a/research/rule126-growing-outlier-nonlinear-minimax.md): two genuine rational profiles give an indistinguishable transcript even on the entire depth bank. One spare attains the asymptotic optimum as N−2e grows, under the independent-error envelope.
+
+- [Adaptive exact Rule 126 packet budgets](https://github.com/eliottcassidy2000/math/blob/792a154eaf1486d8e2a0a6207a685d33fb9680da/research/rule126-adaptive-exact-ratio-read-budget.md): seven fixed depths are sharp in the enlarged one-mass model; feedback uses six, or nine with ratio alone. Add twice the outlier count in each case.

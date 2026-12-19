@@ -369,3 +369,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Rule 126 minimum local dimension addresses](https://github.com/eliottcassidy2000/math/blob/d933134ffba9a61f64f337c7b187eb90a5e61d51/research/rule126-local-dimension-rare-repeat-classification.md): the least local dimension occurs exactly at binary addresses of zero adjacent-repeat density. The uncountable extremal set has Hausdorff dimension zero.
 
 - [Sharp factor-three comparison of Rule 126 columns](https://github.com/eliottcassidy2000/math/blob/1ea47c7229f93a97f0a79542c04dcfa014e97491/research/rule126-column-marginals-sharp-factor-three-and-central-seam.md): both marked marginals have the same lower and upper local dimensions everywhere. At the central seam their one-sided mass ratios approach 3 and 1/3; symmetric dyadic masses agree from depth three.
+
+- [Exact Rule 126 symmetric-collar range](https://github.com/eliottcassidy2000/math/blob/40b605545a676d3e1d4a12560ad608a8f611a767/research/rule126-central-symmetric-collar-maximal-and-opening-laws.md): radii at most 1/8 and the whole panel are the only equality cases. The two boundary openings obey exact dyadic power laws.

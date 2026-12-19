@@ -244,3 +244,5 @@ Force the needed suffix budget for actual prime gaps, rather than passing each f
 - [Sign-independent equivalence for infinite synthetic phase ratios](https://github.com/eliottcassidy2000/math/blob/8c9009d691e83e385be10278e60723e382aed733/research/gilbreath-infinite-phase-ratio-sign-independent-rank-zero.md): triangular rank-zero spill inversion preserves the first differing site; four odd Taylor reads detect it. Whole analytic ratios, not point collisions.
 
 - [One sharp Taylor read for synthetic phase ratios](https://github.com/eliottcassidy2000/math/blob/eedebd2b8e0921c63eaf8b1c732a98ebcc067f6a/research/gilbreath-phase-ratio-single-taylor-read-sharp-margin.md): a marked departure pins both ranks on an excursion, reducing the first difference to at most two amplitudes. Exact least separation at each depth, with finite witnesses.
+
+- [Exact signed bias counts without calibration](https://github.com/eliottcassidy2000/math/blob/4a982263e36997bad448379249a69c35de238340/research/gilbreath-uncalibrated-phase-ratio-exact-bias-count.md): first-visible site R allows 1, 2R+1 or 2R+2 biases, with a rank-zero spill test and sharp examples.

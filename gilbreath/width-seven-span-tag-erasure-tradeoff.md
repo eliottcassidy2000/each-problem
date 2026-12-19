@@ -1,0 +1,3 @@
+# Width-seven compressed span-only tags with one fresh erasure
+
+With true parity, one wrong comparison sign and separate one flagged erasure, the exact read tradeoff is impossible with one symbol, three reads with two symbols, and two reads with three or more. The lower bounds come from actual primes; the read budgets are upper-certified by the cap-14 necessary wheel. [Proof and replay](https://github.com/eliottcassidy2000/math/blob/bb5ecaedd10283c92d24a4b5848643e08c4d7c8c/research/heraclitus-gilbreath-width-seven-erasure-span-tag-pareto.md). This does not settle the anchored wall.

@@ -1,0 +1,3 @@
+# Full unsigned gap rules
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/985871a948ec4569f424d91147f0d1a6eb69a41e/research/heraclitus-erdos592-full-unsigned-gap-rule-ordinal-closure.md). A triangle-free graph on the ordinal tape host, whose adjacency depends on the full named absolute gap tape alone, always has a red set of full ordinal type. The origin either has a full-type independent neighborhood or bounds all neighborhoods: each neighbor set decomposes into finitely many order-preserving sign/magnitude cells mapping into the origin neighborhood. A countable slot choice then supplies the red set. Arbitrary signed reads and the full problem are not covered.

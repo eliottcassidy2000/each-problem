@@ -14,3 +14,5 @@ The [prime-index pair construction and two-slot height obstruction](https://gith
 - [kaczynski-proportional-center-height.md](kaczynski-proportional-center-height.md)
 - [euler-arbitrary-dependent-center-density.md](euler-arbitrary-dependent-center-density.md)
 - [littlewood-taller-center-arbitrary-envelope.md](littlewood-taller-center-arbitrary-envelope.md)
+
+[Petersen five-piece slice and positive local lift](https://github.com/eliottcassidy2000/math/blob/9ea739b3856ce26b7d692e49b70f27c95a31d13f/research/pollock-petersen-five-sum-balanced-all-moduli.md): the ten pair indices satisfy (A+2I)y=h·1 and reconstruct five integers of total 3h. Two pairs plus one singleton cover every residue at fixed total index, with positive representatives of height within 110hM² of the balanced center for h≥25M. The next proof test is exact-height control, not a larger congruence bank.

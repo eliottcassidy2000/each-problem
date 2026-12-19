@@ -1,0 +1,3 @@
+# Local marked scalar-return repair
+
+Exact spectral separation is an independent lattice obstruction, even with a perfectly split original flag. In the two-scalar case the Smith factors of the cross block modulo the eigenvalue gap measure it. A finite unramified semilinear action with fixed scalar return eigenvalues attains the exact same optimal named-block index after trace-one averaging. [Detailed proof and replay](https://github.com/eliottcassidy2000/math/blob/21ee1aa43f3ff8082630b2fe62b72166cd15a5c9/research/heraclitus-absolute-shtuka-operator-compatible-flag-repair-spectral-index.md). This is strictly local and does not recover the absolute definition.

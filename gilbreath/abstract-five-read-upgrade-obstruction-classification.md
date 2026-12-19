@@ -1,0 +1,3 @@
+# Abstract five-read upgrade obstruction
+
+Every five-read coverage system without nested optimum banks contains a unique compulsory tetrahedral core. There are 81,920 labeled families and 960 unlabeled ones. The distinction between abstract masks and masks realized by prime windows remains essential. [Proof](https://github.com/eliottcassidy2000/math/blob/8f392f3b22e756f442051c0363629cf4609deb34/research/heraclitus-five-read-multicover-obstruction-classification.md).

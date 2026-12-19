@@ -13,3 +13,5 @@ Source: Junnosuke Koizumi, *Signed Domino Tilings and the ADE Classification*, a
 - [Logarithmic fluctuation covariance](https://github.com/eliottcassidy2000/math/blob/304874c984dd508ed5d1507b5a0baedbe6aef9d3/research/koizumi-domino-logarithmic-fluctuation-covariance.md): rigorous empirical log moments, with a relative-offset Bernoulli kernel for phase-locked pairs.
 
 - [Negative seam fold and full Smith defect](https://github.com/eliottcassidy2000/math/blob/e8b5f0d58b0bc09e8ba7d978a178dd7a60594379/research/koizumi-negative-cycle-fold-and-smith-defect.md): weighted D reflection sectors explain the square identity, and the original strip has exactly gcd(h,n)−1 order-two factors.
+
+- [Both seam Smith laws and dividing-height transport](https://github.com/eliottcassidy2000/math/blob/6f6bbfa2df5c84e50b3bd1ef48290dec2787bf9f/research/koizumi-cycle-both-seams-full-integral-smith-law.md): common cyclic presentations, exact positive torsion growth, and canonical splitting of new negative-seam bits.

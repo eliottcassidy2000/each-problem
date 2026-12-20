@@ -1,0 +1,3 @@
+# Exact Rule 118 seam clock and endpoint phases
+
+[Ring census](https://github.com/eliottcassidy2000/math/blob/5b024ecef2cc5427ba62111cf3fc33a1a845c146/research/rule118-zeckendorf-ring-clock-exact-census.md) and [sparse Poisson crossover](https://github.com/eliottcassidy2000/math/blob/4ad343cf71a675b653b687bd998e70020959532b/research/rule118-zeckendorf-clock-sparse-poisson-crossover.md). The local code gives a floor, not ceiling, run contribution on rings with a monomer. The winding transitions at square-root sparse density and has a separate endpoint law with finitely many monomers. No claim about Rule 30.

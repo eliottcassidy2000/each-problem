@@ -1,0 +1,3 @@
+# Joint wheel witnesses and admissible-mask capacity
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/c15315cab988c7797ad9e9cf0059af4a00fe8710/research/gilbreath-joint-wheel-witness-mask-capacity.md). A fixed tuple of small-prime omissions determines a subcube of masks, and the union over tuples is exact. The largest free dimension estimates the log-count to within the Chebyshev sum. For disjoint strict guards of at most five gaps, the maximum count at span H is 2^{Theta(H/(log H)^{8/5})}. In particular, even 2^{epsilon R} admissible masks require the full 8/5 span exponent. This is a local-admissibility bound only.

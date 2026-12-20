@@ -1,0 +1,3 @@
+# Exact boundary and finite zoom tail
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/7b8794b2cea682acb56e05d287aaab85cd398a9a/research/gilbreath-ferrers-nine-ticket-boundary-cantor-tube.md). The nine-ticket boundary is two order-eight, three-digit Cantor sets. At every small scale feasible components and infeasible holes occur in equal numbers at equal lengths, apart from the central interval. The tube oscillates periodically after dimension normalization; the same profile exactly governs the finite zoom correction by a deterministic shift above the unresolved scale. Synthetic budget theorem only.

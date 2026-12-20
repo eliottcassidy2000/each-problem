@@ -1,0 +1,3 @@
+# Binary broadcast feedback boundaries
+
+[Verified proof](https://github.com/eliottcassidy2000/math/blob/31b1a7d64d8e20cc12f4460ed668922b5e4ec324/research/broadcast-global-star-equality-and-two-parent-merge.md). Extremal asymmetric star banks consist of the reflected core and arbitrary garblings of its starter. A single two-parent merge in the four-report equal-strength architecture cannot improve three-read accuracy. Two-read joint-TV envelope: 3/2−sqrt(2−2δ) through 1/9 (also Gauss, Cauchy and Weil), sqrt(δ)/2 through 1/4, and 1/4 thereafter. This is measured against the global star optimum, not the loss relative to one's particular matched star.

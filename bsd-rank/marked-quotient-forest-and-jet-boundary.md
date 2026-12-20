@@ -1,0 +1,3 @@
+# BSD rank manuscript: keep the named gluing
+
+[Proof map and finite transfer tests](https://github.com/eliottcassidy2000/math/blob/0ceda15314a79ab173dac439ac799eebc1614d89/research/bsd-rank-method-common-quotients-marked-jets-transfer.md). The forward direction compares the same global space rowwise and columnwise; the converse has separate Gram-realization, support, arithmetic descent and independence stages. Proven module-level tests: weighted forest quotient lower bound and exact cycle correction; finite phase cancellation; sharp two-jet alias at degree twice the thickness. The December 19 manuscript is the source, not independently verified here.

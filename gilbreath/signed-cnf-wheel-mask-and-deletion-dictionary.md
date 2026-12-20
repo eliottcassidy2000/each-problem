@@ -1,0 +1,3 @@
+# Signed CNF and deletion dictionaries
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/8b63fe5d774fbd9cfd5b6ba900bc5718995eb8dd/research/gilbreath-signed-cnf-wheel-mask-and-deletion-dictionary.md). At optimal five-gap span for bounded incidence and polynomially many clauses, a mask passes exactly when the marked variables satisfy signed CNF. The same bank realizes unsigned clause transversals under full-union deletion and violations-only transversals for a selected mask. A deterministic polynomial-span version gives NP/#P completeness of mask existence/count under the corresponding reductions. This is local admissibility only.

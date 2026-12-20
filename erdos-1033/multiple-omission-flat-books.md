@@ -1,0 +1,3 @@
+# Multiple omitted ports in the shared class
+
+[Proof and finite checks](https://github.com/eliottcassidy2000/math/blob/09f95f81fda621b295b61e7ace16c49e319e39f6/research/heraclitus-erdos600-1033-multiple-omission-flat-books.md). In the tripartite complete-interface construction, if each A vertex chooses s B neighbors and omits r C neighbors, let d=as/b, e=dr/c, L=d−e and R=r/gcd(c,r). When d,e are integers, L≥max(s,c−r) and L>R, the average book cap L is attainable exactly when s|be. A cyclic-interval design stays within R extra pages, with the exact one-page toll when r divides c. This is a host result, not a solution to #600 or #1033.

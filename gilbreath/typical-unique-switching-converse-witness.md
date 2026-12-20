@@ -1,0 +1,3 @@
+# Typical unique converse switch witness
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/e2cd77e7128d6ab812c49f026b8d2867e82c6af9/research/tournament-switching-converse-typical-unique-witness.md). Conditional on a benchmark reversing involution, signed equalities in a bounded-degree edge-orbit graph give exponentially small chance of any other switching symmetry. Almost all self-converse switching classes have a unique witness. Exactly the fixed-free even benchmark can typically lift to a genuinely self-converse tournament; the even lift proportion is 1/(m+1) up to exponential error.

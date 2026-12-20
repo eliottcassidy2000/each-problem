@@ -1,0 +1,3 @@
+# Variable floor slack in the #600/#1033 omission host
+
+[Proof and finite replay](https://github.com/eliottcassidy2000/math/blob/92b6b65bc29a195f510a3a6928c5c1761ee26b21/research/heraclitus-erdos-omission-book-variable-floor-edit-square-root-transition.md). In the complete two-sided single-omission host, with two shores of size d=r+2, reaching the optimal cap while sacrificing at most t pages of floor costs 2r−t−min(t,⌊r/t⌋) label edits when 1≤t and 2t<r. The square-root transition comes from mandatory deletion of a multiplicative rectangle in the remaining high–high block. This does not prove either unrestricted Erdős statement. See also [#1033 index](../erdos-1033/).

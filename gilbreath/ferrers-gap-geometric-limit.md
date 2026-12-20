@@ -1,0 +1,3 @@
+# Ferrers schedule spacing
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/854a30a3a596cf331ab06f1b54adf661ff4d7cc8/research/gilbreath-ferrers-gap-geometric-limit-and-tail.md). In the fixed-multiset synthetic batch model, the exact adjacent gap converges in total variation to a function of two independent geometric runs. The limiting tail has an explicit power exponent and a logarithmic correction when the two run rates tie, except at bases (2,2). Quantiles stay bounded, but the limiting mean diverges. Neither the run law nor the mean applies to the true prime gaps or decides the Gilbreath wall.

@@ -1,0 +1,3 @@
+# Elliptic tournament reads and the BSD rank input
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/d176ca92d980d53eabc22038651cfbb56fe8b5b1/research/elliptic-point-tournaments-two-anchors-and-neighborhoods.md). Two named anchors read every finite-field point count. The quadratic-character difference tournament on an odd point group goes beyond the count: two curves over F_7 with the same trace and cyclic group produce different unmarked tournaments. This is a local comparison, not a proof or verification of the BSD rank preprint. Next global test: retain named reductions of the same rational points and maps rather than comparing isolated graph isomorphism classes.

@@ -1,0 +1,3 @@
+# Elliptic Paley face decoder (finite model)
+
+[Exact theorem and proof](https://github.com/eliottcassidy2000/math/blob/c0a0edb4aa20e679ccfa898b3d91e7e1b319e143/research/elliptic-paley-unsigned-cyclic-face-apex-trace-reconstruction.md): for a rootless monic cubic over F_p, p≥7, p≡3 mod4, unsigned cyclic face degree uniquely identifies the apex and recovers |a_p|, with a Hasse gap. Full incidence determines orientation up to global converse; one named arrow chooses signed a_p. The unsigned and oriented automorphism groups agree. Scope is finite-field local trace recovery, not an RH proof or a global height estimate. Next test: retain a common integral comparison and link local trace observations across primes.

@@ -1,0 +1,3 @@
+# Polynomial exact deletion at optimal five-gap span
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/b0194b2be977c95069784352edd88e54a86362c2/research/gilbreath-optimal-span-polynomial-exact-deletion-private-wheels.md). One private complete group per designated wheel forces a separate deletion. Local sifting protects the other wheels without a shared primorial, and polynomial wheel cutoff bounds core–padding collision correction uniformly. Every deletion count up to R^eta occurs at span O(R(log R)^(8/5)) for some absolute eta>0, with all masks admissible. Prime adjacency and maximal loss are not asserted.

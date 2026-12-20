@@ -1,0 +1,3 @@
+# Shared #600 / #1033 omission host: exact boundary correction
+
+For n-by-2n shores the exact first-block count requiring spread three is (5/6)n²−(8/9)n log n+O(n). The limiting phase proxy misses a harmonic boundary strip in each band. The [detailed proof and exact fixed-rational-shore sweep](https://github.com/eliottcassidy2000/math/blob/fcd61f600959439b5ac35c60284a85c612605cbc/research/heraclitus-erdos-omission-finite-quadratic-scan-log-boundary.md) replay 60,264 instances and distinguish the integer test from the limiting phase approximation. This is progress for the common host, not a solution, disproof, or extremality assertion for either unrestricted problem.

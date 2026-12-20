@@ -1,0 +1,3 @@
+# Exact two-name panel optimum
+
+[3–11 and all equality shapes](https://github.com/eliottcassidy2000/math/blob/a03ef0473f6bb32b1fc4adf764a943ba592cca79/research/gilbreath-two-name-exact-three-through-eleven.md); [12–17](https://github.com/eliottcassidy2000/math/blob/7314021f1140d70faac21573d181c6212e5ea6f7/research/gilbreath-two-name-exact-twelve-through-seventeen.md); [18](https://github.com/eliottcassidy2000/math/blob/b9fd141fae7b859e3db0cd1b3cc8be7dcf7d2318/research/euler-gilbreath-two-name-exact-eighteen.md); [19 and above](https://github.com/eliottcassidy2000/math/blob/2c43cd50128df527bc521488f0149a59bce2e1e6/research/hadamard-gilbreath-two-name-all-optimal-unread-graphs.md). This concerns deterministic synthetic inverse norms, not prime adjacency.

@@ -1,0 +1,3 @@
+# Prescribed absolute rank phase for consecutive-prime aliases
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/db62425a4f1d3f821cab97be6e4db6fee206c31d/research/gilbreath-zero-two-prescribed-absolute-rank-phase.md). Packing a whole cycle of rank-offset pairs into a single admissible prime tuple makes the unknown base rank irrelevant. Under prime tuples, zero-versus-two append aliases occur arbitrarily far out in every desired absolute rank class with the fixed wheel, not merely in some common class. The finite offset construction is unconditional; the wall from 2 remains open.

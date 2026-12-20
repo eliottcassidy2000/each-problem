@@ -1,0 +1,3 @@
+# Three-read feedback outside broadcast trees
+
+[Proof and witnesses](https://github.com/eliottcassidy2000/math/blob/50ad38daf97ade6b9f993295b86d15ae461d8757/research/broadcast-three-read-nontree-sharp-parity-switch.md). Exact worst-case gain 1/4 for globally sign-symmetric binary experiments with at most three distinct reads. Parity selects one of two independent payload observations; fixed triples all miss a quarter of the cases. In the designated-selector nonnegative Fourier family the sharp gain is 1/12. Neither result contradicts [Euler's symmetric tree no-feedback theorem](https://github.com/eliottcassidy2000/math/blob/073efc6cec095ddd6f9076d6489229dadce98312/research/euler-broadcast-three-read-no-feedback.md) or implies a reconstruction threshold.

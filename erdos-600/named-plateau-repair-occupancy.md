@@ -1,0 +1,3 @@
+# Named repair counts at the omission plateau
+
+Counting physical labels rather than endpoint table types, the first plateau for r=5 has 110,160 assignments, and full slack has 4,722,192. At full slack the dominant partition family has coefficient (r!)²[z^r](Σ z^j/(j!)²)^(r+1), up to the choices of orientation and the empty column. This gives a conditioned occupancy law with limiting nonempty-row fraction 0.715147…. [Exact proof](https://github.com/eliottcassidy2000/math/blob/fc1816bf11a895285b62e9e3ef7cf308acbd106b/research/heraclitus-erdos-omission-book-labeled-plateau-count.md). Reference host only.

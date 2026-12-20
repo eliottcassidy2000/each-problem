@@ -1,0 +1,3 @@
+# Ordinary skip links and fixed-ray profiles
+
+[Proof on math/main](https://github.com/eliottcassidy2000/math/blob/e61f98691dd17b78f14e6a87a74f810f69e908be/research/project11-skip-links-invisible-to-all-marked-lift-stages.md). Nonadjacent triangular entries preserve every marked liftable kernel but can change the fixed-mode torsion in the full ordinary cokernel. The specialization T=1, taken on the finite presentation before dualizing, reads the missing integral extension. Next geometric test: find a comparably named specialization of the marked integral overlap; no such Witt or geometric identification is claimed.

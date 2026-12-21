@@ -63,3 +63,6 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Complete all-width one-apex gap census](https://github.com/eliottcassidy2000/math/blob/521894a110ccb23a0da515ef348b7c907b387a1b/research/chan-pak-all-one-apex-width-gap-complete-census.md): exactly two possible reduced widths per dyadic band, O(N log N) gap census; 392,917 exclusions at N=2^20.
 
 - [Strong seam tensor; r=11 full endpoint-gap closure](https://github.com/eliottcassidy2000/math/blob/e743b5bc45e37173c8b607d2ec9d1616456717d9/research/chan-pak-strong-two-apex-single-seam-all-splits.md): exact marked gluing H=h_A h_C+l_A l_C−1, all-width split search, 49/63 size-four-bank misses; closes Euler's sole five-terminal survivor 8,394,997.
+
+- [Exact one-way seam summary theorem](https://github.com/eliottcassidy2000/math/blob/bdfc6e8cd1af31d4cc6f3afe2e45d1f8912e8d14/research/chan-pak-single-seam-exact-communication-residue-register.md): 2k−3 bits mod2^k, quadratic width all-k; linear-width census through k11.
+- [Sharp rank-one swap correction](https://github.com/eliottcassidy2000/math/blob/00154c3d6b0c966da9d106315b8dbfd9faac9a4c/research/tate-rank-one-swap-error-exact-tournament-edge-budget.md): rank after regrouping is at least binom(d,2), exactly attained; distinct from bit protocol and Tate's small-block model.

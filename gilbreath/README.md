@@ -702,3 +702,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact global extremal wheel drift and fixed-root minima](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-ultimate-four-wheel-global-minimum-drifts-fixed-root-lifts.md): 84,714,803 / 2,852,779 / 173 / 882,473, respective widths80/54/101/84.
 
 - [Raw101 complete 838 shared guard panel](https://github.com/eliottcassidy2000/math/blob/19efc8798ff8a9e29f14ef4b886ee0f6c5e516fa/research/gilbreath-raw101-838-shared-guard-panel-and-exact-wheel-moments.md): all 17,199 omitted offsets covered, 2,869-digit modulus instead of ≥17,980, lower464; exact safe-phase variance.
+
+- [Raw101 fixed-phase weighted dual and bounded panel](https://github.com/eliottcassidy2000/math/blob/a4707d32b8497c717796cc97135e6821bc57ac3d/research/gilbreath-raw101-weighted-capacity-dual-and-bounded-guard-panel.md): largest guard 4201–6863; exact 857-guard cover, conditional realization only.

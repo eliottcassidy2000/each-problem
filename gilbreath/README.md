@@ -630,3 +630,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Cap-box rank and directed frontier](https://github.com/eliottcassidy2000/math/blob/cc4100e272278d56de4a2e6f39205e2297f8ae41/research/gilbreath-crown-cap-box-rank-all-characteristics-asymmetric-frontier.md): all-field rank formula, exact through K160, full asymmetric matrix and reciprocal repair; all-width upper conjectural.
 
 - [All-width proof of sharp asymmetric crown frontier](https://github.com/eliottcassidy2000/math/blob/a3aa84943bc02155cc63dd871c3de578b8219909/research/gilbreath-crown-asymmetric-cap-frontier-all-width-proof.md): proves prior conjecture for every K≥4, via triangular loss and fixed stencil rank tables.
+
+- [All-width sharp forbidden-cell frontier](https://github.com/eliottcassidy2000/math/blob/4635eddada072113cf4dd5d0e64604b084b532ed/research/gilbreath-crown-all-width-zero-rectangle-compression-shadow-proof.md): compression plus squarefree shadow proves optimality even with varying forbidden colors.

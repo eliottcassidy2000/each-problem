@@ -678,3 +678,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Three-shore entropy and extreme fibres](https://github.com/eliottcassidy2000/math/blob/27e5adeee4b2591a519f8b23cc3963e5979c5e35/research/gilbreath-three-shore-collapse-entropy-exact-zero-one-fibres.md): 27 states/61 arcs, exact recurrence and 2 versus 5 four-step clocks.
 
 - [Three-shore excursion paired-checkpoint wheel and CRT height](https://github.com/eliottcassidy2000/math/blob/e06c80534211e47e102b428a4942b0926331fed8/research/gilbreath-zero-excursion-paired-checkpoint-unique-crt-height.md): exact forced primes, unique ±2 local alignment, square-root marked lift bound.
+
+- [Marked height two residue-class constants](https://github.com/eliottcassidy2000/math/blob/ed22c19dd7be36601deb7ce2b3d4c677c16c3f1d/research/gilbreath-excursion-marked-height-two-residue-asymptotic-constants.md): exact K0=1 or3, asymptotically sharp balanced first product, r3,4 require K5.

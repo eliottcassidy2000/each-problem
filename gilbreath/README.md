@@ -698,3 +698,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Uniform unpadded twelve-clock Prouhet separation](https://github.com/eliottcassidy2000/math/blob/422d509b0ff6311826342372e09d897464d223e6/research/gilbreath-prouhet-uniform-unpadded-twelve-clock-minimal-glue.md): shortest fixed seven-cell glue, every row through apex differs at all moment cutoffs.
 
 - [Three/four-shore ultimate active wheel caps](https://github.com/eliottcassidy2000/math/blob/7cb25e9f2c6e4438b59c41d229b5e6c27c8d3223/research/gilbreath-three-four-shore-ultimate-all-active-prime-wheel-caps.md): ternary 80/54 and quaternary 101/84 are exact local ceilings with all relevant primes active.
+
+- [Exact global extremal wheel drift and fixed-root minima](https://github.com/eliottcassidy2000/math/blob/main/research/gilbreath-ultimate-four-wheel-global-minimum-drifts-fixed-root-lifts.md): 84,714,803 / 2,852,779 / 173 / 882,473, respective widths80/54/101/84.

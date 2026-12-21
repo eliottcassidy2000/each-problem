@@ -59,3 +59,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [One-apex mirror quadratic height carrier](https://github.com/eliottcassidy2000/math/blob/ce244cf2e72eddfb26e461476382b4fd82dedece/research/chan-pak-one-apex-mirror-deficit-square-root-carry.md): exact binary gap formula and square-root steering for all symmetric multi-marks.
 
 - [Asymmetric mirror tensor and sharp endpoint gap](https://github.com/eliottcassidy2000/math/blob/dbbd15b15dda79d21631f413998345b3f6bad2b8/research/chan-pak-asymmetric-mirror-four-coordinate-law.md): independent forward/reverse shores; smallest two Hamilton counts differ by 3N/2 even over all masks in the chart.
+
+- [Complete all-width one-apex gap census](https://github.com/eliottcassidy2000/math/blob/521894a110ccb23a0da515ef348b7c907b387a1b/research/chan-pak-all-one-apex-width-gap-complete-census.md): exactly two possible reduced widths per dyadic band, O(N log N) gap census; 392,917 exclusions at N=2^20.

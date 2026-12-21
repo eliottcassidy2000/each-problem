@@ -36,3 +36,5 @@ One canonical directory per target. Use the per-problem README for status, bound
 - [Twin prime conjecture](../twin-primes/README.md)
 
 - [A000568 recursive tournament symmetry readout](../a000568/README.md)
+
+- [MRB constant arithmetic and comparison geometry](../mrb/README.md)

@@ -1,0 +1,3 @@
+# All-order witness extension versus minimality
+
+[Exact theorem and example](https://github.com/eliottcassidy2000/math/blob/3d8ac54433f167908d4748da9b9dc977cf4326b6/research/selfridge-witness-nerve-infinite-clique-profinite-address.md): every finite clique of prime divisors of k·2^e+1 extends to an infinite compatible clique inside the same admissible exponent cylinder. A profinite exponent realizes that clique, but no natural exponent can. Applies to every positive k; no minimality claim. Next proof test must track actual prime exponents or finite covering certificates, not existence of all-order co-divisibility alone.

@@ -69,3 +69,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 
 - [Four-private-arc strong gate](https://github.com/eliottcassidy2000/math/blob/f4d88bd50756c86f50e33903c1c7efe2da52dda7/research/chan-pak-four-party-six-vertex-intersection-gate-and-communication.md): four-party AND on6, no five-private gate through7; ordered communication budgets.
 - [Exact sparse K4 query split](https://github.com/eliottcassidy2000/math/blob/62843693e4467708cf98e5942ee909a7882177b6/research/chan-pak-k4-sparse-strong-border-fixed-seven-adaptive-six.md): seven fixed vs six adaptive strong-border measurements.
+
+- [All-scale two-public-vertex overlap decoder](https://github.com/eliottcassidy2000/math/blob/c21b6d89a9082f94661d66c6d04e862839aedc34/research/chan-pak-all-scale-two-public-vertex-overlap-decoder-padic-lattice-bridge.md): exact 6m+2 strong host, three/four-party numerical histogram, no untested interval. Not arbitrary count realization.

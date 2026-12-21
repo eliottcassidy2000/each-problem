@@ -668,3 +668,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact tournament third/fourth local coefficient](https://github.com/eliottcassidy2000/math/blob/787e2e983ca082abfbeed7af24c72805788ec2c6/research/tournament-prime-local-correlation-k4-k5-exact-dictionary.md): full K4 table, L=2 cancellation and ten-class K5 dictionary.
 
 - [Optimal two-lie physical bank](https://github.com/eliottcassidy2000/math/blob/67a8ec4bc6f6df8a016c30c63bc8f67a28e1a413/research/gilbreath-two-lie-optimal-fifteen-read-physical-bank.md): 15 fixed reads (16 if all base phases kept), residual-code lower bound on actual 128-prime-lane fibre. Adaptive 14 remains open.
+
+- [Exact nonsystematic two-lie depth frontier](https://github.com/eliottcassidy2000/math/blob/90d0c95e3907ad54401de6618d9dad1bf94f195c/research/gilbreath-two-lie-nonsystematic-depth-frontier-shallow-census.md): 20,16,16,16,15,15 at depths26–31; 43,008 shallow named-cell banks. Hadamard/Gauss independently close adaptive 14.

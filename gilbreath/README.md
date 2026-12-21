@@ -688,3 +688,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact height square-residue sign decoder and collision](https://github.com/eliottcassidy2000/math/blob/74e40bc2058621c792938da8cba095c6209d78f2/research/gilbreath-excursion-exact-height-square-residue-decoder-and-collision.md): unique cheap lift, sublinear conditional sign entropy, actual wheel collision-free through r18; explicit arbitrary-bank counterexample.
 
 - [Full and one-missing affine shore rigidity](https://github.com/eliottcassidy2000/math/blob/ade61507f05ac29bee0e0ef7330884bc49c3a3f8/research/gilbreath-shore-rigidity-exact-boundary-divisor-staircases.md): exact 2τ(l),4σ(l) staircase counts; sharper five-site nonzero literal rigidity.
+
+- [Same-scale shore rigidity diagonal bound](https://github.com/eliottcassidy2000/math/blob/688b36f2ee88690c73c75d046602f6e501330b5f/research/gilbreath-same-scale-shore-rigidity-sharp-diagonal-prime-witnesses.md): n≤k+l−1, exact actual five-prime nonzero collision, all64 bank unique three-shore slope.

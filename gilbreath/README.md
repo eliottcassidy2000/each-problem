@@ -666,3 +666,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Centered prime-local negative theta moments](https://github.com/eliottcassidy2000/math/blob/0904fa9f7e48050543839942954d3ce3aad05074/research/gilbreath-prime-local-centered-cycle-moments-negative-theta.md): exact bridge cancellation, second correlation coefficient, three actual seven-edge examples with negative joint interaction.
 
 - [Exact tournament third/fourth local coefficient](https://github.com/eliottcassidy2000/math/blob/787e2e983ca082abfbeed7af24c72805788ec2c6/research/tournament-prime-local-correlation-k4-k5-exact-dictionary.md): full K4 table, L=2 cancellation and ten-class K5 dictionary.
+
+- [Optimal two-lie physical bank](https://github.com/eliottcassidy2000/math/blob/67a8ec4bc6f6df8a016c30c63bc8f67a28e1a413/research/gilbreath-two-lie-optimal-fifteen-read-physical-bank.md): 15 fixed reads (16 if all base phases kept), residual-code lower bound on actual 128-prime-lane fibre. Adaptive 14 remains open.

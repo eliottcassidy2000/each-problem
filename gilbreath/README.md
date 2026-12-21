@@ -638,3 +638,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [All-color all-width zero rectangle theorem](https://github.com/eliottcassidy2000/math/blob/8a67fffd9381b444e0931ac4c1613a941b0fbced/research/gilbreath-crown-all-colors-zero-frontier-properly-colored-tree.md): proper spanning tree forces total width budget, proving fixed-color optimum unrestricted for every m≥4.
 
 - [Global mixed-color runner-up](https://github.com/eliottcassidy2000/math/blob/17a5cef69920bd214cf932b7fc2cb94c80a2b2f2/research/gilbreath-crown-global-mixed-color-runner-up-all-width.md): strict disconnected-shore bound and exact parity formula for every K≥3,m≥4.
+
+- [Global all-width forbidden palette law](https://github.com/eliottcassidy2000/math/blob/599e4f230181dfec444b8e9956e62afe7933d2c0/research/gilbreath-crown-global-full-palette-law-colored-incidence.md): stronger color incidence budget prices q colors, no disconnected improvement; exact positive capacity for K≥q+1.

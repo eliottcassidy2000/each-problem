@@ -566,3 +566,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact folded NFA affine rank](https://github.com/eliottcassidy2000/math/blob/355e7aeedd5b479b85a4d43716bc384004fd27d9/research/gilbreath-wheel-folded-nfa-exact-affine-rank.md): suffix-potential coboundaries generate true difference hull jointly, nonlinear rank expansion156→228 and coalescence0 at166, no independent sign assumption.
 
 - [Optimal late actual-word XOR banks](https://github.com/eliottcassidy2000/math/blob/30dc391cfd597037512c9c86b2ae45e080dcc773/research/gilbreath-folded-wheel-optimal-actual-word-xor-banks.md): true word counts105,58,28,20,6,2 and exact optimal fixed bits7,6,5,5,3,1; explicit physical masks verified. No new wheel or infinite-renewal claim.
+
+- [Exact one-lie brackets](https://github.com/eliottcassidy2000/math/blob/29bb2d6e4fa4749b72d4746ff9d20e94285be6bc/research/gilbreath-folded-fault-bank-eight-nine-exact.md): all six fixed-bank fault costs11,10,9,8,6,3; depth155 nonlinear code embedded using actual four additive circuits, depth150 classical bound.

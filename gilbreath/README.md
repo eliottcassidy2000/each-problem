@@ -644,3 +644,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact both-disconnected q=2,3 palette laws](https://github.com/eliottcassidy2000/math/blob/880ce8bf6538f49ca9205ffbd4a76cc692d5a826/research/gilbreath-crown-both-disconnected-two-three-palette-exact.md): closes 110–121 bracket to 110 at K8,m4, all widths.
 
 - [All-width both-disconnected four-color palette frontier](https://github.com/eliottcassidy2000/math/blob/d2ff8f5c89d171f333697312fc2652709bd716d7/research/gilbreath-crown-both-disconnected-four-palette-all-width.md): exact 30,60,120 at K8–10,m4, proof of repeated nonpure center excess.
+
+- [All disconnected palette capacities](https://github.com/eliottcassidy2000/math/blob/4cf3e58b8d183ac3666739ca72ea77f38dcfa144/research/gilbreath-crown-both-disconnected-full-palette-frontier.md): every q≥3,m≥q,m≥4, all widths. Three-candidate scalar maximum, explicit integral star construction.

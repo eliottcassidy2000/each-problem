@@ -570,3 +570,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact one-lie brackets](https://github.com/eliottcassidy2000/math/blob/29bb2d6e4fa4749b72d4746ff9d20e94285be6bc/research/gilbreath-folded-fault-bank-eight-nine-exact.md): all six fixed-bank fault costs11,10,9,8,6,3; depth155 nonlinear code embedded using actual four additive circuits, depth150 classical bound.
 
 - [Two-lie complementary-plane obstruction](https://github.com/eliottcassidy2000/math/blob/2351e6bc1c8a26da74b8804a181f9db67a8dcf45/research/gilbreath-two-lie-banks-complementary-plane-obstruction.md): exact costs12,12,9,5 at rows150–165; earlier14–15 and13–14. At155 Fourier inversion/certified clique forces one extra linear read beyond cardinality bound; explicit Nordstrom–Robinson masks attain12.
+
+- [Four-lie code grammar](https://github.com/eliottcassidy2000/math/blob/08cf01e5d0d14acb12597f4eeb0961eb2cee9f92/research/gilbreath-four-lie-five-circuit-column-grammar.md): uniform weighted XOR characterization, explicit 3→5 transition; exact four-lie costs19,16,9 at depths155,160,165, matching marked geometry and known short-code bounds.

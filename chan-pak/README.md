@@ -66,3 +66,6 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 
 - [Exact one-way seam summary theorem](https://github.com/eliottcassidy2000/math/blob/bdfc6e8cd1af31d4cc6f3afe2e45d1f8912e8d14/research/chan-pak-single-seam-exact-communication-residue-register.md): 2k−3 bits mod2^k, quadratic width all-k; linear-width census through k11.
 - [Sharp rank-one swap correction](https://github.com/eliottcassidy2000/math/blob/00154c3d6b0c966da9d106315b8dbfd9faac9a4c/research/tate-rank-one-swap-error-exact-tournament-edge-budget.md): rank after regrouping is at least binom(d,2), exactly attained; distinct from bit protocol and Tate's small-block model.
+
+- [Four-private-arc strong gate](https://github.com/eliottcassidy2000/math/blob/f4d88bd50756c86f50e33903c1c7efe2da52dda7/research/chan-pak-four-party-six-vertex-intersection-gate-and-communication.md): four-party AND on6, no five-private gate through7; ordered communication budgets.
+- [Exact sparse K4 query split](https://github.com/eliottcassidy2000/math/blob/62843693e4467708cf98e5942ee909a7882177b6/research/chan-pak-k4-sparse-strong-border-fixed-seven-adaptive-six.md): seven fixed vs six adaptive strong-border measurements.

@@ -686,3 +686,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Critical minority prime location process and coarse height](https://github.com/eliottcassidy2000/math/blob/4c730a7dc54e0b987f0293ebb54d34aa051fd688/research/gilbreath-excursion-critical-moment-point-process-coarse-height.md): intensity e^-x dy/y, exact compound-Poisson height product, orientation ambiguity and exponential advantage rate.
 
 - [Exact height square-residue sign decoder and collision](https://github.com/eliottcassidy2000/math/blob/74e40bc2058621c792938da8cba095c6209d78f2/research/gilbreath-excursion-exact-height-square-residue-decoder-and-collision.md): unique cheap lift, sublinear conditional sign entropy, actual wheel collision-free through r18; explicit arbitrary-bank counterexample.
+
+- [Full and one-missing affine shore rigidity](https://github.com/eliottcassidy2000/math/blob/ade61507f05ac29bee0e0ef7330884bc49c3a3f8/research/gilbreath-shore-rigidity-exact-boundary-divisor-staircases.md): exact 2τ(l),4σ(l) staircase counts; sharper five-site nonzero literal rigidity.

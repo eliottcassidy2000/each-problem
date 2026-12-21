@@ -704,3 +704,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Raw101 complete 838 shared guard panel](https://github.com/eliottcassidy2000/math/blob/19efc8798ff8a9e29f14ef4b886ee0f6c5e516fa/research/gilbreath-raw101-838-shared-guard-panel-and-exact-wheel-moments.md): all 17,199 omitted offsets covered, 2,869-digit modulus instead of ≥17,980, lower464; exact safe-phase variance.
 
 - [Raw101 fixed-phase weighted dual and bounded panel](https://github.com/eliottcassidy2000/math/blob/a4707d32b8497c717796cc97135e6821bc57ac3d/research/gilbreath-raw101-weighted-capacity-dual-and-bounded-guard-panel.md): largest guard 4201–6863; exact 857-guard cover, conditional realization only.
+
+- [Raw101 joint guard count and CRT modulus price](https://github.com/eliottcassidy2000/math/blob/8b831b7ae4fa1d16b185fc299b3894292dee613d/research/gilbreath-raw101-weighted-crt-price-and-joint-guard-frontier.md): count≥547, modulus≥1776 digits; conditional prime realization unchanged.

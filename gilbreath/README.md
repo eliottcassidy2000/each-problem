@@ -624,3 +624,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Primitive17 full secant error/erasure ladder](https://github.com/eliottcassidy2000/math/blob/4b8a5bb495218f2fa19376cfb8e31ce3814a376c/research/gilbreath-primitive17-all-distance-secant-banks-k33-duality.md): exact all-distance bank counts; unique failed two-triangle split, K3,3 complement; no prime adjacency claim.
 
 - [Cap6 pairwise wheel fiber and reflected triple obstruction](https://github.com/eliottcassidy2000/math/blob/204443fe6cff9d63da0d68a54db93f5b1667e0d7/research/gilbreath-cap6-three-prime-holonomy-pair-fibers-mirror-repair.md): exact weighted pair maxima, two compatible phase triangles, 2:3:2 single-site repair; synthetic carriers only.
+
+- [Reciprocal charge and torsion-free Boolean universality](https://github.com/eliottcassidy2000/math/blob/b3b64f9ab5e927e1be7afe5c2a23f1c40c17d06b/research/gilbreath-crown-reciprocal-charge-law-torsion-free-matrix-universality.md): full sharp balanced hidden block retained after reciprocal repair, finite support theorem.

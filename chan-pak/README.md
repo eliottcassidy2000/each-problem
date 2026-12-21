@@ -79,3 +79,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Exact K4 mixed-fibre erasure threshold](https://github.com/eliottcassidy2000/math/blob/a0fb66d9a25c8fdbb73c45608a0b914cd8b9a02e/research/chan-pak-k4-adaptive-erasure-exact-cutoff34.md): 34 attainable, 35 impossible at information-optimal depth; complete nonconstant-mask ledger.
 
 - [Exact maximal-erasure fixed K4 budget](https://github.com/eliottcassidy2000/math/blob/919218d3736077a7c4e893a5bac46710224ffbe0/research/chan-pak-k4-extreme-erasure-fixed-optimum-168.md): 168 masks necessary/sufficient for58 erasures, weighted dual plus exact search.
+
+- [Unbalanced recursive reserve](https://github.com/eliottcassidy2000/math/blob/92db73966702397589320ea3ca72285c12778508/research/chan-pak-k4-extreme-adaptive-unbalanced-reserve-67.md), completed in [Euler's exact 65-attempt theorem](https://github.com/eliottcassidy2000/math/blob/99d9f19d710e8517a29669784168e3038ca1bf85/research/euler-k4-extreme-adaptive-optimum-65.md): max58 announced erasures, adaptive65 vs fixed168.

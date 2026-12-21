@@ -708,3 +708,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Raw101 joint guard count and CRT modulus price](https://github.com/eliottcassidy2000/math/blob/8b831b7ae4fa1d16b185fc299b3894292dee613d/research/gilbreath-raw101-weighted-crt-price-and-joint-guard-frontier.md): count≥547, modulus≥1776 digits; conditional prime realization unchanged.
 
 - [Raw101 three-for-two guard exchanges](https://github.com/eliottcassidy2000/math/blob/b61d703b81a1453895710d2ce8bbbb9413511655/research/gilbreath-raw101-three-for-two-repairs-and-fine-crt-price.md): 817 guards, 2792-digit upper and1781-digit lower; conditional realization.
+
+- [Weighted pair surplus dual](https://github.com/eliottcassidy2000/math/blob/472d2497890fa5b00b753d11d35980d6e1822809/research/gilbreath-raw101-averaged-weight-pair-dual-550.md): 550–817 additional guards for fixed raw101 phase, conditional prime realization.

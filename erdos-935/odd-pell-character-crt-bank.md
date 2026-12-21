@@ -1,0 +1,3 @@
+# Independent characters in the odd Pell clock
+
+On the twice-prime square-left rail of Erdős #935, the odd coordinate tests at indices 3,5,…,21 constrain the unknown kernel prime to 2^−18 of the reduced residue classes compatible with any fixed even dyadic rung. The P₇ square and the q₁₅ relation are the two dependent rows. Arbitrarily many formal independent marks can be obtained using disjoint odd-prime indices, at the cost of a growing CRT modulus. [Proof and verified factor table](https://github.com/eliottcassidy2000/math/blob/11b3eab9ac1ba53bee18accfd2100f1e27630bb3/research/heraclitus-erdos935-odd-coordinate-independent-crt-bank.md). This is a congruence sieve, not a prime count or a solution of #935.

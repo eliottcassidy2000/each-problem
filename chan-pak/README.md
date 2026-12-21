@@ -71,3 +71,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Exact sparse K4 query split](https://github.com/eliottcassidy2000/math/blob/62843693e4467708cf98e5942ee909a7882177b6/research/chan-pak-k4-sparse-strong-border-fixed-seven-adaptive-six.md): seven fixed vs six adaptive strong-border measurements.
 
 - [All-scale two-public-vertex overlap decoder](https://github.com/eliottcassidy2000/math/blob/c21b6d89a9082f94661d66c6d04e862839aedc34/research/chan-pak-all-scale-two-public-vertex-overlap-decoder-padic-lattice-bridge.md): exact 6m+2 strong host, three/four-party numerical histogram, no untested interval. Not arbitrary count realization.
+
+- [K4 mixed-fault exact adaptive bound](https://github.com/eliottcassidy2000/math/blob/856580b23df3bf9f2b63820c4fda79e7bc308f94/research/chan-pak-k4-one-silent-lie-three-announced-erasures-exact.md): one silent lie and s≤3 erasures need exactly10+s attempts.

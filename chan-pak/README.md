@@ -77,3 +77,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Recursive physical probe reserve](https://github.com/eliottcassidy2000/math/blob/37eb468b97a2399851c506870461e0927a7815c2/research/chan-pak-k4-h-index-adaptive-erasure-reserve-23.md): exact K4 adaptive depth6+s through23 erasures, no rereads.
 
 - [Exact K4 mixed-fibre erasure threshold](https://github.com/eliottcassidy2000/math/blob/a0fb66d9a25c8fdbb73c45608a0b914cd8b9a02e/research/chan-pak-k4-adaptive-erasure-exact-cutoff34.md): 34 attainable, 35 impossible at information-optimal depth; complete nonconstant-mask ledger.
+
+- [Exact maximal-erasure fixed K4 budget](https://github.com/eliottcassidy2000/math/blob/919218d3736077a7c4e893a5bac46710224ffbe0/research/chan-pak-k4-extreme-erasure-fixed-optimum-168.md): 168 masks necessary/sufficient for58 erasures, weighted dual plus exact search.

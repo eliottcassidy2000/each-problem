@@ -662,3 +662,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Missing-crown pair local conjugacy and height barrier](https://github.com/eliottcassidy2000/math/blob/3f9a3d8a1c654bf521ebbeb0a1341242d6aa4189/research/gilbreath-missing-crown-pair-local-conjugacy-height-barrier.md): exact same-marked-lift obstruction; does not rule out unrelated actual prime blocks.
 
 - [ALL NINE original crown cells on actual consecutive primes in phase271](https://github.com/eliottcassidy2000/math/blob/4f52cf997e891d3d6e7ded6097557e40fb7eab72/research/gilbreath-original-nine-crown-all-actual-fixed-phase-complete.md): last accepted corner 3623615436 at 5,091,332,003,248,531. Finite original crown realization completed.
+
+- [Centered prime-local negative theta moments](https://github.com/eliottcassidy2000/math/blob/0904fa9f7e48050543839942954d3ce3aad05074/research/gilbreath-prime-local-centered-cycle-moments-negative-theta.md): exact bridge cancellation, second correlation coefficient, three actual seven-edge examples with negative joint interaction.

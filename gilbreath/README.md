@@ -640,3 +640,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Global mixed-color runner-up](https://github.com/eliottcassidy2000/math/blob/17a5cef69920bd214cf932b7fc2cb94c80a2b2f2/research/gilbreath-crown-global-mixed-color-runner-up-all-width.md): strict disconnected-shore bound and exact parity formula for every K≥3,m≥4.
 
 - [Global all-width forbidden palette law](https://github.com/eliottcassidy2000/math/blob/599e4f230181dfec444b8e9956e62afe7933d2c0/research/gilbreath-crown-global-full-palette-law-colored-incidence.md): stronger color incidence budget prices q colors, no disconnected improvement; exact positive capacity for K≥q+1.
+
+- [Exact both-disconnected q=2,3 palette laws](https://github.com/eliottcassidy2000/math/blob/880ce8bf6538f49ca9205ffbd4a76cc692d5a826/research/gilbreath-crown-both-disconnected-two-three-palette-exact.md): closes 110–121 bracket to 110 at K8,m4, all widths.

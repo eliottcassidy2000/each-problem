@@ -658,3 +658,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Actual fixed-phase accepted crown edge](https://github.com/eliottcassidy2000/math/blob/6237e9a0f29e41fae171f2b6f066d8a4aae51633/research/gilbreath-actual-fixed-phase-missing-crown-3263615436-prime-witness.md): 3263615436 at 308,138,266,721,941, exact primes and composite holes.
 
 - [Actual fixed-phase order-three board completed](https://github.com/eliottcassidy2000/math/blob/75a506847482d11d3d875f35aafebe6b40744c71/research/gilbreath-actual-fixed-phase-crown-three-torsion-completed.md): two new unconditional consecutive-prime witnesses; eight actual accepted types give one Smith factor3, five of six original accepted corners.
+
+- [Missing-crown pair local conjugacy and height barrier](https://github.com/eliottcassidy2000/math/blob/3f9a3d8a1c654bf521ebbeb0a1341242d6aa4189/research/gilbreath-missing-crown-pair-local-conjugacy-height-barrier.md): exact same-marked-lift obstruction; does not rule out unrelated actual prime blocks.

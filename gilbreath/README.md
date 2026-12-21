@@ -564,3 +564,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 
 - [Conditional raw precision bank](https://github.com/eliottcassidy2000/math/blob/5878d0f7b0a47651c77547f8f0050a4dc87b3574/research/gilbreath-wheel-conditional-raw-precision-optimal-bit-bank.md): exact same-lower-chart incidence spectrum by all pairwise valuations; 86,604 true-path staged binary reads recover full million-gap tape; unnecessary for prior coalescence.
 - [Exact folded NFA affine rank](https://github.com/eliottcassidy2000/math/blob/355e7aeedd5b479b85a4d43716bc384004fd27d9/research/gilbreath-wheel-folded-nfa-exact-affine-rank.md): suffix-potential coboundaries generate true difference hull jointly, nonlinear rank expansion156→228 and coalescence0 at166, no independent sign assumption.
+
+- [Optimal late actual-word XOR banks](https://github.com/eliottcassidy2000/math/blob/30dc391cfd597037512c9c86b2ae45e080dcc773/research/gilbreath-folded-wheel-optimal-actual-word-xor-banks.md): true word counts105,58,28,20,6,2 and exact optimal fixed bits7,6,5,5,3,1; explicit physical masks verified. No new wheel or infinite-renewal claim.

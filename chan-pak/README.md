@@ -53,3 +53,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Joint ternary/seven-adic valuation independence](https://github.com/eliottcassidy2000/math/blob/53c542ea921bc846cfa7a4325acd06f1dab54f77/research/chan-pak-uniform-return-joint-3-7-valuation-independence.md): every finite pattern is independent across the two primes even though the clocks share one index digit.
 
 - [Module congruence and backedge-cone reconstruction](https://github.com/eliottcassidy2000/math/blob/463f18a5c9346960362fe8d484624eee8b7bb0d8/research/chan-pak-vacancy-polynomial-module-congruence-backedge-cone.md): exact positive four-band path-cover operator, all module substitutions governed by the same vacancy polynomial.
+
+- [One-apex all-modulus residue compiler](https://github.com/eliottcassidy2000/math/blob/5a7117bd78abd346beced041b3fbf7c1e8b825c9/research/chan-pak-one-apex-all-modulus-buffered-bit-compiler.md): explicit buffered swaps realize every odd residue in every modulus; height bound separate from exact coverage.

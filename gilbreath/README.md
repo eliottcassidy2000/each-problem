@@ -620,3 +620,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 
 - [Complete cap6 compiler with additional prime phase](https://github.com/eliottcassidy2000/math/blob/e107d03a79da43309c63b76771801250d27031a0/research/gilbreath-wheel1155-complete-cap6-new-primes-hereditary-catalog-filter.md): hereditary primitive filtering, exact local span39 maxima for added13/17/19/23, new tiles needed when alphabet grows.
 - [Primitive17 cap6 fiber, 8+9 split and K4 readout](https://github.com/eliottcassidy2000/math/blob/08eaa380bcbf318aeed4949a9b405e06a7871235/research/gilbreath-cap6-primitive17-eight-nine-k4-named-read-dictionary.md): exact 32 optimal fixed six-read banks, adaptive five, repeated distance formula. Wheel-admissible integers only.
+
+- [Primitive17 full secant error/erasure ladder](https://github.com/eliottcassidy2000/math/blob/4b8a5bb495218f2fa19376cfb8e31ce3814a376c/research/gilbreath-primitive17-all-distance-secant-banks-k33-duality.md): exact all-distance bank counts; unique failed two-triangle split, K3,3 complement; no prime adjacency claim.

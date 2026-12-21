@@ -680,3 +680,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Three-shore excursion paired-checkpoint wheel and CRT height](https://github.com/eliottcassidy2000/math/blob/e06c80534211e47e102b428a4942b0926331fed8/research/gilbreath-zero-excursion-paired-checkpoint-unique-crt-height.md): exact forced primes, unique ±2 local alignment, square-root marked lift bound.
 
 - [Marked height two residue-class constants](https://github.com/eliottcassidy2000/math/blob/ed22c19dd7be36601deb7ce2b3d4c677c16c3f1d/research/gilbreath-excursion-marked-height-two-residue-asymptotic-constants.md): exact K0=1 or3, asymptotically sharp balanced first product, r3,4 require K5.
+
+- [Prescribed-sign random height law](https://github.com/eliottcassidy2000/math/blob/ea844bbdf6fe17da3b83683694a35a6d0bc7bfe7/research/gilbreath-excursion-random-sign-height-half-normal-and-extreme-moments.md): half-normal log excess, exact extreme-dominated leading moments, finite sign census.

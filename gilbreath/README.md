@@ -628,3 +628,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Reciprocal charge and torsion-free Boolean universality](https://github.com/eliottcassidy2000/math/blob/b3b64f9ab5e927e1be7afe5c2a23f1c40c17d06b/research/gilbreath-crown-reciprocal-charge-law-torsion-free-matrix-universality.md): full sharp balanced hidden block retained after reciprocal repair, finite support theorem.
 
 - [Cap-box rank and directed frontier](https://github.com/eliottcassidy2000/math/blob/cc4100e272278d56de4a2e6f39205e2297f8ae41/research/gilbreath-crown-cap-box-rank-all-characteristics-asymmetric-frontier.md): all-field rank formula, exact through K160, full asymmetric matrix and reciprocal repair; all-width upper conjectural.
+
+- [All-width proof of sharp asymmetric crown frontier](https://github.com/eliottcassidy2000/math/blob/a3aa84943bc02155cc63dd871c3de578b8219909/research/gilbreath-crown-asymmetric-cap-frontier-all-width-proof.md): proves prior conjecture for every K≥4, via triangular loss and fixed stencil rank tables.

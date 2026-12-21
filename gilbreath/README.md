@@ -636,3 +636,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Many-color zero frontier via connected-complement slope graph](https://github.com/eliottcassidy2000/math/blob/bae43dc4041fc70e4ca1879c8af94ad746597fb3/research/gilbreath-crown-connected-complement-rank-many-color-zero-frontier.md): exact four-color 480, all-field rank and structural bound for connected rank shore.
 
 - [All-color all-width zero rectangle theorem](https://github.com/eliottcassidy2000/math/blob/8a67fffd9381b444e0931ac4c1613a941b0fbced/research/gilbreath-crown-all-colors-zero-frontier-properly-colored-tree.md): proper spanning tree forces total width budget, proving fixed-color optimum unrestricted for every m≥4.
+
+- [Global mixed-color runner-up](https://github.com/eliottcassidy2000/math/blob/17a5cef69920bd214cf932b7fc2cb94c80a2b2f2/research/gilbreath-crown-global-mixed-color-runner-up-all-width.md): strict disconnected-shore bound and exact parity formula for every K≥3,m≥4.

@@ -670,3 +670,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Optimal two-lie physical bank](https://github.com/eliottcassidy2000/math/blob/67a8ec4bc6f6df8a016c30c63bc8f67a28e1a413/research/gilbreath-two-lie-optimal-fifteen-read-physical-bank.md): 15 fixed reads (16 if all base phases kept), residual-code lower bound on actual 128-prime-lane fibre. Adaptive 14 remains open.
 
 - [Exact nonsystematic two-lie depth frontier](https://github.com/eliottcassidy2000/math/blob/90d0c95e3907ad54401de6618d9dad1bf94f195c/research/gilbreath-two-lie-nonsystematic-depth-frontier-shallow-census.md): 20,16,16,16,15,15 at depths26–31; 43,008 shallow named-cell banks. Hadamard/Gauss independently close adaptive 14.
+
+- [Three shallow rows all-lane exact distance](https://github.com/eliottcassidy2000/math/blob/f4bd0dcd898cfe79a65a053b3363cde02ef690ca/research/gilbreath-three-shallow-rows-all-lane-distance-law.md): full physical bank at even h≥8 has d=8k+(3,5,7,8,...)_j; exact minimizers and two-lie threshold L=h.

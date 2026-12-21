@@ -577,3 +577,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 
 - [Minimal 40-distance uniform block](https://github.com/eliottcassidy2000/math/blob/093e4a558ae30041fb5c7ab8b9cc1a9090c1ae0b/research/gilbreath-row155-uniform-period-40-exact-76-physical-reads.md): explicit 76 physical masks, verified all190 distances40; replaces large-period uniform design. Exact eventual period20 lies (Euler's residue argument).
 - [Near-extremal marked grammar and exact distance11](https://github.com/eliottcassidy2000/math/blob/29b02b157af0d06b942770bd50bd436d2ffd07ad/research/gilbreath-row155-near-extremal-column-grammar-distance11.md): 22-read bank, every distance40k+11 costs76k+22; full-orbit minimum9600 requires strictly less symmetry for minimal period.
+
+- [Repair 22-bank scarce-score waste](https://github.com/eliottcassidy2000/math/blob/48dc69801ab0075481f0cdb80966be6ba63019b3/research/kaczynski-row155-repair-positive-capacity-waste.md): old seed cannot extend unchanged to56; repaired literal bank saves128 scarce units, all1672 distinct and exact40/block; reserve preserved. Ceiling not yet attained.

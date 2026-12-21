@@ -672,3 +672,7 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Exact nonsystematic two-lie depth frontier](https://github.com/eliottcassidy2000/math/blob/90d0c95e3907ad54401de6618d9dad1bf94f195c/research/gilbreath-two-lie-nonsystematic-depth-frontier-shallow-census.md): 20,16,16,16,15,15 at depths26–31; 43,008 shallow named-cell banks. Hadamard/Gauss independently close adaptive 14.
 
 - [Three shallow rows all-lane exact distance](https://github.com/eliottcassidy2000/math/blob/f4bd0dcd898cfe79a65a053b3363cde02ef690ca/research/gilbreath-three-shallow-rows-all-lane-distance-law.md): full physical bank at even h≥8 has d=8k+(3,5,7,8,...)_j; exact minimizers and two-lie threshold L=h.
+
+- [Four shallow rows all-lane exact staircase](https://github.com/eliottcassidy2000/math/blob/f5107107f95eacf3eb9a05e7462dc31c65dee8b8/research/gilbreath-four-shallow-rows-full-distance-staircase.md): all shoulder and plateau counts; h=8 global flip competes.
+- [All 64 genuine three-shore actual-prime words](https://github.com/eliottcassidy2000/math/blob/f2e18d2a465de448b3fe4c7c8e15cf78158438c5/research/gilbreath-all64-genuine-three-shore-actual-prime-binary-depth-three.md): complete literal six-bit cube, no alternate two-shore slope, 5,198 sites certified.
+- [Three-shore entropy and extreme fibres](https://github.com/eliottcassidy2000/math/blob/27e5adeee4b2591a519f8b23cc3963e5979c5e35/research/gilbreath-three-shore-collapse-entropy-exact-zero-one-fibres.md): 27 states/61 arcs, exact recurrence and 2 versus 5 four-step clocks.

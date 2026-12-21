@@ -696,3 +696,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Many directional shadows graded Smith transport](https://github.com/eliottcassidy2000/math/blob/66a1419bbf2d3e45b73ce05f9a85582e382e06d5/research/gilbreath-many-shadow-primitive-graded-smith-moment-transport.md): primitive integral inverse across every prime and maximal total-degree cutoff.
 
 - [Uniform unpadded twelve-clock Prouhet separation](https://github.com/eliottcassidy2000/math/blob/422d509b0ff6311826342372e09d897464d223e6/research/gilbreath-prouhet-uniform-unpadded-twelve-clock-minimal-glue.md): shortest fixed seven-cell glue, every row through apex differs at all moment cutoffs.
+
+- [Three/four-shore ultimate active wheel caps](https://github.com/eliottcassidy2000/math/blob/7cb25e9f2c6e4438b59c41d229b5e6c27c8d3223/research/gilbreath-three-four-shore-ultimate-all-active-prime-wheel-caps.md): ternary 80/54 and quaternary 101/84 are exact local ceilings with all relevant primes active.

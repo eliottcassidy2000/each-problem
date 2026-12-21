@@ -664,3 +664,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [ALL NINE original crown cells on actual consecutive primes in phase271](https://github.com/eliottcassidy2000/math/blob/4f52cf997e891d3d6e7ded6097557e40fb7eab72/research/gilbreath-original-nine-crown-all-actual-fixed-phase-complete.md): last accepted corner 3623615436 at 5,091,332,003,248,531. Finite original crown realization completed.
 
 - [Centered prime-local negative theta moments](https://github.com/eliottcassidy2000/math/blob/0904fa9f7e48050543839942954d3ce3aad05074/research/gilbreath-prime-local-centered-cycle-moments-negative-theta.md): exact bridge cancellation, second correlation coefficient, three actual seven-edge examples with negative joint interaction.
+
+- [Exact tournament third/fourth local coefficient](https://github.com/eliottcassidy2000/math/blob/787e2e983ca082abfbeed7af24c72805788ec2c6/research/tournament-prime-local-correlation-k4-k5-exact-dictionary.md): full K4 table, L=2 cancellation and ten-class K5 dictionary.

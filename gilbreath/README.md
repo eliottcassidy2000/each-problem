@@ -650,3 +650,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Complete inverse slab torsion spectrum](https://github.com/eliottcassidy2000/math/blob/a7c124958e62252e8471a4919ab7ec1416100a45/research/gilbreath-crown-functional-slab-complete-torsion-spectrum.md): exact cyclic parameter for every even/odd cycle and odd-basin parity profile.
 
 - [Functional-slab torsion multiplicity EGF](https://github.com/eliottcassidy2000/math/blob/55ef7f4e1fe58fc9d5c1a287c3989b39d5783159/research/gilbreath-crown-functional-slab-torsion-multiplicity-species.md): exact counts via parity trees and componentwise divisor filter, no full-map enumeration.
+
+- [Sharp thin-shore prism and cube constants](https://github.com/eliottcassidy2000/math/blob/c2478b9c073c8e0d1b82a278c3f262e7323e04e6/research/gilbreath-thin-shore-five-six-label-prism-cube-sharp-torsion.md): dual label graph upper bounds all primal cores, both constants attained cyclically.

@@ -1,0 +1,9 @@
+# Marked-deletion sidecar on Selfridge's period 36
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/5c4dccf36eab2c68dd49eb96c2145a610e024525/research/fermat-selfridge-cover-pascal-exact-fault-read-budget.md) · [Broader paper method crosswalk](https://github.com/eliottcassidy2000/abstract-structures/blob/f0d26784312d7e574437229a80e1b6af5d7c1d1c/abstract-concepts/fermat-dec21-paper-methods-marked-seams-and-private-reads.md).
+
+Fix the multiplier 78,557 and allow deleting entire named divisor guards from the seven-guard bank. The observation is the exact Pascal fold of the Boolean OR-complement of coverage. For e wrong and s erased **raw hole bits**, let b=2e+s+1. Exact fixed banks of b, 2b and 3b recover the deletion set after one, two/three and at least four Pascal steps respectively, provided b≤36, 18, 9 in the respective cases. Symmetric Rule 90 corresponds to two Pascal steps plus translation.
+
+For *just detecting* whether anything was deleted, the same replay proves b reads suffice and are necessary at every depth where recovery is possible. At depths two and three the all-zero folded fiber contains the empty deletion, the deletion encoded by 126 (raw hole support the odd phases), and the deletion 127 (every phase). Read odd sites. At depths four onward the corresponding false fiber differences have four-phase bit patterns 8, 13, 10 and 15; they share phase 3, and pattern 8 forces all b reads there. At depth one only the all-hole nonempty deletion can pass for all zero, so any b positions work.
+
+These are not the [arithmetic-variable two-channel noisy sidecar](https://github.com/eliottcassidy2000/math/blob/a25606b23c1d24fce4aa170d1abd8b8f6606440e/research/heraclitus-selfridge-rule90-noisy-sidecar-sharp-mixed-budget.md): there the multiplier varies and the observer sees two XOR color channels. Neither result excludes a smaller Sierpiński number or a cover outside the assumed bank.

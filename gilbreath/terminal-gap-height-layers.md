@@ -1,0 +1,5 @@
+# Terminal gap certificate with permanent height layers
+
+The actual-prime conjecture remains open. For a fixed actual odd-prime prefix ending at 80,420,113, however, [the exact 32-layer certificate](https://github.com/eliottcassidy2000/math/blob/ebc5cf8be0be66e700b9ecfec3f3f38f648946fb/research/littlewood-gilbreath-2450-terminal-gaps-32-layers.md) verifies the original prime-2 wall through 2,450 arbitrary positive appended half-gaps bounded by 8,192. It reads no appended parity. Odd parity ticks pay for guaranteed integer decreases after the neighboring permanent cap is known. The certified binary depth is 4,691,686, before the old apex at 4,692,519.
+
+This does not assert that the synthetic extensions are consecutive primes. It also has no implication for unbounded width or a later seed. Next concrete test: compare 64 layers or an optimized nonuniform schedule on the same anchor, and then measure how the certified width scales at a second independent actual-prime anchor with the same cap. An infinite proof would need a gap/charge statement that holds uniformly as the anchor grows.

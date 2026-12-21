@@ -559,3 +559,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 
 - [All-width three-wall dyadic Smith staircase](https://github.com/eliottcassidy2000/math/blob/1efb8adb365729b234e687d3a865ca00949e4154/research/gilbreath-three-wall-dyadic-smith-staircase-all-widths.md): exact base-2 lift budget at every width, not merely first bit; 2,667 checked rectangles. Formal wall lift, wheel-compatible restriction remains open.
 - [All-prime unit-independent local staircase](https://github.com/eliottcassidy2000/math/blob/e4fd3e2a77303abe28125dc8961c7a6776d14709/research/arithmetic-tensor-local-smith-staircase-all-primes.md): exact base-p Ferrers overlap at Q with n+m<=p^v_p(Q), 2,030 odd-prime rectangle checks. Actual prime adjacency still required.
+
+- [Actual wheel-compatible marked difference lattice](https://github.com/eliottcassidy2000/math/blob/53885a4235cb74e732d5e58f9fb12d5d6ce06669/research/gilbreath-wheel-compatible-marked-difference-lattice.md): exact incidence module for every raw linear read; 61,511 next-bit affine directions versus 97,324 active ranks at cutoff2203. No independent sign-gate assumption.

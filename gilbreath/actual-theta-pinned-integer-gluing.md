@@ -1,0 +1,3 @@
+# Integer-additive lifting of the actual theta
+
+The phase-271 board is verified on consecutive prime blocks, but its six given roots do not have one common integer row shift. Either actual row may now be pinned, giving an explicit admissible 33-form progression for the translated opposite row, with sharp composite-guard ceiling 53. [Exact forms and obstructions](https://github.com/eliottcassidy2000/math/blob/5217b73d7e92025d5e2807d8178d0d3a3071afc8/research/heraclitus-gilbreath-fixed-phase-theta-either-row-pinned-sharp-guard.md). Dickson suffices for a completing translate; no actual translate or infinite Gilbreath-wall implication is asserted.

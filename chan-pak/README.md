@@ -55,3 +55,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Module congruence and backedge-cone reconstruction](https://github.com/eliottcassidy2000/math/blob/463f18a5c9346960362fe8d484624eee8b7bb0d8/research/chan-pak-vacancy-polynomial-module-congruence-backedge-cone.md): exact positive four-band path-cover operator, all module substitutions governed by the same vacancy polynomial.
 
 - [One-apex all-modulus residue compiler](https://github.com/eliottcassidy2000/math/blob/5a7117bd78abd346beced041b3fbf7c1e8b825c9/research/chan-pak-one-apex-all-modulus-buffered-bit-compiler.md): explicit buffered swaps realize every odd residue in every modulus; height bound separate from exact coverage.
+
+- [One-apex mirror quadratic height carrier](https://github.com/eliottcassidy2000/math/blob/ce244cf2e72eddfb26e461476382b4fd82dedece/research/chan-pak-one-apex-mirror-deficit-square-root-carry.md): exact binary gap formula and square-root steering for all symmetric multi-marks.

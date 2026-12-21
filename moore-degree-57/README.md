@@ -8,3 +8,10 @@ Couple several residue tests with the same rooted radius-two mark. Do not promot
 
 undefined
 
+
+### Dec 21: comparison-only endpoint kernels and equality geometry
+
+- [Spanning-tree degree covariance](https://github.com/eliottcassidy2000/math/blob/1d4c78a239162bd81621d8ea7c688d8c719b2e43/research/moore-spanning-tree-degree-covariance-transfer-current.md) recovers Moore adjacency exactly by the opposite signs of adjacent/nonadjacent star covariance, conditional on existence.
+- [Integral endpoint projector relations](https://github.com/eliottcassidy2000/math/blob/9a0a25931424ad6059c31a244aea63790c8adb03/research/moore-dynkin-endpoint-affine-relations-63-64.md) give adjacent/nonadjacent masses 63/64 and spanning certificates. [Sharp mass bounds](https://github.com/eliottcassidy2000/math/blob/3aeba680e5ab23799d9f0658c5407f059270a520/research/hadamard-moore-endpoint-minimum-integral-mass.md) imply direct dyadic coincidence depth exactly six on both endpoints. Equality at negative mass57 implies an induced projective plane of order7; positive mass50 implies two anticomplete induced Hoffman–Singleton graphs. Neither equality case is known to occur in the putative graph.
+- The [negative equality residue](https://github.com/eliottcassidy2000/math/blob/c6c2c2616caafaeba74586f4720f2d32c73399b8/research/moore57-projective-plane-equality-343-steiner-residue.md) forces 343 independent residual sites, a Steiner 2-(343,7,1) design on them with 2793 blocks, and a symmetric assignment of a simultaneous point/line-compatible parallel class to each block. No regular abelian group of order343 can preserve the full marked gluing. This is conditional on the mass57 equality face; it does not exclude larger minimum relation masses or prove nonexistence.
+- Next falsifiable test: derive an obstruction to the simultaneous three-register parallel classes from the exact C spectrum and incidence identities; distinguish ruling out regular symmetry from ruling out arbitrary designs. The general existence question remains open.

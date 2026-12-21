@@ -682,3 +682,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Marked height two residue-class constants](https://github.com/eliottcassidy2000/math/blob/ed22c19dd7be36601deb7ce2b3d4c677c16c3f1d/research/gilbreath-excursion-marked-height-two-residue-asymptotic-constants.md): exact K0=1 or3, asymptotically sharp balanced first product, r3,4 require K5.
 
 - [Prescribed-sign random height law](https://github.com/eliottcassidy2000/math/blob/ea844bbdf6fe17da3b83683694a35a6d0bc7bfe7/research/gilbreath-excursion-random-sign-height-half-normal-and-extreme-moments.md): half-normal log excess, exact extreme-dominated leading moments, finite sign census.
+
+- [Critical minority prime location process and coarse height](https://github.com/eliottcassidy2000/math/blob/4c730a7dc54e0b987f0293ebb54d34aa051fd688/research/gilbreath-excursion-critical-moment-point-process-coarse-height.md): intensity e^-x dy/y, exact compound-Poisson height product, orientation ambiguity and exponential advantage rate.

@@ -646,3 +646,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [All-width both-disconnected four-color palette frontier](https://github.com/eliottcassidy2000/math/blob/d2ff8f5c89d171f333697312fc2652709bd716d7/research/gilbreath-crown-both-disconnected-four-palette-all-width.md): exact 30,60,120 at K8–10,m4, proof of repeated nonpure center excess.
 
 - [All disconnected palette capacities](https://github.com/eliottcassidy2000/math/blob/4cf3e58b8d183ac3666739ca72ea77f38dcfa144/research/gilbreath-crown-both-disconnected-full-palette-frontier.md): every q≥3,m≥q,m≥4, all widths. Three-candidate scalar maximum, explicit integral star construction.
+
+- [Complete inverse slab torsion spectrum](https://github.com/eliottcassidy2000/math/blob/a7c124958e62252e8471a4919ab7ec1416100a45/research/gilbreath-crown-functional-slab-complete-torsion-spectrum.md): exact cyclic parameter for every even/odd cycle and odd-basin parity profile.

@@ -710,3 +710,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Raw101 three-for-two guard exchanges](https://github.com/eliottcassidy2000/math/blob/b61d703b81a1453895710d2ce8bbbb9413511655/research/gilbreath-raw101-three-for-two-repairs-and-fine-crt-price.md): 817 guards, 2792-digit upper and1781-digit lower; conditional realization.
 
 - [Weighted pair surplus dual](https://github.com/eliottcassidy2000/math/blob/472d2497890fa5b00b753d11d35980d6e1822809/research/gilbreath-raw101-averaged-weight-pair-dual-550.md): 550–817 additional guards for fixed raw101 phase, conditional prime realization.
+
+- [Total dyadic influence bound](https://github.com/eliottcassidy2000/math/blob/4d1bf6408749160d89ef6a109374fea5a8545a1d/research/gilbreath-logarithmic-dyadic-influence-explicit-cap-gap.md): sum of Hamming differences over all dyadic shifts is ≤8L per shifted Lucas mask, giving an explicit exponential-in-cap cutoff for nondyadic periodic factors and an explicit finite-cap exponential-rate gap. Certified binary lane, not a consecutive-prime law.

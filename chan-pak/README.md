@@ -61,3 +61,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Asymmetric mirror tensor and sharp endpoint gap](https://github.com/eliottcassidy2000/math/blob/dbbd15b15dda79d21631f413998345b3f6bad2b8/research/chan-pak-asymmetric-mirror-four-coordinate-law.md): independent forward/reverse shores; smallest two Hamilton counts differ by 3N/2 even over all masks in the chart.
 
 - [Complete all-width one-apex gap census](https://github.com/eliottcassidy2000/math/blob/521894a110ccb23a0da515ef348b7c907b387a1b/research/chan-pak-all-one-apex-width-gap-complete-census.md): exactly two possible reduced widths per dyadic band, O(N log N) gap census; 392,917 exclusions at N=2^20.
+
+- [Strong seam tensor; r=11 full endpoint-gap closure](https://github.com/eliottcassidy2000/math/blob/e743b5bc45e37173c8b607d2ec9d1616456717d9/research/chan-pak-strong-two-apex-single-seam-all-splits.md): exact marked gluing H=h_A h_C+l_A l_C−1, all-width split search, 49/63 size-four-bank misses; closes Euler's sole five-terminal survivor 8,394,997.

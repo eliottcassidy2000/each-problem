@@ -15,3 +15,5 @@ The number of isomorphism classes of tournaments of order n has an exact odd-cyc
 ## Next proof test
 
 Read the recursive vertex-transitive sector at prime-cube order by regular subgroup structure; distinguish abstract automorphism groups, marked normalizers and general isomorphisms. For the noisy module-line bank, derive exact four-line threshold and test the role of projective cross ratios. The ultimate full A000568 structural recursion is separate from these special sectors.
+
+- [Uniform primary cycle law](https://github.com/eliottcassidy2000/math/blob/b8bb742fefe8d9b9a9207261f4f866fe2fbcb214/research/projective-uniform-cycle-law-tournament-burnside-correction.md): a finite-field matrix factorization model approaches the permutation cycle index uniformly in half-dimension, first correction replacing one 2-cycle by two fixed points. Reweighting the odd sector by tournament fixed arcs yields A000568(m)+B_(m−2)(4)/q+O_m(q^-2), where B is the cycle-marked Burnside index. Next test: second-order correction and uniform relative control for growing weighted m.

@@ -24,6 +24,8 @@ One canonical directory per target. Use the per-problem README for status, bound
 - [Gilbreath's prime-difference conjecture](../gilbreath/README.md)
 - [Hadwiger–Nelson unit-distance plane coloring](../hadwiger-nelson/README.md)
 
+- [Projective-plane orders / abelian planar difference sets](../projective-plane-orders/README.md)
+
 ## Linked six-problem set
 
 - [Generalized Fermat over number fields](../generalized-fermat/README.md)

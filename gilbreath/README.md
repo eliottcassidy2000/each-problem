@@ -690,3 +690,7 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 - [Full and one-missing affine shore rigidity](https://github.com/eliottcassidy2000/math/blob/ade61507f05ac29bee0e0ef7330884bc49c3a3f8/research/gilbreath-shore-rigidity-exact-boundary-divisor-staircases.md): exact 2τ(l),4σ(l) staircase counts; sharper five-site nonzero literal rigidity.
 
 - [Same-scale shore rigidity diagonal bound](https://github.com/eliottcassidy2000/math/blob/688b36f2ee88690c73c75d046602f6e501330b5f/research/gilbreath-same-scale-shore-rigidity-sharp-diagonal-prime-witnesses.md): n≤k+l−1, exact actual five-prime nonzero collision, all64 bank unique three-shore slope.
+
+- [All-k unequal two-shore first defect](https://github.com/eliottcassidy2000/math/blob/6d36bed34eeb98b5067e2b564fe1dd3b51c53ae5/research/gilbreath-unequal-two-shore-one-missing-all-k-divisor-defect-law.md): exact divisor formula and literal binary-collapse classification.
+- [Three-shadow exact mixed moment and sparse parity decoder](https://github.com/eliottcassidy2000/math/blob/14ac1021ef8743bc4a635f4a8d3ac669d2079fe3/research/gilbreath-three-shadow-exact-mixed-moment-bank-sparse-parity-depth.md): sharp minimal full-register count and parity moment depth.
+- [Many directional shadows graded Smith transport](https://github.com/eliottcassidy2000/math/blob/66a1419bbf2d3e45b73ce05f9a85582e382e06d5/research/gilbreath-many-shadow-primitive-graded-smith-moment-transport.md): primitive integral inverse across every prime and maximal total-degree cutoff.

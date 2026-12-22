@@ -1,0 +1,3 @@
+# Arithmetic star: lines, planes and complete rational chains
+
+[Exact derivation and replay](https://github.com/eliottcassidy2000/math/blob/360753aaae3e61a38f7c6477bde314bdfee67b44/research/heraclitus-erdos-star-arithmetic-all-projected-lines-planes-quadratic-walsh-census.md). Actual x-model under all six original squareclasses, with or without four independent phase twists: 16,842,751 admissible projected lines in either panel, 403,327,036,075 and 28,558,109,355 planes. Cyclotomic diagonal descends to plus-type 16-space. Combining canonical rational completion gives at least 633.617 and 284.594 times Lag(17) distinct complete marked rational chains, respectively; not all total chains, not necessarily Jacobian intermediates or a pointwise #367 proof.

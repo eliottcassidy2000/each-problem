@@ -21,3 +21,6 @@
 - [Independent 10^18 square quotient exclusion](https://github.com/eliottcassidy2000/math/commit/a3859abd04c35aa38c98d685dffc0e1d731594de): 12-digit rank oracle, first-disagreement suffix and 22-digit adaptive multiplication certify the new interval (10^16,10^18] with 401 complete reverse searches, agreeing with peer simultaneous full replay. All packet lengths excluded at that finite root range. The π-specific run theorem is still missing.
 
 **Next test:** constrain the actual π approximation denominators or digit extraction, not generic transcendence. In particular price a shared odd arctan Padé with the above local cancellation and the anti-period grid height requirement. No approximate normality or arithmetic independence statistic supplies the missing late-position certificate on its own.
+
+### Exact radical clock for all rational 6/7 tails (2026-12-22)
+[Prime-power wrap proof](https://github.com/eliottcassidy2000/math/commit/cd7639d0ffc9baf75fd7eb4cc1d1d76d47bbb7c7): full period equals radical period, excess p-depth needs larger guarding prime, finite clean run and explicit forbidden approximation radius for any clean irrational tail. [Atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/period-vs-cokernel/narrow-digit-radical-clock-and-guardian-primes.md). No π-specific approximant violating that radius is established.

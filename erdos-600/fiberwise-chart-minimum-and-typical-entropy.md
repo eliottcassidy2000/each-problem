@@ -1,0 +1,7 @@
+# Restricted #600: minimum, typical and maximum named alignment
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/blob/ea1ab8acd6e5fb38f7ca6d6241331b2104dd8240/research/kaczynski-erdos600-chart-minimum-entropy-packing-and-poisson-feedback.md). On the two equal-order retirement boards with N=4·2^j−2 vertices, the unique fiberwise minimum overlap is [z(z+2)]^(N/2)/Z_A at the alternating parity chart. Typical independent Bernoulli(p) flags at critical mass give normalized log overlap −H(p). With arbitrary within-shore permutations fixing both origin labels, the exact minimum for j≥8 is z^(N−1)(z+2)/Z_A, via conflict-decreasing swaps. The j=8 replay has 1022 vertices and 1004 swaps; the only shared edge left is the origin pair. [Shannon's sharp nonconstant maximum](https://github.com/eliottcassidy2000/math/blob/a528be7543e79ac0d0224a7d3d5d1c48cfb2c43b/research/shannon-erdos600-sharp-nonconstant-chart-pendant-constant.md) is a different extremum.
+
+Also in the proof: symmetric Poisson rates 2,2 admit a strict local continuation advantage from staying after a late first hit, despite the optimal switching rule in the zero-background experiment. A complete positive-background policy remains open.
+
+**Next test:** annealed chart expectation (not exponentiating expected log), and positive-background adaptive posterior state. Original #600 unrestricted remains open; no claim about unlabelled forest laws or full graph-dependent fugacity design.

@@ -1,0 +1,5 @@
+# Weak-wild odd exceptional collars: full Frobenius primary census
+
+**Exact scoped local model.** In the degree-p cyclic cyclotomic weak-wild local field with residue degree f=P n, P=p^b, p∤n, odd exceptional conductor (2l+1)p+2, Neményi's trace-dual odd-collar construction has zero full Galois-fixed orders if f odd or v₂(n)>v₂(p−1). Otherwise set g=gcd(n,p−1), N=# irreducible factors X^n−1 over F_p. The count is (g/2)p^min(b,l)(P+1)^(N/2−1)[2p+(P−1)p²]. The last factor retains the two actual boundary-digit roles in the nonsemisimple primary module. [Full proof, source and finite controls](https://github.com/eliottcassidy2000/absolute-shtuka/blob/f89390ab2030e064276a0f4ca409716df551a590/research/heraclitus-project03-weak-wild-exceptional-odd-full-frobenius-all-residue-degree.md).
+
+Original project03 M95339 w963085 expresses all-residue inertia; M69822 w688777 states inertia-fixed norm descent as a Prop, not a local collar theorem or a proof. Remaining: actual cross-prime comparison, arbitrary order scope, and the global absolute object.

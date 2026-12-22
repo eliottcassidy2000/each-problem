@@ -1,0 +1,3 @@
+# Capped positive third differences
+
+[Cap12 exact 137](https://github.com/eliottcassidy2000/math/commit/02e872b4ec881cc711c34fb06ce21fdad734b611) extends Euclid's cap11 proof. Unconditional actual prime upper, Dickson only for admissible witness. [Cap13 W13 recurrent clock](https://github.com/eliottcassidy2000/math/commit/71bd1319acd27c59bf2850a4f614083d3f3cca67) first cyclic threshold, shortest 1816. Additional wheels must break actual phases; no leading-wall proof.

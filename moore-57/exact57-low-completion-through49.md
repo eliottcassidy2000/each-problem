@@ -1,0 +1,3 @@
+# Exact57-low inventory: through deficit49
+
+[Cartesian and marked leaf radius fusion](https://github.com/eliottcassidy2000/math/blob/d0dd3fad39d56ce681c13a3eed3dd33043ca28eb/research/kaczynski-moore57-weighted-leaf-cartesian-bank-exact57-completion-through49.md) closes r48 analytically and r49 by exact census of 44,583 excess partitions; integral energy and sign repair extend to T98. Degree cap beyond r32 is conditional; no Moore57 existence claim. Actual r30 frontier remains diffuse k≥58.

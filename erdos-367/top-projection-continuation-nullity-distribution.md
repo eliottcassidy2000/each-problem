@@ -1,0 +1,3 @@
+# Exact third-kernel continuation weights for marked top projections
+
+[Proof and tables](https://github.com/eliottcassidy2000/math/blob/e8e3047fa65beaee3f7b6ccb93495a7839bcfc83/research/heraclitus-erdos-star-top-projection-continuation-nullity-law.md). For projected W dim w meeting S in dim t, residual balanced parameter j=8−w+t+nullity(M) for uniform symmetric t×t matrix. Concurrently obtained by Shannon. New rank11 external/internal family means 25,837.5 / 45,717,277.5 / 699,195,247,357.5 geometric completions per path. Whole unique rank12 downset counted exactly; weighting dramatically alters the rank distribution. These are geometric choices after rational partial chains, not total fully rational chains or pointwise Erdős #367.

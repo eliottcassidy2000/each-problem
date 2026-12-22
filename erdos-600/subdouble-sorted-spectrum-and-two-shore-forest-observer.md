@@ -1,0 +1,7 @@
+# Subdouble retirement boards: full spectrum and named root observer
+
+**Scoped theorem, not a solution of Erdős #600.** In the sparse-host equal-order comparison A=U_j □ K₂, B=X_(j+1), every sorted Laplacian eigenvalue of A is at least the corresponding one of B. The residual radial comparison is strict after canceling the common even factor. [All-dimension proof and exact polynomial replay](https://github.com/eliottcassidy2000/math/blob/58a69865512c9db81bc733017d686d84f74ad7f3/research/heraclitus-erdos600-subdouble-full-sorted-laplacian-order-all-dimensions.md).
+
+At root weight θj/2^(j−1), [Parmenides's rooted forest crossover](https://github.com/eliottcassidy2000/math/blob/6ed8d737af24d9c55ab497650b89c9b39d84c5a8/research/erdos600-subdouble-rooted-forest-mass-crossover.md) isolates one soft odd mode. Keeping the two named shores gives a limit of independent Poisson(4θ) per shore plus either one uniform-shore root or one root on both shores; respective both probabilities are 2θ/(2θ+3), 2θ/(2θ+1). The optimal marked total-variation discrimination is .07702395665... at θ=.163727704..., exactly characterized by the cubic in a=4θ, versus .0544639619 unmarked. [Full marked proof](https://github.com/eliottcassidy2000/math/blob/ff7042f290739b6e4fdc42ff47b2188955f6925d/research/heraclitus-erdos600-subdouble-two-shore-rooted-forest-marked-optimum.md).
+
+**Remaining:** connect these explicit boards to the unrestricted extremal problem or identify extremal counterexamples outside the sparse host. The root observation bound does not supply this step.

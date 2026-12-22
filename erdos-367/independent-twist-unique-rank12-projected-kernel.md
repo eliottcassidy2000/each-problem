@@ -1,0 +1,3 @@
+# Unique maximum independent-twist projection
+
+[Proof and exact replay](https://github.com/eliottcassidy2000/math/blob/2c8619875bbcb03d8f9b5ca9d19ac9bfb5b4e18b/research/heraclitus-erdos-star-independent-twist-unique-rank12-projection.md). In the full-rank arithmetic x-model with four independent phase twists, there is exactly one admissible rank12 second-kernel projection, meeting top socle in dimension7. Exhaust 3,309,747 cuts, 503 actual annihilators; all-combination rank and second radical cuts yield 14,955 candidates, 55 passing receipts but one canonical subspace. Exactly Lag(5)·2^78 marked first-two chains at rank12; canonical completion gives the same lower bound of complete rational chains. Not total arithmetic chains or pointwise Erdős #367.

@@ -1,0 +1,3 @@
+# Actual-prime local residue decoder: sharp cost and formal cell count
+
+[Full linear palette sharp leading 2N² bit cost](https://github.com/eliottcassidy2000/math/commit/a7ce67f55150a8e0a73f5f2da5096d713b904dd0), [exact backward gauge census through ten gaps](https://github.com/eliottcassidy2000/math/commit/7e3459dfb0c688ce4926a0ffbdcd99289e0b043a). The two-shore lower bound is only for the full bounded sparse dictionary. Actual formal cell dictionary size can be computed recursively, ten-gap count 2163272732; no general asymptotic yet. Real consecutive prime local blocks supplied by Lau, not Dickson. Leading prime-3 wall still open.

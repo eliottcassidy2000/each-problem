@@ -1,0 +1,3 @@
+# Simultaneous restricted decimal repunit multipliers
+
+[Exact adjacency census and renewal family](https://github.com/eliottcassidy2000/math/commit/825af716242d51494bbe5121cd9d9e68fa97c2b6) shows rigid eight-mark square, ten-mark square branches with gaps 10/11, and infinite unrestricted families at m=1 mod9. [Fully solved eight-mark spacing entropy](https://github.com/eliottcassidy2000/math/commit/ab1e230ed89ca018a592590d8db0e6078906fc8e) gives complete mod4 formula, rational h1 and positive h>=2, optimum four-phase carry, switch at spacing 270. These concern x and a specified multiple; pi-specific proof remains open.

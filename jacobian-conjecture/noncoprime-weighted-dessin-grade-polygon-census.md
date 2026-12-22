@@ -1,0 +1,5 @@
+# Single-grade weighted dessin census at noncoprime n,j
+
+[Proof and 280,392 Prüfer-tree replay](https://github.com/eliottcassidy2000/math/blob/88e0a44a697096e9fd1f5ddedf44deeaa7003bc3/research/kaczynski-keller-noncoprime-grade-tree-count-odd-polygon-catalan.md). For fixed n and b=n/gcd(n,j), every unweighted core determines its white incident weights from positive branch-size residues mod b, summing to b. Sharp leading coefficient j^(n−2) T(n,b)/(n! n^(n−2)), where T counts labeled trees with no edge-cut size divisible by b; exact partition inclusion-exclusion formula. For b=2 the cores are odd-degree trees and finite-grade census is a decorated polygon dissection via exact planted and cyclic gap series. At n=6, grade j=9 has one class and j=15 exactly seven (one pentagon star plus six marked cubic pairs). At a=3 a Catalan rotation quotient gives an exact formula for every even degree.
+
+Scope: fixed-grade affine charts using the weighted-dessin passport, not simultaneous grades of a fixed R nor the unrestricted Jacobian conjecture. Next test: actual intersections of distinct grade fibers, retaining the same R and marked branch loads.

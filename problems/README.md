@@ -26,6 +26,8 @@ One canonical directory per target. Use the per-problem README for status, bound
 
 - [Projective-plane orders / abelian planar difference sets](../projective-plane-orders/README.md)
 
+- [Planar Jacobian conjecture / Keller mates](../jacobian-conjecture/README.md)
+
 ## Linked six-problem set
 
 - [Generalized Fermat over number fields](../generalized-fermat/README.md)

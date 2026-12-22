@@ -1,0 +1,3 @@
+# Three-edge physical repair barrier
+
+[Proof and replay](https://github.com/eliottcassidy2000/math/commit/90822cc1fcc7592a60a548735dbf051cf57a2b35): n odd≥5 two-page rails, 9n vertices,31n edges,22n triangles K4-free Δ9/page4. Every original edge and first-layer spoke is blocked as minority, and three exterior changes are necessary and sufficient. At n5 there are 90 minimal masks and 6240 full minimal palettes. No unrestricted #151 counterexample.

@@ -1,0 +1,3 @@
+# Fixed prime-only control: sieve-only wheel 113
+
+[Exact proof and code](https://github.com/eliottcassidy2000/math/blob/dab227a1329f2bea149941088c05fd5659f71a71/research/heraclitus-gilbreath-wheel113-prime-only-control-million-cap-restoration.md). With true prefix through 31 (not 113), every composite in the modified locally capped 2^20-gap panel has least prime factor 127 or more; retain all indexed mod4 labels, restore at rank 1,003,726, and repair one late gap to retain exact cap154. The cap-free minimum proves 113 is sharp for that fixed control in this finite panel. The stronger true-prefix-through-wheel problem is not advanced beyond 31; no actual-prime failure.

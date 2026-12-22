@@ -1,0 +1,3 @@
+# The singleton-star transfer need not terminate locally
+
+[Construction](https://github.com/eliottcassidy2000/math/commit/b28387e961e937e91d2ad0984decb7473895b50c): arbitrarily long physical degree-nine, page-four, K4-free receiver rings, all four-port singleton type (2,9,9,14); every one-step freshness check and actual frozen word succeeds. Despite this, all n phase parameters independently vary on packets of 14 edges, giving 2^n verified legal palettes. No all-four-page face, so original isolated-high-triangle anchor is missing. Future proof must exploit that anchor or actual coherent closed-rail/multi-star repair. Not a counterexample to the selector or unrestricted #151.

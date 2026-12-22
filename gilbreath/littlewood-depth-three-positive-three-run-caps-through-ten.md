@@ -1,0 +1,3 @@
+# Gilbreath: depth-three positive multiples of three
+
+[Exact proof and replay](https://github.com/eliottcassidy2000/math/commit/ebb4771e6d6d8c2f1c808a5d453d9b74b46c3015). Prime-admissible capped lengths 0,8,10,14,27,28,45 for caps 4..10; actual prime scan through 10^7 gives 0,5,6,6,7,7,7. The cap-10 wheel through 13 allows 51, but larger prime checks eliminate length 46. Dickson only would give genuine extremizers. The full conjecture is open; next cap 11 and uniform larger depth remain open.

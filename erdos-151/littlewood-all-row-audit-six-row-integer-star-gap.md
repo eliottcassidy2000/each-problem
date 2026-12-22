@@ -1,0 +1,3 @@
+# Local weighted tariff fully closed; exact six-row finite deficit
+
+[Independent all-order closure audit](https://github.com/eliottcassidy2000/math/commit/116a3f3bf1f9ba90f393000e85f55f83f667a20e), [all centered odd profiles](https://github.com/eliottcassidy2000/math/commit/443790b2a5956008c940afb1733e0c355df59aa1), [six-row integer E6(6),E6(7),E6(8)](https://github.com/eliottcassidy2000/math/commit/251267fdf9e45eaad0d50a6dcc05d81f4395d33b). Sharp local weighted law at all rows now independently verified. Integer tariffs 10,11,14, giving cone star exact extra20 and22 at degrees12,13. Unrestricted clique-transversal graph conjecture remains open; local legal star costs are not automatically simultaneous physical repair.

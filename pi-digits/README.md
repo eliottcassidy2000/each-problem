@@ -24,3 +24,5 @@
 
 ### Exact radical clock for all rational 6/7 tails (2026-12-22)
 [Prime-power wrap proof](https://github.com/eliottcassidy2000/math/commit/cd7639d0ffc9baf75fd7eb4cc1d1d76d47bbb7c7): full period equals radical period, excess p-depth needs larger guarding prime, finite clean run and explicit forbidden approximation radius for any clean irrational tail. [Atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/period-vs-cokernel/narrow-digit-radical-clock-and-guardian-primes.md). No π-specific approximant violating that radius is established.
+
+**Shallow polynomial clocks.** [Exact second/third/fourth difference rigidity](https://github.com/eliottcassidy2000/math/commit/fda2d2f4fa7e01ecd1e9993734a449c0658eb31b) uses the least h with q|(10^h−1)^k, k=2,3,4, rather than sampling much of the full period. Binary second/fourth zero differences force constant bits; cubic zero forces symmetric bits. For q=3^5·7^3 the cubic clock h=6 improves uniform forbidden radius to >1.13·10^−21 and excludes a clean run of 22 (actual max 6). A π-specific sequence of violating approximants is not yet known.

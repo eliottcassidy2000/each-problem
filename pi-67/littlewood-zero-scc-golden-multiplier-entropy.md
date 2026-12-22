@@ -1,0 +1,3 @@
+# Exact long-run multiplier test and uniform entropy gap
+
+[Finite witness equivalence and dimension](https://github.com/eliottcassidy2000/math/commit/3ce3defaa10662d0bd2929e0cf16b7cc6cb5eb1d) and [golden-ratio theorem](https://github.com/eliottcassidy2000/math/commit/b0a81b72d32e1f1364069e894a3074ed964e2463). All M>1 ending1 have joint binary-decimal multiplication dimension <=log(phi)/log10, attained at every dilated signed trinomial 10^(2h)-10^h+1. This would strengthen any future pi-specific multivariate complexity exclusion. It does not establish pi has long runs or any preserved multiple.

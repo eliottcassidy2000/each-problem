@@ -1,0 +1,3 @@
+# Degree-57 cap through missing-edge count 31
+
+[Proof](https://github.com/eliottcassidy2000/math/blob/8cae951ddc911ef9ebe3f6eb4f40299a073bb06c/research/kaczynski-moore57-degree-cap-through31-outside-low-commutator.md). On 3250 vertices of girth≥5, max degree≤57 for edge deficits r≤31. For 32–36 the only possible excessive degree is one degree-58 vertex. Shared high-center low neighbors force q distinct residual lows and P−b≥q; one high's outside-low commutator bounds missing low-low edges by s(s+3)/2, s=2r+1−q, while degree sums force ≥r. Exact scalar checks finish. This does not give full unique completion beyond r=28; it supplies the degree cap for the remaining low-support proof.

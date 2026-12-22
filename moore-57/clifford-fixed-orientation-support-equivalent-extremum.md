@@ -6,3 +6,7 @@
 ## Arbitrary independently corrupted repeated support tariff
 
 For multiplicity q=2E+F+1, E adversarial false readings and F flagged erasures, exact optimum is noiseless M−ex(m,{C3,C4}) at q=1; at q=3a it is aM; q=3a+1,a>=1 gives (a+1)M−floor(m²/4); q=3a+2 gives (a+1)M−floor(m/2). M=binom(m,2). The lower bound is a signed integer triangle multicover induction, the optimum constructions satisfy every two-pair crossing. Thus Moore existence affects only q=1; at m=3250 the next budgets are 5,278,000 and 5,279,625. [Proof](https://github.com/eliottcassidy2000/math/blob/1974fa24be8409f4e592c477457b4bfb09ff280e/research/heraclitus-moore-clifford-orientation-support-repeated-robust-exact-tariff.md). This counts named support occurrences after trusted Gram; repetitions separately charged.
+
+## Near-extremal graph stability
+
+At n=q²+1 and nq/2−r edges, every girth≥5 omission graph has max degree q or less whenever q>2r(r+1). For q≥5, r=1 forces exactly two deficient degree-(q−1) vertices at distance at least four; adding their edge uniquely completes a Moore graph. Hence the 5,187,001-read bank is equivalent in existence to 5,187,000, and can never be optimal. If Moore-57 fails, the lower bound becomes 5,187,002. [Proof](https://github.com/eliottcassidy2000/math/blob/8f84ef1f8e806b7cb9822bc832a99903c23cc1e5/research/heraclitus-moore-near-extremal-girth-five-degree-cap-one-edge-completion.md).

@@ -1,0 +1,3 @@
+# Weighted local Ferrers tariff
+
+[Even exact](https://github.com/eliottcassidy2000/math/commit/2ee6ed59b0cc86379e7b36b36f66069646d61d30), [odd square-root localization](https://github.com/eliottcassidy2000/math/commit/3f4692c1b33ec33d45a4505aed36a8ed89b05830), [eventual exact odd](https://github.com/eliottcassidy2000/math/commit/1fa06df8ae8902188c546fba2b68dd07e5f48f36). All even weighted tariffs now proved, and all sufficiently large odd tariffs match preceding even by CDF lattice phase. No explicit threshold yet; odd exact scans through 151 reported by Parmenides. Need bridge to all odd rows, then separately global clique-transversal proof.

@@ -1,0 +1,3 @@
+# Intrinsic heavy boundary
+
+[Full proof](https://github.com/eliottcassidy2000/math/blob/193e4ad423298fa8ad4a710a5912a0286fa3704a/research/heraclitus-erdos25-intrinsic-local-summability-boundary.md). The points admitting a residue neighborhood on which the reciprocals of all meeting row moduli sum finitely are exactly the complement of the smallest attainable heavy boundary. A diagonal gcd choice attains this boundary with one global sequence of cores, even for infinitely overlapping charts. The surviving-boundary criterion then bounds the density deficit by its Haar mass on undelayed survivors. This does not settle unrestricted Erdős #25.

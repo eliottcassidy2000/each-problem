@@ -1,0 +1,3 @@
+# Physical repair obstruction
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/a5bb7d445a52284f05e3657bf62048bb9ce2e738): guarded Euclid rail family n odd ≥5, 9n vertices, 28n edges, 19n triangles, K4-free Δ9/page4. Legal frozen exterior has no extension and every single exterior edge change fails; exact minimum repair two, 16n exterior choices. This is not a counterexample to #151, but exposes a real missing physical repair closure in triangle-bearing exteriors.

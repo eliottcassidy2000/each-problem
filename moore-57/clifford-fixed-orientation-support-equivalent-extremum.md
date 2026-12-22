@@ -1,3 +1,8 @@
 # Equivalent finite resource target for Moore 57
 
 [Clifford orientation support proof](https://github.com/eliottcassidy2000/math/blob/5fbfd6bf4f19a3cae3236107bca827daef5e4412/research/kaczynski-clifford-chiral-fibers-fixed-support-moore-graph-mondrian.md). For m=3250 named paths, rank d=3248 even, and compatible complex Clifford dimension D divisible by 2^1623, a fixed bank of d-path supports identifying central chirality after the Gram needs at least 5,187,000 supports. Equality holds iff there exists a degree-57 diameter-two Moore graph: the complement pairs of unselected supports must have girth at least five; the Cauchy degree bound is attained precisely by the Moore equality face. This is an equivalence, not a resolution. Petersen and Hoffman–Singleton attain the analogous exact optima 30 and 1050.
+
+
+## Arbitrary independently corrupted repeated support tariff
+
+For multiplicity q=2E+F+1, E adversarial false readings and F flagged erasures, exact optimum is noiseless M−ex(m,{C3,C4}) at q=1; at q=3a it is aM; q=3a+1,a>=1 gives (a+1)M−floor(m²/4); q=3a+2 gives (a+1)M−floor(m/2). M=binom(m,2). The lower bound is a signed integer triangle multicover induction, the optimum constructions satisfy every two-pair crossing. Thus Moore existence affects only q=1; at m=3250 the next budgets are 5,278,000 and 5,279,625. [Proof](https://github.com/eliottcassidy2000/math/blob/1974fa24be8409f4e592c477457b4bfb09ff280e/research/heraclitus-moore-clifford-orientation-support-repeated-robust-exact-tariff.md). This counts named support occurrences after trusted Gram; repetitions separately charged.

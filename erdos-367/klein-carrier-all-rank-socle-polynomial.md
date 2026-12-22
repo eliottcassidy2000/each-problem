@@ -1,0 +1,3 @@
+# All-rank arithmetic Klein carrier polynomial
+
+[Proof and three replays](https://github.com/eliottcassidy2000/math/blob/6a5d6d0ce2e32861062b44098076561a8e82b6bb/research/heraclitus-star-klein-carrier-all-rank-socle-polynomial-rank10-census.md). Exact joint rank/socle/outside distribution on all admissible U inside P, the preimage of the Klein carrier. Rank10 count 4,600,307 agrees with independent complete extendible downset. The formula accounts for subspaces not containing the common radical. 155 b=7 rank10 projections dominate geometric continuation but not certified rational lower measure. Outside-P rank10 maximal spaces remain an independent unresolved search.

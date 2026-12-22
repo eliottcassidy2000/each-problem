@@ -1,0 +1,3 @@
+# Two structural restrictions
+
+[One-slot private-pivot extension](https://github.com/eliottcassidy2000/math/commit/23c0affee17308c2375b1470f12454d35243035e) removes loss of global privacy for degree-eight induced cores in degree-nine K4-free hosts. [Guarded cycle phase geometry](https://github.com/eliottcassidy2000/math/commit/2f0f329e6cc77dc6745266007d10dd554064f12d) classifies all minimum endpoint Hamming embeddings of Weil's flip metric, with minimal length 16n. Neither solves the remaining original anchored escape or unrestricted #151.

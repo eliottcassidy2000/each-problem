@@ -1,0 +1,3 @@
+# Linear ternary inverse-cost clock and joint L26×H10 bank
+
+[Proof/replay](https://github.com/eliottcassidy2000/math/blob/00ddd4951cfe0d33a4668529c8c97e02cdd0b520/research/kaczynski-collatz-linear-ternary-min-plus-clock-and-joint-bank-L26-H10.md). Exact min-plus cycle precomputes suffix cost plus physical carry in O(3^h). L25 visits drop 5.21× with identical witnesses; L26 survivors 115176. H8 mask identical parent by parent, H10 removes 15,974,387 additional old product cells. Combined 204,208,328,774/40,122,452,017,152 residual, ≥99.4910372659% certified. Fixed repeated-110 family only, not Collatz proof.

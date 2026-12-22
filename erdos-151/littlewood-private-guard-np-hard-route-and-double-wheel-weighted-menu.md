@@ -1,0 +1,3 @@
+# Legal-route complexity, not existence
+
+[Degree-SIX/page-three explicit NP-complete legal distance family](https://github.com/eliottcassidy2000/math/commit/07e17ecc9d285fd7cce7a5e67acffe6dbb64f10a), exact private-guard FAS law; both endpoint colorings explicit. [Double wheel exact 16 weighted minimum-menu masks](https://github.com/eliottcassidy2000/math/commit/da13ee7e90e0558b1f0620d8e9e775e2cecee7a6) all achieve monotone legal routes. These price different aspects of physical repair; neither resolves #151.

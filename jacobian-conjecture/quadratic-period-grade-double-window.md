@@ -1,0 +1,3 @@
+# Fixed-shape quadratic period grade
+
+For n=deg H≥2, H F'−(j/n)H'F=1 has a degree-2 solution precisely when n is odd and H is affine-equivalent up to scale to the polynomial part of (w²−1)^(n/2). For n≥5 its only grade up to 2n is 2, and odd grades never occur. Exact forced-coefficient census for n=5 through 15 finds no further grade through 120; not an all-degree claim. For arbitrary amplitude the grade 2 output descends iff its root multiplicity gcd with n equals n. [Full proof and replay](https://github.com/eliottcassidy2000/math/blob/a8d0e027a05a29ef1f4e0743d5fd9923c9de8d20/research/heraclitus-keller-quadratic-period-grade-unique-double-degree-window.md).

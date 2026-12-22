@@ -1,0 +1,3 @@
+# π digits outside 6/7
+
+Public results: [coherent phase-bank theorem](https://github.com/eliottcassidy2000/math/commit/4d71e95136770434db112f8025d51189e685d912), [hidden period 27 at degree 36](https://github.com/eliottcassidy2000/math/commit/8f439db7ba842a8047efe47b993ee60cbc21eb79), and [critical quartic-character classification at 41](https://github.com/eliottcassidy2000/math/commit/5929ce27986636d6a1df32cc51dafde20b92e80f). All are finite-model or rational exclusion advances. The π-specific approximation supply remains unresolved.

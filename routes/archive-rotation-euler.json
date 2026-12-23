@@ -859,9 +859,13 @@
     {
       "session": "opus:2026-11-11:S94",
       "path": "chan-pak/archive-20261111-s94-strong-two-port-monge.md"
+    },
+    {
+      "session": 251,
+      "path": "chan-pak/archive-s251-triangle-capacity-inflation.md"
     }
   ],
-  "next": "00-navigation/S251.md|05-knowledge/results/session251_creative_completion_20261111",
+  "next": "00-navigation/S252.md|05-knowledge/results/session252_fivefold_bridges_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -882,7 +886,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S251",
+  "next_session_id": "S252",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

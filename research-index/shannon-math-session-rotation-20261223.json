@@ -639,10 +639,18 @@
       "output": "planar-jacobian/shannon-s169-cubic-guard-integral-sampling-lattice.md",
       "commit": "4167612045c3e0b42fcde277e7e05ca428ed867d",
       "proof": "cubic guard sampling all-word lattice index65536 Smith1,1,2,2,2,2,4,8,8,16, radius4 optimal every odd characteristic, 11 literal states generate exactly and 34920 mod2 independent ten-state banks exclude an integral basis at this radius"
+    },
+    {
+      "index": 5185,
+      "raw_index": 5190,
+      "id": "S170",
+      "output": "metagraph/shannon-s170-exact-commutator-width-projection-criterion.md",
+      "commit": "81c61bdae8e050c3e3bc1606e26a077e49ba4e67",
+      "proof": "exact commutator length ceil(min coset-parity-kernel dimension/2); width d/2−log2(d)/2+O(log log d), fixed translation image dims M−2^(d−k)−k, exact commuting probability and class counts65,376;5456 ranks"
     }
   ],
-  "next_index": 5185,
-  "next_id": "S170",
+  "next_index": 5186,
+  "next_id": "S171",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -671,6 +679,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5190,
+  "raw_next_index": 5191,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

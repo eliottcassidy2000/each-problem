@@ -180,4 +180,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 75 | 5104 | S91 | [Guard leakage modular incidence and Gram minors](../arithmetic-codes/nemenyi-guard-leakage-modular-incidence-and-gram-minors.md) — 537320f6198822be78b27c3e36b0c2b0348f1763 |
 
-Current next index **5105 = S92**, completed **75/5432**.
+| 76 | 5105 | S92 | [Divisor clone cyclotomic inverse and joint hostile](../aliquot/nemenyi-divisor-clone-cyclotomic-inverse-joint-hostile.md) — 20768c6e532cea549639d5d95fa4d469bb5a079a |
+
+Current next index **5106 = S93**, completed **76/5432**.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2349,
-  "next_id": "codex:2026-06-24:S164",
+  "next_index": 2350,
+  "next_id": "codex:2026-06-24:S164b",
   "completed": [
     {
       "index": 2283,
@@ -884,6 +884,19 @@
         "0339277a66b06d3421e34242449bb54ae268332d",
         "15cb6c7c0c37ee9dd62590953041d6abb0e2708a",
         "4454700ecc57aef8cc669884e301112e84a7a161"
+      ]
+    },
+    {
+      "index": 2349,
+      "id": "codex:2026-06-24:S164",
+      "source": "bfd3f6ec5c2b9d4cefcf92c352069b0290e4e80d",
+      "output": "lonely-runner/erdos-named-02349-s164-isolated-cocircuit-divisor-and-smoothing-law.md",
+      "commit": "9f3612e680265e1c20b36e041d84d844d1c17777",
+      "proof": "all-order isolated one-swap cocircuit divisor law; exact 14-runner dictionary, period, max12 and local smoothing charge",
+      "support": [
+        "001c8cd8e654982fb03d24a5dfc58c50a171484f",
+        "bca5536497b946dbdceab0abc5015a5f15418165",
+        "3fb711503685ef348ab1f17391140a8723318538"
       ]
     }
   ],

@@ -1,0 +1,7 @@
+# The exact missing register in a finite Collatz chart
+
+**Archive source:** [Math session S178](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S178.md).
+
+[S178’s signed-chain debt sequence](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session178_prime_flow_honeycomb_20261104/unification/NOTE.md) distinguishes a projected cycle from an actual cycle. A closed projected walk can land at a different integer in the starting chart. The signed endpoint difference lies in the kernel of the vertex observation; chart recurrence by itself is not integer recurrence.
+
+**Marked transfer test.** On a finite lifted walk in one chart fiber, record the entry and exit as named vertices. If several walks are glued, add their signed endpoint debts without quotienting out names. A global closed directed orbit requires *every* net endpoint coefficient to vanish; an additive numeric mark is insufficient unless it is proved injective on the actual debt subspace. For example marks 0,1,2 miss the nonzero integral debt (e_0-2e_1+e_2). In a finite functional-graph restriction, a nonempty nonnegative integral edge chain with zero actual boundary implies an actual directed cycle: follow positive-flow outgoing edges until a vertex repeats. The signed case has no such implication. This supplies a precise positive cone to test alongside the older chart, not an argument against nontrivial cycles or divergence.

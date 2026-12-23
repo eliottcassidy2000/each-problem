@@ -463,10 +463,18 @@
       "output": "square-sum/shannon-s147-sparse-triangle-free-skeleton-and-diameter.md",
       "commit": "19cfdbd334d45d5fcb4602d40e2717df1f64c768",
       "proof": "permanent triangle-free sparse skeleton degree4 exact, n/√2+sharp parity square-root oscillation+O(log n); infinite diameter3, eventual prefix ≤5; 8711 factor and 159600 routing checks"
+    },
+    {
+      "index": 5163,
+      "raw_index": 5168,
+      "id": "S148",
+      "output": "square-sum/shannon-s148-two-phase-edge-error-and-optimal-fold-bit.md",
+      "commit": "b0c91dec6ad786a5189cf3a8e9e84379396b14ed",
+      "proof": "full edge count two-phase Bernoulli error joint birth law; exact extrema, variance 1/120 and square sampling 1/360, Pell split; conditional fold entropy (2−√2)/4; million-point diagnostic"
     }
   ],
-  "next_index": 5163,
-  "next_id": "S148",
+  "next_index": 5164,
+  "next_id": "S149",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -495,6 +503,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5168,
+  "raw_next_index": 5169,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

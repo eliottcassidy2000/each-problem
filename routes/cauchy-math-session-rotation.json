@@ -326,11 +326,15 @@
     {
       "id": "S214",
       "commit": "97603f71cd157380eb449b2b5de2fdf7cb5a53a4"
+    },
+    {
+      "id": "S215",
+      "commit": "f063f3e8db7b9e43b1d17b6f2a9ec4e55e13c6d7"
     }
   ],
-  "next_id": "S215",
-  "next_index": 5252,
-  "coverage_note": "74 consecutive verified completions since S163 (random start); S214 verified; next S215.",
+  "next_id": "S216",
+  "next_index": 5253,
+  "coverage_note": "75 consecutive verified completions since S163 (random start); S215 verified; next S216.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -353,5 +357,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S215.md|05-knowledge/results/session215_exotic_composition_20261107"
+  "next_source": "00-navigation/S216.md|05-knowledge/results/session216_overnight_constructions_20261107"
 }

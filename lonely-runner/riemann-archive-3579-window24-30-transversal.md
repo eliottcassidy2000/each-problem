@@ -128,3 +128,18 @@ print('denominator39',hit.cache_info())
 - [24: square-sum birth with ports 1,12](https://github.com/eliottcassidy2000/numerology/blob/main/24/README.md): the 24-window partition pairs 12 with 24 and singles 1; the square-sum ports are independent. The question is whether its path-cover obstruction can be described by a small danger-hypergraph dual, not whether shared 24 proves an equivalence.
 - [Gilbreath divisible-run to positive packing](https://github.com/eliottcassidy2000/translations/blob/main/gilbreath-divisible-run-to-positive-packing-and-zero-budget.md): preserve exact gap labels when scoring positive packing, as the current certificate preserves actual bad residue labels rather than just their counts.
 - [Klein S301 denominator optimum](https://github.com/eliottcassidy2000/each-problem/commit/55cda3c72b98892907dddb787d6cf2eaf86a8322): his least odd denominator inside a physical half-shadow is a sharp individual interval theorem. Our exact least worst-case denominator is a finite window covering theorem. Both use named constraints; no implication to unbounded LRC follows.
+
+## Follow-up: forty rows at the optimal denominator cap itself
+
+A second deletion pass found the following forty reduced rational rows, each denominator <=39. The exact same `hit` checker returns 14 with only 9,525 cache misses. This combines the small bank with the sharp denominator bound, replacing the 94-mask proof for routine verification. These new rows may have four bad sites, unlike the previous forty-row size-three bank.
+
+```python
+P39=[(1,33),(17,35),(12,37),(10,39),(2,35),(17,36),(13,37),
+ (2,21),(7,37),(1,11),(5,22),(2,23),(3,23),(17,39),(7,18),
+ (5,19),(1,12),(7,24),(11,39),(9,25),(11,25),(3,25),(4,25),
+ (7,22),(1,13),(5,26),(2,27),(8,27),(1,9),(4,27),(1,14),
+ (5,28),(9,28),(8,39),(9,20),(3,22),(4,23),(6,25),(2,31),(1,10)]
+hit.cache_clear()
+assert hit(tuple(sorted(mask(30,*t) for t in P39)))==14
+print(hit.cache_info())
+```

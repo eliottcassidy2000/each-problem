@@ -1,0 +1,17 @@
+# Entries 5086–5088 and the actual mod-5 mass of the free seam
+
+- [S73: paid ROOT and moving precision](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session73_paid_root_exception_budgets_20261027/README.md). The native phase budget uses the authenticated source probability and first-hit guard. Changing moduli is not a way to erase the cost of a common physical boundary.
+- [S74: the six-step Paley11 forest route](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session74_eleven_mechanisms_20261027/README.md). The actual native distance to the forest-framed class is six in the certified construction and lower bound. Its labelled paths and cycle ranks are different ledgers from the scalar H count.
+- [S75: named routes and integral invoices](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session75_final_mathematics_20261027/README.md). The regular-tournament black separation construction pays the named vertex demand, not only an aggregate. The [parallel spectral packet](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session75_overnight_black_root_spectral_20261027/README.md) estimates arc-exception costs; its lower bounds are not attained distances by default.
+
+## Height weighting on the free +2 seam is not uniform over the five labels
+
+From [Fermat's exact seam](https://github.com/eliottcassidy2000/each-problem/commit/0d306c3efcd0730402b02bdf96c79301d239695d), for odd u and even w the lower count is H=81+5(F(u)+F(w))+142(u+w)+256uw. Modulo 5,
+
+    H+3 = (u+2)(w+2).
+
+Under the height cutoff H≤X the ordered residue pair (u mod 5,w mod 5) is asymptotically uniform, with count X log X/(25·1024)+O(X) in each class. Thus H≡2 has limiting presentation mass 9/25, whereas each of the other four labels has mass 4/25. The two forbidden classes for avoiding divisibility by 5 in the count pair (H,H+2) are H≡0,3; their total mass is 8/25, so this gate retains 17/25. This is a physical *presentation* statistic, not a uniform measure on distinct counts, and no prime-pair implication follows.
+
+Proof. For 256uw≤X write w=2v. The two conditions reduce to one specified residue class for u modulo 10 (odd), and one for v modulo 5. Split the hyperbola uv≤X/512 at its square root. Each of the two short-coordinate sums uses # of the opposite progression in a prefix, with bounded counting discrepancy. The harmonic sum on a single class mod d is (1/d)log Y+O_d(1) (summation by parts from the progression counting function). The overlap is O(X), giving the baseline leading coefficient 1/(512·10·5)=1/(25·1024). The native family sits inside the baseline and excludes only O(X) of its total pairs: this follows either by subtracting the quoted height asymptotic or directly from H−256uw=O(u+w) using the same square-root split. It therefore changes no leading coefficient of any individual residue pair. Finally the product of two uniform F5 elements is zero in nine ordered cases and any specified nonzero value in four, proving the claimed masses.
+
+This is the precise distinction between attaining every congruence and having a uniform height mass, complementary to a marked receiver capacity test. Collision multiplicities at the level of distinct H remain open in this note.

@@ -228,4 +228,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 99 | 5128 | S115 | [Affine odd complement parity mass extremes](../tournament-metagraph/nemenyi-affine-odd-complement-parity-mass-extremes.md) — a39f0b7653a6a8e2ecbb259221751f8adfe9d7ba |
 
-Current next index **5129 = S116**, completed **99/5432**.
+| 100 | 5129 | S116 | [Dense sedenion sign determinant and odd cokernel](../cayley-dickson/nemenyi-dense-sedenion-sign-determinant-odd-cokernel.md) — ee362ffc667b69f480b516091726db04f51d774a |
+
+Current next index **5130 = S117**, completed **100/5432**.

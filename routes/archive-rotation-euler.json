@@ -1467,9 +1467,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S20",
       "path": "tournament-tiling/archive-mar06-s20-completion-average-hole-correction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S21",
+      "path": "tournament-tiling/archive-mar06-s21-uniform-seven-gap.md"
     }
   ],
-  "next": "b7ab7c5eef1489a18638765444be0a6a03b00a96",
+  "next": "032a7fc68559ae62b71b7c8d38d6a4f210935a0f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1490,7 +1494,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S21",
+  "next_session_id": "kind-pasteur:2026-03-06:S22",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

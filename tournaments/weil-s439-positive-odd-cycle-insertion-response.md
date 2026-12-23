@@ -1,0 +1,11 @@
+# S439 — exact positive insertion calculus, all orders
+
+Source [THM-1900, opus S439](https://github.com/eliottcassidy2000/math/commit/dfb2ab4239782ecd1c8d80b7b45dfd3a65110238), where H-neutral equivalence was tested only through order 5. Use the standard positive odd-cycle expansion of Hamilton path count from [Grinberg–Stanley, Redei–Berge symmetric function](https://arxiv.org/abs/2307.05569) (Theorem 6.2 in their draft). Write H(T)=Σ_F 2^{|F|} over collections of pairwise vertex-disjoint directed odd cycles of length≥3; vertices not in F fixed. Each cycle is counted up to cyclic rotation.
+
+Add u beating exactly P. Every old collection survives; every new collection includes exactly one cycle C through u. The exact response is
+H(T+u)−H(T)=2 Σ_{C contains u, length odd≥3} H(T−(V(C)−{u})).
+This is positive term by term. The triangle subfamily gives ≥2 e(P,V−P), with equality iff there are no longer odd cycles through u and every complement of a triangle through u is transitive (since H=1 iff no directed triangle). If no forward P→Q edge, no cycle through u can occur; if one exists, it forms a triangle. Thus H-neutral iff c3-neutral iff P is a terminal union of SCCs, and there are exactly #SCC+1 such patterns at every order. This proves the old finite pattern uniformly. Factor 2 is sharp for arbitrarily large n by installing a single triangle among otherwise transitive ordered blocks.
+
+Refined marked rule: with k inserted vertices U, define mixed finite difference Σ_{W⊆U} (−1)^{k−|W|}H(T∪W). Expand every term by the same cycle-packings formula. Inclusion-exclusion leaves exactly the collections covering *every mark* by nontrivial cycles; it is nonnegative and zero precisely if no disjoint odd-cycle packing covers U. This preserves physical marks when SCC products alone fail; relates S156's relation carriers, S158 disjoint signed triple packing, peer S5924 Ferrers grade and KPS Nov9 S18 multi-mark divisibility. It gives a separate exact positivity test, not arbitrary Chan–Pak realization.
+
+Check: exhaustive n=2..5 (33,864 pairs T,P), Hamilton subset DP gives ΔH≥2Δc3 with ratio minimum 2 in each size. Reproduce by lexicographic edge mask, enumerate P, compute H by endpoint DP, compare to twice count of P→Q arcs. The mathematical proof is independent of this range.

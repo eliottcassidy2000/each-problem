@@ -142,4 +142,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 56 | 5085 | S75 | [Uniform subset energy Gram kernel](../collatz/nemenyi-uniform-subset-energy-gram-kernel.md) — 31221653981ee27ac9179af6e900d516c4bb33dc |
 
-Current next index **5086 = S76**, completed **56/5432**.
+| 57 | 5086 | S76 | [Quantum named guard error-erasure cost](../tournament-metagraph/nemenyi-quantum-named-guard-error-erasure-cost.md) — 9cb5374e945dd7db1b9f1e3c535d76ba34865655 |
+
+Current next index **5087 = S77**, completed **57/5432**.

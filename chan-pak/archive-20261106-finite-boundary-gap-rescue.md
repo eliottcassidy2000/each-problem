@@ -1,0 +1,5 @@
+# What finite coverage and a miss-count rate can actually imply
+
+[Opus S82 addendum](https://github.com/eliottcassidy2000/math/commit/c940db05a44f878337083945e0a9433b6a21fcf5) reports one fixed-bank run through (2^{35}), with exactly 7 and 21 absent from its F2 family. It explicitly does not claim independent reproduction of that largest run. Earlier smaller replays and the separate (2^{32}-1) correction have different evidence scopes.
+
+The reported F1 miss-count ratios are consistent with a sublinear exponent. If at *every* sufficiently large dyadic scale the cumulative miss counts M_k obey (M_{k+1}≤r M_k) for a fixed r<2, then (M_k=O(r^k)), so the absolute miss count below X is (O(X^{\log_2 r})) and the miss density tends to zero. This follows by multiplying the inequalities and bounding an arbitrary X by the next dyadic scale. It does not turn the observed ratios into a bound, and even the proved sublinear estimate would leave an infinite exceptional set possible. The needed refinement is therefore named rescue of F1 misses by F2 or another constructor, not only a sharper aggregate growth fit.

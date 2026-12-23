@@ -70,4 +70,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 20 | 5049 | S52 | [Growing MRB odd-primorial sieve defect](../mrb/nemenyi-growing-odd-primorial-sieve-limit.md) — e73b0ffc2e1e3775bfa49dea9cee7f1c0a999981 |
 
-Current next index **5050 = S53**, completed **20/5432**.
+| 21 | 5050 | S53 | [Cooper dyadic exponent exception bound](../modular-forms/nemenyi-cooper-dyadic-clock-exceptional-exponents.md) — e4d4a085104b4afae6ba15110c123e26a404dd7a |
+
+Current next index **5051 = S54**, completed **21/5432**.

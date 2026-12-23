@@ -15,3 +15,9 @@ Uniform random starting index: **2812** (2026-07-14, codex-s6). Advance modulo 4
 
 - 2814 read full THM-781 (and November rare-count and anti-Rédei sources), extended [exact joint anti-involution spine incidence polynomial](https://github.com/eliottcassidy2000/each-problem/commit/a90afe3e8c7d0ae4c89da565727d35b913f6db4f). Abstract-structures and translations companion index cards committed 61bca92 and c29af95.
 - Completed 3/4446; next index 2815, codex S9.
+
+## Reconciled named-session manifest (replaces the initial traversal index)
+
+Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv) with the original explicit dated handoffs and session-directory records by stable normalized author/date/session id. Standalone dated reflections are retained as supporting sources, not counted as distinct sessions. This gives **4,825 identified records** (not certified unique session identities, since some other aliases may overlap), pinned in reconciled-0000.tsv through reconciled-4500.tsv in the same ledger subdirectory, blocks of 750. Anchor codex July 14 S6 retained at index **3342** with S7, S8, S9 contiguous. No reroll, no double-count. Supplemental wider archive reconciliation remains necessary before a completeness claim.
+
+- Original 2815/new 3345: full THM-785 read and [exact conditional triangle flux risk](https://github.com/eliottcassidy2000/each-problem/commit/782904ed7f20d827677ac6e3b6dc64c2814c3484) proved, 174760 endpoint boards replayed. **4/4825 complete; next 3346 (codex S10 July 14)**.

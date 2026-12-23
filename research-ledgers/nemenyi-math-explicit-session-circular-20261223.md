@@ -96,4 +96,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 33 | 5062 | opus:2026-10-26:S57 | [Aliquot core prime-power shell and overlap](../untouchables/nemenyi-aliquot-core-prime-power-shell-overlap.md) — d7f53653dab4c4913dc37a54a1b18a7d2e2e99f2 |
 
-Current next index **5063 = opus:2026-10-26:S58** (receipt 983768efde8483643fc3c6ba488eee04622ebd2d), completed **33/5432**.
+| 34 | 5063 | opus:2026-10-26:S58 | [Full affine mirror cycle CRT strata](../fermat-primes/nemenyi-affine-mirror-cycle-crt-strata.md) — 7b4265ed119737b714a0f7b4b4a91d99a5c0b0ad |
+
+Current next index **5064 = opus:2026-10-26:S59** (receipt 81dd8311bfc4f734e8ad65bfc699d46ade3f558b), completed **34/5432**.

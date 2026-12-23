@@ -382,11 +382,15 @@
     {
       "id": "S226",
       "commit": "900151fe97b7870a61c28b345284910a327d2e0e"
+    },
+    {
+      "id": "S227",
+      "commit": "3e551dd2542e3f7c5e1b89993bdd2b47a51b4718"
     }
   ],
-  "next_id": "S227",
-  "next_index": 5266,
-  "coverage_note": "88 consecutive verified completions since S163 (random start); S226 verified; next S227.",
+  "next_id": "S228",
+  "next_index": 5267,
+  "coverage_note": "89 consecutive verified completions since S163 (random start); S227 verified; next S228.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -409,5 +413,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S227.md|05-knowledge/results/session227_chan_pak_constructions_20261108"
+  "next_source": "00-navigation/S228.md|05-knowledge/results/session228_recursive_constructions_20261108"
 }

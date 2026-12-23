@@ -1,5 +1,7 @@
 # All-order strong digit-zero classification by a complementary-shore lemma
 
+**Priority update after the next chronological source:** [THM-5264's following archive packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/outdeg_converse_descent_fifteen_20261116/OUTDEG.md) already proved the all-order digit-zero/sole-exit classification, including nonstrong tournaments. The proof below is an independent recovery with a quantitative refinement; [pass 24](https://github.com/eliottcassidy2000/each-problem/commit/f13a9b9c254b891790a0d2f7b6e16342b727d8c2) now proves the sharp strong bound 2^d−2.
+
 Rotation 22 / base 1255. Source: [near-join digit-zero readers](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/nearjoin_digit0_readers_20261116/NEARJOIN.md), §2. The outdegree-one assertion was explicitly **finite-exact through order eight**, not a theorem there. It now has a proof for all finite strong tournaments, with an exponential lower bound for nonzero digits.
 
 For a tournament S, vertex u, let H be its Hamilton-path count and sigma_u=B_u-H as in the archive. Its I1 identity makes sigma_u the number of ordered two-path covers (P1,P2) with P1 nonempty, P2 starting at u, and u beating last(P1). Let N=N^+(u), I=N^-(u), d=|N|.

@@ -642,11 +642,15 @@
     {
       "id": "S275",
       "commit": "b8b2644af4f5129770c36cdf07f1c2f4666d2191"
+    },
+    {
+      "id": "S276",
+      "commit": "611fa7c03119808eabe011ce04b5e6ca3919e3d8"
     }
   ],
-  "next_id": "S276",
-  "next_index": 5331,
-  "coverage_note": "153/5413 consecutive unique historical sessions verified, source read-only; S275 color-lifted fusion and Q2-neutral physical trade bank. Next S276.",
+  "next_id": "S277",
+  "next_index": 5332,
+  "coverage_note": "154/5413 consecutive unique historical sessions verified, source read-only; S276 additive-gap apex hierarchy and complete zero/+2 target fibers. Next S277.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -669,5 +673,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S276.md|05-knowledge/results/session276_corridors_20261112"
+  "next_source": "00-navigation/S277.md|05-knowledge/results/session277_absolute_recovery_20261112"
 }

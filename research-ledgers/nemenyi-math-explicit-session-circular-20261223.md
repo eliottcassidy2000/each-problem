@@ -268,4 +268,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 119 | 5148 | S132 | [Pure-blue wrapper CLT and runtime constants](../tournament-metagraph/nemenyi-pure-blue-wrapper-clt-runtime-constants.md) — 5c37f6e96baca874a38f7f31f53e65c0376e5ea7 |
 
-Current next index **5149 = S133**, completed **119/5432**.
+| 120 | 5149 | S133 | [Exact second core Hamiltonian floor](../chan-pak/nemenyi-exact-second-core-hamiltonian-floor.md) — 2e47600439a3b6f641839ceaeb68a3b7934c87be |
+
+Current next index **5150 = S134**, completed **120/5432**.

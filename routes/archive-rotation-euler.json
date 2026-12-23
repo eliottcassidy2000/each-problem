@@ -619,9 +619,13 @@
     {
       "session": 212,
       "path": "chan-pak/archive-s212-cycle-interval-sparse-orders.md"
+    },
+    {
+      "session": 213,
+      "path": "chan-pak/archive-s213-cycle-converter-defect.md"
     }
   ],
-  "next": "session213",
+  "next": "a6c471c45a4395bc985dbd603a9b278cef5adb02",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -642,7 +646,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S213",
+  "next_session_id": "kind-pasteur:2026-11-07:S14",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

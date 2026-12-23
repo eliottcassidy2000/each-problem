@@ -205,3 +205,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 93 · 3804 · Boxeph July16 S23 · [even flat-mass defect and harmonic clocks](https://github.com/eliottcassidy2000/each-problem/commit/fc2c174b0e5f9b0fd4a4b0f3e086c86a65eeb1cd) · exact even correction and two sharp logarithmic asymptotics. 498 exact panels. Next S24.
+
+
+- Pass 94 · 3805 · Boxeph July16 S24 · [all-divisor dilation decoder](https://github.com/eliottcassidy2000/each-problem/commit/37a60f7d9e4bb39f8648d701b0640a49f7908610) · exact minimum CRT lift widths and multiplicity; sharp equality criterion; even image-mass split. 699 panels, 7,669 unit fibers. Next record 3806.

@@ -583,10 +583,18 @@
       "output": "chan-pak/shannon-s162-universal-one-hole-factorial-receiver.md",
       "commit": "45eff08dbfa2d71fed1a3547aaa22f9a9e82685b",
       "proof": "exact all-one-hole observer lattice diag((k−1)!k!) on unordered covers by freely permutable outside blocks and nested triangle unit-triangular probes; universal gcd and modular cutoff;5405 checks"
+    },
+    {
+      "index": 5178,
+      "raw_index": 5183,
+      "id": "S163",
+      "output": "collatz/shannon-s163-reverse-pythagorean-pell-and-local-global-defect.md",
+      "commit": "45f40aa76588101cbb7564f278446804c5212386",
+      "proof": "complete reverse PPT Collatz rail classification by fundamental Pell x residue and parity; even q>=4 impossible, q21 all local integral points but no global integer point via exact period66942; q2..21 exact replay"
     }
   ],
-  "next_index": 5178,
-  "next_id": "S163",
+  "next_index": 5179,
+  "next_id": "S164",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -615,6 +623,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5183,
+  "raw_next_index": 5184,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5319,
+  "next_index": 5320,
   "completed": [
     {
       "index": 5227,
@@ -561,6 +561,12 @@
       "id": "S263",
       "commit": "e244a83a16b5b402f898f9c6c4eda8449d53922e",
       "path": "tournament-filters/hardy-5318-optimal-eight-residue-filter-census.md"
+    },
+    {
+      "index": 5319,
+      "id": "S264",
+      "commit": "8ec62c4716d1518136f667bf73e176483961c119",
+      "path": "chan-pak/hardy-5319-fusion-fixed-inventory-content.md"
     }
   ],
   "initial_manifest": {

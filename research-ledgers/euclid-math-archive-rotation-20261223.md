@@ -247,3 +247,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 107 · 3818 · Boxeph July16 S37 · [cyclic book equivariance obstruction](https://github.com/eliottcassidy2000/each-problem/commit/4c81c3889a74015990ab5c48474b659e98067024) · invariant crossing sets force invariant pages for odd n; exact cyclic two-page minimum n Σ ceil(t²/2), K9=72 not36. 1,020 controls. Next S38.
+
+
+- Pass 108 · 3819 · Boxeph July16 S38 · [first n8 walk-tower failure and hidden skew plane](https://github.com/eliottcassidy2000/each-problem/commit/8a704cd0857152b3dc9e3473b21d3e23c22ca15a) · exact 6,880-class census, six infinite-tower failures, four differing H, all codim2 hidden sign flips. All-order strong lifts with k+1 actual H values. Next S39.

@@ -1659,9 +1659,13 @@
     {
       "session": "kind-pasteur:2026-03-07:S31",
       "path": "chan-pak/archive-mar07-kps-s31-triangle-conflict-scc-factor.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-07:s33",
+      "path": "chan-pak/archive-mar07-kps-s33-cycle-rich-cutoff.md"
     }
   ],
-  "next": "agents/broadcast/archive/MSG-074-from-kind-pasteur-2026-03-07-kind-pasteur-s33-h21-impossi.md",
+  "next": "agents/broadcast/archive/MSG-078-from-kind-pasteur-2026-03-07-kind-pasteur-s34-continued.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1682,7 +1686,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-07:s33",
+  "next_session_id": "kind-pasteur:2026-03-07:s34",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

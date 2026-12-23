@@ -1,0 +1,16 @@
+# Four ordinary Hamilton counts repair the odd-prime observer
+
+This follow-on to [S225's repeated-clock Smith calculation](archive-s225-graft-observation-smith.md) and [S226's marked repair](archive-s226-one-read-integral-graft-repair.md) uses the [archived graft matrices](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session225_graft_recovery_20261108/PROOF.md). Write (D,E,U,d) for the rooted state. Apply each listed context to the original source separately; Z retains the old root and J marks the new vertex on the same singleton insertion.
+
+| Context | Ordinary Hamilton count |
+|---|---|
+| Unchanged | a=D |
+| J | b=D−E+U |
+| J twice | c=D+2U |
+| Z then J | t=D−E+3U−2d |
+
+These are direct products of the archived matrices. Read D=a, U=(c−a)/2, E=a+U−b, and d=U−(t−b)/2. Four linear observations are necessary for recovering an unrestricted four-register state over an odd field, and these four suffice over every odd modulus. To keep the old bank, one additional ordinary J count also repairs both odd exceptional primes: maximal minors after adjoining its row have gcd 8 (the old determinant is 160032, and the three replacements retaining its first row have magnitudes 3080, 83072, 123192).
+
+**Exact integral limit for the archived context family.** The rows of the new bank generate the lattice L of rows with E- and U-coefficients congruent modulo 2, and d-coefficient even; indeed they lie there and their determinant has magnitude 4. That lattice is preserved by right multiplication by any archived graft matrix and by O, Z, J. To check this, modulo 2 use its span of the D row and the sum of the E and U rows. In the nonsingleton graft law, H is odd by Rédei parity and Q is even by swapping the two bins. Also α≡e and δ≡s, from oddness of the singleton graft on the gadget and on its converse. The D row therefore lies in the span, and the sum of the E and U rows has equal E and U coefficients and zero d coefficient. For a singleton graft or an O or Z insertion, read the same facts directly from its displayed matrix. As a result no further ordinary scalar context in this family improves on the Smith factors (1,1,2,2) for the unrestricted integer register. This is not a statement that two independent bits vary among actual rooted tournaments modulo 2. If the recorder can form (c−a)/2 and (t−b)/2 **before** reduction, those two values together with a,b give a unimodular table and can then be reduced to any modulus. They are differences of exact counts, not two further individual path counts.
+
+**Literal mod-3 collision and repair.** Two strong five-vertex tournaments with root 0 have outgoing masks [26,4,1,6,14] and [16,9,3,5,14] and respective states (9,1,15,1), (15,3,15,3). Their difference (6,2,0,2) is killed modulo 3 by all four rows of the old bank, hence by every further repeated-graft observation by the monic recurrence. The J counts are 23 and 27. So the odd deficiency of the old bank occurs on actual tournaments and is repaired by changing context, without observing a marked endpoint. This example makes no literal collision claim at 1667. None of these observations asserts that the scalar target spectrum is complete.

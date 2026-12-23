@@ -230,4 +230,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 100 | 5129 | S116 | [Dense sedenion sign determinant and odd cokernel](../cayley-dickson/nemenyi-dense-sedenion-sign-determinant-odd-cokernel.md) — ee362ffc667b69f480b516091726db04f51d774a |
 
-Current next index **5130 = S117**, completed **100/5432**.
+| 101 | 5130 | S117 | [Exact point-defect named-query budget](../circuit-complexity/nemenyi-point-defect-exact-named-query-budget.md) — ebc8bbbea4495859bd446b7e5861193d9fae4b10 |
+
+Current next index **5131 = S118**, completed **101/5432**.

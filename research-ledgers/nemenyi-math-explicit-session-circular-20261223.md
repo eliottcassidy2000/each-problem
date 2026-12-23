@@ -346,4 +346,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 158 | 5187 | S171 | [Adaptive character Fisher minimax](../tournament-reconstruction/s171-adaptive-character-fisher-minimax.md) — 8d0d01e12d706480590793d3f4ebfc5e0d898544 |
 
-Current next index **5188 = S172**, completed **158/5432**.
+| 159 | 5188 | S172 | [Integral Hamilton response lattice](../square-sum/s172-integral-hamilton-response-lattice.md) — fcf2d52fe87f4e2f70e30b0d9d47c645458c30f3 |
+
+Current next index **5189 = S173**, completed **159/5432**.

@@ -1,0 +1,5 @@
+# Mean and variance rates for the cut-arc word census
+
+[Reviewed S74, THM-4867 and MISTAKE-706](https://github.com/eliottcassidy2000/math/commit/a0518f53cd622f71d2e268effa09519cce3bdc15). The proved cut-arc enumerator has generating function `z²(x+(1−x)z)/(1−2x−x(1−x)z)`. The extrapolated binomial-diagonal formula failed and is not needed here.
+
+For fixed order n, choose a word uniformly in the source census and read its number of cut arcs. Its mean is `n/√5+O(1)`; its variance is `2n/(5√5)+O(1)`. To see this, the dominant recurrence eigenvalue `λ(z)=(2+z+√(z²+4))/2` obeys `λ+λ⁻¹=z+2`. At z=1 the pole is simple and its numerator is nonzero. The other eigenvalue is strictly smaller there, so the log of the order-n enumerator is `n log λ(z)+O(1)` near 1, with bounded first and second derivatives of the remainder by the two-pole formula. Now `z∂_z log λ(z)=√(z/(z+4))`. One more application of z∂_z at z=1 gives the variance rate. This measures the marked word census; use the source's class identification when translating to tournaments.

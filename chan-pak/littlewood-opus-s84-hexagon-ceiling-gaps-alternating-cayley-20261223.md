@@ -53,10 +53,25 @@ Take n>=4, d>=3. When both product sets in section 1 are proper, D>=2(d−1)>d. 
 
 If 2<=f<=M−2 and both product sets are proper, we already have D>=2d−2; if both full, D=M>=2d−2. In the one-full case just used, if f>=d−1 then f+d−1>=2d−2. For 2<=f<=d−2, pairwise endpoint overlaps <=2 imply the inclusion-exclusion lower bound |N_E(F)|>=df−2 binom(f,2)=f(d−f+1)>=2d−2. (The concave quadratic has its minimum on that interval at an endpoint; for d=3 the interval is empty.) This finishes the universal exclusion gap. Flip two variables with overlap exactly two; no odd vertex is a sink since d>=3. Hence D=2d−2, which also proves sharpness. Two variables of overlap one or zero, when they exist, give further values M−(2d−1), M−2d.
 
-The theorem concerns the unrestricted orientations of THM-4891. The parity orientations are acyclic. We do not claim the singleton or double flips are acyclic in general; the top-band claims do not depend on that condition.
+The theorem concerns the unrestricted orientations of THM-4891. The parity orientations and singleton flips are acyclic. Indeed in a singleton-flip orientation a path even→odd→even→odd would have to use the same flipped variable (same named pair and same order of all other names) twice. The intervening unflipped swap cannot reverse the preceding edge; if it involves one of the pair's names it separates them, preventing the next flip, and if it involves neither it changes the order of the other names, also preventing the next flip. Thus no such path exists. We do not claim general acyclicity for double flips; the top-band claims do not depend on that condition.
 
 ## 5. Exact finite controls
 
 Enumerated all 2^3 and 2^12 orientations for n3 and n4 independently from the variable definitions. n3 has 3 sinks twice and 1 sink six times. n4 top histogram: 12(2), 9(24), 8(12), 7(48). The maximum and next count are exactly predicted. At n5 and n6 enumerate all permutations and all variable pair endpoint overlap counts; overlap histogram (0,1,2) is (1470,240,60) at n5 and (61560,2520,540) at n6. The duplicate quotient calculation for both left/right quotients verified n=3..14; proof above is all n.
 
 Retrieval dictionary: S84 face coherence, S188 disjoint matching packing, S210/211 recognizable gate; Hardy S267 coded wreath fixed-sheet obstruction and Shannon S154 joint group receiver show why retaining the named group action matters. The new mechanism uses the alternating-group Cayley incidence and the double-transposition exception to close the ceiling bands. The 3→5 transition here is precise: d changes and the 4-position involution starts the double-overlap gap. No evidence of those ceiling holes implying tournament-wide missing 7,21.
+
+### Replay (JavaScript)
+
+```js
+for(let n of [3,4,5,6]){
+ const perms=[];function rec(p,rem){if(!rem.length)perms.push(p);else for(let i=0;i<rem.length;i++)rec(p.concat(rem[i]),rem.filter((_,j)=>i!==j))}
+ rec([],Array.from({length:n},(_,i)=>i));const vars=new Map(),E=[],O=[];
+ for(let p of perms){let inv=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)inv+=+(p[i]>p[j]);let a=[];
+  for(let i=0;i<n-1;i++){let x=p[i],y=p[i+1],k=[Math.min(x,y),Math.max(x,y),...p.slice(0,i),...p.slice(i+2)].join(',');if(!vars.has(k))vars.set(k,vars.size);a.push(vars.get(k))}(inv%2?O:E).push(a)}
+ let M=vars.size;if(n<=4){let hist=new Map();for(let f=0;f<2**M;f++){
+ let count=E.filter(v=>v.every(i=>!(f>>i&1))).length+O.filter(v=>v.every(i=>f>>i&1)).length;hist.set(count,(hist.get(count)||0)+1)}console.log(n,[...hist].sort((a,b)=>b[0]-a[0]));}
+ let neigh=Array.from({length:M},()=>[]);E.forEach((a,i)=>a.forEach(j=>neigh[j].push(i)));let H=[0,0,0];
+ for(let i=0;i<M;i++)for(let j=0;j<i;j++){let q=neigh[i].filter(x=>neigh[j].includes(x)).length;if(q>2)throw Error('overlap');H[q]++;}console.log(n,M,H);
+}
+```

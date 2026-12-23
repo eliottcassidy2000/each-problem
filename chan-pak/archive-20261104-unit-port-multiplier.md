@@ -1,0 +1,5 @@
+# Unit steps require the same two-slot owner
+
+[Reviewed S76, THM-4872 and MISTAKE-711](https://github.com/eliottcassidy2000/math/commit/3abe2971b9bf54e9afddfaafa9705ddc4bd26032). The marked order-seven pair has unit root start, common F=157 and h=29 or 31. For the checked wrapper its two count rails are h+2^mF. They differ by two at all m, but shortest graph-edit routes do not preserve unit start and the two strips do not supply a ternary parent.
+
+More generally two such rails with clock-independent parameters differ by `Δh+2^m ΔF`. If their differences equal two at any two distinct clock values, subtraction forces ΔF=0 and then Δh=2. Thus two exact clocks suffice to certify a genuine unit gap within this representation; one clock permits accidental cancellation. For an asserted ternary parent with admissible count H and both target children, the lower rail must be 2 mod 3. The lower rail here is `29+157·2^m ≡ 2+(−1)^m mod 3`, never 2. This short arithmetic check preserves the distinction between a unit step and a usable branch.

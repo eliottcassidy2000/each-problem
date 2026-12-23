@@ -1,0 +1,15 @@
+# Fixed 41/43 rails: exact gap alphabet and sublinear inverse budget
+
+Source [forty_two_7p_plane_20261116](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/forty_two_7p_plane_20261116), rotation base1244/expanded5946. The two physical uniform-block readers have quotient outputs
+p_-=30v+11u, p_+=30v+13u,
+where u=H(B) and v=Q_B(2). The induced core pair is fixed; the block B is the SAME on both rays.
+
+1. The gap p_+−p_-=2u means the gap spectrum of this common-block architecture is exactly twice the tournament Hamilton-path count spectrum, before imposing primality. In particular every gap is 2 mod4; gaps14 and42 are impossible since H=7,21 are absent. A gap of 2 forces u=1, hence the block is transitive (positive odd-cycle packing identity: a nontransitive tournament has a directed triangle). Conversely transitive B of order n has u=1,v=2^n. Therefore all twin-prime pairs reachable inside the common-block 41/43 architecture are precisely the original dyadic rails 30·2^n+11,30·2^n+13 when both are actually prime, with no additional twin families from a nonlinear block. For both prime outputs >5, gcd(u,30)=1 is necessary, since 30 divides the v coefficient and 11/13 are coprime to30. The gaps 6,10 and their multiples are therefore excluded for prime pairs above5. This is not a restriction on arbitrary distinct blocks or nonuniform attachments.
+
+2. For an n-vertex block B, sharpen v≥2u to v≥(n+1)u. Cut each directed Hamilton path at every position including either empty end. The resulting ordered pair of vertex-disjoint path lists is a term counted by Q_B(2), and the map (path,cut position) is injective since concatenation recovers both. General t: the same argument with weak compositions gives Q_B(t)≥binom(n+t−1,t−1)H(B). This combines the archive's positive path-color polynomial with simplex numbers (zero-length bins allowed); no assumption of surjectivity of cutting.
+
+3. The exact inverse search for a single prescribed p now only needs u satisfying
+  u[30(N(u)+1)+11]≤p   (minus rail),
+or with 13 in the plus rail, where N(u)=min{n≥0:n!≥u}. Indeed there are at most n! ordered paths, so n≥N(u). Thus u=O(p log log p/log p), uniformly for large p, rather than merely ≤p/71 or p/73. Proof of asymptotic: if u≤sqrt(p), it is already smaller than this scale. Otherwise log u≥0.5 log p, and n log n≥log u by n!≤n^n; if n≥log p the conclusion is immediate, else n≥log p/(2 log log p). Substitute in the preceding inequality. Retaining the u modulo30 residue of the original inverse reduces the candidate list by its exact progression spacing. Not a proof physical profiles exist.
+
+The paired gap alphabet is a literal numerical translation, not a claim that twin primes reduce to Chan–Pak. The simplex weak-composition bound, the old 7/21/63 missing tower and the 41/43 Hurwitz center-42 phase are distinct archive hooks. It complements the harmonic birth fence and Neményi's block-cut budget: count only actual path cuts and named profiles, not arbitrary lattice points. The inverse target certificate remains open.

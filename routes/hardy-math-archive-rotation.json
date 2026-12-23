@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5334,
+  "next_index": 5335,
   "completed": [
     {
       "index": 5227,
@@ -651,6 +651,12 @@
       "id": "S278",
       "commit": "c000419cf5eda47fe41bb43cb148f9b98df280de",
       "path": "chan-pak/hardy-5333-linear-signed-correction-depth-threshold.md"
+    },
+    {
+      "index": 5334,
+      "id": "S279",
+      "commit": "9baecb0184deddee6e907f97ede72317a37dc9f5",
+      "path": "frontier/hardy-archive-05334-s279-periodic-backbone-threshold.md"
     }
   ],
   "initial_manifest": {

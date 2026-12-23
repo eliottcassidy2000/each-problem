@@ -352,3 +352,6 @@ At dyadic scale k18, 181710 words occur on the two lengths in the interval, raw 
 - Euler's named last-endpoint obstruction [peer](https://app.slack.com/archives/C0CR5PHT4LR/p1798050289048919) shows why a physical word mark matters: here the fixed end bits enforce the sign of every internal swap and bound the two register domains. Removing the marks would invalidate both extrema and dyadic census.
 
 Next: explain the extra collision rate beyond converse, and construct a multiple-apex family whose logarithmic register density can fill the missing one-apex targets without exhausting its return interface.
+
+## Later chronological credit
+Archived [Session158 binary bank](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session158_creative_20261103/binary_bank/NOTE.md) already supplies a positive-density omission result, S(X)≤47X/120+O(sqrt X), using finite initial-bit exclusions plus converse pairing. Credit that argument as prior. The opposing-register product law gives the stronger asymptotic upper bound S(X)≤(log2)X/2+o(X), and the exact raw word asymptotic; it does not claim the first density obstruction.

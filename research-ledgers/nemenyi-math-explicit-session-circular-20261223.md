@@ -282,4 +282,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 126 | 5155 | S139 | [Regular isospectral fair-padding oscillation](../tournament-metagraph/nemenyi-regular-isospectral-fair-padding-oscillation.md) — 99aa4e96757d9003cdc0c2bd218ff67e0bdb0e3c |
 
-Current next index **5156 = S140**, completed **126/5432**.
+| 127 | 5156 | S140 | [Sharp honeycomb wire-energy transition](../collatz/s140-honeycomb-wire-energy-critical-exponent.md) — 88c2fed51e19af58aaa3de6111a62697523f9615 |
+
+Current next index **5157 = S141**, completed **127/5432**.

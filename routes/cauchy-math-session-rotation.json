@@ -518,11 +518,15 @@
     {
       "id": "S250",
       "commit": "bd3205b0a5d737342f33ac05f8b5a0b3dd0988bd"
+    },
+    {
+      "id": "kind-pasteur:2026-11-11:S23",
+      "commit": "8ac30fb8f5fa974f8c3024be2b49f43cd81900f6"
     }
   ],
-  "next_id": "kind-pasteur:2026-11-11:S23",
-  "next_index": 5300,
-  "coverage_note": "122/5413 consecutive unique historical sessions verified, source read-only; S250 proved exact birth response/source equality and full named recovery. Next KPS S23.",
+  "next_id": "kind-pasteur:2026-11-11:S24",
+  "next_index": 5301,
+  "coverage_note": "123/5413 consecutive unique historical sessions verified, source read-only; KPS S23 improved PG(4,2) odd plane ceiling to 80 by complete dual local-mask CSP. Next KPS S24.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -545,5 +549,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "8e1b11b615a3ac111ac1baacaa5a26060b27139d"
+  "next_source": "3ceb4dd7a973846c5575613cdac216848c823461"
 }

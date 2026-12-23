@@ -400,4 +400,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 185 | 5214 | S198 | [Exact minimum source height clock](../tournament-spectrum/s198-exact-minimum-source-height-clock.md) — ff06ccfac099aaee22054f984b407fb14170638a |
 
-Current next index **5215 = S199**, completed **185/5432**.
+| 186 | 5215 | S199 | [Fixed-root-change near-linear exact inverse](../tournament-spectrum/s199-fixed-root-change-near-linear-inverse.md) — 280901b1148fd45748340487799d361472d615a1 |
+
+Current next index **5216 = S200**, completed **186/5432**.

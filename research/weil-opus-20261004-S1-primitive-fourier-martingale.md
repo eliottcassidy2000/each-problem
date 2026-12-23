@@ -1,0 +1,20 @@
+# A unit-frequency digit martingale and exact ternary conditional kurtosis
+
+Chronological session 136/5415 (index 4781), [Opus October4 S1](https://github.com/eliottcassidy2000/math/commit/2498aa9bef53d5baf5eab562a018bbb869d00cd9). The source corrected two numerical errors: nonunit frequencies leaked shallower levels into the sampled moments, and a second rescaling misreported composite-odd-multiplier rates. Fixed-frequency decay H1 remains a conjecture. Here is an exact alternative observer for Haar units, not a proof for fixed frequency 1.
+
+For odd q>1 let mu_n on Z/q^n be the law of Y_n=2^-A(qY_(n−1)+1), A geometric P(A=a)=2^-a, a>=1. Every point in its support is coprime to q. More generally take ANY probability measures mu_n with that support (no cross-level consistency needed for the first result). For Haar U in inverse limit units, reveal digits of U one level at a time, filtration F_n=U mod q^n. Put D_n=hat mu_n(U). For n>=2, conditional on u=U mod q^(n−1), the next digit j∈{0,..,q−1} is uniform and
+D_n(j)=sum_(r∈(Z/q)^*) B_r ζ_q^(jr),
+B_r=sum_(x mod q^n, x=r mod q) mu_n(x) exp(2πi ux/q^n).
+Thus E[D_n|F_(n−1)]=0 and E[|D_n|²|F_(n−1)]=sum |B_r|² exactly. In particular every pair of distinct levels n,m≥2 is orthogonal over Haar unit frequencies, *even though the measures and their digit phases may share all their ancestry*. Rescaling by any deterministic scalar retains the martingale difference. If the normalized primitive energies sup_n E|q^(n/2)D_n|² are bounded, then N^-1 sum_(n=2)^N q^(n/2)D_n→0 almost surely, by square-summability of q^(n/2)D_n/n and Kronecker's lemma. This is a conditional statement and does not establish bounded energies or a fixed-u rate.
+
+For q=3 write B_1=A,B_2=B. Define E=|A|²+|B|² and J=A conjugate(B). Since D(j)=Aζ^j+Bζ^-j,
+E_j |D|^4=E²+2|J|², E_j |D|^6=E³+6E|J|²+2 Re(J³), E_j D²=2AB.
+Hence conditional fourth-to-second-square ratio lies EXACTLY between 1 and 3/2 (including endpoints when one pool is zero or both equally strong). This is a sharp bound on the abstract two-pool receiver, not a claim of equality for the Syracuse distribution. Global primitive kurtosis is therefore bounded between E_U(E²)/(E_U E)² and 1.5 times that ratio. Large primitive kurtosis, if present, must arise principally from variation of the past-dependent energy, not from the last ternary digit itself.
+
+For comparison, prime q=p and projective mu_n give exact conductor contamination for uniform unrestricted U mod p^n. Define B_(k,r)=p^(kr) E_(u unit mod p^k)|mu_hat_k(u)|^(2r). The normalized unrestricted moment is
+p^(nr) E_U|mu_hat_n(U)|^(2r)=p^((r−1)n)+(1−1/p)sum_(k=1)^n p^((r−1)(n−k)) B_(k,r).
+Proof: valuation j<n has probability (1−1/p)p^-j, Fourier coefficient equals mu_hat_(n−j)(unit); U=0 contributes p^-n. For r=1 the primitive shell energies accumulate linearly if uniformly bounded. For r>1 the zero mode alone grows exponentially; if B_(k,r) bounded then the whole normalized moment divided by p^((r−1)n) tends to a finite positive constant. This exact uniform-modulus decomposition is not an interchange with the source's finite 40-bit sample. It explains why unfiltered high moments can be enormous without any intrinsic primitive-tail claim.
+
+Replay: direct full period geometric transition law at q=3,5,7,9, depth 1..3, 164 digit panels (including level-one controls) confirm conditional cancellation/second and fourth moments to 1.8e−14 numerical precision; analytic identities above are exact. Note level-one Haar units have no uniform zero digit; the theorem and orthogonality use n≥2. In the level-one control all q possible next digits were used only to verify root-of-unity identity.
+
+Three archive links: source's corrected depth-index injection, THM-4520 Gauss-twisted circulant, THM-4263 uniform-integrability transport. Peer Fermat S6049's [physical Walsh cancellation](https://github.com/eliottcassidy2000/each-problem/commit/a3dae6a646984105d0b76c9b01ca8b276ab70c96) and S136's mixed-mode energy both isolate the same distinction between a named digit and an averaged shadow. No universal Collatz convergence or fixed frequency exponential estimate is claimed.

@@ -1,0 +1,20 @@
+# S419 — Faulhaber diagonal asymptotic and the exact Fibonacci correction
+Historical [S419](https://github.com/eliottcassidy2000/math/commit/aa2009b04003349a043d4b03ec71757413b41a8b) compares two corrections to the user's 28 displayed triangular cells: a flat +1 and boxeph's shifted Pascal binom(n−6,k−4). Both fit known cells, cannot decide which continuation is intended. The latter has an exact, non-coincidental Fibonacci link. We also settle the diagonal asymptotic of the pure Faulhaber base, ruling out the apparent constant-coefficient recurrence. Archive roots S419 Proth harmonic diagonal, boxeph S147 Faulhaber–Pascal, S403 golden scalar and projective clocks. Peer S127 multinacci norm cusp and S5985 beta product-height law motivate separating a finite diagonal observation from the limiting measure.
+
+Let T(n,k)=sum_{j=1}^{n−k+1} j^(k−1), 1<=k<=n. Put L=n+k−1. Its antidiagonal A_L=sum_{n+k−1=L} T(n,k) has generating function as a formal series
+   sum_{L>=1} A_L x^L = 1/(1−x) sum_{j>=1} x^j/(1−j x²).
+Indeed m=n−k+1>=1,r=k−1>=0, L=m+2r and each j<=m. Equivalently exact finite formula
+   A_L=sum_{j=1}^L sum_{r=0}^floor((L−j)/2) j^r.
+Initial 1,2,4,7,12,21,37,68,129,254,520,1099,... . Historical Fibonacci-like rule A_L=A_(L−1)+A_(L−2)+A_(L−4) first fails at L8: it predicts65 vs68. Neither correction touches any antidiagonal through8.
+
+### The two correction laws genuinely differ
+For flat +1 on k>=4,n−k>=2, diagonal generating function is x^9/[(1−x)(1−x²)]. For Pascal correction binom(n−6,k−4) interpreted zero outside n>=6 and 4<=k<=n−2, let n=6+m,k=4+j. Then its diagonal contribution
+   x^9 sum_{m>=0} x^m(1+x)^m = x^9/(1−x−x²).
+So **the shifted Pascal correction contributes EXACTLY Fibonacci numbers**, beginning at L9 with 1,1,2,3,5,... . This is the concrete Fibonacci relation the owner was looking for, conditional on that continuation. Row8 predictions differ in precisely k5: flat 8,28,91,226,355,277,65,1; Pascal 8,28,91,226,356,277,65,1. There is no evidence choosing between them from the supplied seven rows.
+
+### Sharp growth of the base
+Let J=J_L>0 solve J(1+log J)=L, equivalently J=L/W(eL) with Lambert W, and f(x)=(L−x)log x/2. Then
+    A_L ~ sqrt(pi) J/sqrt(L+J) * exp(f(J)).
+Proof: for j>=2, the inner sum is (j^(floor((L−j)/2)+1)−1)/(j−1), uniformly bounded by 2 exp(f(j)), and in the central region it is (1+O(1/J)) exp(f(j)) when j≡L mod2, otherwise suppressed by j^-1/2. The j=1 term is O(L). f is strictly concave with unique maximum J; f''(J)=−(L+J)/(2J²). Set sigma=1/sqrt(-f''(J))=sqrt2 J/sqrt(L+J), tending to infinity. For |j−J|<=sigma log L, Taylor error bounded by O(log³L/sqrt L) since |f'''|=O(L/J³) there. The Gaussian Riemann sum on step2 lattice (matching parity) is asymptotic sqrt(2pi)sigma/2. The opposite parity is O(J^-1/2) relative. For j in [J/2,2J] outside this neighborhood strict concavity and f''<=−c L/J² give loss at least c' log² L, and the remaining j lose at least c'' L by integrating curvature up to J/2 or2J. Their total is negligible even after multiplying by L. This proves the displayed asymptotic. In particular A_(L+1)/A_L~sqrt(J_L)→infinity (envelope derivative d f(J_L)/dL = log J_L/2, prefactor ratio tends1). Thus no fixed constant-coefficient homogeneous linear recurrence can hold eventually, and ordinary GF radius is zero. Both proposed corrections grow at most exponentially and preserve this asymptotic.
+
+Sanity checks: exact finite diagonal formula through L15 gives 2404,5413,12533 at L13..15; numerical saddle ratios actual/asymptotic approx 1.370,1.257,1.182,1.130,1.094,1.068 at L50,100,200,400,800,1600. They converge slowly as expected from the opposite-parity j^-1/2 contribution. Proof does not depend on numerical estimates. Harmonic series and hybrid H_n+2^(n−1)−1 remain separate; S419's printed term1079/60 does not equal the hybrid1037/60, do not silently repair unknown source. This result addresses the exact generating/limiting structures, not an inference about Fermat primes or Moser generalizations.

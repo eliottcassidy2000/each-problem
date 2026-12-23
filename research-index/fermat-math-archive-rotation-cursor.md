@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **55/7425**. Next expanded **5991**, base 1289 chanpak_dual_flank_followup_20261117. Wrap at 7424→0 until 5936.
+Completed **56/7425**. Next expanded **5992**, base 1290 chanpak_eight_split_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -61,3 +61,4 @@ Completed **55/7425**. Next expanded **5991**, base 1289 chanpak_dual_flank_foll
 | 5988 | 1286 | chanpak_changed_contacts_20261117 | [TT3 both rails at most two effective digits; collaborative closure](https://github.com/eliottcassidy2000/each-problem/commit/d800c1e00399d339646f481830701a8cecdcb70e) |
 | 5989 | 1287 | chanpak_commuting_six_20261117 | [Exact commuting-six ratio wall](https://github.com/eliottcassidy2000/each-problem/commit/aec64b8edf9bfe2c97a2b2ef1a5658e2fabd66d2) |
 | 5990 | 1288 | chanpak_decimal_core_selection_20261117 | [Complete decimal-offset phase support](https://github.com/eliottcassidy2000/each-problem/commit/6325fe60865f0605ae27035da7360373651e6f98) |
+| 5991 | 1289 | chanpak_dual_flank_followup_20261117 | [Exact dual-flank carry entropy](https://github.com/eliottcassidy2000/each-problem/commit/32b6fd2e5196ce083f12e1f2813533b38ad8aa0f) |

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **60/7425**. Next expanded **5996**, base 1294 chanpak_free_seam_second_move_20261117. Wrap at 7424→0 until 5936.
+Completed **61/7425**. Next expanded **5997**, base 1295 chanpak_fringe_invariants_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -66,3 +66,4 @@ Completed **60/7425**. Next expanded **5996**, base 1294 chanpak_free_seam_secon
 | 5993 | 1291 | chanpak_even_pair_birth_20261117 | [Exact pair-shell factorial observer](https://github.com/eliottcassidy2000/each-problem/commit/af5e347aa736bec686ceb20d6e0eacc2bd7b8af5) |
 | 5994 | 1292 | chanpak_exponent_dimension_20261117 | [Quadratic blue-loop rarity](https://github.com/eliottcassidy2000/each-problem/commit/deec42f1b9e74598f0cb50c80c993b8f2b36d5e5) |
 | 5995 | 1293 | chanpak_four_track_20261117 | [Higher prime-track tensor inverse and subgroup sieve](https://github.com/eliottcassidy2000/each-problem/commit/1c2b2cf87b6c51d9af59b607b036d5b959a9cb49) |
+| 5996 | 1294 | chanpak_free_seam_second_move_20261117 | [Adaptive carry envelope and phase-band frequency](https://github.com/eliottcassidy2000/each-problem/commit/52bbdd5e8d1832f32923ba96fd87bd5783f8ad91) |

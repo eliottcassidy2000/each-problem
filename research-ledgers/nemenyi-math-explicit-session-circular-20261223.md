@@ -10,4 +10,6 @@ Independent uniform random starting index (zero-based): **47 = S33**. Advance mo
 
 | 2 | 48 | S34, 2026-10-23 | [Minimal cyclic-associator ideal generators](../a000568/nemenyi-minimal-cyclic-associator-generators.md) — commit a339547f400229920105f2f3b18019ccec4b78f9 |
 
-Next: **49 = S35**. The four completed supplementary dated-packet passes are not counted toward these 367.
+| 3 | 49 | S35, 2026-10-23 | [Normalized E/D spectral memory](../a000568/nemenyi-normalized-resolvent-word-spectral-memory.md) — commit 390f27eb5fac62f002ce8cc76e77d4d75c66c481 |
+
+Next: **50 = S36**. The four completed supplementary dated-packet passes are not counted toward these 367.

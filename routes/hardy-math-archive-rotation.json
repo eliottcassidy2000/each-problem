@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5265,
+  "next_index": 5266,
   "completed": [
     {
       "index": 5227,
@@ -237,6 +237,12 @@
       "id": "S225",
       "commit": "a375a080a8b844368ac2e0051cc85e827dcd1f19",
       "path": "tournaments/hardy-math-lap-038-s225-graft-physical-smith-clock.md"
+    },
+    {
+      "index": 5265,
+      "id": "S226",
+      "commit": "9539109c5d5a047968b02cc2a2d26673fa16156e",
+      "path": "tournaments/hardy-math-lap-039-s226-universal-integral-context-observer.md"
     }
   ],
   "initial_manifest": {

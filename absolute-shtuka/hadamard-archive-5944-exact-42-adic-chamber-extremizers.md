@@ -16,7 +16,7 @@ In particular the source's −1 is only one of four precisely extremal nontrivia
 
 ## 1. Reduce to one even half-shore
 
-For c a unit with c<M, let t=rc mod M in [0,M). When 2≤r≤M−1, t≠0,c. The lift exists at denominator at most c iff t<c (sufficiency: divide gcd(t,c); as gcd(c,M)=1, the reduced pair still satisfies the congruence). Also r↦1−r mod M sends t to c−t mod M, so the condition t<c is identical on the pair of residues. This swaps parities because M is even. We therefore take even r.
+For c a unit with c<M, let t=rc mod M in [0,M). When 2≤r≤M−1, t≠0,c. An unreduced lift with this denominator c exists iff t<c (sufficiency after reduction: divide gcd(t,c); as gcd(c,M)=1, the reduced pair still satisfies the congruence). Also r↦1−r mod M sends t to c−t mod M, so the condition t<c is identical on the pair of residues. This swaps parities because M is even. We therefore take even r.
 
 For r=0,1, no denominator c≤M can have an interior numerator of the same required residue (at most M and strictly below c). At c=M+1 choose a=M or1 respectively. For r=2 and r=M/2, any c<M/2 fails: the remainder is 2c, or M/2 since c is odd. The first eligible c above M/2 is M/2+1, a unit because every prime divisor of M divides M/2 when k≥2. At that denominator the remainders are 2 and M/2, respectively, and both yield reduced pairs. Reflection r↦1−r gives the other two extremizers.
 
@@ -54,7 +54,7 @@ The finite certificate needs the quotient g, the inverse b, the small missing-pr
 
 Enumerate actual unit denominators in increasing order for r=2,...,M−1 at M=42,1764,74088. There are exactly 10 residues with minimal denominator23 at the first rung (2,6,11,19,21,22,24,32,37,41); every other nontrivial residue is below 21. At depths2 and3 exactly the four theorem residues have denominator M/2+1. These are literal minimum scans, not inferred from the explicit receivers alone. At depth2 the next largest value is 593 (two residues), at depth3 it is24701 (two residues); no all-depth second-largest formula is claimed. The constructive receivers were separately checked on 75,840 non-extremal inputs through depths2 and3 (two cases use the special g=4 repair).
 
-Replay algorithm: for fixed M build list c=1,...,M−1 coprime to M, and for each r find first c with 0<(rc mod M)<c; the reduction argument certifies primality of the pair at its minimum. For the constructive replay use extended Euclid to get b; choose the largest c<M/2 in its residue class, subtract D until it is a unit, and if c≤g in the exceptional g=4 case use c'=D+2c. Then apply r↦1−r as needed. For nontrivial r these exact products remain safely below 2^53 in the finite scans.
+Replay algorithm: for fixed M build list c=1,...,M−1 coprime to M, and for each r find first c with 0<(rc mod M)<c; the reduction argument certifies primitivity of the pair at its minimum. For the constructive replay use extended Euclid to get b; choose the largest c<M/2 in its residue class, subtract D until it is a unit, and if c≤g in the exceptional g=4 case use c'=D+2c. Then apply r↦1−r as needed. For nontrivial r these exact products remain safely below 2^53 in the finite scans.
 
 ## 4. Interpretation for the 42 frame
 

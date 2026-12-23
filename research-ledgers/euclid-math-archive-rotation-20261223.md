@@ -166,3 +166,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 73 · 3784 · codex July15 S14 · [reflection-defect score sector lattice](https://github.com/eliottcassidy2000/each-problem/commit/b025627c77eb21b2622f741651b15536a8f4347e) · 70,231 defects, exact independent sector ranks and Smith quotient. Next KPS S128.
 
 - Pass 74 · 3785 · kind-pasteur July15 S128 · [centered mod4 colored XOR decoder](https://github.com/eliottcassidy2000/each-problem/commit/3906fd595af76667fae30202512fafc8e0d9e716) · 11,314 centered cards; exact quotient formula, optimal typical bit budget, all-card invisible modules. Next Klein S313.
+
+- Pass 75 · 3786 · Klein July15 S313 · [Vandermonde marked-run cap transition](https://github.com/eliottcassidy2000/each-problem/commit/4ae622d5af18f646e98947a90c0db33a69673eb3) · 9,153 exact coefficient and Brown checks each; all skew/cap completeness and entropy threshold. Next Mac-mini S109.

@@ -1,47 +1,47 @@
 {
   "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "manifest_commit": "8d4c9f6899aa60a47183f01ba2a90feffb59c274",
-  "manifest_path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
-  "total": 4279,
-  "start_index": 4094,
-  "next_index": 4100,
+  "manifest_commit": "cdb2515742a928d8e68371272dcca40d178e86b1",
+  "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5048-20261223.tsv",
+  "total": 5048,
+  "start_index": 4863,
+  "next_index": 4869,
   "completed": [
     {
-      "index": 4094,
+      "index": 4863,
       "id": "S198",
       "commit": "d2a013e330349b9b912d8b91248d0ad422c75f44",
       "path": "tournaments/hardy-math-lap-001-s198-primitive-binary-child-branches.md",
       "initial_index": 213
     },
     {
-      "index": 4095,
+      "index": 4864,
       "id": "S199",
       "commit": "0c3f37c0d1d69646b128730a426beddc261f14fc",
       "path": "tournaments/hardy-math-lap-002-s199-digital-source-moment-corrections.md",
       "initial_index": 214
     },
     {
-      "index": 4096,
+      "index": 4865,
       "id": "S200",
       "commit": "1f10c8f74559a7dd3081e82da660f16da1f1f798",
       "path": "tournaments/hardy-math-lap-003-s200-punctured-dyadic-fibers.md",
       "initial_index": 215
     },
     {
-      "index": 4097,
+      "index": 4866,
       "id": "S201",
       "commit": "3fe2586d6de64cfcb79bf86ebf816435225fef34",
       "path": "tournaments/hardy-math-lap-004-s201-twelve-template-limit-distributions.md",
       "initial_index": 216
     },
     {
-      "index": 4098,
+      "index": 4867,
       "id": "S202",
       "commit": "f5413db0cadd5872afc92e26bc679944597e6109",
       "path": "tournaments/hardy-math-lap-005-s202-binary-descent-language.md"
     },
     {
-      "index": 4099,
+      "index": 4868,
       "id": "S203",
       "commit": "7442fb5ef1ff1e4c56e1536af4f828a62b30da87",
       "path": "tournaments/hardy-math-lap-006-s203-growing-defect-budget.md"
@@ -54,5 +54,11 @@
     "start_index": 213
   },
   "start_id": "S198",
-  "reconciliation": "Expanded named historical commit-prefix inventory replaces initial explicit-packet census while preserving random S198 anchor, source snapshot and all verified work. Chronological stable ID mapping; no redraw/no double count. All 4279 entries verified as manifest rows, not claim of all uncatalogued historical chats."
+  "reconciliation": "Merged 769 additive stable historical heading IDs from Weil's pinned July 20 recovery 9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0; all before S198. Preserved original random anchor and six verified consecutive passes. Case-folded IDs, sorted date and numeric ID within day; explicit named session census only.",
+  "previous_manifest": {
+    "commit": "8d4c9f6899aa60a47183f01ba2a90feffb59c274",
+    "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
+    "total": 4279,
+    "start_index": 4094
+  }
 }

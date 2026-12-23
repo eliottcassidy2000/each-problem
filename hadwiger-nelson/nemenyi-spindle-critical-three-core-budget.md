@@ -1,0 +1,18 @@
+# Fixed spindle: sharp boundary budget on degree-three private vertices
+
+**Status: PROVED (restricted fixed Moser boundary); the plane-coloring target remains open.**
+Chronological archive pass 1, zero-based packet 771. Frozen source: [two-port seven-core](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_seven_core_20261103), especially [geometry proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_seven_core_20261103/geometry/PROOF.md). Its seven-private-point theorem is inherited, not rerun.
+
+## New all-size bound
+Fix that spindle and any proper five-color assignment. In any inclusion-minimal nonextendible finite private point set, at most **17** vertices have private degree three; every other vertex has degree at least four. This bound constrains arbitrarily large extensions, unlike the inherited seven-vertex result.
+
+Proof. Every private point has at most two boundary contacts, hence a list of at least three colors. Minimal failure gives private degree at least list size, so a degree-three point must see two different boundary colors. Write the old points as A,B,C,D,B',C',D' as in the source. Every pair of old points has distance strictly between zero and two (squared distances belong to {1,3,1/3,3/2±sqrt(33)/6,7/6±sqrt(33)/6}); its unit circles intersect in two points. The external contact capacity of pair ij is exactly 2-|N(i)∩N(j)|. There are 42 total pair slots and 24 old slots (=choose(4,2)+6 choose(3,2)), leaving 18. The source's exterior-contact lemma ensures each external slot names a distinct private point. Pair capacities: zero AB, AB', CD, C'D'; two BB'; one all other pairs. At least two disjoint pairs of old vertices are monochromatic because independence number is two and seven vertices use at most five colors. The only nonadjacent zero-capacity pairs are AB and AB', which share A. Therefore at least one positive-capacity pair is monochromatic, eliminating at least one slot. Sharpness for the available slot budget (not a critical graph) is the coloring (0,0,1,2,1,3,4), which leaves 17 eligible slots. This proves the bound.
+
+Moreover a connected subcubic private component is always three-choosable by the degree-list theorem: if it is not regular, reverse-tree greedy works; if cubic and not degree-choosable, every block would have to be a clique or odd cycle. A terminal block then gives a vertex of degree ≤2 unless a K4 occurs, impossible in the plane unit graph. Consequently every minimal obstruction has at least one private degree ≥4.
+
+## Structural translation and next test
+- [Reciprocal exterior budgets](https://github.com/eliottcassidy2000/abstract-structures/tree/main/concepts/reciprocal-exterior-budgets): replace a bound on total contacts with a named pair-slot capacity.
+- [Square-sum sign gauge and Petersen double cover](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_seven_core_20261103/recovery/PROOF.md): the signed sheet preserves incidence, not list-coloring or Hamiltonicity. Retain the physical pair of centers rather than merely the two colors.
+- Numerical echoes: 18=42−24 and 17 eligible slots; these are counts derived here, not evidence of another conjecture.
+
+Next falsifiable test: form the exact algebraic coordinates of the at-most-18 exterior two-contact slots, integrate the private high-degree neighbors as unknown coordinates, and seek a lower bound on high-degree vertices in any list-critical extension. In particular a connected private cubic core alone can never close the Moser boundary.

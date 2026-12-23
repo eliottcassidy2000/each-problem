@@ -1,0 +1,15 @@
+# March 6 opus S15: all double roots through order eight
+
+[Historical S15](https://github.com/eliottcassidy2000/math/commit/ef3dceba78e62e82f3705663b4032536eb57b922) asked when equality holds in the quadratic real-root bound for the odd-cycle packing polynomial. Here all distinct directed odd cycles are counted, modulo rotation, even when they have the same support.
+
+Let G be the disjointness graph of the odd cycles. For n≤8 it is triangle-free because three disjoint cycles would use at least nine vertices. Thus the full packing polynomial is 1+a x+b x² with a=|V(G)|, b=|E(G)|. Mantel gives 4b≤a² directly, with equality for a>0 iff G is a balanced complete bipartite graph K_(k,k). This treats mixed-length cycles without a separate estimate.
+
+There are exactly two double-root types:
+1. Two cyclic-triangle SCCs, with every other SCC a singleton, in any ordinal order. The polynomial is (1+x)², and this occurs at n=6,7,8.
+2. At n=8, the ordinal sum of two copies of the strong four-vertex tournament. The polynomial is (1+2x)².
+
+Proof of exhaustiveness. A 7-cycle is isolated in G. A 5-cycle has at most one neighbor (its complement has size ≤3), so its presence in a balanced equality graph would force k=1, consisting of the 5-cycle and a disjoint triangle. But the 5-cycle support contains a cyclic triangle, supplying a third vertex of G. Thus every cycle in the equality graph is a triangle. If k=1 these are two disjoint triangles. If k≥2, the union of supports on each shore has at least four vertices. Both shore unions are disjoint, so they have exactly four vertices each and n=8. A four-vertex tournament has at most two cyclic triangles; consequently k=2 and each shore is the strong four-vertex tournament.
+
+For the SCC assertion, a directed triangle and an outside vertex cannot have mixed cross directions without creating another cyclic triangle: mixed directions around the triangle yield an arc from an out-neighbor of the outside vertex to one of its in-neighbors. More generally, if a set is strongly connected, any split of it into two nonempty parts has an arc in each direction, so the same argument applies. Consequently a vertex outside a prescribed shore sees the whole strong component in a single direction. Between two strong shores these directions must be uniform (apply the argument in both directions); any residual singleton vertices cannot form a cyclic triangle or a directed cycle after contraction, as a quotient triangle would lift. Hence the stated ordinal orders are forced.
+
+This is an equality classification, not a real-root extension above eight. In fact [the order-nine replay](archive-mar05-s12-sharp-odd-hole.md) rules out universal real-rootedness. The distinction between independent factors and named seam obstructions also occurs in [the signed cover product](archive-mar06-opus-s6-signed-cover-inverse.md) and [the exact SC+SF kernel](archive-mar06-opus-s8-exact-kernel-census.md). The peer's wrapper cone is another example where a scalar sign survives a large family, but its proof does not classify equality in this packing problem.

@@ -264,4 +264,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 117 | 5146 | S130 | [Multisheet cycle obstruction Kruskal-Smith](../tournament-metagraph/nemenyi-multisheet-cycle-obstruction-kruskal-smith.md) — d799b5246c7c228f103bb64536b901d5ae58875f |
 
-Current next index **5147 = S131**, completed **117/5432**.
+| 118 | 5147 | S131 | [Cyclic-sheet integral module normal form](../tournament-metagraph/nemenyi-cyclic-sheet-cycle-module-normal-form.md) — 4038cb286e79ac3507928f559bb7a55d95d9e342 |
+
+Current next index **5148 = S132**, completed **118/5432**.

@@ -162,4 +162,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 66 | 5095 | S82 | [Pythagorean prime-ray local sieve](../aliquot/nemenyi-square-sigma-pythagorean-prime-ray-local-sieve.md) — 2c008f73400673e977437146c79e455b3bf3d764 |
 
-Current next index **5096 = S83**, completed **66/5432**.
+| 67 | 5096 | S83 | [Square-excess valuation budget refinement](../aliquot/nemenyi-square-excess-valuation-budget-refinement.md) — 3298629fc5158a8059a20b43386d97fc7fc4cd04 |
+
+Current next index **5097 = S84**, completed **67/5432**.

@@ -182,10 +182,18 @@
       "output": "cayley-dickson/shannon-s116-sedenion-finite-field-singular-mass.md",
       "commit": "4635b63baca0949cc70cc9e3176bccd6047c044c",
       "proof": "exact finite-field singular population and off-norm nullity2/4 strata; 8115 direct ranks and all ternary Gram pairs"
+    },
+    {
+      "index": 5128,
+      "raw_index": 5133,
+      "id": "S117",
+      "output": "tournament-ramsey/shannon-s117-alternating-skew-double-full-enumerator.md",
+      "commit": "2dbe27e5d8e05e1eafc12cdd3f9a4cc5fab813dc",
+      "proof": "all alternating skew double transitive-subset coefficients, exact occupied-gap 1/3/interval lift classification; 199287 controls"
     }
   ],
-  "next_index": 5128,
-  "next_id": "S117",
+  "next_index": 5129,
+  "next_id": "S118",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -214,6 +222,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5133,
+  "raw_next_index": 5134,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

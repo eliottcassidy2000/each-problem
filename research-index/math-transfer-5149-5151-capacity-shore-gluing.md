@@ -1,0 +1,21 @@
+# Math archive transfer 5149–5151: parity and all-shore gluing
+
+- **5149 / S130:** [blue/black reflection cycle lattice](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session130_blue_black_theorems_20261031/README.md). The 32 literal lines and 20 quotient edges carry different cycle lattices. The order-five even/odd cycle projections miss an index 1024 in the integral lattice.
+- **5150 / S131:** [reflection and nonconsecutive numerals](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session131_reflection_numeration_moonshine_20261031/README.md). Ten exchange blocks account for the parity deficit. A simultaneous three-place shift is the least universal parity-preserving shift in the two stated Fibonacci numeral systems; independent one-place shifts can break compatibility.
+- **5151 / S132:** [executable FRACTRAN tournament counts](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session132_fractran_tournament_recursion_20261031/README.md). The 16-instruction literal-line count is read in the exponent at halt. The unlabelled tournament program is a different, much larger compiler of an odd-part Burnside sum, not a fast recurrence.
+
+## Extension of Hardy's two-slice result: even complete observations need a feasibility test
+
+[Hardy's S258](https://github.com/eliottcassidy2000/each-problem/commit/7a358a5a98396b90473dbfeb302257914ca58aea) splits cut variance into two orthogonal components and identifies the balanced slice's blind sector. This note asks a different question: given symmetric pair capacities w_ij and a proposed divergence d_i, can the data actually be glued to a nonnegative integral directed board c with c_ij+c_ji=w_ij and d_i=sum_j(c_ij−c_ji)?
+
+Write R_i=sum_j w_ij and W(X)=sum_{i in X,j outside X} w_ij. The answer is yes exactly when
+
+    sum_i d_i=0,   d_i≡R_i (mod 2),   |sum_(i in X) d_i|≤W(X) for every X.
+
+For proof, replace each pair by w_ij distinguishable unit edges and orient them. The outdegree target is t_i=(R_i+d_i)/2. The cut conditions include 0≤t_i≤R_i. Make a bipartite matching between unit edges and t_i available head-of-assignment slots at each endpoint (the assigned endpoint is the *tail* of the orientation). The needed Hall inequalities are #edges internal to X ≤sum_(i in X)t_i: an arbitrary set of edge items has endpoints X and no more items than all internal edges of X. The displayed inequality follows from the lower cut bound; the total number of slots equals the total number of edges. This proves sufficiency; necessity follows by counting crossing arcs and row parities.
+
+**Every shore size is essential in general, up to complementation.** On a named n-site board take w_ij=2 on each pair. Fix any nontrivial shore A. Inside either shore set c_ij=c_ji=1; across the seam send both units from A to Aᶜ. Hence the only nontrivial saturated cuts are A and its complement: every other shore splits at least one of the internally bidirected cliques, buying slack at least 2 in both directions. Increase d at one vertex of A by 2, and decrease d at one vertex outside A by 2. The perturbed pair retains all necessary parity and total conditions and passes all cuts other than A and Aᶜ. It fails at A by exactly two. Thus even if the symmetric data and divergence are separately recovered from two slices, testing only two sizes cannot in general certify realizability.
+
+Indeed the formal cut function f(X)=(W(X)+d(X))/2 is integral everywhere and its only negative value is f(Aᶜ)=−1. If one asks for a capacity board instead of just pointwise agreement on observed slices, the omitted shore is decisive. This formal family does not claim the specified boards arise from even-path counts of actual tournaments.
+
+This joins the archive's three distinctions: matching reflection eigen-coordinates needs both per-block congruence and a lift; canonical numerals need boundary carry beyond scalar parity; executable counting needs a separate legality check beyond the output. Here all cuts provide the missing legality test, with one explicit obstruction for every omitted size.

@@ -4,7 +4,7 @@ Source: [S260 pinned synthesis](https://github.com/eliottcassidy2000/math/blob/7
 
 Use the binary-word chain graph (edges from each A to later B), and S260's apex tournament with a transitive deletion. Its Hamilton path count equals the chain graph's domination count. In the prefix register (h,x), initially (1,0), A sends x to 2x+1, B adds x+(x mod 2) to h and doubles x. Consider the word A^r B^t A^s B^b for r,t,s≥1, b≥0. Put D=1+2^t(2^r−1).
 
-The first B run adds 2^r+(2^t−2)(2^r−1), and its terminal x is D−1. Appending the second A run gives x=2^sD−1, so the first final B adds 2^sD. Later final Bs double x, so this calculation by itself does not give the claimed linear coefficient; the correct terminal contribution for a run of b≥1 is
+The first B run adds 2^r+(2^t−2)(2^r−1), and its terminal x is D−1. Appending the second A run gives x=2^sD−1, so the first final B adds 2^sD. Each later B doubles the register, with no low-bit correction. The terminal contribution for a run of b≥1 is
 `2^sD+(2^b−2)(2^sD−1)`.
 Thus the exact two-run formula for b≥1 is
 `H = D+2−2^r+(2^b−1)2^sD−(2^b−2)`.

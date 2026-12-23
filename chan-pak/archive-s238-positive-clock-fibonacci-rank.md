@@ -1,0 +1,9 @@
+# Positive planar moves: exact Fibonacci clock capacity
+
+Source: [math Session 238](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session238_planar_chanpak_20261110/README.md). Its positive moves A,C act on the port coordinate R by R→2R and R→4R−2d, from the seed R=2d. Count total binary clock cost n, charging 1 for A and 2 for C.
+
+Normalize u=R/(2d), so A sends u to 2u, and C sends u to 4u−1. In defect coordinates m=2^n−u, they are simply m→2m and m→4m+1, meaning each word appends 0 or 01 to the defect bits. The initial defect is zero. Thus the defect values at cost n are precisely the n-bit nonadjacent-one words whose first bit is 0. Indeed any such word tiles uniquely into 0 and 01: every one consumes its preceding zero, and the other zeros stand alone. At n=0 take only the empty word.
+
+There are F_(n+1) states at cost n, with F_1=F_2=1, by deleting the first token (cost 1 or 2). The cost-n states lie in disjoint intervals of R: m≤(2^n−1)/3 for even n, and m≤(2^n−2)/3 for odd n by the alternating maximum; in either case u>2^(n−1) when n≥1. So u determines n before the defect is decoded. Among defect values one can rank/unrank exactly by comparison of the remaining legal suffix counts, a Fibonacci recurrence with one boundary bit. This gives a Zeckendorf-style sparse language using ordinary binary values, not Fibonacci-place weights.
+
+As u grows like 2^n while the state count grows like φ^n, the number of R-read values through X is Θ(X^(log₂φ)) at fixed d. This is a sharp capacity statement for the named clock; the Hamilton-count projection can collide and no equal exponent is inferred for it. Allowing formal inverse words ruins the prefix code and is the precise legality distinction in the archived forbidden-count examples.

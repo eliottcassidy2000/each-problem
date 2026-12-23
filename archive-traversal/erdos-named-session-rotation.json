@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2308,
-  "next_id": "mac-mini:2026-06-22:S53",
+  "next_index": 2309,
+  "next_id": "mac-mini:2026-06-22:S54",
   "completed": [
     {
       "index": 2283,
@@ -345,6 +345,20 @@
         "34eef8840c2af01eb8ef07a96ac2e5c8411a8489",
         "68b0f57786b5e579de451e10332dfd44b827a888",
         "3c88cca4737e3158296ffa6acc842f00830e4850"
+      ]
+    },
+    {
+      "index": 2308,
+      "id": "mac-mini:2026-06-22:S53",
+      "source": "ce776dd3004ef2556abd39acbec9e3cd09195d89",
+      "research_source": "307f3e998edbb3c65d08f441f90c36209ca14f8c",
+      "output": "lonely-runner/erdos-named-02308-s53-all-unit-apex-profiles-and-three-gap-obstruction.md",
+      "commit": "69700a8f34581b29b6176a37e4d7afd50e04c947",
+      "proof": "all-unit two-sided local apex equivalence and 8418 profile orbits; positive-three-gap automatic not global; signed run gap law",
+      "support": [
+        "0344bc487e07851d8e213d7cb0e44c88febc585e",
+        "deacbf643444e10fb293beed45d287e32d22a616",
+        "61d9caa2e45e34eee441ef644a0b4422bd16ebaa"
       ]
     }
   ],

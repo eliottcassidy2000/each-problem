@@ -172,3 +172,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 76 · 3787 · Mac-mini July15 S109 · [tied-score odometer reachability](https://github.com/eliottcassidy2000/each-problem/commit/2b704427c33b583d866e4ed83e56104acbce3fd6) · 272,055 histogram pairs, exact two-vacancy corridor criterion. Next record3788.
 
 - Pass 77 · 3788 · Mac-mini July15 S110 · [sharp Morse shelf opening and escape](https://github.com/eliottcassidy2000/each-problem/commit/8aafb9b82471d577364935c98a657f807a3ff507) · 1,180 constructions, 325,130 witness checks; all shelves iff 3a<=n−2, exact 2a path-fixed plateau descent. Next S111.
+
+- Pass 78 · 3789 · Mac-mini July15 S111 · [Farey grammar natural boundary and weighted depths](https://github.com/eliottcassidy2000/each-problem/commit/8fb9334b994f43157056415499ab4a5330040d5a) · exact radial expansion, independent valuation law, 528 controls. Next S112.

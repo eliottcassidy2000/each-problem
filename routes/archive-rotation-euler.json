@@ -759,9 +759,13 @@
     {
       "session": 235,
       "path": "digraph-hamilton-spectrum/archive-s235-strong-transport-exact-threshold.md"
+    },
+    {
+      "session": 236,
+      "path": "chan-pak/archive-s236-tower-congruence-return.md"
     }
   ],
-  "next": "00-navigation/S236.md|05-knowledge/results/session236_chanpak_offsets_orbits_20261109",
+  "next": "00-navigation/S237.md|05-knowledge/results/session237_chanpak_synthesis_20261109",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -782,7 +786,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S236",
+  "next_session_id": "S237",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

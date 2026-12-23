@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5289,
+  "next_index": 5290,
   "completed": [
     {
       "index": 5227,
@@ -381,6 +381,12 @@
       "id": "S239",
       "commit": "207ed136172f8eb7992a1fdc2074f9efd41c0532",
       "path": "tournament-reconstruction/hardy-archive-5288-a000568-six-odd-bits.md"
+    },
+    {
+      "index": 5289,
+      "id": "S240",
+      "commit": "4b1682f820ef740a8532e9dd4015676b02451f8e",
+      "path": "tournament-reconstruction/hardy-archive-5289-skew-row-matching-cycle-classification.md"
     }
   ],
   "initial_manifest": {

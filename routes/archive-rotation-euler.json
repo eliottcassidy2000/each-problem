@@ -955,9 +955,13 @@
     {
       "session": 274,
       "path": "chan-pak/archive-s274-two-path-charge-reader.md"
+    },
+    {
+      "session": 275,
+      "path": "chan-pak/archive-s275-exact-fan-difference-ideal.md"
     }
   ],
-  "next": "05-knowledge/results/session275_exact_selection_20261111",
+  "next": "00-navigation/S276.md|05-knowledge/results/session276_corridors_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -978,7 +982,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S275",
+  "next_session_id": "S276",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

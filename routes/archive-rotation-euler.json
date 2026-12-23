@@ -1115,9 +1115,13 @@
     {
       "session": 311,
       "path": "tournament-enumeration/archive-s311-symmetry-central-limit.md"
+    },
+    {
+      "session": 312,
+      "path": "tournament-enumeration/archive-s312-fixed-prime-chart-edit-barrier.md"
     }
   ],
-  "next": "05-knowledge/results/session312_cluster_pythagorean_symmetry_20261113",
+  "next": "05-knowledge/results/session313_zeckendorf_target_selection_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1138,7 +1142,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S312",
+  "next_session_id": "S313",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

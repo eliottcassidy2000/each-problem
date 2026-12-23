@@ -486,11 +486,15 @@
     {
       "id": "S242",
       "commit": "7ab0b4fa8870de6d508eb03baf37865163559ee0"
+    },
+    {
+      "id": "S243",
+      "commit": "5426abff7bf906e20d5420aacd62073b0bf4a5e8"
     }
   ],
-  "next_id": "S243",
-  "next_index": 5292,
-  "coverage_note": "114/5413 completed sequentially from S163; S242 verified; next S243.",
+  "next_id": "S244",
+  "next_index": 5293,
+  "coverage_note": "115/5413 completed sequentially from S163; S243 verified; next S244.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -513,5 +517,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S243.md|05-knowledge/results/session243_prime_gap_bridges_20261110"
+  "next_source": "00-navigation/S244.md|05-knowledge/results/session244_even_gap_anchoring_20261110"
 }

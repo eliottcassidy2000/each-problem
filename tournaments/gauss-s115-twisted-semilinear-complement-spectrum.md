@@ -13,7 +13,7 @@ where S_j=(q^j−1)/(q−1). Necessity follows by taking a lift of σ and poweri
 
 All elements at field exponent j, 0≤j<t, are ζ^(A S_j+B i)σ^j, 0≤i<h. Write u=gcd(t,j) (u=t if j=0), D=q^u−1. The element has a nonzero fixed vector iff
     D | A S_j+B i.
-This is the multiplicative linear congruence on the exponent of that vector, since gcd(N,q^j−1)=D. If solvable, the fixed space has q^u vectors including zero, otherwise only zero. Thus the number of elements with dimension eu in that coset is either zero or h*gcd(B,D)/D, according as gcd(B,D) does or does not divide A S_j.
+This is the multiplicative linear congruence on the exponent of that vector, since gcd(N,q^j−1)=D. If solvable, the fixed space has q^u vectors including zero, otherwise only zero. Thus the number of elements with dimension eu in that coset is h*gcd(B,D)/D if gcd(B,D) divides A S_j, and zero otherwise.
 
 ## 2. A single divisor L describes every coset that splits
 

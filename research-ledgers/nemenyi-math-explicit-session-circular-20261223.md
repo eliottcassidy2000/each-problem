@@ -320,4 +320,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 145 | 5174 | S158 | [Square-sum exact dyadic address](../square-sum/s158-exact-dyadic-address-quadratic-height-cost.md) — 0c5e2aafd486b202aaa6820dab1511101a5e1e7e |
 
-Current next index **5175 = S159**, completed **145/5432**.
+| 146 | 5175 | S159 | [Order-optimal quadratic strong binary code](../square-sum/s159-order-optimal-quadratic-strong-binary-code.md) — 837549acfaa3910136508f0dd424d61386d6a778 |
+
+Current next index **5176 = S160**, completed **146/5432**.

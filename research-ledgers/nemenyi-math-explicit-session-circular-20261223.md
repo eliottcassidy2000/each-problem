@@ -128,4 +128,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 49 | 5078 | kind-pasteur:2026-10-27:S8 | [All-prime chiral carrier count-tier obstruction](../tournaments/nemenyi-chiral-prime-carrier-count-tier-counterexamples.md) — fdb787192eed39957ea4a08fe94a5b49e5678708 |
 
-Current next index **5079 = opus:2026-10-27:S63** (receipt 4959b4933cba7e6561b9f19b1d68278ecf6cb2f5), completed **49/5432**.
+| 50 | 5079 | opus:2026-10-27:S63 | [No quadratic native complement invariants](../a000568/nemenyi-native-complement-no-quadratic-invariant.md) — 760f6b3d0482abdf0bd399781e1cfca5cabf54b3 |
+
+Current next index **5080 = opus:2026-10-27:S64** (receipt 3858d2afca72fb97a46a3601a6ae4b1e6e99a812), completed **50/5432**.

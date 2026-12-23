@@ -1519,9 +1519,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S25g",
       "path": "tournament-tiling/archive-mar06-s25g-four-edge-closed-coefficient.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S25h",
+      "path": "tournament-tiling/archive-mar06-s25h-two-endpoint-triangle-law.md"
     }
   ],
-  "next": "ff54f4c4b00e08b4fd8278e93da7856e2453987d",
+  "next": "a9f451f4d37dfabc2c1c9559ded48b33c5e87c74",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1542,7 +1546,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S25h",
+  "next_session_id": "opus:2026-03-06:S1",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

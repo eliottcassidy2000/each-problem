@@ -82,4 +82,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 26 | 5055 | S58 | [Multipartite signed-observer kernel classification](../a000568/nemenyi-complete-multipartite-signed-observer-kernel.md) — 6a0ff8a07bacbc60dc706afe2258d29c003565dc |
 
-Current next index **5056 = S59**, completed **26/5432**.
+| 27 | 5056 | S59 | [Random diagonal semilinear fixed-point moments](../absolute-shtuka/nemenyi-random-diagonal-semilinear-fixed-point-variance.md) — 3b198f68fb0df318b4452d31849b04a00eede787 |
+
+Current next index **5057 = S60**, completed **27/5432**.

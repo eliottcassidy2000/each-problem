@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **80/7425**. Next expanded **6016**, base 1314 homogeneous_mandelbrot_width_20261117. Wrap at 7424→0 until 5936.
+Completed **81/7425**. Next expanded **6017**, base 1315 least_hole_near_twins_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -86,3 +86,4 @@ Completed **80/7425**. Next expanded **6016**, base 1314 homogeneous_mandelbrot_
 | 6013 | 1311 | fourteen_axis_20261117 | [Exact fixed-gap collision compiler and quadratic fence](https://github.com/eliottcassidy2000/each-problem/commit/d343da3236c2a0f316608e351662dde7428d1395) |
 | 6014 | 1312 | growing_deletion_lanes_20261117 | [Exact strong-block ready-tile reduction and height-43 exclusion](https://github.com/eliottcassidy2000/each-problem/commit/11ca4df89fac078b89c3f13ad7d3e84568ba8c7f) |
 | 6015 | 1313 | hadamard_lower_cube_20261117 | [Near-half-order lower-only Hadamard switch cube](https://github.com/eliottcassidy2000/each-problem/commit/cf0ef0ec53932d828112e805c2845b7e1bbe7c5d) |
+| 6016 | 1314 | homogeneous_mandelbrot_width_20261117 | [Irreducible growing mode forces single strong component](https://github.com/eliottcassidy2000/each-problem/commit/1adfbd0d74c17cfa817ad21f9efa400bc39abe8d) |

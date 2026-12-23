@@ -1571,9 +1571,13 @@
     {
       "session": "opus:2026-03-06:S15",
       "path": "tournament-tiling/archive-mar06-opus-s15-double-root-classification.md"
+    },
+    {
+      "session": "opus:2026-03-06:S16",
+      "path": "tournament-tiling/archive-mar06-opus-s16-mixed-blue-black-witness.md"
     }
   ],
-  "next": "3dc71a69ec7daf1d45a4dca651e8ebeb32cea4d8",
+  "next": "3568bb137248c286baa217136698b99683b45755",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1594,7 +1598,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S16",
+  "next_session_id": "opus:2026-03-06:S17",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

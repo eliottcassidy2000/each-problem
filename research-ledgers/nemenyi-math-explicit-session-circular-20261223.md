@@ -184,4 +184,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 77 | 5106 | S93 | [Golden norm-one prime-power trace fibers](../golden-ratio/nemenyi-norm-one-trace-fiber-prime-powers.md) — 270abb5dceac5b1fb0165880e7df3b9b0007198a |
 
-Current next index **5107 = S94**, completed **77/5432**.
+| 78 | 5107 | S94 | [Auxiliary ternary clock sharp tail](../collatz/nemenyi-auxiliary-ternary-clock-sharp-tail.md) — 62116cba8b6126fae19aec6ad109e11e86f485e7 |
+
+Current next index **5108 = S95**, completed **78/5432**.

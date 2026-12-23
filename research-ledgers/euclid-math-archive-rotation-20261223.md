@@ -200,3 +200,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 90 · 3801 · opus July15 S318 · [all-order Landau corona and score lattice glue](https://github.com/eliottcassidy2000/each-problem/commit/48d407e7cd0e2e665d6fa5b4519955a70fea8045) · exact first invalid shell, every contaminated level, cubic width; E7 order-eight special glue. Exact residual DP n≤28. Next S319.
 
 - Pass 91 · 3802 · opus July15 S319 · [projected theta collision and marked block reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/d4db49414569fd290c4cef07f9b04b247df2d1a8) · all D-plus block products, root and norm-four formula, rank320 two-shell collision, exact extremal marked reconstruction. 215,219 partition checks. Next S320.
+
+- Pass 92 · 3803 · opus July15 S320 · [all-order leave-one-out AP and unit inverse phases](https://github.com/eliottcassidy2000/each-problem/commit/8ddb354549a632ac8815a82fae0a59a676708001) · exact optimum and all phases for every n,k, infinite non-middle small-deletion examples, 1,829 panels/4,102,458 comparisons. Next July16 Boxeph S23.

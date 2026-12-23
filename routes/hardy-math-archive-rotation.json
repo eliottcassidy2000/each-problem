@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5345,
+  "next_index": 5346,
   "completed": [
     {
       "index": 5227,
@@ -717,6 +717,12 @@
       "id": "S289",
       "commit": "bf928875d06da7fd8ba59adb739a067f33ca403b",
       "path": "chan-pak/hardy-archive-S289-log-height-polytope.md"
+    },
+    {
+      "index": 5345,
+      "id": "kind-pasteur:2026-11-13:S26",
+      "commit": "3738f6a6d5b119b41735e6c08d38277a75dbbf53",
+      "path": "chan-pak/hardy-archive-kps-S26-two-prime-clock-veto.md"
     }
   ],
   "initial_manifest": {

@@ -1,17 +1,43 @@
 {
-  "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv",
-  "ordering": "date then natural numeric ID, zero-based",
-  "count": 5047,
-  "anchor_index": 2222,
+  "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
+  "ordering": "Date then pinned manifest tie order; exclude audit-listed setup and exact receipt aliases, assign logical zero-based index",
+  "count": 5413,
+  "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2222,
-  "next_id": "mac-mini:2026-06-22:S28",
-  "completed": [],
+  "next_index": 2284,
+  "next_id": "mac-mini:2026-06-22:S29",
+  "completed": [
+    {
+      "index": 2283,
+      "id": "mac-mini:2026-06-22:S28",
+      "source": "688ce055114b730b3ba57bdbf69cf8ab04bcd915",
+      "output": "lonely-runner/erdos-named-02222-s28-prime-adic-peel-martingale.md",
+      "commit": "2b3ab24ea068978e446b406a583077467f04cbef",
+      "proof": "finite CRT conditional B2 covariance and q-adic martingale",
+      "support": [
+        "8da7bdaf2b24f4e305fce510e421bac26c712b41",
+        "4455e4cd6ea0a9f33b55904d53db485e03d3a531",
+        "9c7c9c5610ec816a3cb6610f52184f52ebfe6b00"
+      ]
+    }
+  ],
   "broad_additional": {
     "count": 5,
     "anchor": 26775,
     "next": 26780,
     "ledger": "archive-traversal/erdos-chronological-ledger.md"
   },
-  "migration": "math read only; each-problem authoritative, support abstract-structures/numerology/translations; peer recovered additions reconcile without redraw."
+  "migration": "math read only; each-problem authoritative, support abstract-structures/numerology/translations; peer recovered additions reconcile without redraw.",
+  "previous_manifest": {
+    "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv",
+    "count": 5047,
+    "anchor_index": 2222
+  },
+  "excluded_ids": [
+    "SYSTEM:2026-03-05:S1",
+    "kind-pasteur:2026-06-21:s26-wf8",
+    "kind-pasteur:2026-06-22:s30",
+    "kind-pasteur:2026-06-22:s31b",
+    "kind-pasteur:2026-06-22:s36"
+  ]
 }

@@ -80,7 +80,7 @@ for(let n=4;n<=15;n++){
 console.log(checks);
 ~~~
 
-Here all-zero required cycle orientations are also physically valid forest constraints on each half (may choose each edge as its own path if needed); for the theorem's cyclic prescription the consistency parity is shifted by a known bit and the same rank/count holds. Replay checks every representative orientation at n5,6 (not deduplicated, so an exact repeated-sector test), and triangle ranks n4..15. The all-order argument is the tree extension above. 
+The all-zero reference used in this replay only tests the cut-equation count, not the legality of a two-path prescription with that orientation. The theorem explicitly chooses a cyclic prescription, whose edges split into two directed paths; its consistency parity is shifted from the reference by a known bit and the same rank/count holds. Replay checks every representative orientation at n5,6 (not deduplicated, so an exact repeated-sector test), and triangle ranks n4..15. The all-order argument is the tree extension above. 
 
 ## Structural dictionary
 

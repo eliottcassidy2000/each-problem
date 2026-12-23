@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2329,
-  "next_id": "codex:2026-06-24:S143",
+  "next_index": 2330,
+  "next_id": "codex:2026-06-24:S144",
   "completed": [
     {
       "index": 2283,
@@ -624,6 +624,19 @@
         "04d33fa6b3ccb4afb1e81770658d2158ef7843e0",
         "297c3ae2de4b0dbb31804b1c5f8d2a96817ee2d6",
         "29120fd1d30a0d1f0a5fc1969046fb1755bafe7e"
+      ]
+    },
+    {
+      "index": 2329,
+      "id": "codex:2026-06-24:S143",
+      "source": "0dfbf9b6cf0896093bdbebfdddb474a6d3bd989e",
+      "output": "number-theory/erdos-named-02329-s143-farey-abundancy-primality-and-sierpinski-cutoff.md",
+      "commit": "02c62b076956635acaacfced8ef8c6083748360d",
+      "proof": "exact all-dyadic composite/prime deficit gap and unique deficient Sierpinski-78557 product",
+      "support": [
+        "2e0f7e49835277c092aa8153eb484a04fcae8661",
+        "f75f5b06dad5bac8097674f070865d34ba20720e",
+        "4c99a5557d94da159e468d8f958d9092de75c19c"
       ]
     }
   ],

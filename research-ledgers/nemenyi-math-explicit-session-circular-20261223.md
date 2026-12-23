@@ -372,4 +372,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 171 | 5200 | S184 | [Partial prime rank-ideal singularity transition](../multiplicative-atoms/s184-partial-prime-rank-ideal-transition.md) — 8a356867ccbbfd143633ecd5343e888217949058 |
 
-Current next index **5201 = S185**, completed **171/5432**.
+| 172 | 5201 | S185 | [All-prime valuation filtration of the 422 ray](../tournament-spectrum/s185-all-prime-valuations-422-ray.md) — ebd62476ab41b2dfc0fb6e07aaeaefa826467ee7 |
+
+Current next index **5202 = S186**, completed **172/5432**.

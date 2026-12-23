@@ -414,4 +414,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 192 | 5221 | kind-pasteur:2026-11-06:S13 | [Sharp mod-three run parameter mixing](../tournament-spectrum/kps-s13-sharp-mod3-run-parameter-mixing.md) — d9ec07da08804a2257e33ddcfa422128ab7fb352 |
 
-Current next index **5222 = opus:2026-11-06:S82**, completed **192/5432**.
+| 193 | 5222 | opus:2026-11-06:S82 | [All odd-modulus one-apex pair mixing](../tournament-spectrum/opus-s82-odd-modulus-one-apex-pair-local-factor.md) — f8501c42929aaa35fe85735094dc5703a96979b0 |
+
+Current next index **5223 = opus:2026-11-06:S83**, completed **193/5432**.

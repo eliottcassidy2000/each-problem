@@ -136,4 +136,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 53 | 5082 | opus:2026-10-27:S66 | [General centered-grid multiplier order and two-torsion ideal](../quadratic-fields/nemenyi-centered-grid-general-multiplier-two-torsion.md) — 243fc873ed5d2c6bf0719b4f015b79dceca1d1bf |
 
-Current next index **5083 = S73**, completed **53/5432**.
+| 54 | 5083 | S73 | [Native ROOT literal clock sharp tail](../collatz/nemenyi-native-root-literal-clock-sharp-tail.md) — 2c1b5e6c460e550e199753f764ced99dca848a38 |
+
+Current next index **5084 = S74**, completed **54/5432**.

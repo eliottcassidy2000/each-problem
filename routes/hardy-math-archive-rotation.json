@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5315,
+  "next_index": 5316,
   "completed": [
     {
       "index": 5227,
@@ -537,6 +537,12 @@
       "id": "S259",
       "commit": "4a6b3c69d8ceceb48fc33ea13801bd5790b687d8",
       "path": "divisor-topology/hardy-5314-first-raw-strict-octahedral-bar.md"
+    },
+    {
+      "index": 5315,
+      "id": "S260",
+      "commit": "f363bed256855e801e2fa18a36843e9ccc5e0035",
+      "path": "chan-pak/hardy-5315-fixed-hamilton-norm-dyadic-cutoff.md"
     }
   ],
   "initial_manifest": {

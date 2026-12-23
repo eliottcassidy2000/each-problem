@@ -46,10 +46,14 @@
     {
       "id": "S167",
       "commit": "8c2194a05ec6ce2bcbc552ef5d105f54c40090f6"
+    },
+    {
+      "id": "S168",
+      "commit": "f6d2e68c3dc836fb93aeac20d47ef46acd7239e4"
     }
   ],
-  "next_id": "S168",
-  "next_index": 4049,
+  "next_id": "S169",
+  "next_index": 4050,
   "coverage_note": "The previously selected S163 identity has not changed. The five completed records map consecutively to expanded indices 4044–4048. Unmarked receipts and result artifacts are not fabricated as separate sessions. Newly discovered explicit sessions still require deduplication before final wrap.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json"
 }

@@ -1,0 +1,11 @@
+# S268: exact Rule 90 transients in the two-arc tournament family
+
+[Source: S268 decoded binary-ring carrier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session268_composable_tournaments_20261111/SYNTHESIS.md).
+
+Write the ring length N=ed with e a power of two and d odd. Identify a labelled bit word with a polynomial in F₂[x]/(x^N−1). One Rule 90 update multiplies it by x+x⁻¹=(x−1)²/x. In S268 the labelled bit word is recoverable from the ordinary tournament class, so the exact word transient is also the exact class transient (this does not assert equality of scalar-count transients).
+
+**Theorem.** If a word polynomial has clipped order v=min(e,ord_(x−1) f), its exact preperiod is ceil((e−v)/2). There are exactly 2^min(2t,e)·2^(N−e) starting classes with preperiod at most t. In particular on a dyadic ring N≥2, every starting class reaches the all-zero class by N/2 updates; any word with an odd number of ones has exact time N/2.
+
+**Proof.** In characteristic two x^N−1=(x^d−1)^e. Since d is odd, x^d−1 is squarefree. The Chinese remainder decomposition therefore splits the ring into F₂[x]/(x−1)^e and the coprime complementary factor. Multiplication by x+x⁻¹ is invertible on the latter, and increases the clipped order by exactly two on the former. The invertible part is periodic from the beginning and a nonzero nilpotent part cannot be periodic, proving the formula. A kernel of dimension min(2t,e) on the first component and unrestricted choices on the complementary component give the stated count.
+
+**A scalar read that does certify extinction.** Once the word is zero, H=215^N. Conversely H=215^N forces the zero word: 43 divides 215 once and divides none of 179, 245, 201. Thus the exact all-zero hitting time is visible to the scalar Hamilton count in this special case, despite failure of scalar dynamics under general rules. For arbitrary N, exactly 2^min(2t,e) classes have hit that count by time t, because the periodic component must be zero. For d=1 this recovers the entire extinction distribution. The proof concerns Rule 90 on the explicit tournament ring, not prime-selected Gilbreath rows or general cellular automata.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2350,
-  "next_id": "codex:2026-06-24:S164b",
+  "next_index": 2351,
+  "next_id": "codex:2026-06-24:S165",
   "completed": [
     {
       "index": 2283,
@@ -897,6 +897,19 @@
         "001c8cd8e654982fb03d24a5dfc58c50a171484f",
         "bca5536497b946dbdceab0abc5015a5f15418165",
         "3fb711503685ef348ab1f17391140a8723318538"
+      ]
+    },
+    {
+      "index": 2350,
+      "id": "codex:2026-06-24:S164b",
+      "source": "163ca640a50fa80fceb8ffa6fd2bab2cee902512",
+      "output": "lonely-runner/erdos-named-02350-s164b-seven-core-finite-zipper.md",
+      "commit": "119b3d68860335ba5b941b91393310997aa67fed",
+      "proof": "sharp fixed-seven-core uniform Fourier completeness and finite strict/weak zipper, robust margin, 1716-core far cap374",
+      "support": [
+        "a27656975602a2a8850cd84dda49fbd84ed85ca8",
+        "0a0fd9dce5e152cbb7a5b709669c2d24410e683d",
+        "48a75d6c0d4ff841bea13e20ab22284229962a32"
       ]
     }
   ],

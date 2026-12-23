@@ -270,4 +270,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 120 | 5149 | S133 | [Exact second core Hamiltonian floor](../chan-pak/nemenyi-exact-second-core-hamiltonian-floor.md) — 2e47600439a3b6f641839ceaeb68a3b7934c87be |
 
-Current next index **5150 = S134**, completed **120/5432**.
+| 121 | 5150 | S134 | [Complete induced gain-six classification](../chan-pak/nemenyi-complete-induced-gain-six-classification.md) — 472b597c7abf945a140981ace4a2afab922a9730 |
+
+Current next index **5151 = S135**, completed **121/5432**.

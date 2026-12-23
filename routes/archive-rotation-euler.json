@@ -1147,9 +1147,13 @@
     {
       "session": 319,
       "path": "chan-pak/archive-s319-gap-prime-power-phase.md"
+    },
+    {
+      "session": 320,
+      "path": "tournament-enumeration/archive-s320-noisy-wedge-bank.md"
     }
   ],
-  "next": "05-knowledge/results/session320_second_moments_and_native_contexts_20261113",
+  "next": "05-knowledge/results/session321_selective_returns_and_fano_wiring_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1170,7 +1174,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S320",
+  "next_session_id": "S321",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

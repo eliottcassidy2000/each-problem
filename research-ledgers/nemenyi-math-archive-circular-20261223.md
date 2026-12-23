@@ -8,4 +8,6 @@ Source is read-only; research destination is each-problem. Use the related abstr
 |---:|---:|---|---|
 | 1 | 771 | [two-port seven core](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_seven_core_20261103) | [17 degree-three slots](../hadwiger-nelson/nemenyi-spindle-critical-three-core-budget.md), proved fixed-boundary result, commit a0e1e4f3d61fe3659250e6b5c56f1d1de8bdb103 |
 
-Next zero-based packet: **772**.
+| 2 | 772 | [two-port twelve principles](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_twelve_principles_20261103) | [Even module mod-eight descent](../a000568/nemenyi-even-module-mod-eight-descent.md), proved, commit 7a5319d75fb2227f0aae9ea8973be5c799443794 |
+
+Next zero-based packet: **773**.

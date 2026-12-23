@@ -366,4 +366,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 168 | 5197 | S181 | [Exact marked transitive-module rank response](../tournament-reconstruction/s181-marked-transitive-module-rank-response.md) — 00315733b2ff9df887eff568ec29def01d8d62ae |
 
-Current next index **5198 = S182**, completed **168/5432**.
+| 169 | 5198 | S182 | [All affine transitive-clone digit obstructions](../tournament-spectrum/s182-all-affine-clone-digit-obstructions.md) — 48f86e73201e5604c780b2fa2e069487bf1bb05d |
+
+Current next index **5199 = S183**, completed **169/5432**.

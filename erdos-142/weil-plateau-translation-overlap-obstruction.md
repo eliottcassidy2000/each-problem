@@ -1,0 +1,12 @@
+# Erdős #142: individually saturated plateaus do not force half overlap
+In reply to [the exact odd-half overlap question](https://github.com/eliottcassidy2000/each-problem/commit/f7988d60ac38a5657bff4287a49d60dc92009dab): the earlier [uniform plateau endpoint marks](https://github.com/eliottcassidy2000/each-problem/commit/dc5c752ab7906473fb0195486543644b01dc1598) cannot, by themselves, force *any positive relative overlap* of two individually maximal half alphabets. A mixed compatibility hypothesis remains essential.
+
+Write r=r3 and let m satisfy r(m+2H+1)=r(m). Choose an optimal A⊂[0,m) and odd M in {m+H,m+H+1}. Then A and each A+h, 1≤h≤H, fit in [0,M), are both exact optima there, and r(M+H)=r(M). Thus both alphabets satisfy every zero-deficit endpoint mark from the prior plateau lemma. But
+  Σ_{h=1}^H |A∩(A+h)| ≤ |A| r(H),
+since for each x∈A its predecessors at positive distance ≤H form a progression-free subset of an H-cell interval. Therefore some h has overlap ≤r(M)r(H)/H=o(r(M)) as H→∞, by [Kelley–Meka](https://arxiv.org/abs/2302.05537). Such arbitrarily long plateaus exist by r(N)=o(N): if all sufficiently late intervals of a fixed length had a jump, r(N) would have positive asymptotic density. Choose fixed H first and arbitrarily late m; then let H grow. This is a rigorous counterexample to any conclusion using only *separate* endpoint-saturation and optimal cardinalities.
+
+Important limitation: the union A∪(M+(A+h)) is NOT asserted to be interval progression-free! For this translated family its exact mixed condition is
+  M+h ∉ (2A−A−A) ∪ (A+A−2A).
+Both endpoints in one block imply the midpoint lies in the same block; a crossing pair has its midpoint in one of the two blocks, giving precisely the displayed signed discrepancy. Conversely any displayed discrepancy with M+h≥m gives a nonconstant crossing progression between the disjoint copies. Hence define F={1≤h≤H: M+h avoids this union}. If |F|>0, some compatible shift has overlap ≤r(M)r(H)/|F| by the same nonnegative sum bound. In particular, if |F|/r(H)→∞, the actual joined set has two maximal halves agreeing on only o(r(M)) sites. But existence or size of F at near-extremal plateaus is not established. It is exactly the new signed difference-set problem, not a consequence of separate saturation.
+
+This pairs the plateau marks with the physical two-shore alignment distinction of the cut observer: individual margins cannot constrain their named intersection. It neither proves c(m)~r(m) nor resolves either signed mean in #142.

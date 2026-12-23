@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2333,
-  "next_id": "codex:2026-06-24:S147",
+  "next_index": 2334,
+  "next_id": "codex:2026-06-24:S148",
   "completed": [
     {
       "index": 2283,
@@ -676,6 +676,19 @@
         "bc708d7222814c7af5e635dd1315f07f30c8cbed",
         "7944e3d1b5f6fcb2ba87823badac10f70e652472",
         "5c824a61a99a8423dfca16f11be076fb8c7e253b"
+      ]
+    },
+    {
+      "index": 2333,
+      "id": "codex:2026-06-24:S147",
+      "source": "f523bb37c7a8e13afa54f10e3009839d842e37de",
+      "output": "lonely-runner/erdos-named-02333-s147-top-two-owner-farey-complete-classifier.md",
+      "commit": "0a6d9ab02049f8f18338dda141d29701815130cd",
+      "proof": "complete all-order strict two-smallest owner pair classifier, exact universal double-splice dominance and C27 suppression",
+      "support": [
+        "1a6c16c4056a5fc481c8ca214456163873050525",
+        "065c883269bf41ca1322502918603fc5895af923",
+        "d6f0b49938bb427eb51274e08e59cf7099b3b580"
       ]
     }
   ],

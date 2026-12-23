@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5326,
+  "next_index": 5327,
   "completed": [
     {
       "index": 5227,
@@ -603,6 +603,12 @@
       "id": "S270",
       "commit": "421efa2fa89fc265f7d0b1c829ef1c13c8a425fe",
       "path": "tournament-enumeration/hardy-5325-marked-Burnside-Hamilton-mass.md"
+    },
+    {
+      "index": 5326,
+      "id": "S271",
+      "commit": "577b2049e9d8be9d267318f4d654727eaf5d4a1f",
+      "path": "tournament-enumeration/hardy-5326-rare-nonprime-planted-module-law.md"
     }
   ],
   "initial_manifest": {

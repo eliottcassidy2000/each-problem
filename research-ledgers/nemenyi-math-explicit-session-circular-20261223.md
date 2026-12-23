@@ -390,4 +390,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 180 | 5209 | S193 | [Nested ternary symmetry interface budget](../tournament-spectrum/s193-nested-ternary-symmetry-interface-budget.md) — 1005bd5a3582d49c62a847efcf731051f6f9e7da |
 
-Current next index **5210 = S194**, completed **180/5432**.
+| 181 | 5210 | S194 | [Second intact-module context threshold](../tournament-spectrum/s194-second-intact-module-context-threshold.md) — 06fa8b5c5967c37f91a704b6c69a1a397394ba5e |
+
+Current next index **5211 = S195**, completed **181/5432**.

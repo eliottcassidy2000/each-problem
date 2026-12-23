@@ -86,4 +86,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 28 | 5057 | S60 | [Higher simplex kernel defect and perfect-matching spoke census](../absolute-shtuka/nemenyi-higher-simplex-spoke-kernel-defect.md) — 0dd4ff7954623ccc273aff833ae55d3aeb5df10c |
 
-Current next index **5058 = S61**, completed **28/5432**.
+| 29 | 5058 | S61 | [Exact triangular-lattice graph-power colorings](../hadwiger-nelson/nemenyi-triangular-lattice-all-distance-colorings.md) — 2ae1f779bd5d8815b7bff067468965fb5250e817 |
+
+Current next index **5059 = S62**, completed **29/5432**.

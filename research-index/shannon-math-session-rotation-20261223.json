@@ -471,10 +471,18 @@
       "output": "square-sum/shannon-s148-two-phase-edge-error-and-optimal-fold-bit.md",
       "commit": "b0c91dec6ad786a5189cf3a8e9e84379396b14ed",
       "proof": "full edge count two-phase Bernoulli error joint birth law; exact extrema, variance 1/120 and square sampling 1/360, Pell split; conditional fold entropy (2−√2)/4; million-point diagnostic"
+    },
+    {
+      "index": 5164,
+      "raw_index": 5169,
+      "id": "S149",
+      "output": "chan-pak/shannon-s149-fixed-weight-one-apex-entropy-and-extrema.md",
+      "commit": "77f3a2a1b39b9274bd6061f53189b01272c23c6d",
+      "proof": "fixed-weight apex strict sorting extremal formulas; matching binomial tails at exponential scales, exact entropy rate, biased fractal limit; 131071 words,458753 swaps"
     }
   ],
-  "next_index": 5164,
-  "next_id": "S149",
+  "next_index": 5165,
+  "next_id": "S150",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -503,6 +511,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5169,
+  "raw_next_index": 5170,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@ Pass 111, record 3822, [Boxeph S41](https://github.com/eliottcassidy2000/math/bl
 ## Exact J perturbation
 Fix old core C and at t let A(t) be its empty sector set, N=|A|. Let B=1 when the new speed w hits an empty sector, else0. Thus new N'=N−B and
 N'(7−N')−N(7−N)=(2N−8)B.
-The independent-outlier limit is J∞=(5J(C)+6E N)/7 because E[B|A]=N/7. Define g_s(y)=1_{sector s}(y)−1/7, G_s the mean-zero periodic Bernoulli primitive from [pass108's earlier S28 boundary certificate](https://github.com/eliottcassidy2000/each-problem/commit/3d70aa72f376038284303d10744e6d217b5bd8b0). Then
+The independent-outlier limit is J∞=(5J(C)+6E N)/7 because E[B|A]=N/7. Define g_s(y)=1_{sector s}(y)−1/7, G_s the mean-zero periodic Bernoulli primitive from [pass 98's S28 boundary certificate](https://github.com/eliottcassidy2000/each-problem/commit/3d70aa72f376038284303d10744e6d217b5bd8b0). Then
 Error_J(w)=∫ Σ_s h_s(t)g_s(wt)dt, h_s=(2N−8)1_{s∈A(t)}.
 Since h_s are piecewise constant, exact integration by parts yields
 w Error_J(w)=Σ_{boundaries t} Σ_s (h_s(t−)−h_s(t+))G_s(wt).
@@ -14,7 +14,7 @@ This is THM-727-style but with different weights. The cover error in THM-727 use
 For each cyclic boundary with states A,A', let Δh as above. G_s(y) is piecewise linear with breakpoints j/7 and has those values in Z/49. Put B(C)=−49 Σ_t min_(j=0..6) Σ_s Δh_s(t) G_s(j/7)≥0 and analogously upper P(C). Then for every integer w>0,
 −B(C)/(49w) ≤ Error_J(w) ≤ P(C)/(49w).
 These are explicit integers divided by 49, with no unknown remainder; neither bound asserted sharp globally. To compute, one needs only old sector transitions.
-For one physical sector crossing, N unchanged and a missing sector shifts one step, the maximum absolute local charge is 6|2N−8|/49≤36/49. If one empty sector is added or removed, the sum of any r primitives has max at most r(7−r)/98, because the seven knot values are −3,...,3 divided by49. For adding from N=r, triangle inequality bounds charge by [r(7−r)+3|2r−6|]/49≤22/49; removal reverses this. If neither changes, charge0. Coincident sector crossings can be processed one at a time, telescoping. This proves the general bound B,P≤36 Σ_{e∈C}|e| (at most 7|e| events each, multiplying 36/49 yields |Error|≤(36/7)Σ |e|/w). The latter is conservative; direct actual transition tariff is much tighter. It is not the source ledger's .2729 diameter constant.
+For one physical sector crossing, N unchanged and a missing sector shifts one step, the maximum absolute local charge is 6|2N−8|/49≤36/49. If one empty sector is added or removed, the sum of any r primitives has max at most r(7−r)/98, because the seven knot values are −3,...,3 divided by49. For adding from N=r, triangle inequality bounds charge by [r(7−r)+3|2r−6|]/49≤22/49; removal reverses this. If neither changes, charge0. Coincident sector crossings can be processed one at a time, telescoping. This proves the general bound B,P≤252 Σ_{e∈C}|e| (at most 7|e| events each, multiplying 36/49 yields |Error|≤(36/7)Σ |e|/w). The latter is conservative; direct actual transition tariff is much tighter. It is not the source ledger's .2729 diameter constant.
 
 ## All far heights for fixed cores
 Whenever J∞>432/91 (the row9 floor), let W0=floor(B(C)/(49(J∞−432/91)))+1. Every w≥W0 clears strictly. Only integer w from max(C)+1 to W0−1 need exact read. This is a terminating certificate for a fixed core with positive independent slack, not a uniform diameter reduction.

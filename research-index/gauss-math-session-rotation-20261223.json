@@ -1,0 +1,17 @@
+{
+  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+  "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
+  "count": 367,
+  "start_index": 103,
+  "start_id": "numbered-089",
+  "completed": [
+    {
+      "id": "numbered-089",
+      "index": 103,
+      "commit": "8bbf8205fcb411b36c46745c17f5d6f8f19dbca5"
+    }
+  ],
+  "next_index": 104,
+  "next_id": "numbered-090",
+  "notes": "Primary identifiable-session traversal is separate from the broad 23277 dated-source-record inventory (two substantive first passes completed). Retain S89 anchor if the named-session manifest is expanded; reconcile with Riemann's larger manifest when available, no reroll or double counting. Unknown and uncatalogued sessions are not claimed covered. Supporting index: https://github.com/eliottcassidy2000/abstract-structures/blob/main/reading-ledgers/math-sessions-gauss.md"
+}

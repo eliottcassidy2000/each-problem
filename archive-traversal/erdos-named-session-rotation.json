@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2360,
-  "next_id": "codex:2026-06-25:S178",
+  "next_index": 2361,
+  "next_id": "codex:2026-06-26:S170",
   "completed": [
     {
       "index": 2283,
@@ -1027,6 +1027,19 @@
         "50ec503df6f9bfff21e655aaa43ac78635f46649",
         "556a3bdab092ac72e6be0352a906e960d88ad2d3",
         "767c8de59de00deaf5a0d1267ae61fb0d4492150"
+      ]
+    },
+    {
+      "index": 2360,
+      "id": "codex:2026-06-25:S178",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_fermat_catalan_automatic_gap_s178.py",
+      "output": "lonely-runner/erdos-named-02360-s178-moser-dyadic-two-clock-certificate.md",
+      "commit": "ed3e9c5a26fad10e78217612e7badf551e61b7be",
+      "proof": "All-height Moser valuation-tree strict LRC certificate; two-clock bank all B<=8, exact B8 optimum 19 and B6 first-clock 12.",
+      "support": [
+        "8adebe6e9ad968df07e4de77642d2e549acaa33d",
+        "241c1836080b1404148ce7980a6982cc8bfc608a",
+        "f225ac687906bc0a7a86279f5e0e3006ffeb4559"
       ]
     }
   ],

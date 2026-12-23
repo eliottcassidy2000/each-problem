@@ -138,4 +138,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 54 | 5083 | S73 | [Native ROOT literal clock sharp tail](../collatz/nemenyi-native-root-literal-clock-sharp-tail.md) — 2c1b5e6c460e550e199753f764ced99dca848a38 |
 
-Current next index **5084 = S74**, completed **54/5432**.
+| 55 | 5084 | S74 | [Native score transport defect](../tournament-metagraph/nemenyi-native-score-transport-defect-ledger.md) — 376fb9312acc0b9761f1c9635859723d3d6efed3 |
+
+Current next index **5085 = S75**, completed **55/5432**.

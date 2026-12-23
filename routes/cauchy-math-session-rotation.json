@@ -618,11 +618,15 @@
     {
       "id": "S269",
       "commit": "02fa357e6652ce69e4efa8c8a312a0301decaf4f"
+    },
+    {
+      "id": "S270",
+      "commit": "ab4cc4aa1267ac70e6a961f6100e0a7ed36f4286"
     }
   ],
-  "next_id": "S270",
-  "next_index": 5325,
-  "coverage_note": "147/5413 consecutive unique historical sessions verified, source read-only; S269 cheaper Moon dyadic bank leading order 61/72. Next S270.",
+  "next_id": "S271",
+  "next_index": 5326,
+  "coverage_note": "148/5413 consecutive unique historical sessions verified, source read-only; S270 exact averaged-spine boundary distribution and all moments. Next S271.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -645,5 +649,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S270.md|05-knowledge/results/session270_chanpak_enumeration_20261111"
+  "next_source": "00-navigation/S271.md|05-knowledge/results/session271_predictive_tournaments_20261111"
 }

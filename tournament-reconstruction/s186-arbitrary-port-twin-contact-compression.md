@@ -1,0 +1,15 @@
+# Arbitrarily many ports, but only quadratic twin-contact rank (S186 extension)
+
+Source [S186 twin contact quartics](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session186_proof_frontiers_20261104/structure/PROOF.md) gives the exact two-port formula. Keep an arbitrary fixed tournament on r new ports, arbitrary fixed exterior-to-port arcs, and vary only the 2r attachment bits to a homogeneous pair u,v. Compare internal edge u→v with v→u. The whole named contact response difference lies in a space of dimension r+binom(r,2), no matter how many exterior names exist.
+
+Write a_i=[u→port i], b_i=[v→port i], d_i=b_i−a_i. Contract the consecutive pair to z. Every Hamilton word not using its mutual edge cancels. Contracted words are tested at every adjacency except z-to-port edges. The only contacts are no port next to z (zero contribution), exactly one port i (weight d_i), or two distinct ports i,j in order i,z,j (weight (1-a_i)b_j−(1-b_i)a_j). This is the same exhaustive contraction as S186, independent of r.
+
+Let A_i count the one-port contact words, P_ij count the two-port ordered contact words, with all exterior names and fixed arcs tested. Rewrite the two-port weight as d_j + b_i a_j−a_i b_j. Hence
+    Δ(a,b)=Σ_i L_i d_i + Σ_(i<j) K_ij (b_i a_j−a_i b_j),
+    L_i=A_i+Σ_(j≠i)P_ji,
+    K_ij=P_ij−P_ji.
+The L's are nonnegative; the K's signed. All coefficients are independent of the twin bits. The polynomial is degree <=2 in those bits (not necessarily degree <=2 in the entire named external response). The displayed polynomials are linearly independent over Q: their disjoint linear supports and oriented cross monomials force every coefficient separately. This proves dimension of the *abstract containing space*, not that all formal coefficient vectors are attained by tournaments.
+
+Exact fixed battery of r+binom(r,2) twin assignments suffices. At the assignment b_i=1 alone (all other bits zero), Δ=L_i. For pair i<j take b_i=a_j=1 and all other bits zero; Δ=L_i−L_j+K_ij. Thus recover all coefficients without any source-dependent selection, reconstruct every other twin setting, and avoid an exponential 4^r query menu. A linear scalar-query lower bound of r+binom(r,2) holds for recovering every coefficient vector in the abstract linear space; no physical lower bound is asserted without a spanning theorem on actual contexts. Each Δ evaluation comprises two actual augmented tournament H reads if neither source response is already known.
+
+This generalizes only the local twin-contact variable cut, not the global full-response reconstruction question. The exterior-to-port bits can themselves carry high-order interactions; S186's actual strong five-vertex quartic remains valid. S171 winding-character span, S176 marked-endpoint degree fence, and S181 rank-sensitive clone response all separate a fixed physical interface from its scalar profile. Peer named SCC reconstruction is another case where retaining directional information is necessary.

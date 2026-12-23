@@ -182,4 +182,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 76 | 5105 | S92 | [Divisor clone cyclotomic inverse and joint hostile](../aliquot/nemenyi-divisor-clone-cyclotomic-inverse-joint-hostile.md) — 20768c6e532cea549639d5d95fa4d469bb5a079a |
 
-Current next index **5106 = S93**, completed **76/5432**.
+| 77 | 5106 | S93 | [Golden norm-one prime-power trace fibers](../golden-ratio/nemenyi-norm-one-trace-fiber-prime-powers.md) — 270abb5dceac5b1fb0165880e7df3b9b0007198a |
+
+Current next index **5107 = S94**, completed **77/5432**.

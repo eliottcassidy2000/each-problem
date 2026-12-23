@@ -394,4 +394,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 182 | 5211 | S195 | [Exact one-ear module hull growth](../tournament-growth/s195-exact-one-ear-module-hull-growth.md) — 689ae2755edcf1221c25994fb149d4219602330e |
 
-Current next index **5212 = S196**, completed **182/5432**.
+| 183 | 5212 | S196 | [Fourth and fifth power orbit rigidity](../tournament-spectrum/s196-fourth-and-fifth-power-orbit-rigidity.md) — 0cc3a07da1ade7197b9c4c0cb63a3cf89dab3249 |
+
+Current next index **5213 = S197**, completed **183/5432**.

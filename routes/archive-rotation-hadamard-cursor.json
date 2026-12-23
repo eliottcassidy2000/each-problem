@@ -3,18 +3,33 @@
   "manifest_commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",
   "math_head": "7aa86d85a019c1b5744e217af7c38e608234b470",
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
-  "total": 378,
-  "random_start": 140,
-  "completed": 1,
-  "next_index": 141,
+  "total": 4279,
+  "random_start": 3992,
+  "completed": 2,
+  "next_index": 3994,
   "completed_records": [
     {
-      "index": 140,
+      "index": 3992,
       "id": "S114",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/fe206461528179cbb8b0513fa38a55c45f42b488",
       "abstract": "151d5102e1c3958d218310e7088c81352f14c92a",
       "translation": "786c520cc3224864ec0647892de80439cf0d78a1",
-      "numerology": "7890a0ef27040739380a111631ce05664ceb4cde"
+      "numerology": "7890a0ef27040739380a111631ce05664ceb4cde",
+      "initial_index": 140
+    },
+    {
+      "index": 3993,
+      "id": "S115",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/bb24974d23ca5a5beff1040d52c09c09f01e9c00",
+      "abstract": "c02ae7198a4a2827a95220b022364c7174a53774",
+      "translation": "207dfeafd4ba491668e23b5c87185b7af093657b",
+      "numerology": "baa5413682e057735fc9813dcd8455c1dcc3690c"
     }
-  ]
+  ],
+  "initial_manifest_count": 378,
+  "initial_random_start": 140,
+  "reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
+  "index_base": 0,
+  "start_id": "S114",
+  "note": "Initial anchor was uniformly sampled from the 378 explicitly indexed sessions, then mapped unchanged to Riemann's expanded named-session chronology, rather than rerandomizing or double-counting completed sessions. The 4,279 are identifiable source records, not an assertion of exhaustive session recovery. This supersedes the initial manifest for further traversal."
 }

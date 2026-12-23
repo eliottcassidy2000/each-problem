@@ -166,4 +166,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 68 | 5097 | S84 | [FUS one composite promotion exponent read](../aliquot/nemenyi-fus-one-composite-promotion-exponent-read.md) — 987cd57819c43da68c466513916cc5731d9888f2 |
 
-Current next index **5098 = S85**, completed **68/5432**.
+| 69 | 5098 | S85 | [Hamming addition penultimate cost planes](../arithmetic-codes/nemenyi-hamming-addition-penultimate-cost-plane.md) — 89f9643263e42b8f8cad58b18d4a00a3426ec63c |
+
+Current next index **5099 = S86**, completed **69/5432**.

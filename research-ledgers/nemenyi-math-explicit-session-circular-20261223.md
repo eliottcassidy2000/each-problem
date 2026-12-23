@@ -266,4 +266,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 118 | 5147 | S131 | [Cyclic-sheet integral module normal form](../tournament-metagraph/nemenyi-cyclic-sheet-cycle-module-normal-form.md) — 4038cb286e79ac3507928f559bb7a55d95d9e342 |
 
-Current next index **5148 = S132**, completed **118/5432**.
+| 119 | 5148 | S132 | [Pure-blue wrapper CLT and runtime constants](../tournament-metagraph/nemenyi-pure-blue-wrapper-clt-runtime-constants.md) — 5c37f6e96baca874a38f7f31f53e65c0376e5ea7 |
+
+Current next index **5149 = S133**, completed **119/5432**.

@@ -238,10 +238,18 @@
       "output": "fractran/shannon-opus-s071-prime-tournament-flag-machine.md",
       "commit": "1b046c4bc561ede30ff01bd9e9c720fc658944d3",
       "proof": "three-phase tournament simulation with one dormant guard prime, prime completion, 9134 unguarded and 9718 guarded checks"
+    },
+    {
+      "index": 5135,
+      "raw_index": 5140,
+      "id": "S121",
+      "output": "ramsey/shannon-s121-maximal-cycle-port-pumping-rows-9-12.md",
+      "commit": "8fdc916576f034e44dadbfea7a44c7d61b34c979",
+      "proof": "uniform three-coordinate pumping bound, exact capacity rows 9–12 and 60,241,239 pattern comparisons; S122 prior credited"
     }
   ],
-  "next_index": 5135,
-  "next_id": "S121",
+  "next_index": 5136,
+  "next_id": "S122",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -270,6 +278,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5140,
+  "raw_next_index": 5141,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -206,10 +206,18 @@
       "output": "tournament-spectrum/shannon-s119-square-symbol-spectral-separation.md",
       "commit": "8fa47195d5586027ef121cdfefeefbe09201deaa",
       "proof": "exact 8192-state spectral separation at 231, all-order conductor debt and comparable-prime nonlinear penalty; 212992 spectral controls"
+    },
+    {
+      "index": 5131,
+      "raw_index": 5136,
+      "id": "S120",
+      "output": "planar-jacobian/shannon-s120-general-regular-lift-response-ideal.md",
+      "commit": "671da74f638ab9f958cd22f97d831d48ba637ed8",
+      "proof": "arbitrary polynomial A rational-primitive classification, exact thick regular ideal and quotient; 14916 direct companion evaluations"
     }
   ],
-  "next_index": 5131,
-  "next_id": "S120",
+  "next_index": 5132,
+  "next_id": "opus:2026-10-31:S69",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -238,6 +246,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5136,
+  "raw_next_index": 5137,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

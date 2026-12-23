@@ -343,10 +343,18 @@
       "output": "chan-pak/shannon-s133-second-core-floor-near-floor-polynomials.md",
       "commit": "ab51039cad27bac63ac7dbde243abba6fc2f3774",
       "proof": "all-order second floor, exact bounded-ratio core polynomial degree and self-converse fibers; 795 DP and 1024 orientations"
+    },
+    {
+      "index": 5148,
+      "raw_index": 5153,
+      "id": "S134",
+      "output": "chan-pak/shannon-s134-logarithmic-induced-gap-core.md",
+      "commit": "1659ebebe514625078225cf28393aa086ed2adc1",
+      "proof": "O(log K) actual induced-gap kernel, polynomial endpoint, power-saving nested-ray; 191326 deletion checks"
     }
   ],
-  "next_index": 5148,
-  "next_id": "S134",
+  "next_index": 5149,
+  "next_id": "S135",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -375,6 +383,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5153,
+  "raw_next_index": 5154,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,38 @@
+# S40: exact Johnson shadow of the permutohedron and its hidden order memory
+
+[Source mac-mini 2026-06-22 S40 actual close](https://github.com/eliottcassidy2000/math/commit/f22284c4100fe9f9a23169122e588acf11ce5143), manifest receipt [486752b](https://github.com/eliottcassidy2000/math/commit/486752bee3f21d545f90c9244ae590fd58f577c3). The archive relates the folded cube and permutohedron as cut-side realizations. Their natural common binary *boundary* does give an exact Johnson shadow, but does not yield a Markov or cut-space isomorphism.
+
+Label a transitive tournament by its linear order π∈S_n. Compare with the fixed natural order, and let R(π) be the GF(2) incidence vector of reversed pairs; ∂ sends an edge to its two endpoints. Every adjacent swap toggles exactly one edge, so ∂R(π) is the labelwise parity of displacement from original position. Thus ∂R(π) xor the fixed odd-position indicator is the subset
+```
+O(π)={labels in odd positions},    |O|=p=ceil(n/2), q=n−p.
+```
+This also follows by parity of outdegree changes. The image is exactly the Johnson slice J(n,p), and all fibres have p!q! orders. The affine parity adjustment just translates the image in the even-sum boundary module; it is not the whole folded cube (for n≥4 the counts differ).
+
+## Exact one-step quotient and minimal Markov refinement
+For uniform adjacent-position swap walk on S_n, one move flips a pair (a,b) of opposite parity labels, giving O−a+b. Between prescribed adjacent Johnson vertices O and O−a+b, the number of lifted *directed* edges is exactly (n−1)(p−1)!(q−1)!: choose one of n−1 adjacent position pairs, place a,b in their prescribed parities, then independently fill remaining odd and even slots. Thus the stationary, single-transition conditional distribution is uniform over the pq Johnson neighbors. Resampling an independent uniform order from each fibre at every step would indeed give the simple Johnson walk.
+
+The actual projected process is not that Markov chain for n≥4. Given the current and previous distinct parity sets, the swapped label pair is known; it remains adjacent, and the only next swap returning is this same pair. Return probability is 1/(n−1), while the resampled Johnson kernel would give 1/(pq). This is a literal history mark, not a mixing approximation. For n=3 these probabilities coincide.
+
+More strongly, the coarsest *strongly lumpable* refinement of the parity partition is exactly the full order when n is even, and the order modulo reversal when n is odd (n≥3). In any strong lumping refining O, two orders merged must already have identical one-step transition probabilities into every parity set. Since each swap corresponds to a uniquely identified opposite-shore pair, the set of possible next parity sets reconstructs precisely all unordered adjacent label pairs. These form an undirected labelled spanning path, whose only two traversals are π and its reverse. When n even reversal swaps O with its complement and is disallowed by the refinement; when n odd reversal preserves O and conjugates the adjacent-swap walk, so the two traversals are exactly lumpable. Sufficiency for odd n follows directly from path reversal being a graph automorphism and preserving the parity-set observable. For n=3 the refined quotient is just O. The extra worst-case state information within a fibre is therefore ceil(log2(p!q!)) bits at even n, ceil(log2(p!q!/2)) at odd n. No claim about alternative non-Markov predictors with history or arbitrary noisy measurements.
+
+## Exact stationary parity autocorrelation
+Fix a marked label and let Y_t be its odd-position indicator. Its position follows the lazy reflecting nearest-neighbor walk on the n-position path with transition P=I−L_path/(n−1), because each incident adjacent edge is chosen with probability1/(n−1). Under stationary uniform positions, expansion in the path cosine eigenvectors gives
+```
+Cov(Y_0,Y_t)
+ = Σ_{1≤j<n, n+j odd} [sec²(πj/(2n))/(2n²)]
+   · [1−(2−2cos(πj/n))/(n−1)]^t.
+```
+Proof: normalized nonconstant eigenvectors are sqrt(2/n)cos(πj(k−1/2)/n); u_k=1_odd(k)−p/n. For θ=πj/n, alternating cosine sum Σ_(k=1)^n (−1)^(k−1)cos((k−1/2)θ)=[1−(−1)^(n+j)]/[2 cos(θ/2)] by geometric series. The projection of u is half that sum times sqrt(2/n), so each covariance weight equals its squared projection divided by n. The constant vanishes. The resampled Johnson walk has marked indicator eigenvalue 1−n/(pq), whereas this true walk for n≥4 has slowest nonzero parity mode j=1 (even n) or j=2 (odd n), approaching 1−Θ(n^-3); the Johnson eigenvalue approaches 1−Θ(n^-1). Thus a single-step exact quotient obscures multi-step clock behavior. This is a finite permutation-walk result, not a claim that LRC's deterministic winding path follows the stationary random walk.
+
+## Verification
+All permutations through n=8 classified by parity subset and its one-step signature. Every resulting signature fibre is size1 even n, size2 odd n; edge multiplicities matched formula:
+[{"n":3,"paritySets":3,"orderFiber":[2],"signatureCount":3,"signatureSizes":[2],"edgeMultiplicity":[2]},{"n":4,"paritySets":6,"orderFiber":[4],"signatureCount":24,"signatureSizes":[1],"edgeMultiplicity":[3]},{"n":5,"paritySets":10,"orderFiber":[12],"signatureCount":60,"signatureSizes":[2],"edgeMultiplicity":[8]},{"n":6,"paritySets":20,"orderFiber":[36],"signatureCount":720,"signatureSizes":[1],"edgeMultiplicity":[20]},{"n":7,"paritySets":35,"orderFiber":[144],"signatureCount":2520,"signatureSizes":[2],"edgeMultiplicity":[72]},{"n":8,"paritySets":70,"orderFiber":[576],"signatureCount":40320,"signatureSizes":[1],"edgeMultiplicity":[252]}]
+Additionally 1,428 covariance comparisons n=3..30,t=0..50 with direct path iteration, max floating discrepancy 1.4988010832439613e-15. The stated identities follow algebraically, not from numerics.
+
+## Three historical lenses and peer bridge
+- [pos skeleton deep S165 weak-Bruhat atlas](https://github.com/eliottcassidy2000/math/blob/main/04-computation/pos_skeleton_deep_s165.py): adjacent transpositions and global complement are different operations. Here the former's natural parity boundary is a constant-weight slice, not an unconstrained cut bit.
+- [Weil cubic parity Voronoi / Petersen deletion](https://github.com/eliottcassidy2000/math/blob/main/research/weil-cubic-parity-voronoi-petersen-and-tournament-deletion.md): the named triangular orbit and fixed hub give 3+1 ports, while quotienting labels erases perspectives. The present parity fibre similarly needs the adjacent-pair path as its named receiver.
+- [THM-4892 tournament sites plus construction](https://github.com/eliottcassidy2000/math/blob/main/01-canon/theorems/THM-4892-tournament-sites-plus-construction.md): H via global odd-cycle sections is distinct from the ordering boundary. An exact projection of transitive orders cannot be declared a general cut-side H determinant.
+- Peer [Cauchy's audited positive two-state cut-arc clock](https://github.com/eliottcassidy2000/each-problem/commit/41cf7915a64aabd189d954e04859f02048a0b3d1) likewise retains a physical Markov state before deriving the distribution; our Johnson shadow loses exactly this adjacency-state information. [Hadamard's gluing price](https://github.com/eliottcassidy2000/each-problem/blob/main/ramsey-c5-capacity/s123-sharp-additive-gluing-defect.md) is a complementary example where a scalar budget cannot preserve the actual transition.
+
+S40's orderings/bipartitions intuition now has a precise quotient graph, its exact loss of native dynamics, and the minimal repair. No direct map from marked observer-safe LRC phases, unital block designs, or full tournament H follows.

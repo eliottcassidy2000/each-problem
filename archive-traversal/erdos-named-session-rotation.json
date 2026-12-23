@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2304,
-  "next_id": "mac-mini:2026-06-22:S49",
+  "next_index": 2305,
+  "next_id": "mac-mini:2026-06-22:S50",
   "completed": [
     {
       "index": 2283,
@@ -289,6 +289,20 @@
         "b1dbd184ddbbd28cf4ec1473495d98a13871f293",
         "25157512e0078c92750e2e6c3c60cccce8ae583d",
         "ec04c7ccd4ebfbf1858d52a06a4b2be1812f921a"
+      ]
+    },
+    {
+      "index": 2304,
+      "id": "mac-mini:2026-06-22:S49",
+      "source": "ebd48cd7af16136e6d40e9af4ac7bade404d3aab",
+      "research_source": "e9b90c21587755903a8bd1f0406a70fa085a97fa",
+      "output": "lonely-runner/erdos-named-02304-s49-exact-minimal-primitive-apex-shell-height.md",
+      "commit": "a22808a59163818fc5331c47b78076898dd6f77f",
+      "proof": "sharp all n,h,a local primitive shell height, Möbius exact counts; 2366 minimal h2 rows globally slack",
+      "support": [
+        "39c0cf5fc79251a12869a05c1ec2e9e2b7b090f8",
+        "021384e0067c179567c39a44e958f4fedf1c2e36",
+        "60a6bf2e6cc8c09dc401147b590405fa9d528bb4"
       ]
     }
   ],

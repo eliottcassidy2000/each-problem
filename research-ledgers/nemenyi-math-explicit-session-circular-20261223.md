@@ -94,4 +94,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 32 | 5061 | kind-pasteur:2026-10-26:S5 | [Fermat landing gcd dichotomy and composite blank band](../fermat-primes/nemenyi-landing-gcd-all-or-nothing-band.md) — b9d03167092ae5d55efbd59a122f9a2e448351d8 |
 
-Current next index **5062 = opus:2026-10-26:S57** (receipt b96c47480d8dac01e4bf4a61a2778e55f3dd25dc), completed **32/5432**.
+| 33 | 5062 | opus:2026-10-26:S57 | [Aliquot core prime-power shell and overlap](../untouchables/nemenyi-aliquot-core-prime-power-shell-overlap.md) — d7f53653dab4c4913dc37a54a1b18a7d2e2e99f2 |
+
+Current next index **5063 = opus:2026-10-26:S58** (receipt 983768efde8483643fc3c6ba488eee04622ebd2d), completed **33/5432**.

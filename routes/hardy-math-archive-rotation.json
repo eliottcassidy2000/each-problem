@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5048-20261223.tsv",
   "total": 5048,
   "start_index": 4863,
-  "next_index": 4870,
+  "next_index": 4871,
   "completed": [
     {
       "index": 4863,
@@ -51,6 +51,12 @@
       "id": "S204",
       "commit": "5c90a1e49fd732fa1b03406ad716309a9691af6c",
       "path": "tournaments/hardy-math-lap-007-s204-exact-dyadic-band-product-law.md"
+    },
+    {
+      "index": 4870,
+      "id": "kind-pasteur:2026-11-06:S13",
+      "commit": "568ba58413767995fc3d031b31a40dfaeb4c00ae",
+      "path": "tournaments/hardy-math-lap-008-kind-pasteur-s13-mod3-run-spectral-law.md"
     }
   ],
   "initial_manifest": {

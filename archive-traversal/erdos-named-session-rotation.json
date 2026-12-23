@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2305,
-  "next_id": "mac-mini:2026-06-22:S50",
+  "next_index": 2306,
+  "next_id": "mac-mini:2026-06-22:S51",
   "completed": [
     {
       "index": 2283,
@@ -303,6 +303,20 @@
         "39c0cf5fc79251a12869a05c1ec2e9e2b7b090f8",
         "021384e0067c179567c39a44e958f4fedf1c2e36",
         "60a6bf2e6cc8c09dc401147b590405fa9d528bb4"
+      ]
+    },
+    {
+      "index": 2305,
+      "id": "mac-mini:2026-06-22:S50",
+      "source": "f9588a2752e26bbd78d11455da5d61ce22d97392",
+      "research_source": "0ef5e518f07c9c8722e36ff3a9dec76b3dfbc1da",
+      "output": "lonely-runner/erdos-named-02305-s50-minimal-apex-shell-strictness-through-nine.md",
+      "commit": "264dd8660dcab9876f7b8b1c4fe04f9084e3177e",
+      "proof": "all minimum-height local shells h2..9 strictly escape by exact finite owner-mask branch; 37 phases 3,587,946 nodes",
+      "support": [
+        "e25b75aeb44b468ac8a2c19d5fa860300e355276",
+        "db2a1b12ed3c3a1ae931af5f18ad34c600d0adf3",
+        "cf2e6ddfe7b3d6e24c2ef3c23dcac5457f5e2ae5"
       ]
     }
   ],

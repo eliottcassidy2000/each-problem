@@ -122,4 +122,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 46 | 5075 | S71 | [Regular polygon/equal-square coordinate degree](../dissections/nemenyi-regular-polygon-equal-area-square-coordinate-degree.md) — c1163a430aa29e5828449c1df5fc93ceb4cf8100 |
 
-Current next index **5076 = S72**, completed **46/5432**.
+| 47 | 5076 | S72 | [Sparse cyclic alignment hitting-set reduction](../absolute-shtuka/nemenyi-sparse-cyclic-alignment-hitting-set-reduction.md) — 9e8d6f40e7679a832d1a0c8962c06414c06a1ad0 |
+
+Current next index **5077 = kind-pasteur:2026-10-27:S6** (receipt d57629cb4b875f3c6e222e531e84945290216163), completed **47/5432**.

@@ -432,4 +432,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 201 | 5230 | S210 | [Permutohedron reachability and Young basins](../tournament-geometry/s210-permutohedron-reachability-young-basins.md) — 340a20049a5f6ad449ff589b877ee507ba9aba07 |
 
-Current next index **5231 = S211**, completed **201/5432**.
+| 202 | 5231 | S211 | [Full gated score fiber cycle mass](../tournament-geometry/s211-full-gated-score-fiber-cycle-mass.md) — 0dd7fa15621cd0d3a43d7ec5ffbf74c8a50b8cb3 |
+
+Current next index **5232 = S212**, completed **202/5432**.

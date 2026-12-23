@@ -342,11 +342,15 @@
     {
       "id": "S218",
       "commit": "04b265c352f64ec5978bf312c34f29f71f2cc88c"
+    },
+    {
+      "id": "S219",
+      "commit": "67432d19a2a26041bc3960613e76c5e6e8e625ea"
     }
   ],
-  "next_id": "S219",
-  "next_index": 5256,
-  "coverage_note": "78 consecutive verified completions since S163 (random start); S218 verified; next S219.",
+  "next_id": "S220",
+  "next_index": 5257,
+  "coverage_note": "79 consecutive verified completions since S163 (random start); S219 verified; next S220.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -369,5 +373,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S219.md|05-knowledge/results/session219_fermat_totient_chanpak_20261107"
+  "next_source": "00-navigation/S220.md|05-knowledge/results/session220_binary_envelopes_and_selectors_20261107"
 }

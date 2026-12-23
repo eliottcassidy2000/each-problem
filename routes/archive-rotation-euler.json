@@ -675,9 +675,13 @@
     {
       "session": 222,
       "path": "chan-pak/archive-s222-separated-diagonal-products.md"
+    },
+    {
+      "session": 223,
+      "path": "chan-pak/archive-s223-first-trit-detects-local-bias.md"
     }
   ],
-  "next": "00-navigation/S223.md|05-knowledge/results/session223_root_changes_and_local_factors_20261107",
+  "next": "00-navigation/S224.md|05-knowledge/results/session224_first_occurrence_20261107",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -698,7 +702,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S223",
+  "next_session_id": "S224",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

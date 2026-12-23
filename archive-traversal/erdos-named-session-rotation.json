@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2319,
-  "next_id": "codex:2026-06-23:S133",
+  "next_index": 2320,
+  "next_id": "codex:2026-06-23:S134",
   "completed": [
     {
       "index": 2283,
@@ -494,6 +494,19 @@
         "eded63c5689adf396ba2985534653876aa67f5b6",
         "6191440bb60d9995b83958076116559d8ea7008a",
         "83e96c067b6b0b0f98a00a6af3d38217668cca30"
+      ]
+    },
+    {
+      "index": 2319,
+      "id": "codex:2026-06-23:S133",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L69797-L69826",
+      "output": "lonely-runner/erdos-named-02319-s133-two-three-four-replacement-all-height-low-band.md",
+      "commit": "84a066fe5371a48aea625951f2b56e92d724ce6c",
+      "proof": "complete all-height 2,3,4 replacement low-band census 19/23/3, all strictly above 1/14; 1018180 exact prefixes",
+      "support": [
+        "bf0764c37681b444cd37f37c1be2b86d51c4da8f",
+        "4e189de02fb7580d18d89b5f41ca481c79aeed58",
+        "a36dadd9ec22ff5c2d3ec48e3ad04e22532c0b3e"
       ]
     }
   ],

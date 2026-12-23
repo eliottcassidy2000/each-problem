@@ -206,4 +206,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 88 | 5117 | S104 | [Positive menu girth and growth horizon](../arithmetic-codes/nemenyi-positive-menu-girth-and-growth-horizon.md) — 6c085f35ba590d5fd70c48491b7b96a281ce6de2 |
 
-Current next index **5118 = S105**, completed **88/5432**.
+| 89 | 5118 | S105 | [Vertex-refresh sharp mixing location](../tournament-class-counts/nemenyi-vertex-refresh-sharp-mixing-location.md) — ce193144eb08a8a5350db154812d1a480f2ee39c |
+
+Current next index **5119 = S106**, completed **89/5432**.

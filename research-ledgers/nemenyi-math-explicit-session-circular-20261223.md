@@ -406,4 +406,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 188 | 5217 | S201 | [All-length central word normal form](../tournament-spectrum/s201-all-length-central-word-normal-form.md) — 3d7508b997b060dd8cb2e413955e1634bce28adc |
 
-Current next index **5218 = S202**, completed **188/5432**.
+| 189 | 5218 | S202 | [Mixed-block pressure threshold](../tournament-spectrum/s202-mixed-block-pressure-threshold.md) — e1e8705e885de8520e862de598ff917d6f79d2bd |
+
+Current next index **5219 = S203**, completed **189/5432**.

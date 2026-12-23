@@ -26,15 +26,7 @@ Every vertex in a nontrivial strong tournament lies on a directed triangle (as i
      <= 2+floor(log2 f)+4 floor((f-1)/2)
      <= 2f+floor(log2 f).
 ```
-Delete u from any Hamilton path of T. The resulting word need not be a directed Hamilton path (a forbidden shortcut may occur). We do **not** use that invalid injection. Instead use the stronger path-count bound in the next paragraph.
-
-For every Hamilton path with v before u, cut the word into the four successive subwords before v, v..u, and after u (retaining names). There is a direct upper bound by forward sector from an alternative **triangle-count argument**: the total number of cyclic triangles is at most |A|+f-1. More importantly to obtain the displayed quadratic bound we use a fixed-path insertion argument in reverse as follows. For any Hamilton word with v before u, its immediate successor of v and immediate predecessor of u may be distinct. The directed chord u->v closes the subword from v to u into a directed cycle. Rotate that contiguous cycle just after u so that u precedes v: this amounts to moving u to the front of the subword, followed by v and the original interior. This need not preserve the two exterior boundary arcs. A safe injection instead comes from the following elementary sector comparison, which does not require a boundary-rotation claim.
-
-Fix the endpoint vector of T. Removing u from an old word that contains u internally creates at most one defective adjacency. The two resulting nonempty paths can be merged in T-u, but recovering both pieces requires their membership subset, not merely a slot. Accordingly the **proved global bound** below uses factorial size rather than the unproved quadratic estimate above. We retain this failed shortcut explicitly to prevent interpreting the size bound as H<=|T|H(T-u).
-
-Since C is a strong core, the rigorous size inequality alone gives
-
-    H(T) <= (2f+floor(log2 f))!           (strong T).
+The size bound immediately gives H(T) <= (2f+floor(log2 f))! for strong T. One must not infer H(T)<=|T|H(T-u) by removing u: doing so can create a forbidden shortcut, so the remaining word need not be a Hamilton path. The factorial bound uses no such inference.
 
 ## 2. Arbitrary weak ambient tournament: uniform finite bound
 

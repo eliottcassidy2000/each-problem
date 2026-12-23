@@ -68,6 +68,10 @@ At order six, all positive-offset pointed types (mark last, canonical bit mask o
 
 In particular the positive defect classes contribute 1440 marked labelled examples for each requested digit: two pointed types of full orbit size 720. No +4 at order at most five with nonempty marked context. The smallest +4 example uses L rows [34,8,3,5,15,30], w=5, (h,e,f,b)=(23,2,23,0). The smallest nonzero-defect examples have rows [34,16,3,7,13,30] for +4 and [36,17,2,7,13,30] for +2, both w=5 and b=1. These are actual strong contexts; their full B0/B4 counts are respectively 4085→12259 and 3987→11963.
 
+### A precise 1440 echo, including unpointed fibres
+
+The [earlier 1440 census card](https://github.com/eliottcassidy2000/numerology/blob/main/1440/signed-strip-double-cover-vs-tournament-census.md) records three unrelated ordinary order-six count bins H=17,19,25, each with 1440 labelled tournaments. The new port test distinguishes them exactly: all 1440 H=17 tournaments have a unique +2 mark and no +4 mark; exactly 720 of the 1440 H=19 tournaments have such a unique +2 mark; none of the 1440 H=25 tournaments has either. Indeed every labelled order-six context supporting either requested digit has just one such mark in total. These are direct finite census results, not an inference from the matching bin sizes.
+
 ## 4. An infinite family of actual isolated positive +4 returns
 
 Start with the zero-defect six-vertex context L above. Add t new vertices in a transitive block TT_t with w→TT_t→U0, where U0=L−w, keeping all named old arcs. Every intermediate context is strong: old vertices reach newcomers through w, and a newcomer reaches w through the old strong context. Here t counts context growth, NOT the fixed singleton outer prefix clock.
@@ -159,6 +163,21 @@ for(let t=0;t<=3;t++){
  check(x.H[x.N-1]===2184*3**t+1290*2**t-143);
  check(y.H[y.N-1]===3*x.H[x.N-1]+4);L=birth(L);
 }
+let hist={},positive={};
+for(let mask=0;mask<32768;mask++){
+ let A=Array(6).fill(0),k=0;
+ for(let i=0;i<6;i++)for(let j=i+1;j<6;j++,k++)
+  if(mask>>k&1)A[i]|=1<<j;else A[j]|=1<<i;
+ let {D,H,N}=data(A),h=H[N-1],u=0,v=0;
+ for(let w=0;w<6;w++){
+  let e=D[(N-1)*6+w],f=0;
+  for(let m=1;m<N;m++)if(m>>w&1)f+=D[m*6+w]*H[(N-1)^m];
+  let d=2*e-4*(f-h);u+=d===2;v+=d===4
+ }
+ if(u||v)check(u+v===1);
+ if([17,19,25].includes(h)){let key=h+":"+u+":"+v;hist[key]=(hist[key]||0)+1}
+}
+check(hist["17:1:0"]===1440&&hist["19:1:0"]===720&&hist["19:0:0"]===720&&hist["25:0:0"]===1440&&Object.keys(hist).length===4);
 console.log("S183 checked");
 ```
 

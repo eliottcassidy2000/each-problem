@@ -226,4 +226,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 98 | 5127 | S114 | [Full mixed binary aliquot equivalence is equality](../aliquot/nemenyi-full-mixed-binary-aliquot-equivalence-is-equality.md) — a642a12eeb16c4cc77f1145fe980b391e55bd3e0 |
 
-Current next index **5128 = S115**, completed **98/5432**.
+| 99 | 5128 | S115 | [Affine odd complement parity mass extremes](../tournament-metagraph/nemenyi-affine-odd-complement-parity-mass-extremes.md) — a39f0b7653a6a8e2ecbb259221751f8adfe9d7ba |
+
+Current next index **5129 = S116**, completed **99/5432**.

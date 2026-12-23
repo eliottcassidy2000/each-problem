@@ -322,4 +322,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 146 | 5175 | S159 | [Order-optimal quadratic strong binary code](../square-sum/s159-order-optimal-quadratic-strong-binary-code.md) — 837549acfaa3910136508f0dd424d61386d6a778 |
 
-Current next index **5176 = S160**, completed **146/5432**.
+| 147 | 5176 | S160 | [Complete atom length gap law](../tournament-spectrum/s160-complete-atom-length-gap-law.md) — c95437b8b059eb4b65a48c70caf67f39e81e599c |
+
+Current next index **5177 = S161**, completed **147/5432**.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5320,
+  "next_index": 5321,
   "completed": [
     {
       "index": 5227,
@@ -567,6 +567,12 @@
       "id": "S264",
       "commit": "8ec62c4716d1518136f667bf73e176483961c119",
       "path": "chan-pak/hardy-5319-fusion-fixed-inventory-content.md"
+    },
+    {
+      "index": 5320,
+      "id": "S265",
+      "commit": "637a038df6a726d3d0547da684206acad275d6db",
+      "path": "tournament-network/hardy-5320-exact-SCC-tree-factorization.md"
     }
   ],
   "initial_manifest": {

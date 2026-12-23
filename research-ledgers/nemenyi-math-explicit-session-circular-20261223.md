@@ -92,4 +92,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 31 | 5060 | S63 | [Nonabelian fixed-twist mass and higher character indicators](../absolute-shtuka/nemenyi-nonabelian-fixed-twist-mass-indicators.md) — db2de902b9bb51b533744634fd0736fe72d7b98d |
 
-Current next index **5061** (read merged manifest for next dated record), completed **31/5432**.
+| 32 | 5061 | kind-pasteur:2026-10-26:S5 | [Fermat landing gcd dichotomy and composite blank band](../fermat-primes/nemenyi-landing-gcd-all-or-nothing-band.md) — b9d03167092ae5d55efbd59a122f9a2e448351d8 |
+
+Current next index **5062 = opus:2026-10-26:S57** (receipt b96c47480d8dac01e4bf4a61a2778e55f3dd25dc), completed **32/5432**.

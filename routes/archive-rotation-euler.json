@@ -1355,9 +1355,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S16",
       "path": "tournament-tiling/archive-mar05-s16-sharp-subdivided-claw.md"
+    },
+    {
+      "session": "opus:2026-03-05:S1",
+      "path": "tournament-tiling/archive-mar05-opus-s1-one-pass-root-deletion.md"
     }
   ],
-  "next": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+  "next": "d38c2e025baefde64a68e738ccbeeb5dcca6a0cb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1378,7 +1382,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S1",
+  "next_session_id": "opus:2026-03-05:S2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

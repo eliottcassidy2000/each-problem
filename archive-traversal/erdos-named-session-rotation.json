@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2297,
-  "next_id": "mac-mini:2026-06-22:S42",
+  "next_index": 2298,
+  "next_id": "mac-mini:2026-06-22:S43",
   "completed": [
     {
       "index": 2283,
@@ -190,6 +190,20 @@
         "b00b8430b61443fbb009951364bd719cd1bcd45a",
         "fd265aa6624399fdb668ca3ef2b392d997081e36",
         "1b5d2e1b5a539d11ffe817f43f5f2eca105aa2a2"
+      ]
+    },
+    {
+      "index": 2297,
+      "id": "mac-mini:2026-06-22:S42",
+      "source": "60c906268062cac92c540f868bdef2c469ece6f6",
+      "research_source": "689a7b5cecb67c171f16d9d8e352b29fe3c04997",
+      "output": "lonely-runner/erdos-named-02297-s42-coprime-deletion-all-order-rigidity.md",
+      "commit": "ef5374fc4a9dbf5131e6c3fe57b611a310893bbe",
+      "proof": "all-order coprime single-replacement rigidity and exact census through n50",
+      "support": [
+        "0606ba3115a55becced078262d32465e44a96b22",
+        "c227a5a58474f6ed0740bafa04a6f31a9497c775",
+        "7787c32e14bfa57eecda96b4f852d44544e4511c"
       ]
     }
   ],

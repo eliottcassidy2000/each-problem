@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5332,
+  "next_index": 5333,
   "completed": [
     {
       "index": 5227,
@@ -639,6 +639,12 @@
       "id": "S276",
       "commit": "afb950ef630d3b8b72f58e65a1e745bd9c7caf0e",
       "path": "chan-pak/hardy-5331-apex-SCC-sharp-repetition-budget.md"
+    },
+    {
+      "index": 5332,
+      "id": "S277",
+      "commit": "b1c8411b91d5a885afc2ee30236274ed8b5aa9a3",
+      "path": "tournament-enumeration/hardy-5332-walk-aggregate-visible-skew-spectrum.md"
     }
   ],
   "initial_manifest": {

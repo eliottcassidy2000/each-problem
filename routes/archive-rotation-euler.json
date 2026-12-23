@@ -1015,9 +1015,13 @@
     {
       "session": 289,
       "path": "chan-pak/archive-s289-uniform-holonomy-rejection.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-13:S26",
+      "path": "chan-pak/archive-kps-s26-seven-adic-clock.md"
     }
   ],
-  "next": "2887ba544e10e5f7067cd41a26618ba7ab0cb9ac",
+  "next": "df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1038,7 +1042,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-13:S26",
+  "next_session_id": "kind-pasteur:2026-11-13:S27",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

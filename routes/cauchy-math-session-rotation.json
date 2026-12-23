@@ -594,11 +594,15 @@
     {
       "id": "S263",
       "commit": "bc3db32dd4b82446ea494a76315c4cdbc707e649"
+    },
+    {
+      "id": "S264",
+      "commit": "058cbbedfccb79ea2bafd8d0f42174cab28c7cdb"
     }
   ],
-  "next_id": "S264",
-  "next_index": 5319,
-  "coverage_note": "141/5413 consecutive unique historical sessions verified, source read-only; S263 infinite independent Fermat response species (at least half the indices). Next S264.",
+  "next_id": "S265",
+  "next_index": 5320,
+  "coverage_note": "142/5413 consecutive unique historical sessions verified, source read-only; S264 all odd prime-power full-state moving-mark control. Next S265.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -621,5 +625,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S264.md|05-knowledge/results/session264_constructive_20261111"
+  "next_source": "00-navigation/S265.md|05-knowledge/results/session265_converse_dyadic_20261111"
 }

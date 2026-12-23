@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2292,
-  "next_id": "mac-mini:2026-06-22:S37",
+  "next_index": 2293,
+  "next_id": "mac-mini:2026-06-22:S38",
   "completed": [
     {
       "index": 2283,
@@ -123,6 +123,19 @@
         "e6b7ccaa8f6aedd39bc7ccbddc800095ffccc81a",
         "1e95de8a3b5bae1142239231d325e4d6a84b70d3",
         "37defa8aa4c65e06118dfba1148eec83f644ad67"
+      ]
+    },
+    {
+      "index": 2292,
+      "id": "mac-mini:2026-06-22:S37",
+      "source": "db5c7ce52974aa1f71820b7de020931f1483317b",
+      "output": "tournaments/erdos-named-02292-s37-cycle-fillings-complete-conflict-classification.md",
+      "commit": "c98499ca0984f4af51520f4c7e94d8051f78dfb5",
+      "proof": "minimal polygon GF(2) fills and exhaustive all-order conflict clique classification",
+      "support": [
+        "0a5c573a56ed20227fcc495f24f4c735616a1b8f",
+        "c8c5f25df090bf308e51a9551189d3be93d614a2",
+        "9eeeec3edaa03612f6feab291dc908d42a5bc64e"
       ]
     }
   ],

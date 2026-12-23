@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5237,
+  "next_index": 5238,
   "completed": [
     {
       "index": 5227,
@@ -69,6 +69,12 @@
       "id": "opus:2026-11-06:S83",
       "commit": "eea582f7945c23b54a84f571442f5f7d2f6fdb9e",
       "path": "tournaments/hardy-math-lap-010-opus-s83-two-word-fourier-mixing.md"
+    },
+    {
+      "index": 5237,
+      "id": "opus:2026-11-06:S84",
+      "commit": "e770127e028dc0afb07b60d08c1a14cc27c64a16",
+      "path": "tournaments/hardy-math-lap-011-opus-s84-hexagon-defective-zone-threshold.md"
     }
   ],
   "initial_manifest": {

@@ -646,11 +646,15 @@
     {
       "id": "S276",
       "commit": "611fa7c03119808eabe011ce04b5e6ca3919e3d8"
+    },
+    {
+      "id": "S277",
+      "commit": "87178cc5ad0c3f3902b65802b95193a3cc380a83"
     }
   ],
-  "next_id": "S277",
-  "next_index": 5332,
-  "coverage_note": "154/5413 consecutive unique historical sessions verified, source read-only; S276 additive-gap apex hierarchy and complete zero/+2 target fibers. Next S277.",
+  "next_id": "S278",
+  "next_index": 5333,
+  "coverage_note": "155/5413 consecutive unique historical sessions verified, source read-only; S277 absolute rational moment recovery for every fixed tournament quotient. Next S278.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -673,5 +677,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S277.md|05-knowledge/results/session277_absolute_recovery_20261112"
+  "next_source": "00-navigation/S278.md|05-knowledge/results/session278_signed_corrections_20261112"
 }

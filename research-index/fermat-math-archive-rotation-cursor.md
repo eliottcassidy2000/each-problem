@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **19/7425**. Next expanded **5955**, base 1253 microcosm_squaresum32_metagraph_selector_20261116. Wrap at 7424→0 until 5936.
+Completed **20/7425**. Next expanded **5956**, base 1254 modular_789_bridge_20261116. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -25,3 +25,4 @@ Completed **19/7425**. Next expanded **5955**, base 1253 microcosm_squaresum32_m
 | 5952 | 1250 | logarithmic_repairs_covers_20261116 | [One high square color for all odd scales](https://github.com/eliottcassidy2000/each-problem/commit/65281da975df042fe916174cf59151861cb2169d) |
 | 5953 | 1251 | marked_24_13_descent_wheel_20261116 | [Nonzero determinant divisor tariff](https://github.com/eliottcassidy2000/each-problem/commit/d8711880fe88c67ad0e895923d4ff20851cdb99f) |
 | 5954 | 1252 | metagraph_flow_observers_20261116 | [Weighted evaluation gcd and ordinal prime-power content](https://github.com/eliottcassidy2000/each-problem/commit/43d5080185c8806f96c2143010081c5e6c63c6e2) |
+| 5955 | 1253 | microcosm_squaresum32_metagraph_selector_20261116 | [Fixed near-join bank product entropy](https://github.com/eliottcassidy2000/each-problem/commit/4f9c0a67d388fba113f1f01b4c58c2187a43db8f) |

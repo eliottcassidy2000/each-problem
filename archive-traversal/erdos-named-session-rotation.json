@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2294,
-  "next_id": "mac-mini:2026-06-22:S39",
+  "next_index": 2295,
+  "next_id": "mac-mini:2026-06-22:S40",
   "completed": [
     {
       "index": 2283,
@@ -149,6 +149,20 @@
         "d01388479091b25a15051870a02a14f2a9958442",
         "15178dc4bdac124f175019030605fe7513a5934f",
         "4b1543337e07d288898e199894a51348c2426ff1"
+      ]
+    },
+    {
+      "index": 2294,
+      "id": "mac-mini:2026-06-22:S39",
+      "source": "e4ad39445968046133630f78d8fef5346c534883",
+      "output": "lonely-runner/erdos-named-02294-s39-defect-five-strict-locus-closure.md",
+      "commit": "c7587d5a5bc9f05104b60001cdfb4327dadb9f86",
+      "replay": "1515bf07830f11bdbc55a9866386b1aac5e05b6d",
+      "proof": "new exact defect-five strict threshold closure, improved interval tariff",
+      "support": [
+        "0fba1b0e4fefabd3651307b3df8dcfd7f8251a42",
+        "4543212ef50f4448926e19b76666cdbdd16f74e3",
+        "f8930762eca0952ea134354a84d640d8ed7069c0"
       ]
     }
   ],

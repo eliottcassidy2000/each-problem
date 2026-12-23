@@ -1,6 +1,6 @@
 # Exact two-tap filter extremum and effective prime-knot cutoffs
 
-This combines [S5918 finite cutoff for three prime-knot families](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/rh_prime_knots_explicit_cutoff_20261208/README.md), [S5915 signed prime-power cutoff](../riemann-hypothesis/hadamard-archive-5915-mobius-effective-cutoff.md), and [S5916 aligned single-clock fold](../riemann-hypothesis/hadamard-archive-5916-one-rail-aligned-fold.md).
+This combines [S5918 finite cutoff for three prime-knot families](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/rh_prime_knots_explicit_cutoff_20261208/README.md), [S5915 signed prime-power cutoff](hadamard-archive-5915-mobius-effective-cutoff.md), and [S5916 aligned single-clock fold](hadamard-archive-5916-one-rail-aligned-fold.md).
 
 **Conditional results on RH.** Preserve S5918's original four-scale U and improve its threshold for U>.0006√X from 10^13 to 10^11. A different, aligned two-tap filter V₂ has a uniform bound V₂>1/(200√X) for λ≥5/4, X≥10^8, with only one outgoing knot family. At the smaller dilation λ≥23/20, V₂>1/(12000√X) for X≥10^14. The aligned sign's eventual converse is RH (S5916). These are implications on RH, not unconditional prime bounds.
 
@@ -21,9 +21,9 @@ For the first case the maximizing c=(1−r)²/(4r). The bias is (2/3)(1−r) and
 
 Use E(Y),T(Y) from S5915 in normalized √Y(F(Y)−1/2) form, with signed cube, fifth and seventh credits, and sixth loss ≤Y^(-1/3) in a dilation difference. For base X≥10^8 all k≤7 satisfy X≥2^k, so the uniform explicit formula estimate and its derivation apply. E decreases throughout this range. T decreases above 10^9. On Y∈[10^8,10^9] the exponent bank ends at 29 (since 2^30>10^9), and nonzero Möbius indices k≥10 are exactly 10,11,13,14,15,17,19,21,22,23,26,29. The tail bound can instead use
 ```
-T_short(Y)=log Y Σ_{k in list} Y^(-1/2+1/k).
+T_short(Y)=log Y Σ_{k in list} Y^(-1/2+1/k)/k.
 ```
-with the corresponding elementary factor 1/k inside each summand, i.e. log(Y)/k from ψ(Y^(1/k))≤Y^(1/k)log(Y)/k. Every such term decreases above 10^8. For larger Y use the old T. The integer replay gives E(10^8)<.004018, T_short(10^8)<.00513, T(10^9)<.005225, so a uniform bound E+T<.009243 for every Y≥10^8. The normalized dilation error at any such X costs at most 2(.009243)+10^(-8/3)<.02065 (drop the favorable cube). Averaging the two aligned terms cannot enlarge this uniform bound. Subtracting from the spectral margin >.026 yields V₂>1/(200√X). At X≥10^14, 2(E+T)+X^(-1/3)<.000233, giving the stated smaller-dilation margin >1/12000.
+The elementary factor log(Y)/k is from ψ(Y^(1/k))≤Y^(1/k)log(Y)/k. Every such term decreases above 10^8. For larger Y use the old T. The integer replay gives E(10^8)<.004018, T_short(10^8)<.00513, T(10^9)<.005225, so a uniform bound E+T<.009243 for every Y≥10^8. The normalized dilation error at any such X costs at most 2(.009243)+10^(-8/3)<.02065 (drop the favorable cube). Averaging the two aligned terms cannot enlarge this uniform bound. Subtracting from the spectral margin >.026 yields V₂>1/(200√X). At X≥10^14, 2(E+T)+X^(-1/3)<.000233, giving the stated smaller-dilation margin >1/12000.
 
 ## 3. Also keep the original three-knot bank, not just its replacement
 

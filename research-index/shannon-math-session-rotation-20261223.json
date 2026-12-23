@@ -279,10 +279,18 @@
       "output": "rooted-forests/shannon-s125-arrival-square-green-query-bank.md",
       "commit": "75ac411e886e07045514a7dc12712007e4f2f383",
       "proof": "strict arrival determinant square, optimal weighted fixed pair bank, actual C5 bowtie obstruction, 83506 square checks"
+    },
+    {
+      "index": 5140,
+      "raw_index": 5145,
+      "id": "S126",
+      "output": "cellular-automata/shannon-s126-rule150-three-shore-reflection-descent.md",
+      "commit": "7deef765a7562593d327f86f6421f266381378a3",
+      "proof": "three-shore Rule150 projection, semilinear depth and exact quotient cycles, 267118 row/time checks"
     }
   ],
-  "next_index": 5140,
-  "next_id": "S126",
+  "next_index": 5141,
+  "next_id": "S127",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -311,6 +319,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5145,
+  "raw_next_index": 5146,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

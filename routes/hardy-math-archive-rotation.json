@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5291,
+  "next_index": 5292,
   "completed": [
     {
       "index": 5227,
@@ -393,6 +393,12 @@
       "id": "S241",
       "commit": "401c46deb1863d9ec70b5d841b359999d2e7b8d2",
       "path": "chan-pak/hardy-archive-5290-two-burst-prime-phase-covariance.md"
+    },
+    {
+      "index": 5291,
+      "id": "S242",
+      "commit": "9d17221e9fe135ce0f04e5c314aa7caab6731a73",
+      "path": "chan-pak/hardy-archive-5291-five-prime-bank-sharp-period.md"
     }
   ],
   "initial_manifest": {

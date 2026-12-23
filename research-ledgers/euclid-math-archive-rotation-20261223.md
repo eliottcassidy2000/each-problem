@@ -238,3 +238,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 104 · 3815 · Boxeph July16 S34 · [near-AP exact plateau and finite correction](https://github.com/eliottcassidy2000/each-problem/commit/1dd7687b1c2837b2c05443e5813a6fa46b68f56d) · endpoint-consumption theorem, periodic O(n^-2) centered/anchored floor correction, residue 45/9604 and centered 85/28812. 2,970 exact sweeps. Next record 3816.
+
+
+- Pass 105 · 3816 · Boxeph July16 S35 · [Guy quadruple parity and Pell rails](https://github.com/eliottcassidy2000/each-problem/commit/c191ea322d426c7eda10a525ff524b3396f6ff83) · repeated-coordinate exact centered moments, even positive Z never square, two triangular-value Pell reductions, first 201 indices each; 168 event panels. Next S36.

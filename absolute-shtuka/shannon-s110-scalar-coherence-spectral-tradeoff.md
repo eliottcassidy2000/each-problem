@@ -54,3 +54,5 @@ On reduction R_k to R_(k-1), a nonzero parent of residual depth R'=2(k-1)-d has 
 ## Scope
 
 This is an all-depth asymptotic optimal spectral scale and constructive prime repair, not a sharp constant, nor a claim that orientation symmetry forces RH. The source's S110 discrepancy and ideal-module results are the only non-elementary inherited ingredients.
+
+Finite audit: 76 exact modular orbit-size and distinct-antipodal-witness checks in p=5 (depths 1–3) and p=13 (depths 1–2), over t=0,...,k. Multiply (x,y)(u,v)=(xu+D yv,xv+yu) modulo p^k; breadth-first orbit of delta^d under g and h^(p^t); compare cardinality to L_d and check delta^d(1+D) outside both orbit shores when eligible. These are supplementary checks, not the proof.

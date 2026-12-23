@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5249,
+  "next_index": 5250,
   "completed": [
     {
       "index": 5227,
@@ -141,6 +141,12 @@
       "id": "kind-pasteur:2026-11-07:S15",
       "commit": "358e6c6f1a85f1528ee6d6ca695edec2aeb66f9e",
       "path": "tournaments/hardy-math-lap-022-kind-pasteur-s15-joint-crt-confinement.md"
+    },
+    {
+      "index": 5249,
+      "id": "kind-pasteur:2026-11-07:S16",
+      "commit": "3527e183a1610ff32bf5b530b68c4b363dae243f",
+      "path": "tournaments/hardy-math-lap-023-kind-pasteur-s16-even-converse-mod8-degree.md"
     }
   ],
   "initial_manifest": {

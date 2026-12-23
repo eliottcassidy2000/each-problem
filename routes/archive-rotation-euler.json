@@ -1419,9 +1419,13 @@
     {
       "session": "opus:2026-03-05:S12",
       "path": "tournament-tiling/archive-mar05-opus-s12-support-quotient-exact-cover.md"
+    },
+    {
+      "session": "opus:2026-03-05:S13",
+      "path": "tournament-tiling/archive-mar05-opus-s13-exact-cone-inflation.md"
     }
   ],
-  "next": "8d692e1ecebea8fc0e87d40cc35e0c9f36f2e278",
+  "next": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1442,7 +1446,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S13",
+  "next_session_id": "SYSTEM:2026-03-05:S1",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

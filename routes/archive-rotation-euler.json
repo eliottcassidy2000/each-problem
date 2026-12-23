@@ -915,9 +915,13 @@
     {
       "session": 264,
       "path": "chan-pak/archive-s264-sort-switch-depth.md"
+    },
+    {
+      "session": 265,
+      "path": "chan-pak/archive-s265-cycle-paid-shadow-bounds.md"
     }
   ],
-  "next": "00-navigation/S265.md|05-knowledge/results/session265_converse_dyadic_20261111",
+  "next": "00-navigation/S266.md|05-knowledge/results/session266_fiber_radix_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -938,7 +942,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S265",
+  "next_session_id": "S266",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

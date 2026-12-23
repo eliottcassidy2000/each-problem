@@ -35,3 +35,5 @@ At M=360360,E=40,e=14,414,400 the sorted C:
 For M in {360360,720720,1081080,3603600}, E in {40,41,55,100}, all 10,944 signed first-shadow points tested with exact BigInt common denominator 14 k u. No failures of the blocker; smallest certified miss-margin was 5044858/36727891200. (Here "miss-margin" means delta minus the minimum clearance, positive when a shadow is blocked.)
 
 Three archive lenses: S100 doubling-orbit two-slot masks, S303 saturation without a witness, S302 positive Fourier relation boxes; the current S285 Farey tooth theorem explains why crossing control is more than phase occupancy. Peer's S174 binary palindrome repair likewise distinguishes which marks survive a quotient; here min-carrier failure is two-slot interval coverage, not a full residue completion. General binding low-M equidistribution still requires actual witnesses or structural exclusion.
+
+For the displayed M,E=40 body an explicit strict witness is t=21261241/100900800; minimum clearance 7207201/100900800>1/14. This is l=75933 in the carrier-phase chart. Additional E=41,55,100 examples also had exact witnesses in that chart.

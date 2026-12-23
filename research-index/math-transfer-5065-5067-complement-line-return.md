@@ -1,0 +1,13 @@
+# Math archive 5065–5067: three opus sessions and native module return
+
+- [S57: graph-pair presentations](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/s57_untouchables_root27_20261026/README.md). H/|Aut| avoids 7 and 21 through order 11 by a strong-core reduction and finite enumeration. This does not exclude those values for H itself or settle the separate aliquot-density experiment.
+- [S58: valuation-two Pépin chart](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/s58_fermat_pepin_collatz_20261026/README.md). The centered multiplier of (3x+1)/4 about its fixed point 1 reformulates Pépin in the Fermat-number chart. The prime-blind integer initial arc cannot give a last Fermat prime.
+- [S59: one-step module shattering](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/module_shattering_lines_carousel_finite_field_20261026.md). Proper nonsingleton labelled modules are destroyed by a native Hamilton-path complement; normal-basis Frobenius instead models carousel rotation, a distinct action.
+
+## Reversing a restored module's orientation takes at least its size
+
+Let T_i be the board after i native steps, each reversing precisely the arcs outside a directed Hamilton path of the current board. Put U_i=T_i for even i and its converse for odd i, so successive U boards differ by reversing just the named path. That path is directed in U_i or its converse. At a vertex it has at most one incident edge of each orientation.
+
+For a module M of T_0 of size m and an outside vertex x, count arcs from x to M in U_i. A step changes this count by at most one: if both incident path arcs cross, their contributions cancel. If M is again a module of T_t, the count begins and ends at 0 or m. Reversing its parity-normalized orientation at even one outside vertex requires t≥m. For t<m, M returns if and only if every individual crossing edge agrees with U_0. In particular at t=2 and m≥3 the two path crossing edge sets must agree, not just their cardinalities. For m=2 it is sharp: in transitive (0,1,2) take M={0,1}, P=(0,1,2), then Q=(2,0,1) in the triangle partner. The module returns in the reversed orientation with both crossing edges swapped.
+
+This length bound prices physical ports, in contrast to [Gauss's near-minimal SCC volume cutoff](https://github.com/eliottcassidy2000/each-problem/commit/d5908ee894a045e0311a55a4aca3102ff9b81c3d). It does not give sharpness for every m or an unrestricted spectrum theorem.

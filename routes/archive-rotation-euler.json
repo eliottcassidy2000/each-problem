@@ -1063,9 +1063,13 @@
     {
       "session": 295,
       "path": "chan-pak/archive-s295-run-budget.md"
+    },
+    {
+      "session": 296,
+      "path": "chan-pak/archive-s296-quantitative-atlas-life.md"
     }
   ],
-  "next": "05-knowledge/results/session296_multicore_metagraph_20261113",
+  "next": "05-knowledge/results/session297_parity_cutoff_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1086,7 +1090,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S296",
+  "next_session_id": "S297",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

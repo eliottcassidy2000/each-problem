@@ -1,0 +1,13 @@
+# March 6 opus S3: exact score-eligible POS fibers
+
+[Historical S3](https://github.com/eliottcassidy2000/math/commit/4ce37597c0d038f4d66d74efd0921d7b50c2a5e0) found uniform orientations of the reflection-fixed positions (POS) in a finite census. This remains true *jointly* within the even-order score-eligible slice, though one POS mark correlates with the full endpoint row.
+
+Fix the directed spine and use tournament reflection, not the pin reflection. Write D=floor((n−1)^2/4), m=n−2, and f=floor((n−1)/2). There are D orbit bits, m distinct free bits incident with 0, and f POS bits. The two named sets of bits intersect precisely in the long endpoint chord: a nonspine pair (i,j) is reflection fixed iff i+j=n−1. Let a in {0,1} be its forward bit. For n≥4, the number of reflected boards with initial outdegree d and any prescribed vector of all f POS bits is
+
+    2^(D−m−f+1) C(m−1,d−1−a).
+
+Indeed the spine contributes one, the chord contributes a, and the remaining m−1 endpoint choices have the stated sum; all other unfixed choices are independent. Out-of-range binomial terms vanish. The formula proves uniformity at d=n/2: with m even, the two middle binomial coefficients C(m−1,m/2) and C(m−1,m/2−1) agree. Off the center the remaining f−1 POS bits stay jointly uniform, and only the chord is biased, with conditional forward probability (d−1)/m. Thus every *set* of POS assignments, not just each one-bit marginal, is equally represented in the score-eligible slice. This need not survive filtering down to actual blue-self isomorphism.
+
+The eligible count is exactly 2^(D−m) C(m,m/2), with fraction asymptotic to sqrt(2/(πm)). The distinction is substantial: at n=8 there are 1,280 eligible boards but only eight actual blue-self boards; at n=14 there are 2^30·924 eligible boards but only 576 actual blue-self boards. Each eligible board's complement remains eligible, so both comparisons can equivalently use unordered pairs. The last two counts are from [the complete centralizer scan](archive-mar06-s18d-blue-max-observer-separates.md).
+
+This combines [the two-endpoint law](archive-mar06-s25h-two-endpoint-triangle-law.md) with [the simultaneous-mirror model](archive-mar06-opus-s2-double-mirror-boundary.md). Adding the second mirror changes which bits are tied and can remove the eligible fiber entirely at n divisible by four. The latest two-bit transfer report offers a parallel: a named endpoint mark can carry conditional information even when the unconditioned count appears entirely uniform. Here the one-bit exception is determined by literal set intersection and requires no asymptotics.

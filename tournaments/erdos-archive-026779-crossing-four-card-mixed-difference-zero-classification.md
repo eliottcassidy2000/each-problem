@@ -36,7 +36,7 @@ When x=y=0, D=2^l-2^z-[z=0]-[l=0], giving the symmetric positive-gap family and 
 In the strictly positive gaps case, the SIGN of D is the sign of 2^(l-z)(3/2)^(x-y)-1. Thus the logarithmic cut separating positive and negative interaction is exact, and zero lies only on the two-axis diagonal. Identical induced four cards do not force the same ambient interaction.
 
 ## Verified replay
-Independent Hamilton DP on the compressed two-block graph for all 330 gap vectors with l+x+y+z<=7, all four orientations (1,320 corners), exactly matched the formulas. The original source n=6,j=3,a=1,b=4 corresponds to (0,1,0,1) and mixed nonzero; n=6,j=3,a=2,b=4 corresponds to (1,0,0,0), giving the original zero chamber. The asymmetric extra chamber occurs on eight vertices. The formulas and zero classification are analytic at all gaps.
+Independent Hamilton DP on the compressed two-block graph for all 330 gap vectors with l+x+y+z<=7, all four orientations (1,320 corners), exactly matched the formulas. The original source n=6,j=3,a=1,b=4 corresponds to (0,1,0,0) and mixed nonzero; n=6,j=3,a=2,b=4 corresponds to (1,0,0,0), giving the original zero chamber. The asymmetric extra chamber occurs on eight vertices. The formulas and zero classification are analytic at all gaps.
 
 ## Archive and supporting-index breadth
 - [Source four-card chamber replay](https://github.com/eliottcassidy2000/math/commit/89ddaf57616c2895f699f2780e613c4196a319df) supplies precisely the marked simultaneous adjacency setting; the formulas now resolve its crossing sector completely.

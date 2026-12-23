@@ -202,4 +202,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 86 | 5115 | S102 | [Singular-prime Pfaffian radical port tariff](../tournament-metagraph/nemenyi-singular-prime-pfaffian-radical-port-tariff.md) — caf3dd2c3af2ab70d159c44796f08a0f0d03e83e |
 
-Current next index **5116 = S103**, completed **86/5432**.
+| 87 | 5116 | S103 | [Avoiding observer inverse nilpotence clock](../tournament-metagraph/nemenyi-avoiding-observer-inverse-nilpotence-clock.md) — 53759523a6d85093a188aec11d86eb71c5dd6534 |
+
+Current next index **5117 = S104**, completed **87/5432**.

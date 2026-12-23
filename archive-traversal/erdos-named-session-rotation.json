@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2328,
-  "next_id": "codex:2026-06-24:S142",
+  "next_index": 2329,
+  "next_id": "codex:2026-06-24:S143",
   "completed": [
     {
       "index": 2283,
@@ -611,6 +611,19 @@
         "3e789255e18223306c92bfb47550e622eb8a193c",
         "1295f9f593b3e3d226073d5916f818395c80bcc3",
         "f50513fb4bb13dd6472fc6f1360e95bba6204e21"
+      ]
+    },
+    {
+      "index": 2328,
+      "id": "codex:2026-06-24:S142",
+      "source": "712af9439af883941ed5094c5dfbcf111905b89b",
+      "output": "abstract-dynamics/erdos-named-02328-s142-affine-depth-erasure-balanced-subset-sums.md",
+      "commit": "2955b04d4c3efe3327d9eae98ecaf38df124c3f7",
+      "proof": "depth14 cross-palette collision; sharp contiguous and balanced subset-sum arbitrary erasure decoder",
+      "support": [
+        "04d33fa6b3ccb4afb1e81770658d2158ef7843e0",
+        "297c3ae2de4b0dbb31804b1c5f8d2a96817ee2d6",
+        "29120fd1d30a0d1f0a5fc1969046fb1755bafe7e"
       ]
     }
   ],

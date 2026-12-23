@@ -15,3 +15,7 @@ Independent uniform random starting index (zero-based): **47 = S33**. Advance mo
 | 4 | 50 | S36, 2026-10-23 | [Optimal composite comb ladder](../lonely-runner/nemenyi-composite-comb-optimal-anisotropic-ladder.md) — commit 40ec4b437eb45b301a1de5e315619d1e1c48c3b4 |
 
 Next: **51 = S37**. The four completed supplementary dated-packet passes are not counted toward these 367.
+
+## Reconciliation to full named historical scan
+
+The expanded [4,279-record manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv) merges explicit agent/date/session commit prefixes with the former index at the same frozen math source. Its chronological ordering is binding for the remainder of this rotation. Preserve the randomly chosen S33 anchor, now index **3893** (zero-based). Verified S33–S36 occupy 3893–3896 consecutively, so no new entries intervene. Next **3897 = S37**, count 4/4279 completed. Complete through index 4278, wrap to 0, and stop when the next index is 3893. These are identifiable records, not a claim that every historical session is recoverable.

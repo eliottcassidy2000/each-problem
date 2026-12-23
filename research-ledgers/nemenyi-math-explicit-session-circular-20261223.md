@@ -26,4 +26,6 @@ The expanded [4,279-record manifest](https://github.com/eliottcassidy2000/each-p
 
 | 6 | 3898 | S38 | [All-primary switch stability](../a000568/nemenyi-metagraph-rank-two-switch-all-primary-stability.md) — c4cc0cb714cecf443702ab486c6296579dd24663 |
 
-Current next index: **3899** (S39). Completed 6/4279.
+| 7 | 3899 | S39 | [Logarithmic signed Collatz arrival coverage](../collatz/nemenyi-logarithmic-first-hit-coverage-via-residue-weight.md) — 196153c21b6d18b8493c0dba404fc4c483149b92 |
+
+Current next index: **3900** (S40). Completed 7/4279.

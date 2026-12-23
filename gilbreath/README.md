@@ -719,3 +719,5 @@ The finite five-dimensional splice reduction gives minimum report count `sum(i=0
 
 ### Third-order formal apex budget (2026-12-22)
 [Exact support theorem](https://github.com/eliottcassidy2000/math/commit/bcf0efd06934264eb21355a59b600643e5292ae7): minimum support for quadratic trend cancellation is 4 at dyadic N>=4 or adjacent two-bit N, 6 at separated two-bit N, 2^popcount(N) at >=3 set bits. This is a formal oriented integer-chart certificate, not a prime adjacency claim. [Reusable atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/guarded-computation/gilbreath-apex-vanishing-order-source-support.md).
+
+- [Joint span components and exact Fano parity budget](https://github.com/eliottcassidy2000/math/commit/591190bcf138243197d80a2b3b478a8665b9ef03): zero-sum signature partition characterizes pair parity read cost; 3→5 fixture; exact nonlinear two-parameter hot transversal and finite prime census. Universal coldness remains open.

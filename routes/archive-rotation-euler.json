@@ -1155,9 +1155,13 @@
     {
       "session": 321,
       "path": "tournament-enumeration/archive-s321-full-wedge-distance.md"
+    },
+    {
+      "session": 322,
+      "path": "chan-pak/archive-s322-congruence-cover-height.md"
     }
   ],
-  "next": "05-knowledge/results/session322_target_inverse_prime_channels_20261113",
+  "next": "05-knowledge/results/session323_computability_and_native_descent_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1178,7 +1182,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S322",
+  "next_session_id": "S323",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

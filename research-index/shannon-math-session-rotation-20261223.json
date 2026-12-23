@@ -367,10 +367,18 @@
       "output": "chan-pak/shannon-s136-robust-low-cut-block-tomography.md",
       "commit": "82a4085d9efba847c4e3de48e899641c7a102d44",
       "proof": "robust almost-block theorem, square-root hole bound, macroscopic divisibility hierarchy; 37386 masks"
+    },
+    {
+      "index": 5151,
+      "raw_index": 5156,
+      "id": "S137",
+      "output": "chan-pak/shannon-s137-determinant-gap-cycle-packing-feedback.md",
+      "commit": "3bc29a74a9edc6de01be8868ac1c17e3fbd9f0f2",
+      "proof": "determinant gap all odd/mixed ordered packing, weighted star credit, logarithmic feedback inverse; 34714 matrices 81016 packings"
     }
   ],
-  "next_index": 5151,
-  "next_id": "S137",
+  "next_index": 5152,
+  "next_id": "S138",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -399,6 +407,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5156,
+  "raw_next_index": 5157,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

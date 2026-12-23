@@ -45,3 +45,7 @@ Current next index **5039 = S41**, completed **8/5433**.
 ### System-only heading exclusion
 
 Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agent session). The stable-ID count is **5432**, new TSV SHA256 `136de3964e51e04b4710ca68dbbe0b5bb3d7a9c9cadb79f5faf9470685f3d600`. The original random S33 anchor shifts to **5030**, S33–S40 remain contiguous and complete at 5030–5037. Next **5038 = S41**, completed 8/5432. Wrap after 5431 and stop at 5030.
+
+| 9 | 5038 | S41 | [Uniform Fibonacci branch distance from periodic tapes](../gilbreath/nemenyi-fibonacci-branch-uniform-periodic-obstruction.md) — 48c96b2069ec233dd578f9863709bf639637ec11 |
+
+Current next index **5039 = S42**, completed **9/5432**.

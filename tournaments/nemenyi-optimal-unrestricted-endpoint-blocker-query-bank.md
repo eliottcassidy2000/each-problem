@@ -50,3 +50,15 @@ The lower and upper constructions meet, proving the theorem.
 The archive's 63-blocker field inversion and two-sheet projectivization explain why distinct native star/pair types require endpoint labels rather than only scalar histograms. The arbitrary-endpoint bank is literally a two-sheet bipartite incidence graph, but its optimum is governed by component sizes, not the 21 projective points. Its 3-to-4-to-5 packet costs 4,6,7 recall the old triangular-versus-pentagonal obstruction budgets without equating either clock. The exact 4/3 leading stretch results from K1,2 components saturating a graph witness inequality (not the earlier separate collar-stretch theorem).
 
 For the Paley orders where S54 proves pair/star completeness, the endpoint-existence hypothesis follows from the archive's strictly positive endpoint counts or can be separately certified by retaining one path for each ordered pair. For prime Paley q, affine automorphisms are transitive on each orientation class; a single Hamiltonian cycle supplies one class of endpoints, and a witness for the other suffices. The theorem is specifically nonadaptive and does not classify all minimizers or solve the global minimum-blocker census.
+
+
+### Explicit endpoint witnesses and replay
+
+The opposite endpoint orbit is certified by the Hamiltonian path 0,1,...,q-1, whose end minus start is the nonsquare -1. For the square endpoint orbit, the following paths have endpoints 0,1. Verify all vertices occur once and each consecutive difference is a nonzero square modulo q.
+
+- P11: 0, 3, 4, 2, 5, 6, 7, 10, 8, 9, 1
+- P19: 0, 4, 2, 3, 7, 5, 6, 10, 8, 9, 13, 11, 12, 16, 17, 14, 18, 15, 1
+- P23: 0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 1
+- P31: 0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 1
+
+Square-affine transport supplies every pair. These explicit witnesses discharge the endpoint hypotheses for the four listed Paley orders. An additional integer signature check confirms n^2 distinct outputs with ceil(4n/3) constructed queries for every n=9,...,100 (sum 338146 signatures). The proof is all-size, not based on those checks.

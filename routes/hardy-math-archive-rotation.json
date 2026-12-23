@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5305,
+  "next_index": 5306,
   "completed": [
     {
       "index": 5227,
@@ -477,6 +477,12 @@
       "id": "opus:2026-11-11:S93",
       "commit": "f5ed02ace3a63bae184a156fd3bb17c8362c0989",
       "path": "chan-pak/hardy-5304-cyclic-overlap-affine-rigidity.md"
+    },
+    {
+      "index": 5305,
+      "id": "opus:2026-11-11:S94",
+      "commit": "5ca5cd5c119cd4f6d0b741b8bce91d6ac4bebaf0",
+      "path": "chan-pak/hardy-5305-homogeneous-certificate-ray-obstruction.md"
     }
   ],
   "initial_manifest": {

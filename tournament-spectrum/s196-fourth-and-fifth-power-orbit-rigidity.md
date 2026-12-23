@@ -1,0 +1,18 @@
+# Fifth-power rigidity at 5 and fourth-power rigidity at 7 (S196 extension)
+
+Source [S196 symmetry](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session196/symmetry/PROOF.md) proves p and p² rigidity for p>=5; [S197 prime cubes](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session197/orbit-wildcard/PRIME_CUBES.md) extends cubes. Here strengthen the small-prime boundary by identifying the cost of a nonuniform pair of five-orbits.
+
+**Theorem A.** Every tournament with H=5^k for 1<=k<=5 is rigid. More generally any tournament with H<8175 and 3∤H has no order-five automorphism.
+
+Proof. An order-five automorphism has orbits of size1 or5. Every five-orbit is a cyclic regular tournament with H15,F2=90 (inherited S196 finite orbit inventory). All its ordered nonempty path-cover coordinates are divisible by3: F1=15,F2=90, and F_j is divisible by j! for j>=3. If every pair of five-orbits has uniform relative orientation, each orbit is an actual module (fixed vertices also see it uniformly). Any tournament containing such a module has H divisible by3 by the positive run-substitution formula: split a Hamilton word into maximal module runs, count via the corresponding F_j. Thus an order-five automorphism and 3∤H forces at least one pair with nonuniform arcs.
+
+The induced ten-vertex board on that pair has minimum H8175 by this complete finite census. Put each orbit in cyclic order 0..4 and 5..9. Within each orbit choose skew connection set (four possibilities, choose one of d and −d for d=1,2). Cross arcs are governed by five bits of difference mod5, excluding the all-zero and all-one masks. This exhausts 4*4*30=480 boards. Independent subset Hamilton path DP yields histogram:
+    8175:80, 8245:40, 8265:40, 15395:80,
+    15465:120, 15505:40, 15565:40, 15745:40.
+For reproduction set arc i→j, i<j, to c[(j−i) mod5] for i<5<=j, and for i,j in the same orbit use its two chosen positive-difference bits, complemented at residues3,4 corresponding to −2,−1. Initialize dp[{v},v]=1, extend to unused outneighbors and sum full-set endpoints. All counts integers; max<2^31. This is a finite ten-orbit certificate, not a census of arbitrary larger turbines. Induced monotonicity then gives H>=8175. As 5^5=3125<8175 and any nontrivial automorphism group of a tournament with H=5^k contains order5 (its order divides H), rigidity follows.
+
+**Theorem B.** Every tournament with H=7^4=2401 is rigid. An order-seven automorphism has at most one moving orbit because two would give H>=175²>2401. Thus its unique orbit M is a module with h=175 or189 and F2=1638. If its quotient SCC is singleton, h divides H, impossible. If that SCC has size3, count 3h+F2=2163 or2205 divides H by ordered components, impossible. If size>=4, inherited S196 strong-four threshold gives H>=4151>2401. Thus order7 is impossible; group divisibility gives rigidity.
+
+Additional immediate inherited-bound cases: at p=11, 11^4<92411; at p=13 both 13^4 and 13^5<3669497. These prime powers are rigid from the earlier orbit minima, no new finite enumeration. Other primes/exponents are not settled here (in particular no blanket fourth-power assertion).
+
+This extends S197's cube result and S193's intact-module content: a five-orbit can carry a permanent prime3 despite the group itself being order5; escaping that requires a nonuniform two-orbit incidence with exact height cost. S164's shared-prime graph, S180's depth-layer fence and S194's second context threshold are three complementary ways to keep the actual relationship between modules. No existence of the listed counts is inferred.

@@ -108,4 +108,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 39 | 5068 | S64 | [Arbitrary-node trie Newton precision and prefix optimum](../a000568/nemenyi-arbitrary-node-trie-newton-precision-spectrum.md) — 14d4b1a0ceeda621f9ed8739f9672cb0f6315674 |
 
-Current next index **5069 = S65**, completed **39/5432**.
+| 40 | 5069 | S65 | [Group-averaged orientation-defect spectrum](../tournaments/nemenyi-simultaneous-group-averaged-orientation-defect.md) — 81869a1e18397faaa4c41acc1adac613b0bbe9d4 |
+
+Current next index **5070 = S66**, completed **40/5432**.

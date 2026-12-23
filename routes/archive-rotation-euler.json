@@ -535,9 +535,17 @@
     {
       "session": 195,
       "path": "chan-pak/archive-s195-grammar-finite-search-invariants.md"
+    },
+    {
+      "session": 196,
+      "path": "a000568/archive-s196-orbit-mass-rigidity-budget.md"
+    },
+    {
+      "session": 197,
+      "path": "chan-pak/archive-s197-ternary-clock-prime-obstruction.md"
     }
   ],
-  "next": "00-navigation/S196.md",
+  "next": "00-navigation/S198.md|session198",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -558,7 +566,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S196",
+  "next_session_id": "S198",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

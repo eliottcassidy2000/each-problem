@@ -11,7 +11,7 @@ Then lim_{X→∞} log A(X)/log X=alpha. In particular distinct scalar outputs i
 
 ## Proof of pressure and exact exponent
 
-After any nonempty prefix u, h_prev/h(u)<1/5 (the weak inequality is enough; equality at the first q=4 stage is allowed). The suffix action is h(uv)=A_v h(u)+B_v h_prev(u). The recurrence with initial vector h_0,h_(-1) gives A_v=h(v) and 0≤B_v≤A_v (first step coefficients q+1,q; subsequent steps preserve the inequality). Therefore
+After any nonempty prefix u, h_prev/h(u)≤1/5 (equality at the first q=4 stage). The suffix action is h(uv)=A_v h(u)+B_v h_prev(u). The recurrence with initial vector h_0,h_(-1) gives A_v=h(v) and 0≤B_v≤A_v (first step coefficients q+1,q; subsequent steps preserve the inequality). Therefore
 ```
 h(u)h(v) ≤ h(uv) ≤ (6/5)h(u)h(v).
 ```

@@ -638,11 +638,15 @@
     {
       "id": "S274",
       "commit": "90e44976d831a6b83d48924feeee82503584fe55"
+    },
+    {
+      "id": "S275",
+      "commit": "b8b2644af4f5129770c36cdf07f1c2f4666d2191"
     }
   ],
-  "next_id": "S275",
-  "next_index": 5330,
-  "coverage_note": "152/5413 consecutive unique historical sessions verified, source read-only; S274 optimal marked second-moment cycle-sector tomography. Next S275.",
+  "next_id": "S276",
+  "next_index": 5331,
+  "coverage_note": "153/5413 consecutive unique historical sessions verified, source read-only; S275 color-lifted fusion and Q2-neutral physical trade bank. Next S276.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -665,5 +669,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session275_exact_selection_20261111"
+  "next_source": "00-navigation/S276.md|05-knowledge/results/session276_corridors_20261112"
 }

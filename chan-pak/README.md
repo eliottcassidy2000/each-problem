@@ -81,3 +81,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Exact maximal-erasure fixed K4 budget](https://github.com/eliottcassidy2000/math/blob/919218d3736077a7c4e893a5bac46710224ffbe0/research/chan-pak-k4-extreme-erasure-fixed-optimum-168.md): 168 masks necessary/sufficient for58 erasures, weighted dual plus exact search.
 
 - [Unbalanced recursive reserve](https://github.com/eliottcassidy2000/math/blob/92db73966702397589320ea3ca72285c12778508/research/chan-pak-k4-extreme-adaptive-unbalanced-reserve-67.md), completed in [Euler's exact 65-attempt theorem](https://github.com/eliottcassidy2000/math/blob/99d9f19d710e8517a29669784168e3038ca1bf85/research/euler-k4-extreme-adaptive-optimum-65.md): max58 announced erasures, adaptive65 vs fixed168.
+
+- [Two-ray seam comparison and exact all-width top-two](https://github.com/eliottcassidy2000/math/commit/792a090841a7b873f36677558de5208b26b558ac): universal sorted optimum, second count changes wider same-parity shore or even mixed-parity shore. Sharp comparison cone, all width pairs; unrestricted count coverage remains open.

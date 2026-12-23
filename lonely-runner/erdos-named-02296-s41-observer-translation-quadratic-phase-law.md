@@ -1,0 +1,36 @@
+# S41: exact observer-translation law with quadratic phase cancellation
+
+[Source mac-mini 2026-06-22 S41](https://github.com/eliottcassidy2000/math/commit/e1f0fa77720e8a3769b85a92df4ed01ababcd54b) contrasted observer-relative safety, observer-blind score/order, and relative metric. This gives an exact map between fixed integer translation and freely moving observer, rather than claiming a total hierarchy of invariants.
+
+For finite distinct positive integer speeds E={e_1,...,e_k}, rational threshold α∈(0,1/2), define
+```
+A(c)=meas{x: all ||(e_i+c)x||>α},   c nonnegative integer,
+f(x,y)=∏_i 1[||e_i x+y||>α], 
+M=∫∫ f(x,y) dx dy.
+```
+At a fixed x, y-average is the sum Σ (g−2α)_+ over the actual circular gaps g of the points e_i x. Thus M is the translation-invariant *metric* average: it remembers gap lengths, not just ordering or H. It is positive for every finite E since points cluster near x=0.
+
+**The theorem.** Split x-circle at the rational collision phases of endpoints y=-e_i x±α (including wrap phases for convenient chart). On each open cell take all active jumps of f in y, signed J=±1. At a cell's right x-end t record ε=J, at its left end ε=−J, along with endpoint y mod1, and slope label i. Merge identical records; each event group (t,y) satisfies Σε=0. Then with B2(z)={z}²−{z}+1/6,
+```
+A(c) = M − (1/2) Σ_(t,y,i) ε B2(ct−y)/(c+e_i).
+```
+In particular A(c)=M+O_E,α(c^-2), not merely the boundary-count O(1/c) bound. Each translate residue modulo a fixed rational event denominator has an exact rational function: A(c)=M+Σ_i b_i/(c+e_i), with Σ_i b_i=0. With M known, k−1 distinct translates in that residue class recover the entire formula by polynomial interpolation after multiplying by ∏(c+e_i). If M unknown, k samples suffice (the constant plus the k−1-dimensional partial fraction space has a nonsingular interpolation evaluation at positive distinct c: the numerator after cancellation has degree≤k, and coefficient of c^(k−1) is determined by the leading constant, so k distinct positive roots would require their negative sum to equal the positive Σe_i, impossible). For k=1 the difference is identically zero.
+
+Proof: let F_n(x) be the n-th Fourier coefficient in y. For n≠0 and a fixed x cell, integration by parts in the distributional sense yields
+```
+F_n(x)= Σ_active J exp(−2πin y)/ (2π i n).
+```
+Along y=cx, integrate each slope term e(n(c+e_i)x) over the x cell. Its endpoints produce Σ ε exp(2πin(ct−y))/[(2π i n)^2(c+e_i)] with the endpoint record above. This is absolutely summable over n after integration. To justify the computation before integration, use Fejér sums in y; bounded 0..1 and convergence away from endpoint hits, which occur at finitely many x for each c≥0. Dominated convergence and absolute post-integration summability give the identity by Σ_(n≠0) e(nz)/(2π i n)^2=−B2(z)/2. At collision phases the left/right jump distributions in y coincide in the weak sense because f is continuous in x in L1(dy): translation of finitely many interval indicators has continuous L1 norm, and bounded products preserve it. Thus for each exact y location, the left sum of jumps equals right sum, giving Σε=0. The x=0/1 event is handled periodically (integer speeds and c). Subtract 1/c from each denominator in each group. Since |B2|≤1/6, this gives quadratic decay, with explicit bound |A(c)−M|≤Σ|ε| e_i/(12c(c+e_i)) for positive c. The leading c^-2 coefficient is (1/2)Σ ε e_i B2(ct−y), periodic in c. The artificial wrap-only events cancel, so the active t denominators divide a common multiple of denominator(α)·|e_i−e_j| for i≠j; a larger grid including individual e_i is harmless. This is a fixed-metric statement, not a uniform-in-E translation cutoff.
+
+## Exact replay
+Thirty BigInt-rational checks for five speed sets and translations c=0,1,2,5,11,17 compared the event-bank identity with direct safe-interval integration. Group cancellation was checked exactly. The limiting observer averages and values:
+[{"E":[1,2],"L":28,"average":"36/49","terms":8,"groups":4,"values":[{"c":0,"value":"11/14"},{"c":1,"value":"16/21"},{"c":2,"value":"3/4"},{"c":5,"value":"36/49"},{"c":11,"value":"803/1092"},{"c":17,"value":"880/1197"}]},{"E":[1,2,3],"L":84,"average":"61/98","terms":20,"groups":10,"values":[{"c":0,"value":"29/42"},{"c":1,"value":"29/42"},{"c":2,"value":"89/140"},{"c":5,"value":"247/392"},{"c":11,"value":"4763/7644"},{"c":17,"value":"14941/23940"}]},{"E":[1,3,7],"L":1176,"average":"92/147","terms":72,"groups":36,"values":[{"c":0,"value":"94/147"},{"c":1,"value":"5/7"},{"c":2,"value":"68/105"},{"c":5,"value":"59/84"},{"c":11,"value":"284/441"},{"c":17,"value":"202/315"}]},{"E":[1,2,4,6],"L":840,"average":"779/1470","terms":92,"groups":46,"values":[{"c":0,"value":"13/21"},{"c":1,"value":"386/735"},{"c":2,"value":"53/84"},{"c":5,"value":"5207/9702"},{"c":11,"value":"16421/30940"},{"c":17,"value":"101530/192717"}]},{"E":[1,2,3,4,5,6,7,8,9,10,11,12,13],"L":5045040,"average":"8599/67914","terms":392,"groups":196,"values":[{"c":0,"value":"0/1"},{"c":1,"value":"3/49"},{"c":2,"value":"41/420"},{"c":5,"value":"41299/299880"},{"c":11,"value":"96749/743820"},{"c":17,"value":"6157666/47383245"}]}]
+For E={1,...,13}, the original strict safe measure is zero but M=8599/67914≈0.126616. The translated measures at c=1,2,5 are 3/49,41/420,41299/299880. This extends the archive's translation sensitivity example to an exact periodic rational law in the whole translation parameter. It shows why an affine-invariant additive spectrum is not enough to identify anchored safety; even the metric average M alone does not determine the finite correction.
+
+## Three archive hooks + peer connections
+- [S3 ramified-sheet cover](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/lrc14-the-underlying-object-is-a-ramified-sheet-cover-codex-S3.md): actual danger teeth are geometric, not just endpoint-order tournaments. Here active endpoint slope records glue neighbouring observer sheets.
+- [S1 scale-residue packet rather than speed-box](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/lrc14-the-object-is-a-scale-residue-packet-not-a-speed-box-codex-S1.md): rational chamber labels determine data not visible in scalar spectra. Here the phase residue of c determines the partial fraction coefficients.
+- [S584 four-term hidden folds](https://github.com/eliottcassidy2000/math/blob/main/07-reflections/lrc-four-term-hidden-folds-s584.md): independent terms cancel only after the shared address is restored. Our group sum Σε=0 likewise needs the exact shared (t,y).
+- Peer [Riemann S194 finite Bernoulli law for joint Farey moments](https://github.com/eliottcassidy2000/each-problem/commit/64f115ad64261316f7382d05bfe442274aab15ac) handles a different fixed-shape correlation; this observer translation has moving endpoints and labelled denominator c+e_i. [Shannon S107 colored refresh](https://github.com/eliottcassidy2000/each-problem/commit/14566e6ea0a43287ac4fc1f4eb6aba02f1facb54) separately illustrates why a scalar mean must retain the true conditional structure.
+
+A whole large-translation ray is eventually strictly safe for every fixed shape by the positive metric average and quadratic correction. Uniformity over shapes, the untranslated LRC extremal problem, and the actual winding tournament relation remain open.

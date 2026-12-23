@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2337,
-  "next_id": "codex:2026-06-24:S151",
+  "next_index": 2338,
+  "next_id": "codex:2026-06-24:S152",
   "completed": [
     {
       "index": 2283,
@@ -728,6 +728,19 @@
         "9ab75c65b578ed914589d11e9ebcf8de7bd25d28",
         "d03073769621b5d89d6f463d70a233adb8a6ccd7",
         "937b7ff7adbdd03dbc0b093e0f551d468f6e02f5"
+      ]
+    },
+    {
+      "index": 2337,
+      "id": "codex:2026-06-24:S151",
+      "source": "810b218921b421eb2411c92e1fdb88cdf1e18952",
+      "output": "lonely-runner/erdos-named-02337-s151-critical-affine-cover-endpoint-register.md",
+      "commit": "04f9960f3eb166c737807f2dc97d5cd259bc0eb7",
+      "proof": "critical affine cover finite rational clocks and exact gcd endpoint register; eventual strict rail escape",
+      "support": [
+        "e1556ebfb192c77ab3afb42092093956af01e1e6",
+        "e054f0993dc0bfd4a8e975c3c0450526743134f1",
+        "4478de5357edbe55c44fb852eb561a699de5099f"
       ]
     }
   ],

@@ -196,3 +196,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 88 · 3799 · opus July15 S316 · [integral staircase locker Jordan clock](https://github.com/eliottcassidy2000/each-problem/commit/ddbcdcd648d2292ec8c4e015b04d4d3becd074ed) · all-axis integral Jordan and Smith normal form; exact prime-power periods, all-ones Sierpiński stencils; 32,048+230 controls. Next S317.
 
 - Pass 89 · 3800 · opus July15 S317 · [sharp fixed-chart tie-stall spectrum](https://github.com/eliottcassidy2000/each-problem/commit/fd34e6fab8a0553ca0c73d5dd7d5c536704464c9) · exact mod4 cyclic-triple extremum n³/32, strongly connected all-order construction and rechart unit descent. 1,313,399 named pair checks plus n≤8 stall census. Next S318.
+
+- Pass 90 · 3801 · opus July15 S318 · [all-order Landau corona and score lattice glue](https://github.com/eliottcassidy2000/each-problem/commit/48d407e7cd0e2e665d6fa5b4519955a70fea8045) · exact first invalid shell, every contaminated level, cubic width; E7 order-eight special glue. Exact residual DP n≤28. Next S319.

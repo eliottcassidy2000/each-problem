@@ -170,4 +170,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 70 | 5099 | S86 | [Norm-one port Sidon kernel test](../arithmetic-codes/nemenyi-norm-one-port-sidon-kernel-test.md) — f701fcd7ed3c669394617143cdeb6ff1e2df1510 |
 
-Current next index **5100 = S87**, completed **70/5432**.
+| 71 | 5100 | S87 | [Adaptive unrestricted block information bound](../arithmetic-codes/nemenyi-adaptive-unrestricted-block-exact-information-bound.md) — 7b6dd7c70042f1f256bb8c2fb1332ecb000bf22d |
+
+Current next index **5101 = S88**, completed **71/5432**.

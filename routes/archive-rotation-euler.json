@@ -491,9 +491,13 @@
     {
       "session": "opus:2026-11-04:S78",
       "path": "chan-pak/archive-20261104-one-arc-prime-filter.md"
+    },
+    {
+      "session": "opus:2026-11-04:S79",
+      "path": "chan-pak/archive-20261104-spine-residue-length.md"
     }
   ],
-  "next": "5581dd6bbe06e17f9bf71c4398090dd33ea8a057",
+  "next": "00-navigation/S189.md|05-knowledge/results/session189_response_frontier_20261104",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -514,7 +518,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-04:S79",
+  "next_session_id": "S189",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

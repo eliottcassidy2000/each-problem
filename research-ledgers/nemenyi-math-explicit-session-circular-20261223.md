@@ -212,4 +212,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 91 | 5120 | S107 | [Colored refresh mixing palette transition](../tournament-class-counts/nemenyi-colored-refresh-mixing-palette-transition.md) — a77d51392577b3f36dae893c0a12d85e00021359 |
 
-Current next index **5121 = S108**, completed **91/5432**.
+| 92 | 5121 | S108 | [Affine palette refresh two-coupon profile](../tournament-class-counts/nemenyi-affine-palette-refresh-two-coupon-profile.md) — 76655b231a1c0129378fc097a81d501db72c49ea |
+
+Current next index **5122 = S109**, completed **92/5432**.

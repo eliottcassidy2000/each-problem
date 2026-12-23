@@ -711,9 +711,13 @@
     {
       "session": "kind-pasteur:2026-11-09:S18",
       "path": "digraph-hamilton-spectrum/archive-20261109-s18-reciprocal-star-exact-inverse.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-09:S19",
+      "path": "chan-pak/archive-20261109-s19-fixed-port-sorting.md"
     }
   ],
-  "next": "c6b43e22d63533b397bd7a05fa4befb3aa56d4cb",
+  "next": "da39e7ec3ab6fdcd18906fcd3292036ca38881dc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -734,7 +738,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-09:S19",
+  "next_session_id": "kind-pasteur:2026-11-09:S20",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

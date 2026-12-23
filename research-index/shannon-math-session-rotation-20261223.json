@@ -495,10 +495,18 @@
       "output": "metagraph/shannon-s151-two-sided-interval-current-smith-and-span-bits.md",
       "commit": "b0e56675d187852fdcbafd5196842063194f216a",
       "proof": "two-sided interval triangle currents exact Smith 2,4,...,2^(n−2), parity fibers independent span flips, n−2 supplemental bits or mod4 unique;33866 tilings,502170 comparisons"
+    },
+    {
+      "index": 5167,
+      "raw_index": 5172,
+      "id": "S152",
+      "output": "chan-pak/shannon-s152-all-moment-complementary-rank-tomography.md",
+      "commit": "134cbb26438d74eec99d32b62a0838fb75be78f8",
+      "proof": "all-degree complementary moment rank theorem dimension min(j−1,floor((n−1)/2)), sharp linear span positive carriers, exact third order gap48 with full singleton and second moment symmetry; 20400 modular controls"
     }
   ],
-  "next_index": 5167,
-  "next_id": "S152",
+  "next_index": 5168,
+  "next_id": "S153",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -527,6 +535,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5172,
+  "raw_next_index": 5173,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

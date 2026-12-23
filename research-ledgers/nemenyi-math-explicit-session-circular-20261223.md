@@ -244,4 +244,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 107 | 5136 | opus Oct31 S71 | [Tournament FRACTRAN last-exit compiler](../fractran/nemenyi-tournament-edge-counter-last-exit-compiler.md) — 38481a9620d0cb14b6eac3f90803bdbe0e553b4f |
 
-Current next index **5137 = S121**, completed **107/5432**.
+| 108 | 5137 | S121 | [Exact fifth C5 capacity row](../ramsey/nemenyi-c5-capacity-exact-fifth-row.md) — d95d5117a7cda76c367f22dbbad94e17800c715c |
+
+Current next index **5138 = S122**, completed **108/5432**.

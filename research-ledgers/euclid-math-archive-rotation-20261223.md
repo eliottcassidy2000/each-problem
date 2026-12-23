@@ -176,3 +176,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 78 · 3789 · Mac-mini July15 S111 · [Farey grammar natural boundary and weighted depths](https://github.com/eliottcassidy2000/each-problem/commit/8fb9334b994f43157056415499ab4a5330040d5a) · exact radial expansion, independent valuation law, 528 controls. Next S112.
 
 - Pass 79 · 3790 · Mac-mini July15 S112 · [Ramanujan multiple-grid and physical corridor average](https://github.com/eliottcassidy2000/each-problem/commit/665948d6a8c308891227885638b447dca6bffd07) · raw log never removed; exact irrational first-corridor mean r/6, 12,000+480 controls. Next Opus S292 receipt.
+
+- Pass 80 · 3791 · opus July15 S292 **duplicate checkpoint of original record3765/pass54** · [new fixed-length discrepancy extension](https://github.com/eliottcassidy2000/each-problem/commit/92ebeed9509290ca8d76680f94e607be8e66f4f0) · 1,060 systems/11,888 placements; reviewed candidate record, not a second distinct original session. Next S310.

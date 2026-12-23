@@ -591,10 +591,18 @@
       "output": "collatz/shannon-s163-reverse-pythagorean-pell-and-local-global-defect.md",
       "commit": "45f40aa76588101cbb7564f278446804c5212386",
       "proof": "complete reverse PPT Collatz rail classification by fundamental Pell x residue and parity; even q>=4 impossible, q21 all local integral points but no global integer point via exact period66942; q2..21 exact replay"
+    },
+    {
+      "index": 5179,
+      "raw_index": 5184,
+      "id": "S164",
+      "output": "chan-pak/shannon-s164-zsigmondy-guard-chain-and-exact-factor-fibers.md",
+      "commit": "a0f7425714c1e4d366606b6dbb31deb013795c83",
+      "proof": "Bang-Zsigmondy fixes full nonexceptional exponent multiset of product(2^a+1) up to 3 power; exact fixed arity decoder and +2 chain cap two inside guard bank, degree bound two protected shores, T4 monotone +4 cap,820+3600 checks"
     }
   ],
-  "next_index": 5179,
-  "next_id": "S164",
+  "next_index": 5180,
+  "next_id": "S165",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -623,6 +631,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5184,
+  "raw_next_index": 5185,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

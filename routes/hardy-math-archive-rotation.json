@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5313,
+  "next_index": 5314,
   "completed": [
     {
       "index": 5227,
@@ -525,6 +525,12 @@
       "id": "S257",
       "commit": "e56e09b72f7a0557a2d07ca27ac6a9f28b0a80fc",
       "path": "square-sum/hardy-5312-multiseam-negative-incidence-sector.md"
+    },
+    {
+      "index": 5313,
+      "id": "S258",
+      "commit": "7a358a5a98396b90473dbfeb302257914ca58aea",
+      "path": "chan-pak/hardy-5313-balanced-apex-harmonic-variance.md"
     }
   ],
   "initial_manifest": {

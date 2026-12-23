@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5257,
+  "next_index": 5258,
   "completed": [
     {
       "index": 5227,
@@ -189,6 +189,12 @@
       "id": "S219",
       "commit": "39b9b90634017a69f5dea546e01a60aeb496ebd8",
       "path": "tournaments/hardy-math-lap-030-s219-smooth-stratum-leading-coefficients.md"
+    },
+    {
+      "index": 5257,
+      "id": "S220",
+      "commit": "95f769b80357e4a0722a0fbe006f537956d4280e",
+      "path": "tournaments/hardy-math-lap-031-s220-ribbon-prime-period-and-263-lift.md"
     }
   ],
   "initial_manifest": {

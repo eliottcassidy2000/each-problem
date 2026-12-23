@@ -198,4 +198,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 84 | 5113 | S100 | [Positive integer source not omega-regular](../collatz/nemenyi-positive-integer-source-not-omega-regular.md) — da805ddb25dbedbd7504203929b7d27ba4fe8493 |
 
-Current next index **5114 = S101**, completed **84/5432**.
+| 85 | 5114 | S101 | [All-suffix denominator quotient injectivity](../collatz/nemenyi-all-suffix-denominator-quotient-injective.md) — 73eff3a182601c8ccd495264eb108a7c35706cf9 |
+
+Current next index **5115 = S102**, completed **85/5432**.

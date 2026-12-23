@@ -65,3 +65,6 @@ Crosswalk:
 * Peer S241 [divisibility correlation](https://github.com/eliottcassidy2000/each-problem/commit/401c46deb1863d9ec70b5d841b359999d2e7b8d2) illustrates why the common latent register cannot be averaged away. This result establishes a strict global minimum even with its dependence.
 
 Next: control q-dependent convergence and carry the density through the real-height filter. The other two S225 recoveries provide genuine affine/graft operators but do not supply those estimates. Chan–Pak remains open.
+
+## Chronological priority correction
+The immediately following historical [Session226 modular proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session226_structural_continuation_20261108/modular/PROOF.md) already establishes this exact sharp infimum with a stronger numerical enclosure 0.771866451842–0.771867951843 and proves the wider MTP2 valuation association. The present derivation is an independent simpler elementary optimization and replay, NOT a new improvement over the full archive. Credit S226 for priority and use its tighter numerical interval.

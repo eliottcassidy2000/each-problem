@@ -186,3 +186,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 83 · 3794 · opus July15 S312 · [marked wiggly second moment and compression loss](https://github.com/eliottcassidy2000/each-problem/commit/cb14ed68d611af9d09a595eeb7a76ee21a8e0f7f) · exact roughness term, two-Walsh covariance, class lag2 loss and bulk time scale; 33,866+1,098 controls. Next S313.
 
 - Pass 84 · 3795 · opus July15 S313 · [all-radius first two overlap levels](https://github.com/eliottcassidy2000/each-problem/commit/91cd03f8a36cb57e1f1ba6638a267b559443a859) · q≥9 exact first/second minima, triangle-free low graph, 825,552 controls. Next S314 receipt.
+
+- Pass 85 · 3796 · opus July15 S314 checkpoint · [primitive beat conditional kernel and finite error](https://github.com/eliottcassidy2000/each-problem/commit/1450ef527bb2ef13c7f0191ff283d3514e0227e8) · nonprimitive counterexample to archived clean bound, exact profile and 9,961 controls. Next S314S315 composite.

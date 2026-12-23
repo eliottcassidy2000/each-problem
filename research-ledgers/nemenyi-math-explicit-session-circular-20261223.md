@@ -342,4 +342,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 156 | 5185 | S169 | [Universal cubic guard interpolation lattice](../jacobian-conjecture/s169-universal-cubic-guard-interpolation-lattice.md) — 48eea442d7a9f2250ca9b5d47f09e7f3a8904d68 |
 
-Current next index **5186 = S170**, completed **156/5432**.
+| 157 | 5186 | S170 | [Sharp nonorientable signed-unit cover capacity](../tournament-metagraph/s170-sharp-nonorientable-signed-unit-cover-capacity.md) — 423427cc783ebb6fbf7bccdb392565dfa18babdc |
+
+Current next index **5187 = S171**, completed **157/5432**.

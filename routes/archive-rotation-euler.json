@@ -1363,9 +1363,13 @@
     {
       "session": "opus:2026-03-05:S2",
       "path": "tournament-tiling/archive-mar05-opus-s2-weighted-arc-variation.md"
+    },
+    {
+      "session": "opus:2026-03-05:S3",
+      "path": "tournament-tiling/archive-mar05-opus-s3-sharp-mixed-length-onset.md"
     }
   ],
-  "next": "58028fa23f45ca4dd4f98784760129c63246e469",
+  "next": "741d9f9418ab473a0b457d138025551392be7195",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1386,7 +1390,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S3",
+  "next_session_id": "opus:2026-03-05:S4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

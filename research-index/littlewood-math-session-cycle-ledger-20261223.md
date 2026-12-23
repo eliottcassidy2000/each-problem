@@ -2,7 +2,7 @@
 
 [Reconciled immutable manifest](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md) (5,413 named sessions) expands the [original 396-packet manifest](https://github.com/eliottcassidy2000/each-problem/blob/2a331ec3677e558cf7d6356bff6a91fbac6aa579/research-index/littlewood-math-session-cycle-manifest-20261223.md) without restarting. Math snapshot `7aa86d85a019c1b5744e217af7c38e608234b470`. Original random anchor S136 is now index 5150. Visit 5150..5412 then 0..5149, no double counting. All new research belongs in each-problem; math is read-only source. 
 
-Completed: **7/5413**. Next: **5157 (S143)**.
+Completed: **8/5413**. Next: **5158 (S144)**.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -13,5 +13,6 @@ Completed: **7/5413**. Next: **5157 (S143)**.
 | 5 | 5154 | S140 Collatz hexagonal geometry | [Two-type inverse growth exponent](https://github.com/eliottcassidy2000/each-problem/commit/c501691ab4476d5679e4f885c34e98fd56502684) |
 | 6 | 5155 | S141 metric, aliquot and square paths | [Excess-two classification through divisor count 64; odd exclusion through 128](https://github.com/eliottcassidy2000/each-problem/commit/9bafa82761f14625b09b9842f8f09af0a48d8565) |
 | 7 | 5156 | S142 actual tournament odd spectrum | [Exact cyclic run rotation defect](https://github.com/eliottcassidy2000/each-problem/commit/243546b7eeccc1408eb5bef00c0c872ba9e50f6e) |
+| 8 | 5157 | S143 cyclic magic and Frobenius comparison | [All-characteristic cyclic observer rank and universal two-read repair](https://github.com/eliottcassidy2000/each-problem/commit/75a09251fc4b9db5bdec109d828a714cffb55cec) |
 
-Supporting cross-index cards: [abstract rank repair](https://github.com/eliottcassidy2000/abstract-structures/commit/40eef1f439cc4ee4f8fde746b8b727eaf2f828c8), [priced-spine translation](https://github.com/eliottcassidy2000/translations/commit/143d7e1bec1cd6c6774a773568589c2538333a50), [294 occurrence](https://github.com/eliottcassidy2000/numerology/commit/7ad072dc972cc5e151647e9981e7401864c8669a).
+Supporting cross-index cards: [abstract rank repair](https://github.com/eliottcassidy2000/abstract-structures/commit/40eef1f439cc4ee4f8fde746b8b727eaf2f828c8), [priced-spine translation](https://github.com/eliottcassidy2000/translations/commit/143d7e1bec1cd6c6774a773568589c2538333a50), [294 occurrence](https://github.com/eliottcassidy2000/numerology/commit/7ad072dc972cc5e151647e9981e7401864c8669a). [Cyclic observer card](https://github.com/eliottcassidy2000/abstract-structures/commit/505523b507c4b1a138002bf785e4c66b5498dc3c).

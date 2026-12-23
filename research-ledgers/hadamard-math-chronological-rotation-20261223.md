@@ -9,12 +9,12 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 ## Cursor
 
 - Start: **5858** (four_card_forced_loss_lift_20261208).
-- Completed: **3 / 6145**.
+- Completed: **3 / 7429** (base 6,145 plus 1,284 newly reconciled named commit records).
 - 5858: [Chan–Pak, unique terminal mixed-zero seam](../chan-pak/hadamard-archive-5858-four-card-positional-rigidity.md), commit [e3ab55f6](https://github.com/eliottcassidy2000/each-problem/commit/e3ab55f6c53835d70999240c3f69c69e795c50ba).
 - 5859: [Chan–Pak, positive run-coefficient two-slot obstruction](../chan-pak/hadamard-archive-5859-four-card-positive-run-obstruction.md), commit [ad43b18f](https://github.com/eliottcassidy2000/each-problem/commit/ad43b18facea29c664d99c781e4ffe47927ddfa6).
 - 5860: [Sharp unnamed deletion-deck distance](../chan-pak/hadamard-archive-5860-one-seam-unnamed-deletion-deck.md), commit [5ff45deb](https://github.com/eliottcassidy2000/each-problem/commit/5ff45debe216e6f2aad35822dac247592bdf97da).
 - **Next 5861**, fourth_power_budgets_20261208.
 
-After completing index 6144 wrap to 0; after completing 5857 this frozen cycle finishes. Do not mark a source complete merely because a related note exists. A research result, decisive test, or exact obstruction must be recorded with source status.
+The [Riemann explicit-session manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv) adds 1,284 previously unrepresented agent/date/session IDs, including suffix continuations. [Deduplicated supplement](hadamard-chronological-manifest-20261223/riemann-supplement.jsonl.gz.b64), commit add8ae96eacee967ccd7ed142af548e085465450. All supplement dates precede the Dec 8 random anchor, so the current sequence is unchanged. The merged chronology has 7,429 records; its anchor is now zero-based 7142, but keep original base indexes in the active Dec 8–23 leg. After completing base index 6144, wrap to the chronological merge of base indices 0–5857 and the supplement (sort by date and stable ID); every record occurs once. The cycle finishes just before the original anchor, without redrawing or double-counting. Do not mark a source complete merely because a related note exists. A research result, decisive test, or exact obstruction must be recorded with source status.
 
 The rotation includes historical source handoffs and dated result packets even where their mathematical content overlaps; it is deliberately broad, and distinguishes source records from distinct sessions.

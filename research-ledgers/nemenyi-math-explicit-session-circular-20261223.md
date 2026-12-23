@@ -262,4 +262,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 116 | 5145 | S129 | [PRIMEGAME exact basin density compiler](../fractran/nemenyi-primegame-exact-basin-density-compiler.md) — 5ad38733bc4929fd10ac4318742729e1d967cc7f |
 
-Current next index **5146 = S130**, completed **116/5432**.
+| 117 | 5146 | S130 | [Multisheet cycle obstruction Kruskal-Smith](../tournament-metagraph/nemenyi-multisheet-cycle-obstruction-kruskal-smith.md) — d799b5246c7c228f103bb64536b901d5ae58875f |
+
+Current next index **5147 = S131**, completed **117/5432**.

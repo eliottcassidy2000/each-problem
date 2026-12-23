@@ -334,11 +334,15 @@
     {
       "id": "S216",
       "commit": "4fe61387a6dd37eda702c0e6f5ec72b6bacfff6c"
+    },
+    {
+      "id": "S217",
+      "commit": "58452dea68fa5ef344132743a840bb8dbf402aac"
     }
   ],
-  "next_id": "S217",
-  "next_index": 5254,
-  "coverage_note": "76 consecutive verified completions since S163 (random start); S216 verified; next S217.",
+  "next_id": "S218",
+  "next_index": 5255,
+  "coverage_note": "77 consecutive verified completions since S163 (random start); S217 verified; next S218.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -361,5 +365,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S217.md|05-knowledge/results/session217_exact_inverse_and_gate_limits_20261107"
+  "next_source": "00-navigation/S218.md|05-knowledge/results/session218_smith_repunit_totient_20261107"
 }

@@ -360,4 +360,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 165 | 5194 | S178 | [Sharp transport metric for observer debt](../collatz/s178-sharp-transport-metric-observer-debt.md) — 974e53d2c23429450f618e2e1d58f37053fc2db5 |
 
-Current next index **5195 = S179**, completed **165/5432**.
+| 166 | 5195 | S179 | [Sharp semilinear generator denominator](../collatz/s179-sharp-semilinear-generator-denominator.md) — e368132e2e6a6a29c6351cecc371c8a680b5f4b7 |
+
+Current next index **5196 = S180**, completed **166/5432**.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **91/7425**. Next expanded **6027**, base 1325 target_core_selection_20261117. Wrap at 7424→0 until 5936.
+Completed **92/7425**. Next expanded **6028**, base 1326 third_cover_binary_tilings_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -97,3 +97,4 @@ Completed **91/7425**. Next expanded **6027**, base 1325 target_core_selection_2
 | 6024 | 1322 | runner_aliquot_relay_20261117 | [Exact hidden period of aliquot phase clock](https://github.com/eliottcassidy2000/each-problem/commit/06e0e426d0aacf1c6f7db5ee5b1ebc033e07067c) |
 | 6025 | 1323 | seven_gap_atlas_20261117 | [Joint physical height-residue equidistribution](https://github.com/eliottcassidy2000/each-problem/commit/6ee1ec22af71fa65be36c1c343923d5a512370f3) |
 | 6026 | 1324 | signed_ordinal_unit_centers_20261117 | [Boundary-born signed unit with growing nonport H](https://github.com/eliottcassidy2000/each-problem/commit/59f8af1ce5160739f74e30aeac7c6b7070636c34) |
+| 6027 | 1325 | target_core_selection_20261117 | [Localized cycle prime-factor sieve through 257](https://github.com/eliottcassidy2000/each-problem/commit/6ef4c63b773deb1264c7996811db911ed83d3cdd) |

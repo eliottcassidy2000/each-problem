@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2296,
-  "next_id": "mac-mini:2026-06-22:S41",
+  "next_index": 2297,
+  "next_id": "mac-mini:2026-06-22:S42",
   "completed": [
     {
       "index": 2283,
@@ -177,6 +177,19 @@
         "8564be2fd700df43f232817a6cb1982f46dde66b",
         "a12e912f76545eccdc4491616cfa22f443c15d47",
         "e0120604a00e8cf85b4f680369685d0d0e9a0592"
+      ]
+    },
+    {
+      "index": 2296,
+      "id": "mac-mini:2026-06-22:S41",
+      "source": "e1f0fa77720e8a3769b85a92df4ed01ababcd54b",
+      "output": "lonely-runner/erdos-named-02296-s41-observer-translation-quadratic-phase-law.md",
+      "commit": "6d43cbedf59d916d070527401c3296abcb79cc83",
+      "proof": "exact rational observer translation phase law with quadratic cancellation",
+      "support": [
+        "b00b8430b61443fbb009951364bd719cd1bcd45a",
+        "fd265aa6624399fdb668ca3ef2b392d997081e36",
+        "1b5d2e1b5a539d11ffe817f43f5f2eca105aa2a2"
       ]
     }
   ],

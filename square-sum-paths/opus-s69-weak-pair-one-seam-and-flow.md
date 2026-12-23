@@ -22,7 +22,7 @@ For odd n, e_R=10 and q²=n+11 is even, so q²-18≡2 mod4; a difference of two 
 
 For even n, e_R=8 and q is odd, so d=1 can occur only at n=q²-9 (q odd), and a factor pair of q²-18 determines s,t and x=s²-10. In particular the possible one-deletion orders have density zero, at most O(sqrt X) through X. This is a structural restriction beyond the prehistory finite counts.
 
-The local square system is not empty: for any odd r>=3 put q=3(r²-3)/2, n=q²-9, x=9r²-10, v=n+1, s=3r, t=q+3. Then x≤n, q odd, and all three displayed squares hold. The first is n=72,x=71,v=73, with sums81,144,81. These are exact arithmetic candidates only; actual weak B paths with x preceding 10 need separate construction. This preserves the live endpoint mark rather than treating an arithmetic candidate as a Hamiltonian witness.
+The local square system is not empty: for any odd r>=3 put q=3(r²-3)/2, n=q²-9, x=9r²-10, v=n+1, s=3r, t=q+3. Then x≤n, q odd, and all three displayed squares hold. The first is n=72,x=71,v=73, with sums81,144,81. These are exact arithmetic candidates; the first one is realized by the actual path below. Later r remain unproved in the path model.
 
 ## 3. Alternating seam decomposition and exact relaxed cost
 Fix the common positional bipartition A=odd-index and B=even-index, assigning v to the side with the one extra slot of the longer path. Cancel common undirected edges. For even n orient remaining red edges A→B and blue B→A. At every old internal vertex the two colors balance, including the common start and prefix. The two old endpoints e_R∈B and e_B∈A each have outgoing excess one, while v∈A has incoming excess two. For odd n reverse the orientation, and the two old endpoints again supply one unit each to v. Therefore every feasible edit decomposes into two edge-disjoint alternating trails joining e_R,e_B to v plus directed alternating cycles (standard finite unit-flow decomposition, obtained by following outgoing edges and stripping cycles). Trails may share vertices. Since colors alternate and there is one more blue edge overall, if their lengths are L1,L2, the red cost is (L1+L2-1)/2 plus half the lengths of all cycles. This gives a parity-sensitive distance lower bound even on the underlying allowed bipartite graph, and shows precisely how two endpoint seams can merge without double counting edges.
@@ -63,4 +63,16 @@ An independent min-cost flow implementation on the minimum-witness shorter paths
 - Old base49 digits 24..72 retain vertex positional parity so their paired blocks can be exchanged; the new flow compiler operates on the same parity mask, not a claim that odometer increments are insertions.
 - Shannon's [gap-separated cycle cover grammar](https://app.slack.com/archives/C0CR5PHT4LR/p1798042441936809) likewise distinguishes cycle-cover counts from a native Hamilton condition. The two alternating endpoint trails are the specific remaining connection task here.
 
-Next: find an actual n=72 one-seam weak B pair or prove the arithmetic candidates never realize the demanded predecessor, and develop a small-cycle stitching criterion for the degree-flow optimum. Absolute shtuka, Collatz and Chan–Pak are not resolved by these finite path tests.
+Next: determine which later arithmetic candidates realize the demanded predecessor and develop a small-cycle stitching criterion for the degree-flow optimum. Absolute shtuka, Collatz and Chan–Pak are not resolved by these finite path tests.
+
+## 6. First one-deletion weak B pair is EXACTLY 72 → 73
+
+The arithmetic necessary condition above and the established weak B threshold 42 leave no earlier candidate: odd n impossible; even candidates q²−9 begin below threshold at q=7, n=40, then q=9, n=72. A targeted degree-pruned DFS, requiring 71→10 at the proper position, finds the following path in 92 search nodes. Independent direct tests checked length, distinct labels, every square sum and parity of all 72 shared vertices.
+
+P72:
+1,3,46,18,63,37,27,54,67,33,48,16,65,35,14,22,42,58,6,43,38,26,23,41,59,62,2,7,57,64,36,13,68,32,17,19,45,55,9,40,24,12,69,52,29,20,44,56,25,39,61,60,21,4,5,31,50,71,10,15,66,34,47,53,11,70,30,51,49,72,28,8
+
+P73:
+1,3,46,18,63,37,27,54,67,33,48,16,65,35,14,22,42,58,6,43,38,26,23,41,59,62,2,7,57,64,36,13,68,32,17,19,45,55,9,40,24,12,69,52,29,20,44,56,25,39,61,60,21,4,5,31,50,71,73,8,28,72,49,51,30,70,11,53,47,34,66,15,10
+
+Delete edge 71-10 (81), add 71-73 (144) and 73-8 (81), reverse the old suffix from 10 through 8. Position of 10 in the former is 59 (odd), new position 73 (odd); the suffix reversal preserves every shared vertex's parity. This proves the sharp first order without enumerating intermediate n=54..71. The user's 72 here is not merely the last digit of the radix-49 alphabet: it is the first genuine one-old-edge repair. Whether one-edge repairs recur infinitely remains open.

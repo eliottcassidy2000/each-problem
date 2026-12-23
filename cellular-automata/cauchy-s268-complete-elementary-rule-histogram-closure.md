@@ -19,7 +19,7 @@ These formulas prove closure for those 16, with no finite-length extrapolation. 
 
 In fact THREE word pairs suffice to disprove every nonclosed rule:
 `101000 / 100100;quad 111010 / 110110;quad 110100 / 101100`.
-Each pair has equal input histogram, so exactly equal actual H from S268's rigid tournament family. Checking all 256 rule tables, the first pair separates 192 rules, the second adds 32, and the third adds the remaining 16 (process in displayed order). Consequently one of the three actual 60-vertex G(x) pairs disproves scalar closure for every rule outside the list. They are not a claim about arbitrary tournament dynamics. Rule110 is the previously published first pair; Rule30 is also separated there, with output (4,2) versus (6,0). All results use standard Wolfram encoding f(L,C,R)=(r>>(4L+2C+R))&1.
+Each pair has equal input histogram, so exactly equal actual H from S268's rigid tournament family. Checking all 256 rule tables, the first pair separates 192 rules, the second adds 44, and the third adds the remaining 4 (process in displayed order). Consequently one of the three actual 60-vertex G(x) pairs disproves scalar closure for every rule outside the list. They are not a claim about arbitrary tournament dynamics. Rule110 is the previously published first pair; Rule30 is also separated there, with output (4,2) versus (6,0). All results use standard Wolfram encoding f(L,C,R)=(r>>(4L+2C+R))&1.
 
 ## Minimum linear additional state: exactly 0,1,2 dimensions
 
@@ -42,7 +42,7 @@ for(let [a,b] of pairs){
  if(hist(a)!==hist(b))throw "input";
  let k=0;for(let r of [...live])if(hist(image(a,r))!==hist(image(b,r))){live.delete(r);k++}killed.push(k);
 }
-console.log(killed,[...live]); // 192,32,16 and the 16 closed rules
+console.log(killed,[...live]); // 192,44,4 and the 16 closed rules
 for(let n=1;n<=5;n++)for(let r=0;r<256;r++){
  let map=new Map();
  for(let m=0;m<2**n;m++){

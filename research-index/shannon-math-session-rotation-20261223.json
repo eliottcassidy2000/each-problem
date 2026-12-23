@@ -214,10 +214,18 @@
       "output": "planar-jacobian/shannon-s120-general-regular-lift-response-ideal.md",
       "commit": "671da74f638ab9f958cd22f97d831d48ba637ed8",
       "proof": "arbitrary polynomial A rational-primitive classification, exact thick regular ideal and quotient; 14916 direct companion evaluations"
+    },
+    {
+      "index": 5132,
+      "raw_index": 5137,
+      "id": "opus:2026-10-31:S69",
+      "output": "square-sum/shannon-opus-s069-connected-parity-seam.md",
+      "commit": "e10810ea2013dd0b6071d1ee789dbba152b46410",
+      "proof": "exact two matching repair distances, connected permanent correction, 257 actual pairs; 40/41 gate by shore count and degree"
     }
   ],
-  "next_index": 5132,
-  "next_id": "opus:2026-10-31:S69",
+  "next_index": 5133,
+  "next_id": "opus:2026-10-31:S70",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -246,6 +254,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5137,
+  "raw_next_index": 5138,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

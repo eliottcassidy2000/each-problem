@@ -150,4 +150,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 60 | 5089 | S79 | [Root-switch integral Laplacian Smith law](../tournament-class-counts/nemenyi-root-switch-integral-laplacian-smith.md) — e6c50e08bde12c9d7dac343e0b1622fac7078f48 |
 
-Current next index **5090 = S80**, completed **60/5432**.
+| 61 | 5090 | S80 | [Sharp odd-excess prime-depth support](../tournament-class-counts/nemenyi-sharp-odd-excess-prime-depth-support.md) — 51226e7f6f96898fc8cc3db009c291aabcbe9f97 |
+
+Current next index **5091 = kind-pasteur 2026-10-28 S7**, completed **61/5432**.

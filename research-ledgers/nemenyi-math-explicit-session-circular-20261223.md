@@ -154,4 +154,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 62 | 5091 | kind-pasteur 2026-10-28 S7 | [Cyclotomic wheel period Gram Smith](../fermat-primes/nemenyi-cyclotomic-wheel-period-gram-smith.md) — 648ff907d1b1f2e7fe4d43584df92a9aecbe8822 |
 
-Current next index **5092 = opus 2026-10-28 S67**, completed **62/5432**.
+| 63 | 5092 | opus 2026-10-28 S67 | [Borwein crossing signed exponential window](../borwein-integrals/nemenyi-crossing-signed-exponential-window.md) — d88dcf076c3696272758cc707f84bcb46152ad8c |
+
+Current next index **5093 = opus 2026-10-28 S68**, completed **63/5432**.

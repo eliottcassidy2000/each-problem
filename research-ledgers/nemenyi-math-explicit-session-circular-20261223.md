@@ -100,4 +100,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 35 | 5064 | opus:2026-10-26:S59 | [Carousel endpoint cyclic-triangle pair-module classification](../a000568/nemenyi-carousel-endpoint-triangle-pair-module-classification.md) — 707ca1d7077d5b0c6ff1c53c165a36672ddd85e6 |
 
-Current next index **5065 = opus:2026-10-26:S60** (receipt 6ec7fc218bbbab0ebab6cb423eb1ea741b3f794a), completed **35/5432**.
+| 36 | 5065 | opus:2026-10-26:S60 | [Perfect-target one-prime row divisor classification](../aliquot/nemenyi-perfect-target-one-prime-row-divisor-classification.md) — d80aaac4655f0b8f6b96a9edc1d079e0415d4017 |
+
+Current next index **5066 = opus:2026-10-26:S61** (receipt f9dda402f3083dd2840998e15231902958c1f5c4), completed **36/5432**.

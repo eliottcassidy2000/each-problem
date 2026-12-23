@@ -827,9 +827,13 @@
     {
       "session": 248,
       "path": "a000568/archive-s248-critical-refresh-Gaussian.md"
+    },
+    {
+      "session": 249,
+      "path": "chan-pak/archive-s249-exact-mass-from-flat-hankel.md"
     }
   ],
-  "next": "00-navigation/S249.md",
+  "next": "00-navigation/S250.md|05-knowledge/results/session250_sixteen_20261110",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -850,7 +854,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S249",
+  "next_session_id": "S250",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

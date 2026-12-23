@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5277,
+  "next_index": 5278,
   "completed": [
     {
       "index": 5227,
@@ -309,6 +309,12 @@
       "id": "S231",
       "commit": "a7a889d249b333e93129169f57079595e8ce5e7d",
       "path": "tournaments/hardy-math-lap-050-s231-context-placement-capacity.md"
+    },
+    {
+      "index": 5277,
+      "id": "S232",
+      "commit": "ba0a2469cfa71b23d41b7cf228c45a2ab2384d5b",
+      "path": "tournaments/hardy-math-lap-051-s232-semi-regular-packing-burnside.md"
     }
   ],
   "initial_manifest": {

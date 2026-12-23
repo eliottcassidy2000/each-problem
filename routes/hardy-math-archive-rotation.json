@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5245,
+  "next_index": 5246,
   "completed": [
     {
       "index": 5227,
@@ -117,6 +117,12 @@
       "id": "S211",
       "commit": "168471014800dbf8e42220a57573cd10164fea88",
       "path": "tournaments/hardy-math-lap-018-s211-affine-graph-fibonacci-cover-factorization.md"
+    },
+    {
+      "index": 5245,
+      "id": "S212",
+      "commit": "ed3fd3ef911a043fe44b4eb0d7f7b6327b5f0f28",
+      "path": "tournaments/hardy-math-lap-019-s212-sharp-feedback-two-cycle-ceiling.md"
     }
   ],
   "initial_manifest": {

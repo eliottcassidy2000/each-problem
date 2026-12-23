@@ -211,3 +211,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 95 · 3806 · Boxeph July16 S25 · [exact resonance sector and primitive-phase tail](https://github.com/eliottcassidy2000/each-problem/commit/f8eba38eb48dd1154cba38569da35e0edc68cccb) · closed inverse-square cosecant energy, unique maximal unit phases, prime linear mean but O(log² t) bulk upper bound. 3,043+230 controls. Next S26.
+
+
+- Pass 96 · 3807 · Boxeph July16 S26 · [multi-comb CRT covariance](https://github.com/eliottcassidy2000/each-problem/commit/d905e9bcad0a166b73c003178ad4654932e8c5f5) · exact shared-divisor and twist-dependent covariance, strict positivity iff shared effective divisor >1, finite all-harmonic divisor merger. 13,872 controls; general off-mode coefficient correction noted. Next S27.

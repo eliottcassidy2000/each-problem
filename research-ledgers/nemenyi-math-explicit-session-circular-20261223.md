@@ -328,4 +328,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 149 | 5178 | S162 | [Entire MRB marked-path density and sharp tail](../mrb-constant/s162-entire-marked-path-density-double-log-tail.md) — 226400aa1d2a75faf88095d38b0fe9f1543d82c2 |
 
-Current next index **5179 = S163**, completed **149/5432**.
+| 150 | 5179 | S163 | [Reverse Pythagorean exponent Pell decision](../collatz/s163-reverse-pythagorean-exponent-pell-decision.md) — af8f989a06fa2d01468f1e972493f2972ab744ca |
+
+Current next index **5180 = S164**, completed **150/5432**.

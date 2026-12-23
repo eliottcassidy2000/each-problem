@@ -1279,9 +1279,13 @@
     {
       "session": "dated-2026-12-22_stripped_decimal_period_fibers",
       "path": "pi-digits/archive-stripped-fiber-full-period-mass.md"
+    },
+    {
+      "session": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+      "path": "tournament-tiling/archive-ferrers-zero-forest-repair.md"
     }
   ],
-  "next": "sessions/2026-12-22_tournament_score_ferrers_signed_repair",
+  "next": "sessions/2026-12-23_zero_regiment_projected_collatz_true_seams",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1302,7 +1306,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+  "next_session_id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

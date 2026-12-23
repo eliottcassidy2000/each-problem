@@ -1,0 +1,3 @@
+# Triangular members of the inherited balanced p,p³,p²qr family
+
+For primes the only triangle is 3; no prime cubes occur. In even p²qr, repeat2 iff the other primes are doubling-by-eight partners r=8q±1; with a single2, r=4p²+1. For all odd primes the complete test is the coprime factor split of 2N into adjacent integers, with even part 2A and A in {p²,q,r,p²q,p²r,qr}. This proves the exact shape dictionary, including 276=T23, 666=T36 and 820=T40, and isolates an actual 4/8 operation rather than a count coincidence. [Full proof and 319,425 exact checks](https://github.com/eliottcassidy2000/each-problem/commit/88bbe94887336caadf1f7eac139f0b2f9afb343c).

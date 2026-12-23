@@ -54,4 +54,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 12 | 5041 | S44 | [Mixed prime-power augmentation horizon](../absolute-shtuka/nemenyi-prime-power-augmentation-top-ideal.md) — 8b5e6560d8787b191777fb8289a6d75ea9bc2460 |
 
-Current next index **5042 = S45**, completed **12/5432**.
+| 13 | 5042 | S45 | [Primitive paired-charge Davenport ceiling](../a000568/nemenyi-paired-charge-primitive-circuit-davenport-bound.md) — bfe94b77bdbfdb0c6cd2d495705b381b3fcb50c6 |
+
+Current next index **5043 = S47** (verify current manifest's next id), completed **13/5432**.

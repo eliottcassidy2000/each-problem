@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5292,
+  "next_index": 5293,
   "completed": [
     {
       "index": 5227,
@@ -399,6 +399,12 @@
       "id": "S242",
       "commit": "9d17221e9fe135ce0f04e5c314aa7caab6731a73",
       "path": "chan-pak/hardy-archive-5291-five-prime-bank-sharp-period.md"
+    },
+    {
+      "index": 5292,
+      "id": "S243",
+      "commit": "9c1728324d8ff041ed51d4ea97e5068cef6133a8",
+      "path": "chan-pak/hardy-archive-5292-compact-gap-population-height-law.md"
     }
   ],
   "initial_manifest": {

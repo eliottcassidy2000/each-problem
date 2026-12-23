@@ -230,9 +230,17 @@
     {
       "session": 181,
       "path": "chan-pak/archive-s181-branch-versus-guard.md"
+    },
+    {
+      "session": 182,
+      "path": "chan-pak/archive-s182-tripling-balanced-ternary.md"
+    },
+    {
+      "session": 183,
+      "path": "chan-pak/archive-s183-finite-diamonds-versus-recursion.md"
     }
   ],
-  "next": "00-navigation/S182.md",
+  "next": "00-navigation/S184.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",

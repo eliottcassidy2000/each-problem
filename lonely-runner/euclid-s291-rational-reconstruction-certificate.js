@@ -1,0 +1,18 @@
+// Exact weak/strict rational runner certificate, S291. No dependencies.
+const abs=a=>a<0n?-a:a,gcd=(a,b)=>b?gcd(b,a%b):abs(a);
+function R(n,d=1n){n=BigInt(n);d=BigInt(d);if(d===0n)throw Error("zero denominator");if(d<0n){n=-n;d=-d}let g=gcd(n,d);return [n/g,d/g]}
+const add=(a,b)=>R(a[0]*b[1]+b[0]*a[1],a[1]*b[1]),sub=(a,b)=>R(a[0]*b[1]-b[0]*a[1],a[1]*b[1]),mul=(a,b)=>R(a[0]*b[0],a[1]*b[1]),cmp=(a,b)=>a[0]*b[1]-b[0]*a[1],lo=(a,b)=>cmp(a,b)<=0n?a:b,hi=(a,b)=>cmp(a,b)>=0n?a:b,mid=(a,b)=>mul(add(a,b),R(1,2)),floor=a=>a[0]>=0n?a[0]/a[1]:-((-a[0]+a[1]-1n)/a[1]),fmt=a=>a.map(String).join("/");
+function speeds(V){if(!V.length||!V.every(v=>Number.isSafeInteger(v)&&v>0))throw Error("positive integer speeds required");return [...new Set(V)].sort((a,b)=>a-b)}
+function intervals(V,lam,weak){if(cmp(lam,R(0))<0n||cmp(lam,R(1,2))>0n)throw Error("lambda out of range");if(lam[0]===0n)return [[R(0),R(1)]];let A=[[R(0),R(1)]];for(let v of speeds(V)){let B=BigInt(v),next=[];for(let [a,b] of A){let start=floor(mul(a,R(B)))-1n,end=floor(mul(b,R(B)))+1n;for(let k=start<0n?0n:start;k<=end&&k<B;k++){let l=hi(a,mul(add(R(k),lam),R(1,B))),r=lo(b,mul(sub(R(k+1n),lam),R(1,B)));if(weak?cmp(l,r)<=0n:cmp(l,r)<0n)next.push([l,r])}}A=next;if(!A.length)break}return A}
+function clearance(V,t){let d=t[1],m=d;for(let v of V){let x=((BigInt(v)*t[0])%d+d)%d,x0=x<d-x?x:d-x;if(x0<m)m=x0}return R(m,d)}
+function maxExact(V){V=speeds(V);let ds=new Set(["2"]);for(let i=0;i<V.length;i++)for(let j=i+1;j<V.length;j++){let u=BigInt(V[i]),v=BigInt(V[j]);ds.add(String((u+v)/gcd(u,v)))}let den=[...ds].map(BigInt),Q=den.reduce((a,b)=>a>b?a:b);let L=R(0),H=R(1,2),steps=0;while(cmp(sub(H,L),R(1,Q*Q))>=0n){let m=mid(L,H);if(intervals(V,m,false).length)L=m;else H=m;steps++}let M=null;for(let d of den){let n=floor(mul(L,R(d)))+1n,v=R(n,d);if(cmp(v,H)<=0n){if(M&&cmp(M,v)!==0n)throw Error("nonunique");M=v}}if(!M)throw Error("lost maximum");let I=intervals(V,M,true);if(!I.length)throw Error("lost closed witness");for(let [a,b] of I)if(cmp(a,b)!==0n||cmp(clearance(V,a),M)!==0n)throw Error("bad witness");return {M,witnesses:I.map(x=>x[0]),steps,Q}}
+function direct(V){let ds=new Set(V.map(v=>String(2n*BigInt(v))));for(let i=0;i<V.length;i++)for(let j=i+1;j<V.length;j++)ds.add(String(BigInt(V[i])+BigInt(V[j])));let M=R(0);for(let q of ds){let d=BigInt(q);for(let a=0n;a<=d;a++){let m=clearance(V,R(a,d));if(cmp(M,m)<0n)M=m}}return M}
+function covarianceCert(G,r,v,lambda){let b=sub(R(1),mul(R(2),lambda)),bad=sub(R(1),b),X=mul(R(v),G);if(G[0]===0n)return false;if(cmp(mul(R(2),X),R(r))<=0n)return cmp(X,mul(R(r),bad))>0n;return cmp(mul(R(BigInt(r)**2n),bad),mul(mul(R(4),mul(X,X)),b))<0n}
+module.exports={R,intervals,clearance,maxExact,covarianceCert};
+if(require.main===module){const report=x=>console.log(JSON.stringify(x));
+let checks=0,maxSteps=0;
+for(let m=1;m<512;m++){let V=Array.from({length:9},(_,i)=>i+1).filter((_,i)=>(m>>i)&1),a=maxExact(V),b=direct(V);if(cmp(a.M,b)!==0n)throw Error("max mismatch "+JSON.stringify({V,a:fmt(a.M),b:fmt(b)}));maxSteps=Math.max(maxSteps,a.steps);checks++}
+let seed=291;for(let k=0;k<100;k++){let V=[];while(V.length<5){seed=(1664525*seed+1013904223)>>>0;let v=1+seed%31;if(!V.includes(v))V.push(v)}let a=maxExact(V),b=direct(V);if(cmp(a.M,b)!==0n)throw Error("random mismatch");maxSteps=Math.max(maxSteps,a.steps);checks++}
+for(let V of [[1,2],Array.from({length:13},(_,i)=>i+1),[...Array.from({length:11},(_,i)=>i+1),13,24],[...Array.from({length:11},(_,i)=>2*(i+1)),26,48]]){let a=maxExact(V);report({V,M:fmt(a.M),witnesses:a.witnesses.map(fmt),Q:String(a.Q),steps:a.steps})}
+report({checks,maxSteps,generalLambdaExample:covarianceCert(R(1,5),1,2,R(2,5))})
+}

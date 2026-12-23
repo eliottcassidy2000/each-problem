@@ -276,4 +276,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 123 | 5152 | S136 | [Modular context double-factorial observer](../tournament-metagraph/nemenyi-modular-context-double-factorial-observer.md) — dc28de473940ef9b78c5f6f1c9c4e3dd2ee88b80 |
 
-Current next index **5153 = S137**, completed **123/5432**.
+| 124 | 5153 | S137 | [Weighted determinant star stability](../tournament-metagraph/nemenyi-weighted-determinant-star-stability.md) — 72a59f670ae1cb049b0510c2b19c9e1283b9ce65 |
+
+Current next index **5154 = S138**, completed **124/5432**.

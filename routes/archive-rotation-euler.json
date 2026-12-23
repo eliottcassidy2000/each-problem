@@ -843,9 +843,13 @@
     {
       "session": "kind-pasteur:2026-11-11:S24",
       "path": "jacobian-conjecture/archive-20261111-s24-weighted-stein-cone.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-11:S25",
+      "path": "jacobian-conjecture/archive-20261111-s25-sharp-monomial-repair.md"
     }
   ],
-  "next": "920a6b615b312a08adbeb24588f2334bc577be9d",
+  "next": "8a3462fdec8b46b904132d3964d953edf6ee9240",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -866,7 +870,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-11:S25",
+  "next_session_id": "opus:2026-11-11:S92",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

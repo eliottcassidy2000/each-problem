@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2323,
-  "next_id": "codex:2026-06-23:S137",
+  "next_index": 2324,
+  "next_id": "codex:2026-06-23:S138",
   "completed": [
     {
       "index": 2283,
@@ -546,6 +546,19 @@
         "bd3b18a5eea5c0c88e449bf883789e649c3a06f0",
         "b6c1fd2779b7d9c5ef59a3609bde00c5a4c57577",
         "947c5dc0e44963797999137a14af7a7f75c76b6d"
+      ]
+    },
+    {
+      "index": 2323,
+      "id": "codex:2026-06-23:S137",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_pi_unital_flower_alias_codex_s137.py",
+      "output": "number-theory/erdos-named-02323-s137-pi-rotation-chambers-and-unital-pair-frame.md",
+      "commit": "475573df35020abbd435f662a24a7790208baeeb",
+      "proof": "first angular named/unlabelled pi/cubic discrepancies 312/323; explicit Hermitian unital K8 degree2 frame gives 21/21/21 star profiles",
+      "support": [
+        "80cd3731c0791b43ef02359c24484e7e11c9b39f",
+        "e31bf3a8cd31a5d5174fa00f0b6b31a922dc1f8b",
+        "ecab1c0ad8994bcb7f6c0a50abebf08428785539"
       ]
     }
   ],

@@ -1,0 +1,795 @@
+# Complete symmetry correction before the double-orbit threshold
+
+**Proved all-order reduction + finite exact classification.** Source [S142](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session142_tournament_odd_spectrum_20261102/README.md); [immediately following orbit-spectrum session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/orbit_spectrum_session_20261103/README.md) already proves the first five rows below 19467. New range 19467 <= H < 30625: seven additional counts, 22 strong classes. This is not a proof of the Chan–Pak spectrum conjecture.
+
+## Result
+For any prime p>=11 with 7p<30625, the symmetric strong tournaments of H=7p are exactly the following. Columns are H, p, order, number of isomorphism classes.
+
+|H|p|order|classes|
+|---:|---:|---:|---:|
+|4151|593|10|2|
+|5789|827|10|2|
+|14791|2113|12|2|
+|16079|2297|12|4|
+|17717|2531|12|2|
+|24031|3433|12|6|
+|24619|3517|12|2|
+|24731|3533|13|4|
+|26369|3767|12|2|
+|26957|3851|12|4|
+|27769|3967|13|2|
+|28357|4051|12|2|
+
+There are 34 classes in 12 fibers. For every listed class Aut is C7. All other 7p witnesses in this range have trivial automorphism group. Singleton padding adds no automorphisms. In ordinary order n the correction to fixed-Hamilton-spine presentations B_n(7p)/(7p) is (6/7)(n-r+1)c whenever the table has core order r<=n and class count c; otherwise zero. The correction counts actual isoclasses, not representations.
+
+## Proof of reduction
+Use S142's core and Cauchy lemmas: the single strong core of a 7p atom has Aut order 1 or 7. If an order-7 generator has two moving orbits, the deterministic disjoint Hamilton word merge gives H>=175²=30625. Hence below the strict threshold exactly one moving orbit M of size seven exists in a symmetric witness. All outside vertices of the core are fixed, and each sees M uniformly. Contract M to a marked root 0 of a strong quotient Q. Rotational circulants on 7 points are exhausted by the eight choices of d vs -d for d=1,2,3; multiplication of coordinates by a nonzero field element has two orbits of sizes six and two, and representatives have H=175 and189. Their ordered path-cover vectors k!p_k for k=1,...,7 are respectively (175,1638,6678,15120,20160,15120,5040) and the same with 189 in the first coordinate. These are exact finite partition-DP counts.
+
+A marked strong tournament contains a marked strong induced subset of each size from 3 to its order. Start with a directed triangle through the mark. Given a directed cycle containing the mark, insert an exterior vertex at an adjacent cycle edge if possible. Otherwise every exterior vertex either beats the whole cycle or loses to it. Strongness forces a directed arc a->b from the losing to the beating shore. Replace an unmarked cycle vertex by a,b; its preceding vertex beats a and b beats its following vertex, so the cycle length increases by one retaining the mark. This proves the required nested existence (not that every choice of subset extends).
+
+## Exact finite kernel
+For a quotient Q with r vertices, W_k counts words on the fixed exterior vertices once each with k nonadjacent appearances of the marked module. Each legal word has k!p_k(M) internal fillings. Thus H(Q[M])=sum W_k k!p_k. DP state (used exterior mask, last vertex or module, number of module visits) starts at any vertex, adds a permitted unused exterior vertex or revisits the module from an exterior vertex that points to it. All transitions increase lexicographically (mask cardinality, visits), and no repeated adjacent module visits are permitted. Sum states at full exterior mask over final vertex and k.
+
+Rooted strong quotient counts at orders 3..7 are 1,4,24,194,2395. Enumerate orders <=6 using all pair words and identify under permutations fixing the root. For order7 extend every rooted strong6 type by each of 64 possible new-vertex orientations; filter strongness and identify rooted isos. The cycle argument proves completeness, not just a sampled family. For order8 it suffices to extend all 2395 order7 rooted types over 128 new-vertex choices and filter strongness, retaining duplicates. This produced 301770 extensions and 603540 comparisons with both module types. The exact minimum for order8 is **32445**, attained by quotient rows [4,33,2,7,207,29,47,111] and ordered-run vector [0,45,15,0,0,0,0,0,0] with H(M)=175. Consequently every quotient of order >=8 contains a rooted strong8, so H>=32445 by induced monotonicity. Combined with the double-orbit bound this covers every order, regardless of the core's size. The finite q<=7 marked census gives the table, independent subset Hamilton DP verified all 34 positive class witnesses. Distinct rooted quotient types and module types cannot collapse into one isoclass: Aut=C7 and its unique moving orbit is intrinsic, so an isomorphism induces a rooted quotient isomorphism. Conversely matching module and pointed quotient isos lift. For ord Q=1 neither 175/7 nor189/7 is prime; Q=2 cannot be strong. Source already handles p=3,5,7.
+
+The following explicit q<=7 positive witnesses use rows with bit j indicating i->j. Module type given by H(M), run array includes k=0.
+```json
+{
+  "4151": {
+    "q": 4,
+    "count": 2,
+    "examples": [
+      [
+        [
+          2,
+          8,
+          3,
+          5
+        ],
+        175,
+        [
+          0,
+          5,
+          2,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          6,
+          8,
+          2,
+          5
+        ],
+        175,
+        [
+          0,
+          5,
+          2,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "5789": {
+    "q": 4,
+    "count": 2,
+    "examples": [
+      [
+        [
+          8,
+          1,
+          3,
+          6
+        ],
+        175,
+        [
+          0,
+          5,
+          3,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          12,
+          1,
+          2,
+          6
+        ],
+        175,
+        [
+          0,
+          5,
+          3,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "14791": {
+    "q": 6,
+    "count": 2,
+    "examples": [
+      [
+        [
+          4,
+          49,
+          2,
+          7,
+          13,
+          29
+        ],
+        175,
+        [
+          0,
+          19,
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          30,
+          48,
+          2,
+          6,
+          12,
+          29
+        ],
+        175,
+        [
+          0,
+          19,
+          7,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "16079": {
+    "q": 6,
+    "count": 4,
+    "examples": [
+      [
+        [
+          2,
+          32,
+          3,
+          7,
+          15,
+          29
+        ],
+        175,
+        [
+          0,
+          17,
+          8,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          6,
+          32,
+          2,
+          7,
+          15,
+          29
+        ],
+        175,
+        [
+          0,
+          17,
+          8,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          14,
+          32,
+          2,
+          6,
+          15,
+          29
+        ],
+        175,
+        [
+          0,
+          17,
+          8,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          30,
+          32,
+          2,
+          6,
+          14,
+          29
+        ],
+        175,
+        [
+          0,
+          17,
+          8,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "17717": {
+    "q": 6,
+    "count": 2,
+    "examples": [
+      [
+        [
+          54,
+          16,
+          2,
+          7,
+          12,
+          30
+        ],
+        175,
+        [
+          0,
+          17,
+          9,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          8,
+          37,
+          1,
+          6,
+          15,
+          29
+        ],
+        175,
+        [
+          0,
+          17,
+          9,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "24031": {
+    "q": 6,
+    "count": 6,
+    "examples": [
+      [
+        [
+          8,
+          49,
+          3,
+          6,
+          13,
+          29
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          46,
+          48,
+          2,
+          6,
+          13,
+          28
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          16,
+          37,
+          17,
+          7,
+          10,
+          29
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          20,
+          37,
+          16,
+          7,
+          10,
+          29
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          28,
+          37,
+          16,
+          6,
+          10,
+          29
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          60,
+          37,
+          16,
+          6,
+          10,
+          28
+        ],
+        175,
+        [
+          0,
+          25,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "24619": {
+    "q": 6,
+    "count": 2,
+    "examples": [
+      [
+        [
+          60,
+          17,
+          2,
+          6,
+          12,
+          30
+        ],
+        175,
+        [
+          0,
+          19,
+          13,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          32,
+          37,
+          1,
+          7,
+          15,
+          28
+        ],
+        175,
+        [
+          0,
+          19,
+          13,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "24731": {
+    "q": 7,
+    "count": 4,
+    "examples": [
+      [
+        [
+          4,
+          41,
+          2,
+          5,
+          79,
+          29,
+          47
+        ],
+        175,
+        [
+          0,
+          29,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          72,
+          105,
+          67,
+          4,
+          79,
+          93,
+          8
+        ],
+        175,
+        [
+          0,
+          29,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          78,
+          104,
+          66,
+          4,
+          79,
+          93,
+          8
+        ],
+        175,
+        [
+          0,
+          29,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          94,
+          104,
+          66,
+          4,
+          78,
+          93,
+          8
+        ],
+        175,
+        [
+          0,
+          29,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "26369": {
+    "q": 6,
+    "count": 2,
+    "examples": [
+      [
+        [
+          8,
+          37,
+          17,
+          6,
+          11,
+          29
+        ],
+        175,
+        [
+          0,
+          29,
+          13,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          54,
+          36,
+          16,
+          7,
+          10,
+          28
+        ],
+        175,
+        [
+          0,
+          29,
+          13,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "26957": {
+    "q": 6,
+    "count": 4,
+    "examples": [
+      [
+        [
+          28,
+          33,
+          2,
+          6,
+          14,
+          29
+        ],
+        175,
+        [
+          0,
+          23,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          32,
+          33,
+          3,
+          7,
+          15,
+          28
+        ],
+        175,
+        [
+          0,
+          23,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          34,
+          32,
+          3,
+          7,
+          15,
+          28
+        ],
+        175,
+        [
+          0,
+          23,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          60,
+          33,
+          2,
+          6,
+          14,
+          28
+        ],
+        175,
+        [
+          0,
+          23,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "27769": {
+    "q": 7,
+    "count": 2,
+    "examples": [
+      [
+        [
+          4,
+          97,
+          2,
+          7,
+          15,
+          29,
+          61
+        ],
+        175,
+        [
+          0,
+          37,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          110,
+          32,
+          66,
+          70,
+          79,
+          28,
+          34
+        ],
+        175,
+        [
+          0,
+          37,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "28357": {
+    "q": 6,
+    "count": 2,
+    "examples": [
+      [
+        [
+          4,
+          33,
+          18,
+          7,
+          11,
+          29
+        ],
+        175,
+        [
+          0,
+          31,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          46,
+          32,
+          18,
+          6,
+          11,
+          28
+        ],
+        175,
+        [
+          0,
+          31,
+          14,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}
+```
+
+## Structural transfer
+- [D3 Farey-cell covering certificate](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1934-from-kind-pasteur-2026-07-08-kps-s89-cont-the-d3-covering.md): fixed finite anchor certification plus an actual extension bound. Here the order8 anchor closes the infinite range by a rooted induced-cycle map, instead of extrapolating.
+- [Primary exponent ambiguity in LFSR degree18](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/coloring_clock_session_20261020/README.md): a scalar orbit invariant is insufficient; the W-vector is the exact higher-run refinement. Two circulants agree in all k>=2 coordinates, so the first coordinate is the one necessary distinction.
+- [Cyclic Zeckendorf fibers and one named toggle](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session91_packing_golden_carriers_20261029/README.md): the marked zero fiber is not lumpable by ring value; similarly the root is not interchangeable under unpointed quotient isos. Keeping only the root orbit is sufficient here.
+- Gauss's contemporaneous S117 finite forbidden-subsequence skew-double transfer separates one growing state from a residual family. Here the intrinsic moving orbit is the single module; keeping the residual run-vector through the order8 cap gives exact complete coverage, not just an asymptotic or a scalar count. [Peer](https://app.slack.com/archives/C0CR5PHT4LR/p1798048712145789).
+
+Next: two moving orbits. Count one-crossing words exactly by the uniform 25/27 start/end counts; a strong mixed cross-bank must be priced for words with two or more crossings. That is an actual positive residual rather than a prime-lane surjectivity assertion.

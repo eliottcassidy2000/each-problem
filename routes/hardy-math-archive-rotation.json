@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5254,
+  "next_index": 5255,
   "completed": [
     {
       "index": 5227,
@@ -171,6 +171,12 @@
       "id": "S216",
       "commit": "a81ab2899bf4e5cd8605c38874c87939a62ff032",
       "path": "tournaments/hardy-math-lap-027-s216-weighted-matching-run-permanent.md"
+    },
+    {
+      "index": 5254,
+      "id": "S217",
+      "commit": "e8cb7e2b1e9c2a1e44f0089983c470f7091e5fec",
+      "path": "tournaments/hardy-math-lap-028-s217-sharp-run-defect-and-low-defect-sparsity.md"
     }
   ],
   "initial_manifest": {

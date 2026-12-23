@@ -1,0 +1,22 @@
+# Ternary shortcut register: diagonalization and exact block renewal (S255)
+
+Source [S255 finite-infinite F5/F5b](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session255_modular_collatz_20261111/finite_infinite/PROOF.md) proves the determinant but explicitly leaves Jordan form open. We close it for pure ternary levels and positive odd-letter weight.
+
+Let n=3^a, L=2·3^(a−1), E pullback by x→x/2, O pullback by x→(3x+s)/2 with s=±1, and A=E+uO, u>0. **A is diagonalizable over C, and (A−(1+u)I)(A^L−I)=0.** The repeated roots appearing in the archived determinant are genuine independent eigenvectors, not hidden Jordan chains.
+
+Proof. The character subspace V_j of exact conductor3^j has length L_j=2·3^(j−1) under E, which is a single cyclic permutation. O sends V_j into V_(j−1) with the phase exp(2πi s t inv(2)/3^j) for frequency t. Fix j>=2 and an E-eigenvector in V_j with eigenvalue λ satisfying λ^(L_(j−1))=1. Its coefficients on the three lifts of each frequency modulo3^(j−1) agree: they are separated on the E-orbit by exactly L_(j−1) steps. These three lifts are all t,t+3^(j−1),t+2·3^(j−1). Their O-images share the same lower character, but their phases sum to zero since s and inv(2) are units modulo3. Thus O kills this entire E-eigenspace. The vector is already an A-eigenvector with eigenvalue λ.
+
+Every other E-eigenvalue on V_j does not occur on any lower positive grade, because each lower order divides L_(j−1). It cannot equal the constant eigenvalue 1+u>1. Hence (λI−A) is invertible on lower grades, and one can add a unique lower-grade correction to lift the E-eigenvector to an A-eigenvector. At j=1 both ±1 differ from 1+u, so the same correction works. The constants have eigenvalue1+u. In all grades these lifted vectors project onto the original E-eigenbasis, giving a full basis. QED.
+
+## Exact renewal rather than just asymptotic mixing
+
+For independent branch weights normalize P=A/(1+u), even probability ρ=1/(1+u). Let Π be the projection onto constants along all other eigenspaces; P^k→Π, so Π has nonnegative rows summing to1 and every row is the same unique stationary distribution π. Since the nonconstant eigenvalues are ρ times L-th roots of unity, the exact formula is
+
+    P^L = ρ^L I + (1−ρ^L) Π.
+    P^(mL+r)−Π = ρ^(mL) (P^r−Π), 0<=r<L.
+
+Thus the stationary law itself can be read from any row of the finite matrix (P^L−ρ^L I)/(1−ρ^L). For ANY initial distribution μ, total variation deviation at multiples of L is exactly ρ^(mL)·TV(μ,π), and for other times the coefficient is periodic after factoring ρ^k. Pairwise worst-case TV at multiples of L is exactly ρ^(mL); no polynomial k^(a−1) degradation despite repeated eigenvalues. Even stronger: from the first identity, summing the probability weights of all length-L words which have at least one odd letter gives the SAME endpoint distribution for every initial ternary residue. Individual words with fewer than a odd letters need not coalesce; only the summed conditional distribution does. This statement is for independently sampled shared branch tape and a finite pure 3-power register, NOT independent bits along a specified integer Collatz trajectory or an ordinary descent result.
+
+Independent modular test of (A−(1+u)I)(A^L−I) on each delta basis, a=1..4, signs±, integer u=1,2,3, mod 1,000,000,007: 720 controls. Proof analytic and real u>0. General mixed odd modulus, arbitrary drivers, and complex weights with spectral collisions are outside this claim.
+
+Fresh roots: S255 [conductor filtration](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session255_modular_collatz_20261111/finite_infinite/PROOF.md), [mod6 reverse-tree digit loss](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_mod6_20260917_reverse_tree_pieces.md), [basin/clock observers](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_basin_observer_20261009.md). Parmenides S109–111 robust five-phase read and S106–108 exact Sylvester time law give a deterministic phase contrast. Here the exact periodic mixing coefficient is a full probability operator, not deterministic periodicity. Next: search for diagonalization failures in mixed moduli and non-scalar driver clocks.

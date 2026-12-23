@@ -503,10 +503,18 @@
       "output": "chan-pak/shannon-s152-all-moment-complementary-rank-tomography.md",
       "commit": "134cbb26438d74eec99d32b62a0838fb75be78f8",
       "proof": "all-degree complementary moment rank theorem dimension min(j−1,floor((n−1)/2)), sharp linear span positive carriers, exact third order gap48 with full singleton and second moment symmetry; 20400 modular controls"
+    },
+    {
+      "index": 5168,
+      "raw_index": 5173,
+      "id": "S153",
+      "output": "chan-pak/shannon-s153-critical-affine-collision-gap-and-fibonacci-normal-form.md",
+      "commit": "615b7434c0e41e7c69ec03a120c3ed1a38250d6d",
+      "proof": "critical affine collision gives strict power saving via Perron avoidance; all-state cofinite forces exact incoming residue partition; 03→10 Fibonacci normal forms yield sharp exponent .8760358; ten exact depth counts"
     }
   ],
-  "next_index": 5168,
-  "next_id": "S153",
+  "next_index": 5169,
+  "next_id": "S154",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -535,6 +543,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5173,
+  "raw_next_index": 5174,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

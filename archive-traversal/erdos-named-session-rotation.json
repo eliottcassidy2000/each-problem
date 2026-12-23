@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2343,
-  "next_id": "codex:2026-06-24:S158",
+  "next_index": 2344,
+  "next_id": "codex:2026-06-24:S160",
   "completed": [
     {
       "index": 2283,
@@ -806,6 +806,19 @@
         "392962438bf0a3f3c95214d5342ecb791abef67c",
         "4d0054d87dbcbf0acbcac81093ebd389f8b8179d",
         "cbca5b753e941b951bc052376bf42e656ad4ff21"
+      ]
+    },
+    {
+      "index": 2343,
+      "id": "codex:2026-06-24:S158",
+      "source": "a205747391b95198e10fa50191cafc2e1afc9a51",
+      "output": "lonely-runner/erdos-named-02343-s158-universal-nine-degree-one-swap-gate.md",
+      "commit": "75cf40de3cc02bd5b2a2d90caafccce58822b13b",
+      "proof": "two individually universal degree-nine count duals on entire one-swap ladder; exact TV tail and sharp degree-eight obstruction",
+      "support": [
+        "52b36bbc021878e6e5398eb2b963826935230280",
+        "3255cf872368f482595ec7ac79e053a97d44f2cf",
+        "20ea86023407d83a96124a2f4ec1f46f679aac86"
       ]
     }
   ],

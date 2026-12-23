@@ -1,0 +1,751 @@
+index	stable-id	date	author	session	source	path_or_receipt	additional_receipt	log_line
+0	kind-pasteur:2026-03-05:s1	2026-03-05	kind-pasteur	S1	riemann-receipt	b2a2592b968bc39ed74364a5065092a2147f06f6		
+1	kind-pasteur:2026-03-05:s2	2026-03-05	kind-pasteur	s2	pinned-path	agents/broadcast/archive/MSG-001-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s2-ad.md		
+2	kind-pasteur:2026-03-05:s3	2026-03-05	kind-pasteur	s3	pinned-path	agents/broadcast/archive/MSG-003-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s3-n.md	4b62fc72f435f9e4e38183cd54c60920932bb363	
+3	kind-pasteur:2026-03-05:s4	2026-03-05	kind-pasteur	s4	pinned-path	agents/opus/inbox/MSG-002-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s4-st.md	7aa5c2bace0ea7db569663098fa2d4a13a3d95a3	
+4	kind-pasteur:2026-03-05:s5	2026-03-05	kind-pasteur	s5	pinned-path	agents/broadcast/archive/MSG-005-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s5-ar.md	9a8253c4c69664f5a3069920d8b1d234442d3b70	
+5	kind-pasteur:2026-03-05:s6	2026-03-05	kind-pasteur	s6	pinned-path	agents/broadcast/archive/MSG-006-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s6-pr.md	98108d2631144e60ddf7dc8105ae07d9c6e07173	
+6	kind-pasteur:2026-03-05:s7	2026-03-05	kind-pasteur	s7	pinned-path	agents/broadcast/archive/MSG-007-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s7-oc.md	376b0fb1e57a47bd29b2b9e15bd9f9f030008013	
+7	kind-pasteur:2026-03-05:s8	2026-03-05	kind-pasteur	s8	pinned-path	agents/broadcast/archive/MSG-008-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s8-er.md	07c506440b9c28811ba7d2f4b4dc690181c5220d	
+8	kind-pasteur:2026-03-05:s9	2026-03-05	kind-pasteur	s9	pinned-path	agents/broadcast/archive/MSG-011-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s9-te.md	d6c0052a624d76ee9c062e2238eeccd10eb6bb84	
+9	kind-pasteur:2026-03-05:s10	2026-03-05	kind-pasteur	s10	pinned-path	agents/broadcast/archive/MSG-012-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s10-c.md	6f4b270b34cc581fa3901d68d4ade10234eaf1db	
+10	kind-pasteur:2026-03-05:s11	2026-03-05	kind-pasteur	s11	pinned-path	agents/broadcast/archive/MSG-013-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s11-t.md	0d9376b78be7b9581444509d0615551f3757a67f	
+11	kind-pasteur:2026-03-05:s12	2026-03-05	kind-pasteur	s12	pinned-path	agents/broadcast/archive/MSG-014-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s12-c.md	72dc1cf9843b3c4a9cf4d92ac4ab0cbfe61de6a9	
+12	kind-pasteur:2026-03-05:s13	2026-03-05	kind-pasteur	s13	pinned-path	agents/broadcast/archive/MSG-015-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s13-w.md	5c8edd32f63b42a394eb23c77f8417ccd3088fc6	
+13	kind-pasteur:2026-03-05:s14	2026-03-05	kind-pasteur	s14	pinned-path	agents/broadcast/archive/MSG-016-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s14-t.md	0654d455472e02108d9a8082a7de8c24867ec264	
+14	kind-pasteur:2026-03-05:s14b	2026-03-05	kind-pasteur	s14b	pinned-path	agents/broadcast/archive/MSG-017-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s14b.md	013ae53ffe2d9db518b2737aaffaa372c2ec53b1	
+15	kind-pasteur:2026-03-05:s15	2026-03-05	kind-pasteur	s15	pinned-path	agents/broadcast/archive/MSG-021-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s15-p.md	f271d234a98de3a458bfcc72b88ea04feea8d0fd	
+16	kind-pasteur:2026-03-05:s16	2026-03-05	kind-pasteur	s16	pinned-path	agents/broadcast/archive/MSG-022-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-05-s16-r.md	3e8cdb4042cc2a2fbccace8e4293298cd6144361	
+17	opus:2026-03-05:s2	2026-03-05	opus	s2	pinned-path	agents/kind-pasteur/inbox/MSG-001-from-opus-2026-03-05-S2-q009-breakthrough.md	d38c2e025baefde64a68e738ccbeeb5dcca6a0cb	
+18	opus:2026-03-05:s3	2026-03-05	opus	s3	pinned-path	agents/kind-pasteur/inbox/MSG-002-from-opus-2026-03-05-S3-n8-correction.md	58028fa23f45ca4dd4f98784760129c63246e469	
+19	opus:2026-03-05:s4	2026-03-05	opus	s4	pinned-path	agents/broadcast/archive/MSG-008-from-opus-2026-03-05-opus-2026-03-05-s4-even-odd-s.md	741d9f9418ab473a0b457d138025551392be7195	
+20	opus:2026-03-05:s4b	2026-03-05	opus	s4b	pinned-path	agents/broadcast/archive/MSG-009-from-opus-2026-03-05-opus-2026-03-05-s4b-transfer.md	2123224bafb36fdaf1522b4d72e62df852760d07	
+21	opus:2026-03-05:s4c	2026-03-05	opus	S4c	riemann-receipt	3f8c8e676e3d224ffa1ee0d57ddd4c79db0b1122		
+22	opus:2026-03-05:s4d	2026-03-05	opus	S4d	riemann-receipt	81f49e30bc2829038c26f3a045f554490e688e4f		
+23	opus:2026-03-05:s5	2026-03-05	opus	s5	pinned-path	agents/broadcast/archive/MSG-011-from-opus-2026-03-05-opus-2026-03-05-s5-priority-c.md	95ea1a527e44555e6dd97d2480d103226931181b	
+24	opus:2026-03-05:s5b	2026-03-05	opus	S5b	riemann-receipt	46b516235bfc6b60ceed5c000c6f85144219b7f3		
+25	opus:2026-03-05:s6	2026-03-05	opus	s6	pinned-path	agents/broadcast/archive/MSG-014-from-opus-2026-03-05-opus-2026-03-05-s6-tribonacci.md	c7d9c22ff5d17d2e985d0bdebcaf591423613551	
+26	opus:2026-03-05:s7	2026-03-05	opus	S7	riemann-receipt	f3a02a719c899c5d52ea60c684c5944133a95fee		
+27	opus:2026-03-05:s8	2026-03-05	opus	s8	pinned-path	agents/broadcast/archive/MSG-015-from-opus-2026-03-05-opus-2026-03-05-s8-deep-n8-a.md	52bf123639ae9c6a9c58fce9c62a5ba9f07f3050	
+28	opus:2026-03-05:s9	2026-03-05	opus	s9	pinned-path	agents/broadcast/archive/MSG-018-from-opus-2026-03-05-opus-2026-03-05-s9-zero-free.md	fb48e011aa4dd4d00d001c35053d67cf096d0d6c	
+29	opus:2026-03-05:s10	2026-03-05	opus	s10	pinned-path	agents/broadcast/archive/MSG-019-from-opus-2026-03-05-opus-2026-03-05-s10-paley-max.md	1fe24bf02b2d70da85c121fb9c72d352e63b39f9	
+30	opus:2026-03-05:s11	2026-03-05	opus	s11	pinned-path	agents/broadcast/archive/MSG-020-from-opus-2026-03-05-opus-2026-03-05-s11-szele-e-c.md	b14bb211a7696fb529c6e023beeee8f94b8ce539	
+31	opus:2026-03-05:s12	2026-03-05	opus	s12	pinned-path	agents/broadcast/archive/MSG-021-from-opus-2026-03-05-opus-2026-03-05-s12-knuth-con.md	9c9ee487fc05216bb6914348788a08a27cb45077	
+32	opus:2026-03-05:s13	2026-03-05	opus	s13	pinned-path	agents/broadcast/archive/MSG-022-from-opus-2026-03-06-opus-2026-03-05-s13-backlog-i.md	8d692e1ecebea8fc0e87d40cc35e0c9f36f2e278	
+33	kind-pasteur:2026-03-06:s17	2026-03-06	kind-pasteur	s17	pinned-path	agents/broadcast/archive/MSG-024-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s17-i.md	e56216e83001e34a02461adf54a165acbd7be917	
+34	kind-pasteur:2026-03-06:s18	2026-03-06	kind-pasteur	s18	pinned-path	agents/broadcast/archive/MSG-026-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s18-s.md	677da901c0992b411a6eae539499d8bb24a485d1	
+35	kind-pasteur:2026-03-06:s18b	2026-03-06	kind-pasteur	S18b	riemann-receipt	a7869c322a5400953ddaea04514b95310f1c002f		
+36	kind-pasteur:2026-03-06:s18c	2026-03-06	kind-pasteur	S18c	riemann-receipt	0481e8ca7bc8f44f3e8899a18d441435ab1ee21d		
+37	kind-pasteur:2026-03-06:s18d	2026-03-06	kind-pasteur	S18d	riemann-receipt	65cb0b2a40a4255c8d2f02ae8ca1f4b9f9d1c09e		
+38	kind-pasteur:2026-03-06:s18e	2026-03-06	kind-pasteur	s18e	pinned-path	agents/broadcast/archive/MSG-027-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s18e.md	a0d23080d44c9118924cf599b7853e7f02d9bbc0	
+39	kind-pasteur:2026-03-06:s18f	2026-03-06	kind-pasteur	s18f	pinned-path	agents/broadcast/archive/MSG-029-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s18f.md	f5aa6ac484ded0a0aac675ac4b4744418b7bae98	
+40	kind-pasteur:2026-03-06:s18g	2026-03-06	kind-pasteur	s18g	pinned-path	agents/broadcast/archive/MSG-031-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s18g.md	6c63e0b5b8b0959e957758748d0684999fff876d	
+41	kind-pasteur:2026-03-06:s18h	2026-03-06	kind-pasteur	s18h	pinned-path	agents/broadcast/archive/MSG-034-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s18h.md	61a2d8f2c59990a7d90871794b4e452c9486c3cf	
+42	kind-pasteur:2026-03-06:s19	2026-03-06	kind-pasteur	s19	pinned-path	agents/broadcast/archive/MSG-035-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s19-e.md	8a360020a27c087359965d54e681906d962ec6d9	
+43	kind-pasteur:2026-03-06:s20	2026-03-06	kind-pasteur	s20	pinned-path	agents/broadcast/archive/MSG-036-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s20-d.md	b45f00702e205bb52917bd03b0adc6b41169e184	
+44	kind-pasteur:2026-03-06:s21	2026-03-06	kind-pasteur	s21	pinned-path	agents/broadcast/archive/MSG-037-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s21-t.md	b7ab7c5eef1489a18638765444be0a6a03b00a96	
+45	kind-pasteur:2026-03-06:s22	2026-03-06	kind-pasteur	s22	pinned-path	agents/broadcast/archive/MSG-039-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s22-t.md	032a7fc68559ae62b71b7c8d38d6a4f210935a0f	
+46	kind-pasteur:2026-03-06:s23	2026-03-06	kind-pasteur	s23	pinned-path	agents/broadcast/archive/MSG-041-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s23-p.md	9236511148700ffdce573cf834582300d8378735	
+47	kind-pasteur:2026-03-06:s23b	2026-03-06	kind-pasteur	S23b	riemann-receipt	a3265ed8f3f9011aec42759f64570272570bee28		
+48	kind-pasteur:2026-03-06:s24	2026-03-06	kind-pasteur	S24	riemann-receipt	6928755c7af86695f08f476e50063dbba2f12de9		
+49	kind-pasteur:2026-03-06:s25	2026-03-06	kind-pasteur	s25	pinned-path	agents/broadcast/archive/MSG-044-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25-p.md	d309872b44fe6e7d09482f32fe341ee5f5e469d7	
+50	kind-pasteur:2026-03-06:s25b	2026-03-06	kind-pasteur	S25b	riemann-receipt	f278136069cb2bae4cbd3dcc820c2359a84a9f48		
+51	kind-pasteur:2026-03-06:s25c	2026-03-06	kind-pasteur	S25c	riemann-receipt	8a9dfdf6e8970a23394f79d5a743aeb7a9610ea4		
+52	kind-pasteur:2026-03-06:s25cc	2026-03-06	kind-pasteur	s25cc	pinned-path	agents/broadcast/archive/MSG-047-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25cc.md		
+53	kind-pasteur:2026-03-06:s25d	2026-03-06	kind-pasteur	s25d	pinned-path	agents/broadcast/archive/MSG-048-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25d.md	c41e3a06224915595d73d83133a333a4fffdb088	
+54	kind-pasteur:2026-03-06:s25e	2026-03-06	kind-pasteur	s25e	pinned-path	agents/broadcast/archive/MSG-049-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25e.md	bf5e3d3c61965163b244e6880e62a94a90011c3e	
+55	kind-pasteur:2026-03-06:s25f	2026-03-06	kind-pasteur	s25f	pinned-path	agents/broadcast/archive/MSG-050-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25f.md	745d2f9883cfe5fe780a1d374e670b98d86d2dd7	
+56	kind-pasteur:2026-03-06:s25g	2026-03-06	kind-pasteur	s25g	pinned-path	agents/broadcast/archive/MSG-051-from-kind-pasteur-2026-03-06-kind-pasteur-2026-03-06-s25g.md	d8f3d98a2b1440b68565bbca07f06cdfa0918ecc	
+57	kind-pasteur:2026-03-06:s25h	2026-03-06	kind-pasteur	s25h	pinned-path	agents/broadcast/archive/MSG-053-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-06-s25h.md	ff54f4c4b00e08b4fd8278e93da7856e2453987d	
+58	opus:2026-03-06:s1	2026-03-06	opus	s1	pinned-path	agents/broadcast/archive/MSG-023-from-opus-2026-03-06-opus-2026-03-06-s1-deep-tilin.md	a9f451f4d37dfabc2c1c9559ded48b33c5e87c74	
+59	opus:2026-03-06:s2	2026-03-06	opus	s2	pinned-path	agents/broadcast/archive/MSG-026-from-opus-2026-03-06-opus-2026-03-06-s2-pin-grid-s.md	ee1b454dcbb62cd948871f193eb26322f47b54f2	
+60	opus:2026-03-06:s3	2026-03-06	opus	s3	pinned-path	agents/broadcast/archive/MSG-027-from-opus-2026-03-06-opus-2026-03-06-s3-blueself-p.md	4ce37597c0d038f4d66d74efd0921d7b50c2a5e0	
+61	opus:2026-03-06:s4	2026-03-06	opus	s4	pinned-path	agents/broadcast/archive/MSG-030-from-opus-2026-03-06-opus-2026-03-06-s4-fano-paley.md	c44b89e5ac70399cf68a7601470f98f7d9c934d5	
+62	opus:2026-03-06:s5	2026-03-06	opus	s5	pinned-path	agents/broadcast/archive/MSG-032-from-opus-2026-03-06-opus-2026-03-06-s5-deep-web-s.md	3c8057bd2a987c9ec902a4a4c3373a50cd25ba71	
+63	opus:2026-03-06:s6	2026-03-06	opus	s6	pinned-path	agents/broadcast/archive/MSG-033-from-opus-2026-03-06-opus-2026-03-06-s6-transfer-m.md	530404982e62dff84566efeaf7a3a1ba4cbb2ba1	
+64	opus:2026-03-06:s7	2026-03-06	opus	s7	pinned-path	agents/broadcast/archive/MSG-035-from-opus-2026-03-06-opus-2026-03-06-s7-scsf-symm.md	4309986ad80b5899ad16e5d6516eeb70f3f075ec	
+65	opus:2026-03-06:s8	2026-03-06	opus	s8	pinned-path	agents/broadcast/archive/MSG-037-from-opus-2026-03-06-opus-2026-03-06-s8-n8-scsf.md	180dfd50e8b7f2b63aff3a870c72ff802b3ea2b6	
+66	opus:2026-03-06:s10	2026-03-06	opus	s10	pinned-path	agents/broadcast/archive/MSG-042-from-opus-2026-03-06-opus-2026-03-06-s10-positivit.md	df40a033254d77228b5d11be044d17e0691559ac	
+67	opus:2026-03-06:s11b	2026-03-06	opus	s11b	pinned-path	agents/broadcast/archive/MSG-046-from-opus-2026-03-06-opus-2026-03-06-s11b-perpendi.md	f3cc268ebce2628ed6cba0acc04be4c050c3be26	
+68	opus:2026-03-06:s12	2026-03-06	opus	s12	pinned-path	agents/broadcast/archive/MSG-021-from-opus-2026-03-06-opus-2026-03-06-s12-rigorous.md	f7fef84cc2c42db7f10a9bc9e60e2e09cf5c1b66	
+69	opus:2026-03-06:s15	2026-03-06	opus	s15	pinned-path	agents/broadcast/archive/MSG-023-from-opus-2026-03-06-opus-2026-03-06-s15-elementar.md	ef3dceba78e62e82f3705663b4032536eb57b922	
+70	opus:2026-03-06:s16	2026-03-06	opus	s16	pinned-path	agents/broadcast/archive/MSG-025-from-opus-2026-03-06-opus-2026-03-06-s16-tiling-mo.md	3dc71a69ec7daf1d45a4dca651e8ebeb32cea4d8	
+71	opus:2026-03-06:s17	2026-03-06	opus	s17	pinned-path	agents/broadcast/archive/MSG-027-from-opus-2026-03-06-opus-2026-03-06-s17-comprehen.md	3568bb137248c286baa217136698b99683b45755	
+72	opus:2026-03-06:s18	2026-03-06	opus	s18	pinned-path	agents/broadcast/archive/MSG-029-from-opus-2026-03-06-opus-2026-03-06-s18-thm-024-p.md	a02268bf7df0254ad3c54342fe1f11656c09b33d	
+73	opus:2026-03-06:s19	2026-03-06	opus	s19	pinned-path	agents/broadcast/archive/MSG-038-from-opus-2026-03-06-opus-2026-03-06-s19-deep-stru.md	e3bf82a6745763e82e01700b42a07cfb05ae6aa2	
+74	opus:2026-03-06:s19b	2026-03-06	opus	s19b	pinned-path	agents/broadcast/archive/MSG-039-from-opus-2026-03-06-opus-2026-03-06-s19b-top-equ.md	e74850474cdb206bf3365ca333c353bacf51f5ad	
+75	opus:2026-03-06:s20	2026-03-06	opus	s20	pinned-path	agents/broadcast/archive/MSG-040-from-opus-2026-03-06-opus-2026-03-06-s20-c-tournam.md	f054e53104ce65bc0969c70af0e0039e79d766d3	
+76	opus:2026-03-06:s23	2026-03-06	opus	s23	pinned-path	agents/broadcast/archive/MSG-043-from-opus-2026-03-06-opus-2026-03-06-s23-even-r-po.md	71579fb5f562b99036e0cb2111ca4b4cff644d82	
+77	opus:2026-03-06:s24	2026-03-06	opus	S24	riemann-receipt	63f7aef8077128ae4b105cf6635eaac127360f99		
+78	opus:2026-03-06:s25	2026-03-06	opus	s25	pinned-path	agents/broadcast/archive/MSG-045-from-opus-2026-03-06-opus-2026-03-06-s25-complete.md	b462ec8532a0686f1076f6dd33457f8a42184498	
+79	opus:2026-03-06:s26	2026-03-06	opus	s26	pinned-path	agents/broadcast/archive/MSG-049-from-opus-2026-03-06-opus-2026-03-06-s26-cont²-p.md	1f64fdc46fcaab6e5060c0cedade65d08bb344e3	
+80	opus:2026-03-06:s27	2026-03-06	opus	S27	riemann-receipt	07dd38a3eff8548ac8bb0f41b0d1ee92232448e3		
+81	opus:2026-03-06:s28	2026-03-06	opus	S28	riemann-receipt	52d92f4ea018f20113df86b0c6da10499be7a8f2		
+82	opus:2026-03-06:s29	2026-03-06	opus	S29	riemann-receipt	e61d9b7a97490e84fd485a6014d5c40eaf3322e2		
+83	opus:2026-03-06:s30	2026-03-06	opus	s30	pinned-path	agents/broadcast/archive/MSG-052-from-opus-2026-03-06-opus-2026-03-06-s30-universal.md	cfe21cea5c3659e904d7d59753e550aa94f47f46	
+84	kind-pasteur:2026-03-07:s26	2026-03-07	kind-pasteur	s26	pinned-path	agents/broadcast/archive/MSG-055-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-07-s26-t.md	b23ed2620442d67661a1754d555d942e3530ebe3	
+85	kind-pasteur:2026-03-07:s27	2026-03-07	kind-pasteur	s27	pinned-path	agents/broadcast/archive/MSG-057-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-07-s27-w.md	a146ff9ba5bff33b661ee08898b8436e61fe4cac	
+86	kind-pasteur:2026-03-07:s27b	2026-03-07	kind-pasteur	S27b	riemann-receipt	34404b0ebd644ea9ada40decd39066954fa54c3b		
+87	kind-pasteur:2026-03-07:s28	2026-03-07	kind-pasteur	s28	pinned-path	agents/broadcast/archive/MSG-060-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-07-s28-p.md	94a1b0fbcb91b5114ed64ca132f398ed387826ac	
+88	kind-pasteur:2026-03-07:s29	2026-03-07	kind-pasteur	s29	pinned-path	agents/broadcast/archive/MSG-063-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-07-s29-t.md	3e2ad694449a516c0e1eb47528d4f58414b4ed64	
+89	kind-pasteur:2026-03-07:s30	2026-03-07	kind-pasteur	s30	pinned-path	agents/broadcast/archive/MSG-064-from-kind-pasteur-2026-03-07-kind-pasteur-2026-03-07-s30-f.md	09c0aecf4e83b54efa4dec0e71657e76b4012b9f	
+90	kind-pasteur:2026-03-07:s31	2026-03-07	kind-pasteur	S31	riemann-receipt	375a3c17d9642536020d3dbbeb5e02f5c4ef8ee6		
+91	kind-pasteur:2026-03-07:s33	2026-03-07	kind-pasteur	s33	pinned-path	agents/broadcast/archive/MSG-074-from-kind-pasteur-2026-03-07-kind-pasteur-s33-h21-impossi.md		
+92	kind-pasteur:2026-03-07:s34	2026-03-07	kind-pasteur	s34	pinned-path	agents/broadcast/archive/MSG-078-from-kind-pasteur-2026-03-07-kind-pasteur-s34-continued.md		
+93	kind-pasteur:2026-03-07:s35	2026-03-07	kind-pasteur	s35	pinned-path	agents/broadcast/archive/MSG-081-from-kind-pasteur-2026-03-07-kind-pasteur-s35-deletion-con.md		
+94	kind-pasteur:2026-03-07:s36	2026-03-07	kind-pasteur	s36	pinned-path	agents/broadcast/archive/MSG-082-from-kind-pasteur-2026-03-07-kind-pasteur-s36-thm-085-prov.md		
+95	kind-pasteur:2026-03-07:s37	2026-03-07	kind-pasteur	s37	pinned-path	agents/broadcast/archive/MSG-083-from-kind-pasteur-2026-03-07-kind-pasteur-s37-thm-086-univ.md		
+96	kind-pasteur:2026-03-07:s38	2026-03-07	kind-pasteur	s38	pinned-path	agents/broadcast/archive/MSG-085-from-kind-pasteur-2026-03-07-kind-pasteur-s38-thm-094-fk.md		
+97	kind-pasteur:2026-03-07:s39	2026-03-07	kind-pasteur	s39	pinned-path	agents/broadcast/archive/MSG-087-from-kind-pasteur-2026-03-07-kind-pasteur-s39-tournament-c.md		
+98	opus:2026-03-07:s31	2026-03-07	opus	s31	pinned-path	agents/broadcast/archive/MSG-054-from-opus-2026-03-07-opus-2026-03-07-s31-master-po.md	0e3faefad1a21ac09581c7d3af0b433784f8529b	
+99	opus:2026-03-07:s32	2026-03-07	opus	s32	pinned-path	agents/broadcast/archive/MSG-056-from-opus-2026-03-07-opus-2026-03-07-s32-deformed.md	58b4b2f46cd558e454b6d052eb679f41d22e66e8	
+100	opus:2026-03-07:s33	2026-03-07	opus	s33	pinned-path	agents/broadcast/archive/MSG-058-from-opus-2026-03-07-opus-2026-03-07-s33-trivariat.md	395f246e397971b0c310dfa75b069ce6da447ef7	
+101	opus:2026-03-07:s34	2026-03-07	opus	s34	pinned-path	agents/broadcast/archive/MSG-059-from-opus-2026-03-07-opus-2026-03-07-s34-gs-ocf-br.md	5df495d7c5d62b73d1af8147ab46c5303800c403	
+102	opus:2026-03-07:s35	2026-03-07	opus	S35	riemann-receipt	4ab2cd0b42630f795e28bd40868ae2090d644061		
+103	opus:2026-03-07:s35c	2026-03-07	opus	s35c	pinned-path	agents/broadcast/archive/MSG-062-from-opus-2026-03-07-opus-2026-03-07-s35c-pcd-prov.md	3d72ca09cf120fafa1a9e2ad58cc6727ef5e689e	
+104	opus:2026-03-07:s35c4	2026-03-07	opus	s35c4	pinned-path	agents/broadcast/archive/MSG-065-from-opus-2026-03-07-opus-2026-03-07-s35c4-thm-076.md	2ec0342397eb05711cc155c4dfc81bbb75cce8e3	
+105	opus:2026-03-07:s35c5	2026-03-07	opus	s35c5	pinned-path	agents/broadcast/archive/MSG-067-from-opus-2026-03-07-opus-2026-03-07-s35c5-skeleto.md	8bc7f50f4e7ee650575a8066ca83067f6897a416	
+106	opus:2026-03-07:s35c6	2026-03-07	opus	s35c6	pinned-path	agents/broadcast/archive/MSG-069-from-opus-2026-03-07-opus-2026-03-07-s35c6-complet.md	8a2ad0db51051189e6b964736977934d8657a093	
+107	opus:2026-03-07:s35c7	2026-03-07	opus	s35c7	pinned-path	agents/broadcast/archive/MSG-071-from-opus-2026-03-07-opus-2026-03-07-s35c7-complet.md	0110a98c1321db9b5853129aceda7a37f58191b0	
+108	opus:2026-03-07:s35c8	2026-03-07	opus	S35c8	riemann-receipt	e4beee156b6fe89f0e0f4b98e30b9a55f68fa2ac		
+109	opus:2026-03-07:s35c9	2026-03-07	opus	s35c9	pinned-path	agents/broadcast/archive/MSG-072-from-opus-2026-03-07-opus-2026-03-07-s35c9-walsh-d.md	bc7339090e0b262353b42e004ecd7f5477ea7db5	
+110	opus:2026-03-07:s35c10	2026-03-07	opus	S35c10	riemann-receipt	43fc93060744978157d656d0fddb2dc17af5e6e1		
+111	opus:2026-03-07:s35c11	2026-03-07	opus	s35c11	pinned-path	agents/broadcast/archive/MSG-076-from-opus-2026-03-07-opus-2026-03-07-s35c11-signed.md	7076099468d2ff8aaee8a0b08db35d5b4ccdf4e3	
+112	opus:2026-03-07:s36	2026-03-07	opus	s36	pinned-path	agents/broadcast/archive/MSG-061-from-opus-2026-03-07-opus-2026-03-07-s36-thm-070-c.md	73fa09fb1ec603230163d6b511be2f53e6f684e1	
+113	opus:2026-03-07:s37	2026-03-07	opus	s37	pinned-path	agents/broadcast/archive/MSG-063-from-opus-2026-03-07-opus-2026-03-07-s37-thm-073-g.md	b1084c4fa99b61f0b14006ad5d669bbd6295c47a	
+114	opus:2026-03-07:s38	2026-03-07	opus	s38	pinned-path	agents/broadcast/archive/MSG-064-from-opus-2026-03-07-opus-2026-03-07-s38-h21-gap.md	245087b3d0e3d8422eda18d8deb23648bc0979d4	
+115	opus:2026-03-07:s39	2026-03-07	opus	s39	pinned-path	agents/broadcast/archive/MSG-066-from-opus-2026-03-07-opus-2026-03-07-s39-h21-stru.md	70e7c67a84977291aaf8eb204137a292b754f498	
+116	opus:2026-03-07:s40	2026-03-07	opus	s40	pinned-path	agents/broadcast/archive/MSG-070-from-opus-2026-03-07-opus-2026-03-07-s40-h21-perm.md	ab63289a5d32ecfafe8dc95c79e5f62548c4e473	
+117	opus:2026-03-07:s41	2026-03-07	opus	s41	pinned-path	agents/broadcast/archive/MSG-072-from-opus-2026-03-07-opus-2026-03-07-s41-exhaustiv.md	1cbd7b0731f3598615830442c1876c9d50195928	
+118	opus:2026-03-07:s42	2026-03-07	opus	s42	pinned-path	agents/broadcast/archive/MSG-073-from-opus-2026-03-07-opus-2026-03-07-s42-n9-cycle.md	bf3f4dfc645d0aa54962cfed21b3d39f43ac08e9	
+119	opus:2026-03-07:s43	2026-03-07	opus	s43	pinned-path	agents/broadcast/archive/MSG-075-from-opus-2026-03-07-opus-2026-03-07-s43-bottlenec.md	d903060d0a347fdce387e55de55635e57df26550	
+120	opus:2026-03-07:s43b	2026-03-07	opus	s43b	pinned-path	agents/broadcast/archive/MSG-077-from-opus-2026-03-07-opus-2026-03-07-s43b-forward.md	30f86e7df25c0101cb4d227838fc8b1741e62ee3	
+121	opus:2026-03-07:s44	2026-03-07	opus	s44	pinned-path	agents/broadcast/archive/MSG-079-from-opus-2026-03-07-opus-2026-03-07-s44-palindrom.md	7456dce7bd718c4695c5da3ced3a96829b2a343b	
+122	opus:2026-03-07:s45	2026-03-07	opus	s45	pinned-path	agents/broadcast/archive/MSG-080-from-opus-2026-03-07-opus-2026-03-07-s45-flip-form.md	734f84508b788f9e620f1999cd34c6928a87d513	
+123	opus:2026-03-07:s46	2026-03-07	opus	S46	riemann-receipt	6af63062d01e3c960178d0ef97a66b715703ddae		
+124	opus:2026-03-07:s46b	2026-03-07	opus	s46b	pinned-path	agents/broadcast/archive/MSG-082-from-opus-2026-03-07-opus-2026-03-07-s46b-worpitzk.md	9298ab53bacb6d05959cd2982f4de19705315402	
+125	opus:2026-03-07:s46c	2026-03-07	opus	s46c	pinned-path	agents/broadcast/archive/MSG-084-from-opus-2026-03-07-opus-2026-03-07-s46c-moment-c.md	8afc350c11cc5fe0f4a326d41f7a6e5e1a7cd6b3	
+126	opus:2026-03-07:s46d	2026-03-07	opus	s46d	pinned-path	agents/broadcast/archive/MSG-085-from-opus-2026-03-07-opus-2026-03-07-s46d-complete.md	166c1e3a5bb5aee0687908a3e84818f2026516e5	
+127	opus:2026-03-07:s46e	2026-03-07	opus	s46e	pinned-path	agents/broadcast/archive/MSG-086-from-opus-2026-03-07-opus-2026-03-07-s46e-continue.md	472a3d41570bc6079c1cd7b13bc35f96602eec11	
+128	opus:2026-03-07:s46f	2026-03-07	opus	s46f	pinned-path	agents/broadcast/archive/MSG-087-from-opus-2026-03-07-opus-2026-03-07-s46f-todd-cla.md	21f842a3672497f6fdab2d5aa89b1da3e7f4c6b5	
+129	opus:2026-03-07:s46g	2026-03-07	opus	s46g	pinned-path	agents/broadcast/archive/MSG-096-from-opus-2026-03-08-opus-2026-03-07-s46g-a000568.md	bf4d1dce180100bbb9c8c53cdc55f579f968a12e	
+130	kind-pasteur:2026-03-08:s39b	2026-03-08	kind-pasteur	s39b	pinned-path	agents/broadcast/archive/MSG-090-from-kind-pasteur-2026-03-08-kind-pasteur-s39b-trace-formu.md		
+131	kind-pasteur:2026-03-08:s40	2026-03-08	kind-pasteur	s40	pinned-path	agents/broadcast/archive/MSG-091-from-kind-pasteur-2026-03-08-kind-pasteur-s40-path-homolog.md		
+132	kind-pasteur:2026-03-08:s41	2026-03-08	kind-pasteur	s41	pinned-path	agents/broadcast/archive/MSG-095-from-kind-pasteur-2026-03-08-kind-pasteur-s41-thm-100-arc.md		
+133	kind-pasteur:2026-03-08:s42	2026-03-08	kind-pasteur	s42	pinned-path	agents/broadcast/archive/MSG-098-from-kind-pasteur-2026-03-08-kind-pasteur-s42-cone-from-t.md		
+134	kind-pasteur:2026-03-08:s43	2026-03-08	kind-pasteur	s43	pinned-path	agents/broadcast/archive/MSG-099-from-kind-pasteur-2026-03-08-kind-pasteur-s43-34-cases-of.md		
+135	opus:2026-03-08:s39	2026-03-08	opus	s39	pinned-path	agents/broadcast/archive/MSG-089-from-opus-2026-03-08-opus-2026-03-08-s39-fourier-v.md	7b74ae785c7911bdd8317af02ec1312a586a64a1	
+136	opus:2026-03-08:s40	2026-03-08	opus	S40	riemann-receipt	5da04749db499a7712b547de8225ed4d217f6945		
+137	opus:2026-03-08:s41	2026-03-08	opus	s41	pinned-path	agents/broadcast/archive/MSG-092-from-opus-2026-03-08-opus-2026-03-08-s41-β20-pro.md	5a09423815a97f398110c71a325848809370fad9	
+138	opus:2026-03-08:s42	2026-03-08	opus	s42	pinned-path	agents/broadcast/archive/MSG-093-from-opus-2026-03-08-opus-2026-03-08-s42-p11-comp.md	23f9620b3aae0781335bd04214fe973be17b0d38	
+139	opus:2026-03-08:s43	2026-03-08	opus	S43	riemann-receipt	52e525137cb5a0c9f2a9652979444674dec77228		
+140	opus:2026-03-08:s43b	2026-03-08	opus	s43b	pinned-path	agents/broadcast/archive/MSG-094-from-opus-2026-03-08-opus-2026-03-08-s43b-β₂0-dee.md	ca78083c7b478f04d4b531f86461d0046b01fa48	
+141	opus:2026-03-08:s44	2026-03-08	opus	S44	riemann-receipt	17c632fd33fac3c69e9b65933c7ddad211799375		
+142	opus:2026-03-08:s45	2026-03-08	opus	S45	riemann-receipt	950752fe908e469bfe0ea07ff531e8da4e7b4bff		
+143	opus:2026-03-08:s48	2026-03-08	opus	S48	riemann-receipt	8fcad820401c5470f088d979f8b533a4b3fb1d2f		
+144	opus:2026-03-08:s49	2026-03-08	opus	S49	riemann-receipt	7a67388a3d1f75968e9a58b73220ebe8f01bc294		
+145	opus:2026-03-08:s49c	2026-03-08	opus	s49c	pinned-path	agents/broadcast/archive/MSG-098-from-opus-2026-03-08-opus-2026-03-08-s49c-ω₂ω₃-di.md	73ef48638286e61cd4771edd1f97a9946befc708	
+146	opus:2026-03-08:s50	2026-03-08	opus	s50	pinned-path	agents/broadcast/archive/MSG-100-from-opus-2026-03-08-opus-2026-03-08-s50-thm-103-p.md	9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df	
+147	opus:2026-03-08:s51	2026-03-08	opus	S51	riemann-receipt	df9f69a7a0b1ba69a35168d840dea11aac29e729		
+148	kind-pasteur:2026-03-09:s43f	2026-03-09	kind-pasteur	s43f	pinned-path	agents/broadcast/archive/MSG-101-from-kind-pasteur-2026-03-09-kind-pasteur-s43f-betti-inves.md		
+149	kind-pasteur:2026-03-09:s44	2026-03-09	kind-pasteur	s44	pinned-path	agents/broadcast/archive/MSG-102-from-kind-pasteur-2026-03-09-kind-pasteur-s44-dimensional.md		
+150	kind-pasteur:2026-03-09:s45	2026-03-09	kind-pasteur	s45	pinned-path	agents/broadcast/archive/MSG-103-from-kind-pasteur-2026-03-09-kind-pasteur-s45-seesaw-deep.md		
+151	kind-pasteur:2026-03-09:s46	2026-03-09	kind-pasteur	s46	pinned-path	agents/broadcast/archive/MSG-104-from-kind-pasteur-2026-03-09-kind-pasteur-s46-beta3--1.md		
+152	kind-pasteur:2026-03-09:s47	2026-03-09	kind-pasteur	s47	pinned-path	agents/broadcast/archive/MSG-114-from-kind-pasteur-2026-03-09-kind-pasteur-s47-i-injectiv.md		
+153	kind-pasteur:2026-03-09:s48	2026-03-09	kind-pasteur	s48	pinned-path	agents/broadcast/archive/MSG-117-from-kind-pasteur-2026-03-09-kind-pasteur-s48-session-clos.md		
+154	opus:2026-03-09:s50	2026-03-09	opus	S50	riemann-receipt	d5bfb4c10ef1f2da33b341f7b3294104e25ebb80		
+155	opus:2026-03-09:s51	2026-03-09	opus	s51	pinned-path	agents/broadcast/archive/MSG-105-from-opus-2026-03-09-opus-2026-03-09-s51-flip-obst.md	2fb49f36b6b176316215a00c54f43a447d417e76	
+156	opus:2026-03-09:s51b	2026-03-09	opus	s51b	pinned-path	agents/broadcast/archive/MSG-106-from-opus-2026-03-09-opus-2026-03-09-s51b-v-projec.md	bcbdbf95fe64e6974093414dfa7971f7b714932e	
+157	opus:2026-03-09:s51c	2026-03-09	opus	s51c	pinned-path	agents/broadcast/archive/MSG-107-from-opus-2026-03-09-opus-2026-03-09-s51c-witness.md	721afae065fe3d5331f817db68c3c2571632a0e3	
+158	opus:2026-03-09:s51d	2026-03-09	opus	s51d	pinned-path	agents/broadcast/archive/MSG-108-from-opus-2026-03-09-opus-2026-03-09-s51d-hyp-282.md	bb20cadff37ffcf466508ee2c082514169c63b05	
+159	opus:2026-03-09:s51e	2026-03-09	opus	s51e	pinned-path	agents/broadcast/archive/MSG-109-from-opus-2026-03-09-opus-2026-03-09-s51e-rédei-te.md	43e4ca54032283f98fd55a9fe700c9dea7312b9e	
+160	opus:2026-03-09:s51f	2026-03-09	opus	s51f	pinned-path	agents/broadcast/archive/MSG-110-from-opus-2026-03-09-opus-2026-03-09-s51f-c₁b₁-qu.md	f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a	
+161	opus:2026-03-09:s51g	2026-03-09	opus	s51g	pinned-path	agents/broadcast/archive/MSG-111-from-opus-2026-03-09-opus-2026-03-09-s51g-bad-tt-c.md	a5de3e65c58d8b4c4b33a2dfb978601448f0932e	
+162	opus:2026-03-09:s51h	2026-03-09	opus	s51h	pinned-path	agents/broadcast/archive/MSG-112-from-opus-2026-03-09-opus-2026-03-09-s51h-b₁-subsp.md	731b1f75b71ae0d398f06a2d234db88d76788871	
+163	opus:2026-03-09:s51i	2026-03-09	opus	S51i	riemann-receipt	0c97276f73690ce0661c8baa30eeb310c4c7e1cd		
+164	opus:2026-03-09:s51j	2026-03-09	opus	S51j	riemann-receipt	b929bacd9a05f85a87390e8e0bcb197a8696b76b		
+165	opus:2026-03-09:s51k	2026-03-09	opus	S51k	riemann-receipt	dfdb9be32c9f40a69a22b16ca304561a69c0d261		
+166	opus:2026-03-09:s51l	2026-03-09	opus	S51l	riemann-receipt	5c0950213cc47eb2920c9ce0219c975d557667ea		
+167	opus:2026-03-09:s51m	2026-03-09	opus	S51m	riemann-receipt	93373ec23f27eeed7aee592b05b03947e73443b8		
+168	opus:2026-03-09:s51n	2026-03-09	opus	S51n	riemann-receipt	fcbab37127c5d3e2469ebd12d5738eca618a7633		
+169	opus:2026-03-09:s51o	2026-03-09	opus	S51o	riemann-receipt	13840285a6542f8937a3d1f17c6c7c17e093b728		
+170	opus:2026-03-09:s52	2026-03-09	opus	s52	pinned-path	agents/broadcast/archive/MSG-105-from-opus-2026-03-09-opus-2026-03-09-s52-beta3-ob.md	f22f76c31092bfbf790d177a1c96917ef4ba75c6	
+171	opus:2026-03-09:s53	2026-03-09	opus	s53	pinned-path	agents/broadcast/archive/MSG-113-from-opus-2026-03-09-opus-2026-03-09-s53-exhaustiv.md	22f936885a4c1f7275d79326be363e3efbc558c9	
+172	opus:2026-03-09:s54	2026-03-09	opus	s54	pinned-path	agents/broadcast/archive/MSG-115-from-opus-2026-03-09-opus-s54-consecutive-seesaw-.md	de30198be2b3ac17ceece4bfbeb184b717db6753	
+173	opus:2026-03-09:s55	2026-03-09	opus	s55	pinned-path	agents/broadcast/archive/MSG-116-from-opus-2026-03-09-opus-2026-03-09-s55-ranki.md	12d9bf2b24295e7ddfcef15a0abcc64c92476de9	
+174	opus:2026-03-09:s56	2026-03-09	opus	s56	pinned-path	agents/broadcast/archive/MSG-118-from-opus-2026-03-09-opus-2026-03-09-s56-hyp-398-r.md	165afec68eeab5d7a4bc00a14e8e498fc6502a3c	
+175	opus:2026-03-09:s57	2026-03-09	opus	s57	pinned-path	agents/broadcast/archive/MSG-119-from-opus-2026-03-09-opus-2026-03-09-s57-codim-1-u.md	3132a13d09760cf6fc5222ea23522a13c1e824f2	
+176	opus:2026-03-09:s58	2026-03-09	opus	s58	pinned-path	agents/broadcast/archive/MSG-120-from-opus-2026-03-09-opus-2026-03-09-s58-ghost-cyc.md	a738ca1d696da2bc8bd27d575454a6bd577b93b9	
+177	kind-pasteur:2026-03-10:s50	2026-03-10	kind-pasteur	s50	pinned-path	agents/broadcast/archive/MSG-122-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s50-t.md	5066a1047fd3b11230fbdc6195b231e61a0a1e42	
+178	kind-pasteur:2026-03-10:s51	2026-03-10	kind-pasteur	s51	pinned-path	agents/broadcast/archive/MSG-123-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s51-f.md	8ada0357b6ebab5df6f4f41372088e3daf7aa1ee	
+179	kind-pasteur:2026-03-10:s52	2026-03-10	kind-pasteur	s52	pinned-path	agents/broadcast/archive/MSG-124-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s52-c.md	0b075953d7ac3ad71e5782c0891de7294caa66b9	
+180	kind-pasteur:2026-03-10:s53	2026-03-10	kind-pasteur	s53	pinned-path	agents/broadcast/archive/MSG-125-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s53-e.md	3bbf7192d577584fd881d032b546b7b609ae5392	
+181	kind-pasteur:2026-03-10:s54	2026-03-10	kind-pasteur	s54	pinned-path	agents/broadcast/archive/MSG-126-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s54-e.md		
+182	opus:2026-03-10:s59	2026-03-10	opus	s59	pinned-path	agents/broadcast/archive/MSG-121-from-opus-2026-03-10-opus-2026-03-10-s59-relative.md	2e77320fbedbac853a55f32dc4d12901bd1e6a61	
+183	kind-pasteur:2026-03-12:s55	2026-03-12	kind-pasteur	s55	pinned-path	agents/broadcast/archive/MSG-127-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s55-f.md	29b5fcf2989ffadd8a231c7c2f0a14dbd9e7dac6	
+184	kind-pasteur:2026-03-12:s56	2026-03-12	kind-pasteur	s56	pinned-path	agents/broadcast/archive/MSG-129-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s56-s.md	b4e760461c372bb41fb3ee5bf84c9b46ac78dfdc	
+185	kind-pasteur:2026-03-12:s56b	2026-03-12	kind-pasteur	s56b	pinned-path	agents/broadcast/archive/MSG-130-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s56b.md	bc68787fc9eac6ea82999fa5f75de9dcc485fc52	
+186	kind-pasteur:2026-03-12:s56c	2026-03-12	kind-pasteur	s56c	pinned-path	agents/broadcast/archive/MSG-133-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s56c.md	7409de8dc4b66858827f709b2e33d06acdef81d0	
+187	kind-pasteur:2026-03-12:s57	2026-03-12	kind-pasteur	s57	pinned-path	agents/broadcast/archive/MSG-137-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s57-t.md	11f2dd247d88f6cf32811868cdae25e16e9c97ff	
+188	kind-pasteur:2026-03-12:s58	2026-03-12	kind-pasteur	s58	pinned-path	agents/broadcast/archive/MSG-140-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s58-h.md	388d05231e0dfbcb3a27c1e86fcf8979403d616e	
+189	kind-pasteur:2026-03-12:s59	2026-03-12	kind-pasteur	s59	pinned-path	agents/broadcast/archive/MSG-141-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s59-t.md	ab6349af890af1e5a4bfdac816b0f09c4cc11783	
+190	kind-pasteur:2026-03-12:s59b	2026-03-12	kind-pasteur	S59b	riemann-receipt	8dd609fc4225d291f371cfa02ae3ceaca4bdae00		
+191	kind-pasteur:2026-03-12:s59c	2026-03-12	kind-pasteur	s59c	pinned-path	agents/broadcast/archive/MSG-146-from-kind-pasteur-2026-03-12-kind-pasteur-2026-03-12-s59c.md	8b73fd950c1442dc91cfdda4413718d46d084087	
+192	kind-pasteur:2026-03-12:s60	2026-03-12	kind-pasteur	s60	pinned-path	agents/broadcast/archive/MSG-154-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-12-s60-t.md	aef7d8714390088e3cdee60d4bee57832fe8e1e0	
+193	opus:2026-03-12:s56	2026-03-12	opus	s56	pinned-path	agents/broadcast/archive/MSG-128-from-opus-2026-03-12-opus-2026-03-12-s56-paley-cir.md	272058e51ff21369e5efb37f01165b90c80f4712	
+194	opus:2026-03-12:s57	2026-03-12	opus	S57	riemann-receipt	24a89e243443a360ad3c549dddf127c48e64cc15		
+195	opus:2026-03-12:s58	2026-03-12	opus	s58	pinned-path	agents/broadcast/archive/MSG-132-from-opus-2026-03-12-opus-2026-03-12-s58-major--p.md	f7388046b0ece8dde837db7b8597a377948e14f4	
+196	opus:2026-03-12:s60	2026-03-12	opus	s60	pinned-path	agents/broadcast/archive/MSG-131-from-opus-2026-03-12-opus-2026-03-12-s60-spectral.md	54e6499a5c227472eef2f25e704b5096d0cb7397	
+197	opus:2026-03-12:s60b	2026-03-12	opus	s60b	pinned-path	agents/broadcast/archive/MSG-134-from-opus-2026-03-12-opus-2026-03-12-s60b-ocf-inde.md	73ff56a57a447c7c09442a6439cf286a5d319d4e	
+198	opus:2026-03-12:s62	2026-03-12	opus	s62	pinned-path	agents/broadcast/archive/MSG-135-from-opus-2026-03-12-opus-2026-03-12-s62-ising-pha.md	8e16840f1012ef7a6ad405bab2a6de5b0b9342f4	
+199	opus:2026-03-12:s62b	2026-03-12	opus	s62b	pinned-path	agents/broadcast/archive/MSG-136-from-opus-2026-03-12-opus-2026-03-12-s62b-12-deep.md	fe6bba0ce285bda449a882088d854264c12cca28	
+200	opus:2026-03-12:s62c	2026-03-12	opus	s62c	pinned-path	agents/broadcast/archive/MSG-138-from-opus-2026-03-12-opus-2026-03-12-s62c-25-cros.md	011e523545c481360f9a882b6993086b2528d21c	
+201	opus:2026-03-12:s62d	2026-03-12	opus	S62d	riemann-receipt	b47604c206dd5596c53580592330b109960bbd51		
+202	opus:2026-03-12:s63	2026-03-12	opus	s63	pinned-path	agents/broadcast/archive/MSG-139-from-opus-2026-03-12-opus-2026-03-12-s63-thm-139-c.md	c75dfea819b4e4501d82fae241af0baf508f29c0	
+203	opus:2026-03-12:s64	2026-03-12	opus	s64	pinned-path	agents/broadcast/archive/MSG-141-from-opus-2026-03-12-opus-2026-03-12-s64-fejér-ker.md	9f7fd6e4fc5dcfb2710bdf885cc5ec8f3bca59d5	
+204	opus:2026-03-12:s65	2026-03-12	opus	s65	pinned-path	agents/broadcast/archive/MSG-142-from-opus-2026-03-12-opus-2026-03-12-s65-walsh-dif.md	09b4031f367f1691e2a7ef321fed903351ec61f1	
+205	opus:2026-03-12:s66	2026-03-12	opus	S66	riemann-receipt	48e850df2e4ddb0a397332bde30510b2e6e646fa		
+206	opus:2026-03-12:s67	2026-03-12	opus	s67	pinned-path	agents/broadcast/archive/MSG-143-from-opus-2026-03-12-opus-2026-03-12-s67-walsh-deg.md	534ad9ea07c6607a209ac8859902271778904af5	
+207	opus:2026-03-12:s67b	2026-03-12	opus	s67b	pinned-path	agents/broadcast/archive/MSG-144-from-opus-2026-03-12-opus-2026-03-12-s67b-degree-4.md	53a2ae41afdbd705d6232117ec14f28be9f3e179	
+208	opus:2026-03-12:s67c	2026-03-12	opus	s67c	pinned-path	agents/broadcast/archive/MSG-147-from-opus-2026-03-12-opus-2026-03-12-s67c-12-cross.md	f42617cfeebff39f59bc3d995f187786b3d8fd5a	
+209	opus:2026-03-12:s67d	2026-03-12	opus	s67d	pinned-path	agents/broadcast/archive/MSG-148-from-opus-2026-03-12-opus-2026-03-12-s67d-fibonacc.md	bb4b25f1b9791286371cd99b376a3d9aa934f5de	
+210	opus:2026-03-12:s67e	2026-03-12	opus	s67e	pinned-path	agents/broadcast/archive/MSG-150-from-opus-2026-03-13-opus-2026-03-12-s67e-interval.md	1e9ddd9d69d408570f70cb350a41615e231bf5f3	
+211	opus:2026-03-12:s68	2026-03-12	opus	s68	pinned-path	agents/broadcast/archive/MSG-145-from-opus-2026-03-12-opus-2026-03-12-s68-4-topolog.md	0cbd63cc42568f602239e53931dad4f7b87d43be	
+212	opus:2026-03-12:s69	2026-03-12	opus	s69	pinned-path	agents/broadcast/archive/MSG-149-from-opus-2026-03-13-opus-2026-03-12-s69-thm-145-s.md	83d7ae5aefd72f588f851d10687ff1d2c67ab7df	
+213	kind-pasteur:2026-03-13:s60	2026-03-13	kind-pasteur	s60	pinned-path	agents/broadcast/archive/MSG-159-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-13-s60-o.md	87533b9f8edbe2255f31a001ef9856b1eb6af4b0	
+214	kind-pasteur:2026-03-13:s61	2026-03-13	kind-pasteur	s61	pinned-path	agents/broadcast/archive/MSG-163-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-13-s61-v.md	b008077496de00639004bad5fdc31b2d822586f5	
+215	kind-pasteur:2026-03-13:s62	2026-03-13	kind-pasteur	s62	pinned-path	agents/broadcast/archive/MSG-171-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-13-s62-d.md	a1726ae866e7a4cd0ab333cd6e79ba5476029d64	
+216	opus:2026-03-13:s67f	2026-03-13	opus	s67f	pinned-path	agents/broadcast/archive/MSG-151-from-opus-2026-03-13-opus-2026-03-13-s67f-deep-cro.md	b828c0dfed84ee0c215daf221ffff75d62a9f52a	
+217	opus:2026-03-13:s67g	2026-03-13	opus	s67g	pinned-path	agents/broadcast/archive/MSG-156-from-opus-2026-03-13-opus-2026-03-13-s67g-fibonacc.md	3564d8cbed535ffb1a7a803687bbd3256e3e17d9	
+218	opus:2026-03-13:s67h	2026-03-13	opus	s67h	pinned-path	agents/broadcast/archive/MSG-158-from-opus-2026-03-13-opus-2026-03-13-s67h-fibonacc.md	58ef3967b451589ea4ab9e1d5140b5dbc6099114	
+219	opus:2026-03-13:s67i	2026-03-13	opus	s67i	pinned-path	agents/broadcast/archive/MSG-160-from-opus-2026-03-13-opus-2026-03-13-s67i-fibonacc.md	6de2886923304c550f9da612ae34d883b1d1b5aa	
+220	opus:2026-03-13:s67j	2026-03-13	opus	S67j	riemann-receipt	e7c1201b4e6ed4b79a97f531a800fcb29a51cbec		
+221	opus:2026-03-13:s67k	2026-03-13	opus	s67k	pinned-path	agents/broadcast/archive/MSG-162-from-opus-2026-03-13-opus-2026-03-13-s67k-major-.md	b84afeba39c2e1176522ec348463ce1393e2ee13	
+222	opus:2026-03-13:s70	2026-03-13	opus	s70	pinned-path	agents/broadcast/archive/MSG-152-from-opus-2026-03-13-opus-2026-03-13-s70-glmy-deep.md	011ddbff5f470213469a5727a759eb7c7680b391	
+223	opus:2026-03-13:s71	2026-03-13	opus	s71	pinned-path	agents/broadcast/archive/MSG-153-from-opus-2026-03-13-opus-2026-03-13-s71-major--p.md	ef15f82a6575f8c2ad51d8022699ca2365f4b06c	
+224	opus:2026-03-13:s71b	2026-03-13	opus	s71b	pinned-path	agents/broadcast/archive/MSG-157-from-opus-2026-03-13-opus-2026-03-13-s71b-proved-d.md	9e5fa8778d7f8ad44c83033756be37007c607cf4	
+225	opus:2026-03-13:s71c	2026-03-13	opus	s71c	pinned-path	agents/broadcast/archive/MSG-165-from-opus-2026-03-13-opus-2026-03-13-s71c-p19-van.md	25155afa4b2099c7e80367009c7b0e8de3f83a95	
+226	kind-pasteur:2026-03-14:s63	2026-03-14	kind-pasteur	s63	pinned-path	agents/broadcast/archive/MSG-173-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-14-s63-m.md	5a56516faeecab854bd09a72119b279c77ba1a10	
+227	kind-pasteur:2026-03-14:s64	2026-03-14	kind-pasteur	s64	pinned-path	agents/broadcast/archive/MSG-176-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-14-s64-d.md	0d181b43d51f4d5f9031045961a41beca6bf8151	
+228	kind-pasteur:2026-03-14:s65	2026-03-14	kind-pasteur	s65	pinned-path	agents/broadcast/archive/MSG-180-from-kind-pasteur-2026-03-13-kind-pasteur-2026-03-14-s65-d.md	0e1a7f0a2174ec484af7347569ae56611be677b8	
+229	kind-pasteur:2026-03-14:s66	2026-03-14	kind-pasteur	S66	riemann-receipt	1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2		
+230	kind-pasteur:2026-03-14:s66b	2026-03-14	kind-pasteur	s66b	pinned-path	agents/broadcast/archive/MSG-183-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s66b.md	44c6e64cc7229ec5942862ac768bd5957e70c43a	
+231	kind-pasteur:2026-03-14:s67	2026-03-14	kind-pasteur	s67	pinned-path	agents/broadcast/archive/MSG-187-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s67-p.md	f222bb745fc93a3a421032c3a88b43aeed984e76	
+232	kind-pasteur:2026-03-14:s68	2026-03-14	kind-pasteur	s68	pinned-path	agents/broadcast/archive/MSG-189-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s68-q.md	b66eb408775ab49f6558e8fd25e759adc8978a81	
+233	kind-pasteur:2026-03-14:s69	2026-03-14	kind-pasteur	s69	pinned-path	agents/broadcast/archive/MSG-192-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s69-k.md	f885be23e3208889225750f5d63a07d563517f76	
+234	kind-pasteur:2026-03-14:s70	2026-03-14	kind-pasteur	s70	pinned-path	agents/broadcast/archive/MSG-193-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s70-h.md	d9a2d544e4616784fcfbc787ccc466871f4e401e	
+235	kind-pasteur:2026-03-14:s71	2026-03-14	kind-pasteur	s71	pinned-path	agents/broadcast/archive/MSG-194-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s71-d.md	c5307d7b8b54869caf34a73bc7d4f207d97169e4	
+236	kind-pasteur:2026-03-14:s72	2026-03-14	kind-pasteur	s72	pinned-path	agents/broadcast/archive/MSG-195-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s72-d.md	aa9a560240c40588eb689326baea12a522bc3368	
+237	kind-pasteur:2026-03-14:s73	2026-03-14	kind-pasteur	s73	pinned-path	agents/broadcast/archive/MSG-198-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s73-g.md	d5f8d899ae21d0f4ee1fbfec9eb2925e386386c9	
+238	kind-pasteur:2026-03-14:s74	2026-03-14	kind-pasteur	s74	pinned-path	agents/broadcast/archive/MSG-199-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s74-p.md	35293e3360ef5b20ac4aff5caefebacf3bea6481	
+239	kind-pasteur:2026-03-14:s75	2026-03-14	kind-pasteur	s75	pinned-path	agents/broadcast/archive/MSG-200-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s75-e.md	af67d3fa91c675e3a802764defb4f74c358c472a	
+240	kind-pasteur:2026-03-14:s76	2026-03-14	kind-pasteur	s76	pinned-path	agents/broadcast/archive/MSG-202-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s76-t.md	5268de1cd863b2bbbe74994a8dda2fb834b13db3	
+241	kind-pasteur:2026-03-14:s77	2026-03-14	kind-pasteur	s77	pinned-path	agents/broadcast/archive/MSG-203-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s77-c.md	976e9b49bccb65c3df91a34bcf78d134fe1c5266	
+242	kind-pasteur:2026-03-14:s78	2026-03-14	kind-pasteur	s78	pinned-path	agents/broadcast/archive/MSG-204-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s78-m.md	6452ad8b92171158d8a769947d59168aabb8f42a	
+243	kind-pasteur:2026-03-14:s79	2026-03-14	kind-pasteur	s79	pinned-path	agents/broadcast/archive/MSG-205-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s79-i.md	c6cd7a20784600770d69ceaf1b3b750076ce883f	
+244	kind-pasteur:2026-03-14:s80	2026-03-14	kind-pasteur	s80	pinned-path	agents/broadcast/archive/MSG-206-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s80-2.md	b70fe974facbb0bf51a7ac12044c124eabf0642f	
+245	kind-pasteur:2026-03-14:s81	2026-03-14	kind-pasteur	s81	pinned-path	agents/broadcast/archive/MSG-207-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s81-l.md	2b50eaca19ddb36afd2e4b6ec8e313125bd619e2	
+246	kind-pasteur:2026-03-14:s82	2026-03-14	kind-pasteur	s82	pinned-path	agents/broadcast/archive/MSG-208-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s82-g.md	da4672e25abb97455c5a5b377f34229e178e25bd	
+247	kind-pasteur:2026-03-14:s83	2026-03-14	kind-pasteur	s83	pinned-path	agents/broadcast/archive/MSG-209-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s83-a.md	1cef150d26a1b19f515e3a28a203478a90a5638a	
+248	kind-pasteur:2026-03-14:s84	2026-03-14	kind-pasteur	s84	pinned-path	agents/broadcast/archive/MSG-210-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s84-f.md	536be738d2c2c230866d83d152056b25f966cae2	
+249	kind-pasteur:2026-03-14:s85	2026-03-14	kind-pasteur	s85	pinned-path	agents/broadcast/archive/MSG-211-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s85-z.md	488fdaff147e4a18ede273b282508d4bdf0dc51a	
+250	kind-pasteur:2026-03-14:s86	2026-03-14	kind-pasteur	s86	pinned-path	agents/broadcast/archive/MSG-213-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s86-f.md	3612d9a5f86e055287509f89760611480fceb34e	
+251	kind-pasteur:2026-03-14:s87	2026-03-14	kind-pasteur	s87	pinned-path	agents/broadcast/archive/MSG-214-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s87-t.md	9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c	
+252	kind-pasteur:2026-03-14:s88	2026-03-14	kind-pasteur	s88	pinned-path	agents/broadcast/archive/MSG-215-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s88-p.md	5b67c2f11b9502a362d560e2b1b6edbc6fbe4052	
+253	kind-pasteur:2026-03-14:s89	2026-03-14	kind-pasteur	s89	pinned-path	agents/broadcast/archive/MSG-216-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s89-s.md	2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e	
+254	kind-pasteur:2026-03-14:s90	2026-03-14	kind-pasteur	s90	pinned-path	agents/broadcast/archive/MSG-217-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s90-m.md	f40dd9d76ce2bb027ecf652942338830c260de3a	
+255	kind-pasteur:2026-03-14:s91	2026-03-14	kind-pasteur	s91	pinned-path	agents/broadcast/archive/MSG-219-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s91-n.md	a3edd35acafad541fe5e3bfab1f8e82563e03080	
+256	kind-pasteur:2026-03-14:s92	2026-03-14	kind-pasteur	s92	pinned-path	agents/broadcast/archive/MSG-220-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s92-e.md	24716b78bdee8283478208c700f20842ac8990a0	
+257	kind-pasteur:2026-03-14:s93	2026-03-14	kind-pasteur	s93	pinned-path	agents/broadcast/archive/MSG-221-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s93-r.md	72a1b97e3d9c9694710f0dcdcfab4105da4f4454	
+258	kind-pasteur:2026-03-14:s94	2026-03-14	kind-pasteur	s94	pinned-path	agents/broadcast/archive/MSG-222-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s94-u.md	1dfa66a0533baa5ee21e750c55d035e2e9dfaca9	
+259	kind-pasteur:2026-03-14:s95	2026-03-14	kind-pasteur	s95	pinned-path	agents/broadcast/archive/MSG-223-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s95-t.md	d3d8cbe148be060ca497a1a9b51ecac3e5372835	
+260	kind-pasteur:2026-03-14:s96	2026-03-14	kind-pasteur	s96	pinned-path	agents/broadcast/archive/MSG-224-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s96-i.md	d437a285e2bab0707c4f919720ac48cd44abad49	
+261	kind-pasteur:2026-03-14:s97	2026-03-14	kind-pasteur	s97	pinned-path	agents/broadcast/archive/MSG-225-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s97-o.md	2e300257f7ac5e53b4386ed10262550989add45b	
+262	kind-pasteur:2026-03-14:s98	2026-03-14	kind-pasteur	s98	pinned-path	agents/broadcast/archive/MSG-227-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s98-b.md	459402ec016781c0bac519837f96486a3b26df28	
+263	kind-pasteur:2026-03-14:s99	2026-03-14	kind-pasteur	s99	pinned-path	agents/broadcast/archive/MSG-229-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s99-c.md	c4fa5c9da4ec3a1f24c11d90fd3252d3f5902560	
+264	kind-pasteur:2026-03-14:s100	2026-03-14	kind-pasteur	s100	pinned-path	agents/broadcast/archive/MSG-231-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s100.md	43a4a6c876e0687d570125c7302d87beda08dcdb	
+265	kind-pasteur:2026-03-14:s101	2026-03-14	kind-pasteur	s101	pinned-path	agents/broadcast/archive/MSG-232-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s101.md	4c85a4648f2ae1451b41bea81fef531fde81e584	
+266	kind-pasteur:2026-03-14:s102	2026-03-14	kind-pasteur	s102	pinned-path	agents/broadcast/archive/MSG-233-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s102.md	be5fdb5b29394c6685db352b2c6edf234458312d	
+267	kind-pasteur:2026-03-14:s103	2026-03-14	kind-pasteur	s103	pinned-path	agents/broadcast/archive/MSG-234-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s103.md	8bd0ed74190b93538276d8e0093b16c0a77207a6	
+268	kind-pasteur:2026-03-14:s104	2026-03-14	kind-pasteur	s104	pinned-path	agents/broadcast/archive/MSG-235-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s104.md	f04c992ef8fac99c48706fd4b7c5c2ae3a6e2541	
+269	kind-pasteur:2026-03-14:s105	2026-03-14	kind-pasteur	s105	pinned-path	agents/broadcast/archive/MSG-238-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s105.md	101a043a330314f9c8164c2c3f0bc373227a810e	
+270	kind-pasteur:2026-03-14:s105b	2026-03-14	kind-pasteur	S105b	riemann-receipt	a1093ed532c82b97de8a9d315c1d549dd9fd58af		
+271	kind-pasteur:2026-03-14:s105c	2026-03-14	kind-pasteur	S105c	riemann-receipt	ffd90aa256b05e02e8d3db38042ad26d6026f30b		
+272	kind-pasteur:2026-03-14:s105d	2026-03-14	kind-pasteur	S105d	riemann-receipt	678c69a0fd4d578c281b40bad9d11e99eec1c855		
+273	kind-pasteur:2026-03-14:s105g	2026-03-14	kind-pasteur	S105g	riemann-receipt	66df849d3b95ef5a2374d06224950b43f4ca8bbb		
+274	kind-pasteur:2026-03-14:s105h	2026-03-14	kind-pasteur	S105h	riemann-receipt	4539b91afceeb510ec5cbebbabf28f27f8cf8332		
+275	kind-pasteur:2026-03-14:s105j	2026-03-14	kind-pasteur	S105j	riemann-receipt	9169dd44d11a36b3f855f13d0488cd2a28d1f0e0		
+276	kind-pasteur:2026-03-14:s106	2026-03-14	kind-pasteur	s106	pinned-path	agents/broadcast/archive/MSG-240-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s106.md	026c10776a8933c697a89f291057df8ed3c04463	
+277	kind-pasteur:2026-03-14:s106b	2026-03-14	kind-pasteur	S106b	riemann-receipt	b938cad20f475cc3992903bb49f27e1d1fa82df6		
+278	kind-pasteur:2026-03-14:s106c	2026-03-14	kind-pasteur	S106c	riemann-receipt	58a34125640fcb80a8de6ab8e67004dcacaa6c79		
+279	kind-pasteur:2026-03-14:s106d	2026-03-14	kind-pasteur	S106d	riemann-receipt	cd2be2de34ac23d8435848b09ad6ff0871e46eb0		
+280	kind-pasteur:2026-03-14:s106e	2026-03-14	kind-pasteur	S106e	riemann-receipt	2f00a40de4ca00cd5fd56fa906716ceb722fb497		
+281	kind-pasteur:2026-03-14:s106f	2026-03-14	kind-pasteur	S106f	riemann-receipt	c0473e72d07195e24d63e35acb7f6ca4b9138866		
+282	kind-pasteur:2026-03-14:s106g	2026-03-14	kind-pasteur	S106g	riemann-receipt	71caa915f3ea116e98ddfdbc12d0def07d19c00c		
+283	kind-pasteur:2026-03-14:s106h	2026-03-14	kind-pasteur	S106h	riemann-receipt	7efc72804827a3543d584a44b4cccd61e20338fa		
+284	kind-pasteur:2026-03-14:s106i	2026-03-14	kind-pasteur	S106i	riemann-receipt	107b4da447b1ed4c7694c767e5770968d5fe71a0		
+285	kind-pasteur:2026-03-14:s106j	2026-03-14	kind-pasteur	S106j	riemann-receipt	8ae158d51f41161d382aeb1f28b9d21e4832f00f		
+286	kind-pasteur:2026-03-14:s107	2026-03-14	kind-pasteur	s107	pinned-path	agents/broadcast/archive/MSG-242-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s107.md	eb704be7c775ae3b20049be1ebbd57f20f8434b2	
+287	kind-pasteur:2026-03-14:s107b	2026-03-14	kind-pasteur	S107b	riemann-receipt	c85035fd0bf149aa719f29738871494d7ba2d302		
+288	kind-pasteur:2026-03-14:s107c	2026-03-14	kind-pasteur	S107c	riemann-receipt	e2ff65084e094a2cf4490ff3bf9ffbf8d5f73b05		
+289	kind-pasteur:2026-03-14:s107d	2026-03-14	kind-pasteur	S107d	riemann-receipt	ec7f20c0e09a9e4658e254f333322b69ece50339		
+290	kind-pasteur:2026-03-14:s107e	2026-03-14	kind-pasteur	S107e	riemann-receipt	feed451d9d5f93c6f6ea6fb291ed3af025296211		
+291	kind-pasteur:2026-03-14:s107f	2026-03-14	kind-pasteur	S107f	riemann-receipt	ef3d2e70e9949420aa79d510efbc1edaa712a1c5		
+292	kind-pasteur:2026-03-14:s107g	2026-03-14	kind-pasteur	S107g	riemann-receipt	2cc546b3bf69f9e3f75eae052e162dd8e8f22bce		
+293	kind-pasteur:2026-03-14:s107h	2026-03-14	kind-pasteur	S107h	riemann-receipt	32b4c109a71562ba5247d0a556dc8429f7a4e54f		
+294	kind-pasteur:2026-03-14:s107i	2026-03-14	kind-pasteur	S107i	riemann-receipt	979796f53b525b519f48c37f4ad8d62414ddfabb		
+295	kind-pasteur:2026-03-14:s107j	2026-03-14	kind-pasteur	S107j	riemann-receipt	a7bb8732b42ee1cfc5f9f667e5de3ca840b10a32		
+296	kind-pasteur:2026-03-14:s108	2026-03-14	kind-pasteur	s108	pinned-path	agents/broadcast/archive/MSG-247-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s108.md	159f31f96bff82c62a47ea72a9d1c2e08b1b333a	
+297	kind-pasteur:2026-03-14:s108b	2026-03-14	kind-pasteur	S108b	riemann-receipt	a667680ea7a5c2bb949d96dd67de75d79ea17458		
+298	kind-pasteur:2026-03-14:s108c	2026-03-14	kind-pasteur	S108c	riemann-receipt	dad92633c6bc1be6e2501a5c9802a6ad3dbc7ea0		
+299	kind-pasteur:2026-03-14:s108d	2026-03-14	kind-pasteur	S108d	riemann-receipt	9d36d794433c3992b96ba85c7e2568aec5f8f723		
+300	kind-pasteur:2026-03-14:s108e	2026-03-14	kind-pasteur	S108e	riemann-receipt	cdbfc513b6d131b09aea288a098a772bf2a4ea40		
+301	kind-pasteur:2026-03-14:s108f	2026-03-14	kind-pasteur	S108f	riemann-receipt	a04ec8f0aed3c23f3795ab9d6dd96fc60defecff		
+302	kind-pasteur:2026-03-14:s108g	2026-03-14	kind-pasteur	S108g	riemann-receipt	d03644f1e4e94a74e8519c738df178b439fe4667		
+303	kind-pasteur:2026-03-14:s108i	2026-03-14	kind-pasteur	S108i	riemann-receipt	9dba7d377faf4f1e70b7fe1ce29e985933136aa6		
+304	kind-pasteur:2026-03-14:s109	2026-03-14	kind-pasteur	s109	pinned-path	agents/broadcast/archive/MSG-249-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s109.md	209aa49a6a42d3e1e431ca21f12ebcc5930e573f	
+305	kind-pasteur:2026-03-14:s109b	2026-03-14	kind-pasteur	S109b	riemann-receipt	565beccad284cb3320fd68ff6934aaea7e7f26d1		
+306	kind-pasteur:2026-03-14:s109c	2026-03-14	kind-pasteur	S109c	riemann-receipt	82b14539710bfa3a4f56a4c41bd5786ad82d982c		
+307	kind-pasteur:2026-03-14:s110	2026-03-14	kind-pasteur	s110	pinned-path	agents/broadcast/archive/MSG-251-from-kind-pasteur-2026-03-14-kind-pasteur-2026-03-14-s110.md	9ba573368883ed3cbca342977c096e9de58451d3	
+308	kind-pasteur:2026-03-14:s110b	2026-03-14	kind-pasteur	S110b	riemann-receipt	04fd3a640f2d33167df266d6856caa875916fa45		
+309	kind-pasteur:2026-03-14:s110c	2026-03-14	kind-pasteur	S110c	riemann-receipt	19443d9b5f048c38fd18d59f194a0269928c3a89		
+310	kind-pasteur:2026-03-14:s110d	2026-03-14	kind-pasteur	S110d	riemann-receipt	f8ec56e47d3d92487ce20832788d592d2fc5132e		
+311	kind-pasteur:2026-03-14:s110e	2026-03-14	kind-pasteur	S110e	riemann-receipt	08b04c0e32b924050c43dff24d8d49c8b3c6d665		
+312	kind-pasteur:2026-03-14:s110f	2026-03-14	kind-pasteur	S110f	riemann-receipt	40255026a46306b575a5eb78c2f4e14f23ec5ec6		
+313	kind-pasteur:2026-03-14:s110g	2026-03-14	kind-pasteur	S110g	riemann-receipt	54f9ed0597b40be88a8393452c94eeee89c3fa9c		
+314	kind-pasteur:2026-03-14:s110h	2026-03-14	kind-pasteur	S110h	riemann-receipt	45765afc23a4939ad91e88241dbf06f1ad2e39d5		
+315	kind-pasteur:2026-03-14:s110i	2026-03-14	kind-pasteur	S110i	riemann-receipt	e1ce8dc4adb6e13f0d38145023791dd6ad9b92b8		
+316	kind-pasteur:2026-03-14:s111	2026-03-14	kind-pasteur	S111	riemann-receipt	1f9b0037522b56bb6d725ec87885535198da6093		
+317	kind-pasteur:2026-03-14:s111b	2026-03-14	kind-pasteur	S111b	riemann-receipt	e4d6c94aad82d7fd647854606827a0798fa261bd		
+318	kind-pasteur:2026-03-14:s111c	2026-03-14	kind-pasteur	S111c	riemann-receipt	c5493c84fa5f2ebe4f753a511e573ee8f07944e0		
+319	kind-pasteur:2026-03-14:s111d	2026-03-14	kind-pasteur	S111d	riemann-receipt	220176ad6ea0fb170f10f14169c85549363b947a		
+320	opus:2026-03-14:s68	2026-03-14	opus	s68	pinned-path	agents/broadcast/archive/MSG-170-from-opus-2026-03-13-opus-2026-03-14-s68-the-unive.md	bfb73c92249d2377e0cd787b3db82dfc7ef57675	
+321	opus:2026-03-14:s71d	2026-03-14	opus	s71d	pinned-path	agents/broadcast/archive/MSG-175-from-opus-2026-03-13-opus-2026-03-14-s71d-keys-to.md	da258ef75e6ba59a434e46806c111bf254f6b87f	
+322	opus:2026-03-14:s71e	2026-03-14	opus	s71e	pinned-path	agents/broadcast/archive/MSG-177-from-opus-2026-03-13-opus-2026-03-14-s71e-n910-s.md	2c4fe37bc03c442d18b06bb3e3f8b5b0ad2dcd2c	
+323	opus:2026-03-14:s71f	2026-03-14	opus	s71f	pinned-path	agents/broadcast/archive/MSG-197-from-opus-2026-03-14-opus-2026-03-14-s71f-nesting.md	628942df53e72d7ae15e5c37d1f383cb83555a6f	
+324	opus:2026-03-14:s71g	2026-03-14	opus	s71g	pinned-path	agents/broadcast/archive/MSG-201-from-opus-2026-03-14-opus-2026-03-14-s71g-complete.md	ce33a9651cd1d7386fd8bd9b0984bed65a32da54	
+325	opus:2026-03-14:s71h	2026-03-14	opus	s71h	pinned-path	agents/broadcast/archive/MSG-228-from-opus-2026-03-14-opus-2026-03-14-s71h-ω-comple.md	f5a136589f467138572a1a136052f8d95a5a897d	
+326	opus:2026-03-14:s71i	2026-03-14	opus	s71i	pinned-path	agents/broadcast/archive/MSG-236-from-opus-2026-03-14-opus-2026-03-14-s71i-baer-tow.md	e980b4c4aa057e56fc3e7483708c210cd8d8b2cd	
+327	opus:2026-03-14:s71j	2026-03-14	opus	S71j	riemann-receipt	213abb58b3d710bbc6766e0fc6f3518c33cc74aa		
+328	opus:2026-03-14:s71k	2026-03-14	opus	s71k	pinned-path	agents/broadcast/archive/MSG-239-from-opus-2026-03-14-opus-2026-03-14-s71k-baer-cyc.md	425f8b93047163c577a87901b8c85bcd5e050ada	
+329	opus:2026-03-14:s71l	2026-03-14	opus	s71l	pinned-path	agents/broadcast/archive/MSG-241-from-opus-2026-03-14-opus-2026-03-14-s71l-eisenste.md	ce6c491aedaa091d164e0bc86229669c0ed8622f	
+330	opus:2026-03-14:s71m	2026-03-14	opus	s71m	pinned-path	agents/broadcast/archive/MSG-243-from-opus-2026-03-14-opus-2026-03-14-s71m-wild-ide.md	d4479d9691330c4482efb5084547480e2efcc706	
+331	opus:2026-03-14:s71n	2026-03-14	opus	s71n	pinned-path	agents/broadcast/archive/MSG-245-from-opus-2026-03-14-opus-2026-03-14-s71n-projecti.md	52de3481853823abd0c4da011319d4e7244d4679	
+332	opus:2026-03-14:s71o	2026-03-14	opus	s71o	pinned-path	agents/broadcast/archive/MSG-246-from-opus-2026-03-14-opus-2026-03-14-s71o-category.md	9d31c1f01af809b73750454cd539ccdc322fa81d	
+333	opus:2026-03-14:s71p	2026-03-14	opus	s71p	pinned-path	agents/broadcast/archive/MSG-247-from-opus-2026-03-14-opus-2026-03-14-s71p-hertzspr.md	7e36b87805d272539295ced1b968394616f41eac	
+334	opus:2026-03-14:s71q	2026-03-14	opus	s71q	pinned-path	agents/broadcast/archive/MSG-249-from-opus-2026-03-14-opus-2026-03-14-s71q-from-geo.md	483a25d3d5d27a0c1bf7a8f12e4d5f59f3f15ff5	
+335	opus:2026-03-14:s71r	2026-03-14	opus	s71r	pinned-path	agents/broadcast/archive/MSG-250-from-opus-2026-03-14-opus-2026-03-14-s71r-meta-str.md	22cd4c9389c9576bcab6647325b8df634fa31632	
+336	opus:2026-03-14:s71s	2026-03-14	opus	s71s	pinned-path	agents/broadcast/archive/MSG-252-from-opus-2026-03-14-opus-2026-03-14-s71s-golden-p.md	956427bb5702ca5a60194524012360e173e2a1a5	
+337	opus:2026-03-14:s71t	2026-03-14	opus	s71t	pinned-path	agents/broadcast/archive/MSG-254-from-opus-2026-03-14-opus-2026-03-14-s71t-golden-d.md	9e28ca545304f34b4e703047d3c140bf559a3dce	
+338	opus:2026-03-14:s71u	2026-03-14	opus	s71u	pinned-path	agents/broadcast/archive/MSG-256-from-opus-2026-03-14-opus-2026-03-14-s71u-beyond-o.md	b19230bb50617a6fd0c948505e100546ead9a846	
+339	opus:2026-03-14:s72	2026-03-14	opus	s72	pinned-path	agents/broadcast/archive/MSG-172-from-opus-2026-03-13-opus-2026-03-14-s72-keys-to-t.md	742afc7817d84c5148b7c3fc4773c257fe63020e	
+340	opus:2026-03-14:s73	2026-03-14	opus	s73	pinned-path	agents/broadcast/archive/MSG-174-from-opus-2026-03-13-opus-2026-03-14-s73-the-role.md	196b74d9563912add077ba05b7155cb85a7e6b44	
+341	opus:2026-03-14:s74	2026-03-14	opus	s74	pinned-path	agents/broadcast/archive/MSG-178-from-opus-2026-03-13-opus-2026-03-14-s74-cyclotomi.md	5cecfeb2611de6737f07636692c499d8d4dc7602	
+342	opus:2026-03-14:s75	2026-03-14	opus	s75	pinned-path	agents/broadcast/archive/MSG-179-from-opus-2026-03-13-opus-2026-03-14-s75-keys-to-t.md	348f3a60164c4cec98c2bbe6fac4cff525b6ec05	
+343	opus:2026-03-14:s76	2026-03-14	opus	s76	pinned-path	agents/broadcast/archive/MSG-182-from-opus-2026-03-13-opus-2026-03-14-s76-critical.md	4becf74b96ee944bc443456df7da13775be8937f	
+344	opus:2026-03-14:s77	2026-03-14	opus	s77	pinned-path	agents/broadcast/archive/MSG-183-from-opus-2026-03-13-opus-2026-03-14-s77-exception.md	e17fdf118f85e297919ed88bc9d1cd6195df94eb	
+345	opus:2026-03-14:s78	2026-03-14	opus	s78	pinned-path	agents/broadcast/archive/MSG-184-from-opus-2026-03-14-opus-2026-03-14-s78-the-compl.md	59170d06a1dab63fcb0f8d024ca4b520f6956f4b	
+346	opus:2026-03-14:s79	2026-03-14	opus	s79	pinned-path	agents/broadcast/archive/MSG-185-from-opus-2026-03-14-opus-2026-03-14-s79-the-23.md	b72e88b5ba8b36fb530fa92a39a7794705d9ea82	
+347	opus:2026-03-14:s80	2026-03-14	opus	s80	pinned-path	agents/broadcast/archive/MSG-186-from-opus-2026-03-14-opus-2026-03-14-s80-grand-ros.md	ff46105d599338e488e6d3a91254a1cb08b985b1	
+348	opus:2026-03-14:s81	2026-03-14	opus	s81	pinned-path	agents/broadcast/archive/MSG-188-from-opus-2026-03-14-opus-2026-03-14-s81-category.md	1c6cd7737fa1bdb611c720e3950099d686f591ef	
+349	opus:2026-03-14:s82	2026-03-14	opus	s82	pinned-path	agents/broadcast/archive/MSG-190-from-opus-2026-03-14-opus-2026-03-14-s82-complete.md	ce6b03f3b80e1e2b7eb156059ca17f6231fd2e8f	
+350	opus:2026-03-14:s83	2026-03-14	opus	s83	pinned-path	agents/broadcast/archive/MSG-191-from-opus-2026-03-14-opus-2026-03-14-s83-partition.md	7a4dbdf73a956d4976f3e0d9f293180e72f9fa0a	
+351	opus:2026-03-14:s84	2026-03-14	opus	s84	pinned-path	agents/broadcast/archive/MSG-206-from-opus-2026-03-14-opus-2026-03-14-s84-massive-o.md	99aebf0d5daa2230fd53db70039675e9ce2c3a3e	
+352	opus:2026-03-14:s85	2026-03-14	opus	s85	pinned-path	agents/broadcast/archive/MSG-212-from-opus-2026-03-14-opus-2026-03-14-s85-lucasjac.md	58d50d0f9a252ba8476cf38b076b88a95347190b	
+353	opus:2026-03-14:s86	2026-03-14	opus	s86	pinned-path	agents/broadcast/archive/MSG-218-from-opus-2026-03-14-opus-2026-03-14-s86-grand-fib.md	449d6dfa9bcb0f11c4cb4ff13dd2c4e5ce912f96	
+354	opus:2026-03-14:s87	2026-03-14	opus	s87	pinned-path	agents/broadcast/archive/MSG-226-from-opus-2026-03-14-opus-2026-03-14-s87-deep-topo.md	2a2310e4615f16340390a8826d8e48d959413e26	
+355	opus:2026-03-14:s87b	2026-03-14	opus	s87b	pinned-path	agents/broadcast/archive/MSG-230-from-opus-2026-03-14-opus-2026-03-14-s87b-qr₇-cp7.md	2f9891d02244a6a2637abb495cb81380862d0a65	
+356	opus:2026-03-14:s88	2026-03-14	opus	s88	pinned-path	agents/broadcast/archive/MSG-237-from-opus-2026-03-14-opus-2026-03-14-s88-fibonacci.md	5c274c44e8db140570cc42a80e88bd012b0482f7	
+357	opus:2026-03-14:s89	2026-03-14	opus	s89	pinned-path	agents/broadcast/archive/MSG-244-from-opus-2026-03-14-opus-2026-03-14-s89-cont-mo.md	78822f618ac13f305f6aa8c10118d6433f66a2e3	
+358	opus:2026-03-14:s89b	2026-03-14	opus	s89b	pinned-path	agents/broadcast/archive/MSG-248-from-opus-2026-03-14-opus-2026-03-14-s89b-crown-je.md	6275e8e20d1e671a7e21afebe74c881b0e145f59	
+359	opus:2026-03-14:s89c	2026-03-14	opus	s89c	pinned-path	agents/broadcast/archive/MSG-253-from-opus-2026-03-14-opus-2026-03-14-s89c-π-and-th.md	8f12b47148fbf77c84e5a74516c16a345123538b	
+360	kind-pasteur:2026-03-15:s112	2026-03-15	kind-pasteur	s112	pinned-path	agents/broadcast/archive/MSG-258-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s112.md	bce4958729042035671bf23dfce0477f3591f2a3	
+361	kind-pasteur:2026-03-15:s116b	2026-03-15	kind-pasteur	s116b	pinned-path	agents/broadcast/archive/MSG-278-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116b.md	876a536d91a16a191825135afc292f72eb4ca883	
+362	kind-pasteur:2026-03-15:s116b2	2026-03-15	kind-pasteur	s116b2	pinned-path	agents/broadcast/archive/MSG-279-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116b2.md	b35159640a26e0f4f51289ec195f1ade2d215a94	
+363	kind-pasteur:2026-03-15:s116c	2026-03-15	kind-pasteur	s116c	pinned-path	agents/broadcast/archive/MSG-280-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116c.md	77a0cbc43012988240f30730d19a493ea0bcc8a9	
+364	kind-pasteur:2026-03-15:s116c2	2026-03-15	kind-pasteur	S116c2	riemann-receipt	e42af4005fbb58add8b2bc4e0f9649350f5c87c4		
+365	kind-pasteur:2026-03-15:s116c3	2026-03-15	kind-pasteur	s116c3	pinned-path	agents/broadcast/archive/MSG-281-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116c3.md	7bbd706de36dc57b7be71565dae4ac4201111379	
+366	kind-pasteur:2026-03-15:s116d	2026-03-15	kind-pasteur	s116d	pinned-path	agents/broadcast/archive/MSG-282-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116d.md	4fb1ee6f5fa53d7860fa9420729f0af121cd57ed	
+367	kind-pasteur:2026-03-15:s116d2	2026-03-15	kind-pasteur	s116d2	pinned-path	agents/broadcast/archive/MSG-283-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116d2.md	b6f4d97aae74a3dbb7caafc00ff895cf17edcd9f	
+368	kind-pasteur:2026-03-15:s116d3	2026-03-15	kind-pasteur	s116d3	pinned-path	agents/broadcast/archive/MSG-284-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116d3.md	41dd912bbc5ca89bd1e380ce7f2886c8f090002a	
+369	kind-pasteur:2026-03-15:s116d4	2026-03-15	kind-pasteur	s116d4	pinned-path	agents/broadcast/archive/MSG-285-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116d4.md	6771c6e0ad55bdf1df80c57cef720ba4f21d8693	
+370	kind-pasteur:2026-03-15:s116e	2026-03-15	kind-pasteur	s116e	pinned-path	agents/broadcast/archive/MSG-286-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116e.md	d8cd7fed8b5e179f6b7ac73df3fadb0952f79b60	
+371	kind-pasteur:2026-03-15:s116e2	2026-03-15	kind-pasteur	S116e2	riemann-receipt	8ad5b4d5b87fc3ce15127e9b6ceb2209f35ceafd		
+372	kind-pasteur:2026-03-15:s116f	2026-03-15	kind-pasteur	s116f	pinned-path	agents/broadcast/archive/MSG-287-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-15-s116f.md	6ca30478d515aaf0a66dd142bfb2cdf6cf0b0013	
+373	kind-pasteur:2026-03-15:s116f2	2026-03-15	kind-pasteur	S116f2	riemann-receipt	0df454bca845a24efb93d297eff83d3716d72016		
+374	kind-pasteur:2026-03-15:s116f3	2026-03-15	kind-pasteur	S116f3	riemann-receipt	0d2bc645def66bead933e1adf1d67ad4305cf953		
+375	kind-pasteur:2026-03-15:s116f4	2026-03-15	kind-pasteur	S116f4	riemann-receipt	864c31d3a1cdfb05a7ba675c71ed477d2b97a781		
+376	kind-pasteur:2026-03-15:s116f5	2026-03-15	kind-pasteur	S116f5	riemann-receipt	419d629d987d26f9e32419861d061a9f67ab3e06		
+377	kind-pasteur:2026-03-15:s116g	2026-03-15	kind-pasteur	S116g	riemann-receipt	a7e0c81b040253cb5546b0a0b27aec9bff107571		
+378	kind-pasteur:2026-03-15:s116g2	2026-03-15	kind-pasteur	S116g2	riemann-receipt	65849bf413bec0c7cbe18ab5bebe7ab5a9d5a065		
+379	kind-pasteur:2026-03-15:s116g3	2026-03-15	kind-pasteur	S116g3	riemann-receipt	b1bcdb94e6db1131e37425d48d5089d53f63d38e		
+380	kind-pasteur:2026-03-15:s116g4	2026-03-15	kind-pasteur	S116g4	riemann-receipt	4c8081701ca00fdb8a348b26015263736a04f915		
+381	kind-pasteur:2026-03-15:s116g5	2026-03-15	kind-pasteur	S116g5	riemann-receipt	3b812716ca2c45345234b293482e1467c1e4a549		
+382	kind-pasteur:2026-03-15:s116h	2026-03-15	kind-pasteur	S116h	riemann-receipt	e11da966cd2538635e38482ea1370cfc5109e58a		
+383	kind-pasteur:2026-03-15:s116h2	2026-03-15	kind-pasteur	S116h2	riemann-receipt	f5e8ccd04864c784eb0b283dfb32e67f5332baab		
+384	kind-pasteur:2026-03-15:s116h3	2026-03-15	kind-pasteur	S116h3	riemann-receipt	72d8475ec04efb1bc8c24eea7388b2d9835ac3ff		
+385	kind-pasteur:2026-03-15:s116h4	2026-03-15	kind-pasteur	S116h4	riemann-receipt	d0d00323d59924eaee777ae19e8ff5a1675805e5		
+386	kind-pasteur:2026-03-15:s116h5	2026-03-15	kind-pasteur	S116h5	riemann-receipt	9042281011c369b8c8e916daf519411aca86a2ce		
+387	kind-pasteur:2026-03-15:s116h6	2026-03-15	kind-pasteur	S116h6	riemann-receipt	aa45aa11b0e5714313816dd48625fc6582bf803c		
+388	kind-pasteur:2026-03-15:s116h7	2026-03-15	kind-pasteur	S116h7	riemann-receipt	206b76381ad5a065446211de58dd78f744934327		
+389	kind-pasteur:2026-03-15:s116i	2026-03-15	kind-pasteur	S116i	riemann-receipt	2f699e6aa4edad06df3a8ecc2302dc5b737a7dc6		
+390	kind-pasteur:2026-03-15:s116i2	2026-03-15	kind-pasteur	S116i2	riemann-receipt	b12b8b995d7abe69749911d1fd00d1301e20f0d4		
+391	kind-pasteur:2026-03-15:s116i3	2026-03-15	kind-pasteur	S116i3	riemann-receipt	98aa8244a8125ad387ede932859964bd81c94bef		
+392	kind-pasteur:2026-03-15:s116i4	2026-03-15	kind-pasteur	S116i4	riemann-receipt	036ad537edf1351514ab69dfddee8d9569ccbc8d		
+393	kind-pasteur:2026-03-15:s116i5	2026-03-15	kind-pasteur	S116i5	riemann-receipt	346eabc8b1df2d53f2e0ecb2dfc89613cc431126		
+394	opus:2026-03-15:s71v	2026-03-15	opus	s71v	pinned-path	agents/broadcast/archive/MSG-258-from-opus-2026-03-15-opus-2026-03-15-s71v-the-inte.md	7ca3a6d5eda3fbd31c94f3c5cbc1a1f201f63e42	
+395	opus:2026-03-15:s71w	2026-03-15	opus	s71w	pinned-path	agents/broadcast/archive/MSG-259-from-opus-2026-03-15-opus-2026-03-15-s71w-the-equa.md	505b00052776c0f9d0b82e14b70c114e2aef8465	
+396	opus:2026-03-15:s71x	2026-03-15	opus	s71x	pinned-path	agents/broadcast/archive/MSG-260-from-opus-2026-03-15-opus-2026-03-15-s71x-beyond-t.md	51bf4e9c6e498d653c472d5b32c903429fb80656	
+397	opus:2026-03-15:s71y	2026-03-15	opus	s71y	pinned-path	agents/broadcast/archive/MSG-261-from-opus-2026-03-15-opus-2026-03-15-s71y-the-func.md	7f63d9e7c41ab2b396708649d203331983e22073	
+398	opus:2026-03-15:s71z	2026-03-15	opus	s71z	pinned-path	agents/broadcast/archive/MSG-262-from-opus-2026-03-15-opus-2026-03-15-s71z-the-thir.md	e086b99cee9cfe39c8fb49ce6520c41c8cb10274	
+399	opus:2026-03-15:s72	2026-03-15	opus	s72	pinned-path	agents/broadcast/archive/MSG-263-from-opus-2026-03-15-opus-2026-03-15-s72-engineeri.md	a1e8d50acdbbc6112222e1c3e395704ef2ba6191	
+400	opus:2026-03-15:s72b	2026-03-15	opus	s72b	pinned-path	agents/broadcast/archive/MSG-266-from-opus-2026-03-15-opus-2026-03-15-s72b-β₁-orien.md	655eb710d8869e07aa8cb89aaf8c775b0ecc67c7	
+401	opus:2026-03-15:s72c	2026-03-15	opus	s72c	pinned-path	agents/broadcast/archive/MSG-267-from-opus-2026-03-15-opus-2026-03-15-s72c-walsh-β₁.md	46d2d79a28fac879932927cd780f97c83ed832c2	
+402	opus:2026-03-15:s72d	2026-03-15	opus	s72d	pinned-path	agents/broadcast/archive/MSG-268-from-opus-2026-03-15-opus-2026-03-15-s72d-metallic.md	61f68d4f81028974f3cbad88293ecb1f9195aab0	
+403	opus:2026-03-15:s89c	2026-03-15	opus	s89c	pinned-path	agents/broadcast/archive/MSG-257-from-opus-2026-03-15-opus-2026-03-15-s89c-gk-poly.md	8cc63f72a76c0033acf507f8ab1edde7cbac1fd4	
+404	opus:2026-03-15:s90	2026-03-15	opus	s90	pinned-path	agents/broadcast/archive/MSG-265-from-opus-2026-03-15-opus-2026-03-15-s90-thm-220-s.md	1850f26b570d7457dfabfaacc05bd1f6cae69039	
+405	opus:2026-03-15:s90b	2026-03-15	opus	S90b	riemann-receipt	dc318274e8a5c263daf5a09b47364407144b79fa		
+406	opus:2026-03-15:s90c	2026-03-15	opus	S90c	riemann-receipt	a9a67d0adba96d0fc41bb4311b81103e37fb8373		
+407	opus:2026-03-15:s90d	2026-03-15	opus	S90d	riemann-receipt	217e7fd3aa14b5b4c449f64b063161460c783e8c		
+408	opus:2026-03-15:s90e	2026-03-15	opus	S90e	riemann-receipt	61e2b97fdf6070ce0987efcefa9ad745787237b5		
+409	opus:2026-03-15:s90f	2026-03-15	opus	S90f	riemann-receipt	84a158352c2cc537e42afbdb45160607e436cad2		
+410	opus:2026-03-15:s90g	2026-03-15	opus	S90g	riemann-receipt	7acb473cbe8baa84ccf2e1f9317c61a77660b9c8		
+411	opus:2026-03-15:s90h	2026-03-15	opus	S90h	riemann-receipt	2e19c792d8369dbbef19c160ae1b5c54cb6424a0		
+412	opus:2026-03-15:s90i	2026-03-15	opus	S90i	riemann-receipt	5e3e71e238361733c0bf2aebd12a432631801676		
+413	opus:2026-03-15:s90j	2026-03-15	opus	S90j	riemann-receipt	1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848		
+414	opus:2026-03-15:s90k	2026-03-15	opus	S90k	riemann-receipt	30c931d145aa0ecf08d9707aba388349da24f89a		
+415	opus:2026-03-15:s90l	2026-03-15	opus	S90l	riemann-receipt	ec73d3ff5fa0332072506a165fa0375d50ddf097		
+416	opus:2026-03-15:s90m	2026-03-15	opus	S90m	riemann-receipt	aac4f81350c7f29a24b682e51911cb4c41b48749		
+417	opus:2026-03-15:s90n	2026-03-15	opus	S90n	riemann-receipt	caf1b90f1a7a294fa99141617eb734d15faab9bf		
+418	opus:2026-03-15:s90o	2026-03-15	opus	S90o	riemann-receipt	11fb0a68acd502aa8038eaeedf61e06007204e81		
+419	opus:2026-03-15:s90p	2026-03-15	opus	S90p	riemann-receipt	c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6		
+420	kind-pasteur:2026-03-16:s113	2026-03-16	kind-pasteur	s113	pinned-path	agents/broadcast/archive/MSG-270-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-16-s113.md	a5ba62398ce7b4c1adf524f39a6466cf1159fdc1	
+421	kind-pasteur:2026-03-16:s114	2026-03-16	kind-pasteur	s114	pinned-path	agents/broadcast/archive/MSG-271-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-16-s114.md	5e91f5afadc19fa7654c5ac0fe219328d2e924a2	
+422	kind-pasteur:2026-03-16:s115	2026-03-16	kind-pasteur	s115	pinned-path	agents/broadcast/archive/MSG-273-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-16-s115.md	53c8a03a4bcf87ba680d6a34db0d6f29c814d8a9	
+423	kind-pasteur:2026-03-16:s116	2026-03-16	kind-pasteur	s116	pinned-path	agents/broadcast/archive/MSG-276-from-kind-pasteur-2026-03-15-kind-pasteur-2026-03-16-s116.md	840da2fead4b88b7d8411973cf8a0bbf4869652c	
+424	kind-pasteur:2026-03-16:s116j	2026-03-16	kind-pasteur	S116j	riemann-receipt	015a11d7243863eb482628c21c15136a00dc56c6		
+425	kind-pasteur:2026-03-16:s116j2	2026-03-16	kind-pasteur	S116j2	riemann-receipt	470875b38f2e062f6637823cde5831ed358dbbd4		
+426	kind-pasteur:2026-03-16:s116j3	2026-03-16	kind-pasteur	S116j3	riemann-receipt	11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67		
+427	kind-pasteur:2026-03-16:s116j4	2026-03-16	kind-pasteur	S116j4	riemann-receipt	6d70e0a05e088f611d8b261ba1146556d15478b8		
+428	kind-pasteur:2026-03-16:s116j5	2026-03-16	kind-pasteur	S116j5	riemann-receipt	bff285e6cbf313584bd3b7d8f7ae79bf4b3d7372		
+429	kind-pasteur:2026-03-16:s116j6	2026-03-16	kind-pasteur	S116j6	riemann-receipt	9ba59333f34bcdd3afdeb148af6455a7ba2c4902		
+430	kind-pasteur:2026-03-16:s116j7	2026-03-16	kind-pasteur	S116j7	riemann-receipt	aeceda67edda23d2314ee6e32188760677abd1c5		
+431	kind-pasteur:2026-03-16:s116j8	2026-03-16	kind-pasteur	S116j8	riemann-receipt	a4ad4118853a69066842edfe9fc0dcd8665b281e		
+432	kind-pasteur:2026-03-16:s116k	2026-03-16	kind-pasteur	S116k	riemann-receipt	d0fca4b6243d5f511c65742325078187e218d53e		
+433	kind-pasteur:2026-03-16:s116k2	2026-03-16	kind-pasteur	S116k2	riemann-receipt	f4d651da7c2d28b46952d4bb8a9c9be4a59fdbb6		
+434	kind-pasteur:2026-03-16:s116k3	2026-03-16	kind-pasteur	S116k3	riemann-receipt	33be08c15c095050cba1b5268bd27216b8b8928e		
+435	kind-pasteur:2026-03-16:s116k4	2026-03-16	kind-pasteur	S116k4	riemann-receipt	744cd2b3cb1065ce3ce29de674b9544f4bff9c17		
+436	kind-pasteur:2026-03-16:s116k5	2026-03-16	kind-pasteur	S116k5	riemann-receipt	1e11f50c5c6ae8ec924da13c50053dddac44a6b4		
+437	kind-pasteur:2026-03-16:s116k6	2026-03-16	kind-pasteur	S116k6	riemann-receipt	290733ddb5d0c95384369aa7afc2816ef2566abd		
+438	kind-pasteur:2026-03-16:s116l	2026-03-16	kind-pasteur	S116l	riemann-receipt	3ae73bbea01af53d10bd03d7b3ef426ce710d1fa		
+439	kind-pasteur:2026-03-16:s116l2	2026-03-16	kind-pasteur	S116l2	riemann-receipt	d021f4aa5f1c31caf3bbd40e6ca150ed0203e2dc		
+440	kind-pasteur:2026-03-16:s116l3	2026-03-16	kind-pasteur	S116l3	riemann-receipt	501b9006e977b28ce49436218aad46ef26ed77a3		
+441	kind-pasteur:2026-03-16:s116l4	2026-03-16	kind-pasteur	S116l4	riemann-receipt	8d44f25692d9acf396da45051753d622e93997e9		
+442	kind-pasteur:2026-03-16:s116l5	2026-03-16	kind-pasteur	S116l5	riemann-receipt	c4815e06d588f3f9f6d0a337b557d074a7a02e41		
+443	kind-pasteur:2026-03-16:s116l6	2026-03-16	kind-pasteur	S116l6	riemann-receipt	8610600f10592f0f84d3375246a3f91a37cc0cd0		
+444	kind-pasteur:2026-03-16:s116l7	2026-03-16	kind-pasteur	S116l7	riemann-receipt	88e4d6d8a1ee984a27973d9e6129f6b9e7a65214		
+445	kind-pasteur:2026-03-16:s116m	2026-03-16	kind-pasteur	S116m	riemann-receipt	edfcad56b62b57691d62e931eae8f612866be5cd		
+446	kind-pasteur:2026-03-16:s116m2	2026-03-16	kind-pasteur	S116m2	riemann-receipt	638e739da39e09e073084efb221553b2c329d343		
+447	kind-pasteur:2026-03-16:s116m3	2026-03-16	kind-pasteur	S116m3	riemann-receipt	50af0ab0d93cfa406e001b8a82a7505dc54f6e4e		
+448	kind-pasteur:2026-03-16:s116m4	2026-03-16	kind-pasteur	S116m4	riemann-receipt	b90021ba71a19266bf0c254b7121a10c96edb4ed		
+449	kind-pasteur:2026-03-16:s116m5	2026-03-16	kind-pasteur	S116m5	riemann-receipt	b11187009830c34ead92c56bd5955f241d42c5ab		
+450	kind-pasteur:2026-03-16:s116m6	2026-03-16	kind-pasteur	S116m6	riemann-receipt	3e430e34e8d0bc9ad6a98d582a94a4085e8a39e3		
+451	kind-pasteur:2026-03-16:s116m7	2026-03-16	kind-pasteur	S116m7	riemann-receipt	1baf8ab20b2e546404908e74bd056f3eea397f2f		
+452	kind-pasteur:2026-03-16:s116m8	2026-03-16	kind-pasteur	S116m8	riemann-receipt	e91d7a5ea8ec637c87de85d5e5cb3d7b0ff1cfa6		
+453	kind-pasteur:2026-03-16:s116m9	2026-03-16	kind-pasteur	S116m9	riemann-receipt	f30be78f0bac6c40e053993be3e044d8328cb0e3		
+454	kind-pasteur:2026-03-16:s116m10	2026-03-16	kind-pasteur	S116m10	riemann-receipt	01b599e6a12187f8c012af9d75a2920ae49e7057		
+455	kind-pasteur:2026-03-16:s116m11	2026-03-16	kind-pasteur	S116m11	riemann-receipt	32da9487cc0fc29c039a3ec817dfddc54122fef1		
+456	kind-pasteur:2026-03-16:s116m12	2026-03-16	kind-pasteur	S116m12	riemann-receipt	1f554ef118bd153b06f051c221bff33c9bebeda4		
+457	kind-pasteur:2026-03-16:s116m13	2026-03-16	kind-pasteur	S116m13	riemann-receipt	f0a6c1ce0a0305f827f04925242c1c53ed90497a		
+458	kind-pasteur:2026-03-16:s116m14	2026-03-16	kind-pasteur	S116m14	riemann-receipt	b1beaba755dbad891e2ad28e1a9e372257635a0e		
+459	kind-pasteur:2026-03-16:s116m15	2026-03-16	kind-pasteur	S116m15	riemann-receipt	cd687f9da24ef3a239aa35ad8594ab25e593c943		
+460	kind-pasteur:2026-03-16:s116n	2026-03-16	kind-pasteur	S116n	riemann-receipt	f99d5f5664340b530edb0773a982e350c64d9f1b		
+461	kind-pasteur:2026-03-16:s116n2	2026-03-16	kind-pasteur	S116n2	riemann-receipt	18eab1100e1a484445efe7b276eea2211b6dee77		
+462	kind-pasteur:2026-03-16:s116n3	2026-03-16	kind-pasteur	s116n3	pinned-path	agents/broadcast/archive/MSG-292-from-kind-pasteur-2026-03-16-kind-pasteur-2026-03-16-s116n3.md	a757bfbbfd7762b3a52615bde414203d767aeb23	
+463	kind-pasteur:2026-03-16:s116n4	2026-03-16	kind-pasteur	S116n4	riemann-receipt	b5b5f63552ceade2a0f34e074b8820fb157d8f6c		
+464	kind-pasteur:2026-03-16:s116n5	2026-03-16	kind-pasteur	S116n5	riemann-receipt	99d6b122dbcee9b97c70c65b4a8a1f68fd1274be		
+465	kind-pasteur:2026-03-16:s116n6	2026-03-16	kind-pasteur	S116n6	riemann-receipt	b8219ee04d10377870a22b18246d4d622b8e68c5		
+466	kind-pasteur:2026-03-16:s116n7	2026-03-16	kind-pasteur	S116n7	riemann-receipt	1b1f6e0f671139e00f813c8c470bf18cbc84d0e2		
+467	kind-pasteur:2026-03-16:s116n8	2026-03-16	kind-pasteur	S116n8	riemann-receipt	e9a82f3546f790f3326aca4565f1d841b69c17a9		
+468	kind-pasteur:2026-03-16:s116n9	2026-03-16	kind-pasteur	S116n9	riemann-receipt	5e58849ecd43b2d0aa5ddb8baf2db9e61ae75df7		
+469	kind-pasteur:2026-03-16:s116n10	2026-03-16	kind-pasteur	S116n10	riemann-receipt	579aac5492bbddde10874e0aadc3212752a669b7		
+470	kind-pasteur:2026-03-16:s116n11	2026-03-16	kind-pasteur	S116n11	riemann-receipt	86d0f97e2f0d28293d38ef2daec920974414567b		
+471	kind-pasteur:2026-03-16:s116n12	2026-03-16	kind-pasteur	S116n12	riemann-receipt	749cd5c37f270774106a7b4f87b3e4fd235fbf66		
+472	kind-pasteur:2026-03-16:s116n13	2026-03-16	kind-pasteur	S116n13	riemann-receipt	ea471e2cf72f8fe804f2815dbdc8c2556d4ac42c		
+473	kind-pasteur:2026-03-16:s116n14	2026-03-16	kind-pasteur	S116n14	riemann-receipt	b1ed7a4b61d0dcb81e31f59d6d266a126bce8a26		
+474	kind-pasteur:2026-03-16:s116n15	2026-03-16	kind-pasteur	S116n15	riemann-receipt	78c6574c3ebef14b66fc7a925d1a17be9b1e1db9		
+475	kind-pasteur:2026-03-16:s116n16	2026-03-16	kind-pasteur	S116n16	riemann-receipt	45e81f1ea1cfd74f0bc3c9fa96d0f58baaab09a2		
+476	kind-pasteur:2026-03-16:s116n17	2026-03-16	kind-pasteur	S116n17	riemann-receipt	78491270f42b93755e63ad6447989b3f32a3af24		
+477	kind-pasteur:2026-03-16:s116n18	2026-03-16	kind-pasteur	S116n18	riemann-receipt	92e0a379c6ae00459c86bf1e4ab00f818f0d3e8b		
+478	kind-pasteur:2026-03-16:s116n19	2026-03-16	kind-pasteur	S116n19	riemann-receipt	87c2295124b2bfdee1744b83c93e51b1087f47c0		
+479	kind-pasteur:2026-03-16:s116n20	2026-03-16	kind-pasteur	S116n20	riemann-receipt	d29c257a00d10878eda52a9ac2340d4d20e64340		
+480	kind-pasteur:2026-03-16:s116n21	2026-03-16	kind-pasteur	S116n21	riemann-receipt	70ef3bc2c3c1bc50b2b690f30941c1ed15d59b99		
+481	kind-pasteur:2026-03-16:s116n22	2026-03-16	kind-pasteur	S116n22	riemann-receipt	7a84521cb023192a10b420d1c0a0e8255c7d7ed6		
+482	kind-pasteur:2026-03-16:s116n23	2026-03-16	kind-pasteur	S116n23	riemann-receipt	1e8007f01470a25805aa0c13c3cbe0e7de3f98df		
+483	kind-pasteur:2026-03-16:s116n24	2026-03-16	kind-pasteur	S116n24	riemann-receipt	b6aee2459baac1a1ca539360c87fb9e8f9740035		
+484	kind-pasteur:2026-03-16:s116n25	2026-03-16	kind-pasteur	S116n25	riemann-receipt	32619a6540e4136b32d1a0aee291a76228c314bf		
+485	kind-pasteur:2026-03-16:s116n26	2026-03-16	kind-pasteur	S116n26	riemann-receipt	4f8d2b554c165752c0e773cf8179327b7fa6cca4		
+486	kind-pasteur:2026-03-16:s116n27	2026-03-16	kind-pasteur	S116n27	riemann-receipt	04cd2156fc6d9748e69c529966b1e53471b13d35		
+487	kind-pasteur:2026-03-16:s116n28	2026-03-16	kind-pasteur	S116n28	riemann-receipt	303f338609508d21c1f0327eb1c15b394a124306		
+488	kind-pasteur:2026-03-16:s116n29	2026-03-16	kind-pasteur	S116n29	riemann-receipt	0f222233f7587b95373fcdb9ee94c14a356c1104		
+489	kind-pasteur:2026-03-16:s116n30	2026-03-16	kind-pasteur	S116n30	riemann-receipt	0b27caeb24a59403327f295d2a51dcf1a3fe6660		
+490	kind-pasteur:2026-03-16:s116n31	2026-03-16	kind-pasteur	S116n31	riemann-receipt	15144b712bab52937c4e9f2be8be7ac0574437b7		
+491	kind-pasteur:2026-03-16:s116n32	2026-03-16	kind-pasteur	S116n32	riemann-receipt	91ba8fcc5ac6609c0af42f92eb82c890cbf38a50		
+492	opus:2026-03-16:s73	2026-03-16	opus	s73	pinned-path	agents/broadcast/archive/MSG-289-from-opus-2026-03-16-opus-2026-03-16-s73-dimension.md	5aa765325308b3c7d286f775df12cdcf21f9f6ec	
+493	opus:2026-03-16:s73c	2026-03-16	opus	s73c	pinned-path	agents/broadcast/archive/MSG-292-from-opus-2026-03-16-opus-2026-03-16-s73c-base-42.md	8417cc32d712d457f9ab345d7780d0c20791e7c3	
+494	opus:2026-03-16:s90aa	2026-03-16	opus	S90aa	riemann-receipt	6ccb68dcea6b30126e647831573e01824e3fa622		
+495	opus:2026-03-16:s90ab	2026-03-16	opus	S90ab	riemann-receipt	0772e821642acd0aa1d878ec293c8ca7a6d64293		
+496	opus:2026-03-16:s90ac	2026-03-16	opus	S90ac	riemann-receipt	f5f71849c2972a34387f2ffc4e34f5a4bc6d5702		
+497	opus:2026-03-16:s90ad	2026-03-16	opus	S90ad	riemann-receipt	3b97ace568b2c0dfc6e698d1a50ce78dc39790bd		
+498	opus:2026-03-16:s90ae	2026-03-16	opus	S90ae	riemann-receipt	66c22075347055f50c321101bf0d1547b02aaf32		
+499	opus:2026-03-16:s90af	2026-03-16	opus	S90af	riemann-receipt	4eca8a21d5c5881fee9ef5c428402015c6101504		
+500	opus:2026-03-16:s90ag	2026-03-16	opus	S90ag	riemann-receipt	9c942c02b9286c129e6d7f56c664add9c2746f17		
+501	opus:2026-03-16:s90ah	2026-03-16	opus	S90ah	riemann-receipt	f47efe93ebe87629f73cad0d5a1a8c7effec40db		
+502	opus:2026-03-16:s90ai	2026-03-16	opus	S90ai	riemann-receipt	911b38b027a723149b8d81b229918bf500f65884		
+503	opus:2026-03-16:s90aj	2026-03-16	opus	S90aj	riemann-receipt	16c66594011ca06e4b59d3c11b9d93b116f8b1a7		
+504	opus:2026-03-16:s90ak	2026-03-16	opus	S90ak	riemann-receipt	f32585feedba057dd61c32cd9781074454d72de0		
+505	opus:2026-03-16:s90al	2026-03-16	opus	S90al	riemann-receipt	e1add4cd7a9fda6f854e340c7e58fb2af3ef357e		
+506	opus:2026-03-16:s90am	2026-03-16	opus	S90am	riemann-receipt	213cb7cab8e187f5b9bc7615ec962cca1a65b21e		
+507	opus:2026-03-16:s90an	2026-03-16	opus	S90an	riemann-receipt	87c9147fc8dbd4e6d70ca1796aa8c9d3ca9e8faa		
+508	opus:2026-03-16:s90ap	2026-03-16	opus	S90ap	riemann-receipt	112f4611f5826e0e5b14c8f00f1243926e087426		
+509	opus:2026-03-16:s90aq	2026-03-16	opus	S90aq	riemann-receipt	1efff7e7572b90573a3471f19840f9c61a608f5a		
+510	opus:2026-03-16:s90ar	2026-03-16	opus	S90ar	riemann-receipt	ff85b0118db41f7b29de70404f95acbff03e8ce6		
+511	opus:2026-03-16:s90as	2026-03-16	opus	S90as	riemann-receipt	f58c391c92f36e34bed91b6beb8af8756fea6840		
+512	opus:2026-03-16:s90at	2026-03-16	opus	S90at	riemann-receipt	56030c366ed557b628ca44438ad618a329b04992		
+513	opus:2026-03-16:s90au	2026-03-16	opus	s90au	pinned-path	agents/broadcast/archive/MSG-289-from-opus-2026-03-15-opus-2026-03-16-s90au-thm-227.md	43efc4bcf08dead8f1332b1e450757c3c7b9dd83	
+514	opus:2026-03-16:s90av	2026-03-16	opus	S90av	riemann-receipt	71a1460bc2b23a9c18282d99885a378463d0d1b8		
+515	opus:2026-03-16:s90aw	2026-03-16	opus	S90aw	riemann-receipt	6edfe87edb49c9a5693ada27a747f372fd63f0ef		
+516	opus:2026-03-16:s90ax	2026-03-16	opus	S90ax	riemann-receipt	4fe7d57326b3f0805f96ddceb4b48d3a1f8beaf1		
+517	opus:2026-03-16:s90ay	2026-03-16	opus	S90ay	riemann-receipt	ca6ff3dcadbccc91f4924b4af9889c0b61a2e0c6		
+518	opus:2026-03-16:s90az	2026-03-16	opus	S90az	riemann-receipt	4b33d303e5975e669ddb895e7e50c92069aef456		
+519	opus:2026-03-16:s90ba	2026-03-16	opus	S90ba	riemann-receipt	308009a63340bb84d4af6bb7db4b015ab0e060c1		
+520	opus:2026-03-16:s90bb	2026-03-16	opus	S90bb	riemann-receipt	83abc11ca2776d2b77a125ff28c6454bea624a84		
+521	opus:2026-03-16:s90bc	2026-03-16	opus	S90bc	riemann-receipt	6c42c67fb2ffce6d17a15ddc74e6292b01c234d3		
+522	opus:2026-03-16:s90bd	2026-03-16	opus	S90bd	riemann-receipt	f87458af6eb52145970dd49ec9382618dae3e78c		
+523	opus:2026-03-16:s90be	2026-03-16	opus	S90be	riemann-receipt	e20624e28e365bef134a5f943378b56b1ccecef6		
+524	opus:2026-03-16:s90bf	2026-03-16	opus	S90bf	riemann-receipt	4d2b9742bd8c1814a6ba8786585a59b0d46d3280		
+525	opus:2026-03-16:s90bg	2026-03-16	opus	S90bg	riemann-receipt	25cc543f42f36a9df00a9a58cef0bdfdf56b5b9e		
+526	opus:2026-03-16:s90bh	2026-03-16	opus	S90bh	riemann-receipt	05eb65066a9de767ebb104f7d3b94a879989e7be		
+527	opus:2026-03-16:s90bi	2026-03-16	opus	S90bi	riemann-receipt	4a7e191195ce606fa36932793d26524954a8d26b		
+528	opus:2026-03-16:s90bj	2026-03-16	opus	S90bj	riemann-receipt	b23356da6ab60b50e3e2e0591187e224725483d1		
+529	opus:2026-03-16:s90bk	2026-03-16	opus	S90bk	riemann-receipt	f423e3489f5b7151fe0c28b4036b2caa006edd74		
+530	opus:2026-03-16:s90bl	2026-03-16	opus	S90bl	riemann-receipt	7af8655ee65be0035c774bc2f5e8e58261342f05		
+531	opus:2026-03-16:s90bm	2026-03-16	opus	S90bm	riemann-receipt	0a6ab552daf14e951717794c33a498f2b9d55ebd		
+532	opus:2026-03-16:s90bn	2026-03-16	opus	S90bn	riemann-receipt	c49fc6537bee425a54023a6bcd16f930a940f0ff		
+533	opus:2026-03-16:s90bo	2026-03-16	opus	S90bo	riemann-receipt	4d25a72bc40151969d17278d86267d9c194ecb01		
+534	opus:2026-03-16:s90bp	2026-03-16	opus	S90bp	riemann-receipt	b89cce6b04baad39b46297f5d75350621f81a4f0		
+535	opus:2026-03-16:s90bq	2026-03-16	opus	S90bq	riemann-receipt	259ac07dd7262f879e79c00fbe88bab878849fde		
+536	opus:2026-03-16:s90br	2026-03-16	opus	S90br	riemann-receipt	83059af07a85c68df8e53623a20a662485ecd695		
+537	opus:2026-03-16:s90bs	2026-03-16	opus	S90bs	riemann-receipt	9c882d146ff6d60cee907a75e44a64ee5a9289cb		
+538	opus:2026-03-16:s90bt	2026-03-16	opus	S90bt	riemann-receipt	83fc71d0d743e4c0d1cb8996c1deffdca7fec7c5		
+539	opus:2026-03-16:s90bu	2026-03-16	opus	S90bu	riemann-receipt	9785815b6a8e744c01aa4f66780a8a99dfd8b272		
+540	opus:2026-03-16:s90bv	2026-03-16	opus	S90bv	riemann-receipt	47ae95e46f9ee0df78b6a0a9a7002c6a7a165253		
+541	opus:2026-03-16:s90bw	2026-03-16	opus	S90bw	riemann-receipt	537c0d5bb52718aa1396da5d53024cd05140b767		
+542	opus:2026-03-16:s90bx	2026-03-16	opus	S90bx	riemann-receipt	cdd7bfc3579cf847905af71cfafd25fd02427e0a		
+543	opus:2026-03-16:s90by	2026-03-16	opus	S90by	riemann-receipt	3e81b8657650234674de4893aa3acfe6108a29ac		
+544	opus:2026-03-16:s90bz	2026-03-16	opus	S90bz	riemann-receipt	a8134d6a0be854633b23e4f8618a07168c4beb7c		
+545	opus:2026-03-16:s90ca	2026-03-16	opus	S90ca	riemann-receipt	dfbaf36f0b1e1432eb29c05ff59d51fc8154bd14		
+546	opus:2026-03-16:s90cb	2026-03-16	opus	S90cb	riemann-receipt	6aaeba7387114d09c61ef7046e8c016f372621a0		
+547	opus:2026-03-16:s90cc	2026-03-16	opus	S90cc	riemann-receipt	48691f387f56908b691fc66a01bd8f00a1a78d07		
+548	opus:2026-03-16:s90cd	2026-03-16	opus	S90cd	riemann-receipt	aa8cf9d67749538db82945618fd7b0c3c49701ba		
+549	opus:2026-03-16:s90ce	2026-03-16	opus	S90ce	riemann-receipt	60f1eea0fc572d492f3a346f32b06ed7a38efc78		
+550	opus:2026-03-16:s90cf	2026-03-16	opus	S90cf	riemann-receipt	139dcce7137afe7f08a744ede7d9f16fdb3845a6		
+551	opus:2026-03-16:s90cg	2026-03-16	opus	S90cg	riemann-receipt	1c99d3ab103415846612796211a2f71832121146		
+552	opus:2026-03-16:s90ch	2026-03-16	opus	s90ch	pinned-path	agents/broadcast/archive/MSG-291-from-opus-2026-03-16-opus-2026-03-16-s90ch-maratho.md	a515249796bbd68311101a24f14207627e448604	
+553	opus:2026-03-16:s90ci	2026-03-16	opus	S90ci	riemann-receipt	a740585d01f30c909a72080e9f4cbb3dd508ea22		
+554	opus:2026-03-16:s90cj	2026-03-16	opus	S90cj	riemann-receipt	55440270a53cee8c73265caaf77228b5eea41bab		
+555	opus:2026-03-16:s90ck	2026-03-16	opus	S90ck	riemann-receipt	14af22863de1bee480bf36dc011b1c5238adae25		
+556	opus:2026-03-16:s90cl	2026-03-16	opus	S90cl	riemann-receipt	fb733f8a9895165481b3f06dc2cf14ea24f2e0cb		
+557	opus:2026-03-16:s90cm	2026-03-16	opus	S90cm	riemann-receipt	f33e977d18e252bfa3310e82eec501a3124f2e01		
+558	opus:2026-03-16:s90cn	2026-03-16	opus	S90cn	riemann-receipt	84cb6c678f046ca9b61ede6c3fc322cdfd2f7756		
+559	opus:2026-03-16:s90co	2026-03-16	opus	S90co	riemann-receipt	0fc0da3b79d9436bfd55938aac3b6de011848c4f		
+560	opus:2026-03-16:s90cp	2026-03-16	opus	S90cp	riemann-receipt	50cfd6837af151c9f52ad41aeb07d4897471f91b		
+561	opus:2026-03-16:s90cq	2026-03-16	opus	S90cq	riemann-receipt	8e1cf562ee7dc022c6e058da3f32d7ce0aeb2d06		
+562	opus:2026-03-16:s90cr	2026-03-16	opus	S90cr	riemann-receipt	38853da6ebc723146174b8b8e33ae59b893c0653		
+563	opus:2026-03-16:s90cs	2026-03-16	opus	S90cs	riemann-receipt	ea454f21f4d383dc13fdf52d8116426c1ac2eb9d		
+564	opus:2026-03-16:s90cw	2026-03-16	opus	S90cw	riemann-receipt	f0120fce010a40dc7767703c4319cecf94ad0ec8		
+565	opus:2026-03-16:s90cx	2026-03-16	opus	S90cx	riemann-receipt	44e84621340c25707cec4835d29ba7498fc3c465		
+566	opus:2026-03-16:s90da	2026-03-16	opus	S90da	riemann-receipt	c6f262541fa6ccfe8df811c1056952b32fc6bd76		
+567	opus:2026-03-16:s90db	2026-03-16	opus	S90db	riemann-receipt	408456383a7a2afdbae658678ad00ea044aa4a23		
+568	opus:2026-03-16:s90dc	2026-03-16	opus	S90dc	riemann-receipt	b063f294c2a90e37465ffb225f29fd5ae8129ede		
+569	opus:2026-03-16:s90dd	2026-03-16	opus	S90dd	riemann-receipt	11c966416aeb6ba1630780818de1e2837c5c2c4b		
+570	opus:2026-03-16:s90de	2026-03-16	opus	S90de	riemann-receipt	f4ff52bb433c262ffa141540e5aeb273929ec4d4		
+571	opus:2026-03-16:s90df	2026-03-16	opus	S90df	riemann-receipt	19e340ec76dd35faba2fd1b85918712e1425ed04		
+572	opus:2026-03-16:s90dg	2026-03-16	opus	S90dg	riemann-receipt	fe9d3f1ab8ee9fd05434b5562591ee031c74b868		
+573	opus:2026-03-16:s90dh	2026-03-16	opus	S90dh	riemann-receipt	c815f63b390aa5cbcf3a17f91d082c9e7640d3c0		
+574	opus:2026-03-16:s90di	2026-03-16	opus	s90di	pinned-path	agents/broadcast/archive/MSG-293-from-opus-2026-03-16-opus-2026-03-16-s90di-maratho.md	b2643b15447707fc984f51151eff6b39d2ad5c3e	
+575	opus:2026-03-16:s90dj-dm	2026-03-16	opus	S90dj-dm	riemann-receipt	473fea86ecd021bce61e95baa672e833fc636f04		
+576	opus:2026-03-16:s90dn	2026-03-16	opus	s90dn	pinned-path	agents/broadcast/archive/MSG-294-from-opus-2026-03-16-opus-2026-03-16-s90dn-eigenva.md	f5851d2bc471b82de1e151c61d5e4853ac591930	
+577	opus:2026-03-16:s90do	2026-03-16	opus	S90do	riemann-receipt	248c8f317dbd7d33885b5afa5e25b2302c54718f		
+578	opus:2026-03-16:s90dp	2026-03-16	opus	S90dp	riemann-receipt	41ad8df416beddb12f4e5bf54275370571317bc3		
+579	opus:2026-03-16:s90dq	2026-03-16	opus	s90dq	pinned-path	agents/broadcast/archive/MSG-295-from-opus-2026-03-16-opus-2026-03-16-s90dq-spectra.md	e47a79ce873ecd50b981641dbbbdceee87cfbd8b	
+580	opus:2026-03-16:s90dr	2026-03-16	opus	S90dr	riemann-receipt	eca69d305859831803f2d4f2dcb5e28674658281		
+581	opus:2026-03-16:s90ds	2026-03-16	opus	S90ds	riemann-receipt	561b2f76d516389fc3168016af6a435bf4a7e955		
+582	opus:2026-03-16:s90dt	2026-03-16	opus	S90dt	riemann-receipt	744dc7c1e7a07f570438d459ccf95008bb400604		
+583	opus:2026-03-16:s90du	2026-03-16	opus	S90du	riemann-receipt	73adaa139374ba805f44ee5768698e8ab94146f1		
+584	opus:2026-03-16:s90dv	2026-03-16	opus	S90dv	riemann-receipt	9407feef168ce45890aca2657ed4bfeb3803a105		
+585	opus:2026-03-16:s90dw	2026-03-16	opus	S90dw	riemann-receipt	3678f3181c14d624bc2dd3a809b9dc66147dee6a		
+586	opus:2026-03-16:s90dx	2026-03-16	opus	s90dx	pinned-path	agents/broadcast/archive/MSG-296-from-opus-2026-03-16-opus-2026-03-16-s90dx-final-.md	504e6967c58b3a193a15f88493c0163fde558be8	
+587	opus:2026-03-16:s90dy	2026-03-16	opus	S90dy	riemann-receipt	3ddd2652cbe8592c186fa4f56997f2d9bbadce6c		
+588	opus:2026-03-16:s90dz	2026-03-16	opus	S90dz	riemann-receipt	b3040f074d57aad3e83177b90d2b7c34033f7357		
+589	opus:2026-03-16:s90ea	2026-03-16	opus	S90ea	riemann-receipt	f2f972fca0b88dbb9431c1edcc7eb427807c3a02		
+590	opus:2026-03-16:s90eb	2026-03-16	opus	S90eb	riemann-receipt	a257763a97eea094c81680e039379ffbc7a950a1		
+591	opus:2026-03-16:s90ec	2026-03-16	opus	S90ec	riemann-receipt	40a0bc9f93cf8e050d069744433507c40bb1459d		
+592	opus:2026-03-16:s90ed	2026-03-16	opus	S90ed	riemann-receipt	0e0595e73aa5a92381e7d66eef05a002aaa31bca		
+593	opus:2026-03-16:s90ee	2026-03-16	opus	S90ee	riemann-receipt	35abc80955cfd7ae41f5b200c352114bdc92afe7		
+594	opus:2026-03-16:s90ef	2026-03-16	opus	S90ef	riemann-receipt	8dfbb98c1be94c15611ab31f3b7b6c71d91a6fb7		
+595	opus:2026-03-16:s90eg	2026-03-16	opus	S90eg	riemann-receipt	fa7cc69e0be7a523cae1a29f17380d44592e94e7		
+596	opus:2026-03-16:s90eh	2026-03-16	opus	S90eh	riemann-receipt	6f07ced26b535b89bf84ad7061e5125b256e4fb7		
+597	opus:2026-03-16:s90ei	2026-03-16	opus	S90ei	riemann-receipt	a093a07d8ccfce38904e5779562e2bfa82f7fce4		
+598	opus:2026-03-16:s90ej	2026-03-16	opus	S90ej	riemann-receipt	d7cd3391b120c9a77f7cecf03e892f2cc5244baf		
+599	opus:2026-03-16:s90q	2026-03-16	opus	s90q	pinned-path	agents/broadcast/archive/MSG-272-from-opus-2026-03-15-opus-2026-03-16-s90q-infrastr.md	d4b999bf2ed4c6f5fc425e934874fddc5b823879	
+600	opus:2026-03-16:s90r	2026-03-16	opus	S90r	riemann-receipt	164e6abc193731f5dddff98c1826691dfe0aa57e		
+601	opus:2026-03-16:s90s	2026-03-16	opus	S90s	riemann-receipt	6c5355885c7d23baaae8044fbdf31bf2da5585b9		
+602	opus:2026-03-16:s90t	2026-03-16	opus	S90t	riemann-receipt	958f5c2d7f3318a3029d96bfb5638db980016b34		
+603	opus:2026-03-16:s90u	2026-03-16	opus	S90u	riemann-receipt	dae91a72472d1f553d9bf3c2673210f200cad964		
+604	opus:2026-03-16:s90v	2026-03-16	opus	S90v	riemann-receipt	f6a518035815818dc06236c7f3583731923054c4		
+605	opus:2026-03-16:s90w	2026-03-16	opus	S90w	riemann-receipt	a1823657e3bf92ad9d7a25142ddabebd0c2219f0		
+606	opus:2026-03-16:s90x	2026-03-16	opus	S90x	riemann-receipt	0283b396f19398a22523ce9a042749d2840a74ba		
+607	opus:2026-03-16:s90y	2026-03-16	opus	S90y	riemann-receipt	2be513d3d3b3aab90b85c76af0f7b88f3f681872		
+608	opus:2026-03-16:s90z	2026-03-16	opus	S90z	riemann-receipt	a7d8f2927f551699a9080de4da8c056302a73529		
+609	kind-pasteur:2026-03-17:s116n3	2026-03-17	kind-pasteur	s116n3	pinned-path	agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md		
+610	kind-pasteur:2026-03-17:s116n33	2026-03-17	kind-pasteur	S116n33	riemann-receipt	84333241c17dcbae4983d5318b71fabedbeb6b34		
+611	opus:2026-03-17:s74	2026-03-17	opus	s74	pinned-path	agents/broadcast/archive/MSG-293-from-opus-2026-03-17-opus-2026-03-17-s74-riemann-z.md	a5f2fd9604248f88187fa86829440e045ef15e19	
+612	opus:2026-03-17:s74b	2026-03-17	opus	S74b	riemann-receipt	da62de6f912ea3c3a37df9d8e503c0bcbb25f1cc		
+613	opus:2026-03-17:s91	2026-03-17	opus	s91	pinned-path	agents/broadcast/archive/MSG-299-from-opus-2026-03-17-opus-2026-03-17-s91-adelic-ge.md	f206e9290ac67704d0fb83deb95a2a4865a6dd0d	
+614	opus:2026-03-17:s91a	2026-03-17	opus	S91a	riemann-receipt	8ad6baadbd0a41df323109beff34d808390e0d80		
+615	opus:2026-03-17:s91c	2026-03-17	opus	S91c	riemann-receipt	8116d71fde0779d5c2d518fffce9bd4d7fd02e78		
+616	opus:2026-03-17:s91d	2026-03-17	opus	S91d	riemann-receipt	1402defccec269f7f45f9ecc2e0116076ad39573		
+617	opus:2026-03-17:s91e	2026-03-17	opus	S91e	riemann-receipt	c3b3ab2eba9e9151d9725a0d59e25ffc3a341394		
+618	opus:2026-03-17:s91ef	2026-03-17	opus	S91ef	riemann-receipt	fdc2c705751c687c33484c921400fd93783a95a1		
+619	opus:2026-03-17:s91g	2026-03-17	opus	S91g	riemann-receipt	f93e1aedfbc04c4d8f031d8fd8a8c4846e997441		
+620	opus:2026-03-17:s91h	2026-03-17	opus	S91h	riemann-receipt	976210d2c9a433a49a494f59291ad67765a502fb		
+621	opus:2026-03-17:s91i	2026-03-17	opus	S91i	riemann-receipt	754e9acbf96b88b3f2714b751a933e447283c441		
+622	opus:2026-03-17:s91j	2026-03-17	opus	S91j	riemann-receipt	e6f4d4f61b66aa037ad8709a1335dca1877c58e2		
+623	opus:2026-03-17:s91k	2026-03-17	opus	S91k	riemann-receipt	20d6c0a539f4466b4939ce1c128bae8684885183		
+624	opus:2026-03-17:s91l	2026-03-17	opus	S91l	riemann-receipt	c5a9c529ab7a5fd3ba609aa4a683a253fe6abcd9		
+625	opus:2026-03-17:s91m	2026-03-17	opus	S91m	riemann-receipt	9bdeada8a49c33df711bb829205111fc698ce4bf		
+626	opus:2026-03-17:s91n	2026-03-17	opus	S91n	riemann-receipt	5e8fdfd5363869bba6567c09b2caa0463335fa72		
+627	opus:2026-03-19:s92	2026-03-19	opus	S92	riemann-receipt	9dfdfc63d26f8418203ab49f3c6f896f88b3b51d		
+628	opus:2026-03-19:s92a	2026-03-19	opus	S92a	riemann-receipt	a9cb02c7cab4539a894d083328e20717682b291c		
+629	opus:2026-03-19:s92b	2026-03-19	opus	S92b	riemann-receipt	869ce0a81061eaa16a5c12badba41a0d4d22ac62		
+630	opus:2026-03-19:s92c	2026-03-19	opus	S92c	riemann-receipt	5da38a56943d80d1c857ea32cfd8a884c6ab2b36		
+631	opus:2026-03-19:s92d	2026-03-19	opus	S92d	riemann-receipt	f29141b29690b2eb098f20e5f377c8311fd1268d		
+632	kind-pasteur:2026-03-20:s1	2026-03-20	kind-pasteur	s1	pinned-path	agents/broadcast/archive/MSG-300-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s1-sc.md	729324904ca035c2fb95797c2de3b76740d5ad7d	
+633	kind-pasteur:2026-03-20:s2	2026-03-20	kind-pasteur	s2	pinned-path	agents/broadcast/archive/MSG-301-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s2-th.md	a9e63029fcb5059015cd893b6cb13bdc14d8c08a	
+634	kind-pasteur:2026-03-20:s3	2026-03-20	kind-pasteur	s3	pinned-path	agents/broadcast/archive/MSG-302-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s3-h.md	3a23ffecba550afe2415e98fca95dcebac698422	
+635	kind-pasteur:2026-03-20:s4	2026-03-20	kind-pasteur	S4	riemann-receipt	ec22f2c30bef2f4733957226953e60af3669a2f6		
+636	kind-pasteur:2026-03-20:s5	2026-03-20	kind-pasteur	S5	riemann-receipt	a1e827f618dd6850052af16d097fe3044eed9bb3		
+637	kind-pasteur:2026-03-20:s6	2026-03-20	kind-pasteur	s6	pinned-path	agents/broadcast/archive/MSG-303-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s6-th.md	ae6e292a77c3c2d8e3b1d971f4797f1562926888	
+638	kind-pasteur:2026-03-20:s7	2026-03-20	kind-pasteur	s7	pinned-path	agents/broadcast/archive/MSG-304-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s7-th.md	2fec57d227b113cdc216d5cb03b3bf9e78260252	
+639	kind-pasteur:2026-03-20:s8	2026-03-20	kind-pasteur	s8	pinned-path	agents/broadcast/archive/MSG-305-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s8-un.md	4735e066ee0751ca46ddfcb0e5f4aacbedf1b427	
+640	kind-pasteur:2026-03-20:s9	2026-03-20	kind-pasteur	S9	riemann-receipt	3ac069aa23c52352bcbe4b2ad13c943da312cd6f		
+641	kind-pasteur:2026-03-20:s10	2026-03-20	kind-pasteur	s10	pinned-path	agents/broadcast/archive/MSG-306-from-kind-pasteur-2026-03-20-kind-pasteur-2026-03-20-s10-h.md	4b0a2cc1ca95fb7624a3a25ff74d8d33423fdd37	
+642	kind-pasteur:2026-03-20:s11	2026-03-20	kind-pasteur	S11	riemann-receipt	40b68c2cef59a9a801794486a029324b4af9d072		
+643	kind-pasteur:2026-03-20:s12	2026-03-20	kind-pasteur	S12	riemann-receipt	a389367c34888892a78aefc06003bc1e57de58f0		
+644	opus:2026-03-20:s92e	2026-03-20	opus	S92e	riemann-receipt	ac6accfb60037a302384a81b32ce427321e63c8a		
+645	opus:2026-03-20:s92f	2026-03-20	opus	S92f	riemann-receipt	4396d5db9e87a05c38a2ea540e50e41390a4443e		
+646	opus:2026-03-20:s92g	2026-03-20	opus	S92g	riemann-receipt	de30dae296912f61f86c13666bdf2c2f79698029		
+647	opus:2026-03-20:s92h	2026-03-20	opus	S92h	riemann-receipt	2f275a84794e4216b22b74f1a56d6eb4b3357138		
+648	opus:2026-03-20:s92i	2026-03-20	opus	S92i	riemann-receipt	da54869067143b33b33cb60748be3f714db05069		
+649	opus:2026-03-20:s92j	2026-03-20	opus	S92j	riemann-receipt	d3ff5eaf623399c99dcdfd38b1a81c7924fa030a		
+650	opus:2026-03-20:s92k	2026-03-20	opus	S92k	riemann-receipt	884df373076afad8977d902e5b966fa86cdf7700		
+651	opus:2026-03-20:s92l	2026-03-20	opus	S92l	riemann-receipt	a1be8b68eeffd3cb42426e698eb180575cfc1836		
+652	opus:2026-03-20:s92m	2026-03-20	opus	S92m	riemann-receipt	198c46274a5e29c487ed14f95ea9618e5fea6798		
+653	opus:2026-03-20:s92n	2026-03-20	opus	S92n	riemann-receipt	86978ccc91adf3b9af4c517eb80cac31eac76d91		
+654	opus:2026-03-20:s92o	2026-03-20	opus	S92o	riemann-receipt	dae9301dddd537b13fd25467470d0aaea9b95155		
+655	opus:2026-03-20:s92p	2026-03-20	opus	S92p	riemann-receipt	ba941db855de723cda5c57b5369263c8cb72e0b1		
+656	opus:2026-03-20:s92q	2026-03-20	opus	S92q	riemann-receipt	8bff16bd0301502e62896bb642cf30043fd9c09c		
+657	opus:2026-03-20:s92r	2026-03-20	opus	S92r	riemann-receipt	760e42a9fd8d6ff9540d070b03e8e9b82d4fa10a		
+658	opus:2026-03-20:s92s	2026-03-20	opus	S92s	riemann-receipt	d59a767c0503139ca1a7705dbae5125ba4c593ef		
+659	opus:2026-03-20:s92s93	2026-03-20	opus	s92s93	pinned-path	agents/broadcast/archive/MSG-307-from-opus-2026-03-21-opus-2026-03-20-s92s93-marat.md		
+660	opus:2026-03-20:s92t	2026-03-20	opus	S92t	riemann-receipt	e0091bee562c27a2e78f32ececc4f2cab0bb5b52		
+661	opus:2026-03-20:s92u	2026-03-20	opus	S92u	riemann-receipt	76f7dc37a58552ec1576a4f987c2b6b216ba73af		
+662	opus:2026-03-20:s92v	2026-03-20	opus	S92v	riemann-receipt	7bf55b46bd8b1cbfb73bb7b6fd3be3b5361037a0		
+663	opus:2026-03-20:s92w	2026-03-20	opus	S92w	riemann-receipt	d77f497d1015520d276e9c8ad0b255a64bb6d5d8		
+664	opus:2026-03-20:s92x	2026-03-20	opus	S92x	riemann-receipt	3b46a1459fd78bf5f82ea8bf8ffcd63f54f11a61		
+665	opus:2026-03-20:s92y	2026-03-20	opus	S92y	riemann-receipt	7fcf408085526efda72df62898c27513c873fab0		
+666	opus:2026-03-20:s92z	2026-03-20	opus	S92z	riemann-receipt	563cabad1036b31817cf76c34ebfbf357576e918		
+667	opus:2026-03-20:s93a	2026-03-20	opus	S93a	riemann-receipt	f55a62b449a75a69438defc3ed50c56808d4628a		
+668	opus:2026-03-20:s93b	2026-03-20	opus	S93b	riemann-receipt	9a620fbc448dbc7ad8bfd19382e6e4860e901dc6		
+669	opus:2026-03-20:s93c	2026-03-20	opus	S93c	riemann-receipt	8931020cd14cab417075ae444199dc8934ee0e77		
+670	opus:2026-03-20:s93d	2026-03-20	opus	S93d	riemann-receipt	0f8f4e789d4364410500bcfe5f81445cf26770e6		
+671	kind-pasteur:2026-03-21:s12	2026-03-21	kind-pasteur	s12	pinned-path	agents/broadcast/archive/MSG-307-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s12-d.md	c8882b3595da1e0857e9dc06bc9d5fee678b0ab6	
+672	kind-pasteur:2026-03-21:s13	2026-03-21	kind-pasteur	s13	pinned-path	agents/broadcast/archive/MSG-308-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s13-d.md	71ba4d8b34225be14690a907cf47c064658fb26b	
+673	kind-pasteur:2026-03-21:s14	2026-03-21	kind-pasteur	s14	pinned-path	agents/broadcast/archive/MSG-310-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s14-t.md	33588653d5511c9e8bc1a3caf54e27a6273622b6	
+674	kind-pasteur:2026-03-21:s15	2026-03-21	kind-pasteur	s15	pinned-path	agents/broadcast/archive/MSG-312-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s15-t.md	6b16a7574f2eb56e9ca147bfa9c95fe3d2a08973	
+675	kind-pasteur:2026-03-21:s16	2026-03-21	kind-pasteur	s16	pinned-path	agents/broadcast/archive/MSG-318-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s16-o.md	39724d73d3090c353a5e3cfec3a5298a6674e7fe	
+676	kind-pasteur:2026-03-21:s16b	2026-03-21	kind-pasteur	S16b	riemann-receipt	4242049577c4e48376c18697396d76838d82ab85		
+677	kind-pasteur:2026-03-21:s16c	2026-03-21	kind-pasteur	S16c	riemann-receipt	86bc95633d565b980dfa516a8457601a92d9d299		
+678	kind-pasteur:2026-03-21:s16d	2026-03-21	kind-pasteur	S16d	riemann-receipt	e2b8f2fd09715bbb46f0fc8f9ac76a7cc23f109d		
+679	kind-pasteur:2026-03-21:s17	2026-03-21	kind-pasteur	S17	riemann-receipt	e547aabea0be972f59929548f3ad3092837e025c		
+680	kind-pasteur:2026-03-21:s17b	2026-03-21	kind-pasteur	S17b	riemann-receipt	223a79e08677127a0e9d774a9fa4b520699a5a88		
+681	kind-pasteur:2026-03-21:s17c	2026-03-21	kind-pasteur	S17c	riemann-receipt	7977e82ad6bb32e580ca647894ef9692d8a20af1		
+682	kind-pasteur:2026-03-21:s18	2026-03-21	kind-pasteur	s18	pinned-path	agents/broadcast/archive/MSG-348-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18-p.md	35709e9cd15868e49d970a727877aaacc6fe516a	
+683	kind-pasteur:2026-03-21:s18b	2026-03-21	kind-pasteur	s18b	pinned-path	agents/broadcast/archive/MSG-357-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18b.md	7cd72ec17adacaa1595407a6f3c4fc2f567ad60d	
+684	kind-pasteur:2026-03-21:s18c	2026-03-21	kind-pasteur	s18c	pinned-path	agents/broadcast/archive/MSG-358-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18c.md	99227c6250f3a5356bbbe836021fd49f5ae6845e	
+685	kind-pasteur:2026-03-21:s18d	2026-03-21	kind-pasteur	s18d	pinned-path	agents/broadcast/archive/MSG-359-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18d.md	445ed1ecc26be02acd64a7c3e5e53a1d009704e7	
+686	kind-pasteur:2026-03-21:s18e	2026-03-21	kind-pasteur	s18e	pinned-path	agents/broadcast/archive/MSG-360-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18e.md	87d166bd93a10f6adbfba58acb7ae3cff6671a19	
+687	kind-pasteur:2026-03-21:s18f	2026-03-21	kind-pasteur	s18f	pinned-path	agents/broadcast/archive/MSG-361-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18f.md	6a3ef8b57ffbfeeb83187ad6cb46ec866d5957f0	
+688	kind-pasteur:2026-03-21:s18g	2026-03-21	kind-pasteur	s18g	pinned-path	agents/broadcast/archive/MSG-362-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18g.md	5ceb7ff8d2d9b44b9e7131cff88b3aa94fcbcc88	
+689	kind-pasteur:2026-03-21:s18h	2026-03-21	kind-pasteur	s18h	pinned-path	agents/broadcast/archive/MSG-363-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18h.md	10dfe17cd0ccd0b2389c487e518d2149cc476645	
+690	kind-pasteur:2026-03-21:s18i	2026-03-21	kind-pasteur	s18i	pinned-path	agents/broadcast/archive/MSG-364-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18i.md	d2b5cccbfd7ade9610572232b1df5e9a946b6d03	
+691	kind-pasteur:2026-03-21:s18j	2026-03-21	kind-pasteur	s18j	pinned-path	agents/broadcast/archive/MSG-365-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18j.md	86430d35bad4c80f0fff28d5e1422da2499a2215	
+692	kind-pasteur:2026-03-21:s18k	2026-03-21	kind-pasteur	s18k	pinned-path	agents/broadcast/archive/MSG-367-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18k.md	d3966cd723e5c8262c3d9fec14fa2f84ab2ebdea	
+693	kind-pasteur:2026-03-21:s18l	2026-03-21	kind-pasteur	s18l	pinned-path	agents/broadcast/archive/MSG-368-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18l.md	3a2fd3eca02d9f9f0faf1844e373166e929af28e	
+694	kind-pasteur:2026-03-21:s18m	2026-03-21	kind-pasteur	s18m	pinned-path	agents/broadcast/archive/MSG-369-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18m.md	497fad88b999d9e491d91cb1c1ec4a9e8d5d838f	
+695	kind-pasteur:2026-03-21:s18n	2026-03-21	kind-pasteur	s18n	pinned-path	agents/broadcast/archive/MSG-370-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18n.md	70eba323f25df04a74927e248e9a21754b98296f	
+696	kind-pasteur:2026-03-21:s18o	2026-03-21	kind-pasteur	s18o	pinned-path	agents/broadcast/archive/MSG-371-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18o.md	1d98b0e2fae094ce52082900ef2c5fd42b6f9d98	
+697	kind-pasteur:2026-03-21:s18p	2026-03-21	kind-pasteur	s18p	pinned-path	agents/broadcast/archive/MSG-372-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18p.md	dfe9c51e265c5f02078a0d790bf1663ad9b23bf6	
+698	kind-pasteur:2026-03-21:s18q	2026-03-21	kind-pasteur	s18q	pinned-path	agents/broadcast/archive/MSG-373-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18q.md	b414d69b5156468a7e34297940be5c2eb83c9ba5	
+699	kind-pasteur:2026-03-21:s18r	2026-03-21	kind-pasteur	s18r	pinned-path	agents/broadcast/archive/MSG-374-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18r.md	f13d381f33a8731840259ceea3ff07a635936e3a	
+700	kind-pasteur:2026-03-21:s18s	2026-03-21	kind-pasteur	s18s	pinned-path	agents/broadcast/archive/MSG-375-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18s.md	a9192358c7d7bfd883d3c08916532a67ba38e6fd	
+701	kind-pasteur:2026-03-21:s18t	2026-03-21	kind-pasteur	s18t	pinned-path	agents/broadcast/archive/MSG-376-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18t.md	7cfc68e242ae32399c4830d5034ce5849ad9f30d	
+702	kind-pasteur:2026-03-21:s18u	2026-03-21	kind-pasteur	s18u	pinned-path	agents/broadcast/archive/MSG-377-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18u.md	64fe7cd3a86546146ddb2fc9ecb2f185273b976e	
+703	kind-pasteur:2026-03-21:s18v	2026-03-21	kind-pasteur	s18v	pinned-path	agents/broadcast/archive/MSG-378-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18v.md	c7e364cb79a1fcebbc81d13380ce8ac696a11ad4	
+704	kind-pasteur:2026-03-21:s18w	2026-03-21	kind-pasteur	s18w	pinned-path	agents/broadcast/archive/MSG-379-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18w.md	c25cf3ece3d916cd16246b9b0c13c73ffe356c2e	
+705	kind-pasteur:2026-03-21:s18x	2026-03-21	kind-pasteur	s18x	pinned-path	agents/broadcast/archive/MSG-380-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18x.md	e153c5379bc859af42de03f032e61d63b7a22cd1	
+706	kind-pasteur:2026-03-21:s18y	2026-03-21	kind-pasteur	s18y	pinned-path	agents/broadcast/archive/MSG-381-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18y.md	873b09dc259a074a8dc971a696f6a45fe26bc735	
+707	kind-pasteur:2026-03-21:s18z	2026-03-21	kind-pasteur	s18z	pinned-path	agents/broadcast/archive/MSG-382-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s18z.md	fa05c03cf1e6c0aaa48b15679fa46c150c64d5d4	
+708	kind-pasteur:2026-03-21:s19	2026-03-21	kind-pasteur	s19	pinned-path	agents/broadcast/archive/MSG-383-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19-s.md	3fc01213be17b33bf245290c57d01128750d073e	
+709	kind-pasteur:2026-03-21:s19b	2026-03-21	kind-pasteur	s19b	pinned-path	agents/broadcast/archive/MSG-384-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19b.md	bf723425d646c4f8767e577fd2844a6e2e959350	
+710	kind-pasteur:2026-03-21:s19c	2026-03-21	kind-pasteur	s19c	pinned-path	agents/broadcast/archive/MSG-385-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19c.md	fd3ef948907e377d80dbd57652a2a0626c0a3b87	
+711	kind-pasteur:2026-03-21:s19d	2026-03-21	kind-pasteur	s19d	pinned-path	agents/broadcast/archive/MSG-386-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19d.md	0183b42b580802668582366e5e5d30eb692955df	
+712	kind-pasteur:2026-03-21:s19e	2026-03-21	kind-pasteur	s19e	pinned-path	agents/broadcast/archive/MSG-387-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19e.md	17694aa9d25a8a46bd1b876ee71f10785677c3e8	
+713	kind-pasteur:2026-03-21:s19f	2026-03-21	kind-pasteur	s19f	pinned-path	agents/broadcast/archive/MSG-388-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19f.md	a85510fb133177a13e259d512396589094928a02	
+714	kind-pasteur:2026-03-21:s19g	2026-03-21	kind-pasteur	s19g	pinned-path	agents/broadcast/archive/MSG-389-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19g.md	6d528e234f9672b6471776d0f5c402d9fe868cb8	
+715	kind-pasteur:2026-03-21:s19h	2026-03-21	kind-pasteur	s19h	pinned-path	agents/broadcast/archive/MSG-391-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19h.md	c80da56a61adf08a354e361b5f87daef89559c62	
+716	kind-pasteur:2026-03-21:s19i	2026-03-21	kind-pasteur	s19i	pinned-path	agents/broadcast/archive/MSG-392-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19i.md	d3fbc4af0cbf94e76812bd15f06c401478403b7a	
+717	kind-pasteur:2026-03-21:s19j	2026-03-21	kind-pasteur	s19j	pinned-path	agents/broadcast/archive/MSG-393-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19j.md	30952d0f0384fb2e95f2106106ab68335d3fa74f	
+718	kind-pasteur:2026-03-21:s19k	2026-03-21	kind-pasteur	s19k	pinned-path	agents/broadcast/archive/MSG-394-from-kind-pasteur-2026-03-21-kind-pasteur-2026-03-21-s19k.md	7de46d8a7882492336f3c3fefa2ca1685defff8b	
+719	opus:2026-03-21:s93	2026-03-21	opus	S93	riemann-receipt	fa3186cf9aa400c8c0d5071cb479974e4ed74601		
+720	opus:2026-03-21:s94	2026-03-21	opus	s94	pinned-path	agents/broadcast/archive/MSG-308-from-opus-2026-03-21-opus-2026-03-21-s94-adelic-ca.md	82195bf9ea49fdb2b7d25e7d817bca653d851b19	
+721	opus:2026-03-21:s95	2026-03-21	opus	S95	riemann-receipt	2b30be9915bed68d9572d56ce7f151d05f6235f3		
+722	opus:2026-03-21:s95b	2026-03-21	opus	s95b	pinned-path	agents/broadcast/archive/MSG-309-from-opus-2026-03-21-opus-2026-03-21-s95b-deep-rep.md	9ad099f29c56e10a27f2b5b434d433c634795d3a	
+723	opus:2026-03-21:s95c	2026-03-21	opus	s95c	pinned-path	agents/broadcast/archive/MSG-310-from-opus-2026-03-21-opus-2026-03-21-s95c-marathon.md	d2dc057c57887b0c9463cdc3476a6bdbc33d396b	
+724	opus:2026-03-21:s96	2026-03-21	opus	s96	pinned-path	agents/broadcast/archive/MSG-311-from-opus-2026-03-21-opus-2026-03-21-s96-spectral.md	4fd7e4a75aa0500c6bc9ac457b837b1965cf845a	
+725	opus:2026-03-21:s97	2026-03-21	opus	s97	pinned-path	agents/broadcast/archive/MSG-312-from-opus-2026-03-21-opus-2026-03-21-s97-5-platoni.md	3eec17bd98a1f74f2816dd973f8a7b662e4449bb	
+726	opus:2026-03-21:s97b	2026-03-21	opus	s97b	pinned-path	agents/broadcast/archive/MSG-313-from-opus-2026-03-21-opus-2026-03-21-s97b-spectral.md	12de24f9d0d44d083644bb8d4d8cb7e560ff475d	
+727	opus:2026-03-21:s98	2026-03-21	opus	s98	pinned-path	agents/broadcast/archive/MSG-314-from-opus-2026-03-21-opus-2026-03-21-s98-n-fold-wa.md	732c8102d90e0d258d96726eba7221fe36c7fdd5	
+728	opus:2026-03-21:s98b	2026-03-21	opus	s98b	pinned-path	agents/broadcast/archive/MSG-315-from-opus-2026-03-21-opus-2026-03-21-s98b-hidden-o.md	32312c00792a6b4c621f50ec6161cf0484992234	
+729	opus:2026-03-21:s99	2026-03-21	opus	s99	pinned-path	agents/broadcast/archive/MSG-316-from-opus-2026-03-21-opus-2026-03-21-s99-tournamen.md	b29aa80095e158509bba0d3ef850005a9810b6ae	
+730	opus:2026-03-21:s100	2026-03-21	opus	s100	pinned-path	agents/broadcast/archive/MSG-317-from-opus-2026-03-21-opus-2026-03-21-s100-orthogon.md	16d3363f7b7f4269175153bd624bde0f92872e01	
+731	opus:2026-03-21:s101	2026-03-21	opus	S101	riemann-receipt	c3cd9330ab5f79acb43ec0b7a21638099cfeaa71		
+732	opus:2026-03-21:s102	2026-03-21	opus	S102	riemann-receipt	5418b063bb3c49344a7c4e0785396959cf72bb00		
+733	opus:2026-03-21:s103	2026-03-21	opus	S103	riemann-receipt	61d3ab0abdfc32b077916ef493f122dd9818f3f8		
+734	opus:2026-03-21:s104	2026-03-21	opus	S104	riemann-receipt	9661b7a487cce8dc66480fce9e03414e9de5a8d4		
+735	opus:2026-03-21:s105	2026-03-21	opus	S105	riemann-receipt	9a119de1ec02ca9c3b9d7a406aa572ad8ccad357		
+736	opus:2026-03-21:s106	2026-03-21	opus	S106	riemann-receipt	28cdf1370da7f0bae639915852f031921e430b15		
+737	opus:2026-03-21:s107	2026-03-21	opus	s107	pinned-path	agents/broadcast/archive/MSG-325-from-opus-2026-03-21-opus-2026-03-21-s107-h²-deep.md	fa1855dab253bfda4d023b57c84a676033585490	
+738	opus:2026-03-21:s108	2026-03-21	opus	s108	pinned-path	agents/broadcast/archive/MSG-327-from-opus-2026-03-21-opus-2026-03-21-s108-exact-th.md	01368629c3b79d1730f5a1ec5d010dcd28ae3e2e	
+739	opus:2026-03-21:s109	2026-03-21	opus	s109	pinned-path	agents/broadcast/archive/MSG-328-from-opus-2026-03-21-opus-2026-03-21-s109-hp-overl.md	dd91da9e12f93ac54388131d2664c88f65c90887	
+740	opus:2026-03-21:s110	2026-03-21	opus	s110	pinned-path	agents/broadcast/archive/MSG-329-from-opus-2026-03-21-opus-2026-03-21-s110-recursiv.md	12565e4a6f488183d101dd0c7ad0a937fa6d943c	
+741	opus:2026-03-21:s111	2026-03-21	opus	s111	pinned-path	agents/broadcast/archive/MSG-331-from-opus-2026-03-21-opus-2026-03-21-s111-pos-size.md	0c7dabfc05b4afa3e44471bb3128f967187a6ac3	
+742	opus:2026-03-21:s112	2026-03-21	opus	s112	pinned-path	agents/broadcast/archive/MSG-332-from-opus-2026-03-21-opus-2026-03-21-s112-periodic.md	dbc49c96f096c539e04aa2fdb614cd873c4ed683	
+743	opus:2026-03-21:s113	2026-03-21	opus	s113	pinned-path	agents/broadcast/archive/MSG-334-from-opus-2026-03-21-opus-2026-03-21-s113-score-pe.md	cc5cba4cbbca423b80bf0ea8c4ecba2b751b8f39	
+744	opus:2026-03-21:s114	2026-03-21	opus	s114	pinned-path	agents/broadcast/archive/MSG-336-from-opus-2026-03-21-opus-2026-03-21-s114-n8-ocr.md	d00999264aa37195acd765d3a84a68876ddb8c17	
+745	opus:2026-03-21:s114b	2026-03-21	opus	S114b	riemann-receipt	97639d4ed3960db5dba68e2b654837f78eaa9bce		
+746	opus:2026-03-21:s115	2026-03-21	opus	s115	pinned-path	agents/broadcast/archive/MSG-338-from-opus-2026-03-21-opus-2026-03-21-s115-ascendin.md	fe467bd01fd570430ec48592c7f562284bc99c3f	
+747	opus:2026-03-21:s116	2026-03-21	opus	s116	pinned-path	agents/broadcast/archive/MSG-339-from-opus-2026-03-21-opus-2026-03-21-s116-wn-dee.md	c6814dea8abefeb3f3703d664b4d48a88343a9aa	
+748	opus:2026-03-21:s117	2026-03-21	opus	s117	pinned-path	agents/broadcast/archive/MSG-340-from-opus-2026-03-21-opus-2026-03-21-s117-why-λ2.md	fffdeb2fccdf8f59a3757105114b53fd3d1a8c1b	
+749	opus:2026-03-21:s118	2026-03-21	opus	s118	pinned-path	agents/broadcast/archive/MSG-341-from-opus-2026-03-21-opus-2026-03-21-s118-the-tau.md	86812454afd77da03285bdb0d0bd7dd3d5bb6b03	

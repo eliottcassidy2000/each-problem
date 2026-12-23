@@ -78,10 +78,18 @@
       "output": "a000568/shannon-s103-effective-e-run-cycle-cover-permanent-determinant.md",
       "commit": "a349e6b408d6ab338b04eb01489c3c02f806d4e3",
       "proof": "all-order cycle-cover permanent/determinant e-run recurrence; exact Skolem zeros 1,10; 4180 determinant and 609 permanent replays"
+    },
+    {
+      "index": 5115,
+      "raw_index": 5120,
+      "id": "S104",
+      "output": "generalized-fermat/shannon-s104-projective-k4-abc-exact-radical-factor-splits.md",
+      "commit": "6e0dcf0a2fa7d596752ed7558558bb43ff52b3b2",
+      "proof": "all primitive K4 factor splits globally realized, exact radical and affine subclass, 3212 HNF chart replays"
     }
   ],
-  "next_index": 5115,
-  "next_id": "S104",
+  "next_index": 5116,
+  "next_id": "S105",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -110,6 +118,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5120,
+  "raw_next_index": 5121,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

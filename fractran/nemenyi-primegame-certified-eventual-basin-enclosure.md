@@ -30,7 +30,7 @@ The exact total enumerated density is .062083575448886... . Add the exact onehot
 
 ## Classification and finite computation
 
-Use the archive's total basin theorem. For k≤1 its invariant escape predicate suffices. While k>1, apply first-enabled ordered rules and stop either at that domain or at a periodic point (two/four? only periods two and six, per S129/S135). Cache classifications of visited states and their predecessors. The archive's nonincreasing positive-control budgets T,Q,k guarantee totality. In this bank T≤23 and Q≤18, k≤5, so data digits <64 and control digits ≤5; pack exactly using radix64 data and radix6 control places, well within 2^53. Thus memo keys are injective and integer-exact, not hashed approximate states. The run used 3,180,420 nonterminal steps/cache entries.
+Use the archive's total basin theorem. For k≤1 its invariant escape predicate suffices. While k>1, apply first-enabled ordered rules and stop either at that domain or at a periodic point (only least periods two and six, per S129/S135). Cache classifications of visited states and their predecessors. The archive's nonincreasing positive-control budgets T,Q,k guarantee totality. In this bank T≤23 and Q≤18, k≤5, so data digits <64 and control digits ≤5; pack exactly using radix64 data and radix6 control places, well within 2^53. Thus memo keys are injective and integer-exact, not hashed approximate states. The run used 3,180,420 nonterminal steps/cache entries.
 
 Standalone JS replay (large but finite):
 

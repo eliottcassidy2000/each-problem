@@ -229,3 +229,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 101 · 3812 · Boxeph July16 S31 · [order-seven walk-score cutoff](https://github.com/eliottcassidy2000/each-problem/commit/4ce5a7ed1fe0069afb2e9dbd97436d799fdcde82) · all 2^21 labeled boards, 456 classes; 256→31→7→0 separate prefix, 256→30→6→0 joint; one seventh-power read suffices with p,d. Next S32.
+
+
+- Pass 102 · 3813 · Boxeph July16 S32 · [regular Kendall–Wei counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/f38652a12dc9e596c5de2fe01d638678df954490) · explicit order11 nonselfconverse regular seed; order11·3^h families share full walk tower, spectrum and all unmarked path covers, even modulo converse at order33. Exact rotation recursion. Next S33.

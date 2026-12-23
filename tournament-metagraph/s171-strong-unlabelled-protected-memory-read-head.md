@@ -54,3 +54,6 @@ Independently calculated both Q seed H and F(2) by exact subset path convolution
 * [Atlas fixed-short ledger](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/fixed-fiber-ledger/README.md): complete profile preserved at every codeword; stronger pointed read retains the named block.
 
 No general solution of Chan–Pak follows from these read contexts. The critical achievement is exact strong storage with protected unlabelled distance and cheap strong readout.
+
+## Credit after opening the next historical packet
+[S172's archived one-feedback-vertex storage](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session172_memory_dynamics_20261103/spectrum/NOTE.md) already accomplished strong storage, labelled protection and local one-vertex reads using 5M+1 vertices, one less than our triangle wrapper. Its theorem explicitly retains labelled distance only. Our distinct improvements are exact global quotient isometry for equal-sized SCC alphabets, unknown-relabeling error/erasure decoding, and a simpler uniform read formula for every block under the two-guard isometric wrapper. Thus the strongness/cheap-read existence by itself was already archived; the next S172 target is deletion resilience and the metric of its more economical wrapper.

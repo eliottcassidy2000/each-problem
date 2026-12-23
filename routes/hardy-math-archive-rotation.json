@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5276,
+  "next_index": 5277,
   "completed": [
     {
       "index": 5227,
@@ -303,6 +303,12 @@
       "id": "S230",
       "commit": "780d60d57ffa6a141839c3bf4c213d851d1d78ae",
       "path": "tournaments/hardy-math-lap-049-s230-critical-W-prime-power-sieve.md"
+    },
+    {
+      "index": 5276,
+      "id": "S231",
+      "commit": "a7a889d249b333e93129169f57079595e8ce5e7d",
+      "path": "tournaments/hardy-math-lap-050-s231-context-placement-capacity.md"
     }
   ],
   "initial_manifest": {

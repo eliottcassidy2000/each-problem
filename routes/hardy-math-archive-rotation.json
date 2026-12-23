@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5296,
+  "next_index": 5297,
   "completed": [
     {
       "index": 5227,
@@ -423,6 +423,12 @@
       "id": "S246",
       "commit": "7bf1072b25a8a7c264b99b91afed56a7a7ded65b",
       "path": "chan-pak/hardy-archive-5295-new-rank-one-reset-families.md"
+    },
+    {
+      "index": 5296,
+      "id": "S247",
+      "commit": "cd19ac5bdccc42ec7172cf7e673d93b205f6cf06",
+      "path": "chan-pak/hardy-archive-5296-charge-slice-complete-smith-gauge.md"
     }
   ],
   "initial_manifest": {

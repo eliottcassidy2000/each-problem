@@ -831,9 +831,13 @@
     {
       "session": 249,
       "path": "chan-pak/archive-s249-exact-mass-from-flat-hankel.md"
+    },
+    {
+      "session": 250,
+      "path": "tournament-tiling/archive-s250-krawtchouk-ball-read.md"
     }
   ],
-  "next": "00-navigation/S250.md|05-knowledge/results/session250_sixteen_20261110",
+  "next": "8e1b11b615a3ac111ac1baacaa5a26060b27139d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -854,7 +858,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S250",
+  "next_session_id": "kind-pasteur:2026-11-11:S23",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -426,4 +426,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 198 | 5227 | S207 | [Eventual asymmetric padding ray separation](../tournament-metagraph/s207-eventual-asymmetric-padding-ray-separation.md) — 092eee8b5988d2f6bac8b32236e6b9fbd1088b86 |
 
-Current next index **5228 = S208**, completed **198/5432**.
+| 199 | 5228 | S208 | [Exact minimum odd forest UST census](../tournament-metagraph/s208-exact-minimum-odd-forest-ust-census.md) — b8179f9c83ddb425f51941e8f3397711c2ee8a59 |
+
+Current next index **5229 = S209**, completed **199/5432**.

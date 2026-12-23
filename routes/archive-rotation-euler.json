@@ -1003,9 +1003,13 @@
     {
       "session": 286,
       "path": "chan-pak/archive-s286-central-genus-invariant.md"
+    },
+    {
+      "session": 287,
+      "path": "chan-pak/archive-s287-exact-dyadic-precision-menu.md"
     }
   ],
-  "next": "05-knowledge/results/session287_padic_cores_20261112",
+  "next": "05-knowledge/results/session288_twin_lengths_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1026,7 +1030,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S287",
+  "next_session_id": "S288",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

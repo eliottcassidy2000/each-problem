@@ -200,4 +200,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 85 | 5114 | S101 | [All-suffix denominator quotient injectivity](../collatz/nemenyi-all-suffix-denominator-quotient-injective.md) — 73eff3a182601c8ccd495264eb108a7c35706cf9 |
 
-Current next index **5115 = S102**, completed **85/5432**.
+| 86 | 5115 | S102 | [Singular-prime Pfaffian radical port tariff](../tournament-metagraph/nemenyi-singular-prime-pfaffian-radical-port-tariff.md) — caf3dd2c3af2ab70d159c44796f08a0f0d03e83e |
+
+Current next index **5116 = S103**, completed **86/5432**.

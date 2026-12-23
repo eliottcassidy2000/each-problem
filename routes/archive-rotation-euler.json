@@ -879,9 +879,13 @@
     {
       "session": 255,
       "path": "collatz/archive-s255-opposite-sign-inverse-orbits.md"
+    },
+    {
+      "session": 256,
+      "path": "chan-pak/archive-s256-optimal-integral-cyclic-probes.md"
     }
   ],
-  "next": "00-navigation/S256.md|05-knowledge/results/session256_chan_pak_triples_20261111",
+  "next": "00-navigation/S257.md|05-knowledge/results/session257_permutohedron_squares_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -902,7 +906,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S256",
+  "next_session_id": "S257",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

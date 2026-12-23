@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5246,
+  "next_index": 5247,
   "completed": [
     {
       "index": 5227,
@@ -123,6 +123,12 @@
       "id": "S212",
       "commit": "ed3fd3ef911a043fe44b4eb0d7f7b6327b5f0f28",
       "path": "tournaments/hardy-math-lap-019-s212-sharp-feedback-two-cycle-ceiling.md"
+    },
+    {
+      "index": 5246,
+      "id": "S213",
+      "commit": "6e52fb8f26b9f472e5f1bf25f22378c6722fa692",
+      "path": "tournaments/hardy-math-lap-020-s213-bernoulli-convolution-comb-limit.md"
     }
   ],
   "initial_manifest": {

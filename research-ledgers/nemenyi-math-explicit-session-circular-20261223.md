@@ -290,4 +290,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 130 | 5159 | S143 | [Sharp binary carousel arc decoder](../tournament-reconstruction/s143-sharp-binary-carousel-arc-decoder.md) — a3466201c1dd16ea9bf496b6c08bed30507b335e |
 
-Current next index **5160 = S144**, completed **130/5432**.
+| 131 | 5160 | S144 | [Multi-periodic MRB hidden entire repair](../mrb-constant/s144-multi-periodic-hidden-entire-repair.md) — 00585b4bc3a2faa22261281064a30f183bca4c06 |
+
+Current next index **5161 = S145**, completed **131/5432**.

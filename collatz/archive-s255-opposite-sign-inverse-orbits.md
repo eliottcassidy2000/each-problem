@@ -1,0 +1,9 @@
+# An exact overlap rule for opposite signed inverse ladders
+
+Source: [math Session 255, signed table atlas](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session255_modular_collatz_20261111/collatz_dictionary/README.md). For a positive odd accelerated target y prime to 3 and sign s, the inverse ladder is x_j=(A_s4^j−s)/3 with A_s=2^k y and k∈{1,2} selected by 2^k y≡s mod3. This note characterizes when two signs share a marked residue bank, and keeps that distinct from sharing a physical start.
+
+Modulo 3^a every individual ladder visits every residue exactly once in its period 3^a: the archived period gives that many distinct residues. The opposite-sign comparison thus hides on this unmarked ternary read. More generally, for L=3^a H with gcd(H,6)=1, let P_s and P_t be two ladders, potentially with different targets. A shared source residue requires
+    A_s4^j−A_t4^k ≡ s−t mod 3L.
+This is an exact intersection test, not independent comparison of the residue periods. For equal targets y and opposite signs, a simple obstruction follows: if gcd(y,H)>1, it divides the left side but cannot divide the right side ±2. The two unmarked source banks are disjoint modulo L in that case even though both separately project surjectively onto the ternary component.
+
+**A literal meeting is much rarer.** For the same positive odd target y under both signs, equality as integers gives y(2^u−2^v)=2 with u and v positive. Thus y=1 and the only exponents are u=2,v=1; the common source is x=1, since 3·1+1=4 and 3·1−1=2. In particular no other common physical start survives all residue tests *at a fixed pair of indices*, even though every finite ternary read alone admits an overlap with freely chosen indices. This distinguishes an inverse-limit phase compatible with each finite read from a common integer edge. It makes no claim about forward descent or the existence of joins to different targets.

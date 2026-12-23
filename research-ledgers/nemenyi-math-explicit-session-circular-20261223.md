@@ -48,4 +48,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 9 | 5038 | S41 | [Uniform Fibonacci branch distance from periodic tapes](../gilbreath/nemenyi-fibonacci-branch-uniform-periodic-obstruction.md) — 48c96b2069ec233dd578f9863709bf639637ec11 |
 
-Current next index **5039 = S42**, completed **9/5432**.
+| 10 | 5039 | S42 | [Exact second permutation sign-moment gap](../a000568/nemenyi-permutation-sign-moment-second-gap.md) — a0f2592483d392f734671aa1f417badf1a9b3fdd |
+
+Current next index **5040 = S43**, completed **10/5432**.

@@ -963,9 +963,13 @@
     {
       "session": 276,
       "path": "chan-pak/archive-s276-target-fiber-binomial-expansion.md"
+    },
+    {
+      "session": 277,
+      "path": "chan-pak/archive-s277-mersenne-face-binary-inverse.md"
     }
   ],
-  "next": "00-navigation/S277.md|05-knowledge/results/session277_absolute_recovery_20261112",
+  "next": "00-navigation/S278.md|05-knowledge/results/session278_signed_corrections_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -986,7 +990,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S277",
+  "next_session_id": "S278",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

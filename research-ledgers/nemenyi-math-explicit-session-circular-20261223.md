@@ -304,4 +304,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 137 | 5166 | S150 | [Sharp prefix monotonicity and polynomial-ray prime barrier](../tournament-spectrum/s150-monotone-prefix-and-polynomial-ray-prime-barrier.md) — c76fb088aadd052347e53cdab82702ee3dc5101d |
 
-Current next index **5167 = S151**, completed **137/5432**.
+| 138 | 5167 | S151 | [Positive mean closed-side metagraph gap](../tournament-metagraph/s151-positive-mean-closed-side-gap.md) — de0cdeedd7ef6e18fdc457035e2350f267a16810 |
+
+Current next index **5168 = S152**, completed **138/5432**.

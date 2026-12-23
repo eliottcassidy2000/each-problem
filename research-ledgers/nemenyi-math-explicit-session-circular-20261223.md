@@ -24,4 +24,6 @@ The expanded [4,279-record manifest](https://github.com/eliottcassidy2000/each-p
 |---:|---:|---|---|
 | 5 | 3897 | S37 | [Exact cycle-gas real-root count](../a000568/nemenyi-one-back-arc-cycle-gas-exact-real-root-count.md) — af5fa3df555a7ad1adc4df3fc9340bbe5c99712a |
 
-Current next index: **3898** (S38). Completed 5/4279.
+| 6 | 3898 | S38 | [All-primary switch stability](../a000568/nemenyi-metagraph-rank-two-switch-all-primary-stability.md) — c4cc0cb714cecf443702ab486c6296579dd24663 |
+
+Current next index: **3899** (S39). Completed 6/4279.

@@ -398,4 +398,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 184 | 5213 | S197 | [Cycle-path orbit mass and joint rigidity](../tournament-spectrum/s197-cycle-path-orbit-mass-and-joint-rigidity.md) — d4d1e6bbc46924abb903f9b845229d79c64ee9f2 |
 
-Current next index **5214 = S198**, completed **184/5432**.
+| 185 | 5214 | S198 | [Exact minimum source height clock](../tournament-spectrum/s198-exact-minimum-source-height-clock.md) — ff06ccfac099aaee22054f984b407fb14170638a |
+
+Current next index **5215 = S199**, completed **185/5432**.

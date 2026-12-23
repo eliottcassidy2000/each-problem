@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5290,
+  "next_index": 5291,
   "completed": [
     {
       "index": 5227,
@@ -387,6 +387,12 @@
       "id": "S240",
       "commit": "4b1682f820ef740a8532e9dd4015676b02451f8e",
       "path": "tournament-reconstruction/hardy-archive-5289-skew-row-matching-cycle-classification.md"
+    },
+    {
+      "index": 5290,
+      "id": "S241",
+      "commit": "401c46deb1863d9ec70b5d841b359999d2e7b8d2",
+      "path": "chan-pak/hardy-archive-5290-two-burst-prime-phase-covariance.md"
     }
   ],
   "initial_manifest": {

@@ -1,7 +1,7 @@
 {
-  "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+  "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
   "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "definition": "One archived numbered research session (grouped across its packets), each separately dated explicitly named session directory, and each distinct dated historical session-log heading. Dated unnumbered results that do not identify themselves as sessions are source artifacts, not extra sessions. Numbered entries with missing dates use nearest prior pinned chronological number date, marked inferred. Unrecoverable IDs are not invented.",
+  "definition": "Riemann's merged named-session register: full nonmerge history scan for explicit dated agent/session prefixes, setup-only receipts excluded, reconciled with Hardy's explicit-session manifest. Date order; stable manifest tie order within each day.",
   "missing_numbered": [
     1,
     2,
@@ -21,34 +21,35 @@
     301,
     308
   ],
-  "count": 367,
-  "start_id": "numbered-163",
-  "start_index": 178,
+  "count": 4279,
+  "start_id": "S163",
+  "start_index": 4044,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
     {
-      "id": "numbered-163",
+      "id": "S163",
       "commit": "ce91092aaf0ffb37e9a67c5759bd9b18f0d50efd"
     },
     {
-      "id": "numbered-164",
+      "id": "S164",
       "commit": "6f6fd72a013b2e1501acfdca436e3765976947fe"
     },
     {
-      "id": "numbered-165",
+      "id": "S165",
       "commit": "0dc268c703f13964098dabdc87369ed3c824797a"
     },
     {
-      "id": "numbered-166",
+      "id": "S166",
       "commit": "29ebd37021879f70fbe9af43f366fa29612b60bc"
     },
     {
-      "id": "numbered-167",
+      "id": "S167",
       "commit": "8c2194a05ec6ce2bcbc552ef5d105f54c40090f6"
     }
   ],
-  "next_id": "numbered-168",
-  "next_index": 183,
-  "coverage_note": "Hardy's larger verified full-tree manifest replaces the initial connector-limited inventory; preserve original random start identity, not a second draw. Numbered IDs listed as unrecovered and any previously uncatalogued distinct historical sessions remain explicit reconciliation work. Unnumbered result packets are supporting source evidence."
+  "next_id": "S168",
+  "next_index": 4049,
+  "coverage_note": "The previously selected S163 identity has not changed. The five completed records map consecutively to expanded indices 4044–4048. Unmarked receipts and result artifacts are not fabricated as separate sessions. Newly discovered explicit sessions still require deduplication before final wrap.",
+  "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json"
 }

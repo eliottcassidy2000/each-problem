@@ -241,3 +241,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 105 · 3816 · Boxeph July16 S35 · [Guy quadruple parity and Pell rails](https://github.com/eliottcassidy2000/each-problem/commit/c191ea322d426c7eda10a525ff524b3396f6ff83) · repeated-coordinate exact centered moments, even positive Z never square, two triangular-value Pell reductions, first 201 indices each; 168 event panels. Next S36.
+
+
+- Pass 106 · 3817 · Boxeph July16 S36 · [all locally transitive Guy tangencies and regular Gram shell](https://github.com/eliottcassidy2000/each-problem/commit/b77ec3b5f081cf39856d411e0fdbcd8ea3ed15b8) · orders4,5,6,7,9 only; orbit census and exact regular common-neighbor covariance shell. Next S37.

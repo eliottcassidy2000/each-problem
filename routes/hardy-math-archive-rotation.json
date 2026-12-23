@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5333,
+  "next_index": 5334,
   "completed": [
     {
       "index": 5227,
@@ -645,6 +645,12 @@
       "id": "S277",
       "commit": "b1c8411b91d5a885afc2ee30236274ed8b5aa9a3",
       "path": "tournament-enumeration/hardy-5332-walk-aggregate-visible-skew-spectrum.md"
+    },
+    {
+      "index": 5333,
+      "id": "S278",
+      "commit": "c000419cf5eda47fe41bb43cb148f9b98df280de",
+      "path": "chan-pak/hardy-5333-linear-signed-correction-depth-threshold.md"
     }
   ],
   "initial_manifest": {

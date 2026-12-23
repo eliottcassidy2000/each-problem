@@ -1295,9 +1295,13 @@
     {
       "session": "kind-pasteur:2026-03-05:s2",
       "path": "tournament-tiling/archive-mar05-s2-translation-cycle-divisibility.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S3",
+      "path": "tournament-tiling/archive-mar05-expected-insertion-cancellation.md"
     }
   ],
-  "next": "4b62fc72f435f9e4e38183cd54c60920932bb363",
+  "next": "7aa5c2bace0ea7db569663098fa2d4a13a3d95a3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1318,7 +1322,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S3",
+  "next_session_id": "kind-pasteur:2026-03-05:S4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

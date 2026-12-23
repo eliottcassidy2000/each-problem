@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5303,
+  "next_index": 5304,
   "completed": [
     {
       "index": 5227,
@@ -465,6 +465,12 @@
       "id": "kind-pasteur:2026-11-11:S25",
       "commit": "be1b75332bc89c20ba1f00849615ffeb78caec67",
       "path": "jacobian-conjecture/hardy-archive-5302-general-linear-in-y-stein-kernel.md"
+    },
+    {
+      "index": 5303,
+      "id": "opus:2026-11-11:S92",
+      "commit": "a35f39b0a5b3bba6a5b0e498e1ffeb7eb6270495",
+      "path": "chan-pak/hardy-archive-5303-jacobi-series-shift-covariance.md"
     }
   ],
   "initial_manifest": {

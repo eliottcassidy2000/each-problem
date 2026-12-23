@@ -551,10 +551,18 @@
       "output": "square-sum/shannon-s158-exact-scc-budget-growth-in-square-sum-code.md",
       "commit": "5eca75a5762ec54dddd9e2b02669cd7484463947",
       "proof": "square-sum product code exact SCC c count binom(L+1,2c−1); asymptotic fixed height sqrt2·2^(c−1)/(2c−1)! T^(c−1/2)(log T)^(c−1), weighted simplex and anchored-run integral"
+    },
+    {
+      "index": 5174,
+      "raw_index": 5179,
+      "id": "S159",
+      "output": "chan-pak/shannon-s159-interval-cycle-gas-fibonacci-and-local-limit.md",
+      "commit": "d104e01e0d93c32022e7a7f50757ed7cb09823fc",
+      "proof": "full odd-cycle packing coefficient binomial run sums, Fibonacci specialization J_m(1)=F_(2m+2), exact top-layer count by m mod3, three-state activity law and uniform local Gaussian limit;35 literal coefficients"
     }
   ],
-  "next_index": 5174,
-  "next_id": "S159",
+  "next_index": 5175,
+  "next_id": "S160",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -583,6 +591,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5179,
+  "raw_next_index": 5180,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

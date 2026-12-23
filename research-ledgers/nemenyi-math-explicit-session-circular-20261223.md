@@ -222,4 +222,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 96 | 5125 | S112 | [Prime-bank prefix count rank and uniform orbits](../tournament-class-counts/nemenyi-prime-bank-prefix-count-rank-uniform-orbits.md) — 72a319cf23c0c4a5f2f84f8967ab89061fe48c93 |
 
-Current next index **5126 = S113**, completed **96/5432**.
+| 97 | 5126 | S113 | [Collective phase first unordered arity](../tournament-metagraph/nemenyi-collective-phase-first-unordered-arity.md) — 20eba5bcc7c5886f1967b240b9280c341e987bee |
+
+Current next index **5127 = S114**, completed **97/5432**.

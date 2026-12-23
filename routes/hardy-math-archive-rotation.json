@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5259,
+  "next_index": 5260,
   "completed": [
     {
       "index": 5227,
@@ -201,6 +201,12 @@
       "id": "S221",
       "commit": "3d1fc84cac64531e2bccabce23667d10a607ab1e",
       "path": "tournaments/hardy-math-lap-032-s221-rule184-ferrers-time-law.md"
+    },
+    {
+      "index": 5259,
+      "id": "S222",
+      "commit": "2ec091c68d8ddbd2e0791f23c9e3b3dd745d97f6",
+      "path": "tournaments/hardy-math-lap-033-s222-diagonal-cut-expansion.md"
     }
   ],
   "initial_manifest": {

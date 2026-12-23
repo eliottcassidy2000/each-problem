@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5312,
+  "next_index": 5313,
   "completed": [
     {
       "index": 5227,
@@ -519,6 +519,12 @@
       "id": "S256",
       "commit": "284d578f27b0dd57bf136792c769e89d131d48c7",
       "path": "chan-pak/hardy-5311-cyclic-gram-square-ternary-fence.md"
+    },
+    {
+      "index": 5312,
+      "id": "S257",
+      "commit": "e56e09b72f7a0557a2d07ca27ac6a9f28b0a80fc",
+      "path": "square-sum/hardy-5312-multiseam-negative-incidence-sector.md"
     }
   ],
   "initial_manifest": {

@@ -50,3 +50,6 @@ C(a,b,c) ~ (m!)²/m S(b,m)S(c,m)m^a,
 as a->infty. This follows by the leading j^a term of the standard finite-difference Stirling sum; m=1 is allowed, with C constant. The closable path fraction (a+b+c)C/H therefore tends to zero exponentially in this unbalanced family. Balanced and fixed-arm limits are genuinely different observers; neither alone prices an arbitrary sequence of aspect ratios.
 
 The limiting positive fraction in the balanced family may be useful for Chan–Pak homogeneous construction obstructions, but it does not create a missing prime-count witness or settle general tournament class parity.
+
+
+Exact BigInt Stirling recurrence controls (ratios truncated to six decimals): n=5,10,20,40,80 give 0.559177,0.511644,0.487220,0.474739,0.468438, respectively, compared with the proved limit 0.4620981204… .

@@ -166,10 +166,18 @@
       "output": "aliquot/shannon-s114-one-aliquot-step-full-language-separation.md",
       "commit": "c4b2f4d7ecff9b9dfc0ff3c89c02b361cbf0b0b9",
       "proof": "full unrestricted dilation/aliquot language separates all positive integers, one actual aliquot step optimal; 119 controls"
+    },
+    {
+      "index": 5126,
+      "raw_index": 5131,
+      "id": "S115",
+      "output": "tournament-switching/shannon-s115-all-dihedral-sylow-even-masses.md",
+      "commit": "47cc256bb1bff482829ae14815503f757f234ff3",
+      "proof": "complete all-dihedral Sylow even-order mass and centralizer weights; 52,512 direct matrix checks"
     }
   ],
-  "next_index": 5126,
-  "next_id": "S115",
+  "next_index": 5127,
+  "next_id": "S116",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -198,6 +206,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5131,
+  "raw_next_index": 5132,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

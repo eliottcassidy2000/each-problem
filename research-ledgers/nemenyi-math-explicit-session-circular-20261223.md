@@ -156,4 +156,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 63 | 5092 | opus 2026-10-28 S67 | [Borwein crossing signed exponential window](../borwein-integrals/nemenyi-crossing-signed-exponential-window.md) — d88dcf076c3696272758cc707f84bcb46152ad8c |
 
-Current next index **5093 = opus 2026-10-28 S68**, completed **63/5432**.
+| 64 | 5093 | opus 2026-10-28 S68 | [Pythagorean Frey Paley eight-torsion](../birch-swinnerton-dyer/nemenyi-pythagorean-frey-paley-eight-torsion.md) — 5d7d13f6e2f1774c5445bd44434ecc9d5cdfc385 |
+
+Current next index **5094 = S81**, completed **64/5432**.

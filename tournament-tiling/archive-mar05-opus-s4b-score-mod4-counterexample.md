@@ -1,0 +1,7 @@
+# March 5 opus S4b: the score sequence already loses H mod 4 at order five
+
+[Historical backlog](https://github.com/eliottcassidy2000/math/blob/2123224bafb36fdaf1522b4d72e62df852760d07/00-navigation/INVESTIGATION-BACKLOG.md), INV-011, asks whether the score sequence determines Hamilton count modulo four. The answer is no, even after just one arc changes and only the names of two score values swap.
+
+Number vertices 0,…,4 and order upper pairs lexicographically starting at bit 0. A one bit at (i,j), i<j, means i→j. The masks 40 and 41 differ only at (0,1); their sorted scores are both (1,2,2,2,3). The exact counts are H=15 and 13 respectively. Both have four directed triangles. Since there is room for at most one odd cycle in a packing, the activity-two identity gives H=1+2(C₃+C₅), so their pentagon counts are 3 and 2 respectively. Hence the score sequence has forgotten the precise parity that S263 detects in the length ledger.
+
+Independent verification: for each mask build the adjacency, initialize D({j},j)=1, and set D(S,j)=Σ_(i∈S−j) D(S−j,i)·a_ij. The full final rows are given by this recurrence and sum to the two numbers above. At order at most four, there is no odd cycle longer than three and no disjoint pair of odd cycles, so the triangle count from the score sequence determines H. Thus five is sharp for the mod-four failure. This is a literal one-bit change in the arcs, not a comparison between two incompatible counting conventions.

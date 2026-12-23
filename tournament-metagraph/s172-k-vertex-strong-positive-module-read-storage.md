@@ -61,3 +61,6 @@ For an independent small instance, M=2, j=1, k=2, all four binary storage words 
 * [Rooted-size-change atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/rooted-size-change/README.md): the k-cut both establishes deletion resilience and is a canonical recovery mark.
 
 This resolves the historical stronger storage connectivity target but leaves arbitrary-relabeling metric protection for this more economical wrapper, and exact positive odd Hamilton-count coverage, open. 
+
+## Credit from the next chronological packet
+The archive's [S173 spectrum packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session173_modular_clocks_20261103/spectrum/NOTE.md) already proves the arbitrary r-feedback-module resilience ladder, unique r-cut, full-profile equality and one-vertex responses, including the same r=2 counts. These are historical results, not independently new. Our separate added statements are the explicit minimum-overhead proof for induced-core k-strong extension and the general strictly increasing Hamilton read comparison in every uniform outer module context, extracted directly from the positive coefficient difference. The two independent derivations agree.

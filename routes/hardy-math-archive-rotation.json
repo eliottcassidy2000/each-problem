@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5336,
+  "next_index": 5337,
   "completed": [
     {
       "index": 5227,
@@ -663,6 +663,12 @@
       "id": "S280",
       "commit": "1984573216a0126fb0d470e47c7ba1112e78c310",
       "path": "frontier/hardy-archive-05335-s280-projective-content-and-totient-fibres.md"
+    },
+    {
+      "index": 5336,
+      "id": "S281",
+      "commit": "6e025e51b2f4b98551feba5ae92e43fa26283017",
+      "path": "frontier/hardy-archive-05336-s281-exact-receiver-preparation-phase.md"
     }
   ],
   "initial_manifest": {

@@ -607,10 +607,18 @@
       "output": "tournament-representation/shannon-s165-sharp-growing-slot-plancherel-threshold.md",
       "commit": "974f7c710b73d9bce23a8e0e920540494dcde1eb",
       "proof": "sharp growing slot rank n^(2/3) Plancherel threshold via exact chi-square formula, weighted unused-slot factorial moment asymptotic and central transposition second moment; strong witnesses;4040 controls"
+    },
+    {
+      "index": 5181,
+      "raw_index": 5186,
+      "id": "S166",
+      "output": "metagraph/shannon-s166-reflection-critical-group-integral-gluing.md",
+      "commit": "68353de64a7d454ec69575a9dad613346305ba1b",
+      "proof": "exact integer reflection-voltage Laplacian crossblock (PS-SQ)/2, tree formula tau_W det Q/2^v, dyadic snake correction and parity-compatible abstract C40 vs C10×C4;1700 lifts,16339 entries"
     }
   ],
-  "next_index": 5181,
-  "next_id": "S166",
+  "next_index": 5182,
+  "next_id": "S167",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -639,6 +647,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5186,
+  "raw_next_index": 5187,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

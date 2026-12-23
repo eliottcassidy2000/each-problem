@@ -851,9 +851,13 @@
     {
       "session": "opus:2026-11-11:S92",
       "path": "chan-pak/archive-20261111-s92-inverse-local-smith.md"
+    },
+    {
+      "session": "opus:2026-11-11:S93",
+      "path": "chan-pak/archive-20261111-s93-cyclic-autocorrelation-test.md"
     }
   ],
-  "next": "e07f05b9fee231e59ba7c474fd52c59bc63d3980",
+  "next": "adb804e215dab463c3f34c286984b387251832af",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -874,7 +878,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-11:S93",
+  "next_session_id": "opus:2026-11-11:S94",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -663,9 +663,13 @@
     {
       "session": 219,
       "path": "chan-pak/archive-s219-smooth-fiber-leading-coefficient.md"
+    },
+    {
+      "session": 220,
+      "path": "chan-pak/archive-s220-parametric-cylinder-lower-envelope.md"
     }
   ],
-  "next": "00-navigation/S220.md|05-knowledge/results/session220_binary_envelopes_and_selectors_20261107",
+  "next": "00-navigation/S221.md|05-knowledge/results/session221_computation_to_construction_20261107",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -686,7 +690,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S220",
+  "next_session_id": "S221",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

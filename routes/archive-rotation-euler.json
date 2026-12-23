@@ -1287,9 +1287,13 @@
     {
       "session": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
       "path": "collatz/archive-low-reserve-two-rail-descent.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S1",
+      "path": "tournament-tiling/archive-mar05-paley-deleted-pair-and-triple-orbits.md"
     }
   ],
-  "next": "b2a2592b968bc39ed74364a5065092a2147f06f6",
+  "next": "agents/broadcast/archive/MSG-001-from-kind-pasteur-2026-03-05-kind-pasteur-2026-03-05-s2-ad.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1310,7 +1314,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S1",
+  "next_session_id": "kind-pasteur:2026-03-05:s2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -444,4 +444,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 207 | 5236 | kind-pasteur:2026-11-07:S16 | [Strong self-converse mod4 imbalance](../tournament-metagraph/kps-s16-strong-self-converse-mod4-imbalance.md) — 76a16fe9caca0a8794eec5e06af38e86b113d0e0 |
 
-Current next index **5237 = opus:2026-11-07:S85**, completed **207/5432**.
+| 208 | 5237 | opus:2026-11-07:S85 | [Sharp face topology robustness](../tournament-geometry/opus-s85-sharp-face-topology-robustness.md) — dfa3aba19de545c456998850a86cc37acfb1fab6 |
+
+Current next index **5238 = S214**, completed **208/5432**.

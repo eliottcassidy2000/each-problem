@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2309,
-  "next_id": "mac-mini:2026-06-22:S54",
+  "next_index": 2310,
+  "next_id": "mac-mini:2026-06-22:S55",
   "completed": [
     {
       "index": 2283,
@@ -359,6 +359,20 @@
         "0344bc487e07851d8e213d7cb0e44c88febc585e",
         "deacbf643444e10fb293beed45d287e32d22a616",
         "61d9caa2e45e34eee441ef644a0b4422bd16ebaa"
+      ]
+    },
+    {
+      "index": 2309,
+      "id": "mac-mini:2026-06-22:S54",
+      "source": "0e54f7bf4f89b117d198cb91193fa94215c5e9f0",
+      "research_source": "f42667ca9dc44a44a56eb09e353132b091277cd9",
+      "output": "lonely-runner/erdos-named-02309-s54-divisibility-compensation-exact-residue-profile-count.md",
+      "commit": "a9173dc451a265ea9ac0f3190104c3155311acdf",
+      "proof": "exact prime-atom CRT feasibility; all-order local battery Burnside counts, 12 n14 types all globally slack lifts",
+      "support": [
+        "f09e0bcfcd52630ac34103737aaefd1afb874080",
+        "810f741c9156898cd9b14dae08e7e9eb34445b44",
+        "b2b4b82f297be98d0ea58c63d44793d552d9a7c9"
       ]
     }
   ],

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **53/7425**. Next expanded **5989**, base 1287 chanpak_commuting_six_20261117. Wrap at 7424→0 until 5936.
+Completed **54/7425**. Next expanded **5990**, base 1288 chanpak_decimal_core_selection_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -59,3 +59,4 @@ Completed **53/7425**. Next expanded **5989**, base 1287 chanpak_commuting_six_2
 | 5986 | 1284 | chanpak_birth_atlas_metagraph_20261117 | [Fixed-count converse rarity polynomial](https://github.com/eliottcassidy2000/each-problem/commit/8ac92417fcef4a388b9a5df3b95c420e97f663ad) |
 | 5987 | 1285 | chanpak_birth_cubes_smooth_20261117 | [Isometric paired first-birth cubes](https://github.com/eliottcassidy2000/each-problem/commit/47cfeb9422c4a92b4dd8d4bbdbe959ae27cef8ae) |
 | 5988 | 1286 | chanpak_changed_contacts_20261117 | [TT3 exact return tail cutoff](https://github.com/eliottcassidy2000/each-problem/commit/4a9bfd2b8e59980c74b84008beae8d391f823b78) |
+| 5989 | 1287 | chanpak_commuting_six_20261117 | [Exact commuting-six ratio wall](https://github.com/eliottcassidy2000/each-problem/commit/aec64b8edf9bfe2c97a2b2ef1a5658e2fabd66d2) |

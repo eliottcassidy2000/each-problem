@@ -402,4 +402,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 186 | 5215 | S199 | [Fixed-root-change near-linear exact inverse](../tournament-spectrum/s199-fixed-root-change-near-linear-inverse.md) — 280901b1148fd45748340487799d361472d615a1 |
 
-Current next index **5216 = S200**, completed **186/5432**.
+| 187 | 5216 | S200 | [Higher dyadic fiber divisibility and mod4 census](../tournament-spectrum/s200-higher-dyadic-fiber-divisibility.md) — aa3cd76f48a67aa96ec85e98996ca9ae896546f3 |
+
+Current next index **5217 = S201**, completed **187/5432**.

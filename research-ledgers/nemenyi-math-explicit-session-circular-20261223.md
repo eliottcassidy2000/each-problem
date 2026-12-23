@@ -204,4 +204,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 87 | 5116 | S103 | [Avoiding observer inverse nilpotence clock](../tournament-metagraph/nemenyi-avoiding-observer-inverse-nilpotence-clock.md) — 53759523a6d85093a188aec11d86eb71c5dd6534 |
 
-Current next index **5117 = S104**, completed **87/5432**.
+| 88 | 5117 | S104 | [Positive menu girth and growth horizon](../arithmetic-codes/nemenyi-positive-menu-girth-and-growth-horizon.md) — 6c085f35ba590d5fd70c48491b7b96a281ce6de2 |
+
+Current next index **5118 = S105**, completed **88/5432**.

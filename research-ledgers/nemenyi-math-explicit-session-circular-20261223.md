@@ -80,4 +80,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 25 | 5054 | S57 | [Optimal Hamilton path coverage of square bicliques](../square-sum/nemenyi-optimal-biclique-hamilton-path-cover.md) — 6d3623e3c272a2614ac7ca1f8172a28080190d10 |
 
-Current next index **5055 = S58**, completed **25/5432**.
+| 26 | 5055 | S58 | [Multipartite signed-observer kernel classification](../a000568/nemenyi-complete-multipartite-signed-observer-kernel.md) — 6a0ff8a07bacbc60dc706afe2258d29c003565dc |
+
+Current next index **5056 = S59**, completed **26/5432**.

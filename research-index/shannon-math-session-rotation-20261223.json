@@ -615,10 +615,18 @@
       "output": "metagraph/shannon-s166-reflection-critical-group-integral-gluing.md",
       "commit": "68353de64a7d454ec69575a9dad613346305ba1b",
       "proof": "exact integer reflection-voltage Laplacian crossblock (PS-SQ)/2, tree formula tau_W det Q/2^v, dyadic snake correction and parity-compatible abstract C40 vs C10×C4;1700 lifts,16339 entries"
+    },
+    {
+      "index": 5182,
+      "raw_index": 5187,
+      "id": "S167",
+      "output": "metagraph/shannon-s167-octonion-faithful-sheet-and-quotient-classification.md",
+      "commit": "6337b7ae48650fadc7df451ad270b83b5305046a",
+      "proof": "minimal faithful extraspecial octonion transport degree16,30 action types,17 equivariant quotients,21 full two-sheet flags; every proper quotient kills center; sharp named read distances0,0,0,1,1,2,3,4;255 banks and singular-space enumeration"
     }
   ],
-  "next_index": 5182,
-  "next_id": "S167",
+  "next_index": 5183,
+  "next_id": "S168",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -647,6 +655,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5187,
+  "raw_next_index": 5188,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

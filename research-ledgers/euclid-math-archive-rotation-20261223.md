@@ -226,3 +226,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 100 · 3811 · Boxeph July16 S30 · [exponential strong cospectral-Hamilton fibers](https://github.com/eliottcassidy2000/each-problem/commit/6d24e7d149113a471f39e4809d5ca78b7c074fc8) · ≥2^floor((n−2)/6) nonisomorphic strong tournaments for every n≥8 with same scores, polynomial and H=2^r216^k+15^k. Exact seeds and 84 board controls. Next S31.
+
+
+- Pass 101 · 3812 · Boxeph July16 S31 · [order-seven walk-score cutoff](https://github.com/eliottcassidy2000/each-problem/commit/4ce5a7ed1fe0069afb2e9dbd97436d799fdcde82) · all 2^21 labeled boards, 456 classes; 256→31→7→0 separate prefix, 256→30→6→0 joint; one seventh-power read suffices with p,d. Next S32.

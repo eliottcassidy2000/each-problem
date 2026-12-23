@@ -1619,9 +1619,13 @@
     {
       "session": "opus:2026-03-06:S27",
       "path": "tournament-tiling/archive-mar06-opus-s27-marked-trace-parity.md"
+    },
+    {
+      "session": "opus:2026-03-06:S28",
+      "path": "tournament-tiling/archive-mar06-opus-s28-exact-krawtchouk-decoder.md"
     }
   ],
-  "next": "52d92f4ea018f20113df86b0c6da10499be7a8f2",
+  "next": "e61d9b7a97490e84fd485a6014d5c40eaf3322e2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1642,7 +1646,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S28",
+  "next_session_id": "opus:2026-03-06:S29",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

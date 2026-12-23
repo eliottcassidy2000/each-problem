@@ -364,4 +364,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 167 | 5196 | S180 | [Sharp branch-layer clock injection](../tournament-spectrum/s180-sharp-branch-layer-clock-injection.md) — 7ec8c22d21840c034b115784743c07596c3805d6 |
 
-Current next index **5197 = S181**, completed **167/5432**.
+| 168 | 5197 | S181 | [Exact marked transitive-module rank response](../tournament-reconstruction/s181-marked-transitive-module-rank-response.md) — 00315733b2ff9df887eff568ec29def01d8d62ae |
+
+Current next index **5198 = S182**, completed **168/5432**.

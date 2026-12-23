@@ -280,4 +280,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 125 | 5154 | S138 | [Star forest optimal block rounding](../tournament-metagraph/nemenyi-star-forest-optimal-block-rounding.md) — 5f0f2b02740822f04a68a3ac4d03a310aa4631ae |
 
-Current next index **5155 = S139**, completed **125/5432**.
+| 126 | 5155 | S139 | [Regular isospectral fair-padding oscillation](../tournament-metagraph/nemenyi-regular-isospectral-fair-padding-oscillation.md) — 99aa4e96757d9003cdc0c2bd218ff67e0bdb0e3c |
+
+Current next index **5156 = S140**, completed **126/5432**.

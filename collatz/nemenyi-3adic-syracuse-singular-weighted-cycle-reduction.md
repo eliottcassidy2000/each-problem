@@ -72,3 +72,6 @@ This follows from the ordinary spectral theorem after conjugation by D_mu^(-1/2)
 The S65 rank-one-plus-nilpotent eigenvalue conclusion remains correct. The reduction here explains why the singular data are different: a geometric noise resolvent produces an actual cyclic resistance ledger and a nonuniform stationary mass at each named location. It joins S64's exact parity cylinder, S54's two-sheet receiver and the earlier electrical/Kirchhoff matrix-tree seam; the operation is the valuation-weighted transfer rather than an arbitrary cyclic graph.
 
 The same factorization can be used where the base-2 order grows maximally in an odd prime tower, with its base-order residue of a and geometric ratio 2^(-r). Primes with exceptional order growth require a separately typed coset decomposition. Nothing here supplies an archimedean drift bound, Mazur's mixing estimate, or a proof that any integer Collatz orbit reaches one.
+
+
+**Exact J=2 control.** mu=(0,1/3,2/3), nu=(2,8,11)/21. The three cycle conductances c_0,c_1,c_2=(8,32,44)/189. Eliminating site 0 gives the total conductance between sites 1 and 2 equal to 44/189 + (8/189)(32/189)/(40/189)=4/15. Thus eta_1=(4/15)(3+3/2)=6/5, and the second singular value is sqrt(5/11)=0.6741998624…, reproducing the archive's numerical 0.674 exactly.

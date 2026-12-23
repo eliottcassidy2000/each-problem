@@ -767,9 +767,13 @@
     {
       "session": 237,
       "path": "chan-pak/archive-s237-coefficientwise-completion-tax.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-10:S21",
+      "path": "chan-pak/archive-20261110-s21-two-shore-extension-mean.md"
     }
   ],
-  "next": "e035e29e1e48316d403cc455b5fc6e4718609806",
+  "next": "b1be4d35486b100d6db494ab4eeb90bd546a9386",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -790,7 +794,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-10:S21",
+  "next_session_id": "kind-pasteur:2026-11-10:S22",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

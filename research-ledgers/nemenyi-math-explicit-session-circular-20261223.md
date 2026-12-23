@@ -330,4 +330,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 150 | 5179 | S163 | [Reverse Pythagorean exponent Pell decision](../collatz/s163-reverse-pythagorean-exponent-pell-decision.md) — af8f989a06fa2d01468f1e972493f2972ab744ca |
 
-Current next index **5180 = S164**, completed **150/5432**.
+| 151 | 5180 | S164 | [Shared-prime sign graph and hypergraph threshold](../pythagorean-triples/s164-shared-prime-sign-graph-and-hypergraph-threshold.md) — 39d77f954430991b25dcdbd340eca830471b15db |
+
+Current next index **5181 = S165**, completed **151/5432**.

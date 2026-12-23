@@ -248,4 +248,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 109 | 5138 | S122 | [Dyadic capacity deficit moments and singular limit](../ramsey/nemenyi-dyadic-capacity-deficit-moments-singular-limit.md) — 10fa9b688ee44dbbe78936f4afb2b87923976bd5 |
 
-Current next index **5139 = S123**, completed **109/5432**.
+| 110 | 5139 | S123 | [All-size union equality and merge tariff](../ramsey/nemenyi-capacity-union-equality-merge-tariff.md) — 56933f210c18484f05beb1b729c08a43f10ea63e |
+
+Current next index **5140 = S124**, completed **110/5432**.

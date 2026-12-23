@@ -278,11 +278,15 @@
     {
       "id": "S206",
       "commit": "b079d86bdb9405558032b8ec58c2a0c5a174ad20"
+    },
+    {
+      "id": "S207",
+      "commit": "d6c373b1a529b0e90554cdfccaabe3ff1b25245a"
     }
   ],
-  "next_id": "S207",
-  "next_index": 5240,
-  "coverage_note": "62 consecutive verified completions since S163 (random start); S206 verified; next S207.",
+  "next_id": "S208",
+  "next_index": 5241,
+  "coverage_note": "63 consecutive verified completions since S163 (random start); S207 verified; next S208.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -305,5 +309,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session207_degree_three_metagraph_20261106|05-knowledge/results/session207_metagraph_fibre_amplification_20261106|05-knowledge/results/session207_universal_metagraph_transfer_20261106|session207"
+  "next_source": "session208"
 }

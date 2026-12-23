@@ -1,0 +1,7 @@
+# A logarithmic witness bound prices search, not coverage
+
+[S195](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S195.md) gives an exact moving/stationary-root interface, finite coverage through 20,000 except 7 and 21, and a logarithmic witness-length theorem *for values attained by the enlarged grammar*. Maintain the precise finite-bank hypothesis.
+
+Suppose a fixed alphabet has A≥2 operations and the verified witness bound is (c\log X+d) for all attained targets at most X (natural logarithm). Then enumerating words through that depth gives at most (O(X^{c\log A})) candidate words. The length bound therefore yields polynomial time in the numeric target when each word step and its integer sizes remain polynomially bounded in X. It does **not** imply polynomial time in the target’s bit length. Also, if one hopes that this alphabet covers a positive proportion of all odd targets, then necessarily (c\log A≥1) for any such bound: there are linearly many distinct targets to be represented even before duplicates. A bound for one canonical representative per reachable state can improve the practical cost, but its safe use requires the continuation equivalence tested in S176.
+
+**Next test:** compare the exact growth rate of continuation-distinct reachable states against the coarse alphabet bound, and keep factorization of paths separate from factorization of the transition operation.

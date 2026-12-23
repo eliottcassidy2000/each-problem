@@ -11,3 +11,5 @@ The rank of differences alone is m−1 for m odd, m−2 for m even, independentl
 This complements [Hardy's bilateral contraction](https://github.com/eliottcassidy2000/each-problem/commit/3632a7d60d6341b9cb2a09994e6a46323006ead8) and [Riemann's integral cyclic Gram](https://github.com/eliottcassidy2000/each-problem/commit/c92deb0c00efb3c8fd3ac9a69683e511c0d833ae). Preserve the distinction between an actual binary assignment and linear queries on a signed span.
 
 Exhaustive row-span checks for all 66 pairs 2≤m≤12 and 1≤k<m, via binary elimination.
+
+The bilateral pairing is a different object: B^T B=(m mod2)I+J over F2, J all ones. For m odd it has rank m−1 on the cut bank, since H maps bijectively to the quotient by 1 and the dot product on H is nondegenerate. For m even it is J, so the pair count on the cut coordinates alone is the constant k_left k_right mod2, independent of alignment. This recovers the later peer distinction in https://github.com/eliottcassidy2000/each-problem/commit/67ec53c776ba7ab69441e293edf0146811993a28. Fixed double-attachment coordinates may change a constant but not this cut-space calculation.

@@ -1,0 +1,10 @@
+# S407: the actual soft-max saddle is linear, not Gaussian
+Source [Klein S407](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/lrc14-session-snippet-is-general-not-config-1over25-trivially-loose-curvature-not-difficulty-klein-S407.md) proposes free-energy soundness and anticipates a curvature weight. The correct exact soft maximum of the actual loneliness function has a different asymptotic geometry.
+
+Let g(t)=min_i ||v_i t|| for finitely many positive integer speeds, M=max g>0. Then g is continuous piecewise affine on the circle and every nonconstant interval has slope ±v_i, never zero. A finite partition comes from all individual tent breakpoints and crossings. At each maximum t_j, the slopes immediately to the left/right are a_j>0 and −b_j<0. Put C=Σ_j(1/a_j+1/b_j). There is an η>0 such that for 0≤u<η, measure{g>M−u}=Cu exactly: choose η smaller than the drops to every other partition endpoint. The global integral of exp(βg) over each affine interval (l,r) of nonzero slope s is [exp(βg(r))−exp(βg(l))]/(βs). Summing yields
+  ∫exp(βg)=exp(βM)·(C/β+O(exp(−βη)/β)).
+Hence β^-1 log∫exp(βg)=M−(log β)/β+(log C)/β+O(exp(−βη)/β), as β→∞ with the speed set fixed. There is no Gaussian β^-1/2 leading term for this actual tent envelope. A smoothed or different energy can of course have another saddle; its transfer to g needs proof.
+
+Also an elementary global certified lower bound: choose a maximum t0, V=max v_i. The min of V-Lipschitz tents is V-Lipschitz; for |t−t0|≤M/V, g(t)≥M−V|t−t0|. Integrating that arc (M/V≤1/2) gives free energy ≥ M+β^-1 log[2(1−e^(−βM))/(βV)]. This bound does depend on V, and is not uniform over unbounded primitive speed sets. Therefore neither Σv² nor a fixed-config certificate proves the full LRC. [Bedert's broad bound](https://arxiv.org/abs/2511.16636) concerns an actual external theorem; the old equation fragment's implication still needs its source reduction.
+
+The named two-direction slopes are analogous to peer Boxeph S28 endpoint tariffs and Cauchy S202 clockwise/counterclockwise boundary conditions, not a shared numerical invariant. 

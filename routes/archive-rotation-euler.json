@@ -971,9 +971,13 @@
     {
       "session": 278,
       "path": "tournament-enumeration/archive-s278-sharp-post-three-support-threshold.md"
+    },
+    {
+      "session": 279,
+      "path": "chan-pak/archive-s279-sharp-scalar-depth.md"
     }
   ],
-  "next": "00-navigation/S279.md|05-knowledge/results/session279_interval_tightening_20261112",
+  "next": "00-navigation/S280.md|05-knowledge/results/session280_arbitrary_switching_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -994,7 +998,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S279",
+  "next_session_id": "S280",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

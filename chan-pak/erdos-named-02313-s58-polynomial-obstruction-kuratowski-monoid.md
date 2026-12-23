@@ -47,9 +47,28 @@ For an arbitrary finite simple graph G with I(G,2)=21, writing i_j for the numbe
 
 ## 5. Archive joins
 
-- [THM-4744 interval chains and extremal Busch counts](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/01-canon/theorems/THM-4744-interval-chains-attain-busch-and-are-the-extremal.md) (canonical theorem family in [colored Ferrers recursion](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/05-knowledge/results/colored_ferrers_recursion_20261203/TOURNAMENT.md)): interval components give a literal count upon specialization, but the polynomial distinguishes multiple cycle packings.
+- [THM-4744 interval chains and extremal Busch counts](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/01-canon/theorems/THM-4744-interval-chains-attain-busch-and-are-the-extremal-strong-tournaments-through-order-twelve.md) (canonical theorem family in [colored Ferrers recursion](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/05-knowledge/results/colored_ferrers_recursion_20261203/TOURNAMENT.md)): interval components give a literal count upon specialization, but the polynomial distinguishes multiple cycle packings.
 - [Strong receiver odd-cycle packings](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/05-knowledge/results/chanpak_strong_receiver_collatz_20261129/CYCLES.md) preserves full packing length coefficients rather than H alone; here even degree and linear coefficient suffice to rule out the g factor.
 - [Session207 fixed-order count support and min-plus recurrence](https://github.com/eliottcassidy2000/math/blob/456da7b13ee122a8cfe2a5f9698d7d158c4e582b/session207/README.md) cautions composite strong atoms may compress sums; our scalar realization is not a minimal-size theorem.
 - Euler's [normalized 21 cofactor gadget](https://github.com/eliottcassidy2000/each-problem/blob/main/chan-pak/archive-s242-cofactor-twenty-one-reduction.md) and Heraclitus's [one-vertex plateau / SCC-cycle bound](https://github.com/eliottcassidy2000/each-problem/blob/172828f448a0ae42763a0444d7f1d3c7407c048d/chan-pak/one-vertex-plateau-and-cycle-lower-bound.md) both underline why a marked SCC count vs normalized scalar must not be conflated. Here all SCC polynomial factors are retained before specialization.
 
-Independent direct cycle enumeration and 33,866 labeled tournaments through order6 (including orders2..6, plus the trivial order1) verify the explicit scalar witnesses and minimum-order claims. The obstruction above is all order and analytic.
+Independent direct cycle enumeration and 33,866 labeled tournaments through order6 (orders 2..6; order 1 is trivial) verify the explicit scalar witnesses and minimum-order claims. The obstruction above is all order and analytic.
+
+## Replay of scalar witnesses and small minimum orders
+```js
+function H(A){
+ let n=A.length,S=1<<n,D=new Uint32Array(S*n);for(let i=0;i<n;i++)D[(1<<i)*n+i]=1;
+ for(let s=1;s<S;s++)for(let z=s;z;z&=z-1){
+  let l=z&-z,i=31-Math.clz32(l),v=D[s*n+i];
+  if(v)for(let q=A[i]&~s;q;q&=q-1){let b=q&-q,j=31-Math.clz32(b);D[(s|b)*n+j]+=v;}
+ }return D.slice((S-1)*n).reduce((a,b)=>a+b);
+}
+function cycles(A){let n=A.length,C=[];
+ function dfs(root,v,mask,path){if(path.length>=3&&path.length%2&&((A[v]>>root)&1))C.push({mask,path:[...path]});for(let w=root+1;w<n;w++)if(!(mask>>w&1)&&(A[v]>>w&1))dfs(root,w,mask|1<<w,[...path,w])}
+ for(let i=0;i<n;i++)dfs(i,i,1<<i,[i]);return C;
+}
+for(let A of [[24,1,3,6,14],[68,101,56,99,107,1,36]]){let C=cycles(A),i2=0;for(let i=0;i<C.length;i++)for(let j=i+1;j<C.length;j++)if(!(C[i].mask&C[j].mask))i2++;console.log({A,H:H(A),odd:C.length,i2});}
+let boards=0;
+for(let n=2;n<=6;n++){let E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)E.push([i,j]);let h11=0,h53=0;for(let z=0;z<2**E.length;z++){let A=Array(n).fill(0);for(let b=0;b<E.length;b++){let [i,j]=E[b];if(z>>b&1)A[i]|=1<<j;else A[j]|=1<<i}let h=H(A);h11+=+(h===11);h53+=+(h===53);boards++;}console.log({n,h11,h53});}
+console.log({boards});
+```

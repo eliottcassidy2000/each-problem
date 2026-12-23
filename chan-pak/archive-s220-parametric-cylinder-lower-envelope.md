@@ -1,0 +1,11 @@
+# Parametric cylinder bounds from a nested chain of cuts
+
+Source: [math Session 220](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session220_binary_envelopes_and_selectors_20261107/README.md), which makes minimization over fixed-bit cylinders a cut problem. The extension prices digit complexity uniformly across all penalty parameters rather than resolving each parameter independently.
+
+Let S be the set of chosen free bits in a fixed cylinder. Write F(S) for the exact count expression, after the other bits are fixed, and w(S)=sum_(i in S) w_i with every w_i>0. The nonpositive pair coefficients make F submodular. Add λw(S) to the count, and choose an inclusion-maximal minimizer at each λ (it is unique because the minimizers of a submodular function are closed under union).
+
+**Nesting.** If λ<μ, every minimizer B at μ lies within every minimizer A at λ. Compare A with A∪B at λ and B with A∩B at μ, then add the two optimality inequalities. By submodularity the resulting upper bound on the difference is −(μ−λ)w(B\A). Since the difference is nonnegative and weights are positive, B\A is empty. At a common parameter the union and intersection remain minimizers, so both extremes of a simultaneous jump can be computed by one-sided tie-breaking cuts.
+
+Consequently the lower envelope of F(S)+λw(S) has at most m+1 affine pieces on a cylinder with m free bits. This is the supported lower boundary of the points (w(S),F(S)), not merely an approximate bound. It can be recovered by recursively intersecting the affine lines at the end cuts and querying a minimizer at that intersection: if no line is strictly lower there, the two end lines are consecutive in the envelope; otherwise the strict new line splits the problem. The extreme cuts for sufficiently negative and positive parameters are the full and empty sets. Rational comparisons suffice for integer counts and weights.
+
+This gives a reusable branch bound: to search for an exact count N at a prescribed weight W, discard a cylinder when the supported lower boundary at W lies above N. It does not assert that W is available inside the cylinder, that an integer on the boundary is attained, or that every nondominated point has a supporting parameter. As in the archive's hole at 519, a hull is not occupancy.

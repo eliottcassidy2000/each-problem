@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5321,
+  "next_index": 5322,
   "completed": [
     {
       "index": 5227,
@@ -573,6 +573,12 @@
       "id": "S265",
       "commit": "637a038df6a726d3d0547da684206acad275d6db",
       "path": "tournament-network/hardy-5320-exact-SCC-tree-factorization.md"
+    },
+    {
+      "index": 5321,
+      "id": "S266",
+      "commit": "a4541a7f5d2d6ebda98f8aefda8f2348411774fc",
+      "path": "tournament-network/hardy-5321-fixed-H-tree-and-gap-law.md"
     }
   ],
   "initial_manifest": {

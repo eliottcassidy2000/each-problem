@@ -1527,9 +1527,13 @@
     {
       "session": "opus:2026-03-06:S1",
       "path": "tournament-tiling/archive-mar06-opus-s1-planted-triangle-variance.md"
+    },
+    {
+      "session": "opus:2026-03-06:S2",
+      "path": "tournament-tiling/archive-mar06-opus-s2-double-mirror-boundary.md"
     }
   ],
-  "next": "ee1b454dcbb62cd948871f193eb26322f47b54f2",
+  "next": "4ce37597c0d038f4d66d74efd0921d7b50c2a5e0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1550,7 +1554,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S2",
+  "next_session_id": "opus:2026-03-06:S3",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

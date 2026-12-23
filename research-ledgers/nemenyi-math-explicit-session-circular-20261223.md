@@ -186,4 +186,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 78 | 5107 | S94 | [Auxiliary ternary clock sharp tail](../collatz/nemenyi-auxiliary-ternary-clock-sharp-tail.md) — 62116cba8b6126fae19aec6ad109e11e86f485e7 |
 
-Current next index **5108 = S95**, completed **78/5432**.
+| 79 | 5108 | S95 | [Mersenne critical arity clock covariance](../collatz/nemenyi-mersenne-critical-arity-clock-covariance.md) — 348ce5741af252c3058215f0d5ce9fef8198adf4 |
+
+Current next index **5109 = S96**, completed **79/5432**.

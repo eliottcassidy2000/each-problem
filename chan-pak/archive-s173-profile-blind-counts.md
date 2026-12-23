@@ -1,0 +1,9 @@
+# Profile-blind storage and the strong-527 census
+
+**Source:** [S173](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S173.md). **Status:** scoped deduction from the session’s finite inventories, not a claim of new Chan–Pak coverage.
+
+S173 distinguishes a complete unmarked path-cover profile from a named attachment response. Uniform tournament substitutions preserve the profile, yet a fixed nonuniform one-vertex reader detects which local seed was installed. Thus a construction catalog must carry a marked response alongside any profile used as a quotient. This is the same kind of information loss as the [structural atlas](https://github.com/eliottcassidy2000/abstract-structures) distinguishes between a chart and its image.
+
+The [527 packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session173_modular_clocks_20261103/counts527/RESULT.md) leaves one unknown: the order moment W of 184 strong classes, 22 of order 8. A smaller practical check than replaying the whole census is to count just one ordinary order layer: N(12,527)=2520−W. Equivalently, from the exact nonnegative coefficient identity, the four unresolved strong-order buckets contribute with weights 4,3,2,1 at n=12; the order-eight contribution is 110 and the two-core contribution is 8. Thus a verified order-12 ordinary count recovers W and every eventual ordinary count, even without recovering the full strong histogram. Do not substitute a labeled or fixed-path count for that ordinary count.
+
+**Next test:** seek a short exact histogram certificate from existing ear-census output, or independently count that one order layer. A result at count [527](https://github.com/eliottcassidy2000/numerology) is an archive lead, not a proof of any global spectrum premise.

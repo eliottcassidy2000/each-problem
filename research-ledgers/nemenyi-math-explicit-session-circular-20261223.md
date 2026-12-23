@@ -208,4 +208,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 89 | 5118 | S105 | [Vertex-refresh sharp mixing location](../tournament-class-counts/nemenyi-vertex-refresh-sharp-mixing-location.md) — ce193144eb08a8a5350db154812d1a480f2ee39c |
 
-Current next index **5119 = S106**, completed **89/5432**.
+| 90 | 5119 | S106 | [Reverse comb single-clock all-depths](../collatz/nemenyi-reverse-comb-single-clock-all-depths.md) — 971c810137bf92d4b92ae2f64479f9e75ab8ed62 |
+
+Current next index **5120 = S107**, completed **90/5432**.

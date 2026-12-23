@@ -1387,9 +1387,13 @@
     {
       "session": "opus:2026-03-05:S5",
       "path": "tournament-tiling/archive-mar05-opus-s5-sharp-induced-stars.md"
+    },
+    {
+      "session": "opus:2026-03-05:S5b",
+      "path": "tournament-tiling/archive-mar05-opus-s5b-atomic-block-derivative.md"
     }
   ],
-  "next": "46b516235bfc6b60ceed5c000c6f85144219b7f3",
+  "next": "c7d9c22ff5d17d2e985d0bdebcaf591423613551",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1410,7 +1414,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S5b",
+  "next_session_id": "opus:2026-03-05:S6",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

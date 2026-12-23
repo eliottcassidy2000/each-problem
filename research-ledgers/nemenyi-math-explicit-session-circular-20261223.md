@@ -172,4 +172,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 71 | 5100 | S87 | [Adaptive unrestricted block information bound](../arithmetic-codes/nemenyi-adaptive-unrestricted-block-exact-information-bound.md) — 7b6dd7c70042f1f256bb8c2fb1332ecb000bf22d |
 
-Current next index **5101 = S88**, completed **71/5432**.
+| 72 | 5101 | S88 | [Divisor resampling optimal signed tariff](../aliquot/nemenyi-resampling-optimal-signed-word-tariff.md) — 4c3e2bb220012352ec146fb1fbc489e016b0a4b9 |
+
+Current next index **5102 = S89**, completed **72/5432**.

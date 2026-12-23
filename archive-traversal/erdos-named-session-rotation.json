@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2311,
-  "next_id": "mac-mini:2026-06-22:S56",
+  "next_index": 2312,
+  "next_id": "mac-mini:2026-06-22:S57",
   "completed": [
     {
       "index": 2283,
@@ -387,6 +387,20 @@
         "da5d6c0c5219129429f16459d2923ea9a1565ab9",
         "4f85c7c4f89e8ffa0458c475e9f82df8b855ca84",
         "cfa99e1ee4fa8d28973b1a8740670a8b80c72484"
+      ]
+    },
+    {
+      "index": 2311,
+      "id": "mac-mini:2026-06-22:S56",
+      "source": "86b735978bfbbf92a65654cea8127dd3890a0a6a",
+      "research_source": "f3e5dacce8b060d6943cae808466d7dfc172ca72",
+      "output": "lonely-runner/erdos-named-02311-s56-sharp-primorial-first-acceleration-height.md",
+      "commit": "81385d5ad87cbd2761433ab17278b2d5a4eb8f60",
+      "proof": "sharp all-k first tight acceleration n=(2k-1)#+2 uniquely; maximal height ratio ~log X/2",
+      "support": [
+        "e4bf310d0800108218924039aa18f96c71bc3c87",
+        "300c545641ed0c03614e4ec1578084fb5562ef8f",
+        "a787c8accb28f4f4eaec0020d1738b2b26c7c10a"
       ]
     }
   ],

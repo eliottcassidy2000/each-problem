@@ -144,4 +144,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 57 | 5086 | S76 | [Quantum named guard error-erasure cost](../tournament-metagraph/nemenyi-quantum-named-guard-error-erasure-cost.md) — 9cb5374e945dd7db1b9f1e3c535d76ba34865655 |
 
-Current next index **5087 = S77**, completed **57/5432**.
+| 58 | 5087 | S77 | [Cyclic context factorial all-depth alias](../tournament-metagraph/nemenyi-cyclic-context-factorial-all-depth-alias.md) — 8b7a4626cb48137942db478e8afca8b7b65ae8b3 |
+
+Current next index **5088 = S78**, completed **58/5432**.

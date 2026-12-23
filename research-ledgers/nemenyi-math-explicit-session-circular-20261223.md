@@ -350,4 +350,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 160 | 5189 | S173 | [All-modulus triangular 527 clock](../tournament-spectrum/s173-all-modulus-527-triangular-clock.md) — 8cde77171f373b5d569fdfa3761f3ac1a4a55910 |
 
-Current next index **5190 = S174**, completed **160/5432**.
+| 161 | 5190 | S174 | [All feedback mirrored ternary valuation](../tournament-spectrum/s174-all-feedback-mirrored-ternary-valuation.md) — affa3e798e34992197e81c896ecd8f5402ff6c44 |
+
+Current next index **5191 = S175**, completed **161/5432**.

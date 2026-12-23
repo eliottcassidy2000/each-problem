@@ -1,0 +1,11 @@
+# Kind-Pasteur S30: exponential collisions of the joint score and usage observers
+
+[Audited observer lattice](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/kps_s30_observer_lattice_20261113/README.md).
+
+Use two nonisomorphic self-converse regular seven-vertex tournaments: the cyclic Cayley tournaments with winning differences {1,2,3} and {1,2,4} modulo seven. Each is self-converse by negation and strong since the step-one arcs form a spanning cycle. They are nonisomorphic: in the first, every out-neighborhood is transitive, whereas in the second the out-neighborhood {1,2,4} of 0 is cyclic. Name the two types A,B.
+
+Take any word of k core letters with b occurrences of B. Place one singleton before, after and between all the cores, for total order 8k+1. Every word in this fixed-composition family gives the SAME exact score multiset, the SAME entire Hamilton-arc-usage multiset (zeros included), and the SAME slot polynomial. Indeed a vertex's score is its internal score plus the number of later vertices outside its component, so the score list depends only on position, not on the choice of regular core of fixed order. Each nonzero arc usage belongs either inside a core or to one of its singleton seams; as in the S29 permutation construction, those three lists per core type scale by the common full count divided by that core's count. No Hamilton path skips a component. Finally the slot polynomial multiplies over ordinal sums.
+
+There are binom(k,b) ordinary classes because the intrinsic strong-component order reads the word. Converse just reverses the word. The number fixed by reversal is zero if k is even and b odd; otherwise it is binom(floor(k/2),floor(b/2)). Thus the number of converse-merged classes in this one joint observer fiber is half the sum of those two expressions. For b near k/2 this grows as Θ(2^k/√k).
+
+This is a lower bound for an explicit joint fiber, not a classification of all collisions. In particular the construction does not settle whether observer-preserving module flips generate the fiber. It isolates an unmarked loss: equal-sized regular cores can move while score offsets stay fixed. That distinction builds on S29's separated-core seams and S28's distinction between a full slot response and a named component word.

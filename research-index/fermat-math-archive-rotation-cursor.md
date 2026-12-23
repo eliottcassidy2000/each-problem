@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **29/7425**. Next expanded **5965**, base 1263 prime_packing_inverse_20261116. Wrap at 7424→0 until 5936.
+Completed **30/7425**. Next expanded **5966**, base 1264 prime_palette_residue_tree_20261116. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -35,3 +35,4 @@ Completed **29/7425**. Next expanded **5965**, base 1263 prime_packing_inverse_2
 | 5962 | 1260 | physical_radix_carry_20261116 | [Ordered symmetric spacer energy and local square-root capacity](https://github.com/eliottcassidy2000/each-problem/blob/16d974bcfb179ed398a5a78f0108c91707fe6e33/chan-pak/fermat-rotation-05962-symmetric-spacer-energy-code.md) |
 | 5963 | 1261 | planar_shadows_petersen_switching_20261116 | [Complementary Petersen filling lattice and Smith form](https://github.com/eliottcassidy2000/each-problem/commit/8150083ab773032b3893acfaf15c39a60c2b4b17) |
 | 5964 | 1262 | prescribed_prime_30000_20261116 | [Square-root inverse for crossed-triangle prime slots](https://github.com/eliottcassidy2000/each-problem/commit/09a97d692c9e98bff3384bd192799b596b877328) |
+| 5965 | 1263 | prime_packing_inverse_20261116 | [Cross-seed terminal prefix rigidity](https://github.com/eliottcassidy2000/each-problem/commit/fe8603bfc858b769eaeb2456ae334641e69258e0) |

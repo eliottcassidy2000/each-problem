@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5272,
+  "next_index": 5273,
   "completed": [
     {
       "index": 5227,
@@ -279,6 +279,12 @@
       "id": "opus:2026-11-09:S87",
       "commit": "8f2758e0d7ff8b5c7622618d8ee42e637aaeaf07",
       "path": "tournaments/hardy-math-lap-045-opus87-tight-word-pair-spectrum.md"
+    },
+    {
+      "index": 5272,
+      "id": "opus:2026-11-09:S88",
+      "commit": "2710e040c61a740410aa2991b7de018fc37b7178",
+      "path": "tournaments/hardy-math-lap-046-opus88-palindromic-tight-pair-spectrum.md"
     }
   ],
   "initial_manifest": {

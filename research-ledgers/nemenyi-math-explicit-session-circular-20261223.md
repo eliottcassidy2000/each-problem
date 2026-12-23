@@ -316,4 +316,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 143 | 5172 | S156 | [Sharp type-class feedback cutoff](../tournament-spectrum/s156-sharp-type-class-feedback-cutoff.md) — 88fe87751d85871be9e580b035f58bf39171dfcb |
 
-Current next index **5173 = S157**, completed **143/5432**.
+| 144 | 5173 | S157 | [Optimal six fixed unary modular templates](../tournament-spectrum/s157-optimal-six-fixed-unary-modular-templates.md) — 80e3ee3e030e9898c576273c08fdac8ef9c64b26 |
+
+Current next index **5174 = S158**, completed **144/5432**.

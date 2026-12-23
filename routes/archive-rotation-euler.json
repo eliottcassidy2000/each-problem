@@ -1475,9 +1475,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S22",
       "path": "tournament-tiling/archive-mar06-s22-three-cycle-label-count.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S23",
+      "path": "tournament-tiling/archive-mar06-s23-skew-endpoint-degree-parity.md"
     }
   ],
-  "next": "9236511148700ffdce573cf834582300d8378735",
+  "next": "a3265ed8f3f9011aec42759f64570272570bee28",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1498,7 +1502,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S23",
+  "next_session_id": "kind-pasteur:2026-03-06:S23b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

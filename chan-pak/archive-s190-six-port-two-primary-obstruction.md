@@ -1,0 +1,7 @@
+# The six-port rank drop costs exactly one bit on its displayed block
+
+[S190](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S190.md) identifies the first non-permutation planar gluing block as the disjoint union of K2 and K3, with determinant −2. Its full formal response operator has rational rank 365 and binary rank 364. This is an interface statement, not reconstruction of a graph from one test.
+
+On that particular block, the K2 adjacency matrix is unimodular. The K3 adjacency matrix has a 1×1 unit minor and a 2×2 minor of determinant −1, so its Smith factors are exactly 1,1,2. Over Z/2^r the block therefore loses exactly one binary digit of information for every r≥1, not an entire r-digit coordinate. A directly described sidecar is the last bit in the all-ones direction on the K3 shore: the unresolved kernel element for r≥1 is `2^(r−1)(1,1,1)`. Multiplying by the K3 adjacency gives zero, and Smith form shows this is the only nonzero kernel element. Hence reading any one chosen coordinate of that shore modulo 2^r (or just its most significant bit) resolves the ambiguity. Over an odd-modulus ring no sidecar is needed. Claim this exact Smith rule for the displayed block, not for every larger interface.
+
+**Next test:** locate whether additional gluing blocks at seven ports give higher powers of two or several independent order-two pieces, retaining physical port names before summing.

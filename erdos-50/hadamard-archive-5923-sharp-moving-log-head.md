@@ -51,3 +51,19 @@ Consequently |Φ_y(t)|^(2k)=(1+o(1))|Φ_{y₀}(t)|^(2k) uniformly on [0,T]. The 
 
 ## 4. Three connections that really enter
 The source S5923 short-address rational height budget, S5922 fixed-interface mixed-term cancellation, and S5921 exact named relative-edge decoder all distinguish unconditional aggregate inequalities from conditioning on the correct mark. Cauchy S216 named maximum matching amplitude and Littlewood S185 physical volume fence are parallel ways to retain the endpoint token rather than count anonymous choices. Here the conditional pivot is a genuinely selected prime with a proved distribution, not an assumption of independence among primes or among reciprocal logarithms.
+
+## 5. Exploratory finite-time controls
+
+For k=1, deterministic midpoint quadrature with spacing at most 1/4 gives the following illustrative ratios (floating-point approximations, not certified integration or the basis of the proof):
+```
+y       A=.5 ratio to D_y     A=1 ratio to D_y
+101        5.55570               1.46995
+1009       5.88312               1.26072
+10007      5.56312               1.16696
+lim        4                     1
+```
+At y=10007,A=.5 the ratio to D_min(y,T) is about1.42688; finite logs converge slowly. No numerical fit is used to assert the limit.
+```js
+function primes(y){let a=new Uint8Array(y+1),p=[];for(let i=2;i<=y;i++)if(!a[i]){p.push(i);for(let j=i*i;j<=y;j+=i)a[j]=1}return p}
+for(let y of [101,1009,10007])for(let A of [.5,1]){let ps=primes(y),T=y**A,N=Math.ceil(T*4),D=1,Dmin=1;let terms=ps.map(p=>{let q=1/p,base=1-2*q*(1-q);D*=base;if(p<=Math.min(y,T))Dmin*=base;return [2*q*(1-q),Math.log(p/(p-1))]});let sum=0;for(let j=0;j<N;j++){let t=(j+.5)*T/N,v=1;for(let [a,b] of terms)v*=1-a*(1-Math.cos(t*b));sum+=v}console.log(y,A,sum/N/D,sum/N/Dmin)}
+```

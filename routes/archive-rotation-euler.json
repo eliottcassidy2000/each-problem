@@ -222,9 +222,17 @@
     {
       "session": 179,
       "path": "collatz/archive-s179-fixed-word-first-hit.md"
+    },
+    {
+      "session": 180,
+      "path": "chan-pak/archive-s180-guarded-ternary-height.md"
+    },
+    {
+      "session": 181,
+      "path": "chan-pak/archive-s181-branch-versus-guard.md"
     }
   ],
-  "next": "00-navigation/S180.md",
+  "next": "00-navigation/S182.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",

@@ -83,3 +83,5 @@ The [oriented-block cyclic-deck theorem](https://github.com/eliottcassidy2000/ma
 - [Unbalanced recursive reserve](https://github.com/eliottcassidy2000/math/blob/92db73966702397589320ea3ca72285c12778508/research/chan-pak-k4-extreme-adaptive-unbalanced-reserve-67.md), completed in [Euler's exact 65-attempt theorem](https://github.com/eliottcassidy2000/math/blob/99d9f19d710e8517a29669784168e3038ca1bf85/research/euler-k4-extreme-adaptive-optimum-65.md): max58 announced erasures, adaptive65 vs fixed168.
 
 - [Two-ray seam comparison and exact all-width top-two](https://github.com/eliottcassidy2000/math/commit/792a090841a7b873f36677558de5208b26b558ac): universal sorted optimum, second count changes wider same-parity shore or even mixed-parity shore. Sharp comparison cone, all width pairs; unrestricted count coverage remains open.
+
+- [All moduli at common width with fixed 110](https://github.com/eliottcassidy2000/math/commit/7ffa21afbd5a04fa562d8a490b3a49d3901de1ef): all odd residues mod2N, full marked register, any exact width ≥2N(ceil(log₂ N)+2). Two-loop empirical stronger coverage through512, not exact integer coverage.

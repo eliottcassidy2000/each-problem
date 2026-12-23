@@ -71,10 +71,14 @@
     {
       "id": "S173",
       "commit": "5584c99406635e6f7a95c735af26583585d931f1"
+    },
+    {
+      "id": "S174",
+      "commit": "3c59b6e301344d6e8f19805563dd31db30c9e26a"
     }
   ],
-  "next_id": "S174",
-  "next_index": 5189,
+  "next_id": "S175",
+  "next_index": 5201,
   "coverage_note": "5413 candidates, 9 consecutive verified completions from S163 through S171, four exact duplicate aliases and setup excluded before anchor. No reset; further verified genuine discoveries may be reconciled.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [

@@ -1,0 +1,30 @@
+# S95 continuation: exact minimum named-multiplier alphabet
+
+**Source session:** [S95, 2026-10-29](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session95_niche_recurrences_20261029), especially [zero-product recurrences](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session95_niche_recurrences_20261029/arithmetic/ZERO_PRODUCT_RECURRENCES.md). Shannon archive rotation initial index 109. Proved in the finite divisor-state model, not a claim about prime gaps.
+
+## Target and result
+
+Let n be composite, n=∏p^a, and let r count primes with a≥2. Retain arbitrary normalized partial-product mass on the gcd states of n. Permitted continuation operations are an independently uniform nonzero multiplier and a fixed alphabet of individual named nonzero residues. After any finite continuation word read only the zero-product mass.
+
+**The exact minimum alphabet of additional named multipliers that permits recovery of the whole initial distribution is max(0,r−1).** Any r−1 distinct repeated prime factors suffice: use each prime itself as a multiplier, omitting just one. No clever choice of composite multipliers can improve this number. In particular n=36 requires just the one named operation ×2 (or ×3) in addition to the uniform clock, even though its raw standalone one-step probe bank has eight probes. A single reusable operation and a bank of single-use readouts are different resources.
+
+## Proof
+
+Use the source's capped valuation algebra A=Q[X_p]/(X_p^(a+1)−X_p^a). Let L be the coefficient of the fully saturated monomial. Its bilinear pairing (u,v)↦L(uv) is perfect: the basis monomials of complementary valuation index give the divisor zeta matrix, unit triangular in divisibility order after relabeling. Let W be the unnormalized uniform nonzero multiplier element; normalization merely changes powers by known factors.
+
+CRT decomposes A into local truncated polynomial factors A_S=Q[X_p:p∈S]/(X_p^a), with variables outside S set to 1. The scalar of W in A_S is λ_S=n∏_(p∈S)(1−1/p) for nonempty S, and λ_empty=n−1. These are distinct by the source's largest-prime denominator proof. Thus rational polynomial projectors in W separate every factor, using the pairwise coprime powers of T−λ_S. In each A_S the maximal ideal m has independent first-order classes X_p for just the repeated primes in S. The image of W−λ_S in m/m² has *every* such coefficient nonzero: it counts exactly the residues having valuation 1 at p and 0 at every other prime in S; all are nonzero residues.
+
+Add named prime multipliers for all but one repeated prime. In every factor their classes together with the class of W−λ_S span m/m². A generating set for m/m² generates the entire finite local algebra together with 1: iteratively represent each monomial in m^j/m^(j+1) by products of the chosen generators, then lift through the finite nilpotence filtration. Hence W and the chosen primes generate A_S and, by the spectral projectors, A itself. All powers/products of named and uniform operations are finite continuation words. Because L has perfect pairing, their readouts determine the initial vector.
+
+Conversely look at S containing every prime. The cotangent space has dimension r, while W contributes only one vector. A named multiplier is a monomial, so contributes at most one linear vector; indeed it is zero in the cotangent space unless it uses exactly one repeated prime exactly once and no other prime. Fewer than r−1 named multipliers cannot span. The subalgebra generated is proper. Its annihilator under L is nonzero, and all annihilator vectors have total mass zero: projection onto the S=empty summand is already a polynomial in W, with L of that projection times v equal to the total of v. A small signed perturbation of a strictly positive distribution in an annihilator direction gives distinct probability distributions with identical readouts for *all* allowed words. This establishes sharpness even with arbitrarily long or adaptively selected continuation words where the output is their exact scalar mass.
+
+## Transfer dictionary
+
+* [Pole recurrence memory](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session95_niche_recurrences_20261029/jets/POLE_RECURRENCE_MEMORY.md): time recurrence and complete degree information are different axes; here the number of additional operations is controlled by the maximal first-order local dimension, not by the deficit of the time-recurrence order.
+* [Schur boundary recurrences](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session95_niche_recurrences_20261029/flows/SCHUR_BOUNDARY_RECURRENCES.md): retaining named charged ports instead of a scalar flow series is analogous to adding enough independent local tangent operators; no claim that the Schur algebra is this divisor algebra.
+* [Residue-clock branching](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session95_niche_recurrences_20261029/valuation/RESIDUE_CLOCK_BRANCHING.md): coprime clocks do not make a shared source independent; the proof uses the genuinely global W, not independently sampled CRT multipliers.
+* [Ferrers named observation](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/ferrers-named-cyclic-observer-decimation-smith.md): cyclic one-operator recovery occurs for a one-dimensional tangent register, whereas joint repeated-prime directions require additional alphabet letters.
+
+## Next proof test
+
+Quantify the shortest continuation-word bank that achieves this optimal alphabet, and seek integral analogues at bad primes where spectral projectors have denominators. This is a precise local arithmetic reconstruction obstruction for absolute shtuka; it does not supply global Frobenius descent or Collatz convergence.

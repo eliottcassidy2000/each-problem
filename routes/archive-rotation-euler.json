@@ -495,9 +495,17 @@
     {
       "session": "opus:2026-11-04:S79",
       "path": "chan-pak/archive-20261104-spine-residue-length.md"
+    },
+    {
+      "session": 189,
+      "path": "chan-pak/archive-s189-collision-boundary-shape.md"
+    },
+    {
+      "session": 190,
+      "path": "chan-pak/archive-s190-six-port-two-primary-obstruction.md"
     }
   ],
-  "next": "00-navigation/S189.md|05-knowledge/results/session189_response_frontier_20261104",
+  "next": "00-navigation/S191.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -518,7 +526,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S189",
+  "next_session_id": "S191",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

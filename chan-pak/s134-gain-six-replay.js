@@ -8,3 +8,6 @@ function core(a){let rs=a.map((_,i)=>reach(a,i));let n=a.length;return a.every((
 
 let old=[0],data=[],witness={},order={};for(let n=1;n<=8;n++){if(n>1)old=next(n,old);let num=0,cores=0;for(let m of old){let a=unpack(n,m);if(!core(a))continue;cores++;let hs=counts(a),H=hs.at(-1);for(let S=0;S<hs.length-1;S++)if(H-hs[S]===6){let pair=hs[S]+","+H;witness[pair]??={n,rows:a,S};order[pair]=Math.max(order[pair]??0,n);num++}}data.push({n,classes:old.length,cores,num})}
 if(Object.keys(witness).sort().join(";")!=="3,9;5,11;9,15"||Math.max(...Object.values(order))!==7)throw Error("gain6");console.log({data,witness,order});
+
+{let old=[0],data=[],witness={},order={};for(let n=1;n<=8;n++){if(n>1)old=next(n,old);let num=0,cores=0;for(let m of old){let a=unpack(n,m);if(!core(a))continue;cores++;let hs=counts(a),H=hs.at(-1);for(let S=0;S<hs.length-1;S++)if(H-hs[S]===8){let pair=hs[S]+","+H;witness[pair]??={n,rows:a,S};order[pair]=Math.max(order[pair]??0,n);num++}}data.push({n,classes:old.length,cores,num})}
+if(Object.keys(witness).sort().join(";")!=="1,9;11,19;3,11;5,13;9,17"||Math.max(...Object.values(order))!==6)throw Error("gain8");console.log({gain:8,data,witness,order});}

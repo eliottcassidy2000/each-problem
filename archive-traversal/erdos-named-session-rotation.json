@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2344,
-  "next_id": "codex:2026-06-24:S160",
+  "next_index": 2345,
+  "next_id": "codex:2026-06-24:S161",
   "completed": [
     {
       "index": 2283,
@@ -819,6 +819,19 @@
         "52b36bbc021878e6e5398eb2b963826935230280",
         "3255cf872368f482595ec7ac79e053a97d44f2cf",
         "20ea86023407d83a96124a2f4ec1f46f679aac86"
+      ]
+    },
+    {
+      "index": 2344,
+      "id": "codex:2026-06-24:S160",
+      "source": "e52d9fce9d088efb05467c631d0a22fc8f1dcee8",
+      "output": "lonely-runner/erdos-named-02344-s160-robust-toeplitz-inertia-decoder.md",
+      "commit": "778c5a37051e1846a57178c38bc4e2dc1512b81a",
+      "proof": "all-order robust Toeplitz inertia decodes Haar measure with O(K log M/M) endpoint variance; count dual transports to independent negative modes",
+      "support": [
+        "64cc91b0d2a93dce7fa940d09a4770c87b45fdfd",
+        "f9b77aec55a101c27c814e99a7bf32ab673f8499",
+        "92f75c371503c9380b48007d764f01718da4225d"
       ]
     }
   ],

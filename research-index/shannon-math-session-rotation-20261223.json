@@ -1,40 +1,60 @@
 {
-  "definition": "Identifiable numbered and explicitly agent/date/session-labelled historical records, reconciled to pinned Riemann manifest; 94,808 nonmerge commit receipts independently retrieved, not treated as 94,808 distinct sessions; uncatalogued or ambiguous source records remain a reconciliation obligation.",
+  "definition": "5,418 identifiable archived session records: 4,279 base + 716 unique handoff supplement + 421 otherwise absent recovered log headings + 2 otherwise absent explicit reflections. Dedup case-fold stable ID and duplicate dated-session paths; date then natural ID tie ordering. All 94,808 nonmerge commit receipts independently retrieved but not each counted as a session. Ambiguous aliases or unidentified chats may remain; no claim of complete historical identity coverage.",
   "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
-  "start_index": 3973,
+  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
+  "start_index": 5111,
   "start_id": "S95",
-  "total": 4279,
+  "total": 5418,
   "chronological_sort": "Date then manifest tie order; exact within-day wall-clock order is unavailable for some historical sessions.",
   "completed": [
     {
-      "index": 3973,
+      "index": 5111,
       "id": "S95",
       "output": "floor-sums-and-divisor-balance/shannon-s095-minimum-named-multiplier-alphabet.md",
       "commit": "1f56c42ec1067d882e707070ee74813a08e91877",
       "proof": "max(0,r−1) named multipliers, 199 modular rank audits"
     },
     {
-      "index": 3974,
+      "index": 5112,
       "id": "S96",
       "output": "birch-swinnerton-dyer/shannon-s096-tournament-copy-join-primary-smith-law.md",
       "commit": "0343a623340e126d1741491feecb4d9bb2456494",
       "proof": "primary Smith law, 7500 modular audits"
     },
     {
-      "index": 3975,
+      "index": 5113,
       "id": "S97",
       "output": "birch-swinnerton-dyer/shannon-s097-cyclic-kernel-affine-symmetry-strata.md",
       "commit": "cb73fa313f880ccb23dc32073006a122cfeedf35",
       "proof": "all odd multiplier stabilizers, exact orbit strata, 47 enumeration checks"
+    },
+    {
+      "index": 5114,
+      "id": "S98",
+      "output": "a000568/shannon-s098-cyclic-triangle-modules-and-rigidity-pole.md",
+      "commit": "6c104eb4f8503c9bce96bd42b59a4f86079a6bca",
+      "proof": "exact factorial moments, rare symmetry probability and marked quotient; exhaustive n≤6"
     }
   ],
-  "next_index": 3976,
-  "next_id": "S98",
-  "previous_manifest": {
-    "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
-    "total": 367,
-    "random_start": 109,
-    "anchor": "numbered-095"
+  "next_index": 5115,
+  "next_id": "S99",
+  "previous_manifests": [
+    {
+      "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+      "total": 367,
+      "random_start": 109,
+      "anchor": "numbered-095"
+    },
+    {
+      "source": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
+      "total": 4279,
+      "start": 3973
+    }
+  ],
+  "manifest_provenance": {
+    "R": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
+    "E": "https://github.com/eliottcassidy2000/each-problem/tree/d9b39febe1c57349993b159e825193639610c546/research-ledgers/euclid-math-archive-20261223",
+    "W": "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
+    "L": "https://github.com/eliottcassidy2000/each-problem/blob/7cb6dc1e1ecda48f90fdb8510e4301d27cf826f9/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   }
 }

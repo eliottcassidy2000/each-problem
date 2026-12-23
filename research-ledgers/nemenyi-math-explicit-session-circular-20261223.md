@@ -376,4 +376,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 173 | 5202 | S186 | [Arbitrary-port twin contact compression](../tournament-reconstruction/s186-arbitrary-port-twin-contact-compression.md) — 82d9aa0def361a16a71cce9b3b714100b537a506 |
 
-Current next index **5203 = S187**, completed **173/5432**.
+| 174 | 5203 | S187 | [Optimal six-name cubic difference bank](../tournament-reconstruction/s187-optimal-six-name-cubic-difference-bank.md) — eaefb4f482eee0f89b7a6d0c53599fdce0047236 |
+
+Current next index **5204 = S188**, completed **174/5432**.

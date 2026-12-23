@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5288,
+  "next_index": 5289,
   "completed": [
     {
       "index": 5227,
@@ -375,6 +375,12 @@
       "id": "S238",
       "commit": "1379135089ee9dffe221eeff263d560985afc5fa",
       "path": "chan-pak/hardy-archive-5287-equivariant-completion-triangle-law.md"
+    },
+    {
+      "index": 5288,
+      "id": "S239",
+      "commit": "207ed136172f8eb7992a1fdc2074f9efd41c0532",
+      "path": "tournament-reconstruction/hardy-archive-5288-a000568-six-odd-bits.md"
     }
   ],
   "initial_manifest": {

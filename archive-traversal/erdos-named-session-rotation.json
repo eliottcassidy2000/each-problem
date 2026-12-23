@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2357,
-  "next_id": "codex:2026-06-24:S170",
+  "next_index": 2358,
+  "next_id": "codex:2026-06-24:S171",
   "completed": [
     {
       "index": 2283,
@@ -988,6 +988,19 @@
         "2548ccd788cbf31db759d8ec732333109c62e5d1",
         "2e2fd03d370f071d13b4cddc5819a62af5ef7931",
         "70c1a209c559abfae0ee7a9ef1a23f477cdb9cc4"
+      ]
+    },
+    {
+      "index": 2357,
+      "id": "codex:2026-06-24:S170",
+      "source": "5db7bcaf297ee2e98a4d6a7a0db93487121c288d",
+      "output": "lonely-runner/erdos-named-02357-s170-two-clock-signed-pair-sum-budget.md",
+      "commit": "80d7f3905689b5801264b54a6d652a24ccdb01a2",
+      "proof": "Exact two-clock sign balance via signed Euler trails; one minimum-weight defect per negative all-even component; CRT three-clock obstruction.",
+      "support": [
+        "e90f0664a0b6a9e35d995bf552d29110fe502b99",
+        "f9bc39874c44d8d8bc5e72c46ef47c6477f2cd2b",
+        "9f1504701964464eaa608e19ccf563cbf362ebc5"
       ]
     }
   ],

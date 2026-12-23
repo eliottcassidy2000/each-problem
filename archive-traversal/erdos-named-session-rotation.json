@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2341,
-  "next_id": "codex:2026-06-24:S156",
+  "next_index": 2342,
+  "next_id": "codex:2026-06-24:S157",
   "completed": [
     {
       "index": 2283,
@@ -780,6 +780,19 @@
         "71fc9dbe31585ae3d52543c5baffc33444446bb3",
         "066d1fb44cac8af9442436b06a62ecffb3f06892",
         "db9eb533bcd634bf164b9ee7ef0a9086648460be"
+      ]
+    },
+    {
+      "index": 2341,
+      "id": "codex:2026-06-24:S156",
+      "source": "7be4914334492633231e29c7c683486fbeb0e797",
+      "output": "lonely-runner/erdos-named-02341-s156-exact-height-toeplitz-blindness.md",
+      "commit": "98bbe7c375412f4ab41adb702f1e120db5f57362",
+      "proof": "exact first negative Toeplitz degree min of seven arbitrary outsiders; explicit rational core anchor and few-apex unbounded counterfamily",
+      "support": [
+        "7b7c3b62ac77aca95af7c3290ee4d989b313f8ae",
+        "f64ab63776515c7f1be6f3542fdc674ee47d5dd3",
+        "823d13739fa3fa060a8ceee58e13dfc3ec1d5b60"
       ]
     }
   ],

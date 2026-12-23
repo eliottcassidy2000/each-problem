@@ -1,0 +1,9 @@
+# Exact mixed path contrasts are path contractions
+
+Source: [Opus S89, THM-5041](https://github.com/eliottcassidy2000/math/blob/d0c7de620432bde951783b0ab861adb789463ad2/agents/broadcast/MSG-3345-from-opus-2026-11-09-opus-2026-11-09-s89-sharp-eve.md), which records the one-tile additive identity for Hamilton counts of digraphs. Here is its exact higher-order version.
+
+The directed Hamilton count is the multilinear Boolean polynomial Σ_π ∏_i x_(π_i,π_(i+1)) over vertex permutations. The mixed difference on a set S of distinct marked directed arcs is the alternating sum of counts with each arc forced present or absent and all other arcs held fixed. Every monomial lacking some marked arc cancels. Each surviving monomial contributes its unmarked product. Hence the mixed difference counts precisely the Hamilton words using all of S with their other arcs available; it is nonnegative.
+
+If S has branching in/out-degree, a loop, or a directed cycle, the contrast is zero. The reciprocal-pair case gives H(→)+H(←)=H(↔)+H(missing). Otherwise S is a vertex-disjoint union of directed paths. Contract each to an ordered block and retain each unmarked vertex as a singleton block. Admit a block arc I→J exactly when the old arc from the last vertex of I to the first of J is available. The mixed difference equals the Hamilton count of this digraph on n−|S| blocks, by expansion and contraction of the mandated path words. This includes the spanning mark, with contrast 1.
+
+A legal mark can still give contrast zero if the block digraph has no Hamilton path. Even when all unmarked arcs arise from a tournament, the block digraph can have missing or reciprocal pairs because its two directions query different old endpoints. This is a physical marked contraction, not a reduction to unmarked tournament counts or a Chan–Pak construction.

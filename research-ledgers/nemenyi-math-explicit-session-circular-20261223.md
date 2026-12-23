@@ -386,4 +386,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 178 | 5207 | S191 | [Joint random-path fluctuation clock](../tournament-spectrum/s191-joint-random-path-fluctuation-clock.md) — d6383e4cc2817e485174d1d0994fb83195f9df7c |
 
-Current next index **5208 = S192**, completed **178/5432**.
+| 179 | 5208 | S192 | [Interval-cycle count Poisson-binomial law](../tournament-spectrum/s192-interval-cycle-count-poisson-binomial.md) — e514501c979babec762a2fc47e7dc9626897f1c1 |
+
+Current next index **5209 = S193**, completed **179/5432**.

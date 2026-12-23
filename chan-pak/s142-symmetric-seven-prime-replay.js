@@ -1,0 +1,19 @@
+// Node.js exact integer replay; ordinary number arithmetic is exact here (counts < 2^53).
+function hp(rows){let n=rows.length,N=1<<n,v=new Float64Array(N*n);for(let i=0;i<n;i++)v[(1<<i)*n+i]=1;for(let m=1;m<N;m++)for(let i=0;i<n;i++){let z=v[m*n+i];if(!z)continue;for(let b=rows[i]&~m;b;b&=b-1){let j=31-Math.clz32(b&-b);v[(m|1<<j)*n+j]+=z}}let h=0;for(let i=0;i<n;i++)h+=v[(N-1)*n+i];return h}
+function rows(n,x){let a=Array(n).fill(0),k=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(x>>k++&1)a[i]|=1<<j;else a[j]|=1<<i;return a}
+function strong(a){let n=a.length;for(let i=0;i<n;i++){let m=1<<i,old;do{old=m;for(let j=0;j<n;j++)if(m>>j&1)m|=a[j]}while(old!==m);if(m!==((1<<n)-1))return false}return true}
+function cyc(q,x){let a=Array(q).fill(0);for(let i=0;i<q;i++)for(let d=1;d<=q/2;d++)a[i]|=1<<((i+(x>>(d-1)&1?d:q-d))%q);return a}
+function substitute(a,b){let q=b.length,r=a.length,c=b.slice().concat(Array(r-1).fill(0));for(let i=1;i<r;i++){let j=q+i-1;if(a[0]>>i&1)for(let k=0;k<q;k++)c[k]|=1<<j;else c[j]|=(1<<q)-1;for(let k=1;k<r;k++)if(a[i]>>k&1)c[j]|=1<<(q+k-1)}return c}
+function weights(a){let n=a.length,kmax=n,V=1<<(n-1),D=Array.from({length:V},()=>Array.from({length:n},()=>new Float64Array(n+1)));D[0][0][1]=1;for(let i=1;i<n;i++)D[1<<(i-1)][i][0]=1;for(let m=0;m<V;m++){for(let k=0;k<=n;k++)for(let i=0;i<n;i++){let z=D[m][i][k];if(!z)continue;for(let j=1;j<n;j++)if((a[i]>>j&1)&&!(m>>(j-1)&1))D[m|1<<(j-1)][j][k]+=z;if(i&&k<n&&(a[i]&1))D[m][0][k+1]+=z}}let w=Array(n+1).fill(0);for(let k=1;k<=n;k++)for(let i=0;i<n;i++)w[k]+=D[V-1][i][k];return w}
+function pc(b){let n=b.length,N=1<<n,H=new Float64Array(N),v=new Float64Array(N*n);for(let i=0;i<n;i++)v[(1<<i)*n+i]=1;for(let m=1;m<N;m++)for(let i=0;i<n;i++){let z=v[m*n+i];if(!z)continue;H[m]+=z;for(let a=b[i]&~m;a;a&=a-1){let j=31-Math.clz32(a&-a);v[(m|1<<j)*n+j]+=z}}let P=Array.from({length:N},()=>Array(n+1).fill(0));P[0][0]=1;for(let m=1;m<N;m++){let bit=m&-m;for(let a=m;a;a=(a-1)&m)if(a&bit)for(let k=1;k<=n;k++)P[m][k]+=H[a]*P[m^a][k-1]}let fac=1;return P[N-1].map((x,k)=>{if(k)fac*=k;return fac*x})}
+function perms(a){if(!a.length)return [[]];return a.flatMap((v,i)=>perms(a.filter((_,j)=>i!==j)).map(t=>[v,...t]))}
+function code(a,p){let z=0,k=0;for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++)z|=((a[p[i]]>>p[j])&1)<<k++;return z}
+function prime(n){if(n<=1)return false;for(let d=2;d*d<=n;d++)if(n%d===0)return false;return true}
+const btypes=new Map();for(let i=0;i<8;i++){let b=cyc(7,i);btypes.set(hp(b),b)};let bs=[...btypes].map(([h,b])=>[h,b,pc(b)]);
+const hist={},ms=[],counts=[];let prev=[],tested8=0,replay=0;
+for(let n=3;n<=8;n++){let reps=[],ps=n<8?perms(Array.from({length:n-1},(_,i)=>i+1)).map(p=>[0,...p]):[],seen=n<8?new Uint8Array(1<<(n*(n-1)/2)):null;let min=Infinity;
+function add(a){if(n<8){let x=code(a,Array.from({length:n},(_,i)=>i));if(seen[x])return;for(let q of ps)seen[code(a,q)]=1;}if(!strong(a))return;if(n<8)reps.push(a);if(n===8)tested8++;let k=weights(a);for(let [r,b,c] of bs){let v=k.reduce((t,x,j)=>t+x*(c[j]||0),0);min=Math.min(min,v);if(v<30625&&prime(v/7)){if(n===8)throw Error("unexpected q8");if(hp(substitute(a,b))!==v)throw Error("direct DP");replay++;if(!hist[v])hist[v]=[n,0];hist[v][1]++}}}
+if(n<=6)for(let x=0;x<seen.length;x++){if(!seen[x])add(rows(n,x))}else for(let a of prev)for(let x=0;x<1<<(n-1);x++){let c=a.slice().concat(0);for(let i=0;i<n-1;i++)if(x>>i&1)c[i]|=1<<(n-1);else c[n-1]|=1<<i;add(c)}
+ms.push(min);counts.push(reps.length);prev=reps;console.log({n,min,types:reps.length,tested8})}
+const expected={"4151":[4,2],"5789":[4,2],"14791":[6,2],"16079":[6,4],"17717":[6,2],"24031":[6,6],"24619":[6,2],"24731":[7,4],"26369":[6,2],"26957":[6,4],"27769":[7,2],"28357":[6,2]};
+if(JSON.stringify(hist)!==JSON.stringify(expected)||JSON.stringify(ms)!==JSON.stringify([2163,4151,6489,10815,19467,32445])||tested8!==301770||replay!==34)throw Error("receipt mismatch");console.log({hist,counts,replay});

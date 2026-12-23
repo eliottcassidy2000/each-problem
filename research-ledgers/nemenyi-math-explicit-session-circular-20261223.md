@@ -416,4 +416,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 193 | 5222 | opus:2026-11-06:S82 | [All odd-modulus one-apex pair mixing](../tournament-spectrum/opus-s82-odd-modulus-one-apex-pair-local-factor.md) — f8501c42929aaa35fe85735094dc5703a96979b0 |
 
-Current next index **5223 = opus:2026-11-06:S83**, completed **193/5432**.
+| 194 | 5223 | opus:2026-11-06:S83 | [Parity-resolved smoothed energy constants](../tournament-spectrum/opus-s83-parity-resolved-smoothed-energy-constants.md) — a0ee30c713a25ae9dd87c4e4603c8a430a5f0d63 |
+
+Current next index **5224 = opus:2026-11-06:S84**, completed **194/5432**.

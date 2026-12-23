@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2327,
-  "next_id": "codex:2026-06-24:S141",
+  "next_index": 2328,
+  "next_id": "codex:2026-06-24:S142",
   "completed": [
     {
       "index": 2283,
@@ -598,6 +598,19 @@
         "f0c16ae7c2f30926ad3287197314e77b605233cd",
         "f94c88821e96e4d83e2165744e4c1709c7b0a6a0",
         "58657ee367d7d3156b52c60003a478af97dd087d"
+      ]
+    },
+    {
+      "index": 2327,
+      "id": "codex:2026-06-24:S141",
+      "source": "51365a5386abbea4108b3a4e298849c2ac74ff54",
+      "output": "lonely-runner/erdos-named-02327-s141-annular-single-twist-exact-fragment-budget.md",
+      "commit": "54f2cc6da7540597bf510424b3f3654b1c052c89",
+      "proof": "all-order common-label annular twist defect r+s-C, sharp simultaneous C27 4/3 and ternary tower",
+      "support": [
+        "3e789255e18223306c92bfb47550e622eb8a193c",
+        "1295f9f593b3e3d226073d5916f818395c80bcc3",
+        "f50513fb4bb13dd6472fc6f1360e95bba6204e21"
       ]
     }
   ],

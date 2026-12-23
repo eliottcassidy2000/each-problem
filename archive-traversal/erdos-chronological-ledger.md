@@ -8,4 +8,6 @@ The reproducible [index generator](https://github.com/eliottcassidy2000/each-pro
 Independent random starting offset (zero based): **26775**. Traverse in ascending order modulo 88929 until 26775 is reached again, without a redraw. The script's random draw must not be repeated for this lap; this ledger fixes the starting index.
 
 ## Cursor
-Completed: **0 / 88929**. Next index **26775**, source b72181e74775acc9c9fa995b0cfdc76b93e7fd4a. Prior crypto-notes rotation complete (223/223), distinct from this lap. Each verified mathematical session gets a primary note in its canonical each-problem folder, with archive receipt and next index here.
+Completed: **1 / 88929**. Next index **26776**, source dc54f4f4186db725b28269be0f9dfc0fce79ace3. Prior crypto-notes rotation complete (223/223), distinct from this lap. Each verified mathematical session gets a primary note in its canonical each-problem folder, with archive receipt and next index here.
+
+- 26775 / b72181e74775: [exact common-head reversal mask theorem](https://github.com/eliottcassidy2000/each-problem/commit/b8599f3f460c7d44784340a4d3f4ae22a4889500) verified. 510 masks, 769 monotone swaps.

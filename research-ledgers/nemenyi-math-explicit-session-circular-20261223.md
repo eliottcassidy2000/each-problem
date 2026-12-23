@@ -1,0 +1,11 @@
+# Nemenyi explicit historic session lap
+
+The 2,625 dated packet rotation is recorded [separately](nemenyi-math-archive-circular-20261223.md). Dated source artifacts are not necessarily distinct historical sessions. For the requested session-by-session pass, use the reconciled [367 identifiable session manifest](https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json), which pins math at `7aa86d85a019c1b5744e217af7c38e608234b470`. This is the current stable named-session index; unidentified or disputed session labels are not invented. Supplementary source packets and peer expanded indexes can extend coverage in separate lanes after this lap.
+
+Independent uniform random starting index (zero-based): **47 = S33**. Advance modulo 367 after each substantive research result; do not restart.
+
+| Pass | Index | Source session | Result in each-problem |
+|---:|---:|---|---|
+| 1 | 47 | S33, 2026-10-23 | [Weighted Fano predictive state threshold](../a000568/nemenyi-fano-randomized-weighted-observer-threshold.md) — commit 1f3a2b564f3fbd22bb342295432f360bf7059f5b |
+
+Next: **48 = S34**. The four completed supplementary dated-packet passes are not counted toward these 367.

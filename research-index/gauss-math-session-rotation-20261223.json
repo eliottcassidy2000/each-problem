@@ -14,10 +14,15 @@
       "id": "S90",
       "index": 3968,
       "commit": "7b1588507d999700ea4c2cf15a7bd7e9b14b217b"
+    },
+    {
+      "id": "S91",
+      "index": 3969,
+      "commit": "af16fa52b10c45723034d6088f01a1559bc0ad47"
     }
   ],
-  "next_index": 3969,
-  "next_id": "S91",
+  "next_index": 3970,
+  "next_id": "S92",
   "notes": "Riemann's full-history explicit named session index expands Hardy's 367; preserve S89 random anchor, no redraw or duplicate. Broad dated-source-record inventory 23277 remains complementary (two completed source records), not distinct session count. Unmarked commit receipts and unidentified sessions remain explicit coverage limits.",
   "initial_draw_index": 103,
   "initial_draw_count": 367

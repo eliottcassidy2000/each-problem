@@ -1,0 +1,19 @@
+# S100 — dyadic orbit edge-cover tariff for the canonical first-shadow tile
+
+Source [mac-mini S100 THM-749](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2234-from-mac-mini-2026-07-14-mac-mini-s100-canonized-the-s.md). Its first-shadow interval is a valid sufficient certificate, while its broad residual conclusion is false by S98 and S99b. Here the local interval itself yields a sharp phase-cover law.
+
+Let p be an odd prime, target 1/n with n>p, one carrier c divisible by p. Other clocks w are noncarriers with
+(2n/p-1)c < w <= (3n/p-1)c.
+For each unit base a/p the first shadow starts at Δ=1/(nc); the noncarrier fractional residue r=(aw mod p) initially lies strictly within the safe arc. Its first rightward safe component ends at Δ=(1-1/n-r/p)/w. Thus w blocks the *weak* first-shadow certificate exactly if w*p > c((n-1)p-nr); in this ratio band precisely r=p-2 or p-1 blocks. Equivalently its two blocked phases are -2w^(-1), -w^(-1) mod p.
+
+**Theorem.** The smallest number of such noncarriers whose union blocks every unit phase is
+(p-1)/ell * ceil(ell/2), ell=ord_p(2).
+The number of minimal residue sets attaining that minimum is 2^((p-1)/ell) if ell even, ell^((p-1)/ell) if ell odd. All are physically realizable for a sufficiently large common carrier c. For p=7, the two disjoint three-cycles force FOUR clocks rather than the naive 3. At p=13 the answer is 6, with a single even cycle and two optimal alternating residue patterns.
+
+Proof. Index each noncarrier by x=-w^(-1); its blocking pair is edge {x,2x} on the p-1 units. The directed doubling graph is (p-1)/ell disjoint cycles of length ell. Edge cover number ceil(ell/2) per cycle. Even cycle minimum covers are precisely the two perfect matchings (ell=2 has two distinct residue labels for the same pair); odd cycle minimum covers have exactly one vertex covered twice, no other overlaps. Choosing that vertex specifies the rest of the alternating matching uniquely, yielding ell choices. Choices independent across cycles. To realize any edge set, choose c=p times a large integer so that the ratio band's open interior has length >p; pick one w in each required residue class from that interval. Different residues give distinct clocks. If normalized gcd1 desired choose one w congruent1 modulo c using suitable c and n only if feasible; no generic gcd claim is needed here. This is a sharp *one-base denominator block*, not a full covering set or LRC counterexample.
+
+For strict margin use open band at the right endpoint too; construction then avoids equality. An additional carrier can block all phases if the carrier ratio exceeds n-1, so the one-carrier restriction matters. On a general composite denominator residues split by gcd; the size-two graph model here uses an actual field.
+
+Verified p=3,5,7,11,13,17,19, n=p+1, c=10p², each nonzero residue using first w above lower bound in that residue. 880 literal inequalities and exhaustive residue subsets, minima 1,2,4,5,6,8,9 respectively. Edge-cover formula proves all primes independently of enumeration. For each fixed candidate subset, its union mask is OR of the two named residue hits.
+
+Crosswalk: Klein S307 dyadic collision label uses multiplication by -1/2 and a lifted 3q-clock; this uses direct doubling and its actual cyclic components. The old degree-two Moore odd cycles are the source of the parity surcharge (not Petersen existence). Tournament marked return pairing clocks keep the two partner names rather than just equal-size marginals; here the two residue names decide whether two blockers overlap. Peer S114's collective phase join likewise sees hidden components; peer S55's sharp one-hole AP replacement is a different global peak decoder. This sharpens THM-749 locally while leaving global LRC14 open.

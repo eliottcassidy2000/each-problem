@@ -384,4 +384,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 177 | 5206 | S190 | [Joint subgroup symmetry-loss duality](../tournament-metagraph/s190-joint-subgroup-symmetry-loss-duality.md) — 565702fdc9c5b98550e10edb15938285b25f486f |
 
-Current next index **5207 = S191**, completed **177/5432**.
+| 178 | 5207 | S191 | [Joint random-path fluctuation clock](../tournament-spectrum/s191-joint-random-path-fluctuation-clock.md) — d6383e4cc2817e485174d1d0994fb83195f9df7c |
+
+Current next index **5208 = S192**, completed **178/5432**.

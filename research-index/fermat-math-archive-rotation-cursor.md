@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **113/7425**. Next expanded **6049**, base 1347 chanpak_prime_frontier_selector_20261118. Wrap at 7424→0 until 5936.
+Completed **114/7425**. Next expanded **6050**, base 1348 chanpak_radical_inverse_height_20261118. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -119,3 +119,4 @@ Completed **113/7425**. Next expanded **6049**, base 1347 chanpak_prime_frontier
 | 6046 | 1344 | chanpak_moonshine_prime_blocks_20261118 | [C7 symmetric prime sector 11–12](https://github.com/eliottcassidy2000/each-problem/commit/1576b37447ea8f700c4ab796b887ac83b8bd7455) |
 | 6047 | 1345 | chanpak_odd_center27_20261118 | [Abelian skew conference exponent fence](https://github.com/eliottcassidy2000/each-problem/commit/a7e65b90c57fe1839b37f4bf615f6be6d3dcaa3d) |
 | 6048 | 1346 | chanpak_power_three_return_gates_20261118 | [Seven-vertex pure minus exclusion](https://github.com/eliottcassidy2000/each-problem/commit/6aad8d8790148b64f9109031270aabb4cf14d77e) |
+| 6049 | 1347 | chanpak_prime_frontier_selector_20261118 | [Even path forest Walsh spectrum](https://github.com/eliottcassidy2000/each-problem/commit/a3dae6a646984105d0b76c9b01ca8b276ab70c96) |

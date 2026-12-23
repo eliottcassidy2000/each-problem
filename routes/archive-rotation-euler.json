@@ -519,9 +519,17 @@
     {
       "session": "opus:2026-11-05:S81",
       "path": "chan-pak/archive-20261105-periodic-orbit-multiplicity.md"
+    },
+    {
+      "session": 192,
+      "path": "chan-pak/archive-s192-dyadic-exactness-threshold.md"
+    },
+    {
+      "session": 193,
+      "path": "chan-pak/archive-s193-overlap-power-windows.md"
     }
   ],
-  "next": "00-navigation/S192.md|05-knowledge/results/session192_surprising_approaches_20261105",
+  "next": "00-navigation/S194.md|session194",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -542,7 +550,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S192",
+  "next_session_id": "S194",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

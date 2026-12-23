@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **8/7425**. Next expanded **5944**, base 1242 fixed63_missing_lane_20261116. Wrap at 7424→0 until 5936.
+Completed **9/7425**. Next expanded **5945**, base 1243 forcing_digits_analogy_additive_20261116. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -14,3 +14,4 @@ Completed **8/7425**. Next expanded **5944**, base 1242 fixed63_missing_lane_202
 | 5941 | 1239 | decimal_1024_extensions_20261116 | [Coupled dyadic seam](https://github.com/eliottcassidy2000/each-problem/commit/731e53103e31d6ba732642ed4a27702bd9eb9304) |
 | 5942 | 1240 | exact_reader_price_catalan_20261116 | [Harmonic birth fence](https://github.com/eliottcassidy2000/each-problem/commit/544ebf710ffb75cdcba8379fd04303f155959e51) |
 | 5943 | 1241 | first25_spread_target_returns_20261116 | [Quadratic antipodal reset and spectrum](https://github.com/eliottcassidy2000/each-problem/commit/7264714d8c7f019397d4e0b475d47683f495b8e0) |
+| 5944 | 1242 | fixed63_missing_lane_20261116 | [Conditional 7-adic prime sieve](https://github.com/eliottcassidy2000/each-problem/commit/2a8ea2a8b5a6ebeb26d0e3a779ec460b72e25d8e) |

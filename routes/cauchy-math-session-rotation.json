@@ -470,11 +470,15 @@
     {
       "id": "S238",
       "commit": "d9ba3a202ef450bcfd97d17e797c9ec85c38b1f6"
+    },
+    {
+      "id": "S239",
+      "commit": "2f4fdc407fdc6d516ba57afa2b1dd86d9ca75915"
     }
   ],
-  "next_id": "S239",
-  "next_index": 5288,
-  "coverage_note": "110/5413 completed sequentially from S163; S238 verified; next S239.",
+  "next_id": "S240",
+  "next_index": 5289,
+  "coverage_note": "111/5413 completed sequentially from S163; S239 verified; next S240.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -497,5 +501,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S239.md|05-knowledge/results/session239_sequence_engines_20261110"
+  "next_source": "00-navigation/S240.md|05-knowledge/results/session240_seven_eleven_symmetry_20261110"
 }

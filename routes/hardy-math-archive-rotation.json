@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5322,
+  "next_index": 5323,
   "completed": [
     {
       "index": 5227,
@@ -579,6 +579,12 @@
       "id": "S266",
       "commit": "a4541a7f5d2d6ebda98f8aefda8f2348411774fc",
       "path": "tournament-network/hardy-5321-fixed-H-tree-and-gap-law.md"
+    },
+    {
+      "index": 5322,
+      "id": "S267",
+      "commit": "60e3e6d74b577a5353f04b31b0f4557b7f3b0f3e",
+      "path": "jacobian/hardy-5322-coded-wreath-fixed-sheet-quotient.md"
     }
   ],
   "initial_manifest": {

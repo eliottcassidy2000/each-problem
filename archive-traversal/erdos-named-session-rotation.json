@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2335,
-  "next_id": "codex:2026-06-24:S149",
+  "next_index": 2336,
+  "next_id": "codex:2026-06-24:S150",
   "completed": [
     {
       "index": 2283,
@@ -702,6 +702,19 @@
         "0168df7f96e6412629f66819e5d66e1cfb5d0c1b",
         "4e37b80a96e993f08c31740460fb369942a14c08",
         "d8822219c416b706d4a567293b83efef9493a66b"
+      ]
+    },
+    {
+      "index": 2335,
+      "id": "codex:2026-06-24:S149",
+      "source": "29b23a0df5eea11b6f070ad93a0d82c418d4ed15",
+      "output": "lonely-runner/erdos-named-02335-s149-relative-residue-lift-and-joint-haar-pullback.md",
+      "commit": "81bfd28a593188b0baf2f9ea80176c3b8fcec4b8",
+      "proof": "relative maximin saturation preserving arbitrary finite clock bank and actual fixed core; exact joint Haar pullback with quantitative error",
+      "support": [
+        "f84ba73879e7ddd0d7f88e436bd166cba12305d2",
+        "b8ed955ca24c55f74e59c5ae5ece21f89be0db8d",
+        "ed5ccf022c0e911709da0fb7b5f8b64193b4646f"
       ]
     }
   ],

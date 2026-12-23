@@ -190,4 +190,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 80 | 5109 | S96 | [F1 Lagrangian full-support vanishing order](../absolute-shtuka/nemenyi-f1-lagrangian-full-support-vanishing-order.md) — 5f7032621a27f3f9f2ac645052e8b1fb7a5bb64c |
 
-Current next index **5110 = S97**, completed **80/5432**.
+| 81 | 5110 | S97 | [Cheap ternary sharp branch logarithmic clock](../collatz/nemenyi-cheap-ternary-sharp-branch-logarithmic-clock.md) — d27a9fe750355fc4dec0975d57556483d4fc25d2 |
+
+Current next index **5111 = S98**, completed **81/5432**.

@@ -951,9 +951,13 @@
     {
       "session": 273,
       "path": "tournament-enumeration/archive-s273-prefix-triangle-bias.md"
+    },
+    {
+      "session": 274,
+      "path": "chan-pak/archive-s274-two-path-charge-reader.md"
     }
   ],
-  "next": "05-knowledge/results/session274_rooted_seams_20261111",
+  "next": "05-knowledge/results/session275_exact_selection_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -974,7 +978,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S274",
+  "next_session_id": "S275",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

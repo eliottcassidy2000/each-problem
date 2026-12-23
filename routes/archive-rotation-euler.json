@@ -639,9 +639,13 @@
     {
       "session": "opus:2026-11-07:S85",
       "path": "chan-pak/archive-20261107-s85-sparse-relative-colour-seams.md"
+    },
+    {
+      "session": 214,
+      "path": "chan-pak/archive-s214-growth-witness-hypergraph.md"
     }
   ],
-  "next": "05-knowledge/results/session214_chan_pak_combined_proof_20261107",
+  "next": "00-navigation/S215.md|05-knowledge/results/session215_exotic_composition_20261107",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -662,7 +666,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S214",
+  "next_session_id": "S215",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

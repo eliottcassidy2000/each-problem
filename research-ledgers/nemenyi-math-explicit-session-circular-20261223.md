@@ -8,4 +8,6 @@ Independent uniform random starting index (zero-based): **47 = S33**. Advance mo
 |---:|---:|---|---|
 | 1 | 47 | S33, 2026-10-23 | [Weighted Fano predictive state threshold](../a000568/nemenyi-fano-randomized-weighted-observer-threshold.md) — commit 1f3a2b564f3fbd22bb342295432f360bf7059f5b |
 
-Next: **48 = S34**. The four completed supplementary dated-packet passes are not counted toward these 367.
+| 2 | 48 | S34, 2026-10-23 | [Minimal cyclic-associator ideal generators](../a000568/nemenyi-minimal-cyclic-associator-generators.md) — commit a339547f400229920105f2f3b18019ccec4b78f9 |
+
+Next: **49 = S35**. The four completed supplementary dated-packet passes are not counted toward these 367.

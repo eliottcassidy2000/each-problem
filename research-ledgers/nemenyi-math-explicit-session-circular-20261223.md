@@ -408,4 +408,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 189 | 5218 | S202 | [Mixed-block pressure threshold](../tournament-spectrum/s202-mixed-block-pressure-threshold.md) — e1e8705e885de8520e862de598ff917d6f79d2bd |
 
-Current next index **5219 = S203**, completed **189/5432**.
+| 190 | 5219 | S203 | [Exact synchronized continuation Smith lattice](../tournament-reconstruction/s203-exact-synchronized-continuation-smith.md) — 7bb4523508df2a076ece21cd611253fd75471568 |
+
+Current next index **5220 = S204**, completed **190/5432**.

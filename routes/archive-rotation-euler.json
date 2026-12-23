@@ -1635,9 +1635,13 @@
     {
       "session": "kind-pasteur:2026-03-07:S26",
       "path": "tournament-tiling/archive-mar07-kps-s26-planted-average-trace.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-07:S27",
+      "path": "tournament-tiling/archive-mar07-kps-s27-gaussian-trace-order-nine.md"
     }
   ],
-  "next": "a146ff9ba5bff33b661ee08898b8436e61fe4cac",
+  "next": "34404b0ebd644ea9ada40decd39066954fa54c3b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1658,7 +1662,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-07:S27",
+  "next_session_id": "kind-pasteur:2026-03-07:S27b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5258,
+  "next_index": 5259,
   "completed": [
     {
       "index": 5227,
@@ -195,6 +195,12 @@
       "id": "S220",
       "commit": "95f769b80357e4a0722a0fbe006f537956d4280e",
       "path": "tournaments/hardy-math-lap-031-s220-ribbon-prime-period-and-263-lift.md"
+    },
+    {
+      "index": 5258,
+      "id": "S221",
+      "commit": "3d1fc84cac64531e2bccabce23667d10a607ab1e",
+      "path": "tournaments/hardy-math-lap-032-s221-rule184-ferrers-time-law.md"
     }
   ],
   "initial_manifest": {

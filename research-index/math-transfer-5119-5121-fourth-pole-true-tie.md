@@ -1,0 +1,17 @@
+# Archive transfer 5119–5121: an exact fourth-layer 2-adic tie
+- **5119 / S103** [words and unimodular path observers](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session103_words_necklaces_20261029/README.md): in the specified classical five-letter unique-Hamilton-cycle grammar, precisely be or ee makes the two-path observer singular; every avoiding word has unit upper-triangular ordered-k-path observers after permutations. This is not an unrestricted Smith classification.
+- **5120 / S104** [six-dimensional wedge versus six-state legality](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session104_descent_exterior_20261029/README.md): the ee transition has rank two, while exterior squares on a four-space have ranks 0,1,3,6. The actual antisymmetric run-port sector really is an exterior square, but not of the legality machine.
+- **5121 / S105** [integer projective recurrence and benchmark](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session105_metagraph_recursion_20261029/README.md): an odd-local packed integer realization cuts an N=200 Fraction run from about 19.97 to 1.95 seconds, but the stronger integer prefix implementation takes 1.38 seconds for all orders through 200. Fewer states and a faster predecessor comparison do not imply the best overall implementation.
+
+## Fourth Laurent layer: the tie at 13 costs five binary digits
+
+Continue the normalized Burnside pole analysis from [the third layer](https://github.com/eliottcassidy2000/each-problem/blob/4c0da3c7372a167be2e8fc2408f561ab7f2c7a6c/research-index/math-transfer-5116-5118-third-pole-binary-order.md). Numerator terms from larger cores may be subtracted exactly as in that note. At deficit three in core size the new competitors are C=(9,3^(k−4)), D=(7,5,3^(k−5)) and F=(5,5,5,3^(k−6)); ignore terms with negative multiplicities. Their positive leading amplitudes satisfy
+
+    D/C = [27(k−4)/35]·2^(18−4k)
+    F/D = [7(k−5)/50]·2^(24−2k).
+
+All have mass 3k−3, so factorial, packing and pole-location terms cancel in ratios. Relative to the all-three core, the within-core E differences are 18−9k, 36−13k, and 60−15k. The one-cycle contribution is unchanged; gcd(9,3)=3, gcd(7,3)=gcd(5,3)=gcd(7,5)=1, and gcd(5,5)=5 give the pair sums directly. Centralizers are 9·3^(k−4)(k−4)!, 35·3^(k−5)(k−5)!, and 750·3^(k−6)(k−6)!, proving the displayed ratios.
+
+For k≥5, v₂(D/C)=18−4k+v₂(k−4)<0. For k≥6, v₂(F/D)=23−2k+v₂(k−5) is positive through 11, negative at 12, zero at 13, and negative thereafter (v₂(k−5)≤k−10 when k≥14). Thus the only tie at the lowest valuation is k=13. There F/D=7/25 and D+F=(32/25)D, lifting the valuation by exactly five; C is still 34 valuations above D, so adding C does not change that five-digit lift. There is also a higher-order C/F tie at k=7, when D strictly dominates. At k=13 the absolute binary valuation is therefore not the minimum of the three separately computed valuations.
+
+This exact singular case is parallel to [Cauchy's alternating-hub singular branch](https://github.com/eliottcassidy2000/each-problem/commit/5949e0bdaa28f7208fb86c15502646bba566d1b4): generic regular behavior does not determine the tied case, where the retained residues themselves do the work. Neither result is a general tournament spectrum or Collatz proof.

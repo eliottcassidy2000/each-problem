@@ -1603,9 +1603,13 @@
     {
       "session": "opus:2026-03-06:S23",
       "path": "tournament-tiling/archive-mar06-opus-s23-endpoint-forest-coefficients.md"
+    },
+    {
+      "session": "opus:2026-03-06:S24",
+      "path": "tournament-tiling/archive-mar06-opus-s24-column-parity-budget.md"
     }
   ],
-  "next": "63f7aef8077128ae4b105cf6635eaac127360f99",
+  "next": "b462ec8532a0686f1076f6dd33457f8a42184498",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1626,7 +1630,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S24",
+  "next_session_id": "opus:2026-03-06:S25",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

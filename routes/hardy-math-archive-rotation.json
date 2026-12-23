@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5273,
+  "next_index": 5274,
   "completed": [
     {
       "index": 5227,
@@ -285,6 +285,12 @@
       "id": "opus:2026-11-09:S88",
       "commit": "2710e040c61a740410aa2991b7de018fc37b7178",
       "path": "tournaments/hardy-math-lap-046-opus88-palindromic-tight-pair-spectrum.md"
+    },
+    {
+      "index": 5273,
+      "id": "opus:2026-11-09:S89",
+      "commit": "333e01afe621f7c4b7ed5f8d45388c97c62873c9",
+      "path": "tournaments/hardy-math-lap-047-opus89-mixed-tile-fourier-spectrum.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,36 @@
+# A000568: projective divisor-deficit packing takes at most 0.2642n bits
+
+Cauchy chronological rotation 24/5413. [S175 navigation](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S175.md), [audited fixed-target packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session175_tournament_spectrum_20261104/a000568/README.md). This is a new coordinate encoding and bit-capacity bound for the inherited projective quotient, not a strictly coarser equivalence or demonstrated runtime/heap-memory win. It combines the archived divisor feature identity THM-516 with the S98 projective normalization and S105 integer realization. Other S175 packets (one-apex inverse, uniform-module kernel, nonuniform interfaces, clone-library sparsity) remain distinct, and the unrestricted spectrum is open.
+
+At a descending odd-length stage ell, past mass d, remaining M=n−d, past cycle count t, let C_j count past cycles divisible by j. For available odd j>=3, j<=min(ell,M), define
+Q_j=t−C_j (the number of past cycles NOT divisible by j).
+The old projective coordinate S_j=j t−sum_a gcd(a,j) satisfies
+
+    S_j = sum_(b|j, b>=3) phi(b) Q_b,
+    Q_j = (1/phi(j)) sum_(b|j) mu(j/b) S_b, with S_1=0.
+
+**Proof.** The gcd expansion is sum_(b|a,b|j) phi(b), while j=sum_(b|j) phi(b). Subtract and sum over all past cycles. The divisor-zeta transform is triangular and all divisors of an available j are again available (or 1 with zero coordinate). Möbius inversion proves both implications: equality of Q vectors is exactly equality of S vectors. On actual past states every inverse division is integral; not every arbitrary S vector qualifies. This is precisely the same complete projective state, now with a coordinate measuring plain integer multiplicity rather than a weighted gcd deficit. Inserting k cycles of length ell gives Q'_j=Q_j+k[j does not divide ell]. Restrict to j<=ell−2 and remaining mass n−d−k ell. Recover S_ell only when k>0 by the divisor sum, then apply the inherited odd-factorial coefficient transition without modification. The all-singleton tail is unchanged. We do not store t separately.
+
+**Linear bit capacity.** Let L=floor((min(ell,M)−1)/2), truncated to zero. In a descending stage the past lengths are at least ell+2, hence 0<=Q_j<=t<=floor(d/(ell+2)). Use shared radix B=1+floor(d/(ell+2)); each digit lies in [0,B−1]. At B=1 the packed key is exactly zero. At each state of fixed ell,d use integer key sum_{i=0}^{L−1} Q_(2i+3) B^i. The whole range needs at most ceil(L log_2 B) bits. Because 2L<=ell+1 (indeed 2L<=ell−1 for odd ell) and 2L<=M, we obtain B<=1+(n−2L)/(2L)=n/(2L) when L>0. Thus
+L log_2 B <= n log_2(B)/(2B) <= n log_2(3)/6 = .264160416... n.
+The last inequality holds for all positive integral B: log(B)/B increases to e then decreases, and among integers the maximum is 3. A conventional binary-field encoding of the same coordinates takes at most n/3 bits since ceil(log_2 B)/B<=2/3 (maximum at B=3). The actual key capacity is linear in n, versus the inherited fixed padding of bit_length(n) per weighted S-coordinate. This is an encoding bound, not a reachable-state cardinality estimate, and does not count degree, container overhead or growing integer weights. Its asymptotic allocation constant is sharp within the rectangular budget: along stages with d about 2ell and M about ell, B=3 and L about n/6. It need not be tight for actual reachable keys. None of this claims subexponential state count improvement beyond the inherited quotient.
+
+**Exact replay.** Used two independent packed representations with the same integer-gauge recurrence: weighted states S with the source uniform binary field width, and divisor states Q with the per-(ell,d) radix B. Both exact answers, stage state counts and transition counts matched for n=0..40,50,60,80,100,150. Compared all 46 answers to the immutable S175 cached primary reference or its benchmark answers. A separate Q-only n=200 run matched the source's 5,616-digit answer, peak states and transition count exactly, including 992,759 checked negative shifts and exact right divisions. Maximum configured key capacities **among encountered buckets** (not actual memory bytes) are:
+
+| n | peak states | transitions | S bits | Q bits |
+|---:|---:|---:|---:|---:|
+|40|105|1191|114|9|
+|50|187|2684|144|12|
+|60|361|5441|174|14|
+|80|1012|18031|273|20|
+|100|2721|49946|343|24|
+|150|18207|408188|592|37|
+|200|95709|2303050|792|51|
+
+At n=200 configured key range falls from 792 to 51 bits, roughly 15.5-fold; the state and transition counts are identical as required by the invertible coordinate change. Divisor reads and rebase operations cost arithmetic; no speed or actual heap claim is made.
+
+**Reproduce:** process odd ell descending, states bucketed by committed d. Unpack each key by repeated remainder/division in B. For k=0..floor(M/ell), compute S_ell by the phi sum (unneeded when k=0), set q=d+k ell and successor radix B'=1+floor(q/ell). Form the truncated Q' vector by adding k[j∤ell], check 0<=Q'_j<B', repack. Let O(x)=odd(x!) and v(x)=v2(x!). Multiply by the inherited odd bracket O(q)/(O(d) ell^k O(k)) and shift by E=k(ell−1)/2+ell C(k,2)−v(k)+k(M−k ell)−kS_ell. Negative shifts are checked before odd multiplication; the source proves them exact. Merge by (q,Q' key). At the singleton tail add W O(n)/(O(d)O(r)) 2^(C(r,2)−v(r)) with r=n−d, then divide by O(n). This is the S175 recurrence expressed in its new integer coordinates; no change to the Burnside weights.
+
+**Three niche retrieval bridges.** The [unimodular folded divisor board](https://github.com/eliottcassidy2000/math/blob/d1fddd56c623c16c2409987ed87842dde4886b89/research/gauss-floor-reciprocity-divisor-balance-unimodular-board.md) identifies the zeta/Möbius matrix that removes the gcd weighted coordinates. The [Zeckendorf powered divisor board](https://github.com/eliottcassidy2000/math/blob/d1fddd56c623c16c2409987ed87842dde4886b89/research/littlewood-zeckendorf-divisor-board-and-sandwich-rank.md) motivates a bounded-address encoding rather than a new quotient. [Euler's unequal seam digit forest](https://github.com/eliottcassidy2000/math/blob/d1fddd56c623c16c2409987ed87842dde4886b89/research/euler-unequal-seam-digit-forest-smith.md) stresses overlap between unequal integer precision charts; here every live divisor lies inside the same affordable horizon so Möbius inversion never needs a discarded coordinate. Peer [S15 nonmultiplicative CRT local factors](https://github.com/eliottcassidy2000/each-problem/commit/358e6c6f1a85f1528ee6d6ca695edec2aeb66f9e) motivates preserving shared integer count data rather than multiplying marginal responses; Q records nondivisibility counts of the same actual historical cycles, and the phi transform couples them exactly. The earlier peer fourth normalized A000568 bit selector is an orthogonal low-bit goal, not implied by key compression.
+
+No unrestricted formula for A000568 or Hamilton-path spectrum follows. Useful next: compare memory and speed with the old packed implementations using actual computers and repeated fixed-target timings, and exploit the divisor coordinate update sparsity without dropping correlations.

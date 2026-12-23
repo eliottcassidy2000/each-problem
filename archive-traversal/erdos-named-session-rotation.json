@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2286,
-  "next_id": "mac-mini:2026-06-22:S31",
+  "next_index": 2287,
+  "next_id": "mac-mini:2026-06-22:S32",
   "completed": [
     {
       "index": 2283,
@@ -44,6 +44,19 @@
         "22f94f822b9d21e59c2baa165f12a1e2da608d97",
         "5ece4345e0e075d4dbabdd2a015c707b17ca3c48",
         "033f7399bc3a4aa21a1cf6104e68e1e1589538d9"
+      ]
+    },
+    {
+      "index": 2286,
+      "id": "mac-mini:2026-06-22:S31",
+      "source": "a659d8b2e75c9be66ef26538e00acdd0d6333039",
+      "output": "lonely-runner/erdos-named-02286-s31-cyclotomic-off-resonance-test.md",
+      "commit": "f08453a47508d0f7729eacf06b76365833df78ee",
+      "proof": "exact active cyclotomic divisor compatibility, universal residue lane count",
+      "support": [
+        "bb7de308e717c930f2396eadb19d759e2e7c7cd0",
+        "3c4e94aa3bfcfe465d2746842978d8160549367c",
+        "74c713f54dac106a1ca50d58badb4968d944d71c"
       ]
     }
   ],

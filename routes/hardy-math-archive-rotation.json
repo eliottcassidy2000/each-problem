@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5261,
+  "next_index": 5262,
   "completed": [
     {
       "index": 5227,
@@ -213,6 +213,12 @@
       "id": "S223",
       "commit": "559561bda005bd150e068aedaf8243c404cc7654",
       "path": "square-sum/hardy-math-lap-034-s223-signed-dyadic-spider.md"
+    },
+    {
+      "index": 5261,
+      "id": "S224",
+      "commit": "18fa3352288b111fafedfe27a56c78fc21faf0eb",
+      "path": "tournaments/hardy-math-lap-035-s224-midpoint-ghost-deck.md"
     }
   ],
   "initial_manifest": {

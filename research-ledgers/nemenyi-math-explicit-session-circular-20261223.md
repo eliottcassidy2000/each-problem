@@ -98,4 +98,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 34 | 5063 | opus:2026-10-26:S58 | [Full affine mirror cycle CRT strata](../fermat-primes/nemenyi-affine-mirror-cycle-crt-strata.md) — 7b4265ed119737b714a0f7b4b4a91d99a5c0b0ad |
 
-Current next index **5064 = opus:2026-10-26:S59** (receipt 81dd8311bfc4f734e8ad65bfc699d46ade3f558b), completed **34/5432**.
+| 35 | 5064 | opus:2026-10-26:S59 | [Carousel endpoint cyclic-triangle pair-module classification](../a000568/nemenyi-carousel-endpoint-triangle-pair-module-classification.md) — 707ca1d7077d5b0c6ff1c53c165a36672ddd85e6 |
+
+Current next index **5065 = opus:2026-10-26:S60** (receipt 6ec7fc218bbbab0ebab6cb423eb1ea741b3f794a), completed **35/5432**.

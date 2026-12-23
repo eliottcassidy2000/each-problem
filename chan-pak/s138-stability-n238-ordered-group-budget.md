@@ -81,3 +81,6 @@ Therefore L≥1 is impossible at each of those n. As discussed at the first step
 ## 5. Archive bridges
 
 The source multistar coefficient charges each physical uncertain pair after a specific rounding order; we likewise retain the ordered greedy mark instead of treating each light group independently. The source Pfaffian coefficient hostile demonstrates why a missing complementary square cannot be discarded termwise; the present improvement is a genuine cross-endpoint wedge, not that false claim. The actual-context zero-balance chambers distinguish thin and thick regimes, just as the shared group and degree budgets in (†) are alternative valid constraints, not independently spendable. S137's restricted pair-block calculation is now explicitly credited to the stronger archived S138 theorem. This is progress on the exact stability coefficient, independent of the still-open full H-spectrum and absolute-shtuka existence.
+
+## Subsequent archived source credit
+S139's reviewed final checkpoint already reaches all n≥48 using the stronger tensor matching product. Thus this n238 proof is an independent improvement of the older n276 route under its weaker ingredients, not the best archived global range. The ordered light-weight DP is retained as a new ingredient; combining it with S139's product reserve below reaches orders36 and ≥38.

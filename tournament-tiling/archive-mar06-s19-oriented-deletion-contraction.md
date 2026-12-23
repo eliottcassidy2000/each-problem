@@ -1,0 +1,11 @@
+# March 6 S19: a marked deletion–contraction identity with no quotient ambiguity
+
+[Historical research checkpoint](https://github.com/eliottcassidy2000/math/commit/8a360020a27c087359965d54e681906d962ec6d9) identifies deletion–contraction in Rédei–Berge theory as a direction for understanding Hamilton counts. Here is a direct identity for the ordered optional-slot observer, with the exact boundary data required by contraction. It does not depend on an assertion about the cited literature's general invariant.
+
+Let G be any loopless digraph or arc-weighted digraph, and fix an arc a→b of weight w. Let Q_G(z) count weighted covers by z ordered optional directed path slots. Deleting the named arc removes precisely the covers using it. Contract the ordered pair (a,b) to one atomic vertex C: any entry u→C has the original cost u→a, any exit C→u the original cost b→u, and other costs are unchanged. Then
+
+    Q_G(z) = Q_(G−{a→b})(z) + w Q_(G/(a→b))(z).
+
+Every cover of the contracted digraph lifts to one cover using a→b, by replacing C in its slot by the ordered pair and multiplying by w. Conversely the two consecutive vertices in their slot contract uniquely. Paths in other slots are unaffected; the opposite arc cannot be used between a and b in a covering path already using the designated arc. This works for every positive integer z and hence as an identity of polynomials. The quotient may cease to be a tournament; imposing complementary arcs afterwards changes the result.
+
+The same rule gives exact higher derivatives for named arcs in independent arc variables. The marked set must decompose into vertex-disjoint directed paths with no oriented cycle, and each entire path contracts to one object carrying its first and last labels. Otherwise no path cover can contain every named arc. Removing all marked weights gives the corresponding derivative. Thus the path-side unweighted obstruction differs from the parity cancellation of the full Hamilton Walsh expansion, and the two cannot be merged into one blind “contract endpoints” rule. This extends opus S5b’s atomic three-block calculation and uses S17’s local-versus-spanning interface distinction without a claim about the original conjectures.

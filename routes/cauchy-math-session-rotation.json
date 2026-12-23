@@ -562,11 +562,15 @@
     {
       "id": "S255",
       "commit": "fad9a6903e8d49acfb8aad0db7302adcf48cc82b"
+    },
+    {
+      "id": "S256",
+      "commit": "c92deb0c00efb3c8fd3ac9a69683e511c0d833ae"
     }
   ],
-  "next_id": "S256",
-  "next_index": 5311,
-  "coverage_note": "133/5413 consecutive unique historical sessions verified, source read-only; S255 pure ternary Collatz semisimplicity and exact minimal polynomial. Next S256.",
+  "next_id": "S257",
+  "next_index": 5312,
+  "coverage_note": "134/5413 consecutive unique historical sessions verified, source read-only; S256 factorial-weighted integral cyclic Gram receiver and dyadic precision cliff. Next S257.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -589,5 +593,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S256.md|05-knowledge/results/session256_chan_pak_triples_20261111"
+  "next_source": "00-navigation/S257.md|05-knowledge/results/session257_permutohedron_squares_20261111"
 }

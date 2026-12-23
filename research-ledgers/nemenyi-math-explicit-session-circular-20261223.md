@@ -392,4 +392,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 181 | 5210 | S194 | [Second intact-module context threshold](../tournament-spectrum/s194-second-intact-module-context-threshold.md) — 06fa8b5c5967c37f91a704b6c69a1a397394ba5e |
 
-Current next index **5211 = S195**, completed **181/5432**.
+| 182 | 5211 | S195 | [Exact one-ear module hull growth](../tournament-growth/s195-exact-one-ear-module-hull-growth.md) — 689ae2755edcf1221c25994fb149d4219602330e |
+
+Current next index **5212 = S196**, completed **182/5432**.

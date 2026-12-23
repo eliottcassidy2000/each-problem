@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2312,
-  "next_id": "mac-mini:2026-06-22:S57",
+  "next_index": 2313,
+  "next_id": "mac-mini:2026-06-22:S58",
   "completed": [
     {
       "index": 2283,
@@ -401,6 +401,20 @@
         "e4bf310d0800108218924039aa18f96c71bc3c87",
         "300c545641ed0c03614e4ec1578084fb5562ef8f",
         "a787c8accb28f4f4eaec0020d1738b2b26c7c10a"
+      ]
+    },
+    {
+      "index": 2312,
+      "id": "mac-mini:2026-06-22:S57",
+      "source": "2abdc12efadcd7641c802bb176c608ae13e54de0",
+      "research_source": "072d9b1785a370a4a4db755a41eb9999752bd75b",
+      "output": "lonely-runner/erdos-named-02312-s57-universal-winding-spectrum-and-observer-jump-inverse.md",
+      "commit": "89141cc56e8bc3390820d0b1dfdeb8490215b0e0",
+      "proof": "all winding charts realized by odd-base power row with M1/2, exact timed observer-degree signed divisor inverse",
+      "support": [
+        "66155d290c3fc62d0ab5473d732be5f6525b21c6",
+        "158e1005d06514bb1caf736990863e366098e08b",
+        "c09813c837dba3097bdb76c5cef4dff3ad2fc9a3"
       ]
     }
   ],

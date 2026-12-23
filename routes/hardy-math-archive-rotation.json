@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5301,
+  "next_index": 5302,
   "completed": [
     {
       "index": 5227,
@@ -453,6 +453,12 @@
       "id": "kind-pasteur:2026-11-11:S23",
       "commit": "6453c7fda17edffbd42205c7fe207682c5e13d71",
       "path": "tournament-reconstruction/hardy-archive-5300-projective-pairing-parity-kernel-all-dimensions.md"
+    },
+    {
+      "index": 5301,
+      "id": "kind-pasteur:2026-11-11:S24",
+      "commit": "6f24c9f3304521731cc2d2aaa9fa89c0da7a1d9f",
+      "path": "jacobian-conjecture/hardy-archive-5301-punctured-gaussian-one-sided-charge.md"
     }
   ],
   "initial_manifest": {

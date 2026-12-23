@@ -1443,9 +1443,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S18d",
       "path": "tournament-tiling/archive-mar06-s18d-blue-max-observer-separates.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S18e",
+      "path": "tournament-tiling/archive-mar06-s18e-paley-deletion-moments.md"
     }
   ],
-  "next": "a0d23080d44c9118924cf599b7853e7f02d9bbc0",
+  "next": "f5aa6ac484ded0a0aac675ac4b4744418b7bae98",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1466,7 +1470,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S18e",
+  "next_session_id": "kind-pasteur:2026-03-06:S18f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

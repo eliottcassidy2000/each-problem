@@ -58,4 +58,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 14 | 5043 | S46 | [Multi-target block-cut circuit ceiling](../a000568/nemenyi-block-cut-refinement-native-multitarget-circuits.md) — 5d23e53c60df52b9fc60eb73d738678edaae504d; S45 provenance correction 0d3d05df28996647601ace1b85df54925b68b5f5 |
 
-Current next index **5044 = S47**, completed **14/5432**.
+| 15 | 5044 | S47 | [Fifth and sixth suspended boundary cycles](../a000568/nemenyi-suspension-fifth-sixth-cycle-trace-boundary.md) — 2e9e4110543bcd1862a17a7ba4a7c48f8673049d |
+
+Current next index **5045 = S48**, completed **15/5432**.

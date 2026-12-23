@@ -763,9 +763,13 @@
     {
       "session": 236,
       "path": "chan-pak/archive-s236-tower-congruence-return.md"
+    },
+    {
+      "session": 237,
+      "path": "chan-pak/archive-s237-coefficientwise-completion-tax.md"
     }
   ],
-  "next": "00-navigation/S237.md|05-knowledge/results/session237_chanpak_synthesis_20261109",
+  "next": "e035e29e1e48316d403cc455b5fc6e4718609806",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -786,7 +790,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S237",
+  "next_session_id": "kind-pasteur:2026-11-10:S21",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

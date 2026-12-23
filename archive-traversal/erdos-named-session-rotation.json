@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2345,
-  "next_id": "codex:2026-06-24:S161",
+  "next_index": 2346,
+  "next_id": "codex:2026-06-24:S161b",
   "completed": [
     {
       "index": 2283,
@@ -832,6 +832,19 @@
         "64cc91b0d2a93dce7fa940d09a4770c87b45fdfd",
         "f9b77aec55a101c27c814e99a7bf32ab673f8499",
         "92f75c371503c9380b48007d764f01718da4225d"
+      ]
+    },
+    {
+      "index": 2345,
+      "id": "codex:2026-06-24:S161",
+      "source": "799e280f4f58508457df16777ff15d5899396ce7",
+      "output": "lonely-runner/erdos-named-02345-s161-ramanujan-projector-kernel-repair.md",
+      "commit": "b38edd41340b430c99f7677aeb321f3261e01da2",
+      "proof": "exact primitive Ramanujan vector kernels q25/27 and all primes 14..42; minimal named read repairs; physical CRT aliases",
+      "support": [
+        "ca9fb7bdfe9cdb338db03e312adb270f7b95647f",
+        "43171989c1f98129f72460fb8473f14295e4c500",
+        "aab2b0f16ad057c364bc28b24e9b08f9b8ff2764"
       ]
     }
   ],

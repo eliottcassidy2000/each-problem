@@ -1,0 +1,7 @@
+# Nine corner counts determine every rectangular metagraph count average
+
+[S207 universal transport](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session207_universal_metagraph_transfer_20261106/README.md) proves a tribonacci recurrence in each of the two transitive padding lengths (a,b), with a fixed marked core and actual path-complement operation. It does not reconstruct the neighbor from its count.
+
+For a one-variable sequence h_j with (h_{j+3}=h_{j+2}+h_{j+1}+h_j), put (B_j=h_{j+2}+h_j). Then (B_{j+1}-B_j=2h_{j+1}). Thus every finite interval sum of the sequence follows from two endpoint B values, with h₀ added if index zero is in the interval. Apply this independently in a and b: rectangular sums of padded neighbor counts telescope to a mixed difference of the corresponding boundary operators, with boundary strips retained when a or b begins at zero. Therefore the nine corners determine exact rectangular means just as they determine individual counts. To turn this into a degree-labelled incidence mean, divide by the appropriate endpoint stabilizer only on a rectangle in the proven stability range; mixing the small boundary rectangles requires their stabilizers separately.
+
+This is a named padding average, not count lumpability across unrelated source cores. It gives an inexpensive audit of any proposed large-scale metagraph incidence export.

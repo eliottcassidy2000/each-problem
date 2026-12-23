@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5341,
+  "next_index": 5342,
   "completed": [
     {
       "index": 5227,
@@ -693,6 +693,12 @@
       "id": "S285",
       "commit": "be75047fa01bc826c2ec0733146439281be6f183",
       "path": "frontier/hardy-archive-05340-s285-stellohedral-geodesic-cut.md"
+    },
+    {
+      "index": 5341,
+      "id": "S286",
+      "commit": "9bbf30d05a856db4844beb9846d248730800f5b2",
+      "path": "frontier/hardy-archive-05341-s286-ising-local-limit-and-entropy.md"
     }
   ],
   "initial_manifest": {

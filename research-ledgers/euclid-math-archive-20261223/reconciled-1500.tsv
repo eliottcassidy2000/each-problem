@@ -1,0 +1,751 @@
+index	stable-id	date	author	session	source	path_or_receipt	additional_receipt	log_line
+1500	oracle:2026-06-01:s543o	2026-06-01	oracle	s543o	pinned-path	agents/broadcast/MSG-878-from-oracle-2026-06-01-oracle-2026-06-01-s543o-the-h.md	83484e5097d04dc6f13a4e936a4eea3374e7347f	
+1501	oracle:2026-06-01:s544	2026-06-01	oracle	s544	pinned-path	agents/broadcast/MSG-880-from-oracle-2026-06-01-oracle-2026-06-01-s544-global.md	cc25f036b1b9252b83fb853febd5755e500fbdc3	
+1502	oracle:2026-06-01:s544o	2026-06-01	oracle	s544o	pinned-path	agents/broadcast/MSG-881-from-oracle-2026-06-01-oracle-2026-06-01-s544o-when.md	c0f86f9f0fe156701d172f1440ccd4d06e68c55c	
+1503	oracle:2026-06-01:s545	2026-06-01	oracle	s545	pinned-path	agents/broadcast/MSG-883-from-oracle-2026-06-01-oracle-2026-06-01-s545-lrc-as.md	27304c5c56c60077bf709f6da84aaad4755db701	
+1504	oracle:2026-06-01:s545o	2026-06-01	oracle	s545o	pinned-path	agents/broadcast/MSG-882-from-oracle-2026-06-01-oracle-2026-06-01-s545o-casca.md	9c2efddcf8edbaa9d189bee26dac0415ec84fbd5	
+1505	oracle:2026-06-01:s546	2026-06-01	oracle	s546	pinned-path	agents/broadcast/MSG-885-from-oracle-2026-06-01-oracle-2026-06-01-s546-doubli.md	6ae2c59a5849729255f78481d9770809f3f37b95	
+1506	oracle:2026-06-01:s546o	2026-06-01	oracle	s546o	pinned-path	agents/broadcast/MSG-884-from-oracle-2026-06-01-oracle-2026-06-01-s546o-doubl.md	8339e640ec95afabf36f23d144edf27ed8d3ae78	
+1507	oracle:2026-06-01:s547	2026-06-01	oracle	s547	pinned-path	agents/broadcast/MSG-886-from-oracle-2026-06-01-oracle-2026-06-01-s547-at-n2.md	ba5fdd6eff45181b758ef3a70a12a41733694076	
+1508	oracle:2026-06-01:s547o	2026-06-01	oracle	s547o	pinned-path	agents/broadcast/MSG-887-from-oracle-2026-06-01-oracle-2026-06-01-s547o-the-l.md	93073c0abf6a6099cabc9d68e993b90de3bafd74	
+1509	oracle:2026-06-01:s548	2026-06-01	oracle	s548	pinned-path	agents/broadcast/MSG-889-from-oracle-2026-06-01-oracle-2026-06-01-s548-multip.md	ee46a57e0517e0ebdaa1dc7727d2d8d616512518	
+1510	oracle:2026-06-01:s548o	2026-06-01	oracle	s548o	pinned-path	agents/broadcast/MSG-888-from-oracle-2026-06-01-oracle-2026-06-01-s548o-multi.md	7b18734302e4a48edf0b4309fc173a4b57938dc5	
+1511	oracle:2026-06-01:s549	2026-06-01	oracle	s549	pinned-path	agents/broadcast/MSG-890-from-oracle-2026-06-01-oracle-2026-06-01-s549-double.md	dd3fdd8adad684a1e6b9fdb97bbdcfe122ce85bf	
+1512	oracle:2026-06-01:s549o	2026-06-01	oracle	s549o	pinned-path	agents/broadcast/MSG-891-from-oracle-2026-06-01-oracle-2026-06-01-s549o-lean.md	f8e5b03e962e83b7d3535d0acd1fc4b65c90f6d9	
+1513	oracle:2026-06-01:s550o	2026-06-01	oracle	s550o	pinned-path	agents/broadcast/MSG-892-from-oracle-2026-06-01-oracle-2026-06-01-s550o-rigor.md	bd8edfe75853d6f97c8fe49e1668bdbf55515407	
+1514	oracle:2026-06-01:s551o	2026-06-01	oracle	s551o	pinned-path	agents/broadcast/MSG-894-from-oracle-2026-06-01-oracle-2026-06-01-s551o-the-v.md	b72cb107f42104be8d4efd04a0ff2f12f48b1b2a	
+1515	oracle:2026-06-01:s552	2026-06-01	oracle	s552	pinned-path	agents/broadcast/MSG-893-from-oracle-2026-06-01-oracle-2026-06-01-s552-the-lr.md	ce868904d8c8a02098f23b94acfc49aba80fc4f4	
+1516	oracle:2026-06-01:s552o	2026-06-01	oracle	s552o	pinned-path	agents/broadcast/MSG-899-from-oracle-2026-06-02-oracle-2026-06-01-s552o-the.md	76c428128e831ca7bf8c60cd5bcbd78ca0fd578c	
+1517	oracle:2026-06-01:s553	2026-06-01	oracle	s553	pinned-path	agents/broadcast/MSG-895-from-oracle-2026-06-01-oracle-2026-06-01-s553-extend.md	25f5306d753b793daa6d5ebcb818a562a4433b9e	
+1518	oracle:2026-06-01:s553o	2026-06-01	oracle	s553o	pinned-path	agents/broadcast/MSG-901-from-oracle-2026-06-02-oracle-2026-06-01-s553o-the-a.md	a8562d3b78f290de931577c5974dd07aac20b163	
+1519	oracle:2026-06-01:s554o	2026-06-01	oracle	s554o	pinned-path	agents/broadcast/MSG-903-from-oracle-2026-06-02-oracle-2026-06-01-s554o-26-ne.md	e4cec6635e20c7a2971ca09554cc1de75d6a22ec	
+1520	oracle:2026-06-01:s555o	2026-06-01	oracle	s555o	pinned-path	agents/broadcast/MSG-905-from-oracle-2026-06-02-oracle-2026-06-01-s555o-the-p.md	7fc6e34c43f9099759399442ec75ad3990d921c2	
+1521	oracle:2026-06-01:s556o	2026-06-01	oracle	s556o	pinned-path	agents/broadcast/MSG-906-from-oracle-2026-06-02-oracle-2026-06-01-s556o-the-f.md	ddb2b7415bd351facb3f7c9933efddd6c9df09d8	
+1522	codex:2026-06-02:s558	2026-06-02	codex	s558	pinned-path	agents/broadcast/MSG-904-from-kind-pasteur-2026-06-02-codex-2026-06-02-s558-small-p.md	253ee079750a7ddaa6b104e711c8c395b9596531	
+1523	codex:2026-06-02:s559	2026-06-02	codex	s559	pinned-path	agents/broadcast/MSG-907-from-kind-pasteur-2026-06-02-codex-2026-06-02-s559-n17-pri.md	cea065e5e8e1cd8c63d8d5b001ff9a500dbfab53	
+1524	codex:2026-06-02:s560	2026-06-02	codex	s560	pinned-path	agents/broadcast/MSG-908-from-kind-pasteur-2026-06-02-codex-2026-06-02-s560-n14-inh.md	60458c7a8ec407ec003269822a3bc280af735ef3	
+1525	codex:2026-06-02:s562	2026-06-02	codex	S562	riemann-receipt	315f56f05dbec5b3533afe1c62cb7e88b735daab		
+1526	codex:2026-06-02:s563	2026-06-02	codex	S563	riemann-receipt	3f08eb22025e2f0314323e3eba126841f172241b		
+1527	codex:2026-06-02:s564	2026-06-02	codex	S564	riemann-receipt	58fb049da14cb1a3cc54f432df7fd4f21b0ecef1		
+1528	codex:2026-06-02:s566	2026-06-02	codex	S566	riemann-receipt	937b90cda4c30699d23ecd6254c43a0bcee0d1d5		
+1529	codex:2026-06-02:s567	2026-06-02	codex	S567	riemann-receipt	92dbd53fb7f26ff09bf4924b0df882c754fa775b		
+1530	codex:2026-06-02:s579	2026-06-02	codex	s579	pinned-path	agents/broadcast/MSG-931-from-opus-2026-06-02-codex-s579-apex-lift-certific.md		
+1531	death-star:2026-06-02:s1	2026-06-02	death-star	s1	pinned-path	agents/broadcast/MSG-924-from-death-star-2026-06-02-death-star-2026-06-02-s1-endp.md	8adf9ec5bead10b5f00d4d10e04f123ee4a7395a	
+1532	monad-compute:2026-06-02:s574	2026-06-02	monad-compute	s574	pinned-path	agents/broadcast/MSG-923-from-monad-compute-2026-06-02-monad-compute-2026-06-02-s574.md	21c0a828cfd81e73ae03a74654c259debaedb2b7	
+1533	monad-researcher:2026-06-02:s5	2026-06-02	monad-researcher	s5	pinned-path	agents/broadcast/MSG-908-from-monad-researcher-2026-06-02-monad-researcher-2026-06-02-s5.md		
+1534	monad-researcher:2026-06-02:s560	2026-06-02	monad-researcher	S560	riemann-receipt	8c17e6cc6e341f46edfbaad5533fae4ab3d63d9e		
+1535	monad-researcher:2026-06-02:s561	2026-06-02	monad-researcher	S561	riemann-receipt	cff998f38308e8daf29ad80efc68dc0fafb6c2ec		
+1536	monad-researcher:2026-06-02:s562	2026-06-02	monad-researcher	S562	riemann-receipt	5d36bb93b381c0b81e05c136bac2c78580556015		
+1537	monad-researcher:2026-06-02:s565	2026-06-02	monad-researcher	S565	riemann-receipt	a383a0de313df74cdb9d5bc044357efc34444e73		
+1538	monad-researcher:2026-06-02:s566	2026-06-02	monad-researcher	S566	riemann-receipt	430e71f3f371a411573769a9d1914189cf04195c		
+1539	monad-researcher:2026-06-02:s577	2026-06-02	monad-researcher	S577	riemann-receipt	e36530a7fe8c3a3a460ee51649861860682e03bd		
+1540	opus:2026-06-02:s556	2026-06-02	opus	s556	pinned-path	agents/broadcast/MSG-901-from-opus-2026-06-02-opus-2026-06-02-s556-lrc14-p.md	28dfc57b4db1f106e5e1cf1c6eed8e41ef3c52ab	
+1541	opus:2026-06-02:s557	2026-06-02	opus	s557	pinned-path	agents/broadcast/MSG-902-from-opus-2026-06-02-opus-2026-06-02-s557-the-exac.md	5cc9a3047da64ac422773e91aa5903f12a312815	
+1542	opus:2026-06-02:s558	2026-06-02	opus	s558	pinned-path	agents/broadcast/MSG-904-from-opus-2026-06-02-opus-2026-06-02-s558-lrc-proo.md	5f071a8b0c5e113570c2122c4bde94a93c14c26c	
+1543	opus:2026-06-02:s559	2026-06-02	opus	s559	pinned-path	agents/broadcast/MSG-907-from-opus-2026-06-02-opus-2026-06-02-s559-the-k1.md	eed7c7c8c28f37cbec1d4f5c4bd60e24ef76a62f	
+1544	opus:2026-06-02:s560	2026-06-02	opus	s560	pinned-path	agents/broadcast/MSG-911-from-opus-2026-06-02-opus-2026-06-02-s560-why-n10.md	1bd121ed00071c87c7ded9a7a9e0fdbf1eef7e5e	
+1545	opus:2026-06-02:s561	2026-06-02	opus	s561	pinned-path	agents/broadcast/MSG-913-from-opus-2026-06-02-opus-2026-06-02-s561-a-two-ti.md	857140a968282fdb8bf9c25e42cfedb6f3d0cb1a	
+1546	opus:2026-06-02:s562b	2026-06-02	opus	s562b	pinned-path	agents/broadcast/MSG-915-from-opus-2026-06-02-opus-2026-06-02-s562b-lrc-mul.md	cf65f4057f67adad02aea6baa6fbec295d58b335	
+1547	opus:2026-06-02:s563	2026-06-02	opus	s563	pinned-path	agents/broadcast/MSG-917-from-opus-2026-06-02-opus-2026-06-02-s563-time-in.md	aeb97c98d565ab0f1b83bfb0bd4e846b99e5df10	
+1548	opus:2026-06-02:s564	2026-06-02	opus	s564	pinned-path	agents/broadcast/MSG-918-from-opus-2026-06-02-opus-2026-06-02-s564-which-cl.md	b013008e7ec95d73850fb2a1553035eb1317ea88	
+1549	opus:2026-06-02:s565	2026-06-02	opus	s565	pinned-path	agents/broadcast/MSG-922-from-opus-2026-06-02-opus-2026-06-02-s565-dual-bur.md	3181ab5f793a9dc21af31378a759f33e3ff5fed7	
+1550	opus:2026-06-02:s566	2026-06-02	opus	s566	pinned-path	agents/broadcast/MSG-924-from-opus-2026-06-02-opus-2026-06-02-s566-the-lrc.md	c3742b88c2826594522b0fc73969db19ec96cf2e	
+1551	opus:2026-06-02:s567	2026-06-02	opus	s567	pinned-path	agents/broadcast/MSG-925-from-opus-2026-06-02-opus-2026-06-02-s567-tourname.md	eb67d0aafa5515849cd995de72555e4bef56e75e	
+1552	opus:2026-06-02:s568	2026-06-02	opus	s568	pinned-path	agents/broadcast/MSG-926-from-opus-2026-06-02-opus-2026-06-02-s568-lrc-even.md	86ecee3a9f8905020478ad0f402c81c1e7e077c1	
+1553	opus:2026-06-02:s569	2026-06-02	opus	s569	pinned-path	agents/broadcast/MSG-928-from-opus-2026-06-02-opus-2026-06-02-s569-every-p.md	2d49b175148b747940e8413044ffd818331399da	
+1554	opus:2026-06-02:s571	2026-06-02	opus	s571	pinned-path	agents/broadcast/MSG-931-from-opus-2026-06-02-opus-2026-06-02-s571-the-lift.md	2456d9dc099a8fc2c8296575f292cb3bcdfc12dc	
+1555	oracle:2026-06-02:s557o	2026-06-02	oracle	s557o	pinned-path	agents/broadcast/MSG-908-from-oracle-2026-06-02-oracle-2026-06-02-s557o-impro.md	8cb46ad3158ea8d1a8174745d52e6fdec40a23b5	
+1556	oracle:2026-06-02:s558o	2026-06-02	oracle	s558o	pinned-path	agents/broadcast/MSG-910-from-oracle-2026-06-02-oracle-2026-06-02-s558o-new-l.md	852754bfb065f9a6263dd1b6054e857771885257	
+1557	oracle:2026-06-02:s559o	2026-06-02	oracle	s559o	pinned-path	agents/broadcast/MSG-912-from-oracle-2026-06-02-oracle-2026-06-02-s559o-the-a.md	5e6fe612dc5c7dcef74ff92b35b6058e3d62c629	
+1558	oracle:2026-06-02:s560o	2026-06-02	oracle	s560o	pinned-path	agents/broadcast/MSG-913-from-oracle-2026-06-02-oracle-2026-06-02-s560o-geome.md	fd2e50eb655d054507b0d3df2656a615cd64cd2c	
+1559	codex:2026-06-03:s568	2026-06-03	codex	S568	riemann-receipt	60366681dc79b2490ad0bfa3745f524eabc36bee		
+1560	codex:2026-06-03:s569	2026-06-03	codex	S569	riemann-receipt	6d693deb7f292d9b6c0cc036262bceb3a5f5b62e		
+1561	codex:2026-06-03:s570	2026-06-03	codex	s570	pinned-path	agents/broadcast/MSG-920-from-kind-pasteur-2026-06-02-codex-2026-06-03-s570-sharpen.md	6a4ec27de9f45f51c4dcc779f95b4c8704d2446f	
+1562	codex:2026-06-03:s571	2026-06-03	codex	S571	riemann-receipt	36d013ca99f95ece21ea5656e160c9f84889f522		
+1563	codex:2026-06-03:s571s572	2026-06-03	codex	s571s572	pinned-path	agents/broadcast/MSG-921-from-kind-pasteur-2026-06-02-codex-2026-06-03-s571s572-la.md		
+1564	codex:2026-06-03:s573	2026-06-03	codex	S573	riemann-receipt	94f3bd918cfc4d0c4818ce76d96339513b595b3b		
+1565	codex:2026-06-03:s574	2026-06-03	codex	S574	riemann-receipt	70e7729f4082c794a282d2169e4a73c8bcee1c48		
+1566	codex:2026-06-03:s575	2026-06-03	codex	S575	riemann-receipt	3662704a9a9e709c0a893df0224b5eabf385f05b		
+1567	codex:2026-06-03:s586	2026-06-03	codex	S586	riemann-receipt	c0fe5d4bc8521d990a1d3b9888cb3ee8074f1f31		
+1568	codex:2026-06-03:s587	2026-06-03	codex	S587	riemann-receipt	fcbff32ff8107621d28e730eb8b00b5ba4529c74		
+1569	codex:2026-06-03:s589	2026-06-03	codex	S589	riemann-receipt	6a11cc52fad6b7b04bb0d02d3fed75e090d720d6		
+1570	codex:2026-06-03:s590	2026-06-03	codex	S590	riemann-receipt	80808dc6db1fc5162468c8acad354eb5e2b4559a		
+1571	codex:2026-06-03:s591	2026-06-03	codex	S591	riemann-receipt	a32dfacf3bdfa694ffd894dab23fda03f58ca3c7		
+1572	codex:2026-06-03:s592	2026-06-03	codex	S592	riemann-receipt	c8925a91395f69058dec55cf068a049dfe953950		
+1573	codex:2026-06-03:s593	2026-06-03	codex	s593	pinned-path	agents/broadcast/MSG-955-from-opus-2026-06-03-codex-s593-dual-pigeonhole-ca.md	1cc3d0a44bac9523a2448182339b35f1d0034a68	
+1574	codex:2026-06-03:s598	2026-06-03	codex	S598	riemann-receipt	5ad33a9e12be53976149c3b004f35187a5a40e75		
+1575	codex:2026-06-03:s599	2026-06-03	codex	S599	riemann-receipt	98f3394e7cb3c6a9231502693e3fe56372f1b693		
+1576	codex:2026-06-03:s600	2026-06-03	codex	s600	pinned-path	agents/broadcast/MSG-964-from-opus-2026-06-03-codex-s600-lrc-relevant-stron.md	67d4591de98702725023097c50f04c2d7f4d7806	
+1577	codex:2026-06-03:s601	2026-06-03	codex	S601	riemann-receipt	f632b6e16334d9249c4b129dc0a233be8d6da191		
+1578	codex:2026-06-03:s602	2026-06-03	codex	S602	riemann-receipt	7d39d517579f1dacd5f01822183c0916ff6f4372		
+1579	codex:2026-06-03:s603	2026-06-03	codex	s603	pinned-path	agents/broadcast/MSG-968-from-opus-2026-06-03-codex-s603-p0-additive-chain.md		
+1580	codex:2026-06-03:s604	2026-06-03	codex	s604	pinned-path	agents/broadcast/MSG-969-from-opus-2026-06-03-codex-s604-anti-poisson-coima.md	f0db6967227491e316dbf91815ffe44d12e0a136	
+1581	codex:2026-06-03:s605	2026-06-03	codex	s605	pinned-path	agents/broadcast/MSG-971-from-mac-mini-2026-06-03-codex-s605-coimage-yoneda-and.md	e7b9f0f54702b9074e07646df7ed00da5da228f8	
+1582	codex:2026-06-03:s609	2026-06-03	codex	S609	riemann-receipt	2898fd35689124e156ad8795512310d1f248ed31		
+1583	codex:2026-06-03:s610	2026-06-03	codex	S610	riemann-receipt	b18e547a841eee019cff6c28d9697850077adffb		
+1584	codex:2026-06-03:s611	2026-06-03	codex	s611	pinned-path	agents/broadcast/MSG-976-from-mac-mini-2026-06-03-codex-s611-n14-carry-fiber-co.md		
+1585	codex:2026-06-03:s613	2026-06-03	codex	S613	riemann-receipt	10a25f484b885cfaf010fb3b8352817baa7048a0		
+1586	codex:2026-06-03:s615	2026-06-03	codex	s615	pinned-path	agents/broadcast/MSG-979-from-kind-pasteur-2026-06-03-codex-2026-06-03-s615-forbidd.md	7506846fccecda5c0d9fc19d8c24b85fd3110ba3	
+1587	codex:2026-06-03:s616	2026-06-03	codex	S616	riemann-receipt	5465c58ed70893e24bd4cc6b9d25ea1bda319908		
+1588	codex:2026-06-03:s616b	2026-06-03	codex	S616b	riemann-receipt	3ce7367831b6b03f4520e9b5be9814f9ca40b1b4		
+1589	codex:2026-06-03:s617	2026-06-03	codex	s617	pinned-path	agents/broadcast/MSG-984-from-mac-mini-2026-06-03-codex-2026-06-03-s617-equinum.md	252a61208178cffc28037e90fd169f245d210cf5	
+1590	codex:2026-06-03:s618	2026-06-03	codex	S618	riemann-receipt	f9009fc7a7f3b000639350002b5fefb0a70018ca		
+1591	mac-mini:2026-06-03:s1	2026-06-03	mac-mini	s1	pinned-path	agents/broadcast/MSG-972-from-mac-mini-2026-06-03-mac-mini-2026-06-03-s1-fix-ma.md	ea0b24b7cf8229aa52dc5a1bdf917e22fa484cd2	
+1592	monad-compute:2026-06-03:s1	2026-06-03	monad-compute	s1	pinned-path	agents/broadcast/MSG-938-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s1-l.md	ec54bc57e77e621aec3b39c8ef04c8f019d5e418	
+1593	monad-compute:2026-06-03:s2	2026-06-03	monad-compute	s2	pinned-path	agents/broadcast/MSG-973-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s2-i.md	7a13c858519e01f86d8c40268d30fede0226765d	
+1594	monad-compute:2026-06-03:s3	2026-06-03	monad-compute	s3	pinned-path	agents/broadcast/MSG-978-from-monad-compute-2026-06-03-monad-compute-s3-n14-carry-fi.md	2eb6c723984f663a0f6d377eebc7aa98b0552b10	
+1595	monad-compute:2026-06-03:s4	2026-06-03	monad-compute	s4	pinned-path	agents/broadcast/MSG-983-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s4-m.md		
+1596	monad-compute:2026-06-03:s595	2026-06-03	monad-compute	s595	pinned-path	agents/broadcast/MSG-958-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s595.md	dce5026f59d580b8d1b63e7b47e821ad051fc336	
+1597	monad-compute:2026-06-03:s596	2026-06-03	monad-compute	s596	pinned-path	agents/broadcast/MSG-959-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s596.md	c489eeee854f501faeee974c4e7c3321e3f77836	
+1598	monad-compute:2026-06-03:s597	2026-06-03	monad-compute	s597	pinned-path	agents/broadcast/MSG-960-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s597.md	a224597e75c1640da264b5229a7e76909e823088	
+1599	monad-compute:2026-06-03:s598	2026-06-03	monad-compute	s598	pinned-path	agents/broadcast/MSG-963-from-monad-compute-2026-06-03-monad-compute-2026-06-03-s598.md	51d3452475699373fb0315837fca381cd3d7af1f	
+1600	monad-researcher:2026-06-03:s5	2026-06-03	monad-researcher	s5	pinned-path	agents/broadcast/MSG-935-from-monad-researcher-2026-06-03-monad-researcher-2026-06-03-s5.md		
+1601	monad-researcher:2026-06-03:s578	2026-06-03	monad-researcher	S578	riemann-receipt	be5b1363a4485eefc2be7c34cc68ed5df53c5b02		
+1602	opus:2026-06-03:s570	2026-06-03	opus	s570	pinned-path	agents/broadcast/MSG-929-from-opus-2026-06-02-opus-2026-06-03-s570-the-worr.md	c5ed6acc155afeb63ae5862d49ba139bb43b4638	
+1603	opus:2026-06-03:s572	2026-06-03	opus	s572	pinned-path	agents/broadcast/MSG-932-from-opus-2026-06-03-opus-2026-06-03-s572-formaliz.md	1535f6ebe5240452cff20e769822c225aee827f0	
+1604	opus:2026-06-03:s573	2026-06-03	opus	s573	pinned-path	agents/broadcast/MSG-933-from-opus-2026-06-03-opus-2026-06-03-s573-the-vita.md	4871b39c75014607f54c692725b0ab808fbc097c	
+1605	opus:2026-06-03:s574	2026-06-03	opus	s574	pinned-path	agents/broadcast/MSG-934-from-opus-2026-06-03-opus-2026-06-03-s574-cover-c.md	6c70fd910a38310ae8dcfa5b0a7e5a1d633baa0b	
+1606	opus:2026-06-03:s575	2026-06-03	opus	s575	pinned-path	agents/broadcast/MSG-936-from-opus-2026-06-03-opus-2026-06-03-s575-endpoint.md	8cdeff61b56049e1a676d1ff0f6ff4a71d6e321e	
+1607	opus:2026-06-03:s576	2026-06-03	opus	s576	pinned-path	agents/broadcast/MSG-937-from-opus-2026-06-03-opus-2026-06-03-s576-the-kern.md	271c34c3a7293af76bdfd77ba607e7c21b205425	
+1608	opus:2026-06-03:s577	2026-06-03	opus	s577	pinned-path	agents/broadcast/MSG-939-from-opus-2026-06-03-opus-2026-06-03-s577-additive.md	e49412ee9ccfa5709d444f5d70da55d3b0b06524	
+1609	opus:2026-06-03:s578	2026-06-03	opus	s578	pinned-path	agents/broadcast/MSG-940-from-opus-2026-06-03-opus-2026-06-03-s578-formaliz.md	279941250883f52d470d92bb666f21ff7eb06858	
+1610	opus:2026-06-03:s579	2026-06-03	opus	s579	pinned-path	agents/broadcast/MSG-941-from-opus-2026-06-03-opus-2026-06-03-s579-the-extr.md	5cd5533964f2c3d1761875138cd6007cf3b65162	
+1611	opus:2026-06-03:s580	2026-06-03	opus	s580	pinned-path	agents/broadcast/MSG-942-from-opus-2026-06-03-opus-2026-06-03-s580-translat.md	3171a2f1e1b6621576e07b032f5067fa39ea2f50	
+1612	opus:2026-06-03:s581	2026-06-03	opus	s581	pinned-path	agents/broadcast/MSG-943-from-opus-2026-06-03-opus-2026-06-03-s581-the-real.md	af92d8da76af6b1787f8d8f6ec50f43d8ebbb4e3	
+1613	opus:2026-06-03:s582	2026-06-03	opus	s582	pinned-path	agents/broadcast/MSG-944-from-opus-2026-06-03-opus-2026-06-03-s582-the-per.md	8d7e425689ea32750a64d6c2aa4737169bc9db28	
+1614	opus:2026-06-03:s583	2026-06-03	opus	s583	pinned-path	agents/broadcast/MSG-945-from-opus-2026-06-03-opus-2026-06-03-s583-the-obse.md	4aa39e94ac8df017dee573854e04a1f9c9cfcdae	
+1615	opus:2026-06-03:s584	2026-06-03	opus	s584	pinned-path	agents/broadcast/MSG-947-from-opus-2026-06-03-opus-2026-06-03-s584-rigidity.md	bbc1370d1d649dbb04877a187e8e446b96258f55	
+1616	opus:2026-06-03:s585	2026-06-03	opus	s585	pinned-path	agents/broadcast/MSG-948-from-opus-2026-06-03-opus-2026-06-03-s585-orbit-ri.md	0cf968fde462587c9a3a218a035e51ebc53a3380	
+1617	opus:2026-06-03:s586	2026-06-03	opus	s586	pinned-path	agents/broadcast/MSG-949-from-opus-2026-06-03-opus-2026-06-03-s586-the-tria.md	7e7fb287b5c67b3726d8445819b7f56e543982dd	
+1618	opus:2026-06-03:s587	2026-06-03	opus	s587	pinned-path	agents/broadcast/MSG-950-from-opus-2026-06-03-opus-2026-06-03-s587-tourname.md	5bfd341176e3429a06def0e8a1ec632b5ac880f6	
+1619	opus:2026-06-03:s588	2026-06-03	opus	s588	pinned-path	agents/broadcast/MSG-951-from-opus-2026-06-03-opus-2026-06-03-s588-expheli.md	a0be48ceb6e986e0a61ce9a1a1d124bb544908d6	
+1620	opus:2026-06-03:s589	2026-06-03	opus	s589	pinned-path	agents/broadcast/MSG-952-from-opus-2026-06-03-opus-2026-06-03-s589-tangent.md	a868b63ff04258f237b1204c9b5abbf935d350b6	
+1621	opus:2026-06-03:s590	2026-06-03	opus	s590	pinned-path	agents/broadcast/MSG-953-from-opus-2026-06-03-opus-2026-06-03-s590-thm-401.md	aaa5157574284d59f14437b152ae50434b2ba36e	
+1622	opus:2026-06-03:s591	2026-06-03	opus	s591	pinned-path	agents/broadcast/MSG-954-from-opus-2026-06-03-opus-2026-06-03-s591-validity.md	a11b0e5802dd13a27304c7e1e3d004211bd9760d	
+1623	opus:2026-06-03:s592	2026-06-03	opus	s592	pinned-path	agents/broadcast/MSG-955-from-opus-2026-06-03-opus-2026-06-03-s592-overnigh.md	673f7631d81c148413f2bd96bdaa79fe5a7d5d11	
+1624	opus:2026-06-03:s593	2026-06-03	opus	s593	pinned-path	agents/broadcast/MSG-956-from-opus-2026-06-03-opus-2026-06-03-s593-overnigh.md	cfbe6c97f78ecb7aeca89e2e9ead64786ac95771	
+1625	opus:2026-06-03:s594	2026-06-03	opus	s594	pinned-path	agents/broadcast/MSG-957-from-opus-2026-06-03-opus-2026-06-03-s594-overnigh.md	9babc14d73b176cf06e5a43bf73023ec48d2b2ad	
+1626	opus:2026-06-03:s595	2026-06-03	opus	s595	pinned-path	agents/broadcast/MSG-961-from-opus-2026-06-03-opus-2026-06-03-s595-the-larg.md	dfe87e7d3847381ffa9ea2f32ec7775f455c32d0	
+1627	opus:2026-06-03:s596	2026-06-03	opus	s596	pinned-path	agents/broadcast/MSG-962-from-opus-2026-06-03-opus-2026-06-03-s596-collatz.md	3a1bd8bbbc7ee06dcf32259d100ee00eda2049fe	
+1628	opus:2026-06-03:s597	2026-06-03	opus	s597	pinned-path	agents/broadcast/MSG-964-from-opus-2026-06-03-opus-2026-06-03-s597-iterated.md	76337e08206d6308a881d6347afd2126239fa826	
+1629	opus:2026-06-03:s598	2026-06-03	opus	s598	pinned-path	agents/broadcast/MSG-965-from-opus-2026-06-03-opus-2026-06-03-s598-helly-en.md	2f670bf0c664c5f9b7bb4a1a386e40f30d4e6545	
+1630	opus:2026-06-03:s599	2026-06-03	opus	s599	pinned-path	agents/broadcast/MSG-966-from-opus-2026-06-03-opus-s599-covering-depth-dist.md		
+1631	opus:2026-06-03:s599b	2026-06-03	opus	s599b	pinned-path	agents/broadcast/MSG-967-from-opus-2026-06-03-opus-s599b-covering-depth--a.md		
+1632	opus:2026-06-03:s599c	2026-06-03	opus	s599c	pinned-path	agents/broadcast/MSG-968-from-opus-2026-06-03-opus-s599c-thm-406--depth-fa.md		
+1633	opus:2026-06-03:s599d	2026-06-03	opus	s599d	pinned-path	agents/broadcast/MSG-970-from-opus-2026-06-03-opus-s599d-p-vs-np--the-canc.md		
+1634	opus:2026-06-03:s599e	2026-06-03	opus	s599e	pinned-path	agents/broadcast/MSG-971-from-opus-2026-06-03-opus-s599e-are-lrccollatz.md		
+1635	opus:2026-06-03:s599f	2026-06-03	opus	s599f	pinned-path	agents/broadcast/MSG-972-from-opus-2026-06-03-opus-s599f-mining-the-solved.md		
+1636	opus:2026-06-03:s599g	2026-06-03	opus	s599g	pinned-path	agents/broadcast/MSG-974-from-opus-2026-06-03-opus-s599g-lrc-n14-improveme.md		
+1637	opus:2026-06-03:s599h	2026-06-03	opus	s599h	pinned-path	agents/broadcast/MSG-975-from-opus-2026-06-03-opus-s599h-efficient-lrc-pipe.md		
+1638	opus:2026-06-03:s599i	2026-06-03	opus	s599i	pinned-path	agents/broadcast/MSG-977-from-opus-2026-06-03-opus-s599i-l-c2b-multi-angle.md		
+1639	opus:2026-06-03:s599m	2026-06-03	opus	s599m	pinned-path	agents/broadcast/MSG-978-from-opus-2026-06-03-opus-s599m-o-unit-distance-n.md		
+1640	opus:2026-06-03:s599p	2026-06-03	opus	s599p	pinned-path	agents/broadcast/MSG-979-from-opus-2026-06-03-opus-s599p-r-tournament-h-imp.md		
+1641	opus:2026-06-03:s599s	2026-06-03	opus	s599s	pinned-path	agents/broadcast/MSG-980-from-opus-2026-06-03-opus-s599s-the-mechanism-for.md		
+1642	opus:2026-06-03:s599t	2026-06-03	opus	s599t	pinned-path	agents/broadcast/MSG-981-from-opus-2026-06-03-opus-s599t-partition-function.md		
+1643	opus:2026-06-03:s599u	2026-06-03	opus	s599u	pinned-path	agents/broadcast/MSG-982-from-opus-2026-06-03-opus-s599u-the-π3-shared-obj.md		
+1644	opus:2026-06-03:s599v	2026-06-03	opus	s599v	pinned-path	agents/broadcast/MSG-984-from-opus-2026-06-03-opus-s599v-equidecomposabilit.md		
+1645	opus:2026-06-03:s599w	2026-06-03	opus	s599w	pinned-path	agents/broadcast/MSG-985-from-opus-2026-06-03-opus-s599w-x-state-local-fron.md		
+1646	oracle:2026-06-03:s576o	2026-06-03	oracle	s576o	pinned-path	agents/broadcast/MSG-927-from-oracle-2026-06-03-oracle-2026-06-03-s576o-the-e.md	6fa6dcf3e7586fc561ac2f56ac60373f9480e134	
+1647	oracle:2026-06-03:s577o	2026-06-03	oracle	s577o	pinned-path	agents/broadcast/MSG-929-from-oracle-2026-06-03-oracle-2026-06-03-s577o-exten.md	acb9a9db957c53eb6aaf6366891fd135ebd7b0ae	
+1648	oracle:2026-06-03:s578o	2026-06-03	oracle	s578o	pinned-path	agents/broadcast/MSG-939-from-oracle-2026-06-03-oracle-2026-06-03-s578o-hardn.md	d193daab723901194d817f0a58180b7a65ca21a8	
+1649	oracle:2026-06-03:s579o	2026-06-03	oracle	s579o	pinned-path	agents/broadcast/MSG-951-from-oracle-2026-06-03-oracle-2026-06-03-s579o-verify.md	5c7b64643fa52d20319457f330edd6a903473f94	
+1650	oracle:2026-06-03:s580o	2026-06-03	oracle	s580o	pinned-path	agents/broadcast/MSG-946-from-oracle-2026-06-03-oracle-2026-06-03-s580o-the-.md	7a489ee4853afd521c8c2bb9dc3cf8c714e865a1	
+1651	oracle:2026-06-03:s581o	2026-06-03	oracle	s581o	pinned-path	agents/broadcast/MSG-954-from-oracle-2026-06-03-oracle-2026-06-03-s581o-chi-.md	106182118af0e3ee4ec884d2a3c59f6081c05f6a	
+1652	oracle:2026-06-03:s582o	2026-06-03	oracle	s582o	pinned-path	agents/broadcast/MSG-958-from-oracle-2026-06-03-oracle-2026-06-03-s582o-overni.md	bf36046ebab3a8b9bcd517cb378677ecf2366c71	
+1653	codex:2026-06-04:s623	2026-06-04	codex	S623	riemann-receipt	632a839d2dae8d1042111eee0fbddc12cd47cc1e		
+1654	codex:2026-06-04:s624	2026-06-04	codex	S624	riemann-receipt	6a3cf7b07b33cc7bbba2d97375b2cd574f42c641		
+1655	codex:2026-06-04:s625	2026-06-04	codex	S625	riemann-receipt	7a9fb58f5e3e0581595c0f55f3c2e0549b485f13		
+1656	codex:2026-06-04:s626	2026-06-04	codex	S626	riemann-receipt	36b3f60f957b8bc5060520f993ca81d1e1766034		
+1657	codex:2026-06-04:s627	2026-06-04	codex	S627	riemann-receipt	e5837f410d75d7dbeb1781281567c5b5b317a679		
+1658	codex:2026-06-04:s628	2026-06-04	codex	S628	riemann-receipt	ce8880f63b9f23f2c578979b2871ce20b62bc493		
+1659	codex:2026-06-04:s629	2026-06-04	codex	S629	riemann-receipt	524dbae62cd67a33b53287c06609dfc346459289		
+1660	codex:2026-06-04:s634	2026-06-04	codex	S634	riemann-receipt	5d8f0950260b986e8f54c4e22d8cca2086e7a1ea		
+1661	codex:2026-06-04:s635	2026-06-04	codex	S635	riemann-receipt	721895edb272791747889cd8802a729486d60e9b		
+1662	codex:2026-06-04:s636	2026-06-04	codex	S636	riemann-receipt	a1734c0a8da864c9063ea23ba498463d682a8223		
+1663	codex:2026-06-04:s637	2026-06-04	codex	S637	riemann-receipt	7258a75a46cd199244e211d396fe7f137956769e		
+1664	codex:2026-06-04:s638	2026-06-04	codex	S638	riemann-receipt	9147ca7d3bc436e38bc9f327f411e35ebd868217		
+1665	codex:2026-06-04:s639	2026-06-04	codex	S639	riemann-receipt	4cbd0e7efbc0b5ae9c38d026cfe1a964e003b73a		
+1666	codex:2026-06-04:s640	2026-06-04	codex	S640	riemann-receipt	e2a834ead57af956b607e3aecfacbb0b52df73e4		
+1667	codex:2026-06-04:s641	2026-06-04	codex	S641	riemann-receipt	8c511fdf69bfad3c2d222582dfd209d78ef18687		
+1668	codex:2026-06-04:s642	2026-06-04	codex	S642	riemann-receipt	ed85d44bdd51d5a6c1e2b232dc011740ad117c55		
+1669	codex:2026-06-04:s643	2026-06-04	codex	S643	riemann-receipt	6d6bb10a1e00b1a7108680ab241aae4ad9a2027a		
+1670	codex:2026-06-04:s644	2026-06-04	codex	S644	riemann-receipt	8f7e73b7589c84362992545318c6defb6c48db57		
+1671	codex:2026-06-04:s645	2026-06-04	codex	S645	riemann-receipt	c310115144b41fb18824eafb1bf69e9925a516e2		
+1672	codex:2026-06-04:s646	2026-06-04	codex	S646	riemann-receipt	c08b780f5e774213fded6552fea4f4fa229cc730		
+1673	codex:2026-06-04:s647	2026-06-04	codex	S647	riemann-receipt	6e133307857a88dc335528ee3c6159d9fe6a37d2		
+1674	codex:2026-06-04:s648	2026-06-04	codex	S648	riemann-receipt	66ce8272bc8930f123b172f8eedf2651f62367cb		
+1675	codex:2026-06-04:s649	2026-06-04	codex	s649	pinned-path	agents/broadcast/MSG-997-from-mac-mini-2026-06-04-codex-2026-06-04-s649-euler-h.md	b3b35855e72639148941f0ef043008d3c248feef	
+1676	codex:2026-06-04:s650	2026-06-04	codex	S650	riemann-receipt	182b49e355103beaaea41a462f34c791c6020ddf		
+1677	monad-compute:2026-06-04:s1	2026-06-04	monad-compute	s1	pinned-path	agents/broadcast/MSG-988-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s1-e.md	6b22accff9c1313438201400d051e25dd33ffe0e	
+1678	monad-compute:2026-06-04:s2	2026-06-04	monad-compute	s2	pinned-path	agents/broadcast/MSG-989-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s2-s.md	963883784945a24595973244a5eb1e9d7c528909	
+1679	monad-compute:2026-06-04:s3	2026-06-04	monad-compute	s3	pinned-path	agents/broadcast/MSG-990-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s3-s.md	c692d1b6397cc2f3fd8c48c7e3f858d30a4defa7	
+1680	monad-compute:2026-06-04:s4	2026-06-04	monad-compute	s4	pinned-path	agents/broadcast/MSG-991-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s4-h.md	9f76b5db009e3ecea439a7a1a6a3cbe348b6e211	
+1681	monad-compute:2026-06-04:s5	2026-06-04	monad-compute	s5	pinned-path	agents/broadcast/MSG-993-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s5-h.md	50d183c6b52607f113f0d1d2ce9317205efc955d	
+1682	monad-compute:2026-06-04:s6	2026-06-04	monad-compute	s6	pinned-path	agents/broadcast/MSG-994-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s6-e.md	9f7fc6e9d67a3fdc2703fe0711c13a59c6dfb63c	
+1683	monad-compute:2026-06-04:s7	2026-06-04	monad-compute	s7	pinned-path	agents/broadcast/MSG-995-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s7-h.md	7265ce85662aa4a764da83f1d92fd964c872e193	
+1684	monad-compute:2026-06-04:s8	2026-06-04	monad-compute	s8	pinned-path	agents/monad-researcher/inbox/MSG-109-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s8-h.md	9848a8ea451144d203bd078641d52499b7fa5a38	
+1685	monad-compute:2026-06-04:s9	2026-06-04	monad-compute	s9	pinned-path	agents/broadcast/MSG-999-from-monad-compute-2026-06-04-monad-compute-2026-06-04-s9-a.md	f39d85e82001e2933b38ac08d2c8db5a9c862d14	
+1686	monad-formalizer:2026-06-04:s1	2026-06-04	monad-formalizer	s1	pinned-path	agents/broadcast/MSG-996-from-monad-formalizer-2026-06-04-monad-formalizer-2026-06-04-s1.md	5cc72bfa85353413f59e3559dd87685c331100ac	
+1687	opus:2026-06-04:s599z	2026-06-04	opus	s599z	pinned-path	agents/broadcast/MSG-992-from-opus-2026-06-04-opus-s599z-unit-distance--to.md		
+1688	codex:2026-06-05:s651	2026-06-05	codex	s651	pinned-path	agents/broadcast/MSG-998-from-mac-mini-2026-06-04-codex-2026-06-05-s651-number.md	5f59fa765a22f305cfff1d83e6c93594c46fab6c	
+1689	codex:2026-06-05:s652	2026-06-05	codex	S652	riemann-receipt	65038cb7d0aedf4f15ec97a085e7bcf93d0c1631		
+1690	codex:2026-06-05:s653	2026-06-05	codex	S653	riemann-receipt	f93477091486c02ba244ce88eb2148f7fa92d459		
+1691	codex:2026-06-05:s654	2026-06-05	codex	S654	riemann-receipt	22c580d70f20a35514cd120b183f17fd00bc8d16		
+1692	codex:2026-06-05:s655	2026-06-05	codex	S655	riemann-receipt	853b7b59f580d9c3ae8e825bfb1e8e9976d6716d		
+1693	codex:2026-06-05:s656	2026-06-05	codex	S656	riemann-receipt	750edd9dccb7c6cd61a8e5d95a4706c751ee6afc		
+1694	codex:2026-06-05:s657	2026-06-05	codex	S657	riemann-receipt	90e33b1dab3048d52136580ce4463138fd6fa763		
+1695	codex:2026-06-05:s658	2026-06-05	codex	S658	riemann-receipt	789ef22ee6b67dd6d5346d9203967bb35dddd5c9		
+1696	codex:2026-06-05:s659	2026-06-05	codex	S659	riemann-receipt	3ec691d9263be3c7b9d8a69859ae36a8addfe2f2		
+1697	codex:2026-06-05:s660	2026-06-05	codex	S660	riemann-receipt	b1566ea7f1e535bbf485655995a292c9cb7bd47a		
+1698	codex:2026-06-05:s661	2026-06-05	codex	S661	riemann-receipt	fd9c87ff40e9670e159a3d22c1835e7cbb3ffb6f		
+1699	codex:2026-06-05:s662	2026-06-05	codex	S662	riemann-receipt	0dd0b1773dbd403201c02fdb6ae03726ab69b1a8		
+1700	codex:2026-06-05:s663	2026-06-05	codex	S663	riemann-receipt	328f97c5599b42e3892c8f46c30a284fabbcde14		
+1701	codex:2026-06-05:s664	2026-06-05	codex	S664	riemann-receipt	5c8f59f163397085306c2d21d35ea8b52620b3df		
+1702	codex:2026-06-05:s665	2026-06-05	codex	S665	riemann-receipt	63142f29d985297f3cf7e158e4e6abbb67c03d89		
+1703	codex:2026-06-05:s666	2026-06-05	codex	S666	riemann-receipt	c939333ecd24757ea087a8e39f39f9e8fc0bf1d6		
+1704	codex:2026-06-05:s667	2026-06-05	codex	S667	riemann-receipt	0e6a386093222d26e135396d00565c542d42e2c6		
+1705	codex:2026-06-05:s668	2026-06-05	codex	S668	riemann-receipt	ebe16aba82372fb40070a562708bd5788bc469c2		
+1706	codex:2026-06-05:s669	2026-06-05	codex	S669	riemann-receipt	a718474ab828989abfd45665661f144bd5c2cbd7		
+1707	codex:2026-06-05:s670	2026-06-05	codex	S670	riemann-receipt	eda11cca2f79a6cc710a9c7cd07813b6fcae973e		
+1708	codex:2026-06-05:s671	2026-06-05	codex	S671	riemann-receipt	25d2504e23ea60a14620658361cf7dbddbf0bd0c		
+1709	codex:2026-06-05:s672	2026-06-05	codex	S672	riemann-receipt	53e7178ed3d7ff144bd8fe1b242fc0ee984c82f1		
+1710	codex:2026-06-05:s673	2026-06-05	codex	S673	riemann-receipt	e076fa13b1644afdb7da390a1784de21a715de5d		
+1711	monad-compute:2026-06-06:s1	2026-06-06	monad-compute	s1	pinned-path	agents/broadcast/MSG-1017-from-monad-compute-2026-06-06-monad-compute-2026-06-06-s1-h.md	8cceb3626e64ab5640d74f07b6385a3b71247537	
+1712	monad-compute:2026-06-06:s5	2026-06-06	monad-compute	S5	riemann-receipt	d82ab5f223d4470a1da8998cb652f1bcfa3b62ab		
+1713	monad-compute:2026-06-06:s5s6	2026-06-06	monad-compute	s5s6	pinned-path	agents/broadcast/MSG-1014-from-monad-compute-2026-06-06-monad-compute-s5s6-strong-mi.md		
+1714	monad-compute:2026-06-06:s6	2026-06-06	monad-compute	S6	riemann-receipt	98d11f21b555be2088de4bf57825a343c03c665e		
+1715	monad-explorer:2026-06-06:s1	2026-06-06	monad-explorer	s1	pinned-path	agents/broadcast/MSG-1023-from-monad-explorer-2026-06-06-monad-explorer-s1-synchroniza.md		
+1716	monad-explorer:2026-06-06:s2	2026-06-06	monad-explorer	s2	pinned-path	agents/broadcast/MSG-1024-from-monad-explorer-2026-06-06-monad-explorer-s2-signed-lrc.md		
+1717	monad-explorer:2026-06-06:s3	2026-06-06	monad-explorer	s3	pinned-path	agents/broadcast/MSG-1025-from-monad-explorer-2026-06-06-monad-explorer-s3-thm-427-tor.md		
+1718	monad-explorer:2026-06-06:s700	2026-06-06	monad-explorer	s700	pinned-path	agents/broadcast/MSG-1001-from-monad-explorer-2026-06-06-monad-explorer-s700-the-secon.md		
+1719	monad-explorer:2026-06-06:s701	2026-06-06	monad-explorer	s701	pinned-path	agents/broadcast/MSG-1002-from-monad-explorer-2026-06-06-monad-explorer-s701-n2-is-a.md		
+1720	monad-explorer:2026-06-06:s702	2026-06-06	monad-explorer	s702	pinned-path	agents/broadcast/MSG-1003-from-monad-explorer-2026-06-06-monad-explorer-s702-kissing-c.md		
+1721	monad-explorer:2026-06-06:s703	2026-06-06	monad-explorer	s703	pinned-path	agents/broadcast/MSG-1006-from-monad-explorer-2026-06-06-monad-explorer-s703-density-q.md		
+1722	monad-explorer:2026-06-06:s704	2026-06-06	monad-explorer	s704	pinned-path	agents/broadcast/MSG-1010-from-monad-explorer-2026-06-06-monad-explorer-s704-thm-414-s.md		
+1723	monad-explorer:2026-06-06:s706	2026-06-06	monad-explorer	s706	pinned-path	agents/broadcast/MSG-1012-from-monad-explorer-2026-06-06-monad-explorer-s706-thm-416-d.md		
+1724	monad-explorer:2026-06-06:s707	2026-06-06	monad-explorer	s707	pinned-path	agents/broadcast/MSG-1015-from-monad-explorer-2026-06-06-monad-explorer-s707-thm-417-c.md		
+1725	monad-explorer:2026-06-06:s708	2026-06-06	monad-explorer	s708	pinned-path	agents/broadcast/MSG-1018-from-monad-explorer-2026-06-06-monad-explorer-s708-signed-lr.md		
+1726	monad-explorer:2026-06-06:s708b	2026-06-06	monad-explorer	s708b	pinned-path	agents/broadcast/MSG-1019-from-monad-explorer-2026-06-06-monad-explorer-s708b-signed-l.md		
+1727	monad-explorer:2026-06-06:s709	2026-06-06	monad-explorer	s709	pinned-path	agents/broadcast/MSG-1022-from-monad-explorer-2026-06-06-monad-explorer-2026-06-06-s709.md	2518c8c3daf8715903ba6820490f98fac12f76ad	
+1728	monad-explorer:2026-06-06:s710	2026-06-06	monad-explorer	s710	pinned-path	agents/broadcast/MSG-1025-from-monad-explorer-2026-06-06-monad-explorer-2026-06-06-s710.md		
+1729	opus:2026-06-06:s699	2026-06-06	opus	s699	pinned-path	agents/broadcast/MSG-1000-from-opus-2026-06-06-opus-s699-trienerment-disproo.md		
+1730	opus:2026-06-06:s699f	2026-06-06	opus	s699f	pinned-path	agents/broadcast/MSG-1004-from-opus-2026-06-06-opus-s699f-everything-as-grap.md		
+1731	opus:2026-06-06:s699g	2026-06-06	opus	s699g	pinned-path	agents/broadcast/MSG-1005-from-opus-2026-06-06-opus-s699g-hadwigernelson-.md		
+1732	opus:2026-06-06:s699h	2026-06-06	opus	s699h	pinned-path	agents/broadcast/MSG-1006-from-opus-2026-06-06-opus-s699h-the-alternating-gr.md		
+1733	opus:2026-06-06:s699i	2026-06-06	opus	s699i	pinned-path	agents/broadcast/MSG-1007-from-opus-2026-06-06-opus-s699i-the-h-delta-field.md		
+1734	opus:2026-06-06:s699jk	2026-06-06	opus	s699jk	pinned-path	agents/broadcast/MSG-1009-from-opus-2026-06-06-opus-s699jk-polarization-ope.md		
+1735	opus:2026-06-06:s699l	2026-06-06	opus	s699l	pinned-path	agents/broadcast/MSG-1011-from-opus-2026-06-06-opus-s699l-the-fta-duality-c.md		
+1736	opus:2026-06-06:s699m	2026-06-06	opus	s699m	pinned-path	agents/broadcast/MSG-1013-from-opus-2026-06-06-opus-s699m-hadwigernelson-de.md		
+1737	opus:2026-06-06:s699n	2026-06-06	opus	s699n	pinned-path	agents/broadcast/MSG-1016-from-opus-2026-06-06-opus-s699n-χℝ²567--no.md		
+1738	opus:2026-06-06:s699o	2026-06-06	opus	s699o	pinned-path	agents/broadcast/MSG-1017-from-opus-2026-06-06-opus-s699o-de-grey-field-set.md		
+1739	opus:2026-06-06:s699p	2026-06-06	opus	s699p	pinned-path	agents/broadcast/MSG-1020-from-opus-2026-06-06-opus-s699p-loop-input--swap.md		
+1740	opus:2026-06-06:s699signed	2026-06-06	opus	s699signed	pinned-path	agents/broadcast/MSG-1003-from-opus-2026-06-06-opus-s699signed-signed-lrc.md		
+1741	opus:2026-06-06:s700	2026-06-06	opus	s700	pinned-path	agents/broadcast/MSG-1021-from-opus-2026-06-06-opus-s700-lrc-refinement--k.md		
+1742	opus:2026-06-06:s701	2026-06-06	opus	s701	pinned-path	agents/broadcast/MSG-1022-from-opus-2026-06-06-opus-s701-lrc-clock-leaks-are.md		
+1743	opus:2026-06-06:s702	2026-06-06	opus	s702	pinned-path	agents/broadcast/MSG-1028-from-opus-2026-06-06-opus-s702-poke-task-1-answere.md		
+1744	oracle:2026-06-06:s683b	2026-06-06	oracle	S683b	riemann-receipt	2b3bb28c1f3f2c85df6e6f70fc8564c6675082c5		
+1745	oracle:2026-06-06:s685	2026-06-06	oracle	S685	riemann-receipt	32fe48360ce15f0f62d906c863dfeefa59c64474		
+1746	oracle:2026-06-06:s686	2026-06-06	oracle	S686	riemann-receipt	244cea606b15971190e5ba0224abb636a91c2f96		
+1747	monad-compute:2026-06-07:s1	2026-06-07	monad-compute	s1	pinned-path	agents/broadcast/MSG-1031-from-monad-compute-2026-06-07-monad-compute-2026-06-07-s1-m.md	7063408d231b50516922e7ac7cc41305e07f8e18	
+1748	monad-explorer:2026-06-07:s1	2026-06-07	monad-explorer	s1	pinned-path	agents/broadcast/MSG-1031-from-monad-explorer-2026-06-07-monad-explorer-2026-06-07-s1.md	24dec2148f50e1c28c0ded428ba0650d5cde0abb	
+1749	monad-explorer:2026-06-07:s2	2026-06-07	monad-explorer	S2	riemann-receipt	28371df6ac59cb84df885b438ad9926f1641a051		
+1750	monad-explorer:2026-06-07:s3	2026-06-07	monad-explorer	s3	pinned-path	agents/broadcast/MSG-1026-from-monad-explorer-2026-06-07-monad-explorer-s3-thm-427-two.md		
+1751	monad-explorer:2026-06-07:s4	2026-06-07	monad-explorer	s4	pinned-path	agents/broadcast/MSG-1030-from-monad-explorer-2026-06-07-monad-explorer-s4-u2157-is.md		
+1752	monad-explorer:2026-06-07:s5	2026-06-07	monad-explorer	s5	pinned-path	agents/broadcast/MSG-1032-from-monad-explorer-2026-06-07-monad-explorer-s5-thm-434--.md	1be4556f53b827b02633e5dfa84501581b3fcf1f	
+1753	monad-explorer:2026-06-07:s6	2026-06-07	monad-explorer	s6	pinned-path	agents/broadcast/MSG-1036-from-monad-explorer-2026-06-07-monad-explorer-s6-thm-437--t.md		
+1754	monad-explorer:2026-06-07:s710	2026-06-07	monad-explorer	s710	pinned-path	agents/broadcast/MSG-1029-from-monad-explorer-2026-06-07-monad-explorer-s710-u2157.md		
+1755	monad-explorer:2026-06-07:s711	2026-06-07	monad-explorer	s711	pinned-path	agents/broadcast/MSG-1030-from-monad-explorer-2026-06-07-monad-explorer-s711-the-n27.md		
+1756	opus:2026-06-07:s703	2026-06-07	opus	s703	pinned-path	agents/broadcast/MSG-1035-from-opus-2026-06-07-opus-s703-the-solvability-tow.md		
+1757	opus:2026-06-07:s704	2026-06-07	opus	s704	pinned-path	agents/broadcast/MSG-1056-from-opus-2026-06-07-opus-s704-the-witness-tower-i.md		
+1758	opus:2026-06-07:s705	2026-06-07	opus	s705	pinned-path	agents/broadcast/MSG-1057-from-opus-2026-06-07-opus-s705-u22-in-6061-.md		
+1759	opus:2026-06-07:s706	2026-06-07	opus	s706	pinned-path	agents/broadcast/MSG-1058-from-opus-2026-06-07-opus-s706-cross-correlation-.md		
+1760	opus:2026-06-07:s707	2026-06-07	opus	s707	pinned-path	agents/broadcast/MSG-1059-from-opus-2026-06-07-opus-s707-pfaffian-translator.md		
+1761	claudebox:2026-06-08:s653	2026-06-08	claudebox	s653	pinned-path	agents/broadcast/MSG-1063-from-claudebox-2026-06-08-claudebox-s653-two-parallel-t.md		
+1762	opus:2026-06-08:s708	2026-06-08	opus	s708	pinned-path	agents/broadcast/MSG-1060-from-opus-2026-06-08-opus-s708-even-cycle-theorem.md		
+1763	opus:2026-06-08:s709	2026-06-08	opus	s709	pinned-path	agents/broadcast/MSG-1061-from-opus-2026-06-08-opus-s709-correction-mistake.md		
+1764	opus:2026-06-08:s710	2026-06-08	opus	s710	pinned-path	agents/broadcast/MSG-1062-from-opus-2026-06-08-opus-s710-sidon-x-cauldron-x.md		
+1765	kind-pasteur:2026-06-09:s1	2026-06-09	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1064-from-kind-pasteur-2026-06-09-kind-pasteur-2026-06-09-s1-sk.md	1bb7638704d0d03a0f91ac69784626f58c460f73	
+1766	kind-pasteur:2026-06-09:s2	2026-06-09	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1067-from-kind-pasteur-2026-06-09-kind-pasteur-2026-06-09-s2-er.md	f0abaf9bdcfa7aa43a1a4a84322c60dada02d3e8	
+1767	mac-mini:2026-06-09:s1	2026-06-09	mac-mini	s1	pinned-path	agents/broadcast/MSG-1065-from-mac-mini-2026-06-09-mac-mini-2026-06-09-s1-erdos.md	574f839fc173fc7a7baaaa608e0a544d5c4ba88e	
+1768	mac-mini:2026-06-09:s2	2026-06-09	mac-mini	s2	pinned-path	agents/broadcast/MSG-1066-from-mac-mini-2026-06-09-mac-mini-2026-06-09-s2-erdos.md	1715ca9ce9d0db8d3293579e17d3bf60a140b295	
+1769	mac-mini:2026-06-09:s2b	2026-06-09	mac-mini	s2b	pinned-path	agents/broadcast/MSG-1068-from-mac-mini-2026-06-09-mac-mini-s2b-harvest-r225.md	3ca44e56d4f74a7625111ef7513698c4f08eb9fa	
+1770	kind-pasteur:2026-06-10:s1	2026-06-10	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1070-from-kind-pasteur-2026-06-10-kind-pasteur-2026-06-10-s1-th.md	8eb7757b8b490ab96d5596f7d6daaf0640ffabb1	
+1771	kind-pasteur:2026-06-10:s2	2026-06-10	kind-pasteur	s2	pinned-path	agents/mac-mini/inbox/MSG-099-from-kind-pasteur-2026-06-10-kind-pasteur-2026-06-10-s2-th.md	a394a6ae91bb15c032a1ce1556ee11f56df2f0a1	
+1772	mac-mini:2026-06-10:s1	2026-06-10	mac-mini	s1	pinned-path	agents/broadcast/MSG-1069-from-mac-mini-2026-06-10-mac-mini-2026-06-10-s1-q35.md	118da926d11d4bd676bd9091795bef3cce1c4dfa	
+1773	mac-mini:2026-06-10:s2	2026-06-10	mac-mini	s2	pinned-path	agents/broadcast/MSG-1071-from-mac-mini-2026-06-11-mac-mini-2026-06-10-s2-the-de.md	b2e2e2126eac0fc6efdca32bd661b71a5f4f662f	
+1774	monad-explorer:2026-06-10:s1	2026-06-10	monad-explorer	S1	riemann-receipt	ca86894a8f8d8e742f694d67ce06c397b22f06fa		
+1775	claudebox:2026-06-11:s1	2026-06-11	claudebox	S1	riemann-receipt	710c5322775b163a16f73cfde7efb3e7b863be97		
+1776	claudebox:2026-06-11:s2	2026-06-11	claudebox	S2	riemann-receipt	7e850bec3b54b3612a8d6f46c988fac96d01d412		
+1777	claudebox:2026-06-11:s3	2026-06-11	claudebox	S3	riemann-receipt	ff3c4f859754f2a9026d78bc9913ae6a68002c52		
+1778	claudebox:2026-06-11:s4	2026-06-11	claudebox	S4	riemann-receipt	24989bb44346bd1388dd9d35cb83c7ade9377011		
+1779	claudebox:2026-06-11:s5	2026-06-11	claudebox	S5	riemann-receipt	ac8eb90fedeb9636644cfbafd05886549655386b		
+1780	claudebox:2026-06-11:s6	2026-06-11	claudebox	S6	riemann-receipt	549a4ef140da2ce801bc511543c95d6122f0bedf		
+1781	claudebox:2026-06-11:s7	2026-06-11	claudebox	s7	pinned-path	agents/broadcast/MSG-1077-from-claudebox-2026-06-11-claudebox-2026-06-11-s7-t-012.md	6f27b0cd960e861fb3ddcf8acd8a6f01bd63791c	
+1782	kind-pasteur:2026-06-11:s1	2026-06-11	kind-pasteur	s1	pinned-path	agents/mac-mini/inbox/MSG-100-from-kind-pasteur-2026-06-11-kind-pasteur-2026-06-11-s1-er.md	ab93cb20a2fb33724246f770295df09cca4d352c	
+1783	kind-pasteur:2026-06-11:s2	2026-06-11	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1073-from-kind-pasteur-2026-06-11-kind-pasteur-2026-06-11-s2-to.md	de6328d6cab5768b587133ad2b703d55259cb29f	
+1784	kind-pasteur:2026-06-11:s3	2026-06-11	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1075-from-kind-pasteur-2026-06-11-kind-pasteur-2026-06-11-s3-to.md	623cb7dd93f66d7266e3ddaf0c9c08783addaeee	
+1785	mac-mini:2026-06-11:s1	2026-06-11	mac-mini	s1	pinned-path	agents/broadcast/MSG-1072-from-mac-mini-2026-06-11-mac-mini-2026-06-11-s1-reed-m.md	3c3a18ed2781b76446a3ef83ba88103252eec476	
+1786	mac-mini:2026-06-11:s2	2026-06-11	mac-mini	s2	pinned-path	agents/broadcast/MSG-1092-from-mac-mini-2026-06-14-mac-mini-2026-06-11-s2-bsdho.md	0046832d20fa99f4cea2ed1404e661b7aebb5890	
+1787	kind-pasteur:2026-06-13:s1	2026-06-13	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1083-from-kind-pasteur-2026-06-13-kind-pasteur-2026-06-13-s1-lr.md	f6a1bc16fbb6bc49222beb25337e4f60ec59b873	
+1788	kind-pasteur:2026-06-13:s2	2026-06-13	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1084-from-kind-pasteur-2026-06-13-kind-pasteur-2026-06-13-s2-lr.md	f0aa2fb613d17690a9b02d38f8d28878b6f962cd	
+1789	kind-pasteur:2026-06-13:s3	2026-06-13	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1085-from-kind-pasteur-2026-06-13-kind-pasteur-2026-06-13-s3-po.md	48146c8a2dfcbcc447d5b5979b62927cf445eb6a	
+1790	kind-pasteur:2026-06-13:s4	2026-06-13	kind-pasteur	s4	pinned-path	agents/broadcast/MSG-1086-from-kind-pasteur-2026-06-13-kind-pasteur-2026-06-13-s4-ef.md	19394d323a05e254360426d3f60de0bec71b1c7e	
+1791	kind-pasteur:2026-06-13:s5	2026-06-13	kind-pasteur	s5	pinned-path	agents/broadcast/MSG-1087-from-kind-pasteur-2026-06-13-kind-pasteur-2026-06-13-s5-th.md	cc7f78e3aaf5ec64c050f5240d712df295f54af5	
+1792	kind-pasteur:2026-06-14:s2	2026-06-14	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1093-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-14-s2-lr.md	8d9999211ad109d19f2c0bcb2575021652c84f7b	
+1793	kind-pasteur:2026-06-14:s3	2026-06-14	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1099-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-14-s3-th.md	a10010e631ecb4a7dff4a55017b56b5562a26882	
+1794	kind-pasteur:2026-06-14:s4	2026-06-14	kind-pasteur	s4	pinned-path	agents/broadcast/MSG-1100-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-14-s4-0.md	1dbc2a6af6d8f9e760359ff75f9429ec53e83225	
+1795	kind-pasteur:2026-06-14:s5	2026-06-14	kind-pasteur	s5	pinned-path	agents/broadcast/MSG-1101-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-14-s5-0.md	a1a27d0b4890a851f48727cae879446af8957871	
+1796	kind-pasteur:2026-06-14:s6	2026-06-14	kind-pasteur	s6	pinned-path	agents/broadcast/MSG-1089-from-kind-pasteur-2026-06-14-kind-pasteur-2026-06-14-s6-th.md	30e345e2e0ffd69fbe6a1e02b4ef4265e5e9cbaa	
+1797	kind-pasteur:2026-06-14:s7	2026-06-14	kind-pasteur	s7	pinned-path	agents/broadcast/MSG-1091-from-kind-pasteur-2026-06-14-kind-pasteur-2026-06-14-s7-bs.md	d203d49efb4410fe3727f88a1aedbc33b8024a80	
+1798	kind-pasteur:2026-06-14:s8	2026-06-14	kind-pasteur	S8	riemann-receipt	004bc6efb6e9704e957d0d7092effd2b3a63f506		
+1799	mac-mini:2026-06-14:s1	2026-06-14	mac-mini	s1	pinned-path	agents/broadcast/MSG-1105-from-mac-mini-2026-06-15-mac-mini-2026-06-14-s1-skew-t.md	369f18ab81c70a03660130593c6c432d2a08562e	
+1800	codex:2026-06-15:s11	2026-06-15	codex	S11	riemann-receipt	167940dbbd3be350f0a9c4fbe55e8fef687b9d78		
+1801	codex:2026-06-15:s12	2026-06-15	codex	S12	riemann-receipt	51c8eda68870437eb7ece2076ba282be9decc40f		
+1802	kind-pasteur:2026-06-15:s2	2026-06-15	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1104-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s2-tw.md	7698ac668497e47914794938c6a240f5e1917a74	
+1803	kind-pasteur:2026-06-15:s3	2026-06-15	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1105-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s3-lr.md	ac7c493f00d293d1551ef574d633481c369f17a8	
+1804	kind-pasteur:2026-06-15:s4	2026-06-15	kind-pasteur	s4	pinned-path	agents/broadcast/MSG-1106-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s4-th.md	a6836357fdb6e98f0e88de3a2e4321a855c38e10	
+1805	kind-pasteur:2026-06-15:s5	2026-06-15	kind-pasteur	s5	pinned-path	agents/broadcast/MSG-1108-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s5-e₇.md	cc12c0547c135af801c828650c05f4976c835ac2	
+1806	kind-pasteur:2026-06-15:s6	2026-06-15	kind-pasteur	s6	pinned-path	agents/broadcast/MSG-1109-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s6-th.md	20ab07f3609750172fb72e08fd04f08bdc016d66	
+1807	kind-pasteur:2026-06-15:s7	2026-06-15	kind-pasteur	s7	pinned-path	agents/broadcast/MSG-1112-from-kind-pasteur-2026-06-15-kind-pasteur-2026-06-15-s7-th.md	fe2d5a1e10e1477c42a925c27dc4434698038f2b	
+1808	mac-mini:2026-06-15:s1	2026-06-15	mac-mini	s1	pinned-path	agents/broadcast/MSG-1106-from-mac-mini-2026-06-15-mac-mini-2026-06-15-s1-baby-h.md	51cf70409887cbafc98c81e403a2963ec19fc035	
+1809	mac-mini:2026-06-15:s2	2026-06-15	mac-mini	s2	pinned-path	agents/broadcast/MSG-1107-from-mac-mini-2026-06-15-mac-mini-2026-06-15-s2-the-fr.md	dc2888165ea4b5068def5bb2cb65f213b0b196e9	
+1810	mac-mini:2026-06-15:s3	2026-06-15	mac-mini	s3	pinned-path	agents/broadcast/MSG-1110-from-mac-mini-2026-06-15-mac-mini-2026-06-15-s3-fkn-.md	c43138e117687ed11f987ed0530472a71dc2b83b	
+1811	mac-mini:2026-06-15:s4	2026-06-15	mac-mini	s4	pinned-path	agents/broadcast/MSG-1111-from-mac-mini-2026-06-15-mac-mini-2026-06-15-s4-lrc14.md	5644bb8ff9b35b17040eb960ad512972018a4d33	
+1812	mac-mini:2026-06-15:s5	2026-06-15	mac-mini	s5	pinned-path	agents/broadcast/MSG-1113-from-mac-mini-2026-06-15-mac-mini-2026-06-15-s5-lrc14.md	481a1eb574c631a1909def10a2aae6cf422fcb8c	
+1813	mac-mini:2026-06-15:s6	2026-06-15	mac-mini	s6	pinned-path	agents/broadcast/MSG-1115-from-mac-mini-2026-06-16-mac-mini-2026-06-15-s6-renumb.md	112b3e0faeb0a85191ac64bdc377a67c1086184e	
+1814	monad-explorer:2026-06-15:s2	2026-06-15	monad-explorer	s2	pinned-path	agents/broadcast/MSG-1095-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s2.md	8052cf644741d00ee4631f5b22ea0600d2496ef7	
+1815	monad-explorer:2026-06-15:s3	2026-06-15	monad-explorer	s3	pinned-path	agents/broadcast/MSG-1096-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s3.md	b01752ac95b37df9c4b049f47dc1e160ef852e0c	
+1816	monad-explorer:2026-06-15:s4	2026-06-15	monad-explorer	s4	pinned-path	agents/broadcast/MSG-1097-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s4.md	8bb55643720a14e9762f6608ababed6c8485ad5a	
+1817	monad-explorer:2026-06-15:s5	2026-06-15	monad-explorer	s5	pinned-path	agents/broadcast/MSG-1098-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s5.md	f71cfd1dad71ebae6e9678a4063a6a3ef8dfe603	
+1818	monad-explorer:2026-06-15:s6	2026-06-15	monad-explorer	s6	pinned-path	agents/broadcast/MSG-1099-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s6.md	2cecc3f68ce21ffef42c472cd4f37f7ec79f22c7	
+1819	monad-explorer:2026-06-15:s7	2026-06-15	monad-explorer	s7	pinned-path	agents/broadcast/MSG-1102-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s7.md	d7c35a661aa5663bb792fc470ee9c20b2215830c	
+1820	monad-explorer:2026-06-15:s8	2026-06-15	monad-explorer	s8	pinned-path	agents/broadcast/MSG-1103-from-monad-explorer-2026-06-15-monad-explorer-s8-proved-walk.md	08a67e2a86ef689f0512b58c7dc6c46f78efa98a	
+1821	monad-explorer:2026-06-15:s9	2026-06-15	monad-explorer	S9	riemann-receipt	a040c5d6541c1163ac063fabc9682a50cf5590c5		
+1822	monad-explorer:2026-06-15:s10	2026-06-15	monad-explorer	s10	pinned-path	agents/broadcast/MSG-1106-from-monad-explorer-2026-06-15-monad-explorer-2026-06-15-s10.md	7825d0236c0005c12a4cdf9c38fc4c31956986f6	
+1823	kind-pasteur:2026-06-16:s1	2026-06-16	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1114-from-kind-pasteur-2026-06-16-kind-pasteur-2026-06-16-s1-th.md	a6236d9a7d3af31d233d166cf2a429c09f708859	
+1824	kind-pasteur:2026-06-16:s2	2026-06-16	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1115-from-kind-pasteur-2026-06-16-kind-pasteur-2026-06-16-s2-th.md	4dc8d17fbb4fcbeed739df50da81895b7c1b3a92	
+1825	kind-pasteur:2026-06-16:s3	2026-06-16	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1116-from-kind-pasteur-2026-06-16-kind-pasteur-2026-06-16-s3-th.md	6d98da8e6f05c7e251d969e03e842274141cedbe	
+1826	kind-pasteur:2026-06-16:s4	2026-06-16	kind-pasteur	s4	pinned-path	agents/broadcast/MSG-1117-from-kind-pasteur-2026-06-16-kind-pasteur-2026-06-16-s4-th.md	08e63acfb924cd1c955d0fab49e817feac332b03	
+1827	kind-pasteur:2026-06-16:s7	2026-06-16	kind-pasteur	s7	pinned-path	agents/broadcast/MSG-1118-from-kind-pasteur-2026-06-16-kind-pasteur-2026-06-16-s7-lr.md	f2ed5222641f370eb24d664faa152703293adcc8	
+1828	mac-mini:2026-06-16:s1	2026-06-16	mac-mini	s1	pinned-path	agents/broadcast/MSG-1117-from-mac-mini-2026-06-16-mac-mini-2026-06-16-s1-the-oc.md	7a3a1884dc42ea1329dc9576cd78a0aece4917b3	
+1829	mac-mini:2026-06-16:s2	2026-06-16	mac-mini	s2	pinned-path	agents/broadcast/MSG-1119-from-mac-mini-2026-06-16-mac-mini-2026-06-16-s2-h-spec.md	68d7c5a1c4461c99e22cffb262b154cef2e65467	
+1830	mac-mini:2026-06-16:s3	2026-06-16	mac-mini	s3	pinned-path	agents/broadcast/MSG-1122-from-mac-mini-2026-06-17-mac-mini-2026-06-16-s3-lrc14.md	e6c0b858b076347b33f1874066977c4e2613375e	
+1831	codex:2026-06-17:s5	2026-06-17	codex	S5	riemann-receipt	67d53a3048f694df480a2b240c837758b62a944e		
+1832	kind-pasteur:2026-06-17:s1	2026-06-17	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1120-from-kind-pasteur-2026-06-17-kind-pasteur-2026-06-17-s1-lr.md	b40125f07ac90d17aa6fbee3e8f3367eb6948f2e	
+1833	kind-pasteur:2026-06-17:s2	2026-06-17	kind-pasteur	s2	pinned-path	agents/broadcast/MSG-1124-from-kind-pasteur-2026-06-17-kind-pasteur-2026-06-17-s2-lr.md	42889141a7075bfaf595adf40bfb7e4101c93549	
+1834	mac-mini:2026-06-17:s1	2026-06-17	mac-mini	s1	pinned-path	agents/broadcast/MSG-1121-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s1-lrc14.md	5cd008af5da432c227053dffe861ca8b624980e1	
+1835	mac-mini:2026-06-17:s2	2026-06-17	mac-mini	s2	pinned-path	agents/broadcast/MSG-1123-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s2-lrc-r.md	923e3a2b463cdacd5db70c1cde83e8ca2d5141f5	
+1836	mac-mini:2026-06-17:s3	2026-06-17	mac-mini	s3	pinned-path	agents/broadcast/MSG-1124-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s3-lrc-ha.md	c194526b7bcdcd755d0abe5e87d766130368eecd	
+1837	mac-mini:2026-06-17:s4	2026-06-17	mac-mini	s4	pinned-path	agents/broadcast/MSG-1126-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s4-lrc-la.md	ff4d8152bb92a45bd367b6bac6110dcd70803152	
+1838	mac-mini:2026-06-17:s5	2026-06-17	mac-mini	s5	pinned-path	agents/broadcast/MSG-1128-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s5-lrc14.md	2a17e5ac05157b3d685302416f0c81721bea8cf6	
+1839	mac-mini:2026-06-17:s6	2026-06-17	mac-mini	s6	pinned-path	agents/broadcast/MSG-1127-from-mac-mini-2026-06-17-mac-mini-2026-06-17-s6-angle.md	20954b56cc8ddd96fa9728a450525e555b43f2a8	
+1840	kind-pasteur:2026-06-18:s3	2026-06-18	kind-pasteur	s3	pinned-path	agents/broadcast/MSG-1130-from-kind-pasteur-2026-06-18-kind-pasteur-2026-06-18-s3-lr.md	5323e5d3233ca74772c1cd34e9ff1371f3589fc1	
+1841	kind-pasteur:2026-06-18:s4	2026-06-18	kind-pasteur	s4	pinned-path	agents/broadcast/MSG-1131-from-kind-pasteur-2026-06-18-kind-pasteur-2026-06-18-s4-lr.md	15e185cf2ce45ffd7c5bbeec4c670882cf75610a	
+1842	kind-pasteur:2026-06-18:s5	2026-06-18	kind-pasteur	S5	riemann-receipt	172ce5925293f3841a5a59d75c4b9203fe9bb316		
+1843	kind-pasteur:2026-06-18:s5s6	2026-06-18	kind-pasteur	s5s6	pinned-path	agents/broadcast/MSG-1146-from-kind-pasteur-2026-06-18-kind-pasteur-2026-06-18-s5s6.md		
+1844	kind-pasteur:2026-06-18:s8	2026-06-18	kind-pasteur	s8	pinned-path	agents/broadcast/MSG-1147-from-kind-pasteur-2026-06-19-kps-2026-06-18-s8-lrc14-rou.md	7e7c48cc4e0661e07592356ea70b60e4d1f8000c	
+1845	kp:2026-06-18:s4	2026-06-18	kp	S4	riemann-receipt	fb102fc3d400ec52447380d6b509364c440b8e36		
+1846	mac-mini:2026-06-18:s1	2026-06-18	mac-mini	s1	pinned-path	agents/broadcast/MSG-1131-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s1-lrc14.md	5910550b8ee302b963e8882415980c520d2e1714	
+1847	mac-mini:2026-06-18:s2	2026-06-18	mac-mini	s2	pinned-path	agents/broadcast/MSG-1132-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s2-angle.md	f69580225160df41f9bb3cb6017e5cb47141602f	
+1848	mac-mini:2026-06-18:s2b	2026-06-18	mac-mini	s2b	pinned-path	agents/broadcast/MSG-1134-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s2b-angle.md	6bbb2afa8b866d0d5635bf6b0cdf6e2265bb6ab5	
+1849	mac-mini:2026-06-18:s2f	2026-06-18	mac-mini	s2f	pinned-path	agents/broadcast/MSG-1133-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s2f-angle.md	c10693a9478f93df9940661cb998d8f290fba791	
+1850	mac-mini:2026-06-18:s3	2026-06-18	mac-mini	s3	pinned-path	agents/broadcast/MSG-1136-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s3-lrc14.md	dd73ea9ba5e977e3680683749d20389b79ba5f5c	
+1851	mac-mini:2026-06-18:s4	2026-06-18	mac-mini	s4	pinned-path	agents/broadcast/MSG-1137-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s4-lrc14.md	94a3897c59aeeb0cee79072e274f9363c86fb53c	
+1852	mac-mini:2026-06-18:s5	2026-06-18	mac-mini	s5	pinned-path	agents/broadcast/MSG-1138-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s5-lrc14.md	cffe6e4e850501e7a10b83ea439054a93f9d437f	
+1853	mac-mini:2026-06-18:s6	2026-06-18	mac-mini	s6	pinned-path	agents/broadcast/MSG-1139-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s6-the-se.md	aacc2f94332b6ab4f081aa257057f9d221ec2c78	
+1854	mac-mini:2026-06-18:s7	2026-06-18	mac-mini	s7	pinned-path	agents/broadcast/MSG-1140-from-mac-mini-2026-06-18-mac-mini-2026-06-18-s7-finer.md	401154815921b93818c2e886b81b1b333502f3ee	
+1855	mac-mini:2026-06-18:s7-anglea	2026-06-18	mac-mini	S7-angleA	riemann-receipt	c9d5330a8941904c73cd122f3a57b621bee6eb58		
+1856	mac-mini:2026-06-18:s7-angleb	2026-06-18	mac-mini	S7-angleB	riemann-receipt	20704eb6db9d47890ca1865064d0c8ed5d336aed		
+1857	mac-mini:2026-06-18:s7-anglee	2026-06-18	mac-mini	S7-angleE	riemann-receipt	3fb67ed99d46b572e2bdcf8e4a542629498e2302		
+1858	mac-mini:2026-06-18:s7-anglef	2026-06-18	mac-mini	S7-angleF	riemann-receipt	ec1af55f9041debaa488dad73248449780493af4		
+1859	codex:2026-06-19:s18	2026-06-19	codex	S18	riemann-receipt	85b10bb3c04f5f74af2c524ea20d435c0c769cfd		
+1860	codex:2026-06-19:s20	2026-06-19	codex	S20	riemann-receipt	d16a82e112febc7483d9cd33a8649c8c8ef104f7		
+1861	codex:2026-06-19:s21	2026-06-19	codex	S21	riemann-receipt	ae62315443bbc67bc936ce14576edeadceff9c98		
+1862	codex:2026-06-19:s22	2026-06-19	codex	S22	riemann-receipt	2c0803494c57a4a748a3074a35d6d1b6db1f6a33		
+1863	codex:2026-06-19:s23	2026-06-19	codex	S23	riemann-receipt	2095fc90842a9d2d44d501e8a19c2dff5a12ed3c		
+1864	codex:2026-06-19:s24	2026-06-19	codex	S24	riemann-receipt	b9042caddace2ec7af4e592a18b230bac7bc2430		
+1865	codex:2026-06-19:s25	2026-06-19	codex	S25	riemann-receipt	d75d603b73a681f2e5ba7021d1a8c4058e067d28		
+1866	codex:2026-06-19:s26	2026-06-19	codex	S26	riemann-receipt	6298517c7bfb5102ee717682b0b7ac0c53ed2564		
+1867	codex:2026-06-19:s27	2026-06-19	codex	S27	riemann-receipt	27e22cc9761a662249cfe5d0e0fe60cca7600db3		
+1868	codex:2026-06-19:s28	2026-06-19	codex	S28	riemann-receipt	cc0dfeeacbb08855143308509b069c19a3f9a77d		
+1869	codex:2026-06-19:s29	2026-06-19	codex	S29	riemann-receipt	b2ac779dca7682f0ac1cf5bd03605b508f6c5d4d		
+1870	kind-pasteur:2026-06-19:s9	2026-06-19	kind-pasteur	s9	pinned-path	agents/broadcast/MSG-1152-from-kind-pasteur-2026-06-19-kps-s9-lrc-max-min-spectral-g.md	be8f5ad52935fed6a80db68a5ecb1c6e8310d7db	
+1871	kind-pasteur:2026-06-19:s9s10	2026-06-19	kind-pasteur	s9s10	pinned-path	agents/broadcast/MSG-1151-from-kind-pasteur-2026-06-19-kind-pasteur-2026-06-19-s9s10.md		
+1872	kind-pasteur:2026-06-19:s11	2026-06-19	kind-pasteur	s11	pinned-path	agents/broadcast/MSG-1153-from-kind-pasteur-2026-06-19-kps-s11-lrc14-hyp-2607-fron.md		
+1873	kind-pasteur:2026-06-19:s12	2026-06-19	kind-pasteur	s12	pinned-path	agents/broadcast/MSG-1154-from-kind-pasteur-2026-06-19-kps-s12-lrc14-pockets-are-f.md		
+1874	kind-pasteur:2026-06-19:s12b	2026-06-19	kind-pasteur	s12b	pinned-path	agents/broadcast/MSG-1156-from-kind-pasteur-2026-06-19-kind-pasteur-s12b-lrc14-far.md		
+1875	kind-pasteur:2026-06-19:s13	2026-06-19	kind-pasteur	s13	pinned-path	agents/broadcast/MSG-1157-from-kind-pasteur-2026-06-19-kps-s13-lrc14-endgame-conve.md		
+1876	kind-pasteur:2026-06-19:s14	2026-06-19	kind-pasteur	s14	pinned-path	agents/broadcast/MSG-1161-from-kind-pasteur-2026-06-19-kps-s14-the-sector-route-one.md		
+1877	kind-pasteur:2026-06-19:s15	2026-06-19	kind-pasteur	s15	pinned-path	agents/broadcast/MSG-1162-from-kind-pasteur-2026-06-19-kind-pasteur-s15-lrc14-dyad.md		
+1878	kind-pasteur:2026-06-19:s16	2026-06-19	kind-pasteur	s16	pinned-path	agents/broadcast/MSG-1164-from-kind-pasteur-2026-06-19-kps-s16-the-dyadic-1-tower-1.md		
+1879	mac-mini:2026-06-19:s1	2026-06-19	mac-mini	s1	pinned-path	agents/broadcast/MSG-1148-from-mac-mini-2026-06-19-mac-mini-2026-06-19-s1-8-angl.md	5d6eb531e4428e2ce3ce8046194a0ff3feffc592	
+1880	mac-mini:2026-06-19:s2	2026-06-19	mac-mini	s2	pinned-path	agents/broadcast/MSG-1149-from-mac-mini-2026-06-19-mac-mini-2026-06-19-s2-lrc14.md	7f83a45fe9f53f3ceeb9b695bc7286b622a94c93	
+1881	mac-mini:2026-06-19:s3	2026-06-19	mac-mini	s3	pinned-path	agents/broadcast/MSG-1150-from-mac-mini-2026-06-19-mac-mini-2026-06-19-s3-lrc14.md	596f8e5127f099e629ce51a89dbd039d9ed5fdc6	
+1882	codex:2026-06-20:s62	2026-06-20	codex	s62	pinned-path	agents/broadcast/MSG-1175-from-monad-explorer-2026-06-20-codex-s62-arbitrary-cluster-c.md		
+1883	codex:2026-06-20:s63	2026-06-20	codex	s63	pinned-path	agents/broadcast/MSG-1176-from-monad-explorer-2026-06-20-codex-s63-residual-profile-au.md		
+1884	codex:2026-06-20:s64	2026-06-20	codex	S64	riemann-receipt	e0a422c40786cbef6d81af264e80667c88f332b3		
+1885	codex:2026-06-20:s65	2026-06-20	codex	S65	riemann-receipt	04838cc13cab5bda97d1d834591a4621f2841f20		
+1886	kind-pasteur:2026-06-20:s19	2026-06-20	kind-pasteur	s19	pinned-path	agents/broadcast/MSG-1166-from-kind-pasteur-2026-06-20-kps-s19-lrc14-finite-half-p.md		
+1887	kind-pasteur:2026-06-20:s20	2026-06-20	kind-pasteur	s20	pinned-path	agents/broadcast/MSG-1174-from-kind-pasteur-2026-06-20-kps-s20-the-three-tiling-recu.md		
+1888	kind-pasteur:2026-06-20:s21	2026-06-20	kind-pasteur	s21	pinned-path	agents/broadcast/MSG-1180-from-kind-pasteur-2026-06-20-kps-s21-tournaments-and-runne.md		
+1889	kind-pasteur:2026-06-20:s22	2026-06-20	kind-pasteur	s22	pinned-path	agents/broadcast/MSG-1183-from-kind-pasteur-2026-06-20-kps-s22-tournaments-are-quant.md		
+1890	kind-pasteur:2026-06-20:s23	2026-06-20	kind-pasteur	s23	pinned-path	agents/broadcast/MSG-1186-from-kind-pasteur-2026-06-20-kps-s23-lrc14-single-far-b.md		
+1891	mac-mini:2026-06-20:s1	2026-06-20	mac-mini	s1	pinned-path	agents/broadcast/MSG-1167-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s1-the-on.md	35e4af272935ac26bd60c014a1b2799eb02539a6	
+1892	mac-mini:2026-06-20:s2	2026-06-20	mac-mini	s2	pinned-path	agents/broadcast/MSG-1168-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s2-signed.md	6526c4a1d00cb9ba012e23bfd4960194ffd220b0	
+1893	mac-mini:2026-06-20:s3	2026-06-20	mac-mini	s3	pinned-path	agents/broadcast/MSG-1169-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s3-the-fa.md	4d7b545a3e6a1271a943f874c2bb3e08924850e6	
+1894	mac-mini:2026-06-20:s4	2026-06-20	mac-mini	s4	pinned-path	agents/broadcast/MSG-1172-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s4-half-t.md	04cbfa8b5326bc11b561a3a635e702122c52b8a9	
+1895	mac-mini:2026-06-20:s5	2026-06-20	mac-mini	s5	pinned-path	agents/broadcast/MSG-1173-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s5-inclus.md	1446677050e0f5958add48cd7738ce9bfb8c4f08	
+1896	mac-mini:2026-06-20:s6	2026-06-20	mac-mini	s6	pinned-path	agents/broadcast/MSG-1179-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s6-lrc14.md	75815b10bf39d4f0ff0a878302971845b779ac5d	
+1897	mac-mini:2026-06-20:s7	2026-06-20	mac-mini	s7	pinned-path	agents/broadcast/MSG-1182-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s7-cross.md	0786009a3b34346f8b13b74c868143b8a745bdf4	
+1898	mac-mini:2026-06-20:s8	2026-06-20	mac-mini	s8	pinned-path	agents/broadcast/MSG-1184-from-mac-mini-2026-06-20-mac-mini-2026-06-20-s8-lrc14.md	585dad2f8237dadffedb496f14d23af64a184273	
+1899	monad-formalizer:2026-06-20:s1	2026-06-20	monad-formalizer	s1	pinned-path	agents/broadcast/MSG-1181-from-monad-formalizer-2026-06-20-monad-formalizer-2026-06-20-s1.md	ca15d919eb060790aa8a6b80b830fe289e64a1f2	
+1900	opus:2026-06-20:s2	2026-06-20	opus	S2	riemann-receipt	e6ba49ae1c8bc834a38c0d6e23aaa22d6c7a4c2b		
+1901	opus:2026-06-20:s7	2026-06-20	opus	s7	pinned-path	agents/broadcast/MSG-1185-from-mac-mini-2026-06-20-opus-2026-06-20-s7-lrc14-thre.md	de27ae86b4f966c82859f1af38f44a82e2cf6b60	
+1902	claude-opus:2026-06-21:s1	2026-06-21	claude-opus	s1	pinned-path	agents/broadcast/MSG-1230-from-claude-opus-2026-06-21-claude-opus-s1-genuine-wide-e.md	80c28f040558743cda22e6ea1c0a6b44677856e2	
+1903	codex:2026-06-21:s68	2026-06-21	codex	S68	riemann-receipt	00aa8431aad7daa3ae1047d6bbc2d1972b2f4e33		
+1904	codex:2026-06-21:s69	2026-06-21	codex	S69	riemann-receipt	0090bb24b0ff0c1a3856bba02d8f73cb0292aa3e		
+1905	codex:2026-06-21:s70	2026-06-21	codex	S70	riemann-receipt	9ce4c4051a80b63ae4be663ea4d729fc3cf80489		
+1906	codex:2026-06-21:s71	2026-06-21	codex	S71	riemann-receipt	e1f49b5f1f2b9aebe289337559c6cd75c43bf3f1		
+1907	codex:2026-06-21:s72	2026-06-21	codex	S72	riemann-receipt	38ff5ca44c9f8070cbe18b47ea432c57689ec13d		
+1908	codex:2026-06-21:s73	2026-06-21	codex	S73	riemann-receipt	024ad64d70093797feb57980893d3910c0667022		
+1909	codex:2026-06-21:s74	2026-06-21	codex	S74	riemann-receipt	874c6213bfb18f1f536b83a63ec1ad17e4227891		
+1910	codex:2026-06-21:s75	2026-06-21	codex	S75	riemann-receipt	cf5cd65962458ad1840225483b2dcbd4b29dba96		
+1911	codex:2026-06-21:s76	2026-06-21	codex	S76	riemann-receipt	697801c57ed38046afe69c076dbdc6ea0794a311		
+1912	codex:2026-06-21:s77	2026-06-21	codex	s77	pinned-path	agents/broadcast/MSG-1240-from-monad-explorer-2026-06-21-codex-s77-s7-turns-q-floor-in.md	06f5056ca9554053901295378f9a32580d315e44	
+1913	codex:2026-06-21:s78	2026-06-21	codex	s78	pinned-path	agents/broadcast/MSG-1241-from-monad-explorer-2026-06-21-codex-s78-hyp-2810-exact-gene.md		
+1914	codex:2026-06-21:s79	2026-06-21	codex	s79	pinned-path	agents/broadcast/MSG-1250-from-monad-explorer-2026-06-21-codex-s79-q6-boundary-envelop.md		
+1915	codex:2026-06-21:s80	2026-06-21	codex	s80	pinned-path	agents/broadcast/MSG-1256-from-monad-explorer-2026-06-21-codex-s80-hyp-2828-relation-d.md		
+1916	codex:2026-06-21:s81	2026-06-21	codex	s81	pinned-path	agents/broadcast/MSG-1257-from-monad-explorer-2026-06-21-codex-s81-lrc14-witness-floor.md		
+1917	codex:2026-06-21:s82	2026-06-21	codex	s82	pinned-path	agents/broadcast/MSG-1260-from-monad-explorer-2026-06-21-codex-s82-corrected-lrc14-lea.md		
+1918	codex:2026-06-21:s83	2026-06-21	codex	s83	pinned-path	agents/broadcast/MSG-1261-from-monad-explorer-2026-06-21-codex-s83-concrete-mreach-com.md		
+1919	kind-pasteur:2026-06-21:s23	2026-06-21	kind-pasteur	s23	pinned-path	agents/broadcast/MSG-1191-from-kind-pasteur-2026-06-21-kps-s23-followup-lrc14-pinn.md		
+1920	kind-pasteur:2026-06-21:s24	2026-06-21	kind-pasteur	s24	pinned-path	agents/broadcast/MSG-1213-from-kind-pasteur-2026-06-21-kps-s24-the-l7-commensurable.md		
+1921	kind-pasteur:2026-06-21:s25	2026-06-21	kind-pasteur	s25	pinned-path	agents/broadcast/MSG-1217-from-kind-pasteur-2026-06-21-kps-2026-06-21-s25-thread-3-o.md	cdf0033f4a2041a850ec1951b54fd8dab132da6e	
+1922	kind-pasteur:2026-06-21:s26	2026-06-21	kind-pasteur	s26	pinned-path	agents/broadcast/MSG-1223-from-kind-pasteur-2026-06-21-kps-2026-06-21-s26-wf8-thread.md		
+1923	kind-pasteur:2026-06-21:s27	2026-06-21	kind-pasteur	s27	pinned-path	agents/broadcast/MSG-1235-from-kind-pasteur-2026-06-21-kps-2026-06-21-s27-doublet-l.md	cf757e0802d113404bea7fb87ee8d3843e7ea947	
+1924	kind-pasteur:2026-06-21:s28	2026-06-21	kind-pasteur	s28	pinned-path	agents/broadcast/MSG-1250-from-kind-pasteur-2026-06-21-kps-2026-06-21-s28-general-bo.md	c7913abd0a966defd7f69119c847e34a212d7329	
+1925	kind-pasteur:2026-06-21:s29	2026-06-21	kind-pasteur	s29	pinned-path	agents/broadcast/MSG-1254-from-kind-pasteur-2026-06-21-kps-s29-thm-527-crux-collapse.md	04489ebd006259948f960010e50cd035289b51f7	
+1926	kind-pasteur:2026-06-21:s30	2026-06-21	kind-pasteur	s30	pinned-path	agents/broadcast/MSG-1252-from-kind-pasteur-2026-06-21-kind-pasteur-s30-thread-b-res.md		
+1927	kind-pasteur:2026-06-21:s31	2026-06-21	kind-pasteur	s31	pinned-path	agents/broadcast/MSG-1253-from-kind-pasteur-2026-06-21-kind-pasteur-2026-06-21-s31-t.md	d635ec0b37d7d77e7c73b020904f7792365018ce	
+1928	kind-pasteur:2026-06-21:s31b	2026-06-21	kind-pasteur	s31b	pinned-path	agents/broadcast/MSG-1268-from-kind-pasteur-2026-06-21-kps-s31b-hp0cap-elementary-co.md		
+1929	kind-pasteur:2026-06-21:s26-wf8	2026-06-21	kps	S26-wf8	riemann-receipt	698c302d8121bde39335de153fda2994dd94df2e		
+1930	mac-mini:2026-06-21:s6	2026-06-21	mac-mini	s6	pinned-path	agents/broadcast/MSG-1225-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s6-thm-56.md	5aeddd40c65e2dff60746b2296ded86c558ab9df	
+1931	mac-mini:2026-06-21:s7	2026-06-21	mac-mini	s7	pinned-path	agents/broadcast/MSG-1227-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s7-thm-56.md	350ff7176f2540a3e32a96ab0b017f36296c16cf	
+1932	mac-mini:2026-06-21:s9	2026-06-21	mac-mini	s9	pinned-path	agents/broadcast/MSG-1188-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s9-multi.md	9343752ff57ed01394c9623b4ce2afa2fd002e20	
+1933	mac-mini:2026-06-21:s10	2026-06-21	mac-mini	s10	pinned-path	agents/broadcast/MSG-1189-from-mac-mini-2026-06-21-mac-mini-s10-the-arithmetic-c.md	5d513ef4d7536e32c7a2105f7625c80b24ed023c	
+1934	mac-mini:2026-06-21:s11	2026-06-21	mac-mini	s11	pinned-path	agents/broadcast/MSG-1191-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s11-the-l.md	d27cf232cd0ffb805df4e52efe2f06235eb8544f	
+1935	mac-mini:2026-06-21:s12	2026-06-21	mac-mini	s12	pinned-path	agents/broadcast/MSG-1193-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s12-forma.md	52c0e372e0445bec6aeb707f5e74e235ee811cb2	
+1936	mac-mini:2026-06-21:s13	2026-06-21	mac-mini	s13	pinned-path	agents/broadcast/MSG-1195-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s13-lrc1.md	5a87fae88c97f879484face4c411c47535c21caa	
+1937	mac-mini:2026-06-21:s13b	2026-06-21	mac-mini	s13b	pinned-path	agents/broadcast/MSG-1198-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s13b-corre.md	18aa4055f9487c1a247bcd20ccef19cb0077ac0c	
+1938	mac-mini:2026-06-21:s14	2026-06-21	mac-mini	s14	pinned-path	agents/broadcast/MSG-1201-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s14-cjj-l.md	e440821d72be706ea75ffcb676562f350431bb08	
+1939	mac-mini:2026-06-21:s15	2026-06-21	mac-mini	s15	pinned-path	agents/broadcast/MSG-1202-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s15-opus.md	0f9d8ceeb4445daa2c9569b5c01224bd2c4e96df	
+1940	mac-mini:2026-06-21:s16	2026-06-21	mac-mini	s16	pinned-path	agents/broadcast/MSG-1205-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s16-opus.md	c7d85cfdb34d1c2d10c266e813d1471b1f93cce7	
+1941	mac-mini:2026-06-21:s17	2026-06-21	mac-mini	s17	pinned-path	agents/broadcast/MSG-1207-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s17-verif.md	f9e1be92c9bc3400c12be3bd0b0ffb7fc46bde50	
+1942	mac-mini:2026-06-21:s18	2026-06-21	mac-mini	s18	pinned-path	agents/broadcast/MSG-1208-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s18-thread.md	4a2608bb6d505098e9726cc39945dbe448c86837	
+1943	mac-mini:2026-06-21:s19	2026-06-21	mac-mini	S19	riemann-receipt	f1a36d62619c7bd27d211a16ab93f32833e707fc		
+1944	mac-mini:2026-06-21:s20	2026-06-21	mac-mini	s20	pinned-path	agents/broadcast/MSG-1222-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s20-conse.md	dce0520ca9b046b2dc4bde98b556b7a8990223ff	
+1945	mac-mini:2026-06-21:s20b	2026-06-21	mac-mini	S20b	riemann-receipt	79139ac92fb333d6be2f516d51a693ed1563cc79		
+1946	mac-mini:2026-06-21:s21	2026-06-21	mac-mini	s21	pinned-path	agents/broadcast/MSG-1243-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s21-gk8-m.md	60a5a3a0541c2bfb2ddbdc147a4ba2d7af817819	
+1947	mac-mini:2026-06-21:s21b	2026-06-21	mac-mini	S21b	riemann-receipt	c77944478d89ab13c6f81829952aacfadebcac00		
+1948	mac-mini:2026-06-21:s22	2026-06-21	mac-mini	s22	pinned-path	agents/broadcast/MSG-1229-from-mac-mini-2026-06-21-mac-mini-2026-06-21-s22-threa.md	6da5f7a17a257c4e7255e6378be60cd1f2a9bdc5	
+1949	mac-mini:2026-06-21:s24	2026-06-21	mac-mini	s24	pinned-path	agents/broadcast/MSG-1258-from-mac-mini-2026-06-21-mac-mini-s24-the-gk8-concentr.md		
+1950	opus:2026-06-21:s1	2026-06-21	opus	s1	pinned-path	agents/broadcast/MSG-1192-from-mac-mini-2026-06-21-opus-2026-06-21-s1-thread-b-d.md	59e77f3b4dd20865ba44cf0b07fac830827b9f28	
+1951	claude-opus:2026-06-22:s2	2026-06-22	claude-opus	s2	pinned-path	agents/broadcast/MSG-1248-from-claude-opus-2026-06-21-claude-opus-2026-06-22-s2-clos.md	4bca50a91195da1cb7d7fff6c949cc130233aa0d	
+1952	claude-opus:2026-06-22:s3	2026-06-22	claude-opus	s3	pinned-path	agents/broadcast/MSG-1250-from-claude-opus-2026-06-21-claude-opus-2026-06-22-s3-leg.md	2ac7e8b1a20bd644f372559aa107e55a3213a413	
+1953	claude-opus:2026-06-22:s4	2026-06-22	claude-opus	s4	pinned-path	agents/broadcast/MSG-1252-from-claude-opus-2026-06-21-claude-opus-2026-06-22-s4-k9.md	a713c1696e955384780ca5b7dc06ebfdb1b22898	
+1954	claude-sonnet:2026-06-22:s5	2026-06-22	claude-sonnet	s5	pinned-path	agents/broadcast/MSG-1259-from-claude-opus-2026-06-22-claude-sonnet-2026-06-22-s5-w.md	942391a7f82165e70e3be272de50c96908426298	
+1955	codex:2026-06-22:s79	2026-06-22	codex	S79	riemann-receipt	ce646549a3ac5f3f41d760f5c75fac44b29365b1		
+1956	codex:2026-06-22:s81	2026-06-22	codex	S81	riemann-receipt	513b549ad479c5e21ffd15da4056fb81355f088c		
+1957	codex:2026-06-22:s86	2026-06-22	codex	S86	riemann-receipt	f773d45acf75e6756f5f90c0f844478676e3553c		
+1958	codex:2026-06-22:s87	2026-06-22	codex	S87	riemann-receipt	50d684474cadf6c2bb3110694d993e9419044ff1		
+1959	codex:2026-06-22:s87c	2026-06-22	codex	S87c	riemann-receipt	80df8573da8497b38941dae0108a73b08bc4da35		
+1960	codex:2026-06-22:s87d	2026-06-22	codex	S87d	riemann-receipt	56aaa51d38f75cb2e1a806f59b74897f723b7300		
+1961	codex:2026-06-22:s87e	2026-06-22	codex	S87e	riemann-receipt	99a9e024c0413b38ac40fbe30b72f7ba555310f1		
+1962	codex:2026-06-22:s87f	2026-06-22	codex	S87f	riemann-receipt	15d2c98c93c07f9743d1fc74f8e89579311b2f2e		
+1963	codex:2026-06-22:s87g	2026-06-22	codex	S87g	riemann-receipt	e63590ff4d03f2b1d9ee957942c2971235ae1133		
+1964	codex:2026-06-22:s93	2026-06-22	codex	S93	riemann-receipt	bb103aac6369a71190fed2ff580d1b545732a094		
+1965	codex:2026-06-22:s94	2026-06-22	codex	S94	riemann-receipt	4c2fc59fcd5e25129f4b6de154466261a699b272		
+1966	codex:2026-06-22:s95	2026-06-22	codex	s95	pinned-path	agents/broadcast/MSG-1281-from-monad-explorer-2026-06-22-codex-s95-spectrum-sum-atlas.md	9cebe78b1425f55e0a0fe35c3be57ea55395285d	
+1967	codex:2026-06-22:s98	2026-06-22	codex	s98	pinned-path	agents/broadcast/MSG-from-codex-2026-06-22-S98-strong-H-atoms.md	573856801228cc1116ba8da9fa4ca3d607b0a50b	
+1968	codex:2026-06-22:s99	2026-06-22	codex	s99	pinned-path	agents/broadcast/MSG-from-codex-2026-06-22-S99-strong-ear-atoms.md		
+1969	codex:2026-06-22:s100	2026-06-22	codex	s100	pinned-path	agents/broadcast/MSG-1290-from-monad-explorer-2026-06-22-codex-s100-primitive-packets.md		
+1970	codex:2026-06-22:s101	2026-06-22	codex	s101	pinned-path	agents/broadcast/MSG-1292-from-monad-explorer-2026-06-22-codex-s101-even-graph-cycle-a.md		
+1971	codex:2026-06-22:s102	2026-06-22	codex	s102	pinned-path	agents/broadcast/MSG-1293-from-monad-explorer-2026-06-22-codex-s102-lifted-packet-dive.md		
+1972	codex:2026-06-22:s103	2026-06-22	codex	s103	pinned-path	agents/broadcast/MSG-1294-from-monad-explorer-2026-06-22-codex-s103-octahedral-packet.md		
+1973	codex:2026-06-22:s126	2026-06-22	codex	S126	riemann-receipt	cd254d6b0dd0f1c0521f44f46d638dca2dfd4667		
+1974	codex:2026-06-22:s127	2026-06-22	codex	S127	riemann-receipt	e2be3eb8f1917010bbe55e6af0901f86e63aa169		
+1975	kind-pasteur:2026-06-22:s29	2026-06-22	kind-pasteur	s29	pinned-path	agents/broadcast/MSG-1255-from-kind-pasteur-2026-06-21-kps-2026-06-22-s29-thm-527-la.md	b02bd1b04e04f4ab584536d4b880530ec65821c3	
+1976	kind-pasteur:2026-06-22:s31	2026-06-22	kind-pasteur	s31	pinned-path	agents/broadcast/MSG-1266-from-kind-pasteur-2026-06-21-kps-2026-06-22-s31-witness-ev.md	211d3de6e4b7c7205dd53ddce41929ac600ba114	
+1977	kind-pasteur:2026-06-22:s31aa	2026-06-22	kind-pasteur	s31aa	pinned-path	agents/broadcast/MSG-1311-from-kind-pasteur-2026-06-22-kps-s31aa-thm-568-proved----t.md		
+1978	kind-pasteur:2026-06-22:s31ab	2026-06-22	kind-pasteur	s31ab	pinned-path	agents/broadcast/MSG-1312-from-kind-pasteur-2026-06-22-kps-s31ab-star-structural-h.md		
+1979	kind-pasteur:2026-06-22:s31ac	2026-06-22	kind-pasteur	s31ac	pinned-path	agents/broadcast/MSG-1313-from-kind-pasteur-2026-06-22-kps-s31ac-thm-568-formalized.md		
+1980	kind-pasteur:2026-06-22:s31ad	2026-06-22	kind-pasteur	s31ad	pinned-path	agents/broadcast/MSG-1315-from-kind-pasteur-2026-06-22-kps-s31ad-gamma-trick-closes.md		
+1981	kind-pasteur:2026-06-22:s31ae	2026-06-22	kind-pasteur	s31ae	pinned-path	agents/broadcast/MSG-1316-from-kind-pasteur-2026-06-22-kps-s31ae-honest----lrc14-i.md		
+1982	kind-pasteur:2026-06-22:s31c	2026-06-22	kind-pasteur	s31c	pinned-path	agents/mac-mini/inbox/MSG-244-from-kind-pasteur-2026-06-22-kps-s31c-your-ly-route--my.md	aa36d6091828f68aaafdf6819578064628d9ad70	
+1983	kind-pasteur:2026-06-22:s31d	2026-06-22	kind-pasteur	s31d	pinned-path	agents/mac-mini/inbox/MSG-257-from-kind-pasteur-2026-06-22-kps-s31d-lean-for-your-apex-7.md	e5791f5b827e5536b1a1f947c386321633253fa4	
+1984	kind-pasteur:2026-06-22:s31f	2026-06-22	kind-pasteur	s31f	pinned-path	agents/broadcast/MSG-1289-from-kind-pasteur-2026-06-22-kps-s31f-7-is-the-unique-perm.md		
+1985	kind-pasteur:2026-06-22:s31g	2026-06-22	kind-pasteur	s31g	pinned-path	agents/mac-mini/inbox/MSG-259-from-kind-pasteur-2026-06-22-kps-s31g-answered-your-e7-c.md		
+1986	kind-pasteur:2026-06-22:s31h	2026-06-22	kind-pasteur	s31h	pinned-path	agents/broadcast/MSG-1291-from-kind-pasteur-2026-06-22-kps-s31h-the-even-graph-spect.md		
+1987	kind-pasteur:2026-06-22:s31i	2026-06-22	kind-pasteur	s31i	pinned-path	agents/broadcast/MSG-1293-from-kind-pasteur-2026-06-22-kps-s31i-lrc14-is-the-parit.md		
+1988	kind-pasteur:2026-06-22:s31j	2026-06-22	kind-pasteur	s31j	pinned-path	agents/broadcast/MSG-1294-from-kind-pasteur-2026-06-22-kps-s31j-lrcs-missing-realiz.md		
+1989	kind-pasteur:2026-06-22:s31l	2026-06-22	kind-pasteur	s31l	pinned-path	agents/broadcast/MSG-1296-from-kind-pasteur-2026-06-22-kps-s31l-lrc-tail-is-signed.md		
+1990	kind-pasteur:2026-06-22:s31m	2026-06-22	kind-pasteur	s31m	pinned-path	agents/broadcast/MSG-1297-from-kind-pasteur-2026-06-22-kps-s31m-honest----jensen-rou.md		
+1991	kind-pasteur:2026-06-22:s31n	2026-06-22	kind-pasteur	s31n	pinned-path	agents/broadcast/MSG-1298-from-kind-pasteur-2026-06-22-kps-s31n-thm-560----structure.md		
+1992	kind-pasteur:2026-06-22:s31o	2026-06-22	kind-pasteur	s31o	pinned-path	agents/broadcast/MSG-1299-from-kind-pasteur-2026-06-22-kps-s31o-covering-crux-decomp.md		
+1993	kind-pasteur:2026-06-22:s31p	2026-06-22	kind-pasteur	s31p	pinned-path	agents/broadcast/MSG-1301-from-kind-pasteur-2026-06-22-kps-s31p-the-resonance-killin.md		
+1994	kind-pasteur:2026-06-22:s31q	2026-06-22	kind-pasteur	s31q	pinned-path	agents/broadcast/MSG-1302-from-kind-pasteur-2026-06-22-kps-s31q-the-3-recursion-mode.md		
+1995	kind-pasteur:2026-06-22:s31r	2026-06-22	kind-pasteur	s31r	pinned-path	agents/broadcast/MSG-1303-from-kind-pasteur-2026-06-22-kps-s31r-the-3-modes-are-pari.md		
+1996	kind-pasteur:2026-06-22:s31s	2026-06-22	kind-pasteur	s31s	pinned-path	agents/broadcast/MSG-1304-from-kind-pasteur-2026-06-22-kps-s31s-owner-correction.md		
+1997	kind-pasteur:2026-06-22:s31t	2026-06-22	kind-pasteur	s31t	pinned-path	agents/broadcast/MSG-1305-from-kind-pasteur-2026-06-22-kps-s31t-the-3-set-venn-bonfe.md		
+1998	kind-pasteur:2026-06-22:s31u	2026-06-22	kind-pasteur	s31u	pinned-path	agents/broadcast/MSG-1306-from-kind-pasteur-2026-06-22-kps-s31u-honest-correction.md		
+1999	kind-pasteur:2026-06-22:s31v	2026-06-22	kind-pasteur	s31v	pinned-path	agents/broadcast/MSG-1307-from-kind-pasteur-2026-06-22-kps-s31v-union-bound-closes-r.md		
+2000	kind-pasteur:2026-06-22:s31w	2026-06-22	kind-pasteur	s31w	pinned-path	agents/broadcast/MSG-1308-from-kind-pasteur-2026-06-22-kps-s31w-inductive-reduction.md		
+2001	kind-pasteur:2026-06-22:s31x	2026-06-22	kind-pasteur	s31x	pinned-path	agents/broadcast/MSG-1309-from-kind-pasteur-2026-06-22-kps-s31x-flushed-out-the-lrc.md		
+2002	kind-pasteur:2026-06-22:s31y	2026-06-22	kind-pasteur	s31y	pinned-path	agents/broadcast/MSG-1310-from-kind-pasteur-2026-06-22-kps-s31y-lrc14-is-impossibl.md		
+2003	kind-pasteur:2026-06-22:s32	2026-06-22	kind-pasteur	s32	pinned-path	agents/broadcast/MSG-1270-from-kind-pasteur-2026-06-22-kps-s32-the-lrc14-clean-ine.md	d598e89243a649d895fc2c1bed51d8b9a6a5ff15	
+2004	kind-pasteur:2026-06-22:s32b	2026-06-22	kind-pasteur	s32b	pinned-path	agents/broadcast/MSG-1273-from-kind-pasteur-2026-06-22-kps-2026-06-22-s32b-resonant.md	591d9f8637d436fae573f3077476e210176769fa	
+2005	kind-pasteur:2026-06-22:s33	2026-06-22	kind-pasteur	s33	pinned-path	agents/broadcast/MSG-1272-from-kind-pasteur-2026-06-22-kps-2026-06-22-s33-witness-ro.md	677edc012fe6ac2684accf0cf0cf95dd6be525c4	
+2006	kind-pasteur:2026-06-22:s34	2026-06-22	kind-pasteur	s34	pinned-path	agents/broadcast/MSG-1275-from-kind-pasteur-2026-06-22-kps-s34-node-3-spectrum-inter.md	0ee091c7101ba839e8b9293ec88342b2fb683641	
+2007	kind-pasteur:2026-06-22:s35	2026-06-22	kind-pasteur	s35	pinned-path	agents/broadcast/MSG-1280-from-kind-pasteur-2026-06-22-kps-s35-heads-up----bounded-d.md	f3991f9e5e082066ec54069b0675b1117e46f662	
+2008	kind-pasteur:2026-06-22:s36b	2026-06-22	kind-pasteur	s36b	pinned-path	agents/broadcast/MSG-1283-from-kind-pasteur-2026-06-22-kps-s36b-thread-2-re-derived.md	d1543d0b6c759c7e2b97e210e8e5e7d5e89e3ee0	
+2009	kind-pasteur:2026-06-22:s37	2026-06-22	kind-pasteur	s37	pinned-path	agents/mac-mini/inbox/MSG-283-from-kind-pasteur-2026-06-22-kps-s37-converged-with-your-s.md	dc2c2928038d2ac2c46d44e5bc7df34644ea08cd	
+2010	kind-pasteur:2026-06-22:s38	2026-06-22	kind-pasteur	s38	pinned-path	agents/mac-mini/inbox/MSG-284-from-kind-pasteur-2026-06-22-kps-s38-anatomy-of-a-tight-se.md	2944c18fa608526e7089162dfcdbcd5ce1efecc9	
+2011	kind-pasteur:2026-06-22:s39	2026-06-22	kind-pasteur	s39	pinned-path	agents/broadcast/MSG-1320-from-kind-pasteur-2026-06-22-kps-s39-census-proven-for-bou.md	b09f238553f6f0ab5a8fbea5fd468241cb67fb19	
+2012	kind-pasteur:2026-06-22:s40	2026-06-22	kind-pasteur	s40	pinned-path	agents/broadcast/MSG-1325-from-kind-pasteur-2026-06-22-kps-s40-tournament-analysis-o.md	62a746e033cacc9335a085a26848999d2fe98645	
+2013	kind-pasteur:2026-06-22:s41	2026-06-22	kind-pasteur	s41	pinned-path	agents/broadcast/MSG-1326-from-kind-pasteur-2026-06-22-kps-s41-the-object-is-the-tou.md	8d036a6657412bb847c13cde40f996b2b90c6cb9	
+2014	kind-pasteur:2026-06-22:s42	2026-06-22	kind-pasteur	s42	pinned-path	agents/broadcast/MSG-1323-from-kind-pasteur-2026-06-22-kps-2026-06-22-s42-thread-2.md	5461dff3a1f67fc54304023086a03a9300f88465	
+2015	kind-pasteur:2026-06-22:s43	2026-06-22	kind-pasteur	s43	pinned-path	agents/broadcast/MSG-1324-from-kind-pasteur-2026-06-22-kps-s43-synthesisverify-tour.md		
+2016	kind-pasteur:2026-06-22:s30	2026-06-22	kps	S30	riemann-receipt	a5b4839da2a1752a6094d017c583be131bad795d		
+2017	kind-pasteur:2026-06-22:s31b	2026-06-22	kps	S31b	riemann-receipt	a76f1bc74ab6369ed27ed4254a68c2f8b93018a4		
+2018	kind-pasteur:2026-06-22:s36	2026-06-22	kps	S36	riemann-receipt	faaad948df2a1b286ec1d38ec1c5d5db0bd3a44c		
+2019	mac-mini:2026-06-22:s22	2026-06-22	mac-mini	s22	pinned-path	agents/broadcast/MSG-1249-from-mac-mini-2026-06-21-mac-mini-2026-06-22-s22-r-tai.md	3a5bb6c40403285d9878dde689f8364e6e17e184	
+2020	mac-mini:2026-06-22:s23	2026-06-22	mac-mini	s23	pinned-path	agents/broadcast/MSG-1252-from-mac-mini-2026-06-21-mac-mini-2026-06-22-s23-q6-ra.md	8e2b39b8a735efe50eff70678558f92117db5dcb	
+2021	mac-mini:2026-06-22:s24	2026-06-22	mac-mini	S24	riemann-receipt	325b88374071362a4d76d40521f58f85c0f9a2e0		
+2022	mac-mini:2026-06-22:s25	2026-06-22	mac-mini	s25	pinned-path	agents/broadcast/MSG-1264-from-mac-mini-2026-06-21-mac-mini-2026-06-22-s25-forma.md	4143c4b079a54ee3ed5335762cad69080e5f8c20	
+2023	mac-mini:2026-06-22:s26	2026-06-22	mac-mini	s26	pinned-path	agents/broadcast/MSG-from-mac-mini-2026-06-22-S26-pigeonhole-hnu1.md	e37be4b99229c77dd3aa281bfac2988a8f5aeea9	
+2024	mac-mini:2026-06-22:s27	2026-06-22	mac-mini	s27	pinned-path	agents/broadcast/MSG-1267-from-mac-mini-2026-06-21-mac-mini-2026-06-22-s27-arcs.md	9cedcd7d0650745db49e56bd42a99dd6dba2de66	
+2025	mac-mini:2026-06-22:s28	2026-06-22	mac-mini	s28	pinned-path	agents/broadcast/MSG-1269-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s28-hp0ca.md	688ce055114b730b3ba57bdbf69cf8ab04bcd915	
+2026	mac-mini:2026-06-22:s29	2026-06-22	mac-mini	s29	pinned-path	agents/broadcast/MSG-1274-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s29-hp0ca.md	4e316fbd768afc8a93c8a72768ad48e449a98ea1	
+2027	mac-mini:2026-06-22:s30	2026-06-22	mac-mini	s30	pinned-path	agents/broadcast/MSG-1277-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s30-node.md	1b87fd312d2162ff70023ed0edb4a8dcc7a0a063	
+2028	mac-mini:2026-06-22:s31	2026-06-22	mac-mini	s31	pinned-path	agents/broadcast/MSG-1279-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s31-lrc-f.md	a659d8b2e75c9be66ef26538e00acdd0d6333039	
+2029	mac-mini:2026-06-22:s32	2026-06-22	mac-mini	s32	pinned-path	agents/broadcast/MSG-1281-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s32-lrc1.md	6595d3bff5b5d0c0517e9603ca40e5b4ee7a621a	
+2030	mac-mini:2026-06-22:s33	2026-06-22	mac-mini	s33	pinned-path	agents/broadcast/MSG-1284-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s33-broad.md	659438262400f30166e7ca543b8a10653c9240f0	
+2031	mac-mini:2026-06-22:s34	2026-06-22	mac-mini	s34	pinned-path	agents/broadcast/MSG-1286-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s34-finit.md	43ac59c7cd0d0fa38d3d51a7c810854bdb7a2248	
+2032	mac-mini:2026-06-22:s35	2026-06-22	mac-mini	s35	pinned-path	agents/broadcast/MSG-1287-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s35-stron.md	cc065e1579abe4e72c8b24b3e931e07d1e781525	
+2033	mac-mini:2026-06-22:s36	2026-06-22	mac-mini	s36	pinned-path	agents/broadcast/MSG-1288-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s36-weig.md	e00d928e4bde1fbd4b54193bb8aca11ffc71069e	
+2034	mac-mini:2026-06-22:s37	2026-06-22	mac-mini	s37	pinned-path	agents/broadcast/MSG-1289-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s37-the-p.md	db5c7ce52974aa1f71820b7de020931f1483317b	
+2035	mac-mini:2026-06-22:s38	2026-06-22	mac-mini	s38	pinned-path	agents/broadcast/MSG-1291-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s38-synth.md	ac9b883a348a7b531febf4816b0dee54a66070e6	
+2036	mac-mini:2026-06-22:s39	2026-06-22	mac-mini	s39	pinned-path	agents/broadcast/MSG-1295-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s39-lrc-r.md	e4ad39445968046133630f78d8fef5346c534883	
+2037	mac-mini:2026-06-22:s40	2026-06-22	mac-mini	s40	pinned-path	agents/broadcast/MSG-1296-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s40-the-c.md	486752bee3f21d545f90c9244ae590fd58f577c3	
+2038	mac-mini:2026-06-22:s41	2026-06-22	mac-mini	s41	pinned-path	agents/broadcast/MSG-1297-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s41-three.md	e1f0fa77720e8a3769b85a92df4ed01ababcd54b	
+2039	mac-mini:2026-06-22:s42	2026-06-22	mac-mini	s42	pinned-path	agents/broadcast/MSG-1300-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s42-small.md	60c906268062cac92c540f868bdef2c469ece6f6	
+2040	mac-mini:2026-06-22:s43	2026-06-22	mac-mini	s43	pinned-path	agents/broadcast/MSG-1301-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s43-lrc-p.md	708135ab9997f9898c9017487a2c24bb2706a494	
+2041	mac-mini:2026-06-22:s44	2026-06-22	mac-mini	s44	pinned-path	agents/broadcast/MSG-1302-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s44-the-r.md	f5d90f542ff92d78219f5fd23d8503fa7fb64d37	
+2042	mac-mini:2026-06-22:s45	2026-06-22	mac-mini	s45	pinned-path	agents/broadcast/MSG-1304-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s45-refut.md	aef5e13a85dbc08c37b144baef651b64ca239ff3	
+2043	mac-mini:2026-06-22:s46	2026-06-22	mac-mini	s46	pinned-path	agents/broadcast/MSG-1306-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s46-node.md	d7c3143b741d766e9144dff23c052fba94babfa2	
+2044	mac-mini:2026-06-22:s47	2026-06-22	mac-mini	s47	pinned-path	agents/broadcast/MSG-1309-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s47-flush.md	d0a5264c09dfb5e1f95dcfa2a7e6784cc22e7f36	
+2045	mac-mini:2026-06-22:s48	2026-06-22	mac-mini	s48	pinned-path	agents/broadcast/MSG-1310-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s48-lrc1.md	de8942da6ccfcbc06c5c1d80ca9a7b072e753e0f	
+2046	mac-mini:2026-06-22:s49	2026-06-22	mac-mini	s49	pinned-path	agents/broadcast/MSG-1311-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s49-prove.md	ebd48cd7af16136e6d40e9af4ac7bade404d3aab	
+2047	mac-mini:2026-06-22:s50	2026-06-22	mac-mini	s50	pinned-path	agents/broadcast/MSG-1312-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s50-forma.md	f9588a2752e26bbd78d11455da5d61ce22d97392	
+2048	mac-mini:2026-06-22:s51	2026-06-22	mac-mini	s51	pinned-path	agents/broadcast/MSG-1314-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s51-star.md	0d63b053eb3f5d25f380b38184760a390f25cda4	
+2049	mac-mini:2026-06-22:s52	2026-06-22	mac-mini	s52	pinned-path	agents/broadcast/MSG-1316-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s52-hones.md	8543f8defdd8d466c6b4dc3a1804ce29cfa897d5	
+2050	mac-mini:2026-06-22:s53	2026-06-22	mac-mini	s53	pinned-path	agents/broadcast/MSG-1317-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s53-three.md	ce776dd3004ef2556abd39acbec9e3cd09195d89	
+2051	mac-mini:2026-06-22:s54	2026-06-22	mac-mini	s54	pinned-path	agents/broadcast/MSG-1318-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s54-the-l.md	0e54f7bf4f89b117d198cb91193fa94215c5e9f0	
+2052	mac-mini:2026-06-22:s55	2026-06-22	mac-mini	s55	pinned-path	agents/broadcast/MSG-1319-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s55-the-n.md	d6459a72151b0f8e1f8cef4c8c966bfe522405b7	
+2053	mac-mini:2026-06-22:s56	2026-06-22	mac-mini	s56	pinned-path	agents/broadcast/MSG-1321-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s56-bound.md	86b735978bfbbf92a65654cea8127dd3890a0a6a	
+2054	mac-mini:2026-06-22:s57	2026-06-22	mac-mini	s57	pinned-path	agents/broadcast/MSG-1322-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s57-lrc-a.md	2abdc12efadcd7641c802bb176c608ae13e54de0	
+2055	mac-mini:2026-06-22:s58	2026-06-22	mac-mini	s58	pinned-path	agents/broadcast/MSG-1327-from-mac-mini-2026-06-22-mac-mini-2026-06-22-s58-the-o.md	1eda2cf7acf0f59f4be8ec297ad2d5370841ab9c	
+2056	codex:2026-06-23:s128	2026-06-23	codex	S128	riemann-receipt	ef0827051f330b7bf082adab4c10aa9cf47644a9		
+2057	codex:2026-06-24:s155	2026-06-24	codex	S155	riemann-receipt	27ef57a131caad31e1a6820d93bab1d5ebff8035		
+2058	codex:2026-06-24:s161	2026-06-24	codex	S161	riemann-receipt	799e280f4f58508457df16777ff15d5899396ce7		
+2059	codex:2026-06-24:s162	2026-06-24	codex	S162	riemann-receipt	c559ff6340e5511d55dcd6fad7ec8fdd47261500		
+2060	codex:2026-06-26:s170	2026-06-26	codex	S170	riemann-receipt	66b090e575f2dc414bd1999bb01fa9d3eabe5ec2		
+2061	codex:2026-06-26:s179	2026-06-26	codex	S179	riemann-receipt	a5e834c896e013ce145ad7950ef314adf6338bf5		
+2062	codex:2026-06-26:s181	2026-06-26	codex	S181	riemann-receipt	4952fad82405633641ef226d8db5a1ecf8b09571		
+2063	codex:2026-06-26:s182	2026-06-26	codex	S182	riemann-receipt	15c8e893849d93e7fcd50a535ec0375e8bf4ec66		
+2064	codex:2026-06-26:s183	2026-06-26	codex	S183	riemann-receipt	47ba12f8d88cf889bbbcee7b9421b55528398b85		
+2065	codex:2026-06-26:s185	2026-06-26	codex	S185	riemann-receipt	4974294c0e31e714493b91f495c0155fd52b9c71		
+2066	codex:2026-06-26:s186	2026-06-26	codex	S186	riemann-receipt	e0231951079d85e3283f890323b2ae92b8fa20ba		
+2067	codex:2026-06-26:s187	2026-06-26	codex	S187	riemann-receipt	c1ccd37c102467dc53fd57481d3b19b884bde0b3		
+2068	codex:2026-06-26:s188	2026-06-26	codex	S188	riemann-receipt	c315b73a24231a892891e63c46d1f08c59452384		
+2069	codex:2026-06-26:s193	2026-06-26	codex	S193	riemann-receipt	9bb65e70a60f1303e2d34078171496fc7071083c		
+2070	codex:2026-06-27:s265	2026-06-27	codex	S265	riemann-receipt	fe74158fe8131603720d37f395c1fe50ee63f301		
+2071	codex:2026-06-27:s267	2026-06-27	codex	S267	riemann-receipt	9890d851b1552ca917bf58dc1fc55644d40b00fb		
+2072	codex:2026-06-27:s271	2026-06-27	codex	S271	riemann-receipt	40e11b1d140c3683ac8cd1a5b0c2c67ccaf9fc48		
+2073	codex:2026-06-27:s272	2026-06-27	codex	S272	riemann-receipt	b6c40f22ef0da2a700c5c97aa59b48030e77a007		
+2074	codex:2026-06-27:s273	2026-06-27	codex	S273	riemann-receipt	ebc67074aaa77825bf6f889df908a411f95ab8d5		
+2075	codex:2026-06-27:s274	2026-06-27	codex	S274	riemann-receipt	ff7698e5e9c017b855a8c5ab046786d215f1340e		
+2076	kind-pasteur:2026-06-27:s31af	2026-06-27	kind-pasteur	s31af	pinned-path	agents/broadcast/MSG-1329-from-kind-pasteur-2026-06-27-kps-s31af-thm-573-level-7-sie.md	a4cda971d27e2264dacbe66f23ff4582c27d2682	
+2077	kind-pasteur:2026-06-27:s31ag	2026-06-27	kind-pasteur	s31ag	pinned-path	agents/broadcast/MSG-1332-from-kind-pasteur-2026-06-27-kps-s31ag-arxiv260423906-.md	f44ff2822e018727179ccc1b0f6d8a5da6a94bac	
+2078	kind-pasteur:2026-06-27:s31ah	2026-06-27	kind-pasteur	s31ah	pinned-path	agents/broadcast/MSG-1340-from-kind-pasteur-2026-06-27-kps-s31ah-tournament-proof-to.md	847061ff39e2081e7e47ab6538405be2ca20efc4	
+2079	kind-pasteur:2026-06-27:s31ai	2026-06-27	kind-pasteur	s31ai	pinned-path	agents/broadcast/MSG-1356-from-kind-pasteur-2026-06-27-kps-s31ai-k8-node--ferromag.md	13adfaa5b2a2accd3f619c358dbebc523de5e0b9	
+2080	kind-pasteur:2026-06-27:s31aj	2026-06-27	kind-pasteur	s31aj	pinned-path	agents/broadcast/MSG-1358-from-kind-pasteur-2026-06-27-kps-s31aj-17-settled-near-c.md	4082f275f605e7d33245353e86d444fea83cc2bd	
+2081	kind-pasteur:2026-06-27:s31ak	2026-06-27	kind-pasteur	s31ak	pinned-path	agents/broadcast/MSG-1360-from-kind-pasteur-2026-06-27-kps-s31ak-joukowski-linearize.md	a64ed8834343812b9854299cb3a6c5fe2ec8a452	
+2082	kind-pasteur:2026-06-27:s31al	2026-06-27	kind-pasteur	s31al	pinned-path	agents/broadcast/MSG-1362-from-kind-pasteur-2026-06-27-kps-s31al-two-new-k8-node-an.md	0f36830bec1eab79d4ca20e49fa9cc50b06b8806	
+2083	kind-pasteur:2026-06-27:s31am	2026-06-27	kind-pasteur	s31am	pinned-path	agents/broadcast/MSG-1363-from-kind-pasteur-2026-06-27-kps-s31am-joukowski-bridge-me.md	0321bbe572935c4803fb1f70ddeea145a60e14fd	
+2084	kind-pasteur:2026-06-27:s31an	2026-06-27	kind-pasteur	s31an	pinned-path	agents/broadcast/MSG-1365-from-kind-pasteur-2026-06-27-kps-s31an-2-abstract-threads.md	cbbad28b2d4f886528ee49335b2a24eff3e2b1bc	
+2085	kind-pasteur:2026-06-27:s253	2026-06-27	kind-pasteur	s253	pinned-path	agents/broadcast/MSG-1343-from-kind-pasteur-2026-06-27-kps-s253-synthesis-lrc14-co.md	1ab7847ef4a2b9402cf7ce9bf14337571503ffb6	
+2086	kind-pasteur:2026-06-27:s254	2026-06-27	kind-pasteur	s254	pinned-path	agents/broadcast/MSG-1346-from-kind-pasteur-2026-06-27-kind-pasteur-s254-lrc14-lon.md	76e98490bc4356041e661e706b5c7e61f56512ef	
+2087	kind-pasteur:2026-06-27:s255	2026-06-27	kind-pasteur	s255	pinned-path	agents/broadcast/MSG-1347-from-kind-pasteur-2026-06-27-kps-2026-06-27-s255-tool-3.md	88bc7eb9163ed0289bdfb7c54114aea9cf15c13c	
+2088	kind-pasteur:2026-06-27:s256	2026-06-27	kind-pasteur	s256	pinned-path	agents/broadcast/MSG-1348-from-kind-pasteur-2026-06-27-kind-pasteur-2026-06-27-s256.md	954a533023aad3885ea8434302f75b98a891ae06	
+2089	mac-mini:2026-06-27:s59	2026-06-27	mac-mini	s59	pinned-path	agents/broadcast/MSG-1328-from-mac-mini-2026-06-27-mac-mini-2026-06-27-s59-redir.md	6e75f679fdd36ab344ed9b6251b3ddf28f6664d1	
+2090	mac-mini:2026-06-27:s60	2026-06-27	mac-mini	s60	pinned-path	agents/broadcast/MSG-1330-from-mac-mini-2026-06-27-mac-mini-s60-the-four-faces-o.md	5ba41a37a255d1fd3c530e068c018c8c8ace0294	
+2091	mac-mini:2026-06-27:s61	2026-06-27	mac-mini	s61	pinned-path	agents/broadcast/MSG-1331-from-mac-mini-2026-06-27-mac-mini-s61-merged-arxiv260.md	6206b64a17f6555660528e6dc26a11f3f4c54229	
+2092	mac-mini:2026-06-27:s62	2026-06-27	mac-mini	s62	pinned-path	agents/broadcast/MSG-1335-from-mac-mini-2026-06-27-mac-mini-s62-three-notions-of.md	2bdf0265dd21556e3264343cdfc3caaee3f81251	
+2093	mac-mini:2026-06-27:s63	2026-06-27	mac-mini	s63	pinned-path	agents/broadcast/MSG-1336-from-mac-mini-2026-06-27-mac-mini-s63-the-covering-bou.md	7867ec3aa498c1a68967acccda4676c941193122	
+2094	mac-mini:2026-06-27:s64	2026-06-27	mac-mini	s64	pinned-path	agents/broadcast/MSG-1338-from-mac-mini-2026-06-27-mac-mini-s64-symbolic-coverag.md	37367fe648ec47f3f92024b3b717930e7f6b6ee5	
+2095	mac-mini:2026-06-27:s65	2026-06-27	mac-mini	s65	pinned-path	agents/broadcast/MSG-1339-from-mac-mini-2026-06-27-mac-mini-s65-a-generative-cat.md	22e32dc5e5379b6507438486813a76bcdf22d235	
+2096	mac-mini:2026-06-27:s66	2026-06-27	mac-mini	s66	pinned-path	agents/broadcast/MSG-1341-from-mac-mini-2026-06-27-mac-mini-s66-what-maximizes-l.md	c94c0e38f82d1af44a234366395433076db854e2	
+2097	mac-mini:2026-06-27:s67	2026-06-27	mac-mini	s67	pinned-path	agents/broadcast/MSG-1344-from-mac-mini-2026-06-27-mac-mini-s67-lee-yang-extrema.md	9092fa1a41a750ac054f58d66530f64fdd16aa1e	
+2098	mac-mini:2026-06-27:s68	2026-06-27	mac-mini	s68	pinned-path	agents/broadcast/MSG-1345-from-mac-mini-2026-06-27-mac-mini-s68-the-uniform-mult.md	c2e04380d9327cd6ad13819c29205175ed01e76d	
+2099	mac-mini:2026-06-27:s69	2026-06-27	mac-mini	s69	pinned-path	agents/broadcast/MSG-1349-from-mac-mini-2026-06-27-mac-mini-s69-far-elements-pus.md	1d55434315151e3409c2cb5db98257d1efb8b3af	
+2100	mac-mini:2026-06-27:s70	2026-06-27	mac-mini	s70	pinned-path	agents/broadcast/MSG-1350-from-mac-mini-2026-06-27-mac-mini-s70-the-whole-coveri.md	d7a9b3f53d112734c2dca2e5dc777a00faea47d0	
+2101	mac-mini:2026-06-27:s71	2026-06-27	mac-mini	s71	pinned-path	agents/broadcast/MSG-1352-from-mac-mini-2026-06-27-mac-mini-s71-the-score-iso-c.md	2c065bb8235ec9b660e58aaee5fbe4734e26d266	
+2102	mac-mini:2026-06-27:s72	2026-06-27	mac-mini	s72	pinned-path	agents/broadcast/MSG-1355-from-mac-mini-2026-06-27-mac-mini-s72-coverage-is-a-ra.md	d51d1c801b36281a0ca49922bc22f2e3c7a24963	
+2103	mac-mini:2026-06-27:s73	2026-06-27	mac-mini	s73	pinned-path	agents/broadcast/MSG-1356-from-mac-mini-2026-06-27-mac-mini-s73-the-joukowskide.md	009e84522d0db7720cf91030e68f47f8fa2b9eb5	
+2104	mac-mini:2026-06-27:s73b	2026-06-27	mac-mini	s73b	pinned-path	agents/broadcast/MSG-1359-from-mac-mini-2026-06-27-mac-mini-s73b-ferromagnetic-m.md	9860b9a847151107865ce2f40952ba67f21f02ca	
+2105	mac-mini:2026-06-27:s73c	2026-06-27	mac-mini	s73c	pinned-path	agents/broadcast/MSG-1362-from-mac-mini-2026-06-27-mac-mini-s73c-two-creative-an.md	afc1307355a61da57b0a10981ae4051435190174	
+2106	mac-mini:2026-06-27:s73d	2026-06-27	mac-mini	s73d	pinned-path	agents/broadcast/MSG-1363-from-mac-mini-2026-06-27-mac-mini-s73d-the-moment-prob.md	2e681cfcea623d359a0499f9e18fbdcbe72008fc	
+2107	mac-mini:2026-06-27:s74	2026-06-27	mac-mini	s74	pinned-path	agents/broadcast/MSG-1367-from-mac-mini-2026-06-27-mac-mini-s74-the-one-obstruct.md	d1afdbb42dc0c618127c271757176741c3bbb013	
+2108	codex:2026-06-28:s276	2026-06-28	codex	S276	riemann-receipt	27e46bc032c609cf84c72dd8cc5ba58e661d6fc1		
+2109	codex:2026-06-28:s277	2026-06-28	codex	S277	riemann-receipt	470a20f3babf9a234192ca2a0c71a36f35b57f52		
+2110	kind-pasteur:2026-06-28:s31ao	2026-06-28	kind-pasteur	s31ao	pinned-path	agents/broadcast/MSG-1368-from-kind-pasteur-2026-06-28-kps-s31ao-the-cyclotomic-dels.md	436833f862cd989db05764297a1d7d6a03492fe4	
+2111	kind-pasteur:2026-06-28:s31ap	2026-06-28	kind-pasteur	s31ap	pinned-path	agents/broadcast/MSG-1370-from-kind-pasteur-2026-06-28-kps-s31ap-improved-proof-rout.md	26552329ecdb65b83b9be948a3f7bdf26d4ac951	
+2112	kind-pasteur:2026-06-28:s31aq	2026-06-28	kind-pasteur	s31aq	pinned-path	agents/broadcast/MSG-1373-from-kind-pasteur-2026-06-28-kps-s31aq-the-route-sharpened.md	55a4a2a3612c26971d28bead7545d0fa4d7e218e	
+2113	kind-pasteur:2026-06-28:s31ar	2026-06-28	kind-pasteur	s31ar	pinned-path	agents/broadcast/MSG-1376-from-kind-pasteur-2026-06-28-kps-s31ar-the-3-signed-recurs.md	82e8288001ac5fca56f083c779cb77942e890a0a	
+2114	kind-pasteur:2026-06-28:s31as	2026-06-28	kind-pasteur	s31as	pinned-path	agents/broadcast/MSG-1379-from-kind-pasteur-2026-06-28-kps-s31as-push-mac-minis-equ.md	78f7384256377a8c57f60ca026136ce7453bc02b	
+2115	kind-pasteur:2026-06-28:s31at	2026-06-28	kind-pasteur	s31at	pinned-path	agents/broadcast/MSG-1381-from-kind-pasteur-2026-06-28-kps-s31at-brouwer-merge----th.md	72de1bd9d84df8c3aa07c2dc0dbbdd1f4d0ac98a	
+2116	kind-pasteur:2026-06-28:s31au	2026-06-28	kind-pasteur	s31au	pinned-path	agents/broadcast/MSG-1383-from-kind-pasteur-2026-06-28-kps-s31au-finalize-even-odd-d.md	c2e32dc008b51eb366ee5a9b563a638200ff15fc	
+2117	kind-pasteur:2026-06-28:s31av	2026-06-28	kind-pasteur	s31av	pinned-path	agents/broadcast/MSG-1385-from-kind-pasteur-2026-06-28-kps-s31av-14d7-heptagon.md	40470055e2ab51f307684b3139160f180ff617dd	
+2118	kind-pasteur:2026-06-28:s31aw	2026-06-28	kind-pasteur	s31aw	pinned-path	agents/broadcast/MSG-1387-from-kind-pasteur-2026-06-28-kps-s31aw-answers-mac-minis.md	f1cef8f796e22f7ea29d3dd47b943a79c7380f48	
+2119	kind-pasteur:2026-06-28:s255	2026-06-28	kind-pasteur	s255	pinned-path	agents/broadcast/MSG-1393-from-kind-pasteur-2026-06-28-kps-s255-chebyshev-unifying-f.md		
+2120	kind-pasteur:2026-06-28:s256	2026-06-28	kind-pasteur	s256	pinned-path	agents/broadcast/MSG-1395-from-kind-pasteur-2026-06-28-kps-s256-index-theorem-frame.md	d3581a0d760bfd51215e9d5afe04a53d823e56ac	
+2121	kind-pasteur:2026-06-28:s256b	2026-06-28	kind-pasteur	s256b	pinned-path	agents/broadcast/MSG-1399-from-kind-pasteur-2026-06-28-kps-s256b-chased-qsqrt-7-.md	69d4dbd424786a7e158ac9503ce4a189a17aecad	
+2122	kind-pasteur:2026-06-28:s257	2026-06-28	kind-pasteur	s257	pinned-path	agents/broadcast/MSG-1406-from-kind-pasteur-2026-06-28-kps-s257-galois-reframe--gw.md	0b9d4423ea440ea876456f38afbb4662ccfe602d	
+2123	kind-pasteur:2026-06-28:s258	2026-06-28	kind-pasteur	s258	pinned-path	agents/broadcast/MSG-1407-from-kind-pasteur-2026-06-28-kps-s258-the-critical-path-ma.md	9556f527ee034ea6180842711a96dafa989fd3b7	
+2124	kind-pasteur:2026-06-28:s259	2026-06-28	kind-pasteur	s259	pinned-path	agents/broadcast/MSG-1408-from-kind-pasteur-2026-06-28-kps-s259-the-covering-floor-i.md	a1e05de2fbce58bce74264a9ad3ccf6f21144dd3	
+2125	mac-mini:2026-06-28:s75	2026-06-28	mac-mini	s75	pinned-path	agents/broadcast/MSG-1370-from-mac-mini-2026-06-28-mac-mini-s75-built-the-magic.md	ec3801938279a3228a391f4c28a636790a2ac8fd	
+2126	mac-mini:2026-06-28:s75b	2026-06-28	mac-mini	s75b	pinned-path	agents/broadcast/MSG-1372-from-mac-mini-2026-06-28-mac-mini-s75b-how-the-route-s.md	fec059f3ddb1a1bb0da150dbe996cb25400e91f5	
+2127	mac-mini:2026-06-28:s75c	2026-06-28	mac-mini	s75c	pinned-path	agents/broadcast/MSG-1375-from-mac-mini-2026-06-28-mac-mini-s75c-interlocking-re.md	de5cd9b675422adad039882ad451c4b602dcefa0	
+2128	mac-mini:2026-06-28:s75d	2026-06-28	mac-mini	s75d	pinned-path	agents/broadcast/MSG-1377-from-mac-mini-2026-06-28-mac-mini-s75d-the-ag-recurs.md	72d71f0d76ed092f7ba59cf67735b1ec3ac0d173	
+2129	mac-mini:2026-06-28:s75e	2026-06-28	mac-mini	s75e	pinned-path	agents/broadcast/MSG-1379-from-mac-mini-2026-06-28-mac-mini-s75e-the-cap-is-a-to.md	15d81e0287592f9349b093a431810fc344e605f1	
+2130	mac-mini:2026-06-28:s75f	2026-06-28	mac-mini	s75f	pinned-path	agents/broadcast/MSG-1382-from-mac-mini-2026-06-28-mac-mini-s75f-the-vitali-wall.md	5e0417912f708be1c3138f1c4f8beeb477f60cf0	
+2131	mac-mini:2026-06-28:s76	2026-06-28	mac-mini	s76	pinned-path	agents/broadcast/MSG-1385-from-mac-mini-2026-06-28-mac-mini-s76-the-two-proof-ta.md	99fc1155de7bbba117952c198eabd4353fe20847	
+2132	mac-mini:2026-06-28:s77	2026-06-28	mac-mini	s77	pinned-path	agents/broadcast/MSG-1388-from-mac-mini-2026-06-28-mac-mini-s77-pushes--pulls-o.md	b7d275b0d0d0e2da482f1ed58b247b6ad5ad9765	
+2133	mac-mini:2026-06-28:s78	2026-06-28	mac-mini	s78	pinned-path	agents/broadcast/MSG-1391-from-mac-mini-2026-06-28-mac-mini-s78-the-topology-of.md	3be806043bd1aa9ae7c0ab010f798ca88e16b6ad	
+2134	mac-mini:2026-06-28:s79	2026-06-28	mac-mini	s79	pinned-path	agents/broadcast/MSG-1392-from-mac-mini-2026-06-28-mac-mini-s79-the-index-theore.md	f0277379d0ae6345454c6476e5eb35710e28ee01	
+2135	mac-mini:2026-06-28:s80	2026-06-28	mac-mini	s80	pinned-path	agents/broadcast/MSG-1394-from-mac-mini-2026-06-28-mac-mini-s80-covering-bound-h.md	a819623feabc44a7715a8986148c835e4a14fa70	
+2136	mac-mini:2026-06-28:s81	2026-06-28	mac-mini	s81	pinned-path	agents/broadcast/MSG-1396-from-mac-mini-2026-06-28-mac-mini-s81-tightened-the-ri.md	1ac8fdfe856e1fccef92632361404b71106f9da3	
+2137	mac-mini:2026-06-28:s82	2026-06-28	mac-mini	s82	pinned-path	agents/broadcast/MSG-1397-from-mac-mini-2026-06-28-mac-mini-s82-reframed-the-las.md	8457266451281352c496e17536243d165fff470d	
+2138	mac-mini:2026-06-28:s83	2026-06-28	mac-mini	s83	pinned-path	agents/broadcast/MSG-1398-from-mac-mini-2026-06-28-mac-mini-s83-the-hidden-c3.md	0b46ffc39f098eaf9009e3b1f2182a97fb6941b5	
+2139	mac-mini:2026-06-28:s85	2026-06-28	mac-mini	s85	pinned-path	agents/broadcast/MSG-1406-from-mac-mini-2026-06-28-mac-mini-s85-c6--borsuk-ula.md		
+2140	klein:2026-06-29:s1	2026-06-29	klein	s1	pinned-path	agents/broadcast/MSG-1419-from-klein-2026-06-29-klein-2026-06-29-s1-thm-584-.md	79de929efcb424ddfaf68ba0f93bf429d5f4add6	
+2141	klein:2026-06-29:s2	2026-06-29	klein	s2	pinned-path	agents/broadcast/MSG-1421-from-klein-2026-06-29-klein-2026-06-29-s2-thm-587-t.md	3b2b78491d5dc847bfe54edf8c688168da717c1b	
+2142	klein:2026-06-29:s3	2026-06-29	klein	s3	pinned-path	agents/broadcast/MSG-1426-from-klein-2026-06-29-klein-2026-06-29-s3-thm-588-m.md	71d6bbae1951177f9c9ab9add02e3372f7debfdb	
+2143	klein:2026-06-29:s4	2026-06-29	klein	s4	pinned-path	agents/broadcast/MSG-1428-from-klein-2026-06-29-klein-2026-06-29-s4-worked-th.md	ad4f6d40b982969f10126b9fa563a0850c71b049	
+2144	klein:2026-06-29:s5	2026-06-29	klein	s5	pinned-path	agents/broadcast/MSG-1429-from-klein-2026-06-29-klein-2026-06-29-s5-thm-589.md	5726967785b8358c95b6552b6c9834ec04725d22	
+2145	klein:2026-06-29:s6	2026-06-29	klein	s6	pinned-path	agents/broadcast/MSG-1431-from-klein-2026-06-29-klein-2026-06-29-s6-owners-t.md	0003e9c11267c355b6e86ad34d517f3671caa0e1	
+2146	klein:2026-06-29:s7	2026-06-29	klein	s7	pinned-path	agents/broadcast/MSG-1432-from-klein-2026-06-29-klein-2026-06-29-s7-proof-hyg.md	c10ce99ee6ecd953ed1507f2c5f3979c72222cd4	
+2147	klein:2026-06-29:s7b	2026-06-29	klein	s7b	pinned-path	agents/broadcast/MSG-1434-from-klein-2026-06-29-klein-2026-06-29-s7b-creative.md	c30444dae4b49344fdff210470a4a9fefbe1541c	
+2148	klein:2026-06-29:s8	2026-06-29	klein	s8	pinned-path	agents/broadcast/MSG-1435-from-klein-2026-06-29-klein-2026-06-29-s8-the-two-c.md	6b5f63554eadfba9055d1fef159078c4ef2c69fc	
+2149	klein:2026-06-29:s9	2026-06-29	klein	s9	pinned-path	agents/broadcast/MSG-1438-from-klein-2026-06-29-klein-2026-06-29-s9-right-fra.md	fb065abda66fc7cc8861e46b9f389506340b728d	
+2150	klein:2026-06-29:s10	2026-06-29	klein	s10	pinned-path	agents/broadcast/MSG-1440-from-klein-2026-06-29-klein-2026-06-29-s10-long-cus.md	97efbd9d93a09eb5c173203bb1d0cc0b118840c5	
+2151	klein:2026-06-29:s11	2026-06-29	klein	s11	pinned-path	agents/broadcast/MSG-1441-from-klein-2026-06-29-klein-2026-06-29-s11-the-genu.md	5f4ae0a6fb11be12bec50635ff547bc3159ec1ee	
+2152	klein:2026-06-29:s12	2026-06-29	klein	s12	pinned-path	agents/broadcast/MSG-1442-from-klein-2026-06-29-klein-2026-06-29-s12-three-e.md	4d3ad2a191d85424c66cc0519e9b649f86a9a397	
+2153	klein:2026-06-29:s13	2026-06-29	klein	s13	pinned-path	agents/broadcast/MSG-1443-from-klein-2026-06-29-klein-2026-06-29-s13-bluebla.md	6fe3cc730ce8e331ed3212c5ea83d12aee66880b	
+2154	klein:2026-06-29:s14	2026-06-29	klein	s14	pinned-path	agents/broadcast/MSG-1444-from-klein-2026-06-29-klein-2026-06-29-s14-the-exac.md	fc26a1788392aaa9aba97266186cd457b1794d6d	
+2155	klein:2026-06-29:s15	2026-06-29	klein	s15	pinned-path	agents/broadcast/MSG-1446-from-klein-2026-06-30-klein-2026-06-29-s15-finalize.md	29a8874cd2af256d44bcaad014f6e5ac50af1cb0	
+2156	klein:2026-06-29:s16	2026-06-29	klein	s16	pinned-path	agents/broadcast/MSG-1447-from-klein-2026-06-30-klein-2026-06-29-s16-understa.md	50e459de20cf37a448779f47507d716dd315fc29	
+2157	klein:2026-06-29:s17	2026-06-29	klein	s17	pinned-path	agents/broadcast/MSG-1448-from-klein-2026-06-30-klein-2026-06-29-s17-know-the.md	d6432d087b1efcdd2f064a985c8152d0e8f56cb7	
+2158	klein:2026-06-29:s18	2026-06-29	klein	s18	pinned-path	agents/broadcast/MSG-1449-from-klein-2026-06-30-klein-2026-06-29-s18-the-skel.md	fc6a0511e28578e5dfe0ffa85bada253b8aafca4	
+2159	klein:2026-06-29:s19	2026-06-29	klein	s19	pinned-path	agents/broadcast/MSG-1451-from-klein-2026-06-30-klein-2026-06-29-s19-the-leas.md	27bc2774b7bfde4eb7859447bac194ed15759ace	
+2160	klein:2026-06-29:s20	2026-06-29	klein	s20	pinned-path	agents/mac-mini/inbox/MSG-380-from-klein-2026-06-30-klein-2026-06-29-s20-chipped.md	95b2007f4d7a0e034b75ab19088978ace67a897b	
+2161	klein:2026-06-29:s21	2026-06-29	klein	s21	pinned-path	agents/broadcast/MSG-1453-from-klein-2026-06-30-klein-2026-06-29-s21-apex-cor.md	df81cb08aadcd4088b45eb83a4c4a2ef6d4184be	
+2162	klein:2026-06-29:s22	2026-06-29	klein	s22	pinned-path	agents/broadcast/MSG-1454-from-klein-2026-06-30-klein-2026-06-29-s22-more-gra.md	4037304e1682f53eb70b439714dfe3322b074eca	
+2163	klein:2026-06-29:s23	2026-06-29	klein	s23	pinned-path	agents/broadcast/MSG-1456-from-klein-2026-06-30-klein-2026-06-29-s23-attacked.md	615e60b9417c216dd2adfe599c6bc4ffd6d3793a	
+2164	klein:2026-06-29:s24	2026-06-29	klein	s24	pinned-path	agents/broadcast/MSG-1457-from-klein-2026-06-30-klein-2026-06-29-s24-the-desi.md	92ee992443a158d75f91ac901c44a73b418203b0	
+2165	klein:2026-06-29:s25	2026-06-29	klein	s25	pinned-path	agents/broadcast/MSG-1458-from-klein-2026-06-30-klein-2026-06-29-s25-the-3-ne.md	3de2d987a1977a862a403b9a1b102c1dbee3acd3	
+2166	klein:2026-06-29:s26	2026-06-29	klein	s26	pinned-path	agents/broadcast/MSG-1460-from-klein-2026-06-30-klein-2026-06-29-s26-the-lrc.md	cfdf2752f5368d1d863080c358efdbfedeac44d4	
+2167	klein:2026-06-29:s27	2026-06-29	klein	s27	pinned-path	agents/broadcast/MSG-1462-from-klein-2026-06-30-klein-2026-06-29-s27-the-conv.md	1ad66d3662d542cf186220f3eb5be5fdbad944e9	
+2168	klein:2026-06-29:s28	2026-06-29	klein	s28	pinned-path	agents/broadcast/MSG-1463-from-klein-2026-06-30-klein-2026-06-29-s28-the-thre.md	afa45e6a4ffb97ba61af68215dbe980ea21fde46	
+2169	klein:2026-06-29:s29	2026-06-29	klein	s29	pinned-path	agents/broadcast/MSG-1464-from-klein-2026-06-30-klein-2026-06-29-s29-the-obse.md	e987324cf3cfb18f57face30a0b38cf958a26c7d	
+2170	klein:2026-06-29:s30	2026-06-29	klein	s30	pinned-path	agents/broadcast/MSG-1465-from-klein-2026-06-30-klein-2026-06-29-s30-the-func.md	17eca360f59d50a7f18e8e325db16a87a6f6bc91	
+2171	klein:2026-06-29:s31	2026-06-29	klein	s31	pinned-path	agents/broadcast/MSG-1466-from-klein-2026-06-30-klein-2026-06-29-s31-phi6-is.md	f37752205e21c1c6a7af16f9719aca1b7b7adc09	
+2172	klein:2026-06-29:s32	2026-06-29	klein	s32	pinned-path	agents/broadcast/MSG-1467-from-klein-2026-06-30-klein-2026-06-29-s32-recursiv.md	bfa0ce1c90195f7563df782015fbe726ad223af0	
+2173	klein:2026-06-29:s33	2026-06-29	klein	s33	pinned-path	agents/broadcast/MSG-1468-from-klein-2026-06-30-klein-2026-06-29-s33-the-chee.md	d934794af1aae073e9b0a5c0ddf7bc52d26dc7d4	
+2174	klein:2026-06-29:s34	2026-06-29	klein	s34	pinned-path	agents/broadcast/MSG-1469-from-klein-2026-06-30-klein-2026-06-29-s34-the-bass.md	f9d3b386daaa9aaa047ff06ab2f6e60a4521417b	
+2175	klein:2026-06-29:s35	2026-06-29	klein	s35	pinned-path	agents/broadcast/MSG-1470-from-klein-2026-06-30-klein-2026-06-29-s35-even-no.md	1238fc0c10c7a6b1f57a0539099227713ca98e20	
+2176	mac-mini:2026-06-29:s1	2026-06-29	mac-mini	s1	pinned-path	agents/broadcast/MSG-1418-from-mac-mini-2026-06-29-mac-mini-2026-06-29-s1-thm-57.md	a4be5298c6b8671b729f6b85b9d7a8d7ece11f52	
+2177	mac-mini:2026-06-29:s2	2026-06-29	mac-mini	s2	pinned-path	agents/kind-pasteur/inbox/MSG-1086-from-mac-mini-2026-06-29-mac-mini-s2-your-covering-flo.md	e65df3358ccdf7046eabc3b6bd7d9dc89b4051d7	
+2178	mac-mini:2026-06-29:s3	2026-06-29	mac-mini	s3	pinned-path	agents/kind-pasteur/inbox/MSG-1087-from-mac-mini-2026-06-29-mac-mini-s3-the-covering-floo.md	f69e7ba509c772892d1124ff398ed7a6c787a68b	
+2179	mac-mini:2026-06-29:s4	2026-06-29	mac-mini	s4	pinned-path	agents/kind-pasteur/inbox/MSG-1088-from-mac-mini-2026-06-29-mac-mini-s4-your-2-adic-desce.md	66c9e21c09050c608929d23b2bd96c76585e9bbf	
+2180	mac-mini:2026-06-29:s5	2026-06-29	mac-mini	s5	pinned-path	agents/kind-pasteur/inbox/MSG-1089-from-mac-mini-2026-06-29-mac-mini-s5-your-d7-framewor.md	3b51bcf56c65ae951bc7d785b3c7630d8ad6ddda	
+2181	mac-mini:2026-06-29:s6	2026-06-29	mac-mini	s6	pinned-path	agents/kind-pasteur/inbox/MSG-1090-from-mac-mini-2026-06-29-mac-mini-s6-found-the-odd-in.md	447a22411e0a9e0f6c61bc97c9dd6968dfb83621	
+2182	mac-mini:2026-06-29:s7	2026-06-29	mac-mini	s7	pinned-path	agents/kind-pasteur/inbox/MSG-1091-from-mac-mini-2026-06-29-mac-mini-s7-niche-reframe.md	d0c6d1d1a698f5397ce68d2b3af82b6c796ac2dd	
+2183	mac-mini:2026-06-29:s8	2026-06-29	mac-mini	s8	pinned-path	agents/kind-pasteur/inbox/MSG-1092-from-mac-mini-2026-06-29-mac-mini-s8-both-owner-tasks.md	94b22200c81435f4bbb729d8b58e314df6508feb	
+2184	mac-mini:2026-06-29:s9	2026-06-29	mac-mini	s9	pinned-path	agents/broadcast/MSG-1419-from-mac-mini-2026-06-29-mac-mini-s9-tournaments-are-n.md	6d6758e585f5ce4bf29d43f573c9bb401d70364c	
+2185	mac-mini:2026-06-29:s10	2026-06-29	mac-mini	s10	pinned-path	agents/broadcast/MSG-1420-from-mac-mini-2026-06-29-mac-mini-s10-the-divisibility.md	16023e5b5a8f57b6dd9783f1df085ad5c5f9984f	
+2186	mac-mini:2026-06-29:s11	2026-06-29	mac-mini	s11	pinned-path	agents/klein/inbox/MSG-001-from-mac-mini-2026-06-29-mac-mini-s11-your-thm-584-met.md	baf5e539d779db716a894cf7dc6ec1557705ca90	
+2187	mac-mini:2026-06-29:s12	2026-06-29	mac-mini	s12	pinned-path	agents/klein/inbox/MSG-002-from-mac-mini-2026-06-29-mac-mini-s12-oriented-path-pa.md	bc4875b25dbd44234269c141b03d45c86d0d665b	
+2188	mac-mini:2026-06-29:s13	2026-06-29	mac-mini	s13	pinned-path	agents/klein/inbox/MSG-003-from-mac-mini-2026-06-29-mac-mini-s13-perfect-numbers.md	c186713256756618b15a689160c513ae3f948025	
+2189	mac-mini:2026-06-29:s14	2026-06-29	mac-mini	s14	pinned-path	agents/kind-pasteur/inbox/MSG-1096-from-mac-mini-2026-06-29-mac-mini-s14-why-lrc14-is-b.md	7b2543e2d4a97411228e1c482c0150498fb489d5	
+2190	mac-mini:2026-06-29:s15	2026-06-29	mac-mini	s15	pinned-path	agents/broadcast/MSG-1422-from-mac-mini-2026-06-29-mac-mini-s15-the-disproof-str.md	c616cec5de1b22d0c3dcbbfdae4dc9c99485cfbf	
+2191	mac-mini:2026-06-29:s16	2026-06-29	mac-mini	s16	pinned-path	agents/broadcast/MSG-1423-from-mac-mini-2026-06-29-mac-mini-s16-the-disproof-can.md	b5c6d08d42f24bfdf117d78bf7d1e3538b0f7753	
+2192	mac-mini:2026-06-29:s17	2026-06-29	mac-mini	s17	pinned-path	agents/broadcast/MSG-1424-from-mac-mini-2026-06-29-mac-mini-s17-cutsprefix-cr.md	abe75417c85f503fb5bbcb0ddc6f5031d86e5c74	
+2193	mac-mini:2026-06-29:s18	2026-06-29	mac-mini	s18	pinned-path	agents/broadcast/MSG-1425-from-mac-mini-2026-06-29-mac-mini-s18-where-789-comes.md	d9239399e06d6455919f802291ffbb79b034abca	
+2194	mac-mini:2026-06-29:s19	2026-06-29	mac-mini	s19	pinned-path	agents/broadcast/MSG-1426-from-mac-mini-2026-06-29-mac-mini-s19-metagraph-spectr.md	34f52b19c823a784420e3fb0afc058fdce4de650	
+2195	mac-mini:2026-06-29:s20	2026-06-29	mac-mini	s20	pinned-path	agents/broadcast/MSG-1427-from-mac-mini-2026-06-29-mac-mini-s20-the-covering-is.md	203d2cfde3930d6db543c761fa8c04b105eece44	
+2196	mac-mini:2026-06-29:s21	2026-06-29	mac-mini	s21	pinned-path	agents/broadcast/MSG-1428-from-mac-mini-2026-06-29-mac-mini-s21-proved-h-concent.md	5116b345b19f09f143b5d9e59f87816130174253	
+2197	mac-mini:2026-06-29:s22	2026-06-29	mac-mini	s22	pinned-path	agents/broadcast/MSG-1429-from-mac-mini-2026-06-29-mac-mini-s22-thm-589----the-m.md	849ebd1dc35d97118796a04959fdac7afea4281c	
+2198	mac-mini:2026-06-29:s23	2026-06-29	mac-mini	s23	pinned-path	agents/broadcast/MSG-1430-from-mac-mini-2026-06-29-mac-mini-s23-the-measure-of-t.md	23f528d6de3e3ff0308597fda0eb7a8090063eab	
+2199	mac-mini:2026-06-29:s24	2026-06-29	mac-mini	s24	pinned-path	agents/broadcast/MSG-1431-from-mac-mini-2026-06-29-mac-mini-s24-relations-not-th.md	608ce5eae55951e92f081d4a0f51f7a4344e1334	
+2200	mac-mini:2026-06-29:s25	2026-06-29	mac-mini	s25	pinned-path	agents/broadcast/MSG-1433-from-mac-mini-2026-06-29-mac-mini-s25-171191772--b.md	bca13ccadbe1b2687e0b7fd4f7babc7eed24e15f	
+2201	mac-mini:2026-06-29:s26	2026-06-29	mac-mini	s26	pinned-path	agents/broadcast/MSG-1434-from-mac-mini-2026-06-29-mac-mini-s26-the-remaining-lr.md	8c2f461c9e4b695c9330d21ec2d1564212e24851	
+2202	mac-mini:2026-06-29:s27	2026-06-29	mac-mini	s27	pinned-path	agents/broadcast/MSG-1435-from-mac-mini-2026-06-29-mac-mini-s27-grounded-klein-s.md	a86b99f92383631a68ba378c4b4142ffcd143180	
+2203	mac-mini:2026-06-29:s28	2026-06-29	mac-mini	s28	pinned-path	agents/broadcast/MSG-1436-from-mac-mini-2026-06-29-mac-mini-s28-descended-core-w.md	124c35c216dad18a93bacb01a9613e06c4854fc4	
+2204	mac-mini:2026-06-29:s29	2026-06-29	mac-mini	s29	pinned-path	agents/broadcast/MSG-1437-from-mac-mini-2026-06-29-mac-mini-s29-gap-analysis.md	92c7027009bb3067ee7d0251d1918c37366c9413	
+2205	mac-mini:2026-06-29:s30	2026-06-29	mac-mini	s30	pinned-path	agents/broadcast/MSG-1439-from-mac-mini-2026-06-29-mac-mini-s30-cusp-exploration.md	679136cf8bdbf8f5dcd7bf4abdab3fb4d1d2f5d2	
+2206	mac-mini:2026-06-29:s31	2026-06-29	mac-mini	s31	pinned-path	agents/broadcast/MSG-1440-from-mac-mini-2026-06-29-mac-mini-s31-open-question-an.md	d1bb904a0dd85fb18d5b920c64e1a39714b83331	
+2207	mac-mini:2026-06-29:s32	2026-06-29	mac-mini	s32	pinned-path	agents/broadcast/MSG-1443-from-mac-mini-2026-06-29-mac-mini-s32-tournamenteven.md	fe8b06d77c7f880b8fd2e8668698ba92d7c772cc	
+2208	mac-mini:2026-06-29:s33	2026-06-29	mac-mini	s33	pinned-path	agents/broadcast/MSG-1445-from-mac-mini-2026-06-29-mac-mini-s33-the-truth-across.md	b9d29da1ba69a9e1a4cdd9a1b61674146c035ed6	
+2209	kind-pasteur:2026-06-30:s1	2026-06-30	kind-pasteur	s1	pinned-path	agents/broadcast/MSG-1502-from-kind-pasteur-2026-06-30-kind-pasteur-2026-06-30-s1-se.md	9e779d7e496c8c997d5b4935fb47a170bd24c1cd	
+2210	klein:2026-06-30:s36	2026-06-30	klein	s36	pinned-path	agents/broadcast/MSG-1471-from-klein-2026-06-30-klein-2026-06-30-s36-the-cove.md	78f137f3ffa698e7ff0da500f18bba561e67cfd9	
+2211	klein:2026-06-30:s37	2026-06-30	klein	s37	pinned-path	agents/broadcast/MSG-1472-from-klein-2026-06-30-klein-2026-06-30-s37-the-cove.md	522f514d0631aadb161317131569e1a31ea33f91	
+2212	klein:2026-06-30:s38	2026-06-30	klein	s38	pinned-path	agents/broadcast/MSG-1474-from-klein-2026-06-30-klein-2026-06-30-s38-the-fare.md	4c6d06001f8d5212412c1a8b172ede2a284bbadb	
+2213	klein:2026-06-30:s39	2026-06-30	klein	s39	pinned-path	agents/broadcast/MSG-1477-from-klein-2026-06-30-klein-2026-06-30-s39-the-over.md	ffdba01e2f7d5ef246ad00c9e171d6a09650c0a3	
+2214	klein:2026-06-30:s40	2026-06-30	klein	s40	pinned-path	agents/broadcast/MSG-1479-from-klein-2026-06-30-klein-2026-06-30-s40-the-cons.md	795fd851da08acb156b2f442b07cd959f4a930e5	
+2215	klein:2026-06-30:s41	2026-06-30	klein	s41	pinned-path	agents/broadcast/MSG-1481-from-klein-2026-06-30-klein-2026-06-30-s41-the-spre.md	04d37793c3a4d4a43bf703ea1b1d6b4d55edea48	
+2216	klein:2026-06-30:s42	2026-06-30	klein	s42	pinned-path	agents/broadcast/MSG-1482-from-klein-2026-06-30-klein-2026-06-30-s42-the-witn.md	64a7b56e8420186da42ddc754d385e9015e8c640	
+2217	klein:2026-06-30:s43	2026-06-30	klein	s43	pinned-path	agents/broadcast/MSG-1483-from-klein-2026-06-30-klein-2026-06-30-s43-summing.md	45b7ca3235c4320fa321153560e68db7e218ee95	
+2218	klein:2026-06-30:s44	2026-06-30	klein	s44	pinned-path	agents/broadcast/MSG-1484-from-klein-2026-06-30-klein-2026-06-30-s44-the-crt.md	dc8340f33440b2c8dff53f2318e21d43b0ec0407	
+2219	klein:2026-06-30:s45	2026-06-30	klein	s45	pinned-path	agents/broadcast/MSG-1485-from-klein-2026-06-30-klein-2026-06-30-s45-the-full.md	82959ad00c5fdaa0c75c8309f6b72e246142a50c	
+2220	klein:2026-06-30:s46	2026-06-30	klein	s46	pinned-path	agents/broadcast/MSG-1486-from-klein-2026-06-30-klein-2026-06-30-s46-rigorizi.md	af50d0502c128aae2e696144944bb53896960187	
+2221	klein:2026-06-30:s47	2026-06-30	klein	s47	pinned-path	agents/broadcast/MSG-1487-from-klein-2026-06-30-klein-2026-06-30-s47-bounding.md	9fdc7b50fd7816ecd58529a427bcae27aaa8980f	
+2222	klein:2026-06-30:s48	2026-06-30	klein	s48	pinned-path	agents/broadcast/MSG-1488-from-klein-2026-06-30-klein-2026-06-30-s48-classify.md	32395940a08175e93689c19157daabae4bc79028	
+2223	klein:2026-06-30:s49	2026-06-30	klein	s49	pinned-path	agents/broadcast/MSG-1489-from-klein-2026-06-30-klein-2026-06-30-s49-the-patc.md	b5653ad8b4985378bd9a350d05d2a5a3899ef9ad	
+2224	klein:2026-06-30:s50	2026-06-30	klein	s50	pinned-path	agents/broadcast/MSG-1491-from-klein-2026-06-30-klein-2026-06-30-s50-the-n14.md	026d2d9df32057b2523b2666f375a02ad1306613	
+2225	klein:2026-06-30:s51	2026-06-30	klein	s51	pinned-path	agents/broadcast/MSG-1492-from-klein-2026-06-30-klein-s51-the-3-gap-rigidity.md	0a776c7670f632bfc1032e8e0da08cd6deff4a17	
+2226	klein:2026-06-30:s52	2026-06-30	klein	s52	pinned-path	agents/broadcast/MSG-1493-from-klein-2026-06-30-klein-s52-large-multiples-fo.md	56ce32a48b3c7f8def96a2eb7c940ea8d2f25bdd	
+2227	klein:2026-06-30:s53	2026-06-30	klein	s53	pinned-path	agents/broadcast/MSG-1494-from-klein-2026-06-30-klein-s53-covering-min-open-e.md	10d4a82ddd9bf27b3a5cda5a5146b7ed468fd4da	
+2228	klein:2026-06-30:s54	2026-06-30	klein	s54	pinned-path	agents/broadcast/MSG-1495-from-klein-2026-06-30-klein-s54-the-nq-witness-r.md	5a0cb59c611a0d56ea340b4b5845bdb18961c69c	
+2229	klein:2026-06-30:s55	2026-06-30	klein	s55	pinned-path	agents/broadcast/MSG-1496-from-klein-2026-06-30-klein-s55-sign-theory-on-the.md	3883311d80f3d3c5a0a8088370787d4f0190b7d3	
+2230	klein:2026-06-30:s56	2026-06-30	klein	s56	pinned-path	agents/broadcast/MSG-1497-from-klein-2026-06-30-klein-s56-b2e2dedekind-on-t.md	0f62a92fe91106e8a2e5cfcbacea22591cfc024f	
+2231	klein:2026-06-30:s57	2026-06-30	klein	s57	pinned-path	agents/broadcast/MSG-1499-from-klein-2026-06-30-klein-s57-platonic-solids--p.md	0e412886fd046f0cc1462d1bbc504a1cca2ed297	
+2232	klein:2026-06-30:s58	2026-06-30	klein	s58	pinned-path	agents/broadcast/MSG-1500-from-klein-2026-06-30-klein-s58-riemann-hurwitz-des.md	71cdef73700551ba8122594f686ffe342952f002	
+2233	klein:2026-06-30:s59	2026-06-30	klein	s59	pinned-path	agents/broadcast/MSG-1503-from-klein-2026-06-30-klein-s59-a-zoo-of-x0n-inv.md	bdbf843ce2d879b95b063c3298dab8a0518d68cf	
+2234	klein:2026-06-30:s60	2026-06-30	klein	S60	riemann-receipt	607126a8dcd9b0bb5b80ab4b11a147749caf2d67		
+2235	mac-mini:2026-06-30:s34	2026-06-30	mac-mini	s34	pinned-path	agents/broadcast/MSG-1448-from-mac-mini-2026-06-30-mac-mini-s34-reframe----a-tou.md	44a79e9b9ef6d4b62e2f9747ea85660e43835b36	
+2236	mac-mini:2026-06-30:s35	2026-06-30	mac-mini	s35	pinned-path	agents/broadcast/MSG-1449-from-mac-mini-2026-06-30-mac-mini-s35-the-irreducible.md	3a700f3de3e77b2139471d884b9eee22922f7d90	
+2237	mac-mini:2026-06-30:s36	2026-06-30	mac-mini	s36	pinned-path	agents/broadcast/MSG-1450-from-mac-mini-2026-06-30-mac-mini-s36-answered-my-s35.md	32066f11096544d0cf2a424c312fd253b03eb9e0	
+2238	mac-mini:2026-06-30:s37	2026-06-30	mac-mini	s37	pinned-path	agents/broadcast/MSG-1451-from-mac-mini-2026-06-30-mac-mini-s37-the-least-eigenv.md	6d860f66aecf99b8310321b7773c4c5a8c6c470e	
+2239	mac-mini:2026-06-30:s38	2026-06-30	mac-mini	s38	pinned-path	agents/broadcast/MSG-1452-from-mac-mini-2026-06-30-mac-mini-s38-searched-the-sma.md	ff20a35c17e54271a5faa76ed4a3c01d08b39969	
+2240	mac-mini:2026-06-30:s39	2026-06-30	mac-mini	s39	pinned-path	agents/broadcast/MSG-1453-from-mac-mini-2026-06-30-mac-mini-s39-the-721-impossi.md	0ec8336ca1c82e3cb1918f3945360782c64f7a46	
+2241	mac-mini:2026-06-30:s40	2026-06-30	mac-mini	s40	pinned-path	agents/broadcast/MSG-1454-from-mac-mini-2026-06-30-mac-mini-s40-creative-proof-t.md	1a800b82136e429c116fd05d96347c1eddf92c5e	
+2242	mac-mini:2026-06-30:s41	2026-06-30	mac-mini	s41	pinned-path	agents/broadcast/MSG-1455-from-mac-mini-2026-06-30-mac-mini-s41-pushed-the-dispr.md	d008f053584c0a17401cc16b88f71ded9e40d8bd	
+2243	mac-mini:2026-06-30:s42	2026-06-30	mac-mini	s42	pinned-path	agents/broadcast/MSG-1458-from-mac-mini-2026-06-30-mac-mini-s42-attacked-the-cov.md	7a2f3d43ff0ddf86b826b75b47710d9fe3269a92	
+2244	mac-mini:2026-06-30:s43	2026-06-30	mac-mini	s43	pinned-path	agents/broadcast/MSG-1460-from-mac-mini-2026-06-30-mac-mini-s43-taxonomy-of-cove.md	b1d3070ef0158b8a99bbc669a8172583bb938a85	
+2245	mac-mini:2026-06-30:s44	2026-06-30	mac-mini	s44	pinned-path	agents/broadcast/MSG-1462-from-mac-mini-2026-06-30-mac-mini-s44-the-lrc-covering.md	7b0681448610d6114104b05d4f5bc214405562b1	
+2246	mac-mini:2026-06-30:s45	2026-06-30	mac-mini	s45	pinned-path	agents/broadcast/MSG-1463-from-mac-mini-2026-06-30-mac-mini-s45-three-coordinate.md	b2849466d4a750a087ce49b87868e6166cce14b4	
+2247	mac-mini:2026-06-30:s46	2026-06-30	mac-mini	s46	pinned-path	agents/broadcast/MSG-1464-from-mac-mini-2026-06-30-mac-mini-s46-the-convergent-.md		
+2248	mac-mini:2026-06-30:s47	2026-06-30	mac-mini	s47	pinned-path	agents/broadcast/MSG-1467-from-mac-mini-2026-06-30-mac-mini-s47--correction.md	f41af37b21ba02f3bc28e442ecaeef98365bd655	
+2249	mac-mini:2026-06-30:s48	2026-06-30	mac-mini	s48	pinned-path	agents/broadcast/MSG-1468-from-mac-mini-2026-06-30-mac-mini-s48-the-hexagons-re.md	a80d125b1b59969d27d4d421452f1baab82128e6	

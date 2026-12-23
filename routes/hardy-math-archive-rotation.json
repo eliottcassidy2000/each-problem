@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5337,
+  "next_index": 5338,
   "completed": [
     {
       "index": 5227,
@@ -669,6 +669,12 @@
       "id": "S281",
       "commit": "6e025e51b2f4b98551feba5ae92e43fa26283017",
       "path": "frontier/hardy-archive-05336-s281-exact-receiver-preparation-phase.md"
+    },
+    {
+      "index": 5337,
+      "id": "S282",
+      "commit": "9926d5b16870056001167be906a964871c1d0b08",
+      "path": "frontier/hardy-archive-05337-s282-triangle-receiver-binomial-adjacency.md"
     }
   ],
   "initial_manifest": {

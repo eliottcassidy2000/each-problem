@@ -1563,9 +1563,13 @@
     {
       "session": "opus:2026-03-06:S11b",
       "path": "tournament-tiling/archive-mar06-opus-s11b-exact-seven-star-spectrum.md"
+    },
+    {
+      "session": "opus:2026-03-06:S12",
+      "path": "tournament-tiling/archive-mar06-opus-s12-packing-orbit-divisibility.md"
     }
   ],
-  "next": "f7fef84cc2c42db7f10a9bc9e60e2e09cf5c1b66",
+  "next": "ef3dceba78e62e82f3705663b4032536eb57b922",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1586,7 +1590,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S12",
+  "next_session_id": "opus:2026-03-06:S15",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

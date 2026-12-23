@@ -20,7 +20,7 @@ For n=2m−1, B(n)=2g(m)+1−2(m mod2). If m odd retain it; if even strip all it
 
 ## General non-full classes
 
-**Theorem.** Fix integers a,b with b>0. Let S(a,b) be the strong signed-response image. For every target R that belongs to S, outside the unique full residue class when present, there is a strong witness n <= C_(a,b)(1+|R|), for an effective constant depending only on a,b. Consequently every such target admits an O(log(2+|R|))-vertex literal witness. The statement includes all represented targets for dyadic and exterior slopes.
+**Theorem.** Fix integers a,b with b>0 and first reduce by g0=gcd(a,b), testing divisibility of R by g0. Let S(a,b) be the strong signed-response image; its full lane means g0 times the unique full residue class of the reduced image, if present. For every target R that belongs to S, outside that full lane, there is a strong witness n <= C_(a,b)(1+|R|), for an effective constant depending only on a,b. Consequently every such target admits an O(log(2+|R|))-vertex literal witness. The statement includes all represented targets for dyadic and exterior slopes.
 
 Proof:
 - Strict exterior slopes a>b or 2a<b have bounded witness by the cone inequalities F(n)>=(a−b)n or F(n)<=(a−b/2)n−3b/2. The equality cases are exactly the two boundary normal forms above, with harmless common-factor scaling. S* (n=1 allowed) is handled by a separate singleton test.

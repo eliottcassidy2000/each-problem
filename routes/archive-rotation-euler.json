@@ -1587,9 +1587,13 @@
     {
       "session": "opus:2026-03-06:S19",
       "path": "tournament-tiling/archive-mar06-opus-s19-three-shore-claw-register.md"
+    },
+    {
+      "session": "opus:2026-03-06:S19b",
+      "path": "tournament-tiling/archive-mar06-opus-s19b-weighted-transfer-reciprocity.md"
     }
   ],
-  "next": "e74850474cdb206bf3365ca333c353bacf51f5ad",
+  "next": "f054e53104ce65bc0969c70af0e0039e79d766d3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1610,7 +1614,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S19b",
+  "next_session_id": "opus:2026-03-06:S20",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -535,10 +535,18 @@
       "output": "chan-pak/shannon-s156-sharp-two-feedback-type-height-levels.md",
       "commit": "085fd3601d2587b79a850ee5966e2d32892e6100",
       "proof": "marked feedback type exact first two H values 2^t+1 and (2^floor(t/2)+1)(2^ceil(t/2)+1); equality cyclic clone; min mixed ear tariff 2^(t−1)+2, shared witness exact product"
+    },
+    {
+      "index": 5172,
+      "raw_index": 5177,
+      "id": "S157",
+      "output": "chan-pak/shannon-s157-six-fixed-one-apex-universal-modular-bank.md",
+      "commit": "b86f9ff74f63149e5e6e6e9aa8d2052947ae3c6c",
+      "proof": "six fixed 1^a(001)^n0^s one-apex templates universally cover every modulus, minimal in template language via quadratic singular lift at7 and permanent mod4; O(log X) scalar support; 33825 target checks 6953982 evaluations"
     }
   ],
-  "next_index": 5172,
-  "next_id": "S157",
+  "next_index": 5173,
+  "next_id": "S158",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -567,6 +575,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5177,
+  "raw_next_index": 5178,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -254,10 +254,19 @@
       "output": "lonely-runner/shannon-s122-exact-two-speed-component-conductor.md",
       "commit": "5fb36b84ae6de97582142469e234bb164f3368c4",
       "proof": "sharp fixed-ratio and all-ratio two-speed conductor, five-tail 9/7, conditional six-tail 13/7, 346248 grid combinations"
+    },
+    {
+      "index": 5137,
+      "raw_index": 5142,
+      "id": "S123",
+      "output": "circuit-complexity/shannon-s123-bounded-star-forest-modular-ownership.md",
+      "commit": "4642ab8c803c20da5fc0449d36032d77a093e243",
+      "proof": "mod-d forest ownership, 12205 cap cases; optimal multi-prime FRACTRAN guards and first prime surcharge 8740 named partials",
+      "supplement": "0bcef4e94b625495c4d45e623de52b6ff7b13f40"
     }
   ],
-  "next_index": 5137,
-  "next_id": "S123",
+  "next_index": 5138,
+  "next_id": "S124",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -286,6 +295,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5142,
+  "raw_next_index": 5143,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

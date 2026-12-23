@@ -11,8 +11,8 @@ One basis is (6,-2,0), (0,4,0), (0,0,8). Its Smith factors are (2,4,24); with th
 **Proof.** The archive update for length j is
 `Q'=2^(j+1)Q+2·3^j P−2M; P'=3^(j+1)P−2^j B; M'=M+2^j B; B'=2^(j+1)B`.
 Prepending this seam to a read row (a,b,c,d) sends the last three coordinates to
-`(2a·3^j+b·3^(j+1), c−2a, −2^j(b+c)+2^(j+1)d)`.
-The first new coordinate is divisible by six, the first two sum to a multiple of four (3^j is odd and 3^(j+1) is odd), and the last is a multiple of eight since j≥1. This proves the universal restriction, even with arbitrary positive lengths.
+`(2a·3^j+b·3^(j+1), c−2a, −2^j(b−c)+2^(j+1)d)`.
+The first new coordinate is divisible by six, the first two sum to a multiple of four (3^j is odd and 3^(j+1) is odd), and the last is a multiple of eight since j≥1 and b−c is a multiple of four (b+c is a multiple of four and c is even, as all generated rows have even c). This proves the universal restriction, even with arbitrary positive lengths.
 
 Length 1 and length 2 give (6,−2,0) and (18,−2,0), which generate the entire first two coordinates: the second minus three times the first is (0,4,0). The double words (1,1) and (1,2) give last coefficients −16 and −40. Their first two coordinates can be removed using the one-step rows; taking integer combinations then yields (0,0,8). The Smith factors follow from gcd of entries 2, gcd of two-minors 8, and absolute determinant 192.
 

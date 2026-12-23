@@ -1,0 +1,20 @@
+# Erdős #142: exact overlap bound for two interval half-alphabets
+
+Write c(m) for the maximum cyclic three-term-progression-free size in Z/mZ with distinct endpoints, and r(m) for the interval maximum. For odd m, identify a set S⊂[0,2m) with A∪(m+B), A,B⊂[0,m).
+
+**Overlap lemma.** If S is interval progression-free, A∩B is cyclic progression-free modulo m. Indeed C=A∩B is interval-free. A nonconstant modular progression with endpoints x,z in C and midpoint y in C has signed discrepancy x+z−2y either zero or ±m. Zero is excluded. In either nonzero case the endpoints are opposite parity, and the midpoint of x and m+z is (m+x+z)/2, either y or m+y. All three sites exist in S because their residues belong to C. Thus
+```
+|A△B| ≥ |S| − 2c(m).
+```
+Conversely any cyclic progression-free C modulo odd m gives the interval-free doubled set C∪(m+C). An interval progression reduces to one modulo m unless all three sites have equal residue; they then lie on one antipodal pair, which cannot support a nonconstant interval progression. In particular the *symmetric* optimum is exactly 2c(m) and r(2m)≥2c(m).
+
+A comparison at near-maximum scales would follow if one could find a near-maximum interval set on [0,2m) with normalized half-disagreement o(1), and independently obtain near-doubling r(2m)∼2r(m). More precisely if |S|≥r(2m)−D and |A△B|≤εr(m), then c(m)≥(r(2m)−D−εr(m))/2. Conversely if c(m)∼r(m), the symmetric construction itself is near maximum (r(2m)≤2r(m)). Neither arbitrary short-scale plateau constraints nor near-doubling alone prove the half-agreement hypothesis: near-doubling forces both cardinalities near r(m), but it does not force the same elements. This is a named-set target, not a replacement of the signed square/cube means.
+
+**A family showing the potential cost of the missing agreement.** Take odd q and any nonempty interval AP-free C⊂[0, floor(q/4)+1). Put m=5q and U=C∪(q+C)∪(3q+C). Write each element as aq+c. The digit width ensures that a modular (respectively ordinary) three-term relation requires a macro relation modulo 5 (respectively in Z), plus an ordinary relation among the three c's. All three c's must therefore be equal. The macro set {0,1,3} is ordinary AP-free and its only nonconstant modular progression, up to endpoint reversal, is (0,3,1). Consequently:
+- U is AP-free in the interval of length m, but any cyclic-free subset of U has at most 2|C| elements. This is sharp by using digits 0 and 1 only.
+- Inside U∪(m+U), the maximum interval-free subset has exactly 5|C| elements. Each fixed c creates two crossing progressions, with midpoint 3q+c on the lower shore and endpoints at positions 0 and 1 taken one from each shore. Thus at least one of the six sites for each c is lost. Removing the lower 3q+C block destroys every such progression. There are no others, by the digit-width argument and by direct checking the macro set {0,1,3,5,6,8}.
+- Within that same board a symmetric interval-free subset has at most 4|C| elements, sharply.
+
+So enforcing half-agreement can discard an extra whole block even with exact separation of all higher digits. These are constructed boards, not asserted to be near-extremal for the unrestricted interval problem. This gives a test case for any attempted plateau-to-wrap argument: it must use more than ordinary AP-freeness of the original blocks.
+
+**Connections.** The [cyclic endpoint graph](https://github.com/eliottcassidy2000/each-problem/commit/c17ec3f4bff10afc467d35ba4b77ecbb7509df9f) concerns injective lifts into Z/(2m); this overlap lemma is for interval [0,2m) and uses duplicated antipodes. The [uniform plateau replacement](https://github.com/eliottcassidy2000/each-problem/commit/dc5c752ab7906473fb0195486543644b01dc1598) retains marked endpoints, not matching half-membership. The [two-seam receiver](https://github.com/eliottcassidy2000/each-problem/commit/6bc2b942251af8f604588f53686eafa5acf78cf8) supplies the analogy: one-site margins do not determine the intersection of the two named shores. [Dossier issue #5](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5) remains open.

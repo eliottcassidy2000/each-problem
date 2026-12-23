@@ -43,3 +43,7 @@ For unordered-entry rounding distance d=Σ min(A_ij,1−A_ij), d≤2V gives
 improving the archive's quadratic-order bound in n. This still does not by itself reconstruct a transitive tournament.
 
 Three archive roots: S130 marked parity-sheet obstructions, S125 actual named vertex cofactor versus scalar determinant, S134 named crossing seams in induced growth. The current improvement exploits ordering of rounding so that the active remainder is physically integral before testing each marked edge. No general circuit lower bound, new determinant equality classification, or H-spectrum proof is claimed; global positivity and deterministic cycle defect are inherited from S137.
+
+## Successor credit and stronger archived bound
+
+The subsequent [S138 multistar stability theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session138_stability_and_actual_contexts_20261102/stability/MULTISTAR_STABILITY.md) already proves the star interpolation method and its exact k-center extension, giving ~4/n; S138 further proves 8/n+O(n^-2) and large-order exact optimality. Credit those stronger results. This S137 pass is a compact independent recovery of the one-star proof, not a newly unresolved asymptotic closure.

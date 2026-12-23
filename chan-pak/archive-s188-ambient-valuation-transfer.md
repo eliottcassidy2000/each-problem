@@ -1,0 +1,7 @@
+# When a local separator survives every uniform ambient
+
+[Session S188](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S188.md) certifies local two-port queries for cyclic, prime-five and six-block quotients. The essential output is not the local scalar gap: it is that the first cover-coordinate gap has exact valuation v while every higher cover gap has valuation strictly greater than v.
+
+**Transfer rule.** For any prime p and a fixed uniform one-hole exterior, write its Hamilton response as \\(\sum_k c_k q_k\\) in the ordered run-count coordinates. If \\(c_1\\) is a p-unit, and the named local query has \\(v_p(\Delta q_k)+v_p(c_k)>v_p(\Delta q_1)\\) for every k>1, then the ambient difference has *exactly* valuation \\(v_p(\Delta q_1)\\). Modulo the next power only the first term remains. At p=2 the first coefficient is the Hamilton count of the exterior quotient, hence odd. This applies even when some higher local gap itself has the same valuation as the first, if that exterior’s coefficient supplies the missing prime factor.
+
+**Next test.** For prime-seven and higher quotients, separate the universal transfer test (all higher gaps priced locally) from a cheaper fixed-ambient test (use the exterior valuations too). A fixed-ambient success must not be promoted to arbitrary ambient or unrestricted named reconstruction. Source-relative separation of one original-module family is not all-pairs separation among arbitrary edited targets.

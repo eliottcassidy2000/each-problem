@@ -60,4 +60,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 15 | 5044 | S47 | [Fifth and sixth suspended boundary cycles](../a000568/nemenyi-suspension-fifth-sixth-cycle-trace-boundary.md) — 2e9e4110543bcd1862a17a7ba4a7c48f8673049d |
 
-Current next index **5045 = S48**, completed **15/5432**.
+| 16 | 5045 | S48 | [Exact marked score and triangle variance](../a000568/nemenyi-observer-weighted-score-variance.md) — e115443abef3bd1859600d74782bf912620bbdb5 |
+
+Current next index **5046 = S49**, completed **16/5432**.

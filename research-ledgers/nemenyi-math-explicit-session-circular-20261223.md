@@ -88,4 +88,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 29 | 5058 | S61 | [Exact triangular-lattice graph-power colorings](../hadwiger-nelson/nemenyi-triangular-lattice-all-distance-colorings.md) — 2ae1f779bd5d8815b7bff067468965fb5250e817 |
 
-Current next index **5059 = S62**, completed **29/5432**.
+| 30 | 5059 | S62 | [Even clone orbit-polynomial Max-Cut compiler](../group-actions/nemenyi-even-clone-orbit-polynomial-maxcut.md) — 5c017c127436d60827a00b6f275c15eacf9d286b |
+
+Current next index **5060 = S63**, completed **30/5432**.

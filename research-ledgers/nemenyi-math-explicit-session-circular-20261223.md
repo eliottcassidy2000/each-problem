@@ -420,4 +420,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 195 | 5224 | opus:2026-11-06:S84 | [Narrow-window collision energy](../tournament-spectrum/opus-s84-narrow-window-collision-energy.md) — ab97eaaf5d8a9016a10f813d616617523794f4c6 |
 
-Current next index **5225 = S205**, completed **195/5432**.
+| 196 | 5225 | S205 | [Uniform six-hit unary menu bound](../tournament-spectrum/s205-uniform-six-hit-unary-menu-bound.md) — 29ea3e67417945d73c93f1266880a5ae4a4df454 |
+
+Current next index **5226 = S206**, completed **196/5432**.

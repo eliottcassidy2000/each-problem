@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 67,
-  "next_index": 5192,
+  "completed": 68,
+  "next_index": 5193,
   "completed_records": [
     {
       "index": 5125,
@@ -634,6 +634,15 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/0c2e79ad16240dcccba409aad666eae8520f32d8",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/1428f403ecb51ef5cda2144ede823d9cbe082285",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/69cfc1e8a783f77b23bb6e1d6efe6c433a79a0b3"
+    },
+    {
+      "index": 5192,
+      "raw_index": 5197,
+      "id": "kind-pasteur:2026-11-04:S11",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/b4e316b7672b5dd6c391af8362c1fb46a19811c8",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/daf17cb463d9e9d69b9b43d0d3ab7314c03fe4ac",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/c45a1e43807139d5a538da47417b4bfa908b63fe",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/2c093409ceebe0d003745d8d8975d1bff2f64265"
     }
   ],
   "initial_manifest_count": 378,
@@ -652,6 +661,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5197,
-  "next_id": "kind-pasteur:2026-11-04:S11"
+  "raw_next_index": 5198,
+  "next_id": "opus:2026-11-04:S72"
 }

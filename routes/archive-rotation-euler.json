@@ -1259,9 +1259,13 @@
     {
       "session": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
       "path": "pi-digits/archive-f6-two-value-global-degree.md"
+    },
+    {
+      "session": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+      "path": "pi-digits/archive-f6-compensation-support-floor.md"
     }
   ],
-  "next": "sessions/2026-12-22_F6_base16_320_coset_two_moment",
+  "next": "sessions/2026-12-22_first_excess_two_three_lanes",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1282,7 +1286,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+  "next_session_id": "dated-2026-12-22_first_excess_two_three_lanes",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

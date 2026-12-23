@@ -142,10 +142,18 @@
       "output": "a000568/shannon-s111-prime-ramified-bank-burnside.md",
       "commit": "76dfd1702d3d9c25a5aa7004c23c59d97a142d1f",
       "proof": "exact prime bank interval inversion and sharp two-shore dominance; 4200 raw-ring cut/action checks"
+    },
+    {
+      "index": 5123,
+      "raw_index": 5128,
+      "id": "S112",
+      "output": "a000568/shannon-s112-prime-bank-canonical-ranking.md",
+      "commit": "76d03833362366d4a541678117f04c9bfcea12e1",
+      "proof": "prime-only canonical rank/unrank theorem via period obstruction interval frontier, 3204 threshold audits and 5 count replays"
     }
   ],
-  "next_index": 5123,
-  "next_id": "S112",
+  "next_index": 5124,
+  "next_id": "S113",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -174,6 +182,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5128,
+  "raw_next_index": 5129,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

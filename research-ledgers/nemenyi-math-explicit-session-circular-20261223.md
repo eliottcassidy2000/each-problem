@@ -194,4 +194,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 82 | 5111 | S98 | [Normalized pole bank coefficient hierarchy](../tournament-class-counts/nemenyi-normalized-pole-bank-coefficient-hierarchy.md) — 2ecdea442b669b73fc0c3d12a80d98cfa5158556 |
 
-Current next index **5112 = S99**, completed **82/5432**.
+| 83 | 5112 | S99 | [Cheap-controller fractional intercept moment threshold](../collatz/nemenyi-cheap-controller-fractional-intercept-moment-threshold.md) — 58a802f2348a15c8f26b7e475ff0e979c2ed6c20 |
+
+Current next index **5113 = S100**, completed **83/5432**.

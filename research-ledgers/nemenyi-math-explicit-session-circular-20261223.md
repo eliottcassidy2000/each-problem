@@ -278,4 +278,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 124 | 5153 | S137 | [Weighted determinant star stability](../tournament-metagraph/nemenyi-weighted-determinant-star-stability.md) — 72a59f670ae1cb049b0510c2b19c9e1283b9ce65 |
 
-Current next index **5154 = S138**, completed **124/5432**.
+| 125 | 5154 | S138 | [Star forest optimal block rounding](../tournament-metagraph/nemenyi-star-forest-optimal-block-rounding.md) — 5f0f2b02740822f04a68a3ac4d03a310aa4631ae |
+
+Current next index **5155 = S139**, completed **125/5432**.

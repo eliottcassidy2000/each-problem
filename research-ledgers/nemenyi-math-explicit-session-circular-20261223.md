@@ -340,4 +340,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 155 | 5184 | S168 | [Signed-basis optimal robust read bank](../tournament-reconstruction/s168-signed-basis-optimal-robust-read-bank.md) — 4af909a96a42cad8938e03ce72ae5202865a137a |
 
-Current next index **5185 = S169**, completed **155/5432**.
+| 156 | 5185 | S169 | [Universal cubic guard interpolation lattice](../jacobian-conjecture/s169-universal-cubic-guard-interpolation-lattice.md) — 48eea442d7a9f2250ca9b5d47f09e7f3a8904d68 |
+
+Current next index **5186 = S170**, completed **156/5432**.

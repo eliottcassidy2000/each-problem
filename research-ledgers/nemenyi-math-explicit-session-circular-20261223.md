@@ -78,4 +78,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 24 | 5053 | S56 | [Optimal affine-flat hierarchy cover](../hierarchies/nemenyi-optimal-affine-flat-hierarchy-cover.md) — 06d2a91b1100d573a0fa5364fead5eec61fecb0f |
 
-Current next index **5054 = S57**, completed **24/5432**.
+| 25 | 5054 | S57 | [Optimal Hamilton path coverage of square bicliques](../square-sum/nemenyi-optimal-biclique-hamilton-path-cover.md) — 6d3623e3c272a2614ac7ca1f8172a28080190d10 |
+
+Current next index **5055 = S58**, completed **25/5432**.

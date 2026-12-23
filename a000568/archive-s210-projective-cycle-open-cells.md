@@ -1,0 +1,5 @@
+# The projective-cell count is not an Euler characteristic
+
+[S210](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session210/README.md) constructs a regular CW carrier whose open cells are signed, nonempty disjoint odd-cycle packings modulo simultaneous sign reversal. If (p_k) is the number of size-k packings, each such packing supplies (2^{k-1}) cells in dimension k−1. In the paper’s model the sum of these numbers gives ((H−1)/2). The alternating sum instead gives the Euler characteristic. Thus if (P(z)=1+\sum_{k≥1}p_k z^k), then (\chi=(1-P(-2))/2), whereas ((H−1)/2=(P(2)-1)/2).
+
+For the test case of r ordered directed-triangle components and no other cycles, (P(z)=(1+z)^r). The scalar Hamilton count is (3^r), but (\chi=(1-(-1)^r)/2), retaining only parity in this family. This is a concrete distinction between the scalar count, the cell grading, and one topological evaluation. It does not reconstruct general carrier topology or give an equality between tournament counts and prime geometry.

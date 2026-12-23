@@ -37,3 +37,7 @@ Examples:
 * M=125: c=5 has 5-adic weight valuation1; c=6,7,8,9 have valuation2; c=10 has valuation3. All context observations use only coordinates c≤9, rather than c≤14 for the single c! divisibility cutoff.
 
 Three archive splices: S77 factorial-filtered walks exposed the mandatory upward seams; S130 multisheet cycle Smith detects named modular precision; S131 symmetric exchange coordinates keep the correct ordered pairing. Here the return segments form an actual free permutation action, and a unique matching physically hits the sharp divisibility coefficient. It is a theorem for homogeneous one-hole contexts, not a claim of full tournament reconstruction or universal H attainment.
+
+## Successor credit
+
+The immediately following [S137 context theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session137_overnight_proof_frontiers_20261102/width/PROOF.md) already establishes the same exact modular signature and physical detectors. Credit S137; this S136 pass is an independent recovery via free permutation of actual return segments, not a new open-problem closure.

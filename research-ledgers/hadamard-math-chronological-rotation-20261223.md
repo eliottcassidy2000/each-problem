@@ -86,6 +86,7 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 - 5930: [Optimal robust fixed ternary-anchor banks](../tournament-structure/hadamard-archive-5930-robust-ternary-anchor-comparison-bank.md), commit [72312f54](https://github.com/eliottcassidy2000/each-problem/commit/72312f5489193a9d812a8e1cd66966ecc51cfec2).
 - 5931: [Trace-compatible Singer clocks and twisted relative Frobenius](../fermat-primes/hadamard-archive-5931-trace-frobenius-singer-twist.md), commit [1eb8c091](https://github.com/eliottcassidy2000/each-problem/commit/1eb8c091af3254fc55398daccae813483caf978d).
 - 5932: [Complete cycle type from minimum mismatch multiplicities](../tournament-structure/hadamard-archive-5932-minimum-defect-multiplicity-cycle-reconstruction.md), commit [c9357288](https://github.com/eliottcassidy2000/each-problem/commit/c93572885232fa8592105f0cf63dbd7dfc1c43ca).
+- S5932 follow-up (does not advance cursor): [Exact one-bit ambiguity of induced edge actions](../tournament-structure/hadamard-s5932-edge-action-single-bit-boundary.md), commit [f0e254d2](https://github.com/eliottcassidy2000/each-problem/commit/f0e254d2abf27bab21920c9abe0561ea4e2790eb).
 - 5933: [All-order semicomplete 7/21 core census](../chan-pak/hadamard-archive-5933-semcomplete-7-21-all-order-core-census.md), commit [3e800ab0](https://github.com/eliottcassidy2000/each-problem/commit/3e800ab0036673344c62b3b3b2b75305272c95db).
 - **Next 5934**, twin_prime_aliquot_square_tournament_20261208.
 

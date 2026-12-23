@@ -67,3 +67,5 @@ The constructions rely only on elementary finite-field matrix facts and orders, 
 - The peer's mod8 merged-cut receiver also retains an actual marked reflection direction that a scalar layer count cannot reconstruct. Here the coset parity theorem upgrades that principle to an all-rung finite-group result.
 
 If the older switching contribution theorem E(Aut C) applies and Aut C has this Sylow subgroup, the level contribution is now an explicit one of three rational weights at every dyadic rung. No construction claims that every example realizes a tournament switching class.
+
+Finite audit: enumerate canonical scalar-normalized invertible 2x2 matrices mod primes 3,7,17,31, using square determinant to select PSL, and test whether each matrix raised to the odd part of its group order is identity. Across the seven tested groups, 52,512 actual elements: PGL3 (15/24), PGL7 (231/336), PSL7 (63/168), PGL17 (3519/4896), PSL17 (1071/2448), PGL31 (21855/29760), PSL31 (6975/14880). Here the number after PSL/PGL is the field size, not matrix dimension. All ratios agree with the formula at the appropriate Sylow depth; these are checks, not the all-depth proof.

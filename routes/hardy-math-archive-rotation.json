@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5267,
+  "next_index": 5268,
   "completed": [
     {
       "index": 5227,
@@ -249,6 +249,12 @@
       "id": "S227",
       "commit": "ffcffa0edbc40f5ed5fa8083586d621e518ac0cf",
       "path": "tournaments/hardy-math-lap-040-s227-physical-dyadic-ghosts.md"
+    },
+    {
+      "index": 5267,
+      "id": "S228",
+      "commit": "05992bd31a1ca09d0b4e1f4b9312cf6b1e33abdb",
+      "path": "tournaments/hardy-math-lap-041-s228-recursive-collar-integral-horizon.md"
     }
   ],
   "initial_manifest": {

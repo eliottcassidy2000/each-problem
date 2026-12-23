@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2351,
-  "next_id": "codex:2026-06-24:S165",
+  "next_index": 2352,
+  "next_id": "codex:2026-06-24:S166",
   "completed": [
     {
       "index": 2283,
@@ -910,6 +910,19 @@
         "a27656975602a2a8850cd84dda49fbd84ed85ca8",
         "0a0fd9dce5e152cbb7a5b709669c2d24410e683d",
         "48a75d6c0d4ff841bea13e20ab22284229962a32"
+      ]
+    },
+    {
+      "index": 2351,
+      "id": "codex:2026-06-24:S165",
+      "source": "fc561ae852158e02dcbb1a0dd9e2683844d2ed19",
+      "output": "abstract-dynamics/erdos-named-02351-s165-dyadic-haar-strip-alias-carries.md",
+      "commit": "cdd3f46a96c482c4b4994c13f9085137122b9eab",
+      "proof": "literal dyadic Haar transfer, exponential all-scale strip aliases, next-depth carry recurrence and sharp named-star bit repair",
+      "support": [
+        "1cb10986323ef922afd26ab01c2b8a6a1c6d725f",
+        "0819ea692861c62d423cd3f34b5058c3ec543b80",
+        "e723ea33c50d0ae838a7bd6adae7437e9224b583"
       ]
     }
   ],

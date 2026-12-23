@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5344,
+  "next_index": 5345,
   "completed": [
     {
       "index": 5227,
@@ -711,6 +711,12 @@
       "id": "S288",
       "commit": "0f4256ce893db2119156b2962bf32852afb898ed",
       "path": "chan-pak/hardy-archive-S288-singleton-scc-farey-collar.md"
+    },
+    {
+      "index": 5344,
+      "id": "S289",
+      "commit": "bf928875d06da7fd8ba59adb739a067f33ca403b",
+      "path": "chan-pak/hardy-archive-S289-log-height-polytope.md"
     }
   ],
   "initial_manifest": {

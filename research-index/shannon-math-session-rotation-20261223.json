@@ -519,10 +519,18 @@
       "output": "chan-pak/shannon-s154-all-good-prime-mixed-prefix-strong-approximation.md",
       "commit": "1f4816b73ca1049df66abf93297fff69f971f44a",
       "proof": "all good prime simultaneous mixed-prefix primitive row orbit via Dickson + SL2 lift + descending CRT isolation; exceptional11 S4 even regular row orbit and full M2 kernel; all M coprime30"
+    },
+    {
+      "index": 5170,
+      "raw_index": 5175,
+      "id": "S155",
+      "output": "chan-pak/shannon-s155-exact-word-pressure-conditioned-prime-residue-mass.md",
+      "commit": "26f0c105bdb45672d99a26a258404ec534904de8",
+      "proof": "full-state injectivity, exact pressure Θ(X^δ) with integer bracket .281<δ<.2816; same exponent every fixed reachable residue/parity, scalar support Ω(X^(δ/2)) to O(X^δ); 1,048,576 finite Y diagnostic no collision"
     }
   ],
-  "next_index": 5170,
-  "next_id": "S155",
+  "next_index": 5171,
+  "next_id": "S156",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -551,6 +559,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5175,
+  "raw_next_index": 5176,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

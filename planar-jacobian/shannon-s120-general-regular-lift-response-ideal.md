@@ -85,3 +85,5 @@ If A=0 and B is nonconstant, bracket=−B' Q_x. Polynomiality holds iff B' divid
 Priority note: S120's spectral compiler already computed the S119 fourth-trace minima at N231; our S119 numerical fourth trace was an independent recovery, with the spectral norm comparison, all-order low-conductor defect and comparable-prime penalty as separate extensions.
 
 The arbitrary A and arbitrary t-response classification above is complete only for P linear in x with the stated parameter degeneration. No general JC proof, no absolute shtuka reconstruction, and no extrapolation to nonlinear x are asserted.
+
+Finite audit: 11,136 exact integral evaluations of the divided numerator companion in all monomial cases with 2<=m<=12, 1<=k<=4 and every s|m−1; expand the binomial quotient before differentiating to include t=0 and u=0. Another 3,780 exact evaluations for high-response t^k(T−β)^e0 with B=β+u^s(3+u²), 2<=m<=8, 1<=s<=10, 1<=k<=3, including s>m. Check a d times the full bracket by direct monomial-product differentiation and integer arithmetic. These establish the regression controls, not the general classification.

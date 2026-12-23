@@ -158,10 +158,18 @@
       "output": "planar-jacobian/shannon-s113-keller-preserving-formal-symmetry.md",
       "commit": "fe7d5486e815f715ace96dd6c4efceb8ecad6d85",
       "proof": "formal symmetry acquisition preserving determinant via Lie logarithm, balanced torus polynomial obstruction and factorial integral debt"
+    },
+    {
+      "index": 5125,
+      "raw_index": 5130,
+      "id": "S114",
+      "output": "aliquot/shannon-s114-one-aliquot-step-full-language-separation.md",
+      "commit": "c4b2f4d7ecff9b9dfc0ff3c89c02b361cbf0b0b9",
+      "proof": "full unrestricted dilation/aliquot language separates all positive integers, one actual aliquot step optimal; 119 controls"
     }
   ],
-  "next_index": 5125,
-  "next_id": "S114",
+  "next_index": 5126,
+  "next_id": "S115",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -190,6 +198,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5130,
+  "raw_next_index": 5131,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

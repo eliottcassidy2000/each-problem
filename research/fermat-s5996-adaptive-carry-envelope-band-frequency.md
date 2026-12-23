@@ -15,6 +15,8 @@ For the relevant L<=M, M<=m<2M so replacing m by M changes the source error boun
 
 Proof: M/L<=T requires L>=L_*. As L doubles, delta_L is nondecreasing (the old residue is either retained or increased by L), and L itself is increasing. Thus among eligible larger L, both other conditions are cheapest at L_*. This proves equivalence, including the carry boundary. The optimum can also be obtained by finding the first power L at which max{sqrt(M(delta+1)),L}>=M/L and comparing it with the preceding allowed power; a monotone binary search on exponents needs O(loglog M) comparisons. For integer T all tests can be squared and use only integer arithmetic. The actual bracketing from the source remains sign-based, not a monotonicity assumption on F.
 
+Exhaustively compared this one-rung test against all dyadic choices for M=2..1024 and integer T=1..128 (130,944 comparisons); all agreed. Each decision is certified by squaring the square-root threshold. The proof does not rely on the finite checks.
+
 ## Sharp exceptional-band exponent
 
 Fix gamma in [1/2,2/3] and a sufficiently large fixed constant C (for example C=8). For M uniformly counted in [X,2X], the number of scales for which E(M)<=C X^gamma is

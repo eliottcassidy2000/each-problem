@@ -188,4 +188,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 79 | 5108 | S95 | [Mersenne critical arity clock covariance](../collatz/nemenyi-mersenne-critical-arity-clock-covariance.md) — 348ce5741af252c3058215f0d5ce9fef8198adf4 |
 
-Current next index **5109 = S96**, completed **79/5432**.
+| 80 | 5109 | S96 | [F1 Lagrangian full-support vanishing order](../absolute-shtuka/nemenyi-f1-lagrangian-full-support-vanishing-order.md) — 5f7032621a27f3f9f2ac645052e8b1fb7a5bb64c |
+
+Current next index **5110 = S97**, completed **80/5432**.

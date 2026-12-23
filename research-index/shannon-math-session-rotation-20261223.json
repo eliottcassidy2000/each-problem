@@ -246,10 +246,18 @@
       "output": "ramsey/shannon-s121-maximal-cycle-port-pumping-rows-9-12.md",
       "commit": "8fdc916576f034e44dadbfea7a44c7d61b34c979",
       "proof": "uniform three-coordinate pumping bound, exact capacity rows 9–12 and 60,241,239 pattern comparisons; S122 prior credited"
+    },
+    {
+      "index": 5136,
+      "raw_index": 5141,
+      "id": "S122",
+      "output": "lonely-runner/shannon-s122-exact-two-speed-component-conductor.md",
+      "commit": "5fb36b84ae6de97582142469e234bb164f3368c4",
+      "proof": "sharp fixed-ratio and all-ratio two-speed conductor, five-tail 9/7, conditional six-tail 13/7, 346248 grid combinations"
     }
   ],
-  "next_index": 5136,
-  "next_id": "S122",
+  "next_index": 5137,
+  "next_id": "S123",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -278,6 +286,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5141,
+  "raw_next_index": 5142,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

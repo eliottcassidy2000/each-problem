@@ -1507,9 +1507,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S25d",
       "path": "tournament-tiling/archive-mar06-s25d-paley-skew-repair.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S25e",
+      "path": "tournament-tiling/archive-mar06-s25e-frobenius-transfer-full-row.md"
     }
   ],
-  "next": "bf5e3d3c61965163b244e6880e62a94a90011c3e",
+  "next": "745d2f9883cfe5fe780a1d374e670b98d86d2dd7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1530,7 +1534,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S25e",
+  "next_session_id": "kind-pasteur:2026-03-06:S25f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

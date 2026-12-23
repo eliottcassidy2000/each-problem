@@ -152,4 +152,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 61 | 5090 | S80 | [Sharp odd-excess prime-depth support](../tournament-class-counts/nemenyi-sharp-odd-excess-prime-depth-support.md) — 51226e7f6f96898fc8cc3db009c291aabcbe9f97 |
 
-Current next index **5091 = kind-pasteur 2026-10-28 S7**, completed **61/5432**.
+| 62 | 5091 | kind-pasteur 2026-10-28 S7 | [Cyclotomic wheel period Gram Smith](../fermat-primes/nemenyi-cyclotomic-wheel-period-gram-smith.md) — 648ff907d1b1f2e7fe4d43584df92a9aecbe8822 |
+
+Current next index **5092 = opus 2026-10-28 S67**, completed **62/5432**.

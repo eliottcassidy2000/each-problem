@@ -182,3 +182,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 81 · 3792 · opus July15 S310 · [self-line factorial separation](https://github.com/eliottcassidy2000/each-problem/commit/e397971fac6a420b613fd11b47882faa68760b09) · paired insertion lower bounds for every even/odd large n, exact SC asymptotic; ratio to SC/2 diverges factorially. 54 affine orbit checks. Next S311.
 
 - Pass 82 · 3793 · opus July15 S311 · [literal sparse reversed-arc pressure and Gaussian law](https://github.com/eliottcassidy2000/each-problem/commit/cb5858e39456f5eead1c1d8427692428c04e575c) · 239 literal checks; all-r distinct-endpoint product and sharp sparse CLT. Next record3794.
+
+- Pass 83 · 3794 · opus July15 S312 · [marked wiggly second moment and compression loss](https://github.com/eliottcassidy2000/each-problem/commit/cb14ed68d611af9d09a595eeb7a76ee21a8e0f7f) · exact roughness term, two-Walsh covariance, class lag2 loss and bulk time scale; 33,866+1,098 controls. Next S313.

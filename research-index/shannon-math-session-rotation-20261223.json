@@ -479,10 +479,18 @@
       "output": "chan-pak/shannon-s149-fixed-weight-one-apex-entropy-and-extrema.md",
       "commit": "77f3a2a1b39b9274bd6061f53189b01272c23c6d",
       "proof": "fixed-weight apex strict sorting extremal formulas; matching binomial tails at exponential scales, exact entropy rate, biased fractal limit; 131071 words,458753 swaps"
+    },
+    {
+      "index": 5165,
+      "raw_index": 5170,
+      "id": "S150",
+      "output": "chan-pak/shannon-s150-mixed-wrapper-observer-exact-smith-lattice.md",
+      "commit": "86f1e3ecd2b140688fc1c5dad97b96ec71de53e7",
+      "proof": "four-diagonal ordered cover transfer, all mixed triangle-wrapper and ordinal-join experiment lattice exact Smith j!(2j+epsilon)!/epsilon!, optimal adaptive modular probes, 10220 mixed controls"
     }
   ],
-  "next_index": 5165,
-  "next_id": "S150",
+  "next_index": 5166,
+  "next_id": "S151",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -511,6 +519,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5170,
+  "raw_next_index": 5171,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

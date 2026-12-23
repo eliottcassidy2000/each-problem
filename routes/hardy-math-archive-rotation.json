@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5329,
+  "next_index": 5330,
   "completed": [
     {
       "index": 5227,
@@ -621,6 +621,12 @@
       "id": "S273",
       "commit": "f23227f18295bd2f5326896a652718201cf289d8",
       "path": "tournament-limits/hardy-5328-microscopic-Poisson-detection.md"
+    },
+    {
+      "index": 5329,
+      "id": "S274",
+      "commit": "3632a7d60d6341b9cb2a09994e6a46323006ead8",
+      "path": "tournament-seams/hardy-5329-two-unit-overlap-compressed-path-matrix.md"
     }
   ],
   "initial_manifest": {

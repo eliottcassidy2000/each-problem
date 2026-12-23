@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5316,
+  "next_index": 5317,
   "completed": [
     {
       "index": 5227,
@@ -543,6 +543,12 @@
       "id": "S260",
       "commit": "f363bed256855e801e2fa18a36843e9ccc5e0035",
       "path": "chan-pak/hardy-5315-fixed-hamilton-norm-dyadic-cutoff.md"
+    },
+    {
+      "index": 5316,
+      "id": "S261",
+      "commit": "9d12502a3bf87e2957edef4544f80eb2b41b2155",
+      "path": "chan-pak/hardy-5316-star-slack-binary-complete-classification.md"
     }
   ],
   "initial_manifest": {

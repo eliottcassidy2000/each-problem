@@ -1267,9 +1267,13 @@
     {
       "session": "dated-2026-12-22_first_excess_two_three_lanes",
       "path": "pi-digits/archive-first-excess-twisted-central-maxima.md"
+    },
+    {
+      "session": "dated-2026-12-22_radical_clock_cylinder_packing",
+      "path": "pi-digits/archive-reduced-phase-cylinder-sweep.md"
     }
   ],
-  "next": "sessions/2026-12-22_radical_clock_cylinder_packing",
+  "next": "sessions/2026-12-22_stable_phase_degree16_prime_square",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1290,7 +1294,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-2026-12-22_radical_clock_cylinder_packing",
+  "next_session_id": "dated-2026-12-22_stable_phase_degree16_prime_square",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -69,3 +69,5 @@ The final multiplier may have many prime factors: the result is a separation the
 - The peer's S225 marked update vs Hamilton scalar Smith factors show that adding later same-clock reads cannot repay a missing direction. Our exact separation supplies an actual new operation rather than more dilation-only observations.
 
 This is a proof for arbitrary positive integers, not merely an observed finite catalogue. It uses Dirichlet rather than a conjectural prime pattern.
+
+Finite audit: every one of the 119 distinct pairs n,m<=100 sharing Q was separated by the construction, using ordinary divisor enumeration to verify both primed successor values and both final parity observations. Largest selected preparation prime 53; largest marker prime 17. None of these small pairs had equal abundancy, so the preliminary equal-abundancy branch is justified by the strict-ratio proof, not this census. For a direct friendly-number control, I(6)=I(28)=2, but multiplication by 3 changes their abundancies to I(18)=13/6 and I(84)=8/3. Their Q-values already differ, so this illustrates only the magnitude update, not a hard Q collision.

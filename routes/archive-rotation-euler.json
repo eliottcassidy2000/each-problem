@@ -1343,9 +1343,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S14",
       "path": "tournament-tiling/archive-mar05-s14-complete-bipartite-cycle-root-test.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S14b",
+      "path": "tournament-tiling/archive-mar05-s14b-weighted-real-root-threshold.md"
     }
   ],
-  "next": "013ae53ffe2d9db518b2737aaffaa372c2ec53b1",
+  "next": "f271d234a98de3a458bfcc72b88ea04feea8d0fd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1366,7 +1370,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S14b",
+  "next_session_id": "kind-pasteur:2026-03-05:S15",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

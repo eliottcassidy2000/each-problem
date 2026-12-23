@@ -570,11 +570,15 @@
     {
       "id": "S257",
       "commit": "2757ce20033504fbde48c0c081cd0e15cb8f0010"
+    },
+    {
+      "id": "S258",
+      "commit": "22516efcac8a83d2d3aac6cf88c98849444ffcc9"
     }
   ],
-  "next_id": "S258",
-  "next_index": 5313,
-  "coverage_note": "135/5413 consecutive unique historical sessions verified, source read-only; S257 multi-seam matching spectral sectors with actual induced square carriers. Next S258.",
+  "next_id": "S259",
+  "next_index": 5314,
+  "coverage_note": "136/5413 consecutive unique historical sessions verified, source read-only; S258 bounded physical core for every fixed positive one-birth gap. Next S259.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -597,5 +601,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S258.md|05-knowledge/results/session258_endpoint_seed_20261111"
+  "next_source": "00-navigation/S259.md|05-knowledge/results/session259_arithmetic_graph_growth_20261111"
 }

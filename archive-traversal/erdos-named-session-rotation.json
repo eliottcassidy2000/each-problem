@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2340,
-  "next_id": "codex:2026-06-24:S155",
+  "next_index": 2341,
+  "next_id": "codex:2026-06-24:S156",
   "completed": [
     {
       "index": 2283,
@@ -767,6 +767,19 @@
         "caaf5bf0dd9961c6f0aade6e36c81fab2270dfbe",
         "74ebb567ac086d64c367a0c08c2ed0919d1a64b1",
         "ca3b19a964ea133b8510a6e2bf737a69aa132baf"
+      ]
+    },
+    {
+      "index": 2340,
+      "id": "codex:2026-06-24:S155",
+      "source": "6c2def096aebff0e968d19015daf3ac6294525f8",
+      "output": "lonely-runner/erdos-named-02340-s155-exact-closed-twist-ladder-crt.md",
+      "commit": "e1b705ff0145e172220a4ed2a54fb1ba4d0d5628",
+      "proof": "exact all-composite-grid miss rule and full ladder CRT factorization with free primes p>B/5",
+      "support": [
+        "71fc9dbe31585ae3d52543c5baffc33444446bb3",
+        "066d1fb44cac8af9442436b06a62ecffb3f06892",
+        "db9eb533bcd634bf164b9ee7ef0a9086648460be"
       ]
     }
   ],

@@ -352,4 +352,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 161 | 5190 | S174 | [All feedback mirrored ternary valuation](../tournament-spectrum/s174-all-feedback-mirrored-ternary-valuation.md) — affa3e798e34992197e81c896ecd8f5402ff6c44 |
 
-Current next index **5191 = S175**, completed **161/5432**.
+| 162 | 5191 | S175 | [Three lowest cyclic-module counts by order](../tournament-spectrum/s175-three-lowest-cyclic-counts-by-total-order.md) — 5f1d966400ee17f1e0eca0962df32ad913aaecdc |
+
+Current next index **5192 = S176**, completed **162/5432**.

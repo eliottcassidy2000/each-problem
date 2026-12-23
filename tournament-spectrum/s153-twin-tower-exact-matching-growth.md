@@ -23,3 +23,7 @@ Insert all remaining B vertices by the ordinary tournament path insertion rule. 
 The sevenfold symmetry packet concerns physical orbit names not merely H. Here the growth exponent similarly reads the named disjoint-port budget, not the scalar number of reversed arcs. S145's common-source closure detects shared matching edges; S152's residual rank detects hidden two-port energy; S147's square-sum triangles detect private bridge endpoints. They suggest varying the template to control Hall deficiency rather than tuning only the asymptotic rate. Connection to the digit-one readiness obstruction: exact attainability of an interface target is not implied by knowing its growth base, but the base is now computable without enumerating any Hamiltonian paths.
 
 Audit: exhaustive 33,866 labeled tournament/interface pairs n=1..5; direct enumeration of every template ordering and legal positive-gap count compared to exact bipartite maximum matching, all agree. This uses no assumed strong-parent property. The fixed-template sparsity obstruction remains; no cofinite spectrum claim.
+
+## Parallel proof connection
+
+Shannon independently obtained the same maximum return-index law and a stronger leading-coefficient / sharp height bound in [S142](https://github.com/eliottcassidy2000/each-problem/commit/4142f51d87dd588c0c6342ab72af57fb0f2d51fb). The present minimum vertex-deletion tariff and single-vertex perturbation statement follow from the matching law; credit both independent routes. The stronger coefficient is not derived here.

@@ -12,4 +12,6 @@ Uniform random zero-based starting index 12591. Advance modulo 86525, only after
 
 |12593|[c9f18ec](https://github.com/eliottcassidy2000/math/commit/c9f18ecbd97101ad63e0eae8f747b3fc6a1a3a32)|[Quadratic mixed trace orientation and valuation graph](https://github.com/eliottcassidy2000/each-problem/commit/8565f6131f8a24cf7f20d311eba182b272b6a9ec), 22,656 exact comparisons.|
 
-Completed: 3/86525. Next 12594, source 97370c2680c005bfdc94452f33233be22d0f496b. This is a live traversal, not a completed lap.
+|12594|[97370c2](https://github.com/eliottcassidy2000/math/commit/97370c2680c005bfdc94452f33233be22d0f496b)|[All-order deletion tensor and score mark](https://github.com/eliottcassidy2000/each-problem/commit/b2a839e39622b9bedbd7309f255704b2d0a13eee), 252 exact join boards.|
+
+Completed: 4/86525. Next index 12595. This is a live traversal, not a completed lap.

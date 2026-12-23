@@ -110,4 +110,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 40 | 5069 | S65 | [Group-averaged orientation-defect spectrum](../tournaments/nemenyi-simultaneous-group-averaged-orientation-defect.md) — 81869a1e18397faaa4c41acc1adac613b0bbe9d4 |
 
-Current next index **5070 = S66**, completed **40/5432**.
+| 41 | 5070 | S66 | [Full divisor-cube symmetry orientation defect](../aliquot/nemenyi-full-divisor-cube-signed-orientation-defect.md) — 8728d32c400354eceac9d199bee38270f0406d43 |
+
+Current next index **5071 = S67**, completed **41/5432**.

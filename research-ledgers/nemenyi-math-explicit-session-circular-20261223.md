@@ -210,4 +210,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 90 | 5119 | S106 | [Reverse comb single-clock all-depths](../collatz/nemenyi-reverse-comb-single-clock-all-depths.md) — 971c810137bf92d4b92ae2f64479f9e75ab8ed62 |
 
-Current next index **5120 = S107**, completed **90/5432**.
+| 91 | 5120 | S107 | [Colored refresh mixing palette transition](../tournament-class-counts/nemenyi-colored-refresh-mixing-palette-transition.md) — a77d51392577b3f36dae893c0a12d85e00021359 |
+
+Current next index **5121 = S108**, completed **91/5432**.

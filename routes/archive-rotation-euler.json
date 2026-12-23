@@ -1347,9 +1347,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S14b",
       "path": "tournament-tiling/archive-mar05-s14b-weighted-real-root-threshold.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S15",
+      "path": "tournament-tiling/archive-mar05-s15-cycle-packing-newton-deficit.md"
     }
   ],
-  "next": "f271d234a98de3a458bfcc72b88ea04feea8d0fd",
+  "next": "3e8cdb4042cc2a2fbccace8e4293298cd6144361",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1370,7 +1374,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S15",
+  "next_session_id": "kind-pasteur:2026-03-05:S16",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

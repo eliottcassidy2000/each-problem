@@ -1411,9 +1411,13 @@
     {
       "session": "opus:2026-03-05:S10",
       "path": "tournament-tiling/archive-mar05-opus-s10-paley-extension-score-orbits.md"
+    },
+    {
+      "session": "opus:2026-03-05:S11",
+      "path": "tournament-tiling/archive-mar05-opus-s11-near-hamilton-cycle-expectation.md"
     }
   ],
-  "next": "b14bb211a7696fb529c6e023beeee8f94b8ce539",
+  "next": "9c9ee487fc05216bb6914348788a08a27cb45077",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1434,7 +1438,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S11",
+  "next_session_id": "opus:2026-03-05:S12",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

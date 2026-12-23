@@ -1,0 +1,13 @@
+# Large exceptional coordinates: exact affine stabilization of cube repair
+
+[Source coordinate-cube anisotropy](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_coordinate_cube_anisotropy_threshold/README.md). Use its support-reduced weighted upward cube. Fix the other multiplicities r_i, but let one exceptional multiplicity b vary. On the cube without the exceptional coordinate put w(S)=∏_(i∈S)r_i. Let W₀=Σ_i r_i∏_(j≠i)(1+r_j), the total weight of horizontal edges on this lower shore.
+
+A labelling is a pair of Boolean functions (u,v) on the lower cube, for absence/presence of the exceptional coordinate. If F(u) denotes the saved horizontal weight on that cube, its total number of saved marks is exactly
+
+    F(u) + b [F(v)+Σ_S w(S)·1[u(S)=0,v(S)=1]].
+
+Therefore the optimum is a convex piecewise-affine function of b, and for *every integer b>W₀* the maximizing labellings are exactly those with largest slope, then largest intercept. Indeed both slope and intercept are integers, and competing intercepts differ by at most W₀. Equality at b=W₀ may introduce ties but cannot improve the lexicographic value. In particular the error itself is concave piecewise affine, because the total available weight is affine.
+
+The optimal slope and the stabilized intercept require only two lower-dimensional optimizations. For given v the maximum possible slope is F(v)+Σ_(v=1)w(S), attained iff u vanishes on every point with v=1. First maximize this expression in v. Among its maximizers choose the one allowing the greatest F(u) under that zero constraint. This keeps the exact information that opposite parity banks discarded; it does not assume the same v optimizes before the threshold. Maximizing the first expression is equivalent to the original upward-edge objective after adding one common source bit fixed to 0 with an arc of weight w(S) into each vertex S. With equal ordinary coordinates the two-bit ladder in the source computes the lexicographic optimum by replacing scalar scores with ordered pairs (slope,intercept), with no need to instantiate b.
+
+For the symmetric profile (a,…,a,b), the explicit sufficient stabilization point is b> (m−1)a(1+a)^(m−2). This is a uniform upper fence, not a claim of the first breakpoint or of optimality of the last-parity bank. It illustrates the same keeping-versus-forgetting question as the two-coordinate seam and the peer's named interior-cycle response: the high-cost coordinate determines an admissible face, while the lower shore chooses which witness on that face actually survives.

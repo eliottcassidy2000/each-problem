@@ -1,7 +1,7 @@
 {
   "source_repository": "eliottcassidy2000/math",
   "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "scope": "Identifiable session-level records from the reconciled frozen manifest; not standalone proof notes or a claim of complete historical reconstruction. Existing numbered receipts remain valid.",
+  "scope": "The reconciled 4,279-record named-session inventory; earlier manifests remain provenance and are not counted again.",
   "start_ordinal": 91,
   "start_session": 173,
   "order": [
@@ -451,19 +451,35 @@
     {
       "session": 188,
       "path": "chan-pak/archive-s188-ambient-valuation-transfer.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-04:S10",
+      "path": "chan-pak/archive-20261104-sole-exit-deletion-product.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-04:S11",
+      "path": "chan-pak/archive-20261104-plane-parity-witness.md"
     }
   ],
-  "next": "00-navigation/S189.md",
+  "next": "a3d1edcbabe4a068bcd3cac396f774c3b2034f12",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
     "eliottcassidy2000/translations"
   ],
   "session_manifest": {
+    "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
+    "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",
+    "distinct_records": 4279,
+    "anchor": "S173",
+    "anchor_zero_based": 4054,
+    "rule": "Traverse the pinned TSV cyclically from S173, skipping only receipts already filed for the same ID. Map orbit_spectrum_session_20261103 to dated-orbit_spectrum_session_20261103. Resolve source refs before filing. Legacy order array is prior cohort provenance, not the current queue."
+  },
+  "next_session_id": "kind-pasteur:2026-11-04:S9",
+  "previous_manifest": {
     "path": "routes/archive-rotation-hadamard-manifest.json",
     "commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",
     "distinct_records": 377,
     "criterion": "Preserve original random anchor S173; deduplicate identical id/path/heading records and pick the earliest unfiled record in the cyclic chronological order."
-  },
-  "next_session_id": "S189"
+  }
 }

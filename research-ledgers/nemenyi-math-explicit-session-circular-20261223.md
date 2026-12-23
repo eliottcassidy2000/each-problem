@@ -370,4 +370,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 170 | 5199 | S183 | [Two-ended defect product limit](../tournament-spectrum/s183-two-ended-defect-product-limit.md) — eafd5adf4f7c2cc78882b79d56363a16dbd04efd |
 
-Current next index **5200 = S184**, completed **170/5432**.
+| 171 | 5200 | S184 | [Partial prime rank-ideal singularity transition](../multiplicative-atoms/s184-partial-prime-rank-ideal-transition.md) — 8a356867ccbbfd143633ecd5343e888217949058 |
+
+Current next index **5201 = S185**, completed **171/5432**.

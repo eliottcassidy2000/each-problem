@@ -1,0 +1,12 @@
+# Mac-mini S164: sharp coefficient aperture of the small-root preparation
+
+Source https://github.com/eliottcassidy2000/math/commit/0e3c8cc6de25e8a1157701b25de020a7791ab14a . Historical Weierstrass preparation of Φ=x^M−tR(x). Here is an exact finite information frontier valid over arbitrary commutative rings, not a new existence proof.
+
+Write R=Σ_{j≥0}r_j x^j and Φ=P h, P monic of degree M, P≡x^M mod t, h≡1 mod t. Use formal normalized factor Φ/x^M=1−t x^−M R=(P/x^M)h in the t-adic negative/nonnegative Laurent factorization of S116. For any n≥1 and 0≤i<M:
+- The coefficient [t^n x^i]P depends only on r_0,…,r_((n−1)M+i).
+- The scalar [t^n]h(0,t) depends only on r_0,…,r_(nM).
+Proof: each normalized factor coefficient of t^n is a homogeneous polynomial of degree n in R coefficients, built by the recursive Laurent splitting; every monomial at x^k has underlying exponent sum j_1+…+j_n=nM+k. Multiplication adds the sums and splitting only selects x degrees. For P at x^i, k=i−M, hence sum=(n−1)M+i. For h0, k=0. Because all j≥0, no source above the sum can occur. The same implication is valid for infinite R by coefficientwise finiteness.
+
+Both apertures are **sharp for the class**. Work in dual numbers A[ε]/ε² or take a formal first variation. At R=1+ε x^J, P0=x^M−t, h0=1. Write P=P0+εU,h=1+εV; U+P0 V=−t x^J. Euclidean division by monic P0 gives remainder x^J≡t^floor(J/M) x^(J mod M). Thus U=−t^(floor(J/M)+1) x^(J mod M). Choose J=(n−1)M+i to make the last admitted R_j enter [t^n x^i] P with unit coefficient −1. Choosing J=nM makes V(0,t)=−t^n by the geometric polynomial quotient. This covers J=0 as well by varying the nonzero constant r0. Proof over dual numbers makes cancellation impossible and establishes the sharp universal dependency, not that every fixed R has sensitivity at every coordinate.
+
+Consequently finite truncation through t^N of the entire P and h(0,t) needs at most R through degree NM, and the top scalar address NM is indispensable. The P-only cutoff is NM−1. A past height-free package may preserve the wrong radius unless it retains this triangular aperture. 120 exact finite cutoff checks and 85 literal coefficient perturbations M≤5,n≤6 (remaining constant case follows directly). Three links: S104 balanced mass cone, S116 positive-factor projection, S159 sharp finite stencil; peer S269's high switch preserves low bits analogously. Not an independent Lean build or new Gaussian theorem.

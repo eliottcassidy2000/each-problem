@@ -306,4 +306,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 138 | 5167 | S151 | [Positive mean closed-side metagraph gap](../tournament-metagraph/s151-positive-mean-closed-side-gap.md) — de0cdeedd7ef6e18fdc457035e2350f267a16810 |
 
-Current next index **5168 = S152**, completed **138/5432**.
+| 139 | 5168 | S152 | [Orthogonal ear-cut variance](../tournament-spectrum/s152-orthogonal-ear-cut-variance.md) — 0655ee44f0536fbc86bcffeaeaab0de854e5436f |
+
+Current next index **5169 = S153**, completed **139/5432**.

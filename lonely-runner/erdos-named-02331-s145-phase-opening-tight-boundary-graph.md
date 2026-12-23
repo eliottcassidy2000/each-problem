@@ -41,7 +41,7 @@ Every inactive runner's margin is >=1/14 at these points, so for these rows the 
     μ_η(1/14) = |η_1−η_13/13| + |η_3/3−η_11/11| + |η_5/5−η_9/9|,
     M(η) = 1/14 + (1/14) max(|13η_1−η_13|,|11η_3−3η_11|,|9η_5−5η_9|).
 
-The tight phase locus has codimension exactly three out of thirteen; all seven even runners' phases are free locally. The six old contact points persist (at new positions) on that locus. AP and GW thus agree on the *entire* local phase-response function of their common odd coordinates, not just the zero-Haar statement. Independent continuous phase noise almost surely opens a strict interval but cannot separate AP from GW at this local test. For uniform independent η_i∈[-ε,ε], elementary uniform integration gives
+The tight phase locus has codimension exactly three out of thirteen; all six even runners and the speed-seven runner's phases are free locally. The six old contact points persist (at new positions) on that locus. AP and GW thus agree on the *entire* local phase-response function of their common odd coordinates, not just the zero-Haar statement. Independent continuous phase noise almost surely opens a strict interval but cannot separate AP from GW at this local test. For uniform independent η_i∈[-ε,ε], elementary uniform integration gives
 
     E μ = ε Σ_{(u,v)} (1/(2u) + u/(6v²))
           = ε * 19431026/24845535.

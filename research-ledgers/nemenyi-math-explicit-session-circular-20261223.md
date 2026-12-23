@@ -148,4 +148,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 59 | 5088 | S78 | [Prime-power aliquot residue source decoder](../aliquot/nemenyi-prime-power-dilation-residue-source-decoder.md) — 41c091b96a5a9dda0e67d2b09c4f63bfb5659abc |
 
-Current next index **5089 = S79**, completed **59/5432**.
+| 60 | 5089 | S79 | [Root-switch integral Laplacian Smith law](../tournament-class-counts/nemenyi-root-switch-integral-laplacian-smith.md) — e6c50e08bde12c9d7dac343e0b1622fac7078f48 |
+
+Current next index **5090 = S80**, completed **60/5432**.

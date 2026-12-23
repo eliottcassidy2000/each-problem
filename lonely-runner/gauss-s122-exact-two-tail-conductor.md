@@ -10,7 +10,7 @@ Normalize the slower speed to 1 and faster speed to 1/u, 0<u<=1. Their open bad 
 
     C(a,b,u) = max( a+bu, { (m+b)u : m>=1 integer, |a-mu|<bu } ).
 
-Every closed interval of length >=C has a common safe point. Every smaller length fails for some choice of phases and interval. The braces can be empty; their contribution is then omitted. There is at most one qualifying m, since b<1/2 is not always true but 2b<2, hence at most two (two are possible for b>1/2).
+Every closed interval of length >=C has a common safe point. Every smaller length fails for some choice of phases and interval. The braces can be empty; their contribution is then omitted. There are at most two qualifying integers m, since the open search window has length 2b<2; when b<=1/2 there is at most one.
 
 Proof: a component cannot contain two slow bad intervals: the intervening closed slow good gap length 1-a exceeds bu, and would have to be covered by a single connected fast bad interval. Hence a component has at most one slow interval. Those with none have width bu. Translate the slow interval to (0,a). Every fast interval intersecting it lies in its component, and all fast intervals in that component intersect it (fast intervals are disjoint). If the component protrudes on only one side, or a single fast interval protrudes on both, its length is <=a+bu. Conversely put the fast interval's left endpoint at a-epsilon to achieve a component of length at least a+bu-epsilon.
 

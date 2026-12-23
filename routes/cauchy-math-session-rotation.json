@@ -578,11 +578,15 @@
     {
       "id": "S259",
       "commit": "79ec2737cccbd23d8d7ead102df81d5cf5a3b96e"
+    },
+    {
+      "id": "S260",
+      "commit": "837e92c3e6626f123ec6728d39e8abd678ec5be4"
     }
   ],
-  "next_id": "S260",
-  "next_index": 5315,
-  "coverage_note": "137/5413 consecutive unique historical sessions verified, source read-only; S259 exact finite transport components and twin-prime H0 clocks. Next S260.",
+  "next_id": "S261",
+  "next_index": 5316,
+  "coverage_note": "138/5413 consecutive unique historical sessions verified, source read-only; S260 transitive norm classification and angular split-prime exclusion. Next S261.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -605,5 +609,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S260.md|05-knowledge/results/session260_quasiperfect_chanpak_20261111"
+  "next_source": "00-navigation/S261.md|05-knowledge/results/session261_creative_chanpak_20261111"
 }

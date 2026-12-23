@@ -160,3 +160,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 70 · 3781 · opus July14 S308 · [marked axis diffusion and voltage moment](https://github.com/eliottcassidy2000/each-problem/commit/1d032c0fa94a5f498620cad2b5bf24c233b9f525) · 33,866 literal tilings; exact LE=4(E−2m−g), first-hit bound and stationary variance. Next S308S309 composite receipt.
 
 - Pass 71 · 3782 · opus July14 S308+S309 · [sharp source-shell Smith correction](https://github.com/eliottcassidy2000/each-problem/commit/bcac5ca1c5fc79d2845dcf94bb84f735fc380799) · R=1/m+(c+o(1))n/m³ with c=1.431166447…, first-shell capacity proof. Next S309.
+
+- Pass 72 · 3783 · opus July14 S309 · [sharp even-graph Smith next order](https://github.com/eliottcassidy2000/each-problem/commit/ce3f03883179c4a3e925f3efa26dd300ccd6de68) · 72,245 labeled cycles; leading corrections 6/(nm³) even, 12/(nm³) odd. Next record3784.

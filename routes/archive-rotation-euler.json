@@ -579,9 +579,17 @@
     {
       "session": "opus:2026-11-06:S82",
       "path": "chan-pak/archive-20261106-finite-boundary-gap-rescue.md"
+    },
+    {
+      "session": "opus:2026-11-06:S83",
+      "path": "chan-pak/archive-20261106-energy-bad-fiber-budget.md"
+    },
+    {
+      "session": "opus:2026-11-06:S84",
+      "path": "chan-pak/archive-20261106-balanced-collision-middle.md"
     }
   ],
-  "next": "a2de7874e0292ff1e0dcfebdd5a785df49f2dbc2",
+  "next": "05-knowledge/results/session205_apex_scope_audit_20261106|session205",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -602,7 +610,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-06:S83",
+  "next_session_id": "S205",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

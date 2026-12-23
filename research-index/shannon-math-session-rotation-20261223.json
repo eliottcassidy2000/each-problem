@@ -399,10 +399,18 @@
       "output": "collatz/shannon-s140-uniform-3-adic-predecessor-growth-certificate.md",
       "commit": "83fe713636019fe05b342b9267a3a10f9ab9eba0",
       "proof": "uniform 1.2636995 native inverse rate vs exact mean upper 1.2637626, checked 708588 integer inequalities, 32-clock minima"
+    },
+    {
+      "index": 5155,
+      "raw_index": 5160,
+      "id": "S141",
+      "output": "aliquot/shannon-s141-excess-two-divisor-arity-144.md",
+      "commit": "cc8f77067df1a95247de8d30c60bb0196aadaa80",
+      "proof": "complete arity <=144 excess-two classification, only 650 outside dyadic family, 3183794 prefix calls and 70 prime/composite certs"
     }
   ],
-  "next_index": 5155,
-  "next_id": "S141",
+  "next_index": 5156,
+  "next_id": "S142",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -431,6 +439,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5160,
+  "raw_next_index": 5161,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

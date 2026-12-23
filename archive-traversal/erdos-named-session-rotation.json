@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2339,
-  "next_id": "codex:2026-06-24:S154",
+  "next_index": 2340,
+  "next_id": "codex:2026-06-24:S155",
   "completed": [
     {
       "index": 2283,
@@ -754,6 +754,19 @@
         "f8a9eeb7423bda62fc7998cbd5de71fda9083370",
         "b583119eb32079aac6421468fe39adf1ab65b655",
         "9203491ef1f7496cf16c8d3bf87738b709e43611"
+      ]
+    },
+    {
+      "index": 2339,
+      "id": "codex:2026-06-24:S154",
+      "source": "dd3b99f300727e4083ace748aea396893ae7261b",
+      "output": "lonely-runner/erdos-named-02339-s154-two-slope-23-clock-conductor.md",
+      "commit": "d15dd9c18162d5efe4401c421fcbd33656a57a95",
+      "proof": "complete two distinct positive slopes and bounded core 23-clock linear conductor; exact cycle-cover reduction, final mod7 repair",
+      "support": [
+        "caaf5bf0dd9961c6f0aade6e36c81fab2270dfbe",
+        "74ebb567ac086d64c367a0c08c2ed0919d1a64b1",
+        "ca3b19a964ea133b8510a6e2bf737a69aa132baf"
       ]
     }
   ],

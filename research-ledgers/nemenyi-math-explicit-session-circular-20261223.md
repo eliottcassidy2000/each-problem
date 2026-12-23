@@ -424,4 +424,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 197 | 5226 | S206 | [Complete finite weighted capacity modulus](../tournament-spectrum/s206-complete-finite-weighted-capacity-modulus.md) — a04874ea3b8f9f1f73338e8f64563cf91f747ad3 |
 
-Current next index **5227 = S207**, completed **197/5432**.
+| 198 | 5227 | S207 | [Eventual asymmetric padding ray separation](../tournament-metagraph/s207-eventual-asymmetric-padding-ray-separation.md) — 092eee8b5988d2f6bac8b32236e6b9fbd1088b86 |
+
+Current next index **5228 = S208**, completed **198/5432**.

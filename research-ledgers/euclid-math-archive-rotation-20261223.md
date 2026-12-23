@@ -192,3 +192,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 86 · 3797 · opus July15 S314S315 composite · [exact discrete Farey extremal divisor law](https://github.com/eliottcassidy2000/each-problem/commit/2d6e13f5ae5dae2874e798b934bbcc9f4013eb25) · all depth continuous envelope, total and primitive maximizing residue counts, 2,898 exhaustive panels. Next S315 receipt.
 
 - Pass 87 · 3798 · opus July15 S315 close-out receipt (same S314+315 cluster) · [rectangular Fibonacci resonance](https://github.com/eliottcassidy2000/each-problem/commit/8ecd39ea21ab1850bba18041ea148fd6fa3358f0) · exact unequal cap theorem, correct one-sided and two-sided depth-13 reads; 14,618 controls. Next S316.
+
+- Pass 88 · 3799 · opus July15 S316 · [integral staircase locker Jordan clock](https://github.com/eliottcassidy2000/each-problem/commit/ddbcdcd648d2292ec8c4e015b04d4d3becd074ed) · all-axis integral Jordan and Smith normal form; exact prime-power periods, all-ones Sierpiński stencils; 32,048+230 controls. Next S317.

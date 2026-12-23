@@ -140,4 +140,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 55 | 5084 | S74 | [Native score transport defect](../tournament-metagraph/nemenyi-native-score-transport-defect-ledger.md) — 376fb9312acc0b9761f1c9635859723d3d6efed3 |
 
-Current next index **5085 = S75**, completed **55/5432**.
+| 56 | 5085 | S75 | [Uniform subset energy Gram kernel](../collatz/nemenyi-uniform-subset-energy-gram-kernel.md) — 31221653981ee27ac9179af6e900d516c4bb33dc |
+
+Current next index **5086 = S76**, completed **56/5432**.

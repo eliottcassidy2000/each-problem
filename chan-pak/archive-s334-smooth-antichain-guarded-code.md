@@ -1,0 +1,11 @@
+# S334: a guarded decoder for smooth antichain sums
+
+[Source smooth-sum fan](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session334_switching_compass_and_three_strands_20261114/strands/SMOOTH_SUM_FAN.md) finds the extremal valuations of a divisibility antichain but stops short of decoding the signed boundary as an address. With a guard on one coordinate the decoding is exact.
+
+For any g≥3 put L=2^(g−2). Take any nonempty finite list of terms 2^a 3^b with a≥0, successive a's increasing by at least g, and b strictly decreasing in [0,L−1]. The unmarked integer sum uniquely recovers the list. No absolute lattice for the a's is needed.
+
+At each stage, v₂ of the positive remainder reads its smallest current a, because that summand alone is odd after scaling. Divide by 2^a and read mod 2^g: every later summand vanishes, leaving 3^b. The order of 3 modulo 2^g is L, so exactly one exponent is allowed. Subtract its term and repeat. To see the order, 3²−1 has valuation 3, repeated squaring raises that valuation by exactly one, and no odd power is 1 mod 8. Hence exactly L consecutive b values are possible for this particular single local read: L+1 consecutive choices alias their endpoints. This sharpness is about the first read, not an impossibility of decoding with additional comparisons. On this antichain, v₃ of the original total additionally returns the last b, supplying a check from the opposite end.
+
+A symmetric guard works in the other direction: require adjacent descending b's to differ by at least h and confine a to an interval of length 2·3^(h−1). Divide by the current 3-adic valuation and read 2^a mod 3^h. The order is 2·3^(h−1), since v₃(2²−1)=1 and cubing raises the valuation by one; each successful read removes the last term. The two guards are interchangeable, not assumed independent.
+
+This is a two-prime analogue of the S334 guarded Zeckendorf address and the S333 fixed-endpoint decoder, with the valuation acting as a self-delimiting marker. In contrast to regrouping within the smooth rail, the running total and the remainders need not be smooth. It certifies a whole class of exact decompositions without recoding the sums as unmarked tournament counts or giving positive gluing at those counts.

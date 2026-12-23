@@ -146,4 +146,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 58 | 5087 | S77 | [Cyclic context factorial all-depth alias](../tournament-metagraph/nemenyi-cyclic-context-factorial-all-depth-alias.md) — 8b7a4626cb48137942db478e8afca8b7b65ae8b3 |
 
-Current next index **5088 = S78**, completed **58/5432**.
+| 59 | 5088 | S78 | [Prime-power aliquot residue source decoder](../aliquot/nemenyi-prime-power-dilation-residue-source-decoder.md) — 41c091b96a5a9dda0e67d2b09c4f63bfb5659abc |
+
+Current next index **5089 = S79**, completed **59/5432**.

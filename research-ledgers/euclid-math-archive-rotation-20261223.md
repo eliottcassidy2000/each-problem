@@ -168,3 +168,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 74 · 3785 · kind-pasteur July15 S128 · [centered mod4 colored XOR decoder](https://github.com/eliottcassidy2000/each-problem/commit/3906fd595af76667fae30202512fafc8e0d9e716) · 11,314 centered cards; exact quotient formula, optimal typical bit budget, all-card invisible modules. Next Klein S313.
 
 - Pass 75 · 3786 · Klein July15 S313 · [Vandermonde marked-run cap transition](https://github.com/eliottcassidy2000/each-problem/commit/4ae622d5af18f646e98947a90c0db33a69673eb3) · 9,153 exact coefficient and Brown checks each; all skew/cap completeness and entropy threshold. Next Mac-mini S109.
+
+- Pass 76 · 3787 · Mac-mini July15 S109 · [tied-score odometer reachability](https://github.com/eliottcassidy2000/each-problem/commit/2b704427c33b583d866e4ed83e56104acbce3fd6) · 272,055 histogram pairs, exact two-vacancy corridor criterion. Next record3788.

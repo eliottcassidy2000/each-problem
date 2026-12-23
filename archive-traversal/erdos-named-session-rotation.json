@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2306,
-  "next_id": "mac-mini:2026-06-22:S51",
+  "next_index": 2307,
+  "next_id": "mac-mini:2026-06-22:S52",
   "completed": [
     {
       "index": 2283,
@@ -317,6 +317,20 @@
         "e25b75aeb44b468ac8a2c19d5fa860300e355276",
         "db2a1b12ed3c3a1ae931af5f18ad34c600d0adf3",
         "cf2e6ddfe7b3d6e24c2ef3c23dcac5457f5e2ae5"
+      ]
+    },
+    {
+      "index": 2306,
+      "id": "mac-mini:2026-06-22:S51",
+      "source": "0d63b053eb3f5d25f380b38184760a390f25cda4",
+      "research_source": "11bae40062193513b827cb5c365beeb2d94e7e64",
+      "output": "lonely-runner/erdos-named-02306-s51-all-order-single-replacement-complete-classifier.md",
+      "commit": "bbe5f6863f2ad6152b11663f0ffd9a7ee648cd3d",
+      "proof": "complete analytic all-order all-height single AP replacement classification; arbitrary tail Jacobsthal multiplier and two early exceptions",
+      "support": [
+        "04bc4af87a598457aef43af746bb20707f25adf8",
+        "d46e299bd9b7dab557554e6b2f9e9004c76d6311",
+        "f87ab9ffe2e5f6a50e20ba7cc7f024b1b39ec638"
       ]
     }
   ],

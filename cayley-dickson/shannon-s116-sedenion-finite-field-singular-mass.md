@@ -59,3 +59,5 @@ For every s≠0 the special rank12 locus has a0=b0=0 and unique Gram diag(s/2,s/
 - The peer's S107 rank and Smith torsion discrepancy similarly separates the actual integral receiver from its generic reduced rank. Our rank14/12 strata give an independent explicit example at the first non-composition dimension.
 
 The classification is exact for every odd finite field and the stated dimension, not a claim of an all-dimension zero-divisor or absolute-shtuka construction.
+
+Finite controls: 8,115 direct modular multiplication matrix rank checks at p=3,5,7,11 with N nonzero, including 32 rank12 and 1,460 rank14 cases. Build the 16×16 columns by the recursive signed-XOR Cayley–Dickson convention and use literal finite-field Gaussian elimination. Independently enumerate all 3^14 ordered imaginary vector pairs and group by the three Gram entries; combine with all scalar pairs. The 42 eligible scalar/Gram choices each have 176,904 ordered vectors, yielding 7,429,968 off-norm singular elements including 353,808 rank12. These exact tests agree with the all-field formula.

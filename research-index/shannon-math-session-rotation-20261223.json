@@ -327,10 +327,18 @@
       "output": "zeckendorf/shannon-s131-minimal-multi-strand-modular-gates.md",
       "commit": "e01e3583e43d80b79224826fc23e4dcd21e2c184",
       "proof": "general finite abelian k-strand exact 2^k|G|²+1 minimal gate and repair/full periods; 338590 transition checks"
+    },
+    {
+      "index": 5146,
+      "raw_index": 5151,
+      "id": "S132",
+      "output": "a000568/shannon-s132-folded-full-automorphism-rarity.md",
+      "commit": "cf1dbafee9f5d8c485dadc8fac0a47caa10ef03e",
+      "proof": "exact prime-order orbit costs and odd/even full vs fold automorphism rarity, 4692 orientations"
     }
   ],
-  "next_index": 5146,
-  "next_id": "S132",
+  "next_index": 5147,
+  "next_id": "S133",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -359,6 +367,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5151,
+  "raw_next_index": 5152,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,7 @@
+# A unimodular adjoint lets a word move across a marked overlap
+
+[S199’s physical adjoint](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session199/physical-adjoint/PROOF.md) uses an integral unimodular pairing Q on (D,E,U,d), with (O^TQ=QZ), (Z^TQ=QO), and (J^TQ=QJ). Reversing the chronological word and swapping O/Z therefore retains the actual overlap, unlike the smaller three-coordinate pairing.
+
+For any modulus m, two profiles differ by a nonzero vector x mod m iff some coordinate-basis marked probe (e_i) gives nonzero (x^TQ e_i\pmod m). This is immediate from invertibility of Q over every residue ring. If probes must be physical, however, the same equivalence requires their reductions to span the whole module: for a probe matrix P, a universal reconstruction from (x^T QP) exists exactly when its columns span the module. One direction is multiplication by a right inverse; conversely a proper image over Z/m leaves a nonzero annihilator, by decomposing into prime powers and reducing a deficient local generation test modulo p. There is no inference that physical profiles already supply this span under the requested guard.
+
+**Next test:** certify a small integral probe subset meeting each prime's rank, or exhibit a bad prime and the named missing dual coordinate. This moves the failure from a scalar contrast to an explicit spanning requirement.

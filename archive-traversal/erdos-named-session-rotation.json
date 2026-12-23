@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2353,
-  "next_id": "codex:2026-06-24:S167",
+  "next_index": 2354,
+  "next_id": "codex:2026-06-24:S168",
   "completed": [
     {
       "index": 2283,
@@ -936,6 +936,19 @@
         "119d46a35e0ce81e4d1ca3d3a6401c26e0b76228",
         "36c614d3aaa7ebcb87d9cb5b55c60b39880583a7",
         "3397c8e1030abd446c18b2a897d0a7082712b20f"
+      ]
+    },
+    {
+      "index": 2353,
+      "id": "codex:2026-06-24:S167",
+      "source": "fe31c5b5ca3ab7e690dfa80aa463ad1edb8909d6",
+      "output": "lonely-runner/erdos-named-02353-s167-endpoint-chain-complex-and-zipper-basis.md",
+      "commit": "7584471f2b28e83da02d56c0436ed6e987247807",
+      "proof": "actual arc chain complex and Smith winding seam; sharp even-n three-speed cycle; complete finite graph basis through 1000",
+      "support": [
+        "2ce41e0ab37da2b709e27cef4502e8796088ba32",
+        "9c804710caa700470711debc1fd29dc824d86a7a",
+        "e8435b10b9bf21b023767797da5e5706793fed4c"
       ]
     }
   ],

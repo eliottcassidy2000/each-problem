@@ -559,10 +559,18 @@
       "output": "chan-pak/shannon-s159-interval-cycle-gas-fibonacci-and-local-limit.md",
       "commit": "d104e01e0d93c32022e7a7f50757ed7cb09823fc",
       "proof": "full odd-cycle packing coefficient binomial run sums, Fibonacci specialization J_m(1)=F_(2m+2), exact top-layer count by m mod3, three-state activity law and uniform local Gaussian limit;35 literal coefficients"
+    },
+    {
+      "index": 5175,
+      "raw_index": 5180,
+      "id": "S160",
+      "output": "chan-pak/shannon-s160-atomic-length-intervals-catenary-five.md",
+      "commit": "fe1d1cdb65e834b4935bd9d84236975867b20fda",
+      "proof": "exact atom length sets by three valuations, delta set {1,2,3}, unique extremal elasticity family, six equal-product canonical rewrites with sharp catenary degree5; unconditional on 3,7 physical lane;35301 controls"
     }
   ],
-  "next_index": 5175,
-  "next_id": "S160",
+  "next_index": 5176,
+  "next_id": "S161",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -591,6 +599,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5180,
+  "raw_next_index": 5181,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

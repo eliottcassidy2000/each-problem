@@ -1423,9 +1423,13 @@
     {
       "session": "opus:2026-03-05:S13",
       "path": "tournament-tiling/archive-mar05-opus-s13-exact-cone-inflation.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S17",
+      "path": "tournament-tiling/archive-mar06-s17-deletion-interlacing-counterexample.md"
     }
   ],
-  "next": "e56216e83001e34a02461adf54a165acbd7be917",
+  "next": "677da901c0992b411a6eae539499d8bb24a485d1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1446,7 +1450,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S17",
+  "next_session_id": "kind-pasteur:2026-03-06:S18",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

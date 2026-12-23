@@ -1447,9 +1447,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S18e",
       "path": "tournament-tiling/archive-mar06-s18e-paley-deletion-moments.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S18f",
+      "path": "tournament-tiling/archive-mar06-s18f-hereditary-maximizer-gap.md"
     }
   ],
-  "next": "f5aa6ac484ded0a0aac675ac4b4744418b7bae98",
+  "next": "6c63e0b5b8b0959e957758748d0684999fff876d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1470,7 +1474,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S18f",
+  "next_session_id": "kind-pasteur:2026-03-06:S18g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

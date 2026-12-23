@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5274,
+  "next_index": 5275,
   "completed": [
     {
       "index": 5227,
@@ -291,6 +291,12 @@
       "id": "opus:2026-11-09:S89",
       "commit": "333e01afe621f7c4b7ed5f8d45388c97c62873c9",
       "path": "tournaments/hardy-math-lap-047-opus89-mixed-tile-fourier-spectrum.md"
+    },
+    {
+      "index": 5274,
+      "id": "S229",
+      "commit": "c586c8f3685157f42b4857a91e687b94e0ecbe25",
+      "path": "tournaments/hardy-math-lap-048-s229-heterogeneous-central-switch-frobenius.md"
     }
   ],
   "initial_manifest": {

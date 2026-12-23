@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5279,
+  "next_index": 5280,
   "completed": [
     {
       "index": 5227,
@@ -321,6 +321,12 @@
       "id": "S233",
       "commit": "37bcc15d08445b1381c1ff0cdc5c087bf713b6be",
       "path": "tournaments/hardy-math-lap-052-s233-efficient-weighted-loop-reversal.md"
+    },
+    {
+      "index": 5279,
+      "id": "S234",
+      "commit": "3cb8e4395642a373749182b632dba8182e0033f8",
+      "path": "digraphs/hardy-math-lap-053-s234-subdivision-fixed-strong-counts.md"
     }
   ],
   "initial_manifest": {

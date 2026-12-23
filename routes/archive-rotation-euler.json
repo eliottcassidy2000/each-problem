@@ -1523,9 +1523,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S25h",
       "path": "tournament-tiling/archive-mar06-s25h-two-endpoint-triangle-law.md"
+    },
+    {
+      "session": "opus:2026-03-06:S1",
+      "path": "tournament-tiling/archive-mar06-opus-s1-planted-triangle-variance.md"
     }
   ],
-  "next": "a9f451f4d37dfabc2c1c9559ded48b33c5e87c74",
+  "next": "ee1b454dcbb62cd948871f193eb26322f47b54f2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1546,7 +1550,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S1",
+  "next_session_id": "opus:2026-03-06:S2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

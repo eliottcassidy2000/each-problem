@@ -298,4 +298,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 134 | 5163 | S147 | [Exact square-sum triangle gap classification](../square-sum/s147-exact-gap-wise-triangle-classification.md) — 7fef99aa9f458d87a18da4c37c93a96988755f92 |
 
-Current next index **5164 = S148**, completed **134/5432**.
+| 135 | 5164 | S148 | [Exact Pell plateau width and record envelope](../square-sum/s148-exact-pell-plateau-width-record-envelope.md) — 9059a58dd9ff822592f7a98813a9f36f8931b056 |
+
+Current next index **5165 = S149**, completed **135/5432**.

@@ -1591,9 +1591,13 @@
     {
       "session": "opus:2026-03-06:S19b",
       "path": "tournament-tiling/archive-mar06-opus-s19b-weighted-transfer-reciprocity.md"
+    },
+    {
+      "session": "opus:2026-03-06:S20",
+      "path": "tournament-tiling/archive-mar06-opus-s20-pointed-determinant-receiver.md"
     }
   ],
-  "next": "f054e53104ce65bc0969c70af0e0039e79d766d3",
+  "next": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1614,7 +1618,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S20",
+  "next_session_id": "opus:2026-03-06:S22",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

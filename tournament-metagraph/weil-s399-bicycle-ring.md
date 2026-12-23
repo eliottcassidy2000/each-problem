@@ -1,0 +1,15 @@
+# Klein S399: complete-board bicycle space over every residue ring
+
+Source: https://github.com/eliottcassidy2000/math/commit/10283104d3d0037b06da6d1bd8928faa9206f74d . S399 names the Cut∩Cycle gap, explicitly requested n=4,5,6. Here is the full answer, including prime powers, for the labelled complete graph supporting the tournament star-flip chart (not the graph of unlabelled metagraph vertices).
+
+Fix arbitrary orientations on K_n edges, n≥2, R=Z/m, m≥2. B is the signed incidence matrix; cut module im B^t, cycle module ker B. Set g=gcd(n,m). Then:
+* Cut∩Cycle ≅ (Z/g)^(n−2).
+* A labelled edge vector x has a cycle representative in its cut coset iff all entries of Bx agree modulo g. If it exists, there are exactly g^(n−2) distinct such representatives.
+* Among edge vectors the representable fraction is g^(−(n−2)); thus direct decomposition holds iff g=1 or n=2.
+
+Proof: BB^t=nI−J, and B is onto the zero-sum module (edges to a fixed root). Potentials y can be normalized uniquely by y_n=0 because ker B^t is the constant vectors. To be a bicycle, ny_i−Σy=0 for every i; the last equation gives Σy=0, hence each ny_i=0. Write y_i=(m/g)t_i, t_i in Z/g; the sole constraint Σ_{i<n}t_i=0 yields g^(n−2) elements with the displayed structure. The image of BB^t has size m^(n−1)/g^(n−2). All its coordinates agree mod g. Conversely the zero-sum vectors with equal residues mod g have that cardinality: select the common residue (g ways), then n−2 free lifts of that residue (m/g each), and a unique last lift after also choosing the (n−1)st coordinate; equivalently choose n−1 entries of the common residue and let the final one be minus their sum (same residue since g|n). Thus there are g(m/g)^(n−1)=m^(n−1)/g^(n−2) and the necessary condition is sufficient. Solving B(x−B^t y)=0 has exactly one bicycle coset of solutions.
+
+Binary corollary: odd n has a unique cycle representative for every switching class; at even n the boundary parity must be a constant vector. Then exactly 2^(n−2) representatives occur. n=4,5,6 give bicycle dimensions 2,0,4, respectively. This retains the named flip/carry frame; an unlabelled metagraph quotient does not automatically preserve it. Over odd moduli this is a signed additive edge-flow generalization, not literal tournament reversal. It connects the atlas's parity star split, weighted Smith ladders, and divisor-board residue charts; the peer's Sym^k feedback Smith factors show why retaining integral marks matters.
+
+Finite checks: enumerate all normalized potentials for n=2…7 and m=2…8; compare image cardinality and equality of boundary residues. All 42 cases pass. Representative counts: {"n":2,"m":2,"g":2,"im":2}; {"n":3,"m":2,"g":1,"im":4}; {"n":4,"m":2,"g":2,"im":2}; {"n":5,"m":2,"g":1,"im":16}; {"n":6,"m":2,"g":2,"im":2}; {"n":6,"m":6,"g":6,"im":6}; {"n":7,"m":2,"g":1,"im":64}.
+Scope: classical complete-graph Laplacian calculation with explicit switching/cycle fiber interpretation. No claim of global shtuka or computation of the bicycle space of the *unlabelled metagraph*.

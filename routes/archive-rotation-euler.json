@@ -1031,9 +1031,13 @@
     {
       "session": "kind-pasteur:2026-11-13:S28",
       "path": "chan-pak/archive-kps-s28-exponential-mixed-converse-fiber.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-13:S29",
+      "path": "chan-pak/archive-kps-s29-permutation-shadow-fibers.md"
     }
   ],
-  "next": "6d9b8a067d1356b203f15bc997d57140bce94d1c",
+  "next": "6596bf18f0b6c6995cff2697d6bdf9d57773ba79",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1054,7 +1058,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-13:S29",
+  "next_session_id": "kind-pasteur:2026-11-13:S30",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

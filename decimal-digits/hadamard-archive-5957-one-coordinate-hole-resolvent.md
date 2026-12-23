@@ -41,7 +41,7 @@ Let j0=min{j:r_j>0}, i.e. the first binary digit bank from 5 containing a return
 
 For w=2,…,20 the exact first d are 9,11,16,19,21,25,26,31,35,36,41,45,46,51,55,56,61,65,66.
 
-The Perron radius also has a precise asymptotic. Since all row sums of A' are≤2, its spectral radius λ≤2. The base determinant factors have no positive real zeros in (0,1). In t near 1/2, its nontrivial root equation is
+The Perron radius also has a precise asymptotic. Since all row sums of A' are≤2, its spectral radius λ≤2. The surviving cyclotomic factors have no positive real zeros in (0,1). In t near 1/2, its nontrivial root equation is
 
     (1−2t)(1+t²E(t))+t²/B=0.
 
@@ -79,7 +79,6 @@ for B in (10,100):
     C=A.copy();C[1,2]-=1;C[2,4]-=1;C[1,4]+=1
     a=S.Poly(A.charpoly(t).as_expr(),t)
     b=S.Poly(C.charpoly(t).as_expr(),t)
-    p=list(reversed(a.all_coeffs())) # charpoly coefficient order is reversed below
     # det(I-tA) is characteristic polynomial's descending coefficient list
     old=a.all_coeffs();new=b.all_coeffs()
     if B==10:

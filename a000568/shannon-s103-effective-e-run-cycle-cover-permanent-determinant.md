@@ -40,7 +40,7 @@ where L_ij=1 iff i−j≥3. The p-only part is acyclic; every nonidentity permut
 
 For each individual SCC the p-only matrix I+L is unit triangular; eliminating it integrally leaves one scalar δ_m. Thus the block's Smith form is units and that single possibly zero scalar. The entire adjacency Smith structure can still couple different blocks through offdiagonal entries; no direct-sum Smith assertion is made for all words.
 
-Exact independent recreation of the native constructor tested all 4,180 legal words through order 12 using Bareiss determinants. All 609 words through order 10 were checked with direct subset-DP permanent, and all agree with the product laws. The first signed sequence is 1,0,−1,−2,−2,−1,1,3,4,3,0,−4,−7,...; notably there is a later zero at m=10, whereas singularity of M₂ is already decided by the first forbidden pair. We do not claim a complete zero-index classification for δ.
+Exact independent recreation of the native constructor tested all 4,180 legal words through order 12 using Bareiss determinants. All 609 words through order 10 were checked with direct subset-DP permanent, and all agree with the product laws. The first signed sequence is 1,0,−1,−2,−2,−1,1,3,4,3,0,−4,−7,...; notably there is a later zero at m=10, whereas singularity of M₂ is already decided by the first forbidden pair. The complete zero-index classification is proved in the next section.
 
 ## Archive joins
 
@@ -49,4 +49,21 @@ Exact independent recreation of the native constructor tested all 4,180 legal wo
 * [Faithful chord necklaces](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session103_words_necklaces_20261029/necklaces/FAITHFUL_CHORD_NECKLACES.md) keep cyclic marks; the run product is an exact readout but not a faithful isotype classifier.
 * The gap-three subset recurrence is a stricter spacing variant of Zeckendorf/Ferrers no-adjacent selection. Unlike a generic analogy, the q hub gives the explicit permutation-cycle bijection.
 
-Next: exploit the frozen SCC blocks as named port modules for the full ordered-k observer, and classify zeros of δ using a separate arithmetic recurrence argument. This does not close Chan–Pak or the unrestricted tournament classification.
+## Exact Skolem closure of the run determinant
+
+**The only nonnegative zeros of δ are 1 and 10.** Extend the recurrence backwards (the companion matrix is integral unimodular). It also has zeros at −6,−4,−3. Put
+
+    T=[[0,1,0],[0,0,1],[-1,0,1]],  v_m=(δ_m,δ_(m+1),δ_(m+2))ᵀ.
+
+At the single prime 59, direct modular powering gives
+
+    T^58 = I + 59 D (mod 59²),
+    D=[[24,27,19],[40,24,46],[13,40,11]].
+
+The zero residues of δ_m mod59 for 0≤m<58 are exactly 1,10,52,54,55. This is just 58 recurrence steps (start 1,0,58). Use the actual integer zeros a=1,10,−6,−4,−3 representing these five residue classes. Their vectors v_a are respectively (0,−1,−2), (0,−4,−7), (0,−1,0), (0,0,1), (0,1,1). Hence the first-coordinate derivatives (D v_a)_1 modulo59 are respectively 53,54,32,19,46, all units.
+
+For any t≥1 write T^58=I+59 E over the integers, E≡D mod59. Since δ_a=0, the first coordinate of (I+59E)^t v_a has linear term 59t(Ev_a)_1 of valuation 1+v_59(t). Each term j≥2 has valuation at least j+v_59(t)−v_59(j)≥2+v_59(t), using binom(t,j)=(t/j)binom(t−1,j−1). No higher term can cancel the linear term. Thus δ_(a+58t)≠0 for every t>0, with exact valuation 1+v_59(t). Every nonnegative index in the five possible zero classes is a+58t with t≥0. The only valid t=0 nonnegative indices are 1 and 10. QED.
+
+Consequently the actual adjacency determinant is singular **exactly when an effective e-run has length 2 or 11**. This is a closed specific order-three Skolem problem by one modular period and a named first-order lifting gate; it is not a general algorithm for all linear recurrence zero problems. In particular the entire infinite singular adjacency grammar is now regular, whereas the native ordered-two-path observer is singular whenever any effective run length is at least 2. The strict distinction survives at all other forbidden lengths.
+
+Next: exploit the frozen SCC blocks as named port modules for the full ordered-k observer and its Smith structure. This does not close Chan–Pak or the unrestricted tournament classification.

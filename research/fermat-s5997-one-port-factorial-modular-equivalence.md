@@ -31,6 +31,8 @@ For r>=2:
 
 In every case all uncomputed top-level terms are absent by the relative lengths and marked sign tests. In the induction, knowing smaller g_j R_j etc mod M suffices because every coefficient is an integer multiple of g_j, not merely a multiple after dividing in the residue ring. The leading coefficient is g_r and hence the next weighted register is recovered directly without dividing by a possibly nonunit factorial. This proves necessity. QED.
 
+Independent exact contracted-word enumeration for r=2,3,4 and all four probe types gave only the claimed highest-level statistic, with coefficients 1,2,6 respectively; no higher-level terms survived the differences. These 12 top-row checks are additional controls, not the proof.
+
 ## Consequences and transfer
 
 If all raw profiles were unrestricted, the observer is diagonal factorial after an integral triangular elimination with only powers of two inverted at the base. This resembles S5993's exact chain-observer precision, but here the weight is paid by exchange of physical excursions rather than products of upward matrix transitions. The new matched separator probes remove the redundant factorial of the original transitive helper recipe. At every odd modulus, both necessity and sufficiency now use the same weighted profiles, so no additional modular loss is hidden in the choice of probe.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2330,
-  "next_id": "codex:2026-06-24:S144",
+  "next_index": 2331,
+  "next_id": "codex:2026-06-24:S145",
   "completed": [
     {
       "index": 2283,
@@ -637,6 +637,19 @@
         "2e0f7e49835277c092aa8153eb484a04fcae8661",
         "f75f5b06dad5bac8097674f070865d34ba20720e",
         "4c99a5557d94da159e468d8f958d9092de75c19c"
+      ]
+    },
+    {
+      "index": 2330,
+      "id": "codex:2026-06-24:S144",
+      "source": "19d1cfec6e2c9a6e6d14615018e869da8426230d",
+      "output": "graph-theory/erdos-named-02330-s144-k5-minor-four-shore-exact-deletion.md",
+      "commit": "28f2ac9d1f77d2b853285912d19e4d6485813205",
+      "proof": "all-order rooted K_{m+1} minor oracle and sharp K5-minor deletion of K4,n, exact extremizers",
+      "support": [
+        "1dca8ee19e1b6f9570f625f9a1423bba245804c8",
+        "2afa95649e5430cb942b5879dc95dc6744a61e58",
+        "788e6d9fc40985c8861b407d7869250478055991"
       ]
     }
   ],

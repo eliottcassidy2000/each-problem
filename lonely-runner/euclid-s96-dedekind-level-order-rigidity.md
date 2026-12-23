@@ -1,0 +1,19 @@
+# S96 — exact Farey-backbone classification and order spectrum
+
+Source [mac-mini July 14 S96](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2229-from-mac-mini-2026-07-14-mac-mini-s96-honest-negative.md). It distinguished the genuine mod-6 congruence of 14a from the finite covering-min denominator. S95's full Eisenstein lift and this proof make that separation exact.
+
+**Theorem.** For integers n>=2, k>=1, M=kn+1,
+s(n,M)=(k-n)(M-1)/(12M).
+Thus for n→infinity along this chart, bounded Dedekind sums iff j=n-k is bounded; any convergent finite limit is -j/12 for one eventually constant integer j. In particular the -1/12 limit uniquely forces k=n-1 *within this chart*, and the finite correction is then exactly 1/(12 M). This does not assert membership in the chart for genuine LRC witnesses.
+
+Proof: Dedekind reciprocity gives 12s(n,M)=n/M+M/n+1/(nM)-3-12s(M,n). Since M≡1 mod n, 12s(M,n)=(n-1)(n-2)/n. Substituting M=kn+1 simplifies to the displayed expression. Since M≥n+1, (M-1)/M tends to one uniformly. The integer j must be bounded whenever the sums are bounded. A convergent sequence of bounded integer j has one eventual value by the fixed gap 1/12.
+
+**Exact multiplicative-order dichotomy.** Fix j, write M=n²-jn+1, and take n≥max(3,j+2). For j=-2,-1,0,1,2 the order of n mod M respectively is lcm(2,n+1),3,4,6,n-1. Indeed n²=jn-1. The middle three give n³=1, n²=-1, n³=-1 respectively; checking proper divisors gives exact order (M>2, n≠1,-1 mod M as needed). At j=2, n=1+(n-1) in Z/(n-1)²; binomial expansion yields order n-1. At j=-2, n=-(1-(n+1)) in Z/(n+1)²; an odd power cannot give 1 modulo n+1 for n≥3, so order lcm(2,n+1).
+
+For |j|≥3 put λ=(|j|+sqrt(j²-4))/2. Any order t obeys M≤λ^t+λ^(-t)+2 and therefore t≥log(M-3)/log λ (when M>3). Let β be a root of X²-jX+1, β'=1/β. Evaluation β↦n mod M gives a ring map from Z[β] to Z/M. If n^t=1 mod M, Norm(β^t-1)=2-(β^t+β'^t) is divisible by M: after evaluation the first factor vanishes, and the conjugate evaluates to (j-n)^t-1. The norm is nonzero, since |β|≠1. Bounding its absolute value proves the assertion. Thus fixed non-growing order within this family occurs precisely at the three elliptic indices -1,0,1; the two parabolic indices have linear order, and all hyperbolic indices grow at least logarithmically. This is an exact order-spectrum version of the three planar/solid transition vocabulary, not an identity with Moore graph existence.
+
+Computations: 2,940 exact Dedekind sums n=2..50,k=1..60; use integer numerator sum[(2x-M)(2(nx mod M)-M)] over x=1..M-1 and compare 3*sum=M(k-n)(M-1). For n=3..100,j=-2..2, 490 exact orders. For n=8..100 and j in {-7,-6,-5,-4,-3,3,4,5,6,7}, 930 exact order/norm divisibilities using T0=2,T1=j,T_t=jT_(t-1)-T_(t-2). No floating-point reliance.
+
+Crosswalk: archived S95 mod-six coefficient lift is a different observer from this one-step Farey map. Old signed Collatz cyclic carry uses a determinant 2^L-3^h, analogous to the integer norm detecting a return, but does not control growth here. The Zeckendorf Ferrers terminal carry keeps the coefficient of the preceding rung, as does the second-order norm recurrence. The old one-rotation three-gap archive distinguishes actual marked residues rather than marginal gaps. Peer S88 signed divisor-resampling and S89 low-bit register similarly distinguish a finite decoder from a global rigidity claim. The two 6s (rational torsion and order of n mod Phi6(n)) now have an exact separate classification.
+
+This is not a proof of LRC14, Collatz, or Chan–Pak. Under the one-step chart, the Dedekind limit alone does specify the eventual polynomial family without any modular-form congruence; establishing that all extremal runner witnesses belong to this chart remains missing.

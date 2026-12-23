@@ -1227,9 +1227,13 @@
     {
       "session": "dated-erdos23_session_synthesis_20261130",
       "path": "erdos23/archive-nov30-sharp-linear-odd-cycle-stability.md"
+    },
+    {
+      "session": "dated-2026-12-22_all_period_prime_square_filtration",
+      "path": "pi-digits/archive-sharp-difference-nilpotence-on-cyclic-tapes.md"
     }
   ],
-  "next": "sessions/2026-12-22_all_period_prime_square_filtration",
+  "next": "sessions/2026-12-22_all_prime_power_pointwise_section_count",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1250,7 +1254,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-2026-12-22_all_period_prime_square_filtration",
+  "next_session_id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

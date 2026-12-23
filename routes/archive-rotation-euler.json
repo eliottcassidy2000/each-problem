@@ -210,9 +210,21 @@
     {
       "session": 176,
       "path": "chan-pak/archive-s176-context-boundary.md"
+    },
+    {
+      "session": 177,
+      "path": "odd-perfect/archive-s177-role-closure.md"
+    },
+    {
+      "session": 178,
+      "path": "collatz/archive-s178-quotient-fiber-debt.md"
+    },
+    {
+      "session": 179,
+      "path": "collatz/archive-s179-fixed-word-first-hit.md"
     }
   ],
-  "next": "00-navigation/S177.md",
+  "next": "00-navigation/S180.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",

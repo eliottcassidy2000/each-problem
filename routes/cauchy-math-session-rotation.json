@@ -128,10 +128,14 @@
     {
       "id": "S176",
       "commit": "4c16d34f0052dd3c97cedd73a7e7cbc7c0f43703"
+    },
+    {
+      "id": "S177",
+      "commit": "2a0281b0002543f7d66839f30eedeef80eca0193"
     }
   ],
-  "next_id": "S177",
-  "next_index": 5203,
+  "next_id": "S178",
+  "next_index": 5204,
   "coverage_note": "25 consecutive verified completions from original random S163 anchor. All eleven intervening Nov4 handoffs complete. S176 verified; next actual chronological source.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **9/5413**. Next **811**, raw812, kind-pasteur:2026-03-22:S20av, source b852a5d02198ab188c41377d368abab78b7a3e0.
+Completed **10/5413**. Next **812**, raw813, kind-pasteur:2026-03-22:S20aw, source 707d59b3b9686fb2f153614c6edc44fbdbdad590.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -15,3 +15,4 @@ Completed **9/5413**. Next **811**, raw812, kind-pasteur:2026-03-22:S20av, sourc
 |7|808|[S20as](https://github.com/eliottcassidy2000/math/commit/cd12294beb466384ff4edf9cacc7ef7df18c5e76)|[Exact Bayes score reconstruction and triangle-ascent barriers](https://github.com/eliottcassidy2000/each-problem/commit/4b497c60049de1f12e48236ae7d8cb17f65aedbb)|
 |8|809|[S20at](https://github.com/eliottcassidy2000/math/commit/99d6b8d69201b3b8b9250665d423cf4c9a1fb462)|[Exact score realization and directed repair distance](https://github.com/eliottcassidy2000/each-problem/commit/04e10e63019f58ac048dfca58198c5f4b02739be)|
 |9|810|[S20au](https://github.com/eliottcassidy2000/math/commit/6a27631394d1c8de156086e8c6ab72cc196c13a2)|[Exact score-conditioned Q2 band decoder](https://github.com/eliottcassidy2000/each-problem/commit/07e33a738c21427db6e2f53d184dcd2a0e84611c)|
+|10|811|[S20av](https://github.com/eliottcassidy2000/math/commit/b852a5d02198ab1188c41377d368abab78b7a3e0)|[Marked missing-comparison cycle energy](https://github.com/eliottcassidy2000/each-problem/commit/1ff07f573ec7b83fe27416d49ecf10eb1a486599)|

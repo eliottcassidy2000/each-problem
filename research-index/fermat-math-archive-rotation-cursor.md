@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **107/7425**. Next expanded **6043**, base 1341 chanpak_machin_blue_farey_20261118. Wrap at 7424→0 until 5936.
+Completed **108/7425**. Next expanded **6044**, base 1342 chanpak_machin_collatz_lift_20261118. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -113,3 +113,4 @@ Completed **107/7425**. Next expanded **6043**, base 1341 chanpak_machin_blue_fa
 | 6040 | 1338 | chanpak_half_grid_selector_20261118 | [Full-prefix bilateral limit](https://github.com/eliottcassidy2000/each-problem/commit/0756364da4a7c37d8fae42c74d36fe3d45f2b9ae) |
 | 6041 | 1339 | chanpak_induced_gap_three_slot_descent_20261118 | [Sharp asymptotic inverse tariff](https://github.com/eliottcassidy2000/each-problem/commit/804cd8eddeb0d4d17982bb500154ce999a5685bf) |
 | 6042 | 1340 | chanpak_log_induced_gap_cutoff_20261118 | [Polynomial induced-gap height fence](https://github.com/eliottcassidy2000/each-problem/commit/7faba75c161fb6f625681bf1819d3f4e2f0c0220) |
+| 6043 | 1341 | chanpak_machin_blue_farey_20261118 | [Odd Farey million frontier](https://github.com/eliottcassidy2000/each-problem/commit/b9748f526277d3993b7480f7df31c48009825eb0) |

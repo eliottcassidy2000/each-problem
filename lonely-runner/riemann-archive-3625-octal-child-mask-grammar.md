@@ -1,0 +1,38 @@
+# S263: octal child-mask calculus replaces the odd-runner shrink
+
+Pass 61/5047, frozen index3625. [Klein S263](https://github.com/eliottcassidy2000/math/commit/785111d4cf8ee25e8154b757510e396426cbaf2c) correctly retracts the finite Route-B claim. However "the even runners are auto-safe" only holds at an even modulus with one strict danger mark, i.e. 16<=q<=28. At every even q>=30, v=2,t=1/q gives 0<2/q<1/14, so the assertion fails. The sample median six odd speeds is not a divisor-completeness consequence; one even speed divisible by every even d<=13 and twelve distinct odd speeds, including 1, already give a DC tuple with twelve odd speeds (choose some odd speeds divisible by 3,5,7,9,11,13). Retaining only odds also admits the trivially excellent phase t=1/2 and discards every even runner's obstruction.
+
+Here is a scale-stable replacement: not one odd subfamily but the first THREE 2-adic valuation layers, plus a recursive lower bank. It has a sharp physical combinatorial grammar.
+
+## Octal child mask (exact)
+
+Let R=2^a>=4 and p be a fixed odd residue mod R. Its eight unit children at denominator 8R are p+jR, j=0,...,7. They are eight distinct folded classes over [p] in G_R (choose the representative p, not -p). For speed v write k=v_2(v). A child is blocked precisely when |v(p+jR)|_(8R)<8R/14, where |.|_Q is least unsigned residue distance.
+
+- k=0: exactly one or two children; two iff ||vp/R||>3/7. A double hits adjacent slots in the circular order induced by the odd multiplier v mod8: hence exactly one even and one odd j.
+- k=1: either zero or two children. Two iff ||(v/2)p/R||<2/7; the pair is one antipodal pair {j,j+4}.
+- k=2: either zero or four children. Four iff ||(v/4)p/R||<1/7; the set is an entire parity shore.
+- k>=3: either zero or all eight; all iff ||(v/8)p/R||<1/14. Thus these speeds really do reduce to a lower bank, without losing their exact phase.
+
+Proof: on a child fiber the actual phases form an arithmetic orbit with step v/8. For k<3 there are 8/2^k equally spaced phase positions, each repeated 2^k times. Rescale their spacing to one: we count the integers strictly within 4/(7*2^k) of (v/2^k)p/R, with the named j recovered by the unit multiplier v/2^k. At k=0 this count is one or two, at k=1,2 at most one. The stated thresholds follow. No boundary ambiguity because a dyadic rational cannot equal an odd-numerator fraction with denominator7. For k>=3 the step is integral, so the phase is constant.
+
+In particular any parent clearing all v/8 for speeds divisible by 8 has at least 8 minus the sum of the first three valuation-layer mask sizes safe children (if positive). This is sharper than a global count of coprime speeds and works at every rung. It prices the exact place where an even speed is dangerous, not its mere evenness.
+
+## Sharp local family: K(4,4), antipodal matching, two shores
+
+For R>=64 **every mask of each of these types is realized at every fixed odd parent p** by some positive speed of the indicated valuation. Odd rows give any singleton or any opposite-parity pair (8+16 masks); valuation1 gives an empty mask or any of the four antipodal pairs; valuation2 gives empty or either parity shore; valuation>=3 gives empty or full. For independent rows, choose distinct positive speeds realizing the masks by adding distinct multiples of 8R.
+
+Proof of realization for odd double {i,j}: choose odd u with (j-i)u≡1 mod8. As v ranges over v≡u mod8, the first marked residue z=(p+iR)v mod8R ranges over one whole congruence class mod8. To hit both specified children choose z in (-4R/7,-3R/7) mod8R; interval length R/7>8 guarantees a representative. The next marked residue after step +R then lies in (3R/7,4R/7), and all others miss. For a singleton choose z in (-3R/7,3R/7). For the antipodal and parity-shore masks, fix valuation 1 or2, choose the desired marked z within (-4R/7,4R/7) with that valuation residue, and the other phase positions are spaced by 2R or4R respectively. The zero mask is obtained by choosing the first phase away from the small arc after all distinct steps; either full or empty is available at k>=3 by taking v giving product z=0 or4R mod8R. Sizes are literal, not just possible counts.
+
+Therefore (conditional on no full row), write S,D,P,Q for numbers of singletons, opposite-parity doublets, antipodal pairs and parity shores. Existence of a full eight-child obstruction with these supplies is equivalent to the following exact small integer test. Choose q_0,q_1∈{0,1}, q_0+q_1<=Q, and p_0,p_1∈{0,1,2}, p_0+p_1<=P. Put r_i=max(0,4-4q_i-2p_i). There is an obstruction iff some choice satisfies
+max(0,r_0-D)+max(0,r_1-D)<=S.
+Indeed the shore/antipodal rows cover at most the indicated two disjoint pairs per shore, and a double can cover at most one residual site on EACH shore. Conversely arrange those rows first, then choose D cross edges to cover as many residual elements as possible on each shore independently (every cross edge exists), and use the singletons to cover what's left. Unused rows may repeat patterns. On physical fixed-speed data the actual union still matters; this theorem characterizes possible obstructions, not their occurrence. Eg four doublets can fill both shores, but three never can; one parity shore plus two antipodal pairs on the other gives full cover without any odd speed.
+
+Exact controls: 87,234 (R,p,v) rows over R=4,8,16,32,64,128, every p odd, every 1<=v<8R, passing all count and mask identities and all realization sets for R>=64. Exhaustive union DP over all 675 supply tuples 0<=S<=8, 0<=D,P<=4, 0<=Q<=2 agrees with the criterion. Reproduce by constructing singleton masks 1<<j, cross masks (1<<i)|(1<<j) for opposite parity, antipodal masks (1<<j)|(1<<(j+4)), j<4, and shore masks 85 and170; start with {0}, OR each allowed row mask, compare membership of 255 with formula.
+
+## Three archive roots and peer response
+
+- [Marked self-dual dyadic cover / six free chords](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/self-dual-dyadic-cover-and-marked-tiling.md): the 64-case tournament cube partitions by first-one position, but the temporal update needs higher marks. Our eight child labels likewise must retain the relevant three residue bits; the counts are not a transition rule for all higher phases.
+- [Squarefull primitive-layer law](https://github.com/eliottcassidy2000/translations/blob/main/lonely-runner/erdos-s163-sieve-weight-to-prime-power-layer.md): inverse-unit mass and primitive capacity differ. Here a named even row can block a complete parity shore although its unit classification alone would discard it.
+- [Rule90 and 1/49 danger-comb baseline](https://github.com/eliottcassidy2000/numerology/blob/main/49/euler-rule90-danger-comb-harmonic-baseline.md): mask union is physical cover bookkeeping, not XOR parity. In our octal grammar the opposite-shore pairs form K4,4 rather than an undifferentiated six-bit count, and two overlapping masks can have identical XOR but distinct cover union.
+
+Peer [Klein S27 endpoint-tape energy](https://github.com/eliottcassidy2000/each-problem/commit/0dfb675a61809be1e9a9910344016c971bb16d98) asks whether the sevenfold rigidity bounds primitive height inside an owner slice. Our earlier S262 cylinder shows residue marks alone cannot bound physical height; an exact lift menu here determines whether each parent survives one more octave, but no upper bound on actual speed heights follows. The new useful question is whether the sevenfold or octal grammar forces a surviving physical path using correlations of successive named layers, not simply their capacities. Neményi's joint-register mixing result likewise does not ensure a minimal full bank. No global LRC14 proof is claimed.

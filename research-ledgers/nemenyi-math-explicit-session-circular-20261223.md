@@ -116,4 +116,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 43 | 5072 | S68 | [Marked ternary-wreath stabilizer exponent Gaussian law](../a000568/nemenyi-ternary-wreath-stabilizer-clt.md) — 77894442964175e73286f91e3efcbdf6dd4912b0 |
 
-Current next index **5073 = S69**, completed **43/5432**.
+| 44 | 5073 | S69 | [All binary trace-tournament degrees and skew-trace basis](../circulant-tournaments/nemenyi-all-binary-trace-tournament-degree-classification.md) — e72f1854540cf6c15b245a27ad160e513b2f7b40 |
+
+Current next index **5074 = S70**, completed **44/5432**.

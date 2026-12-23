@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5268,
+  "next_index": 5269,
   "completed": [
     {
       "index": 5227,
@@ -255,6 +255,12 @@
       "id": "S228",
       "commit": "05992bd31a1ca09d0b4e1f4b9312cf6b1e33abdb",
       "path": "tournaments/hardy-math-lap-041-s228-recursive-collar-integral-horizon.md"
+    },
+    {
+      "index": 5268,
+      "id": "kind-pasteur:2026-11-09:S18",
+      "commit": "edad6cba131590178c74c9fc71f19f634856fc32",
+      "path": "tournaments/hardy-math-lap-042-kps18-apex-response-smith.md"
     }
   ],
   "initial_manifest": {

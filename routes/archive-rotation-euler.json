@@ -1547,9 +1547,13 @@
     {
       "session": "opus:2026-03-06:S6",
       "path": "tournament-tiling/archive-mar06-opus-s6-signed-cover-inverse.md"
+    },
+    {
+      "session": "opus:2026-03-06:S7",
+      "path": "tournament-tiling/archive-mar06-opus-s7-score-defect-two-pulses.md"
     }
   ],
-  "next": "4309986ad80b5899ad16e5d6516eeb70f3f075ec",
+  "next": "180dfd50e8b7f2b63aff3a870c72ff802b3ea2b6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1570,7 +1574,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S7",
+  "next_session_id": "opus:2026-03-06:S8",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

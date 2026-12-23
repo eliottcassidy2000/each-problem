@@ -1559,9 +1559,13 @@
     {
       "session": "opus:2026-03-06:S10",
       "path": "tournament-tiling/archive-mar06-opus-s10-hook-positive-prefix.md"
+    },
+    {
+      "session": "opus:2026-03-06:S11b",
+      "path": "tournament-tiling/archive-mar06-opus-s11b-exact-seven-star-spectrum.md"
     }
   ],
-  "next": "f3cc268ebce2628ed6cba0acc04be4c050c3be26",
+  "next": "f7fef84cc2c42db7f10a9bc9e60e2e09cf5c1b66",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1582,7 +1586,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S11b",
+  "next_session_id": "opus:2026-03-06:S12",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

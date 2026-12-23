@@ -134,4 +134,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 52 | 5081 | opus:2026-10-27:S65 | [Stationary 3-adic Syracuse singular spectrum via weighted cycle](../collatz/nemenyi-3adic-syracuse-singular-weighted-cycle-reduction.md) — 830c36a2f09f4dc051d0c884fba5661e8cf4a87d |
 
-Current next index **5082 = opus:2026-10-27:S66** (receipt fbc89240231927f0eb6d1039d4006fd60d8b08d6), completed **52/5432**.
+| 53 | 5082 | opus:2026-10-27:S66 | [General centered-grid multiplier order and two-torsion ideal](../quadratic-fields/nemenyi-centered-grid-general-multiplier-two-torsion.md) — 243fc873ed5d2c6bf0719b4f015b79dceca1d1bf |
+
+Current next index **5083 = S73**, completed **53/5432**.

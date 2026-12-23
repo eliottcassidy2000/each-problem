@@ -230,10 +230,18 @@
       "output": "fractran/shannon-opus-s070-optimal-selector-word-cylinders.md",
       "commit": "984efa44736d428d531c793776dcf61ad0a877a1",
       "proof": "optimal selector and asymmetric digit stencil, exact word period and least seed via forbidden antichain; 67062 cylinder checks"
+    },
+    {
+      "index": 5134,
+      "raw_index": 5139,
+      "id": "opus:2026-10-31:S71",
+      "output": "fractran/shannon-opus-s071-prime-tournament-flag-machine.md",
+      "commit": "1b046c4bc561ede30ff01bd9e9c720fc658944d3",
+      "proof": "three-phase tournament simulation with one dormant guard prime, prime completion, 9134 unguarded and 9718 guarded checks"
     }
   ],
-  "next_index": 5134,
-  "next_id": "opus:2026-10-31:S71",
+  "next_index": 5135,
+  "next_id": "S121",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -262,6 +270,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5139,
+  "raw_next_index": 5140,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

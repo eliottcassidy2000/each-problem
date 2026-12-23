@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2315,
-  "next_id": "codex:2026-06-23:S129",
+  "next_index": 2316,
+  "next_id": "codex:2026-06-23:S130",
   "completed": [
     {
       "index": 2283,
@@ -442,6 +442,19 @@
         "a3eff5ffc5c951cb9d288e84219bb2377c9106b2",
         "4cd2fed8098003f61a3f485b9fc51e1b94e45194",
         "a31da1f348bc452150b8fbaf1aef56e5fc44cd1f"
+      ]
+    },
+    {
+      "index": 2315,
+      "id": "codex:2026-06-23:S129",
+      "source": "b10754df",
+      "output": "unit-distance/erdos-named-02315-s129-all-embeddings-degree-four-exclusion.md",
+      "commit": "1dcf02b18296236fa7300c98ea131e646ade2bdc",
+      "proof": "all embeddings of five 57-edge cores exclude degree-four extension; 29925 exact named cases, 5 final rank contradictions",
+      "support": [
+        "a14a24ca455c14eb1b879303fb732ac74fa9ce40",
+        "1a5b421073f8331a5e3da72bd15c1c0dc65ca35e",
+        "568162faf74d5e5fe8b4055807295c7b9dd5708c"
       ]
     }
   ],

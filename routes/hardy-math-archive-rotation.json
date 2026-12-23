@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5293,
+  "next_index": 5294,
   "completed": [
     {
       "index": 5227,
@@ -405,6 +405,12 @@
       "id": "S243",
       "commit": "9c1728324d8ff041ed51d4ea97e5068cef6133a8",
       "path": "chan-pak/hardy-archive-5292-compact-gap-population-height-law.md"
+    },
+    {
+      "index": 5293,
+      "id": "S244",
+      "commit": "e4183a123143259438f4e4ea371531bbcf6f075b",
+      "path": "chan-pak/hardy-archive-5293-sparse-scalar-countermodels-anchor-cost.md"
     }
   ],
   "initial_manifest": {

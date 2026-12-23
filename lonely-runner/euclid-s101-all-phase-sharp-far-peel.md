@@ -1,0 +1,19 @@
+# S101 — universal all-phase far-peel bound; unsafe is not loose
+
+Source [S101 receipt](https://github.com/eliottcassidy2000/math/commit/70ab1909ca99e15e2a08b92510da1858b9abdb37), THM-751 addendum and source script classify aligned, safe, unsafe but give a quantitative estimate only at alignment. They hypothesize unsafe implies M>=.18 and that repeated clean peeling plus a terminal sieve closes the binding stratum. Neither follows from the reported census. The aligned inequality in fact extends to EVERY phase with a sharper marked form.
+
+**Theorem.** For finite positive integer speeds P, B=max P, any t0 with μ=min_{p in P}||pt0||, and any additional positive integer w, put s=||wt0||. Then
+M(P∪{w}) >= μ − (B/(B+w))(μ−s)_+.
+In particular M(P∪{w}) >= M(P) w/(B+w), unconditionally when t0 is an old maximizer. If s>=μ at a maximizer then equality M(P∪{w})=μ. This is sharp as a phase-oblivious universal bound at all even integral ratios w/B.
+
+Proof: if s>=μ, no shift required. Otherwise choose direction ε in {-1,1} that moves wt0 away from its nearest integer, arbitrarily choose at an integer. Set h=(μ−s)/(B+w), t=t0+εh. Then ||wt||=s+wh<=μ<=1/2, so no wrap across a half-integer. Each existing distance is >=μ−Bh by the Lipschitz property. These two lower bounds equal (wμ+Bs)/(B+w). This also works for any old marked lower bound μ, not merely a maximizer.
+
+Sharpness: take P={B}, w=kB with k even. Writing x=Bt mod1, z=|x-1/2|, old distance=1/2-z, new <=kz because k/2 integer. Their min is <=k/(2(k+1)), attained at z=1/(2(k+1)). This is exactly μ w/(B+w), μ=1/2. No additional polynomial argument can improve the uniform factor without using more geometry.
+
+Corollaries: a target δ<μ survives every phase if w>=Bδ/(μ−δ). For a chain increasing maxima B_i and added w_{i+1}, repeated application gives margin >=μ0∏ w_{i+1}/(B_i+w_{i+1}), whether aligned or unsafe. Sufficient Σ B_i/w_{i+1} <= log(μ0/δ) by log(1+x)<=x. Conversely, merely terminating at a noncovering core with margin δ supplies no slack for the product proof; the terminal sieve alone does not close an aligned recursion.
+
+The S99b fixed core P={1,3,4,9,...,17}, v>221, has unique maximizing times ±10/21, margin2/21. Choosing v=2 mod21 makes old far phase s=1/21, nonaligned unsafe at both maxima. (E.g. v=233.) Nonetheless its exact full margin (2v-4)/(21(v+4)) <2/21<.10, so this is an infinite counterfamily to the S101 unsafe>=.18 proposal, including literal min1 and nine near-AP speeds. It is not an LRC counterexample. The sharper exact asymmetry uses true slopes 17 and4, as in our S99b proof.
+
+30,996 exact controls: take P=1..B, B=1..15, reduced t0=x/d, d=2..25, x=1..24 with x<d; skip μ=0; w=B+1..B+12. Compute old minimum m/d, s as centered residue/d. Shift numerator x(B+w) in denominator d(B+w) by ±(m−s_num) if needed. Check all clocks by integer cross multiplication, every claimed bound. This is a replay, not the proof.
+
+Crosswalk: old S306 two-peak phase peel can exploit local slopes beyond the global Lipschitz bound; S97 exact first-shadow grammar distinguishes a constraint on the chosen first tooth from the actual safe maximum; signed Collatz first-drop join marks a directional phase rather than simply absolute height. Peer's S235 shared-prime component peel and S54 maximal-divisor owner potentially supply independent shift choices to improve repeated products (not assumed here). The unconditional inequality removes the alleged qualitative distinction between aligned and unsafe phases at the level of the uniform bound; global LRC14 still requires terminal slack or a sharper coupled certificate.

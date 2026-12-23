@@ -242,4 +242,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 106 | 5135 | opus Oct31 S70 | [Exact FRACTRAN selector period and digit radius](../fractran/nemenyi-exact-selector-period-digit-radius.md) — db5e889e7c9da0a6132143fee8f9cb17d41968dd |
 
-Current next index **5136 = opus Oct31 S71**, completed **106/5432**.
+| 107 | 5136 | opus Oct31 S71 | [Tournament FRACTRAN last-exit compiler](../fractran/nemenyi-tournament-edge-counter-last-exit-compiler.md) — 38481a9620d0cb14b6eac3f90803bdbe0e553b4f |
+
+Current next index **5137 = S121**, completed **107/5432**.

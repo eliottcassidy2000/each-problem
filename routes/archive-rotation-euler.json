@@ -979,9 +979,13 @@
     {
       "session": 280,
       "path": "chan-pak/archive-s280-chronological-smith.md"
+    },
+    {
+      "session": 281,
+      "path": "chan-pak/archive-s281-preparation-clock.md"
     }
   ],
-  "next": "00-navigation/S281.md|05-knowledge/results/session281_chanpak_20261112",
+  "next": "05-knowledge/results/session282_chanpak_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1002,7 +1006,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S281",
+  "next_session_id": "S282",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

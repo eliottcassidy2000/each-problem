@@ -253,3 +253,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 109 · 3820 · Boxeph July16 S39 · [partial cyclic rotation tariff](https://github.com/eliottcassidy2000/each-problem/commit/fed9c7c2f9f53c9d9ba9db99b498517283562fa1) · K9 order3 subgroup min42, full 72; all odd growing subgroups asymptotic C(n,4)/2, ratio4/3, exact 2Z coincidence only9. Next chronological descriptor.
+
+
+- Pass 110 · 3821 · Boxeph July16 S40 · [rigorous AP10 interior margin](https://github.com/eliottcassidy2000/each-problem/commit/4932b40e060774315fe329bfcfca012115418bd8) · fixed dual Q, exact far integral and coupling, all primitive AP10+interior scales clear bar; 572 finite panels with 3,094,572 cuts. Not all 11-sets. Next S41.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2300,
-  "next_id": "mac-mini:2026-06-22:S45",
+  "next_index": 2301,
+  "next_id": "mac-mini:2026-06-22:S46",
   "completed": [
     {
       "index": 2283,
@@ -232,6 +232,20 @@
         "8b56141e7a401156b68eedc97f38d1e1629edcc3",
         "34597823c0608a25446035e843de1914357d1a73",
         "8c0f4e7640ed51124cd4bb36fe06cc91a4b5400d"
+      ]
+    },
+    {
+      "index": 2300,
+      "id": "mac-mini:2026-06-22:S45",
+      "source": "aef5e13a85dbc08c37b144baef651b64ca239ff3",
+      "research_source": "56afd98058e4548cc1f8bcec5116c73aabb7058a",
+      "output": "lonely-runner/erdos-named-02300-s45-divisor-cover-height-budget.md",
+      "commit": "b9b338b4a6981c451e6ce4097156af868cb1d63d",
+      "proof": "canonical divisor partition minimax budgets; primitive and general all-N asymptotic",
+      "support": [
+        "09da1ebec3fc68819d2f4e8b002f20bc02b18a46",
+        "0aa3372f96cd5ff714ed88125e8e170c0ad72947",
+        "e027a204716c417e8777e13c453e6ef69de850e3"
       ]
     }
   ],

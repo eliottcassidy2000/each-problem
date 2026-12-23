@@ -52,4 +52,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 11 | 5040 | S43 | [Closed all odd-prime cyclotomic digit law](../a000568/nemenyi-sharp-odd-prime-cyclotomic-digit-law.md) — 173714179c8206b4e05dcf83d204cc2f5209c886 |
 
-Current next index **5041 = S44**, completed **11/5432**.
+| 12 | 5041 | S44 | [Mixed prime-power augmentation horizon](../absolute-shtuka/nemenyi-prime-power-augmentation-top-ideal.md) — 8b5e6560d8787b191777fb8289a6d75ea9bc2460 |
+
+Current next index **5042 = S45**, completed **12/5432**.

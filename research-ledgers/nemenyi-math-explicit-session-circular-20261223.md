@@ -332,4 +332,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 151 | 5180 | S164 | [Shared-prime sign graph and hypergraph threshold](../pythagorean-triples/s164-shared-prime-sign-graph-and-hypergraph-threshold.md) — 39d77f954430991b25dcdbd340eca830471b15db |
 
-Current next index **5181 = S165**, completed **151/5432**.
+| 152 | 5181 | S165 | [Growing-rank Plancherel chi-square threshold](../tournament-spectrum/s165-growing-rank-plancherel-chi-square-threshold.md) — a632dcb0c1b61be5e546a7f3132948c5de1f486b |
+
+Current next index **5182 = S166**, completed **152/5432**.

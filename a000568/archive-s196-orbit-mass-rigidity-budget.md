@@ -1,0 +1,5 @@
+# The path-orbit mass gives a census consistency check
+
+[S196](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S196.md) identifies the marked-path mass with (2^{\binom{n-1}{2}}). For a fixed order, let (M_h) count unlabelled classes with H=h. Then the exact difference between `Σ_h h M_h` and the marked-path mass is `Σ_{T nonrigid} H(T)(1−1/|Aut(T)|)`. Since tournament automorphism groups have odd order, each nonrigid class contributes at least (2H(T)/3). Therefore a nonnegative residual of zero certifies rigidity throughout a proposed complete census, and a residual smaller than (2h_0/3) rules out any nonrigid class with H≥h₀ within that census. This check only works when the unweighted counts and total orbit mass refer to the same order and completeness convention; it is not a way of deriving a complete census.
+
+For a fixed h the contribution is integral because H/|Aut| is integral. This singles out a concrete missing statistic when translating A000568 class counts into the fixed-path tiling model: the path mass weights each class by a free orbit count rather than one.

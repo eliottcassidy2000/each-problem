@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2361,
-  "next_id": "codex:2026-06-26:S170",
+  "next_index": 2362,
+  "next_id": "codex:2026-06-26:S171",
   "completed": [
     {
       "index": 2283,
@@ -1040,6 +1040,19 @@
         "8adebe6e9ad968df07e4de77642d2e549acaa33d",
         "241c1836080b1404148ce7980a6982cc8bfc608a",
         "f225ac687906bc0a7a86279f5e0e3006ffeb4559"
+      ]
+    },
+    {
+      "index": 2361,
+      "id": "codex:2026-06-26:S170",
+      "source": "66b090e575f2dc414bd1999bb01fa9d3eabe5ec2",
+      "output": "lonely-runner/erdos-named-02361-june26-s170-fibbinary-three-clock-repair.md",
+      "commit": "4efc372172ee2c46e08ef3a1155b58941610e4b5",
+      "proof": "All-height strict 13-speed fibbinary family for max valuation<=6; four exact minimum two-clock covers and 2304 third-clock lifts, minimum 22 units.",
+      "support": [
+        "a0e36e99c2487df37540025ec123959a1b7ccb50",
+        "01776a38760233330a1ce184176bf1a36559f191",
+        "1fadaf88262116173c6729d5fe4ed9b6bfd4774b"
       ]
     }
   ],

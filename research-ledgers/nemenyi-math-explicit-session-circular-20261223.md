@@ -438,4 +438,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 204 | 5233 | S213 | [Exact half-bound defect O/Z carrier](../tournament-spectrum/s213-exact-half-bound-defect-oz-carrier.md) — f18bfa01ae1a0aa9d39fe59ef336295df8ae9865 |
 
-Current next index **5234 = kind-pasteur:2026-11-07:S14**, completed **204/5432**.
+| 205 | 5234 | kind-pasteur:2026-11-07:S14 | [Exact Carmichael chamber generating functions](../tournament-spectrum/kps-s14-exact-carmichael-chamber-generating-functions.md) — c55c678450a80b423de621a2159149181c0f395a |
+
+Current next index **5235 = kind-pasteur:2026-11-07:S15**, completed **205/5432**.

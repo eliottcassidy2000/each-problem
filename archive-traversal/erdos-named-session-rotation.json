@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2316,
-  "next_id": "codex:2026-06-23:S130",
+  "next_index": 2317,
+  "next_id": "codex:2026-06-23:S131",
   "completed": [
     {
       "index": 2283,
@@ -455,6 +455,19 @@
         "a14a24ca455c14eb1b879303fb732ac74fa9ce40",
         "1a5b421073f8331a5e3da72bd15c1c0dc65ca35e",
         "568162faf74d5e5fe8b4055807295c7b9dd5708c"
+      ]
+    },
+    {
+      "index": 2316,
+      "id": "codex:2026-06-23:S130",
+      "source": "1bb78f963f70fa8753f196e38836721aa26c5b84",
+      "output": "lonely-runner/erdos-named-02316-s130-homogeneous-farey-mutation-classification.md",
+      "commit": "8eaa8f7dedf8a5ad83ac7e0bc7023a0d5fba2334",
+      "proof": "exact homogeneous polynomial degree iff universal Farey risk ordering; infinite actual LRC14 counterfamily for unnormalized product and powers",
+      "support": [
+        "122a6b375345e068f6f46edc8d48bd739f7facd4",
+        "ec4f57dedaf61cd7ef93b59a8a64d9ac51105d39",
+        "180680bbaeacd64518b72ce6d5009dab6a7d7e3a"
       ]
     }
   ],

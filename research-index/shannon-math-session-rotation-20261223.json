@@ -46,10 +46,18 @@
       "output": "collatz/shannon-s099-real-intercept-threshold-logarithmic-tail.md",
       "commit": "456b0411192d24875cca6ce9839b804dad34bc74",
       "proof": "exact real moment threshold κ=3.239457... and logarithmic critical tail"
+    },
+    {
+      "index": 5111,
+      "raw_index": 5116,
+      "id": "S100",
+      "output": "collatz/shannon-s100-all-larger-positive-cycle-basin-exclusion.md",
+      "commit": "b2ec34ead2c6a5ee7e7f8321b450cfe29cdc1a1a",
+      "proof": "all positive larger-rail periodic basins excluded; exact expansion and denominator fence"
     }
   ],
-  "next_index": 5111,
-  "next_id": "S100",
+  "next_index": 5112,
+  "next_id": "S101",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -78,6 +86,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5116,
+  "raw_next_index": 5117,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

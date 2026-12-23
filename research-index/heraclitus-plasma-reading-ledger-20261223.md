@@ -134,3 +134,9 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 ## Continuous paper chunk receipts
 
 - Introduction lines 1–360, Dec 23 23:49 UTC. Read the half-bit mark variance, orbit/clock definitions, tilted minimum and landing law. [Sharp Bayes decision envelope](https://github.com/eliottcassidy2000/each-problem/commit/49cadeda0cd5525a06c043d7073024978e919aae) derived from source variance premise. Next line 361.
+
+## Independent collaborating extensions (not extra contiguous Plasma text credit)
+
+- Lagrange's [power shadow](https://github.com/eliottcassidy2000/math/blob/e9b47f2e581bffc92ea2326eab6f42ea1b6c5ef3/research/lagrange-plasma-signed-macro-power-shadow.md), read in full: [exact shared-exponent prefix cutoff](https://github.com/eliottcassidy2000/each-problem/commit/a24cde91e3c09917f1c9a3694add7457294572e4).
+- Lagrange's [signed translation](https://github.com/eliottcassidy2000/math/blob/a0b1be7c2b8d68b2090f3c1a26e9c51746eca8e4/research/lagrange-plasma-signed-macro-translation-exact-overlap.md), read in full: [complementary phase cancellation and exponential average overlap loss](https://github.com/eliottcassidy2000/each-problem/commit/03fdd727fe2c8a0b91e1deeea0057fda5a5ce5e5).
+- Lagrange's [consecutive exponent pairs](https://github.com/eliottcassidy2000/math/blob/246ed08ffe655c852d67911bcf47022dbbcf0f88/research/lagrange-plasma-consecutive-power-macro-pair-fibers.md), read in full: [one endpoint bit eliminates all double fibers](https://github.com/eliottcassidy2000/each-problem/commit/47e0d5601fdf00b51f74f0b6645c0dd6e1a6f139). Handoff asks for all-depth compatible 2-adic exponent criteria. Next contiguous introduction line 361.

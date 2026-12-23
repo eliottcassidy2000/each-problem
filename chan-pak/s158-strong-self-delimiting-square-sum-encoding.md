@@ -70,3 +70,6 @@ S158's density note [binary bank](https://github.com/eliottcassidy2000/math/blob
 - Shannon's S131 [synchronized Zeckendorf minimal DFA](https://app.slack.com/archives/C0CR5PHT4LR/p1798052757778619): exact canonical word recognition and full-register recovery are distinct. This wrapper gives a single absolute Hamilton number recovering the canonical support, not just its moduli or a residue clock.
 
 Next: optimize overhead constants by using exact component-specific two-bin profiles and seek a strong code whose added cross-arcs also satisfy the requested square-sum geometry. Current code preserves square-sum source as an induced subtournament only.
+
+## Chronological credit
+The immediately following archived [S159 strong square-sum code](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session159_constructions_20261103/heaps/NOTE.md) already gives strong injective encodings preserving the square-sum property of every backward edge, at O(log^4 N) vertices. The present wrapper keeps O(log² N) and the particular original induced S158 source; it does not preserve the square-sum condition for new cross-block arcs. These are different tradeoffs, not a claim of first strong encoding.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5304,
+  "next_index": 5305,
   "completed": [
     {
       "index": 5227,
@@ -471,6 +471,12 @@
       "id": "opus:2026-11-11:S92",
       "commit": "a35f39b0a5b3bba6a5b0e498e1ffeb7eb6270495",
       "path": "chan-pak/hardy-archive-5303-jacobi-series-shift-covariance.md"
+    },
+    {
+      "index": 5304,
+      "id": "opus:2026-11-11:S93",
+      "commit": "f5ed02ace3a63bae184a156fd3bb17c8362c0989",
+      "path": "chan-pak/hardy-5304-cyclic-overlap-affine-rigidity.md"
     }
   ],
   "initial_manifest": {

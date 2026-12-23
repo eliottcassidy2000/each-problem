@@ -41,3 +41,7 @@ Original random S33 anchor is now **5031**, S33–S39 occupy 5031–5037 consecu
 | 8 | 5038 | S40 | [Odd composite-cell Burnside census](../a000568/nemenyi-composite-odd-cell-burnside-formulas.md) — 70db0a10e8436adcc2f30e0ad7e5ba73fbd4163c |
 
 Current next index **5039 = S41**, completed **8/5433**.
+
+### System-only heading exclusion
+
+Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agent session). The stable-ID count is **5432**, new TSV SHA256 `136de3964e51e04b4710ca68dbbe0b5bb3d7a9c9cadb79f5faf9470685f3d600`. The original random S33 anchor shifts to **5030**, S33–S40 remain contiguous and complete at 5030–5037. Next **5038 = S41**, completed 8/5432. Wrap after 5431 and stop at 5030.

@@ -551,9 +551,17 @@
     {
       "session": 199,
       "path": "chan-pak/archive-s199-adjoint-confluent-observer.md"
+    },
+    {
+      "session": 200,
+      "path": "chan-pak/archive-s200-synchronized-prime-filter.md"
+    },
+    {
+      "session": 201,
+      "path": "chan-pak/archive-s201-two-parameter-occupancy-bands.md"
     }
   ],
-  "next": "00-navigation/S200.md",
+  "next": "00-navigation/S202.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -574,7 +582,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S200",
+  "next_session_id": "S202",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

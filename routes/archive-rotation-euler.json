@@ -1539,9 +1539,13 @@
     {
       "session": "opus:2026-03-06:S4",
       "path": "tournament-tiling/archive-mar06-opus-s4-paley-pair-extension.md"
+    },
+    {
+      "session": "opus:2026-03-06:S5",
+      "path": "tournament-tiling/archive-mar06-opus-s5-pair-deletion-design-defect.md"
     }
   ],
-  "next": "3c8057bd2a987c9ec902a4a4c3373a50cd25ba71",
+  "next": "530404982e62dff84566efeaf7a3a1ba4cbb2ba1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1562,7 +1566,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S5",
+  "next_session_id": "opus:2026-03-06:S6",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -374,11 +374,15 @@
     {
       "id": "opus:2026-11-08:S86",
       "commit": "24f61ea59a9953269c74982e3c88f58e6660c671"
+    },
+    {
+      "id": "S225",
+      "commit": "5742deaa12b52c215ba59bc532f8f92dc6a76725"
     }
   ],
-  "next_id": "S225",
-  "next_index": 5264,
-  "coverage_note": "86 consecutive verified completions since S163 (random start); Opus Nov8 S86 verified; next S225.",
+  "next_id": "S226",
+  "next_index": 5265,
+  "coverage_note": "87 consecutive verified completions since S163 (random start); S225 verified; next S226.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -401,5 +405,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S225.md|05-knowledge/results/session225_graft_recovery_20261108|05-knowledge/results/session225_joint_modular_law_recovery_20261108|05-knowledge/results/session225_root_descent_recovery_20261108"
+  "next_source": "00-navigation/S226.md|05-knowledge/results/session226_structural_continuation_20261108"
 }

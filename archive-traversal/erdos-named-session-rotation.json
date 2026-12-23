@@ -1,0 +1,17 @@
+{
+  "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv",
+  "ordering": "date then natural numeric ID, zero-based",
+  "count": 5047,
+  "anchor_index": 2222,
+  "anchor_id": "mac-mini:2026-06-22:S28",
+  "next_index": 2222,
+  "next_id": "mac-mini:2026-06-22:S28",
+  "completed": [],
+  "broad_additional": {
+    "count": 5,
+    "anchor": 26775,
+    "next": 26780,
+    "ledger": "archive-traversal/erdos-chronological-ledger.md"
+  },
+  "migration": "math read only; each-problem authoritative, support abstract-structures/numerology/translations; peer recovered additions reconcile without redraw."
+}

@@ -791,9 +791,13 @@
     {
       "session": 239,
       "path": "a000568/archive-s239-five-normalized-bits.md"
+    },
+    {
+      "session": 240,
+      "path": "chan-pak/archive-s240-coprime-prime-action-minimum-order.md"
     }
   ],
-  "next": "00-navigation/S240.md|05-knowledge/results/session240_seven_eleven_symmetry_20261110",
+  "next": "00-navigation/S241.md|05-knowledge/results/session241_prime_relations_20261110",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -814,7 +818,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S240",
+  "next_session_id": "S241",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

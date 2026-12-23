@@ -162,3 +162,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 71 · 3782 · opus July14 S308+S309 · [sharp source-shell Smith correction](https://github.com/eliottcassidy2000/each-problem/commit/bcac5ca1c5fc79d2845dcf94bb84f735fc380799) · R=1/m+(c+o(1))n/m³ with c=1.431166447…, first-shell capacity proof. Next S309.
 
 - Pass 72 · 3783 · opus July14 S309 · [sharp even-graph Smith next order](https://github.com/eliottcassidy2000/each-problem/commit/ce3f03883179c4a3e925f3efa26dd300ccd6de68) · 72,245 labeled cycles; leading corrections 6/(nm³) even, 12/(nm³) odd. Next record3784.
+
+- Pass 73 · 3784 · codex July15 S14 · [reflection-defect score sector lattice](https://github.com/eliottcassidy2000/each-problem/commit/b025627c77eb21b2622f741651b15536a8f4347e) · 70,231 defects, exact independent sector ranks and Smith quotient. Next KPS S128.

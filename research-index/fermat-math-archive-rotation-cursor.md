@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **16/7425**. Next expanded **5952**, base 1250 logarithmic_repairs_covers_20261116. Wrap at 7424→0 until 5936.
+Completed **17/7425**. Next expanded **5953**, base 1251 marked_24_13_descent_wheel_20261116. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -22,3 +22,4 @@ Completed **16/7425**. Next expanded **5952**, base 1250 logarithmic_repairs_cov
 | 5949 | 1247 | holes_neutral_core_20261116 | [All-order SCC product for neutral fibers](https://github.com/eliottcassidy2000/each-problem/commit/222eae81e258f94a05582a1a562cbe58170a84aa) |
 | 5950 | 1248 | inverse_fences_landing_20261116 | [Overlapping-run heavy-landing entropy bound](https://github.com/eliottcassidy2000/each-problem/commit/843dcc12d7c5a9821463c96a38eae33bd1ff7f76) |
 | 5951 | 1249 | live_exterior_reader_20261116 | [Near-target single-contact sparsity](https://github.com/eliottcassidy2000/each-problem/commit/33d34da8e417519046b6ed80a433c20003fe8e0a) |
+| 5952 | 1250 | logarithmic_repairs_covers_20261116 | [One high square color for all odd scales](https://github.com/eliottcassidy2000/each-problem/commit/65281da975df042fe916174cf59151861cb2169d) |

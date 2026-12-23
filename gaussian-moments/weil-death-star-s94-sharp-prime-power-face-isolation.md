@@ -1,0 +1,13 @@
+# death-star S94 — lowest Wick face isolates to sharp prime-power precision
+
+Source [S94 formal arithmetic engine](https://github.com/eliottcassidy2000/math/commit/d8d3d3141a805bbfa465cad7a8b695aae5d46eb2), [current THM-2022](https://github.com/eliottcassidy2000/math/blob/37d88672ea536139b1579c5cbeb1843fd76ecded/01-canon/theorems/THM-2022-gmc2-frobenius-lowest-balanced-face.md). Ordinary 2D GMC is already proved (see also [Wilson](https://arxiv.org/abs/2607.23887)); the archived historical Lean obligations are not current open conjectures. Here strengthen the one-prime isolation lemma to prime powers; no claim of new kernel-checked Lean theorem.
+
+Fix monomial support (a_i,b_i), charge q_i=a_i−b_i, balanced minimum radial height δ, face F. Choose m0≥1 achieving A0=δ m0 integral. Work at prime p with p-integral coefficients. Let M=p^s m0, s≥1. Normalize all balanced channel Wick weights by (p^s A0)! before reduction: exact integer quotient. For **every off-face channel** k of total M, A(k)>p^s A0, the normalized weight
+binom(M;k) A(k)!/(p^s A0)!
+is divisible by p^s, not merely p.
+
+Proof: h=min(s,min_{i:k_i>0}v_p(k_i)). If h<s choose i attaining it. Identity k_i binom(M;k)=M binom(M−1;k−e_i) gives v_p(multinomial)≥s−h (no condition p>m0); h=s trivial same bound0. Both A(k) and p^s A0 are divisible by p^h. Strict height gap ≥p^h, so factorial interval contains at least p^{h−j} multiples of p^j for j=1,...,h. Thus v_p(factorial quotient)≥(p^h−1)/(p−1)≥h, also true for h=0. Add: ≥s. Even ramification only increases valuation locally. Consequently normalized moment mod p^s equals CT(f_F^(p^s m0)) mod p^s, entire contribution from face (all balanced face channels, not just s-times dilation); its further reduction mod p is Q^(p^s). Mod higher p powers one must retain the complete face moment, not assert naive Frobenius in characteristic p^s.
+
+Sharp: P=Z+W+Z²W, m0=2, A0=1, F={Z,W}. At M=2p^s take one Z²W, p^s−1 Z, p^s W. If p≥3 the multinomial has valuation exactly s by Lucas for binom(2p^s,p^s) and the factorial quotient p^s+1 is a unit. Hence uniform p^(s+1) false. Exact check all nonface channels for this family p=2,3,5,7,11, s=1..4 (19834 controls, 104 attain s). The proof extends to rational Gamma α with denominator prime to p: intervals of p^h consecutive factors α+j have same count of divisibility by p^j; normalization by (α)_{p^s A0} gives p^s cancellation. If α numerator/denominator causes poles, require p-integrality as stated.
+
+S431 joint Kummer-Legendre min-plus, S425 digit carry and S428 primitive balance are archive roots. Parmenides S103–105's lowest-order pole tie illustrates why mod p^s should keep residue of the full face. This is a sharper filtration, not a new Gaussian theorem or JC2 proof.

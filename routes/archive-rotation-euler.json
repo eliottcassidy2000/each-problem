@@ -487,9 +487,13 @@
     {
       "session": "opus:2026-11-04:S77",
       "path": "chan-pak/archive-20261104-c2-digit-gap-cover.md"
+    },
+    {
+      "session": "opus:2026-11-04:S78",
+      "path": "chan-pak/archive-20261104-one-arc-prime-filter.md"
     }
   ],
-  "next": "9ba189fcca7cde461c18ce5d0bed965cb37d6da9",
+  "next": "5581dd6bbe06e17f9bf71c4398090dd33ea8a057",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -510,7 +514,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-04:S78",
+  "next_session_id": "opus:2026-11-04:S79",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

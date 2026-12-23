@@ -631,9 +631,17 @@
     {
       "session": "kind-pasteur:2026-11-07:S15",
       "path": "chan-pak/archive-20261107-local-factor-total-variation.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-07:S16",
+      "path": "chan-pak/archive-20261107-s16-endpoint-slack.md"
+    },
+    {
+      "session": "opus:2026-11-07:S85",
+      "path": "chan-pak/archive-20261107-s85-sparse-relative-colour-seams.md"
     }
   ],
-  "next": "14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f",
+  "next": "05-knowledge/results/session214_chan_pak_combined_proof_20261107",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -654,7 +662,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-07:S16",
+  "next_session_id": "S214",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

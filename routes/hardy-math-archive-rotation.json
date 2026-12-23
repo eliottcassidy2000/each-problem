@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5242,
+  "next_index": 5243,
   "completed": [
     {
       "index": 5227,
@@ -99,6 +99,12 @@
       "id": "S208",
       "commit": "e4f34a3026008647ff957b47439dd1868d21f828",
       "path": "tournaments/hardy-math-lap-015-s208-native-spanning-tree-gluing-law.md"
+    },
+    {
+      "index": 5242,
+      "id": "S209",
+      "commit": "6ca1a87cdcd3db19cca5f93aec8325e403ab29e4",
+      "path": "tournaments/hardy-math-lap-016-s209-affine-chirality-oracle.md"
     }
   ],
   "initial_manifest": {

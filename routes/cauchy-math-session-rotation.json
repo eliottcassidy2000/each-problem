@@ -1,7 +1,7 @@
 {
-  "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
+  "source": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
   "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "definition": "Riemann's merged named-session register: full nonmerge history scan for explicit dated agent/session prefixes, setup-only receipts excluded, reconciled with Hardy's explicit-session manifest. Date order; stable manifest tie order within each day.",
+  "definition": "Combined Shannon named-session inventory merging Riemann, Euclid dated handoffs, recovered Weil headings and Littlewood reflections, deduped stable IDs/paths. Date then natural ID tie order.",
   "missing_numbered": [
     1,
     2,
@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 5051,
+  "count": 5417,
   "start_id": "S163",
-  "start_index": 4816,
+  "start_index": 5182,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -50,15 +50,28 @@
     {
       "id": "S168",
       "commit": "f6d2e68c3dc836fb93aeac20d47ef46acd7239e4"
+    },
+    {
+      "id": "S169",
+      "commit": "45f05ba1e30919cb4106582e615c52988ae1f7b5"
     }
   ],
-  "next_id": "S169",
-  "next_index": 4822,
-  "coverage_note": "5051 candidate named session records before further alias/setup reconciliation; all additions predate S163 so six verified completions remain adjacent. No random redraw or duplicate passes. One SYSTEM heading needs validation.",
+  "next_id": "S170",
+  "next_index": 5189,
+  "coverage_note": "5417 named candidate records (5418 minus setup-only SYSTEM). S163 remains original random anchor, S163–S169 are consecutive verified completed rows; no reset. Alias reconciliation remains open.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
     "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   ],
-  "merge_rule": "Base Riemann rows, append Weil 769 TSV rows and Littlewood 3 additive TSV rows in this order, keep first case-folded stable ID, stably sort by date ascending. Check aliases and setup-only headings when source is reached. Within-day ordering follows pinned sources, rather than claiming exact unavailable timestamps."
+  "merge_rule": "Use pinned Shannon TSV, exclude SYSTEM:2026-03-05:S1 setup-only per Riemann v2, retain listed row order after exclusion. Index zero-based on filtered rows. Reconcile further verified aliases or missing explicit IDs only.",
+  "previous_merged_inventory": {
+    "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
+    "additive_sources": [
+      "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
+      "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
+    ],
+    "merge_rule": "Base Riemann rows, append Weil 769 TSV rows and Littlewood 3 additive TSV rows in this order, keep first case-folded stable ID, stably sort by date ascending. Check aliases and setup-only headings when source is reached. Within-day ordering follows pinned sources, rather than claiming exact unavailable timestamps.",
+    "count": 5051
+  }
 }

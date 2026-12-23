@@ -244,3 +244,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 106 · 3817 · Boxeph July16 S36 · [all locally transitive Guy tangencies and regular Gram shell](https://github.com/eliottcassidy2000/each-problem/commit/b77ec3b5f081cf39856d411e0fdbcd8ea3ed15b8) · orders4,5,6,7,9 only; orbit census and exact regular common-neighbor covariance shell. Next S37.
+
+
+- Pass 107 · 3818 · Boxeph July16 S37 · [cyclic book equivariance obstruction](https://github.com/eliottcassidy2000/each-problem/commit/4c81c3889a74015990ab5c48474b659e98067024) · invariant crossing sets force invariant pages for odd n; exact cyclic two-page minimum n Σ ceil(t²/2), K9=72 not36. 1,020 controls. Next S38.

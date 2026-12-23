@@ -130,4 +130,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 50 | 5079 | opus:2026-10-27:S63 | [No quadratic native complement invariants](../a000568/nemenyi-native-complement-no-quadratic-invariant.md) — 760f6b3d0482abdf0bd399781e1cfca5cabf54b3 |
 
-Current next index **5080 = opus:2026-10-27:S64** (receipt 3858d2afca72fb97a46a3601a6ae4b1e6e99a812), completed **50/5432**.
+| 51 | 5080 | opus:2026-10-27:S64 | [Sign-uniform fast-hit entropy and Gaussian boundary](../collatz/nemenyi-signed-multiplier-fast-hit-entropy-gaussian-floor.md) — 58f2d2c171178cf34da6f7e8ddd2662350f35c69 |
+
+Current next index **5081 = opus:2026-10-27:S65** (receipt f4104cf99aeda4d717b1d78e42a17b4f5d0f1e96), completed **51/5432**.

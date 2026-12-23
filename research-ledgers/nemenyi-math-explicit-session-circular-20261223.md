@@ -168,4 +168,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 69 | 5098 | S85 | [Hamming addition penultimate cost planes](../arithmetic-codes/nemenyi-hamming-addition-penultimate-cost-plane.md) — 89f9643263e42b8f8cad58b18d4a00a3426ec63c |
 
-Current next index **5099 = S86**, completed **69/5432**.
+| 70 | 5099 | S86 | [Norm-one port Sidon kernel test](../arithmetic-codes/nemenyi-norm-one-port-sidon-kernel-test.md) — f701fcd7ed3c669394617143cdeb6ff1e2df1510 |
+
+Current next index **5100 = S87**, completed **70/5432**.

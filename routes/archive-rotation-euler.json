@@ -1047,9 +1047,13 @@
     {
       "session": 291,
       "path": "chan-pak/archive-s291-finite-context-depth.md"
+    },
+    {
+      "session": 292,
+      "path": "chan-pak/archive-s292-isometric-poset-seams.md"
     }
   ],
-  "next": "05-knowledge/results/session292_triple_bridges_20261113",
+  "next": "05-knowledge/results/session293_cycle_returns_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1070,7 +1074,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S292",
+  "next_session_id": "S293",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

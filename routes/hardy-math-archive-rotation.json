@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5247,
+  "next_index": 5248,
   "completed": [
     {
       "index": 5227,
@@ -129,6 +129,12 @@
       "id": "S213",
       "commit": "6e52fb8f26b9f472e5f1bf25f22378c6722fa692",
       "path": "tournaments/hardy-math-lap-020-s213-bernoulli-convolution-comb-limit.md"
+    },
+    {
+      "index": 5247,
+      "id": "kind-pasteur:2026-11-07:S14",
+      "commit": "f181ffa87fa735a551ec1d16a0aa3c8042910457",
+      "path": "tournaments/hardy-math-lap-021-kind-pasteur-s14-square-chamber-parity.md"
     }
   ],
   "initial_manifest": {

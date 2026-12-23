@@ -707,9 +707,13 @@
     {
       "session": 228,
       "path": "chan-pak/archive-s228-multiroot-scc-divisibility.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-09:S18",
+      "path": "digraph-hamilton-spectrum/archive-20261109-s18-reciprocal-star-exact-inverse.md"
     }
   ],
-  "next": "5dfac0a1babd7dc2e68c273d889992d228acf577",
+  "next": "c6b43e22d63533b397bd7a05fa4befb3aa56d4cb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -730,7 +734,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-09:S18",
+  "next_session_id": "kind-pasteur:2026-11-09:S19",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

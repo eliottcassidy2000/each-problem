@@ -546,11 +546,15 @@
     {
       "id": "S251",
       "commit": "ff8da43a388491de69a571a0f6f40478ab0f1e5d"
+    },
+    {
+      "id": "S252",
+      "commit": "d103b8e38bcd53f44b49486bca3b33ed7c60bd82"
     }
   ],
-  "next_id": "S252",
-  "next_index": 5307,
-  "coverage_note": "129/5413 consecutive unique historical sessions verified, source read-only; S251 exact bounded-packing reentry compiler and packing-two formula. Next S252.",
+  "next_id": "S253",
+  "next_index": 5308,
+  "coverage_note": "130/5413 consecutive unique historical sessions verified, source read-only; S252 explicit quadratic-length Fermat-return modular witness. Next S253.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -573,5 +577,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S252.md|05-knowledge/results/session252_fivefold_bridges_20261111"
+  "next_source": "00-navigation/S253.md|05-knowledge/results/session253_cross_problem_frontiers_20261111"
 }

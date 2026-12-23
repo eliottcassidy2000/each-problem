@@ -440,4 +440,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 205 | 5234 | kind-pasteur:2026-11-07:S14 | [Exact Carmichael chamber generating functions](../tournament-spectrum/kps-s14-exact-carmichael-chamber-generating-functions.md) — c55c678450a80b423de621a2159149181c0f395a |
 
-Current next index **5235 = kind-pasteur:2026-11-07:S15**, completed **205/5432**.
+| 206 | 5235 | kind-pasteur:2026-11-07:S15 | [Joint CRT three-phase local factors](../tournament-spectrum/kps-s15-joint-crt-three-phase-local-factors.md) — 2fd0217fbaaf84db25f6ef149a6a3a2a1dbab31a |
+
+Current next index **5236 = kind-pasteur:2026-11-07:S16**, completed **206/5432**.

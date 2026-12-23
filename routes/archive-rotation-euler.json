@@ -747,9 +747,13 @@
     {
       "session": 232,
       "path": "chan-pak/archive-s232-full-endpoint-orbit-table.md"
+    },
+    {
+      "session": 233,
+      "path": "chan-pak/archive-s233-unimodular-endpoint-bank.md"
     }
   ],
-  "next": "00-navigation/S233.md|05-knowledge/results/session233_composition_20261109",
+  "next": "00-navigation/S234.md|05-knowledge/results/session234_digraphs_20261109",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -770,7 +774,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S233",
+  "next_session_id": "S234",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

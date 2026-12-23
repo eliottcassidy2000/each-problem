@@ -807,9 +807,13 @@
     {
       "session": 243,
       "path": "brocard-brown/archive-s243-central-prime-power-half-lift.md"
+    },
+    {
+      "session": 244,
+      "path": "chan-pak/archive-s244-count-labelled-forest-histories.md"
     }
   ],
-  "next": "00-navigation/S244.md|05-knowledge/results/session244_even_gap_anchoring_20261110",
+  "next": "00-navigation/S245.md|05-knowledge/results/session245_physical_spectrum_20261110",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -830,7 +834,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S244",
+  "next_session_id": "S245",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

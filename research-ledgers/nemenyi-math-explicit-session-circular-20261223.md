@@ -124,4 +124,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 47 | 5076 | S72 | [Sparse cyclic alignment hitting-set reduction](../absolute-shtuka/nemenyi-sparse-cyclic-alignment-hitting-set-reduction.md) — 9e8d6f40e7679a832d1a0c8962c06414c06a1ad0 |
 
-Current next index **5077 = kind-pasteur:2026-10-27:S6** (receipt d57629cb4b875f3c6e222e531e84945290216163), completed **47/5432**.
+| 48 | 5077 | kind-pasteur:2026-10-27:S6 | [Odd permutation defect mod-four/mod-eight collapse and separation](../tournaments/nemenyi-odd-permutation-defect-mod-four-eight.md) — a97eea19257c88f4c06030f3feadf5c5aae42906 |
+
+Current next index **5078 = kind-pasteur:2026-10-27:S8** (receipt 98ac98a887ea54f1f9e5882ffb4c9d39a52817a1), completed **48/5432**.

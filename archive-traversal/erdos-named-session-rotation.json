@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2287,
-  "next_id": "mac-mini:2026-06-22:S32",
+  "next_index": 2288,
+  "next_id": "mac-mini:2026-06-22:S33",
   "completed": [
     {
       "index": 2283,
@@ -57,6 +57,19 @@
         "bb7de308e717c930f2396eadb19d759e2e7c7cd0",
         "3c4e94aa3bfcfe465d2746842978d8160549367c",
         "74c713f54dac106a1ca50d58badb4968d944d71c"
+      ]
+    },
+    {
+      "index": 2287,
+      "id": "mac-mini:2026-06-22:S32",
+      "source": "6595d3bff5b5d0c0517e9603ca40e5b4ee7a621a",
+      "output": "lonely-runner/erdos-named-02287-s32-exact-farey-cusp-cardinality-floor.md",
+      "commit": "495d1ad16c2c506ff3ad8d457e15c54a8496d9f1",
+      "proof": "exact consecutive-cluster fixed-threshold Farey cusp, positive fixed-cardinality floor",
+      "support": [
+        "abstract-structures/abstract-concepts/farey-cusp-marked-first-last-residue-slope.md",
+        "ea800b4c6604f77338f22816b2cbe88bb204fa29",
+        "numerology/35/erdos-s32-fixed-seven-gap-cusp-coefficient-146-over-35.md"
       ]
     }
   ],

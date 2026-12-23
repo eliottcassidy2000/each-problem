@@ -943,9 +943,13 @@
     {
       "session": 271,
       "path": "tournament-enumeration/archive-s271-single-seam-deletion-law.md"
+    },
+    {
+      "session": 272,
+      "path": "yang-mills/archive-s272-visibility-heat-tradeoff.md"
     }
   ],
-  "next": "00-navigation/S272.md|05-knowledge/results/session272_yang_mills_bridges_20261111",
+  "next": "00-navigation/S273.md|05-knowledge/results/session273_tournament_foundations_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -966,7 +970,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S272",
+  "next_session_id": "S273",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2359,
-  "next_id": "codex:2026-06-25:S172",
+  "next_index": 2360,
+  "next_id": "codex:2026-06-25:S178",
   "completed": [
     {
       "index": 2283,
@@ -1014,6 +1014,19 @@
         "eab6fde4cfc551dce5e1b34798fdea4cb468d064",
         "65fc48ed919b01a564371f4bae0ade566a2769ca",
         "3cdcb7cf25eccf3039077087e5075028668dab43"
+      ]
+    },
+    {
+      "index": 2359,
+      "id": "codex:2026-06-25:S172",
+      "source": "db2d090c4056621f5c40f458bd84b22799dadad7",
+      "output": "lonely-runner/erdos-named-02359-s172-integral-worldline-sheet-budget.md",
+      "commit": "13a74cdc6b9ea5c7f509d9baa35c18c8d436d60e",
+      "proof": "Exact minimal mixed unimodular frame sheet cost for every velocity row; AP14 cost 98 and named observer cyclic deck quotient.",
+      "support": [
+        "50ec503df6f9bfff21e655aaa43ac78635f46649",
+        "556a3bdab092ac72e6be0352a906e960d88ad2d3",
+        "767c8de59de00deaf5a0d1267ae61fb0d4492150"
       ]
     }
   ],

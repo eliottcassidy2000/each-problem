@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2298,
-  "next_id": "mac-mini:2026-06-22:S43",
+  "next_index": 2299,
+  "next_id": "mac-mini:2026-06-22:S44",
   "completed": [
     {
       "index": 2283,
@@ -204,6 +204,20 @@
         "0606ba3115a55becced078262d32465e44a96b22",
         "c227a5a58474f6ed0740bafa04a6f31a9497c775",
         "7787c32e14bfa57eecda96b4f852d44544e4511c"
+      ]
+    },
+    {
+      "index": 2298,
+      "id": "mac-mini:2026-06-22:S43",
+      "source": "708135ab9997f9898c9017487a2c24bb2706a494",
+      "research_source": "7940729694527e950589113a63e0e3e6eeefca04",
+      "output": "lonely-runner/erdos-named-02298-s43-nonzero-phase-eventual-tail-spectrum.md",
+      "commit": "68699ab1dad91125a0b7ef9f0bb64956a0989eb5",
+      "proof": "arbitrary fixed-core eventual spectrum, nonzero unsafe phases and exact terminal mass slope",
+      "support": [
+        "a965482dab3762dd8d20f3f564bfc2efb29bfc70",
+        "bd93d819177ee70820191dcae41da08f4cb0f24f",
+        "f3ca6dae2cc47a33b48ff2de2df88f55d5bf2935"
       ]
     }
   ],

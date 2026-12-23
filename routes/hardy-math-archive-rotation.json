@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5255,
+  "next_index": 5256,
   "completed": [
     {
       "index": 5227,
@@ -177,6 +177,12 @@
       "id": "S217",
       "commit": "e8cb7e2b1e9c2a1e44f0089983c470f7091e5fec",
       "path": "tournaments/hardy-math-lap-028-s217-sharp-run-defect-and-low-defect-sparsity.md"
+    },
+    {
+      "index": 5255,
+      "id": "S218",
+      "commit": "03c60bdada3cb1727626dd413ed07adfd8747e3b",
+      "path": "number-theory/hardy-math-lap-029-s218-totient-parity-fermat-decoder.md"
     }
   ],
   "initial_manifest": {

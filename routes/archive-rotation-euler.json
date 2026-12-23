@@ -1207,9 +1207,13 @@
     {
       "session": 334,
       "path": "chan-pak/archive-s334-smooth-antichain-guarded-code.md"
+    },
+    {
+      "session": 335,
+      "path": "chan-pak/archive-s335-error-correcting-price-gates.md"
     }
   ],
-  "next": "05-knowledge/results/session335_three_slot_forests_pythagorean_addresses_20261114",
+  "next": "05-knowledge/results/session336_overlap_inverse_and_intercyclic_20261114",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1230,7 +1234,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S335",
+  "next_session_id": "S336",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

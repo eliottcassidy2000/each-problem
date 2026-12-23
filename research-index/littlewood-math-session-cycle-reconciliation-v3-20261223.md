@@ -1,0 +1,5 @@
+# Third reconciliation: exclude one nonresearch heading
+
+Follow the [second reconciliation](https://github.com/eliottcassidy2000/each-problem/blob/d5fd993efeced38ea53f357eb0915ca972acde66/research-index/littlewood-math-session-cycle-reconciliation-v2-20261223.md), then remove the one SYSTEM-only heading `SYSTEM:2026-03-05:S1` (case-fold comparison), as independently flagged by the [Riemann v2 named-session manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv). No mathematical session is removed. This yields **5,050** explicitly named archive records (Riemann 5,047 plus our three unmatched original named reflections). Preserve the ordering and original random S136 anchor; no completed result is repeated. Zero-based anchor 4788, visit 4788..5049 then 0..4787. Completed S136–S140 (indices 4788–4792); next S141/index 4793.
+
+[Live progress](https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-ledger-20261223.md).

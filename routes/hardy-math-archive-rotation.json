@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5287,
+  "next_index": 5288,
   "completed": [
     {
       "index": 5227,
@@ -369,6 +369,12 @@
       "id": "opus:2026-11-10:S91",
       "commit": "00b44b78a12e280e522f600b3fca896f71d67832",
       "path": "chan-pak/hardy-archive-5286-bilinear-mixture-sheet-alias.md"
+    },
+    {
+      "index": 5287,
+      "id": "S238",
+      "commit": "1379135089ee9dffe221eeff263d560985afc5fa",
+      "path": "chan-pak/hardy-archive-5287-equivariant-completion-triangle-law.md"
     }
   ],
   "initial_manifest": {

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2302,
-  "next_id": "mac-mini:2026-06-22:S47",
+  "next_index": 2303,
+  "next_id": "mac-mini:2026-06-22:S48",
   "completed": [
     {
       "index": 2283,
@@ -260,6 +260,20 @@
         "0f252202e3f1b59502589ff523f1cb7406aaac71",
         "25972ee5e39ed3c0744f1ccd8120145d13d3bac3",
         "ed1be5f4276b870dcf6c651978bdaff1062f3416"
+      ]
+    },
+    {
+      "index": 2302,
+      "id": "mac-mini:2026-06-22:S47",
+      "source": "d0a5264c09dfb5e1f95dcfa2a7e6784cc22e7f36",
+      "research_source": "3cb3179e91dc20901e9b916b1ac2c402e9f6762b",
+      "output": "lonely-runner/erdos-named-02302-s47-all-order-translated-block-denominator-classifier.md",
+      "commit": "1960c9a52a265347b86fcd3440d724a13ca2c93c",
+      "proof": "all k>=5 all-q translated consecutive block strict rational witness classifier, six-cell exception and logarithmic divisor cover",
+      "support": [
+        "59b0eef3e11c37cea170d21c4e5760a38c9d564b",
+        "bd99c53bf41a04f8def457aa2855cfcb9211393a",
+        "499800028541edfb8625213db2f200f97e7f53be"
       ]
     }
   ],

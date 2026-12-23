@@ -919,9 +919,13 @@
     {
       "session": 265,
       "path": "chan-pak/archive-s265-cycle-paid-shadow-bounds.md"
+    },
+    {
+      "session": 266,
+      "path": "chan-pak/archive-s266-subleading-padding-read.md"
     }
   ],
-  "next": "00-navigation/S266.md|05-knowledge/results/session266_fiber_radix_20261111",
+  "next": "00-navigation/S267.md|05-knowledge/results/session267_gaussian_planar_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -942,7 +946,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S266",
+  "next_session_id": "S267",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

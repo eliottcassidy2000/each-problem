@@ -571,9 +571,17 @@
     {
       "session": 204,
       "path": "chan-pak/archive-s204-junction-deficit-budget.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-06:S13",
+      "path": "chan-pak/archive-20261106-mod-three-run-counter.md"
+    },
+    {
+      "session": "opus:2026-11-06:S82",
+      "path": "chan-pak/archive-20261106-finite-boundary-gap-rescue.md"
     }
   ],
-  "next": "85ded70955a2546465dc151e4cd839cdab79a0ef",
+  "next": "a2de7874e0292ff1e0dcfebdd5a785df49f2dbc2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -594,7 +602,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-06:S13",
+  "next_session_id": "opus:2026-11-06:S83",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

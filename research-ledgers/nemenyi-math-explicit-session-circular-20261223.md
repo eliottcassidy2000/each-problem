@@ -380,4 +380,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 175 | 5204 | S188 | [Reset-phase fiber growth bound](../collatz/s188-reset-phase-fiber-growth-bound.md) — ccba284ad4635cd5351c6aa58145a3ca7c9c27fa |
 
-Current next index **5205 = S189**, completed **175/5432**.
+| 176 | 5205 | S189 | [Exact overlapping-region cycle debt](../circuit-structure/s189-overlapping-constant-region-cycle-debt.md) — 880d0dd0e8b40e2383f6180543437c3a8bcb0ab3 |
+
+Current next index **5206 = S190**, completed **176/5432**.

@@ -54,10 +54,14 @@
     {
       "id": "S169",
       "commit": "45f05ba1e30919cb4106582e615c52988ae1f7b5"
+    },
+    {
+      "id": "S170",
+      "commit": "bfafbf9d312ecc29b1d24194e09b3795ef99aeb8"
     }
   ],
-  "next_id": "S170",
-  "next_index": 5189,
+  "next_id": "S171",
+  "next_index": 5190,
   "coverage_note": "5417 named candidate records (5418 minus setup-only SYSTEM). S163 remains original random anchor, S163–S169 are consecutive verified completed rows; no reset. Alias reconciliation remains open.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [

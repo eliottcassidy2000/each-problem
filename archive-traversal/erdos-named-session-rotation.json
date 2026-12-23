@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2290,
-  "next_id": "mac-mini:2026-06-22:S35",
+  "next_index": 2291,
+  "next_id": "mac-mini:2026-06-22:S36",
   "completed": [
     {
       "index": 2283,
@@ -97,6 +97,19 @@
         "2ba1da2962a0773a200e6c84dcc00f00da241e72",
         "1675b375d8749f9c92f94a9db296cc4cb0bd4b2b",
         "f69b092aa4fd24a2792283248e0d199e64eed8ea"
+      ]
+    },
+    {
+      "index": 2290,
+      "id": "mac-mini:2026-06-22:S35",
+      "source": "cc065e1579abe4e72c8b24b3e931e07d1e781525",
+      "output": "lonely-runner/erdos-named-02290-s35-prime-covering-density-log-free.md",
+      "commit": "b6b68b41e1a422daafab8266245f7037f108839c",
+      "proof": "log-free O(1/p) conditional and Θ(1/p) full prime covering density",
+      "support": [
+        "0ece7ce8d9d00701987d9c01cb5f7a67efbfaf32",
+        "45bf92448bee63d5599282baa16913bb701fbf60",
+        "3e63721bfb1e7fbfb6dc73114a168e5d7742c7fd"
       ]
     }
   ],

@@ -130,3 +130,7 @@ The row masks were independently replayed using direct BigInt divisor sums; the 
 - Peer [S216 binary matrix/tournament permanent observer](https://github.com/eliottcassidy2000/each-problem/commit/a81ab2899bf4e5cd8605c38874c87939a62ff032) retains actual matching incidence rather than independent matrix counts. The present XOR/group-ring coefficient is an analogous full joint row readout. Peer S310's common CRT phase warning is exactly the reason for the shared choice across moduli.
 
 Further support-repo lookups: abstract-structures parity, translations valuation, numerology 160 (no matching result used). Next historical session S178.
+
+## Later-source provenance correction (S184)
+
+The chronological S184 review recovered the already-proved [complete modular certificates](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session184_proof_frontiers_20261104/oddperfect/PROOF.md). It gives a sharper no-wrap bound using exact signed coordinate minima and maxima and already establishes the group-algebra counting compiler. Accordingly the no-wrap compiler above is a rediscovery/special case, **not** a novel contribution. The particular actual arithmetic parity-bank obstructions, including the six-coordinate non-affine omission, remain the specific extension made in this note; the cited S184 experiments used abstract integrality hostiles and complete small supports with empty row domains. No change to the mathematics or global open status.

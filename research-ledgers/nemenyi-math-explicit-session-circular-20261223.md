@@ -412,4 +412,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 191 | 5220 | S204 | [Exact word reversal response](../tournament-spectrum/s204-exact-word-reversal-response.md) — 0a47bd674ee9c264f8e26fb40bfbbacc0dd0ec2e |
 
-Current next index **5221 = kind-pasteur:2026-11-06:S13**, completed **191/5432**.
+| 192 | 5221 | kind-pasteur:2026-11-06:S13 | [Sharp mod-three run parameter mixing](../tournament-spectrum/kps-s13-sharp-mod3-run-parameter-mixing.md) — d9ec07da08804a2257e33ddcfa422128ab7fb352 |
+
+Current next index **5222 = opus:2026-11-06:S82**, completed **192/5432**.

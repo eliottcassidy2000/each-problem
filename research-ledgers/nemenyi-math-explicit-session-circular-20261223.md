@@ -62,4 +62,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 16 | 5045 | S48 | [Exact marked score and triangle variance](../a000568/nemenyi-observer-weighted-score-variance.md) — e115443abef3bd1859600d74782bf912620bbdb5 |
 
-Current next index **5046 = S49**, completed **16/5432**.
+| 17 | 5046 | S49 | [Tree-interaction resource robustness](../a000568/nemenyi-tree-interaction-greedy-resource-robustness.md) — 0caf42e194e57d0f160a629f5ac87c52ae2b8666 |
+
+Current next index **5047 = S50**, completed **17/5432**.

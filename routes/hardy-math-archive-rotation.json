@@ -4,7 +4,7 @@
   "manifest_path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
   "total": 4279,
   "start_index": 4094,
-  "next_index": 4099,
+  "next_index": 4100,
   "completed": [
     {
       "index": 4094,
@@ -39,6 +39,12 @@
       "id": "S202",
       "commit": "f5413db0cadd5872afc92e26bc679944597e6109",
       "path": "tournaments/hardy-math-lap-005-s202-binary-descent-language.md"
+    },
+    {
+      "index": 4099,
+      "id": "S203",
+      "commit": "7442fb5ef1ff1e4c56e1536af4f828a62b30da87",
+      "path": "tournaments/hardy-math-lap-006-s203-growing-defect-budget.md"
     }
   ],
   "initial_manifest": {

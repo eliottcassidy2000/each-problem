@@ -1367,9 +1367,13 @@
     {
       "session": "opus:2026-03-05:S3",
       "path": "tournament-tiling/archive-mar05-opus-s3-sharp-mixed-length-onset.md"
+    },
+    {
+      "session": "opus:2026-03-05:S4",
+      "path": "tournament-tiling/archive-mar05-opus-s4-signed-seam-polynomial.md"
     }
   ],
-  "next": "741d9f9418ab473a0b457d138025551392be7195",
+  "next": "2123224bafb36fdaf1522b4d72e62df852760d07",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1390,7 +1394,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S4",
+  "next_session_id": "opus:2026-03-05:S4b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

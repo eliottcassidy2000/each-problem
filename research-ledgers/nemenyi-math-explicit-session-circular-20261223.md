@@ -232,4 +232,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 101 | 5130 | S117 | [Exact point-defect named-query budget](../circuit-complexity/nemenyi-point-defect-exact-named-query-budget.md) — ebc8bbbea4495859bd446b7e5861193d9fae4b10 |
 
-Current next index **5131 = S118**, completed **101/5432**.
+| 102 | 5131 | S118 | [Branch seam affine-flat lower bound](../circuit-complexity/nemenyi-branch-seam-affine-flat-lower-bound.md) — 1b934f39901e4dfa91190a818d489e339c7f0ea9 |
+
+Current next index **5132 = S119**, completed **102/5432**.

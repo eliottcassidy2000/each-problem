@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2336,
-  "next_id": "codex:2026-06-24:S150",
+  "next_index": 2337,
+  "next_id": "codex:2026-06-24:S151",
   "completed": [
     {
       "index": 2283,
@@ -715,6 +715,19 @@
         "f84ba73879e7ddd0d7f88e436bd166cba12305d2",
         "b8ed955ca24c55f74e59c5ae5ece21f89be0db8d",
         "ed5ccf022c0e911709da0fb7b5f8b64193b4646f"
+      ]
+    },
+    {
+      "index": 2336,
+      "id": "codex:2026-06-24:S150",
+      "source": "ff0553a5a47ea00ccf3b85f277bd3f2c76613414",
+      "output": "lonely-runner/erdos-named-02336-s150-finite-affine-resonance-corridor.md",
+      "commit": "5aecfaf5e3ac40cfdd817da90d2c8c4fdce61768",
+      "proof": "all-height finite affine resonance corridors and exact divisor-gate counts; cube second-order bound",
+      "support": [
+        "9ab75c65b578ed914589d11e9ebcf8de7bd25d28",
+        "d03073769621b5d89d6f463d70a233adb8a6ccd7",
+        "937b7ff7adbdd03dbc0b093e0f551d468f6e02f5"
       ]
     }
   ],

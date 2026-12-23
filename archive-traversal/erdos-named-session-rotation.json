@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2331,
-  "next_id": "codex:2026-06-24:S145",
+  "next_index": 2332,
+  "next_id": "codex:2026-06-24:S146",
   "completed": [
     {
       "index": 2283,
@@ -650,6 +650,19 @@
         "1dca8ee19e1b6f9570f625f9a1423bba245804c8",
         "2afa95649e5430cb942b5879dc95dc6744a61e58",
         "788e6d9fc40985c8861b407d7869250478055991"
+      ]
+    },
+    {
+      "index": 2331,
+      "id": "codex:2026-06-24:S145",
+      "source": "7a727acb8c207f49c50a94b9897014d6dcce2279",
+      "output": "lonely-runner/erdos-named-02331-s145-phase-opening-tight-boundary-graph.md",
+      "commit": "493231d1a648a209b2c3a466f11a7f7a6afcb494",
+      "proof": "exact reflected binding hull gaps and simple-pair phase maximin law; AP/GW identical local response",
+      "support": [
+        "571a4d665828dd69e6923ee75f9cb7ced068acd0",
+        "fa0088079ae6778e6dcd7700641a13545d31e31c",
+        "3b3d7ed365d0331b0cbc5faf96f3fb1d5366b89e"
       ]
     }
   ],

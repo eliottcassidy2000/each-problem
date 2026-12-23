@@ -1611,9 +1611,13 @@
     {
       "session": "opus:2026-03-06:S25",
       "path": "tournament-tiling/archive-mar06-opus-s25-trace-packing-collision.md"
+    },
+    {
+      "session": "opus:2026-03-06:S26",
+      "path": "tournament-tiling/archive-mar06-opus-s26-position-uniform-seven-exact.md"
     }
   ],
-  "next": "1f64fdc46fcaab6e5060c0cedade65d08bb344e3",
+  "next": "07dd38a3eff8548ac8bb0f41b0d1ee92232448e3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1634,7 +1638,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S26",
+  "next_session_id": "opus:2026-03-06:S27",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

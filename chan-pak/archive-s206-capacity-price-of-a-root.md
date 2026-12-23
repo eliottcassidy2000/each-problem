@@ -1,0 +1,5 @@
+# The root O/Z image has a universal capacity price
+
+[Reviewed S206](https://github.com/eliottcassidy2000/math/blob/e5686802c8998e01db36cf714d98793ef2b13bdd/session206/root-oz-noncofiniteness/ROOT_OBSTRUCTION.md) proves that every physical seed with (d=1) contributes only to the same root image, whose upper density relative to odd integers is log 2. Arbitrarily many d=1 seeds cannot improve the upper bound.
+
+For a finite root-containing bank with d>1 supplements, let (p_s=\log(R_s/(R_s-d_s))/d_s) be each source's capacity price. The archive gives missing odd counts up to X at least `((1−log 2)/2−Σp_s) X−O_bank(√X)`. Hence a uniform cap p on each price requires at least `ceil((1−log 2)/(2p))` non-root sources before this *necessary* capacity screen can even pass. Exact duplicate images and inclusions can only strengthen the screen when removed first. This gives a precise way to choose the next seed: improve its independent capacity after quotienting known image inclusions, rather than increasing the count of rooted-edge presentations. Passing the threshold does not mean even one particular missing N is filled.

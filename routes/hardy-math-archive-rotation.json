@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5314,
+  "next_index": 5315,
   "completed": [
     {
       "index": 5227,
@@ -531,6 +531,12 @@
       "id": "S258",
       "commit": "7a358a5a98396b90473dbfeb302257914ca58aea",
       "path": "chan-pak/hardy-5313-balanced-apex-harmonic-variance.md"
+    },
+    {
+      "index": 5314,
+      "id": "S259",
+      "commit": "4a6b3c69d8ceceb48fc33ea13801bd5790b687d8",
+      "path": "divisor-topology/hardy-5314-first-raw-strict-octahedral-bar.md"
     }
   ],
   "initial_manifest": {

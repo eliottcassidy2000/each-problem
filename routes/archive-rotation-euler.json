@@ -1375,9 +1375,13 @@
     {
       "session": "opus:2026-03-05:S4b",
       "path": "tournament-tiling/archive-mar05-opus-s4b-score-mod4-counterexample.md"
+    },
+    {
+      "session": "opus:2026-03-05:S4c",
+      "path": "tournament-tiling/archive-mar05-opus-s4c-balanced-multiport-endpoint-transport.md"
     }
   ],
-  "next": "3f8c8e676e3d224ffa1ee0d57ddd4c79db0b1122",
+  "next": "81f49e30bc2829038c26f3a045f554490e688e4f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1398,7 +1402,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S4c",
+  "next_session_id": "opus:2026-03-05:S4d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

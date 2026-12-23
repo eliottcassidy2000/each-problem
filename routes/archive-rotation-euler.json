@@ -683,9 +683,13 @@
     {
       "session": 224,
       "path": "chan-pak/archive-s224-palindromic-birth-fibers.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-08:S17",
+      "path": "chan-pak/archive-20261108-s17-attachment-fertility-bound.md"
     }
   ],
-  "next": "8cfe19e5425dadca368164bb7cc311b6852f2e4d",
+  "next": "9d3191377ce0fe9a0361fc92ced259755e2397e5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -706,7 +710,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-08:S17",
+  "next_session_id": "opus:2026-11-08:S86",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

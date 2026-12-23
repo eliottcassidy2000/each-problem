@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5310,
+  "next_index": 5311,
   "completed": [
     {
       "index": 5227,
@@ -507,6 +507,12 @@
       "id": "S254",
       "commit": "969c237bc6f409e072b806d464344d9bd0ae4200",
       "path": "chan-pak/hardy-5309-contextual-mod27-curvature-reset.md"
+    },
+    {
+      "index": 5310,
+      "id": "S255",
+      "commit": "f4c71775fcf7e2fcbd1e26198500de8062b75d6c",
+      "path": "collatz/hardy-5310-ternary-exact-renewal-monodromy.md"
     }
   ],
   "initial_manifest": {

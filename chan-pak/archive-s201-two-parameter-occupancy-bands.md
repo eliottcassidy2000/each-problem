@@ -1,0 +1,7 @@
+# A two-parameter physical menu needs an actual field of occupied targets
+
+[S201](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S201.md) reduces C1 occupancy to twelve physical two-parameter forms above its stated cutoff, with finite repairs handled separately. The occupancy lemma stays open. Exact inverses must keep both source witnesses whenever one target has several parametric representations.
+
+For an individual positive bilinear scalar form (H(x,y)=a xy+b x+c y+d) with a nonzero, one may transform it to `(a x+c)(a y+b)=aH+bc−ad`. Thus a fixed target is represented by this scalar form exactly when its transformed product has a signed factor pair in the two affine residue classes with permitted parameter values. The identity is an algebraic screen on forms of this type, not an assertion that all twelve archived forms are identical or use free x,y. If two forms share the same transformed product, their acceptable divisor residue labels must be kept separately; the union of residue pairs, not a count of candidate factors, is the test.
+
+**Next test:** for any member of the twelve-form menu satisfying these exact bilinear hypotheses, write the affine divisor conditions and the physical parameter domain side by side, then record whether missing targets fail magnitude, residues, or physical source compatibility. This is an inverse classifier for verified formula classes, not full coverage.

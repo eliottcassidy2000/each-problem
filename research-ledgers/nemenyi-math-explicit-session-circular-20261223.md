@@ -246,4 +246,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 108 | 5137 | S121 | [Exact fifth C5 capacity row](../ramsey/nemenyi-c5-capacity-exact-fifth-row.md) — d95d5117a7cda76c367f22dbbad94e17800c715c |
 
-Current next index **5138 = S122**, completed **108/5432**.
+| 109 | 5138 | S122 | [Dyadic capacity deficit moments and singular limit](../ramsey/nemenyi-dyadic-capacity-deficit-moments-singular-limit.md) — 10fa9b688ee44dbbe78936f4afb2b87923976bd5 |
+
+Current next index **5139 = S123**, completed **109/5432**.

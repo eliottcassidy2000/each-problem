@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2342,
-  "next_id": "codex:2026-06-24:S157",
+  "next_index": 2343,
+  "next_id": "codex:2026-06-24:S158",
   "completed": [
     {
       "index": 2283,
@@ -793,6 +793,19 @@
         "7b7c3b62ac77aca95af7c3290ee4d989b313f8ae",
         "f64ab63776515c7f1be6f3542fdc674ee47d5dd3",
         "823d13739fa3fa060a8ceee58e13dfc3ec1d5b60"
+      ]
+    },
+    {
+      "index": 2342,
+      "id": "codex:2026-06-24:S157",
+      "source": "ddacf2b92b32ab8090fc54822162bceccea28a4f",
+      "output": "lonely-runner/erdos-named-02342-s157-uniform-scale-separation-toeplitz-law.md",
+      "commit": "699aeb89284b19aa8380cf81ba22b7a7274febca",
+      "proof": "uniform arbitrary six-core median-scale Toeplitz exact conductor; isolated eight-outsider two-frequency path; all odd orders",
+      "support": [
+        "392962438bf0a3f3c95214d5342ecb791abef67c",
+        "4d0054d87dbcbf0acbcac81093ebd389f8b8179d",
+        "cbca5b753e941b951bc052376bf42e656ad4ff21"
       ]
     }
   ],

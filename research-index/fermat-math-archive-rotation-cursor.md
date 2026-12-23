@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **109/7425**. Next expanded **6045**, base 1343 chanpak_midpoint_ogg_chambers_20261118. Wrap at 7424→0 until 5936.
+Completed **110/7425**. Next expanded **6046**, base 1344 chanpak_moonshine_prime_blocks_20261118. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -115,3 +115,4 @@ Completed **109/7425**. Next expanded **6045**, base 1343 chanpak_midpoint_ogg_c
 | 6042 | 1340 | chanpak_log_induced_gap_cutoff_20261118 | [Polynomial induced-gap height fence](https://github.com/eliottcassidy2000/each-problem/commit/7faba75c161fb6f625681bf1819d3f4e2f0c0220) |
 | 6043 | 1341 | chanpak_machin_blue_farey_20261118 | [Odd Farey million frontier](https://github.com/eliottcassidy2000/each-problem/commit/b9748f526277d3993b7480f7df31c48009825eb0) |
 | 6044 | 1342 | chanpak_machin_collatz_lift_20261118 | [Arbitrary-source 27− and 108± rails](https://github.com/eliottcassidy2000/each-problem/commit/a72583588d401ec5819c4ee94a439a2810a0e4f7) |
+| 6045 | 1343 | chanpak_midpoint_ogg_chambers_20261118 | [Joint 3/5/7 all-level selector](https://github.com/eliottcassidy2000/each-problem/commit/f6c9b1924d811d056a3737cf1a664272d6e62749) |

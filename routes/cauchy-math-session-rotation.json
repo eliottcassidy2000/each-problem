@@ -140,11 +140,15 @@
     {
       "id": "S179",
       "commit": "1f12b1cbaca19d2d0e77e232777240c9e058402a"
+    },
+    {
+      "id": "S180",
+      "commit": "d4f45467e8f93a9b63101bb9844cdd80fe131e09"
     }
   ],
-  "next_id": "S180",
-  "next_index": 5206,
-  "coverage_note": "28 consecutive verified completions from original random S163 anchor. All eleven intervening Nov4 handoffs complete. S179 verified; next actual chronological source S180.",
+  "next_id": "S181",
+  "next_index": 5207,
+  "coverage_note": "29 consecutive verified completions from original random S163 anchor. All eleven intervening Nov4 handoffs complete. S180 verified; next actual chronological source S181.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -167,5 +171,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S180.md|05-knowledge/results/session180_170807_returns_20261104"
+  "next_source": "00-navigation/S181.md|05-knowledge/results/session181_multiport_defect_20261104"
 }

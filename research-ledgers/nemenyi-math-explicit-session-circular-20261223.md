@@ -388,4 +388,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 179 | 5208 | S192 | [Interval-cycle count Poisson-binomial law](../tournament-spectrum/s192-interval-cycle-count-poisson-binomial.md) — e514501c979babec762a2fc47e7dc9626897f1c1 |
 
-Current next index **5209 = S193**, completed **179/5432**.
+| 180 | 5209 | S193 | [Nested ternary symmetry interface budget](../tournament-spectrum/s193-nested-ternary-symmetry-interface-budget.md) — 1005bd5a3582d49c62a847efcf731051f6f9e7da |
+
+Current next index **5210 = S194**, completed **180/5432**.

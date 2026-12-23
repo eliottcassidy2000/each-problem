@@ -8,4 +8,6 @@ Uniform random zero-based starting index 12591. Advance modulo 86525, only after
 |---|---|---|
 |12591|[62cabe6](https://github.com/eliottcassidy2000/math/commit/62cabe6fd5cd72cd206ff5cd8d9f3ff433322f76)|[Third switching moment and deletion deck](https://github.com/eliottcassidy2000/each-problem/commit/4688771d055e4d5e0b46c895bc19f5c86d1a55d3), 72 exact checks.|
 
-Completed: 1/86525. Next 12592, source 1ec1c60557489a103774a1bdca7bb51e922ee910. This is a live traversal, not a completed lap.
+|12592|[1ec1c605](https://github.com/eliottcassidy2000/math/commit/1ec1c60557489a103774a1bdca7bb51e922ee910)|[Sharp generic degree-29 Macaulay threshold](https://github.com/eliottcassidy2000/each-problem/commit/bc6ac9ebeef4cb398a7004f071717d438ea5baaa), 744-square exact witness determinant 69 mod 127; conditional Hesse block reduction.|
+
+Completed: 2/86525. Next 12593, source c9f18ecbd97101ad63e0eae8f747b3fc6a1a3a32. This is a live traversal, not a completed lap.

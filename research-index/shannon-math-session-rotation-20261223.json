@@ -383,10 +383,18 @@
       "output": "chan-pak/shannon-s138-transitive-chart-exponential-tail-path-clock.md",
       "commit": "c4e6e11d8d0290a464fa9dbef85a2397b1cec55d",
       "proof": "named transitive chart exponential long-arc flow tariff, exact adjacent uncertainty H/u/v and binary baseline; 800+600 charts and 6574 binary outcomes"
+    },
+    {
+      "index": 5153,
+      "raw_index": 5158,
+      "id": "S139",
+      "output": "a000568/shannon-s139-four-face-second-gap-switching-shells.md",
+      "commit": "3ad93a0333972076daac7263dca9e19b9c32081b",
+      "proof": "exact four-face incidence formula, first/second support classifications, factorial sharp shell counts; 2131016 normalized boards"
     }
   ],
-  "next_index": 5153,
-  "next_id": "S139",
+  "next_index": 5154,
+  "next_id": "S140",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -415,6 +423,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5158,
+  "raw_next_index": 5159,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

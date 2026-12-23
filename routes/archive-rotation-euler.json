@@ -1643,9 +1643,13 @@
     {
       "session": "kind-pasteur:2026-03-07:S27b",
       "path": "tournament-tiling/archive-mar07-kps-s27b-imaginary-rank-inversion.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-07:S28",
+      "path": "chan-pak/archive-mar07-kps-s28-gap21-cycle-budget.md"
     }
   ],
-  "next": "94a1b0fbcb91b5114ed64ca132f398ed387826ac",
+  "next": "3e2ad694449a516c0e1eb47528d4f58414b4ed64",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1666,7 +1670,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-07:S28",
+  "next_session_id": "kind-pasteur:2026-03-07:S29",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

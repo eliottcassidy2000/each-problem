@@ -184,3 +184,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 82 · 3793 · opus July15 S311 · [literal sparse reversed-arc pressure and Gaussian law](https://github.com/eliottcassidy2000/each-problem/commit/cb5858e39456f5eead1c1d8427692428c04e575c) · 239 literal checks; all-r distinct-endpoint product and sharp sparse CLT. Next record3794.
 
 - Pass 83 · 3794 · opus July15 S312 · [marked wiggly second moment and compression loss](https://github.com/eliottcassidy2000/each-problem/commit/cb14ed68d611af9d09a595eeb7a76ee21a8e0f7f) · exact roughness term, two-Walsh covariance, class lag2 loss and bulk time scale; 33,866+1,098 controls. Next S313.
+
+- Pass 84 · 3795 · opus July15 S313 · [all-radius first two overlap levels](https://github.com/eliottcassidy2000/each-problem/commit/91cd03f8a36cb57e1f1ba6638a267b559443a859) · q≥9 exact first/second minima, triangle-free low graph, 825,552 controls. Next S314 receipt.

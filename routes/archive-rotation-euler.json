@@ -1479,9 +1479,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S23",
       "path": "tournament-tiling/archive-mar06-s23-skew-endpoint-degree-parity.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S23b",
+      "path": "tournament-tiling/archive-mar06-s23b-top-even-endpoint-coefficient.md"
     }
   ],
-  "next": "a3265ed8f3f9011aec42759f64570272570bee28",
+  "next": "6928755c7af86695f08f476e50063dbba2f12de9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1502,7 +1506,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S23b",
+  "next_session_id": "kind-pasteur:2026-03-06:S24",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -68,3 +68,33 @@ At n=14 select run lengths1,2,3 on indices1..6: positive choices1,4,5,6, negativ
 - [Hadamard S132 A000568 low-digit Burnside](https://github.com/eliottcassidy2000/each-problem/blob/main/tournament-class-counts/s132-two-adic-low-digit-readout.md) shares the idea that different divisor cycle lengths contribute different exact state counts, not an identity between the two sequences.
 
 Exact enumeration of all 50,388 n14 profiles gives 8,418 canonical unit-action keys and histogram as above. This is a local census, not a global tightness/counterexample census.
+
+## Replay
+65,532 signed-transversal gap multiset tests through string length14, over both parities of the clock. Exact labelled residue enumeration and canonical unit keys:
+```js
+const n=14,U=[1,3,5,9,11,13];let hist={},orbits=new Set(),total=0;
+function go(left,k,C){
+ if(k===13){
+  C[k]=left;let ct=C.slice();for(let u of U)ct[u]++;
+  let pts=[0];for(let i=1;i<n;i++)for(let j=0;j<ct[i];j++)pts.push(i);
+  let g=pts.map((x,i)=>(i+1<pts.length?pts[i+1]:n)-x);
+  let type=[...new Set(g.filter(x=>x>0))].sort((a,b)=>a-b).join(",")+(g.includes(0)?";zero":";nozero");
+  hist[type]=(hist[type]||0)+1;
+  let can=U.map(a=>{let d=Array(n).fill(0);for(let i=1;i<n;i++)d[a*i%n]=ct[i];return d.join(",")}).sort()[0];
+  orbits.add(can);total++;return;
+ }for(let j=0;j<=left;j++){C[k]=j;go(left-j,k+1,C)}
+}
+go(7,1,Array(n).fill(0));console.log({total,orbits:orbits.size,hist});
+let cases=0;
+for(let b=1;b<=14;b++)for(let z=0;z<1<<b;z++){
+ let bits=Array.from({length:b},(_,i)=>(z>>i)&1),runs=[];let c=1;
+ for(let i=1;i<b;i++){if(bits[i]===bits[i-1])c++;else{runs.push(c);c=1}}runs.push(c);
+ for(let n of [2*b+1,2*b+2]){
+  let points=[0];if(n%2===0)points.push(n/2);
+  for(let i=1;i<=b;i++)points.push(bits[i-1]?i:n-i);points.sort((a,b)=>a-b);
+  let G=points.map((x,i)=>(i+1<points.length?points[i+1]:n)-x).sort((a,b)=>a-b);
+  let F=Array(points.length-runs.length).fill(1).concat(runs.map(l=>l+1)).sort((a,b)=>a-b);
+  if(JSON.stringify(G)!==JSON.stringify(F))throw Error();cases++;
+ }
+}console.log({cases});
+```

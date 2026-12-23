@@ -1,0 +1,9 @@
+# Kind-Pasteur S26: exact seven-adic precision along the prime-refill clock
+
+[Audited source](https://github.com/eliottcassidy2000/math/blob/2887ba544e10e5f7067cd41a26618ba7ab0cb9ac/05-knowledge/results/kps_s26_exact_pair_returns_20261113/PROOF.md).
+
+Use the source's actual clock H_k=I+c·2^(r−k)·3^k with I=317^r, M=TT1, c=60P_M(3)9280^r and P_M(3)=1. Both I and c are 7-adic units. Put R=3/2. For every j≥1 the exponents k solving H_k≡0 mod 7^j form exactly one congruence class modulo 6·7^(j−1). Intersect it with **the finite physical interval 0≤k≤r**; there is no claim that the clock can be continued after r sites.
+
+**Proof.** R has order six mod 7, and R^6−1=(729−64)/64=7·95/64 has valuation one. The binomial expansion inductively gives v₇(R^(6·7^a)−1)=a+1: raising 1+7^(a+1)u to the seventh power adds exactly one valuation. Hence R has order 6·7^(j−1) mod 7^j, the full unit-group size. The target −I/(c2^r) is a unit, proving the unique class. Within that class, exactly one of the seven next exponent digits lifts to the next precision and the six others have exact valuation j. Given the previous class k₀, evaluating R^(k₀+t·6·7^(j−1)) mod 7^(j+1) is an affine nonconstant function of the digit t=0,…,6 in the new coordinate; thus lift by a one-digit equation. Taking r≥6·7^j−1 makes at least one physical witness of exact valuation j available for each j. For a fixed supplied r and j the exact finite menu is given by two nested arithmetic progressions.
+
+This controls literal divisibility at a prescribed precision, not primality of the remaining cofactor. The first named 7p example remains the source's separate finite prime certificate. The clock gives a concrete comparison with S287's stable binary residue menu and S289's sharply bounded mixed dyadic defects: here the precision can grow, but the physical number of transfers must grow with it.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5252,
+  "next_index": 5253,
   "completed": [
     {
       "index": 5227,
@@ -159,6 +159,12 @@
       "id": "S214",
       "commit": "17861aa3a8865e74735ce2ea41f8399720e762fa",
       "path": "tournaments/hardy-math-lap-025-s214-exact-deletion-increments-10-through-24.md"
+    },
+    {
+      "index": 5252,
+      "id": "S215",
+      "commit": "f99b143162c6b03dcb813a09f3b6f742a5270a4e",
+      "path": "tournaments/hardy-math-lap-026-s215-cyclic-cap-smith-price.md"
     }
   ],
   "initial_manifest": {

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2356,
-  "next_id": "codex:2026-06-24:S169",
+  "next_index": 2357,
+  "next_id": "codex:2026-06-24:S170",
   "completed": [
     {
       "index": 2283,
@@ -975,6 +975,19 @@
         "c7126936e1b6efa04e733f985c5d9365b1262c67",
         "6cad213139f6f85238d3ecb4ec88ca4b6bbd00ae",
         "6cc9dd3b3689dcb79851d95a3bb68c52c46342e4"
+      ]
+    },
+    {
+      "index": 2356,
+      "id": "codex:2026-06-24:S169",
+      "source": "dfb9c8c2a6d79ba7e49af4c3348b9ff2b12107c9",
+      "output": "abstract-dynamics/erdos-named-02356-s169-gap-d-canonical-carry-and-parity.md",
+      "commit": "ce8f988aa767d268bca12f9b1dc34113ea07028c",
+      "proof": "all-gap canonical Pascal normal form, exact increment carry gas and same-parity physical walk obstruction at gap≥3",
+      "support": [
+        "2548ccd788cbf31db759d8ec732333109c62e5d1",
+        "2e2fd03d370f071d13b4cddc5819a62af5ef7931",
+        "70c1a209c559abfae0ee7a9ef1a23f477cdb9cc4"
       ]
     }
   ],

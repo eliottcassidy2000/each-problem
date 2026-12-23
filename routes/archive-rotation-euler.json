@@ -863,9 +863,13 @@
     {
       "session": 251,
       "path": "chan-pak/archive-s251-triangle-capacity-inflation.md"
+    },
+    {
+      "session": 252,
+      "path": "chan-pak/archive-s252-projective-interface-commutator.md"
     }
   ],
-  "next": "00-navigation/S252.md|05-knowledge/results/session252_fivefold_bridges_20261111",
+  "next": "00-navigation/S253.md|05-knowledge/results/session253_cross_problem_frontiers_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -886,7 +890,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S252",
+  "next_session_id": "S253",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

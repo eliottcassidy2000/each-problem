@@ -2,9 +2,10 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **2/5413**. Next **804**, raw805, kind-pasteur:2026-03-22:S20ao, source 3b5d274e974de9b2d4a880def339835b4da133f5.
+Completed **3/5413**. Next **805**, raw806, kind-pasteur:2026-03-22:S20ap, source d674becc8282ccae4ac5691794c49a1f30360f63.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
 |1|802|[S20am](https://github.com/eliottcassidy2000/math/commit/bc6aa9b303c18717028abfbd49e4c9fcf9fde26b)|[Exact additive staircase information and reflection observer](https://github.com/eliottcassidy2000/each-problem/commit/9f0f9575f8aac50f9f5d895af9cb176338a138fe)|
 |2|803|[S20an](https://github.com/eliottcassidy2000/math/commit/d520b1258a3478c19754c334a51c6112f7ee4383)|[Exact Bayes staircase query order](https://github.com/eliottcassidy2000/each-problem/commit/743a5b7c0f6c598e5be9cc42bd2798f4d5c7de98)|
+|3|804|[S20ao](https://github.com/eliottcassidy2000/math/commit/3b5d274e974de9b2d4a880def339835b4da133f5)|[Asymmetric destructive staircase and exact policy counts](https://github.com/eliottcassidy2000/each-problem/commit/a2d41616ab4dc1888df539b02a070d822d4de671)|

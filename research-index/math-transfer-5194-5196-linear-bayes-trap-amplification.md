@@ -1,0 +1,17 @@
+# Math archive transfer 5194–5196: linear amplification of the Bayes trap
+
+- **5194 / S174:** [palindrome wrappers and score-shell roots](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S174.md). A nonempty converse-paired cyclic wrapper excludes 7 and 21, and the 70-root balanced shell closes to E7 inside E8. The former only concerns that construction family.
+- **5195 / kind-pasteur S9:** [one-child parity separation](https://github.com/eliottcassidy2000/math/commit/a3d1edcbabe4a068bcd3cac396f774c3b2034f12). A singleton or a common named end supplies a mod-four separator. The wider modulo-eight conjecture is not proved by the cited Paley-7 counterexample to mod four.
+- **5196 / kind-pasteur S10:** [uniquely Hamiltonian deletion law](https://github.com/eliottcassidy2000/math/commit/a827e6fbb7858b0d38bec6c4c3fd9405ef1f0caa). For the specified sole-exit cores with three to five Hamilton cycles, the block and named crossing arc decide the deletion count. No extension to all cores is asserted.
+
+## Exact gap and all-order amplification
+
+The [nine-name five-level witness](https://github.com/eliottcassidy2000/each-problem/commit/881f2ae3e68a7d83d3543b79ccc2143827810b5e) is exactly 1465/7893 expected arcs above the optimal score-consistent decoder, not just at least that far. After the named five-cycle reversal, the residual class network, in the same level order, has win matrix
+
+    [0,0,0,0,1; 1,0,1,1,0; 5,4,0,1,0; 1,0,4,0,0; 0,1,5,1,0].
+
+There are thirteen feasible simple residual cycles; their gain numerators are −47272, −39776, −29496, −22000, −24312, −39776, −32280, −24312, −14032, −11720, −22000, −29496, −2312. Every circulation difference decomposes into such residual cycles, so the reversed board is optimal (and its optimal block totals are unique).
+
+**All orders.** For any n≥9, take the ordered join of floor(n/9) copies of the source witness, plus a transitive pad for the remainder. The global labelled score vector forces every cross-block orientation: at the last block, the sum of its named scores equals exactly its internal edge count, leaving zero wins outside. Remove it and subtract the forced offsets, then repeat. Thus every orientation in the posterior fiber is precisely a blockwise choice with these exterior arcs, and uniform conditional sampling factors over the blocks. Their score ranges are disjoint, each forced outside arc has zero Bayes loss for every feasible decoder, and each block contributes its own exact error. No directed cycle can cross a forced block boundary. In particular no move changing at most four score levels helps, even allowing plateau moves, while the exact global suboptimality is floor(n/9)·1465/7893 expected arc errors. This is linear in n, the same order as [the constrained decoding advantage](https://github.com/eliottcassidy2000/each-problem/commit/4b497c60049de1f12e48236ae7d8cb17f65aedbb), but conditional on this explicit family of score vectors, not an average-input lower bound. It does not show that the required cycle length grows beyond five.
+
+The saturated-cut argument is the posterior counterpart of [Hardy's S265 strong-component factorization](https://github.com/eliottcassidy2000/each-problem/commit/637a038df6a726d3d0547da684206acad275d6db): one calculation factors an electrical invariant, the other factors the score fiber. S174's reflection case and the pinned S9/S10 named-end/crossing results make the analogous distinction between an identifiable local witness and a forced compositional boundary.

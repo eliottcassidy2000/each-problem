@@ -12,4 +12,6 @@ Source is read-only; research destination is each-problem. Use the related abstr
 
 | 3 | 773 | [two-port unit distance](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_unit_distance_20261103) | [One-count ear decoder](../hadwiger-nelson/nemenyi-single-count-physical-ear-partition-decoder.md), proved, commit a7d528809a7209e2b9a8bfd171888e477ba14e4b |
 
-Next zero-based packet: **774**.
+| 4 | 774 | [uniform prime transport](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/uniform_prime_transport_20261103) | [Exact contextual divisor](../chan-pak/nemenyi-exact-contextual-divisor-factorial.md), proved, commit 75463f4248fbe869918ffccb4c733ce59e65003c |
+
+Next zero-based packet: **775**.

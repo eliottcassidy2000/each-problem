@@ -1,0 +1,20 @@
+# Every higher even seam has a large negative sector (S257)
+
+Source [S257 seam Gram and four-seam boundary](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session257_permutohedron_squares_20261111/gram/PROOF.md) realizes J−I on three perfect matchings of four ports. Extend to all 2r>=4 ports, with an explicit entire negative eigenspace and actual induced square-sum blocks.
+
+Let M_r index perfect matchings of the 2r labelled ports; connection matrix C has entry1 iff union of the two matchings, as alternating edge copies, is a single cycle. For r>=2 its diagonal is zero. Every row has degree D=2^(r−1)(r−1)!: contract the first matching to r marked blocks, choose a cyclic order and an orientation of each block, divide by reversal; this derivation also gives 2 at r=2. For a marked pair e let f_e(M)=1[e in M]. If e belongs to M, no neighbor contains it; otherwise the stabilizer of M acts transitively on all 2r(r−1) nonmatching edges. Every neighbor contains r edges among those, so
+
+    C f_e = c(1−f_e), c=D/[2(r−1)]=2^(r−2)(r−2)!.
+    C(f_e−1/(2r−1)) = −c (f_e−1/(2r−1)).
+
+Thus a **negative eigenvalue −2^(r−2)(r−2)! has multiplicity at least binom(2r,2)−2r**, and positive eigenvalue D belongs to constants. To prove the stated dimension, if sum_e w_e f_e is constant on all matchings, swapping two pairs of any chosen four distinct labels (and fixing a matching of the rest) implies w_ab+w_cd=w_ac+w_bd=w_ad+w_bc. These four-point equations imply w_ij=t_i+t_j: choose two anchor labels a,b; for outside i,j the equality w_ai+w_bj=w_aj+w_bi makes w_ai−w_bi a constant δ. Set t_a=(w_ab+δ)/2,t_b=(w_ab−δ)/2,t_i=w_ai−t_a; the remaining four-point relation yields w_ij=t_i+t_j. Conversely such weights sum to the same ∑t_i on every matching. The additive family has dimension2r for 2r>=4. Centering the incidence functions therefore has rank binom(2r,2)−2r. No assertion this is the whole negative eigenspace.
+
+## Physical induced graph bank, not just formal matching vectors
+
+Construct any number of disjoint square-sum edges with no cross edges. Given finite previous labels bounded by B, choose an even integer R>B+2 and t=R²/2. Take new labels a=t² and b=R²+1=2t+1. They are distinct from each other and the previous labels, and a+b=(t+1)². For any prior x, a+x lies strictly between t² and (t+1)², and b+x strictly between R² and (R+1)². Thus exactly the desired edge is added. Repeat r times. All induced blocks are copies of a single physical square-sum matching, with different port relabelings. When all 2r seam edges are inserted between equally named ports, each side must traverse every internal edge and the glued Hamilton cycle exists exactly when the union matching is connected. No assertion that the glued seams are themselves square-sum edges.
+
+This supplies the entire connection matrix on actual graphs. No subset of pure pairing basis states with nonzero off-diagonal connectivity can have PSD Gram: its 2×2 principal minor is negative. A pure pairing restriction is PSD iff all pairs are mutually nonconnecting, yielding the zero matrix. More general mixtures may give different answers; no broad impossibility theorem for all mixed boundary states.
+
+Literal enumeration of all matching rows at r=2,3,4,5 (3+15+105+945=1,068 rows) checked connectivity and named-edge count, degrees 2,8,48,384 and negative sector eigenvalue magnitudes 1,2,8,48. The derivation is all-order; finite enumeration does not prove a full eigenspectrum.
+
+Three roots: S257 two-seam endpoint probe, S256 positive cyclic Gram and S251 named triangle-capacity matching. Compare Hadamard S5932 permutation mismatch multiplicity and Fermat S6019 marked junction pairing: tracking an endpoint label reveals a negative sector that scalar cycle mass cannot see. This is a literal new signed incidence channel, not a numerical coincidence or an unrestricted Chan–Pak theorem. Next: signed square-sum matching mixtures on restricted geometrically connected source classes, rather than assuming every seam count inherits positivity.

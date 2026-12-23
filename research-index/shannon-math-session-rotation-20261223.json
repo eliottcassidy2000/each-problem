@@ -447,10 +447,18 @@
       "output": "chan-pak/shannon-s145-pooled-parity-hook-rank-defect.md",
       "commit": "60442d474d1bf5974e3c71239fe6dd2e484c37e2",
       "proof": "all-order exact profile block rank via exterior minors; saturated hook formula; first strict failure n10 rank345106 vs347626; direct 32400 connector rows + six minor rank banks"
+    },
+    {
+      "index": 5161,
+      "raw_index": 5166,
+      "id": "S146",
+      "output": "chan-pak/shannon-s146-six-base-carrier-and-prime-wheel-hazard.md",
+      "commit": "ad020251fae770325d2321bffc5f74148a1628fd",
+      "proof": "Θ(6^n/n) full attachment mean capacity, constants 3/(32π),3/(16π), profile trace bounds n11–16; full arbitrary stride prime wheel hazard, 4000 cases"
     }
   ],
-  "next_index": 5161,
-  "next_id": "S146",
+  "next_index": 5162,
+  "next_id": "S147",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -479,6 +487,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5166,
+  "raw_next_index": 5167,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

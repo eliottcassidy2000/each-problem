@@ -1167,9 +1167,13 @@
     {
       "session": 324,
       "path": "chan-pak/archive-s324-fermat-cube-rigidity.md"
+    },
+    {
+      "session": 325,
+      "path": "chan-pak/archive-s325-exact-bank-density-envelope.md"
     }
   ],
-  "next": "05-knowledge/results/session325_absolute_cut_overlap_20261114",
+  "next": "05-knowledge/results/session326_exact_source_profiles_20261114",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1190,7 +1194,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S325",
+  "next_session_id": "S326",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

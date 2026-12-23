@@ -22,7 +22,7 @@ L_k(x^(k-1)W^m)=(-1)^(k-1)(k-1)!m!, nonzero. Taking W^(k-1) gives a literal witn
 
 ## 2. Exact large-power radical in C[x,t], t=x²y
 
-Now k=2. Set I_k(x) aside and restrict to the genuine subring A=C[x,t] inside C[x,y], the nonnegative weight a-2b sector (this is not all of C[x,y]). Every element has a unique expansion
+Now k=2. Restrict to the genuine subring A=C[x,t] inside C[x,y], the nonnegative weight a-2b sector (this is not all of C[x,y]). Every element has a unique expansion
 f=P(t)+x Q(t)+x² R(x,t).
 Let F on C[t] be F(t^b)=b!, equivalently the convergent integral over t>=0 with density e^(-t). Then
 ```

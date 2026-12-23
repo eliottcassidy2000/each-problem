@@ -378,4 +378,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 174 | 5203 | S187 | [Optimal six-name cubic difference bank](../tournament-reconstruction/s187-optimal-six-name-cubic-difference-bank.md) — eaefb4f482eee0f89b7a6d0c53599fdce0047236 |
 
-Current next index **5204 = S188**, completed **174/5432**.
+| 175 | 5204 | S188 | [Reset-phase fiber growth bound](../collatz/s188-reset-phase-fiber-growth-bound.md) — ccba284ad4635cd5351c6aa58145a3ca7c9c27fa |
+
+Current next index **5205 = S189**, completed **175/5432**.

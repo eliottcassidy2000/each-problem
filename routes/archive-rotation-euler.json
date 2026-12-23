@@ -887,9 +887,13 @@
     {
       "session": 257,
       "path": "square-sum-paths/archive-s257-braid-fiber-distance.md"
+    },
+    {
+      "session": 258,
+      "path": "chan-pak/archive-s258-unit-gap-fiber-closure.md"
     }
   ],
-  "next": "00-navigation/S258.md|05-knowledge/results/session258_endpoint_seed_20261111",
+  "next": "00-navigation/S259.md|05-knowledge/results/session259_arithmetic_graph_growth_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -910,7 +914,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S258",
+  "next_session_id": "S259",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

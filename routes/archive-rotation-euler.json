@@ -667,9 +667,13 @@
     {
       "session": 220,
       "path": "chan-pak/archive-s220-parametric-cylinder-lower-envelope.md"
+    },
+    {
+      "session": 221,
+      "path": "chan-pak/archive-s221-baseline-phase-interval.md"
     }
   ],
-  "next": "00-navigation/S221.md|05-knowledge/results/session221_computation_to_construction_20261107",
+  "next": "00-navigation/S222.md|05-knowledge/results/session222_tiling_recursions_20261107",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -690,7 +694,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S221",
+  "next_session_id": "S222",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

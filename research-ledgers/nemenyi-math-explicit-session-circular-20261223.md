@@ -450,4 +450,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 210 | 5239 | S215 | [Homogeneous block coupon-collector law](../tournament-spectrum/s215-homogeneous-block-coupon-collector-law.md) — 0a826de5216f81e1c341e7813b828d9e19a61601 |
 
-Current next index **5240 = S216**, completed **210/5432**.
+| 211 | 5240 | S216 | [Root-run matching resilience and permanent](../tournament-spectrum/s216-root-run-matching-resilience-and-permanent.md) — 522db7fff9b0949d17d7a4fb5a8dbdb90b525802 |
+
+| 212 | 5241 | S217 | [Sharp run defect and Walsh CLT](../tournament-spectrum/s217-sharp-run-defect-and-walsh-clt.md) — 866327a1c2593507fb6e20321f508cc536df9f41 |
+
+Current next index **5242 = S218**, completed **212/5432**.

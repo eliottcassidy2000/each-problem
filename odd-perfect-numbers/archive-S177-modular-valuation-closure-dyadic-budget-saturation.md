@@ -1,0 +1,46 @@
+# Exact congruence-and-cap closure for divisor-sum rows; dyadic perfect-network budget relaxation is fully saturated
+
+Pass 79, [S177 local LCM closure](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session177_odd_perfect_20261104/oddperfect/lcm_neighborhood_closure.md), [subsequent exact valuation-row criterion A1](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/proof_principles_20261103/arithmetic/PROOF.md). Generalize exact rows to partial congruences, required positivity/zeros and individual valuation caps by a monotone closure with least divisibility certificate. Then show a striking consequence: arbitrary finite dyadic budget equality can always be met on the maximal allowed graph when all targets have suppliers. This is not an odd-perfect construction, and no exterior-divisor or exact-balance constraint is erased.
+
+## 1. Role and local parameter
+
+Fix odd source prime p, target list R disjoint from p, exponent a, n=a+1. In the ordinary role n odd >=3; Euler-role n=2 mod4. Put b=1 or2. For target r let d=ord_r(p). It is allowed iff d odd (ordinary) or 4 does not divide d (Euler). Let k_r=d if d>1, k_r=r if d=1; c_r=v_r(p^d-1) for d>1 and c_r=0 otherwise. By inherited LTE,
+`v_r(sigma(p^(n-1)))=0 until active (k_r|n), and c_r+v_r(n) once active.`
+Disallowed coordinates always vanish. Activation k_r=r handles the denominator case exactly; not the vacuous order one condition.
+
+Prescribe at each target a valuation congruent to t_r mod m_r, m_r>=1, 0<=t_r<m_r, optional positivity or exact zero, and an upper bound U_r (possibly infinity). Conflicting prescriptions are rejected.
+
+## 2. Least divisibility closure theorem
+
+Initialize L=lcm(b, {k_r : residue t_r nonzero OR positive explicitly required}). A mandatory target disallowed or required zero is immediate rejection. Then iterate: for every allowed active target k_r|L, compute z_r=c_r+v_r(L). If target required zero reject. Choose smallest delta_r in [0,m_r-1] with z_r+delta_r congruent t_r mod m_r. If z_r+delta_r>U_r reject; else multiply L by r^delta_r. Look again for newly active targets until all current active ones have correct residue. Inactive targets already satisfy the zero residue and any nonnegative cap.
+
+**Claim:** if the procedure rejects, there is no admissible exponent realizing all prescriptions. Otherwise L divides every realizing n; if L>1 then n=L is itself a solution. If L=1, the only remaining role is ordinary and every mandatory list is empty; use any odd prime ell larger than all activation labels and target primes as n=ell to realize the zero row.
+
+Proof: initial L divides every solution because every mandatory k_r must divide n. Maintain that invariant. At each active coordinate, any solution n is divisible by current L and therefore active at r; its valuation is c_r+v_r(n)>=z_r. The least possible compatible r-adic exponent is v_r(L)+delta_r, so the multiplication is forced by divisibility of every solution, and either forbidden activation or excessive least valuation proves impossibility. Conversely every update involves only an odd target prime and preserves the exact role 2-adic valuation of L. A coordinate once adjusted cannot change again since updates at other primes do not change its valuation. Mandatory k labels were installed at the start; newly activated labels already divide L and need not be added. Thus at most |R| nontrivial parity/congruence repairs occur. At completion all active and inactive targets meet conditions, directly by LTE. This is a complete monotone compiler for the modular interface, not a relaxation mistakenly omitting the denominator or forced orders. The same proof works for any effectively specified allowed valuation set with a computable least member above z_r.
+
+## 3. On the maximal graph arbitrary residue patterns really are compatible
+
+If demand every allowed edge positive and all disallowed edges zero, initialize L with every allowed k_r. Without caps there is never rejection for any desired residues on allowed coordinates: multiplying a target prime can only raise its own valuation, and all allowed edges already active. Thus every collection of residue constraints on allowed edge valuations can be realized independently across rows (even with heterogeneous moduli). This is stronger than the graph realization that only records positivity.
+
+Moreover fix any dyadic modulus M=2^j, j>=2, and prescribed exponent residue A for this source compatible with its role (ordinary even, Euler 1 mod4). After the above row adjustments, L has v2=0 or1. Require L f ≡ A+1 mod M. Dividing out that common 2-adic factor gives an odd invertible multiplier congruence for f modulo M or M/2. Impose also f≡1 mod every named odd target prime. CRT yields positive odd f. Then n=L f has the desired exponent residue and the same valuation at every named target: already active labels stay active; no disallowed label can activate because the role is unchanged. There are infinitely many choices. This uses the maximal graph, not an arbitrary inactive-edge request, which could be activated by extra order factors.
+
+## 4. Consequence: no purely finite dyadic internal-budget barrier on a maximal strongly connected support
+
+Give any finite odd-prime support S with Euler role q≡1 mod4 whose maximal graph has positive indegree at every target (in particular any strongly connected candidate from S177). Choose any j>=2 and any role-compatible exponent residues A_r mod2^j. For each target r choose one allowed incoming supplier p_r. Set desired valuation residue A_r on that edge, 0 on every other allowed edge entering r. Demand every allowed edge positive, disallowed zero. By section3 realize each row and independently impose its source exponent a_p≡A_p mod2^j. Therefore
+`sum_(p!=r) v_r(sigma(p^a_p)) ≡ a_r (mod 2^j)`
+simultaneously for every r, with the full maximal allowed graph physically realized. Arbitrarily high exponents may be taken, retaining these congruences.
+
+So checking *all internal odd-prime budgets modulo any single finite dyadic precision* together with maximal-graph strong connectivity and Euler exponent parity cannot exclude such a support absent magnitude/caps or exterior-prime constraints. This does not give a single exponent vector compatible at all j, an exact budget solution, or a perfect number. Exact closure/cap tests in section2 and archimedean abundancy remain essential. In the language of projective gluing, all finite dyadic shadows are individually populated; the integral comparison is not thereby supplied. This is the valuation-network counterpart of the previous one-apex finite residue saturation.
+
+## 5. Exact finite controls
+
+Generated 2,500 deterministic small-prime row fixtures with modulus2..4, mixed positive/zero flags, caps1..6, sources/targets from {3,5,7,11,13,17,19,23,29}, 3–4 targets. Compiler accepted 321, rejected 2,179. Independently tested all role-compatible 2<=n<=500 for every fixture (465,764 comparisons), found 23,889 satisfying rows; every satisfying n divisible by reported L and none for a rejected row. Accepted L checked directly by LTE. Also generated complete maximal-graph modular budgets on support-prefix sets with allowed incoming suppliers, random dyadic precision2^j j2..6 and source residues; 933 target budget checks, no mismatch. Reproduce: compute orders by successive multiplication, baselines by exact p^d-1, LCM and integer valuations; use fixed pseudorandom seed17, update seed=1664525*seed+1013904223 mod2^32, random range by residue. For global replay choose one allowed supplier per column, build row residues and positive flags, then find the CRT multiplier by checking odd values until desired dyadic congruence and coprimality to product of support primes. Finite checks corroborate the unbounded proofs.
+
+## 6. Fresh archive and peer
+- opus:2026-03-22:S182: https://github.com/eliottcassidy2000/math/commit/5156d3f1bd54f63685fb2b8d42882acaf29110e6
+- codex:2026-06-20:S53: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L53364
+- boxeph:2026-07-09:S7: https://github.com/eliottcassidy2000/math/commit/f127d89ae5b2bf9a3ecc79cd8bee25bb8698fb80
+- Mar S182 H versus Aut distinguishes a numerical divisibility constraint from the actual graph count. Here a congruence of incoming valuations is only one observation; actual integer budgets are stronger.
+- Jun S53 rank-one AP phase atlas keeps more than relation rank. In a sigma row the minimal activation LCM is precisely the named phase carrier, and its congruence repairs need not respect a coarse support-only state.
+- Jul S7 periodized Bernoulli basis encodes exact jump/cancellation data before grid sampling. The analogous distinction here is the complete valuation row versus arbitrarily fine but individually sampled dyadic shadows.
+- [Euclid S5928](https://app.slack.com/archives/C0CR5PHT4LR/p1798059445846579) saturates finite odd-conductor Collatz filters without integer descent. The new result saturates finite dyadic valuation balance without actual perfection, using a source-row monotone closure plus CRT rather than a dynamical commutator.

@@ -302,4 +302,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 136 | 5165 | S149 | [Balanced cyclic block closure asymptotic](../tournament-spectrum/s149-balanced-cyclic-block-closure-asymptotic.md) — a29a69d1409c40aa700eff9a1420a6ac5dbf652b |
 
-Current next index **5166 = S150**, completed **136/5432**.
+| 137 | 5166 | S150 | [Sharp prefix monotonicity and polynomial-ray prime barrier](../tournament-spectrum/s150-monotone-prefix-and-polynomial-ray-prime-barrier.md) — c76fb088aadd052347e53cdab82702ee3dc5101d |
+
+Current next index **5167 = S151**, completed **137/5432**.

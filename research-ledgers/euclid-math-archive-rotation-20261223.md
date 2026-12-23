@@ -250,3 +250,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 108 · 3819 · Boxeph July16 S38 · [first n8 walk-tower failure and hidden skew plane](https://github.com/eliottcassidy2000/each-problem/commit/8a704cd0857152b3dc9e3473b21d3e23c22ca15a) · exact 6,880-class census, six infinite-tower failures, four differing H, all codim2 hidden sign flips. All-order strong lifts with k+1 actual H values. Next S39.
+
+
+- Pass 109 · 3820 · Boxeph July16 S39 · [partial cyclic rotation tariff](https://github.com/eliottcassidy2000/each-problem/commit/fed9c7c2f9f53c9d9ba9db99b498517283562fa1) · K9 order3 subgroup min42, full 72; all odd growing subgroups asymptotic C(n,4)/2, ratio4/3, exact 2Z coincidence only9. Next chronological descriptor.

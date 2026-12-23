@@ -8,7 +8,7 @@ The valid concatenations, including empty slots, are exactly a Hamilton path tog
 
 For a nonempty ordinal sum U=A=>B on a+b vertices, H and Q(2) each multiply: both slots restrict to each factor and concatenate back independently. Writing h_A=H(A) and h_B=H(B) gives the positive excess formula
 E(U)=ab h_A h_B +(a+1)h_A E(B)+(b+1)h_B E(A)+E(A)E(B).
-The ab term has a physical interpretation: both slots are formed by concatenating the two parts of cuts internal to spanning paths of the factors, with the 'cut at the end' as a choice and excluding 'cut at the beginning' in A, and with the 'cut at the beginning' as a choice and excluding 'cut at the end' in B. Equivalently, among the (a+1)(b+1) pairs of cuts, exactly a+b+1 give a valid global cut, and all ab others have both terminal(P) in B and initial(R) in A.
+The ab term has a physical interpretation: both slots are formed by concatenating the two parts of cuts internal to spanning paths of the factors, with the 'cut at the beginning' allowed and the 'cut at the end' excluded in A, and with the 'cut at the end' allowed and the 'cut at the beginning' excluded in B. Equivalently, among the (a+1)(b+1) pairs of cuts, exactly a+b+1 give a valid global cut, and all ab others have both terminal(P) in B and initial(R) in A.
 
 **Consequence for the eleven contexts.** At fixed seed count h and size n, their entire menu is contained in
 [ (36(n+1)−7)h+36E(U), (36(n+1)+13)h+36E(U) ];

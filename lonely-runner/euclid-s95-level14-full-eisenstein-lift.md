@@ -1,0 +1,19 @@
+# S95 — a full modular Eisenstein lift, with the two bad-prime marks retained
+
+Source [July 14 mac-mini S95](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2226-from-mac-mini-2026-07-14-mac-mini-s95-proved-phi6-and.md), its computation, and the archived three-distance, rank-zero, and Dedekind E2 separation discussions. Modern frontier: LRC14 is open; the following is a modular-form theorem, not a runner descent.
+
+Write S(q)=sum_{n>=1} sigma_1(n) q^n, f=eta(z)eta(2z)eta(7z)eta(14z). The source gives a_p(f)=1+p mod 6 outside 2,3,7 using rational 6-torsion. Retain the bad-prime marks instead of identifying f with E2.
+
+**Theorem.** For every integer b the genuine weight-two level-14 Eisenstein series
+G_b=S(q)+(-4+6b)S(q²)+(11-36b)S(q⁷)+(-8+30b)S(q¹⁴)
+has zero constant at infinity and all its Fourier coefficients agree with f modulo 6. The maximal common integer congruence modulus of f and each G_b is exactly 6. Among normalized linear combinations of these four S's with zero constant and integral coefficients, modularity and coefficientwise congruence mod 6 give precisely this affine line.
+
+Proof. For c=(1,-4+6b,11-36b,-8+30b), sum c=0 and sum c_d/d=0. Thus G_b=-sum c_d E2(dz)/24: its E2 anomaly cancels (and its constant is zero). It is in the weight-two Eisenstein space. The local Euler factors of its coefficients mod 6 agree with those of f. For primes p not dividing 14, the good-prime recurrence a_{p^k}=a_p a_{p^{k-1}}-p a_{p^{k-2}} gives sigma_1(p^k) mod 6. At p=3 the source torsion argument alone excluded p; direct count gives #E(F3)=6, a3=-2, so the same holds. At 2, the sigma-series local denominator (1-X)(1-2X) mod 6 factors also as (1+X)(1-4X), because 5+4=3 and 5*4=2 mod 6. The numerator cancels the 4 root, leaving (1+X)^(-1), as a2=-1. At 7, cancel one of the two equal roots 1 and 7 mod 6, leaving (1-X)^(-1), as a7=1. The numerator is (1-4V2)(1-V7) mod 6, so multiplicativity proves all coefficients. At n=3, f coefficient -2 and G_b coefficient 4 differ by exactly 6. For uniqueness, first coefficient fixes c1=1; n=2 and n=7 force c2=-4 mod 6, c7=-1 mod 6, n=14 fixes c14=4 mod 6. Solve the two displayed linear equations to get the affine line. No claim about integral modular models at the other cusps.
+
+Checks: 5500 exact integer comparisons (all n=1..500, b=-5..5). Reproduction: start array a[1]=1, other entries zero; for d in (1,2,7,14), for k=d,2d,...<500, update a[j]-=a[j-k] descending j=500,...,k. Compute divisor sums by adding d to all its multiples; compare the four-term formula modulo 6.
+
+Crucial type separation: Z/6Z is not mu_6, nor the Eisenstein integer ring. Phi_6(m)=m²-m+1 is odd, and gcd(Phi_6(m),6) is 3 when m=2 mod3 and 1 otherwise. Thus this congruence cannot literally be modulo the covering-min denominator (except the trivial divisor). The Dedekind identity s(m,Phi_6(m))=-(Phi_6(m)-1)/(12 Phi_6(m)) is a different interface. The common E2 expression is structurally meaningful, but does not turn two moduli into one or prove an LRC14 reduction.
+
+Three archived mechanisms: (1) Dedekind reciprocity has a one-step descent at Phi_6 (HYP-3768); the cancellation above is instead a two-linear-constraint descent. (2) The three-distance AP witness distinction needs actual marked residues, not gap cardinality alone. (3) The gcd-fibre phase-compression card retains the actual phase sum when the observer is not aligned; similarly local Euler factors must be retained at both bad primes. A peer's S181 actual inport defect likewise persists after forgetting marked ports, a proposed dictionary of information loss, not an arithmetic equivalence.
+
+References: [LMFDB 14a1](https://www.lmfdb.org/EllipticCurve/Q/14a1/) for torsion and f coefficients; [weight-two anomaly cancellation source](https://www.math.mcgill.ca/~darmon/theses/giard/giard-thesis.pdf).

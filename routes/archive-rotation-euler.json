@@ -459,9 +459,17 @@
     {
       "session": "kind-pasteur:2026-11-04:S11",
       "path": "chan-pak/archive-20261104-plane-parity-witness.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-04:S9",
+      "path": "chan-pak/archive-20261104-common-end-transport.md"
+    },
+    {
+      "session": "opus:2026-11-04:S72",
+      "path": "a000568/archive-20261104-endpoint-weighted-deck.md"
     }
   ],
-  "next": "a3d1edcbabe4a068bcd3cac396f774c3b2034f12",
+  "next": "4884563b3211a656f42c36d640ad65b29af31ccc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -475,7 +483,7 @@
     "anchor_zero_based": 4054,
     "rule": "Traverse the pinned TSV cyclically from S173, skipping only receipts already filed for the same ID. Map orbit_spectrum_session_20261103 to dated-orbit_spectrum_session_20261103. Resolve source refs before filing. Legacy order array is prior cohort provenance, not the current queue."
   },
-  "next_session_id": "kind-pasteur:2026-11-04:S9",
+  "next_session_id": "opus:2026-11-04:S73",
   "previous_manifest": {
     "path": "routes/archive-rotation-hadamard-manifest.json",
     "commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",

@@ -527,10 +527,18 @@
       "output": "chan-pak/shannon-s155-exact-word-pressure-conditioned-prime-residue-mass.md",
       "commit": "26f0c105bdb45672d99a26a258404ec534904de8",
       "proof": "full-state injectivity, exact pressure Θ(X^δ) with integer bracket .281<δ<.2816; same exponent every fixed reachable residue/parity, scalar support Ω(X^(δ/2)) to O(X^δ); 1,048,576 finite Y diagnostic no collision"
+    },
+    {
+      "index": 5171,
+      "raw_index": 5176,
+      "id": "S156",
+      "output": "chan-pak/shannon-s156-sharp-two-feedback-type-height-levels.md",
+      "commit": "085fd3601d2587b79a850ee5966e2d32892e6100",
+      "proof": "marked feedback type exact first two H values 2^t+1 and (2^floor(t/2)+1)(2^ceil(t/2)+1); equality cyclic clone; min mixed ear tariff 2^(t−1)+2, shared witness exact product"
     }
   ],
-  "next_index": 5171,
-  "next_id": "S156",
+  "next_index": 5172,
+  "next_id": "S157",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -559,6 +567,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5176,
+  "raw_next_index": 5177,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -66,3 +66,5 @@ These verify the period/frontier total transfer, not a benchmark or complete imp
 - Hardy S213's opposite-end Bernoulli convolution needs both endpoint registers. Here every possible prime cut is paid by its *named* interval, but a valuation order permits compressing the already-paid portion exactly. This is not an analogy between their probability distributions.
 
 Remaining: rank primes under the full effective normalizer and actual graph transporter, and determine whether any of these modules provide the universal arithmetic gluing promised by absolute shtuka. The specified O_k prime canonical rank problem is resolved.
+
+Independent threshold check: 3,204 comparisons for binary cycle lengths 3,9,5, each allowed shift stride q0=p^q, each ordinary period p^v<=q0, and every numeric threshold including the sentinel. Enumerate the literal rotation minima and compare the exact ordinary-period count against the repeated-prefix subtraction. Every comparison passes.

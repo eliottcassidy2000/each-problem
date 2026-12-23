@@ -1579,9 +1579,13 @@
     {
       "session": "opus:2026-03-06:S17",
       "path": "tournament-tiling/archive-mar06-opus-s17-spectral-quasiregularity.md"
+    },
+    {
+      "session": "opus:2026-03-06:S18",
+      "path": "tournament-tiling/archive-mar06-opus-s18-two-root-failure-families.md"
     }
   ],
-  "next": "a02268bf7df0254ad3c54342fe1f11656c09b33d",
+  "next": "e3bf82a6745763e82e01700b42a07cfb05ae6aa2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1602,7 +1606,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S18",
+  "next_session_id": "opus:2026-03-06:S19",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -811,9 +811,13 @@
     {
       "session": 244,
       "path": "chan-pak/archive-s244-count-labelled-forest-histories.md"
+    },
+    {
+      "session": 245,
+      "path": "chan-pak/archive-s245-positive-run-fraction-threshold.md"
     }
   ],
-  "next": "00-navigation/S245.md|05-knowledge/results/session245_physical_spectrum_20261110",
+  "next": "00-navigation/S246.md|05-knowledge/results/session246_unifying_principles_20261110",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -834,7 +838,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S245",
+  "next_session_id": "S246",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

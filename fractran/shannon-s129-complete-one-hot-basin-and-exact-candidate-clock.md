@@ -17,7 +17,7 @@ The eventual JK two-cycle basin is exactly:
 | 17,19,29 | a+c=0 |
 | 23 | never |
 
-Every other state reaches the actual canonical divisor scanner (0,0,n,n−1;13) for some n>=2, and then scans every successive n forever; hence it is unbounded and nonperiodic, and eventually outputs every prime power 2^p with p prime (multiplied by its inert spectator). The theorem distinguishes two infinite behaviors on the complete one-hot domain, not arbitrary FRACTRAN halting.
+Every other state reaches the actual canonical divisor scanner (0,0,n,n−1;13) for some n>=2, and then scans every successive n forever; hence it is unbounded and nonperiodic, and outputs 2^p for every sufficiently large prime p (multiplied by its inert spectator). The theorem distinguishes two infinite behaviors on the complete one-hot domain, not arbitrary FRACTRAN halting.
 
 ## 2. Proof by exact macro normalization
 

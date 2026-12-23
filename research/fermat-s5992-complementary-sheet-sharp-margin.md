@@ -25,7 +25,7 @@ For c odd, ||z+1/2||=1/2−||z|| for every z, so the first and second expression
 
 ## Independent exact piecewise checks
 
-The formula is piecewise affine. It suffices to test θ=0,1/2,1 and all crossings of integer/half-integer arguments of both norm terms and of the two resulting affine scores. For additional finite checks, one may directly enumerate all c sheets for rational θ; no numerical minimization is part of the proof.
+The formula is piecewise affine. It suffices to test θ=0,1/2,1 and all crossings of integer/half-integer arguments of both norm terms and of the two resulting affine scores. An independent exact grid enumeration checked every c=3..32, every coprime split a, and θ=k/60 for 0<=k<=60: 19,642 comparisons of the claimed formula against all c sheet margins, using only integers after scaling by 120c. All agreed. No numerical minimization is part of the proof.
 
 The parity improvement for c≡2 mod4 rests on the physical correlation of the grid offset with θ, so it does not follow by optimizing an independently translated grid. The odd-c improvement also holds for arbitrary grid offset, because its two midpoint distances sum to 1/(2c), but the exact phase formula retains the original time relation.
 

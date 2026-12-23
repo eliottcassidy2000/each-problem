@@ -310,4 +310,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 140 | 5169 | S153 | [Twin tower exact matching growth](../tournament-spectrum/s153-twin-tower-exact-matching-growth.md) — cd6db3f91990f9e1bca007fd6b3cb3eccde7fbdc |
 
-Current next index **5170 = S154**, completed **140/5432**.
+| 141 | 5170 | S154 | [All-depth mixed 7/13 orbit, independent proof credited to S155's stronger result](../tournament-spectrum/s154-all-depth-mixed-7-13-primitive-pair-orbit.md) — e2d763006a77d229ee55bda516c0562dbb867f8a |
+
+| 142 | 5171 | S155 | [Seven-prime mixed orbit extension](../tournament-spectrum/s155-seven-prime-mixed-prefix-orbit.md) — 321a2caaf023d07c82e688e36037162ab8fdd609 |
+
+Current next index **5172 = S156**, completed **142/5432**.

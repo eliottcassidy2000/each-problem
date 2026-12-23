@@ -396,4 +396,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 183 | 5212 | S196 | [Fourth and fifth power orbit rigidity](../tournament-spectrum/s196-fourth-and-fifth-power-orbit-rigidity.md) — 0cc3a07da1ade7197b9c4c0cb63a3cf89dab3249 |
 
-Current next index **5213 = S197**, completed **183/5432**.
+| 184 | 5213 | S197 | [Cycle-path orbit mass and joint rigidity](../tournament-spectrum/s197-cycle-path-orbit-mass-and-joint-rigidity.md) — d4d1e6bbc46924abb903f9b845229d79c64ee9f2 |
+
+Current next index **5214 = S198**, completed **184/5432**.

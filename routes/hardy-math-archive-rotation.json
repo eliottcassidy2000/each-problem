@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5281,
+  "next_index": 5282,
   "completed": [
     {
       "index": 5227,
@@ -333,6 +333,12 @@
       "id": "S235",
       "commit": "37b4a79bf2eb52f0fe48d38def0f5737d848add2",
       "path": "digraphs/hardy-math-lap-054-s235-complement-forest-newton-smith.md"
+    },
+    {
+      "index": 5281,
+      "id": "S236",
+      "commit": "ca39cec39cf52c9d0afa4857c726f1254558b6df",
+      "path": "tournaments/hardy-math-lap-055-s236-complete-tower-modular-dynamics.md"
     }
   ],
   "initial_manifest": {

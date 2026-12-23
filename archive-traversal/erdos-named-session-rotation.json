@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2354,
-  "next_id": "codex:2026-06-24:S168",
+  "next_index": 2355,
+  "next_id": "codex:2026-06-24:S168b",
   "completed": [
     {
       "index": 2283,
@@ -949,6 +949,19 @@
         "2ce41e0ab37da2b709e27cef4502e8796088ba32",
         "9c804710caa700470711debc1fd29dc824d86a7a",
         "e8435b10b9bf21b023767797da5e5706793fed4c"
+      ]
+    },
+    {
+      "index": 2354,
+      "id": "codex:2026-06-24:S168",
+      "source": "ea1574657441dfbd0389a52109f7618beb18e173",
+      "output": "lonely-runner/erdos-named-02354-s168-prime-power-valuation-histogram-exact-exit.md",
+      "commit": "6404dbc4866a7d060a0a94a0d6e5f03fd1c3dcc4",
+      "proof": "all-depth prime-power sharp min/max clear-phase counts by valuation histogram; exact first pure-7 witness and sharp 1/49 density",
+      "support": [
+        "7a2f1a7d2638cfb52bc53d3a22213cfc7581c69c",
+        "a28a812739ad7ec331bda0b3fbe1d2e2fe4fda4f",
+        "b7d59ce55724106c8b53e7beb00586edfe343e61"
       ]
     }
   ],

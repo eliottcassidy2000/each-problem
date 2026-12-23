@@ -106,4 +106,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 38 | 5067 | opus:2026-10-26:S62 | [Shifted-monomial skew clock classification](../circulant-tournaments/nemenyi-shifted-monomial-skew-clock-classification.md) — 133e7952e9fd87cdbe9672115ee35f32cd4e4693 |
 
-Current next index **5068 = S64**, completed **38/5432**.
+| 39 | 5068 | S64 | [Arbitrary-node trie Newton precision and prefix optimum](../a000568/nemenyi-arbitrary-node-trie-newton-precision-spectrum.md) — 14d4b1a0ceeda621f9ed8739f9672cb0f6315674 |
+
+Current next index **5069 = S65**, completed **39/5432**.

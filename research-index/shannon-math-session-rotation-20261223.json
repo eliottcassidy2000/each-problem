@@ -567,10 +567,18 @@
       "output": "chan-pak/shannon-s160-atomic-length-intervals-catenary-five.md",
       "commit": "fe1d1cdb65e834b4935bd9d84236975867b20fda",
       "proof": "exact atom length sets by three valuations, delta set {1,2,3}, unique extremal elasticity family, six equal-product canonical rewrites with sharp catenary degree5; unconditional on 3,7 physical lane;35301 controls"
+    },
+    {
+      "index": 5176,
+      "raw_index": 5181,
+      "id": "S161",
+      "output": "chan-pak/shannon-s161-permanent-carry-sign-under-mixed-contexts.md",
+      "commit": "124c04963f29bbb692ed4f596ad9598c8ba3e39d",
+      "proof": "carry sign permanent under arbitrary ordinal and triangle-wrapper contexts via receiver cone w2>=2w1/3 and monomial ratio>2; first wrapper alone reads carry length at fixed size;6600 exact controls"
     }
   ],
-  "next_index": 5176,
-  "next_id": "S161",
+  "next_index": 5177,
+  "next_id": "S162",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -599,6 +607,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5181,
+  "raw_next_index": 5182,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

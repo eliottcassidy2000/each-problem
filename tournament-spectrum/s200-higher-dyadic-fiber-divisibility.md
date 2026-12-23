@@ -1,0 +1,19 @@
+# Higher divisibility of physical word fibers, and the exact modulo-four bias (S200 extension)
+
+Source [S200 sharp dyadic fibers](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session200/sharp-dyadic-fibers/PROOF.md) gives a quadratic integer Boolean polynomial P=(H(x)−H(0))/2 and odd fibers modulo 2^r at length 2^r−2, thereafter positive even fibers. Here strengthen evenness to explicit higher powers of two and characterize the mod4 imbalance.
+
+General elementary divisibility lemma. Let s Boolean equations in k binary variables have degrees d_1,...,d_s over F2, d=max(1,d_i), D=Σ d_i. For k>D their common solution count is divisible by
+    2^ceil((k−D)/d).
+Proof without invoking any external warning theorem: write each Boolean equation as an XOR of squarefree monomials. Its acceptance indicator over integers is (1±Π_A(1−2x_A))/2, with sign absorbing constant term. Expand the product of indicators. For equation i either choose a constant term (integer), or choose b_i>=1 monomials and acquire coefficient divisible by 2^(b_i−1). Put c=Σ_active(b_i−1). The union of variables appearing has size at most D+dc, using one representative per active equation and at most d per extra monomial. Summing that squarefree monomial over all k bits contributes 2^(k−|union|), hence each term is divisible by 2^[c+max(0,k−D−dc)]. This exponent, for every nonnegative integer c, is at least ceil((k−D)/d): below the crossing it decreases as c increases (or is constant for d=1), above it increases. Sum the terms to conclude. Constants or identically impossible equations cause no exception.
+
+Apply to the r−1 bit equations of P modulo 2^(r−1). Inherited bit degree bound is d_j<=2^(j+1), j=0..r−2; hence for r>=2, D<=2^r−2, d<=2^(r−1). For every k>2^r−2, every odd H residue fiber is divisible by at least
+    2^ceil((k−(2^r−2))/2^(r−1)).
+For r=1 the only fiber has cardinality 2^k. Positivity follows from S200; in fact by fixing the first k−(2^r−2) letters and applying its critical theorem to the final block, every fiber contains at least 2^(k−(2^r−2)) indexed words. These are distinct labelled constructions, not necessarily distinct H or types. The new valuation assertion is different from that cardinality lower bound.
+
+**Exact mod4 imbalance:** the polar bilinear matrix of P mod2 is adjacency of the square of the k-vertex path, by source's odd support formula. Its nullity ν(k) is 1 if k odd, 2 if k=4 mod6, and 0 otherwise. Proof: use a padded solution with x_(-1)=x_0=0, x_1=a,x_2=b. The row equation gives recurrence x_(i+2)=x_(i−2)+x_(i−1)+x_(i+1), with period-six entries (a,b,b,a+b,0,0) repeated. Terminal x_(k+1)=x_(k+2)=0 impose exactly the listed number of constraints. For k=1 the same continuation forces b=0, leaving a free. Rank R=k−ν even. If S=Σ_x (−1)^P(x), then
+    S²=2^k Σ_(h in radical) (−1)^(P(h)+P(0)).
+Indeed substitute x+h into the second sum and orthogonally sum the polar character over x. On the radical P(h)+P(0) is linear, so S is either 0 or ±2^(k−R/2). The two mod4 H fibers therefore have sizes exactly 2^(k−1),2^(k−1) when the radical character is nontrivial, and otherwise
+    2^(k−1) ± 2^(k−R/2−1)
+in some order (k>=2; at k=1 use the direct two-term split). When ν=0 the nonzero bias is forced. In particular at k even not 4 mod6, the valuations of both fiber sizes for k>=4 are exactly k/2−1, attaining the general divisibility bound. At k=2 the critical odd split is 3/1.
+
+Three archive roots: S169 odd-field guard interpolation, S172 integral response lattice, S171 Fisher character projection. The peer's exact two-apex continuation Smith factors and chord-span Boolean reconstruction illustrate why a rank loss need not be the same as a fiber divisibility law. No exact scalar count coverage or Carmichael singleton-fiber claim follows.

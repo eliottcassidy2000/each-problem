@@ -3,46 +3,59 @@
   "manifest_commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",
   "math_head": "7aa86d85a019c1b5744e217af7c38e608234b470",
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
-  "total": 5418,
-  "random_start": 5130,
-  "completed": 4,
-  "next_index": 5134,
+  "total": 5413,
+  "random_start": 5125,
+  "completed": 5,
+  "next_index": 5130,
   "completed_records": [
     {
-      "index": 5130,
+      "index": 5125,
       "id": "S114",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/fe206461528179cbb8b0513fa38a55c45f42b488",
       "abstract": "151d5102e1c3958d218310e7088c81352f14c92a",
       "translation": "786c520cc3224864ec0647892de80439cf0d78a1",
       "numerology": "7890a0ef27040739380a111631ce05664ceb4cde",
       "initial_index": 140,
-      "prev_index": 3992
+      "prev_index": 3992,
+      "raw_index": 5130
     },
     {
-      "index": 5131,
+      "index": 5126,
       "id": "S115",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/bb24974d23ca5a5beff1040d52c09c09f01e9c00",
       "abstract": "c02ae7198a4a2827a95220b022364c7174a53774",
       "translation": "207dfeafd4ba491668e23b5c87185b7af093657b",
       "numerology": "baa5413682e057735fc9813dcd8455c1dcc3690c",
-      "prev_index": 3993
+      "prev_index": 3993,
+      "raw_index": 5131
     },
     {
-      "index": 5132,
+      "index": 5127,
       "id": "S116",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/75595f6a98237b72e0496568f2c446b00fe49430",
       "abstract": "a85c74e29bc28bc8739837a8edf7218152f4abf9",
       "translation": "d5c3c1f0eb0b0550b84983e231ef541dc40ccfa5",
       "numerology": "c7c4285e6d6f8e8671fb7c74eff4137c3e776976",
-      "prev_index": 3994
+      "prev_index": 3994,
+      "raw_index": 5132
     },
     {
-      "index": 5133,
+      "index": 5128,
       "id": "S117",
       "proof": "https://github.com/eliottcassidy2000/each-problem/commit/bd46ba2b43b34b63c34b828c50b08aa6dd23ffaf",
       "abstract": "493f9ebfa9c4a7c5596284c4327d2b15bbb0c4a4",
       "translation": "5ddd7328131d3e8ce8ce4bd9a08021bd1d970070",
-      "numerology": "96cbe382741cbaa523a640cde9f0581d38b1e28a"
+      "numerology": "96cbe382741cbaa523a640cde9f0581d38b1e28a",
+      "raw_index": 5133
+    },
+    {
+      "index": 5129,
+      "raw_index": 5134,
+      "id": "S118",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/513352e65bbfdbb53ca1126d4ed73764c56612b0",
+      "abstract": "76f6bbcc33825e3d64f774c311c8c23c10980869",
+      "translation": "3ca8a2e10706bde4dde31f6a25c0225bd76a1546",
+      "numerology": "cc4ce987fffd27520943fc95455dae75f230a012"
     }
   ],
   "initial_manifest_count": 378,
@@ -50,6 +63,17 @@
   "reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
   "index_base": 0,
   "start_id": "S114",
-  "note": "Preserve original independent S114 anchor sampled from the 378-session initial manifest. Mapped unchanged through 4,279-record Riemann and 5,418-record Shannon reconciliation; completed IDs not redrawn/recounted. Date then manifest tie order. 5,418 identifiable archival session records, not a claim of recovering every historical chat or treating each commit as a session.",
-  "prev_reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv"
+  "note": "Preserve original independent S114 anchor sampled from the 378-session initial manifest. Mapped unchanged through 4,279-record Riemann and 5,418-record Shannon reconciliation; completed IDs not redrawn/recounted. Date then manifest tie order. 5,418 identifiable archival session records, not a claim of recovering every historical chat or treating each commit as a session. Exclude Shannon's setup-only SYSTEM and four exact duplicate commit aliases. Logical indexes zero-based after filtering excluded_ids; retain raw TSV indexes for lookup.",
+  "prev_reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
+  "raw_manifest_rows": 5418,
+  "excluded_ids": [
+    "SYSTEM:2026-03-05:S1",
+    "kind-pasteur:2026-06-21:s26-wf8",
+    "kind-pasteur:2026-06-22:s30",
+    "kind-pasteur:2026-06-22:s31b",
+    "kind-pasteur:2026-06-22:s36"
+  ],
+  "raw_random_start": 5130,
+  "raw_next_index": 5135,
+  "next_id": "S119"
 }

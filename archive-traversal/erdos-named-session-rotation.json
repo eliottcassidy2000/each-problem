@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2284,
-  "next_id": "mac-mini:2026-06-22:S29",
+  "next_index": 2285,
+  "next_id": "mac-mini:2026-06-22:S30",
   "completed": [
     {
       "index": 2283,
@@ -18,6 +18,19 @@
         "8da7bdaf2b24f4e305fce510e421bac26c712b41",
         "4455e4cd6ea0a9f33b55904d53db485e03d3a531",
         "9c7c9c5610ec816a3cb6610f52184f52ebfe6b00"
+      ]
+    },
+    {
+      "index": 2284,
+      "id": "mac-mini:2026-06-22:S29",
+      "source": "4e316fbd768afc8a93c8a72768ad48e449a98ea1",
+      "output": "lonely-runner/erdos-named-02284-s29-universal-square-root-peel.md",
+      "commit": "690b5de6f26645079702c00dd3f7d14d351e5ce0",
+      "proof": "uniform L2 far peel with sharp order; actual moment dual",
+      "support": [
+        "d1e190662b4299b08395945152b29c87815b02b6",
+        "ada8cef14401683c34dc4d11a1045d39a21d6d71",
+        "a21f7943a8085b935a0877da32275110b8fd5907"
       ]
     }
   ],

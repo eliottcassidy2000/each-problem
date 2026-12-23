@@ -259,3 +259,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 111 · 3822 · Boxeph July16 S41 · [correct J-weighted boundary and all-height small-core certificate](https://github.com/eliottcassidy2000/each-problem/commit/96d31aba4b9c286bc16991d37a52edc3c70ed2cc) · distinct S_J, exact directional tariffs; all 792 span≤12 normalized eight-cores + arbitrary far speed clear J floor. 2210 finite panels. [Tariff normalization clarification](https://github.com/eliottcassidy2000/each-problem/commit/929d93fce6c68f8181c36fa1231db4fc0efede09). Next S42.
+
+
+- Pass 112 · 3823 · Boxeph July16 S42 · [six-layer periodic occupancy and exact J maxima](https://github.com/eliottcassidy2000/each-problem/commit/5f06bbf373db95d88abdb80a6b955a093fd1b31d) · exact occupancy transport, physical rank6 witness, periodic phase compiler gives J maxima and sharp thresholds for four cores; 136 exact sweeps. Next S43.

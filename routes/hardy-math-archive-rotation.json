@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5339,
+  "next_index": 5340,
   "completed": [
     {
       "index": 5227,
@@ -681,6 +681,12 @@
       "id": "S283",
       "commit": "66608f9c4d9f321c04c3dcb5d142f1f3fe6254f9",
       "path": "frontier/hardy-archive-05338-s283-typical-fracture-variance.md"
+    },
+    {
+      "index": 5339,
+      "id": "S284",
+      "commit": "1064c076126baefdffedc1b2a29565fe7557c6e6",
+      "path": "frontier/hardy-archive-05339-s284-infinite-growth-longest-chain-clock.md"
     }
   ],
   "initial_manifest": {

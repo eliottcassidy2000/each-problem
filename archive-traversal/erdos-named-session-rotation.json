@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2289,
-  "next_id": "mac-mini:2026-06-22:S34",
+  "next_index": 2290,
+  "next_id": "mac-mini:2026-06-22:S35",
   "completed": [
     {
       "index": 2283,
@@ -83,6 +83,20 @@
         "2b547ca9ce853c2337d7e118e7a67cfddcbed704",
         "bf8bd648c6c1334c62640e9a746ee16d96aaa3f8",
         "3bacd5727fa33b7f6a419416faf78d8f7e3bfbe9"
+      ]
+    },
+    {
+      "index": 2289,
+      "id": "mac-mini:2026-06-22:S34",
+      "source": "43ac59c7cd0d0fa38d3d51a7c810854bdb7a2248",
+      "research_source": "7a44a062d2d0f72b108497ccd44c29449141cc8a",
+      "output": "lonely-runner/erdos-named-02289-s34-logarithmic-prime-witness-six-outsiders.md",
+      "commit": "ae9589cbe0aa388168f238c6663d13f4bee7a621e",
+      "proof": "logarithmic common prime witness for six arbitrary large outsiders and matching order lower family",
+      "support": [
+        "2ba1da2962a0773a200e6c84dcc00f00da241e72",
+        "1675b375d8749f9c92f94a9db296cc4cb0bd4b2b",
+        "f69b092aa4fd24a2792283248e0d199e64eed8ea"
       ]
     }
   ],

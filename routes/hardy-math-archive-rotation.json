@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5324,
+  "next_index": 5325,
   "completed": [
     {
       "index": 5227,
@@ -591,6 +591,12 @@
       "id": "S268",
       "commit": "666c5ddb6c0042aa7c72342f0671040be6163c9c",
       "path": "rule-30/hardy-5323-exact-CA-scalar-closure-16-rules.md"
+    },
+    {
+      "index": 5324,
+      "id": "S269",
+      "commit": "69c684201a6af6f91b93072595adf59d3333c377",
+      "path": "chan-pak/hardy-5324-Moon-dyadic-septenary-unit-controller.md"
     }
   ],
   "initial_manifest": {

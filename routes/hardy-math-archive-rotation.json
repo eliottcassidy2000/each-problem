@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5294,
+  "next_index": 5295,
   "completed": [
     {
       "index": 5227,
@@ -411,6 +411,12 @@
       "id": "S244",
       "commit": "e4183a123143259438f4e4ea371531bbcf6f075b",
       "path": "chan-pak/hardy-archive-5293-sparse-scalar-countermodels-anchor-cost.md"
+    },
+    {
+      "index": 5294,
+      "id": "S245",
+      "commit": "d72c39d621748573ebc3f0931e9e72df2e5b58ad",
+      "path": "chan-pak/hardy-archive-5294-integral-run-clocks-entropy-threshold.md"
     }
   ],
   "initial_manifest": {

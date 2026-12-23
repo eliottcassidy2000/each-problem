@@ -77,7 +77,7 @@ Rational factors are defined by clearing a common positive denominator and apply
 The smallest integer c for which c L sits entirely in O is the denominator of the first listed factor, e.g. G³ E² at degree4 rather than the naive |F|³. Thus the ramified pole budget is strictly split across coordinates.
 
 Examples:
-- cubic gamma=1 or2/3: F=-2 or -11, respectively, and signed Smith (1/ell,1/ell,b⁴), ell=2 or11; denominator only ell, not ell².
+- cubic gamma=1 or2/3: F=-2 or -11, respectively, and signed Smith (1/ell,b²/ell,b⁴), ell=2 or11; denominator only ell, not ell².
 - quartic gamma=5/8: F=-1689=-3*563, repeated residue452 at563; factors (1/(27*563²),64/563,4096,262144).
 - quintic gamma=3/5: F=-1198=-2*599, repeated residue401 at599; factors (1/(16*599²),25/599²,625,15625,390625). The old 625 occurs in the genuine middle power grade, not as a numerical identification with all quintic torsion.
 - cubic 1/2 and56/103: F=+1,-1; recover the previously proved integral factors (1,4,16) and (1,103²,103⁴).

@@ -118,4 +118,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 44 | 5073 | S69 | [All binary trace-tournament degrees and skew-trace basis](../circulant-tournaments/nemenyi-all-binary-trace-tournament-degree-classification.md) — e72f1854540cf6c15b245a27ad160e513b2f7b40 |
 
-Current next index **5074 = S70**, completed **44/5432**.
+| 45 | 5074 | S70 | [Optimal forest-pairing adaptive and fixed connector budgets](../graphs/nemenyi-optimal-forest-pairing-connector-query-budget.md) — 1311bf3a39e04cc56bbec40978aa062e5cd9caa3 |
+
+Current next index **5075 = S71**, completed **45/5432**.

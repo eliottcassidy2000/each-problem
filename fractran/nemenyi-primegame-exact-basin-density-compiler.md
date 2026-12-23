@@ -98,3 +98,7 @@ for(let t=0;t<=7;t++){console.log(t,mass(a),mass(b));if(t<7){a=pre(a);b=pre(b)}}
 ```
 
 Three archive roots: S126 showed actual size-weighted survivor counts differ from quotient types; S70 named selector modulus prices priority and dead rules; S124 renewal frontier shows how a finite prefix distribution can have a genuine limit without arbitrary plateau extrapolation. Here the summable spectator-exponent tail proves existence of the limit even for a basin whose individual membership remains unknown. No general FRACTRAN termination theorem follows.
+
+## Successor credit
+
+The later [S135 total basin decider](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session135_fractran_tm_structure_20261101/primegame_machine/THEORY.md) already establishes existence and polynomial computability of the eventual basin densities, as well as complete membership decision. Credit S135 for those stronger results. The general finite-prime density lemma and depth-specific exact guard-box census here are independent reproductions/refinements. See [S135 numerical basin enclosure](./nemenyi-primegame-certified-eventual-basin-enclosure.md) for actual eventual-basin intervals.

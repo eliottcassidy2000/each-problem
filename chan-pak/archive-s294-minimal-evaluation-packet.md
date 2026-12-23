@@ -1,0 +1,9 @@
+# S294: the redundant fourth read for the uniform-context factor 27
+
+[Source: Stirling evaluation and context gcd](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session294_context_27_20261113/README.md).
+
+For any integer polynomial f with f(0)=0 and definite parity, set I=gcd_k((k−1)! Δ^k f(0)). The exact test is that f(1), f(2) and f(3) all vanish modulo 27. The first four differences explain why a fourth evaluation might appear necessary. The weights for k=1,2,3,4 have 3-adic valuations 0,0,0,1, respectively: the two factorials in the Stirling formula are not both units at k=3, but the context weight multiplying the raw difference there is (k−1)!=2. Thus the first four weighted differences require f(1), f(2), f(3) mod 27, together with f(4) mod 9. The fourth read is **redundant under parity**: f(−2) and f(1) agree mod 27, so Taylor modulo 9 gives f′(1)≡0 mod 3, and f(4)≡0 mod 9.
+
+More generally, the first three mod-27 evaluations force every evaluation mod 9 to vanish. Parity gives the derivative at −1 from the one at 1. At 0, Taylor from f(3) as above gives f′(0)≡0 mod 3. For every integer a, reduce modulo 3 to a signed representative or zero; in all cases both its representative value mod 9 and its first derivative mod 3 vanish. Hence all Δ^k f(0) are multiples of 9, and all k≥4 obtain the last factor from (k−1)!. This supplies a direct proof and identifies which apparent extra read is paid by parity.
+
+The third evaluation itself is essential on the parity-polynomial universe: f(x)=x(x²−1)(x²−4) is odd and zero at 1 and 2, but f(3)=120 is nonzero mod 27. This is an abstract polynomial witness, not a claim that it occurs as a tournament packing polynomial. The distinction is parallel to S293's modular exterior bound: rank four looks available from the factorial alone but becomes unnecessary for this particular zero test once parity is imposed.

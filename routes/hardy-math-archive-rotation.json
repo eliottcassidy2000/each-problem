@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5239,
+  "next_index": 5240,
   "completed": [
     {
       "index": 5227,
@@ -81,6 +81,12 @@
       "id": "S205",
       "commit": "13101ef6b8fb5edb410a98a07688628b498c137e",
       "path": "tournaments/hardy-math-lap-012-s205-partial-converse-capacity-clock.md"
+    },
+    {
+      "index": 5239,
+      "id": "S206",
+      "commit": "27dd33a2344f34eebe3f98601809a4912d12fa3e",
+      "path": "tournaments/hardy-math-lap-013-s206-joint-crt-bank-obstruction.md"
     }
   ],
   "initial_manifest": {

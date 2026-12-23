@@ -126,10 +126,18 @@
       "output": "absolute-shtuka/shannon-s109-ramified-two-clock-coherence.md",
       "commit": "f52a5b0456aef18c2b292136f1c1d6a6af739c43",
       "proof": "full two-clock bank, exact period spectrum and all-level coherence equivalence; 36 orbit enumerations"
+    },
+    {
+      "index": 5121,
+      "raw_index": 5126,
+      "id": "S110",
+      "output": "absolute-shtuka/shannon-s110-scalar-coherence-spectral-tradeoff.md",
+      "commit": "ee24bb6a56dbdad7fddc7dde82aa1e45f5bd1f10",
+      "proof": "sharp spectral scale with partial scalar clock, prime surgery, exact balanced gluing cost; 76 orbit controls"
     }
   ],
-  "next_index": 5121,
-  "next_id": "S110",
+  "next_index": 5122,
+  "next_id": "S111",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -158,6 +166,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5126,
+  "raw_next_index": 5127,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

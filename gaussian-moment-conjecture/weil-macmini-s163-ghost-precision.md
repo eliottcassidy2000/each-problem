@@ -1,0 +1,11 @@
+# Mac-mini S163: sharp p-adic ghost precision for the multiplicative packet
+
+Source https://github.com/eliottcassidy2000/math/commit/ea5a24e767c7761b4a194dfbb83bd7b2eebec94c . Historical identity tΠ'/Π=F(t) in characteristic zero. The previous S116 integral positive-factor scalar C satisfies −t C'/C = Σ_{n≥1}D_n t^n. We quantify exactly how much precision a ghost receiver needs, instead of assuming modulo p^s suffices.
+
+Let C,E∈1+t Z_p[[t]], truncation through degree N≥1, and G_n(C)=[t^n](−t C'/C). For s≥1,
+**C≡E mod (p^s,t^(N+1)) iff G_n(C)≡G_n(E) mod p^(s+v_p(n)) for every 1≤n≤N.**
+Proof: ratio U=C/E is a well-defined integral unit; formal logarithm in t-adic Q_p[[t]] has coefficients −(G_n(C)−G_n(E))/n. If U−1 has coefficients divisible by p^s through degree N, so does log U, since v_p(p^(sk)/k)≥s for all k≥1. Conversely if log U is p^s-divisible through degree N, exp(log U)−1 is as well: v_p(p^(sk)/k!)≥s for every k≥1, including p=2,s=1 (v_p(k!)≤k−1). All expressions at fixed degree are finite, so no scalar p-adic convergence condition is being asserted. This formal reasoning gives exact equivalence over integer lifts, not a logarithm operation over Z/p^s without lifts.
+
+**Sharp uniform budget:** s+floor(log_p N) digits of every ghost suffice. They are necessary in the worst case: r=floor(log_p N), compare C=1 to C=(1−t^(p^r))^(p^(s−1)). The first coefficient differs by −p^(s−1), but every ghost difference is divisible by p^(s−1+r), so one less uniform digit cannot distinguish. For s≥2, each individual modulus p^(s+v_p(n)) is necessary when all other ghosts are fixed: use U=exp(p^(s−1)t^n), which is integral by the same factorial bound and changes only ghost n by −n p^(s−1). For s=1, individual minimum is not claimed (ghost congruences can correlate). The bound applies to the full integral unit space, so restricted physical Laurent sources might admit cheaper reads.
+
+800 exact ghost recurrence cases through degree20 at p=2,3,5,7 and s≤4. This gives a concrete precision upgrade for the wild S243 hidden digit, S115 Hasse probes, and peer S5940 common Frobenius receiver. It is a t-adic formal result, not analytic p-adic log inversion at the scalar convergence boundary, and not a new char-zero GMC2 theorem.

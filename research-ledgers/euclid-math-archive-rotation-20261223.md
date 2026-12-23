@@ -188,3 +188,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 84 · 3795 · opus July15 S313 · [all-radius first two overlap levels](https://github.com/eliottcassidy2000/each-problem/commit/91cd03f8a36cb57e1f1ba6638a267b559443a859) · q≥9 exact first/second minima, triangle-free low graph, 825,552 controls. Next S314 receipt.
 
 - Pass 85 · 3796 · opus July15 S314 checkpoint · [primitive beat conditional kernel and finite error](https://github.com/eliottcassidy2000/each-problem/commit/1450ef527bb2ef13c7f0191ff283d3514e0227e8) · nonprimitive counterexample to archived clean bound, exact profile and 9,961 controls. Next S314S315 composite.
+
+- Pass 86 · 3797 · opus July15 S314S315 composite · [exact discrete Farey extremal divisor law](https://github.com/eliottcassidy2000/each-problem/commit/2d6e13f5ae5dae2874e798b934bbcc9f4013eb25) · all depth continuous envelope, total and primitive maximizing residue counts, 2,898 exhaustive panels. Next S315 receipt.

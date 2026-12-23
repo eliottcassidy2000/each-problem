@@ -1,0 +1,14 @@
+# The first three distinct cyclic-module counts at each large total order (S175 extension)
+
+Source [S175 positive cyclic kernel](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session175_tournament_spectrum_20261104/obstructions/PROOF.md), whose fixed-size minimization and <=45 global constructor census are inherited. Here allow all partitions of total order n. For every n>=8, the three smallest distinct Hamilton counts among C3[A,B,C] are exactly
+    2^(n-2)+1, 3*2^(n-3)-1, 3*2^(n-3)+3.
+
+Proof. Put q_X(k) for ordered path covers; q_X(1)=H(X)>=1, q_X(2)>=2^|X|-2. These and the coefficientwise transitive minimum are inherited. For a nontransitive X of order m, H>=3 and F_X(2)=q_X(2)+2H>=3*2^(m-1).
+
+1. If two modules are singleton, remaining module X order n-2 has H(wrapper)=H(X)+F_X(2). The transitive case gives 2^(n-2)+1, and every nontransitive case gives at least 3*2^(n-3)+3. This last bound is attained: take X to be ordinal sum of one cyclic triangle and n-5 singleton modules, in any fixed order. Its H=3 and F(2)=12*2^(n-5).
+2. If precisely one module is singleton, other sizes a<=b sum n-1, a>=2. Their transitive minimum is (2^a-1)(2^b-1)+2=2^(n-1)+3-2^a-2^b. The latter increases as a approaches b, since 2^a+2^b decreases under a->a+1,b->b-1 when b-a>=2. At a=2 it is 3*2^(n-3)-1, attained by transitive interiors. If b>=3 is nontransitive while a=2, exact formula 5H(B)+3q_B(2) gives >= 15+3(2^b-2)=3*2^b+9, strictly above the proposed third count. The 2-vertex module is necessarily transitive. If a>=3, transitive minimum is at least 7*2^(n-4)-5, strictly above 3*2^(n-3)+3 when n>=8 (difference 2^(n-4)-8).
+3. If all three sizes >=2, let A=2^a-2,B=2^b-2,C=2^c-2. Keep only the first cyclic-kernel terms through all three second-cover factors. H>=3+A+B+C+AB+AC+BC+3ABC >= (2^a-1)(2^b-1)(2^c-1)+2 >= (27/64)2^n+2. This exceeds 3*2^(n-3)+3 for n>=8.
+
+These exhaust the architecture. Each bound is achieved by the stipulated concrete module types, and the three values are strictly ordered. For n>=8 the minimum and second minimum module sizes are respectively (n-2,1,1), (n-3,2,1), with all modules transitive. The third minimum has two singleton modules and equality in H(X)>=3,F_X(2)>=3*2^(n-3); the displayed one-triangle construction is a witness, not a claim to classify every equality case.
+
+Thus the normalized lowest three values tend to 1/4,3/8,3/8 on division by 2^n; the last two keep a constant gap four while the first gap grows exponentially. S150's prefix monotonicity, S156's deletion-class exponential fence and S160's atom length gaps become architectural rather than mere numerical comparisons here. This constructor may still produce many higher counts but cannot cover all order-specific strong counts; no unrestricted Chan–Pak solution.

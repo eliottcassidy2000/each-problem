@@ -1,0 +1,11 @@
+# Converse birth fibers from a palindromic strong-component grammar
+
+Source: [math Session 224](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session224_first_occurrence_20261107/README.md). This is an exact extension of its ordered-component grammar. Work with multiplicative formal symbols [h], so [h][j]=[hj], and let x mark vertices. Define B(x) to count all nonempty strong tournament types, including the singleton, by x^(order)[H]. Define C(x) the same way but retain only self-converse strong types.
+
+The ordinary tournament series, with the empty tournament included, is 1/(1−B). Define B_pair(x) by transforming each monomial x^n[h] of B into x^(2n)[h²], preserving coefficients. Then the self-converse tournament series is
+
+    (1+C)/(1−B_pair).
+
+Indeed converse reverses the unique ordered list of strong components and takes the converse of every component. A fixed list is therefore determined by its entire left half and by either no center or one self-converse strong center. Each paired position contributes precisely the square-marked monomial; no symmetry factor divides its coefficient. For every attained h, take the least vertex degree with a nonzero [h] coefficient in the ordinary series. At that degree, s(h) is the corresponding self-converse coefficient, and p(h) is half the difference. Thus the exact grammar reads the whole birth triple once the necessary smaller strong catalogs are supplied.
+
+**Squarefree consequence.** For h>1 squarefree, a self-converse realization can have no matched nonsingleton strong components, since their Hamiltonian-path counts exceed 1 and their squares divide h. It consists of a self-converse strong center of count h, with the same number of singleton components on each side. At its birth order it has no singleton padding, because removing it preserves h. Therefore all self-converse classes in a squarefree birth fiber are strong. A composite squarefree h may still be born earlier in an ordered product than in any self-converse strong center; in that case its birth self-converse coefficient is zero. This is a structural restriction on first-birth fibers, not a classification of strong realizability.

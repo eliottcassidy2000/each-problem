@@ -1,0 +1,3 @@
+# TT3 parity residual tail cutoff
+
+[Proof](https://github.com/eliottcassidy2000/math/commit/6b70cd6a2b352fdb1ab3a2a53693f5ba00c6f3d6). Actual H(T)=L+J+W(2^k−1) odd with J odd implies L≡W mod2. Hence the permissive t=2 suffix 011 precondition 3L−W+J=28 is impossible. Low endpoint-state equations and classical Busch minimum exclude all t=2 effective suffixes longer than two, all sink-origin effective suffixes, and length2 except 01. The possible nonempty formats are 0,1,01 (not attainment claims). 5,404 marked boards and 94,162 append controls. Changing nontransitive core and full Chan–Pak remain open.

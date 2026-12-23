@@ -1,29 +1,67 @@
 {
   "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
   "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "count": 4279,
-  "start_index": 3967,
+  "count": 5416,
+  "start_index": 5103,
   "start_id": "S89",
   "completed": [
     {
       "id": "S89",
-      "index": 3967,
+      "index": 5103,
       "commit": "8bbf8205fcb411b36c46745c17f5d6f8f19dbca5"
     },
     {
       "id": "S90",
-      "index": 3968,
+      "index": 5104,
       "commit": "7b1588507d999700ea4c2cf15a7bd7e9b14b217b"
     },
     {
       "id": "S91",
-      "index": 3969,
+      "index": 5105,
       "commit": "af16fa52b10c45723034d6088f01a1559bc0ad47"
+    },
+    {
+      "id": "S92",
+      "index": 5106,
+      "commit": "133d4a567e4e1c387a0a671999484e11685d17c1"
     }
   ],
-  "next_index": 3970,
-  "next_id": "S92",
-  "notes": "Riemann's full-history explicit named session index expands Hardy's 367; preserve S89 random anchor, no redraw or duplicate. Broad dated-source-record inventory 23277 remains complementary (two completed source records), not distinct session count. Unmarked commit receipts and unidentified sessions remain explicit coverage limits.",
+  "next_index": 5107,
+  "next_id": "S93",
+  "notes": "Merged Riemann 4279, Weil 769, Littlewood 3, Euclid 365. Possible historical aliases remain; not a claim that every past chat is known. Original random S89 anchor unchanged. Separate 23277 dated-source record inventory complementary.",
   "initial_draw_index": 103,
-  "initial_draw_count": 367
+  "initial_draw_count": 367,
+  "overlays": [
+    {
+      "source": "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
+      "method": "append 769 absent casefolded stable IDs"
+    },
+    {
+      "source": "research-index/littlewood-math-session-cycle-reconciliation-20261223.md",
+      "entries": [
+        [
+          "codex:2026-05-30:fejer-wild",
+          "2026-05-30",
+          "07-reflections/fejer-kernel-wild-session-2026-05-30.md",
+          ""
+        ],
+        [
+          "klein:2026-07-23:S407",
+          "2026-07-23",
+          "07-reflections/lrc14-session-snippet-is-general-not-config-1over25-trivially-loose-curvature-not-difficulty-klein-S407.md",
+          ""
+        ],
+        [
+          "dated-2026-08-03-divisor-support-activation",
+          "2026-08-03",
+          "07-reflections/divisor-support-activation-and-jet-response-second-creative-session-20260803.md",
+          ""
+        ]
+      ]
+    },
+    {
+      "source": "https://github.com/eliottcassidy2000/each-problem/tree/4b323d398b9c2bd5f531e1cf41bde12ae44a44d8/research-ledgers/euclid-math-archive-20261223",
+      "method": "Read reconciled-0000.tsv through reconciled-4500.tsv in sorted filename order. Map stable-id,date,path_or_receipt,log_line; skip if casefolded ID or exact path_or_receipt exists. Append 365 new records; 17 same-path aliases skipped. Base Riemann then Weil then Littlewood then Euclid, then stable sort by date."
+    }
+  ]
 }

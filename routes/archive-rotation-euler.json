@@ -987,9 +987,13 @@
     {
       "session": 282,
       "path": "chan-pak/archive-s282-exact-central-gap-profile.md"
+    },
+    {
+      "session": 283,
+      "path": "tournament-enumeration/archive-s283-fracture-concentration.md"
     }
   ],
-  "next": "00-navigation/S283.md|05-knowledge/results/session283_grammar_20261112",
+  "next": "00-navigation/S284.md|05-knowledge/results/session284_structural_births_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1010,7 +1014,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S283",
+  "next_session_id": "S284",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

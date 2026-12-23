@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2326,
-  "next_id": "codex:2026-06-24:S140",
+  "next_index": 2327,
+  "next_id": "codex:2026-06-24:S141",
   "completed": [
     {
       "index": 2283,
@@ -585,6 +585,19 @@
         "884055e3a19fca558148dc63ef29d78e4d5b194a",
         "5e26982d94e3fd343edc748ddbdcfb44b9466a19",
         "82ccc14386a4af5982554a23afafccc5468d2b4d"
+      ]
+    },
+    {
+      "index": 2326,
+      "id": "codex:2026-06-24:S140",
+      "source": "d08b8474b0f2ce6e74f55a63ef25e4ffded810bf",
+      "output": "lonely-runner/erdos-named-02326-s140-unital-shell-splitting-and-matching-spectrum.md",
+      "commit": "24058dd1850b3146e734523366e98f518f9a1b1e",
+      "proof": "sharp signed-shell split capacity plus full unital perfect-matching block spectrum",
+      "support": [
+        "f0c16ae7c2f30926ad3287197314e77b605233cd",
+        "f94c88821e96e4d83e2165744e4c1709c7b0a6a0",
+        "58657ee367d7d3156b52c60003a478af97dd087d"
       ]
     }
   ],

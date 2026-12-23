@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2299,
-  "next_id": "mac-mini:2026-06-22:S44",
+  "next_index": 2300,
+  "next_id": "mac-mini:2026-06-22:S45",
   "completed": [
     {
       "index": 2283,
@@ -218,6 +218,20 @@
         "a965482dab3762dd8d20f3f564bfc2efb29bfc70",
         "bd93d819177ee70820191dcae41da08f4cb0f24f",
         "f3ca6dae2cc47a33b48ff2de2df88f55d5bf2935"
+      ]
+    },
+    {
+      "index": 2299,
+      "id": "mac-mini:2026-06-22:S44",
+      "source": "f5d90f542ff92d78219f5fd23d8503fa7fb64d37",
+      "research_source": "487e05468287cdfbb0ab8d55e7e6d0944b10d866",
+      "output": "lonely-runner/erdos-named-02299-s44-euler-curvature-atomless-joint-law.md",
+      "commit": "ecb26a51d076c9601da67d46a95f3ae387626e5c",
+      "proof": "atomless joint shifted totient law and exact parity curvature moments/support",
+      "support": [
+        "8b56141e7a401156b68eedc97f38d1e1629edcc3",
+        "34597823c0608a25446035e843de1914357d1a73",
+        "8c0f4e7640ed51124cd4bb36fe06cc91a4b5400d"
       ]
     }
   ],

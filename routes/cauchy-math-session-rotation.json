@@ -1,0 +1,42 @@
+{
+  "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+  "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
+  "definition": "One archived numbered research session (grouped across its packets), each separately dated explicitly named session directory, and each distinct dated historical session-log heading. Dated unnumbered results that do not identify themselves as sessions are source artifacts, not extra sessions. Numbered entries with missing dates use nearest prior pinned chronological number date, marked inferred. Unrecoverable IDs are not invented.",
+  "missing_numbered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    300,
+    301,
+    308
+  ],
+  "count": 367,
+  "start_id": "numbered-163",
+  "start_index": 178,
+  "initial_draw_position": 112,
+  "initial_draw_size": 245,
+  "completed": [
+    {
+      "id": "numbered-163",
+      "commit": "ce91092aaf0ffb37e9a67c5759bd9b18f0d50efd"
+    },
+    {
+      "id": "numbered-164",
+      "commit": "6f6fd72a013b2e1501acfdca436e3765976947fe"
+    }
+  ],
+  "next_id": "numbered-165",
+  "next_index": 180,
+  "coverage_note": "Hardy's larger verified full-tree manifest replaces the initial connector-limited inventory; preserve original random start identity, not a second draw. Numbered IDs listed as unrecovered and any previously uncatalogued distinct historical sessions remain explicit reconciliation work. Unnumbered result packets are supporting source evidence."
+}

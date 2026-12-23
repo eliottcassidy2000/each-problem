@@ -326,4 +326,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 148 | 5177 | S161 | [Two dyadic carry fingerprint decoder](../tournament-spectrum/s161-two-dyadic-carry-fingerprint-decoder.md) — 77c5655f4daf9cab935e1d15985fc91ec4e82c90 |
 
-Current next index **5178 = S162**, completed **148/5432**.
+| 149 | 5178 | S162 | [Entire MRB marked-path density and sharp tail](../mrb-constant/s162-entire-marked-path-density-double-log-tail.md) — 226400aa1d2a75faf88095d38b0fe9f1543d82c2 |
+
+Current next index **5179 = S163**, completed **149/5432**.

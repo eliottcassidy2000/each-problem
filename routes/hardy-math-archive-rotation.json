@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5346,
+  "next_index": 5347,
   "completed": [
     {
       "index": 5227,
@@ -723,6 +723,12 @@
       "id": "kind-pasteur:2026-11-13:S26",
       "commit": "3738f6a6d5b119b41735e6c08d38277a75dbbf53",
       "path": "chan-pak/hardy-archive-kps-S26-two-prime-clock-veto.md"
+    },
+    {
+      "index": 5346,
+      "id": "kind-pasteur:2026-11-13:S27",
+      "commit": "97b113592bae0324bc255e05778d26553a6019ba",
+      "path": "chan-pak/hardy-archive-kps-S27-sink-normalization.md"
     }
   ],
   "initial_manifest": {

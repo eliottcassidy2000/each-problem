@@ -232,3 +232,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 102 · 3813 · Boxeph July16 S32 · [regular Kendall–Wei counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/f38652a12dc9e596c5de2fe01d638678df954490) · explicit order11 nonselfconverse regular seed; order11·3^h families share full walk tower, spectrum and all unmarked path covers, even modulo converse at order33. Exact rotation recursion. Next S33.
+
+
+- Pass 103 · 3814 · Boxeph July16 S33 · [exact four-runner spline plateau](https://github.com/eliottcassidy2000/each-problem/commit/5b5e256ac972f5179a6af611c8a561033e1d4c45) · exact arbitrary primitive rank-one box formula, primitive growing four-speed family, limiting centered residual 11/7203 and O(1/N) coupling. 79 exact rational panels. Next S34.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5278,
+  "next_index": 5279,
   "completed": [
     {
       "index": 5227,
@@ -315,6 +315,12 @@
       "id": "S232",
       "commit": "ba0a2469cfa71b23d41b7cf228c45a2ab2384d5b",
       "path": "tournaments/hardy-math-lap-051-s232-semi-regular-packing-burnside.md"
+    },
+    {
+      "index": 5278,
+      "id": "S233",
+      "commit": "37bcc15d08445b1381c1ff0cdc5c087bf713b6be",
+      "path": "tournaments/hardy-math-lap-052-s233-efficient-weighted-loop-reversal.md"
     }
   ],
   "initial_manifest": {

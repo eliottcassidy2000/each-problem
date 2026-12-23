@@ -382,4 +382,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 176 | 5205 | S189 | [Exact overlapping-region cycle debt](../circuit-structure/s189-overlapping-constant-region-cycle-debt.md) — 880d0dd0e8b40e2383f6180543437c3a8bcb0ab3 |
 
-Current next index **5206 = S190**, completed **176/5432**.
+| 177 | 5206 | S190 | [Joint subgroup symmetry-loss duality](../tournament-metagraph/s190-joint-subgroup-symmetry-loss-duality.md) — 565702fdc9c5b98550e10edb15938285b25f486f |
+
+Current next index **5207 = S191**, completed **177/5432**.

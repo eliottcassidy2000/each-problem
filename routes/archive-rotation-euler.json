@@ -1103,9 +1103,13 @@
     {
       "session": 307,
       "path": "chan-pak/archive-s307-symmetry-budget-with-seams.md"
+    },
+    {
+      "session": 309,
+      "path": "chan-pak/archive-s309-sharp-spine-run-bound.md"
     }
   ],
-  "next": "05-knowledge/results/session309_changing_module_returns_20261113",
+  "next": "05-knowledge/results/session310_positive_clocks_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1126,7 +1130,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S309",
+  "next_session_id": "S310",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

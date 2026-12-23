@@ -1,0 +1,7 @@
+# A contiguous physical digit band gives an exact target interval
+
+[Reviewed opus S77, THM-4873 with MISTAKE-713](https://github.com/eliottcassidy2000/math/commit/2e9be226073dbaf5fde694d19367399feeb38e05). The C2 small-digit heredity theorem and the finite absent-parent census show why digit 1/2 coverage cannot be assumed. Larger digits and H-neutral preparation are separate possibilities.
+
+For a fixed odd parent count h, a realized contiguous digit interval `σ∈[L_h,U_h]` gives every odd target from `3h+2L_h` to `3h+2U_h`. For consecutive odd parents h and h+2, both lower and upper target endpoints must be kept. If their lower endpoints are in ascending order, their bands have no hole between them exactly when `U_h−L_(h+2)≥2`: the first upper endpoint plus two must reach the next lower endpoint. If the inequality fails, the gap contains exactly `max(0,2+L_(h+2)−U_h)` odd integers. This assumes no other band is filling that gap. Thus a chain of realized bands with ascending lower endpoints and these pairwise seam inequalities covers the whole union interval. The parent representatives can vary for this scalar coverage use; a physical recursive construction still needs a move defined on every state actually reached.
+
+**Next test:** compute contiguous realized digit blocks within the same marked parent class before attempting global interval gluing. A large maximum available digit does not imply that the digits below it are present.

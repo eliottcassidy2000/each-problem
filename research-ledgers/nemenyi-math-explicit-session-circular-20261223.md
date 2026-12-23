@@ -260,4 +260,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 115 | 5144 | S128 | [Cubic feedback stability and finite-place clocks](../number-theory/nemenyi-cubic-feedback-stability-finite-place-clock.md) — fdd0e091d65d34b8456ea35e29f220df998c7959 |
 
-Current next index **5145 = S129**, completed **115/5432**.
+| 116 | 5145 | S129 | [PRIMEGAME exact basin density compiler](../fractran/nemenyi-primegame-exact-basin-density-compiler.md) — 5ad38733bc4929fd10ac4318742729e1d967cc7f |
+
+Current next index **5146 = S130**, completed **116/5432**.

@@ -54,3 +54,6 @@ Initial enumeration returned 108,175 finite root/join/union checks, 1,466 maxima
 * The sharp root is a five-port gluing with one common period. Keeping the five slack marks realizes a transport certificate, rather than merely reading the rational slope denominator (S122 dyadic period).
 * The positive dual gives a bounded finite exceptional chamber. This is analogous to the S122 interval conductor's finite-prefix + translation decomposition, not an identification of the semigroups.
 * Zero-cost full-period union is the generator analogue of a safe tail extension: the finite seed must be attainable before repetition, as in S122's five-tail work. No cyclic self-certificate is used.
+
+## Later archival source credit
+The immediately following S123 source [ALL_BUDGET_KERNEL.md](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session123_realizers_and_binary_capacity_20261031/monoidal_ramsey/ALL_BUDGET_KERNEL.md) already proves all A,B by a uniform parity-cover argument. This finite extension is an independent certificate and not a strengthening of that later archived theorem. The next sweep step derives the sharp additive-gluing defect and all equality cases from the all-budget kernel.

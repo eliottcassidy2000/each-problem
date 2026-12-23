@@ -511,10 +511,18 @@
       "output": "chan-pak/shannon-s153-critical-affine-collision-gap-and-fibonacci-normal-form.md",
       "commit": "615b7434c0e41e7c69ec03a120c3ed1a38250d6d",
       "proof": "critical affine collision gives strict power saving via Perron avoidance; all-state cofinite forces exact incoming residue partition; 03→10 Fibonacci normal forms yield sharp exponent .8760358; ten exact depth counts"
+    },
+    {
+      "index": 5169,
+      "raw_index": 5174,
+      "id": "S154",
+      "output": "chan-pak/shannon-s154-all-good-prime-mixed-prefix-strong-approximation.md",
+      "commit": "1f4816b73ca1049df66abf93297fff69f971f44a",
+      "proof": "all good prime simultaneous mixed-prefix primitive row orbit via Dickson + SL2 lift + descending CRT isolation; exceptional11 S4 even regular row orbit and full M2 kernel; all M coprime30"
     }
   ],
-  "next_index": 5169,
-  "next_id": "S154",
+  "next_index": 5170,
+  "next_id": "S155",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -543,6 +551,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5174,
+  "raw_next_index": 5175,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

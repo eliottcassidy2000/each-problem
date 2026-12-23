@@ -262,3 +262,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 112 · 3823 · Boxeph July16 S42 · [six-layer periodic occupancy and exact J maxima](https://github.com/eliottcassidy2000/each-problem/commit/5f06bbf373db95d88abdb80a6b955a093fd1b31d) · exact occupancy transport, physical rank6 witness, periodic phase compiler gives J maxima and sharp thresholds for four cores; 136 exact sweeps. Next S43.
+
+
+- Pass 113 · 3824 · Boxeph July16 S43 · [unbounded band and primitive (H) failures](https://github.com/eliottcassidy2000/each-problem/commit/474f9d75baf1ca7cff0ad04b77e79b617b66dd95) · high-mass unbounded component family, actual disc/μ²>6 for every d≥200 on primitive near-dilation v=13d. Refutes claimed absolute 79 cap inference, not LRC. Next S44.

@@ -498,11 +498,15 @@
     {
       "id": "S245",
       "commit": "777c54e3ce33c3bce6d46b55dbde16e8e54e3b"
+    },
+    {
+      "id": "S246",
+      "commit": "0d8c308be9b772329d70b6e293fc4fc128e4b9b5"
     }
   ],
-  "next_id": "S246",
-  "next_index": 5295,
-  "coverage_note": "117/5413 completed sequentially from S163; S245 verified; next S246.",
+  "next_id": "S247",
+  "next_index": 5296,
+  "coverage_note": "118/5413 completed sequentially from S163; S246 verified; next S247.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -525,5 +529,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S246.md|05-knowledge/results/session246_unifying_principles_20261110"
+  "next_source": "00-navigation/S247.md|05-knowledge/results/session247_metagraph_weave_20261110"
 }

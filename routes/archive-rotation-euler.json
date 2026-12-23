@@ -1551,9 +1551,13 @@
     {
       "session": "opus:2026-03-06:S7",
       "path": "tournament-tiling/archive-mar06-opus-s7-score-defect-two-pulses.md"
+    },
+    {
+      "session": "opus:2026-03-06:S8",
+      "path": "tournament-tiling/archive-mar06-opus-s8-exact-kernel-census.md"
     }
   ],
-  "next": "180dfd50e8b7f2b63aff3a870c72ff802b3ea2b6",
+  "next": "df40a033254d77228b5d11be044d17e0691559ac",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1574,7 +1578,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S8",
+  "next_session_id": "opus:2026-03-06:S10",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

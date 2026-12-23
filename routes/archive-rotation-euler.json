@@ -1331,9 +1331,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S11",
       "path": "tournament-tiling/archive-mar05-s11-rooted-extension-double-burnside.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S12",
+      "path": "tournament-tiling/archive-mar05-s12-sharp-odd-hole.md"
     }
   ],
-  "next": "72dc1cf9843b3c4a9cf4d92ac4ab0cbfe61de6a9",
+  "next": "5c8edd32f63b42a394eb23c77f8417ccd3088fc6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1354,7 +1358,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S12",
+  "next_session_id": "kind-pasteur:2026-03-05:S13",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -90,4 +90,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 30 | 5059 | S62 | [Even clone orbit-polynomial Max-Cut compiler](../group-actions/nemenyi-even-clone-orbit-polynomial-maxcut.md) — 5c017c127436d60827a00b6f275c15eacf9d286b |
 
-Current next index **5060 = S63**, completed **30/5432**.
+| 31 | 5060 | S63 | [Nonabelian fixed-twist mass and higher character indicators](../absolute-shtuka/nemenyi-nonabelian-fixed-twist-mass-indicators.md) — db2de902b9bb51b533744634fd0736fe72d7b98d |
+
+Current next index **5061** (read merged manifest for next dated record), completed **31/5432**.

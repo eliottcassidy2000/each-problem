@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5318,
+  "next_index": 5319,
   "completed": [
     {
       "index": 5227,
@@ -555,6 +555,12 @@
       "id": "S262",
       "commit": "7a5acea84a04372dfa33cdab4f6e9d84565847cd",
       "path": "chan-pak/hardy-5317-triangle-only-selectors-exact-and-leakage.md"
+    },
+    {
+      "index": 5318,
+      "id": "S263",
+      "commit": "e244a83a16b5b402f898f9c6c4eda8449d53922e",
+      "path": "tournament-filters/hardy-5318-optimal-eight-residue-filter-census.md"
     }
   ],
   "initial_manifest": {

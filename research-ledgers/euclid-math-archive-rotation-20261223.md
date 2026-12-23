@@ -217,3 +217,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 97 · 3808 · Boxeph July16 S27 · [exact slice Parseval and sharp signed-walk spectrum](https://github.com/eliottcassidy2000/each-problem/commit/0dfb675a61809be1e9a9910344016c971bb16d98) · exact cyclic antiderivative energy, sharp alternating and full-rise extrema, marked-run requirement. 39,456 exact tapes. Next S28.
+
+
+- Pass 98 · 3809 · Boxeph July16 S28 · [signed boundary propagation certificate](https://github.com/eliottcassidy2000/each-problem/commit/3d70aa72f376038284303d10744e6d217b5bd8b0) · exact Bernoulli endpoint formula, directional transition tariff, rational phase-average and harmonic factor audit. 7,714+42 controls. Next S29.

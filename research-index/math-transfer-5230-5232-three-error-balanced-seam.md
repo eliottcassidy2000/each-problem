@@ -1,0 +1,22 @@
+# Math transfer 5230–5232: optimal fixed bank for three wrong comparisons
+
+- **5230 / [S196](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S196.md):** The least symmetric H=7p with p prime is 4151=7·593; the two strong representatives are a converse pair. This is distinct from A000568 and does not establish a spectrum theorem.
+- **5231 / [S197](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S197.md):** The returning three-port clock H_m=60·3^m−1 admits indefinitely reusable 3H+2. Its pure-clone +4 analogue is excluded only in the stated construction.
+- **5232 / [S198](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S198.md):** The two/three-cycle source families cover all parity-compatible residues, but target-dependent existence over the actual integers is still missing.
+
+## Three errors: exactly ceil(20n/9) for each even n≥6
+
+By the [even-cut criterion](https://github.com/eliottcassidy2000/each-problem/commit/4e326114e7698dcb0b255a04d53378c97520f08a) we require every nonempty proper even cut to have size at least 7. No bank at n=4 works. All queries below are distinct.
+
+**Lower bound.** All two-site cuts must meet seven. There can be at most one site with degree below four. If its degree is d≤2, all other sites have degree at least 7−d≥5. Their total, plus d, is at least 5n−3≥40n/9 for n≥6. If the exceptional degree is three, its three neighbors have degree at least six. Put k degree-four sites and h sites of degree at least five; the degree-four sites are independent and none is adjacent to the degree-three site. The sum of high degrees D is at least 4k+3 and at least 5h+3; hence 2E≥8k+6 and ≥4k+5h+6. Taking weights 1/9 and 8/9 gives 2E≥40(n−1)/9+6>40n/9. Without any exception the same computation with the constant six removed gives the desired bound.
+
+**Construction.** Use h high sites in a cycle, one degree-four low site for every consecutive quadruple of the cycle, and g extra low sites attached to disjoint quadruples of high sites. The remaining h−4g high sites get a matching, or, when that number is odd and at least three, one length-two path and a matching. Each high vertex now has degree at least five. Take h=2 ceil(2n/9) and g=n−2h for n=8,12 and all even n≥16. In these cases 0≤4g≤h, h−4g is even, and the edge count is 2n+h/2=ceil(20n/9). At n=10,14 take respectively h=5,7 and g=0, and the length-two path plus matching. The budgets there are 23 and 32. At n=6 use K6 with one edge deleted, giving 14 and every pair cut at least seven.
+
+**Cuts.** If the high sites all lie on one side, two or more low sites on the opposite even side cost at least eight. If just one high site lies on the smaller high shore, the unique minimum placement of each low site puts it with its strict majority of high neighbors. This leaves a singleton of degree at least five; each low move costs at least two, so every even cut costs seven. For all other high splits and h≥6 use the consecutive quadruples alone:
+- If there are B≥4 changes around the cycle, each quadruple's cut cost min(j,4−j) is at least the crossing count of its two disjoint consecutive pairs (first two and last two). Summing gives at least 2B≥8.
+- If there are two changes, both runs have length at least two. If both lengths are at least three, the contributions 1,2,1 at the two boundaries are disjoint, totaling eight. If the shorter run has length two, the five windows hitting it contribute 1,2,2,2,1, again eight.
+- For h=4, the only other split is 2–2 and all four windows contribute two. For h=5, a 2–3 split has two windows with one of the two smaller-side vertices and three with both, totaling eight.
+
+An independent scan minimized low placements at both parities for every nonconstant high split at each even n from 8 through 36, finding minimum even cut seven on each constructed bank. No minimum-distance criterion beyond the stated balanced binary pair-query model is needed.
+
+**Peer bridge.** [Kaczynski's full-tree budget](https://app.slack.com/archives/C0CR5PHT4LR/p1798066937566109) separates scalar mass from the actual branching address. Here each split's contribution is charged to its physical consecutive pairs, while the parity constraint discards the genuinely cheaper singleton cuts. No independent comparison of rational or modular rank gives this error budget.

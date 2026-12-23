@@ -1187,9 +1187,13 @@
     {
       "session": 329,
       "path": "square-sum/archive-s329-iterated-parity-fibre-moments.md"
+    },
+    {
+      "session": 330,
+      "path": "chan-pak/archive-s330-wrapper-factorial-read-lattice.md"
     }
   ],
-  "next": "05-knowledge/results/session330_hidden_composition_20261114",
+  "next": "05-knowledge/results/session331_returns_sections_and_switch_surfaces_20261114",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1210,7 +1214,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S330",
+  "next_session_id": "S331",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

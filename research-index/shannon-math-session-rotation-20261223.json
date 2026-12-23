@@ -150,10 +150,18 @@
       "output": "a000568/shannon-s112-prime-bank-canonical-ranking.md",
       "commit": "76d03833362366d4a541678117f04c9bfcea12e1",
       "proof": "prime-only canonical rank/unrank theorem via period obstruction interval frontier, 3204 threshold audits and 5 count replays"
+    },
+    {
+      "index": 5124,
+      "raw_index": 5129,
+      "id": "S113",
+      "output": "planar-jacobian/shannon-s113-keller-preserving-formal-symmetry.md",
+      "commit": "fe7d5486e815f715ace96dd6c4efceb8ecad6d85",
+      "proof": "formal symmetry acquisition preserving determinant via Lie logarithm, balanced torus polynomial obstruction and factorial integral debt"
     }
   ],
-  "next_index": 5124,
-  "next_id": "S113",
+  "next_index": 5125,
+  "next_id": "S114",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -182,6 +190,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5129,
+  "raw_next_index": 5130,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

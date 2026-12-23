@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2291,
-  "next_id": "mac-mini:2026-06-22:S36",
+  "next_index": 2292,
+  "next_id": "mac-mini:2026-06-22:S37",
   "completed": [
     {
       "index": 2283,
@@ -110,6 +110,19 @@
         "0ece7ce8d9d00701987d9c01cb5f7a67efbfaf32",
         "45bf92448bee63d5599282baa16913bb701fbf60",
         "3e63721bfb1e7fbfb6dc73114a168e5d7742c7fd"
+      ]
+    },
+    {
+      "index": 2291,
+      "id": "mac-mini:2026-06-22:S36",
+      "source": "e00d928e4bde1fbd4b54193bb8aca11ffc71069e",
+      "output": "lonely-runner/erdos-named-02291-s36-exact-five-residue-prime-cover.md",
+      "commit": "3ba4421b66e144cc7c4d975d964c96e72ef6e83b",
+      "proof": "exact five residue large prime cover for AP gap core",
+      "support": [
+        "e6b7ccaa8f6aedd39bc7ccbddc800095ffccc81a",
+        "1e95de8a3b5bae1142239231d325e4d6a84b70d3",
+        "37defa8aa4c65e06118dfba1148eec83f644ad67"
       ]
     }
   ],

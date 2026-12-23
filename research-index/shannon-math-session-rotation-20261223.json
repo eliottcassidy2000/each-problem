@@ -391,10 +391,18 @@
       "output": "a000568/shannon-s139-four-face-second-gap-switching-shells.md",
       "commit": "3ad93a0333972076daac7263dca9e19b9c32081b",
       "proof": "exact four-face incidence formula, first/second support classifications, factorial sharp shell counts; 2131016 normalized boards"
+    },
+    {
+      "index": 5154,
+      "raw_index": 5159,
+      "id": "S140",
+      "output": "collatz/shannon-s140-uniform-3-adic-predecessor-growth-certificate.md",
+      "commit": "83fe713636019fe05b342b9267a3a10f9ab9eba0",
+      "proof": "uniform 1.2636995 native inverse rate vs exact mean upper 1.2637626, checked 708588 integer inequalities, 32-clock minima"
     }
   ],
-  "next_index": 5154,
-  "next_id": "S140",
+  "next_index": 5155,
+  "next_id": "S141",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -423,6 +431,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5159,
+  "raw_next_index": 5160,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

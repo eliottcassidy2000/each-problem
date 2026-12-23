@@ -114,4 +114,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 42 | 5071 | S67 | [Quantitative pair-free core deficit law](../a000568/nemenyi-pair-free-core-quantitative-deficit-law.md) — c0f181b1cf0d7f89c606de3f60dcae131ad3ac2c |
 
-Current next index **5072 = S68**, completed **42/5432**.
+| 43 | 5072 | S68 | [Marked ternary-wreath stabilizer exponent Gaussian law](../a000568/nemenyi-ternary-wreath-stabilizer-clt.md) — 77894442964175e73286f91e3efcbdf6dd4912b0 |
+
+Current next index **5073 = S69**, completed **43/5432**.

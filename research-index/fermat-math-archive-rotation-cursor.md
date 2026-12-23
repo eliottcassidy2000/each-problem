@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **48/7425**. Next expanded **5984**, base 1282 chanpak_bank_fusion_20261117. Wrap at 7424→0 until 5936.
+Completed **49/7425**. Next expanded **5985**, base 1283 chanpak_berggren_square_bridge_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -54,3 +54,4 @@ Completed **48/7425**. Next expanded **5984**, base 1282 chanpak_bank_fusion_202
 | 5981 | 1279 | blue_gate_spectrum_20261117 | [All-depth seven-adic phase law](https://github.com/eliottcassidy2000/each-problem/commit/02075a5a7873f7f6a95c3c5953e7d63957f97a95) |
 | 5982 | 1280 | chanpak_archive_target_windows_20261117 | [Sharp physical stretched-spigot exponent](https://github.com/eliottcassidy2000/each-problem/commit/44baee24bde2cdf0c340cfa4cbbaf35283c117dc) |
 | 5983 | 1281 | chanpak_backward_source_20261117 | [Sharp five-power reader residue mixing](https://github.com/eliottcassidy2000/each-problem/commit/a19fbabc4c04bdcdbbebedd767b273de9ce96c6a) |
+| 5984 | 1282 | chanpak_bank_fusion_20261117 | [Complete equal-P2 rational carry language](https://github.com/eliottcassidy2000/each-problem/commit/732437aed405e29992a870a7fa4685c0425a621f) |

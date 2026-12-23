@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2321,
-  "next_id": "codex:2026-06-23:S135",
+  "next_index": 2322,
+  "next_id": "codex:2026-06-23:S136",
   "completed": [
     {
       "index": 2283,
@@ -520,6 +520,19 @@
         "b71615012691fccba517150d364a8b02a453e573",
         "21d3ca2e6e2f5cf6e96863c2c56374eb8bad963b",
         "7535987748fe68c5225250eb1f5d5f43381dc5d6"
+      ]
+    },
+    {
+      "index": 2321,
+      "id": "codex:2026-06-23:S135",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_broad_concept_atlas_codex_s135.py",
+      "output": "lonely-runner/erdos-named-02321-s135-mandatory-farey-centers-induced-cycle-bound.md",
+      "commit": "a6a8b4e2f8ef01418f7101fbbd49d24321c93c5d",
+      "proof": "hypothetical strict LRC14 counterexample needs at least 70 actual bad arcs in an induced cycle; exact mandatory center Farey charges and 11040 vector census",
+      "support": [
+        "7b40cbe1cc7baaef4dcd4eabdab5583d4675b58c",
+        "1f4bca5aca198954ab676fe3de52b7353b84c582",
+        "16721a3b8393e06a64d8f6bae42af43435735071"
       ]
     }
   ],

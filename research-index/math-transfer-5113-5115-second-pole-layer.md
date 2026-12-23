@@ -1,0 +1,16 @@
+# Archive transfer 5113–5115: second tournament pole layer
+- **5113 / S97** [five exceptional controller cylinders](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session97_overnight_arithmetic_carriers_20261029/README.md): a terminating first-stop Collatz controller has five classes where that stop increases the seed. Equality is only at 1; positivity of the seed does not turn retries into a proof. Separately, over F71 all seven supersingular j-values are rational but the 21 rational Legendre parameters cover only four of them. The named lift and its quotient are distinct observables.
+- **5114 / S98** [projective response and Burnside poles](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session98_tournament_growth_20261029/README.md): the exact normalized tournament GF has poles 4^k of order 3k+1 and a gap to smaller cores. Conservation removes a linear vertex-mass register in the recurrence; these are state counts, not a general polynomial-time algorithm.
+- **5115 / S99** [Collatz readout and intercept-moment test](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session99_collatz_pole_bridges_20261029/README.md): the consecutive leading Laurent amplitudes recover the halving valuation at odd indices, but the analytic transport increments the index instead of following that readout. The analogous five-branch construction has a real arithmetic 13→33→83→13 loop. The cheaper controller separately has finite intercept moments only through third order among positive integer orders.
+
+## Extension: exact second Laurent coefficient and a named-competitor extraction
+
+Let x=1−z/4^k and A_k be the leading coefficient in x at the pole 4^k. For k≥1 write B(z)=A_k x^(-(3k+1))+L_k x^(-3k)+O(x^(-(3k-1))). Then
+
+    L_k/A_k = −3k + (3(k−1)/5)·2^(6−4k).
+
+Indeed the contributing cores are indexed by odd nontrivial parts mu with sum m and length c, satisfying m−c=2k. The maximum size m=3k comes only from k threes, and its numerator is proportional to (1−x)^(3k), whose second term contributes −3k A_k. For k≥2 the next size m=3k−1 comes only from one five and k−2 threes, because the positive integer parts (mu_i−1)/2 sum to k and have length k−1. All remaining cores at that pole have lower order, and the other pole banks are analytic there by the source's normal convergence.
+
+For the competitor, the Burnside within-core exponent E drops by 5k−7: the one-cycle term sum_i(mu_i−1)/2 is unchanged, the three-three pairs contribute 3 each, and each five-three pair just 1. The subtraction of binom(m,2) adds 3k−1 back, and evaluating z^m at z=4^k subtracts another 2k. The ratio of the factorial / centralizer pieces is [9k(k−1)/5]/(3k)=3(k−1)/5. When k=1 no competitor exists and the displayed correction vanishes.
+
+Thus the corrected observable L_k+3k A_k exactly isolates one named next core. This parallels [Riemann's marked-sector boundary charges](https://github.com/eliottcassidy2000/each-problem/commit/67cbadafa9207e8bbc30422191c1af0dfa659143): subtract the exact leading profile before interpreting the residual. For the actual Collatz transfer the analytic index mismatch remains; smaller Laurent terms do not create native orbit alignment.

@@ -235,3 +235,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 103 · 3814 · Boxeph July16 S33 · [exact four-runner spline plateau](https://github.com/eliottcassidy2000/each-problem/commit/5b5e256ac972f5179a6af611c8a561033e1d4c45) · exact arbitrary primitive rank-one box formula, primitive growing four-speed family, limiting centered residual 11/7203 and O(1/N) coupling. 79 exact rational panels. Next S34.
+
+
+- Pass 104 · 3815 · Boxeph July16 S34 · [near-AP exact plateau and finite correction](https://github.com/eliottcassidy2000/each-problem/commit/1dd7687b1c2837b2c05443e5813a6fa46b68f56d) · endpoint-consumption theorem, periodic O(n^-2) centered/anchored floor correction, residue 45/9604 and centered 85/28812. 2,970 exact sweeps. Next record 3816.

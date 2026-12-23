@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **83/7425**. Next expanded **6019**, base 1317 metagraph_two_core_20261117. Wrap at 7424→0 until 5936.
+Completed **84/7425**. Next expanded **6020**, base 1318 neutral_contact_flag_interactions_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -89,3 +89,4 @@ Completed **83/7425**. Next expanded **6019**, base 1317 metagraph_two_core_2026
 | 6016 | 1314 | homogeneous_mandelbrot_width_20261117 | [Irreducible growing mode forces single strong component](https://github.com/eliottcassidy2000/each-problem/commit/1adfbd0d74c17cfa817ad21f9efa400bc39abe8d) |
 | 6017 | 1315 | least_hole_near_twins_20261117 | [Exact Farey port prime-power law and sharper height fence](https://github.com/eliottcassidy2000/each-problem/commit/e1afb624ef09ec49842cebdb75f776ffe4d80366) |
 | 6018 | 1316 | metagraph_tail_tomography_20261117 | [Exact unimodular tail collision lattice and feasibility scale](https://github.com/eliottcassidy2000/each-problem/commit/cbd4bd5290af84695ed5314c379e755a6295576c) |
+| 6019 | 1317 | metagraph_two_core_20261117 | [Exact all-seam Hamilton cycle product and symmetry splitting](https://github.com/eliottcassidy2000/each-problem/commit/935ba2fefa052f35f06ec66b4595b65ea9f44220) |

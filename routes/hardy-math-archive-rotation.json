@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "total": 367,
   "start_index": 213,
-  "next_index": 215,
+  "next_index": 216,
   "completed": [
     {
       "index": 213,
@@ -17,6 +17,12 @@
       "id": "numbered-199",
       "commit": "0c3f37c0d1d69646b128730a426beddc261f14fc",
       "path": "tournaments/hardy-math-lap-002-s199-digital-source-moment-corrections.md"
+    },
+    {
+      "index": 215,
+      "id": "numbered-200",
+      "commit": "1f10c8f74559a7dd3081e82da660f16da1f1f798",
+      "path": "tournaments/hardy-math-lap-003-s200-punctured-dyadic-fibers.md"
     }
   ]
 }

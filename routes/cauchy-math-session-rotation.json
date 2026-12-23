@@ -606,11 +606,15 @@
     {
       "id": "S266",
       "commit": "8049c64bd4a5546eee44caf4a3f4e5101bca2df7"
+    },
+    {
+      "id": "S267",
+      "commit": "a21b9075e1d370e0b9a0f9ed663afeaea933016a"
     }
   ],
-  "next_id": "S267",
-  "next_index": 5322,
-  "coverage_note": "144/5413 consecutive unique historical sessions verified, source read-only; S266 exact all-gap bivariate electrical frequency compiler. Next S267.",
+  "next_id": "S268",
+  "next_index": 5323,
+  "coverage_note": "145/5413 consecutive unique historical sessions verified, source read-only; S267 fixed-sheet code rank and twisted 63-sheet contrast. Next S268.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -633,5 +637,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S267.md|05-knowledge/results/session267_gaussian_planar_20261111"
+  "next_source": "00-navigation/S268.md|05-knowledge/results/session268_composable_tournaments_20261111"
 }

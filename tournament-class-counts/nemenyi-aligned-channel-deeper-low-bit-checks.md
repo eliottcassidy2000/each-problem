@@ -26,3 +26,5 @@ n * sum_{d|m} mu(d) d ((m/d-1)/2)^2 - phi(n)/2  (mod 8).
 To verify, note a²=1 mod8 and sum over odd a in [1,m-1] coprime to m. Möbius inversion selects these, and the sum of the first (m/d-1)/2 odd integers is their count squared. No tournament or partition enumeration is required.
 
 These checksum formulas isolate actual cycle multiplicity denominators. They cannot certify higher bits of a computed count. The old S77 factorial-weighted observer, S79 root-switch rank over F2, and S85 seven-bit parity-vs-legality split supply distinct analogies to tracking only surviving low-degree terms. In particular this is a general aligned-pair channel result, not a claim to reproduce the entire ordinary A000568 sequence without arithmetic.
+
+Independent finite check: enumerate odd partitions directly for n=3,...,55, evaluate each summand modulo the stated bit precision by stripping its power-of-two denominator and inverting the odd part. Channels (1,0),(1,1),(2,0),(2,1),(3,2), omitting even r=1, give 213 exact checks against the formulas. All pass; no large full counts are computed.

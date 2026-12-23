@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`; partial passages were inspected earlier (power-pattern theorem, key definitions and landing law) but not a continuous full read. Resume from line 1 in consecutive bounded chunks. The full two-block chapter is already read, so skip only after reaching its verified receipt. Other previously sampled pages remain pending if not recorded complete.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–360 read**, next 361. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -130,3 +130,7 @@ parts/p07_machinery/two_paths_common_bits.tex	e1521968f523ceebc47f59e7f8307a2105
 preamble.tex	9e76483339b47077a70a59680f3e0620832edb97	4788
 refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 ```
+
+## Continuous paper chunk receipts
+
+- Introduction lines 1–360, Dec 23 23:49 UTC. Read the half-bit mark variance, orbit/clock definitions, tilted minimum and landing law. [Sharp Bayes decision envelope](https://github.com/eliottcassidy2000/each-problem/commit/49cadeda0cd5525a06c043d7073024978e919aae) derived from source variance premise. Next line 361.

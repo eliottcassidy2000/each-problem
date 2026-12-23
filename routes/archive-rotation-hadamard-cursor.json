@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 7,
-  "next_index": 5132,
+  "completed": 8,
+  "next_index": 5133,
   "completed_records": [
     {
       "index": 5125,
@@ -74,6 +74,15 @@
       "abstract": "1f3389ab9104ce99175253afebf6f8046ef9cb7c",
       "translation": "aa6b81f8b0a1f2762516ff593a6785dbc2f983b0",
       "numerology": "ffc202e463b70e87ef76d7685bc5fe0e95909758"
+    },
+    {
+      "index": 5132,
+      "raw_index": 5137,
+      "id": "opus:2026-10-31:S69",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/ef34807ab632c324d4d1403b7c8728a2304ede7b",
+      "abstract": "ed3a7fac305c3025c786394ef2ba076468f528f9",
+      "translation": "c376a3266c9845b0ddadb8e706028d6db1fee1ca",
+      "numerology": "5e8d2ffb824aa39935496be540a929cc6316c3e2"
     }
   ],
   "initial_manifest_count": 378,
@@ -81,7 +90,7 @@
   "reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
   "index_base": 0,
   "start_id": "S114",
-  "note": "Preserve original independent S114 anchor sampled from the 378-session initial manifest. Mapped unchanged through 4,279-record Riemann and 5,418-record Shannon reconciliation; completed IDs not redrawn/recounted. Date then manifest tie order. 5,418 identifiable archival session records, not a claim of recovering every historical chat or treating each commit as a session. Exclude Shannon's setup-only SYSTEM and four exact duplicate commit aliases. Logical indexes zero-based after filtering excluded_ids; retain raw TSV indexes for lookup.",
+  "note": "Preserve original independent S114 anchor sampled from the 378-session initial manifest. Mapped unchanged through 4,279-record Riemann and 5,418-record Shannon reconciliation; completed IDs not redrawn/recounted. Date then manifest tie order. 5,418 identifiable archival session records, not a claim of recovering every historical chat or treating each commit as a session. Exclude Shannon's setup-only SYSTEM and four exact duplicate commit aliases. Logical indexes zero-based after filtering excluded_ids; retain raw TSV indexes for lookup. The chronological manifest includes opus S69–S71 before numbered S121; do not skip these historical records.",
   "prev_reconciled_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
   "raw_manifest_rows": 5418,
   "excluded_ids": [
@@ -92,6 +101,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5137,
-  "next_id": "S121"
+  "raw_next_index": 5138,
+  "next_id": "opus:2026-10-31:S70"
 }

@@ -84,4 +84,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 27 | 5056 | S59 | [Random diagonal semilinear fixed-point moments](../absolute-shtuka/nemenyi-random-diagonal-semilinear-fixed-point-variance.md) — 3b198f68fb0df318b4452d31849b04a00eede787 |
 
-Current next index **5057 = S60**, completed **27/5432**.
+| 28 | 5057 | S60 | [Higher simplex kernel defect and perfect-matching spoke census](../absolute-shtuka/nemenyi-higher-simplex-spoke-kernel-defect.md) — 0dd4ff7954623ccc273aff833ae55d3aeb5df10c |
+
+Current next index **5058 = S61**, completed **28/5432**.

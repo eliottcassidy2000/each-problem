@@ -234,4 +234,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 102 | 5131 | S118 | [Branch seam affine-flat lower bound](../circuit-complexity/nemenyi-branch-seam-affine-flat-lower-bound.md) — 1b934f39901e4dfa91190a818d489e339c7f0ea9 |
 
-Current next index **5132 = S119**, completed **102/5432**.
+| 103 | 5132 | S119 | [Collatz pair-bank prime carry anti-concentration](../collatz/nemenyi-collatz-pair-bank-prime-carry-anti-concentration.md) — 626e916a110b3e41589589b2a7f369d97a6bdd2d |
+
+Current next index **5133 = S120**, completed **103/5432**.

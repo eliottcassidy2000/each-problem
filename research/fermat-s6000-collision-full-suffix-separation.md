@@ -25,6 +25,8 @@ Proof: if d odd, the endpoints have opposite parity to the center. Reversal maps
 
 Suppose the original counts agree. If δ_s−δ_r !=0, the first term in (1) dominates the second: its magnitude is at least 1024G, whereas the latter is <40G. Therefore equality requires common shift δ_s=δ_r=d. Since s=G−1−r, one then has s'=G−1−(r−d), r'=r+d. Complementation commutes with fixed-width reversal, so ΔR_s−ΔR_r=2rev_k(r)−rev_k(r−d)−rev_k(r+d). The lemma implies this vanishes only at d=0. Thus the same count is preserved after the common low-suffix change **iff no suffix changes at all**. The statement also holds for complementary suffix seeds other than r=3,s=G−4 wherever an initial physical collision exists.
 
+Independent exact integer control: for k=2..8, generate the source's collision at its first integral z choice, check starting equality by the F recursion, then enumerate EVERY odd r', even s' replacement. All 21,844 checks satisfy (1) and equality occurs only at the unchanged suffix pair. The proof is all-order independently of the check.
+
 ## Decoding and exact separation in two useful cuts
 
 If only the right suffix varies, (1) becomes 1024Gδ_s+20ΔR_s, with remainder magnitude <20G. Rounding the observed collision discrepancy divided by 1024G recovers δ_s exactly, then the reversal remainder is forced. Thus all G/2 even right suffixes give distinct continuation discrepancies, with adjacent ordered suffixes separated by at least 2048G−20(G−1)>2028G.

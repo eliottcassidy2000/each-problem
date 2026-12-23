@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5327,
+  "next_index": 5328,
   "completed": [
     {
       "index": 5227,
@@ -609,6 +609,12 @@
       "id": "S271",
       "commit": "577b2049e9d8be9d267318f4d654727eaf5d4a1f",
       "path": "tournament-enumeration/hardy-5326-rare-nonprime-planted-module-law.md"
+    },
+    {
+      "index": 5327,
+      "id": "S272",
+      "commit": "d2298e6e4d87ffb40b52eaf9bd816e718bfd9a1d",
+      "path": "yang-mills/hardy-5327-finite-abelian-flux-observer-and-TV.md"
     }
   ],
   "initial_manifest": {

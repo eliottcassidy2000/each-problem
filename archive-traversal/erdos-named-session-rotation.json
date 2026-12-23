@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2303,
-  "next_id": "mac-mini:2026-06-22:S48",
+  "next_index": 2304,
+  "next_id": "mac-mini:2026-06-22:S49",
   "completed": [
     {
       "index": 2283,
@@ -274,6 +274,21 @@
         "59b0eef3e11c37cea170d21c4e5760a38c9d564b",
         "bd99c53bf41a04f8def457aa2855cfcb9211393a",
         "499800028541edfb8625213db2f200f97e7f53be"
+      ]
+    },
+    {
+      "index": 2303,
+      "id": "mac-mini:2026-06-22:S48",
+      "source": "de8942da6ccfcbc06c5c1d80ca9a7b072e753e0f",
+      "research_source": "efdaa2a1f007f99d4a558bc52a7f2e08cd179640",
+      "output": "tournaments/erdos-named-02303-s48-antipodal-completion-necklace-and-invariant.md",
+      "commit": "c6009182970aa23cf2058e3b13b390ba5bea67aa",
+      "replay": "64fa3c6f292bb012dca98594fca1ce2cea1f8309",
+      "proof": "all even winding completion isomorphism/SC counts, winner-shore exact double, universal transitive polynomial, marked margin ambiguity",
+      "support": [
+        "b1dbd184ddbbd28cf4ec1473495d98a13871f293",
+        "25157512e0078c92750e2e6c3c60cccce8ae583d",
+        "ec04c7ccd4ebfbf1858d52a06a4b2be1812f921a"
       ]
     }
   ],

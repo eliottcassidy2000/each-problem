@@ -454,4 +454,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 212 | 5241 | S217 | [Sharp run defect and Walsh CLT](../tournament-spectrum/s217-sharp-run-defect-and-walsh-clt.md) — 866327a1c2593507fb6e20321f508cc536df9f41 |
 
-Current next index **5242 = S218**, completed **212/5432**.
+| 213 | 5242 | S218 | [Semiprime large Smith base classification](../number-theory/s218-semiprime-large-smith-base-classification.md) — 2775dbd0c545ce861c03df42de9cc4f1a6ed581e |
+
+| 214 | 5243 | S219 | [Signed repunit free monoid normal form](../number-theory/s219-signed-repunit-free-monoid-normal-form.md) — ed89f8466aca6c292a72a24612388622d72471ae |
+
+Current next index **5244 = S220**, completed **214/5432**.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5338,
+  "next_index": 5339,
   "completed": [
     {
       "index": 5227,
@@ -675,6 +675,12 @@
       "id": "S282",
       "commit": "9926d5b16870056001167be906a964871c1d0b08",
       "path": "frontier/hardy-archive-05337-s282-triangle-receiver-binomial-adjacency.md"
+    },
+    {
+      "index": 5338,
+      "id": "S283",
+      "commit": "66608f9c4d9f321c04c3dcb5d142f1f3fe6254f9",
+      "path": "frontier/hardy-archive-05338-s283-typical-fracture-variance.md"
     }
   ],
   "initial_manifest": {

@@ -66,4 +66,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 18 | 5047 | S50 | [Sharp odd-fibre moment ambiguity](../a000568/nemenyi-sharp-odd-fibre-moment-ambiguity.md) — 394907c09fd119f8a5757ebc4d893a2da73d1334 |
 
-Current next index **5048 = S51**, completed **18/5432**.
+| 19 | 5048 | S51 | [Native score-layer distance barrier](../a000568/nemenyi-score-layer-metagraph-transport-distance.md) — 37da61fe878e25d46506683690f744c163f6229b |
+
+Current next index **5049 = S52**, completed **19/5432**.

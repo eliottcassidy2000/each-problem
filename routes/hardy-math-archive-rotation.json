@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5243,
+  "next_index": 5244,
   "completed": [
     {
       "index": 5227,
@@ -105,6 +105,12 @@
       "id": "S209",
       "commit": "6ca1a87cdcd3db19cca5f93aec8325e403ab29e4",
       "path": "tournaments/hardy-math-lap-016-s209-affine-chirality-oracle.md"
+    },
+    {
+      "index": 5243,
+      "id": "S210",
+      "commit": "a679d5accb7b149a02b825040c97db20a588aa7f",
+      "path": "tournaments/hardy-math-lap-017-s210-gate-integral-smith-observability.md"
     }
   ],
   "initial_manifest": {

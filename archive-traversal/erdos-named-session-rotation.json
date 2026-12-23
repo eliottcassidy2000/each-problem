@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2355,
-  "next_id": "codex:2026-06-24:S168b",
+  "next_index": 2356,
+  "next_id": "codex:2026-06-24:S169",
   "completed": [
     {
       "index": 2283,
@@ -962,6 +962,19 @@
         "7a2f1a7d2638cfb52bc53d3a22213cfc7581c69c",
         "a28a812739ad7ec331bda0b3fbe1d2e2fe4fda4f",
         "b7d59ce55724106c8b53e7beb00586edfe343e61"
+      ]
+    },
+    {
+      "index": 2355,
+      "id": "codex:2026-06-24:S168b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46938-L46954",
+      "output": "tournaments/erdos-named-02355-s168b-rooted-winding-metagraph-denominator.md",
+      "commit": "69ee5ef2a689949336a1714876baa420c9d7c3db",
+      "proof": "exact rooted generic winding realization and signed-permutation flip metagraph, insertion metric, minimal denominator and sharp chart aperture",
+      "support": [
+        "c7126936e1b6efa04e733f985c5d9365b1262c67",
+        "6cad213139f6f85238d3ecb4ec88ca4b6bbd00ae",
+        "6cc9dd3b3689dcb79851d95a3bb68c52c46342e4"
       ]
     }
   ],

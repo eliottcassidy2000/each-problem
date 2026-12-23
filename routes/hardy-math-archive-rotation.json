@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5317,
+  "next_index": 5318,
   "completed": [
     {
       "index": 5227,
@@ -549,6 +549,12 @@
       "id": "S261",
       "commit": "9d12502a3bf87e2957edef4544f80eb2b41b2155",
       "path": "chan-pak/hardy-5316-star-slack-binary-complete-classification.md"
+    },
+    {
+      "index": 5317,
+      "id": "S262",
+      "commit": "7a5acea84a04372dfa33cdab4f6e9d84565847cd",
+      "path": "chan-pak/hardy-5317-triangle-only-selectors-exact-and-leakage.md"
     }
   ],
   "initial_manifest": {

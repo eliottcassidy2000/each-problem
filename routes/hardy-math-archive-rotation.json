@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5307,
+  "next_index": 5308,
   "completed": [
     {
       "index": 5227,
@@ -489,6 +489,12 @@
       "id": "S251",
       "commit": "d04742563ffbce2b6d9d3b94d22e70c93cc97d6a",
       "path": "chan-pak/hardy-5306-two-cycle-packing-run-compiler.md"
+    },
+    {
+      "index": 5307,
+      "id": "S252",
+      "commit": "a9d5afa5fd52036ea577d74032d2b9379497a713",
+      "path": "chan-pak/hardy-5307-seven-state-integral-readout.md"
     }
   ],
   "initial_manifest": {

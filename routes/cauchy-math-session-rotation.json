@@ -494,11 +494,15 @@
     {
       "id": "S244",
       "commit": "c6aa47a581860e4216a20427fd5e2524d91aeb59"
+    },
+    {
+      "id": "S245",
+      "commit": "777c54e3ce33c3bce6d46b55dbde16e8e54e3b"
     }
   ],
-  "next_id": "S245",
-  "next_index": 5294,
-  "coverage_note": "116/5413 completed sequentially from S163; S244 verified; next S245.",
+  "next_id": "S246",
+  "next_index": 5295,
+  "coverage_note": "117/5413 completed sequentially from S163; S245 verified; next S246.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -521,5 +525,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S245.md|05-knowledge/results/session245_physical_spectrum_20261110"
+  "next_source": "00-navigation/S246.md|05-knowledge/results/session246_unifying_principles_20261110"
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5253,
+  "next_index": 5254,
   "completed": [
     {
       "index": 5227,
@@ -165,6 +165,12 @@
       "id": "S215",
       "commit": "f99b143162c6b03dcb813a09f3b6f742a5270a4e",
       "path": "tournaments/hardy-math-lap-026-s215-cyclic-cap-smith-price.md"
+    },
+    {
+      "index": 5253,
+      "id": "S216",
+      "commit": "a81ab2899bf4e5cd8605c38874c87939a62ff032",
+      "path": "tournaments/hardy-math-lap-027-s216-weighted-matching-run-permanent.md"
     }
   ],
   "initial_manifest": {

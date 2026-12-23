@@ -38,9 +38,13 @@
     {
       "id": "numbered-165",
       "commit": "0dc268c703f13964098dabdc87369ed3c824797a"
+    },
+    {
+      "id": "numbered-166",
+      "commit": "29ebd37021879f70fbe9af43f366fa29612b60bc"
     }
   ],
-  "next_id": "numbered-166",
-  "next_index": 181,
+  "next_id": "numbered-167",
+  "next_index": 182,
   "coverage_note": "Hardy's larger verified full-tree manifest replaces the initial connector-limited inventory; preserve original random start identity, not a second draw. Numbered IDs listed as unrecovered and any previously uncatalogued distinct historical sessions remain explicit reconciliation work. Unnumbered result packets are supporting source evidence."
 }

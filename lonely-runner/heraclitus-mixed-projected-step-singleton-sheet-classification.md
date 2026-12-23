@@ -1,0 +1,3 @@
+# Mixed projected-step singleton sheet tilings
+
+[Proof and exact controls](https://github.com/eliottcassidy2000/math/commit/025b0453911df15394b0475d477947de90df9d7d). For p length-d unit-step tiles in Z/(pd), projected steps 1,a, weighted start banks P,Q and lift sums K_A,K_B obey the exact first-moment equation Q+P*1_[0,a−1]=a K_A+K_B for a partition, even p|d. If one tile is in the singleton class, normalize it to [0,d−1] and orient a≤d/2. For d≥p(p−1), a perfect partition exists iff a|p−1 (a a unit mod d), with all other actual steps exactly a and their starts the unique residue-string chunks in the complement. At p=7 the only possible normalized projections are 1,2,3,6. Abstract sheet tiling, not phase accessibility or LRC14 proof.

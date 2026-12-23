@@ -1,0 +1,7 @@
+# Exact tripling is the missing third arithmetic digit
+
+[Session S182](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S182.md) has an exact homogeneous tripler and two physical successor digits at one marked input. Its tripler multiplies the defect by three rather than returning a certified native guard. These are distinct facts.
+
+**Proved arithmetic interface.** On odd counts put Y=(H+1)/2. The operations 3H, 3H+2 and 3H+4 become Y↦3Y−1, 3Y and 3Y+1. If all three operations were available in a single continuation-closed class, every depth k from one seed would produce exactly the entire integer interval centered at 3^k Y₀ of radius (3^k−1)/2. This follows by induction from adjacent triples, or uniqueness of balanced ternary. In particular the same archive’s +2/+4 growth obstruction vanishes at fixed depth when the exact tripler becomes a legal third move. With a single seed Y₀>1 the successive depth bands still have gaps: at depth k and k+1 the number of missing integers between them is 2·3^k(Y₀−1). Consecutive starting values can bridge those bands if their seed intervals overlap after scaling; for seed interval [L,U] the gap count is 3^k max(0,3L−U−2).
+
+**Next test.** Prove an allowable tripler actually transports the marked guard used by the additive branches. The arithmetic interval is conditional on physical closure; it is not an attainment claim.

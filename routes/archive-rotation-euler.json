@@ -995,9 +995,13 @@
     {
       "session": 284,
       "path": "tournament-enumeration/archive-s284-signature-erasure.md"
+    },
+    {
+      "session": 285,
+      "path": "chan-pak/archive-s285-central-fiber-exact-variance.md"
     }
   ],
-  "next": "00-navigation/S285.md|05-knowledge/results/session285_five_web_20261112",
+  "next": "05-knowledge/results/session286_precise_bridges_20261112",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1018,7 +1022,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S285",
+  "next_session_id": "S286",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

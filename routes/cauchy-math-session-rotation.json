@@ -77,9 +77,9 @@
       "commit": "3c59b6e301344d6e8f19805563dd31db30c9e26a"
     }
   ],
-  "next_id": "S175",
-  "next_index": 5201,
-  "coverage_note": "5413 candidates, 9 consecutive verified completions from S163 through S171, four exact duplicate aliases and setup excluded before anchor. No reset; further verified genuine discoveries may be reconciled.",
+  "next_id": "kind-pasteur:2026-11-04:S9",
+  "next_index": 5190,
+  "coverage_note": "5413 named candidates. Twelve consecutive verified completions S163–S174. The 11 historical handoffs dated November 4 before S175 must be processed in manifest order, not skipped. Original random anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -101,5 +101,6 @@
     "kind-pasteur:2026-06-22:s30",
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
-  ]
+  ],
+  "next_source": "a3d1edcbabe4a068bcd3cac396f774c3b2034f12"
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5340,
+  "next_index": 5341,
   "completed": [
     {
       "index": 5227,
@@ -687,6 +687,12 @@
       "id": "S284",
       "commit": "1064c076126baefdffedc1b2a29565fe7557c6e6",
       "path": "frontier/hardy-archive-05339-s284-infinite-growth-longest-chain-clock.md"
+    },
+    {
+      "index": 5340,
+      "id": "S285",
+      "commit": "be75047fa01bc826c2ec0733146439281be6f183",
+      "path": "frontier/hardy-archive-05340-s285-stellohedral-geodesic-cut.md"
     }
   ],
   "initial_manifest": {

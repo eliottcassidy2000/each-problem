@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5251,
+  "next_index": 5252,
   "completed": [
     {
       "index": 5227,
@@ -153,6 +153,12 @@
       "id": "opus:2026-11-07:S85",
       "commit": "e1866b14664724d80902406a8dfc356435aef978",
       "path": "tournaments/hardy-math-lap-024-opus-s85-cover-nerve-colour-holonomy.md"
+    },
+    {
+      "index": 5251,
+      "id": "S214",
+      "commit": "17861aa3a8865e74735ce2ea41f8399720e762fa",
+      "path": "tournaments/hardy-math-lap-025-s214-exact-deletion-increments-10-through-24.md"
     }
   ],
   "initial_manifest": {

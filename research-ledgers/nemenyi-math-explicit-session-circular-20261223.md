@@ -254,4 +254,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 112 | 5141 | S125 | [Rooted forest leaf-arrival extremizers](../rooted-forests/nemenyi-path-leaf-arrival-extremizers.md) — 19c5284d06c365b097aecd4dfb0a7ffa9892f697 |
 
-Current next index **5142 = S126**, completed **112/5432**.
+| 113 | 5142 | S126 | [PRIMEGAME balanced-start survival density](../fractran/nemenyi-primegame-balanced-start-survival-density.md) — 6a3180c8206e130a70578ddafaa9fcb551193462 |
+
+Current next index **5143 = S127**, completed **113/5432**.

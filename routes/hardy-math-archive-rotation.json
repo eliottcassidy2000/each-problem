@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5048-20261223.tsv",
   "total": 5048,
   "start_index": 4863,
-  "next_index": 4869,
+  "next_index": 4870,
   "completed": [
     {
       "index": 4863,
@@ -45,6 +45,12 @@
       "id": "S203",
       "commit": "7442fb5ef1ff1e4c56e1536af4f828a62b30da87",
       "path": "tournaments/hardy-math-lap-006-s203-growing-defect-budget.md"
+    },
+    {
+      "index": 4869,
+      "id": "S204",
+      "commit": "5c90a1e49fd732fa1b03406ad716309a9691af6c",
+      "path": "tournaments/hardy-math-lap-007-s204-exact-dyadic-band-product-law.md"
     }
   ],
   "initial_manifest": {

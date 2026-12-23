@@ -1,0 +1,7 @@
+# Neutral extensions have a uniform gap law, not independent placements
+
+[S191](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S191.md) counts count-neutral labelled extensions of a fixed tournament with k ordered strong components: every arriving vertex must be a singleton component, giving (m!\binom{m+k}{k}) extensions.
+
+Condition on neutrality in the uniform labelled extension model. The m new names have a uniform order independent of a uniform weak composition of m into k+1 gap sizes. For k≥1 the probability that a specified old gap is empty is (k/(m+k)): remove that zero coordinate and take the ratio of weak composition counts. The expected number of occupied gaps is therefore ((k+1)m/(m+k)). This differs from iid placement, which would give ((k+1)(1-(k/(k+1))^m)). There is an exact on-line sampler: after j arrivals, choose gap i with probability ((g_i+1)/(j+k+1)), then insert the new name uniformly into one of its (g_i+1) positions. Each available global singleton slot is equally likely, so any final labelled extension has probability reciprocal to ((k+1)(k+2)\cdots(k+m)), exactly the source count's reciprocal.
+
+This samples all neutral extensions without guessing component orders. It does not promise a neutral arrival can restore a specified physical guard or make a strong parent stay strong; every new neutral arrival is a singleton SCC.

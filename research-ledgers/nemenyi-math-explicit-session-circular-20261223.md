@@ -252,4 +252,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 111 | 5140 | S124 | [Mixed-radix frontier exact renewal asymptotic](../square-sum/nemenyi-mixed-radix-frontier-exact-renewal-asymptotic.md) — e4e61600f50d16aa87a97764e4e1074bfeca6414 |
 
-Current next index **5141 = S125**, completed **111/5432**.
+| 112 | 5141 | S125 | [Rooted forest leaf-arrival extremizers](../rooted-forests/nemenyi-path-leaf-arrival-extremizers.md) — 19c5284d06c365b097aecd4dfb0a7ffa9892f697 |
+
+Current next index **5142 = S126**, completed **112/5432**.

@@ -356,4 +356,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 163 | 5192 | S176 | [Multiarrival hidden triangle degree bound](../tournament-reconstruction/s176-multiarrival-hidden-triangle-degree.md) — fe4a30db57776e0c0b0af1a57f81298800e99c00 |
 
-Current next index **5193 = S177**, completed **163/5432**.
+| 164 | 5193 | S177 | [LCM closure Boolean rank and exact density](../odd-perfect-numbers/s177-lcm-closure-boolean-rank-and-density.md) — 693ac4650ed43e7203d7e9bff767088b09a8541f |
+
+Current next index **5194 = S178**, completed **164/5432**.

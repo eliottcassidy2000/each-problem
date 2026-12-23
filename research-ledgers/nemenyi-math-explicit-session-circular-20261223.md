@@ -192,4 +192,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 81 | 5110 | S97 | [Cheap ternary sharp branch logarithmic clock](../collatz/nemenyi-cheap-ternary-sharp-branch-logarithmic-clock.md) — d27a9fe750355fc4dec0975d57556483d4fc25d2 |
 
-Current next index **5111 = S98**, completed **81/5432**.
+| 82 | 5111 | S98 | [Normalized pole bank coefficient hierarchy](../tournament-class-counts/nemenyi-normalized-pole-bank-coefficient-hierarchy.md) — 2ecdea442b669b73fc0c3d12a80d98cfa5158556 |
+
+Current next index **5112 = S99**, completed **82/5432**.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2325,
-  "next_id": "codex:2026-06-24:S139",
+  "next_index": 2326,
+  "next_id": "codex:2026-06-24:S140",
   "completed": [
     {
       "index": 2283,
@@ -572,6 +572,19 @@
         "e6283ca9265d1b1c25456828db27991268da01fd",
         "9f79263c5ce5eb33c89897f48a61635f6ba9247f",
         "eb7c6be87ef08c8f4f958b35372ce3d8b30a8de6"
+      ]
+    },
+    {
+      "index": 2325,
+      "id": "codex:2026-06-24:S139",
+      "source": "cccb4304a9467f5b6875b14d77e2bd6e0df54d5c",
+      "output": "abstract-dynamics/erdos-named-02325-s139-affine-word-response-and-sharp-depth-collision.md",
+      "commit": "934ff879888eae5ee404152aea87f15e4297ef9a",
+      "proof": "all-order affine response count, capped radix reachability, sharp first depth-register collisions by increment count",
+      "support": [
+        "884055e3a19fca558148dc63ef29d78e4d5b194a",
+        "5e26982d94e3fd343edc748ddbdcfb44b9466a19",
+        "82ccc14386a4af5982554a23afafccc5468d2b4d"
       ]
     }
   ],

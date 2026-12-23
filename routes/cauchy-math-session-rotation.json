@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 4279,
+  "count": 5051,
   "start_id": "S163",
-  "start_index": 4044,
+  "start_index": 4816,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -53,7 +53,12 @@
     }
   ],
   "next_id": "S169",
-  "next_index": 4050,
-  "coverage_note": "The previously selected S163 identity has not changed. The five completed records map consecutively to expanded indices 4044–4048. Unmarked receipts and result artifacts are not fabricated as separate sessions. Newly discovered explicit sessions still require deduplication before final wrap.",
-  "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json"
+  "next_index": 4822,
+  "coverage_note": "5051 candidate named session records before further alias/setup reconciliation; all additions predate S163 so six verified completions remain adjacent. No random redraw or duplicate passes. One SYSTEM heading needs validation.",
+  "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+  "additive_sources": [
+    "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
+    "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
+  ],
+  "merge_rule": "Base Riemann rows, append Weil 769 TSV rows and Littlewood 3 additive TSV rows in this order, keep first case-folded stable ID, stably sort by date ascending. Check aliases and setup-only headings when source is reached. Within-day ordering follows pinned sources, rather than claiming exact unavailable timestamps."
 }

@@ -178,4 +178,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 74 | 5103 | S90 | [Permutation invariant tree cycle-type census](../tournament-metagraph/nemenyi-permutation-invariant-tree-cycle-type-census.md) — 602b1841fa70ca3ed1ad90207f2bf4a312e6df6c |
 
-Current next index **5104 = S91**, completed **74/5432**.
+| 75 | 5104 | S91 | [Guard leakage modular incidence and Gram minors](../arithmetic-codes/nemenyi-guard-leakage-modular-incidence-and-gram-minors.md) — 537320f6198822be78b27c3e36b0c2b0348f1763 |
+
+Current next index **5105 = S92**, completed **75/5432**.

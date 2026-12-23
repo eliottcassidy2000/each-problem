@@ -1,40 +1,45 @@
 {
   "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
   "math_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "count": 5416,
-  "start_index": 5103,
+  "count": 5415,
+  "start_index": 5102,
   "start_id": "S89",
   "completed": [
     {
       "id": "S89",
-      "index": 5103,
+      "index": 5102,
       "commit": "8bbf8205fcb411b36c46745c17f5d6f8f19dbca5"
     },
     {
       "id": "S90",
-      "index": 5104,
+      "index": 5103,
       "commit": "7b1588507d999700ea4c2cf15a7bd7e9b14b217b"
     },
     {
       "id": "S91",
-      "index": 5105,
+      "index": 5104,
       "commit": "af16fa52b10c45723034d6088f01a1559bc0ad47"
     },
     {
       "id": "S92",
-      "index": 5106,
+      "index": 5105,
       "commit": "133d4a567e4e1c387a0a671999484e11685d17c1"
+    },
+    {
+      "id": "S93",
+      "index": 5106,
+      "commit": "832cdfb4a70145d85f8e4565b0728bbfb2f16956"
     }
   ],
   "next_index": 5107,
-  "next_id": "S93",
-  "notes": "Merged Riemann 4279, Weil 769, Littlewood 3, Euclid 365. Possible historical aliases remain; not a claim that every past chat is known. Original random S89 anchor unchanged. Separate 23277 dated-source record inventory complementary.",
+  "next_id": "S94",
+  "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,
   "overlays": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
-      "method": "append 769 absent casefolded stable IDs"
+      "method": "append 769 absent casefolded stable IDs; exclude SYSTEM:2026-03-05:S1, a setup-only heading, per Riemann's v2 reconciliation (768 retained)."
     },
     {
       "source": "research-index/littlewood-math-session-cycle-reconciliation-20261223.md",

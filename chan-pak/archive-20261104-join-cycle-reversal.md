@@ -1,0 +1,5 @@
+# Reversal tests the marked one-arc cycle factor
+
+[Reviewed S73, THM-4866 and MISTAKE-705](https://github.com/eliottcassidy2000/math/commit/4884563b3211a656f42c36d640ad65b29af31ccc). The low-count band lies inside, but does not exhaust, the uniquely Hamiltonian stratum. The one-arc Hamilton-path law was already known in the archive; the marked cycle factor is the useful ingredient here.
+
+Take two disjoint nonempty sides A and B and orient all interside edges A→B except b→a with a in A and b in B. Hamilton cycles are in bijection with an A Hamilton path starting at a and a B Hamilton path ending at b. Reversing A internally keeps its scalar H but swaps the start and end counts at a. Thus the cycle change is exactly `(end_A(a)−start_A(a)) end_B(b)`. A transitive B ending at b makes the change equal to the named endpoint imbalance, with no unknown multiplier. Conversely no such choice of B can detect a balanced marked a by cycle counts alone. This quantifies a port effect, not new prime-lane coverage.

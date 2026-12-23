@@ -2,7 +2,7 @@
 
 S53 archive replay, [source checkpoint](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session53_g27_collatz_cooper_20261024/README.md). Use the archived exact modulo-nine digit law for the normalized coefficients c(n) of sqrt(s7), with digit weights W=(1,2,4,3,3,6,0,0,0), and its separate modulo-four dyadic law. These are inherited inputs, not claims of new modular-form identities.
 
-## New theorem
+## Recovered theorem (provenance correction on reaching S54)
 
 In any interval of J consecutive nonnegative exponents j, the number of exponents with 9 not dividing c(2^j) is O(sqrt(J) log(2J)), with an absolute constant. The number with 3 not dividing c(2^j) is O(sqrt(J)). Consequently on the exceptional dyadic indices of the modulo-four law, the coefficient is 18 modulo 36 for a relative density-one set of exponents j. This does not assert that the remaining set is finite.
 
@@ -42,3 +42,6 @@ For r=1..7 the period T_r and surviving counts are:
 |7|3188646|1458|11664|
 
 These follow algebraically and from a recurrence x<-2x mod 9^r, multiplying the lowest r digit weights. In contrast to the archive's G27 endpoint-join law or its 59-step Collatz cylinder, the clock here is a genuine complete residue orbit, making every full exponent period exact. Both are examples of keeping named state rather than scalar density. The 27 anchor is particularly natural because 27^2=729=9^3, whose low-word survivor count is 72 of 486 phases. No global Collatz descent or Cooper higher-power conjecture is inferred.
+
+
+Chronological correction: the immediately following [S54 cross-base fractal checkpoint](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session54_reframed_numerology_20261025/README.md) already contains both uniform bounds and the exact phase counts. This S53 pass independently recovers them and adds the explicit density-one mod-36 CRT conclusion; do not credit the exponent bounds as new. The cross-base translation remains a useful retrieval entry.

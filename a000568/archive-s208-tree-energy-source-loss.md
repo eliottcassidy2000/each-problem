@@ -1,0 +1,7 @@
+# The exact quadratic sidecar that separates variation from energy
+
+[S208 native metagraph tree physics](https://github.com/eliottcassidy2000/math/blob/c302428c33967056b345d71a710341d6dc190cd5/session208/native-tree-physics/PROOF.md) proves scalar total-variation domination under fundamental-cut capacities and has a native electrical counterexample. The two conclusions are compatible; the signed cross terms are the missing data.
+
+Root a spanning tree S and orient all its edges. For an original edge e, let (p_e\in\{-1,0,1\}^{E(S)}) mark the signed tree path joining its endpoints. With tree potential differences z, the actual original quadratic energy is (z^T(\sum_e c(e)p_ep_e^T)z). The diagonal of this Gram is exactly the vector of canonical capacities, since membership in a tree path is exactly crossing its fundamental cut. Treating that diagonal as the whole Gram keeps the geometric cut accounting but drops every mixed path term. In a tree the vectors p_e are signed basis vectors, so this loss vanishes; a graph cycle may create mixed entries.
+
+The immediate repair is to keep the signed path Gram, or just its nonzero mixed coordinates, inside each bridge-free block. Bridge rows already have no mixed terms because no other edge crosses the bridge cut. This does not infer a universal logarithmic electrical approximation from the cut theorem. It identifies the exact extra register needed in the native model.

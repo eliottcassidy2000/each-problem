@@ -348,4 +348,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 159 | 5188 | S172 | [Integral Hamilton response lattice](../square-sum/s172-integral-hamilton-response-lattice.md) — fcf2d52fe87f4e2f70e30b0d9d47c645458c30f3 |
 
-Current next index **5189 = S173**, completed **159/5432**.
+| 160 | 5189 | S173 | [All-modulus triangular 527 clock](../tournament-spectrum/s173-all-modulus-527-triangular-clock.md) — 8cde77171f373b5d569fdfa3761f3ac1a4a55910 |
+
+Current next index **5190 = S174**, completed **160/5432**.

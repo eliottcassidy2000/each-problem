@@ -300,4 +300,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 135 | 5164 | S148 | [Exact Pell plateau width and record envelope](../square-sum/s148-exact-pell-plateau-width-record-envelope.md) — 9059a58dd9ff822592f7a98813a9f36f8931b056 |
 
-Current next index **5165 = S149**, completed **135/5432**.
+| 136 | 5165 | S149 | [Balanced cyclic block closure asymptotic](../tournament-spectrum/s149-balanced-cyclic-block-closure-asymptotic.md) — a29a69d1409c40aa700eff9a1420a6ac5dbf652b |
+
+Current next index **5166 = S150**, completed **136/5432**.

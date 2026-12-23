@@ -410,4 +410,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 190 | 5219 | S203 | [Exact synchronized continuation Smith lattice](../tournament-reconstruction/s203-exact-synchronized-continuation-smith.md) — 7bb4523508df2a076ece21cd611253fd75471568 |
 
-Current next index **5220 = S204**, completed **190/5432**.
+| 191 | 5220 | S204 | [Exact word reversal response](../tournament-spectrum/s204-exact-word-reversal-response.md) — 0a47bd674ee9c264f8e26fb40bfbbacc0dd0ec2e |
+
+Current next index **5221 = kind-pasteur:2026-11-06:S13**, completed **191/5432**.

@@ -623,10 +623,18 @@
       "output": "metagraph/shannon-s167-octonion-faithful-sheet-and-quotient-classification.md",
       "commit": "6337b7ae48650fadc7df451ad270b83b5305046a",
       "proof": "minimal faithful extraspecial octonion transport degree16,30 action types,17 equivariant quotients,21 full two-sheet flags; every proper quotient kills center; sharp named read distances0,0,0,1,1,2,3,4;255 banks and singular-space enumeration"
+    },
+    {
+      "index": 5183,
+      "raw_index": 5188,
+      "id": "S168",
+      "output": "metagraph/shannon-s168-cayley-dickson-faithful-degree-and-probe-ladder.md",
+      "commit": "b878a513ccdb66aa08f0d7dc307e5837c390b62d",
+      "proof": "all Cayley-Dickson levels minimal faithful complex degree2^n, permutation degree2^(n+1), 2^(N−1−n) faithful irreducibles; sharp N,N+2,2N−1,2N distinct probe ladder;65790 bank checks"
     }
   ],
-  "next_index": 5183,
-  "next_id": "S168",
+  "next_index": 5184,
+  "next_id": "S169",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -655,6 +663,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5188,
+  "raw_next_index": 5189,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5308,
+  "next_index": 5309,
   "completed": [
     {
       "index": 5227,
@@ -495,6 +495,12 @@
       "id": "S252",
       "commit": "a9d5afa5fd52036ea577d74032d2b9379497a713",
       "path": "chan-pak/hardy-5307-seven-state-integral-readout.md"
+    },
+    {
+      "index": 5308,
+      "id": "S253",
+      "commit": "da6a4adf9d86aba8d18318ca94dba5fec2823803",
+      "path": "chan-pak/hardy-5308-exact-single-hole-factorial-jet.md"
     }
   ],
   "initial_manifest": {

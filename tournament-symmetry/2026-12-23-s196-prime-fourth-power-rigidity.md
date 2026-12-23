@@ -4,6 +4,8 @@
 
 Sources: [S196 path orbit mass, prime and prime-square rigidity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session196/symmetry/PROOF.md), [S196 first symmetric 7p stratum](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session196/orbit-spectrum/PROOF.md). Extend the all-ambient-order rigidity theorem to **p^3 and p^4 for every prime p≥5**, additionally 5^5,11^5,13^5,13^6. No attainment of any of these counts is asserted. The underlying odd-cycle collection positivity/free automorphism action are the credited inherited results.
 
+**Retrospective credit from the next chronological archive pass:** [S197 PRIME_CUBES](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session197/orbit-wildcard/PRIME_CUBES.md) already proved cube rigidity by Busch's strong-order bound, and recorded the identical p13 orbit constants. The cube assertion here is an independent reconstruction, not a new result relative to the full archive. The new fourth-power proof, regular-orbit packing estimate, and two-orbit p5 bank remain the distinct additions.
+
 ## 1. General packing lower bound in a regular orbit
 
 If p divides the automorphism order, Cauchy's theorem gives an order-p permutation with at least one p-cycle orbit O. Its induced tournament is regular. Hamilton paths inject from induced subsets, and H(T)≥H(O). Use the inherited identity H=sum of 2^#cycles over disjoint odd cycle collections, so disjoint directed triangles alone give a lower bound.

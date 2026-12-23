@@ -129,3 +129,5 @@ Supporting cross-index cards: [abstract rank repair](https://github.com/eliottca
  [Negative-intercept interior fence atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/e90a22e62238aa0fb32ff2dc7b529d944ee4a9bc).
 
  [Twin-contact conditional support atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/b18d2a78ef95f7154024fe4e2ddcb3fbe324347e).
+
+ S178 second follow-up: [native growth sharpens escape to 1/83](https://github.com/eliottcassidy2000/each-problem/commit/bb237c18156bde47a06c712be8abf5dfc7b78432), no extra pass.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2314,
-  "next_id": "codex:2026-06-23:S128",
+  "next_index": 2315,
+  "next_id": "codex:2026-06-23:S129",
   "completed": [
     {
       "index": 2283,
@@ -429,6 +429,19 @@
         "f7f399d97bf84abdb48104cae50dd7e27cc85297",
         "9b69b9417707a642b7346633de0615e9605073fd",
         "8f7320d2651f3f46b6ec52d6fd330b51b1d0397f"
+      ]
+    },
+    {
+      "index": 2314,
+      "id": "codex:2026-06-23:S128",
+      "source": "ef0827051f330b7bf082adab4c10aa9cf47644a9",
+      "output": "lonely-runner/erdos-named-02314-s128-farey-excess-complete-one-replacement-low-band.md",
+      "commit": "77d2499ce6c90660866b59f8bd9bcab3bb1a7242",
+      "proof": "all-order positive Farey excess divisor fibers and complete n14 one-replacement band <=1/13 including unique early witness 6→69",
+      "support": [
+        "a3eff5ffc5c951cb9d288e84219bb2377c9106b2",
+        "4cd2fed8098003f61a3f485b9fc51e1b94e45194",
+        "a31da1f348bc452150b8fbaf1aef56e5fc44cd1f"
       ]
     }
   ],

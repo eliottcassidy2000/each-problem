@@ -314,4 +314,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 142 | 5171 | S155 | [Seven-prime mixed orbit extension](../tournament-spectrum/s155-seven-prime-mixed-prefix-orbit.md) — 321a2caaf023d07c82e688e36037162ab8fdd609 |
 
-Current next index **5172 = S156**, completed **142/5432**.
+| 143 | 5172 | S156 | [Sharp type-class feedback cutoff](../tournament-spectrum/s156-sharp-type-class-feedback-cutoff.md) — 88fe87751d85871be9e580b035f58bf39171dfcb |
+
+Current next index **5173 = S157**, completed **143/5432**.

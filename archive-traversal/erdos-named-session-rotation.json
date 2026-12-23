@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2310,
-  "next_id": "mac-mini:2026-06-22:S55",
+  "next_index": 2311,
+  "next_id": "mac-mini:2026-06-22:S56",
   "completed": [
     {
       "index": 2283,
@@ -373,6 +373,20 @@
         "f09e0bcfcd52630ac34103737aaefd1afb874080",
         "810f741c9156898cd9b14dae08e7e9eb34445b44",
         "b2b4b82f297be98d0ea58c63d44793d552d9a7c9"
+      ]
+    },
+    {
+      "index": 2310,
+      "id": "mac-mini:2026-06-22:S55",
+      "source": "d6459a72151b0f8e1f8cef4c8c966bfe522405b7",
+      "research_source": "232143334a6b0603d207aa67aa012649b9f73d50",
+      "output": "lonely-runner/erdos-named-02310-s55-exact-maximin-formula-for-every-single-ap-replacement.md",
+      "commit": "47ebed7ac501b52bc526d026dc36f6ba4164981f",
+      "proof": "exact global maximin formula all orders all single swaps, tail J rational law and early signed-peak crossings",
+      "support": [
+        "da5d6c0c5219129429f16459d2923ea9a1565ab9",
+        "4f85c7c4f89e8ffa0458c475e9f82df8b855ca84",
+        "cfa99e1ee4fa8d28973b1a8740670a8b80c72484"
       ]
     }
   ],

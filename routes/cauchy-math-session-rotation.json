@@ -630,11 +630,15 @@
     {
       "id": "S272",
       "commit": "edc60fd082ee3cbc464eb74f17cd691d7c4961b9"
+    },
+    {
+      "id": "S273",
+      "commit": "c85ed1bad2099c9ac64ec93d182815339c8dc48f"
     }
   ],
-  "next_id": "S273",
-  "next_index": 5328,
-  "coverage_note": "150/5413 consecutive unique historical sessions verified, source read-only; S272 exact finite Wilson syndrome-coset law and Fano simplex flux obstruction. Next S273.",
+  "next_id": "S274",
+  "next_index": 5329,
+  "coverage_note": "151/5413 consecutive unique historical sessions verified, source read-only; S273 sharp growing-prefix orbit tilt and rare symmetry. Next S274.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -657,5 +661,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S273.md|05-knowledge/results/session273_tournament_foundations_20261111"
+  "next_source": "05-knowledge/results/session274_rooted_seams_20261111"
 }

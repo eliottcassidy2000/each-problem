@@ -30,3 +30,5 @@ H <= floor(log2 n0)+3J
 This improves the quadratic-log clock estimate to an all-integer logarithmic bound for ONE controller run, without solving the repeated-original-source retry problem. No possible indefinitely repeated reset is allowed to borrow that clock bound as a proof of overall Collatz convergence.
 
 Historical connections: S94 critical parity-branching source has a heavy tail and can grow despite stopping; the S95 Mersenne residue gates have distinct source probabilities; the old 11-cell rational fixed branch 1/5 violates integer n>=13. The present arithmetic bound applies only to the cheaper divisible-by-three valuation grammar on positive odd integers.
+
+Independent finite replay: direct integer accelerated iteration on every odd n through100001 (50001 sources), validating branch ratio, integer branch-budget bound, full division-clock bound and the four-branch descent fence. Every source passes; maximum observed branch count 10. This is not a proof of repeated-return descent.

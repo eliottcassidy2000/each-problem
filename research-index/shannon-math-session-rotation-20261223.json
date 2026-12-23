@@ -575,10 +575,18 @@
       "output": "chan-pak/shannon-s161-permanent-carry-sign-under-mixed-contexts.md",
       "commit": "124c04963f29bbb692ed4f596ad9598c8ba3e39d",
       "proof": "carry sign permanent under arbitrary ordinal and triangle-wrapper contexts via receiver cone w2>=2w1/3 and monomial ratio>2; first wrapper alone reads carry length at fixed size;6600 exact controls"
+    },
+    {
+      "index": 5177,
+      "raw_index": 5182,
+      "id": "S162",
+      "output": "chan-pak/shannon-s162-universal-one-hole-factorial-receiver.md",
+      "commit": "45eff08dbfa2d71fed1a3547aaa22f9a9e82685b",
+      "proof": "exact all-one-hole observer lattice diag((k−1)!k!) on unordered covers by freely permutable outside blocks and nested triangle unit-triangular probes; universal gcd and modular cutoff;5405 checks"
     }
   ],
-  "next_index": 5177,
-  "next_id": "S162",
+  "next_index": 5178,
+  "next_id": "S163",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -607,6 +615,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5182,
+  "raw_next_index": 5183,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

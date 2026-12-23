@@ -296,4 +296,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 133 | 5162 | S146 | [All-prime-power stride wheel histogram](../prime-wheels/s146-all-prime-power-stride-run-histogram.md) — 5ec6858b547b4b3a33f562b6776fe88534b549d9 |
 
-Current next index **5163 = S147**, completed **133/5432**.
+| 134 | 5163 | S147 | [Exact square-sum triangle gap classification](../square-sum/s147-exact-gap-wise-triangle-classification.md) — 7fef99aa9f458d87a18da4c37c93a96988755f92 |
+
+Current next index **5164 = S148**, completed **134/5432**.

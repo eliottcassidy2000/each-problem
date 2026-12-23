@@ -236,4 +236,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 103 | 5132 | S119 | [Collatz pair-bank prime carry anti-concentration](../collatz/nemenyi-collatz-pair-bank-prime-carry-anti-concentration.md) — 626e916a110b3e41589589b2a7f369d97a6bdd2d |
 
-Current next index **5133 = S120**, completed **103/5432**.
+| 104 | 5133 | S120 | [Arbitrary polynomial coefficient regular lift](../jacobian-conjecture/nemenyi-arbitrary-polynomial-coefficient-regular-lift.md) — 599689b216d2029a232221150a90b4a54e44bb32 |
+
+Current next index **5134 = opus Oct31 S69**, completed **104/5432**.

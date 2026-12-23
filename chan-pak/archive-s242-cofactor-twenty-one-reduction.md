@@ -1,4 +1,4 @@
-# The 21-cofactor obstruction reduces to one physical gadget ratio
+# Normalized cofactor 21 does occur in a proper graft
 
 Source: [math Session 242, normalized proper-graft obstruction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session242_congruent_descent_20261110/exception/PROOF.md). Its unconditional exclusion is for cofactor seven. At 21, one can reduce the entire problem to a precise gadget test without assuming that numerical normalization is physical.
 
@@ -11,4 +11,6 @@ For h=1, if q=4 or 8 the normalized pair is realized by a transitive gadget of o
     a proper graft has normalized cofactor 21
     iff there exists a nonempty tournament with Q/H=20.
 
-The proof neither supplies nor excludes that gadget. It says what the seven-cofactor method leaves unresolved at 21, not that the full path count 21 is possible.
+**Physical witness.** Use the seven-vertex gadget with outgoing adjacency masks `[10,88,27,16,1,31,61]`, indexing vertices from 0. It has H=29 and Q=580=20H. The proper graft onto the source-rooted edge has outgoing masks `[2,508,41,353,109,65,5,125,245]` and H=609=21·29. The content is 29, and the normalized gadget pair (1,20) is not physical: H=1 forces transitivity, where Q is a power of two. Thus seven's normalized exclusion does not extend to 21.
+
+The trigger was a seeded search and the witness was independently verified by enumerating directed paths on every gadget subset, taking Q as the sum of the products on complementary subsets, and directly enumerating the graft's spanning words. Exhaustive subset-DP over all labelled tournaments on orders 1 through 6 found no ratio-20 example. Hence seven is the smallest gadget order; no minimal full graft order beyond that implication is claimed, and the normalized quotient is not a full path count.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5328,
+  "next_index": 5329,
   "completed": [
     {
       "index": 5227,
@@ -615,6 +615,12 @@
       "id": "S272",
       "commit": "d2298e6e4d87ffb40b52eaf9bd816e718bfd9a1d",
       "path": "yang-mills/hardy-5327-finite-abelian-flux-observer-and-TV.md"
+    },
+    {
+      "index": 5328,
+      "id": "S273",
+      "commit": "f23227f18295bd2f5326896a652718201cf289d8",
+      "path": "tournament-limits/hardy-5328-microscopic-Poisson-detection.md"
     }
   ],
   "initial_manifest": {

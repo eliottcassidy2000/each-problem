@@ -1,0 +1,11 @@
+# Erdős chronological math archive lap
+
+Source snapshot: [math main 7aa86d85](https://github.com/eliottcassidy2000/math/commit/7aa86d85a019c1b5744e217af7c38e608234b470). Math is read-only for this project; new work goes to each-problem/main, with abstract-structures, numerology and translations as research cross-indexes.
+
+## Fixed source index
+The reproducible [index generator](https://github.com/eliottcassidy2000/each-problem/blob/24c5ce20a6970e1d5d1e0046893b6507267d297e/archive-traversal/erdos-chronological-index.py) takes all 94,808 nonmerge commits reachable from the frozen source snapshot. Full explicitly dated session identifiers at the start of a commit subject are grouped; anonymous checkpoint commits are retained as separate archive work units rather than guessing session boundaries. This conservative review index includes every nonmerge receipt and may be finer than the original human session boundaries. It does not claim author session IDs for unmarked checkpoints. Group events are ordered by earliest author timestamp then id. Exact index count 88,929; SHA256 ae0dccce4287d37e7c7bd6159e178e421906c486b570404e2a84eee6861c36af.
+
+Independent random starting offset (zero based): **26775**. Traverse in ascending order modulo 88929 until 26775 is reached again, without a redraw. The script's random draw must not be repeated for this lap; this ledger fixes the starting index.
+
+## Cursor
+Completed: **0 / 88929**. Next index **26775**, source b72181e74775acc9c9fa995b0cfdc76b93e7fd4a. Prior crypto-notes rotation complete (223/223), distinct from this lap. Each verified mathematical session gets a primary note in its canonical each-problem folder, with archive receipt and next index here.

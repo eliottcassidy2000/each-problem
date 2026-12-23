@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5299,
+  "next_index": 5300,
   "completed": [
     {
       "index": 5227,
@@ -441,6 +441,12 @@
       "id": "S249",
       "commit": "e86c11f3de0ef3bea7c25c3373a0d20db3388f71",
       "path": "chan-pak/hardy-archive-5298-mahler-ray-modular-blind-horizon.md"
+    },
+    {
+      "index": 5299,
+      "id": "S250",
+      "commit": "1ce73f7e673164df02fbd9eb1287235b01f6bb16",
+      "path": "tournament-reconstruction/hardy-archive-5299-quenched-switching-packet-clt.md"
     }
   ],
   "initial_manifest": {

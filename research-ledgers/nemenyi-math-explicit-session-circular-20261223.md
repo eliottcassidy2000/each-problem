@@ -318,4 +318,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 144 | 5173 | S157 | [Optimal six fixed unary modular templates](../tournament-spectrum/s157-optimal-six-fixed-unary-modular-templates.md) — 80e3ee3e030e9898c576273c08fdac8ef9c64b26 |
 
-Current next index **5174 = S158**, completed **144/5432**.
+| 145 | 5174 | S158 | [Square-sum exact dyadic address](../square-sum/s158-exact-dyadic-address-quadratic-height-cost.md) — 0c5e2aafd486b202aaa6820dab1511101a5e1e7e |
+
+Current next index **5175 = S159**, completed **145/5432**.

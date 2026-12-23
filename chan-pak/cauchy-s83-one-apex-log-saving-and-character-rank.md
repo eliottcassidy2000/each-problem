@@ -31,3 +31,7 @@ Archive roots: S16 converse involution (credited in the S83 audit); S193 modular
 32,640 direct integer concatenation checks: m=1..8, all low words, h=1..64, including g(c)=g(l). Recipe checked n=12..1000, max computed ratio 45.518 (only a control, analytical constant above). Rank result proved algebraically; no numerical rank threshold used.
 
 Next gate: arithmetic of the actual phase row and column vectors, not their worst-case norm. This is the input needed to sharpen below the structural strip scale. The full spectrum and unrestricted Chan–Pak remain open.
+
+## Priority reconciliation on reaching Session216
+
+The subsequent historical [Session216 density packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session216_overnight_constructions_20261107/density/REPRODUCE.md) already optimizes the strip split to logarithmic exponent 2/3 with a stronger constant A(X)>=X^(2/3)/(60(ln X)^(2/3)). Section 1 is independently recovered, not a new priority claim; use that archive's stronger quantitative bound. Section 2's exact marked Fourier character rank provides the separate structural extension.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5330,
+  "next_index": 5331,
   "completed": [
     {
       "index": 5227,
@@ -627,6 +627,12 @@
       "id": "S274",
       "commit": "3632a7d60d6341b9cb2a09994e6a46323006ead8",
       "path": "tournament-seams/hardy-5329-two-unit-overlap-compressed-path-matrix.md"
+    },
+    {
+      "index": 5330,
+      "id": "S275",
+      "commit": "8e79a2db93771f759fdef1843488eb1a66c0e9fd",
+      "path": "chan-pak/hardy-5330-parity-bank-exact-dyadic-gap-budget.md"
     }
   ],
   "initial_manifest": {

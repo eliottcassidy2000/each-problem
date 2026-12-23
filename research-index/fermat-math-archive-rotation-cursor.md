@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **97/7425**. Next expanded **6033**, base 1331 two_run_ready_operator_20261117. Wrap at 7424→0 until 5936.
+Completed **98/7425**. Next expanded **6034**, base 1332 chanpak_blue_marked_probes_20261118. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -103,3 +103,4 @@ Completed **97/7425**. Next expanded **6033**, base 1331 two_run_ready_operator_
 | 6030 | 1328 | transverse_lattice_prime_bits_20261117 | [Twentyfold compressed fully primitive third-cover repair](https://github.com/eliottcassidy2000/each-problem/commit/2550e3a45354b01092e0c1c1cbd7cf93f9f2607c) |
 | 6031 | 1329 | two_address_gap_selector_20261117 | [Exact asymmetric gap stability and collision law](https://github.com/eliottcassidy2000/each-problem/commit/40e5e0f128ee2a57e1112d82ff6ca76e7b2bc41d) |
 | 6032 | 1330 | two_cover_feedback_20261117 | [Frozen-fiber exact cost phase and sharp padding](https://github.com/eliottcassidy2000/each-problem/commit/707113ca4139338facd55db99767d822f825d25b) |
+| 6033 | 1331 | two_run_ready_operator_20261117 | [All-depth ready 3-adic period and unit coverage](https://github.com/eliottcassidy2000/each-problem/commit/f3b9c4028dce218706ce80c33cd62442ffaefed2) |

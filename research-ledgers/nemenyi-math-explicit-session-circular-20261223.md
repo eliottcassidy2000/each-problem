@@ -358,4 +358,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 164 | 5193 | S177 | [LCM closure Boolean rank and exact density](../odd-perfect-numbers/s177-lcm-closure-boolean-rank-and-density.md) — 693ac4650ed43e7203d7e9bff767088b09a8541f |
 
-Current next index **5194 = S178**, completed **164/5432**.
+| 165 | 5194 | S178 | [Sharp transport metric for observer debt](../collatz/s178-sharp-transport-metric-observer-debt.md) — 974e53d2c23429450f618e2e1d58f37053fc2db5 |
+
+Current next index **5195 = S179**, completed **165/5432**.

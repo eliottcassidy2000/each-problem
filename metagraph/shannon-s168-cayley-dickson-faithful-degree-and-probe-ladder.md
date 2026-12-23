@@ -16,7 +16,7 @@ The previous [S167 extension](https://github.com/eliottcassidy2000/each-problem/
 
 ## Theorem 1: no smaller faithful sheet system
 
-The least faithful complex representation dimension is 2^n. The least faithful permutation degree is 2^(n+1), attained by the canonical signed-unit action. Exactly 2^(N-1-n) inequivalent complex irreducibles are faithful, all of dimension 2^n. These numbers are 1,8,1024,2^26 at n=3,4,5,6.
+The least faithful complex representation dimension is 2^n. The least faithful permutation degree is 2^(n+1), attained by the canonical signed-unit action. Exactly 2^(N-1-n) inequivalent complex irreducibles are faithful, all of dimension 2^n. These numbers are 1,8,1024,2^25 at n=3,4,5,6.
 
 Proof. A character of D can be written
 chi_(b,l)(h,c)=(-1)^(sum_y b(y)h(y)+lc)

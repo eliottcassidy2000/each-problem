@@ -132,4 +132,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 51 | 5080 | opus:2026-10-27:S64 | [Sign-uniform fast-hit entropy and Gaussian boundary](../collatz/nemenyi-signed-multiplier-fast-hit-entropy-gaussian-floor.md) — 58f2d2c171178cf34da6f7e8ddd2662350f35c69 |
 
-Current next index **5081 = opus:2026-10-27:S65** (receipt f4104cf99aeda4d717b1d78e42a17b4f5d0f1e96), completed **51/5432**.
+| 52 | 5081 | opus:2026-10-27:S65 | [Stationary 3-adic Syracuse singular spectrum via weighted cycle](../collatz/nemenyi-3adic-syracuse-singular-weighted-cycle-reduction.md) — 830c36a2f09f4dc051d0c884fba5661e8cf4a87d |
+
+Current next index **5082 = opus:2026-10-27:S66** (receipt fbc89240231927f0eb6d1039d4006fd60d8b08d6), completed **52/5432**.

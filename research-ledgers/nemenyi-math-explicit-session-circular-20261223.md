@@ -216,4 +216,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 93 | 5122 | S109 | [Ramified Pisano nearest coherent repair law](../tournament-metagraph/nemenyi-ramified-pisano-nearest-coherent-repair-law.md) — 4f6f273f2cbea222bb36294e858f9ee8c4fc7819 |
 
-Current next index **5123 = S110**, completed **93/5432**.
+| 94 | 5123 | S110 | [Prime Cayley composite rarity](../tournament-class-counts/nemenyi-prime-cayley-composite-rarity-leading-subgroups.md) — c907ce6a091244959b5de6eaadebf0eebe2abfb4 |
+
+Current next index **5124 = S111**, completed **94/5432**.

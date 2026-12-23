@@ -587,9 +587,17 @@
     {
       "session": "opus:2026-11-06:S84",
       "path": "chan-pak/archive-20261106-balanced-collision-middle.md"
+    },
+    {
+      "session": 205,
+      "path": "chan-pak/archive-s205-first-moment-is-not-occupancy.md"
+    },
+    {
+      "session": 206,
+      "path": "chan-pak/archive-s206-capacity-price-of-a-root.md"
     }
   ],
-  "next": "05-knowledge/results/session205_apex_scope_audit_20261106|session205",
+  "next": "05-knowledge/results/session207_degree_three_metagraph_20261106|05-knowledge/results/session207_metagraph_fibre_amplification_20261106|05-knowledge/results/session207_universal_metagraph_transfer_20261106|session207",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -610,7 +618,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S205",
+  "next_session_id": "S207",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

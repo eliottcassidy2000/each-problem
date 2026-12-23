@@ -208,3 +208,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 94 · 3805 · Boxeph July16 S24 · [all-divisor dilation decoder](https://github.com/eliottcassidy2000/each-problem/commit/37a60f7d9e4bb39f8648d701b0640a49f7908610) · exact minimum CRT lift widths and multiplicity; sharp equality criterion; even image-mass split. 699 panels, 7,669 unit fibers. Next record 3806.
+
+
+- Pass 95 · 3806 · Boxeph July16 S25 · [exact resonance sector and primitive-phase tail](https://github.com/eliottcassidy2000/each-problem/commit/f8eba38eb48dd1154cba38569da35e0edc68cccb) · closed inverse-square cosecant energy, unique maximal unit phases, prime linear mean but O(log² t) bulk upper bound. 3,043+230 controls. Next S26.

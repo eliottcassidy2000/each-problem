@@ -10,4 +10,6 @@ Source is read-only; research destination is each-problem. Use the related abstr
 
 | 2 | 772 | [two-port twelve principles](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_twelve_principles_20261103) | [Even module mod-eight descent](../a000568/nemenyi-even-module-mod-eight-descent.md), proved, commit 7a5319d75fb2227f0aae9ea8973be5c799443794 |
 
-Next zero-based packet: **773**.
+| 3 | 773 | [two-port unit distance](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_unit_distance_20261103) | [One-count ear decoder](../hadwiger-nelson/nemenyi-single-count-physical-ear-partition-decoder.md), proved, commit a7d528809a7209e2b9a8bfd171888e477ba14e4b |
+
+Next zero-based packet: **774**.

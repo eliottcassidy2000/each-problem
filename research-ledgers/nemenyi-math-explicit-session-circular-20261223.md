@@ -102,4 +102,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 36 | 5065 | opus:2026-10-26:S60 | [Perfect-target one-prime row divisor classification](../aliquot/nemenyi-perfect-target-one-prime-row-divisor-classification.md) — d80aaac4655f0b8f6b96a9edc1d079e0415d4017 |
 
-Current next index **5066 = opus:2026-10-26:S61** (receipt f9dda402f3083dd2840998e15231902958c1f5c4), completed **36/5432**.
+| 37 | 5066 | opus:2026-10-26:S61 | [All-size two-ray planarity](../graphs/nemenyi-doubling-squaring-two-ray-planarity.md) — e2e219b68efa91f6bf05884f78108c7728d3ba43; S60 recovery credit correction e342cb903daf458d47d519768acf297cffd0ccba |
+
+Current next index **5067 = opus:2026-10-26:S62** (receipt 8136184188ff86f163b4512dcd5ccf33e83dce45), completed **37/5432**.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2318,
-  "next_id": "codex:2026-06-23:S132",
+  "next_index": 2319,
+  "next_id": "codex:2026-06-23:S133",
   "completed": [
     {
       "index": 2283,
@@ -481,6 +481,19 @@
         "eb3a4ae403af563e1e467fcb0c6464b3b7c81ac6",
         "93607ccb2a9c6b3a772bdc888c356184ab522d70",
         "0bafb1062b514e5cc106f03c0f46a8ab66378fe3"
+      ]
+    },
+    {
+      "index": 2318,
+      "id": "codex:2026-06-23:S132",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_farey_graph_pz_carriers_codex_s132.py",
+      "output": "lonely-runner/erdos-named-02318-s132-exact-moment-bounds-cut-cycle-observer-degrees.md",
+      "commit": "79b0e3a55fb83e490047bade1716cd406b2387bd",
+      "proof": "sharp degree-four miss probability LP, all-n cut/cycle optimal observer degrees, K4 union and actual AP support ranks",
+      "support": [
+        "eded63c5689adf396ba2985534653876aa67f5b6",
+        "6191440bb60d9995b83958076116559d8ea7008a",
+        "83e96c067b6b0b0f98a00a6af3d38217668cca30"
       ]
     }
   ],

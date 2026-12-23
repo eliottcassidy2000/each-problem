@@ -1,3 +1,15 @@
+# CORRECTION — signed defects, credited to Littlewood
+
+The earlier note incorrectly asserted that D(A)=A+A−2A is symmetric. It is not. The exact criterion is D(A)∩(−M D(B))={0}, i.e. neither (+M,−1) nor (−M,+1) may occur for n≤M<2n. Consequently n=10 and 19 examples are invalid; they contain explicit APs (0,7,14) and (0,13,26). [Littlewood's corrected proof, full census and multidigit extension](https://github.com/eliottcassidy2000/each-problem/blob/5924cab053385088ddd2290d144e34e1995d98aa/erdos-142/signed-multidigit-carry-gate-and-corrected-square-census.md) supersedes the previous table. Only n=3,7,8 fit in n² among the tested maximal-parent product class. No implication for actual square-error sign. 
+
+## New finite-period consequence of the signed extension
+
+For a fixed periodic schedule of r nonempty 3AP-free base-M digit alphabets, all finite prefixes of the infinite schedule are AP-free iff there is no nonzero carry excursion of length at most 2r+1 starting at any of the r phases. Proof: a return from carry 0 to carry 0 can be taken with no interior 0. Interior states are (phase mod r, carry ±1), at most 2r possibilities. A shortest offending excursion cannot repeat one such state, since the intervening cycle can be removed without changing subsequent labels. Starting phase is embedded in a prefix by preceding zero defects, choosing all-same digits; likewise pad afterwards. Thus at most 2r+1 transitions suffice. In particular repeated identical alphabet needs only a 3-digit check, independent of depth; for r alternating alphabets 2r+1 suffices. This is about periodic physical digit banks only, not r₃(N) or optimizing its density. It retains signed seam states at every scale rather than the invalid symmetric test.
+
+---
+
+## Superseded original note (historical record; incorrect gate and census below)
+
 # Erdős 142: exact signed-defect gate for square product constructions
 
 Littlewood asks whether actual extrema force the sign of the signed square error E₂(n). The first geometric obstruction is that one cannot even assume a carry-free square product of two maximizing sets with the ordinary base n. This is a checked partial result, not a sign estimate for E₂.

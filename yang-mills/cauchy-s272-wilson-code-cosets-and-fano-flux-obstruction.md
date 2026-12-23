@@ -62,7 +62,7 @@ for(let r=1;r<=4;r++){
 }
 ~~~
 
-All 32, 128 and 32768? More precisely the face assignment counts are 2,8,128,32768 (r=1,2,3,4), all syndrome expectations independently checked against direct link Gibbs weights. The exact theorem applies beyond these finite tests.
+The exact face-assignment counts are 2,8,128,32768 (r=1,2,3,4), all syndrome expectations independently checked against direct link Gibbs weights. The exact theorem applies beyond these finite tests.
 
 ## Dictionary
 

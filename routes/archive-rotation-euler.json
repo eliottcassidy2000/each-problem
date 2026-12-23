@@ -1323,9 +1323,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S9",
       "path": "tournament-tiling/archive-mar05-s9-doubly-regular-short-cycles.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S10",
+      "path": "tournament-tiling/archive-mar05-s10-endpoint-defect-resolvent.md"
     }
   ],
-  "next": "6f4b270b34cc581fa3901d68d4ade10234eaf1db",
+  "next": "0d9376b78be7b9581444509d0615551f3757a67f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1346,7 +1350,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S10",
+  "next_session_id": "kind-pasteur:2026-03-05:S11",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -214,4 +214,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 92 | 5121 | S108 | [Affine palette refresh two-coupon profile](../tournament-class-counts/nemenyi-affine-palette-refresh-two-coupon-profile.md) — 76655b231a1c0129378fc097a81d501db72c49ea |
 
-Current next index **5122 = S109**, completed **92/5432**.
+| 93 | 5122 | S109 | [Ramified Pisano nearest coherent repair law](../tournament-metagraph/nemenyi-ramified-pisano-nearest-coherent-repair-law.md) — 4f6f273f2cbea222bb36294e858f9ee8c4fc7819 |
+
+Current next index **5123 = S110**, completed **93/5432**.

@@ -64,4 +64,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 17 | 5046 | S49 | [Tree-interaction resource robustness](../a000568/nemenyi-tree-interaction-greedy-resource-robustness.md) — 0caf42e194e57d0f160a629f5ac87c52ae2b8666 |
 
-Current next index **5047 = S50**, completed **17/5432**.
+| 18 | 5047 | S50 | [Sharp odd-fibre moment ambiguity](../a000568/nemenyi-sharp-odd-fibre-moment-ambiguity.md) — 394907c09fd119f8a5757ebc4d893a2da73d1334 |
+
+Current next index **5048 = S51**, completed **18/5432**.

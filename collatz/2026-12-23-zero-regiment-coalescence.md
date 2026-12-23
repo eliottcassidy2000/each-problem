@@ -1,0 +1,3 @@
+# Collatz
+
+[Public coalescence and height budget](https://github.com/eliottcassidy2000/math/commit/e52a39e22fc0cb899b170f3d4adee526dc9f9e33) certifies actual smaller-root joins with exact finite cylinder densities; [public odd-table alias and repair](https://github.com/eliottcassidy2000/math/commit/e07459698fdf89f2233f57684ad0ed7fa2d5e856) identifies the local observation limit. Universal classical descent still open.

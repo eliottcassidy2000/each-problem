@@ -25,7 +25,7 @@ Explicit disjoint witnesses, by k:
 - 4: {0,5,6,7,13,14} vs {1,2,8,9,10,15}.
 - 5: {0,5,6,16,17,22} vs {1,2,10,12,20,21}.
 
-The lower bounds were exhausted over subsets for k≤4, and independently by signed meet-in-the-middle for k=5 through width 22. Testing width M_k−1 excludes all smaller widths by zero padding. The code below gives a uniform finite proof check; the largest half has 3^11=177147 assignments. All sums are exact integers well within IEEE safe range in these tests.
+The lower bounds were exhausted over subsets for k≤4, and independently by signed meet-in-the-middle for k=5 through width 22. Testing width M_k−1 excludes all smaller widths by zero padding. The code below gives a uniform finite proof check; the largest half in the exclusion tests has 3^11=177147 assignments (the width-23 witness test scans up to 3^12). All sums are exact integers well within IEEE safe range in these tests.
 
 ```js
 const cases=[[0,2],[1,4],[2,7],[3,12],[4,16],[5,23]];

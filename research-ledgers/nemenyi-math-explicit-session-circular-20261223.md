@@ -336,4 +336,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 153 | 5182 | S166 | [Quantitative shared-root diamond stability](../hadwiger-nelson/s166-quantitative-shared-root-diamond-stability.md) — 17527a262f3db22260d0c49633e19878af5e877e |
 
-Current next index **5183 = S167**, completed **153/5432**.
+| 154 | 5183 | S167 | [Optimal cubic norm root bound](../tournament-spectrum/s167-optimal-cubic-norm-root-bound.md) — 36dd755c1b57d921ccdfa6ded038f66d92ec392d |
+
+Current next index **5184 = S168**, completed **154/5432**.

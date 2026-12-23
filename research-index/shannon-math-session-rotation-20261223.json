@@ -174,10 +174,18 @@
       "output": "tournament-switching/shannon-s115-all-dihedral-sylow-even-masses.md",
       "commit": "47cc256bb1bff482829ae14815503f757f234ff3",
       "proof": "complete all-dihedral Sylow even-order mass and centralizer weights; 52,512 direct matrix checks"
+    },
+    {
+      "index": 5127,
+      "raw_index": 5132,
+      "id": "S116",
+      "output": "cayley-dickson/shannon-s116-sedenion-finite-field-singular-mass.md",
+      "commit": "4635b63baca0949cc70cc9e3176bccd6047c044c",
+      "proof": "exact finite-field singular population and off-norm nullity2/4 strata; 8115 direct ranks and all ternary Gram pairs"
     }
   ],
-  "next_index": 5127,
-  "next_id": "S116",
+  "next_index": 5128,
+  "next_id": "S117",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -206,6 +214,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5132,
+  "raw_next_index": 5133,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

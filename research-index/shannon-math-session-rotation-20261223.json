@@ -1,0 +1,11 @@
+{
+  "definition": "Identifiable session records from Hardy's pinned full-tree manifest; independently randomized Shannon lap. Expanding historical provenance records from 07-reflections and other session sources is a separate inventory-reconciliation obligation, not silently counted here.",
+  "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
+  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+  "start_index": 109,
+  "start_id": "numbered-095",
+  "total": 367,
+  "chronological_sort": "date then source session order then ID as in pinned manifest",
+  "completed": [],
+  "next_index": 109
+}

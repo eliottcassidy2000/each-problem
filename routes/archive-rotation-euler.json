@@ -731,9 +731,13 @@
     {
       "session": "opus:2026-11-09:S89",
       "path": "digraph-hamilton-spectrum/archive-20261109-s89-multitile-contrast.md"
+    },
+    {
+      "session": 229,
+      "path": "chan-pak/archive-s229-graft-factor-normalization.md"
     }
   ],
-  "next": "00-navigation/S229.md|05-knowledge/results/session229_combined_constructions_20261109",
+  "next": "00-navigation/S230.md|05-knowledge/results/session230_creator_grammar_20261109",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -754,7 +758,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S229",
+  "next_session_id": "S230",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

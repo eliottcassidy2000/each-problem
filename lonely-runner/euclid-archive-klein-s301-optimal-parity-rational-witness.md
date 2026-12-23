@@ -27,7 +27,7 @@ For m=7 (the archive's literal LonelySpeed 14), the certificate uses just:
 13 b > 7 E,   6 b > 7 o,   b < 7 e,    b odd,
 t=(b+1)/(2b).
 ```
-A proof assistant can check each inequality by integer multiplication and the same fractional reduction that the source's lonely_of_reduce uses. For example e=14,E=91,o=77 gives A=539/6, b*=91 (indeed 91<98), t=46/91. No search over real δ is needed.
+A proof assistant can check each inequality by integer multiplication and the same fractional reduction that the source's lonely_of_reduce uses. For example e=14,E=92,o=77 gives A=539/6, b*=91 (indeed 91<98), t=46/91. No search over real δ is needed.
 
 The all-m theorem was replayed with exact integer comparisons for 2,517,200 tuples m=2..15, e even≤30, admissible even E and odd o. Every selected b passed the strict tests and me−1 bound (minimality itself follows from the proof, not the finite survey).
 

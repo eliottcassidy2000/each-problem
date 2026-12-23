@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2295,
-  "next_id": "mac-mini:2026-06-22:S40",
+  "next_index": 2296,
+  "next_id": "mac-mini:2026-06-22:S41",
   "completed": [
     {
       "index": 2283,
@@ -163,6 +163,20 @@
         "0fba1b0e4fefabd3651307b3df8dcfd7f8251a42",
         "4543212ef50f4448926e19b76666cdbdd16f74e3",
         "f8930762eca0952ea134354a84d640d8ed7069c0"
+      ]
+    },
+    {
+      "index": 2295,
+      "id": "mac-mini:2026-06-22:S40",
+      "source": "486752bee3f21d545f90c9244ae590fd58f577c3",
+      "research_source": "f22284c4100fe9f9a23169122e588acf11ce5143",
+      "output": "tournaments/erdos-named-02295-s40-permutohedron-johnson-shadow-memory.md",
+      "commit": "db87d7303169be53b98f3d0fc830b61a058cef22",
+      "proof": "exact Johnson shadow and minimal Markov refinement; parity spectral law",
+      "support": [
+        "8564be2fd700df43f232817a6cb1982f46dde66b",
+        "a12e912f76545eccdc4491616cfa22f443c15d47",
+        "e0120604a00e8cf85b4f680369685d0d0e9a0592"
       ]
     }
   ],

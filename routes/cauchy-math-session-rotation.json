@@ -506,11 +506,15 @@
     {
       "id": "S247",
       "commit": "6290666dd0babce115331f8271721819155bdc1b"
+    },
+    {
+      "id": "S248",
+      "commit": "ec3961c024c207b7bcedc63963b678f71e7c1ac1"
     }
   ],
-  "next_id": "S248",
-  "next_index": 5297,
-  "coverage_note": "119/5413 completed sequentially from S163; S247 verified; next S248.",
+  "next_id": "S249",
+  "next_index": 5298,
+  "coverage_note": "120/5413 completed sequentially from S163; S248 verified; next S249.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -533,5 +537,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S248.md|05-knowledge/results/session248_recursive_symmetry_20261110"
+  "next_source": "00-navigation/S249.md"
 }

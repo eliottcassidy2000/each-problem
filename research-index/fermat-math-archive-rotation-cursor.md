@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **72/7425**. Next expanded **6008**, base 1306 chanpak_target_passports_20261117. Wrap at 7424→0 until 5936.
+Completed **73/7425**. Next expanded **6009**, base 1307 chanpak_wheel_square_selector_20261117. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -78,3 +78,4 @@ Completed **72/7425**. Next expanded **6008**, base 1306 chanpak_target_passport
 | 6005 | 1303 | chanpak_selection_retrospective_20261117 | [Near-sink presentation density and phase law](https://github.com/eliottcassidy2000/each-problem/commit/b68a94256ee92d472c775f90d56352ea02af27f7) |
 | 6006 | 1304 | chanpak_signed_height_20261117 | [Certified narrow changing-line exponent bracket](https://github.com/eliottcassidy2000/each-problem/commit/f0bf20cb32373c8d94520949a65069ce113a3525) |
 | 6007 | 1305 | chanpak_staggered_square_20261117 | [Complete exact 0/1/2 staggered phase law](https://github.com/eliottcassidy2000/each-problem/commit/b88efaa9791a57dbf8a97c9cb3070cae6ae00c9e) |
+| 6008 | 1306 | chanpak_target_passports_20261117 | [Exact mixed prefix stationary law](https://github.com/eliottcassidy2000/each-problem/commit/90698f7e53857d8be7d881c00e1d416713fba17b) |

@@ -1627,9 +1627,13 @@
     {
       "session": "opus:2026-03-06:S29",
       "path": "tournament-tiling/archive-mar06-opus-s29-six-edge-local-cover-law.md"
+    },
+    {
+      "session": "opus:2026-03-06:S30",
+      "path": "tournament-tiling/archive-mar06-opus-s30-master-polynomial-by-cycle-contraction.md"
     }
   ],
-  "next": "cfe21cea5c3659e904d7d59753e550aa94f47f46",
+  "next": "b23ed2620442d67661a1754d555d942e3530ebe3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1650,7 +1654,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S30",
+  "next_session_id": "kind-pasteur:2026-03-07:S26",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

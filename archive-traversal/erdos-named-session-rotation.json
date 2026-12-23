@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2338,
-  "next_id": "codex:2026-06-24:S152",
+  "next_index": 2339,
+  "next_id": "codex:2026-06-24:S154",
   "completed": [
     {
       "index": 2283,
@@ -741,6 +741,19 @@
         "e1556ebfb192c77ab3afb42092093956af01e1e6",
         "e054f0993dc0bfd4a8e975c3c0450526743134f1",
         "4478de5357edbe55c44fb852eb561a699de5099f"
+      ]
+    },
+    {
+      "index": 2338,
+      "id": "codex:2026-06-24:S152",
+      "source": "b01470eed6a7747a956bc5daa12dd800b3fc90de",
+      "output": "lonely-runner/erdos-named-02338-s152-six-apex-parity-lift-closure.md",
+      "commit": "d53a582dec006e7ecf382b507201fcfc230c8690",
+      "proof": "unconditional six-apex lift subclasses; sharp 4/63 heavy overlap; 18 forbidden displacement profiles",
+      "support": [
+        "f8a9eeb7423bda62fc7998cbd5de71fda9083370",
+        "b583119eb32079aac6421468fe39adf1ab65b655",
+        "9203491ef1f7496cf16c8d3bf87738b709e43611"
       ]
     }
   ],

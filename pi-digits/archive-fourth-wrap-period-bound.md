@@ -8,4 +8,4 @@ Let f be a p-primary tape with minimal period p^t≥p whose values lie in the ar
 
     t ≤ ceil((4+floor((d−4)/(p−1)))/3)−1,  p≥5.
 
-For example at d=16 and p=5 this gives t≤2, rather than the cubic-wrap t≤3. The bound need not be sharp. The argument is an extra finite-search restriction for small-arc additive polynomial tapes, not a decimal digit theorem for π. It connects the top-digit fibre obstruction and the named-coordinate wrap, and leaves primes 2 and 3 to their distinct torsion calculations.
+For example at d=23 and p=5 this gives t≤2, rather than the cubic-wrap t≤3. The bound need not be sharp. The argument is an extra finite-search restriction for small-arc additive polynomial tapes, not a decimal digit theorem for π. It connects the top-digit fibre obstruction and the named-coordinate wrap, and leaves primes 2 and 3 to their distinct torsion calculations.

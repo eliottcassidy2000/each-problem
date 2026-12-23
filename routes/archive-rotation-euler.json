@@ -855,9 +855,13 @@
     {
       "session": "opus:2026-11-11:S93",
       "path": "chan-pak/archive-20261111-s93-cyclic-autocorrelation-test.md"
+    },
+    {
+      "session": "opus:2026-11-11:S94",
+      "path": "chan-pak/archive-20261111-s94-strong-two-port-monge.md"
     }
   ],
-  "next": "adb804e215dab463c3f34c286984b387251832af",
+  "next": "00-navigation/S251.md|05-knowledge/results/session251_creative_completion_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -878,7 +882,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-11:S94",
+  "next_session_id": "S251",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

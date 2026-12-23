@@ -240,4 +240,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 105 | 5134 | opus Oct31 S69 | [Nice pair parity seam tariff](../square-sum/nemenyi-nice-pair-parity-seam-tariff.md) — 6b380174d18c1a240a1f70fcf39af1434d10115a |
 
-Current next index **5135 = opus Oct31 S70**, completed **105/5432**.
+| 106 | 5135 | opus Oct31 S70 | [Exact FRACTRAN selector period and digit radius](../fractran/nemenyi-exact-selector-period-digit-radius.md) — db5e889e7c9da0a6132143fee8f9cb17d41968dd |
+
+Current next index **5136 = opus Oct31 S71**, completed **106/5432**.

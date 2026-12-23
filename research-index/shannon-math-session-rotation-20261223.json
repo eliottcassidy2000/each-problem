@@ -20,10 +20,17 @@
       "output": "birch-swinnerton-dyer/shannon-s096-tournament-copy-join-primary-smith-law.md",
       "commit": "0343a623340e126d1741491feecb4d9bb2456494",
       "proof": "primary Smith law, 7500 modular audits"
+    },
+    {
+      "index": 3975,
+      "id": "S97",
+      "output": "birch-swinnerton-dyer/shannon-s097-cyclic-kernel-affine-symmetry-strata.md",
+      "commit": "cb73fa313f880ccb23dc32073006a122cfeedf35",
+      "proof": "all odd multiplier stabilizers, exact orbit strata, 47 enumeration checks"
     }
   ],
-  "next_index": 3975,
-  "next_id": "S97",
+  "next_index": 3976,
+  "next_id": "S98",
   "previous_manifest": {
     "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
     "total": 367,

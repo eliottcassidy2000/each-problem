@@ -723,9 +723,13 @@
     {
       "session": "opus:2026-11-09:S87",
       "path": "chan-pak/archive-20261109-s87-ternary-irreducible-factor-length.md"
+    },
+    {
+      "session": "opus:2026-11-09:S88",
+      "path": "tournament-tiling/archive-20261109-s88-tight-junction-law.md"
     }
   ],
-  "next": "2719ece851ee3d89a3f018b43d7b43ba1fe5a578",
+  "next": "d0c7de620432bde951783b0ab861adb789463ad2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -746,7 +750,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-11-09:S88",
+  "next_session_id": "opus:2026-11-09:S89",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

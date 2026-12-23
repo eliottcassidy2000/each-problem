@@ -1,7 +1,7 @@
 {
   "source_repository": "eliottcassidy2000/math",
   "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "scope": "The reconciled 4,279-record named-session inventory; earlier manifests remain provenance and are not counted again.",
+  "scope": "5,413 identifiable archived session records, not a claim of complete historical coverage; earlier manifests remain provenance and are not counted again.",
   "start_ordinal": 91,
   "start_session": 173,
   "order": [
@@ -483,27 +483,40 @@
     {
       "session": "opus:2026-11-04:S76",
       "path": "chan-pak/archive-20261104-unit-port-multiplier.md"
+    },
+    {
+      "session": "opus:2026-11-04:S77",
+      "path": "chan-pak/archive-20261104-c2-digit-gap-cover.md"
     }
   ],
-  "next": "2e9be226073dbaf5fde694d19367399feeb38e05",
+  "next": "9ba189fcca7cde461c18ce5d0bed965cb37d6da9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
     "eliottcassidy2000/translations"
   ],
   "session_manifest": {
+    "path": "research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
+    "commit": "6c686aa7249418d685356f94ec9855da92417b0b",
+    "distinct_records": 5413,
+    "anchor": "S173",
+    "anchor_raw_index": 5193,
+    "excluded_ids": [
+      "SYSTEM:2026-03-05:S1",
+      "kind-pasteur:2026-06-21:s26-wf8",
+      "kind-pasteur:2026-06-22:s30",
+      "kind-pasteur:2026-06-22:s31b",
+      "kind-pasteur:2026-06-22:s36"
+    ],
+    "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
+  },
+  "next_session_id": "opus:2026-11-04:S78",
+  "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",
     "distinct_records": 4279,
     "anchor": "S173",
     "anchor_zero_based": 4054,
     "rule": "Traverse the pinned TSV cyclically from S173, skipping only receipts already filed for the same ID. Map orbit_spectrum_session_20261103 to dated-orbit_spectrum_session_20261103. Resolve source refs before filing. Legacy order array is prior cohort provenance, not the current queue."
-  },
-  "next_session_id": "opus:2026-11-04:S77",
-  "previous_manifest": {
-    "path": "routes/archive-rotation-hadamard-manifest.json",
-    "commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",
-    "distinct_records": 377,
-    "criterion": "Preserve original random anchor S173; deduplicate identical id/path/heading records and pick the earliest unfiled record in the cyclic chronological order."
   }
 }

@@ -344,4 +344,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 157 | 5186 | S170 | [Sharp nonorientable signed-unit cover capacity](../tournament-metagraph/s170-sharp-nonorientable-signed-unit-cover-capacity.md) — 423427cc783ebb6fbf7bccdb392565dfa18babdc |
 
-Current next index **5187 = S171**, completed **157/5432**.
+| 158 | 5187 | S171 | [Adaptive character Fisher minimax](../tournament-reconstruction/s171-adaptive-character-fisher-minimax.md) — 8d0d01e12d706480590793d3f4ebfc5e0d898544 |
+
+Current next index **5188 = S172**, completed **158/5432**.

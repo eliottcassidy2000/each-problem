@@ -164,4 +164,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 67 | 5096 | S83 | [Square-excess valuation budget refinement](../aliquot/nemenyi-square-excess-valuation-budget-refinement.md) — 3298629fc5158a8059a20b43386d97fc7fc4cd04 |
 
-Current next index **5097 = S84**, completed **67/5432**.
+| 68 | 5097 | S84 | [FUS one composite promotion exponent read](../aliquot/nemenyi-fus-one-composite-promotion-exponent-read.md) — 987cd57819c43da68c466513916cc5731d9888f2 |
+
+Current next index **5098 = S85**, completed **68/5432**.

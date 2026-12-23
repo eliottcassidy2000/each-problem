@@ -1455,9 +1455,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S18g",
       "path": "tournament-tiling/archive-mar06-s18g-deletion-cover-moment-inversion.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S18h",
+      "path": "tournament-tiling/archive-mar06-s18h-triangle-incidence-variance.md"
     }
   ],
-  "next": "61a2d8f2c59990a7d90871794b4e452c9486c3cf",
+  "next": "8a360020a27c087359965d54e681906d962ec6d9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1478,7 +1482,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S18h",
+  "next_session_id": "kind-pasteur:2026-03-06:S19",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

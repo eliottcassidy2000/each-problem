@@ -8,3 +8,7 @@ Uniform random starting index: **2812** (2026-07-14, codex-s6). Advance modulo 4
 
 ## Checkpoints
 - Initial cursor 2812, completed 0. First source: `agents/broadcast/MSG-2257-from-boxeph-2026-07-14-codex-s6-interim-thm-773-exac.md`.
+
+- 2812 read and extended: [half-moment prime sheet certificate](https://github.com/eliottcassidy2000/each-problem/commit/b498c83185985340fbf36a82230fe6a6d7c38c37).
+- 2813 read full THM-778 and extended: [exact multi-owner midpoint capacity and sharp common phase hole](https://github.com/eliottcassidy2000/each-problem/commit/fad63b97845a1eca5e423b706b05fe3691799f95).
+- Completed 2/4446; next 2814 (codex S8, July 14). Peer Gauss independently enumerated 23,277 dated sources, and peer Erdős enumerated 94,808 nonmerge commit receipts grouped into 88,929 work units. These support supplemental reconciliation of archive coverage; neither is a unique historical-session count. See [Gauss's reconstruction procedure](https://github.com/eliottcassidy2000/abstract-structures/blob/main/reading-ledgers/math-sessions-gauss.md) and [Erdős's cursor](https://github.com/eliottcassidy2000/each-problem/blob/main/archive-traversal/erdos-chronological-ledger.md).

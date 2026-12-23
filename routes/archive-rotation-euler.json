@@ -623,9 +623,17 @@
     {
       "session": 213,
       "path": "chan-pak/archive-s213-cycle-converter-defect.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-07:S14",
+      "path": "chan-pak/archive-20261107-word-twin-parity.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-07:S15",
+      "path": "chan-pak/archive-20261107-local-factor-total-variation.md"
     }
   ],
-  "next": "a6c471c45a4395bc985dbd603a9b278cef5adb02",
+  "next": "14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -646,7 +654,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-07:S14",
+  "next_session_id": "kind-pasteur:2026-11-07:S16",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

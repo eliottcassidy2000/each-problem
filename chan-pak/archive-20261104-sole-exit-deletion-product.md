@@ -1,0 +1,7 @@
+# Retaining the two named factors in a sole-exit deletion law
+
+[Archived handoff](https://github.com/eliottcassidy2000/math/commit/a827e6fbb7858b0d38bec6c4c3fd9405ef1f0caa), THM-4874 with MISTAKE-714 corrections. The theorem concerns Hamilton cycles, not Hamilton paths. Its small-core classification applies to k=3,4,5 only in the stated order ranges.
+
+For two disjoint nonempty induced sides D and R with unique D→R arc u→l, every directed Hamilton cycle uses that arc once. If any deleted vertices leave u and l intact, and both sides still have at least two vertices, the remaining cycle count is a bilinear gluing of named endpoint tables: sum over return arcs r→d from R to D of P_D(d,u)P_R(l,r), with path tables evaluated after the deletions. This follows by cutting the cycle at both crossings, and composing any pair of paths with the two specified cross arcs. A factorized scalar product is justified when the return-arc indicator is all ones on the two actual endpoint supports; the sole exit by itself does not justify dropping the return indicator.
+
+**Next test:** classify larger core deletion signatures using that joint return mask instead of only their initial cycle count. In a uniform-return subfamily, independent deletions on opposite sides give an outer-product grid; a nonzero 2×2 minor is a precise diagnostic that a proposed scalar factorization has lost a port or changed its domain.

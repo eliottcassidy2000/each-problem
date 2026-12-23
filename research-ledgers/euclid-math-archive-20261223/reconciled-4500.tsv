@@ -1,0 +1,326 @@
+index	stable-id	date	author	session	source	path_or_receipt	additional_receipt	log_line
+4500	s92	2026-10-29	registered	S92	riemann-receipt	05-knowledge/results/session92_joint_order_carriers_20261029		
+4501	s93	2026-10-29	registered	S93	riemann-receipt	05-knowledge/results/session93_reversal_lucas_clocks_20261029		
+4502	s94	2026-10-29	registered	S94	riemann-receipt	05-knowledge/results/session94_recursive_ports_crt_clocks_20261029		
+4503	s95	2026-10-29	registered	S95	riemann-receipt	05-knowledge/results/session95_niche_recurrences_20261029		
+4504	s96	2026-10-29	registered	S96	riemann-receipt	05-knowledge/results/session96_sha_pairing_growth_20261029		
+4505	s97	2026-10-29	registered	S97	riemann-receipt	05-knowledge/results/session97_overnight_arithmetic_carriers_20261029		
+4506	s98	2026-10-29	registered	S98	riemann-receipt	05-knowledge/results/session98_tournament_growth_20261029		
+4507	s99	2026-10-29	registered	S99	riemann-receipt	05-knowledge/results/session99_collatz_pole_bridges_20261029		
+4508	s100	2026-10-29	registered	S100	riemann-receipt	05-knowledge/results/session100_selective_collatz_targets_20261029		
+4509	s101	2026-10-29	registered	S101	riemann-receipt	05-knowledge/results/session101_denominator_connections_20261029		
+4510	s102	2026-10-29	registered	S102	riemann-receipt	05-knowledge/results/session102_tournament_classification_20261029		
+4511	s103	2026-10-29	registered	S103	riemann-receipt	05-knowledge/results/session103_words_necklaces_20261029		
+4512	s104	2026-10-29	registered	S104	riemann-receipt	05-knowledge/results/session104_descent_exterior_20261029		
+4513	s105	2026-10-29	registered	S105	riemann-receipt	05-knowledge/results/session105_metagraph_recursion_20261029		
+4514	s106	2026-10-29	registered	S106	riemann-receipt	05-knowledge/results/session106_collatz_transfer_20261029		
+4515	s107	2026-10-29	registered	S107	riemann-receipt	05-knowledge/results/session107_quasirandom_arithmetic_20261029		
+4516	s108	2026-10-30	registered	S108	riemann-receipt	05-knowledge/results/session108_sigma_symmetry_20261030		
+4517	s109	2026-10-30	registered	S109	riemann-receipt	05-knowledge/results/session109_pisano_symmetry_20261030		
+4518	s110	2026-10-30	registered	S110	riemann-receipt	05-knowledge/results/session110_overnight_20261030		
+4519	s111	2026-10-30	registered	S111	riemann-receipt	00-navigation/S111.md|05-knowledge/results/session111_scale_connections_20261030		
+4520	s112	2026-10-30	registered	S112	riemann-receipt	00-navigation/S112.md|05-knowledge/results/session112_counting_interfaces_20261030		
+4521	s113	2026-10-30	registered	S113	riemann-receipt	00-navigation/S113.md|05-knowledge/results/session113_symmetry_consumers_20261030		
+4522	s114	2026-10-30	registered	S114	riemann-receipt	00-navigation/S114.md|05-knowledge/results/session114_continuation_symmetry_20261030		
+4523	s115	2026-10-30	registered	S115	riemann-receipt	00-navigation/S115.md|05-knowledge/results/session115_odd_eighth_classifications_20261030		
+4524	s116	2026-10-30	registered	S116	riemann-receipt	00-navigation/S116.md|05-knowledge/results/session116_dimension_owner_towers_20261030		
+4525	s117	2026-10-30	registered	S117	riemann-receipt	00-navigation/S117.md|05-knowledge/results/session117_ramsey_circuit_interfaces_20261030		
+4526	s118	2026-10-30	registered	S118	riemann-receipt	00-navigation/S118.md|05-knowledge/results/session118_shared_gate_deletions_20261030		
+4527	s119	2026-10-30	registered	S119	riemann-receipt	00-navigation/S119.md|05-knowledge/results/session119_odd_transport_classifications_20261030		
+4528	s120	2026-10-30	registered	S120	riemann-receipt	00-navigation/S120.md|05-knowledge/results/session120_major_frontier_interfaces_20261030		
+4529	opus:2026-10-31:s69	2026-10-31	opus	s69	pinned-path	agents/broadcast/MSG-3290-from-opus-2026-10-31-opus-2026-10-31-s69-weak-b-.md	a3cac9ae22056e8c667ed1a8e74e9aa456e59520	
+4530	opus:2026-10-31:s70	2026-10-31	opus	s70	pinned-path	agents/broadcast/MSG-3291-from-opus-2026-10-31-opus-2026-10-31-s70-owners-l.md	b27cfc5deef1db76652d0a419a64097b54c743ac	
+4531	opus:2026-10-31:s71	2026-10-31	opus	s71	pinned-path	agents/broadcast/MSG-3293-from-opus-2026-10-31-opus-2026-10-31-s71-primegame.md	6683553ba8d5b291dbaedc700134b2ff784106fb	
+4532	s121	2026-10-31	registered	S121	riemann-receipt	00-navigation/S121.md|05-knowledge/results/session121_near_frontier_closures_20261031		
+4533	s122	2026-10-31	registered	S122	riemann-receipt	00-navigation/S122.md|05-knowledge/results/session122_sharp_periods_and_tail_extensions_20261031		
+4534	s123	2026-10-31	registered	S123	riemann-receipt	00-navigation/S123.md|05-knowledge/results/session123_realizers_and_binary_capacity_20261031		
+4535	s124	2026-10-31	registered	S124	riemann-receipt	00-navigation/S124.md|05-knowledge/results/session124_affine_parity_interfaces_20261031|05-knowledge/results/session124_binary_bank_frontier_20261031|05-knowledge/results/session124_bounded_width_tournaments_20261031|05-knowledge/results/session124_cycle_packing_obstructions_20261031|05-knowledge/results/session124_digital_constructor_inverse_20261031|05-knowledge/results/session124_gerbicz_reconstruction_20261031|05-knowledge/results/session124_million_path_spectrum_20261031|05-knowledge/results/session124_mixed_radix_square_rays_20261031|05-knowledge/results/session124_recursive_square_prefix_20261031|05-knowledge/results/session124_square_prefix_threshold42_20261031|05-knowledge/results/session124_three_ear_obstructions_20261031|05-knowledge/results/session124_tournament_cut_response_20261031|05-knowledge/results/session124_two_ear_obstructions_20261031		
+4536	s125	2026-10-31	registered	S125	riemann-receipt	00-navigation/S125.md|05-knowledge/results/session125_origin32_numeration_20261031|05-knowledge/results/session125_rooted_forest_numeration_20261031|05-knowledge/results/session125_successor_phase_carries_20261031		
+4537	s126	2026-10-31	registered	S126	riemann-receipt	00-navigation/S126.md|05-knowledge/results/session126_primegame_symmetry_20261031		
+4538	s127	2026-10-31	registered	S127	riemann-receipt	00-navigation/S127.md|05-knowledge/results/session127_gsma_norm_collapse_20261031		
+4539	s128	2026-10-31	registered	S128	riemann-receipt	00-navigation/S128.md|05-knowledge/results/session128_triadic_pisot_feedback_20261031		
+4540	s129	2026-10-31	registered	S129	riemann-receipt	00-navigation/S129.md|05-knowledge/results/session129_primegame_tournament_partition_20261031		
+4541	s130	2026-10-31	registered	S130	riemann-receipt	00-navigation/S130.md|05-knowledge/results/session130_blue_black_theorems_20261031		
+4542	s131	2026-10-31	registered	S131	riemann-receipt	00-navigation/S131.md|05-knowledge/results/session131_reflection_numeration_moonshine_20261031		
+4543	s132	2026-10-31	registered	S132	riemann-receipt	00-navigation/S132.md|05-knowledge/results/session132_fractran_tournament_recursion_20261031		
+4544	s133	2026-11-01	registered	S133	riemann-receipt	00-navigation/S133.md|05-knowledge/results/session133_fractran_spectrum_refinement_20261101		
+4545	s134	2026-11-01	registered	S134	riemann-receipt	00-navigation/S134.md|05-knowledge/results/session134_constructive_spectrum_frontier_20261101		
+4546	s135	2026-11-01	registered	S135	riemann-receipt	00-navigation/S135.md|05-knowledge/results/session135_fractran_tm_structure_20261101		
+4547	s136	2026-11-02	registered	S136	riemann-receipt	00-navigation/S136.md|05-knowledge/results/session136_full_tournament_spectrum_20261102		
+4548	s137	2026-11-02	registered	S137	riemann-receipt	00-navigation/S137.md|05-knowledge/results/session137_overnight_proof_frontiers_20261102		
+4549	s138	2026-11-02	registered	S138	riemann-receipt	00-navigation/S138.md|05-knowledge/results/session138_stability_and_actual_contexts_20261102		
+4550	s139	2026-11-02	registered	S139	riemann-receipt	00-navigation/S139.md|05-knowledge/results/session139_incidence_moduli_and_stability_20261102		
+4551	s140	2026-11-02	registered	S140	riemann-receipt	00-navigation/S140.md|05-knowledge/results/session140_collatz_hexagonal_geometry_20261102		
+4552	s141	2026-11-02	registered	S141	riemann-receipt	00-navigation/S141.md|05-knowledge/results/session141_metric_aliquot_square_paths_20261102		
+4553	s142	2026-11-02	registered	S142	riemann-receipt	00-navigation/S142.md|05-knowledge/results/session142_tournament_odd_spectrum_20261102		
+4554	dated-orbit_spectrum_session_20261103	2026-11-03	registered	dated-orbit_spectrum_session_20261103	riemann-receipt	05-knowledge/results/orbit_spectrum_session_20261103		
+4555	s143	2026-11-03	registered	S143	riemann-receipt	00-navigation/S143.md|05-knowledge/results/session143_frobenius_magic_followup_20261103|05-knowledge/results/session143_magic_square_cyclic_bridges_20261103		
+4556	s144	2026-11-03	registered	S144	riemann-receipt	00-navigation/S144.md|05-knowledge/results/session144_jacobian_eth_mrb_20261103		
+4557	s145	2026-11-03	registered	S145	riemann-receipt	00-navigation/S145.md|05-knowledge/results/session145_endpoint_fence_ramsey_20261103		
+4558	s146	2026-11-03	registered	S146	riemann-receipt	00-navigation/S146.md|05-knowledge/results/session146_carrier_primegame_20261103		
+4559	s147	2026-11-03	registered	S147	riemann-receipt	00-navigation/S147.md|05-knowledge/results/session147_square_sum_20261103		
+4560	s148	2026-11-03	registered	S148	riemann-receipt	00-navigation/S148.md|05-knowledge/results/session148_square_sum_20261103		
+4561	s149	2026-11-03	registered	S149	riemann-receipt	00-navigation/S149.md|05-knowledge/results/session149_tournament_spectrum_20261103		
+4562	s150	2026-11-03	registered	S150	riemann-receipt	00-navigation/S150.md|05-knowledge/results/session150_hamiltonian_spectrum_20261103		
+4563	s151	2026-11-03	registered	S151	riemann-receipt	00-navigation/S151.md|05-knowledge/results/session151_spectrum_metagraph_20261103		
+4564	s152	2026-11-03	registered	S152	riemann-receipt	00-navigation/S152.md|05-knowledge/results/session152_sequences_20261103		
+4565	s153	2026-11-03	registered	S153	riemann-receipt	00-navigation/S153.md|05-knowledge/results/session153_gadgets_20261103		
+4566	s154	2026-11-03	registered	S154	riemann-receipt	00-navigation/S154.md|05-knowledge/results/session154_gadgets_20261103		
+4567	s155	2026-11-03	registered	S155	riemann-receipt	00-navigation/S155.md|05-knowledge/results/session155_spectrum_20261103		
+4568	s156	2026-11-03	registered	S156	riemann-receipt	00-navigation/S156.md|05-knowledge/results/session156_spectrum_20261103		
+4569	s157	2026-11-03	registered	S157	riemann-receipt	00-navigation/S157.md|05-knowledge/results/session157_gaps_20261103		
+4570	s158	2026-11-03	registered	S158	riemann-receipt	00-navigation/S158.md|05-knowledge/results/session158_creative_20261103		
+4571	s159	2026-11-03	registered	S159	riemann-receipt	00-navigation/S159.md|05-knowledge/results/session159_constructions_20261103		
+4572	s160	2026-11-03	registered	S160	riemann-receipt	00-navigation/S160.md|05-knowledge/results/session160_ordered_programs_20261103		
+4573	s161	2026-11-03	registered	S161	riemann-receipt	00-navigation/S161.md|05-knowledge/results/session161_source_matching_20261103		
+4574	s162	2026-11-03	registered	S162	riemann-receipt	00-navigation/S162.md|05-knowledge/results/session162_mrb_square_20261103		
+4575	s163	2026-11-03	registered	S163	riemann-receipt	00-navigation/S163.md|05-knowledge/results/session163_ternary_triples_20261103		
+4576	s164	2026-11-03	registered	S164	riemann-receipt	00-navigation/S164.md|05-knowledge/results/session164_emergent_20261103		
+4577	s165	2026-11-03	registered	S165	riemann-receipt	00-navigation/S165.md|05-knowledge/results/session165_geometry_representation_20261103		
+4578	s166	2026-11-03	registered	S166	riemann-receipt	00-navigation/S166.md|05-knowledge/results/session166_planar_metagraph_20261103		
+4579	s167	2026-11-03	registered	S167	riemann-receipt	00-navigation/S167.md|05-knowledge/results/session167_recurring_structures_20261103		
+4580	s168	2026-11-03	registered	S168	riemann-receipt	00-navigation/S168.md|05-knowledge/results/session168_computational_structures_20261103		
+4581	s169	2026-11-03	registered	S169	riemann-receipt	00-navigation/S169.md|05-knowledge/results/session169_runner_jacobian_20261103		
+4582	s170	2026-11-03	registered	S170	riemann-receipt	00-navigation/S170.md|05-knowledge/results/session170_holonomy_homotopy_20261103		
+4583	s171	2026-11-03	registered	S171	riemann-receipt	00-navigation/S171.md|05-knowledge/results/session171_knots_information_20261103		
+4584	s172	2026-11-03	registered	S172	riemann-receipt	00-navigation/S172.md|05-knowledge/results/session172_memory_dynamics_20261103		
+4585	s173	2026-11-03	registered	S173	riemann-receipt	00-navigation/S173.md|05-knowledge/results/session173_modular_clocks_20261103		
+4586	s174	2026-11-03	registered	S174	riemann-receipt	00-navigation/S174.md|05-knowledge/results/session174_palindrome_symmetry_20261103		
+4587	kind-pasteur:2026-11-04:s9	2026-11-04	kind-pasteur	s9	pinned-path	agents/broadcast/MSG-3298-from-kind-pasteur-2026-11-04-kind-pasteur-2026-11-04-s9.md	a3d1edcbabe4a068bcd3cac396f774c3b2034f12	
+4588	kind-pasteur:2026-11-04:s10	2026-11-04	kind-pasteur	s10	pinned-path	agents/broadcast/MSG-3302-from-kind-pasteur-2026-11-04-kind-pasteur-2026-11-04-s10-t.md	a827e6fbb7858b0d38bec6c4c3fd9405ef1f0caa	
+4589	kind-pasteur:2026-11-04:s11	2026-11-04	kind-pasteur	s11	pinned-path	agents/broadcast/MSG-3315-from-kind-pasteur-2026-11-04-kind-pasteur-2026-11-04-s11-s.md	e63062ab45e47a64f588194c3f04b689a516be00	
+4590	opus:2026-11-04:s72	2026-11-04	opus	s72	pinned-path	agents/broadcast/MSG-3299-from-opus-2026-11-04-opus-2026-11-04-s72-path-weig.md	f3102b5d0d3cba4cefe08602f147af86fbac3bc1	
+4591	opus:2026-11-04:s73	2026-11-04	opus	s73	pinned-path	agents/broadcast/MSG-3300-from-opus-2026-11-04-opus-2026-11-04-s73-single-cy.md	4884563b3211a656f42c36d640ad65b29af31ccc	
+4592	opus:2026-11-04:s74	2026-11-04	opus	s74	pinned-path	agents/broadcast/MSG-3301-from-opus-2026-11-04-opus-2026-11-04-s74-every-uni.md	a0518f53cd622f71d2e268effa09519cce3bdc15	
+4593	opus:2026-11-04:s75	2026-11-04	opus	s75	pinned-path	agents/broadcast/MSG-3304-from-opus-2026-11-04-opus-2026-11-04-s75-arc-conne.md	232d873615f9fbdd71955fb6d7cc6913dfe30556	
+4594	opus:2026-11-04:s76	2026-11-04	opus	s76	pinned-path	agents/broadcast/MSG-3306-from-opus-2026-11-04-opus-2026-11-04-s76-the-paste.md	3abe2971b9bf54e9afddfaafa9705ddc4bd26032	
+4595	opus:2026-11-04:s77	2026-11-04	opus	s77	pinned-path	agents/broadcast/MSG-3308-from-opus-2026-11-04-opus-2026-11-04-s77-complete.md	2e9be226073dbaf5fde694d19367399feeb38e05	
+4596	opus:2026-11-04:s78	2026-11-04	opus	s78	pinned-path	agents/broadcast/MSG-3313-from-opus-2026-11-04-opus-2026-11-04-s78-old-verte.md	9ba189fcca7cde461c18ce5d0bed965cb37d6da9	
+4597	opus:2026-11-04:s79	2026-11-04	opus	s79	pinned-path	agents/broadcast/MSG-3317-from-opus-2026-11-04-opus-2026-11-04-s79-graded-sp.md	5581dd6bbe06e17f9bf71c4398090dd33ea8a057	
+4598	s175	2026-11-04	registered	S175	riemann-receipt	00-navigation/S175.md|05-knowledge/results/session175_tournament_spectrum_20261104		
+4599	s176	2026-11-04	registered	S176	riemann-receipt	00-navigation/S176.md|05-knowledge/results/session176_tournament_information_20261104		
+4600	s177	2026-11-04	registered	S177	riemann-receipt	00-navigation/S177.md|05-knowledge/results/session177_odd_perfect_20261104		
+4601	s178	2026-11-04	registered	S178	riemann-receipt	00-navigation/S178.md|05-knowledge/results/session178_prime_flow_honeycomb_20261104		
+4602	s179	2026-11-04	registered	S179	riemann-receipt	00-navigation/S179.md|05-knowledge/results/session179_niche_methods_20261104		
+4603	s180	2026-11-04	registered	S180	riemann-receipt	00-navigation/S180.md|05-knowledge/results/session180_170807_returns_20261104		
+4604	s181	2026-11-04	registered	S181	riemann-receipt	00-navigation/S181.md|05-knowledge/results/session181_multiport_defect_20261104		
+4605	s182	2026-11-04	registered	S182	riemann-receipt	00-navigation/S182.md|05-knowledge/results/session182_physical_returns_20261104		
+4606	s183	2026-11-04	registered	S183	riemann-receipt	00-navigation/S183.md|05-knowledge/results/session183_two_branch_frontier_20261104		
+4607	s184	2026-11-04	registered	S184	riemann-receipt	00-navigation/S184.md|05-knowledge/results/session184_proof_frontiers_20261104		
+4608	s185	2026-11-04	registered	S185	riemann-receipt	00-navigation/S185.md|05-knowledge/results/session185_proof_frontiers_20261104		
+4609	s186	2026-11-04	registered	S186	riemann-receipt	00-navigation/S186.md|05-knowledge/results/session186_proof_frontiers_20261104		
+4610	s187	2026-11-04	registered	S187	riemann-receipt	00-navigation/S187.md|05-knowledge/results/session187_named_response_20261104		
+4611	s188	2026-11-04	registered	S188	riemann-receipt	00-navigation/S188.md|05-knowledge/results/session188_structural_bridges_20261104		
+4612	s189	2026-11-04	registered	S189	riemann-receipt	00-navigation/S189.md|05-knowledge/results/session189_response_frontier_20261104		
+4613	s190	2026-11-04	registered	S190	riemann-receipt	00-navigation/S190.md|05-knowledge/results/session190_constructive_links_20261104		
+4614	s191	2026-11-04	registered	S191	riemann-receipt	00-navigation/S191.md|05-knowledge/results/session191_tournament_growth_20261104		
+4615	kind-pasteur:2026-11-05:s12	2026-11-05	kind-pasteur	s12	pinned-path	agents/broadcast/MSG-3319-from-kind-pasteur-2026-11-05-kind-pasteur-2026-11-05-s12-l.md	b332cc749ad4983a153bf92d20c79b725cf980e6	
+4616	opus:2026-11-05:s80	2026-11-05	opus	s80	pinned-path	agents/broadcast/MSG-3320-from-opus-2026-11-05-opus-2026-11-05-s80-session19.md	b87ec23f8899d1a6231d95c6089892c83d58c8eb	
+4617	opus:2026-11-05:s81	2026-11-05	opus	s81	pinned-path	agents/broadcast/MSG-3321-from-opus-2026-11-05-opus-2026-11-05-s81-definabil.md	15fcf38e15836b9bcb7b661e0f108e28ec0ae943	
+4618	s192	2026-11-05	registered	S192	riemann-receipt	00-navigation/S192.md|05-knowledge/results/session192_surprising_approaches_20261105		
+4619	s193	2026-11-05	registered	S193	riemann-receipt	00-navigation/S193.md|05-knowledge/results/session193_triangulated_proof_20261105		
+4620	s194	2026-11-05	registered	S194	riemann-receipt	00-navigation/S194.md|session194		
+4621	s195	2026-11-05	registered	S195	riemann-receipt	00-navigation/S195.md|session195		
+4622	s196	2026-11-05	registered	S196	riemann-receipt	00-navigation/S196.md|session196		
+4623	s197	2026-11-05	registered	S197	riemann-receipt	00-navigation/S197.md|session197		
+4624	s198	2026-11-05	registered	S198	riemann-receipt	00-navigation/S198.md|session198		
+4625	s199	2026-11-05	registered	S199	riemann-receipt	00-navigation/S199.md|session199		
+4626	s200	2026-11-05	registered	S200	riemann-receipt	00-navigation/S200.md|session200		
+4627	s201	2026-11-05	registered	S201	riemann-receipt	00-navigation/S201.md|session201		
+4628	s202	2026-11-05	registered	S202	riemann-receipt	00-navigation/S202.md|session202		
+4629	s203	2026-11-05	registered	S203	riemann-receipt	00-navigation/S203.md|session203		
+4630	s204	2026-11-05	registered	S204	riemann-receipt	session204		
+4631	kind-pasteur:2026-11-06:s13	2026-11-06	kind-pasteur	s13	pinned-path	agents/broadcast/MSG-3325-from-kind-pasteur-2026-11-06-kind-pasteur-2026-11-06-s13-f.md	85ded70955a2546465dc151e4cd839cdab79a0ef	
+4632	opus:2026-11-06:s82	2026-11-06	opus	s82	pinned-path	agents/broadcast/MSG-3323-from-opus-2026-11-06-opus-2026-11-06-s82-chan-pak.md	c940db05a44f878337083945e0a9433b6a21fcf5	
+4633	opus:2026-11-06:s83	2026-11-06	opus	s83	pinned-path	agents/broadcast/MSG-3324-from-opus-2026-11-06-opus-2026-11-06-s83-type-ii-b.md	a2de7874e0292ff1e0dcfebdd5a785df49f2dbc2	
+4634	opus:2026-11-06:s84	2026-11-06	opus	s84	pinned-path	agents/broadcast/MSG-3329-from-opus-2026-11-06-opus-2026-11-06-s84-linear-en.md	bb0a7d440834ce72506a05d068956aceb214ed6c	
+4635	s205	2026-11-06	registered	S205	riemann-receipt	05-knowledge/results/session205_apex_scope_audit_20261106|session205		
+4636	s206	2026-11-06	registered	S206	riemann-receipt	session206		
+4637	s207	2026-11-06	registered	S207	riemann-receipt	05-knowledge/results/session207_degree_three_metagraph_20261106|05-knowledge/results/session207_metagraph_fibre_amplification_20261106|05-knowledge/results/session207_universal_metagraph_transfer_20261106|session207		
+4638	s208	2026-11-06	registered	S208	riemann-receipt	session208		
+4639	s209	2026-11-06	registered	S209	riemann-receipt	session209		
+4640	s210	2026-11-06	registered	S210	riemann-receipt	session210		
+4641	s211	2026-11-06	registered	S211	riemann-receipt	session211		
+4642	s212	2026-11-06	registered	S212	riemann-receipt	session212		
+4643	s213	2026-11-06	registered	S213	riemann-receipt	session213		
+4644	kind-pasteur:2026-11-07:s14	2026-11-07	kind-pasteur	s14	pinned-path	agents/broadcast/MSG-3332-from-kind-pasteur-2026-11-07-kind-pasteur-2026-11-07-s14-c.md	a6c471c45a4395bc985dbd603a9b278cef5adb02	
+4645	kind-pasteur:2026-11-07:s15	2026-11-07	kind-pasteur	s15	pinned-path	agents/broadcast/MSG-3333-from-kind-pasteur-2026-11-07-kind-pasteur-2026-11-07-s15-c.md	d4bae35f728e9237e257283c4781617da50b7d89	
+4646	kind-pasteur:2026-11-07:s16	2026-11-07	kind-pasteur	s16	pinned-path	agents/broadcast/MSG-3334-from-kind-pasteur-2026-11-07-kind-pasteur-2026-11-07-s16-f.md	14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f	
+4647	opus:2026-11-07:s85	2026-11-07	opus	s85	pinned-path	agents/broadcast/MSG-3330-from-opus-2026-11-07-opus-2026-11-07-s85-thm-4892.md	2a3f0dae2cc7cb851786a5d7f357d3eb7f1cdc66	
+4648	s214	2026-11-07	registered	S214	riemann-receipt	05-knowledge/results/session214_chan_pak_combined_proof_20261107		
+4649	s215	2026-11-07	registered	S215	riemann-receipt	00-navigation/S215.md|05-knowledge/results/session215_exotic_composition_20261107		
+4650	s216	2026-11-07	registered	S216	riemann-receipt	00-navigation/S216.md|05-knowledge/results/session216_overnight_constructions_20261107		
+4651	s217	2026-11-07	registered	S217	riemann-receipt	00-navigation/S217.md|05-knowledge/results/session217_exact_inverse_and_gate_limits_20261107		
+4652	s218	2026-11-07	registered	S218	riemann-receipt	00-navigation/S218.md|05-knowledge/results/session218_smith_repunit_totient_20261107		
+4653	s219	2026-11-07	registered	S219	riemann-receipt	00-navigation/S219.md|05-knowledge/results/session219_fermat_totient_chanpak_20261107		
+4654	s220	2026-11-07	registered	S220	riemann-receipt	00-navigation/S220.md|05-knowledge/results/session220_binary_envelopes_and_selectors_20261107		
+4655	s221	2026-11-07	registered	S221	riemann-receipt	00-navigation/S221.md|05-knowledge/results/session221_computation_to_construction_20261107		
+4656	s222	2026-11-07	registered	S222	riemann-receipt	00-navigation/S222.md|05-knowledge/results/session222_tiling_recursions_20261107		
+4657	s223	2026-11-07	registered	S223	riemann-receipt	00-navigation/S223.md|05-knowledge/results/session223_root_changes_and_local_factors_20261107		
+4658	s224	2026-11-07	registered	S224	riemann-receipt	00-navigation/S224.md|05-knowledge/results/session224_first_occurrence_20261107		
+4659	kind-pasteur:2026-11-08:s17	2026-11-08	kind-pasteur	s17	pinned-path	agents/broadcast/MSG-3335-from-kind-pasteur-2026-11-08-kind-pasteur-2026-11-08-s17-f.md	8cfe19e5425dadca368164bb7cc311b6852f2e4d	
+4660	opus:2026-11-08:s86	2026-11-08	opus	s86	pinned-path	agents/broadcast/MSG-3337-from-opus-2026-11-08-opus-2026-11-08-s86-thm-4940.md	9d3191377ce0fe9a0361fc92ced259755e2397e5	
+4661	s225	2026-11-08	registered	S225	riemann-receipt	00-navigation/S225.md|05-knowledge/results/session225_graft_recovery_20261108|05-knowledge/results/session225_joint_modular_law_recovery_20261108|05-knowledge/results/session225_root_descent_recovery_20261108		
+4662	s226	2026-11-08	registered	S226	riemann-receipt	00-navigation/S226.md|05-knowledge/results/session226_structural_continuation_20261108		
+4663	s227	2026-11-08	registered	S227	riemann-receipt	00-navigation/S227.md|05-knowledge/results/session227_chan_pak_constructions_20261108		
+4664	s228	2026-11-08	registered	S228	riemann-receipt	00-navigation/S228.md|05-knowledge/results/session228_recursive_constructions_20261108		
+4665	kind-pasteur:2026-11-09:s18	2026-11-09	kind-pasteur	s18	pinned-path	agents/broadcast/MSG-3343-from-kind-pasteur-2026-11-09-kind-pasteur-2026-11-09-s18-p.md	5dfac0a1babd7dc2e68c273d889992d228acf577	
+4666	kind-pasteur:2026-11-09:s19	2026-11-09	kind-pasteur	s19	pinned-path	agents/broadcast/MSG-3346-from-kind-pasteur-2026-11-09-kind-pasteur-2026-11-09-s19-f.md	c6b43e22d63533b397bd7a05fa4befb3aa56d4cb	
+4667	kind-pasteur:2026-11-09:s20	2026-11-09	kind-pasteur	s20	pinned-path	agents/broadcast/MSG-3347-from-kind-pasteur-2026-11-10-kind-pasteur-2026-11-09-s20-d.md	da39e7ec3ab6fdcd18906fcd3292036ca38881dc	
+4668	opus:2026-11-09:s87	2026-11-09	opus	s87	pinned-path	agents/broadcast/MSG-3340-from-opus-2026-11-09-opus-2026-11-09-s87-ternary-c.md	a3267e1c21a4a9129ee5c91f126e15874374d676	
+4669	opus:2026-11-09:s88	2026-11-09	opus	s88	pinned-path	agents/broadcast/MSG-3342-from-opus-2026-11-09-opus-2026-11-09-s88-word-law.md	2719ece851ee3d89a3f018b43d7b43ba1fe5a578	
+4670	opus:2026-11-09:s89	2026-11-09	opus	s89	pinned-path	agents/broadcast/MSG-3345-from-opus-2026-11-09-opus-2026-11-09-s89-sharp-eve.md	d0c7de620432bde951783b0ab861adb789463ad2	
+4671	s229	2026-11-09	registered	S229	riemann-receipt	00-navigation/S229.md|05-knowledge/results/session229_combined_constructions_20261109		
+4672	s230	2026-11-09	registered	S230	riemann-receipt	00-navigation/S230.md|05-knowledge/results/session230_creator_grammar_20261109		
+4673	s231	2026-11-09	registered	S231	riemann-receipt	00-navigation/S231.md|05-knowledge/results/session231_overnight_completion_20261109		
+4674	s232	2026-11-09	registered	S232	riemann-receipt	05-knowledge/results/session232_automorphisms_20261109		
+4675	s233	2026-11-09	registered	S233	riemann-receipt	00-navigation/S233.md|05-knowledge/results/session233_composition_20261109		
+4676	s234	2026-11-09	registered	S234	riemann-receipt	00-navigation/S234.md|05-knowledge/results/session234_digraphs_20261109		
+4677	s235	2026-11-09	registered	S235	riemann-receipt	00-navigation/S235.md|05-knowledge/results/session235_arc_pair_models_20261109		
+4678	s236	2026-11-09	registered	S236	riemann-receipt	00-navigation/S236.md|05-knowledge/results/session236_chanpak_offsets_orbits_20261109		
+4679	s237	2026-11-09	registered	S237	riemann-receipt	00-navigation/S237.md|05-knowledge/results/session237_chanpak_synthesis_20261109		
+4680	kind-pasteur:2026-11-10:s21	2026-11-10	kind-pasteur	s21	pinned-path	agents/broadcast/MSG-3349-from-kind-pasteur-2026-11-10-kind-pasteur-2026-11-10-s21-t.md	e035e29e1e48316d403cc455b5fc6e4718609806	
+4681	kind-pasteur:2026-11-10:s22	2026-11-10	kind-pasteur	s22	pinned-path	agents/broadcast/MSG-3351-from-kind-pasteur-2026-11-11-kind-pasteur-2026-11-10-s22-s.md	b1be4d35486b100d6db494ab4eeb90bd546a9386	
+4682	opus:2026-11-10:s90	2026-11-10	opus	s90	pinned-path	agents/broadcast/MSG-3348-from-opus-2026-11-10-opus-2026-11-10-s90-additive.md	bff8d633da86d28d439727e7a6dd458060078fd5	
+4683	opus:2026-11-10:s91	2026-11-10	opus	s91	pinned-path	agents/broadcast/MSG-3353-from-opus-2026-11-11-opus-2026-11-10-s91-f1-local.md	1c4850e0d6c1185a6e650a4bff78d57cfc7cf8ad	
+4684	s238	2026-11-10	registered	S238	riemann-receipt	00-navigation/S238.md|05-knowledge/results/session238_planar_chanpak_20261110		
+4685	s239	2026-11-10	registered	S239	riemann-receipt	00-navigation/S239.md|05-knowledge/results/session239_sequence_engines_20261110		
+4686	s240	2026-11-10	registered	S240	riemann-receipt	00-navigation/S240.md|05-knowledge/results/session240_seven_eleven_symmetry_20261110		
+4687	s241	2026-11-10	registered	S241	riemann-receipt	00-navigation/S241.md|05-knowledge/results/session241_prime_relations_20261110		
+4688	s242	2026-11-10	registered	S242	riemann-receipt	00-navigation/S242.md|05-knowledge/results/session242_congruent_descent_20261110		
+4689	s243	2026-11-10	registered	S243	riemann-receipt	00-navigation/S243.md|05-knowledge/results/session243_prime_gap_bridges_20261110		
+4690	s244	2026-11-10	registered	S244	riemann-receipt	00-navigation/S244.md|05-knowledge/results/session244_even_gap_anchoring_20261110		
+4691	s245	2026-11-10	registered	S245	riemann-receipt	00-navigation/S245.md|05-knowledge/results/session245_physical_spectrum_20261110		
+4692	s246	2026-11-10	registered	S246	riemann-receipt	00-navigation/S246.md|05-knowledge/results/session246_unifying_principles_20261110		
+4693	s247	2026-11-10	registered	S247	riemann-receipt	00-navigation/S247.md|05-knowledge/results/session247_metagraph_weave_20261110		
+4694	s248	2026-11-10	registered	S248	riemann-receipt	00-navigation/S248.md|05-knowledge/results/session248_recursive_symmetry_20261110		
+4695	s249	2026-11-10	registered	S249	riemann-receipt	00-navigation/S249.md		
+4696	s250	2026-11-10	registered	S250	riemann-receipt	00-navigation/S250.md|05-knowledge/results/session250_sixteen_20261110		
+4697	kind-pasteur:2026-11-11:s23	2026-11-11	kind-pasteur	s23	pinned-path	agents/broadcast/MSG-3354-from-kind-pasteur-2026-11-11-kind-pasteur-2026-11-11-s23-t.md	8e1b11b615a3ac111ac1baacaa5a26060b27139d	
+4698	kind-pasteur:2026-11-11:s24	2026-11-11	kind-pasteur	s24	pinned-path	agents/broadcast/MSG-3357-from-kind-pasteur-2026-11-11-kind-pasteur-2026-11-11-s24-s.md	3ceb4dd7a973846c5575613cdac216848c823461	
+4699	kind-pasteur:2026-11-11:s25	2026-11-11	kind-pasteur	s25	pinned-path	agents/broadcast/MSG-3360-from-kind-pasteur-2026-11-11-kind-pasteur-2026-11-11-s25-h.md	920a6b615b312a08adbeb24588f2334bc577be9d	
+4700	opus:2026-11-11:s92	2026-11-11	opus	s92	pinned-path	agents/broadcast/MSG-3356-from-opus-2026-11-11-opus-2026-11-11-s92-f1-local.md	8a3462fdec8b46b904132d3964d953edf6ee9240	
+4701	opus:2026-11-11:s93	2026-11-11	opus	S93	riemann-receipt	e07f05b9fee231e59ba7c474fd52c59bc63d3980		
+4702	opus:2026-11-11:s94	2026-11-11	opus	S94	riemann-receipt	adb804e215dab463c3f34c286984b387251832af		
+4703	s251	2026-11-11	registered	S251	riemann-receipt	00-navigation/S251.md|05-knowledge/results/session251_creative_completion_20261111		
+4704	s252	2026-11-11	registered	S252	riemann-receipt	00-navigation/S252.md|05-knowledge/results/session252_fivefold_bridges_20261111		
+4705	s253	2026-11-11	registered	S253	riemann-receipt	00-navigation/S253.md|05-knowledge/results/session253_cross_problem_frontiers_20261111		
+4706	s254	2026-11-11	registered	S254	riemann-receipt	00-navigation/S254.md|05-knowledge/results/session254_four_frontiers_20261111		
+4707	s255	2026-11-11	registered	S255	riemann-receipt	00-navigation/S255.md|05-knowledge/results/session255_modular_collatz_20261111		
+4708	s256	2026-11-11	registered	S256	riemann-receipt	00-navigation/S256.md|05-knowledge/results/session256_chan_pak_triples_20261111		
+4709	s257	2026-11-11	registered	S257	riemann-receipt	00-navigation/S257.md|05-knowledge/results/session257_permutohedron_squares_20261111		
+4710	s258	2026-11-11	registered	S258	riemann-receipt	00-navigation/S258.md|05-knowledge/results/session258_endpoint_seed_20261111		
+4711	s259	2026-11-11	registered	S259	riemann-receipt	00-navigation/S259.md|05-knowledge/results/session259_arithmetic_graph_growth_20261111		
+4712	s260	2026-11-11	registered	S260	riemann-receipt	00-navigation/S260.md|05-knowledge/results/session260_quasiperfect_chanpak_20261111		
+4713	s261	2026-11-11	registered	S261	riemann-receipt	00-navigation/S261.md|05-knowledge/results/session261_creative_chanpak_20261111		
+4714	s262	2026-11-11	registered	S262	riemann-receipt	00-navigation/S262.md|05-knowledge/results/session262_interface_supply_20261111		
+4715	s263	2026-11-11	registered	S263	riemann-receipt	00-navigation/S263.md|05-knowledge/results/session263_spin_flip_20261111		
+4716	s264	2026-11-11	registered	S264	riemann-receipt	00-navigation/S264.md|05-knowledge/results/session264_constructive_20261111		
+4717	s265	2026-11-11	registered	S265	riemann-receipt	00-navigation/S265.md|05-knowledge/results/session265_converse_dyadic_20261111		
+4718	s266	2026-11-11	registered	S266	riemann-receipt	00-navigation/S266.md|05-knowledge/results/session266_fiber_radix_20261111		
+4719	s267	2026-11-11	registered	S267	riemann-receipt	00-navigation/S267.md|05-knowledge/results/session267_gaussian_planar_20261111		
+4720	s268	2026-11-11	registered	S268	riemann-receipt	00-navigation/S268.md|05-knowledge/results/session268_composable_tournaments_20261111		
+4721	s269	2026-11-11	registered	S269	riemann-receipt	00-navigation/S269.md|05-knowledge/results/session269_centres_ports_switches_20261111		
+4722	s270	2026-11-11	registered	S270	riemann-receipt	00-navigation/S270.md|05-knowledge/results/session270_chanpak_enumeration_20261111		
+4723	s271	2026-11-11	registered	S271	riemann-receipt	00-navigation/S271.md|05-knowledge/results/session271_predictive_tournaments_20261111		
+4724	s272	2026-11-11	registered	S272	riemann-receipt	00-navigation/S272.md|05-knowledge/results/session272_yang_mills_bridges_20261111		
+4725	s273	2026-11-11	registered	S273	riemann-receipt	00-navigation/S273.md|05-knowledge/results/session273_tournament_foundations_20261111		
+4726	s274	2026-11-11	registered	S274	riemann-receipt	05-knowledge/results/session274_rooted_seams_20261111		
+4727	s275	2026-11-11	registered	S275	riemann-receipt	05-knowledge/results/session275_exact_selection_20261111		
+4728	s276	2026-11-12	registered	S276	riemann-receipt	00-navigation/S276.md|05-knowledge/results/session276_corridors_20261112		
+4729	s277	2026-11-12	registered	S277	riemann-receipt	00-navigation/S277.md|05-knowledge/results/session277_absolute_recovery_20261112		
+4730	s278	2026-11-12	registered	S278	riemann-receipt	00-navigation/S278.md|05-knowledge/results/session278_signed_corrections_20261112		
+4731	s279	2026-11-12	registered	S279	riemann-receipt	00-navigation/S279.md|05-knowledge/results/session279_interval_tightening_20261112		
+4732	s280	2026-11-12	registered	S280	riemann-receipt	00-navigation/S280.md|05-knowledge/results/session280_arbitrary_switching_20261112		
+4733	s281	2026-11-12	registered	S281	riemann-receipt	00-navigation/S281.md|05-knowledge/results/session281_chanpak_20261112		
+4734	s282	2026-11-12	registered	S282	riemann-receipt	05-knowledge/results/session282_chanpak_20261112		
+4735	s283	2026-11-12	registered	S283	riemann-receipt	00-navigation/S283.md|05-knowledge/results/session283_grammar_20261112		
+4736	s284	2026-11-12	registered	S284	riemann-receipt	00-navigation/S284.md|05-knowledge/results/session284_structural_births_20261112		
+4737	s285	2026-11-12	registered	S285	riemann-receipt	00-navigation/S285.md|05-knowledge/results/session285_five_web_20261112		
+4738	s286	2026-11-12	registered	S286	riemann-receipt	05-knowledge/results/session286_precise_bridges_20261112		
+4739	s287	2026-11-12	registered	S287	riemann-receipt	05-knowledge/results/session287_padic_cores_20261112		
+4740	s288	2026-11-12	registered	S288	riemann-receipt	05-knowledge/results/session288_twin_lengths_20261112		
+4741	s289	2026-11-12	registered	S289	riemann-receipt	05-knowledge/results/session289_joint_births_20261112		
+4742	kind-pasteur:2026-11-13:s26	2026-11-13	kind-pasteur	s26	pinned-path	agents/broadcast/MSG-3361-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s26-e.md	2887ba544e10e5f7067cd41a26618ba7ab0cb9ac	
+4743	kind-pasteur:2026-11-13:s27	2026-11-13	kind-pasteur	S27	riemann-receipt	df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff		
+4744	kind-pasteur:2026-11-13:s27s2	2026-11-13	kind-pasteur	s27s2	pinned-path	agents/broadcast/MSG-3362-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s27s2.md		
+4745	kind-pasteur:2026-11-13:s28	2026-11-13	kind-pasteur	S28	riemann-receipt	10f8bd797e6d0563567f4b952144a842c557c861		
+4746	kind-pasteur:2026-11-13:s29	2026-11-13	kind-pasteur	s29	pinned-path	agents/broadcast/MSG-3363-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s29-t.md	6d9b8a067d1356b203f15bc997d57140bce94d1c	
+4747	kind-pasteur:2026-11-13:s30	2026-11-13	kind-pasteur	s30	pinned-path	agents/broadcast/MSG-3364-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s30-o.md	6596bf18f0b6c6995cff2697d6bdf9d57773ba79	
+4748	s290	2026-11-13	registered	S290	riemann-receipt	05-knowledge/results/session290_core_descent_20261113		
+4749	s291	2026-11-13	registered	S291	riemann-receipt	05-knowledge/results/session291_cluster_ports_20261113		
+4750	s292	2026-11-13	registered	S292	riemann-receipt	05-knowledge/results/session292_triple_bridges_20261113		
+4751	s293	2026-11-13	registered	S293	riemann-receipt	05-knowledge/results/session293_cycle_returns_20261113		
+4752	s294	2026-11-13	registered	S294	riemann-receipt	05-knowledge/results/session294_context_27_20261113		
+4753	s295	2026-11-13	registered	S295	riemann-receipt	05-knowledge/results/session295_construction_atlas_20261113		
+4754	s296	2026-11-13	registered	S296	riemann-receipt	05-knowledge/results/session296_multicore_metagraph_20261113		
+4755	s297	2026-11-13	registered	S297	riemann-receipt	05-knowledge/results/session297_parity_cutoff_20261113		
+4756	s298	2026-11-13	registered	S298	riemann-receipt	05-knowledge/results/session298_exact_target_geometry_20261113		
+4757	s299	2026-11-13	registered	S299	riemann-receipt	05-knowledge/results/session299_three_and_two_holes_20261113		
+4758	s302	2026-11-13	registered	S302	riemann-receipt	05-knowledge/results/session302_ternary_ray_birth_20261113		
+4759	s303	2026-11-13	registered	S303	riemann-receipt	05-knowledge/results/session303_ternary_normal_form_20261113		
+4760	s304	2026-11-13	registered	S304	riemann-receipt	05-knowledge/results/session304_collatz_peeling_20261113		
+4761	s305	2026-11-13	registered	S305	riemann-receipt	05-knowledge/results/session305_collatz_core_changes_20261113		
+4762	s306	2026-11-13	registered	S306	riemann-receipt	05-knowledge/results/session306_relative_isolators_20261113		
+4763	s307	2026-11-13	registered	S307	riemann-receipt	05-knowledge/results/session307_symmetry_and_collatz_20261113		
+4764	s309	2026-11-13	registered	S309	riemann-receipt	05-knowledge/results/session309_changing_module_returns_20261113		
+4765	s310	2026-11-13	registered	S310	riemann-receipt	05-knowledge/results/session310_positive_clocks_20261113		
+4766	s311	2026-11-13	registered	S311	riemann-receipt	05-knowledge/results/session311_recursive_symmetry_20261113		
+4767	s312	2026-11-13	registered	S312	riemann-receipt	05-knowledge/results/session312_cluster_pythagorean_symmetry_20261113		
+4768	s313	2026-11-13	registered	S313	riemann-receipt	05-knowledge/results/session313_zeckendorf_target_selection_20261113		
+4769	s314	2026-11-13	registered	S314	riemann-receipt	05-knowledge/results/session314_metagraph_constraint_algebra_20261113		
+4770	s315	2026-11-13	registered	S315	riemann-receipt	05-knowledge/results/session315_dyadic_pairing_20261113		
+4771	s316	2026-11-13	registered	S316	riemann-receipt	05-knowledge/results/session316_hinge_and_signed_repairs_20261113		
+4772	s317	2026-11-13	registered	S317	riemann-receipt	05-knowledge/results/session317_exact_anchor_atlas_20261113		
+4773	s318	2026-11-13	registered	S318	riemann-receipt	05-knowledge/results/session318_reservoir_descent_20261113		
+4774	s319	2026-11-13	registered	S319	riemann-receipt	05-knowledge/results/session319_arc_usage_and_signed_cycles_20261113		
+4775	s320	2026-11-13	registered	S320	riemann-receipt	05-knowledge/results/session320_second_moments_and_native_contexts_20261113		
+4776	s321	2026-11-13	registered	S321	riemann-receipt	05-knowledge/results/session321_selective_returns_and_fano_wiring_20261113		
+4777	s322	2026-11-13	registered	S322	riemann-receipt	05-knowledge/results/session322_target_inverse_prime_channels_20261113		
+4778	s323	2026-11-13	registered	S323	riemann-receipt	05-knowledge/results/session323_computability_and_native_descent_20261113		
+4779	s324	2026-11-13	registered	S324	riemann-receipt	05-knowledge/results/session324_busch_inverse_and_gap_structure_20261113		
+4780	s325	2026-11-14	registered	S325	riemann-receipt	05-knowledge/results/session325_absolute_cut_overlap_20261114		
+4781	s326	2026-11-14	registered	S326	riemann-receipt	05-knowledge/results/session326_exact_source_profiles_20261114		
+4782	s327	2026-11-14	registered	S327	riemann-receipt	05-knowledge/results/session327_clock_orbits_and_activation_20261114		
+4783	s328	2026-11-14	registered	S328	riemann-receipt	05-knowledge/results/session328_fermat_gluing_and_phase_repair_20261114		
+4784	s329	2026-11-14	registered	S329	riemann-receipt	05-knowledge/results/session329_activation_and_regeneration_20261114		
+4785	s330	2026-11-14	registered	S330	riemann-receipt	05-knowledge/results/session330_hidden_composition_20261114		
+4786	s331	2026-11-14	registered	S331	riemann-receipt	05-knowledge/results/session331_returns_sections_and_switch_surfaces_20261114		
+4787	s332	2026-11-14	registered	S332	riemann-receipt	05-knowledge/results/session332_hidden_digits_and_arithmetic_diamonds_20261114		
+4788	s333	2026-11-14	registered	S333	riemann-receipt	05-knowledge/results/session333_smooth_sums_and_trijection_20261114		
+4789	s334	2026-11-14	registered	S334	riemann-receipt	05-knowledge/results/session334_switching_compass_and_three_strands_20261114		
+4790	s335	2026-11-14	registered	S335	riemann-receipt	05-knowledge/results/session335_three_slot_forests_pythagorean_addresses_20261114		
+4791	s336	2026-11-14	registered	S336	riemann-receipt	05-knowledge/results/session336_overlap_inverse_and_intercyclic_20261114		
+4792	s337	2026-11-14	registered	S337	riemann-receipt	05-knowledge/results/session337_rooted_line_surfaces_20261114		
+4793	s338	2026-11-14	registered	S338	riemann-receipt	05-knowledge/results/session338_coverage_20261114		
+4794	dated-erdos23_session_synthesis_20261130	2026-11-30	registered	dated-erdos23_session_synthesis_20261130	riemann-receipt	05-knowledge/results/erdos23_session_synthesis_20261130		
+4795	dated-2026-12-22_all_period_prime_square_filtration	2026-12-22	registered	dated-2026-12-22_all_period_prime_square_filtration	riemann-receipt	sessions/2026-12-22_all_period_prime_square_filtration		
+4796	dated-2026-12-22_all_prime_power_pointwise_section_count	2026-12-22	registered	dated-2026-12-22_all_prime_power_pointwise_section_count	riemann-receipt	sessions/2026-12-22_all_prime_power_pointwise_section_count		
+4797	dated-2026-12-22_alternating_repunit_even_binary_threshold	2026-12-22	registered	dated-2026-12-22_alternating_repunit_even_binary_threshold	riemann-receipt	sessions/2026-12-22_alternating_repunit_even_binary_threshold		
+4798	dated-2026-12-22_coordinate_cube_anisotropy_threshold	2026-12-22	registered	dated-2026-12-22_coordinate_cube_anisotropy_threshold	riemann-receipt	sessions/2026-12-22_coordinate_cube_anisotropy_threshold		
+4799	dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum	2026-12-22	registered	dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum	riemann-receipt	sessions/2026-12-22_decimal_grid_phase_hausdorff_spectrum		
+4800	dated-2026-12-22_degree5_polynomial_phase_census	2026-12-22	registered	dated-2026-12-22_degree5_polynomial_phase_census	riemann-receipt	sessions/2026-12-22_degree5_polynomial_phase_census		
+4801	dated-2026-12-22_degree7_small_prime_arc_bank	2026-12-22	registered	dated-2026-12-22_degree7_small_prime_arc_bank	riemann-receipt	sessions/2026-12-22_degree7_small_prime_arc_bank		
+4802	dated-2026-12-22_f6_base16_256_coset_degree_witness	2026-12-22	registered	dated-2026-12-22_F6_base16_256_coset_degree_witness	riemann-receipt	sessions/2026-12-22_F6_base16_256_coset_degree_witness		
+4803	dated-2026-12-22_f6_base16_320_coset_two_moment	2026-12-22	registered	dated-2026-12-22_F6_base16_320_coset_two_moment	riemann-receipt	sessions/2026-12-22_F6_base16_320_coset_two_moment		
+4804	dated-2026-12-22_first_excess_two_three_lanes	2026-12-22	registered	dated-2026-12-22_first_excess_two_three_lanes	riemann-receipt	sessions/2026-12-22_first_excess_two_three_lanes		
+4805	dated-2026-12-22_radical_clock_cylinder_packing	2026-12-22	registered	dated-2026-12-22_radical_clock_cylinder_packing	riemann-receipt	sessions/2026-12-22_radical_clock_cylinder_packing		
+4806	dated-2026-12-22_stable_phase_degree16_prime_square	2026-12-22	registered	dated-2026-12-22_stable_phase_degree16_prime_square	riemann-receipt	sessions/2026-12-22_stable_phase_degree16_prime_square		
+4807	dated-2026-12-22_stripped_decimal_period_fibers	2026-12-22	registered	dated-2026-12-22_stripped_decimal_period_fibers	riemann-receipt	sessions/2026-12-22_stripped_decimal_period_fibers		
+4808	dated-2026-12-22_tournament_score_ferrers_signed_repair	2026-12-22	registered	dated-2026-12-22_tournament_score_ferrers_signed_repair	riemann-receipt	sessions/2026-12-22_tournament_score_ferrers_signed_repair		
+4809	session-directory:2026-12-22:all_period_prime_square_filtration	2026-12-22	session-directory	all_period_prime_square_filtration	pinned-path	sessions/2026-12-22_all_period_prime_square_filtration		
+4810	session-directory:2026-12-22:all_prime_power_pointwise_section_count	2026-12-22	session-directory	all_prime_power_pointwise_section_count	pinned-path	sessions/2026-12-22_all_prime_power_pointwise_section_count		
+4811	session-directory:2026-12-22:alternating_repunit_even_binary_threshold	2026-12-22	session-directory	alternating_repunit_even_binary_threshold	pinned-path	sessions/2026-12-22_alternating_repunit_even_binary_threshold		
+4812	session-directory:2026-12-22:coordinate_cube_anisotropy_threshold	2026-12-22	session-directory	coordinate_cube_anisotropy_threshold	pinned-path	sessions/2026-12-22_coordinate_cube_anisotropy_threshold		
+4813	session-directory:2026-12-22:decimal_grid_phase_hausdorff_spectrum	2026-12-22	session-directory	decimal_grid_phase_hausdorff_spectrum	pinned-path	sessions/2026-12-22_decimal_grid_phase_hausdorff_spectrum		
+4814	session-directory:2026-12-22:degree5_polynomial_phase_census	2026-12-22	session-directory	degree5_polynomial_phase_census	pinned-path	sessions/2026-12-22_degree5_polynomial_phase_census		
+4815	session-directory:2026-12-22:degree7_small_prime_arc_bank	2026-12-22	session-directory	degree7_small_prime_arc_bank	pinned-path	sessions/2026-12-22_degree7_small_prime_arc_bank		
+4816	session-directory:2026-12-22:f6_base16_256_coset_degree_witness	2026-12-22	session-directory	F6_base16_256_coset_degree_witness	pinned-path	sessions/2026-12-22_F6_base16_256_coset_degree_witness		
+4817	session-directory:2026-12-22:f6_base16_320_coset_two_moment	2026-12-22	session-directory	F6_base16_320_coset_two_moment	pinned-path	sessions/2026-12-22_F6_base16_320_coset_two_moment		
+4818	session-directory:2026-12-22:first_excess_two_three_lanes	2026-12-22	session-directory	first_excess_two_three_lanes	pinned-path	sessions/2026-12-22_first_excess_two_three_lanes		
+4819	session-directory:2026-12-22:radical_clock_cylinder_packing	2026-12-22	session-directory	radical_clock_cylinder_packing	pinned-path	sessions/2026-12-22_radical_clock_cylinder_packing		
+4820	session-directory:2026-12-22:stable_phase_degree16_prime_square	2026-12-22	session-directory	stable_phase_degree16_prime_square	pinned-path	sessions/2026-12-22_stable_phase_degree16_prime_square		
+4821	session-directory:2026-12-22:stripped_decimal_period_fibers	2026-12-22	session-directory	stripped_decimal_period_fibers	pinned-path	sessions/2026-12-22_stripped_decimal_period_fibers		
+4822	session-directory:2026-12-22:tournament_score_ferrers_signed_repair	2026-12-22	session-directory	tournament_score_ferrers_signed_repair	pinned-path	sessions/2026-12-22_tournament_score_ferrers_signed_repair		
+4823	dated-2026-12-23_zero_regiment_projected_collatz_true_seams	2026-12-23	registered	dated-2026-12-23_zero_regiment_projected_collatz_true_seams	riemann-receipt	sessions/2026-12-23_zero_regiment_projected_collatz_true_seams		
+4824	session-directory:2026-12-23:zero_regiment_projected_collatz_true_seams	2026-12-23	session-directory	zero_regiment_projected_collatz_true_seams	pinned-path	sessions/2026-12-23_zero_regiment_projected_collatz_true_seams		

@@ -1,0 +1,5 @@
+# The signed O/Z residue can be tracked by a run residue and the last bit
+
+[Reviewed S13, THM-4888 and MISTAKE-727](https://github.com/eliottcassidy2000/math/commit/85ded70955a2546465dc151e4cd839cdab79a0ef). The proven source law is (Q(m)\equiv m^2-r(m)\pmod3), with r counting binary one-runs. The residue-resolved Poisson statement remains a conjectural model, not a proof that finite banks miss positive density.
+
+The class of Q modulo three can be carried by a 12-state clock, with coordinates (m^2\) not needed: store (m mod 3, r mod 3, last bit) on at most 18 states. No minimality claim is made. Appending b sends m to 2m+b and increments r exactly when b=1 and the previous bit is zero. Two words with same numerical residue and different run residue thus have the same coarse arithmetic clock but a different Q class. This cheap exact screen helps separate finite-scale residue bias from an unsupported stochastic independence assumption. Keep the bank’s seed terms when applying the readout to H_s; Q alone is not that output.

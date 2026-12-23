@@ -220,4 +220,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 95 | 5124 | S111 | [Ramified bank exact Sylow rigidity probability](../tournament-class-counts/nemenyi-ramified-bank-exact-sylow-rigidity-probability.md) — d3cf01d805716a56c9bd0e71b480bdff616ae849 |
 
-Current next index **5125 = S112**, completed **95/5432**.
+| 96 | 5125 | S112 | [Prime-bank prefix count rank and uniform orbits](../tournament-class-counts/nemenyi-prime-bank-prefix-count-rank-uniform-orbits.md) — 72a319cf23c0c4a5f2f84f8967ab89061fe48c93 |
+
+Current next index **5126 = S113**, completed **96/5432**.

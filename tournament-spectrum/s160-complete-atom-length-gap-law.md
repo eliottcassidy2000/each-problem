@@ -28,7 +28,7 @@ All consecutive length differences are 1 except the following, each occurring on
 
 No difference exceeds3. Proof: for neighboring nonempty intervals y,y+1 the gap between the lower endpoint of the first and upper endpoint of the next is 1+ceil(max(t-c,0)/3)-floor((t-1)/2). For t>=5, ceil(t/3)<=floor((t-1)/2), so no nonunit gap. Test t=0..4 directly. At c=0,t=4 the difference is2; at c=1,t=2 it is2. At c=0,t=1 the interval is absent; if both t=2 and t=0 are present their difference is3. There are no other opportunities since endpoints are monotone. This proves the list, including cases with just one interval. At c>=2 the length set is always a contiguous integer interval.
 
-Examples: n=7^4*3^2 has lengths 2,4; n=3969=7²3^4 has lengths 2,5, so the universal delta set of M is exactly {1,2,3}. Difference1 occurs, for instance, at 7^3*5 with lengths2 and3. The S160 weight proof shows elasticity 5/2; equality of ratio for a particular n forces all shortest atoms to be weight 5/2 (=63) and all longest to be weight1. Thus precisely n=3969^j, j>=1, attain full elasticity. Their intermediate lengths are read from the same interval formula.
+Examples: n=7^4*3^2 has lengths 2,4; n=3969=7²3^4 has lengths 2,5, so the universal delta set of M is exactly {1,2,3}. Difference1 occurs, for instance, at 7^4*5 with lengths2 and3. The S160 weight proof shows elasticity 5/2; equality of ratio for a particular n forces all shortest atoms to be weight 5/2 (=63) and all longest to be weight1. Thus precisely n=3969^j, j>=1, attain full elasticity. Their intermediate lengths are read from the same interval formula.
 
 ## Unconditional actual spectrum submonoids
 

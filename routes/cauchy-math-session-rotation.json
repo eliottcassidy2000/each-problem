@@ -590,11 +590,15 @@
     {
       "id": "S262",
       "commit": "bb055c37a3b0bba6828a6fad1d49d64ba9220bad"
+    },
+    {
+      "id": "S263",
+      "commit": "bc3db32dd4b82446ea494a76315c4cdbc707e649"
     }
   ],
-  "next_id": "S263",
-  "next_index": 5318,
-  "coverage_note": "140/5413 consecutive unique historical sessions verified, source read-only; S262 complete single-compatible-pair odd-cycle selector spectrum. Next S263.",
+  "next_id": "S264",
+  "next_index": 5319,
+  "coverage_note": "141/5413 consecutive unique historical sessions verified, source read-only; S263 infinite independent Fermat response species (at least half the indices). Next S264.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -617,5 +621,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S263.md|05-knowledge/results/session263_spin_flip_20261111"
+  "next_source": "00-navigation/S264.md|05-knowledge/results/session264_constructive_20261111"
 }

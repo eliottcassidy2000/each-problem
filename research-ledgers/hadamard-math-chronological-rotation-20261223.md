@@ -9,10 +9,11 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 ## Cursor
 
 - Start: **5858** (four_card_forced_loss_lift_20261208).
-- Completed: **2 / 6145**.
+- Completed: **3 / 6145**.
 - 5858: [Chan–Pak, unique terminal mixed-zero seam](../chan-pak/hadamard-archive-5858-four-card-positional-rigidity.md), commit [e3ab55f6](https://github.com/eliottcassidy2000/each-problem/commit/e3ab55f6c53835d70999240c3f69c69e795c50ba).
 - 5859: [Chan–Pak, positive run-coefficient two-slot obstruction](../chan-pak/hadamard-archive-5859-four-card-positive-run-obstruction.md), commit [ad43b18f](https://github.com/eliottcassidy2000/each-problem/commit/ad43b18facea29c664d99c781e4ffe47927ddfa6).
-- **Next 5860** (consult part-11.jsonl).
+- 5860: [Sharp unnamed deletion-deck distance](../chan-pak/hadamard-archive-5860-one-seam-unnamed-deletion-deck.md), commit [5ff45deb](https://github.com/eliottcassidy2000/each-problem/commit/5ff45debe216e6f2aad35822dac247592bdf97da).
+- **Next 5861**, fourth_power_budgets_20261208.
 
 After completing index 6144 wrap to 0; after completing 5857 this frozen cycle finishes. Do not mark a source complete merely because a related note exists. A research result, decisive test, or exact obstruction must be recorded with source status.
 

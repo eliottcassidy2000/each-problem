@@ -120,11 +120,15 @@
     {
       "id": "opus:2026-11-04:S79",
       "commit": "8eeb11a8a32ba25a50679dfbe3a1e6880f558fb7"
+    },
+    {
+      "id": "S175",
+      "commit": "042b75c27acd52e9803889a1a3ca8a2aa30b747f"
     }
   ],
-  "next_id": "S175",
-  "next_index": 5201,
-  "coverage_note": "23 consecutive verified completions from original random S163 anchor, including all 11 intervening Nov4 named historical records. Next numbered S175 at index5201.",
+  "next_id": "S176",
+  "next_index": 5202,
+  "coverage_note": "24 consecutive verified completions from original random S163 anchor. All eleven intervening Nov4 handoffs complete; S175 verified. Next actual chronological source row.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -147,5 +151,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S175.md|05-knowledge/results/session175_tournament_spectrum_20261104"
+  "next_source": "00-navigation/S176.md|05-knowledge/results/session176_tournament_information_20261104"
 }

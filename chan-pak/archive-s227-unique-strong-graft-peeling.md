@@ -1,0 +1,9 @@
+# Strong rooted grafts have unique graph predecessors
+
+Source: [math Session 227, graft-image certificate](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session227_chan_pak_constructions_20261108/graft_images/PROOF.md). Its certificate requires a marked module M, with exactly one outside vertex a beaten by M. The source does not assert uniqueness of M. For strong gadgets, uniqueness follows directly, independently of invertibility of their numerical transfer.
+
+**Overlap lemma.** Two modules M,N inducing strong tournaments cannot properly overlap: they are disjoint, nested, or equal. Suppose M∩N, M\N and N\M are all nonempty, and choose y∈N\M. Since y is outside M, its comparison with x is constant as x runs over M. For every x∈M\N, x is outside N, so its comparison with each z∈M∩N is the same as its comparison with y. Consequently all arcs between M\N and M∩N have the same direction. This is a one-way cut inside M, contradicting strongness.
+
+**Unique peeling.** The final root lies in every candidate gadget module. Two strong gadget modules of the prescribed size must therefore coincide, by the overlap lemma. The source root a is the unique outside vertex beaten by that module. For a chain with a prescribed list of strong rooted gadgets, recursive peeling therefore never branches (rooted isomorphisms internal to a gadget can still be nonunique). This conclusion works for strong but singular gadgets, where the scalar or four-coordinate inverse alone may not exist. With unknown gadget sizes the candidates containing the root form a chain, so existence is not the same as uniqueness of an unspecified sequence of sizes.
+
+This is an exact physical-predecessor result. It complements the S225–226 Smith reading results but does not supply the predecessor from a Hamilton count alone or classify Chan–Pak values.

@@ -258,4 +258,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 114 | 5143 | S127 | [Multinacci first digit and norm-unit strip exclusion](../number-theory/nemenyi-multinacci-first-digit-two-strip-unit-exclusion.md) — 0f14b05d783b128dc46bbd2627f7c9c14ab88d63 |
 
-Current next index **5144 = S128**, completed **114/5432**.
+| 115 | 5144 | S128 | [Cubic feedback stability and finite-place clocks](../number-theory/nemenyi-cubic-feedback-stability-finite-place-clock.md) — fdd0e091d65d34b8456ea35e29f220df998c7959 |
+
+Current next index **5145 = S129**, completed **115/5432**.

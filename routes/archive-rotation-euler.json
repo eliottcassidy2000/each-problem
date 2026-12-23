@@ -1335,9 +1335,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S12",
       "path": "tournament-tiling/archive-mar05-s12-sharp-odd-hole.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S13",
+      "path": "tournament-tiling/archive-mar05-s13-hardcore-local-occupation.md"
     }
   ],
-  "next": "5c8edd32f63b42a394eb23c77f8417ccd3088fc6",
+  "next": "0654d455472e02108d9a8082a7de8c24867ec264",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1358,7 +1362,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S13",
+  "next_session_id": "kind-pasteur:2026-03-05:S14",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

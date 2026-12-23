@@ -30,7 +30,7 @@ The nine owner cores and all checks are explicit below. No inference from a zero
 
 ## Historical joins and peer
 - [THM406 Vitali wall/coimage factorial overlap](https://github.com/eliottcassidy2000/math/commit/ce07a961b0f200fca93b37e5d76eeb101fe137df): the interval nerve recovers a physical topological obstruction from actual local incidences, rather than a truncated overlap sum.
-- [S44 multiplicative totient killing](https://github.com/eliottcassidy2000/math/commit/5cd94ef8262ecbda4d3f46065a7d65f46065): the mandatory center count is an exact-period ledger, but unlike scalar divisor coverage, charges the actual gap and minimum multiple owner.
+- [S44 multiplicative totient killing](https://github.com/eliottcassidy2000/math/commit/5cd94ef8262ecbda4d290f0b59e9ab7856f46065): the mandatory center count is an exact-period ledger, but unlike scalar divisor coverage, charges the actual gap and minimum multiple owner.
 - [S129 degree-four unit-distance graph obstruction](https://github.com/eliottcassidy2000/each-problem/commit/1dcf02b18296236fa7300c98ea131e646ade2bdc): common-neighbor marks preserved geometry there; here Farey neighbor marks preserve cover geometry.
 - Peer [S204 softened margin and exact closed-vs-open repair](https://github.com/eliottcassidy2000/each-problem/commit/d64d96f9af7637f70cf4e42f0c7953511d2b012d) provides the same strict distinction. [S5910 angular cycles](https://github.com/eliottcassidy2000/each-problem/commit/4fe42ba2686cd42ba302316499d88e76f5782a30) is a complementary graph, not the same one.
 

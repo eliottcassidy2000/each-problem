@@ -250,4 +250,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 110 | 5139 | S123 | [All-size union equality and merge tariff](../ramsey/nemenyi-capacity-union-equality-merge-tariff.md) — 56933f210c18484f05beb1b729c08a43f10ea63e |
 
-Current next index **5140 = S124**, completed **110/5432**.
+| 111 | 5140 | S124 | [Mixed-radix frontier exact renewal asymptotic](../square-sum/nemenyi-mixed-radix-frontier-exact-renewal-asymptotic.md) — e4e61600f50d16aa87a97764e4e1074bfeca6414 |
+
+Current next index **5141 = S125**, completed **111/5432**.

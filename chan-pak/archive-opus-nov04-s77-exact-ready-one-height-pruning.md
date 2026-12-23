@@ -33,3 +33,7 @@ Reproduce using the j=1,2 matrices of the preceding proof; keep 6 scalar entries
 - July S25b relation-lattice norm3 additive triples: choose the correct finite frontier, not a numerical similarity. Here 3h+2 is exactly one residue lane and the other two digits cannot repair it within ternary parents.
 - July S160 signed Redei count factorization over SCCs: actual earlier transitive components are immaterial to the unit-digit target, with factor1.
 - [Euler first carry excess](https://app.slack.com/archives/C0CR5PHT4LR/p1798058392640029) distinguishes named local carry and global read. The present monotone gate uses the named root-ending slot (F) as an exact resource bound; it cannot be replaced by h alone. This extends the compiler linked by Euler's update.
+
+## 5. Completed extension to X=1,000,000
+
+Exact repeat with safety check per candidate: 1,118,243 retained grammar profiles, maximum core order 21, 9,389,511 candidate evaluations. Largest absolute row-sum of every evaluated product was 14,244,287,716, below 2^53; hence even rejected branches were evaluated exactly. **432,000 distinct ready-one heights** out of 500,000 odd h, exactly 86.4%. Thus **68,000** values N=5 mod6 through 2,999,999 lack any ternary parent. The previous 100k run independently checked 728,368 candidates with maximum absolute sum 506,831,872 and reproduced its census exactly. Prefix counts 100k 41,304; 300k 127,274; 1m 432,000. Core counts 18,19,20,21 are 190,272; 201,775; 195,216; 26,727. The projection density increase is a finite observation, not a density-one proof.

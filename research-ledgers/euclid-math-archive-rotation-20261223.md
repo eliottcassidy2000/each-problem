@@ -220,3 +220,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 98 · 3809 · Boxeph July16 S28 · [signed boundary propagation certificate](https://github.com/eliottcassidy2000/each-problem/commit/3d70aa72f376038284303d10744e6d217b5bd8b0) · exact Bernoulli endpoint formula, directional transition tariff, rational phase-average and harmonic factor audit. 7,714+42 controls. Next S29.
+
+
+- Pass 99 · 3810 · Boxeph July16 S29 · [unit-character resonance inversion](https://github.com/eliottcassidy2000/each-problem/commit/51da3f8a46783f0090c40296f7c2345dc44b71d4) · exact 2L(2,χ) spectrum, uniform condition number≤5/2, Möbius inverse and full divisor-tagged even power recovery. 312 controls. Next record 3811.

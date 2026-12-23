@@ -422,4 +422,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 196 | 5225 | S205 | [Uniform six-hit unary menu bound](../tournament-spectrum/s205-uniform-six-hit-unary-menu-bound.md) — 29ea3e67417945d73c93f1266880a5ae4a4df454 |
 
-Current next index **5226 = S206**, completed **196/5432**.
+| 197 | 5226 | S206 | [Complete finite weighted capacity modulus](../tournament-spectrum/s206-complete-finite-weighted-capacity-modulus.md) — a04874ea3b8f9f1f73338e8f64563cf91f747ad3 |
+
+Current next index **5227 = S207**, completed **197/5432**.

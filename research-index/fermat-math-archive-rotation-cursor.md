@@ -58,6 +58,6 @@ Completed **55/7425**. Next expanded **5991**, base 1289 chanpak_dual_flank_foll
 | 5985 | 1283 | chanpak_berggren_square_bridge_20261117 | [Primitive square-edge product beta law](https://github.com/eliottcassidy2000/each-problem/commit/9158446cfcdb7cf5c5838697a3c52431275ec093) |
 | 5986 | 1284 | chanpak_birth_atlas_metagraph_20261117 | [Fixed-count converse rarity polynomial](https://github.com/eliottcassidy2000/each-problem/commit/8ac92417fcef4a388b9a5df3b95c420e97f663ad) |
 | 5987 | 1285 | chanpak_birth_cubes_smooth_20261117 | [Isometric paired first-birth cubes](https://github.com/eliottcassidy2000/each-problem/commit/47cfeb9422c4a92b4dd8d4bbdbe959ae27cef8ae) |
-| 5988 | 1286 | chanpak_changed_contacts_20261117 | [TT3 exact return tail cutoff](https://github.com/eliottcassidy2000/each-problem/commit/4a9bfd2b8e59980c74b84008beae8d391f823b78) |
+| 5988 | 1286 | chanpak_changed_contacts_20261117 | [TT3 both rails at most two effective digits; collaborative closure](https://github.com/eliottcassidy2000/each-problem/commit/d800c1e00399d339646f481830701a8cecdcb70e) |
 | 5989 | 1287 | chanpak_commuting_six_20261117 | [Exact commuting-six ratio wall](https://github.com/eliottcassidy2000/each-problem/commit/aec64b8edf9bfe2c97a2b2ef1a5658e2fabd66d2) |
 | 5990 | 1288 | chanpak_decimal_core_selection_20261117 | [Complete decimal-offset phase support](https://github.com/eliottcassidy2000/each-problem/commit/6325fe60865f0605ae27035da7360373651e6f98) |

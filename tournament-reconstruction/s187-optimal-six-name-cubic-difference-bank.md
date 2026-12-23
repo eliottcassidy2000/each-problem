@@ -1,0 +1,15 @@
+# Six-name converse cubic alone reconstructs every arc up to global reversal (S187 extension)
+
+Source [S187 even support cutoff](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session187_named_response_20261104/prime12/PROOF.md). Its exact modular half-converse cubic κ_(uv;w) is computed from disjoint odd-support path pairs of total size <=n−3. At n=6 this simplifies all the way to a sharp 14-bit named recovery theorem.
+
+For distinct u,v,w, the total support must be exactly3. In the term S_u(A)G_vw(B), since v≠w the second path uses at least two vertices, so B={v,w}, A={u}. The mirrored term interchanges u,v. Thus
+    κ_(uv;w)=A_vw+A_uw mod2,
+where A_ij denotes arc i→j. This is not an inferred spectral statistic; it is the exact mixed cubic coefficient of (F_T−F_(T^op))/2 modulo2, directly from S187's formula. Repeated-label coefficients are not needed.
+
+Orient each of the 15 unordered arc slots according to a fixed increasing reference label, obtaining bits e_ab with a<b. For two arc slots sharing w, κ gives their XOR after subtracting the known reference-orientation constants. The graph on unordered arc slots where two share a physical vertex is the line graph of K6, connected. Choose any fixed spanning tree of it. Its 14 edge comparisons reconstruct the 15 arc bits up to adding the constant all-one vector: pick the first bit arbitrarily, propagate XOR along the unique tree paths. The other choice gives the whole converse. Conversely whole converse changes each A entry to 1−A and leaves the displayed κ unchanged. Therefore each fiber is exactly the two named tournaments T and T^op.
+
+The 14 binary comparisons are information-theoretically optimal among any binary read scheme recovering a named six-tournament up to converse: there are 2^15/2=2^14 pairs. This is a count of cubic-coefficient read bits, NOT 14 raw physical two-port H queries. To compute one coefficient directly by integer Boolean finite differences needs the eight settings of its three variables for each source and its converse (all other bits zero); divide before reducing mod2. Shared assignments can be cached.
+
+This result does not imply full reconstruction on arbitrary quotient orders, or that every lone six-order modular response is nonzero: it reconstructs from the entire specified half-converse cubic bank, up to its inevitable sign/reversal ambiguity. It complements S188's separate six-endpoint-parity ambient theorem, and the peer's projective eight-SCC reconstruction. The line-graph argument connects S145 common-port matching, S171 answerable linear characters, and S172 integral star-wedge span: shared physical endpoints are enough to turn local differences into a globally complete relative orientation record.
+
+Finite control: the accompanying derivation can be checked on all 32768 labelled six-name tournaments by computing these 14 XOR comparisons; the connected-tree proof already certifies the fibers without a permutation census.

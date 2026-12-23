@@ -238,4 +238,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 104 | 5133 | S120 | [Arbitrary polynomial coefficient regular lift](../jacobian-conjecture/nemenyi-arbitrary-polynomial-coefficient-regular-lift.md) — 599689b216d2029a232221150a90b4a54e44bb32 |
 
-Current next index **5134 = opus Oct31 S69**, completed **104/5432**.
+| 105 | 5134 | opus Oct31 S69 | [Nice pair parity seam tariff](../square-sum/nemenyi-nice-pair-parity-seam-tariff.md) — 6b380174d18c1a240a1f70fcf39af1434d10115a |
+
+Current next index **5135 = opus Oct31 S70**, completed **105/5432**.

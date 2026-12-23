@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5300,
+  "next_index": 5301,
   "completed": [
     {
       "index": 5227,
@@ -447,6 +447,12 @@
       "id": "S250",
       "commit": "1ce73f7e673164df02fbd9eb1287235b01f6bb16",
       "path": "tournament-reconstruction/hardy-archive-5299-quenched-switching-packet-clt.md"
+    },
+    {
+      "index": 5300,
+      "id": "kind-pasteur:2026-11-11:S23",
+      "commit": "6453c7fda17edffbd42205c7fe207682c5e13d71",
+      "path": "tournament-reconstruction/hardy-archive-5300-projective-pairing-parity-kernel-all-dimensions.md"
     }
   ],
   "initial_manifest": {

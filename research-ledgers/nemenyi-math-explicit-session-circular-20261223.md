@@ -418,4 +418,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 194 | 5223 | opus:2026-11-06:S83 | [Parity-resolved smoothed energy constants](../tournament-spectrum/opus-s83-parity-resolved-smoothed-energy-constants.md) — a0ee30c713a25ae9dd87c4e4603c8a430a5f0d63 |
 
-Current next index **5224 = opus:2026-11-06:S84**, completed **194/5432**.
+| 195 | 5224 | opus:2026-11-06:S84 | [Narrow-window collision energy](../tournament-spectrum/opus-s84-narrow-window-collision-energy.md) — ab97eaaf5d8a9016a10f813d616617523794f4c6 |
+
+Current next index **5225 = S205**, completed **195/5432**.

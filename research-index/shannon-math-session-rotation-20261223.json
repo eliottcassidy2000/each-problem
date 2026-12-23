@@ -415,10 +415,18 @@
       "output": "chan-pak/shannon-s142-maximal-run-matching-ferrers-coefficient.md",
       "commit": "4142f51d87dd588c0c6342ab72af57fb0f2d51fb",
       "proof": "maximum return degree ν+1, exact top weighted maximum-matching factorization, sharp strong transitive-shore floor ν!2^(N−2ν); 33922 controls"
+    },
+    {
+      "index": 5157,
+      "raw_index": 5162,
+      "id": "dated-orbit_spectrum_session_20261103",
+      "output": "a000568/shannon-nov3-second-symmetry-strata-hidden-double-triangles.md",
+      "commit": "de526ec1682b001f1d3a7114c53a272cbe446c24",
+      "proof": "exact second exponential strata C3 local/diagonal, C3², C5, error O(n^9 2^-6n); conditional label-class TV; 33867 boards"
     }
   ],
-  "next_index": 5157,
-  "next_id": "dated-orbit_spectrum_session_20261103",
+  "next_index": 5158,
+  "next_id": "S143",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -447,6 +455,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5162,
+  "raw_next_index": 5163,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

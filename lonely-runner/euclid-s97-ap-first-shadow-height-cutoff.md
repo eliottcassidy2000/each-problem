@@ -1,0 +1,20 @@
+# S97 — sharp height cutoff for first-shadow bases on AP cores
+
+Source [mac-mini S97](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2229-from-mac-mini-2026-07-14-mac-mini-s96-honest-negative.md) adjacent S96 and [actual S97](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2231-from-mac-mini-2026-07-14-mac-mini-s97-the-k13-shadow.md). The latter gave a first-tooth certificate for single-killer outlier 182m and conjectured uniformity empirically. Earlier S303 refuted uniformity for broader primitive covering sets; this new result is about the exact AP-body threshold.
+
+Let q>=3, C={1,...,q-1,v}, v>=q. Put d=1/(q+1). For a reduced base a/k, 1<=a<k<q, consider only the first nonwrapping safe interval to the right:
+L=max( d/w : w in C, k|w), U=min((1-d-r_w/k)/w : w in C), r_w=aw mod k. A (strict) certificate is L<=U (L<U). Nonzero starting residues already lie strictly between d and 1-d, hence this is exactly the first component after lifting all zero clocks; no later wrapping is included.
+
+**Theorem.** For any q, the largest outlier v permitting a smaller base k<q with a weak first-shadow certificate is q(q-1). The largest allowing strict first-shadow certificate is (q-1)^2. For v>(q-1)^2 a weak certificate exists only at v=q(q-1) and k=q-1. Its complete list of rightward base numerators is a=q-2, and also a=(q-2)/2 when q is even.
+
+Proof: small clock k forces Δ>=1/((q+1)k), while outlier v forces Δ<=(qk-(q+1)r)/(k(q+1)v), r=av mod k. Thus v<=qk-(q+1)r. If (q-1)k<v<qk, set D=qk-v, 1<=D<k. Coprimality gives r>=1 and the inequality requires D> = q+1, impossible. Hence every feasible v <= (q-1)k or v=qk; equality qk allows only L=U. For k<=q-2, qk <= (q-1)^2-1. This proves upper bounds and isolates the sole exceptional height.
+
+Set k=q-1 and a=k-1. At Δ0=1/((q+1)k), each clock w<k has fractional part 1-wq/(k(q+1)), strictly between d and 1-d, while w=k has fraction d. For v=qk, fraction of far clock is 1-d, so weak certificate holds. For v=k², the far fraction is k/(q+1), strictly between d and 1-d. Perturb Δ upward slightly to make every inequality strict. These attain both bounds.
+
+At exceptional v=qk, Δ fixed at Δ0. There is unique w in 1,...,k-1 with aw≡-1 mod k. Its first upper bound at Δ0 requires w<=q+1-k=2. The case w=1 means a=k-1. The case w=2 requires odd k and a=(k-1)/2. To verify latter, even w gives fractional part 1-w/(2(q+1)); odd w gives 1/2-w/(2(q+1)) (including w=k). Both satisfy the weak bounds. Exhaustive.
+
+Consequently S97 single-killer v=q(q+1)m (q=13, v=182m) is beyond the smaller-chart cutoff for every m: base 13 is not just sufficient but the *first possible denominator* in the stated grammar. At q=13, v=156 first appears only at a/k=11/12 with Δ=1/168; strict certificates already stop at v=144. The correction is not a global counterexample; later wrapping and other clocks could still produce a witness.
+
+176,593 exact cross-multiplied interval checks: q=3..36, v=(q-1)^2..q(q-1)+10, all reduced 1<=a<k<q. Check sharp maxima and the exceptional height. For each, start L=0, U=1, update by the fractions in the definition; all operands are integers with no rounding. Separate exceptional numerator direct check q=3..16.
+
+Connections: S96's Farey correction is a finite marked denominator not supplied by a global congruence; S310's capped-envelope dilation keeps the actual phase rather than raw height; old square-sum node→edge threshold and Gilbreath first-hit Young wall share the distinction between an allowed later hit and one in the first chamber. Peer S148's radial vs angular detector similarly has two independent constraints. Here the two marks are outlier phase r and small shadow k; ignoring either loses the sharp gap q-1. Numerical echoes 144 and 156 at q13 are exact algebraic consequences of k² and qk, not claims about a different conjecture.

@@ -72,4 +72,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 21 | 5050 | S53 | [Cooper dyadic exponent exception bound](../modular-forms/nemenyi-cooper-dyadic-clock-exceptional-exponents.md) — e4d4a085104b4afae6ba15110c123e26a404dd7a |
 
-Current next index **5051 = S54**, completed **21/5432**.
+| 22 | 5051 | S54 | [Optimal arbitrary endpoint blocker bank](../tournaments/nemenyi-optimal-unrestricted-endpoint-blocker-query-bank.md) — a84b5c4a14f470572c9c8572f5b84d7417be1b89; S53 provenance correction be9bad88f5b631a6b2c7430c566e5c0d8a85ce93 |
+
+Current next index **5052 = S55**, completed **22/5432**.

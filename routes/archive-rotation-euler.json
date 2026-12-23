@@ -238,9 +238,17 @@
     {
       "session": 183,
       "path": "chan-pak/archive-s183-finite-diamonds-versus-recursion.md"
+    },
+    {
+      "session": 184,
+      "path": "chan-pak/archive-s184-carrier-escape-test.md"
+    },
+    {
+      "session": 185,
+      "path": "chan-pak/archive-s185-exact-clock-drift.md"
     }
   ],
-  "next": "00-navigation/S184.md",
+  "next": "00-navigation/S186.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",

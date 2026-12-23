@@ -61,7 +61,7 @@ For r<=3 every saturated sector has full rank because binom(2r-2,r-1)=r!. All fe
 
 The 679 upper bound needs more than the saturated rank. In the full even epsilon sector t=4 the kernel has dimension 140=35*4. Restrict to t=2 by deleting the 105 all-one epsilon columns (all e_i=0). The projection of the full kernel onto these 105 deleted coordinates has all named-edge marginals zero: the inverse Walsh value at e=0 sums over all orientations of M, and every sector kernel annihilates the single-entry minors. The incidence rank of edges versus perfect matchings on 8 labels is 21. Proof: edge weights summing to zero on every matching obey c_ab+c_cd=c_ac+c_bd=c_ad+c_bc for every distinct quadruple (complete the other four labels arbitrarily). These four-point relations force c_ij=u_i+u_j: fix two labels, subtract exchange equations, then use any further distinct labels to obtain a common additive potential. Conversely such weights have constant matching sum sum u_i, so the zero-sum relations have dimension 7. There are 28 edges, hence rank 21. The image on deleted coordinates has dimension at most 105-21=84. The surviving kernel therefore has dimension at least 140-84=56, giving rank<=735-56=679. The modular computation below attains it. For t=0,1 the column bound is sharp.
 
-Thus the archive's exact response dimensions through six extend to orders seven, eight, nine: 2668, 13028, 65908. At order ten a genuine deficiency occurs: the (r,t,s)=(4,2,0) profile occurs C(10,8)=45 times, losing 56 each. The only remaining block at order ten is (r,t)=(5,0), with 945 columns. Using minors of sizes 0,1,2 alone gives certified modular rank 819 (15,876 rows), hence the all-attachment rank at order ten is between 344980 and 345106. No earlier order has any deficit. The unnormalized source law dimension is used here (subtract one varying coordinate for normalized laws).
+Thus the archive's exact response dimensions through six extend to orders seven, eight, nine: 2668, 13028, 65908. At order ten a genuine deficiency occurs: the (r,t,s)=(4,2,0) profile occurs C(10,8)=45 times, losing 56 each. The only remaining block at order ten is (r,t)=(5,0), with 945 columns. Minors of sizes 0,1,2 alone give modular rank 819 (15,876 rows); using the full 31,752-row bank, even just its first 2,500 rows after the specified seeded shuffle attains rank 945 modulo 101. Consequently the exact all-attachment rank at order ten is **345106**, or 345105 varying coordinates under normalization. No earlier order has any deficit. The unnormalized source law dimension is used here (subtract one varying coordinate for normalized laws).
 
 ## Exact finite rank replay
 
@@ -71,7 +71,7 @@ The following standalone JavaScript builds the minor bank and eliminates modulo 
 
 function matchings(xs){if(!xs.length)return [[]];let [a,...rest]=xs,out=[];for(let i=0;i<rest.length;i++)for(let m of matchings(rest.filter((_,j)=>j!==i)))out.push([[a,rest[i]],...m]);return out}
 function pc(x){let c=0;while(x){x&=x-1;c++}return c}
-function calc(r,t,p,limit,maxMinor=r){
+function calc(r,t,p,limit,maxMinor=r,maxRows=Infinity){
 let all=(1<<(2*r))-1,M=matchings(Array.from({length:2*r},(_,i)=>i)),E=Array.from({length:1<<r},(_,i)=>i).filter(x=>pc(x)<=t&&(pc(x)-t)%2===0),n=M.length*E.length,rows=[];
 for(let A=1;A<=all;A+=2){if(pc(A)!==r)continue;let AA=[],BB=[];for(let j=0;j<2*r;j++)((A>>j&1)?AA:BB).push(j);let B=all^A;
 let mm=M.map(m=>{let dir=0,perm=Array(r);for(let j=0;j<r;j++){let [u,v]=m[j];if((A>>u&1)===(A>>v&1))return null;if(!(A>>u&1)){[u,v]=[v,u];dir|=1<<j;}perm[AA.indexOf(u)]=BB.indexOf(v);}return {dir,perm}})
@@ -86,11 +86,12 @@ rows.push(row)
 }}
 let seed=123456789;for(let i=rows.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;let j=seed%(i+1);[rows[i],rows[j]]=[rows[j],rows[i]]}
 let piv=[],nr=0,inv=[0];for(let i=1;i<p;i++){let j=1;while(i*j%p!==1)j++;inv[i]=j;}
-for(const a of rows){for(let j=0;j<n;j++){if(!a[j])continue;if(piv[j]){let c=a[j],b=piv[j];for(let k=j;k<n;k++)a[k]=(a[k]+p*p-c*b[k])%p;}else{let c=inv[a[j]];for(let k=j;k<n;k++)a[k]=a[k]*c%p;piv[j]=a;nr++;break;}}if(nr===limit)break;}
+for(const a of rows.slice(0,maxRows)){for(let j=0;j<n;j++){if(!a[j])continue;if(piv[j]){let c=a[j],b=piv[j];for(let k=j;k<n;k++)a[k]=(a[k]+p*p-c*b[k])%p;}else{let c=inv[a[j]];for(let k=j;k<n;k++)a[k]=a[k]*c%p;piv[j]=a;nr++;break;}}if(nr===limit)break;}
 return {r,t,cols:n,rows:rows.length,rank:nr}
 }
 for (let t=0;t<=4;t++) console.log(calc(4,t,101,Math.min(700,[105,420,735,840,840][t])));
 console.log(calc(5,0,101,945,2));
+console.log(calc(5,0,101,945,5,2500));
 ```
 
 ## Cross-links

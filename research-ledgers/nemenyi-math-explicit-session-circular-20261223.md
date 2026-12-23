@@ -19,3 +19,9 @@ Next: **51 = S37**. The four completed supplementary dated-packet passes are not
 ## Reconciliation to full named historical scan
 
 The expanded [4,279-record manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv) merges explicit agent/date/session commit prefixes with the former index at the same frozen math source. Its chronological ordering is binding for the remainder of this rotation. Preserve the randomly chosen S33 anchor, now index **3893** (zero-based). Verified S33–S36 occupy 3893–3896 consecutively, so no new entries intervene. Next **3897 = S37**, count 4/4279 completed. Complete through index 4278, wrap to 0, and stop when the next index is 3893. These are identifiable records, not a claim that every historical session is recoverable.
+
+| Pass | Expanded index | Session | Verified each-problem result |
+|---:|---:|---|---|
+| 5 | 3897 | S37 | [Exact cycle-gas real-root count](../a000568/nemenyi-one-back-arc-cycle-gas-exact-real-root-count.md) — af5fa3df555a7ad1adc4df3fc9340bbe5c99712a |
+
+Current next index: **3898** (S38). Completed 5/4279.

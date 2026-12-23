@@ -1039,9 +1039,13 @@
     {
       "session": "kind-pasteur:2026-11-13:S30",
       "path": "chan-pak/archive-kps-s30-joint-observer-collisions.md"
+    },
+    {
+      "session": 290,
+      "path": "chan-pak/archive-s290-marked-transform-inverse.md"
     }
   ],
-  "next": "05-knowledge/results/session290_core_descent_20261113",
+  "next": "05-knowledge/results/session291_cluster_ports_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1062,7 +1066,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S290",
+  "next_session_id": "S291",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

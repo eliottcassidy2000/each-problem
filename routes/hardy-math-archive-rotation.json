@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5280,
+  "next_index": 5281,
   "completed": [
     {
       "index": 5227,
@@ -327,6 +327,12 @@
       "id": "S234",
       "commit": "3cb8e4395642a373749182b632dba8182e0033f8",
       "path": "digraphs/hardy-math-lap-053-s234-subdivision-fixed-strong-counts.md"
+    },
+    {
+      "index": 5280,
+      "id": "S235",
+      "commit": "37b4a79bf2eb52f0fe48d38def0f5737d848add2",
+      "path": "digraphs/hardy-math-lap-054-s235-complement-forest-newton-smith.md"
     }
   ],
   "initial_manifest": {

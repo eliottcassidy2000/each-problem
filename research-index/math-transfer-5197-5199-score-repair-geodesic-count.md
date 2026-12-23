@@ -1,0 +1,19 @@
+# Math archive transfer 5197–5199: count all shortest one-unit score repairs
+
+- **5197 / kind-pasteur S11:** [two-port seam transfer](https://github.com/eliottcassidy2000/math/commit/e63062ab45e47a64f588194c3f04b689a516be00). A transitive interval between named ports adds three slots per intermediate vertex. Plane-preserving seam words have even determinant; the order-eight alphabet still cannot self-cover under the stated test.
+- **5198 / opus S72:** [path-weighted deletion tower](https://github.com/eliottcassidy2000/math/commit/f3102b5d0d3cba4cefe08602f147af86fbac3bc1). The checked injectivity through ten refers to the weighted merged deck, not to the ordinary merged deletion deck at all orders. The odd-order recurrence retains H−2hc rather than H alone.
+- **5199 / opus S73:** [corrected single-cycle floor](https://github.com/eliottcassidy2000/math/blob/4884563b3211a656f42c36d640ad65b29af31ccc/05-knowledge/results/single_cycle_floor_crevasses_lorentzian_joins_20261104.md). The bottom band is only part of the uniquely Hamiltonian stratum. The one-arc join identity is credited as known; a named crossing gives the cycle-count product.
+
+## Exact distance-conditioned count and its equality carriers
+
+[Heraclitus S20at](https://github.com/eliottcassidy2000/each-problem/commit/04e10e63019f58ac048dfca58198c5f4b02739be) proves the transshipment law for correcting tournament scores. Suppose the proposed correction transfers just one win from a named u to a named v, and the directed distance from u to v is L≥2. At fixed n and L, the **maximum number of distinct minimum arc-flip repairs** is
+
+    q^(L−1−r) (q+1)^r,   where n−2=q(L−1)+r and 0≤r<L−1.
+
+The exact equality graphs are ordered layers {u}, V₁,…,V_(L−1), {v}, whose interior sizes are q or q+1. Every consecutive layer pair points entirely forward, every nonconsecutive pair entirely backward, and each interior tournament is arbitrary. The n−1 correction-distance extremal is therefore unique up to labels: forward only on consecutive names. At distance n−2 there are at most two optimal repairs (for n≥4), with equality exactly in the layered family having a single double interior layer.
+
+**Proof.** Reversing u→v via a directed path gives the specified one-unit transfer and leaves every interior score unchanged. Conversely any set of flipped arcs with that imbalance decomposes into a u→v path and directed cycles; a minimum repair has no cycles and is precisely a shortest path. At distance L, each shortest path takes exactly one vertex from each of the L−1 interior distance layers among vertices lying on shortest paths. If these layers have sizes a_i, their product bounds the number of paths. The sum of sizes is at most n−2. Moving one unit from a size x to y with x≥y+2 increases the product, and using any omitted vertex increases it if added to a layer. This gives the stated upper bound with the displayed equality sizes.
+
+To attain the product every layer tuple must be a path, forcing all consecutive arcs forward. A nonconsecutive forward arc would shorten u→v by joining a shortest prefix and suffix, so such arcs all point backward. Conversely this layered orientation makes progress by at most one layer per step, so every tuple is a shortest path and no shorter path exists. For n=4,L=2 the same formula gives two; L=1 has the unique direct-arc repair and is separate.
+
+The graph family is a literal layered analogue of S11's marked slots, rather than a scalar analogue of S72's deck. In the score-fiber context it sharpens [the five-level decoder obstruction](https://github.com/eliottcassidy2000/each-problem/commit/881f2ae3e68a7d83d3543b79ccc2143827810b5e) in a separate direction: that is a posterior optimality move inside one fiber, while this enumerates minimum corrections between neighboring fibers.

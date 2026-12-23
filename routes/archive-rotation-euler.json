@@ -1511,9 +1511,13 @@
     {
       "session": "kind-pasteur:2026-03-06:S25e",
       "path": "tournament-tiling/archive-mar06-s25e-frobenius-transfer-full-row.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-06:S25f",
+      "path": "tournament-tiling/archive-mar06-s25f-signed-forest-trace.md"
     }
   ],
-  "next": "745d2f9883cfe5fe780a1d374e670b98d86d2dd7",
+  "next": "d8f3d98a2b1440b68565bbca07f06cdfa0918ecc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1534,7 +1538,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-06:S25f",
+  "next_session_id": "kind-pasteur:2026-03-06:S25g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

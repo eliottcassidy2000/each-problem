@@ -835,9 +835,13 @@
     {
       "session": 250,
       "path": "tournament-tiling/archive-s250-krawtchouk-ball-read.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-11:S23",
+      "path": "chan-pak/archive-20261111-s23-two-port-determinant-test.md"
     }
   ],
-  "next": "8e1b11b615a3ac111ac1baacaa5a26060b27139d",
+  "next": "3ceb4dd7a973846c5575613cdac216848c823461",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -858,7 +862,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-11:S23",
+  "next_session_id": "kind-pasteur:2026-11-11:S24",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

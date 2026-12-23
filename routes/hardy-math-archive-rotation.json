@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5325,
+  "next_index": 5326,
   "completed": [
     {
       "index": 5227,
@@ -597,6 +597,12 @@
       "id": "S269",
       "commit": "69c684201a6af6f91b93072595adf59d3333c377",
       "path": "chan-pak/hardy-5324-Moon-dyadic-septenary-unit-controller.md"
+    },
+    {
+      "index": 5325,
+      "id": "S270",
+      "commit": "421efa2fa89fc265f7d0b1c829ef1c13c8a425fe",
+      "path": "tournament-enumeration/hardy-5325-marked-Burnside-Hamilton-mass.md"
     }
   ],
   "initial_manifest": {

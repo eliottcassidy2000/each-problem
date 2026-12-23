@@ -599,10 +599,18 @@
       "output": "chan-pak/shannon-s164-zsigmondy-guard-chain-and-exact-factor-fibers.md",
       "commit": "a0f7425714c1e4d366606b6dbb31deb013795c83",
       "proof": "Bang-Zsigmondy fixes full nonexceptional exponent multiset of product(2^a+1) up to 3 power; exact fixed arity decoder and +2 chain cap two inside guard bank, degree bound two protected shores, T4 monotone +4 cap,820+3600 checks"
+    },
+    {
+      "index": 5180,
+      "raw_index": 5185,
+      "id": "S165",
+      "output": "tournament-representation/shannon-s165-sharp-growing-slot-plancherel-threshold.md",
+      "commit": "974f7c710b73d9bce23a8e0e920540494dcde1eb",
+      "proof": "sharp growing slot rank n^(2/3) Plancherel threshold via exact chi-square formula, weighted unused-slot factorial moment asymptotic and central transposition second moment; strong witnesses;4040 controls"
     }
   ],
-  "next_index": 5180,
-  "next_id": "S165",
+  "next_index": 5181,
+  "next_id": "S166",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -631,6 +639,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5185,
+  "raw_next_index": 5186,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

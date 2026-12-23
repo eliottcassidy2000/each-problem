@@ -1239,9 +1239,13 @@
     {
       "session": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
       "path": "pi-digits/archive-coset-punctured-radix-convolution.md"
+    },
+    {
+      "session": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
+      "path": "pi-digits/archive-large-coordinate-affine-repair.md"
     }
   ],
-  "next": "sessions/2026-12-22_coordinate_cube_anisotropy_threshold",
+  "next": "sessions/2026-12-22_decimal_grid_phase_hausdorff_spectrum",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1262,7 +1266,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
+  "next_session_id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

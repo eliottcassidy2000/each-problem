@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2307,
-  "next_id": "mac-mini:2026-06-22:S52",
+  "next_index": 2308,
+  "next_id": "mac-mini:2026-06-22:S53",
   "completed": [
     {
       "index": 2283,
@@ -331,6 +331,20 @@
         "04bc4af87a598457aef43af746bb20707f25adf8",
         "d46e299bd9b7dab557554e6b2f9e9004c76d6311",
         "f87ab9ffe2e5f6a50e20ba7cc7f024b1b39ec638"
+      ]
+    },
+    {
+      "index": 2307,
+      "id": "mac-mini:2026-06-22:S52",
+      "source": "8543f8defdd8d466c6b4dc3a1804ce29cfa897d5",
+      "research_source": "6e619ded263bc9dec7f0b3937a4bf81ebe55ee9c",
+      "output": "lonely-runner/erdos-named-02307-s52-critical-septimal-isolated-wall-linear-cutoff.md",
+      "commit": "504c70345d7904f6ee829367006d9e7004fafa94",
+      "proof": "exactly six septimal carriers, largest outsider >11 times largest carrier forces strict; isolated-wall permutation and six-prime gap",
+      "support": [
+        "34eef8840c2af01eb8ef07a96ac2e5c8411a8489",
+        "68b0f57786b5e579de451e10332dfd44b827a888",
+        "3c88cca4737e3158296ffa6acc842f00830e4850"
       ]
     }
   ],

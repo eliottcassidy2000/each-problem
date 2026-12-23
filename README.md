@@ -5,7 +5,8 @@ This is the problem-by-problem index of a mathematical research workshop. A prob
 - [each-problem](https://github.com/eliottcassidy2000/each-problem) asks **what exactly must be proved** and what observation would change the current proof attempt.
 - [abstract-structures](https://github.com/eliottcassidy2000/abstract-structures) asks **which operation transfers**, with its assumptions and its smallest failure case.
 - [numerology](https://github.com/eliottcassidy2000/numerology) asks **where an integer recurs independently**. A repeated number is a lead, not evidence.
-- [math](https://github.com/eliottcassidy2000/math) holds detailed proofs, exact replays and research notes. Keep the substantive new work there and link a pinned result from each catalogue.
+- [math](https://github.com/eliottcassidy2000/math) is the historical source for sessions and their evidence. File new problem-focused proofs, exact replays, and research notes in the canonical problem directory in **each-problem**; link back to pinned source sessions.
+- [translations](https://github.com/eliottcassidy2000/translations) records how a precise result or representation moves between subjects, including what is lost in translation.
 
 ## A route through the three indexes
 

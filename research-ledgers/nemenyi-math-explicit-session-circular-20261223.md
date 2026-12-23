@@ -112,4 +112,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 41 | 5070 | S66 | [Full divisor-cube symmetry orientation defect](../aliquot/nemenyi-full-divisor-cube-signed-orientation-defect.md) — 8728d32c400354eceac9d199bee38270f0406d43 |
 
-Current next index **5071 = S67**, completed **41/5432**.
+| 42 | 5071 | S67 | [Quantitative pair-free core deficit law](../a000568/nemenyi-pair-free-core-quantitative-deficit-law.md) — c0f181b1cf0d7f89c606de3f60dcae131ad3ac2c |
+
+Current next index **5072 = S68**, completed **42/5432**.

@@ -1395,9 +1395,13 @@
     {
       "session": "opus:2026-03-05:S6",
       "path": "tournament-tiling/archive-mar05-opus-s6-tribonacci-exact-packing-coefficients.md"
+    },
+    {
+      "session": "opus:2026-03-05:S7",
+      "path": "tournament-tiling/archive-mar05-opus-s7-sharp-conflict-cycle-orders.md"
     }
   ],
-  "next": "f3a02a719c899c5d52ea60c684c5944133a95fee",
+  "next": "52bf123639ae9c6a9c58fce9c62a5ba9f07f3050",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1418,7 +1422,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S7",
+  "next_session_id": "opus:2026-03-05:S8",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

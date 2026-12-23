@@ -1127,9 +1127,13 @@
     {
       "session": 314,
       "path": "tournament-enumeration/archive-s314-weighted-line-quotient.md"
+    },
+    {
+      "session": 315,
+      "path": "chan-pak/archive-s315-self-converse-spectrum-closure.md"
     }
   ],
-  "next": "05-knowledge/results/session315_dyadic_pairing_20261113",
+  "next": "05-knowledge/results/session316_hinge_and_signed_repairs_20261113",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1150,7 +1154,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S315",
+  "next_session_id": "S316",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

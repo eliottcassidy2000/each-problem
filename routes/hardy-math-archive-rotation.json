@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5240,
+  "next_index": 5241,
   "completed": [
     {
       "index": 5227,
@@ -87,6 +87,12 @@
       "id": "S206",
       "commit": "27dd33a2344f34eebe3f98601809a4912d12fa3e",
       "path": "tournaments/hardy-math-lap-013-s206-joint-crt-bank-obstruction.md"
+    },
+    {
+      "index": 5240,
+      "id": "S207",
+      "commit": "1f107cdbf6459edffc29b78220a733024355eaf3",
+      "path": "tournaments/hardy-math-lap-014-s207-tribonacci-diagonal-receiver.md"
     }
   ],
   "initial_manifest": {

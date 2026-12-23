@@ -467,9 +467,17 @@
     {
       "session": "opus:2026-11-04:S72",
       "path": "a000568/archive-20261104-endpoint-weighted-deck.md"
+    },
+    {
+      "session": "opus:2026-11-04:S73",
+      "path": "chan-pak/archive-20261104-join-cycle-reversal.md"
+    },
+    {
+      "session": "opus:2026-11-04:S74",
+      "path": "chan-pak/archive-20261104-shelor-cut-arc-moments.md"
     }
   ],
-  "next": "4884563b3211a656f42c36d640ad65b29af31ccc",
+  "next": "232d873615f9fbdd71955fb6d7cc6913dfe30556",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -483,7 +491,7 @@
     "anchor_zero_based": 4054,
     "rule": "Traverse the pinned TSV cyclically from S173, skipping only receipts already filed for the same ID. Map orbit_spectrum_session_20261103 to dated-orbit_spectrum_session_20261103. Resolve source refs before filing. Legacy order array is prior cohort provenance, not the current queue."
   },
-  "next_session_id": "opus:2026-11-04:S73",
+  "next_session_id": "opus:2026-11-04:S75",
   "previous_manifest": {
     "path": "routes/archive-rotation-hadamard-manifest.json",
     "commit": "e7d94d35d4439678dd74756057ba08a53d7d4471",

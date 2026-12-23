@@ -650,11 +650,15 @@
     {
       "id": "S277",
       "commit": "87178cc5ad0c3f3902b65802b95193a3cc380a83"
+    },
+    {
+      "id": "S278",
+      "commit": "3aa67822f635358cd2658095e9d23e9a6343b3da"
     }
   ],
-  "next_id": "S278",
-  "next_index": 5333,
-  "coverage_note": "155/5413 consecutive unique historical sessions verified, source read-only; S277 absolute rational moment recovery for every fixed tournament quotient. Next S278.",
+  "next_id": "S279",
+  "next_index": 5334,
+  "coverage_note": "156/5413 consecutive unique historical sessions verified, source read-only; S278 fixed-order marked defect coefficient DP. Next S279.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -677,5 +681,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S278.md|05-knowledge/results/session278_signed_corrections_20261112"
+  "next_source": "00-navigation/S279.md|05-knowledge/results/session279_interval_tightening_20261112"
 }

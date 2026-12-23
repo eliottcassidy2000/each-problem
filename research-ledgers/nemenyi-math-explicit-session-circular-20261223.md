@@ -404,4 +404,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 187 | 5216 | S200 | [Higher dyadic fiber divisibility and mod4 census](../tournament-spectrum/s200-higher-dyadic-fiber-divisibility.md) — aa3cd76f48a67aa96ec85e98996ca9ae896546f3 |
 
-Current next index **5217 = S201**, completed **187/5432**.
+| 188 | 5217 | S201 | [All-length central word normal form](../tournament-spectrum/s201-all-length-central-word-normal-form.md) — 3d7508b997b060dd8cb2e413955e1634bce28adc |
+
+Current next index **5218 = S202**, completed **188/5432**.

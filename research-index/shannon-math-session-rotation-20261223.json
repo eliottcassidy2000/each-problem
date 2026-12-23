@@ -455,10 +455,18 @@
       "output": "chan-pak/shannon-s146-six-base-carrier-and-prime-wheel-hazard.md",
       "commit": "ad020251fae770325d2321bffc5f74148a1628fd",
       "proof": "Θ(6^n/n) full attachment mean capacity, constants 3/(32π),3/(16π), profile trace bounds n11–16; full arbitrary stride prime wheel hazard, 4000 cases"
+    },
+    {
+      "index": 5162,
+      "raw_index": 5167,
+      "id": "S147",
+      "output": "square-sum/shannon-s147-sparse-triangle-free-skeleton-and-diameter.md",
+      "commit": "19cfdbd334d45d5fcb4602d40e2717df1f64c768",
+      "proof": "permanent triangle-free sparse skeleton degree4 exact, n/√2+sharp parity square-root oscillation+O(log n); infinite diameter3, eventual prefix ≤5; 8711 factor and 159600 routing checks"
     }
   ],
-  "next_index": 5162,
-  "next_id": "S147",
+  "next_index": 5163,
+  "next_id": "S148",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -487,6 +495,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5167,
+  "raw_next_index": 5168,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

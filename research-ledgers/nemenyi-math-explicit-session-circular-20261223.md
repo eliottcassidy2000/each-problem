@@ -174,4 +174,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 72 | 5101 | S88 | [Divisor resampling optimal signed tariff](../aliquot/nemenyi-resampling-optimal-signed-word-tariff.md) — 4c3e2bb220012352ec146fb1fbc489e016b0a4b9 |
 
-Current next index **5102 = S89**, completed **72/5432**.
+| 73 | 5102 | S89 | [Aligned-channel deeper low-bit checks](../tournament-class-counts/nemenyi-aligned-channel-deeper-low-bit-checks.md) — a75fcd79de6c7525d40f5057daabb8890f58454f |
+
+Current next index **5103 = S90**, completed **73/5432**.

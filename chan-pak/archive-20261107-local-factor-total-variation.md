@@ -1,0 +1,5 @@
+# The two-root-change local factor has one exact bias coordinate
+
+[Reviewed kind-pasteur S15, THM-4916 with MISTAKE-734](https://github.com/eliottcassidy2000/math/commit/d4bae35f728e9237e257283c4781617da50b7d89) computes the fixed-letter-count two-J limiting mass at each odd prime p. Write (β=(3p-2)/(2p^3)). Relative to uniform it is (1+(p-1)β) at zero and (1-β) elsewhere. In probability coordinates this is exactly ((1-β)U+β\delta_0), with U uniform. Hence total variation from uniform is ((1-1/p)β), of order p⁻², and every nontrivial additive Fourier coefficient is β. At p=3, this gives TV 7/81. The old “all nonzero classes weak” wording becomes one marked atom on a uniform background at each fixed prime.
+
+An important limit on the transfer: the source explicitly finds nonmultiplicativity across primes, so these single-prime mixture descriptions cannot be multiplied to predict the composite-modulus receiver. The missing datum is the joint distribution of the confinement events. Nor does this limiting word measure prove deterministic target occupancy.

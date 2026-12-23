@@ -362,4 +362,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 166 | 5195 | S179 | [Sharp semilinear generator denominator](../collatz/s179-sharp-semilinear-generator-denominator.md) — e368132e2e6a6a29c6351cecc371c8a680b5f4b7 |
 
-Current next index **5196 = S180**, completed **166/5432**.
+| 167 | 5196 | S180 | [Sharp branch-layer clock injection](../tournament-spectrum/s180-sharp-branch-layer-clock-injection.md) — 7ec8c22d21840c034b115784743c07596c3805d6 |
+
+Current next index **5197 = S181**, completed **167/5432**.

@@ -1,10 +1,10 @@
 # March 7 kind-pasteur S27: the imaginary trace on every order-nine circulant
 
-[Historical S27](https://github.com/eliottcassidy2000/math/commit/a146ff9ba5bff33b661ee08898b8436e61fe4cac) asks whether the zero test at r=i/2 still selects Hamilton maximizers at nine. It does not even select the maximizer **within circulants**: none of the sixteen connection sets gives zero.
+[Historical S27](https://github.com/eliottcassidy2000/math/commit/a146ff9ba5bff33b661ee08898b8436e61fe4cac) asks whether the zero test at r=i/2 still selects Hamilton maximizers at nine. None of the sixteen circulant connection sets gives zero, including the best of that family.
 
 Let h_f be the forward-edge histogram and use the archive normalization of W. Then
     W(i/2) = ((i−1)/2)^(n−1) Σ_f h_f (−i)^f.
-Indeed (i+1)/(i−1)=−i. Thus the zero condition is exactly equality of the histogram totals in opposite residue buckets 0 versus 2 and 1 versus 3 modulo four. Reflection h_f=h_(n−1−f) makes one equality redundant at odd n (one of the two is then automatic or their signs are linked, depending on n mod 4). This is an exact two-bucket test, not a positivity argument for its nonvanishing.
+Indeed (i+1)/(i−1)=−i. Thus the zero condition is exactly equality of the histogram totals in opposite residue buckets 0 versus 2 and 1 versus 3 modulo four. Reflection h_f=h_(n−1−f) makes one equality redundant at odd n (the 1-versus-3 equality is automatic when n≡1 mod 4, and the 0-versus-2 equality is automatic when n≡3 mod 4). This is an exact two-bucket test, not a positivity argument for its nonvanishing.
 
 An independent computation multiplies each path factor by 2, so it uses integer Gaussian edge weights ±1+i. For order nine, choose exactly one from each opposite pair in Z/9. The triples (multiplicity,H,2^8 W(i/2)) are (4,3159,124416), (6,3267,92160), (6,3357,87552), grouping connection sets, not presuming that every vertex-transitive tournament is cyclic. Consequently the restricted best H=3357 has W(i/2)=342. The all-tournament maximizer at nine, and whether a noncirculant can hit zero, are not settled by this result.
 

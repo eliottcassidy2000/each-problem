@@ -1,0 +1,7 @@
+# March 6 S25c: unsigned failed joins do not vanish under positional uniformity
+
+[Historical split-pair script](https://github.com/eliottcassidy2000/math/blob/8a9dfdf6e8970a23394f79d5a743aeb7a9610ea4/04-computation/split_pairs_always_ham.py) proposes that every valid pair of split paths concatenates in a position-uniform tournament. That unsigned statement is false even on a five-vertex circulant. It should not be confused with the separate signed NONHAM conjecture.
+
+A literal order-five witness is the cyclic tournament i→j at differences {1,2} mod 5. Translation makes it position-uniform, and the arc 0→4 is absent. There are valid splits with first path ending at 0 and second starting at 4: for example (2,3,0) and (4,1) uses 2→3, 3→0 and 4→1. These paths cover all vertices, yet cannot concatenate because 0 does not beat 4. This provides an unsigned failure even under vertex transitivity. Position-uniformity counts a one-vertex marginal, not a promise about all two-end joins.
+
+For the signed quantity the situation is different. There is one compensating valid split, (3,0) and (4,1,2), with first core size one rather than two. Direct enumeration of the eight subsets gives just these two splits. The signed total is zero while the unsigned count is two. Thus the witness does not disprove the signed scalar transfer claim. Its purpose is to remove an invalid stronger intermediate assertion. This matches March S3's distinction between actual missed insertions and their cancelling signed residual, and S24's local signed hole kernel.

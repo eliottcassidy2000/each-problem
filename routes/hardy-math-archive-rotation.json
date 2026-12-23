@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5266,
+  "next_index": 5267,
   "completed": [
     {
       "index": 5227,
@@ -243,6 +243,12 @@
       "id": "S226",
       "commit": "9539109c5d5a047968b02cc2a2d26673fa16156e",
       "path": "tournaments/hardy-math-lap-039-s226-universal-integral-context-observer.md"
+    },
+    {
+      "index": 5266,
+      "id": "S227",
+      "commit": "ffcffa0edbc40f5ed5fa8083586d621e518ac0cf",
+      "path": "tournaments/hardy-math-lap-040-s227-physical-dyadic-ghosts.md"
     }
   ],
   "initial_manifest": {

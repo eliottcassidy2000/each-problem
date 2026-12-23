@@ -288,4 +288,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 129 | 5158 | S142 | [Exact closing-edge path cover defect](../tournament-spectrum/s142-closing-edge-path-cover-defect.md) — f87ade349160373ceaaa131d1337c278f95acbb9 |
 
-Current next index **5159 = S143**, completed **129/5432**.
+| 130 | 5159 | S143 | [Sharp binary carousel arc decoder](../tournament-reconstruction/s143-sharp-binary-carousel-arc-decoder.md) — a3466201c1dd16ea9bf496b6c08bed30507b335e |
+
+Current next index **5160 = S144**, completed **130/5432**.

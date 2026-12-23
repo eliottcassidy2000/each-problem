@@ -272,4 +272,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 121 | 5150 | S134 | [Complete induced gain-six classification](../chan-pak/nemenyi-complete-induced-gain-six-classification.md) — 472b597c7abf945a140981ace4a2afab922a9730 |
 
-Current next index **5151 = S135**, completed **121/5432**.
+| 122 | 5151 | S135 | [Certified eventual PRIMEGAME basin enclosure](../fractran/nemenyi-primegame-certified-eventual-basin-enclosure.md) — 08ac3b696da11d3a41a2e68e585bfebd1b2957fd |
+
+Current next index **5152 = S136**, completed **122/5432**.

@@ -1303,9 +1303,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S4",
       "path": "tournament-tiling/archive-mar05-s4-seam-conditional-chaos.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S5",
+      "path": "tournament-tiling/archive-mar05-s5-mixed-flip-cycle-criterion.md"
     }
   ],
-  "next": "9a8253c4c69664f5a3069920d8b1d234442d3b70",
+  "next": "98108d2631144e60ddf7dc8105ae07d9c6e07173",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1326,7 +1330,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S5",
+  "next_session_id": "kind-pasteur:2026-03-05:S6",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

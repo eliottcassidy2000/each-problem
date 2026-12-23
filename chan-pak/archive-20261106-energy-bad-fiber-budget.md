@@ -1,0 +1,5 @@
+# The collision energy controls words and distinct targets differently
+
+[Reviewed S83 notes](https://github.com/eliottcassidy2000/math/commit/a2de7874e0292ff1e0dcfebdd5a785df49f2dbc2) distinguish the audited minor-arc bounds from the energy step then marked pre-audit. Independently of that step, for a finite word bank let (r(h)) be the multiplicity of H=h, (M=\sum_h r(h)), and (E=\sum_h r(h)^2). For any cutoff L>0, the number of words in fibers of size greater than L is at most E/L, since each such word contributes its fiber size to E. Conversely the number of distinct targets with multiplicity at least L is at most E/L². The two readings lose different powers of L.
+
+Consequently with (E≤CM), at least ((1-C/L)M) words are in fibers of size at most L, and these words occupy at least ((1-C/L)M/L) distinct targets. The linear-energy assumption is not proved for the archive’s one-apex language. The result gives a threshold certificate to seek: bound the size-biased tail of the physical word fibers rather than merely count sampled target values. It claims no full spectrum result nor revalidation of the original energy bound.

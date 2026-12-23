@@ -436,4 +436,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 203 | 5232 | S212 | [Sharp sole-exit feedback-two maxima](../tournament-spectrum/s212-sharp-sole-exit-feedback-two-maxima.md) — 833cc2a3845ab8b603c3b8eae13bf11d62a9691d |
 
-Current next index **5233 = S213**, completed **203/5432**.
+| 204 | 5233 | S213 | [Exact half-bound defect O/Z carrier](../tournament-spectrum/s213-exact-half-bound-defect-oz-carrier.md) — f18bfa01ae1a0aa9d39fe59ef336295df8ae9865 |
+
+Current next index **5234 = kind-pasteur:2026-11-07:S14**, completed **204/5432**.

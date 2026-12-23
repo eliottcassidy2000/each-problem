@@ -194,3 +194,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 87 · 3798 · opus July15 S315 close-out receipt (same S314+315 cluster) · [rectangular Fibonacci resonance](https://github.com/eliottcassidy2000/each-problem/commit/8ecd39ea21ab1850bba18041ea148fd6fa3358f0) · exact unequal cap theorem, correct one-sided and two-sided depth-13 reads; 14,618 controls. Next S316.
 
 - Pass 88 · 3799 · opus July15 S316 · [integral staircase locker Jordan clock](https://github.com/eliottcassidy2000/each-problem/commit/ddbcdcd648d2292ec8c4e015b04d4d3becd074ed) · all-axis integral Jordan and Smith normal form; exact prime-power periods, all-ones Sierpiński stencils; 32,048+230 controls. Next S317.
+
+- Pass 89 · 3800 · opus July15 S317 · [sharp fixed-chart tie-stall spectrum](https://github.com/eliottcassidy2000/each-problem/commit/fd34e6fab8a0553ca0c73d5dd7d5c536704464c9) · exact mod4 cyclic-triple extremum n³/32, strongly connected all-order construction and rechart unit descent. 1,313,399 named pair checks plus n≤8 stall census. Next S318.

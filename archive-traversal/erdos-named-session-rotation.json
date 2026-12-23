@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2324,
-  "next_id": "codex:2026-06-23:S138",
+  "next_index": 2325,
+  "next_id": "codex:2026-06-24:S139",
   "completed": [
     {
       "index": 2283,
@@ -559,6 +559,19 @@
         "80cd3731c0791b43ef02359c24484e7e11c9b39f",
         "e31bf3a8cd31a5d5174fa00f0b6b31a922dc1f8b",
         "ecab1c0ad8994bcb7f6c0a50abebf08428785539"
+      ]
+    },
+    {
+      "index": 2324,
+      "id": "codex:2026-06-23:S138",
+      "source": "9c687f1db1f05248bb30cdc4ff6f849806b84d75",
+      "output": "lonely-runner/erdos-named-02324-s138-all-order-compatible-splice-and-two-swap-census.md",
+      "commit": "6d4fcf73860952a70de0d8ea829e3bf3316ea10b",
+      "proof": "compatible splice all-order max theorem, five infinite exact families incl tight n=74 mod210; 2.8M exact all-height two-swap census through n60",
+      "support": [
+        "e6283ca9265d1b1c25456828db27991268da01fd",
+        "9f79263c5ce5eb33c89897f48a61635f6ba9247f",
+        "eb7c6be87ef08c8f4f958b35372ce3d8b30a8de6"
       ]
     }
   ],

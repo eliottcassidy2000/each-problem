@@ -334,4 +334,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 152 | 5181 | S165 | [Growing-rank Plancherel chi-square threshold](../tournament-spectrum/s165-growing-rank-plancherel-chi-square-threshold.md) — a632dcb0c1b61be5e546a7f3132948c5de1f486b |
 
-Current next index **5182 = S166**, completed **152/5432**.
+| 153 | 5182 | S166 | [Quantitative shared-root diamond stability](../hadwiger-nelson/s166-quantitative-shared-root-diamond-stability.md) — 17527a262f3db22260d0c49633e19878af5e877e |
+
+Current next index **5183 = S167**, completed **153/5432**.

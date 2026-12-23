@@ -126,4 +126,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 48 | 5077 | kind-pasteur:2026-10-27:S6 | [Odd permutation defect mod-four/mod-eight collapse and separation](../tournaments/nemenyi-odd-permutation-defect-mod-four-eight.md) — a97eea19257c88f4c06030f3feadf5c5aae42906 |
 
-Current next index **5078 = kind-pasteur:2026-10-27:S8** (receipt 98ac98a887ea54f1f9e5882ffb4c9d39a52817a1), completed **48/5432**.
+| 49 | 5078 | kind-pasteur:2026-10-27:S8 | [All-prime chiral carrier count-tier obstruction](../tournaments/nemenyi-chiral-prime-carrier-count-tier-counterexamples.md) — fdb787192eed39957ea4a08fe94a5b49e5678708 |
+
+Current next index **5079 = opus:2026-10-27:S63** (receipt 4959b4933cba7e6561b9f19b1d68278ecf6cb2f5), completed **49/5432**.

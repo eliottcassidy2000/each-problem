@@ -158,4 +158,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 64 | 5093 | opus 2026-10-28 S68 | [Pythagorean Frey Paley eight-torsion](../birch-swinnerton-dyer/nemenyi-pythagorean-frey-paley-eight-torsion.md) — 5d7d13f6e2f1774c5445bd44434ecc9d5cdfc385 |
 
-Current next index **5094 = S81**, completed **64/5432**.
+| 65 | 5094 | S81 | [Natural conflict universal vertices and six-order image](../tournament-metagraph/nemenyi-conflict-universal-vertices-six-order-image.md) — 7be4f28e8a64c12de23e6d3105b122fb7c5853bc |
+
+Current next index **5095 = S82**, completed **65/5432**.

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **6/5413**. Next **808**, raw809, kind-pasteur:2026-03-22:S20as, source cd12294beb466384ff4edf9cacc7ef7df18c5e76.
+Completed **7/5413**. Next **809**, raw810, kind-pasteur:2026-03-22:S20at, source 99d6b8d69201b3b8b9250665d423cf4c9a1fb462.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -12,3 +12,4 @@ Completed **6/5413**. Next **808**, raw809, kind-pasteur:2026-03-22:S20as, sourc
 |4|805|[S20ap](https://github.com/eliottcassidy2000/math/commit/d674becc8282ccae4ac5691794c49a1f30360f63)|[Optimal Hamilton insertion query and gap law](https://github.com/eliottcassidy2000/each-problem/commit/329ddf072162c8feab6a04a2facd0556126f7c95)|
 |5|806|[S20aq](https://github.com/eliottcassidy2000/math/commit/8a9aee6b75062f8ca787d8edd166a469890ad197)|[Exact endpoint-star gradient and adaptive remote arc](https://github.com/eliottcassidy2000/each-problem/commit/b686e7270241bd1fdb34f7d14f4bcdee0155033c)|
 |6|807|[S20ar](https://github.com/eliottcassidy2000/math/commit/c4ade2325553e55869944dab778d03643cba1efb)|[Exact banded score-fiber renewal entropy](https://github.com/eliottcassidy2000/each-problem/commit/6c7173037e08a6f4bed99af1a2b32ccc67eeef6a)|
+|7|808|[S20as](https://github.com/eliottcassidy2000/math/commit/cd12294beb466384ff4edf9cacc7ef7df18c5e76)|[Exact Bayes score reconstruction and triangle-ascent barriers](https://github.com/eliottcassidy2000/each-problem/commit/4b497c60049de1f12e48236ae7d8cb17f65aedbb)|

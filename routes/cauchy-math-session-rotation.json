@@ -558,11 +558,15 @@
     {
       "id": "S254",
       "commit": "2101761f8b86197d71ba644c9461ff2357df1f43"
+    },
+    {
+      "id": "S255",
+      "commit": "fad9a6903e8d49acfb8aad0db7302adcf48cc82b"
     }
   ],
-  "next_id": "S255",
-  "next_index": 5310,
-  "coverage_note": "132/5413 consecutive unique historical sessions verified, source read-only; S254 two repeated-slope LRC14 harmonic/phase-path attachment theorems. Next S255.",
+  "next_id": "S256",
+  "next_index": 5311,
+  "coverage_note": "133/5413 consecutive unique historical sessions verified, source read-only; S255 pure ternary Collatz semisimplicity and exact minimal polynomial. Next S256.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -585,5 +589,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S255.md|05-knowledge/results/session255_modular_collatz_20261111"
+  "next_source": "00-navigation/S256.md|05-knowledge/results/session256_chan_pak_triples_20261111"
 }

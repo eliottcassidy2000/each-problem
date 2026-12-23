@@ -614,11 +614,15 @@
     {
       "id": "S268",
       "commit": "03d7a83130edb6bae1acff3fbdc2bd7d36324cbd"
+    },
+    {
+      "id": "S269",
+      "commit": "02fa357e6652ce69e4efa8c8a312a0301decaf4f"
     }
   ],
-  "next_id": "S269",
-  "next_index": 5324,
-  "coverage_note": "146/5413 consecutive unique historical sessions verified, source read-only; S268 exact CA-rule scalar closure classification. Next S269.",
+  "next_id": "S270",
+  "next_index": 5325,
+  "coverage_note": "147/5413 consecutive unique historical sessions verified, source read-only; S269 cheaper Moon dyadic bank leading order 61/72. Next S270.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -641,5 +645,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S269.md|05-knowledge/results/session269_centres_ports_switches_20261111"
+  "next_source": "00-navigation/S270.md|05-knowledge/results/session270_chanpak_enumeration_20261111"
 }

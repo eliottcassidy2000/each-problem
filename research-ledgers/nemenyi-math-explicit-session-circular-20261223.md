@@ -160,4 +160,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 65 | 5094 | S81 | [Natural conflict universal vertices and six-order image](../tournament-metagraph/nemenyi-conflict-universal-vertices-six-order-image.md) — 7be4f28e8a64c12de23e6d3105b122fb7c5853bc |
 
-Current next index **5095 = S82**, completed **65/5432**.
+| 66 | 5095 | S82 | [Pythagorean prime-ray local sieve](../aliquot/nemenyi-square-sigma-pythagorean-prime-ray-local-sieve.md) — 2c008f73400673e977437146c79e455b3bf3d764 |
+
+Current next index **5096 = S83**, completed **66/5432**.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2348,
-  "next_id": "codex:2026-06-24:S163",
+  "next_index": 2349,
+  "next_id": "codex:2026-06-24:S164",
   "completed": [
     {
       "index": 2283,
@@ -871,6 +871,19 @@
         "57d02ef17656ebd2b1a13c58678b30f0cfbb3f2e",
         "67df20ebeffd75f5a666ba1150644adc9732d859",
         "f0ecd2e07257679d5ea98b9b2acaa354cf396fc4"
+      ]
+    },
+    {
+      "index": 2348,
+      "id": "codex:2026-06-24:S163",
+      "source": "3a3fc92e251c70696a7025abefa1f96872b3f28f",
+      "output": "lonely-runner/erdos-named-02348-s163-squarefull-sieve-layer-law.md",
+      "commit": "2775a452fd307781f72c4090c14b8e1b1a38c465",
+      "proof": "exact squarefull-part distribution under inverse-unit vs primitive capacity weights; sharp ℓ1 correction with excess only 1,4",
+      "support": [
+        "0339277a66b06d3421e34242449bb54ae268332d",
+        "15cb6c7c0c37ee9dd62590953041d6abb0e2708a",
+        "4454700ecc57aef8cc669884e301112e84a7a161"
       ]
     }
   ],

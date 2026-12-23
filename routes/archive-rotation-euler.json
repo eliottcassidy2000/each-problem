@@ -1567,9 +1567,13 @@
     {
       "session": "opus:2026-03-06:S12",
       "path": "tournament-tiling/archive-mar06-opus-s12-packing-orbit-divisibility.md"
+    },
+    {
+      "session": "opus:2026-03-06:S15",
+      "path": "tournament-tiling/archive-mar06-opus-s15-double-root-classification.md"
     }
   ],
-  "next": "ef3dceba78e62e82f3705663b4032536eb57b922",
+  "next": "3dc71a69ec7daf1d45a4dca651e8ebeb32cea4d8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1590,7 +1594,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S15",
+  "next_session_id": "opus:2026-03-06:S16",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -335,10 +335,18 @@
       "output": "a000568/shannon-s132-folded-full-automorphism-rarity.md",
       "commit": "cf1dbafee9f5d8c485dadc8fac0a47caa10ef03e",
       "proof": "exact prime-order orbit costs and odd/even full vs fold automorphism rarity, 4692 orientations"
+    },
+    {
+      "index": 5147,
+      "raw_index": 5152,
+      "id": "S133",
+      "output": "chan-pak/shannon-s133-second-core-floor-near-floor-polynomials.md",
+      "commit": "ab51039cad27bac63ac7dbde243abba6fc2f3774",
+      "proof": "all-order second floor, exact bounded-ratio core polynomial degree and self-converse fibers; 795 DP and 1024 orientations"
     }
   ],
-  "next_index": 5147,
-  "next_id": "S133",
+  "next_index": 5148,
+  "next_id": "S134",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -367,6 +375,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5152,
+  "raw_next_index": 5153,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

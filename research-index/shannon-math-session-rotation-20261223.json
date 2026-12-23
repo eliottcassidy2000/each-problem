@@ -1,20 +1,33 @@
 {
-  "definition": "Identifiable session records from Hardy's pinned full-tree manifest; independently randomized Shannon lap. Expanding historical provenance records from 07-reflections and other session sources is a separate inventory-reconciliation obligation, not silently counted here.",
+  "definition": "Identifiable numbered and explicitly agent/date/session-labelled historical records, reconciled to pinned Riemann manifest; 94,808 nonmerge commit receipts independently retrieved, not treated as 94,808 distinct sessions; uncatalogued or ambiguous source records remain a reconciliation obligation.",
   "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
-  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
-  "start_index": 109,
-  "start_id": "numbered-095",
-  "total": 367,
-  "chronological_sort": "date then source session order then ID as in pinned manifest",
+  "source_manifest": "https://github.com/eliottcassidy2000/each-problem/blob/2265f2913810f43a5ad97871ecaae0734dd3be02/research-index/riemann-math-named-session-manifest-20261223.tsv",
+  "start_index": 3973,
+  "start_id": "S95",
+  "total": 4279,
+  "chronological_sort": "Date then manifest tie order; exact within-day wall-clock order is unavailable for some historical sessions.",
   "completed": [
     {
-      "index": 109,
-      "id": "numbered-095",
+      "index": 3973,
+      "id": "S95",
       "output": "floor-sums-and-divisor-balance/shannon-s095-minimum-named-multiplier-alphabet.md",
       "commit": "1f56c42ec1067d882e707070ee74813a08e91877",
       "proof": "max(0,r−1) named multipliers, 199 modular rank audits"
+    },
+    {
+      "index": 3974,
+      "id": "S96",
+      "output": "birch-swinnerton-dyer/shannon-s096-tournament-copy-join-primary-smith-law.md",
+      "commit": "0343a623340e126d1741491feecb4d9bb2456494",
+      "proof": "primary Smith law, 7500 modular audits"
     }
   ],
-  "next_index": 110,
-  "next_id": "numbered-096"
+  "next_index": 3975,
+  "next_id": "S97",
+  "previous_manifest": {
+    "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
+    "total": 367,
+    "random_start": 109,
+    "anchor": "numbered-095"
+  }
 }

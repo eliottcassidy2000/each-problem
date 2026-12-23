@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5342,
+  "next_index": 5343,
   "completed": [
     {
       "index": 5227,
@@ -699,6 +699,12 @@
       "id": "S286",
       "commit": "9bbf30d05a856db4844beb9846d248730800f5b2",
       "path": "frontier/hardy-archive-05341-s286-ising-local-limit-and-entropy.md"
+    },
+    {
+      "index": 5342,
+      "id": "S287",
+      "commit": "0f70b7ef39a249dbeb6863d8f47ff67b990c4536",
+      "path": "frontier/hardy-archive-05342-s287-critical-padic-square-branch.md"
     }
   ],
   "initial_manifest": {

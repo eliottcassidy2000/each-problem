@@ -224,4 +224,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 97 | 5126 | S113 | [Collective phase first unordered arity](../tournament-metagraph/nemenyi-collective-phase-first-unordered-arity.md) — 20eba5bcc7c5886f1967b240b9280c341e987bee |
 
-Current next index **5127 = S114**, completed **97/5432**.
+| 98 | 5127 | S114 | [Full mixed binary aliquot equivalence is equality](../aliquot/nemenyi-full-mixed-binary-aliquot-equivalence-is-equality.md) — a642a12eeb16c4cc77f1145fe980b391e55bd3e0 |
+
+Current next index **5128 = S115**, completed **98/5432**.

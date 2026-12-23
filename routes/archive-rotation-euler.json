@@ -1311,9 +1311,13 @@
     {
       "session": "kind-pasteur:2026-03-05:S6",
       "path": "tournament-tiling/archive-mar05-s6-full-walsh-support.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-05:S7",
+      "path": "tournament-tiling/archive-mar05-s7-hamilton-noise-covariance.md"
     }
   ],
-  "next": "376b0fb1e57a47bd29b2b9e15bd9f9f030008013",
+  "next": "07c506440b9c28811ba7d2f4b4dc690181c5220d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1334,7 +1338,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-05:S7",
+  "next_session_id": "kind-pasteur:2026-03-05:S8",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -202,3 +202,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 91 · 3802 · opus July15 S319 · [projected theta collision and marked block reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/d4db49414569fd290c4cef07f9b04b247df2d1a8) · all D-plus block products, root and norm-four formula, rank320 two-shell collision, exact extremal marked reconstruction. 215,219 partition checks. Next S320.
 
 - Pass 92 · 3803 · opus July15 S320 · [all-order leave-one-out AP and unit inverse phases](https://github.com/eliottcassidy2000/each-problem/commit/8ddb354549a632ac8815a82fae0a59a676708001) · exact optimum and all phases for every n,k, infinite non-middle small-deletion examples, 1,829 panels/4,102,458 comparisons. Next July16 Boxeph S23.
+
+
+- Pass 93 · 3804 · Boxeph July16 S23 · [even flat-mass defect and harmonic clocks](https://github.com/eliottcassidy2000/each-problem/commit/fc2c174b0e5f9b0fd4a4b0f3e086c86a65eeb1cd) · exact even correction and two sharp logarithmic asymptotics. 498 exact panels. Next S24.

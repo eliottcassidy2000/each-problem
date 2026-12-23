@@ -176,4 +176,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 73 | 5102 | S89 | [Aligned-channel deeper low-bit checks](../tournament-class-counts/nemenyi-aligned-channel-deeper-low-bit-checks.md) — a75fcd79de6c7525d40f5057daabb8890f58454f |
 
-Current next index **5103 = S90**, completed **73/5432**.
+| 74 | 5103 | S90 | [Permutation invariant tree cycle-type census](../tournament-metagraph/nemenyi-permutation-invariant-tree-cycle-type-census.md) — 602b1841fa70ca3ed1ad90207f2bf4a312e6df6c |
+
+Current next index **5104 = S91**, completed **74/5432**.

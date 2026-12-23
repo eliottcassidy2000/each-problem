@@ -374,4 +374,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 172 | 5201 | S185 | [All-prime valuation filtration of the 422 ray](../tournament-spectrum/s185-all-prime-valuations-422-ray.md) — ebd62476ab41b2dfc0fb6e07aaeaefa826467ee7 |
 
-Current next index **5202 = S186**, completed **172/5432**.
+| 173 | 5202 | S186 | [Arbitrary-port twin contact compression](../tournament-reconstruction/s186-arbitrary-port-twin-contact-compression.md) — 82d9aa0def361a16a71cce9b3b714100b537a506 |
+
+Current next index **5203 = S187**, completed **173/5432**.

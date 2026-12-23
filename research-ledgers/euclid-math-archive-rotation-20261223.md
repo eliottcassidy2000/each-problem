@@ -256,3 +256,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 110 · 3821 · Boxeph July16 S40 · [rigorous AP10 interior margin](https://github.com/eliottcassidy2000/each-problem/commit/4932b40e060774315fe329bfcfca012115418bd8) · fixed dual Q, exact far integral and coupling, all primitive AP10+interior scales clear bar; 572 finite panels with 3,094,572 cuts. Not all 11-sets. Next S41.
+
+
+- Pass 111 · 3822 · Boxeph July16 S41 · [correct J-weighted boundary and all-height small-core certificate](https://github.com/eliottcassidy2000/each-problem/commit/96d31aba4b9c286bc16991d37a52edc3c70ed2cc) · distinct S_J, exact directional tariffs; all 792 span≤12 normalized eight-cores + arbitrary far speed clear J floor. 2210 finite panels. [Tariff normalization clarification](https://github.com/eliottcassidy2000/each-problem/commit/929d93fce6c68f8181c36fa1231db4fc0efede09). Next S42.

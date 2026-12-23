@@ -1,4 +1,4 @@
-# March 6 opus S10: a sharp positive prefix for the hook coefficients
+# March 6 opus S10: exact outer-hook signs for the hook coefficients
 
 [Historical S10](https://github.com/eliottcassidy2000/math/commit/df40a033254d77228b5d11be044d17e0691559ac) asks why exterior hooks stay positive and reports middle negativity at order seven. Use the normalization p₁^n+Σ_F 2^|F| p_{λ(F)}, where F is a nonempty packing of disjoint directed odd cycles, with singleton parts at unused vertices. In the standard Schur basis the hook coefficients use the irreducible character directly, with **no division by z_λ**, since ⟨p_λ,s_μ⟩=χ^μ(λ).
 

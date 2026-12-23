@@ -338,4 +338,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 154 | 5183 | S167 | [Optimal cubic norm root bound](../tournament-spectrum/s167-optimal-cubic-norm-root-bound.md) — 36dd755c1b57d921ccdfa6ded038f66d92ec392d |
 
-Current next index **5184 = S168**, completed **154/5432**.
+| 155 | 5184 | S168 | [Signed-basis optimal robust read bank](../tournament-reconstruction/s168-signed-basis-optimal-robust-read-bank.md) — 4af909a96a42cad8938e03ce72ae5202865a137a |
+
+Current next index **5185 = S169**, completed **155/5432**.

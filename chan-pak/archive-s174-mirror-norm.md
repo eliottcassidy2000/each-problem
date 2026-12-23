@@ -1,0 +1,7 @@
+# Mirror norms as filters on attainable counts
+
+**Sources:** [S174](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S174.md), [S175 correction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S175.md). **Status:** proved only for the specified constructor. Globally impossible counts 7 and 21 are not live construction targets.
+
+For A → Aᵒᵖ → z → A, the Hamilton count is x²+2a², with a=H(A) odd and x=F_A(2)−a odd. Beyond the original 7-adic exclusion, an immediate stronger residue filter is H mod 16 ∈ {3,11}, because 2a²≡2 mod 16 and x²≡1 or 9. The modulo-8 condition is the sharper compact statement H≡3; modulo 16 the two lifts are both possible: A a singleton gives 3, and A a transitive pair gives 11. The modulo-16 refinement therefore rules out no additional residue beyond H≡3 mod 8. The additional real filter is the simultaneous even valuation at every odd prime for which −2 is nonsquare.
+
+**Next test:** if using a mirror-breaking extension, record its extra path-cover terms before searching. Test whether an actual prime-lane target excluded by the norm enters, keeping a witness of the changed seam. Use [translations](https://github.com/eliottcassidy2000/translations) for the shared norm identity, not an asserted correspondence between decimal palindromes and tournaments.

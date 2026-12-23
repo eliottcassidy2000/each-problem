@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5323,
+  "next_index": 5324,
   "completed": [
     {
       "index": 5227,
@@ -585,6 +585,12 @@
       "id": "S267",
       "commit": "60e3e6d74b577a5353f04b31b0f4557b7f3b0f3e",
       "path": "jacobian/hardy-5322-coded-wreath-fixed-sheet-quotient.md"
+    },
+    {
+      "index": 5323,
+      "id": "S268",
+      "commit": "666c5ddb6c0042aa7c72342f0671040be6163c9c",
+      "path": "rule-30/hardy-5323-exact-CA-scalar-closure-16-rules.md"
     }
   ],
   "initial_manifest": {

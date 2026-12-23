@@ -1599,9 +1599,13 @@
     {
       "session": "opus:2026-03-06:S22",
       "path": "tournament-tiling/archive-mar06-opus-s22-even-transfer-resolvent.md"
+    },
+    {
+      "session": "opus:2026-03-06:S23",
+      "path": "tournament-tiling/archive-mar06-opus-s23-endpoint-forest-coefficients.md"
     }
   ],
-  "next": "71579fb5f562b99036e0cb2111ca4b4cff644d82",
+  "next": "63f7aef8077128ae4b105cf6635eaac127360f99",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1622,7 +1626,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S23",
+  "next_session_id": "opus:2026-03-06:S24",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

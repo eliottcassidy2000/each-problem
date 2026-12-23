@@ -1623,9 +1623,13 @@
     {
       "session": "opus:2026-03-06:S28",
       "path": "tournament-tiling/archive-mar06-opus-s28-exact-krawtchouk-decoder.md"
+    },
+    {
+      "session": "opus:2026-03-06:S29",
+      "path": "tournament-tiling/archive-mar06-opus-s29-six-edge-local-cover-law.md"
     }
   ],
-  "next": "e61d9b7a97490e84fd485a6014d5c40eaf3322e2",
+  "next": "cfe21cea5c3659e904d7d59753e550aa94f47f46",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1646,7 +1650,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-06:S29",
+  "next_session_id": "opus:2026-03-06:S30",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

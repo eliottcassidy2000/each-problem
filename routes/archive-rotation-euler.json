@@ -206,9 +206,13 @@
     {
       "session": 175,
       "path": "chan-pak/archive-s175-prime-thinness.md"
+    },
+    {
+      "session": 176,
+      "path": "chan-pak/archive-s176-context-boundary.md"
     }
   ],
-  "next": "00-navigation/S176.md",
+  "next": "00-navigation/S177.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",

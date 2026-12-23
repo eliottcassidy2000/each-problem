@@ -15,7 +15,7 @@ Here deleting 1 or m contributes a_m or a_(m-1) respectively. This formula is in
 Given f test only s∈{0,1,2} with 0<=f-s<2^r. For each s, B=f-s supplies the unique internal bitword. Denote C(s)=(r-1)f+s-W(f-s)/2+topbit_r(f-s). Candidate D=C(s)+a_m with a_m=0 if s=0, a_m∈{0,1} if s=1, a_m=1 if s=2. These candidate blocks are strictly ordered and disjoint: for a positive integer B with t trailing zeros, W(B)-W(B-1)=2^(t+1)-2>=0. The high bit can drop only when B=2^(r-1), t=r-1>=1, so its loss of 1 is offset by W difference /2 >=1. Consequently C(s+1)-C(s)>=1, and the largest allowed a_m in a block is at most the smallest allowed a_m in the next block (0<=0, 1<=1). Feasible s form an interval. Within each block the possible D differ by 1. Recover s, then a_m from D-C(s), a_1=s-a_m, and all internal bits from B. QED.
 
 For A={m-1,m} the historical three uniquely-Hamiltonian one-deletions extend to every deletion depth d, retaining the block boundary. Counts among binom(m,d) named d-deletions:
-- f=0: binom(m-2,d-2) (both marked endpoints deleted).
+- f=0: binom(m-2,d-2)+[d=m-2] (both marked endpoints deleted, or the surviving pair is exactly {1,m}, whose unique path ends at unmarked 1).
 - f=1+2^(m-3-d): binom(m-3,d), when 0<=d<=m-3, i.e. all of {1,m-1,m} survive.
 - f=1: all remaining subsets.
 Use zero for invalid binomial indices. This includes empty X and the two-extreme exception. Exact f(X) works for all arbitrary A as above.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2320,
-  "next_id": "codex:2026-06-23:S134",
+  "next_index": 2321,
+  "next_id": "codex:2026-06-23:S135",
   "completed": [
     {
       "index": 2283,
@@ -507,6 +507,19 @@
         "bf0764c37681b444cd37f37c1be2b86d51c4da8f",
         "4e189de02fb7580d18d89b5f41ca481c79aeed58",
         "a36dadd9ec22ff5c2d3ec48e3ad04e22532c0b3e"
+      ]
+    },
+    {
+      "index": 2320,
+      "id": "codex:2026-06-23:S134",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_bigraded_relation_signature_codex_s134.py",
+      "output": "lonely-runner/erdos-named-02320-s134-exact-eventual-translation-spectrum-and-fold-decoy.md",
+      "commit": "d5a407de7740720db9dc87fad6682d8722e139bf",
+      "proof": "all-shape exact eventual translation spectrum and maximizing-time parity law; exact fold and collision counts, modular signature decoy",
+      "support": [
+        "b71615012691fccba517150d364a8b02a453e573",
+        "21d3ca2e6e2f5cf6e96863c2c56374eb8bad963b",
+        "7535987748fe68c5225250eb1f5d5f43381dc5d6"
       ]
     }
   ],

@@ -12,4 +12,6 @@ Independent uniform random starting index (zero-based): **47 = S33**. Advance mo
 
 | 3 | 49 | S35, 2026-10-23 | [Normalized E/D spectral memory](../a000568/nemenyi-normalized-resolvent-word-spectral-memory.md) — commit 390f27eb5fac62f002ce8cc76e77d4d75c66c481 |
 
-Next: **50 = S36**. The four completed supplementary dated-packet passes are not counted toward these 367.
+| 4 | 50 | S36, 2026-10-23 | [Optimal composite comb ladder](../lonely-runner/nemenyi-composite-comb-optimal-anisotropic-ladder.md) — commit 40ec4b437eb45b301a1de5e315619d1e1c48c3b4 |
+
+Next: **51 = S37**. The four completed supplementary dated-packet passes are not counted toward these 367.

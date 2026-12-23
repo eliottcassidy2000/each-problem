@@ -1,0 +1,7 @@
+# March 6 S18e: checked Paley(11) deletions
+
+[Historical Paley deletion proposal](https://github.com/eliottcassidy2000/math/commit/a0d23080d44c9118924cf599b7853e7f02d9bbc0) asks for the next count after Paley(7) deletion gives 45. Independent endpoint subset DP gives (189,45,13) at p=7 and (95095,15745,2879) at p=11, for the full tournament, one deletion, and two deletions respectively. Translations identify singleton cards and the square-slope affine group identifies unordered pair cards. These are counts, not maximality certificates.
+
+The affine group is transitive on **oriented arcs**. At any fixed one of the p−1 positions of a full Hamilton path, those paths therefore partition equally over the binom(p,2) possible arcs. The cardinalities per arc at a specified position are exactly 9 and 1729. In the latter case 1728 counts the other paths after marking one path in that fibre; it does not establish an elliptic-curve connection. Nor does position-by-position uniformity say that the arc choices at two positions are independent.
+
+Of all p·H(card) one-vertex-short paths, precisely H(Paley p) can extend by appending their omitted vertex. The exact nonextendible counts are 126 and 78100, uniformly distributed across the omitted names. This strengthens the S263 extension-gap viewpoint; March S1 supplies the pair quotient and S328 the distinction between a scalar height and the named attachment.

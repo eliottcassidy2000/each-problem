@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2332,
-  "next_id": "codex:2026-06-24:S146",
+  "next_index": 2333,
+  "next_id": "codex:2026-06-24:S147",
   "completed": [
     {
       "index": 2283,
@@ -663,6 +663,19 @@
         "571a4d665828dd69e6923ee75f9cb7ced068acd0",
         "fa0088079ae6778e6dcd7700641a13545d31e31c",
         "3b3d7ed365d0331b0cbc5faf96f3fb1d5366b89e"
+      ]
+    },
+    {
+      "index": 2332,
+      "id": "codex:2026-06-24:S146",
+      "source": "a469eb6c57df7c28ae607b3c47facfacf496b085",
+      "output": "lonely-runner/erdos-named-02332-s146-sharp-runner-safe-set-reconstruction.md",
+      "commit": "abe84e209ec4343208257d9d306adf9247b08d94",
+      "proof": "sharp universal speed-set safe-threshold reconstruction with B bits; exact AP/GW directional thresholds and area laws",
+      "support": [
+        "bc708d7222814c7af5e635dd1315f07f30c8cbed",
+        "7944e3d1b5f6fcb2ba87823badac10f70e652472",
+        "5c824a61a99a8423dfca16f11be076fb8c7e253b"
       ]
     }
   ],

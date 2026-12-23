@@ -292,4 +292,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 131 | 5160 | S144 | [Multi-periodic MRB hidden entire repair](../mrb-constant/s144-multi-periodic-hidden-entire-repair.md) — 00585b4bc3a2faa22261281064a30f183bca4c06 |
 
-Current next index **5161 = S145**, completed **131/5432**.
+| 132 | 5161 | S145 | [Shared-source matching closure reduction](../tournament-reconstruction/s145-joint-loop-polynomial-common-port-reduction.md) — 4c3de90ff975c97f7a37cfff0c3fe32225edada6 |
+
+Current next index **5162 = S146**, completed **132/5432**.

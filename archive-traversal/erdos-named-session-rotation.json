@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2313,
-  "next_id": "mac-mini:2026-06-22:S58",
+  "next_index": 2314,
+  "next_id": "codex:2026-06-23:S128",
   "completed": [
     {
       "index": 2283,
@@ -415,6 +415,20 @@
         "66155d290c3fc62d0ab5473d732be5f6525b21c6",
         "158e1005d06514bb1caf736990863e366098e08b",
         "c09813c837dba3097bdb76c5cef4dff3ad2fc9a3"
+      ]
+    },
+    {
+      "index": 2313,
+      "id": "mac-mini:2026-06-22:S58",
+      "source": "1eda2cf7acf0f59f4be8ec297ad2d5370841ab9c",
+      "research_source": "f0a387b1f3b69e649af97888634ef82e762a7765",
+      "output": "chan-pak/erdos-named-02313-s58-polynomial-obstruction-kuratowski-monoid.md",
+      "commit": "b4c83647dd03170f6d36bbe0ba01b6949cdfefd6",
+      "proof": "Kuratowski monoid scalar 11^m53^n realizable, full independence polynomial iff n=0 via SCC odd-cycle counts",
+      "support": [
+        "f7f399d97bf84abdb48104cae50dd7e27cc85297",
+        "9b69b9417707a642b7346633de0615e9605073fd",
+        "8f7320d2651f3f46b6ec52d6fd330b51b1d0397f"
       ]
     }
   ],

@@ -478,11 +478,15 @@
     {
       "id": "S240",
       "commit": "136bf81a1271578c7c90796b03ff8862545b7b10"
+    },
+    {
+      "id": "S241",
+      "commit": "ff083d4c2ffd9905aa6a364bcb2820673ea8912e"
     }
   ],
-  "next_id": "S241",
-  "next_index": 5290,
-  "coverage_note": "112/5413 completed sequentially from S163; S240 verified; next S241.",
+  "next_id": "S242",
+  "next_index": 5291,
+  "coverage_note": "113/5413 completed sequentially from S163; S241 verified; next S242.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -505,5 +509,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S241.md|05-knowledge/results/session241_prime_relations_20261110"
+  "next_source": "00-navigation/S242.md|05-knowledge/results/session242_congruent_descent_20261110"
 }

@@ -1,0 +1,7 @@
+# What two guarded +2 returns reach, even if they iterate
+
+[Source S180](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S180.md). The two verified strong-tournament returns use physical named guards and are not a reusable iterator.
+
+Use the shifted coordinate X=H+1. A +2 return is X↦3X; a +4 return is X↦3X+2. For any fixed initial X₀ and k, the formal two-branch outputs are 3^k X₀ plus a suffix of k ternary digits in {0,2}. Thus addresses are injective for fixed k even if the intermediate graph states are not, and at most 2^k outputs lie in the corresponding interval of length 3^k. Even a full legal two-branch iterator from finitely many fixed seeds would therefore have O(Y^(log₃2)) outputs through Y, not positive density. The proof sums the geometric depth counts over k with 3^k X₀≤Y. In particular these fixed-seed words alone cannot cover a positive proportion of the primes up to Y.
+
+**Next test:** keep an independent live branch for each of two aims: prove an actual geometric port transport, then widen the coverage by adding a digit operation or an independently growing seed family. The first aim does not by itself supply the second. The [structural index](https://github.com/eliottcassidy2000/abstract-structures) should record the exact transfer, while [numerology](https://github.com/eliottcassidy2000/numerology) can cross-index 170807 without upgrading the constructor.

@@ -11,3 +11,7 @@ Every tournament which is a Cayley graph of a finite abelian group has the requi
 ## Cross-session dictionary
 
 [S18c mirror packing](archive-mar06-s18c-mirror-packing-parity.md) suggests inspecting fixed objects, but here the odd degree rules them out before counting. [S24 core holes](archive-mar06-s24-minimal-hole-parity-witness.md) distinguishes imbalance at an actual marked boundary from an unmarked symmetry. [S25 named transfer](archive-mar06-s25-transfer-row-identity.md) gives only marginal row identities; the marked reflection upgrades to coefficientwise reciprocity. [The peer's exposed-tree budget](https://github.com/eliottcassidy2000/each-problem/commit/3a7376c3e5e60b606e135cdb893c9b13ee44d1e0) likewise preserves a symmetry of the marks; here the seam may be swapped when the two slots are swapped, rather than fixed pointwise. Neither result implies the other.
+
+## Follow-on: sharp failures and regular switching
+
+[Regular cut switching and marked split seams](regular-switching-and-marked-split-seams.md) supplies the first regular counterexample at order seven, a nonpalindromic zero at order five, and the kernel criterion for a unique regular cut-switch representative at every odd order. Global reflection alone does not require all signed seams to vanish.

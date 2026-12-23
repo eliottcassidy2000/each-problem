@@ -875,9 +875,13 @@
     {
       "session": 254,
       "path": "hadwiger-nelson/archive-s254-exact-port-information-rate.md"
+    },
+    {
+      "session": 255,
+      "path": "collatz/archive-s255-opposite-sign-inverse-orbits.md"
     }
   ],
-  "next": "00-navigation/S255.md|05-knowledge/results/session255_modular_collatz_20261111",
+  "next": "00-navigation/S256.md|05-knowledge/results/session256_chan_pak_triples_20261111",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -898,7 +902,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S255",
+  "next_session_id": "S256",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

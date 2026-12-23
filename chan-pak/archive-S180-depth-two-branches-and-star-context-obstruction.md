@@ -19,7 +19,7 @@ Thus **no rooted strong suffix with H5 can close both branches to depth2 at a fi
 
 The original archived root0 suffixes C2=[56,33,51,54,2,16], C4=[56,1,19,22,2,30]. Out-neighbor masks, labels preserved, append new labels6,7.
 - C2 -> (53,63) by two births only: final rows [248,225,243,246,2,208,144,16]. First seven rows restricted to seven labels give (29,35); all strong, original six labels untouched.
-- C4 -> (59,63) by one birth: [120,1,19,86,66,94,6]. All six old edges retained.
+- C4 -> (59,63) by one birth: [120,1,19,86,66,94,6]. All six old vertices and every old edge retained.
 - C2 -> (55,63) by direct reverse (1,3), reverse (0,1), birth6, reverse(2,3). After each step (h,F)=(23,31),(17,20),(67,72),(55,63). Final rows [122,104,59,112,66,16,36]. All completed suffixes strong. This is a direct strong arc-reversal program, not a separately compiled native complement guard certificate. Old labels retained, root0 never re-marked. 
 
 Full Z_s inherits exact all-clock output and zero-ready root from the canonical attachment (its original sole in-port remains suffix label0). These are literal constructed suffix edits, rather than numerical profile equality. The h55 target any induced rooted embedding of old C2 into its sole seven-vertex witness requires >=3 internal arc changes (720 injective maps checked), and the displayed strong sequence attains3. This minimality is for that literal witness, not every possible larger suffix.

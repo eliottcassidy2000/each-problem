@@ -308,4 +308,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 139 | 5168 | S152 | [Orthogonal ear-cut variance](../tournament-spectrum/s152-orthogonal-ear-cut-variance.md) — 0655ee44f0536fbc86bcffeaeaab0de854e5436f |
 
-Current next index **5169 = S153**, completed **139/5432**.
+| 140 | 5169 | S153 | [Twin tower exact matching growth](../tournament-spectrum/s153-twin-tower-exact-matching-growth.md) — cd6db3f91990f9e1bca007fd6b3cb3eccde7fbdc |
+
+Current next index **5170 = S154**, completed **140/5432**.

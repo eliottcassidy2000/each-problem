@@ -428,4 +428,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 199 | 5228 | S208 | [Exact minimum odd forest UST census](../tournament-metagraph/s208-exact-minimum-odd-forest-ust-census.md) — b8179f9c83ddb425f51941e8f3397711c2ee8a59 |
 
-Current next index **5229 = S209**, completed **199/5432**.
+| 200 | 5229 | S209 | [Cubic tilt extreme leaf phase transition](../tournament-metagraph/s209-cubic-tilt-extreme-leaf-phase-transition.md) — d8f4f221f5eebd41821bde502faf96e89dec6127 |
+
+Current next index **5230 = S210**, completed **200/5432**.

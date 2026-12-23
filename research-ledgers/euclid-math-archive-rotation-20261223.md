@@ -158,3 +158,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 69 · 3780 · opus July14 S307 · [quadratic Smith resistance and parity of even-graph dual](https://github.com/eliottcassidy2000/each-problem/commit/f941855e76e80a70eb46051f7bb99c0488c4fc45) · 44,814 triangle arc checks; native R~1/m, even-graph R~2/m odd and 1/m even. Next S308.
 
 - Pass 70 · 3781 · opus July14 S308 · [marked axis diffusion and voltage moment](https://github.com/eliottcassidy2000/each-problem/commit/1d032c0fa94a5f498620cad2b5bf24c233b9f525) · 33,866 literal tilings; exact LE=4(E−2m−g), first-hit bound and stationary variance. Next S308S309 composite receipt.
+
+- Pass 71 · 3782 · opus July14 S308+S309 · [sharp source-shell Smith correction](https://github.com/eliottcassidy2000/each-problem/commit/bcac5ca1c5fc79d2845dcf94bb84f735fc380799) · R=1/m+(c+o(1))n/m³ with c=1.431166447…, first-shell capacity proof. Next S309.

@@ -458,4 +458,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 214 | 5243 | S219 | [Signed repunit free monoid normal form](../number-theory/s219-signed-repunit-free-monoid-normal-form.md) — ed89f8466aca6c292a72a24612388622d72471ae |
 
-Current next index **5244 = S220**, completed **214/5432**.
+| 215 | 5244 | S220 | [Ribbon Fermat-factor clock](../tournament-spectrum/s220-ribbon-fermat-factor-clock.md) — 43e4ebffa6383ffd1f6c7c187c520ec250e75be0 |
+
+| 216 | 5245 | S221 | [Crossing matching 2-adic isometry](../tournament-spectrum/s221-crossing-matching-2adic-isometry.md) — 71c3b489e9a7758bdabba761ae245cd99c9bd428 |
+
+Current next index **5246 = S222**, completed **216/5432**.

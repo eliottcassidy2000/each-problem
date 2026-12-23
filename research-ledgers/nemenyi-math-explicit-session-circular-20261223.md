@@ -120,4 +120,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 45 | 5074 | S70 | [Optimal forest-pairing adaptive and fixed connector budgets](../graphs/nemenyi-optimal-forest-pairing-connector-query-budget.md) — 1311bf3a39e04cc56bbec40978aa062e5cd9caa3 |
 
-Current next index **5075 = S71**, completed **45/5432**.
+| 46 | 5075 | S71 | [Regular polygon/equal-square coordinate degree](../dissections/nemenyi-regular-polygon-equal-area-square-coordinate-degree.md) — c1163a430aa29e5828449c1df5fc93ceb4cf8100 |
+
+Current next index **5076 = S72**, completed **46/5432**.

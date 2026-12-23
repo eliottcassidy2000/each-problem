@@ -751,9 +751,13 @@
     {
       "session": 233,
       "path": "chan-pak/archive-s233-unimodular-endpoint-bank.md"
+    },
+    {
+      "session": 234,
+      "path": "digraph-hamilton-spectrum/archive-s234-resolution-mass-polynomial.md"
     }
   ],
-  "next": "00-navigation/S234.md|05-knowledge/results/session234_digraphs_20261109",
+  "next": "00-navigation/S235.md|05-knowledge/results/session235_arc_pair_models_20261109",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -774,7 +778,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S234",
+  "next_session_id": "S235",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

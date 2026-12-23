@@ -104,4 +104,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 37 | 5066 | opus:2026-10-26:S61 | [All-size two-ray planarity](../graphs/nemenyi-doubling-squaring-two-ray-planarity.md) — e2e219b68efa91f6bf05884f78108c7728d3ba43; S60 recovery credit correction e342cb903daf458d47d519768acf297cffd0ccba |
 
-Current next index **5067 = opus:2026-10-26:S62** (receipt 8136184188ff86f163b4512dcd5ccf33e83dce45), completed **37/5432**.
+| 38 | 5067 | opus:2026-10-26:S62 | [Shifted-monomial skew clock classification](../circulant-tournaments/nemenyi-shifted-monomial-skew-clock-classification.md) — 133e7952e9fd87cdbe9672115ee35f32cd4e4693 |
+
+Current next index **5068 = S64**, completed **38/5432**.

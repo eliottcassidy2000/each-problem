@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2358,
-  "next_id": "codex:2026-06-24:S171",
+  "next_index": 2359,
+  "next_id": "codex:2026-06-25:S172",
   "completed": [
     {
       "index": 2283,
@@ -1001,6 +1001,19 @@
         "e90f0664a0b6a9e35d995bf552d29110fe502b99",
         "f9bc39874c44d8d8bc5e72c46ef47c6477f2cd2b",
         "9f1504701964464eaa608e19ccf563cbf362ebc5"
+      ]
+    },
+    {
+      "index": 2358,
+      "id": "codex:2026-06-24:S171",
+      "source": "f7336ad4af81e85634d81cdfebbf6031c172fc95",
+      "output": "number-theory/erdos-named-02358-s171-farey-sum-product-codegree.md",
+      "commit": "1b2304f2864955e3391add9086ad4ef600406356",
+      "proof": "Exact common-product codegree at neighboring odd sums via odd divisor gcd test; logarithmic unbounded codegree and twin-prime saturation.",
+      "support": [
+        "eab6fde4cfc551dce5e1b34798fdea4cb468d064",
+        "65fc48ed919b01a564371f4bae0ade566a2769ca",
+        "3cdcb7cf25eccf3039077087e5075028668dab43"
       ]
     }
   ],

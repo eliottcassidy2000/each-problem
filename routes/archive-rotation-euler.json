@@ -703,9 +703,13 @@
     {
       "session": 227,
       "path": "chan-pak/archive-s227-unique-strong-graft-peeling.md"
+    },
+    {
+      "session": 228,
+      "path": "chan-pak/archive-s228-multiroot-scc-divisibility.md"
     }
   ],
-  "next": "00-navigation/S228.md|05-knowledge/results/session228_recursive_constructions_20261108",
+  "next": "5dfac0a1babd7dc2e68c273d889992d228acf577",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -726,7 +730,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "S228",
+  "next_session_id": "kind-pasteur:2026-11-09:S18",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

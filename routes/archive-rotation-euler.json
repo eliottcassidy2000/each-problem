@@ -507,9 +507,13 @@
     {
       "session": 191,
       "path": "chan-pak/archive-s191-neutral-gap-law.md"
+    },
+    {
+      "session": "kind-pasteur:2026-11-05:S12",
+      "path": "chan-pak/archive-20261105-signed-class-intersection.md"
     }
   ],
-  "next": "b332cc749ad4983a153bf92d20c79b725cf980e6",
+  "next": "b87ec23f8899d1a6231d95c6089892c83d58c8eb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -530,7 +534,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-11-05:S12",
+  "next_session_id": "opus:2026-11-05:S80",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

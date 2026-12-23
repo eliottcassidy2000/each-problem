@@ -446,4 +446,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 208 | 5237 | opus:2026-11-07:S85 | [Sharp face topology robustness](../tournament-geometry/opus-s85-sharp-face-topology-robustness.md) — dfa3aba19de545c456998850a86cc37acfb1fab6 |
 
-Current next index **5238 = S214**, completed **208/5432**.
+| 209 | 5238 | S214 | [Exact relative triangle-transversal birth budget](../tournament-spectrum/s214-relative-triangle-transversal-birth-budget.md) — fb7c79bf6c9a5ef9eb6f41d5db3cd2dd8a91a291 |
+
+| 210 | 5239 | S215 | [Homogeneous block coupon-collector law](../tournament-spectrum/s215-homogeneous-block-coupon-collector-law.md) — 0a826de5216f81e1c341e7813b828d9e19a61601 |
+
+Current next index **5240 = S216**, completed **210/5432**.

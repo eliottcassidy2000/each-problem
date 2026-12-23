@@ -1223,9 +1223,13 @@
     {
       "session": 338,
       "path": "chan-pak/archive-s338-isolated-zero-prime-fence.md"
+    },
+    {
+      "session": "dated-erdos23_session_synthesis_20261130",
+      "path": "erdos23/archive-nov30-sharp-linear-odd-cycle-stability.md"
     }
   ],
-  "next": "05-knowledge/results/erdos23_session_synthesis_20261130",
+  "next": "sessions/2026-12-22_all_period_prime_square_filtration",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1246,7 +1250,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "dated-erdos23_session_synthesis_20261130",
+  "next_session_id": "dated-2026-12-22_all_period_prime_square_filtration",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

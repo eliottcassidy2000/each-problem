@@ -256,4 +256,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 113 | 5142 | S126 | [PRIMEGAME balanced-start survival density](../fractran/nemenyi-primegame-balanced-start-survival-density.md) — 6a3180c8206e130a70578ddafaa9fcb551193462 |
 
-Current next index **5143 = S127**, completed **113/5432**.
+| 114 | 5143 | S127 | [Multinacci first digit and norm-unit strip exclusion](../number-theory/nemenyi-multinacci-first-digit-two-strip-unit-exclusion.md) — 0f14b05d783b128dc46bbd2627f7c9c14ab88d63 |
+
+Current next index **5144 = S128**, completed **114/5432**.

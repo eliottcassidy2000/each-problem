@@ -284,4 +284,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 127 | 5156 | S140 | [Sharp honeycomb wire-energy transition](../collatz/s140-honeycomb-wire-energy-critical-exponent.md) — 88c2fed51e19af58aaa3de6111a62697523f9615 |
 
-Current next index **5157 = S141**, completed **127/5432**.
+| 128 | 5157 | S141 | [Projective-code site deletion tariff](../hadwiger-nelson/s141-projective-syndrome-vertex-layer-tariff.md) — 5540e5764623d78685b804634d0ecfef5f976670 |
+
+Current next index **5158 = S142**, completed **128/5432**.

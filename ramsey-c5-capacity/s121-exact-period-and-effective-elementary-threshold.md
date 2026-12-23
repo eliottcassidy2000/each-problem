@@ -56,3 +56,7 @@ Every observed second block agrees. The proof here makes a threshold computable 
 - [S121 scalar plateau hostile](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session121_near_frontier_closures_20261031/ramsey/EVENTUAL_TRANSLATION.md): monotone deficit counts alone cannot certify threshold. Here the actual positive dual prices on the five common edges bound each slack and force a realizable reduction. No long finite plateau is mistaken for a proof.
 
 The prior open problem of least period is closed for the stated composition class, and a concrete all-A threshold bound replaces solely Presburger decidability. No new Ramsey number or arbitrary graph upper bound follows.
+
+
+## Subsequent-source credit
+The next chronological source S122 already proves the sharp equality and least period in [DYADIC_PERIOD.md](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session122_sharp_periods_and_tail_extensions_20261031/ramsey/DYADIC_PERIOD.md), and gives a sharper finite-generator threshold in [FINITE_GENERATORS.md](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session122_sharp_periods_and_tail_extensions_20261031/ramsey/FINITE_GENERATORS.md). The S121 recovery above is an independent, coarser elementary derivation rather than a new solution of those questions. The genuinely new extension is the next sweep step's exact rows 9–32.

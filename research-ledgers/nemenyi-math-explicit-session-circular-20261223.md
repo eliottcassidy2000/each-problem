@@ -294,4 +294,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 132 | 5161 | S145 | [Shared-source matching closure reduction](../tournament-reconstruction/s145-joint-loop-polynomial-common-port-reduction.md) — 4c3de90ff975c97f7a37cfff0c3fe32225edada6 |
 
-Current next index **5162 = S146**, completed **132/5432**.
+| 133 | 5162 | S146 | [All-prime-power stride wheel histogram](../prime-wheels/s146-all-prime-power-stride-run-histogram.md) — 5ec6858b547b4b3a33f562b6776fe88534b549d9 |
+
+Current next index **5163 = S147**, completed **133/5432**.

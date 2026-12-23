@@ -1399,9 +1399,13 @@
     {
       "session": "opus:2026-03-05:S7",
       "path": "tournament-tiling/archive-mar05-opus-s7-sharp-conflict-cycle-orders.md"
+    },
+    {
+      "session": "opus:2026-03-05:S8",
+      "path": "tournament-tiling/archive-mar05-opus-s8-rooted-position-divisibility.md"
     }
   ],
-  "next": "52bf123639ae9c6a9c58fce9c62a5ba9f07f3050",
+  "next": "fb48e011aa4dd4d00d001c35053d67cf096d0d6c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1422,7 +1426,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-05:S8",
+  "next_session_id": "opus:2026-03-05:S9",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

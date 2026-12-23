@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5256,
+  "next_index": 5257,
   "completed": [
     {
       "index": 5227,
@@ -183,6 +183,12 @@
       "id": "S218",
       "commit": "03c60bdada3cb1727626dd413ed07adfd8747e3b",
       "path": "number-theory/hardy-math-lap-029-s218-totient-parity-fermat-decoder.md"
+    },
+    {
+      "index": 5256,
+      "id": "S219",
+      "commit": "39b9b90634017a69f5dea546e01a60aeb496ebd8",
+      "path": "tournaments/hardy-math-lap-030-s219-smooth-stratum-leading-coefficients.md"
     }
   ],
   "initial_manifest": {

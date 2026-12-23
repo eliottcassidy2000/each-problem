@@ -24,6 +24,8 @@ In particular size7 occurs precisely in the double-axis case with order at least
 
 Neither difference can vanish alone since each axis has order at least5. Each nonzero difference is ±1 or ±2. Multiplication by 2 is invertible in G, so the only collision ratios are b=±a, b=±2a or a=±2b. In the first case S={−2a,…,2a}, size5. In the doubled case S={−3a,…,3a} with the undoubled axis as generator, size min(7,ord(a)). All others are injective, giving9. QED.
 
+An exhaustive integer check for every odd modulus 3 through129 and every ordered pair of residue axes gives 366,144 comparisons of the actual nine-cell support against this classification; all agreed.
+
 ## Prime-tag and prime-power consequences for actual tile banks
 
 In the source's fixed-height coprime ordinal tile bank, each tile i controls an isolated residue read modulo its odd H-count h_i: other tile differences carry factor h_i, its own weight is a unit because the h_i are pairwise coprime. Let T_i be the set of actual accessible residues for that local read, including the common offset. Necessarily the actual magic grid's local deviations S(a_i,b_i) translated by its center must lie in T_i.

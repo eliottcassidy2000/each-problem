@@ -319,10 +319,18 @@
       "output": "chan-pak/shannon-s130-mirror-packing-signed-components-mod32.md",
       "commit": "da1dbad029b0c3f18bf3750d8f5f0dd823e94fc3",
       "proof": "all-depth exact signed orbit packing, mod16/32, two physical bit-separation pairs; 1622 checks"
+    },
+    {
+      "index": 5145,
+      "raw_index": 5150,
+      "id": "S131",
+      "output": "zeckendorf/shannon-s131-minimal-multi-strand-modular-gates.md",
+      "commit": "e01e3583e43d80b79224826fc23e4dcd21e2c184",
+      "proof": "general finite abelian k-strand exact 2^k|G|²+1 minimal gate and repair/full periods; 338590 transition checks"
     }
   ],
-  "next_index": 5145,
-  "next_id": "S131",
+  "next_index": 5146,
+  "next_id": "S132",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -351,6 +359,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5150,
+  "raw_next_index": 5151,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

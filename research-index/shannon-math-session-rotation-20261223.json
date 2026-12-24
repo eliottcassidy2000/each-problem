@@ -1799,10 +1799,18 @@
       "output": "chan-pak/shannon-s274-sharp-mixed-cover-charge-tomography.md",
       "commit": "6439cb99d622b00b448aaddbda5842f07d5472bb",
       "proof": "Sharp mixed-cover triangle cycle-charge tomography for all n>=7; one square at n=5,6; birth-local n−2 new reads, 4776 exact sector checks."
+    },
+    {
+      "index": 5330,
+      "raw_index": 5335,
+      "id": "S275",
+      "output": "chan-pak/shannon-s275-pure-strong-primitive-one-way-bank.md",
+      "commit": "bbbf7521ba759639460e15585872f8e816200cfb",
+      "proof": "General exact pure one-way selector difference gcd and strong seven-site 77/91 bank primitive at every m>=2, 99225 formula checks."
     }
   ],
-  "next_index": 5330,
-  "next_id": "S275",
+  "next_index": 5331,
+  "next_id": "S276",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1831,6 +1839,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5335,
+  "raw_next_index": 5336,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

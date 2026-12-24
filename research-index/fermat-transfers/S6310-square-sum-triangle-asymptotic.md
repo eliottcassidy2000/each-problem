@@ -1,0 +1,10 @@
+# S6310: Square-sum triangle counts and sharp deletion exponent
+
+Source: [pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos_11_23_51_square_sum_25_32_20261129/README.md). Transfer to each-problem, 2026-12-24.
+
+The source describes triangle entry at order30 and finite bipartization counts. At arbitrary large N, its half-signed-square criterion gives an asymptotic count and strong deletion lower bound. Each triangle corresponds bijectively to distinct positive root labels a<b<c, with a²+b²>c² and b²+c²−a²≤2N, and a+b+c even (squares have same parity as roots). The three half-signed vertex values are then positive distinct integers; the maximum is (b²+c²−a²)/2. Scale roots by sqrt(N). Let D={0<A<B<C, A²+B²>C², B²+C²−A²≤2}. It is bounded (C≤√2), positive-volume, and its boundary has Lebesgue measure zero. The parity condition selects four of eight lattice cosets modulo2, each of asymptotic density1/8 by Riemann-sum counting. Thus
+ c3(Q_N) ~ (vol D/2) N^(3/2),
+ with vol D/2=(√2/3)∫_{0<u<v<1,u²+v²>1}(1+v²−u²)^(-3/2) du dv
+ by A=Cu,B=Cv and integrating C² dC. This is a true count of physical labelled triangles rather than their root-shape resemblance.
+
+Any edge x<y lies in at most τ(y−x) triangles: common neighbor z implies b²−a²=y−x, hence injectively a factorization (b−a)(b+a)=y−x. For every ε>0 the elementary divisor bound τ(d)=O_ε(d^ε) follows from prime factorization, absorbing finitely many small primes into the constant (for large primes e+1≤p^{ε e}). Therefore deleting all triangles, and in particular bipartizing, costs Ω_ε(N^(3/2−ε)) edges. The upper bound O(N^(3/2)) holds by deleting everything because each vertex has O(√N) square neighbors. Thus the sharp logarithmic exponent is 3/2 for both deletion tasks in Q_N. This is not the Erdős23 triangle-free conjecture: Q_N itself ceases to be triangle-free. It connects the finite odd-cycle packing to a genuinely growing physical obstruction. Euclid's AP/GW sharp threshold (7343091f425da245b3d14c527ad19950246079bf) similarly separates exact thresholds from their later asymptotic behavior.

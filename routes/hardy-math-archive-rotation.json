@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5355,
+  "next_index": 5356,
   "completed": [
     {
       "index": 5227,
@@ -777,6 +777,12 @@
       "id": "S293",
       "commit": "a9e75d49ec0fda4708501df0486080c4a3539953",
       "path": "chan-pak/hardy-archive-S293-ordinal-power-context-ideal.md"
+    },
+    {
+      "index": 5355,
+      "id": "S294",
+      "commit": "fd0644d3fcee6060bbfcf94314e610a22207ef74",
+      "path": "chan-pak/hardy-archive-S294-finite-tropical-context-ideal.md"
     }
   ],
   "initial_manifest": {

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **360/7425**. Next expanded **6296**, base 1594 collatz_total_record_generating_functions_20261129. Wrap at 7424→0 until 5936.
+Completed **365/7425**. Next expanded **6301**, base 1599 conjectures_io_overnight_index_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -386,3 +386,8 @@ Completed **360/7425**. Next expanded **6296**, base 1594 collatz_total_record_g
 | 6293 | 1591 | collatz27_interacting_glide_blocks_20261129 | [Locally Lipschitz glide entropy](https://github.com/eliottcassidy2000/each-problem/commit/6c0f30f2b5cc5774cf0ae18c6f9850cedcbb9226) |
 | 6294 | 1592 | collatz27_moore27_thresholds_20261129 | [Sharp synchronized final bit](https://github.com/eliottcassidy2000/each-problem/commit/4860bd32ec855b9f27efcff9ab3f237085827055) |
 | 6295 | 1593 | collatz_record_coalescence_sieve_20261129 | [Record-bound lattice prefactor](https://github.com/eliottcassidy2000/each-problem/commit/461a65ec0d5fc9409209150b887168080a073c87) |
+| 6296 | 1594 | collatz_total_record_generating_functions_20261129 | [Record-leg product filter](https://github.com/eliottcassidy2000/each-problem/commit/4c9904eb89e77adbb4370118fdb5bd3b10cdad5b) |
+| 6297 | 1595 | collatz_weighted_cutoff_frontier_20261129 | [Weighted bucket crossover](https://github.com/eliottcassidy2000/each-problem/commit/5aa76e37f9b82b7b385e3cd6db005e9a2ad71a4a) |
+| 6298 | 1596 | conjectures_io_clone_splits_clique_witnesses_20261129 | [Clone supersaturation ladders](https://github.com/eliottcassidy2000/each-problem/commit/770d088ed8de8e97e783e4a2a1bf7aa40f2dd72a) |
+| 6299 | 1597 | conjectures_io_defective_pentagon_absorption_20261129 | [Improved pentagon defect tariff](https://github.com/eliottcassidy2000/each-problem/commit/b81663a1eb012817c0262b813d66eddc97dc8967) |
+| 6300 | 1598 | conjectures_io_moment_curve_sidon_bottlenecks_20261129 | [Full Sidon anchor matching](https://github.com/eliottcassidy2000/each-problem/commit/dd806dde7e6b2eef0485b02a946e0d5cf59c5900) |

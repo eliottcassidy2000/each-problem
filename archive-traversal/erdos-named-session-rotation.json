@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2421,
-  "next_id": "codex:2026-06-26:S235",
+  "next_index": 2422,
+  "next_id": "codex:2026-06-26:S236",
   "completed": [
     {
       "index": 2283,
@@ -1820,6 +1820,19 @@
         "027e694cf8d42e2d283c1e39fe2abfae3cbbe2b6",
         "16021546c220f40cf0c3de19207cb72690c10188",
         "cb733220d8b15e6d03a99d4477d12f8426ae8d79"
+      ]
+    },
+    {
+      "index": 2421,
+      "id": "codex:2026-06-26:S235",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02421-s235-sharp-median-sidecar-read-budget.md",
+      "commit": "8efc31c3e82cf34e978f9c9fa7dd543a31674f53",
+      "proof": "Actual S235 scaffold fixed sidecar budget 3 then 6 on median closure, adaptive depth 2 then 3, one-error no-reread obstruction; independent 2^19 pair census.",
+      "support": [
+        "d1970f9fd2b1409d225eb729838cba98c2a693a2",
+        "252ab39cc44298ed38e95fddc8e387496b3b255a",
+        "1717fbca489cb367305b1e0e54f84b91c8d473b9"
       ]
     }
   ],

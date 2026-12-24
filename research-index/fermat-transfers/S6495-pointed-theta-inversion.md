@@ -1,0 +1,9 @@
+# Exact reconstruction of all marked code incidence enumerators
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/lattice_pointed_shells_liu_golden_boundary_20261201/README.md
+
+For the parity lattice L_C of a binary code, put E,O the even/odd one-coordinate theta series and E2,O2 their square-weighted versions as in the source. Set e=E2/E, o=O2/O, δ=o−e. These are formal series over Q, with δ constant term1; E is a unit, O=2q+... so O2/O is defined. For a subset I of distinct coordinates, define A_I(w)=number of weight-w codewords containing I and T_I=Σ_w A_I(w)E^(n−w)O^w. Let M_I be the lattice theta series weighted by the product of coordinate squares over I (M_empty=Θ). Each codeword contributes its theta weight times ∏_{i∈I}(e+δ 1_{i in support}). Expansion therefore gives
+
+M_I = Σ_{J⊆I} e^(|I|−|J|) δ^|J| T_J.
+
+Boolean Möbius inversion yields T_I=δ^(−|I|) Σ_{J⊆I} (−e)^(|I|−|J|) M_J. Then divide by E^n: T_I/E^n=Σ_w A_I(w)(O/E)^w. The parameter O/E has leading coefficient2 at q^1, so its formal compositional inverse over Q recovers the entire weightwise marked enumerator exactly. In particular unpointed theta plus the named diagonal second moments determines every singleton weightwise profile, and adding mixed fourth moments determines every pair incidence separately. More generally moments through degree2k (square products on distinct sets) recover exactly all incidence enumerators with |I|<=k, and conversely those enumerators determine these moments. This is an exact filtered information dictionary; no assertion that the equality of aggregate moments implies pair or higher incidence equality. It complements the previous Leech four-pin example: an off-diagonal fourth moment can recover pair geometry while the diagonal second moment is constant. Unlike general lattices this uses independent sign symmetry and the actual parity-coordinate model.

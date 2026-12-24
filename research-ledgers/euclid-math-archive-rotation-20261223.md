@@ -334,3 +334,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 136 · final-index 3787 (backfill) · Codex July15 S15 · [Heawood integral saturation and five-coordinate repair](https://github.com/eliottcassidy2000/each-problem/commit/560ba0dd150021bdaba9abb6c17d7ba2ea7db31b) · cycle/cut lattice cokernel Z/6 × (Z/7)^5, Smith (1^16,7^4,42), exact repair rank condition; 9840 optimal five-edge banks among20349, two independent enumerations. Next final-index3788 Codex July15 S16.
+
+
+- Pass 137 · final-index 3788 (backfill) · Codex July15 S16 · [sharp Farey descendant-count observation horizon](https://github.com/eliottcassidy2000/each-problem/commit/9124d662be48e5749e63fe6c5a7243597e780972) · all descendants primitive pairs, first two split times recover unordered denominators; exact H(k)=3k−6 (3∤k) or3k−9 (3|k), bases1,2,4, one side bit restores order. 615 literal histories and k3..100 formula checks. Next final-index3845 Codex July16 S18.

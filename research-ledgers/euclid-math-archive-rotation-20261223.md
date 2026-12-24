@@ -355,3 +355,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 143 · final-index3852 (backfill) · Codex July16 S25 · [optimal variable-width cite-chain criterion](https://github.com/eliottcassidy2000/each-problem/commit/28aa0b850a0ed282427f2f8a9bd55151d9229ad7) · exact one-runner worst window min(s,(wL−d)/2), backward R_i=d/w_i+2R_(i+1) with capacity, ascending order optimal; ratios16/7 half-width or13/6 full width, explicit prior dense-core tuple now closes. 2686 phase grid checks, exact rational entry. Paper theorem relative to LRCUpTo13, not new Lean build. Next final-index3853 Codex July16 S29.
+
+
+- Pass 144 · final-index3853 · Codex July16 S29 · [effective uniform higher-relation tail](https://github.com/eliottcassidy2000/each-problem/commit/a9e99928dab290611dbb2dca4751ccefc744c86c) · maximal coordinate gives absolute dyadic shell bound, uniform debt <0.0697 beyond 2^35; Fejer convergence and exact midpoint grid identify B5. Nonpositive B5 forces pair ratio <=30 or support3/4/5 relation <2^35. Not H=8 or LRC14. Next final-index3854 S30.

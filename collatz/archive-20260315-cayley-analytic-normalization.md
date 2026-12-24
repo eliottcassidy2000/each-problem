@@ -1,0 +1,7 @@
+# The half-log factor comes from the tangent normalization, not the period
+
+Source: [S116h6](https://github.com/eliottcassidy2000/math/commit/aa45aa11b0e5714313816dd48625fc6582bf803c). Let F(x,y)=(x+y)/(1+xy). Every differentiable-at-zero additive coordinate L (so L(F(x,y))=L(x)+L(y)) with L′(0)=1 has L′(x)=1/(1−x²). Differentiate the identity in y at zero, using ∂_y F(x,0)=1−x²; this also establishes differentiability everywhere from differentiability at zero by solving the translation for y near zero. Integrating gives L=atanh. The chosen ratio coordinate has Q′(0)=2, so its logarithm is 2L. This half factor is not the order of Q or any consequence of iterating it.
+
+One can change the tangent scale while preserving all formal group information over R. Under a new coordinate z=b x (b nonzero), the law is (z+w)/(1+zw/b²), and the normalized logarithm is b·atanh(z/b). The corresponding ratio homomorphism can be raised to any positive real exponent, altering its tangent derivative without giving it a new autonomous iteration meaning. Changing logarithm base similarly changes units but not the actual additive structure.
+
+For two bases a,b>1, define the signed logarithmic commensurability error E(p,q)=p log a−q log b. Under a change of logarithm base every E scales by the same positive factor; comparisons of signs and minimizers at fixed allowed integer pairs are invariant. This is the exact arithmetic content of the archive’s nonzero “commas”; a small finite E neither produces an algebraic relation nor proves irrationality of a ratio of logarithms.

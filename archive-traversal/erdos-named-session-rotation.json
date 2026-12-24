@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2430,
-  "next_id": "codex:2026-06-26:S250",
+  "next_index": 2431,
+  "next_id": "codex:2026-06-27:S242",
   "completed": [
     {
       "index": 2283,
@@ -1937,6 +1937,19 @@
         "0cfb85f697bd36e67a73a6e6b5586051678f6380",
         "f952d8e82a0d000b3c9c29dccd4d815cc6b3e25b",
         "c8f13ba6ccf7d92178f0ee61af5f84ba48e705a1"
+      ]
+    },
+    {
+      "index": 2430,
+      "id": "codex:2026-06-26:S250",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02430-s250-k33-common-witness-pair-cutoff.md",
+      "commit": "17013b38042f82e0e33c1666c05f8deafa3c8a4d",
+      "proof": "Three actual K33 common literal phase; exact 3397 unrestricted minimal pair attacks, max3845",
+      "support": [
+        "fbba0de3eb0eb5be7f665c30638daec82731a5f4",
+        "bf769420aae893a7f6f32617871d5f8d72c962a5",
+        "166e6d7726421d8db0cdcdcc51a846e3ede4023b"
       ]
     }
   ],

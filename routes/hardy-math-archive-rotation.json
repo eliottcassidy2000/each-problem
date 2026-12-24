@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5410,
+  "next_index": 5411,
   "completed": [
     {
       "index": 5227,
@@ -1107,6 +1107,12 @@
       "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
       "commit": "fdefcb0d8747ec01e33818b4fc6f462cbfa00ff4",
       "path": "pi-digits/hardy-101-frequency-and-affine-symmetry-exclusion.md"
+    },
+    {
+      "index": 5410,
+      "id": "dated-2026-12-22_stripped_decimal_period_fibers",
+      "commit": "8c8f537d3c767a1a572e06baf6c7fecbd49d4fec",
+      "path": "pi-digits/hardy-stripped-joint-source-image-period-law.md"
     }
   ],
   "initial_manifest": {

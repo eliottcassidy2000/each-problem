@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5356,
+  "next_index": 5357,
   "completed": [
     {
       "index": 5227,
@@ -783,6 +783,12 @@
       "id": "S294",
       "commit": "fd0644d3fcee6060bbfcf94314e610a22207ef74",
       "path": "chan-pak/hardy-archive-S294-finite-tropical-context-ideal.md"
+    },
+    {
+      "index": 5356,
+      "id": "S295",
+      "commit": "0367f048e7d719f9c276c089c8985d651373b03e",
+      "path": "chan-pak/hardy-archive-S295-mod9-context-algebra.md"
     }
   ],
   "initial_manifest": {

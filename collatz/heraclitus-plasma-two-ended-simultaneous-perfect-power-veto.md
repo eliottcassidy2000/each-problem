@@ -9,7 +9,7 @@ These C,D come from 17(P+Q)+128k, with respective carries 89853749822987698176 a
 
 * R excludes every e divisible by any prime <=101 EXCEPT 7.
 * O excludes every e divisible by any prime <=101 EXCEPT 5.
-* Thus for either of these fixed lines no simultaneous common-power lift is possible for e in [2,101] other than powers of the respective exceptional prime: R leaves 7,49; O leaves 5,25. No existence assertion at those exceptions. Any integer multiple of an excluded prime is automatically excluded at arbitrary exponent. No general Collatz conclusion.
+* Thus for either of these fixed lines no simultaneous common-power lift is possible for e in [2,101] except R: 7 and O: 5. The remaining higher prime powers are excluded directly: R exponent 49 mod197; O exponent 25 mod101. No existence assertion at those exceptions. Any integer multiple of an excluded prime is automatically excluded at arbitrary exponent. No general Collatz conclusion.
 
 Even exponents impossible because on the normalized line x=128u−17 is 15 mod32. For odd prime exponent l, put S_l(m)={a^l mod m:a=0..m−1}. Then R requires (P S_l+C)∩Q S_l nonempty mod every integer m, and O with P,Q swapped and D. This is independent of the itinerary. We find the following finite exact certificates (dash means not supplied):
 
@@ -40,6 +40,8 @@ Even exponents impossible because on the normalized line x=128u−17 is 15 mod32
 |89|179|179|
 |97|389|389|
 |101|607|607|
+|49 (composite)|197|—|
+|25 (composite)|—|101|
 
 E.g. both cubes mod7 have power set {0,1,6}: R left {5,2,1}, right {0,3,4}, O left {2,5,6}, right {0,4,3}. Both fifth powers on R have nine possible residues mod41 but the two affine images are disjoint. These are exact two-shore obstructions, not consequences of one-shore impossibility.
 
@@ -58,7 +60,7 @@ tab=[(3,7,7),(5,41,0),(7,0,71),(13,547,53),(17,239,103),
 (37,223,149),(41,83,83),(43,173,431),(47,283,283),
 (53,1061,107),(59,709,709),(61,367,367),(67,269,269),
 (71,569,569),(73,293,293),(79,317,317),(83,167,167),
-(89,179,179),(97,389,389),(101,607,607)]
+(89,179,179),(97,389,389),(101,607,607),(49,197,0),(25,0,101)]
 for l,m,n in tab:
     for p,q,c,r in [(P,Q,C,m),(Q,P,D,n)]:
         if r:

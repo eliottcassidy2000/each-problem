@@ -1,0 +1,7 @@
+# S6381: Critical tail bracket for the spatial Collatz perpetuity
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_primal_finite_return_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+The source's perpetuity is X=(1/3)∑_{j≥1}M_j with M_j=∏_{i≤j}A_i, A_i=3/2^k independently with probability 2^(-k), k≥1. E A=1, E log A=log(3/4)<0. For 0<s<1, E A^s=3^s/(2^(s+1)-1)<1 by strict concavity. Subadditivity gives E X^s≤3^(-s) E A^s/(1-E A^s); for s≥1 the moment is infinite since E X=∞. The tail has a uniform critical bracket. Let τ_T be the first j≥1 with M_j≥T>1. M_j is a nonnegative mean-one martingale, and before hitting it is <T while M_τ≤(3/2)T. The stopped process is bounded by (3/2)T; on nonhitting paths M_j→0 a.s. by logarithmic drift. Dominated convergence from E M_(τ∧n)=1 therefore gives 1=E[M_τ;τ<∞], hence 2/(3T)≤Pr(τ<∞)≤1/T. Since X≥M_τ/3, Pr(X≥t)≥2/(9t) for t>1/3 (take T=3t). For the upper side, set s=1−1/log t for large t. The derivative of E A^s at 1 is log3−(4/3)log2>0, so 1−E A^s is bounded below by a positive constant times 1−s near 1. Markov then gives Pr(X≥t)=O(log t/t). This is a critical tail bracket for the iid spatial affine model, not an exact asymptotic or positive-integer descent theorem. It adds a rigorous rare-tail lower bound to the negative logarithmic drift and infinite mean.

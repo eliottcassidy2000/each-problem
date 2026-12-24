@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2490,
-  "next_id": "kps:2026-06-27:S255",
+  "next_index": 2491,
+  "next_id": "mac-mini:2026-06-27:S59",
   "completed": [
     {
       "index": 2283,
@@ -2717,6 +2717,19 @@
         "d156cf530fc5ac5f30887025c6aa26b767f9868d",
         "b92a029394b9b85fa06403ce176ae7d4d5cd191e",
         "89b9e442f223b947334f7c5262ac90e22784d3ae"
+      ]
+    },
+    {
+      "index": 2490,
+      "id": "kps:2026-06-27:S255",
+      "source": "88bc7eb9163ed0289bdfb7c54114aea9cf15c13c",
+      "output": "lonely-runner/erdos-named-02490-kps-s255-Farey-peak-law-and-edge-scaling.md",
+      "commit": "6cc29dbe4f8505994801bed03ccb1460e1a0a6ce",
+      "proof": "AP scaled Farey tent limiting survival, all integer moments, true shrinking-edge prime coefficient 2λ vs continuum 6(1+λ)^2/π²; 232 controls",
+      "support": [
+        "6bd26684f08a61e37315f1270e60d5f6760e52b3",
+        "5364847332135753bd1054a2ded6561b8eb6bcdd",
+        "b43598fea0d4de2b3c98140a248fc2d97ab752f1"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2518,
-  "next_id": "kind-pasteur:2026-06-28:s31as",
+  "next_index": 2519,
+  "next_id": "kind-pasteur:2026-06-28:s31at",
   "completed": [
     {
       "index": 2283,
@@ -3085,6 +3085,19 @@
         "5ea123ab081da01b664761a71201db83164ea1cd",
         "4c2f418ce0bc816c130131645553220980522160",
         "2c01faf6e9ba38838dd0d5a39d0bc4ba56d2101d"
+      ]
+    },
+    {
+      "index": 2518,
+      "id": "kind-pasteur:2026-06-28:s31as",
+      "source": "78f7384256377a8c57f60ca026136ce7453bc02b",
+      "output": "lonely-runner/erdos-named-02518-kps-s31as-jackson-signed-product-certificate.md",
+      "commit": "16f5174e440def8386683049cd0c213ab16b215f",
+      "proof": "Uniform signed Jackson-smoothed physical product L1 error <3k/(2m), exact finite relation sum; all-support surviving-box sufficient horizons 288,310,332 at total runners14,15,16",
+      "support": [
+        "5b9f871a078d9f650a279b6b4ff78edbfdfc4a7a",
+        "8e9e9bd39a16cfe6f7bcf297e5db6d6a08dadbff",
+        "efe05b161487e7f96d289a2016ae3842c31e8ff5"
       ]
     }
   ],

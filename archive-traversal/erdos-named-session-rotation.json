@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2461,
-  "next_id": "codex:2026-06-27:S271",
+  "next_index": 2462,
+  "next_id": "codex:2026-06-27:S272",
   "completed": [
     {
       "index": 2283,
@@ -2340,6 +2340,19 @@
         "fe0ba2d6bef5e451a0860a1c3de4569f3b013908",
         "810335e23ac6d7c97312ffe795c89b3384230e6a",
         "c6087f976e107a8ede58677c877bc38cef1247fc"
+      ]
+    },
+    {
+      "index": 2461,
+      "id": "codex:2026-06-27:S271",
+      "source": "40e11b1d140c3683ac8cd1a5b0c2c67ccaf9fc48",
+      "output": "tournament-structure/erdos-named-02461-s271-rooted-edge-checkerboard-obstruction.md",
+      "commit": "bd608db669643bfc022f75badef226272f726691",
+      "proof": "8912 rooted arc types n7; full joint sector degrees+both child codes leaves exactly12 checkerboard doubletons, one per (0,1,2,2) placement; one intrinsic bit repairs all; small-sector all-order label theorem",
+      "support": [
+        "bd61926f8ef5e1f27def4178adffec0228853b10",
+        "c02e5a99babcb83e85baa428622f992393518533",
+        "1689ecce0803357e9520800c65cb73b9d6aba32c"
       ]
     }
   ],

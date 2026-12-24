@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 46,
+  "next_index": 47,
   "completed": [
     {
       "index": 5227,
@@ -1401,6 +1401,12 @@
       "id": "kind-pasteur:2026-03-06:S21",
       "commit": "4d7860c78a87e8baf60b7b5dc4cae66466f12412",
       "path": "tournaments/hardy-drt-root-intertwiner-and-order-eleven-uniqueness.md"
+    },
+    {
+      "index": 46,
+      "id": "kind-pasteur:2026-03-06:S22",
+      "commit": "8418aadfd3ba7c8cdee8f4aabb49948d21b7c807",
+      "path": "tournaments/hardy-minimum-triangle-chain-and-alpha-one-three-fiber.md"
     }
   ],
   "initial_manifest": {

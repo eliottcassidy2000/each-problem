@@ -1,0 +1,7 @@
+# S6382: Exact minimal-period blue census of odd binary necklaces
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/compatible_elliptic_copies_odd_socket_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+In the source's odd binary necklace model let l be odd, and d|l. The reflection τ acts on positions by j→−j. A word of period dividing d is a d-letter word and fixed by τ iff the first representative of each reflection orbit is chosen freely, giving 2^((d+1)/2) words. By divisor Möbius inversion the exact number of primitive d-period words fixed by τ is A_d=∑_{e|d}μ(d/e)2^((e+1)/2). Each reflection-stable orbit of exact odd length d has exactly one τ-fixed representative (solve the reflection equation on rotation coordinates); other orbits have none. Therefore A_d is exactly the number of achiral necklaces of period d, independent of nominal l except d|l. Complement changes weight to l−weight, so there is no self-complementary orbit, and the number of blue edges joining these necklaces is A_d/2. The total blue matching has 2^((l−1)/2) edges by summing over d. The same result gives an exponentially small blue-socket fraction 2^(-(l−1)/2) among all 2^l words; the coordinate count rather than the number of orbit classes is the denominator. This exact divisor census strengthens the generic socket parity model without importing the actual tournament rerooting law.

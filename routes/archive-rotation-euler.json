@@ -2287,9 +2287,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S81",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s81-lex-equality.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S82",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s82-cyclic-run-series.md"
     }
   ],
-  "next": "da4672e25abb97455c5a5b377f34229e178e25bd",
+  "next": "1cef150d26a1b19f515e3a28a203478a90a5638a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2310,7 +2314,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S82",
+  "next_session_id": "kind-pasteur:2026-03-14:S83",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

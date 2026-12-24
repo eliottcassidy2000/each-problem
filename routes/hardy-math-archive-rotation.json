@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5359,
+  "next_index": 5360,
   "completed": [
     {
       "index": 5227,
@@ -801,6 +801,12 @@
       "id": "S297",
       "commit": "1c50c24688fdb4f1134b031522f12f90147dc159",
       "path": "tournaments/hardy-archive-S297-blue-root-query-law.md"
+    },
+    {
+      "index": 5359,
+      "id": "S298",
+      "commit": "ace4ed1fa22cedf1037bcce59f41a6767854accc",
+      "path": "chan-pak/hardy-archive-S298-exact-renewable-conductor.md"
     }
   ],
   "initial_manifest": {

@@ -13,6 +13,8 @@ B A0≤N−h,  0≤R<B,  P≤floor(((N−h)/B−A)/q).
 ```
 Thus only O(log N) suffix lengths are possible and all bounds below use physical A0>0, never a relaxed formal state.
 
+**Chronological priority update after reading S217:** [the next archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session217_exact_inverse_and_gate_limits_20261107/README.md) already independently established an all-length square-root inverse with O(sqrt(N) log²N) arithmetic operations by parameter-updating DFS; that claim takes priority. The present exact monotone-branch alternative is a simpler explicit BigInt implementation and uses O(sqrt(N) log²N) objective reads, one extra logarithm if each digit tariff is recomputed. It also returns the complete large-target recipe counts documented here. No claim of improving S217's stronger arithmetic-operation bound.
+
 ## 1. The split identity
 For any t≥1, set D=2^t and write x=r+D z, 0≤r<D. The pair tariff satisfies
 ```

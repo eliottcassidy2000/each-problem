@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 61,
+  "next_index": 62,
   "completed": [
     {
       "index": 5227,
@@ -1491,6 +1491,12 @@
       "id": "opus:2026-03-06:S2",
       "commit": "a1632b51f616b4fe56308c5b65ddef3271be9d2e",
       "path": "tournaments/hardy-two-sigma-simplex-stabilizer-and-complement-firewall.md"
+    },
+    {
+      "index": 61,
+      "id": "opus:2026-03-06:S3",
+      "commit": "05e60288fa7485f8693c1f32c54ccc3e3a36fd71",
+      "path": "tournaments/hardy-order-ten-gs-complement-transporter-census.md"
     }
   ],
   "initial_manifest": {

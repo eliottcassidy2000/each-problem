@@ -767,10 +767,18 @@
       "output": "chan-pak/shannon-opus-20261104-s79-exact-skeleton-polynomials-and-joint-gap-growth.md",
       "commit": "978d93c7bb0df3f0587ad870c7d3d9d7515f2ca3",
       "proof": "Exact marked-spine gap polynomial for arbitrary k, all 38 width-two three-reversal patterns; coupled joint exponential base via directed path matching and Hall."
+    },
+    {
+      "index": 5201,
+      "raw_index": 5206,
+      "id": "S175",
+      "output": "chan-pak/shannon-s175-sharp-clone-parameter-volume-loglog-penalty.md",
+      "commit": "450f9f40c65ff8cdaba71bb3866342721fdc41a4",
+      "proof": "Sharp fixed-template representation height volume n0^q/q! with n0 log n0=log X; universal second loglog correction and boundary TV."
     }
   ],
-  "next_index": 5201,
-  "next_id": "S175",
+  "next_index": 5202,
+  "next_id": "S176",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -799,6 +807,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5206,
+  "raw_next_index": 5207,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -506,4 +506,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 238 | 5267 | S235 | [Complement padding Smith](../tournament-metagraph/nemenyi-s235-complement-padding-smith.md) — 80197b62359c88434abdcee32543da19284cb5b5 |
 
-Current next index **5268 = S236**, completed **238/5432**.
+| 239 | 5268 | S236 | [Sharp transverse tower reset](../chan-pak/nemenyi-s236-exact-last-tower-depth.md) — eea8449bba56764acdf8e5ba4958a3f02fa23094 |
+
+Current next index **5269 = S237**, completed **239/5432**.

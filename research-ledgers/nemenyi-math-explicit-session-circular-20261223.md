@@ -638,4 +638,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 
 S300, S301 not present in the frozen reconciled named manifests; no session credit invented. S302 follows S299 in both Riemann and Euclid source indexes.
 
-Current next index **5347 = S302**, completed **317/5432**.
+| 318 | 5347 | S302 | [Optimal strong pair-ladder seed](../chan-pak/nemenyi-s302-optimal-strong-pair-ladder-seed.md) — cf0d142b9bc70fded0f292f73aa4451c5d0d7528 |
+| 319 | 5348 | S303 | [Triangle-expansion cycle index](../tournament-metagraph/nemenyi-s303-unlabelled-triangle-expansion-cycle-index.md) — 4262de880509ba78ffb769f2898dcf2b82dd715a |
+
+Current next index **5349 = S304**, completed **319/5432**.

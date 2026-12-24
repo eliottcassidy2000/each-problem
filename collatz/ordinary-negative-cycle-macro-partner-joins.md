@@ -131,7 +131,7 @@ for a in [18..40]:
             assert 0<x<n and T^len(P)(n)=T^len(Q)(x)
 ```
 
-Other rotations of the negative cycle give formal collisions too: centre -7 with U=OEO has W=EEEOEO,V=EEEEEE, both formal value -7/64, odd difference2, partner 8n+49; centre -10 with U=EOO has W=EEEEOO,V=EEEEEE, both -10/64, partner 8n+70. The former starts with a forward O E and the latter with E, so these rotations alone are not useful as initial least-counterexample ascents, but may be useful at a later marked target. The longer negative orbit at -17 has U=OOOOEOOEEEE of length11 and seven odds; formal tail collisions of odd-count difference divisible by 7 would yield a different partner scale. That search remains open here.
+Other rotations of the negative cycle give formal collisions too: centre -7 with U=OEO has W=EEEOEO,V=EEEEEE, both formal value -7/64, odd difference2, partner 8n+49; centre -10 with U=EOO has W=EEEEOO,V=EEEEEE, both -10/64, partner 8n+70. The former starts with a forward O E and the latter with E, so these rotations alone are not useful as initial least-counterexample ascents, but may be useful at a later marked target. The longer negative orbit at -17 has U=OOOOEOOOEEE of length11 and seven odds; formal tail collisions of odd-count difference divisible by 7 would yield a different partner scale. That search remains open here.
 
 ## Archive lenses
 

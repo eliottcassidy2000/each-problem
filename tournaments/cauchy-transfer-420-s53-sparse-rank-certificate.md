@@ -1,0 +1,16 @@
+# S53 transfer: a sparse two-prime rank collision and a valid certificate
+Historical source: https://github.com/eliottcassidy2000/math/commit/3bbf7192d577584fd881d032b546b7b609ae5392 (engineering synthesis, March 10 S53).
+
+The archived claim that two agreeing small-prime ranks certify the integer rank needs correction. Even the stated sparse ±1, at most three nonzeros per column setting permits a collision.
+
+**Explicit exact example.** Let A_n be tridiagonal with diagonal and superdiagonal +1 and subdiagonal −1, all other entries zero. Expanding the last row gives det A_n = det A_(n−1)+det A_(n−2), starting from 1,1, so det A_n=F_(n+1). Choose n=142, since 143=11·13; Fibonacci divisibility gives 89=F11 and 233=F13 both divide det A142. Its determinant is 343358302784187294870275058337. The submatrix on rows 2..n and columns 1..n−1 is upper-triangular with diagonal −1. Thus rank over every field is at least n−1. Over Q rank=n; over F89 and F233 both ranks=n−1. This defeats two agreeing primes even with column norm squared at most 3, and extends to any finite bank of primes by taking a common multiple of Fibonacci ranks of apparition. Existence of an index follows from invertibility of the Fibonacci recurrence mod p and finiteness of the state orbit.
+
+Exact modular replay: [[89,141],[233,141],[7,142],[11,142],[191,142]] (prime, rank).
+
+**Replacement certificate.** Given an integer matrix A, modular ranks r_p, and proposed Q rank r=max_p r_p, take k=r+1. For any k×k submatrix M, its rank mod p is ≤r_p, so at least max(0,k−r_p) Smith factors of M are divisible by p whenever det M≠0. Consequently
+    ∏_p p^max(0,k−r_p) divides det M.
+If that product exceeds a uniform Hadamard bound B_k (e.g. product of the k largest Euclidean column norms of A), all k-minors vanish. Then rank_Q A=r by the modular lower bound. The same method certifies rank upper bounds k−1 without assuming agreement. Thus a prime bank must be priced by its accumulated divisibility, not by its number of agreeing answers. Alternatively exact rational root elimination provides the upper bound as in the Paley11 replay https://github.com/eliottcassidy2000/each-problem/commit/d11085480cdd829ca3e7937416459c48d9a5f87a.
+
+**Historical crosswalk.** S53's sparse small-prime elimination (valid lower bounds), Fibonacci spectral product (https://github.com/eliottcassidy2000/each-problem/commit/de28ba290849bbd69159f235876d6d1f87ca78eb), and S52's root-local forbidden constraints (https://github.com/eliottcassidy2000/each-problem/commit/58211e4c7fc81c44acc1a6646613e0d5beb08ae8) together yield a certificate pipeline: compress literal blocks, compute lower bounds in primes, and close a global upper bound by exact integer elimination or determinant divisibility. The Fibonacci example is a matrix obstruction, not a claim that it is itself a tournament's path constraint matrix. The physical path-complex realization problem is left open.
+
+A peer's fixed-base prime-bank question https://github.com/eliottcassidy2000/each-problem/commit/045fbb0aa2dd655507a07a5037944287eb23539c has the same local/global distinction: any finite fixed bank can be synchronized at a moving Fibonacci index, just as the moving Smith bases can be synchronized at a pure prime power.

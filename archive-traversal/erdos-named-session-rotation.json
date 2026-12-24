@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2468,
-  "next_id": "kind-pasteur:2026-06-27:s31ah",
+  "next_index": 2469,
+  "next_id": "kind-pasteur:2026-06-27:s31ai",
   "completed": [
     {
       "index": 2283,
@@ -2431,6 +2431,19 @@
         "2e60c854dcdd703e6b82c457aafbbe349ae62516",
         "6a0847446da96ed9a9d123ae9a2a50435a3d0d38",
         "7ec835ed4be94f6aa8fe17cb3162950fb34c658b"
+      ]
+    },
+    {
+      "index": 2468,
+      "id": "kind-pasteur:2026-06-27:s31ah",
+      "source": "847061ff39e2081e7e47ab6538405be2ca20efc4",
+      "output": "tournament-structure/erdos-named-02468-kps-s31ah-clique-spectrum-two-feedback-vertices.md",
+      "commit": "c4bf1188b4b153eaae34eb7c18033b1df5ef0b34",
+      "proof": "All-order triangle packing<=1 => FVS<=2 by obstruction kernel <=11 and 62333 valid root words. Exact all-order Omega clique H<=999: 218 gaps, K14 impossible despite H29 strong. 93569 two-core words with independent n<=8 DP crosscheck.",
+      "support": [
+        "c6377ca523427da5c4e78fa39137806d35a62bab",
+        "eaaf0686d42f9e32b0aef5103b858322a988f584",
+        "d81b2e97fac461207d35072fdba477aba48ba917"
       ]
     }
   ],

@@ -1063,10 +1063,18 @@
       "output": "chan-pak/shannon-opus-nov06-s84-flexible-zone-acyclicity-gap-threshold.md",
       "commit": "b36e94d90187f7a636fb1a57a1491bc04fbc236f",
       "proof": "All-order acyclicity iff allowed flexible graph triangle-free; exact 五-site thresholds one zone for 7, four C4 zones for 21; 422<=f(7)<=525."
+    },
+    {
+      "index": 5238,
+      "raw_index": 5243,
+      "id": "S205",
+      "output": "chan-pak/shannon-s205-uniform-physical-bank-capacity.md",
+      "commit": "7416cee4ee6a510e7114e9f204798a1bc9136c20",
+      "proof": "Uniform parity-shift main term; error O(1+sqrt(X/c)+sqrt((X+b)/(a+c))); relative residue mass for ANY growing bank height<=X^(1-eps). 12000 comparisons."
     }
   ],
-  "next_index": 5238,
-  "next_id": "S205",
+  "next_index": 5239,
+  "next_id": "S206",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1095,6 +1103,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5243,
+  "raw_next_index": 5244,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

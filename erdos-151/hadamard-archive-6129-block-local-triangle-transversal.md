@@ -1,0 +1,28 @@
+# Transfer 6129: block-local triangle hitting sets and peel-glue certificates
+
+Source [Littlewood's eleven-vertex triangle boundary theorem](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/littlewood_erdos151_eleven_vertex_boundary_20261212). That finite-terminal theorem handles arbitrary K4-free hosts whose triangles all meet at most eleven vertices. This note extends its reach to block-local boundaries, without assuming a small global transversal or small physical vertex connectivity. The [previous rank-five quotient transfer](https://github.com/eliottcassidy2000/each-problem/commit/3befb86065e755372409d3b056b660ddcc616859) similarly distinguishes which actual clauses require a shared register.
+
+## Triangle clause graph
+For a K4-free graph G, make an auxiliary graph P whose vertices are the physical edges lying in at least one triangle. Connect two such variables if they occur together in an original triangle. Every original triangle thereby gives a distinguished 3-clique (a not-all-equal clause) in P. We seek a two-coloring of the variables with no monochromatic distinguished clique.
+
+A preliminary peel is sound: if a variable occurs in only one live clause, delete that clause; when restoring it in reverse order, its private variable can be colored so the constraint is satisfied, irrespective of the other two. Isolated variables can be ignored. This yields a two-core of the live triangle hypergraph, without assuming that deleted clauses cease to exist in the physical host.
+
+## Exact block gluing
+Every distinguished triple of the live primal graph lies in one biconnected block, since it is a clique. The block-cut incidence graph is a forest. Suppose each block has some two-color assignment satisfying all the distinguished triples contained in it. Then the entire live bank has a valid assignment: root each block-cut tree; for every next block, the only already fixed variable is its parent articulation. Complement the entire local assignment if necessary to match that bit. Complementation preserves every not-all-equal clause. Proceed down the tree; different branches agree automatically at the shared articulation, and no clause spans blocks. Finally reverse the preliminary peel.
+
+Thus feasibility is equivalent to feasibility of every biconnected block, and one may apply different proof methods block by block. This is a literal shared-bit transport, not a claim that the triangle count factors.
+
+## New block-local eleven theorem
+For each live block B, form the physical graph H_B whose edge set is the edges represented by variables in B. It is K4-free, being a subgraph of G. If H_B has a triangle-hitting set of at most eleven physical vertices, the source theorem supplies a red/blue coloring of *all* triangles of H_B, hence of the distinguished live triples in B. Alternatively, if the live primal block is 4-colorable, use its proper four-coloring and merge colors in two pairs: every distinguished triangle is rainbow in the proper coloring and cannot become monochromatic in this merging.
+
+It follows that **any K4-free host whose peeled triangle-primal blocks each satisfy either of these local conditions admits the required palette**. This includes arbitrarily large hosts and arbitrarily large global triangle transversals. It is important to check all triangles of H_B in the eleven-vertex condition, not only live clauses when peeling has removed some of them; otherwise the source theorem's hypothesis would not follow. The four-color criterion, by contrast, needs only live triples.
+
+A minimal unsatisfiable clause subfamily must consequently survive the peel and have exactly one nontrivial biconnected primal block; that block is not 4-colorable and its physical edge graph has no triangle transversal of size≤11. In particular its primal treewidth is at least4, by the usual greedy (treewidth+1)-coloring. These are simultaneous necessary conditions for an obstruction, not sufficient ones.
+
+As in the source, color edges of G outside triangles red. The red spanning graph stays triangle-free, hits every nontrivial maximal clique of G in an edge, and yields the Erdős #151 implication for this larger class.
+
+## A high-connectivity family outside the original small-global-boundary hypothesis
+Take r copies of the octahedral graph K_(2,2,2), and between each consecutive pair add a matching of three edges with distinct endpoints at each end. Every triangle remains inside a single octahedron: the matching prevents a vertex in one piece from meeting two in another, and no edges skip a piece. The host is K4-free, and removing at most two vertices leaves each octahedron connected and at least one edge of each matching, hence it is at least 3-vertex-connected. Each piece needs at least two vertices to hit all its triangles (one vertex leaves all three parts nonempty), so every global triangle transversal has size≥2r. Yet the triangle-primal blocks live inside the six-vertex pieces and satisfy the block theorem. This explicitly separates physical connectivity from constraint connectivity.
+
+## Archive roots
+[Obligation hypergraphs](https://github.com/eliottcassidy2000/math/commit/70e7729f4082c794a282d2169e4a73c8bcee1c48), [relative good-vertex architecture](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6), and [paired reversal gluing](https://github.com/eliottcassidy2000/math/commit/947930db77aadb8035c8ad925eabdd829c880526). The last supplies the correct one-bit complement gauge across an articulation. This is a structural extension of the finite eleven-vertex theorem, relying on its checked certificate as input; it is not an unrestricted Erdős #151 proof.

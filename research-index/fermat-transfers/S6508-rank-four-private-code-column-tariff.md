@@ -1,0 +1,9 @@
+# Rank-four private code forces every nonzero column at least twice
+
+Source: [pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore57_112_113_coordinate_inverse_20261201/README.md). Chronological transfer S6508.
+
+For a 56-cap the source compresses its private-pair shortened kernel to a binary [56,k,≥29] code with k≤4. Assume maximum dimension k=4. No coordinate can be identically zero. Proof: deleting all zero coordinates gives length at most 55. For a minimum word of weight d₀≥29, projecting onto its complement has kernel dimension one (any different nonzero word supported inside would have weight≥d₀ and thus equal the word); the residual code has dimension three and min distance ceil(d₀/2), because adding the minimum word chooses the smaller weight on its support. Iterating this argument yields the Griesmer lower bound d₀+ceil(d₀/2)+ceil(d₀/4)+ceil(d₀/8)≥56, contradiction. It also forces d₀=29 because d₀≥30 needs length≥57.
+
+Choose any generator basis; for nonzero a∈F₂⁴ write w_a=29+e_a, e_a≥0. Every column is nonzero and takes the value 1 on eight of the 16 functionals, hence Σ_{a≠0}w_a=448 and Σe_a=13. If m_v is the multiplicity of nonzero column v, Walsh inversion yields
+m_v=−(1/8)Σ_{a≠0} w_a(−1)^{a·v} = 2+(1/4)Σ_{a·v=1} e_a.
+(The sum of nontrivial character values is −1, and Σe=13.) Thus each m_v belongs to {2,3,4,5}, and those marked excess sums must be multiples of four. In particular all 15 nonzero column types appear at least twice; the fifteen-type palette is forced, rather than just an example attaining the bound. Any rank-four matrix with a missing or singleton type cannot describe a Moore private shortening. These are necessary constraints in the conditional code, not proof that rank four, a hidden private word, or a leafless cap exists.

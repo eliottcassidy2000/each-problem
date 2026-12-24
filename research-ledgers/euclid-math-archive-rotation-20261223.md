@@ -346,3 +346,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 140 · final-index3849 (backfill) · Codex July16 S22 · [circular atlas and matched pair credit](https://github.com/eliottcassidy2000/each-problem/commit/a908b5139a7b40081c6b6a25e3fa2320948f2ae3) · permanent rational cut, exact split-minus-kill count with isolated points, graph rank for nonempty survivors, all pairs K=x+y−g(2ceil(ρ(A+B))−1) for ρ≤1/3, maximum matching credit improves BG-K prefix cap. 4900 pairs +737 matching controls. Paper proof, no new Lean compilation. Next final-index3850 Codex July16 S23.
+
+
+- Pass 141 · final-index3850 (backfill) · Codex July16 S23 · [all-height half-harmonic obstruction barcode](https://github.com/eliottcassidy2000/each-problem/commit/7931206d0fa3eca8d51d50c73a1560d72fe53c4b) · all components explicit truncated half-integer cones, global max mass4/63 and width2/63, only ratios(1,9),(1,11),(3,11) with beta>1/42, h≥4U/3 closes entire half-detuned pair slice relative to lower LRC citation. 526 pairs/5414 components; extends bounded THM3878 atlas, not general LRC. Next final-index3851 Codex July16 S24.

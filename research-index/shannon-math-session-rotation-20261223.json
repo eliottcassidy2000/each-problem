@@ -911,10 +911,18 @@
       "output": "chan-pak/shannon-kps-s12-square-root-height-witness-and-joint-bit-receipts.md",
       "commit": "2e61f46e362a7e201d43923de10f6374f235de08",
       "proof": "Fixed-slope signed witness upper bound O(sqrt(|r|+1)), exact prefix/suffix height with modular middle word, joint representation limit; 77 exact symbolic controls."
+    },
+    {
+      "index": 5219,
+      "raw_index": 5224,
+      "id": "opus:2026-11-05:S80",
+      "output": "chan-pak/shannon-opus-s80-unbounded-two-run-counter-obstruction.md",
+      "commit": "0f26e1d5586b6292e35d2763b42f92eb143708bd",
+      "proof": "All literal two-run period lengths, exact Hamming-one odd linear and Hamming-two quadratic counters, all pure-letter macro pairs obstructed. 28/15 invariant closure; 680 coefficient checks."
     }
   ],
-  "next_index": 5219,
-  "next_id": "opus:2026-11-05:S80",
+  "next_index": 5220,
+  "next_id": "opus:2026-11-05:S81",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -943,6 +951,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5224,
+  "raw_next_index": 5225,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 113,
+  "next_index": 114,
   "completed": [
     {
       "index": 5227,
@@ -1803,6 +1803,12 @@
       "id": "opus:2026-03-07:S35c9",
       "commit": "eea3f14ca075d640ed93c4db3d7a135b8e5beecc",
       "path": "tournaments/hardy-minimum-triangle-strong-chain-classification.md"
+    },
+    {
+      "index": 113,
+      "id": "opus:2026-03-07:S35c10",
+      "commit": "b1ef45cbb485fd9a4728879dc6512282c7994ac3",
+      "path": "tournaments/hardy-signed-hamilton-sum-sharp-two-adic-floor.md"
     }
   ],
   "initial_manifest": {

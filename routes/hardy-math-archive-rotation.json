@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 107,
+  "next_index": 108,
   "completed": [
     {
       "index": 5227,
@@ -1767,6 +1767,12 @@
       "id": "opus:2026-03-07:S35c",
       "commit": "e902bfc3184926dc8325cc3aa2a5adfc0c4ca75a",
       "path": "tournaments/hardy-odd-cycle-walsh-component-rank.md"
+    },
+    {
+      "index": 107,
+      "id": "opus:2026-03-07:S35c4",
+      "commit": "9a3a33dccae245faa31fb96b6a212f7262f84e59",
+      "path": "tournaments/hardy-weighted-ocf-walsh-bivariate-closed-egf.md"
     }
   ],
   "initial_manifest": {

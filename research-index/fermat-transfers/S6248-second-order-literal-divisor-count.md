@@ -1,0 +1,17 @@
+# S6248 — second-order divisor count in the literal six-site +2 chart
+
+Sources: [literal square shells](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_literal_square_shells_20261128/README.md) and the [rescaled cube-root wheel](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_cube_root_wheel_20261128/README.md). [Shannon's eight-core chart](https://github.com/eliottcassidy2000/each-problem/commit/3d0c19e614a99349bbb0fe01e5666417432f90c5) obtains a leading divisor formula. Here the nonlinear binary carry has a genuine second-order constant.
+
+For ordered positive addresses a,b (physical flanks 2a,2b), L=1280ab+287a+353b+111+29(f(a)+f(b)+[a odd]+[b odd]). Let R(X) count address pairs with L≤X; these are representations, not distinct heights or isomorphism classes. Put A=1280 and J_c(n)=log((An+c+29)/(An+c))/29. Then
+
+**R(X)=(X/A)log(X/A)+(2γ−1)X/A + X Σ_{n≥1}(J_353(n)+J_287(n)−2/(An)) + o(X).**
+
+The series is absolutely convergent (terms O(n^−2)); the two corrections are negative. Different slopes retain the ordered flank marks.
+
+Proof. The recurrence f(2z+d)=f(z)+(1−d)(z+[z odd]) gives f(n)=nψ(n)+O(log(2n)), ψ(n)=1−Σ_{i≥0}d_i(n)2^(−i−1), where d_i are the low-first binary digits. Replacing floor(n/2^(i+1)) plus its parity correction by n/2^(i+1) costs at most two per live digit, and omitted high bits cost O(1). The first k bits make ψ range one interval per dyadic cell of width 2^−k. Thus (n/X,ψ(n)) converges as a mesh to product Lebesgue measure for n/X in any compact bounded interval: first fix k and count residue classes modulo 2^k uniformly, then let k grow. Indicator thresholds can be sandwiched by the two endpoint slopes.
+
+For fixed a, L=b(Aa+353+29ψ(b))+O_a(log(2b)). The number of positive b in the boundary is X∫_0^1(Aa+353+29u)^−1du+o_a(X)=X J_353(a)+o_a(X); a fixed b gives J_287(b). Pure product count on a fixed row is X/(Aa)+O(1). To justify summing the discrepancy, fix cutoff K: rows a≤K and columns b≤K contribute the truncated series times X+o_K(X), since intersections cost at most O(K²). On the remainder L−Aab is nonnegative and ≤C(a+b+1) (source bounds f(n)+parity≤n). For a≤sqrt(X/A) the baseline b bound is X/(Aa); the sufficient b≤(X−C(a+1))/(Aa+C) shows the removed number is O(X/a²+1). Every baseline pair has one address ≤sqrt(X/A); sum symmetrically over rows and columns beyond K to get O(X/K+sqrt X). Let X→∞ then K→∞. The pure product count is Z log Z+(2γ−1)Z+O(sqrt Z) with Z=X/A by Dirichlet hyperbola and harmonic sum. This proves the formula. Requiring L+2≤X simply replaces X by X−2 and leaves both asymptotic coefficients.
+
+Consequently average multiplicity per possible odd target diverges logarithmically; at least R(X)−X/2 representations are redundant, but the covered fraction remains open.
+
+Three lenses: [six-site Farey core](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_decimal_kernel_20261122/E15-FAREY.md), [local word ordinal transfer](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_decimal_kernel_20261122/LOCAL-WORDS.md), [free reflected seam](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_wheel_square_selector_20261117/FREE_SEAM.md). The carry contributes at order X and cannot be discarded on the basis of equal leading divisor count.

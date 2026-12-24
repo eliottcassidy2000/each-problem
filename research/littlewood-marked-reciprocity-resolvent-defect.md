@@ -23,10 +23,10 @@ The rank-one inverse formula gives K_{A*}−K_{A*}1 1^T K_{A*}/(1+h_{A*}). Multi
 
 When the core and the port are tournament-compliant, A*=A and alpha_r+beta_r=1^T. The identity becomes E_r(−z)=B_r(z)/H_A(z), on ALL subsets simultaneously, not merely the coefficient of the full spare vertex set. Thus for two named compliant ports a,b the literal signed transfer is the coefficient bank of B_a B_b/H_A; symmetry is automatic. More generally k outgoing or signed incoming ports with q signed incoming root-finish factors have generating polynomial ∏_r B_r/H_A^q (assuming all roots distinct, core excludes all roots and every root is compliant). This is a determinant-level formula for all disjoint assignments.
 
-The unmarked determinant ratio is H_A=det(I−ZA+ZJ)/det(I−ZA). For a tournament the numerator simplifies to det(I+ZA^T)=det(I+ZA) in the squarefree ring: factor out I−Z as above, det(I−Z) cancels because det(I−Z) is not generally 1, but the numerator of the correct rank-one formula includes the loop correction. More explicitly:
+The unmarked determinant ratio is H_A=det(I−ZA+ZJ)/det(I−ZA). For a tournament the numerator has an essential diagonal correction. Specifically, in the squarefree ring:
   I+ZA^T = (I−Z)(I−ZA+ZJ),
   det(I−ZA+ZJ)=det(I+ZA^T)/det(I−Z).
-Therefore H_A=∏_i(1+z_i) det(I+ZA)/det(I−ZA).
+Using det(I+ZA^T)=det(I+ZA), and det(I−Z)^{-1}=∏_i(1+z_i), we obtain H_A=∏_i(1+z_i) det(I+ZA)/det(I−ZA).
 The singleton factor is essential. Taking formal logarithms in characteristic zero yields the singleton terms plus 2 tr((ZA)^ell)/ell for odd ell≥3, recovering the known odd-cycle packing specialization (each simple cycle occurs ell times). The marked formula is independent of this unmarked recovery.
 
 ## Exact defect formula and converse characterization

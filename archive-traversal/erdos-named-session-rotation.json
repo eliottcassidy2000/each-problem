@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2503,
-  "next_id": "mac-mini:2026-06-27:S71",
+  "next_index": 2504,
+  "next_id": "mac-mini:2026-06-27:S72",
   "completed": [
     {
       "index": 2283,
@@ -2887,6 +2887,19 @@
         "c0435a39cab2eb49e525bd21bf777c0de9648fa1",
         "b9a9e9158e22e37a3984a86c97f6266bda5797b0",
         "d7ff53c44c928c43e1006404c71743351a3b15ba"
+      ]
+    },
+    {
+      "index": 2503,
+      "id": "mac-mini:2026-06-27:S71",
+      "source": "2c065bb8235ec9b660e58aaee5fbe4734e26d266",
+      "output": "lonely-runner/erdos-named-02503-mac-mini-s71-parity-and-score-sidecars.md",
+      "commit": "7439bfb71b8a2cae02afb4fc8e33b69e1cb33d56",
+      "proof": "Correct binomial-reflection parity: high Newton term odd part -15u cancels exactly; marked score/triangle sidecar complete at 5, four collisions at 6 split by c4; all-order invisible triangle criterion",
+      "support": [
+        "2c076abd8feac78e4e84633238ad76f32c36c1a1",
+        "a5e7a67a0e0b3a777262f13e7665ff7a432f518d",
+        "b86fd6cc40e3a6b1da24f25ee36c5b3b900c11ce"
       ]
     }
   ],

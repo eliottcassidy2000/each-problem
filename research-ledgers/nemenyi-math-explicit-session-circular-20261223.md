@@ -488,4 +488,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 229 | 5258 | opus:2026-11-09:S87 | [Base4–8 candidate atom lanes](../number-theory/opus-s87-base4-8-candidate-atom-lanes.md) — d8dc26a8bfd059665db4f82ec4afa8c92d8219f4 |
 
-Current next index **5259 = opus:2026-11-09:S88**, completed **229/5432**.
+| 230 | 5259 | opus:2026-11-09:S88 | [Exact reflection fold](../tournament-metagraph/nemenyi-opus-20261109-s88-reflection-fold.md) — 225b894aabbcaaa97e094b1e37d62345f9e3dc97 |
+
+Current next index **5260 = opus:2026-11-09:S89**, completed **230/5432**.

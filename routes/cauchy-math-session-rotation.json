@@ -698,11 +698,15 @@
     {
       "id": "S289",
       "commit": "8cc41c9d6033823c35cd6743e7520642c1d3a5cf"
+    },
+    {
+      "id": "kind-pasteur:2026-11-13:S26",
+      "commit": "6d925bc5e820425f710f928903348b49b3d9e854"
     }
   ],
-  "next_id": "kind-pasteur:2026-11-13:S26",
-  "next_index": 5345,
-  "coverage_note": "167/5413 consecutive unique historical sessions verified, source read-only; S289 effective rank-one torus synchronization offset compiler. Next kind-pasteur:2026-11-13:S26.",
+  "next_id": "kind-pasteur:2026-11-13:S27",
+  "next_index": 5346,
+  "coverage_note": "168/5413 consecutive unique historical sessions verified, source read-only; November 13 KPS S26 triangle-excess refill capacity. Next kind-pasteur:2026-11-13:S27.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -725,5 +729,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "2887ba544e10e5f7067cd41a26618ba7ab0cb9ac"
+  "next_source": "df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff"
 }

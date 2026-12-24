@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1000 read**, next 1001. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1220 read**, next 1221. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -149,3 +149,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 - Introduction lines 801–1000, Dec 24 00:08 UTC: marked date rigidity, shift-profile cycle/escape tests, prescribed-class visitor lower bounds; [torsion-free profile shift and exact exponent 6/10 fences](https://github.com/eliottcassidy2000/each-problem/commit/c3b0a9d5af3e0a85081381b30a3626079e2501a8). Next 1001.
 - Full [Lagrange pre-integer macro no-join theorem](https://github.com/eliottcassidy2000/math/blob/61b4a19e096c405d1d6dfefb43e9b7b61470739c/research/lagrange-plasma-smooth-macro-preinteger-no-join.md) read; shift 6/10 extension and 256-shift panel linked above. Progression-exclusion proof still pending full reading.
+
+- Introduction lines 1001–1220, Dec 24 00:11 UTC: first entrance rate, rational approximation, three exceptional-component readouts, two- and three-start coalescence tails; [sparse shifts and moment transition](https://github.com/eliottcassidy2000/each-problem/commit/698695c653a9ede23e4f309a0bb0bc3ca66d0da1). Next 1221.
+- Full [Lagrange million-shift fence](https://github.com/eliottcassidy2000/math/blob/2ca8b02af5d51da654d022bba7415879e8970ca1/research/lagrange-plasma-smooth-fixed-shift-million-fence.md), [first-split progression exclusion](https://github.com/eliottcassidy2000/math/blob/1ff69b4835f37b69cb6363a00b4ec935dff4ae26/research/lagrange-plasma-smooth-exponent-progression-exclusion.md), and [weight-one shift proof](https://github.com/eliottcassidy2000/math/blob/40b0048fbc3f357ad475c51d66e91b8ddbdb7310/research/lagrange-plasma-weight-one-shift-exact-horizon.md) read. [Weight-two unbounded post-split excess](https://github.com/eliottcassidy2000/each-problem/commit/fa62735569de7db34c9982258602075ea351fed0) disproves a weight-only excess bound by constructive phase selection. No additional continuous source credit.

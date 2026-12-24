@@ -2599,9 +2599,13 @@
     {
       "session": "opus:2026-03-14:S71f",
       "path": "chan-pak/archive-20260314-weighted-arc-flip-packing-derivative.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71g",
+      "path": "chan-pak/archive-20260314-cycle-conflict-components-are-sccs.md"
     }
   ],
-  "next": "ce33a9651cd1d7386fd8bd9b0984bed65a32da54",
+  "next": "f5a136589f467138572a1a136052f8d95a5a897d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2622,7 +2626,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71g",
+  "next_session_id": "opus:2026-03-14:S71h",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

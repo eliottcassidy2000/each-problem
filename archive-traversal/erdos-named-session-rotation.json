@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2390,
-  "next_id": "codex:2026-06-26:S204",
+  "next_index": 2391,
+  "next_id": "codex:2026-06-26:S205",
   "completed": [
     {
       "index": 2283,
@@ -1417,6 +1417,19 @@
         "7792de0089762071eff1e30adb556aa0cd26b0fa",
         "738275d50e6521d25a1b336427efe0ac6c37a460",
         "8d386a289dd0f3062b9a49594e8a6e2f4a601d1d"
+      ]
+    },
+    {
+      "index": 2390,
+      "id": "codex:2026-06-26:S204",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70659",
+      "output": "lonely-runner/erdos-named-02390-s204-two-tail-puncture-theorem.md",
+      "commit": "d7e422312782a3451a0e3904aceef932ff1aae46",
+      "proof": "All N≥10 initial core component for AP(N−3)+two tails: only AP and m=N−1,n=k(N−2),2≤k≤floor((N−3)/2) fail. N14 exactly two global boundary rows, all heights. 397156 exact controls.",
+      "support": [
+        "dbd3a7020ad717e195de0d4f52d9609a1d143274",
+        "fe830a8cdd58f5d62bc7630994241588fbcbd533",
+        "0fa25cf8209edc9854005a15c1f3eccc4f4a68f3"
       ]
     }
   ],

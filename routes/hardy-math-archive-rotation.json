@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5391,
+  "next_index": 5392,
   "completed": [
     {
       "index": 5227,
@@ -993,6 +993,12 @@
       "id": "S332",
       "commit": "d996af039a69431b0182b3fe3871fcc1f94bb05a",
       "path": "chan-pak/hardy-archive-S332-prime-diamond-scalar-lift.md"
+    },
+    {
+      "index": 5391,
+      "id": "S333",
+      "commit": "89af1787ce7877746d89e191c3055c4116f93ee3",
+      "path": "tournaments/hardy-archive-S333-functional-carrier-burnside-asymptotic.md"
     }
   ],
   "initial_manifest": {

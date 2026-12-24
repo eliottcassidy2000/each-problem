@@ -2879,9 +2879,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116i5",
       "path": "collatz/archive-20260315-cayley-successor-carried-valuation.md"
+    },
+    {
+      "session": "opus:2026-03-15:S71v",
+      "path": "chan-pak/archive-20260315-complement-jet-local-parity.md"
     }
   ],
-  "next": "7ca3a6d5eda3fbd31c94f3c5cbc1a1f201f63e42",
+  "next": "505b00052776c0f9d0b82e14b70c114e2aef8465",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2902,7 +2906,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S71v",
+  "next_session_id": "opus:2026-03-15:S71w",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

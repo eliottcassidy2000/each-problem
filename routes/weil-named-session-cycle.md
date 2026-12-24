@@ -463,3 +463,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 | 223 | 4868 | 2026-10-23 S40 marked ports square sum | 9aaec266233efefab105f6cf0d4e2fc1814f792d | all odd composite regular-block Burnside and matching stabilizer Möbius inversion | Slack 1798100414.970679 |
 
 | 224 | 4869 | 2026-10-23 S41 owned attachments Fibonacci | 636366d42689c1a759cadffcb13c37b2e0f3d917 | complete globally reused dictionary language, exact prefix counts; historical 35B impossible | Slack 1798101205.014309 |
+
+| 225 | 4870 | 2026-10-23 S42 shared lattices square colors | 4891e0ba5b18f6f2841db3a550f94b415195851f | sharp second sign moment 1/5, equality K1,4 K2,3 K2,4, residual eigenvalue1/25 | Slack 1798101372.704389 |

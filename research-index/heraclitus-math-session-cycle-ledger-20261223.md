@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **33/5413**. Next **835**, raw836, kind-pasteur:2026-03-22:S20br, source d76cbb5789ea223d2b6ac61e33da4916562fe8bf.
+Completed **34/5413**. Next **836**, raw837, kind-pasteur:2026-03-22:S20bs, source ea6bdc7ecb61c43b920c30295bbc49e805fe571b.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -52,3 +52,5 @@ Completed **33/5413**. Next **835**, raw836, kind-pasteur:2026-03-22:S20br, sour
 |32|833|[S20bp](https://github.com/eliottcassidy2000/math/commit/9a2633098bfa25aa755f08aaf2d49b5a16d1af49)|[Exact signed Burnside first self-converse correction](https://github.com/eliottcassidy2000/each-problem/commit/7cfbdba32c2f8783ebc7cfc0f1b1ee8b40dee0cf)|
 
 |33|834|[S20bq](https://github.com/eliottcassidy2000/math/commit/48b961402b09dd960f443e88e2e15739d3aabc90)|[Exact spurious adjacent-involution sector and leading Burnside error](https://github.com/eliottcassidy2000/each-problem/commit/38ad2fac6e792cdb29b5558f4def46ed9e0f8ab3)|
+
+|34|835|[S20br](https://github.com/eliottcassidy2000/math/commit/d76cbb5789ea223d2b6ac61e33da4916562fe8bf)|[Graph–tournament even-cycle fugacity and all-shell error law](https://github.com/eliottcassidy2000/each-problem/commit/4c38c5a3638f8677865fb175a3fd5c6858642b27)|

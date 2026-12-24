@@ -1,0 +1,5 @@
+# Fibonacci–Lucas coprimality is not a primality sieve
+
+[Opus S90bo](https://github.com/eliottcassidy2000/math/commit/4d25a72bc40151969d17278d86267d9c194ecb01) observes F(n)L(n)=F(2n) indirectly through the two factors. Its proposed odd-index coprimality needs a qualification: gcd(F(n),L(n))=2 exactly when 3 divides n, and 1 otherwise, for all n≥1. Indeed L(n)=F(n)+2F(n−1) and consecutive Fibonacci numbers are coprime by Euclidean descent. Modulo 2 the state has period three. In particular prime index 3 is exceptional; even index alone does not imply gcd 2.
+
+For any positive integer n, if F(2n) is squarefree and has exactly two prime factors, then at n≥3 with 3 not dividing n both factors must be prime, since F(n),L(n)>1. Conversely if both are prime, the distinct primes give exactly that squarefree semiprime. This is a deterministic reformulation, not a prediction. Coprimality only says a single *fixed* prime cannot divide both; it does not establish statistical independence of primality, or any coverage outside the archived finite range.

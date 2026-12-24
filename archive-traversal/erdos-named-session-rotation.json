@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2387,
-  "next_id": "codex:2026-06-26:S201",
+  "next_index": 2388,
+  "next_id": "codex:2026-06-26:S202",
   "completed": [
     {
       "index": 2283,
@@ -1378,6 +1378,19 @@
         "890b691e87f11601441abd2f5ca682a906e255f7",
         "4a6d437e2a6f4d844bfa9b4594f20f691af08cb4",
         "ec3ad271ba46733f07e49ad2eea5c5ae827af4f2"
+      ]
+    },
+    {
+      "index": 2387,
+      "id": "codex:2026-06-26:S201",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46395",
+      "output": "lonely-runner/erdos-named-02387-s201-two-level-divisor-haar-square.md",
+      "commit": "62715d7046ae90194cdfb7dc514ebd2d892c1806",
+      "proof": "All-N high-half doubled replacements: disjoint 3/2 chains, exact cross-gate closure; every distinct double-hole square has at least one open cross; exact h-fiber and generating census.",
+      "support": [
+        "6208b0ac50fc7764d55503a2d209c568a5503baa",
+        "e3d1d1dd782d1c2c60dc90ac9a68f4eea109f162",
+        "99b73b76a5a2e11dbaf3567af4839e8d059c28f1"
       ]
     }
   ],

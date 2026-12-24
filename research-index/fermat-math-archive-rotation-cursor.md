@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **475/7425**. Next expanded **6411**, base 1709 hopf_branch_prym_torsion_tiers_20261130. Wrap at 7424→0 until 5936.
+Completed **480/7425**. Next expanded **6416**, base 1714 mahler_waring_pillai_carry_separation_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -510,3 +510,9 @@ Completed **475/7425**. Next expanded **6411**, base 1709 hopf_branch_prym_torsi
 | 6408 | 1706 | hecke_grh_dyadic_twist_packet_20261130 | [single-twist-finite-bank](https://github.com/eliottcassidy2000/each-problem/commit/0ed31e4f77d6fc6e2b17a7be9de1199948fda765) |
 | 6409 | 1707 | height23_score_neutral_parity_square_20261130 | [parity-square-additive-information](https://github.com/eliottcassidy2000/each-problem/commit/83fcfc0b5876ac61561cccbe6db9acf5127435dd) |
 | 6410 | 1708 | height23_three_moves_midpoint124_126_20261130 | [vertex-interaction-not-log-positive](https://github.com/eliottcassidy2000/each-problem/commit/02e7f41bbbfbd084752c8986ec0f23c20fe11663) |
+
+| 6411 | 1709 | hopf_branch_prym_torsion_tiers_20261130 | [split-prym-collision-minimum](https://github.com/eliottcassidy2000/each-problem/commit/6618aa4da42563a96fe8265ff9d14ce4056588db) |
+| 6412 | 1710 | hopf_pullback_socket_metagraph_20261130 | [hopf-all-character-genus](https://github.com/eliottcassidy2000/each-problem/commit/ca02dd66d1dea95274b5a4916fbf33c7ab5826f1) |
+| 6413 | 1711 | ihara_mizuno_sato_marked_heights_20261130 | [zeta-all-quotient-substitution](https://github.com/eliottcassidy2000/each-problem/commit/5b9b82d6bf8790462920e01362ad82710bc42140) |
+| 6414 | 1712 | keller_escape_rational_three_cycle_20261130 | [keller-plane-three-global-maps](https://github.com/eliottcassidy2000/each-problem/commit/f8e6979948a31314b2fc679a94813e87cebd0355) |
+| 6415 | 1713 | mahler_lonely_runner_65_cut_clock_20261130 | [mahler-all-phase-height-clock](https://github.com/eliottcassidy2000/each-problem/commit/a5e794ec14dcc5e9f64e74242991f60415d93a07) |

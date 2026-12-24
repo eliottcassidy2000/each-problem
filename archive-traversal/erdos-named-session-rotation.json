@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2508,
-  "next_id": "mac-mini:2026-06-27:S73d",
+  "next_index": 2509,
+  "next_id": "mac-mini:2026-06-27:S74",
   "completed": [
     {
       "index": 2283,
@@ -2953,6 +2953,19 @@
         "6bdc00b81753cc84b668db82e9e180bdbf190a07",
         "9ef1633348d882c653fd8bf4e41822ddb65e3dde",
         "b97ceb41bcae13cde8686fabe91a6a3ce9d3be4a"
+      ]
+    },
+    {
+      "index": 2508,
+      "id": "mac-mini:2026-06-27:S73d",
+      "source": "2e681cfcea623d359a0499f9e18fbdcbe72008fc",
+      "output": "lonely-runner/erdos-named-02508-mac-mini-s73d-independent-toeplitz-threshold.md",
+      "commit": "18b44725c95e87ab84775a014eb57764ecb636c8",
+      "proof": "Physical independent occupancy Toeplitz all-dimension PD exactly from d17; minimal indefinite dimensions 7-d for d<=5, 2 for d6..14, 3 at15, 4 at16; negative pair cov persists forever; exact trigonometric positivity and minors",
+      "support": [
+        "022f103a52d101ec6e4331daef65b222de607606",
+        "f2dd1531ed5d529153dbd3db815c2c2caded0d9e",
+        "6c7ef61e51c01a406b069114f4302c567546a85a"
       ]
     }
   ],

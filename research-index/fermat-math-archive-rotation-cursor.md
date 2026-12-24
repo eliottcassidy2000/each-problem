@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **445/7425**. Next expanded **6381**, base 1679 collatz_primal_finite_return_20261130. Wrap at 7424→0 until 5936.
+Completed **450/7425**. Next expanded **6386**, base 1684 cubic_ogg_cycle_ports_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -474,3 +474,9 @@ Completed **445/7425**. Next expanded **6381**, base 1679 collatz_primal_finite_
 | 6378 | 1676 | collatz48_branch_nemenyi_probe_20261130 | [Exact exceptional projective disks for mixed halving clocks](https://github.com/eliottcassidy2000/each-problem/commit/cf9e61f122df70d25cf90f49db0a5f3192410a98) |
 | 6379 | 1677 | collatz48_ogg_carries_hoffs_ten_20261130 | [Integral square-reflection lift and positivity count](https://github.com/eliottcassidy2000/each-problem/commit/01b01f5d4fc31037835149133afbfdc17d0a6d36) |
 | 6380 | 1678 | collatz_odd_table_weighted_inverse_20261130 | [Exact ranks and nilpotent block sizes of the odd-table operator](https://github.com/eliottcassidy2000/each-problem/commit/ae47e96dbcef11f5ad70db770a6ef700c15e0f8e) |
+
+| 6381 | 1679 | collatz_primal_finite_return_20261130 | [Critical tail bracket for the spatial Collatz perpetuity](https://github.com/eliottcassidy2000/each-problem/commit/02694558d2c718223607a37328e6746bb53290d9) |
+| 6382 | 1680 | compatible_elliptic_copies_odd_socket_20261130 | [Exact minimal-period blue census of odd binary necklaces](https://github.com/eliottcassidy2000/each-problem/commit/cf5d1d581f8f97e5673fd74ce3cf0520e13a4fff) |
+| 6383 | 1681 | conjectures_io_pentagon_satellites_totient_support_20261130 | [A mod-three refinement of the totient support fence](https://github.com/eliottcassidy2000/each-problem/commit/c069733bd07d8186b27cc307a7bcb6479045aca5) |
+| 6384 | 1682 | crossed_paley_fibre_lift_20261130 | [Exact gcd and first common-factor gap on the seven-prime lane](https://github.com/eliottcassidy2000/each-problem/commit/6d57cf7ef99a774e2dbd1c24e3c0307b5f95e458) |
+| 6385 | 1683 | cubic_denominator53_20261130 | [Every prime above 36 is a unit barrier for the horizontal cubic](https://github.com/eliottcassidy2000/each-problem/commit/2c69797b83340ed8c0e02f31fdd3a77471b481e4) |

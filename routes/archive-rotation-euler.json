@@ -2555,9 +2555,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S110f",
       "path": "chan-pak/archive-20260314-fourier-forest-delannoy.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S110g",
+      "path": "chan-pak/archive-20260314-gap-diagonal-wedge-law.md"
     }
   ],
-  "next": "54f9ed0597b40be88a8393452c94eeee89c3fa9c",
+  "next": "45765afc23a4939ad91e88241dbf06f1ad2e39d5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2578,7 +2582,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S110g",
+  "next_session_id": "kind-pasteur:2026-03-14:S110h",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

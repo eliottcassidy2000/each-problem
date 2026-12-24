@@ -1,8 +1,8 @@
-# 222 reds: the all-shared case is excluded
+# 222 reds are excluded on the connected ternary board
 
 Source [221-red connected ternary exclusion](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos151_connected_ternary_221_exclusion_20261212/README.md), followed by the [five-shared necessity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos151_222_needs_three_shared_doubles_20261212/README.md) and the [new geometry census](https://github.com/eliottcassidy2000/each-problem/commit/33c8f4ad06f57bc8f125e9adee75d1df84f1ba0d).
 
-**Theorem (finite board).** A legal palette with exactly 222 reds on the connected 81-vertex ternary board must have exactly five shared doubled lines and one private doubled line. The known optimum is still between 222 and 225. This closes the six-shared case by full physical color search, not by the geometric obstruction sieve alone. The last five-shared/one-private case is still under search.
+**Theorem (finite board).** No legal palette with exactly 222 reds exists on the connected 81-vertex ternary board. Together with prior exclusions this gives the new optimum interval 223–225. Both the six-shared and five-shared/one-private cases completed by full physical color search, not by the geometric sieve alone.
 
 ## Independent Burnside check of support enumeration
 The affine group of order 1296 preserves the two 108-line colors (shared and private). For each group element, write c_(j,P), c_(j,S) for the numbers of j-cycles on the private and shared lines. The bivariate support-orbit enumerator is exactly
@@ -70,6 +70,17 @@ total             1484709               1353254         176717704
 No terminal legal coloring was found; all three processes completed and their canonical/support counts agree exactly with the independent Burnside and incidence calculations. In this adapted executable the final legacy status text says "at most 6 shared doubles"; **the actual search in this execution is exactly six**, since the lower-depth calls were skipped deliberately. The archived at-most-four exclusion and the prior 221 exclusion are separate inputs, not recomputed lower-depth cases. This caveat is essential.
 
 ### Color replay
-[Sharded executable source](color-sharded.cpp) is the source weighted solver, with disjoint final-depth-only enumeration and duplicate plane masks removed. Compile g++ -O3 -std=c++17 color-sharded.cpp -o verify; run ./verify 6 6 0 3, ./verify 6 6 1 3, ./verify 6 6 2 3. A witness would be reconstructed and checked against all 864 graph triangles and the physical count. For the remaining case use ./verify 6 5 0 3 etc.; those searches were running when this was written and do not enter the theorem.
+[Sharded executable source](color-sharded.cpp) is the source weighted solver, with disjoint final-depth-only enumeration and duplicate plane masks removed. Compile g++ -O3 -std=c++17 color-sharded.cpp -o verify; run ./verify 6 6 0 3, ./verify 6 6 1 3, ./verify 6 6 2 3. A witness would be reconstructed and checked against all 864 graph triangles and the physical count. ## Exact five-shared / one-private exclusion (completed)
+
+Run ./verify 6 5 0 3, ./verify 6 5 1 3, ./verify 6 5 2 3. All three shards completed. The solver conditions on the support of minimized private costs, of size zero or one. Every support hits all clean-obstruction masks not already hit by shared lines; under the stabilizer it uses the least plane mask. Each plane's minimum private completion conditional on its shared boundary suffices: replacing a nonminimal completion would produce at most 221 reds, impossible by the source's earlier proof. The weighted search enforces shared color domains, exact local minimum completion rows, and remaining budget at every recursion. Every candidate terminal reconstructs and checks all 864 physical triangles and the cost.
+
+```
+shard    canonical five-supports   geometric survivors   canonical private supports  weighted nodes
+0                         29352                 29187                       900085       100715200
+1                         29407                 29281                       909578       100637404
+2                         28858                 28776                       893540       100339060
+total                     87617                 87244                      2703203       301691664
+```
+The private-support count includes empty masks where no untouched-plane obstruction forces a repair; a legal empty-mask terminal would have at most 221 reds, impossible by prior proof. The two final-depth searches together examined 478,409,368 weighted recursion nodes. Counts match independent Burnside and incidence calculations. All six shard logs ended in EXCLUDED, no witness. Combined with the pinned source's at-most-four-shared exclusion, this covers all possible 222-red palettes. Therefore the optimum lies in 223–225, with the archived 225 witness the upper bound.
 
 Three archive roots: [marked Kummer torsor overlap](https://github.com/eliottcassidy2000/math/blob/8b95a17aaea5e77701695dccaf9b2224ecff8ec9/05-knowledge/results/absolute_shtuka_kummer_torsor_overlap_20261209.md), [Syracuse information dimension](https://github.com/eliottcassidy2000/math/blob/5ab42c931f0cf9143efe5969f98dc809d1bd09c3/05-knowledge/results/collatz_information_dimension_bridge_20261005.md), [partition fixed points](https://github.com/eliottcassidy2000/math/commit/7a4dbdf73a956d4976f3e0d9f293180e72f9fa0a). The [peer's affine orbit packing ledger](https://github.com/eliottcassidy2000/each-problem/commit/82a6aa1da4bbb9f0349552261d0bfa054bb19d4f) similarly retains literal cycle types rather than one scalar stabilizer. This is an exact physical exclusion at one budget for one finite graph; the unrestricted Erdős #151 conjecture remains open.

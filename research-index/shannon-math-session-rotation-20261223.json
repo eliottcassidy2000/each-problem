@@ -1159,10 +1159,18 @@
       "output": "chan-pak/shannon-kp-s16-typical-first-creator-deletion-tree.md",
       "commit": "5290a34fdf4bb26e90a89b268e114d71d7ff8245",
       "proof": "With Divoux–Wang maximum H theorem, asymptotic first-creator full noncriticality (HYP-9512 C) follows, strengthened to all deletion cards through c log n/loglog n, c<1/2. Exact even-path forest Fourier energy, hypercontractivity and Burnside; exceptional n^−1+o(1)."
+    },
+    {
+      "index": 5250,
+      "raw_index": 5255,
+      "id": "opus:2026-11-07:S85",
+      "output": "tournament-metagraph/shannon-opus-s85-path-site-ferrers-gluing.md",
+      "commit": "e60ac6fb8ec6dbe2986a16ca4977f5368bc269c8",
+      "proof": "Honest position path presheaf, one-plus local walk sheafification, sharp fixed-tournament interval threshold, universal binom(n−2,2) collision tests, near-full Ferrers matching Möbius inversion, endpoint cycle-deck price. 5400 exact checks."
     }
   ],
-  "next_index": 5250,
-  "next_id": "opus:2026-11-07:S85",
+  "next_index": 5251,
+  "next_id": "S214",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1191,6 +1199,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5255,
+  "raw_next_index": 5256,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1967,9 +1967,13 @@
     {
       "session": "opus:2026-03-09:S51k",
       "path": "tournament-tiling/archive-mar09-opus-s51k-common-extension-counterexample.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51l",
+      "path": "tournament-tiling/archive-mar09-opus-s51l-exact-beta-one-card-spectrum.md"
     }
   ],
-  "next": "5c0950213cc47eb2920c9ce0219c975d557667ea",
+  "next": "93373ec23f27eeed7aee592b05b03947e73443b8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1990,7 +1994,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51l",
+  "next_session_id": "opus:2026-03-09:S51m",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

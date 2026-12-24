@@ -274,3 +274,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 116 · 3827 · Boxeph July16 S46 · [exact signed multi-owner comb-tail assembly](https://github.com/eliottcassidy2000/each-problem/commit/32ad91fa07533e508fc70745103d726d1dca4b90) · project pushed owners onto e/gcd(e,w)-comb; exact rational step sweep of all cross terms, 192 panels and 2,512 walls. Example 3,573,570 period uses 38 sites; signed cross can reverse bound. Next chronological descriptor.
+
+
+- Pass 117 · 3828 · Boxeph July16 S47 · [exact seven-tooth CRT cross compiler](https://github.com/eliottcassidy2000/each-problem/commit/1222ff5d765b14355d5fc3cf9d17bd0c30aa756d) · all comb/cross/tail energy without tooth orbit expansion; sharp normalized tooth-overlap constant, including nonunit multiples7. 2,700 expanded controls and 192 physical panels. Next S48.

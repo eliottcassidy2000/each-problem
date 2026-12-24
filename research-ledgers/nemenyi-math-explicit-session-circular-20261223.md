@@ -588,4 +588,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 284 | 5313 | S271 | [Ordinary-versus-labelled Hamilton mean bias](../tournament-metagraph/nemenyi-s271-mean-hamilton-burnside-bias.md) — 23e5667b6ae9ba8271170b97b17e52b8dec577ab |
 | 285 | 5314 | S272 | [Exact torus flux TV and Wilson span decoder](../yang-mills/nemenyi-s272-torus-loop-joint-tv-decoder.md) — 4344ed72da1705517848a108b833663602c5c6f5 |
 
-Current next index **5315 = S273**, completed **285/5432**.
+| 286 | 5315 | S273 | [Leading fixed-window orbit tilt](../tournament-metagraph/nemenyi-s273-local-orbit-tilt-leading-law.md) — b29ea6fe4a018740ff85ecda55e8cd4f28882d68 |
+| 287 | 5316 | S274 | [Four-chord labelled seam-sector tomography](../tournament-metagraph/nemenyi-s274-four-chord-sector-tomography.md) — 61f6cda47f297d190512a76ec3ddf196b95b303a |
+
+Current next index **5317 = S275**, completed **287/5432**.

@@ -1111,10 +1111,18 @@
       "output": "tournament-metagraph/shannon-s210-projective-link-homology-and-sharp-alias.md",
       "commit": "4fe0c20a73ddc1b9b94f0a1226fe33cf0cfd1469",
       "proof": "Integral signed-complex link splitting; odd-primary projective even-link splitting, RP wedge (prod(H_i−2)−1)/2 top spheres for pairwise-intersecting factors; sharp n7 same length-resolved packing and all gate counts H133 but Betti (43,9)/(42,8)."
+    },
+    {
+      "index": 5244,
+      "raw_index": 5249,
+      "id": "S211",
+      "output": "chan-pak/shannon-s211-eventual-affine-low-gate-spectrum.md",
+      "commit": "4c4359cb13f7e543ac27b77bc7bee3f1a05f2c50",
+      "proof": "All fixed K first distinct gate strata eventually affine using normalized weighted packing and strong triangle-budget finite dictionary; sharp first 15 for n≥9, 2131016 labelled masks through seven, exact replay."
     }
   ],
-  "next_index": 5244,
-  "next_id": "S211",
+  "next_index": 5245,
+  "next_id": "S212",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1143,6 +1151,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5249,
+  "raw_next_index": 5250,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

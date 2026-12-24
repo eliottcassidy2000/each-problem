@@ -2307,9 +2307,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S86",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s86-fibonacci-integral-seam.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S87",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s87-pascal-parity-ladder.md"
     }
   ],
-  "next": "9d6fb3ba03d8db2581d8e8befdeeb510f9f5949c",
+  "next": "5b67c2f11b9502a362d560e2b1b6edbc6fbe4052",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2330,7 +2334,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S87",
+  "next_session_id": "kind-pasteur:2026-03-14:S88",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

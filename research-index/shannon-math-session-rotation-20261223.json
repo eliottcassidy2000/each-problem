@@ -927,10 +927,18 @@
       "output": "tournament-reconstruction/shannon-opus-s81-rotation-gauge-holonomy-and-packing.md",
       "commit": "7bd4d041750317162341706f94d4756a188f9668",
       "proof": "All-prime-power rotation gauge stabilizer, canonical phase quotient, exact Burnside recursion and joint spectrum divisibility. 4096 boards, 500 additional period controls; concurrent flip census credit, 21 minimal joint fixed menus."
+    },
+    {
+      "index": 5221,
+      "raw_index": 5226,
+      "id": "S192",
+      "output": "tournament-reconstruction/shannon-s192-all-apex-boundary-tail-and-extreme-law.md",
+      "commit": "9126491213e5b46d1caf2c11076432ad8eff33be",
+      "proof": "All fixed-r subset renewal tails and exact Mellin/log-periodic product law; sharp almost-sure nested and strong-time polynomial excursion depths; 5.6M subset recurrence controls, generalized interval real-root finite lead."
     }
   ],
-  "next_index": 5221,
-  "next_id": "S192",
+  "next_index": 5222,
+  "next_id": "S193",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -959,6 +967,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5226,
+  "raw_next_index": 5227,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

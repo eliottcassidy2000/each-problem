@@ -1,0 +1,7 @@
+# Cancellation columns are integrally redundant in H1
+
+Source: [S72c](https://github.com/eliottcassidy2000/math/commit/46d2d79a28fac879932927cd780f97c83ed832c2). If two directed triangles share an edge, their union is a four-vertex tournament with exactly those two cyclic triples (there can be at most two cyclic triples in a tournament on four vertices). In the oriented tetrahedral simplicial boundary relation, the other two faces are transitive triples, and the two cyclic face chains, read in their directed orientation, have opposite signs because the shared arc cancels. Therefore their difference is an integral signed sum of two transitive triangle boundaries. This proves the archived redundancy without sampled rank checks and without a characteristic assumption.
+
+Equivalently, for any two paths u→b→v and u→c→v with missing shortcut u↛v, suppose b→c. The triangles u→b→c with shortcut u→c and b→c→v with shortcut b→v are both transitive. Subtract their boundaries to obtain (u,b)+(b,v)−(u,c)−(c,v), up to the chosen overall sign. This local two-column proof shows why sharing an allowed arc, not merely a vertex, is the right same-generator relation.
+
+Thus the integral H₁ is also the first simplicial homology of the complex whose full one-skeleton is the complete graph and whose faces of dimension two are the transitive triples. Whether that complex or the full path complex has a higher-dimensional collapse does not follow. In particular no vanishing of β₂ is needed to compute H₁.

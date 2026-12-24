@@ -2707,9 +2707,13 @@
     {
       "session": "opus:2026-03-14:S83",
       "path": "collatz/archive-20260314-sizing-primitive-pentagonal-fixed.md"
+    },
+    {
+      "session": "opus:2026-03-14:S84",
+      "path": "chan-pak/archive-20260314-arc-derivative-covariance-star.md"
     }
   ],
-  "next": "99aebf0d5daa2230fd53db70039675e9ce2c3a3e",
+  "next": "58d50d0f9a252ba8476cf38b076b88a95347190b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2730,7 +2734,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S84",
+  "next_session_id": "opus:2026-03-14:S85",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

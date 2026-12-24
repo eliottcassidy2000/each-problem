@@ -1,0 +1,7 @@
+# A seven-chamber obstruction needs arrow consistency, not just the cube
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/5e58849ecd43b2d0aa5ddb8baf2db9e61ae75df7).
+
+For any proposed family of permutation chambers, collect every ordered consecutive pair appearing in its words. There exists a tournament in which all these chambers are Hamilton chambers iff the collected pairs never demand both orientations of a pair. Necessity holds one arc at a time; for sufficiency orient those forced pairs and choose arbitrary directions on every remaining pair. The criterion is pairwise in the chambers, though it guarantees containment, not that the family is the whole Hamilton deck.
+
+Face adjacency is strictly weaker. At order four any seven even permutations give seven closed chambers whose union is a simplicial subcomplex and whose interiors are independent in the chamber adjacency graph, since adjacent transpositions change parity. Yet some such choices are infeasible: take words 1234 and 2143 (both even), and add any five other even words. The first two disagree on the orientation of 1–2 while having no shared interior facet. Hence an obstruction to seven Hamilton chambers must use arrow consistency or the exact-deck requirement, not the existence of a seven-chamber subcomplex. Likewise the three chambers from a directed triangle meet at the codimension-two tie of all three coordinates, not across pairwise facets.

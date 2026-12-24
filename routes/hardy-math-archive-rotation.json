@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 120,
+  "next_index": 121,
   "completed": [
     {
       "index": 5227,
@@ -1845,6 +1845,12 @@
       "id": "opus:2026-03-07:S40",
       "commit": "534978c0c8b53e302b0b6cf03dd053ea78f6289a",
       "path": "tournaments/hardy-unique-disjoint-pair-low-cycle-gap.md"
+    },
+    {
+      "index": 120,
+      "id": "opus:2026-03-07:S41",
+      "commit": "c721f745d351dcc0da4c83dd4ebeee9b0fcfc1e3",
+      "path": "tournaments/hardy-ten-odd-cycle-score-constrained-census.md"
     }
   ],
   "initial_manifest": {

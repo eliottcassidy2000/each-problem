@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **156/7425**. Next expanded **6092**, base 1390 chanpak_terminal_profiles_20261122. Wrap at 7424→0 until 5936.
+Completed **157/7425**. Next expanded **6093**, base 1391 chanpak_ternary_buckets_20261122. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -182,3 +182,4 @@ Completed **156/7425**. Next expanded **6092**, base 1390 chanpak_terminal_profi
 | 6089 | 1387 | chanpak_square_latin_trades_20261122 | [Isolated five-square trade density](https://github.com/eliottcassidy2000/each-problem/commit/22f5313855d69640863b9b2913afe230450293e5) |
 | 6090 | 1388 | chanpak_support_birth_grammar_20261122 | [Slot packing and dead arc valuation shell](https://github.com/eliottcassidy2000/each-problem/commit/288846d90a7717b018eb193bd1162b5ca92746d2) |
 | 6091 | 1389 | chanpak_switching_divided_powers_20261122 | [Overlapping matching partial cycle-cover correlation](https://github.com/eliottcassidy2000/each-problem/commit/f2e4ab29b26eb84992627b397bfe2edef2b4f1ef) |
+| 6092 | 1390 | chanpak_terminal_profiles_20261122 | [Single radix slot polynomial decoder](https://github.com/eliottcassidy2000/each-problem/commit/5ff39d54bc33400d5e243f73fc7082b5c6873d41) |

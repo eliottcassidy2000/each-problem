@@ -490,4 +490,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 230 | 5259 | opus:2026-11-09:S88 | [Exact reflection fold](../tournament-metagraph/nemenyi-opus-20261109-s88-reflection-fold.md) — 225b894aabbcaaa97e094b1e37d62345f9e3dc97 |
 
-Current next index **5260 = opus:2026-11-09:S89**, completed **230/5432**.
+| 231 | 5260 | opus:2026-11-09:S89 | [Forest co-evenness grammar](../chan-pak/nemenyi-opus-20261109-s89-forest-coeven-grammar.md) — e990ec48eb92516e1d08729b1738cc0dd3dca2b4 |
+
+Current next index **5261 = S229**, completed **231/5432**.

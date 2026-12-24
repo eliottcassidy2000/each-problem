@@ -462,4 +462,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 216 | 5245 | S221 | [Crossing matching 2-adic isometry](../tournament-spectrum/s221-crossing-matching-2adic-isometry.md) — 71c3b489e9a7758bdabba761ae245cd99c9bd428 |
 
-Current next index **5246 = S222**, completed **216/5432**.
+| 217 | 5246 | S222 | [Odd-chain coverage and pushforward measure](../number-theory/s222-odd-chain-grid-coverage-and-pushforward-measure.md) — c49f53373d2d2f15dd7a2e4c0875b573a39647ae |
+
+| 218 | 5247 | S223 | [Signed-repunit square-sum forest](../number-theory/s223-signed-repunit-square-sum-forest.md) — 8f3b324b56f43a089d41bc682755d16c9741a5e1 |
+
+Current next index **5248 = S224**, completed **218/5432**.

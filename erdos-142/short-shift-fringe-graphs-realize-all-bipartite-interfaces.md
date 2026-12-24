@@ -1,0 +1,21 @@
+# Erdős 142: the fixed-center fringe geometry realizes every bipartite conflict graph
+
+This is a structural sequel to [Weil's exact max-union formula](https://github.com/eliottcassidy2000/each-problem/commit/496458d8b576722dfd32d30580b532ec5adcdebe) and the [absolute-deficit note](https://github.com/eliottcassidy2000/each-problem/commit/4d08b732f397ad74caead23b0d579434c0e5904a). It concerns a fixed center and individually feasible fringes, not global maxima.
+
+Let 1≤h≤floor((m+1)/3). Put L=[0,h), C⊂[h,m), R=[m,m+h), where C is AP-free. Retain any A⊂L and B⊂R for which C∪A and C∪B are each AP-free. Then C∪A∪B is AP-free exactly when the bipartite graph Γ between A and B has no edge, where
+  a ~ b iff a+b is even and (a+b)/2∈C.
+Every progression using both fringes must use them as its endpoints: a same-fringe step is <h while the cross-fringe gap is ≥m−h+1≥2h, and outward extrapolation from opposite fringes leaves the full interval. Thus the only new obstruction is the stated midpoint. The graph splits by literal parity; within each parity its entries depend on the sum. If trimming fixed individually feasible fringes, unweighted total loss is the vertex-cover number of Γ, but balanced loss (maximum of the two removal counts) can be twice the naive half-total tariff.
+
+## Universality even at arbitrarily short relative shifts
+
+Given any finite bipartite graph with left labels i and right labels j, choose distinct nonnegative AP-free address sets u_i and v_j (powers of 3 suffice). Take M>2 max u_i. The addresses u_i+M v_j are all distinct and AP-free: an integer midpoint relation first forces the small-digit relation (its absolute discrepancy is less than M) and then the large-digit relation, both trivial. Put literal left values a_i=2u_i, and right values b_j=m+2Mv_j. Choose h>max(2max u_i,2M max v_j) and even m≥10h, arbitrarily larger if desired. Let C be just the midpoint addresses m/2+u_i+Mv_j for graph edges. The center C is AP-free, and C∪A and C∪B are separately AP-free because the gap between the center and either fringe is substantially larger than the diameter of each bank. Indeed a mixed triple on only two banks repeats a bank, and then one consecutive gap within that bank is <h while the inter-bank gap exceeds h. The cross midpoint graph is exactly the chosen graph; no cross edge arises from an unused address. In particular ordinary additive restrictions on C alone do not impose an abstract graph class on this interface.
+
+For K_(k,k) every cross pair is forbidden. A total of k deletions suffices, but the minimum balanced loss is also k, not ceil(k/2). This happens for unbounded k with h/m arbitrarily small and with both shores and center individually AP-free. One four-edge example at m=90,h=9 uses A={0,2}, B={90,98}, C={45,46,49,50}. There is no one-deletion-per-fringe repair. This example is very sparse relative to r(m); no statement about near-optimal centers or shore counts follows. The precise remaining target is to constrain the midpoint graph by the *absolute deficit* of the three banks, not by the fact that it is a parity-split sum graph.
+
+## Archive links
+
+- [March photo residuals](https://github.com/eliottcassidy2000/math/blob/f2a9932333f43927db188807ad82e422c29d2bed/07-reflections/the-photo-compression-wall.md): separating bit planes loses dependencies, the same warning as solving the two parity-sorted fringes without the joint sum address.
+- [June parity-stratified recursion](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1303-from-kind-pasteur-2026-06-22-kps-s31r-the-3-modes-are-pari.md): a symmetry split applies only to its stated parity rail; here only same-parity outer endpoints can couple.
+- [July forced unit witnesses](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2817-from-klein-2026-07-24-klein-s424-new-proved-necess.md): pinning actual witness addresses clarifies what the remaining capacity question is; here each named midpoint blocks precisely its explicit sum diagonal.
+
+[The signed-power asymptotic question](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5) remains open. The constructions above do not estimate either mean.

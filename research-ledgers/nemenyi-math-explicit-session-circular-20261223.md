@@ -609,4 +609,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 298 | 5327 | S285 | [Global Airy skew period lift](../nemenyi-isothermal/nemenyi-s285-airy-global-skew-period-rank.md) — 5ddc420d0f1f236b2770531a0a0089ee8bc4a6ff |
 | 299 | 5328 | S286 | [Exact holes and optimal sparse bank repair](../chan-pak/nemenyi-s286-complete-cap-hole-invariance-and-sparse-bank-repair.md) — 85a3520f4aa0ca4566c94b7241780a041484b2a3 |
 
-Current next index **5329 = S287**, completed **299/5432**.
+| 300 | 5329 | S287 | [Exact joint 2/13 additive order](../chan-pak/nemenyi-s287-exact-joint-prime-additive-order.md) — fa4cef53e7d2617964fe4d73dec24a3612dc3059 |
+| 301 | 5330 | S288 | [Global affine unit-clock locus](../chan-pak/nemenyi-s288-global-acyclic-clock-zero-locus.md) — f9c0fe96ca7c13e5c13caec612eb037f24103878 |
+
+Current next index **5331 = S289**, completed **301/5432**.

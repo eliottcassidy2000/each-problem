@@ -1,0 +1,23 @@
+# S6153 — exact near-optimal first-drop words and the 1/9 carry gap
+
+Pass218/base1451. [Weighted first-crossing source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_weighted_passages_first_crossing_20261126/README.md). The archive already gave the maximizing mechanical word and a stronger 190537-phase average than S6152's simpler 53-phase proof. Use that stronger average for absolute source thresholds. This new result is about the entire near-optimal word geometry, not a new unconditional stopping-time bound.
+
+Index j odd times by i=0,...,j−1. Let m_i=floor(αi), α=log₂3, p=ceil(αj). The source proves the first-drop maximizing word uses odd positions m_i, with normalized carry C*=Σ_i u_i, u_i=2^m_i/3^(i+1)∈(1/6,1/3]. All legal first-drop words with this j and p have odd times t_i increasing, t_0=0 and t_i<=m_i (these conditions also suffice for no earlier coefficient drop: between odds the smallest multiplier is immediately before the next odd, or at p−1). Define displacement δ_i=m_i−t_i>=0.
+
+**Exact combinatorial correction:** Let S={i:δ_i>0}, s=|S| and r the number of maximal consecutive runs of S. For the first index of each run, the gap g_i=m_i−m_(i−1) MUST be2 (otherwise t_i<=m_(i−1), violating increasing times). Conversely any S avoiding0 and starting each run at a gap2 can occur with δ_i=1 on S and zero elsewhere. Indeed the only potentially smaller gap in t is exactly a run's beginning, and then 2−1=1. End gaps increase and other gaps stay positive. This is a native word on its unique Terras cylinder.
+
+For this given support S, the **maximum** attainable carry is therefore exactly C*−(1/2)Σ_(i∈S)u_i; equality precisely the unit shift on every selected position. Larger displacements strictly reduce the carry. Thus the best carry among exactly s changed odd-time positions is the solution of a finite two-state weighted selection problem: choose s indices, start a run only at a gap2, minimize Σ u_i. A straightforward DP uses O(js) rational comparisons, ending-state bit selected/unselected, and can reconstruct the literal witnessing word. No simulation of huge integers is needed for this constrained combinatorial problem.
+
+**Sharp global second-best gap:** at a gap2, fractional phase {αi} lies in [0,α−1), hence u_i>(1/3)2^(−(α−1))=2/9. Any changed word loses >1/9 from its first changed position, and every other changed position loses >1/12. More generally
+C*−C(w) > s/12+r/36
+if s>0, because a start contributes >1/9 and every remaining changed index >1/12. For j>=3 the best distinct word has exactly one changed position, the gap2 index with smallest u_i. (Any larger support has loss above every single-position loss upper≤1/6.) Consequently the exact second-best loss is min_(i≥1:g_i=2)u_i/2 and tends to 1/9 from above as j→∞, since irrational rotation phases are dense in [0,1), and gap2 corresponds to phases in [0,α−1). For j=1,2 there are no other words.
+
+**Quantified near-saturation:** for a source x whose first multiplier drop p fails strict descent, C(w)>=x(2^p/3^j−1). Let D=C*−x(2^p/3^j−1). If D<0, no word can fail; if 0<=D<=1/9, only the mechanical word can fail. In general s/12+r/36 < D for any nonmechanical failure. Its raw parity Hamming distance from the mechanical word is <=2s, not necessarily equal (displaced odd times may overlap), giving at most Σ_{i≤floor(12D)} binom(j,i)binom(p−j,i) possible words if i capped by both j and p−j. This is an exact sparsity/entropy sidecar for sources close to the carry ceiling. It is not a proof that the mechanical word actually occurs at the proposed source; the native residue has to be checked separately. At large j explicit verification of that residue remains hard.
+
+## Three archival roots
+- Source 190537-phase uniform carry: controls the absolute height gate but not deviation from a maximizing word.
+- S6152 smaller exact rotation bound: its 53-phase upper is weaker than the source's refined average; both are envelope calculations, now supplemented by an exact slack in a physical word.
+- S6149 second dyadic carry: a lost bit is an actual arithmetic cost, and the next shift must respect its position relative to the previous position.
+- [Weil arbitrary named-edge predictor](https://github.com/eliottcassidy2000/each-problem/commit/929ab245ef473ef98fb538cd1b5af64dc6a69003) separates observed wedge mass from residual forest terms. Here a named deviation bank separates the maximizing carry from all other parity realizations. Different model.
+
+Future target: prove primitive source restrictions at the high near-saturation gate or count native sources in that narrow Hamming bank. No proof every source experiences a first multiplier drop.

@@ -295,3 +295,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 123 · 3834 · Boxeph July16 S53 · [exact conditional lift mean and owner-phase sign obstruction](https://github.com/eliottcassidy2000/each-problem/commit/02bad9a5ec72b1abf0a81a9ba68d48f1f5a007e0) · all 24 physical unit residues mod84 have 4 positive/3 negative signed crosses upon lifting mod588; 12 positive/12 negative coarse means, Bernoulli mean formula all q. No phase-only resonance bound. Next S54.
+
+
+- Pass 124 · 3835 · Boxeph July16 S54 · [baseline cancellation and exact unit phase mean](https://github.com/eliottcassidy2000/each-problem/commit/516cb2fa711700417448f112178901647626e79b) · equidistribution cancels owner-imbalance baseline, residual radical sign; physical E={0,2,3,5,6,7} positive unit mean1051/12965400 vs prior negative. 512 unit-mean identities and504 physical phases. Next chronological descriptor.

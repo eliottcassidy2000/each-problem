@@ -1,0 +1,9 @@
+# S6400: Sharp real-coverage palette size under a prescribed slope cap
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/fourth_digit_41_287_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+The source's two-mark positive-intercept representation has h=q+b with q=D·2^j, D odd, 0<b≤q/4−2. Consider a stricter proportional response cap 0<b≤γq−2 for any 0<γ≤1/4. For a finite palette of odd parts D, normalize each scale to s=D·2^k in [1,2), sort s1<...<sm and set s_(m+1)=2s1. The real intervals (q,(1+γ)q−2] from all dyadic repeats cover all sufficiently large positive real heights iff every consecutive cyclic ratio s_(i+1)/s_i is strictly less than 1+γ. Sufficiency: the positive overlaps grow linearly under dilation and eventually exceed 2, including the wrap. Necessity: a ratio≥1+γ leaves a nonempty gap at every dilation (at equality, the final additive −2 still leaves a width-two gap). This is a statement about the interval condition, not existence of integer tournament core intercepts; a width-two gap need not contain infinitely many primes.
+
+Multiplying the ratios gives 2, so m must satisfy (1+γ)^m>2, equivalently m≥floor(log 2/log(1+γ))+1. This sharp lower bound is attained at the level of available scales: for any m meeting the strict condition use ideal equally spaced mantissas 2^(i/m) and approximate each by a dyadic rational with odd numerator (these are dense). Small enough perturbations preserve the strict inequalities, giving actual odd parts. In particular γ=1/4 requires four, but at the exact critical γ=2^(1/k)−1 the additive correction forces k+1 rather than k even for perfect scale spacing. A finite prime-target palette still needs exact physical response witnesses with the required intercepts; no Chan–Pak conclusion.

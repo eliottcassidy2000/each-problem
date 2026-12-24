@@ -265,3 +265,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 113 · 3824 · Boxeph July16 S43 · [unbounded band and primitive (H) failures](https://github.com/eliottcassidy2000/each-problem/commit/474f9d75baf1ca7cff0ad04b77e79b617b66dd95) · high-mass unbounded component family, actual disc/μ²>6 for every d≥200 on primitive near-dilation v=13d. Refutes claimed absolute 79 cap inference, not LRC. Next S44.
+
+
+- Pass 114 · 3825 · Boxeph July16 S44 · [exact multi-owner CRT separator](https://github.com/eliottcassidy2000/each-problem/commit/b8c63f61cbdd66fb01692d976f8a7525a1e4f323) · second-largest prime exponent is minimal universal phase; seven cores, 140 literal integrations, 26,460 residue checks; 260,275,015 period compressed to seven phase rows plus 665 entries. Per-core literal-cover result, not global LRC. Next chronological descriptor.

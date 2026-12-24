@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 102,
+  "next_index": 103,
   "completed": [
     {
       "index": 5227,
@@ -1737,6 +1737,12 @@
       "id": "opus:2026-03-07:S31",
       "commit": "12697da3a923736f90a478cd5f40379a14696a95",
       "path": "tournaments/hardy-master-polynomial-stirling-cut-law.md"
+    },
+    {
+      "index": 102,
+      "id": "opus:2026-03-07:S32",
+      "commit": "50756701b53765e3d88ff981b0603d25169ef9cc",
+      "path": "tournaments/hardy-forward-count-uniform-normal-limit.md"
     }
   ],
   "initial_manifest": {

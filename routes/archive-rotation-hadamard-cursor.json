@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 205,
-  "next_index": 5330,
+  "completed": 206,
+  "next_index": 5331,
   "completed_records": [
     {
       "index": 5125,
@@ -1886,6 +1886,17 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/6a78b252d569063027cc61690e6f5a166f98a6a2",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/95e7665578a1849a670ec331b2468e7937a93247",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/2f7a1141c21fd4e4b2c84c3843d12dd59edb0562"
+    },
+    {
+      "index": 5330,
+      "raw_index": 5335,
+      "id": "S275",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/5023597c497faed0d0de8eb16b1fb5d66d7d7429",
+      "update": "c458ddc8d07ac082530a915f5d8383115e617284",
+      "replay": "afde118aeb192c7450916ca236d4920c74a6ea17",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/bf4f700147fd6b8b40e8201fc1b7ee06bbfb9f2a",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/4b08f5c7d1fd522cf97ffc9e79d309827980fd8d",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/d58f067a591672c9a5ff2de1f8d5bac9cacfafcc"
     }
   ],
   "initial_manifest_count": 378,
@@ -1904,6 +1915,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5335,
-  "next_id": "S275"
+  "raw_next_index": 5336,
+  "next_id": "S276"
 }

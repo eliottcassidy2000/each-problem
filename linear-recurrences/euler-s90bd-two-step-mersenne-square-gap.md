@@ -1,0 +1,5 @@
+# S90bd: the exact failure of squaring on the Mersenne ladder
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/f87458af6eb52145970dd49ec9382618dae3e78c). At M_k=2^k−1, doubling the index yields M_(2k)=M_k²+2M_k. Thus the two ladders commute identically only after adjoining the constant coordinate: M_(2k)+1=(M_k+1)². The relative square gap is 2/M_k, so discarding the linear term is asymptotic, not an exact transition.
+
+For each extension to q blocks, M_(qk)=(M_k+1)^q−1; every binomial layer is literal. In particular M_(2k)=M_k(2^k+1) has coprime factors, since their difference is 2 and both are odd. Inductively M_(2^r k)=M_k∏_(j<r)(2^(2^j k)+1), where all displayed factors are pairwise coprime: a prime dividing an earlier factor sees every later power as 1 and hence sees the later factor as 2. This partitions divisor information into named rungs. It guarantees a new prime factor at each doubling, not primality of the rung or an algorithm for general integer factors.

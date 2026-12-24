@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **365/7425**. Next expanded **6301**, base 1599 conjectures_io_overnight_index_20261129. Wrap at 7424→0 until 5936.
+Completed **370/7425**. Next expanded **6306**, base 1604 cullen_woodall_pollock_orbit_exact_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -391,3 +391,8 @@ Completed **365/7425**. Next expanded **6301**, base 1599 conjectures_io_overnig
 | 6298 | 1596 | conjectures_io_clone_splits_clique_witnesses_20261129 | [Clone supersaturation ladders](https://github.com/eliottcassidy2000/each-problem/commit/770d088ed8de8e97e783e4a2a1bf7aa40f2dd72a) |
 | 6299 | 1597 | conjectures_io_defective_pentagon_absorption_20261129 | [Improved pentagon defect tariff](https://github.com/eliottcassidy2000/each-problem/commit/b81663a1eb012817c0262b813d66eddc97dc8967) |
 | 6300 | 1598 | conjectures_io_moment_curve_sidon_bottlenecks_20261129 | [Full Sidon anchor matching](https://github.com/eliottcassidy2000/each-problem/commit/dd806dde7e6b2eef0485b02a946e0d5cf59c5900) |
+| 6301 | 1599 | conjectures_io_overnight_index_20261129 | [Multi-mark finite-cover error](https://github.com/eliottcassidy2000/each-problem/commit/5dc87a2ef370fd1dfe29f979736a4be61e8a27dd) |
+| 6302 | 1600 | conjectures_io_rational_charts_pentagon_cuts_20261129 | [Sparse mixed affine charts](https://github.com/eliottcassidy2000/each-problem/commit/589fcbe8ff0097036505f18cb84653f1ec177dbb) |
+| 6303 | 1601 | conjectures_io_squarefree_density_exponent_sheets_20261129 | [Four-sheet non-search exclusion](https://github.com/eliottcassidy2000/each-problem/commit/d2a9d5cd88332b547687249410af20cb4b73cd17) |
+| 6304 | 1602 | conjectures_io_totient_inverse_low_valuation_20261129 | [Fifth-layer two-power restriction](https://github.com/eliottcassidy2000/each-problem/commit/ac92175f463af0a943095821c5e36f7dca6dfe0d) |
+| 6305 | 1603 | conjectures_io_totient_lacunary_kernels_20261129 | [Zero-gauge compact spike families](https://github.com/eliottcassidy2000/each-problem/commit/f944caae323e3b14e533445c0e2a9ea826db5984) |

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **345/7425**. Next expanded **6281**, base 1579 pollock_pell_square_letters_20261128. Wrap at 7424→0 until 5936.
+Completed **350/7425**. Next expanded **6286**, base 1584 chanpak_63_group_actions_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -371,3 +371,8 @@ Completed **345/7425**. Next expanded **6281**, base 1579 pollock_pell_square_le
 | 6278 | 1576 | pollock_collatz_mirror_cube_20261128 | [Sharp sparse template growth](https://github.com/eliottcassidy2000/each-problem/commit/47f362689b38366a1882ecb4cd580def1baf4f99) |
 | 6279 | 1577 | pollock_morse_moment_bands_20261128 | [First four-height band at six](https://github.com/eliottcassidy2000/each-problem/commit/54398f138d067e8e5ec2daa995ed65ecd3b31e11) |
 | 6280 | 1578 | pollock_nodal_hodge_elliptic_20261128 | [Split-node precision census](https://github.com/eliottcassidy2000/each-problem/commit/9facc343a0bf2053ea933aca35f34302b2353fea) |
+| 6281 | 1579 | pollock_pell_square_letters_20261128 | [Cut-coset subdivision parity](https://github.com/eliottcassidy2000/each-problem/commit/1478ca64f7f4bbf1d0e37c666d997fd5558d5839) |
+| 6282 | 1580 | six_sheet_tournament_cubes_20261128 | [Exact packet stabilizers](https://github.com/eliottcassidy2000/each-problem/commit/ea27a0b6c9162c36215edf559cded475d5d3f5ab) |
+| 6283 | 1581 | catalan_carmichael_torus11_runner_20261129 | [Two-characteristic degree recovery](https://github.com/eliottcassidy2000/each-problem/commit/e03237d8d20b774cf0f4214204a42fb4782730ef) |
+| 6284 | 1582 | catalan_torus_knot_fixed_field_20261129 | [All-prime branch type formula](https://github.com/eliottcassidy2000/each-problem/commit/6ed651d5b9137d53b326c8eb8e4f59570af6350f) |
+| 6285 | 1583 | chanpak_1755_schoenfeld_torsion_20261129 | [Logarithmic torsion certificate](https://github.com/eliottcassidy2000/each-problem/commit/328f9f438549b5934674d1e3a098073a7a109056) |

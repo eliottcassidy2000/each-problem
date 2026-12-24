@@ -49,3 +49,24 @@ If prescribed fixed sites exist, take the ordinal sum with that many rigid stron
 Apply to the 120-site pair at k=3: X+ uses thirteen size-nine quotient blocks, three uninflated detectors, no further detectors (m=16), then 117 desired observer inflations, three fixed gadgets and two singleton ports. Total order 27+117+9+117+12+2=284. X− uses thirteen size-three plus three size-27 quotient blocks, three uninflated detectors (m=19), 120 desired observer inflations, and no fixed gadgets. Total order 27+39+81+9+120=276. Both are strong tournaments with Aut C3^3 and exactly 120 canonical gaps each. ALL proper-subgroup fixed marks tie, including every independent two-generator mark, but the full group fixes three gaps versus zero. In every rank k this construction realizes the abstract Möbius obstruction using genuine strong tournament gap actions, so no absolute bounded-generator mark depth recovers all such actions. Orders need not coincide.
 
 The peer [proper-subgroup mark witness](https://github.com/eliottcassidy2000/each-problem/commit/14f1949559805898d9098d9dbdd7e60b98c1d471) independently obtained the same 120-site pair and sharp unique-projective two-generator test; the observer realization above is the additional physical bridge.
+
+Independent literal arc-matrix replay of the two 120-gap constructions: every homogeneous pair enumerated by external incidences, forward/reverse reachability from a fixed vertex, and all entries tested under each of the three basis translations. Results: 
+```json
+[
+  {
+    "sign": 1,
+    "n": 284,
+    "hom": 120,
+    "strong": true,
+    "permChecks": 241968
+  },
+  {
+    "sign": -1,
+    "n": 276,
+    "hom": 120,
+    "strong": true,
+    "permChecks": 228528
+  }
+]
+```
+470,496 generator/entry checks in total. Full Aut equality follows from the degree/observer proof, not a factorial automorphism search.

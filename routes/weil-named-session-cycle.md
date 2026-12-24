@@ -553,3 +553,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 268/5415 · index 4913 · 2026-10-27 Opus:S64 (3858d2afca72fb97a46a3601a6ae4b1e6e99a812) · 9cec574bda634dc31a4742490e69e9d72240a184 · reverse parity and mod-nine budget improves archived elementary power-saving fast-set floor to 3.77 ln n. Slack 1798115617.639569.
 
 - 269/5415 · index 4914 · 2026-10-27 Opus:S65 (f4104cf99aeda4d717b1d78e42a17b4f5d0f1e96) · a40d1d8a65b5a6eb98963745705e56600fc4038d · arbitrary full-support renewal finite-section exact nilpotent Jordan, singular renewal tails and Dobrushin profile. Slack 1798115806.712749.
+
+- 270/5415 · index 4915 · 2026-10-27 Opus:S66 (fbc89240231927f0eb6d1039d4006fd60d8b08d6) · 224da46a6e33f1c103573a0f2f2670b7980faa3b · all dyadic Eisenstein exponent local Waring diameters H-1 vs floor(2H/3) rational axis and exact residue ledger. Slack 1798116030.184529.

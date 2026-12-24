@@ -470,4 +470,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 220 | 5249 | kind-pasteur:2026-11-08:S17 | [Insertion slot Walsh variance](../tournament-spectrum/kps-s17-insertion-slot-walsh-variance.md) — 58370562044de966ce4f9ed835bf5f2ca8496860 |
 
-Current next index **5250 = opus:2026-11-08:S86**, completed **220/5432**.
+| 221 | 5250 | opus:2026-11-08:S86 | [Ternary packing coverage through 9001](../tournament-spectrum/opus-s86-ternary-packing-coverage-through-9001.md) — 08cd7222d6795cb2b636663ac51e0fa54b39965d |
+
+Current next index **5251 = S225**, completed **221/5432**.

@@ -2887,9 +2887,13 @@
     {
       "session": "opus:2026-03-15:S71w",
       "path": "chan-pak/archive-20260315-one-return-golden-unit-classification.md"
+    },
+    {
+      "session": "opus:2026-03-15:S71x",
+      "path": "chan-pak/archive-20260315-paley-spectral-support-density.md"
     }
   ],
-  "next": "51bf4e9c6e498d653c472d5b32c903429fb80656",
+  "next": "7f63d9e7c41ab2b396708649d203331983e22073",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2910,7 +2914,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S71x",
+  "next_session_id": "opus:2026-03-15:S71y",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

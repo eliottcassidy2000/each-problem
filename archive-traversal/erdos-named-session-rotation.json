@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2450,
-  "next_id": "codex:2026-06-27:S261",
+  "next_index": 2451,
+  "next_id": "codex:2026-06-27:S262",
   "completed": [
     {
       "index": 2283,
@@ -2197,6 +2197,19 @@
         "44a0ff23cb7d44e16b7aef44483d6683e50686fb",
         "f52db5105af1ee1e47f8faaa1639383a31fdc2e9",
         "0792c956fca07646417fec835fc2d9d4b8023ea7"
+      ]
+    },
+    {
+      "index": 2450,
+      "id": "codex:2026-06-27:S261",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "tournament-structure/erdos-named-02450-s261-prime-cycle-perspective-monodromy.md",
+      "commit": "b86a2908741dd086b88ffce5d1bb54056213e96e",
+      "proof": "All-order prime-cycle rotation vs module Burnside law; sharp first n=2p difference; universal marked-pair multiplier for next p−1 rungs; direct checks 332969",
+      "support": [
+        "5057e587089e64f7fc86191955d039727e97ac5f",
+        "644fb7bfee37eb2740ef28f78228db9375ec69f8",
+        "0939dd57b52df64f6ec8038090eaa6796c2f69ff"
       ]
     }
   ],

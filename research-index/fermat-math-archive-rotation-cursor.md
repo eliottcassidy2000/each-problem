@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **355/7425**. Next expanded **6291**, base 1589 collatz27_bounded_glide_entropy_20261129. Wrap at 7424→0 until 5936.
+Completed **360/7425**. Next expanded **6296**, base 1594 collatz_total_record_generating_functions_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -381,3 +381,8 @@ Completed **355/7425**. Next expanded **6291**, base 1589 collatz27_bounded_glid
 | 6288 | 1586 | chanpak_reflected_square_metagraph_20261129 | [Signed sheet spectral split](https://github.com/eliottcassidy2000/each-problem/commit/5405c5eb695cad0fcc0b5f4b9bb8a0a18b722e03) |
 | 6289 | 1587 | chanpak_shared29_midpoint_20261129 | [Joint protected flat orbit](https://github.com/eliottcassidy2000/each-problem/commit/33c33d025d32939ddeb003de89634d59d9f08fca) |
 | 6290 | 1588 | chanpak_strong_receiver_collatz_20261129 | [All-time rainbow torsion bank](https://github.com/eliottcassidy2000/each-problem/commit/a92ee90fcd643015e9b9b2db677e815634d12ec2) |
+| 6291 | 1589 | collatz27_bounded_glide_entropy_20261129 | [Swap-frequency dimension](https://github.com/eliottcassidy2000/each-problem/commit/179d06e8f7f494a7546a2d213b11ebcdef5537f2) |
+| 6292 | 1590 | collatz27_delay_entropy_20261129 | [Critical delay exponential moment](https://github.com/eliottcassidy2000/each-problem/commit/cba2247b6ce4498696571c5c5505ef02179b21d1) |
+| 6293 | 1591 | collatz27_interacting_glide_blocks_20261129 | [Locally Lipschitz glide entropy](https://github.com/eliottcassidy2000/each-problem/commit/6c0f30f2b5cc5774cf0ae18c6f9850cedcbb9226) |
+| 6294 | 1592 | collatz27_moore27_thresholds_20261129 | [Sharp synchronized final bit](https://github.com/eliottcassidy2000/each-problem/commit/4860bd32ec855b9f27efcff9ab3f237085827055) |
+| 6295 | 1593 | collatz_record_coalescence_sieve_20261129 | [Record-bound lattice prefactor](https://github.com/eliottcassidy2000/each-problem/commit/461a65ec0d5fc9409209150b887168080a073c87) |

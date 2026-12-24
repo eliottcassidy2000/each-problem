@@ -1,0 +1,45 @@
+# Three binary word views: exact latent size, but still no forced product laws
+
+This closes the three-view question left by [Lagrange's symmetric multiblock theorem](https://github.com/eliottcassidy2000/math/blob/28fd3ea80ed1018eb5d9792841d1908be266c60c/research/lagrange-plasma-symmetric-multiblock-color-state-rank.md). Assume the same [Plasma limiting law](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p02_two_starts/polynomial_samples.tex#L1459-L1618): at distinct offsets binary colors are independent conditional on a random U in [0,1] whose law has infinite support, with Bernoulli parameter U. Use three disjoint words of k distinct offsets each. Among finite latent models that make the three words conditionally independent, the exact minimum is **floor(3k/2)+1**. The lower bound holds even when the three conditional word laws need not agree, and none need be a product inside a word. Conversely, when identical conditional word laws are required, *three views still do not force product laws*, for k>=2. Any specified nonproduct exchangeable word law can occur in some finite exact representation. Four views are therefore sharp for forcing internal independence.
+
+The archive comparisons are [S323's strong scalar barrier](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session323_computability_and_native_descent_20261113/STRONG_SCALAR_BARRIER.md), where a surviving higher cover coordinate defeats the first scalar; [S324's five neutral inverse coordinates](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session324_busch_inverse_and_gap_structure_20261113/BUSCH_NEMENYI_FERMAT.md), where size and physical readiness differ; and [S325's seven-rail hidden endpoint order](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/05-knowledge/results/session325_absolute_cut_overlap_20261114/RAIL_OVERLAP_AND_HIDDEN_ORDER.md), where a common count does not identify its generator. Here the entire three-way data decide the state budget but do not identify the form of every latent state.
+
+## Exact state-size lower bound
+
+Let m_d=E U^d and H_j=(m_(i+l+j))_(0<=i,l<=k) for j=0,...,k. Each entry is an actual three-block reading: first i, l and j positions, respectively, all have color 1. Write h=k+1. H_0 is positive definite by infinite support. For any candidate with t charged states, write H_j=X D_j Y, where the first and second blocks supply columns/rows of X,Y (put state masses into X), and the third block supplies diagonal entries of D_j. Thus D_0=I; all D_j commute. With V=H_0^(-1)X and W=Y, VW=I_h. The normalized slices are V D_j W. Since I_t−WV has rank t−h, the commutator of two normalized slices has rank at most 2(t−h): expand it using diagonal commutativity, then each of its two surviving terms factors through I_t−WV. This is the elementary [Strassen commutator argument](https://arxiv.org/abs/math/0601097), applied here to these observation slices.
+
+In an orthonormal polynomial basis for U, the same normalized slices are the matrices of P T^j P restricted to degrees 0,...,k. Here T is multiplication by U and P is the projection onto those degrees. T is symmetric tridiagonal, by orthogonality and degree, with strictly positive neighboring entries, by positive leading coefficients. Let a=floor(k/2), and let Q=I−P. If a=0 the Gram rank alone is the desired lower bound. Otherwise the slices P T^a P and P T^(2a) P have commutator
+
+    P T^(2a) Q T^a P − P T^a Q T^(2a) P.
+
+It vanishes off the last 2a coordinates in both dimensions because T^j has bandwidth j. Within those coordinates let E=(h−2a,...,h−a−1), L=(h−a,...,h−1), and O=(h,...,h+a−1). The E×E block vanishes. The E×L block is (T^(2a))[E,O] · (T^a)[O,L], since the other term has zero E rows, and indices outside O cannot reach L in a steps. Both displayed a×a factors are triangular, one lower and one upper, with positive diagonals: each diagonal entry is exactly the product along its unique maximal-length monotone walk in the tridiagonal matrix. Thus E×L is invertible, L×E is its negative transpose, and the commutator rank is exactly 2a. Consequently t≥h+a=floor(3k/2)+1. The upward inequality comes from ordinary positive [Gaussian quadrature](https://dlmf.nist.gov/3.5.v) matching degree 3k, and is attained with identical conditional word laws that are Bernoulli products.
+
+## Why optimal size and forced structure are different questions
+
+An exchangeable distribution on a binary k-word is a point q of a k-dimensional simplex. Use coordinates q_j=conditional probability of all ones in the first j positions, 1<=j<=k. They are affine coordinates, since the triangular factorial-moment transform of the count histogram is invertible. A product distribution is precisely the moment curve c(u)=(u,u^2,...,u^k). This curve is in the interior for 0<u<1 and spans the affine coordinate space by Vandermonde. The observed three-view law is equivalent to the degree-≤3 moment vector mu of c(U): word events are affine functions of q, and each observed product of up to three q_j coordinates uses one factor per distinct block.
+
+Consider the convex hull C of the degree-≤3 moment lift of the whole simplex (omit the constant coordinate). It is compact and full dimensional. If mu were on its boundary, a nonzero degree-≤3 polynomial F on the simplex would be nonnegative there with E F(c(U))=0. Thus F vanishes on c(u) identically by infinite support. For **any** two distinct interior zeros of a nonnegative cubic, its restriction to their line is identically zero: each root is interior to the line interval and has even multiplicity, and two double roots exceed degree three. The set of interior zeros is therefore convex, and contains the convex hull of the interior curve, which has interior. A polynomial zero on an open set is identically zero, contradiction. This proves mu is interior. For any specified q in the simplex and sufficiently small eta>0, (mu−eta lift(q))/(1−eta) is still in C. Finite convex combination there, plus the atom q of weight eta, gives the same three-view law. Thus even exchangeability and the entire observation tensor do not force a product at each state. For a fourth identical view the squared-minor test in Lagrange's proof applies; there is no conflict.
+
+For k=2, even the *optimal* four-state representations need not use only product states. To see this, start at an interior four-node Gaussian representation (all positive weights, all nodes distinct). With q=(x,y), the product curve is y=x²; the normalized four-atom parameter space has dimension 11 and the moments through degree 3 have nine nonconstant coordinates. Its derivative has full rank at that representation: an annihilating cubic, after subtracting its common value at the nodes, vanishes there and has zero gradient there. Restricting to y=x² gives a degree-≤6 polynomial with four double zeros, hence zero. The cubic must be (y−x²) times an affine polynomial; the vanishing gradient at the four nodes forces that affine factor to vanish, as they affinely span the plane. Hence the fiber is locally two-dimensional by the implicit function theorem. Within product states the parameter space has dimension seven, and matching the six nonconstant moments through degree 6 has rank six (the same double-root argument for a univariate polynomial), giving just a one-dimensional local slice. There are therefore nonproduct exact models arbitrarily close to the Gaussian representation at the optimal state count. This is identifiability in a stipulated ensemble limit, not an assertion about finite trajectory sampling or Collatz descent.
+
+## Finite control
+
+For U uniform on [0,1], the following exact finite-field replay of rational Hankel slices checks the predicted commutator rank through k=32. These checks support the identities; all bounds above are real and proved without reducing modulo a prime.
+
+```js
+console.log((function(K){
+const p=65537,mod=x=>(x%p+p)%p, pow=(x,e)=>{let y=1;for(;e;e>>=1,x=mod(x*x))if(e&1)y=mod(x*y);return y},inv=x=>pow(x,p-2);
+const eye=n=>Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i===j)));
+function elim(X){let M=X.map(row=>row.slice()),q=0,n=M.length;for(let j=0;j<M[0].length&&q<n;j++){let i=q;while(i<n&&!M[i][j])i++;if(i===n)continue;[M[i],M[q]]=[M[q],M[i]];let a=inv(M[q][j]);M[q]=M[q].map(t=>mod(t*a));for(let k=0;k<n;k++)if(k!==q){let c=M[k][j];M[k]=M[k].map((v,l)=>mod(v-c*M[q][l]))}q++;}return [M,q]}
+const mm=(A,B)=>A.map(r=>B[0].map((_,j)=>r.reduce((s,v,i)=>mod(s+v*B[i][j]),0)));
+for(let k=1;k<=K;k++){
+ let n=k+1,a=k>>1,H=j=>eye(n).map((r,i)=>r.map((_,l)=>inv(i+l+j+1)));
+ let [Q,rank]=elim(H(0).map((r,i)=>r.concat(eye(n)[i])));
+ if(rank!==n||Q.some((r,i)=>!r.slice(0,n).every((v,j)=>v===+(i===j))))throw Error("Gram");
+ let I=Q.map(r=>r.slice(n)), A=mm(I,H(a)),B=mm(I,H(2*a));
+ let AB=mm(A,B),BA=mm(B,A);
+ if(elim(AB.map((r,i)=>r.map((c,j)=>mod(c-BA[i][j]))))[1]!==2*a)throw Error("rank "+k);
+}
+return K;
+})(32));
+```

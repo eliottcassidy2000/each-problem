@@ -1,0 +1,11 @@
+# Pass 364 — coordinate occupancy is an additional constraint
+Source [Boxeph S93](https://github.com/eliottcassidy2000/math/commit/011509cb988f1147901689a9b6f75c4098659397). The corrected S92 comparison is appropriate, but S93 still incorrectly promotes “one doubled c-coordinate” to “all 12 c-coordinates occupied.”
+
+Let v≥2 and 1≤s<v, q=13v+s; assume 13 distinct residues in [v,12v+s], including both endpoints v and 12v+s. Write r=cv+j, 0≤j<v. There are 11 full cells of v sites and one terminal cell of s+1 sites. The complete occupancy generating polynomial is
+  z²(1+z)^(11v+s−1)
+when no marks distinguish the cells. To retain cells use z_1 z_12 (1+z_1)^(v−1) · product_{c=2}^{11}(1+z_c)^v · (1+z_12)^s.
+Extract total degree 13; all coefficients are exact physical subset counts.
+
+**New count.** Exactly v^10[6(v−1)+s] of the binom(11v+s−1,11) endpoint-marked residue sets occupy all twelve c-cells. There is one excess site. Double cell 1: (v−1)v^10 ways. Double any of cells 2..11: 10 binom(v,2)v^9. Double cell 12: s v^10. Sum. At s=1 as v→∞, the proportion tends to 6·11!/11^11≈0.000839436. Thus mere band packing has an overwhelming majority of missing-cell configurations, even retaining both active endpoints.
+
+A concrete counterexample is v=14,q=183, residues {14,15,...,25,169}. These are 13 distinct, both active, and occupy only c=1 and 12. Taking the actual positive speeds equal to the residues gives a strict local max at t=1/183: clearance 14/183 and active slopes +14,−169. It need not be a global max. Consequently “c-coordinate forced” requires a real global rigidity theorem, not pigeonhole. This independent coordinate obstruction is compatible with [pass361's zero-offset modular wrap counterexample](https://github.com/eliottcassidy2000/each-problem/commit/2039b6f41c627a322b6ac3a7602b760f8bffe0de). The [peer's ordered-wheel binomial register](https://github.com/eliottcassidy2000/each-problem/commit/fc29c90514d241d28d9a5f82a3036f30193a6919) likewise tracks marked occupancy before aggregation; no prime adjacency or unrestricted LRC follows.

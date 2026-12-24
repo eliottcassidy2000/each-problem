@@ -612,4 +612,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 300 | 5329 | S287 | [Exact joint 2/13 additive order](../chan-pak/nemenyi-s287-exact-joint-prime-additive-order.md) — fa4cef53e7d2617964fe4d73dec24a3612dc3059 |
 | 301 | 5330 | S288 | [Global affine unit-clock locus](../chan-pak/nemenyi-s288-global-acyclic-clock-zero-locus.md) — f9c0fe96ca7c13e5c13caec612eb037f24103878 |
 
-Current next index **5331 = S289**, completed **301/5432**.
+| 302 | 5331 | S289 | [Prime-sensitive active witness size fence](../chan-pak/nemenyi-s289-prime-sensitive-witness-size-fence.md) — ce8901fdb4d4733f5a52acdd30072313df2ab39f |
+| 303 | 5332 | KPS 2026-11-13 S26 | [Bounded prime-refill joint 7/13 controller](../chan-pak/nemenyi-kps-s26-prime-refill-joint-seven-thirteen-controller.md) — d96faeeee8e8fc70a8dececda51c6ccbe3e632ac |
+
+Current next index **5333 = KPS 2026-11-13 S27**, completed **303/5432**.

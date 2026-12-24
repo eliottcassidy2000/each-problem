@@ -2079,9 +2079,13 @@
     {
       "session": "opus:2026-03-12:S56",
       "path": "tournament-tiling/archive-mar12-opus-s56-dihedral-fixed-paths.md"
+    },
+    {
+      "session": "opus:2026-03-12:S57",
+      "path": "tournament-tiling/archive-mar12-opus-s57-order13-free-orbit-reversal.md"
     }
   ],
-  "next": "24a89e243443a360ad3c549dddf127c48e64cc15",
+  "next": "f7388046b0ece8dde837db7b8597a377948e14f4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2102,7 +2106,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S57",
+  "next_session_id": "opus:2026-03-12:S58",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1883,9 +1883,13 @@
     {
       "session": "opus:2026-03-08:S49",
       "path": "tournament-tiling/archive-mar08-opus-s49-robust-deletion-anchors.md"
+    },
+    {
+      "session": "opus:2026-03-08:S49c",
+      "path": "chan-pak/archive-mar08-opus-s49c-exact-count-parameter-budget.md"
     }
   ],
-  "next": "73ef48638286e61cd4771edd1f97a9946befc708",
+  "next": "9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1906,7 +1910,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-08:S49c",
+  "next_session_id": "opus:2026-03-08:S50",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

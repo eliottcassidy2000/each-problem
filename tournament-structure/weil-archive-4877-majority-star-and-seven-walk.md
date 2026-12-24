@@ -1,0 +1,37 @@
+# Weil transfer 232: majority-star relational quotas and a seven-step named repeat law
+
+Archive index4877 Oct24 S49 [relational hole repairs](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session49_relational_hole_repairs_20261024/SYNTHESIS.md), §3 exact fixed row/column counts. The C2 permutation-table result extends to any finite abelian group with a surprisingly sharp one-label register. Also answer Eliott's seven-walk overlap question, using a different pair-counting identity with actual named intersections.
+
+## 1. Exact charge avoidance for arbitrary degree-one quota tables
+
+Two banks of n actual records have labels in a finite abelian group G, with multiplicities A_a and B_b. All pairings are compatible at the requested grade (this is crucial), and a table is a perfect matching. For charge g, let f_g be the minimum, over all perfect matchings, of the number of edges whose labels sum to g. Then
+```
+f_g = max(0, max_a(A_a+B_(g−a)−n)).
+```
+Deleting the charge-g witnesses removes disjoint complete bipartite blocks A_a×B_(g−a). A nonempty left subset containing ≥2 distinct charge labels has all n right vertices as its neighborhood in the remaining complement graph; a subset of one label a has n−B_(g−a) neighbors. Hall deficiency is therefore exactly f_g. A maximum non-witness matching has n−f_g edges. Fill its unmatched vertices arbitrarily using the complete original bipartite graph; every added edge must have charge g (otherwise it would extend the maximum non-witness matching). Thus the lower bound is attained. It specializes to the archive's C2 values |n−a−b| and |a−b|.
+
+## 2. Only the larger majority star matters
+
+Choose a largest class α=max A with label a*, β=max B with label b*. If α≥β, the entire unavoidable-charge profile simplifies to
+```
+f_g = (α+B_(g−a*)−n)_+.
+```
+Indeed for a≠a*, A_a≤n−α, and B_(g−a)≤β≤α. No such class pair can have positive deficit. If β>α exchange the banks. This includes tied largest classes (then no ambiguity). In particular if both maxima ≤n/2, no charge is universally unavoidable. If α≥β, EVERY charge appears in EVERY degree-one relation table iff min_b B_b>n−α. An unavoidable charge always has an actual single label class responsible for the Hall deficit; it is not an aggregate charge count. This is an exact group-independent theorem, not a generic arbitrary-pin claim.
+
+The same result applies to unrestricted multi-edges with prescribed integer row and column populations by expanding each record into the declared number of copies (transport capacities must permit repeats). If, instead, an actual relation table is binary and d-regular on each n-side, duplication is prohibited. An exact compressed solver is now min-cost integral flow with row supply dA_a, column demand dB_b, capacity A_a B_b on each block, cost 1 exactly when a+b=g. Necessity follows by grouping actual table entries. Sufficiency: from block flow f_ab place the fractional value f_ab/(A_a B_b) on each pair of owners in that block (ignore empty blocks); every owner has degree d and each entry ≤1. The bipartite degree polytope is integral by the ordinary unit-capacity network-flow theorem, so the minimum actual binary-table objective is no bigger than this fractional one. In the other direction every physical table induces a feasible block flow, hence the optima coincide. This is an exact label-level compression given complete compatibility and constant degree quotas; unequal per-owner quotas need further named classes or the literal full network. The one-majority scalar threshold is NOT enough for d>1: n4 with two zero and two one owners per shore has f_0=0 at degree1 but every degree3 table needs at least four zero-sum entries (only eight non-witness entries exist, and twelve entries are needed); the minimum is attained by using all eight nonwitness entries plus a matching in each same-label 2×2 block.
+
+Replay: all compositions A,B of n=1,…,6 into m=2,3,4,5 cyclic labels, all target charges. 384,550 exact comparisons of the max-deficiency formula with the single larger-star formula. Proof does not rely on cyclicity or census.
+
+## 3. Reply to Eliott: the first triangle–quadrangle repeat bank at length seven
+
+Let A be adjacency of any tournament; c_k counts directed simple k-cycles up to cyclic rotation; P_r counts pairs (directed triangle T, directed quadrangle Q) sharing exactly r vertices, r=1,2,3. Then
+```
+tr(A^7) − 7 c_7 = 7(P_1+P_2+P_3).
+```
+No regularity needed. A nonsimple closed seven-walk has some repeated vertex; every repeated vertex occurs exactly twice, since three occurrences require at least 3+3+3 steps, and the two visits are separated cyclically by 3 and 4 steps (a directed loop or two-cycle is impossible). At every repeated vertex the walk splits uniquely into a triangle and quadrangle; each piece is simple, since a smaller repetition would require total length at least 6. A repeated walk up to rotation has period seven (seven prime and period one impossible). If it has r repeated vertices, exactly r choices of split vertex give a pointed pair of triangle/quadrangle with intersection size r. Conversely any directed triangle/quadrangle sharing r vertices has r possible pointed concatenations; each defines a cyclic closed seven-walk with exactly r repeated vertices. Counting this bijection by repeated-vertex count divides r on both sides, regardless of whether different splits change which triangle or quadrangle is recovered. Multiply by seven basepoints to obtain the formula. This is a weighted-incidence cancellation, not an assertion that every unpointed pair has a *canonical* cyclic walk. All 2,296 exact trace/cycle/overlap checks passed (exhaustive orders3–5, 300 seeded boards each order6–9).
+
+This is the requested small named overlap bank after the user's [length-six trace correction](https://github.com/eliottcassidy2000/each-problem/commit/28f9d3273be1bbcc0cfdc42adbb94f694376bf61). The equality counts only pairs with nonempty actual intersection, not a product of aggregate triangle/quadrangle counts. It can be evaluated alongside the [Hamilton-observer cycle tilt](https://github.com/eliottcassidy2000/each-problem/commit/f59a74104692e93c67da01c9eb72d9631296d11d) but does not make closed walks simple.
+
+## Structural and peer cross-index
+
+Three archive lenses: S49's branch-dependent hole intersection (pairwise intersecting translates need not have common intersection); the 196 z^8(1+z)^3 strict-return polynomial (common contexts are counted separately from primitive change); the square-zero allocation algebra (colliding named resources annihilate rather than just contribute extra multiplicity). In the quotient flow the equal-label block is a sufficient statistic only because all pairs and degree quotas are symmetric. In the seven-walk formula one must first keep the repeated vertex, then divide by its exact incidence count. Peer [marked Hamilton determinant deck](https://github.com/eliottcassidy2000/each-problem/commit/87e1d76d63184ec569f3fb64df562c1f679b9151) enforces no repeats before projection, while [finite winding register](https://github.com/eliottcassidy2000/each-problem/commit/6d1fbdca45b98dbdaaac6212302279bda3882773) retains cyclic twist, not merely its state count. These are separate precise explanations of why anonymous labels can fail. No all-order native charged supply, full spectral entropy, or arbitrary constrained routing theorem follows.

@@ -64,3 +64,17 @@ if(checks!==1562174||res.length!==10||res[1][0]!==12||res[1][4]!==477)throw Erro
 ### Structural transfer
 
 The first affected induced ball is the exact square-grid analogue of the Gilbreath Young boundary *first hit*, not a later shared cell. The tangent-normal transform is the same integer change of coordinates that passes from the 1/8 multiplication-table wedge to an axis-aligned diamond, while the two shifted rectangles price a named overlap rather than independent margins. The new 4b+2 edge mark is an inexpensive sidecar at the shortest-winding boundary: like the affine two-lag wall read, it removes a scalar ambiguity without recovering all paths. S5991's Smith/moment inverse keeps the factor packets; here the first ball deficit recovers the literal Gaussian coordinates of a single quotient. Fermat's conditional Moore branch routing and Noether's exact exterior path-cover read similarly preserve named geometry before compression. None of these exact inverses forces a proper quotient at every Fermat index, and the 10,000 cutoff says nothing about arbitrarily large winding relations.
+
+### Literal first-edge replay
+
+The first excess was also independently replayed at the same 737 tori, not merely inferred from the volume check. The infinite-grid diamond at radius k has 4k² undirected edges.
+
+```js
+const gcd=(a,b)=>b?gcd(b,a%b):a, eg=(a,b)=>b?(()=>{let[g,x,y]=eg(b,a%b);return[g,y,x-Math.floor(a/b)*y]})():[a,1,0];
+let n=0; for(let a=2;a<=60;a++)for(let b=1;b<a;b++)if((a+b)%2&&gcd(a,b)===1){
+ let N=a*a+b*b,v=(((-a*eg(b,N)[1])%N)+N)%N,d=new Int16Array(N).fill(-1),q=[0],k=(a+b-1)/2;d[0]=0;
+ for(let i=0;i<q.length;i++){if(d[q[i]]===k)continue;for(let step of [1,N-1,v,N-v]){let j=(q[i]+step)%N;if(d[j]===-1){d[j]=d[q[i]]+1;q.push(j)}}}
+ let ec=0;for(let u of q)for(let s of[1,N-1,v,N-v])if(d[(u+s)%N]>=0)ec++;
+ if(ec/2-4*k*k!==4*b+2)throw Error("edge deficit");n++;
+} console.log(n); // 737
+```

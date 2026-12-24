@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2437,
-  "next_id": "codex:2026-06-27:S248",
+  "next_index": 2438,
+  "next_id": "codex:2026-06-27:S252",
   "completed": [
     {
       "index": 2283,
@@ -2028,6 +2028,19 @@
         "6cc36142c2f72d9bb15e68730e1caff1304ae2e7",
         "cd08be6edb2815bb52a628e4f9962d9aef9217c2",
         "877c662dfbe073d9d397db169cd808452e71cff6"
+      ]
+    },
+    {
+      "index": 2437,
+      "id": "codex:2026-06-27:S248",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "equal-sums-of-powers/erdos-named-02437-s248-sharp-crt-joint-mask-arity.md",
+      "commit": "10feebc7be88c1db9ea91571d2c2834a387f3f5a",
+      "proof": "Sharp minimum signed marginal trade volume 2^t; actual sixth-power CRT side needs all three pair projections",
+      "support": [
+        "da3f7852de9e213ce9b5ddb45193be96ab6dfa7f",
+        "56d39df1f20f3becdc27594dbb39e3a473fa4b00",
+        "06dfc89bfae43c69250cfbd7d858c7789893a6ac"
       ]
     }
   ],

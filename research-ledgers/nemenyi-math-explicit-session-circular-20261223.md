@@ -594,4 +594,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 288 | 5317 | S275 | [Physical corridor through 151](../chan-pak/nemenyi-s275-corridor-portal-105-to-151.md) — 66c07865c8a320b4021ac766fa4fd7bb5f1e835c |
 | 289 | 5318 | S276 | [Sharp exterior cost of cover probes](../chan-pak/nemenyi-s276-minimum-exterior-cover-probes.md) — a62db37bda1074199ef7b68d906a38ee40da6a38 |
 
-Current next index **5319 = S277**, completed **289/5432**.
+| 290 | 5319 | S277 | [Skew resolvent moment recovery](../tournament-metagraph/nemenyi-s277-skew-resolvent-moment-recovery.md) — bdcd387f7e8b2da4dfcda62c1793180758ab7e97 |
+| 291 | 5320 | S278 | [Sharp divisibility-gas termination degree](../tournament-metagraph/nemenyi-s278-sharp-divisibility-gas-degree.md) — c2c93d1bb948efbb463b90635e5a05e9131bb0c0 |
+
+Current next index **5321 = S279**, completed **291/5432**.

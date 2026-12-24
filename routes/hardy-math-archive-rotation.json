@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 73,
+  "next_index": 74,
   "completed": [
     {
       "index": 5227,
@@ -1563,6 +1563,12 @@
       "id": "opus:2026-03-06:S17",
       "commit": "9b2c09d3ed51b2fa8afb22eb23390e1b2c3ca998",
       "path": "tournaments/hardy-regular-tournament-triangle-conflict-spectral-gap.md"
+    },
+    {
+      "index": 73,
+      "id": "opus:2026-03-06:S18",
+      "commit": "df4f77cca86b810d9bac31fd8b56eeb2f59634c2",
+      "path": "tournaments/hardy-single-return-odd-cycle-polynomial-nonreal-all-orders.md"
     }
   ],
   "initial_manifest": {

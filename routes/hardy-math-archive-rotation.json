@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 49,
+  "next_index": 50,
   "completed": [
     {
       "index": 5227,
@@ -1419,6 +1419,12 @@
       "id": "kind-pasteur:2026-03-06:S23b",
       "commit": "9dd70f0a6d356ad2170a017e54ce6b7d13e54e20",
       "path": "tournaments/hardy-multiroot-balanced-transfer-independent-pair-parity.md"
+    },
+    {
+      "index": 49,
+      "id": "kind-pasteur:2026-03-06:S24",
+      "commit": "84b23b08e3c16b5e8cae5eb4a56d96a90f4b3ffa",
+      "path": "tournaments/hardy-endpoint-odd-coefficient-detects-all-scalar-contact-defects.md"
     }
   ],
   "initial_manifest": {

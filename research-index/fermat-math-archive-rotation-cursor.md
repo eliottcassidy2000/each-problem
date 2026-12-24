@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **490/7425**. Next expanded **6426**, base 1724 moore_cycle_dictionary_57_61_63_20261130. Wrap at 7424→0 until 5936.
+Completed **495/7425**. Next expanded **6431**, base 1729 moore_three_tournament_orders_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -528,3 +528,9 @@ Completed **490/7425**. Next expanded **6426**, base 1724 moore_cycle_dictionary
 | 6423 | 1721 | moore57_petersen_packet_tournament50_20261130 | [moore-packet-spectral-window](https://github.com/eliottcassidy2000/each-problem/commit/83683d8794da2531b8fc9d2ceafb85d93315e5c4) |
 | 6424 | 1722 | moore_7cycle_closure_20261130 | [moore-pair-petersen-extension-budget](https://github.com/eliottcassidy2000/each-problem/commit/59099b378ca935a2fe5f4441636da5bd91fb176c) |
 | 6425 | 1723 | moore_address_free_contact_bounds_20261130 | [moore-rank-two-trade-transposition](https://github.com/eliottcassidy2000/each-problem/commit/8fa06a6169e580ba47ae9b49b2dbeeaa47240fe0) |
+
+| 6426 | 1724 | moore_cycle_dictionary_57_61_63_20261130 | [cycle-packing-two-point-marked](https://github.com/eliottcassidy2000/each-problem/commit/f61d85ca32f862b0e1cbdd2e9c716c4e67e9de7e) |
+| 6427 | 1725 | moore_pentagon_leave_20_640_20261130 | [moore-pentagon-remote-kernel-bins](https://github.com/eliottcassidy2000/each-problem/commit/8e85f1034196a4fdba5a7df6d95c95fb0d137458) |
+| 6428 | 1726 | moore_real_contact_trades_20261130 | [moore-address-mass-petersen-quotient](https://github.com/eliottcassidy2000/each-problem/commit/69eadd798762b2851546b56f8b0e1668e4193985) |
+| 6429 | 1727 | moore_recursive_tournament_encodings_20261130 | [moore-square-flat-slope-code](https://github.com/eliottcassidy2000/each-problem/commit/d2eda0b0290bd373df93d01b3521b9ce07f33f2d) |
+| 6430 | 1728 | moore_rooted_trade_fibonacci_20261130 | [moore-rooted-minimum-edge-trade-rigidity](https://github.com/eliottcassidy2000/each-problem/commit/908ee73e972391062ad171f0a0d41e6e9edfe954) |

@@ -1,0 +1,9 @@
+# S6379: Integral square-reflection lift and positivity count
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz48_ogg_carries_hoffs_ten_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+In the Ogg carry model a connected graph has equations x_i+x_j=L_ij (square labels in the application). Choose a spanning tree and a root. Propagation gives x_i=σ_i t+c_i with σ_i=(-1)^tree_distance and integer c_i; t is the root. Each non-tree edge requires (σ_i+σ_j)t=L_ij-c_i-c_j. For opposite signs it is an exact alternating-sum zero check; for equal signs it pins 2t to an integer. This is necessary and sufficient for an integral lift: if the graph is bipartite there is one integer parameter t (all zero checks must pass); otherwise the equal-sign pins must agree and be even, giving a unique candidate. For a prescribed residue lift x_i=r_i+M h_i, first verify all edge congruences; then apply the same solver to h_i+h_j=(L_ij-r_i-r_j)/M. This counts exactly which collisions in a quotient can unwind without using the original magnitudes.
+
+For distinct positive lifts bounded by N in the unmarked bipartite case, each σ=+ vertex requires 1-c_i<=t<=N-c_i; each σ=- requires c_i-N<=t<=c_i-1. Intersect these intervals. If two same-sign vertices have equal c, every assignment aliases. Otherwise cross-sign pairs exclude at most one integer value t=(c_j-c_i)/(σ_i-σ_j); subtract the number of *distinct* excluded integers inside the interval. In the nonbipartite case merely test the pinned value. This is an exact finite count and a sharp criterion even when there are parallel edges or odd cycles. It extends the two even Ogg translations, without invoking primality or claiming a Collatz orbit lift.

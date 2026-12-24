@@ -1703,10 +1703,18 @@
       "output": "chan-pak/shannon-s262-prime-power-transparent-root-recharge.md",
       "commit": "a77f75e3374c11c0e63710916f095f441657a111",
       "proof": "Protected strong primitive root supply from spaced slot mask; all four ports vanish modulo p^(m−1), explicit all-depth p2 and p5, dyadic sharp."
+    },
+    {
+      "index": 5318,
+      "raw_index": 5323,
+      "id": "S263",
+      "output": "chan-pak/shannon-s263-universal-prime-slot-mask-filters.md",
+      "commit": "e5ddddeb482ea256df46376324d55b6f9f580f49",
+      "proof": "Physical two-residue apex words synthesize exact ±1 slot mask at every p≥7, O(p^4); all-depth strong transparency at primes except 3 via S262. Finite character and literal word replays."
     }
   ],
-  "next_index": 5318,
-  "next_id": "S263",
+  "next_index": 5319,
+  "next_id": "S264",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1735,6 +1743,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5323,
+  "raw_next_index": 5324,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

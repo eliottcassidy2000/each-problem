@@ -1959,9 +1959,13 @@
     {
       "session": "opus:2026-03-09:S51i",
       "path": "tournament-tiling/archive-mar09-opus-s51i-spine-forest-quotient.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51j",
+      "path": "tournament-tiling/archive-mar09-opus-s51j-all-spines-retain-quadratic-defect.md"
     }
   ],
-  "next": "b929bacd9a05f85a87390e8e0bcb197a8696b76b",
+  "next": "dfdb9be32c9f40a69a22b16ca304561a69c0d261",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1982,7 +1986,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51j",
+  "next_session_id": "opus:2026-03-09:S51k",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

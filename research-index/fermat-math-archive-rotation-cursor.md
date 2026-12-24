@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **535/7425**. Next expanded **6471**, base 1769 bevan_threlfall_shells_mallows_20261201. Wrap at 7424→0 until 5936.
+Completed **540/7425**. Next expanded **6476**, base 1774 chanpak_joint_move_squares_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -582,3 +582,9 @@ Completed **535/7425**. Next expanded **6471**, base 1769 bevan_threlfall_shells
 | 6468 | 1766 | area840_torus_f1_permutohedron_20261201 | [area840-all-order-planarization-tariff](https://github.com/eliottcassidy2000/each-problem/commit/c71c5ca0361b94fee9f5a66c2faf68fc252c28fb) |
 | 6469 | 1767 | area840_zeckendorf_operation_strands_20261201 | [carry-column-covariance-determinant](https://github.com/eliottcassidy2000/each-problem/commit/b6cf1363908983000d04cb25bddcbf3ac9350676) |
 | 6470 | 1768 | armstrong_farey_divisor_chart_20261201 | [odd-base-gaussian-armstrong-divisor-chart](https://github.com/eliottcassidy2000/each-problem/commit/76e7a2cfbb8eec9875a86ab3e9653bc061dd6d92) |
+
+| 6471 | 1769 | bevan_threlfall_shells_mallows_20261201 | [mallows-cluster-cyclic-uniformity](https://github.com/eliottcassidy2000/each-problem/commit/0666054c2fbe033ddd67cf36c7eea35cf92f775b) |
+| 6472 | 1770 | bridge_19_20_21_20261201 | [truncated-plane-groupwise-automorphism-classification](https://github.com/eliottcassidy2000/each-problem/commit/a781cc8ed21357a45759121b4b5dcfa856ca525e) |
+| 6473 | 1771 | chanpak_7_23_49_four_state_20261201 | [four-state-prime-seam-gcd](https://github.com/eliottcassidy2000/each-problem/commit/6cb44769230b400446916c5a275506dcfbca3a0c) |
+| 6474 | 1772 | chanpak_anchored_ternary_bypass_20261201 | [ternary-attachment-forest-bound](https://github.com/eliottcassidy2000/each-problem/commit/731d13e8035bc05452ff6a9e4e449475b06ad555) |
+| 6475 | 1773 | chanpak_coprime_prime_fan_20261201 | [four-leaf-coprime-dyadic-fan](https://github.com/eliottcassidy2000/each-problem/commit/5a7780f387128faaae42843cee6ebfb5b6a30f37) |

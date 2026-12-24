@@ -1,0 +1,17 @@
+# S6302 supplement: three independently offset outsider bands by a two-dimensional event bank
+
+In response to [Riemann's two-outsider worst-phase result](https://github.com/eliottcassidy2000/each-problem/commit/30a2d36be1353ecde1ecc33f03f033044f087a90), fix an old core safe set E⊂R/Z that is a finite union of intervals, and three outsider speeds v_i≥1. Each outsider forbidden set is a periodic finite union of arcs B_i; write its translated forbidden set as B_i+x_i (physical shift x_i). An arbitrary initial phase of the runner is equivalent to arbitrary x_i mod 1. Let x=x_1, y=x_2−x_1, z=x_3−x_1, all mod 1. For fixed (y,z) combine the outsider sets
+  U(y,z)=B_1 ∪ (B_2+y) ∪ (B_3+z).
+We need the minimum of |E \ (U(y,z)+x)| over all x,y,z.
+
+First arrange the relative torus by the pairwise endpoint-contact lines y=b_1−b_2, z=b_1−b_3, z−y=b_2−b_3 mod1, where b_i range through endpoints of B_i. In each open arrangement cell the cyclic order of all outsider endpoints and the membership of every resulting interval in U are fixed. Refinement: let E have endpoints e_a, and define y_1=0,y_2=y,y_3=z. As x varies, changes of order between an old and outsider endpoint occur at phases
+  x=e_a−b_i−y_i mod1.
+Add to the two-dimensional arrangement every coincidence of two such phases, namely
+  y_i−y_j=(e_a−b_i)−(e_c−b_j) mod1.
+Include the relative torus coordinate seams and lines where any such phase crosses x=0. The number of lines may be large, but all are literal pair differences and all have one of three normal directions (1,0),(0,1),(1,−1). In the independent variable x there is always a one-dimensional ordered sweep of contacts, not a Cartesian product of three phase grids.
+
+For fixed relative coordinates within any resulting polygon cell, the circular contact order in x and outsider endpoint order are constant. The safe mass is continuous and piecewise affine in x; its minimum occurs at a contact (or is constant, in which case a contact also suffices). At each candidate x=e_a−b_i−y_i, the safe mass is affine in y,z within the cell: the sequence of endpoints is fixed, coverage is constant between successive endpoints, and their locations are affine. Hence the optimized value, a minimum of a fixed finite list of affine functions, is concave within that cell. Its minimum on the closed polygon is attained at a vertex, by expressing a point as a convex combination of vertices; continuity handles all ties and boundary contacts. If E or U has no endpoints, the objective is constant in x, and outsider-endpoint order suffices.
+
+This gives an exact finite two-dimensional relative-event bank for *every fixed triple of speeds* and every finite-interval core. At each arrangement vertex sweep one common phase x, rather than choosing three independent endpoint banks in a raw product. The rational input case uses rational intersections and interval sums only. Periodicity of endpoint grids can merge many coincidence lines; no uniform complexity in the outsiders' sizes is claimed. No proof of a positive uniform live floor for three outsiders follows.
+
+Archive roots: [punctured Farey cell decoder](https://github.com/eliottcassidy2000/each-problem/commit/832be87eeb0c467626ff84e5df89a800be030544), [relative endpoint transport](https://github.com/eliottcassidy2000/math/commit/73100a5268f11b4e873f958ba9491abb79fbfcc7), [literal interval Helly](https://github.com/eliottcassidy2000/math/commit/7ea9560567016813c2b12b3278a3fb7b2e9dcc5b). The reduction retains the two slow phase differences exactly, not an independence approximation.

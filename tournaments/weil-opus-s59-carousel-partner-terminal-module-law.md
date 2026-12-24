@@ -87,3 +87,24 @@ type0 is sink, type1 source; singleton position zero-based; break bit at positio
 - Peer [strong endpoint core distribution](https://github.com/eliottcassidy2000/each-problem/commit/7f545955698a201f957175751eb68be5eb603bdb): a tiny terminal core can govern an entire physical presentation; here the exact two-end event controls primeness of the partner, not its Hamilton count.
 
 No all-m injective partner-class theorem or sharp asymptotic prime proportion is claimed.
+
+## Exact compressed Hamilton census
+
+Use a state with each block's visited cyclic count c in {0,1,2,3}, singleton-used bit s, and the endpoint block and type. If the endpoint is cyclic and c=2, retain one extra bit: whether the remaining cyclic site is its outneighbor. Between different blocks the quotient decides legality. Within a block the singleton is a pure source or sink; cyclic-to-cyclic transitions from c=1 allow exactly one next vertex, with the remaining outneighbor bit true, and from c=2 allow exactly the saved bit. When entering a cyclic site from outside the cycle, c=0 gives three choices, c=1 gives one choice for each new bit, and c=2 gives one choice. Thus the recursion is exact by partitioning the actual next vertices, not a symmetry approximation. Let F count all completions, and G those ending in a complete directed triangular run. With three sites remaining, G=F only when those sites are exactly one unvisited cycle, otherwise zero. At earlier stages use the same weighted recursion for G as F. Seed F,G at each possible first site (cyclic multiplicity three, singleton multiplicity one); seed after a full initial directed triangle (multiplicity three per block) for start and both. Nonprime partners = start+end−both by the theorem above.
+
+|word|Hamilton paths|start|end|both|nonprime|
+|---|---:|---:|---:|---:|---:|
+|000|462915|3564|3483|567|6480|
+|100|462915|3537|3510|594|6453|
+|110|462915|3510|3537|594|6453|
+|111|462915|3483|3564|567|6480|
+|00000|10482395593275|58152348225|54437644890|550450890|112039542225|
+|10000|10482395593275|57409407558|55180585557|552612861|112037380254|
+|11000|10482395593275|56666466891|55923526224|554774346|112035218769|
+|10100|10482395593275|56666466891|55923526224|552613347|112037379768|
+|11100|10482395593275|55923526224|56666466891|554774346|112035218769|
+|11010|10482395593275|55923526224|56666466891|552613347|112037379768|
+|11110|10482395593275|55180585557|57409407558|552612861|112037380254|
+|11111|10482395593275|54437644890|58152348225|550450890|112039542225|
+
+Integer memoization used 1,926 states per 3-block word and 237,430 states per 5-block word. The four 3-block results reproduce the archived count; the eight 5-block necklaces extend it. For five blocks the smallest nonprime count is 112035218769 and the largest is 112039542225, about 1.069% of all Hamilton paths. No asymptotic proportion is asserted.

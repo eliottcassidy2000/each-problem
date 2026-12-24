@@ -23,7 +23,6 @@ for(let q of pr){if(q===2||q===5)continue;let ell=ord(2,q);
  cosets++;minMax=Math.min(minMax,m);if(25*m<=3*q)good++}
  exceptional.push([q,ell,d,cosets,minMax,good])
 }
-print = console.log;
-print(candidates,blocked,exceptional);
+console.log(candidates,blocked,exceptional);
 ```
 Predicted complete read: 6804,6802, [[3,2,1,2,1,0],[131071,17,3855,34,65494,0]]. The same sieve also shows the analogous exclusion through 200,000, whose persistent primes reported by Ramanujan have composite orders of 2. The cutoff is on prime factor q, not on ℓ, and no all-order impossibility, Fermat-prime cutoff, or π inference follows.

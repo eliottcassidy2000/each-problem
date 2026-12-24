@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **22/5413**. Next **824**, raw825, kind-pasteur:2026-03-22:S20bg, source 0c3199d54e007a1673e7847a378416eb71f95400.
+Completed **23/5413**. Next **825**, raw826, kind-pasteur:2026-03-22:S20bh, source ee4522f9460790ec6aaff5e390ac8972fb7833bd.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -30,3 +30,5 @@ Completed **22/5413**. Next **824**, raw825, kind-pasteur:2026-03-22:S20bg, sour
 |21|822|[S20be](https://github.com/eliottcassidy2000/math/commit/82263c886687ec7c3a214cded6fe4ee751b2f9f9)|[Path-framed score zonotope and indispensable directed cycle move bank](https://github.com/eliottcassidy2000/each-problem/commit/dc9ad0ce699485e3bc2a4ddbcdbfcb76d92a7a8b)|
 
 |22|823|[S20bf](https://github.com/eliottcassidy2000/math/commit/6a4a9ea47127649f61d51db62a153e73e72f27ee)|[Exact permutohedron Ehrhart/interior EGF and limiting face-block law](https://github.com/eliottcassidy2000/each-problem/commit/96e29e5ae4daeeae6d643deca85f1df74fb0f903)|
+
+|23|824|[S20bg](https://github.com/eliottcassidy2000/math/commit/0c3199d54e007a1673e7847a378416eb71f95400)|[Exact orientable genus two and clique-complex theta collapse](https://github.com/eliottcassidy2000/each-problem/commit/4d89e532de69516d253d8b38037e84494c1b5d5e)|

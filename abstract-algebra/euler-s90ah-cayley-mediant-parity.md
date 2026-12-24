@@ -1,0 +1,7 @@
+# S90ah: the reduced Cayley mediant has a parity condition
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/f47efe93ebe87629f73cad0d5a1a8c7effec40db). Put x_n=(n−1)/(n+1). The reduced form divides numerator and denominator by g_n=gcd(n−1,n+1), which is 2 at odd n and 1 at even n. The mediant of reduced x_a,x_b is the Cayley address of the weighted average (a/g_a+b/g_b)/(1/g_a+1/g_b). Thus for a,b of equal parity it really is the midpoint address. For opposite parity it instead weights the even integer twice as heavily as the odd one.
+
+The determinant for the reduced fractions has magnitude 2|b−a|/(g_a g_b). Consecutive odd addresses are therefore Farey neighbors; their mediant inserts the intervening even address. Each new adjacent pair is again Farey-neighbor, but its next mediant need not be an integer Cayley address: x₃=1/2 and x₄=3/5 have mediant 4/7, corresponding to n=11/3. Thus an exact first refinement on the integer ladder does not imply closure of the whole Stern–Brocot subtree on that ladder.
+
+On positive rationals the corresponding operation is simpler: for n=p/q in lowest terms with p,q positive, the reduced Cayley coordinates come from (p−q,p+q) divided by 2 exactly when p,q are both odd. This records precisely the parity register lost if unreduced integer vectors and reduced fractions are treated as having the same mediant.

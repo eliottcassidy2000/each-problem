@@ -2343,9 +2343,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S95",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s95-leibniz-fiber-split.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S96",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s96-gaussian-forward-transform.md"
     }
   ],
-  "next": "d437a285e2bab0707c4f919720ac48cd44abad49",
+  "next": "2e300257f7ac5e53b4386ed10262550989add45b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2366,7 +2370,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S96",
+  "next_session_id": "kind-pasteur:2026-03-14:S97",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

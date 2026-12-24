@@ -2,6 +2,8 @@
 
 Hadamard chronological archive pass183. [S252](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session252_fivefold_bridges_20261111/algebra/PROOF.md) proves the seven-coordinate compiler and ordinal-gluing law, and rational rank seven using a determinant −48. Its integral lattice and information locality were not determined there. Here all lattices are additive spans of actual states, NOT a claim that each lattice point is a single physical tournament.
 
+**Forward archive provenance correction:** the immediately following [S253 integral lane](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session253_cross_problem_frontiers_20261111/integral/PROOF.md), read in pass184, already proves the universal index16, affine index32, and seven-query Smith factors. Credit those statements to S253. The all-transitive unimodular basis, radius-two linear obstruction, and sharp dyadic window theorem are the additions of pass183.
+
 ## 1. Exact integral and affine hulls, already on transitive cores
 
 S252 coordinates (d,e,u,u',v,v',q)=(H,H+K(1),O(+1),O(−1),I(+1),I(−1),J(+1)+J(−1)). Every H(C[S]) is odd, including H(empty)=1. Consequently e=Σ_(S⊆V)H(C[S])H(C[V−S]) is even on a nonempty C. The signed polynomial evaluations give u=u' mod2, v=v' mod2, and q even. Normalize
@@ -19,7 +21,7 @@ The following seven normalized row vectors are actual cut states, using transiti
     2 3   1 2 2 −1 0  0 0
     3 1   1 4 1 −1 2 −1 0
 
-For a transitive core, every nonempty path is the unique ordered path on its chosen subset and residual H is 1. Thus all rows can be reproduced by enumerating the subsets and marking their start/end vertices. These rows have determinant −1 by exact elimination. Sinces normalization has determinant magnitude 1/16, the exact additive lattice is the four parity constraints above, index 16 in Z^7 (Smith factors 1,1,1,2,2,2,2). The prior −48 determinant was not the true integral obstruction: its factor3 is basis selection, not universal arithmetic. All seven generators are transitive, so no strongly connected core is needed for additive span.
+For a transitive core, every nonempty path is the unique ordered path on its chosen subset and residual H is 1. Thus all rows can be reproduced by enumerating the subsets and marking their start/end vertices. These rows have determinant −1 by exact elimination. Since normalization has determinant magnitude 1/16, the exact additive lattice is the four parity constraints above, index 16 in Z^7 (Smith factors 1,1,1,2,2,2,2). The prior −48 determinant was not the true integral obstruction: its factor3 is basis selection, not universal arithmetic. All seven generators are transitive, so no strongly connected core is needed for additive span.
 
 Subtract the first row from the other six. Because d=1 in all rows, these differences give an integral basis of {d=0}. A C3 with O=0 has normalized vector (3,6,0,0,6,−3,0), adding a difference of d=2. All actual states have odd d. Therefore their affine integral hull is precisely this lattice coset d odd (index32 in ambient Z^7 after translating origin). Additional positivity/realization conditions are outside this statement.
 

@@ -459,3 +459,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 | 221 | 4866 | 2026-10-23 S38 incidence ports electrical | d5ed962fddfae099288e3e54dad5c19e08be5a95 | strong n16 incidence collision closes gap; H 521763745 vs 521386057 | Slack 1798099969.641849 |
 
 | 222 | 4867 | 2026-10-23 S39 signed phases prime cylinders | c21f0b2379b7f844efdcb628ef83872e190c79a9 | exact all-odd modulus target-clock image and ternary isometry | Slack 1798100219.475049 |
+
+| 223 | 4868 | 2026-10-23 S40 marked ports square sum | 9aaec266233efefab105f6cf0d4e2fc1814f792d | all odd composite regular-block Burnside and matching stabilizer Möbius inversion | Slack 1798100414.970679 |

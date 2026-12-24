@@ -1087,10 +1087,18 @@
       "output": "tournament-metagraph/shannon-s207-two-tail-integral-tomography.md",
       "commit": "e67130704ed2a7519a6b72d7bf818449e11022ee",
       "proof": "All one-sided diag+adjacent tribonacci reads index2, unique K bit; 9-read reverse unimodular bank; actual n5 H5 source pair aliases mod4. 64 ->33->22 transport reports."
+    },
+    {
+      "index": 5241,
+      "raw_index": 5246,
+      "id": "S208",
+      "output": "tournament-metagraph/shannon-s208-prime-rotation-parity-optimum.md",
+      "commit": "162114e61cd6ab40ccb168f9eade2b3dbde069f4",
+      "proof": "Exact 512 matching pairs, order-five parity optimum 256 per component, prime C_p rotation obstruction and p-chart parity-optimal bank; independent rational strong ten-vertex deletion inclusion ranks all one."
     }
   ],
-  "next_index": 5241,
-  "next_id": "S208",
+  "next_index": 5242,
+  "next_id": "S209",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1119,6 +1127,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5246,
+  "raw_next_index": 5247,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

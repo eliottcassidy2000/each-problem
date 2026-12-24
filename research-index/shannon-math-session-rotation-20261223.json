@@ -1231,10 +1231,18 @@
       "output": "chan-pak/shannon-s221-continuant-pressure-capacity.md",
       "commit": "ef085218d2471af6467dd64d549637b4bde07513",
       "proof": "Bounded 6/5 multiplicative defect yields exact pair count X^(sigma+o(1)) for unique pressure root; certified .635<sigma<.650 from 4913 three-gate blocks, improved scalar upper exponent."
+    },
+    {
+      "index": 5259,
+      "raw_index": 5264,
+      "id": "S222",
+      "output": "tournament-metagraph/shannon-s222-diagonal-growth-matching-spectrum.md",
+      "commit": "c34fc7a32b2df40f66851db0dfb739ef0f9e740d",
+      "proof": "Exact eventual diagonal-strip exponential polynomial, matching+1 dominant base and eventual defect doubling; all-r two-reversed arcs/fans bound; minimal three-defect H19→35 witness fails universal doubling. 284 skeleton checks, 2268 two-arc cases."
     }
   ],
-  "next_index": 5259,
-  "next_id": "S222",
+  "next_index": 5260,
+  "next_id": "S223",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1263,6 +1271,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5264,
+  "raw_next_index": 5265,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

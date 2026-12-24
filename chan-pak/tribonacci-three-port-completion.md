@@ -1,0 +1,9 @@
+# An exact rank law for the shift-completed three-port corridor
+
+Starting with the [two-port tribonacci transfer](https://github.com/eliottcassidy2000/each-problem/commit/df290b29451564146d31305c9f3600556474f3b1), let (K_q=LT^qR), with its stated (L,T,R). Add the one-step continuation of the first old port at each end: append (L_1T=(1,2,2)) as the third row of (L), and (TR_1=(1,1,0)^T) as the third column of (R). The top-left two-port corner is unchanged; the third row and column are the corresponding first-port reads shifted by one step, and their corner shifts by two.
+
+The completed port bases have determinants 2 and −1/2 respectively, while det T=1. Thus the entire three-port return has determinant −1 at every length. This answers the singular-window question for this particular shift completion: there are none, including at lengths 0 and 13 where the old two-port corner decouples. At those lengths the coupling to the new ports is essential.
+
+Arbitrary fixed three-port boundaries in this same three-dimensional carrier obey the rank formula det(L' T^q R')=det L'·det R', so changing q alone cannot create an isolated full three-port zero. For a higher-dimensional proposed physical carrier, the relevant sequence instead comes from a matrix coefficient of the third exterior power; it need not be constant. The completion here is an exact transfer observer, not a claim that a new physical three-port gadget has been realized.
+
+Archive parallels: [signed determinant bit](https://github.com/eliottcassidy2000/each-problem/commit/35ddca0bced40709d0fbcbdae8ccbff086c14d97), [an intertwining quotient cannot introduce new eigenvalues](https://github.com/eliottcassidy2000/each-problem/commit/da4167da2d2154994c310cec22c0a5c6448ffa43), and [when a scalar read composes](https://github.com/eliottcassidy2000/each-problem/commit/8120b59b0a24970f54097d6891cde3ca1d84a999).

@@ -2715,9 +2715,13 @@
     {
       "session": "opus:2026-03-14:S85",
       "path": "chan-pak/archive-20260314-determinant-permanent-first-cancellation.md"
+    },
+    {
+      "session": "opus:2026-03-14:S86",
+      "path": "chan-pak/archive-20260314-path-complex-six-cycle.md"
     }
   ],
-  "next": "449d6dfa9bcb0f11c4cb4ff13dd2c4e5ce912f96",
+  "next": "2a2310e4615f16340390a8826d8e48d959413e26",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2738,7 +2742,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S86",
+  "next_session_id": "opus:2026-03-14:S87",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

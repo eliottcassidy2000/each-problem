@@ -2423,9 +2423,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S106d",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s106d-scc-prime-grading.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S106e",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s106e-two-360-actions.md"
     }
   ],
-  "next": "2f00a40de4ca00cd5fd56fa906716ceb722fb497",
+  "next": "c0473e72d07195e24d63e35acb7f6ca4b9138866",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2446,7 +2450,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S106e",
+  "next_session_id": "kind-pasteur:2026-03-14:S106f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

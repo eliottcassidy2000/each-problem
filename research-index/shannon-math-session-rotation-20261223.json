@@ -1295,10 +1295,18 @@
       "output": "chan-pak/shannon-s227-three-block-scalar-inverse-and-pressure.md",
       "commit": "aafbb2e007ebb923a08c245a6a6972b9ccc3f0f7",
       "proof": "Three-block scalar inverse, sharp cubic logarithmic spectrum and power-law hidden graph multiplicity"
+    },
+    {
+      "index": 5267,
+      "raw_index": 5272,
+      "id": "S228",
+      "output": "chan-pak/shannon-s228-multiroot-scc-valuation-and-arc-differences.md",
+      "commit": "1d1d1d69b567e6d4deaa7c37c136a92e2a452be7",
+      "proof": "Multi-root SCC divisibility, stronger mixed internal-root flip congruences, sharp strong triangle-deletion witnesses"
     }
   ],
-  "next_index": 5267,
-  "next_id": "S228",
+  "next_index": 5268,
+  "next_id": "kind-pasteur:2026-11-09:S18",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1327,6 +1335,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5272,
+  "raw_next_index": 5273,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

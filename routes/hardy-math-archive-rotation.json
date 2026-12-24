@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 39,
+  "next_index": 40,
   "completed": [
     {
       "index": 5227,
@@ -1359,6 +1359,12 @@
       "id": "kind-pasteur:2026-03-06:S18d",
       "commit": "075eb4a1e2280e52449b1de2326454a70402483a",
       "path": "tournaments/hardy-blueself-order-ten-exact-hamilton-ceiling.md"
+    },
+    {
+      "index": 39,
+      "id": "kind-pasteur:2026-03-06:S18e",
+      "commit": "13a20f95646ef0b745809cce1dd061225e84817d",
+      "path": "tournaments/hardy-paley-small-deletion-asymptotic-deficit.md"
     }
   ],
   "initial_manifest": {

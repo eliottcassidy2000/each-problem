@@ -1,0 +1,7 @@
+# S90bb: the tribonacci flat ray is the unique geometric flat triple
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/83abc11ca2776d2b77a125ff28c6454bea624a84). If the three denominators are constrained to (q,q²,q³) with q>1, their reciprocal sum strictly decreases from 3 to zero, so its value one selects a unique q. Multiplying through by q³ gives q³=q²+q+1, the tribonacci root. This is a real denominator interpolation; it is not an integral triangle-group signature.
+
+More generally for positive a_1,…,a_k, the function Σ a_j q^(−j) is strictly decreasing for q>0, with limits ∞ and 0. Its value one therefore selects a unique root q; it lies above 1 iff Σ a_j>1. Increasing any one a_j strictly increases q. Differentiating the identity gives the exact elasticity ∂log(q)/∂log(a_j)=a_j q^(−j)/(Σ_i i a_i q^(−i)). For unit coefficients, the common scaling elasticity is the reciprocal of the mean index with geometric weights. This quantifies how much one named denominator contributes to flatness, unlike treating the three denominators as independent curvature adjustments.
+
+The separate arithmetic echo is exact: 7·21·42=6174, and 2^−1+4^−1+8^−1=7/8. These are identities, not evidence of a common mechanism with the real root.

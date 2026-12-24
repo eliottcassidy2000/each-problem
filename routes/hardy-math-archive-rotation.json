@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 90,
+  "next_index": 91,
   "completed": [
     {
       "index": 5227,
@@ -1665,6 +1665,12 @@
       "id": "kind-pasteur:2026-03-07:S28",
       "commit": "550cf7d160ce4a5faff81c34c9a3d8aed1bce5de",
       "path": "tournaments/hardy-mersenne-blind-coefficient-next-row-recovery.md"
+    },
+    {
+      "index": 90,
+      "id": "kind-pasteur:2026-03-07:S29",
+      "commit": "1c461b53af0ae15e9a9d84ee06cca8391a0046c8",
+      "path": "tournaments/hardy-reduced-pack-smith-factorial-lattice.md"
     }
   ],
   "initial_manifest": {

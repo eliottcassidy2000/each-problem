@@ -910,11 +910,15 @@
     {
       "id": "dated-erdos23_session_synthesis_20261130",
       "commit": "e3d341fb861c5d466ca78fdb2b445964c7788b4d"
+    },
+    {
+      "id": "dated-2026-12-22_all_period_prime_square_filtration",
+      "commit": "5f84f6be2b158748b3819d3ba1aadc3f5a0d2ead"
     }
   ],
-  "next_id": "dated-2026-12-22_all_period_prime_square_filtration",
-  "next_index": 5398,
-  "coverage_note": "220/5413 consecutive unique historical sessions verified; dated Erdős23 synthesis quantitative O(√ε) stability for every valid edgewise 4/5 cut-code graph. Next Dec22 all-period prime-square filtration.",
+  "next_id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
+  "next_index": 5399,
+  "coverage_note": "221/5413 consecutive unique historical sessions verified; generalized prime-square pointwise section to all p^s and all periods using weighted reduction. Next dated all-prime-power section count (check provenance overlap).",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -937,5 +941,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_all_period_prime_square_filtration"
+  "next_source": "sessions/2026-12-22_all_prime_power_pointwise_section_count"
 }

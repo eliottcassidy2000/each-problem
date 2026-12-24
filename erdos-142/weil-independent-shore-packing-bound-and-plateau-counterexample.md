@@ -1,0 +1,9 @@
+# Independent extremizers: overlap and shape distance both matter
+
+Complement to [near-extremal translate packing](https://github.com/eliottcassidy2000/each-problem/commit/49105558808a796d7321e643807fb56a78e8eb20). Let A,B separately 3-AP-free subsets of [0,m), each of cardinality s=r_3(m), U=A ∪ (B+h), t=|A∩(B+h)|, δ=|A\B|, R=r_3(m+h). Then the maximum vertex-disjoint progression count satisfies
+ν(U) >= max(0, ceil((2s−t−R)/3), ceil((2s−R)/4)−δ).
+The first nonzero expression follows by removing a maximal triple packing, leaving an AP-free set of size at most R. All triples are mixed. For the second, apply the proved translate fence to A∪(A+h); at most δ of its disjoint triples can be destroyed when changing shifted A to shifted B, because only δ named vertices may disappear. For h<=floor((m+1)/3), R<=3s/2, so the first branch is ceil((s/2−t)/3) and the second ceil(s/8)−δ (negative branches replaced by zero). Thus for disjoint shores the count is >=ceil(s/6), and for nearly identical unshifted shapes δ=o(s) it is >=(1/8−o(1))s. The remaining region is large t together with substantial original shape difference.
+
+No uniform positive fence for independent maximizers without a condition that excludes complete overlap: m=6, h=1, A={1,2,4,5}, B={0,1,3,4}; both are maximal in [0,6), r_3(6)=4 because a 5-set cannot avoid both disjoint triples {0,1,2} and {3,4,5}. B+1=A, so ν=0. More generally a plateau r(m−h)=r(m) permits independently optimal shores whose union is just one optimum in the shared interval. This does not refute the translate theorem, and it keeps both signed means open. Any incompatible-mark hypothesis must quantify what prevents the overlapping optimum; it is not a consequence of separate extremality.
+
+This uses the earlier exact overlap count and signed half-lift, and the literal named repair budget, not an assumed plateau at all scales.

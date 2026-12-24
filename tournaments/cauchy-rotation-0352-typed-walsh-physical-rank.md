@@ -1,0 +1,23 @@
+# Rotation 352 — exact physical Walsh rank of ALL typed OCF invariants
+
+Source: [Opus March 7 S37](https://github.com/eliottcassidy2000/math/commit/b1084c4fa99b61f0b14006ad5d669bbd6295c47a). The log reports a degree-four rank explosion at n=9, while its actual scripts recover two path-forest types. The exact all-order result resolves this discrepancy without sampled regression: degree 2k of the span of typed packing statistics has dimension equal to a restricted partition number, and all typed packing counts are linearly independent as functions of tournaments.
+
+Let lambda=(a_1,...,a_r) be an unordered partition of k into positive integers, with 2k+r<=n. Let X_lambda(T) count collections of vertex-disjoint odd directed cycles of lengths 2a_i+1. These types are all physically meaningful (the corresponding cycles can be oriented on disjoint vertices). Define W_lambda to be the sum of epsilon_S chi_S over all named forests with nontrivial path lengths 2a_i, epsilon_S the reference traversal sign.
+
+## Diagonal highest Walsh layer
+Every odd l-cycle indicator summed over both directions has degree at most l−1 and only even degrees. Its degree l−1 monomials are exactly paths made by omitting one cycle edge, each with coefficient epsilon 2^(1−l). Thus X_lambda has degree at most 2k. At top degree 2k each cycle must contribute its OWN top-degree path, with vertex-disjoint supports, so the marked forest has exactly lengths 2a_i. Conversely each such named forest uniquely specifies the cycle vertex blocks, and closing endpoints gives precisely the two directed traversal choices per block. Therefore
+[degree 2k] X_lambda = 2^(−2k) W_lambda.
+There is no factorial multiplicity for repeated parts because the packing is an unordered set of cycles and the distinct physical block supports already distinguish them. In particular this is a nonzero coefficient bank.
+
+Different lambda give disjoint monomial supports. More generally any typed packing statistic at degree 2k has Walsh support only on even path forests (rotation 342), and relabeling symmetry forces all coefficients on one isomorphism type to have the same absolute amplitude and the reference traversal sign. Thus its projected space is spanned by exactly the W_lambda with 2k+r<=n; the exhibited top projections show all of them occur.
+
+Consequently the EXACT dimension of degree 2k in the span of all typed packing invariants is
+p_{<=n−2k}(k),
+the number of partitions of k into at most n−2k parts (for k=0 the mean dimension is one). At n=9,k=2 there are just P4 and P2+P2, with signed orbit counts (9)_5/2=7560 and (9)_6/(2²*2!)=7560. Their shared degree sequence can be contaminated by nonpath configurations; those have coefficient zero, not extra dimensions. The claim of >200 dimensions in the archival regression is thus false for this precisely defined span.
+
+## Physical independence, not merely formal type count
+Suppose a nonzero real linear combination of typed counts and the constant vanished on every labelled tournament. Take the greatest k among types with nonzero coefficient. Its degree 2k component is a nonzero linear combination of the W_lambda's with disjoint supports; contradiction. Repeating proves all typed packing count functions, including the empty collection constant, are linearly independent on the Boolean tournament cube. Hence their nonempty centered covariance Gram matrix is positive definite, and the span is precisely the direct sum of the orbit banks above (subtract lower-degree terms inductively).
+
+The dimension sum over k equals the number of partitions of n into odd parts (pad each odd-cycle collection by singleton parts). It is the classical distinct-part partition count A000009(n), not merely the count of formally allowed coordinates that might have collapsed on physical tournaments. This does NOT mean each arbitrary vector of integer coefficient values is physically realizable, nor that any tournament type can be recovered from the entire typed packing polynomial. It proves linear functional independence across the full sample space.
+
+Archive bridges: S35c8 single-cycle top coefficients, S35c arbitrary-fugacity Walsh packing, S33 formal excess rank. Peer Weil's exact signed-curl permutation character likewise separates named orbit types; this result converts the historical formal odd-partition dimension into a physical rank theorem without interpolation error. The source's p1→1 GS clarification is consistent with the earlier typed principal transform: in the actual U_T formula the 2 factors are already included, so reducing to H is p_i→1, not multiplying those factors again. No new major conjecture proof claimed.

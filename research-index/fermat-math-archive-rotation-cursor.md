@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **194/7425**. Next expanded **6130**, base 1428 moore_chanpak_counts_20261124. Wrap at 7424→0 until 5936.
+Completed **195/7425**. Next expanded **6131**, base 1429 moore_chanpak_fixed_prime_rays_20261124. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -220,3 +220,4 @@ Completed **194/7425**. Next expanded **6130**, base 1428 moore_chanpak_counts_2
 | 6127 | 1425 | moore57_nonlinear_tournament_pencils_20261124 | [All-regular projective-spread model excluded](https://github.com/eliottcassidy2000/each-problem/commit/3595ad61ca77c58f06f08daa31a8a06b4a0a0844) |
 | 6128 | 1426 | moore57_switching_flags_20261124 | [Exact two-hit flag threshold](https://github.com/eliottcassidy2000/each-problem/commit/a1e3b03497ceada5f09a659221c91140ecc8860e) |
 | 6129 | 1427 | moore57_tournament_observers_20261124 | [Eight-row affine-plane alias classification](https://github.com/eliottcassidy2000/each-problem/commit/0deaa9f6ad20e99261766bc3445b8c262c7a241a) |
+| 6130 | 1428 | moore_chanpak_counts_20261124 | [Low-weight matching boards and defect tariff](https://github.com/eliottcassidy2000/each-problem/commit/58c9b8e03a3921d1f30a17ac84d29c6a4521456e) |

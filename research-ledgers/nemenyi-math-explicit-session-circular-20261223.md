@@ -736,4 +736,9 @@ Rebuilt the 5,432-record canonical merger from the exact pinned Riemann, Weil, E
 - 5224: opus:2026-11-05:S81 — 15fcf38e15836b9bcb7b661e0f108e28ec0ae943
 - 5351: kind-pasteur:2026-11-13:s27s2 — agents/broadcast/MSG-3362-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s27s2.md
 
-Current next index **5051 = kind-pasteur:2026-10-25:S4**, completed **353/5432**, with 18 interleaved records to recover before advancing 5401=dated-erdos23_session_synthesis_20261130.
+| 354 | 5051 | kind-pasteur:2026-10-25:S4 | [Optimal partial odd-sheet alignment](../collatz/nemenyi-recovery-kps-s4-optimal-partial-sheet-alternation.md) — 0b9353a21407e50a0494cf059134713dd48f78d5 |
+| 355 | 5052 | opus:2026-10-25:S56 | [Polynomial macro accelerator](../busy-beaver/nemenyi-recovery-opus-s56-polynomial-macro-accelerator.md) — 7e50f550cf2c4eb43769c913e458f89c0fa5ae7b |
+
+Concurrent additional result (not archive credit): [Mixed-apex quadratic named endpoint-load difference](../tournament-metagraph/nemenyi-mixed-apex-quadratic-port-avoidance-load.md) — 66b14e320ff906f5356bee1b56f5e5248dd5b4f8.
+
+Current next missing index **5161 = dated-orbit_spectrum_session_20261103**, completed **355/5432**, with 16 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

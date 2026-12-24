@@ -1,0 +1,31 @@
+# The observer-lattice entropy survives scores, all skew moments and growing decks
+Archive pass 226: [KP Nov13 S30](https://github.com/eliottcassidy2000/math/commit/6596bf18f0b6c6995cff2697d6bdf9d57773ba79), THM-5155. The finite separations in the archive are compatible with a sharp large-order ambiguity theorem. Merge [pass 225](https://github.com/eliottcassidy2000/each-problem/commit/2778eca14db021a4c148eaa47686872f07e11ae7).
+
+## 1. Exact two-register skew transfer for every ordinal join
+For a tournament C write S=A−A^t, d_C(x)=det(xI−S), g_C(x)=1^t adj(xI−S)1. These two polynomials may be packaged as d+u g with u²=1. For ANY ordinal sum of components (not necessarily strong), the transfer law is
+(d_T,g_T)=(d_1d_2+g_1g_2, d_1g_2+g_1d_2).
+Equivalently det(xI−S_T+z J)= E+z O, where E (O) sum over even (odd) subsets of components, multiplying g on the subset and d off it. Thus the entire characteristic polynomial and all main angles/coronal moments are invariant under arbitrary reordering and independent converse, even WITHOUT singleton guards.
+
+Proof: over Q(x) block diagonal D=diag(xI−S_i) is invertible; U contains the all-one column in each block. xI−S_T+zJ=D+U(B+zJ_s)U^t, where B has −1 above, +1 below diagonal. Matrix determinant lemma gives prod d_i det(I+(B+zJ_s)diag(g_i/d_i)). Expand determinant by selected principal columns. For each ordered subset of t components B restricts to the same transitive skew matrix B_t. For even t its Pfaffian equals ±1 by expansion along the first row (alternating sum of odd length), hence det=1 and a rank-one symmetric perturbation has zero linear coefficient by skew inverse. For odd t, rank t−1 because every even principal minor equals 1; kernel is alternating vector a=(1,−1,...,1), adjugate aa^t by its diagonal cofactors. Therefore det(B_t+zJ_t)=z (sum a)^2=z. This proves the transfer at generic x, hence polynomially at all x, including singular evaluations. Converse transposes xI−S, preserving both d and g. The two lanes also satisfy d_T±g_T=prod_i(d_i±g_i). No positivity claim for arithmetic shtukas.
+
+## 2. The extended observer still loses sharp entropy
+Let L=log2 n and k=floor(sqrt(log2 L)) for n sufficiently large. There exist exp2((1+o(1)) n sqrt(L/2)) distinct merged n-tournaments sharing simultaneously:
+- the complete sorted score sequence;
+- the entire arc-usage multiset with zero weights, and Q;
+- d_T, g_T (all skew spectral moments and the all-ones response);
+- every induced subtournament count of order at most k, including cyclic versus transitive signatures.
+
+Choose common core size m=ceil(sqrt(2L)+10(log2 L)^3). There are >=(1−o(1))2^binom(m,2)/(2m!) merged strong classes by the directed-cut bound in pass225. Choose one orientation for each. Score profiles have <=binom(2m−1,m) possibilities (weakly increasing lists drawn from m values), at most 2^{2m}. For induced unlabeled decks through k, each count lies in [0,m^l] for l<=k and there are <=2^binom(l,2) types. Consequently the log2 number of joint score/deck signatures is at most 2m+sum_{l<=k}2^binom(l,2)log2(1+m^l) = O(m (log m)^2); here 2^(k²/2) <= sqrt L <= m. The prescribed slack in m makes the largest identical-profile bank contain >=n merged classes, since binom(m,2)−log2(2m!)−O(m(log m)^2) > L. (As n→∞ the log-cube slack is o(sqrt L).)
+
+Take s=floor((n−1)/(m+1)) of these DISTINCT strong cores. Fix singleton positions (one between and at ends, plus leftover at end), and permute the cores. Each score subsequence is shifted by number of later vertices, which is independent of which core sits there and every core has the same intrinsic score list. For induced decks, split a selected subset by which positions in the ordinal sum it meets. Within each core position the number of choices yielding each induced class of size l≤k is fixed; across positions all arcs point forward. Summing the product over local type tuples gives the identical full deck. Part 1 gives d,g; pass225 gives usage and Q. Ordered SCCs distinguish all permutations before converse and at least s!/2 after converse. Stirling gives the claimed exponent, and the prior upper bound for the buffered permutation mechanism still applies. This proves sharp entropy within that mechanism, not arbitrary fibers. For every fixed k the same argument holds immediately.
+
+## Controls
+300 independent random ordinal lists (2–6 blocks, sizes 1–6) tested via exact modular determinant over F1009. Compared literal det(xI−S+zJ), the two-register product and reversed independently conversed blocks; x,z sampled including zero so singular block evaluations were retained. All agree. Proof is polynomial over Z, not inferred from the modular checks.
+
+## Three prior routes
+- [opus:2026-05-22:S2](https://github.com/eliottcassidy2000/math/commit/24e6cc78b3f39d89296d152ad5e72d9a9228b806): disjoint cycle-portal structure in TRRT. The deck counts transfer by ordered subset decomposition; the full disjoint cycle polynomial also factors across SCCs, unlike named portal arrangement. No real-rootedness implication.
+- [mac-mini:2026-06-29:S19](https://github.com/eliottcassidy2000/math/commit/34f52b19c823a784420e3fb0afc058fdce4de650): signed cycle index metagraph moments are a distinct spectrum; here literal skew spectrum plus main-angle response is exactly two-lane commutative algebra. This identifies the additional register needed before comparing spectra of different objects.
+- [opus:2026-07-11:S256](https://github.com/eliottcassidy2000/math/commit/6e943d4fb3ddd754e790458859893fd31e011085): LRC beta-balance's noncommon denominator warning. Our transfer is first proved as rational identity with actual common variable, then extended polynomially across zeros; independently normalized values without a shared seam would not suffice.
+- Euclid S6018's exact noisy Ogg bank separates effective labels but not hidden paired labels without a sidecar. Our sidecar restoring order requires at least (1+o(1))n sqrt(log2 n/2) bits even with all the listed noiseless observers. This is a counting lower bound on arbitrary distinguishing sidecars, not a claim of attainable individual arc queries.
+
+Chan–Pak, BSD, general strong observer reconstruction remain open.

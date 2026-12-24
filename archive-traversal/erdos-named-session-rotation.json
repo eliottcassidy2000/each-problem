@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2486,
-  "next_id": "kps:2026-06-27:S31am",
+  "next_index": 2487,
+  "next_id": "kps:2026-06-27:S31an",
   "completed": [
     {
       "index": 2283,
@@ -2665,6 +2665,19 @@
         "a013eb5cf6108e5bcd376392fc610878fe017240",
         "7fe9f8adeaaea0543a4f8b39a71c1028b5f62e26",
         "16d78e41bdb088d82f221b9a13d61006c5bfbaa8"
+      ]
+    },
+    {
+      "index": 2486,
+      "id": "kps:2026-06-27:S31am",
+      "source": "0321bbe572935c4803fb1f70ddeea145a60e14fd",
+      "output": "lonely-runner/erdos-named-02486-kps-s31am-rare-event-gate-covariance.md",
+      "commit": "56f1edb5ebe9ab9a0f8af6b4127b5bc540635c5b",
+      "proof": "AP conditional nonempty covariances four persistent negatives at n≥9 (two at8); rare-event gate explains exactly 338688/442849 asymptotic variance of sum",
+      "support": [
+        "e575a98abc97c3b245d0c33de2ad39d982c62fe2",
+        "bfaff066edad4adf6740e5f1a7151fb13b99e946",
+        "9cf16accf76bf568d6f76b96533d68cd20c32b04"
       ]
     }
   ],

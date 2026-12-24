@@ -340,3 +340,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 138 · final-index3845 (backfill) · Codex July16 S18 · [joint determinant lift and composite probe graph](https://github.com/eliottcassidy2000/each-problem/commit/9c8845a8c3a43e61d9be2682b4583bb467f25469) · exact integer wedge compatibility+strict intervals, weight=min right-left; pair marginal and modular triangle false joint witness A=(1,3,4),q7; probe graph sufficient iff each prime support connected/dominating, stars optimal with unit, full K_m forced by singleton shores. 345 actual tuple/5092 states and533 modular kernels. Next final-index3847 Codex July16 S20.
+
+
+- Pass 139 · final-index3847 (backfill) · Codex July16 S20 · [sharp owner-sheet phase period](https://github.com/eliottcassidy2000/each-problem/commit/cfe5bc9b1018d02eed5354fb98303ea0d4147320) · exact outside-blocker antichain, full histogram by generalized CRT, minimal period gcd(Q,L), uniform iff coprime, extrema at unit/zero, histogram identifies gcd(t,7g). 23700 exact period and3900 formula controls,366956 phase entries. Unsigned marginal, not signed wall closure. Next final-index3849 Codex July16 S22.

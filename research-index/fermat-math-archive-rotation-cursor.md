@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **149/7425**. Next expanded **6085**, base 1383 chanpak_perfect_spoke_inverse_20261122. Wrap at 7424→0 until 5936.
+Completed **150/7425**. Next expanded **6086**, base 1384 chanpak_perfect_wieferich_seams_20261122. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -175,3 +175,4 @@ Completed **149/7425**. Next expanded **6085**, base 1383 chanpak_perfect_spoke_
 | 6082 | 1380 | chanpak_mirimanoff_unit_lifts_20261122 | [Physical unit seam forces equal clocks](https://github.com/eliottcassidy2000/each-problem/commit/4a58be32aeb5b13da22f24e692ec7cae69f02c62) |
 | 6083 | 1381 | chanpak_mod24_moonshine_ports_20261122 | [Joint quadratic marked seam Smith lattice](https://github.com/eliottcassidy2000/each-problem/commit/0cf5f27ac61fed43da2a058f1e26f96476e0c430) |
 | 6084 | 1382 | chanpak_odd_square_spines_20261122 | [Arbitrary punctured-word polar rank](https://github.com/eliottcassidy2000/each-problem/commit/9c917b00c09073897cba7ff3fef8c4946270c154) |
+| 6085 | 1383 | chanpak_perfect_spoke_inverse_20261122 | [Dyadic spoke odd-factor ownership](https://github.com/eliottcassidy2000/each-problem/commit/68ea2356c619a1807f870f59f21d198e904cb28f) |

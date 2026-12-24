@@ -1,0 +1,28 @@
+# The integral doubling norm: Paley(7) is acyclic, and every odd cyclic torsion order occurs
+
+Companion to [S56's characteristic-two contraction](archive-mar09-opus-s56-paley-seven-all-degree.md). This is ordinary regular GLMY homology (nonconsecutive revisits are admitted). Compare [Tang and Yau's step-word methods and doubling strings](https://arxiv.org/html/2602.04140v2#S6.SS2); the calculation below keeps the finite integral translation ring.
+
+**Theorem.** Let N>1 divide 2^ℓ−1. Put s_i=2^i mod N for 0≤i<ℓ, and suppose these steps are distinct and every unordered sum of two distinct steps is distinct and outside S∪{0}. For their cyclic Cayley digraph put K=(2^ℓ−1)/N. For any commutative coefficient ring A with unit, the homology is A in degree 0, A/KA in each positive odd degree, and ker(K:A→A) in each positive even degree. In particular its integral positive homology is Z/K in odd degrees and zero in even degrees. Paley(7) is the case ℓ=3, K=1, so no odd torsion survives and every coefficient ring gives reduced vanishing.
+
+## Proof keeping the start label
+
+The signed multiset basis of S56 is integral under the same two-lift argument: each forbidden merge yields exactly the relation from swapping its two distinct steps. The signs are the inversion signs of the distinct permutations. In the dual, let R=A[t]/(t^N−1); advancement by s is multiplication by t^s in the coordinate convention. Write each step multiplicity as twice an integer plus a bit. The dual module is R[y_0,…,y_(ℓ−1)] tensored with the exterior basis of e_i; degrees are 2 and 1. If E_i is wedge by e_i and I_i contraction, the differential is
+
+    D = Σ (t^(s_i)−1) E_i + Σ ((t^(s_i)+1)y_i − y_(i−1)) I_i.
+
+Indices in the contraction term are cyclic. To see the signs, when endpoint deletion removes an i from a multiplicity m in the input, the initial and terminal signs relative to the shorter sorted word give t^(s_i)+(-1)^m, multiplied by the exterior sign from indices below i. The two cases m odd and m even respectively furnish E_i and y_i I_i. To read a middle face on a sorted shorter word, replace one of its i letters by two predecessor letters. The inversion parity from moving the two identical letters is even; alternating deletion positions among the i letters cancel at even shorter multiplicity and leave minus the exterior contraction sign at odd shorter multiplicity. The last term follows. Direct comparison with literal permuted boundaries agrees in all 119 Paley multiset columns in degrees 1–7, with all shift labels retained.
+
+Write q_i=1+t^(s_i), b_i=q_i y_i−y_(i−1). Replace e_0 by f_0=e_0+Σ_(i≥1)(∏_(j<i)q_j)e_i, keeping f_i=e_i for i≥1. The wedge vector becomes (t−1)f_0 by t^(s_i)−1=(t−1)∏_(j<i)q_j. The contraction coefficients in the new basis are b_i for i≥1, and by telescoping (∏q_i−1)y_(ℓ−1) on f_0. The binary product ∏q_i−1 is Σ_(j=1)^(2^ℓ−1)t^j=K·Norm in R, with Norm=Σ_(j=0)^(N−1)t^j. Use b_1,…,b_(ℓ−1) and z=y_(ℓ−1) as polynomial coordinates: recover every y_i by backwards recursion, with no inversions. Each of the ℓ−1 separated Koszul pairs contracts onto constants by sending b_i^j for j>0 to b_i^(j−1)f_i. The remaining cochain complex is R in each degree with alternating maps t−1, K·Norm. The explicit homotopy equivalence dualizes degreewise, since the modules are finite free over A in each degree. The corresponding chain maps are t⁻¹−1 and K·Norm.
+
+The image of t⁻¹−1 is the augmentation ideal and its kernel is A·Norm, by comparing adjacent coefficients. Multiplication by K·Norm sends r to K·aug(r)·Norm. This proves the asserted groups, even when K is a zero divisor. In particular for primes dividing K the odd *and* positive even groups over the prime field are one-dimensional, though over Z the even groups vanish. The integral change of basis avoids any division by N, so there is no missing characteristic-N sector.
+
+## Literal and arbitrary torsion
+
+* N=85, ℓ=8: S=(1,2,4,8,16,32,64,43) gives Z/3 in every positive odd degree.
+* N=73, ℓ=9: S=(1,2,4,8,16,32,64,55,37) gives Z/7 in every positive odd degree.
+
+These are digraphs, **not tournaments**. They do not contradict the [free integral tournament H₁ theorem](https://github.com/eliottcassidy2000/each-problem/commit/81ee589ce2a1c0d4537686c0cb94cbd0fcbe1656).
+
+For any odd K>1, take d=ord_K(2), ℓ=5d, and N=(2^ℓ−1)/K. Distinct ℓ-bit integers of Hamming weight ≤2 cannot be congruent mod N. Otherwise their positive difference is cN for 0<c<K (the difference is strictly below 2^ℓ−1). Its ℓ-bit word repeats the same d-bit block five times, namely the block representing c(2^d−1)/K, which contains both a zero and a one. The repetition has at least five runs of ones: choose the same cyclic 0→1 transition in each copy, counting the initial run if the transition crosses the word endpoint. But the difference of two such integers has at most four runs: start with zero, add the at most two positive terms, then subtract the at most two negative terms, keeping all intermediate values nonnegative. Each carry or borrow flips one contiguous run of equal bits and its adjacent opposite bit (or flips one bit alone), increasing the number of one-runs by at most one. Contradiction. Binary uniqueness directly gives the K=1 examples N=2^ℓ−1 for ℓ≥3.
+
+Archive connections: the signed S40 multiset chart gives the letters; S44 explains why the forbidden lifts must be paired before passing to a smaller matrix; S53 shows that an acyclic Paley parent can still have a nonzero deletion-relative class. The finite binary carry argument now prices the integral obstruction exactly, rather than treating it as a failure of a character decomposition.

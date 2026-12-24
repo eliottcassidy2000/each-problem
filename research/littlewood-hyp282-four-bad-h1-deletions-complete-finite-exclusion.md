@@ -83,3 +83,22 @@ The all-order HYP-282 upper bound now follows from an explicit finite obstructio
 * Ramanujan's [eleven-site marked reduction](https://github.com/eliottcassidy2000/math/blob/c3ae962a21b44823e1e817b12128b8a7f2a28a61/research/ramanujan-tournament-four-bad-deletions-eleven-site-obstruction-reduction.md) is the exact prior reduction this calculation closes. The conclusion uses Hardy's [H1 classification](https://github.com/eliottcassidy2000/math/blob/10f14831b966aacfe46248fcd66e9e2772cd2bb9/research/hardy-crypto-note-039-transitive-face-h1-classification.md).
 
 Next: can these ten finite contradictions be shortened into a purely combinatorial human proof, and can the marked relative Ω3 graph distinguish a nonzero kernel of δ even on the many good H1-deletion cards? No full H2 conjecture claim.
+
+## Independent alternate witness anchor and unquotiented replay
+
+Choose d (site 4) instead of the remaining F-site as the anchor of each witness for v∈F. It is present in every such child, so the same completeness argument applies. Also remove the symmetry reduction on the two newly introduced vertices (enumerate both label orders). The alternate survivor counts and attempts are:
+
+|c–x bit|omitted|surviving states|attempts|
+|---:|---:|---|---:|
+|0|0|1,7,0|22618|
+|0|1|1,22,0|55364|
+|0|2|1,22,0|55364|
+|0|3|1,44,44,0|784239|
+|0|4|1,50,0,0|199025|
+|1|0|1,14,0|46647|
+|1|1|1,0,0|807|
+|1|2|1,0,0|807|
+|1|3|1,7,252,0|3568018|
+|1|4|1,0,0,0|1209|
+
+Total 4734098 additional attempts; all ten trees empty at terminal depth with no cap. To reproduce the alternate run, replace `a=F.find(x=>x!==v)` by `a=4`, and remove `if((p&((1<<n)-1))<m)continue;` from the preceding code. This rechecks the conclusion with a genuinely different choice of required live triangles and without relying on the new-pair relabeling optimization.

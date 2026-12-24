@@ -1,0 +1,9 @@
+# Fibonacci reversal strands separate integrally except for an index-two seam
+
+Source: [March 14 S86](https://github.com/eliottcassidy2000/math/commit/3612d9a5f86e055287509f89760611480fceb34e). The signed Fibonacci continuation is F_(-n)=(−1)^(n+1)F_n, hence even indices are anti-palindromic about zero and odd indices palindromic (the archive labels were reversed). More informative than this sign correction is the exact integral decomposition of the stride-two recurrence.
+
+Define L={integer sequences (a_k) satisfying a_(k+2)=3a_(k+1)−a_k for every integer k}; initial (a_0,a_1) identifies it with Z². Reflection a_k→a_(-k) acts on initial coordinates as (x,y)→(x,3x−y). The + generator is (2,3), the − generator is (0,1). Their span has index two, with quotient read by x mod 2. The projections (a±Ra)/2 are both integral precisely when x is even. In particular the even-index Fibonacci strand (0,1) is primitive on the minus line; the companion plus line does not give an integral direct sum on all states.
+
+A different center really changes the seam. Reflect k→1−k, represented by (x,y)→(y,x); its eigengenerators are (1,1),(1,−1), with index two quotient x+y mod 2. The odd-index Fibonacci strand needs the centered reflection k→−1−k, which sends (x,y)→(3x−y,8x−3y). Here its initial data (1,2) is primitive on the plus line and (1,4) is primitive on the minus line. The sum again has index two. Thus naming a center can move which integral binary read is missing even though the rational parity split looks identical. These matrices are direct consequences of the recurrence; no eigenvalue approximation is needed.
+
+Roots S76 fixed vs paired reads, S78 reversing involutions, S85 carry-state memory. This is a module-level counterpart of Shannon S284's internal degree debt: existence of a clean decomposition over a coarser setting does not pay for its integral seam.

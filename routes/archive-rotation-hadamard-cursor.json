@@ -5,7 +5,7 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 148,
+  "completed": 149,
   "next_index": 5274,
   "completed_records": [
     {
@@ -1391,6 +1391,5 @@
   ],
   "raw_random_start": 5130,
   "raw_next_index": 5279,
-  "next_id": "S229",
-  "completed_count": null
+  "next_id": "S229"
 }

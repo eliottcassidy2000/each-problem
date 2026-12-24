@@ -1,0 +1,7 @@
+# An explicit first-order golden split at Hamilton count 23
+
+Source: [S71t](https://github.com/eliottcassidy2000/math/commit/9e28ca545304f34b4e703047d3c140bf559a3dce). At order at most five the golden read cannot refine H, because the packing polynomial has degree at most one. The following is an actual pair at order six. Number vertices 0 through 5; an outgoing-neighbor set is represented by its binary mask.
+
+Use boards [48,1,3,7,14,30] and [34,8,3,5,15,30]. Their terminal Hamilton counts by last vertex are obtained by the simple subset recurrence d(S,j)=Σ_(i→j)d(S−j,i), d({i},i)=1. Both sum to 23. Counting complementary cyclic triples gives respectively zero and one pair. Since 23=1+2a_1+4a_2, their polynomials are P=1+11u and Q=1+9u+u². The golden reads differ by φ−1 after subtraction in the order P−Q: 2φ−φ²=φ−1. The signed golden norms of the two values are 1+11−121=−109 and 4+20−100=−76 respectively. Thus even the norm distinguishes this actual collision, not merely the direction in the golden plane.
+
+At any order through eight every difference at fixed H is an integer multiple of u(u−2), so the golden phase distinguishes all distinct packing polynomials at fixed H. More generally the signed norm at fixed H for such a quadratic is strictly increasing as a_2 increases in the feasible interval 0≤a_2≤(H−1)/4: write g=(H−1)/2, then P(φ)=(1+a_2)+(g−a_2)φ; the norm is 1+g−g²+(1+3g)a_2−a_2². Its successive difference is 3g−2a_2>0 for all adjacent feasible values. No assertion about separating tournaments with identical full polynomials.

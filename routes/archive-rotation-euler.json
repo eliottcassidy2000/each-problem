@@ -1767,9 +1767,13 @@
     {
       "session": "opus:2026-03-07:S40",
       "path": "chan-pak/archive-mar07-opus-s40-ten-cycle-component-budget.md"
+    },
+    {
+      "session": "opus:2026-03-07:S41",
+      "path": "chan-pak/archive-mar07-opus-s41-exact-cycle-rich-minimum.md"
     }
   ],
-  "next": "1cbd7b0731f3598615830442c1876c9d50195928",
+  "next": "bf3f4dfc645d0aa54962cfed21b3d39f43ac08e9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1790,7 +1794,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S41",
+  "next_session_id": "opus:2026-03-07:S42",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

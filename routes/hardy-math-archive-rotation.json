@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5396,
+  "next_index": 5397,
   "completed": [
     {
       "index": 5227,
@@ -1023,6 +1023,12 @@
       "id": "S337",
       "commit": "bfdd4def86e8c27086b97997672fa6c7b1a227c0",
       "path": "chan-pak/hardy-archive-S337-terrace-hamilton-mass-and-parity.md"
+    },
+    {
+      "index": 5396,
+      "id": "S338",
+      "commit": "7f9bee7f909eb74cb1c0d43cfe4fb9e4f2a0ea73",
+      "path": "chan-pak/hardy-archive-S338-prime-terrace-power-saving.md"
     }
   ],
   "initial_manifest": {

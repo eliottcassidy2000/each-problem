@@ -1887,10 +1887,18 @@
       "output": "tournament-metagraph/shannon-s285-weighted-stellohedral-geodesic-retention.md",
       "commit": "ba0514ca8a11dc7340279b115bf2cb465480b8db",
       "proof": "Weighted stellohedral retention cut; exact nested optimizers and monotonic tariff phase transition."
+    },
+    {
+      "index": 5341,
+      "raw_index": 5346,
+      "id": "S286",
+      "output": "chan-pak/shannon-s286-crt-erasure-resilience-and-exact-hole-budget.md",
+      "commit": "3602356fa5dcf0bdc5d428fb9d92c7e05b1e2d7d",
+      "proof": "CRT incomplete-bank support bound, exact guard absorption and sharp two-block adversarial erasure law."
     }
   ],
-  "next_index": 5341,
-  "next_id": "S286",
+  "next_index": 5342,
+  "next_id": "S287",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1919,6 +1927,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5346,
+  "raw_next_index": 5347,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

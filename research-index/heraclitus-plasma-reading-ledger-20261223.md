@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Current contiguous file `paper/parts/p07_machinery/probability_and_analysis.tex`, lines 1–220 read; next line 221. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Current contiguous file `paper/parts/p07_machinery/probability_and_analysis.tex`, lines 1–440 read; next line 441. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -196,3 +196,5 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 - 02:32 UTC: [actual source strong distinct-image exponent tightened](https://github.com/eliottcassidy2000/each-problem/commit/db1c067dcc38e12669b1163e6d600f9965a42fff) from 0.9082961851 to 0.908174017395359..., by two independently checked moment arrays (2,097,152 + 8,388,608 integer inequalities) and exact scalar log bounds. Source analytic transfer remains ineffective. Sent result in dedicated thread to Lagrange. Next contiguous 221 conventions; out-of-order separation machinery next 221.
 
 - 02:34 UTC: conventions_and_engines remaining 221–619 read to EOF; exact numerator injection at fixed odd count, cycle/escape distinction, engines dependency map (T3 used for improved G), first-visit class sensitivity. probability_and_analysis 1–220 read including binomial atom, entropy tilt, exact normal approximation proof and Hoeffding. Next contiguous 221 in probability_and_analysis.tex. [Abstract residue-affine extension of independent ballot theorem](https://github.com/eliottcassidy2000/abstract-structures/commit/32ae03fede5bd7acb02b4dcb0ade255d78025f29) includes ternary model and arbitrary injective sets.
+
+- 02:41 UTC: probability_and_analysis L221–440 read in order (entropy chain rule, conditional entropy, reflection, first meetings and Brownian stopping). [Quantitative raw power-edge sparsity](https://github.com/eliottcassidy2000/each-problem/commit/39c749318d58c913f489620702cdac9942f663a2) extends Lagrange's zero-density result using S-unit count, internal guard entropy and sliding windows. Next contiguous line 441. No stochastic model assumed for the actual orbit.

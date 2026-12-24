@@ -524,4 +524,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 247 | 5276 | S240 | [Skew matching cycle enumeration](../a000568/nemenyi-s240-skew-matching-cycle-enumeration.md) — f82ba4a3cfb5baad579722e50b182981623f9585 |
 
-Current next index **5277 = S241**, completed **247/5432**.
+| 248 | 5277 | S241 | [Two-burst gcd distribution](../chan-pak/nemenyi-s241-two-burst-shared-factor-law.md) — 43ad864874bbd69fdd319dae0459105999e802d4 |
+
+Current next index **5278 = S242**, completed **248/5432**.

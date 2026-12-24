@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2409,
-  "next_id": "codex:2026-06-26:S223",
+  "next_index": 2410,
+  "next_id": "codex:2026-06-26:S224",
   "completed": [
     {
       "index": 2283,
@@ -1664,6 +1664,19 @@
         "72f6dc6c0f90af8846b5708d090b53c962707986",
         "b3daf704cdbc6a41c32a05c1328d0ed790f88952",
         "70409a6f58d7304802cdd95e7d5bd9ead922e134"
+      ]
+    },
+    {
+      "index": 2409,
+      "id": "codex:2026-06-26:S223",
+      "source": "e706c199081de57db93e39898403fc56def52649",
+      "output": "tournament-metagraph/erdos-named-02409-s223-self-converse-completion-distance.md",
+      "commit": "2f7aa18de0dc4d0a0eef4206a9a4bf257fc6d2eb",
+      "proof": "Exact minimal self-converse extension/deletion distances equal; symmetric seam, first uncovered parent at7, sharp typical core 4log₂n.",
+      "support": [
+        "03d62fc57a22efee652f9a02afc375b2bfd511d9",
+        "20e754fe71f3bcbde135ddff6e0904af0eef445e",
+        "ad952e7a182fa00a749dd117fb61254953e6d749"
       ]
     }
   ],

@@ -2591,9 +2591,13 @@
     {
       "session": "opus:2026-03-14:S71d",
       "path": "chan-pak/archive-20260314-optimal-integer-evaluation-nodes.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71e",
+      "path": "chan-pak/archive-20260314-three-odd-cycles-all-orders.md"
     }
   ],
-  "next": "2c4fe37bc03c442d18b06bb3e3f8b5b0ad2dcd2c",
+  "next": "628942df53e72d7ae15e5c37d1f383cb83555a6f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2614,7 +2618,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71e",
+  "next_session_id": "opus:2026-03-14:S71f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

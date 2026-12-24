@@ -746,11 +746,15 @@
     {
       "id": "S295",
       "commit": "77a1fa150a42d81b647c9f451a862a0e038abde3"
+    },
+    {
+      "id": "S296",
+      "commit": "bb344a3b7402f39cee8235d429469952ac8cac82"
     }
   ],
-  "next_id": "S296",
-  "next_index": 5357,
-  "coverage_note": "179/5413 consecutive unique historical sessions verified, source read-only; S295 every odd-prime context state has strong one-apex realization. Next S296.",
+  "next_id": "S297",
+  "next_index": 5358,
+  "coverage_note": "180/5413 consecutive unique historical sessions verified, source read-only; S296 exact internal deletion card distances and minimal noisy read banks. Next S297.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -773,5 +777,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session296_multicore_metagraph_20261113"
+  "next_source": "05-knowledge/results/session297_parity_cutoff_20261113"
 }

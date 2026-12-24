@@ -20,7 +20,7 @@ The tangent identity sign is irrelevant under absolute value; the formal cotange
 
 Examples r=1,...,12, v₂(ΔH):
 1,1,1,2,1,5,1,5,1,9,1,10.
-The all-odd branch gives literal unit normalized full contrast; even r incurs an increasing dyadic tariff. This is a precise obstruction to trying to use the very same marked family as a universal unit matching compiler; cancellation of lower Walsh terms is not enough.
+The odd-r branch gives a dyadic unit (odd normalized full contrast, not necessarily ±1 over Z); even r incurs an increasing dyadic tariff. This is a precise obstruction to trying to use the very same marked family as a universal unit matching compiler; cancellation of lower Walsh terms is not enough.
 
 ## Three archive roots
 - The old 3- and 4-switch Pollock insertion requires actual P_M(2) for its gap: here full matching response linear in color, unlike arbitrary one-port host.

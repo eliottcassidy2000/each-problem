@@ -2611,9 +2611,13 @@
     {
       "session": "opus:2026-03-14:S71i",
       "path": "chan-pak/archive-20260314-jacobsthal-prime-power-ladder.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71j",
+      "path": "chan-pak/archive-20260314-weighted-strand-root-exact-tail.md"
     }
   ],
-  "next": "213abb58b3d710bbc6766e0fc6f3518c33cc74aa",
+  "next": "425f8b93047163c577a87901b8c85bcd5e050ada",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2634,7 +2638,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71j",
+  "next_session_id": "opus:2026-03-14:S71k",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

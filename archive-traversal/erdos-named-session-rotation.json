@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2388,
-  "next_id": "codex:2026-06-26:S202",
+  "next_index": 2389,
+  "next_id": "codex:2026-06-26:S203",
   "completed": [
     {
       "index": 2283,
@@ -1391,6 +1391,19 @@
         "6208b0ac50fc7764d55503a2d209c568a5503baa",
         "e3d1d1dd782d1c2c60dc90ac9a68f4eea109f162",
         "99b73b76a5a2e11dbaf3567af4839e8d059c28f1"
+      ]
+    },
+    {
+      "index": 2388,
+      "id": "codex:2026-06-26:S202",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46247",
+      "output": "lonely-runner/erdos-named-02388-s202-hidden-coordinate-budget.md",
+      "commit": "63958912218d88da0364da0961636783a1c56367",
+      "proof": "Full primitive deck needs exactly ten adaptive reads at N14 vs seven for first hole/existence; lower boundary toggles, upper dyadic chain search. Physical q2/q3 prevent distance two; nine encoding bits.",
+      "support": [
+        "2ec872f4fe5498d8c8dfc3a1004e99fb267b3e68",
+        "80711bc31d5ec6a31b479460ba6e28f0149ec388",
+        "e77b1f0b8fbee6376201cf38ab6b30f55698a31d"
       ]
     }
   ],

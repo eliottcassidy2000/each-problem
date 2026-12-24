@@ -1,0 +1,33 @@
+# Rotation 344 — the seventh comb has a finite physical cutoff after all
+Source [Opus S380, THM-1155](https://github.com/eliottcassidy2000/math/commit/4c860c01c13e7e9149c55066dcc7ce158eae2ce5) gave the general density bound for k combs. It degenerates at k=7, because seven times the individual danger density equals one. This is a ceiling of that inequality, not of the finite-search strategy.
+
+**Theorem (effective local seven-comb cutoff).** Fix a positive-length interval I⊂[0,1] with rational endpoints, L=|I|. There exist effectively computable R(I) and η(I)>0 such that for every seven positive integer speeds v_i≥R(I), the portion of I with all ||v_i t||≥1/14 has measure ≥η(I). Distinctness is not required. In particular seven new combs can cover a fixed nonempty residual interval only if the smallest speed is bounded. No numerical value of the very large R is claimed, and this is not LRC(14).
+
+## Step 1. Short pair resonances are necessary near a complete cover
+Let f(t)=1[||t||<1/14] and P_H be its real Fourier partial sum through H. Mean f̂(0)=1/7; |f̂(k)|≤1/(π|k|), so ||f−P_H||_2²≤2/(π²H). For any integer speeds r,s, composition preserves whole-circle L² norms. By Cauchy–Schwarz the error in integrating f(rt)f(st) versus P_H(rt)P_H(st) over I is at most 2 sqrt(2/(7π²H)), because ||P_H||₂≤||f||₂=1/√7. Choose H so this is ≤L/196.
+
+Choose integer D with (2H+1)²/(πD)≤L/196. If all frequency combinations ar+bs with |a|,|b|≤H not both zero satisfy |ar+bs|>D, then every nonconstant term of the truncated product has integral magnitude at most 1/(πD); each coefficient has magnitude ≤1. The pair overlap in I is at least L/49−2L/196=L/98. (Conservative rational choices H≥50000/L², D≥196(2H+1)²/L suffice.)
+
+The single-comb bound from pass340 is |D_v∩I|≤L/7+6/(49v). The union of seven dangers is at most the sum of the seven measures minus any particular pair overlap. Consequently if v_min≥168/L, one pair with no short resonance forces uncovered measure ≥L/196. Otherwise **every pair** has a short resonance. If all speeds exceed D then the resonance must have both coefficients nonzero and opposite signs.
+
+## Step 2. A finite integer template bank
+Fix v_1 as a smallest speed. For i=2,...,7 write b_i v_i=a_i v_1+d_i with positive a_i,b_i≤H and |d_i|≤D. Let B=lcm(1,...,H), v_1=B n+c, 0≤c<B. It follows all speeds have forms v_i=A_i n+C_i, with A_i=a_iB/b_i positive integers and C_i=(a_i c+d_i)/b_i integers (discard nonintegral templates). Also A_1=B, C_1=c. There are finitely many such templates depending solely on I. We do not assume ratios are equal, or invoke an unverified density assertion.
+
+For each template define its two-torus safe area
+ Z=∫_{t∈I}∫_{u∈[0,1]} ∏_{i=1}^7 1[||A_i u+C_i t||≥1/14] du dt.
+All cut lines A_i u+C_i t=j±1/14 have rational coefficients, so exact rational polygon arrangement and area calculation determines Z.
+
+## Step 3. Each template has strictly positive safe area
+For fixed t, each individual danger in u has measure 1/7. If Z=0 then for almost every t∈I all seven open combs in u cover the circle up to measure zero. Their measures sum to one, so every pair has zero overlap. The intervals have positive lengths and distinct separated teeth within each comb.
+
+Fix the right endpoint of the tooth of comb 1 with j=0, namely u=(1/14−C_1 t)/A_1 mod 1. For a.e. t it must equal the left endpoint of some tooth of another comb: a small gap on its right would have positive uncovered measure, and an overlapping interior would contradict pairwise disjointness. Equality of endpoints is one of finitely many affine equations in t (indices 0≤j<A_i and integer shift, finitely many because t in a bounded interval and C_i fixed). A finite set of isolated roots cannot hold a.e. on I. Therefore at least one equality is identical in t and forces C_1/A_1=C_i/A_i. But then for every t the two danger combs both contain the point u=−C_1 t/A_1 mod 1 as an interior center (their phase arguments are both zero mod 1). Their overlap is positive. Contradiction. Thus Z>0 for every template.
+
+Zero original phase is important: seven equal-speed combs with arbitrary exogenous phase shifts spaced 1/7 can tile; they are not represented as these zero-phase integer-speed limits.
+
+## Step 4. Quantitative return from the torus
+On each complete t-cell [j/n,(j+1)/n], put u=nt−j. Physical phase is A_i u+C_i t mod 1. Replacing t in the slow term by j/n costs at most |C_i|/n in phase, so the indicators can differ only if A_i u+C_i j/n lies within that distance of either of two danger endpoints. Since A_i positive integral, uniform u gives exceptional measure ≤4|C_i|/n. Union across i, sum physical cells. Freezing the slow coordinate in the torus integral has the same bound; ≤2 incomplete cells cost at most 2/n in either model. Hence the absolute difference between physical safe mass and Z is at most (8Σ|C_i|+4)/n.
+
+Calculate the smallest positive Z across the finite template bank, and choose n greater than max over templates (16Σ|C_i|+8)/Z. Combined with the pair cutoff, η=min(L/196, min Z/2) works; v_min sufficiently large ensures n this large. This is an effective finite algorithm for rational I despite astronomical constants. For a fixed positive lower interval length and arbitrary position, use a finite rational grid of subintervals of smaller length and take the minimum of their positive floors.
+
+## Scope and continuation
+At the seven-substitution stage, a fixed residual of positive measure contains a rational subinterval. This theorem bounds the first replacement; k=6 and below can use the older density recursion. One still must check nonempty intermediate residuals and actually enumerate the enormous bank. For eight or more combs the partition argument fails because the total density exceeds one. No complete conjecture proof or practical seven-swap census is claimed. This complements [the peer's exact three-swap hull](https://github.com/eliottcassidy2000/each-problem/commit/fa898c4b61e77b1c58f19c88c30cf934378d58af) at the first place the hull inequality cannot start. Three archive lenses: [moment-nullcone resonance lattice](https://github.com/eliottcassidy2000/math/commit/96a6d35c528548c5f8dd28e482528cad18de8ca7), [rational polygon norms](https://github.com/eliottcassidy2000/math/commit/8b9f00e407e524ee4e27b807d8357ccd87dea6cb), [local triangular torus transport](https://github.com/eliottcassidy2000/math/commit/67a547ebeaaadd2898da4caa236923a3bd4725e3). The remaining obstacle is obtaining manageable bounds by replacing the entire template bank with just the truly competing phase positions.

@@ -24,7 +24,7 @@ Every equation has at most two variables, hence parity union-find with one pinne
 |8|4096|192|8|8|657|
 |10|1048576|1920|48|48|15565|
 |12|1073741824|23040|176|176|530293|
-|14|4398046511104|322560|576|576|see replay|
+|14|4398046511104|322560|576|576|24855901|
 
 The number of nonpath pair orbits is m(m−1): all unordered pair orbits under reversal equal m², path orbits equal m, giving 2^(m(m−1)). The table is therefore 4,64,4096,1048576,1073741824,4398046511104. All feasible π had zero free components, and each produced a different board, in this finite range only. The old 2,4,8 pattern is not a power-of-two progression: order ten already gives 48 and order twelve 176.
 

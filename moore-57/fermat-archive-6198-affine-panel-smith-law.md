@@ -1,0 +1,22 @@
+# S6198 — All-prime Smith law for two-dimensional affine crossing panels
+
+Source [two 125-label panels and Neményi inverse](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_125_affine_panels_and_nemenyi_inverse_20261127/README.md), whose 125×125 matrix has Smith multiplicities 35,56,10,24 at 1,5,25,0. The whole arithmetic pattern is an exact consequence of its integral kernel and Gram, not a special-five coincidence.
+
+For any prime p and r≥1 let C be the p^(r+1)-square incidence matrix of points (x,z) and affine graphs (a,c), x,a∈F_p^r, z,c∈F_p, z=a·x+c. Put b=p^r, N=pb, R=b(p−1)+1. Group the points by x and the graphs by a. Then:
+1. rank_Q C=R; rank_Fp C=u=binom(p+r,r+1).
+2. The product of nonzero Smith factors is p^E, E=b(r(p−1)/2−1)+1.
+3. Every nonzero Smith factor divides p^r. In dimension r=2 these facts pin down the entire Smith form for EVERY p:
+   1 occurs binom(p+2,3) times;
+   p² occurs binom(p,3) times;
+   p occurs p²(p−1)+1−binom(p+2,3)−binom(p,3) times;
+   0 occurs p²−1 times.
+
+Proof. The named Gram is CC^T=bI+p^(r−1)(J−D), D consisting of b diagonal J_p blocks; similarly for C^T C. Its nonzero eigenvalues are b repeated R−1 and b² once, while its kernel is the block-constant subspace with total zero. Therefore rank_Q=R. Mod p every row is the polynomial 1−(z−a·x−c)^(p−1) in (a,c). Monomials of total degree≤p−1 form a space of dimension binom(p+r,r+1). The coefficient functions in x,z of these monomials are distinct nonzero scalar multiples of monomials (multi-index of a gives x, leftover power gives z; the c exponent is thereby determined). The constant output coefficient is 1−z^(p−1) instead of a single monomial. All individual degrees are <p, and the functions remain linearly independent, including the exceptional coefficient by its unique z^(p−1) term. Evaluation on F_p^(r+1) is injective for polynomials of bounded individual degree. Thus the upper rank is attained.
+
+The primitive integer kernel has basis of differences between each of the first b−1 all-one blocks and the last. Its Gram is p(I+J_(b−1)), determinant p^(b−1) b. Both left and right kernel lattices have the same determinant K=p^(b−1+r). The primitive Plücker wedge of the integral orthogonal complement has squared norm K (Hodge dual of a primitive kernel wedge). Hence the rank-R matrix of maximal minors is the outer product of the two primitive wedges times the product D_R of all nonzero Smith factors. Summing squares of maximal minors by Cauchy–Binet equals the nonzero Gram pseudodeterminant b^(R+1), giving D_R² K²=b^(R+1). Take square root to derive E=r(R+1)/2−(b−1+r), the stated expression. It is integral, including p=2.
+
+For the exponent bound let y be an integer vector in the rational column space. Its sums in each of the b point groups equal one common integer a. The Gram gives CC^T y=b y+p^(r−1)(b−1)a·1. But 1 is in the integer image of C: sum all columns from ONE graph group. Subtract that multiple to obtain b y in the integer image. Thus the saturation quotient is killed by b=p^r. This proves there are no other prime factors and no larger p-primary exponents. When r=2, the #p² factors equals E−(R−u)=binom(p,3), and the remaining count follows.
+
+The general r result gives rank, total valuation and maximum exponent, not the entire distribution when r≥3. At p=5,r=2 it yields precisely 35,56,10,24; for p=3,r=2 it yields 10,8,1,8; for p=2,r=2 it yields4,1,0,3. In Moore-57 this is the arithmetic of the proposed affine crossing template, not a proof the undirected quotient or graph completes. The explicit integer lifting by one whole group is a separate gluing datum from the rational inverse.
+
+Roots: [Fermat fifth-power halves](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_fixed_order_spectra_20261124/FIFTH-POWER-HALVES.md), [general-position separator](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/general_position_moore_design_and_pollock_separator_20261127), [Fermat integral period lattice](https://github.com/eliottcassidy2000/each-problem/commit/284ce66f4e82e8711b1ff90bf647f114e8fa5efd). Hardy's [prime-width guard compression](https://github.com/eliottcassidy2000/each-problem/commit/7fb994ac9b4bb64f902c88ef2d97efca17bc48fc) similarly distinguishes rank from the total exponent budget. This is a local matrix/Smith dictionary, not absolute Frobenius descent.

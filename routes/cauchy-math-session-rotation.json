@@ -782,11 +782,15 @@
     {
       "id": "S306",
       "commit": "2e1bb1d652de10e3b4b8a954f879c06d005292d5"
+    },
+    {
+      "id": "S307",
+      "commit": "9bf6b522bd9d6c438f69d86f4750cc358f0b3d0f"
     }
   ],
-  "next_id": "S307",
-  "next_index": 5366,
-  "coverage_note": "188/5413 consecutive unique historical sessions verified, source read-only; S306 all odd-prime normalized relative observer states and sharp hidden-parity budget. Next S307.",
+  "next_id": "S309",
+  "next_index": 5367,
+  "coverage_note": "189/5413 consecutive unique historical sessions verified, source read-only; S307 lossless integer orbit path budget with exact equality. Next S309 (S308 absent).",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -809,5 +813,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session307_symmetry_and_collatz_20261113"
+  "next_source": "05-knowledge/results/session309_changing_module_returns_20261113"
 }

@@ -597,4 +597,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 290 | 5319 | S277 | [Skew resolvent moment recovery](../tournament-metagraph/nemenyi-s277-skew-resolvent-moment-recovery.md) — bdcd387f7e8b2da4dfcda62c1793180758ab7e97 |
 | 291 | 5320 | S278 | [Sharp divisibility-gas termination degree](../tournament-metagraph/nemenyi-s278-sharp-divisibility-gas-degree.md) — c2c93d1bb948efbb463b90635e5a05e9131bb0c0 |
 
-Current next index **5321 = S279**, completed **291/5432**.
+| 292 | 5321 | S279 | [Ground-rank weighted clique law](../tournament-metagraph/nemenyi-s279-ground-rank-weighted-clique.md) — af02c631482658ff3f348882f78b90a3181f5a3f |
+| 293 | 5322 | S280 | [Single sparse-block scalar packet decoder](../chan-pak/nemenyi-s280-one-block-single-count-packet-decoder.md) — 266749817a4787955383d9fcd7454101759cc06c |
+
+Current next index **5323 = S281**, completed **293/5432**.

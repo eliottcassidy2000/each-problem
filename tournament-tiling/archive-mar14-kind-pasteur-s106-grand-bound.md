@@ -1,0 +1,9 @@
+# The archived power law is a sharp bound, not the exact energy
+
+Source: [March 14 S106](https://github.com/eliottcassidy2000/math/commit/026c10776a8933c697a89f291057df8ed3c04463), which proposed R_j=2(n−2j)^j/(n)_(2j). Put c=n−2j≥1. The exact numerator is L(c,j)=Σ_k 2^k binom(c,k)binom(j−1,k−1) from S105d. Here is a combinatorial proof that the old conjecture nevertheless gives a uniform upper bound, with equality fully classified.
+
+Read L(c,j) as allocating j identical marks among c ordered buckets and independently giving either sign to each nonempty bucket. Make a word of length j on c symbols together with one external bit as follows. Encode the k signs in increasing symbol order. Read the first k−1 bits as instructions to take the least or greatest remaining nonempty bucket, and use the last bit externally. Output each chosen symbol in a contiguous run according to its multiplicity, then output the final bucket. The word gives every multiplicity, and its run order recovers all least/greatest choices from the remaining set. Thus this is an injection into 2c^j possible reports.
+
+Equality holds for c=1 or j≤2. With at most two marks every word has distinct-symbol runs, and with at most two different symbols every possible run ordering is available. For c≥2,j≥3, a word starting 1,2,1 cannot occur, since each symbol occupies one contiguous run. Hence the historical formula is always an upper bound and fails first at n=8,j=3: L(2,3)=12 rather than 16. The new bound gives R_j≤2c^j/(n)_(2j); the earlier factorial estimate is usually more useful in high-order tails.
+
+Roots S70 path-supported interactions, S85 stateful ranker, S105d exact recurrence. Compare Gauss S197’s one-conflict restriction: the upper register counts formal words, but a concrete contiguity constraint prevents many of them from being physical.

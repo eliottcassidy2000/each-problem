@@ -2255,9 +2255,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S73",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s73-fourier-energy.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S74",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s74-exact-cube-symmetry.md"
     }
   ],
-  "next": "35293e3360ef5b20ac4aff5caefebacf3bea6481",
+  "next": "af67d3fa91c675e3a802764defb4f74c358c472a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2278,7 +2282,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S74",
+  "next_session_id": "kind-pasteur:2026-03-14:S75",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

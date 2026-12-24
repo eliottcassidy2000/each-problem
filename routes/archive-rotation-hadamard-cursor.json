@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 198,
-  "next_index": 5323,
+  "completed": 199,
+  "next_index": 5324,
   "completed_records": [
     {
       "index": 5125,
@@ -1816,6 +1816,16 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/c4171b19616d27a0480ff8284cd42406bbf2e1c1",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/4916cdd0447024cc532df4cc98adddd2a53512d5",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/39a0c12e4d93ac5c716983fbff5387ccfce4e0ae"
+    },
+    {
+      "index": 5323,
+      "raw_index": 5328,
+      "id": "S268",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/795df873c9d77f696b4d926b9c28d83979654544",
+      "replay": "fd4f684b33244ec4e61e437592e0cf7bd4d5de58",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/7723a8a33734439352f3da06e6421daa0ea5c021",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/e908c288e4f1b460050df82ad0148fc8568da562",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/bfd2e943f5d28bf25d043657d7af5d69e42f8f8d"
     }
   ],
   "initial_manifest_count": 378,
@@ -1834,6 +1844,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5328,
-  "next_id": "S268"
+  "raw_next_index": 5329,
+  "next_id": "S269"
 }

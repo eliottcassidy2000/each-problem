@@ -2679,9 +2679,13 @@
     {
       "session": "opus:2026-03-14:S76",
       "path": "chan-pak/archive-20260314-cycle-support-compression.md"
+    },
+    {
+      "session": "opus:2026-03-14:S77",
+      "path": "moore-graphs/archive-20260314-platonic-ade-same-schur-sign.md"
     }
   ],
-  "next": "e17fdf118f85e297919ed88bc9d1cd6195df94eb",
+  "next": "59170d06a1dab63fcb0f8d024ca4b520f6956f4b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2702,7 +2706,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S77",
+  "next_session_id": "opus:2026-03-14:S78",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

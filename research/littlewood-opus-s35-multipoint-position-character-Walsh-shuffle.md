@@ -11,7 +11,7 @@ If E is not an undirected linear forest (paths plus isolated vertices), the coef
  - ell_B=number of selected edges (0 for singleton);
  - p_B=|B| mod2 (parity of its length in vertices),
  - q_B=|B intersect R| mod2 (parity of the number of marked sites).
-Reversing that block changes the selected-edge sign by (-1)^ell_B and the internal marked-position sign by (-1)^(ell_B q_B). Starting position is unchanged. Thus the entire coefficient vanishes iff any reversal factor is -1; equivalently, every odd-edge-length block must contain an odd number of marks. Otherwise summing orientations contributes exactly 2^c times the product of reference edge signs and reference internal marker parity signs.
+Reversing that block changes the selected-edge sign by (-1)^ell_B and the internal marked-position sign by (-1)^(ell_B q_B). Starting position is unchanged. Thus the orientation sum vanishes iff any reversal factor is -1; equivalently, to survive the orientation sum every odd-edge-length block must contain an odd number of marks. A further order-shuffle cancellation is handled below. Otherwise summing orientations contributes exactly 2^c times the product of reference edge signs and reference internal marker parity signs.
 
 ## 2. Exact three-color shuffle
 For surviving blocks the remaining order sign is (-1)^(sum_{A before B} p_A q_B): each preceding block shifts marked positions by its vertex size. Interchanging adjacent blocks changes this sign by (-1)^(p_A q_B+p_B q_A). The type 00 commutes with every type, equal nonzero types commute, and distinct nonzero types 01,10,11 anticommute. Let z,a,b,c' count blocks of these four types, h=a+b+c', m=z+h.

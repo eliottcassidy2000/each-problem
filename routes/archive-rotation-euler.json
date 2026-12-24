@@ -2759,9 +2759,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116c",
       "path": "collatz/archive-20260315-rapidity-exact-first-hit-receipt.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116c2",
+      "path": "collatz/archive-20260315-log-ratio-boundary-completion.md"
     }
   ],
-  "next": "e42af4005fbb58add8b2bc4e0f9649350f5c87c4",
+  "next": "7bbd706de36dc57b7be71565dae4ac4201111379",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2782,7 +2786,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116c2",
+  "next_session_id": "kind-pasteur:2026-03-15:S116c3",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

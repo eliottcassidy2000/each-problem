@@ -1,0 +1,7 @@
+# S90al: arbitrary graphs have an exact binary constructor at x=2
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/e1add4cd7a9fda6f854e340c7e58fb2af3ef357e). Every independence-polynomial value I(G,2) is **odd** because the empty set contributes 1 and all other terms are even. Conversely every positive odd integer occurs (already on a complete graph), so the unrestricted image is exactly the odd numbers, not all positive numbers.
+
+There is also a compact constructive version. Write I(G,2)=1+2h. Adjoin an isolated vertex to multiply I by 3, sending h→3h+1 exactly. Adjoin a universal vertex to increase I by 2, sending h→h+1. For any h>0, write h=3q+r with r=1,2,3 and q=floor((h−1)/3). Build q recursively, then add one isolated vertex and r−1 universal vertices. Starting with the empty graph (h=0), this realizes h in at most 3(1+floor(log₃ h)) vertices, via an iterated isolated/universal construction.
+
+The exponential-size expressivity bound does not transfer to tournament odd-cycle conflict graphs: adding a universal conflict vertex need not be physically realizable without changing other cycle supports. The reduction isolates exactly which two graph operations would need a tournament model; no new theorem on the Chan–Pak spectrum follows.

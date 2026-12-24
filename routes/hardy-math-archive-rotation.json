@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5351,
+  "next_index": 5352,
   "completed": [
     {
       "index": 5227,
@@ -753,6 +753,12 @@
       "id": "kind-pasteur:2026-11-13:S30",
       "commit": "b8ee44ddbf02f6327e58c7b43e94d0ade3257321",
       "path": "bsd/hardy-archive-kps-S30-parity-substitution-selmer-law.md"
+    },
+    {
+      "index": 5351,
+      "id": "S290",
+      "commit": "23297cd4cbf904bdf4a394c5040d86d869e93784",
+      "path": "recurrence-transport/hardy-archive-S290-catalan-inverse-amplification.md"
     }
   ],
   "initial_manifest": {

@@ -512,4 +512,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 241 | 5270 | kind-pasteur:2026-11-10:S21 | [Binomial extension-bias decay](../chan-pak/nemenyi-kps-20261110-s21-extension-bias-binomial.md) — 04a5cee7bd81fa117b90802eb9b688a82f77441d |
 
-Current next index **5271 = kind-pasteur:2026-11-10:S22**, completed **241/5432**.
+| 242 | 5271 | kind-pasteur:2026-11-10:S22 | [Compact tower inverse](../chan-pak/nemenyi-kps-20261110-s22-compact-tower-inverse.md) — ce5d4a208dad7ef35228004c17d9088503fd834e |
+
+Current next index **5272 = opus:2026-11-10:S90**, completed **242/5432**.

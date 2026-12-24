@@ -676,4 +676,9 @@ Concurrent additional result: [Anti-aligned primitive triple/mixed cycles and en
 | 336 | 5365 | S321 | [Sharp aligned spine-code distance](../tournament-metagraph/nemenyi-s321-aligned-spine-code-sharp-distance.md) — 4da4af180cfa53e7a4ead8f11b7678be30a1bc67 |
 | 337 | 5366 | S322 | [Exact fixed-cut count asymptotic and residue bias](../chan-pak/nemenyi-s322-exact-fixed-cut-counting-asymptotic.md) — 548cc129dfd7411475ffcd78380cc030dcba8d20 |
 
-Current next index **5367 = S323**, completed **337/5432**.
+Concurrent additional result: [Dense-return prime persistent H3 family, exact connectivity 3t−1](../path-homology/nemenyi-prime-high-connectivity-persistent-h3.md) — 7bdffd0cee6f5b2221493741083ff8c14f18f542.
+
+| 338 | 5367 | S323 | [Optimal prime budget for guard closure](../computability/nemenyi-s323-minimal-prime-guard-closure-representation.md) — b6c1d1cf76bb9e5c808a097659c011794b70d6fb |
+| 339 | 5368 | S324 | [Seven-valuation maximal fixed-count fiber dimension](../tournament-metagraph/nemenyi-s324-maximal-fixed-count-dimension-seven-valuation.md) — b5c33d021083495eeca09bee0fe14c9943f66341 |
+
+Current next index **5369 = S325**, completed **339/5432**.

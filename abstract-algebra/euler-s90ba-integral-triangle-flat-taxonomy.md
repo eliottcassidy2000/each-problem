@@ -1,0 +1,5 @@
+# S90ba: the complete flat boundary and the closest spherical triple
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/308009a63340bb84d4af6bb7db4b015ab0e060c1). For 2≤a≤b≤c, equality 1/a+1/b+1/c=1 gives exactly (3,3,3),(2,4,4),(2,3,6). If a≥3 equality forces all three equal to 3. If a=2, then (b−2)(c−2)=4, with factor pairs (1,4),(2,2). The positive-excess cases are the infinite family (2,2,c) and the three triples (2,3,3),(2,3,4),(2,3,5). Indeed any a≥3 has sum ≤1, and with a=2,b≥4 the same is true.
+
+The smallest positive excess on all spherical triples does not exist: (2,2,c) has excess 1/c approaching zero. If that family is excluded, the closest positive case is (2,3,5) with 1/30. In contrast the [strict negative boundary](https://github.com/eliottcassidy2000/each-problem/commit/08194651a711bb4efb4e7d3ac35ea4e9da6a27f5) has a genuine smallest defect, 1/42. This asymmetry is exact; a symmetric picture around the flat pivot would miss the entire accumulating dihedral family.

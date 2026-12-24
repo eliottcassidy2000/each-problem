@@ -2987,9 +2987,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S113",
       "path": "chan-pak/archive-20260316-weighted-order-sequence-polynomial-replay.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S114",
+      "path": "chan-pak/archive-20260316-delannoy-diagonal-endpoint-law.md"
     }
   ],
-  "next": "5e91f5afadc19fa7654c5ac0fe219328d2e924a2",
+  "next": "53c8a03a4bcf87ba680d6a34db0d6f29c814d8a9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3010,7 +3014,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S114",
+  "next_session_id": "kind-pasteur:2026-03-16:S115",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

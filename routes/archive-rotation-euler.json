@@ -1919,9 +1919,13 @@
     {
       "session": "kind-pasteur:2026-03-09:s48",
       "path": "tournament-tiling/archive-mar09-kps-s48-beta3-rank-certificate.md"
+    },
+    {
+      "session": "opus:2026-03-09:S50",
+      "path": "tournament-tiling/archive-mar09-opus-s50-bigraded-bipartite-components.md"
     }
   ],
-  "next": "d5bfb4c10ef1f2da33b341f7b3294104e25ebb80",
+  "next": "2fb49f36b6b176316215a00c54f43a447d417e76",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1942,7 +1946,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S50",
+  "next_session_id": "opus:2026-03-09:S51",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

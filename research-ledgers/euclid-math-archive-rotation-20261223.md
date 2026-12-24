@@ -507,3 +507,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 213 / final-index 3924 — boxeph July17 S63 (LEM-034). Exact intrinsic simultaneous crossing transfer, V-shaped target hole profile and d²+(q−d)² valid named subsets, 1,835,008 exact exhaustive checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/568160af6f9fcdd37f9bc6ab511dbd81a0fdf1aa). Next S64.
 
 - 214 / final-index 3925 — boxeph July17 S64 (LEM-035). Exact all-M survivor count 6floor(M/6)+floor(5M/6)−floor(4M/5), minimum attribution subtracts 7[6|M]; persistent second Farey band (4/5,5/6], general fixed-cluster quasipolynomial, 3,503,500 exact checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/996e7cf284e8f37efce9c17eb20061f1823cefe9). Next S65.
+
+- 215 / final-index 3926 — boxeph July17 S65 (LEM-036). All distinct-slope prime column half-gap: full p−1 or at most (p−1)/2, improved to (p−3)/2 for p≥11, sharp p5/7/11. Polynomial moment degree cutoff and quadratic-class intersection obstruction. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/25cab90bc20024740fcb6e5b96818460e26f925e). Next S66.

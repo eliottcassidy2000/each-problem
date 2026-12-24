@@ -701,4 +701,9 @@ Concurrent additional result: [Forty-chart norm-defect census](../path-homology/
 
 Concurrent additional result (not archive credit): [Seventh/eighth trace named overlap bank](../tournament-metagraph/nemenyi-trace-repeat-corrections-seven-eight-marked-overlaps.md) — f8b8802b57d690ba80dffff0d6efe1d650d80080.
 
-Current next index **5377 = S333**, completed **347/5432**.
+| 348 | 5377 | S333 | [Linear primitive smooth-antichain entropy](../chan-pak/nemenyi-s333-linear-primitive-smooth-antichain-entropy.md) — 43662e460d27616f343b71965428adab1afded55 |
+| 349 | 5378 | S334 | [Sharp compass reversal threshold](../tournament-metagraph/nemenyi-s334-sharp-compass-reversal-threshold.md) — 64feb2d1f9493aa18e09e87fa8ba2fc2d4268de1 |
+
+Concurrent additional result (not archive credit): [Circulant degree-pair fence through31](../tournament-metagraph/nemenyi-circulant-degree-pair-fence-and-triangle-codegree-triples.md) — ef044b8951c4d373ff61a1702ccc2c740495ef4c.
+
+Current next index **5379 = S335**, completed **349/5432**.

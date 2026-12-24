@@ -277,3 +277,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 117 · 3828 · Boxeph July16 S47 · [exact seven-tooth CRT cross compiler](https://github.com/eliottcassidy2000/each-problem/commit/1222ff5d765b14355d5fc3cf9d17bd0c30aa756d) · all comb/cross/tail energy without tooth orbit expansion; sharp normalized tooth-overlap constant, including nonunit multiples7. 2,700 expanded controls and 192 physical panels. Next S48.
+
+
+- Pass 118 · 3829 · Boxeph July16 S48 · [exact weighted joint-slice kernel](https://github.com/eliottcassidy2000/each-problem/commit/3302574d0dafcae891ba88aad7c3ae59eaa3153d) · phase-resolved q×q signed Gram, sharp normalized overlap sqrt(1−4k(q−k)sin²(πx)/q²), zero slice exact, odd/even minimum. 35,343 floating controls and symbolic proof. Next chronological descriptor.

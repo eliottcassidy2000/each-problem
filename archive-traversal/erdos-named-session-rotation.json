@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2423,
-  "next_id": "codex:2026-06-26:S237",
+  "next_index": 2424,
+  "next_id": "codex:2026-06-26:S238",
   "completed": [
     {
       "index": 2283,
@@ -1846,6 +1846,19 @@
         "eb2643b4847a80d31d82264ef158e6d2c304a0bc",
         "38a3a5ef2474e676ec43599cb64eca2d0397441e",
         "4ea9016d6e56bcb3275a6693c60474eb1a286d0c"
+      ]
+    },
+    {
+      "index": 2423,
+      "id": "codex:2026-06-26:S237",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02423-s237-LRC-actual-residual-contrast-lattice.md",
+      "commit": "30c78197964905e251acfea126af2bb47a8042bc",
+      "proof": "Actual 38-packet/23-cross-route contrast matrix rank21 with all unit Smith invariants; exact min field budgets 1,2,4,8, no distance5; mid-owner alone separates.",
+      "support": [
+        "6f4ecb782da39ab29e2d4342ffb6a8ca8d991a21",
+        "131c663afafcfa3d9632ad83be1f0872ce8e958a",
+        "8d3a3c33f7109678e0cdaea9833c8d7d409eabad"
       ]
     }
   ],

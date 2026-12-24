@@ -30,7 +30,7 @@ This is an exact arithmetic criterion for eligibility, not sufficient for the Fa
 
 For transitive ordinal padding of total size a before, after or between the strong components, h stays unchanged and q is multiplied by 2^a. Since every tournament h is odd, g(T) is unchanged exactly. A nonprimitive module cannot be made primitive by *any* amount of such padding, even before it has been paired with a candidate partner. This strengthens the S288 no-padding theorem (which starts with an already-unit pair) in a different direction.
 
-A nonprimitive rigid SCC also cannot be rescued by adjoining any other ordinal components, because its divisors persist in both products. A primitive SCC can become ineligible on adjoining another primitive component with a cross-prime collision. These statements separate exact arithmetic content from the physical determinant and its residual U-coordinate.
+A nonprimitive rigid SCC also cannot be rescued by adjoining any other ordinal components, because its divisors persist in both products. A primitive component can become ineligible on adjoining another primitive component with a cross-prime collision. For example the literal five-vertex row masks (8,1,3,6,15) and (24,1,3,6,14) give primitive profiles (h,q)=(5,64) and (11,100); their ordinal product has h=55, q=6400 and g=5. These statements separate exact arithmetic content from the physical determinant and its residual U-coordinate.
 
 ## 3. First genuine rigidity/content separation
 

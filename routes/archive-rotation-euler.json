@@ -2551,9 +2551,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S110e",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s110e-signed-response-divisibility.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S110f",
+      "path": "chan-pak/archive-20260314-fourier-forest-delannoy.md"
     }
   ],
-  "next": "40255026a46306b575a5eb78c2f4e14f23ec5ec6",
+  "next": "54f9ed0597b40be88a8393452c94eeee89c3fa9c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2574,7 +2578,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S110f",
+  "next_session_id": "kind-pasteur:2026-03-14:S110g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

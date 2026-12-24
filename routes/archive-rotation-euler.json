@@ -2195,9 +2195,13 @@
     {
       "session": "opus:2026-03-13:S70",
       "path": "tournament-tiling/archive-mar13-opus-s70-translation-homotopy-not-betti-uniformity.md"
+    },
+    {
+      "session": "opus:2026-03-13:S71",
+      "path": "tournament-tiling/archive-mar13-opus-s71-alternating-rank-difference.md"
     }
   ],
-  "next": "ef15f82a6575f8c2ad51d8022699ca2365f4b06c",
+  "next": "9e5fa8778d7f8ad44c83033756be37007c607cf4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2218,7 +2222,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-13:S71",
+  "next_session_id": "opus:2026-03-13:S71b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

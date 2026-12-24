@@ -1,0 +1,7 @@
+# The two-variable Cayley identity survives precisely where commuting coordinates suffice
+
+Source: [S116i4](https://github.com/eliottcassidy2000/math/commit/036ad537edf1351514ab69dfddee8d9569ccbc8d). In any associative real algebra define Q(x)=(1+x)(1−x)^(-1) when defined. If x,y commute, the rational identity Q(x)Q(y)=Q((x+y)(1+xy)^(-1)) follows by multiplication in the commutative subalgebra. Without commutation there is an explicit exact chart, but it is not the same binary formula. Put u=Q(x), v=Q(y). For w=Q^(-1)(uv)=(uv−1)(uv+1)^(-1), clearing on the left by (1−x) and on the right by (1−y) gives
+`w=(1−x)^(-1)(x+y)(1+xy)^(-1)(1−x).`
+The proof uses (1−x)(uv±1)(1−y)=(1+x)(1+y)±(1−x)(1−y). All inverses appearing are required. The conjugating factors disappear only when they commute with the central ratio. At lowest nontrivial degree they show the missed commutator: w=x+y+[x,y]+O(degree 3), where [x,y]=xy−yx. Thus closure of the scalar law cannot be inferred solely from normed division.
+
+In the real quaternions specifically, writing x,y as scalar plus imaginary vectors gives [x,y]=2 Im(x)×Im(y). They commute iff the imaginary vectors are collinear, exactly when both elements fit in a common complex slice (scalars allowed). A single real slice can realize Q(3/4)=7 with no obstruction at all. The contradiction to H=7 is therefore not explained by a quaternionic commutator; it needs the tournament cycle packing argument. This note uses an associative calculation and does not claim the same regrouping in an arbitrary nonassociative algebra.

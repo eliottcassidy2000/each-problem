@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2384,
-  "next_id": "codex:2026-06-26:S198",
+  "next_index": 2385,
+  "next_id": "codex:2026-06-26:S199",
   "completed": [
     {
       "index": 2283,
@@ -1339,6 +1339,19 @@
         "a0b122cce372533a4ac770ea87f9f4bf2f333909",
         "dd463554883d2b610cabf7528c37c136f54bb5b2",
         "14dee12c27e90bf2963184dbd4dc40eaf6eca61f"
+      ]
+    },
+    {
+      "index": 2384,
+      "id": "codex:2026-06-26:S198",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70570",
+      "output": "lonely-runner/erdos-named-02384-s198-farey-private-arc-deletion-barcode.md",
+      "commit": "9ccd67604c3c9d21e7aef7d6e80288ec270a0927",
+      "proof": "All-N AP unique indispensable Farey winding bank, exact private mass limit2-15/pi², physical deletion barcode and K=D+S-E_D; GW/AP58 indispensable verified; 2200 exact barcode checks.",
+      "support": [
+        "7a822f5a1be4acc1e7d3b41c30293e52260c84ab",
+        "eff48beb073a28740ff64b8785509d9f83c8f192",
+        "5a4e4d51ea868227cc3b9cbefc6511138b421454"
       ]
     }
   ],

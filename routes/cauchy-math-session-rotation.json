@@ -930,11 +930,15 @@
     {
       "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
       "commit": "0de67a78269d500e569a66d13858c6b6bae4c198"
+    },
+    {
+      "id": "dated-2026-12-22_degree5_polynomial_phase_census",
+      "commit": "d9607c412ffd0057e8d79a5913c9871a156a6a59"
     }
   ],
-  "next_id": "dated-2026-12-22_degree5_polynomial_phase_census",
-  "next_index": 5403,
-  "coverage_note": "225/5413 consecutive unique historical sessions verified; exact grid multiplicity strata by frozen-column spectrum, distinct from cumulative thresholds. Next degree-five polynomial phase census.",
+  "next_id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+  "next_index": 5404,
+  "coverage_note": "226/5413 consecutive unique historical sessions verified; degree-five phase census extended by fourth/fifth wrap bounds at p≥5/7. Next degree-seven small-prime bank.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -957,5 +961,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_degree5_polynomial_phase_census"
+  "next_source": "sessions/2026-12-22_degree7_small_prime_arc_bank"
 }

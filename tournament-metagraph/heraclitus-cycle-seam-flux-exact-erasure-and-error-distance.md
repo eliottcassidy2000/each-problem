@@ -18,3 +18,42 @@ No nonzero one-seam difference can sum to zero. For prime order every pair is co
 
 ## Connections and limitations
 Noether's source covariance is a convolutional Laplacian band and its integral index is n. The gcd divider comes from literal orientation cut capacity, like Hadamard's [terrace cycle-code erasure law](https://github.com/eliottcassidy2000/each-problem/commit/9e347ed774d340f34f0fa80a872e59ba2deda14f), but the physical code differs from a linear binary cycle code. S297 named cyclic origins, S243 vertex-gap compiler, S314 actual chord-incidence lattice provide historical roots. Our [star-optimal noisy Hamilton observer](https://github.com/eliottcassidy2000/each-problem/commit/3f3170fc6557e6e843791f364a5ef3fe99ff52d1) addresses another target (conditional Hamilton mean): this flux result gives an exact alternative optimum for reconstruction. Does not resolve Chan–Pak scalar coverage or recover actual chord orientations.
+
+## Independent literal check n=5,6,7
+Enumerated all chord sign vectors, deduplicated the actual fluxes, checked each omitted pair and triple via projected keys. Exact counts:
+```
+[
+  {
+    "n": 5,
+    "boards": 32,
+    "fluxes": 31,
+    "twoErasureCollisions": 0,
+    "threeErasureCollisions": 10,
+    "errs": 0
+  },
+  {
+    "n": 6,
+    "boards": 512,
+    "fluxes": 314,
+    "twoErasureCollisions": 9,
+    "threeErasureCollisions": 20,
+    "errs": 0
+  },
+  {
+    "n": 7,
+    "boards": 16384,
+    "fluxes": 4019,
+    "twoErasureCollisions": 0,
+    "threeErasureCollisions": 35,
+    "errs": 0
+  }
+]
+```
+Replay:
+```js
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+for(let n=5;n<=7;n++){let E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(j-i!==1&&j-i!==n-1)E.push([i,j]);let ds=new Map;
+for(let m=0;m<1<<E.length;m++){let z=Array(n).fill(0);E.forEach(([i,j],k)=>{let s=m>>k&1?1:-1;z[i]+=s;z[j]-=s});let d=z.map((x,i)=>(x-z[(i+1)%n])/2);ds.set(d.join(","),d)}
+function coll(om){let S=new Set;for(let d of ds.values()){let k=d.filter((_,i)=>!om.includes(i)).join(",");if(S.has(k))return true;S.add(k)}return false}
+let n2=0,n3=0,errs=0;for(let a=0;a<n;a++)for(let b=a+1;b<n;b++){let f=coll([a,b]);n2+=f;if(f!==(gcd(n,b-a)>1))errs++;for(let c=b+1;c<n;c++){let g=coll([a,b,c]);n3+=g;if(!g)errs++}}console.log({n,boards:1<<E.length,fluxes:ds.size,n2,n3,errs})}
+```

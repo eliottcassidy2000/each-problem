@@ -1,0 +1,9 @@
+# S90ar: the trace deficit has a cyclic run threshold
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/ff85b0118db41f7b29de70404f95acbff03e8ce6). The k-nacci trace T(k,r) counts binary words on r named circular positions with no k consecutive ones in their periodic extension. Use k states for the number of trailing ones (0 through k−1), an edge back to state 0 when reading zero, and an edge to the next state when reading one. The unsigned adjacency matrix is the companion up to transposition under the appropriate convention. Every admissible word has at least one zero and determines its state before every position uniquely, so the trace counts words with named origin, not necklaces. The all-ones word never qualifies.
+
+For r>k, uniform circular words have a forbidden run exactly when they are all ones or contain a marked occurrence of 0 followed by k ones. For k,r→∞ with r/2^(k+1)→λ∈(0,∞), the number of such marks converges to Poisson(λ). For each fixed j, j distinct starts with two within circular distance k cannot occur jointly, since one prescribed zero would land inside the other's prescribed ones. All other start tuples prescribe disjoint blocks, giving probability 2^(−j(k+1)). The number of excluded ordered tuples is O_j(k r^(j−1)), and k/r→0. Thus factorial moments converge to λ^j. In particular
+
+    T(k,r)/2^r → exp(−λ).
+
+This gives a concrete boundary beyond the exact universal zone r≤k: the normalized deficit only becomes macroscopic at exponential r. For k<r≤2k+1, every pair of marks overlaps, so their union has exact probability r/2^(k+1), consistent with the [first wrap formula](https://github.com/eliottcassidy2000/each-problem/commit/2b1e569e42cb13e16b8e1a34fb1a14418aaf816b). No prime randomness model is invoked.

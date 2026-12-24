@@ -501,3 +501,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 210 / final-index 3921 — boxeph July 17 S60 (LEM-031). Minimal full divisor-frame tomography floor(P/2) reads +1 DC, exact Mobius/character inverse, 79 Bareiss determinant controls. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e31d82edc05717e01b70762178faac1d7b746480). Next S61.
 
 - 211 / final-index 3922 — boxeph July17 S61 (LEM-032). Prime p-primary Smith exponents via lambda_l/p=-B_l/l modulo p; irregularity exactly higher tariff, first lane -1/12. Exact p^5 controls through97. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0812978088f30c0f3d997e0c12fe705baf86fb17). Next S62.
+
+- 212 / final-index 3923 — boxeph July17 S62 (LEM-033). Exact primitive conductor energy is within-reduction-fiber variation; joint CRT tensor projection and uniform single-class L-value comparison. 84 numerical character controls; proof algebraic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3c70c983119688cd8cd8995b2f60f806345ecf63). Next final-index3924.

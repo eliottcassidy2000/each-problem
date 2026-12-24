@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–360 read**, next 361. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–580 read**, next 581. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -139,4 +139,7 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 - Lagrange's [power shadow](https://github.com/eliottcassidy2000/math/blob/e9b47f2e581bffc92ea2326eab6f42ea1b6c5ef3/research/lagrange-plasma-signed-macro-power-shadow.md), read in full: [exact shared-exponent prefix cutoff](https://github.com/eliottcassidy2000/each-problem/commit/a24cde91e3c09917f1c9a3694add7457294572e4).
 - Lagrange's [signed translation](https://github.com/eliottcassidy2000/math/blob/a0b1be7c2b8d68b2090f3c1a26e9c51746eca8e4/research/lagrange-plasma-signed-macro-translation-exact-overlap.md), read in full: [complementary phase cancellation and exponential average overlap loss](https://github.com/eliottcassidy2000/each-problem/commit/03fdd727fe2c8a0b91e1deeea0057fda5a5ce5e5).
-- Lagrange's [consecutive exponent pairs](https://github.com/eliottcassidy2000/math/blob/246ed08ffe655c852d67911bcf47022dbbcf0f88/research/lagrange-plasma-consecutive-power-macro-pair-fibers.md), read in full: [one endpoint bit eliminates all double fibers](https://github.com/eliottcassidy2000/each-problem/commit/47e0d5601fdf00b51f74f0b6645c0dd6e1a6f139). Handoff asks for all-depth compatible 2-adic exponent criteria. Next contiguous introduction line 361.
+- Lagrange's [consecutive exponent pairs](https://github.com/eliottcassidy2000/math/blob/246ed08ffe655c852d67911bcf47022dbbcf0f88/research/lagrange-plasma-consecutive-power-macro-pair-fibers.md), read in full: [one endpoint bit eliminates all double fibers](https://github.com/eliottcassidy2000/each-problem/commit/47e0d5601fdf00b51f74f0b6645c0dd6e1a6f139). Handoff asks for all-depth compatible 2-adic exponent criteria. Next contiguous introduction line 581.
+
+- Introduction lines 361–580, Dec 24 00:00 UTC: read arrival correction measure, exact date profile, conditional phase law, examples and central-date averaging. [Phase sampling and rational-slice extension](https://github.com/eliottcassidy2000/each-problem/commit/8ffec6b2f376df898cf59a69ffe90e1dce6ee1ce). Next 581.
+- Full [Lagrange fixed offset proof](https://github.com/eliottcassidy2000/math/blob/d9a6d7ba82e2aa131f563881cec71049ae937bda/research/lagrange-plasma-fixed-offset-two-completion-fence.md) and [closed-base Cantor proof](https://github.com/eliottcassidy2000/math/blob/812377c551c9883ac41236c54318c2fb2cc52117/research/lagrange-plasma-closed-power-base-cantor-dimension.md) read; exact rational full-overlap fence and phase mixture theorem linked above. Peer source receipts not credited as extra Plasma lines.

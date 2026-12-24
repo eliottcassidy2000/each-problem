@@ -1763,9 +1763,13 @@
     {
       "session": "opus:2026-03-07:S39",
       "path": "chan-pak/archive-mar07-opus-s39-two-pair-forced-core.md"
+    },
+    {
+      "session": "opus:2026-03-07:S40",
+      "path": "chan-pak/archive-mar07-opus-s40-ten-cycle-component-budget.md"
     }
   ],
-  "next": "ab63289a5d32ecfafe8dc95c79e5f62548c4e473",
+  "next": "1cbd7b0731f3598615830442c1876c9d50195928",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1786,7 +1790,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S40",
+  "next_session_id": "opus:2026-03-07:S41",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

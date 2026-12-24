@@ -3099,9 +3099,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116m4",
       "path": "moore-graphs/archive-20260316-cyclotomic-orbit-coprime-residue.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116m5",
+      "path": "moore-graphs/archive-20260316-platonic-kaprekar-curvature-guard.md"
     }
   ],
-  "next": "b11187009830c34ead92c56bd5955f241d42c5ab",
+  "next": "3e430e34e8d0bc9ad6a98d582a94a4085e8a39e3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3122,7 +3126,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116m5",
+  "next_session_id": "kind-pasteur:2026-03-16:S116m6",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

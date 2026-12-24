@@ -1,0 +1,7 @@
+# S116n31: classify the three-prime abundance–totient identity
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/15144b712bab52937c4e9f2be8be7ac0574437b7) singles out 42 within the family 6p. In fact **42 is the only squarefree integer with exactly three prime factors for which σ(n)−2n=φ(n)**. No search is needed.
+
+For n=pqr with distinct primes, multiplication gives σ(n)−φ(n)=2(pq+pr+qr+1). Thus equality says 1/p+1/q+1/r+1/(pqr)=1. If all three are odd, that sum is at most 1/3+1/5+1/7+1/105=24/35<1. Otherwise set p=2; rearranging gives (q−2)(r−2)=5. The only unordered positive factor pair is (1,5), giving q=3, r=7. The harmonic mean 7/2 in the source is then 8·42/96, independently of the geometric analogy.
+
+More generally, on squarefree n this identity says the sum of reciprocal products over all odd-cardinality selections of its primes is exactly 1: expand the difference of ∏(1+1/p) and ∏(1−1/p), then divide by two. The factorization above uses exactly the singleton and triple layers. The normalized odd-selection sum is strictly decreasing in each prime; the all-odd maximum at 3,5,7,11 is below 1, and any tuple containing 2,3,7 plus another prime exceeds 1. These observations alone do not classify four primes, and no such classification is used here. The three-prime proof does not extend by ignoring the higher odd-selection layers.

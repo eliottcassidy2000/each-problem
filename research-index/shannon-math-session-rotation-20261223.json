@@ -1055,10 +1055,18 @@
       "output": "chan-pak/shannon-opus-nov06-s83-anchor-difference-energy.md",
       "commit": "62e51494cf84cd7c894c6b48d18acbfce56dba2b",
       "proof": "Remove log from E_n(Delta) via actual strip anchor and difference injection; all-X H spectrum >= X^(2/3)/20 for X>=32768; 20,000 strip comparisons."
+    },
+    {
+      "index": 5237,
+      "raw_index": 5242,
+      "id": "opus:2026-11-06:S84",
+      "output": "chan-pak/shannon-opus-nov06-s84-flexible-zone-acyclicity-gap-threshold.md",
+      "commit": "b36e94d90187f7a636fb1a57a1491bc04fbc236f",
+      "proof": "All-order acyclicity iff allowed flexible graph triangle-free; exact 五-site thresholds one zone for 7, four C4 zones for 21; 422<=f(7)<=525."
     }
   ],
-  "next_index": 5237,
-  "next_id": "opus:2026-11-06:S84",
+  "next_index": 5238,
+  "next_id": "S205",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1087,6 +1095,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5242,
+  "raw_next_index": 5243,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

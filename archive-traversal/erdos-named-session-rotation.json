@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2540,
-  "next_id": "mac-mini:2026-06-28:S81",
+  "next_index": 2541,
+  "next_id": "mac-mini:2026-06-28:S82",
   "completed": [
     {
       "index": 2283,
@@ -3414,6 +3414,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s80-denominator-wall-to-binding-slope.md",
           "commit": "8a7b5058075c339f87b30916c33460ed9301ca2b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2540,
+      "id": "mac-mini:2026-06-28:S81",
+      "source": "1ac8fdfe856e1fccef92632361404b71106f9da3",
+      "output": "lonely-runner/erdos-named-02540-macmini-s81-global-one-swap-margin.md",
+      "commit": "a70480903f369f2256d719036c09a1f937a84c7b",
+      "proof": "Sharp global AP single-swap gap 1/574 via strict nearest-safe projection and 505 finite checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-s81-nearest-safe-projection.md",
+          "commit": "a6ab3578cdd50afa4d531138689e38bc536857d8",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s81-sharp-1-over-574-gap.md",
+          "commit": "28b5c6384211b25de7772756769ad668af08d2e9",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s81-unbounded-tail-to-finite-bank.md",
+          "commit": "98e5ecdd5b0880916812c1f2a47a3ccfcfc6fa9f",
           "verified": true
         }
       ]

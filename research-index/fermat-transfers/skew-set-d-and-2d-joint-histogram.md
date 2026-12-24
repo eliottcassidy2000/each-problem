@@ -1,0 +1,13 @@
+# Two-state joint difference histogram
+
+Extends [single-direction law](https://github.com/eliottcassidy2000/each-problem/commit/81966e7a031495b4783aea99e8820eaf3285226a). For a uniform skew set S in an odd abelian group G of order n, take d nonzero of order l, m=(l-1)/2. Let C_d=|S intersect (S+d)|. The counting polynomial of (C_d,C_2d) is A_l(z,w) B_l(z,w)^((n/l-1)/2), divided by 2^((n-1)/2) for the probability generating function. 
+
+Put T(z,w)=[[w,z],[1,zw]]. Then B_l=tr(T(z,w)^l)-tr(T(-z,w)^l). A_3=2; for l>=5,
+A_l=2(1,z) T(z,w)^(m-2) (w,1)^t.
+These formulae use only order l and index n/l, not cyclicity of G.
+
+Proof: on a noncentral coset pair, select one oriented l-cycle of binary signs. The opposite coset is forced by negation and reflection. Their combined contribution at distance d is the number of equal adjacent signs e_j=1, and at distance 2d it is the number of equal adjacent e bits. The circular equality word has odd weight because l is odd and the number of changes is even; each permitted e word lifts twice. Trace of T^l counts all ordered equality words and parity projection gives the claimed subtraction. On the central coset, signs at 1,...,m in units d are free; the negatives are forced. The m-1 consecutive equality bits contribute their sum to C_d. For C_2d they contribute the adjacent agreements plus 1-e_last: the last pair crosses the reflected seam. Edges incident to zero and antipodal edges contribute nothing. For l=3 both C values are zero. Two lifts of each equality chain give the vector formula. Distinct coset pairs are independent.
+
+Direct enumeration checked every named nonzero d in cyclic odd groups of order 3 through 19 against equality-word convolution (16,388 skew-set/direction cases). The formula extends to odd abelian groups by coset decomposition, not just these controls. Setting w=1 recovers the single-direction row. Higher directions can use a transfer of width 2^(r-1) to retain the previous r-1 equality bits for d and rd with a boundary-specific central factor. No path homology implication.
+
+Archive roots: [Bott period register](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_bott_cayley_periods_20261115/BOTT.md), [Lucas/Mersenne returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [Toda two-state transfer](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a). Peer Cauchy's missing-difference proof and Euler's two-state observation sharpen to the explicit central boundary vectors above.

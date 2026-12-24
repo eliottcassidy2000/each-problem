@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **545/7425**. Next expanded **6481**, base 1779 collatz_prime_marked_edges_20261201. Wrap at 7424→0 until 5936.
+Completed **550/7425**. Next expanded **6486**, base 1784 f1_golden_half_pair_metagraph_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -595,3 +595,10 @@ Completed **545/7425**. Next expanded **6481**, base 1779 collatz_prime_marked_e
 | 6478 | 1776 | chanpak_pollock_moore_overnight_20261201 | [S6478-residue-cost](https://github.com/eliottcassidy2000/each-problem/commit/a26007224cb9ed18c2f95c20d04187772fce8ada) |
 | 6479 | 1777 | chanpak_prime_seven_torus_20261201 | [S6479-nonuniform-torus-inflation](https://github.com/eliottcassidy2000/each-problem/commit/fc06ccf48902c527b69cd5e76a3dc13a18ebbcda) |
 | 6480 | 1778 | chanpak_two_contacts_moore_six_digit_shell_20261201 | [S6480-affine-parity-orthogonality](https://github.com/eliottcassidy2000/each-problem/commit/67d1c2be8fd81dcd5c9cac637fc6e497964e12d7) |
+
+
+| 6481 | 1779 | collatz_prime_marked_edges_20261201 | [S6481-five-mark-prime-obstruction](https://github.com/eliottcassidy2000/each-problem/commit/2c920e486733ba6693a6ed05a6186dd751be56d3) |
+| 6482 | 1780 | deficit_fixedpoint_fano_20261201 | [S6482-fano-minimum-repair-classification](https://github.com/eliottcassidy2000/each-problem/commit/1829b269a76703b31bcbe15f919ebcddac9d3978) |
+| 6483 | 1781 | dehn_corner_packing_leech_zero_sections_20261201 | [S6483-leech-fourth-moment-fork](https://github.com/eliottcassidy2000/each-problem/commit/6a5951b3442200f7942d619d0c4930f3a8c77035) |
+| 6484 | 1782 | eleven_squares_integer_zeckendorf_atlas_20261201 | [S6484-fibonacci-all-shift-classification](https://github.com/eliottcassidy2000/each-problem/commit/be688d91929a459b7445b070a1882ab3e5243057) |
+| 6485 | 1783 | erdos23_overlapping_theta_cut_ledger_20261201 | [S6485-cartesian-tree-cut-budget](https://github.com/eliottcassidy2000/each-problem/commit/6f2317af7f0baf6585bf3650c7899cad4e362fc9) |

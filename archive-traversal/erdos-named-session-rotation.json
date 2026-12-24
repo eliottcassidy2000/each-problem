@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2516,
-  "next_id": "kind-pasteur:2026-06-28:s31aq",
+  "next_index": 2517,
+  "next_id": "kind-pasteur:2026-06-28:s31ar",
   "completed": [
     {
       "index": 2283,
@@ -3059,6 +3059,19 @@
         "6032750b83eb876e9f86ef8b8ddb10a843c07bcf",
         "8a922e41ccf75edf31d6a68c8a3f5c3cdfb52725",
         "a64bda32a9b819dca94f52c490d0a9ab33ba82e5"
+      ]
+    },
+    {
+      "index": 2516,
+      "id": "kind-pasteur:2026-06-28:s31aq",
+      "source": "55a4a2a3612c26971d28bead7545d0fa4d7e218e",
+      "output": "lonely-runner/erdos-named-02516-kps-s31aq-general-occupancy-moment-dual-ladder.md",
+      "commit": "3446691bcf795e4567aa57b2280fc59e894e5666",
+      "proof": "All odd sector counts independent base-p occupancy: eventual exact full/even-only moment dual contact sets at every degree; explicit exponential deficit asymptotics and exact stabilization thresholds p3..19",
+      "support": [
+        "c1a260c087b84dee235e34b2a8ffb9d6927c2147",
+        "1f2f68605bd751e4eae9624b2c53aae7e1d6f0c8",
+        "f219186dd155d8336bebb96cbe8bbd6eb29b0ea3"
       ]
     }
   ],

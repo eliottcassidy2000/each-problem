@@ -810,11 +810,15 @@
     {
       "id": "S314",
       "commit": "007e2978d8778ed20684b12d1f9ca71d75e02d88"
+    },
+    {
+      "id": "S315",
+      "commit": "2aab0b995361f05890c04ccbc04059db4689db62"
     }
   ],
-  "next_id": "S315",
-  "next_index": 5373,
-  "coverage_note": "195/5413 consecutive unique historical sessions verified, source read-only; S314 exact blue triangle variance and joint two-scale Gaussian flux. Next S315.",
+  "next_id": "S316",
+  "next_index": 5374,
+  "coverage_note": "196/5413 consecutive unique historical sessions verified, source read-only; S315 complete affine blue invariant bank plus order-seven fixed-endpoint connector obstructions including twin-free and 3-strong examples. Next S316.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -837,5 +841,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session315_dyadic_pairing_20261113"
+  "next_source": "05-knowledge/results/session316_hinge_and_signed_repairs_20261113"
 }

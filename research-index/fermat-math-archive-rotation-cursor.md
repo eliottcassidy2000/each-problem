@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **125/7425**. Next expanded **6061**, base 1359 chanpak_apex_flip_local_global_20261122. Wrap at 7424→0 until 5936.
+Completed **126/7425**. Next expanded **6062**, base 1360 chanpak_arc_fiber_grammar_20261122. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -131,3 +131,4 @@ Completed **125/7425**. Next expanded **6061**, base 1359 chanpak_apex_flip_loca
 | 6058 | 1356 | chanpak_absolute_descent_20261122 | [Interleaved three-switch strong cube](https://github.com/eliottcassidy2000/each-problem/commit/4e076c031583e3a65da08549aad054933252f5e4) |
 | 6059 | 1357 | chanpak_absolute_liouville_leech_20261122 | [Higher-wise independent squareclass subbanks](https://github.com/eliottcassidy2000/each-problem/commit/ff29b23e6065bf6f71ac454c9720b7a3bb212146) |
 | 6060 | 1358 | chanpak_affine_sieve_metagraph_20261122 | [Joint Monsky and dyadic selector](https://github.com/eliottcassidy2000/each-problem/commit/a48cce2d076102fedbf00193c51823f001e2e0d4) |
+| 6061 | 1359 | chanpak_apex_flip_local_global_20261122 | [Polynomial modulus tariff for exact fixed-gap edge](https://github.com/eliottcassidy2000/each-problem/commit/36f03c3dccfc5700e862968420fc317ec4d22b4a) |

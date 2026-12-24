@@ -10,7 +10,7 @@ Let d=d_0 be the outgoing score at the first endpoint and c3 the number of cycli
 
     c3(F(T))-c3(T) = n-2-2d.
 
-This is the entire signed triangle jump law, not just parity: for a uniform GS word d~Bin(n-2,1/2), so the directed jump has the centered binomial law, variance n-2, and unique allowed values n-2,n-4,...,2-n including zero exactly at even order. Each unoriented blue edge has absolute jump j and total contribution 2^(D-(n-2)+1) binom(n-2,(n-2-j)/2) for j>0 of admissible parity; divide by two to count complement pairs. For j=0 the factor 2 is absent. Here D=floor((n-1)^2/4) and the endpoints' free arcs occupy distinct reflected orbits. In particular odd-order bipartiteness follows immediately from triangle parity, while at even order the zero-jump bank equals the score-screen bank proved at S76.
+This is the entire signed triangle jump law, not just parity: for a uniform GS word d~Bin(n-2,1/2), so the directed jump has the centered binomial law, variance n-2, and unique allowed values n-2,n-4,...,2-n including zero exactly at even order. Across all unoriented blue edges with absolute jump j, the aggregate word count is 2^(D-(n-2)+1) binom(n-2,(n-2-j)/2) for j>0 of admissible parity; divide by two to count complement pairs. For j=0 the factor 2 is absent. Here D=floor((n-1)^2/4) and the endpoints' free arcs occupy distinct reflected orbits. In particular odd-order bipartiteness follows immediately from triangle parity, while at even order the zero-jump bank equals the score-screen bank proved at S76.
 
 ## Exact first extremal failure
 

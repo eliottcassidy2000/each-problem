@@ -1559,10 +1559,18 @@
       "output": "tournament-symmetry/shannon-s250-subgroup-fixed-switching-class-formula.md",
       "commit": "9610b0768ad94b8feeda39cd811c60b188a1a672",
       "proof": "General whole-subgroup fixed labeled switching-class formula using Babai–Cameron lift + residual character gauge; 29 rank checks; even stabilizer inclusion-exclusion."
+    },
+    {
+      "index": 5300,
+      "raw_index": 5305,
+      "id": "kind-pasteur:2026-11-11:S23",
+      "output": "finite-geometry/shannon-kps-nov11-s23-pg42-82-exclusion-and-circuit-bank.md",
+      "commit": "2c5cb8f49b2794aa3f91312166d69f2cbca61c0f",
+      "proof": "PG(4,2) odd-plane maximum <=81 via 141,648-node saturated star obstruction; local five-circuit minimal obstructions, four maximal-mask orbits, exact histograms."
     }
   ],
-  "next_index": 5300,
-  "next_id": "kind-pasteur:2026-11-11:S23",
+  "next_index": 5301,
+  "next_id": "kind-pasteur:2026-11-11:S24",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1591,6 +1599,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5305,
+  "raw_next_index": 5306,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

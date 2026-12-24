@@ -1,0 +1,7 @@
+# S6307: Exact 3-adic depth detects every positive padding of a marked affine return
+
+Source: [pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/divisor36_collatz_cubic_lift_20261129/README.md). Transfer to each-problem, 2026-12-24.
+
+The pinned Collatz word R=(9x−5)/8 and B=(3x−1)/2 exhibit padding R∘B^t mod 9·7·37, invisible at t multiple36 but not an integer cycle. Generalize to any affine return R(x)=(3^k x+C)/2^A with k≥0 and positive padding t≥1. Because B^t(x)=1+(3/2)^t(x−1), the full difference of affine maps is
+ R∘B^t(x)−R(x) = (3^k/2^A)((3/2)^t−1)(x−1).
+The rational coefficient has exact 3-adic valuation k, independently of t: numerator 3^t−2^t is a 3-adic unit. Consequently the two maps agree mod 3^b iff b≤k. This equality is as affine maps, equivalent to checking x=0,1 or any full set of residues, not a single fixed point at x=1. Modulo any m coprime to6, R has unit slope and the equality is iff (3/2)^t≡1 mod m; hence invisible positive paddings are all multiples of the multiplicative order of 3/2, but *every* one is detected by the additional fixed guard 3^(k+1). For the 5–7 loop k=2, mod27 eliminates all padded returns regardless of the other moduli. This does not exclude arbitrary other word edits or cycles; it closes the entire specific padding family once its p-adic slope valuation is retained. Lagrange's finite power shadows (955a360b0420c57df79694666a2a16c2c6360c62) similarly distinguish a prescribed family/active digit from the whole integer inverse.

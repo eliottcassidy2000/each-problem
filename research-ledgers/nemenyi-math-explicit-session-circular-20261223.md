@@ -633,4 +633,9 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 314 | 5343 | S296 | [Optimal noisy oriented deletion cards](../tournament-metagraph/nemenyi-s296-optimal-noisy-oriented-deletion-cards.md) — d91a0062eee8dfa4b5c17b4a64f1116930316854 |
 | 315 | 5344 | S297 | [Joint blue-origin clock divisor decoder](../tournament-metagraph/nemenyi-s297-joint-blue-origin-clock-divisor-decoder.md) — 80f998e176636d7b84e0170d89bd214c782e5b62 |
 
-Current next index **5345 = S298**, completed **315/5432**.
+| 316 | 5345 | S298 | [Uniform four-birth native entry](../chan-pak/nemenyi-s298-uniform-four-birth-native-entry.md) — 02cc68329f646c52ad65f5bfc81f50c918c83175 |
+| 317 | 5346 | S299 | [Two physical read types recover all rooted returns](../chan-pak/nemenyi-s299-two-physical-reads-all-rooted-return-sectors.md) — 39dcf912d614abd6aba286e7e8b55d9f1da497bf |
+
+S300, S301 not present in the frozen reconciled named manifests; no session credit invented. S302 follows S299 in both Riemann and Euclid source indexes.
+
+Current next index **5347 = S302**, completed **317/5432**.

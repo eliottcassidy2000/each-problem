@@ -1519,10 +1519,18 @@
       "output": "chan-pak/shannon-s245-mixed-cell-language-marked-decoder-and-entropy.md",
       "commit": "d1a905aebc66ea9cc9d0ecd685f2adddefee07c9",
       "proof": "Full mixed h13/h37 four-letter chain grows like Q, rooted-state decoder by separated A/Q type intervals and superincreasing cut coefficients; exact marked entropy s=.23481897, scalar O(X^s)."
+    },
+    {
+      "index": 5295,
+      "raw_index": 5300,
+      "id": "S246",
+      "output": "chan-pak/shannon-s246-interior-reset-pumping-and-one-j-separators.md",
+      "commit": "08869673c4aacdd97a9d139d787b2b1f1509a009",
+      "proof": "Two independently interior/leading pumped minimal reset families; exact affine factorization, 2,143,648 separator checks through length 17, single-J length-12 threshold and J^13 zero."
     }
   ],
-  "next_index": 5295,
-  "next_id": "S246",
+  "next_index": 5296,
+  "next_id": "S247",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1551,6 +1559,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5300,
+  "raw_next_index": 5301,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

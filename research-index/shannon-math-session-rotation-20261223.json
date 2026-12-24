@@ -1279,10 +1279,18 @@
       "output": "chan-pak/shannon-s225-height-crt-mixture-sharp-floor.md",
       "commit": "b4682515d195b4ebb65c0fb5eb159ce0c40126d3",
       "proof": "Arbitrary fixed odd modulus joint height law via split SCC line-transversal + phase averaging; sharp primorial lower floor .75303057 and exact distinct-prime latent two-bit cumulants; finite composite controls."
+    },
+    {
+      "index": 5265,
+      "raw_index": 5270,
+      "id": "S226",
+      "output": "chan-pak/shannon-s226-sharp-crt-phase-cone.md",
+      "commit": "fa25bfa29fc77eba993e7c4f561af03e5ab02617",
+      "proof": "Exact phase-weight cone for all-modulus monotonicity, threshold 0.19612–0.19613 and height MTP2"
     }
   ],
-  "next_index": 5265,
-  "next_id": "S226",
+  "next_index": 5266,
+  "next_id": "S227",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1311,6 +1319,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5270,
+  "raw_next_index": 5271,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

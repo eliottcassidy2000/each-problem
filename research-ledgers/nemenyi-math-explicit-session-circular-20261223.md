@@ -624,4 +624,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 308 | 5337 | S290 | [Reciprocal moment lift and Hankel determinant](../number-theory/nemenyi-s290-marked-pullback-stieltjes-hankel-law.md) — b8b28d510fc974cfa5090b143af10b040f4adf50 |
 | 309 | 5338 | S291 | [Sharp mod13 scalar port query budget](../chan-pak/nemenyi-s291-sharp-mod13-scalar-port-query-budget.md) — 53f460aa33df48471629eb1f3d281dff283958c9 |
 
-Current next index **5339 = S292**, completed **309/5432**.
+| 310 | 5339 | S292 | [Exact independent random-port stopping law](../tournament-metagraph/nemenyi-s292-exact-independent-random-port-stopping-law.md) — f433d24376ecbf2653a00b5da44710a5e8bbbfa5 |
+| 311 | 5340 | S293 | [Joint prime context obstruction](../chan-pak/nemenyi-s293-joint-prime-context-obstruction.md) — bad91995c6c838e4e2afe47bcd586929dcc46aa0 |
+
+Current next index **5341 = S294**, completed **311/5432**.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **325/7425**. Next expanded **6261**, base 1559 lrc_prime_grid_missing_slot_20261128. Wrap at 7424→0 until 5936.
+Completed **330/7425**. Next expanded **6266**, base 1564 moore57_shared_edge_boards_20261128. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -351,3 +351,8 @@ Completed **325/7425**. Next expanded **6261**, base 1559 lrc_prime_grid_missing
 | 6258 | 1556 | hn_squareclass_row_hinges_20261128 | [Integral whole-row voltage parity](https://github.com/eliottcassidy2000/each-problem/commit/8938f8b44ae9c52f647a81ec64402d1a7c54f1a7) |
 | 6259 | 1557 | lamperti_determinant_ou_20261128 | [Determinant intensity OU ladder](https://github.com/eliottcassidy2000/each-problem/commit/a7789bb97424377dcd5a2b4959bc42eab294ce64) |
 | 6260 | 1558 | local_hopf_power_wedge_20261128 | [Sharp reduced Hopf wedge](https://github.com/eliottcassidy2000/each-problem/commit/5eaa4bc8d8a974d4fd8d0a45c3e947244e3929bb) |
+| 6261 | 1559 | lrc_prime_grid_missing_slot_20261128 | [Signed one-band grid repair](https://github.com/eliottcassidy2000/each-problem/commit/cc19dc47cc8885f1669022f82426c5bc7c72b33c) |
+| 6262 | 1560 | monogenic_pentagon_resolvent_20261128 | [Oriented split Vandermonde image](https://github.com/eliottcassidy2000/each-problem/commit/0d203c52229fc60ee7ddeb4d1e4a48c10aa7da94) |
+| 6263 | 1561 | moore57_cycle_length_census_20261128 | [Marked four-path response](https://github.com/eliottcassidy2000/each-problem/commit/9900163514dbaa7eadfc594997f013a314473fdf) |
+| 6264 | 1562 | moore57_fibonacci_triangular_branch_cycles_20261128 | [Theta shared-sheet ledger](https://github.com/eliottcassidy2000/each-problem/commit/35446bd984a41aa35fd0c1d059d910241ceb5435) |
+| 6265 | 1563 | moore57_fifteenth_complete_star_20261128 | [Joint orbit trade contraction](https://github.com/eliottcassidy2000/each-problem/commit/4525a05c39c44c316376df18ac1ae37e3cdb626b) |

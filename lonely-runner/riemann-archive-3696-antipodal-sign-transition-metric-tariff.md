@@ -5,14 +5,14 @@
 ## Theorem — integer ruler, all m ≥ 2
 
 Place 2m distinct vertices in circular order on Z/q, with positive integral successive gaps g_i (indices mod 2m), sum q. Use the clockwise-shorter-than-half orientation (the source takes its converse; this changes no metric claim). Require all nonantipodal arcs to be the standard forward arcs of index length 1,...,m-1. Write
-[
+$$
 D_i=2\sum_{j=0}^{m-1}g_{i+j}-q,qquad D_{i+m}=-D_i.
-]
+$$
 The prescribed diameter signs s_i=sgn(D_i), i=0,...,m-1, extend by s_m=-s_0. Let k count transitions s_i≠s_{i+1} along these m steps; k is odd. Let integer r≥1 be a required minimum gap; h≥1 a required minimum absolute doubled diameter displacement, with h≡q mod 2 (round up to the next allowed h if necessary). Then **such a physical realization exists if and only if**
-[
+$$
 q\ge 2kr+kh+2(m-k)\max(r,\lfloor h/2\rfloor+1).
-	ag{1}
-]
+\tag{1}
+$$
 This is a sharp all-order criterion, no test of isolated arc signs or optimization over unmarked tournaments required.
 
 ### Proof
@@ -25,9 +25,9 @@ For sufficiency prescribe d_i=h s_i, d_m=-d_0. At transitions set e_i=(d_{i+1}-d
 * On an odd ruler with h=1, minimum size is **2m+k** at r=1. On an even ruler with h=2, minimum size is **4m** for every word at r=1. Thus the even 14-point chart cannot physically resolve its ties at base 14, 16, 18,...,26; all words fit at 28. Odd bases 15,17,19,21 successively admit k=1,3,5,7. This is about actual positions on a discrete ruler, not abstract arbitrary arc completion.
 * General minimum ruler for a desired sign word and gap r is (1), using the smallest allowed h. At q=183, m=7,h=1, the exact best GLOBAL gap is 13 for k=1, and 12 for k=3,5,7. The source's deep-well *observer* gap 14 is entirely consistent because its gap inventory contains a unit gap elsewhere.
 * All 2^m sign words are physically realizable (e.g. q=4m). Their strict arc graph intrinsically identifies its clockwise successor: the out-neighborhood is a consecutive transitive interval whose unique source is the successor. Every isomorphism is a rotation. With 2 binom(m,k) words at transition count k, the **class-by-transition generating polynomial** is
-[
+$$
 \frac1{2m}\sum_{d\mid m,\ d\text{ odd}}\varphi(d)\sum_{j\text{ odd}}2\binom{m/d}{j}X^{dj}.
-]
+$$
 Indeed a rotation of order d fixes nothing for even d (it includes the half-turn); for odd d the anti-periodic sign word repeats a length 2m/d block d times, with odd transition count j in its half-block. For m=7 the polynomial is X+5X³+3X⁵+X⁷, agreeing with S48. The k statistic is intrinsic, and is the physical answer to which of the ten isomorphism classes is cheaper. Moreover the parity constraint is a **twisted cyclic boundary** (not a free binary necklace).
 * For real positions with |D_i|≥2δ and every gap ≥ρ, the exact upper budget is 2kρ+2kδ+2(m-k)max(ρ,δ)≤1, with strictness if a nontransition is forced to equal δ and no surplus remains. In particular for 0<δ<1/[2(m+k)], the maximal ρ equals (1−2kδ)/(2m) and is attained by the same construction. This is linear cost by the number of sign interfaces, not the H count.
 

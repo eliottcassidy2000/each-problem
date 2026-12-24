@@ -15,7 +15,7 @@ Then
     c_3 = −L/4 − L₀/2,
     O_n/E_n = (log φ)/a − 1 + O(1/n).
 
-The ratio limit is approximately **5.9990447**, not 7.63, and not exactly six. It is finite, with an O(1/n) correction; no logarithmic loss is present for these paired product logs. In the *full* labelled chart the odd/even log ratio is exactly 1, since k↦n−k exchanges parity and preserves Q.
+The ratio limit is approximately **5.9990351**, not 7.63, and not exactly six. It is finite, with an O(1/n) correction; no logarithmic loss is present for these paired product logs. In the *full* labelled chart the odd/even log ratio is exactly 1, since k↦n−k exchanges parity and preserves Q.
 
 ## Endpoint calculation
 

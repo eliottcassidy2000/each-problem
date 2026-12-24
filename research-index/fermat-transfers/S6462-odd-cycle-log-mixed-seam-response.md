@@ -1,0 +1,9 @@
+# Higher mixed seam response in the squarefree logarithm
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_history_tournament_abc_fixed_point_20261130/README.md
+
+Fix distinct physical unordered pairs e_1,...,e_k in a tournament, each with baseline orientation and a binary toggle. Let the squarefree induced-Hamilton polynomial be F(X)=Σ_{S⊆V} H(T[S])x_S in the rational algebra x_v²=0. From the source's ratio identity,
+log F = Σ_v x_v + 2 Σ_C x_(V(C)),
+where C ranges over actual directed simple odd cycles, counted up to rotation. Take the k-fold mixed difference over all 2^k choices of the toggles (alternating signs, top choice positive).
+
+**Exact response:** only odd undirected cycle supports that traverse all k marked physical pairs survive, with the signed contributions of their two possible directed orientations. Proof: a directed cycle term is a product of its required adjacency variables. For any marked pair absent from its edge set the mixed difference cancels in that bit. For a marked pair that occurs, its required weight is either z_i or 1−z_i in the corresponding binary orientation variable, and the mixed difference equals the product of their signs times the product of unchanged directed weights. Taking the sum over cycles proves the formula, without a degree approximation. For pairwise vertex-disjoint marks any surviving odd cycle has length ≥2k+1, since it contains 2k distinct endpoints and its length is odd. It may vanish identically if no compatible such cycle exists. Thus the logarithm's first possible interaction degree grows with the number of distinct physical endpoints, not merely the number of independent scalar readouts. Extracting an ordinary H response requires re-exponentiating: disjoint cycle packs can multiply lower-order terms. This is a marked squarefree algebra identity, not a bound on total Hamilton gains or a proof of abc.

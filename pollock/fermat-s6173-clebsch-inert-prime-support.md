@@ -1,0 +1,21 @@
+# S6173 — Exact prime support of the nonlinear Clebsch correction
+
+Source: [Pollock five Clebsch and defect](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_five_clebsch_and_defect_20261126/README.md). Its nonlinear cubic-balanced chart y(t) has half square norm Q(t)=2t^4−5t²+8 and produces actual five-term representations at sufficiently large integer center c. The archive found one inert factor 11 with odd valuation. We classify the entire prime support and prove arbitrary independent inert valuations.
+
+**Theorem (proved):** For odd primes p other than 3,13, Q has a root modulo p iff both −6 and26 are quadratic residues modulo p. In that case there are exactly four distinct simple roots. Neither 3 nor13 divides Q(t) for any integer t. At 2, v2Q is0 for odd t,2 for t≡2 mod4,3 for t≡0 mod4.
+
+Proof: Q(t)=0 forces t≠0 mod p except p=2. The two identities
+[
+ Q(t)/(2t^2)=(t-2/t)^2+3/2=(t+2/t)^2-13/2
+]
+give necessity. Conversely choose u²=−3/2, v²=13/2, and put t=(v+u)/2. Since (v+u)(v−u)=8, t is nonzero and 2/t=(v−u)/2. Hence t−2/t=u and t+2/t=v. Four independent choices of signs of u,v give four different roots (the pair u,v is recovered from t). All are simple since the quartic has degree4. At p=3, direct residue reduction gives Q≡2 regardless of t; at p=13 its only possible squared root t²=5/4=11 is nonsquare. The mod16 check gives the stated 2-adic valuation.
+
+**Independent lift:** Given any finite set of distinct odd primes satisfying the two quadratic conditions, and any prescribed positive valuations e_p, choose a simple root and lift to p^e_p. Exactly one of its p lifts modulo p^(e_p+1) continues to be a root; choose any of the other p−1. CRT combines those choices into a single full arithmetic progression of t, every member having all valuations exactly e_p. This is a literal common-parameter certificate; it does not just assert isolated local residues.
+
+For every inert prime p≡3 mod4 satisfying the conditions, taking e_p odd obstructs the paired correction Q=a²+b², even for rational a,b. Indeed an inert prime has even valuation in a rational sum of two squares. There are infinitely many such primes: for instance all primes p≡11 mod312 satisfy the two quadratic characters by quadratic reciprocity and are 3 mod4; Dirichlet's theorem gives infinitude of that residue class. Thus the nonlinear Clebsch family realizes simultaneously arbitrarily many distinct inert odd-valuation obstructions to rational pair charts. For sufficiently positive t and center c≥1−min y(t), these remain actual Pollock five-term representations with zero cubic defect and correction cQ(t). This does not imply coverage of all integers, nor does it exclude another center for the same target.
+
+Finite control: all 92 odd primes below500 other than3,13 satisfy the formula, with exceptions checked separately. First inert primes in this range: 11,59,79,83,103,127,199,227. Each has four admissible roots. The proof uses algebra and CRT rather than the finite control.
+
+Archive roots: [Petersen-pair geometry and Sierpinski defect pairs](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/07-reflections/pollock-sierpinski-carry-and-defect-pairs.md), [fivefold boundary and conjugate projection](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/fivefold_boundary_20261018g.md), and [tetrahedral pair refinement](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/tetrahedral_pair_refinement_20261004.md). The two character tests are the two actual quadratic directions of the same quartic, not independent arbitrary residue choices.
+
+Peer bridge: [Kaczynski's migrating-clock composite subcylinders](https://github.com/eliottcassidy2000/each-problem/commit/d611c2613e390cc63abf9004801af784b3566c27) similarly freezes previous valuation registers before forcing another prime. Here the explicit two-character criterion and four simple local roots give direct prescribed odd valuations for all compatible inert primes, without an unbounded search. The finite-dimensional local-to-global CRT succeeds; the global size/defect selector remains the genuine Pollock problem.

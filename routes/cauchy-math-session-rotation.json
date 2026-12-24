@@ -958,11 +958,15 @@
     {
       "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
       "commit": "0d7c2b6cb6618d971bc01d4a2c8f4d5d0ff93dba"
+    },
+    {
+      "id": "dated-2026-12-22_stripped_decimal_period_fibers",
+      "commit": "8f5fd8e8fc92245f8365822e246d4182191a6ba8"
     }
   ],
-  "next_id": "dated-2026-12-22_stripped_decimal_period_fibers",
-  "next_index": 5410,
-  "coverage_note": "232 consecutive historical sessions verified on main; chronological rotation remains active from S163.",
+  "next_id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+  "next_index": 5411,
+  "coverage_note": "233 consecutive historical sessions verified on main; chronological rotation remains active from S163.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -985,5 +989,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_stripped_decimal_period_fibers"
+  "next_source": "sessions/2026-12-22_tournament_score_ferrers_signed_repair"
 }

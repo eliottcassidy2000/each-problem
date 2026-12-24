@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **330/7425**. Next expanded **6266**, base 1564 moore57_shared_edge_boards_20261128. Wrap at 7424→0 until 5936.
+Completed **335/7425**. Next expanded **6271**, base 1569 moore_nested_affine_symmetry_20261128. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -356,3 +356,8 @@ Completed **330/7425**. Next expanded **6266**, base 1564 moore57_shared_edge_bo
 | 6263 | 1561 | moore57_cycle_length_census_20261128 | [Marked four-path response](https://github.com/eliottcassidy2000/each-problem/commit/9900163514dbaa7eadfc594997f013a314473fdf) |
 | 6264 | 1562 | moore57_fibonacci_triangular_branch_cycles_20261128 | [Theta shared-sheet ledger](https://github.com/eliottcassidy2000/each-problem/commit/35446bd984a41aa35fd0c1d059d910241ceb5435) |
 | 6265 | 1563 | moore57_fifteenth_complete_star_20261128 | [Joint orbit trade contraction](https://github.com/eliottcassidy2000/each-problem/commit/4525a05c39c44c316376df18ac1ae37e3cdb626b) |
+| 6266 | 1564 | moore57_shared_edge_boards_20261128 | [Exact strip interaction order](https://github.com/eliottcassidy2000/each-problem/commit/6d8c1bbec8327c8a50a36594dc776f34c885be46) |
+| 6267 | 1565 | moore_chanpak_pentagon_packing_20261128 | [Marked pentagon Walsh energy](https://github.com/eliottcassidy2000/each-problem/commit/4cc64512123425e51ca4fcd64791b7e7d46d8f1e) |
+| 6268 | 1566 | moore_fibonacci_numbers_five_branch_ledger_20261128 | [Balanced derangement closure ledger](https://github.com/eliottcassidy2000/each-problem/commit/8d37884b9d313e9ccabda45ee9f1afedbc2e537e) |
+| 6269 | 1567 | moore_latin_chart_seams_and_repair_distance_20261128 | [Signed repair spectrum and rank](https://github.com/eliottcassidy2000/each-problem/commit/9fa801c75ce4ba27e68e37feb7bc9b3107c1bd51) |
+| 6270 | 1568 | moore_latin_repair_second_neighborhood_20261128 | [Two-contact boundary matching](https://github.com/eliottcassidy2000/each-problem/commit/79e08f80faa5b53fa5039d36e774e86e669c4ca4) |

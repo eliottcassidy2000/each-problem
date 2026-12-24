@@ -2315,9 +2315,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S88",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s88-pascal-ternary-census.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S89",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s89-paley-normalized-edge.md"
     }
   ],
-  "next": "2a5fa818bbf58c5a596ab6a2ccfcd1f09f341d0e",
+  "next": "f40dd9d76ce2bb027ecf652942338830c260de3a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2338,7 +2342,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S89",
+  "next_session_id": "kind-pasteur:2026-03-14:S90",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

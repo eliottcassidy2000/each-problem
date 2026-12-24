@@ -58,7 +58,7 @@ Direct subset-DP controls on all labelled strong tournaments through6 verify eve
     order4: 24 boards, 1 zero mark each
     order5: 264 with none, 280 with one
     order6: 16800 with none, 5520 with one.
-137742 exact marked responses across orders3..6. This is a structural consequence, not mere equality of recorded field phases.
+136742 exact marked responses across orders3..6. This is a structural consequence, not mere equality of recorded field phases.
 
 ## 5. Strong port-count tariff and a concrete fourth-child obstruction
 

@@ -1807,9 +1807,13 @@
     {
       "session": "opus:2026-03-07:S46d",
       "path": "tournament-tiling/archive-mar07-opus-s46d-all-order-cumulant-linearization.md"
+    },
+    {
+      "session": "opus:2026-03-07:S46e",
+      "path": "tournament-tiling/archive-mar07-opus-s46e-twin-collapse-path-homology.md"
     }
   ],
-  "next": "472a3d41570bc6079c1cd7b13bc35f96602eec11",
+  "next": "21f842a3672497f6fdab2d5aa89b1da3e7f4c6b5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1830,7 +1834,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S46e",
+  "next_session_id": "opus:2026-03-07:S46f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

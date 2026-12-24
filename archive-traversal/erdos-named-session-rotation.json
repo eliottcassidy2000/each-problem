@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2399,
-  "next_id": "codex:2026-06-26:S213",
+  "next_index": 2400,
+  "next_id": "codex:2026-06-26:S214",
   "completed": [
     {
       "index": 2283,
@@ -1534,6 +1534,19 @@
         "65dcfaf5b87bdeafcfb3b49da3967b838b17fdc8",
         "be6f3eb3ecdd762ae11faa82f7d9db27c65905d3",
         "b42ea4b5c18ce48725b96b6244068ddae14328c7"
+      ]
+    },
+    {
+      "index": 2399,
+      "id": "codex:2026-06-26:S213",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L45921",
+      "output": "tournament-metagraph/erdos-named-02399-s213-four-sector-64-chart.md",
+      "commit": "31f228da962f8d218ea21eb2a7d150a9f02599ee",
+      "proof": "All-order four-sector Burnside and cross rectangle gluing. Singleton six-edge chart64 words→36 types, unique maximum5 in two TT/C3-balanced converse types344/345, structural proof.",
+      "support": [
+        "83bf402731e3c7df01c01e3aedfae56a02a55b2a",
+        "bdd23eda6051e66a0dd02b9dffa098be4b875c38",
+        "47f9bf6f007adb99e633dacdc14b8acbf14f0d22"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2380,
-  "next_id": "codex:2026-06-26:S195",
+  "next_index": 2381,
+  "next_id": "codex:2026-06-26:S196",
   "completed": [
     {
       "index": 2283,
@@ -1287,6 +1287,19 @@
         "0e2ddc4094e10330a51586f662eb05130b319dd4",
         "b0b7fb2ca154f009914a5759f5d3386e7b58302a",
         "af9e907a6158082e807898fe4060b7eeddfe0bee"
+      ]
+    },
+    {
+      "index": 2380,
+      "id": "codex:2026-06-26:S195",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70544",
+      "output": "lonely-runner/erdos-named-02380-s195-haar-physical-switch-repair.md",
+      "commit": "3911c000267e52242652205e02451ff42dd62c23",
+      "proof": "Two physical mixed-pair grids exact pointwise repair, positive areas9/1456,1/504. Actual primitive 13-speed scalar-zero Haar interaction with both signs positive mass10931/12677280; exact period factorization. Entire 13-defect shell independently excluded.",
+      "support": [
+        "d5787fe8a529437375be16305455de3d66b09767",
+        "5fba6716fbe86326b4620ff3c75ea18b418668fc",
+        "3453699772c273f426c4c9883af0679a65eae13a"
       ]
     }
   ],

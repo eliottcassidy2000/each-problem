@@ -1,0 +1,20 @@
+# Joint hard-core pressure on full-tiling deletion cards
+
+Source [KPS S13](https://github.com/eliottcassidy2000/math/commit/5c8edd32f63b42a394eb23c77f8417ccd3088fc6). The archived general statistical-physics analogy does not give an all-tournament convergence theorem. The full-tiling conflict graph proved in S12 does give an exact soluble regime for any positive activity, even when claws occur.
+
+Let Z_n(y,λ)=∑_{R⊆[n]}y^{n−|R|}∑_{P}λ^{|P|}, where P is any vertex-disjoint odd-cycle pack of the induced full-tiling card. Every configuration is a unique word of three tile types: retained empty singleton (weight 1), deleted singleton (weight y), and retained odd interval length L≥3 (weight λ). Hence
+
+∑Z_n z^n = 1/[1−(1+y)z−λ z³/(1−z²)].
+
+The exact number with k cycles, d deletions is ∑_{s≥0, h=n−3k−2s≥d} binom(s+k−1,k−1) binom(h+k,k) binom(h,d), with k=0 restricted to s=0 and first factor 1. Proof: distribute the excess 2s over k ordered odd lengths; interleave k intervals and h singleton tiles; choose d singleton positions as deletions. At λ=2 this recovers S11's Hamilton deck by its direct recurrence, no universal OCF assumption needed. At n=12,k=2,d=3 there are 680 configurations.
+
+## Pressure and joint CLT
+For y,λ>0, let r be the unique solution in (0,1) of (1+y)r+λr³/(1−r²)=1. The positive-coefficient tile generating function f has strictly increasing f(r); the pole is simple and uniquely minimal since tile length 1 has positive weight and equality in the triangle inequality for f(z)=1 requires z/r=1. Rationality gives Z_n=(r f'(r))^−1 r^−n(1+O(η^n)), η<1. This remains locally analytic and uniform under complex perturbation y→ye^s, λ→λe^t by isolation of the simple root. Thus pressure is −log r.
+
+Use a single random tile with probabilities r (retained singleton), yr (deleted singleton), λr^L (odd L≥3). Let L be length, D and K be deletion and cycle indicators. Write μ=E L, δ=E D/μ, ρ=E K/μ. The marked count has mean n(δ,ρ)+O(1) and covariance nΣ+O(1), with Σ=E[(D−δL,K−ρL)(D−δL,K−ρL)^T]/μ. To see this differentiate the normalization ∑w_j r^L=1 in log fugacities: first derivatives of −log r are the reward densities, and second differentiation gives the residual covariance above. The analytic pole approximation gives the centered, √n-scaled Gaussian limit by Taylor expansion of the joint characteristic function. Σ positive definite for y,λ>0: if a residual linear combination vanishes on every tile, the retained singleton forces its length coefficient to vanish, deleted singleton then forces the D coefficient zero, and an odd interval forces K coefficient zero. For y=0 use only the K coordinate. This is an exact pressure/CLT for the explicit family, not a statement on arbitrary tournaments or Gibbs uniqueness in higher dimensions.
+
+At (y,λ)=(1,2), r=√2−1, μ=√2, ρ≈0.1213203436, δ≈0.2928932188, Var K/n≈0.0520382004, Cov(D,K)/n≈−0.0814754520. At (0,2), ρ≈0.1987765447 and Var K/n≈0.0392241243. The mean deletion density in the weighted ensemble is not independent fair deletion.
+
+Replay: through n=12 all 8191 retained subsets, evaluated independently using an odd-interval pack recurrence on each retained run, then aggregated and compared to the explicit binomial sum in every (k,d) bin. All agree.
+
+Three archive bridges: [lattice gas dictionary](https://github.com/eliottcassidy2000/math/commit/bb4b25f1b9791286371cd99b376a3d9aa934f5de), [first-return isolation](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md), [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1). Compare [Littlewood's size-biased tiling CLT](https://github.com/eliottcassidy2000/each-problem/commit/7cb022aaa4f0eb3958957c5ca832fd2c10227339) for a different random ensemble. Here renewal weights identify the full analytic pressure rather than only a leading score projection.

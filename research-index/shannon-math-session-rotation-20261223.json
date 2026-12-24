@@ -1751,10 +1751,18 @@
       "output": "chan-pak/shannon-s268-strong-interacting-ca-dyadic-seam.md",
       "commit": "1035037192355a3f3154505aefadea10fccc8ce6",
       "proof": "Globally strong rigid interacting CA family with exact old scalar bin partition, dyadic two-color wrapper, 1024 actual subset DP and 8190 word checks."
+    },
+    {
+      "index": 5324,
+      "raw_index": 5329,
+      "id": "S269",
+      "output": "chan-pak/shannon-s269-fixed-score-mixed-two-seven-adic-ports.md",
+      "commit": "7ff28977da98f27c926012af81bb89fce09ab750",
+      "proof": "Strong fixed-score physical exact 7-valuation plus arbitrary dyadic and normalized seven-adic unit residues; 344736 arithmetic pair checks."
     }
   ],
-  "next_index": 5324,
-  "next_id": "S269",
+  "next_index": 5325,
+  "next_id": "S270",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1783,6 +1791,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5329,
+  "raw_next_index": 5330,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,23 @@
+# S9: exact record-time cycle lemma and sharp logarithmic tail exponent
+
+Source [S9](https://github.com/eliottcassidy2000/math/commit/9b8ef0b9b58d41fa92ca46a5cab5ec725ba7bac5), [corrected expense note](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_expense_diophantine_20261005.md). Its natural-density formula and normalized upper-approximation records are proved; the unsupported stretched exponential in Q was withdrawn.
+
+Let α=log₂3, A_l=ceil(lα), q_max(l)=ceil(l/(A_l−lα)). A strict record l is one for which A_l/l is smaller than all earlier A_j/j (equivalent to a strict rate record by corrected S9). Define N(l,A) as the number of positive valuation compositions with total A and all proper prefix sums <jα.
+
+**Theorem 1 (exact count at EVERY record).** N(l,A_l)=binom(A_l−1,l−1)/l.
+Proof: A_l/l is reduced, or its reduced smaller denominator supplies an earlier upper approximation no worse. For j<l, α<A_l/l<A_j/j implies floor(jA_l/l)=floor(jα). Thus valid compositions are precisely those with prefix sum <jA_l/l. Consider each positive composition of A_l and length l cyclically. Center increments a_i−A_l/l, of total0. Every pair of proper prefix sums including S_0 is distinct by coprimality. Starting after the unique maximum of the l partial sums gives exactly one rotation with all proper sums negative. No rotations have smaller period, again by coprimality. Count necklaces: exactly binom(A_l−1,l−1)/l. l=1 is immediate. This is the exact marked ballot count; no appeal to approximate independence.
+
+**Theorem 2 (sharp exponential in the intrinsic record-time)**. For integer Q≥1 let L(Q)=min{l:q_max(l)>Q}. This exists since q_max(l)≥l+1 and is necessarily a record by S9. Let D(Q) be density among odd sources whose own first literal descent has rate >Q (corrected S9 establishes the exact series). Set
+    t=2(α−1)/α ∈(0,1), θ=(α−1)t^(−α)=0.9465045768... .
+Then
+    c L^(−3/2) θ^L ≤ D(Q) ≤ θ^(L−1)
+with an absolute c>0; equivalently log D(Q)=L(Q) log θ + O(log L(Q)).
+Lower bound: the type (L,A_L) alone has mass 2^(−A_L)binom(A_L−1,L−1)/L by theorem1 and the cylinder series. Stirling with A_L=αL+O(1) gives a uniform positive lower constant times L^(−3/2)θ^L: exponential rate is exp(α lnα−(α−1)ln(α−1)−α ln2)=θ. Upper: every eligible type has length≥L, hence the coefficient process survives L−1 steps. Independent geometric valuations in the finite Haar-cylinder model have E[t^a]=t/(2−t)=α−1. Since sum <α(L−1), Markov gives θ^(L−1). Corrected S9's uniform-tail proof already legitimates the natural-density series. These inequalities recover the leading exponential rate exactly, in the actual arithmetic clock; they do NOT assert L(Q)∼√Q or a stretched exponential in Q. Nonrecord types still generate jumps.
+
+Exact DP validation through l=400: maintain counts of all proper positive compositions with prefix total ≤floor(jα), update by cumulative sum. At depth l calculate sum of surviving length l−1 states with total <A_l, since terminal exponent is then uniquely A_l−total. Detect upper records by integer cross multiplication; A_l=bitlength(3^l). 126,914 DP cells and 11 records agree with exact binomial formula:
+```json
+[{"l":1,"A":2,"n":"1"},{"l":3,"A":5,"n":"2"},{"l":5,"A":8,"n":"7"},{"l":17,"A":27,"n":"312455"},{"l":29,"A":46,"n":"38036848410"},{"l":41,"A":65,"n":"6113392816333320"},{"l":94,"A":149,"n":"1851651965537096155939804262166579952960"},{"l":147,"A":233,"n":"993635499326765498246069027087455786762500240652152536226007160"},{"l":200,"A":317,"n":"656806675415484094200100898233709221596805033311728420917526057942832163142676382702260"},{"l":253,"A":401,"n":"484191448994484140914487401835997466375231964300210692319031468405637828920909218877274033366812531028910004800"},{"l":306,"A":485,"n":"381768687590501342719113296902203476284823783911185165650970497613109977075495867013208702756690177216983766251062051490153778562647128"}]
+```
+The first 5,8 census mass is7/256, next 17,27 is312455/2^27; the formula removes DP at record depths.
+
+Cross-links: S6 minimal Beatty suffix, S7 finite-height exception, Mac S167 root packet indexed products, and peer [Euler S228 rooted empty-edge census](https://github.com/eliottcassidy2000/each-problem/commit/60823c7a22179ca1de81ba34d8b8c9181e6946da) as another exact marked cyclic-orbit division. Unlike periodic assignments there, coprimality forces free rotation here. [Hardy S303](https://github.com/eliottcassidy2000/each-problem/commit/6023b20ad0ef137a952480a46b16ef238c08fbdf) similarly requires actual orbit action, not raw division. No chain-rate tail or universal Collatz result.

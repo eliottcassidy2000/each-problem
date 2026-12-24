@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **375/7425**. Next expanded **6311**, base 1609 exact_prime_error_register_symmetry_20261129. Wrap at 7424→0 until 5936.
+Completed **380/7425**. Next expanded **6316**, base 1614 hexacontaheptagon_cyclotomic_paley_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -401,3 +401,8 @@ Completed **375/7425**. Next expanded **6311**, base 1609 exact_prime_error_regi
 | 6308 | 1606 | elliptic_point_tournaments_4_10_11_20261129 | [Prime-power Galois rule census](https://github.com/eliottcassidy2000/each-problem/commit/1ba7719cddb74d7cc085932a0c48b367b05c7ba8) |
 | 6309 | 1607 | erdos11_exact_density_square_phase_refinement_20261129 | [Prime-digit cover peeling](https://github.com/eliottcassidy2000/each-problem/commit/06993dc8880c8b1777e2530752bbe09ddfd08008) |
 | 6310 | 1608 | erdos_11_23_51_square_sum_25_32_20261129 | [Triangle count and deletion exponent](https://github.com/eliottcassidy2000/each-problem/commit/6db9be674743d24eb8dbb00384f140c7f07cdfc0) |
+| 6311 | 1609 | exact_prime_error_register_symmetry_20261129 | [Sparse prefix reconstruction budget](https://github.com/eliottcassidy2000/each-problem/commit/e1a3b8777ad649e059ea09f9113ab96bab9cdf65) |
+| 6312 | 1610 | fermat_polygon_chanpak_moore_20261129 | [Arbitrary odd seven-flank decomposition](https://github.com/eliottcassidy2000/each-problem/commit/1c96831d457d3f28ac1692cb767b804a7d905d9c) |
+| 6313 | 1611 | fermat_polygon_diamond_norms_20261129 | [Sharp near-unit Pell connectors](https://github.com/eliottcassidy2000/each-problem/commit/94376eeffd1fc2b8efd48b31dd22baf3980c0ce3) |
+| 6314 | 1612 | gauss_zeckendorf_sevenfold_20261129 | [Two-cover dyadic inverse fence](https://github.com/eliottcassidy2000/each-problem/commit/c32e825af8df7f78f5f0cf774571eef4a7b9ec30) |
+| 6315 | 1613 | hadwiger_pollock_closing_bits_20261129 | [Doubled skew spectral inversion](https://github.com/eliottcassidy2000/each-problem/commit/276b6ec1b11185913ea8e9adf1cb437b21b3be85) |

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 0,
+  "next_index": 1,
   "completed": [
     {
       "index": 5227,
@@ -1125,6 +1125,12 @@
       "id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
       "commit": "a7925897e13d06f2d2cf8b768c1bb1c1d3420c15",
       "path": "collatz/hardy-odd-reserve-second-cooling-cylinders.md"
+    },
+    {
+      "index": 0,
+      "id": "kind-pasteur:2026-03-05:S1",
+      "commit": "06a13406f11bfddca4d47bfe0b6bf06cefd341bb",
+      "path": "tournaments/hardy-drt-three-four-cycle-deletion-law.md"
     }
   ],
   "initial_manifest": {

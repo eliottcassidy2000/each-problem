@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2449,
-  "next_id": "codex:2026-06-27:S260",
+  "next_index": 2450,
+  "next_id": "codex:2026-06-27:S261",
   "completed": [
     {
       "index": 2283,
@@ -2184,6 +2184,19 @@
         "a7b4b7d0e64fdf9094c74bf0715554024b4675b9",
         "f1ccd62534273686739c8f4d1d99c0e91bded7f8",
         "591075911602e1b376d4bb69c6f0c528c1434286"
+      ]
+    },
+    {
+      "index": 2449,
+      "id": "codex:2026-06-27:S260",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "tournament-structure/erdos-named-02449-s260-odd-card-completion-and-mod8-debt.md",
+      "commit": "394a1897f6aa24849206e55002c1e29daab1851d",
+      "proof": "Division-free even-card completion from odd cards; abstract residue code; exact D1 mod4 and D1/D3/disjoint-pair mod8; sharp n6 one-deletion alias H29/33; 1031642 checks",
+      "support": [
+        "44a0ff23cb7d44e16b7aef44483d6683e50686fb",
+        "f52db5105af1ee1e47f8faaa1639383a31fdc2e9",
+        "0792c956fca07646417fec835fc2d9d4b8023ea7"
       ]
     }
   ],

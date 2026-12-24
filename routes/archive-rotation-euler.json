@@ -3155,9 +3155,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n3",
       "path": "chan-pak/archive-20260316-paley-crt-arc-address.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n4",
+      "path": "chan-pak/archive-20260316-cuboid-residue-barrier-counterexamples.md"
     }
   ],
-  "next": "b5b5f63552ceade2a0f34e074b8820fb157d8f6c",
+  "next": "99d6b122dbcee9b97c70c65b4a8a1f68fd1274be",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3178,7 +3182,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n4",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n5",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

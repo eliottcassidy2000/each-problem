@@ -1775,10 +1775,18 @@
       "output": "chan-pak/shannon-s271-independent-boundary-limit-and-negative-pressure.md",
       "commit": "7320892e8153be588ca70459d210ae1e8579ffe1",
       "proof": "Exact limiting two-independent-boundary distribution for fixed iid core/spine support; universal full-rank coupling; one-core negative pressure and threshold."
+    },
+    {
+      "index": 5327,
+      "raw_index": 5332,
+      "id": "S272",
+      "output": "yang-mills/shannon-s272-z2-flux-code-and-poisson-sheet-limit.md",
+      "commit": "9c8a177c7d475c2b43751fd512c1c939d305aaf8",
+      "proof": "General finite Z2 relation-code Wilson transform, exact covariance/TV on closed surfaces, even-parity Poisson curvature limit; 10350 exact controls."
     }
   ],
-  "next_index": 5327,
-  "next_id": "S272",
+  "next_index": 5328,
+  "next_id": "S273",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1807,6 +1815,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5332,
+  "raw_next_index": 5333,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

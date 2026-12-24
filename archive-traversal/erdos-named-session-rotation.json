@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2424,
-  "next_id": "codex:2026-06-26:S238",
+  "next_index": 2425,
+  "next_id": "codex:2026-06-26:S239",
   "completed": [
     {
       "index": 2283,
@@ -1859,6 +1859,19 @@
         "6f4ecb782da39ab29e2d4342ffb6a8ca8d991a21",
         "131c663afafcfa3d9632ad83be1f0872ce8e958a",
         "8d3a3c33f7109678e0cdaea9833c8d7d409eabad"
+      ]
+    },
+    {
+      "index": 2424,
+      "id": "codex:2026-06-26:S238",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02424-s238-parallel-serial-carrier-obstruction.md",
+      "commit": "321031513d9af6f17a76e97b7eec71e68e6d6d53",
+      "proof": "8 optimal nine-carrier unions,4 repay all lost axes; serial impossible unprotected, exact one-axis protected topology or formal exit schedules restore all25.",
+      "support": [
+        "fe6f14bf0c02275e5f54b64a30d482eba332aacd",
+        "a253e80cd31274f5c227550a04b1cf24446fc66d",
+        "7bca89d4b97bb9c85ad3d4f5b0be3d49e3b74866"
       ]
     }
   ],

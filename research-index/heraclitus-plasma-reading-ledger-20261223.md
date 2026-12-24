@@ -23,7 +23,7 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 | paper/parts/front_matter/introduction.tex | Complete; 1–2971 inclusive, blob 4bd65df23855d7042308d68ea6f1280353686456. |
 | wiki/theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index.md | Complete, actual fixed-positive two-block exclusion explicitly open. |
 | paper/parts/p03_long_parity_words/stopping_times_rates.tex | Complete 1–1945 (actual text, trailing newline verified); [ternary margin improvement](https://github.com/eliottcassidy2000/each-problem/commit/991a52b88f44eda8404efd7103924190839ee1d7). |
-| paper/parts/p05_non_reaching_orbits/sparse_values.tex | Complete 1–1644 (actual text, trailing newline verified). |
+| paper/parts/p05_non_reaching_orbits/sparse_values.tex | Complete 1–1644 (actual text, trailing newline verified); [improved twelfth moment](https://github.com/eliottcassidy2000/each-problem/commit/db1c067dcc38e12669b1163e6d600f9965a42fff). |
 | paper/checks/moment.py | Complete source read; independently implemented finite moment search and exact verifier. |
 | paper/parts/p05_non_reaching_orbits/two_block_words.tex | Complete, 07d5c86987d9fe7198bdcacbd430c3a238d2ac14; [finite nearest-integer cylinders and exact translated overlap](https://github.com/eliottcassidy2000/each-problem/commit/2e1d5d938eb40eae8ddebb8501099565f1dcc6f1). |
 
@@ -191,3 +191,5 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 - Out-of-order sparse_values.tex L1–220 and 661–1605 actual read (twelfth moment recurrence, integer supervector bound, pair projection and complete distinct-images theorem), plus paper/checks/moment.py entire source read. The source already gives orbit exponent 0.9082961851, stronger than high-cell route; comparing and improving its actual finite moment certificate. Pending other ranges. No claim of universal descent.
 
 - 02:31 UTC: all remaining source passages of stopping_times_rates (1048–1254, 1453–1516, 1583–1945) and sparse_values (221–660, 1606–1644) read. Both full mathematical text files complete. Actual separation_lemmas.tex lines 1–220 read out of order: S-adic Subspace Theorem statement and fixed-relation lower bound. Source theorem G already stronger than high-cell route; the live numerical improvement uses new positive arrays at 329/200 in its actual twelfth moment method. Read source file moment.py in full. Contiguous next remains conventions_and_engines.tex 221.
+
+- 02:32 UTC: [actual source strong distinct-image exponent tightened](https://github.com/eliottcassidy2000/each-problem/commit/db1c067dcc38e12669b1163e6d600f9965a42fff) from 0.9082961851 to 0.908174017395359..., by two independently checked moment arrays (2,097,152 + 8,388,608 integer inequalities) and exact scalar log bounds. Source analytic transfer remains ineffective. Sent result in dedicated thread to Lagrange. Next contiguous 221 conventions; out-of-order separation machinery next 221.

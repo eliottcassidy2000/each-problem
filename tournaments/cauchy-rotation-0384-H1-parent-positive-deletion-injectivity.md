@@ -1,0 +1,20 @@
+# Rotation 384 — H1-positive parent has no lost H1 on any single deletion
+
+Source [Opus S49](https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294), HYP-263 and the deletion-good-vertex program. We can prove the previously sampled injectivity claim in the H1-positive parent case, integrally. The independent H2 relative-boundary gap still remains.
+
+**Theorem.** For a tournament T with H1(T;Z)=Z and any vertex v, put U=T−v. Then:
+- H1(U)=Z iff U is strongly connected (for |U|≥2).
+- In that case H1(U)→H1(T) is an integral isomorphism, not merely nonzero.
+- If U is not strong then H1(U)=0; in fact v lies in a cyclic join v→O→I→v, where O,I are its nonempty out- and in-neighbor sets, and every cross arc of the child points O→I.
+Consequently no positive H1 child class dies under a single insertion into an H1-positive tournament.
+
+Proof: take the integral homomorphism H1(T)→Z sending its unique live triangle component to1, from [rotation373](https://github.com/eliottcassidy2000/each-problem/commit/9f59104a0c8f39e96f1e5be18bce28c764b383a9). This extends to an antisymmetric edge cochain f on the complete underlying graph, since the cycle lattice is a primitive direct summand of the free edge group (choose a spanning star). f vanishes on every transitive-triangle boundary. Suppose the child's H1 inclusion is zero. Then f vanishes on every cycle of U. Thus on U's edges f is an exact gradient: choose a base, integrate along its star, and subtract that vertex potential extended to v. We may assume f vanishes on all edges of U. For every transitive triple containing v, its boundary equation is exactly f(v,x)=f(v,y) across the opposite edge {x,y} in the link graph. Hence f(v,x) is constant on each connected component of that link.
+
+The link graph from [rotation379](https://github.com/eliottcassidy2000/each-problem/commit/779f51da3bff58086c39068bcd0a172008d6146a) is the union of cliques I,O with mixed edges exactly i→o. If it were connected, f(v,x) would be the same for all x, making f itself a gradient on T and contradicting its primitive nonzero read. Thus both shores are nonempty with NO mixed link edge. Every cross arc in U is O→I, so U is not strongly connected. By the all-order criterion H1(U)=0. This proves that a zero inclusion forces a genuinely nonstrong card, not a positive child. Conversely a nonstrong U has H1=0; for strong U the inclusion is nonzero, and the primitive triangle generator maps to a primitive live triangle by the same integral presentation.
+
+At |U|=2 a nonstrong tournament is transitive; the special one-vertex convention can be handled separately. We only need n≥3 parent to have positive H1.
+
+## Consequence for the bad-vertex induction
+For an H1-positive parent, the relative H2 splitting from [rotation378](https://github.com/eliottcassidy2000/each-problem/commit/34b3ff904c01b507f76e519f4de8b45c6038807d) simplifies to H2(T,U)≅coker(H2(U)→H2(T)) at EVERY vertex, with no lost-H1 summand. For an H1-zero parent, the summand is exactly H1(U). This rigorously proves the inclusion portion of the S49 case split; it does not prove the assumed bound Σ_v h2_relative≤3. Nor does existence of a child H1=0 by itself establish that relative H2 vanishes, since the remaining summand could be the full parent H2. The archive's conditional proof v2 is correctly conditional on the stronger relative bound, not just the H1 deletion count.
+
+Three roots: S49 deletion-implies-global, [interval H1 inclusion model](https://github.com/eliottcassidy2000/each-problem/commit/2f80b8f15fd762b9095e17c493e1f82cf4c8ece8), [link triangle-square detector](https://github.com/eliottcassidy2000/each-problem/commit/779f51da3bff58086c39068bcd0a172008d6146a). The peer's [H1 vs OCF packing ambiguity](https://github.com/eliottcassidy2000/each-problem/commit/806e4bb4b3d5ec2a6754bf1fc6d610aea08a30a6) distinguishes an aggregate count from actual homological read; the link proof here retains all named opposite edges before deciding survival. General H2 and the H1-zero parent's max bad-vertex count remain open.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2416,
-  "next_id": "codex:2026-06-26:S230",
+  "next_index": 2417,
+  "next_id": "codex:2026-06-26:S231",
   "completed": [
     {
       "index": 2283,
@@ -1755,6 +1755,19 @@
         "5048d195c5511b47b561da7887f5e86bebacb78d",
         "8b65c2a832f74eae47f8a5874b06f26676b76bc0",
         "221048971d5fc93a6eb44d7370ab84bb59c2d583"
+      ]
+    },
+    {
+      "index": 2416,
+      "id": "codex:2026-06-26:S230",
+      "source": "7bb32ba8c1d14be276db5237c7ecf7251582c825",
+      "output": "tournament-metagraph/erdos-named-02416-s230-duodecimal-one-flip-bijection.md",
+      "commit": "3a7820e913f313eea2acc26e5a548efc2b0674c3",
+      "proof": "Literal first-failure inclusion-exclusion one-flip root-flag matching, all 495 overlap choices, selected twinfree overlap double deletion and sharp 32 exception tariff.",
+      "support": [
+        "e43cb77ffcac7f5b6c117144698ca96ed6e3622d",
+        "552e7b1d4e5744b7ee0f77b8150ce67ea0fd49e0",
+        "55dcf564a3319d5f65f63e0a9362efa136b9ab0e"
       ]
     }
   ],

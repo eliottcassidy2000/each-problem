@@ -627,4 +627,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 310 | 5339 | S292 | [Exact independent random-port stopping law](../tournament-metagraph/nemenyi-s292-exact-independent-random-port-stopping-law.md) — f433d24376ecbf2653a00b5da44710a5e8bbbfa5 |
 | 311 | 5340 | S293 | [Joint prime context obstruction](../chan-pak/nemenyi-s293-joint-prime-context-obstruction.md) — bad91995c6c838e4e2afe47bcd586929dcc46aa0 |
 
-Current next index **5341 = S294**, completed **311/5432**.
+| 312 | 5341 | S294 | [Half-size exact context evaluator](../chan-pak/nemenyi-s294-half-size-context-evaluator.md) — a80a47d253e180fbb496637d7f8c03ca506e9bd0 |
+| 313 | 5342 | S295 | [All odd-prime selective excursion sharpness](../chan-pak/nemenyi-s295-all-odd-prime-selective-excursion-sharpness.md) — 845928ebd6bb82ef177a40b9d7349f59f87f3548 |
+
+Current next index **5343 = S296**, completed **313/5432**.

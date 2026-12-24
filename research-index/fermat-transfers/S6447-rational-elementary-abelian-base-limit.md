@@ -1,0 +1,7 @@
+# No higher elementary-abelian rational Galois change of base
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/rational_branch_collision_20261130/README.md
+
+The source proves no rank gain on a quadratic rational reparameterization of its rank-three elliptic seed and separately treats biquadratic changes of rational parameter. These exhaust nontrivial elementary-abelian 2-Galois rational parameter changes in characteristic zero.
+
+Proof: if Q(u)/Q(t) with t a rational function of u is Galois, its automorphisms act faithfully in PGL2(Q), since automorphisms of Q(u) over Q are Möbius maps. Extend scalars to algebraic closure. For any chosen nonidentity involution of an elementary abelian subgroup, change the projective basis to diagonalize it as z→−z. Every commuting projective transformation preserves or swaps its two fixed points 0,∞, hence is z→az or z→a/z. The subgroup preserving both points individually contains only z→z and z→−z, because it has exponent two. It has index at most two, so the full group has order at most four. Any higher elementary-abelian base extension necessarily leaves the rational Galois domain (e.g. a positive-genus source), or is not Galois in the indicated way. This does not rule out cyclic higher-order maps, nongalois higher-degree maps, or rank gains there. The rank exclusion is inherited from the specific quadratic and biquadratic source theorem; no arithmetic claim about all elliptic curves is intended.

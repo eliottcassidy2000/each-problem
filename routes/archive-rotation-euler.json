@@ -2919,9 +2919,13 @@
     {
       "session": "opus:2026-03-15:S89c",
       "path": "chan-pak/archive-20260315-nud-forward-conditional-exact.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90",
+      "path": "chan-pak/archive-20260315-one-return-characteristic-edge-recurrence.md"
     }
   ],
-  "next": "1850f26b570d7457dfabfaacc05bd1f6cae69039",
+  "next": "dc318274e8a5c263daf5a09b47364407144b79fa",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2942,7 +2946,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90",
+  "next_session_id": "opus:2026-03-15:S90b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2511,9 +2511,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S108f",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s108f-path-cycle-distance.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S108g",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s108g-maximal-succession-blocks.md"
     }
   ],
-  "next": "d03644f1e4e94a74e8519c738df178b439fe4667",
+  "next": "9dba7d377faf4f1e70b7fe1ce29e985933136aa6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2534,7 +2538,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S108g",
+  "next_session_id": "kind-pasteur:2026-03-14:S108i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

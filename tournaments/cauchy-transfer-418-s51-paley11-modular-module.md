@@ -1,0 +1,30 @@
+# S51 transfer: the modular Paley(11) homology is now explicit
+
+Historical source: https://github.com/eliottcassidy2000/math/commit/8ada0357b6ebab5df6f4f41372088e3daf7aa1ee (kind-pasteur, 2026-03-10 S51, research synthesis). The immediately preceding archived S50 is https://github.com/eliottcassidy2000/math/commit/5066a1047fd3b11230fbdc6195b231e61a0a1e42. S51 explicitly asked to prove equality of the Ω eigenspace dimensions. The literal forbidden-face root split settles that question for *every* freely acting vertex group and all fields, since the first face is always allowed. The rational S50 result was independently verified in https://github.com/eliottcassidy2000/each-problem/commit/d11085480cdd829ca3e7937416459c48d9a5f87a. Here we extend it to the defining characteristic, not by pretending semisimplicity.
+
+## Result
+For Paley(11) in the distinct-vertex convention, over k=F11, write R=k[C11]=k[x]/(x^11), where x=g−1. Then H0=k, H5=k^5, H6=k^4⊕R, and all other H_j vanish. In particular the dimensions are the rational Betti numbers, but the H6 module is not the direct sum of five trivial copies and the augmentation ideal.
+
+## Proof
+1. The exact full ordinary raw boundary ranks computed over F11 in degrees 1..6 are 10,100,615,3070,12330,39365. Forbidden ranks are 0,55,440,2475,10670,35970. Thus the actual Ω boundary ranks are 10,45,175,595,1660,3395. Since the Ω dimensions were 11 times (1,5,20,70,205,460,700,690,450,180,30), degrees 0..5 give (1,0,0,0,0,5). The minimal local-ring complex from the preceding note has ranks (1,1,1,1,1,5,5), no higher degrees, so Euler characteristic 11 forces β6=15.
+2. Integral forbidden matrices have the same ranks in Q and F11 by the root rank calculation. Their nonzero Smith factors are prime to 11; hence reducing the integral Ω chain groups modulo 11 commutes with the kernel. Every Betti number now equals its rational value, so the integral universal coefficient exact sequences show no 11-primary torsion in any H_j. In degree five, the rational calculation shows translation is the identity. Since integral H5 localized at 11 is torsion-free, its action is the identity as well; its mod 11 reduction is k^5, by the UCT and the absence of 11-torsion in H4.
+3. Split all unit entries in the differentials over the local ring R as in the prior note; this gives the minimal complex with ranks listed above. In degrees 0..4 the homology forces d1,d2,d3,d4 to have respective image dimensions 10,1,10,1 (by ordinary vector-space rank recursion). The minimal d5:R^5→R has image dimension 10, hence its image ideal is xR. Invertible coordinate operations put d5 in the form (x,0,0,0,0). Then ker d5 ≅ k⊕R^4, of dimension 45. Since H5 is trivial of dimension 5, im d6 contains x ker d5 of dimension 40, and is equal to it by rank. Hence im d6≅(xR)^4. A surjection from R^5 onto (xR)^4 has kernel k^4⊕R: choose four lifts of minimal generators, extend to a basis of R^5 by Nakayama, then subtract a combination of the first four basis vectors from the fifth to make its image zero. On the first four coordinates the kernel is x^10R in each. There is no d7 in the minimal complex, proving H6≅k^4⊕R.
+
+This is a true modular gluing phenomenon: the `Q^5 ⊕ Q(ζ11)` rational decomposition does not reduce componentwise to five trivial and one augmentation summand.
+
+## Full raw modular replay
+JavaScript (define notify=console.log): unlike the Fourier code, the raw words are actual vertices, not normalized modulo translation. No floating-point rank or guessed stability bound.
+
+```javascript
+function charRank(p,q,t){let Q=new Set(Array.from({length:p-1},(_,i)=>(i+1)**2%p)),arc=(a,b)=>Q.has((b-a+p)%p),P=[[[0]]];for(let j=1;j<p;j++){let L=[];for(let w of P[j-1])for(let x=0;x<p;x++)if(!w.includes(x)&&arc(w.at(-1),x))L.push([...w,x]);P.push(L)}let inv=new Int32Array(q);inv[1]=1;for(let i=2;i<q;i++)inv[i]=(q-Math.floor(q/i)*inv[q%i]%q)%q;let pow=[1];for(let i=1;i<p;i++)pow.push(pow.at(-1)*t%q);
+function rank(input,n){let rows=input.map(r=>new Map(r)),cols=Array.from({length:n},()=>new Set),todo=[];rows.forEach((r,i)=>{if(r.size===1)todo.push(i);for(let j of r.keys())cols[j].add(i)});let count=0;for(let i of todo){let r=rows[i];if(r.size!==1)continue;let j=r.keys().next().value;count++;for(let h of cols[j]){rows[h].delete(j);if(rows[h].size===1)todo.push(h)}cols[j].clear()}let B=new Map;rows=rows.filter(r=>r.size).sort((a,b)=>a.size-b.size);for(let r of rows){while(r.size){let i=Math.min(...r.keys()),s=B.get(i),x=r.get(i);if(!s){for(let[k,v]of r)r.set(k,v*inv[x]%q);B.set(i,r);break}for(let[k,v]of s){let a=((r.get(k)||0)-v*x)%q;if(a<0)a+=q;if(a)r.set(k,a);else r.delete(k)}}}return count+B.size}
+P=P.map(L=>L.flatMap(w=>Array.from({length:p},(_,a)=>w.map(x=>(x+a)%p))));let ans=[];for(let j=1;j<=6;j++){let M=new Map,F=new Set,allowed=new Set(P[j-1].map(w=>w.join(",")));for(let[i,w]of P[j].entries())for(let k=0;k<w.length;k++){let u=w.filter((_,h)=>h!==k),a=u[0];let s=u.join(",");if(!M.has(s))M.set(s,new Map);let R=M.get(s),v=((R.get(i)||0)+(k%2?q-1:1))%q;if(v)R.set(i,v);else R.delete(i);if(!allowed.has(s))F.add(s)}let fs=rank([...F].map(s=>M.get(s)),P[j].length),ds=rank([...M.values()],P[j].length);let r={j,a:P[j].length,F:fs,D:ds};ans.push(r);notify(r)}return{p,q,t,ans}}
+console.log(charRank(11,11,1))
+```
+
+## Three independent historical lenses
+- S51's small-prime rank audit: a nonzero minor modulo a prime is a lower bound in characteristic zero, not a general rank-stability theorem.
+- S50's per-eigenspace table: rational modules retain the nontrivial character separately; the modular free leg glues it to a trivial constituent.
+- March 9 cut/cycle separation (https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md): failure of a canonical direct sum in the bad characteristic is an exact analogue, not an arithmetic coincidence.
+
+Peer comparison: https://github.com/eliottcassidy2000/each-problem/commit/c5b7d5a4adbb1c688451062caec1c2234bb3dd84 keeps endpoint transport rather than independent slot loads. The local-ring homology also needs transport before reducing its mode labels.

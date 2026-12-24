@@ -1,0 +1,72 @@
+# S187 extension: logarithmic named-order readout by paired subset queries
+
+**Proved:** actual logarithmic two-port query reconstruction of a prescribed transitive module in an isolated SCC or ordered exterior; arbitrary fixed quotient paired subset response identity; exact high color-evaluation decoder and lower bounds. The strong three-state gate has additional finite-exact subset decoding through stated sizes, not an all-order injection assertion. General full named reconstruction remains open.
+
+Read [S187](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S187.md) synthesis, collision, converse, gate, prime12 proofs. Its r singleton queries recover a transitive module in every fixed quotient, and its exact active-SCC localization multiplies response by the Hamilton counts of ordered exterior blocks. Here we batch the names into binary digit subsets rather than querying all ranks separately. The later literature/source parity closure of a single internal module converse is not a new result of this pass.
+
+## 1. Two actual reads of a subset in a transitive module
+
+Let M=TT_r in its unknown named order, ranks i=0,...,r−1. Fix a physical subset W, and put f=sum_{i in W} 2^i, s=f mod2. Let J(f) be the exact joint two-cover statistic from S182/183, with J(0)=0, J(2k)=J(k), J(2k+1)=J(k)+k+(k mod2). Attach x→y, both uniformly incident to the exterior like the old module. In both queries x loses to W and beats the other old module vertices.
+
+- Plus read: y beats all old module vertices, so y is a one-vertex transitive prefix and x is the rooted apex with W marked.
+- Minus read: every old module vertex beats y, so y is a sink after the old module and x.
+
+For the isolated enlarged module:
+```
+H_+(W)=1+2f−J(f)
+H_−(W)=1+f−J(f)−s.
+```
+Indeed for one inserted apex, Hamilton words beginning with it contribute 1−s, ending with it give the marked Hamilton endpoints, and interior words correspond to two-slot covers with first endpoint marked and second start unmarked. Their total is 1−s+F−J with F=f. The minus extra vertex y is a sink and does not change that count. For plus, y is a leading unmarked singleton in the transitive old order, doubling F, leaving J invariant, and setting the first-position mark to zero. The empty W is allowed and both reads equal1.
+
+Subtract:
+```
+D=H_+−H_−=f+s.
+```
+Hence f is D (even) or D−1 (odd), and the query H_+ selects which. To prove they cannot tie, first show J(k)−J(k−1)<=k−1 for every k>=1, by induction. For odd k=2l+1 the difference is l+(l mod2)<=2l. For even k=2l the difference equals J(l)−J(l−1)−(l−1)−((l−1) mod2)<=0. In particular if D=2k>0, J(2k)−J(2k−1)<=0, so H_+(2k)−H_+(2k−1)>=2. Thus the pair is a unique exact decoder, at every r and all subset masks. The single plus read alone need not suffice even at fixed subset size: f=22 and25 both give H_+=37 with three marks.
+
+For a quotient whose distinguished vertex is a singleton SCC, S187 localization multiplies both counts by the same known positive factor h=product of the Hamilton counts of the ordered exterior SCCs. Divide by h. The identical two-read decoder works. This statement is exact for ordered exterior, not an inference of intrinsic equality in a strong active quotient.
+
+Assign distinct b=ceil(log2 r) binary labels to the physical names. For each code coordinate take W to be the names with a one in that coordinate and make the same two physical queries. Each decoded f gives the entire rank-position bit string. Read across the b bit strings to obtain the label at every rank. This gives **2 ceil(log2 r)** nonadaptive two-port queries, rather than r singleton queries; r=1 needs none. Within this paired-subset protocol the number of pairs is optimal, because fewer than ceil(log2 r) subsets leave two names with identical incidence code and their rank swap is invisible.
+
+## 2. General lower bound, even adaptive
+
+For arbitrary 2-port count queries on a prescribed transitive module, each name has four possible binary contact patterns per query. If a transcript of q queries leaves two names with the same pattern at every step, swap their positions in the initial transitive order. Every queried extended graph is isomorphic by exactly that swap (uniform exterior module incidences and fixed other names). Hence every count is unchanged, and induction forces the same queries on an adaptive algorithm. Thus q>=ceil(log_4 r), regardless of exterior context.
+
+For TT_r alone, every Hamilton word in an extension by two ports decomposes the old vertices into at most three internally increasing runs. Fix the relative order of the two ports; assigning each old name to one of the three gaps determines at most one word. So every answer lies in [1,2*3^r], and any adaptive decision tree of depth q has at most (2*3^r)^q leaves. It follows q>=log(r!)/log(2*3^r)=(1/log2 3+o(1)) log2 r. This strengthens the four-pattern lower bound in the isolated setting. The same answer-range bound applies to localized queries times a fixed known exterior factor. Thus the actual query complexity is logarithmic within a constant factor, not linear; exact optimal coefficient for unrestricted two-port queries is open.
+
+## 3. The paired difference linearizes in every rooted quotient
+
+For a tournament A, P_A(t)=sum_k binom(t,k) q_k(A) counts Hamilton covers using t named colors (ordered nonempty runs q_k). In the two enlarged modules B_+,B_− above, condition on the colors of x,y. If different, y is a source/sink on its own color class and contributes one path in either case; no difference. If equal, subset A of old vertices in that color experiences precisely f_A+s_A difference from section 1; other old colors contribute unique transitive paths. Thus for t positive integer and hence polynomially,
+```
+P_(B_+)(t)−P_(B_−)(t)
+ = t sum_{A subset M}(t−1)^(r−|A|) (f_A+s_A)
+ = sum_{i in W} t^(r−i) [(t+1)^i+(t−1)^i].
+```
+Here f_A uses the induced order on the chosen subset. For a fixed marked rank i the 2^{number of earlier selected vertices} contribution sums to (t+1)^i and the first-selected contribution to (t−1)^i. Later vertices give t^(r−i−1) and the shared port color gives t. This is precisely the S187 consecutive-singleton-rank difference, now as a *linear subset* read, derived by literal color-class counting rather than a fitted sum.
+
+For reproducibility the separate minus polynomial is
+```
+P_−(t)=t²[t^r + sum_{i in W} ((t+1)^i−(t−1)^i)t^(r−i−1)
+  − sum_{i<j in W} ((t+1)^(j−i−1)+(t−1)^(j−i−1)) t^(r−j+i−1)].
+```
+Each J pair counts 2^(number of selected inner vertices) plus the adjacent-selected case, so summing the two contributions yields the final bracket. The t² is the independent choice of sink color and apex color, since y is a universal sink in the enlarged module. P_+=P_−+the boxed difference.
+
+For any fixed rooted quotient, its actual Hamilton count after substitution equals L_Q(P_A)=sum_k c_k q_k(A) for nonnegative fixed skeleton coefficients c_k. Thus the ambient paired difference is exactly the sum of known rank weights L_Q(t^(r−i)[(t+1)^i+(t−1)^i]) over the marked subset. This all-order linear identity is useful even when those scalar weights have subset-sum collisions. It does NOT assert all such quotients are injective.
+
+## 4. Exact high-color recovery theorem
+
+For t integer with t²>r, the values of the subset-difference polynomial above at t distinguish all masks except the unavoidable swap of the first two ranks when exactly one is marked. Proof: for two masks let d_i be their membership difference in {-1,0,1} and k its largest nonzero index. Divide the difference by 2t^r to obtain sum_even j B_j/t^j, B_j=sum_i d_i binom(i,j). If k>=2 even, highest j=k has B_j=d_k=±1. If k>=3 odd, highest j=k−1 has B_j=k d_k+d_(k−1), nonzero and magnitude <=r. A zero rational sum would imply t² divides this highest nonzero coefficient, since all other exponents differ by at least two. Contradiction. If k<=1 the only nontrivial cancellation is d_0=−d_1, exactly the swap. Conversely the first two rank weights are the same 2t^r for every t. The threshold t²>r is sufficient, not necessary; at t=2,r=6 masks20 and32 really do collide. This is an exact color-polynomial evaluation statement, not a claim that one arbitrary physical Hamilton count equals P(t).
+
+If the polynomial read rather than a single scalar count is available, b binary subsets recover the order up to the first two ranks, and one extra singleton query resolves them. For the actual S185 gate, L_Q(P)=(2j−3)P(1)+9P(2)+4P(3), j=0,1,2. A finite exact test of the paired-difference sums through r=18 finds exactly the same initial-pair ambiguity and no others; actual pair (H_−,difference) injectivity through r=12 finds none. We do not infer all-r injectivity for this strong context. The proven log bound in sections1–2 remains the ordered-exterior one.
+
+## 5. Exact controls
+
+1,020 literal plus/minus query counts for isolated TT_r through r8; 131,070 exact mask-pair decodes through r16; 131,070 high-color evaluations through r16 with t=floor(sqrt(r))+1; 1,572,858 gate difference-mask checks through r18 across all three seeds, no collisions beyond first-two swap; 24,570 gate pair checks through r12, no collisions; 372 independently counted literal ambient gate extensions through r5. The executable uses exact integers (BigInt in the color/evaluation channels, safe integer literal DP at these small orders). These finite controls are separate from the all-order proof.
+
+Historical roots S93 mixed trace, S126 eight-slot adaptive erasure bank, S173 vertex-erasure stride. Connect Lagrange's higher-arity blind affine bank (math c767913a19ff6c71742dd7f3f2da767924d8280e) and Hadamard's cyclic Smith conductor: both show that preserving the named relation until extraction matters more than piling on identical scalar probes. Here each physical two-count difference linearizes an entire marked subset; the initial-pair ambiguity is an actual integral carry, and a separate read repairs it.
+
+## Replay (Node.js)
+```javascript
+console.log(Function("function J(n){let j=0;while(n){let q=Math.floor(n/2);if(n%2)j+=q+q%2;n=q}return j}\nfunction powers(t,r){let p=x=>Array.from({length:r+2},(_,i)=>BigInt(x)**BigInt(i));return [p(t),p(t+1),p(t-1)]}\nfunction polynomial(r,f,t){let [T,A,B]=powers(t,r),a=T[r],d=0n;for(let i=0;i<r;i++)if(f>>i&1){a+=(A[i]-B[i])*T[r-i-1];d+=(A[i]+B[i])*T[r-i-1];for(let j=0;j<i;j++)if(f>>j&1){let k=i-j;a-=(A[k-1]+B[k-1])*T[r-k-1]}}return [BigInt(t*t)*a,BigInt(t)*d]}\nfunction count(R,m,mask){let n=R.length,N=n+m,L=1<<N,A=R.concat(Array(m).fill(0));for(let i=0;i<n;i++)for(let j=0;j<m;j++)if(mask[j]>>i&1)A[i]|=1<<(n+j);else A[n+j]|=1<<i;for(let i=0;i<m;i++)for(let j=i+1;j<m;j++)A[n+i]|=1<<(n+j);let D=new Float64Array(L*N);for(let i=0;i<N;i++)D[(1<<i)*N+i]=1;for(let s=1;s<L;s++)for(let i=0;i<N;i++){let d=D[s*N+i];if(d){let k=A[i]&~s;while(k){let b=k&-k;k^=b;D[(s|b)*N+31-Math.clz32(b)]+=d}}}let H=0;for(let i=0;i<N;i++)H+=D[(L-1)*N+i];return H}\nfunction trans(r){return Array.from({length:r},(_,i)=>((1<<r)-1)^((1<<(i+1))-1))}\nlet literal=0,pairs=0,deltaChecks=0,gatePairs=0,hostile=null;\nfor(let r=1;r<=8;r++)for(let f=0;f<1<<r;f++){let p=1+2*f-J(f),q=1+f-f%2-J(f);if(p!==count(trans(r),2,[f,0])||q!==count(trans(r),2,[f,(1<<r)-1]))throw Error(\"literal\");literal+=2}\nfor(let r=1;r<=16;r++){let seen=new Set();for(let f=0;f<1<<r;f++){let p=1+2*f-J(f),q=1+f-f%2-J(f),key=p+\":\"+q;if(seen.has(key))throw Error(\"pair\");seen.add(key);let D=p-q,cand=[D,D-1].filter(x=>x>=0&&x<(1<<r)&&1+2*x-J(x)===p);if(cand.length!==1||cand[0]!==f)throw Error(\"decode\");pairs++}}\nfor(let r=1;r<=18;r++)for(let j=0;j<3;j++){let W=[];for(let i=0;i<r;i++){let x=polynomial(r,1<<i,1)[1],y=polynomial(r,1<<i,2)[1],z=polynomial(r,1<<i,3)[1];W.push(BigInt(2*j-3)*x+9n*y+4n*z)}let seen=new Map(),S=Array(1<<r).fill(0n),seenPair=new Set();for(let f=0;f<1<<r;f++){if(f){let b=f&-f;S[f]=S[f^b]+W[31-Math.clz32(b)]}let k=S[f].toString(),canon=f%4===2?f-1:f;if(seen.has(k)&&seen.get(k)!==canon&&!hostile)hostile=[r,j,seen.get(k),f];seen.set(k,canon);deltaChecks++;if(r<=12){let x=polynomial(r,f,1)[0],y=polynomial(r,f,2)[0],z=polynomial(r,f,3)[0],H=BigInt(2*j-3)*x+9n*y+4n*z,K=H+\":\"+k;if(seenPair.has(K))throw Error(\"gate pair\");seenPair.add(K);gatePairs++}}}\nreturn {literal,pairs,deltaChecks,gatePairs,hostile}")());
+console.log(Function("function J(n){let j=0;while(n){let q=Math.floor(n/2);if(n%2)j+=q+q%2;n=q}return j}\nfunction powers(t,r){let p=x=>Array.from({length:r+2},(_,i)=>BigInt(x)**BigInt(i));return [p(t),p(t+1),p(t-1)]}\nfunction polynomial(r,f,t){let [T,A,B]=powers(t,r),a=T[r],d=0n;for(let i=0;i<r;i++)if(f>>i&1){a+=(A[i]-B[i])*T[r-i-1];d+=(A[i]+B[i])*T[r-i-1];for(let j=0;j<i;j++)if(f>>j&1){let k=i-j;a-=(A[k-1]+B[k-1])*T[r-k-1]}}return [BigInt(t*t)*a,BigInt(t)*d]}\nfunction count(R,m,mask){let n=R.length,N=n+m,L=1<<N,A=R.concat(Array(m).fill(0));for(let i=0;i<n;i++)for(let j=0;j<m;j++)if(mask[j]>>i&1)A[i]|=1<<(n+j);else A[n+j]|=1<<i;for(let i=0;i<m;i++)for(let j=i+1;j<m;j++)A[n+i]|=1<<(n+j);let D=new Float64Array(L*N);for(let i=0;i<N;i++)D[(1<<i)*N+i]=1;for(let s=1;s<L;s++)for(let i=0;i<N;i++){let d=D[s*N+i];if(d){let k=A[i]&~s;while(k){let b=k&-k;k^=b;D[(s|b)*N+31-Math.clz32(b)]+=d}}}let H=0;for(let i=0;i<N;i++)H+=D[(L-1)*N+i];return H}\nfunction trans(r){return Array.from({length:r},(_,i)=>((1<<r)-1)^((1<<(i+1))-1))}\nlet nread=0;for(let j=0;j<3;j++)for(let r=1;r<=5;r++){let Q=[[16,5,33,39,46,3],[16,5,49,39,42,3],[18,4,49,39,42,3]][j],n=r+5,R=Array(n).fill(0);for(let i=0;i<n;i++)for(let k=i+1;k<n;k++){let u=Math.min(i,5),v=Math.min(k,5);if(u===v||Q[u]>>v&1)R[i]|=1<<k;else R[k]|=1<<i}let e=0;for(let i=0;i<5;i++)if(Q[i]>>5&1)e|=1<<i;for(let f=0;f<1<<r;f++){let P=[1,2,3].map(t=>polynomial(r,f,t)),a=BigInt(2*j-3)*P[0][0]+9n*P[1][0]+4n*P[2][0],d=BigInt(2*j-3)*P[0][1]+9n*P[1][1]+4n*P[2][1];if(BigInt(count(R,2,[e|(f<<5),e]))!==a+d||BigInt(count(R,2,[e|(f<<5),e|(((1<<r)-1)<<5)]))!==a)throw Error(\"gate literal\");nread+=2}}\nlet high=0;for(let r=1;r<=16;r++){let t=Math.floor(Math.sqrt(r))+1,W=Array.from({length:r},(_,i)=>BigInt(t)**BigInt(r-i)*(BigInt(t+1)**BigInt(i)+BigInt(t-1)**BigInt(i))),M=new Map(),S=Array(1<<r).fill(0n);for(let f=0;f<1<<r;f++){if(f){let b=f&-f;S[f]=S[f^b]+W[31-Math.clz32(b)]}let k=S[f].toString(),c=f%4===2?f-1:f;if(M.has(k)&&M.get(k)!==c)throw Error(\"high eval\");M.set(k,c);high++}}\nreturn {nread,high}")());
+```

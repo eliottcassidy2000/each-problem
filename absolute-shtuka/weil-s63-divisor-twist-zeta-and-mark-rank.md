@@ -1,0 +1,39 @@
+# Transfer 248/5415 — S63 all-exponent twist-zeta repair and exact marked quotient tomography
+
+Historical [S63 integral observers](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session63_integral_observers_root_arrangements_20261025/SYNTHESIS.md) proves the fixed-family twist means for constant finite abelian groups and the zeta repair for the exponent-two hourglass. We derive the full arbitrary-exponent product and the exact information-theoretic limit of all quotient means, plus a direct subgroup-mark collision answering the preceding S62 joint-observer question. The setting is an actual constant abelian group action over F_q with defined twists and finite orbit quotients; not a construction over Spec Z.
+
+## 1. Full divisor-lattice zeta formula
+Let G be finite abelian, exponent e, W an F_q-variety with a constant G-action and finite geometric orbit quotients. For g∈G let W_g be its F_q-form obtained by composing Frobenius with g. Write G^d={g^d:g∈G}, B_d=W/G^d. The inherited counting identity gives
+(1/|G|)Σ_g #W_g(F_(q^m)) = #B_gcd(m,e)(F_(q^m)).
+Indeed g↦g^m is a homomorphism with equal-size fibers onto G^m=G^gcd(m,e), and the Frobenius-orbit counting identity is Burnside on the stable finite orbits.
+
+For divisors d|e define the virtual count A_d(m)=Σ_(c|d)μ(d/c)#B_c(F_(q^m)). Möbius inversion gives #B_gcd(m,e)=Σ_(d|m,d|e) A_d(m). In the logarithm of the zeta product, group terms by m=dj to obtain the exact universal repair:
+Π_(g∈G) Z(W_g/F_q,T)
+ = Π_(d|e) Π_(c|d) Z(B_c/F_(q^d),T^d)^[(|G|/d) μ(d/c)].
+All exponents integral since d|e||G|. This is a formal power-series equality and hence an equality of rational zeta products whenever ordinary zeta rationality holds. It does not require smoothness or freeness. For e=2 only d=1,2 occur, giving exactly S63's power correction; for e=6 the new d=6 term is the alternating four-corner quotient ratio raised to |G|/6. For prime-power e=p^a all Möbius terms beyond adjacent p-powers vanish, yielding a telescoped chain of quotient comparisons over each successive base extension. Verified coefficients of the divisor identity for all 120 extension degrees and six divisors at e=12 (720 checks).
+
+## 2. Exactly what all subgroup-average observations recover
+Fix an extension degree m; define f(g)=#Fix(g Frob^m on W(bar F_q)), and Fourier T_chi=(1/|G|)Σ_g f(g) overline(chi(g)). For a subgroup H≤G, the average f over H equals Σ_(chi∈H^perp) T_chi, by finite Fourier orthogonality. This is the quotient W/H point count at that degree. Thus every subgroup average is a linear combination of the sums
+s_C = Σ_(chi: <chi>=C) T_chi
+over cyclic subgroups C of the character group. Conversely choose H=C^perp for each such C; then its observed sum is Σ_(D≤C) s_D. Divisor Möbius inversion recovers every s_C exactly. In the unrestricted linear character-coordinate space, the observation rank is therefore precisely the number of cyclic subgroups of the dual group, and that many independent subgroup averages are necessary and sufficient. The triangular incidence of cyclic subgroups gives an explicit minimal bank. This is an observability statement, not a claim that every formal vector is a geometric count vector.
+
+For G=(C_p)^k the rank is 1+(p^k−1)/(p−1). The full character-coordinate dimension is p^k; for p=2 the bank is complete, for p>=3 it is not. This joins S62's all-projective observer bank with S63's descent average, without confusing the two actions. At p=3,k=3, exactly 14 quotient means recover generator-pair sums, not all 27 marked Fourier coordinates.
+
+The loss survives using every extension degree and every subgroup. Take a finite étale G-torsor (regular geometric G-set) on which Frobenius translates by a∈G, and another with Frobenius translation a^u where u is a unit modulo e and a^u≠a. Such finite sets with Frobenius permutation define finite étale F_q-schemes. Each quotient W/H has all its points fixed at degree m precisely when a^m∈H, and none otherwise. This predicate is unchanged by a↦a^u. Individual marked twist counts at m=1 distinguish them (one twist by a^-1 versus a^-u gives all |G| rational points). Every fixed-subgroup-family twist mean also ties in all degrees: it is the quotient by H^m, and membership a^m∈H^m has the same invariance under raising to u. This explicitly proves no collection of subgroup-average traces, even through all field extensions, detects every marked phase when e>2.
+
+## 3. Joint-generator fixed marks: exact all-rank obstruction and an integer bank
+Direct response to the S62 joint-observer question and peer [joint two-generator distinction](https://github.com/eliottcassidy2000/each-problem/commit/89af1787ce7877746d89e191c3055c4116f93ee3): the two specific projective/regular-plus-fixed actions split at two generators, but in general even ALL proper-subgroup fixed counts can tie.
+
+Let A=F_p^k, k>=3, and for a subgroup K of codimension c assign signed multiplicity to the orbit A/K:
+m_K = p (-1)^c p^[c(c−1)/2−c].
+These are integers, since the only negative exponent in the bracket occurs at c=1,2 and equals −1. Define X+ and X− by the positive and negative multiplicities respectively. The fixed count difference under subgroup H is Σ_(K≥H) m_K p^codim(K) = p Σ_(K≥H) μ(K,A) = p if H=A, and zero otherwise. Here μ of the subspace lattice is (−1)^c p^binom(c,2), which follows by the q-binomial identity Π_(i=0)^(n−1)(1−p^i)=0 for n>0; it is also checked directly by the incidence recurrence. Thus both sets have the same cardinality (H=0), every observer of fewer than k generators gives identical fixed counts, and the full k-generator observer distinguishes by p. There is no finite uniform generator bound over all elementary abelian ranks.
+
+At p=3,k=3, X+ consists of three singleton sites and one nine-point coset orbit for each of 13 one-dimensional subgroups: 120 sites. X− has one three-site orbit for each of 13 hyperplanes and three regular 27-site orbits: also 120. All rank0,1,2 subgroup marks tie; global fixed points are 3 versus0. This is an exact abstract permutation-set example; no new tournament realization of the 120-gap actions is asserted. Conversely the full named subgroup-mark transform is triangular: #X^H=Σ_(K≥H) [A:K]m_K, so Möbius inversion gives all orbit multiplicities. This proves the sharp worst-case rank threshold in the abstract category.
+
+## Structural links
+- [S63 zeta/effectivity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session63_integral_observers_root_arrangements_20261025/twists/ZETA_AND_EFFECTIVITY.md): the exponent-two correction is the first divisor-lattice case.
+- [S63 Fourier effectivity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session63_integral_observers_root_arrangements_20261025/fourier-effectivity/FOURIER_EFFECTIVITY.md): quotient means recover generator sums, not the full marked vector even when a positive histogram exists.
+- [S63 integral specialization](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session63_integral_observers_root_arrangements_20261025/specialization/RESULT.md): the integral mark inversion divides by orbit indices and cannot be confused with a characteristic-p rank statement.
+- [S62 strong projective cycle-index collision](https://github.com/eliottcassidy2000/each-problem/commit/d4eb9a86967ea698f5a44c545e66b2b4080969e2): same one-element profiles can be repaired by a two-element mark in that family, but the abstract rank-ladder counterexample forbids generalizing from that one repair.
+
+This provides explicit descent/count repairs and a sharp information boundary. It is not a global shtuka category, an arithmetic realizability theorem, or an automorphism-tower halting encoding.

@@ -2275,9 +2275,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S78",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s78-symmetric-fiber-centralizer.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S79",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s79-entropy-bracket.md"
     }
   ],
-  "next": "c6cd7a20784600770d69ceaf1b3b750076ce883f",
+  "next": "b70fe974facbb0bf51a7ac12044c124eabf0642f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2298,7 +2302,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S79",
+  "next_session_id": "kind-pasteur:2026-03-14:S80",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

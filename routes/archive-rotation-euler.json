@@ -1751,9 +1751,13 @@
     {
       "session": "opus:2026-03-07:S36",
       "path": "tournament-tiling/archive-mar07-opus-s36-rooted-determinantal-ocf.md"
+    },
+    {
+      "session": "opus:2026-03-07:S37",
+      "path": "tournament-tiling/archive-mar07-opus-s37-exact-typed-walsh-rank.md"
     }
   ],
-  "next": "b1084c4fa99b61f0b14006ad5d669bbd6295c47a",
+  "next": "245087b3d0e3d8422eda18d8deb23648bc0979d4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1774,7 +1778,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S37",
+  "next_session_id": "opus:2026-03-07:S38",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

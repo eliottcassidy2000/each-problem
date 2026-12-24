@@ -545,4 +545,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 258 | 5287 | KPS Nov11 S23 | [Odd-plane fifth-moment threshold](../tournament-metagraph/nemenyi-kps-nov11-s23-odd-plane-moment-threshold.md) — 5a01ca9d11ec811fe4933bb19cfe498c3fee44d8 |
 | 259 | 5288 | KPS Nov11 S24 | [Homogeneous Stein Mathieu radical](../jacobian-conjecture/nemenyi-kps-nov11-s24-weighted-stein-mathieu-sector.md) — dfab53ad87f931dd13fd5625493ef2a810f7e929 |
 
-Current next index **5289 = KPS Nov11 S25**, completed **259/5432**.
+| 260 | 5289 | KPS Nov11 S25 | [Multiple-root Stein counterexamples](../jacobian-conjecture/nemenyi-kps-nov11-s25-general-polynomial-stein-image.md) — 8fc28161dba6a98f37e607b059d8a0d7cab8df2a |
+| 261 | 5290 | Opus Nov11 S92 | [Shared-source bilinear observation law](../chan-pak/nemenyi-opus-nov11-s92-shared-bilinear-read-law.md) — 706dd71b0b0003ab2df4188322900a9e4d5f6006 |
+
+Current next index **5291 = Opus Nov11 S93**, completed **261/5432**.

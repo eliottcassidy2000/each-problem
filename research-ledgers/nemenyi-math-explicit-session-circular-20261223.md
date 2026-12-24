@@ -528,4 +528,7 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 249 | 5278 | S242 | [All-gap elliptic halving depth](../number-theory/nemenyi-s242-congruent-square-ap-halving-depth.md) — 96540ab4bdd7dfecbe7833132c95e9632ef2e961 |
 
-Current next index **5279 = S243**, completed **249/5432**.
+| 250 | 5279 | S243 | [Compact induced gap anchor law](../chan-pak/nemenyi-s243-compact-gap-reversed-address-law.md) — a0d505936469cf1ccd396f25d4371592e1bf0188 |
+| 251 | 5280 | S244 | [Maximal minimum-outdegree core entropy](../chan-pak/nemenyi-s244-maximal-core-entropy.md) — d517b8ad3d0f23931dcc914b73c8372d47bfb097 |
+
+Current next index **5281 = S245**, completed **251/5432**.

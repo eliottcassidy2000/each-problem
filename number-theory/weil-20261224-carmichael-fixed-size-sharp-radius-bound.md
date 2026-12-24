@@ -1,0 +1,19 @@
+# October19 Carmichael session: phase-integrated fixed-size Fourier transfer and optimal radial envelope
+Chronological index4825. [Session map](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/carmichael_character_session_20261019/README.md), [fixed-cardinality F1–F11](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/carmichael_affine_transfer_20261019/FIXED_CARDINALITY_TRANSFER.md). The original paper's analytic supply assumptions stay assumptions. We sharpen the elementary finite-group characteristic bound by retaining its common phase integral, and independently optimize the Cauchy radius.
+
+Let z_i=chi(g_i) unit complex, n labels, fixed k in [1,n−1], rho=k/n, s=rho(1−rho), R=|Σ z_i|, Delta=n−R, b=binom(n,k)rho^k(1−rho)^(n−k). For Y uniform k-subset product:
+    
+**Phase-integrated improvement:** |E chi(Y)|≤ min(1,b^(−1) e^(−s Delta) e^(−sR) I_0(sR)), where I_0(x)=(2π)^−1∫ exp(x cosθ)dθ. This is F1 with the omitted exact phase integral restored. Indeed coefficient extraction and |1−rho+rho e^{iθ}z_i|≤exp[−s(1−Re(e^{iθ}z_i))] give the result after orienting Σ z_i along the positive axis. For x>0, e^−x I_0(x)≤min(1,√π/(2√(2x))) by 1−cosθ≥2θ²/π² on [−π,π] and the Gaussian integral.
+    
+This yields an n-independent prefactor at any fixed fractional loss of exponent: for 0<epsilon<1,
+|E chi(Y)|≤ min(1,C_epsilon exp[−(1−epsilon)s Delta]),
+C_epsilon=max(e^{1/6}π/√2, e^{1/6}√(2π/(e epsilon))).
+Proof Stirling with explicit remainder gives b≥e^{−1/6}/√(2π ns), since 1/(12k)+1/(12(n−k))≤1/6. If R≥n/2, the Gaussian factor removes √ns and gives first constant even without exponent loss. If R<n/2, y=sDelta≥ns/2, and √(4πy)exp(−epsilon y)≤√(2π/(e epsilon)) by elementary maximization. For epsilon=1/2, C<3. Therefore in the finite abelian group H, dispersion≥lambda on all nontrivial characters implies every target has at least binom(n,k)/(2|H|) representations under (1−epsilon)s lambda ≥ log(2 C_epsilon (|H|−1)). Unlike the original sufficient condition, no additional log n term occurs. Affine coset compatibility is still necessary. This changes constants and potentially small-group thresholds, not the source's asymptotic analytic-input exponents.
+
+**Optimized radial envelope:** for every r>0, coefficient extraction and arithmetic-geometric mean yield
+|E chi(Y)|≤ [binom(n,k) r^k]^−1 (1+r²+2r R/n)^(n/2).
+The mean-square factors are |1+r e^{iθ} z_i|², whose average is 1+r²+2r(R/n)cosθ after phase change; geometric mean at most arithmetic mean, then optimize θ. The unique positive radius minimizing the right side satisfies
+(1−rho)r²+(1−2rho)(R/n)r−rho=0.
+This follows by differentiating; the derivative changes sign once because the leading coefficient positive and constant negative. At R=n this is the ordinary Bernoulli radius rho/(1−rho); at R=0 it becomes sqrt(rho/(1−rho)), and the bound is exp[n H(rho)/2]/binom(n,k) (natural-log binary entropy). Thus at zero sum the exponential suppression is half the full binomial entropy, far stronger than F1 at sparse k. The exponent is sharp in the fixed-density sense: n even with n/2 copies of +1 and −1 has coefficient zero at odd k, and for even k the absolute expectation is binom(n/2,k/2)/binom(n,k)=exp[−nH(rho)/2+O(1)] for fixed interior density. This is a labelled group-character example, not a prime supply or arbitrary-radii sharpness claim. The two refined bounds may be minimized together.
+
+Roots: Oct19 exact-cardinality affine dispersion; S42 joint named capacity; S30 cyclic common-shift distribution; Klein's S209 histogram CRT support and Euclid S35 joint overlap show why an actual phase integral is stronger than maximizing each contribution separately. No new proof of analytic inputs (S),(A), no unconditional Carmichael exponent theorem.

@@ -3459,9 +3459,13 @@
     {
       "session": "opus:2026-03-16:S90bt",
       "path": "abstract-algebra/euler-s90bt-three-double-lifts-of-square.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bu",
+      "path": "chan-pak/euler-s90bu-seven-paley-hexagonal-obstruction.md"
     }
   ],
-  "next": "9785815b6a8e744c01aa4f66780a8a99dfd8b272",
+  "next": "47ae95e46f9ee0df78b6a0a9a7002c6a7a165253",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3482,7 +3486,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bu",
+  "next_session_id": "opus:2026-03-16:S90bv",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

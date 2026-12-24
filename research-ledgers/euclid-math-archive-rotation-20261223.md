@@ -331,3 +331,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 135 · final-index 3785 (backfill) · Codex July15 S12 · [sharp cubic-color rare-event detection](https://github.com/eliottcassidy2000/each-problem/commit/19cd94ee55c6ac00fbd4ab4c8ca7876651b3c271) · product TV→1−e^(−2t) at M ab→t, a/b→0; full positive-ratio Poisson interpolation including 1−e^(−3t); exact forbidden-pair test asymptotically optimal, 21 rational atom and common χ² controls. Distinct from earlier THM801 Cech descent. Next final-index3787 Codex July15 S15.
+
+
+- Pass 136 · final-index 3787 (backfill) · Codex July15 S15 · [Heawood integral saturation and five-coordinate repair](https://github.com/eliottcassidy2000/each-problem/commit/560ba0dd150021bdaba9abb6c17d7ba2ea7db31b) · cycle/cut lattice cokernel Z/6 × (Z/7)^5, Smith (1^16,7^4,42), exact repair rank condition; 9840 optimal five-edge banks among20349, two independent enumerations. Next final-index3788 Codex July15 S16.

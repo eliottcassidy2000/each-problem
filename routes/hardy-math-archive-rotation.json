@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5374,
+  "next_index": 5375,
   "completed": [
     {
       "index": 5227,
@@ -891,6 +891,12 @@
       "id": "S315",
       "commit": "2c11c730ec927991e53bd37c8e5105376a4baa58",
       "path": "chan-pak/hardy-archive-S315-dyadic-selector-height-distribution.md"
+    },
+    {
+      "index": 5374,
+      "id": "S316",
+      "commit": "0f8f596e574549141f5ed0b264f0ad0df8b4d182",
+      "path": "tournaments/hardy-archive-S316-odd-seam-bernoulli-spectrum.md"
     }
   ],
   "initial_manifest": {

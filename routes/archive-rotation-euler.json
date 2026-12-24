@@ -2867,9 +2867,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116i2",
       "path": "chan-pak/archive-20260315-cayley-homomorphism-jet-normalization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116i3",
+      "path": "collatz/archive-20260315-cayley-monodromy-period.md"
     }
   ],
-  "next": "98aa8244a8125ad387ede932859964bd81c94bef",
+  "next": "036ad537edf1351514ab69dfddee8d9569ccbc8d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2890,7 +2894,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116i3",
+  "next_session_id": "kind-pasteur:2026-03-15:S116i4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

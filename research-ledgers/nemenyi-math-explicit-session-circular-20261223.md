@@ -671,4 +671,9 @@ Concurrent additional result: [Double-return primitive triangle products](../pat
 | 334 | 5363 | S319 | [Internal arc-gap covariance and CLT](../tournament-metagraph/nemenyi-s319-chain-arc-gap-covariance.md) — 899f599ddeeffbfd115e3153f6c68dfd36902a77 |
 | 335 | 5364 | S320 | [Wedge code distance and one-erasure optimum](../tournament-metagraph/nemenyi-s320-wedge-code-distance-and-erasure-optimum.md) — bbb2ef9b04185244960a065ddfe1bd615c517db1 |
 
-Current next index **5365 = S321**, completed **335/5432**.
+Concurrent additional result: [Anti-aligned primitive triple/mixed cycles and endpoint registers](../path-homology/nemenyi-anti-aligned-triple-and-mixed-cycle-certificate.md) — d1e7fc2523a5ae1877b164db2ae1136b5ec3e37b.
+
+| 336 | 5365 | S321 | [Sharp aligned spine-code distance](../tournament-metagraph/nemenyi-s321-aligned-spine-code-sharp-distance.md) — 4da4af180cfa53e7a4ead8f11b7678be30a1bc67 |
+| 337 | 5366 | S322 | [Exact fixed-cut count asymptotic and residue bias](../chan-pak/nemenyi-s322-exact-fixed-cut-counting-asymptotic.md) — 548cc129dfd7411475ffcd78380cc030dcba8d20 |
+
+Current next index **5367 = S323**, completed **337/5432**.

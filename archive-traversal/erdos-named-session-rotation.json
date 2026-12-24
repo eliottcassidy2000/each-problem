@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2385,
-  "next_id": "codex:2026-06-26:S199",
+  "next_index": 2386,
+  "next_id": "codex:2026-06-26:S200",
   "completed": [
     {
       "index": 2283,
@@ -1352,6 +1352,19 @@
         "7a822f5a1be4acc1e7d3b41c30293e52260c84ab",
         "eff48beb073a28740ff64b8785509d9f83c8f192",
         "5a4e4d51ea868227cc3b9cbefc6511138b421454"
+      ]
+    },
+    {
+      "index": 2385,
+      "id": "codex:2026-06-26:S199",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46386",
+      "output": "lonely-runner/erdos-named-02385-s199-infinite-coarse-tooth-collisions.md",
+      "commit": "0a4cbbb78aa147ebbbbc62d4219cc8c4b29ee192",
+      "proof": "Six infinite AP one-hole collision rays r8..13 retain full coarse ET/unit, compact topology, coarse stalk and residue-terminal keys while q0 differs. Exact endpoint periodicity, trig interval-certified bins and eventual affine stalk.",
+      "support": [
+        "ebcadd7217fb5def24c8e7797f8299005d456bce",
+        "0d1c6aa825b85f83c6607cf2c1be1ace612d222c",
+        "c263067342cac27f0815bb41fe97cd1c94111312"
       ]
     }
   ],

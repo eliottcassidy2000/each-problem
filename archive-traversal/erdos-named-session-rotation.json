@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2525,
-  "next_id": "kind-pasteur:2026-06-28:s256b",
+  "next_index": 2526,
+  "next_id": "kind-pasteur:2026-06-28:s257",
   "completed": [
     {
       "index": 2283,
@@ -3176,6 +3176,19 @@
         "7441f57ae4fe3c57d8efeaf25ec46384f1a8e428",
         "588d8c57c3eb7550f07516ca18960c35eaa20bbf",
         "6939ce35e34b6131cd0273ebf2b21bcc04dc80b3"
+      ]
+    },
+    {
+      "index": 2525,
+      "id": "kind-pasteur:2026-06-28:s256b",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470",
+      "output": "lonely-runner/erdos-named-02525-kps-s256b-exact-single-replacement-real-fibers.md",
+      "commit": "727ec4ef693dd1a9fc9ea4546815f68fc212fa48",
+      "proof": "Connected uncovered-component cap; exact 26 full real AP/GW single-coordinate fibers on [0,1] and unbounded single integer replacement classification",
+      "support": [
+        "0c627411bbb7eeae40f829a0d0aa6ba94fab02fc",
+        "31ccc712c0308d8ea27baed48633426bf57851eb",
+        "cfe375444f4ff2d45cab2060d2bde1ddbba90ce7"
       ]
     }
   ],

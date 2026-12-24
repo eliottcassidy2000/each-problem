@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 119,
+  "next_index": 120,
   "completed": [
     {
       "index": 5227,
@@ -1839,6 +1839,12 @@
       "id": "opus:2026-03-07:S39",
       "commit": "9a40a20459cfc2153bac5e4c244f4e104b471561",
       "path": "tournaments/hardy-two-triangle-six-site-cross-board-complete-profile.md"
+    },
+    {
+      "index": 119,
+      "id": "opus:2026-03-07:S40",
+      "commit": "534978c0c8b53e302b0b6cf03dd053ea78f6289a",
+      "path": "tournaments/hardy-unique-disjoint-pair-low-cycle-gap.md"
     }
   ],
   "initial_manifest": {

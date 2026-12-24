@@ -2039,9 +2039,13 @@
     {
       "session": "kind-pasteur:2026-03-12:S55",
       "path": "tournament-tiling/archive-mar12-kind-pasteur-s55-cyclotomic-hamilton-counterexample.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-12:S56",
+      "path": "tournament-tiling/archive-mar12-kind-pasteur-s56-first-fugacity-crossover.md"
     }
   ],
-  "next": "b4e760461c372bb41fb3ee5bf84c9b46ac78dfdc",
+  "next": "bc68787fc9eac6ea82999fa5f75de9dcc485fc52",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2062,7 +2066,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-12:S56",
+  "next_session_id": "kind-pasteur:2026-03-12:S56b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

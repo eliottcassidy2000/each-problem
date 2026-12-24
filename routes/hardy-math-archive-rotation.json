@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5390,
+  "next_index": 5391,
   "completed": [
     {
       "index": 5227,
@@ -987,6 +987,12 @@
       "id": "S331",
       "commit": "57af90aae1026ebc0d44b3501eacb2aaa1640ee4",
       "path": "tournaments/hardy-archive-S331-permanent-port-loss-extrema.md"
+    },
+    {
+      "index": 5390,
+      "id": "S332",
+      "commit": "d996af039a69431b0182b3fe3871fcc1f94bb05a",
+      "path": "chan-pak/hardy-archive-S332-prime-diamond-scalar-lift.md"
     }
   ],
   "initial_manifest": {

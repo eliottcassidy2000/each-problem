@@ -1015,10 +1015,18 @@
       "output": "chan-pak/shannon-s202-infinite-paley-block-pressure.md",
       "commit": "a913b369c747a8bbbcc0011aa757b7fd9d0a117a",
       "proof": "Infinite C3/S4/C5/prime Paley block alphabet pressure <1 at 499/500; spectral endpoint control proves sparse scalar closure."
+    },
+    {
+      "index": 5232,
+      "raw_index": 5237,
+      "id": "S203",
+      "output": "chan-pak/shannon-s203-growing-defect-stretched-exponential.md",
+      "commit": "c31c792b5b1982e9df4e68cd80e765ed1c7b345e",
+      "proof": "Exponential marked singleton cover tariff and Busch compressed core entropy give generic D>exp(c sqrt(log X)), c<.911287."
     }
   ],
-  "next_index": 5232,
-  "next_id": "S203",
+  "next_index": 5233,
+  "next_id": "S204",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1047,6 +1055,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5237,
+  "raw_next_index": 5238,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

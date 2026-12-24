@@ -554,4 +554,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 264 | 5293 | S251 | [Safe expansion single-conflict theorem](../chan-pak/nemenyi-s251-safe-expansion-single-conflict.md) — a16934b1b05f01ba5b03131cda6cccca9c666e3d |
 | 265 | 5294 | S252 | [Integral contextual probe receiver](../chan-pak/nemenyi-s252-seven-probe-smith-contextual-receiver.md) — 31db2bce16f6ac359cf055747fb45b238eae4e62 |
 
-Current next index **5295 = S253**, completed **265/5432**.
+| 266 | 5295 | S253 | [Second ramified Hasse Smith band](../number-theory/nemenyi-s253-second-ramified-smith-band.md) — 77bb9b0fa7156e0d29981144270541a7bb46328f |
+| 267 | 5296 | S254 | [Dense induced mixed-parity palette ratios](../hadwiger-nelson/nemenyi-s254-dense-two-port-colour-ratios.md) — a1ba6407b4a1a372e977eaec2e3da67d4a7cf377 |
+
+Current next index **5297 = S255**, completed **267/5432**.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5,
+  "next_index": 6,
   "completed": [
     {
       "index": 5227,
@@ -1155,6 +1155,12 @@
       "id": "kind-pasteur:2026-03-05:S5",
       "commit": "f6a980ff5f96c28812ef48f558ae6e91963b98e4",
       "path": "tournaments/hardy-disjoint-flip-square-twin-port-factorization.md"
+    },
+    {
+      "index": 5,
+      "id": "kind-pasteur:2026-03-05:S6",
+      "commit": "809a5adcd769842ddaa5fbfead1404164eb03595",
+      "path": "tournaments/hardy-transitive-split-port-neutrality-and-gap.md"
     }
   ],
   "initial_manifest": {

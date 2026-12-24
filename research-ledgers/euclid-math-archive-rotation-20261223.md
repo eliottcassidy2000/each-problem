@@ -271,3 +271,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 115 · 3826 · Boxeph July16 S45 · [reflection kernel and fifth-order affine marginal trade](https://github.com/eliottcassidy2000/each-problem/commit/3bce56884c69904f9ab3ff6334514a31c8e166bc) · general q exact miss-bit degree q−2; 7-sector affine invariant P± share uniform every proper marginal yet F6 differs 22/117649. 16,807 shift states and 12,005 marginal entries. Abstract distribution space, not actual runner counterexample. Next S46.
+
+
+- Pass 116 · 3827 · Boxeph July16 S46 · [exact signed multi-owner comb-tail assembly](https://github.com/eliottcassidy2000/each-problem/commit/32ad91fa07533e508fc70745103d726d1dca4b90) · project pushed owners onto e/gcd(e,w)-comb; exact rational step sweep of all cross terms, 192 panels and 2,512 walls. Example 3,573,570 period uses 38 sites; signed cross can reverse bound. Next chronological descriptor.

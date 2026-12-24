@@ -1,0 +1,13 @@
+# The tournament spectral line is exactly the invisible Krylov factor
+Archive pass opus:2026-03-07:S46. [Original spectral assertion](https://github.com/eliottcassidy2000/math/commit/6af63062d01e3c960178d0ef97a66b715703ddae).
+
+Let A be the tournament adjacency, B=A+I/2, e the all-ones vector and K=(A−Aᵀ)/2. Then B=K+eeᵀ/2. Let W be the real span of e,Ke,K²e,… and d=dim W. Exactly n−d eigenvalues of A, counted with algebraic multiplicity, lie on Re z=−1/2; all d others lie strictly to its right. Thus there is no universal two-line law. The transitive tournament has all eigenvalues zero, including for n≥2 when neither proposed line contains zero.
+
+Proof. For a complex eigenvector v of B with eigenvalue λ, Re λ=|e* v|²/(2||v||²). Both W and W-perp are invariant under K by skew symmetry, hence under B. On W-perp, B=K and the spectrum is purely imaginary, with no Jordan defects. On W, if Re λ=0 then e*v=0 and Kv=λv. Such a v is orthogonal to every K^j e by skew symmetry, contradicting v∈W. This proves the multiplicity statement. The new eigenvalues carry the whole real-part budget n/2 for B. In particular exactly one eigenvalue of A is off the line iff d=1, equivalent to Ke=0 (a real skew matrix has eᵀKe=0), i.e. the tournament is regular. This characterizes exactly when the old two-line law holds.
+
+## A scalar read recovers precisely the other factor
+Write q_K(z)=eᵀ(zI−K)⁻¹e and q_B(z)=eᵀ(zI−B)⁻¹e. Then
+`q_B=q_K/(1−q_K/2)`.
+By rank-one determinant expansion, the denominator before reducing is det(zI−B). After reducing, its denominator is exactly the characteristic polynomial on W. To see no cancellation on W, skew diagonalization gives q_K=Σ_j h_j/(z−iω_j), with one term per visible eigenvalue and h_j=||projection_j e||²>0. The cyclic space W has one dimension per visible eigenvalue over C, so the monic denominator D has degree d and the numerator N is coprime to it. Thus q_B=N/(D−N/2), again reduced. This scalar kills exactly the entire line factor, including the multiplicities of invisible eigenvalues shared in K. Equivalently the first d vectors e,Be,…,B^(d−1)e already recover the same visible space, by triangularity of the rank-one update. This is a precise marked-observability refinement, not a spectral claim about Hamiltonian path counts.
+
+The correction reconciles the regular Paley intuition with irregular SCC seams. It uses the same idea as the rank-one rooted cycle decoder from S36, but here the geometric series retains repeated vertices, so it is a walk read rather than a squarefree path read. S44's fixed phase line versus ray is an independent distinction: a boundary line should not be inferred from a sign condition on a coarse scalar.

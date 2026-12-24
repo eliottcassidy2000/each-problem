@@ -2519,9 +2519,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S108i",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s108i-succession-egf-ode.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S109",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s109-neutral-port-adjacencies.md"
     }
   ],
-  "next": "209aa49a6a42d3e1e431ca21f12ebcc5930e573f",
+  "next": "565beccad284cb3320fd68ff6934aaea7e7f26d1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2542,7 +2546,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S109",
+  "next_session_id": "kind-pasteur:2026-03-14:S109b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

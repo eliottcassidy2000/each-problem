@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5411 = dated-2026-12-22_first_excess_two_three_lanes**, completed **381/5432**.
+The audit recovery is complete. Current next index **5413 = dated-2026-12-22_stable_phase_degree16_prime_square**, completed **383/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -783,3 +783,6 @@ The audit recovery is complete. Current next index **5411 = dated-2026-12-22_fir
 | 379 | 5408 | dated-2026-12-22_degree7_small_prime_arc_bank | [Exact primary reanchoring deck](../pi-digit-restrictions/nemenyi-degree7-small-primary-reanchoring-path-deck.md) — 6d3f361434788f6a589845250d205b75d648abd4 |
 | 380 | 5409 | dated-2026-12-22_F6_base16_256_coset_degree_witness | [Index-256 phase-code distance](../pi-digit-restrictions/nemenyi-f6-256-coset-phase-code-distance.md) — 1011be209017d55aae574c7ab313ae0b90e32bf7 |
 | 381 | 5410 | dated-2026-12-22_F6_base16_320_coset_two_moment | [Index-320 moment-code repair grammar](../pi-digit-restrictions/nemenyi-f6-320-two-moment-distance-three-domino.md) — 5e21aaa0ba7274e0f6e0f97de0966662e405dd6a |
+
+| 382 | 5411 | dated-2026-12-22_first_excess_two_three_lanes | [All fixed lanes, large radix maximal orbit](../pi-digit-restrictions/nemenyi-first-excess-all-fixed-lanes-large-radix.md) — add1ccc5134bc3b0b277a2328d98c0929b98792f |
+| 383 | 5412 | dated-2026-12-22_radical_clock_cylinder_packing | [Sparse exact rational clean-run fence](../pi-digit-restrictions/nemenyi-radical-clock-sparse-prefix-exact-run.md) — 73b280cedf5ce7b57ae3932cce56e6f8426a86cb |

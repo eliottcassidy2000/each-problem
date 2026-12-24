@@ -690,4 +690,7 @@ Concurrent additional results (not archive credit): [Integral root-ring compress
 
 Concurrent additional result: [Forty-chart norm-defect census](../path-homology/nemenyi-norm-defect-nine-vertex-census.md) — 7ca8ef849299b875a26bfc9c01acfd5f5d111bcb.
 
-Current next index **5371 = S327**, completed **341/5432**.
+| 342 | 5371 | S327 | [Minimum-triangle strong boards and breakpoint interval clock](../chan-pak/nemenyi-s327-minimum-triangle-backbone-interval-clock.md) — 35014f3132b35729960723a9314c6d366ab25f1f |
+| 343 | 5372 | S328 | [Unbounded near-transitive seam subpower prime sieve](../chan-pak/nemenyi-s328-unbounded-neartransitive-seam-subpower-prime-sieve.md) — cf378c0a6024cb5daecce42cdc4a5bada23a2d1b |
+
+Current next index **5373 = S329**, completed **343/5432**.

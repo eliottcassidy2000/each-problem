@@ -1103,10 +1103,18 @@
       "output": "tournament-metagraph/shannon-s209-arbitrary-parity-noisy-port-compiler.md",
       "commit": "fae00f2ecee38c1fd25ec16015930b108b1c93b0",
       "proof": "Any C3/C5 orientation parity via one fresh two-port mod4 query; exact 15-dimensional joint invariant, 704 reachable states; sphere-packing bound s+r attained with Hamming code, 2^r≥s+r+1."
+    },
+    {
+      "index": 5243,
+      "raw_index": 5248,
+      "id": "S210",
+      "output": "tournament-metagraph/shannon-s210-projective-link-homology-and-sharp-alias.md",
+      "commit": "4fe0c20a73ddc1b9b94f0a1226fe33cf0cfd1469",
+      "proof": "Integral signed-complex link splitting; odd-primary projective even-link splitting, RP wedge (prod(H_i−2)−1)/2 top spheres for pairwise-intersecting factors; sharp n7 same length-resolved packing and all gate counts H133 but Betti (43,9)/(42,8)."
     }
   ],
-  "next_index": 5243,
-  "next_id": "S210",
+  "next_index": 5244,
+  "next_id": "S211",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1135,6 +1143,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5248,
+  "raw_next_index": 5249,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

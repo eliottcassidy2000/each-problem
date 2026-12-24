@@ -2335,9 +2335,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S93",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s93-triangle-regression.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S94",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s94-spectral-degree.md"
     }
   ],
-  "next": "1dfa66a0533baa5ee21e750c55d035e2e9dfaca9",
+  "next": "d3d8cbe148be060ca497a1a9b51ecac3e5372835",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2358,7 +2362,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S94",
+  "next_session_id": "kind-pasteur:2026-03-14:S95",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

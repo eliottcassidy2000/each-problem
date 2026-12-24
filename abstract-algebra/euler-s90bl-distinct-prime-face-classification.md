@@ -1,0 +1,5 @@
+# S90bl: the tetrahedral reciprocal face pattern is unique once spherical
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/7af8655ee65be0035c774bc2f5e8e58261342f05). On any four distinct primes consider each three-prime face's reciprocal sum. The only spherical face possible is {2,3,5}: if either 2 or 3 is missing the reciprocal sum is at most 1/2+1/5+1/7<1, and if 2 and 3 are present then a third prime ≥7 gives sum ≤41/42. None of the distinct-prime faces is flat, since the full sorted integral flat list is (2,3,6),(2,4,4),(3,3,3). Hence every prime tetrahedron containing {2,3,5} has exactly one spherical face, and all others have none. The fourth prime 7 is the smallest completion, not the only completion.
+
+An ordered prime triple permits the same arithmetic separation but does not determine a tournament orientation of its edges or a count of physical paths. The exact face classification is a finite reciprocal test; its use as a tournament code would need extra constraints.

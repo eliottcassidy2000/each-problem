@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **291/7425**. Next expanded **6227**, base 1525 tournament_computational_interfaces_fractran_20261127. Wrap at 7424→0 until 5936.
+Completed **292/7425**. Next expanded **6228**, base 1526 z123_connected_rank_cycle_interface_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -317,3 +317,4 @@ Completed **291/7425**. Next expanded **6227**, base 1525 tournament_computation
 | 6224 | 1522 | solved_conjectures_survey_and_simplex_gap_theorem_20261127 | [Simplex padding complexity](https://github.com/eliottcassidy2000/each-problem/commit/cb5a03f49fbf980b78c919ba187c4b1995c528a7) |
 | 6225 | 1523 | third_chain_three_arc_inverse_20261127 | [All-budget interval XOR fence](https://github.com/eliottcassidy2000/each-problem/commit/216e41ffcc922472519ff9cf0d0473143ac055d9) |
 | 6226 | 1524 | thue_morse_fermat_lonely_grid_20261127 | [Twisted run census](https://github.com/eliottcassidy2000/each-problem/commit/2baf59a328bb8641d3bedee5da919a2eaf96dc8b) |
+| 6227 | 1525 | tournament_computational_interfaces_fractran_20261127 | [Common suffix merger](https://github.com/eliottcassidy2000/each-problem/commit/13b03334b8468728586df58ada4d8ea4a407d314) |

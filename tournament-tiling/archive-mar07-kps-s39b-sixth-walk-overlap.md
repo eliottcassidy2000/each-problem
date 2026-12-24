@@ -8,15 +8,7 @@ At length six the full correction is
 ]
 where (P_{\mathrm{meet}}) counts unordered pairs of **distinct** cyclic triangles sharing at least one vertex. Indeed any nonsimple six-step closed walk splits into two triangles. If these are the same, a double traversal contributes three rooted words. If distinct, they share one vertex or a directed edge. In the first case there is one cyclic word, whose six rooted versions are distinct. In the second case the two triangles necessarily share the direction of the edge; the two distinct return branches are used one after the other with that edge repeated, again giving one cyclic word with six distinct rootings. Conversely a repeated vertex splits such a word into the two triangle pieces, recovering the unordered pair. In the two-shared-vertex case either repeated vertex gives the same pair.
 
-Consequently the sixth trace yields the exact difference
-[
-c_6+a_{33}=\binom{c_3}{2}+\frac{\operatorname{tr}(A^6)-3c_3}{6}-2P_{\mathrm{meet}}.
-]
-More conveniently, **if the six-cycle count is independently known**, then the disjoint triangle-pair count is
-[
-a_{33}=\binom{c_3}{2}+c_6-\frac{\operatorname{tr}(A^6)-3c_3}{6}.
-]
-Without that independent read it is the difference (c_6-a_{33}), not either summand, that the global trace fixes. This separates the ordinary walk trace from [the four-edge signed Hamilton coefficient](archive-mar06-s25g-four-edge-closed-coefficient.md). [The Paley two-delete overlap](archive-mar06-opus-s5-pair-deletion-design-defect.md) supplies a third named observer.
+Consequently tr(A⁶) fixes c₆ − a₃₃ once c₃ is known: P_meet = binom(c₃,2) − a₃₃. If the six-cycle count is independently known, this determines the disjoint triangle-pair count. This separates the ordinary walk trace from [the four-edge signed Hamilton coefficient](archive-mar06-s25g-four-edge-closed-coefficient.md). [The Paley two-delete overlap](archive-mar06-opus-s5-pair-deletion-design-defect.md) supplies a third named observer.
 
 Also, the historical claim that the conference equation singles out Paley *among doubly regular tournaments* is too strong: every doubly regular tournament of order n satisfies (S^2=J-nI) for (S=A-A^t), by the pair-neighbor count. The equation is not an isomorphism test. The peer's nine-clock example is a useful parallel: a coarse invariant can agree without determining the underlying symmetry group.
 

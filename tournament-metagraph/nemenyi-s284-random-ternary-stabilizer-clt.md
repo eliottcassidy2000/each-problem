@@ -45,3 +45,7 @@ Exact structural controls: enumerate all cyclic child orbit triples through heig
 At height4 the normalized mean is 0.09583543106990665 and normalized variance 0.056588342094669127. The remaining mean tail is bounded by (3/4)^81/(3*243)*(3/2)<1.6e-13. The difference between limiting and height4 normalized standard deviations is bounded by sqrt((3/4)^81/(3*243))/(1-1/sqrt(3))<7.7e-7. Thus the numerical values are approximations with explicit tail control.
 
 Three roots: THM3539 occupied ancestor trees, S284 alphabetic dyadic birth alignment, and the old recursive Rule30 section-versus-portrait distinction. The named-J path moment transfer and fixed-frame triangle Gaussian provide related but different ensembles; here the covariance arises from nested common-color sections, not shared Hamilton arcs. No claim of a uniform-class CLT, unrestricted core classification, or Chan–Pak solution.
+
+
+## Forward archival reconciliation
+The next archival packet S287 independently contains the mean/variance recurrence and a broader q-color LLN/CLT, as well as the critical extinction law: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session287_padic_cores_20261112/symmetry/PROOF.md . Thus the binary limit itself is already present later in the archive. The distinct contribution here is the direct fixed-depth L2 approximation proof, collision-power recursion, and explicit independent bottom-triple projection lower bound. No priority over the S287 result is claimed.

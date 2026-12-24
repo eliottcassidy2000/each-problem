@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 71,
+  "next_index": 72,
   "completed": [
     {
       "index": 5227,
@@ -1551,6 +1551,12 @@
       "id": "opus:2026-03-06:S15",
       "commit": "a7e94e309637dd0ac83fe1bce5b271e3c639768e",
       "path": "tournaments/hardy-degree-two-cycle-packing-double-root-classification.md"
+    },
+    {
+      "index": 71,
+      "id": "opus:2026-03-06:S16",
+      "commit": "19487c4b76aad9686af88f3c864716c10704fb38",
+      "path": "tournaments/hardy-order-eight-blue-black-self-flip-mutual-exclusion-counterexample.md"
     }
   ],
   "initial_manifest": {

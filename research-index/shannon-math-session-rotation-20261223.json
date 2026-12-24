@@ -1551,10 +1551,18 @@
       "output": "chan-pak/shannon-s249-sharp-ojz-core-height-and-rational-fibers.md",
       "commit": "951bf25f5ec9ec6ee7390a782af8ffe88a6823f3",
       "proof": "Sharp O/Z/J core floor by three-step dual row lower cover; optimal logarithmic witness length and rational fixed-value fibers, 231 exact finite transitions."
+    },
+    {
+      "index": 5299,
+      "raw_index": 5304,
+      "id": "S250",
+      "output": "tournament-symmetry/shannon-s250-subgroup-fixed-switching-class-formula.md",
+      "commit": "9610b0768ad94b8feeda39cd811c60b188a1a672",
+      "proof": "General whole-subgroup fixed labeled switching-class formula using Babai–Cameron lift + residual character gauge; 29 rank checks; even stabilizer inclusion-exclusion."
     }
   ],
-  "next_index": 5299,
-  "next_id": "S250",
+  "next_index": 5300,
+  "next_id": "kind-pasteur:2026-11-11:S23",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1583,6 +1591,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5304,
+  "raw_next_index": 5305,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

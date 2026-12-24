@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **162/7425**. Next expanded **6098**, base 1396 chanpak_continuation_observability_20261123. Wrap at 7424→0 until 5936.
+Completed **163/7425**. Next expanded **6099**, base 1397 chanpak_edit_radius_20261123. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -188,3 +188,4 @@ Completed **162/7425**. Next expanded **6098**, base 1396 chanpak_continuation_o
 | 6095 | 1393 | chanpak_berggren_divisor_twins_20261123 | [Primitive leg hyperbolic atom moments](https://github.com/eliottcassidy2000/each-problem/commit/b3bffd9451661bb465c5ca485012c5811d9c7d6e) |
 | 6096 | 1394 | chanpak_cofactor_contradiction_20261123 | [Residual cofactor SCC-duty tariff](https://github.com/eliottcassidy2000/each-problem/commit/ce23d82d0f8f06d1a912147b3c6e26b52ae25a4e) |
 | 6097 | 1395 | chanpak_collatz_edge_buckets_20261123 | [Exact cross-SCC arc-flip product](https://github.com/eliottcassidy2000/each-problem/commit/e9bd74db05989cd523d3b548dd18f2ca8eba2502) |
+| 6098 | 1396 | chanpak_continuation_observability_20261123 | [Apex gap bank exact noise distance](https://github.com/eliottcassidy2000/each-problem/commit/749236a799ae035fa37de63d9be00c7f9c57c43a) |

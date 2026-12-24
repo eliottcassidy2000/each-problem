@@ -1,0 +1,7 @@
+# S6342 — Ramified quintics after arbitrary unramified base change
+
+Source: [archive](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/quintic_tate_fermat_pollock_packets_20261129). Exact result in the stated carrier.
+
+Let L_c=Q_11((11η^c)^(1/5)) as in the archive, η a primitive fifth root, and U_f the unramified extension of degree f. Put K=L_c U_f. Write a=1+v_5(f). By lifting the exponent, the roots of unity of 5-power order in K form C_(5^a), since 11^f−1 has valuation a and the residue characteristic is 11. Tate uniformization yields an exact valuation quotient on the 5-primary subgroup, with image C5 (the ramified generator below realizes it) and kernel C_(5^a).
+
+The archive supplies u_c with u_c^5=qη^(c−1). Its Tate class maps to 1 in the valuation quotient and 5[u_c]=[η^(c−1)]. If c=1 this generator has order 5 and splits the extension, giving C_(5^a)×C5 for every f. For c≠1, when 5∤f, a=1 and [u_c] has order 25, so the whole group is C25. When 5|f, a≥2 and η has a fifth root β in K; replacing u_c by u_c β^(1−c) gives a class of order 5 and valuation one. It splits, again C_(5^a)×C5. Thus the formerly twisted and untwisted ramified quintics become identical as abstract 5-primary groups exactly after unramified degree divisible by 5, although their base-field embeddings remain different. This concerns local torsion only, not global Mordell–Weil rank.

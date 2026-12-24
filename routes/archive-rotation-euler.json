@@ -2783,9 +2783,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116d4",
       "path": "chan-pak/archive-20260315-cayley-homomorphism-regularity.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116e",
+      "path": "moore-graphs/archive-20260315-half-cut-aspect-dynamics.md"
     }
   ],
-  "next": "d8cd7fed8b5e179f6b7ac73df3fadb0952f79b60",
+  "next": "8ad5b4d5b87fc3ce15127e9b6ceb2209f35ceafd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2806,7 +2810,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116e",
+  "next_session_id": "kind-pasteur:2026-03-15:S116e2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

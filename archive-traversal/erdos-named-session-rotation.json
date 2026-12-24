@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2376,
-  "next_id": "codex:2026-06-26:S191",
+  "next_index": 2377,
+  "next_id": "codex:2026-06-26:S192",
   "completed": [
     {
       "index": 2283,
@@ -1235,6 +1235,19 @@
         "ce6c0ee925f5832fa4a89c250fd345c5eb905b00",
         "70a46dc6b732486d25ae242acae99c8097b367b8",
         "3f31351a1fa6796928d32b46b0e956fc2c8c634a"
+      ]
+    },
+    {
+      "index": 2376,
+      "id": "codex:2026-06-26:S191",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/LRC-CARRIER-PULLBACK-INDEX.md",
+      "output": "lonely-runner/erdos-named-02376-s191-weighted-multigap-compiler.md",
+      "commit": "45da1dcd14d8528ffa920255d137b3bb25b5a41a",
+      "proof": "All-order normalized multi-gap weighted finite menu theorem plus exact rational endpoint period law. 23/27 roots smaller menus, 914->428 aggregate, 77->24 max. Dynamic exact solver verified.",
+      "support": [
+        "cff2503b9c4a5c420f3c44508b3c8113d0588b23",
+        "182ed04aa22c2eb9f013a9f76d995392337c8b9d",
+        "89555e3fb92541eba5a2d8d3cd82c1c764ad2f00"
       ]
     }
   ],

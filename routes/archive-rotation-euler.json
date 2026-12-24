@@ -2411,9 +2411,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S106",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s106-grand-bound.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S106b",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s106b-tribonacci-hypergraph.md"
     }
   ],
-  "next": "b938cad20f475cc3992903bb49f27e1d1fa82df6",
+  "next": "58a34125640fcb80a8de6ab8e67004dcacaa6c79",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2434,7 +2438,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S106b",
+  "next_session_id": "kind-pasteur:2026-03-14:S106c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

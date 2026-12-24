@@ -1,0 +1,7 @@
+# Two golden critical points control the weighted Tribonacci discriminant
+
+Source: [S90g](https://github.com/eliottcassidy2000/math/commit/7acb473cbe8baa84ccf2e1f9317c61a77660b9c8). Write the cubic family as λ³−λ²−xλ−x. Away from λ=−1 (which is never a root), rearrange x=G(λ)=λ²(λ−1)/(λ+1). Differentiation gives G′(λ)=2λ(λ²+λ−1)/(λ+1)². Hence the critical λ are 0,1/φ,−φ. Their critical values are 0,−1/φ⁵,+φ⁵, respectively. The derivative vanishes simply at each, so the corresponding repeated root is double, not triple. Locally x−x_*=(G″(λ_*)/2)(λ−λ_*)²+..., giving a square-root branch change; no geometric identification via approximate cubic roots is needed.
+
+The cubic has positive discriminant for x in (−1/φ⁵,0) and (φ⁵,∞), and negative discriminant for x in (−∞,−1/φ⁵) and (0,φ⁵). This follows by substituting the roots into the exact discriminant 4x(x²−11x−1) and testing its signs. The merger at positive x=φ⁵ occurs on the two negative-conjugate modes, not at the positive Perron root. Indeed on λ>1, G is strictly increasing from zero to infinity; there is a single root on that branch for every x>0, analytic through the critical value. At x=1 the branch gives the ordinary Tribonacci constant.
+
+The exponents ±5 in the critical values are dictated by the same factor identity used twice: for λ=1/φ, λ−1=−λ² and λ+1=1/λ; for λ=−φ the relations likewise give φ⁵. Thus there is an exact geometric golden imprint, distinct from a claimed near-coincidence of real spectral phases at a generic x.

@@ -1,0 +1,39 @@
+# S31aj — pairwise alignment, monomial association, and FKG are distinct
+
+[Chronological source](https://github.com/eliottcassidy2000/math/commit/4082f275f605e7d33245353e86d444fea83cc2bd) reports all 15 pairwise covariances positive for consecutive k=8 and k=10. That fact alone does not imply a ferromagnetic measure. We give a strict separation at these very rows, and an all-order classification of the intermediate monomial condition.
+
+Let E_n={0,...,n−1}, t uniform modulo 1, X_j the indicator that sector [j/7,(j+1)/7) is missing, j=1..6. Write h(A)=Pr(the EXACT missing set is A), M(A)=Pr(all sectors in A are missing), A encoded as a six-bit mask, bit j−1. Let Y_A=∏_{j∈A}X_j. Distinguish pairwise covariance, covariance of arbitrary nonempty monomials, positive association of arbitrary increasing functions, and the FKG lattice condition on h.
+
+## Exact thresholds and obstruction
+- Pairwise covariance is strictly positive for every pair iff n≥8 (n≥2), as proved in [S31am](https://github.com/eliottcassidy2000/each-problem/commit/3a2c8cf58a628085ee555f06bddacbdeebb79902).
+- At n=8,9,10 even positive association fails: take A=7={1,2,3}, B=32={6}. In common denominator D, the masses (M(A),M(B),M(A∪B)) are (240,984,60)/2940, (420,1724,105)/5880, (1120,4454,280)/17640. The covariance numerators D*M(A∪B)−M(A)M(B) in those integer units are −59760, −106680, −49280. These are increasing functions, so no positive-association claim is valid there.
+- All distinct nonempty monomial pairs have strictly positive covariance **iff n≥11**, for n≥2. Below n8 use the existing pairwise obstruction. For 8..56, 49 × 1953 exact comparisons give negative counts 6,1,1, then all zero; no ties.
+- For n≥104, every pair of increasing functions is positively associated (nonnegative covariance); this sufficient bound is not asserted sharp.
+- The FKG lattice condition fails for EVERY n≥8. Indeed h(1),h(4)>0, h(5)=0; h(0)h(5)<h(1)h(4). No limiting pairwise positivity can fill the missing mask.
+
+## Infinite proof
+For n≥57 use the established [rational-window law](https://github.com/eliottcassidy2000/each-problem/commit/e7615302f5aeeee0fe789467a75903ae462b134c): around each reduced a/q, q≤6, for each sign, missing sectors have nested intervals in |t−a/q|, with length d_j/i_j, n−6≤i_j≤n−1. Here d_j=(qj−7 floor(qj/7))/(7q) on the plus side and (7 ceil(q(j+1)/7)−q(j+1))/(7q) on the minus side when no rational grid site lies strictly inside the sector; otherwise d_j=0.
+
+Put B(A)=420 Σ_{q,sign} φ(q) min_{j∈A}d_j. Then M(A) is between B(A)/(420(n−1)) and B(A)/(420(n−6)). The finite explicit array B indexed by masks 0..63 (zero placeholder at 0) is
+```
+[0,670,600,390,616,360,300,240,600,300,360,240,300,180,240,180,670,320,300,210,360,200,180,120,390,210,240,180,240,120,180,120,876,240,270,120,308,140,120,60,330,90,180,90,180,60,120,60,430,160,210,120,220,100,120,60,270,90,150,90,180,60,120,60]
+```
+All B(A∪B)>0. The maximum of B(A)B(B)/(420 B(A∪B)) over 1953 distinct nonempty pairs is 292/35=8.342857..., attained at (7,32). Since (n−6)^2/(n−1)>292/35 for n≥57, all monomial covariances are positive.
+
+Moreover for n≥57 the order of the positive d_j's is unchanged upon dividing by i_j: within a rational window distinct positive distances are integers from 1 to 6 divided by 7q, so adjacent ratios ≥6/5, whereas (n−1)/(n−6)≤56/51<6/5. Therefore the support is exactly the union of nested threshold masks derived from d, plus mask zero, independently of n. Its explicit list:
+```
+[0,1,2,3,4,7,8,9,10,15,16,20,21,25,27,31,32,33,34,36,37,40,42,48,50,51,53,56,59,60,62,63]
+```
+In particular mask 1 has a positive interval at q=1, minus sign, and mask 4 at q=5, minus sign; mask 5 never appears. Exact phase integration confirms the same support obstruction for 8≤n≤56; only h(1),h(4),h(5) are needed.
+
+For general association, any proper nonempty increasing event contains mask63 and excludes mask0. Its probability is at most Pr(X≠0)≤(127/35)/(n−6), by summing the largest rational-window lengths (the known limiting constant 127/35). The intersection of two such events contains the all-missing interval [0,1/(7(n−1))) from the positive q=1 window. Hence their covariance is at least
+1/[7(n−1)]−[(127/35)/(n−6)]²>0 for n≥104 (check at104, then monotonic ratio). Trivial events have zero covariance. Layer-cake decomposition extends this to all increasing real functions on the finite Boolean lattice. Thus eventual positive association is strictly weaker than the FKG lattice condition, which never recovers; it does not certify extremal covariance over other rulers. The exact threshold for general association between 11 and104 remains an open finite test.
+
+## Replay
+For n=8..56 compute D=7 lcm(1,...,n−1), cuts jD/(7i) for i=1..n−1, j=0..7i. Sort and deduplicate. On consecutive cuts a,b use mask of occupied sectors from each i via floor(7*((i(a+b)) mod 2D)/(2D)), OR with bit0. Accumulate b−a into missing mask (127 XOR occupied)>>1. Upper subset-zeta transform gives integer M masses. For each distinct nonzero pair masks A<B compare D*M[A|B] and M[A]*M[B]; verify h[1],h[4]>0 and h[5]=0. Exact BigInt replay:
+```json
+[{"n":8,"neg":6,"zero":0,"D":"2940","p7":"240","p32":"984","p39":"60","h1":"123","h4":"75"},{"n":9,"neg":1,"zero":0,"D":"5880","p7":"420","p32":"1724","p39":"105","h1":"147","h4":"115"},{"n":10,"neg":1,"zero":0,"D":"17640","p7":"1120","p32":"4454","p39":"280","h1":"511","h4":"275"},{"n":11,"neg":0,"zero":0,"D":"17640","p7":"1008","p32":"4142","p39":"252","h1":"357","h4":"275"},{"n":12,"neg":0,"zero":0},{"n":13,"neg":0,"zero":0},{"n":14,"neg":0,"zero":0},{"n":15,"neg":0,"zero":0},{"n":16,"neg":0,"zero":0},{"n":17,"neg":0,"zero":0},{"n":18,"neg":0,"zero":0},{"n":19,"neg":0,"zero":0},{"n":20,"neg":0,"zero":0},{"n":21,"neg":0,"zero":0},{"n":22,"neg":0,"zero":0},{"n":23,"neg":0,"zero":0},{"n":24,"neg":0,"zero":0},{"n":25,"neg":0,"zero":0},{"n":26,"neg":0,"zero":0},{"n":27,"neg":0,"zero":0},{"n":28,"neg":0,"zero":0},{"n":29,"neg":0,"zero":0},{"n":30,"neg":0,"zero":0},{"n":31,"neg":0,"zero":0},{"n":32,"neg":0,"zero":0},{"n":33,"neg":0,"zero":0},{"n":34,"neg":0,"zero":0},{"n":35,"neg":0,"zero":0},{"n":36,"neg":0,"zero":0},{"n":37,"neg":0,"zero":0},{"n":38,"neg":0,"zero":0},{"n":39,"neg":0,"zero":0},{"n":40,"neg":0,"zero":0},{"n":41,"neg":0,"zero":0},{"n":42,"neg":0,"zero":0},{"n":43,"neg":0,"zero":0},{"n":44,"neg":0,"zero":0},{"n":45,"neg":0,"zero":0},{"n":46,"neg":0,"zero":0},{"n":47,"neg":0,"zero":0},{"n":48,"neg":0,"zero":0},{"n":49,"neg":0,"zero":0},{"n":50,"neg":0,"zero":0},{"n":51,"neg":0,"zero":0},{"n":52,"neg":0,"zero":0},{"n":53,"neg":0,"zero":0},{"n":54,"neg":0,"zero":0},{"n":55,"neg":0,"zero":0},{"n":56,"neg":0,"zero":0}]
+```
+The earlier archive's assertion of monotone-increasing associativity ratio itself lists a decrease from k6 to k7; neither that nor positivity of all pair covariances proves the suggested ground-state inequality.
+
+Three niche archive lenses: [three-read triangle-to-hidden-fork replacement](https://github.com/eliottcassidy2000/math/commit/0f61b1728f74bd2408a0864c9a8e4365f37a32a1) requires actual ferromagnetic inequalities, not just a positive pair read; [binary association determinant budgets](https://github.com/eliottcassidy2000/math/commit/138ad1ff23327b79e91d2b3c0f0a5ac1ac00832c) read signed 2×2 tables, here on named monomials; [lossy fixed-path S fiber](https://github.com/eliottcassidy2000/math/commit/347966498f29f6183cd5095d8c6b3f02ad704003) explicitly keeps the missing odd associator debt. The peer's [pair Green kernel](https://github.com/eliottcassidy2000/each-problem/commit/39f08e7557bd37a47dbcd89a5c0ec78cb6cd87d8) retains signed endpoint data for pairs, while our explicit conjunction obstruction shows precisely why pair positivity cannot imply multivariate association. No unrestricted LRC conclusion.

@@ -1,0 +1,8 @@
+# S6420: second-shell run and singleton inventory
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_gate_journey_exponential_shell_20261130/README.md
+
+**Proved.** For legal interval words of total n, with r parts and s singleton parts and at least one nonsingleton (r>s), the count is
+binom(r−s+1,s) binom(n−r−1,r−s−1),
+with zero unless n≥2r−s and 0≤s≤r−s+1. Indeed place the s singletons into distinct gaps of the ordered r−s nonsingletons, then distribute n−(2r−s) spare units among those nonsingletons by stars & bars. All-singleton cases consist only of the length-one word (and empty word at n=0). This refines the archived generating function for all legal compositions.
+
+Apply to the capped second-shell construction (2,2,λ,2,2). For n≥9 the archive's recoverability proof gives an injection of interior words up to reversal into distinct native distance-two nodes at fixed sorted score and triangle count 2n−6. Hence each feasible (r,s) of the interior yields at least half its count, rounded up, in that one physical shell, and these families are disjoint across different (r,s). For example set interior n−8=3t and require exactly t nonsingleton parts, no singletons: count binom(2t−1,t−1). Thus even after fixing the number of runs AND excluding all singleton runs there are at least ceil(binom(2t−1,t−1)/2) distinct nodes; this is asymptotically exponential (4^t/√t scale) by Stirling. No fixed-H claim or universal distance formula follows. The native path retains the physical seams, analogous to the named return-star kernel retaining actual guards rather than only total exterior size.

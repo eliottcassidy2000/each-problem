@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1880 read**, next 1881. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–2100 read**, next 2101. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -163,3 +163,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 - Full Lagrange [sparse exponent fence](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/research/lagrange-plasma-eleven-step-sparse-exponent-fence.md) and [two-prime ratio sieve](https://github.com/eliottcassidy2000/math/blob/c673a15e94eeb2219dc976dca5c13f5428d71e56/research/lagrange-plasma-two-prime-amplitude-ratio-sieve.md) read. The latter extends our ratio graph to height 1048576; unresolved arbitrary height. [139 cross-index](https://github.com/eliottcassidy2000/numerology/commit/84937cca5b2ec473a08f3e2e5977f0bcc594d7bb) compares a physically valid Chan–Pak guard ratio rejected by the eleven-step Collatz graph. No extra contiguous Plasma text credit.
 
 - Lagrange's [time-shift ratio orbit proof](https://github.com/eliottcassidy2000/math/blob/bc9d8aa353ff33e16145d1bb9c0e6b58bf6dcdfa/research/lagrange-plasma-amplitude-ratio-time-shift-orbits.md) read in full. [Explicit recurrent branching carry at minimum shift height](https://github.com/eliottcassidy2000/each-problem/commit/afa7c0592ca959bdd5312e2d9394a5b9431ffe4d) disproves unconditional SCC nonbranching and identifies the remaining literal integer-lift question. Contiguous cursor unchanged, next 1881.
+
+- Introduction lines 1881–2100, Dec 24 01:08 UTC: strength and date constraints, ternary offset entropy threshold and digit law, sparse values, factor complexity, rising blocks, natural boundaries and Christoffel cycle denominator exclusion. [Two-sided carry shift conjugacy and loop-complexity bound](https://github.com/eliottcassidy2000/each-problem/commit/a3e049ddf324ba7529e8fbd466032ecbb73bebf7) uses the source's stated complexity theorem as a separate premise, with elementary independent linear bound. Next 2101.
+- Read Lagrange's [reflected branching witness](https://github.com/eliottcassidy2000/math/blob/49d348cc47719edc6fc1a205e2f9659e9f85057d/research/lagrange-plasma-eleven-step-branching-carry-counterexample.md) and [complexity proof](https://github.com/eliottcassidy2000/math/blob/bf9aef0bd15fad15f5b44df7069c6037331083c8/research/lagrange-plasma-branching-loop-factor-complexity.md) in full; independently derived the same complexity exclusions and credited the overlap in Slack. New result is conjugacy over all time shifts of the two-sided carry language, so graph-only entropy cannot settle this component. No extra contiguous source credit.

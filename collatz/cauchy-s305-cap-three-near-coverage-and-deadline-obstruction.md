@@ -37,3 +37,5 @@ For the lower certificate initialize map {(14635,6561):0}. For each of 57 layers
 S273 rare nonrigidity, S287 p-adic phase geometry and S268 scalar-versus-state Wolfram rules unite in the distinction between near-total residue coverage and a uniformly renewable physical interface. Hardy's S305 polynomial tail law and Lagrange's finite branching-loop supply exemplify why a vanishing failed-prefix density does not settle the surviving paths. The rational lower bound is a concrete obstruction to a proposed uniform deadline, not a nontermination theorem.
 
 **Open:** cap-three uniform bounded descent itself, all ordinary one-sign Collatz problems, and the tournament lift. The remaining precision44 classes must be solved or shown to generate unbounded hard paths; no universal cap-three compiler is asserted.
+
+Runnable exact replay: [cauchy-s305-cap-three-verify.js](https://github.com/eliottcassidy2000/each-problem/blob/98d10659e8619c694014c80657a810c7fa8f72f9/collatz/cauchy-s305-cap-three-verify.js) (pinned source).

@@ -1,0 +1,7 @@
+# Consecutive activity reads minimize the determinant in all degrees
+
+Source: [S71d](https://github.com/eliottcassidy2000/math/commit/da258ef75e6ba59a434e46806c111bf254f6b87f). The archive's pair (2,3) is optimum *with the Hamilton count at activity 2 required and all additional reads larger*. For unrestricted positive pairs (1,2) gives determinant 2 rather than 6.
+
+Let P be an integral polynomial of degree at most d, P(0)=1, and sample at positive integers a_1<...<a_d. The determinant of the read matrix sending nonconstant coefficients to P(a_i)−1 is ∏ a_i ∏_(i<j)(a_j−a_i). If all reads are at least L and distinct, each a_i≥L+i−1 and each difference is ≥j−i. Equality in the total lower bound occurs precisely on a_i=L+i−1. The optimal determinant is [∏_(i=0)^(d−1)(L+i)] [∏_(i=1)^(d−1)i!]. In particular when d=3, activity reads 2,3,4 have determinant 48 (not 6), and any other eligible choice has a larger determinant.
+
+For L=1 the Smith factors are exactly 1!,2!,...,d!. Indeed change the coefficient basis from monomials to monic falling factorials, then the evaluation matrix is the integer unitriangular Pascal matrix times diag(j!). This characterizes which congruences arbitrary integer reads must satisfy, not just how many are needed. For L=2 the same basis gives a useful finite-difference check: each delta^j P(2) is divisible by j!, for j<d; the known value P(0)=1 adds the remaining constraint. These results concern all degree-d polynomials, not optimal identification on the smaller feasible set of tournament cycle packings.

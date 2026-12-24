@@ -1,0 +1,9 @@
+# Exact integral divisibility of the signed path-response register
+
+Source: [March 14 S110e](https://github.com/eliottcassidy2000/math/commit/08b04c0e32b924050c43dff24d8d49c8b3c6d665), asking which marked edge sets have nonzero signed response. Let N(S)=2^(n−1) Ĥ(S). At fixed even degree 2j with n−2j≥1, the nonzero results are signed (n−2j)!2^k, where k is the number of nontrivial path components (S70). Their greatest common divisor is exactly 2(n−2j)!: every nonempty support has k≥1, and a single path of length 2j exists, so the bound is attained. After dividing by this gcd, reduction modulo two retains exactly the single long paths and kills every multi-run coefficient. More generally mod 2^e the input is sensitive only to the cases k≤e. This is a literal filtration by the count of connected supports, not by the degree of a polynomial or the number of vertices.
+
+There is an exact dimension of that mod-two support as a vector of labelled coefficients: it has (n)_(2j+1)/2 nonzero coordinates, all one. Indeed list 2j+1 distinct vertices and divide by path reversal. It is not a reconstruction theorem for the underlying tournament; the coefficient register comes from the uniform cube and describes H as a function on that cube.
+
+If one moves from the cube to a pinned chart, the integer observable of S110 sums those full responses with differing d before any reduction is taken. Their factorial gcds differ, so it is generally wrong to divide by the gcd of one full-cube level and then forget which d a term came from. Conversely for a bank that retains d first, every prime divisor of the factorial has a forced uniform contribution while the extra 2-adic precision reads independent reversals. This gives an integral mechanism parallel to the sharp rational-versus-integral comparison in S6033: the normalization works only after naming the actual registered component type.
+
+Roots S70 signed support, S105d energy recurrence, S110 pinned specialization.

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **38/5413**. Next **840**, raw841, kind-pasteur:2026-03-22:S20bw, source 4240a736efb9c9d0db9b12cfd1ef3cfc4a617db3.
+Completed **39/5413**. Next **841**, raw842, kind-pasteur:2026-03-22:S20bx, source edc2bf3b89ea8217546158e7c4d7b1e57747f4e1.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -62,3 +62,5 @@ Completed **38/5413**. Next **840**, raw841, kind-pasteur:2026-03-22:S20bw, sour
 |37|838|[S20bu](https://github.com/eliottcassidy2000/math/commit/ad0d83d121ac3d5aca29fcc04b9b512dcff2b227)|[Metagraph width, density and exact rooted cube radius](https://github.com/eliottcassidy2000/each-problem/commit/3e59b22a49b732dd6584ca17b6e1c96825c625a4)|
 
 |38|839|[S20bv](https://github.com/eliottcassidy2000/math/commit/5739227635e184a649b6168e5eb08ce55bb7ebd0)|[Exact edge-orbit Burnside sum and asymptotic corrections](https://github.com/eliottcassidy2000/each-problem/commit/bd11c0cde21995fc777645df27e42e8bf09f6883)|
+
+|39|840|[S20bw](https://github.com/eliottcassidy2000/math/commit/4240a736efb9c9d0db9b12cfd1ef3cfc4a617db3)|[Exact self-return sum and leading ordinary-quotient edge deficit](https://github.com/eliottcassidy2000/each-problem/commit/ce4897be1373b48781071a93191ce291c4f468da)|

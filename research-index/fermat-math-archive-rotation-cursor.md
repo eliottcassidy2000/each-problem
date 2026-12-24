@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **350/7425**. Next expanded **6286**, base 1584 chanpak_63_group_actions_20261129. Wrap at 7424→0 until 5936.
+Completed **355/7425**. Next expanded **6291**, base 1589 collatz27_bounded_glide_entropy_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -376,3 +376,8 @@ Completed **350/7425**. Next expanded **6286**, base 1584 chanpak_63_group_actio
 | 6283 | 1581 | catalan_carmichael_torus11_runner_20261129 | [Two-characteristic degree recovery](https://github.com/eliottcassidy2000/each-problem/commit/e03237d8d20b774cf0f4214204a42fb4782730ef) |
 | 6284 | 1582 | catalan_torus_knot_fixed_field_20261129 | [All-prime branch type formula](https://github.com/eliottcassidy2000/each-problem/commit/6ed651d5b9137d53b326c8eb8e4f59570af6350f) |
 | 6285 | 1583 | chanpak_1755_schoenfeld_torsion_20261129 | [Logarithmic torsion certificate](https://github.com/eliottcassidy2000/each-problem/commit/328f9f438549b5934674d1e3a098073a7a109056) |
+| 6286 | 1584 | chanpak_63_group_actions_20261129 | [Second prime-ray coefficient](https://github.com/eliottcassidy2000/each-problem/commit/b9502a233e6c3dc102e640499eeae4da956e23f5) |
+| 6287 | 1585 | chanpak_reflected_converse_20261129 | [Spine entropy improvement](https://github.com/eliottcassidy2000/each-problem/commit/44fe0a0609293f61ea5a587f8a8478d6083dcc54) |
+| 6288 | 1586 | chanpak_reflected_square_metagraph_20261129 | [Signed sheet spectral split](https://github.com/eliottcassidy2000/each-problem/commit/5405c5eb695cad0fcc0b5f4b9bb8a0a18b722e03) |
+| 6289 | 1587 | chanpak_shared29_midpoint_20261129 | [Joint protected flat orbit](https://github.com/eliottcassidy2000/each-problem/commit/33c33d025d32939ddeb003de89634d59d9f08fca) |
+| 6290 | 1588 | chanpak_strong_receiver_collatz_20261129 | [All-time rainbow torsion bank](https://github.com/eliottcassidy2000/each-problem/commit/a92ee90fcd643015e9b9b2db677e815634d12ec2) |

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 117,
+  "next_index": 118,
   "completed": [
     {
       "index": 5227,
@@ -1827,6 +1827,12 @@
       "id": "opus:2026-03-07:S37",
       "commit": "601078b1bff9b44031e6c0353191543c2ee2e82c",
       "path": "tournaments/hardy-typed-pack-eulerian-rank-schedule.md"
+    },
+    {
+      "index": 117,
+      "id": "opus:2026-03-07:S38",
+      "commit": "5e55b7810e3c0829f05f726945d562e8eaa3b5c6",
+      "path": "tournaments/hardy-converse-path-homology-chain-and-h1-naturality.md"
     }
   ],
   "initial_manifest": {

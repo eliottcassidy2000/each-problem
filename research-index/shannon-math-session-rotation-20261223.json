@@ -783,10 +783,18 @@
       "output": "tournament-representation/shannon-s176-uniform-two-hole-sharp-exterior-and-factorial-tariff.md",
       "commit": "a76e66fccb1c2d73486037751ad3b1a43a5b92fb",
       "proof": "Exact minimum exterior for any transitive multi-hole multiplicities; sharp two-hole common factorial coefficient ideal."
+    },
+    {
+      "index": 5203,
+      "raw_index": 5208,
+      "id": "S177",
+      "output": "odd-perfect-numbers/shannon-s177-primitive-order-ideal-and-constant-term-balance.md",
+      "commit": "74e6bfb3aee18236276d647035b12dc51a704e8d",
+      "proof": "primitive-order divisor ideal, exact joint valuation constant coefficient, six-prime local pruning 43136→5836→541→0"
     }
   ],
-  "next_index": 5203,
-  "next_id": "S177",
+  "next_index": 5204,
+  "next_id": "S178",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -815,6 +823,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5208,
+  "raw_next_index": 5209,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **485/7425**. Next expanded **6421**, base 1719 metagraph_parallel_bundles_dyadic_nodes_20261130. Wrap at 7424→0 until 5936.
+Completed **490/7425**. Next expanded **6426**, base 1724 moore_cycle_dictionary_57_61_63_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -522,3 +522,9 @@ Completed **485/7425**. Next expanded **6421**, base 1719 metagraph_parallel_bun
 | 6418 | 1716 | mazur_rank_seed_hyperelliptic_20261130 | [reciprocal-genus-three-unique-isomorphic](https://github.com/eliottcassidy2000/each-problem/commit/d9e66f50ea41e4404a20ee943b0171e1e30ad734) |
 | 6419 | 1717 | mazur_two_sectors_e7_genus2_20261130 | [quadratic-refinement-pair-intersections](https://github.com/eliottcassidy2000/each-problem/commit/56fc7dc291eeb9ea0c91611fcac5c59e4b2f5d5d) |
 | 6420 | 1718 | metagraph_gate_journey_exponential_shell_20261130 | [metagraph-shell-marked-run-inventory](https://github.com/eliottcassidy2000/each-problem/commit/44e206ba417014617126592ccd10c5d183fa9529) |
+
+| 6421 | 1719 | metagraph_parallel_bundles_dyadic_nodes_20261130 | [burnside-first-dyadic-layer](https://github.com/eliottcassidy2000/each-problem/commit/70c452c7d66b1382da65b44e3fa584e98285cdbc) |
+| 6422 | 1720 | modular_flip_and_window_observability_20261130 | [finite-two-window-rank](https://github.com/eliottcassidy2000/each-problem/commit/15daa66818926ce3fc38b9ca83f5e5ba47342a97) |
+| 6423 | 1721 | moore57_petersen_packet_tournament50_20261130 | [moore-packet-spectral-window](https://github.com/eliottcassidy2000/each-problem/commit/83683d8794da2531b8fc9d2ceafb85d93315e5c4) |
+| 6424 | 1722 | moore_7cycle_closure_20261130 | [moore-pair-petersen-extension-budget](https://github.com/eliottcassidy2000/each-problem/commit/59099b378ca935a2fe5f4441636da5bd91fb176c) |
+| 6425 | 1723 | moore_address_free_contact_bounds_20261130 | [moore-rank-two-trade-transposition](https://github.com/eliottcassidy2000/each-problem/commit/8fa06a6169e580ba47ae9b49b2dbeeaa47240fe0) |

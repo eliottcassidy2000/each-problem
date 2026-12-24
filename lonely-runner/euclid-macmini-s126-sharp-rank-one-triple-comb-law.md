@@ -24,3 +24,5 @@ Similarly μ3(v)≤3/169+same error. Both limits are sharp: take v=(n,n+1,2n+1),
 
 ## Numerical-exact illustration
 For fully integral verification, count exact intervals of all endpoints (13k±1)/(13v_i), with common denominator 13·lcm(v_i), use residue checks at midpoints; integrate lengths (one-sided endpoint differences have zero measure). On v=(n,n+1,2n+1) this gives exact convergence as above. No truncation, no independence of the three clocks along the actual circle. The proof covers all real Haar planes, all integer primitive triple sequences, and all n without reliance on the finite illustration.
+
+Exact event verification at n=2,3,10,30,100,300,1000: μ3 respectively 2/65, 2/91, 278/15015, 211/11895, 3004/169175, 3131129/176378475, 500251/28180750. At n1000 μ2=4/169, deviation=5169263/366349750. All seven finite rows evaluated by integer breakpoint merging. This confirms the limiting direction without asserting uniform monotonicity.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **2 = kind-pasteur:2026-03-05:S3**, completed **404/5432**.
+The audit recovery is complete. Current next index **5 = kind-pasteur:2026-03-05:S6**, completed **407/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -813,3 +813,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 402 | 5431 | session-directory:2026-12-23:zero_regiment_projected_collatz_true_seams | [Even reserve secondary true seam](../collatz/nemenyi-zrc-even-reserve-secondary-good-seam-20261224.md) — 0b0cddfcd705fe1ab72c8363f6724af264b035bd |
 | 403 | 0 | kind-pasteur:2026-03-05:S1 | [Affine triple-deletion orbits](../tournaments/nemenyi-paley-triple-deletion-anharmonic-orbits-20261224.md) — cf7ef59d6221dfc9b78ce50d5971463591dcb916 |
 | 404 | 1 | kind-pasteur:2026-03-05:s2 | [Paley endpoint split](../tournaments/nemenyi-paley-endpoint-split-cycle-congruence-20261224.md) — 62335dc5a0b2a065845da0c7ad48fa4549ca95a8 |
+| 405 | 2 | kind-pasteur:2026-03-05:S3 | [Conditional Type-II Walsh discrepancy](../tournaments/nemenyi-rooted-typeii-conditional-moments-20261224.md) — b8e9c676fc92a7318181a7ff611d817f2d5a48fe |
+| 406 | 3 | kind-pasteur:2026-03-05:S4 | [All-subset principal-minor certificate](../tournaments/nemenyi-all-subset-ocf-replay-by-principal-minors-20261224.md) — 6f691ddc5b76a6b8a1ae13f3c95205a6b94bb993 |
+| 407 | 4 | kind-pasteur:2026-03-05:S5 | [Pinned root-star mincut](../tournaments/nemenyi-root-star-arc-flips-mincut-completion-20261224.md) — 1866d28f2587425caf5df64601d1c03d877d5339 |

@@ -3463,9 +3463,13 @@
     {
       "session": "opus:2026-03-16:S90bu",
       "path": "chan-pak/euler-s90bu-seven-paley-hexagonal-obstruction.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bv",
+      "path": "abstract-algebra/euler-s90bv-curvature-dual-normalization.md"
     }
   ],
-  "next": "47ae95e46f9ee0df78b6a0a9a7002c6a7a165253",
+  "next": "537c0d5bb52718aa1396da5d53024cd05140b767",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3486,7 +3490,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bv",
+  "next_session_id": "opus:2026-03-16:S90bw",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

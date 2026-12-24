@@ -6,7 +6,7 @@ Let μ be the quotient stationary measure, m compact quotient Haar, and Q_r the 
 ```
 liminf_(r=2^-j→0) D_r / log log log(1/r) >= 1.
 ```
-In particular the entropy deficit diverges at least on the triple-log scale. The existing upper bound is of order log log(1/r). The actual asymptotic remains open. The result also transfers to the full joint law using the quotient projection partition, with the usual countable-cell entropy adjustment if one insists on an unbounded real grid.
+In particular the entropy deficit diverges at least on the triple-log scale. The existing upper bound is of order log log(1/r). The actual asymptotic remains open. For the full joint dyadic/ternary grid, the same lower deficit holds up to an additive constant: its cell label is bijective with the quotient cell label together with floor(X_real), since the dyadic mesh divides one and the ternary chart shifts by that same integer. The integer-part entropy is finite by the half-moment bound, so the two grid entropies differ by at most a fixed constant. The two deficits have the same divergent lower scale (and ternary-rounding volume is an O(1) correction).
 
 ## 1. Linear-length affine compiler
 
@@ -72,3 +72,5 @@ The real and ternary refinement scales have logarithms between L and O(L), since
 - [Exact finite endpoint half-log entropy](https://github.com/eliottcassidy2000/each-problem/commit/449186c030c9f82d40e810345972ac7987c24709) is a stronger divergence scale in a different observation model. Improving the present triple-log lower to the double-log upper would require an efficiently separated family much larger than O(log L), or a different mechanism.
 
 Nothing here turns the stationary law into a universal theorem about positive integer Collatz iterates.
+
+Compiler length check: all 40,020 cases d=1,...,20 and integer C=-1000,...,1000 satisfy the displayed linear bound (maximum actual length 66), with the stage count using the valuation rule above. This finite check is not needed for the analytic bound.

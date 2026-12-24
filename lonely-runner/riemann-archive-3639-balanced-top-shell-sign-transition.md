@@ -1,0 +1,45 @@
+# Archive 3639 — exact top-support sector coupling, 3→5 sign transition, physical Sidon limit
+
+**Source:** [Opus S225](https://github.com/eliottcassidy2000/math/commit/1b252fbe6091ba758ec8761e7ac7c73bcd66d471) retracts the proposed pair-only decorrelation estimate. Its displayed support-three number 5.828 is actually ABOVE 5.199, not below; nonmonotonicity is distinct from a proved two-sided failure. And finite support truncation does not imply absolute divergence of the actual relation lattice: our [S216 uniform tail bound](https://github.com/eliottcassidy2000/each-problem/commit/9661c29d2dd09862efb54a31f82050bfdb73995e) proved absolute summability with actual nonzero coefficients; summing a free envelope is a different matter. Here we give an exact top-shell obstruction that persists even in the maximal-additive-excess physical regime, rather than infer impossibility of any rigorous Fourier bound.
+
+## 1. Rank-one Haar sector law with all proper marginals independent
+
+Let p be an odd prime sector count, d=2h even. On the compact torus H given by x1+...+xh=x_(h+1)+...+x_d mod1 use Haar probability. Every proper coordinate projection is the full independent product torus: some omitted coordinate has coefficient ±1 and can solve the unique equation. Same fact holds on H over Z/M for EVERY M divisible by p. Keep stationary sector label0, and d more sector variables floor(p x_i). Write N for number of missing labels and define the generalized L_p=(p-1) E N-E[N(N-1)]. This is exactly the archived L for p7.
+
+For a set U of forbidden sector labels, let f_U be indicator of its complement in the circle, with Fourier coefficient c_U(n). Haar integration keeps precisely the multiples of the primitive full-support relation. Balanced plus/minus signs give the exact identity
+P(all d avoid U)=(1-|U|/p)^d + sum_(n≠0)|c_U(n)|^d.
+The series in this instance is absolutely convergent. On Z/M use normalized DFT and the sum over n=1,...,M-1, exactly the same form. Let K=sum_(n≠0)|c_{single sector}(n)|^d, strictly positive. For n≠0 mod p, all p label shift phases are p-th roots of unity permuted, and c_single(n)=0 at nonzero multiples of p (also on the finite grid, since sector width M/p). The one-label avoidance correction is K, and the two-label correction for distinct labels s,t weights each frequency by |1+zeta^(n(s-t))|^d. Among ordered distinct labels from 1..p-1, every nonzero difference occurs p-2 times.
+
+Summing exactly gives
+L_p(H)-L_p(iid) = [(p-1)^2-(p-2) S_(p,d)] K,
+S_(p,d)=sum_(j=1..p-1)|1+zeta^j|^d = p sum_(a≡h mod p) binom(d,a)-2^d.
+The second equality follows by expanding (1+z)^h(1+z^-1)^h and roots-of-unity filtering. The formula holds for both continuous and every finite grid model above.
+
+**Sharp sign split 3→5.** For p=3 both nontrivial root sums have absolute value1, so S=2 at every even d, and L_p(H)-L_p(iid)=2K>0. For every prime p>=5, S_(p,2)=2(p-2), and the power mean inequality implies S_(p,d)>=S_(p,2) for d>=2 even, since the mean square exceeds1. Consequently the bracket <=(p-1)^2-2(p-2)^2<0. Thus the complete top-support relation raises the miss-count functional at3 but lowers it at every odd prime>=5, despite identical complete proper marginal laws. This is a literal 3→5 sign transition within the phase model, not an implication about Moore graphs or the Platonic solids.
+
+## 2. The degree-8 shell in the LRC14 nine-offset core
+
+For p7,d8, S=234, bracket=-1134. The continuum K can be read as the centered d-fold uniform interval convolution at every integer, less the zeroth coefficient p^-d. Explicit truncated-power formula:
+K=p^{-(d-1)}/(d-1)! * sum_(m∈Z) sum_(j=0..d)(-1)^j binom(d,j) (p m+d/2-j)_+^(d-1) - p^-d.
+Only m with |pm|<=d/2 are needed (outside the support the polynomial sum vanishes). At d8 this gives K=106/259416045, so L_7(H)-L_7(iid)=-1908/4117715. A nonzero degree-eight correction remains invisible to ALL seven-coordinate or smaller observations, not just pair/triple energies.
+
+The archived Phi=p0+p1/3 is a different functional. Exact binomial inversion expands g(N)=sum_j (-1)^j(1-j/3) C(N,j), hence
+Phi(H)-Phi(iid)=K sum_(U subset {1,...,6})(-1)^|U|(1-|U|/3)|sum_(s∈U) zeta^s|^d.
+This is an integer cyclotomic calculation, since the sum is invariant under multiplying exponents by any nonzero residue. For p7 the coefficients at d=4,6,8,10 are respectively 0,-36,-336,-2240. In particular Phi gap at d8 is -1696/12353145. At d4 the same relation yields a nonzero L gap but an exactly invisible Phi gap. This distinguishes the two dual objectives on the *same* carrier rather than treating them as equivalent.
+
+Reproduce the coefficient with 64 label masks: for each U, form cyclic coefficient vector of P_U(X)P_U(X^-1) in Z[X]/(X^7-1), take h-th power, multiply by (-1)^|U|(3-|U|), sum. The six nonzero coefficients are equal by residue symmetry; (constant coefficient minus any nonzero coefficient)/3 gives the stated scalar. Exact checks of both formulas: 64 balanced finite grid L panels p=3,5,7,11, M=p*r with r=1,2,4,8, d=2,4,6,8. For each forbidden U count h-fold convolution of the 0/1 avoidance vector on Z/M; sum squares of its counts divided by M^(d-1). Also 9 direct full 64-subset Phi panels p7, M=7,14,28 and d4,6,8. All identities pass. Examples for p7,d8: L gaps at M=7,14,28,56 are -972/823543,-14661/26353376,-815265/1686616064,-50538897/107943428096, converging to the exact continuous value.
+
+## 3. Actual integer runner sequences approach these top-support models
+
+With d>=4 even, choose d-1 independent powers 1,N,...,N^(d-2), label the largest power on the positive side, fill h positive slots and h-1 negative slots. Define the last (negative) velocity as positive sum minus other negative sum. For large N the last velocity is positive and distinct from every other one, since the lower-power polynomial is neither zero nor another power. Gcd=1. Any fixed integer Fourier vector not a multiple of the balanced relation gives a nonzero polynomial in N after substitution and hence eventually a nonzero integer frequency. Multiples of the relation vanish identically. The one-time circle orbit measures converge weakly to Haar on H by Fourier polynomials. The hyperplane boundary of every sector event has Haar measure zero because each coordinate marginal is uniform; therefore all these actual runner coverage/marginal moments converge.
+
+For d>=6 the anchored E={0,v1,...,v_d} is also a genuine Sidon set for sufficiently large N: a nontrivial equality of two unordered pair sums gives a coefficient vector of support <=4, never a nonzero multiple of the full-support relation, and there are only finitely many such symbolic equalities to exclude. In particular for d8, |E+E|=45, excess=28 and ordinary ordered additive energy153, the minimum possible for nine points. All proper sector marginals approach independence, but the full degree-eight L gap and Phi gap above stay nonzero. The exact Haar model itself has all proper marginals equal; the physical families achieve the equality asymptotically, not literally. This provides a counterexample to the inference "maximal additive excess means the support-two approximation becomes exact." It does not violate the conjectured coverage cap and does not rule out a rigorous small-error estimate controlling all supports.
+
+## 4. Three fresh links and peer result
+
+- [Paley/Golay octad exterior parity](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/paley-octad-exterior-parity/README.md): complete internal triple card still misses a marked exterior sign; our d8 example requires the complete eight-coordinate read even when all proper readings agree.
+- [Centered B-spline Fourier positivity and odd relation boxes](https://github.com/eliottcassidy2000/translations/blob/main/lonely-runner/centered-bspline-fourier-to-odd-relation-box.md): products of nonnegative sinc powers turn relation signs into real exact margins. The coefficient signs here come from summing forbidden labels, not from the old odd-sum criterion.
+- [Wheel three-flip 49 criterion vs rational 6/49](https://github.com/eliottcassidy2000/numerology/blob/main/49/three-four-flip-criterion-1797346425.md): at d2 the one-sector Fourier energy is (p-1)/p^2=6/49, the same rational sector scale, whereas wheel angle/contact is a distinct physical mechanism.
+- Weil's [six-flux Smith calculation](https://github.com/eliottcassidy2000/each-problem/commit/4ea8f0041268646aa68309daee223fa25c433193) shows rank-only observability hides integral loss. Here even all proper statistical projections are exactly identical in the Haar model; the observable's coefficients determine whether the highest-order phase is seen.
+
+Next: use the absolute tail from S216 to certify when omitted relations are sufficiently long rather than assuming truncated support is sufficient. The general LRC14 finite-residue procedure remains incomplete.

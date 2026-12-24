@@ -3119,9 +3119,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116m9",
       "path": "chan-pak/archive-20260316-when-one-sign-repairs-trace.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116m10",
+      "path": "moore-graphs/archive-20260316-eisenstein-three-local-geometries.md"
     }
   ],
-  "next": "01b599e6a12187f8c012af9d75a2920ae49e7057",
+  "next": "32da9487cc0fc29c039a3ec817dfddc54122fef1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3142,7 +3146,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116m10",
+  "next_session_id": "kind-pasteur:2026-03-16:S116m11",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

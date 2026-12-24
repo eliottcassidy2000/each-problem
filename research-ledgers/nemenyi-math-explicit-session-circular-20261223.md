@@ -666,4 +666,9 @@ S308 is not in the frozen named manifests. No session credit invented.
 
 Concurrent additional result (not archive traversal credit): [Strong ten-vertex integral deletion counterexample](../path-homology/nemenyi-strong-ten-vertex-return-arc-deletion-witness.md) — f3f87320b4a35e3c33a28bba4d7f57ddb410c54c.
 
-Current next index **5363 = S319**, completed **333/5432**.
+Concurrent additional result: [Double-return primitive triangle products](../path-homology/nemenyi-double-return-primitive-triangle-products.md) — 7a42498e062da29a5cad3d4322cf209748847e55.
+
+| 334 | 5363 | S319 | [Internal arc-gap covariance and CLT](../tournament-metagraph/nemenyi-s319-chain-arc-gap-covariance.md) — 899f599ddeeffbfd115e3153f6c68dfd36902a77 |
+| 335 | 5364 | S320 | [Wedge code distance and one-erasure optimum](../tournament-metagraph/nemenyi-s320-wedge-code-distance-and-erasure-optimum.md) — bbb2ef9b04185244960a065ddfe1bd615c517db1 |
+
+Current next index **5365 = S321**, completed **335/5432**.

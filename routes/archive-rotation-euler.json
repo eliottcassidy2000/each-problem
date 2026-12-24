@@ -1923,9 +1923,13 @@
     {
       "session": "opus:2026-03-09:S50",
       "path": "tournament-tiling/archive-mar09-opus-s50-bigraded-bipartite-components.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51",
+      "path": "tournament-tiling/archive-mar09-opus-s51-surgical-flip-criterion.md"
     }
   ],
-  "next": "2fb49f36b6b176316215a00c54f43a447d417e76",
+  "next": "bcbdbf95fe64e6974093414dfa7971f7b714932e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1946,7 +1950,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51",
+  "next_session_id": "opus:2026-03-09:S51b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

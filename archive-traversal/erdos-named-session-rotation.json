@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2383,
-  "next_id": "codex:2026-06-26:S197",
+  "next_index": 2384,
+  "next_id": "codex:2026-06-26:S198",
   "completed": [
     {
       "index": 2283,
@@ -1326,6 +1326,19 @@
         "05d0bcd23374041d01515f069feb088fdcd49c97",
         "a9d1eb0dd5aee8ce9b0393947d10eef487146d53",
         "de26226a911e4d03eba7e1cd09d748546b29e06e"
+      ]
+    },
+    {
+      "index": 2383,
+      "id": "codex:2026-06-26:S197",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46476",
+      "output": "lonely-runner/erdos-named-02383-s197-all-distance-capacitor-bank.md",
+      "commit": "18e730117b2faf83bf089a55ea636f69ea7dc6a7",
+      "proof": "Sharp all-distance joint physical phase bank ceil(21d/2), open realizations of all98 masks; exact d1/d2 schedules give all d, 32 distinct phases for one error. Signed modular alias bound for even Fourier weights.",
+      "support": [
+        "a0b122cce372533a4ac770ea87f9f4bf2f333909",
+        "dd463554883d2b610cabf7528c37c136f54bb5b2",
+        "14dee12c27e90bf2963184dbd4dc40eaf6eca61f"
       ]
     }
   ],

@@ -548,4 +548,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 260 | 5289 | KPS Nov11 S25 | [Multiple-root Stein counterexamples](../jacobian-conjecture/nemenyi-kps-nov11-s25-general-polynomial-stein-image.md) — 8fc28161dba6a98f37e607b059d8a0d7cab8df2a |
 | 261 | 5290 | Opus Nov11 S92 | [Shared-source bilinear observation law](../chan-pak/nemenyi-opus-nov11-s92-shared-bilinear-read-law.md) — 706dd71b0b0003ab2df4188322900a9e4d5f6006 |
 
-Current next index **5291 = Opus Nov11 S93**, completed **261/5432**.
+| 262 | 5291 | Opus Nov11 S93 | [Third reversal additive energy](../chan-pak/nemenyi-opus-nov11-s93-reversal-third-energy.md) — 83dd13e17a3cba03acf35fa311b5597e46849208 |
+| 263 | 5292 | Opus Nov11 S94 | [Matching mixed-difference Gaussian product limit](../chan-pak/nemenyi-opus-nov11-s94-matching-mixed-difference-limit.md) — 0f5a9f2d12e050ba447ad9f3438c8a3e224be5cd |
+
+Current next index **5293 = S251**, completed **263/5432**.

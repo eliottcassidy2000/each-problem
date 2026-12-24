@@ -1,0 +1,7 @@
+# S6426: exact two-point law of the weight-two conflict ring
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_cycle_dictionary_57_61_63_20261130/README.md
+
+**Proved.** For an independent set on C_m sampled with weight 2^size (m≥3), write X_i for occupancy and Z=2^m+(−1)^m. The marked probabilities are
+Pr(X_0=1)=(2^m+2(−1)^m)/(3Z),
+Pr(X_0=X_k=1)=(2^k+2(−1)^k)(2^(m−k)+2(−1)^(m−k))/(9Z), 1≤k<m.
+Proof: in the archived two-state transfer T=[[1,2],[1,0]], trace is Z. Mark occupied state with rank-one diagonal projector E; the numerator for the two marks is tr(E T^k E T^(m−k))=(T^k)_22(T^(m−k))_22. Spectral decomposition using eigenvalues 2 and −1 gives the second diagonal entry (2^j+2(−1)^j)/3. In the large-ring limit at fixed lag k the covariance is exactly (2/9)(−1/2)^k, displaying the alternating real modes directly, not a new Moore spectrum. The asymptotic variance per mark of total occupancy is 2/27: alternative derivation differentiates log λ_+(z) twice with respect to log z at z=2, since λ_+=(1+√(1+4z))/2, giving mean density1/3 and variance density z/(1+4z)^(3/2). The λ_- term is exponentially negligible even after those fixed derivatives. This is a marked conflict-ring calculation, not an ordinary tournament path or closure law. It explains the distinction between the two quadratic eigenmodes and actual adjacency multiplicity.

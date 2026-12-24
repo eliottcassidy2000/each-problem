@@ -595,3 +595,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 289/5415 · index 4934 · 2026-10-28 main S88 (pinned session88_symmetry_certificates_20261028/operators/TRANSFER.md) · 458205ac3860df098ef0ec53d41cf3af5f0c275a · many-factor proper-divisor flag angle inverse and sharp sparse read criterion; 3944 exact pair checks. Slack 1798149677.496279.
 
 - 290/5415 · index 4935 · 2026-10-28 main S89 (pinned session89_consecutive_tournament_pairs_20261028/encoding/ODD_SELF_CONVERSE_LIFT.md) · 46303e7c7ad1caf2af57d781df57e7692faa55a8 · full anti-map order law and unbounded fixed-root ambiguity on strong tournaments; 5040 permutations. Slack 1798149767.989309.
+
+- 291/5415 · index 4936 · 2026-10-29 main S90 (pinned session90_even_graphs_odd_descent_20261029/trijection/TREE_COMPRESSION.md) · 8899819b778565ac82999bbdc5a66b56f3652500 · tree-compressed transitive rankings, Baxter path equivalence and exact Wiener cyclic-triangle mean; 948524 checks. Slack 1798150182.061079.

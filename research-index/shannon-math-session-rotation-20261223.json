@@ -1079,10 +1079,18 @@
       "output": "chan-pak/shannon-s206-balanced-seed-bank-obstruction.md",
       "commit": "fd185781e0296c6b19f33eda21cc2fd22eb738d8",
       "proof": "All reachable R=2d seeds h=d+e, common excluded residue 1 mod d; any finite balanced ancestor bank noncofinite. Exact phase B(lambda) partial converse; 265720 grammar word checks."
+    },
+    {
+      "index": 5240,
+      "raw_index": 5245,
+      "id": "S207",
+      "output": "tournament-metagraph/shannon-s207-two-tail-integral-tomography.md",
+      "commit": "e67130704ed2a7519a6b72d7bf818449e11022ee",
+      "proof": "All one-sided diag+adjacent tribonacci reads index2, unique K bit; 9-read reverse unimodular bank; actual n5 H5 source pair aliases mod4. 64 ->33->22 transport reports."
     }
   ],
-  "next_index": 5240,
-  "next_id": "S207",
+  "next_index": 5241,
+  "next_id": "S208",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1111,6 +1119,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5245,
+  "raw_next_index": 5246,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

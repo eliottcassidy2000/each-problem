@@ -505,3 +505,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 212 / final-index 3923 — boxeph July17 S62 (LEM-033). Exact primitive conductor energy is within-reduction-fiber variation; joint CRT tensor projection and uniform single-class L-value comparison. 84 numerical character controls; proof algebraic. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/3c70c983119688cd8cd8995b2f60f806345ecf63). Next final-index3924.
 
 - 213 / final-index 3924 — boxeph July17 S63 (LEM-034). Exact intrinsic simultaneous crossing transfer, V-shaped target hole profile and d²+(q−d)² valid named subsets, 1,835,008 exact exhaustive checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/568160af6f9fcdd37f9bc6ab511dbd81a0fdf1aa). Next S64.
+
+- 214 / final-index 3925 — boxeph July17 S64 (LEM-035). Exact all-M survivor count 6floor(M/6)+floor(5M/6)−floor(4M/5), minimum attribution subtracts 7[6|M]; persistent second Farey band (4/5,5/6], general fixed-cluster quasipolynomial, 3,503,500 exact checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/996e7cf284e8f37efce9c17eb20061f1823cefe9). Next S65.

@@ -563,4 +563,9 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 270 | 5299 | S257 | [All even-seam matching negative edge modes](../square-sum/nemenyi-s257-all-seam-matching-negative-mode.md) — e964051f87ac3565403ae158706f2bb9ef0f5563 |
 | 271 | 5300 | S258 | [Positive-offset SCC divisor compiler](../chan-pak/nemenyi-s258-positive-offset-scc-divisor-compiler.md) — 8aec0aa867a48cb14fe308790221b2ffb9db4469 |
 
-Current next index **5301 = S259**, completed **271/5432**.
+| 272 | 5301 | S259 | [Exact finite sum-product transport components](../number-theory/nemenyi-s259-exact-sum-product-prefix-components.md) — e8c3a17c36af16a995010ead5a2c96c886f247d0 |
+| 273 | 5302 | S260 | [Bernoulli clone content](../chan-pak/nemenyi-s260-bernoulli-clone-content.md) — e08260ba81fe77d3115eb737b93efcf9d85e3053 |
+
+S257 continuation (not another counted pass): [named matching inverse and twelve-port kernel](../square-sum/nemenyi-s257-matching-named-inverse-addendum.md) — a9a84d075df9b4e8880d06aabb9196513cd60e4d.
+
+Current next index **5303 = S261**, completed **273/5432**.

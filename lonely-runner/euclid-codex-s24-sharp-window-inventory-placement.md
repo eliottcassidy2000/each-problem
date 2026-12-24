@@ -1,0 +1,35 @@
+# Codex July16 S24: exact joint placement bound from a cyclic length inventory
+
+Archive pass 142, final-index3851. Source [S24 analytic and atlas closure](https://github.com/eliottcassidy2000/math/commit/e11f445b3cecb3c0408c40f15999cbedbcdf97b0), THM-933's analytic eta/q duality. Later archive already has canonical rational circle atlas/provider files, so we do not relabel that work as new. Instead strengthen the actual fixed-scale gluing certificate: use cyclic length inventory, account for the impossibility of attaining all individual worst windows simultaneously, and give a finite exact optimizer. This is an exact new interface for a restricted certificate, not a new Lean formalization.
+
+Let S be a periodic safe set with step indicator f and finite wall set W (include 0). Given a cyclic order of positive component lengths l_1,...,l_k with total L<=1, define
+```
+P_S(l_1,...,l_k) = min sum_i integral_{x_i}^{x_i+l_i} f(t) dt
+```
+over x_1<=x_2<=... cyclic, x_{i+1}>=x_i+l_i, x_k+l_k<=x_1+1. We allow touching at endpoints, so the minimum is a valid lower bound even for actual strictly separated components, and measure is unaffected by touching. This is the sharp coefficient from the information (cyclic length inventory, S) alone; any actual prefix with this order has overlap at least P.
+
+## 1. Exact finite candidate theorem
+
+Let C be the finite set on the circle obtained by taking every w in W and adding or subtracting every sum of a consecutive cyclic subword of the length list (empty sum allowed). Then some minimizer has *every* x_i mod1 in C. In particular |C|<=|W|(2k²+1).
+
+Proof: fix x_1 in [0,1] and lift all x_i into [0,2]. Feasible positions form a compact polytope with the stated cyclic inequalities. Each function x -> integral_x^{x+l_i}f is continuous piecewise affine, changing slope only when x or x+l_i meets a wall modulo1. Partition the feasible polytope by these hyperplanes. The total is affine on every closed cell, so a minimum occurs at a vertex of one of the cells. Consider adjacency edges with equality (including the wrap inequality), forming components of a subgraph of the cyclic index graph. Each such tight component at a vertex must be anchored by an absolute wall hyperplane x_j=w or x_j+l_j=w (integer translates understood), or by the auxiliary x_1=0 or1 boundary. Otherwise simultaneously translating all positions of that tight component by a sufficiently small positive or negative amount preserves all its tight equations, all its cell inequalities that are tight, and all other weak inequalities by positive slack; the point would not be a vertex. Along a tight component, positions differ by signed sums of successive lengths modulo1. If an anchor is at an end instead of a start, incorporate its length into that same consecutive sum. The cyclic wrap contributes only an integer. Thus every optimum coordinate belongs to C as claimed. The full-cover L=1 case is included: all adjacencies tight force one cyclic component and the absolute phase anchor exists; the objective is then constant equal to density of S.
+
+A finite exact decoder: enumerate x_1 in C∩[0,1); for each subsequent coordinate use the bank C with appropriate integer translates, keep the lifted remains-in-[x_1,x_1+1] restriction, and impose nonoverlap with the preceding coordinate. For each layer of sorted candidate positions maintain prefix minima of the prior layer's costs satisfying x_{i-1}+l_{i-1}<=x_i. Final candidate must fit before x_1+1. Minimize over x_1. Complexity O(k |C|²) arithmetic operations after sorting and tabulating interval integrals (one can precompute all wall primitive values). Recovers a minimizing position vector by predecessor pointers. For rational wall and length data all arithmetic is rational. If cyclic order is unknown, minimization over length permutations gives the sharp bound for an unordered inventory, at factorial worst-case cost; the claim here retains the actual cyclic order.
+
+## 2. Why individual worst windows are not enough
+
+Let eta_S(l)=inf_{|I|=l} mu(I intersect S)/l and delta=mu(S). Then
+P_S(l_1,...,l_k) >= max( sum_i l_i eta_S(l_i), L+delta-1,0).
+First inequality by pointwise individual minima; second from total measure of the union and the complement of S. THM-933's coarser primitive-discrepancy lower bounds (subtract k q) are subsumed by the first. The new bound can be strictly stronger than BOTH displayed terms, because globally disjoint worst windows may be impossible.
+
+Physical exact example S = safe set for speeds {1,2} at radius 1/14. The two danger components, centered 0 and 1/2, have lengths 4/28 and 2/28; both safe gaps separating them have length 11/28. Take l_1=l_2=3/28. Each interval individually fits in the long danger component, so both eta minima zero. Total length 6/28 equals total danger mass, so the global Fréchet lower bound is also zero. Yet each interval is too short to meet both danger components. If both meet the long danger component their total danger overlap is at most 4/28; if each meets a different one, overlap at most 3/28+2/28=5/28. This last quantity is attained by centering one interval in each component. Hence
+P_S(3/28,3/28)=1/28 > 0.
+Thus a positive gluing certificate can exist from a bare length inventory even where independent exact window minima and global density each give zero. This is not a statement that these specific prefix lengths come from a particular speed family; the theorem optimizes over all positions with those lengths.
+
+## 3. Relation to the analytic recurrence
+
+For a known prefix W with exact lengths l_i, adding a block B gives mu(W intersect S_B)>=P_{S_B}(l_i). The exact phase placements may give a stronger bound, but no weaker one. If all lengths scaled by the fast clock, the profile is simply evaluated on that clock; if multiplication folds the intervals over each other, retain multiplicities as the next missing state rather than incorrectly imposing disjointness on their images. This caveat distinguishes the original circle placement problem from a projected winding count. With contiguous unwrapped actual intervals, the candidate bank keeps all endpoint chronology needed by the inventory model. The old q/eta theorem gives pointwise one-window sharpness, not simultaneous sharpness; this result adds that missing joint optimization.
+
+Independent exact grid replays: 436 nontrivial sampled rational circle masks (8..20 grid sites), cyclic inventories of 2..5 components and admissible total length. Candidate-restricted dynamic program compared to exhaustive all-grid-position minimum; all agree. Since walls and lengths lie on that grid, the vertex argument guarantees a continuum minimizer at grid points. No claim of a new Lean build.
+
+Roots: S24 analytic eta/q, S22 normalized circle atlas, S21 prefix-sensitive ordering. Peer S178 positive observer and S190 hole-nerve show complementary examples of independent feasibility not giving a joint witness. Here the resource is actual disjoint interval placement; permitting overlap would erase the exact positive 1/28 improvement. General LRC(14) remains open.

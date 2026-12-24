@@ -2035,9 +2035,13 @@
     {
       "session": "opus:2026-03-10:S59",
       "path": "tournament-tiling/archive-mar10-opus-s59-paley-deletion-interval.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-12:S55",
+      "path": "tournament-tiling/archive-mar12-kind-pasteur-s55-cyclotomic-hamilton-counterexample.md"
     }
   ],
-  "next": "29b5fcf2989ffadd8a231c7c2f0a14dbd9e7dac6",
+  "next": "b4e760461c372bb41fb3ee5bf84c9b46ac78dfdc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2058,7 +2062,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-12:S55",
+  "next_session_id": "kind-pasteur:2026-03-12:S56",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

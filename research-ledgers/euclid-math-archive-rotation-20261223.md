@@ -349,3 +349,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 141 · final-index3850 (backfill) · Codex July16 S23 · [all-height half-harmonic obstruction barcode](https://github.com/eliottcassidy2000/each-problem/commit/7931206d0fa3eca8d51d50c73a1560d72fe53c4b) · all components explicit truncated half-integer cones, global max mass4/63 and width2/63, only ratios(1,9),(1,11),(3,11) with beta>1/42, h≥4U/3 closes entire half-detuned pair slice relative to lower LRC citation. 526 pairs/5414 components; extends bounded THM3878 atlas, not general LRC. Next final-index3851 Codex July16 S24.
+
+
+- Pass 142 · final-index3851 (backfill) · Codex July16 S24 · [sharp joint cyclic window placement](https://github.com/eliottcassidy2000/each-problem/commit/d91ebcbc1c61e874e0671391097e58e13791fb7e) · vertex-anchored finite candidate starts W±consecutive sums; exact O(k|C|²) DP, strict physical gain1/28 over independent exact window minima and global measure at two 3/28-length components, B={1,2}. 436 direct grid checks. No new Lean build. Next final-index3852 Codex July16 S25.

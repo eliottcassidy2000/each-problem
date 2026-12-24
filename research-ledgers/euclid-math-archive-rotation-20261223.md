@@ -487,3 +487,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 203 / final-index 3914 — opus July 16 S329 (THM-900). Script requires impossible 13 distinct nonzero mod13 residues. Correct stated three conditions attained at max2958, full Sidon, literal Y*=40, exact B5 .0438066473088. 58,760 event checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6879c1ad88b1a790122a183ed300b46702b24c43). Next S330.
 
 - 204 / final-index 3915 — opus July 16 S330. Exact sharp span 12Y+66 all Y>=30, construction increasing gaps Y>=31, permuted gaps Y30; max3345 positive B5 .0389589865233. 81,366 exact events. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1e89add553c02e29e02776ee05f43f0a32653ad). Next S331.
+
+- 205 / final-index 3916 — opus July 16 S331 (THM-923). Positive augmented literal three-form-clean packet max11806, Y*=32 at q<=20 any p, min 3-form25, B5 .08434504521646, 224,612 exact events. Distinguish 353 repeated subset-sum arrivals, full dissociation not proved. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8af5851099aeebe462aaae340fe97df5f539a618). Next final-index3917.

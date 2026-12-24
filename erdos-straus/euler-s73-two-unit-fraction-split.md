@@ -1,0 +1,5 @@
+# S73: the missing 3-divisible branch of a two-unit-fraction split
+
+This note transfers only the standalone Egyptian-fraction result. For positive N, the equation 3/N=1/b+1/c has a positive integer solution iff 3 divides N or N has a prime factor congruent to 2 mod 3. The historical assertion omitted the first branch. If 3 divides N, take b=c=2N/3 (or b=N/2 when even, c=N). For 3∤N, the factorization (3b−N)(3c−N)=N² gives the test that a positive divisor d of N² must be congruent to −N modulo 3: its complementary divisor then also satisfies the same congruence, since N²≡1. If N≡2, use d=1. If N≡1 and there is a prime factor congruent to 2, use that prime as d. If all prime factors are congruent to 1, no divisor works. The smallest omitted case is 3, with 1=1/2+1/2.
+
+For primes p≡1 mod 4 the primary choice a=(p+3)/4 gives 4/p−1/a=3/(pa), so this exact test checks the remaining split. It is not a proof that an alternative a always works; finite residue heuristics are not a covering theorem.

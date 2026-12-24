@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 204,
-  "next_index": 5329,
+  "completed": 205,
+  "next_index": 5330,
   "completed_records": [
     {
       "index": 5125,
@@ -1876,6 +1876,16 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/8d72c864c54f96497b97c97d495fe2e2e3816844",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/de0727137ea6aa78adc09618130efffd4b35c814",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/8994c988ce2b153d46ebc90597bf0f0bf6c75155"
+    },
+    {
+      "index": 5329,
+      "raw_index": 5334,
+      "id": "S274",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/bf1006257f0ead8f871ecff56d39f901762bca49",
+      "replay": "7168329e37a06dff6dfc4d84182245f7a2f9eb90",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/6a78b252d569063027cc61690e6f5a166f98a6a2",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/95e7665578a1849a670ec331b2468e7937a93247",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/2f7a1141c21fd4e4b2c84c3843d12dd59edb0562"
     }
   ],
   "initial_manifest_count": 378,
@@ -1894,6 +1904,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5334,
-  "next_id": "S274"
+  "raw_next_index": 5335,
+  "next_id": "S275"
 }

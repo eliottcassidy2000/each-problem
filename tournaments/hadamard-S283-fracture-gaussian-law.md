@@ -57,9 +57,9 @@ Summing cumulants over the O(n^c) tuples yields O_r(n) for every fixed order r. 
 
 Let Y_n(τ) be the total flip count by τ/n, a Poisson variable of mean λ_n=(n−1)τ/2. A clean old pair forbids Poisson marks on 2n−3 arcs, so Cov(X_A,Y_n)=−(2n−3)τ/n·E X_A, and
 
-    Cov((b_n−E b_n)/√n, (Y_n−λ_n)/√n) → 2τ e^(−2τ),
+    Cov((n−X_n−E[n−X_n])/√n, (Y_n−λ_n)/√n) → 2τ e^(−2τ).
 
-where the statement may equivalently use n−X_n in place of b_n to avoid using a covariance limit from an L¹ error. The variance of the second coordinate tends to τ/2.
+The rank will have the same joint distributional limit by the O_p(1) error; we do not infer convergence of its own covariance merely from an L¹ comparison. The variance of the second coordinate tends to τ/2.
 
 Here is a joint normal justification. Exponential tilt by exp(u(Y_n−λ_n)/√n), for real u, replaces every Poisson rate by e^(u/√n), and the normalizing factor tends to exp(τ u²/4). Under this tilted law the clean-edge statistic is exactly the un-tilted statistic at τ exp(u/√n); the uniform cumulant proof above applies. Its mean shift for n−X_n, divided by √n, tends to 2τ e^(−2τ)u. Thus the mixed Fourier-Laplace transform of the two centered normalized coordinates tends to
 

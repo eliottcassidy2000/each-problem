@@ -2159,9 +2159,13 @@
     {
       "session": "kind-pasteur:2026-03-13:S60",
       "path": "tournament-tiling/archive-mar13-kind-pasteur-s60-marked-cycle-marginals.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-13:S61",
+      "path": "tournament-tiling/archive-mar13-kind-pasteur-s61-cubic-marked-overlap.md"
     }
   ],
-  "next": "b008077496de00639004bad5fdc31b2d822586f5",
+  "next": "a1726ae866e7a4cd0ab333cd6e79ba5476029d64",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2182,7 +2186,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-13:S61",
+  "next_session_id": "kind-pasteur:2026-03-13:S62",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

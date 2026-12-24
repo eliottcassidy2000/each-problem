@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 87,
+  "next_index": 88,
   "completed": [
     {
       "index": 5227,
@@ -1647,6 +1647,12 @@
       "id": "kind-pasteur:2026-03-07:S26",
       "commit": "a3f29b9acf9dabeb506dc65503971952361559c5",
       "path": "tournaments/hardy-mersenne-order-skew-evaluation-nonvanishing.md"
+    },
+    {
+      "index": 87,
+      "id": "kind-pasteur:2026-03-07:S27",
+      "commit": "951d433120434293f5610e711d9993793d0206c3",
+      "path": "tournaments/hardy-imaginary-evaluation-tangent-secant-parity-law.md"
     }
   ],
   "initial_manifest": {

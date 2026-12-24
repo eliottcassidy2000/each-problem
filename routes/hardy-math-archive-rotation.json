@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 79,
+  "next_index": 80,
   "completed": [
     {
       "index": 5227,
@@ -1599,6 +1599,12 @@
       "id": "opus:2026-03-06:S23",
       "commit": "8f0ff87b23f89b1ed55f47d0adfd8b45edc9848b",
       "path": "tournaments/hardy-even-r-transfer-defect-deck-universal-coefficients.md"
+    },
+    {
+      "index": 79,
+      "id": "opus:2026-03-06:S24",
+      "commit": "68812cc1e8c8f225e7253de8a974740a2b234f56",
+      "path": "tournaments/hardy-alternating-multicut-weighted-hamilton-path-series.md"
     }
   ],
   "initial_manifest": {

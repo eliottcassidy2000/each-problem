@@ -815,10 +815,18 @@
       "output": "chan-pak/shannon-s180-all-order-small-count-strong-extension-normal-form.md",
       "commit": "d8dd80f2d7d497615087a2c72428aa3e6efce654",
       "proof": "all-order low-count strong extension normal form; exhaustive 41/59/0 birth histories; marked cut transfer"
+    },
+    {
+      "index": 5207,
+      "raw_index": 5212,
+      "id": "S181",
+      "output": "chan-pak/shannon-s181-positive-multiport-pair-tariff.md",
+      "commit": "56b298b282998209dc0412c999a8d02bce3e0110",
+      "proof": "positive two-port exact tariff, zero-ready iff singleton; 10650 full decompositions and 502170 positivity controls"
     }
   ],
-  "next_index": 5207,
-  "next_id": "S181",
+  "next_index": 5208,
+  "next_id": "S182",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -847,6 +855,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5212,
+  "raw_next_index": 5213,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

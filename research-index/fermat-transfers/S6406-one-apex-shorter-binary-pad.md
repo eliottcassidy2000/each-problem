@@ -1,0 +1,6 @@
+# S6406: one-apex binary read with one fewer spacer
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/h23_three_tournament_moves_20261130/README.md
+
+**Proved.** The source's binary encoding can use chain length 2m+1 instead of 2m+2 whenever m≥2. Let b have m bits, value N, F the source's odd-cycle count, and append m+1 zeros. Then F(b0^(m+1))=F(b0)+2(2^m−1)N. On any chain of L≥3 bits, F(w)<2^L−1: the upper bound counts every nonempty even subset as a valid 1-to-0 subsequence, but among the first three bits some pair is not 1-to-0. In fact missing a pair already costs 2. Thus 0≤F(b0)−1<2(2^m−1), and N is exactly floor((H/h−1)/(2(2^m−1))).
+
+The recurrence is obtained directly from c_1=1,c_s=2^(s−2): appending a zero to b0^j for j≥1 raises F by 2^j N. Summing j=1,…,m gives the coefficient. The shorter length reduces the maximum height bound to h(2^(2m+1)−1), still Ω_h(√X) readings, with improved constant. For m=1 use the direct two-bit chain 00,10 whose heights are 1,3; the floor formula with shorter pad is not needed. The retained ordinal core makes the physical height factor h. This is not a universal odd-height inverse. Compare Littlewood's named transfer kernel: counting possible changes is weaker than an injective scalar read on the actual carrier.

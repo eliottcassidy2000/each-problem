@@ -1,0 +1,9 @@
+# S6348 — Every prime-power translation stabilizer layer has an exact Gaussian-binomial census
+
+Source: [archive](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/three_chains_and_group_arc_orbits_20261129). Exact result in the stated carrier.
+
+For the archived regular translation orbit of size nine, a triple edit preserves a nontrivial subgroup iff it is a coset of an order-three subgroup. This has a complete generalization for a regular orbit V=F_p^r, p odd prime, of physical arcs. Let k denote the number of edited arcs, and let A_d(k) count k-subsets whose stabilizer is exactly one fixed d-dimensional subspace H. Then
+A_d(k)=Σ_{j=0}^{r−d} [r−d choose j]_p (−1)^j p^(j(j−1)/2) binom(p^(r−d−j), k/p^(d+j)),
+where a binomial is zero for nonintegral k/p^(d+j). Multiply by [r choose d]_p for the number with stabilizer dimension d.
+
+Proof: a subset invariant under a j+d dimensional subgroup is a union of its p^(r−d−j) cosets and each selected coset has p^(d+j) elements. These invariant subset counts are the sums of exact stabilizer counts over superspaces. Möbius inversion on the subspace lattice gives μ(H,K)=(−1)^j p^(j(j−1)/2), by the finite q-binomial product identity or its inductive recursion; the number of superspaces of each dimension is the Gaussian binomial. A surviving translation subgroup of dimension d acts freely on Hamilton paths after the edit, so p^d divides their count. The actual automorphism group may include new elements outside the translation orbit and the formula does not predict H beyond this divisibility. For p=3,r=2,k=3, exactly twelve edits have dimension one and 72 have dimension zero (84 total). For r arbitrary and k=p, exactly p^(r−1)(p^r−1)/(p−1) edits preserve dimension one; all others preserve none. This recovers the four directions versus three cosets in the archived order-nine example.

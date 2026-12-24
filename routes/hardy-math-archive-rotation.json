@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5403,
+  "next_index": 5404,
   "completed": [
     {
       "index": 5227,
@@ -1065,6 +1065,12 @@
       "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
       "commit": "b65057e44271f7d3015215390835ba1f4cf0f1e2",
       "path": "pi-digits/hardy-exact-occupancy-hausdorff-strata.md"
+    },
+    {
+      "index": 5403,
+      "id": "dated-2026-12-22_degree5_polynomial_phase_census",
+      "commit": "5a00bc460f7d1727c7ff520ce3d5e670f1c03509",
+      "path": "pi-digits/hardy-all-radix-degree-five-phase-orbits.md"
     }
   ],
   "initial_manifest": {

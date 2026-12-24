@@ -641,4 +641,7 @@ S300, S301 not present in the frozen reconciled named manifests; no session cred
 | 318 | 5347 | S302 | [Optimal strong pair-ladder seed](../chan-pak/nemenyi-s302-optimal-strong-pair-ladder-seed.md) — cf0d142b9bc70fded0f292f73aa4451c5d0d7528 |
 | 319 | 5348 | S303 | [Triangle-expansion cycle index](../tournament-metagraph/nemenyi-s303-unlabelled-triangle-expansion-cycle-index.md) — 4262de880509ba78ffb769f2898dcf2b82dd715a |
 
-Current next index **5349 = S304**, completed **319/5432**.
+| 320 | 5349 | S304 | [Sharp one-insertion negative digit debt](../chan-pak/nemenyi-s304-sharp-one-insertion-negative-digit-debt.md) — ab0a6f892b5d4ddbb5385ed0fa260a99a65203be |
+| 321 | 5350 | S305 | [Cap-three greedy first-drop density](../collatz/nemenyi-s305-cap3-greedy-macro-exact-density.md) — cf9323f912fec2bfbf646b08be5a4623e5154105 |
+
+Current next index **5351 = S306**, completed **321/5432**.

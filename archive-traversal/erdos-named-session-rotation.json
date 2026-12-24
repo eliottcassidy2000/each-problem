@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2398,
-  "next_id": "codex:2026-06-26:S212",
+  "next_index": 2399,
+  "next_id": "codex:2026-06-26:S213",
   "completed": [
     {
       "index": 2283,
@@ -1521,6 +1521,19 @@
         "c79d8033b0d6b2b7777fa7ae5cf444c8ce1cd350",
         "f6198400aa35f29ccb0c35d87e18c67ffd562cc4",
         "c88d710b8127881922f52db20597ddc75ce43749"
+      ]
+    },
+    {
+      "index": 2398,
+      "id": "codex:2026-06-26:S212",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L45961",
+      "output": "tournament-metagraph/erdos-named-02398-s212-unsigned-pfaffian-nae-inverse.md",
+      "commit": "e623528507b558fd0bc0a730d05e0499077e0f18",
+      "proof": "Unsigned rooted Pfaffians equal cyclic hypergraph; exact SCC and strongly connected module reconstruction, c! product fibers; exact signed NAE/DSU inverse. 8563 decks at six.",
+      "support": [
+        "65dcfaf5b87bdeafcfb3b49da3967b838b17fdc8",
+        "be6f3eb3ecdd762ae11faa82f7d9db27c65905d3",
+        "b42ea4b5c18ce48725b96b6244068ddae14328c7"
       ]
     }
   ],

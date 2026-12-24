@@ -1719,9 +1719,13 @@
     {
       "session": "opus:2026-03-07:S35c4",
       "path": "tournament-tiling/archive-mar07-opus-s35c4-colored-walsh-egf.md"
+    },
+    {
+      "session": "opus:2026-03-07:S35c5",
+      "path": "tournament-tiling/archive-mar07-opus-s35c5-split-walsh-support.md"
     }
   ],
-  "next": "8bc7f50f4e7ee650575a8066ca83067f6897a416",
+  "next": "8a2ad0db51051189e6b964736977934d8657a093",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1742,7 +1746,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S35c5",
+  "next_session_id": "opus:2026-03-07:S35c6",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

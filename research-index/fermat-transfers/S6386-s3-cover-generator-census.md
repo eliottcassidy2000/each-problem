@@ -1,0 +1,7 @@
+# S6386: All-cycle-rank S3 cover census with one named generator
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/cubic_ogg_cycle_ports_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+The archived Ogg graph comparison counts 28 connected full-S3 three-sheet covers at cycle rank 3. For any connected finite graph with cycle rank b, label its spanning-tree edges by identity using gauge transformations and retain b named chord permutations. The monodromy is full S3 iff the tuple generates S3; vertex-independent conjugation gives simultaneous conjugation on the chord labels. Nongenerating tuples lie in C3 or one of the three C2 subgroups, whose pairwise intersections are identity, so their number is 3^b+3*2^b−3. Generating tuples have trivial centralizer, hence orbit size six. The exact number is (6^b−3^b−3·2^b+3)/6. Connected but not full-S3 covers use transitive C3, giving (3^b−1)/2 more conjugacy classes. At b=3 these are 28 and 13. If one chord is named and required to be a transposition, a fixed transposition can fail to generate only when all remaining entries are in its C2: number of orbits =3(6^(b−1)−2^(b−1))/6. If that chord is a 3-cycle, failure means all remaining entries lie in C3: number =2(6^(b−1)−3^(b−1))/6. If identity, the count is the unrestricted formula at b−1. For b=3 the split is 16,9,3. This is the labeled topological cover bank, not a count of rational cubics or elliptic factors.

@@ -1,0 +1,7 @@
+# The odd Cayley affine law has an exact reduction kernel
+
+Source: [S116g](https://github.com/eliottcassidy2000/math/commit/a7e0c81b040253cb5546b0a0b27aec9bff107571). For positive odd n=1+2a_n the coordinate obeys a_(nm)=a_n+n a_m. This is a cocycle for the action by multiplication, not an ordinary logarithm. Equivalently matrices [[n,a_n],[0,1]] multiply exactly; they share the fixed point −1/2 over Q and diagonalize by the same translation there.
+
+The affine form keeps one extra bit at even moduli. Two odd labels n,m have the same affine matrix modulo M iff a_n≡a_m mod M, equivalently n≡m mod 2M. If M is odd this gives nothing beyond the slope: two odd representatives congruent mod M are congruent mod 2M. If M is even, the slopes modulo M may agree while the offsets differ by M/2; n=1 and m=1+M are an explicit pair. On invertible odd slopes the translated copy over an even modulus is the image of the units mod 2M, not obtained by merely substituting 1/2 into a diagonalization over Z/M. The kernel of forgetting the offset then has exactly two elements (n=1 and n=1+M mod 2M). For odd M the corresponding kernel is trivial.
+
+There is a short contact with the signed Collatz charts: on an odd value n with T_3+(n)=3n+1, the odd part after exactly one halving is 3a_n+2 when this expression is odd. This is a branch formula, not multiplication by 3 of the full address. For example 3a_n+2 is odd iff a_n is odd. This illustrates why the extra phase bit is required when identifying a signed orbit edge from an affine slope alone.

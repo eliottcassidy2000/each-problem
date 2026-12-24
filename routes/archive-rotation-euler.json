@@ -1759,9 +1759,13 @@
     {
       "session": "opus:2026-03-07:S38",
       "path": "tournament-tiling/archive-mar07-opus-s38-path-homology-join-ladder.md"
+    },
+    {
+      "session": "opus:2026-03-07:S39",
+      "path": "chan-pak/archive-mar07-opus-s39-two-pair-forced-core.md"
     }
   ],
-  "next": "70e7c67a84977291aaf8eb204137a292b754f498",
+  "next": "ab63289a5d32ecfafe8dc95c79e5f62548c4e473",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1782,7 +1786,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S39",
+  "next_session_id": "opus:2026-03-07:S40",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

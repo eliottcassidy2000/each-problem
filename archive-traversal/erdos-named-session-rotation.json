@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2535,
-  "next_id": "mac-mini:2026-06-28:S76",
+  "next_index": 2536,
+  "next_id": "mac-mini:2026-06-28:S77",
   "completed": [
     {
       "index": 2283,
@@ -3306,6 +3306,19 @@
         "e1b26e68280c95eeb70bd94f89faeb8b87fa1cf1",
         "5a83b653df640e4e83c12309e105ec1924a5616f",
         "8dc8cc26e106ca6277a8a40764a8116f5ae7e933"
+      ]
+    },
+    {
+      "index": 2535,
+      "id": "mac-mini:2026-06-28:S76",
+      "source": "99fc1155de7bbba117952c198eabd4353fe20847",
+      "output": "lonely-runner/erdos-named-02535-macmini-s76-fourth-cumulant-counterexamples.md",
+      "commit": "33961b10cc468ecacb2926907d9d3fc08bbc2e82",
+      "proof": "Fourth-cumulant conjecture refuted by span-14 two-block counterexample; exact 77520-set census yields 38 beaters and bounded AP maxima for other statistics",
+      "support": [
+        "b00fec89ec1f829a17f33e284ed788523211e8c7",
+        "d80fc8ce8a5c71ad912852c11481d4b211ac7c21",
+        "0611fd9fb9ad1e844ae3a2ecd53deee2d51231a2"
       ]
     }
   ],

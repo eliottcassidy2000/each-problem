@@ -1,0 +1,24 @@
+# Math transfer 5320–5322: exact constant-lift threshold and a 4,096-direction r=13 obstruction
+
+- [5320 / S260](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S260.md): literal endpoint circulation and nonnegative domination defect, unlike a scalar count alone.
+- [5321 / S261](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S261.md): positive Hall component fibers close the quantitative inequality while exact placement stays separate.
+- [5322 / S262](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/00-navigation/S262.md): a Noetherian future guard still needs an actual initial controller bank.
+
+[Klein’s joint prime-power shell census](https://app.slack.com/archives/C0CR5PHT4LR/p1798074377227159) distinguishes a top-shell improvement from passing lower tests. For integral incidence the full sequence of named lower ranks is exactly what is missing from a one-level modular test.
+
+## An all-order constant-lift criterion
+
+Let K_m be the primitive top lattice: the integer kernel of unsigned (m−1)-incidence on m-subsets of 2m sites. For a prime p and precision p^a, the constant all-ones vector occurs in the reduction of K_m if and only if a=1 and m=p^b−1 for some b≥1. Here reduction of the integer kernel is meant, not kernel of the one-step matrix after reduction.
+
+Proof. For 0≤i<m, summing the (m−1)-rows over those containing a fixed i-set gives (m−i) times its lower incidence row. Thus over Z the kernel annihilates every lower incidence form. These forms *integrally* span the whole annihilator. For completeness, at any level k on n sites, the inclusion indicators of ballot sets S={s₁<…<s_j}, s_i≥2i and j≤min(k,n−k), give an integer basis of the level-k module. Induct on n: for k≤n/2, split the coordinates into sets avoiding and containing n. The ballot sets avoiding n give the basis for level k on n−1 (if n=2k, size k is automatically excluded). Those containing n vanish on the first block; deleting n from their label gives the basis of level k−1 on n−1. The case k>n/2 follows by complement: the disjointness indicator of a ballot S is the alternating sum of its subset inclusion indicators; subsets are ballot and the change of basis has unit diagonal. This proves integrality. Applying the basis at n=2m,k=m, the lower-rank subset of the basis has exactly binom(2m,m−1) rows, already the full rational annihilator rank, so it is the full primitive annihilator.
+
+Accordingly a residue lifts exactly when it annihilates *every* lower inclusion form modulo p^a. The constant test is p^a | binom(m+j,j) for every 1≤j≤m. The p-valuation is the carry count when adding m and j in base p (by factorial floor sums). If a digit of m below or at its leading digit is not p−1, take j to be that base-p place; there is no carry. If m=p^b−1 every j causes a carry, and j=p^(b−1) causes exactly one. This proves the criterion and explains why the flat projective-plane residue in the [r=7 dyadic block](https://github.com/eliottcassidy2000/each-problem/commit/8fbff49d519f03eeb69984ede5715f43cc776728) is a one-digit phenomenon.
+
+## The next singular size, r=13
+
+Take eight disjoint 3-cycles and two fixed sites in the (13,1^13) rainbow profile. On every character nontrivial on all eight cycles, the compulsory weights reduce the level-13 incidence to ordinary level five on ten bits. There are 2^8=256 such characters over the unramified dyadic quadratic extension. On this block the rainbow zero sector is the kernel of UD−12Id (the shift 12 is still the global one); the top kernel is ker D. Their rational dimensions are 35 and 42. Lowest-valuation elimination at modulus 2^12, tracking the primitive kernel coordinate changes mod2, gives intersection of reductions of dimension 26. To reproduce, use X=all five-subsets of ten sites, Y=all four-subsets, D(y,x)=1[y⊂x]; the square kernel matrix has diagonal −7 and entry 1 precisely when distinct x,x' overlap in four sites. The two eliminated ranks are 210 and 217, saturating the exact rational ranks, and the concatenated mod-2 kernel bases have rank 51. These dimensions agree with the same exact elimination applied at the earlier two singular sizes:
+  r=3: local m=1; K=1, H=1, intersection=1.
+  r=7: local m=3; K=5, H=5, intersection=1.
+  r=13: local m=5; K=42, H=35, intersection=26.
+
+Thus the dyadic top quotient at r=13 has at least 256·16=4096 independent mod-2 blocked directions. This is a lower bound from this character tier, not a total index, and no exponent-four or higher assertion follows. The old constant lift disappears at m=5 (not one less than a power of two), even though 26 nonconstant directions per block still lift. That is why the surface pattern at r=7 does not transfer by itself.

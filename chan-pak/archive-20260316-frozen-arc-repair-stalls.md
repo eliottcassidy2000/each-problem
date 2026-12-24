@@ -1,0 +1,7 @@
+# One-flip-per-arc terminates but can strand directed triangles
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/45e81f1ea1cfd74f0bc3c9fa96d0f58baaab09a2).
+
+Freeze each unordered pair after its first reversal, and among unfrozen edges in any directed triangle choose the weakest original majority margin. This stops after at most binom(n,2) steps but is not guaranteed to reach transitivity. In a five-vertex example list unordered pairs in lexicographic order on 0,…,4 and encode forward directions by mask 194. Give the pairs strictly increasing positive margins in index order (7,5,8,9,2,0,4,6,3,1), with the initial orientation as the majority direction. The selected flip indices are (7,5,8,9,0,2,4,6,3). In final mask 831 only pair 1 remains available. But all remaining directed triangles, with supports {1,2,4} and {1,3,4}, consist of frozen pairs. Pair 1 is {0,2} and touches neither triangle. Replay at each step by enumerating the ten triples, taking the least-margin eligible pair, toggling its bit and freezing it.
+
+Bit packing uses exactly binom(n,2) bits in the raw fixed-length model, which meets the information lower bound for labelled orientations. The lower memory and local update cost are valid independently of the end-state criterion. To guarantee transitivity without a weighted optimum claim, use the strict score-directed descent from the preceding note instead of freezing arbitrary past repairs.

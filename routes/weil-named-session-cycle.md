@@ -565,3 +565,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 274/5415 · index 4919 · 2026-10-27 main S76 quantum named guards (pinned quantum_named_guards.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 702bca991c3abb99e2c1bcd686ad7a4147c9546d · exact adaptive named arc mean 25/8, worst7, arbitrary binary mean399/128; locality penalty1/128. Slack 1798117332.625119.
 
 - 275/5415 · index 4920 · 2026-10-27 main S77 ternary memory (pinned TERNARY_MEMORY.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · c2a1a9969a025987dd15a16f0617684dd1e3dd7a · cyclic two-singleton attachment full path-cover operator and exact factorial Smith observer for all modular depths. Slack 1798117688.707059.
+
+- 276/5415 · index 4921 · 2026-10-27 main S78 fourth powers/aliquot (pinned ALIQUOT.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 32b5470c37d70e96a07a568c4095a977d388682b · exact prime-power two-observation normalization and arbitrary composite dilation 2^omega(c) Vandermonde reconstruction with minimal linear recurrence order. Slack 1798118231.252419.

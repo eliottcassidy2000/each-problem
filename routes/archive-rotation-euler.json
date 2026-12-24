@@ -3095,9 +3095,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116m3",
       "path": "moore-graphs/archive-20260316-eisenstein-cyclotomic-3-defect.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116m4",
+      "path": "moore-graphs/archive-20260316-cyclotomic-orbit-coprime-residue.md"
     }
   ],
-  "next": "b90021ba71a19266bf0c254b7121a10c96edb4ed",
+  "next": "b11187009830c34ead92c56bd5955f241d42c5ab",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3118,7 +3122,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116m4",
+  "next_session_id": "kind-pasteur:2026-03-16:S116m5",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

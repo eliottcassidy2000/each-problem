@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2529,
-  "next_id": "mac-mini:2026-06-28:S75",
+  "next_index": 2530,
+  "next_id": "mac-mini:2026-06-28:S75b",
   "completed": [
     {
       "index": 2283,
@@ -3228,6 +3228,19 @@
         "ec0800be3ddb6f060d4066166c2c354748933acd",
         "a46794aadcbbc0f84a668662eb29e8fe16f9700b",
         "4b2f9f94f606db0ebf157b11ea6c8c3c730e1695"
+      ]
+    },
+    {
+      "index": 2529,
+      "id": "mac-mini:2026-06-28:S75",
+      "source": "ec3801938279a3228a391f4c28a636790a2ac8fd",
+      "output": "lonely-runner/erdos-named-02529-macmini-s75-comb-bernoulli-independence.md",
+      "commit": "5fb12aaf299fd4ea0f83d7781a08f479d5a97d53",
+      "proof": "Exact Bernoulli comb Gram; rational danger pairwise iff mutual independence via composite-denominator valuation chains; 17963 pairs and 11424 triple classifications",
+      "support": [
+        "a1d4cd0fae118b500e534110b29c0319f82df2aa",
+        "3203fdd86852aacf4373b2c7c25e905a8c29c359",
+        "8333aca0b90bee8a3de3dd15106d1829686bfb27"
       ]
     }
   ],

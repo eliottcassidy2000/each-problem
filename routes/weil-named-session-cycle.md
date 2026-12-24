@@ -587,3 +587,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 285/5415 · index 4930 · 2026-10-28 main S84 (pinned session84_guarded_unification_20261028) · 65cd5dd38b53ffef2f43217abcf162ae1ba9f2be · full Berggren primitive orbit and Euclid prime-power fibers; exact correlated joint prime screens. 246758 orbit states and 533544 field screens. Slack 1798146289.935019.
 
 - 286/5415 · index 4931 · 2026-10-28 main S85 (pinned session85_arithmetic_codes_free_bits_20261028/README.md) · f41ddb84f605691a054a8a746870948987c4dfcf · affine chirality error-budget rigidity and exact erasure mask census, 32904 checks. Slack 1798146688.339769.
+
+- 287/5415 · index 4932 · 2026-10-28 main S86 (pinned session86_relations_attachment_carriers_20261028/README.md) · b4c35f9ea3f493aabeed23bc4a8b7f5b4a631f7f · integral rank-two basis for elementary abelian attachment character kernel; 1271 checks. Slack 1798146952.788679.

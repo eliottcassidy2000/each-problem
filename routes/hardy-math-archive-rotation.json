@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 59,
+  "next_index": 60,
   "completed": [
     {
       "index": 5227,
@@ -1479,6 +1479,12 @@
       "id": "kind-pasteur:2026-03-06:S25h",
       "commit": "bf9fd5e1b346b1384c3a55285276bb714ad9b7cb",
       "path": "tournaments/hardy-gs-flip-triangle-difference-endpoint-telescope.md"
+    },
+    {
+      "index": 59,
+      "id": "opus:2026-03-06:S1",
+      "commit": "338b28804578caeebbaf2022b469da98035f2ab3",
+      "path": "tournaments/hardy-spine-triangle-variance-and-complement-correlation.md"
     }
   ],
   "initial_manifest": {

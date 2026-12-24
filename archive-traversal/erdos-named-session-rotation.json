@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2534,
-  "next_id": "mac-mini:2026-06-28:S75f",
+  "next_index": 2535,
+  "next_id": "mac-mini:2026-06-28:S76",
   "completed": [
     {
       "index": 2283,
@@ -3293,6 +3293,19 @@
         "6b0cddd67dc67c7d447904a80816dbe7b105ddbe",
         "6313f77ac2ca78a5a855cc23882f04c8e78776a2",
         "33d148bf0621f8d4dea658cef6128fe8d3f5dc44"
+      ]
+    },
+    {
+      "index": 2534,
+      "id": "mac-mini:2026-06-28:S75f",
+      "source": "5e0417912f708be1c3138f1c4f8beeb477f60cf0",
+      "output": "lonely-runner/erdos-named-02534-macmini-s75f-arithmetic-bulk-core-separation.md",
+      "commit": "d1c3157879c836b5a5c16363bf42278e4cfd5bf5",
+      "proof": "Exact zero-gap peak formula, rational bulk/core margin separation and tight denominator bank; 206425 gap controls, 9761 bounded primitive tuples",
+      "support": [
+        "e1b26e68280c95eeb70bd94f89faeb8b87fa1cf1",
+        "5a83b653df640e4e83c12309e105ec1924a5616f",
+        "8dc8cc26e106ca6277a8a40764a8116f5ae7e933"
       ]
     }
   ],

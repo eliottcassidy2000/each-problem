@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2397,
-  "next_id": "codex:2026-06-26:S211",
+  "next_index": 2398,
+  "next_id": "codex:2026-06-26:S212",
   "completed": [
     {
       "index": 2283,
@@ -1508,6 +1508,19 @@
         "dcc268ae3a6e9e9975927bde4f1b671bf42f45b2",
         "ea832dc23ef02dfbc690bbbc8ba0bd2258603c2e",
         "087b984ccd19dde988dd0e682090b4727beeb5c9"
+      ]
+    },
+    {
+      "index": 2397,
+      "id": "codex:2026-06-26:S211",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46094",
+      "output": "tournament-metagraph/erdos-named-02397-s211-permanent-perspective-break.md",
+      "commit": "d2ce9a76bba09e5bd2cfacd0fc48790755584db8",
+      "proof": "Exact weighted successor U(n+1)=sum 2^c/(s+1)w+rootless; P(n)=sum s w. Termwise strict every n≥5, ratio≥4/3 n≥6, asymptotic 2^n/(n(n+1)); rootless only 2/9 first gap.",
+      "support": [
+        "c79d8033b0d6b2b7777fa7ae5cf444c8ce1cd350",
+        "f6198400aa35f29ccb0c35d87e18c67ffd562cc4",
+        "c88d710b8127881922f52db20597ddc75ce43749"
       ]
     }
   ],

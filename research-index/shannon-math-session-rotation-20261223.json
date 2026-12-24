@@ -1135,10 +1135,18 @@
       "output": "chan-pak/shannon-s213-binary-endpoint-defect-inverse.md",
       "commit": "4f18744e25045cc665400d9bd7308d7348e8e8c6",
       "proof": "Exact binary endpoint defect for sole-exit/transitive remainder; fixed-defect finite geometric rays, d=3 iff b=3·2^k or 5·2^k. 1013 independent subset DP checks."
+    },
+    {
+      "index": 5247,
+      "raw_index": 5252,
+      "id": "kind-pasteur:2026-11-07:S14",
+      "output": "chan-pak/shannon-kp-s14-exact-carmichael-chamber-height-law.md",
+      "commit": "32f0edaeda9746902cb251eadc624877ee6856e4",
+      "proof": "Zero-change dagger values one per square band; two-change chamber count (π²/12)√X log₂√X+O(√X) from coupled reversed addresses and dyadic cancellation; eligible chamber constant .1615389172; word counts not distinct values."
     }
   ],
-  "next_index": 5247,
-  "next_id": "kind-pasteur:2026-11-07:S14",
+  "next_index": 5248,
+  "next_id": "kind-pasteur:2026-11-07:S15",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1167,6 +1175,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5252,
+  "raw_next_index": 5253,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

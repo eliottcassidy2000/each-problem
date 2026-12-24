@@ -1391,10 +1391,18 @@
       "output": "chan-pak/shannon-s233-endpoint-binary-response-injective-and-bernoulli.md",
       "commit": "03e343e3a7adc2930d63e342944f222145d58e83",
       "proof": "Closed endpoint response weights, two-read injectivity, sharp within-fiber gap and independent Bernoulli limit"
+    },
+    {
+      "index": 5279,
+      "raw_index": 5284,
+      "id": "S234",
+      "output": "chan-pak/shannon-s234-universal-semicomplete-apex-spectrum.md",
+      "commit": "e689354497ac934dcb1bb3e34e0b12a824dce608",
+      "proof": "Strong semicomplete apex realizes every h; exact grammar degree Omega(h), prime core leading coefficients, weighted resolution polynomial."
     }
   ],
-  "next_index": 5279,
-  "next_id": "S234",
+  "next_index": 5280,
+  "next_id": "S235",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1423,6 +1431,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5284,
+  "raw_next_index": 5285,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

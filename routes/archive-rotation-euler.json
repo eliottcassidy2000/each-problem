@@ -3419,9 +3419,13 @@
     {
       "session": "opus:2026-03-16:S90bj",
       "path": "abstract-algebra/euler-s90bj-mobius-inversion-vs-group-inversion.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bk",
+      "path": "abstract-algebra/euler-s90bk-bernoullicatalan-coincidence.md"
     }
   ],
-  "next": "f423e3489f5b7151fe0c28b4036b2caa006edd74",
+  "next": "7af8655ee65be0035c774bc2f5e8e58261342f05",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3442,7 +3446,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bk",
+  "next_session_id": "opus:2026-03-16:S90bl",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

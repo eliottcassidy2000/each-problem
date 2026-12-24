@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5406 = dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum**, completed **376/5432**.
+The audit recovery is complete. Current next index **5408 = dated-2026-12-22_degree7_small_prime_arc_bank**, completed **378/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -776,3 +776,6 @@ The audit recovery is complete. Current next index **5406 = dated-2026-12-22_dec
 
 | 375 | 5404 | dated-2026-12-22_alternating_repunit_even_binary_threshold | [All nonbinary Fourier gap](../prime-digit-structures/nemenyi-alternating-repunit-exact-fourier-gap.md) — bc2e22b3c6ab28a8cc0001be367482dd3a669691 |
 | 376 | 5405 | dated-2026-12-22_coordinate_cube_anisotropy_threshold | [Large exceptional cube factor](../graph-geometry/nemenyi-anisotropic-cube-large-exceptional-factor.md) — b20e7a367d291e3598561f4fd52c016b364305f0 |
+
+| 377 | 5406 | dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum | [First uniqueness certification](../prime-digit-structures/nemenyi-decimal-grid-finite-prefix-uniqueness-clock.md) — ff5b146ff76103a079e35fec70dfcf262a2cdba2 |
+| 378 | 5407 | dated-2026-12-22_degree5_polynomial_phase_census | [Additive-anchor shift fence](../prime-digit-structures/nemenyi-degree-five-anchor-shift-graph.md) — 8f1a5df5354100c8b95ba89977d6a2257071f380 |

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2509,
-  "next_id": "mac-mini:2026-06-27:S74",
+  "next_index": 2510,
+  "next_id": "codex:2026-06-28:S276",
   "completed": [
     {
       "index": 2283,
@@ -2966,6 +2966,19 @@
         "022f103a52d101ec6e4331daef65b222de607606",
         "f2dd1531ed5d529153dbd3db815c2c2caded0d9e",
         "6c7ef61e51c01a406b069114f4302c567546a85a"
+      ]
+    },
+    {
+      "index": 2509,
+      "id": "mac-mini:2026-06-27:S74",
+      "source": "d1afdbb42dc0c618127c271757176741c3bbb013",
+      "output": "lonely-runner/erdos-named-02509-mac-mini-s74-named-cumulant-sign-ladder.md",
+      "commit": "548e108ecca42f3e4d045ed76f7b40726bfb90cd",
+      "proof": "Independent physical digit occupancy exact mixed cumulants as integer exponential sums; orders2..6 exactly r−2 sign changes with finite leading-base dominance proof; symmetric Fano-line/nonline identical",
+      "support": [
+        "36b499e51995d320c696a63f18b20b3d1f15d572",
+        "7706282667a70a090bf9d23aeacc9489a9c20b6c",
+        "803842b30fbd4d2114f869171f6c69028220fbeb"
       ]
     }
   ],

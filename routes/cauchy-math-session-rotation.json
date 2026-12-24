@@ -858,11 +858,15 @@
     {
       "id": "S326",
       "commit": "a09179936893cca97a0598c8e8f5e70b3c66ee5c"
+    },
+    {
+      "id": "S327",
+      "commit": "58ec7b9e77ebf2f28b943d187aac549e63410d46"
     }
   ],
-  "next_id": "S327",
-  "next_index": 5385,
-  "coverage_note": "207/5413 consecutive unique historical sessions verified; S326 exact two-dimensional matched-clock grid occupancy and multiplicities 1/2. Next S327.",
+  "next_id": "S328",
+  "next_index": 5386,
+  "coverage_note": "208/5413 consecutive unique historical sessions verified; S327 exact four-switch minimal clock full unit orbit, M19008 optimum 36-copy instead of 722-copy. Next S328.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -885,5 +889,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session327_clock_orbits_and_activation_20261114"
+  "next_source": "05-knowledge/results/session328_fermat_gluing_and_phase_repair_20261114"
 }

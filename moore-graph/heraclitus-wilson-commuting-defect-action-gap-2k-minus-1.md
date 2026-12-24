@@ -77,3 +77,30 @@ let k=57;for(let E=114;E<=206;E+=2){let feasible=[];for(let s=k+1;s<=E;s++){
 **A sharper probabilistic majority principle.** Let a code C in a product of finite alphabets have no two words at Hamming distance one, and let X have independent coordinates. If P(X∈C)>1/2, then each coordinate has an atom of probability>1/2: condition on all other coordinates and at most one choice can be in C. Let Q consist of the corresponding modes. Each coordinate law is the mixture of Q_i alone, with probability 1−2q_i, and a uniform choice between Q_i and a random different value, with probability 2q_i; q_i=1−P(X_i=Q_i)<1/2. Independence yields a mixture of uniformly random Boolean subcubes *anchored at Q*. On every positive-dimensional subcube, at most half of its words are in C, since flipping one free coordinate pairs adjacent words. On the zero-dimensional cube, membership is exactly 1[Q∈C]. Thus if Q∉C the total probability is at most1/2, contradiction. No union bound and no limiting independence approximation. Q∈C.
 
 Apply to integral zero-action charts, which have no distance-one pairs by the source's literal link difference formula. W<103 implies P(zero)>1/2 by E_bad≥206, hence the tuple of coordinate modes is exact. Each link-permutation mode has weight>1/2, so its entries are precisely the unique rowwise majority entries of P, regardless of Birkhoff decomposition. This proves **W<103 guarantees exact majority rounding**, and **W<206** guarantees the source's sequential exact completion, for k57. It supersedes the weaker numerical thresholds in the preceding sections. Not existence; no chart has been produced.
+
+## Branch-center lock and final E≥226, W<113 (k57)
+
+The actual Wilson chart has the branch centers outside S. For u,v paired by a low B row, their external neighbor sets coincide. The outside center of u's branch must therefore also be v's center: they are leaves in the SAME branch. Their sole common neighbor is that center, by permutation matching within each other branch. Consequently their internal S-degree is exactly k−1, sharper than k−1−m. Set u=k−1 in the final screen.
+
+Refine the maximum sign class t to range only over classes containing both row signs (the only ones contributing opposite pairs m₂); permit t=0 when none. Any active class consists of ±1-valued nonzeros, since B entries are always ≥−1 and both signs occur. Hence its rows have even support and norm²=q, q=2 (low) or q≥4 (high). For the finite screen take minimal q=2 or4. Supporting rows have squared norm ≥v=t rounded up to even (row-sum-zero squares have even parity), with v≥2. As class and support are disjoint, 2δ≥t(q−2)+q(v−2). If v≥4, supporting high rows imply H≤δ−q(v−4)/2. If class is low, H≤s−t and T₀≥2. If high, H≥t+q·1[v≥4]. These all hold for actual q and remain necessary at the minimal q chosen. Combine with the prior T₀ and m₂ bounds. Exact screen:
+```js
+const k=57;for(let E=114;E<=224;E+=2){let feasible=[];for(let s=k+1;s<=E;s++){
+ let d=E-s,u=k-1;for(let t of [0,...Array.from({length:Math.max(0,Math.min(s-2,d+2)-1)},(_,i)=>i+2)])for(let low of t===0?[false]:[true,false]){
+ let H=Math.min(d,s),T0=0;if(t){let q=low?2:4,v=Math.max(2,t+(t%2));if(2*d<t*(q-2)+q*(v-2))continue;
+ if(v>=4)H=Math.min(H,d-q*(v-4)/2);if(low){H=Math.min(H,s-t);T0=2}else if(H<t+(v>=4?q:0))continue;}
+ if(H<0)continue;let T=Math.max(s-H>0?2:0,s-H-d,T0),Mcap=t?Math.floor(s/t)*Math.floor(t*t/4)+Math.floor((s%t)**2/4):0;
+ if(4*s*k>2*s*s+(t?Math.min(s*t,2*s+t*d,4*Mcap):0)-2*T*(u-1)**2)continue;
+ feasible.push({s,d,t,low,H,T,u});}}
+ if(feasible.length)console.log(E,feasible);}
+```
+First and only E≤224 surviving cases:
+```
+224 (s,d,t,low,H,T) = (112,112,4,false,112,0), (114,110,110,true,4,2), (114,110,111,true,2,2), (114,110,112,true,2,2).
+```
+We exclude all four without further search.
+
+Low-class cases: the two supported leaves u,v are in the same branch and have exactly 56 internal S-neighbors each, with none common inside S. Since s=114, their disjoint internal neighborhoods exhaust S\{u,v}; thus every class vertex w adjacent to exactly one u,v. Along an actual adjacency B_wu or B_wv is nonnegative (equals the common-neighbor count), so in this ±1 opposite pair it is +1. Therefore at least t≥110 positive unit defects occur on actual edges -> 6T_tri=tr(AB)≥2t≥220. As E=6T_tri+4S_square, at E224 this forces 6T_tri≥222, but 224−222=2 is not divisible by4, and the next multiple6 already exceeds224. Contradiction.
+
+High-class case s112,E224: every row norm²≥4 if high. The screen's T bound and cut inequality here force T=0 (if any low exists then T≥2, deduct ≥2·55²/2 and destroy the upper bound). Thus all rows norm² exactly4, supports four entries ±1 (negative entries ≥−1; any ±2 would require others to balance, costing ≥6). From the cut inequality m₂≥sk−s²/2=112, while m₂≤st/4=112. Equality forces all rows in active balanced sign classes of size4; every support vertex is joined in B to all four members of a class and has degree4, so each B component is an isolated signed rank-one K4,4. Any external vertex w selects B-rows summing to zero. On each side of each such component the sum must independently cancel (their supports disjoint), and the selected plus/minus counts are equal. Hence every nonzero r_w is even. Equality in the cut argument also forces internal S-degree1 everywhere and external r_w≤3 (the binomial inequality is strict for r_w≥4). Thus all external neighbors have r_w=2, so crossing incidence 2m₂=224; but internal degree1 forces s(k−1)=112·56=6272. Contradiction.
+
+Therefore *any nonzero Wilson action at degree57 is at least226*. This yields W<226 sufficient for exact conditional-expectation completion, and the anchored Boolean-cube principle gives **W<113** sufficient for literal majority exact, superseding all earlier thresholds. No witness that such a stochastic chart exists, and no full Moore disproof.

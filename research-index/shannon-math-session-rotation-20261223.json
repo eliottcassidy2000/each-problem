@@ -1599,10 +1599,18 @@
       "output": "chan-pak/shannon-opus-nov11-s93-all-length-affine-word-obstruction.md",
       "commit": "af37604154aac0f92a544bd895d5eb9888db1940",
       "proof": "All-length circular-cut classification of affine stay-block words, sharp exact positive linear drift"
+    },
+    {
+      "index": 5305,
+      "raw_index": 5310,
+      "id": "opus:2026-11-11:S94",
+      "output": "chan-pak/shannon-opus-nov11-s94-random-apex-cover-polynomial.md",
+      "commit": "40366ad7526efe2dff3f497d49d72ab49c8b10e0",
+      "proof": "All-k random spine expectation as exact triangular transform of ordered apex path covers, named bias extension"
     }
   ],
-  "next_index": 5305,
-  "next_id": "opus:2026-11-11:S94",
+  "next_index": 5306,
+  "next_id": "S251",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1631,6 +1639,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5310,
+  "raw_next_index": 5311,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

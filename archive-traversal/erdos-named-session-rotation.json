@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2395,
-  "next_id": "codex:2026-06-26:S209",
+  "next_index": 2396,
+  "next_id": "codex:2026-06-26:S210",
   "completed": [
     {
       "index": 2283,
@@ -1482,6 +1482,19 @@
         "275a021da0931af2161a42574c503493f58e0295",
         "17d150d7b34b93f6031945c65607ea4b4c3656b6",
         "a8d69ab67b0016beb7538927f2f7693d368a358c"
+      ]
+    },
+    {
+      "index": 2395,
+      "id": "codex:2026-06-26:S209",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46342",
+      "output": "lonely-runner/erdos-named-02395-s209-divisor-lattice-hidden-tensor.md",
+      "commit": "625cc74bdff7e1d6cdb3f5a821d54fb5fccf025b",
+      "proof": "Exact all-modulus proper-divisor histogram kernel rank phi(M), integral tensor basis, minimum mass 2^(omega−1), signed hyperrectangle equality; physical primitive q14 collision.",
+      "support": [
+        "3de781170043edc690d4060a7cd2d71542f91cec",
+        "cf3885d3c16da606e19332182b48d07a82bde958",
+        "47f4ebc58a36c710becc390d2172b41b966c1ca2"
       ]
     }
   ],

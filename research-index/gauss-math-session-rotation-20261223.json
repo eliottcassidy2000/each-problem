@@ -1644,10 +1644,15 @@
       "id": "kind-pasteur:2026-03-05:S6",
       "index": 12,
       "commit": "e9e56808173c44fc5fc797e78e394faebadea7f2"
+    },
+    {
+      "id": "kind-pasteur:2026-03-05:S7",
+      "index": 13,
+      "commit": "a53b9060a06c621384c2651562a11fb03762726d"
     }
   ],
-  "next_index": 13,
-  "next_id": "kind-pasteur:2026-03-05:S7",
+  "next_index": 14,
+  "next_id": "kind-pasteur:2026-03-05:S8",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary. Dec24 reconciliation: corrected numeric indices from stable merged manifest; 50 previously unvisited interleaved records between S89 and December endpoint are now visited in date order before wrapping to index zero. No completed ID was removed.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

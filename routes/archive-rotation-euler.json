@@ -2719,9 +2719,13 @@
     {
       "session": "opus:2026-03-14:S86",
       "path": "chan-pak/archive-20260314-path-complex-six-cycle.md"
+    },
+    {
+      "session": "opus:2026-03-14:S87",
+      "path": "chan-pak/archive-20260314-jacobsthal-complete-modular-clock.md"
     }
   ],
-  "next": "2a2310e4615f16340390a8826d8e48d959413e26",
+  "next": "2f9891d02244a6a2637abb495cb81380862d0a65",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2742,7 +2746,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S87",
+  "next_session_id": "opus:2026-03-14:S87b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

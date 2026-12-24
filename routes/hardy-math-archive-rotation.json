@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5399,
+  "next_index": 5400,
   "completed": [
     {
       "index": 5227,
@@ -1041,6 +1041,12 @@
       "id": "dated-2026-12-22_all_period_prime_square_filtration",
       "commit": "925d8039901fdf9629d7ad353519e65901684a99",
       "path": "pi-digits/hardy-all-prime-power-pointwise-period-filtration.md"
+    },
+    {
+      "index": 5399,
+      "id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
+      "commit": "8e343a1c46b40acb6374e0970e586f75d0155771",
+      "path": "pi-digits/hardy-first-nonsurjective-section-period.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,7 @@
+# Exactly when a one-return tournament has a golden-unit packing read
+
+Source: [S71w](https://github.com/eliottcassidy2000/math/commit/505b00052776c0f9d0b82e14b70c114e2aef8465). Start with a transitive tournament and reverse one edge with d interior vertices. Every directed cycle uses that single reversed edge, and everything else on the cycle is uniquely increasing. An odd cycle uses a nonempty odd number of those interior vertices. For d≥1 the odd-cycle packing polynomial is therefore P(u)=1+2^(d−1)u, throughout arbitrary transitive exterior padding. For d=0 the tournament is still transitive and P=1.
+
+At the golden root φ, put c=2^(d−1). The norm of P(φ)=1+cφ is 1+c−c². This is +1 exactly for c=1 (or c=0), and −1 exactly for c=2 among nonnegative integer c. Thus the one-return golden read is a unit exactly for d=0,1,2; the respective Hamilton counts are 1,3,5. At d=3 the norm is −11, an explicit failure of blanket “near-transitive implies unit.” The normalizing scale is a count of odd subsets, not a small structural perturbation in a metric on φ.
+
+For ordered joins of one-return factors the packing polynomial multiplies, and so do its golden norms. Since all factors are integers, the join’s golden read is a unit iff each factor has d≤2. This is an exact family classification, not a converse for arbitrary tournament structures. The seven-vertex Paley spectral modulus from the archive is a distinct observation and is not used to prove the norm condition.

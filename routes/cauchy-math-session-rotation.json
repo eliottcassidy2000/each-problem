@@ -838,11 +838,15 @@
     {
       "id": "S321",
       "commit": "146f60b7cbd801e9aa1eca2e45754eb3f7807cd2"
+    },
+    {
+      "id": "S322",
+      "commit": "9f94abf441cb79d2821799a8e4e3ccf72c42a8e5"
     }
   ],
-  "next_id": "S322",
-  "next_index": 5380,
-  "coverage_note": "202/5413 consecutive unique historical sessions verified; S321 sharp promised aligned-spine noisy separation 4n−10 and directed rotation-cycle structure. Next S322.",
+  "next_id": "S323",
+  "next_index": 5381,
+  "coverage_note": "203/5413 consecutive unique historical sessions verified; S322 weighted factorial Lambert core-capacity threshold for fixed selective charts. Next S323.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -865,5 +869,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session322_target_inverse_prime_channels_20261113"
+  "next_source": "05-knowledge/results/session323_computability_and_native_descent_20261113"
 }

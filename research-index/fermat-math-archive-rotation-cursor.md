@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **590/7425**. Next expanded **6526**, base 1824 platonic_fermat_torsion_budgets_20261201. Wrap at 7424→0 until 5936.
+Completed **595/7425**. Next expanded **6531**, base 1829 prime_clocks_plane_tournaments_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -648,3 +648,8 @@ Completed **590/7425**. Next expanded **6526**, base 1824 platonic_fermat_torsio
 | 6523 | 1821 | moore_tournament_arc_response_20261201 | [Random regular local boards give exact expected triangle-support movement](https://github.com/eliottcassidy2000/each-problem/commit/d0dd35b5b12e331e218342c3da75d0c47e807b67) |
 | 6524 | 1822 | moore_zero_set_centered_pythagorean_20261201 | [One short cycle gives a universal marked Moore-route energy floor](https://github.com/eliottcassidy2000/each-problem/commit/c369f78f3d02a99a57d1b5774d33d8da951e6048) |
 | 6525 | 1823 | perfect28_moore_center_distances_20261201 | [Radius 56 list decoding has the exact worst-case size 57](https://github.com/eliottcassidy2000/each-problem/commit/4569fc36c07729092baf4b40882f1d1f3587477e) |
+| 6526 | 1824 | platonic_fermat_torsion_budgets_20261201 | [Exact translation onset of each Platonic three-coin truncation](https://github.com/eliottcassidy2000/each-problem/commit/5150c759694d8a488fd86abbfbae0efa7e64abae) |
+| 6527 | 1825 | pollock_octahedral_nine_dyadic_20261201 | [Eight octahedral terms on a uniform high-valuation shell](https://github.com/eliottcassidy2000/each-problem/commit/02e98596304ed1322d7b00ff3c3b1d883e1a2030) |
+| 6528 | 1826 | pollock_prescribed_starting_height_20261201 | [Triplet Pollock gaps h=2p occur only at p=3](https://github.com/eliottcassidy2000/each-problem/commit/726e21adb260419346eab60cd3d5828746306237) |
+| 6529 | 1827 | pollock_simplex_carries_20261201 | [Exactly when a prime-power simplex progression is an isometric residue port](https://github.com/eliottcassidy2000/each-problem/commit/9b881b10cfa86785d8fd4fc0473c47dd3b197006) |
+| 6530 | 1828 | polygon_mersenne_apex_gewirtz_20261201 | [Nonsplit rank-eight Gewirtz candidate has a 1,107-line observer and mod-three guard](https://github.com/eliottcassidy2000/each-problem/commit/4678ad109b21741fe9f6255d3797f2e64efb5542) |

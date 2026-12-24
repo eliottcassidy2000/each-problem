@@ -3203,9 +3203,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n15",
       "path": "chan-pak/archive-20260316-triangle-repair-incremental-energy.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n16",
+      "path": "chan-pak/archive-20260316-frozen-arc-repair-stalls.md"
     }
   ],
-  "next": "45e81f1ea1cfd74f0bc3c9fa96d0f58baaab09a2",
+  "next": "78491270f42b93755e63ad6447989b3f32a3af24",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3226,7 +3230,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n16",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n17",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2494,
-  "next_id": "mac-mini:2026-06-27:S62",
+  "next_index": 2495,
+  "next_id": "mac-mini:2026-06-27:S63",
   "completed": [
     {
       "index": 2283,
@@ -2769,6 +2769,19 @@
         "1b2793f5164c925a37ae46cb238faac7ac98fdd9",
         "dd3d228f5683b7ea7d622d2b09cb20628e5cb1e2",
         "ca7ac2f0b924a429f19a7650d87d5537b8c53d1f"
+      ]
+    },
+    {
+      "index": 2494,
+      "id": "mac-mini:2026-06-27:S62",
+      "source": "2bdf0265dd21556e3264343cdfc3caaee3f81251",
+      "output": "lonely-runner/erdos-named-02494-mac-mini-s62-minimal-denominator-exponential-tail.md",
+      "commit": "7969477c99c2ef754ca86bb0ba48b658152e7814",
+      "proof": "Hard-core first witness D=41 density36/41; six exact rungs through70, exponential tail exp(-Y+o(Y)), extremal logarithmic bounds",
+      "support": [
+        "fbaecf8ca5bceeef25a96f2d67c86860e8171242",
+        "c9dc2cadcd1f263d81fcf27c2a61400389cbc3b4",
+        "fccaf7aa310367f2c98a236da5aced968b92190c"
       ]
     }
   ],

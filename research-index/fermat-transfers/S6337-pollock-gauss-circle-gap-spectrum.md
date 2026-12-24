@@ -1,0 +1,7 @@
+# S6337 — Gaussian factorization counts every companion of an odd square gap
+
+Source: [archive](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_gauss_circle_gap_spectrum_20261129). Exact restricted-family result.
+
+For any positive odd r write r=∏ p^{e_p}. In the two-guard circle family with s=2r², the number of distinct positive odd unordered offset pairs, and hence of distinct gaps on that one shell, equals
+(1+∏_{p≡1 (mod4)}(2e_p+1))/2.
+Proof: in Z[i], the inert prime factors p≡3 mod4 must divide both coordinates exactly e_p times. The split prime π_p and its conjugate have combined exponent 2e_p; there are 2e_p+1 allocations. The factor 1+i has exponent one. Multiplication by the four units accounts for all ordered signed representations, so r_2(2r²)=4∏(2e_p+1). Every representation has both coordinates odd (norm 2 mod4), none has zero coordinate, and precisely four are diagonal (±r,±r). Dividing the non-diagonal ones by eight, and adding one diagonal, gives the result. The unordered pair is uniquely determined by sum of squares s and product h: u+v=√(s+2h), v−u=√(s−2h). The same center yields distinct symmetric endpoint pairs at each such gap. There are no non-diagonal companion gaps iff r has no split prime divisor. Examples r=15,21,25,65 give 2,1,3,5 gaps respectively. This extends the prime-only 9/25/49 cases, but counts one family and one shell, not all additive representations.

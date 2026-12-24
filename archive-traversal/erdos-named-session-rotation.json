@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2446,
-  "next_id": "codex:2026-06-27:S258",
+  "next_index": 2447,
+  "next_id": "codex:2026-06-27:S259",
   "completed": [
     {
       "index": 2283,
@@ -2145,6 +2145,19 @@
         "ba4c688b39d3ea76ceefa311ab1184e51f2deffa",
         "1ab1aa2ff6b20a45beb9afa5e748b0f7a7481101",
         "9e0820acad77ca253489a600c42f9376e0a4d098"
+      ]
+    },
+    {
+      "index": 2446,
+      "id": "codex:2026-06-27:S258",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02446-s258-apex-ap12-all-height-witness-chart.md",
+      "commit": "6346d20472296fffcb190fa9e72031bbeda3e5e8",
+      "proof": "AP12 apex chart all heights measure and width, exact full-grid and prime-power thresholds, high-depth no half-sheet aliases",
+      "support": [
+        "19d488c62d9764e660c07661307614190f1d6898",
+        "391a0014aaf2dc07ec7f30c76ab952095e277ccb",
+        "a330e510f3a12a127da053dd213fa29b4ad0aa28"
       ]
     }
   ],

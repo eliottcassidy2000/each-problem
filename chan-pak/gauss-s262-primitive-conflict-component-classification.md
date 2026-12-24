@@ -1,0 +1,40 @@
+# S262: primitive cycle conflict components are exactly strong tournament blocks
+
+Status: all-order elementary proof; 33,867 exact board checks. This classifies standalone cycle-address selectors in the physically literal model, not arbitrary source-dependent encodings.
+
+Inherited [S262 exact selectors](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session262_interface_supply_20261111/defect/EXACT_SELECTORS.md) constructs independent triangle addresses and diamond pair mutexes. The missing case is whether an overlapping forbidden-pair grammar could be realized with exactly its stated triangle addresses and no other primitive odd cycles.
+
+Write J(T) for the simple intersection graph of all directed odd simple cycles of T, up to cyclic rotation; different cycles on the same support are distinct vertices. Each primitive cycle has two signed packing labels. Then the complete odd-cycle packing address family is exactly the independent sets of J(T) with two signs for each chosen vertex, including empty.
+
+## Theorem
+The connected components of J(T) correspond exactly to nontrivial strong components of T. A strong component on n vertices gives a conflict component with at least
+    n−2 + floor((n−3)/2)
+vertices. In particular:
+- Size 1 must be a directed-triangle block, size 2 must be a four-vertex diamond block (its two addresses conflict).
+- Size 3 is IMPOSSIBLE, regardless of the proposed edge pattern or lengths of the primitive cycles.
+- Size 4 must be K₄ and must come from a strong five-vertex tournament.
+- A selector in which every primitive address is a triangle and there are no hidden longer odd cycles is realizable iff its conflict graph is a disjoint union of isolated vertices and edges. All realizations are ordinal joins of singletons, triangles and diamonds.
+
+The size-four clique is actually realizable. On vertices 0,...,4 take transitive forward arcs except 4→0. All cycles use that return edge, three triangles and one directed five-cycle are the odd cycles, and the signed mutex multiplier is 9. More generally the transitive n-spine with its extreme edge reversed has 2^(n−3) odd cycles, all mutually conflicting. This provides larger standalone cliques at every power-of-two address count.
+
+## Proof
+First use triangles only. Partition vertices into connected unions of intersecting triangles, and singleton vertices not in any triangle. Every union is strong because intersecting strong subgraphs glue. Any vertex outside a union sees each individual triangle uniformly: if its incidences to a directed triangle are mixed, there is an adjacent transition along that triangle forming a new directed triangle through the outside vertex and two old ones. That would join the outside vertex to the union. Since shared vertices propagate the uniform incidence, the outside vertex sees the whole union uniformly. Consequently between any two union blocks all arcs point the same way (apply the outside-vertex conclusion in both directions); likewise for singleton blocks. The quotient has no directed triangle: one would form a triangle using one vertex per block, contradicting the partition. Therefore the quotient is transitive. These blocks are precisely the strong components. Every odd cycle belongs to one of them and intersects a triangle there, because every site of a nontrivial block is in some triangle. This proves the claimed correspondence for the full conflict graph.
+
+For completeness, a strong tournament of order n contains a directed cycle of every length from 3 to n. Start with a directed triangle. Given a directed k-cycle C with k<n, if any outside vertex has mixed incidences to C, insert it into an adjacent arc. If all outside vertices see C uniformly, partition them into X with C→X and Y with Y→C. Strong connectivity forces both nonempty and an edge x→y from X to Y. Replace a segment c_i→c_(i+1)→c_(i+2) by c_i→x→y→c_(i+2), giving a (k+1)-cycle. This argument may replace one old vertex but the new length is exact.
+
+Every strong tournament on n≥4 has a strong induced (n−1)-vertex subset, the support of a cycle of that length. The extra vertex must have both incoming and outgoing neighbors in the subset, since the whole tournament is strong. Among the old strong vertices some arc goes from its out-neighborhood to its in-neighborhood, creating a new triangle. Induction starting at n=3 gives at least n−2 triangles. The cycles of odd lengths 5,7,...,n supply at least floor((n−3)/2) more distinct primitive addresses. This gives the bound.
+
+At n=3 there is one triangle. For a strong four-vertex tournament all degrees are 1 or2; exactly two of each. The number of directed triangles is binom(4,3)−Σ_v binom(d⁺(v),2)=2. They share an edge and the board is the diamond up to isomorphism: identify the shared arc a→b, then both tips c,d satisfy b→tip→a and their own edge chooses their order. There are no longer odd cycles. At n=5 at least four addresses, and all odd cycles on five vertices intersect pairwise. At n≥6 the lower bound is at least five. This proves the classification of small conflict components. Finally lack of all longer odd cycles is equivalent to strong components of order at most4 by the length theorem. Such blocks give exactly the stated matching graph; conversely the triangle and diamond ordinal compiler realizes any matching conflict predicate. No new scalar spectrum obstruction is claimed.
+
+Extra local consequence: any connected group of designated triangles whose union has ≥5 vertices induces a strong tournament on that union, hence carries a hidden directed 5-cycle entirely within the named sites. In particular three connected distinct triangle addresses always force an extra address (a four-vertex tournament has at most two triangles). Even just two triangles meeting at exactly one vertex force a hidden 5-cycle; a literal mutex with just two primitive triangles must share an edge.
+
+## Finite control
+Enumerated all labelled tournament boards through n=6 (33,867). Enumerate every odd simple cycle by DFS fixing its least vertex, retaining one entry per directed rotation orbit, then compare connected components of the cycle intersection graph with reachability SCCs. 33,074 conflict components; 29,392 had at least four cycle addresses. Every union support was the corresponding SCC, no component of size three, all size-four components complete. The analytic proof, not this finite control, establishes the theorem.
+
+## Random archive lenses
+- [S140 faithful honeycomb subdivision](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S140.md): embedding a directed graph while preserving actual cycles is stricter than counting image vertices. Our hidden five-cycle is an exact obstruction to the literal conflict selector, not an obstacle to all graphical encodings.
+- [S176 shared gates and streaming memory](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session176_tournament_information_20261104/gates/NOTE.md): a gate can save scalar arithmetic yet keep named dependency; here only the disjoint pair gates admit a complete triangle-only decoder.
+- [S61 palette/gluing metric](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S61.md): local palette and global geometric gluing require the appropriate sidecars. Connected intersection gluing forces the literal larger strong supports.
+- Peer [Shannon's whole-group intersections](https://github.com/eliottcassidy2000/each-problem/commit/9610b0768ad94b8feeda39cd811c60b188a1a672) is an analogous warning about replacing actual intersection by an aggregate action. The cycle conflict graph's connected components retain exactly the actual strong blocks.
+
+Next: classify all conflict graphs on five or six primitive addresses, now necessarily from a small strong tournament (bound above). Realizing arbitrary supports by abstract decoder or retaining an arbitrary protected core is a different problem. Chan–Pak remains open.

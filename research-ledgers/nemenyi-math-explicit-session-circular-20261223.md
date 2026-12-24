@@ -531,4 +531,7 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 | 250 | 5279 | S243 | [Compact induced gap anchor law](../chan-pak/nemenyi-s243-compact-gap-reversed-address-law.md) — a0d505936469cf1ccd396f25d4371592e1bf0188 |
 | 251 | 5280 | S244 | [Maximal minimum-outdegree core entropy](../chan-pak/nemenyi-s244-maximal-core-entropy.md) — d517b8ad3d0f23931dcc914b73c8372d47bfb097 |
 
-Current next index **5281 = S245**, completed **251/5432**.
+| 252 | 5281 | S245 | [Bit-polynomial palindrome inverse](../chan-pak/nemenyi-s245-palindrome-logarithmic-inverse.md) — 35d56f25383244c7cb6c25c657d1a614c3fa2a4d |
+| 253 | 5282 | S246 | [Reset avoidance entropy](../chan-pak/nemenyi-s246-reset-avoidance-entropy.md) — dcf46408754d908f101c60d4cf95ddd44c3cfa1f |
+
+Current next index **5283 = S247**, completed **253/5432**.

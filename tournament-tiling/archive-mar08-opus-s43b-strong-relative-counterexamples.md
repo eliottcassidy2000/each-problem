@@ -1,0 +1,11 @@
+# A sharp deletion jump in a strong five-vertex tournament
+Archive pass opus:2026-03-08:S43b. [Historical good-deletion and DT-only analysis](https://github.com/eliottcassidy2000/math/commit/ca78083c7b478f04d4b531f86461d0046b01fa48).
+
+The strong tournament with out-neighbor masks (10,4,9,18,7), labels 0 to 4, has H₁=0 but three cards with H₁=Z. The fixed spine 0→1→2→3→4 and the return 4→0 certify strength. Its directed triangle supports are 012,034,123,234, forming a shared-edge path 012–123–234–034. In the parent, vertex 4 anchors 012 and vertex 1 anchors 034. Therefore the whole component is killed in the integral anchor decoder. Deleting 0,1, or 4 leaves a pair of triangles sharing an edge, with no anchors. Deleting 2 or 3 leaves an anchored triangle. Thus the card ranks in order are (1,1,0,0,1).
+
+Consequently for the three indicated deletions the relative group H₂(T,T−v;Z) surjects onto Z, despite the parent being strong and its H₁ vanishing. The issue in the older claim is not merely a nonstrong source or sink. The explicit example keeps the relative obstruction in the connecting map; it does not produce a nonzero absolute class.
+
+## Exact small all-card replay
+Enumerate fixed-spine completions at n=4,5,6,7 and keep strong parents with H₁=0. For each full tournament and each card, list cyclic triples by vertex mask; join all pairs sharing two vertices; mark any triple with an exterior vertex having zero or three out-neighbors in it. The number of overlap components without a mark is the exact integral rank. The maximum sum of card ranks is respectively 0,3,3,3. The n=5 witness is above; n=6 masks (50,4,9,19,38,14) and n=7 masks (114,12,9,17,38,78,30) attain three as well. Thus this model does not refute the proposed sum bound on the restricted H₁=0 branch through order seven, or the good-deletion conjecture, and the unconditional bound is already false by transitive triangle expansion.
+
+The mechanism in the witness is finer than degree-one monotonicity: two separate anchors can keep a parent acyclic in degree one, while deleting either side of their connecting triangle chain exposes a common surviving generator. Two marked local relations and the comparison graph explain all five cards at once.

@@ -762,11 +762,15 @@
     {
       "id": "S299",
       "commit": "394451a0338c364cb48dcccfec21efcc911ad0a1"
+    },
+    {
+      "id": "S302",
+      "commit": "69f0d266f86be15b8e1a297b4ead1c434b070022"
     }
   ],
-  "next_id": "S302",
-  "next_index": 5361,
-  "coverage_note": "183/5413 consecutive unique historical sessions verified, source read-only; S299 exact maximum-slot matching factorization, perfect-matching equality and exchange surplus. Next S302 (manifest skips missing S300/S301).",
+  "next_id": "S303",
+  "next_index": 5362,
+  "coverage_note": "184/5413 consecutive unique historical sessions verified, source read-only; S302 scale-eight interface all-order spectrum and strong ×13/×15 literal upgrades. Next S303.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -789,5 +793,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session302_ternary_ray_birth_20261113"
+  "next_source": "05-knowledge/results/session303_ternary_normal_form_20261113"
 }

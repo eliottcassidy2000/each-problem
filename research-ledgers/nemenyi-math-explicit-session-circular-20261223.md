@@ -494,4 +494,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 232 | 5261 | S229 | [Exact sidecar entropy](../chan-pak/nemenyi-s229-exact-sidecar-entropy.md) — 5877281d1264ac81c16e805126cb94323cdee547 |
 
-Current next index **5262 = S230**, completed **232/5432**.
+| 233 | 5262 | S230 | [Critical W ternary law](../chan-pak/nemenyi-s230-critical-w-ternary-valuation.md) — ae95adbf57ea410e63e0884fc7fecbbcf1517ffc |
+
+Current next index **5263 = S231**, completed **233/5432**.

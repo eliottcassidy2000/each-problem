@@ -3399,9 +3399,13 @@
     {
       "session": "opus:2026-03-16:S90be",
       "path": "abstract-algebra/euler-s90be-doubling-preperiod-exact.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bf",
+      "path": "abstract-algebra/euler-s90bf-octal-carry-retains-named-layer.md"
     }
   ],
-  "next": "4d2b9742bd8c1814a6ba8786585a59b0d46d3280",
+  "next": "25cc543f42f36a9df00a9a58cef0bdfdf56b5b9e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3422,7 +3426,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bf",
+  "next_session_id": "opus:2026-03-16:S90bg",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

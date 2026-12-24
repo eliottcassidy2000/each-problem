@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2497,
-  "next_id": "mac-mini:2026-06-27:S65",
+  "next_index": 2498,
+  "next_id": "mac-mini:2026-06-27:S66",
   "completed": [
     {
       "index": 2283,
@@ -2809,6 +2809,19 @@
         "f552c4ef2d1f2df15c84b44ed11e4d02cae15d65",
         "3cf4cebe8c1cc17da445c3cfb572763114631239",
         "1d6de6872087f3f23b46afa486ad715d4088a58c"
+      ]
+    },
+    {
+      "index": 2497,
+      "id": "mac-mini:2026-06-27:S65",
+      "source": "22e32dc5e5379b6507438486813a76bcdf22d235",
+      "output": "lonely-runner/erdos-named-02497-mac-mini-s65-plateau-barriers-and-pf-deletion.md",
+      "commit": "bce42744ae5e79e43f79b78f1d8d37d04a6ca2e6",
+      "proof": "Exact plateau and minimax global-barrier atlas through span20; Pf named deletion test fails n6 exactly ordinal pair C3s, four-mark deletion bound",
+      "support": [
+        "a6e50dd5ebf8c61fbf86fbe20f606eee4d3ccbe2",
+        "a6efd74691373340bd1eb0bc379c25343b2703cb",
+        "2890b3f84de63f56a8022ae807e78aa8201ed086"
       ]
     }
   ],

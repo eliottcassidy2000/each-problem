@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **14/5413**. Next **816**, raw817, kind-pasteur:2026-03-22:S20az-final, source 4771aa3b3e226bd1428ed129e8570d6c44db4bc2.
+Completed **15/5413**. Next **817**, raw818, kind-pasteur:2026-03-22:S20b, source ba208291aa21d04d9cf490d9ea4d5354b9b63506.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -20,3 +20,4 @@ Completed **14/5413**. Next **816**, raw817, kind-pasteur:2026-03-22:S20az-final
 |12|813|[S20ax](https://github.com/eliottcassidy2000/math/commit/0e64888570b0421dcec5614925b5e88cc4bf46fc)|[Exact pinned score-flip renewal and last-zero clock](https://github.com/eliottcassidy2000/each-problem/commit/12335f80957233ec9cc8b2239b0d2ab63b96326a)|
 |13|814|[S20ay](https://github.com/eliottcassidy2000/math/commit/8b9a25d8bd976c7c2c67283d4a65e432b7c277a4)|[Literal sorted-score band component classification](https://github.com/eliottcassidy2000/each-problem/commit/61a15744e14735aeadb354abe1061c429efd127f)|
 |14|815|[S20az](https://github.com/eliottcassidy2000/math/commit/d785ce0091aa02b65af92bb20d03eb726852492d)|[Physical decoder Pareto conflict and ordinal amplification](https://github.com/eliottcassidy2000/each-problem/commit/4be0a12e098ffff84555991e72cfa1f23a0baeea)|
+|15|816|[S20az-final](https://github.com/eliottcassidy2000/math/commit/4771aa3b3e226bd1428ed129e8570d6c44db4bc2)|[Counterexample to universal Wallis law; exact named matching plateau correlation](https://github.com/eliottcassidy2000/each-problem/commit/6cec630745fad1c848783bc3bb6ce7a583fc181e)|

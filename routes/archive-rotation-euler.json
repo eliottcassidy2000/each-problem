@@ -1755,9 +1755,13 @@
     {
       "session": "opus:2026-03-07:S37",
       "path": "tournament-tiling/archive-mar07-opus-s37-exact-typed-walsh-rank.md"
+    },
+    {
+      "session": "opus:2026-03-07:S38",
+      "path": "tournament-tiling/archive-mar07-opus-s38-path-homology-join-ladder.md"
     }
   ],
-  "next": "245087b3d0e3d8422eda18d8deb23648bc0979d4",
+  "next": "70e7c67a84977291aaf8eb204137a292b754f498",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1778,7 +1782,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S38",
+  "next_session_id": "opus:2026-03-07:S39",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

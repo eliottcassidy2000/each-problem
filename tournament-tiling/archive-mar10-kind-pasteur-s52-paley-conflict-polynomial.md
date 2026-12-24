@@ -8,7 +8,7 @@
     I_7(z)  = 1 + 80z + 7z²
     I_11(z) = 1 + 21169z + 10879z² + 1155z³.
 
-The quadratic has positive discriminant and two negative zeros. The cubic has signs −,+,−,+ at −10,−4,−1,0, respectively, so it has one simple negative root in each consecutive interval. In particular Paley(11) has real-rootedness despite having a claw in its cycle conflict graph; this does not settle higher Paley sizes. For an explicit claw in Paley(11), the Hamiltonian cycle (0,1,…,10) intersects all three disjoint triangles (0,1,4), (2,3,6), (5,8,9); the three leaves are independent. The step alphabet is {1,3,4,5,9}.
+The quadratic has positive discriminant and two negative zeros. The cubic has signs −,+,−,+ at −10,−4,−1,0, respectively, so it has one simple negative root in each consecutive interval. In particular Paley(11) has real-rootedness despite having a claw in its cycle conflict graph; this does not settle higher Paley sizes. For an explicit claw in Paley(11), the Hamiltonian cycle (0,1,…,10) intersects all three disjoint triangles (0,1,2), (3,4,5), (6,7,8); the three leaves are independent. The step alphabet is {1,3,4,5,9}.
 
 ## Rooted support recursion
 
@@ -16,7 +16,7 @@ Let c(U) count directed odd cycles with vertex set exactly U, and choose the lea
 
     I(W,z) = I(W−v,z) + z Σ_(v∈U⊆W) c(U) I(W−U,z).
 
-All cycle choices with the same support can be counted by multiplicity: only disjointness decides which chosen cycles can coexist. The cycle histogram by lengths 3,5,7 is 14,42,24 for Paley(7). For Paley(11), lengths 3,5,7,9,11 give 55,594,3960,11055,5505. These give independent first-coefficient checks. Substitution z=2 gives 189 and 95105, respectively, as in the [Rédei–Berge odd-cycle expansion](https://arxiv.org/abs/2307.05569) for Hamiltonian path counts. In particular 95105/55=1729. A root calculation does not establish that any additional values are missing or present in the Chan–Pak spectrum.
+All cycle choices with the same support can be counted by multiplicity: only disjointness decides which chosen cycles can coexist. The cycle histogram by lengths 3,5,7 is 14,42,24 for Paley(7). For Paley(11), lengths 3,5,7,9,11 give 55,594,3960,11055,5505. These give independent first-coefficient checks. Substitution z=2 gives 189 and 95095, respectively, as in the [Rédei–Berge odd-cycle expansion](https://arxiv.org/abs/2307.05569) for Hamiltonian path counts. In particular 95095/55=1729. A root calculation does not establish that any additional values are missing or present in the Chan–Pak spectrum.
 
 ```javascript
 function paley(n) {

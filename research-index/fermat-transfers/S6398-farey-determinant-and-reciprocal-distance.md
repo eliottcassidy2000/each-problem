@@ -1,0 +1,9 @@
+# S6398: All determinant parities and reciprocal Farey distance barrier
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/farey_prime_phase_divisor_fold_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+For a centered quartet as in the archived Farey normalization, the reduced absolute inner ratio is u/v with 0<u<v coprime and determinant D=v²−u². If D is odd, the coprime factors v−u,v+u are odd; the resulting unordered factor pairs of D give exactly 2^(ω(D)−1) possibilities for every odd D>1. If D is even, u,v must both be odd, so D is divisible by 8. Put A=(v−u)/2,B=(v+u)/2, where 0<A<B, gcd(A,B)=1 and their parities differ. Then AB=D/4. Every coprime factor pair of D/4 yields v=A+B,u=B−A; since D/4 is even all these factor pairs have opposite parity, and there are 2^(ω(D/4)−1) possibilities. Hence D≡2,4,6 mod8 admits none, and D=1 admits no strict positive u. This completes the determinant parity spectrum.
+
+For any positive x=u/v<1, the Farey distance to its reciprocal has the exact formula min(2 dist(x,1),2 dist(x,0)+1). Proof: inversion is a graph automorphism fixing 1 and swapping 0,∞, giving both upper bounds through these pivots. Any path through 1 has length at least 2 dist(x,1). A path avoiding 1 cannot directly connect strictly positive fractions on opposite sides of 1, since their determinant is at least 2. It cannot go from a strict positive fraction to a negative fraction except through 0 or ∞ (opposite signs yield determinant≥2), and a fraction strictly below1 cannot be adjacent to ∞ while one strictly above1 cannot be adjacent to0. A path avoiding1 must therefore encounter 0 and then ∞ before entering the >1 side. These distinct vertices incur at least one step between them; inversion gives the lower bound 2 dist(x,0)+1. This preserves the exact Farey barrier, not a tournament gap explanation.

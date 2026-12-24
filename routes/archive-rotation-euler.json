@@ -1799,9 +1799,13 @@
     {
       "session": "opus:2026-03-07:S46b",
       "path": "tournament-tiling/archive-mar07-opus-s46b-worpitzky-packing-decoder.md"
+    },
+    {
+      "session": "opus:2026-03-07:S46c",
+      "path": "tournament-tiling/archive-mar07-opus-s46c-fourth-cumulant-exact.md"
     }
   ],
-  "next": "8afc350c11cc5fe0f4a326d41f7a6e5e1a7cd6b3",
+  "next": "166c1e3a5bb5aee0687908a3e84818f2026516e5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1822,7 +1826,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S46c",
+  "next_session_id": "opus:2026-03-07:S46d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

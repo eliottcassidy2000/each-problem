@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5404,
+  "next_index": 5405,
   "completed": [
     {
       "index": 5227,
@@ -1071,6 +1071,12 @@
       "id": "dated-2026-12-22_degree5_polynomial_phase_census",
       "commit": "5a00bc460f7d1727c7ff520ce3d5e670f1c03509",
       "path": "pi-digits/hardy-all-radix-degree-five-phase-orbits.md"
+    },
+    {
+      "index": 5404,
+      "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+      "commit": "15749d9496664e8ed701e5f40389cf552acf644d",
+      "path": "pi-digits/hardy-degree-seven-four-step-radix-fence.md"
     }
   ],
   "initial_manifest": {

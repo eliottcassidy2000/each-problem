@@ -1,0 +1,12 @@
+# A formal change of coordinates linearizes the full cumulant hierarchy
+Archive pass opus:2026-03-07:S46d. [Historical universal-coefficient conjecture](https://github.com/eliottcassidy2000/math/commit/166c1e3a5bb5aee0687908a3e84818f2026516e5). Define (n)_d=n!/(n−d)! and w_d as the weighted odd-cycle packing count at deficit d, including w_0=1. Let K_T(t) and K_tr(t) be the centered forward-count cumulant series of T and the transitive tournament.
+
+Then through degree n in the formal variable t,
+`K_T(t)−K_tr(t) = log(Σ_d w_d t^d/(n)_d) mod t^(n+1)`.
+In particular for 2k≤n the cumulant κ_(2k) is exactly its transitive value plus (2k)! times the ordinary formal log coefficient on the right. The coefficient of the *new* single-cycle count t_(2k+1), whenever 2k+1≤n, is 2/binom(n,2k), proving OPEN-Q-023. All other new packings of this deficit appear with the same normalization and their own cycle-count weights.
+
+Proof. The centered transitive MGF on s vertices is the MGF of Eulerian descents. Eulerian Worpitzky, followed by differentiation of the geometric series, gives
+`M_tr,s(t) = (2sinh(t/2)/t)^(s+1) [1+O(t^(s+1))]`
+as formal series, for s≥1. For a derivation avoiding infinite sums at nonnegative t, use the Laurent series of 1/(1−e^t)=−1/t+analytic. Its s-th derivative is Σ_{m≥1} m^s e^(mt) for real t<0, and equals (−1)^(s+1)s!/t^(s+1)+analytic. Eulerian Worpitzky identifies A_s(e^t) with e^(−t)(1−e^t)^(s+1) times this derivative. Centering at (s−1)/2 cancels the resulting exponential exactly. This proves the displayed formal expansion. In the S46c MGF sum the deficit-d term is w_d/(n)_d times (2sinh(t/2))^d M_tr,n−d(t). Put s=n−d: every term now has common factor (2sinh(t/2)/t)^(n+1), with its omitted part beginning in degree d+s+1=n+1. Take the formal log and subtract the transitive term to get the result.
+
+For example, with a=2t3/(n)_2, b=(2t5+4p33)/(n)_4, c=w_6/(n)_6, the order corrections are 2!a, 4!(b−a²/2), and 6!(c−ab+a³/3) at allowable orders. The order-six coefficient w_6 includes single 7-cycles, disjoint 3+5 pairs, and disjoint triangle triples when there are enough vertices. The square-free ranking in S37 separates corresponding marked geometries; the scalar log cannot. In the other direction, exponentiating the cumulant correction recovers the entire weighted deficit row over Q. This is a formal truncation statement, not equality for all complex t.

@@ -33,7 +33,7 @@ If s>sigma, choose a block length k with Z_k(s)<1, so sum_j Z_j(s)<∞ by the pr
 
 ## 3. Rational numerical certificate (three-gate blocks)
 
-Truncate e_1,e_2,e_3 to 2..18. There are 17³=4913 blocks. For s=127/200, sum floor(10^9 [(6/5)h]^(-s))=1,008,897,576, proving lambda(s)>1. At s=13/20, sum floor(10^9 h^(-s))=994,910,603. Since each floor loses <1/10^9, the retained sum is <0.994916. The omitted blocks' total is bounded by 3 r^19/(1-r) [r²/(1-r)]², r=2^(-s)<319/500 (verify by exponentiating the positive rational inequality); this is <0.00204. Hence Z_3(13/20)<1. This gives the displayed strict interval.
+Truncate e_1,e_2,e_3 to 2..18. There are 17³=4913 blocks. For s=127/200, sum floor(10^9 [(6/5)h]^(-s))=1,008,897,576, proving lambda(s)>1. At s=13/20, sum floor(10^9 h^(-s))=994,910,603. Since each floor loses <1/10^9, the retained sum is <0.994916. The omitted blocks' total is bounded by 3 r^19/(1-r) [r²/(1-r)]², r=2^(-s)<319/500 (verify by exponentiating the positive rational inequality); this is <0.00206. Hence Z_3(13/20)<1. This gives the displayed strict interval.
 
 Integer rational replay; approximate floating values only seed the exact integer bracket, and cannot certify it:
 ```python

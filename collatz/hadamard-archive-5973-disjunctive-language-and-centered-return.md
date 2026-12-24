@@ -71,3 +71,5 @@ for(let n=2;n<=300;n++){
 }
 console.log({tests,maxOcc});
 ```
+
+**Subsequent archive reconciliation (S5974).** The stronger already archived [rank-compression debt theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_tensor_rank_budget_20261209/README.md) proves reciprocal summability for every nonrepeating positive orbit, without any forbidden-word assumption. It follows unconditionally that its slope discrepancy tends to +∞; consequently the conditional near-line disjunctiveness result above is vacuous on actual infinite nonrepeating orbits. The useful independent content is the explicit language-specific reciprocal tariff and the exact centered return/cylinder capacity, potentially sharper when the factor language is known. Lagrange independently recovered the critical-entropy packing estimate in [this sequel](https://github.com/eliottcassidy2000/math/blob/e919f3da58fdbe76cd89f4acfea801c4e0b59686/research/lagrange-collatz-critical-entropy-orbit-packing.md). Neither result excludes all coefficient-surviving integer addresses.

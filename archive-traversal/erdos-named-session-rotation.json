@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2445,
-  "next_id": "codex:2026-06-27:S257",
+  "next_index": 2446,
+  "next_id": "codex:2026-06-27:S258",
   "completed": [
     {
       "index": 2283,
@@ -2132,6 +2132,19 @@
         "ed3ae10eb4432856893c84d16ac75ebd8f6416fc",
         "e3c5a9f8e970c023bc4930bab288ec63e7fd891c",
         "c91e1c14d43bfa77f5d2e110ee5b1abb499cc6fd"
+      ]
+    },
+    {
+      "index": 2445,
+      "id": "codex:2026-06-27:S257",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02445-s257-exact-pascal-moment-degree-ladder.md",
+      "commit": "21163da617a80fa021c551dcee39dc605f863c98",
+      "proof": "All-degree exact truncated integer moment dual, 9438 Pascal deck, sharp degrees 4,3,3,2; k10 pair-only false; equal mass scissors separation",
+      "support": [
+        "ba4c688b39d3ea76ceefa311ab1184e51f2deffa",
+        "1ab1aa2ff6b20a45beb9afa5e748b0f7a7481101",
+        "9e0820acad77ca253489a600c42f9376e0a4d098"
       ]
     }
   ],

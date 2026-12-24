@@ -71,6 +71,7 @@ Independently assign either seed at each quotient vertex. At ANY fixed known quo
 ## 6. Exact checks
 
 - 29,856 integer run-word parity tests: every augmented quotient on three old symbols and full masks, plus 200 reproducible examples each on four and five old symbols, including isolated fourth/fifth visit, and all seven triple patterns with at least one third visit.
+- 1,105 mixed port derivative identities checked exhaustively over every labelled quotient through order four.
 - 240 independent literal expanded-tournament Hamilton DP controls at m=2,3 with children drawn from TT1,TT2,TT3,C3,TT4 and the actual S171 five-vertex seed. These compare actual mod16 counts with the new formula, without normalizing by H.
 - The H23 pair was located by exact endpoint subset DP and least-vertex path cover partitions (1178 literal boards through the first successful order-six pair).
 

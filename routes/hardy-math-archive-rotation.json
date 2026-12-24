@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5364,
+  "next_index": 5365,
   "completed": [
     {
       "index": 5227,
@@ -831,6 +831,12 @@
       "id": "S304",
       "commit": "f64ea159062e79989f76dc8527d7c2a470e4fc65",
       "path": "collatz/hardy-archive-S304-arbitrary-finite-hole-bypass.md"
+    },
+    {
+      "index": 5364,
+      "id": "S305",
+      "commit": "02b88c927c00435d1c8fc994a88e4bd27cbd0752",
+      "path": "collatz/hardy-archive-S305-sparse-repair-prefactor.md"
     }
   ],
   "initial_manifest": {

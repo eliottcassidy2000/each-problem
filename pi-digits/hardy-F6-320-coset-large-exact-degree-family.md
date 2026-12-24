@@ -1,0 +1,18 @@
+# A large exact-degree index-320 family and third-moment budget
+
+[Archive index-320 two-moment witness](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_F6_base16_320_coset_two_moment/README.md), and [32-element physical palette orbit](https://github.com/eliottcassidy2000/each-problem/commit/4ec4edbf10934eecd6467270ea3f8a7e330cd4a5). q=67280421310721, L=(q−1)/320, H=group of 320th roots. Rare coset normalized to 1, value a=−255b, common value b. A zero set Z of 64 roots with sum −256 cancels the first nonconstant orbit moment; the mean is zero because the remaining common 255 roots have value b.
+
+Construction: r=−256 lies in H and has order 16. Choose a full order-5 coset C in H, excluding the four distinct cosets containing ±1 and ±r. There are 60 choices. Now the antipodal pairs in H form a bank of 160 pairs. Exclude the pair of 1, the pair of r, and each of the five distinct pairs meeting C (no two C-elements are antipodal since 5 is odd). This leaves exactly 153 pairs. Choose any 29 of them; take Z={r}∪C∪the 58 paired roots. Its cardinality is 64, it avoids 1, and its sum equals r. All these choices are distinct: r and the five elements of C are the only unpaired elements of Z, so C and all pairs can be recovered. Hence there are exactly 60 binom(153,29) such Z for a fixed rare phase and palette.
+
+Third moment test: to cancel the next top coefficient requires sum of squares of Z equal to −256, because a−b=−256b. Fix C and 28 named selected pairs. The last pair adds 2t². Different antipodal pairs have distinct squares in a field of odd characteristic; thus at most one of the 125 available completions passes the third-moment test. Counting deletion of each of the 29 pairs in each bad 29-set gives an upper bound of binom(153,28)/29 = binom(153,29)/125 bad 29-sets for each C. So at least 124/125 of the constructed phases have degree EXACTLY q−1−2L=66,859,918,677,528. Third cancellation is not excluded but costs a named constraint, not just total occupancy.
+
+Restore the 320 possible rare cosets by scaling all root labels, and the 32 physical b labels by codomain multiplication by 16. The resulting functions are distinct (their nonzero majority value and unique rare coset recover both registers). Exact count of this constructed two-moment family is
+    320·32·60·binom(153,29)
+    = 9256608989510110983033079423795200000.
+At least
+    9182556117594030095168814788404838400
+of these have the exact degree above (integer bound here is exact division by 125). This counts a concrete subfamily, not all possible two-moment palettes.
+
+180 direct root-set controls (60 cosets × three choices of pairs) verified cardinalities, avoidance, sums and injectivity. All remaining sets follow by the odd-coset and antipodal identities. The third-coefficient bound uses a one-completion incidence argument, not enumeration.
+
+Three archive lenses: [Paley interval Dirichlet trace alternation](https://github.com/eliottcassidy2000/math/commit/9f13d334eef9254011cf6b6524d26ed3048718ab), [named cyclic multiplicities](https://github.com/eliottcassidy2000/math/commit/140346d46fc20f1eff8a1c2ea869cc228ae016e2), [shell compensation degree fold](https://github.com/eliottcassidy2000/math/commit/176e365eeabd47fd3e08ddbec75e6072f29ab8d6). Fermat's [erasure-resilient sum-center bank](https://github.com/eliottcassidy2000/each-problem/commit/9bf0be8e5c0741bac53407b0ffbf828f210d52c1) likewise counts named alternatives rather than repeated identical reads. No lower bound on arbitrary F6 polynomials, no Fermat cutoff or pi approximation follows.

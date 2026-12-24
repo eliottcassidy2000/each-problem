@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 29,
+  "next_index": 30,
   "completed": [
     {
       "index": 5227,
@@ -1299,6 +1299,12 @@
       "id": "opus:2026-03-05:S8",
       "commit": "21c2d73c5e289a1254c19d6d5fa56da8f6d59aaf",
       "path": "tournaments/hardy-paley-seven-apex-uniformity-correction.md"
+    },
+    {
+      "index": 29,
+      "id": "opus:2026-03-05:S9",
+      "commit": "61f5fc826c5bfd935f450ec62f1be9b773e3a2c6",
+      "path": "tournaments/hardy-subdivided-claw-exact-host-budget.md"
     }
   ],
   "initial_manifest": {

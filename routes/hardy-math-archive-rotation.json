@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 42,
+  "next_index": 43,
   "completed": [
     {
       "index": 5227,
@@ -1377,6 +1377,12 @@
       "id": "kind-pasteur:2026-03-06:S18g",
       "commit": "49ae4a4e8c9b7fe1bd0881a937ee7334323829bc",
       "path": "tournaments/hardy-deletion-ratio-endpoint-failure-law.md"
+    },
+    {
+      "index": 42,
+      "id": "kind-pasteur:2026-03-06:S18h",
+      "commit": "f3c773c936216770239b7661e09c347ea22c7a29",
+      "path": "tournaments/hardy-drt-deletion-energy-and-uniform-linear-scale-limit.md"
     }
   ],
   "initial_manifest": {

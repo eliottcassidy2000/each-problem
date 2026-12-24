@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5407,
+  "next_index": 5408,
   "completed": [
     {
       "index": 5227,
@@ -1089,6 +1089,12 @@
       "id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
       "commit": "0364c81e0f22cbd05e0cb477181e44ab47b235a7",
       "path": "pi-digits/hardy-F6-320-coset-large-exact-degree-family.md"
+    },
+    {
+      "index": 5407,
+      "id": "dated-2026-12-22_first_excess_two_three_lanes",
+      "commit": "7147368f3eed388b160fe88c2f21c4fa9034eba4",
+      "path": "pi-digits/hardy-first-excess-four-five-six-lanes.md"
     }
   ],
   "initial_manifest": {

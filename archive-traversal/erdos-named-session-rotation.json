@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2371,
-  "next_id": "codex:2026-06-26:S186",
+  "next_index": 2372,
+  "next_id": "codex:2026-06-26:S187",
   "completed": [
     {
       "index": 2283,
@@ -1170,6 +1170,19 @@
         "145c7dee03f981adcbb87304018c6c206c973192",
         "56c41690f600053e846c17758eb5ee825b1f7abd",
         "050ecb3f0ecea237ddcedf3f38de15fbab41f65c"
+      ]
+    },
+    {
+      "index": 2371,
+      "id": "codex:2026-06-26:S186",
+      "source": "e0231951079d85e3283f890323b2ae92b8fa20ba",
+      "output": "lonely-runner/erdos-named-02371-s186-eleven-defects-and-single-blocker-rescue.md",
+      "commit": "54510d6ab98229d8f5462b12313ce3780f4f7244",
+      "proof": "Eleven defective pairs excluded at arbitrary height, 861092 nodes, physical c>=82; exact competing gap menus and memoized named sets; singleton closed blocker local repair iff component extends danger interval, O_A(1) tail repair count.",
+      "support": [
+        "1e449e9229f056e3d6fa35e99ea994ef10d7dc36",
+        "2f1d9a0956adca57a1f53ad949ac7ab0360c366a",
+        "00e2cbdcb17feb85bca520a519abf561b8090459"
       ]
     }
   ],

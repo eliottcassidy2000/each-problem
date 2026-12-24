@@ -2227,9 +2227,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S66b",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s66b-intersecting-odd-cycles.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S67",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s67-scc-budget.md"
     }
   ],
-  "next": "f222bb745fc93a3a421032c3a88b43aeed984e76",
+  "next": "b66eb408775ab49f6558e8fd25e759adc8978a81",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2250,7 +2254,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S67",
+  "next_session_id": "kind-pasteur:2026-03-14:S68",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

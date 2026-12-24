@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2502,
-  "next_id": "mac-mini:2026-06-27:S70",
+  "next_index": 2503,
+  "next_id": "mac-mini:2026-06-27:S71",
   "completed": [
     {
       "index": 2283,
@@ -2874,6 +2874,19 @@
         "ed56c065fd3ea07761e527ec264c7a9b902b81c0",
         "a4fe488635399d5d15cacf7d98c8b327b937ad91",
         "38e9b9bc868cb4c5501623651dbde222b26d6ddc"
+      ]
+    },
+    {
+      "index": 2502,
+      "id": "mac-mini:2026-06-27:S70",
+      "source": "d7a9b3f53d112734c2dca2e5dc777a00faea47d0",
+      "output": "lonely-runner/erdos-named-02502-mac-mini-s70-reflection-moment-lp.md",
+      "commit": "c8af3909f38d9acd706639436c37215f9461a2b8",
+      "proof": "Exact two-coordinate reflection LP; three signed interpolation margins characterize symmetric quartic optimality; 9893 exact rows all pass, dyadic geometric actual counterexample",
+      "support": [
+        "c0435a39cab2eb49e525bd21bf777c0de9648fa1",
+        "b9a9e9158e22e37a3984a86c97f6266bda5797b0",
+        "d7ff53c44c928c43e1006404c71743351a3b15ba"
       ]
     }
   ],

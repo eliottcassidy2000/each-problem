@@ -1711,10 +1711,18 @@
       "output": "chan-pak/shannon-s263-universal-prime-slot-mask-filters.md",
       "commit": "e5ddddeb482ea256df46376324d55b6f9f580f49",
       "proof": "Physical two-residue apex words synthesize exact ±1 slot mask at every p≥7, O(p^4); all-depth strong transparency at primes except 3 via S262. Finite character and literal word replays."
+    },
+    {
+      "index": 5319,
+      "raw_index": 5324,
+      "id": "S264",
+      "output": "chan-pak/shannon-s264-unpadded-fusion-cantor-separation.md",
+      "commit": "743d893712b71ec6972eba57e19c393921cf2536",
+      "proof": "Unpadded 2^(n−2) fixed-end fusion counts, exact normalized limit fractal dimension and count exponent; 32767 matrix controls."
     }
   ],
-  "next_index": 5319,
-  "next_id": "S264",
+  "next_index": 5320,
+  "next_id": "S265",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1743,6 +1751,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5324,
+  "raw_next_index": 5325,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

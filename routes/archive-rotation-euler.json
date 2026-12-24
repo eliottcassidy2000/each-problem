@@ -1991,9 +1991,13 @@
     {
       "session": "opus:2026-03-09:S53",
       "path": "tournament-tiling/archive-mar09-opus-s53-paley-card-regular-relative-ranks.md"
+    },
+    {
+      "session": "opus:2026-03-09:S54",
+      "path": "tournament-tiling/archive-mar09-opus-s54-high-rank-relative-seesaw.md"
     }
   ],
-  "next": "de30198be2b3ac17ceece4bfbeb184b717db6753",
+  "next": "12d9bf2b24295e7ddfcef15a0abcc64c92476de9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2014,7 +2018,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S54",
+  "next_session_id": "opus:2026-03-09:S55",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

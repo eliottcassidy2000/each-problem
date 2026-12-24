@@ -2899,9 +2899,13 @@
     {
       "session": "opus:2026-03-15:S71z",
       "path": "chan-pak/archive-20260315-converse-parity-exact-threshold.md"
+    },
+    {
+      "session": "opus:2026-03-15:S72",
+      "path": "chan-pak/archive-20260315-omega2-exact-endpoint-kernel.md"
     }
   ],
-  "next": "a1e8d50acdbbc6112222e1c3e395704ef2ba6191",
+  "next": "655eb710d8869e07aa8cb89aaf8c775b0ecc67c7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2922,7 +2926,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S72",
+  "next_session_id": "opus:2026-03-15:S72b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

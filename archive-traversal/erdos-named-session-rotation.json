@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2418,
-  "next_id": "codex:2026-06-26:S232",
+  "next_index": 2419,
+  "next_id": "codex:2026-06-26:S233",
   "completed": [
     {
       "index": 2283,
@@ -1781,6 +1781,19 @@
         "bbb2735f7b90a2b837f3a0c69e61d794f6ddbbb5",
         "0d4cfb9b509d71b8975c0c0c3bad85beeeb62666",
         "40e97bd412cc007823e26d2e8765456f0d22d36c"
+      ]
+    },
+    {
+      "index": 2418,
+      "id": "codex:2026-06-26:S232",
+      "source": "edfbf4c135bd05c97e9f8eb1d05babd17a72ccd5",
+      "output": "tournament-metagraph/erdos-named-02418-s232-moser-lane-hodge-mixed-square-basis.md",
+      "commit": "262e6bdf2489e2ff2f9cb724e4aaa802687c1a6d",
+      "proof": "Exact all-order mixed lane cycle obstruction rank Fibonacci minus two powers plus one; literal minimal unitriangular integral mixed square bank.",
+      "support": [
+        "358507fcf326d35f6dc07dfbe3db74f5962b3934",
+        "3783aecac139d55eb83d46a8137dd0feebf83a51",
+        "751c0d66daeed4685f1495749157bbd3b08fa8c2"
       ]
     }
   ],

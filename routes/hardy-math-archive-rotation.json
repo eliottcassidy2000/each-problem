@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5394,
+  "next_index": 5395,
   "completed": [
     {
       "index": 5227,
@@ -1011,6 +1011,12 @@
       "id": "S335",
       "commit": "c068eee006f1a2e7a3d67da7d5ae973b85071681",
       "path": "chan-pak/hardy-archive-S335-seven-strip-arbitrary-ternary-bulk.md"
+    },
+    {
+      "index": 5394,
+      "id": "S336",
+      "commit": "9c1f93ca2aa87e08bb3e5b8e2fe4079ec35a65c7",
+      "path": "chan-pak/hardy-archive-S336-three-core-order-tomography.md"
     }
   ],
   "initial_manifest": {

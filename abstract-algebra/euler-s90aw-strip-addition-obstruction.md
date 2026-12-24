@@ -1,0 +1,5 @@
+# S90aw: the complex disk does not inherit the real group law
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/6edfe87edb49c9a5693ada27a747f372fd63f0ef) asks how real arctanh linearization extends to the Poincaré disk. For the unbarred operation F(z,w)=(z+w)/(1+zw), the disk is not closed: z=w=i/2 gives F(z,w)=4i/3. The Cayley map sends the disk to the right half-plane, which is itself not closed under multiplication; the obstruction is the sum of the two arguments, not the real magnitudes. The arctanh image of the disk is the horizontal strip |Im u|<π/4, which is not closed under addition.
+
+There is an exact domain test: for z,w in the disk, F(z,w) is in the disk iff |Im(arctanh z + arctanh w)|<π/4. Their sum has imaginary part in (−π/2,π/2), so no hidden period can restore membership when it leaves the narrower strip. More generally a list of disk elements can be composed through legal intermediate disk values in a given order iff every prefix sum of their arctanh imaginary parts remains in (−π/4,π/4); real parts are unrestricted. This separates the real group, a legal complex partial product, and the global projective Möbius action.

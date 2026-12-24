@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 106,
+  "next_index": 107,
   "completed": [
     {
       "index": 5227,
@@ -1761,6 +1761,12 @@
       "id": "opus:2026-03-07:S35",
       "commit": "348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2",
       "path": "tournaments/hardy-position-character-all-degrees-multimark-law.md"
+    },
+    {
+      "index": 106,
+      "id": "opus:2026-03-07:S35c",
+      "commit": "e902bfc3184926dc8325cc3aa2a5adfc0c4ca75a",
+      "path": "tournaments/hardy-odd-cycle-walsh-component-rank.md"
     }
   ],
   "initial_manifest": {

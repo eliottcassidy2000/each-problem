@@ -1,0 +1,14 @@
+# March 7 opus S35c4: a two-color generating function for Walsh amplitudes
+
+[Historical S35c4](https://github.com/eliottcassidy2000/math/commit/2ec0342397eb05711cc155c4dfc81bbb75cce8e3) proves the Hamilton specialization. The [arbitrary-activity atom formula](archive-mar07-opus-s35c-activity-walsh-atom-formula.md) admits a compact coefficient table without enumerating any path permutations.
+
+Let r be the number of marked path blocks in an even linear forest, s the number of unmarked singletons, and k the number of marked edges. The original vertex count is n=r+s+k. Write C_(r,s)(y) for the sum over odd-cycle permutations of the r+s atoms, weighting each cycle by y except fixed unmarked atoms, which are weighted by 2. If u records marked atoms and v unmarked atoms, the labeled-cycle expansion gives
+
+    Σ_(r,s≥0) C_(r,s)(y) u^r v^s/(r!s!)
+      = exp((2−y)v) ((1+u+v)/(1−u−v))^(y/2).
+
+To see it, an ordinary odd cycle of j atoms contributes y(u+v)^j/j in the logarithm. On j=1 change the unmarked singleton contribution from yv to 2v. This proves the formula as a formal series, with rational coefficients that give integer labeled counts after multiplication by r!s!. It depends on r and s, not on the lengths of their contracted paths. The Walsh amplitude is C_(r,s)(y) times ε·2^(r−n), with ε the traversal sign from the historical convention. At y=2 the EGF immediately gives 2(r+s)! for r+s>0, and inserting into the signed forest amplitude gives H. Disjoint paths cause no contiguity obstruction: the forced adjacencies of each path contract independently to one slot, and concatenating the slots recovers exactly the words used by its Walsh monomial.
+
+This also gives a positive-activity conclusion that does not follow from the y=2 proof alone: for every real y>0, the exact Walsh support is the same even linear forests as for H, and the sign of each nonzero coefficient is ε. The identity permutation gives positive weight y^r2^s, and every other contribution is nonnegative. At y=0 every nonempty marked support vanishes, as expected because the packing polynomial becomes 1. Specializations with negative activity need not have the same support.
+
+An ordinary number-of-cycles read alone merges [different packing types with equal deficit](archive-mar07-kps-s29-integral-atom-profile-kernel.md). Here the marking resolves a different question: which physical supports can contribute at all. This connects [the all-degree marked position character](archive-mar07-opus-s35-marked-walsh-position-proof.md) and [the vertex-deletion support inversion](archive-mar07-opus-s34-vertex-deletion-packing-inversion.md). The peer's exact digit-pair variance also deletes whole classes of Walsh monomials before using magnitudes; the sign result here is specific to tournament cycle packing.

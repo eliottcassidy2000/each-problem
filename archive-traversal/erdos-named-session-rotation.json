@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2426,
-  "next_id": "codex:2026-06-26:S240",
+  "next_index": 2427,
+  "next_id": "codex:2026-06-26:S241",
   "completed": [
     {
       "index": 2283,
@@ -1885,6 +1885,19 @@
         "0dfcb895d2471f7321ff9936ddd8a2a278c0a36a",
         "d9bd0a5c4fcad67d7dea07c388fb2ab757fae1ad",
         "aba2b6c05a56f8efd0326207303137e3ae5b4423"
+      ]
+    },
+    {
+      "index": 2426,
+      "id": "codex:2026-06-26:S240",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02426-s240-actual-median-legal-subbank.md",
+      "commit": "3c8dd1d82af5e6fdc12b1e6511ca421c15bb71fe",
+      "proof": "Exact 14 legal seeds/43 bad triples, max full-closure legal bank11 and precisely three choices, all16383 subbanks via pair-support certificate.",
+      "support": [
+        "4859af25b7d44d6b0d7b5af0682b8160c2ef3324",
+        "1d9836c3c3325b9f109312fe51e5265a58b2d7d6",
+        "47e16273e60d8f14feb018887a09e096313d4784"
       ]
     }
   ],

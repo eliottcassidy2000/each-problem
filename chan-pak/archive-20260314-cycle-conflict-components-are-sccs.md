@@ -1,0 +1,9 @@
+# Odd-cycle conflict components recover the nonsingleton tournament SCCs
+
+Source: [S71g](https://github.com/eliottcassidy2000/math/commit/ce33a9651cd1d7386fd8bd9b0984bed65a32da54).
+
+Make a graph whose vertices are simple odd directed cycles, with edges for nonempty vertex intersection. For every connected component C of this conflict graph, its support U_C (union of vertex sets) induces a strong subtournament, because the constituent directed cycles can be added along intersections and the union of intersecting strong digraphs is strong. Supports of distinct components are disjoint. The remaining vertices are singleton blocks.
+
+An outside vertex z must have a uniform orientation to U_C. Otherwise take an out-neighbor x of z and an in-neighbor y of z in U_C; a directed path from x to y crosses from the first category to the second, producing a triangle through z and touching U_C. This triangle must already be in C, contradiction. It follows that all edges between any two blocks are uniform: apply the outside-vertex property on each side. The quotient has no directed triangle (one representative from each of its three blocks would join their supports or absorb singleton vertices). A triangle-free tournament is transitive. Thus the blocks are exactly the SCCs, even if the conflict graph was built just from triangles rather than all odd cycles.
+
+This implies there cannot be a K3 conflict component: it would give an SCC with precisely three odd cycles, but strong components have one at size three, two at size four, and at least four at size five or greater. Combined with the activity-2 identity, it gives an all-order H≠7 argument: any packing with two disjoint cycles already gives at least nine; otherwise H=1+2a_1 and H=7 would give the excluded K3. Distinguish this from the much stronger claim that 7 never divides an attainable count, which fails (the archive itself records H=189).

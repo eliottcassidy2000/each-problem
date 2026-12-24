@@ -583,4 +583,6 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 | 282 | 5311 | S269 | [Multiport color-size profile decoder](../hadwiger-nelson/nemenyi-s269-multiport-colour-profile-decoder.md) — 9e2c915d191326d1522e202489382334bc35c3a8 |
 | 283 | 5312 | S270 | [Marked spine Vandermonde Smith budget](../tournament-metagraph/nemenyi-s270-spine-vandermonde-smith.md) — d7ecff9b93bf5294259bfcf53841a993978440bf |
 
+Concurrent continuation (not a counted archive pass): [optimal degree-five integer occupancy moment bank](../lonely-runner/nemenyi-degree-five-optimal-bonferroni-bank.md) — 07df1a665e0cf7177822a2bd4f8a13b183d5ccb2.
+
 Current next index **5313 = S271**, completed **283/5432**.

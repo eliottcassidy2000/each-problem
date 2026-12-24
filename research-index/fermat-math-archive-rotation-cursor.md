@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **435/7425**. Next expanded **6371**, base 1669 census_free_gaps_and_collatz_flags_20261130. Wrap at 7424→0 until 5936.
+Completed **440/7425**. Next expanded **6376**, base 1674 closing_arc_order_two_portal_reset_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -462,3 +462,9 @@ Completed **435/7425**. Next expanded **6371**, base 1669 census_free_gaps_and_c
 | 6368 | 1666 | artin_zeckendorf_aliquot_level11_20261130 | [Exact adversarial distance of the ramified Hecke shift bank](https://github.com/eliottcassidy2000/each-problem/commit/9a07b3bd960aeccdfce524a606b7d04b6c378a82) |
 | 6369 | 1667 | binary_matrix_hamilton_inverse_36_20261130 | [One threshold solves the arbitrary forced-row completion cut](https://github.com/eliottcassidy2000/each-problem/commit/b84d0627f845e817ad55dc98f42597f16e92ac50) |
 | 6370 | 1668 | blue_gate_collatz_octant_20261130 | [Full signed orbit and multiplier census on composite gates](https://github.com/eliottcassidy2000/each-problem/commit/e017200317a307327b85471a8a01c433f1a2999c) |
+
+| 6371 | 1669 | census_free_gaps_and_collatz_flags_20261130 | [Exact leading root-of-unity coefficient of the matching flag](https://github.com/eliottcassidy2000/each-problem/commit/1bce11d73c691abd361cdf79f218335fcc67b44a) |
+| 6372 | 1670 | chanpak_construction_survey_20261130 | [Singleton padding arithmetic for a preserved unit half-gain](https://github.com/eliottcassidy2000/each-problem/commit/4f83e9590678888c9583684851f8a51c0d2cb60d) |
+| 6373 | 1671 | chanpak_petersen_star_aliquot_gap_20261130 | [Sharp closure excess from internal port triangles](https://github.com/eliottcassidy2000/each-problem/commit/abda0778e382cfbe2290c9d4e2d4a72106e367c2) |
+| 6374 | 1672 | chanpak_ten_boundary_flip_20261130 | [Nearest integral four-width profile for the perfect-number target](https://github.com/eliottcassidy2000/each-problem/commit/6b44fbac4836031ad57ca9ffd3a661ff2e18deb5) |
+| 6375 | 1673 | chanpak_twelve_return_arcs_20261130 | [Exact random-shore variance of the balanced return cofactor](https://github.com/eliottcassidy2000/each-problem/commit/eb0b6d94f8dc1f64e1ca8b52c96825d2608c450d) |

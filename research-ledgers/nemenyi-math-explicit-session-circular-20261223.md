@@ -542,4 +542,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 256 | 5285 | S249 | [Critical forest tilt](../tournament-metagraph/nemenyi-s249-critical-forest-tilt.md) — 1262b07e3ad624e3e5b16db4c9af7ada69354c37 |
 | 257 | 5286 | S250 | [Complete named five-vertex switching inverse](../tournament-metagraph/nemenyi-s250-complete-five-vertex-switch-inverse.md) — 3cb5ea8da7d1971b737c08897b5f4798a6dd91ad |
 
-Current next index **5287 = KPS Nov11 S23**, completed **257/5432**.
+| 258 | 5287 | KPS Nov11 S23 | [Odd-plane fifth-moment threshold](../tournament-metagraph/nemenyi-kps-nov11-s23-odd-plane-moment-threshold.md) — 5a01ca9d11ec811fe4933bb19cfe498c3fee44d8 |
+| 259 | 5288 | KPS Nov11 S24 | [Homogeneous Stein Mathieu radical](../jacobian-conjecture/nemenyi-kps-nov11-s24-weighted-stein-mathieu-sector.md) — dfab53ad87f931dd13fd5625493ef2a810f7e929 |
+
+Current next index **5289 = KPS Nov11 S25**, completed **259/5432**.

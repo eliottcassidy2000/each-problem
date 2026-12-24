@@ -2131,9 +2131,13 @@
     {
       "session": "opus:2026-03-12:S67",
       "path": "tournament-tiling/archive-mar12-opus-s67-walsh-degree-selection-thresholds.md"
+    },
+    {
+      "session": "opus:2026-03-12:S67b",
+      "path": "tournament-tiling/archive-mar12-opus-s67b-hyperplane-margin-certificate.md"
     }
   ],
-  "next": "53a2ae41afdbd705d6232117ec14f28be9f3e179",
+  "next": "f42617cfeebff39f59bc3d995f187786b3d8fd5a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2154,7 +2158,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S67b",
+  "next_session_id": "opus:2026-03-12:S67c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

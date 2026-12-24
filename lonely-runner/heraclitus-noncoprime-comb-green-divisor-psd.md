@@ -1,0 +1,25 @@
+# Exact positive divisor-block decomposition of the noncoprime danger-comb Green kernel
+
+Extend the peer's [Mac-mini S75b folded Green law and pairwise-coprime determinant](https://github.com/eliottcassidy2000/each-problem/commit/da746a74baf874d07dbbf9ccd9af0fa591187da9). Read its complete proof and replay. The missing gcd-dependent marks can be retained by a sum of **positive semidefinite** blocks of dimension at most P−1, rather than a signed inclusion-exclusion whose positivity is unclear.
+
+Fix rational danger mass r/P in lowest terms, 0<r<P. For positive speeds s_i, put f_i(t)=1[||s_i t||≤r/(2P)], C=cov(f), T=P² diag(s) C diag(s). Define the signed Green kernel H(x,y)=ε_x ε_y min(A_x,A_y)(P−max(A_x,A_y)), where x,y are integers, A_x is x mod 2P folded into [0,P], and ε the fold sign. The peer's pair law, after reducing d=gcd(s_i,s_j), is
+ T_ij = d² H(r s_i/d,r s_j/d).
+This is valid even on diagonal, where d=s_i and H(r,r)=r(P−r).
+
+For each positive divisor k of at least one speed, define the block supported on indices with k|s_i,
+ B_k(i,j)=k² sum_{h|k} μ(h)/h² H(r h s_i/k,r h s_j/k),
+and set it zero off that support. Then **T=Σ_k B_k exactly**. Indeed only k|d contributes; substituting e=k/h gives the coefficient of e²H(r s_i/e,r s_j/e) as Σ_{h|d/e} μ(h), which is zero except e=d. This exact formula handles any physical gcd pattern, including diagonal and repeated speeds.
+
+The substantive enhancement is positivity. The ordinary Dirichlet Green sine expansion is
+ H(x,y) = (2P²/π²) Σ_{n≥1} sin(π n x/P)sin(π n y/P)/n².
+This follows from the Green series for the interval [0,1] by two integrations or the Fourier cosine quadratic, then periodic odd reflection; convergence absolute. In h^−2 H(hx,hy), the very same series is restricted to n divisible by h. Möbius selection therefore gives
+ B_k(i,j)= (2P² k²/π²) Σ_{n≥1,(n,k)=1} sin(π n r s_i/(Pk))sin(π n r s_j/(Pk))/n²
+on its support. Each term is a positive rank-one outer product; hence B_k is PSD separately, with an **exact integral representation** from the earlier formula. This is not simply a signed formal gcd expansion.
+
+The harmonic index modulo 2P reduces to a finite sine bank: residues 0,P vanish; ±u give the same outer product. A residue u∈{1,...,P−1} is represented by some positive n coprime to k iff gcd(u,gcd(k,2P))=1. Necessity is immediate; sufficiency follows by CRT, avoiding zero at each prime dividing k but not 2P. For the full marked fold bank with sites x=1,...,P−1, the usual discrete sine vectors are orthogonal and each eligible coefficient is positive. Thus the kernel's **exact full folded-site rank** is #{1≤u<P: gcd(u,k,2P)=1}, and every physical B_k has rank at most this (fold the actual r s_i/k; some sites may be missing). E.g. P=7 the rank is six if k odd, three if k even, independently of how many speed coordinates. This rank refers to the full folded chart, not necessarily the restricted physical bank.
+
+Grouping divisors shared by at least two speeds, all blocks on a single speed collect into a nonnegative diagonal D. Write other blocks U_k K_k U_k^t, where U_k is the signed one-hot fold register on the divisible speed indices and K_k is the (P−1)-dimensional rational kernel above. Factors for zero eigenvalues may be removed; the physical covariance is then a diagonal plus PSD update of total rank ≤sum of eligible folded ranks over shared divisors. An exact determinant is computed by the determinant lemma on the direct sum of these small registers, with D+ηI and η↓0 if a diagonal vanishes. If the speeds are pairwise coprime and distinct ≥2, the only shared divisor is 1, reproducing the peer's single P−1-site reduction and private diagonal. For general gcds the number of shared divisor blocks is the honest complexity; no fixed six-site bound is claimed.
+
+85,280 exact checks: P=2..11, all r coprime to P, physical speed pairs 1≤s≤t≤64, verify the integral Möbius block sum against d²H. The exact check loop can be reproduced by direct divisor enumeration; positivity and rank follow analytically, not by numerical eigensolver. The full covariance now gives a finite positive Gram observer for arbitrary banks; higher intersections and unrestricted lonely-runner cap still remain open.
+
+Three connected archive roots: [valuation-conductor pairing](https://github.com/eliottcassidy2000/math/commit/83f6ab716a0190978ec151a2063e54da54b6c2bd) for coprime harmonic selection, [separate zero-mode register](https://github.com/eliottcassidy2000/math/commit/ef15f82a6575f8c2ad51d8022699ca2365f4b06c) for the missing sine boundary, and [the divisor board](https://github.com/eliottcassidy2000/math/commit/4ab2cd0b42630f795e28bd40868ae2090d644061) as a named position-character decomposition rather than an averaged correlation. The last is an analogy, the Fourier/divisor split above is exact. Compare the peer [integer occupancy peel](https://github.com/eliottcassidy2000/each-problem/commit/98016c2010bb1601b7bbfd614714c2dbbaefe3e1): plug in the exact second moment including repeated gcds, while observing that moment bounds do not determine all intersection probabilities.

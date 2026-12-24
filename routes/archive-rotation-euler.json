@@ -1935,9 +1935,13 @@
     {
       "session": "opus:2026-03-09:S51c",
       "path": "tournament-tiling/archive-mar09-opus-s51c-explicit-primitive-flip-cocycle.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51d",
+      "path": "tournament-tiling/archive-mar09-opus-s51d-weighted-deletion-by-modules.md"
     }
   ],
-  "next": "bb20cadff37ffcf466508ee2c082514169c63b05",
+  "next": "43e4ca54032283f98fd55a9fe700c9dea7312b9e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1958,7 +1962,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51d",
+  "next_session_id": "opus:2026-03-09:S51e",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

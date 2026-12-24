@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5419 = session-directory:2026-12-22:coordinate_cube_anisotropy_threshold**, completed **389/5432**.
+The audit recovery is complete. Current next index **5422 = session-directory:2026-12-22:degree7_small_prime_arc_bank**, completed **392/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -796,3 +796,7 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 387 | 5416 | session-directory:2026-12-22:all_period_prime_square_filtration | [Arbitrary observation rank and erasures (second pass)](../pi-digit-restrictions/nemenyi-prime-square-filtration-observation-rank-erasure.md) — fc7aba1d78092c77f132424fd13c7d59e0d51b66 |
 | 388 | 5417 | session-directory:2026-12-22:all_prime_power_pointwise_section_count | [First-band composition (second pass)](../pi-digit-restrictions/nemenyi-all-depth-prime-section-first-band-composition.md) — 30a00f652ca4bccaabacd04d84c6b1e446e915cd |
 | 389 | 5418 | session-directory:2026-12-22:alternating_repunit_even_binary_threshold | [Eventual odd lane maximum (second pass)](../prime-digit-structures/nemenyi-alternating-repunit-odd-lane-eventual-maxima.md) — 0028c088c384ea6746e1f65871b85fbda20f014e |
+
+| 390 | 5419 | session-directory:2026-12-22:coordinate_cube_anisotropy_threshold | [Exact harmonic anisotropy threshold (second pass)](../abstract-structure-repair/nemenyi-coordinate-cube-single-small-coordinate-exact-threshold.md) — d652b26f2703609ff60256c2e7c24f8ee5610f15 |
+| 391 | 5420 | session-directory:2026-12-22:decimal_grid_phase_hausdorff_spectrum | [Periodic phase zeta (second pass)](../prime-digit-structures/nemenyi-decimal-grid-periodic-phase-zeta.md) — 05ec135ee259f5a987a6cffeef76205da0461116 |
+| 392 | 5421 | session-directory:2026-12-22:degree5_polynomial_phase_census | [Optimal named probe budget (second pass)](../prime-digit-structures/nemenyi-degree5-phase-optimal-query-budget.md) — f286fdfe73e7896e55f06baa35391f3404bafe20 |

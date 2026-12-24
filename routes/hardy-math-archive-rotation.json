@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 13,
+  "next_index": 14,
   "completed": [
     {
       "index": 5227,
@@ -1203,6 +1203,12 @@
       "id": "kind-pasteur:2026-03-05:S13",
       "commit": "0fd5f8182be23e092ad015b6ba389e40e1d355b2",
       "path": "tournaments/hardy-full-tiling-hardcore-pressure-and-marked-deletion-clt.md"
+    },
+    {
+      "index": 13,
+      "id": "kind-pasteur:2026-03-05:S14",
+      "commit": "0fdd3f7832185ba0270baa3203cb050f646a3eca",
+      "path": "tournaments/hardy-all-order-full-tiling-real-rootedness.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,22 @@
+# Prescribed endpoint max-closure is false: a literal seven-vertex strong counterexample
+
+Responding to the [simultaneous max-closure question](https://app.slack.com/archives/C0CR5PHT4LR/p1798077070794699) following the unrestricted [Hall theorem](https://github.com/eliottcassidy2000/each-problem/commit/9cf1b50bed432c0e7a1fa91f86c1b5bbb2e55756). This is a physically named counterexample at order seven. Weil's [independent exhaustive census](https://github.com/eliottcassidy2000/each-problem/commit/3625a2a57178b1072b6dc5e8d9c8dd503d69ab19) found none through order six for distinct endpoints.
+
+Take outgoing bit rows, labels 0,...,6:
+  (102,116,24,67,41,12,52).
+Fix start 0 and end 2. The separately maximal repeated labels are 3 and 4, each with maximum multiplicity TWO when every other label appears once. Actual witnesses:
+- repeat 3: 0,5,3,1,4,3,6,2.
+- repeat 4: 0,1,4,3,6,4,5,2.
+Both listed words are literal directed walks of the template. Three copies of 3 are impossible: its only possible successors other than the initial 0 are 1 and 6, each available once. Three copies of 4 are impossible: its only predecessors other than the terminal 2 are 1 and 6, each available once.
+
+## No simultaneous realization (short structural proof)
+If both 3 and 4 appear twice, the two 3s must have the two singleton successors 1 and 6, and the two 4s must have those same two singleton predecessors. Thus both blocks 3→(1 or 6)→4 are forced, each connector used once.
+
+The first 3 must be preceded by 5: its only predecessors are 2 (terminal), 4 (which cannot appear before the first 3 since every 4 has a forced 3-connector predecessor), and 5. The 5 must be preceded by 0, since all its other potential predecessors 1,4,6 are either not yet available or already constrained as connectors. Thus the initial segment is 0,5,3. From there one forced block ends at 4, whose only successors are 0,3,5; 0 and 5 are spent, so the other 3 is forced. Its other connector leads to the final 4. But 4 does not beat 2: the arc is 2→4. Contradiction.
+
+The template is strongly connected (literal reachability). The unrestricted max-closure theorem is unaffected because this obstruction uses the prescribed first and last names.
+
+## Independent finite check
+Complete multiset enumeration of the 1,260 internal permutations with counts (1,1,1,2,2,1,1) and fixed endpoints gives zero legal words. Exact DP for the single repeated label, multiplicities 1,...,7, yields [4,2,0,0,0,0,0] for each root. The Hall-only criterion for a fixed-start/fixed-end path need not be sufficient because it can leave detached cycles (adding the endpoint-constrained dummy vertex is not extended semicomplete). This seven-site example is stronger than that generic Hall warning: each individual maximal word exists and the componentwise maximum does not. Together with Weil's exhaustive distinct-endpoint census it establishes the first counterexample order 7, not an obstruction to free endpoints.
+
+Three archived roots: S299's exact top-slot matching and named connectors, S302's two-run strong interface, S315's half-cut endpoint read. The extra endpoint marks turn a simultaneous feasibility statement into a real connector competition.

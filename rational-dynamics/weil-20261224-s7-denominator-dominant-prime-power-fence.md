@@ -1,0 +1,20 @@
+# October19 S7: effective one-prime-power height fence for rational quadratic periods ≥3
+Chronological index4827, [denominator-cycle packet](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/rational_quadratic_denominator_cycles_20261019/session7-rational-cycles/denominator_signature_theorem.md). We keep its cited universal period bound N=2^s+2 and primitive word / signed S-unit reduction. This is a new necessary balance inequality, not all-denominator exclusion.
+
+Let a rational exact n-cycle of x²+C/b² have n>=3, b divisible by4, s distinct denominator primes. Set h=b/2, scaled prime bases r_2=2^(v2(b)−1), r_p=p^vp(b) at odd primes. For ANY chosen base P=r_p, write H=h/P (product of other scaled bases, H>=1).
+    
+**Theorem:** P <= 8 H^(2N−2)+1. Thus fixing the other prime-power bases admits only finitely many values of the remaining prime power, with an explicit bound independent of C and of the varying prime's exponent. Applies to each base in turn.
+
+Proof. The source's local binary itinerary at the chosen bad prime has exact period n. Since n>=3 there exists an index where adjacent bits agree (else alternating, period2). Rotate the actual cycle to start there. Then its local three-edge signature is either (0,0,0), (0,1,k), or (0,k,1), 2<=k<=N−1, by source table (7). Let signed half-sums of consecutive numerator pairs be u=(a0+a1)/2, v=(a0+a2)/2, w=(a1+a2)/2. Write u=U, v=V P^beta, w=W P^gamma, with nonzero signed integers U,V,W of absolute values <=H^(N−1) and (beta,gamma)=(0,0),(1,k),(k,1). We use exact gluing u(v−w)=h(u−v), giving polynomial equation
+U V P^beta − U W P^gamma − H U P + H V P^(beta+1)=0.
+    
+If nonzero as a polynomial in P, all coefficients have absolute value <=4 H^(2N−2). Its leading integer coefficient has magnitude >=1, so Cauchy's elementary root bound gives P<=1+4H^(2N−2), enough. (Proof of bound: for |P|>1+M, leading term dominates geometric sum of others when M bounds their absolute coefficient ratio.)
+
+If polynomial identically zero, type (0,0) forces U=V=W, impossible for three distinct vertices. Type (k,1) has unique highest-degree (k+1) term HV, not identically zero. Type (1,k) only permits k=2: otherwise the P² term HV is unmatched. Then P^1 coefficient U(V−H)=0 gives V=H, P² gives U W=H². Thus v=h, w=W P², u=U constant. By reconstruction a0=u+h−w, a1=u+w−h, a2=h+w−u, and C=b a1−a0². Since a0+a2=b, the next numerator is
+a3=(a2²+C)/b=a1+(a2−a0)=3w−u−h.
+    
+If P>=8 H^N, then h=HP<=|w|/8, |u|<=H^(N−1)<=|w|/8, and |w|>=64. Hence |a3|>=11|w|/4, while |a0|,|a1|<=5|w|/4, b=2h<=|w|/4. Consequently sqrt(|C|)<=|a0|+sqrt(b|a1|)<= (5/4+sqrt(5)/4)|w|. The escape threshold b+sqrt(|C|)+1 <(11/4)|w| for |w|>=64. The source's escape guard then forces a3 away forever (a²+C over b strictly grows positive beyond threshold), contradicting periodicity. Therefore P<8H^N in the only identity branch that survived gluing. Since N>=2, this is dominated by 8 H^(2N−2)+1. QED. Choosing the repeated-bit rotation is essential: it avoids the reversed large-u identity branch without an unjustified time reversal of the map.
+
+Interpretation: The fixed-factorization enumeration was FPT in support count but did not constrain an unbounded new prime-power relative to existing ones. This elementary sparse-polynomial filter rules out a completely dominant denominator-base axis, including the formal identities that a naive root bound would miss. It is a very coarse height balance; if all bases grow together, it gives no contradiction. No claim that rational higher periods are impossible or that this extends the denominator1,000,000 census.
+
+Archive roots: Oct19 S7 primitive binary itinerary, S45 odd-support exact mark accounting, S43 first-carry characteristic-p derivative. Peer Germain's three-hit affine homogeneity correction and Fermat's two-contact quadratic-log barrier likewise separate an actual polynomial identity from isolated root coincidences. The denominator cycle still requires a literal periodic return; neither local word legality nor two-edge gluing alone suffices.

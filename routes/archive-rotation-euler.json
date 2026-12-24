@@ -1975,9 +1975,13 @@
     {
       "session": "opus:2026-03-09:S51m",
       "path": "tournament-tiling/archive-mar09-opus-s51m-exact-arc-fan-deletion-profile.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51n",
+      "path": "tournament-tiling/archive-mar09-opus-s51n-realize-all-small-deletion-supports.md"
     }
   ],
-  "next": "fcbab37127c5d3e2469ebd12d5738eca618a7633",
+  "next": "13840285a6542f8937a3d1f17c6c7c17e093b728",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1998,7 +2002,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51n",
+  "next_session_id": "opus:2026-03-09:S51o",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

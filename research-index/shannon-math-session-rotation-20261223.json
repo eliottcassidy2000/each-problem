@@ -1863,10 +1863,18 @@
       "output": "chan-pak/shannon-s282-receiver-fiber-rationality-and-logarithmic-core-bound.md",
       "commit": "b69378225b15ae181b2eab747877f9d4d18cdfa4",
       "proof": "Logarithmic fixed receiver compression, named prefix Q/H invoice, unique rooted suffix grammar and arithmetic pole <=1+Omega(gcd(H,h,V,e)); 33867 boards, 363 rooted classes, 338 fibre/order checks."
+    },
+    {
+      "index": 5338,
+      "raw_index": 5343,
+      "id": "S283",
+      "output": "tournament-metagraph/shannon-s283-core-fracture-gaussian-clock.md",
+      "commit": "bdc8f3adbde5d7623ac889753ca82e143e2b06cc",
+      "proof": "Bounded weighted-core fracture uniform LLN and finite-dimensional Gaussian clock; exact K kernel via isolation-coupling and overlap cumulants; 67728 literal flip boards."
     }
   ],
-  "next_index": 5338,
-  "next_id": "S283",
+  "next_index": 5339,
+  "next_id": "S284",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1895,6 +1903,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5343,
+  "raw_next_index": 5344,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

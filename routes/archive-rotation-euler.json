@@ -2903,9 +2903,13 @@
     {
       "session": "opus:2026-03-15:S72",
       "path": "chan-pak/archive-20260315-omega2-exact-endpoint-kernel.md"
+    },
+    {
+      "session": "opus:2026-03-15:S72b",
+      "path": "chan-pak/archive-20260315-h1-triangle-component-exact.md"
     }
   ],
-  "next": "655eb710d8869e07aa8cb89aaf8c775b0ecc67c7",
+  "next": "46d2d79a28fac879932927cd780f97c83ed832c2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2926,7 +2930,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S72b",
+  "next_session_id": "opus:2026-03-15:S72c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

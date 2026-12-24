@@ -764,4 +764,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 368 | 5222 | kind-pasteur:2026-11-05:S12 | [Effective nonfull signed classes](../chan-pak/nemenyi-kps-s12-nonfull-signed-classes-log-witness.md) — a961fe2c132dcca3921481bb7dfffcfd3098e4a1 |
 | 369 | 5223 | opus:2026-11-05:S80 | [Signed response reversal shell law](../chan-pak/nemenyi-opus-s80-signed-response-reversal-source-distribution.md) — be7582b6160af3246c5d8276e18cb2b3e7d0794d |
 
-Current next missing index **5224 = opus:2026-11-05:S81**, completed **369/5432**, with 2 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
+| 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
+
+The audit recovery is complete. Current next index **5401 = dated-erdos23_session_synthesis_20261130**, completed **371/5432**.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 10,
+  "next_index": 11,
   "completed": [
     {
       "index": 5227,
@@ -1185,6 +1185,12 @@
       "id": "kind-pasteur:2026-03-05:S10",
       "commit": "461ec89ea2e5f34a437e972b902e12ccf1bbdee5",
       "path": "tournaments/hardy-complement-transpose-endpoint-reciprocity.md"
+    },
+    {
+      "index": 10,
+      "id": "kind-pasteur:2026-03-05:S11",
+      "commit": "a4722b6b7204e582d3f8cbc6c7283086ee1ebeca",
+      "path": "tournaments/hardy-full-tiling-deletion-tribonacci.md"
     }
   ],
   "initial_manifest": {

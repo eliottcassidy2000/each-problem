@@ -1983,10 +1983,18 @@
       "output": "chan-pak/shannon-s291-paired-port-mod13-exact-noisy-read-budget.md",
       "commit": "c41939444674f0a2ba3403d67ab0c65337b807bb",
       "proof": "Minimum fixed modulus 13; noiseless fixed/adaptive 5/4, one error fixed/adaptive 8/6; exact difference-mask and minimax verification."
+    },
+    {
+      "index": 5353,
+      "raw_index": 5358,
+      "id": "S292",
+      "output": "chan-pak/shannon-s292-modular-fiber-port-distance.md",
+      "commit": "0c9bf3da2e0082e279be04d5c5f824a1c61d474b",
+      "proof": "Exact local/global port-block distances from modular atoms; random success factorization and designed coding budget; 16,928 checks."
     }
   ],
-  "next_index": 5353,
-  "next_id": "S292",
+  "next_index": 5354,
+  "next_id": "S293",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2015,6 +2023,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5358,
+  "raw_next_index": 5359,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

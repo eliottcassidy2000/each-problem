@@ -283,3 +283,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 119 · 3830 · Boxeph July16 S49 · [signed transport and coprime cancellation counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/c3be4afd265f9648d4c8a9c2b7de90828594eba0) · disjoint two-jump balanced coprime owner grids have correlation→−1, CS inflation~14e, exact cross-owner rematching transport bound. 10,000 exact controls; formal endpoint model not literal runner sections. Next S50.
+
+
+- Pass 120 · 3831 · Boxeph July16 S50 · [reflected J tariff and all-height span18 core fence](https://github.com/eliottcassidy2000/each-problem/commit/a57f3e172bce7b6b27ea3bbebe48a35b6d025949) · all 31,824 eight-point normalized cores with max≤18 clear J row9 for arbitrary w>max; 42,651 exact finite panels, max cap44 vs47. Scalar J jump does not determine insertion weight. Next S51.

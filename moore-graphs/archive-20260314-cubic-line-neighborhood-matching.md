@@ -1,0 +1,7 @@
+# Ten neighbors of a cubic-surface line form five pairs, not a Petersen graph
+
+Source: [S82](https://github.com/eliottcassidy2000/math/commit/ce6b03f3b80e1e2b7eb156059ca17f6231fd2e8f). In the standard six-point blowup description of a smooth cubic surface over an algebraically closed field, the lines have classes E_i, L_ij=H−E_i−E_j, and Q_i=2H−Σ_(j≠i)E_j. Use intersection matrix H²=1, E_i²=−1, mixed products zero.
+
+Fix E_1. The ten meeting lines are L_1j and Q_j for j=2,...,6. Among them no two L meet and no two Q meet. The mixed product L_1j·Q_k is 1 if j=k and 0 otherwise. Thus the induced intersection graph is a perfect matching, and the induced skewness graph is K10 minus that matching. Each paired couple plus E_1 is the three lines of a tritangent plane, since their sum is 3H−Σ E_i, the hyperplane class. The marked line gives a genuine five-pair register that the bare number ten does not show.
+
+There is nevertheless an exact Petersen operation on the same five labels: forget which shore each matched neighbor came from, take unordered *two*-subsets of the resulting five planes, and join disjoint subsets. This constructs KG(5,2), but takes new vertices from the two-subsets. It is not the original ten-line adjacency. The permutation group on labels acts differently on the two ten-sets: two copies of the five-point action versus the transitive two-subset action. This is a concrete example of equal cardinality with different symmetry and different transport, despite arising from the same center.

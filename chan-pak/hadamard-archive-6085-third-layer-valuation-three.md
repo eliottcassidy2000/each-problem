@@ -1,0 +1,56 @@
+# Crossing-chain third dyadic layer: an exact exceptional ray
+Source: [two-state partition, record 6085](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chan_pak_crossing_chain_two_state_partition_20261210/README.md).
+
+For k>=3, modulus 2^a, a>=6, denote the gain h-1 by G. Freeze a gap if its exponent is <a; all other gaps are long. A term B≠∅ has support X_B={x_i:i∈B} ∪ {y_i: exactly one of i,i+1 is in B}, exponent v=|internal edges|+|boundary edges|+sum of the support gaps, and odd multiplier 3^(sum of internal overlaps). Terms with any long support vanish modulo 2^a.
+
+**Theorem.** Among gain residues of valuation exactly 3 whose odd unit is 5 or 7 mod 8, precisely G=296 mod 2^a is attained with at most four frozen gaps. Its minimum frozen dimension is exactly four. In particular this is one sharp third-layer residue (dimension 2k−5); all other residues in those two classes require at least five frozen gaps, if attainable at all. This is a statement about physical crossing chains of fixed k, not ordinary Chan–Pak.
+
+Proof. A singleton terminal term is 2^(1+x_1+y_1), or its reflection. Every nonterminal singleton has valuation >=5 (two boundary edges and three positive gaps); every larger subset has valuation >=4, and in fact >=5 when connected. The only terms of valuation 3 are terminal singletons, so exactly one such term is necessary for v2(G)=3. Reflect so x_1=y_1=1, giving 8. At most two further gaps are frozen. We classify every possible additional surviving term by its support.
+
+* If the other two frozen gaps are x_k,y_(k-1), the right singleton and union of the two ends are the only extra terms. The gain is 8+2^b+2^(b+3) (b=1+x_k+y_(k-1)). Here b>=4, since b=3 gives valuation 4. The odd unit is 1+9*2^(b−3); it is 3 mod 8 if b=4, 5 if b=5, and 1 if b>=6. Exactly b=5 gives the residue 296.
+* If the other two are x_2,y_2, the interior singleton and left pair survive. Their sum is 4*2^(1+x_2+y_2)*(1+3)=2^(5+x_2+y_2), divisible by 128.
+* If k=3 and the other two are x_2,x_3, the right pair and full chain survive, with common internal factor 3^y_2. Their sum is 4*2^(1+x_2+x_3)*3^y_2*(1+3), also divisible by 128.
+* Otherwise only the first singleton survives.
+
+For completeness, the list is exhaustive because a nonempty connected run of r selected indices costs r support gaps plus one boundary per nonterminal end. A disconnected selection costs the sum over its runs. With x_1,y_1 already frozen, a run meeting 1 has room for at most the terminal pair unless a disjoint terminal singleton is used. A run not meeting 1 can share y_1 only when starting at 2, and then costs at most three support gaps. A run not sharing either pinned gap must be a terminal singleton. The only extra run with no boundary is the full chain at k=3. These cases give the list above, including the coincident possibilities for k=3. With fewer than four frozen gaps none of the additional terms can survive; therefore the minimum for 296 is four. Conversely take x_1=y_1=1, x_k+y_(k-1)=4, all other gaps long. The three-term expression gives the residue for every a>=6. QED.
+
+## Exact finite replay
+The following JS enumerates support masks and frozen lengths, including all 7 boards k=3..9. The finite check is supplementary to the all-depth proof; long phase samples need not exhaust all phases because the proof handles their divisibility.
+```js
+let checks=0;
+for(let k=3;k<=9;k++){
+  const N=2*k-1, terms=[];
+  for(let b=1;b<1<<k;b++){
+    let S=0,e=0,d=0,I=[];
+    for(let i=0;i<k;i++)if(b>>i&1)S|=1<<i;
+    for(let i=0;i<k-1;i++){
+      let l=b>>i&1,r=b>>(i+1)&1;
+      if(l!==r){S|=1<<(k+i);d++}
+      else if(l){e++;I.push(k+i)}
+    }
+    terms.push({S,c:e+d,I});
+  }
+  for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){
+    if([i,j].includes(0)||[i,j].includes(k))continue;
+    let F=1|1<<k|1<<i|1<<j;
+    let ts=terms.filter(t=>(t.S&F)===t.S);
+    for(let a=1;a<=7;a++)for(let b=1;b<=7;b++)
+    for(let phase=9;phase<=12;phase++){
+      let g=Array(N).fill(phase);g[0]=g[k]=1;g[i]=a;g[j]=b;
+      let sum=0;
+      for(let t of ts){
+        let v=t.c,p=1;
+        for(let z=0;z<N;z++)if(t.S>>z&1)v+=g[z];
+        for(let z of t.I)for(let u=0;u<g[z];u++)p=p*3%512;
+        sum=(sum+(v>=9?0:2**v*p))%512;
+      }
+      checks++;
+      if(sum%16===8&&[5,7].includes(sum/8%8)&&sum!==296)
+        throw Error("third layer");
+    }
+  }
+}
+console.log(checks); // 60368
+```
+## Translation
+The two terminal dominoes form a Boolean square, with products of independent gains rather than independent additive corrections. Its physical co-occurrence term 8·32=256 is decisive: discarding it would read 40 instead of 296. This is the same distinction as named collision versus marginal counts in the marked triangle-deck work, and the moving-seam residue-only packing announcement (which explicitly leaves the integer carry unresolved). The 1/8 wedge appears here as the first unit residue outside the subgroup generated by 3, determined by the actual support of an active term. A further test is whether the fifth frozen gap can supply the missing 7 mod 8 units uniformly, retaining the physical support rather than treating three overlap phases as independent.

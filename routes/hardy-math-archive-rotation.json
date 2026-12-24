@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 62,
+  "next_index": 63,
   "completed": [
     {
       "index": 5227,
@@ -1497,6 +1497,12 @@
       "id": "opus:2026-03-06:S3",
       "commit": "05e60288fa7485f8693c1f32c54ccc3e3a36fd71",
       "path": "tournaments/hardy-order-ten-gs-complement-transporter-census.md"
+    },
+    {
+      "index": 62,
+      "id": "opus:2026-03-06:S4",
+      "commit": "adb2517374eefd67fb92e6e47412ffe6cef43bd7",
+      "path": "tournaments/hardy-paley-triangle-translation-invariant-steiner-packing.md"
     }
   ],
   "initial_manifest": {

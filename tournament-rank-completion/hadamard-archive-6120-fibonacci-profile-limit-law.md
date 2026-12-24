@@ -8,7 +8,7 @@ Let phi=(1+sqrt(5))/2 and D=n-rank. Write the profile as a monomer-dimer tiling 
 ```
 F_Q(Q^(-m)) = sum_(d=0)^m pi_d prod_(i=0)^(d-1) (1-Q^(i-m)),  m>=0.
 ```
-In particular the limiting full-rank probability is F_Q(1), about 0.0777283, 0.2824591 and 0.5309081 for Q=2,3,5. At every Q the limiting expectation of Q^D (meaning the limit of the finite-n expectations) is 1+phi^2, independent of the field. The uniform-profile rank histogram therefore retains a genuine finite deficiency distribution, albeit a nonclassical one.
+In particular the limiting full-rank probability is F_Q(1), about 0.0777283, 0.2824591 and 0.5309081 for Q=2,3,5. At every Q the limiting expectation of Q^D is 1+phi^2, independent of the field. The uniform-profile rank histogram therefore retains a genuine finite deficiency distribution, albeit a nonclassical one.
 
 ## Proof
 The number of tilings is F_(n+1). Any specified initial tile word, occupying s sites, has probability F_(n-s+1)/F_(n+1), provided s<=n. This tends to phi^(-s), so the finite initial tiles converge to independent choices of a monomer with probability phi^-1 and a dimer with probability phi^-2. Consequently for each fixed j the run lengths m_1,...,m_j converge jointly to independent geometric variables on {1,2,...} with P(m=r)=phi^-2 (phi^-1)^(r-1). Their mean is phi^2.
@@ -23,6 +23,8 @@ The latter formula is the geometric series with ratio phi^-1(1-Q^-j X). Independ
 
 The coefficient of X on the left of the source identity is -E[(Q^D-1)/(Q-1)], on the right it is -sum_j E m_j Q^-j. Therefore
     E Q^D = 1+(Q-1)sum_j E m_j Q^-j → 1+phi^2.
+In fact the second coefficient gives uniform integrability: for D>=2, e_2(1,Q,...,Q^(D-1)) >= Q^(2D-3), whereas e_2 of the multiset of Q^-j values is at most (sum_j m_j Q^-j)^2/2. The geometric tail bound on each m_j bounds its second moment uniformly; weighted Cauchy-Schwarz bounds the expectation of that squared sum. Thus E Q^(2D) is uniformly bounded, and the displayed expectation also holds for the limiting law itself.
+
 This also bounds the upper tail of D uniformly by O(Q^-d), hence yields tightness. At X=Q^-m, the factors on the left vanish exactly for D>m; for D<=m each coefficient is positive (the empty product is one). The displayed triangular system recursively determines the limiting probability of each d, and tightness gives total mass one. This avoids assuming moment determinacy for an unbounded q-moment sequence.
 
 ## Numerical control

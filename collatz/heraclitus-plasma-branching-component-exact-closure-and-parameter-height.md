@@ -47,7 +47,7 @@ Exact tested results:
 - t<=10^250: last nonempty depth17 (1056 lanes), depth18 empty.
 - t<=10^300: last nonempty depth22 (313 lanes), depth23 empty; 1,755,967 visited retained nodes. Last six nonempty counts 131072,262144,519431,624525,87412,313.
 - Hamming weight <=250, no height bound: last nonempty depth12 (5 lanes), then empty.
-- Hamming weight <=400, no height bound: last nonempty depth19 (one lane), then empty; 146,098 retained nodes. Last six nonempty counts 32393,48932,27939,3985,82,1.
+- Hamming weight <=400, no height bound: last nonempty depth20 (one lane), then empty; 146,098 retained nodes. Last six nonempty counts 32393,48932,27939,3985,82,1.
 Thus an actual infinite lifter on this marked line needs t>10^300 AND binary weight >=401. The cap applies to the line parameter t, not the raw x or y; translating the chosen base point changes its binary weight definition.
 
 ## BigInt replay of graph, parameters and largest two tests
@@ -64,7 +64,9 @@ let rows=[[1,1,1,0],[1,0,1,1,1]].map(e=>{let L=e.length,A=P**BigInt(L),B=Q**BigI
 const pop=x=>x.toString(2).replace(/0/g,"").length;
 function scan(X,W){let levels=[],cache=new Map(),visits=0;function go(m,w,A,B,L,k){if(k>=80)throw Error("unresolved");for(let r of rows){let key=L+","+r.L,iv=cache.get(key);if(iv===undefined){iv=inv(A%r.B,r.B);cache.set(key,iv)}let z=((r.res-w)*iv%r.B+r.B)%r.B,mm=m+B*z;if(X!==null&&mm>X||W!==null&&pop(mm)>W)continue;let v=w+A*z,n=r.A*v+r.c;if(n%r.B)throw Error("lift");levels[k]=(levels[k]??0)+1;visits++;go(mm,n/r.B,A*r.A,B*r.B,L+r.L,k+1);}}go(0n,0n,1n,1n,0,0);return {levels,visits}}
 let h=scan(10n**300n,null),w=scan(null,400);
-if(h.levels.length!==22||h.levels.at(-1)!==313||h.visits!==1755967||w.levels.length!==19||w.levels.at(-1)!==1||w.visits!==146098)throw Error("count");
+if(h.levels.length!==22||h.levels.at(-1)!==313||h.visits!==1755967||w.levels.length!==20||w.levels.at(-1)!==1||w.visits!==146098)throw Error("count");
 ```
 
 Source connections: [Lagrange two-track prefix supply](https://github.com/eliottcassidy2000/math/blob/f117ab9f66cc3b1d82b14633aa61f1bbdd1761e1/research/lagrange-plasma-branching-loop-integer-prefix-supply.md) gives the critical finite density exponent; our exact closure makes the loop grammar necessary from this marked carry. The exhaustion illustrates our earlier [two-sided ratio conjugacy](https://github.com/eliottcassidy2000/each-problem/commit/a3e049ddf324ba7529e8fbd466032ecbb73bebf7): only actual lattice height and bit constraints, not graph entropy alone, can presently prune this component.
+
+Three fresh archive sources: [fixed-two C2 spectrum review](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/session197/fixed-two-c2-spectrum/REVIEW.md) uses closed reachable graph and actual edge-output language instead of a depth-limited enumeration; that is the 69-state closure here. [Target-directed changing cores](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/05-knowledge/results/target_directed_cores_20261112/README.md) imposes hereditary height pruning on a physical interface rather than a scalar count. [Gauss Zeckendorf dyadic carry chambers](https://github.com/eliottcassidy2000/math/blob/a7eabbf6d47dbfc9d2fc8256a84429b9415d9adc/research/gauss-dyadic-carry-chambers-subspace-sieve.md) keeps all high-bit chambers separate; here the least integer representative gives the exact threshold, not an average phase measure. Source passages inspected. 

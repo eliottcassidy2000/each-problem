@@ -1255,10 +1255,18 @@
       "output": "tournament-metagraph/shannon-s224-converse-fiber-asymptotics.md",
       "commit": "d45f4f8f4c579d325eb4e2f260fa33e26bb8b000",
       "proof": "Exact Dirichlet inverses recover strong ordinary/self-converse inventories; parity-specific self-converse degree and leading coefficient, ratio O(n^-ceil(w/2)) sharper nonsquare; exact H9 series via strong census n≤6."
+    },
+    {
+      "index": 5262,
+      "raw_index": 5267,
+      "id": "kind-pasteur:2026-11-08:S17",
+      "output": "chan-pak/shannon-kps-s17-all-mixed-apex-typical-fertility.md",
+      "commit": "1f74ceced0898adec45b8309f52c4a14a92551aa",
+      "proof": "Almost every parent has all 2^n−2 mixed apex children first creators; named endpoint/bridge Walsh forest coefficients, uniform hypercontractivity and Divoux-Wang max constant <3; 67,728 exact Fourier controls."
     }
   ],
-  "next_index": 5262,
-  "next_id": "kind-pasteur:2026-11-08:S17",
+  "next_index": 5263,
+  "next_id": "opus:2026-11-08:S86",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1287,6 +1295,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5267,
+  "raw_next_index": 5268,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

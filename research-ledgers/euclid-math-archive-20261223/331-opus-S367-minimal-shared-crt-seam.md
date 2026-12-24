@@ -17,7 +17,7 @@ For every u,r the rotated-grid count satisfies floor(e_i/7)<=N_i<=ceil(e_i/7), a
 ```
 (1/7) product_i floor(e_i/7)/e_i <= joint mass <= (1/7) product_i ceil(e_i/7)/e_i.
 ```
-If all e_i>=70 and m<=6 (up to seven combs), both estimates lie between (9/10)^6 and (11/10)^6 times the independent mass 7^(-m-1), so the entire ledger slot has constant-factor accuracy with no geometric fragmentation loss. In particular exact/floor <2 and upper/exact relative to independent scale <2; the ratio upper/lower can still exceed two. This controls high-order intersections in that private-denominator regime, not every speed tuple. Choosing the anchor changes the arithmetic seam and may improve the bounds.
+If all e_i>=70 and m<=6 (up to seven combs), both estimates lie between (9/10)^6 and (11/10)^6 times the independent mass 7^(-m-1), so the entire ledger slot has constant-factor accuracy with no geometric fragmentation loss. In particular independent mass/lower <2 and upper/independent mass <2; the ratio upper/lower, and hence the possible exact/lower ratio, can still exceed two. This controls high-order intersections in that private-denominator regime, not every speed tuple. Choosing the anchor changes the arithmetic seam and may improve the bounds.
 
 Example with a=3*101*103*107*109*113*127 and q_i=3 times the six named primes, b_i=a(q_i-1)/q_i: the q_i share 3 and Q=3, but the private denominators are the six primes. All the speeds are close to a, so this avoids the archive's huge separation requirement; lower/upper factor bounds above apply. The construction is allowed to have huge common scale; no claim about all thirteen-speed families.
 

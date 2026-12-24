@@ -319,3 +319,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 131 · 3842 · Codex July16 S21 · [prefix-dependent block gluing order and Pell reversal](https://github.com/eliottcassidy2000/each-problem/commit/b22c66aecb2eb4cd01d9b2a6dca958d88362cdd0) · exact adjacent affine-line swap law, subset DP, actual positive-certificate reversal (360,199) and infinite Pell branch; 40 all-six-order exact replays. Next Death-star S17.
+
+
+- Pass 132 · 3843 · Death-star July16 S17 · [missing-one Farey measure law](https://github.com/eliottcassidy2000/each-problem/commit/801442a8737d4670192ceb7aa76cf1018575ab13) · all N and all radius explicit Farey neighbor sum for {2,...,N}; old 1/13 small-core question resolved, phi(N+1)-2 isolated contacts at cutoff, maximum2/(N+2), 1020 exact checks. Next Death-star S18.

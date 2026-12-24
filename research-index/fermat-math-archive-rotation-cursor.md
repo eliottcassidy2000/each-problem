@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **308/7425**. Next expanded **6244**, base 1542 chanpak_dyadic_tribonacci_and_rooted_rewrite_20261128. Wrap at 7424→0 until 5936.
+Completed **310/7425**. Next expanded **6246**, base 1544 chanpak_joint_crt_and_dyadic_boundary_20261128. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -334,3 +334,5 @@ Completed **308/7425**. Next expanded **6244**, base 1542 chanpak_dyadic_tribona
 | 6241 | 1539 | chanpak_cube_root_wheel_20261128 | [Binary signed crossing wheel](https://github.com/eliottcassidy2000/each-problem/commit/5de73886657360e1c8fdd3b72731cf9861811ce7) |
 | 6242 | 1540 | chanpak_decimal_centered_cube_20261128 | [Unbounded centered cubic clocks](https://github.com/eliottcassidy2000/each-problem/commit/b2f65a071cc43249c799d24f5d0fd0e2704b91a0) |
 | 6243 | 1541 | chanpak_dyadic_gate_restart_costs_20261128 | [Exact transitive padding restart](https://github.com/eliottcassidy2000/each-problem/commit/5805b67a019025fcee32da78485c94ed6b10db0c) |
+| 6244 | 1542 | chanpak_dyadic_tribonacci_and_rooted_rewrite_20261128 | [Universal register rewrite](https://github.com/eliottcassidy2000/each-problem/commit/cf3efa257e53e143b714a816e70db3f02f5f588d) |
+| 6245 | 1543 | chanpak_jacobian_unit_hinges_20261128 | [Staircase contact certificate](https://github.com/eliottcassidy2000/each-problem/commit/6a2e667e2824d7cd9831d99b97b0a1ce48724e84) |

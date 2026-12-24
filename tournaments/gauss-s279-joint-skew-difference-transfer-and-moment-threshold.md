@@ -28,7 +28,7 @@ Its difference is exactly l h!/2^(h+1), because choosing the lone spin site leav
 
  E[X binom(Y,h)]_real - E[X binom(Y,h)]_comparison = b*l/2^(h+1).
 
-The central factor is unchanged. Lower mixed moments cancel, so in the expansion of the global moment only a single paired orbit carrying all h+1 factors can contribute. For b>0 the sharp first detecting total moment order is h+1, compared to l in either marginal. For b=0 the comparison is identical. The result represents literal parity conditioning, unlike the artificial Bernoulli law of S279's Burnside ground-moment relaxation.
+The central factor is unchanged. Lower mixed moments cancel, so in the expansion of the global moment only a single paired orbit carrying all h+1 factors can contribute. For b>0 the sharp first detecting total moment order is h+1, compared to l for the single-read binomial comparison. In the specific joint comparison above the Y marginal is unchanged, since the cyclic pair products are invariant under global spin negation; relative to its own binomial comparison its first parity signal is at l as in the peer's theorem. For b=0 the comparison is identical. The result represents literal parity conditioning, unlike the artificial Bernoulli law of S279's Burnside ground-moment relaxation.
 
 For l>=5 the covariance is exactly -1/4, independent of n and l: in the central word the equality-transition terms are uncorrelated with individual e bits; the final 1-e_k contributes -1/4. Each paired orbit contributes zero by the low-moment comparison. For l=3, 2d=-d, so X=Y and covariance=3b/4. The central Y word is a bijective binary transform of e (recover from the end), confirming each marginal. This negative covariance is a named boundary seam, not an independence conclusion.
 

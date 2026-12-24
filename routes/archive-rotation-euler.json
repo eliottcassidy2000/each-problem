@@ -2907,9 +2907,13 @@
     {
       "session": "opus:2026-03-15:S72b",
       "path": "chan-pak/archive-20260315-h1-triangle-component-exact.md"
+    },
+    {
+      "session": "opus:2026-03-15:S72c",
+      "path": "chan-pak/archive-20260315-transitive-triangle-h1-redundancy.md"
     }
   ],
-  "next": "46d2d79a28fac879932927cd780f97c83ed832c2",
+  "next": "61f68d4f81028974f3cbad88293ecb1f9195aab0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2930,7 +2934,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S72c",
+  "next_session_id": "opus:2026-03-15:S72d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

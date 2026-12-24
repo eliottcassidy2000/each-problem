@@ -10,7 +10,7 @@ Use shortcut T, theta=log2(3), gamma=1−theta/2. For any 0<s<gamma, say a suffi
     s_*=(gamma−(theta−1)c)/(1+c)
        = gamma[1+eps(theta−1)]/[theta+(1−eps)gamma].
 
-For every fixed s<s_* and sufficiently large L (uniform in j and starting class), restoring the prefix retains ALL strict inequalities. For every s_*<s<gamma, there exist arbitrarily large even L, actual positive integer suffixes with exactly L/2 odds and actual prefixes satisfying the same modulus restriction, for which restoring fails. Thus the elementary prefix-restoration threshold is genuinely sharp off the boundary. At eps=0 the limiting threshold is gamma/(theta+gamma), about 0.1156, above the source's 1/16; this does not extend all other strict-arrival analytic estimates to larger s.
+For every fixed s<s_* and sufficiently large L (uniform in j and starting class), restoring the prefix retains ALL strict inequalities. For every s_*<s<gamma, there exist arbitrarily large even L, actual positive integer suffixes with exactly L/2 odds and actual prefixes satisfying the same modulus restriction, for which restoring fails. Thus the elementary prefix-restoration threshold is genuinely sharp off the boundary. At eps=0 the limiting threshold is gamma/(theta+gamma), about 0.11577178, above the source's 1/16; this does not extend all other strict-arrival analytic estimates to larger s.
 
 Finite argument: suppose first failure at distance b>L. Let x_r be site at backward distance r, r=0..b, x_0=y. Prior sites r<b satisfy x_r>2^(sr)y. If the final newly included step is odd, x_b=(2x_(b−1)−1)/3>=x_(b−1)/3, so 1/(3x_b)<=1/y. In the product formula for y=3^h 2^(-b) x_b times the product (1+1/(3x_r)) over odd departures, the log2 correction is at most
 
@@ -27,7 +27,7 @@ Sharp genuine inverse construction: take even L, k=L/2, i=floor(cL), j=i, q=1. C
     x <= (2/3)^i z <= 2^(gamma L−(theta−1)i)y
        < 2^(s(L+i))y
 
-for large L when s>s_*. The restored first site fails its strict inequality. This constructs literal arithmetic paths, not a fictitious worst count profile.
+for large L when s>s_*. The restored first site fails its strict inequality. This constructs literal arithmetic paths, not a fictitious worst count profile. Exact BigInt replay with eps=1/2, s=9/50 (s_*=0.15882668...), L=32,64,128,256 and i=2,4,8,16: every suffix-height inequality holds (raise comparisons to the 50th power), each all-odd prefix is actual, and restoring fails in all four instances.
 
 ## 2. Square-root boundary: common good targets for the entire count window
 

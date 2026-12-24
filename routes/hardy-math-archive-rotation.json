@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 15,
+  "next_index": 16,
   "completed": [
     {
       "index": 5227,
@@ -1215,6 +1215,12 @@
       "id": "kind-pasteur:2026-03-05:S14b",
       "commit": "0950324570280085c0ebcbc427c3906d2babe5a3",
       "path": "tournaments/hardy-full-tiling-root-edge-and-bulk-law.md"
+    },
+    {
+      "index": 15,
+      "id": "kind-pasteur:2026-03-05:S15",
+      "commit": "4895766ea56839d121c6c39333906b995559d82f",
+      "path": "tournaments/hardy-full-tiling-ulc-and-edge-crossover.md"
     }
   ],
   "initial_manifest": {

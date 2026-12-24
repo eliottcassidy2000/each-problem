@@ -1783,9 +1783,13 @@
     {
       "session": "opus:2026-03-07:S43b",
       "path": "tournament-tiling/archive-mar07-opus-s43b-four-position-exact-decoder.md"
+    },
+    {
+      "session": "opus:2026-03-07:S44",
+      "path": "tournament-tiling/archive-mar07-opus-s44-exact-moment-moduli.md"
     }
   ],
-  "next": "7456dce7bd718c4695c5da3ced3a96829b2a343b",
+  "next": "734f84508b788f9e620f1999cd34c6928a87d513",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1806,7 +1810,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S44",
+  "next_session_id": "opus:2026-03-07:S45",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

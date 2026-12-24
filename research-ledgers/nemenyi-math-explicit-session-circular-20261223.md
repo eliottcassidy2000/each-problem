@@ -518,4 +518,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 244 | 5273 | opus:2026-11-10:S91 | [Singular-series correlation](../chan-pak/nemenyi-opus-20261110-s91-singular-series-correlation.md) — b19a5d9d6c278dc44d41456f7a068913b5fff402 |
 
-Current next index **5274 = S238**, completed **244/5432**.
+| 245 | 5274 | S238 | [Nonfree equivariant cycle carriers](../tournament-metagraph/nemenyi-s238-nonfree-equivariant-cycle-carriers.md) — f7ee7ab48f7b6e265ed0ccdbbaae7a95b01388e8 |
+
+Current next index **5275 = S239**, completed **245/5432**.

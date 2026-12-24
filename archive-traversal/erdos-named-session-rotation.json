@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2501,
-  "next_id": "mac-mini:2026-06-27:S69",
+  "next_index": 2502,
+  "next_id": "mac-mini:2026-06-27:S70",
   "completed": [
     {
       "index": 2283,
@@ -2861,6 +2861,19 @@
         "77d1d2871a2a2cf8d737c693f6dbdd8f45022e8e",
         "439b647a3e9f48058616b9e2d52db67d7492252c",
         "cd8c707456176a6d8be663815590d1f902c95682"
+      ]
+    },
+    {
+      "index": 2501,
+      "id": "mac-mini:2026-06-27:S69",
+      "source": "1d55434315151e3409c2cb5db98257d1efb8b3af",
+      "output": "lonely-runner/erdos-named-02501-mac-mini-s69-zero-radius-transfer.md",
+      "commit": "a78ad28dd2eabfa75375994a165dd190b12746da",
+      "proof": "Independent-tip polar derivative preserves disk R>=1; actual speed15 then20 drops rho1.781->1.518; 24 strict violations in 1035 pairs; A000568 factorial window cannot return",
+      "support": [
+        "ed56c065fd3ea07761e527ec264c7a9b902b81c0",
+        "a4fe488635399d5d15cacf7d98c8b327b937ad91",
+        "38e9b9bc868cb4c5501623651dbde222b26d6ddc"
       ]
     }
   ],

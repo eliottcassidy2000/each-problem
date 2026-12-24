@@ -1703,9 +1703,13 @@
     {
       "session": "opus:2026-03-07:S33",
       "path": "tournament-tiling/archive-mar07-opus-s33-two-mark-integral-decoder.md"
+    },
+    {
+      "session": "opus:2026-03-07:S34",
+      "path": "tournament-tiling/archive-mar07-opus-s34-vertex-deletion-packing-inversion.md"
     }
   ],
-  "next": "5df495d7c5d62b73d1af8147ab46c5303800c403",
+  "next": "4ab2cd0b42630f795e28bd40868ae2090d644061",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1726,7 +1730,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S34",
+  "next_session_id": "opus:2026-03-07:S35",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

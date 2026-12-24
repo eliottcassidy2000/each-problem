@@ -301,3 +301,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 125 · 3836 · Boxeph July16 S55 · [exact CRT fluctuation covariance](https://github.com/eliottcassidy2000/each-problem/commit/16ee1c454e6ab750d4ccdb9d0f6bfaca1af95209) · full phase and unit composite shared-gcd profiles, exact variance and independence across disjoint prime supports, unit twist covariance −1/625. 10,201 integer joint controls. Population bound, not all-w sign. Next S56.
+
+
+- Pass 126 · 3837 · Boxeph July16 S56 · [balanced reflected physical dipoles](https://github.com/eliottcassidy2000/each-problem/commit/1aae388d92ac58c93784851e5528b5332033be21) · literal four-wall section, both owner masses and mean cross zero but variance6256/151263, positive at88/168 units; exact reflected halfwall sign and covariance. 588 physical phase checks. Next S57.

@@ -1,0 +1,7 @@
+# When weighted Cayley comparisons really are one-dimensional
+
+Source: [S116d](https://github.com/eliottcassidy2000/math/commit/4fb1ee6f5fa53d7860fa9420729f0af121cd57ed). The numerical scalar comparison in the archive gives Q((b−a)/(b+a))=b/a. For a more general complete comparison board with antisymmetric entries x_ij∈(−1,1), set q_ij=Q(x_ij), so q_ji=1/q_ij. Positive vertex weights w_i with q_ij=w_j/w_i exist iff every triangle product is one. Necessity is cancellation. For sufficiency fix a root 0 and set w_i=q_0i; the equation on 0,i,j gives the desired ratio. The weights are unique up to common scale. On an incomplete connected board the analogous minimal tests are the fundamental cycle products for a spanning tree; tree edges reconstruct the weights before any tests are applied.
+
+On a complete board, write l_ij=atanh(x_ij) as a real skew matrix. The least-squares fit by differences f_j−f_i with Σf_i=0 is f_i=−Σ_j l_ij/n, by the normal equations. With r the residual, Σ_j r_ij=0. The exact squared cyclic defect then satisfies
+`Σ_(i<j<k)(l_ij+l_jk+l_ki)² = n Σ_(i<j) r_ij².`
+Expand and use zero row sums on r; the fitted gradient has zero triangle sums. Thus triangle holonomies measure precisely the component missed by the vertex scores. A tournament whose arcs are ordered purely by its scalar weights cannot contain a directed triangle, whereas allowing arbitrary edge weights permits nonzero triangle products and cyclic orientation. This distinguishes an algebraic model of comparisons from a physical prediction about bonds.

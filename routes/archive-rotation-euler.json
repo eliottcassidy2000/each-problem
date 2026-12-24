@@ -2379,9 +2379,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S104",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s104-third-order-variance.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S105",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s105-quartic-equal-energy.md"
     }
   ],
-  "next": "101a043a330314f9c8164c2c3f0bc373227a810e",
+  "next": "a1093ed532c82b97de8a9d315c1d549dd9fd58af",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2402,7 +2406,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S105",
+  "next_session_id": "kind-pasteur:2026-03-14:S105b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -3343,9 +3343,13 @@
     {
       "session": "opus:2026-03-16:S90aq",
       "path": "linear-recurrences/euler-s90aq-knacci-root-second-scale.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ar",
+      "path": "linear-recurrences/euler-s90ar-cyclic-run-poisson-window.md"
     }
   ],
-  "next": "ff85b0118db41f7b29de70404f95acbff03e8ce6",
+  "next": "f58c391c92f36e34bed91b6beb8af8756fea6840",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3366,7 +3370,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90ar",
+  "next_session_id": "opus:2026-03-16:S90as",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

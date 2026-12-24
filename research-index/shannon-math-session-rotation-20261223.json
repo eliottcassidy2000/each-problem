@@ -1719,10 +1719,18 @@
       "output": "chan-pak/shannon-s264-unpadded-fusion-cantor-separation.md",
       "commit": "743d893712b71ec6972eba57e19c393921cf2536",
       "proof": "Unpadded 2^(n−2) fixed-end fusion counts, exact normalized limit fractal dimension and count exponent; 32767 matrix controls."
+    },
+    {
+      "index": 5320,
+      "raw_index": 5325,
+      "id": "S265",
+      "output": "chan-pak/shannon-s265-rank-one-shadow-tree-resistance-factorization.md",
+      "commit": "3c87e626e3e28218f0941892c4abcbfe5f577996",
+      "proof": "Exact rank-one SCC shadow cofactor factorization and effective-resistance dipoles; 640 exact determinants and 16512 numerical controls."
     }
   ],
-  "next_index": 5320,
-  "next_id": "S265",
+  "next_index": 5321,
+  "next_id": "S266",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1751,6 +1759,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5325,
+  "raw_next_index": 5326,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

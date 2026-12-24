@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 3,
+  "next_index": 4,
   "completed": [
     {
       "index": 5227,
@@ -1143,6 +1143,12 @@
       "id": "kind-pasteur:2026-03-05:S3",
       "commit": "ebf89a1d0ad8f901896f721958040ce311dbe7c1",
       "path": "tournaments/hardy-typeii-exact-conditional-mean-and-root-variance.md"
+    },
+    {
+      "index": 3,
+      "id": "kind-pasteur:2026-03-05:S4",
+      "commit": "2a9929fa36a8dfe94d3786df2144f78251d6783b",
+      "path": "tournaments/hardy-adjacent-flip-square-positive-hamilton-defect.md"
     }
   ],
   "initial_manifest": {

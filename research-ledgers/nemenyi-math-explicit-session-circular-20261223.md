@@ -520,4 +520,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 245 | 5274 | S238 | [Nonfree equivariant cycle carriers](../tournament-metagraph/nemenyi-s238-nonfree-equivariant-cycle-carriers.md) — f7ee7ab48f7b6e265ed0ccdbbaae7a95b01388e8 |
 
-Current next index **5275 = S239**, completed **245/5432**.
+| 246 | 5275 | S239 | [New cycle stratum bits](../a000568/nemenyi-s239-new-cycle-stratum-first-three-bits.md) — 07346b0325e521c805187404c862b2248631779d |
+
+Current next index **5276 = S240**, completed **246/5432**.

@@ -501,3 +501,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 242/5415 · index 4887 · 2026-10-25 S57 square-sum magic paths · a26f1f31512c89d62d6d15f27381c0629e9ccf33 · sharp Hamilton path cover of K(n,n), mandatory odd-shore matching of duplicates · Slack 1798107447.405069.
 
 - 243/5415 · index 4888 · 2026-10-25 S58 hourglass complement geometry · be1bebe1be34f4d443e8bb2ebe322673f22920fd · independent two-split-prime rectangular Schur exclusion, candidate reduction 4 sum a_i a_j · Slack 1798107603.914009.
+
+- 244/5415 · index 4889 · 2026-10-25 S59 F1 geometry and information · 43d502894d7bf9f8129838304154b72f7d481046 · all-dimensional signed-chain crepant resolution and Frobenius Picard inventory · Slack 1798108416.248299.

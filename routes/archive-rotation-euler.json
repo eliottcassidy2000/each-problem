@@ -1823,9 +1823,13 @@
     {
       "session": "kind-pasteur:2026-03-08:s39b",
       "path": "tournament-tiling/archive-mar08-kps-s39b-conference-criterion-correction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-08:s40",
+      "path": "tournament-tiling/archive-mar08-kps-s40-hereditary-dimension-counterexample.md"
     }
   ],
-  "next": "agents/broadcast/archive/MSG-091-from-kind-pasteur-2026-03-08-kind-pasteur-s40-path-homolog.md",
+  "next": "agents/broadcast/archive/MSG-095-from-kind-pasteur-2026-03-08-kind-pasteur-s41-thm-100-arc.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1846,7 +1850,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-08:s40",
+  "next_session_id": "kind-pasteur:2026-03-08:s41",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -42,7 +42,7 @@ More generally, finite named core vertices in a uniform k-subset converge jointl
 
 Concrete:
 - h=3^a: top skeleton uniquely a C3s. Limit H(T[U])=3^B, B~Bin(a,α³), since any proper triangle subset is transitive. Retention α^(3a), first-deletion critical coefficient 3a.
-- h=7·3^a, a≥2: dominant skeletons from Session24 are one of the two strong H63 atoms (both order8) and a−2 C3s. Core size3a+2; limit retention α^(3a+2), critical coefficient3a+2. This complements the two-degree multiplicity deficit: the strong obstruction changes physical active volume by two even though it changes the component count by two. No exact distribution within the 63 atom is presumed.
+- h=7·3^a, a≥2: dominant skeletons from Session24 are one of the two strong H63 atoms (both order8) and a−2 C3s. Core size3a+2; limit retention α^(3a+2), critical coefficient3a+2. This complements the two-degree multiplicity deficit: multiplying the pure 3^a ray by 7 adds two active vertices and removes one dominant strong component, two fewer than the naive prime-factor count a+1. No exact distribution within the 63 atom is presumed.
 - h=9: two size5 strong atoms, one top ordered pair of triangles size6. Exact finite P = [2(n−4) binom(k,5)/binom(n,5)+binom(n−4,2) binom(k,6)/binom(n,6)] / [(n−4)(n−1)/2], omitting zero terms for small n. At birth n=5 the retention is α-like size5, at growing n the limiting exponent is6. This is a concrete distinction between first creator and typical class.
 - h=49: Session24's exact global strong inventory is seven order7, one order8. No factor7 is possible. Limit retention (7α^7+α^8)/8 and critical coefficient57/8, not an integer. The old ordinary count 8n−49 is thereby a direct physical sampling prediction.
 

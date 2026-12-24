@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2478,
-  "next_id": "kind-pasteur:2026-06-27:S256",
+  "next_index": 2479,
+  "next_id": "kps:2026-06-27:S31af",
   "completed": [
     {
       "index": 2283,
@@ -2561,6 +2561,19 @@
         "24cbc026ab57e176136ce8ba2ec81705e9400221",
         "02fa9cf7e594598b4c18a6e17ce1bd0c83e12985",
         "c0313d7bf59d5b96862943b23320400172464021"
+      ]
+    },
+    {
+      "index": 2478,
+      "id": "kind-pasteur:2026-06-27:S256",
+      "source": "954a533023aad3885ea8434302f75b98a891ae06",
+      "output": "lonely-runner/erdos-named-02478-kps-s256-minorant-resonance-mass-tradeoff.md",
+      "commit": "3363822499f4f3fc0e5b1b5b1e1246a7a23473ff",
+      "proof": "Sharp general q-grid minorant mean limit (q−2)/q if q harmonics suppressed; forced q-multiple Fourier mass, explicit band-budget box tails and uniform B1/h lower bound",
+      "support": [
+        "5178a569a8efa4790cea02e78d730f2098238523",
+        "236591c7f7d52bdf8aba833b267d3e69851f42c3",
+        "51dc7768c07a4abd245bbe89e22ec8921bd0c10e"
       ]
     }
   ],

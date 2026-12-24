@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 67,
+  "next_index": 68,
   "completed": [
     {
       "index": 5227,
@@ -1527,6 +1527,12 @@
       "id": "opus:2026-03-06:S8",
       "commit": "9e29e0cfab12d3337863ac8e6cb352cd3f0f591c",
       "path": "tournaments/hardy-order-eight-unrestricted-self-flip-kernel-corrected-census.md"
+    },
+    {
+      "index": 67,
+      "id": "opus:2026-03-06:S10",
+      "commit": "e609a3da264585009a8990de8786cbc29c52de67",
+      "path": "tournaments/hardy-redei-berge-hook-positivity-normalization-correction.md"
     }
   ],
   "initial_manifest": {

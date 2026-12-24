@@ -1,6 +1,6 @@
 # Stable joint arrival inversion strictly below the wrap boundary
 
-This extends Lagrange's exact [irrational-period identification](https://github.com/eliottcassidy2000/math/commit/b85d738d0133f9b9bb86f4e63c36e0a78e3f46ea) and [commensurable-clock lcm theorem](https://github.com/eliottcassidy2000/math/commit/5d27e248aac668fbe08302440c94d37c66b602a3), and the [one-clock profile-to-arc inverse](https://github.com/eliottcassidy2000/each-problem/commit/aba25723567795c8b8b4f1371e073d4fa75e4026). It prices the noisy wrapped observer, not the existence of visiting orbits. The source conditional_starts.tex lines 1–300 also confirms that a conditional date law uses the same phase measure, with positive weight f and independent geometric scale; the unweighted phase must not be confused with that biased law.
+Concurrent-work credit: Lagrange independently obtained precisely the rotation-gap estimate and general residue-matrix estimate in [his stability note](https://github.com/eliottcassidy2000/math/commit/75ec874c59c1a93b7f113b0ca21ec9babc3138e4), also proving the critical-width instability and atomless endpoint result. Our independently drafted overlapping proof is retained for the all-measures formulation strictly below threshold, the graph-tree raw bound, explicit numerical examples, and the new count-decoding result below. This extends Lagrange's exact [irrational-period identification](https://github.com/eliottcassidy2000/math/commit/b85d738d0133f9b9bb86f4e63c36e0a78e3f46ea) and [commensurable-clock lcm theorem](https://github.com/eliottcassidy2000/math/commit/5d27e248aac668fbe08302440c94d37c66b602a3), and the [one-clock profile-to-arc inverse](https://github.com/eliottcassidy2000/each-problem/commit/aba25723567795c8b8b4f1371e073d4fa75e4026). It prices the noisy wrapped observer, not the existence of visiting orbits. The source conditional_starts.tex lines 1–300 also confirms that a conditional date law uses the same phase measure, with positive weight f and independent geometric scale; the unweighted phase must not be confused with that biased law.
 
 ## Two irrational clocks: a finite constructive Lipschitz constant
 
@@ -38,3 +38,23 @@ For two periods mh,nh (gcd(m,n)=1), d=m+n−1; the residue matrix is the unorien
 - [Shannon's raw versus Smith read cost](https://github.com/eliottcassidy2000/each-problem/commit/070c07c43b351bdf833087c4b8e76086bd9aa3f6): full rank need not mean low raw noise. Here row-minor inverse and tree component sizes price literal residue reads. In the commensurate two-clock case no rational denominators remain.
 
 For three or more mutually irrational clock periods with L larger than every two-period sum, or mixed rational groups beyond any pair threshold, this simple gap transport has not yet provided a stability constant. Exact injectivity without a noise rate is Lagrange's theorem. No Collatz descent or basin density conclusion follows.
+
+## New: noisy date-block count decoding (conditional_starts complete EOF)
+
+Read pinned [conditional_starts.tex](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p04_backward_tree/conditional_starts.tex) L1–1392 (EOF). The source already proves finite phase-mixture uniqueness, least period, marked gap rationality, and count separation for blocks of a+b dates. Its own computed all-first-visit correction width is log₂(40/27), without needing the external <4/3 premise. The source's high-site bound for a target not reaching one gives width 0.165/ln2. These bounds are used as stated, not a fresh replay of its 124,744,620 descent tests or 500-layer potential.
+
+For coprime clock costs a,b let P=b+a(theta−1), omega=r−(theta−1)s with ar+bs=1 as in the source. For a block of W consecutive possible integer dates, define the exact separation
+     
+    λ_W = min(P, P * min_{1<=k<W} ||k omega/P||).
+     
+The empty minimum for W=1 is +infinity. Here ||.|| is distance to the nearest integer. This is the minimum positive difference between log heights w of distinct unrestricted integral count pairs whose clock-date difference is ≤W−1. Indeed the determinant-one basis (e,j)=(rN−bk,sN+ak) gives Δw=omega ΔN−P Δk. If ΔN=0, the minimal difference is P; otherwise take closest integral Δk, and sign symmetry gives the formula. Nonnegative counts cannot lower it; sufficiently large pairs can attain each unrestricted difference in some block, but actual first-visit histories need not.
+
+At known target y with correction log-width ell, every count pair has its actual x in the logarithmic band [log₂ y+w−ell, log₂ y+w]. If the entire unknown date is only specified within W consecutive dates, and measured log₂ x has absolute error ≤δ, then the count pair is uniquely determined whenever λ_W>ell+2δ. Moreover actual starts of different count pairs satisfy ratio >=2^(λ_W−ell) when λ_W>ell. This improves the fixed-date formula into a complete finite rotation/continued-fraction separation test under a date-window and measurement budget. It does not infer actual first visits or rule out same-count collisions.
+
+For shortcut clock P=theta=log₂3 and omega=1:
+- W=1, height separation factor 3.
+- W=2: 3/2; source global correction factor 40/27 gives ratio >81/80, as already known.
+- W=3: 4/3; for a target never reaching one, high-site factor <e^0.165 yields gap ratio > (4/3)e^(−0.165) ≈1.1305, and log-measurement budget δ < (log₂(4/3)−0.165/ln2)/2 ≈0.0885. The source's two-date separation therefore extends to three consecutive dates on every hypothetical non-reaching branch.
+- W=4: 9/8 (difference pair Δe=1, Δj=2); no certifiable positive gap using 0.165 alone. W=4 through 8 has the same λ, W=9 through 19 factor 256/243, W=20 factor 531441/524288. These are exact minimum log gaps by the finite nearest-integer comparison; not claims that actual paths realize them.
+     
+At W=3 the stronger external uniform <4/3 assertion by itself would give strict separation but no fixed positive gap for general targets. The source's internal 40/27 alone gives no third-date gap. The finite rotation formula thus keeps the actual strength of each premise separate.

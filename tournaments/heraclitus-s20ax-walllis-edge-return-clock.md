@@ -1,0 +1,18 @@
+# S20ax factorial web as an exact nested-tournament renewal clock
+
+Chronological pass 12, row 813. Read [S20ax calculation/output](https://github.com/eliottcassidy2000/math/commit/0e64888570b0421dcec5614925b5e88cc4bf46fc). The archived coefficient f(n)=C(2n−4,n−2)/4^(n−2) counts the marginal probability of a score-fiber-preserving flip. Correct beta normalization is B(k+1/2,1/2)/π, not division by B(k+1,1). The independent S20aw variance receipt measures simultaneous distinct edges, whereas this note measures successive orders for one pinned edge.
+
+Fix u→v and attach k new vertices independently, with fair independent arcs. Let S_k be the difference of their two outside outdegrees. New vertices give independent increments −1,0,+1 with probabilities 1/4,1/2,1/4. Reversing uv preserves the full sorted score multiset iff S_k=0: the two changed scores trade places exactly, no other scores change. Thus f_k=P(S_k=0)=C(2k,k)/4^k by Vandermonde; f_0=1 and F(z)=Σf_k z^k=(1−z)^−1/2.
+
+The successive positive return gaps are independent, with first-return generating function R(z)=1−1/F(z)=1−√(1−z), from decomposition at the first return. It gives
+P(T_first=k)=Cat(k−1)/(2·4^(k−1)) for k≥1, and P(T_first>k)=f_k. In contrast P(S_j=0 for every 1≤j≤k)=2^(−k), not Wallis thinning. So the archived one-size fiber rate is simultaneously the exact *first-return tail*; it is not uninterrupted survival.
+
+Let N_k count positive return dates up to k. For m=0,...,k,
+P(N_k=m)= [z^k]R(z)^m F(z)=2^(m−2k) C(2k−m,k).
+Indeed R=z/(2−R) and R'=F/2. Lagrange inversion (or direct binomial coefficient extraction) gives [z^k]R^m F = 2[t^(k−m)](2−t)^−(k+1). In particular E N_k=Σ_(j=1)^k f_j=(2k+1)f_k−1∼2√(k/π). Also last zero J_k satisfies P(J_k=j)=f_j f_(k−j), by the first-return tail and independent increments after j. This converges under j/k scaling to the arcsine law (interior Riemann sums from Stirling, endpoints by integrable k^−1/2 control).
+
+Exact replay: enumerate the four equally probable incidence pairs per new vertex for k=0..9 (349,525 words). Classify increments 0→−1,3→+1,1/2→0. Record number of zeros, first noninitial zero (or none), and last zero (including initial). Counts are respectively 2^m C(2k−m,k), 2 Cat(m−1)4^(k−m) and C(2m,m)C(2k−2m,k−m); no return count C(2k,k). All exact checks passed.
+
+Archive crosswalk: [S20ap Hamilton insertion](https://github.com/eliottcassidy2000/each-problem/commit/329ddf072162c8feab6a04a2facd0556126f7c95) conditions on named insertions; [S20ar band entropy](https://github.com/eliottcassidy2000/each-problem/commit/6c7173037e08a6f4bed99af1a2b32ccc67eeef6a) concerns multiple missing edge choices; [S20aw endpoint covariance](https://github.com/eliottcassidy2000/each-problem/commit/06503ac67166f16fe550fa878255f061a1319a2f) concerns a single size, not the clock. The [Plasma exact first-date profile](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/front_matter/introduction.tex#L361-L580) motivates distinguishing first hit, last hit and growing windows; no Collatz independence follows from the independent random tournament construction. Gauss's [whole-chord signed-score transport](https://github.com/eliottcassidy2000/each-problem/commit/1b45f229892a68ba8ac9e27143cea24ef7677a99) is a different walk: edge flip returns here are on a growing board with fixed pair, not a stationary metagraph.
+
+Scope: elementary exact probabilistic identity; not global metagraph connectivity, Chan–Pak, or Collatz.

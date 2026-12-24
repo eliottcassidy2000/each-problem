@@ -1,0 +1,12 @@
+# Two active fibers: first four triangle coefficients tie, fifth splits
+
+In the [two-active-triple construction](https://github.com/eliottcassidy2000/each-problem/commit/61a4803ef3c3f5077da7d6bdd2bdfa88039777f3), use the 15-vertex circulant with steps {3,8,9,10,11,13,14}. Compare cyclic modules {0,2} against {0,4}, all remaining triple modules transitive. The six-deck still matches by the same two-mark formal-join argument.
+
+After deleting the marks the residual bases each have 88 triangles and exactly 2,206,872 unordered disjoint pairs of external lifts. But their unordered disjoint triples of external lifts are 1,044,979,794 and 1,044,992,430. Count ordered named coarse choices (allow repetition of the same coarse triangle); at each site of multiplicity i there are (3)_i lifts, so multiply independently per site, sum and divide by 3!. The displayed code equivalently counts sorted choices with multiplicity 1,3,6 according to repetitions.
+
+In a fine triangle packing, zero active internal triangles contribute identically and one contributes identically by rotation. For exactly two internal triangles, all residual sites are in the corresponding deleted-base blowup. Thus fine packing coefficients agree through four and split by 12,636 at five. In the triangle-only term of the length-15 trace the coefficient difference (second minus first) is +189,540: for P(z)=Σ(-1)^j d_j z^j the coefficient in −log P changes by +Δd₅, then multiply by 15. This is not a claim about the full trace or about matching the entire seven-deck.
+
+```js
+function hunt(max){const pc=x=>{let c=0;for(;x;x&=x-1)c++;return c};for(let n=9;n<=max;n+=2){let m=(n-1)/2;for(let s=0;s<(1<<m);s++){let E=(i,j)=>{let d=(j-i+n)%n;return d<=m?(s>>(d-1))&1:1-((s>>(n-d-1))&1)},C=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++)if(E(i,j)===E(j,k)&&E(j,k)===E(k,i))C.push((1<<i)|(1<<j)|(1<<k));let groups=new Map(),D3=L=>{let out=0;for(let i=0;i<L.length;i++)for(let j=i;j<L.length;j++)for(let k=j;k<L.length;k++){let a=L[i],b=L[j],c=L[k],z=pc(a&b&c),u=pc((a&b)|(a&c)|(b&c))-z;let w=6**(u+z)*3**(9-2*u-3*z);out+=w*(i===k?1:i===j||j===k?3:6);}return out/6};for(let j=1;j<=m;j++){let L=C.filter(x=>!(x&(1|(1<<j)))),p=0;for(let i=0;i<L.length;i++)for(let k=i;k<L.length;k++){let r=pc(L[i]&L[k]);p+=3**(6-r)*2**r*(i===k?1:2);}let key=L.length+":"+p;let prev=groups.get(key);if(prev){let x=D3(prev.L),y=D3(L);if(x!==y)return {n,s,j0:prev.j,j1:j,tri:L.length,pair:p/2,x,y};}else groups.set(key,{j,L});}}}}
+console.log(hunt(15));
+```

@@ -658,4 +658,7 @@ S308 is not in the frozen named manifests. No session credit invented.
 | 328 | 5357 | S313 | [Pure-response bank census and normalized interval](../chan-pak/nemenyi-s313-pure-response-bank-census.md) — 884c84b069a8ccbe488e6c976380926e608d214c |
 | 329 | 5358 | S314 | [Cycle seam covariance and cyclic integral index](../tournament-metagraph/nemenyi-s314-cycle-seam-covariance-and-index.md) — dc6e45d0e4f2d3cc87e0eb3ac777bfa3715895f4 |
 
-Current next index **5359 = S315**, completed **329/5432**.
+| 330 | 5359 | S315 | [Paired SC rare centralizer asymptotics](../tournament-metagraph/nemenyi-s315-self-converse-cycle-index-asymptotics.md) — 1d79a990039660f0f492fbcce76a39581af441b3 |
+| 331 | 5360 | S316 | [Odd-only seam contraction and tagged collision](../tournament-metagraph/nemenyi-s316-odd-seam-contraction-and-tagged-cycle-law.md) — 86e2fcf7063811e9bb1aff4e41837cd54090aeba |
+
+Current next index **5361 = S317**, completed **331/5432**.

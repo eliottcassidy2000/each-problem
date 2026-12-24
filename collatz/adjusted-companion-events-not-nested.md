@@ -1,0 +1,14 @@
+# Adjusted Collatz companions are not nested
+
+2026-12-24. This answers the literal nesting question in [the growing-denominator transition](https://github.com/eliottcassidy2000/each-problem/commit/4968c0da3ab190ed35c8d3f71c6d6ced217afa14). It does not decide asymptotic nesting in a growing-dimension regime.
+
+Take the formal starting point r=-17/8, so the step in eligible odd counts is T=ord_8(3)=2. Read a shortcut word in chronological order, 0 for E and 1 for O. A length-h word with k ones has endpoint (3^k p+2^b C)/(2^(h+b)); C starts at zero and an odd bit at zero-indexed position t replaces C by 3C+2^t (an even bit leaves C unchanged). These words are evaluated as formal affine expressions at r, not as parities of r.
+
+At h=6 there are two explicit positive-measure reference cylinders with opposite strict event ordering.
+
+* Reference 000000, odd count 0: 011011 with four odds shares its endpoint -17/512 (its C is 170). There is no two-odd word at that endpoint. It would need C=17, and for odd positions a<b the constant is 3*2^a+2^b. Oddness forces a=0 and then 2^b=14, impossible. Thus the second adjusted companion succeeds and the first fails.
+* Reference 010000, odd count 1: 101001 with three odds shares its endpoint -35/512 (with C=53). A five-odd word sharing it would need C=512. The largest possible five-odd C in six letters is 2(3^5-2^5)=422: place the only even first, which shifts the powers of two in all five contributions up by one. Thus the first companion succeeds and the second fails.
+
+The additional word in each case is the actual companion parity word for every 2-adic input in the named reference cylinder. Indeed the formal equality shows (after multiplying back) that its required dyadic integrality holds for the companion associated to that input; the standard parity-vector bijection determines its word. Conversely success forces the associated formal affine coincidence. Both reference cylinders have Haar measure 1/64. A success by an earlier time would persist to six by applying the same next shortcut steps; so the example is also a nonnesting of the two first-hit-by-h events.
+
+An exact alternative to thinking in nested first-hit events is to group tapes by the actual affine endpoint. If the groups have multiplicities m_y, the total number of nonminimum tapes is sum_y(m_y-1). Summing all individual higher-count success indicators over the reference tapes instead gives sum_y binom(m_y,2), since each unordered pair of tapes in a group has exactly one orientation of increasing odd count. Each odd count gives at most one tape per endpoint. Thus the missing joint correction is sum_y binom(m_y-1,2), rather than an order relation between the individual success events. None of these finite identities proves a limiting joint law or Collatz convergence.

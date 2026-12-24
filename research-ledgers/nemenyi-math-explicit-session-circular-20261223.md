@@ -661,4 +661,9 @@ S308 is not in the frozen named manifests. No session credit invented.
 | 330 | 5359 | S315 | [Paired SC rare centralizer asymptotics](../tournament-metagraph/nemenyi-s315-self-converse-cycle-index-asymptotics.md) — 1d79a990039660f0f492fbcce76a39581af441b3 |
 | 331 | 5360 | S316 | [Odd-only seam contraction and tagged collision](../tournament-metagraph/nemenyi-s316-odd-seam-contraction-and-tagged-cycle-law.md) — 86e2fcf7063811e9bb1aff4e41837cd54090aeba |
 
-Current next index **5361 = S317**, completed **331/5432**.
+| 332 | 5361 | S317 | [Sharp coalescent padding and eleven-adic decoder](../chan-pak/nemenyi-s317-sharp-coalescent-menu-padding-and-adic-decoder.md) — 4cb5c12630c4a6bd1a88fd620853638a7455ce13 |
+| 333 | 5362 | S318 | [Cyclic voltage lift order obstruction](../tournament-metagraph/nemenyi-s318-cyclic-voltage-lift-order-obstruction.md) — f8b8d57bfba641ca08ace7febf4fa716ea84f1cb |
+
+Concurrent additional result (not archive traversal credit): [Strong ten-vertex integral deletion counterexample](../path-homology/nemenyi-strong-ten-vertex-return-arc-deletion-witness.md) — f3f87320b4a35e3c33a28bba4d7f57ddb410c54c.
+
+Current next index **5363 = S319**, completed **333/5432**.

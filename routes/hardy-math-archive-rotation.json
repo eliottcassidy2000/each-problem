@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5379,
+  "next_index": 5380,
   "completed": [
     {
       "index": 5227,
@@ -921,6 +921,12 @@
       "id": "S320",
       "commit": "21204c250ab86d4e6933094f682b87436342b8a1",
       "path": "tournaments/hardy-archive-S320-wedge-error-correction.md"
+    },
+    {
+      "index": 5379,
+      "id": "S321",
+      "commit": "ab7f43379dc209bc8129970e52256c01807fa360",
+      "path": "tournaments/hardy-archive-S321-fano-and-circulant-triple-deck.md"
     }
   ],
   "initial_manifest": {

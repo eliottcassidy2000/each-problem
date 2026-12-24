@@ -1,0 +1,34 @@
+# Erdős 151 three/four private seam: single-edge repair and external triangle-lock tariff
+
+Dec 24 2026. Extend Parmenides's [unique menu obstruction](https://github.com/eliottcassidy2000/each-problem/blob/71df191a68946c26b24fa2ecdb19bce984e6346b/erdos-151/three-four-private-unique-menu-obstruction.md) and our [eight-site pair peel](https://github.com/eliottcassidy2000/each-problem/commit/2f92442389036ecb751a302d3867bbe6b19a08cb). The one incompatible nonempty-menu orbit is F={2,3,12,14}, G={6,10}, with four named common sites W. Parmenides proved any new G mask repairs; here determine actual old-edge repairs and necessary outside obstruction. K4-free literal selector, not a full conjecture proof.
+
+## Complete one-flip certificate
+
+Using the same private graph isomorphism reduction and ordered contact-column normalization, keep a record of **every literal old coloring** yielding the projected menu on the incompatible orbit, not just one representative per menu. For each old edge flip its red bit and recompute the menu. Test compatibility with the unique partner (up to simultaneous W relabeling) from the orbit.
+
+Results: on the three-private F shore exactly twelve normalized literal old-color patterns, all P3, each 8 old edges. Every one of the 8 edges is pivotal: flipping it admits a compatible pair with G. Four red and four blue. On the four-private G shore exactly 36 normalized literal old-color patterns, 24 with private matching and 12 with P4. In matching case all 10 edges pivotal, five red/five blue. In P4 case ten or eleven of the 11 old edges pivotal: eight rows have ten (five red/five blue), two five blue/six red, two six blue/five red. The only nonpivotal edge in the eight rows is one internal private edge, never a W contact. Thus the pair obstruction has at least **18 distinct actual single-edge repairs** (9 red→blue,9 blue→red) and at most19; every boundary contact edge can repair it. A new G mask may *replace* old options, not simply add to the original menu, but every counted replacement gives a compatible pair.
+
+Reproducible exact extension of our previous bank code: build map pairs from all 24 permutations of F/G's explicit representative; the 12 unique F menus each have unique matching G and vice versa. Instead of deduplicating by menu, for each literal row bank[R] in that map, count old edge indices k whose flipped mask R XOR (1<<k) has menu compatible with the mapped partner. Partition count by R bit k and private graph. The complete canonical patterns are as follows (p graph bitmask pm in lexicographic private pairs; ascending W column bitmasks; R in lexicographic private-pair edges followed by W→private edges in row-major order):
+```
+p3: pm3 columns [1,1,6,6], R=86,90,101,102,105,106,149,150,153,154,165,169
+p4 matching: pm12
+[3,3,5,10]:397,433,590,626
+[3,5,5,12]:313,457,566,710
+[3,5,10,12]:109,158,313,457,566,710,865,914
+[3,10,10,12]:313,457,566,710
+[5,10,12,12]:217,230,793,806
+p4 path: pm13
+[5,10,12,12]:430,434,435,460,461,465,1582,1586,1587,1612,1613,1617
+```
+Eight path rows R=434,435,460,461,1586,1587,1612,1613 have the sole nonpivotal internal edge (4,5). All counts came from exact 9,008/93,120-pattern normalized banks, then literal one-bit perturbations. W permutation yields the arbitrary named versions.
+
+## External locks, not just existence of a repair mask
+
+Suppose old red edges form a triangle-free selector of G−{u,v}. A pivotal old edge may be recolored if it is not minority color in any triangle of G−{u,v}: red→blue cannot create a red triangle or leave any outside triangle unhit; blue→red hits more triangles and cannot create an all-red triangle unless it was the unique blue edge. An edge which becomes bare when u,v are deleted may safely change red→blue in this coupled operation, because that edge is not maximal in original G (it belongs to a triangle through one of u,v), and the new spokes cover all those triangles. Other old maximal cliques unaffected. So if no single-edge repair extends the full original graph, EVERY one of the ≥18 pivotal edges must be uniquely minority in some surviving triangle. A triangle has only one minority edge and thus cannot lock two repairs. This gives at least 18 distinct surviving witness triangles (at least9 with sole red, at least9 with sole blue). That is a necessary physical lock budget, not merely the number of incompatible menus.
+
+There is a sharper constraint at each named W site. Let A_w,B_w be its private neighbors on the F,G shores, with old contact colors recorded as sorted bit strings. Exact enumeration of the 12×36 canonical patterns and compatible relabelings of the W roles gives only:
+    two fixed sites: (1,11) and (0,00);
+    two split sites: (01,01).
+The displayed F/G menus identify which fixed bit is off/on; all three contacts at a fixed site have one common color. At such a site, no lock triangle for any contact can use another contact as its third vertex (same-colored spokes would make the connecting edge the minority). At a split site there are four contacts, two per shore, with one red and one blue on each. Only two cross-shore opposite-color contact pairs can lock a contact edge inside the collar. Same-shore old graph has no triangles; W contains no edges. Thus at least three external lock triangles for each fixed site and at least two for each split site are required, **ten distinct lock triangles using third vertices outside the entire u,v,W,P_u,P_v collar**, and at least one external triangle-support neighbor at every w∈W. The ten triangles are distinct because each locks a different W-contact edge; any such outside third vertex need not be globally distinct across triangles. The private internal edges add further locks but not necessarily external vertices. A concrete next target: classify the four W links under this compulsory external-neighbor/triangle tariff and s≤4 pair-price constraints. No claim yet that these outside locks are impossible.
+
+Archive: [frozen cactus link rule](https://github.com/eliottcassidy2000/math/blob/625beb6e2bf2c4444370bc201484494093978de0/research/erdos151-frozen-apex-cactus-links.md) prices incompatible frozen local constraints; [Session56 weighted score fibers](https://github.com/eliottcassidy2000/math/blob/37efc0436f900e0cd65a18e0c191e5a46b4da527/05-knowledge/results/session56_rmq_lca_connections_20261025/score-forest-counts/COROLLARIES.md) distinguishes actual edge moves from quotient size; [Petersen crown precedent](https://github.com/eliottcassidy2000/each-problem/commit/af6e0613f60eb65d3e797facbb13430de449f284) shows how an adjacent-pair budget can force one actual center per triple. Parmenides's named one-mask repair becomes a concrete set of 18/19 color flips and external locks. No full #151 proof.

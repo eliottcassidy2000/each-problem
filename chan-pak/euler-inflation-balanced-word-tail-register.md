@@ -1,0 +1,17 @@
+# An exact balanced-word register for the inflated Hamilton polynomial
+
+For the [regular cospectral inflations](https://github.com/eliottcassidy2000/each-problem/commit/2ff4d2eec1b111475a4c071e7b262d6456a12e3a), spectrum splits the linear matrix into founder and fiber modes. The exact polynomial splits differently, along the monochromatic runs of a balanced word. This gives a finite-dimensional founder transfer with a separate fiber run register, not a global tail bound.
+
+Write n=9m and use identical fibers with skew matrix R. Let W run over all words of length n on nine letters with each letter occurring m times. For letter i let its run lengths, in physical word order, be λ_i=(ℓ₁,…,ℓ_s), with sum m. Define
+`Q_R(λ;t)=(1/m!) Σ_π ∏_{j not a run boundary of λ}(1+t R_{π_j,π_{j+1}})`.
+This is the normalized joint ordered path-cover weight of the fiber. Then exactly
+`F_{S[R]}(t) = average_W [ ∏_{q:W_q≠W_(q+1)}(1+t S_{W_q,W_(q+1)}) · ∏_i Q_R(λ_i(W);t) ]`.
+Indeed a uniformly random labelled permutation is a uniformly random balanced word followed by independent uniform permutations of the labels within each fiber. Every edge is counted in exactly one factor.
+
+Two simplifications hold in every regular fiber. First Q_R depends only on the multiset of run lengths, because permuting the ordered run slots just permutes the summation over assignments. Second, if every nontrivial run has length two, Q_R=1 identically: reversing any one two-site run is an independent involution and averages its weight to one. If there is one length-three run and all other lengths are at most two, Q_R=1+t²/(m−2), for m≥3. The linear terms vanish by reversal, and the quadratic wedge average is Σ_(a,b,c distinct) R_ab R_bc/(m)_3 = m(m−1)/(m)_3 by regularity. Thus explicit fiber dependence begins only on richer run patterns; it cannot be read by just counting visits to a fiber.
+
+For contrast, if the fibers are independently uniform *unconditioned* random tournaments, their expected Q_R is identically one, for all run profiles: each sign in any product appears on a different unordered physical edge. In that relaxed model set B_ij=1+t S_ij (including B_ii=1) and Z=diag(z_1,…,z_9). Its expected polynomial is exactly the coefficient of z_1^m···z_9^m in
+`1ᵀ Z (I−BZ)⁻¹ 1`
+divided by the number of balanced words. This is a nine-state coefficient problem, not a determinant depending on the eigenvalues of B alone, since the nine coefficient marks do not commute with the eigenbasis. Conditioning the fibers to be regular changes Q_R and is not justified by the unconditioned identity. Neither identity yet bounds the actual degrees above δn in the [linear-window proof](https://github.com/eliottcassidy2000/each-problem/commit/d774485499f29cda007166bdd08159c74b0cfb0a).
+
+Archive parallels: [Moon carry fibers](https://github.com/eliottcassidy2000/each-problem/commit/6ec8b2c754df20698fc4efadbc16559a1482383a), [literal exclusion tape](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session221_computation_to_construction_20261107/physical/PROOF.md), and [rank-one cap profiles](https://github.com/eliottcassidy2000/each-problem/commit/52bc4fdbc5ec2dc0266f362a34c1027bb06aa09d) keep individual runs when a coarser count loses them.

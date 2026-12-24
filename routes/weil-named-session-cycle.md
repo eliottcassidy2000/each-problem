@@ -609,3 +609,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 296/5415 · index 4941 · 2026-10-29 main S95 (pinned 7aa86d85) · 167967ffe99b27602340e7288f60ee503ecadb98 · exact minimum max(1,r) iid clock bank for full divisor-state reconstruction (r repeated primes), 2U+prime atoms, cotangent lower bound and Frobenius pairing, 10 exact rank controls. Slack 1798151154.631859.
 
 - 297/5415 · index 4942 · 2026-10-29 main S96 (pinned 7aa86d85) · 62a2027f5094aa59c7fe83893a189707808b1db4 · exact marked-port Smith law for quotient substitutions, harmless nonzero deep port at six sites (C9², port order3), 1800 kernel controls. Slack 1798153316.470389.
+
+- 298/5415 · index 4943 · 2026-10-29 main S97 (pinned 7aa86d85) · adb9c05dc5a50dc94a6e63244f73e372d382d2ad · no least Collatz counterexample in five-chart expanding Cantor via 1^k3 vs 1^(k−1)21 coalescent shortening; 24996 checks, not emptiness. Slack 1798153513.895679.

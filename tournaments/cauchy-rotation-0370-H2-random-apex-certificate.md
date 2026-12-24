@@ -1,0 +1,21 @@
+# Rotation 370 — integral H2 vanishing from a nine-site cone basis
+
+Source [Kind-pasteur S40](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-091-from-kind-pasteur-2026-03-08-kind-pasteur-s40-path-homolog.md). The archive conjectures β2=0 for all tournaments. This does not settle that conjecture, but establishes a new deterministic local criterion and a robust high-probability theorem for random tournaments, integrally.
+
+**Nine-site criterion:** Suppose every subset of at most nine vertices has an outside vertex whose incident arcs to that subset all point in or all point out. Then H1=H2=0 over Z, in both distinct-vertex and regular GLMY path-complex conventions. In fact the following explicit chain homotopy fills every 1- and 2-cycle.
+
+An apex on the support of an allowable p-chain z with ∂z=0 allows a cone: prepend it if outgoing, append with appropriate alternating sign if incoming. The cone has allowable paths and allowable boundary, because the interior forbidden terms are exactly the original boundary relations coned; its boundary equals z. The outside apex avoids introducing repeated vertices.
+
+Fix a base vertex b. On 0-chains choose h0(v) as the signed single edge from b to v in the complete underlying graph (h0(b)=0). Then ∂h0(v)=v−b. On each oriented edge e, R_e=e−h0∂e is a 1-cycle supported on its two endpoints and b. Choose a cone apex for R_e and define h1(e) as its cone; if R_e=0 use zero. Thus ∂h1=e−h0∂ with support contained in the two endpoints, b, and at most one named apex.
+
+The integral Ω2 basis in a tournament consists of:
+- each allowed 2-path whose shortcut is allowed;
+- for each forbidden ordered shortcut, differences of 2-paths with those endpoints against one fixed representative.
+There are no digons, so all 2-paths have distinct vertices in either convention. The forbidden-row constraint in each fiber is one signed sum equal to zero, hence the basis is integral and works over every field. Every basis element g has at most four named vertices and ∂g has at most four nonzero directed edge terms. Now R_g=g−h1∂g is a 2-cycle by the chain identity; its support lies in the at most four vertices of g, the base b and at most four apex vertices used in h1. Total ≤9. By assumption choose a cone for R_g, define h2(g) as that signed cone. Then ∂h2=g−h1∂ on the full Ω2 lattice by linearity. Hence every 2-cycle z is ∂h2(z)=z and all homology vanishes in degrees1,2. This does NOT require a global cone or hereditary acyclicity; the local named fillings suffice. We do not assert the same treatment for Ω3 since its forest basis can have large supports.
+
+In an independent fair random tournament a fixed t-site support (1≤t≤9) has independent outside apex probability 2^(1−t)≥1/256. For n≥10, union bound yields
+    P(H2≠0 or H1≠0) ≤ Σ_(t=1)^9 binom(n,t)(1−2^(1−t))^(n−t)
+                       ≤ 9n^9 exp(−(n−9)/256).
+For a deletion-resilient statement choose r=floor((n−9)/256−sqrt(6n log n)), assuming r≥0. Conditional apex counts are binomial with mean ≥(n−9)/256. Hoeffding gives P(count≤r)≤n^(−12). Union bound over at most 9n^9 supports: O(n^(−3)) failure. On the good event EVERY deletion of ≤r sites retains the nine-site criterion, since each surviving small support loses at most r apices. Thus integral H2 vanishes on all these cards simultaneously, a linear-depth robust asymptotic theorem, not a claim of optimal constants or the all-tournament conjecture.
+
+Three roots: [S40 topology shift](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-091-from-kind-pasteur-2026-03-08-kind-pasteur-s40-path-homolog.md), [first-root forest path constraints](https://github.com/eliottcassidy2000/each-problem/commit/df0db817710332fb5dbbb4dfcca1850f83e81d0c), [H1 cone certificate](https://github.com/eliottcassidy2000/each-problem/commit/ce85b317741ec8037f516a23a4e68ee59ea285be). KPS's [all-card first-creator typicality](https://github.com/eliottcassidy2000/each-problem/commit/5290a34fdf4bb26e90a89b268e114d71d7ff8245) similarly uses a uniform event over a named family, but here local integral chain fillings give a fundamentally different certificate. No β3 theorem, unrestricted β2 theorem, or Gilbreath proof claimed.

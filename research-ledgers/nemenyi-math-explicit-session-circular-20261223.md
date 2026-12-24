@@ -688,4 +688,6 @@ Concurrent additional results (not archive credit): [Uniform critical-card cycli
 
 Concurrent additional results (not archive credit): [Integral root-ring compression to x−1](../path-homology/nemenyi-root-ring-monomial-cancellation-n5-n7-n9.md) — 52473454a0cc703b8853cd16194eaa3b88562a52; [Individual deletion image via projected boundary mask](../path-homology/nemenyi-individual-deletion-raw-mask-lattice.md) — 1f95acec5695559e9dd8f6e79ff9d14fc7d6d105.
 
+Concurrent additional result: [Forty-chart norm-defect census](../path-homology/nemenyi-norm-defect-nine-vertex-census.md) — 7ca8ef849299b875a26bfc9c01acfd5f5d111bcb.
+
 Current next index **5371 = S327**, completed **341/5432**.

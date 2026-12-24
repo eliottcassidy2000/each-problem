@@ -2091,9 +2091,13 @@
     {
       "session": "opus:2026-03-12:S60",
       "path": "tournament-tiling/archive-mar12-opus-s60-seven-score-energy-frontier.md"
+    },
+    {
+      "session": "opus:2026-03-12:S60b",
+      "path": "tournament-tiling/archive-mar12-opus-s60b-triangle-block-moment.md"
     }
   ],
-  "next": "73ff56a57a447c7c09442a6439cf286a5d319d4e",
+  "next": "8e16840f1012ef7a6ad405bab2a6de5b0b9342f4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2114,7 +2118,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S60b",
+  "next_session_id": "opus:2026-03-12:S62",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

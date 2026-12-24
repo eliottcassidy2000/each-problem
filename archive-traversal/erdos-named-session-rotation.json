@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2429,
-  "next_id": "codex:2026-06-26:S249",
+  "next_index": 2430,
+  "next_id": "codex:2026-06-26:S250",
   "completed": [
     {
       "index": 2283,
@@ -1924,6 +1924,19 @@
         "722b1789eed850c85a9b06875c4f2da7bce5f31d",
         "dcc1664d601d019102ecfcd1723c194463661d6a",
         "db5173bbf79599d7a194c72e3294414ffc8dfe2a"
+      ]
+    },
+    {
+      "index": 2429,
+      "id": "codex:2026-06-26:S249",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02429-s249-minimum-branch-repair.md",
+      "commit": "b02a50ca036d01682412256d2bf38a159163026a",
+      "proof": "Relative Robbins orientation; exact k−matching repair, actual three-operation star budget",
+      "support": [
+        "0cfb85f697bd36e67a73a6e6b5586051678f6380",
+        "f952d8e82a0d000b3c9c29dccd4d815cc6b3e25b",
+        "c8f13ba6ccf7d92178f0ee61af5f84ba48e705a1"
       ]
     }
   ],

@@ -500,4 +500,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 235 | 5264 | S232 | [Ternary stabilizer constraint graph](../tournament-metagraph/nemenyi-s232-ternary-stabilizer-constraint-graph.md) — 9ac48614c68ab185a23e00ae770f5c0cb22a8010 |
 
-Current next index **5265 = S233**, completed **235/5432**.
+| 236 | 5265 | S233 | [Full odd-modulus bridge receiver](../chan-pak/nemenyi-s233-bridge-all-odd-moduli.md) — f305c49f4c03175f2cac5875c6601fc89893c245 |
+
+Current next index **5266 = S234**, completed **236/5432**.

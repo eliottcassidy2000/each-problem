@@ -1663,10 +1663,18 @@
       "output": "chan-pak/shannon-s257-bipartite-square-seam-hook-spectrum.md",
       "commit": "4eb3114a2a47e675c23be17ba0fca78670fb5c9d",
       "proof": "Compact consecutive square matching carrier; exact bipartite r-cycle hook spectrum, rational rank/inertia; 671666 checks; credits prior matching sectors."
+    },
+    {
+      "index": 5313,
+      "raw_index": 5318,
+      "id": "S258",
+      "output": "chan-pak/shannon-s258-single-return-cayley-birth-bound.md",
+      "commit": "3c14c35009a1dda5802b9f5b02e7e618e31912b4",
+      "proof": "Physical endpoint parity involution; exact single-return Cayley law and sharp 3/2 birth growth, 108474 marked cuts."
     }
   ],
-  "next_index": 5313,
-  "next_id": "S258",
+  "next_index": 5314,
+  "next_id": "S259",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1695,6 +1703,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5318,
+  "raw_next_index": 5319,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

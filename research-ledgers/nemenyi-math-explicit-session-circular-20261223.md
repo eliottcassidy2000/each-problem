@@ -706,4 +706,7 @@ Concurrent additional result (not archive credit): [Seventh/eighth trace named o
 
 Concurrent additional result (not archive credit): [Circulant degree-pair fence through31](../tournament-metagraph/nemenyi-circulant-degree-pair-fence-and-triangle-codegree-triples.md) — ef044b8951c4d373ff61a1702ccc2c740495ef4c.
 
-Current next index **5379 = S335**, completed **349/5432**.
+| 350 | 5379 | S335 | [Compressed physical Price-frame tomography](../tournament-metagraph/nemenyi-s335-price-frame-compressed-and-noisy-prefix-tomography.md) — 9a55adaf3c698bca9ea6cffd4e4dfb11f57ce16a |
+| 351 | 5380 | S336 | [Unique global collision 8849](../chan-pak/nemenyi-s336-unique-global-collision-8849.md) — 5d583af005d9571278c791d8b7b3337929e08820 |
+
+Current next index **5381 = S337**, completed **351/5432**.

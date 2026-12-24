@@ -3355,9 +3355,13 @@
     {
       "session": "opus:2026-03-16:S90at",
       "path": "linear-recurrences/euler-s90at-primitive-runlimited-necklaces.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90au",
+      "path": "linear-recurrences/euler-s90au-trace-witt-scaling.md"
     }
   ],
-  "next": "43efc4bcf08dead8f1332b1e450757c3c7b9dd83",
+  "next": "71a1460bc2b23a9c18282d99885a378463d0d1b8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3378,7 +3382,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90au",
+  "next_session_id": "opus:2026-03-16:S90av",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

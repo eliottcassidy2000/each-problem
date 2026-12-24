@@ -878,11 +878,15 @@
     {
       "id": "S331",
       "commit": "bddbe5a604eabf05d6e582fa17f2ef0c8a273551"
+    },
+    {
+      "id": "S332",
+      "commit": "497a7a59ca7399fd8ffb028f55c30763ad883c16"
     }
   ],
-  "next_id": "S332",
-  "next_index": 5390,
-  "coverage_note": "212/5413 consecutive unique historical sessions verified; S331 full path-interlacement circuit histogram and CLT for both diagonal types. Next S332.",
+  "next_id": "S333",
+  "next_index": 5391,
+  "coverage_note": "213/5413 consecutive unique historical sessions verified; S332 exact joint 7-adic orbit period, quadratic critical scalar branch and multiplicities. Next S333.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -905,5 +909,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session332_hidden_digits_and_arithmetic_diamonds_20261114"
+  "next_source": "05-knowledge/results/session333_smooth_sums_and_trijection_20261114"
 }

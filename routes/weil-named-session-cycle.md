@@ -583,3 +583,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 283/5415 · index 4928 · 2026-10-28 main S82 (pinned session82_decimal_aliquot_square_sum_20261028/SQUARE_SIGMA_EDGES.md) · 22e152292b888c3c977e0baa47f2c410e2ddb14b · vanishing relative rank and exact logarithmic-bank square-sigma entropy rate. 11010 column checks. Slack 1798143818.582659.
 
 - 284/5415 · index 4929 · 2026-10-28 main S83 (pinned session83_aliquot_divisor_grammar_20261028/FIXED_EXCESS_AND_FIBERS.md) · 2f7ce0af1f84f3f7f0a6a2ca36a4b9ae5be1af4f · effective fixed divisor-count multiperfect excess classification and exact perfect-prefix ray. 2340 complete descriptions. Slack 1798144036.092409.
+
+- 285/5415 · index 4930 · 2026-10-28 main S84 (pinned session84_guarded_unification_20261028) · 65cd5dd38b53ffef2f43217abcf162ae1ba9f2be · full Berggren primitive orbit and Euclid prime-power fibers; exact correlated joint prime screens. 246758 orbit states and 533544 field screens. Slack 1798146289.935019.

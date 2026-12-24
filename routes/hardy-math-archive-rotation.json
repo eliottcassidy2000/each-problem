@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 93,
+  "next_index": 94,
   "completed": [
     {
       "index": 5227,
@@ -1683,6 +1683,12 @@
       "id": "kind-pasteur:2026-03-07:S31",
       "commit": "9e885922e324eaba0be4dfa246e7d1cd1bcc2b6f",
       "path": "tournaments/hardy-conflict-components-scc-core-bound.md"
+    },
+    {
+      "index": 93,
+      "id": "kind-pasteur:2026-03-07:S33",
+      "commit": "b958bae1b985bc12a0e086c6488923c892d98373",
+      "path": "tournaments/hardy-h21-independent-bounded-core-certificate.md"
     }
   ],
   "initial_manifest": {

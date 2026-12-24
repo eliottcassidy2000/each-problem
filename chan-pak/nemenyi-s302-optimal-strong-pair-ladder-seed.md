@@ -1,0 +1,22 @@
+# Minimum exact-ternary-ladder seed in the strong transitive-spine architecture
+
+Pass 318, S302 (2026-11-13). Source [strong ternary birth and binary inversion board](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session302_ternary_ray_birth_20261113/README.md), together with [S303 eligible twin runs](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session303_ternary_normal_form_20261113/README.md). We optimize the real resource price of r disjoint TT2→C3 births inside a strong apex over a transitive spine. This is an architectural minimum, not a minimum over arbitrary strong tournaments or all possible birth moves.
+
+Let the active binary apex word start 1 and end 0. Its H=1+sum W(j−i) over 1-before-0 inversions, W(1)=2, W(d)=2^(d−1) otherwise. All consecutive same-bit runs are modules uniform to apex, and each disjoint adjacent pair is eligible for an exact ×3 upgrade (two-run bound). Capacity is sum floor(L_i/2) over active run lengths. We seek min H of capacity at least r.
+
+For r=1 the exact minimum is 5, at 100 or110. For r≥2 put q=r−2. The exact minimum is
+  H_min(r)=1+9·4^q+1[q=0]
+    + sum_{i=1}^q min(9·4^(i−1)+1[i=1], 9·4^(q−i)+1[i=q]).
+In particular r=1,...,8 gives 5,11,47,165,633,2397,9453,37245. Attained on exactly 2r spine vertices for r≥2: double each bit of the r-bit word with first 1, last 0, and interior zeros followed by ones, split nearest the midpoint (either choice in a tie). H_min= (9/16)4^r+O(2^r), hence an exact seed-price fence on any r-step ladder formed by these upgrades.
+
+## Proof
+
+From any capacity≥r board choose r disjoint equal-bit adjacent pairs. Delete all other spine vertices except the active first 1 and last 0 if not already selected. The resulting active word consists of r pairs with optional endpoint singletons. It remains strong; deletion cannot increase H because inversion weights are nonnegative and nondecreasing with distance. All selected pairs still eligible. Thus it suffices to optimize this smaller class, width between 2r and 2r+2.
+
+Let left and right boundary groups have lengths L,R∈{1,2}: a singleton when endpoint not selected and a doubled pair otherwise. They are fixed to 1 and0. There are q'=r−1[L=2]−1[R=2] interior doubled pairs. For two groups of lengths A,B separated by g vertices, the total inversion weight (entire left group ones, right group zeros) is 2^g(2^A−1)(2^B−1)+1[g=0], by summing powers; the correction is precisely the unique adjacent seam. Hence fixed end-to-end cost is (2^L−1)(2^R−1)4^q'+1[q'=0]. Interior pair i costs 3(2^L−1)4^(i−1)+1[i=1] if zero, or 3(2^R−1)4^(q'−i)+1[i=q'] if one. Other inversions are nonnegative. Since the first cost increases with i and second decreases, choosing the smaller at each index yields all zeros then all ones, no internal inversions. This attains the sum of independent lower costs.
+
+For both endpoint pairs L=R=2, q'=q, yielding the displayed formula. For one singleton endpoint q'=q+1, end-to-end cost alone is 12·4^q, so H≥12·4^q+1. For two singleton endpoints it is 16·4^q, also larger. Meanwhile for q≥1 the paired-board interior cost is at most 9 sum_{j=0}^{q−1}4^j+2=3·4^q−1, so H≤12·4^q. For q=0 directly H=11<13. Thus optional singleton endpoints cannot beat the genuine paired board. For r=1 both endpoint pairs impossible and the one-singleton optimum is 5 by direct formula. The claimed asymptotic follows because the min of symmetric geometric costs is O(2^q) when summed.
+
+Independent replay: 32,767 active words of lengths 2..16, compute H via the source's prefix-bit recursion and count disjoint same-color pairs by run lengths. All eight minima above exactly recovered. All-order proof is the selected-pair compression and explicit inversion cost; no assumption arbitrary strong cores are apex-transitive.
+
+This sharpens S302's length resource (e.g. three upgrades are already possible at seed47, not just 63). It gives physical induced ladders H_min(r)·3^j for 0≤j≤r at the stated source, not an indefinitely renewable seed. Connections: S286 Ferrers run budgets, S292 monochromatic child barriers, S295 triangular selective endpoint matching, S298 four-birth preparation. Chan–Pak completeness remains open.

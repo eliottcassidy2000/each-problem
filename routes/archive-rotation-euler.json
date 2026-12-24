@@ -3027,9 +3027,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116j7",
       "path": "chan-pak/archive-20260316-pascal-ladder-divisor-box.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116j8",
+      "path": "moore-graphs/archive-20260316-triangular-depth-perfect-index.md"
     }
   ],
-  "next": "a4ad4118853a69066842edfe9fc0dcd8665b281e",
+  "next": "d0fca4b6243d5f511c65742325078187e218d53e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3050,7 +3054,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116j8",
+  "next_session_id": "kind-pasteur:2026-03-16:S116k",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

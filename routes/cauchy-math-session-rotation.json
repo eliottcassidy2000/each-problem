@@ -938,11 +938,15 @@
     {
       "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
       "commit": "fa665c9ac15caa6f5eef7c2311b3744bf4f43a6b"
+    },
+    {
+      "id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
+      "commit": "5d079bd00fd9c6caac37f2464294ef69992903bc"
     }
   ],
-  "next_id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
-  "next_index": 5405,
-  "coverage_note": "227/5413 consecutive unique historical sessions verified; complete degree-seven small-arc phase census 116049 incl exact p11/13/17 counts. Next F6 base16 256-coset degree witness.",
+  "next_id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+  "next_index": 5406,
+  "coverage_note": "228/5413 consecutive unique historical sessions verified; F6 two-nonzero-value global optimality and equality classification by Newton sums. Next 320-coset two-moment.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -965,5 +969,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_F6_base16_256_coset_degree_witness"
+  "next_source": "sessions/2026-12-22_F6_base16_320_coset_two_moment"
 }

@@ -97,3 +97,50 @@ for(let d of [7,57]){
 ```
 
 Three structural roots: S5885 Moore pentagon tight frame (integral projection positivity), S5965 Frobenius voltage fold (retain the group ring before evaluating), S5974's glued-square marked inversion (a local rank does not give global compatibility). Cauchy's noisy wedge budgets and Euclid's Heawood saturation give the complementary physical cost perspective; Parmenides's cospectral leading/Hamilton higher-order correction separates spectral equality from finer counts. The schedule parity law is exact in its defined contact construction; the Moore floor quantifies an obstruction to that compression, independently of universal Collatz or degree57 existence.
+
+### Literal cycle/trace replay (prime representatives)
+
+```js
+function T(p,r,delta){
+ let n=p*r,A=Array.from({length:n},()=>new Uint8Array(n));
+ let Q=new Set(Array.from({length:(p-1)/2},(_,i)=>(i+1)**2%p));
+ for(let u=0;u<n;u++)for(let v=u+1;v<n;v++){
+  let i=Math.floor(u/p),j=Math.floor(v/p),x=u%p,y=v%p,b;
+  if(i===j)b=Q.has((y-x+p)%p);
+  else if(j===i+1)b=x===y;
+  else if(i===0&&j===r-1)b=(y+delta)%p!==x;
+  else b=true;
+  A[u][v]=+b;A[v][u]=+!b
+ }
+ return A
+}
+function traces(A,L){
+ let n=A.length,B=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>BigInt(i===j))),out=[];
+ for(let k=1;k<=L;k++){
+  let C=Array.from({length:n},()=>Array(n).fill(0n));
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(B[i][j])for(let l=0;l<n;l++)if(A[j][l])C[i][l]+=B[i][j];
+  B=C;out.push(B.reduce((s,row,i)=>s+row[i],0n))
+ }
+ return out
+}
+function cycles(A,L){
+ let n=A.length,tot=0;
+ for(let i=0;i<n;i++){
+  function dfs(v,used,d){
+   if(d===L){if(A[v][i])tot++;return}
+   for(let j=i+1;j<n;j++)if(!(used&(1n<<BigInt(j)))&&A[v][j])dfs(j,used|(1n<<BigInt(j)),d+1)
+  }
+  dfs(i,1n<<BigInt(i),1)
+ }
+ return tot
+}
+for(let [p,r] of [[3,3],[3,4],[3,5],[3,6],[7,3],[7,4],[7,5]]){
+ let L=r+r%2,A=[T(p,r,0),T(p,r,1),T(p,r,p-1)];
+ let C=A.map(a=>cycles(a,L)),TT=A.map(a=>traces(a,L+3));
+ for(let k=0;k<L-1;k++)if(TT[0][k]!==TT[1][k]||TT[0][k]!==TT[2][k])throw Error("premature trace");
+ let d1=r%2?-r*p:-2*p,d2=r%2?r*p:-2*p;
+ if(C[1]-C[0]!==d1||C[2]-C[0]!==d2)throw Error("cycle");
+ if(!(r%2)&&TT[1].some((v,i)=>v!==TT[2][i]))throw Error("spectrum");
+ console.log({p,r,L,C})
+}
+```

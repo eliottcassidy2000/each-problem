@@ -51,7 +51,7 @@ For a uniform random labelled tournament, both given permutations are Hamilton o
 ```
 E[H²]/E[H]² = G_n(2,0).
 ```
-Here a=1,b=−1, A=0,B=2,C=0; the expansion is exactly 1+2/n+0/n²+O(n^−3). In the exact generating function odd-length selected runs cancel, and even-length runs have weight two; setting r=2j gives exactly transfer 516's even-path numerator P_j(n−2j)/(n)_(2j). Thus the entire variance is a *signed cancellation* of a nonvanishing shared-edge distribution. The absence of the n^−2 variance term is the cancellation between a length-three defect and two length-two defects at this chart's weights (more precisely at A=0 the contribution −B from the finite-population correction to the double run cancels B²/2 from two double runs; the triple term C=0). The sign explanation is more precise than treating all path overlaps as rare events of order 1/n. This is an ensemble theorem, not a deterministic bound or a proof of Chan–Pak.
+Here a=1,b=−1, A=0,B=2,C=0; the expansion is exactly 1+2/n+0/n²+O(n^−3). In the exact generating function odd-length selected runs cancel, and even-length runs have weight two; setting r=2j gives exactly transfer 516's even-path numerator P_j(n−2j)/(n)_(2j). Thus the entire variance is a *signed cancellation* of a nonvanishing shared-edge distribution. The absence of the n^−2 variance term is a cancellation: at A=0 the contribution −B from the finite-population correction to the double run cancels B²/2 from two double runs; the triple term C=0. The sign explanation is more precise than treating all path overlaps as rare events of order 1/n. This is an ensemble theorem, not a deterministic bound or a proof of Chan–Pak.
 
 ## Exact replay
 

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2474,
-  "next_id": "kind-pasteur:2026-06-27:s31an",
+  "next_index": 2475,
+  "next_id": "kind-pasteur:2026-06-27:s253",
   "completed": [
     {
       "index": 2283,
@@ -2509,6 +2509,19 @@
         "5535ba2315666a2b9fb4b37567119b635e346878",
         "ab76a740761c88dc41223fe2f3629536dec68584",
         "07ff5a288711158f5252484df5a53fa1feb11473"
+      ]
+    },
+    {
+      "index": 2474,
+      "id": "kind-pasteur:2026-06-27:s31an",
+      "source": "cbbad28b2d4f886528ee49335b2a24eff3e2b1bc",
+      "output": "number-theory/erdos-named-02474-kps-s31an-cyclotomic-trace-smith-ladder.md",
+      "commit": "7da9ae8d376035802a2cc9e80ab9bb009ad0df09",
+      "proof": "Every odd q real cyclic quotient trace Gram SNF (1,q,...,q); exact prime-power lower-factor remainder p and primitive discriminant ladder",
+      "support": [
+        "f630e505598b00260d7590e5504e00c5f43048b1",
+        "4874df7febe8e003baeba0b97e8140726d11d93d",
+        "7e7fb302b206d33ce1b44c737822927746dd5828"
       ]
     }
   ],

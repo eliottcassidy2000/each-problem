@@ -1199,10 +1199,18 @@
       "output": "chan-pak/shannon-s217-run-debt-critical-window.md",
       "commit": "a5b4a0a438f97ab73f71e4c50c646da6e640afa5",
       "proof": "Low-run cutoff L/4−sqrt(L ln L/8) still zero density (including endpoint); exact Walsh variance coefficient 7/192, run covariance 3/64, residual 1/768, 65,534 fair words checked."
+    },
+    {
+      "index": 5255,
+      "raw_index": 5260,
+      "id": "S218",
+      "output": "totient/shannon-s218-squarefree-oddpart-connected-supplier.md",
+      "commit": "1c40af2123f2b533bfd90ea4ea227b1f5fb35a9f",
+      "proof": "Squarefree footprint log gives exact connected single-supplier counts at arbitrary odd support; partition inversion, Fermat exclusions and 28 coefficients confirmed via 1,411,200 input sieve."
     }
   ],
-  "next_index": 5255,
-  "next_id": "S218",
+  "next_index": 5256,
+  "next_id": "S219",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1231,6 +1239,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5260,
+  "raw_next_index": 5261,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

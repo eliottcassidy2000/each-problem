@@ -1,0 +1,9 @@
+# Shannon absolute arithmetic geometry continuation
+
+Historical source: [December 8 continuation map](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/research_continuation_map_20261208.md#absolute-shtukas-and-arithmetic-geometry). Math is now the historical archive; new work is in each-problem.
+
+- Dec 22 [exact Fermat evaluation quotient](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/shannon-absolute-fermat-exact-nonvanishing-quotient-20261222.md): diagonal lattice, exact finite-place contact costs.
+- Dec 23 [complete graded section algebra](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/shannon-absolute-fermat-complete-section-algebra-20261223.md): integral two-form comparison, full slope spectrum, multiplicative carries, trace discriminant and geometric Frobenius ranks.
+- Dec 24 [normalization, different and trace-dual quotient](https://github.com/eliottcassidy2000/each-problem/commit/90753659c78a9f28b7c4503147c93d3c6261163c): proved normality, all height-one local different exponents, sharp Q-Cartier index ℓ at the characteristic-zero cone vertex, explicit local Frobenius-lift obstruction, exact dual fibre scale (ab)^m/(ℓ² c²). At ℓ the residue field has inseparable degree ℓ and valuation ramification index ℓ. Normalization gives no additional sections and one dualization a fixed two-power improvement, not a degree-proportional slope gain.
+
+Next concrete target: extend the index-ℓ degree-residue repair over the arithmetic charts, including the ferocious vertical divisor. Identify which reflexive powers admit a simultaneous comparison with the critical-radius Artin–Schreier chart, and compute their normed nonvanishing quotient before attempting any effective slope bound. Retain the marked wild choice. No global absolute shtuka or eight-output reconstruction has been proved.

@@ -1,0 +1,7 @@
+# S116n32: a closed set criterion for the Von Staudt map
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/91ba8fcc5ac6609c0af42f92eb82c890cbf38a50). For V(n)=∏{p prime: p−1 divides n}, every fixed point is even and squarefree. If n is a fixed point, necessarily every prime in n has squarefree p−1. This follows because p−1 divides n. Conversely, given a finite set P of primes and squarefree product M, the exact test is p−1|M for each p in P and d+1 composite for every divisor d of M with d+1 not in P (except d+1=1, which never arises).
+
+A stronger closure for any seed is available if one keeps the old supports: let F(n)=lcm(n,V(n)). Then every orbit is increasing in divisibility; by induction on i it contains V^i(n) on step i. In particular the F orbit of 4 retains 4 forever and therefore retains 5 after step one; this does not prove the same permanence under V, since V discards the power of 2. The V orbit starts 4→30→14322. The appearance of prime 5 at one step is not a valid permanent obstruction by itself; for example V(10)=66, so the map can drop a named prime factor. Any proof of divergence must use a stronger invariant than one-time appearance.
+
+For odd seeds, V(n)=2 immediately, since p−1 is even for every odd prime p. The chain 2→6→42→1806 follows by the divisor test; at 1806 the prime divisor-plus-one values are exactly 2,3,7,43, checking all sixteen divisors. No claim that all even seeds converge, that all multiples of four diverge, or that 1806 is the only fixed point.

@@ -36,3 +36,27 @@ Otherwise the bad coordinates can be erased so that three signatures coincide or
 ## 4. A different loss than the endpoint Walsh rank
 
 The low-rank hidden regular module is a physical ambiguity of measurements, whereas the preceding [endpoint Walsh rank law](https://github.com/eliottcassidy2000/each-problem/commit/928b7522b39b0d946b0674ad840575c4bf3c8e22) is a cancellation in a uniform average over boards. Both distinguish two named endpoint ports from three, but the proof here is a literal recovery of every column. The peer's [universal projection orbit collision](https://github.com/eliottcassidy2000/each-problem/commit/d4eb9a86967ea698f5a44c545e66b2b4080969e2) gives a parallel caution: a coarsened cycle index may be identical even when the joint port orbit differs. The repeated signature group is safe only up to size two because the tournament identity supplies its missing orientation. No statement about arbitrary binary matrices follows without that identity.
+
+## 5. Independent finite replay
+
+Every labeled tournament through n=6 has distinct response for the minimum bank with signatures floor((i+1)/2), i=0,...,n-1; and after each possible erasure of the robust bank with signatures i+1. Counts:
+
+| n | minimal k | base boards | robust k | board-erasure tests |
+|---:|---:|---:|---:|---:|
+|2|1|2|2|4|
+|3|1|8|2|16|
+|4|2|64|3|192|
+|5|2|1024|3|3072|
+|6|2|32768|3|98304|
+
+Replay:
+```js
+function count(n,sig,k,erase){let E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)E.push([i,j]);
+let masks=Array(k).fill(0);for(let i=0;i<n;i++)for(let j=0;j<k;j++)if(sig[i]>>j&1)masks[j]|=1<<i;
+let N=1<<E.length,seen=new Set();for(let t=0;t<N;t++){let a=Array(n).fill(0);for(let q=0;q<E.length;q++){let [i,j]=E[q];if(t>>q&1)a[j]|=1<<i;else a[i]|=1<<j}let key=[];
+for(let z=0;z<k;z++)if(z!==erase)for(let i=0;i<n;i++)for(let j=i;j<n;j++){let x=a[i]&a[j]&masks[z],c=0;while(x){x&=x-1;c++}key.push(c)}
+key=key.join(",");if(seen.has(key))throw Error("collision");seen.add(key)}return N}
+for(let n=2;n<=6;n++){let k=Math.ceil(Math.log2(n+1))-1;
+ count(n,Array.from({length:n},(_,i)=>Math.ceil(i/2)),k,-1);
+ for(let j=0;j<k+1;j++)count(n,Array.from({length:n},(_,i)=>i+1),k+1,j)}
+```

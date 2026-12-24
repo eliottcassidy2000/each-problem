@@ -449,3 +449,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 | 216 | 4861 | 2026-10-23 S33 continuation states | 9789acf3a2203136f00a4881f5e6dbcd075604e0 | positive/Q/F2/F3 full-memory cuts 2/3/4/3; 2825 subgroups, 26387 blocks | Slack 1798098877.134029 |
 
 | 217 | 4862 | 2026-10-23 S34 gauge representations | 973e4702e6e596d2f34b7db092db67141267470e | exact S3 Markov embedding cone b²≤a; finite closed amplitude tomography | Slack 1798099009.351619 |
+
+| 218 | 4863 | 2026-10-23 S35 dimensions dualities | a2040eb3209b8dbdacb53701ea1447c984bb0fe8 | alternating Gram t noninteger first failure 2floor(t)+3, exact negative inertia | Slack 1798099170.080489 |

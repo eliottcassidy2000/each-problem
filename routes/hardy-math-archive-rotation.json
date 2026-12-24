@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5409,
+  "next_index": 5410,
   "completed": [
     {
       "index": 5227,
@@ -1101,6 +1101,12 @@
       "id": "dated-2026-12-22_radical_clock_cylinder_packing",
       "commit": "2c537f3c12b9ba7d6085b12bd66d79df0206532c",
       "path": "pi-digits/hardy-one-extra-digit-grid-stabilization.md"
+    },
+    {
+      "index": 5409,
+      "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+      "commit": "fdefcb0d8747ec01e33818b4fc6f462cbfa00ff4",
+      "path": "pi-digits/hardy-101-frequency-and-affine-symmetry-exclusion.md"
     }
   ],
   "initial_manifest": {

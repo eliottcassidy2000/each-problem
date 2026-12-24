@@ -1783,10 +1783,18 @@
       "output": "yang-mills/shannon-s272-z2-flux-code-and-poisson-sheet-limit.md",
       "commit": "9c8a177c7d475c2b43751fd512c1c939d305aaf8",
       "proof": "General finite Z2 relation-code Wilson transform, exact covariance/TV on closed surfaces, even-parity Poisson curvature limit; 10350 exact controls."
+    },
+    {
+      "index": 5328,
+      "raw_index": 5333,
+      "id": "S273",
+      "output": "lonely-runner/shannon-s273-minimal-labelled-clock-predictive-state.md",
+      "commit": "4430612bba24077f219843e34c61a3a6a4abd510",
+      "proof": "Exact eventual labelled clock word count, c-state minimal transition-emitting HMM via positive diagonal Hankel, synchronization bound; 8 rational row controls."
     }
   ],
-  "next_index": 5328,
-  "next_id": "S273",
+  "next_index": 5329,
+  "next_id": "S274",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1815,6 +1823,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5333,
+  "raw_next_index": 5334,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

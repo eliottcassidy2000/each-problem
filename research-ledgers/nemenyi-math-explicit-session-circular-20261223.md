@@ -747,4 +747,7 @@ Concurrent additional result (not archive credit): [Mixed-apex quadratic named e
 | 358 | 5195 | kind-pasteur:2026-11-04:S10 | [All-deletion Fermat block polynomial](../tournament-metagraph/nemenyi-kps-s10-fermat-block-all-deletion-polynomial.md) — aaef07c90145d4082d50f61c246ed8794ad467fd |
 | 359 | 5196 | kind-pasteur:2026-11-04:S11 | [Sharp transitive plane gap](../chan-pak/nemenyi-kps-s11-transitive-plane-seam-gap.md) — 28b7e9abdbf33f44d93cf26979a98deed6e6b194 |
 
-Current next missing index **5197 = opus:2026-11-04:S72**, completed **359/5432**, with 12 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 360 | 5197 | opus:2026-11-04:S72 | [Full cycle species deck law and two-ended padding](../tournament-metagraph/nemenyi-opus-s72-deck-cycle-species-and-padding-reconstruction.md) — 6f058bb8d0e9de48b6be9157db8fe06583855190 |
+| 361 | 5198 | opus:2026-11-04:S73 | [One-arc full cycle gas](../tournament-metagraph/nemenyi-opus-s73-one-arc-join-full-cycle-gas.md) — 61c3e819cfb921ee59436a44b9bae745e5d2689f |
+
+Current next missing index **5199 = opus:2026-11-04:S74**, completed **361/5432**, with 10 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

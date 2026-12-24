@@ -310,3 +310,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 128 · 3839 · Boxeph July16 S58 · [positive-imbalance cap counterexamples and sharp interval-pulse envelope](https://github.com/eliottcassidy2000/each-problem/commit/9b3b4acf7ed6d68c06ee4759a0b02d0665396d1a) · actual unique-owner positive imbalance cap violations factors1.6245 and12.285; sharp residual pulse variance bounds from interval inventory; physical nesting attains upper. 788 exact phase checks. Next chronological descriptor.
+
+
+- Pass 129 · 3840 · Codex July16 S17 · [exact doubly periodic resonant finite wall remainder](https://github.com/eliottcassidy2000/each-problem/commit/9099dd8f2c82477ac61753d70da336fff0f6bac2) · a t Error=tF_r+S(a,t), separate L periods, all-a exact eventual cutoffs14,8,9 for three cores. 227,556 residue pairs and438 literal tests; fixed-core resonant not general LRC. Next Codex S19.

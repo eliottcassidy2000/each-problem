@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **520/7425**. Next expanded **6456**, base 1754 square_sum_7_8_moore_palette_bounds_20261130. Wrap at 7424→0 until 5936.
+Completed **525/7425**. Next expanded **6461**, base 1759 tournament_frame_switch_modular_tiles_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -564,3 +564,9 @@ Completed **520/7425**. Next expanded **6456**, base 1754 square_sum_7_8_moore_p
 | 6453 | 1751 | six_site_zeta_farey_joint_marks_20261130 | [three-mark-zeta-recovery-order-eight](https://github.com/eliottcassidy2000/each-problem/commit/a8da6ed8b82adeba1f7aeb2310bd12d2c065ebdd) |
 | 6454 | 1752 | square_sum_25_32_fano_cut_bridge_20261130 | [fano-cut-spectrum-two-optima](https://github.com/eliottcassidy2000/each-problem/commit/628af137183751524b5d81c57b8c11020193af56) |
 | 6455 | 1753 | square_sum_345_leech_divisor_balance_20261130 | [block-mass-glue-without-singleton](https://github.com/eliottcassidy2000/each-problem/commit/0134db89a76ccdd311f6a77e1519da6a0fddfaa6) |
+
+| 6456 | 1754 | square_sum_7_8_moore_palette_bounds_20261130 | [moore-literal-rail-energy-sharpening](https://github.com/eliottcassidy2000/each-problem/commit/8215b9857f76d8be233d2b55a1c44c67d75f03cb) |
+| 6457 | 1755 | square_sum_divisor_pythagorean_grids_20261130 | [square-sum-partial-cube-realization](https://github.com/eliottcassidy2000/each-problem/commit/0228b6a6d4776561c1ba249d61d003cff4e7a817) |
+| 6458 | 1756 | sum_product_birth_tomography_20261130 | [finite-birth-fiber-tree-matching](https://github.com/eliottcassidy2000/each-problem/commit/1694969c8d34f40e61ec84817c9996735d018a28) |
+| 6459 | 1757 | tournament_batched_arc_responses_20261130 | [marked-arc-contraction-hessian](https://github.com/eliottcassidy2000/each-problem/commit/5a22fad7675d0c85bc500ed0e6415fff8d52c381) |
+| 6460 | 1758 | tournament_count_permanent_eth_20261130 | [slot-interpolation-query-necessity](https://github.com/eliottcassidy2000/each-problem/commit/91383c1a331812a5ba7b9d1b207f930cf138d3ea) |

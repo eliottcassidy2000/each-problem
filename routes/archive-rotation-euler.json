@@ -3503,9 +3503,13 @@
     {
       "session": "opus:2026-03-16:S90ce",
       "path": "abstract-algebra/euler-s90ce-rapidity-certified-integer-decoder.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cf",
+      "path": "abstract-algebra/euler-s90cf-primorial-limits-and-square-cutoff.md"
     }
   ],
-  "next": "139dcce7137afe7f08a744ede7d9f16fdb3845a6",
+  "next": "1c99d3ab103415846612796211a2f71832121146",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3526,7 +3530,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90cf",
+  "next_session_id": "opus:2026-03-16:S90cg",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

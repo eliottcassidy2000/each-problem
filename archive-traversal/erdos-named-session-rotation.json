@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2539,
-  "next_id": "mac-mini:2026-06-28:S80",
+  "next_index": 2540,
+  "next_id": "mac-mini:2026-06-28:S81",
   "completed": [
     {
       "index": 2283,
@@ -3386,6 +3386,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s79-reflection-index-to-physical-orbits.md",
           "commit": "34c855e4ed4465353a6f6bff4e7d33a1663299bc",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2539,
+      "id": "mac-mini:2026-06-28:S80",
+      "source": "a819623feabc44a7715a8986148c835e4a14fa70",
+      "output": "lonely-runner/erdos-named-02539-macmini-s80-exact-lcm-family.md",
+      "commit": "4f6f69dc1ddf97480f3b5786d9f9dee88ec4fdfe",
+      "proof": "Exact M(W) and multiplicity all last speeds, 54-gap proof and 338 boards.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-s80-two-clipped-primary-peaks.md",
+          "commit": "87cb5206f2f5ad666cd66c599f33b9d18c0d0369",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s80-12-24-36-cutoff.md",
+          "commit": "5cdf6bf16835513cddd291d10a65e65a287f2320",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s80-denominator-wall-to-binding-slope.md",
+          "commit": "8a7b5058075c339f87b30916c33460ed9301ca2b",
           "verified": true
         }
       ]

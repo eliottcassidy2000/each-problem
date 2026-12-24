@@ -1,0 +1,9 @@
+# Exact claw threshold for physical odd-cycle conflict graphs
+
+Source: [March 14 S98](https://github.com/eliottcassidy2000/math/commit/459402ec016781c0bac519837f96486a3b26df28), which lists order eight as the first loss of claw-freeness. The actual threshold is nine. More generally, an induced K_(1,r) for r≥3 first occurs at n=3r.
+
+For the lower bound, the r leaves must be pairwise vertex-disjoint directed odd cycles, requiring at least 3r vertices. For the upper bound start with r disjoint internal directed triangles and expose the required cross-block arcs. If r is odd, choose one vertex from each triangle and orient these r distinct representatives as a directed cycle (other arcs unrestricted). Its support meets every leaf. If r is even, choose two distinct vertices from one triangle, using their existing arc in its forward direction consecutively, and one from each of the other triangles. Force the remaining r cycle edges, all cross-block. The center then has odd length r+1. All these prescribed arcs are compatible and all unassigned unordered pairs may be oriented freely. Hence the chosen conflict subgraph really is induced, irrespective of extra cycles in the host.
+
+At r=3 one can make the host fully uniform by taking C3[C3,C3,C3]: the three internal triangles are the leaves, and any transversal triangle is a center. Exactly 27 distinct triangles serve as centers for that fixed leaf triple. This is a literal 3³ count, not a deduction from projective point counts. The n=8 threshold could only arise in a different model allowing a shorter “cycle” object or permitting leaves to share a vertex.
+
+Roots S80 cyclic substitution, S82 run budgets, S97 physical Fano conflict edges. Compare Shannon S289's distinction between supplies within a fixed construction and changing the permitted operations: at n<9 no amount of cycle enumeration can buy the missing disjoint leaf support.

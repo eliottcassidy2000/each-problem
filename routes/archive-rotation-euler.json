@@ -3383,9 +3383,13 @@
     {
       "session": "opus:2026-03-16:S90ba",
       "path": "abstract-algebra/euler-s90ba-integral-triangle-flat-taxonomy.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bb",
+      "path": "linear-recurrences/euler-s90bb-weighted-flat-ray-uniqueness.md"
     }
   ],
-  "next": "83abc11ca2776d2b77a125ff28c6454bea624a84",
+  "next": "6c42c67fb2ffce6d17a15ddc74e6292b01c234d3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3406,7 +3410,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bb",
+  "next_session_id": "opus:2026-03-16:S90bc",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

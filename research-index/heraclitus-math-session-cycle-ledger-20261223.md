@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **45/5413**. Next **847**, raw848, kind-pasteur:2026-03-22:S20cb, source b3fa1f17509aa9754683b58a1d26e91967008c3e.
+Completed **46/5413**. Next **848**, raw849, kind-pasteur:2026-03-22:S20cc, source 5a198167823769c873d27c3e2614a80a13e42f43.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -76,3 +76,5 @@ Completed **45/5413**. Next **847**, raw848, kind-pasteur:2026-03-22:S20cb, sour
 |44|845|[S20c](https://github.com/eliottcassidy2000/math/commit/9a8fdee6d9b1a19376e7ab5827db9eaed5a47795)|[Exact multinacci zone information and analytic hard-core pressure](https://github.com/eliottcassidy2000/each-problem/commit/5792df80d325e525791b59b482382f4ab789208f)|
 
 |45|846|[S20ca](https://github.com/eliottcassidy2000/math/commit/2864ce3e9aa8cc9895102ec4e63e63d6e7f06aa7)|[True weighted-cube free locus, codimension and signed meridian module](https://github.com/eliottcassidy2000/each-problem/commit/346145ad56e557857ba4f0e34be42df1187bb05a)|
+
+|46|847|[S20cb](https://github.com/eliottcassidy2000/math/commit/b3fa1f17509aa9754683b58a1d26e91967008c3e)|[Signed complement holonomy and exact spanning-tree factor](https://github.com/eliottcassidy2000/each-problem/commit/775c7bc9976d42a342ed47eb83f2e888d9f398c4)|

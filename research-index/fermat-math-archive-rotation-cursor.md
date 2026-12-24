@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **255/7425**. Next expanded **6191**, base 1489 cullen_woodall_split_complex_trace_ladder_20261127. Wrap at 7424→0 until 5936.
+Completed **260/7425**. Next expanded **6196**, base 1494 guarded_moore_pollock_collatz_cullen_machines_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -281,3 +281,8 @@ Completed **255/7425**. Next expanded **6191**, base 1489 cullen_woodall_split_c
 | 6188 | 1486 | constructive_path_compiler_backward_arc_budget_20261127 | [Growing reversal-budget barrier](https://github.com/eliottcassidy2000/each-problem/commit/cc6d370177e652d00a69e4a88ccb3d16e324ca10) |
 | 6189 | 1487 | cullen_woodall_prime_certificate_and_sieve_barrier_20261127 | [Exact-valuation composite blocks](https://github.com/eliottcassidy2000/each-problem/commit/b7ebcc87da7adc410924616b38d1b3ca1a39dd7b) |
 | 6190 | 1488 | cullen_woodall_signed_collatz_clocks_20261127 | [Triangular profinite sieve](https://github.com/eliottcassidy2000/each-problem/commit/bed096b3e8c72ed5253b803923c43ebffe3746d1) |
+| 6191 | 1489 | cullen_woodall_split_complex_trace_ladder_20261127 | [All-rung trace seed counts](https://github.com/eliottcassidy2000/each-problem/commit/83ffd9a108a0ea4caf48635ddc9174ea36497954) |
+| 6192 | 1490 | degree_polynomial_tournament_f1_bridge_20261127 | [Named squarefree Hamilton deck](https://github.com/eliottcassidy2000/each-problem/commit/87e1d76d63184ec569f3fb64df562c1f679b9151) |
+| 6193 | 1491 | fermat_dihedral_tournaments_and_lonely_chord_grids_20261127 | [Three-time antipodal runner clearance](https://github.com/eliottcassidy2000/each-problem/commit/a2f0d0aa59b901c67c7fff53abc59bc3958d3465) |
+| 6194 | 1492 | fermat_polygon_chord_energies_and_period_splits_20261127 | [Integral period-splitting lattice](https://github.com/eliottcassidy2000/each-problem/commit/284ce66f4e82e8711b1ff90bf647f114e8fa5efd) |
+| 6195 | 1493 | general_position_moore_design_and_pollock_separator_20261127 | [Local parallel-contact budget](https://github.com/eliottcassidy2000/each-problem/commit/33c1dafcd49db1ed157de03ad02d1e7936cbed0e) |

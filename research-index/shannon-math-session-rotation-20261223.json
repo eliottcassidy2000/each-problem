@@ -1183,10 +1183,18 @@
       "output": "chan-pak/shannon-s215-fixed-cap-multiplicative-rank-law.md",
       "commit": "d29e26d3b8350c3e8825672b5fe9ca7d8d6e5aef",
       "proof": "Fixed-cap finite seed bank: eventual injectivity on active Q-register valuation tuple via Matveev; exact distinct-height asymptotic V(log X)^rank + O(log^(rank−1)X) by semigroup conductor and lattice volume. 1680 mixed 100/11 controls."
+    },
+    {
+      "index": 5253,
+      "raw_index": 5258,
+      "id": "S216",
+      "output": "chan-pak/shannon-s216-three-core-height-multiplicity.md",
+      "commit": "7f86f5d103c2a9c32cf99bfe9b5ca5b23dfcabc4",
+      "proof": "Exact all-length recipe multiplicity (53/42) X ln X+O(X), uniform split/height and independent log-uniform suffix conditional on height; 1,028,572 checked candidates. Separate circulant order-13 triple correction commit 700cfe0."
     }
   ],
-  "next_index": 5253,
-  "next_id": "S216",
+  "next_index": 5254,
+  "next_id": "S217",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1215,6 +1223,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5258,
+  "raw_next_index": 5259,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

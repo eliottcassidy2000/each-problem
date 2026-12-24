@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2414,
-  "next_id": "codex:2026-06-26:S228",
+  "next_index": 2415,
+  "next_id": "codex:2026-06-26:S229",
   "completed": [
     {
       "index": 2283,
@@ -1729,6 +1729,19 @@
         "e9c7f33426333251139d60e7e2dd5f321aca6b67",
         "b64fa591d3e044c558d96a7d67a83c281279391e",
         "79bd1c54ec61194b922a939923a8dab79da291cc"
+      ]
+    },
+    {
+      "index": 2414,
+      "id": "codex:2026-06-26:S228",
+      "source": "c394e024abab9d4088801d9463d8d12cb7dfe0b3",
+      "output": "tournament-metagraph/erdos-named-02414-s228-cubical-cyclotomic-length-decoder.md",
+      "commit": "2955fceca30980c37bced36466e95bbca3eb3087",
+      "proof": "All-order cube polynomial reconstructs unordered path forest via primitive real cyclotomic factors and Mobius inversion, 4507 exact inventory replays.",
+      "support": [
+        "b33f088fa471cee1040b5c43cf888e3a9c84c58a",
+        "afff8111dc5e128823a9f2ecc4c95fa6a2bbd7de",
+        "afdced9b09477b50a6a71a64c8f24b7f9f9b711b"
       ]
     }
   ],

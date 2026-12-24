@@ -806,11 +806,15 @@
     {
       "id": "S313",
       "commit": "75433bb244d0606bc8849b99ad085abfcb4c9a8b"
+    },
+    {
+      "id": "S314",
+      "commit": "007e2978d8778ed20684b12d1f9ca71d75e02d88"
     }
   ],
-  "next_id": "S314",
-  "next_index": 5372,
-  "coverage_note": "194/5413 consecutive unique historical sessions verified, source read-only; S313 exact physical red-blue marking count and sharp ternary factorial law. Next S314.",
+  "next_id": "S315",
+  "next_index": 5373,
+  "coverage_note": "195/5413 consecutive unique historical sessions verified, source read-only; S314 exact blue triangle variance and joint two-scale Gaussian flux. Next S315.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -833,5 +837,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session314_metagraph_constraint_algebra_20261113"
+  "next_source": "05-knowledge/results/session315_dyadic_pairing_20261113"
 }

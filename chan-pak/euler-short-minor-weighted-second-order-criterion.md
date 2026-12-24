@@ -1,0 +1,11 @@
+# A weighted short-minor target for the second-order apex correction
+
+For the [cospectral path pair and its two permanent terms](https://github.com/eliottcassidy2000/each-problem/commit/c27daa4ac29f1cb7a5525979e1cb5b07e1ea5d97), use N for the apex matrix size and let d_U=|U|(−1)^(|U|−1) det D[U], r_U=per D[U^c]/per D. The short-minor step does not need pointwise o(1/N) for every set of size up to log² N.
+
+Suppose a proposed local first correction b_U has |b_U|≤C(1+|U|)^q uniformly, and e_U=N(r_U−1)−b_U tends to zero uniformly over each fixed size k. If the weaker envelope |e_U|≤C(1+|U|)^q holds over k≤log² N, then the signed cycle correction is
+`N R = Σ_(0<|U|≤log² N) d_U b_U + o(1)`.
+Indeed Hadamard gives Σ_(|U|=k)|d_U|≤k(e A₀/√k)^k for max entry A₀/N. The polynomial envelope is summable against that weight. Truncate first at fixed K, use the fixed-size limits there, and then send K to infinity. For the omitted sets the weighted permanent and unweighted tails in [Divoux–Wang, §5](https://arxiv.org/html/2610.23755v1#S5.Prop1) are smaller than any power of N. A polynomial bound may also be replaced by uniform summability of the absolute weighted residuals. The independent 1/N correction of the parent permanent is still needed.
+
+There is a different sufficient bridge that uses the [fixed-defect analytic functions](https://github.com/eliottcassidy2000/each-problem/commit/9be9b17fa865617bc1f86acd1b45a87f7dd0eee8). For any converging fixed founder/fiber setup in which the fixed coefficients of N(F_+−F_−) converge to an analytic function G on |t|<r, r>1, it suffices to bound the *whole* sequence N(F_+−F_−) locally uniformly on that complex disk. Cauchy's coefficient estimates, truncation, and the fixed-coefficient limits then give convergence at t=1; subtracting G gives o(1). Boundedness just on the real interval is not a substitute: t^N tends coefficientwise to zero and is bounded on [−1,1], yet equals one at t=1.
+
+Neither the weighted permanent envelope nor the complex bound is established by the leading cycle estimate. The point is to sharpen the target: fixed-size first corrections plus a polynomial envelope suffice, and the subleading tail of the short minors need not be tracked individually.

@@ -2639,9 +2639,13 @@
     {
       "session": "opus:2026-03-14:S71p",
       "path": "chan-pak/archive-20260314-forbidden-path-family-orbit-projection.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71q",
+      "path": "chan-pak/archive-20260314-nilpotent-endpoint-register.md"
     }
   ],
-  "next": "483a25d3d5d27a0c1bf7a8f12e4d5f59f3f15ff5",
+  "next": "22cd4c9389c9576bcab6647325b8df634fa31632",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2662,7 +2666,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71q",
+  "next_session_id": "opus:2026-03-14:S71r",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,17 @@
+# One extra digit stabilizes the exact shifted-grid maximum
+
+[Archive radical-clock cylinder packing](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_radical_clock_cylinder_packing/README.md). Let M coprime to 10, let E be any positive integer with M|10^E−1 (in particular E=ord_M(10)), B=10^E−1. C_L is the finite union of half-open 6/7 cylinders at depth L, and A(M,L) its maximal occupancy on any shifted M-grid. Let H(M) be the infinite Cantor-grid maximum.
+
+**Sharp uniform stabilization:** A(M,L)=H(M) for every L≥E+1. Equivalently a single extra digit beyond a full denominator period already removes every finite-only occupancy excess. The bound E+1 is sharp (M=37,E=3 gives A(37,3)=2 but H(37)=1).
+
+Proof. Given a shifted grid collection x_i in C_(E+1), let w_i be its first E-digit integer and write x_i=(w_i+u_i)/10^E, u_i∈[.6,.8). The quantities x_i all lie in [.6,.8). Hence both |x_i−x_j|<.2 and |u_i−u_j|<.2. Grid differences d=x_i−x_j are integer multiples of 1/M, so B d is integer. But
+    B d − (w_i−w_j) = u_i−u_j−d
+has absolute value <.4. It is therefore zero. Replace each x_i by the infinite periodic word y_i=w_i/B in K. All y_i−y_j=d, so the whole collection survives in a possibly shifted new grid. This proves A(M,E+1)≤H(M); K⊂C_L gives the reverse, and nested cylinders give the claim for larger L.
+
+More precisely the complete first-E-word collection of every finite clique at depth E+1 belongs to one fiber modulo Q=B/M, with no loss of any named pair distance. Therefore H(M) is the largest residue multiplicity of binary decimal words of E digits modulo Q. This is a sharper certificate than merely compactness convergence of the occupancy. It also transports all thresholds as existence statements, not the same original grid phase: the simultaneous phase can change with the periodic replacement. At depth E there may be carry aliases at the tail, as the example shows.
+
+Exact endpoint sweeps compared against the word-residue histogram for all 105 divisor/length pairs M|10^E−1, E≤6: every A(M,E+1)=H(M); 15 cases already have strict excess A(M,E)>H(M), including (E,M,H,A_E)=(3,37,1,2), (5,11111,10,13), (6,37037,8,9), (6,333333,22,24). Algorithm: enumerate all E-digit words with bits 0/1 to form the modulo-Q histogram; independently form all length-E and E+1 cylinders and sweep their images under multiplication M with the archived half-open interval convention. All integers are below 10^13 in these controls.
+
+In the radical-clock approximation bound of the archive, one may stop the prefix search by E+1 for E=ord_M(10), since the occupancy factor no longer falls thereafter while the cylinder length exponent rises. This is an effective exact upper cutoff on searching lengths, not necessarily the optimum length and not an approximation supply.
+
+Three archive lenses: [Ferrers Busch seams](https://github.com/eliottcassidy2000/math/commit/13fc6fc910bc80dc7058f48e0436a520174369ff), [missing affine LRC slot](https://github.com/eliottcassidy2000/math/commit/342f0c8753576b7e7ae4e9d0a20673cdbbc02d53), [named signed-table receipts](https://github.com/eliottcassidy2000/math/commit/b12a90ab7806d1e2d9141a5035d05c3af1571640). Euclid's [adaptive Farey sampling](https://github.com/eliottcassidy2000/each-problem/commit/ea377ea2064e92d7f7aab214bf5227acb5eb0d) distinguishes exact named denominator hits from a coarse measure. Here the final digit eliminates all spurious finite grid hits as a collection, not necessarily at their old phase.

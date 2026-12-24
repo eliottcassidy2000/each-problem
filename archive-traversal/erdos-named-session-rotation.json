@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2489,
-  "next_id": "kps:2026-06-27:S254",
+  "next_index": 2490,
+  "next_id": "kps:2026-06-27:S255",
   "completed": [
     {
       "index": 2283,
@@ -2704,6 +2704,19 @@
         "35eb54cda6e5047a8935a279dbb8788143fcbd91",
         "fdd9e30e1157d9eb071df81e9ac010f13f17aa00",
         "47260fbba3965a46deb4fc2e59dc782458ad9a7c"
+      ]
+    },
+    {
+      "index": 2489,
+      "id": "kps:2026-06-27:S254",
+      "source": "76e98490bc4356041e661e706b5c7e61f56512ef",
+      "output": "lonely-runner/erdos-named-02489-kps-s254-triple-phase-binary-7-adic-tree.md",
+      "commit": "28ae9879aac7defe594cc27c902436bf2cf22f19",
+      "proof": "Exact triple Haar independence iff binary 7-adic residue trie; B3 primitive relation; actual 13-speed shifted tree strict live mass ≥2393/85750",
+      "support": [
+        "d156cf530fc5ac5f30887025c6aa26b767f9868d",
+        "b92a029394b9b85fa06403ce176ae7d4d5cd191e",
+        "89b9e442f223b947334f7c5262ac90e22784d3ae"
       ]
     }
   ],

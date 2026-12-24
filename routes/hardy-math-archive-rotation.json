@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5412,
+  "next_index": 0,
   "completed": [
     {
       "index": 5227,
@@ -1119,6 +1119,12 @@
       "id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
       "commit": "dadb15ff2f44f1dacbf2edde208092d3026484af",
       "path": "tournaments/hardy-cograph-zero-report-repair.md"
+    },
+    {
+      "index": 5412,
+      "id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
+      "commit": "a7925897e13d06f2d2cf8b768c1bb1c1d3420c15",
+      "path": "collatz/hardy-odd-reserve-second-cooling-cylinders.md"
     }
   ],
   "initial_manifest": {

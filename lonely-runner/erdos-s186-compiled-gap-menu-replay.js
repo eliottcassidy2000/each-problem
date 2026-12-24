@@ -1,0 +1,37 @@
+// Independent optimized S186 replay (10 and 11 defects).
+// Primary proof: https://github.com/eliottcassidy2000/each-problem/commit/54510d6ab98229d8f5462b12313ce3780f4f7244
+// Counts: [{"k":10,"nodes":282229,"bound":260,"hits":0,"unresolved":0,"maxSpeed":173},{"k":11,"nodes":861092,"bound":292,"hits":0,"unresolved":0,"maxSpeed":195}]
+
+const N=14,gcd=(a,b)=>b?gcd(b,a%b):a,E=[];for(let b=1;b<14;b++)for(let d=b+1;d<14;d++)if(b+d>=14&&gcd(b,d)==1)E.push([b,d]);
+const inc=Array.from({length:14},()=>[]);for(let j=0;j<E.length;j++){let[b,d]=E[j];inc[b].push([d,j]);inc[d].push([b,j]);}
+const bad=(m,b,d)=>d*m[d]+b*m[b]<14*m[b]*m[d];
+const compare=(x,y)=>{let n=x[0]*y[1]-y[0]*x[1];if(!Number.isSafeInteger(n))throw Error("unsafe");return n};
+function subtract(G,z){let out=[];for(let [l,h] of G){let lo=Math.ceil((14*z*l[0]-l[1])/(14*l[1])),hi=Math.floor((14*z*h[0]+h[1])/(14*h[1]));let a=l;for(let k=lo;k<=hi;k++){let b=[14*k-1,14*z],c=[14*k+1,14*z];if(compare(b,h)>=0)break;if(compare(b,a)>0)out.push([a,b]);if(compare(c,a)>0)a=c;if(compare(a,h)>=0)break;}if(compare(a,h)<0)out.push([a,h]);}return out;}
+function gap(G){let L=[0,1],X=[[],[]];for(let [l,h]of G){let x=[h[0]*l[1]-l[0]*h[1],h[1]*l[1]],g=gcd(...x);x=x.map(t=>t/g);if(compare(x,L)>0){L=x;X=[l,h];}}return [L,X];}
+function calc(k){let stats={k,patterns:0,raw:0,unboundPatterns:0,rawUnbound:0,inventories:0,unboundInv:0,nodes:0,bound:0,hits:[],unresolved:[],free:{},unboundFree:{}};let F=0,seen=new Set();stats.memo=0;stats.deadMenu=0;stats.tested=0;stats.phaseReject=0;stats.maxR=0;stats.maxSpeed=0;
+function complete(m,W,r,G){stats.nodes++;let key=W.join(',');if(seen.has(key)){stats.memo++;return;}seen.add(key);stats.maxR=Math.max(stats.maxR,r);let A=Array(14).fill(0);for(let b=1;b<14;b++){let w=W.find(v=>v%b===0);A[b]=m[b]||(w?w/b:0);}for(let j=0;j<E.length;j++){let[b,d]=E[j];if((F&(1<<j))&&A[b]&&A[d]&&!bad(A,b,d))return;}if(!r){if(A.slice(1).some(x=>!x))return;for(let q of [14,17,19,23,29,31,37,41,43,47,53]){for(let a=1;a*2<=q;a++){if(W.every(v=>{let x=(v*a)%q;return 14*Math.min(x,q-x)>q;}))return;}}}if(!G){G=[[[0,1],[1,1]]];for(let z of W)G=subtract(G,z);}let [L,X]=gap(G);if(L[0]===0){if(r){stats.unresolved.push({reason:'partial-cover',m:[...m],W,r,F});return;}let a=Array(14).fill(0);for(let b=1;b<14;b++){let w=W.find(z=>!(z%b));if(!w)return;a[b]=w/b;}let actual=E.reduce((q,[b,d],i)=>bad(a,b,d)?q|(1<<i):q,0);if(actual===F)stats.hits.push({W,a,F});return;}if(!r)return;if(r>=7){stats.unresolved.push({reason:'r>=7',m:[...m],W,r,F});return;}
+
+// Compile all inherited bad-neighbor lower bounds into forbidden small multiples.
+let forbidden=new Set(W),missing=1;function rejectMultiples(d,low){for(let z=d;z<low;z+=d)forbidden.add(z);}
+for(let b=1;b<14;b++){if(m[b])rejectMultiples(b,b*m[b]);if(r===1&&!A[b])missing=missing*b/gcd(missing,b);}
+for(let j=0;j<E.length;j++)if(F&(1<<j)){let[b,d]=E[j];if(A[d])rejectMultiples(b,Math.floor(b*d*A[d]/(14*A[d]-b))+1);if(A[b])rejectMultiples(d,Math.floor(b*d*A[b]/(14*A[b]-d))+1);rejectMultiples(b*d,Math.floor(b*d/7)+1);}
+function intervalLen([l,h]){let x=[h[0]*l[1]-l[0]*h[1],h[1]*l[1]],g=gcd(...x);return x.map(t=>t/g);}
+function menu(X,L,stop){let num=r===1?L[1]:6*r*L[1],den=r===1?7*L[0]:7*(7-r)*L[0];if(!Number.isSafeInteger(num)||!Number.isSafeInteger(den))throw Error('unsafe bound');let lim=Math.floor(num/den);while((lim+1)*den<=num)lim++;while(lim*den>num)lim--;stats.bound=Math.max(stats.bound,lim);if(lim>10000)return null;
+let C=[];let[l,h]=X,delta=h[0]*l[1]-l[0]*h[1];for(let z=missing;z<=lim;z+=missing){if(forbidden.has(z))continue;function J(p){let[a,b]=p,v=z*a,k=Math.floor(v/b),t=v-k*b;return 2*k*b+Math.min(14*t,b)+Math.max(0,14*t-13*b);}
+let lhs=r*(J(h)*l[1]-J(l)*h[1]),rhs=14*z*delta;if(!Number.isSafeInteger(lhs)||!Number.isSafeInteger(rhs))throw Error('unsafe mass');if(lhs<rhs)continue;C.push(z);if(C.length>stop)return undefined;}return C;}
+let choices=menu(X,L,Infinity);if(choices===null){stats.unresolved.push({reason:'limit',m:[...m],W,r,F});return;}if(!choices.length){stats.deadMenu++;return;}
+if(r===1){for(let z of choices){stats.tested++;let H=subtract(G,z);if(H.length){stats.phaseReject++;continue;}stats.maxSpeed=Math.max(stats.maxSpeed,z);complete(m,[...W,z].sort((a,b)=>a-b),0,H);}return;}
+let ranked=G.map(X=>({X,L:intervalLen(X)})).sort((a,b)=>compare(b.L,a.L));for(let o of ranked.slice(1,4)){let C=menu(o.X,o.L,choices.length);if(C&&C.length<choices.length)choices=C;if(!choices.length){stats.deadMenu++;return;}}
+for(let z of choices){stats.tested++;stats.maxSpeed=Math.max(stats.maxSpeed,z);complete(m,[...W,z].sort((a,b)=>a-b),r-1,subtract(G,z));}}
+
+
+const pop=x=>{let n=0;while(x){x&=x-1;n++}return n};
+for(let U=0;U<8192;U++){let unknown=b=>!!(U&(1<<(b-1)));let force=0;for(let j=0;j<E.length;j++){let[b,d]=E[j];if(unknown(b)||unknown(d))force|=1<<j;}if(pop(force)>k)continue;
+let cap=Array(14).fill(0),ok=true;for(let b=1;b<14;b++)if(!unknown(b)){let C=0;for(let[d,j]of inc[b])if(!unknown(d))C=Math.max(C,Math.floor(d/(14-b)));if(!C){ok=false;break;}cap[b]=C;}if(!ok)continue;stats.patterns++;if(U)stats.unboundPatterns++;
+let m=Array(14).fill(0);function rec(b,F0){if(pop(F0)>k)return;if(b===14){if(pop(F0)!==k)return;for(let d=1;d<14;d++)if(!unknown(d)&&!inc[d].some(([e,j])=>!(F0&(1<<j))))return;stats.raw++;if(U)stats.rawUnbound++;F=F0;let W=[...new Set(m.slice(1).map((x,i)=>x*(i+1)).filter(Boolean))].sort((a,b)=>a-b);for(let i=1;i<14;i++)if(m[i]&&W.find(z=>z%i===0)!==i*m[i])return;stats.inventories++;if(U)stats.unboundInv++;seen.clear();let r=13-W.length;stats.free[r]=(stats.free[r]||0)+1;if(U)stats.unboundFree[r]=(stats.unboundFree[r]||0)+1;complete(m,W,r);return;}
+if(!cap[b])return rec(b+1,F0);for(let x=1;x<=cap[b];x++){m[b]=x;let mask=F0;for(let[d,j]of inc[b])if(d<b&&m[d]&&bad(m,b,d))mask|=1<<j;rec(b+1,mask);}m[b]=0;}
+rec(1,force);}
+return stats;}
+
+
+for(const k of [10,11]) console.log(JSON.stringify(calc(k)));

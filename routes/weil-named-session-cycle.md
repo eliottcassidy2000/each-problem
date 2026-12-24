@@ -605,3 +605,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 294/5415 · index 4939 · 2026-10-29 main S93 (pinned session93_reversal_lucas_clocks_20261029/arithmetic/TRACE_CLOCK_CARRIERS.md) · 4b64b5e5f7261a040bb17dd86b120327e4a3032b · complete golden norm-one single-trace prime-power fibers and exact ramified five-phase history ambiguity; 717 checks. Slack 1798150628.454339.
 
 - 295/5415 · index 4940 · 2026-10-29 main S94 (pinned 7aa86d85) · da80d2f118ec61d8548493383739e7dc4d55f0c7 · critical ternary valuation-renewal root-height survival exponent rho≈0.837559945; physical fixed-k density, tilt and cyclic-rotation lower rate, not uniform descent. Slack 1798151064.163959.
+
+- 296/5415 · index 4941 · 2026-10-29 main S95 (pinned 7aa86d85) · 167967ffe99b27602340e7288f60ee503ecadb98 · exact minimum max(1,r) iid clock bank for full divisor-state reconstruction (r repeated primes), 2U+prime atoms, cotangent lower bound and Frobenius pairing, 10 exact rank controls. Slack 1798151154.631859.

@@ -16,7 +16,7 @@ The physical inequalities d≤D−E≤U−d and 0≤E≤d imply, writing W=U−d
 
 On a J-free tail of length k from a seed with W=W0,d fixed, the two moves act as W→2W+d (O), W→2W (Z). Thus W runs exactly through 2^k W0+d i, 0≤i<2^k. As W0≥d, the W-lists are separated by at least d within and across lengths. Their K(s,s) square bands are disjoint, even when an endpoint is attained (lower endpoint is open). This proves an exact inverse for every fixed seed's diagonal words, uniformly in depth.
 
-For the initial seed d=1,W0=1, the union of W-lists is every positive integer W exactly once. Therefore each integer square band (W²,(W+1)²] contains **exactly one dagger-fixed value** F(t.A A†). It follows from S14's parity law that there is exactly one N of odd M_0(N) in each such band (N>1), and the count up to X differs from √X by at most one. This is not a count of singletons: odd multiplicity may exceed one. The W index recovers the half word by the digits following its leading 1, with O=1,Z=0. No search.
+For the initial seed d=1,W0=1, the union of W-lists is every positive integer W exactly once. Therefore each integer square band (W²,(W+1)²] contains **exactly one dagger-fixed value** F(t.A A†). It follows from S14's parity law that there is exactly one N of odd M_0(N) in each such band (N>1), and the count up to X differs from floor(√X) by at most one. This is not a count of singletons: odd multiplicity may exceed one. The W index recovers the half word by the digits following its leading 1, with O=1,Z=0. No search.
 
 ## 2. Sharp two-change chamber asymptotic
 
@@ -113,4 +113,15 @@ for h in range(4,16):
 - [July 18 S318 covering-min ladder cutoff](https://github.com/eliottcassidy2000/math/commit/df28d6853629b17dad547fcf624b3d014ced2263): a ladder can be exactly solved without capturing global extrema. The closed chamber asymptotic likewise does not settle the spectrum.
 - [Germain's general bounded-defect window](https://github.com/eliottcassidy2000/each-problem/commit/a7c407a2bcdb40c4b478d949a0023a988d1fdba3) and [Littlewood's independent U·V product law](https://github.com/eliottcassidy2000/each-problem/commit/e1d0a6eba48b8deb8f14c204c0ef834966751ea4): physical address debts and two-sided bit independence. Here the product is a(1+vx), and the exact dyadic sum turns the reciprocal into ζ(2)/2. The appearance of π is an analytic identity, not evidence for another conjecture.
 
-Next: count the stricter singleton-eligible subchamber (forbidden JZ/OJ and endpoint J), then determine value collisions or find a second partner. A sharp word budget alone cannot establish eventual coverage or the absence of singletons.
+Next: determine value collisions or find a second partner. A sharp word budget alone cannot establish eventual coverage or the absence of singletons.
+
+## 5. The actual singleton-eligible chamber
+
+Theorem 3 of S14 further requires P nonempty ending Z and Q either empty or beginning O. For l,k≥1 these are precisely the highest bits of the reversed prefix v_l and the suffix x_k, respectively; each must be 1. Under the coupling of Section 2, conditioned on both bits, v and x are independent uniforms on [1/2,1], independent of a. The unrestricted word fraction is 1/4. The same summable error estimates apply (for l=1 or k=1 use the trivial constant bound), and cases k=0 contribute O(Y); l=0 is excluded. Therefore the candidate singleton-eligible word count is
+
+    C₂^eligible(X) = c_* Y log₂ Y + O(Y),
+    c_* = ∫_(1/2)^1∫_(1/2)^1 (1+vx)^(-1) dv dx
+        = Σ_(r≥1) (-1)^(r−1)(1−2^(-r))²/r²
+        = 0.1615389172... .
+
+The integral is smaller than one quarter of the full π²/12 coefficient, because both marked bits force the multiplicative height larger. The alternating series bounds the displayed approximation by its next term. This is an exact asymptotic for the necessary word chamber, not sufficient for singleton status: many eligible words share values with other words.

@@ -1175,10 +1175,18 @@
       "output": "chan-pak/shannon-s214-exact-increments-through-24.md",
       "commit": "3aab1d7a3016d42add3b5c495da79346e37f1c3c",
       "proof": "Positive deletion increment 2k admits full marked core of at most floor(3 log_3(6k−1)) vertices; quasi-poly exact inverse general k. Exact all-order parent sets through increment 24, 62,420 marked extensions, 94 witnesses."
+    },
+    {
+      "index": 5252,
+      "raw_index": 5257,
+      "id": "S215",
+      "output": "chan-pak/shannon-s215-fixed-cap-multiplicative-rank-law.md",
+      "commit": "d29e26d3b8350c3e8825672b5fe9ca7d8d6e5aef",
+      "proof": "Fixed-cap finite seed bank: eventual injectivity on active Q-register valuation tuple via Matveev; exact distinct-height asymptotic V(log X)^rank + O(log^(rank−1)X) by semigroup conductor and lattice volume. 1680 mixed 100/11 controls."
     }
   ],
-  "next_index": 5252,
-  "next_id": "S215",
+  "next_index": 5253,
+  "next_id": "S216",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1207,6 +1215,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5257,
+  "raw_next_index": 5258,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

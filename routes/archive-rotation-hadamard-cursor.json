@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 203,
-  "next_index": 5328,
+  "completed": 204,
+  "next_index": 5329,
   "completed_records": [
     {
       "index": 5125,
@@ -1866,6 +1866,16 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/cc49487bc1df240a3902c2ea508e9c41f16ac40e",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/465d65dcc514035d2ab296a724e01a1266518305",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/61b1f6f7cf15bd67aa5c88261131ab8a3821db80"
+    },
+    {
+      "index": 5328,
+      "raw_index": 5333,
+      "id": "S273",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/640a9f2f54a8f8b716da035b4fd0b58fe742694c",
+      "replay": "7083f8f6344ec9058c5887a0814a209a04cb5e01",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/8d72c864c54f96497b97c97d495fe2e2e3816844",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/de0727137ea6aa78adc09618130efffd4b35c814",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/8994c988ce2b153d46ebc90597bf0f0bf6c75155"
     }
   ],
   "initial_manifest_count": 378,
@@ -1884,6 +1894,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5333,
-  "next_id": "S273"
+  "raw_next_index": 5334,
+  "next_id": "S274"
 }

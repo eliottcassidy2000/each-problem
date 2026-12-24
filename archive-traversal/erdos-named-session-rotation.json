@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2495,
-  "next_id": "mac-mini:2026-06-27:S63",
+  "next_index": 2496,
+  "next_id": "mac-mini:2026-06-27:S64",
   "completed": [
     {
       "index": 2283,
@@ -2782,6 +2782,19 @@
         "fbaecf8ca5bceeef25a96f2d67c86860e8171242",
         "c9dc2cadcd1f263d81fcf27c2a61400389cbc3b4",
         "fccaf7aa310367f2c98a236da5aced968b92190c"
+      ]
+    },
+    {
+      "index": 2495,
+      "id": "mac-mini:2026-06-27:S63",
+      "source": "7867ec3aa498c1a68967acccda4676c941193122",
+      "output": "lonely-runner/erdos-named-02495-mac-mini-s63-named-pascal-degree-ladder.md",
+      "commit": "4285256b3f0128f177e50d8fe479a6c0470c3039",
+      "proof": "Exact named moment degree ladder 3,3,3,2 versus anonymous 4,3,3,2; 73 primal-dual pair certificates; named failures13,18,1,0 across 9438 rows",
+      "support": [
+        "635d41f6aa5023b4c74b88979681c347dfa6f066",
+        "e3c1fe2676a248bc1f0d310156e7f3e6cc839426",
+        "27482083708e624a4c9ec4ca6506a649d199b276"
       ]
     }
   ],

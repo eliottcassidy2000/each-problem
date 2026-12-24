@@ -655,10 +655,18 @@
       "output": "tournament-representation/shannon-s171-one-apex-strong-isometric-hamilton-memory.md",
       "commit": "94093a0dc263023d3609ca83d4a551c44a21ff4b",
       "proof": "one-apex strong extension of 5m profile-invisible seed storage, exact slot receiver, unlabelled edit distance equals Hamming by moved degree-band charge, one-vertex marked reads and error protection even unknown labels; 24 direct profile checks"
+    },
+    {
+      "index": 5187,
+      "raw_index": 5192,
+      "id": "S172",
+      "output": "tournament-representation/shannon-s172-arbitrary-connectivity-profile-memory.md",
+      "commit": "f32472622c6ca1fe68b8fd0889272f81af8a504a",
+      "proof": "arbitrary k-strong full-profile memory with exactly k added vertices minimum, unique k-cut, cyclic run Hamilton receiver, positive read profile contrasts; padded 5m+4k+5 construction exact unlabelled distance;48 direct H and725 band controls"
     }
   ],
-  "next_index": 5187,
-  "next_id": "S172",
+  "next_index": 5188,
+  "next_id": "S173",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -687,6 +695,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5192,
+  "raw_next_index": 5193,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2505,
-  "next_id": "mac-mini:2026-06-27:S73",
+  "next_index": 2506,
+  "next_id": "mac-mini:2026-06-27:S73b",
   "completed": [
     {
       "index": 2283,
@@ -2914,6 +2914,19 @@
         "1d1b9e37f8816542759d3794b492ca3772159493",
         "50e0ba302dafb3d681ca3af302062c0f2c8e4637",
         "47e64e0da899845eb4f48816275ef6772de9ac2b"
+      ]
+    },
+    {
+      "index": 2505,
+      "id": "mac-mini:2026-06-27:S73",
+      "source": "009e84522d0db7720cf91030e68f47f8fa2b9eb5",
+      "output": "lonely-runner/erdos-named-02505-mac-mini-s73-modular-joukowski-gate.md",
+      "commit": "9221961118e48c5cc0e66a856b76a80d76eda05b",
+      "proof": "Six-prime modular resultant certificate excludes every individual radius-circle root in all 9893 anchored laws; Newton violation proves nonreal Joukowski image in all, not only AP",
+      "support": [
+        "1869b303fb66b66c0a081d76cc315d2f7bfc39b3",
+        "1152ac1cd93010eb98d2525c1b5d4d916a8ee497",
+        "72f154ea7be20a7d0311e888a2b6d0c765c7f2f3"
       ]
     }
   ],

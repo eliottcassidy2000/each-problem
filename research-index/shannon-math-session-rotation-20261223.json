@@ -1879,10 +1879,18 @@
       "output": "tournament-metagraph/shannon-s284-biased-newborn-fracture-and-permanent-clock.md",
       "commit": "cbd3b7dc1315022280f14f579da77add58cf5e34",
       "proof": "Biased newborn fracture exact run moments, entire-future coupling epsilon, mean extinction clock and Poisson extremes (varying bias allowed for old pairs), 116580 literal signatures."
+    },
+    {
+      "index": 5340,
+      "raw_index": 5345,
+      "id": "S285",
+      "output": "tournament-metagraph/shannon-s285-weighted-stellohedral-geodesic-retention.md",
+      "commit": "ba0514ca8a11dc7340279b115bf2cb465480b8db",
+      "proof": "Weighted stellohedral retention cut; exact nested optimizers and monotonic tariff phase transition."
     }
   ],
-  "next_index": 5340,
-  "next_id": "S285",
+  "next_index": 5341,
+  "next_id": "S286",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1911,6 +1919,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5345,
+  "raw_next_index": 5346,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

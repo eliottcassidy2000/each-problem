@@ -73,3 +73,20 @@ For fixed odd p≥3 and fixed r, let M be the least p-power ≥r. As N=p^j→∞
 F(p,N,r) = (U(p,M,r)/2) W^N + O(p^r W^N (V/W)^(N/M)).
 ```
 This exhibits a SECOND nested binary filtration within the dominant weight terms. For example fixed r<p gives U=2 by the degree-p−1 binary obstruction, so F~W^N. At r=p the low code is all functions on p sites, U=2^p, and the leading coefficient jumps to 2^(p−1). This distinguishes the limited second-degree mass from the leading physical shape count. The asymptotic is for fixed r; no uniform claim when r scales with N.
+
+## Sharp logarithmic dominant-mode scale (beyond the concurrent o(sqrt N) bound)
+Cauchy's [growing-r extension](https://github.com/eliottcassidy2000/each-problem/commit/34ba0e341e299ef6bb8999a57bed7a66869293ba) uses the simple count p^r times the minimum noncentral repetition, enough for r=o(sqrt N). The actual Lucas fibre structure improves this to an asymptotically sharp logarithmic scale.
+
+Let p odd, M least p-power≥r, R=N/M, W maximum local weight, V largest noncentral weight, η=V/W<1, U unanchored binary words in C(M,r). For M>1,
+```
+1 ≤ F(p,N,r)/(U W^N/2) ≤ (1+p^p η^R)^(M/p).
+```
+The case M=1 has the direct constant-word formula and ratio ≤1+(p/2)η^N. In particular dominance is uniform whenever M η^(N/M)→0, including all r=o(N/log N), not only o(sqrt N).
+
+Proof: by Lucas, g on N addresses repeats the M-word R times. Normalize each repeated local weight by W^R. Its central weights are 1, noncentral at most δ=η^R. The anchor replaces a weight by κ(c)=a(c)/w(c), satisfying 1/p≤κ≤1; on the two central modes its sum is one. On length M write r−1=b(M/p)+(r'−1), b≥1 since M is minimal. Split the top digit into groups of p. If b<p−1, a central-only group has to be constant (otherwise a binary polynomial has degree p−1). The unconstrained lower columns supply all constant choices independently, because the first full block exists. So baseline is exactly 2^(M/p−1); each group has at most p^p allowed noncentral words, each paying at least δ, and summing over all conditional leading coefficients gives upper factor 2+p^pδ or 1+p^pδ for the anchored group. Ignore the residual leading-coefficient code for that upper bound; divide by baseline. If b=p−1, each possible leading coefficient admits at least one all-central row, and for the anchored row its baseline weight is ≥1/p. In each such row condition the perturbation is at most p^(p−1)δ (number of polynomials with that leading coefficient), so its multiplicative relative factor is ≤1+p^pδ. Multiply and sum over the unchanged leading-coefficient code. This proves the ratio bound.
+
+At r=M, the admissible low words are arbitrary, U=2^M, and anchor symmetry gives the EXACT ratio
+```
+F/(U W^N/2) = [1+(1/2)Σ_(c noncentral)(w(c)/W)^R]^M.
+```
+Indeed the unanchored single-site factor is Σ w(c)^R, and the anchored factor is exactly half this by pairing c,p−c (and c=0 contributes its half). Consequently dominance holds iff M η^R→0 along r=M, and if M η^R→λ∈(0,∞) the ratio tends to exp(νλ/2), ν=#noncentral c having w(c)=V. For p=3, η=2/3, ν=1; for p≥5 odd, η=(p−1)/(p+3), ν=2. It fails far below r proportional to N. This is the sharp subsequence transition near N/M≈ln M/ln(1/η), not just a union-bound scale. Exact 36 weighted code checks, including 9 full-code exact ratio checks for p=3,5 with R=1,p,p², pass using integer comparisons. No uniform necessity assertion for arbitrary partial r and no π implication.

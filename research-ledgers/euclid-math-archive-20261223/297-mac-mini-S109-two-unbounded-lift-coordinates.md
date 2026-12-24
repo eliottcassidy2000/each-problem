@@ -1,0 +1,20 @@
+# Pass 297 — shallow winding over a binary base
+
+Source [mac-mini S109](https://github.com/eliottcassidy2000/math/commit/c4405de19c2aed43afe197735dd1502dedb643c2), with [original safe interval proof](https://github.com/eliottcassidy2000/math/commit/956cddad1eb80407b42bf69ee6721db586c9f986) and [joint-climb backlog](https://github.com/eliottcassidy2000/math/commit/12fa4e20af24ccee702808bbc741ca0e66df9863). Source single-coordinate winding from AP is closed; its two-coordinate census has height cap 25 and more coordinates sampled. Previous rotation radius-five result is complementary, not the same family.
+
+**Theorem.** Let V={r+13h_r: 1≤r≤12, h_r≥0 integers}, and at most two h_r exceed 1. Then M(V)=max_t min_v ||vt|| >1/13, except V=[1,12] and V=2[1,12], which both have M=1/13. In particular every primitive nontrivial lift in this family has strict margin, even though up to all twelve coordinates can differ from the AP. There is no bound on the exceptional two heights.
+
+Proof: choose the set of indices i,j with h≥2 (i=j for exactly one), and set each of the remaining heights to zero or one. There are 12·2^11 + C(12,2)·2^10=92,160 such cores. A fixed safe interval of length L at threshold 1/13 loses at most 2L/13+2/(13w) to each unseen speed w. Thus with r unseen speeds ≥u, if u>2r/((13−2r)L), the union cannot cover the interval. Take the largest actual interval of the core as L. Clip for the next speed only up to the indicated finite cap, requiring its residue to be one of the remaining marked indices, and recurse. An open interval is sufficient because all inequalities are strict. All unresolved first coordinates are in [27,115]; after clipping, all unresolved second coordinates are ≤89. No empty interval occurred at any node. Checking all 4096 binary lifts (zero tall coordinates) gives exactly masks 0 and 1365, the latter lifts the odd residues to their even representatives and equals 2[1,12]. Both are tight by the AP formula and scaling.
+
+Exact replay (JavaScript, products safely below 2^53):
+```js
+function cmp(a,b){return a[0]*b[1]-a[1]*b[0]}
+function cut(A,w){let C=[];for(const [a,b] of A){let j0=Math.max(0,Math.floor(w*a[0]/a[1])-1),j1=Math.min(w-1,Math.floor(w*b[0]/b[1]));for(let j=j0;j<=j1;j++){let c=[13*j+1,13*w],d=[13*j+12,13*w],x=cmp(a,c)>0?a:c,y=cmp(b,d)<0?b:d;if(cmp(x,y)<0)C.push([x,y])}}return C}
+function cap(G,r){let L=[0,1];for(let [a,b] of G){let l=[b[0]*a[1]-a[0]*b[1],b[1]*a[1]];if(cmp(l,L)>0)L=l}return L[0]===0?Infinity:Math.floor(2*r*L[1]/((13-2*r)*L[0]))}
+let stats=[0,0],caps=[0,0],fails=[],cores=0;
+for(let i=1;i<=12;i++)for(let j=i;j<=12;j++){let P=Array.from({length:12},(_,k)=>k+1).filter(v=>v!==i&&v!==j),r=i===j?1:2;for(let m=0;m<1<<P.length;m++){let G=[[[0,1],[1,1]]],V=P.map((v,k)=>v+13*(m>>k&1));for(let w of V)G=cut(G,w);cores++;if(!G.length){fails.push({i,j,V});continue}let C=cap(G,r);caps[0]=Math.max(caps[0],C);for(let u=27;u<=C;u++){let rr=u%13;if(rr!==i&&rr!==j)continue;stats[0]++;let H=cut(G,u);if(!H.length){fails.push({i,j,V,u});continue}if(r===1)continue;let D=cap(H,1);caps[1]=Math.max(caps[1],D);for(let w=u+1;w<=D;w++)if(w%13===(rr===i?j:i)){stats[1]++;if(!cut(H,w).length)fails.push({i,j,V,u,w})}}}}
+console.log({cores,stats,caps,fails}); // 92160, [47444,214], [115,89], []
+let fail=[];for(let m=0;m<4096;m++){let G=[[[0,1],[1,1]]];for(let i=0;i<12;i++)G=cut(G,i+1+13*(m>>i&1));if(!G.length)fail.push(m)}console.log(fail); // [0,1365]
+```
+
+Exact cutoff logic from [pass 296](https://github.com/eliottcassidy2000/each-problem/commit/e83b6fa520cd0d596995c0746603b6c73907dced) and [atlas card](https://github.com/eliottcassidy2000/abstract-structures/blob/dbc5aa8ed989e44b51d5931e1702407b241f7487/concepts/periodic-interval-tail-elimination/README.md). Peer's [literal pair overlap improvement](https://github.com/eliottcassidy2000/each-problem/commit/7279f7a81e5e5363cc39a3c1ed021fc249e9b140) offers a route to extending to three or more high coordinates. The result covers all lifts with at most two tall coordinates, not the full shallow branch, and does not prove the full LRC or its stability conjecture.

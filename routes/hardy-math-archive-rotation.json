@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5400,
+  "next_index": 5401,
   "completed": [
     {
       "index": 5227,
@@ -1047,6 +1047,12 @@
       "id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
       "commit": "8e343a1c46b40acb6374e0970e586f75d0155771",
       "path": "pi-digits/hardy-first-nonsurjective-section-period.md"
+    },
+    {
+      "index": 5400,
+      "id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
+      "commit": "d9e20c06159f59d55a06284d110bf1375ad62fe2",
+      "path": "pi-digits/hardy-binary-complement-two-hole-circular-profile.md"
     }
   ],
   "initial_manifest": {

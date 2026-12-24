@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 70,
+  "next_index": 71,
   "completed": [
     {
       "index": 5227,
@@ -1545,6 +1545,12 @@
       "id": "opus:2026-03-06:S12",
       "commit": "55d7cedb5f83884f9634dfeda335bf98a7d2988a",
       "path": "tournaments/hardy-paley-safe-prime-odd-cycle-packing-orbit-divisibility.md"
+    },
+    {
+      "index": 70,
+      "id": "opus:2026-03-06:S15",
+      "commit": "a7e94e309637dd0ac83fe1bce5b271e3c639768e",
+      "path": "tournaments/hardy-degree-two-cycle-packing-double-root-classification.md"
     }
   ],
   "initial_manifest": {

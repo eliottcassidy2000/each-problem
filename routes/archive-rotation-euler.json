@@ -2615,9 +2615,13 @@
     {
       "session": "opus:2026-03-14:S71j",
       "path": "chan-pak/archive-20260314-weighted-strand-root-exact-tail.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71k",
+      "path": "moore-graphs/archive-20260314-baer-spread-line-wall.md"
     }
   ],
-  "next": "425f8b93047163c577a87901b8c85bcd5e050ada",
+  "next": "ce6c491aedaa091d164e0bc86229669c0ed8622f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2638,7 +2642,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71k",
+  "next_session_id": "opus:2026-03-14:S71l",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

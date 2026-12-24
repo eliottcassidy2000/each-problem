@@ -1,0 +1,26 @@
+# Transfer 0155–0157: a good-vertex-free tournament with third Betti number one
+
+Manifest entries 155–157 of the [pinned inventory](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv).
+- [S45: seesaw and 2-path fibers](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-103-from-kind-pasteur-2026-03-09-kind-pasteur-s45-seesaw-deep.md). Each forbidden shortcut contributes one equation on its own endpoint fiber. The direct dimension is binom(n,3)+2c₃−e_cyc, with e_cyc the number of arcs in at least one directed triangle. The archive's all-odd Boolean claim is explicitly superseded by S46.
+- [S46: good-vertex induction](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-104-from-kind-pasteur-2026-03-09-kind-pasteur-s46-beta3--1.md). Finite evidence was offered for finding a vertex whose deletion kills H₃. The unconditional proposed step fails on the reducible witness below.
+- [S47: inclusion and hereditary seesaw](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-114-from-kind-pasteur-2026-03-09-kind-pasteur-s47-i-injectiv.md). The corrected map compares nonzero H₃ on both sides. Our witness satisfies this stronger retention law for every deletion, while showing retention can be ubiquitous.
+
+## Ordinal join, integral chain version
+
+For nonempty loopless digraphs A and B write A→B for their ordinal join (all cross-arcs A→B). Write Ω̃ for the augmented GLMY path chain complex, with the empty path in degree −1. Then the augmented join complex has degree k equal to the direct sum of Ω̃_i(A)⊗Ω̃_j(B) with i+j+1=k. Indeed, every allowed path has exactly one ordered split into its A and B runs, either possibly empty. A forbidden face is internal to one run (cross shortcuts are always present); its run lengths and the side containing the forbidden pair identify the source summand uniquely. Within a summand the kernels in the two tensor factors intersect in their tensor product: each allowed integral path module splits over its invariant subgroup because the image of the forbidden-face map is free. The deletion differential is the augmented tensor differential with sign (−1)^(i+1) on the B part. This is natural under deletions within either factor while both stay nonempty.
+
+In a tournament, the chain statement applies recursively to the unique ordered strongly connected components. A singleton component kills all reduced homology by its contractible augmented complex. Over a field, the join has H̃_k given by the shifted tensor-product homology without Tor.
+
+## Ten vertices refute the unrestricted good-vertex lemma over every field
+
+Let R be the regular cyclic tournament on Z/5: arcs a_i:i→i+1 and b_i:i→i+2. At the level of the edge group modulo 2-path boundaries, the transitive triples give b_i=a_i+a_(i+1). The only multi-path forbidden endpoint fibers occur for distance 3; the two paths give the same sum of three a-edges after replacement. Distance 4 has a unique 2-path and gives no boundary. Consequently H₁(R;Z)=Z, represented by the full a-cycle.
+
+Delete 0. Surviving a-edges are a₁,a₂,a₃, and b₁,b₂,b₄ survive. The relations eliminate b₁,b₂ and leave the four-edge cycle a₁+a₂+a₃+b₄; the only possible nontrivial comparison is for endpoints 1 and 4 and reduces to zero. This cycle maps to the full a-cycle since b₄=a₄+a₀. Rotation gives an H₁ isomorphism for every deletion.
+
+Now T=R→R. The two factors and their deletions are connected as undirected graphs, so there are no lower-degree reduced groups of either factor. Thus H₃(T) is the tensor product of the two H₁'s, and H̃₂(T−v)=0 for every v. Natural tensor inclusion implies H₃(T−v)→H₃(T) is an isomorphism for every v and H₃(T,T−v)=0. These conclusions hold integrally and over every field. This does not disprove the bound H₃≤1 or the good-vertex premise restricted to strongly connected tournaments. It shows why that restriction is required before attempting that induction.
+
+Finite check over F₂: enumerate all labeled tournaments, and compute H₁ as the cycle rank minus the rank of transitive-triple boundaries and differences of the 2-path boundaries sharing one forbidden shortcut. For n=1..6 the counts with H₁=1 that retain H₁=1 after every deletion are 0,0,0,0,24,960. Thus n=10 is least among nonstrong examples over F₂: H₃ needs exactly two nonsingleton components with nonzero H₁, and each must retain H₁ after all deletions.
+
+## Cross-session bridge
+
+[Atlas: marked objects and forgotten structure](https://github.com/eliottcassidy2000/abstract-structures/blob/main/atlas/hardy-cross-session-index.md). A named split must be retained before comparing local deletions. [Hadamard's finite survivor observer](https://github.com/eliottcassidy2000/each-problem/commit/1c086d1cab224772fe60dfaa96808c9afdf8a308) likewise derives field-independence from a physical decomposition (time-indexed blocks there, unique run split here), not a rank computation over a favored field. The determinant-one argument is not transferred wholesale: here the relevant witness is an actual integral generator with natural inclusion.

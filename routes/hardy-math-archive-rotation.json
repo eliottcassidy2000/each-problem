@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 1,
+  "next_index": 2,
   "completed": [
     {
       "index": 5227,
@@ -1131,6 +1131,12 @@
       "id": "kind-pasteur:2026-03-05:S1",
       "commit": "06a13406f11bfddca4d47bfe0b6bf06cefd341bb",
       "path": "tournaments/hardy-drt-three-four-cycle-deletion-law.md"
+    },
+    {
+      "index": 1,
+      "id": "kind-pasteur:2026-03-05:s2",
+      "commit": "f3bfd4bf4badb92f36650588126837afc933dbb9",
+      "path": "tournaments/hardy-ternary-curl-error-distance-drt.md"
     }
   ],
   "initial_manifest": {

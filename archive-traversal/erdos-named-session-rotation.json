@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2432,
-  "next_id": "codex:2026-06-27:S243",
+  "next_index": 2433,
+  "next_id": "codex:2026-06-27:S244",
   "completed": [
     {
       "index": 2283,
@@ -1963,6 +1963,19 @@
         "f49658382bf4cb4b5acd0947d4e7385a24094abb",
         "746d59ab927b953a6eac47ffef3c1ef9ad71650e",
         "ad726b4f040ad0423fa3e59770c726c6059aba4c"
+      ]
+    },
+    {
+      "index": 2432,
+      "id": "codex:2026-06-27:S243",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02432-s243-pell-apex-transport-global-escape.md",
+      "commit": "e2c87bd7a897de5a3b06e27b4fd9ba0ddd1a4a28",
+      "proof": "Actual 29/70 Pell endpoint; all-height determinant local apex transport while global maximin→1/2",
+      "support": [
+        "c2660dde7895df20e74b22ee702a8f0a9285613b",
+        "b6401375f5b9a18ee7b46aaca57fa706b8f09ce2",
+        "4e48da6c2336c092a6bba516a818d54aa0d87b43"
       ]
     }
   ],

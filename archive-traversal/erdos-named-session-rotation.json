@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2524,
-  "next_id": "kind-pasteur:2026-06-28:s256",
+  "next_index": 2525,
+  "next_id": "kind-pasteur:2026-06-28:s256b",
   "completed": [
     {
       "index": 2283,
@@ -3163,6 +3163,19 @@
         "f9749cbaf22d0a875af632710e1e624db2e4a779",
         "2de7facac63dffe66424cd74ff25f21c248aa7da",
         "c77a19f7207aaf53518b0c5f2c47b12c182ab306"
+      ]
+    },
+    {
+      "index": 2524,
+      "id": "kind-pasteur:2026-06-28:s256",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470",
+      "output": "lonely-runner/erdos-named-02524-kps-s256-quadratic-projection-energy.md",
+      "commit": "cacb34cf85d1db28bade982d89fe47de59803822",
+      "proof": "Quadratic subfield projection and exact within-character-class lost embedding energy; real sign obstruction",
+      "support": [
+        "7441f57ae4fe3c57d8efeaf25ec46384f1a8e428",
+        "588d8c57c3eb7550f07516ca18960c35eaa20bbf",
+        "6939ce35e34b6131cd0273ebf2b21bcc04dc80b3"
       ]
     }
   ],

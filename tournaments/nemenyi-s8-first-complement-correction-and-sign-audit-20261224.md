@@ -1,0 +1,15 @@
+# S8 transfer: the first omitted complement correction and a sign audit
+
+Source [March 5 S8](https://github.com/eliottcassidy2000/math/commit/07c506440b9c28811ba7d2f4b4dc690181c5220d); specifically [the corrected n=8 script](https://github.com/eliottcassidy2000/math/blob/07c506440b9c28811ba7d2f4b4dc690181c5220d/03-artifacts/code/sympy_proof_n8.py). Its new full A-clique formula is right with gained-minus-lost, but the script still computes HT-HTp rather than HTp-HT. That is a distinct sign bug, visible without running the expensive expansion. The earlier historic S8 audit did not fix it.
+
+Let T' flip arc i->j. For each odd cycle support and directed ordering using the flipped arc, take gained-minus-lost indicator g_C-l_C. The exact OCF consequence is
+ H(T')-H(T)=2 sum_C (g_C-l_C) H(T[V minus C]).
+Proof: unchanged cycle packs cancel; any changed pack contains precisely one cycle using the marked edge. All other cycles form an arbitrary disjoint odd-cycle pack on the complement. This also holds for complementary real arc weights by multiaffinity of both sides. No assumption of equality separately on each subset in the archived even-odd split is needed.
+
+At n=8 the simplified formula weighting triangles fully but all cycles of length 5 or more by one fails by
+ 4 sum_{C: |C|=5} (g_C-l_C) 1[complement is a directed triangle].
+The only new complement size is three. At general n, the correction when all cycles of length >=L (L odd) use unit weights first becomes possible at n=L+3, and is exactly the same expression with |C|=L. This is a named disjoint-cycle correction, not a trace correction.
+
+Sharp family at every such n: take a transitive L-vertex block 0,...,L-1, a directed triangle on the final three vertices, and all cross arcs from the first block to the second. Reverse 0->L-1. The large block has precisely one new spanning directed cycle (ascending order then return), and no old one. There are no mixed cross-block directed cycles. Thus the omitted correction is +4, regardless of odd L>=5. For L=5 exact subset DP gives H(T)=3, H(T')=27, with H of the first block 1 and 9. The full delta is +24; simplified delta is +20. This example simultaneously shows the sign bug (HT-HTp=-24 versus the correct +24) and omission bug (20 instead of 24).
+
+General formula for the same first block after the reversal: there are binom(L-2,k-2) new directed k-cycles for every k>=3, all with the return edge. Any two such cycles intersect; hence H(block)=1+2 sum_{odd k>=3} binom(L-2,k-2)=1+2^{L-2}. It follows that the full delta at n=L+3 is 3·2^{L-2}. This provides an infinite exact regression bank for the original polynomial script. Compare [the peer's modular substitution Pfaffian](https://github.com/eliottcassidy2000/each-problem/commit/632245255b5b60550d637ceaf9856bfa23f29ffb): here the ordered two-shore Hamilton product is exact because arcs across the shores are all one-way, and the independent complement triangle contributes the missing factor. This is not the general H>=|Pf| inequality.

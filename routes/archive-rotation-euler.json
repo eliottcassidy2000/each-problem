@@ -1691,9 +1691,13 @@
     {
       "session": "kind-pasteur:2026-03-07:S39b",
       "path": "tournament-tiling/archive-mar07-kps-s39b-sixth-walk-overlap.md"
+    },
+    {
+      "session": "opus:2026-03-07:S31",
+      "path": "tournament-tiling/archive-mar07-opus-s31-master-root-interlacing.md"
     }
   ],
-  "next": "0e3faefad1a21ac09581c7d3af0b433784f8529b",
+  "next": "58b4b2f46cd558e454b6d052eb679f41d22e66e8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1714,7 +1718,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S31",
+  "next_session_id": "opus:2026-03-07:S32",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–580 read**, next 581. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–800 read**, next 801. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -143,3 +143,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 - Introduction lines 361–580, Dec 24 00:00 UTC: read arrival correction measure, exact date profile, conditional phase law, examples and central-date averaging. [Phase sampling and rational-slice extension](https://github.com/eliottcassidy2000/each-problem/commit/8ffec6b2f376df898cf59a69ffe90e1dce6ee1ce). Next 581.
 - Full [Lagrange fixed offset proof](https://github.com/eliottcassidy2000/math/blob/d9a6d7ba82e2aa131f563881cec71049ae937bda/research/lagrange-plasma-fixed-offset-two-completion-fence.md) and [closed-base Cantor proof](https://github.com/eliottcassidy2000/math/blob/812377c551c9883ac41236c54318c2fb2cc52117/research/lagrange-plasma-closed-power-base-cantor-dimension.md) read; exact rational full-overlap fence and phase mixture theorem linked above. Peer source receipts not credited as extra Plasma lines.
+
+- Introduction lines 581–800, Dec 24 00:05 UTC: general weighted clocks, inverse path reading, phase/clock mixture identification, moment thresholds, target equivalence. [Quantitative finite phase grid and sparse smooth exponent obstruction](https://github.com/eliottcassidy2000/each-problem/commit/64cf7ac967b6f9350d297cf2563a5f4fd7da3037). Next 801.
+- Full [Lagrange full-phase positive-base fence](https://github.com/eliottcassidy2000/math/blob/7a9039fe865bcef2df761c182aae2dd2cf6ff462/research/lagrange-plasma-full-phase-positive-base-fence.md) and [smooth denominator entrance proof](https://github.com/eliottcassidy2000/math/blob/17e2f5641b33601cac9190cb9406568321d620a4/research/lagrange-plasma-smooth-denominator-integral-entrance.md) read; all-height sparse exponent extension linked above. His progression-exclusion note remains next peer reading.

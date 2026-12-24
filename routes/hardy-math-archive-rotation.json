@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 74,
+  "next_index": 75,
   "completed": [
     {
       "index": 5227,
@@ -1569,6 +1569,12 @@
       "id": "opus:2026-03-06:S18",
       "commit": "df4f77cca86b810d9bac31fd8b56eeb2f59634c2",
       "path": "tournaments/hardy-single-return-odd-cycle-polynomial-nonreal-all-orders.md"
+    },
+    {
+      "index": 74,
+      "id": "opus:2026-03-06:S19",
+      "commit": "a059c55a910e32aeb0f8d90def8a803fd91a295a",
+      "path": "tournaments/hardy-single-return-claw-spectrum-and-triangle-root-transition.md"
     }
   ],
   "initial_manifest": {

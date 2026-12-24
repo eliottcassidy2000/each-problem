@@ -718,11 +718,15 @@
     {
       "id": "kind-pasteur:2026-11-13:S29",
       "commit": "3d0c2f2271d7f73758ed8187e8e07226df8d853b"
+    },
+    {
+      "id": "kind-pasteur:2026-11-13:S30",
+      "commit": "9e93342294178b94fd0a7aa5984acc43c5034ce0"
     }
   ],
-  "next_id": "kind-pasteur:2026-11-13:S30",
-  "next_index": 5350,
-  "coverage_note": "172/5413 consecutive unique historical sessions verified, source read-only; November 13 KPS S29 exact buffered arc-deck permutation and SC fiber counts. Next kind-pasteur:2026-11-13:S30.",
+  "next_id": "S290",
+  "next_index": 5351,
+  "coverage_note": "173/5413 consecutive unique historical sessions verified, source read-only; November 13 KPS S30 Monsky-zero spectrum through3501. Next S290.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -745,5 +749,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "6596bf18f0b6c6995cff2697d6bdf9d57773ba79"
+  "next_source": "05-knowledge/results/session290_core_descent_20261113"
 }

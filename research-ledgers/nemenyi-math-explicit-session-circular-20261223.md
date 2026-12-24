@@ -571,4 +571,7 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 | 274 | 5303 | S261 | [Explicit rooted forbidden order bound](../chan-pak/nemenyi-s261-explicit-forbidden-order-bound.md) — f30162bb61fe231872ed2f4f568abf552df875d5 |
 | 275 | 5304 | S262 | [Parity-compressed cover profile wrapper decoder](../chan-pak/nemenyi-s262-parity-profile-wrapper-decoder.md) — 580f6ea9a2bc142f1dc5f779f9ba7aeafa54a045 |
 
-Current next index **5305 = S263**, completed **275/5432**.
+| 276 | 5305 | S263 | [Infinite independent valuation species](../chan-pak/nemenyi-s263-infinite-valuation-species.md) — 903445f6cb308c81b484f8ae83a3f8562fadc0bb |
+| 277 | 5306 | S264 | [Lossless shared-root word encoder](../chan-pak/nemenyi-s264-lossless-shared-root-word-encoder.md) — 2ffebd3871fd32523a50b0f80ea8049a617a12ef |
+
+Current next index **5307 = S265**, completed **277/5432**.

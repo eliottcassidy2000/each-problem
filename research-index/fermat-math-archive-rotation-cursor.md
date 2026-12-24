@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **235/7425**. Next expanded **6171**, base 1469 overnight_chanpak_moore_20261126. Wrap at 7424→0 until 5936.
+Completed **236/7425**. Next expanded **6172**, base 1470 pollock_chanpak_literal_parity_cube_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -261,3 +261,4 @@ Completed **235/7425**. Next expanded **6171**, base 1469 overnight_chanpak_moor
 | 6168 | 1466 | null_boundary_baryon_radial_jacobian_20261126 | [All-color iterated Borel resummation](https://github.com/eliottcassidy2000/each-problem/commit/cd1c5d4597d606ab0f0c91e29ddb51a6439efc77) |
 | 6169 | 1467 | odd_pair_matrices_moore_gram_and_pollock_fibers_20261126 | [Sharp 5040 quintic root-product gap](https://github.com/eliottcassidy2000/each-problem/commit/103895342d7e4f7a33a7328a83d92b5b330146d8) |
 | 6170 | 1468 | ordowski_cfh_response_frontiers_20261126 | [Complete signed-power clock and lift cutoff](https://github.com/eliottcassidy2000/each-problem/commit/ce30714f6adca6469351d3fd5df5bb7ce7bdb528) |
+| 6171 | 1469 | overnight_chanpak_moore_20261126 | [Quadratic same-arm fork ceiling](https://github.com/eliottcassidy2000/each-problem/commit/fe628727cfe15c054340a97bfcbd5b3585d11216) |

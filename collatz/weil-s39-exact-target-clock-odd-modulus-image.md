@@ -6,7 +6,7 @@ Weil lap 222/5415; index4867 Oct23 S39, signed phases and prime cylinders. [Inhe
 
 For sign ε=±1, valuation word of length r, total A and usual carry B, put C=2^A+3B, D=3^(r+1), L=2·3^r. Choose a positive b₀ in the unique residue phase modulo L with 2^(A+b₀)y≡εC (mod D), sufficiently large for n₀>0. Define N=2^(A+b₀)y and Q=2^L. Then every k≥0 gives a genuine positive odd trajectory
     n_k=(NQ^k−εC)/D
-with the prescribed prefix, final exponent b₀+Lk, and endpoint y. In particular n_k+n? is not a linear progression. The correct integer recurrence is
+with the prescribed prefix, final exponent b₀+Lk, and endpoint y. In particular the sequence of starts is not an arithmetic progression. The correct integer recurrence is
     n_(k+1)=Q n_k+E, E=ε C(Q−1)/D.
 Since v₃(Q−1)=r+1 and 3∤C, the additive step E is a 3-adic unit.
 

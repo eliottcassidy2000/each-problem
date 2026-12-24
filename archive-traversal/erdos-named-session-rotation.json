@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2479,
-  "next_id": "kps:2026-06-27:S31af",
+  "next_index": 2480,
+  "next_id": "kps:2026-06-27:S31ag",
   "completed": [
     {
       "index": 2283,
@@ -2574,6 +2574,19 @@
         "5178a569a8efa4790cea02e78d730f2098238523",
         "236591c7f7d52bdf8aba833b267d3e69851f42c3",
         "51dc7768c07a4abd245bbe89e22ec8921bd0c10e"
+      ]
+    },
+    {
+      "index": 2479,
+      "id": "kps:2026-06-27:S31af",
+      "source": "a4cda971d27e2264dacbe66f23ff4582c27d2682",
+      "output": "lonely-runner/erdos-named-02479-kps-level7-solo-event-prime-sieve.md",
+      "commit": "20f2191e0f51714e84d2fec3a531daf060de1f7b",
+      "proof": "Six level-7 carriers: exact solo rounding-event divisor sieve; all primes except 11,13,23 under distinct-carrier/residual prime hypothesis; 37 non-tiling and 2850 exact witnesses",
+      "support": [
+        "ae8531f37e29ce07d27401a889b0c0b02f09a7a9",
+        "9096cda7fe5dc458fad699d7a3efef60ee9a4d8b",
+        "c64ff4e8f387028c5b2bb69ab13ca6f16a93d3e1"
       ]
     }
   ],

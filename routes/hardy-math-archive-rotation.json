@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5367,
+  "next_index": 5368,
   "completed": [
     {
       "index": 5227,
@@ -849,6 +849,12 @@
       "id": "S307",
       "commit": "66d98cf175dde400e4bc7588fe2b05ad00b90a86",
       "path": "tournaments/hardy-archive-S307-prime-power-cover-orbit-ladder.md"
+    },
+    {
+      "index": 5367,
+      "id": "S309",
+      "commit": "8cdc6d5d79f282bd6ee3fa13d914ab0ecf801760",
+      "path": "chan-pak/hardy-archive-S309-migrating-clock-coprime-quotients.md"
     }
   ],
   "initial_manifest": {

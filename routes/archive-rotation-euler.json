@@ -2271,9 +2271,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S77",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s77-blue-parity.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S78",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s78-symmetric-fiber-centralizer.md"
     }
   ],
-  "next": "6452ad8b92171158d8a769947d59168aabb8f42a",
+  "next": "c6cd7a20784600770d69ceaf1b3b750076ce883f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2294,7 +2298,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S78",
+  "next_session_id": "kind-pasteur:2026-03-14:S79",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

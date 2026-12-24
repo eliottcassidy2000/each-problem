@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2537,
-  "next_id": "mac-mini:2026-06-28:S78",
+  "next_index": 2538,
+  "next_id": "mac-mini:2026-06-28:S79",
   "completed": [
     {
       "index": 2283,
@@ -3332,6 +3332,34 @@
         "139203511e2fc875d0098f97fedf9c3ad3367969",
         "ad3e26b2ddb5549916f5c55bd5fcfadd31a9f819",
         "62c4b67d3cf68cb1d13d6c1f939f4e6aa2117155"
+      ]
+    },
+    {
+      "index": 2537,
+      "id": "mac-mini:2026-06-28:S78",
+      "source": "3be806043bd1aa9ae7c0ab010f798ca88e16b6ad",
+      "output": "lonely-runner/erdos-named-02537-macmini-s78-persistent-gap-barcode.md",
+      "commit": "25bb9b50e7061de01da08acc959bd43d9d48c11d",
+      "proof": "Persistent exact marked-gap barcode, reflection parity, measure-zero correction; 5115 exact boards.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-s78-persistent-marked-gap-cycle.md",
+          "commit": "c3cc76221ff74f672535a9b389b4626966a06230",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s78-zero-measure-six-witnesses.md",
+          "commit": "6f4836e0ac437a8b6807d98abcfa5ba2075587fc",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s78-topology-to-marked-rational-intervals.md",
+          "commit": "a8cb69951620eb3cb93eafcf73f17df549fc110e",
+          "verified": true
+        }
       ]
     }
   ],

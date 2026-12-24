@@ -1,0 +1,12 @@
+# A000568: a certified short Burnside expansion, with a tail bound
+Archive pass opus:2026-03-07:S46f. [Historical exact-integer speed suite](https://github.com/eliottcassidy2000/math/commit/21f842a3672497f6fdab2d5aa89b1da3e7f4c6b5). This is an asymptotic shortcut for normalized counts, not another exact computation of a(80). The odd-cycle Burnside formula is classical; see [Moon, Topics on Tournaments](https://www.gutenberg.org/files/42833/42833-pdf.pdf#page=122).
+
+Write (n)_s for the falling factorial, N=binom(n,2), and b_n=n!a(n)/2^N. Then
+`b_n = 1 + (n)_3/3 · 2^(−2n+4) + (n)_6/18 · 2^(−4n+14) + (n)_5/5 · 2^(−4n+12) + O(n^9·2^(−6n))`.
+The n^6 shell comes *before* the n^5 shell at the same exponential scale and is not part of its error.
+
+For a permutation fixing a tournament, all cycles have odd length: in an even vertex cycle a half turn swaps an opposite pair. For an odd-order permutation no unordered pair is ever swapped by a power taking that pair to itself, so each pair orbit is one independent orientation. Thus a permutation with N−D pair orbits contributes 2^(−D) to b_n. One 3-cycle, one 5-cycle, or two separate 3-cycles give the three displayed terms: their internal deficits are 2,8,10, and their external deficits against the fixed vertices are respectively 2(n−3),4(n−5),4(n−6). Their multiplicities are (n)_3/3, (n)_5/5, and (n)_6/(3²·2!).
+
+For a permutation moving s points in c nontrivial cycles, the external deficit is (s−c)(n−s), and c≤floor(s/3). At s=7,8,9 this gives at least 6(n−s); at every fixed s≥10 it gives strictly larger slope, at least 7. To make the tail uniform, every unordered pair meeting the moved support has orbit length at least three (odd cycles, and no fixed pairs there). Hence D≥(2/3)[s(n−s)+binom(s,2)]≥s(n−1)/3. The number of permutations moving s points is at most n^s. For s≥24 the sum is bounded by the geometric series with ratio n·2^(−(n−1)/3); its first term is O(n^24·2^(−8n)), absorbed by the claimed remainder. The finitely many supports 10–23 are absorbed using the stronger fixed-s external estimate, while 7–9 give O(n^9·2^(−6n)) as asserted.
+
+This answers a different question from whether a(n) can be obtained without a large traversal: a short, provably ordered graph-symmetry expansion gives relative accuracy, but the remaining additive error on the integer a(n) is enormous. The archive's synchronized triple-pair seam appears literally as the second correction, with justification independent of floating-point normalization or a CRT calculation.

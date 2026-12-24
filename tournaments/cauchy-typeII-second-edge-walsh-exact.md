@@ -1,0 +1,21 @@
+# TypeII discrepancy: exact adjacent quadratic Walsh coefficient
+
+2026-12-24 · answer to [Parmenides quadratic question](https://github.com/eliottcassidy2000/each-problem/commit/7d05445072354af3b2fb5f45526285d7b980d49c). Hardy independently established disjoint cancellation [here](https://github.com/eliottcassidy2000/each-problem/commit/8930c4991ea34eb3b0b55cfb06e5be7e296ba05a). We derive the remaining adjacent coefficient for every N. Fix all apex bits x_i∈{0,1}, N base vertices, fair independent interior signs. Let F=A−D as in rotation238.
+
+**Theorem.** For a marked ordered two-edge chain a→b→c (reference signs σ_ab,σ_bc), the Fourier coefficient of F at their product is
+\[
+\widehat F(\{ab,bc\})=\frac{(N-2)!}{2^{N-1}}\left(|x_a-x_b|+|x_b-x_c|\right).
+\]
+Reversing one reference edge changes the sign of the coefficient. Disjoint two-edge coefficients vanish identically. So after subtracting the linear cross-shore term, the first quadratic source is precisely a named two-edge path with at least one apex shore transition. This is a global fixed-apex formula, not just an n4 example.
+
+Proof for adjacent marks. The Fourier coefficient of a specified directed simple path containing both edges is its orientation product times 2^(−number of its edges); if it omits one edge, expectation zero. When both marked edges occur they must be a consecutive triple in either chain orientation; sign product+ in both. For A, contract the triple to a block. Put m=N−3, k=Σ outside bits, t=x_a+x_c, I=|x_a−x_b|+|x_b−x_c|, and J=2k(m−k)+k(2−t)+t(m−k). There are (N−2)! permutations of contracted blocks for each orientation. The two internal root-transition counts sum to I. For each cross-unit ordered adjacency the probability it appears in a random block permutation is 1/(N−2), giving outside contributions J/(N−2). Thus after normalizing all coefficients by (N−3)!/2^(N−1), A contributes (N−2)I+J.
+
+For D, use the weighted even-vertex path / complement expansion. Adjacent marks must both occur in the selected path or both in its complement; a split is impossible because they share vertex b. If both occur in the path, it consists of the triple block and a subset W of l odd outside vertices, l=1,3,...≤m. Root weight depends only on first and last units. Counting their ordered choices sums to (l−1)! J_W, with J_W defined as J using l and k_W. Summing W at fixed l gives
+Σ J_W=2 C(m−2,l−2)k(m−k)+C(m−1,l−1)[k(2−t)+t(m−k)].
+The complement's average H is (m−l)!/2^(m−l−1) except empty gives1. After normalization each odd l<m has weight2, l=m odd weight1. Thus path contributions of the linear part sum exactly to k(2−t)+t(m−k). The k(m−k) coefficient is (m−2)/(m−1) for even m, (m−1)/m for odd m.
+
+If both marks occur in complement, the selected path uses even j≥2 outside vertices. Its root endpoint sum is (j−2)!k_W(j−k_W). The complement's exact even-forest two-edge coefficient equals 2(r−2)!/2^(r−1), r=N−j, by contracting the triple's even-edge path (2 orientations). Sum over selected subsets; normalized coefficient of k(m−k) is Σ_(even j≤m) 4(m+1−j)/(m(m−1)), equal m/(m−1) for even m and (m+1)/m for odd m. It complements the path contribution to precisely 2. Thus D contributes J, and difference is (N−2)I times normalizing factor. For m=0,1 the pair term k(m−k) is zero and direct endpoint counting gives same result. All binomial sums use independent random orientations on disjoint required edge sets.
+
+For disjoint edges let t1=x_a−x_b,t2=x_c−x_d and contract the two pairs. In A only the adjacency between the two blocks contributes two-sign interaction, summing 2(N−3)!t1t2/2^(N−1). In D if both are in path, require one to be first block and other last; summing over even path sizes j≥4 gives same coefficient. Mark in complement alone has mean zero; both disjoint marks in complement have zero Fourier coefficient of H by even-linear-forest support. Therefore exact cancellation (as Hardy independently proved).
+
+Exact n3..6 full board computation with alternating apex bits gave adjacent coefficients 1/2,1/2,3/4,3/2 and disjoint zero (where applicable), matching formula. This is a finite-order observer theorem; higher connected moments and deterministic Chan–Pak remain open.

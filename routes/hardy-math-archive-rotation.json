@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 69,
+  "next_index": 70,
   "completed": [
     {
       "index": 5227,
@@ -1539,6 +1539,12 @@
       "id": "opus:2026-03-06:S11b",
       "commit": "59fa216d6174e4f1c66aac4ee3ffac85b4cafde9",
       "path": "tournaments/hardy-transfer-spectral-quotient-odd-cycle-and-flow-counterexample.md"
+    },
+    {
+      "index": 69,
+      "id": "opus:2026-03-06:S12",
+      "commit": "55d7cedb5f83884f9634dfeda335bf98a7d2988a",
+      "path": "tournaments/hardy-paley-safe-prime-odd-cycle-packing-orbit-divisibility.md"
     }
   ],
   "initial_manifest": {

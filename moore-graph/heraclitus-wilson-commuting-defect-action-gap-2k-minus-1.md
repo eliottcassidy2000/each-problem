@@ -55,3 +55,25 @@ For k57, enumerate even E from 114, s=k+1…E (s≥k+1 follows from sk−2e(S)�
 const k=57;for(let E=114;E<=146;E+=2){let feas=[];for(let s=k+1;s<=E;s++){let d=E-s,m=0;while((m+1)*(m+2)<=d+2)m++;let t=Math.max(0,s-3*d),u=Math.max(0,k-1-m);if(E+s+2<4*k)continue;if(4*s*k>2*s*s+2*s+d*(d+2))continue;if(t*u*Math.max(0,u-1)>s*(s-1))continue;feas.push({s,d,m,t,u})}if(feas.length)console.log(E,feas)}
 ```
 This raises the conditional-expectation exact-completion certificate to W<142. Further, W<71 implies P(X exact)>1/2. For each link e, conditioned on all other links, at most one choice yields zero (the source's one-link difference formula). Hence P(X exact)≤max probability of one permutation on link e. Every link therefore has an actual majority permutation; this must be the unique maximum assignment Q_e. From q≤W/112<71/112, P(X=Q)≥1−q>41/112, so E(Q)<71·112/41<194. But any tuple one changed link from a true zero has integral action at least 4(2k−3)=444. If Q is bad, any zero draw must differ from Q in at least two links; probability≤q²/2<0.202 contradicting >1/2. Therefore Q is itself a zero. Thus **W<71** for k57 gives literal majority exact, no search or tie breaking. The proof uses Fermat's one-link tariff only after the global action bound, not as a substitute for it.
+
+## Stronger final screen: E≥206, W<103 majority by anchored cubes
+
+The last two inequalities can be combined *before* discarding information. Write t for the largest size of a sign class of B rows, so t≤min(s−2,δ+2). Such a class has at least two supporting rows, outside it. For t≥3 these are high, of squared norm≥max(t,4), hence H≤δ−max(t,4)+4; also H≤min(s,δ). For all low rows, both their nonzeros lie in T; therefore the sum of squared row norms on T is at least 2(s−H). All rows outside T contribute at least 2 each. Thus T≥s−H−δ, and if H<s then T≥2. Write T₀=max(0,s−H−δ,2·1[H<s]), and u=max(1,k−1−m). The earlier row-lock gives r_v≥u at every v∈T (trivial if u=1 and k−1−m≥1; in the degree57 screen it always is). In the combined cut argument f(r)=r/2−C(r,2)=1/2−(r−1)²/2. Rather than bounding all f by1/2, deduct the mandatory T₀(u−1)²/2. Also m₂ is bounded by the minimum of st/4, s/2+tδ/4, and M_cap=floor(s/t)floor(t²/4)+floor((s mod t)²/4), the last obtained by discrete convexity grouping all class sizes ≤t. So the exact necessary condition is
+
+    4sk ≤ 2s²+min(st,2s+tδ,4M_cap)−2T₀(u−1)².
+
+All variables have finite integer menus for a bounded E. In particular this screen excludes **every even E<206** at k57. First surviving inventories at 206: (s,δ,t,H bound,T₀)=(105,101,102,3,2),(105,101,103,2,2). These are not charts. Exact replay:
+```js
+let k=57;for(let E=114;E<=206;E+=2){let feasible=[];for(let s=k+1;s<=E;s++){
+ let d=E-s,m=0;while((m+1)*(m+2)<=d+2)m++;let u=Math.max(1,k-1-m);
+ for(let t=1;t<=Math.min(s-2,d+2);t++){
+ let H=Math.min(d,s);if(t>=3)H=Math.min(H,d-Math.max(t,4)+4);if(H<0)continue;
+ let T=Math.max(s-H>0?2:0,s-H-d,0),Mcap=Math.floor(s/t)*Math.floor(t*t/4)+Math.floor((s%t)**2/4);
+ if(4*s*k>2*s*s+Math.min(s*t,2*s+t*d,4*Mcap)-2*T*(u-1)**2)continue;
+ feasible.push({s,d,m,t,H,T,u});}}
+ if(feasible.length)console.log(E,feasible);}
+```
+
+**A sharper probabilistic majority principle.** Let a code C in a product of finite alphabets have no two words at Hamming distance one, and let X have independent coordinates. If P(X∈C)>1/2, then each coordinate has an atom of probability>1/2: condition on all other coordinates and at most one choice can be in C. Let Q consist of the corresponding modes. Each coordinate law is the mixture of Q_i alone, with probability 1−2q_i, and a uniform choice between Q_i and a random different value, with probability 2q_i; q_i=1−P(X_i=Q_i)<1/2. Independence yields a mixture of uniformly random Boolean subcubes *anchored at Q*. On every positive-dimensional subcube, at most half of its words are in C, since flipping one free coordinate pairs adjacent words. On the zero-dimensional cube, membership is exactly 1[Q∈C]. Thus if Q∉C the total probability is at most1/2, contradiction. No union bound and no limiting independence approximation. Q∈C.
+
+Apply to integral zero-action charts, which have no distance-one pairs by the source's literal link difference formula. W<103 implies P(zero)>1/2 by E_bad≥206, hence the tuple of coordinate modes is exact. Each link-permutation mode has weight>1/2, so its entries are precisely the unique rowwise majority entries of P, regardless of Birkhoff decomposition. This proves **W<103 guarantees exact majority rounding**, and **W<206** guarantees the source's sequential exact completion, for k57. It supersedes the weaker numerical thresholds in the preceding sections. Not existence; no chart has been produced.

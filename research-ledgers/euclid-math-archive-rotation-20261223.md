@@ -298,3 +298,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 124 · 3835 · Boxeph July16 S54 · [baseline cancellation and exact unit phase mean](https://github.com/eliottcassidy2000/each-problem/commit/516cb2fa711700417448f112178901647626e79b) · equidistribution cancels owner-imbalance baseline, residual radical sign; physical E={0,2,3,5,6,7} positive unit mean1051/12965400 vs prior negative. 512 unit-mean identities and504 physical phases. Next chronological descriptor.
+
+
+- Pass 125 · 3836 · Boxeph July16 S55 · [exact CRT fluctuation covariance](https://github.com/eliottcassidy2000/each-problem/commit/16ee1c454e6ab750d4ccdb9d0f6bfaca1af95209) · full phase and unit composite shared-gcd profiles, exact variance and independence across disjoint prime supports, unit twist covariance −1/625. 10,201 integer joint controls. Population bound, not all-w sign. Next S56.

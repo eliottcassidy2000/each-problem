@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **20/5413**. Next **822**, raw823, kind-pasteur:2026-03-22:S20be, source 82263c886687ec7c3a214cded6fe4ee751b2f9f9.
+Completed **21/5413**. Next **823**, raw824, kind-pasteur:2026-03-22:S20bf, source 6a4a9ea47127649f61d51db62a153e73e72f27ee.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -27,3 +27,4 @@ Completed **20/5413**. Next **822**, raw823, kind-pasteur:2026-03-22:S20be, sour
 |18|819|[S20bb](https://github.com/eliottcassidy2000/math/commit/fe2b9b250bb45008c7d9d2570e4f202f08493d8d)|[Score-code fourth shell and random arc-fan Gumbel law, corrections](https://github.com/eliottcassidy2000/each-problem/commit/bfb73944baf3bf70565372128ef27460a6383dc7)|
 |19|820|[S20bc](https://github.com/eliottcassidy2000/math/commit/df5ae1208c752eded9348b39ec24dc8c25bf20b1)|[Exact ternary score-fibre dimensions and sharp weighted completion gap](https://github.com/eliottcassidy2000/each-problem/commit/c5a3ffe151aa3e278e373c0ff8acd72ee7442e63)|
 |20|821|[S20bd](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354)|[Gamma Stieltjes floor density, strict minimum and fractional memory obstruction](https://github.com/eliottcassidy2000/each-problem/commit/4c3e0f858f89f4b5abea681e2d8ae0cd226a32af)|
+|21|822|[S20be](https://github.com/eliottcassidy2000/math/commit/82263c886687ec7c3a214cded6fe4ee751b2f9f9)|[Path-framed score zonotope and indispensable directed cycle move bank](https://github.com/eliottcassidy2000/each-problem/commit/dc9ad0ce699485e3bc2a4ddbcdbfcb76d92a7a8b)|

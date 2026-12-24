@@ -1,0 +1,39 @@
+# The GS parity theorem is a boundary flux identity; silver ratio ends at five
+
+Transfer 322/5413, actual index 58, [KPS S25h](https://github.com/eliottcassidy2000/math/commit/ff54f4c4b00e08b4fd8278e93da7856e2453987d). The archived THM-060 establishes odd-order bipartiteness and observes a binomial flip difference. The exact integer identity below both proves it at every n and locates the independent bits on the *boundary*, not on the consecutive triangles. Also compute the full order-seven skeleton spectrum polynomial.
+
+## Arbitrary tiling: exact integer triangle flux
+
+Use a named Hamilton backbone 0→1→...→n−1, and x_ij∈{0,1} for forward nonbackbone arcs i<j−1. Flip all nonbackbone bits, holding backbone. For any ordered triple i<j<k, the triangle is cyclic iff its two short-edge bits agree and differ from its long-edge bit. The exact change in cyclic indicator is:
+- no backbone edges: 0 (full reversal preserves cyclicity);
+- two backbone edges (consecutive): 2 x_(i,i+2)−1;
+- exactly left backbone i→i+1: x_(i,k)−x_(i+1,k);
+- exactly right backbone j→j+1: x_(i,j+1)−x_(i,j).
+
+Sum the one-backbone terms by columns and rows, respectively: left sums telescope to sum_(k=3)^(n−1) (x_(0,k)−x_(k−2,k)); right sums to sum_(i=0)^(n−4) (x_(i,n−1)−x_(i,i+2)). Adding the consecutive changes cancels all interior length-two marks. Thus at every n≥3, without GS:
+**c3(flip T)−c3(T)=sum_(k=2)^(n−1)x_(0,k)+sum_(i=0)^(n−3)x_(i,n−1)−(n−2).**
+The corner (0,n−1) is intentionally counted twice. This is a literal integer boundary-flux formula rather than a mod-2 or Type B approximation.
+
+For GS tilings, x_ij=x_(n−1−j,n−1−i), so the two boundary sums agree. Hence Delta=2B−(n−2), B=sum_(k=2)^(n−1)x_(0,k). Every first-row bit belongs to a distinct reflection orbit, even though consecutive triangles share reflected bits. On the GS free Boolean cube these n−2 boundary bits really are independent. Thus the binomial law is exact, and odd-order flip parity is reversed, even-order preserved. The archived conclusion was right; its claim that consecutive triangles are independent is not.
+
+One can read triangle parity itself directly from reflection. Non-fixed 3-sets pair with their reflected copies, and cyclicity is invariant under the anti-involution. At even n reflection fixes no vertex so no fixed 3-set: **every GS tiling has even c3**, a stronger statement. At n=2m+1, the only fixed triples are {i,m,n−1−i}, i<m. The short bits agree (denote X_i), and outer bit Y_i fixed under reflection. Thus c3 mod2=sum_(i=0)^(m−1)(X_i+Y_i), with X_(m−1)=1 from backbone. For m≥2 at least one term is a free bit not in the first-row boundary, for example Y_(m−1). It follows that for uniform GS tilings n≥5 odd, c3 parity is exactly fair **conditional on every boundary word**, and hence independent of Delta. This is stronger than equal total edge weights on the two sides. It does not assert the class counts of the unweighted quotient are equal at every order.
+
+Replay: all 66066 GS tilings at n=3,5,7,9; direct triangle counts; explicitly compare flip difference for n≤7 and first-row parity bins through9. At n7 the Delta values −5,−3,−1,1,3,5 have each parity count 8,40,80,80,40,8. At n9 each parity count 256,1792,5376,8960,8960,5376,1792,256.
+
+## Spectrum at order seven: no silver mode
+
+Canonicalization: sort outdegrees, then minimize the unsigned lexicographic pair mask over all within-score-block permutations. Enumerate GS free-bit assignments; each class becomes a vertex and its antipodal complement contributes an edge. Count multiplicity separately from simple adjacency. This independently reproduces n5 with 8 classes (4+4), one connected component, 8 skeleton edges; n7 with 88 classes (44+44), one component and 256 edges with multiplicity. The latter has 246 distinct edges: 236 occur once and 10 twice. Maximum weighted degree 9.
+
+Let B be the rectangular bipartite adjacency from one parity side to the other. The nonzero squared eigenvalues of K=[[0,B],[B^T,0]] are eigenvalues of BB^T. At n5 simple and weighted coincide, and charpoly(BB^T)=(x−1)^2(x²−6x+1), confirming the silver ratio pair.
+
+At n7 simple and weighted differ, and neither has x²−6x+1 as a factor. For weighted B, characteristic polynomial det(xI−BB^T) has zero multiplicity 4, rank 40, trace 276; simple has zero multiplicity 1, rank 43, trace 246. Reducing the exact polynomials modulo x²−6x+1 and then mod 1009 gives:
+- weighted remainder 192 + 873 x;
+- simple remainder 443 + 494 x.
+Both are nonzero. Thus ±(1+sqrt2), ±(sqrt2−1) are not eigenvalues at order seven, in either convention. The archived equality (K²)_aa = class size breaks for weighted multiedges: the diagonal sums multiplicity squares, not multiplicities, explaining trace 276 instead of 256 on one parity side. For simple edges the corresponding diagonal counts distinct neighbors, not GS tilings.
+
+Exact descending polynomial coefficients (include trailing zero roots):
+- weighted: 1, -276, 35202, -2777284, 152856867, -6269207168, 199725959780, -5084457227896, 105551567666409, -1814021077762356, 26106250858732558, -317385473203368484, 3281814909918148515, -29012629798528377664, 220148878257689645368, -1437987299595333291384, 8101498382847533967099, -39415601071300698815804, 165682699201235618603662, -601621039888607928493580, 1885683517831629946267649, -5094697089495986861450656, 11841811670660213437250916, -23618526524568911859955720, 40293423095953874084040219, -58571013651586802235433596, 72210431083442312532977938, -75098036449670867140593548, 65463296660753875021258041, -47473052888124388611050400, 28387026593922193787330624, -13848854464378560321989896, 5442067483843482554051328, -1695571146941183530675968, 410594905024283649310096, -75290412799988506310272, 10087160000983539053824, -936857385609273759744, 55365175804405358592, -1765800097157283840, 19701486552416256, 0, 0, 0, 0
+- simple: 1, -246, 28013, -1977678, 97638288, -3600918723, 103405305367, -2378298192284, 44706052933151, -697193664033917, 9123524839646692, -101061197692464876, 953992316549928339, -7714276372218504361, 53646775728057106253, -321772705624466371312, 1667974483487657788188, -7481854163474712116931, 29057399623976724452406, -97703061875603041643577, 284239935004097119027056, -714603105115183515998340, 1549835310416366313696899, -2892977256880453362513341, 4634418979795737352523129, -6349367293993123556224326, 7409137357809388419957711, -7328571582903930303206288, 6110183420490933249872844, -4266225302097993262254132, 2475649376255235997721397, -1183374717017072730508495, 461073816986742103080629, -144599495248262012755143, 35948286929219790800650, -6951862651513246569922, 1021034770338529276393, -110390578033434593374, 8423633538475955904, -427988292869716261, 13352292965392622, -229920510829689, 1869660300340, -5235969600, 0
+Computed independently via the integer Faddeev–LeVerrier recurrence A_0=I, c_k=−tr(CA_(k−1))/k, A_k=CA_(k−1)+c_k I for C=BB^T, each division exact. Factor x and test x²−6x+1 directly by polynomial division. This is a finite exact spectrum certificate, not a claim of irreducibility or a limiting spectral distribution.
+
+Three archive lenses: [flip rank orbit covering](https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6), [boundary matching](https://github.com/eliottcassidy2000/math/commit/971a0c09b4dab411334bd752e60c7bb2ce425e7e), [binary cut-cycle chart](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md). The [root-preserving clean-cut repair theorem](https://github.com/eliottcassidy2000/each-problem/commit/1aee3db69d7d9545fd9e517c4fd898cba948c351) is a related exact boundary accounting: here a telescoping sum removes the entire interior, but still leaves actual reflection-paired bits. The odd-cycle bipartition is not the same as cube adjacency or a proof of global Hamilton extremality.

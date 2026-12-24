@@ -1,0 +1,7 @@
+# The 8I−6A+J identity is the cubic instance of a radius-two defect read
+
+Source: [S80](https://github.com/eliottcassidy2000/math/commit/ff46105d599338e488e6d3a91254a1cb08b985b1).
+
+Let G be a simple graph on d²+1 vertices, maximum degree d, and write f(x)=(x−2)(x−3). Define D=f(A)−[(d+5)I−6A+J]. Its diagonal at vertex i is deg(i)−d; off the diagonal D_ij counts one-step or two-step routes from i to j minus one. In particular D=0 is equivalent to degree d and exactly one route of length at most two between each distinct pair. For d=3 this identity is exactly the archive’s Petersen polynomial; neither the coefficient 6 nor its roots need a Lie-theoretic explanation.
+
+There is a sharp coarse read: D≡0 mod 2 implies D=0 under the order and degree-cap assumptions. Each off-diagonal route count must then be positive odd; the sum of all off-diagonal route counts in row i is Σ_(j adjacent to i) deg(j)≤d². There are d² nonzero entries to pay for, hence all are one, and the equality forces the degrees to attain the cap. More generally any modulus at least 2 works for the same reason. Even without the congruence the bound supplies an exact accounting: writing h_i for the number of zero-route targets and e_i for the sum of excess routes at positive targets gives h_i−e_i=d²−Σ_(j adjacent to i)deg(j), nonnegative. Expansion deficits must be carried as named holes or repeat walks, not a scalar excess alone. This certifies a proposed graph; it does not construct or exclude the degree-57 graph.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **430/7425**. Next expanded **6366**, base 1664 amm12592_collatz_carry_guard_20261130. Wrap at 7424→0 until 5936.
+Completed **435/7425**. Next expanded **6371**, base 1669 census_free_gaps_and_collatz_flags_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -456,3 +456,9 @@ Completed **430/7425**. Next expanded **6366**, base 1664 amm12592_collatz_carry
 | 6363 | 1661 | aliquot_mahler_exponent_sieve_20261130 | [The Mahler finite word sieve has an exact asymptotic constant](https://github.com/eliottcassidy2000/each-problem/commit/9880f193aadb3934ca2a266618ef99afa286c8c2) |
 | 6364 | 1662 | aliquot_root_contacts_square_cut_hierarchy_20261130 | [Square-divisor contacts have a sharp elementary square-root logarithmic count](https://github.com/eliottcassidy2000/each-problem/commit/682d2cd30779c16335babf4d2c01a4ded9a9fb9c) |
 | 6365 | 1663 | aliquot_square_sum_birth_coincidences_20261130 | [The total square-sum edge count has an O(sqrt n) remainder](https://github.com/eliottcassidy2000/each-problem/commit/4d1ed7cc1da79a52b1c284580ea791b72d727444) |
+
+| 6366 | 1664 | amm12592_collatz_carry_guard_20261130 | [Sharp square-root prefactor in the carry pigeonhole budget](https://github.com/eliottcassidy2000/each-problem/commit/8c2159f57189105a70cba0deddbae8bbc3e0c655) |
+| 6367 | 1665 | amm_fresh_hamilton_closure_cube_20261130 | [Uniform exponential rejection bound for guarded fair extraction](https://github.com/eliottcassidy2000/each-problem/commit/0f4b3434e9d8ac92ea4cbd6b8988e7c15292ae80) |
+| 6368 | 1666 | artin_zeckendorf_aliquot_level11_20261130 | [Exact adversarial distance of the ramified Hecke shift bank](https://github.com/eliottcassidy2000/each-problem/commit/9a07b3bd960aeccdfce524a606b7d04b6c378a82) |
+| 6369 | 1667 | binary_matrix_hamilton_inverse_36_20261130 | [One threshold solves the arbitrary forced-row completion cut](https://github.com/eliottcassidy2000/each-problem/commit/b84d0627f845e817ad55dc98f42597f16e92ac50) |
+| 6370 | 1668 | blue_gate_collatz_octant_20261130 | [Full signed orbit and multiplier census on composite gates](https://github.com/eliottcassidy2000/each-problem/commit/e017200317a307327b85471a8a01c433f1a2999c) |

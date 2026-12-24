@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2528,
-  "next_id": "kind-pasteur:2026-06-28:s259",
+  "next_index": 2529,
+  "next_id": "kps:2026-06-28:S31ao",
   "completed": [
     {
       "index": 2283,
@@ -3215,6 +3215,19 @@
         "39e5984ba5d0b33148da2e6277221f9184d9da4a",
         "b605a26ea4b591173f24a288b487386dc5b1c6fc",
         "8f63b1cc0e802e60817e7ccfe7b8f1706aba5874"
+      ]
+    },
+    {
+      "index": 2528,
+      "id": "kind-pasteur:2026-06-28:s259",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470",
+      "output": "lonely-runner/erdos-named-02528-kps-s259-dyadic-lifting-exact-odd-block-threshold.md",
+      "commit": "1cd5b33cf7de4d434f4060e15660ca35cd2b4a77",
+      "proof": "Exact uniformly liftable odd block threshold for all δ≤1/4; arbitrary-depth constructive dyadic sufficient class and 3672 rational interval controls",
+      "support": [
+        "ec0800be3ddb6f060d4066166c2c354748933acd",
+        "a46794aadcbbc0f84a668662eb29e8fe16f9700b",
+        "4b2f9f94f606db0ebf157b11ea6c8c3c730e1695"
       ]
     }
   ],

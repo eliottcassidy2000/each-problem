@@ -33,3 +33,16 @@ Crosslinks: S316 squarefree support transfer, S320 wedge hidden-sign reconstruct
 
 ## Five signed scalar registers cannot detect the class
 For each of the three explicit primitive generators above, for each middle return j separately, the signed sum of ABAB coefficients with B_j→A_j is exactly zero over Z. In the d=0,2 six-vertex cycle template, three return labels are used, each with a +1 and a -1. In d=1 no ABAB term occurs. Rotation permutes return labels, and shore exchange plus reversal preserves the middle-return identity and the ABAB word, so the same zero-register result holds for an explicit primitive representative on EVERY cross-shore deletion card. Thus no linear or nonlinear function of these five signed sums can recover the homology class from arbitrary representatives: the zero chain and a primitive nonzero cycle have identical zero register. This is distinct from the support rule, which can detect the need for some actual alternating terms. In addition the right-endpoint marginal (sum over the left endpoint, holding middle return and right endpoint fixed) vanishes identically on these representatives. The left-endpoint marginal need not vanish, but a separate F2 boundary projection check on d=0,1,2 shows that it is in the boundary-image span, hence it is not a mod2 homology invariant discriminating the generator. The full joint endpoint cochain, not its five scalar signed sums, is the correct next structure.
+
+## Exact binary endpoint-projection replay
+Append the following to the direct certificate JS. For each representative deletion card, project the actual B3 onto four registers: middle return alone, middle+left, middle+right, and all three labels. Eliminate forbidden raw rows first; a forbidden-free combination is exactly a member of Ω4. Boundary ranks respectively are (0,7,7,25), (0,5,5,18), (0,6,5,20). Only the full register retains nonzero modulo projected boundaries on d=0,2; expected because d=1 has an ABAB-free generator. This is a mod2 result.
+```js
+function add(B,x){while(x){let k=x.toString(2).length-1;if(!B.has(k)){B.set(k,x);return}x^=B.get(k)}}function red(B,x){for(let [k,v] of [...B].sort((a,b)=>b[0]-a[0]))if(x>>BigInt(k)&1n)x^=v;return x}
+for(let d=0;d<3;d++){
+let V=Array.from({length:10},(_,i)=>i).filter(i=>i!==0&&i!==5+d),p=V.map(i=>[i]);for(let i=0;i<4;i++)p=p.flatMap(q=>V.filter(v=>E(q.at(-1),v)).map(v=>[...q,v]));
+let idx=new Map(),F=new Map(),B=[new Map(),new Map(),new Map(),new Map()],proj=q=>{if(!(q[0]<5&&q[1]>=5&&q[2]<5&&q[3]>=5))return [0n,0n,0n,0n];let [i,j,k,l]=q.map(x=>x%5);return [1n<<BigInt(j),1n<<BigInt(5*j+i),1n<<BigInt(5*j+l),1n<<BigInt(25*j+5*i+l)]};
+for(let q of p){let x=0n,y=[0n,0n,0n,0n];for(let [s] of faces(q)){let u=[...s].map(Number);if(u.some((v,i)=>i&&!E(u[i-1],v))){if(!idx.has(s))idx.set(s,idx.size);x^=1n<<BigInt(idx.get(s))}else proj(u).forEach((v,i)=>y[i]^=v)}
+while(x){let k=x.toString(2).length-1;if(!F.has(k)){F.set(k,[x,y]);break}let [z,w]=F.get(k);x^=z;w.forEach((v,i)=>y[i]^=v)}if(!x)y.forEach((v,i)=>add(B[i],v))}
+let v=[0n,0n,0n,0n];for(let [q,a] of cycles[d])if(a%2)proj(q).forEach((x,i)=>v[i]^=x);console.log(d,B.map(b=>b.size),v.map((x,i)=>red(B[i],x).toString(16)));
+}
+```

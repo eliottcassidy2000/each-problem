@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 220,
-  "next_index": 5345,
+  "completed": 221,
+  "next_index": 5346,
   "completed_records": [
     {
       "index": 5125,
@@ -2023,6 +2023,15 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/c14e54cacd12f1657b38b6a155b1bceb7603024a",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/1a6b878b02f1a7cf0d7ed9a61679e69cd932d1cb",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/ceb1a08b30f0382971b6e8bc247b18568fc430dd"
+    },
+    {
+      "index": 5345,
+      "raw_index": 5350,
+      "id": "kind-pasteur:2026-11-13:S26",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/aa8a9ea48785c2a2152f057ab3de59c6aae6cdce",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/5afb9ff298994d643c2a969a0c26f6889b45e376",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/7c4ca5abe7d811f6ebc4eef20bc7db35675fbad7",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/2c46671c839e469390bbba3fa734411f7d72a2a3"
     }
   ],
   "initial_manifest_count": 378,
@@ -2041,6 +2050,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5350,
-  "next_id": "kind-pasteur:2026-11-13:S26"
+  "raw_next_index": 5351,
+  "next_id": "kind-pasteur:2026-11-13:S27"
 }

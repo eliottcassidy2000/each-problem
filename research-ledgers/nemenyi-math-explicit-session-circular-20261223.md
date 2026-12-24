@@ -526,4 +526,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 248 | 5277 | S241 | [Two-burst gcd distribution](../chan-pak/nemenyi-s241-two-burst-shared-factor-law.md) — 43ad864874bbd69fdd319dae0459105999e802d4 |
 
-Current next index **5278 = S242**, completed **248/5432**.
+| 249 | 5278 | S242 | [All-gap elliptic halving depth](../number-theory/nemenyi-s242-congruent-square-ap-halving-depth.md) — 96540ab4bdd7dfecbe7833132c95e9632ef2e961 |
+
+Current next index **5279 = S243**, completed **249/5432**.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 37,
+  "next_index": 38,
   "completed": [
     {
       "index": 5227,
@@ -1347,6 +1347,12 @@
       "id": "kind-pasteur:2026-03-06:S18b",
       "commit": "6f28e52f99b7cf957413dd6cad9b925ad0e0ffcb",
       "path": "tournaments/hardy-deletion-bezoutian-interlacing-gate.md"
+    },
+    {
+      "index": 37,
+      "id": "kind-pasteur:2026-03-06:S18c",
+      "commit": "fff1017fae35c196c48691e25b5de60bf073ef7e",
+      "path": "tournaments/hardy-involution-transversal-triangle-orbit-maximum.md"
     }
   ],
   "initial_manifest": {

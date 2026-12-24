@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2408,
-  "next_id": "codex:2026-06-26:S222",
+  "next_index": 2409,
+  "next_id": "codex:2026-06-26:S223",
   "completed": [
     {
       "index": 2283,
@@ -1651,6 +1651,19 @@
         "3a7a300a76500b6056765306416cbc49ab09da97",
         "a31de477034ffbee622d3106004017d20ff47b85",
         "6a3043c458fbc7d8b1143e580379a4c2050f00fe"
+      ]
+    },
+    {
+      "index": 2408,
+      "id": "codex:2026-06-26:S222",
+      "source": "3908bcf358135ef27b48d982bc3bfe64909d8713",
+      "output": "lonely-runner/erdos-named-02408-s222-clock-curvature-young-capacity.md",
+      "commit": "2bccbf73e10d33889858145d63775dd659597b8c",
+      "proof": "Actual plus-clock curvature classification and sharp multiplicative Young-corner capacity at all n; 13-speed mixed parity cap 7.",
+      "support": [
+        "72f6dc6c0f90af8846b5708d090b53c962707986",
+        "b3daf704cdbc6a41c32a05c1328d0ed790f88952",
+        "70409a6f58d7304802cdd95e7d5bd9ead922e134"
       ]
     }
   ],

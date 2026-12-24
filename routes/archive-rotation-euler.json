@@ -2775,9 +2775,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116d2",
       "path": "moore-graphs/archive-20260315-cayley-polygon-transport.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116d3",
+      "path": "chan-pak/archive-20260315-logit-triangle-orientation-bias.md"
     }
   ],
-  "next": "41dd912bbc5ca89bd1e380ce7f2886c8f090002a",
+  "next": "6771c6e0ad55bdf1df80c57cef720ba4f21d8693",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2798,7 +2802,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116d3",
+  "next_session_id": "kind-pasteur:2026-03-15:S116d4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

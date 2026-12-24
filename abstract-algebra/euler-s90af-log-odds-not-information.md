@@ -1,0 +1,5 @@
+# S90af: the Cayley odds coordinate does not measure bits learned
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/4eca8a21d5c5881fee9ef5c428402015c6101504). The coordinate w=½ log₂ Q is half the log odds, not Shannon information gain. Under a fair binary prior and posterior success probability p=Q/(1+Q), the posterior information gain from that fair prior is 1−h₂(p), where h₂(p)=−p log₂ p−(1−p)log₂(1−p). It is unchanged under swapping the two outcomes; w changes sign. For Q=4, w=1 but the information gain is 1−h₂(4/5), approximately 0.278 bits. One full bit requires a deterministic posterior, not a finite odds threshold. Around Q=1, writing x=(Q−1)/(Q+1), information gain is x²/(2 ln 2)+O(x⁴), while w=x/ln 2+O(x³).
+
+Reciprocity Q(−x)=1/Q(x) follows directly from this coordinate. It is outcome relabeling, not reversal of the information gain. This distinction preserves the intended continuous hierarchy without assigning sharp combinatorial capacities to unrelated numerical echoes.

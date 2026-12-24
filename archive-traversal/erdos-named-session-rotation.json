@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2427,
-  "next_id": "codex:2026-06-26:S241",
+  "next_index": 2428,
+  "next_id": "codex:2026-06-26:S245",
   "completed": [
     {
       "index": 2283,
@@ -1898,6 +1898,19 @@
         "4859af25b7d44d6b0d7b5af0682b8160c2ef3324",
         "1d9836c3c3325b9f109312fe51e5265a58b2d7d6",
         "47e16273e60d8f14feb018887a09e096313d4784"
+      ]
+    },
+    {
+      "index": 2427,
+      "id": "codex:2026-06-26:S241",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02427-s241-actual-rational-witness-bank.md",
+      "commit": "39d2c0fd72553759769c041b23a3d46c990511b3",
+      "proof": "Actual arithmetic witnesses and exact global maxima all38 residual packets; sharp six strict and four closed common real phase banks, max denominators41/39.",
+      "support": [
+        "44823ae03b1732b1f092dd8681f93e9dd0b98d5d",
+        "40c12bf6479847d809f2a16a841d78ec7ad903d3",
+        "7c962c87ed2cc1aa969cf62b46df923e890747db"
       ]
     }
   ],

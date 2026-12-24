@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2425,
-  "next_id": "codex:2026-06-26:S239",
+  "next_index": 2426,
+  "next_id": "codex:2026-06-26:S240",
   "completed": [
     {
       "index": 2283,
@@ -1872,6 +1872,19 @@
         "fe6f14bf0c02275e5f54b64a30d482eba332aacd",
         "a253e80cd31274f5c227550a04b1cf24446fc66d",
         "7bca89d4b97bb9c85ad3d4f5b0be3d49e3b74866"
+      ]
+    },
+    {
+      "index": 2425,
+      "id": "codex:2026-06-26:S239",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02425-s239-actual-length-dirichlet-forest.md",
+      "commit": "b21450aeb322f70fc823a96a0475c51068a88e41",
+      "proof": "Actual 32-vertex length contrast forest, single field rank21, 26-leaf Schur rank15, exact parallel triple integer energy correction mod3.",
+      "support": [
+        "0dfcb895d2471f7321ff9936ddd8a2a278c0a36a",
+        "d9bd0a5c4fcad67d7dea07c388fb2ab757fae1ad",
+        "aba2b6c05a56f8efd0326207303137e3ae5b4423"
       ]
     }
   ],

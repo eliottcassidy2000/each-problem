@@ -73,3 +73,18 @@ int main(int argc,char**argv){t=atoi(argv[1]);del=atoi(argv[2]);K=atoi(argv[3]);
 ```
 
 Archive roots: [relative deletion acyclicity](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753), [zero inclusion versus zero homology](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9), [order-seven exception](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9). The anchored support basis is analogous to the [universal anchored local cochain](https://github.com/eliottcassidy2000/each-problem/commit/623bed94cd249ab6a5265929f19941088897bc86), but here it proves exact rank and torsion vanishing, not merely a primitive detector.
+
+## Parent rank-one addendum (same ordered-index certificate)
+
+The same support-preserving verification also succeeds for the **full sparse prime ladder** (deletion mask 0), both vertical orders forward. Run the identical standalone replay with final mask argument 0. At t=5 D3 full support counts by size are (519,18000,50670,17860,0). At t=6, D4 counts (2560,255575,1904850,2443400,512050,0); F4 counts (2360,226000,1657150,2104850,438050,0). No nonunit pivot and no support drop occurred. The above ordered-injection proof applies without change. Thus exact Newton coefficients in binomial(t−1,s) are:
+
+| s | A3 | D3 | D4 | F4 |
+|---:|---:|---:|---:|---:|
+|0|720|519|2560|2360|
+|1|10415|4500|51115|45200|
+|2|33215|8445|190485|165715|
+|3|38320|4465|244340|210485|
+|4|14800|0|102410|87610|
+|5|0|0|0|0|
+
+A3 is exact degree≤4 by literal order-pattern counting with anchor (or direct DP through t1..5 gives 720,11135,54765,169930,409750). Rowwise A3−D3−D4+F4 gives (1,0,0,0,0,0), so rank H3=1 exactly for EVERY t. Unit pivots give saturation, hence **H3(T_t;Z)=Z for every t**, with no invisible parent classes. Combining the [common primitive-class prism](https://github.com/eliottcassidy2000/math/commit/1b6e83aa214363095b5f19547b9ea34ed625eac0), [the exact 2t detector boundary](https://github.com/eliottcassidy2000/each-problem/commit/6645e2191f2681c6efaa206e2fc41d292e332892), and this proof: all deletion images with fewer than 2t vertices deleted are onto; at exactly 2t every nonexceptional card maps onto and the ten exceptional cards have *zero entire integral H3*. This strengthens the module-free counterexample family to rank-one parents. It does not assert the homology groups of every nonexceptional fine deletion card are rank one.

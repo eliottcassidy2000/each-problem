@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 84,
+  "next_index": 85,
   "completed": [
     {
       "index": 5227,
@@ -1629,6 +1629,12 @@
       "id": "opus:2026-03-06:S28",
       "commit": "2abf98a640ba0e8df3ebe0289301e22bf778c2c7",
       "path": "tournaments/hardy-regular-defect-three-vanishing-and-fourth-score-correction.md"
+    },
+    {
+      "index": 84,
+      "id": "opus:2026-03-06:S29",
+      "commit": "c52b99a04b4c505b5e31e75056605d0c16a68910",
+      "path": "tournaments/hardy-third-trace-defect-formula-no-regression.md"
     }
   ],
   "initial_manifest": {

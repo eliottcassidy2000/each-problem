@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5371,
+  "next_index": 5372,
   "completed": [
     {
       "index": 5227,
@@ -873,6 +873,12 @@
       "id": "S312",
       "commit": "b82d8287fb620bb42125633821a29ed6429dfc2a",
       "path": "collatz/hardy-archive-S312-mixed-price-berggren-sharp-mixing.md"
+    },
+    {
+      "index": 5371,
+      "id": "S313",
+      "commit": "7bc51a3a40e2a4ce9207dcd16ee39c2df0b32981",
+      "path": "chan-pak/hardy-archive-S313-joint-real-eleven-adic-sumsets.md"
     }
   ],
   "initial_manifest": {

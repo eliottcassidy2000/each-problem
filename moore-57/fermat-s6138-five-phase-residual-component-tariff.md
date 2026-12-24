@@ -1,0 +1,22 @@
+# S6138 — five-phase residual components and full character rank
+
+Pass 203 / base1436. [Source](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_star_vs_hoffman_singleton_20261124). Conditional on degree-57 Moore graph with an order-five symmetry fixing a Hoffman–Singleton graph. Involutions already excluded by Ishida; no involution alternative is revived.
+
+Let Z be the 700 residual vertices, C the 2500 attached vertices; A_Z is 7-regular. In nontrivial fifth-root sector write the full 640 free orbit Hermitian matrix as M=[B,D;D*,E] with sizes500,140. Source establishes M²+M=56I and the alternating ring law. Then
+D*D=56I-E²-E=(7I-E)(8I+E).
+
+**Uniform rank theorem.** At every nontrivial fifth root, E has row absolute sum <=5+phi, phi=(1+sqrt5)/2. An independent orbit sees one double of each difference class, magnitudes phi and 1/phi, and three simple shifts: sum 3+sqrt5. A cyclic orbit sees five simple shifts and diagonal of magnitude at most phi. Since 5+phi<7, all eigenvalues lie strictly inside (-8,7). Hence D is injective on all 140 slots, with squared smallest singular value >=(7-R)(8+R), R=5+phi (the minimum of the concave quadratic on [-R,R] occurs at R). Its orthogonal complement ker D* in the attached space has dimension360 and is B-invariant. On im D, BD=D(-I-E), so the residual eigenmodes appear as the complementary -1-lambda eigenvalues on the attached shore. The 280-dimensional joint subspace im D plus Z has exactly 140 modes of 7 and 140 of -8, one pair per E eigenvector (2×2 Hermitian block with trace -1 determinant -56). The remaining B block gives multiplicities (201,159), (200,160), (199,161), (198,162), (197,163) in the five archive trace cases. This is an exact nontrivial-phase decomposition, not global construction.
+
+**Component tariff.** Let Z_j be any connected component in the actual 700-site residual graph, size m_j. Use the actual 2500×700 incidence L and residual adjacency A_Z. The free/free Z block says L^t L=56I+J-A_Z²-A_Z. For a component indicator h_j, A_Z h_j=7h_j, so L^t L h_j=m_j 1. Also L1=14·1, L^t1=50·1. Consequently
+||L h_j-(m_j/50)1||²=0
+by expanding (norm²= m_j²; center cross term=2m_j²; last term=m_j²). Every attached vertex therefore has exactly m_j/50 neighbors in this component. In particular m_j=50 b_j with positive integer b_j and sum b_j=14. Every component is t-invariant: if five components formed a free t-orbit then their indicators would give a 7-eigenvector in a nontrivial fifth-root sector, contradicting the row bound. So the quotient components have exactly 10b_j vertices. Each of the 50 ten-label attachment coordinates assigns exactly b_j residual orbits per label in that component, not merely b_j on average; the lifted graph is equivariant and free, and a C vertex has one edge to each attached Z orbit it sees.
+
+At b_j=1, the component is the degree-7 Moore graph by the girth-five Moore bound and regularity. Its ten named orbits form a permutation row in EVERY attachment coordinate. Two different orbits of that component therefore never share an attachment label; this is stronger than the ring's at-most-one shared-coordinate restriction. In the extreme a=325 trace case, the unique alternating decagon is in a single component of size 50b. If b=1 it is an exact HS component, not guaranteed to occur. Its remaining three simple neighbors per orbit must be inside that component. The component partition and all its per-coordinate quotas can now be added to a literal voltage search; a connected component of size700 remains possible by these tests.
+
+## Historical bridges
+- S6127 projected pencil mass: a local orbit count turns into a divisibility condition, here m_j/50 by a positive Gram norm rather than conic rank.
+- S6129 false clique columns: per-coordinate mass is rigid; a size50 component forces an actual bijective ten-label row.
+- S6134 short guards: matching the same phase rather than only the total payload matters. Here the full nontrivial-character defect is bounded away from zero.
+- [Hadamard's cyclic-phase Smith](https://github.com/eliottcassidy2000/each-problem/commit/1815b52cf3b706fe96ddb954dcfb55a5b91fb2ff) likewise keeps actual phase slots; the present conclusion is a Hermitian rank/spectral splitting, not an integral Smith classification or shtuka.
+
+No order-five lift or Moore graph existence is claimed.

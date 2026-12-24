@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5385,
+  "next_index": 5386,
   "completed": [
     {
       "index": 5227,
@@ -957,6 +957,12 @@
       "id": "S326",
       "commit": "0bb80cd9608ae5306a0b20881534800bdf304892",
       "path": "chan-pak/hardy-archive-S326-greedy-all-slot-carry-extrema.md"
+    },
+    {
+      "index": 5385,
+      "id": "S327",
+      "commit": "76ee8e612ec5a80acd146fc9e5752c827869130c",
+      "path": "chan-pak/hardy-archive-S327-one-apex-coefficient-extrema.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,7 @@
+# An exact saturation budget, not a constant percentage per step
+
+Source: [S116h4](https://github.com/eliottcassidy2000/math/commit/d0d00323d59924eaee777ae19e8ff5a1675805e5). If t is measured from zero, the residual at x=tanh t is R(t)=2/(1+exp(2t)). For b>0 the ratio R(t+b)/R(t) decreases strictly with t from 2/(1+exp(2b)) at t=0 to exp(−2b) as t→∞. Therefore the archived constant percentage is only the far-boundary limit, not a uniform equality. The exact sharp non-strict bound on the ratio for t≥0 is the initial ratio. For b=(log 2)/2 the ratio descends from 2/3 to 1/2, so a doubling does not uniformly halve the remaining Euclidean gap.
+
+After k such steps from zero the iterate is (2^k−1)/(2^k+1), and for target residual ε∈(0,1] the exact minimum k is ceil(log₂(2/ε−1)). For ε=10^(−d), this is ceil(d log₂10 + log₂(2−10^(−d))). In fact for integral d≥1 it equals precisely ceil(d log₂10)+1: at an integer k the condition is 2^k≥2·10^d−1, and both the even parity of 2^k and of 2·10^d make this equivalent to 2^k≥2·10^d. Thus the exact finite budgets have 3-or-4 increments with the same balanced slope as the decimal leading-one returns, not a separate periodic oscillation.
+
+This scheme doubles the *ratio* each step. It is not the dyadic Mersenne-address ladder, which uses the distinct ratio 2^(k+1)−1. The shift by one in the decimal budget comes from the Cayley residual numerator 2, and its last-bit equality is an integer parity check rather than a small-error approximation.

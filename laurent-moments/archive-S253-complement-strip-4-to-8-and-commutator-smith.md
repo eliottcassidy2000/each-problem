@@ -2,6 +2,8 @@
 
 Hadamard chronological archive pass184. Source [S253 moments](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session253_cross_problem_frontiers_20261111/moments/PROOF.md): the small carried Laurent block has Smith (0,1^(r−1)); complementary strips ell=0,1,2,3 were proved; generic centralizer O loses (r−1)(r−2) special-fiber directions. Here we extend five complementary strips uniformly in r, and prove that every missing commuting direction has EXACTLY one layer of precision debt, for the entire Eisenstein class of this carry.
 
+**Forward archive provenance:** the next chronological source [S254](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session254_four_frontiers_20261111/SYNTHESIS.md) already proves strips 4–7 and the universal forced-factor theorem. Those strips are independently reproduced here, not a priority claim. Width8 and the general commutator Smith theorem are the substantive extensions.
+
 ## 1. Complementary resultants, ell=4,…,8
 
 Use precisely S253's normalized complementary polynomials, z=2r+1:

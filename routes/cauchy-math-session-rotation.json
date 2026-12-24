@@ -1574,11 +1574,15 @@
     {
       "id": "opus:2026-03-08:S50",
       "commit": "2653689fb4025522cb7ab12d45c3eca827a1c6f8"
+    },
+    {
+      "id": "opus:2026-03-08:S51",
+      "commit": "39ce199b3376d07518f15b5e594bc3d1a2330ac2"
     }
   ],
-  "next_id": "opus:2026-03-08:S51",
-  "next_index": 151,
-  "coverage_note": "386 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
+  "next_id": "kind-pasteur:2026-03-09:s43f",
+  "next_index": 152,
+  "coverage_note": "387 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -1601,5 +1605,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "df9f69a7a0b1ba69a35168d840dea11aac29e729"
+  "next_source": "agents/broadcast/archive/MSG-101-from-kind-pasteur-2026-03-09-kind-pasteur-s43f-betti-inves.md"
 }

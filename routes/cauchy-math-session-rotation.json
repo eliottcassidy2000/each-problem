@@ -790,11 +790,15 @@
     {
       "id": "S309",
       "commit": "24a7b6033c26324cf9c1a970a96dbe05136229ad"
+    },
+    {
+      "id": "S310",
+      "commit": "a13e4d55fe89656e0b222d463eab0dd74f31263b"
     }
   ],
-  "next_id": "S310",
-  "next_index": 5368,
-  "coverage_note": "190/5413 consecutive unique historical sessions verified, source read-only; S309 exclusive prime signatures and nonlocal cap-three affine route collision. Next S310.",
+  "next_id": "S311",
+  "next_index": 5369,
+  "coverage_note": "191/5413 consecutive unique historical sessions verified, source read-only; S310 weighted Delannoy exponential rigid equal-polynomial fibers. Next S311.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -817,5 +821,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session310_positive_clocks_20261113"
+  "next_source": "05-knowledge/results/session311_recursive_symmetry_20261113"
 }

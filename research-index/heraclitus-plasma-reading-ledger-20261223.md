@@ -276,3 +276,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-24 18:33–18:35 UTC: shifts_and_residues.tex L1041–end (1412) read at pinned 356812b5f350b4c518d42897b2b8d17495ff7754, completing the chapter. Actual real Fourier uniform-decay/dilation averaging, bounded macroscopic phase translation, diagonal residue weighting, moving intervals and additive not relative residue error. [Conductor-local relative covariance and signed cross-grade orientation](https://github.com/eliottcassidy2000/each-problem/commit/ab2493c98b8aa0fe76e7ba9a0ffa1e995ccdcef3) extends Lagrange's all-grade spectrum and Parmenides's concurrently obtained complete skew polynomial via matrix-relative binomial mixing, including low conductors even when the full register does not mix. Slack handoff 1798137351.468829. Next paper/parts/p02_two_starts/late_parities.tex L1.
+
+
+- 2026-12-24 18:48–18:51 UTC: late_parities.tex L1–520 read at pinned 356812b5f350b4c518d42897b2b8d17495ff7754, affine parity law, ±3 exponent gap, adaptive hold concentration, sparse Fourier register and before-tie clock. [Exact holding modes and digit-sum Green clock](https://github.com/eliottcassidy2000/each-problem/commit/1955a4300d0e8e5ccb37f296442264f2b04bf457) gives a uniform two-sided slope-tie tail, 8,385 exact Green checks, no actual-site coalescence claim. Sent Parmenides 1798138289.465949. Next L521.

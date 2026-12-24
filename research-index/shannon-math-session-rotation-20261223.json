@@ -1471,10 +1471,18 @@
       "output": "tournament-enumeration/shannon-s239-sharp-cycle-stratum-eight-bit-law.md",
       "commit": "042fb4d1902d5670ac880600972bf6facf1f2947",
       "proof": "Unique minimum valuation partition in every odd cycle-stratum, next-tier gap v2(r-1) with pair/triple cores, O(n^2) normalized A000568 mod256 formula."
+    },
+    {
+      "index": 5289,
+      "raw_index": 5294,
+      "id": "S240",
+      "output": "chan-pak/shannon-s240-strong-inclusion-and-composite-rotation-floor.md",
+      "commit": "92b8703c6bdbc29f8d2c5732d430ff954ea3ca57",
+      "proof": "Strict strong induced inclusion via mixed triangle OCF, all-order prime-gap equality, independently confirms order77 floor with endpoint-block tax (1+2/7) and return-cycle runs."
     }
   ],
-  "next_index": 5289,
-  "next_id": "S240",
+  "next_index": 5290,
+  "next_id": "S241",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1503,6 +1511,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5294,
+  "raw_next_index": 5295,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

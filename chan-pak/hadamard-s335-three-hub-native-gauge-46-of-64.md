@@ -43,3 +43,5 @@ Three archives:
 - kind-pasteur:2026-06-22:s31h: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1291-from-kind-pasteur-2026-06-22-kps-s31h-the-even-graph-spect.md
 - death-star:2026-07-16:S18: https://github.com/eliottcassidy2000/math/commit/d9d35d0b73ce51afb5f9a70daa1778a25661b5a3
 The early score-syndrome communication chart, even-graph parity dual, and corrected window-dipole spectral maximum all motivate retaining the chart type rather than only the total 144. The earlier cyclotomic witness-bank count https://github.com/eliottcassidy2000/each-problem/commit/e157698b3ac4788e9cdb236799cad2b84fe4c042 concerns a different, freely chosen list model; here the seam path imposes literal correlations. 
+
+For reproducibility of the h=4 lower bound, the endpoint matrix of [p,q] entries is [[[0,0],[0,1],[0,0],[0,1]],[[0,0],[0,1],[0,1],[1,1]],[[0,0],[0,1],[1,1],[1,0]],[[0,1],[1,1],[1,1],[0,0]],[[0,0],[0,1],[1,0],[0,0]]]. Evaluate all 5!4! alternating completions with the same path XOR rule to obtain exactly204 charts. The 20,000-sample scan is not an exhaustive upper bound.

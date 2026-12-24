@@ -2723,9 +2723,13 @@
     {
       "session": "opus:2026-03-14:S87",
       "path": "chan-pak/archive-20260314-jacobsthal-complete-modular-clock.md"
+    },
+    {
+      "session": "opus:2026-03-14:S87b",
+      "path": "chan-pak/archive-20260314-drt-complement-degree.md"
     }
   ],
-  "next": "2f9891d02244a6a2637abb495cb81380862d0a65",
+  "next": "5c274c44e8db140570cc42a80e88bd012b0482f7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2746,7 +2750,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S87b",
+  "next_session_id": "opus:2026-03-14:S88",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

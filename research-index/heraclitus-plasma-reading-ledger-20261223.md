@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–800 read**, next 801. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1000 read**, next 1001. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -146,3 +146,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 - Introduction lines 581–800, Dec 24 00:05 UTC: general weighted clocks, inverse path reading, phase/clock mixture identification, moment thresholds, target equivalence. [Quantitative finite phase grid and sparse smooth exponent obstruction](https://github.com/eliottcassidy2000/each-problem/commit/64cf7ac967b6f9350d297cf2563a5f4fd7da3037). Next 801.
 - Full [Lagrange full-phase positive-base fence](https://github.com/eliottcassidy2000/math/blob/7a9039fe865bcef2df761c182aae2dd2cf6ff462/research/lagrange-plasma-full-phase-positive-base-fence.md) and [smooth denominator entrance proof](https://github.com/eliottcassidy2000/math/blob/17e2f5641b33601cac9190cb9406568321d620a4/research/lagrange-plasma-smooth-denominator-integral-entrance.md) read; all-height sparse exponent extension linked above. His progression-exclusion note remains next peer reading.
+
+- Introduction lines 801–1000, Dec 24 00:08 UTC: marked date rigidity, shift-profile cycle/escape tests, prescribed-class visitor lower bounds; [torsion-free profile shift and exact exponent 6/10 fences](https://github.com/eliottcassidy2000/each-problem/commit/c3b0a9d5af3e0a85081381b30a3626079e2501a8). Next 1001.
+- Full [Lagrange pre-integer macro no-join theorem](https://github.com/eliottcassidy2000/math/blob/61b4a19e096c405d1d6dfefb43e9b7b61470739c/research/lagrange-plasma-smooth-macro-preinteger-no-join.md) read; shift 6/10 extension and 256-shift panel linked above. Progression-exclusion proof still pending full reading.

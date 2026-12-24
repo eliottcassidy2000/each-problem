@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2379,
-  "next_id": "codex:2026-06-26:S194",
+  "next_index": 2380,
+  "next_id": "codex:2026-06-26:S195",
   "completed": [
     {
       "index": 2283,
@@ -1274,6 +1274,19 @@
         "a45899f0da2d97612cd74a4949bfd91455ef7052",
         "b9f81537f1a201e4c9dd981d024ea7379155fd52",
         "5f13fd81e4a73623e548b180aa7122c35d66e029"
+      ]
+    },
+    {
+      "index": 2379,
+      "id": "codex:2026-06-26:S194",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:05-knowledge/results/lrc14_status_topology_gate_codex_s194.out",
+      "output": "lonely-runner/erdos-named-02379-s194-gcd-contact-topology-normal-form.md",
+      "commit": "33c463b8fdda99ba3e8cb1b3c2dd934bbaf3cea0",
+      "proof": "All-N compact topology exactly K strict gaps, p signed pinches; runner quotient full simplex. Pair gcd-weight contact capacity 2g iff reduced sum divisible N, denominator lift law, 13260 pair/1950 row controls. S193 collision survives all compact topology.",
+      "support": [
+        "0e2ddc4094e10330a51586f662eb05130b319dd4",
+        "b0b7fb2ca154f009914a5759f5d3386e7b58302a",
+        "af9e907a6158082e807898fe4060b7eeddfe0bee"
       ]
     }
   ],

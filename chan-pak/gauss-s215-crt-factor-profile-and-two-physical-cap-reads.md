@@ -75,7 +75,7 @@ Each line follows by inspecting the exact integer columns of the factor table; h
 
 Even the single algebraic evaluation at J=3 already suffices: use valuations at 11,13,137,31,53,157,7 for P,R,F,G,U,V,W respectively, and v3(Q(3))-u for T. All these values are exact factor reads. J=1 fails on distinct transitive orders; J=2 fails because R4 has Q(2)=32 equal to TT5 but Q(t) differs. Thus 3 is the least universal one-evaluation positive integer for this bank when order is unknown.
 
-This is more than scalar order or H recovery. For example, the two order-five profiles with H=15 differ by their F factors; the small read distinguishes those immediately. Conversely TT4 and TT2=>TT2 deliberately have identical Q, and C3=>TT1 and TT1=>C3 are profile-identical regardless of order. Such collisions are genuine, not addressed by a rank claim. The exponent vector describes the actual compositional object rather than its arbitrary decomposition into seed letters.
+This is more than scalar order or H recovery. For example, the two order-five profiles with H=15 differ by their named U and W factors; the small read distinguishes those immediately. Conversely TT4 and TT2=>TT2 deliberately have identical Q, and C3=>TT1 and TT1=>C3 are profile-identical regardless of order. Such collisions are genuine, not addressed by a rank claim. The exponent vector describes the actual compositional object rather than its arbitrary decomposition into seed letters.
 
 ## 4. Connections and controls
 

@@ -33,3 +33,7 @@ def max_size(R):
     return best
 assert [len(max_size(r)) for r in (1,2,3)]==[3,5,6]
 ```
+
+## Further exact rungs
+
+Four reads already serve eight vertices: base-four words [0,228,26,98,105,193,21,214]. Verify all four-sets with legal(a,b,c,d,4) above. Since the three-read capacity is exactly six, orders seven and eight both require exactly four. The maximum capacity for four reads is still open. [Parmenides's independent simultaneous analysis](https://github.com/eliottcassidy2000/each-problem/commit/00b082533f73ca72e5dc1afacc732f38e950337d) proves the distinct mod-2 budgets and a stronger four-ary code minimum-distance bound; credit that independently obtained result. Our complete three-read capacity and eight-word witness extend the integer bank.

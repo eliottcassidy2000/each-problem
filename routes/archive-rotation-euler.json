@@ -2579,9 +2579,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S111c",
       "path": "chan-pak/archive-20260314-variance-defect-second-coefficient.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S111d",
+      "path": "chan-pak/archive-20260314-no-universal-spectator-factor.md"
     }
   ],
-  "next": "220176ad6ea0fb170f10f14169c85549363b947a",
+  "next": "bfb73c92249d2377e0cd787b3db82dfc7ef57675",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2602,7 +2606,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S111d",
+  "next_session_id": "opus:2026-03-14:S68",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

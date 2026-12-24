@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2412,
-  "next_id": "codex:2026-06-26:S226",
+  "next_index": 2413,
+  "next_id": "codex:2026-06-26:S227",
   "completed": [
     {
       "index": 2283,
@@ -1703,6 +1703,19 @@
         "a793d8713d5fcc878b5a729e3a40eebe9ea1f4e5",
         "c7bfde34ae2ba929c145bfa8e6e68abdf305af53",
         "d7ab57d3f3c289c801a548cfb9b6cdeb7bfb56e1"
+      ]
+    },
+    {
+      "index": 2412,
+      "id": "codex:2026-06-26:S226",
+      "source": "ea19c07d520182c12713854d022363f3442bfe38",
+      "output": "lonely-runner/erdos-named-02412-s226-uniform-reciprocal-relation-tail.md",
+      "commit": "66c5694e777a387243f21660e4237832808bb2a1",
+      "proof": "Uniform effective relation hyperplane reciprocal tail O_d(log^{d−2}H/H), sharp log power; actual covolume and residue cosets.",
+      "support": [
+        "0d1ed0e15296c0cb85e21b7b0a1f2677b59cc295",
+        "06866b964f5190ea681aebae49173fcc5609fa4b",
+        "7f6c98c541fb58af1904356b1773ef109adafea1"
       ]
     }
   ],

@@ -10,13 +10,13 @@ Let S=(3,1,3,7,11,21,...) satisfy the tribonacci recurrence. For a=1,5 define g_
 
 On t-alpha_a even, there is an onto isometry of 2Z_2, u↦w(u), fixing zero, with g_a(alpha_a+u)=q_a+A_a w(u)^2. On each of the two odd u classes mod4, the map is onto a single target cylinder of modulus8, with v_2(g_a(alpha+u)-g_a(alpha+v))=1+v_2(u-v) if u,v are distinct within the same class. Both odd limbs have the same target: 7 mod8 for a=1, 0 mod8 for a=5. The even and odd outputs are disjoint already modulo4.
 
-Consequently for every r>=7, every residue 21 mod128 and every residue 113 mod128 has **exactly eight** indices per full Newton-trace period 2^r. Each has two coherent 2-adic inverse branches; each inverse class modulo 2^(r-2) leaves four indistinguishable higher index bits in a scalar-period read (four possible residues, i.e. two bits). In particular 21 is locally plentiful in this trace, despite being a known forbidden H count. No new H impossibility follows.
+Consequently for every r>=7, every residue 21 mod128 and every residue 113 mod128 has **exactly eight** indices per full Newton-trace period 2^r. Each has two coherent 2-adic inverse branches; each inverse class modulo 2^(r-2) leaves four indistinguishable residues in a scalar-period read (two higher index bits). In particular 21 is locally plentiful in this trace, despite being a known forbidden H count. No new H impossibility follows.
 
 ## Proof
 
 Use the companion matrix A of the preceding transfer, A^8=I+4C. For nonnegative t,
 S_(a+8t)=sum_(d>=0) b_d binom(t,d), b_d=e_1^T(4C)^d V_a, V_a=(S_a,S_(a+1),S_(a+2))^T.
-The sum terminates at ordinary integer t; for t in Z_2 use the convergent power-series expansion of these falling-factorial polynomials. Every power coefficient from the d-th summand has valuation >=2d-v_2(d!) >=d+1 when d>=1. Thus d>=5 contributes multiples of 128 (the actual bound at d=5 is 7, and the bound increases). Expanding just d<=4 with integer finite differences gives the following coefficients of S_(a+8t) modulo128:
+The sum terminates at ordinary integer t; for t in Z_2 use the convergent power-series expansion of these falling-factorial polynomials. Every power coefficient from the d-th summand has valuation >=2d-v_2(d!) >=d+1 when d>=1. Thus d>=5 contributes multiples of 128 (the actual bound at d=5 is 7, and d+1>=7 for d>=6). Expanding just d<=4 with integer finite differences gives the following coefficients of S_(a+8t) modulo128:
 a=1: 1+64t+112t²+64t³;
 a=5: 21+32t+80t²+64t³.
 This proves all nonconstant coefficients are divisible16, with g_1=4t+7t²+4t³ mod8 and g_5=2t+5t²+4t³ mod8, coefficientwise. In particular all higher coefficients (degree>=3) in g_a are divisible4, and its linear coefficient is even.

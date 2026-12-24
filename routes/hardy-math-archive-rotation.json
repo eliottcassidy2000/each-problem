@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 19,
+  "next_index": 20,
   "completed": [
     {
       "index": 5227,
@@ -1239,6 +1239,12 @@
       "id": "opus:2026-03-05:S2",
       "commit": "0e22ada39e8bcd65925a932da4b6f7dfd4490f1f",
       "path": "tournaments/hardy-full-tiling-seam-flip-extremizers.md"
+    },
+    {
+      "index": 19,
+      "id": "opus:2026-03-05:S3",
+      "commit": "c3448bf673f76b7bc43cbf0617380d25396ddea8",
+      "path": "tournaments/hardy-full-tiling-one-nonseam-root-failure.md"
     }
   ],
   "initial_manifest": {

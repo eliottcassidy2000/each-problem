@@ -1,0 +1,9 @@
+# S6370: Full signed orbit and multiplier census on composite gates
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/blue_gate_collatz_octant_20261130/README.md), pinned 2026-11-30.
+
+Status: exact theorem in the stated model.
+
+For any odd q>=3, retain all nonzero sign pairs {b,-b} mod q, not just the unit row. Write d=q/gcd(b,q), so d is an odd divisor >1. The stratum is canonically (Z/d)^*/{+-1}, and doubling acts by multiplication by 2. Let r_d=ord_d(2). If -1 belongs to <2>, put f_d=r_d/2, sign=-1; otherwise f_d=r_d, sign=+1. Here f_d is the least exponent with 2^f_d=+-1 mod d. Every orbit in the stratum has length f_d and the exact number of such orbits is phi(d)/(2 f_d). Under x=2cos(2pi b/q), F(x)=x^2-2, the derivative of F^f_d at its periodic point equals sign*2^f_d by the sine quotient. Consequently the entire fold cycle inventory is the sum of these counts over divisors, with signed multipliers attached.
+
+For d=p^k odd prime power put r=ord_p(2) and w=v_p(2^r-1), so r_d=r p^max(0,k-w) by LTE. Since the unit group of an odd prime power has unique element of order two, sign is negative iff r even, independent of k. The count is phi(p^k)/(r p^max(0,k-w)) for r even and half that for r odd. Thus beyond the Wieferich height w the number of cycles in each prime-power stratum stabilizes exactly, while the multiplier exponent grows by p each rung. For composite q, local negative returns need not synchronize: a global negative return requires every local r_d even and equal v2(r_d), by CRT on the exponent congruences r_d/2 modulo r_d. Thus the fold first-return sign separates local and global doubling. This is finite signed table dynamics, not a Collatz convergence result.

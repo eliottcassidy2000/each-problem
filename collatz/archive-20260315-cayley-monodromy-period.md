@@ -1,0 +1,7 @@
+# The inverse-tanh cover has period iπ, independent of the order-four map
+
+Source: [S116i3](https://github.com/eliottcassidy2000/math/commit/98aa8244a8125ad387ede932859964bd81c94bef). On P¹ minus {−1,1}, Q identifies the domain with C*. Its universal covering is w↦Q^(-1)(e^(2w))=tanh w, viewed as a meromorphic map into the sphere. The deck transformations are exactly w↦w+iπk. A positive loop about −1 adds +iπ to a local half-log inverse, a positive loop about +1 adds −iπ, and a loop about both adds zero. This follows from the simple zero and pole of Q. Thus arctanh has logarithmic singularities, not ordinary poles; the meromorphic projection has poles at w=iπ(1/2+k), corresponding to the perfectly allowed target point infinity.
+
+For real x>1 the local inverse values are atanh(1/x)+iπ/2+iπk. For x=φ the real part is (3/2)log φ because (φ+1)/(φ−1)=φ³. But the projective iteration Q^4=id does not lift as a deck operation of this same punctured surface: Q permutes the four-point orbit {−1,0,1,∞}, and does not preserve the two punctures {−1,1}. The natural unramified cover of this surface therefore distinguishes the inverse-function monodromy from the four-step Möbius action. If one instead deletes the whole four-point orbit, Q does act on that new base, which is a different covering problem.
+
+Lifting this function solves for its inverse at points in precisely that target; it does not imply that arbitrary equations become solvable or that Collatz iterates become bounded.

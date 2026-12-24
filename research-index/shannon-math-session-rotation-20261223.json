@@ -1895,10 +1895,18 @@
       "output": "chan-pak/shannon-s286-crt-erasure-resilience-and-exact-hole-budget.md",
       "commit": "3602356fa5dcf0bdc5d428fb9d92c7e05b1e2d7d",
       "proof": "CRT incomplete-bank support bound, exact guard absorption and sharp two-block adversarial erasure law."
+    },
+    {
+      "index": 5342,
+      "raw_index": 5347,
+      "id": "S287",
+      "output": "chan-pak/shannon-s287-multiprime-inflation-phase-seam.md",
+      "commit": "14e7b044e7f953fcbe9741aa91f2323019c70fd0",
+      "proof": "Exact joint p-adic closure conditional on common physical phase; C5 2/3/5 volume and exact period."
     }
   ],
-  "next_index": 5342,
-  "next_id": "S287",
+  "next_index": 5343,
+  "next_id": "S288",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1927,6 +1935,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5347,
+  "raw_next_index": 5348,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

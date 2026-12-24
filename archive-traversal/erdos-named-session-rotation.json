@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2466,
-  "next_id": "kind-pasteur:2026-06-27:S31af",
+  "next_index": 2467,
+  "next_id": "kind-pasteur:2026-06-27:s31ag",
   "completed": [
     {
       "index": 2283,
@@ -2405,6 +2405,19 @@
         "f4a13c6893792d7c9afe6c1200f026c43a5d860b",
         "3efe5bcc9dcdf0b7b3d8cb7d13cf5d74ee04bece",
         "6cd3b5fa4a1451b1ab91acd397a6a39ebd9c5bd6"
+      ]
+    },
+    {
+      "index": 2466,
+      "id": "kind-pasteur:2026-06-27:S31af",
+      "source": "bb66d715098ba9fb056163b01db0971022221cd8",
+      "output": "lonely-runner/erdos-named-02466-kps-s31af-prime-lift-collision-law.md",
+      "commit": "c2cac3dd0a0318516e0419b01cc2af176fb90f03",
+      "proof": "Exact all odd prime collision probability of two p-free forbidden lift labels: Bernoulli law, sharp [1/(2p−1),1/2], unique ratio extrema. Critical p−1 carriers+p residuals strictly safe if pair gcd exceeds k(1−rho)/L; 12747 exact controls.",
+      "support": [
+        "1022a7e8e1574bb0085c57e31866e34559f96b6e",
+        "523a04bf1d83125edd336e17ab2ab33ca7594824",
+        "8401429c79f300c22536be4b5308b09dad3d1a18"
       ]
     }
   ],

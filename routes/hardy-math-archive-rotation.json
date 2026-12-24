@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 51,
+  "next_index": 52,
   "completed": [
     {
       "index": 5227,
@@ -1431,6 +1431,12 @@
       "id": "kind-pasteur:2026-03-06:S25",
       "commit": "6e025ce661d7ae673d4b7cb518a30bc879674469",
       "path": "tournaments/hardy-scalar-transfer-single-inflated-triangle-rigidity.md"
+    },
+    {
+      "index": 51,
+      "id": "kind-pasteur:2026-03-06:S25b",
+      "commit": "0c4f5a347d0564d810c9c1fc72ad4e3cbac35d3f",
+      "path": "tournaments/hardy-scalar-block-ordinal-transfer-fibonacci-determinant.md"
     }
   ],
   "initial_manifest": {

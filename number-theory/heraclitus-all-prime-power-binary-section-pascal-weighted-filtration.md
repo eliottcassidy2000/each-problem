@@ -56,3 +56,20 @@ Importantly this weighted code sum does NOT need enumeration of p^r words. Apply
 3200 actual binary words (p=2,P=8; p=3,P=9; p=5,P=5; s=2..5, two different unit lifts at each) were directly differenced mod p^s to obtain their least degrees. All 640 cumulative degree checks agree with the independent formula; p3,P9 gives 31,85,256 in every band, shifted by E_s(9).
 
 Three fresh archival roots: [Euler's Poisson Lucas enumerator recursion](https://github.com/eliottcassidy2000/math/blob/e9e86d1d974d07eeac93efbc3370073c61bc2a5a/research/euler-gilbreath-poisson-lucas-enumerator-recursion.md) gives weight-aware binary contraction; [Pascal prime-power all-rank polynomial](https://github.com/eliottcassidy2000/math/blob/e9e86d1d974d07eeac93efbc3370073c61bc2a5a/research/pascal_prime_power_all_rank_polynomial_three_chart_selection_boundary_20261215.md) uses identical top-digit decomposition but purchases named rows rather than restricting output alphabet; [Ramanujan's weighted fibre tree](https://github.com/eliottcassidy2000/math/blob/e9e86d1d974d07eeac93efbc3370073c61bc2a5a/05-knowledge/results/ramanujan_pascal_all_extinction_times_weighted_fiber_tree_20261212.md) supplies the actual complexity reduction, not just a numerical analogy. No conclusion about actual π digits or the full mixed-prime T_d is implied.
+
+## Concurrent Cauchy decoder and new general-prime second entry / dominant-mode recursion
+Cauchy's independently concurrent [weighted subsection decoder](https://github.com/eliottcassidy2000/each-problem/commit/e51aeb86ecff55e2f5ae08885dd61c6dab33f253) now provides the same general one-slice weighted contraction and the p=3 second entry. The overlap is credited; the all-prime binary entrance E_s(P), first-count formula and following general-prime extension distinguish this result. For r=2, N≥p, a nonconstant affine function of the low digit takes each c exactly N/p times. For each nonzero slope, summing the p intercepts makes the anchor factor
+```
+Σ_c a(c)/w(c) = 1/2 + Σ_(c>0)(p−c)/p = p/2.
+```
+Hence the additional mass at the SECOND degree is exactly
+```
+F(p,N,2)−F(p,N,1) = p(p−1)/2 · (2 ∏_(c=1)^(p−1) binom(p,c))^(N/p).
+```
+This generalizes Cauchy's 3·18^(N/3), recovering it at p=3.
+
+For fixed odd p≥3 and fixed r, let M be the least p-power ≥r. As N=p^j→∞ with N≥M, every g∈C(N,r) repeats its length-M word identically by Lucas. Let W=binom(p,(p−1)/2) and V be the largest weight w(c) outside its two central maximizers c=(p−1)/2,(p+1)/2; V<W. A g that leaves those two modes at any low address has at least N/M minority occurrences and contributes at most W^N(V/W)^(N/M). There are p^r words. Let U(p,M,r) be the UNANCHORED number of low-degree {0,1}-valued words in C(M,r). Adding the lower mode gives all g using only the two maximum modes (they differ by one). These pair under complementation of the two modes, and the two anchor ratios a(c)/w(c)=(p−c)/p sum to one. Thus the leading weighted count has the exact coefficient
+```
+F(p,N,r) = (U(p,M,r)/2) W^N + O(p^r W^N (V/W)^(N/M)).
+```
+This exhibits a SECOND nested binary filtration within the dominant weight terms. For example fixed r<p gives U=2 by the degree-p−1 binary obstruction, so F~W^N. At r=p the low code is all functions on p sites, U=2^p, and the leading coefficient jumps to 2^(p−1). This distinguishes the limited second-degree mass from the leading physical shape count. The asymptotic is for fixed r; no uniform claim when r scales with N.

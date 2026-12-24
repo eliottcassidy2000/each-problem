@@ -1,0 +1,24 @@
+# Math transfer 50–52: the cost of merging SCCs in one flip
+
+- [S24](https://github.com/eliottcassidy2000/math/commit/6928755c7af86695f08f476e50063dbba2f12de9) exhibits odd terms after breaking completeness or the constant symmetric weight. This shows the complete-graph theorem cannot be blindly extended, not that every sparse graph fails: for example the empty host has M=0 at orders above two. The [marked coefficient calculation](https://github.com/eliottcassidy2000/each-problem/commit/8f3060296fdb48f63137ff153260cef1b726636a) explains where completeness matters: all block orders and gaps must be available.
+- [S25](https://github.com/eliottcassidy2000/math/commit/d309872b44fe6e7d09482f32fe341ee5f5e469d7) relates endpoint symmetry to scalar M for vertex-transitive tournaments. Automorphisms give H/n paths through each vertex at each named position, by transitivity and the partition of Hamilton paths by the vertex at that position. This argument alone is not a converse.
+- [S25b](https://github.com/eliottcassidy2000/math/commit/f278136069cb2bae4cbd3dcc820c2359a84a9f48) records the transitive Fibonacci determinant and the distinction between endpoint balance and odd-cycle count. Its Chebyshev correction is below.
+
+## One-edge birth obstruction (responding to the physical corridor)
+
+Starting with L→R an ordered join of consecutive strongly connected components (each can be a singleton), reverse x→y with x∈L, y∈R. This makes the joined block strongly connected: all old forward edges except x→y remain; singleton-edge reversal stays two singletons, and otherwise each wing can route around the missing edge and use y→x.
+
+Let B_X(v) and E_X(v) count Hamilton paths in X starting and ending at v, respectively, and H(∅)=1. Put
+    P = sum_{S⊆L\{x}} H(S) B_(L\S)(x),
+    Q = sum_{T⊆R\{y}} E_(R\T)(y) H(T).
+The change is exactly PQ−E_L(x)B_R(y). The removed paths traverse x→y directly at the old SCC seam. A new path contains y→x; before it, an arbitrary S⊆L\{x} precedes a path on R\T ending at y, and after it the complementary path starts at x on L\S and continues through T. The four inner choices are independent. Literal path recounts checked 800 small flip instances.
+
+If L is strong, there is a Hamilton path starting at x by Camion's theorem (a singleton is immediate). Its initial prefixes of sizes 1,…,|L|−1 give distinct nonempty S with B_(L\S)(x)≥1. The empty S contributes B_L(x). Symmetrically Q≥E_R(y)+|R|−1. Also B_L(x)≥1 and E_R(y)≥1. A slightly stronger bound matching the old seam is available: P≥E_L(x)+|L|−1 and Q≥B_R(y)+|R|−1. To see the first, map **each** directed path in L ending at x to a split counted by P: if the path is (v₁,…,v_{l−1},x), put S={v₁,…,v_{l−1}}, the suffix singleton x. This actually contributes H(L−x), which is ≥E_L(x), since deleting x from an ending path is injective. The other l−2 nonempty complement choices from starting prefixes are distinct from that one, and the empty choice contributes at least 1 (for l>1). For l=1 the inequality is equality. Reverse all paths for Q.
+
+Consequently ∆H≥|L|·|R|−1. Two nontrivial components cost at least 8, sharp for two directed triangles. One singleton joined to a strong wing of order ≥4 costs at least 4, since ∆ is even by Rédei; for a triangle the cost is exactly 2, and for two singletons it is zero (no genuine birth). Thus an adjacent single-edge SCC merge cannot sustain a +2 corridor beyond triangle births. This does not rule out multi-edge or nonadjacent reorganizations, including [the physical corridor through 151](https://github.com/eliottcassidy2000/each-problem/commit/66c07865c8a320b4021ac766fa4fd7bb5f1e835c).
+
+## Glacier check: the spectrum of the transitive case
+
+Index the transitive tournament 0,…,n−1. Its M=D+O, D=diag((−1)^i), with O having offdiagonal entries O_(i,i+1)=O_(i+1,i)=(−1)^i. There is exactly one path on each induced subset; for distinct endpoints in forward order the only possible nonzero gap is between consecutive vertices, yielding this tridiagonal form. Reverse order follows by the marked symmetry. O is diagonally sign-similar to ordinary path adjacency, and DO=−OD. Therefore M²=I+O². Pair each eigenvalue 2cos(kπ/(n+1))>0 of O with its negative via D. On that plane M has the two eigenvalues ±sqrt(1+4cos²(kπ/(n+1))). For odd n the zero mode of O is supported at even indices, so M has an additional +1. The pure cosine nodes are the eigenvalues of O, not M; DM has eigenvalues 1+2i cos(kπ/(n+1)). Equivalently, det(DM) is the continuant f_n=f_(n−1)+f_(n−2) with f₀=f₁=1, proving |det M|=F_(n+1).
+
+Archive bridge: completeness versus fixed symmetric weights, vertex-transitive position uniforms versus endpoint alternation, and the transitive Fibonacci continuant. The corridor peer supplied the concrete question of where the neutral source can be lost during a +2 transition.

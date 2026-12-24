@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **202/7425**. Next expanded **6138**, base 1436 moore_star_vs_hoffman_singleton_20261124. Wrap at 7424→0 until 5936.
+Completed **203/7425**. Next expanded **6139**, base 1437 chanpak_midpoint61_latin_20261125. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -228,3 +228,4 @@ Completed **202/7425**. Next expanded **6138**, base 1436 moore_star_vs_hoffman_
 | 6135 | 1433 | moore_mobius_prime_packets_20261124 | [All-width packet inverse and mixed chart ambiguity](https://github.com/eliottcassidy2000/each-problem/commit/e3f3c7433b3abad0e4655b8fd5cb106f28e31395) |
 | 6136 | 1434 | moore_odd_count_lcd_projection_20261124 | [All-size transvection rigidity](https://github.com/eliottcassidy2000/each-problem/commit/683fe64c8329a67c7ef9d8f81644348d62acbb74) |
 | 6137 | 1435 | moore_path_cover_prime_markers_20261124 | [Exact fixed divisor](https://github.com/eliottcassidy2000/each-problem/commit/432dc9dd7cdffd1bf76cff0eac1ed4e7817ee1bb) |
+| 6138 | 1436 | moore_star_vs_hoffman_singleton_20261124 | [Five-phase residual components](https://github.com/eliottcassidy2000/each-problem/commit/09951b985ef3bff023991a4e5b936389dadd0cbb) |

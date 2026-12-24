@@ -774,11 +774,15 @@
     {
       "id": "S304",
       "commit": "2d3c52827478ed63d21a6dff91e7b2e38cbd4236"
+    },
+    {
+      "id": "S305",
+      "commit": "b747aeff83a52b327d45ada014fd26e83eb17300"
     }
   ],
-  "next_id": "S305",
-  "next_index": 5364,
-  "coverage_note": "186/5413 consecutive unique historical sessions verified, source read-only; S304 sharp one-apex birth inequality and universal four-step mixed ternary induced depth cap. Next S305.",
+  "next_id": "S306",
+  "next_index": 5365,
+  "coverage_note": "187/5413 consecutive unique historical sessions verified, source read-only; S305 cap-three exact near-total cylinder coverage, deadline lower bound 58, full cap-three unresolved. Next S306.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -801,5 +805,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session305_collatz_core_changes_20261113"
+  "next_source": "05-knowledge/results/session306_relative_isolators_20261113"
 }

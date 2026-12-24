@@ -686,11 +686,15 @@
     {
       "id": "S286",
       "commit": "2d295713cbe2446ebada8d45acd2d95d4bc04e99"
+    },
+    {
+      "id": "S287",
+      "commit": "b3b1eccf31235cc920cec1b36a5805c6bc44bba5"
     }
   ],
-  "next_id": "S287",
-  "next_index": 5342,
-  "coverage_note": "164/5413 consecutive unique historical sessions verified, source read-only; S286 complete cyclic homometric common-toggle gap census through13. Next S287.",
+  "next_id": "S288",
+  "next_index": 5343,
+  "coverage_note": "165/5413 consecutive unique historical sessions verified, source read-only; S287 exact two-mode p-adic phase images, ball or square ball. Next S288.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -713,5 +717,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session287_padic_cores_20261112"
+  "next_source": "05-knowledge/results/session288_twin_lengths_20261112"
 }

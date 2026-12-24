@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5382,
+  "next_index": 5383,
   "completed": [
     {
       "index": 5227,
@@ -939,6 +939,12 @@
       "id": "S323",
       "commit": "7fb994ac9b4bb64f902c88ef2d97efca17bc48fc",
       "path": "computability/hardy-archive-S323-optimal-prime-guard-dimension.md"
+    },
+    {
+      "index": 5382,
+      "id": "S324",
+      "commit": "6cdb33edb6fe710e2ab4be0405db9e7555c6ef9a",
+      "path": "chan-pak/hardy-archive-S324-unit-end-peeling-depth.md"
     }
   ],
   "initial_manifest": {

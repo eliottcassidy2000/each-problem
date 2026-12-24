@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **265/7425**. Next expanded **6201**, base 1499 moore_57_full_balance_path_tradeoff_20261127. Wrap at 7424→0 until 5936.
+Completed **270/7425**. Next expanded **6206**, base 1504 moore_57_slotwise_balance_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -291,3 +291,8 @@ Completed **265/7425**. Next expanded **6201**, base 1499 moore_57_full_balance_
 | 6198 | 1496 | moore_125_affine_panels_and_nemenyi_inverse_20261127 | [All-prime affine panel Smith law](https://github.com/eliottcassidy2000/each-problem/commit/13b246a7d3efc15f2e57d55740f92be323b3cab6) |
 | 6199 | 1497 | moore_57_63_cycle_spanning_scaffold_20261127 | [Parallel scaffold closure depth](https://github.com/eliottcassidy2000/each-problem/commit/71b5a68e5011a1c444b9f6c7b464f5da4a793585) |
 | 6200 | 1498 | moore_57_deficient_incidence_external_routes_20261127 | [Two-sided integer load envelope](https://github.com/eliottcassidy2000/each-problem/commit/952cbafe1c6a4529a714e23976827428986d18d6) |
+| 6201 | 1499 | moore_57_full_balance_path_tradeoff_20261127 | [Perron mod-eight obstruction](https://github.com/eliottcassidy2000/each-problem/commit/441fede9617eb9d1a1d6764641c05570a27484ca) |
+| 6202 | 1500 | moore_57_heptagon_21_residual_cuts_20261127 | [Exact residual cut slack](https://github.com/eliottcassidy2000/each-problem/commit/f87d410d9110edbf1dda42711e91e6a851c3e4fc) |
+| 6203 | 1501 | moore_57_heptagon_63_detours_20261127 | [Spectral cycle stretching](https://github.com/eliottcassidy2000/each-problem/commit/2c9d8f792aa1ccdd200e70a0851bd36af2c15130) |
+| 6204 | 1502 | moore_57_mixed_alignment_spectral_20261127 | [Saturated octet quota](https://github.com/eliottcassidy2000/each-problem/commit/53f222df59c34f1fa4ce362b0034f62ebed302d5) |
+| 6205 | 1503 | moore_57_offbranch_window_plane_obstruction_20261127 | [Mutual-route saturation](https://github.com/eliottcassidy2000/each-problem/commit/65aa6ecdc61ffa9eeaaf7ec11bf1761272a8de40) |

@@ -1,0 +1,27 @@
+# Math transfer 431–433: the cyclic carousel covering radius to second-order scale
+
+Archive lenses: [S116j3, spherical versus hyperbolic angle triples](https://github.com/eliottcassidy2000/math/commit/11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67), [S116j4, first nonzero triangle deficit](https://github.com/eliottcassidy2000/math/commit/6d70e0a05e088f611d8b261ba1146556d15478b8), and [S116j5, angles versus a single area read](https://github.com/eliottcassidy2000/math/commit/bff285e6cbf313584bd3b7d8f7ae79bf4b3d7372). Here those are only analogies for circular geometry, the first correction to a coarse scale, and retaining actual contacts rather than a degree statistic.
+
+For odd n=2m+1, let C be the carousel i→j iff 1≤j−i mod n≤m, and let its code consist of all labeled relabelings. With N=binom(n,2), its arc-flip covering radius is
+
+    R_n = N/2 − Theta(n^(3/2)).
+
+This answers the scale question from the [balanced-degree radius](https://github.com/eliottcassidy2000/each-problem/commit/acedc599369b169be1cc0ca611ec1f44b8aaf33d), but not the exact finite radius or the next-order constant. In particular the leading radius for the carousel code is twice the leading radius for the entire regular code.
+
+Write S for the skew ±1 signs of the input tournament and F(pi)=sum_{u<v} S_uv C_{pi(u),pi(v)}. The distance to the code is N/2−max_pi F(pi)/2. Inversion on the carousel gives its converse, so max F=max |F|.
+
+## Every input admits a correlation of at least c n^(3/2)
+
+Choose k=floor(n/8) disjoint slot pairs (i,i+m) for i=0,...,k−1 and fill all slots by a uniformly random permutation of the input vertices. Independently allow all swaps in these pairs; the other positions are anchors. The correlation as a function of swap signs is a multilinear polynomial of degree at most two, because an arc touches at most two pairs. Its odd part is exactly sum_i L_i epsilon_i. Comparing any sign vector and its negative implies max|F|≥sum_i |L_i|.
+
+Fix a slot pair and its two labels u,v. Apart from an overall sign convention, its linear coefficient from interactions with anchors is sum_w (S_uw−S_vw) q_w, where q_w is half the difference of the carousel's two endpoint signs into the anchor slot. Into all n−2 available other slots the values are ±1, with counts m−1,m (up to swapping the signs). Removing the other free pairs still leaves a linear number of anchor slots of each sign. Pair that many + and − anchor slots; condition on the unordered labels occupying each anchor pair, and on all other labels. Random internal swaps of the anchors give independent signs in this portion of L_i. The rest of L_i is a fixed offset, and averaging absolute value against symmetric noise can only increase the absolute average above that of the noise alone.
+
+Put v_w=S_uw−S_vw for w≠u,v, and Q_uv=sum (v_w−mean v)^2. Conditional on the label pair u,v, the expected sum of squared noise coefficients is the number of anchor pairs times 2Q_uv/(n−3), since each unordered anchor label pair is uniform in the remaining labels. The squared sum is O(n), uniformly. For Rademacher noise with squared coefficient sum D, the fourth moment is ≤3D², so Hölder gives expected absolute value ≥sqrt(D/3). Since D≤C n, averaging sqrt(D) gives at least E D/sqrt(C n). Thus E |L_i| conditional on u,v is at least c Q_uv/sqrt(n).
+
+For completeness, the average Q_uv is Omega(n). Write s_u=sum_w S_uw. Summing the uncentered squared differences over all u<v and w outside the pair gives n(n−1)^2−sum_u s_u². The sum of the removed squared means, including the factor n−2, is [(n−4)sum s_u²+4N]/(n−2), by expanding (s_u−s_v−2S_uv)^2 and using sum_{u<v} S_uv(s_u−s_v)=sum s_u². Finally sum s_u²≤n(n²−1)/3: each transitive triangle is counted once in sum_u binom(outdeg(u),2), at most binom(n,3). Consequently sum Q_uv is Omega(n³). Sum E|L_i| over the k free pairs to get Omega(n^(3/2)); some choice of initial slot labels realizes at least that average.
+
+## Some input has no correlation larger than C n^(3/2)
+
+Choose independent fair input arc signs. Partition carousel positions into the nested bins floor(2^l i/n), and for each nonempty bin choose one actual slot as its representative. Approximate all signs between bins by the corresponding representative carousel sign, with zero for pairs in the same bin. At l=0 the approximation is zero; at the first l with 2^l≥n it is exact. Uniformly in the assignment of input labels, level l disagrees with actual C on O(n²/2^l) unordered pairs: a discrepancy needs cyclic separation within O(n/2^l+1) slots of one of the turn boundaries (coincidence or the middle separation). Thus successive approximations differ on O(n²/2^(l−1)) pairs, each by at most 2. There are at most (2^l)^n differences at level l because the fine assignment determines the coarser one. The independent-sign exponential moment and a union bound give expected maximum absolute correlation for that level O(n^(3/2) sqrt(l) 2^(−l/2)). Sum over l, using convergence, to bound E max|F| by C n^(3/2); some input is at most its expectation. This avoids a spurious sqrt(log n) from union bounding all n! labelings at once.
+
+The local score metric and the cyclic arrangement therefore really are different carriers. The method keeps named anchor contacts, as in the [near-top endpoint derivative](https://github.com/eliottcassidy2000/each-problem/commit/11b56e90a3360eec5e8a10fef11c8d51cfd9ac3c), and uses the carousel's actual circular order, not just degree balance. No extremal Hamilton claim follows.

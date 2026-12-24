@@ -2843,9 +2843,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116h3",
       "path": "collatz/archive-20260315-leading-one-return-map.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116h4",
+      "path": "collatz/archive-20260315-tanh-sharp-precision-threshold.md"
     }
   ],
-  "next": "d0d00323d59924eaee777ae19e8ff5a1675805e5",
+  "next": "9042281011c369b8c8e916daf519411aca86a2ce",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2866,7 +2870,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116h4",
+  "next_session_id": "kind-pasteur:2026-03-15:S116h5",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **510/7425**. Next expanded **6446**, base 1744 rank_five_pollock_refinement_20261130. Wrap at 7424→0 until 5936.
+Completed **515/7425**. Next expanded **6451**, base 1749 seven_path_fifteen_choices_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -552,3 +552,9 @@ Completed **510/7425**. Next expanded **6446**, base 1744 rank_five_pollock_refi
 | 6443 | 1741 | primegame_minimal_tournament_lift_20261130 | [persistent-lift-return-derangements](https://github.com/eliottcassidy2000/each-problem/commit/f4879acb134b963c4c67aed9a068a7b03ebe3d44) |
 | 6444 | 1742 | quaternion_octonion_power_shells_20261130 | [octavian-twelfth-power-theta](https://github.com/eliottcassidy2000/each-problem/commit/08fcc38eda8464d2ad2532a7e36a993443f96479) |
 | 6445 | 1743 | ramanujan_collatz_eighth_wedge_20261130 | [affine-incidence-tree-product](https://github.com/eliottcassidy2000/each-problem/commit/e503ab7cd8fc959512b4669b2466f6bb20d735ea) |
+
+| 6446 | 1744 | rank_five_pollock_refinement_20261130 | [paired-mass-determinant-refinement](https://github.com/eliottcassidy2000/each-problem/commit/6c9f705b2212d6547fec1054deefb7ae92598ffe) |
+| 6447 | 1745 | rational_branch_collision_20261130 | [rational-elementary-abelian-base-limit](https://github.com/eliottcassidy2000/each-problem/commit/3a43ed32465cb067a36638a454ff64da7dc58938) |
+| 6448 | 1746 | return23_sharp_ceiling51_monotone35_20261130 | [triangle-stack-sharp-first-exit](https://github.com/eliottcassidy2000/each-problem/commit/40086b3381dccacd67c0ebe7c6e852b90a334733) |
+| 6449 | 1747 | riemann_tournament_edit_fractal_20261130 | [riemann-all-moment-edit-interface](https://github.com/eliottcassidy2000/each-problem/commit/1abcee9b69899ff7891aead3e430ebde8b02e960) |
+| 6450 | 1748 | score_neutral_tetrahedral_closure_tapes_20261130 | [paired-core-spectrum-coronal-inversion](https://github.com/eliottcassidy2000/each-problem/commit/60678e29a8abebed10ec93778ba8c9f884957214) |

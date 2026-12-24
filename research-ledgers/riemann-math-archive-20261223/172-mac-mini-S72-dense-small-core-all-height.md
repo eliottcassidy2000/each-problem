@@ -13,10 +13,10 @@ The greatest width is 1/455. Thus the sharp one-window cutoff is L>70, not L>455
 Define C=V intersect [1,12]. Suppose V consists of 13 distinct positive integers and is divisor-covering (each integer 2,...,14 divides some v). The following exact all-height conclusions hold:
 * |C|=11: M(V)>=7/89, equality only {1,...,11,13,84}.
 * |C|=10: M(V)>=7/89, equality exactly {1,...,9,11,13,20,84} and {1,...,9,11,13,30,84}.
-* |C|=9: M(V)>1/13.
-The three named equality rows have half-circle safe set at their maximum {37/89}. No assertion about all k<=8 cores or unrestricted covering-min follows. In particular interval-core uniqueness at 7/89 is not global uniqueness at 7/89.
+* |C|=9: M(V)>7/89.
+The three named equality rows have half-circle safe set at their maximum {37/89}. No assertion about all k<=8 cores or unrestricted covering-min follows. The minimum over all 298 cores is therefore exactly 7/89 with exactly the three named equality carriers; interval-core uniqueness did not extend to the denser noninterval core bank.
 
-The proof uses 298 named cores C (12+66+220) and an exact finite recursion with analytic infinite-tail discharge. The number of visited nodes is 310,920 =344+15,969+294,607. Every partial row requiring another tail has a positive-width safe component; there are no unsupported terminal-zero cases among covering rows. The largest speed ever explicitly appended is 98, 546, and 161 respectively.
+The proof uses 298 named cores C (12+66+220) and an exact finite recursion with analytic infinite-tail discharge. The number of visited nodes is 421,071 =344+15,969+404,758. Every partial row requiring another tail has a positive-width safe component; there are no unsupported terminal-zero cases among covering rows. The largest speed ever explicitly appended is 98, 546, and 184 respectively.
 
 ## Domain and pruning proof
 Let G be the closed safe interval list on [0,1/2] of a fixed partial row, W its maximum component width, rho the target, mu=2rho, D=mu(1-mu), and r the number of unselected tails. If W>0 and r*mu<1, every completion with all remaining speeds >=B is strictly safe for
@@ -69,8 +69,8 @@ assert solve(11,F(7,89))==(344,16,327,113,98,
 assert solve(10,F(7,89))==(15969,536,15431,635,546,
     [(list(range(1,10))+[11,13,20,84],I),
      (list(range(1,10))+[11,13,30,84],I)])
-assert solve(9,F(1,13))==(294607,3543,291064,162,161,[])
-print("All 298 cores, 310920 nodes, infinite tail certified")
+assert solve(9,F(7,89))==(404758,5733,399025,185,184,[])
+print("All 298 cores, 421071 nodes, infinite tail certified")
 ```
 The two k=10 equality rows are verified by the zero-width closed intervals at 7/89; a higher maximum would force a positive-width component. Thus no numerical optimization or rounding is involved. Separate unpruned exact replay at rho=1/13 visited 1,120+17,354+317,591 nodes for these three k, all strictly safe.
 

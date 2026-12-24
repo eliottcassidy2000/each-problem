@@ -1,0 +1,7 @@
+# Exact pentagon-free classification and path-count spectrum
+
+Source: [S74](https://github.com/eliottcassidy2000/math/commit/5cecfeb2611de6737f07636692c499d8d4dc7602). No directed pentagon is equivalent to every SCC having at most four vertices. Indeed a strong tournament of order at least five is pancyclic; conversely a cycle cannot traverse multiple SCCs. The SCCs of a pentagon-free tournament are singletons, cyclic triples, or the strong order-four type. The last has exactly two cyclic triples sharing two vertices. Consequently the complete odd-cycle packing polynomial factors as
+`P(u)=(1+u)^a(1+2u)^b,`
+where a counts cyclic triple SCCs and b counts strong four-vertex SCCs. Every pair a,b≥0 occurs by taking an ordered join of those components. Thus the path counts are exactly 3^a5^b, the triangle count is a+2b, and the minimum order for the exponent pair is 3a+4b, with arbitrary additional singleton padding. The prime exponents of H uniquely recover the two component counts on this class.
+
+In particular three triangles without a pentagon have exactly the two resource profiles (a,b)=(1,1),(3,0), first at seven and nine vertices. More generally t triangles without a pentagon first occur at order 2t+(t mod 2) for t>0; at fixed t, replacing two cyclic triple components by a strong four-component lowers order by two and multiplies H by 5/9. The archived threshold at orders five and six is therefore a packing-budget effect, not a consequence of a fixed congruence of H.

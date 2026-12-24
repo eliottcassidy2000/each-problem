@@ -1,0 +1,9 @@
+# Exact covariance determinant of a shared Zeckendorf carry column
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/area840_zeckendorf_operation_strands_20261201/README.md
+
+Use α=(3−sqrt5)/2, s={αz}, reference threshold t0=1−α and anchor thresholds t_i=1−{α(a_i+1)}. The source carry is δ_i=1[s≥t0]−1[s≥t_i]. Under uniform s on [0,1) (also the limiting empirical law over integers z by irrational rotation), if all thresholds t0,...,t_k are distinct then the covariance of the k-dimensional signed carry vector is positive definite, with determinant
+(1−Σ_{j=1}^k p_j)∏_{j=1}^k p_j,
+where p_j are the consecutive positive gaps between the k+1 sorted thresholds.
+
+Proof: split the interval between minimum and maximum thresholds into k disjoint internal gap intervals. Their indicator vector Y has covariance diag(p)−p pᵀ. Each δ_i is the signed sum of consecutive gap indicators between t_i and t0. This transformation is integral unimodular: recover each gap indicator by subtracting threshold cumulative differences, using zero at the reference threshold. Therefore covariance determinants agree, and the rank-one determinant lemma gives the formula. If any threshold is repeated or equals t0, some carry coordinates coincide or are identically zero, and the determinant vanishes. Directly each pair of carry supports is either nested on the same side of t0 or disjoint on opposite sides. With nonzero support masses a,b their covariance is min(a,b)−ab in the same-side case, and +ab on opposite sides (the signs oppose). Thus all nonzero-coordinate pair covariances are positive despite signed carry values. This identifies the literal shared phase register, not independent stochastic carries, square classes, or a general Collatz claim.

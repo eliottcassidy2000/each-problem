@@ -1,0 +1,9 @@
+# Six conflict graphs at activity 21, and an order-nine reduction
+
+Source: [S71h](https://github.com/eliottcassidy2000/math/commit/f5a136589f467138572a1a136052f8d95a5a897d). Distinguish actual isomorphism types from the four rows grouped by vertex count.
+
+For any simple graph G, let a_j be the number of j-cliques in its complement, so I(G,2)=21 means a_1+2a_2+4a_3+...=10. A 3-clique would already contribute at least 3+2·3+4=13. Thus the complement is triangle-free and has (v,e)=(4,3),(6,2),(8,1),(10,0); smaller orders cannot reach 10 and odd orders cannot satisfy parity. At (4,3) its types are the star and four-path. At (6,2) its two edges can share an endpoint or not. The remaining two rows each give one type. This is **six** graphs, not five: the archived shorthand K6−2e hides two different endpoint arrangements. In original G the four-vertex types are K3 plus isolated vertex, and the self-complementary four-path.
+
+For tournaments, discard singleton SCCs. Multiplicativity of H and the exclusion of H=7 force any putative H=21 example to have only one nonsingleton SCC. (A nonsingleton SCC of a tournament contains a directed triangle, hence H≥3.) For a strong m-vertex tournament, there are ≥m−2 directed triangles and by pancyclicity at least one cycle of every odd length 5 through m. With at most ten individual odd cycles this gives m≤9. In the separate size rows v=4,6,8 the same inequality gives m≤5,6,8 respectively. In fact v=4 cannot give three disjoint-cycle pairs at order ≤5. For v=6, two disjoint-cycle pairs force m=6 and each cycle in such a pair is a triangle. Distinct such pairs use four triangle vertices of the *conflict graph*, since on six tournament vertices each triangle has a unique possible disjoint partner; thus the shared-endpoint complement type fails without a census.
+
+This is a reduction and an audit of the abstract graph enumeration, not an independent exclusion of the remaining order-nine cases.

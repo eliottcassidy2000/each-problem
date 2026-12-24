@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5389,
+  "next_index": 5390,
   "completed": [
     {
       "index": 5227,
@@ -981,6 +981,12 @@
       "id": "S330",
       "commit": "843f54918a0fa0fb4b41cce19ef61d0777fa0bc6",
       "path": "square-sum/hardy-archive-S330-repeated-square-birth-asymptotic.md"
+    },
+    {
+      "index": 5389,
+      "id": "S331",
+      "commit": "57af90aae1026ebc0d44b3501eacb2aaa1640ee4",
+      "path": "tournaments/hardy-archive-S331-permanent-port-loss-extrema.md"
     }
   ],
   "initial_manifest": {

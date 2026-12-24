@@ -1807,10 +1807,18 @@
       "output": "chan-pak/shannon-s275-pure-strong-primitive-one-way-bank.md",
       "commit": "bbbf7521ba759639460e15585872f8e816200cfb",
       "proof": "General exact pure one-way selector difference gcd and strong seven-site 77/91 bank primitive at every m>=2, 99225 formula checks."
+    },
+    {
+      "index": 5331,
+      "raw_index": 5336,
+      "id": "S276",
+      "output": "chan-pak/shannon-s276-multishore-core-pole-law.md",
+      "commit": "8c0cc3435de841edff613b000829d329dfc121c0",
+      "proof": "All-q transitive shore target grammar, sharp arithmetic pole S+1 <= Omega(N)+1, simultaneous multinomial asymptotics and exact core/reservoir sampling; 74,962 literal boards."
     }
   ],
-  "next_index": 5331,
-  "next_id": "S276",
+  "next_index": 5332,
+  "next_id": "S277",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1839,6 +1847,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5336,
+  "raw_next_index": 5337,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

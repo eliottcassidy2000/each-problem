@@ -3191,9 +3191,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n12",
       "path": "chan-pak/archive-20260316-reversible-orbit-fixed-point-guard.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n13",
+      "path": "chan-pak/archive-20260316-weakest-cycle-arc-repair-fails.md"
     }
   ],
-  "next": "ea471e2cf72f8fe804f2815dbdc8c2556d4ac42c",
+  "next": "b1ed7a4b61d0dcb81e31f59d6d266a126bce8a26",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3214,7 +3218,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n13",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n14",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

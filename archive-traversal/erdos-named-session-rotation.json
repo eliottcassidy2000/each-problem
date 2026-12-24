@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2401,
-  "next_id": "codex:2026-06-26:S215",
+  "next_index": 2402,
+  "next_id": "codex:2026-06-26:S216",
   "completed": [
     {
       "index": 2283,
@@ -1560,6 +1560,19 @@
         "925919a1a407bff4644e7e3647cbf4aecb1385df",
         "2072980941ffa06d50f45611813e49174eac3074",
         "fd40a52181a5431f9ad51250120ffab5a25cabab"
+      ]
+    },
+    {
+      "index": 2401,
+      "id": "codex:2026-06-26:S215",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70742",
+      "output": "tournament-metagraph/erdos-named-02401-s215-layer-seam-tournament-cube.md",
+      "commit": "19cba5b0fe75fbbeca7741d6ea48eaa49adc1c08",
+      "proof": "Globally glued rank-one interlayer sheets exact seam quotient direct sum A^k/A. F2 dimension binom(n−1,2), explicit labeled tournament cube; n5 64. Independent layer unmarking product floor(k/2)+1, early 2,4,12 then36.",
+      "support": [
+        "ad2a7ab3ada7a53419a882f64c87cbf0c2bb8c8e",
+        "a65824d344b7e138129bb71089bc16d9cc7a8647",
+        "695b82cb30ea01095e7ac12c53a09c9431655bec"
       ]
     }
   ],

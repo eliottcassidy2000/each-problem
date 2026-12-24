@@ -1,0 +1,7 @@
+# No universal spectator correction for Fourier forest energy
+
+Source: [S111d](https://github.com/eliottcassidy2000/math/commit/220176ad6ea0fb170f10f14169c85549363b947a). Its proposed multiplicative correction 1−(1−1/f)^f matches the early checks, including the ratio 38/54 at n=9. Its first failure is n=10, k=3, f=4: the exact numerator is 88, against the proposed 175/2. More generally the correction must depend on both coordinates.
+
+With f fixed, [z^k]((1+z)/(1−z))^f is exactly a polynomial in k of degree f−1 for positive k, via Σ_r 2^r binom(f,r)binom(k−1,r−1). Its leading coefficient is 2^f/(f−1)!. Therefore for fixed f>1 the true/guessed ratio vanishes like 2^(f−1) k^(f−1)/((f−1)! f^k). With k fixed and f→∞ the ratio tends instead to 2^(k−1)/k!. This also rules out any universal limiting factor as both dimensions grow independently.
+
+A uniform bound makes the joint limit zero: interpret the numerator as [z^k] of the series with positive coefficients and evaluate at z=min(1/2,k/(4f)): for 0<z≤1/2, log((1+z)/(1−z))≤3z. If k≤2f the ratio is at most (4e^(3/4)/k)^k/2; if k>2f it is at most exp(3k/4)(2/f)^k/2. The latter bound proves decay uniformly for f≥5; the remaining fixed f follow from the polynomial. Hence as k→∞ the true/guessed ratio tends to zero uniformly over f≥2, whereas the boundary f=1 is exact. This is an orientation-versus-order mismatch, not a birthday-paradox correction.

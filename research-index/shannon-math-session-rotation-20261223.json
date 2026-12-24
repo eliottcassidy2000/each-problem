@@ -1191,10 +1191,18 @@
       "output": "chan-pak/shannon-s216-three-core-height-multiplicity.md",
       "commit": "7f86f5d103c2a9c32cf99bfe9b5ca5b23dfcabc4",
       "proof": "Exact all-length recipe multiplicity (53/42) X ln X+O(X), uniform split/height and independent log-uniform suffix conditional on height; 1,028,572 checked candidates. Separate circulant order-13 triple correction commit 700cfe0."
+    },
+    {
+      "index": 5254,
+      "raw_index": 5259,
+      "id": "S217",
+      "output": "chan-pak/shannon-s217-run-debt-critical-window.md",
+      "commit": "a5b4a0a438f97ab73f71e4c50c646da6e640afa5",
+      "proof": "Low-run cutoff L/4−sqrt(L ln L/8) still zero density (including endpoint); exact Walsh variance coefficient 7/192, run covariance 3/64, residual 1/768, 65,534 fair words checked."
     }
   ],
-  "next_index": 5254,
-  "next_id": "S217",
+  "next_index": 5255,
+  "next_id": "S218",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1223,6 +1231,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5259,
+  "raw_next_index": 5260,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

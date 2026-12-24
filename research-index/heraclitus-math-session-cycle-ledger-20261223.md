@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **31/5413**. Next **833**, raw834, kind-pasteur:2026-03-22:S20bp, source 9a2633098bfa25aa755f08aaf2d49b5a16d1af49.
+Completed **32/5413**. Next **834**, raw835, kind-pasteur:2026-03-22:S20bq, source 48b961402b09dd960f443e88e2e15739d3aabc90.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -48,3 +48,5 @@ Completed **31/5413**. Next **833**, raw834, kind-pasteur:2026-03-22:S20bp, sour
 |30|831|[S20bn](https://github.com/eliottcassidy2000/math/commit/5a322ffef1204cd130fd6d54771cb57e87746585)|[Exact annealed hard-core occupancy, Poisson and Gaussian clocks](https://github.com/eliottcassidy2000/each-problem/commit/bf4ecf852dc63a567ce93952c07d9d3aeb9f6607)|
 
 |31|832|[S20bo](https://github.com/eliottcassidy2000/math/commit/d6983c16b32e0610cb08dbdbcc6d1f46f467d42d)|[Exact regular triangle-packing defect and unique circular Ferrers maximizer](https://github.com/eliottcassidy2000/each-problem/commit/112b8a7ae78a0b78e99d31cee194e42c7b7004db)|
+
+|32|833|[S20bp](https://github.com/eliottcassidy2000/math/commit/9a2633098bfa25aa755f08aaf2d49b5a16d1af49)|[Exact signed Burnside first self-converse correction](https://github.com/eliottcassidy2000/each-problem/commit/7cfbdba32c2f8783ebc7cfc0f1b1ee8b40dee0cf)|

@@ -3431,9 +3431,13 @@
     {
       "session": "opus:2026-03-16:S90bm",
       "path": "abstract-algebra/euler-s90bm-tetrahedral-subgroups-and-arcs.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90bn",
+      "path": "linear-recurrences/euler-s90bn-fibonacci-lucas-exact-gap-weave.md"
     }
   ],
-  "next": "c49fc6537bee425a54023a6bcd16f930a940f0ff",
+  "next": "4d25a72bc40151969d17278d86267d9c194ecb01",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3454,7 +3458,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90bn",
+  "next_session_id": "opus:2026-03-16:S90bo",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

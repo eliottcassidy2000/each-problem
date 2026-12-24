@@ -1575,10 +1575,18 @@
       "output": "jacobian-conjecture/shannon-kps-nov11-s24-rank-one-stein-mathieu-counterexample.md",
       "commit": "3bf60d94af4e07527cef1a48c3f509b73bb8f011",
       "proof": "Refuted HYP-9668(E') via mixed-weight f=W, L(W^m)=0, L(xW^m)=-m!. General p>=2 principal-part rank-one formula and explicit Mathieu failure."
+    },
+    {
+      "index": 5302,
+      "raw_index": 5307,
+      "id": "kind-pasteur:2026-11-11:S25",
+      "output": "jacobian-conjecture/shannon-kps-nov11-s25-multi-root-stein-residue-register.md",
+      "commit": "0fa7acacf8e3831e6706790f45c5ab0d91b68fda",
+      "proof": "Exact distinct-root Stein quotient rank, repeated-root CRT Mathieu counterexample, arbitrary rank without critical points"
     }
   ],
-  "next_index": 5302,
-  "next_id": "kind-pasteur:2026-11-11:S25",
+  "next_index": 5303,
+  "next_id": "opus:2026-11-11:S92",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1607,6 +1615,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5307,
+  "raw_next_index": 5308,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

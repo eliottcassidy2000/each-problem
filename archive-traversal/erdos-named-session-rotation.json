@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2372,
-  "next_id": "codex:2026-06-26:S187",
+  "next_index": 2373,
+  "next_id": "codex:2026-06-26:S188",
   "completed": [
     {
       "index": 2283,
@@ -1183,6 +1183,19 @@
         "1e449e9229f056e3d6fa35e99ea994ef10d7dc36",
         "2f1d9a0956adca57a1f53ad949ac7ab0360c366a",
         "00e2cbdcb17feb85bca520a519abf561b8090459"
+      ]
+    },
+    {
+      "index": 2372,
+      "id": "codex:2026-06-26:S187",
+      "source": "c1ccd37c102467dc53fd57481d3b19b884bde0b3",
+      "output": "lonely-runner/erdos-named-02372-s187-saturated-farey-zipper-and-inventory-frontier.md",
+      "commit": "58363d5604ff63ef6ca8eda86d9f8dfc2afec250",
+      "proof": "All-N sharp saturated bad-edge register, good minima distinct; exact noninjective half-gap zipper and joint menu transversal. 222144 initial inventories, 12 first r6,15 first r7; ten-shell control 156000 nodes. Twelve-shell still underway.",
+      "support": [
+        "0df9de2e7d5412d2dee7c6b1985612ab44573886",
+        "607afe4025f3d41f28293cc243266779df40b0cd",
+        "896c051c43b7e1b8bd18678290b187c2ca754aab"
       ]
     }
   ],

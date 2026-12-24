@@ -1,0 +1,19 @@
+# Transfer 412 — S54: equivariant Paley relative deck, not a single connecting line
+
+Source [S54 relative acyclicity analysis](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753) claims Paley7 relative H4 is one-dimensional; the connecting map is onto its child's one-dimensional H3, but that is only the connecting *quotient*. Exact LES and ranks from [transfer410](https://github.com/eliottcassidy2000/each-problem/commit/fac5b5959520eb09de6e17e24a756f8b439a098b) give H4(P,P−v)=Q^7 for each v, not Q. We now identify its representation and the entire named relative deck.
+
+Let P be Paley7, G=C7⋊C3 its affine automorphism group, K≅C3 the stabilizer of a chosen vertex v. [Transfer411](https://github.com/eliottcassidy2000/each-problem/commit/e6d918d35f03bc248760e44a5d7fbe542814017c) proves H4(P) is the six-dimensional augmentation representation of the seven-point G-set. Its restriction to K is exactly two copies of the regular K-representation: K fixes v and permutes the six remaining labels in two 3-cycles, and removal of the trivial summand removes the standalone fixed-label line. The child H3(P−v) is one-dimensional over Q, hence its K-action is trivial (C3 has no nontrivial rational one-dimensional character).
+
+The K-equivariant LES gives
+ 0→H4(P)→H4(P,P−v)→H3(P−v)→0,
+and splits equivariantly over Q by averaging. Consequently fixed-card relative H4 as a K-module is 2Q[K]⊕Q. This is stronger than a rank statement and explains precisely why the connecting quotient has rank1 but the relative group has rank7.
+
+Form R=⊕_v H4(P,P−v), with G acting by moving the named deletion sites and transporting the corresponding relative cycles. This is exactly the induced representation Ind_K^G of the fixed-card relative group. Since induction is exact and Ind_K^G Q[K]≅Q[G], we get the canonical isomorphism class
+   R ≅ 2Q[G] ⊕ Q[G/K],
+of dimension 2·21+7=49. The direct sum of connecting maps R→⊕_v H3(P−v)=Q[G/K] is equivariantly split surjective, with kernel 2Q[G] (dimension42). In particular the invariant subspace has dimension3, its connecting quotient dimension1, and its kernel dimension2. These dimensions are a consequence of the actual relative representation, not a fixed three-dimensional factorization of arbitrary tournaments. The degree-four parent injections on each of seven cards account for all 42 kernel dimensions.
+
+This makes a literal distinction between one deletion, the full named seven-card deck, and the invariant unmarked deck. It also gives a reusable statement: for any group acting transitively on the deleted sites, the direct sum of relative groups in a fixed grade is induced from the stabilizer representation of one card. For arbitrary orbits take the direct sum of the corresponding induced modules. No single relative deletion is presumed stable under the full group.
+
+The earlier claims S54 tries to use are independently false: consecutive seesaw and relative concentration fail on [strong mask171106702](https://github.com/eliottcassidy2000/each-problem/commit/2d52394068a53823c5119c5271cf8b5e7d8ddf65); universal relative H3≤1 fails on [strong rank-two mask80556062](https://github.com/eliottcassidy2000/each-problem/commit/adc2a0323f805c14ecf3b761fc5059fede7eade2). Thus this representation repair does not resurrect the old β3≤1 architecture.
+
+Three roots: S54 connecting map correction; [S53 Paley exception](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9); [S51k named joint child read](https://github.com/eliottcassidy2000/each-problem/commit/25691cda5ecebfec78e4f6f4ecbca34dfcd7568e). The peer's [group action physical gap realization](https://github.com/eliottcassidy2000/each-problem/commit/b85f5a59c0d2b2cb1a1580f13a3f3b9ac213e04f) illustrates why the named action must be retained before taking the unmarked quotient. This is a tournament/representation-theoretic dictionary, not unrestricted H2 or Erdős proof.

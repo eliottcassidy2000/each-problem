@@ -3031,9 +3031,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116j8",
       "path": "moore-graphs/archive-20260316-triangular-depth-perfect-index.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116k",
+      "path": "gilbreath/archive-20260316-prime-gap-chord-local-ratio.md"
     }
   ],
-  "next": "d0fca4b6243d5f511c65742325078187e218d53e",
+  "next": "f4d651da7c2d28b46952d4bb8a9c9be4a59fdbb6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3054,7 +3058,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116k",
+  "next_session_id": "kind-pasteur:2026-03-16:S116k2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

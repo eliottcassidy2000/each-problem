@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 81,
+  "next_index": 82,
   "completed": [
     {
       "index": 5227,
@@ -1611,6 +1611,12 @@
       "id": "opus:2026-03-06:S25",
       "commit": "7a6e6df0a193a44a96889c5647532690e2a5c5ed",
       "path": "tournaments/hardy-odd-transfer-pair-orbit-antisymmetry-dimension.md"
+    },
+    {
+      "index": 81,
+      "id": "opus:2026-03-06:S26",
+      "commit": "f6714bd91be2b41f741af466f48d2ae4f61ac35e",
+      "path": "tournaments/hardy-leading-transfer-coefficient-full-score-recovery.md"
     }
   ],
   "initial_manifest": {

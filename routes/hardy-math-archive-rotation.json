@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5406,
+  "next_index": 5407,
   "completed": [
     {
       "index": 5227,
@@ -1083,6 +1083,12 @@
       "id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
       "commit": "4ec4edbf10934eecd6467270ea3f8a7e330cd4a5",
       "path": "pi-digits/hardy-F6-negacyclic-relation-orbit.md"
+    },
+    {
+      "index": 5406,
+      "id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+      "commit": "0364c81e0f22cbd05e0cb477181e44ab47b235a7",
+      "path": "pi-digits/hardy-F6-320-coset-large-exact-degree-family.md"
     }
   ],
   "initial_manifest": {

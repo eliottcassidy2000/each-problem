@@ -1,0 +1,3 @@
+# Erratum: total good mass threshold for the arithmetic triple
+
+The [shared rational block and sharp local bound](https://github.com/eliottcassidy2000/each-problem/commit/186241ae25ad82b743e60a03d43430e430e71ce1) are unchanged. In the sentence converting the local bound to a sufficient global good mass, read **2/21**, not 1/21. Indeed the local bound on each danger interval of speed 1 is (2/3+(24d+14)/a)/14, and there are two reflected intervals. Thus the sufficient total good mass is strictly greater than 2/21+(24d+14)/(7a); this still improves the corresponding 3/28 local-fence threshold for fixed d and sufficiently large a. No general Lonely Runner proof.

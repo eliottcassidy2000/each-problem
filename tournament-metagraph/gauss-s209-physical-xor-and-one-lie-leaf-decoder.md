@@ -1,9 +1,9 @@
 # S209: a physical XOR compiler and optimal one-lie reconstruction
 
 **Theorem (all orders on the classified leaf grammar).** After the complete one-port table on a labelled fundamental paired-black quotient leaf, let r=v3(H) be its remaining independent triangle orientation bits. Every linear form of those r bits is readable by ONE fresh physical two-port H-mod-4 query (up to a known fixed bit). No cumulative insertions. In particular the minimum hard worst-case number of binary queries with at most one adversarial wrong answer is exactly
-[
+$
 r+q,qquad q=\min\{j\ge0:2^j\ge r+j+1\}.
-]
+$
 For r=0 no query is needed. For r>0 this is a strict improvement over repeating every coordinate three times whenever the Hamming bound is smaller. The all-order argument below uses a finite-state closure certificate, not an extrapolation from finite tournament orders.
 
 Sources: [S209 leaf spectrum](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session209/leaf-spectrum/PROOF.md), [cyclic port decoder](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session209/cyclic-port-decoder/PROOF.md), [query spectrum bridge](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session209/QUERY_SPECTRUM_BRIDGE.md). Inherit the exact one-port fibre, which supplies the physical labelled SCCs and the S4 orientation. The new result is a query which reads an entire **subset parity**, not just a single localized bit. General arbitrary-core two-port reconstruction is not claimed.
@@ -11,9 +11,9 @@ Sources: [S209 leaf spectrum](https://github.com/eliottcassidy2000/math/blob/7aa
 ## 1. Mark every selected triangle simultaneously
 
 Order the SCCs along the dominance chain, with singleton, C3, and possibly one S4 center. Choose the local labels 0,1,2 in each C3 so its reference orientation is 0→1→2→0. For desired subset S, use two ports x→y. For every selected C3 use old-to-port masks a=1,c=2; for every other vertex (including all singleton and S4 vertices) set both bits 0. Let epsilon encode C3 converses. Then
-[
-H(T_\epsilon+x+y)-H(T_0+x+y)\equiv 2\sum_{i\in S}\epsilon_i\pmod4. 	ag{1}
-]
+$
+H(T_\epsilon+x+y)-H(T_0+x+y)\equiv 2\sum_{i\in S}\epsilon_i\pmod4. \tag{1}
+$
 The reference count is computable from the known reference graph or from the finite transfer below plus the constant zero-/one-port cycle counts. This is a fixed calculation, not an extra unknown query. We prove (1) without assuming linearity of unrestricted two-port responses.
 
 ## 2. The all-length transfer on two disjoint old paths

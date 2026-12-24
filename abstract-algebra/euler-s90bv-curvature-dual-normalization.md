@@ -1,0 +1,7 @@
+# The 3→5→7 curvature boundary has a dual-invariant read
+
+[Opus S90bv](https://github.com/eliottcassidy2000/math/commit/47ae95e46f9ee0df78b6a0a9a7002c6a7a165253) uses the angle deficit with three p-gons at a vertex. Let p,q≥3 be the face size and vertex degree of a finite cellular map on a closed orientable surface, and set D=1/p+1/q−1/2. Then χ=2ED, since pF=qV=2E. The deficit at one vertex is 2πqD, not D, so raw vertex deficits of dual polyhedra need not agree. The ratio χ/(2E)=D *does* agree.
+
+The positive pairs up to duality are (3,3),(3,4),(3,5), with D=1/6,1/12,1/30. In particular the sphere edge counts 6,12,30 follow without a golden-ratio argument. The zero pairs are (3,6),(4,4). The largest strictly negative D is −1/42, attained only at (3,7) up to duality: for p≤q and p=3 one needs q≥7, with equality at its first value; for p=4 one needs q≥5, giving D≤−1/20; and for p≥5 one has D≤−1/10. Thus any genus-g equivelar map with negative D has E≤42(g−1); equality identifies its face-degree type, not existence at each genus. At the boundary type (7,3) the full arithmetic is (V,E,F)=(28,42,12)(g−1). This also puts the archive's appearances of 42 and 7 on a common exact scale.
+
+For p prime greater than 6 the reduced numerator of |6/p−1| is p−6, as gcd(p,6)=1. Asking whether this numerator is also prime is exactly the gap-six pair question, neither a cause of that primality nor an infinitude result. The digon lies outside the stated p,q≥3 classification.

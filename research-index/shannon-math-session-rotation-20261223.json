@@ -719,10 +719,18 @@
       "output": "chan-pak/shannon-opus-20261104-s73-lorentz-prime-power-projective-angular-spectrum.md",
       "commit": "ca75d04f9af5d527a7f5363ead82a80e13ed3df1",
       "proof": "Projective Lorentz incidence Gram all p^k, exact angular wavelet singular values and valuation mixture; physical finite triple bank."
+    },
+    {
+      "index": 5195,
+      "raw_index": 5200,
+      "id": "opus:2026-11-04:S74",
+      "output": "hamiltonian-cycles/shannon-opus-20261104-s74-cut-lifetime-markov-bridge.md",
+      "commit": "29ff7e4eb789765294215b78fd582a654afb6986",
+      "proof": "Exact cut-arc birth stack, all subset moments, and finite two-state golden Markov bridge for maximal cut sizes."
     }
   ],
-  "next_index": 5195,
-  "next_id": "opus:2026-11-04:S74",
+  "next_index": 5196,
+  "next_id": "opus:2026-11-04:S75",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -751,6 +759,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5200,
+  "raw_next_index": 5201,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

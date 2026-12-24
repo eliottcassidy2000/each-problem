@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5422 = session-directory:2026-12-22:degree7_small_prime_arc_bank**, completed **392/5432**.
+The audit recovery is complete. Current next index **5425 = session-directory:2026-12-22:first_excess_two_three_lanes**, completed **395/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -800,3 +800,7 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 390 | 5419 | session-directory:2026-12-22:coordinate_cube_anisotropy_threshold | [Exact harmonic anisotropy threshold (second pass)](../abstract-structure-repair/nemenyi-coordinate-cube-single-small-coordinate-exact-threshold.md) — d652b26f2703609ff60256c2e7c24f8ee5610f15 |
 | 391 | 5420 | session-directory:2026-12-22:decimal_grid_phase_hausdorff_spectrum | [Periodic phase zeta (second pass)](../prime-digit-structures/nemenyi-decimal-grid-periodic-phase-zeta.md) — 05ec135ee259f5a987a6cffeef76205da0461116 |
 | 392 | 5421 | session-directory:2026-12-22:degree5_polynomial_phase_census | [Optimal named probe budget (second pass)](../prime-digit-structures/nemenyi-degree5-phase-optimal-query-budget.md) — f286fdfe73e7896e55f06baa35391f3404bafe20 |
+
+| 393 | 5422 | session-directory:2026-12-22:degree7_small_prime_arc_bank | [Six fixed primary probes](../research/nemenyi-degree7-six-fixed-primary-queries-20261224.md) — e4989bd080089993729218049fb52bf94dd0b348 |
+| 394 | 5423 | session-directory:2026-12-22:f6_base16_256_coset_degree_witness | [Exact noisy list decoder](../research/nemenyi-f6-256-coset-noisy-list-decoder-20261224.md) — 12db0e2f845e25183ed02a626c292533c9c3277e |
+| 395 | 5424 | session-directory:2026-12-22:f6_base16_320_coset_two_moment | [Three-moment local matching](../research/nemenyi-f6-320-three-moment-local-matching-20261224.md) — 63df51b20a598e8ce9adbaaa6d7b10b621413b8f |

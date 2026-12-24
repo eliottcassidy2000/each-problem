@@ -8,7 +8,7 @@ Let G(z)=sum_{j=0}^6 q_j z^j be any six-miss count PGF. Adding one *independent 
 ```
 T G(z) = G(z)+(1-z)G'(z)/7.
 ```
-**Theorem.** For any nonzero polynomial G of degree d<=7 with no roots in |z|<R, R>=1, TG has no roots in |z|<R. If R>1 and every root on the boundary is simple, TG has no roots in the closed disk |z|<=R. A multiple boundary root loses exactly one multiplicity under T. Thus independent tip addition preserves nearest-root radius and strictly increases it when the nearest roots are simple. This is an elementary polar-derivative argument; no Asano or physical independence hypothesis is smuggled in.
+**Theorem.** For any nonzero polynomial G of degree d<=6 with no roots in |z|<R, R>=1, TG has no roots in |z|<R. If R>1 and every root on the boundary is simple, TG has no roots in the closed disk |z|<=R. A multiple boundary root loses exactly one multiplicity under T. Thus independent tip addition preserves nearest-root radius and strictly increases it when the nearest roots are simple. This is an elementary polar-derivative argument; no Asano or physical independence hypothesis is smuggled in.
 
 Proof: trivial d=0, so let roots be ζ_i. For |z|<R put u_i=1/(z-ζ_i). The exterior |ζ_i|>=R maps to the closed disk (or including its zero limit)
  (R²−|z|²)|u|²+2 Re(z u)<=1.

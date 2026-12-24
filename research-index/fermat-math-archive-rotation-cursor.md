@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **530/7425**. Next expanded **6466**, base 1764 aliquot_isogeny_divisor_faces_20261201. Wrap at 7424→0 until 5936.
+Completed **535/7425**. Next expanded **6471**, base 1769 bevan_threlfall_shells_mallows_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -576,3 +576,9 @@ Completed **530/7425**. Next expanded **6466**, base 1764 aliquot_isogeny_diviso
 | 6463 | 1761 | two_state_binary_torsion_lattice_20261130 | [two-root-periodic-smith-glued-primes](https://github.com/eliottcassidy2000/each-problem/commit/f8a5f5450788467a05d105ac9155f11336f332ba) |
 | 6464 | 1762 | zeckendorf_aliquot_permutohedron7_20261130 | [ribbon-weighted-run-count-law](https://github.com/eliottcassidy2000/each-problem/commit/4f0a3a9b781d8903538111397b69573e312f621e) |
 | 6465 | 1763 | aliquot_fixed_lifts_20261201 | [excess-two-all-three-prime-exponent-shapes](https://github.com/eliottcassidy2000/each-problem/commit/cb9de8078902d316bfd3672d9136b8d6c3a00fac) |
+
+| 6466 | 1764 | aliquot_isogeny_divisor_faces_20261201 | [rational-isogeny-lcm-complex](https://github.com/eliottcassidy2000/each-problem/commit/92dc25b028315379b4f1a57de0e2023be1ecb49b) |
+| 6467 | 1765 | area840_all_genera_and_squareclass_ranks_20261201 | [order-three-integral-phase-glue](https://github.com/eliottcassidy2000/each-problem/commit/57ffe52f65b31b36131224240467112536f55d17) |
+| 6468 | 1766 | area840_torus_f1_permutohedron_20261201 | [area840-all-order-planarization-tariff](https://github.com/eliottcassidy2000/each-problem/commit/c71c5ca0361b94fee9f5a66c2faf68fc252c28fb) |
+| 6469 | 1767 | area840_zeckendorf_operation_strands_20261201 | [carry-column-covariance-determinant](https://github.com/eliottcassidy2000/each-problem/commit/b6cf1363908983000d04cb25bddcbf3ac9350676) |
+| 6470 | 1768 | armstrong_farey_divisor_chart_20261201 | [odd-base-gaussian-armstrong-divisor-chart](https://github.com/eliottcassidy2000/each-problem/commit/76e7a2cfbb8eec9875a86ab3e9653bc061dd6d92) |

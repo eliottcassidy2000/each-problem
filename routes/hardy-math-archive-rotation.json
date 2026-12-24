@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 30,
+  "next_index": 31,
   "completed": [
     {
       "index": 5227,
@@ -1305,6 +1305,12 @@
       "id": "opus:2026-03-05:S9",
       "commit": "61f5fc826c5bfd935f450ec62f1be9b773e3a2c6",
       "path": "tournaments/hardy-subdivided-claw-exact-host-budget.md"
+    },
+    {
+      "index": 30,
+      "id": "opus:2026-03-05:S10",
+      "commit": "bb3e011af1dc613b01bfe7c6e54c47c4ea53bad3",
+      "path": "tournaments/hardy-paley-single-fiber-run-permanent-law.md"
     }
   ],
   "initial_manifest": {

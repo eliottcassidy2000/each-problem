@@ -2851,9 +2851,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116h5",
       "path": "collatz/archive-20260315-cayley-rational-orbit-measure.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116h6",
+      "path": "collatz/archive-20260315-cayley-analytic-normalization.md"
     }
   ],
-  "next": "aa45aa11b0e5714313816dd48625fc6582bf803c",
+  "next": "206b76381ad5a065446211de58dd78f744934327",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2874,7 +2878,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116h6",
+  "next_session_id": "kind-pasteur:2026-03-15:S116h7",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

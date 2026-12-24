@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **450/7425**. Next expanded **6386**, base 1684 cubic_ogg_cycle_ports_20261130. Wrap at 7424→0 until 5936.
+Completed **455/7425**. Next expanded **6391**, base 1689 e6_e7_hadwiger_moser_sheets_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -480,3 +480,9 @@ Completed **450/7425**. Next expanded **6386**, base 1684 cubic_ogg_cycle_ports_
 | 6383 | 1681 | conjectures_io_pentagon_satellites_totient_support_20261130 | [A mod-three refinement of the totient support fence](https://github.com/eliottcassidy2000/each-problem/commit/c069733bd07d8186b27cc307a7bcb6479045aca5) |
 | 6384 | 1682 | crossed_paley_fibre_lift_20261130 | [Exact gcd and first common-factor gap on the seven-prime lane](https://github.com/eliottcassidy2000/each-problem/commit/6d57cf7ef99a774e2dbd1c24e3c0307b5f95e458) |
 | 6385 | 1683 | cubic_denominator53_20261130 | [Every prime above 36 is a unit barrier for the horizontal cubic](https://github.com/eliottcassidy2000/each-problem/commit/2c69797b83340ed8c0e02f31fdd3a77471b481e4) |
+
+| 6386 | 1684 | cubic_ogg_cycle_ports_20261130 | [All-cycle-rank S3 cover census with one named generator](https://github.com/eliottcassidy2000/each-problem/commit/7a9582864b17c6ebcb58e925e00e8184d0631fd8) |
+| 6387 | 1685 | cullen_woodall_keller_torsion_rank_20261130 | [Exact split-torsion conditional Frobenius trace moment](https://github.com/eliottcassidy2000/each-problem/commit/d7d66689d4833fd1b2f1c79d4b1b54302114c3a5) |
+| 6388 | 1686 | cullen_woodall_rank_three_20261130 | [Exact regulator and real-arc constant for square-sum neighbor growth](https://github.com/eliottcassidy2000/each-problem/commit/11f34ee2d7d0ecfd2987051d9dc58001d6ac6baa) |
+| 6389 | 1687 | cusp105_cube_moore57_eight_sheet_20261130 | [Three square orbits forced in the eight-sheet Moore load chart](https://github.com/eliottcassidy2000/each-problem/commit/ca034ce913e2bc1104fccf28ffc61ead43e8c20c) |
+| 6390 | 1688 | dyadic29_prime_pentagon_monster_aliquot_20261130 | [The unrestricted positive quadratic triangle reduces to one cubic Thue equation](https://github.com/eliottcassidy2000/each-problem/commit/2c95560784fad21ad9f2126f99e8673174d9c400) |

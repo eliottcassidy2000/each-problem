@@ -2135,9 +2135,13 @@
     {
       "session": "opus:2026-03-12:S67b",
       "path": "tournament-tiling/archive-mar12-opus-s67b-hyperplane-margin-certificate.md"
+    },
+    {
+      "session": "opus:2026-03-12:S67c",
+      "path": "tournament-tiling/archive-mar12-opus-s67c-integral-shift-cokernels.md"
     }
   ],
-  "next": "f42617cfeebff39f59bc3d995f187786b3d8fd5a",
+  "next": "bb4b25f1b9791286371cd99b376a3d9aa934f5de",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2158,7 +2162,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S67c",
+  "next_session_id": "opus:2026-03-12:S67d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2392,
-  "next_id": "codex:2026-06-26:S206",
+  "next_index": 2393,
+  "next_id": "codex:2026-06-26:S207",
   "completed": [
     {
       "index": 2283,
@@ -1443,6 +1443,19 @@
         "5c6adf6991f83da1bdfc9ebf8a17c8f89aac04ec",
         "002f5dae1c021fd4e9bef0e27e917faf1f1ccd64",
         "bb1ade1396142001e3621022e1b86492b908d435"
+      ]
+    },
+    {
+      "index": 2392,
+      "id": "codex:2026-06-26:S206",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46140",
+      "output": "lonely-runner/erdos-named-02392-s206-low-layer-stable-inverse.md",
+      "commit": "2ae4892a30f8d75bf9be4761bb8a5bb51ef761e6",
+      "proof": "Global roof zero-germ slope recovers full speed set. Single threshold rho<1/(2W−1) gives disjoint center components; rho=1/(4W) robust endpoint noise <1/(16W²) suffices. 8177 subset controls.",
+      "support": [
+        "fe57590bfa61448772d340a4e2d713333b7726fd",
+        "868287d80035ace060d1956df66f0212827e3368",
+        "2837c0488a000acfe18fd8ab35be36ec8de70bf3"
       ]
     }
   ],

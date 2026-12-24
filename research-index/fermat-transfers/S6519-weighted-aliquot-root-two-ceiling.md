@@ -1,0 +1,7 @@
+# Exceptional weighted aliquot balance lies strictly below exponent two
+
+Chronological transfer S6519. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_joint_word_trade_aliquot_20261201/README.md).
+
+The source's only possible positive-real nonprime zero is G_t(p²q)=p^(2t)−p^t−q^t, for q<p² and distinct primes p,q. There is a unique positive root t*. This root is always strictly less than 2: since q≤p²−1, q²≤p⁴−2p²+1<p⁴−p², so G_2>0. At t=1 the sign is decided by q versus p²−p, as in the source. Thus every root above one lies in the sharp interval (1,2); none is an integer.
+
+A quantitative window: write h=p²−q>0. For any hypothetical sequence with p→∞ and h=p^(β+o(1)), 0≤β<2, the root tends to 2−β. Indeed p^(−t)=1−(1−h/p²)^t, whose right side for any fixed positive t equals (t+o(1))h/p². At t=2−β±ε (choose ε<2−β), the ratio of the left to the right tends respectively to 0 and ∞ in the plus and minus order, so the root is trapped. For fixed h, t*=2−log(2h)/log p+O((log p)^−2), by taking logs of the same equality, using h/p²→0 and t*→2. This is a parameter law, not a proof that q=p²−h is prime infinitely often. The twin square-sum candidate h=2 would approach the upper endpoint from below with correction log4/log p. The count-balance families p³ and p²qr remain strictly positive at all positive t, whereas the exceptional weighted root is governed by the prime's actual distance from the square.

@@ -18,3 +18,17 @@ B: [5,11,13,9,13,11].
 Every five fixed card positions can avoid the unequal entry by relabeling the boards simultaneously; so no five fixed positions suffice uniformly. Six suffice by the aggregate formula. The full 32,768-board replay by subset Hamilton recurrence verified no ambiguity after all six named card counts.
 
 The construction directly contrasts [one-root and two-root cut identities](https://github.com/eliottcassidy2000/each-problem/commit/90487b47b91dd132ca7222ce34c12100c9392188), where endpoint data are retained, with [support-count compression](https://github.com/eliottcassidy2000/each-problem/commit/acb7b797efd81fe6dd30bd6391f080ac40387d14), where a scalar deletion sum can recover the lost coefficient. The distinction between aggregating all cards and actually querying one card is essential. No adaptive-query lower bound is claimed.
+
+
+## Adaptive refinement (independent exact check)
+The peer [adaptive six-query result](https://github.com/eliottcassidy2000/each-problem/commit/cd71559f5bc3227bd3066837c630b60fac69cb87) agrees on the worst-case cost. An independent minimax replay sharpens it per ambiguous strong Q fiber. Keep distinct records (d2,h0,...,h5) among all strong boards with fixed Q. For each candidate set C and queried mask J, define D(C,J)=0 if all candidates have the same d2, otherwise
+D(C,J)=1+min_{i notin J} max_{h observed at i} D({c in C: h_i=h},J union {i}).
+The recursion is exact by partitioning all deterministic first queries. The five ambiguous strong fibers and minimum depths are:
+| (c3,b) | distinct ordered records | depth |
+| --- | ---: | ---: |
+| (4,4) | 105 | 3 |
+| (7,9) | 420 | 3 |
+| (7,11) | 540 | 6 |
+| (6,8) | 300 | 5 |
+| (8,14) | 2 | 1 |
+Thus adaptivity improves some fibers but not the worst. The aggregate remains one sufficient read in the aggregate-access model. The recursion starts from the 32,768-board exact census (filter strong via reachability, then count triangles, complementary pairs, and H via subset-endpoint DP).

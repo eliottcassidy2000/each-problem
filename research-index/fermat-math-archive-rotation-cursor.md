@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **440/7425**. Next expanded **6376**, base 1674 closing_arc_order_two_portal_reset_20261130. Wrap at 7424→0 until 5936.
+Completed **445/7425**. Next expanded **6381**, base 1679 collatz_primal_finite_return_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -468,3 +468,9 @@ Completed **440/7425**. Next expanded **6376**, base 1674 closing_arc_order_two_
 | 6373 | 1671 | chanpak_petersen_star_aliquot_gap_20261130 | [Sharp closure excess from internal port triangles](https://github.com/eliottcassidy2000/each-problem/commit/abda0778e382cfbe2290c9d4e2d4a72106e367c2) |
 | 6374 | 1672 | chanpak_ten_boundary_flip_20261130 | [Nearest integral four-width profile for the perfect-number target](https://github.com/eliottcassidy2000/each-problem/commit/6b44fbac4836031ad57ca9ffd3a661ff2e18deb5) |
 | 6375 | 1673 | chanpak_twelve_return_arcs_20261130 | [Exact random-shore variance of the balanced return cofactor](https://github.com/eliottcassidy2000/each-problem/commit/eb0b6d94f8dc1f64e1ca8b52c96825d2608c450d) |
+
+| 6376 | 1674 | closing_arc_order_two_portal_reset_20261130 | [Exact portal overhead for two through five pair-complete originals](https://github.com/eliottcassidy2000/each-problem/commit/da981cccdb585be3543768b5ab29e4b9969a0d95) |
+| 6377 | 1675 | collatz12_rh_tournament_proof_architecture_20261130 | [Logarithmic signed integer route compiler](https://github.com/eliottcassidy2000/each-problem/commit/dc3b851d76222cde4cc5168f8227d880b34e6a85) |
+| 6378 | 1676 | collatz48_branch_nemenyi_probe_20261130 | [Exact exceptional projective disks for mixed halving clocks](https://github.com/eliottcassidy2000/each-problem/commit/cf9e61f122df70d25cf90f49db0a5f3192410a98) |
+| 6379 | 1677 | collatz48_ogg_carries_hoffs_ten_20261130 | [Integral square-reflection lift and positivity count](https://github.com/eliottcassidy2000/each-problem/commit/01b01f5d4fc31037835149133afbfdc17d0a6d36) |
+| 6380 | 1678 | collatz_odd_table_weighted_inverse_20261130 | [Exact ranks and nilpotent block sizes of the odd-table operator](https://github.com/eliottcassidy2000/each-problem/commit/ae47e96dbcef11f5ad70db770a6ef700c15e0f8e) |

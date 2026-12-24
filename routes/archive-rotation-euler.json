@@ -2683,9 +2683,13 @@
     {
       "session": "opus:2026-03-14:S77",
       "path": "moore-graphs/archive-20260314-platonic-ade-same-schur-sign.md"
+    },
+    {
+      "session": "opus:2026-03-14:S78",
+      "path": "moore-graphs/archive-20260314-coxeter-wheel-power-trace.md"
     }
   ],
-  "next": "59170d06a1dab63fcb0f8d024ca4b520f6956f4b",
+  "next": "b72e88b5ba8b36fb530fa92a39a7794705d9ea82",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2706,7 +2710,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S78",
+  "next_session_id": "opus:2026-03-14:S79",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

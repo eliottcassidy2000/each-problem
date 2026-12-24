@@ -499,3 +499,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 209 / final-index 3920 — boxeph July 17 S59. Exact finite Bernoulli cross-mean, unit-difference sign determined by prime support parity; singleton frame sign/mass law. 11,324 exact arithmetic checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/36c366ef7b7074964d021aea2bcaea8c4a79646b). Next S60.
 
 - 210 / final-index 3921 — boxeph July 17 S60 (LEM-031). Minimal full divisor-frame tomography floor(P/2) reads +1 DC, exact Mobius/character inverse, 79 Bareiss determinant controls. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e31d82edc05717e01b70762178faac1d7b746480). Next S61.
+
+- 211 / final-index 3922 — boxeph July17 S61 (LEM-032). Prime p-primary Smith exponents via lambda_l/p=-B_l/l modulo p; irregularity exactly higher tariff, first lane -1/12. Exact p^5 controls through97. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/0812978088f30c0f3d997e0c12fe705baf86fb17). Next S62.

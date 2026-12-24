@@ -2247,9 +2247,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S71",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s71-majority-recurrence.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S72",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s72-majority-class-flow.md"
     }
   ],
-  "next": "aa9a560240c40588eb689326baea12a522bc3368",
+  "next": "d5f8d899ae21d0f4ee1fbfec9eb2925e386386c9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2270,7 +2274,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S72",
+  "next_session_id": "kind-pasteur:2026-03-14:S73",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

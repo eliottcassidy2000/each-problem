@@ -1,0 +1,12 @@
+# A simultaneous certificate for all shallow H₁ deletion cards
+Archive pass opus:2026-03-08:S49. [Historical good-deletion question](https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294).
+
+For a directed triangle C let a(C) count the exterior vertices uniform to it. If every directed triangle has a(C)≥r+1, then the integral path H₁ of every card made by deleting ≤r vertices vanishes. A surviving triangle loses at most r anchors, so at least one remains; the anchored-component formula proves the claim. This is a local sufficient condition for the whole deletion family, rather than a bound on the average of the one-card Betti numbers. It also certifies simultaneous injectivity in degree one because all groups in question are zero. It is not necessary and is not an absolute H₂ statement.
+
+## Exact worst deletion for retaining a triangle's unanchored status
+Conversely, a named surviving triangle C can have all its *own* anchors removed by ≤r deletions precisely when a(C)≤r, and the unique minimum deletion set for that event is the set of its anchors. It may still be killed by a different anchored triangle in its overlap component. Thus the exact general card test has two stages: delete triangle nodes meeting the chosen vertex set and update each remaining node's anchor count by the actual removed uniform vertices; then look for components all of whose residual anchor counts vanish. This is a precise, finite reformulation of “every card exposes a class,” not a claim that direct anchors alone are sufficient in the converse direction.
+
+## Robustness in the uniform random labeled tournament model
+For fixed C, independent orientation bits give P(C cyclic)=1/4. Given C cyclic, each of n−3 other vertices is uniform to C independently with probability 1/4. Consequently the probability that **some** card of at most r deletions has nonzero H₁ is at most
+`binom(n,3)/4 · Σ_(j=0)^r binom(n−3,j)(1/4)^j(3/4)^(n−3−j)`.
+No union over the card size or card choices is needed: every violation points to a single original triangle with too few original anchors. In particular for fixed r the failure probability is O_r(n^(r+3)(3/4)^n). The conclusion also holds for r≤(1/4−ε)(n−3) for fixed ε>0, with exponential failure via the binomial Chernoff bound. This distinguishes typical simultaneous vanishing from the universal deletion conjecture. The ordered triangle blow-ups and the sharp strong order-five witness already show why rare structural families must be treated explicitly.

@@ -2363,9 +2363,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S100",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s100-singer-fano-color-register.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S101",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s101-three-arm-seam.md"
     }
   ],
-  "next": "4c85a4648f2ae1451b41bea81fef531fde81e584",
+  "next": "be5fdb5b29394c6685db352b2c6edf234458312d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2386,7 +2390,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S101",
+  "next_session_id": "kind-pasteur:2026-03-14:S102",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

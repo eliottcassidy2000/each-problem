@@ -2875,9 +2875,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116i4",
       "path": "moore-graphs/archive-20260315-two-generator-cayley-chart.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116i5",
+      "path": "collatz/archive-20260315-cayley-successor-carried-valuation.md"
     }
   ],
-  "next": "346eabc8b1df2d53f2e0ecb2dfc89613cc431126",
+  "next": "7ca3a6d5eda3fbd31c94f3c5cbc1a1f201f63e42",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2898,7 +2902,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116i5",
+  "next_session_id": "opus:2026-03-15:S71v",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

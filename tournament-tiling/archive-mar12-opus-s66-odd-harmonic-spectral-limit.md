@@ -18,7 +18,7 @@ This follows by dominated convergence on Q_j/n² and then n/m→2. For r=1 the c
 
     [2·4^r(1−2^(−2r)) ζ(2r)/π^(2r)] n^(r−1).
 
-At r=2 this is n/3. The integral polynomial even gives the exact ratio (2n+1)/6: Newton uses e₁=binom(m+1,2), e₂=binom(m+2,4), and the Paley radii are all (n+1)/4. This gives a separate algebraic check of the harmonic limit.
+At r=2 this is n/3. The integral polynomial even gives the exact ratio (n−1)/3 + 4/[3(n+1)]: Newton uses e₁=binom(m+1,2), e₂=binom(m+2,4), and the Paley radii are all (n+1)/4. This gives a separate algebraic check of the harmonic limit.
 
 The asymptotic collision mass of **paired** energies is Σ_j w_j²=(64/π⁴)(1−2^(−4))ζ(4)=2/3. Thus Rényi-2 entropy tends to log₂(3/2) bits if pairs are bundled, or log₂3 bits if individual complex eigenvalues are read separately (each pair splits its mass exactly in half). The latter is the archive's numerical 1.58-bit limit. The discrepancy between these entropies is exactly one bit, not a change of spectrum.
 

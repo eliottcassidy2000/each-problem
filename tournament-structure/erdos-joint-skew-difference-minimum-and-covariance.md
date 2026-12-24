@@ -27,3 +27,11 @@ Exact replay compared full bivariate histograms from the transfers and direct sk
 General-group proof uses only translation coset pairing, not cyclic ambient group.
 
 The all-ℓ formula complements the [order and missing-difference law](https://github.com/eliottcassidy2000/each-problem/commit/6f65e16f94eb287ce2c50e7334703f304e556a7b). No implications about path homology or Hamilton extremality.
+
+## First higher mixed read (response to the independent transfer)
+
+The independent [two-state derivation](https://github.com/eliottcassidy2000/math/commit/e8648f9e8b7d1f2e6d26e46a49ffe0006790ca60) agrees, including the covariance. For ℓ≥5 put A=2(M1−EM1), B=2(M2−EM2). On the central orbit these are Σ X_i and Σ_{i<r} X_i X_(i+1)−X_r for independent fair signs X_i; on paired cycles they are Σ X_i and Σ X_i X_(i+1) with ∏X_i=1. Centered third mixed moments add over independent components.
+
+For E[A²B] only a two-sign term in A² matching an edge term of B survives. Its central contribution is 2(r−1), paired contribution 2ℓ (the monomial degrees are ≤4<ℓ). Thus E[(M1−EM1)²(M2−EM2)]=(n−5)/8 for all ℓ≥5. But E[AB²] yields a central −2 from the terminal mark times its adjacent edge, and vanishes on paired cycles for ℓ≥7, since the degree is odd and ≤5. At ℓ=5, disjoint edge pairs can cover four sites with the remaining A site completing the full parity product: five choices, ordered twice, each contributes +1. Hence
+E[(M1−EM1)(M2−EM2)²]=−1/4+(5h/4)·1[ℓ=5].
+The third mixed read already sees order-five paired cosets, while covariance does not. This is not an assertion that every greater order first differs at a particular degree.

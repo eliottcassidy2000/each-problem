@@ -1,0 +1,16 @@
+# Exact Walsh support of a single directed cycle count
+Archive pass: opus:2026-03-07:S35c8. [THM-081 source](https://github.com/eliottcassidy2000/math/commit/e4beee156b6fe89f0e0f4b98e30b9a55f68fa2ac). Standalone tournament combinatorics.
+
+Let the arc bit sign for each unordered pair be +1 when its orientation is ascending. Let c_k count directed simple k-cycles up to rotation, k≥3. Write a(S)=2^k times the Walsh coefficient at the undirected marked edge set S.
+
+* If S is a union of r nontrivial disjoint paths, all of even edge length, with e edges total and e+r≤k, then a(S)=ε(S) 2^r binom(n−e−r,k−e−r)(k−e−1)!. The sign ε is the product of the ascending/descending signs along the paths when traversed end to end, independent of the directions chosen. This includes S=∅.
+* If S is a single undirected k-cycle and k is even, a(S)=2ε(S), using either circular traversal for the sign.
+* All other coefficients vanish.
+
+Proof. Expand each directed cycle indicator in the arc signs. Every containing directed cyclic order gives one signed contribution to a(S). Any contained marked graph is either a forest of disjoint paths or the full cycle. In the forest case contract each path to a block, choose the k−e−r extra vertices, and use (k−e−1)! cyclic orders of the k−e blocks, including one order on one block. Each marked block has two traversal directions, whose signs differ by (−1)^(block length). Thus an odd block cancels independently of all the others, including when the *total* degree is even. Full cycles have two traversals with relative sign (−1)^k. In particular converse invariance holds for even as well as odd cycle lengths. This refines the inclusion-sum formula in THM-081; in that note the degree-two explanation should use parity of the ascents, not equality of the number of ascents.
+
+## The part degree two cannot distinguish
+For a wedge, the coefficient of c_k divided by its constant coefficient, after removing its sign, is exactly 2/((n−1)(n−2)) for every k. Consequently all normalized individual cycle counts have the same quadratic component: the signed wedge sum is (n(n−1)−Σ_v(outdeg(v)−indeg(v))²)/2. Two independent 1-edge marks are already blind. At degree four the collision breaks: an isolated marked 4-cycle occurs only in c_4; a marked 4-edge path first occurs in c_5; and two disjoint 2-edge paths first occur in c_6. For the 4-edge path the ratio to the constant coefficient is 2/((n−1)(n−2)(n−3)(n−4)), independent of k≥5. For two disjoint 2-edge paths it is 4(k−5)/((n−1)(n−2)(n−3)(n−4)(n−5)), so this one local shape reads k among all k≥6. These follow by canceling factorials. Thus it is the disconnected mark, not merely a longer contiguous mark, that first reads the length in this range. The odd-cycle packing formula from S35c4 uses the same contraction but allows several components after closing; it must not be substituted for the single-cycle coefficient.
+
+## Independent exact check
+For n=6 enumerate all 32,768 labeled tournaments, tally cyclic permutations rooted at the least selected vertex, apply the integer Walsh–Hadamard transform, and compare all 32,768 coefficients for each k. Zero mismatches for k=3,4,5,6. Support counts by degree: k=3: 1,60; k=4: 1,60,45; k=5: 1,60,360; k=6: 1,60,450,60 (degrees 0,2,4,6 as applicable).

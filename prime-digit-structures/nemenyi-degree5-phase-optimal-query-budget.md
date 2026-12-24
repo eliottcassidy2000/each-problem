@@ -1,0 +1,29 @@
+# Degree-five arc bank: exact optimal named observation budget
+
+Archive second pass 392, canonical index 5421. [Frozen source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_degree5_polynomial_phase_census/README.md). Distinct from the earlier [additive reanchoring graph](https://github.com/eliottcassidy2000/each-problem/commit/8f1a5df5354100c8b95ba89977d6a2257071f380). The 135 complete phases are identified by exact named values f(j), not by arbitrary binary questions. Assume a single unknown word in this finite bank.
+
+**Sharp budgets:** four fixed queries are necessary and sufficient; three adaptive queries are necessary and sufficient in the worst case. Under the uniform 135-word distribution, the exact minimum mean adaptive cost is 244/135, achieved with depth histogram 34 words at 1, 93 at 2, 8 at 3.
+
+Each exact read decomposes uniquely into its four prime-primary values: express f(j) at the product denominator Q=32·27·25·11, then reduce its numerator modulo the separate prime powers and invert the corresponding complementary factor. Since each primary value is centered and inside the arc, this recovers its sign as well. CRT permits arbitrary independently chosen input residues on the four periods 2,3,5,11. Reading an odd residue dominates the zero residue for the 2-sector; every nonzero residue mod11 reads the same Legendre sign up to a known multiplier. The p3 sector's two nonzero residues are its two named values, and the p5 sector's any nonzero read supplies the slope c mod5. Consequently all nondominated queries can be represented by 8 integers selecting j mod3∈{1,2} and j mod5∈{1,2,3,4}, with j odd and j nonzero mod11. Replacing any original query by a dominating one cannot hurt a decoder, including adaptive and uniform-mean objectives, because its transcript projects to the original.
+
+In the pure p5 sector, each nonzero slope has two independent ambiguous lift values, at cj≡2 or 3 mod5. Every one of the four nonzero positions can be ambiguous for some slope. A fixed bank missing even one position therefore collides on two pure p5 phases. Four queries reading all positions and both p3 labels clearly suffice. In an adaptive tree, at the first nonzero p5 query choose a pure p5 slope for which cj≡1 or4. Both remaining ambiguous values still need individual reads. This forces three in the worst case. Conversely first read identifies slope; at most two further p5 positions need reading, while the p3 residue not yet read can be supplied in the next query. If the p5 phase is zero, no further p5 work is needed. Thus at most three adaptive queries suffice, independently of the actual primary support coupling.
+
+**Exact mean replay.** The dominating query set is [1,7,13,19,41,17,23,29]; all eight have 81 possible first answers and the same optimal total cost 244. Recursion on a candidate set I: C(I)=0 for singleton, otherwise |I|+min_nontrivial_query Σ_a C(I_a). Since nontrivial partitions strictly decrease candidate set size, induction proves optimality including actions based on earlier results. There are only 103 nontrivial memoized subsets reachable by all nondominated queries; all counts exact integer. The recursion is not an information-entropy lower bound but a complete named-query minimization.
+
+```js
+let P=[[],[],[],[]],Q=[32,27,25,11];
+for(let a=-3;a<=3;a++)P[0].push([0,a]);
+for(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++)if((a+b)%3===0)P[1].push([0,a,b]);
+P[2].push([0,0,0,0,0]);for(let c=1;c<5;c++){let A=[0];function rec(){if(A.length===5){P[2].push(A.slice());return}for(let v=-3;v<=3;v++)if((v-c*A.length)%5===0){A.push(v);rec();A.pop()}}rec()}
+P[3]=[0,-1,1].map(s=>Array.from({length:11},(_,j)=>j===0?0:s*([1,3,4,5,9].includes(j)?1:-1)));
+let M=Q.reduce((a,b)=>a*b,1),V=[];
+for(let a of P[0])for(let b of P[1])for(let c of P[2])for(let d of P[3]){let v=[a,b,c,d],hi=v.reduce((z,x,i)=>z+Math.max(...x)*M/Q[i],0),lo=v.reduce((z,x,i)=>z+Math.min(...x)*M/Q[i],0);if(25*Math.max(hi,-lo)<=3*M)V.push(v)}
+let queries=[];for(let i=1;i<=2;i++)for(let j=1;j<=4;j++)queries.push(Array.from({length:330},(_,t)=>t).find(t=>t%2&&t%3===i&&t%5===j&&t%11));
+let val=queries.map(t=>V.map(v=>v.reduce((z,x,i)=>z+x[t%x.length]*M/Q[i],0))),memo=new Map;
+function split(I,q){let G=new Map;for(let i of I){let k=val[q][i];if(!G.has(k))G.set(k,[]);G.get(k).push(i)}return [...G.values()]}
+function go(I){if(I.length<=1)return 0;let key=I.join(",");if(memo.has(key))return memo.get(key);let best=Infinity;for(let q=0;q<queries.length;q++){let G=split(I,q);if(G.length===1)continue;let cost=I.length;for(let S of G)cost+=go(S);if(cost<best)best=cost}memo.set(key,best);return best}
+let I=V.map((_,i)=>i),total=go(I),hist={};function walk(I,dep){if(I.length===1){hist[dep]=(hist[dep]||0)+1;return}let best=go(I);for(let q=0;q<queries.length;q++){let G=split(I,q);if(G.length===1)continue;let cost=I.length;for(let S of G)cost+=go(S);if(cost===best){for(let S of G)walk(S,dep+1);return}}}
+walk(I,0);console.log(V.length,queries,total,memo.size,hist);
+```
+
+Three archive lenses: [Paley/Legendre Seidel trichotomy](https://github.com/eliottcassidy2000/math/commit/68471eedd689519bc785bf968eb550a899b9ed64), [prime-power quadratic phase identities](https://github.com/eliottcassidy2000/math/commit/55d7b74f3417f8658b67c6432cacf0f1b24178bc), [golden clock Legendre transport](https://github.com/eliottcassidy2000/math/commit/f38a9fb64a372a0340dfac241c3d1d4b951f5ac7). The [peer calibrated Paley mark](https://github.com/eliottcassidy2000/math/commit/2b495e4ac3e6a5cadaea6284e6f083b64473b09d) and [order-six three-MUB guard mean](https://github.com/eliottcassidy2000/each-problem/commit/702bca991c3abb99e2c1bcd686ad7a4147c9546d) likewise quantify what named probes can recover beyond an algebraic existence statement. The four/three budget is restricted to the exact degree-five bank, not an approximation theorem for pi.

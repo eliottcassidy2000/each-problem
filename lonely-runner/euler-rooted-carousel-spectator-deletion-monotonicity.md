@@ -1,0 +1,13 @@
+# Spectator deletion cannot increase the optimal rooted carousel distance
+
+For the [rooted kernel](https://github.com/eliottcassidy2000/each-problem/commit/aa942da975c863e06db10e51b6e30e4f78238be0), let (O_k,I_k) be a spectator pair in the chart order. Its arcs are all chart arcs. Start from *any* candidate root-preserving target carousel, and let p and q be the positions of O_k and I_k in its two shore orders. Delete those marks and compress the target lists to make a smaller carousel (not merely its induced subgraph). The cross-staircase adjustments in the surviving rectangle number exactly
+
+    |p−q| − 1[p<q].
+
+To see this, with one-based compressed positions i,j, the old target threshold is j+1[j≥q]≤i+1[i≥p] and the new one is j≤i. If p<q the only differences lie at j=i+1 with p≤i≤q−2. If p>q the only differences lie at j=i with q≤i≤p−1.
+
+The original target incurs at least |p−k| mismatches in the row O_k: its cross outdegree changes from k to p. It incurs at least |q−k| mismatches in column I_k, whose incoming cross count changes from m−k+1 to m−q+1. Subtract the possible double charge at (O_k,I_k), exactly 1[p<q] since the input pair is a chart arc and the target has it reversed iff p<q. Thus the deleted cross errors pay for every cross-staircase adjustment. All surviving shore comparisons and root arcs are unchanged in the target. The compressed candidate costs no more than the original candidate.
+
+It follows by iteration that the optimal root-preserving distance of the kernel is a lower bound on the optimal rooted distance of the whole tournament. There is also equality if all padding is beyond the first or last retained index: reinsert those pairs in terminal positions of both target orders, with zero new mismatches. For internal padding, extension is also free when the compressed target respects the corresponding common cuts in both shore orders. This argument does not prove that some compressed optimum always respects internal cuts. That is the remaining direction in the proposed edit-optimality claim.
+
+Archive parallels: [endpoint-period register](https://github.com/eliottcassidy2000/math/commit/697801c57ed38046afe69c076dbdc6ea0794a311) tracks the position of the two marks, [circle-method overlap correction](https://github.com/eliottcassidy2000/math/blob/004d06be589e2af64e883c990a9b532525ac2513/00-navigation/SESSION-LOG.md#L1-L25) motivates subtracting their doubly charged cell, and [source padding](https://github.com/eliottcassidy2000/math/commit/f222bb745fc93a3a421032c3a88b43aeed984e76) keeps aligned terminal insertion separate from interior transport.

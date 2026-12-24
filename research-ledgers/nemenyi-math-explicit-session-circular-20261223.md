@@ -753,4 +753,7 @@ Concurrent additional result (not archive credit): [Mixed-apex quadratic named e
 | 362 | 5199 | opus:2026-11-04:S74 | [Golden cut-arc CLT and parity clock](../tournament-metagraph/nemenyi-opus-s74-cut-arc-golden-clt-and-parity.md) — 396a7a16569f7fc6ad5d2ede8d5406b1346c9762 |
 | 363 | 5200 | opus:2026-11-04:S75 | [Complete nine-cycle equality family](../tournament-metagraph/nemenyi-opus-s75-nine-cycle-cutvertex-equality.md) — 2490a062aff99110e4bfc5b14e59dce95a66218f |
 
-Current next missing index **5201 = opus:2026-11-04:S76**, completed **363/5432**, with 8 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 364 | 5201 | opus:2026-11-04:S76 | [Golden terminal-core length law](../tournament-metagraph/nemenyi-opus-s76-golden-terminal-core-length-law.md) — 7f545955698a201f957175751eb68be5eb603bdb |
+| 365 | 5202 | opus:2026-11-04:S77 | [Endpoint deficits through five](../chan-pak/nemenyi-opus-s77-native-digit-3-4-5-exhaustion.md) — c2dc854c2606b460f97763cabadec1e2e70e38ba |
+
+Current next missing index **5203 = opus:2026-11-04:S78**, completed **365/5432**, with 6 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

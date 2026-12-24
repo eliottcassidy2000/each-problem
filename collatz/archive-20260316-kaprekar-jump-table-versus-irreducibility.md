@@ -1,0 +1,7 @@
+# A lossy digit map can still have exact random access to its iterates
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/f0a6c1ce0a0305f827f04925242c1c53ed90497a).
+
+For four padded decimal digits the Kaprekar map factors through the 54 nonzero gap states and one repdigit state. The archived [gap-state census](https://github.com/eliottcassidy2000/each-problem/commit/5bc8d3736c070604da74d6f7695e6deeb58b5bad) shows that the exact output is fixed by step seven on every input, with repdigits reaching 0000. Thus computing the kth iterate does not require replaying k steps, even though the first step loses the original digit order. More generally, on any finite state set of size N, store the two-to-the-j jump maps by repeated composition for j≤log₂K. This costs O(N log K) evaluation/storage in a unit-cost indexed state model and O(log K) table lookups per query. Distinguish the cost of returning an endpoint from the output-size lower bound for explicitly printing all k states.
+
+There is also a reversible realization of every finite deterministic update F: for labels x,y modulo N, send (x,y) to (x,y+F(x)). It is a bijection with inverse subtraction and produces F(x) in a clean second register. It does not make the projected update injective; the old register retains exactly what was discarded. None of these finite mechanisms supplies a state bound for positive integer Collatz or a decision procedure for the Hamilton spectrum.

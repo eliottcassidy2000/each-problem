@@ -1,0 +1,7 @@
+# S90ac: the flat tiling pivot is not the self-dual pivot
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/f5f71849c2972a34387f2ffc4e34f5a4bc6d5702). For a regular tiling symbol {p,q}, p is the face size and q the number of incident faces at a vertex. The dual interchanges p and q. The Euclidean angle condition is (p−2)(q−2)=4, so its three integer cases are {3,6}, {4,4}, {6,3}. Consequently the hexagonal and triangular tilings form a converse pair; the square tiling is the unique self-dual regular Euclidean tiling. The number six marks one endpoint of the unordered {3,6} dual pair, not a fixed point.
+
+The five Platonic symbols under the same swap form two pairs and one fixed point: {3,3} stays fixed, {4,3} exchanges with {3,4}, and {5,3} with {3,5}. Quotienting by duality therefore gives three classes in the spherical set, versus two in the Euclidean set. This realizes the archive's 3-to-5 analogy precisely as an orbit pattern (one fixed point, then literally named opposite pairs), not as a claim that Euclidean and spherical tilings are the same objects.
+
+A small tournament contrast: under converse the four order-four tournament types consist of two fixed types and one pair. The transitive type and the strong type are fixed; the cyclic triple with an extra source and the cyclic triple with an extra sink are exchanged. Thus the number of classes alone does not specify an involution's orbit pattern.

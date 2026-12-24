@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2476,
-  "next_id": "kind-pasteur:2026-06-27:s254",
+  "next_index": 2477,
+  "next_id": "kind-pasteur:2026-06-27:s255",
   "completed": [
     {
       "index": 2283,
@@ -2535,6 +2535,19 @@
         "209c95f719132e02e5eab17ade1fdf2629018f70",
         "45d4236991878d3b627036e3e0b7fbaa4a2a9ed0",
         "ac0833553d87d6cbc1f02b0f0e477f1c991a4b42"
+      ]
+    },
+    {
+      "index": 2476,
+      "id": "kind-pasteur:2026-06-27:s254",
+      "source": "76e98490bc4356041e661e706b5c7e61f56512ef",
+      "output": "lonely-runner/erdos-named-02476-kps-s254-apex-zero-free-five-runners.md",
+      "commit": "7d10cb64cd26dc91090b2f4e5eb5abb3ddf467c7",
+      "proof": "All distinct r<=5 apex speeds have closed unit-disk zero-free Xi; sixth defect c3-c2<1/63 sufficient, all bounded 60459 sets checked, exact 11 nonmonotone six-speed rows",
+      "support": [
+        "d5e10d3242274860f34f06d639d17c12715abbd9",
+        "c41b1a43e06f93576e89583eb3293d3672ebc47f",
+        "87deba2ce5e89b7b9879c9690b6cc381f569a6f0"
       ]
     }
   ],

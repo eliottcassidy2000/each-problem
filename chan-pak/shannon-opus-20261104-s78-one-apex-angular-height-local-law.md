@@ -47,7 +47,7 @@ Chinese remainder gives arbitrary odd m law; use *one common mark theta* in the 
 At p=3 the limiting probabilities for residues (0,1,2) are ((11−3theta)/27, 8/27, (8+3theta)/27). In particular 1 mod3 is uniformly least represented in every nondegenerate height window (strict for 0<theta<1); no window correction changes its probability. The two preferred residues can exchange their ordering as theta crosses1/2. Unconditioned theta=1/4 gives (41,32,35)/108. This is a rigorous multiplicity mechanism for the archived F1 residue asymmetry, NOT a proof of the corresponding distinct miss density. The archived window combines input sizes differently: the present theorem applies to each fixed-width rectangular bank with both widths growing.
 
 ## Independent controls
-Reachability BFS confirms all states of ten tested moduli m=3,5,7,9,11,15,21,25,27,49 (total 9,862 states). Numerical TV controls at 16,32,64,96 bits:
+Reachability BFS confirms all states of ten tested moduli m=3,5,7,9,11,15,21,25,27,49 (total 9,412 states). Numerical TV controls at 16,32,64,96 bits:
 ```
 m=3: 0.06674, 0.006682, 0.00006697, 6.712e-7
 m=5: 0.01081, 0.00008332, 4.685e-9, 3.324e-13

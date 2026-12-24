@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2504,
-  "next_id": "mac-mini:2026-06-27:S72",
+  "next_index": 2505,
+  "next_id": "mac-mini:2026-06-27:S73",
   "completed": [
     {
       "index": 2283,
@@ -2900,6 +2900,20 @@
         "2c076abd8feac78e4e84633238ad76f32c36c1a1",
         "a5e7a67a0e0b3a777262f13e7665ff7a432f518d",
         "b86fd6cc40e3a6b1da24f25ee36c5b3b900c11ce"
+      ]
+    },
+    {
+      "index": 2504,
+      "id": "mac-mini:2026-06-27:S72",
+      "source": "d51d1c801b36281a0ca49922bc22f2e3c7a24963",
+      "research_source": "33250f1c33fbc94ca2c1a25cbfb46e19bec4f5aa",
+      "output": "lonely-runner/erdos-named-02504-mac-mini-s72-exact-circle-obstruction.md",
+      "commit": "4b2de090b09e684833344ca286495439e95f0d2b",
+      "proof": "Exact reciprocal circle cubic gate, 9893 anchored laws fail each necessary equality; explicit physical max/min radius >15.3, parity and binomial counterexamples",
+      "support": [
+        "1d1b9e37f8816542759d3794b492ca3772159493",
+        "50e0ba302dafb3d681ca3af302062c0f2c8e4637",
+        "47e64e0da899845eb4f48816275ef6772de9ac2b"
       ]
     }
   ],

@@ -1867,9 +1867,13 @@
     {
       "session": "opus:2026-03-08:S43b",
       "path": "tournament-tiling/archive-mar08-opus-s43b-strong-relative-counterexamples.md"
+    },
+    {
+      "session": "opus:2026-03-08:S44",
+      "path": "tournament-tiling/archive-mar08-opus-s44-integral-omega3-incidence.md"
     }
   ],
-  "next": "17c632fd33fac3c69e9b65933c7ddad211799375",
+  "next": "950752fe908e469bfe0ea07ff531e8da4e7b4bff",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1890,7 +1894,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-08:S44",
+  "next_session_id": "opus:2026-03-08:S45",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

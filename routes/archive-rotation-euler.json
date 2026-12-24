@@ -2659,9 +2659,13 @@
     {
       "session": "opus:2026-03-14:S71u",
       "path": "tournament-tiling/archive-20260314-converse-quotient-topology.md"
+    },
+    {
+      "session": "opus:2026-03-14:S72",
+      "path": "chan-pak/archive-20260314-activity-shifted-divided-differences.md"
     }
   ],
-  "next": "742afc7817d84c5148b7c3fc4773c257fe63020e",
+  "next": "196b74d9563912add077ba05b7155cb85a7e6b44",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2682,7 +2686,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S72",
+  "next_session_id": "opus:2026-03-14:S73",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,12 @@
+# Two-root deletion covariance via alternating cycle-pack components
+
+Archive [S36](https://github.com/eliottcassidy2000/math/commit/73fa09fb1ec603230163d6b511be2f53e6f684e1) proves one-root Claim A from the clique of cycles through that root. There is a direct two-root lift that retains the sign rather than assuming correlation.
+
+Let Z(T)=I(Omega(T),2)=H(T). Consider ordered pairs (P,Q) of odd-cycle packs, each weight 2^{|P|+|Q|}. Their bipartite conflict graph has one vertex per named occurrence and an edge when a P-cycle and a Q-cycle overlap. For two distinct named sites u,v,
+Δ=Z(T)Z(T−{u,v})−Z(T−u)Z(T−v).
+
+By swapping P,Q globally, Δ is half the weighted sum of (a_u−b_u)(a_v−b_v), where a_i,b_i are the indicators that P,Q respectively avoid i. A nonzero summand requires each mark to be covered by exactly one pack. Its unique covering cycle is well-defined. If the two covering cycles lie in distinct connected components of the bipartite conflict graph, exchange colors in the component containing u. This is a weight-preserving involution, changes the sign of the u factor, and does not affect v. All such pairs cancel. The surviving pairs have both covering cycles in the same connected component. Their sign is +1 when the two marks are covered by the same pack, −1 when covered by opposite packs. Thus **Δ is half the total same-color connected marked weight minus half the opposite-color connected marked weight**. This is exact for any finite hypergraph of weighted disjoint objects, including arbitrary nonnegative individual cycle weights.
+
+The sign is not fixed. A directed triangle with marks on two sites has Z=3, Z−u=Z−v=Z−uv=1, hence Δ=2. At n=4 take all arcs descending except 0→3 (edge set order 01,02,03,12,13,23, bit mask 4), and marks 1,2. The two directed triples are {0,1,3} and {0,2,3}; they conflict but the marks are opposite. Z=5, both single deletion values 3, double deletion value1, so Δ=−4. This is the first negative order. Ordinal padding by singleton sites keeps either sign exactly. The covariance under a single random pack of the uncovered-vertex indicators equals Δ/Z(T)^2.
+
+This marks actual named alternating conflict paths, as in the [all-length cluster correction](https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117) but with two colors and endpoint signs. It does not imply independent deletions or a global sign rule. The exact signed connected statistic can be tested instead of discarding the overlap topology in scalar packing counts.

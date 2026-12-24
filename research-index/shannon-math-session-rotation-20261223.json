@@ -823,10 +823,18 @@
       "output": "chan-pak/shannon-s181-positive-multiport-pair-tariff.md",
       "commit": "56b298b282998209dc0412c999a8d02bce3e0110",
       "proof": "positive two-port exact tariff, zero-ready iff singleton; 10650 full decompositions and 502170 positivity controls"
+    },
+    {
+      "index": 5208,
+      "raw_index": 5213,
+      "id": "S182",
+      "output": "chan-pak/shannon-s182-transitive-multiport-complete-ternary-digit-classification.md",
+      "commit": "33b081d10b9f4309ba6bf372533d1caa45a73cb8",
+      "proof": "complete all-length transitive multiport shared-clock +2/+4 classification via reversed binary gap; 65535 scan checks"
     }
   ],
-  "next_index": 5208,
-  "next_id": "S182",
+  "next_index": 5209,
+  "next_id": "S183",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -855,6 +863,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5213,
+  "raw_next_index": 5214,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

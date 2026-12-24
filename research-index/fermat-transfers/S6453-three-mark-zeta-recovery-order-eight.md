@@ -1,0 +1,7 @@
+# Three-mark zeta deck recovers ordinary Hamilton count at order eight
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/six_site_zeta_farey_joint_marks_20261130/README.md
+
+For every tournament of order ≤8, its labeled zeta denominator after all deletions of at most three vertices determines its ordinary Hamilton count. The source handles order ≤7 using two-mark data; at order eight the new needed term is the number p35 of disjoint triangle/5-cycle pairs. For a set S with |S|≤3 let a_S and b_S count directed triangles and directed 5-cycles containing S. Each is readable by inclusion-exclusion on deletion coefficients of u³ and u⁵ (no disjoint cycle product fits below degree six). Then
+p35=Σ_{|S|≤3} (−1)^|S| a_S b_S.
+Indeed for each triangle and 5-cycle, its support intersection has size t≤3; the alternating sum over intersection subsets is (1−1)^t, equal to the indicator of disjointness. The source recovers p33 and c7 from deletions of ≤2 vertices: [u^7]D=p34−c7 and p34 is its two-mark inclusion-exclusion with the exact strong-four correction. Thus H=1+2(c3+c5+c7)+4(p33+p35) at order eight, by the odd-cycle packing formula; no triple of cycles fits. The argument uses all marked triple placements, not an anonymous multiset of deleted polynomials or a single marked pair. It gives a sufficient deck, not a lower bound that two marks must fail. At greater orders additional disjoint packing terms enter.

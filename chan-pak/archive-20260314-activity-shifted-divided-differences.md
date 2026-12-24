@@ -1,0 +1,7 @@
+# A shift by eight preserves values mod eight but not the naive divided slope
+
+Source: [S72](https://github.com/eliottcassidy2000/math/commit/742afc7817d84c5148b7c3fc4773c257fe63020e). Let P in Z[u] (in particular an odd-cycle packing polynomial) and define ΔP(a)=P(a+1)−P(a). Because ΔP is also integral, P(a+8)≡P(a) and ΔP(a+8)≡ΔP(a) mod 8. The actual shift carries reduce to P'(a) mod eight:
+`[P(a+8)−P(a)]/8 ≡ P'(a) (mod 8)`.
+This follows from binomial expansion of each monomial: for degree ≥2 the terms beyond the first derivative are multiples of 64 before division. In particular the ordered reads 2,3,10,11 recover P'(2),P'(3) mod eight without a polynomial degree cap, provided the four values are kept mod 64. Keeping only their mod-eight residues loses that derivative information entirely.
+
+For a concrete loss witness on arbitrary integer polynomials use the perturbation u(u−1)(u−2)(u−3): it has values zero mod eight at the four locations, but the derivatives at 2 and 3 are −2 and +6, both 6 mod eight. This establishes loss even with fixed constant coefficient. Finally numeric substitution of 2 and −1 is not Galois conjugation over Q: they are each fixed by any such field automorphism. They can instead arise as two character values of the same split recurrence algebra. Independence-complex Euler characteristic reads P(−1) as the negative reduced Euler characteristic, not generally as b_0.

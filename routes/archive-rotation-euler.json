@@ -2631,9 +2631,13 @@
     {
       "session": "opus:2026-03-14:S71n",
       "path": "chan-pak/archive-20260314-segre-cut-rank-forest.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71o",
+      "path": "chan-pak/archive-20260314-lex-run-series.md"
     }
   ],
-  "next": "9d31c1f01af809b73750454cd539ccdc322fa81d",
+  "next": "7e36b87805d272539295ced1b968394616f41eac",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2654,7 +2658,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71o",
+  "next_session_id": "opus:2026-03-14:S71p",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

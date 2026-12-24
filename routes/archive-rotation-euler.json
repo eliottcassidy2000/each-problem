@@ -2811,9 +2811,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116f5",
       "path": "chan-pak/archive-20260315-cayley-primitive-gluing-gcd.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116g",
+      "path": "chan-pak/archive-20260315-odd-affine-address-faithful-seam.md"
     }
   ],
-  "next": "a7e0c81b040253cb5546b0a0b27aec9bff107571",
+  "next": "65849bf413bec0c7cbe18ab5bebe7ab5a9d5a065",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2834,7 +2838,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116g",
+  "next_session_id": "kind-pasteur:2026-03-15:S116g2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

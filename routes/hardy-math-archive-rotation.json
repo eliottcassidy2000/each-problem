@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 18,
+  "next_index": 19,
   "completed": [
     {
       "index": 5227,
@@ -1233,6 +1233,12 @@
       "id": "opus:2026-03-05:S1",
       "commit": "382324ba386106be097d447800713f7fcffd136e",
       "path": "tournaments/hardy-rooted-mu-length-biased-renewal.md"
+    },
+    {
+      "index": 18,
+      "id": "opus:2026-03-05:S2",
+      "commit": "0e22ada39e8bcd65925a932da4b6f7dfd4490f1f",
+      "path": "tournaments/hardy-full-tiling-seam-flip-extremizers.md"
     }
   ],
   "initial_manifest": {

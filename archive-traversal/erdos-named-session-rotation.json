@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2463,
-  "next_id": "codex:2026-06-27:S273",
+  "next_index": 2464,
+  "next_id": "codex:2026-06-27:S274",
   "completed": [
     {
       "index": 2283,
@@ -2366,6 +2366,19 @@
         "09ad3e127f663b47a62033a64963e8b6a86c732d",
         "8dcab9d97a6db244be813832efc4295165b19518",
         "f9ba40342991d097e1429161cb43141d47c37951"
+      ]
+    },
+    {
+      "index": 2463,
+      "id": "codex:2026-06-27:S273",
+      "source": "ebc67074aaa77825bf6f889df908a411f95ab8d5",
+      "output": "lonely-runner/erdos-named-02463-s273-two-apex-sharp-unbounded-fiber-floor.md",
+      "commit": "fd482b10a67b1433c5ff0c19785d947a07154ef8",
+      "proof": "Sharp full-height TWO-apex normalized correlation 702143/2189418 for all 78 eleven-of-[1,13] cores +14a,14b, unique holes6,7 and a1 b13; 69220 finite pairs discharged via two-stage exact endpoint discrepancy fences max23/260",
+      "support": [
+        "6fc129fcb180f58cc109d6451bf4f5744547830e",
+        "381eb107f1352ac1f91ee98b3284fa18c4f1d7ee",
+        "4301f23eacf2de439532e0e56a168ed9fe80c490"
       ]
     }
   ],

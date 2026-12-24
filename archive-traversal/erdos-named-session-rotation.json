@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2465,
-  "next_id": "codex:2026-06-27:S275",
+  "next_index": 2466,
+  "next_id": "kind-pasteur:2026-06-27:S31af",
   "completed": [
     {
       "index": 2283,
@@ -2392,6 +2392,19 @@
         "2deec03075cc800ca9b24b3ef592b784f7122759",
         "1f143604a3e11be8ab83b95df074046e73090b44",
         "ee2ba2605a4391949ecc8a358c233308f13d658e"
+      ]
+    },
+    {
+      "index": 2465,
+      "id": "codex:2026-06-27:S275",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+      "output": "tournament-structure/erdos-named-02465-s275-minimal-live-class-cover-faces.md",
+      "commit": "a7122270544be7f9590c0fab89304e2c616b5863",
+      "proof": "Minimum physical class-surjective face n4/5/6 exactly2/4/7 bits; 24/120/720 minimum faces one free relabeling orbit; 6-bit n6 maximum47/56, 1440 max faces; all minimum face fiber counts odd.",
+      "support": [
+        "f4a13c6893792d7c9afe6c1200f026c43a5d860b",
+        "3efe5bcc9dcdf0b7b3d8cb7d13cf5d74ee04bece",
+        "6cd3b5fa4a1451b1ab91acd397a6a39ebd9c5bd6"
       ]
     }
   ],

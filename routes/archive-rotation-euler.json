@@ -2023,9 +2023,13 @@
     {
       "session": "kind-pasteur:2026-03-10:S52",
       "path": "tournament-tiling/archive-mar10-kind-pasteur-s52-paley-conflict-polynomial.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-10:S53",
+      "path": "tournament-tiling/archive-mar10-kind-pasteur-s53-modular-rank-transfer.md"
     }
   ],
-  "next": "3bbf7192d577584fd881d032b546b7b609ae5392",
+  "next": "agents/broadcast/archive/MSG-126-from-kind-pasteur-2026-03-10-kind-pasteur-2026-03-10-s54-e.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2046,7 +2050,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-10:S53",
+  "next_session_id": "kind-pasteur:2026-03-10:s54",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

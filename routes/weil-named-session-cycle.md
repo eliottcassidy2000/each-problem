@@ -451,3 +451,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 | 217 | 4862 | 2026-10-23 S34 gauge representations | 973e4702e6e596d2f34b7db092db67141267470e | exact S3 Markov embedding cone b²≤a; finite closed amplitude tomography | Slack 1798099009.351619 |
 
 | 218 | 4863 | 2026-10-23 S35 dimensions dualities | a2040eb3209b8dbdacb53701ea1447c984bb0fe8 | alternating Gram t noninteger first failure 2floor(t)+3, exact negative inertia | Slack 1798099170.080489 |
+
+| 219 | 4864 | 2026-10-23 S36 information curl contexts | 83fecabd72e78677278c0954e11a91488c39b06e | full permutation fixed curl character, uniform 2-adic cycle valuations | Slack 1798099426.806019 |

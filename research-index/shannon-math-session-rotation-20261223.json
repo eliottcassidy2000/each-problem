@@ -1247,10 +1247,18 @@
       "output": "chan-pak/shannon-s223-height-weighted-all-3-adic-factors.md",
       "commit": "c4f8d92ef214cc6e2a9d79295dd6adf116f582e6",
       "proof": "Closes fixed-precision height-window all-k 3-adic factor; exact tilted endpoint cascade, independent Cesaro phase averaging and closed f_alpha(v), C_alpha(k) formulas; saturation ratio 1.744746668; 360 exact residue checks."
+    },
+    {
+      "index": 5261,
+      "raw_index": 5266,
+      "id": "S224",
+      "output": "tournament-metagraph/shannon-s224-converse-fiber-asymptotics.md",
+      "commit": "d45f4f8f4c579d325eb4e2f260fa33e26bb8b000",
+      "proof": "Exact Dirichlet inverses recover strong ordinary/self-converse inventories; parity-specific self-converse degree and leading coefficient, ratio O(n^-ceil(w/2)) sharper nonsquare; exact H9 series via strong census n≤6."
     }
   ],
-  "next_index": 5261,
-  "next_id": "S224",
+  "next_index": 5262,
+  "next_id": "kind-pasteur:2026-11-08:S17",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1279,6 +1287,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5266,
+  "raw_next_index": 5267,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1007,10 +1007,18 @@
       "output": "chan-pak/shannon-s201-joint-height-residue-digital-net.md",
       "commit": "7e5a9b33e9fd9983141b4e7bb6a459599f8e1675",
       "proof": "Exact radical inverse expansion and guarded interior fill every ordinary dyadic rectangle with every odd residue; quantitative joint discrepancy."
+    },
+    {
+      "index": 5231,
+      "raw_index": 5236,
+      "id": "S202",
+      "output": "chan-pak/shannon-s202-infinite-paley-block-pressure.md",
+      "commit": "a913b369c747a8bbbcc0011aa757b7fd9d0a117a",
+      "proof": "Infinite C3/S4/C5/prime Paley block alphabet pressure <1 at 499/500; spectral endpoint control proves sparse scalar closure."
     }
   ],
-  "next_index": 5231,
-  "next_id": "S202",
+  "next_index": 5232,
+  "next_id": "S203",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1039,6 +1047,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5236,
+  "raw_next_index": 5237,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2407,
-  "next_id": "codex:2026-06-26:S221",
+  "next_index": 2408,
+  "next_id": "codex:2026-06-26:S222",
   "completed": [
     {
       "index": 2283,
@@ -1638,6 +1638,19 @@
         "6cb51857d478fab28ba97c99c38acf02c38d93fd",
         "8a7014b0b94ab07b30f9b2f7f76bc956f8c43a5d",
         "402d0a355dd3b88795ac59393b5530cd2b0baba8"
+      ]
+    },
+    {
+      "index": 2407,
+      "id": "codex:2026-06-26:S221",
+      "source": "b0938b920694ddb1f98e22bb64b0ad16fed6e8d4",
+      "output": "tournament-metagraph/erdos-named-02407-s221-rotating-triple-flags-value-origin.md",
+      "commit": "24370e79efb308c0444663cf41db328591f9deaa",
+      "proof": "Exact rotating triple flag count, cyclic-module contraction, nonmodule cycle-index factor and leading asymptotic.",
+      "support": [
+        "3a7a300a76500b6056765306416cbc49ab09da97",
+        "a31de477034ffbee622d3106004017d20ff47b85",
+        "6a3043c458fbc7d8b1143e580379a4c2050f00fe"
       ]
     }
   ],

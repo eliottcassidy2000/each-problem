@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2455,
-  "next_id": "codex:2026-06-27:S265",
+  "next_index": 2456,
+  "next_id": "codex:2026-06-27:S266",
   "completed": [
     {
       "index": 2283,
@@ -2262,6 +2262,19 @@
         "5dccbf463ffe2bd4bd7a5c726a79f42cbede1167",
         "6cc33f72c0456e2a72546b7a207ce04135d49ca7",
         "003634596bc0c9565c1a9f0bf9965dafbd744161"
+      ]
+    },
+    {
+      "index": 2455,
+      "id": "codex:2026-06-27:S265",
+      "source": "fe74158fe8131603720d37f395c1fe50ee63f301",
+      "output": "lonely-runner/erdos-named-02455-s265-exact-exchange-saddle-root-traps.md",
+      "commit": "41d375f846860e60742e9ed699fce263b46d1444",
+      "proof": "4096-row exact Johnson exchange atlas; 4+4 traps k8/9, minimal uniform monotone swap radii3/2/1; exact maximin saddle debts and root margin counterexamples",
+      "support": [
+        "193135599b1fa55c017c0bb61ff6c08555dbc885",
+        "c0df128ec5b1c349540b5206dd4740498894c2f7",
+        "8573d8aeb98cbac3c6cf68fd46a7eaaa3f80dbe3"
       ]
     }
   ],

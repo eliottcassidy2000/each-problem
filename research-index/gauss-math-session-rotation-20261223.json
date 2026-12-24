@@ -1309,10 +1309,15 @@
       "id": "dated-2026-12-22_radical_clock_cylinder_packing",
       "index": 5360,
       "commit": "e42030d029f469e5e95e4281e28573fa3eea4117"
+    },
+    {
+      "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+      "index": 5361,
+      "commit": "4b7b45dcbfafdc1bf0d70177eee503daf478b0f0"
     }
   ],
-  "next_index": 5361,
-  "next_id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+  "next_index": 5362,
+  "next_id": "dated-2026-12-22_stripped_decimal_period_fibers",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

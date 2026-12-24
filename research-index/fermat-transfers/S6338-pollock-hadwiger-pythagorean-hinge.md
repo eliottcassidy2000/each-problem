@@ -1,0 +1,7 @@
+# S6338 — Two unequal Pollock centers are almost injective on offset pairs
+
+Source: [archive](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_hadwiger_pythagorean_hinge_20261129). Exact restricted-family result.
+
+For fixed integer e≥1, put k=n+1 and consider the offset chart D(a,b)=k a²+(k+e)b², 0≤a≤k−1, 0≤b≤k+e−1. The number of distinct values is k(k+e)−O_{e,ε}(k^{1+ε}), for every ε>0. Thus the gap-one and gap-two charts have asymptotically full **offset count**, unlike their equal-center analogue with only O(k²/√log k) distinct binary norms.
+
+Proof: take a collision of distinct pairs. If either coordinate agrees then both agree. Otherwise let g=gcd(k,e)≤e. Equality implies a²−a'²=((k+e)/g)j and b'²−b²=(k/g)j for a nonzero integer j of size O_e(k). Each equation c²−d²=M≠0 has at most 2τ(|M|) nonnegative ordered solutions, by factoring (c−d)(c+d)=M and recovering c,d. The two target differences have size O_e(k²). The elementary divisor bound τ(M)=O_η(M^η), with η=ε/4, bounds the product by O_{e,ε}(k^ε). Sum over O_e(k) possible j. The loss from identifying equal values is bounded by the number of ordered distinct collisions. This proves the asymptotic for each fixed positive e. It does not count overlap between different centers or fifth indices and therefore does not establish positive density, much less the gap-two Pollock conjecture.

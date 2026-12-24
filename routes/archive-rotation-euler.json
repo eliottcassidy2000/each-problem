@@ -2087,9 +2087,13 @@
     {
       "session": "opus:2026-03-12:S58",
       "path": "tournament-tiling/archive-mar12-opus-s58-complete-nineteen-cycle-polynomial.md"
+    },
+    {
+      "session": "opus:2026-03-12:S60",
+      "path": "tournament-tiling/archive-mar12-opus-s60-seven-score-energy-frontier.md"
     }
   ],
-  "next": "54e6499a5c227472eef2f25e704b5096d0cb7397",
+  "next": "73ff56a57a447c7c09442a6439cf286a5d319d4e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2110,7 +2114,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S60",
+  "next_session_id": "opus:2026-03-12:S60b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

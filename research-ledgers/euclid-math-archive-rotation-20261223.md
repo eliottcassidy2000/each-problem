@@ -307,3 +307,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 127 · 3838 · Boxeph July16 S57 · [unified divisor-state inverse](https://github.com/eliottcassidy2000/each-problem/commit/28000fd2008ae208ff4c1ce6058746d6344c69fe) · multiplicative state transport, single Möbius inverse, sharp sup norm condition5/2 on complete tagged bank even after centering. 725,760 state checks,10,000 convolution coefficients. Next chronological descriptor.
+
+
+- Pass 128 · 3839 · Boxeph July16 S58 · [positive-imbalance cap counterexamples and sharp interval-pulse envelope](https://github.com/eliottcassidy2000/each-problem/commit/9b3b4acf7ed6d68c06ee4759a0b02d0665396d1a) · actual unique-owner positive imbalance cap violations factors1.6245 and12.285; sharp residual pulse variance bounds from interval inventory; physical nesting attains upper. 788 exact phase checks. Next chronological descriptor.

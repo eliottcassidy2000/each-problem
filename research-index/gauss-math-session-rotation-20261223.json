@@ -1259,10 +1259,15 @@
       "id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
       "index": 5350,
       "commit": "6e671055a6c5db9958504c9c50a1090e1df14e87"
+    },
+    {
+      "id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+      "index": 5351,
+      "commit": "a2cc20723250fbbdfc59eae005860baae2186608"
     }
   ],
-  "next_index": 5351,
-  "next_id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+  "next_index": 5352,
+  "next_id": "dated-2026-12-22_all_period_prime_square_filtration",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

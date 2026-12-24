@@ -759,4 +759,9 @@ Concurrent additional result (not archive credit): [Mixed-apex quadratic named e
 | 366 | 5203 | opus:2026-11-04:S78 | [All-moduli one-apex join reachability](../chan-pak/nemenyi-opus-s78-one-apex-join-all-moduli-surjectivity.md) — 4ea499fc1ebb9241d4f234e5dd673d877bfdab72 |
 | 367 | 5204 | opus:2026-11-04:S79 | [Cutwidth-two Salem clock](../tournament-metagraph/nemenyi-opus-s79-cutwidth-two-salem-word-enumeration.md) — a76e73c9fc307199dfae6088bba94a2e67b98ebd |
 
-Current next missing index **5222 = kind-pasteur:2026-11-05:S12**, completed **367/5432**, with 4 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+Concurrent additional result (not archive credit): [Seven-site triangle reversal named deletion fence](../tournament-metagraph/nemenyi-seven-site-antihole-triangle-reversal-deletion-deck-fence.md) — 8484a8ff02622448af131fbc7a378ec8be1518c2.
+
+| 368 | 5222 | kind-pasteur:2026-11-05:S12 | [Effective nonfull signed classes](../chan-pak/nemenyi-kps-s12-nonfull-signed-classes-log-witness.md) — a961fe2c132dcca3921481bb7dfffcfd3098e4a1 |
+| 369 | 5223 | opus:2026-11-05:S80 | [Signed response reversal shell law](../chan-pak/nemenyi-opus-s80-signed-response-reversal-source-distribution.md) — be7582b6160af3246c5d8276e18cb2b3e7d0794d |
+
+Current next missing index **5224 = opus:2026-11-05:S81**, completed **369/5432**, with 2 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

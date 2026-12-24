@@ -902,11 +902,15 @@
     {
       "id": "S337",
       "commit": "6383a6aa53d3fef48a1b3559a7f980c679e06b30"
+    },
+    {
+      "id": "S338",
+      "commit": "33b34fa50ac7e275669cfa9e1af8ff618c9cc309"
     }
   ],
-  "next_id": "S338",
-  "next_index": 5396,
-  "coverage_note": "218/5413 consecutive unique historical sessions verified; S337 exact terrace mean growth ((3+sqrt17)/4)^n and exponential relative variance via shared-gap tensor. Next S338.",
+  "next_id": "dated-erdos23_session_synthesis_20261130",
+  "next_index": 5397,
+  "coverage_note": "219/5413 consecutive unique historical sessions verified; S338 all-order terrace prime/7p sparse frontier by summable corridor costs. Next dated Erdős23 synthesis.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -929,5 +933,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session338_coverage_20261114"
+  "next_source": "05-knowledge/results/erdos23_session_synthesis_20261130"
 }

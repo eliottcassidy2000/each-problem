@@ -1,0 +1,9 @@
+# Correcting the proposed imaginary-axis zero clock
+
+Source: [S90j](https://github.com/eliottcassidy2000/math/commit/1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848). Choose the real branch for τ>1 and conjugate principal logarithms for the nonreal Tribonacci roots z,bar z, with θ=arg z∈(0,π). The resulting entire function is
+`Z(s)=τ^(−s)+2τ^(s/2)cos(θs)`.
+Complex powers use those named logs; changing branch changes this function. Already its restriction to the imaginary axis disproves the claimed equally spaced zero clock: at s=it the second summand has modulus 2 cosh(θt)≥2, while the first has modulus one. Hence no zero is there. In fact there are positive real zeros. At s=0 the value is three, at s=π/θ the cosine is −1 and τ^(−s)−2τ^(s/2)<0, giving a positive zero.
+
+There are infinitely many positive real zeros. At each positive even integer multiple of π/θ the function is positive, and at each positive odd multiple it is negative by the same comparison. A sharper statement follows by differentiating Y(s)=cos(θs)+(1/2)τ^(−3s/2). On each descending half-wave of cosine for positive s, Y decreases strictly, so the first crossing is unique there. To bracket the other crossing and prove uniqueness, restrict to where cos lies between −1/2 and zero on the rising half-wave. There the cosine derivative is at least sqrt(3)θ/2; the derivative magnitude of the exponential contribution is at most (3/4)log τ, which is smaller (e.g. θ>π/2 and τ<2). Outside that rising segment no zero is possible. Thus each positive negative-cosine lobe contributes two simple zeros, one near each end for large s. The deviation from the adjacent cosine zero is O(τ^(−3s/2)) by the local slope bound. The phase spectrum produces an asymptotically real, not imaginary, sequence.
+
+This is a counterexample internal to the finite spectral function and does not bear on zeros of the Riemann zeta function.

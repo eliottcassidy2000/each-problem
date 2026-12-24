@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2469,
-  "next_id": "kind-pasteur:2026-06-27:s31ai",
+  "next_index": 2470,
+  "next_id": "kind-pasteur:2026-06-27:s31aj",
   "completed": [
     {
       "index": 2283,
@@ -2444,6 +2444,19 @@
         "c6377ca523427da5c4e78fa39137806d35a62bab",
         "eaaf0686d42f9e32b0aef5103b858322a988f584",
         "d81b2e97fac461207d35072fdba477aba48ba917"
+      ]
+    },
+    {
+      "index": 2469,
+      "id": "kind-pasteur:2026-06-27:s31ai",
+      "source": "13adfaa5b2a2accd3f619c358dbebc523de5e0b9",
+      "output": "lonely-runner/erdos-named-02469-kps-s31ai-covariance-extremality-and-moment-obstruction.md",
+      "commit": "946d5115283e564daf0942a2c4bc4386d84fd097",
+      "proof": "All 77520 span20 sector rows: AP/dilation unique max variance, ordered covariance, fourth central moment,L. Physical equal mean/variance L gap29/70, equal cov gap137/1260; contrast gain401/1176 refutes Loewner max; sharp moment-only synthetic upper4087/735 vs actual2633/735",
+      "support": [
+        "e97354f1d29d0073d6426e2bdd78daa057e48517",
+        "2a5115592fe8edb72cd019e5d8e77b6709047245",
+        "04b09ff71ddbe4aef24015e473d075cf992063a9"
       ]
     }
   ],

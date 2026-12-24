@@ -630,4 +630,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 312 | 5341 | S294 | [Half-size exact context evaluator](../chan-pak/nemenyi-s294-half-size-context-evaluator.md) — a80a47d253e180fbb496637d7f8c03ca506e9bd0 |
 | 313 | 5342 | S295 | [All odd-prime selective excursion sharpness](../chan-pak/nemenyi-s295-all-odd-prime-selective-excursion-sharpness.md) — 845928ebd6bb82ef177a40b9d7349f59f87f3548 |
 
-Current next index **5343 = S296**, completed **313/5432**.
+| 314 | 5343 | S296 | [Optimal noisy oriented deletion cards](../tournament-metagraph/nemenyi-s296-optimal-noisy-oriented-deletion-cards.md) — d91a0062eee8dfa4b5c17b4a64f1116930316854 |
+| 315 | 5344 | S297 | [Joint blue-origin clock divisor decoder](../tournament-metagraph/nemenyi-s297-joint-blue-origin-clock-divisor-decoder.md) — 80f998e176636d7b84e0170d89bd214c782e5b62 |
+
+Current next index **5345 = S298**, completed **315/5432**.

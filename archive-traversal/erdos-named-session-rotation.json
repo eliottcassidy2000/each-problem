@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2403,
-  "next_id": "codex:2026-06-26:S217",
+  "next_index": 2404,
+  "next_id": "codex:2026-06-26:S218",
   "completed": [
     {
       "index": 2283,
@@ -1586,6 +1586,19 @@
         "b22440d109af33248157f23340aac777dd3a43c0",
         "d27daa014c20069bf6892327804392f45df4a39c",
         "9e5f028a7db3c6c5eab3ca8102f9320251be0e81"
+      ]
+    },
+    {
+      "index": 2403,
+      "id": "codex:2026-06-26:S217",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L45881",
+      "output": "tournament-metagraph/erdos-named-02403-s217-reflection-fixed-path-fibers.md",
+      "commit": "b70e974b46079291a0c3d658b2a015acb31005e7",
+      "proof": "Reflection-fixed path presentations 2^[m(m−1)+epsilon m], genuine surjection onto every self-converse type by symmetric path; each fiber odd; exact labeled mean m!.",
+      "support": [
+        "4cc0ec31275bba91973b2983fa2e78074d2b75bc",
+        "3f7150677bebba8181110ddb21190d4ca6e0d6e4",
+        "200d3a2fd94c6cad8bd759ba773c054cd7aa31b3"
       ]
     }
   ],

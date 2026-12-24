@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2462,
-  "next_id": "codex:2026-06-27:S272",
+  "next_index": 2463,
+  "next_id": "codex:2026-06-27:S273",
   "completed": [
     {
       "index": 2283,
@@ -2353,6 +2353,19 @@
         "bd61926f8ef5e1f27def4178adffec0228853b10",
         "c02e5a99babcb83e85baa428622f992393518533",
         "1689ecce0803357e9520800c65cb73b9d6aba32c"
+      ]
+    },
+    {
+      "index": 2462,
+      "id": "codex:2026-06-27:S272",
+      "source": "b6c40f22ef0da2a700c5c97aa59b48030e77a007",
+      "output": "number-theory/erdos-named-02462-s272-resolvent-middle-layer-smith.md",
+      "commit": "68bd380fb295cb03bd899672b412ba96c26570a2",
+      "proof": "All odd n: alternating radical Möbius transform preserves field, integral power-basis Smith factors 1,1,M,...,M^(n−2), M=m+1; quintic index729 and disc26,572,050,000; 4680 exact triangular checks",
+      "support": [
+        "09ad3e127f663b47a62033a64963e8b6a86c732d",
+        "8dcab9d97a6db244be813832efc4295165b19518",
+        "f9ba40342991d097e1429161cb43141d47c37951"
       ]
     }
   ],

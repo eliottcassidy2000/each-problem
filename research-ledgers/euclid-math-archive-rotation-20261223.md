@@ -377,3 +377,10 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 151 · final-index3862 · Death-star July16 S23 · [dilated palette full weight hierarchy](https://github.com/eliottcassidy2000/each-problem/commit/036efa9c37de0b734126f3c2a2142d7b642acff6) · exact A_c/B_c enumerator and support nullity formula; Hamiltonian n-base d_r=r+min(ceil(r/(c−1)),n−1); every named physical read needed for one-erasure robustness. Rank split not Hamming split. Next S24.
 
 - Pass 152 · final-index3863 · Death-star July16 S24 · [all-order c3 parity diagonal wall](https://github.com/eliottcassidy2000/each-problem/commit/a72fbbfa6ac8d929e8cf162fff8b1dcd5740e720) · Boolean support duality d=m−s; polar rank n−1 odd n or n−2 even, parity levels exactly m−2 for n≥5; exact signed imbalance 2^(m−ceil(n/2)+1), 33,864 literal controls. Not general complexity or Chan–Pak proof. Next final-index3864 Death-star July16 S25.
+
+
+- Pass 153 · final-index3864 · Death-star July16 S25 · [linear chord AP extremum and stability](https://github.com/eliottcassidy2000/each-problem/commit/89f8b249ebd462e280de1b1cd3f6d696ccfc3aea) · exact endpoint-sum bound Q_n*, unique AP n≥5, at most2D bad five-windows, long AP run and ≤6D gap changes. Not a signed Bernoulli bound. Next S26.
+
+- Pass 154 · final-index3865 · Death-star July16 S26 · [primitive Bernoulli residue lift tariff](https://github.com/eliottcassidy2000/each-problem/commit/1aee4cd35dee80647dce9081507ff4523a3121c5) · exact multipliers 1,4/3,5/2,6 for minimum product of primitive mixed lifts every s≥3, 9,288 residue vectors through5 checked. Fixed-mask rank-one caps finite/attainable in isolated limit, multi-ray box caps not claimed. Next S27.
+
+- Pass 155 · final-index3866 · Death-star July16 S27 · [exact cyclic gap defect](https://github.com/eliottcassidy2000/each-problem/commit/a59080de00c90154083aa2ae56db53b50763e526) · deficit (1/2)Σ h_u h_v d(k−d), sharp noncontiguous gap price (k−1)(H−1)/2, all-page balanced contiguous optimum within whole-class odd circle, classical DDS credited. 43,614 exhaustive subset comparisons. Not unrestricted book crossing. Next final-index3867 Death-star July16 S28.

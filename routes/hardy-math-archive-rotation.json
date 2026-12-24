@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 25,
+  "next_index": 26,
   "completed": [
     {
       "index": 5227,
@@ -1275,6 +1275,12 @@
       "id": "opus:2026-03-05:S5",
       "commit": "95b84c30a5661760209ac1fe0b26f7951fd0c73e",
       "path": "tournaments/hardy-one-shortcut-activity-transfer.md"
+    },
+    {
+      "index": 25,
+      "id": "opus:2026-03-05:S5b",
+      "commit": "e76b43b028fb27de2707c39467cf87fc00e66938",
+      "path": "tournaments/hardy-weighted-q009-all-order-coefficient.md"
     }
   ],
   "initial_manifest": {

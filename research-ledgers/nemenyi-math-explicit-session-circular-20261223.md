@@ -466,4 +466,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 218 | 5247 | S223 | [Signed-repunit square-sum forest](../number-theory/s223-signed-repunit-square-sum-forest.md) — 8f3b324b56f43a089d41bc682755d16c9741a5e1 |
 
-Current next index **5248 = S224**, completed **218/5432**.
+| 219 | 5248 | S224 | [Fixed-height converse parity asymptotic](../tournament-metagraph/s224-fixed-height-converse-parity-asymptotic.md) — e1f3d592cbdaf33763c137857d58613e889505ec |
+
+| 220 | 5249 | kind-pasteur:2026-11-08:S17 | [Insertion slot Walsh variance](../tournament-spectrum/kps-s17-insertion-slot-walsh-variance.md) — 58370562044de966ce4f9ed835bf5f2ca8496860 |
+
+Current next index **5250 = opus:2026-11-08:S86**, completed **220/5432**.

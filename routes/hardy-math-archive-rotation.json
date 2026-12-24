@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 22,
+  "next_index": 23,
   "completed": [
     {
       "index": 5227,
@@ -1257,6 +1257,12 @@
       "id": "opus:2026-03-05:S4b",
       "commit": "2b4777ce7163cbaa9f0ad67a95d060d81db5ade4",
       "path": "tournaments/hardy-striker-tsscpp-barycentric-core-obstruction.md"
+    },
+    {
+      "index": 22,
+      "id": "opus:2026-03-05:S4c",
+      "commit": "de1210114a1540585c2be011c6d0f3db70111ac4",
+      "path": "tournaments/hardy-full-tiling-marked-endpoint-deletion-deck.md"
     }
   ],
   "initial_manifest": {

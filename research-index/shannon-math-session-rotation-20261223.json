@@ -895,10 +895,18 @@
       "output": "planar-interfaces/shannon-s190-all-port-prime-power-precision-budget.md",
       "commit": "070c07c43b351bdf833087c4b8e76086bd9aa3f6",
       "proof": "All-port Dyck-height Smith rank-depth law using Argunov; sharp adaptive virtual and named raw p-digit budgets; 1875 exact pivot checks."
+    },
+    {
+      "index": 5217,
+      "raw_index": 5222,
+      "id": "S191",
+      "output": "tournament-reconstruction/shannon-s191-hermite-martingale-forest-growth.md",
+      "commit": "483b07574a29e3ac79dde038521e5b9b76e64d3a",
+      "proof": "Exact size martingale/forecasts; all fixed even-forest layers joint Hermite process driven by B(t^3); almost sure upper envelope; 3584 literal path and transfer controls."
     }
   ],
-  "next_index": 5217,
-  "next_id": "S191",
+  "next_index": 5218,
+  "next_id": "kind-pasteur:2026-11-05:S12",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -927,6 +935,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5222,
+  "raw_next_index": 5223,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

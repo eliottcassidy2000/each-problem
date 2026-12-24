@@ -9,7 +9,7 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 ## Cursor
 
 - Start: **5858** (four_card_forced_loss_lift_20261208).
-- Completed: **235 / 7880** (base 6,145 plus 1,284 named commit records plus 451 recovered mathematical headings).
+- Completed: **236 / 7880** (base 6,145 plus 1,284 named commit records plus 451 recovered mathematical headings).
 - 5858: [Chan–Pak, unique terminal mixed-zero seam](../chan-pak/hadamard-archive-5858-four-card-positional-rigidity.md), commit [e3ab55f6](https://github.com/eliottcassidy2000/each-problem/commit/e3ab55f6c53835d70999240c3f69c69e795c50ba).
 - 5859: [Chan–Pak, positive run-coefficient two-slot obstruction](../chan-pak/hadamard-archive-5859-four-card-positive-run-obstruction.md), commit [ad43b18f](https://github.com/eliottcassidy2000/each-problem/commit/ad43b18facea29c664d99c781e4ffe47927ddfa6).
 - 5860: [Sharp unnamed deletion-deck distance](../chan-pak/hadamard-archive-5860-one-seam-unnamed-deletion-deck.md), commit [5ff45deb](https://github.com/eliottcassidy2000/each-problem/commit/5ff45debe216e6f2aad35822dac247592bdf97da).
@@ -247,7 +247,8 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 - 6090: [minimal coupled prefix clock and orbit census](https://github.com/eliottcassidy2000/each-problem/commit/eb3b290163eb13836983abec7b9dfb1d7c9dc124).
 - 6091: [heterogeneous cuts and critical-window stability](https://github.com/eliottcassidy2000/each-problem/commit/6d3ace570434dd11a1559adb26e7baf75f87e738).
 - 6092: [minimal universally safe matched-prefix repair](https://github.com/eliottcassidy2000/each-problem/commit/c25474383932d47c78ddd7cedf1b725224fbe7fd).
-- **Next 6093**, domino_exact_pinned_uniformity_prime_power_20261210; [tail manifest](hadamard-chronological-manifest-20261223/part-12.jsonl).
+- 6093: [exact complementary Haar defect](https://github.com/eliottcassidy2000/each-problem/commit/550efa36b1821606a77e0ca1d035284b75aba26b).
+- **Next 6094**, eight_symbol_triple_reader_generalized_weights_20261210; [tail manifest](hadamard-chronological-manifest-20261223/part-12.jsonl).
 
 The [Riemann explicit-session manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv) adds 1,284 previously unrepresented agent/date/session IDs, including suffix continuations. [Deduplicated supplement](hadamard-chronological-manifest-20261223/riemann-supplement.jsonl.gz.b64), commit add8ae96eacee967ccd7ed142af548e085465450. All supplement dates precede the Dec 8 random anchor, so the current sequence is unchanged. [Weil's recovered July archive](https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv) adds 452 further stable IDs after deduplication ([supplement](hadamard-chronological-manifest-20261223/weil-supplement.jsonl.gz.b64), commit f48d6d0d2d3a6c52de5e0bd190eec9707b2b1f66); exclude the one SYSTEM-only heading. All precede the random anchor. The merged mathematical chronology has 7,880 records; its anchor is now zero-based 7593, but keep original base indexes in the active Dec 8–23 leg. After completing base index 6144, wrap to the chronological merge of base indices 0–5857 and both supplements (excluding SYSTEM) (sort by date and stable ID); every record occurs once. The cycle finishes just before the original anchor, without redrawing or double-counting. Do not mark a source complete merely because a related note exists. A research result, decisive test, or exact obstruction must be recorded with source status.
 

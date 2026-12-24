@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **605/7425**. Next expanded **6541**, base 1839 ten_odd_isogeny_levels_20261201. Wrap at 7424→0 until 5936.
+Completed **610/7425**. Next expanded **6546**, base 1844 triple_15_112_113_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -663,3 +663,8 @@ Completed **605/7425**. Next expanded **6541**, base 1839 ten_odd_isogeny_levels
 | 6538 | 1836 | source_sink_fano_seven_divisors_20261201 | [Complete divisor-balance classification beyond one repeated prime](https://github.com/eliottcassidy2000/each-problem/commit/bf97eae8f35653f0fbf3ed132476be12283ee497) |
 | 6539 | 1837 | square32_fermat_redei_wieferich_20261201 | [All-length Rédei tail rank profile](https://github.com/eliottcassidy2000/each-problem/commit/19cfcaf8b72238d513366a6639fd895a8b777a35) |
 | 6540 | 1838 | symmetry_growth_fibers_20261201 | [Sharp lattice index for a single named parity constraint](https://github.com/eliottcassidy2000/each-problem/commit/d650e8bf739e12c5c44440dffa482dc38a3d8108) |
+| 6541 | 1839 | ten_odd_isogeny_levels_20261201 | [The CM Fricke-fixed kernel has a named Frobenius scalar](https://github.com/eliottcassidy2000/each-problem/commit/8aa915f60fe6a02e0eaab9fb8664c1f82addf4aa) |
+| 6542 | 1840 | thirty_three_cyclotomic_archive_20261201 | [Exact cross-quintic resultant and bad-prime collapse](https://github.com/eliottcassidy2000/each-problem/commit/5026c46232b9307c1e2e83e8a2156302d0f0848e) |
+| 6543 | 1841 | tournament_prime_factor_classification_20261201 | [Any prime quotient group can be lost while every cycle support stays fixed](https://github.com/eliottcassidy2000/each-problem/commit/0c36485f2bbf240c75c93251760173117f7c4471) |
+| 6544 | 1842 | tournament_torsion_equivariance_20261201 | [Closed presentation dihedral fibers with nontrivial automorphisms](https://github.com/eliottcassidy2000/each-problem/commit/4c7879b24db5aa0bbafde24de3094142a4501436) |
+| 6545 | 1843 | triangular_29_16_prime_transport24_20261201 | [A denominator-uniform large-parameter period bound](https://github.com/eliottcassidy2000/each-problem/commit/8c78020a0f476a2c1db10708f82f4ec6fe605be0) |

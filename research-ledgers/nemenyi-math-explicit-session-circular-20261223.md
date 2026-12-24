@@ -585,4 +585,7 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 
 Concurrent continuation (not a counted archive pass): [optimal degree-five integer occupancy moment bank](../lonely-runner/nemenyi-degree-five-optimal-bonferroni-bank.md) — 07df1a665e0cf7177822a2bd4f8a13b183d5ccb2.
 
-Current next index **5313 = S271**, completed **283/5432**.
+| 284 | 5313 | S271 | [Ordinary-versus-labelled Hamilton mean bias](../tournament-metagraph/nemenyi-s271-mean-hamilton-burnside-bias.md) — 23e5667b6ae9ba8271170b97b17e52b8dec577ab |
+| 285 | 5314 | S272 | [Exact torus flux TV and Wilson span decoder](../yang-mills/nemenyi-s272-torus-loop-joint-tv-decoder.md) — 4344ed72da1705517848a108b833663602c5c6f5 |
+
+Current next index **5315 = S273**, completed **285/5432**.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2492,
-  "next_id": "mac-mini:2026-06-27:S60",
+  "next_index": 2493,
+  "next_id": "mac-mini:2026-06-27:S61",
   "completed": [
     {
       "index": 2283,
@@ -2743,6 +2743,19 @@
         "302c43cc42ceb6adc74cd1fae6c0d948f661b9ca",
         "31f243787a607f837abc01365535e25d2239dc2b",
         "12e0c63c70044564bee09d9ee3044c0e92893f96"
+      ]
+    },
+    {
+      "index": 2492,
+      "id": "mac-mini:2026-06-27:S60",
+      "source": "5ba41a37a255d1fd3c530e068c018c8c8ace0294",
+      "output": "lonely-runner/erdos-named-02492-mac-mini-s60-reflection-anchor-spectral-seam.md",
+      "commit": "40bc786968a15e8ff37ef3a7d0fc9fdf879bae32",
+      "proof": "Seven-sector restored reflection 4+3 parity decomposition, one persistent negative pair, all n≥8 even Perron mode, exact anchor cofactor identity (440 exact checks)",
+      "support": [
+        "885d292d3a043819a91fbf92069bdea9bac95b6b",
+        "7f81219b3b92e94bca0baef1c2fe1b315ddce12b",
+        "247d972f7628e9739d82c9094232aaf6d8b8cd63"
       ]
     }
   ],

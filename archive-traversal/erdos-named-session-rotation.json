@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2368,
-  "next_id": "codex:2026-06-26:S183",
+  "next_index": 2369,
+  "next_id": "codex:2026-06-26:S184",
   "completed": [
     {
       "index": 2283,
@@ -1131,6 +1131,19 @@
         "e5085a7c695ebba556ea6f27831e24ade343529b",
         "bb54970775a22db5fbea13fbc90ce446bb253a68",
         "d69af07ca1edf5f3f0506baac0f857397bb98aff"
+      ]
+    },
+    {
+      "index": 2368,
+      "id": "codex:2026-06-26:S183",
+      "source": "47ba12f8d88cf889bbbcee7b9421b55528398b85",
+      "output": "lonely-runner/erdos-named-02368-s183-exact-binding-gap-nine-shell-closure.md",
+      "commit": "042cd5cd9dd6ce5e453b1b11df58f71e4bd61858",
+      "proof": "All 7–9 defective Farey pair shells excluded by actual interval mass branch and all-bad vertex interface; 226598 completion nodes at9; c>=78.",
+      "support": [
+        "f0ad6320e45fbfe172232cd70209e56cc3149f31",
+        "0f23ec38fc287ae6eeb4875431104540fab8566d",
+        "527d1d8a86ea072f0ee847bbcec7e16ad46c8735"
       ]
     }
   ],

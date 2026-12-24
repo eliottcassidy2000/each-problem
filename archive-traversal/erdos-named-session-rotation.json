@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2538,
-  "next_id": "mac-mini:2026-06-28:S79",
+  "next_index": 2539,
+  "next_id": "mac-mini:2026-06-28:S80",
   "completed": [
     {
       "index": 2283,
@@ -3358,6 +3358,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s78-topology-to-marked-rational-intervals.md",
           "commit": "a8cb69951620eb3cb93eafcf73f17df549fc110e",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2538,
+      "id": "mac-mini:2026-06-28:S79",
+      "source": "f0277379d0ae6345454c6476e5eb35710e28ee01",
+      "output": "lonely-runner/erdos-named-02538-macmini-s79-dihedral-relative-index.md",
+      "commit": "82c5a6a4b6eeaf47aa350e623e03746e5e8b6995",
+      "proof": "Exact integral dihedral permutation module, relative H1 sign twist and reflection classes; 55080 comparisons.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-s79-dihedral-relative-index.md",
+          "commit": "b7c1ccc6e5dccacdba980f5de9b0a60e95181a78",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s79-three-pairs-not-degree.md",
+          "commit": "d39af1230d3106115bfc6c5366c8fec901cad99b",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s79-reflection-index-to-physical-orbits.md",
+          "commit": "34c855e4ed4465353a6f6bff4e7d33a1663299bc",
           "verified": true
         }
       ]

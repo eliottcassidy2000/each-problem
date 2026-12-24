@@ -1991,10 +1991,18 @@
       "output": "chan-pak/shannon-s292-modular-fiber-port-distance.md",
       "commit": "0c9bf3da2e0082e279be04d5c5f824a1c61d474b",
       "proof": "Exact local/global port-block distances from modular atoms; random success factorization and designed coding budget; 16,928 checks."
+    },
+    {
+      "index": 5354,
+      "raw_index": 5359,
+      "id": "S293",
+      "output": "arithmetic-tensor-geometry/shannon-s293-positive-cyclotomic-fiber-markov-basis.md",
+      "commit": "043cce86d47c2893973ea963f0bd0d728c3827fc",
+      "proof": "Exact positive 2p clock fibre count, connectivity, sharp move degree and cardinality; 9066 array checks."
     }
   ],
-  "next_index": 5354,
-  "next_id": "S293",
+  "next_index": 5355,
+  "next_id": "S294",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2023,6 +2031,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5359,
+  "raw_next_index": 5360,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

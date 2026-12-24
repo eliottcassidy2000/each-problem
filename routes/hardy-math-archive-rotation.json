@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5388,
+  "next_index": 5389,
   "completed": [
     {
       "index": 5227,
@@ -975,6 +975,12 @@
       "id": "S329",
       "commit": "6c8a11bcaf9c69ebc73c1c9ba4316d808c11905c",
       "path": "chan-pak/hardy-archive-S329-neutral-padding-collision-law.md"
+    },
+    {
+      "index": 5388,
+      "id": "S330",
+      "commit": "843f54918a0fa0fb4b41cce19ef61d0777fa0bc6",
+      "path": "square-sum/hardy-archive-S330-repeated-square-birth-asymptotic.md"
     }
   ],
   "initial_manifest": {

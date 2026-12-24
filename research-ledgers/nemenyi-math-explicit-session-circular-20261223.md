@@ -741,4 +741,7 @@ Rebuilt the 5,432-record canonical merger from the exact pinned Riemann, Weil, E
 
 Concurrent additional result (not archive credit): [Mixed-apex quadratic named endpoint-load difference](../tournament-metagraph/nemenyi-mixed-apex-quadratic-port-avoidance-load.md) — 66b14e320ff906f5356bee1b56f5e5248dd5b4f8.
 
-Current next missing index **5161 = dated-orbit_spectrum_session_20261103**, completed **355/5432**, with 16 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 356 | 5161 | dated-orbit_spectrum_session_20261103 | [Two-scale identity-only head budget](../a000568/nemenyi-orbit-spectrum-sharp-identity-head-budget.md) — d2d12050670567b787ff1bd9fc7918d917b7986e |
+| 357 | 5194 | kind-pasteur:2026-11-04:S9 | [Coarse multiport arc recovery](../tournament-metagraph/nemenyi-kps-s9-coarse-multiport-arc-recovery.md) — b42b993419f31cfbc8514ab0e4640c7bd007d12c |
+
+Current next missing index **5195 = kind-pasteur:2026-11-04:S10**, completed **357/5432**, with 14 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

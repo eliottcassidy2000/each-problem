@@ -1511,10 +1511,18 @@
       "output": "tournament-symmetry/shannon-s244-degenerate-orbit-forests-and-sharp-automorphism-size.md",
       "commit": "eeb773d75ce678880594508b4a3e41ff72df449f",
       "proof": "Full automorphism groups D1=C3^a independent triangle modules, D2=C3^c×C5^b contact forest; every forest realizable and exact arbitrary/strong group-order maxima."
+    },
+    {
+      "index": 5294,
+      "raw_index": 5299,
+      "id": "S245",
+      "output": "chan-pak/shannon-s245-mixed-cell-language-marked-decoder-and-entropy.md",
+      "commit": "d1a905aebc66ea9cc9d0ecd685f2adddefee07c9",
+      "proof": "Full mixed h13/h37 four-letter chain grows like Q, rooted-state decoder by separated A/Q type intervals and superincreasing cut coefficients; exact marked entropy s=.23481897, scalar O(X^s)."
     }
   ],
-  "next_index": 5294,
-  "next_id": "S245",
+  "next_index": 5295,
+  "next_id": "S246",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1543,6 +1551,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5299,
+  "raw_next_index": 5300,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

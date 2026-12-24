@@ -766,11 +766,15 @@
     {
       "id": "S302",
       "commit": "69f0d266f86be15b8e1a297b4ead1c434b070022"
+    },
+    {
+      "id": "S303",
+      "commit": "5071e860723fff7f0eecc8b170a795e242e5adc3"
     }
   ],
-  "next_id": "S303",
-  "next_index": 5362,
-  "coverage_note": "184/5413 consecutive unique historical sessions verified, source read-only; S302 scale-eight interface all-order spectrum and strong ×13/×15 literal upgrades. Next S303.",
+  "next_id": "S304",
+  "next_index": 5363,
+  "coverage_note": "185/5413 consecutive unique historical sessions verified, source read-only; S303 physical eligible-run automorphism rigidity, invariant Hamilton frame mass and exact Fibonacci median fiber. Next S304.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -793,5 +797,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session303_ternary_normal_form_20261113"
+  "next_source": "05-knowledge/results/session304_collatz_peeling_20261113"
 }

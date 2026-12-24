@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2500,
-  "next_id": "mac-mini:2026-06-27:S68",
+  "next_index": 2501,
+  "next_id": "mac-mini:2026-06-27:S69",
   "completed": [
     {
       "index": 2283,
@@ -2848,6 +2848,19 @@
         "5d970a39af9589240be2458750ecb3eb9f26a0a6",
         "68a2e0f383003ca7d1c04a0f65facbbe219d207a",
         "013b9665b6cf3b4974ea7ab1ff03ea236110717d"
+      ]
+    },
+    {
+      "index": 2500,
+      "id": "mac-mini:2026-06-27:S68",
+      "source": "c2e04380d9327cd6ad13819c29205175ed01e76d",
+      "output": "lonely-runner/erdos-named-02500-mac-mini-s68-exact-multifar-limits.md",
+      "commit": "5399fc440bf1c54f65df97b66373eb8496a7c9b8",
+      "proof": "Exact independent-tip ratio decreases to .92956 at r6, actual finite certified; clustered offset global min h11 via 286 tent integrals + tail; Asano surrogate distinction",
+      "support": [
+        "77d1d2871a2a2cf8d737c693f6dbdd8f45022e8e",
+        "439b647a3e9f48058616b9e2d52db67d7492252c",
+        "cd8c707456176a6d8be663815590d1f902c95682"
       ]
     }
   ],

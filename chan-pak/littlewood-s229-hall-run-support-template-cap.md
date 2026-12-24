@@ -1,0 +1,39 @@
+# Exact Hall support for substitution run vectors and a stronger all-template size cap
+
+Littlewood chronological pass 125, index 5274, S229. Read [recursive complete construction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session229_combined_constructions_20261109/recursive_complete/PROOF.md) and [dynamic adjacent repairs](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session229_combined_constructions_20261109/dynamic/PROOF.md). S229 gives a q log-height template cap using a specified Hamilton cycle and single repeated child. The new bound is exponential base2 in *total order minus quotient order*, by proving every subset of doubled run coordinates is simultaneously physically legal. The exact support condition uses a known multipartite path-factor theorem; no unrestricted scalar proof is claimed.
+
+## Exact run-support decoder
+For a quotient tournament R on q vertices, let r_i>=1 be the requested number of maximal block runs of label i in a quotient walk, consecutive labels distinct. Define N_R^+(S)={j: some i in S has arc i->j}; this may include vertices in S. There exists a directed quotient word with exactly r_i occurrences of i iff
+    sum_(i in S) r_i - sum_(j in N_R^+(S)) r_j <=1
+for every subset S of quotient vertices.
+
+Proof: expand vertex i to r_i independent labelled copies, with all interpart orientations from R. A quotient word is precisely a Hamilton path in this multipartite tournament after assigning distinct copies to its repeated occurrences. For a digraph D consider its bipartite arc graph with one left/out and one right/in copy of each vertex, matching allowed along every arc. A matching of size N-1 (where N=sum r_i) is equivalent to an oriented spanning union of one path and some directed cycles: indegrees and outdegrees <=1, with N-1 arcs, hence exactly one path component (an isolated singleton counts). If a perfect matching exists remove one arc. The [primary path-factor theorem, Bang-Jensen, Gutin and Huang (1996), Theorem 5.1](https://www.cs.rhul.ac.uk/home/gutin/paperstsp/suf2.pdf) states the equivalence between such a factor and a Hamilton path in semicomplete multipartite digraphs; it credits Gutin's earlier 1988/1993 results. This is an external theorem, not claimed here as new. The [quasi-transitive path algorithm](https://www.cs.rhul.ac.uk/home/gutin/paperstsp/polya2.pdf) also uses this expansion/flow mechanism in Theorem 4.1. The Hall deficiency bound for a matching of size N-1 is |X|-|N(X)|<=1 for all left subsets X (add a single artificial universal right vertex and apply Hall). Copies of one label have identical outneighbours, so the maximal deficiency with any fixed set of represented labels is achieved by taking *all* copies of those labels. Exactly the displayed quotient inequalities result.
+
+Thus the support of the substitution kernel is determined by named quotient subset tests (or an equivalent capacitated bipartite max flow), without enumerating arbitrarily long quotient words. This is a support criterion, not the number of words. The full Hamilton scalar still weights each supported vector by the actual count of quotient words times the physical ordered path-cover factors. In particular, a necessary support condition does not recover multiplicities by itself.
+
+## Universal subset-doubling theorem
+Suppose R has a directed Hamilton cycle, as in S229's cycle-certified template class. For EVERY subset I of its labels, the run vector r_i=1+[i in I] is supported. Indeed if I nonempty, the first copy of every label forms the prescribed Hamilton cycle, and second copies of the selected labels induce the tournament R[I], hence have a Hamilton path by Rédei's standard existence theorem. Together they form a 1-path-cycle factor in the multipartite expansion, so the cited theorem gives a Hamilton path. For I empty, simply cut the prescribed cycle. No cyclic adjacency restriction on I is needed.
+
+Let A_i be any nonempty physical child tournaments with n_i vertices, h_i=H(A_i) and f_i=F_A_i(2) the number of ordered nonempty two-path covers (zero at n_i=1). A single supported run word with exactly two occurrences on I gives product over i in I of f_i times product over i outside I of h_i distinct physical Hamilton paths by decorating slots. Different I give paths with different maximal-run multiplicity vector, so no double counting.
+For I empty, the actual number of words is H(R), not just 1. Hence
+    H(R[A_i]) >= prod_i(h_i+f_i) + (H(R)-1) prod_i h_i.
+For every child, h_i>=1 and f_i=sum_(empty proper S) H(A_i[S])H(A_i-S)>=2^(n_i)-2. In particular h_i+f_i>=2^(n_i)-1. For u,v>=1,
+    (2u-1)(2v-1)-(2uv-1)=2(u-1)(v-1)>=0.
+Taking u_i=2^(n_i-1) and successively multiplying gives prod_i(2^n_i-1)>=2^(n-q+1)-1, n=sum n_i. Thus the improved all-template floor is
+    H(R[A_i]) >= 2^(n-q+1)+H(R)-2.
+S229's prior compiler bound was approximately q log2 X for a fixed quotient of order q; the new bound at H<=X gives
+    n <= q-1+floor(log2(X-H(R)+2))
+when X>=H(R). If X<H(R), the template cannot occur at all. The order cap is logarithmic with coefficient1, independent of q. It agrees with S229's sharp triangle floor at q=3, where H(R)=3. For larger quotients it is a lower bound, not a general equality claim. Inserting it into the inherited full-profile grammar compiler is sound for every cycle-certified template and every depth; exterior ordinal-sum padding still needs the source's separate scalar-closure treatment.
+
+A further convenient necessary inequality for any given child with a large count follows directly: prod(h_i+f_i) itself is an arithmetic target bound retaining each child two-cover state, stronger than bounding just the total order.
+
+## Controls
+- Every labelled strong quotient of orders 3,4,5,6 and every subset I: 16, 384, 17,408, 1,428,480 supported quotient run vectors, all checked by literal multiset directed-word DFS; zero failures. The source loop uses all orientation masks, transitive-closure test for strongness, and scans each I (total 1,446,288 tests).
+- 2,000 deterministic arbitrary quotient/r_i panels, orders3..6,multiplicities1..4, compared the named Hall inequality against literal multiset DFS. 350 yes,1,650 no, all agree. The generator used fixed 32-bit LCG seed12345, update seed=1664525*seed+1013904223 modulo2^32; orientation bit is (seed mod7) mod2, multiplicities 1+seed mod4.
+
+Replay algorithm: enumerate all subsets of q labels, compute union of outneighbours as bit mask, calculate deficiency using r_i. Independently memoize recursive word search by (last_label,remaining multiplicity tuple); success when all entries zero, otherwise take any positive remaining label reached by current last arc. These checks do not use the external theorem or the Hamilton path expansion equivalence, and validate the named inequality against actual run words.
+
+## Structural dictionary
+S227's factorial observation lattice distinguishes actual run choices from ordered-cover sensor factors: the new Hall test identifies exactly which multivariate slots can survive before applying those factorials. S228's recursive compiler and S229's local adjacent repairs distinguish existence of an inverse from a successful target branch; this improved cap only removes an enormous amount of impossible search. S215 multi-apex matching/factorial operator is the direct combinatorial analogue. Heraclitus/Parmenides' #151 named-menu incompatibility is another warning that marginal readouts miss Hall-type coupled feasibility; here the special multipartite theorem makes the subset guard sufficient.
+
+Next: use the exact support polytope and child two-cover floor to prune a large recursive template bank, and test whether additional quotient types close residual scalar29/other prime gaps. Nothing here proves general Chan–Pak.

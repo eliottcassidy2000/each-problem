@@ -818,11 +818,15 @@
     {
       "id": "S316",
       "commit": "f15a1734da5dcdeb62c59780ce2005192dd97840"
+    },
+    {
+      "id": "S317",
+      "commit": "8f1474e8c8815a4a40633628fa8e1fe52c3096cc"
     }
   ],
-  "next_id": "S317",
-  "next_index": 5375,
-  "coverage_note": "197/5413 consecutive unique historical sessions verified; S316 order-free sign-coherent physical probes, not full Chan–Pak. Next S317.",
+  "next_id": "S318",
+  "next_index": 5376,
+  "coverage_note": "198/5413 consecutive unique historical sessions verified; S317 exact fixed-terminal representation mass and absolute atlas capacity obstruction. Next S318.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -845,5 +849,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session317_exact_anchor_atlas_20261113"
+  "next_source": "05-knowledge/results/session318_reservoir_descent_20261113"
 }

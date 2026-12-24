@@ -1287,10 +1287,18 @@
       "output": "chan-pak/shannon-s226-sharp-crt-phase-cone.md",
       "commit": "fa25bfa29fc77eba993e7c4f561af03e5ab02617",
       "proof": "Exact phase-weight cone for all-modulus monotonicity, threshold 0.19612–0.19613 and height MTP2"
+    },
+    {
+      "index": 5266,
+      "raw_index": 5271,
+      "id": "S227",
+      "output": "chan-pak/shannon-s227-three-block-scalar-inverse-and-pressure.md",
+      "commit": "aafbb2e007ebb923a08c245a6a6972b9ccc3f0f7",
+      "proof": "Three-block scalar inverse, sharp cubic logarithmic spectrum and power-law hidden graph multiplicity"
     }
   ],
-  "next_index": 5266,
-  "next_id": "S227",
+  "next_index": 5267,
+  "next_id": "S228",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1319,6 +1327,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5271,
+  "raw_next_index": 5272,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

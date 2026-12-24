@@ -1,15 +1,15 @@
 # Five-site correction reads six of the twelve tournament types
 
-Extends the [five-site lift coefficient](https://github.com/eliottcassidy2000/each-problem/commit/d0805dd044e54e71a1334292dc6168d4a971d1c1). Represent a five-vertex tournament by a 10-bit mask in lexicographic pair order, least significant bit first; 1 points from smaller to larger. Take the minimum mask over all labelings. For unordered triples of distinct directed triangles using all five vertices, let u count those with empty triple intersection and v count those with a common vertex (at most one common vertex). Weight is 6u+12v in the ordered disjoint-lift polynomial.
+Extends the [five-site lift coefficient](https://github.com/eliottcassidy2000/each-problem/commit/d0805dd044e54e71a1334292dc6168d4a971d1c1). Represent a five-vertex tournament by a 10-bit mask in lexicographic pair order, least significant bit first; 1 points from smaller to larger. Take the minimum mask over all labelings. For unordered triples of distinct directed triangles using all five vertices, let u count those with empty triple intersection and v count those with exactly one common vertex, and w those with a common edge. Weight is 6u+12v+24w in the ordered disjoint-lift polynomial.
 
-| Mask | u | v | weight | Order-13 deck difference |
-|---:|---:|---:|---:|---:|
-|8|0|1|12|-26|
-|10|0|1|12|78|
-|12|0|4|48|13|
-|40|3|1|30|39|
-|41|2|2|36|-117|
-|76|5|5|90|26|
+| Mask | u | v | w | weight | Order-13 deck difference |
+|---:|---:|---:|---:|---:|---:|
+|8|0|0|1|24|-26|
+|10|0|1|0|12|78|
+|12|0|4|0|48|13|
+|40|3|0|1|42|39|
+|41|2|2|0|36|-117|
+|76|5|5|0|90|26|
 
 The other canonical masks 0,2,4,5,9,11 contribute zero. Weighted sum at 13 is 702. At 33 **all twelve induced five-vertex counts match**, not just their weighted sum. Thus no statistic that factors solely through the unlabeled five-vertex deck can see the sixth-power discrepancy of this pair. This does not assert their six-vertex decks were compared here.
 

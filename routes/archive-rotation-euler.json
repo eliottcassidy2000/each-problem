@@ -2047,9 +2047,13 @@
     {
       "session": "kind-pasteur:2026-03-12:S56b",
       "path": "tournament-tiling/archive-mar12-kind-pasteur-s56b-prime-spectrum-reconstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-12:S56c",
+      "path": "tournament-tiling/archive-mar12-kind-pasteur-s56c-trace-phase-break.md"
     }
   ],
-  "next": "7409de8dc4b66858827f709b2e33d06acdef81d0",
+  "next": "11f2dd247d88f6cf32811868cdae25e16e9c97ff",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2070,7 +2074,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-12:S56c",
+  "next_session_id": "kind-pasteur:2026-03-12:S57",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

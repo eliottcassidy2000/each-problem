@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 65,
+  "next_index": 66,
   "completed": [
     {
       "index": 5227,
@@ -1515,6 +1515,12 @@
       "id": "opus:2026-03-06:S6",
       "commit": "16e0a7369d503bd61da42e7dd9bae61440c9cb68",
       "path": "tournaments/hardy-transfer-row-boundary-formula-squarefree-reversal.md"
+    },
+    {
+      "index": 65,
+      "id": "opus:2026-03-06:S7",
+      "commit": "c538b0eb3a73523c4680c56e09edbb4c4a08f7a3",
+      "path": "tournaments/hardy-unrestricted-self-flip-score-symmetry-criterion.md"
     }
   ],
   "initial_manifest": {

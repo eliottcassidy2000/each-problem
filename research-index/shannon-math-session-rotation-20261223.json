@@ -1351,10 +1351,18 @@
       "output": "chan-pak/shannon-opus-s89-coeven-forest-excess-frontier.md",
       "commit": "a1f253f584083f9b9c62f63bfd589176da026574",
       "proof": "Co-even tree parity criterion, exact forest excess top two and linear no-universal deficit band"
+    },
+    {
+      "index": 5274,
+      "raw_index": 5279,
+      "id": "S229",
+      "output": "chan-pak/shannon-s229-short-box-crt-window-and-three-unit-classification.md",
+      "commit": "eef956a2d619d07e00d8631151f83e464fcd4f36",
+      "proof": "Exact short-box longest CRT interval, three-unit classification and sharp long-box boundaries"
     }
   ],
-  "next_index": 5274,
-  "next_id": "S229",
+  "next_index": 5275,
+  "next_id": "S230",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1383,6 +1391,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5279,
+  "raw_next_index": 5280,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

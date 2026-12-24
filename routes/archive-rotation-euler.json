@@ -2751,9 +2751,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116b",
       "path": "collatz/archive-20260315-cayley-pythagorean-square-class.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116b2",
+      "path": "collatz/archive-20260315-pronic-cayley-divisor-board.md"
     }
   ],
-  "next": "b35159640a26e0f4f51289ec195f1ade2d215a94",
+  "next": "77a0cbc43012988240f30730d19a493ea0bcc8a9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2774,7 +2778,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116b2",
+  "next_session_id": "kind-pasteur:2026-03-15:S116c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

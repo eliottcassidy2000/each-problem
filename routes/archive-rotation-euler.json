@@ -2699,9 +2699,13 @@
     {
       "session": "opus:2026-03-14:S81",
       "path": "moore-graphs/archive-20260314-mixed-catalan-petersen-obstruction.md"
+    },
+    {
+      "session": "opus:2026-03-14:S82",
+      "path": "moore-graphs/archive-20260314-cubic-line-neighborhood-matching.md"
     }
   ],
-  "next": "ce6b03f3b80e1e2b7eb156059ca17f6231fd2e8f",
+  "next": "7a4dbdf73a956d4976f3e0d9f293180e72f9fa0a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2722,7 +2726,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S82",
+  "next_session_id": "opus:2026-03-14:S83",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

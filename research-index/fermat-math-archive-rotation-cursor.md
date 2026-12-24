@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **188/7425**. Next expanded **6124**, base 1422 moore57_gewirtz_exact_cover_20261124. Wrap at 7424→0 until 5936.
+Completed **189/7425**. Next expanded **6125**, base 1423 moore57_graph_spine_tiles_20261124. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -214,3 +214,4 @@ Completed **188/7425**. Next expanded **6124**, base 1422 moore57_gewirtz_exact_
 | 6121 | 1419 | lemoine_collatz_pythagorean_7915_20261124 | [Complete Pell classification of Berggren Collatz edges](https://github.com/eliottcassidy2000/each-problem/commit/116d6d76b1b9be60eedaf2790c32875616abcce5) |
 | 6122 | 1420 | lemoine_weighted_diagonal_20261124 | [Uniform prime-chain moments](https://github.com/eliottcassidy2000/each-problem/commit/076a4bbc67d64e0af0027f891da10fdfc6682a80) |
 | 6123 | 1421 | moore57_compact_blue_routes_20261124 | [Branch-structured Moore blue compression](https://github.com/eliottcassidy2000/each-problem/commit/4ffe7294f8667918a88f71b631ae11545f0e4405) |
+| 6124 | 1422 | moore57_gewirtz_exact_cover_20261124 | [Moore involution Latin boundary](https://github.com/eliottcassidy2000/each-problem/commit/f5409357c984a740d89f203a24244085b13b5e42) |

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **16/5413**. Next **818**, raw819, kind-pasteur:2026-03-22:S20ba, source 41b8068f0680795be7771abd37aeed6de16f6ca5.
+Completed **17/5413**. Next **819**, raw820, kind-pasteur:2026-03-22:S20bb, source fe2b9b250bb45008c7d9d2570e4f202f08493d8d.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -22,3 +22,4 @@ Completed **16/5413**. Next **818**, raw819, kind-pasteur:2026-03-22:S20ba, sour
 |14|815|[S20az](https://github.com/eliottcassidy2000/math/commit/d785ce0091aa02b65af92bb20d03eb726852492d)|[Physical decoder Pareto conflict and ordinal amplification](https://github.com/eliottcassidy2000/each-problem/commit/4be0a12e098ffff84555991e72cfa1f23a0baeea)|
 |15|816|[S20az-final](https://github.com/eliottcassidy2000/math/commit/4771aa3b3e226bd1428ed129e8570d6c44db4bc2)|[Counterexample to universal Wallis law; exact named matching plateau correlation](https://github.com/eliottcassidy2000/each-problem/commit/6cec630745fad1c848783bc3bb6ce7a583fc181e)|
 |16|817|[S20b](https://github.com/eliottcassidy2000/math/commit/ba208291aa21d04d9cf490d9ea4d5354b9b63506)|[Exact asymmetric run ladder and equal-cap XOR quotient](https://github.com/eliottcassidy2000/each-problem/commit/9cf46d55f0785fa50f88c42c45aa80c5db69b1f0)|
+|17|818|[S20ba](https://github.com/eliottcassidy2000/math/commit/41b8068f0680795be7771abd37aeed6de16f6ca5)|[Exact score-parity moment threshold; corrected dihedral monodromy](https://github.com/eliottcassidy2000/each-problem/commit/0a026dcff16a9c249b10d6d905f5d60cc6208be5)|

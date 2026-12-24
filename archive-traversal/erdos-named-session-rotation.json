@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2531,
-  "next_id": "mac-mini:2026-06-28:S75c",
+  "next_index": 2532,
+  "next_id": "mac-mini:2026-06-28:S75d",
   "completed": [
     {
       "index": 2283,
@@ -3254,6 +3254,19 @@
         "3b81215d954e7c1df2c2aef08f24f5ff1242a602",
         "e3fd56d09e54eb1c5be91f02b57243d342ea2fa6",
         "25356476cd7c02ad27884daeb12aba40d554d9a1"
+      ]
+    },
+    {
+      "index": 2531,
+      "id": "mac-mini:2026-06-28:S75c",
+      "source": "de5cd9b675422adad039882ad451c4b602dcefa0",
+      "output": "lonely-runner/erdos-named-02531-macmini-s75c-weighted-comb-contraction.md",
+      "commit": "6ccd6ab4a8f8f12dd68e03758b9bdb603eb60b3d",
+      "proof": "Sharp pair fold threshold, order-independent weighted gcd/max contraction and normalized intersection monotonicity; 4080 rational checks",
+      "support": [
+        "5d60048fe42606f36787016e12b73db241e7bce2",
+        "2bc27d185821656ff30aaf84b4f4eaf18f4301ff",
+        "4667fe49a7d36d514a360c82905e953dfe645152"
       ]
     }
   ],

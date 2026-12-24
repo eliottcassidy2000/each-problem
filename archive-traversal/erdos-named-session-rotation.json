@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2515,
-  "next_id": "kind-pasteur:2026-06-28:s31ap",
+  "next_index": 2516,
+  "next_id": "kind-pasteur:2026-06-28:s31aq",
   "completed": [
     {
       "index": 2283,
@@ -3046,6 +3046,19 @@
         "2b71154769273ed7448a765dadfa5721da41ab09",
         "f32bc92902e972b1c978131a66f8ff0957f04f0b",
         "c181118835aee0e5046616401fc1a9741b0da8a3"
+      ]
+    },
+    {
+      "index": 2515,
+      "id": "kind-pasteur:2026-06-28:s31ap",
+      "source": "26552329ecdb65b83b9be948a3f7bdf26d4ac951",
+      "output": "lonely-runner/erdos-named-02515-kps-s31ap-literature-and-gate-budget-audit.md",
+      "commit": "b3c240d2d45de73f8c876222b281a89e79d6fcf4",
+      "proof": "Primary sources verify archived 13-runner base and September v2 preprint claims through 15; arithmetic-only exact rational log budget trims 61→56 using forced lcm, 71→70; tolerates four and one arbitrary omissions",
+      "support": [
+        "6032750b83eb876e9f86ef8b8ddb10a843c07bcf",
+        "8a922e41ccf75edf31d6a68c8a3f5c3cdfb52725",
+        "a64bda32a9b819dca94f52c490d0a9ab33ba82e5"
       ]
     }
   ],

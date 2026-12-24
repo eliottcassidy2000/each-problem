@@ -1,0 +1,5 @@
+# S73c: the two-factor congruence does not reduce to one at a composite numerator
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/8417cc32d712d457f9ab345d7780d0c20791e7c3). The correct test for k/N=1/b+1/c is that there is a positive divisor d of N² such that **both** d and N²/d are −N modulo k. Factor (kb−N)(kc−N)=N²; both factors are positive because each unit fraction is less than k/N, and the converse builds b and c from the congruences. The second test is automatic when gcd(k,N)=1, but the proposed general criterion with only one check fails at k=6,N=2: d=4 is −2 mod 6, while its complement 1 is not, and 3 cannot be a sum of two positive unit fractions.
+
+One can always reduce k/N to coprime numerator and denominator before applying the one-divisor rule. For primes k,p, p=k works (the reduced quotient is 1). For p≠k the divisors 1,p,p² show that an odd prime k allows exactly p≡−1 mod k. These are identities for the remaining two fractions, not a proof that the Erdős–Straus three-fraction search always finds a first denominator.

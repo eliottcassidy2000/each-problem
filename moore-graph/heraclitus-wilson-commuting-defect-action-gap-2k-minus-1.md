@@ -37,3 +37,21 @@ For the *no-search* threshold, Fermat's argument provides Q_e maximizing <P_e,Q_
 Useful stronger intermediate inequality: m₂≥sk−s²/2 from the first estimate. Group t classes require actual support rows with t nonzero entries. This gives a possible further sparse defect enumeration at s near 2k and a clear target for extending the gap. We do not claim the bound sharp or a disproof.
 
 Archive links: [componentwise harmonic repair quotient](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-3990-componentwise-harmonic-obstruction-and-repair-quotient.md), [primitive Hopf Lie lift](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/primitive_hopf_lie_bijection_20261020/PRIMITIVE_HOPF_LIE_BIJECTION.md), and [our sharp three-missing-star winding observer](https://github.com/eliottcassidy2000/each-problem/commit/fc7c90ae4c3a7620d3c658bd03eed6b035aef3c6) retain actual named link supports. Hadamard's physical forest-contraction code and Fermat's one-error tariff motivate using only literal opposite defect rows, not treating the Wilson action as independent bits. This is an exact stricter numerical gate toward degree57, not a completed chart.
+
+## Further refinement: physical low-row locks and k57 gap142, no-search W<71
+
+Let δ=E−s, call B rows of norm²=2 low, all other nonzero rows high. High rows have norm²≥4 (integer sum-zero), so H≤δ. The sum of their support degrees is ≤2H+2δ. Let T be the union of supports of low rows. A low vertex not in T has both its B-neighbors high. There are at most H+δ such low vertices by counting their two incident B-edges against the high support degrees. Hence |T|≥s−2H−δ≥s−3δ.
+
+For any u∈T, some low row has two entries +1 and −1 at u,v. For every external vertex w the relation B A= A B and B column w=0 imply A_uw=A_vw. Hence u's outside neighbors are also v's; at most 1+B_uv≤1+m, where m is the largest positive defect entry. The symmetry of B and balancing each row around an entry m shows the two rows containing it have norm²≥m²+m each, so δ≥m²+m−2. Thus each u∈T has internal degree r_u≥k−1−m. Counting common-neighbor pairs in S gives the exact necessary inequality
+
+    max(0,s−3δ)·max(0,k−1−m)·max(0,k−2−m) ≤ s(s−1).
+
+We can also improve the opposite-row-pair budget. For each row-sign class G of size t_G≥3, every row in its common support acquires at least t_G distinct nonzero positions. At any support row v, sum (t_G−2) over high-size classes touching it is at most deg_B(v)−2 (if nonempty). Each class has support at least two vertices. Thus Σ_G (t_G−2)_+≤δ. With t_G≤δ+2, we get m₂≤s/2+δ(δ+2)/4. Combined with the earlier edge count,
+
+    4sk≤2s²+2s+δ(δ+2).
+
+For k57, enumerate even E from 114, s=k+1…E (s≥k+1 follows from sk−2e(S)≤2 total common-neighbor counts), δ=E−s, and m maximal allowed by m²+m≤δ+2. The following exact necessary-condition screen excludes every E<142; E142 first survives at (s,δ,m bound)=(107,35,5). It is only a necessary inventory, not a chart.
+```js
+const k=57;for(let E=114;E<=146;E+=2){let feas=[];for(let s=k+1;s<=E;s++){let d=E-s,m=0;while((m+1)*(m+2)<=d+2)m++;let t=Math.max(0,s-3*d),u=Math.max(0,k-1-m);if(E+s+2<4*k)continue;if(4*s*k>2*s*s+2*s+d*(d+2))continue;if(t*u*Math.max(0,u-1)>s*(s-1))continue;feas.push({s,d,m,t,u})}if(feas.length)console.log(E,feas)}
+```
+This raises the conditional-expectation exact-completion certificate to W<142. Further, W<71 implies P(X exact)>1/2. For each link e, conditioned on all other links, at most one choice yields zero (the source's one-link difference formula). Hence P(X exact)≤max probability of one permutation on link e. Every link therefore has an actual majority permutation; this must be the unique maximum assignment Q_e. From q≤W/112<71/112, P(X=Q)≥1−q>41/112, so E(Q)<71·112/41<194. But any tuple one changed link from a true zero has integral action at least 4(2k−3)=444. If Q is bad, any zero draw must differ from Q in at least two links; probability≤q²/2<0.202 contradicting >1/2. Therefore Q is itself a zero. Thus **W<71** for k57 gives literal majority exact, no search or tie breaking. The proof uses Fermat's one-link tariff only after the global action bound, not as a substitute for it.

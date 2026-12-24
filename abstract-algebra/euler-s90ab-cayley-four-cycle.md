@@ -1,0 +1,5 @@
+# S90ab: distinguish the Cayley map from its reciprocal
+
+The [unit-circle archive](https://github.com/eliottcassidy2000/math/commit/0772e821642acd0aa1d878ec293c8ca7a6d64293) uses Q(z)=(1+z)/(1−z). With that convention Q(e^{iθ})=**+i cot(θ/2)**, not its negative: factor out e^{iθ/2} in numerator and denominator. The point −1 is a zero, not a pole, and the point +1 is the pole. On the Riemann sphere Q²(z)=−1/z and Q⁴(z)=z. The fixed points are exactly ±i. Every other point has exact period four: the fixed locus of Q² is also exactly ±i, so there are no two-cycles.
+
+On the regular n-gon, the non-pole images have imaginary coordinates cot(πk/n), k=1,…,n−1. Opposite indices k and n−k negate the readings; zero occurs iff n is even. The two fixed points lie on the polygon iff 4|n. Thus the quarter-turn echo is a statement about named roots of unity and the projective map, not evidence for the archive's physical analogue.

@@ -476,4 +476,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 223 | 5252 | S226 | [All-graft integral observer lattice](../tournament-spectrum/s226-all-graft-integral-observer-lattice.md) — d42eb3062eda31b5fd616b87151c9dc9ff46684d |
 
-Current next index **5253 = S227**, completed **223/5432**.
+| 224 | 5253 | S227 | [Unique strong graft module](../tournament-geometry/s227-unique-strong-graft-module-and-decoder.md) — abab2a59bce6d8e7593206d668d7392e5a60b9d1 |
+
+| 225 | 5254 | S228 | [Multi-root multibin deletion divisibility](../tournament-spectrum/s228-multi-root-multibin-deletion-divisibility.md) — 5703e58379e209d358df391b43f77c66545703c3 |
+
+Current next index **5255 = kind-pasteur:2026-11-09:S18**, completed **225/5432**.

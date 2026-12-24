@@ -606,4 +606,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 296 | 5325 | S283 | [Gaussian arc-fracture law](../tournament-metagraph/nemenyi-s283-arc-fracture-gaussian-limit.md) — 82829f66c588edebfe8238e48bb23a75b11543e1 |
 | 297 | 5326 | S284 | [Random ternary stabilizer CLT](../tournament-metagraph/nemenyi-s284-random-ternary-stabilizer-clt.md) — c396ceb6b82b081f73ec4fffbba86099a182a15f |
 
-Current next index **5327 = S285**, completed **297/5432**.
+| 298 | 5327 | S285 | [Global Airy skew period lift](../nemenyi-isothermal/nemenyi-s285-airy-global-skew-period-rank.md) — 5ddc420d0f1f236b2770531a0a0089ee8bc4a6ff |
+| 299 | 5328 | S286 | [Exact holes and optimal sparse bank repair](../chan-pak/nemenyi-s286-complete-cap-hole-invariance-and-sparse-bank-repair.md) — 85a3520f4aa0ca4566c94b7241780a041484b2a3 |
+
+Current next index **5329 = S287**, completed **299/5432**.

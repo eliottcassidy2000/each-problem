@@ -1,0 +1,7 @@
+# Prime-gap ratios: exact at each sieve prime, conjectural after gluing
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/d0fca4b6243d5f511c65742325078187e218d53e).
+
+For even distance d, the two forbidden starting residues mod an odd prime p coincide iff p divides d. The local ratio versus distance 2 is then (p−1)/(p−2); otherwise it is 1. The p=2 factor cancels, so for a finite wheel the product is exact by CRT, counting permissible starting residues, not prime pairs. In particular at d=30 the factor is 8/3, not 16/5: the latter first applies at d=210. Exponents in d are invisible. For a wheel over primes dividing fixed even d, information about intervening primes can be retained by marking each intermediate offset individually, rather than only recording the two endpoint residues.
+
+A useful fixed-distance transfer is conditional: if the Hardy–Littlewood pair prediction holds at distance d, passing from endpoint-prime pairs to consecutive-prime gaps does not change the leading term. Indeed for each of the finitely many offsets 0<j<d, the upper-bound sieve for the three distinct linear forms x,x+j,x+d gives O_d(X/log³X) when admissible; a local obstruction otherwise leaves only O_d(1) starts. Union bound over j. When d grows, the constant and number of tests no longer disappear automatically. This separates the local ratio, the conjectural endpoint asymptotic, and what Gilbreath actually needs: adjacency in growing windows.

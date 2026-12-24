@@ -950,11 +950,15 @@
     {
       "id": "dated-2026-12-22_first_excess_two_three_lanes",
       "commit": "ad1eea2b744262a8660a495f57040121dd714613"
+    },
+    {
+      "id": "dated-2026-12-22_radical_clock_cylinder_packing",
+      "commit": "8cb0e96e33dd775e54222419f336703d1c7f4fa6"
     }
   ],
-  "next_id": "dated-2026-12-22_radical_clock_cylinder_packing",
-  "next_index": 5408,
-  "coverage_note": "230 consecutive historical sessions verified on main; chronological rotation remains active from S163.",
+  "next_id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+  "next_index": 5409,
+  "coverage_note": "231 consecutive historical sessions verified on main; chronological rotation remains active from S163.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -977,5 +981,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_radical_clock_cylinder_packing"
+  "next_source": "sessions/2026-12-22_stable_phase_degree16_prime_square"
 }

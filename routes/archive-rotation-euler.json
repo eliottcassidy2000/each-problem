@@ -2623,9 +2623,13 @@
     {
       "session": "opus:2026-03-14:S71l",
       "path": "chan-pak/archive-20260314-eisenstein-observer-exact-kernel.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71m",
+      "path": "chan-pak/archive-20260314-matching-independence-star-mean.md"
     }
   ],
-  "next": "d4479d9691330c4482efb5084547480e2efcc706",
+  "next": "52de3481853823abd0c4da011319d4e7244d4679",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2646,7 +2650,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71m",
+  "next_session_id": "opus:2026-03-14:S71n",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

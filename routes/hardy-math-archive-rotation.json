@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5381,
+  "next_index": 5382,
   "completed": [
     {
       "index": 5227,
@@ -933,6 +933,12 @@
       "id": "S322",
       "commit": "222cc9214f7adf4c36b1c61bf3d9a6e46e5fff91",
       "path": "chan-pak/hardy-archive-S322-unordered-apex-entropy.md"
+    },
+    {
+      "index": 5381,
+      "id": "S323",
+      "commit": "7fb994ac9b4bb64f902c88ef2d97efca17bc48fc",
+      "path": "computability/hardy-archive-S323-optimal-prime-guard-dimension.md"
     }
   ],
   "initial_manifest": {

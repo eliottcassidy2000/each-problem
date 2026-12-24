@@ -34,7 +34,7 @@ For w1=OZJJJOZZJJ,
     (D_w,U_w)=(7,9)(55D+138U).
 For w2=JJOOZJJJOZ,
     (D_w,U_w)=(55,69)(7D+18U).
-Both are 10-letter interior words with no OJ or JZ. Take literal prefix/suffix P=OJ: OJOZJJJOZZJJOJ and OJJJOOZJJJOZOJ, length14, each contains exactly two special pairs, one at each end. Hence they are factor-minimal rank-one words (no proper factor has two special occurrences). They cannot be produced from the old displayed reset patterns and OJ↔JZ rewrites: a minimal generator with exactly two pairs and no overlap would have simple Z*O* interior; these interiors contain J and multiple runs. More directly, the only possible rewrites of a word containing exactly these two pairs begin by replacing one of the endpoint pairs; this can create an overlap at the left edge, but does not delete any interior J (no special pair in the interior). In either example the cluster of interior J's between O/Z blocks cannot be removed by rewriting an endpoint.
+Both are 10-letter interior words with no OJ or JZ. Take literal prefix/suffix P=OJ: OJOZJJJOZZJJOJ and OJJJOOZJJJOZOJ, length14, each contains exactly two special pairs, one at each end. Hence they are factor-minimal rank-one words (no proper factor has two special occurrences). They cannot be produced from the old displayed reset patterns and OJ↔JZ rewrites, even allowing a containing factor: factor-minimality would force a full-word rewrite. Such rewrites preserve the whole matrix and the old normalized image ray has E=d=1 and integral D/E=1+2^k. The rays below have D/E=25/7 and 193/55, neither an integer.
 
 The final original states after P w_i P are respectively
     (25,7,25,7)(55D+138U),

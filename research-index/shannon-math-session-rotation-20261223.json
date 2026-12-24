@@ -2007,10 +2007,18 @@
       "output": "chan-pak/shannon-s294-finite-tropical-context-bank.md",
       "commit": "8aa6918c1c1a5121202fa67c1468d534abaac3fa",
       "proof": "Uniform finite tropical valuation bank; exact seven-founder 3/5-adic formula; 5000 checks."
+    },
+    {
+      "index": 5356,
+      "raw_index": 5361,
+      "id": "S295",
+      "output": "chan-pak/shannon-s295-selective-singleton-dyadic-gcd.md",
+      "commit": "6e9acdcd90e0f1110249342ecf6667a7e398d212",
+      "proof": "Exact gcd of selective singleton-run minimal carrier, dyadic surcharge parity; 176507 coefficients."
     }
   ],
-  "next_index": 5356,
-  "next_id": "S295",
+  "next_index": 5357,
+  "next_id": "S296",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2039,6 +2047,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5361,
+  "raw_next_index": 5362,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

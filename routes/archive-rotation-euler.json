@@ -1791,9 +1791,13 @@
     {
       "session": "opus:2026-03-07:S45",
       "path": "tournament-tiling/archive-mar07-opus-s45-flip-factor-and-matroid-characterization.md"
+    },
+    {
+      "session": "opus:2026-03-07:S46",
+      "path": "tournament-tiling/archive-mar07-opus-s46-spectral-line-observability.md"
     }
   ],
-  "next": "6af63062d01e3c960178d0ef97a66b715703ddae",
+  "next": "9298ab53bacb6d05959cd2982f4de19705315402",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1814,7 +1818,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S46",
+  "next_session_id": "opus:2026-03-07:S46b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

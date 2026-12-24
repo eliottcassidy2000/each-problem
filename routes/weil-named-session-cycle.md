@@ -577,3 +577,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 280/5415 · index 4925 · 2026-10-28 Opus:S67 (83b601158076669edc8729ce461f150da1c3877e) · 82b596441015be5ec4e12b32d6cb97373bbcfb7f · prime-reciprocal spline knot CRT gap/multiplicity, real and circular energies; 143979 checks. Slack 1798120697.355389.
 
 - 281/5415 · index 4926 · 2026-10-28 Opus:S68 (4e88a9401adb3d1960053263d9254e8582149053) · 9e8bca723aed44f91a24f746333cb009e6f67ca4 · exact Paley root-triple elliptic rational 4-torsion, twists and Pythagorean chart. 916847 root triples and 35186 doubling rows. Slack 1798142912.809289.
+
+- 282/5415 · index 4927 · 2026-10-28 main S81 (pinned session81_counterexample_families_20261028/SPARSE_SYMMETRY.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 87a339084b6edd639edcd85fc72202b55bff64e7 · global odd-automorphism E=V−1 exponential graph-class capacity, quadratic universal lower bound and rigid-tree upper bound. Slack 1798143158.843109.

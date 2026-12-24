@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2363,
-  "next_id": "codex:2026-06-26:S174",
+  "next_index": 2364,
+  "next_id": "codex:2026-06-26:S175",
   "completed": [
     {
       "index": 2283,
@@ -1066,6 +1066,19 @@
         "674cb43e5d7d172203135775b22c22daef383681",
         "2095a28e710cfaa3e4f43e29423ff17e302d24f4",
         "f704a2fac9168a8472ced5b073b5b6a540b7c8db"
+      ]
+    },
+    {
+      "index": 2363,
+      "id": "codex:2026-06-26:S174",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_perfect_number_packet_merge_codex_s174.py",
+      "output": "number-theory/erdos-named-02363-s174-aliquot-prime-sign-and-exponent-veto.md",
+      "commit": "fb7409572822233ee95afc8cd5c23b1a97463a8e",
+      "proof": "All-order aliquot sign on q14 rail, quantitative square-root and semiprime gap, joint exponent 25/11 veto and exact prime power lifting.",
+      "support": [
+        "7d7ca9065cf7641ccc7aac8fdb6845b5bdb19abf",
+        "320be3b8d98bf7a0bfeaa579d17e6b605f57f287",
+        "37381bc335454a3aaf16162ba530f0e0b29e0101"
       ]
     }
   ],

@@ -662,11 +662,15 @@
     {
       "id": "S280",
       "commit": "7fa6d462d1e14392fdbb24596cf2a81ac0b6afc8"
+    },
+    {
+      "id": "S281",
+      "commit": "74e17ee93c7513d5a07c62a8bc24e67d58e0ce0c"
     }
   ],
-  "next_id": "S281",
-  "next_index": 5336,
-  "coverage_note": "158/5413 consecutive unique historical sessions verified, source read-only; S280 single-count mixed-radix ancestry probe. Next S281.",
+  "next_id": "S282",
+  "next_index": 5337,
+  "coverage_note": "159/5413 consecutive unique historical sessions verified, source read-only; S281 complete small-core receiver census and exact modular preparation gate. Next S282.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -689,5 +693,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "00-navigation/S281.md|05-knowledge/results/session281_chanpak_20261112"
+  "next_source": "05-knowledge/results/session282_chanpak_20261112"
 }

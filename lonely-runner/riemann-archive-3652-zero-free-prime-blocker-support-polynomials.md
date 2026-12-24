@@ -37,7 +37,7 @@ Three-cell support-cover number is genuinely larger than ceil(h/3) at these prim
 - p53 (k11..13): 624,17368,125140.
 One-cell p17,19,23 have sole full-cover support.
 
-Independent control: enumerate every nonempty h-bit mask, skip weight>13, OR its rotations by -d for d in D, compare all bits set. All ten histograms match the cyclic trace exactly. 2^8+2^9+2^11+2^14+2^15+2^18+2^20+2^21+2^23+2^26=78,957,824 possible masks (including excluded empty/high weights). The simple graph cycles also provide an analytic check of the two-cell minima and multiplicities.
+Independent control: enumerate every nonempty h-bit mask, skip weight>13, OR its rotations by -d for d in D, compare all bits set. All ten histograms match the cyclic trace exactly. 2^8+2^9+2^11+2^14+2^15+2^18+2^20+2^21+2^23+2^26=78,957,312 possible masks (including excluded empty/high weights). The simple graph cycles also provide an analytic check of the two-cell minima and multiplicities.
 
 For reproduction, with normalized D in the table:
 ```python

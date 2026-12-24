@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **228/7425**. Next expanded **6164**, base 1462 moore57_sharp_prism_boundary_20261126. Wrap at 7424→0 until 5936.
+Completed **229/7425**. Next expanded **6165**, base 1463 moore57_singer_repunit_six_partitions_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -254,3 +254,4 @@ Completed **228/7425**. Next expanded **6164**, base 1462 moore57_sharp_prism_bo
 | 6161 | 1459 | local_hopf_roundable_wilson_20261126 | [Literal majority Wilson rounding](https://github.com/eliottcassidy2000/each-problem/commit/bf62f65dff18d60efbbd14a1c11263b484bdfd1f) |
 | 6162 | 1460 | moore57_connected_row_exchanges_20261126 | [Two-blocker bicycle exchanges](https://github.com/eliottcassidy2000/each-problem/commit/d07399f3440568374653311f1f7aa0e55d81cf1a) |
 | 6163 | 1461 | moore57_coupled_latin_matrices_20261126 | [Dual fusion frames and matching cycle angles](https://github.com/eliottcassidy2000/each-problem/commit/fea5792b071652e3aaa6726a7c2930858e3b7335) |
+| 6164 | 1462 | moore57_sharp_prism_boundary_20261126 | [Unimodular pair-margin compiler](https://github.com/eliottcassidy2000/each-problem/commit/698bb080a43282e79fd58ee4d612ee7dbfb249b4) |

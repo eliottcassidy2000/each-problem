@@ -1,0 +1,7 @@
+# S6378: Exact exceptional projective disks for mixed halving clocks
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz48_branch_nemenyi_probe_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+Let p be an odd prime distinct from 3, e>=1. Let P=[u:v], Q=[r:w] be primitive p-adic points with common reduction modulo p^e. Use the source determinant difference under clocks k,l. Put d=min(e,v_p(2^l-2^k)), taking d=e for equality. If d=e, every common projective residue preserves collision at level e. Otherwise the correction term must satisfy v_p((3u+v)w)>=e-d. On the affine chart v unit, w is also unit, so this is precisely the disk x≡−1/3 mod p^(e-d). On the chart v nonunit, u unit and 3u+v unit, so it is precisely the disk v/u≡0 mod p^(e-d) (w/r shares the same residue). Each disk admits p^d lifts modulo p^e, and they are disjoint. Thus the exact number of common projective level-e residues preserving the collision is 2p^d of (p+1)p^(e-1) for d<e, or all for d=e. The fraction is 2p^(d-e+1)/(p+1). CRT gives the product of the two fractions at 5 and 53 for independent projective congruence classes and fixed clocks. This counts *all* exceptional high-order disks, not only the two level-one special points. It gives no claim about the height-filtered rational pairs or split Jacobian factors. The Neményi sample determinant shares the collision only in the indicated affine chart.

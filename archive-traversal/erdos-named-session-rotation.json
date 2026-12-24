@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2451,
-  "next_id": "codex:2026-06-27:S262",
+  "next_index": 2452,
+  "next_id": "codex:2026-06-27:S262b",
   "completed": [
     {
       "index": 2283,
@@ -2210,6 +2210,19 @@
         "5057e587089e64f7fc86191955d039727e97ac5f",
         "644fb7bfee37eb2740ef28f78228db9375ec69f8",
         "0939dd57b52df64f6ec8038090eaa6796c2f69ff"
+      ]
+    },
+    {
+      "index": 2451,
+      "id": "codex:2026-06-27:S262",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02451-s262-certified-root-coverage-pareto.md",
+      "commit": "2772d0a5ead49ebdf32726eb4b999fc95c8bd5b6",
+      "proof": "Exact integer Schur-Cohn certificate on 1716 rows; AP coverage but hybrid root-radius maximum; exact two-object Pareto frontier and one scalar switch",
+      "support": [
+        "ad85d4e6d6ab59fa7f37be1540fc54f49f3d60df",
+        "7e79fecf51c934009fa6634f7cccf5787d62450f",
+        "c9edb04a28898c377238aa799d053a51fd7bfe96"
       ]
     }
   ],

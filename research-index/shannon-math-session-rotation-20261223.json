@@ -703,10 +703,18 @@
       "output": "chan-pak/shannon-kps-20261104-s11-plane-source-peel-and-exact-dyadic-gate.md",
       "commit": "830c96d545420be52931ade0fb50926852c7aa27",
       "proof": "SCC prefix factorization of every plane transfer; exact real slope and dyadic costs; R=2 mod4 iff singleton prefix and odd rooted start count."
+    },
+    {
+      "index": 5193,
+      "raw_index": 5198,
+      "id": "opus:2026-11-04:S72",
+      "output": "tournament-reconstruction/shannon-opus-20261104-s72-cyclic-orientation-deck-observer.md",
+      "commit": "02bf8592036224dd09e7e5bf0f3221874fb59660",
+      "proof": "Every cyclic orientation sector from merged deck plus hc; mixed-sector integral ideal index two exactly at even powers of two; central Catalan valuation."
     }
   ],
-  "next_index": 5193,
-  "next_id": "opus:2026-11-04:S72",
+  "next_index": 5194,
+  "next_id": "opus:2026-11-04:S73",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -735,6 +743,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5198,
+  "raw_next_index": 5199,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

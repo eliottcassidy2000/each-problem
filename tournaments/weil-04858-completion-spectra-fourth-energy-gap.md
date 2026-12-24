@@ -1,0 +1,31 @@
+# S30 extension: two-spectrum completion tomography and exact fourth-energy rigidity
+2026-12-24, Weil chronological lap213/5415 index4858. [S30 score-flow/completion report](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session30_nonregular_loops_20261022/session30-root/CENTERING_AND_REGULAR_COMPLETION.md) gives centered skew matrix, unique regular completion and deleted DRT spectrum. We derive its converse, exact energy gap and an inverse spectral reader. No uniform z=1 forest remainder is claimed.
+
+Let S be unnormalized skew sign matrix of even-order n>=2 almost-regular tournament. d=S1 with d_i=±1, d^T1=0, ||d||²=n. R=[[S,-d],[d^T,0]] is its unique regular completion, q=n+1. Set B=S restricted/compressed to 1-perp, the centered skew operator (not necessarily integral).
+
+## Two skew spectra recover full marked orthogonal geometry
+Put P(t)=det(tI-S), Q(t)=det(tI-R)/t. Then
+  (n+1)P(t)-Q(t) = t P(t)·1^T(tI-S)^(-1)1
+                     = n t det(tI-B).
+Indeed block Schur gives det(tI-R)=P(t)[t+d^T(tI-S)^(-1)d]. As d=S1, skew-adjointness gives d^T resolvent d=n t - t² 1^T resolvent 1, by expanding S²/(tI-S) and 1^T S1=0. The second identity is the standard diagonal cofactor for e=1/sqrt(n) in an orthogonal basis. Thus polynomial equality extends across poles; apparent denominators are removable. In particular the pair (P,Q) recovers the centered spectrum AND the full all-ones marked resolvent of S. Conversely P plus this resolvent recovers Q. The skew spectral theorem shows this determines (S,1) up to real orthogonal equivalence: each squared-frequency eigenspace has a prescribed norm of the projection of 1, and its unitary centralizer (orthogonal at frequency zero) acts transitively on vectors of a given norm. This equivalence need not be a vertex permutation or preserve Hamilton path counts. It is exactly the same marked orthogonal information as Cauchy's recent adjacency polynomial observer by a different physical acquisition (delete and uniquely complete).
+
+The completion's nonzero restriction to the full all-ones orthogonal complement has block matrix [[B, sqrt((n+1)/n)d],[-sqrt((n+1)/n)d^T,0]], compared with S's block [[B,d/sqrt(n)],[-d^T/sqrt(n),0]]. The bases are chosen with last direction 1/sqrt(n) for S and (1,-n)/sqrt(n(n+1)) for R. Scaling the last row and column by sqrt(n+1) realizes the transformation. Hence EVERY ordered singular value in this restricted completion is >= the corresponding singular value of S (multiplication by a scaling matrix with least singular value1 cannot reduce any singular value). This compares **unnormalized** matrices; not a theorem about normalized spectral gains.
+
+## Fourth-energy extremal converse
+Write the paired squared skew frequencies of S as lambda_1,...,lambda_(n/2), nonnegative. Their sum is n(n-1)/2. The Rayleigh quotient of -S² on 1 is1, so smallest lambda<=1. For n>=4 let smallest lambda=1-e (e>=0), and write other mean q+e/(n/2-1). The exact sum-of-squares decomposition gives
+  tr S^4 - [2+(n-2)q²]
+    =4n e +2(1+1/(n/2-1))e² +2 sum_(i>1)(lambda_i-q-e/(n/2-1))².
+Thus the baseline is a universal lower bound, equality iff smallest squared frequency1 and all other paired frequencies q. At equality, the unit Rayleigh quotient equals the minimum, so 1 lies in the squared-frequency1 eigenspace, and hence so does d=S1. Thus Sd=-1 and the eigenspace is exactly span{1,d}; both have length sqrt(n) and are orthogonal. Consequently S²=J+dd^T-qI and R²=J_q-qI_q, i.e. R is doubly regular. The reverse implication is S30's known computation. For n2 check directly: tr S^4=2, unique completion triangle, equality. Therefore the **unmarked skew spectrum alone detects whether an almost-regular tournament is a deleted DRT** in this exact equality case. No inference of H from other equal spectra.
+
+## Integral gap at admissible DRT orders
+Put defect E=R²+qI-J, symmetric with zero diagonal and zero row sums. Its upper-left block A0=S²-dd^T-J_n+qI, cross column c=-Sd-1; bottom-right0. Then
+  gap := tr S^4-[2+(n-2)q²] = ||A0||_F² - 2||c||².
+Proof by expanding S²=(J+dd^T-qI)+A0: cross inner product of J with A0 is zero since A0 1=-c and 1^T c=0; tr A0=0; d^T A0 d=n-||Sd||²=-||c||². Exact.
+
+For any off-diagonal pair of rows of regular R, the mismatch count on the other q-2 vertices is odd: their row sums there are opposites ±1, so number of +- mismatches differs from -+ mismatches by one. R²_ij=-(q-2)+2·(odd) ≡ -q mod4. For q≡3 mod4 the defect entries are multiples of4. Write A0=4M,c=4u; then gap/32=sum_(i<j)M_ij²-sum_i u_i². Both sums are EVEN modulo2: M symmetric zero diagonal, sum over its upper entries=0 by 1^T A0 1=0; sum u=0 as well. Hence every nondeleted-DRT almost-regular tournament at n≡2 mod4 has positive gap divisible by64, in particular >=64. This universal 64 is sharp globally already at n6 (not claimed attained at every n).
+For q≡1 mod4, E off-diagonals are 2 mod4. Write A0=2M,c=2u, entries odd; odd squares≡1 mod8. Hence gap/8≡binom(n,2)-n mod8, or gap≡4n(n-3) mod64; equality impossible because no such DRT defect vanishes. This is an exact parity tariff even at inadmissible DRT orders.
+
+## Independent exact replay
+All 2,24,2640 labeled almost-regular tournaments at n2,4,6: verify equality iff regular completion doubly regular; exact squared-matrix trace and modulus gap; bordered determinant formula (n+1)P-Q= -t det[[tI-S,1],[1^T,0]] at t=1,2,3 with BigInt Bareiss. 7,998 exact scalar evaluations. Gap histograms: n2 {0:2}; n4 {16:24}; n6 {0:240,64:1440,192:960}. Thus sharp positive 64 attained at n6, consistent with unique-completion DRT census. This is a theorem about a specific spectral statistic, not the missing higher-weight loop tail at z=1.
+
+Three archive roots: S30 score-flow and exact DRT constants, S28 Hessian score/circulation split, S55 finite Smith spectral index. Cauchy's S20 adjacency-characteristic-polynomial marked observer (61ebf4f419fe323012559a7b585c5b33778a0e73) independently shows the same spectral information still loses H; our two-spectrum tomography clarifies what completion can and cannot recover. Fermat S6157's missing-star spectral decoder similarly needs an actual target carrier. No general tournament count/ranking theorem.

@@ -517,3 +517,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 250/5415 · index 4895 · 2026-10-26 opus:S57 (b96c47480d8dac01e4bf4a61a2778e55f3dd25dc) · 37dbcdf6b187d7de799a1866fabcb34e86e65ced · distinct finite-core-bank asymptotic and divergent nonsemiprime touchable mass in every fixed odd residue and parity · Slack 1798110641.460959.
 
 - 251/5415 · index 4896 · 2026-10-26 opus:S58 (983768efde8483643fc3c6ba488eee04622ebd2d) · 6bfadf2b00a1f44bbb91008dbe4f2aa14a096769 · Cayley norm-one Lucas–Lehmer first-hit graph, composite depth fence and all-depth factor sieve through p2999 · Slack 1798110870.009389.
+
+- 252/5415 · index 4897 · 2026-10-26 Opus:S59 (81dd8311bfc4f734e8ad65bfc699d46ade3f558b) · 361e2f5705d609d787c76cd8b5c811d494724b2b · Exact terminal triangle module criterion, all odd carousels; m=3,5 exact Hamilton DP. Slack 1798111344.011029.

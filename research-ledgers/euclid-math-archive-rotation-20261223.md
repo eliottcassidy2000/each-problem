@@ -313,3 +313,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 129 · 3840 · Codex July16 S17 · [exact doubly periodic resonant finite wall remainder](https://github.com/eliottcassidy2000/each-problem/commit/9099dd8f2c82477ac61753d70da336fff0f6bac2) · a t Error=tF_r+S(a,t), separate L periods, all-a exact eventual cutoffs14,8,9 for three cores. 227,556 residue pairs and438 literal tests; fixed-core resonant not general LRC. Next Codex S19.
+
+
+- Pass 130 · 3841 · Codex July16 S19 · [all-a synchronized gauge and 2D CRT noncommon compiler](https://github.com/eliottcassidy2000/each-problem/commit/6f3444e79356294c14f397112bbff4fc37e25e2a) · S19 sharp anchored extrema remain global over all a, centered gauge narrows partial interval; 22,589 residue rows,3584 primitive integrations. Two-coordinate owner phase L²→C²+local tables, 354,733,404,025→49 rows+31,997 entries. Exact fixed-core noncommon extremes. Next chronological descriptor.

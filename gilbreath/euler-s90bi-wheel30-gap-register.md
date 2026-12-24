@@ -1,0 +1,5 @@
+# S90bi: the eight wheel-30 phases have an exact, nonuniform gap register
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/4a7e191195ce606fa36932793d26524954a8d26b). The eight admissible residues modulo 30, in increasing order, are 1,7,11,13,17,19,23,29. Their cyclic gap word is 6,4,2,4,2,4,6,2; the sum is 30. Reflection r↦−r gives a reversal symmetry with no fixed residue. The gap word has no shorter cyclic period: its two 6's are six positions apart in one direction and two in the other, so a nontrivial rotation preserving that pair cannot preserve its directed spacing.
+
+A wheel candidate at residue 1 or 23 is therefore not locally equivalent to every other candidate under rotation of the eight labels. For example the locations of the two 6-gaps determine the entire oriented phase up to the reflection already named. Conversely the unmarked gap histogram (three 2's, three 4's, two 6's) forgets which gaps are adjacent. None of these exact wheel facts asserts that the next admissible candidate is prime; deleting admissible candidates merges consecutive gaps and creates a separate adjacency problem.

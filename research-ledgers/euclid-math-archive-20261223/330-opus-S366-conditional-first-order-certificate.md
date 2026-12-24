@@ -23,7 +23,7 @@ Pass329's base-b construction has occupancy limit C+Bin(6,1/7) with C distributi
 |11| 135293231/1177666490 |
 |13| 473543496/4121832715 |
 
-Consequently the first certifying odd level is *eventually exactly seven*, and the conditional first-order certificate gives positivity for all sufficiently large bases without counting any six- or seven-fold intersection. Fejer smoothing as in pass327: error at level k at most (sum_{j<=k}j binom(13,j))(1+2 log M)/M. At M=2^24 the B7 error is <= (10322+6*1716+7*1716)*49/2^24 < .096; use M=2^26 to make it <.024, smaller than the positive B7 margin. The same M makes B5 negative; odd partial sums are monotone because pointwise binom(c-1,k) decreases for k>= (c-1)/2, but no such monotonicity is needed: B1,B3,B5 all have negative limiting margin and smaller errors. This gives an explicit bound on bases b>=6*2^26+2.
+Consequently the first certifying odd level is *eventually exactly seven*, and the conditional first-order certificate gives positivity for all sufficiently large bases without counting any six- or seven-fold intersection. Fejer smoothing as in pass327: error at level k at most (sum_{j<=k}j binom(13,j))(1+2 log M)/M. At M=2^24 the B7 error is <= (10322+6*1716+7*1716)*49/2^24 < .096; use M=2^26, with 1+2 log M<53, to make it <.027, smaller than the positive B7 margin. The same M makes B5 negative; the odd partial sums need not be monotone at low orders; no monotonicity is needed: B1,B3,B5 all have negative limiting margin and smaller errors. This gives an explicit bound on bases b>=6*2^26+2.
 
 ## Replay
 ```js

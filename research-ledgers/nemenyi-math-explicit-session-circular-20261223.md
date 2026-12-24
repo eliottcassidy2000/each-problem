@@ -557,4 +557,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 266 | 5295 | S253 | [Second ramified Hasse Smith band](../number-theory/nemenyi-s253-second-ramified-smith-band.md) — 77bb9b0fa7156e0d29981144270541a7bb46328f |
 | 267 | 5296 | S254 | [Dense induced mixed-parity palette ratios](../hadwiger-nelson/nemenyi-s254-dense-two-port-colour-ratios.md) — a1ba6407b4a1a372e977eaec2e3da67d4a7cf377 |
 
-Current next index **5297 = S255**, completed **267/5432**.
+| 268 | 5297 | S255 | [Ramified affine-sheet target machine](../collatz/nemenyi-s255-ramified-affine-target-minimal-machine.md) — 6abd6a73d0387ea903e1f69862b060c63ded800c |
+| 269 | 5298 | S256 | [Collision-free sorted spinor inverse](../chan-pak/nemenyi-s256-sorted-spinor-injective-dyadic-band.md) — 8f59bc956533d44bc7c189b1ab026ca5c717ad08 |
+
+Current next index **5299 = S257**, completed **269/5432**.

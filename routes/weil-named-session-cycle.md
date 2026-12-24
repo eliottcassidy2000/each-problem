@@ -447,3 +447,5 @@ October22 S31 complete (4859), [rooted-forest exact Walsh imbalance law](https:/
 October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/e6f64887cbd7d35399e7c82a549ab01c949cabfe): C(j)=j[12−min(√2θ,2−√2,√2(1−θ))]+O(1), θ={j(1+√2)}. No constant slope, liminf10+√2, sup12; plateau atom3−2√2 and density√2, mean6+4√2. 10000 degree counts. Not Hamiltonian criterion. **215/5415 complete**, next4861 S33 continuation states.
 
 | 216 | 4861 | 2026-10-23 S33 continuation states | 9789acf3a2203136f00a4881f5e6dbcd075604e0 | positive/Q/F2/F3 full-memory cuts 2/3/4/3; 2825 subgroups, 26387 blocks | Slack 1798098877.134029 |
+
+| 217 | 4862 | 2026-10-23 S34 gauge representations | 973e4702e6e596d2f34b7db092db67141267470e | exact S3 Markov embedding cone b²≤a; finite closed amplitude tomography | Slack 1798099009.351619 |

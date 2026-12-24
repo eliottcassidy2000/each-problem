@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2512,
-  "next_id": "codex:2026-06-28:S278",
+  "next_index": 2513,
+  "next_id": "codex:2026-06-28:S279",
   "completed": [
     {
       "index": 2283,
@@ -3005,6 +3005,20 @@
         "db88c2dc0bcac845e403062aa7014bf4fe11ff61",
         "c00e03815766e5c96d7b641f6508e45e87ac2ca6",
         "8eed3d88838c483574d5aa20b7f658d56e21c290"
+      ]
+    },
+    {
+      "index": 2512,
+      "id": "codex:2026-06-28:S278",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+      "research_source": "73f0c4270f12c86f060af60143bb09eed8744956",
+      "output": "lonely-runner/erdos-named-02512-codex-s278-canary-dynamic-restoration.md",
+      "commit": "c0e89900f724f93a8991cab9ed1787fda9d310d7",
+      "proof": "All-k,r OR-canary dynamic minimal restoration by shortest exit: 2^k(r+1) unmarked states for k>=2, r+2 if k1; marked full cube; exactly r refinements, 50 cases checked",
+      "support": [
+        "dd23148393cb370e076a817f204cef7da180e69f",
+        "acda5b90ee6fe3f51f2bc33240eb3c2b6b176b2e",
+        "aee24f4f48eaf52d5eb07357ea990aae11deb451"
       ]
     }
   ],

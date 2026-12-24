@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 124,
-  "next_index": 5249,
+  "completed": 125,
+  "next_index": 5250,
   "completed_records": [
     {
       "index": 5125,
@@ -1147,6 +1147,15 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/b5ed2d3a042a0d001a23ce108a0edf0e89ca9491",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/0ec7b463f1e7819bddcdd07180f5b110367424c8",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/6fa67c61d6a5a97984c20d4ad0d020afc8c8f9fd"
+    },
+    {
+      "index": 5249,
+      "raw_index": 5254,
+      "id": "kind-pasteur:2026-11-07:S16",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/374d6c319b1c0f28bd021051eae1894c89198381",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/6c8a2bb1e47f32b8439de3348dd70dd72b40f70c",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/03fa008e840165a0cfd4bd7e645204ac90ed5d97",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/a4c9272d35c77fead8771ce4b994886b042b7d13"
     }
   ],
   "initial_manifest_count": 378,
@@ -1165,6 +1174,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5254,
-  "next_id": "kind-pasteur:2026-11-07:S16"
+  "raw_next_index": 5255,
+  "next_id": "opus:2026-11-07:S85"
 }

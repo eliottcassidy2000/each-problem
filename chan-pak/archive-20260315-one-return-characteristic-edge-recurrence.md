@@ -1,0 +1,7 @@
+# One return edge has a sparse determinant and a complete odd-cycle census
+
+Source: [S90](https://github.com/eliottcassidy2000/math/commit/1850f26b570d7457dfabfaacc05bd1f6cae69039). Take a transitive interval of length d+2 and reverse its endpoints (d interior vertices). Every directed cycle consists of this return and a strictly increasing path through a nonempty subset of interior labels. For length k≥3 the number is binom(d,k−2); no pair of cycles is disjoint. Extend by transitive padding to n vertices. In the determinant expansion of I−zA, all nontrivial terms choose one of these directed cycles, each sign negative. Thus
+`det(I−zA)=1−z²((1+z)^d−1)`.
+Multiplication by λ^n after substituting z=1/λ gives λ^n+λ^(n−2)−λ^(n−2−d)(1+λ)^d. The cycle class with no padding and endpoints maximum distance is the archive formula with d=n−2. Its odd-activity polynomial follows by summing only the odd interior subsets: if d≥1 it is 1+2^(d−1)u and its Hamilton count is 1+2^d.
+
+A single integer coefficient recovers the interval size inside this family: c₃=d. Exterior singleton padding changes only the zero-eigenvalue multiplicity and total order. With the parity split retained, the base graph is therefore identifiable from its characteristic polynomial within this restricted family. This is not true of arbitrary tournaments merely because they share a Hamilton count. Finally Q by itself generates a cyclic group of order four, not D₄; the dihedral extension requires an extra reversing symmetry as a named generator.

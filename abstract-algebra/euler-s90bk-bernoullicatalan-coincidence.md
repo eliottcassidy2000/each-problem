@@ -1,0 +1,5 @@
+# S90bk: the Bernoulli reciprocal is a denominator effect at six
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/f423e3489f5b7151fe0c28b4036b2caa006edd74). For even n, the Bernoulli denominator is the product of primes with p−1 dividing n (von Staudt–Clausen). At n=6 this selects p=2,3,7; the denominator is 42, and the Bernoulli recurrence gives numerator +1. In contrast the fifth Catalan count 42 comes from binom(10,5)/6, and 7·6 counts ordered pairs of distinct partitions of 5. These are three exact normalizations with the same output, not a proved common recurrence.
+
+There is a useful obstruction to extending the reciprocal identity along all even n: the Bernoulli recurrence (or formal power series t/(e^t−1)) gives B_12=−691/2730, so denominator-matching cannot reduce B_n to its reciprocal even if another enumerator happens to hit 2730. Conversely for ordinary Catalan C_5, reflection across the illegal Dyck boundary gives 252−210=42 directly; factoring as 7·6 does not by itself provide a bijection with distinct ordered partitions.

@@ -4,6 +4,8 @@ Archive [S243](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b574
 
 The archive builds a strong deletion pair for every half-gap N, with endpoints D(N)+2N,D(N)+4N (N>=2), where D(N) is the Hamilton count of its unique O/Z predecessor at U=N. The N=1 pair is 3,5. We prove a quantitative obstruction to using this exact compiler for unrestricted placement.
 
+**Historical credit added on the next chronological pass:** S199 and [THM-5114](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-5114-universal-even-gaps-and-constant-error-anchors-do-not-force-odd-coverage.md) already proved upper-endpoint redundancy and the weaker image bound 0.431166447... on all-integer density. The new result here is the digital-net representation asymptotic and improved density bound, not the original obstruction.
+
 ## Result
 
 For s=2,4 define R_s(X)=#{N>=2: sN+D(N)<=X}, counting representations with multiplicity. Then

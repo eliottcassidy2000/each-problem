@@ -1,0 +1,9 @@
+# 2075 simultaneous pentagon switches by residual wedge charging
+
+Source: [pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore3250_pentagon_score_fibers_20261201/README.md). Chronological transfer S6506.
+
+Conditional on a degree-57 Moore graph, the source proves any preoriented union of directed edge-disjoint cycles, with at most 24 prescribed incident edges per vertex, extends to any fixed balanced ±1 score assignment. It also supplies a common unmarked Hamiltonian spine. Improve its greedy packing floor 1098 as follows.
+
+Take an inclusion-maximal edge-disjoint pentagon family with ≤12 chosen cycles at each vertex, of size t. Any unused pentagon either hits a used edge or a saturated vertex, but charge saturated vertices ONLY for pentagons containing no used edge. At a saturated vertex 24 incident edges are used, so an uncharged pentagon chooses its two incident edges among just 33. For any two incident edges in a Moore graph, there are exactly d−1=56 pentagons through both: extend the two-edge path by one of 56 edges at one end, then use the unique common neighbor of the nonadjacent endpoints to close, which neither creates a triangle/square nor repeats a vertex. Hence a saturated vertex charges at most binom(33,2)·56 pentagons, not all d(d−1)^2/2. With 5t used edges and at most 5t/12 saturated vertices,
+58,094,400 ≤ 5t·56² + (5t/12) binom(33,2)·56 = 28,000t.
+Thus t≥2075. Every directed selected pentagon can be oriented in advance under the source's cut guard, and all can then reverse independently in a common labeled near-regular score fibre and common Hamiltonian spine. This gives at least 2^2075 distinct marked orientations; not 2^2075 distinct Hamilton counts or unmarked isomorphism types. This nearly doubles the elementary packing floor, without assuming a completed graph exists.

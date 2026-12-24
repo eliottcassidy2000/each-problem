@@ -2583,9 +2583,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S111d",
       "path": "chan-pak/archive-20260314-no-universal-spectator-factor.md"
+    },
+    {
+      "session": "opus:2026-03-14:S68",
+      "path": "chan-pak/archive-20260314-squarefree-determinant-odd-packing.md"
     }
   ],
-  "next": "bfb73c92249d2377e0cd787b3db82dfc7ef57675",
+  "next": "da258ef75e6ba59a434e46806c111bf254f6b87f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2606,7 +2610,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S68",
+  "next_session_id": "opus:2026-03-14:S71d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

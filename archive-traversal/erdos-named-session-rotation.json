@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2482,
-  "next_id": "kps:2026-06-27:S31ai",
+  "next_index": 2483,
+  "next_id": "kps:2026-06-27:S31aj",
   "completed": [
     {
       "index": 2283,
@@ -2613,6 +2613,19 @@
         "818f9c93473c5fed37ca8ba97c9a42f7f080d54c",
         "946f874b6fb8e21bb2d86b7421a79058320d3aa8",
         "ec9769db342ac8e524f3a8c3bcd8ce9b4a2b3e9b"
+      ]
+    },
+    {
+      "index": 2482,
+      "id": "kps:2026-06-27:S31ai",
+      "source": "13adfaa5b2a2accd3f619c358dbebc523de5e0b9",
+      "output": "lonely-runner/erdos-named-02482-kps-s31ai-named-marginal-adaptive-reconstruction.md",
+      "commit": "6e9c386dc01cfa5dc58f42b2cee08b0234b5d1d2",
+      "proof": "All 77400 primitive span20 eight-site sets reconstructed by four named marginals; fixed bank needs four, adaptive worst3 with optimal mean 106803/77400, exact 77,520 row check",
+      "support": [
+        "bb68cb8e5610d1e364d9033d4256333f60168a49",
+        "9f0af64c60c7414391f60bffde96ac9042dffdbb",
+        "803a1be8fd19f78f0e73e20c8ad28d74225d1a5a"
       ]
     }
   ],

@@ -31,7 +31,7 @@ The possible H count is <=4mu+1, logarithm <=log_2(n!)−n+O(1). The sorted scor
 - [Paired-tiling histogram entropy](https://github.com/eliottcassidy2000/math/blob/10f14831b966aacfe46248fcd66e9e2772cd2bb9/05-knowledge/results/hardy_tiling_rank_histogram_entropy_limits_20261210.md): uniform vs spine-biased sampling and actual H mean, here used in the simpler labelled population with Markov.
 - [Staircase tomography](https://github.com/eliottcassidy2000/math/blob/10f14831b966aacfe46248fcd66e9e2772cd2bb9/05-knowledge/results/littlewood_archive_staircase_tomography_and_entropy_20261211.md): three literal margins can determine scores but still lose the board; the new global fiber bound names much richer exact measurements.
 
-Cauchy's recent equal-second-order [noise-spectrum collision](https://github.com/eliottcassidy2000/each-problem/commit/7daaee8cb0bb400cdd0453afbbaa28c90676c35e) and Golay bank keep a designated correlated read; the present theorem instead counts fibers even after growing unlabelled card budgets. Neither implies low computational complexity of recovering a board under an arbitrary global observer.
+Cauchy's recent [Golay versus Hamming averaging bank](https://github.com/eliottcassidy2000/each-problem/commit/7daaee8cb0bb400cdd0453afbbaa28c90676c35e) keeps a designated correlated read; the present theorem instead counts fibers even after growing unlabelled card budgets. Neither implies low computational complexity of recovering a board under an arbitrary global observer.
 
 ## Exact replay (C++17)
 ```cpp

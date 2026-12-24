@@ -619,3 +619,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 301/5415 · index 4946 · 2026-10-29 main S100 (pinned 7aa86d85) · 17177208607fbe8e52692bbc9ace2f56ac76629e · distinct native residue lane clock barrier polynomial exponent ord_b(2)/(2b²), ordinary 1/9; periodicity iff limsup clock>log2 b; 510 exact checks. Slack1798154234.070849.
 
 - 302/5415 · index 4947 · 2026-10-29 main S102 (pinned 7aa86d85) · 5aa668be0d12fd5b53ac0f911a57eb19e7a63d06 · exact heterogeneous odd/singular rank-one Smith port gluing via small scaled quotient alternating matrix, 960 checks. Slack1798154631.863659.
+
+- 303/5415 · index 4948 · 2026-10-29 main S103 (pinned 7aa86d85) · 5cb67eeb8813e5977310da043bc539b47d709c29 · M_(n−1) permutation interchange covering of converse adjacency, ±A sectors; support-unique iff original unique cover, also n−2 in grammar; 232 M1 examples. Slack1798154846.829819.

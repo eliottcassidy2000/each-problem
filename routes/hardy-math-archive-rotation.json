@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 28,
+  "next_index": 29,
   "completed": [
     {
       "index": 5227,
@@ -1293,6 +1293,12 @@
       "id": "opus:2026-03-05:S7",
       "commit": "b5c56b9d8b44921addb65e6c17df2912a15bb8bc",
       "path": "tournaments/hardy-triangle-free-conflict-minimum-host.md"
+    },
+    {
+      "index": 28,
+      "id": "opus:2026-03-05:S8",
+      "commit": "21c2d73c5e289a1254c19d6d5fa56da8f6d59aaf",
+      "path": "tournaments/hardy-paley-seven-apex-uniformity-correction.md"
     }
   ],
   "initial_manifest": {

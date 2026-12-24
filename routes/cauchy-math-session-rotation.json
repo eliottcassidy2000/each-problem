@@ -1518,11 +1518,15 @@
     {
       "id": "kind-pasteur:2026-03-08:s42",
       "commit": "d38359a18460d9666147bdbba613ff210a660f19"
+    },
+    {
+      "id": "kind-pasteur:2026-03-08:s43",
+      "commit": "9f59104a0c8f39e96f1e5be18bce28c764b383a9"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-08:s43",
-  "next_index": 137,
-  "coverage_note": "372 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
+  "next_id": "kind-pasteur:2026-03-08:S43f",
+  "next_index": 138,
+  "coverage_note": "373 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -1545,5 +1549,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "agents/broadcast/archive/MSG-099-from-kind-pasteur-2026-03-08-kind-pasteur-s43-34-cases-of.md"
+  "next_source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md"
 }

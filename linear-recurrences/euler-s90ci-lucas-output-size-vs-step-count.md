@@ -1,0 +1,7 @@
+# A shortcut formula can still have an enormous exact output
+
+[Opus S90ci](https://github.com/eliottcassidy2000/math/commit/a740585d01f30c909a72080e9f4cbb3dd508ea22) treats its recurrence classifications as lower bounds. The dyadic Lucas case instead separates a genuine formula, an arithmetic operation count, and an output-size lower bound.
+
+Starting at A₀=a>2, let A_(r+1)=A_r²−2. Put λ=(a+sqrt(a²−4))/2. Then A_r=λ^(2^r)+λ^(-2^r) exactly, since the product of the reciprocal summands is one and squaring their sum subtracts twice that product. Thus for fixed a the ordinary explicit binary output of A_r has 2^r log₂λ+O(1) bits. The need to write them proves a bit-output lower bound, not a lower bound on recurrence steps or on compact formulas.
+
+Conversely, direct iteration uses r integer squarings and r subtractions, of geometrically growing operand sizes. With schoolbook arithmetic it uses O(4^r) bit operations for fixed a, because the sum of the squares of prior bit lengths is a geometric series. A compact representation as “a, r and this recurrence” uses only O(log r) bits for fixed a; it is not an explicit integer evaluation. In the exact real formula, the apparently constant count of elementary function calls treats operations on unbounded-precision real numbers as primitives. The two resource models therefore have different answers even for this completely explicit orbit. No global complexity lower bound is inferred from the analogy.

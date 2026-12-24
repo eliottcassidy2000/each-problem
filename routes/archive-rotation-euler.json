@@ -2219,9 +2219,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S65",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s65-numerical-packing-not-realization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S66",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s66-alpha-ten-finite-core-proof.md"
     }
   ],
-  "next": "1aaf0ab0a55a14fabcb46559d5a3176287a4e2d2",
+  "next": "44c6e64cc7229ec5942862ac768bd5957e70c43a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2242,7 +2246,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S66",
+  "next_session_id": "kind-pasteur:2026-03-14:S66b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

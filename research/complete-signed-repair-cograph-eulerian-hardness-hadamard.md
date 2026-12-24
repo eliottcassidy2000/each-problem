@@ -1,0 +1,37 @@
+# Complete signed repair: cograph zero layers and Eulerian NP-hardness
+
+Transfer 287 extends [score-Ferrers repair](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_tournament_score_ferrers_signed_repair/README.md). On complete pair reports, zero graph Z is complement of oriented nonzero graph D. A={zero bits}, k=|A|, s_i=out_D−in_D. Use the source identity E=m−Q(A)/2, m=|D|, Q(A)=k(n−k)+Σ_A s_i−3 e_Z(A,V−A).
+
+## Exact tractability across the whole cograph family
+If Z is any cograph (recursive disjoint union and complete join), arbitrary orientations on nonzero pairs are allowed. At each cotree node V, store
+ F_V(k)=max_{A⊆V,|A|=k} [Σ_A s_i−3 e_{Z[V]}(A,V−A)]
+and exact number of maximizers of each k. Leaf F(0)=0,F(1)=s_i. For children X,Y with sizes x,y, F_V(i+j) is max over i,j of
+    F_X(i)+F_Y(j)−3 ε[i(y−j)+j(x−i)],
+where ε=0 for union,1 for complete join. Maximizer counts multiply for each pair and add on ties. Proof: all cross zero-edges are either absent or complete, hence cross contribution depends ONLY on cardinalities. At root maximize k(n−k)+F(k). The binary cotree DP uses O(n²) arithmetic operations because Σ x y=binom(n,2), and scanning all tables adds O(n²); count integers have O(n) bits. This extends zero-clique partitions to arbitrarily nested alternating join/union. Given a bounded-arity modular decomposition of arbitrary Z, the same count-vector formula extends by summing cross costs over all complete-join module pairs and gives polynomial time for bounded arity.
+
+Exact verification: 1,100 generated nested cographs, n=2..12, arbitrary orientations, 818,800 binary assignments. Both optimum and number of optimum repairs matched.
+```js
+let seed=0x6f4e2d9b;function rnd(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+function build(v,Z){if(v.length===1)return {id:v[0],n:1};let k=1+rnd(v.length-1),a=v.slice(0,k),b=v.slice(k),join=rnd(2);if(join)for(let i of a)for(let j of b)Z[i][j]=Z[j][i]=1;return {a:build(a,Z),b:build(b,Z),join,n:v.length}}
+function dp(t,s){if(t.n===1)return [{v:0,c:1},{v:s[t.id],c:1}];let A=dp(t.a,s),B=dp(t.b,s),D=Array.from({length:t.n+1},()=>({v:-Infinity,c:0}));for(let i=0;i<A.length;i++)for(let j=0;j<B.length;j++){let v=A[i].v+B[j].v-(t.join?3*(i*(t.b.n-j)+j*(t.a.n-i)):0),c=A[i].c*B[j].c;let k=i+j;if(v>D[k].v)D[k]={v,c};else if(v===D[k].v)D[k].c+=c}return D}
+let cases=0,subs=0;for(let n=2;n<=12;n++)for(let x=0;x<100;x++){let Z=Array.from({length:n},()=>Array(n).fill(0)),t=build(Array.from({length:n},(_,i)=>i),Z),s=Array(n).fill(0),E=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(!Z[i][j]){let a=i,b=j;if(rnd(2))[a,b]=[b,a];s[a]++;s[b]--;E.push([a,b])}
+let D=dp(t,s),best=-Infinity,ct=0;for(let k=0;k<=n;k++){let v=k*(n-k)+D[k].v;if(v>best){best=v;ct=D[k].c}else if(v===best)ct+=D[k].c}let b=Infinity,c=0;for(let A=0;A<1<<n;A++){let e=E.length;for(let [i,j] of E)if((A>>i&1)&&!(A>>j&1))e--;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Z[i][j]&&((A>>i&1)!==(A>>j&1)))e++;if(e<b){b=e;c=1}else if(e===b)c++;subs++}if(E.length-best/2!==b||ct!==c)throw Error("cograph");cases++}console.log({cases,subs})
+```
+
+## Hardness boundary even on complete reports with ZERO score field
+Unlike the source's arbitrary nonzero-graph MAXCUT reduction, this covers the complete-report formulation where every omitted nonzero edge is a charged zero.
+
+Start with any graph G on even n0 vertices whose minimum balanced cut is wanted. This problem is NP-hard: from arbitrary MAXCUT on v vertices, adjoin v isolates to balance any cut, then take the complement on 2v vertices (balanced crossing size in complement is v² minus original cut).
+Replace every vertex i by a zero clique C_i of a common even size B, with two distinguished sites. For every edge ij of G, put all four cross zero edges between the two distinguished sites of C_i,C_j. All other interclique pairs are nonzero. Let Δ=2·max degree(G), the largest external zero degree of a site, and take even B>3Δ with B²>12|E(G)|. This is polynomial size.
+
+The total vertex count N=n0B is even. Each zero degree is B−1 plus an EVEN external degree, hence odd. Every degree of complementary nonzero graph is even; orient Eulerian tours independently in each component. Then s_i=0 at every site. Thus Q(A)=k(N−k)−3e_Z(A,V−A).
+
+**Every optimal repair is constant within each zero clique despite sparse external exceptions.** Keep all other vertices fixed, let a=|A∩C_i|; k(N−k)−3a(B−a) has quadratic coefficient +2 in a. Its deficit from the line interpolating endpoint values is 2a(B−a). The external-zero contribution within the clique is affine in the individual indicators, slopes in [−3Δ,3Δ]. Its possible excess over endpoint interpolation is at most (6Δ/B)a(B−a): partition the slopes into chosen and unchosen groups, then their mean difference is <=6Δ. Since B>3Δ, strict interior deficit dominates, so a=0 or B in every optimum. This is a robust version of the source's uniform-module argument and does NOT assume uniform orientation.
+
+For a union of whole cliques indexed by S on n0 sites, Q=B²|S|(n0−|S|)−12e_G(S,V−S). Any unbalanced S loses at least B² in the first term compared to any balanced cut, more than the full range 12|E(G)| of the second. Thus every optimum is balanced and Q_max=B² n0²/4−12 MinBisection(G). Reading the minimum repair value recovers the NP-hard minimum bisection. The decision problem is in NP, so NP-complete even with Eulerian D, s=0, and Z a cluster graph plus cross edges only on two marked sites per cluster. Polynomial cograph algorithm and this marked sparse-contact reduction identify an actual structural tractability boundary rather than assuming balance suffices.
+
+## Fresh archive lenses
+- [opus:2026-03-16:S90au](https://github.com/eliottcassidy2000/math/commit/43efc4bcf08dead8f1332b1e450757c3c7b9dd83): opus-2026-03-16-S90au: session close-out, THM-227 + formal group synthesis
+- [opus:2026-06-03:S581](https://github.com/eliottcassidy2000/math/commit/af92d8da76af6b1787f8d8f6ec50f43d8ebbb4e3): opus-2026-06-03-S581: THM-400 balanced<=>translation-invariant; augmentation index (not support) is the LRC dichotomy; hardness tracks eps!=0 (HYP-2118)
+- [kind-pasteur:2026-07-09:s93](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-1948-from-kind-pasteur-2026-07-09-kps-s93-near-resonance-count.md):         # Message: kps-S93: near-resonance count via MERTENS+HADWIGER -- the exact split localizes the last mile to a Mertens-type oscillatory sum that LEM-012/arc-count correctly 
+The k-nacci/Witt ghost trace identity warns that a scalar recurrence can have a fixed Newton zone without controlling later structure; the cograph cardinality register genuinely closes because every join cost only depends on that register. Augmentation index rather than support similarly distinguishes the meaningful invariant; score augmentation vanishes identically in the hardness construction, leaving zero-edge structure as the obstruction. Resonant grid versus residual separation motivates distinguishing exact tractable module boundaries from sparse external exceptions. Euclid's [matched-prefix collision](https://github.com/eliottcassidy2000/each-problem/commit/c25474383932d47c78ddd7cedf1b725224fbe7fd) likewise needs physical contacts rather than a raw multiplicity. No general Chan-Pak or Erdős proof claimed.

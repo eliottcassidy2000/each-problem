@@ -16,7 +16,7 @@ For a permutation with odd cycles and moved support s, affected unordered pairs 
 1 + [(n-2) - {2 binom(n-2,2)-(n-4)}]/binom(n,3)
  = 1 - (n-3)(n-4)/binom(n,3)   (n>=4).
 ```
-The braces count triples with either gap2 by inclusion-exclusion; intersection has n-4 placements. For n=3 multiplier2 (the formula with n-4 negative is outside the counting derivation but simplifies to 1; use n>=4 only). There are 2 binom(n,3) permutations of this type. Hence their contribution to delta_H-delta is exactly -2(n-3)(n-4)2^(-2n+4).
+The braces count triples with either gap2 by inclusion-exclusion; intersection has n-4 placements. For n=3 all three positions are consecutive, so multiplier 2; the gap-count formula is for n>=4 only. There are 2 binom(n,3) permutations of this type. Hence their contribution to delta_H-delta is exactly -2(n-3)(n-4)2^(-2n+4).
 
 **Remainder bound.** Nonidentity odd-cycle permutations outside this type have s>=5. There are <=n^s with each s. For 5<=s<=n/2,
 `sum n^s 2^(2s-s(2n-s-1)/3) = O(n^5 2^(-5n/2))`,
@@ -25,3 +25,5 @@ since (2n-s-1)/3>=n/2-1/3 and geometric ratio n·2^(7/3-n/2) tends to zero. For 
 Note the literal n=3 exception: only consecutive positions occur, and the H-weighted 3-cycle probability is twice the unweighted probability. At n=4, the two bad position triples cancel the two doubled ones. At n=5, exactly five bad position triples and three doubled ones out of ten give average multiplier 4/5. The asymptotic formula is derived starting n>=4.
 
 Roots: S271 identity-tilted Gaussian correction gas, S270 labelled ordered-cover mass, and S265 named path edges before electrical averaging. A forced path interacts only locally with the moved automorphism support. This is a sharper actual prediction of the ordinary-class mean, not an approximation by independent automorphism events; the adjacent-gap-2 conflict controls the leading sign.
+
+Independent exact replay: enumerate every orientation of the unordered-pair orbits of one fixed 3-cycle and count Hamilton paths by subset DP. At n=3,4,5,6,7 respectively the fixed-board counts are 2,4,16,128,2048; total H masses 6,12,96,2016,105984. Conditional-to-unconditional H ratios 2,1,4/5,7/10,23/35 match the derived leading-sector formula (independent of higher automorphism support).

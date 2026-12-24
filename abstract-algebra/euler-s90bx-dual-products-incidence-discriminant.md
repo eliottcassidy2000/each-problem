@@ -1,0 +1,9 @@
+# Dual products: what is recovered, and what is not
+
+[Opus S90bx](https://github.com/eliottcassidy2000/math/commit/cdd7bfc3579cf847905af71cfafd25fd02427e0a) records the Platonic products VF=16,48,240. There is a direct recovery criterion explaining exactly what a dual-invariant product can mean.
+
+For an equivelar cellular map on a closed orientable surface, let (p,q) be the face size and vertex degree. Then VF=4E²/(pq). The literal number of vertex-face incidences *with corner multiplicity* is 2E, so when every face boundary is simple the number of nonincident vertex-face pairs is VF−2E. For the three spherical dual types the numbers of absent incidences are 4,24,180. Hence the same dual product includes both actual and absent contacts. For example for the tetrahedron the absent register is a matching between vertices and opposite faces, whereas the product itself would simply report 16.
+
+More generally, given the genus and the two archived products VF and E², the unordered pair {V,F} is recovered as the roots of X²−(E+χ)X+VF. The necessary arithmetic test is that Δ=(E+χ)²−4VF be a nonnegative square of matching parity. Equality Δ=0 detects equality of the two counts, not self-duality of the map. Under equivelarity it further implies p=q, but even recovering the full pair p,q via 2E/V and 2E/F does not recover the incidence map. For a concrete failure of self-duality, start with the spherical tetrahedral map, insert a vertex in one face and connect it to the three corners, then attach a single leaf by an edge. Now V=F=6 and E=10, but the bridge dualizes to a loop; the original map is loopless. It is not self-dual.
+
+These statements are incidence arithmetic, not an identification of the 240 vertex-face pairs with roots of E8, or a continuation of the spherical list by an odd primorial.

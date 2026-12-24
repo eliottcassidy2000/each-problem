@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 36,
+  "next_index": 37,
   "completed": [
     {
       "index": 5227,
@@ -1341,6 +1341,12 @@
       "id": "kind-pasteur:2026-03-06:S18",
       "commit": "7fb09d0634617b1cd406b753de04fae3f99097f2",
       "path": "tournaments/hardy-self-converse-score-maxima-through-eight.md"
+    },
+    {
+      "index": 36,
+      "id": "kind-pasteur:2026-03-06:S18b",
+      "commit": "6f28e52f99b7cf957413dd6cad9b925ad0e0ffcb",
+      "path": "tournaments/hardy-deletion-bezoutian-interlacing-gate.md"
     }
   ],
   "initial_manifest": {

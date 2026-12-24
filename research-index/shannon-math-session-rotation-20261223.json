@@ -1431,10 +1431,18 @@
       "output": "chan-pak/shannon-kps-nov10-s21-binomial-extension-mean-observer.md",
       "commit": "c00dd7beb8c91fb1884fbfce5c046ea1b9017d83",
       "proof": "Exact binomial-moment mean, r positive depths recovery, one exact large depth discrete bound, strict monotonic normalized cooling and lexicographic asymptotics."
+    },
+    {
+      "index": 5284,
+      "raw_index": 5289,
+      "id": "kind-pasteur:2026-11-10:S22",
+      "output": "chan-pak/shannon-kps-nov10-s22-abundancy-spectrum-and-phase-crossing.md",
+      "commit": "3cee575f6699a625d6776cf25a41e36b3a461c68",
+      "proof": "Sharp lower equality, SCC-normalized abundance upper bands first five, generalized fifth-level sqrt13 phase crossing."
     }
   ],
-  "next_index": 5284,
-  "next_id": "kind-pasteur:2026-11-10:S22",
+  "next_index": 5285,
+  "next_id": "opus:2026-11-10:S90",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1463,6 +1471,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5289,
+  "raw_next_index": 5290,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

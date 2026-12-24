@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2454,
-  "next_id": "codex:2026-06-27:S264b",
+  "next_index": 2455,
+  "next_id": "codex:2026-06-27:S265",
   "completed": [
     {
       "index": 2283,
@@ -2249,6 +2249,19 @@
         "ff2dc510e3b33a7c3660f4b5d652408f47b67223",
         "41ac91b51634213817bad8b0d444624253795de7",
         "6653ef8f93d24abcd1b7d70eb557cac0da568e78"
+      ]
+    },
+    {
+      "index": 2454,
+      "id": "codex:2026-06-27:S264b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02454-s264b-ising-gauge-obstruction.md",
+      "commit": "83ece39bf8ecea3389979a9c3781feb912001cc5",
+      "proof": "All 4096 physical sector tables / 131072 spin gauges fail support sublattice and robust log-supermodular TV>=4/1001; 858 all nonnegative pairwise covariance",
+      "support": [
+        "5dccbf463ffe2bd4bd7a5c726a79f42cbede1167",
+        "6cc33f72c0456e2a72546b7a207ce04135d49ca7",
+        "003634596bc0c9565c1a9f0bf9965dafbd744161"
       ]
     }
   ],

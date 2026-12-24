@@ -1,0 +1,24 @@
+# S6102 — exact self-affine joint real image of the balanced apex controller
+
+**Proved.** In the archived fixed-modulus balanced-prefix/suffix construction, each real observable separately covers its full interval, but the simultaneous normalized pair (2^(−n)H,3^(−n)Q_2) has a much smaller limiting image. Fix any compatible modular target and allowed order parity. Along the specified long-prefix balanced charts the set of limit pairs is exactly
+F ∪ diag(1/2,1/3)F,
+F = {(Σ_{j≥1} b_j 2^(−j), Σ_{j≥1} b_j (2/3)^j): b_j∈{0,1}, b_1=1}.
+This compact set has exact box dimension log₂(8/3)=1.415037499… and zero planar area. Almost every x (all nondyadic x in its horizontal range) has a unique vertical value on each chart. Thus two separate real-window theorems cannot be promoted to joint independent real-height and slot targets by merely running their existing controller on the same suffix. This is a restricted chart obstruction, not a bound on all strong apex tournaments.
+
+Source [November 23 balanced-window construction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_heegner_absolute_targets_20261123/BALANCED-WINDOWS.md).
+
+## Exact joint limit
+
+The source uses a bounded middle correction W_0 (length bound independent of suffix and compatible target), arbitrary suffix T ending I, and one of two long prefixes O^a or OI^a. Write W=W_0 T and m=|W|. Both scaled height formulas read the same reversed contact digits of W, with I encoded as 1. In first mode the limiting coordinates are the binary and base-3/2 fractional reads
+x_W=b_binary/2^m, y_W=b_(3/2)/(3/2)^m.
+The errors tend to zero uniformly when a,m→∞, by the source's explicit bounds O(2^(−a)) and O((2/3)^a+n(2/3)^n). In second mode the two reads scale by 1/2 and 1/3; the extra constant in each expression tends to zero as m→∞. Thus every convergent sequence of chart outputs has a limit in the stated union, using a diagonal subsequence of reversed digits (or compactness of the binary product space). Conversely take any b with b_1=1, prescribe its first k bits as the reversed suffix, and use the source's admissible parity and modular correction construction with both prefix and suffix lengths going to infinity. The read errors and tail weights tend to zero. This realizes every point of both sets as a limit at the fixed modular target.
+
+Nondyadic binary x uniquely determines b and hence y. At an interior dyadic x there are two expansions, potentially giving two different vertical values. The first chart has x-range [1/2,1], the second [1/4,1/2], so overlap only on their common boundary. All vertical coordinate ranges separately are the source's intervals because the ternary-scale tails overlap.
+
+## Exact box dimension, not assumed Hausdorff equality
+
+Put r=2/3 and ε=2^(−k). Fix one k-digit prefix with first digit one. Its x varies inside a binary interval of width ε. Its y-tail varies over the complete interval [0, r^(k+1)/(1−r)]=[0,2r^k], because two copies at each digit overlap (r>1/2). The full image of this cylinder therefore lies in a rectangle ε by 2r^k and projects onto its entire vertical interval. There are 2^(k−1) such rectangles with disjoint horizontal interiors. The number of axis-aligned ε-square boxes required to cover F is at most a constant times 2^k(1+r^k/ε). Conversely each cylinder needs at least 2r^k/ε boxes by its vertical projection; an ε-wide box can intersect at most two horizontal interiors (or at most three closed intervals including endpoints), giving a matching lower bound up to an absolute constant. Hence N_ε(F)=Θ((4r)^k)=Θ(ε^(−log₂(8/3))). Monotonicity extends to general ε→0; fixed nonsingular diagonal scaling and finite union preserve the box dimension. Since log₂(8/3)<2, planar area is zero. This does not assert the exact Hausdorff dimension or the measure of a finite-height layer.
+
+An explicit joint test follows: fixing the first k binary digits of a nondyadic target pins the y-coordinate to one interval of length 2(2/3)^k. Any pair separated from the compact union by a positive distance fails for all sufficiently long balanced charts at the modular target, regardless of individual scalar windows.
+
+Three archive hooks: the guarded middle correction independent of suffix, the two prefix modes, and the base3/2 fork exponent. [Cauchy's exact decimal-grid phase fibre spectrum](https://github.com/eliottcassidy2000/each-problem/commit/0de67a78269d500e569a66d13858c6b6bae4c198) likewise distinguishes exact simultaneous occupancy from its marginals; here the same physical digit stream makes the real two-coordinate image self-affine. The unresolved exact-target step requires a genuinely independent control or different chart, not just higher modular precision. No Chan–Pak or π result is inferred.

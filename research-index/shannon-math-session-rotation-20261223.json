@@ -935,10 +935,18 @@
       "output": "tournament-reconstruction/shannon-s192-all-apex-boundary-tail-and-extreme-law.md",
       "commit": "9126491213e5b46d1caf2c11076432ad8eff33be",
       "proof": "All fixed-r subset renewal tails and exact Mellin/log-periodic product law; sharp almost-sure nested and strong-time polynomial excursion depths; 5.6M subset recurrence controls, generalized interval real-root finite lead."
+    },
+    {
+      "index": 5222,
+      "raw_index": 5227,
+      "id": "S193",
+      "output": "chan-pak/shannon-s193-saturated-triangle-repair-tensor.md",
+      "commit": "37c1a81a1d151e7f36b95ca28c8909fd7a94e4f2",
+      "proof": "All-order saturated triangle seam contraction mod3, sharp ceil(k/2) projective types, quadratic row rank tariff; 332 skeleton controls."
     }
   ],
-  "next_index": 5222,
-  "next_id": "S193",
+  "next_index": 5223,
+  "next_id": "S194",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -967,6 +975,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5227,
+  "raw_next_index": 5228,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

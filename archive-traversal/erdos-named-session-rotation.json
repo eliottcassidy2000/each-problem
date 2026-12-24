@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2405,
-  "next_id": "codex:2026-06-26:S219",
+  "next_index": 2406,
+  "next_id": "codex:2026-06-26:S220",
   "completed": [
     {
       "index": 2283,
@@ -1612,6 +1612,19 @@
         "2a46230d02e509ebd35eb623bcfc38fa91631886",
         "3040eabbbb299f9bd4f6a1a6479286c435acbfe4",
         "c67ebff44df2c196a1b1c875fb08009ad94b5fb9"
+      ]
+    },
+    {
+      "index": 2405,
+      "id": "codex:2026-06-26:S219",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L45601",
+      "output": "tournament-metagraph/erdos-named-02405-s219-twin-skeleton-cycle-index.md",
+      "commit": "4af6d8b276fb904c115beb9ea26adc133b64d722",
+      "proof": "Unique twin-run skeleton, exact rooted clone fibers, ordinary and anti cycle-index inversion; SC6 twinfree 4 of 12.",
+      "support": [
+        "01c4e9ae2572610f78edcb5c96b80fdf53f551a2",
+        "a0bc7ebea779a4946031508c08aa239f4f313f3b",
+        "07ba1d9cf365344d87530b2c39a252b1843d218a"
       ]
     }
   ],

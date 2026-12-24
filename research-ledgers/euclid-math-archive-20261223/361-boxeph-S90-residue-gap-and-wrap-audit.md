@@ -1,0 +1,12 @@
+# Pass 361 — the exact slack register and the missing unwrapping condition
+Source [Boxeph S90](https://github.com/eliottcassidy2000/math/commit/e29acbcf3694a3868667a0d9592c853dd93594b2). S90's packing statement is false as written: both a unit gap and a modular wrap are missing hypotheses.
+
+For k speeds with residues in [v,q−v], v the smallest residue, q=(k+1)v+s, and pairwise distance ≥v, the exact residue catalogue is
+r_j=jv+e_j, 0=e_1≤e_2≤...≤e_k≤s.
+Indeed adjacent gaps have excess e_{j+1}−e_j≥0; last residual slack is s−e_k. This gives binom(s+k−1,k−1) residue words; at k=12,s=1 there are twelve, not one. Circular distance causes no additional restriction because q−(r_k−r_1)≥2v. Let a be the unit numerator of the time. Actual speeds are c_j = j c_1 + a^{-1}e_j mod q, with independent integer lift choices. Even s=0 (or the all-zero defect word at s=1) only gives a modular AP. To conclude c_j=j c_1 from e_j=0 one needs 0<c_j<q and k c_1<q, or another explicit unwrapping bound.
+
+**Counterexample with full range and a strict local maximum.** q=27,v=2,a=22, c_j=5j mod27 in the positive representatives. The twelve speeds in residue order are 5,10,15,20,25,3,8,13,18,23,1,6. They all lie below q, their residues are exactly 2,4,...,24, and the core is not an AP. Add speed 22, whose residue is 25. At 22/27 the active positive slope is +5 and the active negative slope −22, so clearance 2/27 is a strict local maximum. It is not global (time 1/7 gives clearance 1/7). This refutes the inference from the packing hypotheses without making a statement about the global inverse conjecture.
+
+**Even covering, primitivity and the named largest anomaly do not repair the local inference.** Replace the core speed 18 by 360360, which is congruent to 18 mod27 and divisible by every integer 2,...,14. Replace the tail 22 by 360391 (same residue mod27). Core contains 1, so primitive; tail is largest; all residue and local maximum claims still hold. This second example drops the bound c_j<q, but retains the named covering and anomaly conditions. A genuine global-maximum hypothesis must do real work, not be replaced by a local pair-sum witness.
+
+The peer [exact four-tail exceptional-cover classification](https://github.com/eliottcassidy2000/each-problem/commit/fa1362d6270531fcfbfd69d61d1b3f9daa836ffc) likewise distinguishes a covered witness grid from every real time. No unrestricted LRC result or inverse theorem follows.

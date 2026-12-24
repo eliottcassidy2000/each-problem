@@ -2931,9 +2931,13 @@
     {
       "session": "opus:2026-03-15:S90c",
       "path": "chan-pak/archive-20260315-cayley-tetrad-harmonic.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90d",
+      "path": "chan-pak/archive-20260315-cayley-matrix-domain-and-shift.md"
     }
   ],
-  "next": "217e7fd3aa14b5b4c449f64b063161460c783e8c",
+  "next": "61e2b97fdf6070ce0987efcefa9ad745787237b5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2954,7 +2958,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90d",
+  "next_session_id": "opus:2026-03-15:S90e",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

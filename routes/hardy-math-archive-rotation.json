@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 100,
+  "next_index": 101,
   "completed": [
     {
       "index": 5227,
@@ -1725,6 +1725,12 @@
       "id": "kind-pasteur:2026-03-07:S39",
       "commit": "39a2af9c8ebd8ba3f7eca08857a9557116726c62",
       "path": "tournaments/hardy-burnside-defect-expansion-all-fixed-layers.md"
+    },
+    {
+      "index": 100,
+      "id": "kind-pasteur:2026-03-07:S39b",
+      "commit": "a8c890b84430977beddcad8c24fb1f827869e139",
+      "path": "tournaments/hardy-drt-four-cycle-defect-triangle-flip-law.md"
     }
   ],
   "initial_manifest": {

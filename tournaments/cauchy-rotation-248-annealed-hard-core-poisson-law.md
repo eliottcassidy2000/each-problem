@@ -1,0 +1,32 @@
+# Rotation 248 — S13: exact annealed hard-core cycle law at fugacity two
+
+Historical source: [March 5 S13](https://github.com/eliottcassidy2000/math/blob/5c8edd32f63b42a394eb23c77f8417ccd3088fc6/03-artifacts/drafts/hard-core-statistical-physics-connections.md). This reopens the nonperturbative hard-core discussion with a precise solvable distribution, not a claim of rapid mixing on a fixed tournament.
+
+**Theorem (exact).** Choose uniformly a pair (T,P) consisting of a labeled tournament on n vertices and a collection of disjoint directed odd cycles of length >=3 in T, each bearing one of two colors. Equivalently, choose T with probability proportional to H(T), and then its colored packing uniformly (by OCF). Let N_1 be the number of uncovered vertices and N_l the number of cycles of each odd length l>=3. Put μ_l=2/l for every odd l including 1. The joint law is that of independent Poisson variables with means μ_l, l<=n odd, conditioned on sum l N_l=n. For a finite marked family A of odd lengths and nonnegative integers r_l with D=sum l r_l, n>=1,
+
+E prod (N_l)_{r_l} = prod μ_l^{r_l} * {1 if D<n; 1/2 if D=n; 0 if D>n}.
+
+In particular the named length-count moments are exactly independent, not merely asymptotically independent, until their total mass reaches the host boundary. Mean uncovered population is exactly 2 for n>=2, and each l<n has E N_l=2/l. For n>2, Var N_1=2. This is an annealed H-size-biased model, not a statement for a uniformly selected T followed by its own Gibbs packing.
+
+**Proof.** A set of counts b_l of total mass n has n!/prod(l^{b_l} b_l!) labeled permutations with those cycle sizes, taking singleton cycles as uncovered vertices. Each required directed cycle uses l distinct arcs, so the orientations of those sum_{l>=3} l b_l arcs have probability 2^{-sum l b_l}; each such cycle has 2 colors. Thus the number of pairs is 2^{binom(n,2)} n! 2^{-n} prod (2/l)^{b_l}/b_l!. The normalizing generating function is F(z)=exp(sum_{l odd} 2z^l/l)=(1+z)/(1-z), whose coefficients f_0=1, f_k=2(k>=1). This proves the conditional independent Poisson identification and, by differentiating marks, the exact factorial moment identity. It also recovers E H(T)=n!/2^{n-1} without path counting.
+
+For arbitrary nonnegative activity lambda and a singleton marker u, the **annealed**, not quenched generating function is
+
+sum E[sum_P lambda^{#cycles} u^{#uncovered}] (2z)^n/n!
+= exp((2u-lambda)z) ((1+z)/(1-z))^{lambda/2}.
+
+Here P is uncolored. This marks the actual unused vertices, instead of replacing the conflict graph by a maximum-degree bound.
+
+**Quantitative finite register.** For a fixed finite set A, let Q_A be the product of independent Poisson(μ_l), l in A. Then at every R>1,
+
+TV(Law((N_l)_{l in A}), Q_A) <= min(1, (1/2) R^{-n} exp(2 sum_{l in A} μ_l R^l)).
+
+Proof: write H_A(z)=exp(-sum μ_l z^l), h_j=[z^j]H_A. For a marked count vector b of mass m, the likelihood ratio against Q_A is exp(sum μ_l) [z^{n-m}] F(z)H_A(z)/2, using zero for negative coefficient index. For k=n-m>=0 the difference of the coefficient from 2 exp(-sum μ_l) is -h_k-2 sum_{j>k} h_j, so its absolute value is <=2 R^{-k} exp(sum μ_l R^l), by coefficientwise absolute majorization of H_A. For k<0 the same bound holds for the coefficient difference. Integrate against Q_A with E R^m=exp(sum μ_l(R^l-1)); the displayed TV bound follows. For fixed A with L=max A, choosing R proportional to n^{1/L} yields exp(-(n/L)log n+O_A(n)). No generic hard-core uniqueness bound would predict these exact low-degree cancellations.
+
+**Checks.** Enumerated every labeled board through n=6, generating actual named directed odd cycles and all disjoint packings, counting both colors. 33,867 board enumerations including n=1, 13 distinct (n,uncovered,k3,k5) cells; each matches the exact integer formula (n=1..6 cell counts 1,1,2,2,3,4). Reproduction JS:
+```js
+function verify(n){let edges=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)edges.push([i,j]);let idx=Array.from({length:n},()=>Array(n));edges.forEach(([i,j],k)=>{idx[i][j]=idx[j][i]=k});let C=[];function gen(a,L){if(L.length>=3&&L.length%2===1){let on=0,off=0;for(let i=0;i<L.length;i++){let u=L[i],v=L[(i+1)%L.length];if(u<v)on|=1<<idx[u][v];else off|=1<<idx[u][v];}C.push([L.reduce((s,i)=>s|1<<i,0),on,off,L.length]);}for(let b=a+1;b<n;b++)if(!L.includes(b))gen(a,[...L,b]);}for(let a=0;a<n;a++)gen(a,[a]);let hist={};let add=(u,k3,k5,w)=>{let s=[u,k3,k5].join(",");hist[s]=(hist[s]||0n)+BigInt(w)};for(let m=0;m<1<<edges.length;m++){add(n,0,0,1);let list=C.filter(([s,on,off])=>(m&on)===on&&(m&off)===0);for(let i=0;i<list.length;i++){let [s,,,l]=list[i];add(n-l,+(l===3),+(l===5),2);for(let j=i+1;j<list.length;j++){let [t,,,v]=list[j];if(!(s&t))add(n-l-v,+(l===3)+ +(v===3),+(l===5)+ +(v===5),4)}}}let fact=n=>{let a=1n;while(n>0)a*=BigInt(n--);return a};let ch=0;for(let [key,h] of Object.entries(hist)){let [u,k3,k5]=key.split(",").map(Number);let expected=fact(n)*2n**BigInt(edges.length+u+k3+k5-n)/(fact(u)*fact(k3)*fact(k5)*3n**BigInt(k3)*5n**BigInt(k5));if(h!==expected)throw Error(n+":"+key);ch++}return {n,boards:1<<edges.length,cells:ch}}
+console.log(Array.from({length:6},(_,i)=>verify(i+1)));
+```
+
+**Archive/peer bridge.** S13's generic tree threshold is a sufficient-class distinction; the fact that an activity exceeds the tree threshold does not on its own prove divergence or intractability for this particular graph. Positive coefficients establish positivity at every positive activity in every finite independence polynomial. [S12's sharp conflict holes](https://github.com/eliottcassidy2000/each-problem/commit/a39ac049519e29e68b3a5de6e931bf46bd6b5b75) and [S270 averaged spine GF](https://github.com/eliottcassidy2000/each-problem/blob/main/routes/cauchy-math-session-rotation.json) suggest retaining the named host budget; S269's fixed-score digit bank suggests marking each length. Lagrange's [sharp full-polynomial counterexample](https://github.com/eliottcassidy2000/each-problem/commit/cfeb8c32ff2bc1b56c4560528970352b2675bc22) shows the full quenched polynomial is already non-real-rooted at order nine. Exact Poisson moment independence above is compatible with that result: averaging under H-tilt changes the question. Parmenides's [nonuniform three-triangle flip census](https://github.com/eliottcassidy2000/each-problem/commit/77c1499b875b0a6d5f5f9eae9b7eb6b0c1e58d76) separates equal height from packing statistics; the marked law tracks those distinct coordinates rather than conflating them. No unrestricted Chan–Pak bound or #P algorithm claimed.

@@ -1,0 +1,11 @@
+# S5: sharp power threshold for mass-admissible Pascal price regret
+
+Historical source [S5](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9), corrected [Pascal boundary](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_pascal_boundary_leaf_section_20261005.md). Keep the exact split w(L,K)=∫r^K(1−r)^L dμ; cost C=∫(1−r)^−1 dμ. The historical beta(1,2) quadratic loss is not the optimal power exponent.
+
+**Theorem.** For N=L+K≥1 put P=(K/N)^K(L/N)^L (0^0=1). For every ε>0 there is a single probability prior μ with finite C and
+w(L,K)/P ≥ 1/[8(N+1)(1+log(4(N+1)))^(1+ε)]
+simultaneously at every counter pair. Conversely any finite-C prior obeys ∑_{N≥0} min_{L+K=N} w(L,K)/P ≤ C and N min_{L+K=N} w(L,K)/P →0. Hence exponent 1 is the sharp infimum for polynomial uniform lower bounds, unattained without a slowly varying loss. This does not imply any integer is rooted.
+
+Proof: normalize the density f(r)=(1+log(1/(1−r)))^(−1−ε) for 0<r<1; its normalizer Z≤1 and its cost is 1/(ε Z) by t=log(1/(1−r)). Let δ=1/(N+1), p=K/N. On the length δ/2 interval r=(1−δ)p+δ t with 1/4≤t≤3/4, both r≥(1−δ)p and 1−r≥(1−δ)(1−p). The likelihood is ≥(1−δ)^N P≥P/4 (indeed ≥P/e). Also 1−r≥δ/4. Integrating the lower density bound on that interval proves the estimate, including endpoints p=0,1. Conversely L=0 gives P=1 and w(0,N) decreasing in N with sum C by monotone convergence. Every decreasing summable sequence has Nw(0,N)→0, by comparing with the last half of its partial sum. In particular even a lower bound c/N eventually is impossible.
+
+A further interpretation: the all-one ray alone proves the harmonic-budget obstruction; the cost-normalized likelihood interval proves the constructive direction without requiring the counters to arise from real integers. Compare the archived Hadamard shell blindness (THM-3417), Mahler residue transport (THM-4072), inverse section discrete-log tower (HYP-9174), and the peer [S88 exact packing split](https://github.com/eliottcassidy2000/each-problem/commit/4a1f96451dc31d926654ba7a0ddede0e1d9e191f): a named-word distribution is not an independent physical-source distribution. This is a prior optimization, not a new Collatz descent certificate.

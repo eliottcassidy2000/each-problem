@@ -25,3 +25,17 @@ Partitions (28,28) and (56) induce A=C_84⊔C_84 versus A=C_168. Both have total
 
 ## Structure bridge
 Fermat's decoder orders real algebraic transformed eigenvalues; the new one reads the *first literal winding* in exactly 42 observer slots. Related to S20av named cycle energy, S20bn partition observer, and [Weil's cat-map exact Smith cycle index](https://github.com/eliottcassidy2000/each-problem/commit/d5c89069c9535d062ec2f4b5f207e74ae36d2ba4): the minimum nonzero winding detects a local period that scalar mass hides. The 42/43 cutoff is mathematical here: half of length84, and the next prime beyond all coefficients' possible prime factors. We do not claim 42 has a universal significance, nor that modular candidate recovery solves the actual three-block splitting problem.
+
+## Exact independent finite replay (Node)
+```js
+const mod=x=>(x%43+43)%43,p=[54,-1,-1];
+let a=new Map([[0,1]]),rows=[];
+for(let k=1;k<=42;k++){
+ let n=new Map;for(let [i,v]of a)for(let j=-2;j<=2;j++)n.set(i+j,mod((n.get(i+j)??0)+v*p[Math.abs(j)]));a=n;
+ rows.push(Array.from({length:57},(_,l)=>{if(!l)return 0;let s=0;for(let [j,v]of a)if(j%(3*l)===0)s+=v;return mod(3*l*s)}));
+}
+let keys=new Set,part=0,miss=0,arr=[];
+function rec(rem,min){if(rem===0){part++;let key=rows.map(row=>mod(arr.reduce((a,l)=>a+row[l],0))).join(",");if(keys.has(key))miss++;keys.add(key);return;}for(let x=min;x<=rem;x++){arr.push(x);rec(rem-x,x);arr.pop()}}
+rec(56,2);console.log({part,distinct:keys.size,miss,sharp:rows.slice(0,41).every(r=>mod(r[28]*2)===r[56]),last:mod(rows[41][28]*2-rows[41][56])});
+```
+Observed {part:75547, distinct:75547, miss:0, sharp:true, last:35}. Thus the modular traces distinguish every candidate, and the 42nd separates the constructed alias pair by 336≡35 mod43.

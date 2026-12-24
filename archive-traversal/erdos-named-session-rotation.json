@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2496,
-  "next_id": "mac-mini:2026-06-27:S64",
+  "next_index": 2497,
+  "next_id": "mac-mini:2026-06-27:S65",
   "completed": [
     {
       "index": 2283,
@@ -2795,6 +2795,20 @@
         "635d41f6aa5023b4c74b88979681c347dfa6f066",
         "e3c1fe2676a248bc1f0d310156e7f3e6cc839426",
         "27482083708e624a4c9ec4ca6506a649d199b276"
+      ]
+    },
+    {
+      "index": 2496,
+      "id": "mac-mini:2026-06-27:S64",
+      "source": "37367fe648ec47f3f92024b3b717930e7f6b6ee5",
+      "research_source": "4cbb26ec07f17e622be631249346e7ef50c194ea",
+      "output": "lonely-runner/erdos-named-02496-mac-mini-s64-all-even-clock-triple-extremality.md",
+      "commit": "9a36c7c2ee26869fba14dfcfea1c6639e45b12ee",
+      "proof": "All-even H>=6 symbolic pair/triple optimum via spanning-tree overlap; 810939 controls. Critical pole tilt lambda/log n -> truncated exponential on [0,2]",
+      "support": [
+        "f552c4ef2d1f2df15c84b44ed11e4d02cae15d65",
+        "3cf4cebe8c1cc17da445c3cfb572763114631239",
+        "1d6de6872087f3f23b46afa486ad715d4088a58c"
       ]
     }
   ],

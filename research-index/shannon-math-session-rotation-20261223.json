@@ -1847,10 +1847,18 @@
       "output": "chan-pak/shannon-s280-one-count-radix-probe-sharp-scale.md",
       "commit": "036db76ad7f8794d3b6261cd19302ad6a712181b",
       "proof": "Explicit one-count radix probe 10^k10^k, exact collision scale 2X+4, optimal leading length 2log2 B; 156752 bounded cone decodes, 18 literal graph controls."
+    },
+    {
+      "index": 5336,
+      "raw_index": 5341,
+      "id": "S281",
+      "output": "chan-pak/shannon-s281-bounded-fusion-observer-three-count-compression.md",
+      "commit": "fe2a51b14f274c3d4089813a58a81e14c8c47427",
+      "proof": "One physical prepared receiver observation, bounded seven-coordinate fusion carrier from 3 counts vs 7 tiny probes; optimal read count on formal one-apex context box; 60000 exact five-coordinate+signed and 60000 receiver checks."
     }
   ],
-  "next_index": 5336,
-  "next_id": "S281",
+  "next_index": 5337,
+  "next_id": "S282",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1879,6 +1887,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5341,
+  "raw_next_index": 5342,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

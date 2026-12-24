@@ -2743,9 +2743,13 @@
     {
       "session": "opus:2026-03-14:S89c",
       "path": "chan-pak/archive-20260314-compatibility-poisson-power.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S112",
+      "path": "chan-pak/archive-20260315-cayley-pointing-duality.md"
     }
   ],
-  "next": "bce4958729042035671bf23dfce0477f3591f2a3",
+  "next": "876a536d91a16a191825135afc292f72eb4ca883",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2766,7 +2770,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S112",
+  "next_session_id": "kind-pasteur:2026-03-15:S116b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

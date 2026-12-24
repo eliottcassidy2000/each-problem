@@ -268,3 +268,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 114 · 3825 · Boxeph July16 S44 · [exact multi-owner CRT separator](https://github.com/eliottcassidy2000/each-problem/commit/b8c63f61cbdd66fb01692d976f8a7525a1e4f323) · second-largest prime exponent is minimal universal phase; seven cores, 140 literal integrations, 26,460 residue checks; 260,275,015 period compressed to seven phase rows plus 665 entries. Per-core literal-cover result, not global LRC. Next chronological descriptor.
+
+
+- Pass 115 · 3826 · Boxeph July16 S45 · [reflection kernel and fifth-order affine marginal trade](https://github.com/eliottcassidy2000/each-problem/commit/3bce56884c69904f9ab3ff6334514a31c8e166bc) · general q exact miss-bit degree q−2; 7-sector affine invariant P± share uniform every proper marginal yet F6 differs 22/117649. 16,807 shift states and 12,005 marginal entries. Abstract distribution space, not actual runner counterexample. Next S46.

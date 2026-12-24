@@ -1875,9 +1875,13 @@
     {
       "session": "opus:2026-03-08:S45",
       "path": "tournament-tiling/archive-mar08-opus-s45-relative-two-sided-defect.md"
+    },
+    {
+      "session": "opus:2026-03-08:S48",
+      "path": "tournament-tiling/archive-mar08-opus-s48-odd-even-switching-section.md"
     }
   ],
-  "next": "8fcad820401c5470f088d979f8b533a4b3fb1d2f",
+  "next": "7a67388a3d1f75968e9a58b73220ebe8f01bc294",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1898,7 +1902,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-08:S48",
+  "next_session_id": "opus:2026-03-08:S49",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

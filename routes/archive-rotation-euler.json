@@ -2651,9 +2651,13 @@
     {
       "session": "opus:2026-03-14:S71s",
       "path": "chan-pak/archive-20260314-golden-activity-integer-read.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71t",
+      "path": "chan-pak/archive-20260314-first-golden-split-witness.md"
     }
   ],
-  "next": "9e28ca545304f34b4e703047d3c140bf559a3dce",
+  "next": "b19230bb50617a6fd0c948505e100546ead9a846",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2674,7 +2678,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71t",
+  "next_session_id": "opus:2026-03-14:S71u",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

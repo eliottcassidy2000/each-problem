@@ -26,3 +26,6 @@ Direct enumeration of every k mod 2s at a=0,...,12 matches the gcd test; only a=
 Archive roots: S263 infinitely independent Fermat response species, S252 Fermat lift budget, S292 primitive CRT avoidance. Fermat's S6064 two conjugate norm clocks and Hardy's S309 migrating coprime reference count show the same need to read a specific actual modular receiver. Here the order is exactly a power of two and the entire bad phase bank collapses into a single gcd.
 
 No proof that there are exactly five Fermat primes, nor an unrestricted Chan–Pak proof. The target family and legal return geometry are inherited; the complete Fermat-phase criterion and near-one density are the new result.
+
+### Additional exact replay
+The same fast gcd check extended to a=16,17,18,19 (modulus at a=19 has 524,289 bits). All four gcds equal 1, so all k are certified on every rung a=0,...,19 except a=2's single excluded phase. No primality assertion follows.

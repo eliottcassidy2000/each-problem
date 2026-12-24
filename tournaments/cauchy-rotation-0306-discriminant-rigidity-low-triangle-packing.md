@@ -1,0 +1,32 @@
+# S15 extension: exact discriminant rigidity at every order with triangle-packing number at most two
+
+Pinned source [opus Mar6 S15](https://github.com/eliottcassidy2000/math/commit/ef3dceba78e62e82f3705663b4032536eb57b922), THM-021. The elementary discriminant proof is not restricted to n<=8, and its equality case has a complete structural classification. Let I(T,x)=sum alpha_k x^k count collections of vertex-disjoint directed odd simple cycles length>=3 (same Omega graph as archived).
+
+## Triangle-packing equivalence and real-rootedness
+
+Every directed odd cycle contains a directed triangle on its vertex set: if a tournament has no directed triangle, its arc ordering is transitive (x→y→z forces x→z) and it has no cycle. Replacing each member of a disjoint odd-cycle collection by such a triangle preserves disjointness. Hence the maximum number of disjoint odd cycles is precisely the maximum number of disjoint directed triangles.
+
+If this packing number is <=2, the disjointness graph D, with actual odd directed cycles as vertices and vertex-disjointness as edges, is triangle-free. Mantel's theorem says alpha_2<=alpha_1²/4. This works with ALL cycle lengths directly, including 3–5 pairs: no separate AM-GM step is needed. Thus the degree-two polynomial has two real negative roots (when alpha_2>0); degree one has one negative root; the constant case is vacuous. Moreover if L cycles have no disjoint partner, remove these isolated vertices before applying Mantel:
+alpha_1²−4alpha_2 >= L(2alpha_1−L).
+In particular one isolated cycle strictly separates the two roots.
+
+## Elementary long-cycle lemma and equality
+
+A strongly connected tournament on s>=3 has a directed cycle of every length 3..s. Proof: begin with a directed triangle. Given a cycle C of length l<s, if an exterior vertex has both an incoming and outgoing arc to C, some consecutive cycle vertices straddle its two directions and one can insert it. Otherwise the exterior vertices are split into A beating all of C and B beaten by all of C. Both sides must exist by strong connectivity, and some b→a from B to A must exist (otherwise no path from C to A). Take any l−1 consecutive vertices of C and attach b,a after them to form an (l+1)-cycle. Iterate. Therefore every cyclic SCC has an odd cycle covering all its vertices except possibly one. Inside that SCC it has no disjoint odd-cycle partner.
+
+Suppose alpha_2>0 and packing number <=2. Equality alpha_1²=4alpha_2 is possible exactly when D is complete balanced bipartite, by Mantel equality. If there is just one cyclic SCC, its long odd cycle is isolated in D and equality impossible. If there are at least three cyclic SCCs their triangles give three disjoint cycles, contradicting the hypothesis. If exactly two cyclic SCCs, each must have packing number one, for otherwise adding a cycle from the other gives three. All cycles within either SCC intersect, and all cross-SCC cycles are disjoint. D is simply K_{c,d} where c,d are the two odd-cycle counts. Thus:
+* Nonconstant quadratic I has repeated root iff T has exactly two cyclic SCCs, each with triangle-packing number1, and their odd-cycle counts c=d.
+* Then I=(1+c x)^2, repeated root -1/c.
+* This statement covers arbitrary order, even SCCs with large support but bounded packing.
+
+For n<=8, a cyclic SCC of size>=5 contains a directed 5-cycle, and if it were paired with another cyclic SCC of size3 at n8, it has strictly more than one odd cycle (contains both a triangle and a 5-cycle). Strong order3 has exactly one cycle; strong order4 has exactly two triangles, as follows from score sequence (1,1,2,2) and C3=binom(4,3)−sum binom(d_i,2)=2. Therefore the ONLY nonconstant double-root tournaments through n8 are ordered sums of two directed triangles plus zero, one, or two singleton SCCs, or two strong order4 SCCs. The first family I=(1+x)^2, second I=(1+2x)^2. At n6 it gives the archived unique iso type; at n7 three positions for the singleton; at n8 six ways to place the two singleton SCCs among the two triangles, plus the two-strong-four type. All component orders here are ordered, not sets; the possible SCC words count 1,3,7 for n6,7,8.
+
+## Arbitrary-order extension and a claw dictionary
+
+Odd cycles never cross SCCs, so I(T,x) factors across ordered strong components. Therefore EVERY tournament whose cyclic SCCs each have triangle-packing number at most2 is real-rooted, even with an unbounded global degree. This includes arbitrarily large strongly connected tournaments admitting a feedback vertex set of size2 (any directed triangle must meet the set), not just ordinal concatenations of bounded order.
+
+The archived graph Omega (intersection graph of actual odd cycles) is claw-free exactly when every SCC has triangle-packing number at most2. In one direction a claw consists of three mutually disjoint odd cycles intersecting its center, so all lie in the same SCC; they contain disjoint triangles. Conversely if an SCC has three disjoint triangles, the long odd cycle from the elementary lemma intersects all three (it misses at most one vertex). Its length is at least9 when s>=9 odd, or at least9 when s>=10 even, so it is distinct from each leaf. The induced subgraph on those four cycles is precisely a claw. This establishes the exact scope of the claw-free real-root theorem here, and explains why its application suddenly ceases at n9, without assuming real-rootedness fails there. The actual harder case is a strongly connected tournament containing at least three disjoint directed triangles.
+
+## Reproducibility / scope
+
+For n<=8 the preceding classification can also be checked from the exact [odd-cycle subset DP](https://github.com/eliottcassidy2000/each-problem/commit/0a85f501925f46ef9809e696580a399b920af3e7), which counts actual cyclic orders rather than only supports. Random exploration of 500 labelled samples each at n9,10 found no cubic discriminant counterexample, but that random test is not a certificate or part of the theorem. The deterministic Mantel/SCC argument above is independent of that search. Roots S15 discriminant, S305 all-cycle packing count, S282 strong-block small-alpha census, S265 SCC composition. Peer [infinite mixed strong-block alphabet](https://github.com/eliottcassidy2000/each-problem/commit/a913b369c747a8bbbcc0011aa757b7fd9d0a117a) distinguishes actual strong components from a scalar support set; here component factoring is exactly what extends the real-root guarantee to arbitrary degree. Unrestricted cycle-polynomial real-rootedness and Chan–Pak remain open.

@@ -919,10 +919,18 @@
       "output": "chan-pak/shannon-opus-s80-unbounded-two-run-counter-obstruction.md",
       "commit": "0f26e1d5586b6292e35d2763b42f92eb143708bd",
       "proof": "All literal two-run period lengths, exact Hamming-one odd linear and Hamming-two quadratic counters, all pure-letter macro pairs obstructed. 28/15 invariant closure; 680 coefficient checks."
+    },
+    {
+      "index": 5220,
+      "raw_index": 5225,
+      "id": "opus:2026-11-05:S81",
+      "output": "tournament-reconstruction/shannon-opus-s81-rotation-gauge-holonomy-and-packing.md",
+      "commit": "7bd4d041750317162341706f94d4756a188f9668",
+      "proof": "All-prime-power rotation gauge stabilizer, canonical phase quotient, exact Burnside recursion and joint spectrum divisibility. 4096 boards, 500 additional period controls; concurrent flip census credit, 21 minimal joint fixed menus."
     }
   ],
-  "next_index": 5220,
-  "next_id": "opus:2026-11-05:S81",
+  "next_index": 5221,
+  "next_id": "S192",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -951,6 +959,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5225,
+  "raw_next_index": 5226,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

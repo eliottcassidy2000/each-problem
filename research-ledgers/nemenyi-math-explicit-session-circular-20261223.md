@@ -516,4 +516,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 243 | 5272 | opus:2026-11-10:S90 | [Interaction third-limit family](../chan-pak/nemenyi-opus-20261110-s90-interaction-third-limit.md) — 483a75d2347a1a63589216354bf4b934b5cf6f4d |
 
-Current next index **5273 = opus:2026-11-10:S91**, completed **243/5432**.
+| 244 | 5273 | opus:2026-11-10:S91 | [Singular-series correlation](../chan-pak/nemenyi-opus-20261110-s91-singular-series-correlation.md) — b19a5d9d6c278dc44d41456f7a068913b5fff402 |
+
+Current next index **5274 = S238**, completed **244/5432**.

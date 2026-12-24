@@ -41,7 +41,7 @@ function shell(N,k){
  let pop=Array.from({length:128},(_,i)=>i.toString(2).replace(/0/g,"").length);
  let stats={},examples={},count=0;
  function comb(left,index,E){if(!left){let h=Array(7).fill(0);for(let cell of cells){let cov=0;for(let e of E)cov|=cell.s[e];h[7-pop[cov]]+=cell.w}let r=roots(h),key=r.neg+","+r.zero;stats[key]=(stats[key]||0)+1;examples[key]??={E:E.slice(),h,r,D};count++;return}
- for(let i=index;i<=N-left;i++)comb(left-1,i+1,[...E,i]);}
+ for(let i=index;i<=N-left+(N==14?1:0);i++)comb(left-1,i+1,[...E,i]);}
  if(N==14)comb(k-1,1,[0]);else comb(k-2,1,[0,N]);
  return {N,k,count,stats,examples};}
  for(let k=8;k<=13;k++)console.log(shell(14,k));

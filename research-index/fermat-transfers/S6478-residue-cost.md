@@ -1,0 +1,7 @@
+# Bounded Pollock trade with prescribed parameter and translation residues
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_pollock_moore_overnight_20261201/POLLOCK.md
+
+The source gives 5-term equal-first-and-second-moment lists X(a,c),Y(a,c) with displacement (1,1,1,-1,-2), gap h=a²+c for F(z)=(z³-z)/6. Let M>=1 and prescribe a congruence a≡A mod M and a common translation z≡Z mod M. For any h>=1 set c=h-a². Choose the first 91 consecutive terms of the arithmetic progression a≡A mod M above floor(sqrt(h)). Each pair of the ten entries has a nonzero difference polynomial in a of degree <=2 (source), so at most 90 integers can be forbidden. Choose an admissible a. Then |a-sqrt(h)|<=91M+1, |c|<=2(91M+1)sqrt(h)+(91M+1)^2. Translate both lists by the least z≡Z mod M making every entry >=2; this does not change h or the equal moments, and keeps all ten distinct. All entries have size O(M sqrt(h)+M²), giving height O((M sqrt(h)+M²)^3). For fixed M this retains the optimal bounded-edit exponent 3/2. It also keeps the prescribed index residues exactly: c≡h-A² and translation≡Z. It realizes the two-parameter family of index residue patterns supported by the source chart, not arbitrary prescribed residue patterns or arbitrary starting height. The nonlinear residue constraint is explicit, unlike an independent CRT assignment.
+
+This is a joint height/residue transfer within the five-index edit model; it does not establish Pollock.

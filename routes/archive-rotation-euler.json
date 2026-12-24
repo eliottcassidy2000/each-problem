@@ -3295,9 +3295,13 @@
     {
       "session": "opus:2026-03-16:S90ad",
       "path": "abstract-algebra/euler-s90ad-cayley-log-branch-boundary.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ae",
+      "path": "abstract-algebra/euler-s90ae-zero-mode-and-ensemble.md"
     }
   ],
-  "next": "66c22075347055f50c321101bf0d1547b02aaf32",
+  "next": "4eca8a21d5c5881fee9ef5c428402015c6101504",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3318,7 +3322,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90ae",
+  "next_session_id": "opus:2026-03-16:S90af",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

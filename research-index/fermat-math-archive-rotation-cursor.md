@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **400/7425**. Next expanded **6336**, base 1634 pollock_49_square_phase_two_guard_20261129. Wrap at 7424→0 until 5936.
+Completed **405/7425**. Next expanded **6341**, base 1639 quintic_pollock_29_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -426,3 +426,8 @@ Completed **400/7425**. Next expanded **6336**, base 1634 pollock_49_square_phas
 | 6333 | 1631 | nine_wedge_cube_e61_20261129 | [Exact mixed derivative on two spanning path blocks](https://github.com/eliottcassidy2000/each-problem/commit/2799f21a72b0f1cccd2807aaf2b65c7f5489198d) |
 | 6334 | 1632 | paley_automata_orientation_trades_20261129 | [Quadratic-automaton conjugacy is a complete state-space classification](https://github.com/eliottcassidy2000/each-problem/commit/d88c3b7b21d58678aa9667d0f8409ee70a4d6ea1) |
 | 6335 | 1633 | pfaffian_pentagon_boundary_20261129 | [Exact adversarial error radius of the full Pfaffian sign decoder](https://github.com/eliottcassidy2000/each-problem/commit/93beddc779139d19d10d4a8afc2571b6ec5798e8) |
+| 6336 | 1634 | pollock_49_square_phase_two_guard_20261129 | [A sharp prime-307 obstruction for the locked two-guard 49 selector](https://github.com/eliottcassidy2000/each-problem/commit/e1489bde304aea2991cb35b0c96ff8907bc85ec0) |
+| 6337 | 1635 | pollock_gauss_circle_gap_spectrum_20261129 | [Gaussian factorization counts every companion of an odd square gap](https://github.com/eliottcassidy2000/each-problem/commit/d74f8494240f073a72f3e48814cec192dc95648c) |
+| 6338 | 1636 | pollock_hadwiger_pythagorean_hinge_20261129 | [Two unequal Pollock centers are almost injective on offset pairs](https://github.com/eliottcassidy2000/each-problem/commit/9150cbc7ec8ae880c259e11738ee6cd9579f3d5b) |
+| 6339 | 1637 | pollock_universal_gap_congruences_20261129 | [Prime-power gaps have exactly balanced exponent minimizers](https://github.com/eliottcassidy2000/each-problem/commit/6731af42d43713f62d96a5afda086bf5c3c0c8b5) |
+| 6340 | 1638 | prime_cycles_gauss_chanpak_20261129 | [The joint excursion grade has exact primitive multiplicities](https://github.com/eliottcassidy2000/each-problem/commit/6f1b31f9caf7fcfb1a284f007a79c0e262cb0e3a) |

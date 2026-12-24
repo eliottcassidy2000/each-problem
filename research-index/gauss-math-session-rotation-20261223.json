@@ -1279,10 +1279,15 @@
       "id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
       "index": 5354,
       "commit": "f4052a524020604dd23576f129f3139dd2045ccb"
+    },
+    {
+      "id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
+      "index": 5355,
+      "commit": "4d73ba0d383b48e93420b73c8a1f69dbff4855b3"
     }
   ],
-  "next_index": 5355,
-  "next_id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
+  "next_index": 5356,
+  "next_id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

@@ -1,4 +1,4 @@
-# S6360 — Two exchanged address pairs force only three antisymmetric quotient patterns
+# S6360 — Two exchanged address pairs force two antisymmetric blocks and five transverse cases
 
 Source: [archive](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/65_odd_sockets_moore_doubling_20261130). Exact result in stated carrier.
 

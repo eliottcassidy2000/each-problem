@@ -2155,9 +2155,13 @@
     {
       "session": "opus:2026-03-12:S69",
       "path": "tournament-tiling/archive-mar12-opus-s69-degree-three-incidence-decomposition.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-13:S60",
+      "path": "tournament-tiling/archive-mar13-kind-pasteur-s60-marked-cycle-marginals.md"
     }
   ],
-  "next": "87533b9f8edbe2255f31a001ef9856b1eb6af4b0",
+  "next": "b008077496de00639004bad5fdc31b2d822586f5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2178,7 +2182,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-13:S60",
+  "next_session_id": "kind-pasteur:2026-03-13:S61",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

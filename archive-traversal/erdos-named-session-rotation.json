@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2480,
-  "next_id": "kps:2026-06-27:S31ag",
+  "next_index": 2481,
+  "next_id": "kps:2026-06-27:S31ah",
   "completed": [
     {
       "index": 2283,
@@ -2587,6 +2587,19 @@
         "ae8531f37e29ce07d27401a889b0c0b02f09a7a9",
         "9096cda7fe5dc458fad699d7a3efef60ee9a4d8b",
         "c64ff4e8f387028c5b2bb69ab13ca6f16a93d3e1"
+      ]
+    },
+    {
+      "index": 2480,
+      "id": "kps:2026-06-27:S31ag",
+      "source": "f44ff2822e018727179ccc1b0f6d8a5da6a94bac",
+      "output": "lonely-runner/erdos-named-02480-kps-s31ag-exact-moment-dual-pair-tilings.md",
+      "commit": "ce402d3e1bbee75c142ac793cc5cd60fd23d35d9",
+      "proof": "All finite alphabet moment duals adjacent root domino tilings; 556206 physical K8..11 span20 rows show degrees 4,3,3,2 and non-AP K11 moment maximum",
+      "support": [
+        "d2a4c0f3fd37ea0e3f8346afe87ec78f18461db3",
+        "66c8470b34f5d14eefa1b1fa3e3fcff4b8ab3289",
+        "0336404c2d3a4bc64ba013a484898fc821d24453"
       ]
     }
   ],

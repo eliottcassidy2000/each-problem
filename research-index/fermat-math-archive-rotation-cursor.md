@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **280/7425**. Next expanded **6216**, base 1514 pants_rooted_six_run_reconstruction_20261127. Wrap at 7424→0 until 5936.
+Completed **285/7425**. Next expanded **6221**, base 1519 pollock_chanpak_first_non_cubic_overlaps_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -306,3 +306,8 @@ Completed **280/7425**. Next expanded **6216**, base 1514 pants_rooted_six_run_r
 | 6213 | 1511 | pants_module_reversal_visibility_20261127 | [Five-module quartet detector](https://github.com/eliottcassidy2000/each-problem/commit/d17506c9aab3d216537d2a186199a7cae5d7eb64) |
 | 6214 | 1512 | pants_paired_golay_leech_codes_20261127 | [All-order paired-code lattice](https://github.com/eliottcassidy2000/each-problem/commit/815dd70a57e8ea656b336cc46c1d506acdf7557a) |
 | 6215 | 1513 | pants_path_histogram_spacing_20261127 | [Typical shell decoding](https://github.com/eliottcassidy2000/each-problem/commit/9f3dbb6d2a3437cb8d5201126a4aaa32a3bd4306) |
+| 6216 | 1514 | pants_rooted_six_run_reconstruction_20261127 | [Sparse rooted query inverse](https://github.com/eliottcassidy2000/each-problem/commit/f161cae92188286cc74a52a21ac9e71986137615) |
+| 6217 | 1515 | pants_skew_conference_quartic_detection_20261127 | [Universal n16 quartic spectrum](https://github.com/eliottcassidy2000/each-problem/commit/c2721ad908bd176bf48a0ed384640e84f5d5ff2a) |
+| 6218 | 1516 | pants_switch_optimal_weighted_samples_20261127 | [Quadratic half-sample classification](https://github.com/eliottcassidy2000/each-problem/commit/8fb304ebad4af478920964664c3e3211f1b67173) |
+| 6219 | 1517 | pants_three_path_square_inverse_20261127 | [Five-eighths rational branch gap](https://github.com/eliottcassidy2000/each-problem/commit/670765569925f786c47bee73afcfed23c24ddc63) |
+| 6220 | 1518 | pants_unlabelled_six_path_histograms_20261127 | [Three erased histogram bins](https://github.com/eliottcassidy2000/each-problem/commit/98aaa54c33a76a48150c33cc09373c393e8614aa) |

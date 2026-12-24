@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2483,
-  "next_id": "kps:2026-06-27:S31aj",
+  "next_index": 2484,
+  "next_id": "kps:2026-06-27:S31ak",
   "completed": [
     {
       "index": 2283,
@@ -2626,6 +2626,19 @@
         "bb68cb8e5610d1e364d9033d4256333f60168a49",
         "9f0af64c60c7414391f60bffde96ac9042dffdbb",
         "803a1be8fd19f78f0e73e20c8ad28d74225d1a5a"
+      ]
+    },
+    {
+      "index": 2483,
+      "id": "kps:2026-06-27:S31aj",
+      "source": "4082f275f605e7d33245353e86d444fea83cc2bd",
+      "output": "lonely-runner/erdos-named-02483-kps-s31aj-association-versus-ferromagnetism.md",
+      "commit": "8065304ce0d927e823edbebe8f21a9bd50d45db6",
+      "proof": "AP monomial covariance iff n≥11; positive association fails n8–10, succeeds n≥104; FKG fails every n≥8; exact 95,697 comparisons",
+      "support": [
+        "98f5fe84ac6b3f6d4cf6bb394ca1f616e1aa1604",
+        "fd85ec65509ff30350922947babb273331c2e578",
+        "066d4e73eb3043db05fe8ef24649e0cee0c28f16"
       ]
     }
   ],

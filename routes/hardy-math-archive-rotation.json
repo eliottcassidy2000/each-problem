@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 64,
+  "next_index": 65,
   "completed": [
     {
       "index": 5227,
@@ -1509,6 +1509,12 @@
       "id": "opus:2026-03-06:S5",
       "commit": "270fd235141bcf9244c033c007c9ec9f4d3a07b5",
       "path": "tournaments/hardy-paley-cyclic-triangle-complex-integral-three-torsion.md"
+    },
+    {
+      "index": 64,
+      "id": "opus:2026-03-06:S6",
+      "commit": "16e0a7369d503bd61da42e7dd9bae61440c9cb68",
+      "path": "tournaments/hardy-transfer-row-boundary-formula-squarefree-reversal.md"
     }
   ],
   "initial_manifest": {

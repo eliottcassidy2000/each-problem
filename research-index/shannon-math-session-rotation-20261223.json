@@ -983,10 +983,18 @@
       "output": "chan-pak/shannon-s198-plastic-rank-language-universal-odd-content-reset.md",
       "commit": "2e2b10ceca707ca5d45c3a2a033b4371611a0490",
       "proof": "Exact rank3 plastic language, critical gcd seams, universal rank1 odd-content forcing and projective SL2 control; 797161 words, 6122 field-state checks."
+    },
+    {
+      "index": 5228,
+      "raw_index": 5233,
+      "id": "S199",
+      "output": "chan-pak/shannon-s199-commuting-source-peels-golden-joint-boundary.md",
+      "commit": "82b3d6f22eb552c3d46e8962509b23843c77efe1",
+      "proof": "Commuting C1 peels, canonical two-depth core, exact joint degrees & golden law, exceptional boundary reversal; 10945 rooted and 2047 palindrome controls."
     }
   ],
-  "next_index": 5228,
-  "next_id": "S199",
+  "next_index": 5229,
+  "next_id": "S200",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1015,6 +1023,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5233,
+  "raw_next_index": 5234,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

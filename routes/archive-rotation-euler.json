@@ -3515,9 +3515,13 @@
     {
       "session": "opus:2026-03-16:S90ch",
       "path": "gilbreath/euler-s90ch-transformed-prime-average-not-local.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ci",
+      "path": "linear-recurrences/euler-s90ci-lucas-output-size-vs-step-count.md"
     }
   ],
-  "next": "a740585d01f30c909a72080e9f4cbb3dd508ea22",
+  "next": "55440270a53cee8c73265caaf77228b5eea41bab",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3538,7 +3542,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90ci",
+  "next_session_id": "opus:2026-03-16:S90cj",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

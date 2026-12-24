@@ -1743,10 +1743,18 @@
       "output": "jacobian-conjecture/shannon-s267-radical-weight-cone-prime-divisor-test.md",
       "commit": "58f9093cfa9c22157249327c7c2a1639caa06182",
       "proof": "Characteristic-zero radical generating carrier: exact prime-divisor criterion and least weight bound, 150 exact finite controls. Actual Keller source still open."
+    },
+    {
+      "index": 5323,
+      "raw_index": 5328,
+      "id": "S268",
+      "output": "chan-pak/shannon-s268-strong-interacting-ca-dyadic-seam.md",
+      "commit": "1035037192355a3f3154505aefadea10fccc8ce6",
+      "proof": "Globally strong rigid interacting CA family with exact old scalar bin partition, dyadic two-color wrapper, 1024 actual subset DP and 8190 word checks."
     }
   ],
-  "next_index": 5323,
-  "next_id": "S268",
+  "next_index": 5324,
+  "next_id": "S269",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1775,6 +1783,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5328,
+  "raw_next_index": 5329,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

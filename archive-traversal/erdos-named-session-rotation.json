@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2510,
-  "next_id": "codex:2026-06-28:S276",
+  "next_index": 2511,
+  "next_id": "codex:2026-06-28:S277",
   "completed": [
     {
       "index": 2283,
@@ -2979,6 +2979,19 @@
         "36b499e51995d320c696a63f18b20b3d1f15d572",
         "7706282667a70a090bf9d23aeacc9489a9c20b6c",
         "803842b30fbd4d2114f869171f6c69028220fbeb"
+      ]
+    },
+    {
+      "index": 2510,
+      "id": "codex:2026-06-28:S276",
+      "source": "27e46bc032c609cf84c72dd8cc5ba58e661d6fc1",
+      "output": "lonely-runner/erdos-named-02510-codex-s276-minimal-free-cube-order-leakage.md",
+      "commit": "a3a187e2220a076f8766625a0fa6868ec9e35e6b",
+      "proof": "Exact minimum covering cubes n5 (120, two zero-leak centers) and n6 (720, sharp min 21 leaking types, all contain odd-distance same-class pair), single relabel orbits; >4.2M cube checks",
+      "support": [
+        "f258bacff7359b1b05fc59cacfd309c5269a0e08",
+        "90a7ed27b601abca384ca51eae0e84378a96be6f",
+        "ed8889d3b591b24fe7b2fc055261db09661a9c1b"
       ]
     }
   ],

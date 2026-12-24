@@ -1174,10 +1174,15 @@
       "id": "S323",
       "index": 5333,
       "commit": "a5e4ed84ac774014c4d15fcdb755202f2b71de2b"
+    },
+    {
+      "id": "S324",
+      "index": 5334,
+      "commit": "339c303f7673817eba7ad1708539195362455e2d"
     }
   ],
-  "next_index": 5334,
-  "next_id": "S324",
+  "next_index": 5335,
+  "next_id": "S325",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

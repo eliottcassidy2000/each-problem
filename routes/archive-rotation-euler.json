@@ -2075,9 +2075,13 @@
     {
       "session": "kind-pasteur:2026-03-12:S60",
       "path": "tournament-tiling/archive-mar12-kind-pasteur-s60-trace-degree-defect.md"
+    },
+    {
+      "session": "opus:2026-03-12:S56",
+      "path": "tournament-tiling/archive-mar12-opus-s56-dihedral-fixed-paths.md"
     }
   ],
-  "next": "272058e51ff21369e5efb37f01165b90c80f4712",
+  "next": "24a89e243443a360ad3c549dddf127c48e64cc15",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2098,7 +2102,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S56",
+  "next_session_id": "opus:2026-03-12:S57",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

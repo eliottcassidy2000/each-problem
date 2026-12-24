@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2382,
-  "next_id": "codex:2026-06-26:S196b",
+  "next_index": 2383,
+  "next_id": "codex:2026-06-26:S197",
   "completed": [
     {
       "index": 2283,
@@ -1313,6 +1313,19 @@
         "b23a1b31dd6a7ae2d3ff509cfaea6c0db8452de7",
         "873ac41f66723034ec1d149aaf65311b9aaf4609",
         "705f015800802df4ec87e8ebff254d6483433db2"
+      ]
+    },
+    {
+      "index": 2382,
+      "id": "codex:2026-06-26:S196b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70629",
+      "output": "lonely-runner/erdos-named-02382-s196b-optimal-capacitor-probe-bank.md",
+      "commit": "f508842b5d7cd13e39da28a8d2bcbe0174042479",
+      "proof": "Sharp exact all-real-phase bank 11 tests for 38 residual rows and 23 cross-route pairs; integer dual total21, each mask<=2; positivity only6, separation only5; denominator horizon41 optimal. 2874 endpoint partition, 98 masks.",
+      "support": [
+        "05d0bcd23374041d01515f069feb088fdcd49c97",
+        "a9d1eb0dd5aee8ce9b0393947d10eef487146d53",
+        "de26226a911e4d03eba7e1cd09d748546b29e06e"
       ]
     }
   ],

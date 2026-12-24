@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **50/5413**. Next **852**, raw853, kind-pasteur:2026-03-22:S20cg, source 10bb302f7fc328d8e115b2448900668942e16b6b.
+Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, source 987e006cff0165dd193b4fab2ebfe5bea1f9d183.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -85,3 +85,4 @@ Completed **50/5413**. Next **852**, raw853, kind-pasteur:2026-03-22:S20cg, sour
 
 |49|850|[S20ce](https://github.com/eliottcassidy2000/math/commit/1e470aea44dcca3ff493a68391c087a072731562)|[Generic SC/NS blue–black arc-flip degree theorem; n5–7 census](https://github.com/eliottcassidy2000/each-problem/commit/836af2ddd8114c10a8ff612a7cc08a686bd75f69)|
 |50|851|[S20cf](https://github.com/eliottcassidy2000/math/commit/8ffc4f868e9935cecf1ccc9cb4347137bd6e1881)|[Exact quotient edge orbits and three near-anti permutation templates](https://github.com/eliottcassidy2000/each-problem/commit/34b431a041a9190aa845e44b0f67a29833dad623)|
+|51|852|[S20cg](https://github.com/eliottcassidy2000/math/commit/10bb302f7fc328d8e115b2448900668942e16b6b)|[Sharp even collapsed-edge asymptotic and exact labeled SC audit](https://github.com/eliottcassidy2000/each-problem/commit/5d10da65eefb5152718f45809becf3cde1561633)|

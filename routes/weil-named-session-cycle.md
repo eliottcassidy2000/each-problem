@@ -515,3 +515,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 249/5415 · index 4894 · 2026-10-26 kind-pasteur:S5 (9e08c8cd3b4a9d7bf75a73d27563a818f83e88ea) · 9d4b51e44cac6179a63a4a44a5fa25a0023181f3 · all-depth prime-power landing sieve, hereditary strong pseudoprime law, F5–F15 exhaustive finite disjointness · Slack 1798110329.881539.
 
 - 250/5415 · index 4895 · 2026-10-26 opus:S57 (b96c47480d8dac01e4bf4a61a2778e55f3dd25dc) · 37dbcdf6b187d7de799a1866fabcb34e86e65ced · distinct finite-core-bank asymptotic and divergent nonsemiprime touchable mass in every fixed odd residue and parity · Slack 1798110641.460959.
+
+- 251/5415 · index 4896 · 2026-10-26 opus:S58 (983768efde8483643fc3c6ba488eee04622ebd2d) · 6bfadf2b00a1f44bbb91008dbe4f2aa14a096769 · Cayley norm-one Lucas–Lehmer first-hit graph, composite depth fence and all-depth factor sieve through p2999 · Slack 1798110870.009389.

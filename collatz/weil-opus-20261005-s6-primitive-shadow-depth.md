@@ -1,0 +1,13 @@
+# S6: all-depth primitive rising-word test and exponential Haar tail
+
+Historical [S6](https://github.com/eliottcassidy2000/math/commit/bfece2fb8a6965155822a596cfacdb556beae122), [corrected refinement-floor note](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_refinement_floor_shadows_20261005.md), T4b. α=log₂3. A primitive rising word of length l has A<αl but every proper nonempty suffix has sum >α times its length.
+
+**Exact existence:** l=1 always; l≥2 iff 1+ceil((l−1)α)≤floor(lα). Necessity follows from proper suffix length l−1 and a₁≥1. For sufficiency prescribe suffix sums S_j=ceil(jα), j=1,...,l−1, S₀=0, then put a₁=1. Their adjacent differences are positive integers (1 or 2 except S₁=2, also legal); proper suffixes do not rise, and the total is strictly below lα. This proves the previously finite sufficiency for all depths. The word is explicit; distinct primitive words can have equal shadow classes, so this does not assert their counts equal new residue-class counts.
+
+**Quantitative Haar tail.** A rising word has sum A≤floor(lα). Let x=3/8. The number W_l of all such compositions satisfies W_l≤x^{−lα}(x/(1−x))^l. Since each output shadow has Haar mass 3^(−l) in Z₃, the union of all classes of depths >D has Haar measure ≤ β^(D+1)/(1−β), β=(8/3)^α/5 < ((8/3)^8/5^5)^(1/5)<1, because 3^5<2^8 and 8^8<3^8·5^5. The same bound holds for primitive-only classes; every nonprimitive class lies inside the class of some rising proper suffix, by exact affine composition. This gives a certified exponentially convergent Haar probability for the entire open cone union via finite residue enumeration. It does NOT give the natural density upper bound for the infinite union: a sum of finite congruence densities is not automatically a uniform bound on the integer count, due to one-per-class rounding and unbounded lengths.
+
+Finite recursion checkpoint (word counts, not residue-class counts), lengths 1..16:
+1,1,0,2,0,7,30,0,113,0,525,2652,0,11433,0,58040.
+Replay from the last letter toward the first; at suffix length j<l retain partial totals ≥ceil(jα), with budget ≤floor(lα)−(l−j). At j=l only total budget matters. The nonzero indicators match the proved test.
+
+Links: Mahler 2-adic/3-adic transport, Hensel first-carry freeness, Rule30 hazard-product reset, and peer [S221 arithmetic saturation without natural density](https://github.com/eliottcassidy2000/each-problem/commit/09dced5a5a7f23a453cf9be7d2b5b380dee6abc5). Exact finite/modular coverage and real integer coverage are different assertions. No complete Collatz proof.

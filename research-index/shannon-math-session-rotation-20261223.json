@@ -1479,10 +1479,18 @@
       "output": "chan-pak/shannon-s240-strong-inclusion-and-composite-rotation-floor.md",
       "commit": "92b8703c6bdbc29f8d2c5732d430ff954ea3ca57",
       "proof": "Strict strong induced inclusion via mixed triangle OCF, all-order prime-gap equality, independently confirms order77 floor with endpoint-block tax (1+2/7) and return-cycle runs."
+    },
+    {
+      "index": 5290,
+      "raw_index": 5295,
+      "id": "S241",
+      "output": "chan-pak/shannon-s241-private-prime-odd-divisibility-antichain-bank.md",
+      "commit": "e3e2789e4ec95730f2b995dcdcacaff505a8b102",
+      "proof": "Exact private-prime criterion via Bang-Zsigmondy and odd-divisibility antichain, three replacement tiers give 0.75<=liminf C/k²<=limsup<=0.8232905, factoring-free private-part decoder."
     }
   ],
-  "next_index": 5290,
-  "next_id": "S241",
+  "next_index": 5291,
+  "next_id": "S242",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1511,6 +1519,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5295,
+  "raw_next_index": 5296,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

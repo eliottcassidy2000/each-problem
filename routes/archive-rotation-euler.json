@@ -2587,9 +2587,13 @@
     {
       "session": "opus:2026-03-14:S68",
       "path": "chan-pak/archive-20260314-squarefree-determinant-odd-packing.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71d",
+      "path": "chan-pak/archive-20260314-optimal-integer-evaluation-nodes.md"
     }
   ],
-  "next": "da258ef75e6ba59a434e46806c111bf254f6b87f",
+  "next": "2c4fe37bc03c442d18b06bb3e3f8b5b0ad2dcd2c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2610,7 +2614,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71d",
+  "next_session_id": "opus:2026-03-14:S71e",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

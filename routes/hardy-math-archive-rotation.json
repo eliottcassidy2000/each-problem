@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 63,
+  "next_index": 64,
   "completed": [
     {
       "index": 5227,
@@ -1503,6 +1503,12 @@
       "id": "opus:2026-03-06:S4",
       "commit": "adb2517374eefd67fb92e6e47412ffe6cef43bd7",
       "path": "tournaments/hardy-paley-triangle-translation-invariant-steiner-packing.md"
+    },
+    {
+      "index": 63,
+      "id": "opus:2026-03-06:S5",
+      "commit": "270fd235141bcf9244c033c007c9ec9f4d3a07b5",
+      "path": "tournaments/hardy-paley-cyclic-triangle-complex-integral-three-torsion.md"
     }
   ],
   "initial_manifest": {

@@ -750,4 +750,7 @@ Concurrent additional result (not archive credit): [Mixed-apex quadratic named e
 | 360 | 5197 | opus:2026-11-04:S72 | [Full cycle species deck law and two-ended padding](../tournament-metagraph/nemenyi-opus-s72-deck-cycle-species-and-padding-reconstruction.md) — 6f058bb8d0e9de48b6be9157db8fe06583855190 |
 | 361 | 5198 | opus:2026-11-04:S73 | [One-arc full cycle gas](../tournament-metagraph/nemenyi-opus-s73-one-arc-join-full-cycle-gas.md) — 61c3e819cfb921ee59436a44b9bae745e5d2689f |
 
-Current next missing index **5199 = opus:2026-11-04:S74**, completed **361/5432**, with 10 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 362 | 5199 | opus:2026-11-04:S74 | [Golden cut-arc CLT and parity clock](../tournament-metagraph/nemenyi-opus-s74-cut-arc-golden-clt-and-parity.md) — 396a7a16569f7fc6ad5d2ede8d5406b1346c9762 |
+| 363 | 5200 | opus:2026-11-04:S75 | [Complete nine-cycle equality family](../tournament-metagraph/nemenyi-opus-s75-nine-cycle-cutvertex-equality.md) — 2490a062aff99110e4bfc5b14e59dce95a66218f |
+
+Current next missing index **5201 = opus:2026-11-04:S76**, completed **363/5432**, with 8 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

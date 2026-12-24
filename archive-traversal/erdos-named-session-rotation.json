@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2386,
-  "next_id": "codex:2026-06-26:S200",
+  "next_index": 2387,
+  "next_id": "codex:2026-06-26:S201",
   "completed": [
     {
       "index": 2283,
@@ -1365,6 +1365,19 @@
         "ebcadd7217fb5def24c8e7797f8299005d456bce",
         "0d1c6aa825b85f83c6607cf2c1be1ace612d222c",
         "c263067342cac27f0815bb41fe97cd1c94111312"
+      ]
+    },
+    {
+      "index": 2386,
+      "id": "codex:2026-06-26:S200",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70603",
+      "output": "lonely-runner/erdos-named-02386-s200-divisor-poset-oracle.md",
+      "commit": "deb58dca8654919aa8aceaa5b40b2398db00895b",
+      "proof": "All-N primitive denominator deck is exactly a divisor ideal; optimal maximal denominator existence query; N14 first missing adaptive minimax seven reads, exact folded no-reread distances.",
+      "support": [
+        "890b691e87f11601441abd2f5ca682a906e255f7",
+        "4a6d437e2a6f4d844bfa9b4594f20f691af08cb4",
+        "ec3ad271ba46733f07e49ad2eea5c5ae827af4f2"
       ]
     }
   ],

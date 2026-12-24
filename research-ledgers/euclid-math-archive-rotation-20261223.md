@@ -485,3 +485,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 202 / final-index 3913 — opus July 16 S328 (THM-897). Archived accessible clean level-five packet existence closed: max1397, exact positive B5 .00953298968665, 21,004 event checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca08d59097b7d2a5ac66bae8e3001660d639ba1d). Next S329.
 
 - 203 / final-index 3914 — opus July 16 S329 (THM-900). Script requires impossible 13 distinct nonzero mod13 residues. Correct stated three conditions attained at max2958, full Sidon, literal Y*=40, exact B5 .0438066473088. 58,760 event checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6879c1ad88b1a790122a183ed300b46702b24c43). Next S330.
+
+- 204 / final-index 3915 — opus July 16 S330. Exact sharp span 12Y+66 all Y>=30, construction increasing gaps Y>=31, permuted gaps Y30; max3345 positive B5 .0389589865233. 81,366 exact events. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e1e89add553c02e29e02776ee05f43f0a32653ad). Next S331.

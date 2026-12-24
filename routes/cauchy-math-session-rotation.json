@@ -850,11 +850,15 @@
     {
       "id": "S324",
       "commit": "0b81944342583aa5d27eec56fdae508b8c4d27e0"
+    },
+    {
+      "id": "S325",
+      "commit": "20ec6ff978dc665bd2763868e19a48e38b71431a"
     }
   ],
-  "next_id": "S325",
-  "next_index": 5383,
-  "coverage_note": "205/5413 consecutive unique historical sessions verified; S324 all binary cyclotomic primitive target fibers rigid for n≥3, full cyclotomic exceptional prime order bound. Next S325.",
+  "next_id": "S326",
+  "next_index": 5384,
+  "coverage_note": "206/5413 consecutive unique historical sessions verified; S325 ready corridor mass cap and literal infinite same-track absolute collisions. Next S326.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -877,5 +881,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session325_absolute_cut_overlap_20261114"
+  "next_source": "05-knowledge/results/session326_exact_source_profiles_20261114"
 }

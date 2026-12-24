@@ -1687,9 +1687,13 @@
     {
       "session": "kind-pasteur:2026-03-07:s39",
       "path": "tournament-tiling/archive-mar07-kps-s39-strong-count-first-obstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-07:S39b",
+      "path": "tournament-tiling/archive-mar07-kps-s39b-sixth-walk-overlap.md"
     }
   ],
-  "next": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+  "next": "0e3faefad1a21ac09581c7d3af0b433784f8529b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1710,7 +1714,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-07:S39b",
+  "next_session_id": "opus:2026-03-07:S31",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

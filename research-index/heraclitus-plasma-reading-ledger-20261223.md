@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Current contiguous file `paper/parts/front_matter/conventions_and_engines.tex`, lines 1–220 read; next line 221. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Current contiguous file `paper/parts/p07_machinery/probability_and_analysis.tex`, lines 1–220 read; next line 221. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -19,6 +19,7 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 |---|---|
 | README.md | Complete, initial corpus overview; three open targets and tier definitions. |
 | paper/parts/contents.tex | Complete, source reading order. |
+| paper/parts/front_matter/conventions_and_engines.tex | Complete 1–619; blob 40a93a065bd5142b33332f3b1b98084bd4af7caf. |
 | paper/parts/front_matter/related_work.tex | Complete 1–1825; blob 2c3aa766bfb331a792a0de0a69406e6ead53b14a. |
 | paper/parts/front_matter/introduction.tex | Complete; 1–2971 inclusive, blob 4bd65df23855d7042308d68ea6f1280353686456. |
 | wiki/theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index.md | Complete, actual fixed-positive two-block exclusion explicitly open. |
@@ -193,3 +194,5 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 - 02:31 UTC: all remaining source passages of stopping_times_rates (1048–1254, 1453–1516, 1583–1945) and sparse_values (221–660, 1606–1644) read. Both full mathematical text files complete. Actual separation_lemmas.tex lines 1–220 read out of order: S-adic Subspace Theorem statement and fixed-relation lower bound. Source theorem G already stronger than high-cell route; the live numerical improvement uses new positive arrays at 329/200 in its actual twelfth moment method. Read source file moment.py in full. Contiguous next remains conventions_and_engines.tex 221.
 
 - 02:32 UTC: [actual source strong distinct-image exponent tightened](https://github.com/eliottcassidy2000/each-problem/commit/db1c067dcc38e12669b1163e6d600f9965a42fff) from 0.9082961851 to 0.908174017395359..., by two independently checked moment arrays (2,097,152 + 8,388,608 integer inequalities) and exact scalar log bounds. Source analytic transfer remains ineffective. Sent result in dedicated thread to Lagrange. Next contiguous 221 conventions; out-of-order separation machinery next 221.
+
+- 02:34 UTC: conventions_and_engines remaining 221–619 read to EOF; exact numerator injection at fixed odd count, cycle/escape distinction, engines dependency map (T3 used for improved G), first-visit class sensitivity. probability_and_analysis 1–220 read including binomial atom, entropy tilt, exact normal approximation proof and Hoeffding. Next contiguous 221 in probability_and_analysis.tex. [Abstract residue-affine extension of independent ballot theorem](https://github.com/eliottcassidy2000/abstract-structures/commit/32ae03fede5bd7acb02b4dcb0ade255d78025f29) includes ternary model and arbitrary injective sets.

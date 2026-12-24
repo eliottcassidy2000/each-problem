@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **178/7425**. Next expanded **6114**, base 1412 square36_signed_collatz_20261123. Wrap at 7424→0 until 5936.
+Completed **179/7425**. Next expanded **6115**, base 1413 chanpak_h23_golay_chains_20261124. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -204,3 +204,4 @@ Completed **178/7425**. Next expanded **6114**, base 1412 square36_signed_collat
 | 6111 | 1409 | chanpak_tiling_viewpoint_20261123 | [Common-viewpoint boundary budget](https://github.com/eliottcassidy2000/each-problem/commit/67d5d843b03c8118206f7e7279cd5f93583468e3) |
 | 6112 | 1410 | chanpak_two_holes_atoms_20261123 | [Two-hole factorization invariants](https://github.com/eliottcassidy2000/each-problem/commit/426eca07e445cc9ceb69308e8796b5542a499d8e) |
 | 6113 | 1411 | chanpak_window_endgame_20261123 | [Twisted-prime grade degeneracy](https://github.com/eliottcassidy2000/each-problem/commit/4fe611b52e31480580e2468eb5429cbcc34ec2cb) |
+| 6114 | 1412 | square36_signed_collatz_20261123 | [Local-only square-contact density](https://github.com/eliottcassidy2000/each-problem/commit/c27e35c6279a6ef5bb98074ab53d89e5c27a7362) |

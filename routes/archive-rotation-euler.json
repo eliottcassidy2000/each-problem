@@ -1795,9 +1795,13 @@
     {
       "session": "opus:2026-03-07:S46",
       "path": "tournament-tiling/archive-mar07-opus-s46-spectral-line-observability.md"
+    },
+    {
+      "session": "opus:2026-03-07:S46b",
+      "path": "tournament-tiling/archive-mar07-opus-s46b-worpitzky-packing-decoder.md"
     }
   ],
-  "next": "9298ab53bacb6d05959cd2982f4de19705315402",
+  "next": "8afc350c11cc5fe0f4a326d41f7a6e5e1a7cd6b3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1818,7 +1822,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S46b",
+  "next_session_id": "opus:2026-03-07:S46c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

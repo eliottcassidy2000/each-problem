@@ -492,4 +492,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 231 | 5260 | opus:2026-11-09:S89 | [Forest co-evenness grammar](../chan-pak/nemenyi-opus-20261109-s89-forest-coeven-grammar.md) — e990ec48eb92516e1d08729b1738cc0dd3dca2b4 |
 
-Current next index **5261 = S229**, completed **231/5432**.
+| 232 | 5261 | S229 | [Exact sidecar entropy](../chan-pak/nemenyi-s229-exact-sidecar-entropy.md) — 5877281d1264ac81c16e805126cb94323cdee547 |
+
+Current next index **5262 = S230**, completed **232/5432**.

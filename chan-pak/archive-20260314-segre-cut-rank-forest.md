@@ -1,0 +1,7 @@
+# The Hamilton tensor has a growing rank along a marked cut
+
+Source: [S71n](https://github.com/eliottcassidy2000/math/commit/52de3481853823abd0c4da011319d4e7244d4679). Walsh coordinates are a tensor product of local basis changes from Boolean monomials, not individual monomials: ∏x_i = 2^(−|S|) Σ_(U⊆S)(−1)^|U| W_U for x_i=(1−W_i)/2. Consequently any edge-cut flattening has the same rational rank in value, Boolean-monomial, and Walsh coordinates.
+
+Here is a sharp family of rank witnesses. On n vertices choose k disjoint triples, mark one path wedge on each; put one edge from each wedge on each side of the flattening. In the Walsh flattening select the 2^k rows and 2^k columns formed from these k specified axes on each side, no other arcs. A row subset R and column subset C yield a union containing a singleton edge component iff R≠C. Such a Fourier coefficient vanishes by reversal of the singleton. When R=C all components are two-edge paths, and contraction gives a nonzero coefficient (up to sign, with mean normalization, 2^|R|/(n)_(2|R|)). Thus this minor is diagonal and nonsingular.
+
+In fact the corresponding cut with k distinguished row arcs and all other arcs on the column side has exact rank 2^k, by row count. For k=floor(n/3) this yields an exponential lower bound on that structured cut, despite the all-order matching marginal being uninformative about H by itself. The rank concerns bilinear dependence on the two banks; it does not give any lower bound for arbitrary cuts, or any claim about cryptographic complexity.

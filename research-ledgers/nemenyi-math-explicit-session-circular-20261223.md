@@ -696,4 +696,9 @@ Concurrent additional result: [Forty-chart norm-defect census](../path-homology/
 | 344 | 5373 | S329 | [Exact disjoint padding layers and reflected collisions](../chan-pak/nemenyi-s329-padded-triangle-exact-height-layers.md) — ac03c1a5bd6900faa6ea29f22194afc99716636f |
 | 345 | 5374 | S330 | [Two sharp graded inflation valuations](../tournament-metagraph/nemenyi-s330-two-graded-inflation-valuation-parity.md) — f90bd544d053fd885cf36ca13849e1f80270df4f |
 
-Current next index **5375 = S331**, completed **345/5432**.
+| 346 | 5375 | S331 | [Ready interior gcd and renewable Fermat gates](../chan-pak/nemenyi-s331-ready-interior-gcd-and-fermat-prime-gates.md) — 7b76eb3d1dd721f608c673617d908d4e178129d9 |
+| 347 | 5376 | S332 | [Diamond prime-power scalar classification](../chan-pak/nemenyi-s332-diamond-prime-power-scalar-classification.md) — 4895572bc0512fd670ed13d4a353750f30595067 |
+
+Concurrent additional result (not archive credit): [Seventh/eighth trace named overlap bank](../tournament-metagraph/nemenyi-trace-repeat-corrections-seven-eight-marked-overlaps.md) — f8b8802b57d690ba80dffff0d6efe1d650d80080.
+
+Current next index **5377 = S333**, completed **347/5432**.

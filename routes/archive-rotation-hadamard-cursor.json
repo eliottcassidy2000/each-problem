@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 202,
-  "next_index": 5327,
+  "completed": 203,
+  "next_index": 5328,
   "completed_records": [
     {
       "index": 5125,
@@ -1856,6 +1856,16 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/0670ffd972628c6fd455f83505504b753584bc8f",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/14cfae23e120e9342c3408a67382fb51bac60202",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/431d772c9b241bb5b72cdae551fa85be2bdffe15"
+    },
+    {
+      "index": 5327,
+      "raw_index": 5332,
+      "id": "S272",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/10f7bef442535da1c7045caaa669f9f95b77007f",
+      "replay": "30afad60c9405df7e1b36ef47af2ee36c368b34b",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/cc49487bc1df240a3902c2ea508e9c41f16ac40e",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/465d65dcc514035d2ab296a724e01a1266518305",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/61b1f6f7cf15bd67aa5c88261131ab8a3821db80"
     }
   ],
   "initial_manifest_count": 378,
@@ -1874,6 +1884,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5332,
-  "next_id": "S272"
+  "raw_next_index": 5333,
+  "next_id": "S273"
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5363,
+  "next_index": 5364,
   "completed": [
     {
       "index": 5227,
@@ -825,6 +825,12 @@
       "id": "S303",
       "commit": "6023b20ad0ef137a952480a46b16ef238c08fbdf",
       "path": "tournaments/hardy-archive-S303-unlabelled-ternary-peel-fibers.md"
+    },
+    {
+      "index": 5363,
+      "id": "S304",
+      "commit": "f64ea159062e79989f76dc8527d7c2a470e4fc65",
+      "path": "collatz/hardy-archive-S304-arbitrary-finite-hole-bypass.md"
     }
   ],
   "initial_manifest": {

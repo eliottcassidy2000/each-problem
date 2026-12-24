@@ -1,0 +1,5 @@
+# third order variance
+
+Source: [March 14 S104](https://github.com/eliottcassidy2000/math/commit/f04c992ef8fac99c48706fd4b7c5c2ae3a6e2541).
+
+The low-order 1/3 variance plateau does not extend. In the normalized Fourier weights R_j at level 2j, S93 proved R₁+R₂=2/n−4/[n(n−1)(n−2)] exactly. At level six put c=n−6; S73 yields R₃=(c!/n!)[2c+8 binom(c,2)+8 binom(c,3)] =4/(3 n³)+O(n⁻⁴). The higher tail is O(n⁻⁴) by the bound R_j≤(4/n)^j/j!. Thus Var(H)/M²=2/n−8/(3n³)+O(n⁻⁴). The cubic coefficient consists of a negative residual of the first two levels and the positive leading energy of three disjoint wedges. General fixed j has leading weight 2^j/(j!n^j), since the k=j term has the most support components. This is an all-size asymptotic mechanism, not a normality assertion. Roots S70 marked forest, S73 exact variance, S93 first cancellation. Compare Riemann's Nov06 S13 separation between marginal residue control and equality of actual outputs: variance likewise settles only a moment, not occupancy.

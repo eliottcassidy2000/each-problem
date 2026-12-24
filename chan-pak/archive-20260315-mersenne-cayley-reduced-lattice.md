@@ -1,0 +1,5 @@
+# The dyadic Cayley ladder is closed under gcd, but not under composition
+
+Source: [S116f4](https://github.com/eliottcassidy2000/math/commit/864c31d3a1cdfb05a7ba675c71ed477d2b97a781). Let u_k=1−2^(1−k) for k≥1. Then Q(u_k)=2^k−1. Euclidean subtraction on the exponents shows gcd(2^a−1,2^b−1)=2^gcd(a,b)−1: on a≥b, subtract 2^(a−b)(2^b−1) to leave 2^(a−b)−1. Thus the dyadic ladder is exactly closed under transported gcd. For a,b≥2 the product is never on that ladder. Indeed if (2^a−1)(2^b−1)+1 were a power of 2, the expression 2^(a+b)−2^a−2^b+2 has exact 2-adic valuation one, while its positive value exceeds two. In the Cayley chart this says the product coordinate x⊕y exits the dyadic ladder already at its second independent nonidentity step.
+
+Its integer limit scale is exact: at u_k the half-log is (k log 2)/2+(1/2)log(1−2^(−k)); the difference from the affine line is negative, of magnitude between 2^(−k−1) and 2^(−k−1)/(1−2^(−k)), by integrating 1/(1−x). Thus a scalar doubling scale cannot identify closure under composition. The appearance of 7 is an exact point on that chart, not a transferable exclusion for other Mersenne numbers or the Hamilton spectrum.

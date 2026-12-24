@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2434,
-  "next_id": "codex:2026-06-27:S245",
+  "next_index": 2435,
+  "next_id": "codex:2026-06-27:S246",
   "completed": [
     {
       "index": 2283,
@@ -1989,6 +1989,19 @@
         "35a7544bf071d200b8728b968c09138291a57c21",
         "989650888b7ae48c71bf38586794741049dd22e2",
         "80a5c687e8d0d856dc1eb4130e77f902d503b183"
+      ]
+    },
+    {
+      "index": 2434,
+      "id": "codex:2026-06-27:S245",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "markov-hurwitz/erdos-named-02434-june27-s245-hurwitz-complete-tree-parity-cusp.md",
+      "commit": "e9c0b49aa3a6eea77ac4026c3b34654de781ff91",
+      "proof": "Complete positive Hurwitz tree; labelled/sorted depth GF and exact mod8 nonbacktracking Walsh spectrum",
+      "support": [
+        "4e15757333d74e0f5e8420eac6fea8d8fa81b882",
+        "70f6f16fcd7105318c8ae706d0e09cf18bcd5207",
+        "2906212b9c4f2a641a53173daeba2ddc828b98a9"
       ]
     }
   ],

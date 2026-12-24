@@ -1,0 +1,11 @@
+# The anti-succession sequence has an exact index shift and a separate neutral-port law
+
+Sources: [March 14 S109 session pointer](https://github.com/eliottcassidy2000/math/commit/209aa49a6a42d3e1e431ca21f12ebcc5930e573f) and its [recorded starting data](https://github.com/eliottcassidy2000/math/commit/18bdb42ee9cc9e791a771189ec25cdecca4514bb). The listed numbers 1,3,11,53,… have a direct interpretation that resolves the apparent indexing ambiguity. Put k ordinary labels in a line with their k−1 reverse successions forbidden, and add a wildcard label with no forbidden adjacency incident to it. The number of permutations on k+1 labels avoiding the ordinary forbidden adjacencies is
+
+    A_k=Σ_(i=0..k−1) (−1)^i binom(k−1,i)(k+1−i)!   (k≥1), A_0=1.
+
+Indeed contracting i specified ordinary links leaves k+1−i objects, regardless of adjacent runs. For k=1,2,3,4 this gives 2,4,14,64, so this single-neutral-port model does not give the claimed A000255 register. The archive's exact sequence instead comes from the EGF obtained in S108i: e^(−z)/(1−z)²=Σ_(m≥0)D_(m+1)(1)z^m/m!. Therefore the A000255 values with indexing a_1=1,a_2=3,a_3=11,… are precisely the unweighted anti-succession-free counts D_k(1), k≥1. The apparent EGF disagreement was a shift in indexing, not a new constraint. If G=E', then (1−z)G'=(1+z)G. Coefficient comparison gives a_(k+1)=k a_k+(k−1)a_(k−1) for k≥2. This recovers 3,11,53 and fixes the two common off-by-one errors in the archive.
+
+For a genuine neutral port, the first displayed A_k instead satisfies A_k=(k+1)D_k(1)+Δ_k where Δ_k is the extra mass of permutations with a single forbidden reverse link on deleting the port (that link must be interrupted by the port). The factor counts insertion anywhere into already valid permutations. Equivalently the formal derivative with respect to a neutral singleton label counts every insertion slot before any link is cut. The appearance of a_k+a_(k+1) in an archival single-run bucket is consistent with combining these two numerical registers, not sufficient to identify the physical run bucket without its boundary conditions.
+
+Roots S108 exact block series, S108g guarded maximal runs, S108i shifted EGF. Sylvester S6029's precise phase distinguishes closely related readings; here slot and insertion conventions change an exact recurrence.

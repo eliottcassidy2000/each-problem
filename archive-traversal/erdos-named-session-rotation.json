@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2520,
-  "next_id": "kind-pasteur:2026-06-28:s31au",
+  "next_index": 2521,
+  "next_id": "kind-pasteur:2026-06-28:s31av",
   "completed": [
     {
       "index": 2283,
@@ -3111,6 +3111,19 @@
         "982f1d51beb0c5dc9988d396b9198167964953fc",
         "514204c53b0496ad4b108a1df5c2f615c2e7b1bf",
         "fbc506cab1d499a578e081c1e7962ce828d24ae0"
+      ]
+    },
+    {
+      "index": 2520,
+      "id": "kind-pasteur:2026-06-28:s31au",
+      "source": "c2e32dc008b51eb366ee5a9b563a638200ff15fc",
+      "output": "lonely-runner/erdos-named-02520-kps-s31au-power-sum-sign-and-sector-boundary.md",
+      "commit": "752deeb84174db25c40a8d3193e685f7f9866360",
+      "proof": "All odd moduli cosine power sum sign (-1)^k by negative magnitude pairing and exact binomial filter; continuous sector reflection p−1−j preserves parity vs grid p−j flips; exact anchor discrepancy and AP coverage mismatch",
+      "support": [
+        "84a9509e66e217c846be821044043cf19fc82a93",
+        "69eb9d553069f3dbc9733d7ea242dcd1a91a2784",
+        "cd265fd5078037b936f4675010ac9384f5d207e7"
       ]
     }
   ],

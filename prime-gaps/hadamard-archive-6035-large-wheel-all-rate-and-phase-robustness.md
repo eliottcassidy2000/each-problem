@@ -78,7 +78,7 @@ for(let W of [210,2310,30030,510510,9699690]){
 }
 ```
 
-The large mixed-radix replay was executed at 30030 and 9699690; an independent power-of-two padded transform with prime 7340033 checked 30,210,2310,30030,510510, agreeing at the shared wheel. Through W9699690, 3,514,656 shift coefficients across the two channels for the five table rows are covered.
+The large mixed-radix replay was executed at 30030 and 9699690; an independent power-of-two padded transform with prime 7340033 checked 30,210,2310,30030,510510, agreeing at the shared wheel. Through W9699690, 3,514,646 nonzero-shift coefficient slots (3,514,656 including zero shifts) across the two channels for the five table rows are covered.
 
 ## Dictionary
 

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5392,
+  "next_index": 5393,
   "completed": [
     {
       "index": 5227,
@@ -999,6 +999,12 @@
       "id": "S333",
       "commit": "89af1787ce7877746d89e191c3055c4116f93ee3",
       "path": "tournaments/hardy-archive-S333-functional-carrier-burnside-asymptotic.md"
+    },
+    {
+      "index": 5392,
+      "id": "S334",
+      "commit": "709c4537c132a761f576b302587a84981ccbc04a",
+      "path": "tournaments/hardy-archive-S334-four-strand-composite-phase-rank.md"
     }
   ],
   "initial_manifest": {

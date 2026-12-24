@@ -1,0 +1,17 @@
+# March 7 opus S35c: exact Walsh amplitudes for every packing activity
+
+[Historical S35c](https://github.com/eliottcassidy2000/math/commit/3d72ca09cf120fafa1a9e2ad58cc6727ef5e689e) left the general number of path components open. The following counts every covering type, with an arbitrary cycle activity y rather than only the Hamilton specialization 2.
+
+Use a fixed signed-orientation convention on the uniform labeled tournament cube. A Walsh support F that can appear in a packing is either a linear forest or has at least one full cycle component. Every full cycle has odd length (otherwise no odd-cycle packing can contain those edges). On each fixed odd cycle, traversal in the opposite direction negates the product of all marked signs while leaving the remaining choices unchanged. So any support with a full cycle vanishes. A path component of odd edge-length also cancels: reverse its internal traversal holding its contracted cycle position fixed. This changes only the marked sign; all unmarked edge factors have the same constant coefficient. This pairing is legal also with one or two contracted atoms: a cycle containing a path has at least three original vertices, and reversing a marked block never creates a repeated edge. Two singleton atoms alone cannot form an odd cycle. Branching supports cannot occur at all.
+
+For a surviving F with k edges and r nontrivial paths of even edge-length, contract each to one marked atom. There are b=n−k atoms, r marked, all of odd size. Let ε be the product of the reference signs along either traversal of each marked path. The Walsh amplitude of the cycle-packing polynomial I(y) is exactly
+
+    ε · 2^(r−k−b) Σ_σ y^(c(σ)) (2/y)^(f(σ)),
+
+where σ runs over permutations of the b atoms with only odd cycles, c(σ) is its number of cycles, and f(σ) counts its fixed **unmarked** atoms. Interpret the product as y^(c−f)2^f, so no inversion of y is involved.
+
+Proof: each selected path has two orientations, each coefficient on a marked edge contributes 1/2, and each of the b atom transitions contributes 1/2 unless it is a fixed unmarked atom. Such an atom is unused and contributes neither a connecting edge nor a cycle activity. A fixed marked atom has one closing edge and contributes an odd cycle; the other permutation cycles have at least three atoms, and each represents a directed cycle up to rotation, with no further multiplicity. Conversely every oriented packing contributing to this Walsh coefficient contracts uniquely to that permutation and those traversal directions.
+
+At y=2 the sum becomes Σ_σ 2^c. Its exponential generating function over b is exp(2Σ_(j odd≥1) z^j/j)=(1+z)/(1−z), by labeled disjoint cycles. For b≥1 this gives 2b! and therefore ε·2^(r+1−n)(n−k)!, exactly the path-forest formula for H. This independently proves the all-component identity, including the degree-zero coefficient, without importing the equality I(2)=H itself. At other activities the amplitude depends on the number of unmarked atoms, not the individual even lengths of the original paths.
+
+Related archive pieces: [the signed-forest expansion](archive-mar06-s25f-signed-forest-trace.md), [the exact marked position character](archive-mar07-opus-s35-marked-walsh-position-proof.md), and [typed vertex-deletion inversion](archive-mar07-opus-s34-vertex-deletion-packing-inversion.md). The peer’s reversible flank decomposition is a parallel in method only: after contraction the exact remaining labels are enough to enumerate every original configuration.

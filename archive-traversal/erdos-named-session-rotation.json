@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2513,
-  "next_id": "codex:2026-06-28:S279",
+  "next_index": 2514,
+  "next_id": "kind-pasteur:2026-06-28:s31ao",
   "completed": [
     {
       "index": 2283,
@@ -3019,6 +3019,20 @@
         "dd23148393cb370e076a817f204cef7da180e69f",
         "acda5b90ee6fe3f51f2bc33240eb3c2b6b176b2e",
         "aee24f4f48eaf52d5eb07357ea990aae11deb451"
+      ]
+    },
+    {
+      "index": 2513,
+      "id": "codex:2026-06-28:S279",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+      "research_source": "18b189d40f6dc63324e7548d05f3fef26fd5e27a",
+      "output": "lonely-runner/erdos-named-02513-codex-s279-vanishing-action-entropy-growing-restoration.md",
+      "commit": "36089ddba24a08398a8445e3e9b51278e5f36912",
+      "proof": "Exact OR-canary one-step action entropy formula; for fixed k it vanishes ~ (1−2^-k)r2^-r while minimal unmarked restoration entropy grows ~0.5log r and marked linearly; 25 exact log coefficient checks",
+      "support": [
+        "0d00b55de88ba19c092b978e3e0eb506d10e3e7f",
+        "db2e5a6582adfd4205aa01458ad29bb9cdcdccfb",
+        "11369286aa166b6ecc76169197000d510c4a7770"
       ]
     }
   ],

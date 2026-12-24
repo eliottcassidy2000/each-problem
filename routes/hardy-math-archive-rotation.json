@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5397,
+  "next_index": 5398,
   "completed": [
     {
       "index": 5227,
@@ -1029,6 +1029,12 @@
       "id": "S338",
       "commit": "7f9bee7f909eb74cb1c0d43cfe4fb9e4f2a0ea73",
       "path": "chan-pak/hardy-archive-S338-prime-terrace-power-saving.md"
+    },
+    {
+      "index": 5397,
+      "id": "dated-erdos23_session_synthesis_20261130",
+      "commit": "742cfcfded453e0f9e4ddac3f49da584ff107181",
+      "path": "erdos-23/hardy-bipartite-two-terminal-layer-cut.md"
     }
   ],
   "initial_manifest": {

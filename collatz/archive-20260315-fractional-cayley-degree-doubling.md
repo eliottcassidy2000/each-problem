@@ -1,0 +1,7 @@
+# Exact degree and nesting for fractional Cayley bits
+
+Source: [S90m](https://github.com/eliottcassidy2000/math/commit/aac4f81350c7f29a24b682e51911cb4c41b48749). Define b(x)=atanh(x)/log 2, a normalized half-log coordinate. For a reduced nonnegative rational b=p/q, Q(x)=2^(2p/q). Let m=q/gcd(q,2) and a=2p/gcd(q,2), so gcd(a,m)=1. The field Q(x)=Q(2^(a/m)) is exactly Q(2^(1/m)): choose integers u,v with au+mv=1 and recover 2^(1/m)=(2^(a/m))^u 2^v. The minimal degree is m by Eisenstein applied to t^m−2. This explains quarter bit as degree two, not four: x=(sqrt(2)−1)/(sqrt(2)+1)=3−2sqrt(2), while half bit is already rational.
+
+For b=1/2^r (r≥1), denote x by x_r. The fields Q(x_r) form a nested tower because 2^(1/2^r) squared returns to the previous ratio; the exact degree is 2^(r−1) at level r. The doubling map x↦2x/(1+x²) sends x_r to x_(r−1). There are two algebraic inverse branches in a quadratic extension, roots of y x²−2x+y=0 for fixed y=x_(r−1)≠0. They are reciprocals, so only the smaller positive root stays inside (0,1). This is a precise nesting carrier with a field-degree doubling and a real branch choice. In contrast log₂ Q(x)=2b(x) is a ratio-scale unit, not the Shannon information of a Bernoulli variable or a probability of a tournament event.
+
+No frequency approximation is involved; the algebraic extension degree sees the denominator after reducing 2b, whereas the local Euclidean derivative only sees the real chart scale.

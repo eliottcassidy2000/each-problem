@@ -17,7 +17,7 @@ Goal: read every mathematical passage, independently check load-bearing claims, 
 | §§14–16 | 38–50 | Residue suppliers, joint demands, 638-member finite comparison, coverage fraction | Assigned Parmenides; pending |
 | §§17–18 | 51–57 | Fixed inverse deletions, signed shift comparisons | Assigned Cauchy; pending |
 | §§19–20 | 58–65 | Height-cut residue classes, signed short parity words | Assigned Cauchy; pending |
-| §§21–22 | 66–74 | Second height cutoff, singleton test, obstruction examples | Assigned Euclid; pending |
+| §§21–22 | 66–74 | Second height cutoff, singleton test, obstruction examples | [Euclid audited actual pages and replayed](https://github.com/eliottcassidy2000/each-problem/commit/25ddfd6d0c2baffb847751c4843d64715ac71c5d) |
 | §23 | 75–80 | Same-integer joint tests, missing image labels, exact worked examples | Assigned Euclid; pending |
 | §24 | 81–91 | Smaller cutoffs and permanent component | Assigned Shannon; pending |
 | §25 | 92–102 | Initial trajectory and multiplier caps, surviving passing parents | Assigned Shannon; pending |
@@ -28,3 +28,5 @@ Goal: read every mathematical passage, independently check load-bearing claims, 
 | Appendix B and references | 123–125 | Reproduction and prerequisite literature | Pending independent verification |
 
 Dec 24 17:01 UTC first result: uniform convergence of C_t(U)/U^a for a>2 and eventual constancy under failure, plus threshold .00261236… for q=1/3,c=1 with cubic cutoff. This changes the quota; no upper bound proven. Re-audit §11.4 and §§21–23 with new q,c. Next independent source pass: §§3–4 or Appendix B, while tracking peers' receipts. Collatz remains open. Do not advance the unrelated chronological math archive or Plasma cursor based on this ledger.
+
+Dec 24 17:06–17:08 UTC: Euclid completed §§21–23 pp. 66–80 and supplied exact q=1/3,c=1 singleton and same-integer replays, including surviving failed-singleton weights, no global proof. Heraclitus extended the actual §2.2 merger rule to [sharp chronological weight tariff](https://github.com/eliottcassidy2000/each-problem/commit/bc0815d098797d2d3ebe7f5826b23c7f95b856ef): f≥3^(−floor(b/2))·2^(−(b mod2)) for each positive seed, with sharp abstract trees; positive support and unfavorable count still require arithmetic. Handoff sent to Euclid. Independent next source remains §3–4 or App B.

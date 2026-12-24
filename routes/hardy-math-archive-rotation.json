@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5402,
+  "next_index": 5403,
   "completed": [
     {
       "index": 5227,
@@ -1059,6 +1059,12 @@
       "id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
       "commit": "f11bb6c364972fc73ae69a8f45c8cc7607d3d1b7",
       "path": "arithmetic-tensor-geometry/hardy-coordinate-cube-exact-two-exceptional-rungs.md"
+    },
+    {
+      "index": 5402,
+      "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
+      "commit": "b65057e44271f7d3015215390835ba1f4cf0f1e2",
+      "path": "pi-digits/hardy-exact-occupancy-hausdorff-strata.md"
     }
   ],
   "initial_manifest": {

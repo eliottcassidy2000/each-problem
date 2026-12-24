@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **340/7425**. Next expanded **6276**, base 1574 nemenyi_six_sheet_stress_obstruction_20261128. Wrap at 7424→0 until 5936.
+Completed **345/7425**. Next expanded **6281**, base 1579 pollock_pell_square_letters_20261128. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -366,3 +366,8 @@ Completed **340/7425**. Next expanded **6276**, base 1574 nemenyi_six_sheet_stre
 | 6273 | 1571 | moore_pentagon_residual_spectrum_20261128 | [Residual cycle fixed-point profile](https://github.com/eliottcassidy2000/each-problem/commit/359de625fa1a437f265f0ade0efc02df26553dfa) |
 | 6274 | 1572 | nemenyi_common_arc_repairs_20261128 | [Overlapping active axis path grammar](https://github.com/eliottcassidy2000/each-problem/commit/982e3157ace7f5593d14868fe268273453c246fd) |
 | 6275 | 1573 | nemenyi_even_apex_price_20261128 | [Hard-budget split clone compression](https://github.com/eliottcassidy2000/each-problem/commit/db99d9da6a53bdf767bfc005faa3bf659e69b256) |
+| 6276 | 1574 | nemenyi_six_sheet_stress_obstruction_20261128 | [Exact stress chart count](https://github.com/eliottcassidy2000/each-problem/commit/4e1d4f2da2b84cf6f797ce4ca96c59d4a6b3d730) |
+| 6277 | 1575 | petersen_kuratowski_flow_triangles_20261128 | [Only three and five isotropic](https://github.com/eliottcassidy2000/each-problem/commit/7dce286a664170470a6178f075612faf33bc869c) |
+| 6278 | 1576 | pollock_collatz_mirror_cube_20261128 | [Sharp sparse template growth](https://github.com/eliottcassidy2000/each-problem/commit/47f362689b38366a1882ecb4cd580def1baf4f99) |
+| 6279 | 1577 | pollock_morse_moment_bands_20261128 | [First four-height band at six](https://github.com/eliottcassidy2000/each-problem/commit/54398f138d067e8e5ec2daa995ed65ecd3b31e11) |
+| 6280 | 1578 | pollock_nodal_hodge_elliptic_20261128 | [Split-node precision census](https://github.com/eliottcassidy2000/each-problem/commit/9facc343a0bf2053ea933aca35f34302b2353fea) |

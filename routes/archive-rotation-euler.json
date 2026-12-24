@@ -2691,9 +2691,13 @@
     {
       "session": "opus:2026-03-14:S79",
       "path": "moore-graphs/archive-20260314-petersen-120-color-torsor.md"
+    },
+    {
+      "session": "opus:2026-03-14:S80",
+      "path": "moore-graphs/archive-20260314-quadratic-defect-exact-read.md"
     }
   ],
-  "next": "ff46105d599338e488e6d3a91254a1cb08b985b1",
+  "next": "1c6cd7737fa1bdb611c720e3950099d686f591ef",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2714,7 +2718,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S80",
+  "next_session_id": "opus:2026-03-14:S81",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

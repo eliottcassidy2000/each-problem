@@ -1023,10 +1023,18 @@
       "output": "chan-pak/shannon-s203-growing-defect-stretched-exponential.md",
       "commit": "c31c792b5b1982e9df4e68cd80e765ed1c7b345e",
       "proof": "Exponential marked singleton cover tariff and Busch compressed core entropy give generic D>exp(c sqrt(log X)), c<.911287."
+    },
+    {
+      "index": 5233,
+      "raw_index": 5238,
+      "id": "S204",
+      "output": "chan-pak/shannon-s204-sharp-middle-bit-product-density.md",
+      "commit": "7ec71cc59e46ad2fd9392199fb236e46623091a0",
+      "proof": "All-order exact middle-bit monotonicity, extremal dyadic bands, reverse-digit product density and guarded modular repair."
     }
   ],
-  "next_index": 5233,
-  "next_id": "S204",
+  "next_index": 5234,
+  "next_id": "kind-pasteur:2026-11-06:S13",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1055,6 +1063,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5238,
+  "raw_next_index": 5239,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

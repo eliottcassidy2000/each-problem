@@ -445,3 +445,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 183 · final-index3894 · mac-mini S119 · [geometric resonance tube cutoff](https://github.com/eliottcassidy2000/each-problem/commit/3530bd72249a18307e57ab46ca19a12c7ab30f7f) · exact transverse Haar coupling, BV cost ΣV_i|(h×v)_i|/(4||v||²), planar shortest relation and exact line maximum reduce rigorous residue-six counterexample norm to <50697 (834× smaller coordinate bound). Rational threshold check passed; residual box unswept. Next S120.
+
+- Pass 184 · final-index3895 · mac-mini S120 · [exact enlarged 72-box and pinned rational filter](https://github.com/eliottcassidy2000/each-problem/commit/429a91a29f5876ea2388b139f42690b2fede5fb1) · 50,227 sorted primitive triples, exact integer event lengths and BigInt comparison; unique max 81/175 at1,4,7. Optimal L1 seam pins a coordinate, short h<242, rational pruning for every relation. Not full residue-six closure. Next S121.

@@ -3135,9 +3135,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116m13",
       "path": "collatz/archive-20260316-kaprekar-jump-table-versus-irreducibility.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116m14",
+      "path": "moore-graphs/archive-20260316-sylvester-mersenne-intersection.md"
     }
   ],
-  "next": "b1beaba755dbad891e2ad28e1a9e372257635a0e",
+  "next": "cd687f9da24ef3a239aa35ad8594ab25e593c943",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3158,7 +3162,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116m14",
+  "next_session_id": "kind-pasteur:2026-03-16:S116m15",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1047,10 +1047,18 @@
       "output": "chan-pak/shannon-opus-nov06-s82-two-shore-singular-series.md",
       "commit": "6284c73c85829ccaaabaebb1c8748568753b125f",
       "proof": "Two-term F1 residue mass for all fixed odd q; shared parity bit yields nonmultiplicative singular-series mixture, exact 25,301,482 pair replay."
+    },
+    {
+      "index": 5236,
+      "raw_index": 5241,
+      "id": "opus:2026-11-06:S83",
+      "output": "chan-pak/shannon-opus-nov06-s83-anchor-difference-energy.md",
+      "commit": "62e51494cf84cd7c894c6b48d18acbfce56dba2b",
+      "proof": "Remove log from E_n(Delta) via actual strip anchor and difference injection; all-X H spectrum >= X^(2/3)/20 for X>=32768; 20,000 strip comparisons."
     }
   ],
-  "next_index": 5236,
-  "next_id": "opus:2026-11-06:S83",
+  "next_index": 5237,
+  "next_id": "opus:2026-11-06:S84",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1079,6 +1087,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5241,
+  "raw_next_index": 5242,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

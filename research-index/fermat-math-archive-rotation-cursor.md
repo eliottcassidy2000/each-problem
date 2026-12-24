@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **370/7425**. Next expanded **6306**, base 1604 cullen_woodall_pollock_orbit_exact_20261129. Wrap at 7424→0 until 5936.
+Completed **375/7425**. Next expanded **6311**, base 1609 exact_prime_error_register_symmetry_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -396,3 +396,8 @@ Completed **370/7425**. Next expanded **6306**, base 1604 cullen_woodall_pollock
 | 6303 | 1601 | conjectures_io_squarefree_density_exponent_sheets_20261129 | [Four-sheet non-search exclusion](https://github.com/eliottcassidy2000/each-problem/commit/d2a9d5cd88332b547687249410af20cb4b73cd17) |
 | 6304 | 1602 | conjectures_io_totient_inverse_low_valuation_20261129 | [Fifth-layer two-power restriction](https://github.com/eliottcassidy2000/each-problem/commit/ac92175f463af0a943095821c5e36f7dca6dfe0d) |
 | 6305 | 1603 | conjectures_io_totient_lacunary_kernels_20261129 | [Zero-gauge compact spike families](https://github.com/eliottcassidy2000/each-problem/commit/f944caae323e3b14e533445c0e2a9ea826db5984) |
+| 6306 | 1604 | cullen_woodall_pollock_orbit_exact_20261129 | [Partial torus order certificate](https://github.com/eliottcassidy2000/each-problem/commit/cbc8ce004420b6b12758e3b263cec89894855809) |
+| 6307 | 1605 | divisor36_collatz_cubic_lift_20261129 | [Exact affine padding depth](https://github.com/eliottcassidy2000/each-problem/commit/81374c547e62e2f6357c437558f8b05cd03f1ee8) |
+| 6308 | 1606 | elliptic_point_tournaments_4_10_11_20261129 | [Prime-power Galois rule census](https://github.com/eliottcassidy2000/each-problem/commit/1ba7719cddb74d7cc085932a0c48b367b05c7ba8) |
+| 6309 | 1607 | erdos11_exact_density_square_phase_refinement_20261129 | [Prime-digit cover peeling](https://github.com/eliottcassidy2000/each-problem/commit/06993dc8880c8b1777e2530752bbe09ddfd08008) |
+| 6310 | 1608 | erdos_11_23_51_square_sum_25_32_20261129 | [Triangle count and deletion exponent](https://github.com/eliottcassidy2000/each-problem/commit/6db9be674743d24eb8dbb00384f140c7f07cdfc0) |

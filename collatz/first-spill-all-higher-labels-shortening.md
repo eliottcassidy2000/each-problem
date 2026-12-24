@@ -1,0 +1,13 @@
+# All higher first-spill labels admit the same shorter Collatz join
+
+2026-12-24. Extends the [valuation-three shortening](https://github.com/eliottcassidy2000/each-problem/commit/adb9c05dc5a50dc94a6e63244f73e372d382d2ad). In the accelerated odd map write S_a(x)=(3x+1)/2^a with its exact valuation guard.
+
+If a positive odd n has first non-one valuation r>=3 after k>=1 ones, then m=(n-1)/2 is positive odd and has prefix 1^(k-1),2,r-2. Its endpoint is the same as that of n's prefix 1^k,r, after k+1 odd moves in both cases. The alternate has one fewer total halving. This works without an upper cutoff on k or r.
+
+Proof: the coordinate x+1 is multiplied by 3/2 along each S_1. Since the first non-one valuation requires the spill input to be 1 mod 4, write n+1=2^(k+1)u with u odd. The alternate m+1=2^k u then follows k-1 legal ones. Its current value is w=2*3^(k-1)u-1. Put q=3^k u. The original spill input is 2q-1, and r=1+v_2(3q-1). As r>=3 we have q=3 mod 4. Thus 3w+1=2(q-1) has exact valuation 2, with next odd value (q-1)/2. The numerator of the last alternate step is (3q-1)/2, with exact valuation r-2. The common endpoint is (3q-1)/2^(r-1). Positivity throughout is preserved.
+
+If k=0 and n>1, any r>=2 instead gives ordinary forward descent. A positive integer cannot have an infinite all-one valuation word: the shifted-coordinate formula would require n+1 divisible by every power of two. Consequently a least positive counterexample, if one exists, must have first non-one valuation exactly 2 and at least one initial one.
+
+The exact guard 1^k,r has natural relative density 2^(-k-r) among odds by the shortcut parity bijection (a valuation a corresponds to one odd bit followed by a-1 even bits). The union over k>=1,r>=3 has relative density 1/4; the separate immediate-descent cases k=0 have relative density 1/2. The infinite union calculation is justified by truncating k and r: k>=K entails K initial ones, and r>=R at a bounded k entails a prescribed even tail of length >=R-1. So this pair of tests alone retains exactly one quarter of odd starts asymptotically. That is a necessary test for minimality, not a density statement about nonconvergent starts.
+
+Exact replay in JS on n=3,5,...,200001 found 50,000 direct drops for k=0, 24,998 certified shorter joins for k>=1,r>=3 (12,496 with r=3), and 25,002 unclassified by these two tests. Each shorter join was checked against the actual odd iterates and the full prescribed alternate valuation word. The remaining first-spill letter 2 is not a formal continuation of this rewrite: the proposed final valuation would be 0, impossible from an odd state. This does not rule out other shorter receipts in those cylinders.

@@ -534,4 +534,9 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 | 252 | 5281 | S245 | [Bit-polynomial palindrome inverse](../chan-pak/nemenyi-s245-palindrome-logarithmic-inverse.md) — 35d56f25383244c7cb6c25c657d1a614c3fa2a4d |
 | 253 | 5282 | S246 | [Reset avoidance entropy](../chan-pak/nemenyi-s246-reset-avoidance-entropy.md) — dcf46408754d908f101c60d4cf95ddd44c3cfa1f |
 
-Current next index **5283 = S247**, completed **253/5432**.
+| 254 | 5283 | S247 | [Robust scale-circle phase optimization](../chan-pak/nemenyi-s247-robust-three-rail-optimum.md) — 1f4e610e67130c297104a86900d875aed2fcb592 |
+| 255 | 5284 | S248 | [Growth oscillator chi-square cutoff](../tournament-metagraph/nemenyi-s248-oscillator-chi-square-cutoff.md) — 345027803074859fad43758966d7b122d1187187 |
+
+S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-pak/nemenyi-s246-reset-entropy-addendum-kps.md) — 6957e31439e2801f037d3793ef46bfe52dc07f3a (not counted again).
+
+Current next index **5285 = S249**, completed **255/5432**.

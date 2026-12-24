@@ -70,3 +70,5 @@ Completed **40/5413**. Next **842**, raw843, kind-pasteur:2026-03-22:S20by, sour
 |41|842|[S20by](https://github.com/eliottcassidy2000/math/commit/40f46cca5c39fb04df8035d317cbdbbc41fe1ebc)|[First strong symmetric level edges, exact n=7 census, unbounded connectivity/symmetry](https://github.com/eliottcassidy2000/each-problem/commit/90fa93918869a86e581cc74801348dc8c151ca79)|
 
 |42|843|[S20by-final](https://github.com/eliottcassidy2000/math/commit/07c2d0ad97a44848d553dee81f921ca8082f8dfc)|[Simple edit metagraph Gaussian bulk, quantitative exceptional-rank comparison](https://github.com/eliottcassidy2000/each-problem/commit/e871eaaf9ac9e7c988db5ffa550d92330bd8a329)|
+
+|43|844|[S20bz](https://github.com/eliottcassidy2000/math/commit/1c30146188ba6968ab7438022fb8cf2bd9fa2975)|[Exact H/score/deck fiber width and growing-deck lower bound](https://github.com/eliottcassidy2000/each-problem/commit/6923b5ca5b1860ab01f19e0d7056d4b8af0b18ef)|

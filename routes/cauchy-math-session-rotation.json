@@ -846,11 +846,15 @@
     {
       "id": "S323",
       "commit": "eb63dd1a0eed02e49cedd16250d4373822370c3d"
+    },
+    {
+      "id": "S324",
+      "commit": "0b81944342583aa5d27eec56fdae508b8c4d27e0"
     }
   ],
-  "next_id": "S324",
-  "next_index": 5382,
-  "coverage_note": "204/5413 consecutive unique historical sessions verified; S323 optimal guard closure prime resources via meet-irreducible width and count. Next S324.",
+  "next_id": "S325",
+  "next_index": 5383,
+  "coverage_note": "205/5413 consecutive unique historical sessions verified; S324 all binary cyclotomic primitive target fibers rigid for n≥3, full cyclotomic exceptional prime order bound. Next S325.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -873,5 +877,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session324_busch_inverse_and_gap_structure_20261113"
+  "next_source": "05-knowledge/results/session325_absolute_cut_overlap_20261114"
 }

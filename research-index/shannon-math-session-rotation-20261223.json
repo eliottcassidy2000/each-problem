@@ -1727,10 +1727,18 @@
       "output": "chan-pak/shannon-s265-rank-one-shadow-tree-resistance-factorization.md",
       "commit": "3c87e626e3e28218f0941892c4abcbfe5f577996",
       "proof": "Exact rank-one SCC shadow cofactor factorization and effective-resistance dipoles; 640 exact determinants and 16512 numerical controls."
+    },
+    {
+      "index": 5321,
+      "raw_index": 5326,
+      "id": "S266",
+      "output": "chan-pak/shannon-s266-unseparated-electrical-fiber-series.md",
+      "commit": "067f393c48b7fdf31249cf515e3e32f254960b74",
+      "proof": "Exact zero-gap electrical defect and tree joint fiber series, H15 pair, infinite mark families, sharp cofactor ceiling with residue penalty."
     }
   ],
-  "next_index": 5321,
-  "next_id": "S266",
+  "next_index": 5322,
+  "next_id": "S267",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1759,6 +1767,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5326,
+  "raw_next_index": 5327,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

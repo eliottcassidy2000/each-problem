@@ -943,10 +943,18 @@
       "output": "chan-pak/shannon-s193-saturated-triangle-repair-tensor.md",
       "commit": "37c1a81a1d151e7f36b95ca28c8909fd7a94e4f2",
       "proof": "All-order saturated triangle seam contraction mod3, sharp ceil(k/2) projective types, quadratic row rank tariff; 332 skeleton controls."
+    },
+    {
+      "index": 5223,
+      "raw_index": 5228,
+      "id": "S194",
+      "output": "chan-pak/shannon-s194-terminal-mark-projection-multiplicative-core-floor.md",
+      "commit": "6c7737faa0dc050f495bd3a38ad6bf2794138fdf",
+      "proof": "Exact terminal-mark projection reachability, subset recurrence, product endpoint floor and core surgery bound; 210203 rooted tuple controls."
     }
   ],
-  "next_index": 5223,
-  "next_id": "S194",
+  "next_index": 5224,
+  "next_id": "S195",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -975,6 +983,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5228,
+  "raw_next_index": 5229,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

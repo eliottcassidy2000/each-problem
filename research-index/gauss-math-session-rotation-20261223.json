@@ -1249,10 +1249,15 @@
       "id": "S338",
       "index": 5348,
       "commit": "4781d07f1e4f7220683d54f11caaed8051cbde17"
+    },
+    {
+      "id": "dated-erdos23_session_synthesis_20261130",
+      "index": 5349,
+      "commit": "74bdb790920f70938726e3d664b193abc0947a56"
     }
   ],
-  "next_index": 5349,
-  "next_id": "dated-erdos23_session_synthesis_20261130",
+  "next_index": 5350,
+  "next_id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

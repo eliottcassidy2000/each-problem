@@ -3039,9 +3039,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116k2",
       "path": "gilbreath/archive-20260316-prime-wheel-chord-mean.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116k3",
+      "path": "gilbreath/archive-20260316-wheel-shift-correlation.md"
     }
   ],
-  "next": "33be08c15c095050cba1b5268bd27216b8b8928e",
+  "next": "744cd2b3cb1065ce3ce29de674b9544f4bff9c17",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3062,7 +3066,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116k3",
+  "next_session_id": "kind-pasteur:2026-03-16:S116k4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -683,4 +683,7 @@ Concurrent additional result: [Dense-return prime persistent H3 family, exact co
 
 Concurrent additional results (not archive credit): [Uniform critical-card cyclic-shore repair](../path-homology/nemenyi-circular-shore-critical-card-uniform-five-label-template.md) — 6d7c72decc1fa0008b06a12f3f66a31a03472d7e; [All-order universal parity-type cocycle certifying nonzero integral inclusion](../path-homology/nemenyi-all-circular-shores-universal-mod2-primitive-reader.md) — 9ba33773d87847e0de060a8871a74097bae9f33f.
 
-Current next index **5369 = S325**, completed **339/5432**.
+| 340 | 5369 | S325 | [Normalized physical seam Cantor limit](../chan-pak/nemenyi-s325-binary-seam-limit-cantor-law.md) — 6931b96bf64a01f117e4aecd9c47075887afc500 |
+| 341 | 5370 | S326 | [Nine-slack total cover order](../chan-pak/nemenyi-s326-nine-slack-total-cover-order.md) — ea265f187fc6ac8501d7926c9f2e338712f83d8b |
+
+Current next index **5371 = S327**, completed **341/5432**.

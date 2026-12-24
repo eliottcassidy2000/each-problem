@@ -1,0 +1,19 @@
+# S6246 — quadratic positive-word price for simultaneous odd CRT
+
+Source: [moving-root exact odd CRT and positive inverse boundary](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_joint_crt_and_dyadic_boundary_20261128/README.md). Its reachability theorem has O(m³) positive-word cost. The same target charts admit O(m²) cost, without treating compatible local words as independent.
+
+Let m be odd, and on a fixed K slice use x=u−g, y=h−u. Write the source operators E and F as chronological maps:
+E:(x,y)→(x+g/2,y−x), F:(x,y)→(x+3g/4,y−3x−2g).
+Both have period dividing m modulo m, since powers are affine quadratic with binomial coefficient k(k−1)/2. Each uses O(ord_m(2)+1) positive original letters, replacing K inverse powers by cyclic powers. Thus a chosen exponent s modulo m, positive or negative, costs O(m(ord_m(2)+1)). We eliminate the extra factor m in the old repeated vertical correction.
+
+1. For p≠3 unit factors, the source commutator of E with its K conjugate G is a central vertical shift c=±3g/4. The commutator of E^a with G is exactly a c, because the original commutator is central in the affine shear group (it commutes with E and G). Use the single commutator with exponent a selected by CRT, rather than C repeated a times. This costs only a fixed number of powers of E and G, at O(m(ord_m(2)+1)) letters.
+
+2. For the 3-power factor on which g is a unit, replace J^k by the two bulk powers F^k E^s, s=−3k/2 modulo m, so the x shifts cancel. The total vertical increment is
+B(k)=−3kx−2kg−(9g/4)binom(k,2)−s(x+3kg/4)−(g/2)binom(s,2).
+Here s may be represented by −3k/2 in the odd residue ring. B is a polynomial of degree ≤2 in k, and modulo 3 equals kg. Its divided difference B(k)−B(l)=(k−l)D(k,l) has D≡g mod3. Hence B is injective, therefore bijective, on each 3^a factor with g unit. Pick its unique k for the desired correction, lifted by CRT as zero at all other components. Indeed B(0)=0, so no unwanted changes occur on those components. If g is nonunit at 3, choose k=0 everywhere; the supplying-slice step already reaches that component exactly. No third commutator correction is needed.
+
+The source's horizontal E^a, supplying slice entrance MPK and choice of exponents at nonunit factors remain unchanged. They cost at most O(m(ord_m(2)+1)) because the source uses only a fixed number of slice entrances and E/F powers after scaling primitive and nonprimitive targets. P/M then reach the other faces. This proves the stated quadratic word bound, and the stronger O(m(ord_m(2)+1)) bound, for every odd modulus. No bound on exact positive integer heights, nor a mixed 2-adic gluing result.
+
+Direct replay (JS BigInt or any exact arithmetic): for p=3 and a=1,...,5, all unit g mod3^a and any x, compare F^k E^(−3k/2) against B(k); the divided-difference argument proves the permutation independently of exhaustive enumeration. For m without a 3 part use the commutator alone. The correction price depends on physical words, not the number of quotient states.
+
+Three source lenses: [prime modular grammar](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_moving_root_and_module_interfaces_20261128), [two-term collision wall](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-4143-two-term-collision-wall-critical-boundary-monodromy-exclusion.md), [two-port ear observer](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/two_port_unit_distance_20261103). Compare [Hadamard's shallow-sail exact work](https://github.com/eliottcassidy2000/each-problem/commit/8612c5fbf0645933cf5ec6843c4b5e54689d2714): the number of final quotient states and cost of realizing a state are distinct. This is an upper bound, not an optimum.

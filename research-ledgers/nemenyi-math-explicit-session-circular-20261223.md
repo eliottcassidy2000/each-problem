@@ -693,4 +693,7 @@ Concurrent additional result: [Forty-chart norm-defect census](../path-homology/
 | 342 | 5371 | S327 | [Minimum-triangle strong boards and breakpoint interval clock](../chan-pak/nemenyi-s327-minimum-triangle-backbone-interval-clock.md) — 35014f3132b35729960723a9314c6d366ab25f1f |
 | 343 | 5372 | S328 | [Unbounded near-transitive seam subpower prime sieve](../chan-pak/nemenyi-s328-unbounded-neartransitive-seam-subpower-prime-sieve.md) — cf378c0a6024cb5daecce42cdc4a5bada23a2d1b |
 
-Current next index **5373 = S329**, completed **343/5432**.
+| 344 | 5373 | S329 | [Exact disjoint padding layers and reflected collisions](../chan-pak/nemenyi-s329-padded-triangle-exact-height-layers.md) — ac03c1a5bd6900faa6ea29f22194afc99716636f |
+| 345 | 5374 | S330 | [Two sharp graded inflation valuations](../tournament-metagraph/nemenyi-s330-two-graded-inflation-valuation-parity.md) — f90bd544d053fd885cf36ca13849e1f80270df4f |
+
+Current next index **5375 = S331**, completed **345/5432**.

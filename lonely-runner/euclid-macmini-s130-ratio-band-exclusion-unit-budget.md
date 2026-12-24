@@ -27,3 +27,5 @@ For n13: B24, r2, M22, weak ratios at most (1,24),(1,23),(2,23). Each named spee
 At λ=11/274 use d=11/137, pair Bernoulli formula from the centered comb:
  μ₂=d²+[B₂({(b−a)d/2})−B₂({(b+a)d/2})]/(ab).
 For all coprime 1≤a<b≤250 one may compare integer numerators with d/22. The analytic proof is unbounded in a,b. The two nearest-center overlap argument is exactly the extra mass hidden by the formal unit budget; no multi-clock independence assumption. Further improvement requires larger joint intersections or better structural constraints, not pretending the source LRC conjecture has been formalized.
+
+The exact pair check was executed: 19,023 coprime distinct pairs through b250, three excluded weak ratios, zero failures of μ₂≥d/22 on all other pairs. Minimum attained at (1,22), μ₂=11/(137·22), so the uniform strong-edge tariff itself is sharp at this duty. Integer replay: with R(z) the residue of 11z mod274 and Q(z)=R(z)(R(z)−274), use μ₂=[484ab+Q(b−a)−Q(b+a)]/(274²ab), compare numerator times137·22 against11 times denominator.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 105,
+  "next_index": 106,
   "completed": [
     {
       "index": 5227,
@@ -1755,6 +1755,12 @@
       "id": "opus:2026-03-07:S34",
       "commit": "2a4fad357d269a58d4748ee05b893c0b3f938dcd",
       "path": "tournaments/hardy-deletion-deck-odd-primary-pack-decoder.md"
+    },
+    {
+      "index": 105,
+      "id": "opus:2026-03-07:S35",
+      "commit": "348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2",
+      "path": "tournaments/hardy-position-character-all-degrees-multimark-law.md"
     }
   ],
   "initial_manifest": {

@@ -2939,9 +2939,13 @@
     {
       "session": "opus:2026-03-15:S90e",
       "path": "chan-pak/archive-20260315-one-return-h1-generator.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90f",
+      "path": "moore-graphs/archive-20260315-octahedral-sphere-stabilizer.md"
     }
   ],
-  "next": "84a158352c2cc537e42afbdb45160607e436cad2",
+  "next": "7acb473cbe8baa84ccf2e1f9317c61a77660b9c8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2962,7 +2966,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90f",
+  "next_session_id": "opus:2026-03-15:S90g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

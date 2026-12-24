@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2481,
-  "next_id": "kps:2026-06-27:S31ah",
+  "next_index": 2482,
+  "next_id": "kps:2026-06-27:S31ai",
   "completed": [
     {
       "index": 2283,
@@ -2600,6 +2600,19 @@
         "d2a4c0f3fd37ea0e3f8346afe87ec78f18461db3",
         "66c8470b34f5d14eefa1b1fa3e3fcff4b8ab3289",
         "0336404c2d3a4bc64ba013a484898fc821d24453"
+      ]
+    },
+    {
+      "index": 2481,
+      "id": "kps:2026-06-27:S31ah",
+      "source": "847061ff39e2081e7e47ab6538405be2ca20efc4",
+      "output": "tournament-structure/erdos-named-02481-kps-s31ah-lee-yang-edge-hamilton-order-split.md",
+      "commit": "12ad350d2435f80ecb1ea2a96254a3de0d72d828",
+      "proof": "Nearest-negative-root and H maximizers first disjoint at n8; all 6880 classes, five root-edge H657 classes vs six H661; direct odd cycle and DP controls",
+      "support": [
+        "818f9c93473c5fed37ca8ba97c9a42f7f080d54c",
+        "946f874b6fb8e21bb2d86b7421a79058320d3aa8",
+        "ec9769db342ac8e524f3a8c3bcd8ce9b4a2b3e9b"
       ]
     }
   ],

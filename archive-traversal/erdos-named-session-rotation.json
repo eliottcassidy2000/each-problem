@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2396,
-  "next_id": "codex:2026-06-26:S210",
+  "next_index": 2397,
+  "next_id": "codex:2026-06-26:S211",
   "completed": [
     {
       "index": 2283,
@@ -1495,6 +1495,19 @@
         "3de781170043edc690d4060a7cd2d71542f91cec",
         "cf3885d3c16da606e19332182b48d07a82bde958",
         "47f4ebc58a36c710becc390d2172b41b966c1ca2"
+      ]
+    },
+    {
+      "index": 2396,
+      "id": "codex:2026-06-26:S210",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70719",
+      "output": "tournament-metagraph/erdos-named-02396-s210-pfaffian-scc-rotation-inverse.md",
+      "commit": "d7ee9bc7768d22738b08c6f5220f504d93812731",
+      "proof": "Signed apex-gauged Pfaffian curl fibers precisely SCC rotations; single score recovers binary board. Linear Smith index m^(m−2), EGF log T, elementary algorithm and 33866 board controls.",
+      "support": [
+        "dcc268ae3a6e9e9975927bde4f1b671bf42f45b2",
+        "ea832dc23ef02dfbc690bbbc8ba0bd2258603c2e",
+        "087b984ccd19dde988dd0e682090b4727beeb5c9"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2523,
-  "next_id": "kind-pasteur:2026-06-28:s255",
+  "next_index": 2524,
+  "next_id": "kind-pasteur:2026-06-28:s256",
   "completed": [
     {
       "index": 2283,
@@ -3150,6 +3150,19 @@
         "4074dba35344b23c2786b6170c871cf1a0cd1d93",
         "fbd3ab5f2e82e081ef7b0c0aa57641dd0b6b84b1",
         "4b331bec524cbad7c2c9c418b05f6a2421ee281e"
+      ]
+    },
+    {
+      "index": 2523,
+      "id": "kind-pasteur:2026-06-28:s255",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470",
+      "output": "lonely-runner/erdos-named-02523-kps-s255-residue-equioscillation-obstruction.md",
+      "commit": "4a7b54a70b9c01e09b9235bf725f1da07a65b695",
+      "proof": "Local unit sign-pair characterization and slope lifts; exact CRT AP residue counterexample with arbitrarily large global maximum",
+      "support": [
+        "f9749cbaf22d0a875af632710e1e624db2e4a779",
+        "2de7facac63dffe66424cd74ff25f21c248aa7da",
+        "c77a19f7207aaf53518b0c5f2c47b12c182ab306"
       ]
     }
   ],

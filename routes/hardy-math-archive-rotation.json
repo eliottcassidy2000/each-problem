@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 27,
+  "next_index": 28,
   "completed": [
     {
       "index": 5227,
@@ -1287,6 +1287,12 @@
       "id": "opus:2026-03-05:S6",
       "commit": "df193139b49a6b296fdf181d6d86664da45d3a87",
       "path": "tournaments/hardy-interval-packing-cut-hankel-rank.md"
+    },
+    {
+      "index": 27,
+      "id": "opus:2026-03-05:S7",
+      "commit": "b5c56b9d8b44921addb65e6c17df2912a15bb8bc",
+      "path": "tournaments/hardy-triangle-free-conflict-minimum-host.md"
     }
   ],
   "initial_manifest": {

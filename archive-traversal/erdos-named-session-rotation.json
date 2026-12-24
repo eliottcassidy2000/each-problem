@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2448,
-  "next_id": "codex:2026-06-27:S259b",
+  "next_index": 2449,
+  "next_id": "codex:2026-06-27:S260",
   "completed": [
     {
       "index": 2283,
@@ -2171,6 +2171,19 @@
         "74814313b30642b61d98f04f61712ebb73f7fcf7",
         "93f3fbf078d5065bcdd7267e3808b8d6b6351743",
         "9198ce1d261a437230a5415ea72010ec9b8f7c48"
+      ]
+    },
+    {
+      "index": 2448,
+      "id": "codex:2026-06-27:S259b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "tournament-structure/erdos-named-02448-s259b-faithful-triangle-deck-gluing.md",
+      "commit": "25364efd78c721dbe28f901a10a63f501a732964",
+      "proof": "Exact cyclic-triple sign/NAE compiler; all-size apex chain graph criterion with sharp six-card test; minimal n5/n6 obstruction census 45/4494, 2/19 types",
+      "support": [
+        "a7b4b7d0e64fdf9094c74bf0715554024b4675b9",
+        "f1ccd62534273686739c8f4d1d99c0e91bded7f8",
+        "591075911602e1b376d4bb69c6f0c528c1434286"
       ]
     }
   ],

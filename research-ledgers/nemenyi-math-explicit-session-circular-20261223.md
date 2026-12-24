@@ -652,4 +652,7 @@ S308 is not in the frozen named manifests. No session credit invented.
 | 324 | 5353 | S309 | [Logarithmic feedback transversal bound](../tournament-metagraph/nemenyi-s309-logarithmic-feedback-transversal-bound.md) — f2666a239bb059fa0055fa8ebe8cae72a23a3e8a |
 | 325 | 5354 | S310 | [Exponential strong neutral fiber and transversal spectrum](../tournament-metagraph/nemenyi-s310-exponential-strong-neutral-fiber-transversal-spectrum.md) — 1692e8ded6cff4d1a43f9a88cf7ead9ffa1cdb61 |
 
-Current next index **5355 = S311**, completed **325/5432**.
+| 326 | 5355 | S311 | [Critical binary-subtree feedback law](../tournament-metagraph/nemenyi-s311-critical-binary-subtree-feedback-law.md) — e26aa69606434f0033a5642df4e5a7d3ad1cfde2 |
+| 327 | 5356 | S312 | [Paley-seven chart enumeration and growth](../tournament-metagraph/nemenyi-s312-paley-seven-chart-enumeration-and-growth.md) — 02cdda933579485ef54ee9ba5c0869cc1766b1cd |
+
+Current next index **5357 = S313**, completed **327/5432**.

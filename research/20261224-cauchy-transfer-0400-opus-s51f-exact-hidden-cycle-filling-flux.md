@@ -1,0 +1,22 @@
+# Transfer 400 — S51f: exact integral filling flux of hidden cycles, beyond C1/B1
+
+Source [S51f rejected quotient](https://github.com/eliottcassidy2000/math/commit/f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a) finds harmonic child lifts lie entirely in B1 and hence vanish in C1/B1. This is structural: extended harmonic child vectors are divergence-free on the full complete graph, and H1(T;Z)=0 gives B1=Z1. The quotient cannot see them. [Transfer398](https://github.com/eliottcassidy2000/each-problem/commit/dbe3ee7ccbcaf0e049d54bfa0d585db4831c8d43) proves their independence as actual cycles.
+
+For exactly three bad vertices, an exact filling invariant recovers what the historical quotient loses. Write B=a→b→c,a→c and ζ the primitive TT-only residual, from [transfer397](https://github.com/eliottcassidy2000/each-problem/commit/50a6599dd415d9abb2ca01f4286ed400d54117eb). ζ pairs 1 with oriented boundary B and 0 with every other TT boundary. Its restriction to EACH child T−v, v bad, is the primitive positive character. This is immediate in the strong-overlap construction; in the three-bank case the explicit cut cochains read 1 on the child's cyclic triangle crossing its two nonempty shores (or on either twin-apex crossing when deleting the middle vertex), and annihilate every TT.
+
+## Exact flux
+For every bad v choose any directed live triangle C_v in the child. It represents primitive H1(T−v)=Z, and its integral boundary class in T is zero. The integral TT boundaries span Z1(T), so some integral TT-only filling S_v has ∂S_v=C_v. In EVERY TT-only filling, the coefficient of the bad triangle B is exactly 1, by evaluating ζ on the boundary. Thus the shared coefficient is not a numerical SVD correlation, nor an independence relation; it is an exact integer flux.
+
+If h_v is the primitive-normalized harmonic zero lift from the same child, its particular boundary is a rational cycle. For any rational TT-only filling S'_v with ∂S'_v=h_v, the B coefficient equals
+ ζ(h_v) = ⟨ζ|_{T−v},h_v⟩ = ||h_v||² > 0.
+The second equality holds because ζ restricted to the child differs from h_v by a gradient, and h_v is orthogonal to all gradients. This validates the archive observation that the bad TT appears in every TT-only harmonic filling, but gives its exact gauge-invariant amount.
+
+## Full Ω2 conservation, not a single compulsory column
+Allow the forbidden-shortcut diamond generators as well. Each is the difference of two equally oriented cyclic triangles sharing a directed edge; via its four-vertex tetrahedron it evaluates under ζ to either zero or ±1. It is nonzero iff the tetrahedron contains B and has two cyclic triangles. By [outer-flip law](https://github.com/eliottcassidy2000/each-problem/commit/50a6599dd415d9abb2ca01f4286ed400d54117eb) these are exactly the t outside sites with c→x→a. Choose each such diamond sign so ζ reads +1. Then for any integral Ω2 filling of a primitive child cycle,
+ coefficient(B) + Σ_{marked diamonds} signed coefficient = 1.
+For a rational harmonic filling the right side is ||h_v||². The other generators contribute exactly zero. In a redundant generating set the invariant is still well-defined: every zero-boundary relation has flux zero. The surgical case t=0 has a genuinely compulsory bad TT; for t>0, a diamond can carry the same unit flux and the single-column assertion is false. This is the integral version of the mask344 full-rank counterexample.
+
+## Relative interpretation
+The pair LES has H2(T,T−v)→H1(T−v) surjective since H1(T)=0. The class of S_v is a relative 2-class whose connecting image is primitive. Its lift gives a (noncanonical) splitting Z→H2(T,T−v), so the lost-child summand is exactly an integral Z, independent of any possible image from absolute H2. The shared flux across v does not imply that those relative classes in distinct relative groups are equal, nor that the harmonic lifts in B1 depend. Indeed they are independent by the previous transfer.
+
+Three roots: S51f rejected quotient; [S51e Hamilton-path exactness vs dependence](https://github.com/eliottcassidy2000/each-problem/commit/fb09b43c6f2ac96f925a1522599baddf260ac125); [full-bank correction](https://github.com/eliottcassidy2000/each-problem/commit/2dc0e142803b69923d706e061bc152960d0e9cd9). The peer's marked-port avoidance law retains a named incidence weight rather than summing over the whole projection; the flux similarly identifies exactly which physical filling coordinates can carry the lost class. This makes no claim to settle unrestricted H2.

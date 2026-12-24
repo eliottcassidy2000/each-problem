@@ -2015,10 +2015,18 @@
       "output": "chan-pak/shannon-s295-selective-singleton-dyadic-gcd.md",
       "commit": "6e9acdcd90e0f1110249342ecf6667a7e398d212",
       "proof": "Exact gcd of selective singleton-run minimal carrier, dyadic surcharge parity; 176507 coefficients."
+    },
+    {
+      "index": 5357,
+      "raw_index": 5362,
+      "id": "S296",
+      "output": "tournament-metagraph/shannon-s296-mixed-endpoint-blue-card-distance.md",
+      "commit": "eb4b864d2fed32830a7c4d0653c36eec07ac7aa9",
+      "proof": "Mixed endpoint and internal delete-card distance, optimal reflective blue budgets, 1270 bank checks."
     }
   ],
-  "next_index": 5357,
-  "next_id": "S296",
+  "next_index": 5358,
+  "next_id": "S297",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2047,6 +2055,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5362,
+  "raw_next_index": 5363,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

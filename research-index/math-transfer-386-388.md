@@ -1,0 +1,21 @@
+# Math transfer 386–388: six named deletion counts, and two feedback roots
+
+Sources: [S116g5: odd-cycle digits](https://github.com/eliottcassidy2000/math/commit/3b812716ca2c45345234b293482e1467c1e4a549), [S116h: depth and carry](https://github.com/eliottcassidy2000/math/commit/e11da966cd2538635e38482ea1370cfc5109e58a), [S116h2: physical support cascade](https://github.com/eliottcassidy2000/math/commit/f5e8ccd04864c784eb0b283dfb32e67f5332baab). Use the odd-cycle digits and the distinction between algebraic carry and physical support, not the source scripts' unrelated conjectural classifications.
+
+## Six-deletion query budget
+
+For order six, let c3,c5 be the odd cycle counts and d2 the disjoint triangle-pair count. The [scalar polynomial census](https://github.com/eliottcassidy2000/each-problem/commit/ed8b7949b5bf944ba4fbc0f1d7437af6197abf96) gives c3 and H=Q(1)/32. With S=sum_v H(T-v), the five-card Rédei identity gives S=6+6c3+2c5: each triangle survives three deletions, each five-cycle one. Thus d2=(H−1−2c3−2c5)/4 and I=1+(c3+c5)x+d2 x². The sum of the six cards is one aggregate sufficient read, if aggregates are allowed.
+
+If the only extra oracle is a named deletion count, **six queries are necessary in the worst case, even adaptively**, also on strong boards. In lexicographic edge bit order (1 means smaller label points to larger), masks 3986 and 4180 both have c3=7 and H=37, hence exactly the same Q. Their respective deletion vectors are (5,11,13,9,13,15) and (5,11,13,9,13,11), with d2=1,2. Check by enumerating the 20 triples and counting a complementary pair once; Hamilton counts use D(S,v)=sum_{u in S-v, u→v}D(S-v,u) with singleton 1. Both masks are strongly connected by reachability in each direction from 0. For an adaptive algorithm, answer successive new distinct queries by 5,11,13,9,13. Relabel the two witnesses identically to place the first five entries in the order queried. The unqueried label hides the distinction. Repeated queries cost nothing informative. This is a lower bound only for named Hamilton deletion counts, not for arbitrary matrix or cut reads.
+
+## Two feedback roots: literal support restriction before optimization
+
+For the [one-feedback question](https://github.com/eliottcassidy2000/each-problem/commit/5a9546f026139678690d31290af249f0b27854c5), let x,y be marked vertices whose removal leaves a transitive shore. Define A as the family of shore pairs forming a directed triangle with x, and B similarly with y. These are inversion-edge families of the two binary in/out words. Every triangle not in A or B contains both roots. Therefore no two disjoint odd cycles is equivalent to A and B being cross-intersecting as families of two-element sets: every odd cycle contains a directed triangle on its vertex support, and conversely triangles are odd cycles. No Helly assumption is used.
+
+If A has two disjoint pairs, then B can use only the four cross pairs of those pairs, on the same four shore labels. If A contains three disjoint pairs, B is empty, so x is a common vertex of all directed triangles. The symmetric statements hold for B. This reduces the noncommon-vertex case to two inversion-edge families of matching number at most two, with every pair in one meeting every pair in the other.
+
+There is a direct exact objective for that constrained optimization. In commuting squarefree shore labels w_i, write G_uv(t) for the sum of nonempty increasing shore lists compatible with u→first and last→v, each weighted t^(list size) times its label monomial. Add the empty term 1 only for u≠v with u→v. The odd-cycle count is the sum of coefficients at odd t-degree in
+
+    t (G_xx(t)+G_yy(t)) + t² G_xy(t) G_yx(t).
+
+The squarefree product keeps the two x–y corridors disjoint. Starting at x uniquely counts a cycle through both roots; a cycle with one root is likewise uniquely based there. This supplies a two-root objective and the exact constraint, not the sharp two-feedback maximum. It differs from the [positional cut observer](https://github.com/eliottcassidy2000/math/commit/0752fd5786e39d181970a07b2f35fbb2eda217a2): there the issue is where a cut occurred; here two separated segments may collide on a named shore label.

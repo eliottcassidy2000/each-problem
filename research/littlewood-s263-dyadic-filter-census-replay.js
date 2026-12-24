@@ -23,7 +23,7 @@ function term(n,l,x){let p=Array.from({length:n-l+1},(_,i)=>bin(n-l,i)*x**i),f=A
 function block(n,l){let a=l?term(n,l,1):Array.from({length:n+1},(_,i)=>bin(n,i)),b=l?term(n,l,2):Array.from({length:n+1},(_,i)=>bin(n,i)*2**i);let c=conv(a,[1,2,1]);for(let i=0;i<=n;i++){c[i+2]+=b[i];c[n-i]+=b[i];}c[2]-=1;c[n]-=1;return c.map(x=>l?2*x:x);}
 function pop(x){x=x-((x>>>1)&0x55555555);x=(x&0x33333333)+((x>>>2)&0x33333333);return (((x+(x>>>4))&0x0f0f0f0f)*0x01010101)>>>24;}
 const wrap=[];
-for(let L=12;L<=22;L++){
+for(let L=1;L<=22;L++){
  let n=L+1,base=reduce(block(n,0),16),mat=[];
  for(let d=1;d<L;d++){let x=Array(16).fill(0);for(let l=3;l<=n;l+=2){let c=bin(d-1,l-3);if(c){let b=reduce(block(n,l),16);for(let j=0;j<16;j++)x[j]+=c*b[j];}}mat.push(x);}
  let first=0,full=0,primitive=0;

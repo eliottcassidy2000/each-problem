@@ -9,7 +9,7 @@ These C,D come from 17(P+Q)+128k, with respective carries 89853749822987698176 a
 
 * R excludes every e divisible by any prime <=101 EXCEPT 7.
 * O excludes every e divisible by any prime <=101 EXCEPT 5.
-* Thus for either of these fixed lines no simultaneous common-power lift is possible for e in [2,101] other than the single respective exception. No existence assertion at those exceptions. Any integer multiple of an excluded prime is automatically excluded at arbitrary exponent. No general Collatz conclusion.
+* Thus for either of these fixed lines no simultaneous common-power lift is possible for e in [2,101] other than powers of the respective exceptional prime: R leaves 7,49; O leaves 5,25. No existence assertion at those exceptions. Any integer multiple of an excluded prime is automatically excluded at arbitrary exponent. No general Collatz conclusion.
 
 Even exponents impossible because on the normalized line x=128u−17 is 15 mod32. For odd prime exponent l, put S_l(m)={a^l mod m:a=0..m−1}. Then R requires (P S_l+C)∩Q S_l nonempty mod every integer m, and O with P,Q swapped and D. This is independent of the itinerary. We find the following finite exact certificates (dash means not supplied):
 

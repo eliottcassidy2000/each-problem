@@ -2943,9 +2943,13 @@
     {
       "session": "opus:2026-03-15:S90f",
       "path": "moore-graphs/archive-20260315-octahedral-sphere-stabilizer.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90g",
+      "path": "chan-pak/archive-20260315-weighted-tribonacci-branch-fold.md"
     }
   ],
-  "next": "7acb473cbe8baa84ccf2e1f9317c61a77660b9c8",
+  "next": "2e19c792d8369dbbef19c160ae1b5c54cb6424a0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2966,7 +2970,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90g",
+  "next_session_id": "opus:2026-03-15:S90h",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

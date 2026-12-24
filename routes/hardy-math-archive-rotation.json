@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5361,
+  "next_index": 5362,
   "completed": [
     {
       "index": 5227,
@@ -813,6 +813,12 @@
       "id": "S299",
       "commit": "c5576444b76ed396e72949eb24ec59561f236f0d",
       "path": "chan-pak/hardy-archive-S299-rooted-petal-expansion.md"
+    },
+    {
+      "index": 5361,
+      "id": "S302",
+      "commit": "3a37947ef6fc2567a5cfba1c1a7f037e92eb3f3f",
+      "path": "chan-pak/hardy-archive-S302-three-read-interface-rigidity.md"
     }
   ],
   "initial_manifest": {

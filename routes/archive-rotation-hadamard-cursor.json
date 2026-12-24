@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 286,
-  "next_index": 5411,
+  "completed": 287,
+  "next_index": 5412,
   "completed_records": [
     {
       "index": 5125,
@@ -2617,6 +2617,15 @@
       "abstract": "e050d6b696d68bb105ff317286bb8d647c60108f",
       "translation": "9932326c581901984faad8d286624bbfc2012e90",
       "numerology": "820dc29581e414ab95de3491e031f1af2bbbc230"
+    },
+    {
+      "index": 5411,
+      "raw_index": 5416,
+      "id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+      "proof": "eb304d9d97e88a1827cb122ed20f052ee9b11d6c",
+      "abstract": "c3973bf3319be98dd739d63d47214b3c23bcb770",
+      "translation": "a3966135d8ed0ad88ffef0007f59bdce094e379b",
+      "numerology": "bf419ef55aff031b5eeb29403f87b0b4fc26e07b"
     }
   ],
   "initial_manifest_count": 378,
@@ -2635,6 +2644,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5416,
-  "next_id": "dated-2026-12-22_tournament_score_ferrers_signed_repair"
+  "raw_next_index": 5417,
+  "next_id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams"
 }

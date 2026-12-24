@@ -36,3 +36,17 @@ For L=3m+r, precisely r of the three nonconstant phases have m+1 active sites, a
 The constant-one phase and ambiguity error are negligible. Equal-prior optimal error is half the observable overlap. This gives the displayed formula.
 
 Three archive lenses: [source half-order entropy threshold](https://github.com/eliottcassidy2000/each-problem/commit/ab06212d5b44a23e2740a099ac18e7690811473c), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [weighted lag budgets](https://github.com/eliottcassidy2000/math/commit/3379d0002d863330b54187d3dcd61578ad0dc3b2). The [peer marked score extremes](https://github.com/eliottcassidy2000/each-problem/commit/f9368d6f4e97f15016269d4768fdd0e1058bb305) likewise separate rare-event probability from the conditional observer. Here the pinned residue classes remove the hidden-history multiplicity at the leading scale. The result concerns two limiting word laws, not actual finite-field relative-error fidelity or integer Pollock conjectures.
+
+## Finite check of observable versus resolved overlap
+Using integer local weights in ninths and the common factor 2^(L+2)9^L, the observable and resolved overlaps at L=1..7 are respectively (72,184), (1296,2186), (14540,20663), (229588,298111), (3437240,4160987), (46805680,54173743), (696970676,775952330). Thus even the finite check distinguishes the two observers; their final ratio here is about .8982, consistent with the asymptotic elimination of ambiguity. Replay:
+```js
+const tables=[[[6,1],[3,2],[0,2],[-3,4]],[[4,3],[-2,6]],[[-2,3],[1,6]],[[0,9]]];
+for(let L=1;L<=7;L++){
+ let maps=[new Map,new Map];for(let e=0;e<2;e++)for(let y=0;y<1<<(L+2);y++){
+  let tab=Array.from({length:L},(_,k)=>tables[2*(y>>(k+1)&1)+(e^(y>>k&1)^(y>>(k+2)&1))]);
+  function rec(i,key,w){if(i===L){let a=maps[e].get(key)||[];a.push(w);maps[e].set(key,a);return}for(let [symbol,v] of tab[i])rec(i+1,key+String(symbol+3),w*v)}rec(0,"",1)
+ }
+ let overlap=0,resolved=0;for(let [key,a] of maps[0])if(maps[1].has(key)){let b=maps[1].get(key);overlap+=Math.min(a.reduce((s,x)=>s+x,0),b.reduce((s,x)=>s+x,0));for(let x of a)for(let y of b)resolved+=Math.min(x,y)}
+ console.log(L,overlap,resolved)
+}
+```

@@ -3079,9 +3079,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116l6",
       "path": "chan-pak/archive-20260316-fibonacci-halved-trace-reconstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116l7",
+      "path": "chan-pak/archive-20260316-lucas-doubling-coprime-rungs.md"
     }
   ],
-  "next": "88e4d6d8a1ee984a27973d9e6129f6b9e7a65214",
+  "next": "edfcad56b62b57691d62e931eae8f612866be5cd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3102,7 +3106,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116l7",
+  "next_session_id": "kind-pasteur:2026-03-16:S116m",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

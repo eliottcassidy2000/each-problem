@@ -839,10 +839,18 @@
       "output": "chan-pak/shannon-s183-singleton-triangle-component-decoder-and-four-rung-lineage.md",
       "commit": "fdcd17b371cce772f633d2b7f81bcc0815026133",
       "proof": "all-size singleton/C3 binary-domino decoder and exact four-step shared-clock lineage; credits archival S182 rediscovery"
+    },
+    {
+      "index": 5210,
+      "raw_index": 5215,
+      "id": "S184",
+      "output": "multiplicative-atoms/shannon-s184-coloured-monomial-hole-atom-classification.md",
+      "commit": "1c510e0a1b67534da282f1c13fa4e6a098c45ed6",
+      "proof": "all finite-colour rank-downset weak and isolated strict diagonal atom classification, conditional singularity crossover, 22290 controls"
     }
   ],
-  "next_index": 5210,
-  "next_id": "S184",
+  "next_index": 5211,
+  "next_id": "S185",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -871,6 +879,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5215,
+  "raw_next_index": 5216,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

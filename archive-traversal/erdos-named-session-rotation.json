@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2464,
-  "next_id": "codex:2026-06-27:S274",
+  "next_index": 2465,
+  "next_id": "codex:2026-06-27:S275",
   "completed": [
     {
       "index": 2283,
@@ -2379,6 +2379,19 @@
         "6fc129fcb180f58cc109d6451bf4f5744547830e",
         "381eb107f1352ac1f91ee98b3284fa18c4f1d7ee",
         "4301f23eacf2de439532e0e56a168ed9fe80c490"
+      ]
+    },
+    {
+      "index": 2464,
+      "id": "codex:2026-06-27:S274",
+      "source": "ff7698e5e9c017b855a8c5ab046786d215f1340e",
+      "output": "tournament-structure/erdos-named-02464-s274-score-flip-observability-gap.md",
+      "commit": "6e3c23464138097977903dcdbc3ec5274a40ad21",
+      "proof": "Score partition lumpability fails all n>=5; one-step transitions exactly score-level arc matrix. n7 branching depth3 identifies456 classes, all unconditioned endpoint score reads leave two permanent doubletons, proven exact 2^21 Hamming shells per board.",
+      "support": [
+        "2deec03075cc800ca9b24b3ef592b784f7122759",
+        "1f143604a3e11be8ab83b95df074046e73090b44",
+        "ee2ba2605a4391949ecc8a358c233308f13d658e"
       ]
     }
   ],

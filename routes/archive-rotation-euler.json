@@ -2687,9 +2687,13 @@
     {
       "session": "opus:2026-03-14:S78",
       "path": "moore-graphs/archive-20260314-coxeter-wheel-power-trace.md"
+    },
+    {
+      "session": "opus:2026-03-14:S79",
+      "path": "moore-graphs/archive-20260314-petersen-120-color-torsor.md"
     }
   ],
-  "next": "b72e88b5ba8b36fb530fa92a39a7794705d9ea82",
+  "next": "ff46105d599338e488e6d3a91254a1cb08b985b1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2710,7 +2714,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S79",
+  "next_session_id": "opus:2026-03-14:S80",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

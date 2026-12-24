@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2436,
-  "next_id": "codex:2026-06-27:S247",
+  "next_index": 2437,
+  "next_id": "codex:2026-06-27:S248",
   "completed": [
     {
       "index": 2283,
@@ -2015,6 +2015,19 @@
         "95035580361c3eed029c8a2d4bd13b3b49b21f9e",
         "d854cd75b43e6158365fd00456bd6eef4c066104",
         "b7037f9fee235219f7436f2b1c9259c5620f620d"
+      ]
+    },
+    {
+      "index": 2436,
+      "id": "codex:2026-06-27:S247",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "modular-forms/erdos-named-02436-s247-integer-laurent-cusp-analytic-read-gate.md",
+      "commit": "bf61d0cbe1d07ab63c314c13f845e0b419307201",
+      "proof": "Integer Laurent uniform convergence stabilizes principal parts; sharp circle threshold and finite noisy DFT gate",
+      "support": [
+        "6cc36142c2f72d9bb15e68730e1caff1304ae2e7",
+        "cd08be6edb2815bb52a628e4f9962d9aef9217c2",
+        "877c662dfbe073d9d397db169cd808452e71cff6"
       ]
     }
   ],

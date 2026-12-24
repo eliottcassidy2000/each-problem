@@ -45,3 +45,11 @@ As c->0, D_I(c)=8 phi(1)c²+O(c^4), D_E(c)=2c²+O(c^4), where phi is the standar
 In the actual source coordinate theta=arctan(u/sqrt a), all noncentral squared real-line zero atoms are interior; the central zero if present sits at theta=0, with its marked weight. Hence under RH the exact angular-resolution loss depends ONLY on total noncentral mass and central mass, not on the entire list of ordinates. That compression is valid for this specific Gaussian blur, not for arbitrary signed cutoff densities. The symmetric tensor proof uses the same names-before-projection rule as S5999 swept forest Walsh support; S6002 phase-preserving Smith retains the actual gluing, and S6005 the weighted first derivative. In contrast S6006 arbitrary finite Mellin interpolation shows why smooth positive profiles alone do not identify arithmetic zeros.
 
 A genuine prime-side construction that gives positive angular smoothing of width o(1/sqrt N) with small mass error would now have a sharp and favorable quadratic tariff. The argument does not show such a construction or establish existence of the positive spectral distribution without RH.
+
+## Numerical sanity check (not part of the proof)
+
+At c=1/2, direct binomial recurrence centered at the mode and Gaussian quadrature on [-8,8] with step .025 gave L1 differences at theta=0,.3,.9 respectively:
+- N=128: .367184225, .331871372, .330898764.
+- N=512: .367051148, .332389076, .331958818.
+- N=2048: .367017913, .331936687, .332157070.
+The endpoint and interior converge to their different explicit limits above. No numerical tolerance is used in the theorem.

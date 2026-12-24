@@ -1,0 +1,11 @@
+# Permanent gaps versus finite witnesses: exact SCC budget
+
+Source: [March 14 S67](https://github.com/eliottcassidy2000/math/commit/f222bb745fc93a3a421032c3a88b43aeed984e76). Adding a source preserves H, but monotonicity plus a finite interval cannot establish the permanent gap set. Here is an exact target-specific finite reduction.
+
+Let the nontrivial SCCs have orders n_i and directed Hamilton path counts H_i. The SCC quotient is transitively ordered, so H=∏H_i. By [Busch](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v13i1n3), n_i≤1+3 log_5 H_i. Consequently every witness at count h has a trimmed witness on at most Ω(h)+3 log_5 h vertices, with Ω counting prime factors with multiplicity. For **prime h**, this is one strong core of order at most floor(1+3 log_5 h); a search over arbitrarily large orders is never needed for a fixed prime candidate.
+
+More sharply, define s(q) as the least order of a strong tournament at H=q, infinity when none, and N(1)=0 as the empty-core convention. For h>1 the exact least witness size is N(h)=min_{q>1, q|h}(s(q)+N(h/q)). One direction cuts at an actual SCC, the other is the ordered join of witnesses. One doesn't need to enumerate any composite-order charts with singleton padding. The exact component counts are the primitive input, not all counts up to the target height. For any h all candidates for s(q) are at orders ≤floor(1+3log_5 q), hence this is a halting decision procedure, not an asymptotic classification.
+
+Concrete use: H=63 does not require a large-order search. Its only factorizations into possible nontrivial counts are 63, 3·21, 9·7, and 3·3·7. Using the established 7 and 21 exclusions, every 63 witness has exactly one nontrivial component, and its order is at most eight by Busch. S64 already gives a literal size-eight witness. Thus *every* witness for 63 is an eight-vertex strong core with possible singletons before or after it, not merely some witness at eight. By the same argument this holds for 107, 119=7·17, and 149, except that orders 8 and 9 can both be within the Busch budget. Their least order is eight by S64.
+
+Historical links: S64 literal gap witnesses; S66 finite active core; S66b collision pruning. This is a scalar analogue of Riemann S203: discard all unnamed singleton sites, while retaining the components that contribute actual multiplicative mass.

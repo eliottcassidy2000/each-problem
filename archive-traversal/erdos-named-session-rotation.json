@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2370,
-  "next_id": "codex:2026-06-26:S185",
+  "next_index": 2371,
+  "next_id": "codex:2026-06-26:S186",
   "completed": [
     {
       "index": 2283,
@@ -1157,6 +1157,19 @@
         "7e07d4767119ff69ee71ac15d19c9fcadd00c039",
         "b50b179b148003ab02cf23194a6f765d093384da",
         "90c9d9c60ac6dedd265b89d640d42c852c86547a"
+      ]
+    },
+    {
+      "index": 2370,
+      "id": "codex:2026-06-26:S185",
+      "source": "4974294c0e31e714493b91f495c0155fd52b9c71",
+      "output": "lonely-runner/erdos-named-02370-s185-exact-decoy-spectrum-tail-quasipolynomial.md",
+      "commit": "676c4f1b19ec4980a3005e6d54ec543a0d9e3f69",
+      "proof": "Exact folded signed bin decoy decoder, 6043 old times reproduced; fixed-core one-tail count exact linear quasipolynomial slope m(1−2h−S), half for sum-lane/difference-only, 80 period tests.",
+      "support": [
+        "145c7dee03f981adcbb87304018c6c206c973192",
+        "56c41690f600053e846c17758eb5ee825b1f7abd",
+        "050ecb3f0ecea237ddcedf3f38de15fbab41f65c"
       ]
     }
   ],

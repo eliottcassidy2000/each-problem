@@ -1,0 +1,11 @@
+# Unique disjoint odd-cycle pair rules out eight total cycles
+
+Archive [S40](https://github.com/eliottcassidy2000/math/commit/ab63289a5d32ecfafe8dc95c79e5f62548c4e473) leaves the (alpha1,i2)=(8,1) case open. The [two-triangle cross-board census](https://github.com/eliottcassidy2000/each-problem/commit/9a40a20459cfc2153bac5e4c244f4e104b471561) closes it in conjunction with the strong-cycle size bound.
+
+If two SCCs contain odd directed cycles, every cycle of one is disjoint from every cycle of the other. If i2=1, there can be only two cyclic SCCs with one cycle each, and then alpha1=2. Three cyclic SCCs would already contribute three pairs. Thus for alpha1>2 and i2=1 all odd cycles lie in a single strong SCC K, other components being singleton.
+
+A strong tournament of order m contains at least m−ell+1 cycles of each length 3≤ell≤m (the classical Moon bound already used in [SCC cutoff](https://github.com/eliottcassidy2000/each-problem/commit/9e885922e324eaba0be4dfa246e7d1cd1bcc2b6f)). Consequently alpha1≥floor((m−1)²/4). Alpha1≤8 forces m≤6. A disjoint odd-cycle pair needs m≥6, so necessarily m=6 and its pair consists of two triangles partitioning K. We have already exhausted the exact 512 cross matrices of those two triangles. For i2=1 the only alpha1≤8 values are 2 and 6. The value 2 is the disconnected shore case; in a strong six-site SCC the only value is 6 (a single exceptional cross-arc, or its converse, gives it). Hence **i2=1 and alpha1≤8 imply alpha1∈{2,6}**. This excludes both 7 and 8 and also 3,4,5 in this regime, at every order via singleton padding.
+
+There is an explicit H-spectrum implication: because a unique pair forbids any triple of disjoint cycles, H=1+2alpha1+4. Thus the possible H≤21 on this register are exactly 9 and 17. This is a direct explanation of the archived jump phenomenon and a classification of the small unique-pair stratum, not a new H=21 theorem (the [full absence](https://github.com/eliottcassidy2000/each-problem/commit/b958bae1b985bc12a0e086c6488923c892d98373) already follows from the cutoff and small-class census).
+
+The [two-root covariance switch](https://github.com/eliottcassidy2000/each-problem/commit/1fadbd3eec886e024c7890d95631d6c64cd83627) retains the cross-component structure this scalar i2 loses. For alpha1≥9, m≥7 becomes possible and the six-site classification no longer suffices.

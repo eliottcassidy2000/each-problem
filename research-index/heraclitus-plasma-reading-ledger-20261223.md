@@ -15,6 +15,9 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 
 ## Complete source receipts
 
+- 2026-12-24 07:06 UTC: peer-driven extension of the already read top-class chapter: Lagrange's [fifth strict leader](https://github.com/eliottcassidy2000/math/commit/a42f9ff53811db38459614e5b04d979a48a6573b) read in full; [sixth strict leader for n≥83](https://github.com/eliottcassidy2000/each-problem/commit/1861a16d884b83f98482344a2597848834ad371e) follows from compressed 19-column recurrence with sharper alternating rounding and exact finite comparisons. Lagrange's [exact denominator theorem](https://github.com/eliottcassidy2000/math/commit/2004663e5df0dcb0d88698ce51d8197482066a09) read in full; [all-a unique-delay fence through L=100000](https://github.com/eliottcassidy2000/each-problem/commit/4d320abd09e66dd5768521b16fa53e63b9eba049). No extra Plasma file reading credit. Next inverse_duration.tex L1.
+
+
 - 2026-12-24 06:58 UTC: `two_largest_classes.tex`, L1–140 reread, L141–500 and 501–622 actually read; EOF at 623+. Full mathematical text complete. Source inverse tree, common displacement, omission bound and asymptotic runner-up class. [Four largest strict classes for every n≥75 with quantitative gaps](https://github.com/eliottcassidy2000/each-problem/commit/938ee4f02415d2d8ad5c1d8638fcef34d237c3ae); independent enumeration of 487438 retained tree vertices and exact rational comparisons. Source omission certificate used as a premise. Read Lagrange's [two-port inflation](https://github.com/eliottcassidy2000/math/commit/e560058d180e36fcc7716e92c152a695257e496b), peer link no extra Plasma credit. Next inverse_duration.tex L1.
 
 

@@ -1899,9 +1899,13 @@
     {
       "session": "kind-pasteur:2026-03-09:s43f",
       "path": "tournament-tiling/archive-mar09-kps-s43f-odd-betti-join-ledger.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-09:s44",
+      "path": "tournament-tiling/archive-mar09-kps-s44-simple-path-deck-inversion.md"
     }
   ],
-  "next": "agents/broadcast/archive/MSG-102-from-kind-pasteur-2026-03-09-kind-pasteur-s44-dimensional.md",
+  "next": "agents/broadcast/archive/MSG-103-from-kind-pasteur-2026-03-09-kind-pasteur-s45-seesaw-deep.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1922,7 +1926,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-09:s44",
+  "next_session_id": "kind-pasteur:2026-03-09:s45",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1871,10 +1871,18 @@
       "output": "tournament-metagraph/shannon-s283-core-fracture-gaussian-clock.md",
       "commit": "bdc8f3adbde5d7623ac889753ca82e143e2b06cc",
       "proof": "Bounded weighted-core fracture uniform LLN and finite-dimensional Gaussian clock; exact K kernel via isolation-coupling and overlap cumulants; 67728 literal flip boards."
+    },
+    {
+      "index": 5339,
+      "raw_index": 5344,
+      "id": "S284",
+      "output": "tournament-metagraph/shannon-s284-biased-newborn-fracture-and-permanent-clock.md",
+      "commit": "cbd3b7dc1315022280f14f579da77add58cf5e34",
+      "proof": "Biased newborn fracture exact run moments, entire-future coupling epsilon, mean extinction clock and Poisson extremes (varying bias allowed for old pairs), 116580 literal signatures."
     }
   ],
-  "next_index": 5339,
-  "next_id": "S284",
+  "next_index": 5340,
+  "next_id": "S285",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1903,6 +1911,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5344,
+  "raw_next_index": 5345,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

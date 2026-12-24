@@ -13,7 +13,7 @@ Here the two are empty-side cases (v first or last); if the before-v subset is a
 ]
 For even L=2r≥4 this equals (2^(r−1)+1)^2. For odd L=2r+1≥5 it equals (2^(r−1)+1)(2^r+1). At every L≥2 the maximum is
 [
- H_{max}(L)=(2^{lfloor L/2floor}-1)(2^{lceil L/2ceil}-1)+2.
+ H_{max}(L)=(2^floor(L/2)−1)(2^ceil(L/2)−1)+2.
 ]
 For L≥5 the minimum words are exactly 1 followed by as nearly equal as possible positive runs of zeros and ones, then 0. For L=4 there are three minimizers 1000,1010,1110. The maximum words are exactly one balanced run of ones followed by zeros.
 

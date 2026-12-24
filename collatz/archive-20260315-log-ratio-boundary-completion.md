@@ -1,0 +1,7 @@
+# What completes the Cayley ratio chart, and what does not
+
+Source: [S116c2](https://github.com/eliottcassidy2000/math/commit/e42af4005fbb58add8b2bc4e0f9649350f5c87c4). For positive ratios a,b let d(a,b)=|log(a/b)|/2. Multiplication by a common ratio is an isometry. The positive rational ratio group with this metric completes to the positive real ratio group: log identifies it with a dense additive subgroup of R, using the density of positive rationals. Under the inverse Cayley map x=(a−1)/(a+1), the same completion is (−1,1) with the pulled-back metric; the Euclidean endpoint limits ±1 are infinitely far from zero, not additional metric completion points. Therefore finite distance computations cannot silently add a sphere-like boundary.
+
+The local multiplication law becomes (x+y)/(1+xy) and makes (−1,1) a group; on the closed square [−1,1]² the two opposite-corner inputs (1,−1) and (−1,1) have no continuous value. Indeed take x=1−s, y=−1+λs with λ>0 and s→0: the image tends to (λ−1)/(λ+1). Every interior ratio can be reached by choosing the approach slope. This is an exact loss of a first-order mark at the boundary, not a claim that the physical quantities brought together in the archive obey the same dynamics.
+
+In the narrower rational Pythagorean chart from the preceding transfer, restrict a to a rational square. Multiplication remains closed and the metric completion is unchanged, because positive rational squares are also dense. The named algebraic square constraint is therefore invisible after completion alone.

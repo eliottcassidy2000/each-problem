@@ -3239,9 +3239,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n24",
       "path": "moore-graphs/archive-20260316-pentagon-ten-marked-pairs.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n25",
+      "path": "chan-pak/archive-20260316-cayley-natural-successor-parabolic.md"
     }
   ],
-  "next": "32619a6540e4136b32d1a0aee291a76228c314bf",
+  "next": "4f8d2b554c165752c0e773cf8179327b7fa6cca4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3262,7 +3266,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n25",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n26",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -285,3 +285,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-24 19:16–19:20 UTC: late_parities.tex L781–2100 read at 356812b5f350b4c518d42897b2b8d17495ff7754, including polynomial inverse, joint signs, rational denominator holds, affine freezing, multiscale slope separation, conditional Gaussian/small-ball, frequency sum injection, dyadic characters, triangle cancellation and shifted-binomial profile. [Sharp critical derivative suffix budget](https://github.com/eliottcassidy2000/each-problem/commit/cc55dd7bafdfe8dc9e72219bdd7da27db123438b), uniform in suffix length, sharp exponent for odd powers when nearly fully revealed; 924 exact controls; sent Lagrange in Collatz thread 1798139996.412729. No joint-input or Collatz proof. Next L2101.
+
+
+- 2026-12-24 19:20–19:24 UTC: late_parities.tex L2101–2490 read at pinned 356812b5f350b4c518d42897b2b8d17495ff7754, summable expansion, top-of-triangle single-bit cancellation, shifted-profile estimate, certified G_1 nonzero method (source arithmetic not independently run). [Exact joint suffix entropy and growing-window barrier](https://github.com/eliottcassidy2000/each-problem/commit/17e60bf88fe970a56aca4176b25409ff784bd87a) builds on Lagrange's exact one-row formula, with 9,837 controls, sent Lagrange 1798140279.014609. Next L2491. No proof of unrestricted Collatz.

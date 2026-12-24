@@ -1,0 +1,12 @@
+# Joint lift obstruction: individual splitting does not suffice in signed wiring
+
+[Gauss's arbitrary-order signed wiring](https://github.com/eliottcassidy2000/each-problem/commit/6955637521b40d31544cb2bc3b134a71b1b08d85) raises the literal metagraph question. The following solves the ordinary signed-wiring version and gives a necessary test for any literal lift. No literal tournament realization is claimed.
+
+Let g,h be commuting base involutions with compatible sign mismatch coboundaries. For their lifts L_g(i,s)=(g i,s+e_i), L_h(i,s)=(h i,s+f_i), the square conditions are e_i+e_{g i}=0 and f_i+f_{h i}=0. The commutation condition is
+ e_i+f_{g i}+f_i+e_{h i}=0
+(up to swapping the order chosen for the two terms). More precisely L_h L_g has bit e_i+f_{g i}, whereas L_g L_h has bit f_i+e_{h i}. Together with all sign mismatch equations these are a single affine binary system. Solutions exactly correspond to group sections of the generated V4, when g,h are independent. In connected nonzero signed support, all individual sign solutions differ only by constant, so their squares and commutators are completely gauge-invariant.
+
+Example: vertices 0,1,2,3 form signed C4 with one negative seam. Its ordinary cover is C8, with π(k)=k mod4 and deck τ(k)=k+4. The base involutions g(i)=−i and h(i)=2−i commute, generate V4, and both have order-two lifts G(k)=−k and H(k)=2−k mod8. Their product is a rotation by two and has order four. G H and H G differ by τ. Every other lift is obtained by multiplying by central τ, so no choices commute. This gives a D8 extension of V4 (dihedral group of order eight), each of the two named cyclic subgroups splits, but their joint extension does not. Quotient has symmetric signed diagonal and zero off-cycle weights, so it fits the exact ordinary wiring equations.
+
+In a literal tournament metagraph, the two candidate class permutations must in addition act on actual path-presentation darts, retaining local endpoint restrictions and both colors. The signed C4 need not occur as an invariant connected component there. A one negative-seam four-cycle supporting commuting independent reflections is a concrete search target; finding such a connected obstruction in the literal signed support would prove no literal commuting lift can exist, provided both reflections individually lift on actual darts. A mere small induced cycle does not establish this. The obstruction is a commutator defect, not a failed cyclic-order test.
+

@@ -1,0 +1,7 @@
+# Formal Cayley homomorphisms and exact minimal jets
+
+Source: [S116i2](https://github.com/eliottcassidy2000/math/commit/b12b8b995d7abe69749911d1fd00d1301e20f0d4). Over Q, let h(x)∈1+xQ[[x]] satisfy h(F(x,y))=h(x)h(y) for F=(x+y)/(1+xy). Taking the formal logarithm and comparing the coefficient of y gives (1−x²)(log h)'(x)=h'(0). Hence h=Q(x)^(h'(0)/2) and each rational tangent slope gives one formal homomorphism. This is a first-jet uniqueness result in a fixed characteristic-zero law, not uniqueness of all analytic formulas mapping three inputs. For example Q is the unique Möbius map sending the three named points −1,0,1 to 0,1,∞, but arbitrary functions meeting those conditions are not determined.
+
+There is also a finite-jet version independent of solving the whole series. If the multiplication equation holds through total degree N, write log h(x)=Σ L_j x^j mod x^(N+1). Comparing terms linear in y gives jL_j=(j−2)L_(j−2) for 2≤j≤N (put L_0=0), so even coefficients vanish and odd ones are L_1/j. Thus every formal perturbation with same derivative and compatibility through N is invisible only from degree N+1 onward. This fails as stated in characteristic p: additive laws have an undetectable x^p term under derivative, with (x+y)^p=x^p+y^p. Differentiating the characteristic-zero equation and then reducing at p therefore need not preserve a uniqueness proof.
+
+The named three-point read and a first-order tangent solve two different reconstruction tasks; the latter is a uniqueness certificate only when coupled with the exact formal law.

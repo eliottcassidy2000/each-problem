@@ -13,8 +13,8 @@ Indeed a doubled cycle and a distinct overlapping cycle contribute 2/2!=1, in ei
 
 | step set | W | K | W-K | trace contribution |
 |---|---:|---:|---:|---:|
-| D | 120757 | 25259 | 95498 | 902025 |
-| E | 120692 | 25311 | 95381 | 900972 |
+| D | 120757 | 25259 | 95498 | 902343 |
+| E | 120692 | 25311 | 95381 | 901290 |
 
 The difference is 1053; hence no function of (c3,o1,o2) alone computes even the first genuine triple-cluster contribution for circulants. Orders 7,9,11 were exhaustively checked (8+16+32 step charts), with no disagreement; orders 1,3,5 also have no disagreement (one or two step charts up to converse and rotation/multiplication). This is not a claim about equality of all degree-nine trace contributions.
 

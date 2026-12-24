@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 160,
-  "next_index": 5285,
+  "completed": 161,
+  "next_index": 5286,
   "completed_records": [
     {
       "index": 5125,
@@ -1471,6 +1471,15 @@
       "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/4a0d5504bfba324954ba77b70563869ce4429b9f",
       "translation": "https://github.com/eliottcassidy2000/translations/commit/1eeb49c9e656d5a00cb113e636930e023ffc7b63",
       "numerology": "https://github.com/eliottcassidy2000/numerology/commit/751b8b46f5b211edf7856a50bd105fd5a043a033"
+    },
+    {
+      "index": 5285,
+      "raw_index": 5290,
+      "id": "opus:2026-11-10:S90",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/dc83f9a31dd5f532c5337f13b60b283193df3856",
+      "abstract": "https://github.com/eliottcassidy2000/abstract-structures/commit/cf3b7fa03ec44732af5bd5869d0d4fcc97eaec64",
+      "translation": "https://github.com/eliottcassidy2000/translations/commit/a22933640e85b98d01a1fde1b37fbb744f27e467",
+      "numerology": "https://github.com/eliottcassidy2000/numerology/commit/ae9343065735bbae92f91c22b2dc244b6634efa7"
     }
   ],
   "initial_manifest_count": 378,
@@ -1489,6 +1498,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 5290,
-  "next_id": "opus:2026-11-10:S90"
+  "raw_next_index": 5291,
+  "next_id": "opus:2026-11-10:S91"
 }

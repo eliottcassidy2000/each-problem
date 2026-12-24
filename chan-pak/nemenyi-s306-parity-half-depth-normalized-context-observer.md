@@ -1,0 +1,23 @@
+# Half-depth normalized context observer for bounded-order parity classes
+
+Pass 322, S306 (2026-11-13). Source [sharp visit-depth hierarchy](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session306_relative_isolators_20261113/RELATIVE.md). There the exterior budget 2n−2 separates different H on order≤n by recovering every normalized ordered path-cover coordinate. For a known order parity, the odd-cycle polynomial symmetry cuts the universal budget in half and yields an explicit inverse for H.
+
+For nonempty B write f_B(t)=Q_B(t)=sum F_k binom(t,k), parity f_B(−t)=(-1)^|B| f_B(t), monic degree |B|, f_B(0)=0, f_B(1)=H(B). The normalized context sampler (S306's ordered probes, S293's unitriangular alternatives) recovers ratios F_j/H for j≤d with at most 2(d−1) exterior vertices. By binomial evaluation this is equivalent to recovering f_B(1)/H,...,f_B(d)/H. First sample is known 1.
+
+If order exactly n and m=ceil(n/2), epsilon=1 for n odd and 2 for n even, f_B(t)/t^epsilon is monic polynomial in t² of degree m−1. Therefore m normalized evaluations recover its entire normalized polynomial by interpolation at 1²,2²,...,m². In particular they recover leading coefficient 1/H. Thus 2m−2 exterior vertices suffice to distinguish any two orders≤n of the SAME parity (lower degrees are recognized as well), and all normalized ratios then coincide iff full slot polynomials agree. This cuts the general bound 2n−2 to n−2 for even n and n−1 for odd n on that parity class, not for unrestricted mixed parity. No claim that it distinguishes all isomorphism classes.
+
+At exact order n the explicit interpolation inverse is
+  1/H = sum_{j=1}^m [ 2(-1)^(m−j) j^(2−epsilon) / ((m−j)!(m+j)!) ] f_B(j)/H.
+Indeed denominator product_{i≠j}(j²−i²) = (-1)^(m−j)(m−j)!(m+j)!/(2j²). Equivalently the integer identity after scaling is
+  (2m)!/(2H) = sum_j (-1)^(m−j) binom(2m,m−j) j^(2−epsilon)·f_B(j)/H.
+This is an exact endpoint/value observer from actual context probes, not the same as deriving H from an unmarked root label.
+
+## Sharpness scope
+
+The sample count is optimal among arbitrary positive-coefficient monic integral parity polynomials of order n≥3. Let R=x² product_{i=1}^{m−1}(x²−i²) if n even, or R=x product_{i=1}^{m−1}(x²−i²) if n odd. Let V be the sum of every allowed positive lower power of x. Choose two different large positive integers c,d so both f=R+cV,g=R+dV have all positive allowed coefficients. R(1)=...=R(m−1)=0, so normalized evaluations f/f(1),g/g(1) agree on 1..m−1 yet their monic leading normalized coefficients differ (since c≠d,V(1)>0). These are formal parity-polynomial examples, not automatically tournament realizations.
+
+Physical sharpness at n=5 and n=6: order-five outgoing rows A=(18,8,3,5,14) and B=(24,17,3,6,12) give (H,Q(2),Q(3),Q(4))=(13,104,471,1552) and (15,120,525,1680). Both normalized Q(2)=8, so any exterior≤3 cannot distinguish their normalized response, but Q(3)/H differs, detecting with exterior4. Ordinal singleton padding doubles both Q(2)/H and triples both Q(3)/H, so the same exact threshold4 holds at order6. The half-depth budget 2ceil(n/2)−2=4 is thus physically sharp at those two orders. At larger orders the abstract polynomial example does not settle physical sharpness.
+
+If instead one has independently reported normalized **evaluations** f_B(j)/H, known parity/order and exact value at j=1, then t other distinct positive j reads have minimum Hamming distance t−m+2 among unrestricted degree≤m−1 normalized parity polynomials: a nonzero difference has at most m−2 other roots after the shared root1. Interpolation corrects e corrupt values and s erasures for t≥m−1+2e+s, sharp in the unrestricted rational polynomial model. Errors on raw context probes need not be independent after the triangular conversion, so this is not a spurious physical noisy-probe claim.
+
+Finite replay: all 33,867 labelled boards orders1..6, computed H on subsets by Held–Karp and Q(2),Q(3),Q(4) via subset convolution. Found 39 distinct order/profile tuples and the displayed physical witness. Interpolation follows from the parity identity proved in S293/S294. Roots: S294 half-sized weighted gcd bank, S270 Vandermonde–Smith interpolation, S296 physical deletion cards, S291 actual scalar fault tariff. The smaller uniform observer is only usable while future attachments remain uniform; selective port renewability and Chan–Pak still open.

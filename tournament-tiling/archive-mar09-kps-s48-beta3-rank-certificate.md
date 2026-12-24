@@ -1,0 +1,10 @@
+# Exact regular β₃ certificates without choosing a kernel basis
+Archive pass kind-pasteur:2026-03-09:s48. [Historical threshold reports](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-117-from-kind-pasteur-2026-03-09-kind-pasteur-s48-session-clos.md).
+
+Enumerate regular allowed d-paths, including nonconsecutive repetitions. Split their full alternating boundary matrix by row into forbidden faces J_d and allowed faces K_d. Let D_d be the stacked matrix. Since Ω_d=ker J_d, the image rank of its boundary is exactly rank D_d−rank J_d: project the image of D_d onto its forbidden rows and use the dimension of the kernel of that projection. Thus
+`β_j = |A_j| − rank D_j − rank D_(j+1) + rank J_(j+1)`.
+This does not require a numerical nullspace, compatible independently chosen bases, or falsely assuming the allowed-face projection itself is a chain complex.
+
+Example on eight vertices: outgoing masks (6,188,48,197,9,25,55,117). The triples (|A_d|,rank J_d,rank D_d) are (252,155,195), (766,642,698), (2323,2188,2256) for d=3,4,5. Hence β₃=1 and β₄=0. Exact rational replay uses integer fraction-free elimination: pivot on the smallest nonzero row in each sparse column, cancel by cross multiplication divided by the gcd of the two pivots, and divide remaining entries by their common gcd. The same ranks also hold over primes 2,3,5,7,101,103,107 through d=4. Agreement at several primes alone would not prove rational equality; here the separate rational calculation does.
+
+Independent exploratory modular checks on 700 random order-eight boards found 108 with β₃=1 and the rest zero. This does not refute the archive's rarer β₃=2 reports; an exact regular counterexample requires the literal outgoing masks and full boundary ranks. In particular no inference about β₃=2 or β₃/β₄ coexistence is made from that sample. The certificate gives a compact replay format for those rare strata and distinguishes “observed under a cutoff” from “verified in regular GLMY.”

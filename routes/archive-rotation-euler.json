@@ -2603,9 +2603,13 @@
     {
       "session": "opus:2026-03-14:S71g",
       "path": "chan-pak/archive-20260314-cycle-conflict-components-are-sccs.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71h",
+      "path": "chan-pak/archive-20260314-twenty-one-conflict-census-bound.md"
     }
   ],
-  "next": "f5a136589f467138572a1a136052f8d95a5a897d",
+  "next": "e980b4c4aa057e56fc3e7483708c210cd8d8b2cd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2626,7 +2630,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71h",
+  "next_session_id": "opus:2026-03-14:S71i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

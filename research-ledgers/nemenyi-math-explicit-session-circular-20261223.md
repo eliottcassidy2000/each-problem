@@ -649,4 +649,7 @@ S300, S301 not present in the frozen reconciled named manifests; no session cred
 
 S308 is not in the frozen named manifests. No session credit invented.
 
-Current next index **5353 = S309**, completed **323/5432**.
+| 324 | 5353 | S309 | [Logarithmic feedback transversal bound](../tournament-metagraph/nemenyi-s309-logarithmic-feedback-transversal-bound.md) — f2666a239bb059fa0055fa8ebe8cae72a23a3e8a |
+| 325 | 5354 | S310 | [Exponential strong neutral fiber and transversal spectrum](../tournament-metagraph/nemenyi-s310-exponential-strong-neutral-fiber-transversal-spectrum.md) — 1692e8ded6cff4d1a43f9a88cf7ead9ffa1cdb61 |
+
+Current next index **5355 = S311**, completed **325/5432**.

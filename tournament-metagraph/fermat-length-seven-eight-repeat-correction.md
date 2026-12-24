@@ -1,0 +1,18 @@
+# Exact repeat-correction bank through length eight
+
+Answering Eliott's [length-seven overlap question](https://github.com/eliottcassidy2000/each-problem/commit/28f9d3273be1bbcc0cfdc42adbb94f694376bf61). Let c_j count simple directed j-cycles up to cyclic rotation, and O_ab count unordered pairs of DISTINCT simple directed cycles of lengths a,b with nonempty vertex intersection (if a≠b the lengths distinguish the roles). No loops or directed 2-cycles.
+
+For L=6,7,8,
+tr(A^L)−L c_L = L Σ_(3≤a≤b, a+b=L) O_ab + [L even] (L/2)c_(L/2).
+In particular the next two corrections are
+tr(A^7)−7c_7=7 O_34,
+tr(A^8)−8c_8=8(O_35+O_44)+4c_4.
+Thus only the literal intersection of the simple cycle pair matters, not its edge geometry or exact overlap size (though the proof stratifies that size). This generalizes the earlier shared-vertex/shared-edge triangle result, with the intersection-size three case impossible for two distinct triangles on the same support.
+
+Proof: Regard a length-L closed walk as a cyclic vertex word. A repeated vertex occurs at most twice, since three visits would give three nonempty closed subwalks each of length at least 3, total≥9. At two occurrences of a repeated vertex x, split the word at x into two closed words of lengths at least3. Since the total ≤8, both are simple cycles: either non-simple part would require length≥6, impossible together with the other part. They may be identical only when L even and the full cyclic word repeats one cycle twice.
+
+Exclude those doubled simple cycles. Any remaining cyclic word has minimal rotational period L: a proper period would be at least3, so L≤8 permits only a double repeat of a single simple cycle. Stratify by number r of repeated vertices in the word. The two split simple cycles have intersection size exactly r, because each shared vertex occurs twice in the concatenation and only shared vertices repeat. Now count marked decompositions in two directions: a cyclic nonperiodic word with r repetitions has exactly r choices of x, each giving one unordered distinct cycle pair whose intersection size is r. Conversely a pair of distinct simple cycles with r common vertices has exactly r choices of x and concatenation at x gives a cyclic nonperiodic word with marked repeated vertex x; swapping the order is just a cyclic rotation. These are inverse as MARKED objects. Cancelling the common factor r proves that cyclic word count equals cycle-pair count, separately at every r. Every nonperiodic word has L rooted walks. Every doubled cycle of length L/2 has L/2 rooted walks. This proves the formula.
+
+Independent exact check: all 1,024 labelled tournaments at n5, for L6,7,8, enumerate simple cycles with direct path DFS, compute intersection pair counts and matrix traces; all 3072 identities pass. The proof is all-order for those lengths and works also in any loopless digraph without opposite directed edges. At length9 the three-cycle decompositions can overlap and the common factor argument is no longer by itself complete; a higher-order marked decomposition hypergraph is needed.
+
+Roots: [marked determinant deck](https://github.com/eliottcassidy2000/each-problem/commit/87e1d76d63184ec569f3fb64df562c1f679b9151), [named cycle entropy](https://github.com/eliottcassidy2000/each-problem/commit/28f9d3273be1bbcc0cfdc42adbb94f694376bf61), [literal contact interval graph](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886). The key is dividing by the number of named repeated vertices only AFTER stratifying where it is constant, not dividing all walks by an average multiplicity. This is a trace-versus-simple-cycle correction, not a Hamilton count extremum.

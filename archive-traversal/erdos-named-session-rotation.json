@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2417,
-  "next_id": "codex:2026-06-26:S231",
+  "next_index": 2418,
+  "next_id": "codex:2026-06-26:S232",
   "completed": [
     {
       "index": 2283,
@@ -1768,6 +1768,19 @@
         "e43cb77ffcac7f5b6c117144698ca96ed6e3622d",
         "552e7b1d4e5744b7ee0f77b8150ce67ea0fd49e0",
         "55dcf564a3319d5f65f63e0a9362efa136b9ab0e"
+      ]
+    },
+    {
+      "index": 2417,
+      "id": "codex:2026-06-26:S231",
+      "source": "963e067f7b8da4ebb8c4c056c4a4f7ff13c5f67d",
+      "output": "tournament-metagraph/erdos-named-02417-s231-simplex-bridge-joint-rank-four-clock.md",
+      "commit": "51acde30c34797759f9463f7646a88c699d413ab",
+      "proof": "All-order integral joint simplex/bridge rank 3k, quotient k(k-2) with actual rectangle basis; four-clock shared phase strictly beats every pair matching.",
+      "support": [
+        "bbb2735f7b90a2b837f3a0c69e61d794f6ddbbb5",
+        "0d4cfb9b509d71b8975c0c0c3bad85beeeb62666",
+        "40e97bd412cc007823e26d2e8765456f0d22d36c"
       ]
     }
   ],

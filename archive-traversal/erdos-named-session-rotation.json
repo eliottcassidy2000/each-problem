@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2499,
-  "next_id": "mac-mini:2026-06-27:S67",
+  "next_index": 2500,
+  "next_id": "mac-mini:2026-06-27:S68",
   "completed": [
     {
       "index": 2283,
@@ -2835,6 +2835,19 @@
         "ef7a07f38b9b587e24e0f4963a5dba92bd0d3298",
         "da6e6883dcabf2ad9fe437f4f0e35c2160360a3b",
         "4346e79f09c5ab789fe84138776894145f2f1367"
+      ]
+    },
+    {
+      "index": 2499,
+      "id": "mac-mini:2026-06-27:S67",
+      "source": "9092fa1a41a750ac054f58d66530f64fdd16aa1e",
+      "output": "lonely-runner/erdos-named-02499-mac-mini-s67-quartic-cumulant-obstruction.md",
+      "commit": "be608b6e9e6e5e456defbfcd44e61f5e6581fd05",
+      "proof": "Full 9893-row cumulant sign census: negative14 size8 and1 size9; negative quartic does not entail variance-proxy subGaussian; exact same excess synthetic q0>1/2",
+      "support": [
+        "5d970a39af9589240be2458750ecb3eb9f26a0a6",
+        "68a2e0f383003ca7d1c04a0f65facbbe219d207a",
+        "013b9665b6cf3b4974ea7ab1ff03ea236110717d"
       ]
     }
   ],

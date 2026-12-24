@@ -1,0 +1,7 @@
+# Paley squared spectral marks have zero density, despite the initial half-density illusion
+
+Source: [S71x](https://github.com/eliottcassidy2000/math/commit/51bf4e9c6e498d653c472d5b32c903429fb80656). For prime q≡3 mod4 the nonprincipal adjacency eigenvalue pair is (−1±i sqrt(q))/2, so its squared modulus k=(q+1)/4. The set of these integer values through X has size π(4 floor(X)−1;4,3). The prime number theorem for this fixed progression gives the asymptotic 2X/log X, so the finite sample near one half is not a limiting fraction.
+
+If the Paley construction is allowed over all finite fields of odd order q≡3 mod4, the extra spectral values beyond primes are precisely prime powers p^e with p≡3 mod4 and odd e≥3. Their count up to 4X is at most Σ_(e=3)^floor(log₂(4X)) (4X)^(1/e)=O(X^(1/3) log X), negligible relative to the prime contribution. The same main term holds. One must use *adjacency* eigenvalues for this statement: the skew adjacency eigenvalues have squared modulus q rather than (q+1)/4. The cardinality of the attained modulus set differs from the multiplicity of eigenvalues inside a single tournament, and neither number is a Hamilton-path statistic.
+
+A direct obstruction to the archive’s “first cubic packing at prime 11” as a statement about all tournaments: three ordered cyclic triples already have a quadratic-to-cubic transition at order nine. Here the radius mark, field-order mark and minimum packing-order mark answer different questions.

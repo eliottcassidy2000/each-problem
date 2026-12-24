@@ -730,11 +730,15 @@
     {
       "id": "S291",
       "commit": "3333abc442184e51e733119ef8221cfd033ae92a"
+    },
+    {
+      "id": "S292",
+      "commit": "bd6399d293c54ddfc37f3ce41e21f49995b74f38"
     }
   ],
-  "next_id": "S292",
-  "next_index": 5353,
-  "coverage_note": "175/5413 consecutive unique historical sessions verified, source read-only; S291 exact paired Golay involution threshold. Next S292.",
+  "next_id": "S293",
+  "next_index": 5354,
+  "coverage_note": "176/5413 consecutive unique historical sessions verified, source read-only; S292 sharp hidden-factor sharing distance 55 and disjoint factor packets. Next S293.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -757,5 +761,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session292_triple_bridges_20261113"
+  "next_source": "05-knowledge/results/session293_cycle_returns_20261113"
 }

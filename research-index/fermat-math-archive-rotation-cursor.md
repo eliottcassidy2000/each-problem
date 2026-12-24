@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **555/7425**. Next expanded **6491**, base 1789 golay_quintic_octad_moore_leakage_20261201. Wrap at 7424→0 until 5936.
+Completed **560/7425**. Next expanded **6496**, base 1794 leech_six_pin_restoration_and_design_strength_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -609,3 +609,10 @@ Completed **555/7425**. Next expanded **6491**, base 1789 golay_quintic_octad_mo
 | 6488 | 1786 | fifteen_binary_geometry_moore_obstruction_20261201 | [S6488-rank-three-minimum-word-filter](https://github.com/eliottcassidy2000/each-problem/commit/4879dc4de8f29a446704562c3138b5e4d35bd257) |
 | 6489 | 1787 | five_cubes_fermat_moore_defect_cover_20261201 | [S6489-eight-omission-affine-plane](https://github.com/eliottcassidy2000/each-problem/commit/e6b6c50431c37f8967b7bfce6ad21eccd90b6f56) |
 | 6490 | 1788 | gamma99_first25_prime_detours_20261201 | [S6490-square-prime-joint-sieve](https://github.com/eliottcassidy2000/each-problem/commit/74278da89d24137684d8f72603bc5094d77564ad) |
+
+
+| 6491 | 1789 | golay_quintic_octad_moore_leakage_20261201 | [S6491-equal-block-leakage](https://github.com/eliottcassidy2000/each-problem/commit/fb7b0039ed9f3d4e8adaeef49e103ed96bb4e359) |
+| 6492 | 1790 | hamilton_insertion_berggren_three_five_20261201 | [S6492-insertion-gap-law](https://github.com/eliottcassidy2000/each-problem/commit/df8bd6ccc2627b332eeca722e0d3c68bb5d3535b) |
+| 6493 | 1791 | hexagon_twelve_nineteen_20261201 | [S6493-all-radius-hexagonal-circulants](https://github.com/eliottcassidy2000/each-problem/commit/3ea6bec2d1567e5d5509be3a677e7f8abeb3b8aa) |
+| 6494 | 1792 | hexagonal_moore_cycle_axes_20261201 | [S6494-subcubic-marked-triangle-host](https://github.com/eliottcassidy2000/each-problem/commit/435f93413706a0c2f8977b424fe595dac7fe474e) |
+| 6495 | 1793 | lattice_pointed_shells_liu_golden_boundary_20261201 | [S6495-pointed-theta-inversion](https://github.com/eliottcassidy2000/each-problem/commit/769d3a86fe22e68fe41e3da9ff3b3995f2691c57) |

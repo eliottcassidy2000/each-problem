@@ -1,0 +1,13 @@
+# Closing the planted path changes its exact overlap energy by a squared factor
+
+Source: [March 14 S108e](https://github.com/eliottcassidy2000/math/commit/9d36d794433c3992b96ba85c7e2568aec5f8f723), using the probability that two prescribed paths coexist. Replace the planted Hamilton path with a uniform planted directed Hamilton cycle on n≥3 vertices. Relative to uniform tournaments its likelihood is the directed cycle count divided by its mean. If R^circ_j denotes the degree-2j energy of that likelihood, then for 2j<n,
+
+    R^circ_j(n) = [n/(n−2j)]² R_j(n),
+
+where R_j is the normalized path energy. In addition, even n has the last term 2/(n−1)! at degree n; odd n has no degree-n term. Both likelihoods have constant term one. Thus cyclic planting strictly increases chi-square divergence, even though the leading coefficient is 2/n for both.
+
+Proof: take two independent uniformly directed cyclic orders and expand their signed adjacency overlap; the argument is the cyclic version of S107e. Fix the first cycle and a proper marked subset of d edges. It has c=n−d blocks after contracting all marked runs. A run can face either way in the second cycle, so an odd-length run cancels and each nontrivial even-length run contributes a factor two. The c contracted blocks can be cyclically ordered in (c−1)! ways, out of (n−1)! orders of the original labels. The weighted number of possible marked subsets of d=2j edges is (n/c)L(c,j): choose a labelled starting vertex, write an ordered list of c blocks with total half-length j, and forget the starting vertex. Each marked subset is then counted c times, once for each block start. Multiplying and comparing with c!L(c,j)/n! yields the displayed ratio. For the all-marked cycle, the second order is either the same or its reverse; their signed totals add to 1+(−1)^n, and that case is not counted by the block formula.
+
+At fixed j the relative difference begins at order 4j/n. In particular the first energy is 2n/[(n−1)(n−2)] instead of 2(n−2)/[n(n−1)]. Summing gives cyclic-planting total energy 2/n+8/n²+O(n⁻³): for j≤n/4 the ratio is at most four and the S73 tail bound applies, whereas for larger j the ratio is at most n² and the factorial tail still makes their sum smaller than any fixed inverse power. This is an exact cost of closing a physical path, not a statement that Hamilton-cycle and Hamilton-path counts determine each other.
+
+Roots S70 reversals, S106j planted path, S107e signed overlap. Shannon S298 also stresses the difference between a marked entrance and a scalar count. Here removing the starting mark changes the number of orders and the block multiplicity separately, producing the squared factor.

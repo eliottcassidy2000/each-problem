@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2374,
-  "next_id": "codex:2026-06-26:S189",
+  "next_index": 2375,
+  "next_id": "codex:2026-06-26:S190",
   "completed": [
     {
       "index": 2283,
@@ -1209,6 +1209,19 @@
         "0e8f5deb5a8bb5db4bad145fe588a8b039f662b6",
         "c4f9135f8f7ffe54835d8de543e2a7a8cc7ccdd6",
         "c6ef18bd2e6134c19a2815d0232c15428245df25"
+      ]
+    },
+    {
+      "index": 2374,
+      "id": "codex:2026-06-26:S189",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:07-reflections/lrc14-carrier-fusion-switchboard-codex-s189.md",
+      "output": "lonely-runner/erdos-named-02374-s189-two-scale-barcode-and-partitioned-gap-search.md",
+      "commit": "b37dc9e6a12de1a8e37a29f9e8172c3636655891",
+      "proof": "Exact two-scale normalized component-length multiset affine periodic recurrence, 480 controls; AP12 tail full stick stable from297. Disjoint-prefix gap search 41988 k10 nodes; all 4283 k12 r<=5 inventories closed, 27 r6 pending.",
+      "support": [
+        "3a70bfc9388f3983900e1e83991d755d0f1bc420",
+        "a5f25952375911698317757eade5d1913e231fd0",
+        "f56e4bbdb0c0ebc85a5e574e95a27e38767a60c5"
       ]
     }
   ],

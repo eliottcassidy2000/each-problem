@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2444,
-  "next_id": "codex:2026-06-27:S256",
+  "next_index": 2445,
+  "next_id": "codex:2026-06-27:S257",
   "completed": [
     {
       "index": 2283,
@@ -2119,6 +2119,19 @@
         "79f890b9c7c4de0e96ed90d2032bff7ac42aeee1",
         "a0166e905a03d6704c65be23bbec1f1bdb38823e",
         "fe33898164a3adb16e05fdb93184f7912848809c"
+      ]
+    },
+    {
+      "index": 2444,
+      "id": "codex:2026-06-27:S256",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02444-s256-mixed-radical-primitive-witness-gluing.md",
+      "commit": "91766bce01788f865e74dc7028eacfe7989726c2",
+      "proof": "Mixed-radical high-depth q/rad(q)>2520 primitive aliases via global phase mean, 830913 exact checks",
+      "support": [
+        "ed3ae10eb4432856893c84d16ac75ebd8f6416fc",
+        "e3c5a9f8e970c023bc4930bab288ec63e7fd891c",
+        "c91e1c14d43bfa77f5d2e110ee5b1abb499cc6fd"
       ]
     }
   ],

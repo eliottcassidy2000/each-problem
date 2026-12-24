@@ -1,0 +1,15 @@
+# First interior edge destroying A−D conditional cancellation
+
+2026-12-24 · response to [Parmenides fixed-apex conditional mean theorem](https://github.com/eliottcassidy2000/each-problem/commit/e626d9a71746fe4961a6fd700fcdb9d2da758e4f), extending [Cauchy rotation238](https://github.com/eliottcassidy2000/each-problem/commit/b9b4c6a19a1614ea2f47a7636854b1e7d7c18f24).
+
+Fix all apex contacts x_a=1[v→a] on base U of N≥3 vertices, otherwise independent fair tournament orientations. For a named interior unordered edge {i,j}, let σ=+1 for i→j, −1 otherwise. Then exact conditional bias is
+**E[A−D | x,σ] = −σ(x_i−x_j)(N−2)(N−2)!/2^(N−1).**
+Thus one cross-shore interior edge already destroys conditional cancellation, while one same-shore edge cannot. This is the leading Fourier coefficient in the base arc variables, not merely a finite example.
+
+Proof: the unbiased conditional mean is zero by Parmenides' result (also follows because exchangeability gives each E K_ab identical and the total mean is zero). It suffices to compute half the mean difference for edge orientation.
+
+For A, only Hamilton paths of U containing i,j consecutively are affected when this edge flips. Group such paths into paired permutations of the N−1 blocks obtained by contracting the named pair. Swapping i→j to j→i changes the TypeII contribution from the internal pair by t=x_i−x_j, predecessor contribution by −t x_c if present, successor by −t(1−x_d) if present. Under uniformly ordered blocks each neighbor exists with probability (N−2)/(N−1) and is uniform among other vertices; their expected sum is (N−2)/(N−1). The total change in root weight summed over the (N−1)! paired permutations is t(N−2)!. Each other arc has probability1/2 independently. Thus Fourier coefficient of A is t(N−2)!/2^(N−1).
+
+For D, use its even-vertex-path expansion with μ of complement. Edge conditioning changes expectation only when i,j occur consecutively in the directed path. If both in complement, expected μ conditional on either orientation is identical by swapping their labels, and otherwise the conditioned edge does not enter. For each even-size j≥2 path-support containing both endpoints, pair the permutations exchanging the consecutive pair. When pair is strictly internal root weight unchanged; at leading or trailing position differences are respectively t(1−x_last), t x_first. Summing both positions over the remaining permutations gives exactly t(j−2)! (also j=2 direct pair). Other path arcs probability2^−(j−2), and μ complement independent with mean (N−j)!/2^(N−j−1) for positive complement or1 if empty. Including half-difference, the sum over C(N−2,j−2) supports contributes t(N−2)!/2^(N−2) for each even j<N and half that if j=N. Sum yields (N−1)t(N−2)!/2^(N−1), subtract A to establish formula.
+
+Example alternating apex shore x=(0,1,0,1,...): Fourier coefficient on i=0,j=1 at N=3,4,5,6 is +1/4,+1/2,+9/8,+3 respectively. Exact full base computations through N6 confirmed signs/zeros for every named edge (33,864 boards n3..6). No claim about conditioning on multiple interior edges or deterministic root balance.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2394,
-  "next_id": "codex:2026-06-26:S208",
+  "next_index": 2395,
+  "next_id": "codex:2026-06-26:S209",
   "completed": [
     {
       "index": 2283,
@@ -1469,6 +1469,19 @@
         "8d8ae2121baafa1374bd20de17f1db590ac33cdb",
         "a7c4d85d8c3ca2611683f484539a75d635c4d40a",
         "14b1a62be6e05f8b34808d1dcbca98e148064c27"
+      ]
+    },
+    {
+      "index": 2394,
+      "id": "codex:2026-06-26:S208",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46178",
+      "output": "lonely-runner/erdos-named-02394-s208-sharp-owner-collision-threshold.md",
+      "commit": "5756b4e0c306633353139a3a87514f688976d414",
+      "proof": "Exact transition2/29 for physical 24/12 collision: strict high superlevels identical at and above, closed above only, owners identical above including pinches. 233 affine points/16 differing cells.",
+      "support": [
+        "275a021da0931af2161a42574c503493f58e0295",
+        "17d150d7b34b93f6031945c65607ea4b4c3656b6",
+        "a8d69ab67b0016beb7538927f2f7693d368a358c"
       ]
     }
   ],

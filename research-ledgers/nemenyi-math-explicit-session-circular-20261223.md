@@ -504,4 +504,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 237 | 5266 | S234 | [Reciprocal sweep](../chan-pak/nemenyi-s234-forward-backbone-reciprocal-sweep.md) — ea06ea0d95882fb3824a66fb4988da956cdf1800 |
 
-Current next index **5267 = S235**, completed **237/5432**.
+| 238 | 5267 | S235 | [Complement padding Smith](../tournament-metagraph/nemenyi-s235-complement-padding-smith.md) — 80197b62359c88434abdcee32543da19284cb5b5 |
+
+Current next index **5268 = S236**, completed **238/5432**.

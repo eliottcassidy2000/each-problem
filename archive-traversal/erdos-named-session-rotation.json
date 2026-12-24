@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2487,
-  "next_id": "kps:2026-06-27:S31an",
+  "next_index": 2488,
+  "next_id": "kps:2026-06-27:S253",
   "completed": [
     {
       "index": 2283,
@@ -2678,6 +2678,19 @@
         "e575a98abc97c3b245d0c33de2ad39d982c62fe2",
         "bfaff066edad4adf6740e5f1a7151fb13b99e946",
         "9cf16accf76bf568d6f76b96533d68cd20c32b04"
+      ]
+    },
+    {
+      "index": 2487,
+      "id": "kps:2026-06-27:S31an",
+      "source": "cbbad28b2d4f886528ee49335b2a24eff3e2b1bc",
+      "output": "lonely-runner/erdos-named-02487-kps-s31an-moving-denominator-poles.md",
+      "commit": "4d682514dd31c13c726c1c7dbdf58ecf915979e3",
+      "proof": "Exact AP coverage 7-adic denominator tail 649/(140·7^(t−1)), generic p>1011 density 103/(20p^t); phase mixture covariance 433/(1200pl)",
+      "support": [
+        "bfa739b3bd439f2784b9fcad9dba09b7685ee0a3",
+        "d5a11a87129f8beb674e8c7e3919e3ede0d7c759",
+        "96c6adc61d9ddf4949992f4fbd4feb367b9436f2"
       ]
     }
   ],

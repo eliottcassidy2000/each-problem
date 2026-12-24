@@ -491,3 +491,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 205 / final-index 3916 — opus July 16 S331 (THM-923). Positive augmented literal three-form-clean packet max11806, Y*=32 at q<=20 any p, min 3-form25, B5 .08434504521646, 224,612 exact events. Distinguish 353 repeated subset-sum arrivals, full dissociation not proved. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/8af5851099aeebe462aaae340fe97df5f539a618). Next final-index3917.
 
 - 206 / final-index 3917 — opus July 16 S332 (THM-928). Sharp interval cascade, ratio>=2 achieves LRC target for all m, exact general block erosion-gap tariff; paired 1:2 blocks interglue at 13/11 at lambda1/14. 21,420 exact grid checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/052473b339064e2836c9fcc283c53f72affa55d9). Next S333.
+
+- 207 / final-index 3918 — opus July 16 S333 (THM-932). Sharp primitive discrepancy constant and all-dilation phase-uniform source 7+6 witness for d>=2; mass floor positive d>=18, actual exact desert cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6178883b5902c6882442d5034f00588df78c8de9). Next S334.

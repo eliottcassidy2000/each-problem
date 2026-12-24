@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2381,
-  "next_id": "codex:2026-06-26:S196",
+  "next_index": 2382,
+  "next_id": "codex:2026-06-26:S196b",
   "completed": [
     {
       "index": 2283,
@@ -1300,6 +1300,19 @@
         "d5787fe8a529437375be16305455de3d66b09767",
         "5fba6716fbe86326b4620ff3c75ea18b418668fc",
         "3453699772c273f426c4c9883af0679a65eae13a"
+      ]
+    },
+    {
+      "index": 2381,
+      "id": "codex:2026-06-26:S196",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:05-knowledge/results/lrc14_analytic_sieve_clock_bridge_codex_s196.out",
+      "output": "lonely-runner/erdos-named-02381-s196-all-modulus-distance-inverse.md",
+      "commit": "320db8a39edf28b3a56d2006d1404a2039254f4e",
+      "proof": "All-q invertible folded-distance matrix via dominant +/-1 Fourier aliases, contraction <.234 and uniform stable decoding. Prime-power primitive lift-fiber kernel/energy and concrete q27 two-read split; 159 full-rank matrices.",
+      "support": [
+        "b23a1b31dd6a7ae2d3ff509cfaea6c0db8452de7",
+        "873ac41f66723034ec1d149aaf65311b9aaf4609",
+        "705f015800802df4ec87e8ebff254d6483433db2"
       ]
     }
   ],

@@ -2491,9 +2491,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S108",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s108-anti-succession-series.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S108b",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s108b-log-hamilton-law.md"
     }
   ],
-  "next": "a667680ea7a5c2bb949d96dd67de75d79ea17458",
+  "next": "dad92633c6bc1be6e2501a5c9802a6ad3dbc7ea0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2514,7 +2518,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S108b",
+  "next_session_id": "kind-pasteur:2026-03-14:S108c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

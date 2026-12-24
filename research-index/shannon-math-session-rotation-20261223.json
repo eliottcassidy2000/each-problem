@@ -1343,10 +1343,18 @@
       "output": "tournament-cycles/shannon-opus-s88-palindrome-half-window-polynomial.md",
       "commit": "189b50d19bac04e0dbd77953e712333ee4d5b3e9",
       "proof": "Exact arbitrary-spacing palindrome seam; six marked tight-word polynomials at spacing 3"
+    },
+    {
+      "index": 5273,
+      "raw_index": 5278,
+      "id": "opus:2026-11-09:S89",
+      "output": "chan-pak/shannon-opus-s89-coeven-forest-excess-frontier.md",
+      "commit": "a1f253f584083f9b9c62f63bfd589176da026574",
+      "proof": "Co-even tree parity criterion, exact forest excess top two and linear no-universal deficit band"
     }
   ],
-  "next_index": 5273,
-  "next_id": "opus:2026-11-09:S89",
+  "next_index": 5274,
+  "next_id": "S229",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1375,6 +1383,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5278,
+  "raw_next_index": 5279,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

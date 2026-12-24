@@ -613,3 +613,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 298/5415 · index 4943 · 2026-10-29 main S97 (pinned 7aa86d85) · adb9c05dc5a50dc94a6e63244f73e372d382d2ad · no least Collatz counterexample in five-chart expanding Cantor via 1^k3 vs 1^(k−1)21 coalescent shortening; 24996 checks, not emptiness. Slack 1798153513.895679.
 
 - 299/5415 · index 4944 · 2026-10-29 main S98 (pinned 7aa86d85) · bed3766b8557049ab7a9445d773ee67ae3deb865 · maximal 2-adic missing-comparison symmetry forces matching and compatible constant/checkerboard pair blocks, exact signed lift quotient, 29493 controls. Slack 1798153929.008649.
+
+- 300/5415 · index 4945 · 2026-10-29 main S99 (pinned 7aa86d85) · 2c42e155f79324477821041cdee2dd95ed5af401 · fractional cheaper-controller intercept moment q≈3.239457121, real-axis residue and exact logarithmic truncated critical moment. Not physical uniform descent. Slack 1798154035.826349.

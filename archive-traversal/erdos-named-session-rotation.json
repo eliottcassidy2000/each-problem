@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2365,
-  "next_id": "codex:2026-06-26:S179",
+  "next_index": 2366,
+  "next_id": "codex:2026-06-26:S181",
   "completed": [
     {
       "index": 2283,
@@ -1092,6 +1092,19 @@
         "fba8130a3e645bc85d8d1870832fc8e9b6e59861",
         "4835a234b5d5dd030806cb2a95fcdf52465f4ea2",
         "7e719c58eaa0d242acc7c18ecaca0a1fb5aff398"
+      ]
+    },
+    {
+      "index": 2365,
+      "id": "codex:2026-06-26:S179",
+      "source": "a5e834c896e013ce145ad7950ef314adf6338bf5",
+      "output": "lonely-runner/erdos-named-02365-s179-persistence-bars-first-repair-shell-excluded.md",
+      "commit": "0cf7bbda2b713d3126ce23212e414e8f0d6b3d9d",
+      "proof": "Exact persistence barcode via owner envelope; all 29 singleton bad-denominator-edge cases excluded, so any non-AP/GW 13-speed no-strict row must have minimum winding cover at least 62.",
+      "support": [
+        "1373216cfea2386952741275d78ee94d3fba5f20",
+        "86a09f65b31b3581ebbf73aa20a1ec1d8ef040ac",
+        "89364798a54e5bb92daaa1b773cf2f6def9d6821"
       ]
     }
   ],

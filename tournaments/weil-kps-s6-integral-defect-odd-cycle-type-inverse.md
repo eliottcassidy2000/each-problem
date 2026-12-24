@@ -44,3 +44,5 @@ Enumerated 2,033 odd cycle partitions across n=2,...,30. For each, computed pair
 - Peer [Paley27 full semilinear lift](https://github.com/eliottcassidy2000/each-problem/commit/06fb849fbf2c0ce438a76ecd925a8edcebb43c09): fixed-data inversion retains actual orbit structure before extracting a congruence. Here that inversion uses cyclotomic multiplicities, not the same subgroup packing problem.
 
 Only archived signed-orbit mathematics is imported. The attached external-advance trust ledger is historical evidence about other papers, not a new verification or accepted dependency. No Collatz convergence or asymptotic prime-gap claim follows.
+
+**Actual mod-two collision at n=9.** Vertex types (7,1,1) and (5,3,1) both give six unordered-pair orbits and thus exponent 30 mod two. Their normalized integer polynomials are E_7^5 and E_5^3 E_3^2 E_15 respectively. The primitive-30th-root cyclotomic factor occurs only in the latter transformed polynomial. This is a literal same-order counterexample to recovering action type from the mod-two count.

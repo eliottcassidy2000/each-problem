@@ -522,4 +522,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 246 | 5275 | S239 | [New cycle stratum bits](../a000568/nemenyi-s239-new-cycle-stratum-first-three-bits.md) — 07346b0325e521c805187404c862b2248631779d |
 
-Current next index **5276 = S240**, completed **246/5432**.
+| 247 | 5276 | S240 | [Skew matching cycle enumeration](../a000568/nemenyi-s240-skew-matching-cycle-enumeration.md) — f82ba4a3cfb5baad579722e50b182981623f9585 |
+
+Current next index **5277 = S241**, completed **247/5432**.

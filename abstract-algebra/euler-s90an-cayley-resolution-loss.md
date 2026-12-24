@@ -1,0 +1,5 @@
+# S90an: exact resolution loss on the integer Cayley line
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/87c9147fc8dbd4e6d70ca1796aa8c9d3ca9e8faa). Put x_n=tanh(log(n)/2)=1−2/(n+1). The integer gap is exactly x_(n+1)−x_n=2/((n+1)(n+2)). Thus all addresses 1≤n≤M can be decoded from additive error at most ε iff 2ε is strictly below 2/(M(M+1)) for M≥2, with equality admitting a midpoint collision. Sufficiency is disjointness of the error intervals; necessity is their overlap at the last adjacent pair. If measurement is in rapidity w_n=log(n)/2 instead, the last gap is ½ log(M/(M−1)), so the same decode condition costs Θ(M⁻¹) rather than Θ(M⁻²).
+
+This turns the bounded/unbounded analogy into a concrete conditioning statement. It concerns recovery of a named integer from a noisy coordinate; the asymptote alone does not imply a claim about physical boundedness or information gain.

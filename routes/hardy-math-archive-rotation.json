@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 115,
+  "next_index": 116,
   "completed": [
     {
       "index": 5227,
@@ -1815,6 +1815,12 @@
       "id": "opus:2026-03-07:S35c11",
       "commit": "e6c7fd89dceffc2076db7d5a7b2d7377b80c0969",
       "path": "tournaments/hardy-marked-position-constraints-first-congruence-failure.md"
+    },
+    {
+      "index": 115,
+      "id": "opus:2026-03-07:S36",
+      "commit": "1fadbd3eec886e024c7890d95631d6c64cd83627",
+      "path": "tournaments/hardy-two-root-deletion-covariance-alternating-components.md"
     }
   ],
   "initial_manifest": {

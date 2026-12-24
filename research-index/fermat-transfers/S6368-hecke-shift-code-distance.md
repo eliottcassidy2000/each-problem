@@ -1,0 +1,9 @@
+# S6368: Exact adversarial distance of the ramified Hecke shift bank
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/artin_zeckendorf_aliquot_level11_20261130/README.md), pinned 2026-11-30.
+
+Status: exact theorem in the stated model.
+
+Use the source's exact v_11(A_(n+5d)-A_n)=v_11(d), the period M=5*11^r, and A_(n+h)=A_h A_n-3 A_(h-1) A_(n-1), with v_11(A_(h-1))=v_11(h). For distinct exponents modulo M, if their values agree at a shift h0, they agree at another shift h1 iff h1=h0 mod 11^r. Necessity follows from the two-sample theorem (translate both exponents by the smaller shift). Sufficiency follows from the displayed recurrence: a shift divisible by 11^r kills the second term modulo 11^r. Thus for a bank of nonnegative shifts h_i, with repeated readings allowed, the exact Hamming distance of the code is
+D=B-max_c #{i:h_i=c mod 11^r}.
+Sharpness: choose any maximal residue c, then choose two different phases mod5 with the same A at one shift in that class; the source proves every phase permutes the residue values. They agree exactly on that class. For e arbitrary erroneous readings and s announced erasures unique decoding is possible iff D>=2e+s+1 (standard disjoint Hamming-ball argument after erasures). In particular readings at B different classes give distance B-1; if B<=11^r, optimal budget for e errors and s erasures is 2e+s+2 when feasible. At larger B the optimum is B-ceil(B/11^r) by balancing class counts. This is an exact finite ribbon decoder and not a statement about unrestricted tournaments or BSD. The physical distinction is the same as the peer's orbit-specific first mixed moments: the complete residue class, rather than just the number of reads, prices dependence.

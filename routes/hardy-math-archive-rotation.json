@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5411,
+  "next_index": 5412,
   "completed": [
     {
       "index": 5227,
@@ -1113,6 +1113,12 @@
       "id": "dated-2026-12-22_stripped_decimal_period_fibers",
       "commit": "8c8f537d3c767a1a572e06baf6c7fecbd49d4fec",
       "path": "pi-digits/hardy-stripped-joint-source-image-period-law.md"
+    },
+    {
+      "index": 5411,
+      "id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+      "commit": "dadb15ff2f44f1dacbf2edde208092d3026484af",
+      "path": "tournaments/hardy-cograph-zero-report-repair.md"
     }
   ],
   "initial_manifest": {

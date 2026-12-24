@@ -2747,9 +2747,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S112",
       "path": "chan-pak/archive-20260315-cayley-pointing-duality.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116b",
+      "path": "collatz/archive-20260315-cayley-pythagorean-square-class.md"
     }
   ],
-  "next": "876a536d91a16a191825135afc292f72eb4ca883",
+  "next": "b35159640a26e0f4f51289ec195f1ade2d215a94",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2770,7 +2774,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116b",
+  "next_session_id": "kind-pasteur:2026-03-15:S116b2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

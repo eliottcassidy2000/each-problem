@@ -560,4 +560,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 268 | 5297 | S255 | [Ramified affine-sheet target machine](../collatz/nemenyi-s255-ramified-affine-target-minimal-machine.md) — 6abd6a73d0387ea903e1f69862b060c63ded800c |
 | 269 | 5298 | S256 | [Collision-free sorted spinor inverse](../chan-pak/nemenyi-s256-sorted-spinor-injective-dyadic-band.md) — 8f59bc956533d44bc7c189b1ab026ca5c717ad08 |
 
-Current next index **5299 = S257**, completed **269/5432**.
+| 270 | 5299 | S257 | [All even-seam matching negative edge modes](../square-sum/nemenyi-s257-all-seam-matching-negative-mode.md) — e964051f87ac3565403ae158706f2bb9ef0f5563 |
+| 271 | 5300 | S258 | [Positive-offset SCC divisor compiler](../chan-pak/nemenyi-s258-positive-offset-scc-divisor-compiler.md) — 8aec0aa867a48cb14fe308790221b2ffb9db4469 |
+
+Current next index **5301 = S259**, completed **271/5432**.

@@ -1759,10 +1759,18 @@
       "output": "chan-pak/shannon-s269-fixed-score-mixed-two-seven-adic-ports.md",
       "commit": "7ff28977da98f27c926012af81bb89fce09ab750",
       "proof": "Strong fixed-score physical exact 7-valuation plus arbitrary dyadic and normalized seven-adic unit residues; 344736 arithmetic pair checks."
+    },
+    {
+      "index": 5325,
+      "raw_index": 5330,
+      "id": "S270",
+      "output": "chan-pak/shannon-s270-forest-switching-exact-spine-tomography.md",
+      "commit": "5ab2f0e1cb566b6398e88b3817048946f35a7b2b",
+      "proof": "Exact cut-orbit mean quadrature with optimal forest moment support; cycle-rank second moment; complete switching orbit sum n!, 161 controls."
     }
   ],
-  "next_index": 5325,
-  "next_id": "S270",
+  "next_index": 5326,
+  "next_id": "S271",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1791,6 +1799,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5330,
+  "raw_next_index": 5331,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

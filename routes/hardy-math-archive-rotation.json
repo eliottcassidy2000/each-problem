@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 85,
+  "next_index": 86,
   "completed": [
     {
       "index": 5227,
@@ -1635,6 +1635,12 @@
       "id": "opus:2026-03-06:S29",
       "commit": "c52b99a04b4c505b5e31e75056605d0c16a68910",
       "path": "tournaments/hardy-third-trace-defect-formula-no-regression.md"
+    },
+    {
+      "index": 85,
+      "id": "opus:2026-03-06:S30",
+      "commit": "f328c97dbbc9bf972ecdc9426dedfdef61d02489",
+      "path": "tournaments/hardy-central-factorial-master-polynomial-operator-proof.md"
     }
   ],
   "initial_manifest": {

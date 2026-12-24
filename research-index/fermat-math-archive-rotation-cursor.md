@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **500/7425**. Next expanded **6436**, base 1734 ogg25_moser_marked_zeta_20261130. Wrap at 7424→0 until 5936.
+Completed **505/7425**. Next expanded **6441**, base 1739 presentation_to_path_matching_guard_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -540,3 +540,9 @@ Completed **500/7425**. Next expanded **6436**, base 1734 ogg25_moser_marked_zet
 | 6433 | 1731 | near_perfect_dyadic_scaling_20261130 | [near-perfect-composite-prime-band](https://github.com/eliottcassidy2000/each-problem/commit/5d799ac6f2ff17631f7b4fccdc48011d37747597) |
 | 6434 | 1732 | nested_closing_arc_tapes_20261130 | [closure-tape-degree-lower-bound](https://github.com/eliottcassidy2000/each-problem/commit/d481cf8e79d221bb6067b4cf931507a0937255ae) |
 | 6435 | 1733 | odd_binary_matrix_defect_polygon_20261130 | [odd-apex-two-contact-repair](https://github.com/eliottcassidy2000/each-problem/commit/3f80566f4f60dab1559205296bbe4b02789aa942) |
+
+| 6436 | 1734 | ogg25_moser_marked_zeta_20261130 | [moser-single-vertex-criticality](https://github.com/eliottcassidy2000/each-problem/commit/828c9b5cc689f0e957bbe3440c1a7fa5f7cc074b) |
+| 6437 | 1735 | paley67_complementary_spectra_drt63_20261130 | [drt-transitive-deletion-fence](https://github.com/eliottcassidy2000/each-problem/commit/b3c1def49cf551146057bc6a45a7b183f01f0c17) |
+| 6438 | 1736 | paley_history_polynomials_20261130 | [fixed-packing-euler-transform](https://github.com/eliottcassidy2000/each-problem/commit/a8b404fc953c51029f23c31808609540caa4f64f) |
+| 6439 | 1737 | polygon67_nested_blue_61_63_20261130 | [cyclic-drt-binary-orbit-criterion](https://github.com/eliottcassidy2000/each-problem/commit/6b6dae45bc44ae480fcf191f388a821b4cb5aeff) |
+| 6440 | 1738 | poset_tiling_bigospeedrun_20261130 | [chain-isolates-partner-defect](https://github.com/eliottcassidy2000/each-problem/commit/0e25bac24c3fdbcdbcbaf057de8ef0a83b82eec5) |

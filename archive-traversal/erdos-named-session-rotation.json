@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2459,
-  "next_id": "codex:2026-06-27:S269",
+  "next_index": 2460,
+  "next_id": "codex:2026-06-27:S270",
   "completed": [
     {
       "index": 2283,
@@ -2314,6 +2314,19 @@
         "7cad933d31abc3c7fc3ce460f42a09e0397ec338",
         "0ffc2689d7f7c4649d5235892d8a53455660fee1",
         "b4eeceb905049c66a23e06f75a189a0b22d930da"
+      ]
+    },
+    {
+      "index": 2459,
+      "id": "codex:2026-06-27:S269",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+      "output": "lonely-runner/erdos-named-02459-s269-sharp-one-outsider-decorrelation-floor.md",
+      "commit": "ea04ab4d5988869e0551e5122b361f6b4d748683",
+      "proof": "Sharp positive normalized overlap for 91 two-hole cores: 3003/60800 unrestricted, 57191/181398 multiples14; exact periodic signed endpoint primitive and finite stopping bound; 4784 checks",
+      "support": [
+        "c438b91ba7898f5bf56508dc9e463a320d3008a0",
+        "6a8a70763f1f654f2a12131d29881fed55b19612",
+        "1011a9472ae7a4b2f5505b6e695b39fab48b1627"
       ]
     }
   ],

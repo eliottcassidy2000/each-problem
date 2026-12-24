@@ -1503,10 +1503,18 @@
       "output": "chan-pak/shannon-s243-compact-gap-growing-prime-wheel-and-joint-height.md",
       "commit": "da4517fa2493bd4a1aea641d10a6ddc8344626c0",
       "proof": "Conjugates compact even-gap compiler to q(h); joint odd-modulus and height-band equidistribution via prior explicit gap, growing prime wheel B~sqrt(n)/log n in actual strong induced pairs."
+    },
+    {
+      "index": 5293,
+      "raw_index": 5298,
+      "id": "S244",
+      "output": "tournament-symmetry/shannon-s244-degenerate-orbit-forests-and-sharp-automorphism-size.md",
+      "commit": "eeb773d75ce678880594508b4a3e41ff72df449f",
+      "proof": "Full automorphism groups D1=C3^a independent triangle modules, D2=C3^c×C5^b contact forest; every forest realizable and exact arbitrary/strong group-order maxima."
     }
   ],
-  "next_index": 5293,
-  "next_id": "S244",
+  "next_index": 5294,
+  "next_id": "S245",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1535,6 +1543,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5298,
+  "raw_next_index": 5299,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

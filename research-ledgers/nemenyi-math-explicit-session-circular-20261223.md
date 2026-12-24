@@ -600,4 +600,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 292 | 5321 | S279 | [Ground-rank weighted clique law](../tournament-metagraph/nemenyi-s279-ground-rank-weighted-clique.md) — af02c631482658ff3f348882f78b90a3181f5a3f |
 | 293 | 5322 | S280 | [Single sparse-block scalar packet decoder](../chan-pak/nemenyi-s280-one-block-single-count-packet-decoder.md) — 266749817a4787955383d9fcd7454101759cc06c |
 
-Current next index **5323 = S281**, completed **293/5432**.
+| 294 | 5323 | S281 | [Positional automata and recurrence obstruction](../chan-pak/nemenyi-s281-no-positional-automaton-or-dfinite-series.md) — 816d2c2cd1fc4f721527db7f35566391405c77fd |
+| 295 | 5324 | S282 | [Fixed-count dyadic carrier normal form](../chan-pak/nemenyi-s282-fixed-count-dyadic-carrier-orbits.md) — b97f5e1c8681d83911c661cd685f0e260f3e6c8e |
+
+Current next index **5325 = S283**, completed **295/5432**.

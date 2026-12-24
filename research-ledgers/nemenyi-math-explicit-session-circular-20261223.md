@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5413 = dated-2026-12-22_stable_phase_degree16_prime_square**, completed **383/5432**.
+The audit recovery is complete. Current next index **5416 = session-directory:2026-12-22:all_period_prime_square_filtration**, completed **386/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -786,3 +786,9 @@ The audit recovery is complete. Current next index **5413 = dated-2026-12-22_sta
 
 | 382 | 5411 | dated-2026-12-22_first_excess_two_three_lanes | [All fixed lanes, large radix maximal orbit](../pi-digit-restrictions/nemenyi-first-excess-all-fixed-lanes-large-radix.md) — add1ccc5134bc3b0b277a2328d98c0929b98792f |
 | 383 | 5412 | dated-2026-12-22_radical_clock_cylinder_packing | [Sparse exact rational clean-run fence](../pi-digit-restrictions/nemenyi-radical-clock-sparse-prefix-exact-run.md) — 73b280cedf5ce7b57ae3932cce56e6f8426a86cb |
+
+| 384 | 5413 | dated-2026-12-22_stable_phase_degree16_prime_square | [Exact stable 101 top three degree counts](../pi-digit-restrictions/nemenyi-stable-101-top-three-degree-exact-count.md) — f77d59755e9aa08fe049deddb0d51d6f8214a8e3 |
+| 385 | 5414 | dated-2026-12-22_stripped_decimal_period_fibers | [Signed erasure fibers and entropy](../pi-digit-restrictions/nemenyi-stripped-decimal-erasure-fiber-entropy.md) — 530c94a4bb4ad22ce16eb998b6e48586d21e3cd7 |
+| 386 | 5415 | dated-2026-12-22_tournament_score_ferrers_signed_repair | [Zero-cograph modulator exact repair](../tournament-metagraph/nemenyi-signed-report-cograph-modulator-exact-repair.md) — cca89d917b266acb5316dfa08da96d601d4d8035 |
+
+Indices 5416–5429 and 5431 are separately named session-directory records pointing to paths also present under dated IDs. They remain in the frozen ledger; any credited second pass must produce a distinct extension, not count the existing artifact twice.

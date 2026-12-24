@@ -568,4 +568,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 
 S257 continuation (not another counted pass): [named matching inverse and twelve-port kernel](../square-sum/nemenyi-s257-matching-named-inverse-addendum.md) — a9a84d075df9b4e8880d06aabb9196513cd60e4d.
 
-Current next index **5303 = S261**, completed **273/5432**.
+| 274 | 5303 | S261 | [Explicit rooted forbidden order bound](../chan-pak/nemenyi-s261-explicit-forbidden-order-bound.md) — f30162bb61fe231872ed2f4f568abf552df875d5 |
+| 275 | 5304 | S262 | [Parity-compressed cover profile wrapper decoder](../chan-pak/nemenyi-s262-parity-profile-wrapper-decoder.md) — 580f6ea9a2bc142f1dc5f779f9ba7aeafa54a045 |
+
+Current next index **5305 = S263**, completed **275/5432**.

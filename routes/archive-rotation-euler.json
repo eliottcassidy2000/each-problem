@@ -2031,9 +2031,13 @@
     {
       "session": "kind-pasteur:2026-03-10:s54",
       "path": "tournament-tiling/archive-mar10-kind-pasteur-s54-regular-versus-simple-gate.md"
+    },
+    {
+      "session": "opus:2026-03-10:S59",
+      "path": "tournament-tiling/archive-mar10-opus-s59-paley-deletion-interval.md"
     }
   ],
-  "next": "2e77320fbedbac853a55f32dc4d12901bd1e6a61",
+  "next": "29b5fcf2989ffadd8a231c7c2f0a14dbd9e7dac6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2054,7 +2058,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-10:S59",
+  "next_session_id": "kind-pasteur:2026-03-12:S55",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

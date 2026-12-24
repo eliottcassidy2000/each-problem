@@ -2807,9 +2807,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116f4",
       "path": "chan-pak/archive-20260315-mersenne-cayley-reduced-lattice.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116f5",
+      "path": "chan-pak/archive-20260315-cayley-primitive-gluing-gcd.md"
     }
   ],
-  "next": "419d629d987d26f9e32419861d061a9f67ab3e06",
+  "next": "a7e0c81b040253cb5546b0a0b27aec9bff107571",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2830,7 +2834,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116f5",
+  "next_session_id": "kind-pasteur:2026-03-15:S116g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

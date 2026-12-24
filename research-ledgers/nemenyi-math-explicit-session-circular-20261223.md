@@ -644,4 +644,9 @@ S300, S301 not present in the frozen reconciled named manifests; no session cred
 | 320 | 5349 | S304 | [Sharp one-insertion negative digit debt](../chan-pak/nemenyi-s304-sharp-one-insertion-negative-digit-debt.md) — ab0a6f892b5d4ddbb5385ed0fa260a99a65203be |
 | 321 | 5350 | S305 | [Cap-three greedy first-drop density](../collatz/nemenyi-s305-cap3-greedy-macro-exact-density.md) — cf9323f912fec2bfbf646b08be5a4623e5154105 |
 
-Current next index **5351 = S306**, completed **321/5432**.
+| 322 | 5351 | S306 | [Half-depth normalized context observer](../chan-pak/nemenyi-s306-parity-half-depth-normalized-context-observer.md) — b1c3980ed1a484cef9f8dbd130f91319cb19aa3e |
+| 323 | 5352 | S307 | [Sharp prime-power fold multiplicity spectrum](../tournament-metagraph/nemenyi-s307-sharp-prime-power-fold-multiplicity-spectrum.md) — 531ac37392448938a7bd86dcc20c218474d2e003 |
+
+S308 is not in the frozen named manifests. No session credit invented.
+
+Current next index **5353 = S309**, completed **323/5432**.

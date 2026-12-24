@@ -1,0 +1,5 @@
+# S90az: why 2,3,7 is the sharp triangle boundary
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/4b33d303e5975e669ddb895e7e50c92069aef456). Among sorted integral triples 2≤a≤b≤c with 1/a+1/b+1/c<1, the reciprocal sum is maximized uniquely at (2,3,7), giving minimum hyperbolic defect 1/42. If a≥3 the best strict case is at most (3,3,4), of defect 1/12. If a=2, b=2 is impossible; b=3 forces c≥7; b=4 forces c≥5 and has best defect 1/20; b≥5 gives defect at least 1/10. These cases also identify the *second* strict defect, 1/24 at (2,3,8): the b=3 sequence grows strictly with c, while all other branches start at ≥1/20.
+
+The two boundary equations (2,3,6) and (2,4,4) are exact zero-defect phases. None of this identifies the forbidden tournament count seven with negative curvature: the proof of that exclusion uses cycle witnesses, whereas the triangle reciprocal test is a separate extremum. The number 42 has an exact structural role here because it is the denominator of the smallest strict defect.

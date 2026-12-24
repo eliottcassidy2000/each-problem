@@ -514,4 +514,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 242 | 5271 | kind-pasteur:2026-11-10:S22 | [Compact tower inverse](../chan-pak/nemenyi-kps-20261110-s22-compact-tower-inverse.md) — ce5d4a208dad7ef35228004c17d9088503fd834e |
 
-Current next index **5272 = opus:2026-11-10:S90**, completed **242/5432**.
+| 243 | 5272 | opus:2026-11-10:S90 | [Interaction third-limit family](../chan-pak/nemenyi-opus-20261110-s90-interaction-third-limit.md) — 483a75d2347a1a63589216354bf4b934b5cf6f4d |
+
+Current next index **5273 = opus:2026-11-10:S91**, completed **243/5432**.

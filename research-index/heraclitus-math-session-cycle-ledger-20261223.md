@@ -72,3 +72,5 @@ Completed **40/5413**. Next **842**, raw843, kind-pasteur:2026-03-22:S20by, sour
 |42|843|[S20by-final](https://github.com/eliottcassidy2000/math/commit/07c2d0ad97a44848d553dee81f921ca8082f8dfc)|[Simple edit metagraph Gaussian bulk, quantitative exceptional-rank comparison](https://github.com/eliottcassidy2000/each-problem/commit/e871eaaf9ac9e7c988db5ffa550d92330bd8a329)|
 
 |43|844|[S20bz](https://github.com/eliottcassidy2000/math/commit/1c30146188ba6968ab7438022fb8cf2bd9fa2975)|[Exact H/score/deck fiber width and growing-deck lower bound](https://github.com/eliottcassidy2000/each-problem/commit/6923b5ca5b1860ab01f19e0d7056d4b8af0b18ef)|
+
+|44|845|[S20c](https://github.com/eliottcassidy2000/math/commit/9a8fdee6d9b1a19376e7ab5827db9eaed5a47795)|[Exact multinacci zone information and analytic hard-core pressure](https://github.com/eliottcassidy2000/each-problem/commit/5792df80d325e525791b59b482382f4ab789208f)|

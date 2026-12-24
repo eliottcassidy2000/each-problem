@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2378,
-  "next_id": "codex:2026-06-26:S193",
+  "next_index": 2379,
+  "next_id": "codex:2026-06-26:S194",
   "completed": [
     {
       "index": 2283,
@@ -1261,6 +1261,19 @@
         "322928495dd5df988a97a0bd892e78aac408582b",
         "0620924df3a9ae19a5670eada975702e29b684c4",
         "927d025fb28ff0919d694c057db8441f27772c2a"
+      ]
+    },
+    {
+      "index": 2378,
+      "id": "codex:2026-06-26:S193",
+      "source": "9bb65e70a60f1303e2d34078171496fc7071083c",
+      "output": "lonely-runner/erdos-named-02378-s193-exact-stalk-collision.md",
+      "commit": "584a0045a05c1e8922f35cb088f880f31ecb2e59",
+      "proof": "Literal S193 full stalk+residue-terminal collision at w1512, same 132 bars and exact physical peak, different q11 vs15 and M1/11 vs10/111; fixed-core all-height collision span <=28191, eight promised tails. Two additional controls.",
+      "support": [
+        "a45899f0da2d97612cd74a4949bfd91455ef7052",
+        "b9f81537f1a201e4c9dd981d024ea7379155fd52",
+        "5f13fd81e4a73623e548b180aa7122c35d66e029"
       ]
     }
   ],

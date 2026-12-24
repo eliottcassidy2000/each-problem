@@ -551,4 +551,7 @@ S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-p
 | 262 | 5291 | Opus Nov11 S93 | [Third reversal additive energy](../chan-pak/nemenyi-opus-nov11-s93-reversal-third-energy.md) — 83dd13e17a3cba03acf35fa311b5597e46849208 |
 | 263 | 5292 | Opus Nov11 S94 | [Matching mixed-difference Gaussian product limit](../chan-pak/nemenyi-opus-nov11-s94-matching-mixed-difference-limit.md) — 0f5a9f2d12e050ba447ad9f3438c8a3e224be5cd |
 
-Current next index **5293 = S251**, completed **263/5432**.
+| 264 | 5293 | S251 | [Safe expansion single-conflict theorem](../chan-pak/nemenyi-s251-safe-expansion-single-conflict.md) — a16934b1b05f01ba5b03131cda6cccca9c666e3d |
+| 265 | 5294 | S252 | [Integral contextual probe receiver](../chan-pak/nemenyi-s252-seven-probe-smith-contextual-receiver.md) — 31db2bce16f6ac359cf055747fb45b238eae4e62 |
+
+Current next index **5295 = S253**, completed **265/5432**.

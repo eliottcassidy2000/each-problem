@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **39/5413**. Next **841**, raw842, kind-pasteur:2026-03-22:S20bx, source edc2bf3b89ea8217546158e7c4d7b1e57747f4e1.
+Completed **40/5413**. Next **842**, raw843, kind-pasteur:2026-03-22:S20by, source 40f46cca5c39fb04df8035d317cbdbbc41fe1ebc.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -64,3 +64,5 @@ Completed **39/5413**. Next **841**, raw842, kind-pasteur:2026-03-22:S20bx, sour
 |38|839|[S20bv](https://github.com/eliottcassidy2000/math/commit/5739227635e184a649b6168e5eb08ce55bb7ebd0)|[Exact edge-orbit Burnside sum and asymptotic corrections](https://github.com/eliottcassidy2000/each-problem/commit/bd11c0cde21995fc777645df27e42e8bf09f6883)|
 
 |39|840|[S20bw](https://github.com/eliottcassidy2000/math/commit/4240a736efb9c9d0db9b12cfd1ef3cfc4a617db3)|[Exact self-return sum and leading ordinary-quotient edge deficit](https://github.com/eliottcassidy2000/each-problem/commit/ce4897be1373b48781071a93191ce291c4f468da)|
+
+|40|841|[S20bx](https://github.com/eliottcassidy2000/math/commit/edc2bf3b89ea8217546158e7c4d7b1e57747f4e1)|[Exact Hamming-two transporter sum and weighted cross-collision identity](https://github.com/eliottcassidy2000/each-problem/commit/525a0cc991f7d4b2899ef54c071ffb3bd987089f)|

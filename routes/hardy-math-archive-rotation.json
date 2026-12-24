@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5370,
+  "next_index": 5371,
   "completed": [
     {
       "index": 5227,
@@ -867,6 +867,12 @@
       "id": "S311",
       "commit": "80cd9329998940a3747a9edc1df77688427884f3",
       "path": "chan-pak/hardy-archive-S311-neutral-wreath-central-limit.md"
+    },
+    {
+      "index": 5370,
+      "id": "S312",
+      "commit": "b82d8287fb620bb42125633821a29ed6429dfc2a",
+      "path": "collatz/hardy-archive-S312-mixed-price-berggren-sharp-mixing.md"
     }
   ],
   "initial_manifest": {

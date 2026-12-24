@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5386,
+  "next_index": 5387,
   "completed": [
     {
       "index": 5227,
@@ -963,6 +963,12 @@
       "id": "S327",
       "commit": "76ee8e612ec5a80acd146fc9e5752c827869130c",
       "path": "chan-pak/hardy-archive-S327-one-apex-coefficient-extrema.md"
+    },
+    {
+      "index": 5386,
+      "id": "S328",
+      "commit": "1c3bc702e1eb512844b1638d68abdb80aa1f4ef2",
+      "path": "chan-pak/hardy-archive-S328-half-log-squared-safe-phase-spin.md"
     }
   ],
   "initial_manifest": {

@@ -681,4 +681,6 @@ Concurrent additional result: [Dense-return prime persistent H3 family, exact co
 | 338 | 5367 | S323 | [Optimal prime budget for guard closure](../computability/nemenyi-s323-minimal-prime-guard-closure-representation.md) — b6c1d1cf76bb9e5c808a097659c011794b70d6fb |
 | 339 | 5368 | S324 | [Seven-valuation maximal fixed-count fiber dimension](../tournament-metagraph/nemenyi-s324-maximal-fixed-count-dimension-seven-valuation.md) — b5c33d021083495eeca09bee0fe14c9943f66341 |
 
+Concurrent additional results (not archive credit): [Uniform critical-card cyclic-shore repair](../path-homology/nemenyi-circular-shore-critical-card-uniform-five-label-template.md) — 6d7c72decc1fa0008b06a12f3f66a31a03472d7e; [All-order universal parity-type cocycle certifying nonzero integral inclusion](../path-homology/nemenyi-all-circular-shores-universal-mod2-primitive-reader.md) — 9ba33773d87847e0de060a8871a74097bae9f33f.
+
 Current next index **5369 = S325**, completed **339/5432**.

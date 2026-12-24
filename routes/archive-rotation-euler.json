@@ -2727,9 +2727,13 @@
     {
       "session": "opus:2026-03-14:S87b",
       "path": "chan-pak/archive-20260314-drt-complement-degree.md"
+    },
+    {
+      "session": "opus:2026-03-14:S88",
+      "path": "moore-graphs/archive-20260314-baer-spread-complement-forced.md"
     }
   ],
-  "next": "5c274c44e8db140570cc42a80e88bd012b0482f7",
+  "next": "78822f618ac13f305f6aa8c10118d6433f66a2e3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2750,7 +2754,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S88",
+  "next_session_id": "opus:2026-03-14:S89",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2115,9 +2115,13 @@
     {
       "session": "opus:2026-03-12:S63",
       "path": "tournament-tiling/archive-mar12-opus-s63-multiplier-orbit-split.md"
+    },
+    {
+      "session": "opus:2026-03-12:S64",
+      "path": "tournament-tiling/archive-mar12-opus-s64-localized-six-cycle-correction.md"
     }
   ],
-  "next": "9f7fd6e4fc5dcfb2710bdf885cc5ec8f3bca59d5",
+  "next": "09b4031f367f1691e2a7ef321fed903351ec61f1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2138,7 +2142,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-12:S64",
+  "next_session_id": "opus:2026-03-12:S65",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

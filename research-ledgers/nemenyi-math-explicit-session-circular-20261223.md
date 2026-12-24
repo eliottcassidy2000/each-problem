@@ -480,4 +480,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 225 | 5254 | S228 | [Multi-root multibin deletion divisibility](../tournament-spectrum/s228-multi-root-multibin-deletion-divisibility.md) — 5703e58379e209d358df391b43f77c66545703c3 |
 
-Current next index **5255 = kind-pasteur:2026-11-09:S18**, completed **225/5432**.
+| 226 | 5255 | kind-pasteur:2026-11-09:S18 | [All-base port tower mode transition](../tournament-spectrum/kps-s18-port-tower-exact-base-transition.md) — e13d4de42aa27194e8676acd5b990291986856ad |
+
+| 227 | 5256 | kind-pasteur:2026-11-09:S19 | [Fixed-port real-height defect law](../tournament-spectrum/kps-s19-fixed-port-real-height-and-defect-law.md) — e7c1891e805373472f797a1d66e1fd5605a212a9 |
+
+Current next index **5257 = kind-pasteur:2026-11-09:S20**, completed **227/5432**.

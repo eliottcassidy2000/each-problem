@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **242/7425**. Next expanded **6178**, base 1476 abc_euler_product_phases_and_radical_defect_20261127. Wrap at 7424→0 until 5936.
+Completed **243/7425**. Next expanded **6179**, base 1477 abc_pythagorean_fermat_half_cycles_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -268,3 +268,4 @@ Completed **242/7425**. Next expanded **6178**, base 1476 abc_euler_product_phas
 | 6175 | 1473 | pollock_ogg_richelot_golden_reduction_20261126 | [Clebsch integral golden root seam](https://github.com/eliottcassidy2000/each-problem/commit/6c23254a191c48ad8ed17dc32c850932b182695f) |
 | 6176 | 1474 | prime24_boundary_and_hexagon_prism_20261126 | [Hexagon boundary cycles and exact spectrum](https://github.com/eliottcassidy2000/each-problem/commit/c145ae87bbc370db5403e4736ea06a81a5180fe0) |
 | 6177 | 1475 | prime25_square_rails_moore_20261126 | [All-prime Pell rail valuations](https://github.com/eliottcassidy2000/each-problem/commit/22447e6b83a6545fbb407703cbfbb64a969899a6) |
+| 6178 | 1476 | abc_euler_product_phases_and_radical_defect_20261127 | [Uniform ABC moments and determinant boundary](https://github.com/eliottcassidy2000/each-problem/commit/29ec881cb2a7c1f294bc7ce94036bfc6b84e0790) |

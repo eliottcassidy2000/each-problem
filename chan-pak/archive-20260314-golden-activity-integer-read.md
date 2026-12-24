@@ -1,0 +1,7 @@
+# The golden read as two integral Fibonacci moments
+
+Source: [S71s](https://github.com/eliottcassidy2000/math/commit/956427bb5702ca5a60194524012360e173e2a1a5). For the odd-cycle packing polynomial P(u)=Σ a_k u^k, let φ solve φ²=φ+1 and take F_0=0,F_1=1. Then
+`P(φ) = a_0 + Σ_(k≥1) a_k F_(k−1) + φ Σ_(k≥1) a_k F_k.`
+Irrationality makes this exactly two integer reads. When degree≤2 and a_0=1, these reads alone recover the entire polynomial. The archive's proposed five-vertex H=15 collision cannot be distinguished by this read: through order five two disjoint odd cycles cannot fit, so H=15 forces P=1+7u.
+
+More generally two integer polynomials with fixed constant coefficient have identical golden read and identical H=P(2) exactly when their difference is divisible by u(u−2)(u²−u−1). The irreducible quadratic supplies the golden kernel; the other two factors supply the known constant and Hamilton read; all factors are monic, so division in Z[u] works without denominators. Thus the joint read is injective on those polynomials through degree three, and first permits an algebraic collision at degree four. The explicit kernel generator equals u⁴−3u³+u²+2u, so the two nonnegative alternatives 1+u⁴+u²+2u and 1+3u³ have equal reads. These polynomials need not be tournament-realizable; in particular gaps in their coefficients obstruct those two examples. Any *actual* tournament collision must have at least twelve vertices because each packed cycle uses at least three.

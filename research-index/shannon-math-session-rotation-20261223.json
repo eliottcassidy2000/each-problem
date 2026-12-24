@@ -799,10 +799,18 @@
       "output": "collatz/shannon-s178-optimal-nonnegative-observer-counters-scc-seam.md",
       "commit": "0fdc196f420d8f581a9b90111663acc34e1b909b",
       "proof": "optimal nonnegative debt counters bipartite cycle rank plus directed height, 61440 controls"
+    },
+    {
+      "index": 5205,
+      "raw_index": 5210,
+      "id": "S179",
+      "output": "chan-pak/shannon-s179-equal-length-modular-apex-grid-mixing.md",
+      "commit": "81c4b57757cae5be385af5340fb054ee1e588869",
+      "proof": "equal-length apex fixed-order modular coverage, grid singular gap and TV, 585275 controls"
     }
   ],
-  "next_index": 5205,
-  "next_id": "S179",
+  "next_index": 5206,
+  "next_id": "S180",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -831,6 +839,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5210,
+  "raw_next_index": 5211,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

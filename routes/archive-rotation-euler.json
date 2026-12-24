@@ -2071,9 +2071,13 @@
     {
       "session": "kind-pasteur:2026-03-12:S59c",
       "path": "tournament-tiling/archive-mar12-kind-pasteur-s59c-fibonacci-mixed-path.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-12:S60",
+      "path": "tournament-tiling/archive-mar12-kind-pasteur-s60-trace-degree-defect.md"
     }
   ],
-  "next": "aef7d8714390088e3cdee60d4bee57832fe8e1e0",
+  "next": "272058e51ff21369e5efb37f01165b90c80f4712",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2094,7 +2098,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-12:S60",
+  "next_session_id": "opus:2026-03-12:S56",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

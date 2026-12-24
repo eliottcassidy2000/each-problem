@@ -1,0 +1,7 @@
+# Incremental triangle repair has an exact local update and a global budget
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/78c6574c3ebef14b66fc7a925d1a17be9b1e1db9).
+
+When reversing u→v, the only possibly changed triangles contain both endpoints. The destroyed triangles correspond to w∈N⁺(v)∩N⁻(u); created triangles correspond to w∈N⁺(u)∩N⁻(v). This provides an O(n) adjacency-based update and an exact check on a heap implementation. Repeated weakest-margin flips can oscillate by the previous four-vertex counterexample, so no iteration bound follows from getting this local update right.
+
+A degree-based repair gives a stronger simple bound than counting decreases by one. While a cyclic triangle exists, there is some arc u→v with d_u≤d_v (sum the three score differences). Find any such arc, whether or not it was first located through a triangle. Its reversal increases the score-square sum by 2(d_v−d_u+1) and decreases the cyclic triangle count by the same quantity divided by two. Stop precisely when all arcs go from strictly higher scores to lower; that is transitive. With an ordered dictionary storing vertices by score, one may instead scan a current score ordering for any backward arc (including an arc in a score tie in either direction). If none exists the ordering is transitive; if one exists its reversal meets the descent condition. Maintaining the score list does not require enumerating triple weights.

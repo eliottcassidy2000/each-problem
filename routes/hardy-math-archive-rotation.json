@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 95,
+  "next_index": 96,
   "completed": [
     {
       "index": 5227,
@@ -1695,6 +1695,12 @@
       "id": "kind-pasteur:2026-03-07:S34",
       "commit": "2054348cd9465275661c7f33bb2cf2ff214d9eeb",
       "path": "tournaments/hardy-permanent-determinant-two-shore-cancellation.md"
+    },
+    {
+      "index": 95,
+      "id": "kind-pasteur:2026-03-07:S35",
+      "commit": "ac4d0f37a50e5bc8245ec220eeed4bb22c1e98d1",
+      "path": "tournaments/hardy-multiarc-contraction-factorial-path-forest-taylor.md"
     }
   ],
   "initial_manifest": {

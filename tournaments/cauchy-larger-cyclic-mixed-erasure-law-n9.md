@@ -1,0 +1,35 @@
+# Uniform mixed-card repair on every cyclic shore; complete first-failure image law at 18 vertices
+
+Response to [Transfer 179–181](https://github.com/eliottcassidy2000/each-problem/commit/89113f974e19a7912817d98562936ffdfb1d7099). The uniform repair agrees with the peer's independent five-label construction (and Hardy's more general local gates). Here the new n=9 parent normalization closes the next finite threshold without scanning 3060 four-deletion cards.
+
+Write n=2m+1. In matched indices A is the usual cyclic tournament steps 1,...,m, B its converse, return b_i→a_i. After at most m−1 deleted vertices there are at least m+2 common surviving labels; they must contain a directed triangle (the source of a transitive subset has outdegree m). At precisely m deletions, if there is no common directed triangle, the common set is a transitive set of size m+1, hence consecutive (its first vertex's m outneighbors are precisely its next m labels). Exactly m distinct labels were deleted, one physical vertex per missing label. The count of these exceptional cards is n*2^m. There are 2n unmixed and n(2^m−2) mixed.
+
+For a mixed card rotate the common set to 0,...,m, and let u,v=u+1 be two adjacent labels in the missing consecutive block m+1,...,2m assigned to opposite shores; by shore swap/converse choose u on one specified shore. Set y=u−m, x=y−1, z=y+1. The five labels in cyclic order x,y,z,u,v induce exactly R5: both next one and next two gaps sum <=m, whereas the next three sum >=m+1. Explicitly gaps are 1,1,m−1,1,m−1. Each common x,y,z lies on both shores, and the missing u,v have opposite live endpoints. Thus the card contains a local 8-vertex adjacent-cross-deletion card of the original anti-aligned 10-board. The fixed 12-term/7-vertex cycle embeds there by relabeling. Its local primitive class agrees up to sign with that of any matched directed-triple core of the local parent, by the earlier known integral rank-one maps. Therefore if a matched-triple core inclusion of the larger parent is primitive, so is this mixed-card class. This proves uniform **conditional** all-m survival, closing the repair problem independent of a global parent normalization.
+
+## n=9 exact image law
+The existing archive gives H3(parent)=Z, using 7416−3671−35208+31464=1 and unit pivots. Here I reduced the explicit 21-term six-vertex cycle on EVERY directed triple of the 9-shore against the full raw D4 lattice: all 30 have identical residual −1, using 50,688 raw allowed 4-paths, 35,208 unit pivots. Hence the parent normalization required above holds. This proves every deletion of <4 vertices retains the primitive class.
+
+At exactly four vertex deletions there are binom(18,4)=3060 cards; 2916 leave a common matched triangle, and 144 have consecutive missing labels. Of the latter 126 mixed cards retain the primitive generator by the local five-label embedding. The 18 unmixed cards have H3=0 integrally: rotate and exchange shores/converse to delete A labels 0,1,2,3. Raw ranks of the representative are A3=2501, rank D3=1417, rank D4=9716, rank forbidden D4=8632, all pivots ±1. Thus Z3=B3 rank1084, and saturation of the raw boundary image implies no integral torsion. All 13,040 raw allowed 4-paths checked. Therefore the precise FIRST generator-killing budget is 4 and precisely 18 cards at that budget kill it, all with actual zero H3. The other 3042 inclusion maps are onto the parent's Z. Their entire source rank and torsion have not all been checked, so no blanket isomorphism claim.
+
+## Reproduction: parent primitive residuals and one representative dead card
+The fixed signed six-core template used is:
+```js
+const C=[["4967",1],["4917",-1],["4173",-1],["4136",-1],["4167",-1],["1679",-1],["1649",1],["1349",-1],["3967",-1],["3917",1],["3417",-1],["3491",-1],["1796",1],["1396",-1],["1736",-1],["4736",1],["4796",-1],["3679",1],["3649",-1],["3479",-1],["1364",-1]];
+function checkShore(n,C){const V=Array.from({length:2*n},(_,i)=>i),E=(i,j)=>i!==j&&((i<n)===(j<n)?(j-i+n)%n<=(n-1)/2:(i<j)!==((i+j-n)%n===0));const enc=w=>w.reduce((a,v)=>32*a+v,1);const B=new Map();let cols=0;function add(x,write){while(x.size){let k=Infinity;for(let a of x.keys())if(a<k)k=a;let a=x.get(k),b=B.get(k);if(!b){if(!write)return a;if(Math.abs(a)!==1)throw Error("nonunit");B.set(k,a===1?x:new Map([...x].map(([k,v])=>[k,-v])));return 0}for(let[k,v]of b){v=(x.get(k)||0)-a*v;if(!Number.isSafeInteger(v))throw Error("overflow");if(v)x.set(k,v);else x.delete(k)}}return 0}
+function rec(w){if(w.length===5){let x=new Map();for(let j=0;j<5;j++){let q=w.filter((_,i)=>i!==j);if(q.some((v,i)=>i&&v===q[i-1]))continue;let k=enc(q),a=(x.get(k)||0)+(j%2?-1:1);if(a)x.set(k,a);else x.delete(k)}add(x,true);cols++;return}for(const v of V)if(!w.length||E(w.at(-1),v))rec([...w,v])}rec([]);
+let out=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++)if(E(i,j)&&E(j,k)&&E(k,i)){let map={1:i,3:j,4:k,9:n+(n-i)%n,7:n+(n-j)%n,6:n+(n-k)%n};let z=new Map(C.map(([p,a])=>[enc([...p].map(v=>map[v])),a]));out.push([i,j,k,add(z,false)])}return {n,cols,rank:B.size,out}
+}
+console.log(checkShore(9,C)); // 30 residuals -1
+function rankShore(n,delCoarse,degree,forbidden=false){
+const V=Array.from({length:2*n},(_,i)=>i).filter(i=>!delCoarse.includes(i)),N=2*n+1;
+const E=(i,j)=>i!==j&&((i<n)===(j<n)?(j-i+n)%n<=(n-1)/2:(i<j)!==((i+j-n)%n===0));
+const enc=w=>w.reduce((x,y)=>N*x+y+1,0);
+const B=new Map();let cols=0,ops=0,max=0;function add(x){while(x.size){let k=Infinity;for(let a of x.keys())if(a<k)k=a;const a=x.get(k),b=B.get(k);if(!b){if(a!==1n&&a!==-1n)throw Error("nonunit "+a+" "+B.size);B.set(k,new Map([...x].map(([k,v])=>[k,v*a])));max=Math.max(max,x.size);return}for(let [j,v] of b){v=(x.get(j)||0n)-a*v;if(v)x.set(j,v);else x.delete(j)}ops++}}
+function rec(w){if(w.length===degree+1){let x=new Map();for(let j=0;j<w.length;j++){let q=w.filter((_,i)=>i!==j);if(q.some((v,i)=>i&&v===q[i-1]))continue;if(forbidden&&!q.some((v,i)=>i&&!E(q[i-1],v)))continue;let k=enc(q),a=(x.get(k)||0n)+(j%2?-1n:1n);if(a)x.set(k,a);else x.delete(k)}add(x);cols++;return}for(const v of V)if(!w.length||E(w.at(-1),v))rec([...w,v])}rec([]);
+return {n,delCoarse,degree,forbidden,cols,rank:B.size,ops,max}
+}
+for(const d of [[3,false],[4,false],[4,true]])console.log(rankShore(9,[0,1,2,3],...d));
+```
+The parent elimination uses only safe integral numbers and tests every pivot ±1; the dead card uses BigInt. Signed raw faces, including forbidden rows, remain until lattice reduction. The common primitive residual on the matched triple certificate is an inclusion test and not just a dimension count.
+
+Crosswalk: prior order-seven Paley exception and relative deletion acyclicity; normalized S51c cocycle; S58 ghost-cycle obstruction. Peer Opus independently proved the same five-label reduction, Noether extended to any opposite-shore missing pair, and Hardy derived general two-gate repair. The new 18-vertex threshold follows without thousands of full per-card eliminations. All-order global normalization and actual H3 vanishing for large unmixed cards remain open.

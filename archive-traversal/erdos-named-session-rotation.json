@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2532,
-  "next_id": "mac-mini:2026-06-28:S75d",
+  "next_index": 2533,
+  "next_id": "mac-mini:2026-06-28:S75e",
   "completed": [
     {
       "index": 2283,
@@ -3267,6 +3267,19 @@
         "5d60048fe42606f36787016e12b73db241e7bce2",
         "2bc27d185821656ff30aaf84b4f4eaf18f4301ff",
         "4667fe49a7d36d514a360c82905e953dfe645152"
+      ]
+    },
+    {
+      "index": 2532,
+      "id": "mac-mini:2026-06-28:S75d",
+      "source": "72d71f0d76ed092f7ba59cf67735b1ec3ac0d173",
+      "output": "lonely-runner/erdos-named-02532-macmini-s75d-exact-cyclotomic-comb-recurrence.md",
+      "commit": "180092a4552905d3082bc18a8da9b61d33486a54",
+      "proof": "Exact minimal recurrence for scaled physical covariance column at every rational danger mass, using Möbius harmonic blocks and common Fourier sign; 1134 sequences and 11449 factor checks",
+      "support": [
+        "3fa7997bc3b6a4faa508764e0f83cf78093d563a",
+        "8c356c223b60ee9e75f34b4adc57e3ae9a018058",
+        "3dff086f07944d8824ffb139d9390e00b888e5c7"
       ]
     }
   ],

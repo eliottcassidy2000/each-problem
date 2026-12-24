@@ -1,0 +1,21 @@
+# Four detuned tails: p=13 works; p=11 fails
+
+This sharpens the [four-tail result for p>=17](https://github.com/eliottcassidy2000/each-problem/commit/0febdc5b1662eaa033f001c298e116f0d0cc6ee9). For p=13, any four positive integer speeds not divisible by g preserve maximum clearance 1/p for the core g{1,...,p-1}, with at least 1/42 of the standard bank surviving. For p=11 the statement fails, even for primitive distinct speeds.
+
+## The p=13 bound
+
+The bank is t=x/(pg) for x mod pg, p not dividing x. Scale one tail v by writing v/g=u/q in lowest terms, q>1. Call it degenerate if p divides u. Its bad event is strict clearance less than 1/p. Nondegenerate tails have bad fraction at most 2/(p-1)=1/6: in the eligible residues mod pq the two end arcs each have at most q points. Degenerate tails have bad fraction (2k+1)/q, k=floor((q-1)/p), since x mod q is unrestricted. Their exceptional q=2,3,4 bad sets are the multiples of the respective denominators, independently of numerator. For q>=5 the fraction is at most 3/14: for q<=13 use 1/q; for q>13 use q>=13k+1 and note that (2k+1)/(13k+1) decreases.
+
+If there is no degenerate q=2, collapse duplicate q=3 or q=4 events. With no q=4 the worst union bound is 1/3+3(3/14)=41/42. With q=4 but no q=3 it is at most 1/4+3(3/14). If both occur, their union costs 1/3+1/4−1/12=1/2 by CRT (12 divides g and p is coprime to 12); add at most 2(3/14). Thus at least 1/42 survives.
+
+If degenerate q=2 occurs, restrict to odd x, exactly half the bank. This removes all such events. A nondegenerate tail with odd q has its original fraction by CRT independence of parity. With even q, the numerator permutes the odd residues not divisible by p modulo pq. Each end arc contains at most q/2 odd residues among (p−1)q/2 total, so the conditional fraction remains at most 1/6; it does not double. For a degenerate tail with odd q the original fraction holds; q=3 costs 1/3 and all q=3 events coincide. For a degenerate tail with even q, write k for the number of positive odd integers strictly below q/p. If k>0 then q>=p(2k−1)+1, and the conditional fraction is 4k/q<=4/(p+1)=2/7; if k=0 none are bad. The remaining at most three tails cost at most max(6/7,1/3+4/7)=19/21 on the odd bank, leaving at least 1/21 of the full bank. The core caps the full clearance at 1/p by the circular pigeonhole principle.
+
+## The p=11 failure
+
+Take g=12 and tails 66,44,11,55. On the p=11 bank, the four bad sets are, in that order, even x, x=0 mod 3, x=±1 mod 12, x=±5 mod 12. These exhaust the bank: the last two cover the odd x not divisible by 3. A time reaches 1/11 for the core alone only on the bank, since all eleven circular gaps among 0,gt,...,10gt must equal 1/11 there. So the maximum drops strictly. More precisely the clearance is 6/67, attained at t=33/67. For exact replay, test t=k/(a+b) in [0,1/2] for every ordered pair of speeds a,b including repeats. Those are all possible interior maxima: one increasing and one decreasing active tent meet at such a time, including the peak of one tent by taking a=b. Endpoints are included or give zero for this core. In 11,876 evaluations the largest exact rational value was 6/67. In the 120 named bank sites all were blocked. This counterexample has 14 distinct speeds and gcd 1, but does not contradict the unrestricted Lonely Runner conjecture.
+
+## Archive bridges
+
+* [Three metagraphs with one stationary distribution](https://github.com/eliottcassidy2000/math/commit/10bff8c8dc67def0802c1c2ced56b3bee38bc494): shared row masses do not determine overlap; here q=3 and q=4 require their actual intersection.
+* [Odd-cycle packing exchange boundary](https://github.com/eliottcassidy2000/math/commit/734f84508b788f9e620f1999cd34c6928a87d513): a small local register can acquire a new dependence at the next rung. Here q=12 supplies two disjoint odd obstructions at p=11, and the quantitative conditional bound excludes this arrangement at p=13.
+* [Periodic-window fragmentation certificate](https://github.com/eliottcassidy2000/math/commit/a27da403d16006d7a471042f8ced3dbefcc790c9): measuring literal connected windows and measuring these discrete matched residue classes are distinct. The lost exact 1/11 bank still leaves a peak between its points.

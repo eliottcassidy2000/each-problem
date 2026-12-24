@@ -1,0 +1,29 @@
+# Sharp entropy of the buffered SCC arc-shadow fiber (archive pass 225)
+Source: [KP Nov13 S29](https://github.com/eliottcassidy2000/math/commit/6d9b8a067d1356b203f15bc997d57140bce94d1c), THM-5154 and the audit's order-12 collision. New theorem: the entire buffered permutation mechanism has sharp asymptotic information loss, even if the observer also retains the slot polynomial Q.
+
+Write T as an ordinal sum of strong nontrivial cores C_1,...,C_s with nonempty singleton runs before, between and after every core. Let n be total order, r singleton count, and H=product H(C_i). The positive-or-zero interior arc values for each core are H W(C_i)/H(C_i); two boundary seams contribute the union of H times its start and end distributions. Adjacent singleton pairs contribute r-s-1 copies of H. All other arcs are zero, with multiplicity determined by n and these lists. Thus arbitrary permutation and independent converse of the cores, and arbitrary redistribution of the r singletons among the s+1 positive runs, preserve the full arc multiset including zeros. Q is invariant as well by the archived commutative SCC product (THM-3166).
+
+More generally an arbitrary contiguous **block of consecutive SCCs** flanked by singleton runs may be replaced by its full converse, even when there are adjacent nontrivial cores inside: all internal path counts are reversed bijectively, and the two boundary seams exchange their start/end multisets. This includes the order-12 audit example, not merely single-core flips.
+
+## Exact orbit formula
+Fix a multiset of merged (converse-pair) strong core types with multiplicities k_j, and let u be the number of occurrences from non-self-converse types. Before global converse the family has
+N = (s! / product k_j!) 2^u binom(r-1,s)
+distinct isomorphism classes. SCC order is intrinsically recoverable; each core's orientation is meaningful iff non-self-converse, and singleton compositions are unique. The merged count is (N+F)/2 where F counts palindromic sequences of opposite core classes and palindromic run compositions. In particular for s distinct core types and s>=2, F=0. This is an exact family count, not a claim that no additional collisions outside the family exist.
+
+## Sharp entropy for the buffered permutation mechanism
+Let B(n) be the maximum cardinality of a family above (before or after global converse). Then
+log_2 B(n) = (1+o(1)) n sqrt(log_2(n)/2).
+Lower bound: m=ceil(sqrt(2 log2 n)+2 log2 log2 n). Almost all labelled m-tournaments are strong, since non-strong means a nonempty directed cut; a union bound is <=2 sum_{k<=m/2} binom(m,k)2^(-k(m-k))=o(1). The count of merged strong types is >= (1-o(1))2^(m(m-1)/2)/(2m!) >= n for all sufficiently large n, by the chosen m. Pick s=floor((n-1)/(m+1)) distinct such types, with r=n-sm>=s+1, and put excess singletons in the end run. The s!/2 merged arrangements already give log2(s!/2)=(1+o(1))n sqrt(log2(n)/2). No probabilistic assumption about their Hamilton counts.
+
+Upper bound for this mechanism: group the core occurrences by order m, with s_m occurrences and sum m s_m<=n. The ordered list of sizes and singleton composition choices together cost at most 2^{2n} (integer compositions); the choice of orientation costs at most 2^n. At each m, the permutations of the prescribed multiset cost no more than min(s_m!, (2^{binom(m,2)})^{s_m}), so log2 of this factor <= s_m min(log2 n,m(m-1)/2). Divide by m: min(log2 n/m,(m-1)/2) <= sqrt(log2 n/2). Sum over m gives n sqrt(log2 n/2)+O(n). Therefore the coefficient is sharp **within this explicit move family**, not an upper bound on arbitrary arc-shadow fibers or strong tournaments.
+
+## Exact controls
+Computed full forward/backward Hamilton subset DP on every labelled strong 4-core (24) combined with a 3-cycle, both core orders, both independent converse choices and every positive singleton composition of r=4 into three runs. 576 complete order-11 arc-multiset comparisons; all agree within each family; even all 24 labelled cores yield one shadow. Replay: F[S,u] counts starts ending at u, B[S,v] counts paths starting at v, initialize singleton values 1 and extend along respective arcs. W(u,v)=sum_{u in S,v notin S}F[S,u] B[V\\S,v]. Sort all weights, including zero.
+
+## Three independent archive roots and live peer
+- [kind-pasteur:2026-03-22:S20j](https://github.com/eliottcassidy2000/math/commit/8461e6caebe9f1b33774c0ac2d905cd1733fc5f6): comparative tournament analyzer's skew spectrum and rank are additional coordinate-free diagnostics, not order-preserving readouts; here the anonymous **Hamilton usage** spectrum is exactly insensitive to order, but the full SCC factorization is an intrinsic ordered register.
+- [kind-pasteur:2026-06-14:S6](https://github.com/eliottcassidy2000/math/commit/30e345e2e0ffd69fbe6a1e02b4ef4265e5e9cbaa): LRC singular-series relation lattice distinguishes the zero/nonzero resonance rather than names. The analogy is precise at the bookkeeping level: retain cross-core endpoint distributions, lose named placement; global normalized H is a product, not a new positivity argument for LRC.
+- [kind-pasteur:2026-07-20:S128c105](https://github.com/eliottcassidy2000/math/commit/b739430dec8ecd4a4cf042bdd88ff4d1c15169f0): reduced Jacobian lattice's coordinate-change warning. Distinguish labels from intrinsic order: arbitrary vertex relabelling cannot permute the ordered SCC condensation; hence the above entropy is true nonisomorphism, not a naming artifact. No Jacobian claim.
+- Euclid S6017's all-torsion good-fiber ramification guard: our singleton buffer likewise localizes the seam, but the arithmetic protection and tournament invariance are different mechanisms. Shannon S83's one-apex collision energy concerns the H spectrum; our bound quantifies a separate loss even for the finer arc-shadow and Q.
+
+Chan–Pak and completeness of strong arc-shadow classifiers remain open.

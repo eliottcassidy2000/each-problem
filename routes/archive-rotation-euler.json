@@ -2059,9 +2059,13 @@
     {
       "session": "kind-pasteur:2026-03-12:S58",
       "path": "tournament-tiling/archive-mar12-kind-pasteur-s58-nineteen-pack-reversal.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-12:S59",
+      "path": "tournament-tiling/archive-mar12-kind-pasteur-s59-mixed-pair-ledger.md"
     }
   ],
-  "next": "ab6349af890af1e5a4bfdac816b0f09c4cc11783",
+  "next": "8dd609fc4225d291f371cfa02ae3ceaca4bdae00",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2082,7 +2086,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-12:S59",
+  "next_session_id": "kind-pasteur:2026-03-12:S59b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

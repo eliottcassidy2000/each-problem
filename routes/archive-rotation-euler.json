@@ -1951,9 +1951,13 @@
     {
       "session": "opus:2026-03-09:S51g",
       "path": "tournament-tiling/archive-mar09-opus-s51g-unit-deletion-coefficient.md"
+    },
+    {
+      "session": "opus:2026-03-09:S51h",
+      "path": "tournament-tiling/archive-mar09-opus-s51h-global-cycle-lattice-span.md"
     }
   ],
-  "next": "731b1f75b71ae0d398f06a2d234db88d76788871",
+  "next": "0c97276f73690ce0661c8baa30eeb310c4c7e1cd",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1974,7 +1978,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S51h",
+  "next_session_id": "opus:2026-03-09:S51i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

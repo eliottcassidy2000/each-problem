@@ -49,7 +49,7 @@ For any sequence of minimizing partitions, the lower inequality and strict conve
 
 ## Exact replay and source links
 
-Enumerate increasing (nondecreasing) odd partitions at n=1,...,60. For each compute e by the displayed gcd expression and z by integer products; compare sectors by cross-multiplying 2^e/z. This checks 101,982 sectors; every sector exceeds 1/2, the minimum at n=3 is 2/3, and the first n with every sector >181 is 32 (the proof of persistence above uses the 11 exact inequalities instead of extending the search). At n=32 the minimizing partition is (15,17); at n=33 it is (9,11,13), with 2^20/1287>181. Implementation-independent pseudocode:
+Enumerate increasing (nondecreasing) odd partitions at n=1,...,60. For each compute e by the displayed gcd expression and z by integer products; compare sectors by cross-multiplying 2^e/z. This checks 101,982 sectors; every sector exceeds 1/2, the minimum at n=3 is 2/3, and the first n with every sector >181 is 32 (the proof of persistence above uses the 11 exact inequalities instead of extending the search). At n=32 the minimizing partition is (15,17); at n=33 it is (9,11,13), with 2^18/1287>181. Implementation-independent pseudocode:
     for n in range(1,61):
         for a in odd_partitions(n):
             e=sum((v-1)//2 for v in a)+sum(gcd(a[i],a[j]) for i<j)

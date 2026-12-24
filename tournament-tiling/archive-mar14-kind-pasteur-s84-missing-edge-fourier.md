@@ -1,0 +1,12 @@
+# A single missing comparison starts at quadratic order in a different cube
+
+Source: [March 14 S84](https://github.com/eliottcassidy2000/math/commit/536be738d2c2c230866d83d152056b25f966cae2). Distinguish a missing edge from a hidden but present edge. Fix a pair e and reveal all other orientations. Let K count Hamilton paths avoiding e. It is itself a function on a smaller orientation cube.
+
+Expand over permutations not using e. A surviving support is still a linear forest, but its individual path lengths need not be even: the reversal cancellation can now fail when e would join two path-component endpoints. This defect can be computed exactly. Let S be any linear forest of marked edges not including e. The coefficient of K is the original coefficient of H at S minus the coefficient contributed by traversals using e. A traversal can use e iff its endpoints lie at ends of two DISTINCT components of S. In that case e joins them into a path: the full-support forest S+e has one fewer component, and at the level of traversals the sign product excludes the connector e.
+
+Consequently the deleted contribution is zero unless every unaffected component has even length and the **sum of the lengths of the two joined components is even**. For these two, orientations are tied by the fixed connector; either connected traversal reverses the same number of marked edges. With c components before joining and k' nontrivial components after joining (including a joined pair of isolated labels), its magnitude is (c−1)!·2^(1−n+k'), with sign the product along each path (omit the connector). If e is incompatible with S, deletion makes no change. Nonlinear forest S always has zero coefficient under both counts.
+
+In particular K has a new quadratic term on **disjoint** edges ij and kl only when e links one endpoint of each. In the full cube those two length-one components canceled independently; taking away e removes exactly the two correlated orientations that would connect them. For n=4, the deleted-edge board has nonzero coefficient of magnitude 1/4 on this formerly invisible pair. K remains even under full converse, but no longer has the original even-component support. This is the mechanism behind why 'hidden' and 'missing' comparisons cannot be modeled by the same linear projection.
+
+Roots S70 Fourier supports, S75 hidden induced subboards, S83 one-hole counts. Shannon S283 isolates true cross arcs between disjoint endpoint groups; here one such cross arc changes which quadratic interactions are even visible.
+

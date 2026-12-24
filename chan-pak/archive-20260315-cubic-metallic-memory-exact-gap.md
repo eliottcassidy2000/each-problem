@@ -1,0 +1,7 @@
+# The extra cubic memory has a positive inverse-square gap
+
+Source: [S90p](https://github.com/eliottcassidy2000/math/commit/c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6). Put k=n−2≥0, let m>0 solve m²=km+1 (the metallic root), and let t>0 solve t³=kt²+t+1 (the cubic positive root). Then (t−m)(t+1/m)=1/t, by subtracting the quadratic equation and factoring; hence
+`t−m=1/[t(t+1/m)]>0.`
+Since t>m and m≥1 this gives 0<t−m<1/(m²+1). In particular t−m∼1/k² as k→∞. For the upper comparison to the shifted metallic shadow f(n), use that f solves f²=kf+(k+2), and test x²−kx−1−1/x at f: it gives k+1−1/f>0 because f≥sqrt2. That expression is strictly increasing for x≥m, so t<f. These bounds are on the actual two specified recurrences, not on the one-return adjacency spectrum.
+
+The absolute memory gap decreases strictly with k≥0. Both m and t increase with k (at fixed x>0 the defining equations after dividing by x or x² decrease when k increases). Though 1/m decreases, the denominator t(t+1/m) still increases: express it as t²+t/m, where t/m=1+1/[m t(t+1/m)]. Alternatively differentiate the identity at fixed gap δ>0: the denominator (m+δ)(m+δ+1/m)=(m+δ)²+1+δ/m strictly increases with m≥1, since its derivative is 2(m+δ)−δ/m²>0. The equation δ times that denominator =1 is increasing in δ, so δ decreases with m. Therefore the largest gap in the range n≥3 is attained at the ordinary Tribonacci rung n=3; if n=2 is allowed, the first rung is larger. The printed continued fraction of f(n) must use the initial quotient n−1: f(n)=n−1+1/u_n where u_n=[n;n,n,...], for n≥1.

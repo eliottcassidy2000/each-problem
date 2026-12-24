@@ -1,0 +1,18 @@
+# Exact finite-prefix giant and isolated dyads in the sum-product transport graph
+
+Source [S259 transport](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session259_arithmetic_graph_growth_20261111/transport/RESEARCH.md), which proves infinite weak connectivity and a connected old-node core but leaves the finite prefix component census open. Here settle it for N>=320.
+
+Let T_N have vertices 5,...,N and undirected edges a+b -- ab for 2<=a<b, ab<=N. Call s a source if it is a prime or prime square (no incoming transport edge). Then precisely the following components occur outside the component of 5:
+* singleton s for each source s>N/2+2;
+* dyad {s,2s-4} for each source N/3+3<s<=N/2+2 such that s-2 is prime.
+All other vertices belong to the core. Thus its size is N-4 minus the singleton count minus twice the dyad count. The dyad count is exactly a twin-prime window plus the contribution of prime squares s with s-2 prime. This is a genuine geometric occurrence of the twin-prime condition, not a proof of infinitely many twins.
+
+Proof. The source transport theorem connects every n<=N/4+3 (in fact floor((N-4)/4)+4). Every even n<=N/2+2 connects by the reversed a=2 edge to (n+4)/2<=N/4+3. Every odd n<=N/3+3 is also connected: small n<=15 are already core; otherwise write n=2t+3 with t>6 and use parents (3,2t), then (6,t) to go n->6t<-t+6. The latter label is (n+9)/2<=N/6+6<=N/4+3 and both pairs are strict. This uses precisely the physical 3-versus-6 seam, not Collatz convergence.
+
+Any composite n admitting strict factorization a b with 5<=a<b is connected to a+b<=N/5+5<=N/4+3 by decreasing a+n/a up to sqrt(n). If n is outside the old core, n>83 for N>=320. If its largest prime factor p<=3 then it has a divisor from {6,8,9} strictly below sqrt(n): pure powers are covered by 8 or 9, mixed powers by 6 (and n>83 ensures strictness). If p<sqrt(n) and p>=5 it is itself a good factor; if p=sqrt(n) then n=p²; if p>sqrt(n), the complementary factor either is >=5 (good) or is 1,2,3,4. Thus the only potentially unconnected non-sources have forms 2p,3p,4p. The 3p and 4p cases connect respectively via p+3<=N/3+3 and p+4<=N/3+3. The 2p case connects to s=p+2. If s<=N/3+3 it is core. If s is not a source, it is odd and admits a strict proper factorization, with sum at most s/3+3<=N/6+11/3, hence core. Therefore only 2p whose s=p+2 is a source in the stated late interval remains exceptional.
+
+Finally every source above N/2+2 is isolated; in the intermediate interval only a=2 is available (a=3 would exceed N and products increase with a). The sole neighbor 2(s-2) is a terminal vertex, with no outgoing edge since it exceeds 2N/3+2. It has exactly one incoming edge iff s-2 is prime; if composite, it falls in the already-core cases above (or has a strict factor >=5). This proves exactly the dyads claimed. Smaller sources are core by the initial paragraph.
+
+The exceptional count is O(pi(N)+sqrt(N)), so the core has density one by the classical fact primes have density zero. The exact dyad count uses actual primes, not an independence model. Verified literal union-find through every N=320,...,1500, 1,069,986 vertex/component comparisons; sieve identifies sources and independently predicts all outside vertices.
+
+Cross-index: S259's shifted square-defect lane u->au-(a-2)², its strict diagonal prime-square atoms, its two-seed conductor endpoint ab, and the archive twin-prime sandwich {2,4,8}. The 3-to-6 transport rerouting reflects the paired parent incidence, unlike just taking two modular Collatz rails. It closes the finite prefix topology question, not directed descent or twin primes.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2410,
-  "next_id": "codex:2026-06-26:S224",
+  "next_index": 2411,
+  "next_id": "codex:2026-06-26:S225",
   "completed": [
     {
       "index": 2283,
@@ -1677,6 +1677,19 @@
         "03d62fc57a22efee652f9a02afc375b2bfd511d9",
         "20e754fe71f3bcbde135ddff6e0904af0eef445e",
         "ad952e7a182fa00a749dd117fb61254953e6d749"
+      ]
+    },
+    {
+      "index": 2410,
+      "id": "codex:2026-06-26:S224",
+      "source": "1b5b1c14c6bbd76b5d4650bc333530a61211ff53",
+      "output": "tournament-metagraph/erdos-named-02410-s224-desargues-integral-hexagon-basis.md",
+      "commit": "ba2e5895c99bf73de4988d9b76e0636b575d6e9f",
+      "proof": "All Boolean rank layers have integral hexagon basis and local tetrahedral relations; exact optimal 17-read one-error Desargues decoder.",
+      "support": [
+        "89448f4754777f27ce58ebaf4cc75c0a2a12ccbf",
+        "ac1f6d5a0924643007f100e8cbafc4b874b3e956",
+        "75d565dd27c780e1aa30297d14fd7b225a574734"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 97,
+  "next_index": 98,
   "completed": [
     {
       "index": 5227,
@@ -1707,6 +1707,12 @@
       "id": "kind-pasteur:2026-03-07:S36",
       "commit": "352e0fe4995c77995b56da60caac22fb6471e59d",
       "path": "tournaments/hardy-prime-power-root-unity-factorial-valuation-fence.md"
+    },
+    {
+      "index": 97,
+      "id": "kind-pasteur:2026-03-07:S37",
+      "commit": "10b4bebd782d81257045917f6864f6253d951116",
+      "path": "tournaments/hardy-mod3-forward-polynomial-one-parameter-law.md"
     }
   ],
   "initial_manifest": {

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 33,
+  "next_index": 34,
   "completed": [
     {
       "index": 5227,
@@ -1323,6 +1323,12 @@
       "id": "opus:2026-03-05:S12",
       "commit": "1a969e1f23a48af4ed10d94859eca92d2743f82a",
       "path": "tournaments/hardy-triple-deck-complete-cycle-register-query-budget.md"
+    },
+    {
+      "index": 33,
+      "id": "opus:2026-03-05:S13",
+      "commit": "87acf58a9e5ee86e184b7ac54c106c1002915be8",
+      "path": "tournaments/hardy-sparse-backward-arcs-gap-exponential-tensor.md"
     }
   ],
   "initial_manifest": {

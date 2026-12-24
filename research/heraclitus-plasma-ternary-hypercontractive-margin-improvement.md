@@ -56,3 +56,6 @@ if(!(13n*(71n*d-59n*n)*100000n<35n*59n*d))throw Error("debit");
 if(!(192001n*100054n<192150n*100000n))throw Error("new norm");
 ```
 All five comparisons passed. They certify the arithmetic from the printed aggregates, not the correctness of the arrays that produced S and delta.
+
+## Scope correction after reading further related work and sparse-values proof
+Plasma itself already states the **stronger** distinct-image / orbit-count exponent 0.9082961851... in [Theorem G(1), sparse_values.tex L790–1055](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p05_non_reaching_orbits/sparse_values.tex#L790-L1055), using a twelfth correlation moment and the Subspace Theorem. Thus the high-cell route is a genuine alternative transfer but not an improvement on the full Plasma orbit-count theorem. The strict ternary certificate perturbation improves its distinct high-cell / finite-survival upper exponent. The stronger G proof uses another moment problem and requires a separate optimization. No independent full audit of G has yet been completed.

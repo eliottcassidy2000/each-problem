@@ -2211,9 +2211,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S63",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s63-eisenstein-third-read.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S64",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s64-supermultiplicativity-and-gap-witnesses.md"
     }
   ],
-  "next": "0d181b43d51f4d5f9031045961a41beca6bf8151",
+  "next": "0e1a7f0a2174ec484af7347569ae56611be677b8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2234,7 +2238,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S64",
+  "next_session_id": "kind-pasteur:2026-03-14:S65",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

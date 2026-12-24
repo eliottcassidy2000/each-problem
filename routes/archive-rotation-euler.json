@@ -2007,9 +2007,13 @@
     {
       "session": "opus:2026-03-09:S57",
       "path": "tournament-tiling/archive-mar09-opus-s57-regular-deletion-inclusion.md"
+    },
+    {
+      "session": "opus:2026-03-09:S58",
+      "path": "tournament-tiling/archive-mar09-opus-s58-ghost-inclusion-separation.md"
     }
   ],
-  "next": "a738ca1d696da2bc8bd27d575454a6bd577b93b9",
+  "next": "5066a1047fd3b11230fbdc6195b231e61a0a1e42",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2030,7 +2034,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S58",
+  "next_session_id": "kind-pasteur:2026-03-10:S50",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

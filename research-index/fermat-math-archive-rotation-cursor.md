@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **226/7425**. Next expanded **6162**, base 1460 moore57_connected_row_exchanges_20261126. Wrap at 7424→0 until 5936.
+Completed **227/7425**. Next expanded **6163**, base 1461 moore57_coupled_latin_matrices_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -252,3 +252,4 @@ Completed **226/7425**. Next expanded **6162**, base 1460 moore57_connected_row_
 | 6159 | 1457 | fourth_simplex_parity_cube_and_matching_response_20261126 | [Ternary carry arity and six-contact gap2](https://github.com/eliottcassidy2000/each-problem/commit/6b2e08ffc2ac6a1a5a0d4aa965f37620a2cbf1d6) |
 | 6160 | 1458 | independent_responses_and_two_holes_20261126 | [Independent interior-spoke unit exclusion](https://github.com/eliottcassidy2000/each-problem/commit/848033df4d32e4a2c5d956d1c1c1b5f31b1eb2de) |
 | 6161 | 1459 | local_hopf_roundable_wilson_20261126 | [Literal majority Wilson rounding](https://github.com/eliottcassidy2000/each-problem/commit/bf62f65dff18d60efbbd14a1c11263b484bdfd1f) |
+| 6162 | 1460 | moore57_connected_row_exchanges_20261126 | [Two-blocker bicycle exchanges](https://github.com/eliottcassidy2000/each-problem/commit/d07399f3440568374653311f1f7aa0e55d81cf1a) |

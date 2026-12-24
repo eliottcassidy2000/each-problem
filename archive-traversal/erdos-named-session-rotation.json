@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2364,
-  "next_id": "codex:2026-06-26:S175",
+  "next_index": 2365,
+  "next_id": "codex:2026-06-26:S179",
   "completed": [
     {
       "index": 2283,
@@ -1079,6 +1079,19 @@
         "7d7ca9065cf7641ccc7aac8fdb6845b5bdb19abf",
         "320be3b8d98bf7a0bfeaa579d17e6b605f57f287",
         "37381bc335454a3aaf16162ba530f0e0b29e0101"
+      ]
+    },
+    {
+      "index": 2364,
+      "id": "codex:2026-06-26:S175",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:04-computation/lrc14_creative_angle_atlas_codex_s175.py",
+      "output": "lonely-runner/erdos-named-02364-s175-farey-cech-winding-cover-rank.md",
+      "commit": "14b839bbefdacdd6347b44597cb06d9f28a73323",
+      "proof": "All-order exact Farey mandatory-center min arc cover and even gap repair decomposition; independent denominator caps; AP/GW uniquely attain 58 among 13 speeds, next shell 60 sharp among 14.",
+      "support": [
+        "fba8130a3e645bc85d8d1870832fc8e9b6e59861",
+        "4835a234b5d5dd030806cb2a95fcdf52465f4ea2",
+        "7e719c58eaa0d242acc7c18ecaca0a1fb5aff398"
       ]
     }
   ],

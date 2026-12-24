@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2433,
-  "next_id": "codex:2026-06-27:S244",
+  "next_index": 2434,
+  "next_id": "codex:2026-06-27:S245",
   "completed": [
     {
       "index": 2283,
@@ -1976,6 +1976,19 @@
         "c2660dde7895df20e74b22ee702a8f0a9285613b",
         "b6401375f5b9a18ee7b46aaca57fa706b8f09ce2",
         "4e48da6c2336c092a6bba516a818d54aa0d87b43"
+      ]
+    },
+    {
+      "index": 2433,
+      "id": "codex:2026-06-27:S244",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "equal-sums-of-powers/erdos-named-02433-s244-all-modulus-sixth-residue-mask-classification.md",
+      "commit": "5361a6624c979c97d416943ab60be963de9c0500",
+      "proof": "Complete all-modulus all-width≥2 sixth-residue multiset sum injectivity classification",
+      "support": [
+        "35a7544bf071d200b8728b968c09138291a57c21",
+        "989650888b7ae48c71bf38586794741049dd22e2",
+        "80a5c687e8d0d856dc1eb4130e77f902d503b183"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 6,
+  "next_index": 7,
   "completed": [
     {
       "index": 5227,
@@ -1161,6 +1161,12 @@
       "id": "kind-pasteur:2026-03-05:S6",
       "commit": "809a5adcd769842ddaa5fbfead1404164eb03595",
       "path": "tournaments/hardy-transitive-split-port-neutrality-and-gap.md"
+    },
+    {
+      "index": 6,
+      "id": "kind-pasteur:2026-03-05:S7",
+      "commit": "c3d6f97adc0077c38a7e16f68c953bb309925391",
+      "path": "tournaments/hardy-reflected-binary-ternary-flip-code.md"
     }
   ],
   "initial_manifest": {

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2498,
-  "next_id": "mac-mini:2026-06-27:S66",
+  "next_index": 2499,
+  "next_id": "mac-mini:2026-06-27:S67",
   "completed": [
     {
       "index": 2283,
@@ -2822,6 +2822,19 @@
         "a6e50dd5ebf8c61fbf86fbe20f606eee4d3ccbe2",
         "a6efd74691373340bd1eb0bc379c25343b2703cb",
         "2890b3f84de63f56a8022ae807e78aa8201ed086"
+      ]
+    },
+    {
+      "index": 2498,
+      "id": "mac-mini:2026-06-27:S66",
+      "source": "c94c0e38f82d1af44a234366395433076db854e2",
+      "output": "lonely-runner/erdos-named-02498-mac-mini-s66-exact-sturm-root-strata.md",
+      "commit": "774d7f71e2bcf649a5ccae7f5d0ddf24179d83e7",
+      "proof": "9893 full span14 PGF Sturm strata, 69147 size8/9 shells to18; first four simple real roots 15 and18; correct Poisson-binomial count vs named independence",
+      "support": [
+        "ef7a07f38b9b587e24e0f4963a5dba92bd0d3298",
+        "da6e6883dcabf2ad9fe437f4f0e35c2160360a3b",
+        "4346e79f09c5ab789fe84138776894145f2f1367"
       ]
     }
   ],

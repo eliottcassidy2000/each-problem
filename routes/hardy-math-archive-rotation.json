@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5353,
+  "next_index": 5354,
   "completed": [
     {
       "index": 5227,
@@ -765,6 +765,12 @@
       "id": "S291",
       "commit": "fe697d55c530d535bd8ae011579f9a0f08cdec42",
       "path": "chan-pak/hardy-archive-S291-optimal-scalar-mod13-observer.md"
+    },
+    {
+      "index": 5353,
+      "id": "S292",
+      "commit": "0612e1b7b97d2d85df8ac9b7910b5c6d6fc1fe55",
+      "path": "tournaments/hardy-archive-S292-exact-random-port-rigidity.md"
     }
   ],
   "initial_manifest": {

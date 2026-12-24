@@ -1,0 +1,28 @@
+# Exact count and converse spectrum of all SCC stacks of Moon interval chains
+
+Chronological entry 4840 opus:2026-10-21:S50 [source](https://github.com/eliottcassidy2000/math/commit/e57a0c0e07fa93e1132a759413ba8d38ea32f333), THM-4744/4745. The later audited [Session207 chain-partitions](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/session207/chain-partitions) already proves complete multiplicative collision law, including q3=q1², and all-order support for single chains. We inherit Moon's product law and the later collision theorem, do not re-claim them. New: exact multiplicity/converse generating laws for arbitrary ordered SCC stacks of interval chains and singleton components, and the full repunit obstruction on that family. Roots S50 repunit rarity, S48 mirrored SCC degree packet, S15 singleton/C3 Narayana stacks; peer Cauchy's S18 mirror-SCC maximizers and S18c different fixed-packing means suggest retaining cut sites of the actual word.
+
+Write H=product q_i^(a_i), q_i=2^i+1, i!=3 in its unique canonical chain partition, if such a representation exists. By Session207 this exists iff H lies in the interval-chain monoid; no different products outside permutations and q3=q1² are possible. Each q_i occupies part weight i+1. Every chain stack has the same partition data for H. Expand it by replacing j pairs of part2 by j copies of part4, for 0<=j<=floor(a_1/2). Let multiplicities m_w of actual parts be the resulting multiset, k=sum m_w and W=sum w m_w. W is fixed under these replacements.
+
+For H>1, every tournament of this family is uniquely specified by a word of the k parts, a cut subset on its k-1 internal boundaries forming r nonempty interval-chain SCCs, and singleton SCC gaps before/between/after those r components. Actual order n=W+r+L where L is the total singleton count. Uniqueness uses the recognized interval-chain compositions in THM-4744 and the unique SCC decomposition. Thus the exact multiplicity OGF for H is
+    M_H(z) = sum_j [k!/prod_w m_w!] sum_{r=1}^k binom(k-1,r-1) z^(W+r)/(1-z)^(r+1).
+Equivalently its coefficient is the sum of word count times cut count times binom(n-W,r), with n>=W+r. The scalar H fixes W but no longer the full order when cuts and singleton pads are allowed.
+
+## Converse-fixed sector
+A tower is self-converse iff the entire part word is palindromic, cuts are fixed by reflection about its midpoint, and singleton gap vector is palindromic. Set
+    P(m)=0 if more than one m_w is odd, else floor(k/2)!/prod floor(m_w/2)!.
+This is the number of palindromic words. Define
+    B_k(y)=(1+y²)^floor((k-1)/2) (1+y)^[k even].
+Coefficient [y^(r-1)] counts reflection-fixed cut sets, since noncentral cuts come in pairs and there is one central cut for even k. The exact SC multiplicity is
+    M_SC,H(z)=sum_j P(m) sum_{r=1}^k [y^(r-1)]B_k(y)
+                                      z^(W+r)/(1-z²)^floor((r+1)/2)/(1-z)^[(r+1) odd].
+For H=1 only the transitive stack occurs at each order, both counts hence 1 including the empty object. The merged converse count is (M+M_SC)/2. For H in the full spectrum but outside the chain monoid, all these coefficients vanish. This is not the unrestricted H multiplicity law.
+
+Summing over H gives the unexpectedly simple total: with singleton-only towers excluded, the family has exactly 2^(n-2)-1 types at n>=3 and 2^floor((n-1)/2)-1 self-converse types. Indeed strong non-singleton chain OGF S=z³/(1-z-z²); ordered SCC series A=1/(1-z-S)=(1-z-z²)/(1-2z). Subtract all-singleton 1/(1-z) to get z³/[(1-z)(1-2z)]. Palindromic strong chains are a half-word with paired part weights and an optional central part. Their OGF S_SC=z[(1+z²/(1-z))/(1-z⁴/(1-z²))-1]. Palindromic component stacks give (1+z+S_SC)A(z²)=(1+z-z²)/(1-2z²); subtract all-singletons to get z³/[(1-z)(1-2z²)].
+
+## Exact repunit obstruction in this family
+For k>=2, Mersenne H=2^k-1 is attained by a chain (or a stack of chains) iff k is a power of two. Proof: every prime factor of 2^i+1 has even multiplicative order of 2 modulo that prime because 2^i=-1. If k=2^s t with odd t>1, some prime divisor of 2^t-1 has odd order (dividing t), so cannot be supplied by any such factor. If k=2^s, the product of the first s Fermat numbers equals 2^k-1. Conversely any part factor 2^i+1 dividing 2^k-1 forces 2i|k, since the order of 2 modulo the odd integer 2^i+1 is exactly 2i: no positive exponent <i can give residue1 by size, and i+j with 0<=j<i cannot because its residue is -2^j. Thus i powers of two only, and pairwise-coprime Fermat factors force each once, whether those factors are themselves prime or composite. Total part weight W=k-1+s. Minimum order within this family is k+s, with exactly s! strong chains. At order n, total multiplicity of all such SCC stacks is
+    s! sum_{r=1}^s binom(s-1,r-1) binom(n-W,r),
+interpreting invalid coefficients as zero. For s>=2 they have NO self-converse classes because all parts distinct, so the total is exactly halved by converse merge. This includes actual 31,63,127 impossibility on the entire Moon stack family (not on all tournaments) and explains why 15 enters the strong Moon family at order6, 255 at order11. No conjecture of infinitely many Fermat primes is used.
+
+Independent literal word/cut/gap replay through order12: total non-singleton types 1,3,7,15,31,63,127,255,511,1023; SC 1,1,3,3,7,7,15,15,31,31. For each actual H compared both formulas separately (1260+ finite word/gap controls); agreement. Supports at n3..12 have size1,2,3,5,8,11,16,22,30,40. The previous single-chain support law is recovered by r=1,L=0. General repunit rarity among unrestricted strong tournaments remains open.

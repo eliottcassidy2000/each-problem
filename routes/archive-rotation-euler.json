@@ -1771,9 +1771,13 @@
     {
       "session": "opus:2026-03-07:S41",
       "path": "chan-pak/archive-mar07-opus-s41-exact-cycle-rich-minimum.md"
+    },
+    {
+      "session": "opus:2026-03-07:S42",
+      "path": "chan-pak/archive-mar07-opus-s42-deletion-or-triangle-factor.md"
     }
   ],
-  "next": "bf3f4dfc645d0aa54962cfed21b3d39f43ac08e9",
+  "next": "d903060d0a347fdce387e55de55635e57df26550",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1794,7 +1798,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S42",
+  "next_session_id": "opus:2026-03-07:S43",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

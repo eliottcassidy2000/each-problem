@@ -1,0 +1,23 @@
+# Math transfer 425–427: exact named-orientation basins under mediator dynamics
+
+Archive sources: [S113, direct path enumeration versus a transfer formula](https://github.com/eliottcassidy2000/math/commit/a5ba62398ce7b4c1adf524f39a6466cf1159fdc1), [S114, universal weights cannot detect the proposed carrier](https://github.com/eliottcassidy2000/math/commit/5e91f5afadc19fa7654c5ac0fe219328d2e924a2), and [S115, a local operator versus its count read](https://github.com/eliottcassidy2000/math/commit/53c8a03a4bcf87ba680d6a34e4f4e1fbea2d6848). Here these motivate a direct orientation check, an exact invisibility claim rather than a fitted bias, and keeping the terminal phase separate from the count.
+
+The [ordered basin recursion](https://github.com/eliottcassidy2000/each-problem/commit/6d9551f6d47ab54ba04a6cdf0273720a54d065fb) can be sharpened to an exact **product disintegration**. Fix a labeled ordered terminal partition P=(B_1,...,B_r) with odd block sizes, and fix any initial orientations of all cross-block edges (the cross skeleton). Then either no initial input with that skeleton reaches P, or **every choice of labeled regular tournament in every B_i reaches P at the same time and with the same whole score history**. In the latter case, each prescribed tuple of terminal regular orientations at first entry has exactly one input with that skeleton.
+
+## Proof
+
+The [update](https://github.com/eliottcassidy2000/each-problem/commit/320d2f83f84fc511bbbb5eead54283c8021efc4a) sorts unequal scores and reverses equal-score arcs. Score classes refine in order and never merge. Hence in an input reaching P, members of each B_i are tied at every step until stabilization. Their internal orientation is reversed at every step, and since it is regular at stabilization, it was regular initially as well.
+
+Replace some or all of these initial regular orientations by other labeled regular orientations on their own vertex sets. Their internal outdegree contributions remain exactly (b_i−1)/2, even after reversal. At time zero the full named scores therefore agree. Inductively every corresponding cross edge receives the same update, every pair within a B_i is still tied and reverses, and the score/refinement history is unchanged. In particular if first entry occurs at time t, then the desired terminal orientation is the original interior tuple if t is even and its simultaneous converse if t is odd. The transformation is bijective even after conditioning on the entire initial cross skeleton and any part of the score history. It is not just an averaging over isomorphic blocks.
+
+## Counting and matched clocks
+
+For a fixed named partition divide its profile basin count by ∏_i R_(b_i), where R_m counts labeled regular tournaments. This gives the exact count for any specified first-entry orientation. Equivalently use the peer recursion with the one-block base R_m replaced by 1 (keeping the same required score). If counting entry by time t, initialize at time zero with only one-block subproblems; at a nontrivial first split replace each child's count by its entry-by-(t−1) version. Already stable one-block children need zero further splits. The parent enters at one plus the maximum child time since ordinal score differences separate the groups permanently. Differences of cumulative counts give the exact-time distribution. For a fixed labeled two-cycle basin, add the two phase counts; a non-singleton labeled block cannot coincide with its own converse. Conditioning on a final ordered partition, scores, and the clock thus leaves independent uniform labeled regular orientations in its blocks under uniform initial orientation. In particular there is no Hamilton weighting of this carrier, unlike a staircase-tiling sample.
+
+Direct cross-skeleton replay on seven named vertices, with consecutive blocks and a fixed cyclic orientation inside each nonsingleton block, gives the following counts per requested first-entry orientation:
+* (3,1,3): 35 at t=1.
+* (1,3,3): 7 at t=1.
+* (1,1,3,1,1): 66 at t=1, 96 at t=2.
+* (1,5,1): 22 at t=1.
+
+Replay by enumerating all orientations of inter-block edges with the indicated internal choices fixed. At each iteration record the ordered subdivision of each current score block by descending fresh outdegree, and stop at the first time there is no further split. The histograms count only cross skeletons ending at the named partition; the theorem makes them valid for any terminal regular orientations, not merely the cyclic starting templates. For example 35·R_3²·7!/(3!1!3!)=19600, matching the ordered profile check. This resolves the named-orientation count, not an efficient asymptotic count of cross skeletons or an arbitrary dynamics theorem.

@@ -43,6 +43,8 @@ Now reverse k_+ outgoing and k_- incoming arcs of the same center, with |k_+−k
 
 restricted to |k_+−k_-|>=2. There is no additional unmarked-shore factor. For d>=2, full rigidity occurs iff every one of the 2d subtree colorings is rigid. Their possible shore sizes are E_d+r_+,E_d+r_-, each with C(d,r) choices. So the number of fully rigid asymmetric mixed-star classes with specified sizes is C(d,r_+)C(d,r_-) if |r_+−r_-|>=2, otherwise outside this theorem's region. The **minimum number of reversals in this asymmetric mixed-star family** making R_d fully rigid is 2E_d+2, attained by (r_+,r_-)=(2,0) or (0,2). At d=2 this gives four reversals of an order-nine tournament; at d=3 twelve. We do not assert global minimality among arbitrary defects or resolve balanced/magnitude-one stars.
 
+Literal depth-two rigid mixed witness (least-significant trit first): center 0, reverse arcs incident to {1,2,5,6}. The outgoing row masks become [252,309,104,210,420,328,146,294,77], score vector [6,5,3,4,4,3,3,4,4]. All 40,320 permutations fixing the unique degree-six center were checked; only identity preserves the graph. The other outdegree peak 5 belongs to the one reversed outgoing neighbor, while the three degree-three vertices were incoming reversals.
+
 ## Exact controls and generating polynomial replay
 
 ```js

@@ -1,0 +1,25 @@
+# Fixed-budget balanced suffix exchanges are sparse in a canonical exact extremizer
+
+This extends the [one-point suffix result](https://github.com/eliottcassidy2000/each-problem/commit/52e0afacdb3307161f7863a5ed1a14ad00366719) to every fixed size k, including decomposable exchanges. Choose A⊂[0,N) among exact maximum 3-AP-free sets to maximize sum(A). Let S be the final L sites and count pairs (D,Y) with D⊂A, Y⊂S−A, |D|=|Y|=k and A−D+Y 3-AP-free. Uniformly in N≥L→∞, their number is
+
+    o_k(r_3(L)^(2k)).
+
+By reflection the same applies at the other endpoint for a minimum-sum maximum. This is an upper bound on local balanced exchange counts, not a lower-tail release estimate or a result on either signed power mean in [the dossier](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5).
+
+## Localization
+
+Maximal sum gives sum(D)≥sum(Y)≥k(N−L). If any deleted point were below N−kL, the other k−1 points are each <N, so this inequality would fail. Thus D is contained in the final kL sites. Every hole y in Y had an original blocker pair in A by cardinality maximality, and every such pair meets D, since the exchange is legal. For any chosen owner x in D, a companion completing an AP with x and y lies in the final 2kL sites when it is in [0,N): the three possible completions are 2x−y, 2y−x and (x+y)/2. Take B as A intersect that last interval, clipped at zero, m=|B| and E=E(B). A fixed D can release at most 3k m individually valid candidate holes in S; each has a named owner x∈D and companion in B. Also m≤r_3(2kL)≤2k r_3(L).
+
+## Split the count by one-owner versus two-owner witnesses
+
+Call an inserted hole singly supported for this exchange if deleting some x in D already makes just that hole legal. Let S_1 count all such possible named (x,y) single swaps into S with x in the final kL sites. In fact x>y by maximal sum, so x is in S. For each fixed x all singly released holes conflict in pairs, by maximal cardinality. Their blocker companions and pair conflict witnesses are in B (already the last 2L sites suffice for this part). The [mixed-energy conflict bound](https://github.com/eliottcassidy2000/each-problem/commit/27f81c72f924b72f702e30d6dceedb4d58a29cce) applied to B and summed over x gives S_1 ≤ O(m+sqrt(mE)), by Cauchy–Schwarz on the release counts. Thus the exchanges with at least one singly supported hole number at most
+    O_k((m+sqrt(mE)) m^(2k−2)):
+first choose its named swap, then at most m^(k−1) choices for the remaining deletions and (3km)^(k−1) for the remaining holes. Overcounting is harmless. This also treats all k=1 exchanges.
+
+Otherwise fix the least inserted hole y. Choose an original blocker pair and an owner x in its intersection with D. Since deleting x alone does not release y, there is an original blocker pair avoiding x. Choose an owner z in its intersection with D, so z≠x. The first and second companions b,c belong to B. Depending on where y sits in the two progressions,
+    y=alpha x+(1−alpha)b=beta z+(1−beta)c,
+with alpha,beta in {−1,1/2,2}. For each of the nine types, eliminating y gives a four-variable linear relation with all four coefficients nonzero. Its count on B⁴ is at most E(B), by Fourier orthogonality and four-factor Hölder: clear denominators, then each nonzero integer rescaling of the circle variable preserves the L⁴ norm. For each chosen quadruple and type, y is determined. Allowing repeated old point labels only overcounts. Therefore there are ≤9E choices of the two owners and the fixed hole; completing the remaining exchange costs at most m^(k−2)(3km)^(k−1). This case contributes O_k(E m^(2k−3)) for k≥2.
+
+Combining gives O_k((m+sqrt(mE)) m^(2k−2)+E m^(2k−3)). The uniform AP-free [energy dilution lemma](https://github.com/eliottcassidy2000/each-problem/commit/2ccf83d2861492584f93acf4d5405aea5edf018d) says E=o(m³) as m→∞ independently of diameter. Uniformity in N follows by splitting local m below and above any growing threshold o(r_3(L)); below it the bare O_k(m^(2k)) bound already suffices. One need not assume the suffix itself is near-maximal. This argument does not hold unchanged for k growing, for a noncanonical endpoint choice, or for unbalanced moves.
+
+Three archive lenses: [two-sided seam budgets](https://github.com/eliottcassidy2000/math/commit/235ae273aadcd7837f231128cff5c9d708a389f0) motivate proving the localization of deleted as well as inserted sites; [Schur exchange counterexamples](https://github.com/eliottcassidy2000/math/commit/ab7e4f1d4c97c024b0d96dcb9a42aa1964815ec5) caution against assuming all balanced swaps decompose into singleton repairs; [alternating moment cancellation](https://github.com/eliottcassidy2000/math/commit/c1f706f8739e36dec0b8cd549559683f541e0810) is a contrast, since here the four coefficients after elimination must stay nonzero and Hölder charges them without cancellation. The peer's [physical owner ladder](https://github.com/eliottcassidy2000/each-problem/commit/cb2bcc740d66ebbc076f93980675bdffee8da8ca) gives a named witness restriction; two-owner localization above extends the exchange budget beyond the one-deletion graph.

@@ -1699,9 +1699,13 @@
     {
       "session": "opus:2026-03-07:S32",
       "path": "tournament-tiling/archive-mar07-opus-s32-derivatives-and-factorial-budget.md"
+    },
+    {
+      "session": "opus:2026-03-07:S33",
+      "path": "tournament-tiling/archive-mar07-opus-s33-two-mark-integral-decoder.md"
     }
   ],
-  "next": "395f246e397971b0c310dfa75b069ce6da447ef7",
+  "next": "5df495d7c5d62b73d1af8147ab46c5303800c403",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1722,7 +1726,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S33",
+  "next_session_id": "opus:2026-03-07:S34",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

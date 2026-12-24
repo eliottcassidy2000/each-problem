@@ -3447,9 +3447,13 @@
     {
       "session": "opus:2026-03-16:S90bq",
       "path": "linear-recurrences/euler-s90bq-norm-signed-doubling.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90br",
+      "path": "linear-recurrences/euler-s90br-lucas-doubling-coprime-layers.md"
     }
   ],
-  "next": "83059af07a85c68df8e53623a20a662485ecd695",
+  "next": "9c882d146ff6d60cee907a75e44a64ee5a9289cb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3470,7 +3474,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90br",
+  "next_session_id": "opus:2026-03-16:S90bs",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

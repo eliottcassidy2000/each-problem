@@ -866,11 +866,15 @@
     {
       "id": "S328",
       "commit": "3f02c29726599abf7a9ede3b81e6b89fecc61c24"
+    },
+    {
+      "id": "S329",
+      "commit": "e8f0bab061733c542bf9fe09bf738a173ed87993"
     }
   ],
-  "next_id": "S329",
-  "next_index": 5387,
-  "coverage_note": "209/5413 consecutive unique historical sessions verified; S328 complementary ready phase repair preserves original leading log3 clock constant and 99-unit status. Next S329.",
+  "next_id": "S330",
+  "next_index": 5388,
+  "coverage_note": "210/5413 consecutive unique historical sessions verified; S329 nonflat color-shift interface, weighted degeneracy filter and exact twisted-cycle counts. Next S330.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -893,5 +897,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session329_activation_and_regeneration_20261114"
+  "next_source": "05-knowledge/results/session330_hidden_composition_20261114"
 }

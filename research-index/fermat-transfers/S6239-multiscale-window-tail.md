@@ -1,0 +1,18 @@
+# S6239 — multiscale window tail and fifth-moment crossover
+
+Source [critical shell density](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_critical_shell_density_20261128/README.md) controls a single choice D of complementary dyadic suffix, yielding mean distance O(X^{11/36}) by balancing its good and bad populations. Retaining all scales improves every moment. Let g(N) be its least distance to the endpoint L+3 of a strong literal +2 sibling pair with L>N. For uniform integer N∈[X,2X), the following tail holds with absolute constants:
+Pr(g(N)>u) ≤ min(1,C X^{3/2}/u^5),     u>0,
+and g(N)≤C₀ X^{1/3} for X sufficiently large.
+Consequently
+E g^r = O_r(X^{3r/10}) for 0<r<5;
+E g^5 = O(X^{3/2} log X);
+E g^r = O_r(X^{r/3−1/6}) for r>5.
+In particular the mean improves to O(X^{3/10}); for r=2 the RMS is also O(X^{3/10}). These are upper bounds; there is no claimed lower matching tail or infinite orbit.
+
+Proof. In the source scan the usable window is C₁ X^{1/4}√D except on a union of B=O(X^{3/4}D^{-3/2}) upward boundary intervals of total length V=O(X^{5/4}D^{-5/2}). All constants in these statements are uniform for X^{1/10}≲D≲X^{1/6}. Indeed the bracketing proof only requires (√X/D+D+W)/(√X D)→0 with W=K X^{1/4}√D, uniformly on this range; the regular jump and boundary counts are literal inequalities. The endpoint θ=1/10 is harmless here because we are NOT claiming density-one at that scale. B≤O(V) as D/√X≤1. An interval of real length v contains ≤v+1 integers, so the exceptional fraction is O(X^{1/4}D^{-5/2}).
+
+For u between C₂ X^{3/10} and C₀ X^{1/3}, choose D a power of two comparable to (u/(C₁' X^{1/4}))², rounding down and using a sufficiently large fixed C₁' so the good window ≤u. If near the top of the range D would exceed X^{1/6}, clamp to a fixed small multiple of X^{1/6}; comparability remains valid throughout the bounded interval of scale factors. With C₂ large, D≥constant X^{1/10}. Then X^{1/4}D^{-5/2}=O(X^{3/2}/u^5). Smaller u are covered by trivial probability one with C sufficiently large; larger u by the uniform cube-root bound. Integrating the tail formula E g^r=r∫u^{r−1}Pr(g>u)du, split at X^{3/10}. The integral above is X^{3/2}∫_{X^{3/10}}^{C₀X^{1/3}}u^{r−6}du, giving the three cases exactly. Unlike the earlier single-scale argument this charges each quantile at its own scale; high moments cross over at five rather than using one D for all g.
+
+A further direct consequence: for every fixed ε>0, all but O(X^{1−5ε}) integers in the dyadic band have g≤X^{3/10+ε} whenever ε<1/30 (beyond that the uniform bound suffices). This is an integer-target tail, not a parent-shell correlation theorem and does not prove nested 3/2 chains. The pointwise exact spectrum remains unresolved.
+
+Archive lenses: [complementary suffix window](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_complementary_suffix_window_20261128/README.md), [Collatz carry clock](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_collatz_carry_clock_20261128/README.md), [literal shell decoder](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_literal_square_shells_20261128/README.md). Compare [Euclid's adaptive Farey capacity](https://github.com/eliottcassidy2000/each-problem/commit/ea377ea2064e92d7f7f7aab214bf5227acb5eb0d): optimizing the resolution per requested measure gives a different budget from freezing one grid. No universal lonesome runner proof.

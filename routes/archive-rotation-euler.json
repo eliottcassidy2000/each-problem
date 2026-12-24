@@ -2739,9 +2739,13 @@
     {
       "session": "opus:2026-03-14:S89b",
       "path": "chan-pak/archive-20260314-hamilton-mod-six-packing-residual.md"
+    },
+    {
+      "session": "opus:2026-03-14:S89c",
+      "path": "chan-pak/archive-20260314-compatibility-poisson-power.md"
     }
   ],
-  "next": "8f12b47148fbf77c84e5a74516c16a345123538b",
+  "next": "bce4958729042035671bf23dfce0477f3591f2a3",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2762,7 +2766,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S89c",
+  "next_session_id": "kind-pasteur:2026-03-15:S112",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

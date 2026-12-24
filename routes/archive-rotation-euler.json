@@ -2203,9 +2203,13 @@
     {
       "session": "opus:2026-03-13:S71b",
       "path": "tournament-tiling/archive-mar13-opus-s71b-regular-seven-true-degree-three.md"
+    },
+    {
+      "session": "opus:2026-03-13:S71c",
+      "path": "tournament-tiling/archive-mar13-opus-s71c-physical-two-evaluation-collision.md"
     }
   ],
-  "next": "25155afa4b2099c7e80367009c7b0e8de3f83a95",
+  "next": "5a56516faeecab854bd09a72119b279c77ba1a10",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2226,7 +2230,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-13:S71c",
+  "next_session_id": "kind-pasteur:2026-03-14:S63",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

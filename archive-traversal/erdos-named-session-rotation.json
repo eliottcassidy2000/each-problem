@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2506,
-  "next_id": "mac-mini:2026-06-27:S73b",
+  "next_index": 2507,
+  "next_id": "mac-mini:2026-06-27:S73c",
   "completed": [
     {
       "index": 2283,
@@ -2927,6 +2927,19 @@
         "1869b303fb66b66c0a081d76cc315d2f7bfc39b3",
         "1152ac1cd93010eb98d2525c1b5d4d916a8ee497",
         "72f154ea7be20a7d0311e888a2b6d0c765c7f2f3"
+      ]
+    },
+    {
+      "index": 2506,
+      "id": "mac-mini:2026-06-27:S73b",
+      "source": "9860b9a847151107865ce2f40952ba67f21f02ca",
+      "output": "lonely-runner/erdos-named-02506-mac-mini-s73b-independent-digit-root-ladder.md",
+      "commit": "37ff7c5e9bbbdbf91216f17b5e754ff1fb0b5c6d",
+      "proof": "Independent actual base-7 occupancy Gd strict interlacing after six, six separated exponential root scales, spread ~36(12/7)^d yet q0→1; 1057 recurrence and 725 ratio controls",
+      "support": [
+        "1e9129d40a3a699e72478b43a19a8bfa7e0ba0b8",
+        "948cb935cec69babe17cf1fad6f4f29f2920802e",
+        "2e61b589506bbee0a9bc3309243ef57458fddd40"
       ]
     }
   ],

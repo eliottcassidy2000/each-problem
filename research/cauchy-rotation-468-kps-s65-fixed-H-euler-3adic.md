@@ -9,7 +9,7 @@ For each r≥1 and k≥3^(r−1)−1, among tournaments of exactly 8k vertices a
 Use bit rows with bit i indicating an outgoing arc to vertex i (zero-based).
 A: rows [50,8,3,5,14,30]. Its odd directed cycles, each rotated to begin at its least vertex, are
 013, 04132, 042, 04213, 043, 05132, 052, 05213, 053, 05413, 05432, 132.
-No two are disjoint: two would have to be triangles with complementary supports, and direct inspection of the seven triangles shows none. Thus I_A=1+12x. Pad by two singleton SCCs to an eight-vertex block; this adds no cycles. H_A=25 and E_A=I_A(-1)=−11. The direct subset/end-point Hamilton path recurrence also gives 25.
+No two are disjoint: two would have to be triangles with complementary supports, and direct inspection of the six triangles shows none. Thus I_A=1+12x. Pad by two singleton SCCs to an eight-vertex block; this adds no cycles. H_A=25 and E_A=I_A(-1)=−11. The direct subset/end-point Hamilton path recurrence also gives 25.
 B: take the ordinal sum of two copies of the four-vertex tournament with bit rows [8,1,3,6]. Its two odd cycles are 031 and 032. Hence I_B=(1+2x)^2, H_B=25 and E_B=1. Both factors now have exactly eight vertices.
 
 Form an ordinal sum of k blocks with j of type A and k−j of type B. All cycles lie in individual blocks and every Hamilton path concatenates their Hamilton paths in order. Hence H=25^k and E=(−11)^j. This is an actual tournament construction, not merely an arithmetic vector.
@@ -20,7 +20,7 @@ The general congruence I(2)≡I(−1) mod 3 forces E≡1 mod 3 here. Since −11
 This is a fixed-H family with SCCs, not a claim for strongly connected or prime tournaments. The exact same two factors also yield distinct ordinary Euler values at every j, so no unbounded precision can be recovered from H and order alone.
 
 ## Replay
-Enumerate directed simple cycles by DFS beginning at their least vertex, accepting an odd length≥3 if the last vertex points back to the first; check disjoint supports. The displayed cycle lists give a complete finite certificate (there are at most 6 vertices in the nontrivial factor). For r=1,...,10 the period prediction can be directly replayed with modular multiplication by −11.
+Enumerate directed simple cycles by DFS beginning at their least vertex, accepting an odd length≥3 if the last vertex points back to the first; check disjoint supports. The displayed cycle lists give a complete finite certificate (there are at most 6 vertices in the nontrivial factor). For r=1,...,10 the period prediction was directly replayed with modular multiplication by −11.
 
 ## Connections
 - [Two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95): one scalar can leave an entire evaluation direction unseen.

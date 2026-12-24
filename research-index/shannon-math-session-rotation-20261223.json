@@ -1367,10 +1367,18 @@
       "output": "chan-pak/shannon-s230-critical-W-prime-valuation-law-and-sieve.md",
       "commit": "d1fc21034a5bd556d28cfced6476227481a35b6b",
       "proof": "W critical family exact 3-adic valuation, joint ordinary prime clocks, O(X/log X) prime-index sieve"
+    },
+    {
+      "index": 5276,
+      "raw_index": 5281,
+      "id": "S231",
+      "output": "chan-pak/shannon-s231-fixed-context-divisor-asymptotic-and-decoration-law.md",
+      "commit": "3d0c19e614a99349bbb0fe01e5666417432f90c5",
+      "proof": "Exact leading X log X representation count; uniform residue and aspect distribution; geometric absorbed-loop decorations"
     }
   ],
-  "next_index": 5276,
-  "next_id": "S231",
+  "next_index": 5277,
+  "next_id": "S232",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1399,6 +1407,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5281,
+  "raw_next_index": 5282,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

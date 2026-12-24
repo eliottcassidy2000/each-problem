@@ -52,3 +52,5 @@ The choices of n were obtained by scanning approximate logarithms only to select
 - [Gauss's even-site insertion](https://github.com/eliottcassidy2000/each-problem/commit/c15d1c180b011af593f1c1403510b5ac1a862fd2) also exposes a uniform weak-composition law before taking moments. It is a different carrier.
 
 No cutoff for all x and no proof of L9960/L9961.
+
+**Concurrent stronger numerical fence.** Nemenyi's [entropy-column collision](https://github.com/eliottcassidy2000/each-problem/commit/59eccb6c4e9ede71e8171098aa6372cfce737c02), published contemporaneously, gives GE3 ≥11,759,873 and GE11 >2^16050. The direct distinct-height variance theorem here is a separate method that needs no sliding-column entropy estimate; the figures 733369 and 2^8137 improve the original Hadamard cutoff but are not the best current bounds.

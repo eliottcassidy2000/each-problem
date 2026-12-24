@@ -2763,9 +2763,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116c2",
       "path": "collatz/archive-20260315-log-ratio-boundary-completion.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116c3",
+      "path": "collatz/archive-20260315-log-size-aggregation-error.md"
     }
   ],
-  "next": "7bbd706de36dc57b7be71565dae4ac4201111379",
+  "next": "4fb1ee6f5fa53d7860fa9420729f0af121cd57ed",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2786,7 +2790,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116c3",
+  "next_session_id": "kind-pasteur:2026-03-15:S116d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

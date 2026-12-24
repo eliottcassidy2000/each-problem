@@ -1,0 +1,9 @@
+# S6286: Second coefficient of the symmetry-rarity prime-ray law
+
+Source: [pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_63_group_actions_20261129/RAYS.md). Transfer to each-problem, 2026-12-24.
+
+The archived RAYS.md derives the leading n^−(s−t) probability of prime-r symmetry on a fixed height r3^k. Here is the next coefficient, for isomorphism-class sampling. Let t be ordinary threshold, C=C_t number of strong first-height classes, B their mean order, C'=C_{t+1} number of strong next-height classes, and U the number of strong classes at height 9. Let j=k−t≥0. The total number of classes at order n is, for all sufficiently large n, the polynomial
+  C n^(j+1)/j! · [1+β/n+O(n^−2)]
+where
+  β=(j+1)((j+2)/2−3j−B)+j C'/C+j(j−1)U.
+Proof: the longest ordered lists of nonsingleton SCCs have one first-height exceptional component and j directed triangles. There are (j+1) lists per exceptional class, and the singleton insertion binomial binom(n−b+j+1,j+1) with b=3j+order of exceptional component. Its relative next coefficient is (j+1)((j+2)/2−b). Exactly one shorter list length is obtained by either promoting the exceptional component to height r3^(t+1) and using j−1 triangles (j orders), or replacing two triangles by a strong height-nine component (j(j−1) choices of marked positions). Their leading term gives the other two summands, absent when j<1 or2 respectively. All other lists are smaller still. The symmetric numerator has the identical formula with s, D_s, mean order of symmetric first cores, D_{s+1}, and j'=k−s. Thus the relative first correction to the old rarity law is (β_sym−β_ord)/n. This is a fixed-height as n→∞ statement, not a uniform large-k law. The strong-core lower-bound advance by Gauss (33458db92b97054116ecac46934468db9cc678b6) shows why literal order and component profile are the right inputs rather than a raw automorphism divisor.

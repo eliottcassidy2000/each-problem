@@ -1,0 +1,15 @@
+# A half-power tail for the first-spill-two root splice
+
+2026-12-24. This is a deduction from the pinned public [Plasma pair lemma, T2](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p07_machinery/two_paths_common_bits.tex#L123-L156) and [Boole's exact post-spill splice](https://github.com/eliottcassidy2000/each-problem/commit/b195de762e8a04f7bf1f0d50a4295a248debb8f6). It concerns finite predicates and natural density on actual integers, not universal coalescence.
+
+Fix k>=1 and the positive odd seeds whose accelerated valuation word starts 1^k,2. Write n+1=2^(k+1)u. This guard is equivalent to u odd and 3^k u=1 mod 4. Put w=(3^k u-1)/4. The original seed after k initial accelerated ones is 8w+1, which reaches 9w+2 in three shortcut steps. The smaller m=(n-1)/2 after k-1 initial accelerated ones is 2*3^(k-1)u-1; its next three shortcut steps reach w. Thus a synchronized literal merge of the pair (9w+2,w) yields a same-future smaller seed for n.
+
+For each H, the guard fixes u=u_0 mod 4, so write u=u_0+4v. Then w=w_0+3^k v, a permutation of residues modulo 2^H. Apply the Plasma pair lemma with unequal adjusted counts d=2 and integer intercept I=2. Its beta is zero and H_parameter=1/5. The failure of the stronger certificate
+```
+(T^H(w),J_H(w)) = (T^H(9w+2),J_H(9w+2)+2)
+```
+has conditional natural density between c/sqrt(H) and C/sqrt(H), with absolute constants uniform in k (the lower bound is about the adjusted-count certificate, not about absence of a literal merge on a particular input). This defined certificate is a finite dyadic predicate. It implies actual coalescence whenever it holds. Therefore for each k, almost every integer in the guard has the smaller same-future seed (n-1)/2; the exceptions to eventual coalescence have density zero, without an assertion they are empty.
+
+For an unconditioned count through X, each fixed-k guard is an arithmetic progression with spacing 2^(k+3). The possible run lengths satisfy k+1<=log_2(X+1). At depth H, on each guard the failure count is at most its number of points times C/sqrt(H), plus at most 2^H for the last partial period. Summing in k gives O(X/sqrt(H)+2^H log(2+X)). For H=floor((log_2 X)/2) this is O(X/sqrt(log X)). In particular, apart from O(X/sqrt(log X)) among n<=X with n=3 mod 4, every such n has a literal smaller coalescent seed (n-1)/2: the first-spill r>=3 cases have the [explicit higher-spill identity](https://github.com/eliottcassidy2000/each-problem/commit/fa3d88b08bb5efffc5938c6f92c4f81cba2c1964) regardless of H. Cases n=1 mod 4 above 1 descend immediately.
+
+At a fixed H, any ternary filter on n can still be multiplied with the dyadic failure fraction by literal CRT, as in Boole's finite census. This includes the [four-extra-odd residue filter](https://github.com/eliottcassidy2000/each-problem/commit/8d32c714958da4912062dc64e96a2220d5971721). A proof that every more exceptional integer tape merges would be a separate result; neither the upper nor lower Haar tail settles that.

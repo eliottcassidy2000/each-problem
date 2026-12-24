@@ -1487,10 +1487,18 @@
       "output": "chan-pak/shannon-s241-private-prime-odd-divisibility-antichain-bank.md",
       "commit": "e3e2789e4ec95730f2b995dcdcacaff505a8b102",
       "proof": "Exact private-prime criterion via Bang-Zsigmondy and odd-divisibility antichain, three replacement tiers give 0.75<=liminf C/k²<=limsup<=0.8232905, factoring-free private-part decoder."
+    },
+    {
+      "index": 5291,
+      "raw_index": 5296,
+      "id": "S242",
+      "output": "chan-pak/shannon-s242-smooth-join-bank-closed-cost-and-sharp-onset.md",
+      "commit": "9f4941183cf6ded8a4fcb06841a1cde240ebd93a",
+      "proof": "Constant-size exact ten-gadget smooth-bank cost and sharp four-branch onset of period3/+11, 81,289 exact comparisons."
     }
   ],
-  "next_index": 5291,
-  "next_id": "S242",
+  "next_index": 5292,
+  "next_id": "S243",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1519,6 +1527,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5296,
+  "raw_next_index": 5297,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

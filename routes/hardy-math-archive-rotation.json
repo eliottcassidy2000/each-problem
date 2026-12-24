@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 88,
+  "next_index": 89,
   "completed": [
     {
       "index": 5227,
@@ -1653,6 +1653,12 @@
       "id": "kind-pasteur:2026-03-07:S27",
       "commit": "951d433120434293f5610e711d9993793d0206c3",
       "path": "tournaments/hardy-imaginary-evaluation-tangent-secant-parity-law.md"
+    },
+    {
+      "index": 88,
+      "id": "kind-pasteur:2026-03-07:S27b",
+      "commit": "d6a1a0997f50042ad6cb54e833b9bd94b7c92c7c",
+      "path": "tournaments/hardy-imaginary-evaluation-mod32-near-spanning-packs.md"
     }
   ],
   "initial_manifest": {

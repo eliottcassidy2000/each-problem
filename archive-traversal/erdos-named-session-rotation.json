@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2428,
-  "next_id": "codex:2026-06-26:S245",
+  "next_index": 2429,
+  "next_id": "codex:2026-06-26:S249",
   "completed": [
     {
       "index": 2283,
@@ -1911,6 +1911,19 @@
         "44823ae03b1732b1f092dd8681f93e9dd0b98d5d",
         "40c12bf6479847d809f2a16a841d78ec7ad903d3",
         "7c962c87ed2cc1aa969cf62b46df923e890747db"
+      ]
+    },
+    {
+      "index": 2428,
+      "id": "codex:2026-06-26:S245",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02428-s245-terminal-halfspace-debt.md",
+      "commit": "215980076bf5cd91981764e5e44bf9ea9139e5b8",
+      "proof": "Exact median terminal halfspace: 3234 failures; 10 genuine extra discharges needed",
+      "support": [
+        "722b1789eed850c85a9b06875c4f2da7bce5f31d",
+        "dcc1664d601d019102ecfcd1723c194463661d6a",
+        "db5173bbf79599d7a194c72e3294414ffc8dfe2a"
       ]
     }
   ],

@@ -580,4 +580,7 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 | 280 | 5309 | S267 | [Quadratic Gaussian covariance sampling barrier](../jacobian-conjecture/nemenyi-s267-quadratic-covariance-sampling-barrier.md) — 0cff0cfa6b7218fc83a7a972e8bbbf871ad69783 |
 | 281 | 5310 | S268 | [Complete parity word decoder](../tournament-metagraph/nemenyi-s268-complete-parity-word-decoder.md) — 415717e2a5be6ac168735e4bb2e94387f0b58335 |
 
-Current next index **5311 = S269**, completed **281/5432**.
+| 282 | 5311 | S269 | [Multiport color-size profile decoder](../hadwiger-nelson/nemenyi-s269-multiport-colour-profile-decoder.md) — 9e2c915d191326d1522e202489382334bc35c3a8 |
+| 283 | 5312 | S270 | [Marked spine Vandermonde Smith budget](../tournament-metagraph/nemenyi-s270-spine-vandermonde-smith.md) — d7ecff9b93bf5294259bfcf53841a993978440bf |
+
+Current next index **5313 = S271**, completed **283/5432**.

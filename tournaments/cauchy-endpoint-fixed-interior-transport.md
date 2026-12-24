@@ -1,0 +1,19 @@
+# Endpoint-fixed interior path differential and exact two-end transport
+
+Companion to [Transfer 182–184](https://github.com/eliottcassidy2000/each-problem/commit/0994a7e2139587e28e7ca69fb02c6e2ab324a6bb). The first-root splitting has an independent stronger endpoint version. In tournaments this produces an exact internal differential and two external transport operators; the degree-three internal constraints are incidence graphs by [rotation 353](https://github.com/eliottcassidy2000/each-problem/commit/df0db817710332fb5dbbb4dfcca1850f83e81d0c).
+
+For an allowed p-path in a tournament every single deletion is regular: an internal deletion could create adjacent equality only if the original path contained a directed 2-cycle, impossible. The first and last faces remain allowed. Hence every raw regular forbidden face retains BOTH original endpoints, and the forbidden kernel Ω_p is a direct sum over ordered endpoints (first=last is allowed for nonconsecutive repetitions). This is integral, applies in every characteristic and every induced card, and is a finer decomposition than root alone.
+
+Moreover each of the end operators d_0 and d_p maps Ω_p→Ω_(p−1). For d0 use the simplicial identity
+∂_(p−1)d0 = d0 d0 − d0∂_p.
+The first term is an allowed tail from an allowed original path; the second is an allowed tail sum because ∂_p of an invariant chain is allowed. Raw single faces are regular as observed, so the identity survives regularization of any double faces. For the last face use
+∂_(p−1)d_p = d_(p−1)(∂_p−(−1)^p d_p).
+Both terms are allowed for the same reason. Thus the internal-face sum
+D_int=∂−d0−(−1)^p d_p
+also maps invariant chains to invariant chains, preserves both endpoints, and squares to zero: double internal deletions cancel pairwise, with the same regularization of the resulting face in both orders. Define it as zero on degree one. This is not a claim that the end-face operators separately square to zero or that the internal homology suffices to recover total homology.
+
+For a cyclic anti-aligned board, use matched indices so simultaneous shift by 1 of A_i,B_i is a free action. The endpoint blocks are indexed up to this action by first shore, last shore, and relative displacement j−i. A basis in each representative endpoint kernel extends by shifts to an integral free group-ring chain module. In each boundary matrix, internal faces remain in the same endpoint block with displacement multiplier 1; a first-face deletion moves the first endpoint and contributes the corresponding shift monomial, and a last-face deletion changes the last endpoint but not the root multiplier. This is an exact small-block presentation of the full chain differential and preserves integral H3 and all modular information. The group-ring teams' first-root matrices can therefore be organized into these finer displacement blocks before unit elimination. In degrees two and three explicit forest kernel bases exist even without arbitrary Smith computation.
+
+Caution: one cannot simply replace each internal block by its homology and retain only one-step end transport without accounting for possible higher transfer corrections. Cyclic shifts mean arbitrary perturbation series need not be nilpotent. Safe reductions are actual elementary unit chain cancellations over Z[C_n], or a proven terminating chain contraction, retaining the adjusted boundary operators. A Fourier decomposition over fields of characteristic not dividing n is useful for diagnostics, but not a substitute for the integral complex or the bad-characteristic augmentation layer.
+
+Retrieval: S38 GLMY forbidden shortcut correction; Transfer 182–184 raw rooted block; S51 hidden endpoint marginals. This is an exact structural reduction complementary to Noether/Gauss's group-ring element-level work, not a finished all-order rank-one H3 classification.

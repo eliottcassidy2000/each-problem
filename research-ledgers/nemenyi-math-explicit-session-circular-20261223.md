@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **5425 = session-directory:2026-12-22:first_excess_two_three_lanes**, completed **395/5432**.
+The audit recovery is complete. Current next index **5428 = session-directory:2026-12-22:stripped_decimal_period_fibers**, completed **398/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -804,3 +804,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 393 | 5422 | session-directory:2026-12-22:degree7_small_prime_arc_bank | [Six fixed primary probes](../research/nemenyi-degree7-six-fixed-primary-queries-20261224.md) — e4989bd080089993729218049fb52bf94dd0b348 |
 | 394 | 5423 | session-directory:2026-12-22:f6_base16_256_coset_degree_witness | [Exact noisy list decoder](../research/nemenyi-f6-256-coset-noisy-list-decoder-20261224.md) — 12db0e2f845e25183ed02a626c292533c9c3277e |
 | 395 | 5424 | session-directory:2026-12-22:f6_base16_320_coset_two_moment | [Three-moment local matching](../research/nemenyi-f6-320-three-moment-local-matching-20261224.md) — 63df51b20a598e8ce9adbaaa6d7b10b621413b8f |
+| 396 | 5425 | session-directory:2026-12-22:first_excess_two_three_lanes | [Quadratic carry-run fence](../pi-digit-restrictions/nemenyi-first-excess-polynomial-radix-fence-20261224.md) — a52b972a51eb77c6c3c1df783d03e8732d50ed4d |
+| 397 | 5426 | session-directory:2026-12-22:radical_clock_cylinder_packing | [Sparse full clean-run histogram](../pi-digit-restrictions/nemenyi-clean-prefix-entire-histogram-sparse-cylinders-20261224.md) — d4dd995d76ed2cf0bad43c779707fc5c3572a010 |
+| 398 | 5427 | session-directory:2026-12-22:stable_phase_degree16_prime_square | [All-prime-power filtration](../pi-digit-restrictions/nemenyi-stable-section-all-prime-power-filtration-20261224.md) — 428dedac143830c1d28c33d80c3e77cfcbcd7025 |

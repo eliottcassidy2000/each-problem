@@ -498,4 +498,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 234 | 5263 | S231 | [Independent rate rigidity](../chan-pak/nemenyi-s231-independent-rate-clock-rigidity.md) — 325fe799e1329d53d3d5dc810affb711767fbe03 |
 
-Current next index **5264 = S232**, completed **234/5432**.
+| 235 | 5264 | S232 | [Ternary stabilizer constraint graph](../tournament-metagraph/nemenyi-s232-ternary-stabilizer-constraint-graph.md) — 9ac48614c68ab185a23e00ae770f5c0cb22a8010 |
+
+Current next index **5265 = S233**, completed **235/5432**.

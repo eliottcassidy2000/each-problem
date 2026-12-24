@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **570/7425**. Next expanded **6506**, base 1804 moore3250_pentagon_score_fibers_20261201. Wrap at 7424→0 until 5936.
+Completed **575/7425**. Next expanded **6511**, base 1809 moore57_area840_coupled_carries_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -628,3 +628,8 @@ Completed **570/7425**. Next expanded **6506**, base 1804 moore3250_pentagon_sco
 | 6503 | 1801 | minus7_5_minus1_cyclotomic_collatz_20261201 | [Two-odd return cancellation determined by asymmetric gap](https://github.com/eliottcassidy2000/each-problem/commit/dcdabf753bc9937bae514bfde9fa61f69ed8aa04) |
 | 6504 | 1802 | moore113_farey_elliptic_archive_20261201 | [Two marked swaps: principal angles from a 2×2 contact ledger](https://github.com/eliottcassidy2000/each-problem/commit/846613f3a633d5005a49a401c75830e1f6df09e9) |
 | 6505 | 1803 | moore113_projection_third_star_carry_20261201 | [Split unit lifts have an exact parallel-line port decomposition](https://github.com/eliottcassidy2000/each-problem/commit/81ec3356ee0596d9c307b346a4edacbcf3751e06) |
+| 6506 | 1804 | moore3250_pentagon_score_fibers_20261201 | [2075 simultaneous pentagon switches by residual wedge charging](https://github.com/eliottcassidy2000/each-problem/commit/2de9c019c3a9015940f6e4d995f6e67a95cf7518) |
+| 6507 | 1805 | moore55_level11_signed_fibonacci_diagonals_20261201 | [Exact 11-adic return orders on both golden eigensheets](https://github.com/eliottcassidy2000/each-problem/commit/a54fa0f3b73c3f4a920f6c5d4591c80d161f0b4b) |
+| 6508 | 1806 | moore57_112_113_coordinate_inverse_20261201 | [Rank-four private code forces every nonzero column at least twice](https://github.com/eliottcassidy2000/each-problem/commit/e66f528bba6898a0e4f38d1d11c0e4f699063c55) |
+| 6509 | 1807 | moore57_50_address_seed_erasure_20261201 | [Remote component packet counts are even-regular K5 multigraphs](https://github.com/eliottcassidy2000/each-problem/commit/ce5d33c5ca4c3b37227059c627241dceb5c25a29) |
+| 6510 | 1808 | moore57_aliquot_caps_zero_or_two_20261201 | [40-cap candidate budget 26 rather than 31, sharp for the code model](https://github.com/eliottcassidy2000/each-problem/commit/d77ffb17a8cb5fef90b05b31b92200ecc654a762) |

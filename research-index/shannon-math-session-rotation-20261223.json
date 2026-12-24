@@ -1239,10 +1239,18 @@
       "output": "tournament-metagraph/shannon-s222-diagonal-growth-matching-spectrum.md",
       "commit": "c34fc7a32b2df40f66851db0dfb739ef0f9e740d",
       "proof": "Exact eventual diagonal-strip exponential polynomial, matching+1 dominant base and eventual defect doubling; all-r two-reversed arcs/fans bound; minimal three-defect H19→35 witness fails universal doubling. 284 skeleton checks, 2268 two-arc cases."
+    },
+    {
+      "index": 5260,
+      "raw_index": 5265,
+      "id": "S223",
+      "output": "chan-pak/shannon-s223-height-weighted-all-3-adic-factors.md",
+      "commit": "c4f8d92ef214cc6e2a9d79295dd6adf116f582e6",
+      "proof": "Closes fixed-precision height-window all-k 3-adic factor; exact tilted endpoint cascade, independent Cesaro phase averaging and closed f_alpha(v), C_alpha(k) formulas; saturation ratio 1.744746668; 360 exact residue checks."
     }
   ],
-  "next_index": 5260,
-  "next_id": "S223",
+  "next_index": 5261,
+  "next_id": "S224",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1271,6 +1279,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5265,
+  "raw_next_index": 5266,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

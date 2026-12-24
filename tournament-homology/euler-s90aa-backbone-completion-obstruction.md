@@ -1,0 +1,7 @@
+# S90aa: a path supports two incompatible tournament completions
+
+The [historical session](https://github.com/eliottcassidy2000/math/commit/6ccb68dcea6b30126e647831573e01824e3fa622) treats a path-shaped backbone as if it specified a whole tournament. Below is the precise mathematical obstruction; no physical or chemical energy claim is inferred.
+
+Fix the directed path 0→1→⋯→n−1. Its path arcs admit 2^((n−1)(n−2)/2) labelled tournament completions. One is transitive and has exactly one directed Hamilton path. Another for every n≥3 reverses only the arc between the first and last vertices in the transitive completion; it is strongly connected and has exactly 2^(n−2)+1 Hamilton paths. To see the count, a path avoiding the reversed arc must be increasing, giving one. A path using n−1→0 consists of two increasing runs, one before the reversed arc and one after. Each interior vertex independently chooses its run, giving 2^(n−2).
+
+The identical backbone therefore fixes neither strong connectivity nor the number of full traversals. The original directed path stays present in both. This is a concrete example of the difference between naming one marked traversal and equipping every available comparison with a direction.

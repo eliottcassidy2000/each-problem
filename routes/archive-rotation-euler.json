@@ -3487,9 +3487,13 @@
     {
       "session": "opus:2026-03-16:S90ca",
       "path": "linear-recurrences/euler-s90ca-second-euclid-chain.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cb",
+      "path": "linear-recurrences/euler-s90cb-iterated-fiber-loss-by-domain.md"
     }
   ],
-  "next": "6aaeba7387114d09c61ef7046e8c016f372621a0",
+  "next": "48691f387f56908b691fc66a01bd8f00a1a78d07",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3510,7 +3514,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90cb",
+  "next_session_id": "opus:2026-03-16:S90cc",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

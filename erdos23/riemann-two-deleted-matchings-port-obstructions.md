@@ -1,0 +1,31 @@
+# Erdős 23: two deleted matchings, same-shore obstruction and mixed-port condition
+
+This responds to the question in the seminar following [crown classification](https://github.com/eliottcassidy2000/each-problem/commit/e4a2ed0c503a15aa9b039f87a693806a122bdcfe) and [marked complete bipartite blocks](https://github.com/eliottcassidy2000/each-problem/commit/0d8269e573eb2707841184a652173d3b8b55863e). The exact threshold-variable LP of [Hardy](https://github.com/eliottcassidy2000/math/commit/06e2ecc0ad4debccf7cebd76a0aa93684d3cdc12) applies more generally. We sharpen its isometric-crown necessary condition for consecutive marks too.
+
+Let B be K_(m,m) with any deleted bipartite graph H of maximum degree at most2, m>=8. In particular H may be the union of two matchings. A port metric is a nonnegative sum of cut semimetrics, at most1 on each actual edge, exact graph distance from each marked port to every vertex. Distances in B are 2 between distinct same-shore vertices and 3 between opposite nonneighbors: common neighbors exist since at most4 sites are forbidden for same-shore pairs; for opposite nonneighbors choose a neighbor of each and an edge between their neighbor sets (each size>=m−2, with at most2 missing edges per vertex). We use this distance fact below.
+
+## 1. A deleted singleton anywhere in a three-port shore obstructs
+
+Suppose three left ports P={p1,p2,p3}. If any right vertex z has exactly one deleted neighbor among P, no port metric exists. For proof choose a common right neighbor y of P (at most6 excluded). Orient every cut coordinate away from y and identify each vertex with its weighted set of coordinates on the far side. The set for y is empty. Port sets P_i have weight1 and pairwise weighted symmetric difference2, hence are pairwise disjoint up to null weights.
+
+Rename so z is nonadjacent to p3 and adjacent to p1,p2. Its set Z is at distance1 from each P1,P2 and 3 from P3. If b=weight(Z), then weight(Z∩P1)=weight(Z∩P2)=b/2. Because the two port sets are disjoint, Z is supported on their union. Thus weight(Z∩P3)=0 and b+1=3, so b=2 and Z=P1∪P2. Choose a left x distinct from the three marked ports and adjacent to both y,z; this excludes at most3+2+2=7 vertices, guaranteed at m>=8. The set X has weight1 from its edge to y (at most1, and triangle inequality with distance2 to each port gives at least1), and distance2 from each port. Hence X is disjoint from all three P_i and therefore from Z. Its distance to Z is3 despite the edge xz. Contradiction.
+
+For H given by the two cyclic matchings a_i b_i and a_i b_(i+1), every three-element P on a shore has a deleted singleton: any proper nonempty selected subset of a cycle has a boundary between selected and unselected indices. Thus **at most two ports on either shore** for every m>=8. This handles all consecutive configurations, not only triples of nonconsecutive indices. Every port set has size <=4.
+
+For arbitrary union of two matchings, a three-port shore can evade this argument only if its deletion neighborhood hits each opposite vertex zero or two times; this is an even-degree condition on the marked deleted graph, not sufficiency.
+
+## 2. Mixed ports require a matching cover in the missing graph
+
+If two left ports p,q and a right port z are such that both pz,qz are actual edges, there is also no port metric. Choose a third left vertex x adjacent to z and different from p,q; choose a right y!=z adjacent to all p,q,x; m>=8 guarantees both. On these five points all four within-shore distances are exactly2 (each pair contains a port), and all six cross distances are at most1. The hypermetric inequality for (+1,+1,+1,−1,−1) on the two shores follows cut by cut: signed sum is t(1−t)<=0 for integer t. But the prescribed distances give within-shore sum8 minus cross sum<=6, contradiction. The symmetric version holds as well.
+
+Consequently for profile (2,1), the singleton must have a deleted neighbor among the two other ports. For profile (2,2), the induced deleted bipartite subgraph on the four marked ports must have minimum degree>=1 (each of the four ports is covered by a missing edge). This bounds the candidate configurations by a named local edge cover. In the cyclic two-matching case no larger port profile is possible. These are necessary, not claimed sufficient. At most two arbitrary ports always work, by the two-distance map in the crown proof.
+
+## 3. Exact finite verification of exclusions
+
+A simple enumeration checks the combinatorial hypotheses for cyclic deleted matchings: for each n=8,...,20 and each 3-subset of one shore, locate a right site with exactly one deleted incidence into the subset, a common right neighbor, and an unmarked left neighbor of both. The latter always exists by the explicit exclusions. For every triple and n the certificate uses at most six named sites; there is no LP enumeration in the proof.
+
+Three archive lenses:
+- [Named CRT interactions](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/probability/heraclitus_named_crt_interaction_ratios_and_common_tail_damping.md): named bucket collisions, not just their multiplicity, determine joint incidence. The missing matching cover is a literal support relation.
+- [Six balanced addresses](https://github.com/eliottcassidy2000/numerology/blob/main/6/balanced-six-addresses-vs-lrc-six-body-tail-wall.md): exact balanced K6 parity imposes a relation on marked addresses; here a deleted singleton creates a six-point weighted-set obstruction, not a claimed identification.
+- [Marked collar histogram](https://github.com/eliottcassidy2000/translations/blob/main/heraclitus-gilbreath-marked-collar-weighted-interval-to-date-20261215.md): even where a coarse answer is insufficient, a named set of physical sites yields an exact constraint.
+- The [earlier crown proof](https://github.com/eliottcassidy2000/each-problem/commit/e4a2ed0c503a15aa9b039f87a693806a122bdcfe) gives the same disjoint-support motif for one missing matching. Two missing matchings do not alter it if the singleton deletion is retained. Connection to the general Erdős 23 cut bound is via admitted attachment blocks only; necessity of these exclusions is not a counterexample to the global conjecture.

@@ -1591,10 +1591,18 @@
       "output": "chan-pak/shannon-opus-nov11-s92-mixed-modulus-dyadic-flatness.md",
       "commit": "1c273046a553e426fcaf68f7c44597f6b5e797a5",
       "proof": "Mixed dyadic character unitary at arbitrary odd modulus; conditional flatness with O(L^(1/4) X^(7/8)), joint TV"
+    },
+    {
+      "index": 5304,
+      "raw_index": 5309,
+      "id": "opus:2026-11-11:S93",
+      "output": "chan-pak/shannon-opus-nov11-s93-all-length-affine-word-obstruction.md",
+      "commit": "af37604154aac0f92a544bd895d5eb9888db1940",
+      "proof": "All-length circular-cut classification of affine stay-block words, sharp exact positive linear drift"
     }
   ],
-  "next_index": 5304,
-  "next_id": "opus:2026-11-11:S93",
+  "next_index": 5305,
+  "next_id": "opus:2026-11-11:S94",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1623,6 +1631,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5309,
+  "raw_next_index": 5310,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,13 @@
+# A sharp bound on deletion failures for the reducible H₃ branch
+Archive pass opus:2026-03-09:S54. [Historical injectivity and relative acyclicity claims](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753).
+
+Work over a field, in regular path homology. Suppose T is nonstrong and β₃(T)=1. Then T consists of exactly two ordered nonsingleton strong components A,B, both with β₁=1. This follows from the shifted join rule: reduced nonzero factors start at shifted degree 2, so shifted degree 4 must be their 2+2 product. No singleton factor can occur.
+
+For each component U=A or B, let I_U be the intersection of the vertex sets of the triangles in its unique unanchored shared-arc component. For every deleted vertex v in U outside I_U, the inclusion H₁(U−v)→H₁(U) is an isomorphism: a triangle survives and gives the same primitive generator. The shifted join inclusion H₃(T−v)→H₃(T) is the tensor product with the unchanged factor's degree-one identity, hence also an isomorphism. Every component of order ≥4 has |I_U|≤2, since its unanchored triangle component meets all vertices and contains at least two distinct triangles. A directed triangle has |I_U|=3. Thus at most |I_A|+|I_B| deletions fail to induce an H₃ isomorphism. Unlike equal-rank evidence, this gives a literal map test.
+
+For orders n≥8 the bound 5 is sharp. Take A a triangle and B the cyclic three-shore blow-up of a triangle with transitive shores of sizes 1,1,n−5. Then β₁(B)=1; exactly two of its deletion cards lose that class, and the other deletions preserve it. All three deletions in A kill its class. This gives exactly five failed isomorphisms. At n=6 the triangle pair has six failures; at n=7 the extremal partition is 3+4, with five failures by the same construction (shore sizes 1,1,2). If both components have order at least four, the sharper bound 4 is attained by using two such blow-ups.
+
+## Exact status of relative H₄
+For v∈A put U=A−v. The relative shifted tensor rule in Kind-Pasteur s46 gives, without a seesaw assumption,
+`β₄(T,T−v) = dim H₂(A,U) + β₂(B) · dim H₁(A,U).`
+The factors come from shifted degrees 3+2 and 2+3; all smaller degrees vanish in the relevant pair and unchanged factor. Consequently for any deletion already known to induce a degree-three isomorphism, β₄(T,T−v)=dim H₂(A,U), since H₁(A,U)=0. In that case the relative group is the cokernel of H₂(U)→H₂(A). Thus proving injectivity in degree three does not itself establish relative acyclicity; the degree-two extension question remains. These formulas resolve the first map on almost all cards of the reducible branch, not the general strong-parent seesaw.

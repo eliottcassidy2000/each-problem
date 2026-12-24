@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Current contiguous file `paper/parts/p07_machinery/probability_and_analysis.tex`, lines 1–440 read; next line 441. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Current contiguous file `paper/parts/p07_machinery/probability_and_analysis.tex`, lines 1–660 read; next line 661. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -28,7 +28,7 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 | paper/checks/moment.py | Complete source read; independently implemented finite moment search and exact verifier. |
 | paper/parts/p05_non_reaching_orbits/two_block_words.tex | Complete, 07d5c86987d9fe7198bdcacbd430c3a238d2ac14; [finite nearest-integer cylinders and exact translated overlap](https://github.com/eliottcassidy2000/each-problem/commit/2e1d5d938eb40eae8ddebb8501099565f1dcc6f1). |
 
-Earlier substantive results, not blanket full-file receipts: [L13773 cap-sensitive certificate](https://github.com/eliottcassidy2000/each-problem/commit/81f56e950313aeefa12e897275de0d213e402992), [power marks and fat-Cantor infinite product](https://github.com/eliottcassidy2000/each-problem/commit/25b62664afde0bce4105fb869d733d6244d6a5f8). Each pins its mathematical passages. Their source proof dependencies not automatically complete.
+Out-of-order partial receipt: `paper/parts/p02_two_starts/polynomial_samples.tex` L1459–1618 (actual text, limiting color simplex distribution and full polynomial support by disjoint colored intervals and interpolation); [all-state three-view failure and robust fourth-view recovery](https://github.com/eliottcassidy2000/each-problem/commit/10b23e160d82c4348cb3e8f885c8a20b47f3f2cf). Machinery L441–660 covers reflection and arcsine meeting law, martingale stopping and maximum inequalities, Prokhorov/Skorokhod partition construction and vector martingale Brownian characterization.\n\nEarlier substantive results, not blanket full-file receipts: [L13773 cap-sensitive certificate](https://github.com/eliottcassidy2000/each-problem/commit/81f56e950313aeefa12e897275de0d213e402992), [power marks and fat-Cantor infinite product](https://github.com/eliottcassidy2000/each-problem/commit/25b62664afde0bce4105fb869d733d6244d6a5f8). Each pins its mathematical passages. Their source proof dependencies not automatically complete.
 
 ## Pinned top-level trees pending exhaustive coverage
 

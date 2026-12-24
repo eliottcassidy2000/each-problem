@@ -2991,9 +2991,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S114",
       "path": "chan-pak/archive-20260316-delannoy-diagonal-endpoint-law.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S115",
+      "path": "chan-pak/archive-20260316-bernoulli-fisher-versus-cayley.md"
     }
   ],
-  "next": "53c8a03a4bcf87ba680d6a34db0d6f29c814d8a9",
+  "next": "840da2fead4b88b7d8411973cf8a0bbf4869652c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3014,7 +3018,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S115",
+  "next_session_id": "kind-pasteur:2026-03-16:S116",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 110,
+  "next_index": 111,
   "completed": [
     {
       "index": 5227,
@@ -1785,6 +1785,12 @@
       "id": "opus:2026-03-07:S35c6",
       "commit": "5a0574ef57f010af40f14f6e8811057b427c3b5c",
       "path": "tournaments/hardy-offdiagonal-walsh-energy-exact-shells.md"
+    },
+    {
+      "index": 110,
+      "id": "opus:2026-03-07:S35c7",
+      "commit": "1106641cc3836cb1c5a24b22c4c44decb028f7ea",
+      "path": "tournaments/hardy-transfer-row-sum-walsh-support-energy.md"
     }
   ],
   "initial_manifest": {

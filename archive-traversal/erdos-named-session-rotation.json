@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2473,
-  "next_id": "kind-pasteur:2026-06-27:s31am",
+  "next_index": 2474,
+  "next_id": "kind-pasteur:2026-06-27:s31an",
   "completed": [
     {
       "index": 2283,
@@ -2496,6 +2496,19 @@
         "0668810d78220c387832225dbf05ef19cfa32b5c",
         "00a8e01c18cee2d22f5e43b73b8188a4c933a7f2",
         "2eafdca127f5722cda99c73276d5d13a86894fc7"
+      ]
+    },
+    {
+      "index": 2473,
+      "id": "kind-pasteur:2026-06-27:s31am",
+      "source": "0321bbe572935c4803fb1f70ddeea145a60e14fd",
+      "output": "lonely-runner/erdos-named-02473-kps-s31am-exact-perron-transition.md",
+      "commit": "3a2c8cf58a628085ee555f06bddacbdeebb79902",
+      "proof": "All-order entrywise positive AP covariance exactly n>=8, exact named limiting matrix, rigorous nonuniform Perron angle, reciprocal-lift separation",
+      "support": [
+        "5535ba2315666a2b9fb4b37567119b635e346878",
+        "ab76a740761c88dc41223fe2f3629536dec68584",
+        "07ff5a288711158f5252484df5a53fa1feb11473"
       ]
     }
   ],

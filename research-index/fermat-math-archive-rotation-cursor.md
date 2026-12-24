@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **380/7425**. Next expanded **6316**, base 1614 hexacontaheptagon_cyclotomic_paley_20261129. Wrap at 7424→0 until 5936.
+Completed **385/7425**. Next expanded **6321**, base 1619 mod11_twist_primary_stencils_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -406,3 +406,8 @@ Completed **380/7425**. Next expanded **6316**, base 1614 hexacontaheptagon_cycl
 | 6313 | 1611 | fermat_polygon_diamond_norms_20261129 | [Sharp near-unit Pell connectors](https://github.com/eliottcassidy2000/each-problem/commit/94376eeffd1fc2b8efd48b31dd22baf3980c0ce3) |
 | 6314 | 1612 | gauss_zeckendorf_sevenfold_20261129 | [Two-cover dyadic inverse fence](https://github.com/eliottcassidy2000/each-problem/commit/c32e825af8df7f78f5f0cf774571eef4a7b9ec30) |
 | 6315 | 1613 | hadwiger_pollock_closing_bits_20261129 | [Doubled skew spectral inversion](https://github.com/eliottcassidy2000/each-problem/commit/276b6ec1b11185913ea8e9adf1cb437b21b3be85) |
+| 6316 | 1614 | hexacontaheptagon_cyclotomic_paley_20261129 | [Every odd-degree real coordinate field has a bipartite unit graph](https://github.com/eliottcassidy2000/each-problem/commit/e8544fc5c125458473103bfbb61b2b212e6aa341) |
+| 6317 | 1615 | hyperelliptic_kernel_catalan_20261129 | [The full outgoing wedge quadratic mass is pairing-independent](https://github.com/eliottcassidy2000/each-problem/commit/1259398596e2adf4bc239398eb958523af38a596) |
+| 6318 | 1616 | metagraph_component_condensation_20261129 | [Self-converse density vanishes inside every fixed nontrivial Hamilton fiber](https://github.com/eliottcassidy2000/each-problem/commit/99509513972e5c2cd256065b6027d5a066b8ee24) |
+| 6319 | 1617 | metagraph_directed_triads_20261129 | [All-blue metagraph cycles have a vector score-shell conservation law](https://github.com/eliottcassidy2000/each-problem/commit/6e73f8d51bc8729e57e18519c2f0a3c1a30db25f) |
+| 6320 | 1618 | metagraph_interacting_blocks_20261129 | [A finite precision threshold for full hidden-state necessity](https://github.com/eliottcassidy2000/each-problem/commit/c2818d6b36fb07448a31122fceb66909bc8dca32) |

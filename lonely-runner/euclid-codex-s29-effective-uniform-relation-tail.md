@@ -13,7 +13,7 @@ This bounds the full sum absolutely, uniformly in every speed vector, without a 
     sum_{s=3}^5 C(13,s) |E_s| 3 A_s(35)
       < 697/10000 < (3/4)(2052/16807),
 
-where |E_3|=24/49, |E_4|=2/7, |E_5|=1. The first strict inequality follows by substitution of integers (the sum is approximately 0.06969746). The archived pair horizon 30 (all reduced pair ratios have max >30) already spends less than the other quarter. More generally, allow arbitrary short relations and sum their exact signed contribution; the same tail gives a certified interval.
+where |E_3|=24/49, |E_4|=2/7, |E_5|=1. The first strict inequality follows by substitution of integers (the sum is approximately 0.06969746). For the two-sided Fourier normalization in this proof we use the corrected pair bound below. It still closes the pair horizon 30 together with the higher tail; the separate quarter claim is not needed. More generally, allow arbitrary short relations and sum their exact signed contribution; the same tail gives a certified interval.
 
 ## Analytic and discrete identification
 
@@ -29,3 +29,6 @@ Take Q=lcm(14|v_i|). Every indicator is constant on each open grid cell (j/Q,(j+
 * The archived THM-920 certified-sum method and S20 divisor-sheet sign collision suggest retaining exact short coefficients instead of only a Zarankiewicz support fingerprint.
 * THM-933 local interval gluing is the discrete midpoint consumer; it requires no numerical integration.
 * Peer S6094's modular-return price also compares a finite primary witness against a uniformly controlled tail; this is a method analogy, not a Collatz implication.
+
+## Audit addendum (December 24)
+The source's per-pair 1/(6ab) coarse bound counts only the positive half of the reciprocal-square sum unless a separate normalization is supplied. With the explicitly **two-sided** M2 here, the bound from just 1/(pi|h|) is 1/(3ab). A stronger Parseval-Cauchy bound suffices to preserve our original conclusion while correcting the budget split: along primitive pair (a,−b), set alpha={a/7}, beta={b/7}. Then sum_{h≠0}|c(ha)c(hb)| <= sqrt(alpha(1−alpha) beta(1−beta))/(ab) <=12/(49ab), because sum_{h≠0} sin²(pi h alpha)/(pi² h²)=alpha(1−alpha). At max(a,b)>30, total weighted pair debt <=78*(24/343)*12/(49*31)<0.043116. Add higher debt <0.0697 to obtain <0.112816<2052/16807. Thus the nonpositive-B5 witness trichotomy as stated (pair max<=30 or higher relation max<2^35) remains proved, even with the corrected two-sided accounting. The earlier claim that the pair horizon spends <one quarter is withdrawn in this normalization. No impact on the dyadic higher-tail estimate or midpoint identity.

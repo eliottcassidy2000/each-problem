@@ -1,0 +1,9 @@
+# S6333 — Exact mixed derivative on two spanning path blocks
+
+Source: [archived session](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/nine_wedge_cube_e61_20261129). Status: proof/explicit conditional or restricted-model theorem as stated.
+
+For a tournament on exactly the vertices of two disjoint nonempty marked paths of edge lengths k,l≥1, the full mixed difference in Hamilton path count over all k+l physical arc bits is determined by the four endpoint contacts alone. Positive bit directions orient each path forward. Let s,t∈{+1,−1} denote their traversal signs and let C_st be the indicator of the arc from the end of the first signed path to the start of the second.
+
+Every permutation contributing to all differences must traverse both marked paths as contiguous blocks (their internal adjacency is forced); since the two paths span the board, there are only two possible block orders. A compatible permutation contributes s^k t^l. Pair the order first-second with the reverse permutation (second-first with reversed signs). Its compatibility is 1−C_st and its mixed weight is (−1)^(k+l)s^k t^l. Thus the exact difference is
+Σ_{s,t} s^k t^l [C_st + (−1)^(k+l)(1−C_st)].
+If both lengths are even, this is exactly 4, independent of every exterior arc. If both are odd, it is exactly 0, also independent of contacts. If exactly one is odd, it equals twice the signed sum of the four C entries, hence belongs to {−4,−2,0,2,4}; every value is possible by independent choices of the four distinct endpoint arcs. This is a sharp distinction between two even paths, two odd paths, and mixed parity. In particular vanishing top mixed difference for two odd blocks alone gives no lower-face additivity. The archive's one-block contraction does not by itself establish this two-block cancellation. No ordinary gain-two cube at a prescribed large height is asserted.

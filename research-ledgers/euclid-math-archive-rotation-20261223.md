@@ -328,3 +328,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 134 · final-index 3784 (backfill) · Codex July15 S10 · [sharp midpoint radius threshold and Fano triple](https://github.com/eliottcassidy2000/each-problem/commit/4edb800e82c9bfe1237f172050a212e316746baa) · universal symmetric budget iff 4h<m(C), explicit switch at equality; two-center max m=1/3, three-center max m=1/7 unique gaps(1,2,4)/7; ternary no-AP construction,121484 exact board checks. Reconciled index includes missing Codex July15 S10,12,15,16 and July16 S18,20,22,23,24,25,29,30,31. Backfill unresolved records in order before Death-star S19; earlier ledger ordinals retained as historical identifiers; no re-count of already researched S17/S19/S21 or Death-star S17/S18.
+
+
+- Pass 135 · final-index 3785 (backfill) · Codex July15 S12 · [sharp cubic-color rare-event detection](https://github.com/eliottcassidy2000/each-problem/commit/19cd94ee55c6ac00fbd4ab4c8ca7876651b3c271) · product TV→1−e^(−2t) at M ab→t, a/b→0; full positive-ratio Poisson interpolation including 1−e^(−3t); exact forbidden-pair test asymptotically optimal, 21 rational atom and common χ² controls. Distinct from earlier THM801 Cech descent. Next final-index3787 Codex July15 S15.

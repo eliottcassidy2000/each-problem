@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2442,
-  "next_id": "codex:2026-06-27:S255",
+  "next_index": 2443,
+  "next_id": "codex:2026-06-27:S255b",
   "completed": [
     {
       "index": 2283,
@@ -2093,6 +2093,19 @@
         "6c6ad7347718044cc7b989ff845908ccb6ba6f10",
         "56b15dc7f027bec10ad57447c0b5c91af2ffef34",
         "8800e98d649a4f1dc7bf017d6accf8b97cdee6a2"
+      ]
+    },
+    {
+      "index": 2442,
+      "id": "codex:2026-06-27:S255",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02442-s255-normalized-arc-sharp-plateau.md",
+      "commit": "adeeb15fa11ee98d990f7f96cdd1ddeee5ee837f",
+      "proof": "Exact normalized plateau N>=443, covering N>=420, fixed loaded mass; eight critical tails V>=48532 get normalized width >1/3100",
+      "support": [
+        "eea7641102bae5b4d64d93e6e2d41bc6e7192811",
+        "5568cd0148448fe1df9f9253bbf08c3c79c34428",
+        "d5b56cace68db11b918cdb16044693bf5c3c15f1"
       ]
     }
   ],

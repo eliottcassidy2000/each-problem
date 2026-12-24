@@ -2799,9 +2799,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116f2",
       "path": "collatz/archive-20260315-congruence-cayley-lift-period.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116f3",
+      "path": "collatz/archive-20260315-cayley-power-compactification.md"
     }
   ],
-  "next": "0d2bc645def66bead933e1adf1d67ad4305cf953",
+  "next": "864c31d3a1cdfb05a7ba675c71ed477d2b97a781",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2822,7 +2826,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116f3",
+  "next_session_id": "kind-pasteur:2026-03-15:S116f4",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

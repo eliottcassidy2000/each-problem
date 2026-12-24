@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 108,
+  "next_index": 109,
   "completed": [
     {
       "index": 5227,
@@ -1773,6 +1773,12 @@
       "id": "opus:2026-03-07:S35c4",
       "commit": "9a3a33dccae245faa31fb96b6a212f7262f84e59",
       "path": "tournaments/hardy-weighted-ocf-walsh-bivariate-closed-egf.md"
+    },
+    {
+      "index": 108,
+      "id": "opus:2026-03-07:S35c5",
+      "commit": "9f0eeffaf4b79c6c3d140a10bc98201d194ef4b4",
+      "path": "tournaments/hardy-offdiagonal-transfer-walsh-all-degrees.md"
     }
   ],
   "initial_manifest": {

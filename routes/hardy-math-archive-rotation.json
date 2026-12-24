@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 8,
+  "next_index": 9,
   "completed": [
     {
       "index": 5227,
@@ -1173,6 +1173,12 @@
       "id": "kind-pasteur:2026-03-05:S8",
       "commit": "5bbdc1c90c590aea4c090c92c608ca2400d6c9f6",
       "path": "tournaments/hardy-odd-packing-flip-generator-length-graded.md"
+    },
+    {
+      "index": 8,
+      "id": "kind-pasteur:2026-03-05:S9",
+      "commit": "ab09b961defe140c6dd2a08b1918aeb225e225c2",
+      "path": "tableaux/hardy-staircase-evacuation-and-cyclotomic-vanishing.md"
     }
   ],
   "initial_manifest": {

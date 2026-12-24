@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2467,
-  "next_id": "kind-pasteur:2026-06-27:s31ag",
+  "next_index": 2468,
+  "next_id": "kind-pasteur:2026-06-27:s31ah",
   "completed": [
     {
       "index": 2283,
@@ -2418,6 +2418,19 @@
         "1022a7e8e1574bb0085c57e31866e34559f96b6e",
         "523a04bf1d83125edd336e17ab2ab33ca7594824",
         "8401429c79f300c22536be4b5308b09dad3d1a18"
+      ]
+    },
+    {
+      "index": 2467,
+      "id": "kind-pasteur:2026-06-27:s31ag",
+      "source": "f44ff2822e018727179ccc1b0f6d8a5da6a94bac",
+      "output": "lonely-runner/erdos-named-02467-kps-s31ag-composite-ap-lift-parity-closure.md",
+      "commit": "a58a5273696b9becb17e4ab344e3d77aff48bc15",
+      "proof": "Strict LRC14 AP lift for primes P>2184 and nonlinear parity v=u mod14 (8190/8192 parity words via s7) OR residue distance1..4 from linear index vector (21,062,808 exact tests). 812 physical Farey cells; exact CRT polynomial function Hilbert series.",
+      "support": [
+        "2e60c854dcdd703e6b82c457aafbbe349ae62516",
+        "6a0847446da96ed9a9d123ae9a2a50435a3d0d38",
+        "7ec835ed4be94f6aa8fe17cb3162950fb34c658b"
       ]
     }
   ],

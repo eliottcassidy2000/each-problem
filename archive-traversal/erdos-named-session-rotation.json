@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2439,
-  "next_id": "codex:2026-06-27:S252b",
+  "next_index": 2440,
+  "next_id": "codex:2026-06-27:S253",
   "completed": [
     {
       "index": 2283,
@@ -2054,6 +2054,19 @@
         "8b3291c2092ad46b90171e726a86eb69880e3fc4",
         "faa0138eac059622b99741a36cad6748b8d06685",
         "6c54907f627dde219334a5a82a52d90f03311ab4"
+      ]
+    },
+    {
+      "index": 2439,
+      "id": "codex:2026-06-27:S252b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02439-s252b-critical-seven-dirichlet-block-bound.md",
+      "commit": "aaf10a417d17dc8019440f5ea76bb5ced8fb3a71",
+      "proof": "Exact Dirichlet q-block paired overlap on all eight critical cores forces a speed <344000",
+      "support": [
+        "ced477d3011076ff7b129f628bd028feef36dd47",
+        "e419d30a6f8e19c206a164222ed104394b44950d",
+        "a962a89c90a6c77afcb5fe80bb60f6e8c5d308ac"
       ]
     }
   ],

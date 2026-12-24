@@ -1839,10 +1839,18 @@
       "output": "chan-pak/shannon-s279-exact-source-lattice-decoder-and-nonpisot-recovery.md",
       "commit": "a020ccca59c6ce5678713d70cf0600afc326384f",
       "proof": "Sharp depth6 cone injection at W<=96 vs output threshold25; exact kernel budget, cubic norm exponential collision fence, non-Pisot bounded recovery; 931200 candidate pairs."
+    },
+    {
+      "index": 5335,
+      "raw_index": 5340,
+      "id": "S280",
+      "output": "chan-pak/shannon-s280-one-count-radix-probe-sharp-scale.md",
+      "commit": "036db76ad7f8794d3b6261cd19302ad6a712181b",
+      "proof": "Explicit one-count radix probe 10^k10^k, exact collision scale 2X+4, optimal leading length 2log2 B; 156752 bounded cone decodes, 18 literal graph controls."
     }
   ],
-  "next_index": 5335,
-  "next_id": "S280",
+  "next_index": 5336,
+  "next_id": "S281",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1871,6 +1879,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5340,
+  "raw_next_index": 5341,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

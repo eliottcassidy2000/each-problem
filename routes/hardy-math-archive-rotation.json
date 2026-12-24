@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5365,
+  "next_index": 5366,
   "completed": [
     {
       "index": 5227,
@@ -837,6 +837,12 @@
       "id": "S305",
       "commit": "02b88c927c00435d1c8fc994a88e4bd27cbd0752",
       "path": "collatz/hardy-archive-S305-sparse-repair-prefactor.md"
+    },
+    {
+      "index": 5365,
+      "id": "S306",
+      "commit": "39f906f76958cdbe837e77f1e8329a101906f73f",
+      "path": "tournaments/hardy-archive-S306-unimodular-relative-probe-bank.md"
     }
   ],
   "initial_manifest": {

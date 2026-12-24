@@ -1,0 +1,5 @@
+# S90am: the cubic discriminant has a sharper even/odd law
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/213cb7cab8e187f5b9bc7615ec962cca1a65b21e). The discriminant of y³−y²−xy−x is 4x(x²−11x−1). The second factor is always odd for integer x, since x²−x−1 is odd modulo two. Hence for x≠0 the exact valuation is v₂(Δ)=2+v₂(x); at zero the discriminant vanishes. This upgrades the odd/even split to every dyadic rung. For example the two distinct real zeros of the odd factor do not imply any extra 2-adic valuation on integer inputs.
+
+The finite trace period at a selected x is a different invariant. A trace sequence modulo 8 cannot have the same minimum period at all couplings: at x=0 the spectrum is {0,0,1}, so all positive-index traces are 1. The valuation law uses only polynomial arithmetic and makes no uniform trace-period assertion.

@@ -23,7 +23,7 @@ Every occurrence of this corridor exactly cuts the entire weighted product into 
 
 If every interior corridor is length thirteen,
 H=(47+56w_1)(47+56w_k) product_(1<i<k)(2209+3136w_i).
-In particular a_1=a_2=1 produces H=159^2=25281 at order 19. Interior positives can be permuted freely without changing H; the original normalized anchor marking can nevertheless distinguish classes. Compare the original q=0 product reset, with vector (1,1). Concatenating arbitrary chunks using either reset yields a typed multiplicative grammar, rather than an approximate asymptotic independence. This is a different mechanism from the archived shallow-line obstruction: it does not identify a literal line move.
+In particular a_1=a_2=1 produces H=159^2=25281 at order 18. Interior positives can be permuted freely without changing H; the original normalized anchor marking can nevertheless distinguish classes. Compare the original q=0 product reset, with vector (1,1). Concatenating arbitrary chunks using either reset yields a typed multiplicative grammar, rather than an approximate asymptotic independence. This is a different mechanism from the archived shallow-line obstruction: it does not identify a literal line move.
 
 ## Replay (JavaScript, exact integers)
 

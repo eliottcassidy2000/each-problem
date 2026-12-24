@@ -615,3 +615,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 299/5415 · index 4944 · 2026-10-29 main S98 (pinned 7aa86d85) · bed3766b8557049ab7a9445d773ee67ae3deb865 · maximal 2-adic missing-comparison symmetry forces matching and compatible constant/checkerboard pair blocks, exact signed lift quotient, 29493 controls. Slack 1798153929.008649.
 
 - 300/5415 · index 4945 · 2026-10-29 main S99 (pinned 7aa86d85) · 2c42e155f79324477821041cdee2dd95ed5af401 · fractional cheaper-controller intercept moment q≈3.239457121, real-axis residue and exact logarithmic truncated critical moment. Not physical uniform descent. Slack 1798154035.826349.
+
+- 301/5415 · index 4946 · 2026-10-29 main S100 (pinned 7aa86d85) · 17177208607fbe8e52692bbc9ace2f56ac76629e · distinct native residue lane clock barrier polynomial exponent ord_b(2)/(2b²), ordinary 1/9; periodicity iff limsup clock>log2 b; 510 exact checks. Slack1798154234.070849.

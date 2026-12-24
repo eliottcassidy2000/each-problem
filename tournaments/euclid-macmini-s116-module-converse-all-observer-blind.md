@@ -1,0 +1,32 @@
+# Mac-mini S116: strong nonconverse all-depth row-sum and rooted-tree aliases
+
+Pass 180 / final index3891. Source [S116 resistant class separated (THM898)](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2318-from-mac-mini-2026-07-16-mac-mini-2026-07-16-s116-the.md): on the n7 tested resistant cospectral pairs rowsums A^4 and tree vector separately split all. This motivates the all-order question, not a theorem for every tournament. Past [S317 regular chiral seed](https://github.com/eliottcassidy2000/each-problem/commit/04cccfe1779da56d0de5976e78a20e4bf1cfb4da) and [S316 all-size spectral subdecks](https://github.com/eliottcassidy2000/each-problem/commit/5a50b847d45efc9bca73f8a922d0665683d9d6d7), [S315c3 forest jet](https://github.com/eliottcassidy2000/each-problem/commit/ba5705f11db47c634fab12ea2ff376b3853ffa20). Peer Cauchy's mirrored SCC maximizers and Shannon's strong-module nesting motivate avoiding a mere ordered join.
+
+## General module-converse law
+A module U is a vertex set seen uniformly by every outside vertex. Reverse only internal arcs of U to get T'. On ANY set of retained vertices J, adjacency characteristic polynomial is equal in T and T'. Proof: after partition into U∩J and exterior, write shifted matrix blocks D,E with cross vectors rank one, D→D^T, E unchanged. The Schur complement correction depends on D only through 1^T D^-1 1; both this scalar and det D are invariant under transpose. This proves determinant identity for all z by polynomial continuation (empty block trivial). Any ordered path cover of J maps bijectively: reverse the vertex order inside each maximal contiguous U-run in each path; inter-module boundary arcs are valid by uniform incidence. Thus all induced H and ordered path-cover counts, with literal subset names, agree. The same argument applies to every literal disjoint-cycle packing by reversing U-runs (for an entire cycle inside U take the converse cycle).
+
+If T[U] is regular, reversal leaves every score unchanged, so ambient out- and in-Laplacian are also related by transposition only in that principal block. Hence for EVERY J and every z, principal minors of zI+L_in and zI+L_out agree; all ambient named multi-root forest jets agree. This differs from recomputing the Laplacian on the induced subtournament. Also A^k1 is identical coordinate-by-coordinate for all k: row-sum vectors are constant on U initially, regularity makes each iteration within U uniform, outside rows depend only on total U mass. Induction compares T,T'. Analogous reverse row tower. No finite or infinite depth of this row-sum observable separates this class.
+
+## Strong genuinely nonconverse counterexamples in every order n≥23
+Use regular chiral order11 tournament R from S317 (out-neighborhood score type01333 unique in R, absent in R^op). For r≥1 put
+ T_r=C3[R,R,TT_r],  T'_r=C3[R^op,R,TT_r].
+Both strong (cyclic quotient) and nonregular. Same labelled scores, every A^k1 and (A^T)^k1, every named all-order induced adjacency/skew spectrum, every named induced H and path-cover count, both ambient forest principal polynomial banks, hence both tree vectors. Also not isomorphic or converse: maximal proper modules are precisely the three quotient blocks, because meeting two forces all three wholly. The unique transitive block TT_r fixes its position even when r=11. A quotient rotation fixing it is identity, so isomorphism would require R≅R^op in first block. An anti-isomorphism fixes the transitive block and swaps the two regular blocks, so T_r^op has both nontransitive blocks R^op, whereas T'_r has one R; impossible. Thus a new layer beyond the regular converse-only obstruction. This does not assert equal actual-card isomorphism decks or equal induced recomputed Laplacian decks.
+
+## Exact seed and replay
+```js
+const R=[[0,1,0,1,0,0,1,0,1,0,1],[0,0,1,0,1,0,1,1,0,0,1],[1,0,0,1,0,1,0,0,1,1,0],[0,1,0,0,1,1,0,1,0,0,1],[1,0,1,0,0,1,0,0,1,1,0],[1,1,0,0,0,0,1,1,0,1,0],[0,0,1,1,1,0,0,1,0,1,0],[1,0,1,0,1,0,0,0,1,0,1],[0,1,0,1,0,1,1,0,0,1,0],[1,1,0,1,0,0,0,1,0,0,1],[0,0,1,0,1,1,1,0,1,0,0]];
+function trans(A){return A.map((r,i)=>r.map((_,j)=>A[j][i]))}
+function wrap(R,S,T){let Bs=[R,S,T],v=Bs.flatMap((B,i)=>B.map((_,j)=>[i,j]));return v.map(([i,a])=>v.map(([j,b])=>i===j?Bs[i][a][b]:+(j===(i+1)%3)))}
+function TT(n){return Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>+(i<j)))}
+function lap(A){return A.map((r,i)=>r.map((x,j)=>i===j?r.reduce((a,b)=>a+b,0):-x))}
+function det(A){A=A.map(r=>r.map(BigInt));let d=1n,s=1n,n=A.length;if(!n)return 1n;for(let k=0;k<n-1;k++){let j=k;while(j<n&&A[j][k]===0n)j++;if(j===n)return 0n;if(j!==k){[A[j],A[k]]=[A[k],A[j]];s=-s}let p=A[k][k];for(let i=k+1;i<n;i++)for(let j=k+1;j<n;j++)A[i][j]=(A[i][j]*p-A[i][k]*A[k][j])/d;d=p;for(let i=k+1;i<n;i++)A[i][k]=0n}return s*A[n-1][n-1]}
+function minor(A,S,z){return det(S.map(i=>S.map(j=>A[i][j]+(i===j?z:0))))}
+function rows(A,v){return A.map(r=>r.reduce((s,c,i)=>s+BigInt(c)*v[i],0n))}
+function check(A,B,r,seed){let n=A.length,L=lap(A),M=lap(B),LA=lap(trans(A)),LB=lap(trans(B));let v=Array(n).fill(1n),w=v,tests=0;for(let k=1;k<=n;k++){v=rows(A,v);w=rows(B,w);if(v.join()!==w.join())throw Error("rows")}
+for(let i=0;i<n;i++){let S=Array.from({length:n},(_,j)=>j).filter(j=>j!==i);if(minor(L,S,0)!==minor(M,S,0)||minor(LA,S,0)!==minor(LB,S,0))throw Error("tau");tests+=2}
+for(let i=0;i<80;i++){let S=[];for(let j=0;j<n;j++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;if(seed>>>31)S.push(j)}let z=i%5;for(let [X,Y] of [[A,B],[L,M],[LA,LB]]){if(minor(X,S,z)!==minor(Y,S,z))throw Error("minor");tests++}}
+return {n,rowDepth:n,tests,tauFirst:String(minor(L,Array.from({length:n-1},(_,i)=>i+1),0)),tauLast:String(minor(L,Array.from({length:n-1},(_,i)=>i),0))}}
+
+for(let r of [1,2,3,11])console.log(check(wrap(R,R,TT(r)),wrap(trans(R),R,TT(r)),r,123+r))
+```
+Literal BigInt checks: 1170 principal minors at n23,24,25,33 (all named root constants in both orientations plus 80 subset/z samples each for A,L_out,L_in), row sums through degrees n (105 depth checks; Cayley–Hamilton extends when cpA agrees, and the general proof is direct). At n23 example first and final rooted tree counts 287496583374865273024 and3162462417123518003264. Not a minimal-order result. The entire row tower and tree panel can be blind to partial module chirality even for strong nonregular nonconverse boards; need a genuinely oriented local read. This is not a Chan–Pak proof or an A000568 shortcut.

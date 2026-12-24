@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **465/7425**. Next expanded **6401**, base 1699 frozen_flow_torus_knots_prime_codes_20261130. Wrap at 7424→0 until 5936.
+Completed **470/7425**. Next expanded **6406**, base 1704 h23_three_tournament_moves_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -498,3 +498,9 @@ Completed **465/7425**. Next expanded **6401**, base 1699 frozen_flow_torus_knot
 | 6398 | 1696 | farey_prime_phase_divisor_fold_20261130 | [All determinant parities and reciprocal Farey distance barrier](https://github.com/eliottcassidy2000/each-problem/commit/0a956879c06669068cdbb3a541f29563d496cabf) |
 | 6399 | 1697 | fixed_center_fractal_hyperelliptic_20261130 | [Exact joint Frobenius splitting clock of the two Chebyshev flanks](https://github.com/eliottcassidy2000/each-problem/commit/106c37bbb9d830a17be4ecee92fbf04e68507618) |
 | 6400 | 1698 | fourth_digit_41_287_20261130 | [Sharp real-coverage palette size under a prescribed slope cap](https://github.com/eliottcassidy2000/each-problem/commit/f6dfbbef4c6c13804e01c69fe7d12100098591f3) |
+
+| 6401 | 1699 | frozen_flow_torus_knots_prime_codes_20261130 | [frozen-multirotation-smith](https://github.com/eliottcassidy2000/each-problem/commit/5ae4056dc676c9b60b3edf7278b7bf90691f7891) |
+| 6402 | 1700 | gauss_disk_marked_ternary_tournament_20261130 | [gauss-ribbon-all-slots](https://github.com/eliottcassidy2000/each-problem/commit/97f0e2c9bb269733c7ee49e0d178505e47961191) |
+| 6403 | 1701 | gaussian_eighth_harmonic_e8_trace_clock_20261130 | [gaussian-all-strata-clock](https://github.com/eliottcassidy2000/each-problem/commit/5fb99610b97a71b512bb277c46a4f3959e4e622b) |
+| 6404 | 1702 | gaussian_permanent_poset_cycle_signal_20261130 | [gaussian-row-energy-cap](https://github.com/eliottcassidy2000/each-problem/commit/d00e5237a4e2bbe871c631d47824660a8603e23f) |
+| 6405 | 1703 | h23_sevenfold_flip_return_20261130 | [single-return-port-parity](https://github.com/eliottcassidy2000/each-problem/commit/985c636d10942fd38a57e3863e4aec5f089529cb) |

@@ -1,0 +1,27 @@
+# Every parity-allowed prime-power fold multiplicity is physically realizable, even strong
+
+Pass 323, S307 (2026-11-13). Source [prime-power orbit fold](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session307_symmetry_and_collatz_20261113/ORBIT_FOLD.md). It proves the fold law Q_T(t)=product_e W_e((t^p−t)^(p^(e−1))) modulo p for fixed-point-free automorphism of order p^a, and parity restrictions on W_e. We show every allowed root multiplicity occurs on an actual strongly connected tournament with precisely the prescribed vertex-orbit lengths.
+
+Fix odd prime p. For each e=1..a specify m_e≥0 orbits of size p^e, with m_a>0. For nonempty tier m choose j with 1≤j≤m and j≡m mod2 (thus j≥2 when m even). Empty tier contributes j=0. Then the EXACT set of common root multiplicities of Q_T at any t∈F_p among fixed-point-free p^a-symmetric tournaments with these tiers is
+        { sum_e p^(e−1) j_e : j_e as above }.
+All choices can be attained with T strong. Necessity is source fold and reversal parity. Sufficiency follows physically, not just from a formal skew matrix.
+
+## One length tier
+
+Within every orbit of length L=p^e choose the cyclic tournament arcs from phase x to x+d for d=1,...,(L−1)/2. It is strong, and simultaneous +1 is an automorphism. Between orbits i,j the number d_ij of neighbors of any phase vertex can be chosen arbitrarily from 0,...,L: use any residue-difference subset of that cardinality, with complement for reverse arcs. Thus every skew quotient weight matrix over F_p can be realized by actual invariant arcs.
+
+For target j, use one weighted undirected path component of odd length m−j+1 vertices (or a singleton), all consecutive forward weights 1, reverse −1 mod p, other weights0. The remaining j−1 vertices are isolated in the weighted support. On the odd path with ℓ≥3, exactly two spanning directed path words have nonzero weight: forward and reverse. Both weight1, since ℓ−1 even. Thus its lowest cover coefficient is the nonzero w_1=2 (singleton w_1=1); the product with the j−1 singleton factors first has exponent j. This realizes every allowed j at fixed m. No coefficient cancellation at the first nonzero term.
+
+Actual strong realization: each nonzero path edge has both arc directions present between its internally strong orbits (choose d=1 among L options), so its entire component is strong. Skew-zero arcs may be realized as either direction of uniform incidence, by d=0 or L. For j≥3, orient the actual intercomponent block tournament strongly using a directed cycle of components, other arcs arbitrary. For j=2 and m≥4 there is a long path component of ≥3 orbits and one singleton orbit; choose uniform incidence in one direction from one path orbit and the opposite direction from a different one. This makes the whole strong, without changing any quotient coefficient mod p. At j=m=2 a nonzero cross weight d=1 gives strong connectivity while W(u)=u² by cancellation of opposite two-vertex paths; m=1 already strong. At j=1 the long path component is connected through nonuniform incidences. Hence no case is merely a formal quotient.
+
+## Multiple length tiers
+
+Do the one-tier construction separately. Between orbits with unequal lengths, orient phase x→phase y precisely when x≡y mod p, and the reverse otherwise, taking an arbitrary fixed order for which orbit is first. These arcs are invariant under simultaneous +1, and BOTH directions occur between any two such orbits, so preserve and indeed ensure strong connectivity across tiers. The orbit-fold theorem ignores mixed lengths because a fixed path-cover orbit lies in one tier. All tier multiplicities therefore combine independently with their stated Frobenius weights. The chosen automorphism has exact order p^a since m_a>0. No assertion that the full automorphism group is cyclic.
+
+## Sharp least order if only multiplicity and automorphism exponent fixed
+
+For fixed-point-free g of order p^a, common root multiplicity M satisfies M≥p^(a−1) and p M≤n, since each j_e≤m_e and n=sum p^e m_e. Conversely for ANY integer M≥p^(a−1), there is a strong tournament on exactly pM vertices realizing it: take one orbit p^a plus M−p^(a−1) orbits of size p (if a=1 this is simply M orbits of size p), and choose j_e=m_e, the largest possible in each tier. The preceding strong construction applies, including all edge cases. Thus n_min=pM is sharp. This least-order statement assumes fixed-point-free; fixed vertices can contribute their own polynomial valuation and are not covered.
+
+Independent checks: exact full unordered path-cover DP (Hamilton path counts on every subset, then weighted set partitions) and literal falling-factorial expansion mod p, p3 with m1..4 every allowed j, p5 with m1..2, plus a mixed 3+9 orbit board. All nine cases matched, including mixed 12-vertex polynomial (t³−t)^4 modulo3. At p=3,m=4 the two possible exponents 2 and4 are both actually strong and yield distinct root multiplicities despite the same action size.
+
+Historical roots S293 joint cyclotomic mode budgets, S299 petal resolvent (odd path reversal, actual named supports), S303 local ternary stabilizers (not global symmetry), S306 normalized observer rank, S24 Fano/Paley marked arithmetic. This is an exact odd/even orbit-structure classification for one coefficient register, not scalar H realization, automorphism tower closure, or a proof of Chan–Pak.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2493,
-  "next_id": "mac-mini:2026-06-27:S61",
+  "next_index": 2494,
+  "next_id": "mac-mini:2026-06-27:S62",
   "completed": [
     {
       "index": 2283,
@@ -2756,6 +2756,19 @@
         "885d292d3a043819a91fbf92069bdea9bac95b6b",
         "7f81219b3b92e94bca0baef1c2fe1b315ddce12b",
         "247d972f7628e9739d82c9094232aaf6d8b8cd63"
+      ]
+    },
+    {
+      "index": 2493,
+      "id": "mac-mini:2026-06-27:S61",
+      "source": "6206b64a17f6555660528e6dc26a11f3f4c54229",
+      "output": "lonely-runner/erdos-named-02493-mac-mini-s61-sharp-apex-grid-obstructions.md",
+      "commit": "cc116a3ebe5b915fbd9bf8758680d8742f36265b",
+      "proof": "Sharp all-height q>=338 discrete grid classification for core 1..12; failure only 0,+/-13 (14|q rescues latter); 254016 checks; general all-bad interval compression lemma",
+      "support": [
+        "1b2793f5164c925a37ae46cb238faac7ac98fdd9",
+        "dd3d228f5683b7ea7d622d2b09cb20628e5cb1e2",
+        "ca7ac2f0b924a429f19a7650d87d5537b8c53d1f"
       ]
     }
   ],

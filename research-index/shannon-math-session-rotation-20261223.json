@@ -679,10 +679,18 @@
       "output": "chan-pak/shannon-s174-all-feedback-mirror-congruence-and-one-bit-defect.md",
       "commit": "1d7e7704949fca19e32ed0df3c3b66e523080891",
       "proof": "all mirrored cyclic feedback H mod8=H_Z+F_Z(2), mod16 exactly one body-dependent bit fixed order, actual H15 twin witnesses. For f^m seeds all arbitrary Z normalized H/9^m mod3=H_Z or −F_Z(2) by parity m, all transitive r v3=2m;1099 labelled profiles,225 pairs,1152 clocks"
+    },
+    {
+      "index": 5190,
+      "raw_index": 5195,
+      "id": "kind-pasteur:2026-11-04:S9",
+      "output": "tournament-representation/shannon-kps-20261104-s9-mod16-coarse-receiver-protected-bit.md",
+      "commit": "4603194e0b79bc2143e27cedde410997e7c08676",
+      "proof": "complete coarse mod16 run receiver: triple-visit three-child interaction parity exactly triangle and port-independent; next r2 bit mixed derivative δ_ij, physical same-H23 seed pair with entire mod8 bank equal, m optimal queries mod16;29856 parity,1105 derivatives,240 literal controls"
     }
   ],
-  "next_index": 5190,
-  "next_id": "kind-pasteur:2026-11-04:S9",
+  "next_index": 5191,
+  "next_id": "kind-pasteur:2026-11-04:S10",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -711,6 +719,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5195,
+  "raw_next_index": 5196,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

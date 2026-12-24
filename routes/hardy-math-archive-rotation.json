@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5380,
+  "next_index": 5381,
   "completed": [
     {
       "index": 5227,
@@ -927,6 +927,12 @@
       "id": "S321",
       "commit": "ab7f43379dc209bc8129970e52256c01807fa360",
       "path": "tournaments/hardy-archive-S321-fano-and-circulant-triple-deck.md"
+    },
+    {
+      "index": 5380,
+      "id": "S322",
+      "commit": "222cc9214f7adf4c36b1c61bf3d9a6e46e5fff91",
+      "path": "chan-pak/hardy-archive-S322-unordered-apex-entropy.md"
     }
   ],
   "initial_manifest": {

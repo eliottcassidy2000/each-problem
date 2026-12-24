@@ -2167,9 +2167,13 @@
     {
       "session": "kind-pasteur:2026-03-13:S62",
       "path": "tournament-tiling/archive-mar13-kind-pasteur-s62-beta-basis-order.md"
+    },
+    {
+      "session": "opus:2026-03-13:S67f",
+      "path": "tournament-tiling/archive-mar13-opus-s67f-integral-group-determinant.md"
     }
   ],
-  "next": "b828c0dfed84ee0c215daf221ffff75d62a9f52a",
+  "next": "3564d8cbed535ffb1a7a803687bbd3256e3e17d9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2190,7 +2194,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-13:S67f",
+  "next_session_id": "opus:2026-03-13:S67g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -991,10 +991,18 @@
       "output": "chan-pak/shannon-s199-commuting-source-peels-golden-joint-boundary.md",
       "commit": "82b3d6f22eb552c3d46e8962509b23843c77efe1",
       "proof": "Commuting C1 peels, canonical two-depth core, exact joint degrees & golden law, exceptional boundary reversal; 10945 rooted and 2047 palindrome controls."
+    },
+    {
+      "index": 5229,
+      "raw_index": 5234,
+      "id": "S200",
+      "output": "chan-pak/shannon-s200-linear-depth-dyadic-fiber-mixing.md",
+      "commit": "08bb36231335ad28dc2bc8adbf5fa94a89318d28",
+      "proof": "Three guarded bilinear blocks: coverage at 8r-3 and exponential mixing; polynomial witness height."
     }
   ],
-  "next_index": 5229,
-  "next_id": "S200",
+  "next_index": 5230,
+  "next_id": "S201",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1023,6 +1031,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5234,
+  "raw_next_index": 5235,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

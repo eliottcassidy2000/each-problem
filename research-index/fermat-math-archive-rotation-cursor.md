@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **168/7425**. Next expanded **6104**, base 1402 chanpak_lrc_two_edit_ports_20261123. Wrap at 7424→0 until 5936.
+Completed **169/7425**. Next expanded **6105**, base 1403 chanpak_one_apex_chirality_20261123. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -194,3 +194,4 @@ Completed **168/7425**. Next expanded **6104**, base 1402 chanpak_lrc_two_edit_p
 | 6101 | 1399 | chanpak_guarded_ternary_packing_20261123 | [All-modulus guarded packing clock](https://github.com/eliottcassidy2000/each-problem/commit/3f41e835ac8094eb367e8b9cde057dd2f728914f) |
 | 6102 | 1400 | chanpak_heegner_absolute_targets_20261123 | [Exact joint real self-affine image](https://github.com/eliottcassidy2000/each-problem/commit/410e939b177835e1f595a92fcaa31513674a0360) |
 | 6103 | 1401 | chanpak_kaprekar_decimal_20261123 | [Kaprekar sorted fibre histogram](https://github.com/eliottcassidy2000/each-problem/commit/32b9818ae539ace322abc422d4778ce9df62a814) |
+| 6104 | 1402 | chanpak_lrc_two_edit_ports_20261123 | [Three fork residue clearance barcode](https://github.com/eliottcassidy2000/each-problem/commit/a97f9cea3b49e0efdce087c97407f80b6e65577d) |

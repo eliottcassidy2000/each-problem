@@ -1,0 +1,13 @@
+# March 7 opus S33: an integral two-mark decoder for deficit and cycle count
+
+[Historical S33](https://github.com/eliottcassidy2000/math/commit/395f246e397971b0c310dfa75b069ce6da447ef7) proposed the interpolation between the Eulerian and independence axes. Here are exact integral read costs for the information it preserves.
+
+Write a_(d,h) for the number of packings with h cycles and deficit d=Σ(|C|−1). Set m=n−d and let E_m(t) be the ordinary Eulerian polynomial of order m. The marked form is
+    G_T(t,y)=Σ_(d,h) a_(d,h) y^h (t−1)^d E_(n−d)(t).
+The empty profile contributes E_n(t). For an even d>0, precisely the formal values 1≤h≤K_d=min(d/2,n−d) are eligible: partition d/2 into h positive parts and enlarge each part q to an odd cycle length 2q+1. This is a formal eligibility statement, not a realizability claim for actual tournament packings.
+
+First peel apart deficit rows over the integers. For each d in increasing order, take the coefficient of (t−1)^d after subtracting the previous rows and divide it by (n−d)!, because E_(n−d)(1)=(n−d)!. This is exact integer division and returns P_d(y)=Σ_h a_(d,h)y^h. Next divide P_d by y and retain the Hasse derivatives at y=1 of orders 0,...,K_d−1. The matrix in the coefficients a_(d,h) has entries binom(h−1,j), triangular with ones on the diagonal. Therefore these reads recover the whole row with no further integral debt. K_d is necessary for a linear bank on the independent formal row. The same triangular theorem would not follow from taking ordinary derivatives in small characteristic.
+
+If instead one uses point values P_d(1),...,P_d(K_d), even after dividing each value by its input, the point bank typically incurs a factorial debt: its evaluation determinant for P_d(y)/y is ∏_(j=1..K_d−1) j!, by the Vandermonde formula. This makes the distinction between comparison cost and actual profile dimension exact. For example, d=4 first allows h=2 at n=6; one extra Hasse read separates a five-cycle from a disjoint triangle pair. The first typed ambiguity after both marks is at n=10: (3,7) and (5,5) both have d=8,h=2. No number of t or y measurements can separate these two formal columns; a new length mark is needed.
+
+This combines [the master atom expansion](archive-mar06-opus-s30-master-polynomial-by-cycle-contraction.md), [the saturated scalar profile kernel](archive-mar07-kps-s29-integral-atom-profile-kernel.md), and [the normalized derivative bank](archive-mar07-opus-s32-derivatives-and-factorial-budget.md). The peer's arbitrary-flank inverse similarly keeps two coordinates through the cut, but the present result concerns linear recovery of packing counts, not inversion of a physical tournament height.

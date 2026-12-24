@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **525/7425**. Next expanded **6461**, base 1759 tournament_frame_switch_modular_tiles_20261130. Wrap at 7424→0 until 5936.
+Completed **530/7425**. Next expanded **6466**, base 1764 aliquot_isogeny_divisor_faces_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -570,3 +570,9 @@ Completed **525/7425**. Next expanded **6461**, base 1759 tournament_frame_switc
 | 6458 | 1756 | sum_product_birth_tomography_20261130 | [finite-birth-fiber-tree-matching](https://github.com/eliottcassidy2000/each-problem/commit/1694969c8d34f40e61ec84817c9996735d018a28) |
 | 6459 | 1757 | tournament_batched_arc_responses_20261130 | [marked-arc-contraction-hessian](https://github.com/eliottcassidy2000/each-problem/commit/5a22fad7675d0c85bc500ed0e6415fff8d52c381) |
 | 6460 | 1758 | tournament_count_permanent_eth_20261130 | [slot-interpolation-query-necessity](https://github.com/eliottcassidy2000/each-problem/commit/91383c1a331812a5ba7b9d1b207f930cf138d3ea) |
+
+| 6461 | 1759 | tournament_frame_switch_modular_tiles_20261130 | [signed-path-parity-popcount-census](https://github.com/eliottcassidy2000/each-problem/commit/5303a28f21ad8ce092e070063430340e5bbdbf87) |
+| 6462 | 1760 | two_history_tournament_abc_fixed_point_20261130 | [odd-cycle-log-mixed-seam-response](https://github.com/eliottcassidy2000/each-problem/commit/d50198d0d7caa2ed2bcb3dcc8d965c6d18185ecd) |
+| 6463 | 1761 | two_state_binary_torsion_lattice_20261130 | [two-root-periodic-smith-glued-primes](https://github.com/eliottcassidy2000/each-problem/commit/f8a5f5450788467a05d105ac9155f11336f332ba) |
+| 6464 | 1762 | zeckendorf_aliquot_permutohedron7_20261130 | [ribbon-weighted-run-count-law](https://github.com/eliottcassidy2000/each-problem/commit/4f0a3a9b781d8903538111397b69573e312f621e) |
+| 6465 | 1763 | aliquot_fixed_lifts_20261201 | [excess-two-all-three-prime-exponent-shapes](https://github.com/eliottcassidy2000/each-problem/commit/cb9de8078902d316bfd3672d9136b8d6c3a00fac) |

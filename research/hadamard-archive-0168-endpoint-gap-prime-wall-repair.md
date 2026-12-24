@@ -1,0 +1,16 @@
+# A five-letter endpoint-gap compiler not trapped in the 3-divisibility wall
+
+Archive 168, [S243](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session243_prime_gap_bridges_20261110/constructions/GAP_UNIVERSALITY.md). The source's endpoint compiler has lower output 9D−3E+9U, always divisible by 3. Preserve the same length and exact gap, but change the word.
+
+For the source's actual rooted state (D,E,U,d), the words JJJOZ and JOZJZ have respectively the Hamilton count forms
+
+    L=9D−3E+11U, R=9D−E+11U.
+
+This follows from the source's O:(D,0,2U,d), Z:(D+U−E,d,2U−d,d), J:(D+U−E,D−E,D+U,D) by direct composition. Both words end Z, so for every strong source both outputs strong, same added order five, and R−L=2E. The inherited endpoint selector realizes every positive E; the new compiler no longer excludes all prime pairs. Modulo3 the two forms are 2U and 2U−E, so both avoid divisibility by3 exactly when U not congruent to 0 or 2E modulo3. For E≡0 both U≡1,2 allowed. For E≠0 exactly one nonzero U class allowed. This is a necessary local gate, not simultaneous primality at all E.
+
+Six actual source words from the rooted edge and verified output count pairs:
+OZZ (E=1):239,241; ZJJ (E=3):193,199; OJJOZ (E=5):631,641; ZOZJ (E=8):367,383; OOJJJ (E=9):601,619; OOOOZJJ (E=63):3343,3469. Literal adjacency reconstruction and endpoint subset DP independently agree for all 12 graphs, and trial division confirms primality. These are finite prime pairs (gap2,6,10,16,18,126), not claims of consecutive primes except gap2.
+
+Completeness at length five within words ending Z or J: enumerate row forms by the displayed integer maps, comparing rows with identical D,U,d coordinates and E coefficients differing by2. The only distinct pairs of lower/upper forms are (9,-3,9,0)/(9,-1,9,0) and (9,-3,11,0)/(9,-1,11,0). At lengths1..4 there are no such pairs (source's inherited search; also re-enumerated). This is a fixed-word scoped sharp result. For final J, the graph is identical to final Z up to root marking; the output count forms match. No global minimality for arbitrary operations.
+
+Archive bridges: [all 157 n9 high gaps unlock at n10](https://github.com/eliottcassidy2000/math/commit/f39d85e82001e2933b38ac08d2c8db5a9c862d14): removing an apparent gap obstruction requires changing the physical carrier rather than simply shifting the target. [Anchor-floor order statistics](https://github.com/eliottcassidy2000/math/commit/e5616ec5f7d6e3dfd26e3cbc1a50ea8f84dd9c2a): a common gap can hide different absolute placement; our lower count acquires 2U while the gap does not change. [Rational quadratic denominator cycles](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/rational_quadratic_denominator_cycles_20261019): local resonance may force period growth; here the mod3 local gate separates two word lifts whose coarse endpoint difference agrees. Peer [Gauss S171 one-apex storage/read-head](https://github.com/eliottcassidy2000/each-problem/commit/6ba5e7eb353f7a22d4faf2d85168c2eeca12173d): the hidden named response is U, not the observed gap E. No general Chan–Pak or Polignac conclusion.

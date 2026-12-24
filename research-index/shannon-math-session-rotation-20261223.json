@@ -1031,10 +1031,18 @@
       "output": "chan-pak/shannon-s204-sharp-middle-bit-product-density.md",
       "commit": "7ec71cc59e46ad2fd9392199fb236e46623091a0",
       "proof": "All-order exact middle-bit monotonicity, extremal dyadic bands, reverse-digit product density and guarded modular repair."
+    },
+    {
+      "index": 5234,
+      "raw_index": 5239,
+      "id": "kind-pasteur:2026-11-06:S13",
+      "output": "chan-pak/shannon-kp-nov06-s13-effective-modular-tail-capacity.md",
+      "commit": "5b42f398383baaccfcf5559ccf93ed5ab862ac0e",
+      "proof": "Effective O/Z residue capacity power saving at every fixed odd modulus; q=7 delta .059, guarded full state and one-sided cutoff decomposition."
     }
   ],
-  "next_index": 5234,
-  "next_id": "kind-pasteur:2026-11-06:S13",
+  "next_index": 5235,
+  "next_id": "opus:2026-11-06:S82",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1063,6 +1071,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5239,
+  "raw_next_index": 5240,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

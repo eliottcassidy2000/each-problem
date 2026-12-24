@@ -1655,10 +1655,18 @@
       "output": "chan-pak/shannon-s256-berggren-logarithmic-height-sparsity.md",
       "commit": "c010d5d8d8b6b222d99fa57d06e6105b856e7680",
       "proof": "Morphic Berggren length logarithmic in H; polynomial-bit exact inverse and O(log^4 X) two-flank sparsity; sharp sorted spectrum"
+    },
+    {
+      "index": 5312,
+      "raw_index": 5317,
+      "id": "S257",
+      "output": "chan-pak/shannon-s257-bipartite-square-seam-hook-spectrum.md",
+      "commit": "4eb3114a2a47e675c23be17ba0fca78670fb5c9d",
+      "proof": "Compact consecutive square matching carrier; exact bipartite r-cycle hook spectrum, rational rank/inertia; 671666 checks; credits prior matching sectors."
     }
   ],
-  "next_index": 5312,
-  "next_id": "S257",
+  "next_index": 5313,
+  "next_id": "S258",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1687,6 +1695,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5317,
+  "raw_next_index": 5318,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

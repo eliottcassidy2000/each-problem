@@ -855,10 +855,18 @@
       "output": "chan-pak/shannon-s185-complete-negative-context-inverse-single-terminal-gate.md",
       "commit": "3253be00884d6f880fa07423b5c57244dfc1a4b5",
       "proof": "negative all-order ordered-context exact single terminal gate; nine historical carriers excluded; 769259 finite digit tests"
+    },
+    {
+      "index": 5212,
+      "raw_index": 5217,
+      "id": "S186",
+      "output": "tournament-reconstruction/shannon-s186-tetrahedral-twin-contact-receiver.md",
+      "commit": "7c3e848044571a3faf00eb07d21824d0a0c49b7b",
+      "proof": "K4 tension exact twin contact receiver, optimal three adaptive reads, noisy distance3, one missing contracted overlap"
     }
   ],
-  "next_index": 5212,
-  "next_id": "S186",
+  "next_index": 5213,
+  "next_id": "S187",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -887,6 +895,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5217,
+  "raw_next_index": 5218,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

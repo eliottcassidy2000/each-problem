@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1440 read**, next 1441. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction `paper/parts/front_matter/introduction.tex`: consecutive lines **1–1660 read**, next 1661. Earlier sampled later passages not counted as continuous progress. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -155,3 +155,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 - Introduction lines 1221–1440, Dec 24 00:40 UTC: never-coalescence, short intervals, charged runs, late parity Fourier, Brownian erasure, polynomial staged labels, residue and spectral sample laws. [Arbitrary-prefix phase bank and geometric erasure amplification](https://github.com/eliottcassidy2000/each-problem/commit/a90af171b81d5b49d1e2b8f9c4ac3904b6bd141c). Next 1441.
 - Read [Lagrange prior independent weight-two excess proof](https://github.com/eliottcassidy2000/math/blob/625beb6e2bf2c4444370bc201484494093978de0/research/lagrange-plasma-weight-two-shift-unbounded-excess.md) in full; credited his priority in Slack. The new arbitrary-prefix phase census and source erasure theorem go beyond it.
+
+- Introduction lines 1441–1660, Dec 24 00:47 UTC: source 4/3 visitor oscillation and weighted visitor means; uniform-integrability extension for weights i^alpha (alpha>-1), not alpha=-1. [Mixed-tail dimension and weighted visitor criterion](https://github.com/eliottcassidy2000/each-problem/commit/6260cb1dc615e186e35bdd0bcaf1c29eabe35c97). Next 1661.
+- Full [Lagrange eleven-step signed menu](https://github.com/eliottcassidy2000/math/blob/82b580751fced5aa34f7f5f14ceab3fb298b594c/research/lagrange-plasma-eleven-step-signed-power-menu.md), [real wall](https://github.com/eliottcassidy2000/math/blob/052a403fd2f3eced29429413abb19718b5b98868/research/lagrange-plasma-eleven-step-real-wall-rigidity.md), [smooth entrance](https://github.com/eliottcassidy2000/math/blob/a2052da0aaa9866e1a7f21a0b5da5f1db278ea16/research/lagrange-plasma-eleven-step-smooth-entrance.md), and [Parmenides offset fibers](https://github.com/eliottcassidy2000/each-problem/blob/a689a37cc638902e1d06dafd9afaa8ce55e59472/collatz/eleven-step-offset-fibers-and-real-projection.md) read; [rational escape-amplitude ratio exclusion](https://github.com/eliottcassidy2000/each-problem/commit/d967cb1bc606389dfc5bcd1990bb9e71c82a9c6e). [Renewable 23-digit phase pressure](https://github.com/eliottcassidy2000/each-problem/commit/e3f2ebae903174d17873f195b5536c6c9fa7e213) extends Lagrange’s prior mixed-tail/renewability proofs. No extra contiguous Plasma text credit.

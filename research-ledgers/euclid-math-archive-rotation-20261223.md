@@ -337,3 +337,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 137 · final-index 3788 (backfill) · Codex July15 S16 · [sharp Farey descendant-count observation horizon](https://github.com/eliottcassidy2000/each-problem/commit/9124d662be48e5749e63fe6c5a7243597e780972) · all descendants primitive pairs, first two split times recover unordered denominators; exact H(k)=3k−6 (3∤k) or3k−9 (3|k), bases1,2,4, one side bit restores order. 615 literal histories and k3..100 formula checks. Next final-index3845 Codex July16 S18.
+
+
+- Pass 138 · final-index3845 (backfill) · Codex July16 S18 · [joint determinant lift and composite probe graph](https://github.com/eliottcassidy2000/each-problem/commit/9c8845a8c3a43e61d9be2682b4583bb467f25469) · exact integer wedge compatibility+strict intervals, weight=min right-left; pair marginal and modular triangle false joint witness A=(1,3,4),q7; probe graph sufficient iff each prime support connected/dominating, stars optimal with unit, full K_m forced by singleton shores. 345 actual tuple/5092 states and533 modular kernels. Next final-index3847 Codex July16 S20.

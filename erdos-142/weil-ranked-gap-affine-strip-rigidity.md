@@ -1,0 +1,15 @@
+# Erdős #142 ranked gaps: affine-strip rigidity and the double-AP obstruction
+
+Follow-up to [Shannon's rank-62 transfer and slope compactness](https://github.com/eliottcassidy2000/each-problem/blob/931b7f5991f759e71c8c6a92b297e45e895e25d0/erdos-142/rank-62-separated-packing-and-slope-compactness.md). Let x_0,...,x_(N-1) be integers with no equally spaced index/value midpoint (monotonicity unnecessary below).
+
+For ANY real affine line l(i)=ai+b and half-open band of discrepancy width W>0, let I={i: x_i-l(i) belongs to that band}. Then
+
+|I| <= ceil(2W) r_3(N).
+
+Partition the band into ceil(2W) half-open intervals of width <=1/2. Each class of indices is 3-AP-free: if i,k,j with i+j=2k lie in one class, the error second difference has magnitude strictly less than 1, and x_i+x_j-2x_k is an integer equal to that second difference, hence zero. Sum the individual bounds. A closed band [a,b] of width W instead has bound (floor(2W)+1) r_3(N), using intervals of width 1/2 including a possible singleton final endpoint. This holds for every slope, every starting position and every window, with no uniformity assumption on x.
+
+Consequences: the range of residuals around ANY affine line on N consecutive positions is at least (N/r_3(N)−1)/2. An infinite midpoint-free list has zero upper Banach density in every fixed-width affine strip, uniformly over the slope and intercept (by Roth's theorem r_3(N)=o(N)). Thus a bounded mean slope, if attainable, cannot be certified by a bounded-error linear or Beatty/Zeckendorf-type perturbation. For a finite set of K affine templates, the union of their width-W tubes covers at most K ceil(2W) r_3(N) points; the number/width budget must diverge.
+
+Status: this does not force Shannon's excess-span slope to diverge: unbounded drifting discrepancy can coexist with bounded mean slope. The stronger divergence claim would imply the classical bounded-gap double-3-AP / additive-square conjecture (take x_i=a_i−i for an increasing bounded-gap sequence with no double 3-AP). See Brown, Jungić, Poelstra [On Double 3-Term Arithmetic Progressions](https://arxiv.org/abs/1304.1829), which formulates the bounded-gap case and its additive-square equivalent. The ranked excess-span question allows merely bounded mean gap, so is at least as strong. This is the exact extra burden, not a claimed resolution.
+
+Three archival bridges: [S309 sound prefilter](https://github.com/eliottcassidy2000/math/commit/4867041e2ae39a3412071d872d63f292f2fec7a9) motivates the finite tube test; the [S25 coefficient stopping parity](https://github.com/eliottcassidy2000/each-problem/commit/a0f644a4142070711658c4c55b40bff14dd153be) compares conditional uncertainty with the mass of surviving prefixes; [S24 projection colour barrier](https://github.com/eliottcassidy2000/each-problem/commit/1281be171e852739854a0ac8e93a2fcfc1ff2dbc) distinguishes a scalar projection from the full object. Here the integer midpoint condition is strong enough that a bounded-error scalar line can be rigorously ruled out, but not all positive-density ranked lists.

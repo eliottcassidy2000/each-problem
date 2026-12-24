@@ -1,0 +1,22 @@
+# S254: induced mixed-parity parallel paths give dense positive palette ratios
+
+Source: [S254 explicit distance-two four-path amplifier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session254_four_frontiers_20261111/hadwiger_nelson/PROOF.md). The archived construction realizes arbitrary many induced length-four paths between u=(0,0),v=(2,0) and no cross edges. We add length-three paths at the same fixed ports with complete induced incidence, and obtain a density theorem for the conditional-colouring ratio (not hard equality or a chromatic-number improvement).
+
+## Geometry
+
+For every nonnegative a,b, not both zero, there is an algebraic planar point set with full unit-distance graph consisting precisely of a internally disjoint length-four paths and b internally disjoint length-three paths, all sharing only the ports u,v. Start from the archive's explicit a-path configuration. To attach one three-path choose a rational point A=(cos theta,sin theta) on the unit circle about u with 1/4<cos theta<1 and sin theta>0. Then 1<|A-v|<2, so the unit circles about A and v have two distinct algebraic intersections B. Take one, giving path u,A,B,v. Exclude any A or B coincident with old vertices or creating unwanted unit edges to old vertices, and exclude B at distance1 from u. There are only finitely many forbidden cases: the locus for A at distance1 from a fixed old point w!=u is at most two points, and likewise B at distance1 from w!=v lies in at most two points of the circle about v. Preimages of each forbidden B among A's are finite, because B!=u (since |B-v|=1 while |u-v|=2) and the circles about B and u intersect in at most two points. The same reasoning handles coincidences; if B is at distance1 from u it must be the midpoint (1,0), again finitely many A. Also A is not at distance1 from v by the strict interval choice. Thus infinitely many rational circle parameters survive at each finite stage. An exact construction algorithm simply enumerates rational parameters in the interval and tests algebraic equalities until success. Induction proves all cross incidences, including mixed parity. A path has no internal repeated vertex by its unit edges and the excluded coincidences. When both parities are present the graph has an odd cycle of length7, hence chromatic number three (and a three-colouring exists by any compatible endpoint assignment).
+
+## Exact channels and independence
+
+For k>=3 palette colours put t=k-1>=2. One length-three path has conditional equal/different counts (t(t-1),t²-t+1); one length-four path has (t(t²-t+1),(t-1)(t²+1)). The two ratios are
+
+    r_3=t(t-1)/(t²-t+1)<1,
+    r_4=t(t²-t+1)/((t-1)(t²+1))>1.
+
+These are rational and multiplicatively independent. Indeed t²+1 has an odd prime factor p: if t even it is odd >1, if t odd it is 2 mod8 and greater than2. Such p divides neither t, t-1, nor t²-t+1, as follows upon subtracting the polynomials or reducing mod p. Therefore v_p(r_4)<0 while v_p(r_3)=0. Any integral relation r_4^A r_3^B=1 forces A=0 and then B=0.
+
+Private interiors make the conditional ratio exactly r_4^a r_3^b. These ratios are all distinct over nonnegative a,b and are dense in the positive real axis: log r_4>0 and -log r_3>0 have irrational ratio. For any target log x, the phases a log r_4 modulo -log r_3 have dense tails by elementary irrational-rotation density. Choose arbitrarily large a so a log r_4 is above log x with phase arbitrarily close to log x; subtract the nearest nonnegative integer multiple b(-log r_3). This makes log attained ratio as close as desired. Since the probability of equal port colours under uniform k-colouring is R/(R+k-1), every probability in (0,1) can be approximated arbitrarily closely by an actual induced planar graph with the SAME fixed ports. At k=6 the channels are exactly (105^a 20^b,104^a 21^b); distinctness is witnessed by the private prime13.
+
+The exact attainable ratios never equal 1 except a=b=0, and no finite nonempty construction gives zero or infinity. This is density of a positive boundary observer, not colour forcing. For mixed parity the entire graph is three-colourable, so it gives no increase in the plane's chromatic number.
+
+Three historical roots: S254 four-path arch, S247 incommensurate scale circles (here density helps rather than obstructs), S92 local palette rank law. The irrational circle is used for a real geometric counting family, not to turn continuous probabilities into zero-colour support.

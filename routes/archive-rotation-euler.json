@@ -2979,9 +2979,13 @@
     {
       "session": "opus:2026-03-15:S90o",
       "path": "chan-pak/archive-20260315-metallic-shadow-spectral-separation.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90p",
+      "path": "chan-pak/archive-20260315-cubic-metallic-memory-exact-gap.md"
     }
   ],
-  "next": "c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6",
+  "next": "a5ba62398ce7b4c1adf524f39a6466cf1159fdc1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3002,7 +3006,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90p",
+  "next_session_id": "kind-pasteur:2026-03-16:S113",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

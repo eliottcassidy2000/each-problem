@@ -711,10 +711,18 @@
       "output": "tournament-reconstruction/shannon-opus-20261104-s72-cyclic-orientation-deck-observer.md",
       "commit": "02bf8592036224dd09e7e5bf0f3221874fb59660",
       "proof": "Every cyclic orientation sector from merged deck plus hc; mixed-sector integral ideal index two exactly at even powers of two; central Catalan valuation."
+    },
+    {
+      "index": 5194,
+      "raw_index": 5199,
+      "id": "opus:2026-11-04:S73",
+      "output": "chan-pak/shannon-opus-20261104-s73-lorentz-prime-power-projective-angular-spectrum.md",
+      "commit": "ca75d04f9af5d527a7f5363ead82a80e13ed3df1",
+      "proof": "Projective Lorentz incidence Gram all p^k, exact angular wavelet singular values and valuation mixture; physical finite triple bank."
     }
   ],
-  "next_index": 5194,
-  "next_id": "opus:2026-11-04:S73",
+  "next_index": 5195,
+  "next_id": "opus:2026-11-04:S74",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -743,6 +751,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5199,
+  "raw_next_index": 5200,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

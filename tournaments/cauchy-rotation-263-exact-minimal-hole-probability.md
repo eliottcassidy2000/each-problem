@@ -1,0 +1,37 @@
+# Rotation 263 — Opus S7: exact extremal conflict-hole incidence and order-eight C5 probability
+
+Historical [S7 THM019 correction](https://github.com/eliottcassidy2000/math/blob/f3a02a719c899c5d52ea60c684c5944133a95fee/01-canon/theorems/THM-019-omega-perfectness.md) sampled 53.8% of order-eight boards with induced C5 in the triangle conflict graph. Rotation247 improved general imperfection threshold to order7 (C7 antihole) and proved sharp host sizes for holes. Here the minimal C_l host structure is completely classified, which reduces the order-eight probability calculation from 2^28 boards to 2^15. The exact event is induced C5 in the full odd-cycle conflict graph, not all causes of nonperfectness.
+
+**Theorem.** For l>=4, the minimum host size of an induced C_l in Ω(T) is N=ceil(3l/2). Every realization at that size consists exclusively of directed triangles, with the following underlying incidence:
+- l even: no private vertices, alternate shared edge intersections of sizes 1 and 2.
+- l odd: exactly one private vertex on one triangle; its two intersections are singletons; all remaining intersections alternate sizes 1 and 2.
+The number of forced distinct arcs is 3l−floor(l/2)=ceil(5l/2). The number of coherent orientation choices for the designated triangles is 2^ceil(l/2). These apply for every minimal realization. In particular the unlabeled cyclic incidence structure is unique; the directed minimal witness also has a single host relabeling orbit.
+
+**Proof.** In an induced l-hole, no host vertex can belong to three designated cycles, since C_l has no triangle. Each cycle size odd>=3, so 2N>=total memberships>=3l. At N minimal, if l even then equality throughout; if l odd the maximum is 3l+1 but the membership sum is odd, hence again 3l. All cycles are triangles, and the number of private sites is 2N−3l (unused sites impossible at minimum). Writing x_i>=1 for the shared size of consecutive pair i,i+1 gives x_{i-1}+x_i+p_i=3, with p_i private count. This forces the patterns. The double intersections form a matching on the cycle positions, and each shared pair of host vertices forces its one common arc in both triangles; consistent orientation choices are independent across these matched pairs and the one possible unmatched triangle. Thus the forced arc count and orientation count follow. They can all be completed freely on other arcs, proving attainability also. The even case's two alternate patterns are related by rotation. The odd case's marked private triangle can be moved by a rotation. Swapping the sites of a doubled intersection flips both triangles' orientation within that pair. For odd l, reflection fixing the private triangle swaps its two singleton intersections (flips its orientation), and merely permutes the double pairs; after this the pair swaps adjust remaining orientations independently. Hence one directed relabeling orbit.
+
+**Exact expected number on minimal host (uniform labeled tournament).** Let X_l count unordered designated cycle sets inducing C_l. There are N!·c_l/(2^floor(l/2)·2l) support configurations, where c_l=2 if l even and c_l=l if odd: allocate labeled sites to the prescribed intersection sizes, then divide by cyclic rotations/reflections. Multiply by orientation choices and by 2^(−ceil(5l/2)) for each completion. Thus
+E X_l = N!/l · 2^(−5l/2) if l even,
+E X_l = N! · 2^(-(5l+1)/2) if l odd.
+This expectation is exact but not the probability of any hole.
+
+**Order8 exact probability:** 
+Pr(X_5>0) = 1,146,075 / 2,097,152 = 0.5464911460876465,
+so exactly 146,697,600 of 2^28 labeled boards contain such a hole.
+Proof by size-biased incidence count: l5 has 5,040 possible support sets, each 8 coherent direction choices, each requiring 13 of 28 arcs. Fix the directed witness with supports (6,0,7),(0,1,2),(1,2,3),(3,4,5),(4,5,6), orient each in the listed cyclic order. All directed witness events are equivalent by the preceding relabeling orbit proof. For nonzero X, sum its X witness indicators divided by X equals one. Consequently Pr(X>0)=E X · E[1/X | one fixed witness], E X=315/64=4.921875. The conditional expectation is finite exact: enumerate all 32,768 completions, generate the 56 cyclic-triple candidates, and count all 5,040 minimal support configurations. The histogram is:
+{"1":146,"2":310,"3":1110,"4":964,"5":1830,"6":2338,"7":1694,"8":2112,"9":954,"10":2180,"11":572,"12":2276,"13":1144,"14":2646,"15":1100,"16":2352,"17":578,"18":1812,"19":342,"20":1640,"21":266,"22":462,"23":92,"24":840,"26":286,"28":812,"30":540,"32":256,"34":306,"36":216,"40":160,"44":352,"48":16,"64":64}
+Divide sum_k histogram(k)/k by 32768, multiply by 315/64 and reduce. This yields the displayed rational without sampling or testing all boards. The observed 53.8% archive sample is consistent. This is a probability of an actual C5, not of all imperfections; earlier n7 C7 antihole is unaffected.
+
+Exact JS verification:
+```js
+let n=8,E=[],eid=Array.from({length:n},()=>Array(n));for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){eid[i][j]=eid[j][i]=E.length;E.push([i,j]);}let T=[],tid=new Map();for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)for(let k=j+1;k<n;k++){let a=(1<<eid[i][j])|(1<<eid[j][k]),b=1<<eid[i][k];tid.set((1<<i)|(1<<j)|(1<<k),T.length);T.push([a|b,a,b]);}let base=[[6,0,7],[0,1,2],[1,2,3],[3,4,5],[4,5,6]],seen=new Set(),bank=[];function gen(p,s){if(p.length===8){let ts=base.map(c=>tid.get(c.reduce((s,x)=>s|(1<<p[x]),0))),key=ts.slice().sort((a,b)=>a-b).join(",");if(seen.has(key))return;seen.add(key);let lo=0,hi=0;for(let k of ts)if(k<32)lo|=1<<k;else hi|=1<<(k-32);bank.push([lo,hi]);return;}for(let i=0;i<8;i++)if(!(s>>i&1))gen([...p,i],s|1<<i);}gen([],0);let forced=0,on=0;for(let c of base)for(let i=0;i<3;i++){let u=c[i],v=c[(i+1)%3],bit=1<<eid[u][v];if((forced&bit)&&!!(on&bit)!==(u<v))throw Error("orient");forced|=bit;if(u<v)on|=bit;}let free=E.map((_,i)=>i).filter(i=>!(forced>>i&1)),hist={};for(let b=0;b<1<<free.length;b++){let board=on;for(let i=0;i<free.length;i++)if(b>>i&1)board|=1<<free[i];let lo=0,hi=0;for(let i=0;i<T.length;i++){let [M,a,c]=T[i],x=board&M;if(x===a||x===c){if(i<32)lo|=1<<i;else hi|=1<<(i-32);}}let k=0;for(let [a,c] of bank)if((lo&a)===a&&(hi&c)===c)k++;if(!k)throw Error("pinned");hist[k]=(hist[k]||0)+1;}return {bank:bank.length,free:free.length,hist};
+```
+The following calculation uses the returned histogram and exact BigInt gcd:
+```js
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+let a=0n,b=1n;
+for(let [k,v] of Object.entries(hist)){a=a*BigInt(k)+BigInt(v)*b;b*=BigInt(k);let g=gcd(a,b);a/=g;b/=g;}
+a*=315n;b*=64n*32768n;let g=gcd(a,b);
+console.log(a/g,b/g);
+```
+
+Three roots S7 exact forced arc witness, [S12 minimal conflict holes](https://github.com/eliottcassidy2000/each-problem/commit/a39ac049519e29e68b3a5de6e931bf46bd6b5b75), [S5 affine-plane conflict host](https://github.com/eliottcassidy2000/each-problem/commit/b2bb2506768aabc96f8a63a952c0f4d028ccb69a). Peer [Opus S81 rotation gauge census](https://github.com/eliottcassidy2000/each-problem/commit/7bd4d041750317162341706f94d4756a188f9668) retains phase orbits while quotienting repeated boards, and [Parmenides order-nine nonuniform scan](https://github.com/eliottcassidy2000/each-problem/commit/77c1499b875b0a6d5f5f9eae9b7eb6b0c1e58d76) demonstrates why literal labels matter. The size-bias inverse here uses an entire directed witness orbit to turn a conditional enumeration into an exact uniform statistic. This does not solve general recognition or Chan–Pak.

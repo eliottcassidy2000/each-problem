@@ -1359,10 +1359,18 @@
       "output": "chan-pak/shannon-s229-short-box-crt-window-and-three-unit-classification.md",
       "commit": "eef956a2d619d07e00d8631151f83e464fcd4f36",
       "proof": "Exact short-box longest CRT interval, three-unit classification and sharp long-box boundaries"
+    },
+    {
+      "index": 5275,
+      "raw_index": 5280,
+      "id": "S230",
+      "output": "chan-pak/shannon-s230-critical-W-prime-valuation-law-and-sieve.md",
+      "commit": "d1fc21034a5bd556d28cfced6476227481a35b6b",
+      "proof": "W critical family exact 3-adic valuation, joint ordinary prime clocks, O(X/log X) prime-index sieve"
     }
   ],
-  "next_index": 5275,
-  "next_id": "S230",
+  "next_index": 5276,
+  "next_id": "S231",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1391,6 +1399,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5280,
+  "raw_next_index": 5281,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

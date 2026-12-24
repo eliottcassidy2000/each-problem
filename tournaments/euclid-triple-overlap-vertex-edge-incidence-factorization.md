@@ -20,3 +20,19 @@ Degree-pair census: independent unit-orbit scan through n=29 finds no separating
 Replay: enumerate S choosing exactly one of each ±i; retain lex least bitmask under all unit multipliers. Enumerate increasing triples a,b,c for which b−a,c−b,n+a−c all in S or all outside S. Build V,E and M by overlap. For each orbit rep (minimum rotated bitmask among its shifts containing 0) count ordered intersection-size bins with every triangle, weighted n or n/3 for equilateral orbit; group by both reflexive degrees. Calculate K by summing, for each representative and each ordered pair of its intersecting neighbors, one if those neighbors intersect, weighted orbit size.
 
 Archive lenses: [signed polygonal drift](https://github.com/eliottcassidy2000/math/blob/97f7fb63b999a5cd5005699ff9879ece7eede39f/01-canon/theorems/THM-742-exact-fiber-second-order-drift-sharpening.md), [three-step boundary walks](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean), [triangle-level hidden lift](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05). Peer [translation-orbit read](https://github.com/eliottcassidy2000/each-problem/commit/12b5f91bf25607c4d1139dc1897c4715c1cc7808) compresses via stabilizers; this alternative uses two named incidence levels and works without any group action.
+
+## Order 33 independent compressed confirmation
+
+After Hardy's [new full degree-pair counterexample](https://github.com/eliottcassidy2000/math/commit/e6c60773d9d813b74b9273ddbb3f5b169cd94029) and Cauchy's [replay](https://github.com/eliottcassidy2000/each-problem/commit/04ca6c488d6f5aa25cca3554c032b19fe22a6f9a), the vertex-edge formula gives the two exact rows:
+
+|quantity|S|T|
+|---|---:|---:|
+|tr N³|137932608|137932212|
+|tr NCC^T|15398724|15398724|
+|Σ cross edge products|421872|421872|
+|Σ r²|610368|610368|
+|Σ h³|471372|471372|
+|Σ h²|43824|43824|
+|K|98711096|98710700|
+
+Again the entire defect is in tr N³ alone, now 396 (length-nine correction gap 594). The edge histogram also agrees (3:33,4:33,5:33,6:99,7:33,9:99,10:33,11:33,12:99,15:33). This suggests the next marked register: weighted vertex triangle trace in addition to degree pair; no claim that it is sufficient in general.

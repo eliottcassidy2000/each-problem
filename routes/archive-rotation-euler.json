@@ -2535,9 +2535,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S110",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s110-pinned-fourier-specialization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S110b",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s110b-pinned-linear-marks.md"
     }
   ],
-  "next": "04fd3a640f2d33167df266d6856caa875916fa45",
+  "next": "19443d9b5f048c38fd18d59f194a0269928c3a89",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2558,7 +2562,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S110b",
+  "next_session_id": "kind-pasteur:2026-03-14:S110c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,18 @@
+# Resolvents for oriented degree-two chains on a defect-one core
+
+This refines the [connected defect expansion](https://github.com/eliottcassidy2000/each-problem/commit/e9bc0cf4c62a61bc44194bc677b478e51f03109c). Set T=tA/n, and write R(X)=X(I−X)⁻¹. Fix the wiring at the branch vertices: specify which incident half-edges are joined through the interior of the same original path, which end there, and on which core chains there is at least one bivalent break. Unbroken through circuits are excluded, since the input components are paths. Then each chain can be summed by a resolvent, with the lengths of the remaining paths coordinated by parity marks.
+
+Each original path meeting a branch has a parity mark ε=±1, averaged once per path, not independently per chain. Multiply each of its edges by ε before averaging. In the following formulas take a reference direction along the chain, and multiply ε by −1 on any fragment whose path direction opposes that reference. Write α,β for the resulting signs on the left and right fragments.
+
+* An unbroken chain contributes R(αT), evaluated between its two endpoint labels. Its two ends belong to the same directed path.
+* A broken chain contributes
+  `−R(αT) (I−T²)(I+T²)⁻¹ R(βT)`,
+  evaluated between the same labels. The signs can be independent but need not be: both fragments may belong to the same path via the other chains.
+
+To verify the second formula first allow exactly one break: the two fragments have positive lengths, and the identified endpoint pair gives Möbius weight −1. With j extra full runs between the two ends there are j+1 breaks. Every full run has even length ≥2 and two orientations which give the same product. Its matrix sum is 2T²(I−T²)⁻¹; one new break supplies a minus sign. Labelled middle runs cancel against their factorial in the labelled-path expansion. Summing over j gives the displayed rational factor. These are formal power series, so this argument does not require convergence of the intermediate geometric series at t=1.
+
+The chain sum uses ordinary matrix products internally. Across chains the endpoint labels are shared: take the product of their entries at the same marked endpoints and only then sum those endpoint labels. On a figure eight both chains read the same diagonal label; on a theta all three read one named pair; on a dumbbell the two diagonal reads are linked by the off-diagonal chain. In the normalized homomorphism convention each inserted degree-two vertex contributes the usual factor 1/n, so each summed chain of length L contributes n(T^L)_ij before averaging the remaining branch labels. Branch-local Möbius weights, path orientation factors for paths meeting branches, and core symmetry factors are separate from the chain factors stated here.
+
+Since ‖A/n‖≤1/√2 for skew tournament signs, these rational chain factors have no pole on |t|≤1. This sums the orientation and break lengths on a fixed wiring. It does not establish the needed o(1/n) estimate on the omitted higher-defect terms of the Hamilton polynomial.
+
+Archive parallels: [Toda’s two-state transfer](https://github.com/eliottcassidy2000/math/commit/b828c0dfed84ee0c215daf221ffff75d62a9f52a), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), and [exact gap-race wall swaps](https://github.com/eliottcassidy2000/math/blob/b432c9df5bfea9fa22b8f80a87c0b21303e083b4/05-knowledge/hypotheses/HYP-1995-lrc-exact-gap-race-wall-ledger.md) respectively motivate a small transfer, joint endpoint evaluation, and distinguishing the sign of a fragment from its length.

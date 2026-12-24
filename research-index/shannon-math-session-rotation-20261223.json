@@ -1967,10 +1967,18 @@
       "output": "elliptic-curves/shannon-kps-s30-binary-module-linear-primary-interaction.md",
       "commit": "29351046411e32ecb0160d033b94310394bfdca2",
       "proof": "Full characteristic and nonlinear primary laws; all-even full similarity; singleton/TT2 mixed linear primary explicit Schur seam; two rungs sharp at 7, 6400 checks."
+    },
+    {
+      "index": 5351,
+      "raw_index": 5356,
+      "id": "S290",
+      "output": "chan-pak/shannon-s290-reciprocal-laurent-hankel-transport.md",
+      "commit": "c0214fa9e89ee84153e55188793dd6c679c3f842",
+      "proof": "Exact Laurent reciprocal moment functional, PSD iff two Stieltjes banks, inverse on positive measure carrier, finite Hankel congruence and determinant; 1920 exact checks."
     }
   ],
-  "next_index": 5351,
-  "next_id": "S290",
+  "next_index": 5352,
+  "next_id": "S291",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1999,6 +2007,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5356,
+  "raw_next_index": 5357,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

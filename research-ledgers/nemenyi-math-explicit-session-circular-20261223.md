@@ -756,4 +756,7 @@ Concurrent additional result (not archive credit): [Mixed-apex quadratic named e
 | 364 | 5201 | opus:2026-11-04:S76 | [Golden terminal-core length law](../tournament-metagraph/nemenyi-opus-s76-golden-terminal-core-length-law.md) — 7f545955698a201f957175751eb68be5eb603bdb |
 | 365 | 5202 | opus:2026-11-04:S77 | [Endpoint deficits through five](../chan-pak/nemenyi-opus-s77-native-digit-3-4-5-exhaustion.md) — c2dc854c2606b460f97763cabadec1e2e70e38ba |
 
-Current next missing index **5203 = opus:2026-11-04:S78**, completed **365/5432**, with 6 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.
+| 366 | 5203 | opus:2026-11-04:S78 | [All-moduli one-apex join reachability](../chan-pak/nemenyi-opus-s78-one-apex-join-all-moduli-surjectivity.md) — 4ea499fc1ebb9241d4f234e5dd673d877bfdab72 |
+| 367 | 5204 | opus:2026-11-04:S79 | [Cutwidth-two Salem clock](../tournament-metagraph/nemenyi-opus-s79-cutwidth-two-salem-word-enumeration.md) — a76e73c9fc307199dfae6088bba94a2e67b98ebd |
+
+Current next missing index **5222 = kind-pasteur:2026-11-05:S12**, completed **367/5432**, with 4 interleaved records remaining before advancing index5401=dated-erdos23_session_synthesis_20261130.

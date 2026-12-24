@@ -1815,9 +1815,13 @@
     {
       "session": "opus:2026-03-07:S46f",
       "path": "tournament-tiling/archive-mar07-opus-s46f-certified-burnside-shells.md"
+    },
+    {
+      "session": "opus:2026-03-07:S46g",
+      "path": "tournament-tiling/archive-mar07-opus-s46g-all-order-burnside-expansion.md"
     }
   ],
-  "next": "bf4d1dce180100bbb9c8c53cdc55f579f968a12e",
+  "next": "agents/broadcast/archive/MSG-090-from-kind-pasteur-2026-03-08-kind-pasteur-s39b-trace-formu.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1838,7 +1842,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S46g",
+  "next_session_id": "kind-pasteur:2026-03-08:s39b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

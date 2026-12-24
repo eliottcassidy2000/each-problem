@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2453,
-  "next_id": "codex:2026-06-27:S263",
+  "next_index": 2454,
+  "next_id": "codex:2026-06-27:S264b",
   "completed": [
     {
       "index": 2283,
@@ -2236,6 +2236,19 @@
         "6908db4486b4c42911a1c8d9990e6067e415ab11",
         "aaf4f76a7c902fc7952e2330b30312580a741c12",
         "96e91fcd5da84fc2484c4a987ce5266c71b95c24"
+      ]
+    },
+    {
+      "index": 2453,
+      "id": "codex:2026-06-27:S263",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02453-s263-cyclotomic-torsion-ratio-exclusion.md",
+      "commit": "15ff64e7824fae158baca2c1b3733aae5b2a3130",
+      "proof": "All 4096 k>=8 sector rows simple roots, no nontrivial torsion ratios; exact finite cyclotomic reduction for 56 orders phi<=30, 284684 checks; nonreal angles irrational multiples pi",
+      "support": [
+        "ff2dc510e3b33a7c3660f4b5d652408f47b67223",
+        "41ac91b51634213817bad8b0d444624253795de7",
+        "6653ef8f93d24abcd1b7d70eb557cac0da568e78"
       ]
     }
   ],

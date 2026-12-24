@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **221/7425**. Next expanded **6157**, base 1455 fermat_fields_moore_gram_and_pollock_lifts_20261126. Wrap at 7424→0 until 5936.
+Completed **222/7425**. Next expanded **6158**, base 1456 figurates_local_global_carry_and_norm_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -247,3 +247,4 @@ Completed **221/7425**. Next expanded **6157**, base 1455 fermat_fields_moore_gr
 | 6154 | 1452 | conjectures_io_crosswalk_borsuk10_20261126 | [Spherical three-color and diameter join exclusion](https://github.com/eliottcassidy2000/each-problem/commit/271e4908ec9a108b0f00750e0d445884f7efe3b4) |
 | 6155 | 1453 | euler_zigzag_minimum_matching_and_hidden_flip_20261126 | [Euler matching dyadic tariff](https://github.com/eliottcassidy2000/each-problem/blob/9b1b9625c38a70fb90ce52dfb1db0f5333504d08/chan-pak/fermat-s6155-euler-matching-contrast-dyadic-tariff.md) |
 | 6156 | 1454 | extra_flavor_baryon_keller_boundary_20261126 | [Baryon special fiber primary decomposition](https://github.com/eliottcassidy2000/each-problem/commit/e50e9161a89d93ec03900867a1cefb2f31d5b1cb) |
+| 6157 | 1455 | fermat_fields_moore_gram_and_pollock_lifts_20261126 | [Three missing star Gram cycle decoder](https://github.com/eliottcassidy2000/each-problem/commit/074f6744e61b91e2c9b678423f05131ea758f9bd) |

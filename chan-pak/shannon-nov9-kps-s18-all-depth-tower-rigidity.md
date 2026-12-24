@@ -7,7 +7,7 @@ The archived [THM-5070 port-chain transfer](https://github.com/eliottcassidy2000
     M = [[1,3,0],[0,0,1],[1,1,0]],
     v = (3,1,2),
 
-Mv=2v. The original bounded-order-four word search checked length at most four.
+Mv=2v. The original S18 bounded-order-four word search checked length at most four. The chronologically later [Session236/THM-5080](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session236_chanpak_offsets_orbits_20261109/last_letter/PROOF.md) already proved all-word rigidity for the 57 order-at-most-four matrices. The new enlargement here is the full 271-matrix order-at-most-five bank, with its exact second return matrix.
 
 **Theorem.** Let W be any finite product of actual port-block matrices with block order at most five. Then Wv is parallel to v if and only if EVERY letter of W is one of M,M²,M³,M⁴,M⁵. In particular W itself is a tower power. There is no restricted word-length assumption. This is a statement about this finite block dictionary's projective direction, not about its ordinary target-state orbit.
 

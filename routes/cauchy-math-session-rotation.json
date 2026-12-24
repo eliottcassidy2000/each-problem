@@ -710,11 +710,15 @@
     {
       "id": "kind-pasteur:2026-11-13:s27s2",
       "commit": "c4a9f0b77d6b51280264b2fece56cb0d0c8622f2"
+    },
+    {
+      "id": "kind-pasteur:2026-11-13:S28",
+      "commit": "a3f25f191f938804756ad44fa008b5d94aab5ba5"
     }
   ],
-  "next_id": "kind-pasteur:2026-11-13:S28",
-  "next_index": 5348,
-  "coverage_note": "170/5413 consecutive unique historical sessions verified, source read-only; November 13 KPS S27/S28 close-out one-apex chart Mersenne classification. Next kind-pasteur:2026-11-13:S28.",
+  "next_id": "kind-pasteur:2026-11-13:S29",
+  "next_index": 5349,
+  "coverage_note": "171/5413 consecutive unique historical sessions verified, source read-only; November 13 KPS S28 self-converse leaf weighted inventories and CLTs. Next kind-pasteur:2026-11-13:S29.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -737,5 +741,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "10f8bd797e6d0563567f4b952144a842c557c861"
+  "next_source": "6d9b8a067d1356b203f15bc997d57140bce94d1c"
 }

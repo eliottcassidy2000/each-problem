@@ -495,3 +495,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - 207 / final-index 3918 — opus July 16 S333 (THM-932). Sharp primitive discrepancy constant and all-dilation phase-uniform source 7+6 witness for d>=2; mass floor positive d>=18, actual exact desert cutoff. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/6178883b5902c6882442d5034f00588df78c8de9). Next S334.
 
 - 208 / final-index 3919 — opus July 16 S334 (THM-936). Translated AP13 exact minimum-denominator distribution through28, CRT enumeration 10,810,800, unbounded witness cost despite clearance→1/2. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/b3d968ff12a0ec8e69fb3fc15f0cac95dd1d0c31). Next boxeph July17 S59.
+
+- 209 / final-index 3920 — boxeph July 17 S59. Exact finite Bernoulli cross-mean, unit-difference sign determined by prime support parity; singleton frame sign/mass law. 11,324 exact arithmetic checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/36c366ef7b7074964d021aea2bcaea8c4a79646b). Next S60.

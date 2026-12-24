@@ -890,11 +890,15 @@
     {
       "id": "S334",
       "commit": "995bf650e3d6f42d905acdc00eb892d3cc7b7d67"
+    },
+    {
+      "id": "S335",
+      "commit": "e484834e3c1afa0ee34bbbeb8ffc55136b052da0"
     }
   ],
-  "next_id": "S335",
-  "next_index": 5393,
-  "coverage_note": "215/5413 consecutive unique historical sessions verified; S334 sharp primitive smooth antichain entropy, linear-log almost-everywhere term cost. Next S335.",
+  "next_id": "S336",
+  "next_index": 5394,
+  "coverage_note": "216/5413 consecutive unique historical sessions verified; S335 exact many-hub gauge second moment and Poisson seam-sharing asymptotic. Next S336.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -917,5 +921,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session335_three_slot_forests_pythagorean_addresses_20261114"
+  "next_source": "05-knowledge/results/session336_overlap_inverse_and_intercyclic_20261114"
 }

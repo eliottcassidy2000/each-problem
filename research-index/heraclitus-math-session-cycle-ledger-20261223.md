@@ -68,3 +68,5 @@ Completed **40/5413**. Next **842**, raw843, kind-pasteur:2026-03-22:S20by, sour
 |40|841|[S20bx](https://github.com/eliottcassidy2000/math/commit/edc2bf3b89ea8217546158e7c4d7b1e57747f4e1)|[Exact Hamming-two transporter sum and weighted cross-collision identity](https://github.com/eliottcassidy2000/each-problem/commit/525a0cc991f7d4b2899ef54c071ffb3bd987089f)|
 
 |41|842|[S20by](https://github.com/eliottcassidy2000/math/commit/40f46cca5c39fb04df8035d317cbdbbc41fe1ebc)|[First strong symmetric level edges, exact n=7 census, unbounded connectivity/symmetry](https://github.com/eliottcassidy2000/each-problem/commit/90fa93918869a86e581cc74801348dc8c151ca79)|
+
+|42|843|[S20by-final](https://github.com/eliottcassidy2000/math/commit/07c2d0ad97a44848d553dee81f921ca8082f8dfc)|[Simple edit metagraph Gaussian bulk, quantitative exceptional-rank comparison](https://github.com/eliottcassidy2000/each-problem/commit/e871eaaf9ac9e7c988db5ffa550d92330bd8a329)|

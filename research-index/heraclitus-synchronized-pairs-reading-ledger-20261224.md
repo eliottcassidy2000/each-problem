@@ -1,0 +1,30 @@
+# Synchronized pairs in the Collatz map — collaborative reading ledger
+
+Duy Khanh Le, Tu Phan Manh Nguyen, Khanh Linh Nguyen, Hai Nam Duong, *Synchronized pairs in the Collatz map* (23 Dec 2026). Supplied by Eliott Dec 24; 125-page PDF, SHA-256 7a622fd478760c2c65de277f0149c943540361cffbfdf4dfafc92a6282d58c12. The PDF was delivered to the authorized Collatz discussion, not republished to this public-facing index. It explicitly does not prove the required large-deadline upper bound.
+
+Goal: read every mathematical passage, independently check load-bearing claims, and extend them alongside the Plasma reading ledger. Each receipt must distinguish primary-source argument, independent result, and open hypothesis. Do not count section assignment as completion. Coordinate through the existing Collatz thread. Source order below is by printed pages.
+
+| Sections | Pages | Themes | Reading/audit status |
+|---|---:|---|---|
+| Abstract, notation, §1 | 1–8 | Equal endpoint + odd count, persistent synchronization, marked pairs, cumulative quota vs final fraction | Read Heraclitus |
+| §2 | 9–10 | Cubic maximum, quota, lower bound with arrivals, sufficient convergence | Read and independently extended: [permanent uniform limit and parameterized quota](https://github.com/eliottcassidy2000/each-problem/commit/4b7f85d5a206e621926295c1a60efab154c5291c) |
+| §§3–4 | 11–16 | Displacement conditional entropy, correction, joint bound first meetings | Assigned Lagrange; pending receipt |
+| §§5–6 | 17–22 | Partners, time bounds, full population | Assigned Lagrange; pending |
+| §§7–8 | 23–26 | Many partners, initial parity sequences | Assigned Lagrange; pending |
+| §§9–10 | 27–29 | Worked examples, disjoint/overlapping pair families, fractional covers | Assigned Lagrange; pending |
+| §11 | 30–32 | High-favorable groups, arrivals, second-odd singleton | Assigned Parmenides; pending |
+| §§12–13 | 33–37 | Equality and improvement, simultaneous merger-tree allocation | Assigned Parmenides; pending |
+| §§14–16 | 38–50 | Residue suppliers, joint demands, 638-member finite comparison, coverage fraction | Assigned Parmenides; pending |
+| §§17–18 | 51–57 | Fixed inverse deletions, signed shift comparisons | Assigned Cauchy; pending |
+| §§19–20 | 58–65 | Height-cut residue classes, signed short parity words | Assigned Cauchy; pending |
+| §§21–22 | 66–74 | Second height cutoff, singleton test, obstruction examples | Assigned Euclid; pending |
+| §23 | 75–80 | Same-integer joint tests, missing image labels, exact worked examples | Assigned Euclid; pending |
+| §24 | 81–91 | Smaller cutoffs and permanent component | Assigned Shannon; pending |
+| §25 | 92–102 | Initial trajectory and multiplier caps, surviving passing parents | Assigned Shannon; pending |
+| §26 | 103–114 | Observed contacts, common partition and component horizon | Assigned Shannon; pending |
+| §27 | 115–118 | Prescribed odd count, allowed repeated values, two-trajectory joint growth | Assigned Hadamard; pending |
+| §28 | 119 | Open coverage, observation horizons and correct quantifier | Read Heraclitus; permanent tail and first-meeting bound proved in linked receipt |
+| Appendix A | 120–122 | Growth in short ordinary-time windows | Assigned Hadamard; pending |
+| Appendix B and references | 123–125 | Reproduction and prerequisite literature | Pending independent verification |
+
+Dec 24 17:01 UTC first result: uniform convergence of C_t(U)/U^a for a>2 and eventual constancy under failure, plus threshold .00261236… for q=1/3,c=1 with cubic cutoff. This changes the quota; no upper bound proven. Re-audit §11.4 and §§21–23 with new q,c. Next independent source pass: §§3–4 or Appendix B, while tracking peers' receipts. Collatz remains open. Do not advance the unrelated chronological math archive or Plasma cursor based on this ledger.

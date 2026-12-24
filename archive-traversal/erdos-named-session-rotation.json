@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2472,
-  "next_id": "kind-pasteur:2026-06-27:s31al",
+  "next_index": 2473,
+  "next_id": "kind-pasteur:2026-06-27:s31am",
   "completed": [
     {
       "index": 2283,
@@ -2483,6 +2483,19 @@
         "d739e60e8adeb533b60c59a6e7ecebe5d9b6ecaf",
         "3bf9a9b9a62ec5e98b82750e2173d6f46743fcf3",
         "3e736d3dff9827bba37031022384d87a85eac72a"
+      ]
+    },
+    {
+      "index": 2472,
+      "id": "kind-pasteur:2026-06-27:s31al",
+      "source": "0f36830bec1eab79d4ca20e49fa9cc50b06b8806",
+      "output": "lonely-runner/erdos-named-02472-kps-s31al-toeplitz-positivity-audit.md",
+      "commit": "43174ab805e135000487ff102d997c3aeecb9c77",
+      "proof": "Exactly two PSD physical mass Toeplitz matrices among 77520; all other rows fail 2x2 or 3x3 principal minors; correct Fourier moment matrix has 7q_j eigenvalues",
+      "support": [
+        "0668810d78220c387832225dbf05ef19cfa32b5c",
+        "00a8e01c18cee2d22f5e43b73b8188a4c933a7f2",
+        "2eafdca127f5722cda99c73276d5d13a86894fc7"
       ]
     }
   ],

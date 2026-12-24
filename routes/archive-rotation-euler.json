@@ -3003,9 +3003,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116j",
       "path": "chan-pak/archive-20260316-cayley-primitive-height-pairs.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116j2",
+      "path": "chan-pak/archive-20260316-forty-two-two-free-rotation-reads.md"
     }
   ],
-  "next": "470875b38f2e062f6637823cde5831ed358dbbd4",
+  "next": "11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3026,7 +3030,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116j2",
+  "next_session_id": "kind-pasteur:2026-03-16:S116j3",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

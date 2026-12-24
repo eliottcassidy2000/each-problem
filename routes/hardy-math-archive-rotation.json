@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 7,
+  "next_index": 8,
   "completed": [
     {
       "index": 5227,
@@ -1167,6 +1167,12 @@
       "id": "kind-pasteur:2026-03-05:S7",
       "commit": "c3d6f97adc0077c38a7e16f68c953bb309925391",
       "path": "tournaments/hardy-reflected-binary-ternary-flip-code.md"
+    },
+    {
+      "index": 7,
+      "id": "kind-pasteur:2026-03-05:S8",
+      "commit": "5bbdc1c90c590aea4c090c92c608ca2400d6c9f6",
+      "path": "tournaments/hardy-odd-packing-flip-generator-length-graded.md"
     }
   ],
   "initial_manifest": {

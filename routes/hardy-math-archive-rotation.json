@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 56,
+  "next_index": 57,
   "completed": [
     {
       "index": 5227,
@@ -1461,6 +1461,12 @@
       "id": "kind-pasteur:2026-03-06:S25e",
       "commit": "cc870b29a58217a8ac83106f770cc53b86db373a",
       "path": "tournaments/hardy-f21-complete-archive-isomorphism-census.md"
+    },
+    {
+      "index": 56,
+      "id": "kind-pasteur:2026-03-06:S25f",
+      "commit": "e3d2b56ed87d667c54afa74f9ef3f065505256ec",
+      "path": "tournaments/hardy-pfaffian-path-squarefree-quotient.md"
     }
   ],
   "initial_manifest": {

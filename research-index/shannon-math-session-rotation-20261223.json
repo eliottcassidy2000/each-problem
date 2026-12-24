@@ -1223,10 +1223,18 @@
       "output": "chan-pak/shannon-s220-context-free-selector-obstruction.md",
       "commit": "0e4a5f3a66c5f5efd9ea0611179108d78cf84a85",
       "proof": "Context-free/asynchronous pushdown literal witness selector necessarily bounded-run, polylogarithmic output. Two-region mixed drift survives CFG pumping; grammar SCC spine proof. 3844 exact word pair checks."
+    },
+    {
+      "index": 5258,
+      "raw_index": 5263,
+      "id": "S221",
+      "output": "chan-pak/shannon-s221-continuant-pressure-capacity.md",
+      "commit": "ef085218d2471af6467dd64d549637b4bde07513",
+      "proof": "Bounded 6/5 multiplicative defect yields exact pair count X^(sigma+o(1)) for unique pressure root; certified .635<sigma<.650 from 4913 three-gate blocks, improved scalar upper exponent."
     }
   ],
-  "next_index": 5258,
-  "next_id": "S221",
+  "next_index": 5259,
+  "next_id": "S222",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1255,6 +1263,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5263,
+  "raw_next_index": 5264,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

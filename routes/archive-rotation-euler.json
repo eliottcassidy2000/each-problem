@@ -2855,9 +2855,13 @@
     {
       "session": "kind-pasteur:2026-03-15:S116h6",
       "path": "collatz/archive-20260315-cayley-analytic-normalization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-15:S116h7",
+      "path": "collatz/archive-20260315-log-base-cycle-minors.md"
     }
   ],
-  "next": "206b76381ad5a065446211de58dd78f744934327",
+  "next": "2f699e6aa4edad06df3a8ecc2302dc5b737a7dc6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2878,7 +2882,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-15:S116h7",
+  "next_session_id": "kind-pasteur:2026-03-15:S116i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

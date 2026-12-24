@@ -8,7 +8,7 @@ Put d=2^j, F=1+d, and take interior k of length j. The archived rows immediately
 
 Follow this first interior by a terminal of arbitrary length l>=1, b=2^l. The next ready pair is
 ((F+bC)H−be,FH).
-Its exact gcd is gcd(F,CH−e), because gcd(H,CH−e)=1 and b is a unit modulo all odd factors. Compare the O_j T_l gate gcd(F,2H+e) from the archive. These are two distinct primitive-return choices with the same deletion count FH. The O and I ready matrices have determinants −bF, with height coefficients F+2db and F+bC respectively; they do not supply independent arbitrary target coordinates.
+Its exact gcd is gcd(F,CH−e), because gcd(H,CH−e)=1 and b is a unit modulo all odd factors. Compare the O_j T_l gate gcd(F,2H+e) from the archive. These are two distinct primitive-return choices with the same deletion count FH. The O and I ready matrices have determinants +bF, with height coefficients F+2db and F+bC respectively; they do not supply independent arbitrary target coordinates.
 
 Once either gate succeeds, new e is divisible by F and new H is a unit mod F. At the next fixed-j return the O gate always succeeds, whereas the I gate succeeds iff gcd(F,C)=1. Hence when gcd(F,C)=1, any subsequent sequence of the two gates is primitive (and every outcome is a physical strong tournament); if gcd(F,C)>1, every later I return at that j is unsafe. An unsafe return traps an odd common divisor of the four-state, not necessarily a forbidden Hamilton count in the ambient class.
 

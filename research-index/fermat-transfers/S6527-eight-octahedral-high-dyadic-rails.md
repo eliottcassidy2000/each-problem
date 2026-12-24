@@ -1,0 +1,9 @@
+# Eight octahedral terms on a uniform high-valuation shell
+
+Chronological transfer S6527. [Pinned archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pollock_octahedral_nine_dyadic_20261201/README.md).
+
+The archive's nine-term shell uses one asymmetric symmetric pair centered at kn, three at n, and a residue port O(t), n dyadic. Remove the port on a specified arithmetic rail. Here O(x)=(2x³+x)/3, B_k=2O(kn)+6O(n), and paired sum N=B_k+4n S. For odd k and dyadic n≥2, 3B_k=4(k³+3)n³+2(k+3)n is divisible by4n; since 3 invertible, B_k≡0 mod4n. Thus whenever N≡0 mod4n the residue port can be zero.
+
+Choose k=7 or11, n≥1024 a power of two. Both k≡3 mod4; for S mod8 in {1,2,3,5,6}, choose x≡0 mod4; for 0,4 choose x≡1 mod4; for7 choose x≡2 mod4. In each case S−kx² lies in the good three-square residue set. For 4k≤S≤k³n², the largest such x with kx²≤S gives residual 0<R<8k²n+16k≤n² (at k11,n1024, 968n+176≤n²), so the source's three-square proof yields indices within the positive symmetric-pair budgets, dropping zeros if any. This reuses Gauss–Legendre, already the source's theorem.
+
+For N/n³ in [462,1833], k7 works; for [1780,3696], k11 works. Direct endpoint checks: L_kn³−B_k≥16kn and U_kn³−B_k≤4k³n³ for both choices at n≥1024. They overlap, and 3696=8·462 matches the next dyadic shell. For any N≥462·1024³ choose unique dyadic n with 462n³≤N<3696n³. If 4n|N then at most **eight** octahedral terms suffice. In particular infinitely many large actual integers have this eight-term constructive certificate and the condition can be tested directly from height and v₂(N), without the spare port. This is a high-valuation rail theorem, not a universal eight- or seven-term proof. The ninth term in the archive handles precisely the unrestricted low residue here.

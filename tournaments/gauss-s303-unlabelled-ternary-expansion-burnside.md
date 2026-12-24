@@ -20,6 +20,18 @@ To justify the isomorphism quotient itself, an isomorphism of expanded tournamen
 
 This also shows different reduced isomorphism types cannot give the same expanded class.
 
+### Stronger simplification: every eligible run is fixed pointwise by automorphisms
+
+Suppose an automorphism moves an eligible run of length L>=2. Its orbit under that automorphism consists of distinct modules of equal size L, and the induced quotient on those runs is a nontrivial vertex-transitive tournament. In a regular nontrivial tournament every vertex is in a directed triangle: otherwise no arc goes from its outshore to its inshore, and an outneighbor has at most (r−3)/2 wins rather than the regular (r−1)/2. Here r is the orbit size, necessarily odd. Thus the chosen run belongs to a directed triangle of three orbit runs. In the matching guard for any contracted adjacent pair of the chosen run, there are two disjoint crossing arcs from the two other length-L runs, since their mutual orientation is uniform and L>=2. This contradicts eligibility. Therefore every automorphism fixes each eligible run as a set, and its transitive order then fixes all its vertices.
+
+Consequently the Burnside expression collapses to the much stronger exact law
+
+ U_T(z)=product_i M_{L_i}(z).
+
+In other words, **all the named inverse expansion choices on a fixed reduced core are distinct ordinary isomorphism classes** when the pairs are eligible under the exact guard. An arbitrary permutation action on eligible runs would violate that guard.
+
+If the core is self-converse, every anti-automorphism acts identically on the eligible runs (two differ by an automorphism), and that action is an involution, because its square is an automorphism. The same statements hold for the actual run order: fixed runs reverse, paired runs reverse into one another.
+
 ## 2. Reversal of a run: an explicit Fibonacci matching factor
 
 For an anti-automorphism, each eligible run is reversed. Let R_L(z) enumerate matchings of the path on L vertices fixed by its reflection. Then
@@ -39,6 +51,8 @@ If T is not self-converse then none of its expansions is self-converse, since a 
 
 This is exactly the polynomial of self-converse ordinary expansion classes. To see it, the anti maps induce one involution on the G-orbit set. On a fixed orbit the total number of pairs (assignment, anti map fixing it) is |G|, by orbit-stabilizer and because any one stabilizing anti supplies a coset of its G-stabilizer. A nonfixed orbit contributes zero. Thus averaging over G^- counts fixed orbits, not half the ordinary classes.
 
+By the pointwise automorphism result this expression also simplifies: multiply R_L(z) over fixed runs of the anti-involution and M_L(z²) over its swapped pairs. No other run-cycle lengths occur.
+
 For a self-converse reduced core, the merged polynomial is (U_T+S_T)/2. For a nonself-converse pair of reduced cores, take just one representative; the merged census equals its ordinary U_T. This aligns the class weighting with the source's canonical reduction, not with labeled matching choices.
 
 ## 4. Two exact checks and a contrast
@@ -48,7 +62,7 @@ For a transitive reduced core of length L (all pairs eligible), Aut trivial, the
  R_6=1+z+2z²+z³,
  and merged polynomial 1+3z+4z²+z³. These are precisely the ordered SCC words and their palindrome/converse quotient; the example shows why multiplying named path matchings cannot count self-converse classes directly.
 
-For a reduced core with three disjoint length-two eligible runs cyclically permuted by a C3 automorphism, the named polynomial (1+z)^3 becomes the ordinary orbit polynomial ( (1+z)^3+2(1+z³) )/3=1+z+z²+z³. As a conditional example it only uses the specified run action; no assertion is made that every prescribed run permutation occurs in a reduced tournament.
+The three disjoint eligible pairs in S303's H=63 reduced source give (1+z)^3 ordinary distinct expansion classes at all upgrade grades by the pointwise result. In contrast, three length-two runs in an oriented three-cycle quotient cannot be eligible, because their mutual crossing gives a matching of size two. This explains why a hypothetical cyclic orbit of three eligible pairs does not reduce the class count.
 
 The degree bounds still equal the source's capacity sum floor(L_i/2); group quotient cannot create new eligible inverse moves. This is an exact marked-to-unmarked transfer on one reduced core, not an exact all-target atlas.
 

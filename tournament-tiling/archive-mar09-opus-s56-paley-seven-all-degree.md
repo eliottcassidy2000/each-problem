@@ -1,5 +1,7 @@
 # Paley(7): all-degree vanishing over characteristic two and over Q
 
+**Follow-up:** [The integral translation-ring calculation](archive-mar09-opus-s56-integral-doubling-norm.md) now rules out odd torsion as well. The caveat below reflects the scope of this first calculation alone.
+
 Source: [Opus March 9 S56](https://github.com/eliottcassidy2000/math/commit/165afec68eeab5d7a4bc00a14e8e498fc6502a3c) reintroduced the proposed wedge of six 4-spheres. This note concerns ordinary regular GLMY path homology, retaining revisits that are not consecutive. See [Tang–Yau](https://arxiv.org/abs/2602.04140) for the general step-word and Fourier approach. The previous S42 rank check ended at degree 8; the result below has no degree cutoff.
 
 **Theorem.** The reduced regular GLMY path homology of Paley(7) vanishes in every degree over any field of characteristic two, and over Q. Its positive integral homology can only be finite odd torsion. In particular the archived wedge claim does not hold for this regular rational chain complex.

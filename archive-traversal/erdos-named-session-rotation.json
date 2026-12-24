@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2471,
-  "next_id": "kind-pasteur:2026-06-27:s31ak",
+  "next_index": 2472,
+  "next_id": "kind-pasteur:2026-06-27:s31al",
   "completed": [
     {
       "index": 2283,
@@ -2470,6 +2470,19 @@
         "306b36878d2fb53d4d490f60933f19f148bd95fd",
         "88d98ca8b3a52793febbf609e5c181a66b607fdb",
         "2b7f84cd0844b07d7bef6e63b13697434777dfcd"
+      ]
+    },
+    {
+      "index": 2471,
+      "id": "kind-pasteur:2026-06-27:s31ak",
+      "source": "a64ed8834343812b9854299cb3a6c5fe2ec8a452",
+      "output": "lonely-runner/erdos-named-02471-kps-s31ak-joukowski-mean-radius.md",
+      "commit": "fc91bed1456340440729e6dff7d7d62bad48dd86",
+      "proof": "Scaled reciprocal sextic: exact absence of geometric mean radius roots in all 77,519 nondegenerate anchored size-eight span-20 sector polynomials, 87,572 modular tests",
+      "support": [
+        "d739e60e8adeb533b60c59a6e7ecebe5d9b6ecaf",
+        "3bf9a9b9a62ec5e98b82750e2173d6f46743fcf3",
+        "3e736d3dff9827bba37031022384d87a85eac72a"
       ]
     }
   ],

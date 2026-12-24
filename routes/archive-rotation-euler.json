@@ -2355,9 +2355,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S98",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s98-induced-star-threshold.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S99",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s99-phase-observer-rank.md"
     }
   ],
-  "next": "c4fa5c9da4ec3a1f24c11d90fd3252d3f5902560",
+  "next": "43a4a6c876e0687d570125c7302d87beda08dcdb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2378,7 +2382,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S99",
+  "next_session_id": "kind-pasteur:2026-03-14:S100",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

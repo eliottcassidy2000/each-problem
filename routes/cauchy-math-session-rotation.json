@@ -934,11 +934,15 @@
     {
       "id": "dated-2026-12-22_degree5_polynomial_phase_census",
       "commit": "d9607c412ffd0057e8d79a5913c9871a156a6a59"
+    },
+    {
+      "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+      "commit": "fa665c9ac15caa6f5eef7c2311b3744bf4f43a6b"
     }
   ],
-  "next_id": "dated-2026-12-22_degree7_small_prime_arc_bank",
-  "next_index": 5404,
-  "coverage_note": "226/5413 consecutive unique historical sessions verified; degree-five phase census extended by fourth/fifth wrap bounds at p≥5/7. Next degree-seven small-prime bank.",
+  "next_id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
+  "next_index": 5405,
+  "coverage_note": "227/5413 consecutive unique historical sessions verified; complete degree-seven small-arc phase census 116049 incl exact p11/13/17 counts. Next F6 base16 256-coset degree witness.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -961,5 +965,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "sessions/2026-12-22_degree7_small_prime_arc_bank"
+  "next_source": "sessions/2026-12-22_F6_base16_256_coset_degree_witness"
 }

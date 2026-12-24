@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **250/7425**. Next expanded **6186**, base 1484 collatz_modular_multiplication_tournament_classes_20261127. Wrap at 7424→0 until 5936.
+Completed **251/7425**. Next expanded **6187**, base 1485 collatz_prime_power_tournament_stall_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -276,3 +276,4 @@ Completed **250/7425**. Next expanded **6186**, base 1484 collatz_modular_multip
 | 6183 | 1481 | chanpak_third_ternary_chain_shadow_20261127 | [Exponential ternary shadow insertion tariff](https://github.com/eliottcassidy2000/each-problem/commit/0e51d778d040f5b1977412703389262d1f33f46f) |
 | 6184 | 1482 | closing_tile_polygon_dissections_and_metagraph_20261127 | [Sharp polygon defect](https://github.com/eliottcassidy2000/each-problem/commit/c02b6d6b4a00c12ded03b6ebd3432aefff112833) |
 | 6185 | 1483 | collatz_cullen_woodall_post_exit_inverse_20261127 | [Coupled signed-exit fork](https://github.com/eliottcassidy2000/each-problem/commit/1e95254f8046021267721069c78e062c9c4c57fc) |
+| 6186 | 1484 | collatz_modular_multiplication_tournament_classes_20261127 | [One-odd disagreement polynomial](https://github.com/eliottcassidy2000/each-problem/commit/27fb67cf2e6e6b60ae3701c12109548a324d1540) |

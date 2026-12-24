@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **480/7425**. Next expanded **6416**, base 1714 mahler_waring_pillai_carry_separation_20261130. Wrap at 7424→0 until 5936.
+Completed **485/7425**. Next expanded **6421**, base 1719 metagraph_parallel_bundles_dyadic_nodes_20261130. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -516,3 +516,9 @@ Completed **480/7425**. Next expanded **6416**, base 1714 mahler_waring_pillai_c
 | 6413 | 1711 | ihara_mizuno_sato_marked_heights_20261130 | [zeta-all-quotient-substitution](https://github.com/eliottcassidy2000/each-problem/commit/5b9b82d6bf8790462920e01362ad82710bc42140) |
 | 6414 | 1712 | keller_escape_rational_three_cycle_20261130 | [keller-plane-three-global-maps](https://github.com/eliottcassidy2000/each-problem/commit/f8e6979948a31314b2fc679a94813e87cebd0355) |
 | 6415 | 1713 | mahler_lonely_runner_65_cut_clock_20261130 | [mahler-all-phase-height-clock](https://github.com/eliottcassidy2000/each-problem/commit/a5e794ec14dcc5e9f64e74242991f60415d93a07) |
+
+| 6416 | 1714 | mahler_waring_pillai_carry_separation_20261130 | [mahler-real-tail-entropy-bracket](https://github.com/eliottcassidy2000/each-problem/commit/a6c9db167dcf77448d4966ff06a0b974cb4462ba) |
+| 6417 | 1715 | matching_105_210_octavian_shell_switch_20261130 | [hamming-switch-smith-form](https://github.com/eliottcassidy2000/each-problem/commit/0a4a66295bb103327da11e005ee1b5c37aa81217) |
+| 6418 | 1716 | mazur_rank_seed_hyperelliptic_20261130 | [reciprocal-genus-three-unique-isomorphic](https://github.com/eliottcassidy2000/each-problem/commit/d9e66f50ea41e4404a20ee943b0171e1e30ad734) |
+| 6419 | 1717 | mazur_two_sectors_e7_genus2_20261130 | [quadratic-refinement-pair-intersections](https://github.com/eliottcassidy2000/each-problem/commit/56fc7dc291eeb9ea0c91611fcac5c59e4b2f5d5d) |
+| 6420 | 1718 | metagraph_gate_journey_exponential_shell_20261130 | [metagraph-shell-marked-run-inventory](https://github.com/eliottcassidy2000/each-problem/commit/44e206ba417014617126592ccd10c5d183fa9529) |

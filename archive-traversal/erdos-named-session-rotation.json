@@ -1,11 +1,11 @@
 {
   "manifest": "https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv",
   "ordering": "Date then pinned manifest tie order; exclude audit-listed setup and exact receipt aliases, assign logical zero-based index",
-  "count": 5413,
+  "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
   "next_index": 2529,
-  "next_id": "kps:2026-06-28:S31ao",
+  "next_id": "mac-mini:2026-06-28:S75",
   "completed": [
     {
       "index": 2283,
@@ -3248,6 +3248,120 @@
     "kind-pasteur:2026-06-21:s26-wf8",
     "kind-pasteur:2026-06-22:s30",
     "kind-pasteur:2026-06-22:s31b",
-    "kind-pasteur:2026-06-22:s36"
+    "kind-pasteur:2026-06-22:s36",
+    "kps:2026-06-28:S31ao",
+    "kps:2026-06-28:S31ap",
+    "kps:2026-06-28:S31aq",
+    "kps:2026-06-28:S31ar",
+    "kps:2026-06-28:S31as",
+    "kps:2026-06-28:S31at",
+    "kps:2026-06-28:S31au",
+    "kps:2026-06-28:S31av",
+    "kps:2026-06-28:S31aw",
+    "kps:2026-06-28:S256",
+    "kps:2026-06-28:S256b",
+    "kps:2026-06-28:S257",
+    "kps:2026-06-28:S258",
+    "kps:2026-06-28:S259"
+  ],
+  "alias_reconciliations": [
+    {
+      "excluded": "kps:2026-06-28:S31ao",
+      "receipt": "436833f862cd989db05764297a1d7d6a03492fe4",
+      "canonical": "kind-pasteur:2026-06-28:s31ao",
+      "verified_output": "2404a414a319c989632cb6c885d2655dc4269e32",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31ap",
+      "receipt": "26552329ecdb65b83b9be948a3f7bdf26d4ac951",
+      "canonical": "kind-pasteur:2026-06-28:s31ap",
+      "verified_output": "b3c240d2d45de73f8c876222b281a89e79d6fcf4",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31aq",
+      "receipt": "55a4a2a3612c26971d28bead7545d0fa4d7e218e",
+      "canonical": "kind-pasteur:2026-06-28:s31aq",
+      "verified_output": "3446691bcf795e4567aa57b2280fc59e894e5666",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31ar",
+      "receipt": "82e8288001ac5fca56f083c779cb77942e890a0a",
+      "canonical": "kind-pasteur:2026-06-28:s31ar",
+      "verified_output": "432a1c65aacc18cce69a19a768ac987e10c2828a",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31as",
+      "receipt": "78f7384256377a8c57f60ca026136ce7453bc02b",
+      "canonical": "kind-pasteur:2026-06-28:s31as",
+      "verified_output": "16f5174e440def8386683049cd0c213ab16b215f",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31at",
+      "receipt": "72de1bd9d84df8c3aa07c2dc0dbbdd1f4d0ac98a",
+      "canonical": "kind-pasteur:2026-06-28:s31at",
+      "verified_output": "d64acc0153f9a5bfd6a2f7253f4755e3b1fc1563",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31au",
+      "receipt": "c2e32dc008b51eb366ee5a9b563a638200ff15fc",
+      "canonical": "kind-pasteur:2026-06-28:s31au",
+      "verified_output": "752deeb84174db25c40a8d3193e685f7f9866360",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31av",
+      "receipt": "40470055e2ab51f307684b3139160f180ff617dd",
+      "canonical": "kind-pasteur:2026-06-28:s31av",
+      "verified_output": "c31a687c4e7870ee9215a01e267f7f904b66383c",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S31aw",
+      "receipt": "f1cef8f796e22f7ea29d3dd47b943a79c7380f48",
+      "canonical": "kind-pasteur:2026-06-28:s31aw",
+      "verified_output": "69152f722999951e2d15ce38f1346f0d25693f73",
+      "reason": "identical receipt SHA"
+    },
+    {
+      "excluded": "kps:2026-06-28:S256",
+      "receipt": "d3581a0d760bfd51215e9d5afe04a53d823e56ac",
+      "canonical": "kind-pasteur:2026-06-28:s256",
+      "verified_output": "cacb34cf85d1db28bade982d89fe47de59803822",
+      "reason": "same named session; verified receipt title/session-log matches frozen broadcast source"
+    },
+    {
+      "excluded": "kps:2026-06-28:S256b",
+      "receipt": "69d4dbd424786a7e158ac9503ce4a189a17aecad",
+      "canonical": "kind-pasteur:2026-06-28:s256b",
+      "verified_output": "727ec4ef693dd1a9fc9ea4546815f68fc212fa48",
+      "reason": "same named session; verified receipt title/session-log matches frozen broadcast source"
+    },
+    {
+      "excluded": "kps:2026-06-28:S257",
+      "receipt": "0b9d4423ea440ea876456f38afbb4662ccfe602d",
+      "canonical": "kind-pasteur:2026-06-28:s257",
+      "verified_output": "78f3c2d3a7bab9fc4b8ef93ee5f0100e5c350f1e",
+      "reason": "same named session; verified receipt title/session-log matches frozen broadcast source"
+    },
+    {
+      "excluded": "kps:2026-06-28:S258",
+      "receipt": "9556f527ee034ea6180842711a96dafa989fd3b7",
+      "canonical": "kind-pasteur:2026-06-28:s258",
+      "verified_output": "c55adda2c0b2a84f85b23215b4aa39ea1ec93148",
+      "reason": "same named session; verified receipt title/session-log matches frozen broadcast source"
+    },
+    {
+      "excluded": "kps:2026-06-28:S259",
+      "receipt": "a1e05de2fbce58bce74264a9ad3ccf6f21144dd3",
+      "canonical": "kind-pasteur:2026-06-28:s259",
+      "verified_output": "1cd5b33cf7de4d434f4060e15660ca35cd2b4a77",
+      "reason": "same named session; verified receipt title/session-log matches frozen broadcast source"
+    }
   ]
 }

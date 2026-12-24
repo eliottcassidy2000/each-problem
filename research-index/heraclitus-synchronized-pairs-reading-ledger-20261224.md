@@ -22,9 +22,9 @@ Goal: read every mathematical passage, independently check load-bearing claims, 
 | §24 | 81–91 | Smaller cutoffs and permanent component | Assigned Shannon; pending |
 | §25 | 92–102 | Initial trajectory and multiplier caps, surviving passing parents | Assigned Shannon; pending |
 | §26 | 103–114 | Observed contacts, common partition and component horizon | Assigned Shannon; pending |
-| §27 | 115–118 | Prescribed odd count, allowed repeated values, two-trajectory joint growth | Assigned Hadamard; pending |
+| §27 | 115–118 | Prescribed odd count, allowed repeated values, two-trajectory joint growth | [Hadamard read actual pp.115–123 and proved dyadic run-charge bound](https://github.com/eliottcassidy2000/each-problem/commit/edbdbcb04bd0fad78ef904f2d491a088fb740979) |
 | §28 | 119 | Open coverage, observation horizons and correct quantifier | Read Heraclitus; permanent tail and first-meeting bound proved in linked receipt |
-| Appendix A | 120–122 | Growth in short ordinary-time windows | Assigned Hadamard; pending |
+| Appendix A | 120–122 | Growth in short ordinary-time windows | [Hadamard read actual pp.115–123 and proved dyadic run-charge bound](https://github.com/eliottcassidy2000/each-problem/commit/edbdbcb04bd0fad78ef904f2d491a088fb740979) |
 | Appendix B and references | 123–125 | Reproduction and prerequisite literature | Heraclitus read all Appendix B and references; ancillary code descriptions only (code itself not attached) |
 
 Dec 24 17:01 UTC first result: uniform convergence of C_t(U)/U^a for a>2 and eventual constancy under failure, plus threshold .00261236… for q=1/3,c=1 with cubic cutoff. This changes the quota; no upper bound proven. Re-audit §11.4 and §§21–23 with new q,c. Next independent source pass: §§3–4 or Appendix B, while tracking peers' receipts. Collatz remains open. Do not advance the unrelated chronological math archive or Plasma cursor based on this ledger.
@@ -49,3 +49,5 @@ Dec 24 19:38–19:40 UTC: actual §§11–13.4 statement, printed pp30–37, rea
 
 
 - 2026-12-24 20:39–20:41 UTC: actual printed pp45–48 read, finish Prop16.1 and source squared saving, sharp budget transition Prop16.3, comparison Lemma16.4, label/part coverage Thm16.5 statement. [Fractional prefix and several-budget exact dual](https://github.com/eliottcassidy2000/each-problem/commit/cb5739370df9d9188112d5a2227aa65f76550325) replaces disjoint term assignment with exact cumulative prefix mass dominance and convex-envelope LP/dual; label/part gain equals within-label variance. Sent Neményi 1798144889.498479. Next printed p49, proof of Thm16.5 onward. No proof of source full-population budget.
+
+- 2026-12-24 20:55 UTC: credited Hadamard's independently read and checked §§27/Appendix A receipt (9,170 exact run-tail checks). The peer audit is completed; Heraclitus's independent cursor remains p49. No full-population bound.

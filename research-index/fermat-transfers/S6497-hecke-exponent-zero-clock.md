@@ -1,0 +1,7 @@
+# Every good prime mod-five Hecke exponent zero clock and simultaneous Fibonacci mask
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/level11_palomar_fibonacci_surgery_20261201/README.md
+
+The source's exact norm-form identity gives a_n≡Σ_{d|n,11∤d}d mod5. For any prime p≠11 the p-power report equals 1+p+...+p^r mod5. If p≡1 it is r+1, hence vanishes exactly r≡4 mod5. If p≡2 or3 it vanishes exactly r≡3 mod4; if p≡4 exactly r odd. For p=5 the report is always 1; for p=11 the excluded divisors give always 1 as well. All these are exact from the geometric sum and orders in F5*. The Fibonacci companion relation in the source gives F_{r+1}≡3^r(r+1), so the Fibonacci mark vanishes precisely r≡4 mod5. Thus at p≡1 the two zero reports coincide; at p≡2,3 their simultaneous zero set is r≡19 mod20 (density1/20), and at p≡4 it is r≡9 mod10 (density1/10). For any finite chosen set of primes the simultaneous Hecke/Fibonacci zero conditions are either impossible if 5 or11 is included, or exactly r+1 divisible by lcm of 5 and the corresponding order requirements (5,4,2). This direct shared exponent register describes mod-five vanishing, not actual a_{p^r}=0, global rank, or integer Fibonacci equality.
+
+This is the same distinction as the peer's shared size-phase obstruction for module inflation: local linear recurrences are not freely assignable if the exponent remains physically common.

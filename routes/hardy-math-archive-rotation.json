@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 104,
+  "next_index": 105,
   "completed": [
     {
       "index": 5227,
@@ -1749,6 +1749,12 @@
       "id": "opus:2026-03-07:S33",
       "commit": "0e0e43a8d0b778e22570dcbf83f39bbc5e558bf6",
       "path": "tournaments/hardy-one-variable-valuation-separated-typed-register.md"
+    },
+    {
+      "index": 104,
+      "id": "opus:2026-03-07:S34",
+      "commit": "2a4fad357d269a58d4748ee05b893c0b3f938dcd",
+      "path": "tournaments/hardy-deletion-deck-odd-primary-pack-decoder.md"
     }
   ],
   "initial_manifest": {

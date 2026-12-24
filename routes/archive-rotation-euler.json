@@ -2607,9 +2607,13 @@
     {
       "session": "opus:2026-03-14:S71h",
       "path": "chan-pak/archive-20260314-twenty-one-conflict-census-bound.md"
+    },
+    {
+      "session": "opus:2026-03-14:S71i",
+      "path": "chan-pak/archive-20260314-jacobsthal-prime-power-ladder.md"
     }
   ],
-  "next": "e980b4c4aa057e56fc3e7483708c210cd8d8b2cd",
+  "next": "213abb58b3d710bbc6766e0fc6f3518c33cc74aa",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2630,7 +2634,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S71i",
+  "next_session_id": "opus:2026-03-14:S71j",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

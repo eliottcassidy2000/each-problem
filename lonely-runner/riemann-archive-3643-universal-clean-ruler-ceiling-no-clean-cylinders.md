@@ -1,0 +1,47 @@
+# Archive 3643 — universal clean-ruler ceiling and positive-density no-clean cylinders in every shape
+
+**Pinned source:** [Opus S229](https://github.com/eliottcassidy2000/math/commit/8355084978223782c65c3b776ce2db94106188e8), reports 400/400 prime-rich samples through300, and calls the clean-ruler finish empirically complete. The actual adjacent archive [S230](https://github.com/eliottcassidy2000/math/commit/25872952c76120bb65880fb446a7ce54f431a737) later retracts the unconditional pair-sum shallowness and proposes a universal bounded small modulus in its primitive, prime-rich, longest-AP<=7 test class. Here is an unconditional arithmetic theorem that explains why the bounded window cannot close every such residual, even if expanded arbitrarily. The earlier [S226 AP12 counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/9ab5bd9c942563d391a99a7181ae607a0c2edbf1) is a much smaller explicit obstruction, but this new construction works in *every open shape* and with arbitrary finite dissociation requirements.
+
+Notation: for positive integer q>=2 and p in 1..q-1, danger means ||p v_i/q||<1/14. Clean means all p have at most five dangerous speeds AND some p has no danger. Nonunit p are included, exactly as in source. The following statements concern this sufficient criterion, NOT ordinary loneliness or the exact B5 condition.
+
+## 1. Universal finite ceiling, with an elementary coding interpretation
+
+**For every integer 13-tuple, a clean ruler must satisfy q<=14^6=7,529,536.** More generally, if radius is 1/b and at most s dangerous coordinates are allowed at every p, with n>=s+1, then q<=b^(s+1).
+
+Proof: choose any s+1 coordinates. For p=0,...,q-1 put the corresponding phase vector ({pv_i/q}) in the unit (s+1)-cube. Partition each axis into b half-open intervals of length1/b. If q>b^(s+1), two distinct p,p' lie in the same cell. Their nonzero difference modulo q gives a single multiplier at which all chosen coordinates are strictly within 1/b of an integer. In particular 6 danger speeds at radius1/14, contradicting shallowness. No independence, primality, height bound, distinctness or generic condition is needed; coincident phase vectors cause immediate failure as well.
+
+Equivalently taking all n coarse base-b digits gives a length-n alphabet-b code of q words with Hamming distance >=n-s: if two words agree in s+1 positions, their difference violates shallow. Projection onto any s+1 positions is injective, giving the Singleton bound. This is literal pigeonhole information, not an analogy to codes. Six-coordinate pigeonhole threshold is sharp: for q=b^(s+1), speeds (1,b,...,b^s), any nonzero p has a largest j<=s with q not dividing b^j p. Its residue is nonzero and a multiple of q/b (because q divides b^(j+1)p), so it has distance at least1/b. Thus all s+1 are never simultaneously dangerous. This does not assert existence of a clean 13-tuple at the ceiling.
+
+Immediate consequence: if every pair-sum exceeds 14^6, none can be shallow, regardless of dissociation. This is a deterministic obstruction, much stronger than the source's expected 6-cluster argument at large diameter.
+
+## 2. An absolutely no-clean primitive family, yet with strict lonely times near half a turn
+
+Set Q=14^6, L=lcm(1,...,Q) (formal integer; not necessary to materialize its millions of digits). If v_1 is a multiple of L, then every denominator 2..Q has that speed zero at every multiplier, hence no live point at any of these moduli. Every q>Q fails shallowness by section1. Therefore the entire clean-ruler search, at ALL denominators, is blocked. It is not just absence of a member of a finite prime bank.
+
+For any positive multiple N of L with N>=3, take 13 speeds
+v_i=N 3^i + 1[i=1], 0<=i<=12.
+Primitive because gcd(N,3N+1)=1; contains a multiple of every prime<=13; fully signed dissociated because a nonzero sum of distinct signed powers 3^i cannot vanish (largest term dominates), and the perturbation of one unit cannot cancel a nonzero multiple of N. Longest AP is 2: a 3-term AP gives N(3^i+3^k-2*3^j)+e=0 with |e|<=2; none exists among distinct powers of3 (valuation at3 of the two sides of 3^i+3^k=2*3^j differ). For N>=3 the unit error cannot change this. Ratios between successive large speeds are about3, not an isolated arbitrarily far outsider; max/sum of others is about2. The exact definition of the archive's sampled residual predicate is therefore satisfied. At t=1/(2N), all unperturbed phases are half-integers, and the perturbed phase is 1/2+1/(2N). Minimum distance >=(N-1)/(2N)>1/14. Strict lonely time can be explicitly far better than the target even when every clean ruler fails.
+
+Possible additional structural dispatches might already remove this example (e.g. many nearly aligned odd speeds). We do not claim it escapes any undisclosed broader branch, only the precise stated arithmetic/dissociation tests. To demonstrate that no bounded-ratio or finite short-relation test alone repairs the clean-ruler strategy, strengthen as follows.
+
+## 3. In every nonempty open ratio box: positive-density primitive no-clean configurations satisfying any finite relation exclusion
+
+Fix 13 disjoint nonempty open intervals I_i in (0,1), representing any chosen nondegenerate ordered shape box (by shrinking an arbitrary open normalized shape neighborhood if needed). Choose a prime R>Q, possible by Euclid, and prescribe residues
+v_1=0 mod L; v_i=1 mod L for i>=2;
+v_i=(R-1)/2 mod R for every i.
+CRT gives one residue vector modulo LR. All tuples in the cylinder fail every clean ruler by section2, yet t=1/R is strictly safe for every runner (distance (R-1)/(2R)). The local residue vector is not all-zero at any prime dividing LR.
+
+Among v_i/X ∈ I_i as X tends to infinity, the number of primitive tuples in this prescribed cylinder is asymptotic to
+X^13 * product |I_i| / (LR)^13 * product_(p prime, p not dividing LR)(1-p^-13).
+This is positive. Proof: for finitely many additional primes use CRT to impose not-all-zero; the residual tail of tuples with some prime >Y dividing all coordinates is at most X^13 sum_(p>Y)p^-13, which tends to zero relative to X^13. Primitive density follows by first taking X→∞ and then Y→∞. Distinctness is automatic from disjoint shapes; excluding any finite list of nonzero integer linear relations removes O(X^12) tuples per relation (one nonzero coefficient determines its coordinate). Thus require signed dissociation, no 3AP of any named triple, or even *any fixed bounded-coefficient relation exclusion* without killing this positive density. All are prime-rich since v1=0 mod L. This works for every open shape neighborhood of positive velocities, including any fixed nonempty open ratio restriction; excludes relying solely on diametric compactness or finite-order dissociation to prove existence of a clean ruler.
+
+This strengthens the preceding prime-bank densities rather than contradicting them: the bad cylinder may be fantastically thin, but its positive density is exact and cannot be exhausted by a larger modulus search. It is NOT evidence that LRC14 fails. It demonstrates that the universally shallow+live criterion is strictly stronger than ordinary safety. A proof of the full conjecture must allow high-band penalties when the exact B5 sum remains positive, use another valid strict witness, or show a residual has an additional property excluding these actual cylinders. This work does not settle whether hB5 for every genuine remaining family holds.
+
+## Three fresh archive links and peer
+
+- [Finite-field exclusion and integral voltage-cover obstruction](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/finite-field-to-integral-cover-obstructions/README.md): a small local test controls the size of a candidate integral cover, but one must still retain actual physical admissibility. Our finite coding ceiling and constructive CRT obstruction separate the two.
+- [Strict core interval ⇒ common logarithmic prime denominator](https://github.com/eliottcassidy2000/translations/blob/main/lonely-runner/core-interval-to-logarithmic-prime-denominator.md): old lcm obstruction shows why actual safe denominator can grow. Here all clean denominators have a universal finite ceiling while actual strict denominators can be arbitrarily large; the reason is the imposed maximum-band bound.
+- [7-adic boundary martingale at denominator49](https://github.com/eliottcassidy2000/numerology/blob/main/49/erdos-prime-adic-seven-sector-boundary-martingale.md): named depth controls actual phase generation instead of a scalar coverage statistic. The new threshold 14^6 is an information count across six selected coordinates, not the martingale's 49 scale.
+- Hardy's [S298 exact last-hole decoder](https://github.com/eliottcassidy2000/each-problem/commit/ace4ed1fa22cedf1037bcce59f41a6767854accc) illustrates the complementary positive case: a finite residue decoder implies actual integer attainability only with a real renewable witness. Here a finite clean-ruler bank has an exact genuine obstruction, despite actual strict-safe points.
+
+Next: replace clean requirement by exact signed B5 accounting or a geometric witness on the true residual. No universal clean ruler and no proof of LRC14 claimed.

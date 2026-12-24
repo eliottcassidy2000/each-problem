@@ -1,0 +1,21 @@
+# S6243 — exact transitive padding law for the fixed-root restart
+
+Source: [exact restart costs](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_dyadic_gate_restart_costs_20261128/README.md); [storage gate](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_unit_gap_dyadic_gate_20261128). The original interval is only necessary; the new result gives an exact finite test for arbitrarily long prefix/suffix singleton padding of a fixed core.
+
+Let B have b=H(B) odd, Q=sum_S H(S)H(B−S), contact weights w_x as in the source, and E_x the number of full paths ending at x. Let a singleton chain T_p precede B and T_c follow it. Assume U is an integer ≥2. Fix p,c≥0. The new Q is 2^(p+c)Q; b stays odd.
+
+**Padding contact spectrum.** For c=0, the possible contact sums are Q t+W, where 0≤t<2^p is integer and W ranges over subset sums of w_x. For c≥1 they are
+2^c(Q t+V)+2b s,
+0≤t<2^p, 0≤s≤2^(c−1), with V a subset sum of w_x−E_x (not w_x).
+
+Proof. For a prefix singleton at position j, a path starting there in its chosen subset has no earlier prefix vertices, arbitrary later prefix subsets, and arbitrary splitting of B. Thus its weight is Q·2^(p−j) without a suffix, or 2^c times that with a suffix. The full path ending term is zero. For x∈B the prefix always lies in the complementary subset, so its old second term is unchanged; a suffix has arbitrary allocation, multiplies it by 2^c, and if nonempty eliminates the old full-path ending term. For the suffix singleton j, starting it forces all of B and the prefix to the complementary subset; its weight is b·2^(c−j), plus b at j=c. The denomination list of the prefix is Q times the binary place values, and of the suffix it is b times 2,2,4,...,2^(c−1) (for c=1 only 2). Both yield the specified entire integer ranges. This counts the literal contact subset, not just an interval.
+
+**Tail rigidity for a high restart.** Suppose the target exponent J≥c. The restart is possible iff
+b·2^(J−c)=(U−1)2^p Q+Q t+Z,
+where Z ranges over the old subset sums W if c=0, or over V and V+b if c≥1. In the latter case *every* successful contact assignment uses either all or none of the suffix singleton contacts. Indeed dividing the exact guard numerator by 2^c leaves an integer except possibly 2b s/2^c; because b is odd this term is an integer only for s=0 or 2^(c−1). All these suffix weights are positive, so the two extremes correspond to precisely empty and full contacts. Increasing c cannot add any more high-restart options.
+
+The finite test for arbitrarily large p now follows. Let l=J−c−p. The source interval forces (U−1)Q≤b2^l≤UQ, allowing at most one integer l because U≥2 (for U=2 both endpoints can be attained). For each such l define θ=b2^l/Q−(U−1). The exact equation is t=2^p θ−Z/Q. If 0<θ<1, all sufficiently large p meeting the congruence b2^(p+l)≡Z mod Q produce a valid integer t; bounds hold automatically then. Split Q=2^e q odd q. Beyond p+l≥e, require 2^e|Z and solve b2^(p+l)≡Z mod q, an ordinary finite orbit test of period dividing ord_q(2). The same congruence plus exact range check handles θ=0,1: θ=0 requires Z=0; θ=1 requires Z=Q (all contact weights sum to Q in the normalized spectrum). Thus a finite core and two types of terminal contact bank decide arbitrary high singleton padding without enumerating all large B. If J<c, the guard lower bound (U−1)2^(p+c)Q/b≥2^c for U≥2 and Q≥b rules it out entirely. The U=55,63 source costs remain sharp; no common core is forced by this exact test and the original no-common-core ratio obstruction still applies.
+
+Scope: a transitive prefix and a transitive suffix around one fixed B; does not combine an arbitrary interleaving of new nontrivial SCCs. This sharpens the restart interface rather than claiming Chan–Pak universal realization.
+
+Bridge to [Shannon's pure-T CRT interval law](https://github.com/eliottcassidy2000/each-problem/commit/eef956a2d619d07e00d8631151f83e464fcd4f36): both exact length tests keep a prescribed progression and its finite residue class. Here padding at the wrong end has no ability to fill missing guards: the physical suffix bank collapses to its two endpoints by integrality.

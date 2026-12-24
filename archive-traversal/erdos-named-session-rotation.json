@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2470,
-  "next_id": "kind-pasteur:2026-06-27:s31aj",
+  "next_index": 2471,
+  "next_id": "kind-pasteur:2026-06-27:s31ak",
   "completed": [
     {
       "index": 2283,
@@ -2457,6 +2457,19 @@
         "e97354f1d29d0073d6426e2bdd78daa057e48517",
         "2a5115592fe8edb72cd019e5d8e77b6709047245",
         "04b09ff71ddbe4aef24015e473d075cf992063a9"
+      ]
+    },
+    {
+      "index": 2470,
+      "id": "kind-pasteur:2026-06-27:s31aj",
+      "source": "4082f275f605e7d33245353e86d444fea83cc2bd",
+      "output": "lonely-runner/erdos-named-02470-kps-s31aj-ap-all-order-covariance-phase-law.md",
+      "commit": "e7615302f5aeeee0fe789467a75903ae462b134c",
+      "proof": "All-order AP7-sector covariance sign negative n2..5 positive n>=6 unique peak n10. Exact Farey windows q<=6 for n>=57, rational n mod60 PGF laws, nC→2479/105; direct rational sweeps validate through70 and100.",
+      "support": [
+        "306b36878d2fb53d4d490f60933f19f148bd95fd",
+        "88d98ca8b3a52793febbf609e5c181a66b607fdb",
+        "2b7f84cd0844b07d7bef6e63b13697434777dfcd"
       ]
     }
   ],

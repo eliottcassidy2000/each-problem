@@ -1,0 +1,11 @@
+# Pass 363 — exact Freiman dimension of the one-outlier carrier
+Source [Boxeph S92](https://github.com/eliottcassidy2000/math/commit/561634f024f19f5b95a1b3071cd092a02b359108); its opus/death-star identification was corrected in S93. Here is an exact dimension criterion, showing why dimension alone cannot pin the deep well.
+
+Let C={a+i d:0≤i<k}, k≥3, d>0, and x not in C. Put u=(x−a)/d. Define affine Freiman dimension as the dimension of the real vector space of functions respecting all pair-sum equalities, minus one (the constant direction). Then C∪{x} has dimension 1 precisely in either of these cases:
+- u is an integer in [−(k−1),2(k−1)]; or
+- 2u is an integer in [0,2(k−1)].
+Otherwise the dimension is 2.
+
+Proof. All relations along the progression force f(a+id)=A+iD. Write f(x)=B. A pair-sum relation with equally many copies of x on both sides imposes no extra restriction. One copy versus none occurs iff u+i=j+l with i,j,l∈[0,k−1], equivalent to the first condition. Two copies versus none occurs iff 2u=j+l, exactly the second. Two copies versus one would imply x equals a core element, excluded. Every crossing relation is then B=A+uD, reducing the vector space from dimension 3 to 2; if there is none, B is free. Both parameters A,D are freely realized by affine functions. This proves all cases.
+
+For R=v{1,...,12}∪{12v+1}, v≥2, dimension is two regardless of v (even v=2: 2u=23>22). Its positive difference list consists of 11 AP differences and 12 distinct nonmultiple differences, so |R−R|=47 and E(R)=1156+25+24=1205 independently of v. More generally a far outlier at a multiple of d can still have dimension 2: x outside [a−(k−1)d,a+2(k−1)d] does so. Conversely a half-integer inserted between two core sites can have dimension 1 but not be an AP. Hence dimension≤2, 47 differences, and energy 1205 cannot individually select v=14 or the offset 1. Actual phase and origin marks are indispensable. The deep-well exact prefix-tail ladder is separately proved in [pass358](https://github.com/eliottcassidy2000/each-problem/commit/76c25f78c2241c152cf1da2b89260ee3ce65b292).

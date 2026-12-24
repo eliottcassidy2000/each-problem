@@ -1,0 +1,29 @@
+# Converse-merged deck reconstructs the full odd-cycle species except one spanning coordinate
+
+Recovered archive session 5197, Opus Nov4 S72, [path-weighted deletion tower](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/primegame_deletion_tower_path_weighted_decks_20261104.md). Its Theorem H recovers H minus 2hc at odd order, and H at even order. The following refinement handles every length profile, independently, and proves a primitive weighted-deck reconstruction class at all orders.
+
+Define F_T(z_3,z_5,...)=sum over vertex-disjoint collections of directed odd cycles of product of z_len over occurrences, empty collection included. Directed cycles are counted modulo cyclic rotation; converse reverses each cycle bijectively.
+
+## 1. Exact multivariate deck loss
+
+If T,T' have the same converse-merged vertex deck at order n, then
+
+    F_T - F_T' = 0 for even n;
+    F_T - F_T' = (hc(T)-hc(T')) z_n for odd n.
+
+Proof. The deck determines every proper induced merged-subtournament inventory by Kelly double counting. Thus for any given monomial, collections whose support is proper are directly counted: sum over all proper merged classes of the number of induced copies times the number of spanning packs of that monomial. For collections spanning all n vertices and containing >=2 cycles, fix the smallest cycle length ell in the monomial and distinguish one of its t occurrences. Count ordered disjoint pairs consisting of an ell-set U supporting one directed cycle and an (n-ell)-set W supporting a spanning pack of the remaining monomial; divide by t. Both side conditions depend only on their proper merged classes. Their total product count is known from the induced inventories, and the overlapping pairs have proper union, so can be counted exactly from those same inventories with their multiplicities. Subtracting the overlap count yields the disjoint count. Hence every multi-cycle monomial is recovered even when its total support has order n. The only remaining monomial is the single cycle of length n, and this can occur only at odd order. QED.
+
+In particular the complete univariate packing polynomial Omega_T(t)=F_T(t,t,...) is determined except its linear coefficient at odd n. ALL higher packing counts, including spanning ones and exact triangle-packing counts, are deck determined for n>3. No reconstruction of the graph itself follows. The archived H law is the specialization z_len=2 via the odd-cycle formula. The same proof applies with all lengths >=3 if the directed cycle polynomial is used, in which case every n has a potentially missing single-span coordinate.
+
+Direct controls: 33,864 labelled tournaments of order3..6; computed odd cycle counts on every subset by DFS from its least vertex, then disjoint-pack polynomial recursively by leaving the least vertex unused or placing it in one cycle. Comparisons with the independent proper-cycle and disjoint-pair sums agree. The general multi-cycle partition argument above is the all-order proof, not extrapolation from the controls.
+
+## 2. Primitive weighted-deck reconstruction under double padding
+
+Let a,b>=1 and T=TT_a => C => TT_b, where C has non-singleton first and last strong components (arbitrary interior SCC sequence). The completely transitive case is separate and trivial. The source's endpoint-weighted deck W has total 2H. Only the unique source and unique sink can be Hamilton endpoints; BOTH have weight H. Consequently its primitive row determines the unordered multiset of two merged cards [TT_(a-1)=>C=>TT_b] and [TT_a=>C=>TT_(b-1)]; if the classes coincide, the single coordinate implies two copies rather than one.
+
+From either card recover the oriented SCC core C up to converse, by stripping all leading and trailing singleton SCCs. If C is not self-converse, choose the same canonical orientation of its merged core in both cards. Their two ordered padding pairs have coordinatewise average (a-1/2,b-1/2), which recovers a,b. If C is self-converse, only the unordered padding pairs are determined. The sum of the pair entries is a+b-1, and the mean square of their differences is (a-b)^2+1. Thus recover a+b and |a-b|, hence {a,b}, exactly what merged equivalence requires. This proves primitive W is injective *within the class with both end SCCs singleton* at every order, without assuming ordinary or merged reconstruction.
+
+Combinatorial replay: all words with core length1..6 over singleton symbol 0, self-dual strong symbol a, dual pair b,c; first/last core letters nonzero; leading/trailing zero multiplicities 1..5. Canonical merge reverses word and swaps b,c. 76,800 input words give 38,635 distinct merged nodes and exactly as many distinct unordered truncation pairs. No collisions. The algebraic orientation proof works for arbitrary larger alphabet and complete SCCs, not just three symbols.
+
+## Scope
+Two-ended padding reconstructibility is an all-order subclass result, not the unrestricted weighted-deck conjecture. For the cycle species result, [one-arc join](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/single_cycle_floor_crevasses_lorentzian_joins_20261104.md) provides a natural next transfer: a single return seam can place at most one crossing cycle in any pack. This targets the missing spanning term with named endpoints. The [source's face coordinate](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-796-three-sorted-recursive-tiling-line-node-incidence.md) retains additional endpoint data beyond all unmarked length grades.

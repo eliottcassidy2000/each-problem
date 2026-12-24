@@ -1,0 +1,11 @@
+# Multilayer period collision: exact leading cancellation
+
+Extends [the prime-power pointwise filtration](https://github.com/eliottcassidy2000/each-problem/commit/49b50d143be5373ee0e0de6cfe396c4cd04c2201) and the [archived all-depth theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/sessions/2026-12-22_all_prime_power_pointwise_section_count/README.md). Outside the section assumption, write a general anchored p-power-period word in base-p digit words f=Σ p^b f_b. For each nonzero digit, let P_b be its exact period, j_b its mod-p difference length, and h_b=P_b-P_b/p. Anchoring forces period-one digits to vanish. Define L_b=j_b+(a-b-1)h_b and M=max_b L_b. Let c_b=(D^(j_b-1) f_b)(0) mod p, nonzero because D^(j_b-1) f_b is constant mod p. Then
+
+D^(M-1)f = p^(a-1) Σ_{L_b=M} (-C(P_b,P_b/p)/p)^(a-b-1)c_b  (mod p^a)
+
+as a constant word, and D^M f=0. In particular the degree is M-1 iff the displayed sum is nonzero; if it vanishes the word lies at least one rung lower.
+
+Proof: linearity separates digit layers; apply the unique minimal exponent substitution proof to each with modulus p^(a-b), and multiply by p^b. Every lower-length digit is already killed; in each tied digit the unique surviving coefficient has the displayed exponent, and all remaining terms have reduced exponents >=j_b. For a single maximum there is no cancellation. For ties cancellation is genuinely possible: p=2,a=2,f=(0,1,2,3) repeating has digit layers (0,1,0,1) and (0,0,1,1), both L_b=3; they cancel at D², and Df=1. A different digit bank gives the same layer lengths but no cancellation for odd p. For example p=3,a=2: take f0=(0,1,2) repeating (j=2,L=4), choose period-three f1 cannot yield L=4, but period-nine f1=binom(n,3) mod3 gives j=4. Vary its nonzero scale to tune the cancellation; c0=c1=1, -C(3,1)/3=-1. The two choices scale 1 or 2 yield cancellation or survival respectively. This is the first mixed-layer obstruction to simply transferring section counts to all words.
+
+Numerical echo: binary slope ramp mod4 gives two hidden layers and one visible first difference, matching the user’s distinction between physical carries and XOR-shadow channels. This is a precise arithmetic realization of Euclid’s endpoint-Walsh separation, with the tied leading register being one-dimensional, not a proof of prime adjacency.

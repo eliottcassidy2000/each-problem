@@ -618,4 +618,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 304 | 5333 | KPS 2026-11-13 S27 | [Source-normalized chart enumeration](../tournament-metagraph/nemenyi-kps-s27-source-normalized-chart-enumeration.md) — e71eb0ec47bdb8de7a3f8185439ba3a6f6fe4656 |
 | 305 | 5334 | KPS 2026-11-13 S28 | [Exponential slot-fiber palindrome law](../tournament-metagraph/nemenyi-kps-s28-exponential-slot-fiber-palindrome-law.md) — d24f228e63a3a750d117c97944e368a5259923a5 |
 
-Current next index **5335 = KPS 2026-11-13 S29**, completed **305/5432**.
+| 306 | 5335 | KPS 2026-11-13 S29 | [Exact binary SCC arc-shadow fibers](../tournament-metagraph/nemenyi-kps-s29-binary-arc-shadow-fiber-exact.md) — 8043f5c3f4383bbbfe7ce9858972c69e4d645850 |
+| 307 | 5336 | KPS 2026-11-13 S30 | [Monsky odd quotient primary decomposition](../birch-swinnerton-dyer/nemenyi-kps-s30-monsky-primary-substitution-law.md) — ca4836eea56783ba08f9a90abf99df92d1fd5049 |
+
+Current next index **5337 = S290**, completed **307/5432**.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **560/7425**. Next expanded **6496**, base 1794 leech_six_pin_restoration_and_design_strength_20261201. Wrap at 7424→0 until 5936.
+Completed **565/7425**. Next expanded **6501**, base 1799 metagraph_catalan_persistent_bundles_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -616,3 +616,10 @@ Completed **560/7425**. Next expanded **6496**, base 1794 leech_six_pin_restorat
 | 6493 | 1791 | hexagon_twelve_nineteen_20261201 | [S6493-all-radius-hexagonal-circulants](https://github.com/eliottcassidy2000/each-problem/commit/3ea6bec2d1567e5d5509be3a677e7f8abeb3b8aa) |
 | 6494 | 1792 | hexagonal_moore_cycle_axes_20261201 | [S6494-subcubic-marked-triangle-host](https://github.com/eliottcassidy2000/each-problem/commit/435f93413706a0c2f8977b424fe595dac7fe474e) |
 | 6495 | 1793 | lattice_pointed_shells_liu_golden_boundary_20261201 | [S6495-pointed-theta-inversion](https://github.com/eliottcassidy2000/each-problem/commit/769d3a86fe22e68fe41e3da9ff3b3995f2691c57) |
+
+
+| 6496 | 1794 | leech_six_pin_restoration_and_design_strength_20261201 | [S6496-six-pin-pair-gram](https://github.com/eliottcassidy2000/each-problem/commit/7d1d1ede3cf0e8b794da5ba1693dc7a835587768) |
+| 6497 | 1795 | level11_palomar_fibonacci_surgery_20261201 | [S6497-hecke-exponent-zero-clock](https://github.com/eliottcassidy2000/each-problem/commit/85173f801913a516fdcbe4cee7d4e210755ad146) |
+| 6498 | 1796 | lonely_runner_moore_cap_covering_20261201 | [S6498-safe-cap-disjoint-hamilton-bank](https://github.com/eliottcassidy2000/each-problem/commit/4d6e47afbe3f59713f4b8081b6448de9164b4ded) |
+| 6499 | 1797 | metagraph_black_line_bundles_20261201 | [S6499-score-alignment-regular-exclusion](https://github.com/eliottcassidy2000/each-problem/commit/45faff6d41a80bc23ab977cf019c6f0295d5307a) |
+| 6500 | 1798 | metagraph_catalan_89_switch_20261201 | [S6500-unit-product-gap-factorization](https://github.com/eliottcassidy2000/each-problem/commit/27459477dd51e53f52bb25ca6ba97ab6dde58305) |

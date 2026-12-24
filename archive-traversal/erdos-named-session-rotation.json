@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2519,
-  "next_id": "kind-pasteur:2026-06-28:s31at",
+  "next_index": 2520,
+  "next_id": "kind-pasteur:2026-06-28:s31au",
   "completed": [
     {
       "index": 2283,
@@ -3098,6 +3098,19 @@
         "5b9f871a078d9f650a279b6b4ff78edbfdfc4a7a",
         "8e9e9bd39a16cfe6f7bcf297e5db6d6a08dadbff",
         "efe05b161487e7f96d289a2016ae3842c31e8ff5"
+      ]
+    },
+    {
+      "index": 2519,
+      "id": "kind-pasteur:2026-06-28:s31at",
+      "source": "72de1bd9d84df8c3aa07c2dc0dbbdd1f4d0ac98a",
+      "output": "lonely-runner/erdos-named-02519-kps-s31at-cubic-period-sign-and-discriminant.md",
+      "commit": "d64acc0153f9a5bfd6a2f7253f4755e3b1fc1563",
+      "proof": "All CRT products of p≡1 mod3 and optional9: cubic period SOS magnitude N, signed defect μ(N)N with all three regimes; p31,61 period polynomial discriminant not N²",
+      "support": [
+        "982f1d51beb0c5dc9988d396b9198167964953fc",
+        "514204c53b0496ad4b108a1df5c2f615c2e7b1bf",
+        "fbc506cab1d499a578e081c1e7962ce828d24ae0"
       ]
     }
   ],

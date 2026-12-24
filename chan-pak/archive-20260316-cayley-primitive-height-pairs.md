@@ -1,0 +1,6 @@
+# The primitive pair records parity, and its product records a triangular number
+Source: [S116j](https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6).
+
+For n≥1 the reduced numerator and denominator of (n−1)/(n+1) differ by one if n is odd and by two if n is even. In the odd case the pair is (a,a+1), with sum n and product 2·binom(a+1,2). In the even case it is (n−1,n+1), with sum 2n and product n²−1. Thus the primitive Cayley pair actually distinguishes the two arithmetic rails, rather than merely assigning a common continuous height. The pair consists of two primes only at n=5 on the odd rail; on the even rail it is equivalent to a twin-prime pair centered at n. In the latter case n>4 must be divisible by six, since otherwise one of n±1 is a multiple of three greater than three, and n must be even. This is a necessary condition, not a claim about infinitely many such pairs.
+
+An exact comparison with the (3,4),(10,11),(31,32) sequence: the odd labels are 7·3^k and the first coordinate advances by a↦3a+1. The second advances by b↦3b−1. These are simultaneous conjugates of ordinary multiplication by three on the odd label, and neither is a Collatz rule that selects steps by parity. The geometry explains the arithmetic recurrence without propagating the Hamilton exclusions.

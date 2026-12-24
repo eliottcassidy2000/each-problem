@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5357,
+  "next_index": 5358,
   "completed": [
     {
       "index": 5227,
@@ -789,6 +789,12 @@
       "id": "S295",
       "commit": "0367f048e7d719f9c276c089c8985d651373b03e",
       "path": "chan-pak/hardy-archive-S295-mod9-context-algebra.md"
+    },
+    {
+      "index": 5357,
+      "id": "S296",
+      "commit": "df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34",
+      "path": "tournaments/hardy-archive-S296-robust-tiling-card-distance.md"
     }
   ],
   "initial_manifest": {

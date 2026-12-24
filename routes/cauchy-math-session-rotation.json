@@ -2225,5 +2225,10 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "9dba7d377faf4f1e70b7fe1ce29e985933136aa6"
+  "next_source": "9dba7d377faf4f1e70b7fe1ce29e985933136aa6",
+  "claim": {
+    "id": "kind-pasteur:2026-03-14:S108i",
+    "run": "backup-20261224-2253",
+    "at": "2026-12-24T22:53:46.301Z"
+  }
 }

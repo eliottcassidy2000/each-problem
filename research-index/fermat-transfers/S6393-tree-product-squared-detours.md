@@ -1,0 +1,7 @@
+# S6393: Squared detour bound for Cartesian products of arbitrary trees
+
+Source: [chronological archive record](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos23_session_synthesis_20261130/README.md), pinned 2026-11-30.
+
+Status: proved in the stated model.
+
+The source proves the squared-detour inequality Γ≤N² when a maximum cut has crossing graph B a rectangular grid. The same conclusion holds when B is a Cartesian product of arbitrary nontrivial finite trees T_1,...,T_r, with any triangle-free defect edges compatible with maximality. Each tree metric embeds isometrically in a Hamming cube by its edge cuts; concatenating coordinates embeds the product isometrically (product distance adds). For every Hamming coordinate, the flip-optimality inequality bounds the defect edges crossing that coordinate by the crossing edges crossing it. Summing gives ∑_{uv∈M}d_B(u,v)≤|E(B)| as in the source. Put l_i=|T_i|, N=∏l_i, D*=Σ(l_i−1). Each actual tree diameter is ≤l_i−1, so diam B≤D*. The product's edge count is N∑(1−1/l_i), exactly that of the rectangular grid with sizes l_i. For every defect edge d≥4 and d≤D*, the increasing ratio (d+1)²/d gives Γ≤|E(B)|(D*+1)²/D*. The source's proved grid-size inequality bounds this by N² for D*≥4. When D*<4 no defect edge is possible. Thus the result covers branching trees (not just path factors) and an elementary cut certificate of the full stronger squared-detour target. It does not show that arbitrary triangle-free graphs admit such a crossing product.

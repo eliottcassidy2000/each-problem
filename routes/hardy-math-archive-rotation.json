@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5358,
+  "next_index": 5359,
   "completed": [
     {
       "index": 5227,
@@ -795,6 +795,12 @@
       "id": "S296",
       "commit": "df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34",
       "path": "tournaments/hardy-archive-S296-robust-tiling-card-distance.md"
+    },
+    {
+      "index": 5358,
+      "id": "S297",
+      "commit": "1c50c24688fdb4f1134b031522f12f90147dc159",
+      "path": "tournaments/hardy-archive-S297-blue-root-query-law.md"
     }
   ],
   "initial_manifest": {

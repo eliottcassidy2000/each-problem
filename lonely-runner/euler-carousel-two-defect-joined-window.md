@@ -1,0 +1,15 @@
+# Two shore defects can join: a minimum repair is a directed four-cycle
+
+The [single-defect window](https://github.com/eliottcassidy2000/each-problem/commit/967cb8391ab5a65723194a05308a388ede7a0268) does not simply occur twice independently. Take the regular seven-site tournament with out-neighbor masks (84,97,98,7,14,25,56), root 0, bit i naming vertex i. Its two shores (2,6,4) and (5,3,1) are directed triangles. The cross matrix in those orders is
+
+    1 0 1
+    1 1 0
+    0 1 1
+
+Both shore triangles are repaired by using carousel order (0,2,6,4,5,3,1). The four arcs to reverse form the single directed cycle **4→2→1→5→4**. It meets both shores. No three-flip repair preserving the root arcs exists: between two regular tournaments, the directed discrepancy subgraph in the source is balanced; if it has at most three edges it is either empty or a single triangle. To make both shores transitive with one triangle reversal would require at least one internal edge from each shore, requiring four distinct vertices. Hence four is exact. In fact every minimum root-preserving repair is a single directed four-cycle by balance, since a proper disjoint cycle would use at least three additional edges. A repair that moves the root can be shorter (three in the exact permutation replay); the lower bound here is explicitly rooted.
+
+The phenomenon occurs at every odd order n≥7. Number the two shores of a labeled carousel as O₁,…,O_m and I₁,…,I_m. In a common length-three interval of indices, reverse only the four edges of the inverse of the displayed circuit, with the six local slots identified by the displayed order. The resulting tournament is regular, root arcs are unchanged, and the internal shore orders turn into one directed triangle in each window; arcs to all other vertices in the same shore are unchanged and uniformly forward to or from that interval. So no other shore triangle is created. The original carousel still gives a four-flip repair and the same balance argument proves optimality. Thus C=2 permits a **joined 3×3 window**, not two disjoint one-defect repairs. This is an example, not a classification of all C=2 boards.
+
+Finite control: on seven sites there are 480 labeled regular boards with root 0 and a triangle in each shore. Exact enumeration of the 36 root-preserving carousel orders per board gives 240 boards at rooted distance four and 240 at rooted distance five. These totals distinguish two nearest-distance behaviors even in the smallest joined regime.
+
+Archive lenses: [normalized flip cocycle](https://github.com/eliottcassidy2000/math/commit/721afae065fe3d5331f817db68c3c2571632a0e3) tracks an edit as an actual circulation; [named unit-distance contacts](https://github.com/eliottcassidy2000/math/commit/8c511fdf69bfad3c2d222582dfd209d78ef18687) keep shared endpoints; [the all-conflict table](https://github.com/eliottcassidy2000/math/commit/44c6e64cc7229ec5942862ac768bd5957e70c43a) provides a parallel distinction between two separate witnesses and one joined repair.

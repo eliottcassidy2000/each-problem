@@ -3251,9 +3251,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n27",
       "path": "gilbreath/archive-20260316-prime-frequency-finite-observer.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n28",
+      "path": "gilbreath/archive-20260316-sieve-audible-ledger-provenance.md"
     }
   ],
-  "next": "303f338609508d21c1f0327eb1c15b394a124306",
+  "next": "0f222233f7587b95373fcdb9ee94c14a356c1104",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3274,7 +3278,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n28",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n29",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

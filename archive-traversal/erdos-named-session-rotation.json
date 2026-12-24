@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2488,
-  "next_id": "kps:2026-06-27:S253",
+  "next_index": 2489,
+  "next_id": "kps:2026-06-27:S254",
   "completed": [
     {
       "index": 2283,
@@ -2691,6 +2691,19 @@
         "bfa739b3bd439f2784b9fcad9dba09b7685ee0a3",
         "d5a11a87129f8beb674e8c7e3919e3ede0d7c759",
         "96c6adc61d9ddf4949992f4fbd4feb367b9436f2"
+      ]
+    },
+    {
+      "index": 2488,
+      "id": "kps:2026-06-27:S253",
+      "source": "1ab7847ef4a2b9402cf7ce9bf14337571503ffb6",
+      "output": "lonely-runner/erdos-named-02488-kps-s253-resonant-pair-thin-strip.md",
+      "commit": "fc89494f7b408ce3cbd4b8b0ee44c32e7600ed1e",
+      "proof": "Six-carrier one-resonance partial collision strip gives strict safe mass ≥1/10976 under separated heights and unit pair; 6 witnesses",
+      "support": [
+        "35eb54cda6e5047a8935a279dbb8788143fcbd91",
+        "fdd9e30e1157d9eb071df81e9ac010f13f17aa00",
+        "47260fbba3965a46deb4fc2e59dc782458ad9a7c"
       ]
     }
   ],

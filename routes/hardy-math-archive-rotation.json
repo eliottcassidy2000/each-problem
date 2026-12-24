@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5369,
+  "next_index": 5370,
   "completed": [
     {
       "index": 5227,
@@ -861,6 +861,12 @@
       "id": "S310",
       "commit": "4f1faa1b57f686d970805d9abfbed5e66f1ac7c8",
       "path": "chan-pak/hardy-archive-S310-irreducible-neutral-tail-budget.md"
+    },
+    {
+      "index": 5369,
+      "id": "S311",
+      "commit": "80cd9329998940a3747a9edc1df77688427884f3",
+      "path": "chan-pak/hardy-archive-S311-neutral-wreath-central-limit.md"
     }
   ],
   "initial_manifest": {

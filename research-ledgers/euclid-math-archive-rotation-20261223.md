@@ -352,3 +352,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 142 · final-index3851 (backfill) · Codex July16 S24 · [sharp joint cyclic window placement](https://github.com/eliottcassidy2000/each-problem/commit/d91ebcbc1c61e874e0671391097e58e13791fb7e) · vertex-anchored finite candidate starts W±consecutive sums; exact O(k|C|²) DP, strict physical gain1/28 over independent exact window minima and global measure at two 3/28-length components, B={1,2}. 436 direct grid checks. No new Lean build. Next final-index3852 Codex July16 S25.
+
+
+- Pass 143 · final-index3852 (backfill) · Codex July16 S25 · [optimal variable-width cite-chain criterion](https://github.com/eliottcassidy2000/each-problem/commit/28aa0b850a0ed282427f2f8a9bd55151d9229ad7) · exact one-runner worst window min(s,(wL−d)/2), backward R_i=d/w_i+2R_(i+1) with capacity, ascending order optimal; ratios16/7 half-width or13/6 full width, explicit prior dense-core tuple now closes. 2686 phase grid checks, exact rational entry. Paper theorem relative to LRCUpTo13, not new Lean build. Next final-index3853 Codex July16 S29.

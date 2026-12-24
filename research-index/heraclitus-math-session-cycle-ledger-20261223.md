@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **36/5413**. Next **838**, raw839, kind-pasteur:2026-03-22:S20bu, source ad0d83d121ac3d5aca29fcc04b9b512dcff2b227.
+Completed **37/5413**. Next **839**, raw840, kind-pasteur:2026-03-22:S20bv, source 5739227635e184a649b6168e5eb08ce55bb7ebd0.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -58,3 +58,5 @@ Completed **36/5413**. Next **838**, raw839, kind-pasteur:2026-03-22:S20bu, sour
 |35|836|[S20bs](https://github.com/eliottcassidy2000/math/commit/ea6bdc7ecb61c43b920c30295bbc49e805fe571b)|[Exact weighted and reflection-fixed blue staircase fibers](https://github.com/eliottcassidy2000/each-problem/commit/81d490e4553c018cc55027d53a97e6f3b611ed77)|
 
 |36|837|[S20bt](https://github.com/eliottcassidy2000/math/commit/2be8cdf498176fd92fb30d71903cd75786f8f3a8)|[Sharp statistical cutoff for uniform tilings and unlabeled classes](https://github.com/eliottcassidy2000/each-problem/commit/0b5c92d2ae151495da1d58b6148a1bb1c1edc156)|
+
+|37|838|[S20bu](https://github.com/eliottcassidy2000/math/commit/ad0d83d121ac3d5aca29fcc04b9b512dcff2b227)|[Metagraph width, density and exact rooted cube radius](https://github.com/eliottcassidy2000/each-problem/commit/3e59b22a49b732dd6584ca17b6e1c96825c625a4)|

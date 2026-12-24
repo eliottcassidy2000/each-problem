@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2440,
-  "next_id": "codex:2026-06-27:S253",
+  "next_index": 2441,
+  "next_id": "codex:2026-06-27:S254",
   "completed": [
     {
       "index": 2283,
@@ -2067,6 +2067,19 @@
         "ced477d3011076ff7b129f628bd028feef36dd47",
         "e419d30a6f8e19c206a164222ed104394b44950d",
         "a962a89c90a6c77afcb5fe80bb60f6e8c5d308ac"
+      ]
+    },
+    {
+      "index": 2440,
+      "id": "codex:2026-06-27:S253",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02440-s253-critical-seven-star-integrated-cutoff.md",
+      "commit": "785e87ce28f26bef333697b54bacd47f3384a78d",
+      "proof": "Movable center integrated pair-star charge, eight critical roots V<24266 by 92800 exact integrals",
+      "support": [
+        "a947ea5658231ad8bb0286b56ef69b85ddfdea5b",
+        "615cbd8a702cce63fc3fae2a5857918fb9f9edba",
+        "e9575f03848ff18a738b5e7d150f4115adbb12c7"
       ]
     }
   ],

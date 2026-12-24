@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2533,
-  "next_id": "mac-mini:2026-06-28:S75e",
+  "next_index": 2534,
+  "next_id": "mac-mini:2026-06-28:S75f",
   "completed": [
     {
       "index": 2283,
@@ -3280,6 +3280,19 @@
         "3fa7997bc3b6a4faa508764e0f83cf78093d563a",
         "8c356c223b60ee9e75f34b4adc57e3ae9a018058",
         "3dff086f07944d8824ffb139d9390e00b888e5c7"
+      ]
+    },
+    {
+      "index": 2533,
+      "id": "mac-mini:2026-06-28:S75e",
+      "source": "15d81e0287592f9349b093a431810fc344e605f1",
+      "output": "lonely-runner/erdos-named-02533-macmini-s75e-exact-prime-denominator-visibility.md",
+      "commit": "28ac4a99809242c0183d63406e9750f00de77dc1",
+      "proof": "Exact highest p-power denominator residue via actual visible endpoints; bounded count and general top valuation law; 10368 checks",
+      "support": [
+        "6b0cddd67dc67c7d447904a80816dbe7b105ddbe",
+        "6313f77ac2ca78a5a855cc23882f04c8e78776a2",
+        "33d148bf0621f8d4dea658cef6128fe8d3f5dc44"
       ]
     }
   ],

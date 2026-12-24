@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **208/7425**. Next expanded **6144**, base 1442 quadratic_cycle_synchronization_20261125. Wrap at 7424→0 until 5936.
+Completed **209/7425**. Next expanded **6145**, base 1443 carry_windows_and_neutral_repair_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -234,3 +234,4 @@ Completed **208/7425**. Next expanded **6144**, base 1442 quadratic_cycle_synchr
 | 6141 | 1439 | moore57_quadratic_tensors_20261125 | [Complete 56-row erasure recovery](https://github.com/eliottcassidy2000/each-problem/commit/33edac53e77d81033f1f3d43d949ae77ad674670) |
 | 6142 | 1440 | moore57_thirteen_20261125 | [915-deletion resilience and 71-cycle packing](https://github.com/eliottcassidy2000/each-problem/commit/109a41320fa10f8aeaac931754f9c5f722409929) |
 | 6143 | 1441 | moore_midpoint_20261125 | [Point-plane parity and half-coclique line deficit](https://github.com/eliottcassidy2000/each-problem/commit/944ebc4d602e3170432588027edb844ee317d25a) |
+| 6144 | 1442 | quadratic_cycle_synchronization_20261125 | [52-prime rational-period sieve](https://github.com/eliottcassidy2000/each-problem/commit/99ca5312fccb79806a41f2b4b89e6a5bae9b3b06) |

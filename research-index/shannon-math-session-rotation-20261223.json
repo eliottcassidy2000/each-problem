@@ -695,10 +695,18 @@
       "output": "hamiltonian-cycles/shannon-kps-20261104-s10-at-core-unlabelled-two-moment-decoder.md",
       "commit": "1fff48f2d6bbf75654d2e419409e2b2a06afb967",
       "proof": "All-order two unlabelled scalar reconstruction of arbitrary AT exit bank via strictly increasing weighted carry; literal one-arc cycle deletion deck."
+    },
+    {
+      "index": 5192,
+      "raw_index": 5197,
+      "id": "kind-pasteur:2026-11-04:S11",
+      "output": "chan-pak/shannon-kps-20261104-s11-plane-source-peel-and-exact-dyadic-gate.md",
+      "commit": "830c96d545420be52931ade0fb50926852c7aa27",
+      "proof": "SCC prefix factorization of every plane transfer; exact real slope and dyadic costs; R=2 mod4 iff singleton prefix and odd rooted start count."
     }
   ],
-  "next_index": 5192,
-  "next_id": "kind-pasteur:2026-11-04:S11",
+  "next_index": 5193,
+  "next_id": "opus:2026-11-04:S72",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -727,6 +735,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5197,
+  "raw_next_index": 5198,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

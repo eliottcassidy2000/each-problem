@@ -1,0 +1,26 @@
+# Boxeph S65: prime multiplication-column half-gap and equality obstruction
+Archive transfer 215, index3926, Euclid, 2026-12-24. Source [LEM-036](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/LEM-036-sporadic-classification.md) gives a full-column theorem. We sharpen its distinct-slope sector to a gap separating full from partial, and an arithmetic ceiling on equality.
+
+Let p≥5 be prime, with p−1 moving coordinates f j+o_f for all f∈F_p*, and one constant coordinate −1. A good row j has precisely the p−1 nonzero field elements as its set of values. Write s for its number of good rows. Then either the offsets are o_f=Bf and s=p−1, or s≤(p−1)/2. If p≥11, the stronger s≤(p−3)/2 holds. If good rows have doubled value −1, the latter stronger bound holds for every p≥5 unless full. The half bound is attained at p=5 and p=7. This concerns the abstract column; actual Farey carries impose extra restrictions.
+
+## Proof, polynomial moments
+
+Interpolate o_f by O(X) of degree at most p−2 on F_p*, set C=O(0), D=deg O. Every good row has a single duplicated value d, necessarily nonzero. The sum of all p coordinates shows d=−1+Σ o_f=−1−C, independent of j, because sums of f and nonzero values vanish. Hence d+C=−1.
+
+Define P_j(X)=jX+O(X) on all of F_p. On a good row, its value multiset is the nonzero field elements with −1 removed, d appended, and C appended. For k with 1≤k<p−1 its moment is d^k+C^k−(−1)^k. As a polynomial in j the moment has degree at most k−1 since Σ_x x^k=0. When k≤s and s<p−1, the s good values force this polynomial to be constant. Since binomial coefficients are units, for a≥1 and a+b≤s we obtain Σ_x x^a O(x)^b=0. In particular b=1 implies the coefficients of O of degrees p−2,p−3,…,p−s vanish. Thus D≤p−s−1. For full s=p−1 the source theorem already gives O=B X; alternatively the same k≤p−2 argument bounds D≤1 (using one more moment if needed) and the linear case is immediate.
+
+### Nonconstant duplicate, d≠−1
+
+C=−1−d is neither 0 nor −1. The discrepancy in second moment is d²+C²−1=2d(d+1)≠0. If s>(p−1)/2, D<(p−1)/2 and P_j² has degree less than p−1, forcing its sum to vanish, contradiction. At equality s=(p−1)/2, D=s exactly (otherwise the same contradiction). For p≥7, moments with b=2, 1≤a≤s−2, imply the coefficients of O² in degrees 2s−1,…,s+2 vanish. Successive descending coefficients are twice the leading coefficient of O times the next coefficient of O, once earlier coefficients vanish. Thus O(X)=A X^s+B X+C, A≠0. The same form is automatic for p=5 (quadratic).
+
+For a good row the moving values are the union of two translated scaled sets, (C+A)+uQ and (C−A)+uN, u=j+B, Q,N the nonzero square and nonsquare classes. If u=0 there are at most two values, impossible for p≥7. For u≠0 they must overlap in at most one value, because the p−1 moving values can contain only one duplication. But for any δ≠0 the intersection |Q∩(δ+N)| is (p−1+(χ(−1)−1)χ(δ))/4. Expand (1+χ(x))(1−χ(x−δ))/4 over x≠0,δ, use Σχ(x)χ(x−δ)=−1 (count (x,y) with y²=x(x−δ) by factorization of (2x−δ−2y)(2x−δ+2y)=δ²). For p≥11 it is ≥2, contradiction. This proves the stronger strict gap.
+
+### Duplicate −1
+
+Here C=0 and P_j is a permutation on each good row, so all moments of degree k<p−1 vanish including the constants. Assume s≥(p−1)/2 and not full. Then D≤(p−1)/2. If D≤1, C=0 gives O=B X and the column is full. Otherwise set N=p−1, b=floor(N/D)≥2, a=N−bD, 0≤a<D. Then a+b≤N/2: equivalent to a≤b(D−2), true at D=2 as a=0, and at D≥3 by b≥2. But x^a O(x)^b has degree N with nonzero leading coefficient. Its sum over F_p is nonzero, contradicting the vanishing moment, including a=0 by the zero constant term. This proves the stronger strict bound for duplicate −1 without invoking a finite-geometry direction theorem.
+
+## Replay and sharp small fields
+
+Normalize o_1=0 by a common shift of j. Enumerate root values r_f=−o_f/f with r_1=0; each vector gives all p good tests. For p=5, exhaustive 125 vectors yielded histogram s=0:72,1:48,2:4,4:1. For p=7, 16,807 vectors yielded s=0:14,404,1:2,292,2:108,3:2,6:1. Sharp certificates root vectors (0,0,4,4) at p=5 (good j=1,3); (0,4,4,6,0,6) at p=7 (good j=2,3,5). A 3-root bank over p=11 (19,683 normalized vectors) has maximum partial four, matching the proven upper bound; root vector (0,1,0,0,0,1,1,1,0,1) has j=4,5,7,8. None of these abstract cases prove physical lonely-runner clearance.
+
+Archive connections: [order-seven Paley exception](https://github.com/eliottcassidy2000/math/commit/22f936885a4c1f7275d79326be363e3efbc558c9) supplies the same quadratic-class two-shore geometry; [false dependence after projection](https://github.com/eliottcassidy2000/math/commit/bcbdbf95fe64e6974093414dfa7971f7b714932e) motivates keeping named slopes, not simply distinct-value counts; [normalization of a flipped board](https://github.com/eliottcassidy2000/math/commit/721afae065fe3d5331f817db68c3c2571632a0e3) is a useful parallel for removing the common shift without losing the residual degree. The [S64 exact Farey count](https://github.com/eliottcassidy2000/each-problem/commit/996e7cf284e8f37efce9c17eb20061f1823cefe9) illustrates why these are intrinsic column caps, not a guarantee that an extremal column is realized by actual clock carries.

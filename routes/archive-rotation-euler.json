@@ -3171,9 +3171,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n7",
       "path": "chan-pak/archive-20260316-crt-pure-coordinate-projectors.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n8",
+      "path": "chan-pak/archive-20260316-hamilton-chamber-gluing-rule.md"
     }
   ],
-  "next": "e9a82f3546f790f3326aca4565f1d841b69c17a9",
+  "next": "5e58849ecd43b2d0aa5ddb8baf2db9e61ae75df7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3194,7 +3198,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n8",
+  "next_session_id": "kind-pasteur:2026-03-16:S116n9",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

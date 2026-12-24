@@ -1289,10 +1289,15 @@
       "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
       "index": 5356,
       "commit": "6f4c01c0b4909b02a3a6ddbfb382dd6c613c5d37"
+    },
+    {
+      "id": "dated-2026-12-22_degree5_polynomial_phase_census",
+      "index": 5357,
+      "commit": "f3962cd20405324c40b1238fafd6290088a18927"
     }
   ],
-  "next_index": 5357,
-  "next_id": "dated-2026-12-22_degree5_polynomial_phase_census",
+  "next_index": 5358,
+  "next_id": "dated-2026-12-22_degree7_small_prime_arc_bank",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

@@ -325,3 +325,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 133 · 3844 · Death-star July16 S18 · [repaired compact-core flatness refutation](https://github.com/eliottcassidy2000/each-problem/commit/c6afc2264ee9c13a948973261b372c6833d42ebe) · explicit two-scale torus J_{2,5} imaginary >.009 (4096 exact rational slice histogram, 6120 intervals), I_c−J=O(1/c); moving n=2c+5 forces sup |S|²/M=Omega(c), Q=Omega(c²) at every c>=70000. No LRC counterexample. Next chronological descriptor.
+
+
+- Pass 134 · final-index 3784 (backfill) · Codex July15 S10 · [sharp midpoint radius threshold and Fano triple](https://github.com/eliottcassidy2000/each-problem/commit/4edb800e82c9bfe1237f172050a212e316746baa) · universal symmetric budget iff 4h<m(C), explicit switch at equality; two-center max m=1/3, three-center max m=1/7 unique gaps(1,2,4)/7; ternary no-AP construction,121484 exact board checks. Reconciled index includes missing Codex July15 S10,12,15,16 and July16 S18,20,22,23,24,25,29,30,31. Backfill unresolved records in order before Death-star S19; earlier ledger ordinals retained as historical identifiers; no re-count of already researched S17/S19/S21 or Death-star S17/S18.

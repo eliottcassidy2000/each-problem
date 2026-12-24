@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 52,
+  "next_index": 53,
   "completed": [
     {
       "index": 5227,
@@ -1437,6 +1437,12 @@
       "id": "kind-pasteur:2026-03-06:S25b",
       "commit": "0c4f5a347d0564d810c9c1fc72ad4e3cbac35d3f",
       "path": "tournaments/hardy-scalar-block-ordinal-transfer-fibonacci-determinant.md"
+    },
+    {
+      "index": 52,
+      "id": "kind-pasteur:2026-03-06:S25c",
+      "commit": "8869e12c70170580782b0bf5331e24dc44122019",
+      "path": "tournaments/hardy-position-uniform-nonham-counterexample-mod32bit.md"
     }
   ],
   "initial_manifest": {

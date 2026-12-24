@@ -545,3 +545,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 264/5415 · index 4909 · 2026-10-26 S72 even graph unifying carriers · c4bbb61c36f5d445152a64fc32bbc5a87de711ad · minimum compact cyclic-alignment pair bank NP-complete even odd squarefree three-site layers; gcd-lcm verification and greedy approximation. Slack 1798114665.663229.
 
 - 265/5415 · index 4910 · 2026-10-27 KPS:S6 (d57629cb4b875f3c6e222e531e84945290216163) · 7955b6eeeb765e55ac6f59df06543a1d25cb87aa · integral odd-order defect enumerator determines pair-orbit and entire vertex cycle type; mod2 collision n9. Slack 1798114888.618769.
+
+- 266/5415 · index 4911 · 2026-10-27 KPS:S8 (98ac98a887ea54f1f9e5882ff4c9d39a52817a1) · 32e02f5c81d725ed65dc4b39df8b6cf460afc724 · solvable symmetry all-j linear Maxwell rung exact mark-root test; alternate-root procedural family every j≥2. Slack 1798115069.811289.

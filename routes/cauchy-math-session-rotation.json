@@ -742,11 +742,15 @@
     {
       "id": "S294",
       "commit": "1e22bb9ce09fc0e989f5f640f6a90a98a90abace"
+    },
+    {
+      "id": "S295",
+      "commit": "77a1fa150a42d81b647c9f451a862a0e038abde3"
     }
   ],
-  "next_id": "S295",
-  "next_index": 5356,
-  "coverage_note": "178/5413 consecutive unique historical sessions verified, source read-only; S294 exact all-prime-power central-factorial context ideal. Next S295.",
+  "next_id": "S296",
+  "next_index": 5357,
+  "coverage_note": "179/5413 consecutive unique historical sessions verified, source read-only; S295 every odd-prime context state has strong one-apex realization. Next S296.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -769,5 +773,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session295_construction_atlas_20261113"
+  "next_source": "05-knowledge/results/session296_multicore_metagraph_20261113"
 }

@@ -6,13 +6,13 @@ Independent uniform random starting index (zero-based): **47 = S33**. Advance mo
 
 | Pass | Index | Source session | Result in each-problem |
 |---:|---:|---|---|
-| 1 | 47 | S33, 2026-10-23 | [Weighted Fano predictive state threshold](../a000568/nemenyi-fano-randomized-weighted-observer-threshold.md) — commit 1f3a2b564f3fbd22bb342295432f360bf7059f5b |
+| 1 | 5030 | S33, 2026-10-23 | [Weighted Fano predictive state threshold](../a000568/nemenyi-fano-randomized-weighted-observer-threshold.md) — commit 1f3a2b564f3fbd22bb342295432f360bf7059f5b |
 
-| 2 | 48 | S34, 2026-10-23 | [Minimal cyclic-associator ideal generators](../a000568/nemenyi-minimal-cyclic-associator-generators.md) — commit a339547f400229920105f2f3b18019ccec4b78f9 |
+| 2 | 5031 | S34, 2026-10-23 | [Minimal cyclic-associator ideal generators](../a000568/nemenyi-minimal-cyclic-associator-generators.md) — commit a339547f400229920105f2f3b18019ccec4b78f9 |
 
-| 3 | 49 | S35, 2026-10-23 | [Normalized E/D spectral memory](../a000568/nemenyi-normalized-resolvent-word-spectral-memory.md) — commit 390f27eb5fac62f002ce8cc76e77d4d75c66c481 |
+| 3 | 5032 | S35, 2026-10-23 | [Normalized E/D spectral memory](../a000568/nemenyi-normalized-resolvent-word-spectral-memory.md) — commit 390f27eb5fac62f002ce8cc76e77d4d75c66c481 |
 
-| 4 | 50 | S36, 2026-10-23 | [Optimal composite comb ladder](../lonely-runner/nemenyi-composite-comb-optimal-anisotropic-ladder.md) — commit 40ec4b437eb45b301a1de5e315619d1e1c48c3b4 |
+| 4 | 5033 | S36, 2026-10-23 | [Optimal composite comb ladder](../lonely-runner/nemenyi-composite-comb-optimal-anisotropic-ladder.md) — commit 40ec4b437eb45b301a1de5e315619d1e1c48c3b4 |
 
 Next: **51 = S37**. The four completed supplementary dated-packet passes are not counted toward these 367.
 
@@ -22,11 +22,11 @@ The expanded [4,279-record manifest](https://github.com/eliottcassidy2000/each-p
 
 | Pass | Expanded index | Session | Verified each-problem result |
 |---:|---:|---|---|
-| 5 | 3897 | S37 | [Exact cycle-gas real-root count](../a000568/nemenyi-one-back-arc-cycle-gas-exact-real-root-count.md) — af5fa3df555a7ad1adc4df3fc9340bbe5c99712a |
+| 5 | 5034 | S37 | [Exact cycle-gas real-root count](../a000568/nemenyi-one-back-arc-cycle-gas-exact-real-root-count.md) — af5fa3df555a7ad1adc4df3fc9340bbe5c99712a |
 
-| 6 | 3898 | S38 | [All-primary switch stability](../a000568/nemenyi-metagraph-rank-two-switch-all-primary-stability.md) — c4cc0cb714cecf443702ab486c6296579dd24663 |
+| 6 | 5035 | S38 | [All-primary switch stability](../a000568/nemenyi-metagraph-rank-two-switch-all-primary-stability.md) — c4cc0cb714cecf443702ab486c6296579dd24663 |
 
-| 7 | 3899 | S39 | [Logarithmic signed Collatz arrival coverage](../collatz/nemenyi-logarithmic-first-hit-coverage-via-residue-weight.md) — 196153c21b6d18b8493c0dba404fc4c483149b92 |
+| 7 | 5036 | S39 | [Logarithmic signed Collatz arrival coverage](../collatz/nemenyi-logarithmic-first-hit-coverage-via-residue-weight.md) — 196153c21b6d18b8493c0dba404fc4c483149b92 |
 
 Current next index: **3900** (S40). Completed 7/4279.
 
@@ -38,7 +38,7 @@ Original random S33 anchor is now **5031**, S33–S39 occupy 5031–5037 consecu
 
 | Pass | Latest index | Session | Result |
 |---:|---:|---|---|
-| 8 | 5038 | S40 | [Odd composite-cell Burnside census](../a000568/nemenyi-composite-odd-cell-burnside-formulas.md) — 70db0a10e8436adcc2f30e0ad7e5ba73fbd4163c |
+| 8 | 5037 | S40 | [Odd composite-cell Burnside census](../a000568/nemenyi-composite-odd-cell-burnside-formulas.md) — 70db0a10e8436adcc2f30e0ad7e5ba73fbd4163c |
 
 Current next index **5039 = S41**, completed **8/5433**.
 
@@ -72,643 +72,668 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 21 | 5050 | S53 | [Cooper dyadic exponent exception bound](../modular-forms/nemenyi-cooper-dyadic-clock-exceptional-exponents.md) — e4d4a085104b4afae6ba15110c123e26a404dd7a |
 
-| 22 | 5051 | S54 | [Optimal arbitrary endpoint blocker bank](../tournaments/nemenyi-optimal-unrestricted-endpoint-blocker-query-bank.md) — a84b5c4a14f470572c9c8572f5b84d7417be1b89; S53 provenance correction be9bad88f5b631a6b2c7430c566e5c0d8a85ce93 |
+| 22 | 5053 | S54 | [Optimal arbitrary endpoint blocker bank](../tournaments/nemenyi-optimal-unrestricted-endpoint-blocker-query-bank.md) — a84b5c4a14f470572c9c8572f5b84d7417be1b89; S53 provenance correction be9bad88f5b631a6b2c7430c566e5c0d8a85ce93 |
 
-| 23 | 5052 | S55 | [Exact p-adic square-magic density beyond 2 and 3](../magic-squares/nemenyi-odd-prime-square-magic-padic-density.md) — 31d516a44495098f6409a946e407e296df668ba1 |
+| 23 | 5054 | S55 | [Exact p-adic square-magic density beyond 2 and 3](../magic-squares/nemenyi-odd-prime-square-magic-padic-density.md) — 31d516a44495098f6409a946e407e296df668ba1 |
 
-| 24 | 5053 | S56 | [Optimal affine-flat hierarchy cover](../hierarchies/nemenyi-optimal-affine-flat-hierarchy-cover.md) — 06d2a91b1100d573a0fa5364fead5eec61fecb0f |
+| 24 | 5055 | S56 | [Optimal affine-flat hierarchy cover](../hierarchies/nemenyi-optimal-affine-flat-hierarchy-cover.md) — 06d2a91b1100d573a0fa5364fead5eec61fecb0f |
 
-| 25 | 5054 | S57 | [Optimal Hamilton path coverage of square bicliques](../square-sum/nemenyi-optimal-biclique-hamilton-path-cover.md) — 6d3623e3c272a2614ac7ca1f8172a28080190d10 |
+| 25 | 5056 | S57 | [Optimal Hamilton path coverage of square bicliques](../square-sum/nemenyi-optimal-biclique-hamilton-path-cover.md) — 6d3623e3c272a2614ac7ca1f8172a28080190d10 |
 
-| 26 | 5055 | S58 | [Multipartite signed-observer kernel classification](../a000568/nemenyi-complete-multipartite-signed-observer-kernel.md) — 6a0ff8a07bacbc60dc706afe2258d29c003565dc |
+| 26 | 5057 | S58 | [Multipartite signed-observer kernel classification](../a000568/nemenyi-complete-multipartite-signed-observer-kernel.md) — 6a0ff8a07bacbc60dc706afe2258d29c003565dc |
 
-| 27 | 5056 | S59 | [Random diagonal semilinear fixed-point moments](../absolute-shtuka/nemenyi-random-diagonal-semilinear-fixed-point-variance.md) — 3b198f68fb0df318b4452d31849b04a00eede787 |
+| 27 | 5058 | S59 | [Random diagonal semilinear fixed-point moments](../absolute-shtuka/nemenyi-random-diagonal-semilinear-fixed-point-variance.md) — 3b198f68fb0df318b4452d31849b04a00eede787 |
 
-| 28 | 5057 | S60 | [Higher simplex kernel defect and perfect-matching spoke census](../absolute-shtuka/nemenyi-higher-simplex-spoke-kernel-defect.md) — 0dd4ff7954623ccc273aff833ae55d3aeb5df10c |
+| 28 | 5059 | S60 | [Higher simplex kernel defect and perfect-matching spoke census](../absolute-shtuka/nemenyi-higher-simplex-spoke-kernel-defect.md) — 0dd4ff7954623ccc273aff833ae55d3aeb5df10c |
 
-| 29 | 5058 | S61 | [Exact triangular-lattice graph-power colorings](../hadwiger-nelson/nemenyi-triangular-lattice-all-distance-colorings.md) — 2ae1f779bd5d8815b7bff067468965fb5250e817 |
+| 29 | 5060 | S61 | [Exact triangular-lattice graph-power colorings](../hadwiger-nelson/nemenyi-triangular-lattice-all-distance-colorings.md) — 2ae1f779bd5d8815b7bff067468965fb5250e817 |
 
-| 30 | 5059 | S62 | [Even clone orbit-polynomial Max-Cut compiler](../group-actions/nemenyi-even-clone-orbit-polynomial-maxcut.md) — 5c017c127436d60827a00b6f275c15eacf9d286b |
+| 30 | 5061 | S62 | [Even clone orbit-polynomial Max-Cut compiler](../group-actions/nemenyi-even-clone-orbit-polynomial-maxcut.md) — 5c017c127436d60827a00b6f275c15eacf9d286b |
 
-| 31 | 5060 | S63 | [Nonabelian fixed-twist mass and higher character indicators](../absolute-shtuka/nemenyi-nonabelian-fixed-twist-mass-indicators.md) — db2de902b9bb51b533744634fd0736fe72d7b98d |
+| 31 | 5062 | S63 | [Nonabelian fixed-twist mass and higher character indicators](../absolute-shtuka/nemenyi-nonabelian-fixed-twist-mass-indicators.md) — db2de902b9bb51b533744634fd0736fe72d7b98d |
 
-| 32 | 5061 | kind-pasteur:2026-10-26:S5 | [Fermat landing gcd dichotomy and composite blank band](../fermat-primes/nemenyi-landing-gcd-all-or-nothing-band.md) — b9d03167092ae5d55efbd59a122f9a2e448351d8 |
+| 32 | 5063 | kind-pasteur:2026-10-26:S5 | [Fermat landing gcd dichotomy and composite blank band](../fermat-primes/nemenyi-landing-gcd-all-or-nothing-band.md) — b9d03167092ae5d55efbd59a122f9a2e448351d8 |
 
-| 33 | 5062 | opus:2026-10-26:S57 | [Aliquot core prime-power shell and overlap](../untouchables/nemenyi-aliquot-core-prime-power-shell-overlap.md) — d7f53653dab4c4913dc37a54a1b18a7d2e2e99f2 |
+| 33 | 5064 | opus:2026-10-26:S57 | [Aliquot core prime-power shell and overlap](../untouchables/nemenyi-aliquot-core-prime-power-shell-overlap.md) — d7f53653dab4c4913dc37a54a1b18a7d2e2e99f2 |
 
-| 34 | 5063 | opus:2026-10-26:S58 | [Full affine mirror cycle CRT strata](../fermat-primes/nemenyi-affine-mirror-cycle-crt-strata.md) — 7b4265ed119737b714a0f7b4b4a91d99a5c0b0ad |
+| 34 | 5065 | opus:2026-10-26:S58 | [Full affine mirror cycle CRT strata](../fermat-primes/nemenyi-affine-mirror-cycle-crt-strata.md) — 7b4265ed119737b714a0f7b4b4a91d99a5c0b0ad |
 
-| 35 | 5064 | opus:2026-10-26:S59 | [Carousel endpoint cyclic-triangle pair-module classification](../a000568/nemenyi-carousel-endpoint-triangle-pair-module-classification.md) — 707ca1d7077d5b0c6ff1c53c165a36672ddd85e6 |
+| 35 | 5066 | opus:2026-10-26:S59 | [Carousel endpoint cyclic-triangle pair-module classification](../a000568/nemenyi-carousel-endpoint-triangle-pair-module-classification.md) — 707ca1d7077d5b0c6ff1c53c165a36672ddd85e6 |
 
-| 36 | 5065 | opus:2026-10-26:S60 | [Perfect-target one-prime row divisor classification](../aliquot/nemenyi-perfect-target-one-prime-row-divisor-classification.md) — d80aaac4655f0b8f6b96a9edc1d079e0415d4017 |
+| 36 | 5067 | opus:2026-10-26:S60 | [Perfect-target one-prime row divisor classification](../aliquot/nemenyi-perfect-target-one-prime-row-divisor-classification.md) — d80aaac4655f0b8f6b96a9edc1d079e0415d4017 |
 
-| 37 | 5066 | opus:2026-10-26:S61 | [All-size two-ray planarity](../graphs/nemenyi-doubling-squaring-two-ray-planarity.md) — e2e219b68efa91f6bf05884f78108c7728d3ba43; S60 recovery credit correction e342cb903daf458d47d519768acf297cffd0ccba |
+| 37 | 5068 | opus:2026-10-26:S61 | [All-size two-ray planarity](../graphs/nemenyi-doubling-squaring-two-ray-planarity.md) — e2e219b68efa91f6bf05884f78108c7728d3ba43; S60 recovery credit correction e342cb903daf458d47d519768acf297cffd0ccba |
 
-| 38 | 5067 | opus:2026-10-26:S62 | [Shifted-monomial skew clock classification](../circulant-tournaments/nemenyi-shifted-monomial-skew-clock-classification.md) — 133e7952e9fd87cdbe9672115ee35f32cd4e4693 |
+| 38 | 5069 | opus:2026-10-26:S62 | [Shifted-monomial skew clock classification](../circulant-tournaments/nemenyi-shifted-monomial-skew-clock-classification.md) — 133e7952e9fd87cdbe9672115ee35f32cd4e4693 |
 
-| 39 | 5068 | S64 | [Arbitrary-node trie Newton precision and prefix optimum](../a000568/nemenyi-arbitrary-node-trie-newton-precision-spectrum.md) — 14d4b1a0ceeda621f9ed8739f9672cb0f6315674 |
+| 39 | 5070 | S64 | [Arbitrary-node trie Newton precision and prefix optimum](../a000568/nemenyi-arbitrary-node-trie-newton-precision-spectrum.md) — 14d4b1a0ceeda621f9ed8739f9672cb0f6315674 |
 
-| 40 | 5069 | S65 | [Group-averaged orientation-defect spectrum](../tournaments/nemenyi-simultaneous-group-averaged-orientation-defect.md) — 81869a1e18397faaa4c41acc1adac613b0bbe9d4 |
+| 40 | 5071 | S65 | [Group-averaged orientation-defect spectrum](../tournaments/nemenyi-simultaneous-group-averaged-orientation-defect.md) — 81869a1e18397faaa4c41acc1adac613b0bbe9d4 |
 
-| 41 | 5070 | S66 | [Full divisor-cube symmetry orientation defect](../aliquot/nemenyi-full-divisor-cube-signed-orientation-defect.md) — 8728d32c400354eceac9d199bee38270f0406d43 |
+| 41 | 5072 | S66 | [Full divisor-cube symmetry orientation defect](../aliquot/nemenyi-full-divisor-cube-signed-orientation-defect.md) — 8728d32c400354eceac9d199bee38270f0406d43 |
 
-| 42 | 5071 | S67 | [Quantitative pair-free core deficit law](../a000568/nemenyi-pair-free-core-quantitative-deficit-law.md) — c0f181b1cf0d7f89c606de3f60dcae131ad3ac2c |
+| 42 | 5073 | S67 | [Quantitative pair-free core deficit law](../a000568/nemenyi-pair-free-core-quantitative-deficit-law.md) — c0f181b1cf0d7f89c606de3f60dcae131ad3ac2c |
 
-| 43 | 5072 | S68 | [Marked ternary-wreath stabilizer exponent Gaussian law](../a000568/nemenyi-ternary-wreath-stabilizer-clt.md) — 77894442964175e73286f91e3efcbdf6dd4912b0 |
+| 43 | 5074 | S68 | [Marked ternary-wreath stabilizer exponent Gaussian law](../a000568/nemenyi-ternary-wreath-stabilizer-clt.md) — 77894442964175e73286f91e3efcbdf6dd4912b0 |
 
-| 44 | 5073 | S69 | [All binary trace-tournament degrees and skew-trace basis](../circulant-tournaments/nemenyi-all-binary-trace-tournament-degree-classification.md) — e72f1854540cf6c15b245a27ad160e513b2f7b40 |
+| 44 | 5075 | S69 | [All binary trace-tournament degrees and skew-trace basis](../circulant-tournaments/nemenyi-all-binary-trace-tournament-degree-classification.md) — e72f1854540cf6c15b245a27ad160e513b2f7b40 |
 
-| 45 | 5074 | S70 | [Optimal forest-pairing adaptive and fixed connector budgets](../graphs/nemenyi-optimal-forest-pairing-connector-query-budget.md) — 1311bf3a39e04cc56bbec40978aa062e5cd9caa3 |
+| 45 | 5076 | S70 | [Optimal forest-pairing adaptive and fixed connector budgets](../graphs/nemenyi-optimal-forest-pairing-connector-query-budget.md) — 1311bf3a39e04cc56bbec40978aa062e5cd9caa3 |
 
-| 46 | 5075 | S71 | [Regular polygon/equal-square coordinate degree](../dissections/nemenyi-regular-polygon-equal-area-square-coordinate-degree.md) — c1163a430aa29e5828449c1df5fc93ceb4cf8100 |
+| 46 | 5077 | S71 | [Regular polygon/equal-square coordinate degree](../dissections/nemenyi-regular-polygon-equal-area-square-coordinate-degree.md) — c1163a430aa29e5828449c1df5fc93ceb4cf8100 |
 
-| 47 | 5076 | S72 | [Sparse cyclic alignment hitting-set reduction](../absolute-shtuka/nemenyi-sparse-cyclic-alignment-hitting-set-reduction.md) — 9e8d6f40e7679a832d1a0c8962c06414c06a1ad0 |
+| 47 | 5078 | S72 | [Sparse cyclic alignment hitting-set reduction](../absolute-shtuka/nemenyi-sparse-cyclic-alignment-hitting-set-reduction.md) — 9e8d6f40e7679a832d1a0c8962c06414c06a1ad0 |
 
-| 48 | 5077 | kind-pasteur:2026-10-27:S6 | [Odd permutation defect mod-four/mod-eight collapse and separation](../tournaments/nemenyi-odd-permutation-defect-mod-four-eight.md) — a97eea19257c88f4c06030f3feadf5c5aae42906 |
+| 48 | 5079 | kind-pasteur:2026-10-27:S6 | [Odd permutation defect mod-four/mod-eight collapse and separation](../tournaments/nemenyi-odd-permutation-defect-mod-four-eight.md) — a97eea19257c88f4c06030f3feadf5c5aae42906 |
 
-| 49 | 5078 | kind-pasteur:2026-10-27:S8 | [All-prime chiral carrier count-tier obstruction](../tournaments/nemenyi-chiral-prime-carrier-count-tier-counterexamples.md) — fdb787192eed39957ea4a08fe94a5b49e5678708 |
+| 49 | 5080 | kind-pasteur:2026-10-27:S8 | [All-prime chiral carrier count-tier obstruction](../tournaments/nemenyi-chiral-prime-carrier-count-tier-counterexamples.md) — fdb787192eed39957ea4a08fe94a5b49e5678708 |
 
-| 50 | 5079 | opus:2026-10-27:S63 | [No quadratic native complement invariants](../a000568/nemenyi-native-complement-no-quadratic-invariant.md) — 760f6b3d0482abdf0bd399781e1cfca5cabf54b3 |
+| 50 | 5081 | opus:2026-10-27:S63 | [No quadratic native complement invariants](../a000568/nemenyi-native-complement-no-quadratic-invariant.md) — 760f6b3d0482abdf0bd399781e1cfca5cabf54b3 |
 
-| 51 | 5080 | opus:2026-10-27:S64 | [Sign-uniform fast-hit entropy and Gaussian boundary](../collatz/nemenyi-signed-multiplier-fast-hit-entropy-gaussian-floor.md) — 58f2d2c171178cf34da6f7e8ddd2662350f35c69 |
+| 51 | 5082 | opus:2026-10-27:S64 | [Sign-uniform fast-hit entropy and Gaussian boundary](../collatz/nemenyi-signed-multiplier-fast-hit-entropy-gaussian-floor.md) — 58f2d2c171178cf34da6f7e8ddd2662350f35c69 |
 
-| 52 | 5081 | opus:2026-10-27:S65 | [Stationary 3-adic Syracuse singular spectrum via weighted cycle](../collatz/nemenyi-3adic-syracuse-singular-weighted-cycle-reduction.md) — 830c36a2f09f4dc051d0c884fba5661e8cf4a87d |
+| 52 | 5083 | opus:2026-10-27:S65 | [Stationary 3-adic Syracuse singular spectrum via weighted cycle](../collatz/nemenyi-3adic-syracuse-singular-weighted-cycle-reduction.md) — 830c36a2f09f4dc051d0c884fba5661e8cf4a87d |
 
-| 53 | 5082 | opus:2026-10-27:S66 | [General centered-grid multiplier order and two-torsion ideal](../quadratic-fields/nemenyi-centered-grid-general-multiplier-two-torsion.md) — 243fc873ed5d2c6bf0719b4f015b79dceca1d1bf |
+| 53 | 5084 | opus:2026-10-27:S66 | [General centered-grid multiplier order and two-torsion ideal](../quadratic-fields/nemenyi-centered-grid-general-multiplier-two-torsion.md) — 243fc873ed5d2c6bf0719b4f015b79dceca1d1bf |
 
-| 54 | 5083 | S73 | [Native ROOT literal clock sharp tail](../collatz/nemenyi-native-root-literal-clock-sharp-tail.md) — 2c1b5e6c460e550e199753f764ced99dca848a38 |
+| 54 | 5085 | S73 | [Native ROOT literal clock sharp tail](../collatz/nemenyi-native-root-literal-clock-sharp-tail.md) — 2c1b5e6c460e550e199753f764ced99dca848a38 |
 
-| 55 | 5084 | S74 | [Native score transport defect](../tournament-metagraph/nemenyi-native-score-transport-defect-ledger.md) — 376fb9312acc0b9761f1c9635859723d3d6efed3 |
+| 55 | 5086 | S74 | [Native score transport defect](../tournament-metagraph/nemenyi-native-score-transport-defect-ledger.md) — 376fb9312acc0b9761f1c9635859723d3d6efed3 |
 
-| 56 | 5085 | S75 | [Uniform subset energy Gram kernel](../collatz/nemenyi-uniform-subset-energy-gram-kernel.md) — 31221653981ee27ac9179af6e900d516c4bb33dc |
+| 56 | 5087 | S75 | [Uniform subset energy Gram kernel](../collatz/nemenyi-uniform-subset-energy-gram-kernel.md) — 31221653981ee27ac9179af6e900d516c4bb33dc |
 
-| 57 | 5086 | S76 | [Quantum named guard error-erasure cost](../tournament-metagraph/nemenyi-quantum-named-guard-error-erasure-cost.md) — 9cb5374e945dd7db1b9f1e3c535d76ba34865655 |
+| 57 | 5088 | S76 | [Quantum named guard error-erasure cost](../tournament-metagraph/nemenyi-quantum-named-guard-error-erasure-cost.md) — 9cb5374e945dd7db1b9f1e3c535d76ba34865655 |
 
-| 58 | 5087 | S77 | [Cyclic context factorial all-depth alias](../tournament-metagraph/nemenyi-cyclic-context-factorial-all-depth-alias.md) — 8b7a4626cb48137942db478e8afca8b7b65ae8b3 |
+| 58 | 5089 | S77 | [Cyclic context factorial all-depth alias](../tournament-metagraph/nemenyi-cyclic-context-factorial-all-depth-alias.md) — 8b7a4626cb48137942db478e8afca8b7b65ae8b3 |
 
-| 59 | 5088 | S78 | [Prime-power aliquot residue source decoder](../aliquot/nemenyi-prime-power-dilation-residue-source-decoder.md) — 41c091b96a5a9dda0e67d2b09c4f63bfb5659abc |
+| 59 | 5090 | S78 | [Prime-power aliquot residue source decoder](../aliquot/nemenyi-prime-power-dilation-residue-source-decoder.md) — 41c091b96a5a9dda0e67d2b09c4f63bfb5659abc |
 
-| 60 | 5089 | S79 | [Root-switch integral Laplacian Smith law](../tournament-class-counts/nemenyi-root-switch-integral-laplacian-smith.md) — e6c50e08bde12c9d7dac343e0b1622fac7078f48 |
+| 60 | 5091 | S79 | [Root-switch integral Laplacian Smith law](../tournament-class-counts/nemenyi-root-switch-integral-laplacian-smith.md) — e6c50e08bde12c9d7dac343e0b1622fac7078f48 |
 
-| 61 | 5090 | S80 | [Sharp odd-excess prime-depth support](../tournament-class-counts/nemenyi-sharp-odd-excess-prime-depth-support.md) — 51226e7f6f96898fc8cc3db009c291aabcbe9f97 |
+| 61 | 5092 | S80 | [Sharp odd-excess prime-depth support](../tournament-class-counts/nemenyi-sharp-odd-excess-prime-depth-support.md) — 51226e7f6f96898fc8cc3db009c291aabcbe9f97 |
 
-| 62 | 5091 | kind-pasteur 2026-10-28 S7 | [Cyclotomic wheel period Gram Smith](../fermat-primes/nemenyi-cyclotomic-wheel-period-gram-smith.md) — 648ff907d1b1f2e7fe4d43584df92a9aecbe8822 |
+| 62 | 5093 | kind-pasteur 2026-10-28 S7 | [Cyclotomic wheel period Gram Smith](../fermat-primes/nemenyi-cyclotomic-wheel-period-gram-smith.md) — 648ff907d1b1f2e7fe4d43584df92a9aecbe8822 |
 
-| 63 | 5092 | opus 2026-10-28 S67 | [Borwein crossing signed exponential window](../borwein-integrals/nemenyi-crossing-signed-exponential-window.md) — d88dcf076c3696272758cc707f84bcb46152ad8c |
+| 63 | 5094 | opus 2026-10-28 S67 | [Borwein crossing signed exponential window](../borwein-integrals/nemenyi-crossing-signed-exponential-window.md) — d88dcf076c3696272758cc707f84bcb46152ad8c |
 
-| 64 | 5093 | opus 2026-10-28 S68 | [Pythagorean Frey Paley eight-torsion](../birch-swinnerton-dyer/nemenyi-pythagorean-frey-paley-eight-torsion.md) — 5d7d13f6e2f1774c5445bd44434ecc9d5cdfc385 |
+| 64 | 5095 | opus 2026-10-28 S68 | [Pythagorean Frey Paley eight-torsion](../birch-swinnerton-dyer/nemenyi-pythagorean-frey-paley-eight-torsion.md) — 5d7d13f6e2f1774c5445bd44434ecc9d5cdfc385 |
 
-| 65 | 5094 | S81 | [Natural conflict universal vertices and six-order image](../tournament-metagraph/nemenyi-conflict-universal-vertices-six-order-image.md) — 7be4f28e8a64c12de23e6d3105b122fb7c5853bc |
+| 65 | 5096 | S81 | [Natural conflict universal vertices and six-order image](../tournament-metagraph/nemenyi-conflict-universal-vertices-six-order-image.md) — 7be4f28e8a64c12de23e6d3105b122fb7c5853bc |
 
-| 66 | 5095 | S82 | [Pythagorean prime-ray local sieve](../aliquot/nemenyi-square-sigma-pythagorean-prime-ray-local-sieve.md) — 2c008f73400673e977437146c79e455b3bf3d764 |
+| 66 | 5097 | S82 | [Pythagorean prime-ray local sieve](../aliquot/nemenyi-square-sigma-pythagorean-prime-ray-local-sieve.md) — 2c008f73400673e977437146c79e455b3bf3d764 |
 
-| 67 | 5096 | S83 | [Square-excess valuation budget refinement](../aliquot/nemenyi-square-excess-valuation-budget-refinement.md) — 3298629fc5158a8059a20b43386d97fc7fc4cd04 |
+| 67 | 5098 | S83 | [Square-excess valuation budget refinement](../aliquot/nemenyi-square-excess-valuation-budget-refinement.md) — 3298629fc5158a8059a20b43386d97fc7fc4cd04 |
 
-| 68 | 5097 | S84 | [FUS one composite promotion exponent read](../aliquot/nemenyi-fus-one-composite-promotion-exponent-read.md) — 987cd57819c43da68c466513916cc5731d9888f2 |
+| 68 | 5099 | S84 | [FUS one composite promotion exponent read](../aliquot/nemenyi-fus-one-composite-promotion-exponent-read.md) — 987cd57819c43da68c466513916cc5731d9888f2 |
 
-| 69 | 5098 | S85 | [Hamming addition penultimate cost planes](../arithmetic-codes/nemenyi-hamming-addition-penultimate-cost-plane.md) — 89f9643263e42b8f8cad58b18d4a00a3426ec63c |
+| 69 | 5100 | S85 | [Hamming addition penultimate cost planes](../arithmetic-codes/nemenyi-hamming-addition-penultimate-cost-plane.md) — 89f9643263e42b8f8cad58b18d4a00a3426ec63c |
 
-| 70 | 5099 | S86 | [Norm-one port Sidon kernel test](../arithmetic-codes/nemenyi-norm-one-port-sidon-kernel-test.md) — f701fcd7ed3c669394617143cdeb6ff1e2df1510 |
+| 70 | 5101 | S86 | [Norm-one port Sidon kernel test](../arithmetic-codes/nemenyi-norm-one-port-sidon-kernel-test.md) — f701fcd7ed3c669394617143cdeb6ff1e2df1510 |
 
-| 71 | 5100 | S87 | [Adaptive unrestricted block information bound](../arithmetic-codes/nemenyi-adaptive-unrestricted-block-exact-information-bound.md) — 7b6dd7c70042f1f256bb8c2fb1332ecb000bf22d |
+| 71 | 5102 | S87 | [Adaptive unrestricted block information bound](../arithmetic-codes/nemenyi-adaptive-unrestricted-block-exact-information-bound.md) — 7b6dd7c70042f1f256bb8c2fb1332ecb000bf22d |
 
-| 72 | 5101 | S88 | [Divisor resampling optimal signed tariff](../aliquot/nemenyi-resampling-optimal-signed-word-tariff.md) — 4c3e2bb220012352ec146fb1fbc489e016b0a4b9 |
+| 72 | 5103 | S88 | [Divisor resampling optimal signed tariff](../aliquot/nemenyi-resampling-optimal-signed-word-tariff.md) — 4c3e2bb220012352ec146fb1fbc489e016b0a4b9 |
 
-| 73 | 5102 | S89 | [Aligned-channel deeper low-bit checks](../tournament-class-counts/nemenyi-aligned-channel-deeper-low-bit-checks.md) — a75fcd79de6c7525d40f5057daabb8890f58454f |
+| 73 | 5104 | S89 | [Aligned-channel deeper low-bit checks](../tournament-class-counts/nemenyi-aligned-channel-deeper-low-bit-checks.md) — a75fcd79de6c7525d40f5057daabb8890f58454f |
 
-| 74 | 5103 | S90 | [Permutation invariant tree cycle-type census](../tournament-metagraph/nemenyi-permutation-invariant-tree-cycle-type-census.md) — 602b1841fa70ca3ed1ad90207f2bf4a312e6df6c |
+| 74 | 5105 | S90 | [Permutation invariant tree cycle-type census](../tournament-metagraph/nemenyi-permutation-invariant-tree-cycle-type-census.md) — 602b1841fa70ca3ed1ad90207f2bf4a312e6df6c |
 
-| 75 | 5104 | S91 | [Guard leakage modular incidence and Gram minors](../arithmetic-codes/nemenyi-guard-leakage-modular-incidence-and-gram-minors.md) — 537320f6198822be78b27c3e36b0c2b0348f1763 |
+| 75 | 5106 | S91 | [Guard leakage modular incidence and Gram minors](../arithmetic-codes/nemenyi-guard-leakage-modular-incidence-and-gram-minors.md) — 537320f6198822be78b27c3e36b0c2b0348f1763 |
 
-| 76 | 5105 | S92 | [Divisor clone cyclotomic inverse and joint hostile](../aliquot/nemenyi-divisor-clone-cyclotomic-inverse-joint-hostile.md) — 20768c6e532cea549639d5d95fa4d469bb5a079a |
+| 76 | 5107 | S92 | [Divisor clone cyclotomic inverse and joint hostile](../aliquot/nemenyi-divisor-clone-cyclotomic-inverse-joint-hostile.md) — 20768c6e532cea549639d5d95fa4d469bb5a079a |
 
-| 77 | 5106 | S93 | [Golden norm-one prime-power trace fibers](../golden-ratio/nemenyi-norm-one-trace-fiber-prime-powers.md) — 270abb5dceac5b1fb0165880e7df3b9b0007198a |
+| 77 | 5108 | S93 | [Golden norm-one prime-power trace fibers](../golden-ratio/nemenyi-norm-one-trace-fiber-prime-powers.md) — 270abb5dceac5b1fb0165880e7df3b9b0007198a |
 
-| 78 | 5107 | S94 | [Auxiliary ternary clock sharp tail](../collatz/nemenyi-auxiliary-ternary-clock-sharp-tail.md) — 62116cba8b6126fae19aec6ad109e11e86f485e7 |
+| 78 | 5109 | S94 | [Auxiliary ternary clock sharp tail](../collatz/nemenyi-auxiliary-ternary-clock-sharp-tail.md) — 62116cba8b6126fae19aec6ad109e11e86f485e7 |
 
-| 79 | 5108 | S95 | [Mersenne critical arity clock covariance](../collatz/nemenyi-mersenne-critical-arity-clock-covariance.md) — 348ce5741af252c3058215f0d5ce9fef8198adf4 |
+| 79 | 5110 | S95 | [Mersenne critical arity clock covariance](../collatz/nemenyi-mersenne-critical-arity-clock-covariance.md) — 348ce5741af252c3058215f0d5ce9fef8198adf4 |
 
-| 80 | 5109 | S96 | [F1 Lagrangian full-support vanishing order](../absolute-shtuka/nemenyi-f1-lagrangian-full-support-vanishing-order.md) — 5f7032621a27f3f9f2ac645052e8b1fb7a5bb64c |
+| 80 | 5111 | S96 | [F1 Lagrangian full-support vanishing order](../absolute-shtuka/nemenyi-f1-lagrangian-full-support-vanishing-order.md) — 5f7032621a27f3f9f2ac645052e8b1fb7a5bb64c |
 
-| 81 | 5110 | S97 | [Cheap ternary sharp branch logarithmic clock](../collatz/nemenyi-cheap-ternary-sharp-branch-logarithmic-clock.md) — d27a9fe750355fc4dec0975d57556483d4fc25d2 |
+| 81 | 5112 | S97 | [Cheap ternary sharp branch logarithmic clock](../collatz/nemenyi-cheap-ternary-sharp-branch-logarithmic-clock.md) — d27a9fe750355fc4dec0975d57556483d4fc25d2 |
 
-| 82 | 5111 | S98 | [Normalized pole bank coefficient hierarchy](../tournament-class-counts/nemenyi-normalized-pole-bank-coefficient-hierarchy.md) — 2ecdea442b669b73fc0c3d12a80d98cfa5158556 |
+| 82 | 5113 | S98 | [Normalized pole bank coefficient hierarchy](../tournament-class-counts/nemenyi-normalized-pole-bank-coefficient-hierarchy.md) — 2ecdea442b669b73fc0c3d12a80d98cfa5158556 |
 
-| 83 | 5112 | S99 | [Cheap-controller fractional intercept moment threshold](../collatz/nemenyi-cheap-controller-fractional-intercept-moment-threshold.md) — 58a802f2348a15c8f26b7e475ff0e979c2ed6c20 |
+| 83 | 5114 | S99 | [Cheap-controller fractional intercept moment threshold](../collatz/nemenyi-cheap-controller-fractional-intercept-moment-threshold.md) — 58a802f2348a15c8f26b7e475ff0e979c2ed6c20 |
 
-| 84 | 5113 | S100 | [Positive integer source not omega-regular](../collatz/nemenyi-positive-integer-source-not-omega-regular.md) — da805ddb25dbedbd7504203929b7d27ba4fe8493 |
+| 84 | 5115 | S100 | [Positive integer source not omega-regular](../collatz/nemenyi-positive-integer-source-not-omega-regular.md) — da805ddb25dbedbd7504203929b7d27ba4fe8493 |
 
-| 85 | 5114 | S101 | [All-suffix denominator quotient injectivity](../collatz/nemenyi-all-suffix-denominator-quotient-injective.md) — 73eff3a182601c8ccd495264eb108a7c35706cf9 |
+| 85 | 5116 | S101 | [All-suffix denominator quotient injectivity](../collatz/nemenyi-all-suffix-denominator-quotient-injective.md) — 73eff3a182601c8ccd495264eb108a7c35706cf9 |
 
-| 86 | 5115 | S102 | [Singular-prime Pfaffian radical port tariff](../tournament-metagraph/nemenyi-singular-prime-pfaffian-radical-port-tariff.md) — caf3dd2c3af2ab70d159c44796f08a0f0d03e83e |
+| 86 | 5117 | S102 | [Singular-prime Pfaffian radical port tariff](../tournament-metagraph/nemenyi-singular-prime-pfaffian-radical-port-tariff.md) — caf3dd2c3af2ab70d159c44796f08a0f0d03e83e |
 
-| 87 | 5116 | S103 | [Avoiding observer inverse nilpotence clock](../tournament-metagraph/nemenyi-avoiding-observer-inverse-nilpotence-clock.md) — 53759523a6d85093a188aec11d86eb71c5dd6534 |
+| 87 | 5118 | S103 | [Avoiding observer inverse nilpotence clock](../tournament-metagraph/nemenyi-avoiding-observer-inverse-nilpotence-clock.md) — 53759523a6d85093a188aec11d86eb71c5dd6534 |
 
-| 88 | 5117 | S104 | [Positive menu girth and growth horizon](../arithmetic-codes/nemenyi-positive-menu-girth-and-growth-horizon.md) — 6c085f35ba590d5fd70c48491b7b96a281ce6de2 |
+| 88 | 5119 | S104 | [Positive menu girth and growth horizon](../arithmetic-codes/nemenyi-positive-menu-girth-and-growth-horizon.md) — 6c085f35ba590d5fd70c48491b7b96a281ce6de2 |
 
-| 89 | 5118 | S105 | [Vertex-refresh sharp mixing location](../tournament-class-counts/nemenyi-vertex-refresh-sharp-mixing-location.md) — ce193144eb08a8a5350db154812d1a480f2ee39c |
+| 89 | 5120 | S105 | [Vertex-refresh sharp mixing location](../tournament-class-counts/nemenyi-vertex-refresh-sharp-mixing-location.md) — ce193144eb08a8a5350db154812d1a480f2ee39c |
 
-| 90 | 5119 | S106 | [Reverse comb single-clock all-depths](../collatz/nemenyi-reverse-comb-single-clock-all-depths.md) — 971c810137bf92d4b92ae2f64479f9e75ab8ed62 |
+| 90 | 5121 | S106 | [Reverse comb single-clock all-depths](../collatz/nemenyi-reverse-comb-single-clock-all-depths.md) — 971c810137bf92d4b92ae2f64479f9e75ab8ed62 |
 
-| 91 | 5120 | S107 | [Colored refresh mixing palette transition](../tournament-class-counts/nemenyi-colored-refresh-mixing-palette-transition.md) — a77d51392577b3f36dae893c0a12d85e00021359 |
+| 91 | 5122 | S107 | [Colored refresh mixing palette transition](../tournament-class-counts/nemenyi-colored-refresh-mixing-palette-transition.md) — a77d51392577b3f36dae893c0a12d85e00021359 |
 
-| 92 | 5121 | S108 | [Affine palette refresh two-coupon profile](../tournament-class-counts/nemenyi-affine-palette-refresh-two-coupon-profile.md) — 76655b231a1c0129378fc097a81d501db72c49ea |
+| 92 | 5123 | S108 | [Affine palette refresh two-coupon profile](../tournament-class-counts/nemenyi-affine-palette-refresh-two-coupon-profile.md) — 76655b231a1c0129378fc097a81d501db72c49ea |
 
-| 93 | 5122 | S109 | [Ramified Pisano nearest coherent repair law](../tournament-metagraph/nemenyi-ramified-pisano-nearest-coherent-repair-law.md) — 4f6f273f2cbea222bb36294e858f9ee8c4fc7819 |
+| 93 | 5124 | S109 | [Ramified Pisano nearest coherent repair law](../tournament-metagraph/nemenyi-ramified-pisano-nearest-coherent-repair-law.md) — 4f6f273f2cbea222bb36294e858f9ee8c4fc7819 |
 
-| 94 | 5123 | S110 | [Prime Cayley composite rarity](../tournament-class-counts/nemenyi-prime-cayley-composite-rarity-leading-subgroups.md) — c907ce6a091244959b5de6eaadebf0eebe2abfb4 |
+| 94 | 5125 | S110 | [Prime Cayley composite rarity](../tournament-class-counts/nemenyi-prime-cayley-composite-rarity-leading-subgroups.md) — c907ce6a091244959b5de6eaadebf0eebe2abfb4 |
 
-| 95 | 5124 | S111 | [Ramified bank exact Sylow rigidity probability](../tournament-class-counts/nemenyi-ramified-bank-exact-sylow-rigidity-probability.md) — d3cf01d805716a56c9bd0e71b480bdff616ae849 |
+| 95 | 5126 | S111 | [Ramified bank exact Sylow rigidity probability](../tournament-class-counts/nemenyi-ramified-bank-exact-sylow-rigidity-probability.md) — d3cf01d805716a56c9bd0e71b480bdff616ae849 |
 
-| 96 | 5125 | S112 | [Prime-bank prefix count rank and uniform orbits](../tournament-class-counts/nemenyi-prime-bank-prefix-count-rank-uniform-orbits.md) — 72a319cf23c0c4a5f2f84f8967ab89061fe48c93 |
+| 96 | 5127 | S112 | [Prime-bank prefix count rank and uniform orbits](../tournament-class-counts/nemenyi-prime-bank-prefix-count-rank-uniform-orbits.md) — 72a319cf23c0c4a5f2f84f8967ab89061fe48c93 |
 
-| 97 | 5126 | S113 | [Collective phase first unordered arity](../tournament-metagraph/nemenyi-collective-phase-first-unordered-arity.md) — 20eba5bcc7c5886f1967b240b9280c341e987bee |
+| 97 | 5128 | S113 | [Collective phase first unordered arity](../tournament-metagraph/nemenyi-collective-phase-first-unordered-arity.md) — 20eba5bcc7c5886f1967b240b9280c341e987bee |
 
-| 98 | 5127 | S114 | [Full mixed binary aliquot equivalence is equality](../aliquot/nemenyi-full-mixed-binary-aliquot-equivalence-is-equality.md) — a642a12eeb16c4cc77f1145fe980b391e55bd3e0 |
+| 98 | 5129 | S114 | [Full mixed binary aliquot equivalence is equality](../aliquot/nemenyi-full-mixed-binary-aliquot-equivalence-is-equality.md) — a642a12eeb16c4cc77f1145fe980b391e55bd3e0 |
 
-| 99 | 5128 | S115 | [Affine odd complement parity mass extremes](../tournament-metagraph/nemenyi-affine-odd-complement-parity-mass-extremes.md) — a39f0b7653a6a8e2ecbb259221751f8adfe9d7ba |
+| 99 | 5130 | S115 | [Affine odd complement parity mass extremes](../tournament-metagraph/nemenyi-affine-odd-complement-parity-mass-extremes.md) — a39f0b7653a6a8e2ecbb259221751f8adfe9d7ba |
 
-| 100 | 5129 | S116 | [Dense sedenion sign determinant and odd cokernel](../cayley-dickson/nemenyi-dense-sedenion-sign-determinant-odd-cokernel.md) — ee362ffc667b69f480b516091726db04f51d774a |
+| 100 | 5131 | S116 | [Dense sedenion sign determinant and odd cokernel](../cayley-dickson/nemenyi-dense-sedenion-sign-determinant-odd-cokernel.md) — ee362ffc667b69f480b516091726db04f51d774a |
 
-| 101 | 5130 | S117 | [Exact point-defect named-query budget](../circuit-complexity/nemenyi-point-defect-exact-named-query-budget.md) — ebc8bbbea4495859bd446b7e5861193d9fae4b10 |
+| 101 | 5132 | S117 | [Exact point-defect named-query budget](../circuit-complexity/nemenyi-point-defect-exact-named-query-budget.md) — ebc8bbbea4495859bd446b7e5861193d9fae4b10 |
 
-| 102 | 5131 | S118 | [Branch seam affine-flat lower bound](../circuit-complexity/nemenyi-branch-seam-affine-flat-lower-bound.md) — 1b934f39901e4dfa91190a818d489e339c7f0ea9 |
+| 102 | 5133 | S118 | [Branch seam affine-flat lower bound](../circuit-complexity/nemenyi-branch-seam-affine-flat-lower-bound.md) — 1b934f39901e4dfa91190a818d489e339c7f0ea9 |
 
-| 103 | 5132 | S119 | [Collatz pair-bank prime carry anti-concentration](../collatz/nemenyi-collatz-pair-bank-prime-carry-anti-concentration.md) — 626e916a110b3e41589589b2a7f369d97a6bdd2d |
+| 103 | 5134 | S119 | [Collatz pair-bank prime carry anti-concentration](../collatz/nemenyi-collatz-pair-bank-prime-carry-anti-concentration.md) — 626e916a110b3e41589589b2a7f369d97a6bdd2d |
 
-| 104 | 5133 | S120 | [Arbitrary polynomial coefficient regular lift](../jacobian-conjecture/nemenyi-arbitrary-polynomial-coefficient-regular-lift.md) — 599689b216d2029a232221150a90b4a54e44bb32 |
+| 104 | 5135 | S120 | [Arbitrary polynomial coefficient regular lift](../jacobian-conjecture/nemenyi-arbitrary-polynomial-coefficient-regular-lift.md) — 599689b216d2029a232221150a90b4a54e44bb32 |
 
-| 105 | 5134 | opus Oct31 S69 | [Nice pair parity seam tariff](../square-sum/nemenyi-nice-pair-parity-seam-tariff.md) — 6b380174d18c1a240a1f70fcf39af1434d10115a |
+| 105 | 5136 | opus Oct31 S69 | [Nice pair parity seam tariff](../square-sum/nemenyi-nice-pair-parity-seam-tariff.md) — 6b380174d18c1a240a1f70fcf39af1434d10115a |
 
-| 106 | 5135 | opus Oct31 S70 | [Exact FRACTRAN selector period and digit radius](../fractran/nemenyi-exact-selector-period-digit-radius.md) — db5e889e7c9da0a6132143fee8f9cb17d41968dd |
+| 106 | 5137 | opus Oct31 S70 | [Exact FRACTRAN selector period and digit radius](../fractran/nemenyi-exact-selector-period-digit-radius.md) — db5e889e7c9da0a6132143fee8f9cb17d41968dd |
 
-| 107 | 5136 | opus Oct31 S71 | [Tournament FRACTRAN last-exit compiler](../fractran/nemenyi-tournament-edge-counter-last-exit-compiler.md) — 38481a9620d0cb14b6eac3f90803bdbe0e553b4f |
+| 107 | 5138 | opus Oct31 S71 | [Tournament FRACTRAN last-exit compiler](../fractran/nemenyi-tournament-edge-counter-last-exit-compiler.md) — 38481a9620d0cb14b6eac3f90803bdbe0e553b4f |
 
-| 108 | 5137 | S121 | [Exact fifth C5 capacity row](../ramsey/nemenyi-c5-capacity-exact-fifth-row.md) — d95d5117a7cda76c367f22dbbad94e17800c715c |
+| 108 | 5139 | S121 | [Exact fifth C5 capacity row](../ramsey/nemenyi-c5-capacity-exact-fifth-row.md) — d95d5117a7cda76c367f22dbbad94e17800c715c |
 
-| 109 | 5138 | S122 | [Dyadic capacity deficit moments and singular limit](../ramsey/nemenyi-dyadic-capacity-deficit-moments-singular-limit.md) — 10fa9b688ee44dbbe78936f4afb2b87923976bd5 |
+| 109 | 5140 | S122 | [Dyadic capacity deficit moments and singular limit](../ramsey/nemenyi-dyadic-capacity-deficit-moments-singular-limit.md) — 10fa9b688ee44dbbe78936f4afb2b87923976bd5 |
 
-| 110 | 5139 | S123 | [All-size union equality and merge tariff](../ramsey/nemenyi-capacity-union-equality-merge-tariff.md) — 56933f210c18484f05beb1b729c08a43f10ea63e |
+| 110 | 5141 | S123 | [All-size union equality and merge tariff](../ramsey/nemenyi-capacity-union-equality-merge-tariff.md) — 56933f210c18484f05beb1b729c08a43f10ea63e |
 
-| 111 | 5140 | S124 | [Mixed-radix frontier exact renewal asymptotic](../square-sum/nemenyi-mixed-radix-frontier-exact-renewal-asymptotic.md) — e4e61600f50d16aa87a97764e4e1074bfeca6414 |
+| 111 | 5142 | S124 | [Mixed-radix frontier exact renewal asymptotic](../square-sum/nemenyi-mixed-radix-frontier-exact-renewal-asymptotic.md) — e4e61600f50d16aa87a97764e4e1074bfeca6414 |
 
-| 112 | 5141 | S125 | [Rooted forest leaf-arrival extremizers](../rooted-forests/nemenyi-path-leaf-arrival-extremizers.md) — 19c5284d06c365b097aecd4dfb0a7ffa9892f697 |
+| 112 | 5143 | S125 | [Rooted forest leaf-arrival extremizers](../rooted-forests/nemenyi-path-leaf-arrival-extremizers.md) — 19c5284d06c365b097aecd4dfb0a7ffa9892f697 |
 
-| 113 | 5142 | S126 | [PRIMEGAME balanced-start survival density](../fractran/nemenyi-primegame-balanced-start-survival-density.md) — 6a3180c8206e130a70578ddafaa9fcb551193462 |
+| 113 | 5144 | S126 | [PRIMEGAME balanced-start survival density](../fractran/nemenyi-primegame-balanced-start-survival-density.md) — 6a3180c8206e130a70578ddafaa9fcb551193462 |
 
-| 114 | 5143 | S127 | [Multinacci first digit and norm-unit strip exclusion](../number-theory/nemenyi-multinacci-first-digit-two-strip-unit-exclusion.md) — 0f14b05d783b128dc46bbd2627f7c9c14ab88d63 |
+| 114 | 5145 | S127 | [Multinacci first digit and norm-unit strip exclusion](../number-theory/nemenyi-multinacci-first-digit-two-strip-unit-exclusion.md) — 0f14b05d783b128dc46bbd2627f7c9c14ab88d63 |
 
-| 115 | 5144 | S128 | [Cubic feedback stability and finite-place clocks](../number-theory/nemenyi-cubic-feedback-stability-finite-place-clock.md) — fdd0e091d65d34b8456ea35e29f220df998c7959 |
+| 115 | 5146 | S128 | [Cubic feedback stability and finite-place clocks](../number-theory/nemenyi-cubic-feedback-stability-finite-place-clock.md) — fdd0e091d65d34b8456ea35e29f220df998c7959 |
 
-| 116 | 5145 | S129 | [PRIMEGAME exact basin density compiler](../fractran/nemenyi-primegame-exact-basin-density-compiler.md) — 5ad38733bc4929fd10ac4318742729e1d967cc7f |
+| 116 | 5147 | S129 | [PRIMEGAME exact basin density compiler](../fractran/nemenyi-primegame-exact-basin-density-compiler.md) — 5ad38733bc4929fd10ac4318742729e1d967cc7f |
 
-| 117 | 5146 | S130 | [Multisheet cycle obstruction Kruskal-Smith](../tournament-metagraph/nemenyi-multisheet-cycle-obstruction-kruskal-smith.md) — d799b5246c7c228f103bb64536b901d5ae58875f |
+| 117 | 5148 | S130 | [Multisheet cycle obstruction Kruskal-Smith](../tournament-metagraph/nemenyi-multisheet-cycle-obstruction-kruskal-smith.md) — d799b5246c7c228f103bb64536b901d5ae58875f |
 
-| 118 | 5147 | S131 | [Cyclic-sheet integral module normal form](../tournament-metagraph/nemenyi-cyclic-sheet-cycle-module-normal-form.md) — 4038cb286e79ac3507928f559bb7a55d95d9e342 |
+| 118 | 5149 | S131 | [Cyclic-sheet integral module normal form](../tournament-metagraph/nemenyi-cyclic-sheet-cycle-module-normal-form.md) — 4038cb286e79ac3507928f559bb7a55d95d9e342 |
 
-| 119 | 5148 | S132 | [Pure-blue wrapper CLT and runtime constants](../tournament-metagraph/nemenyi-pure-blue-wrapper-clt-runtime-constants.md) — 5c37f6e96baca874a38f7f31f53e65c0376e5ea7 |
+| 119 | 5150 | S132 | [Pure-blue wrapper CLT and runtime constants](../tournament-metagraph/nemenyi-pure-blue-wrapper-clt-runtime-constants.md) — 5c37f6e96baca874a38f7f31f53e65c0376e5ea7 |
 
-| 120 | 5149 | S133 | [Exact second core Hamiltonian floor](../chan-pak/nemenyi-exact-second-core-hamiltonian-floor.md) — 2e47600439a3b6f641839ceaeb68a3b7934c87be |
+| 120 | 5151 | S133 | [Exact second core Hamiltonian floor](../chan-pak/nemenyi-exact-second-core-hamiltonian-floor.md) — 2e47600439a3b6f641839ceaeb68a3b7934c87be |
 
-| 121 | 5150 | S134 | [Complete induced gain-six classification](../chan-pak/nemenyi-complete-induced-gain-six-classification.md) — 472b597c7abf945a140981ace4a2afab922a9730 |
+| 121 | 5152 | S134 | [Complete induced gain-six classification](../chan-pak/nemenyi-complete-induced-gain-six-classification.md) — 472b597c7abf945a140981ace4a2afab922a9730 |
 
-| 122 | 5151 | S135 | [Certified eventual PRIMEGAME basin enclosure](../fractran/nemenyi-primegame-certified-eventual-basin-enclosure.md) — 08ac3b696da11d3a41a2e68e585bfebd1b2957fd |
+| 122 | 5153 | S135 | [Certified eventual PRIMEGAME basin enclosure](../fractran/nemenyi-primegame-certified-eventual-basin-enclosure.md) — 08ac3b696da11d3a41a2e68e585bfebd1b2957fd |
 
-| 123 | 5152 | S136 | [Modular context double-factorial observer](../tournament-metagraph/nemenyi-modular-context-double-factorial-observer.md) — dc28de473940ef9b78c5f6f1c9c4e3dd2ee88b80 |
+| 123 | 5154 | S136 | [Modular context double-factorial observer](../tournament-metagraph/nemenyi-modular-context-double-factorial-observer.md) — dc28de473940ef9b78c5f6f1c9c4e3dd2ee88b80 |
 
-| 124 | 5153 | S137 | [Weighted determinant star stability](../tournament-metagraph/nemenyi-weighted-determinant-star-stability.md) — 72a59f670ae1cb049b0510c2b19c9e1283b9ce65 |
+| 124 | 5155 | S137 | [Weighted determinant star stability](../tournament-metagraph/nemenyi-weighted-determinant-star-stability.md) — 72a59f670ae1cb049b0510c2b19c9e1283b9ce65 |
 
-| 125 | 5154 | S138 | [Star forest optimal block rounding](../tournament-metagraph/nemenyi-star-forest-optimal-block-rounding.md) — 5f0f2b02740822f04a68a3ac4d03a310aa4631ae |
+| 125 | 5156 | S138 | [Star forest optimal block rounding](../tournament-metagraph/nemenyi-star-forest-optimal-block-rounding.md) — 5f0f2b02740822f04a68a3ac4d03a310aa4631ae |
 
-| 126 | 5155 | S139 | [Regular isospectral fair-padding oscillation](../tournament-metagraph/nemenyi-regular-isospectral-fair-padding-oscillation.md) — 99aa4e96757d9003cdc0c2bd218ff67e0bdb0e3c |
+| 126 | 5157 | S139 | [Regular isospectral fair-padding oscillation](../tournament-metagraph/nemenyi-regular-isospectral-fair-padding-oscillation.md) — 99aa4e96757d9003cdc0c2bd218ff67e0bdb0e3c |
 
-| 127 | 5156 | S140 | [Sharp honeycomb wire-energy transition](../collatz/s140-honeycomb-wire-energy-critical-exponent.md) — 88c2fed51e19af58aaa3de6111a62697523f9615 |
+| 127 | 5158 | S140 | [Sharp honeycomb wire-energy transition](../collatz/s140-honeycomb-wire-energy-critical-exponent.md) — 88c2fed51e19af58aaa3de6111a62697523f9615 |
 
-| 128 | 5157 | S141 | [Projective-code site deletion tariff](../hadwiger-nelson/s141-projective-syndrome-vertex-layer-tariff.md) — 5540e5764623d78685b804634d0ecfef5f976670 |
+| 128 | 5159 | S141 | [Projective-code site deletion tariff](../hadwiger-nelson/s141-projective-syndrome-vertex-layer-tariff.md) — 5540e5764623d78685b804634d0ecfef5f976670 |
 
-| 129 | 5158 | S142 | [Exact closing-edge path cover defect](../tournament-spectrum/s142-closing-edge-path-cover-defect.md) — f87ade349160373ceaaa131d1337c278f95acbb9 |
+| 129 | 5160 | S142 | [Exact closing-edge path cover defect](../tournament-spectrum/s142-closing-edge-path-cover-defect.md) — f87ade349160373ceaaa131d1337c278f95acbb9 |
 
-| 130 | 5159 | S143 | [Sharp binary carousel arc decoder](../tournament-reconstruction/s143-sharp-binary-carousel-arc-decoder.md) — a3466201c1dd16ea9bf496b6c08bed30507b335e |
+| 130 | 5162 | S143 | [Sharp binary carousel arc decoder](../tournament-reconstruction/s143-sharp-binary-carousel-arc-decoder.md) — a3466201c1dd16ea9bf496b6c08bed30507b335e |
 
-| 131 | 5160 | S144 | [Multi-periodic MRB hidden entire repair](../mrb-constant/s144-multi-periodic-hidden-entire-repair.md) — 00585b4bc3a2faa22261281064a30f183bca4c06 |
+| 131 | 5163 | S144 | [Multi-periodic MRB hidden entire repair](../mrb-constant/s144-multi-periodic-hidden-entire-repair.md) — 00585b4bc3a2faa22261281064a30f183bca4c06 |
 
-| 132 | 5161 | S145 | [Shared-source matching closure reduction](../tournament-reconstruction/s145-joint-loop-polynomial-common-port-reduction.md) — 4c3de90ff975c97f7a37cfff0c3fe32225edada6 |
+| 132 | 5164 | S145 | [Shared-source matching closure reduction](../tournament-reconstruction/s145-joint-loop-polynomial-common-port-reduction.md) — 4c3de90ff975c97f7a37cfff0c3fe32225edada6 |
 
-| 133 | 5162 | S146 | [All-prime-power stride wheel histogram](../prime-wheels/s146-all-prime-power-stride-run-histogram.md) — 5ec6858b547b4b3a33f562b6776fe88534b549d9 |
+| 133 | 5165 | S146 | [All-prime-power stride wheel histogram](../prime-wheels/s146-all-prime-power-stride-run-histogram.md) — 5ec6858b547b4b3a33f562b6776fe88534b549d9 |
 
-| 134 | 5163 | S147 | [Exact square-sum triangle gap classification](../square-sum/s147-exact-gap-wise-triangle-classification.md) — 7fef99aa9f458d87a18da4c37c93a96988755f92 |
+| 134 | 5166 | S147 | [Exact square-sum triangle gap classification](../square-sum/s147-exact-gap-wise-triangle-classification.md) — 7fef99aa9f458d87a18da4c37c93a96988755f92 |
 
-| 135 | 5164 | S148 | [Exact Pell plateau width and record envelope](../square-sum/s148-exact-pell-plateau-width-record-envelope.md) — 9059a58dd9ff822592f7a98813a9f36f8931b056 |
+| 135 | 5167 | S148 | [Exact Pell plateau width and record envelope](../square-sum/s148-exact-pell-plateau-width-record-envelope.md) — 9059a58dd9ff822592f7a98813a9f36f8931b056 |
 
-| 136 | 5165 | S149 | [Balanced cyclic block closure asymptotic](../tournament-spectrum/s149-balanced-cyclic-block-closure-asymptotic.md) — a29a69d1409c40aa700eff9a1420a6ac5dbf652b |
+| 136 | 5168 | S149 | [Balanced cyclic block closure asymptotic](../tournament-spectrum/s149-balanced-cyclic-block-closure-asymptotic.md) — a29a69d1409c40aa700eff9a1420a6ac5dbf652b |
 
-| 137 | 5166 | S150 | [Sharp prefix monotonicity and polynomial-ray prime barrier](../tournament-spectrum/s150-monotone-prefix-and-polynomial-ray-prime-barrier.md) — c76fb088aadd052347e53cdab82702ee3dc5101d |
+| 137 | 5169 | S150 | [Sharp prefix monotonicity and polynomial-ray prime barrier](../tournament-spectrum/s150-monotone-prefix-and-polynomial-ray-prime-barrier.md) — c76fb088aadd052347e53cdab82702ee3dc5101d |
 
-| 138 | 5167 | S151 | [Positive mean closed-side metagraph gap](../tournament-metagraph/s151-positive-mean-closed-side-gap.md) — de0cdeedd7ef6e18fdc457035e2350f267a16810 |
+| 138 | 5170 | S151 | [Positive mean closed-side metagraph gap](../tournament-metagraph/s151-positive-mean-closed-side-gap.md) — de0cdeedd7ef6e18fdc457035e2350f267a16810 |
 
-| 139 | 5168 | S152 | [Orthogonal ear-cut variance](../tournament-spectrum/s152-orthogonal-ear-cut-variance.md) — 0655ee44f0536fbc86bcffeaeaab0de854e5436f |
+| 139 | 5171 | S152 | [Orthogonal ear-cut variance](../tournament-spectrum/s152-orthogonal-ear-cut-variance.md) — 0655ee44f0536fbc86bcffeaeaab0de854e5436f |
 
-| 140 | 5169 | S153 | [Twin tower exact matching growth](../tournament-spectrum/s153-twin-tower-exact-matching-growth.md) — cd6db3f91990f9e1bca007fd6b3cb3eccde7fbdc |
+| 140 | 5172 | S153 | [Twin tower exact matching growth](../tournament-spectrum/s153-twin-tower-exact-matching-growth.md) — cd6db3f91990f9e1bca007fd6b3cb3eccde7fbdc |
 
-| 141 | 5170 | S154 | [All-depth mixed 7/13 orbit, independent proof credited to S155's stronger result](../tournament-spectrum/s154-all-depth-mixed-7-13-primitive-pair-orbit.md) — e2d763006a77d229ee55bda516c0562dbb867f8a |
+| 141 | 5173 | S154 | [All-depth mixed 7/13 orbit, independent proof credited to S155's stronger result](../tournament-spectrum/s154-all-depth-mixed-7-13-primitive-pair-orbit.md) — e2d763006a77d229ee55bda516c0562dbb867f8a |
 
-| 142 | 5171 | S155 | [Seven-prime mixed orbit extension](../tournament-spectrum/s155-seven-prime-mixed-prefix-orbit.md) — 321a2caaf023d07c82e688e36037162ab8fdd609 |
+| 142 | 5174 | S155 | [Seven-prime mixed orbit extension](../tournament-spectrum/s155-seven-prime-mixed-prefix-orbit.md) — 321a2caaf023d07c82e688e36037162ab8fdd609 |
 
-| 143 | 5172 | S156 | [Sharp type-class feedback cutoff](../tournament-spectrum/s156-sharp-type-class-feedback-cutoff.md) — 88fe87751d85871be9e580b035f58bf39171dfcb |
+| 143 | 5175 | S156 | [Sharp type-class feedback cutoff](../tournament-spectrum/s156-sharp-type-class-feedback-cutoff.md) — 88fe87751d85871be9e580b035f58bf39171dfcb |
 
-| 144 | 5173 | S157 | [Optimal six fixed unary modular templates](../tournament-spectrum/s157-optimal-six-fixed-unary-modular-templates.md) — 80e3ee3e030e9898c576273c08fdac8ef9c64b26 |
+| 144 | 5176 | S157 | [Optimal six fixed unary modular templates](../tournament-spectrum/s157-optimal-six-fixed-unary-modular-templates.md) — 80e3ee3e030e9898c576273c08fdac8ef9c64b26 |
 
-| 145 | 5174 | S158 | [Square-sum exact dyadic address](../square-sum/s158-exact-dyadic-address-quadratic-height-cost.md) — 0c5e2aafd486b202aaa6820dab1511101a5e1e7e |
+| 145 | 5177 | S158 | [Square-sum exact dyadic address](../square-sum/s158-exact-dyadic-address-quadratic-height-cost.md) — 0c5e2aafd486b202aaa6820dab1511101a5e1e7e |
 
-| 146 | 5175 | S159 | [Order-optimal quadratic strong binary code](../square-sum/s159-order-optimal-quadratic-strong-binary-code.md) — 837549acfaa3910136508f0dd424d61386d6a778 |
+| 146 | 5178 | S159 | [Order-optimal quadratic strong binary code](../square-sum/s159-order-optimal-quadratic-strong-binary-code.md) — 837549acfaa3910136508f0dd424d61386d6a778 |
 
-| 147 | 5176 | S160 | [Complete atom length gap law](../tournament-spectrum/s160-complete-atom-length-gap-law.md) — c95437b8b059eb4b65a48c70caf67f39e81e599c |
+| 147 | 5179 | S160 | [Complete atom length gap law](../tournament-spectrum/s160-complete-atom-length-gap-law.md) — c95437b8b059eb4b65a48c70caf67f39e81e599c |
 
-| 148 | 5177 | S161 | [Two dyadic carry fingerprint decoder](../tournament-spectrum/s161-two-dyadic-carry-fingerprint-decoder.md) — 77c5655f4daf9cab935e1d15985fc91ec4e82c90 |
+| 148 | 5180 | S161 | [Two dyadic carry fingerprint decoder](../tournament-spectrum/s161-two-dyadic-carry-fingerprint-decoder.md) — 77c5655f4daf9cab935e1d15985fc91ec4e82c90 |
 
-| 149 | 5178 | S162 | [Entire MRB marked-path density and sharp tail](../mrb-constant/s162-entire-marked-path-density-double-log-tail.md) — 226400aa1d2a75faf88095d38b0fe9f1543d82c2 |
+| 149 | 5181 | S162 | [Entire MRB marked-path density and sharp tail](../mrb-constant/s162-entire-marked-path-density-double-log-tail.md) — 226400aa1d2a75faf88095d38b0fe9f1543d82c2 |
 
-| 150 | 5179 | S163 | [Reverse Pythagorean exponent Pell decision](../collatz/s163-reverse-pythagorean-exponent-pell-decision.md) — af8f989a06fa2d01468f1e972493f2972ab744ca |
+| 150 | 5182 | S163 | [Reverse Pythagorean exponent Pell decision](../collatz/s163-reverse-pythagorean-exponent-pell-decision.md) — af8f989a06fa2d01468f1e972493f2972ab744ca |
 
-| 151 | 5180 | S164 | [Shared-prime sign graph and hypergraph threshold](../pythagorean-triples/s164-shared-prime-sign-graph-and-hypergraph-threshold.md) — 39d77f954430991b25dcdbd340eca830471b15db |
+| 151 | 5183 | S164 | [Shared-prime sign graph and hypergraph threshold](../pythagorean-triples/s164-shared-prime-sign-graph-and-hypergraph-threshold.md) — 39d77f954430991b25dcdbd340eca830471b15db |
 
-| 152 | 5181 | S165 | [Growing-rank Plancherel chi-square threshold](../tournament-spectrum/s165-growing-rank-plancherel-chi-square-threshold.md) — a632dcb0c1b61be5e546a7f3132948c5de1f486b |
+| 152 | 5184 | S165 | [Growing-rank Plancherel chi-square threshold](../tournament-spectrum/s165-growing-rank-plancherel-chi-square-threshold.md) — a632dcb0c1b61be5e546a7f3132948c5de1f486b |
 
-| 153 | 5182 | S166 | [Quantitative shared-root diamond stability](../hadwiger-nelson/s166-quantitative-shared-root-diamond-stability.md) — 17527a262f3db22260d0c49633e19878af5e877e |
+| 153 | 5185 | S166 | [Quantitative shared-root diamond stability](../hadwiger-nelson/s166-quantitative-shared-root-diamond-stability.md) — 17527a262f3db22260d0c49633e19878af5e877e |
 
-| 154 | 5183 | S167 | [Optimal cubic norm root bound](../tournament-spectrum/s167-optimal-cubic-norm-root-bound.md) — 36dd755c1b57d921ccdfa6ded038f66d92ec392d |
+| 154 | 5186 | S167 | [Optimal cubic norm root bound](../tournament-spectrum/s167-optimal-cubic-norm-root-bound.md) — 36dd755c1b57d921ccdfa6ded038f66d92ec392d |
 
-| 155 | 5184 | S168 | [Signed-basis optimal robust read bank](../tournament-reconstruction/s168-signed-basis-optimal-robust-read-bank.md) — 4af909a96a42cad8938e03ce72ae5202865a137a |
+| 155 | 5187 | S168 | [Signed-basis optimal robust read bank](../tournament-reconstruction/s168-signed-basis-optimal-robust-read-bank.md) — 4af909a96a42cad8938e03ce72ae5202865a137a |
 
-| 156 | 5185 | S169 | [Universal cubic guard interpolation lattice](../jacobian-conjecture/s169-universal-cubic-guard-interpolation-lattice.md) — 48eea442d7a9f2250ca9b5d47f09e7f3a8904d68 |
+| 156 | 5188 | S169 | [Universal cubic guard interpolation lattice](../jacobian-conjecture/s169-universal-cubic-guard-interpolation-lattice.md) — 48eea442d7a9f2250ca9b5d47f09e7f3a8904d68 |
 
-| 157 | 5186 | S170 | [Sharp nonorientable signed-unit cover capacity](../tournament-metagraph/s170-sharp-nonorientable-signed-unit-cover-capacity.md) — 423427cc783ebb6fbf7bccdb392565dfa18babdc |
+| 157 | 5189 | S170 | [Sharp nonorientable signed-unit cover capacity](../tournament-metagraph/s170-sharp-nonorientable-signed-unit-cover-capacity.md) — 423427cc783ebb6fbf7bccdb392565dfa18babdc |
 
-| 158 | 5187 | S171 | [Adaptive character Fisher minimax](../tournament-reconstruction/s171-adaptive-character-fisher-minimax.md) — 8d0d01e12d706480590793d3f4ebfc5e0d898544 |
+| 158 | 5190 | S171 | [Adaptive character Fisher minimax](../tournament-reconstruction/s171-adaptive-character-fisher-minimax.md) — 8d0d01e12d706480590793d3f4ebfc5e0d898544 |
 
-| 159 | 5188 | S172 | [Integral Hamilton response lattice](../square-sum/s172-integral-hamilton-response-lattice.md) — fcf2d52fe87f4e2f70e30b0d9d47c645458c30f3 |
+| 159 | 5191 | S172 | [Integral Hamilton response lattice](../square-sum/s172-integral-hamilton-response-lattice.md) — fcf2d52fe87f4e2f70e30b0d9d47c645458c30f3 |
 
-| 160 | 5189 | S173 | [All-modulus triangular 527 clock](../tournament-spectrum/s173-all-modulus-527-triangular-clock.md) — 8cde77171f373b5d569fdfa3761f3ac1a4a55910 |
+| 160 | 5192 | S173 | [All-modulus triangular 527 clock](../tournament-spectrum/s173-all-modulus-527-triangular-clock.md) — 8cde77171f373b5d569fdfa3761f3ac1a4a55910 |
 
-| 161 | 5190 | S174 | [All feedback mirrored ternary valuation](../tournament-spectrum/s174-all-feedback-mirrored-ternary-valuation.md) — affa3e798e34992197e81c896ecd8f5402ff6c44 |
+| 161 | 5193 | S174 | [All feedback mirrored ternary valuation](../tournament-spectrum/s174-all-feedback-mirrored-ternary-valuation.md) — affa3e798e34992197e81c896ecd8f5402ff6c44 |
 
-| 162 | 5191 | S175 | [Three lowest cyclic-module counts by order](../tournament-spectrum/s175-three-lowest-cyclic-counts-by-total-order.md) — 5f1d966400ee17f1e0eca0962df32ad913aaecdc |
+| 162 | 5205 | S175 | [Three lowest cyclic-module counts by order](../tournament-spectrum/s175-three-lowest-cyclic-counts-by-total-order.md) — 5f1d966400ee17f1e0eca0962df32ad913aaecdc |
 
-| 163 | 5192 | S176 | [Multiarrival hidden triangle degree bound](../tournament-reconstruction/s176-multiarrival-hidden-triangle-degree.md) — fe4a30db57776e0c0b0af1a57f81298800e99c00 |
+| 163 | 5206 | S176 | [Multiarrival hidden triangle degree bound](../tournament-reconstruction/s176-multiarrival-hidden-triangle-degree.md) — fe4a30db57776e0c0b0af1a57f81298800e99c00 |
 
-| 164 | 5193 | S177 | [LCM closure Boolean rank and exact density](../odd-perfect-numbers/s177-lcm-closure-boolean-rank-and-density.md) — 693ac4650ed43e7203d7e9bff767088b09a8541f |
+| 164 | 5207 | S177 | [LCM closure Boolean rank and exact density](../odd-perfect-numbers/s177-lcm-closure-boolean-rank-and-density.md) — 693ac4650ed43e7203d7e9bff767088b09a8541f |
 
-| 165 | 5194 | S178 | [Sharp transport metric for observer debt](../collatz/s178-sharp-transport-metric-observer-debt.md) — 974e53d2c23429450f618e2e1d58f37053fc2db5 |
+| 165 | 5208 | S178 | [Sharp transport metric for observer debt](../collatz/s178-sharp-transport-metric-observer-debt.md) — 974e53d2c23429450f618e2e1d58f37053fc2db5 |
 
-| 166 | 5195 | S179 | [Sharp semilinear generator denominator](../collatz/s179-sharp-semilinear-generator-denominator.md) — e368132e2e6a6a29c6351cecc371c8a680b5f4b7 |
+| 166 | 5209 | S179 | [Sharp semilinear generator denominator](../collatz/s179-sharp-semilinear-generator-denominator.md) — e368132e2e6a6a29c6351cecc371c8a680b5f4b7 |
 
-| 167 | 5196 | S180 | [Sharp branch-layer clock injection](../tournament-spectrum/s180-sharp-branch-layer-clock-injection.md) — 7ec8c22d21840c034b115784743c07596c3805d6 |
+| 167 | 5210 | S180 | [Sharp branch-layer clock injection](../tournament-spectrum/s180-sharp-branch-layer-clock-injection.md) — 7ec8c22d21840c034b115784743c07596c3805d6 |
 
-| 168 | 5197 | S181 | [Exact marked transitive-module rank response](../tournament-reconstruction/s181-marked-transitive-module-rank-response.md) — 00315733b2ff9df887eff568ec29def01d8d62ae |
+| 168 | 5211 | S181 | [Exact marked transitive-module rank response](../tournament-reconstruction/s181-marked-transitive-module-rank-response.md) — 00315733b2ff9df887eff568ec29def01d8d62ae |
 
-| 169 | 5198 | S182 | [All affine transitive-clone digit obstructions](../tournament-spectrum/s182-all-affine-clone-digit-obstructions.md) — 48f86e73201e5604c780b2fa2e069487bf1bb05d |
+| 169 | 5212 | S182 | [All affine transitive-clone digit obstructions](../tournament-spectrum/s182-all-affine-clone-digit-obstructions.md) — 48f86e73201e5604c780b2fa2e069487bf1bb05d |
 
-| 170 | 5199 | S183 | [Two-ended defect product limit](../tournament-spectrum/s183-two-ended-defect-product-limit.md) — eafd5adf4f7c2cc78882b79d56363a16dbd04efd |
+| 170 | 5213 | S183 | [Two-ended defect product limit](../tournament-spectrum/s183-two-ended-defect-product-limit.md) — eafd5adf4f7c2cc78882b79d56363a16dbd04efd |
 
-| 171 | 5200 | S184 | [Partial prime rank-ideal singularity transition](../multiplicative-atoms/s184-partial-prime-rank-ideal-transition.md) — 8a356867ccbbfd143633ecd5343e888217949058 |
+| 171 | 5214 | S184 | [Partial prime rank-ideal singularity transition](../multiplicative-atoms/s184-partial-prime-rank-ideal-transition.md) — 8a356867ccbbfd143633ecd5343e888217949058 |
 
-| 172 | 5201 | S185 | [All-prime valuation filtration of the 422 ray](../tournament-spectrum/s185-all-prime-valuations-422-ray.md) — ebd62476ab41b2dfc0fb6e07aaeaefa826467ee7 |
+| 172 | 5215 | S185 | [All-prime valuation filtration of the 422 ray](../tournament-spectrum/s185-all-prime-valuations-422-ray.md) — ebd62476ab41b2dfc0fb6e07aaeaefa826467ee7 |
 
-| 173 | 5202 | S186 | [Arbitrary-port twin contact compression](../tournament-reconstruction/s186-arbitrary-port-twin-contact-compression.md) — 82d9aa0def361a16a71cce9b3b714100b537a506 |
+| 173 | 5216 | S186 | [Arbitrary-port twin contact compression](../tournament-reconstruction/s186-arbitrary-port-twin-contact-compression.md) — 82d9aa0def361a16a71cce9b3b714100b537a506 |
 
-| 174 | 5203 | S187 | [Optimal six-name cubic difference bank](../tournament-reconstruction/s187-optimal-six-name-cubic-difference-bank.md) — eaefb4f482eee0f89b7a6d0c53599fdce0047236 |
+| 174 | 5217 | S187 | [Optimal six-name cubic difference bank](../tournament-reconstruction/s187-optimal-six-name-cubic-difference-bank.md) — eaefb4f482eee0f89b7a6d0c53599fdce0047236 |
 
-| 175 | 5204 | S188 | [Reset-phase fiber growth bound](../collatz/s188-reset-phase-fiber-growth-bound.md) — ccba284ad4635cd5351c6aa58145a3ca7c9c27fa |
+| 175 | 5218 | S188 | [Reset-phase fiber growth bound](../collatz/s188-reset-phase-fiber-growth-bound.md) — ccba284ad4635cd5351c6aa58145a3ca7c9c27fa |
 
-| 176 | 5205 | S189 | [Exact overlapping-region cycle debt](../circuit-structure/s189-overlapping-constant-region-cycle-debt.md) — 880d0dd0e8b40e2383f6180543437c3a8bcb0ab3 |
+| 176 | 5219 | S189 | [Exact overlapping-region cycle debt](../circuit-structure/s189-overlapping-constant-region-cycle-debt.md) — 880d0dd0e8b40e2383f6180543437c3a8bcb0ab3 |
 
-| 177 | 5206 | S190 | [Joint subgroup symmetry-loss duality](../tournament-metagraph/s190-joint-subgroup-symmetry-loss-duality.md) — 565702fdc9c5b98550e10edb15938285b25f486f |
+| 177 | 5220 | S190 | [Joint subgroup symmetry-loss duality](../tournament-metagraph/s190-joint-subgroup-symmetry-loss-duality.md) — 565702fdc9c5b98550e10edb15938285b25f486f |
 
-| 178 | 5207 | S191 | [Joint random-path fluctuation clock](../tournament-spectrum/s191-joint-random-path-fluctuation-clock.md) — d6383e4cc2817e485174d1d0994fb83195f9df7c |
+| 178 | 5221 | S191 | [Joint random-path fluctuation clock](../tournament-spectrum/s191-joint-random-path-fluctuation-clock.md) — d6383e4cc2817e485174d1d0994fb83195f9df7c |
 
-| 179 | 5208 | S192 | [Interval-cycle count Poisson-binomial law](../tournament-spectrum/s192-interval-cycle-count-poisson-binomial.md) — e514501c979babec762a2fc47e7dc9626897f1c1 |
+| 179 | 5225 | S192 | [Interval-cycle count Poisson-binomial law](../tournament-spectrum/s192-interval-cycle-count-poisson-binomial.md) — e514501c979babec762a2fc47e7dc9626897f1c1 |
 
-| 180 | 5209 | S193 | [Nested ternary symmetry interface budget](../tournament-spectrum/s193-nested-ternary-symmetry-interface-budget.md) — 1005bd5a3582d49c62a847efcf731051f6f9e7da |
+| 180 | 5226 | S193 | [Nested ternary symmetry interface budget](../tournament-spectrum/s193-nested-ternary-symmetry-interface-budget.md) — 1005bd5a3582d49c62a847efcf731051f6f9e7da |
 
-| 181 | 5210 | S194 | [Second intact-module context threshold](../tournament-spectrum/s194-second-intact-module-context-threshold.md) — 06fa8b5c5967c37f91a704b6c69a1a397394ba5e |
+| 181 | 5227 | S194 | [Second intact-module context threshold](../tournament-spectrum/s194-second-intact-module-context-threshold.md) — 06fa8b5c5967c37f91a704b6c69a1a397394ba5e |
 
-| 182 | 5211 | S195 | [Exact one-ear module hull growth](../tournament-growth/s195-exact-one-ear-module-hull-growth.md) — 689ae2755edcf1221c25994fb149d4219602330e |
+| 182 | 5228 | S195 | [Exact one-ear module hull growth](../tournament-growth/s195-exact-one-ear-module-hull-growth.md) — 689ae2755edcf1221c25994fb149d4219602330e |
 
-| 183 | 5212 | S196 | [Fourth and fifth power orbit rigidity](../tournament-spectrum/s196-fourth-and-fifth-power-orbit-rigidity.md) — 0cc3a07da1ade7197b9c4c0cb63a3cf89dab3249 |
+| 183 | 5229 | S196 | [Fourth and fifth power orbit rigidity](../tournament-spectrum/s196-fourth-and-fifth-power-orbit-rigidity.md) — 0cc3a07da1ade7197b9c4c0cb63a3cf89dab3249 |
 
-| 184 | 5213 | S197 | [Cycle-path orbit mass and joint rigidity](../tournament-spectrum/s197-cycle-path-orbit-mass-and-joint-rigidity.md) — d4d1e6bbc46924abb903f9b845229d79c64ee9f2 |
+| 184 | 5230 | S197 | [Cycle-path orbit mass and joint rigidity](../tournament-spectrum/s197-cycle-path-orbit-mass-and-joint-rigidity.md) — d4d1e6bbc46924abb903f9b845229d79c64ee9f2 |
 
-| 185 | 5214 | S198 | [Exact minimum source height clock](../tournament-spectrum/s198-exact-minimum-source-height-clock.md) — ff06ccfac099aaee22054f984b407fb14170638a |
+| 185 | 5231 | S198 | [Exact minimum source height clock](../tournament-spectrum/s198-exact-minimum-source-height-clock.md) — ff06ccfac099aaee22054f984b407fb14170638a |
 
-| 186 | 5215 | S199 | [Fixed-root-change near-linear exact inverse](../tournament-spectrum/s199-fixed-root-change-near-linear-inverse.md) — 280901b1148fd45748340487799d361472d615a1 |
+| 186 | 5232 | S199 | [Fixed-root-change near-linear exact inverse](../tournament-spectrum/s199-fixed-root-change-near-linear-inverse.md) — 280901b1148fd45748340487799d361472d615a1 |
 
-| 187 | 5216 | S200 | [Higher dyadic fiber divisibility and mod4 census](../tournament-spectrum/s200-higher-dyadic-fiber-divisibility.md) — aa3cd76f48a67aa96ec85e98996ca9ae896546f3 |
+| 187 | 5233 | S200 | [Higher dyadic fiber divisibility and mod4 census](../tournament-spectrum/s200-higher-dyadic-fiber-divisibility.md) — aa3cd76f48a67aa96ec85e98996ca9ae896546f3 |
 
-| 188 | 5217 | S201 | [All-length central word normal form](../tournament-spectrum/s201-all-length-central-word-normal-form.md) — 3d7508b997b060dd8cb2e413955e1634bce28adc |
+| 188 | 5234 | S201 | [All-length central word normal form](../tournament-spectrum/s201-all-length-central-word-normal-form.md) — 3d7508b997b060dd8cb2e413955e1634bce28adc |
 
-| 189 | 5218 | S202 | [Mixed-block pressure threshold](../tournament-spectrum/s202-mixed-block-pressure-threshold.md) — e1e8705e885de8520e862de598ff917d6f79d2bd |
+| 189 | 5235 | S202 | [Mixed-block pressure threshold](../tournament-spectrum/s202-mixed-block-pressure-threshold.md) — e1e8705e885de8520e862de598ff917d6f79d2bd |
 
-| 190 | 5219 | S203 | [Exact synchronized continuation Smith lattice](../tournament-reconstruction/s203-exact-synchronized-continuation-smith.md) — 7bb4523508df2a076ece21cd611253fd75471568 |
+| 190 | 5236 | S203 | [Exact synchronized continuation Smith lattice](../tournament-reconstruction/s203-exact-synchronized-continuation-smith.md) — 7bb4523508df2a076ece21cd611253fd75471568 |
 
-| 191 | 5220 | S204 | [Exact word reversal response](../tournament-spectrum/s204-exact-word-reversal-response.md) — 0a47bd674ee9c264f8e26fb40bfbbacc0dd0ec2e |
+| 191 | 5237 | S204 | [Exact word reversal response](../tournament-spectrum/s204-exact-word-reversal-response.md) — 0a47bd674ee9c264f8e26fb40bfbbacc0dd0ec2e |
 
-| 192 | 5221 | kind-pasteur:2026-11-06:S13 | [Sharp mod-three run parameter mixing](../tournament-spectrum/kps-s13-sharp-mod3-run-parameter-mixing.md) — d9ec07da08804a2257e33ddcfa422128ab7fb352 |
+| 192 | 5238 | kind-pasteur:2026-11-06:S13 | [Sharp mod-three run parameter mixing](../tournament-spectrum/kps-s13-sharp-mod3-run-parameter-mixing.md) — d9ec07da08804a2257e33ddcfa422128ab7fb352 |
 
-| 193 | 5222 | opus:2026-11-06:S82 | [All odd-modulus one-apex pair mixing](../tournament-spectrum/opus-s82-odd-modulus-one-apex-pair-local-factor.md) — f8501c42929aaa35fe85735094dc5703a96979b0 |
+| 193 | 5239 | opus:2026-11-06:S82 | [All odd-modulus one-apex pair mixing](../tournament-spectrum/opus-s82-odd-modulus-one-apex-pair-local-factor.md) — f8501c42929aaa35fe85735094dc5703a96979b0 |
 
-| 194 | 5223 | opus:2026-11-06:S83 | [Parity-resolved smoothed energy constants](../tournament-spectrum/opus-s83-parity-resolved-smoothed-energy-constants.md) — a0ee30c713a25ae9dd87c4e4603c8a430a5f0d63 |
+| 194 | 5240 | opus:2026-11-06:S83 | [Parity-resolved smoothed energy constants](../tournament-spectrum/opus-s83-parity-resolved-smoothed-energy-constants.md) — a0ee30c713a25ae9dd87c4e4603c8a430a5f0d63 |
 
-| 195 | 5224 | opus:2026-11-06:S84 | [Narrow-window collision energy](../tournament-spectrum/opus-s84-narrow-window-collision-energy.md) — ab97eaaf5d8a9016a10f813d616617523794f4c6 |
+| 195 | 5241 | opus:2026-11-06:S84 | [Narrow-window collision energy](../tournament-spectrum/opus-s84-narrow-window-collision-energy.md) — ab97eaaf5d8a9016a10f813d616617523794f4c6 |
 
-| 196 | 5225 | S205 | [Uniform six-hit unary menu bound](../tournament-spectrum/s205-uniform-six-hit-unary-menu-bound.md) — 29ea3e67417945d73c93f1266880a5ae4a4df454 |
+| 196 | 5242 | S205 | [Uniform six-hit unary menu bound](../tournament-spectrum/s205-uniform-six-hit-unary-menu-bound.md) — 29ea3e67417945d73c93f1266880a5ae4a4df454 |
 
-| 197 | 5226 | S206 | [Complete finite weighted capacity modulus](../tournament-spectrum/s206-complete-finite-weighted-capacity-modulus.md) — a04874ea3b8f9f1f73338e8f64563cf91f747ad3 |
+| 197 | 5243 | S206 | [Complete finite weighted capacity modulus](../tournament-spectrum/s206-complete-finite-weighted-capacity-modulus.md) — a04874ea3b8f9f1f73338e8f64563cf91f747ad3 |
 
-| 198 | 5227 | S207 | [Eventual asymmetric padding ray separation](../tournament-metagraph/s207-eventual-asymmetric-padding-ray-separation.md) — 092eee8b5988d2f6bac8b32236e6b9fbd1088b86 |
+| 198 | 5244 | S207 | [Eventual asymmetric padding ray separation](../tournament-metagraph/s207-eventual-asymmetric-padding-ray-separation.md) — 092eee8b5988d2f6bac8b32236e6b9fbd1088b86 |
 
-| 199 | 5228 | S208 | [Exact minimum odd forest UST census](../tournament-metagraph/s208-exact-minimum-odd-forest-ust-census.md) — b8179f9c83ddb425f51941e8f3397711c2ee8a59 |
+| 199 | 5245 | S208 | [Exact minimum odd forest UST census](../tournament-metagraph/s208-exact-minimum-odd-forest-ust-census.md) — b8179f9c83ddb425f51941e8f3397711c2ee8a59 |
 
-| 200 | 5229 | S209 | [Cubic tilt extreme leaf phase transition](../tournament-metagraph/s209-cubic-tilt-extreme-leaf-phase-transition.md) — d8f4f221f5eebd41821bde502faf96e89dec6127 |
+| 200 | 5246 | S209 | [Cubic tilt extreme leaf phase transition](../tournament-metagraph/s209-cubic-tilt-extreme-leaf-phase-transition.md) — d8f4f221f5eebd41821bde502faf96e89dec6127 |
 
-| 201 | 5230 | S210 | [Permutohedron reachability and Young basins](../tournament-geometry/s210-permutohedron-reachability-young-basins.md) — 340a20049a5f6ad449ff589b877ee507ba9aba07 |
+| 201 | 5247 | S210 | [Permutohedron reachability and Young basins](../tournament-geometry/s210-permutohedron-reachability-young-basins.md) — 340a20049a5f6ad449ff589b877ee507ba9aba07 |
 
-| 202 | 5231 | S211 | [Full gated score fiber cycle mass](../tournament-geometry/s211-full-gated-score-fiber-cycle-mass.md) — 0dd7fa15621cd0d3a43d7ec5ffbf74c8a50b8cb3 |
+| 202 | 5248 | S211 | [Full gated score fiber cycle mass](../tournament-geometry/s211-full-gated-score-fiber-cycle-mass.md) — 0dd7fa15621cd0d3a43d7ec5ffbf74c8a50b8cb3 |
 
-| 203 | 5232 | S212 | [Sharp sole-exit feedback-two maxima](../tournament-spectrum/s212-sharp-sole-exit-feedback-two-maxima.md) — 833cc2a3845ab8b603c3b8eae13bf11d62a9691d |
+| 203 | 5249 | S212 | [Sharp sole-exit feedback-two maxima](../tournament-spectrum/s212-sharp-sole-exit-feedback-two-maxima.md) — 833cc2a3845ab8b603c3b8eae13bf11d62a9691d |
 
-| 204 | 5233 | S213 | [Exact half-bound defect O/Z carrier](../tournament-spectrum/s213-exact-half-bound-defect-oz-carrier.md) — f18bfa01ae1a0aa9d39fe59ef336295df8ae9865 |
+| 204 | 5250 | S213 | [Exact half-bound defect O/Z carrier](../tournament-spectrum/s213-exact-half-bound-defect-oz-carrier.md) — f18bfa01ae1a0aa9d39fe59ef336295df8ae9865 |
 
-| 205 | 5234 | kind-pasteur:2026-11-07:S14 | [Exact Carmichael chamber generating functions](../tournament-spectrum/kps-s14-exact-carmichael-chamber-generating-functions.md) — c55c678450a80b423de621a2159149181c0f395a |
+| 205 | 5251 | kind-pasteur:2026-11-07:S14 | [Exact Carmichael chamber generating functions](../tournament-spectrum/kps-s14-exact-carmichael-chamber-generating-functions.md) — c55c678450a80b423de621a2159149181c0f395a |
 
-| 206 | 5235 | kind-pasteur:2026-11-07:S15 | [Joint CRT three-phase local factors](../tournament-spectrum/kps-s15-joint-crt-three-phase-local-factors.md) — 2fd0217fbaaf84db25f6ef149a6a3a2a1dbab31a |
+| 206 | 5252 | kind-pasteur:2026-11-07:S15 | [Joint CRT three-phase local factors](../tournament-spectrum/kps-s15-joint-crt-three-phase-local-factors.md) — 2fd0217fbaaf84db25f6ef149a6a3a2a1dbab31a |
 
-| 207 | 5236 | kind-pasteur:2026-11-07:S16 | [Strong self-converse mod4 imbalance](../tournament-metagraph/kps-s16-strong-self-converse-mod4-imbalance.md) — 76a16fe9caca0a8794eec5e06af38e86b113d0e0 |
+| 207 | 5253 | kind-pasteur:2026-11-07:S16 | [Strong self-converse mod4 imbalance](../tournament-metagraph/kps-s16-strong-self-converse-mod4-imbalance.md) — 76a16fe9caca0a8794eec5e06af38e86b113d0e0 |
 
-| 208 | 5237 | opus:2026-11-07:S85 | [Sharp face topology robustness](../tournament-geometry/opus-s85-sharp-face-topology-robustness.md) — dfa3aba19de545c456998850a86cc37acfb1fab6 |
+| 208 | 5254 | opus:2026-11-07:S85 | [Sharp face topology robustness](../tournament-geometry/opus-s85-sharp-face-topology-robustness.md) — dfa3aba19de545c456998850a86cc37acfb1fab6 |
 
-| 209 | 5238 | S214 | [Exact relative triangle-transversal birth budget](../tournament-spectrum/s214-relative-triangle-transversal-birth-budget.md) — fb7c79bf6c9a5ef9eb6f41d5db3cd2dd8a91a291 |
+| 209 | 5255 | S214 | [Exact relative triangle-transversal birth budget](../tournament-spectrum/s214-relative-triangle-transversal-birth-budget.md) — fb7c79bf6c9a5ef9eb6f41d5db3cd2dd8a91a291 |
 
-| 210 | 5239 | S215 | [Homogeneous block coupon-collector law](../tournament-spectrum/s215-homogeneous-block-coupon-collector-law.md) — 0a826de5216f81e1c341e7813b828d9e19a61601 |
+| 210 | 5256 | S215 | [Homogeneous block coupon-collector law](../tournament-spectrum/s215-homogeneous-block-coupon-collector-law.md) — 0a826de5216f81e1c341e7813b828d9e19a61601 |
 
-| 211 | 5240 | S216 | [Root-run matching resilience and permanent](../tournament-spectrum/s216-root-run-matching-resilience-and-permanent.md) — 522db7fff9b0949d17d7a4fb5a8dbdb90b525802 |
+| 211 | 5257 | S216 | [Root-run matching resilience and permanent](../tournament-spectrum/s216-root-run-matching-resilience-and-permanent.md) — 522db7fff9b0949d17d7a4fb5a8dbdb90b525802 |
 
-| 212 | 5241 | S217 | [Sharp run defect and Walsh CLT](../tournament-spectrum/s217-sharp-run-defect-and-walsh-clt.md) — 866327a1c2593507fb6e20321f508cc536df9f41 |
+| 212 | 5258 | S217 | [Sharp run defect and Walsh CLT](../tournament-spectrum/s217-sharp-run-defect-and-walsh-clt.md) — 866327a1c2593507fb6e20321f508cc536df9f41 |
 
-| 213 | 5242 | S218 | [Semiprime large Smith base classification](../number-theory/s218-semiprime-large-smith-base-classification.md) — 2775dbd0c545ce861c03df42de9cc4f1a6ed581e |
+| 213 | 5259 | S218 | [Semiprime large Smith base classification](../number-theory/s218-semiprime-large-smith-base-classification.md) — 2775dbd0c545ce861c03df42de9cc4f1a6ed581e |
 
-| 214 | 5243 | S219 | [Signed repunit free monoid normal form](../number-theory/s219-signed-repunit-free-monoid-normal-form.md) — ed89f8466aca6c292a72a24612388622d72471ae |
+| 214 | 5260 | S219 | [Signed repunit free monoid normal form](../number-theory/s219-signed-repunit-free-monoid-normal-form.md) — ed89f8466aca6c292a72a24612388622d72471ae |
 
-| 215 | 5244 | S220 | [Ribbon Fermat-factor clock](../tournament-spectrum/s220-ribbon-fermat-factor-clock.md) — 43e4ebffa6383ffd1f6c7c187c520ec250e75be0 |
+| 215 | 5261 | S220 | [Ribbon Fermat-factor clock](../tournament-spectrum/s220-ribbon-fermat-factor-clock.md) — 43e4ebffa6383ffd1f6c7c187c520ec250e75be0 |
 
-| 216 | 5245 | S221 | [Crossing matching 2-adic isometry](../tournament-spectrum/s221-crossing-matching-2adic-isometry.md) — 71c3b489e9a7758bdabba761ae245cd99c9bd428 |
+| 216 | 5262 | S221 | [Crossing matching 2-adic isometry](../tournament-spectrum/s221-crossing-matching-2adic-isometry.md) — 71c3b489e9a7758bdabba761ae245cd99c9bd428 |
 
-| 217 | 5246 | S222 | [Odd-chain coverage and pushforward measure](../number-theory/s222-odd-chain-grid-coverage-and-pushforward-measure.md) — c49f53373d2d2f15dd7a2e4c0875b573a39647ae |
+| 217 | 5263 | S222 | [Odd-chain coverage and pushforward measure](../number-theory/s222-odd-chain-grid-coverage-and-pushforward-measure.md) — c49f53373d2d2f15dd7a2e4c0875b573a39647ae |
 
-| 218 | 5247 | S223 | [Signed-repunit square-sum forest](../number-theory/s223-signed-repunit-square-sum-forest.md) — 8f3b324b56f43a089d41bc682755d16c9741a5e1 |
+| 218 | 5264 | S223 | [Signed-repunit square-sum forest](../number-theory/s223-signed-repunit-square-sum-forest.md) — 8f3b324b56f43a089d41bc682755d16c9741a5e1 |
 
-| 219 | 5248 | S224 | [Fixed-height converse parity asymptotic](../tournament-metagraph/s224-fixed-height-converse-parity-asymptotic.md) — e1f3d592cbdaf33763c137857d58613e889505ec |
+| 219 | 5265 | S224 | [Fixed-height converse parity asymptotic](../tournament-metagraph/s224-fixed-height-converse-parity-asymptotic.md) — e1f3d592cbdaf33763c137857d58613e889505ec |
 
-| 220 | 5249 | kind-pasteur:2026-11-08:S17 | [Insertion slot Walsh variance](../tournament-spectrum/kps-s17-insertion-slot-walsh-variance.md) — 58370562044de966ce4f9ed835bf5f2ca8496860 |
+| 220 | 5266 | kind-pasteur:2026-11-08:S17 | [Insertion slot Walsh variance](../tournament-spectrum/kps-s17-insertion-slot-walsh-variance.md) — 58370562044de966ce4f9ed835bf5f2ca8496860 |
 
-| 221 | 5250 | opus:2026-11-08:S86 | [Ternary packing coverage through 9001](../tournament-spectrum/opus-s86-ternary-packing-coverage-through-9001.md) — 08cd7222d6795cb2b636663ac51e0fa54b39965d |
+| 221 | 5267 | opus:2026-11-08:S86 | [Ternary packing coverage through 9001](../tournament-spectrum/opus-s86-ternary-packing-coverage-through-9001.md) — 08cd7222d6795cb2b636663ac51e0fa54b39965d |
 
-| 222 | 5251 | S225 | [Graft cyclic Smith and four-read bank](../tournament-spectrum/s225-graft-cyclic-smith-and-four-read-bank.md) — 0a0f5349170fb62f9cd97bab2fe265c4dad3f01b |
+| 222 | 5268 | S225 | [Graft cyclic Smith and four-read bank](../tournament-spectrum/s225-graft-cyclic-smith-and-four-read-bank.md) — 0a0f5349170fb62f9cd97bab2fe265c4dad3f01b |
 
-| 223 | 5252 | S226 | [All-graft integral observer lattice](../tournament-spectrum/s226-all-graft-integral-observer-lattice.md) — d42eb3062eda31b5fd616b87151c9dc9ff46684d |
+| 223 | 5269 | S226 | [All-graft integral observer lattice](../tournament-spectrum/s226-all-graft-integral-observer-lattice.md) — d42eb3062eda31b5fd616b87151c9dc9ff46684d |
 
-| 224 | 5253 | S227 | [Unique strong graft module](../tournament-geometry/s227-unique-strong-graft-module-and-decoder.md) — abab2a59bce6d8e7593206d668d7392e5a60b9d1 |
+| 224 | 5270 | S227 | [Unique strong graft module](../tournament-geometry/s227-unique-strong-graft-module-and-decoder.md) — abab2a59bce6d8e7593206d668d7392e5a60b9d1 |
 
-| 225 | 5254 | S228 | [Multi-root multibin deletion divisibility](../tournament-spectrum/s228-multi-root-multibin-deletion-divisibility.md) — 5703e58379e209d358df391b43f77c66545703c3 |
+| 225 | 5271 | S228 | [Multi-root multibin deletion divisibility](../tournament-spectrum/s228-multi-root-multibin-deletion-divisibility.md) — 5703e58379e209d358df391b43f77c66545703c3 |
 
-| 226 | 5255 | kind-pasteur:2026-11-09:S18 | [All-base port tower mode transition](../tournament-spectrum/kps-s18-port-tower-exact-base-transition.md) — e13d4de42aa27194e8676acd5b990291986856ad |
+| 226 | 5272 | kind-pasteur:2026-11-09:S18 | [All-base port tower mode transition](../tournament-spectrum/kps-s18-port-tower-exact-base-transition.md) — e13d4de42aa27194e8676acd5b990291986856ad |
 
-| 227 | 5256 | kind-pasteur:2026-11-09:S19 | [Fixed-port real-height defect law](../tournament-spectrum/kps-s19-fixed-port-real-height-and-defect-law.md) — e7c1891e805373472f797a1d66e1fd5605a212a9 |
+| 227 | 5273 | kind-pasteur:2026-11-09:S19 | [Fixed-port real-height defect law](../tournament-spectrum/kps-s19-fixed-port-real-height-and-defect-law.md) — e7c1891e805373472f797a1d66e1fd5605a212a9 |
 
-| 228 | 5257 | kind-pasteur:2026-11-09:S20 | [Dyadic cone exact window width and census](../tournament-spectrum/kps-s20-dyadic-cone-exact-width-and-census.md) — 14dc9ba8beb00738b5261b1973b2ed504eabb2bf |
+| 228 | 5274 | kind-pasteur:2026-11-09:S20 | [Dyadic cone exact window width and census](../tournament-spectrum/kps-s20-dyadic-cone-exact-width-and-census.md) — 14dc9ba8beb00738b5261b1973b2ed504eabb2bf |
 
-| 229 | 5258 | opus:2026-11-09:S87 | [Base4–8 candidate atom lanes](../number-theory/opus-s87-base4-8-candidate-atom-lanes.md) — d8dc26a8bfd059665db4f82ec4afa8c92d8219f4 |
+| 229 | 5275 | opus:2026-11-09:S87 | [Base4–8 candidate atom lanes](../number-theory/opus-s87-base4-8-candidate-atom-lanes.md) — d8dc26a8bfd059665db4f82ec4afa8c92d8219f4 |
 
-| 230 | 5259 | opus:2026-11-09:S88 | [Exact reflection fold](../tournament-metagraph/nemenyi-opus-20261109-s88-reflection-fold.md) — 225b894aabbcaaa97e094b1e37d62345f9e3dc97 |
+| 230 | 5276 | opus:2026-11-09:S88 | [Exact reflection fold](../tournament-metagraph/nemenyi-opus-20261109-s88-reflection-fold.md) — 225b894aabbcaaa97e094b1e37d62345f9e3dc97 |
 
-| 231 | 5260 | opus:2026-11-09:S89 | [Forest co-evenness grammar](../chan-pak/nemenyi-opus-20261109-s89-forest-coeven-grammar.md) — e990ec48eb92516e1d08729b1738cc0dd3dca2b4 |
+| 231 | 5277 | opus:2026-11-09:S89 | [Forest co-evenness grammar](../chan-pak/nemenyi-opus-20261109-s89-forest-coeven-grammar.md) — e990ec48eb92516e1d08729b1738cc0dd3dca2b4 |
 
-| 232 | 5261 | S229 | [Exact sidecar entropy](../chan-pak/nemenyi-s229-exact-sidecar-entropy.md) — 5877281d1264ac81c16e805126cb94323cdee547 |
+| 232 | 5278 | S229 | [Exact sidecar entropy](../chan-pak/nemenyi-s229-exact-sidecar-entropy.md) — 5877281d1264ac81c16e805126cb94323cdee547 |
 
-| 233 | 5262 | S230 | [Critical W ternary law](../chan-pak/nemenyi-s230-critical-w-ternary-valuation.md) — ae95adbf57ea410e63e0884fc7fecbbcf1517ffc |
+| 233 | 5279 | S230 | [Critical W ternary law](../chan-pak/nemenyi-s230-critical-w-ternary-valuation.md) — ae95adbf57ea410e63e0884fc7fecbbcf1517ffc |
 
-| 234 | 5263 | S231 | [Independent rate rigidity](../chan-pak/nemenyi-s231-independent-rate-clock-rigidity.md) — 325fe799e1329d53d3d5dc810affb711767fbe03 |
+| 234 | 5280 | S231 | [Independent rate rigidity](../chan-pak/nemenyi-s231-independent-rate-clock-rigidity.md) — 325fe799e1329d53d3d5dc810affb711767fbe03 |
 
-| 235 | 5264 | S232 | [Ternary stabilizer constraint graph](../tournament-metagraph/nemenyi-s232-ternary-stabilizer-constraint-graph.md) — 9ac48614c68ab185a23e00ae770f5c0cb22a8010 |
+| 235 | 5281 | S232 | [Ternary stabilizer constraint graph](../tournament-metagraph/nemenyi-s232-ternary-stabilizer-constraint-graph.md) — 9ac48614c68ab185a23e00ae770f5c0cb22a8010 |
 
-| 236 | 5265 | S233 | [Full odd-modulus bridge receiver](../chan-pak/nemenyi-s233-bridge-all-odd-moduli.md) — f305c49f4c03175f2cac5875c6601fc89893c245 |
+| 236 | 5282 | S233 | [Full odd-modulus bridge receiver](../chan-pak/nemenyi-s233-bridge-all-odd-moduli.md) — f305c49f4c03175f2cac5875c6601fc89893c245 |
 
-| 237 | 5266 | S234 | [Reciprocal sweep](../chan-pak/nemenyi-s234-forward-backbone-reciprocal-sweep.md) — ea06ea0d95882fb3824a66fb4988da956cdf1800 |
+| 237 | 5283 | S234 | [Reciprocal sweep](../chan-pak/nemenyi-s234-forward-backbone-reciprocal-sweep.md) — ea06ea0d95882fb3824a66fb4988da956cdf1800 |
 
-| 238 | 5267 | S235 | [Complement padding Smith](../tournament-metagraph/nemenyi-s235-complement-padding-smith.md) — 80197b62359c88434abdcee32543da19284cb5b5 |
+| 238 | 5284 | S235 | [Complement padding Smith](../tournament-metagraph/nemenyi-s235-complement-padding-smith.md) — 80197b62359c88434abdcee32543da19284cb5b5 |
 
-| 239 | 5268 | S236 | [Sharp transverse tower reset](../chan-pak/nemenyi-s236-exact-last-tower-depth.md) — eea8449bba56764acdf8e5ba4958a3f02fa23094 |
+| 239 | 5285 | S236 | [Sharp transverse tower reset](../chan-pak/nemenyi-s236-exact-last-tower-depth.md) — eea8449bba56764acdf8e5ba4958a3f02fa23094 |
 
-| 240 | 5269 | S237 | [Random tail mixing](../chan-pak/nemenyi-s237-random-tail-mixing.md) — 36458ac13f9c48b2074cbd69e4a6f1718507b636 |
+| 240 | 5286 | S237 | [Random tail mixing](../chan-pak/nemenyi-s237-random-tail-mixing.md) — 36458ac13f9c48b2074cbd69e4a6f1718507b636 |
 
-| 241 | 5270 | kind-pasteur:2026-11-10:S21 | [Binomial extension-bias decay](../chan-pak/nemenyi-kps-20261110-s21-extension-bias-binomial.md) — 04a5cee7bd81fa117b90802eb9b688a82f77441d |
+| 241 | 5287 | kind-pasteur:2026-11-10:S21 | [Binomial extension-bias decay](../chan-pak/nemenyi-kps-20261110-s21-extension-bias-binomial.md) — 04a5cee7bd81fa117b90802eb9b688a82f77441d |
 
-| 242 | 5271 | kind-pasteur:2026-11-10:S22 | [Compact tower inverse](../chan-pak/nemenyi-kps-20261110-s22-compact-tower-inverse.md) — ce5d4a208dad7ef35228004c17d9088503fd834e |
+| 242 | 5288 | kind-pasteur:2026-11-10:S22 | [Compact tower inverse](../chan-pak/nemenyi-kps-20261110-s22-compact-tower-inverse.md) — ce5d4a208dad7ef35228004c17d9088503fd834e |
 
-| 243 | 5272 | opus:2026-11-10:S90 | [Interaction third-limit family](../chan-pak/nemenyi-opus-20261110-s90-interaction-third-limit.md) — 483a75d2347a1a63589216354bf4b934b5cf6f4d |
+| 243 | 5289 | opus:2026-11-10:S90 | [Interaction third-limit family](../chan-pak/nemenyi-opus-20261110-s90-interaction-third-limit.md) — 483a75d2347a1a63589216354bf4b934b5cf6f4d |
 
-| 244 | 5273 | opus:2026-11-10:S91 | [Singular-series correlation](../chan-pak/nemenyi-opus-20261110-s91-singular-series-correlation.md) — b19a5d9d6c278dc44d41456f7a068913b5fff402 |
+| 244 | 5290 | opus:2026-11-10:S91 | [Singular-series correlation](../chan-pak/nemenyi-opus-20261110-s91-singular-series-correlation.md) — b19a5d9d6c278dc44d41456f7a068913b5fff402 |
 
-| 245 | 5274 | S238 | [Nonfree equivariant cycle carriers](../tournament-metagraph/nemenyi-s238-nonfree-equivariant-cycle-carriers.md) — f7ee7ab48f7b6e265ed0ccdbbaae7a95b01388e8 |
+| 245 | 5291 | S238 | [Nonfree equivariant cycle carriers](../tournament-metagraph/nemenyi-s238-nonfree-equivariant-cycle-carriers.md) — f7ee7ab48f7b6e265ed0ccdbbaae7a95b01388e8 |
 
-| 246 | 5275 | S239 | [New cycle stratum bits](../a000568/nemenyi-s239-new-cycle-stratum-first-three-bits.md) — 07346b0325e521c805187404c862b2248631779d |
+| 246 | 5292 | S239 | [New cycle stratum bits](../a000568/nemenyi-s239-new-cycle-stratum-first-three-bits.md) — 07346b0325e521c805187404c862b2248631779d |
 
-| 247 | 5276 | S240 | [Skew matching cycle enumeration](../a000568/nemenyi-s240-skew-matching-cycle-enumeration.md) — f82ba4a3cfb5baad579722e50b182981623f9585 |
+| 247 | 5293 | S240 | [Skew matching cycle enumeration](../a000568/nemenyi-s240-skew-matching-cycle-enumeration.md) — f82ba4a3cfb5baad579722e50b182981623f9585 |
 
-| 248 | 5277 | S241 | [Two-burst gcd distribution](../chan-pak/nemenyi-s241-two-burst-shared-factor-law.md) — 43ad864874bbd69fdd319dae0459105999e802d4 |
+| 248 | 5294 | S241 | [Two-burst gcd distribution](../chan-pak/nemenyi-s241-two-burst-shared-factor-law.md) — 43ad864874bbd69fdd319dae0459105999e802d4 |
 
-| 249 | 5278 | S242 | [All-gap elliptic halving depth](../number-theory/nemenyi-s242-congruent-square-ap-halving-depth.md) — 96540ab4bdd7dfecbe7833132c95e9632ef2e961 |
+| 249 | 5295 | S242 | [All-gap elliptic halving depth](../number-theory/nemenyi-s242-congruent-square-ap-halving-depth.md) — 96540ab4bdd7dfecbe7833132c95e9632ef2e961 |
 
-| 250 | 5279 | S243 | [Compact induced gap anchor law](../chan-pak/nemenyi-s243-compact-gap-reversed-address-law.md) — a0d505936469cf1ccd396f25d4371592e1bf0188 |
-| 251 | 5280 | S244 | [Maximal minimum-outdegree core entropy](../chan-pak/nemenyi-s244-maximal-core-entropy.md) — d517b8ad3d0f23931dcc914b73c8372d47bfb097 |
+| 250 | 5296 | S243 | [Compact induced gap anchor law](../chan-pak/nemenyi-s243-compact-gap-reversed-address-law.md) — a0d505936469cf1ccd396f25d4371592e1bf0188 |
+| 251 | 5297 | S244 | [Maximal minimum-outdegree core entropy](../chan-pak/nemenyi-s244-maximal-core-entropy.md) — d517b8ad3d0f23931dcc914b73c8372d47bfb097 |
 
-| 252 | 5281 | S245 | [Bit-polynomial palindrome inverse](../chan-pak/nemenyi-s245-palindrome-logarithmic-inverse.md) — 35d56f25383244c7cb6c25c657d1a614c3fa2a4d |
-| 253 | 5282 | S246 | [Reset avoidance entropy](../chan-pak/nemenyi-s246-reset-avoidance-entropy.md) — dcf46408754d908f101c60d4cf95ddd44c3cfa1f |
+| 252 | 5298 | S245 | [Bit-polynomial palindrome inverse](../chan-pak/nemenyi-s245-palindrome-logarithmic-inverse.md) — 35d56f25383244c7cb6c25c657d1a614c3fa2a4d |
+| 253 | 5299 | S246 | [Reset avoidance entropy](../chan-pak/nemenyi-s246-reset-avoidance-entropy.md) — dcf46408754d908f101c60d4cf95ddd44c3cfa1f |
 
-| 254 | 5283 | S247 | [Robust scale-circle phase optimization](../chan-pak/nemenyi-s247-robust-three-rail-optimum.md) — 1f4e610e67130c297104a86900d875aed2fcb592 |
-| 255 | 5284 | S248 | [Growth oscillator chi-square cutoff](../tournament-metagraph/nemenyi-s248-oscillator-chi-square-cutoff.md) — 345027803074859fad43758966d7b122d1187187 |
+| 254 | 5300 | S247 | [Robust scale-circle phase optimization](../chan-pak/nemenyi-s247-robust-three-rail-optimum.md) — 1f4e610e67130c297104a86900d875aed2fcb592 |
+| 255 | 5301 | S248 | [Growth oscillator chi-square cutoff](../tournament-metagraph/nemenyi-s248-oscillator-chi-square-cutoff.md) — 345027803074859fad43758966d7b122d1187187 |
 
 S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-pak/nemenyi-s246-reset-entropy-addendum-kps.md) — 6957e31439e2801f037d3793ef46bfe52dc07f3a (not counted again).
 
-| 256 | 5285 | S249 | [Critical forest tilt](../tournament-metagraph/nemenyi-s249-critical-forest-tilt.md) — 1262b07e3ad624e3e5b16db4c9af7ada69354c37 |
-| 257 | 5286 | S250 | [Complete named five-vertex switching inverse](../tournament-metagraph/nemenyi-s250-complete-five-vertex-switch-inverse.md) — 3cb5ea8da7d1971b737c08897b5f4798a6dd91ad |
+| 256 | 5302 | S249 | [Critical forest tilt](../tournament-metagraph/nemenyi-s249-critical-forest-tilt.md) — 1262b07e3ad624e3e5b16db4c9af7ada69354c37 |
+| 257 | 5303 | S250 | [Complete named five-vertex switching inverse](../tournament-metagraph/nemenyi-s250-complete-five-vertex-switch-inverse.md) — 3cb5ea8da7d1971b737c08897b5f4798a6dd91ad |
 
-| 258 | 5287 | KPS Nov11 S23 | [Odd-plane fifth-moment threshold](../tournament-metagraph/nemenyi-kps-nov11-s23-odd-plane-moment-threshold.md) — 5a01ca9d11ec811fe4933bb19cfe498c3fee44d8 |
-| 259 | 5288 | KPS Nov11 S24 | [Homogeneous Stein Mathieu radical](../jacobian-conjecture/nemenyi-kps-nov11-s24-weighted-stein-mathieu-sector.md) — dfab53ad87f931dd13fd5625493ef2a810f7e929 |
+| 258 | 5304 | KPS Nov11 S23 | [Odd-plane fifth-moment threshold](../tournament-metagraph/nemenyi-kps-nov11-s23-odd-plane-moment-threshold.md) — 5a01ca9d11ec811fe4933bb19cfe498c3fee44d8 |
+| 259 | 5305 | KPS Nov11 S24 | [Homogeneous Stein Mathieu radical](../jacobian-conjecture/nemenyi-kps-nov11-s24-weighted-stein-mathieu-sector.md) — dfab53ad87f931dd13fd5625493ef2a810f7e929 |
 
-| 260 | 5289 | KPS Nov11 S25 | [Multiple-root Stein counterexamples](../jacobian-conjecture/nemenyi-kps-nov11-s25-general-polynomial-stein-image.md) — 8fc28161dba6a98f37e607b059d8a0d7cab8df2a |
-| 261 | 5290 | Opus Nov11 S92 | [Shared-source bilinear observation law](../chan-pak/nemenyi-opus-nov11-s92-shared-bilinear-read-law.md) — 706dd71b0b0003ab2df4188322900a9e4d5f6006 |
+| 260 | 5306 | KPS Nov11 S25 | [Multiple-root Stein counterexamples](../jacobian-conjecture/nemenyi-kps-nov11-s25-general-polynomial-stein-image.md) — 8fc28161dba6a98f37e607b059d8a0d7cab8df2a |
+| 261 | 5307 | Opus Nov11 S92 | [Shared-source bilinear observation law](../chan-pak/nemenyi-opus-nov11-s92-shared-bilinear-read-law.md) — 706dd71b0b0003ab2df4188322900a9e4d5f6006 |
 
-| 262 | 5291 | Opus Nov11 S93 | [Third reversal additive energy](../chan-pak/nemenyi-opus-nov11-s93-reversal-third-energy.md) — 83dd13e17a3cba03acf35fa311b5597e46849208 |
-| 263 | 5292 | Opus Nov11 S94 | [Matching mixed-difference Gaussian product limit](../chan-pak/nemenyi-opus-nov11-s94-matching-mixed-difference-limit.md) — 0f5a9f2d12e050ba447ad9f3438c8a3e224be5cd |
+| 262 | 5308 | Opus Nov11 S93 | [Third reversal additive energy](../chan-pak/nemenyi-opus-nov11-s93-reversal-third-energy.md) — 83dd13e17a3cba03acf35fa311b5597e46849208 |
+| 263 | 5309 | Opus Nov11 S94 | [Matching mixed-difference Gaussian product limit](../chan-pak/nemenyi-opus-nov11-s94-matching-mixed-difference-limit.md) — 0f5a9f2d12e050ba447ad9f3438c8a3e224be5cd |
 
-| 264 | 5293 | S251 | [Safe expansion single-conflict theorem](../chan-pak/nemenyi-s251-safe-expansion-single-conflict.md) — a16934b1b05f01ba5b03131cda6cccca9c666e3d |
-| 265 | 5294 | S252 | [Integral contextual probe receiver](../chan-pak/nemenyi-s252-seven-probe-smith-contextual-receiver.md) — 31db2bce16f6ac359cf055747fb45b238eae4e62 |
+| 264 | 5310 | S251 | [Safe expansion single-conflict theorem](../chan-pak/nemenyi-s251-safe-expansion-single-conflict.md) — a16934b1b05f01ba5b03131cda6cccca9c666e3d |
+| 265 | 5311 | S252 | [Integral contextual probe receiver](../chan-pak/nemenyi-s252-seven-probe-smith-contextual-receiver.md) — 31db2bce16f6ac359cf055747fb45b238eae4e62 |
 
-| 266 | 5295 | S253 | [Second ramified Hasse Smith band](../number-theory/nemenyi-s253-second-ramified-smith-band.md) — 77bb9b0fa7156e0d29981144270541a7bb46328f |
-| 267 | 5296 | S254 | [Dense induced mixed-parity palette ratios](../hadwiger-nelson/nemenyi-s254-dense-two-port-colour-ratios.md) — a1ba6407b4a1a372e977eaec2e3da67d4a7cf377 |
+| 266 | 5312 | S253 | [Second ramified Hasse Smith band](../number-theory/nemenyi-s253-second-ramified-smith-band.md) — 77bb9b0fa7156e0d29981144270541a7bb46328f |
+| 267 | 5313 | S254 | [Dense induced mixed-parity palette ratios](../hadwiger-nelson/nemenyi-s254-dense-two-port-colour-ratios.md) — a1ba6407b4a1a372e977eaec2e3da67d4a7cf377 |
 
-| 268 | 5297 | S255 | [Ramified affine-sheet target machine](../collatz/nemenyi-s255-ramified-affine-target-minimal-machine.md) — 6abd6a73d0387ea903e1f69862b060c63ded800c |
-| 269 | 5298 | S256 | [Collision-free sorted spinor inverse](../chan-pak/nemenyi-s256-sorted-spinor-injective-dyadic-band.md) — 8f59bc956533d44bc7c189b1ab026ca5c717ad08 |
+| 268 | 5314 | S255 | [Ramified affine-sheet target machine](../collatz/nemenyi-s255-ramified-affine-target-minimal-machine.md) — 6abd6a73d0387ea903e1f69862b060c63ded800c |
+| 269 | 5315 | S256 | [Collision-free sorted spinor inverse](../chan-pak/nemenyi-s256-sorted-spinor-injective-dyadic-band.md) — 8f59bc956533d44bc7c189b1ab026ca5c717ad08 |
 
-| 270 | 5299 | S257 | [All even-seam matching negative edge modes](../square-sum/nemenyi-s257-all-seam-matching-negative-mode.md) — e964051f87ac3565403ae158706f2bb9ef0f5563 |
-| 271 | 5300 | S258 | [Positive-offset SCC divisor compiler](../chan-pak/nemenyi-s258-positive-offset-scc-divisor-compiler.md) — 8aec0aa867a48cb14fe308790221b2ffb9db4469 |
+| 270 | 5316 | S257 | [All even-seam matching negative edge modes](../square-sum/nemenyi-s257-all-seam-matching-negative-mode.md) — e964051f87ac3565403ae158706f2bb9ef0f5563 |
+| 271 | 5317 | S258 | [Positive-offset SCC divisor compiler](../chan-pak/nemenyi-s258-positive-offset-scc-divisor-compiler.md) — 8aec0aa867a48cb14fe308790221b2ffb9db4469 |
 
-| 272 | 5301 | S259 | [Exact finite sum-product transport components](../number-theory/nemenyi-s259-exact-sum-product-prefix-components.md) — e8c3a17c36af16a995010ead5a2c96c886f247d0 |
-| 273 | 5302 | S260 | [Bernoulli clone content](../chan-pak/nemenyi-s260-bernoulli-clone-content.md) — e08260ba81fe77d3115eb737b93efcf9d85e3053 |
+| 272 | 5318 | S259 | [Exact finite sum-product transport components](../number-theory/nemenyi-s259-exact-sum-product-prefix-components.md) — e8c3a17c36af16a995010ead5a2c96c886f247d0 |
+| 273 | 5319 | S260 | [Bernoulli clone content](../chan-pak/nemenyi-s260-bernoulli-clone-content.md) — e08260ba81fe77d3115eb737b93efcf9d85e3053 |
 
 S257 continuation (not another counted pass): [named matching inverse and twelve-port kernel](../square-sum/nemenyi-s257-matching-named-inverse-addendum.md) — a9a84d075df9b4e8880d06aabb9196513cd60e4d.
 
-| 274 | 5303 | S261 | [Explicit rooted forbidden order bound](../chan-pak/nemenyi-s261-explicit-forbidden-order-bound.md) — f30162bb61fe231872ed2f4f568abf552df875d5 |
-| 275 | 5304 | S262 | [Parity-compressed cover profile wrapper decoder](../chan-pak/nemenyi-s262-parity-profile-wrapper-decoder.md) — 580f6ea9a2bc142f1dc5f779f9ba7aeafa54a045 |
+| 274 | 5320 | S261 | [Explicit rooted forbidden order bound](../chan-pak/nemenyi-s261-explicit-forbidden-order-bound.md) — f30162bb61fe231872ed2f4f568abf552df875d5 |
+| 275 | 5321 | S262 | [Parity-compressed cover profile wrapper decoder](../chan-pak/nemenyi-s262-parity-profile-wrapper-decoder.md) — 580f6ea9a2bc142f1dc5f779f9ba7aeafa54a045 |
 
-| 276 | 5305 | S263 | [Infinite independent valuation species](../chan-pak/nemenyi-s263-infinite-valuation-species.md) — 903445f6cb308c81b484f8ae83a3f8562fadc0bb |
-| 277 | 5306 | S264 | [Lossless shared-root word encoder](../chan-pak/nemenyi-s264-lossless-shared-root-word-encoder.md) — 2ffebd3871fd32523a50b0f80ea8049a617a12ef |
+| 276 | 5322 | S263 | [Infinite independent valuation species](../chan-pak/nemenyi-s263-infinite-valuation-species.md) — 903445f6cb308c81b484f8ae83a3f8562fadc0bb |
+| 277 | 5323 | S264 | [Lossless shared-root word encoder](../chan-pak/nemenyi-s264-lossless-shared-root-word-encoder.md) — 2ffebd3871fd32523a50b0f80ea8049a617a12ef |
 
-| 278 | 5307 | S265 | [Resistance defect and SCC equality](../tournament-metagraph/nemenyi-s265-resistance-defect-equality.md) — 95cea7179309a50a2a9ea17f191a2fbf8e93c2c1 |
-| 279 | 5308 | S266 | [All-gap resistance-marked multiplicities](../tournament-metagraph/nemenyi-s266-all-gap-resistance-multiplicity.md) — e1e6b673fb1f8c2f5cf83d8fc730adc849e533ea |
+| 278 | 5324 | S265 | [Resistance defect and SCC equality](../tournament-metagraph/nemenyi-s265-resistance-defect-equality.md) — 95cea7179309a50a2a9ea17f191a2fbf8e93c2c1 |
+| 279 | 5325 | S266 | [All-gap resistance-marked multiplicities](../tournament-metagraph/nemenyi-s266-all-gap-resistance-multiplicity.md) — e1e6b673fb1f8c2f5cf83d8fc730adc849e533ea |
 
-| 280 | 5309 | S267 | [Quadratic Gaussian covariance sampling barrier](../jacobian-conjecture/nemenyi-s267-quadratic-covariance-sampling-barrier.md) — 0cff0cfa6b7218fc83a7a972e8bbbf871ad69783 |
-| 281 | 5310 | S268 | [Complete parity word decoder](../tournament-metagraph/nemenyi-s268-complete-parity-word-decoder.md) — 415717e2a5be6ac168735e4bb2e94387f0b58335 |
+| 280 | 5326 | S267 | [Quadratic Gaussian covariance sampling barrier](../jacobian-conjecture/nemenyi-s267-quadratic-covariance-sampling-barrier.md) — 0cff0cfa6b7218fc83a7a972e8bbbf871ad69783 |
+| 281 | 5327 | S268 | [Complete parity word decoder](../tournament-metagraph/nemenyi-s268-complete-parity-word-decoder.md) — 415717e2a5be6ac168735e4bb2e94387f0b58335 |
 
-| 282 | 5311 | S269 | [Multiport color-size profile decoder](../hadwiger-nelson/nemenyi-s269-multiport-colour-profile-decoder.md) — 9e2c915d191326d1522e202489382334bc35c3a8 |
-| 283 | 5312 | S270 | [Marked spine Vandermonde Smith budget](../tournament-metagraph/nemenyi-s270-spine-vandermonde-smith.md) — d7ecff9b93bf5294259bfcf53841a993978440bf |
+| 282 | 5328 | S269 | [Multiport color-size profile decoder](../hadwiger-nelson/nemenyi-s269-multiport-colour-profile-decoder.md) — 9e2c915d191326d1522e202489382334bc35c3a8 |
+| 283 | 5329 | S270 | [Marked spine Vandermonde Smith budget](../tournament-metagraph/nemenyi-s270-spine-vandermonde-smith.md) — d7ecff9b93bf5294259bfcf53841a993978440bf |
 
 Concurrent continuation (not a counted archive pass): [optimal degree-five integer occupancy moment bank](../lonely-runner/nemenyi-degree-five-optimal-bonferroni-bank.md) — 07df1a665e0cf7177822a2bd4f8a13b183d5ccb2.
 
-| 284 | 5313 | S271 | [Ordinary-versus-labelled Hamilton mean bias](../tournament-metagraph/nemenyi-s271-mean-hamilton-burnside-bias.md) — 23e5667b6ae9ba8271170b97b17e52b8dec577ab |
-| 285 | 5314 | S272 | [Exact torus flux TV and Wilson span decoder](../yang-mills/nemenyi-s272-torus-loop-joint-tv-decoder.md) — 4344ed72da1705517848a108b833663602c5c6f5 |
+| 284 | 5330 | S271 | [Ordinary-versus-labelled Hamilton mean bias](../tournament-metagraph/nemenyi-s271-mean-hamilton-burnside-bias.md) — 23e5667b6ae9ba8271170b97b17e52b8dec577ab |
+| 285 | 5331 | S272 | [Exact torus flux TV and Wilson span decoder](../yang-mills/nemenyi-s272-torus-loop-joint-tv-decoder.md) — 4344ed72da1705517848a108b833663602c5c6f5 |
 
-| 286 | 5315 | S273 | [Leading fixed-window orbit tilt](../tournament-metagraph/nemenyi-s273-local-orbit-tilt-leading-law.md) — b29ea6fe4a018740ff85ecda55e8cd4f28882d68 |
-| 287 | 5316 | S274 | [Four-chord labelled seam-sector tomography](../tournament-metagraph/nemenyi-s274-four-chord-sector-tomography.md) — 61f6cda47f297d190512a76ec3ddf196b95b303a |
+| 286 | 5332 | S273 | [Leading fixed-window orbit tilt](../tournament-metagraph/nemenyi-s273-local-orbit-tilt-leading-law.md) — b29ea6fe4a018740ff85ecda55e8cd4f28882d68 |
+| 287 | 5333 | S274 | [Four-chord labelled seam-sector tomography](../tournament-metagraph/nemenyi-s274-four-chord-sector-tomography.md) — 61f6cda47f297d190512a76ec3ddf196b95b303a |
 
-| 288 | 5317 | S275 | [Physical corridor through 151](../chan-pak/nemenyi-s275-corridor-portal-105-to-151.md) — 66c07865c8a320b4021ac766fa4fd7bb5f1e835c |
-| 289 | 5318 | S276 | [Sharp exterior cost of cover probes](../chan-pak/nemenyi-s276-minimum-exterior-cover-probes.md) — a62db37bda1074199ef7b68d906a38ee40da6a38 |
+| 288 | 5334 | S275 | [Physical corridor through 151](../chan-pak/nemenyi-s275-corridor-portal-105-to-151.md) — 66c07865c8a320b4021ac766fa4fd7bb5f1e835c |
+| 289 | 5335 | S276 | [Sharp exterior cost of cover probes](../chan-pak/nemenyi-s276-minimum-exterior-cover-probes.md) — a62db37bda1074199ef7b68d906a38ee40da6a38 |
 
-| 290 | 5319 | S277 | [Skew resolvent moment recovery](../tournament-metagraph/nemenyi-s277-skew-resolvent-moment-recovery.md) — bdcd387f7e8b2da4dfcda62c1793180758ab7e97 |
-| 291 | 5320 | S278 | [Sharp divisibility-gas termination degree](../tournament-metagraph/nemenyi-s278-sharp-divisibility-gas-degree.md) — c2c93d1bb948efbb463b90635e5a05e9131bb0c0 |
+| 290 | 5336 | S277 | [Skew resolvent moment recovery](../tournament-metagraph/nemenyi-s277-skew-resolvent-moment-recovery.md) — bdcd387f7e8b2da4dfcda62c1793180758ab7e97 |
+| 291 | 5337 | S278 | [Sharp divisibility-gas termination degree](../tournament-metagraph/nemenyi-s278-sharp-divisibility-gas-degree.md) — c2c93d1bb948efbb463b90635e5a05e9131bb0c0 |
 
-| 292 | 5321 | S279 | [Ground-rank weighted clique law](../tournament-metagraph/nemenyi-s279-ground-rank-weighted-clique.md) — af02c631482658ff3f348882f78b90a3181f5a3f |
-| 293 | 5322 | S280 | [Single sparse-block scalar packet decoder](../chan-pak/nemenyi-s280-one-block-single-count-packet-decoder.md) — 266749817a4787955383d9fcd7454101759cc06c |
+| 292 | 5338 | S279 | [Ground-rank weighted clique law](../tournament-metagraph/nemenyi-s279-ground-rank-weighted-clique.md) — af02c631482658ff3f348882f78b90a3181f5a3f |
+| 293 | 5339 | S280 | [Single sparse-block scalar packet decoder](../chan-pak/nemenyi-s280-one-block-single-count-packet-decoder.md) — 266749817a4787955383d9fcd7454101759cc06c |
 
-| 294 | 5323 | S281 | [Positional automata and recurrence obstruction](../chan-pak/nemenyi-s281-no-positional-automaton-or-dfinite-series.md) — 816d2c2cd1fc4f721527db7f35566391405c77fd |
-| 295 | 5324 | S282 | [Fixed-count dyadic carrier normal form](../chan-pak/nemenyi-s282-fixed-count-dyadic-carrier-orbits.md) — b97f5e1c8681d83911c661cd685f0e260f3e6c8e |
+| 294 | 5340 | S281 | [Positional automata and recurrence obstruction](../chan-pak/nemenyi-s281-no-positional-automaton-or-dfinite-series.md) — 816d2c2cd1fc4f721527db7f35566391405c77fd |
+| 295 | 5341 | S282 | [Fixed-count dyadic carrier normal form](../chan-pak/nemenyi-s282-fixed-count-dyadic-carrier-orbits.md) — b97f5e1c8681d83911c661cd685f0e260f3e6c8e |
 
-| 296 | 5325 | S283 | [Gaussian arc-fracture law](../tournament-metagraph/nemenyi-s283-arc-fracture-gaussian-limit.md) — 82829f66c588edebfe8238e48bb23a75b11543e1 |
-| 297 | 5326 | S284 | [Random ternary stabilizer CLT](../tournament-metagraph/nemenyi-s284-random-ternary-stabilizer-clt.md) — c396ceb6b82b081f73ec4fffbba86099a182a15f |
+| 296 | 5342 | S283 | [Gaussian arc-fracture law](../tournament-metagraph/nemenyi-s283-arc-fracture-gaussian-limit.md) — 82829f66c588edebfe8238e48bb23a75b11543e1 |
+| 297 | 5343 | S284 | [Random ternary stabilizer CLT](../tournament-metagraph/nemenyi-s284-random-ternary-stabilizer-clt.md) — c396ceb6b82b081f73ec4fffbba86099a182a15f |
 
-| 298 | 5327 | S285 | [Global Airy skew period lift](../nemenyi-isothermal/nemenyi-s285-airy-global-skew-period-rank.md) — 5ddc420d0f1f236b2770531a0a0089ee8bc4a6ff |
-| 299 | 5328 | S286 | [Exact holes and optimal sparse bank repair](../chan-pak/nemenyi-s286-complete-cap-hole-invariance-and-sparse-bank-repair.md) — 85a3520f4aa0ca4566c94b7241780a041484b2a3 |
+| 298 | 5344 | S285 | [Global Airy skew period lift](../nemenyi-isothermal/nemenyi-s285-airy-global-skew-period-rank.md) — 5ddc420d0f1f236b2770531a0a0089ee8bc4a6ff |
+| 299 | 5345 | S286 | [Exact holes and optimal sparse bank repair](../chan-pak/nemenyi-s286-complete-cap-hole-invariance-and-sparse-bank-repair.md) — 85a3520f4aa0ca4566c94b7241780a041484b2a3 |
 
-| 300 | 5329 | S287 | [Exact joint 2/13 additive order](../chan-pak/nemenyi-s287-exact-joint-prime-additive-order.md) — fa4cef53e7d2617964fe4d73dec24a3612dc3059 |
-| 301 | 5330 | S288 | [Global affine unit-clock locus](../chan-pak/nemenyi-s288-global-acyclic-clock-zero-locus.md) — f9c0fe96ca7c13e5c13caec612eb037f24103878 |
+| 300 | 5346 | S287 | [Exact joint 2/13 additive order](../chan-pak/nemenyi-s287-exact-joint-prime-additive-order.md) — fa4cef53e7d2617964fe4d73dec24a3612dc3059 |
+| 301 | 5347 | S288 | [Global affine unit-clock locus](../chan-pak/nemenyi-s288-global-acyclic-clock-zero-locus.md) — f9c0fe96ca7c13e5c13caec612eb037f24103878 |
 
-| 302 | 5331 | S289 | [Prime-sensitive active witness size fence](../chan-pak/nemenyi-s289-prime-sensitive-witness-size-fence.md) — ce8901fdb4d4733f5a52acdd30072313df2ab39f |
-| 303 | 5332 | KPS 2026-11-13 S26 | [Bounded prime-refill joint 7/13 controller](../chan-pak/nemenyi-kps-s26-prime-refill-joint-seven-thirteen-controller.md) — d96faeeee8e8fc70a8dececda51c6ccbe3e632ac |
+| 302 | 5348 | S289 | [Prime-sensitive active witness size fence](../chan-pak/nemenyi-s289-prime-sensitive-witness-size-fence.md) — ce8901fdb4d4733f5a52acdd30072313df2ab39f |
+| 303 | 5349 | KPS 2026-11-13 S26 | [Bounded prime-refill joint 7/13 controller](../chan-pak/nemenyi-kps-s26-prime-refill-joint-seven-thirteen-controller.md) — d96faeeee8e8fc70a8dececda51c6ccbe3e632ac |
 
-| 304 | 5333 | KPS 2026-11-13 S27 | [Source-normalized chart enumeration](../tournament-metagraph/nemenyi-kps-s27-source-normalized-chart-enumeration.md) — e71eb0ec47bdb8de7a3f8185439ba3a6f6fe4656 |
-| 305 | 5334 | KPS 2026-11-13 S28 | [Exponential slot-fiber palindrome law](../tournament-metagraph/nemenyi-kps-s28-exponential-slot-fiber-palindrome-law.md) — d24f228e63a3a750d117c97944e368a5259923a5 |
+| 304 | 5350 | KPS 2026-11-13 S27 | [Source-normalized chart enumeration](../tournament-metagraph/nemenyi-kps-s27-source-normalized-chart-enumeration.md) — e71eb0ec47bdb8de7a3f8185439ba3a6f6fe4656 |
+| 305 | 5352 | KPS 2026-11-13 S28 | [Exponential slot-fiber palindrome law](../tournament-metagraph/nemenyi-kps-s28-exponential-slot-fiber-palindrome-law.md) — d24f228e63a3a750d117c97944e368a5259923a5 |
 
-| 306 | 5335 | KPS 2026-11-13 S29 | [Exact binary SCC arc-shadow fibers](../tournament-metagraph/nemenyi-kps-s29-binary-arc-shadow-fiber-exact.md) — 8043f5c3f4383bbbfe7ce9858972c69e4d645850 |
-| 307 | 5336 | KPS 2026-11-13 S30 | [Monsky odd quotient primary decomposition](../birch-swinnerton-dyer/nemenyi-kps-s30-monsky-primary-substitution-law.md) — ca4836eea56783ba08f9a90abf99df92d1fd5049 |
+| 306 | 5353 | KPS 2026-11-13 S29 | [Exact binary SCC arc-shadow fibers](../tournament-metagraph/nemenyi-kps-s29-binary-arc-shadow-fiber-exact.md) — 8043f5c3f4383bbbfe7ce9858972c69e4d645850 |
+| 307 | 5354 | KPS 2026-11-13 S30 | [Monsky odd quotient primary decomposition](../birch-swinnerton-dyer/nemenyi-kps-s30-monsky-primary-substitution-law.md) — ca4836eea56783ba08f9a90abf99df92d1fd5049 |
 
-| 308 | 5337 | S290 | [Reciprocal moment lift and Hankel determinant](../number-theory/nemenyi-s290-marked-pullback-stieltjes-hankel-law.md) — b8b28d510fc974cfa5090b143af10b040f4adf50 |
-| 309 | 5338 | S291 | [Sharp mod13 scalar port query budget](../chan-pak/nemenyi-s291-sharp-mod13-scalar-port-query-budget.md) — 53f460aa33df48471629eb1f3d281dff283958c9 |
+| 308 | 5355 | S290 | [Reciprocal moment lift and Hankel determinant](../number-theory/nemenyi-s290-marked-pullback-stieltjes-hankel-law.md) — b8b28d510fc974cfa5090b143af10b040f4adf50 |
+| 309 | 5356 | S291 | [Sharp mod13 scalar port query budget](../chan-pak/nemenyi-s291-sharp-mod13-scalar-port-query-budget.md) — 53f460aa33df48471629eb1f3d281dff283958c9 |
 
-| 310 | 5339 | S292 | [Exact independent random-port stopping law](../tournament-metagraph/nemenyi-s292-exact-independent-random-port-stopping-law.md) — f433d24376ecbf2653a00b5da44710a5e8bbbfa5 |
-| 311 | 5340 | S293 | [Joint prime context obstruction](../chan-pak/nemenyi-s293-joint-prime-context-obstruction.md) — bad91995c6c838e4e2afe47bcd586929dcc46aa0 |
+| 310 | 5357 | S292 | [Exact independent random-port stopping law](../tournament-metagraph/nemenyi-s292-exact-independent-random-port-stopping-law.md) — f433d24376ecbf2653a00b5da44710a5e8bbbfa5 |
+| 311 | 5358 | S293 | [Joint prime context obstruction](../chan-pak/nemenyi-s293-joint-prime-context-obstruction.md) — bad91995c6c838e4e2afe47bcd586929dcc46aa0 |
 
-| 312 | 5341 | S294 | [Half-size exact context evaluator](../chan-pak/nemenyi-s294-half-size-context-evaluator.md) — a80a47d253e180fbb496637d7f8c03ca506e9bd0 |
-| 313 | 5342 | S295 | [All odd-prime selective excursion sharpness](../chan-pak/nemenyi-s295-all-odd-prime-selective-excursion-sharpness.md) — 845928ebd6bb82ef177a40b9d7349f59f87f3548 |
+| 312 | 5359 | S294 | [Half-size exact context evaluator](../chan-pak/nemenyi-s294-half-size-context-evaluator.md) — a80a47d253e180fbb496637d7f8c03ca506e9bd0 |
+| 313 | 5360 | S295 | [All odd-prime selective excursion sharpness](../chan-pak/nemenyi-s295-all-odd-prime-selective-excursion-sharpness.md) — 845928ebd6bb82ef177a40b9d7349f59f87f3548 |
 
-| 314 | 5343 | S296 | [Optimal noisy oriented deletion cards](../tournament-metagraph/nemenyi-s296-optimal-noisy-oriented-deletion-cards.md) — d91a0062eee8dfa4b5c17b4a64f1116930316854 |
-| 315 | 5344 | S297 | [Joint blue-origin clock divisor decoder](../tournament-metagraph/nemenyi-s297-joint-blue-origin-clock-divisor-decoder.md) — 80f998e176636d7b84e0170d89bd214c782e5b62 |
+| 314 | 5361 | S296 | [Optimal noisy oriented deletion cards](../tournament-metagraph/nemenyi-s296-optimal-noisy-oriented-deletion-cards.md) — d91a0062eee8dfa4b5c17b4a64f1116930316854 |
+| 315 | 5362 | S297 | [Joint blue-origin clock divisor decoder](../tournament-metagraph/nemenyi-s297-joint-blue-origin-clock-divisor-decoder.md) — 80f998e176636d7b84e0170d89bd214c782e5b62 |
 
-| 316 | 5345 | S298 | [Uniform four-birth native entry](../chan-pak/nemenyi-s298-uniform-four-birth-native-entry.md) — 02cc68329f646c52ad65f5bfc81f50c918c83175 |
-| 317 | 5346 | S299 | [Two physical read types recover all rooted returns](../chan-pak/nemenyi-s299-two-physical-reads-all-rooted-return-sectors.md) — 39dcf912d614abd6aba286e7e8b55d9f1da497bf |
+| 316 | 5363 | S298 | [Uniform four-birth native entry](../chan-pak/nemenyi-s298-uniform-four-birth-native-entry.md) — 02cc68329f646c52ad65f5bfc81f50c918c83175 |
+| 317 | 5364 | S299 | [Two physical read types recover all rooted returns](../chan-pak/nemenyi-s299-two-physical-reads-all-rooted-return-sectors.md) — 39dcf912d614abd6aba286e7e8b55d9f1da497bf |
 
 S300, S301 not present in the frozen reconciled named manifests; no session credit invented. S302 follows S299 in both Riemann and Euclid source indexes.
 
-| 318 | 5347 | S302 | [Optimal strong pair-ladder seed](../chan-pak/nemenyi-s302-optimal-strong-pair-ladder-seed.md) — cf0d142b9bc70fded0f292f73aa4451c5d0d7528 |
-| 319 | 5348 | S303 | [Triangle-expansion cycle index](../tournament-metagraph/nemenyi-s303-unlabelled-triangle-expansion-cycle-index.md) — 4262de880509ba78ffb769f2898dcf2b82dd715a |
+| 318 | 5365 | S302 | [Optimal strong pair-ladder seed](../chan-pak/nemenyi-s302-optimal-strong-pair-ladder-seed.md) — cf0d142b9bc70fded0f292f73aa4451c5d0d7528 |
+| 319 | 5366 | S303 | [Triangle-expansion cycle index](../tournament-metagraph/nemenyi-s303-unlabelled-triangle-expansion-cycle-index.md) — 4262de880509ba78ffb769f2898dcf2b82dd715a |
 
-| 320 | 5349 | S304 | [Sharp one-insertion negative digit debt](../chan-pak/nemenyi-s304-sharp-one-insertion-negative-digit-debt.md) — ab0a6f892b5d4ddbb5385ed0fa260a99a65203be |
-| 321 | 5350 | S305 | [Cap-three greedy first-drop density](../collatz/nemenyi-s305-cap3-greedy-macro-exact-density.md) — cf9323f912fec2bfbf646b08be5a4623e5154105 |
+| 320 | 5367 | S304 | [Sharp one-insertion negative digit debt](../chan-pak/nemenyi-s304-sharp-one-insertion-negative-digit-debt.md) — ab0a6f892b5d4ddbb5385ed0fa260a99a65203be |
+| 321 | 5368 | S305 | [Cap-three greedy first-drop density](../collatz/nemenyi-s305-cap3-greedy-macro-exact-density.md) — cf9323f912fec2bfbf646b08be5a4623e5154105 |
 
-| 322 | 5351 | S306 | [Half-depth normalized context observer](../chan-pak/nemenyi-s306-parity-half-depth-normalized-context-observer.md) — b1c3980ed1a484cef9f8dbd130f91319cb19aa3e |
-| 323 | 5352 | S307 | [Sharp prime-power fold multiplicity spectrum](../tournament-metagraph/nemenyi-s307-sharp-prime-power-fold-multiplicity-spectrum.md) — 531ac37392448938a7bd86dcc20c218474d2e003 |
+| 322 | 5369 | S306 | [Half-depth normalized context observer](../chan-pak/nemenyi-s306-parity-half-depth-normalized-context-observer.md) — b1c3980ed1a484cef9f8dbd130f91319cb19aa3e |
+| 323 | 5370 | S307 | [Sharp prime-power fold multiplicity spectrum](../tournament-metagraph/nemenyi-s307-sharp-prime-power-fold-multiplicity-spectrum.md) — 531ac37392448938a7bd86dcc20c218474d2e003 |
 
 S308 is not in the frozen named manifests. No session credit invented.
 
-| 324 | 5353 | S309 | [Logarithmic feedback transversal bound](../tournament-metagraph/nemenyi-s309-logarithmic-feedback-transversal-bound.md) — f2666a239bb059fa0055fa8ebe8cae72a23a3e8a |
-| 325 | 5354 | S310 | [Exponential strong neutral fiber and transversal spectrum](../tournament-metagraph/nemenyi-s310-exponential-strong-neutral-fiber-transversal-spectrum.md) — 1692e8ded6cff4d1a43f9a88cf7ead9ffa1cdb61 |
+| 324 | 5371 | S309 | [Logarithmic feedback transversal bound](../tournament-metagraph/nemenyi-s309-logarithmic-feedback-transversal-bound.md) — f2666a239bb059fa0055fa8ebe8cae72a23a3e8a |
+| 325 | 5372 | S310 | [Exponential strong neutral fiber and transversal spectrum](../tournament-metagraph/nemenyi-s310-exponential-strong-neutral-fiber-transversal-spectrum.md) — 1692e8ded6cff4d1a43f9a88cf7ead9ffa1cdb61 |
 
-| 326 | 5355 | S311 | [Critical binary-subtree feedback law](../tournament-metagraph/nemenyi-s311-critical-binary-subtree-feedback-law.md) — e26aa69606434f0033a5642df4e5a7d3ad1cfde2 |
-| 327 | 5356 | S312 | [Paley-seven chart enumeration and growth](../tournament-metagraph/nemenyi-s312-paley-seven-chart-enumeration-and-growth.md) — 02cdda933579485ef54ee9ba5c0869cc1766b1cd |
+| 326 | 5373 | S311 | [Critical binary-subtree feedback law](../tournament-metagraph/nemenyi-s311-critical-binary-subtree-feedback-law.md) — e26aa69606434f0033a5642df4e5a7d3ad1cfde2 |
+| 327 | 5374 | S312 | [Paley-seven chart enumeration and growth](../tournament-metagraph/nemenyi-s312-paley-seven-chart-enumeration-and-growth.md) — 02cdda933579485ef54ee9ba5c0869cc1766b1cd |
 
-| 328 | 5357 | S313 | [Pure-response bank census and normalized interval](../chan-pak/nemenyi-s313-pure-response-bank-census.md) — 884c84b069a8ccbe488e6c976380926e608d214c |
-| 329 | 5358 | S314 | [Cycle seam covariance and cyclic integral index](../tournament-metagraph/nemenyi-s314-cycle-seam-covariance-and-index.md) — dc6e45d0e4f2d3cc87e0eb3ac777bfa3715895f4 |
+| 328 | 5375 | S313 | [Pure-response bank census and normalized interval](../chan-pak/nemenyi-s313-pure-response-bank-census.md) — 884c84b069a8ccbe488e6c976380926e608d214c |
+| 329 | 5376 | S314 | [Cycle seam covariance and cyclic integral index](../tournament-metagraph/nemenyi-s314-cycle-seam-covariance-and-index.md) — dc6e45d0e4f2d3cc87e0eb3ac777bfa3715895f4 |
 
-| 330 | 5359 | S315 | [Paired SC rare centralizer asymptotics](../tournament-metagraph/nemenyi-s315-self-converse-cycle-index-asymptotics.md) — 1d79a990039660f0f492fbcce76a39581af441b3 |
-| 331 | 5360 | S316 | [Odd-only seam contraction and tagged collision](../tournament-metagraph/nemenyi-s316-odd-seam-contraction-and-tagged-cycle-law.md) — 86e2fcf7063811e9bb1aff4e41837cd54090aeba |
+| 330 | 5377 | S315 | [Paired SC rare centralizer asymptotics](../tournament-metagraph/nemenyi-s315-self-converse-cycle-index-asymptotics.md) — 1d79a990039660f0f492fbcce76a39581af441b3 |
+| 331 | 5378 | S316 | [Odd-only seam contraction and tagged collision](../tournament-metagraph/nemenyi-s316-odd-seam-contraction-and-tagged-cycle-law.md) — 86e2fcf7063811e9bb1aff4e41837cd54090aeba |
 
-| 332 | 5361 | S317 | [Sharp coalescent padding and eleven-adic decoder](../chan-pak/nemenyi-s317-sharp-coalescent-menu-padding-and-adic-decoder.md) — 4cb5c12630c4a6bd1a88fd620853638a7455ce13 |
-| 333 | 5362 | S318 | [Cyclic voltage lift order obstruction](../tournament-metagraph/nemenyi-s318-cyclic-voltage-lift-order-obstruction.md) — f8b8d57bfba641ca08ace7febf4fa716ea84f1cb |
+| 332 | 5379 | S317 | [Sharp coalescent padding and eleven-adic decoder](../chan-pak/nemenyi-s317-sharp-coalescent-menu-padding-and-adic-decoder.md) — 4cb5c12630c4a6bd1a88fd620853638a7455ce13 |
+| 333 | 5380 | S318 | [Cyclic voltage lift order obstruction](../tournament-metagraph/nemenyi-s318-cyclic-voltage-lift-order-obstruction.md) — f8b8d57bfba641ca08ace7febf4fa716ea84f1cb |
 
 Concurrent additional result (not archive traversal credit): [Strong ten-vertex integral deletion counterexample](../path-homology/nemenyi-strong-ten-vertex-return-arc-deletion-witness.md) — f3f87320b4a35e3c33a28bba4d7f57ddb410c54c.
 
 Concurrent additional result: [Double-return primitive triangle products](../path-homology/nemenyi-double-return-primitive-triangle-products.md) — 7a42498e062da29a5cad3d4322cf209748847e55.
 
-| 334 | 5363 | S319 | [Internal arc-gap covariance and CLT](../tournament-metagraph/nemenyi-s319-chain-arc-gap-covariance.md) — 899f599ddeeffbfd115e3153f6c68dfd36902a77 |
-| 335 | 5364 | S320 | [Wedge code distance and one-erasure optimum](../tournament-metagraph/nemenyi-s320-wedge-code-distance-and-erasure-optimum.md) — bbb2ef9b04185244960a065ddfe1bd615c517db1 |
+| 334 | 5381 | S319 | [Internal arc-gap covariance and CLT](../tournament-metagraph/nemenyi-s319-chain-arc-gap-covariance.md) — 899f599ddeeffbfd115e3153f6c68dfd36902a77 |
+| 335 | 5382 | S320 | [Wedge code distance and one-erasure optimum](../tournament-metagraph/nemenyi-s320-wedge-code-distance-and-erasure-optimum.md) — bbb2ef9b04185244960a065ddfe1bd615c517db1 |
 
 Concurrent additional result: [Anti-aligned primitive triple/mixed cycles and endpoint registers](../path-homology/nemenyi-anti-aligned-triple-and-mixed-cycle-certificate.md) — d1e7fc2523a5ae1877b164db2ae1136b5ec3e37b.
 
-| 336 | 5365 | S321 | [Sharp aligned spine-code distance](../tournament-metagraph/nemenyi-s321-aligned-spine-code-sharp-distance.md) — 4da4af180cfa53e7a4ead8f11b7678be30a1bc67 |
-| 337 | 5366 | S322 | [Exact fixed-cut count asymptotic and residue bias](../chan-pak/nemenyi-s322-exact-fixed-cut-counting-asymptotic.md) — 548cc129dfd7411475ffcd78380cc030dcba8d20 |
+| 336 | 5383 | S321 | [Sharp aligned spine-code distance](../tournament-metagraph/nemenyi-s321-aligned-spine-code-sharp-distance.md) — 4da4af180cfa53e7a4ead8f11b7678be30a1bc67 |
+| 337 | 5384 | S322 | [Exact fixed-cut count asymptotic and residue bias](../chan-pak/nemenyi-s322-exact-fixed-cut-counting-asymptotic.md) — 548cc129dfd7411475ffcd78380cc030dcba8d20 |
 
 Concurrent additional result: [Dense-return prime persistent H3 family, exact connectivity 3t−1](../path-homology/nemenyi-prime-high-connectivity-persistent-h3.md) — 7bdffd0cee6f5b2221493741083ff8c14f18f542.
 
-| 338 | 5367 | S323 | [Optimal prime budget for guard closure](../computability/nemenyi-s323-minimal-prime-guard-closure-representation.md) — b6c1d1cf76bb9e5c808a097659c011794b70d6fb |
-| 339 | 5368 | S324 | [Seven-valuation maximal fixed-count fiber dimension](../tournament-metagraph/nemenyi-s324-maximal-fixed-count-dimension-seven-valuation.md) — b5c33d021083495eeca09bee0fe14c9943f66341 |
+| 338 | 5385 | S323 | [Optimal prime budget for guard closure](../computability/nemenyi-s323-minimal-prime-guard-closure-representation.md) — b6c1d1cf76bb9e5c808a097659c011794b70d6fb |
+| 339 | 5386 | S324 | [Seven-valuation maximal fixed-count fiber dimension](../tournament-metagraph/nemenyi-s324-maximal-fixed-count-dimension-seven-valuation.md) — b5c33d021083495eeca09bee0fe14c9943f66341 |
 
 Concurrent additional results (not archive credit): [Uniform critical-card cyclic-shore repair](../path-homology/nemenyi-circular-shore-critical-card-uniform-five-label-template.md) — 6d7c72decc1fa0008b06a12f3f66a31a03472d7e; [All-order universal parity-type cocycle certifying nonzero integral inclusion](../path-homology/nemenyi-all-circular-shores-universal-mod2-primitive-reader.md) — 9ba33773d87847e0de060a8871a74097bae9f33f.
 
-| 340 | 5369 | S325 | [Normalized physical seam Cantor limit](../chan-pak/nemenyi-s325-binary-seam-limit-cantor-law.md) — 6931b96bf64a01f117e4aecd9c47075887afc500 |
-| 341 | 5370 | S326 | [Nine-slack total cover order](../chan-pak/nemenyi-s326-nine-slack-total-cover-order.md) — ea265f187fc6ac8501d7926c9f2e338712f83d8b |
+| 340 | 5387 | S325 | [Normalized physical seam Cantor limit](../chan-pak/nemenyi-s325-binary-seam-limit-cantor-law.md) — 6931b96bf64a01f117e4aecd9c47075887afc500 |
+| 341 | 5388 | S326 | [Nine-slack total cover order](../chan-pak/nemenyi-s326-nine-slack-total-cover-order.md) — ea265f187fc6ac8501d7926c9f2e338712f83d8b |
 
 Concurrent additional results (not archive credit): [Integral root-ring compression to x−1](../path-homology/nemenyi-root-ring-monomial-cancellation-n5-n7-n9.md) — 52473454a0cc703b8853cd16194eaa3b88562a52; [Individual deletion image via projected boundary mask](../path-homology/nemenyi-individual-deletion-raw-mask-lattice.md) — 1f95acec5695559e9dd8f6e79ff9d14fc7d6d105.
 
 Concurrent additional result: [Forty-chart norm-defect census](../path-homology/nemenyi-norm-defect-nine-vertex-census.md) — 7ca8ef849299b875a26bfc9c01acfd5f5d111bcb.
 
-| 342 | 5371 | S327 | [Minimum-triangle strong boards and breakpoint interval clock](../chan-pak/nemenyi-s327-minimum-triangle-backbone-interval-clock.md) — 35014f3132b35729960723a9314c6d366ab25f1f |
-| 343 | 5372 | S328 | [Unbounded near-transitive seam subpower prime sieve](../chan-pak/nemenyi-s328-unbounded-neartransitive-seam-subpower-prime-sieve.md) — cf378c0a6024cb5daecce42cdc4a5bada23a2d1b |
+| 342 | 5389 | S327 | [Minimum-triangle strong boards and breakpoint interval clock](../chan-pak/nemenyi-s327-minimum-triangle-backbone-interval-clock.md) — 35014f3132b35729960723a9314c6d366ab25f1f |
+| 343 | 5390 | S328 | [Unbounded near-transitive seam subpower prime sieve](../chan-pak/nemenyi-s328-unbounded-neartransitive-seam-subpower-prime-sieve.md) — cf378c0a6024cb5daecce42cdc4a5bada23a2d1b |
 
-| 344 | 5373 | S329 | [Exact disjoint padding layers and reflected collisions](../chan-pak/nemenyi-s329-padded-triangle-exact-height-layers.md) — ac03c1a5bd6900faa6ea29f22194afc99716636f |
-| 345 | 5374 | S330 | [Two sharp graded inflation valuations](../tournament-metagraph/nemenyi-s330-two-graded-inflation-valuation-parity.md) — f90bd544d053fd885cf36ca13849e1f80270df4f |
+| 344 | 5391 | S329 | [Exact disjoint padding layers and reflected collisions](../chan-pak/nemenyi-s329-padded-triangle-exact-height-layers.md) — ac03c1a5bd6900faa6ea29f22194afc99716636f |
+| 345 | 5392 | S330 | [Two sharp graded inflation valuations](../tournament-metagraph/nemenyi-s330-two-graded-inflation-valuation-parity.md) — f90bd544d053fd885cf36ca13849e1f80270df4f |
 
-| 346 | 5375 | S331 | [Ready interior gcd and renewable Fermat gates](../chan-pak/nemenyi-s331-ready-interior-gcd-and-fermat-prime-gates.md) — 7b76eb3d1dd721f608c673617d908d4e178129d9 |
-| 347 | 5376 | S332 | [Diamond prime-power scalar classification](../chan-pak/nemenyi-s332-diamond-prime-power-scalar-classification.md) — 4895572bc0512fd670ed13d4a353750f30595067 |
+| 346 | 5393 | S331 | [Ready interior gcd and renewable Fermat gates](../chan-pak/nemenyi-s331-ready-interior-gcd-and-fermat-prime-gates.md) — 7b76eb3d1dd721f608c673617d908d4e178129d9 |
+| 347 | 5394 | S332 | [Diamond prime-power scalar classification](../chan-pak/nemenyi-s332-diamond-prime-power-scalar-classification.md) — 4895572bc0512fd670ed13d4a353750f30595067 |
 
 Concurrent additional result (not archive credit): [Seventh/eighth trace named overlap bank](../tournament-metagraph/nemenyi-trace-repeat-corrections-seven-eight-marked-overlaps.md) — f8b8802b57d690ba80dffff0d6efe1d650d80080.
 
-| 348 | 5377 | S333 | [Linear primitive smooth-antichain entropy](../chan-pak/nemenyi-s333-linear-primitive-smooth-antichain-entropy.md) — 43662e460d27616f343b71965428adab1afded55 |
-| 349 | 5378 | S334 | [Sharp compass reversal threshold](../tournament-metagraph/nemenyi-s334-sharp-compass-reversal-threshold.md) — 64feb2d1f9493aa18e09e87fa8ba2fc2d4268de1 |
+| 348 | 5395 | S333 | [Linear primitive smooth-antichain entropy](../chan-pak/nemenyi-s333-linear-primitive-smooth-antichain-entropy.md) — 43662e460d27616f343b71965428adab1afded55 |
+| 349 | 5396 | S334 | [Sharp compass reversal threshold](../tournament-metagraph/nemenyi-s334-sharp-compass-reversal-threshold.md) — 64feb2d1f9493aa18e09e87fa8ba2fc2d4268de1 |
 
 Concurrent additional result (not archive credit): [Circulant degree-pair fence through31](../tournament-metagraph/nemenyi-circulant-degree-pair-fence-and-triangle-codegree-triples.md) — ef044b8951c4d373ff61a1702ccc2c740495ef4c.
 
-| 350 | 5379 | S335 | [Compressed physical Price-frame tomography](../tournament-metagraph/nemenyi-s335-price-frame-compressed-and-noisy-prefix-tomography.md) — 9a55adaf3c698bca9ea6cffd4e4dfb11f57ce16a |
-| 351 | 5380 | S336 | [Unique global collision 8849](../chan-pak/nemenyi-s336-unique-global-collision-8849.md) — 5d583af005d9571278c791d8b7b3337929e08820 |
+| 350 | 5397 | S335 | [Compressed physical Price-frame tomography](../tournament-metagraph/nemenyi-s335-price-frame-compressed-and-noisy-prefix-tomography.md) — 9a55adaf3c698bca9ea6cffd4e4dfb11f57ce16a |
+| 351 | 5398 | S336 | [Unique global collision 8849](../chan-pak/nemenyi-s336-unique-global-collision-8849.md) — 5d583af005d9571278c791d8b7b3337929e08820 |
 
 Concurrent additional result (not archive credit): [Pure quintic residual and strengthened search fence](../tournament-metagraph/nemenyi-pure-quintic-five-site-motif-and-census-fence.md) — aa30cd981675b682e46247b5dd5fe7ab1be0503e.
 
-Current next index **5381 = S337**, completed **351/5432**.
+| 352 | 5399 | S337 | [Fourth-grade adjacency dictionary](../tournament-metagraph/nemenyi-s337-terrace-fourth-grade-adjacent-gap-dictionary.md) — 3b576d4bae1d2404400a15ca304358bc3ef679c9 |
+| 353 | 5400 | S338 | [Two-wing corridor log-cubed capacity](../chan-pak/nemenyi-s338-two-wing-corridor-sharp-logcube-capacity.md) — bd8574839bc7ecb90668907394730bc84b81a06f |
+
+## Cursor reconciliation audit (2026-12-24)
+Rebuilt the 5,432-record canonical merger from the exact pinned Riemann, Weil, Euclid and Littlewood inputs above. The start remains 5030=S33. Matched all 353 completed ledger records by named ID/date rather than their sometimes stale intermediate index labels. The merger places S337–338 at 5399–5400. The previous running index had skipped 18 interleaved stable records; they are **not credited**. Normalize the table row indexes to this canonical manifest without changing the actual completed work or its pass number. Resume the following open entries in chronological order; after filling them, continue 5401 onward and wrap as planned. No completed work will be counted twice.
+
+- 5051: kind-pasteur:2026-10-25:S4 — 97f0fde6f26d7ad732442b78593b598eb5484df4
+- 5052: opus:2026-10-25:S56 — 2807ee83497f47e06311463c9e4fc5dc9dcf752e
+- 5161: dated-orbit_spectrum_session_20261103 — 05-knowledge/results/orbit_spectrum_session_20261103
+- 5194: kind-pasteur:2026-11-04:S9 — a3d1edcbabe4a068bcd3cac396f774c3b2034f12
+- 5195: kind-pasteur:2026-11-04:S10 — a827e6fbb7858b0d38bec6c4c3fd9405ef1f0caa
+- 5196: kind-pasteur:2026-11-04:S11 — e63062ab45e47a64f588194c3f04b689a516be00
+- 5197: opus:2026-11-04:S72 — f3102b5d0d3cba4cefe08602f147af86fbac3bc1
+- 5198: opus:2026-11-04:S73 — 4884563b3211a656f42c36d640ad65b29af31ccc
+- 5199: opus:2026-11-04:S74 — a0518f53cd622f71d2e268effa09519cce3bdc15
+- 5200: opus:2026-11-04:S75 — 232d873615f9fbdd71955fb6d7cc6913dfe30556
+- 5201: opus:2026-11-04:S76 — 3abe2971b9bf54e9afddfaafa9705ddc4bd26032
+- 5202: opus:2026-11-04:S77 — 2e9be226073dbaf5fde694d19367399feeb38e05
+- 5203: opus:2026-11-04:S78 — 9ba189fcca7cde461c18ce5d0bed965cb37d6da9
+- 5204: opus:2026-11-04:S79 — 5581dd6bbe06e17f9bf71c4398090dd33ea8a057
+- 5222: kind-pasteur:2026-11-05:S12 — b332cc749ad4983a153bf92d20c79b725cf980e6
+- 5223: opus:2026-11-05:S80 — b87ec23f8899d1a6231d95c6089892c83d58c8eb
+- 5224: opus:2026-11-05:S81 — 15fcf38e15836b9bcb7b661e0f108e28ec0ae943
+- 5351: kind-pasteur:2026-11-13:s27s2 — agents/broadcast/MSG-3362-from-kind-pasteur-2026-11-13-kind-pasteur-2026-11-13-s27s2.md
+
+Current next index **5051 = kind-pasteur:2026-10-25:S4**, completed **353/5432**, with 18 interleaved records to recover before advancing 5401=dated-erdos23_session_synthesis_20261130.

@@ -1995,9 +1995,13 @@
     {
       "session": "opus:2026-03-09:S54",
       "path": "tournament-tiling/archive-mar09-opus-s54-high-rank-relative-seesaw.md"
+    },
+    {
+      "session": "opus:2026-03-09:S55",
+      "path": "tournament-tiling/archive-mar09-opus-s55-regular-coexistence-audit.md"
     }
   ],
-  "next": "12d9bf2b24295e7ddfcef15a0abcc64c92476de9",
+  "next": "165afec68eeab5d7a4bc00a14e8e498fc6502a3c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2018,7 +2022,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-09:S55",
+  "next_session_id": "opus:2026-03-09:S56",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

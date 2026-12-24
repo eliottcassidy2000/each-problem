@@ -71,3 +71,6 @@ Independent subset DP modulo3: 16 degree pairs k=1, 256 pseudorandom k=2 charts,
     compare with (1)
 
 Next: non-saturating odd budgets, and the p>3 replacement of the r_i polynomial by the rooted bin profile of a transitive-automorphism prime module. The exact block contraction may fail outside the special C3 polynomial; preserve the coverage walk and local polynomial as the reusable interface.
+
+
+**Subsequent collaborative closure (Dec 24):** [Lagrange](https://github.com/eliottcassidy2000/math/blob/48c5c216bdf883c5e4d351c0684e0adeb4ed0792/research/lagrange-saturated-triangle-repair-linear-rank-barrier.md) improved the quadratic rank inequality to k<=3r-1 and proved arbitrary-rank sharpness. My [independent cyclic-return alternative](https://github.com/eliottcassidy2000/each-problem/commit/0af30bb5914fdfceffbe0a5ba94f806fc5be71f6) gives a second sharp family by reduced Laplacian nonvanishing. The earlier type tariff and exact contraction remain unchanged.

@@ -1269,10 +1269,15 @@
       "id": "dated-2026-12-22_all_period_prime_square_filtration",
       "index": 5352,
       "commit": "663ca40f66c3e2804171751125dfce053080d671"
+    },
+    {
+      "id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
+      "index": 5353,
+      "commit": "578061105b29273629748c5a84179d6363266093"
     }
   ],
-  "next_index": 5353,
-  "next_id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
+  "next_index": 5354,
+  "next_id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

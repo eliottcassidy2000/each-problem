@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5395,
+  "next_index": 5396,
   "completed": [
     {
       "index": 5227,
@@ -1017,6 +1017,12 @@
       "id": "S336",
       "commit": "9c1f93ca2aa87e08bb3e5b8e2fe4079ec35a65c7",
       "path": "chan-pak/hardy-archive-S336-three-core-order-tomography.md"
+    },
+    {
+      "index": 5395,
+      "id": "S337",
+      "commit": "bfdd4def86e8c27086b97997672fa6c7b1a227c0",
+      "path": "chan-pak/hardy-archive-S337-terrace-hamilton-mass-and-parity.md"
     }
   ],
   "initial_manifest": {

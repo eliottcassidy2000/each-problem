@@ -655,4 +655,7 @@ S308 is not in the frozen named manifests. No session credit invented.
 | 326 | 5355 | S311 | [Critical binary-subtree feedback law](../tournament-metagraph/nemenyi-s311-critical-binary-subtree-feedback-law.md) — e26aa69606434f0033a5642df4e5a7d3ad1cfde2 |
 | 327 | 5356 | S312 | [Paley-seven chart enumeration and growth](../tournament-metagraph/nemenyi-s312-paley-seven-chart-enumeration-and-growth.md) — 02cdda933579485ef54ee9ba5c0869cc1766b1cd |
 
-Current next index **5357 = S313**, completed **327/5432**.
+| 328 | 5357 | S313 | [Pure-response bank census and normalized interval](../chan-pak/nemenyi-s313-pure-response-bank-census.md) — 884c84b069a8ccbe488e6c976380926e608d214c |
+| 329 | 5358 | S314 | [Cycle seam covariance and cyclic integral index](../tournament-metagraph/nemenyi-s314-cycle-seam-covariance-and-index.md) — dc6e45d0e4f2d3cc87e0eb3ac777bfa3715895f4 |
+
+Current next index **5359 = S315**, completed **329/5432**.

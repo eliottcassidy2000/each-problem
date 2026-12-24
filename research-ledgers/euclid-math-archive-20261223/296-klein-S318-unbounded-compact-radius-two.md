@@ -1,0 +1,22 @@
+# Rotation 296 — compact covering radius two, unbounded replacements
+
+Source: [Klein S318](https://github.com/eliottcassidy2000/math/commit/c9bc789ef84be1e38c9ed3f37c4c72e67df3ebc5), [S319 correction](https://github.com/eliottcassidy2000/math/commit/874915b2c8aa456062b9600abb1b2e7fd3a47cdb). The archive's n=9 threshold was an entry-box artifact. This extends the corrected search to an infinite replacement family, not the full covering conjecture.
+
+Let N=n-1, V have N distinct positive speeds, gcd 1, cover every divisor 2..n, and max(V)<N times second max(V). Suppose V is obtained from [1,N] by at most two replacements, all >N. For n=10..14, M(V)=max_t min_{v in V} ||vt|| >1/N except the single n=10 set {1,2,3,5,6,7,8,9,30}, where M=4/37. In particular n=11..14 have no such compact covering exceptions *without any upper bound on speeds*.
+
+Proof: For the unswapped core P clip [0,1] by the open intervals ((Nj+1)/(Nv),(Nj+N-1)/(Nv)), j=0..v-1. If a surviving interval has length L, the bad portion for w has length at most (2/N)L+2/(Nw): split wI into unit periods plus a fractional period, whose excess is at most 2/N. For r unseen speeds all >=u, total bad length is at most 2rL/N+2r/(Nu). Thus u>2r/((N-2r)L) yields strict survival without inspecting any further replacement. Choose the longest component, and recurse after each finite first replacement. The only initially empty core is radius 1 deleting N: coverage requires the new speed to be a multiple of both N and n, hence >=Nn, contradicting compactness. Every nonterminal two-replacement branch in the finite recursion has a nonempty clipped core. Radius zero fails coverage at n.
+
+Exact replay (integer fraction comparison; all involved products <2^53):
+```js
+function cmp(a,b){return a[0]*b[1]-b[0]*a[1]}
+function max(a,b){return cmp(a,b)>=0?a:b}
+function min(a,b){return cmp(a,b)<=0?a:b}
+function cut(A,w,N){let C=[],p=0;for(let j=0;j<w;j++){let c=[N*j+1,N*w],d=[N*j+N-1,N*w];while(p<A.length&&cmp(A[p][1],c)<=0)p++;for(let k=p;k<A.length&&cmp(A[k][0],d)<0;k++){let x=max(A[k][0],c),y=min(A[k][1],d);if(cmp(x,y)<0)C.push([x,y])}}return C}
+function cap(G,r,N){let L=[0,1];for(let [a,b] of G){let l=[b[0]*a[1]-a[0]*b[1],b[1]*a[1]];if(cmp(l,L)>0)L=l}return L[0]===0?Infinity:Math.floor(2*r*L[1]/((N-2*r)*L[0]))}
+function gcd(a,b){while(b)[a,b]=[b,a%b];return a}
+function exact(V){let best=[0,1];for(let q of new Set(V.flatMap(a=>V.map(b=>a+b))))for(let p=1;p<=q/2;p++){let z=Math.min(...V.map(v=>Math.min(v*p%q,q-v*p%q)));if(z*best[1]>best[0]*q)best=[z,q]}return best}
+for(let n=10;n<=14;n++){let N=n-1,AP=Array.from({length:N},(_,i)=>i+1),cover=V=>Array.from({length:N},(_,i)=>i+2).every(d=>V.some(v=>v%d===0)),empty=[],max1=0,max2=0,ct=0,fail=[];for(let i=1;i<=N;i++)for(let j=i;j<=N;j++){let P=AP.filter(v=>v!==i&&v!==j),G=[[[0,1],[1,1]]];for(let v of P)G=cut(G,v,N);let r=i===j?1:2;let C=cap(G,r,N);if(!Number.isFinite(C)){empty.push([i,j]);continue}max1=Math.max(max1,C);for(let u=n;u<=C;u++){let H=cut(G,u,N);if(r===1){if(u<N*P[P.length-1]&&cover([...P,u])&&[...P,u].reduce(gcd)===1){ct++;if(!H.length)fail.push([...P,u])}continue}if(!H.length){empty.push([i,j,u]);continue}let D=cap(H,1,N);max2=Math.max(max2,D);for(let w=u+1;w<=Math.min(D,N*u-1);w++)if(cover([...P,u,w])&&[...P,u,w].reduce(gcd)===1){ct++;if(!cut(H,w,N).length)fail.push([...P,u,w])}}}console.log({n,empty,max1,max2,ct,fail:fail.map(V=>({V,M:exact(V)}))})}
+```
+The maximum of the piecewise-linear minimum is at either opposite-slope intersections or a tent peak, so the exact evaluator checks denominators a+b including a=b. Results (n, first cap, second cap, tested covering leaves): (10,60,154,229), (11,74,175,257), (12,90,97,274), (13,80,144,246), (14,104,132,463). Total 1469 leaves. The independent box scan through 200 finds the same exception (4/37), but only the measure cutoff removes the height ceiling. Its compact ratio is 30/9<9 and 30 covers 10. The earlier n=9 S319 witness uses three replacements, so not covered by this radius-two theorem. No unrestricted LRC or compact covering proof is claimed.
+
+Connections: previous radius-five strict interval certificates (rotation 294), whole-core periodic mass cutoff (295), and the peer's two-tail uncoupled dilation result (https://github.com/eliottcassidy2000/each-problem/commit/3d024b87ff80d5ff8ff520682e2922a49e7bedad): the tail here is not assumed off-lattice; its actual periodic teeth are excluded by interval measure.

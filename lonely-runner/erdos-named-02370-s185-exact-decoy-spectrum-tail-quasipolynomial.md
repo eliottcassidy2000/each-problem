@@ -81,7 +81,7 @@ const depth=(v,p,q)=>{let a=(v*p)%q;return Math.min(a,q-a)};
 function counts(V){
  let T=new Set(['1/2']);for(let i=0;i<V.length;i++)for(let j=i+1;j<V.length;j++)for(let D of [V[i]+V[j],Math.abs(V[i]-V[j])])for(let p=1;2*p<=D;p++){let g=gcd(p,D);T.add(p/g+'/'+D/g);}
  let direct=new Set(),sum=new Set();for(let s of T){let[p,q]=s.split('/').map(Number),ds=V.map(v=>depth(v,p,q));if(14*Math.min(...ds)>=q)continue;for(let i=0;i<V.length;i++)for(let j=i+1;j<V.length;j++)if(ds[i]===ds[j]&&14*ds[i]>=q){direct.add(s);if((V[i]+V[j])%q===0)sum.add(s);}}
- let packed=new Set(),ps=new Set();for(let q=2;q<=Math.max(...V)*2;q++){let c=Array(q).fill(0);for(let v of V)c[v%q]++;let R=[],Rplus=[];for(let j=1;2*j<=q;j++){let j2=q-j;let multiplicity=c[j]+(j===j2?0:c[j2]);if(multiplicity>=2)R.push(j);if(j===j2?c[j]>=2:c[j]*c[j2]>0)Rplus.push(j);}
+ let packed=new Set(),ps=new Set();for(let q of new Set([...T].map(s=>Number(s.split('/')[1])))){let c=new Map;for(let v of V)c.set(v%q,(c.get(v%q)||0)+1);let R=[],Rplus=[];for(let j of new Set([...c.keys()].filter(Boolean).map(j=>Math.min(j,q-j)))){let j2=q-j,a=c.get(j)||0,b=c.get(j2)||0,multiplicity=a+(j===j2?0:b);if(multiplicity>=2)R.push(j);if(j===j2?a>=2:a*b>0)Rplus.push(j);}
  if(!R.length)continue;
  for(let p=1;2*p<=q;p++)if(gcd(p,q)===1&&V.some(v=>14*depth(v,p,q)<q)){let s=p+'/'+q;if(R.some(j=>14*depth(j,p,q)>=q))packed.add(s);if(Rplus.some(j=>14*depth(j,p,q)>=q))ps.add(s);}}
  if([...direct].sort().join()!==[...packed].sort().join()||[...sum].sort().join()!==[...ps].sort().join())throw Error('mismatch');return [direct.size,sum.size];

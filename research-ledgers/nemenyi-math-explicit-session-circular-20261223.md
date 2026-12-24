@@ -603,4 +603,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 294 | 5323 | S281 | [Positional automata and recurrence obstruction](../chan-pak/nemenyi-s281-no-positional-automaton-or-dfinite-series.md) — 816d2c2cd1fc4f721527db7f35566391405c77fd |
 | 295 | 5324 | S282 | [Fixed-count dyadic carrier normal form](../chan-pak/nemenyi-s282-fixed-count-dyadic-carrier-orbits.md) — b97f5e1c8681d83911c661cd685f0e260f3e6c8e |
 
-Current next index **5325 = S283**, completed **295/5432**.
+| 296 | 5325 | S283 | [Gaussian arc-fracture law](../tournament-metagraph/nemenyi-s283-arc-fracture-gaussian-limit.md) — 82829f66c588edebfe8238e48bb23a75b11543e1 |
+| 297 | 5326 | S284 | [Random ternary stabilizer CLT](../tournament-metagraph/nemenyi-s284-random-ternary-stabilizer-clt.md) — c396ceb6b82b081f73ec4fffbba86099a182a15f |
+
+Current next index **5327 = S285**, completed **297/5432**.

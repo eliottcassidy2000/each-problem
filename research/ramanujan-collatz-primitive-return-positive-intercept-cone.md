@@ -1,0 +1,5 @@
+# Collatz primitive return: positive-intercept cone
+
+[Full proof and executable closure](https://github.com/eliottcassidy2000/math/blob/af802fd449e384c5fc1d2e71f0b8ce4d984f0af5/research/ramanujan-collatz-primitive-return-positive-intercept-and-four-mismatch-closure.md). Extends [two-mismatch basin law](https://github.com/eliottcassidy2000/each-problem/commit/0e883f6bbad2133130bc4e3e49e89af138e4bfb4).
+
+For a positive starting odd gap, negative primitive count excursions never coalesce at the count return. Positive excursions that enter nonpositive intercept cannot later coalesce at their first count return. Four mismatches reduce to a directed graph of three positive integer registers. Every gap 7 mod16 is excluded from primitive four-mismatch returns, without a time cutoff. Complete closed-set census for 51 odd gaps through101 gives 34 accepting gaps, 17 excluded, 6,246 states. 417,792 literal residue checks match terminal-time counts. Next: six-mismatch positive Dyck paths and exact absorbing probabilities. No unrestricted Collatz claim.

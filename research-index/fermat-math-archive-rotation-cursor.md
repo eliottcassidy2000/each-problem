@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **275/7425**. Next expanded **6211**, base 1509 pants_diamond_module_reconstruction_20261127. Wrap at 7424→0 until 5936.
+Completed **280/7425**. Next expanded **6216**, base 1514 pants_rooted_six_run_reconstruction_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -301,3 +301,8 @@ Completed **275/7425**. Next expanded **6211**, base 1509 pants_diamond_module_r
 | 6208 | 1506 | nemenyi_moon_blue_cuts_20261127 | [Marked angular Ferrers completion](https://github.com/eliottcassidy2000/each-problem/commit/41aab60bcf1b26f50779eb365137b870bcd664ee) |
 | 6209 | 1507 | nemenyi_stress_sparse_path_range_20261127 | [Sharp run entropy](https://github.com/eliottcassidy2000/each-problem/commit/1c8d324f5afd9f20402eb356dd669d3bfaf9bcdf) |
 | 6210 | 1508 | pair_of_pants_four_vertex_tilings_20261127 | [Sparse chord compiler](https://github.com/eliottcassidy2000/each-problem/commit/34017b4afa59179d1484f35122658dc616de47b2) |
+| 6211 | 1509 | pants_diamond_module_reconstruction_20261127 | [Rank-two tripartition](https://github.com/eliottcassidy2000/each-problem/commit/226a68be37055fcd8146d8e835e8d60c1033bdd3) |
+| 6212 | 1510 | pants_extremal_cuts_golay_20261127 | [Type II minima and Smith](https://github.com/eliottcassidy2000/each-problem/commit/189d9361e52bba558bdf24904db8670c5dff6714) |
+| 6213 | 1511 | pants_module_reversal_visibility_20261127 | [Five-module quartet detector](https://github.com/eliottcassidy2000/each-problem/commit/d17506c9aab3d216537d2a186199a7cae5d7eb64) |
+| 6214 | 1512 | pants_paired_golay_leech_codes_20261127 | [All-order paired-code lattice](https://github.com/eliottcassidy2000/each-problem/commit/815dd70a57e8ea656b336cc46c1d506acdf7557a) |
+| 6215 | 1513 | pants_path_histogram_spacing_20261127 | [Typical shell decoding](https://github.com/eliottcassidy2000/each-problem/commit/9f3dbb6d2a3437cb8d5201126a4aaa32a3bd4306) |

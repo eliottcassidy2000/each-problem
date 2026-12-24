@@ -1687,10 +1687,18 @@
       "output": "chan-pak/shannon-s260-selective-apex-slot-content-budget.md",
       "commit": "552917bbcfc586774847c900156af4279997ea52",
       "proof": "All-k endpoint budget D^max(r−2k,0) for ordinal all-slot obstruction; exact ceil(r/2) added vertices for peer mod5 pair. 262656 factored checks and independent DP witness."
+    },
+    {
+      "index": 5316,
+      "raw_index": 5321,
+      "id": "S261",
+      "output": "chan-pak/shannon-s261-modular-invisible-strong-seam.md",
+      "commit": "bb86a97e316b2d76ae4e9746d143ae6b343b81fc",
+      "proof": "Entire modular slot and exterior-marked response preserved by transparent strong connector; new literal zero-port repair blocks attain optimal ceil(r/2), independently complementing peer spanning apex."
     }
   ],
-  "next_index": 5316,
-  "next_id": "S261",
+  "next_index": 5317,
+  "next_id": "S262",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1719,6 +1727,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5321,
+  "raw_next_index": 5322,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

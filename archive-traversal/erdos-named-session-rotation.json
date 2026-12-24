@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2522,
-  "next_id": "kind-pasteur:2026-06-28:s31aw",
+  "next_index": 2523,
+  "next_id": "kind-pasteur:2026-06-28:s255",
   "completed": [
     {
       "index": 2283,
@@ -3137,6 +3137,19 @@
         "915747a217e121812e3dc33c6d6117d3dbb110ea",
         "f1dfdc0350d0f8d821945e5cc59c03916a7ccca8",
         "93fe2e50eab9294b655220f8ddc0dd586ef68924"
+      ]
+    },
+    {
+      "index": 2522,
+      "id": "kind-pasteur:2026-06-28:s31aw",
+      "source": "f1cef8f796e22f7ea29d3dd47b943a79c7380f48",
+      "output": "lonely-runner/erdos-named-02522-kps-s31aw-exact-AP-witness-layer.md",
+      "commit": "69152f722999951e2d15ce38f1346f0d25693f73",
+      "proof": "Exact AP near-top witness layer, signed binding slopes, sharp first secondary threshold and 57 interval replay controls",
+      "support": [
+        "4074dba35344b23c2786b6170c871cf1a0cd1d93",
+        "fbd3ab5f2e82e081ef7b0c0aa57641dd0b6b84b1",
+        "4b331bec524cbad7c2c9c418b05f6a2421ee281e"
       ]
     }
   ],

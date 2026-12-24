@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **295/7425**. Next expanded **6231**, base 1529 z123_rank_six_uniform_spike_20261127. Wrap at 7424→0 until 5936.
+Completed **296/7425**. Next expanded **6232**, base 1530 chanpak_absolute_cycle_packing_zeta_20261128. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -321,3 +321,4 @@ Completed **295/7425**. Next expanded **6231**, base 1529 z123_rank_six_uniform_
 | 6228 | 1526 | z123_connected_rank_cycle_interface_20261127 | [Incidence cycle envelope](https://github.com/eliottcassidy2000/each-problem/commit/da1e5d2617ab3ed111fb8e03ac159ae7a49771dc) |
 | 6229 | 1527 | z123_exact_rank_threshold_20261127 | [First positive pair slack](https://github.com/eliottcassidy2000/each-problem/commit/239ddfcfb78fd6f2ba151c20b5005e3155d5d780) |
 | 6230 | 1528 | z123_low_rank_paving_root_barrier_20261127 | [Nonpaving line family](https://github.com/eliottcassidy2000/each-problem/commit/92039f8055a6bd30fd04fd80117ca78c9d44f884) |
+| 6231 | 1529 | z123_rank_six_uniform_spike_20261127 | [Exact padding threshold](https://github.com/eliottcassidy2000/each-problem/commit/9477d1f6ad3135710cbb1da0cfcf08f68d23a335) |

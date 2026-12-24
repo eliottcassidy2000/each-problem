@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 76,
+  "next_index": 77,
   "completed": [
     {
       "index": 5227,
@@ -1581,6 +1581,12 @@
       "id": "opus:2026-03-06:S19b",
       "commit": "6aa38461b0457f76147d40d447302dd565c43ca0",
       "path": "tournaments/hardy-signed-transfer-common-core-rank-one-law.md"
+    },
+    {
+      "index": 76,
+      "id": "opus:2026-03-06:S20",
+      "commit": "8b60c00afd4964b3235673674c32daeb0be20a46",
+      "path": "tournaments/hardy-c-tournament-signed-transfer-squarefree-quotient.md"
     }
   ],
   "initial_manifest": {

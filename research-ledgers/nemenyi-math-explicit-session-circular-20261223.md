@@ -621,4 +621,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 306 | 5335 | KPS 2026-11-13 S29 | [Exact binary SCC arc-shadow fibers](../tournament-metagraph/nemenyi-kps-s29-binary-arc-shadow-fiber-exact.md) — 8043f5c3f4383bbbfe7ce9858972c69e4d645850 |
 | 307 | 5336 | KPS 2026-11-13 S30 | [Monsky odd quotient primary decomposition](../birch-swinnerton-dyer/nemenyi-kps-s30-monsky-primary-substitution-law.md) — ca4836eea56783ba08f9a90abf99df92d1fd5049 |
 
-Current next index **5337 = S290**, completed **307/5432**.
+| 308 | 5337 | S290 | [Reciprocal moment lift and Hankel determinant](../number-theory/nemenyi-s290-marked-pullback-stieltjes-hankel-law.md) — b8b28d510fc974cfa5090b143af10b040f4adf50 |
+| 309 | 5338 | S291 | [Sharp mod13 scalar port query budget](../chan-pak/nemenyi-s291-sharp-mod13-scalar-port-query-budget.md) — 53f460aa33df48471629eb1f3d281dff283958c9 |
+
+Current next index **5339 = S292**, completed **309/5432**.

@@ -322,3 +322,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 132 · 3843 · Death-star July16 S17 · [missing-one Farey measure law](https://github.com/eliottcassidy2000/each-problem/commit/801442a8737d4670192ceb7aa76cf1018575ab13) · all N and all radius explicit Farey neighbor sum for {2,...,N}; old 1/13 small-core question resolved, phi(N+1)-2 isolated contacts at cutoff, maximum2/(N+2), 1020 exact checks. Next Death-star S18.
+
+
+- Pass 133 · 3844 · Death-star July16 S18 · [repaired compact-core flatness refutation](https://github.com/eliottcassidy2000/each-problem/commit/c6afc2264ee9c13a948973261b372c6833d42ebe) · explicit two-scale torus J_{2,5} imaginary >.009 (4096 exact rational slice histogram, 6120 intervals), I_c−J=O(1/c); moving n=2c+5 forces sup |S|²/M=Omega(c), Q=Omega(c²) at every c>=70000. No LRC counterexample. Next chronological descriptor.

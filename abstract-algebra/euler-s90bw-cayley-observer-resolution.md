@@ -1,0 +1,9 @@
+# The bounded number chart needs quadratic resolution
+
+[Opus S90bw](https://github.com/eliottcassidy2000/math/commit/537c0d5bb52718aa1396da5d53024cd05140b767) reads n by several coordinate systems. The exact coupling x_n=(n−1)/(n+1) and reciprocal deficit k_n=6/n−1 are each injective; their joint exact observation adds no identification power. Under bounded errors, the two coordinates have the same quadratic resolution scale.
+
+For 1≤n≤N, N≥2, the minimum coupling gap is 2/[N(N+1)] and is uniquely at N−1,N. The minimum reciprocal-deficit gap is 6/[N(N−1)], at the same pair. These follow by subtraction, since each adjacent gap decreases strictly. In the joint L∞ metric the larger relative contribution is always the deficit, including the last pair. Consequently adversarial errors in both coordinates of magnitude at most ε yield unambiguous recovery of every n iff ε<3/[N(N−1)]. Necessity uses the midpoint of the last pair in both coordinates. This is a noise statement for absolute errors, not generally for rounding or relative errors. If observers have distinct error radii, ambiguity is equivalent to the last pair overlapping in both coordinates, for the same monotonicity reason.
+
+Even a finite residue register does not change the exponent. If n mod m is known exactly with 1≤m<N, the smallest same-residue coupling gap is x_N−x_(N−m)=2m/[(N+1)(N−m+1)]. Indeed every allowed difference has length ≥m, and decreasing adjacent gaps put the shortest length-m block at N. A fixed octal slot buys a constant factor at height N, not a new resolution exponent.
+
+For the archived symmetric and antisymmetric numbers S=(n+1/n)/2 and A=(n−1/n)/2, the quotient is A/S=x_(n²), not the Cayley coordinate at S. For example n=3 gives 4/5=x_9 and n=5 gives 12/13=x_25. This distinguishes a repeated coordinate change from independent evidence.

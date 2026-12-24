@@ -2467,9 +2467,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S107e",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s107e-signed-permutation-overlap.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S107f",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s107f-two-lane-overlap.md"
     }
   ],
-  "next": "ef3d2e70e9949420aa79d510efbc1edaa712a1c5",
+  "next": "2cc546b3bf69f9e3f75eae052e162dd8e8f22bce",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2490,7 +2494,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S107f",
+  "next_session_id": "kind-pasteur:2026-03-14:S107g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

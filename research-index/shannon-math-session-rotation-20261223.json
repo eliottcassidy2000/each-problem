@@ -975,10 +975,18 @@
       "output": "chan-pak/shannon-s197-bridge-free-separator-nine-cycle-floor.md",
       "commit": "431746ddfaeab8f5bc5019429d205c0dc34ca427",
       "proof": "Sharp bridge-free separator cycle floor9, exact equality enumeration and disjoint weighted cut criterion; 54848 entrance and 124 physical charts."
+    },
+    {
+      "index": 5227,
+      "raw_index": 5232,
+      "id": "S198",
+      "output": "chan-pak/shannon-s198-plastic-rank-language-universal-odd-content-reset.md",
+      "commit": "2e2b10ceca707ca5d45c3a2a033b4371611a0490",
+      "proof": "Exact rank3 plastic language, critical gcd seams, universal rank1 odd-content forcing and projective SL2 control; 797161 words, 6122 field-state checks."
     }
   ],
-  "next_index": 5227,
-  "next_id": "S198",
+  "next_index": 5228,
+  "next_id": "S199",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1007,6 +1015,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5232,
+  "raw_next_index": 5233,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

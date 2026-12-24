@@ -472,4 +472,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 221 | 5250 | opus:2026-11-08:S86 | [Ternary packing coverage through 9001](../tournament-spectrum/opus-s86-ternary-packing-coverage-through-9001.md) — 08cd7222d6795cb2b636663ac51e0fa54b39965d |
 
-Current next index **5251 = S225**, completed **221/5432**.
+| 222 | 5251 | S225 | [Graft cyclic Smith and four-read bank](../tournament-spectrum/s225-graft-cyclic-smith-and-four-read-bank.md) — 0a0f5349170fb62f9cd97bab2fe265c4dad3f01b |
+
+| 223 | 5252 | S226 | [All-graft integral observer lattice](../tournament-spectrum/s226-all-graft-integral-observer-lattice.md) — d42eb3062eda31b5fd616b87151c9dc9ff46684d |
+
+Current next index **5253 = S227**, completed **223/5432**.

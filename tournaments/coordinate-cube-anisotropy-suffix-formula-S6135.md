@@ -36,7 +36,7 @@ d_k=max(0,d_(k−2)+w_k−w_(k−1)),
 ```
 starting from d_0=0 if n even and d_(−1)=0 if n odd (take w_0=0). Therefore d_n is exactly the maximal nonnegative suffix sum stated above. The total gain relative to global last parity equals F_n−F_(n−1)=d_n, since the upper and vertical baseline are already fixed. If b>=n−2, every earlier penalized w_k<=0, so only the final term can contribute to a nonnegative suffix optimum; evaluating c_n=a^n and c_(n−1)=n a^(n−1) yields the two formulas.
 
-This gives a canonical one-threshold repair: one can reconstruct an optimum by choosing the final maximizing penalized suffix and the flipped parity from its first index through the top, with the baseline below it (choose the earliest maximizing index if a tie touches a boundary) (ties may allow other optima). The suffix sum formula, not uniqueness of the optimal repair, is the theorem.
+This gives a canonical one-threshold repair: one can reconstruct an optimum by choosing a maximizing penalized suffix starting at j and flipping lower parity from level max(1,j−1) through the top, with the baseline below it (ties may allow other optima). The suffix sum formula, not uniqueness of the optimal repair, is the theorem.
 
 ## Exact independent four-state replay
 1,596 exact BigInt profiles, n=2..20, a in {n,n+1,n+3,2n,5n,n²}, b=1..n+3. Full four-state max-plus DP and the suffix formula agreed. For n=6,a=31,b=5 gain=28,629,151, matching the source's highest sharp control. For n=12,a=12,b=1 gain=27,866,623,818,384.

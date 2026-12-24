@@ -2891,9 +2891,13 @@
     {
       "session": "opus:2026-03-15:S71x",
       "path": "chan-pak/archive-20260315-paley-spectral-support-density.md"
+    },
+    {
+      "session": "opus:2026-03-15:S71y",
+      "path": "chan-pak/archive-20260315-walk-probe-partition-inversion.md"
     }
   ],
-  "next": "7f63d9e7c41ab2b396708649d203331983e22073",
+  "next": "e086b99cee9cfe39c8fb49ce6520c41c8cb10274",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2914,7 +2918,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S71y",
+  "next_session_id": "opus:2026-03-15:S71z",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

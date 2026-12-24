@@ -1671,10 +1671,18 @@
       "output": "chan-pak/shannon-s258-single-return-cayley-birth-bound.md",
       "commit": "3c14c35009a1dda5802b9f5b02e7e618e31912b4",
       "proof": "Physical endpoint parity involution; exact single-return Cayley law and sharp 3/2 birth growth, 108474 marked cuts."
+    },
+    {
+      "index": 5314,
+      "raw_index": 5319,
+      "id": "S259",
+      "output": "divisibility-topology/shannon-s259-common-divisor-power-deletion-invariance.md",
+      "commit": "658c27ff5c5bb42d174f9e2a9f29b1ce322b9dff",
+      "proof": "All common-divisor forbidden power exponents: homotopy invariance except squarefree square edges; allowed-prime q death clock; eight complete persistence replays to N500."
     }
   ],
-  "next_index": 5314,
-  "next_id": "S259",
+  "next_index": 5315,
+  "next_id": "S260",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1703,6 +1711,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5319,
+  "raw_next_index": 5320,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

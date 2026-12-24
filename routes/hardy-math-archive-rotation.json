@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 82,
+  "next_index": 83,
   "completed": [
     {
       "index": 5227,
@@ -1617,6 +1617,12 @@
       "id": "opus:2026-03-06:S26",
       "commit": "f6714bd91be2b41f741af466f48d2ae4f61ac35e",
       "path": "tournaments/hardy-leading-transfer-coefficient-full-score-recovery.md"
+    },
+    {
+      "index": 82,
+      "id": "opus:2026-03-06:S27",
+      "commit": "bc3d3b1ed8963f8dbe3761881ac195ac8026d4a8",
+      "path": "tournaments/hardy-odd-cycle-to-skew-path-tanh-transform.md"
     }
   ],
   "initial_manifest": {

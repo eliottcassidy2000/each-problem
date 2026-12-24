@@ -1,0 +1,18 @@
+# S6185 — Linked Cullen/Woodall exits have an exact ultrametric fork
+
+Source [post-exit inverse](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_cullen_woodall_post_exit_inverse_20261127/README.md). For odd n let V=n3^n. Following the synchronized n-step odd ascent, the two signed rails have even values V+1,V−1. Exactly one has v2≥2. Write the longer cooling branch as V+ε=2^s X with s≥2 and X odd, ε=±1, and let r=s−1. Its dynamics is T_(−ε). The shorter cooling branch has odd exit Y=(V−ε)/2=2^r X−ε in T_(+ε). The next r shortcut steps on Y are exactly odd, since its jth iterate is 3^j 2^(r−j)X−ε. At j=r the value is even E=3^r X−ε.
+
+Compare the next odd-run length a on X with the next cooling length t on E. They are precisely
+a=v2(X−ε), t=v2(3^r X−ε).
+For X=ε the former is infinite in the formal signed dynamics; take X>1 for the finite statement. Put d=v2(3^r−1), so d=1 for odd r and d=2+v2(r) for even r.
+
+**Exact fork:** if a<d then t=a; if a>d then t=d; if a=d then t>d. Conversely every stated finite pair occurs on infinitely many odd indices n at the prescribed sign ε and cooling length s. Indeed t=v2(X−ε·3^(−r)) in the 2-adic integers. The two centers differ by valuation d. Unequal valuations take the minimum; when both differences to the first center have valuation d, their leading bits cancel. The loci are nonempty residue classes for every permitted pair: a<d is the original annulus; a>d is an annulus around ε; a=d,t>d is an annulus around ε·3^(−r). Each is realizable by the source bijection n3^n mod powers of 2, fixing V≡2^s X−ε. Arbitrarily large positive n in the appropriate class make X>1. The source's independent CRT planting at 5 and 7 can also preserve these finite conditions while ensuring both start values composite.
+
+Under uniform odd residues X (equivalently uniform odd indices conditional on s,ε), the exact probability table is
+Pr(a=k,t=k)=2^(−k) for 1≤k<d;
+Pr(a=k,t=d)=Pr(a=d,t=k)=2^(−k) for k>d;
+all other pairs have mass zero. (The infinite centers have Haar measure zero.) Sum=1. Thus conditioning on a long odd run on the long-cooling side forces the other side's secondary cooling count to be exactly d. For s even, r odd, d=1: either a=1<t or t=1<a, never simultaneous ≥2. For s odd, the common short valuations below d act as a shared clock; the two deep tails split at d. The location depends on the 2-adic valuation of s−1, not on n itself.
+
+Replay 6,630 exact checks: s=2..14, ε=±1, odd X=3..511, compute a,t and d by integer repeated halving; all obey the fork. This is an actual correlated signed-exit constraint, stronger than separate parity-word realizability; it neither guarantees strict descent nor constrains arbitrary single-rail starting numbers.
+
+Three historical roots: [Cullen/Woodall certificate machines](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/cullen_woodall_prime_certificate_and_sieve_barrier_20261127), [shared midpoint signed clocks](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/cullen_woodall_signed_collatz_clocks_20261127), [Pythagorean address determinant](https://github.com/eliottcassidy2000/each-problem/commit/b82d8287fb620bb42125633821a29ed6429dfc2a) (Hardy's mixed schedule certificate, distinct local structure). The two-center fork is a useful toy model of independently varying versus shared ultrametric filtration bands in absolute-shtuka deconstruction, without assuming a global Frobenius equivariance theorem.

@@ -1,0 +1,7 @@
+# Exact tournament diagnostics need quadratic comparisons
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/f99d5f5664340b530edb0773a982e350c64d9f1b).
+
+Consider an adaptive exact edge-query algorithm on an unknown tournament, asked only for the Hamilton-path count H (or just whether there is a cyclic triangle). Run it against the transitive order 1→2→…→n. Every nonconsecutive pair i<j must be queried. Otherwise flip only the unqueried arc i→j. The transcript is unchanged but i→i+1→j→i is now a cyclic triangle. The old order is not the only way to see the discrepancy in H: the middle interval vertices i+1,…,j−1 form a nonempty transitive list L; the induced interval has the block-cycle i→L→j→i. It has at least three Hamilton paths, by cycling the three blocks and reading L increasingly. These paths extend across the unchanged ordered prefix and suffix, whereas the original transitive tournament had precisely one. This proves the lower bound (n−1)(n−2)/2 even along a transitive transcript, with no computational assumptions beyond exactness and the edge-query model.
+
+Sorting with a promised transitive comparator is a different task so there is no contradiction with merge sort. In the archive’s grouped model, querying all inside-block edges and obtaining only a block order does not certify cross-block arcs are uniform. Under an explicit ordered-join promise the scalar H does compose by multiplication, but the promise is what supplies the otherwise missing cross-block data.

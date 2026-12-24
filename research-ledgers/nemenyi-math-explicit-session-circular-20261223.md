@@ -577,4 +577,7 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 | 278 | 5307 | S265 | [Resistance defect and SCC equality](../tournament-metagraph/nemenyi-s265-resistance-defect-equality.md) — 95cea7179309a50a2a9ea17f191a2fbf8e93c2c1 |
 | 279 | 5308 | S266 | [All-gap resistance-marked multiplicities](../tournament-metagraph/nemenyi-s266-all-gap-resistance-multiplicity.md) — e1e6b673fb1f8c2f5cf83d8fc730adc849e533ea |
 
-Current next index **5309 = S267**, completed **279/5432**.
+| 280 | 5309 | S267 | [Quadratic Gaussian covariance sampling barrier](../jacobian-conjecture/nemenyi-s267-quadratic-covariance-sampling-barrier.md) — 0cff0cfa6b7218fc83a7a972e8bbbf871ad69783 |
+| 281 | 5310 | S268 | [Complete parity word decoder](../tournament-metagraph/nemenyi-s268-complete-parity-word-decoder.md) — 415717e2a5be6ac168735e4bb2e94387f0b58335 |
+
+Current next index **5311 = S269**, completed **281/5432**.

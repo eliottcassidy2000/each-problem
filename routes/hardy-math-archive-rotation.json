@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5384,
+  "next_index": 5385,
   "completed": [
     {
       "index": 5227,
@@ -951,6 +951,12 @@
       "id": "S325",
       "commit": "0daacb388593d30ca517ccdc675de2f55a5c8241",
       "path": "chan-pak/hardy-archive-S325-single-scalar-rail-decoder.md"
+    },
+    {
+      "index": 5384,
+      "id": "S326",
+      "commit": "0bb80cd9608ae5306a0b20881534800bdf304892",
+      "path": "chan-pak/hardy-archive-S326-greedy-all-slot-carry-extrema.md"
     }
   ],
   "initial_manifest": {

@@ -1623,10 +1623,18 @@
       "output": "chan-pak/shannon-s252-integral-seven-state-query-lattice.md",
       "commit": "5e2a5c1a69f8c4762c0dcd2f73f47bb8a31e2253",
       "proof": "Exact index-16 signed seven-state lattice, seven explicit integral queries of index128, integral gluing"
+    },
+    {
+      "index": 5308,
+      "raw_index": 5313,
+      "id": "S253",
+      "output": "chan-pak/shannon-s253-fourth-prime-context-derivative-test.md",
+      "commit": "f589d81f25a6f65534575053328d65c0ac0caff9",
+      "proof": "Fourth prime-power context ideal exact half-grid second derivative test, 3p minimum degree, archived S252 priority corrected"
     }
   ],
-  "next_index": 5308,
-  "next_id": "S253",
+  "next_index": 5309,
+  "next_id": "S254",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1655,6 +1663,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5313,
+  "raw_next_index": 5314,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

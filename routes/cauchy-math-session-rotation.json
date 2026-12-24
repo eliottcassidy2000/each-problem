@@ -834,11 +834,15 @@
     {
       "id": "S320",
       "commit": "e4fa9a4738890e85bbb8fb34ffad731d45d7ab07"
+    },
+    {
+      "id": "S321",
+      "commit": "146f60b7cbd801e9aa1eca2e45754eb3f7807cd2"
     }
   ],
-  "next_id": "S321",
-  "next_index": 5379,
-  "coverage_note": "201/5413 consecutive unique historical sessions verified; S320 exact robust F1 wedge code distance 2(n−2), optimal one-erasure sparse bank; S319 shadow extension confirmed archive recovery. Next S321.",
+  "next_id": "S322",
+  "next_index": 5380,
+  "coverage_note": "202/5413 consecutive unique historical sessions verified; S321 sharp promised aligned-spine noisy separation 4n−10 and directed rotation-cycle structure. Next S322.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -861,5 +865,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session321_selective_returns_and_fano_wiring_20261113"
+  "next_source": "05-knowledge/results/session322_target_inverse_prime_channels_20261113"
 }

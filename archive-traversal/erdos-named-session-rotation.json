@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2457,
-  "next_id": "codex:2026-06-27:S267",
+  "next_index": 2458,
+  "next_id": "codex:2026-06-27:S268",
   "completed": [
     {
       "index": 2283,
@@ -2288,6 +2288,19 @@
         "86e6a9128628d5faf8c3d6141832451009f388fd",
         "a4bd866071a2ed63e7d6c3f71dceb79c3f095d5e",
         "cffe0d95256d64478d2d19d95bb67ef1d9287383"
+      ]
+    },
+    {
+      "index": 2457,
+      "id": "codex:2026-06-27:S267",
+      "source": "9890d851b1552ca917bf58dc1fc55644d40b00fb",
+      "output": "lonely-runner/erdos-named-02457-s267-coordinate-resurrection-error-erasure.md",
+      "commit": "f3e712637d3294fc34be9567757e010f5bf35626",
+      "proof": "Exact endpoint readout null-vs-positive multicover for errors/erasures; 91 two-hole cores, 14 tolerate one wrong read, 3 tolerate two; all apex banks have universal-coordinate count equal min distance",
+      "support": [
+        "fb97d471233bf798889331730550cdb929933709",
+        "96e4feb1a9e809b3703f41928bc6f7118a2e3509",
+        "16010f8e885ef73cb2baddad0cb89e7cabebe15a"
       ]
     }
   ],

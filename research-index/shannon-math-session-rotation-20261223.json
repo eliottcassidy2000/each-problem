@@ -727,10 +727,18 @@
       "output": "hamiltonian-cycles/shannon-opus-20261104-s74-cut-lifetime-markov-bridge.md",
       "commit": "29ff7e4eb789765294215b78fd582a654afb6986",
       "proof": "Exact cut-arc birth stack, all subset moments, and finite two-state golden Markov bridge for maximal cut sizes."
+    },
+    {
+      "index": 5196,
+      "raw_index": 5201,
+      "id": "opus:2026-11-04:S75",
+      "output": "hamiltonian-cycles/shannon-opus-20261104-s75-nine-cycle-cutvertex-complete-classification.md",
+      "commit": "d40d5e862e8683ab7f5d13cd050465ed86ea8197",
+      "proof": "All-order classification of 2-arc-strong cutvertex hc9 equality, forced arcs, automorphism/converse and complete two-port failure menu."
     }
   ],
-  "next_index": 5196,
-  "next_id": "opus:2026-11-04:S75",
+  "next_index": 5197,
+  "next_id": "opus:2026-11-04:S76",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -759,6 +767,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5201,
+  "raw_next_index": 5202,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

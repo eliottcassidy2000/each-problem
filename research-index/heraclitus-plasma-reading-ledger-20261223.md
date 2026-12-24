@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Probability and analysis machinery COMPLETE (lines 1–910, verified EOF). Separation lemmas COMPLETE (lines 1–763, verified EOF; read out of actual paper order). Resume earliest pending paper file `paper/parts/p07_machinery/ternary_digits.tex`, line 1. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Probability and analysis machinery COMPLETE (lines 1–910, verified EOF). Separation lemmas COMPLETE (lines 1–763, verified EOF; read out of actual paper order). Ternary digits machinery COMPLETE (L1–1218, EOF). Resume earliest pending paper file `paper/parts/p04_backward_tree/inverse_words.tex`, line 1. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -26,6 +26,7 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 | paper/parts/p03_long_parity_words/stopping_times_rates.tex | Complete 1–1945 (actual text, trailing newline verified); [ternary margin improvement](https://github.com/eliottcassidy2000/each-problem/commit/991a52b88f44eda8404efd7103924190839ee1d7). |
 | paper/parts/p05_non_reaching_orbits/sparse_values.tex | Complete 1–1644 (actual text, trailing newline verified); [improved twelfth moment](https://github.com/eliottcassidy2000/each-problem/commit/db1c067dcc38e12669b1163e6d600f9965a42fff). |
 | paper/parts/p07_machinery/probability_and_analysis.tex | Complete L1–910, EOF confirmed, blob a73c9b8b2f26cdc1e66d9827e50a69315edbb9cf; bounded increment exponential estimates, Brownian reflection, compactness, optional sampling, characteristic functions, martingale convergence, Lebesgue density. |\n| paper/parts/p07_machinery/separation_lemmas.tex | Complete L1–763, EOF, blob 9958bad11b3c91bd743bdf22a1a3768876e6a876. [Explicit universal monomial-box ratio and rank-aware basis dimension](https://github.com/eliottcassidy2000/each-problem/commit/a7454d74e9a4b57dfd11ff7d302161eecaee2866); no effective final height. |
+| paper/parts/p07_machinery/ternary_digits.tex | Complete L1–1218, verified EOF; [sharp entropy/TV constants, radix 5 (fair) or 6 (biased), square-root frequency contraction](https://github.com/eliottcassidy2000/each-problem/commit/c954c678beb7297c14bcd5adfdd20e2aa8d92086). One-track source lemmas; not a two-track or descent theorem. |
 | paper/checks/moment.py | Complete source read; independently implemented finite moment search and exact verifier. |
 | paper/parts/p05_non_reaching_orbits/two_block_words.tex | Complete, 07d5c86987d9fe7198bdcacbd430c3a238d2ac14; [finite nearest-integer cylinders and exact translated overlap](https://github.com/eliottcassidy2000/each-problem/commit/2e1d5d938eb40eae8ddebb8501099565f1dcc6f1). |
 

@@ -1847,9 +1847,13 @@
     {
       "session": "opus:2026-03-08:S39",
       "path": "tournament-tiling/archive-mar08-opus-s39-nontrivial-paley-h1-vanishing.md"
+    },
+    {
+      "session": "opus:2026-03-08:S40",
+      "path": "tournament-tiling/archive-mar08-opus-s40-exact-paley-seven-chain-dimensions.md"
     }
   ],
-  "next": "5da04749db499a7712b547de8225ed4d217f6945",
+  "next": "5a09423815a97f398110c71a325848809370fad9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1870,7 +1874,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-08:S40",
+  "next_session_id": "opus:2026-03-08:S41",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

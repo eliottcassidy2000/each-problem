@@ -80,3 +80,5 @@ Completed **47/5413**. Next **849**, raw850, kind-pasteur:2026-03-22:S20cd, sour
 |46|847|[S20cb](https://github.com/eliottcassidy2000/math/commit/b3fa1f17509aa9754683b58a1d26e91967008c3e)|[Signed complement holonomy and exact spanning-tree factor](https://github.com/eliottcassidy2000/each-problem/commit/775c7bc9976d42a342ed47eb83f2e888d9f398c4)|
 
 |47|848|[S20cc](https://github.com/eliottcassidy2000/math/commit/5a198167823769c873d27c3e2614a80a13e42f43)|[Actual n−2 probabilistic descent and Walsh singular spectrum](https://github.com/eliottcassidy2000/each-problem/commit/c0a35a1be2a6861aae7a790246828238fafbff7e)|
+
+|48|849|[S20cd](https://github.com/eliottcassidy2000/math/commit/42bb46635330c2340d72cf7c815b5e9fe3387fc0)|[Full-endpoint adjacency ambiguity at all orders ≥5; exact G5 perfectness](https://github.com/eliottcassidy2000/each-problem/commit/e8135c8251199e92af797c837ffb5eb435189817)|

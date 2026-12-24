@@ -1839,9 +1839,13 @@
     {
       "session": "kind-pasteur:2026-03-08:s43",
       "path": "tournament-tiling/archive-mar08-kps-s43-deletion-betti-and-missing-edge.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-08:S43f",
+      "path": "tournament-tiling/archive-mar08-kps-s43f-anchored-triangle-homology.md"
     }
   ],
-  "next": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+  "next": "7b74ae785c7911bdd8317af02ec1312a586a64a1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1862,7 +1866,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-08:S43f",
+  "next_session_id": "opus:2026-03-08:S39",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1943,10 +1943,18 @@
       "output": "tournament-metagraph/shannon-kps-s27s2-self-converse-chart-grammar.md",
       "commit": "8092dc5c6cd54372632ce53de618cf0eb40a5622",
       "proof": "Odd self-converse chart OGF E=(1-g²)/(1-g-g²) for two-colored grammar g; marked labeled mass same substitution; 66066 exact arrays."
+    },
+    {
+      "index": 5348,
+      "raw_index": 5353,
+      "id": "kind-pasteur:2026-11-13:S28",
+      "output": "tournament-metagraph/shannon-kps-s28-fixed-score-dual-spectrum-slot-fibers.md",
+      "commit": "f1f1d174c64559f3516015f4aa061aa9685af932",
+      "proof": "Four-letter strong alphabet, Theta(4^k/k) same Q named scores skew and ordinary spectra; symmetric ordinal coronal register; n50 fiber 6720 with 48 SC."
     }
   ],
-  "next_index": 5348,
-  "next_id": "kind-pasteur:2026-11-13:S28",
+  "next_index": 5349,
+  "next_id": "kind-pasteur:2026-11-13:S29",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1975,6 +1983,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5353,
+  "raw_next_index": 5354,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

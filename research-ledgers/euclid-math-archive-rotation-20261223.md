@@ -481,3 +481,5 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 - Pass 200 · final-index3911 · opus July16 S326 · [spectral excess translation asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/e07b8d4aca3ad0435b0d487fdb6bf7c1e8fb601c) · exact dilation invariant, translated pair overlap M=M0+E, C residue mod13lcm diffs; η−1=||PCu||²/(γL0T⁴)+O(T⁻⁵), first nonconstant row perturbation order m yields exponent2m. {1,2,3}+26j coefficient13/153. Full-rank diagonal baseline, no global extremal claim. Next S327.
 
 - 201 / final-index 3912 — opus July 16 S327 (THM-896). Exact transitive attachment fertility and self-converse parity, all orders; 2,046 literal canonical checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/e90179640f7983a815892a8a01f881e3188e201d). Next S328.
+
+- 202 / final-index 3913 — opus July 16 S328 (THM-897). Archived accessible clean level-five packet existence closed: max1397, exact positive B5 .00953298968665, 21,004 event checks. [Proof](https://github.com/eliottcassidy2000/each-problem/commit/ca08d59097b7d2a5ac66bae8e3001660d639ba1d). Next S329.

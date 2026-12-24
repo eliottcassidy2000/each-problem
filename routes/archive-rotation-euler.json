@@ -2923,9 +2923,13 @@
     {
       "session": "opus:2026-03-15:S90",
       "path": "chan-pak/archive-20260315-one-return-characteristic-edge-recurrence.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90b",
+      "path": "chan-pak/archive-20260315-one-return-perron-lambert.md"
     }
   ],
-  "next": "dc318274e8a5c263daf5a09b47364407144b79fa",
+  "next": "a9a67d0adba96d0fc41bb4311b81103e37fb8373",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2946,7 +2950,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90b",
+  "next_session_id": "opus:2026-03-15:S90c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

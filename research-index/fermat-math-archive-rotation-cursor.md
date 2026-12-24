@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **395/7425**. Next expanded **6331**, base 1629 moore_square_trades_20261129. Wrap at 7424→0 until 5936.
+Completed **400/7425**. Next expanded **6336**, base 1634 pollock_49_square_phase_two_guard_20261129. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -421,3 +421,8 @@ Completed **395/7425**. Next expanded **6331**, base 1629 moore_square_trades_20
 | 6328 | 1626 | moore_chanpak_wedge_and_two_edit_repairs_20261129 | [Every balanced multi-edge wedge repair has an exact shifted binomial cost](https://github.com/eliottcassidy2000/each-problem/commit/5d4e4cae3821017d0ae240ea81af6c6dbb295eb9) |
 | 6329 | 1627 | moore_mazur_contacts_20261129 | [The Petersen wedge extension allows twenty extra distinguished sites](https://github.com/eliottcassidy2000/each-problem/commit/5152f9d8d955eb7747f98a24677aa808f30c0d64) |
 | 6330 | 1628 | moore_signed_prime_involutions_20261129 | [The three prime pentagons have a sharp mod-four necklace mixing exponent](https://github.com/eliottcassidy2000/each-problem/commit/fbd742a1e743c5a062cdb324ffef153ddaa8d8dd) |
+| 6331 | 1629 | moore_square_trades_20261129 | [Closed-neighborhood automorphism rigidity of the hypothetical 57-Moore chart](https://github.com/eliottcassidy2000/each-problem/commit/f7b904f78299bd7157423c9066ebe2ed2a7c0744) |
+| 6332 | 1630 | moore_two_sheet_returns_and_collatz_20261129 | [Character-resolved square energy for arbitrary regular sheet groups](https://github.com/eliottcassidy2000/each-problem/commit/6a9303dfa698a74d35ae243eb2d6115678b14b51) |
+| 6333 | 1631 | nine_wedge_cube_e61_20261129 | [Exact mixed derivative on two spanning path blocks](https://github.com/eliottcassidy2000/each-problem/commit/2799f21a72b0f1cccd2807aaf2b65c7f5489198d) |
+| 6334 | 1632 | paley_automata_orientation_trades_20261129 | [Quadratic-automaton conjugacy is a complete state-space classification](https://github.com/eliottcassidy2000/each-problem/commit/d88c3b7b21d58678aa9667d0f8409ee70a4d6ea1) |
+| 6335 | 1633 | pfaffian_pentagon_boundary_20261129 | [Exact adversarial error radius of the full Pfaffian sign decoder](https://github.com/eliottcassidy2000/each-problem/commit/93beddc779139d19d10d4a8afc2571b6ec5798e8) |

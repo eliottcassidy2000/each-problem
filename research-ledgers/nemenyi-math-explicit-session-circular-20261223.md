@@ -502,4 +502,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 236 | 5265 | S233 | [Full odd-modulus bridge receiver](../chan-pak/nemenyi-s233-bridge-all-odd-moduli.md) — f305c49f4c03175f2cac5875c6601fc89893c245 |
 
-Current next index **5266 = S234**, completed **236/5432**.
+| 237 | 5266 | S234 | [Reciprocal sweep](../chan-pak/nemenyi-s234-forward-backbone-reciprocal-sweep.md) — ea06ea0d95882fb3824a66fb4988da956cdf1800 |
+
+Current next index **5267 = S235**, completed **237/5432**.

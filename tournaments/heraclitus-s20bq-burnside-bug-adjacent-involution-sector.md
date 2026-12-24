@@ -1,0 +1,33 @@
+# S20bq court case: exact spurious involution sector and leading asymptotic error
+
+Chronological pass 33, index 834. Actual source: [court case S20bq](https://github.com/eliottcassidy2000/math/blob/48b961402b09dd960f443e88e2e15739d3aabc90/02-court/active/CASE-burnside-formula-bug.md), [full archived implementation](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/04-computation/burnside_fix_s20bq.py), [full output](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/05-knowledge/results/burnside_fix_s20bq.out), [broadcast](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/agents/broadcast/archive/MSG-468-from-kind-pasteur-2026-03-22-kind-pasteur-2026-03-22-s20bq.md). The source printed formula values 2,5,15,66 at n=3–6, then crashed in an unrelated analysis comprehension. Its brute force was correct. The [previous pass](https://github.com/eliottcassidy2000/each-problem/commit/7cfbdba32c2f8783ebc7cfc0f1b1ee8b40dee0cf) already supplies the correct signed Burnside law; this pass identifies the actual defect and prices it.
+
+## The bug is a cumulative-orientation sum, not a transition sum
+
+The function count_tournament_fixed follows the ordered pair (sigma^t(a),sigma^t(b)), tests whether its first entry exceeds its second, and adds this bit for t=0,...,L−1. At L it breaks BEFORE reading the sign of the returning pair. If s_t is the ordered-pair orientation bit, the actual canonical transition sign is s_t XOR s_(t+1), so its XOR around the orbit telescopes to s_L (s_0=0). It is NOT sum s_t over t<L modulo 2. Fix by comparing the returning ordered pair to the initial pair, or by tracking each canonical one-step transition through closure. All even vertex cycles then exclude the permutation. A 3-cycle on its internal pairs is falsely rejected; a transposition of neighboring labels is falsely accepted.
+
+## Exact bug sector
+
+On involutions with r transpositions, every unordered pair orbit has length one or two. A length-one orbit passes the buggy test even when its endpoints exchange. On a length-two orbit, the erroneous middle bit is zero iff the permutation preserves the order of the two endpoints; this condition is independent of which member is the representative (the second application reverses precisely the same bit). Therefore an involution is erroneously accepted iff the only inversions in the whole permutation are its own transpositions.
+
+This is equivalent to a product of disjoint adjacent transpositions. Indeed if a moved pair a<b has an intermediate x, absence of extra inversions in (a,x) and (x,b) would require b<sigma(x)<a, impossible. Conversely disjoint adjacent swaps invert only their own pairs. The number of such involutions is binom(n−r,r), the path matching count. Each has binom(n−2r,2)+r fixed unordered pairs; every other pair orbit has length two. Hence the entire spurious nonidentity involution contribution to the erroneous numerator is
+sum_(r=1..floor(n/2)) binom(n−r,r) 2^[binom(n,2)−r(n−r−1)].
+The correct contribution is zero. For r=1 this is (n−1)2^[binom(n,2)−n+2], instead of binom(n,2) such terms under the symmetric graph rule. In particular the bug is genuinely order dependent even within a single conjugacy class.
+
+## Leading relative error
+
+Write M=binom(n,2); let B_bad be the raw erroneous numerator and B_true=n! A000568(n). Then
+(B_bad−B_true)/2^M = (n−1)2^{−n+2}+O(n^4 2^{−2n}).
+Indeed identity is equal, support two is exactly the preceding adjacent-transposition sector, and support three is a 3-cycle with pair-orbit deficit 2(n−3)+2=2n−4. Support four moves at least 4(n−4)+6−2 unordered pairs and each nontrivial orbit contributes ≥half its moved sites in deficit, giving ≥2n−6. For k≥5 moved vertices, at most k/2 of their internal unordered pairs are fixed. Thus M−o(sigma)≥k(2n−k−2)/4. For k≤n/3 this is ≥k(5n/3−2)/4 and the total is bounded by a geometric tail beginning at k=5 using ≤n^k permutations. That tail is o(n^4 2^{−2n}). For k>n/3 the deficit is Ω(n²) and even n! possibilities are negligible. The same bounds apply to either accepted numerator, since either contributes at most 2^o. Also B_true/2^M=1+O(n^4 2^{−2n}) (no support-two survival). Flooring B_bad/n! changes relative error by ≤n!/2^M, negligible. Thus the erroneous answer eventually overcounts by a relative amount asymptotic to (n−1)2^{−n+2}, even though it is not a legitimate group average. This is a much longer-lived defect than the genuine leading three-cycle correction.
+
+## Exact replay
+
+Independent literal traversal of the archived loop gives raw numerators 16,136,1808,47712 at n=3,4,5,6, with remainders 4,16,8,192 modulo n!, respectively. So even the apparently correct n=3 floor conceals a failed integrality check. At n=7,8 the floors are 516,7509, not 456,6880. Every permutation through n=8 was also tabulated by cycle type; the involution coefficients agree with the path matching formula.
+
+```js
+function bad(p){let n=p.length,V=new Set(),o=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let a=i,b=j,flips=0;if(V.has(i*n+j))continue;while(true){let key=Math.min(a,b)*n+Math.max(a,b);if(V.has(key))break;V.add(key);flips+=a>b;[a,b]=[p[a],p[b]];}if(flips%2)return 0n;o++;}return 1n<<BigInt(o);}
+function ct(p){let s=new Set(),a=[];for(let i=0;i<p.length;i++)if(!s.has(i)){let k=0,j=i;while(!s.has(j)){s.add(j);k++;j=p[j]}a.push(k)}return a.sort((x,y)=>y-x).join(",")}
+let res=[];for(let n=2;n<=8;n++){let hist={},t=0n;function rec(p,used){if(p.length===n){let a=bad(p);if(a){let k=ct(p);hist[k]=(hist[k]||0)+1;t+=a};return;}for(let i=0;i<n;i++)if(!used.has(i))rec([...p,i],new Set([...used,i]));}rec([],new Set());let f=1n;for(let i=1;i<=n;i++)f*=BigInt(i);res.push({n,hist,numerator:String(t),floor:String(t/f),remainder:String(t%f)});}return res;
+```
+
+Three connections: the [path matching seam](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886) enforces nonoverlapping physical intervals; the [Cater-style fixed-sector low bits](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/research/euclid-a000568-every-even-cycle-sector-first-two-bits.md) require conjugacy-invariant contributions, so the spurious sector cannot be assigned a legitimate arithmetic bit; the [two-vertex transitive-module obstruction](https://github.com/eliottcassidy2000/math/blob/ce1e9c0dd7478ab275d7afb8f291e7ea63146217/session197/converse-clone-lengths/multiblock/PROOF.md) distinguishes physical adjacency from global anti-symmetry. No new fixed-tournament enumerator is claimed: the correct formula was already known.

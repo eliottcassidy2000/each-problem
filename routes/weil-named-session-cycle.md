@@ -527,3 +527,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 255/5415 · index 4900 · 2026-10-26 Opus:S62 (8136184188ff86f163b4512dcd5ccf33e83dce45) · 69016e64496a2b11de006e92c3a1a657146501d7 · complete shifted power-image clock classification; only composite n=9; 399960 checks. Slack 1798112186.134979.
 
 - 256/5415 · index 4901 · 2026-10-26 S64 lca reverse valuation · 9c04f87c336e8299185b22fdb633236267840483 · arbitrary weighted LCA Newton precision dimensions, exact minimum marked/adaptive zero-error read count. Slack 1798112332.379889.
+
+- 257/5415 · index 4902 · 2026-10-26 S65 cryptid tournament interfaces · 86b7c9d1a0e5a5326750f8f3e244f0c608f8b4e3 · exact simultaneous elementary abelian involution defect hull and coset leaders; regular cube optimum and minimizer count. Slack 1798112467.507819.

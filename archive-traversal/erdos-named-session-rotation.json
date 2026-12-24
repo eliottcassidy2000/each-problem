@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2475,
-  "next_id": "kind-pasteur:2026-06-27:s253",
+  "next_index": 2476,
+  "next_id": "kind-pasteur:2026-06-27:s254",
   "completed": [
     {
       "index": 2283,
@@ -2522,6 +2522,19 @@
         "f630e505598b00260d7590e5504e00c5f43048b1",
         "4874df7febe8e003baeba0b97e8140726d11d93d",
         "7e7fb302b206d33ce1b44c737822927746dd5828"
+      ]
+    },
+    {
+      "index": 2475,
+      "id": "kind-pasteur:2026-06-27:s253",
+      "source": "1ab7847ef4a2b9402cf7ce9bf14337571503ffb6",
+      "output": "lonely-runner/erdos-named-02475-kps-s253-multifar-marked-gap-clusters.md",
+      "commit": "3b204ffafa417a9f54c4de320135a4b4b027c5e8",
+      "proof": "Unbounded height marked multi-far clusters: partition 13-r residuals into <=r common-gap clusters, exact shared lift collisions + unequal-radius Fourier criterion for r=2..6",
+      "support": [
+        "209c95f719132e02e5eab17ade1fdf2629018f70",
+        "45d4236991878d3b627036e3e0b7fbaa4a2a9ed0",
+        "ac0833553d87d6cbc1f02b0f0e477f1c991a4b42"
       ]
     }
   ],

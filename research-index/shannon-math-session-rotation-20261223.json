@@ -1167,10 +1167,18 @@
       "output": "tournament-metagraph/shannon-opus-s85-path-site-ferrers-gluing.md",
       "commit": "e60ac6fb8ec6dbe2986a16ca4977f5368bc269c8",
       "proof": "Honest position path presheaf, one-plus local walk sheafification, sharp fixed-tournament interval threshold, universal binom(n−2,2) collision tests, near-full Ferrers matching Möbius inversion, endpoint cycle-deck price. 5400 exact checks."
+    },
+    {
+      "index": 5251,
+      "raw_index": 5256,
+      "id": "S214",
+      "output": "chan-pak/shannon-s214-exact-increments-through-24.md",
+      "commit": "3aab1d7a3016d42add3b5c495da79346e37f1c3c",
+      "proof": "Positive deletion increment 2k admits full marked core of at most floor(3 log_3(6k−1)) vertices; quasi-poly exact inverse general k. Exact all-order parent sets through increment 24, 62,420 marked extensions, 94 witnesses."
     }
   ],
-  "next_index": 5251,
-  "next_id": "S214",
+  "next_index": 5252,
+  "next_id": "S215",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1199,6 +1207,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5256,
+  "raw_next_index": 5257,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

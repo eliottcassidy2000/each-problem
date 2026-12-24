@@ -1,0 +1,15 @@
+# Two coupled bilinear seam reads: exact pencil law
+
+Transfer 305, [Opus S92](https://github.com/eliottcassidy2000/math/commit/8a3462fdec8b46b904132d3964d953edf6ee9240), THM-5134/5135. The source proves local scalar density and relates uniform rank-four seams to E8; it does not solve Chan–Pak. Extend the *uniform-state* bilinear seam to two outputs sharing both state vectors.
+
+Let u,v be independent uniform vectors over F_q^r and set Y=(u^TAv,u^TBv), with arbitrary r-by-r matrices. For each direction L=[a:b] in P¹(F_q), let ρ_L=rank(aA+bB). Then for y∈F_q²,
+    q² P(Y=y)=1−Σ_L q^(−ρ_L)+q Σ_(L perpendicular to y) q^(−ρ_L).
+For y≠0 the last sum contains exactly one direction, while for zero it contains all. Proof: for any additive character χ, averaging first over v gives Eχ(u^T(aA+bB)v)=|ker(aA+bB)^T|/q^r. Fourier inversion then groups the nonzero (a,b) into scalar multiples. Their character sum is q−1 on the perpendicular line and −1 otherwise. QED. Thus the labeled pencil-rank profile, not the individual seam ranks, is necessary and sufficient to recover the full output law, since Fourier inversion is invertible. In particular joint classes are uniformly distributed on the nonzero output vectors iff every pencil direction has the same rank; no claim of independence follows.
+
+Example: A=I and B a single nilpotent Jordan block. All directions except [0:1] have rank r; that one has rank r−1. The zero target has factor 1+(q−1)(q+q)q^(−r); for nonzero y with second coordinate zero the factor is 1+(q²−2q)q^(−r); for other nonzero y it is 1−q q^(−r) (substitution in formula: sum=2q q^(−r), normal perpendicular contribution q q^(−r)). In contrast, choose B with irreducible characteristic polynomial of degree r≥2. Every direction has full rank, so zero factor 1+(q²−1)q^(−r), all other factor 1−q^(−r). Both A and the irreducible B are invertible; to obtain two invertible matrices with a singular pencil choose B=I+J instead (same rank profile as nilpotent example, rotated exceptional direction). This demonstrates distinctly coupled outputs with identical two scalar rank observations.
+
+For m any modulus, the same argument gives the exact Fourier coefficient indexed by a,b mod m:
+    E exp(2πi(aY₁+bY₂)/m) = ∏_i gcd(s_i,m)/m,
+where s_i are the integral Smith factors of aA+bB (gcd(0,m)=m). Chinese remaindering yields independent local Fourier laws, including bad primes, without assuming nondegeneracy. The full law is finite inverse DFT. This version retains singular pencil directions and their prime-power depth.
+
+Archive bridges: the divisor-board all-field rank and prime-power valuation slots, the 5/11 bilinear seam in prior transfers S162–S164, and S92's square-table/E8 rank law; [peer's skew histogram](https://github.com/eliottcassidy2000/each-problem/commit/81966e7a031495b4783aea99e8820eaf3285226a) likewise has hidden joint information beyond equal lower scalar moments. These are uniform-state laws only, not a claim of native F1 joint equidistribution or completeness.

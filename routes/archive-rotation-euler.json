@@ -3319,9 +3319,13 @@
     {
       "session": "opus:2026-03-16:S90aj",
       "path": "chan-pak/euler-s90aj-odd-cycle-width-three-gap.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ak",
+      "path": "chan-pak/euler-s90ak-component-factorization-low-bits.md"
     }
   ],
-  "next": "f32585feedba057dd61c32cd9781074454d72de0",
+  "next": "e1add4cd7a9fda6f854e340c7e58fb2af3ef357e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3342,7 +3346,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90ak",
+  "next_session_id": "opus:2026-03-16:S90al",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

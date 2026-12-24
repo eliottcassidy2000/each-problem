@@ -573,3 +573,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 278/5415 · index 4923 · 2026-10-27 main S80 tournament symmetry (pinned CONVERSE_RECOVERY.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 2ed293d13c9846610a197cd58f6579ec3628604e · full anti-rotation exact mixed depth convolution and distinct nonstrong/strong imprimitive asymptotics. Slack 1798118824.935519.
 
 - 279/5415 · index 4924 · 2026-10-28 KPS:S7 (5c73949b44b5a88bbca053b908d2e1f2a172acb1) · da3c5353084f5d144287d08898e889b0e09bfaa5 · Fermat-prime full-level coset positive-word product law and exact 257 affine diameter37 and hidden translation cost. Slack 1798119133.536049.
+
+- 280/5415 · index 4925 · 2026-10-28 Opus:S67 (83b601158076669edc8729ce461f150da1c3877e) · 82b596441015be5ec4e12b32d6cb97373bbcfb7f · prime-reciprocal spline knot CRT gap/multiplicity, real and circular energies; 143979 checks. Slack 1798120697.355389.

@@ -1,0 +1,442 @@
+# S2 re-opened: graded deck cancellation preserves the cubic term but not the fourth
+
+Historical source [March 5 S2](https://github.com/eliottcassidy2000/math/commit/fa056c059cf32a7dc00df61436eb14949fde6b74) (manifest archive filename returned 404, exact S2 historical commit read instead). The numerical 1729=95095/55, direct H(T11) enumeration and c9=11055 deletion count are distinct observers. We use the same warning against scalar conjecture extrapolation: compare the actual triangle-only independence polynomial before taking its logarithm.
+
+Peer inputs: [order-15 overlap pair](https://github.com/eliottcassidy2000/each-problem/commit/1dd222489d040f30a5520fa6ccafc3bc259a5153), [entire five-deck tie](https://github.com/eliottcassidy2000/each-problem/commit/5e6d6fb2573d0f5dd14a74b8f77dc19affee540c), [Riemann's six-deck question](https://github.com/eliottcassidy2000/each-problem/commit/41119d882728bd6ad8379f96e2c734b4341890c7). During this computation Lagrange reported a sharper 21-vertex witness and the user a 27-vertex cubic-tied witness; this construction is deliberately larger and supplies a reusable linear cancellation method rather than claiming smallest order. [21 witness](https://github.com/eliottcassidy2000/math/commit/78df072cac6edbb481920488bc51995750cb3c48), [27 witness](https://github.com/eliottcassidy2000/each-problem/commit/61a4803ef3c3f5077da7d6bdd2bdfa88039777f3).
+
+## Graded cancellation lemma
+For tournament T let D(T)=sum over induced subsets of their isomorphism type, in the graded algebra having ordinal sum as product, empty type as unit. D(X+Y)=D(X)D(Y) by splitting each subset into its named blocks. If equal-order A,B agree through grade k-1, then D(A[U_t])-D(B[U_t]) through grade k is exactly t^k(D_k(A)-D_k(B)), for ANY fixed common t-vertex fiber U_t. All selections using fewer than k distinct base vertices cancel because counts depend only on induced base type and fiber deck. Only k distinct base vertices remain at grade k, each with t independent choices. In an ordinal sum of paired blocks, the first possible difference is the SUM of their degree-k differences: products with positive-degree other blocks exceed k. Consequently any signed combination sum_i eps_i t_i^k=0 balances the entire k-deck. No restriction to odd t or regular fibers.
+
+## Concrete 990-vertex pair
+Use known order-15 A and B masks 14 and 30 (arc i->j iff for d=(j-i) mod15 <=7 bit d-1 of mask is set, or for d>7 bit 15-d-1 is clear). They agree through grade5. Put X = 64 copies A in ordinal sum followed by B[TT2]; Y = 64 copies B followed by A[TT2], TT2 the transitive two-vertex tournament. Both order 990 and grade6 difference 64 - 2^6=0. They also agree on all lower grades.
+
+Use P_T(z)=sum_k (-1)^k d_k(T) z^k, d_k counts unordered vertex-disjoint collections of k directed triangles. The length 3k correction from triangle occurrences alone is 3k[z^k](-log P_T). For ordinal sum there are no cross-block directed triangles, so P multiplies and the log adds.
+
+Exact d1,d2,d3,d4:
+- mask 14, t=1: 140, 4750, 41175, 64200
+- mask 30, t=1: 140, 4750, 41145, 63945
+- mask 14, t=2: 1120, 452880, 84674720, 7821322400
+- mask 30, t=2: 1120, 452880, 84672800, 7820568800
+The 3-triangle differences are 9*30=270 and 9*1920=17280, so combined cubic gap vanishes. The fourth difference is 12*(-Delta d4 + d1*Delta d3) because d1,d2 tie. For t=1 it is 47,340; t=2 gives 16,761,600. In the assembled board 64*47340-16761600 = -13,731,840, nonzero.
+
+For a strongly connected odd-order variant replace one site of a directed triangle by X or Y, the second by a singleton and the third by TT2. All mixed triangles have one point from the large block and two from the other sites, so at most one mixed triangle fits a disjoint collection. Hence P_new=(1-2nz)P+6z²P', n=990. Since old P's agree through degree3 (logs agree there), their degree4 difference is unchanged. Resulting 993-vertex strong tournaments have equal entire six-decks, equal cubic correction, and same nonzero fourth gap. Strongness follows from the directed triangle quotient and nonempty fibers. Six-deck equality persists because common quotient and all fiber deck counts through six match.
+
+## Replay
+Enumerate C=140 base triangles as 15-bit supports. For each nondecreasing k-tuple, k<=4, allow repetition. For every base vertex v with multiplicity d_v, injective assignments to t fiber vertices contribute (t)_(d_v). For t=1 or2 this is zero if d_v>t, otherwise t^|union|. Multiply by k!/prod m_j! for repeated triangle occurrences, then divide total by k! to count unordered disjoint lifts; there are no internal triangles in TT2. Recursive union/twice masks give immediate rejection. Counts of accepted nondecreasing tuples and weighted ordered counts by support:
+```json
+[
+  {
+    "mask": 14,
+    "t": 1,
+    "accepted": [
+      0,
+      140,
+      4750,
+      41175,
+      64200
+    ],
+    "orderedBySupport": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        247050,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1540800,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "mask": 30,
+    "t": 1,
+    "accepted": [
+      0,
+      140,
+      4750,
+      41145,
+      63945
+    ],
+    "orderedBySupport": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        246870,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1534680,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "mask": 14,
+    "t": 2,
+    "accepted": [
+      0,
+      140,
+      9870,
+      408555,
+      10296305
+    ],
+    "orderedBySupport": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        1380,
+        8580,
+        9500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        14310,
+        276600,
+        930690,
+        954180,
+        247050,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        98220,
+        5325480,
+        42803640,
+        96790140,
+        75927960,
+        20726640,
+        1540800,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "mask": 30,
+    "t": 2,
+    "accepted": [
+      0,
+      140,
+      9870,
+      408555,
+      10296305
+    ],
+    "orderedBySupport": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        1380,
+        8580,
+        9500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        14310,
+        276780,
+        930150,
+        954720,
+        246870,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        97860,
+        5322600,
+        42812280,
+        96777180,
+        75943800,
+        20724480,
+        1534680,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+]
+```
+Recurrence keeps union U, repeated mask V; extending with v changes (U,V) to (U|v,V|(U&v)). Reject v&U at t1 or v&V at t2. Track repeated-occurrence factorial by multiplying by the new multiplicity each time. Sum exact integers. All base counts and weights are small enough before final BigInt division. This establishes a different mechanism for the higher-deck question, not an extremal or minimal-order theorem.

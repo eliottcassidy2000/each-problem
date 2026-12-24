@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 4,
+  "next_index": 5,
   "completed": [
     {
       "index": 5227,
@@ -1149,6 +1149,12 @@
       "id": "kind-pasteur:2026-03-05:S4",
       "commit": "2a9929fa36a8dfe94d3786df2144f78251d6783b",
       "path": "tournaments/hardy-adjacent-flip-square-positive-hamilton-defect.md"
+    },
+    {
+      "index": 4,
+      "id": "kind-pasteur:2026-03-05:S5",
+      "commit": "f6a980ff5f96c28812ef48f558ae6e91963b98e4",
+      "path": "tournaments/hardy-disjoint-flip-square-twin-port-factorization.md"
     }
   ],
   "initial_manifest": {

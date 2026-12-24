@@ -484,4 +484,8 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 227 | 5256 | kind-pasteur:2026-11-09:S19 | [Fixed-port real-height defect law](../tournament-spectrum/kps-s19-fixed-port-real-height-and-defect-law.md) — e7c1891e805373472f797a1d66e1fd5605a212a9 |
 
-Current next index **5257 = kind-pasteur:2026-11-09:S20**, completed **227/5432**.
+| 228 | 5257 | kind-pasteur:2026-11-09:S20 | [Dyadic cone exact window width and census](../tournament-spectrum/kps-s20-dyadic-cone-exact-width-and-census.md) — 14dc9ba8beb00738b5261b1973b2ed504eabb2bf |
+
+| 229 | 5258 | opus:2026-11-09:S87 | [Base4–8 candidate atom lanes](../number-theory/opus-s87-base4-8-candidate-atom-lanes.md) — d8dc26a8bfd059665db4f82ec4afa8c92d8219f4 |
+
+Current next index **5259 = opus:2026-11-09:S88**, completed **229/5432**.

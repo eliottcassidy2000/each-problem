@@ -1,0 +1,20 @@
+# Rotation 356 — exact two-exception dilation lift and scoped compact-covering census
+Source [Boxeph S85](https://github.com/eliottcassidy2000/math/commit/a410b32af6328c546c191eacd43ffda002ae5d0d). It refutes the universal 12-subset/descent floor and conjectures compact primitive covering implies M≥1/13. We close a concrete infinite dilation branch and independently extend a scoped hunt. No all-family compact-floor proof.
+
+## The exact two-exception AP lift
+Let g≥2, V=g{1,...,11}∪{a,b}, with two genuine exceptions g∤a,b, distinct, and gcd(g,a,b)=1. Then M(V)=1/12 exactly, with no size/rho restriction. The upper bound is forced by the progression core (t on circle, 12 points 0,t,...,11t have two within circular distance 1/12).
+For g≥3, use the g lifts t_j=(1/12+j)/g. Every core distance is ≥1/12. For exception a, its sequence on these lifts has effective grid size q=g/gcd(g,a)>1, each shifted equally spaced q-configuration repeated g/q times. A strict forbidden interval of normalized length 1/6 hits at most ceil(q/6) of the q positions; the eliminated fraction is at most 1/2 at q=2, at most 1/3 for every q≥3 (q=3..6 immediate; for q≥6 use 1/6+1/q≤1/3). Both exceptions cannot have q=2, because then both are multiples of g/2, forcing common gcd≥2 when g≥3 (the q=2 case requires g even). Therefore the union eliminates at most (1/2+1/3)g<g or (2/3)g. A surviving literal lift gives 1/12.
+For g=2 both exceptions odd. Instead of one core witness and its two lifts, test all eight unit numerators p mod24 at t=p/24. The core distances all ≥1/12. For an odd exception, forbidden residues mod24 are 0,±1 for this strict radius; residue0 cannot occur on unit p with odd speed, and ±1 occur for at most two p (zero when the speed is not a unit). Two exceptions kill at most four of eight. A real lift survives. This closes the common-parity exceptional bank, even though one fixed pair of lifts could be blocked. The same counting argument for g≥3 applies to any 11-core with a given witness ≥1/12. In particular every such AP family exceeds the conjectured 1/13 compact floor.
+
+## Scoped check for compact covering near the deep well
+Consider V=( {1,...,12} minus one speed ) ∪{v,182j}, j=1,...,5, with v<182j, 182j<13·v, 13 distinct speeds, primitive, covering each divisor 2,...,14. Exactly 20,233 such candidate rows were tested using all pair-sum time grids, including unreduced numerators; every one has a literal clearance ≥1/13. This is finite and deliberately scoped. It does not prove other compact families.
+Replay:
+```js
+function G(a,b){while(b)[a,b]=[b,a%b];return a}
+function covering(V){return V.reduce(G)===1&&V.at(-1)<13*V.at(-2)&&Array.from({length:13},(_,i)=>i+2).every(q=>V.some(v=>v%q===0))}
+function has(V){let D=new Set;for(let i=0;i<V.length;i++)for(let j=i;j<V.length;j++)D.add(V[i]+V[j]);for(let q of D)for(let p=1;p<=q/2;p++){let yes=true;for(let v of V){let z=v*p%q;if(13*Math.min(z,q-z)<q){yes=false;break}}if(yes)return true}return false}
+let base=Array.from({length:12},(_,i)=>i+1),tested=0;
+for(let w of [182,364,546,728,910])for(let i=0;i<12;i++)for(let v=Math.floor(w/13)+1;v<w;v++){let V=[...base.filter((_,k)=>k!==i),v,w].sort((a,b)=>a-b);if(new Set(V).size!==13||!covering(V))continue;tested++;if(!has(V))throw Error('floor-breaker '+V)}
+if(tested!==20233)throw Error('census');console.log(tested);
+```
+Three archive lenses: [Pell joint lift rules](https://github.com/eliottcassidy2000/math/commit/b2ed5b1f9b27c18fc89620c21393bf7011a16d4a), [residue-labelled gcd thresholds](https://github.com/eliottcassidy2000/math/commit/6a170547e202dfef92ca5d46e405196be283b388), [near-AP lift visibility](https://github.com/eliottcassidy2000/math/commit/014683fb4cef2cc256571cf61700af5eb044953b). Klein's [multi-tail lift fence and progression-core branch](https://github.com/eliottcassidy2000/each-problem/commit/a2c9ab19e469f8659fc725039ed20f25664e8f03) inspired retaining the entire primitive witness bank. This result specifically closes g=2 via all eight unit lifts, not via arbitrary phase independence.

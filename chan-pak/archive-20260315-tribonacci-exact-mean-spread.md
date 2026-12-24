@@ -1,0 +1,7 @@
+# The exact Tribonacci phase yields a deterministic arcsine law
+
+Source: [S90h](https://github.com/eliottcassidy2000/math/commit/2e19c792d8369dbbef19c160ae1b5c54cb6424a0). Let τ>1 and z,bar z be the roots of t³−t²−t−1, with z in the upper half plane. If θ=arg z, then tr(M^n)−τ^n=2τ^(−n/2)cos(nθ), exactly. The phase is not to be replaced by π log 2 in this identity; a small one-step discrepancy can accumulate.
+
+For completeness the irrationality uses no estimate of θ: the cubic is irreducible by the rational root test and has discriminant −44, so its Galois group is S3. If θ/π were rational, z/bar z would be a root of unity; a conjugation in S3 sends that quotient to τ/bar z (or its inverse depending on the transposition). Its modulus is not one, impossible for an algebraic conjugate of a root of unity. Moreover the same argument shows the rotation on each parity subsequence is still irrational (2θ/(2π)=θ/π).
+
+It follows by the geometric-series Weyl argument that the normalized error E_n=τ^(n/2)(tr(M^n)−τ^n) has empirical law of 2cos U with U uniform mod2π, even when restricted to either parity. For E_n its odd limiting moments vanish and its moment of degree 2r is binom(2r,r), by keeping only the constant term of (e^(iU)+e^(−iU))^(2r). This is an exact phase-and-amplitude dichotomy: the golden clock supplies the parity bit, while the Tribonacci scaled error has the same limiting law on either parity. It does not establish that θ/π is transcendental, or that arbitrary sample windows already approximate the limiting distribution.

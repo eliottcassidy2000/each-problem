@@ -1,6 +1,6 @@
 # Hamilton paths and Hamilton cycles share every proper Walsh mode
 
-For the uniform **labelled** random tournament on n vertices let H count directed Hamilton paths, C directed Hamilton cycles up to rotation, μ=n!/2^(n−1), ν=(n−1)!/2^n. Extend the archive's [exact path variance](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_fixed_order_spectra_20261124/README.md) to an exact cross-spectrum. This strengthens its percentile comparison: normalized counts have correlation 1−2/n³+O(n^-4). A single linear correction removes the leading score fluctuation, leaving variance 8/n⁴+O(n^-5). The asymptotic normality of random-tournament Hamilton cycles is established in the literature (e.g. [Gruszka 1995](https://onlinelibrary.wiley.com/doi/10.1002/rsa.3240060209)); no novelty claim about normality itself is intended.
+For the uniform **labelled** random tournament on n vertices let H count directed Hamilton paths, C directed Hamilton cycles up to rotation, μ=n!/2^(n−1), ν=(n−1)!/2^n. Extend the archive's [exact path variance](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_fixed_order_spectra_20261124/README.md) to an exact cross-spectrum. This strengthens its percentile comparison: normalized counts have correlation 1−2/n³+O(n^-4). A single linear correction removes the leading score fluctuation, leaving variance 8/n⁴+O(n^-5). The asymptotic normality of random-tournament Hamilton cycles is established in the literature (e.g. [Svante Janson 1995](https://onlinelibrary.wiley.com/doi/10.1002/rsa.3240060209)); no novelty claim about normality itself is intended.
 
 ## Joint Walsh expansion
 
@@ -54,3 +54,7 @@ This is a statement for labelled uniform tournaments, not an enumeration of dist
 ## Sources and bridge
 
 Three roots: archive even-run variance, the earlier native/compact Moore height separation, and the literal universal apex cycle-count upper bound. [Abel's named anti-involution Walsh CLT](https://github.com/eliottcassidy2000/each-problem/commit/5c52702cb06feaf6a82fb5ce8a1196eef5a910df) and [Parmenides's square-free endpoint factor](https://github.com/eliottcassidy2000/each-problem/commit/9aa9848d137df78114d6b61e32c25be29537475a) suggested comparing named support, not simply means. Here the common proper modes and the one extra spanning-cycle sector can be separated exactly without assuming independence. No proof of Chan–Pak, Moore existence, or uniform-class distribution is made.
+
+## Independent literal census
+
+Enumerating every labelled board at n=3,4,5,6 (33,864 boards total), count H by endpoint subset DP and C independently by a subset DP starting at vertex 0 with the closing arc checked. The exact observed normalized (Var U,Cov(U,V),Var V) triples are (1/3,1,3), (1/3,2/3,5/3), (19/60,7/12,5/4), (13/45,7/15,49/60). Each agrees with the run formula and spans both parity sectors. Integer sums of H,H²,C,C²,HC were accumulated before dividing.

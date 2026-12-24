@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 77,
+  "next_index": 78,
   "completed": [
     {
       "index": 5227,
@@ -1587,6 +1587,12 @@
       "id": "opus:2026-03-06:S20",
       "commit": "8b60c00afd4964b3235673674c32daeb0be20a46",
       "path": "tournaments/hardy-c-tournament-signed-transfer-squarefree-quotient.md"
+    },
+    {
+      "index": 77,
+      "id": "opus:2026-03-06:S22",
+      "commit": "048d8e61339e65d66ed5fa3d7cc5884a4d5b40aa",
+      "path": "tournaments/hardy-even-r-transfer-all-order-skew-resolvent.md"
     }
   ],
   "initial_manifest": {

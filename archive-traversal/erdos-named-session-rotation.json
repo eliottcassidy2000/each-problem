@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2400,
-  "next_id": "codex:2026-06-26:S214",
+  "next_index": 2401,
+  "next_id": "codex:2026-06-26:S215",
   "completed": [
     {
       "index": 2283,
@@ -1547,6 +1547,19 @@
         "83bf402731e3c7df01c01e3aedfae56a02a55b2a",
         "bdd23eda6051e66a0dd02b9dffa098be4b875c38",
         "47f9bf6f007adb99e633dacdc14b8acbf14f0d22"
+      ]
+    },
+    {
+      "index": 2400,
+      "id": "codex:2026-06-26:S214",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L46210",
+      "output": "tournament-metagraph/erdos-named-02400-s214-triple-conflict-perspective-burnside.md",
+      "commit": "0081a9293505de0fcd7042014f8ff6afe4c620cf",
+      "proof": "All-order induced anchor perspective Burnside formula, complement k↔n−k identity, exact TT/C3 and triangle pair overlap 0/1/2 counts; n5 conflicts8+16, n6 32/256/256.",
+      "support": [
+        "925919a1a407bff4644e7e3647cbf4aecb1385df",
+        "2072980941ffa06d50f45611813e49174eac3074",
+        "fd40a52181a5431f9ad51250120ffab5a25cabab"
       ]
     }
   ],

@@ -870,11 +870,15 @@
     {
       "id": "S329",
       "commit": "e8f0bab061733c542bf9fe09bf738a173ed87993"
+    },
+    {
+      "id": "S330",
+      "commit": "8da4b4221716e6200dcff9f04d96c8927cb67083"
     }
   ],
-  "next_id": "S330",
-  "next_index": 5388,
-  "coverage_note": "210/5413 consecutive unique historical sessions verified; S329 nonflat color-shift interface, weighted degeneracy filter and exact twisted-cycle counts. Next S330.",
+  "next_id": "S331",
+  "next_index": 5389,
+  "coverage_note": "211/5413 consecutive unique historical sessions verified; S330 factorial first-detection tariff and known-order finite horizon for slot polynomials. Next S331.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -897,5 +901,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session330_hidden_composition_20261114"
+  "next_source": "05-knowledge/results/session331_returns_sections_and_switch_surfaces_20261114"
 }

@@ -589,3 +589,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 286/5415 · index 4931 · 2026-10-28 main S85 (pinned session85_arithmetic_codes_free_bits_20261028/README.md) · f41ddb84f605691a054a8a746870948987c4dfcf · affine chirality error-budget rigidity and exact erasure mask census, 32904 checks. Slack 1798146688.339769.
 
 - 287/5415 · index 4932 · 2026-10-28 main S86 (pinned session86_relations_attachment_carriers_20261028/README.md) · b4c35f9ea3f493aabeed23bc4a8b7f5b4a631f7f · integral rank-two basis for elementary abelian attachment character kernel; 1271 checks. Slack 1798146952.788679.
+
+- 288/5415 · index 4933 · 2026-10-28 main S87 (pinned session87_four_vertices_enumeration_20261028/BLOCK_COMPRESSION.md) · a6895c3344fa440792bb21557c3a7ed6ac892d95 · robust one-active-block spread code theorem and exact d=2 all-error length. Slack 1798147272.205589.

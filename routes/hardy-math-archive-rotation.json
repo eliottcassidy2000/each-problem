@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 20,
+  "next_index": 21,
   "completed": [
     {
       "index": 5227,
@@ -1245,6 +1245,12 @@
       "id": "opus:2026-03-05:S3",
       "commit": "c3448bf673f76b7bc43cbf0617380d25396ddea8",
       "path": "tournaments/hardy-full-tiling-one-nonseam-root-failure.md"
+    },
+    {
+      "index": 20,
+      "id": "opus:2026-03-05:S4",
+      "commit": "b5ee40e693db60e26b8b333fb7ed7fdcdfdaa27b",
+      "path": "tournaments/hardy-corrected-even-odd-prefix-polynomial.md"
     }
   ],
   "initial_manifest": {

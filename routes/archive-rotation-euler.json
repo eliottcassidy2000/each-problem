@@ -2935,9 +2935,13 @@
     {
       "session": "opus:2026-03-15:S90d",
       "path": "chan-pak/archive-20260315-cayley-matrix-domain-and-shift.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90e",
+      "path": "chan-pak/archive-20260315-one-return-h1-generator.md"
     }
   ],
-  "next": "61e2b97fdf6070ce0987efcefa9ad745787237b5",
+  "next": "84a158352c2cc537e42afbdb45160607e436cad2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2958,7 +2962,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90e",
+  "next_session_id": "opus:2026-03-15:S90f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

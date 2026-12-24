@@ -1,0 +1,41 @@
+# Weighted first Newton bound: equality classifies strong components
+
+Pass 334/5413 · [Opus March S15](https://github.com/eliottcassidy2000/math/commit/ef3dceba78e62e82f3705663b4032536eb57b922), actual index 70. The archived elementary quadratic discriminant proof can be improved to all odd-cycle packing degrees and all positive cycle weights, with an exact equality classification. In particular the sampled order-eight strict ratio was not sharp: there are exactly seven zero-discriminant isomorphism classes at order eight.
+
+## Weighted graph inequality and equality
+
+Give each actual directed odd cycle C of T of length ≥3 a strictly positive weight w_C. Its packing polynomial is I=Σ a_k x^k, a_k the sum of weight products over disjoint k-packs, and r its degree (maximum packing number). For r≥2,
+a_1² ≥ (2r/(r−1)) a_2.
+This is the first normalized Newton inequality, without assuming the remaining roots are real. Equality holds iff T has exactly r nontrivial strongly connected components, each has odd-cycle packing number one, and their total cycle weights are all equal. Then I=(1+b x)^r for their common total b. In particular a strong tournament with r≥2 has strict inequality for every strictly positive weight assignment. If weights can vanish, the graph inequality and its equality criterion apply to the positive support; the SCC conclusion need not.
+
+Proof: let D have one vertex per actual odd cycle, edges for disjointness; clique number r. Normalize the cycle weights by a_1 so their sum is 1. For any graph with clique number r, maximize f(x)=Σ_{uv∈E} x_u x_v on the simplex. If two support vertices are nonadjacent, transfer their combined mass to the one with larger weighted neighbor sum; this does not decrease f and reduces support. Repeat to reach a clique of size s≤r, where f=(1−Σx_i²)/2≤(s−1)/(2s)≤(r−1)/(2r). This proves the weighted bound.
+
+At equality with every coordinate positive, a positive global maximum is interior relative to the simplex. For nonadjacent u,v, d=e_u−e_v has dᵀ A_D d=0. The quadratic form of A_D is negative semidefinite on zero-sum directions because all sufficiently small perturbations are feasible at an interior maximum. Therefore dᵀ A_D h=0 for every zero-sum h (otherwise the quadratic in d+th has a positive sign for small t). Thus A_D d is constant, and its coordinate u is zero, forcing it to be zero everywhere. Every nonadjacent pair has identical neighbor sets. Nonadjacency is consequently an equivalence relation and D is complete multipartite. Its r classes have positive masses b_i, and equality in Σ b_i²≥1/r requires all equal. Conversely equal masses on r complete multipartite classes attain the bound.
+
+## From cycle families to tournament strong components
+
+In a complete multipartite disjointness graph the vertex supports of cycles from different parts are disjoint, while any two cycles in the same part intersect. Let V_i be union of supports of the i-th part; these V_i are mutually disjoint. Every directed triangle is one of the cycles counted, hence no directed triangle meets two V_i or a spectator outside all V_i.
+
+Lemma: the connected components of the physical hypergraph of directed triangles (including isolated vertices) are precisely the tournament SCCs. To prove it, every triangle component is strongly connected, since overlapping strongly connected subgraphs have strongly connected union. A vertex outside a directed triangle must be uniform against it unless there is a mixed directed triangle: if its orientations to the cyclic triangle are not uniform, walk around the cyclic order and find the edge that closes a triangle through this vertex. Propagate uniformity across overlapping triangles. For two distinct components this implies every intercomponent arc has one common direction (apply uniformity to each component against a fixed vertex of the other, then reverse the roles). The quotient tournament has no directed triangle, so it is transitive. No SCC crosses its components. This proves the lemma.
+
+Thus each SCC with a triangle is contained in one V_i. A single part cannot contain two SCCs, because their cycles are disjoint and would be adjacent in D. Every nontrivial SCC has a triangle and all its vertices are in triangle components, so there are exactly r nontrivial SCCs. Each has packing degree 1. Conversely these SCCs yield the complete r-partite disjointness graph, and the weighted polynomial factors by choosing at most one cycle per SCC. Equality iff their total weights coincide.
+
+## Complete low-order correction
+
+For unweighted cycle packs at r=2, equality is zero quadratic discriminant. At n=6 both nontrivial SCCs are C3; at n=7 there is one additional singleton (in any of 3 order positions). At n=8 either two C3 plus two singletons, or two strong four-vertex tournaments. A strong four-vertex tournament has scores (1,1,2,2), exactly two directed triangles, no longer odd cycles. It is unique up to isomorphism: take a triangle, attach the fourth vertex nonuniformly and avoid source/sink; its two possible outdegrees give converse isomorphic orientations by swapping the two degree classes. Equivalently canonical four-site census gives 24 labeled strong tournaments. A strong five-vertex tournament cannot have only one triangle, by the triangle-hypergraph lemma. Thus the list is exhaustive. Explicit equality polynomials are (1+x)^2 and (1+2x)^2.
+
+The number of labeled equality boards:
+- n=6: 6!/(3!3!) · 2² = 80, one isomorphism class.
+- n=7: 7!/(3!3!) · 3 · 2² = 1,680, three isomorphism classes (not just one score multiset).
+- n=8: 8!/(3!3!) · 6 · 2² = 26,880 for the two triangles and singletons; binom(8,4)·24² = 40,320 for the two strong four-site SCCs. Total 67,200, seven isomorphism classes, not a strictly positive discriminant. All are nonstrong.
+
+The old sampled n8 ratio 9/8 missed these examples, not contradicted as a sample. At n=9, if r=3, equality forces exactly three consecutive C3 SCCs, giving (1+x)^3 and 9!/(3!)^3 · 2³ = 13,440 labeled boards. This is the first Newton bound only, not cubic real-rootedness; no other Newton bounds are claimed.
+
+Exhaustive independent Hamilton tiling replay below checks n6 and n7, finding exactly 1 and 3 equality tilings, respectively. Each has H=I(2)=9, so n! times its tiling count divided by 9 recovers the labeled counts. This tiling-to-label relation follows by counting (labeled tournament, Hamilton order) and relabeling the order to the fixed staircase. n8 is counted analytically; the expected equality tiling count is 6+25=31.
+```js
+function check(n){let K=(n-1)*(n-2)/2,N=1<<n,eq={},total=0;for(let mask=0;mask<1<<K;mask++){let A=Array(n).fill(0),k=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let f=(j===i+1)||!(mask>>k&1);if(j>i+1)k++;if(f)A[i]|=1<<j;else A[j]|=1<<i}let cy=[];for(let r=0;r<n;r++){function walk(v,s){if((s.toString(2).replace(/0/g,"").length%2===1)&&s!==(1<<r)&&(A[v]>>r&1))cy.push(s);for(let j=r+1;j<n;j++)if((A[v]>>j&1)&&!(s>>j&1))walk(j,s|1<<j)}walk(r,1<<r)}let a=cy.length,b=0;for(let i=0;i<a;i++)for(let j=0;j<i;j++)if(!(cy[i]&cy[j]))b++;if(b&&a*a===4*b){eq[a]=(eq[a]||0)+1;total++}}return {n,total,eq}}
+
+console.log(check(6),check(7));
+```
+
+Three archive lenses: [five-membership prime triangle components](https://github.com/eliottcassidy2000/math/commit/fa057a94ddca56913b65b75818e9f779e9a1ad5b) keep the actual triangle overlap support; [weighted divisor screen Turán density](https://github.com/eliottcassidy2000/math/commit/dc161c7154121b23691e92b390dda336ad144f64) turns a graph bound into a weighted physical budget; [Newton-edge conductor equality](https://github.com/eliottcassidy2000/math/commit/495721c009fbf7021df2482854a1e47f0005b030) separates the equality stratum from generic strictness. [Cauchy's selected-conflict host construction](https://github.com/eliottcassidy2000/each-problem/commit/b5c56b9d8b44921addb65e6c17df2912a15bb8bc) permits selected cycles to realize a desired conflict graph, but here the complete positive bank forces the strong-component split. Open: quantitative lower bound on first Newton defect for strong tournaments in terms of the named mixed triangles, or an analogous equality theorem for later Newton indices.

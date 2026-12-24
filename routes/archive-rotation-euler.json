@@ -1779,9 +1779,13 @@
     {
       "session": "opus:2026-03-07:S43",
       "path": "chan-pak/archive-mar07-opus-s43-cycle-rich-minor-spectrum.md"
+    },
+    {
+      "session": "opus:2026-03-07:S43b",
+      "path": "tournament-tiling/archive-mar07-opus-s43b-four-position-exact-decoder.md"
     }
   ],
-  "next": "30f86e7df25c0101cb4d227838fc8b1741e62ee3",
+  "next": "7456dce7bd718c4695c5da3ced3a96829b2a343b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1802,7 +1806,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S43b",
+  "next_session_id": "opus:2026-03-07:S44",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

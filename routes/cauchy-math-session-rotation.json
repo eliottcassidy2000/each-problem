@@ -794,11 +794,15 @@
     {
       "id": "S310",
       "commit": "a13e4d55fe89656e0b222d463eab0dd74f31263b"
+    },
+    {
+      "id": "S311",
+      "commit": "729549a6ef2e31cdccc05e9fb1d96396f9153e8c"
     }
   ],
-  "next_id": "S311",
-  "next_index": 5369,
-  "coverage_note": "191/5413 consecutive unique historical sessions verified, source read-only; S310 weighted Delannoy exponential rigid equal-polynomial fibers. Next S311.",
+  "next_id": "S312",
+  "next_index": 5370,
+  "coverage_note": "192/5413 consecutive unique historical sessions verified, source read-only; S311 two Gaussian symmetry laws and exact binary symmetry-tilt phase threshold. Next S312.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -821,5 +825,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "05-knowledge/results/session311_recursive_symmetry_20261113"
+  "next_source": "05-knowledge/results/session312_cluster_pythagorean_symmetry_20261113"
 }

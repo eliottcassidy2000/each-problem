@@ -1,0 +1,5 @@
+# S90bg: exact increment depth and bit-flip work
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/25cc543f42f36a9df00a9a58cef0bdfdf56b5b9e). Counting the carry separately gives a precise statement: incrementing n in binary changes v₂(n+1)+1 bit positions when a leading bit is allowed. Indeed the trailing v₂(n+1) ones of n become zero and the next zero becomes one. In particular a Mersenne n=2^k−1 requires k+1 changes, whereas most increments do not cross that threshold.
+
+Summing increments from zero to M gives exactly 2M−s₂(M) changed bits. Proof: sum v₂(h) for h=1,…,M by counting multiples of 2^j, then telescope the binary expansion in Σ floor(M/2^j)=M−s₂(M). Thus occasional large carry work coexists with total work below twice the number of increments. On a cycle of residues modulo 2^k, the last increment discards the new leading bit, and the exact full lap work is 2^(k+1)−2. The formula refers to changed named bits; a single machine increment or a geometric rotation is a different cost model.

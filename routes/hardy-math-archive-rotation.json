@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 50,
+  "next_index": 51,
   "completed": [
     {
       "index": 5227,
@@ -1425,6 +1425,12 @@
       "id": "kind-pasteur:2026-03-06:S24",
       "commit": "84b23b08e3c16b5e8cae5eb4a56d96a90f4b3ffa",
       "path": "tournaments/hardy-endpoint-odd-coefficient-detects-all-scalar-contact-defects.md"
+    },
+    {
+      "index": 50,
+      "id": "kind-pasteur:2026-03-06:S25",
+      "commit": "6e025ce661d7ae673d4b7cb518a30bc879674469",
+      "path": "tournaments/hardy-scalar-transfer-single-inflated-triangle-rigidity.md"
     }
   ],
   "initial_manifest": {

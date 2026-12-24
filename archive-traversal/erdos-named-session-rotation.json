@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2367,
-  "next_id": "codex:2026-06-26:S182",
+  "next_index": 2368,
+  "next_id": "codex:2026-06-26:S183",
   "completed": [
     {
       "index": 2283,
@@ -1118,6 +1118,19 @@
         "394b3474e0ab5620aae31472d065faf6cd2832e4",
         "21c58c0d60c2935c710fb2b5b83638f7c43bb84b",
         "2e629265213ce04e87c5971ed7894226f1b0bce7"
+      ]
+    },
+    {
+      "index": 2367,
+      "id": "codex:2026-06-26:S182",
+      "source": "15c8e893849d93e7fcd50a535ec0375e8bf4ec66",
+      "output": "lonely-runner/erdos-named-02367-s182-five-six-farey-repair-excluded.md",
+      "commit": "8c2b7ebfa031612f7da118615e7a51217c81d0a6",
+      "proof": "All 5/6 defective Farey pair shells excluded for arbitrary 13 speeds; exact uncapped-minima deferral; 235791 completion nodes, c>=72.",
+      "support": [
+        "e5085a7c695ebba556ea6f27831e24ade343529b",
+        "bb54970775a22db5fbea13fbc90ce446bb253a68",
+        "d69af07ca1edf5f3f0506baac0f857397bb98aff"
       ]
     }
   ],

@@ -2971,9 +2971,13 @@
     {
       "session": "opus:2026-03-15:S90m",
       "path": "collatz/archive-20260315-fractional-cayley-degree-doubling.md"
+    },
+    {
+      "session": "opus:2026-03-15:S90n",
+      "path": "chan-pak/archive-20260315-hamilton-entropy-variance-bound.md"
     }
   ],
-  "next": "caf1b90f1a7a294fa99141617eb734d15faab9bf",
+  "next": "11fb0a68acd502aa8038eaeedf61e06007204e81",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2994,7 +2998,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-15:S90n",
+  "next_session_id": "opus:2026-03-15:S90o",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

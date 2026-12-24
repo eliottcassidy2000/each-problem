@@ -539,4 +539,7 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 S246 correction/extension: [KPS longer resets, 56-state entropy bound](../chan-pak/nemenyi-s246-reset-entropy-addendum-kps.md) — 6957e31439e2801f037d3793ef46bfe52dc07f3a (not counted again).
 
-Current next index **5285 = S249**, completed **255/5432**.
+| 256 | 5285 | S249 | [Critical forest tilt](../tournament-metagraph/nemenyi-s249-critical-forest-tilt.md) — 1262b07e3ad624e3e5b16db4c9af7ada69354c37 |
+| 257 | 5286 | S250 | [Complete named five-vertex switching inverse](../tournament-metagraph/nemenyi-s250-complete-five-vertex-switch-inverse.md) — 3cb5ea8da7d1971b737c08897b5f4798a6dd91ad |
+
+Current next index **5287 = KPS Nov11 S23**, completed **257/5432**.

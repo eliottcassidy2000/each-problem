@@ -286,3 +286,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 120 · 3831 · Boxeph July16 S50 · [reflected J tariff and all-height span18 core fence](https://github.com/eliottcassidy2000/each-problem/commit/a57f3e172bce7b6b27ea3bbebe48a35b6d025949) · all 31,824 eight-point normalized cores with max≤18 clear J row9 for arbitrary w>max; 42,651 exact finite panels, max cap44 vs47. Scalar J jump does not determine insertion weight. Next S51.
+
+
+- Pass 121 · 3832 · Boxeph July16 S51 · [exact all-alphabet pair board and primitive trace laws](https://github.com/eliottcassidy2000/each-problem/commit/92ae8193b4faa6cbf8aa46f79b740ad0232b95c2) · CRT difference-of-interval count gives all entries, composite slope modulus g; corrects antitrace exception A=−B. 4,845 panels,731,595 entries,444,720 unit-step traces. Next chronological descriptor.

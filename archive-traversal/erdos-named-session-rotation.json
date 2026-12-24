@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2406,
-  "next_id": "codex:2026-06-26:S220",
+  "next_index": 2407,
+  "next_id": "codex:2026-06-26:S221",
   "completed": [
     {
       "index": 2283,
@@ -1625,6 +1625,19 @@
         "01c4e9ae2572610f78edcb5c96b80fdf53f551a2",
         "a0bc7ebea779a4946031508c08aa239f4f313f3b",
         "07ba1d9cf365344d87530b2c39a252b1843d218a"
+      ]
+    },
+    {
+      "index": 2406,
+      "id": "codex:2026-06-26:S220",
+      "source": "9f9b3676bda26dc25cffd5bdec8fb8daafe3d4eb:05-knowledge/hypotheses/HYP-3056-observer-cut-orbit-ledger.md",
+      "output": "tournament-metagraph/erdos-named-02406-s220-joint-observer-orbit-obstruction.md",
+      "commit": "a0bc9f08564fde3763a7d40d4d0f14b0066c6698",
+      "proof": "All odd-prime uncolored tournament witness: all pair orbits equal, p^{p−1} joint orbits; optimal ternary reconstruction.",
+      "support": [
+        "6cb51857d478fab28ba97c99c38acf02c38d93fd",
+        "8a7014b0b94ab07b30f9b2f7f76bc956f8c43a5d",
+        "402d0a355dd3b88795ac59393b5530cd2b0baba8"
       ]
     }
   ],

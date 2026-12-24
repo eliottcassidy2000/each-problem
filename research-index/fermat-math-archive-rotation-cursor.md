@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **232/7425**. Next expanded **6168**, base 1466 null_boundary_baryon_radial_jacobian_20261126. Wrap at 7424→0 until 5936.
+Completed **233/7425**. Next expanded **6169**, base 1467 odd_pair_matrices_moore_gram_and_pollock_fibers_20261126. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -258,3 +258,4 @@ Completed **232/7425**. Next expanded **6168**, base 1466 null_boundary_baryon_r
 | 6165 | 1463 | moore57_singer_repunit_six_partitions_20261126 | [Free even prism action obstruction](https://github.com/eliottcassidy2000/each-problem/commit/eb6c5b3d91b8cc92b91e730152d6c9d129356bc7) |
 | 6166 | 1464 | moore_route_colors_tournament_ports_20261126 | [Named port automorphism rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e161151f94796207efa192f6f6da4352d9a0f4e9) |
 | 6167 | 1465 | nested_moore_shells_edge_grid_20261126 | [Last-shell integer subset sieve](https://github.com/eliottcassidy2000/each-problem/commit/76f186888946ebf928637f2e9ba81051dff701c0) |
+| 6168 | 1466 | null_boundary_baryon_radial_jacobian_20261126 | [All-color iterated Borel resummation](https://github.com/eliottcassidy2000/each-problem/commit/cd1c5d4597d606ab0f0c91e29ddb51a6439efc77) |

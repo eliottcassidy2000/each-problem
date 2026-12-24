@@ -11,7 +11,7 @@ Let s=number of odd-order SCCs + twice number of even-order SCCs, including sing
   B divisible by 2^s;   B−2^n ≥ 2^s(h−1).
 The latter follows by removing the empty packing with its known coefficient. Similarly P_q−q^n≥q^s(h−1). This sharpens the earlier B≡0 mod4 condition by actual SCC inventory, not merely n.
 
-For odd strong A of order≥3, B≡4 C_n mod16, where C_n counts directed spanning cycles: all other exponents are ≥3, but exponent3 may arise from two cycles plus one leftover, or one length n−2 cycle? Check parity: n−(n−2)+1=3, so their weighted terms are ≥16, hence vanish. For even n≥4, B≡8 C_(n−1) mod16, where the cycle may omit one vertex. Exponent2 terms also include two spanning cycles, whose weight 4·4=16 vanishes. These low-order formulas are optional cycle-conditioned refinements, not required for the height bound.
+For odd A of order≥5, B≡4 C_n mod16, where C_n counts directed spanning cycles: exponent one comes only from one spanning odd cycle; all remaining nonempty packings have exponent at least three and coefficient divisible by two. The empty term also vanishes at these orders. At n=3 the empty term contributes eight, so B≡8+4C₃ mod16. For even n≥4, B≡8 C_(n−1) mod16, where the cycle may omit one vertex. Exponent2 terms also include two spanning cycles, whose weight 4·4=16 vanishes. These low-order formulas are optional cycle-conditioned refinements, not required for the height bound.
 
 ## Exact first gap and sharper target filter
 Set n=|A|, C=number of cyclic triangles. With α≥1, ε∈{±1}, every nonempty packing contributes 2^k(α2^(n−l+k)+ε)>0. The empty packing contributes α2^n+ε, attained exactly by the transitive A. A single triangular cycle contributes α2^(n−1)+2ε. Therefore

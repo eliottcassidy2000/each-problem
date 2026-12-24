@@ -289,3 +289,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 121 · 3832 · Boxeph July16 S51 · [exact all-alphabet pair board and primitive trace laws](https://github.com/eliottcassidy2000/each-problem/commit/92ae8193b4faa6cbf8aa46f79b740ad0232b95c2) · CRT difference-of-interval count gives all entries, composite slope modulus g; corrects antitrace exception A=−B. 4,845 panels,731,595 entries,444,720 unit-step traces. Next chronological descriptor.
+
+
+- Pass 122 · 3833 · Boxeph July16 S52 · [physical diagonal-dominance counterexamples](https://github.com/eliottcassidy2000/each-problem/commit/7273200b5aa3e7091d789c9c5f1e9fa8932cb8a9) · literal unique-owned section of E={0,1,2,3,4,7}, positive signed cross 96/168 unit phases; larger eight-core unique owner example ratio2.794. Refutes proposed universal sign bound, not LRC. Next S53.

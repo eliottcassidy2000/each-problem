@@ -358,3 +358,8 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 144 · final-index3853 · Codex July16 S29 · [effective uniform higher-relation tail](https://github.com/eliottcassidy2000/each-problem/commit/a9e99928dab290611dbb2dca4751ccefc744c86c) · maximal coordinate gives absolute dyadic shell bound, uniform debt <0.0697 beyond 2^35; Fejer convergence and exact midpoint grid identify B5. Nonpositive B5 forces pair ratio <=30 or support3/4/5 relation <2^35. Not H=8 or LRC14. Next final-index3854 S30.
+
+
+- Pass 145 · final-index3854 · Codex July16 S30 · [artificial seam curvature](https://github.com/eliottcassidy2000/each-problem/commit/7d744a81424bfc418d7421998935aeeb2eca7d0e) · exact raw defect b(W)-s=1[cut is artificial internal seam], true component count N-a-b, coalescing makes every positive rotation faithful, 21,615 checks, 4,315 raw failures. Ordinary mathematics, not compiled Lean. Next S31.
+
+- Pass 146 · final-index3855 · Codex July16 S31 · [parity conditioned triple cover taxonomy](https://github.com/eliottcassidy2000/each-problem/commit/87946c2e94271b1cd7d0b4b302931125113dd530) · conditioning on good q2 parity gives q'=q/gcd(q,2); exact single-q2 residual (2,4,4) rather than degree-only (2,8,8), >=1/12 good elsewhere. Multiple q2 need opposite bad parities, uniform q3 needs distinct classes. 229,376 phase-row controls. Not general LRC14. Skip completed Death-star S17/S18; next final-index3858 Death-star July16 S19.

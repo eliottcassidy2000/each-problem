@@ -1455,10 +1455,18 @@
       "output": "chan-pak/shannon-opus-nov10-s91-explicit-logarithmic-twisted-gap.md",
       "commit": "b91180f48960a443b4c36740bc4900d3bf086d03",
       "proof": "Explicit O(log m) contraction block for all odd m>=17 and twists, including imprimitive conductor 3, using disjoint reversed-bit collisions and prefix endpoint domination."
+    },
+    {
+      "index": 5287,
+      "raw_index": 5292,
+      "id": "S238",
+      "output": "chan-pak/shannon-s238-two-ended-fibonacci-fractal-port.md",
+      "commit": "68f5278e3dc9db9e1917c61f935abf96fdb00788",
+      "proof": "Exact two-ended error bound and independent Fibonacci-Cantor end laws for positive A,C fixed-port words; reachable-address exponent log_2(phi)."
     }
   ],
-  "next_index": 5287,
-  "next_id": "S238",
+  "next_index": 5288,
+  "next_id": "S239",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1487,6 +1495,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5292,
+  "raw_next_index": 5293,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

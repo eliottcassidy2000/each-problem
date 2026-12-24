@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2526,
-  "next_id": "kind-pasteur:2026-06-28:s257",
+  "next_index": 2527,
+  "next_id": "kind-pasteur:2026-06-28:s258",
   "completed": [
     {
       "index": 2283,
@@ -3189,6 +3189,19 @@
         "0c627411bbb7eeae40f829a0d0aa6ba94fab02fc",
         "31ccc712c0308d8ea27baed48633426bf57851eb",
         "cfe375444f4ff2d45cab2060d2bde1ddbba90ce7"
+      ]
+    },
+    {
+      "index": 2526,
+      "id": "kind-pasteur:2026-06-28:s257",
+      "source": "7aa86d85a019c1b5744e217af7c38e608234b470",
+      "output": "lonely-runner/erdos-named-02526-kps-s257-primorial-multiplier-ladder.md",
+      "commit": "78f3c2d3a7bab9fc4b8ef93ee5f0100e5c350f1e",
+      "proof": "All-multiplier canonical AP replacement theorem: 2k≤least prime not dividing n−2; explicit sharp Farey witness and 1308 exact controls",
+      "support": [
+        "3d62b6f5f3989d845048035c17676127e86138b0",
+        "7014099da8a55b96c33551cd19900e90f4c49a0a",
+        "00d904fc00ce5cf585b91646efa7c41e0d46372e"
       ]
     }
   ],

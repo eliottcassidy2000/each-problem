@@ -574,4 +574,7 @@ S257 continuation (not another counted pass): [named matching inverse and twelve
 | 276 | 5305 | S263 | [Infinite independent valuation species](../chan-pak/nemenyi-s263-infinite-valuation-species.md) — 903445f6cb308c81b484f8ae83a3f8562fadc0bb |
 | 277 | 5306 | S264 | [Lossless shared-root word encoder](../chan-pak/nemenyi-s264-lossless-shared-root-word-encoder.md) — 2ffebd3871fd32523a50b0f80ea8049a617a12ef |
 
-Current next index **5307 = S265**, completed **277/5432**.
+| 278 | 5307 | S265 | [Resistance defect and SCC equality](../tournament-metagraph/nemenyi-s265-resistance-defect-equality.md) — 95cea7179309a50a2a9ea17f191a2fbf8e93c2c1 |
+| 279 | 5308 | S266 | [All-gap resistance-marked multiplicities](../tournament-metagraph/nemenyi-s266-all-gap-resistance-multiplicity.md) — e1e6b673fb1f8c2f5cf83d8fc730adc849e533ea |
+
+Current next index **5309 = S267**, completed **279/5432**.

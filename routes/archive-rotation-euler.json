@@ -1715,9 +1715,13 @@
     {
       "session": "opus:2026-03-07:S35c",
       "path": "tournament-tiling/archive-mar07-opus-s35c-activity-walsh-atom-formula.md"
+    },
+    {
+      "session": "opus:2026-03-07:S35c4",
+      "path": "tournament-tiling/archive-mar07-opus-s35c4-colored-walsh-egf.md"
     }
   ],
-  "next": "2ec0342397eb05711cc155c4dfc81bbb75cce8e3",
+  "next": "8bc7f50f4e7ee650575a8066ca83067f6897a416",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -1738,7 +1742,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-07:S35c4",
+  "next_session_id": "opus:2026-03-07:S35c5",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

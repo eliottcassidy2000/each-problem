@@ -1,0 +1,10 @@
+# The full deletion profile of a thickened arc fan
+Archive pass opus:2026-03-09:S51m. [Historical deletion count bound](https://github.com/eliottcassidy2000/math/commit/93373ec23f27eeed7aee592b05b03947e73443b8).
+
+Take three nonempty modules A,B,C with cross-arcs A→B→C→A. Let A and B be transitive chains of sizes a and b; C may be an arbitrary tournament of size c. For any vertex-deletion card write A',B',C' for the surviving shores. Its integral path H₁ is Z whenever all three shores survive. If exactly two shores survive, H₁ is zero by the ordered-join formula. If exactly one survives, H₁ is that shore's own integral group, so only a C-only card can have nonzero H₁. The empty card has zero H₁.
+
+For the three-shore assertion, every choice of one vertex from each shore gives a cyclic triangle. These triangles are joined in the arc-sharing graph by changing one choice at a time. No exterior vertex sees any such triangle uniformly, since its comparisons to the two other shores disagree. Any triangle not of this kind lies entirely in C and shares no arc with the cross triangles. Hence the indicated component is unanchored and gives Z by the anchored-triangle decoder; the rank-one bound excludes any additional unanchored component. The exact choice of tournament inside C can be forgotten in all three-shore cards, but not in C-only cards.
+
+In particular the smallest deletion size killing the parent's positive class is min(a,b,c): fewer deletions cannot empty any shore, while emptying a cheapest shore leaves two and kills H₁. For exactly r deletions, the count of nonzero-H₁ cards is the coefficient of z^r in
+`((1+z)^a−z^a)((1+z)^b−z^b)((1+z)^c−z^c) + z^(a+b) P_C(z),`
+where P_C(z) counts the nonzero-H₁ deletion cards of C by deletion size. Each product factor drops precisely the all-deleted choice on its shore. This provides an all-depth version of the single-deletion controls from S51l and a weighted analogue of the random extremal arc fan with a=b=1. No bound for zero-H₁ parents follows from this family.

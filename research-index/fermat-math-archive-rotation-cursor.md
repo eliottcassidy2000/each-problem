@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **270/7425**. Next expanded **6206**, base 1504 moore_57_slotwise_balance_20261127. Wrap at 7424→0 until 5936.
+Completed **275/7425**. Next expanded **6211**, base 1509 pants_diamond_module_reconstruction_20261127. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -296,3 +296,8 @@ Completed **270/7425**. Next expanded **6206**, base 1504 moore_57_slotwise_bala
 | 6203 | 1501 | moore_57_heptagon_63_detours_20261127 | [Spectral cycle stretching](https://github.com/eliottcassidy2000/each-problem/commit/2c9d8f792aa1ccdd200e70a0851bd36af2c15130) |
 | 6204 | 1502 | moore_57_mixed_alignment_spectral_20261127 | [Saturated octet quota](https://github.com/eliottcassidy2000/each-problem/commit/53f222df59c34f1fa4ce362b0034f62ebed302d5) |
 | 6205 | 1503 | moore_57_offbranch_window_plane_obstruction_20261127 | [Mutual-route saturation](https://github.com/eliottcassidy2000/each-problem/commit/65aa6ecdc61ffa9eeaaf7ec11bf1761272a8de40) |
+| 6206 | 1504 | moore_57_slotwise_balance_20261127 | [Robust holonomy](https://github.com/eliottcassidy2000/each-problem/commit/0d414d95497f33a00866b36fb125207105a3e61e) |
+| 6207 | 1505 | moore_heptagon_petersen_deficit_20261127 | [Supported Petersen defect](https://github.com/eliottcassidy2000/each-problem/commit/824cf0a8da9bf38d8db6bde867e945cc92f2bfd9) |
+| 6208 | 1506 | nemenyi_moon_blue_cuts_20261127 | [Marked angular Ferrers completion](https://github.com/eliottcassidy2000/each-problem/commit/41aab60bcf1b26f50779eb365137b870bcd664ee) |
+| 6209 | 1507 | nemenyi_stress_sparse_path_range_20261127 | [Sharp run entropy](https://github.com/eliottcassidy2000/each-problem/commit/1c8d324f5afd9f20402eb356dd669d3bfaf9bcdf) |
+| 6210 | 1508 | pair_of_pants_four_vertex_tilings_20261127 | [Sparse chord compiler](https://github.com/eliottcassidy2000/each-problem/commit/34017b4afa59179d1484f35122658dc616de47b2) |

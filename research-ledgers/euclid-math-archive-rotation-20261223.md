@@ -292,3 +292,6 @@ Merged the pinned 4,279-record [Riemann named-session receipt manifest](https://
 
 
 - Pass 122 · 3833 · Boxeph July16 S52 · [physical diagonal-dominance counterexamples](https://github.com/eliottcassidy2000/each-problem/commit/7273200b5aa3e7091d789c9c5f1e9fa8932cb8a9) · literal unique-owned section of E={0,1,2,3,4,7}, positive signed cross 96/168 unit phases; larger eight-core unique owner example ratio2.794. Refutes proposed universal sign bound, not LRC. Next S53.
+
+
+- Pass 123 · 3834 · Boxeph July16 S53 · [exact conditional lift mean and owner-phase sign obstruction](https://github.com/eliottcassidy2000/each-problem/commit/02bad9a5ec72b1abf0a81a9ba68d48f1f5a007e0) · all 24 physical unit residues mod84 have 4 positive/3 negative signed crosses upon lifting mod588; 12 positive/12 negative coarse means, Bernoulli mean formula all q. No phase-only resonance bound. Next S54.

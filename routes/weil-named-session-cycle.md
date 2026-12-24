@@ -557,3 +557,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 270/5415 · index 4915 · 2026-10-27 Opus:S66 (fbc89240231927f0eb6d1039d4006fd60d8b08d6) · 224da46a6e33f1c103573a0f2f2670b7980faa3b · all dyadic Eisenstein exponent local Waring diameters H-1 vs floor(2H/3) rational axis and exact residue ledger. Slack 1798116030.184529.
 
 - 271/5415 · index 4916 · 2026-10-27 main S73 paid ROOT, moving precision and exceptions (pinned S73.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 76957a12337cc5528486f688c3576dcfaf534a59 · growing aliquot core prime-target sieve O(XC/[log(2C)log²X]+X^(2/3)); relative-density-zero for C=o(log X loglog X). Slack 1798116245.159539.
+
+- 272/5415 · index 4917 · 2026-10-27 main S74 eleven mechanisms (pinned S74.md at 7aa86d85a019c1b5744e217af7c38e608234b470) · 35afac2695352071c0c9f3a71dbb2db8e841bd8c · exact odd-modulus bracket weighted class-number expansion positive conductor weights, strict sign iff some prime is 3 mod4. Slack 1798116424.766779.

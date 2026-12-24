@@ -1,0 +1,7 @@
+# S90av: the trace prefix characterizes the recurrence coefficients
+
+[Historical source](https://github.com/eliottcassidy2000/math/commit/71a1460bc2b23a9c18282d99885a378463d0d1b8). Over characteristic zero, for any matrix with reciprocal characteristic polynomial D(z)=det(I−zM), its first r traces determine D modulo z^(r+1): use D=exp(−Σ_{j≥1}tr(M^j)z^j/j). So a universal trace zone is precisely a shared prefix of the reciprocal characteristic polynomials. It is not a faithful representation of different matrix sizes or of their full spectral dynamics.
+
+For example choose constant weight a instead of one in the k-nacci recurrence, giving D(z)=1−a(z+⋯+z^k). Then (1−z)D(z)=1−(1+a)z+a z^(k+1). Hence throughout 1≤j≤k the trace is (1+a)^j−1, and the first departure is exactly −a(k+1) at j=k+1. The 2^j−1 rule is the weight-one case, not a consequence unique to binary comparisons. Conversely, for degree k, those first k traces force all k recurrence coefficients to equal one, since they determine D and the weight-one D has the prescribed prefix.
+
+In positive characteristic the same converse from raw traces alone can fail at multiples of the characteristic: the scalar zero matrix of size p and the identity matrix of size p have identical positive-power traces over F_p, but different reciprocal polynomials. This isolates the division-by-j step that cannot be carried to a modular clock without extra data.

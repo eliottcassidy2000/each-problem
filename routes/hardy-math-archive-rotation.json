@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5373,
+  "next_index": 5374,
   "completed": [
     {
       "index": 5227,
@@ -885,6 +885,12 @@
       "id": "S314",
       "commit": "16c952cec936a5a7a7f88c698bfbb7cc5aafdc6a",
       "path": "tournaments/hardy-archive-S314-conditional-flux-triangle-law.md"
+    },
+    {
+      "index": 5373,
+      "id": "S315",
+      "commit": "2c11c730ec927991e53bd37c8e5105376a4baa58",
+      "path": "chan-pak/hardy-archive-S315-dyadic-selector-height-distribution.md"
     }
   ],
   "initial_manifest": {

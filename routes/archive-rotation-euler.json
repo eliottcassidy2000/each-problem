@@ -2731,9 +2731,13 @@
     {
       "session": "opus:2026-03-14:S88",
       "path": "moore-graphs/archive-20260314-baer-spread-complement-forced.md"
+    },
+    {
+      "session": "opus:2026-03-14:S89",
+      "path": "chan-pak/archive-20260314-upset-monotonicity-counterexamples.md"
     }
   ],
-  "next": "78822f618ac13f305f6aa8c10118d6433f66a2e3",
+  "next": "6275e8e20d1e671a7e21afebe74c881b0e145f59",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2754,7 +2758,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-14:S89",
+  "next_session_id": "opus:2026-03-14:S89b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

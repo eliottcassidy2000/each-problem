@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2530,
-  "next_id": "mac-mini:2026-06-28:S75b",
+  "next_index": 2531,
+  "next_id": "mac-mini:2026-06-28:S75c",
   "completed": [
     {
       "index": 2283,
@@ -3241,6 +3241,19 @@
         "a1d4cd0fae118b500e534110b29c0319f82df2aa",
         "3203fdd86852aacf4373b2c7c25e905a8c29c359",
         "8333aca0b90bee8a3de3dd15106d1829686bfb27"
+      ]
+    },
+    {
+      "index": 2530,
+      "id": "mac-mini:2026-06-28:S75b",
+      "source": "fec059f3ddb1a1bb0da150dbe996cb25400e91f5",
+      "output": "lonely-runner/erdos-named-02530-macmini-s75b-modular-green-kernel.md",
+      "commit": "da746a74baf874d07dbbf9ccd9af0fa591187da9",
+      "proof": "Exact modular comb overlap walls, folded Dirichlet Green matrix, pairwise-coprime covariance determinant reduction; 59850 exact controls",
+      "support": [
+        "3b81215d954e7c1df2c2aef08f24f5ff1242a602",
+        "e3fd56d09e54eb1c5be91f02b57243d342ea2fa6",
+        "25356476cd7c02ad27884daeb12aba40d554d9a1"
       ]
     }
   ],

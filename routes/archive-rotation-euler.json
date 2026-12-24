@@ -3267,9 +3267,13 @@
     {
       "session": "kind-pasteur:2026-03-16:S116n31",
       "path": "arithmetic-functions/euler-s116n31-squarefree-abundance-totient.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-16:S116n32",
+      "path": "arithmetic-functions/euler-s116n32-von-staudt-fixed-point-audit.md"
     }
   ],
-  "next": "91ba8fcc5ac6609c0af42f92eb82c890cbf38a50",
+  "next": "5aa765325308b3c7d286f775df12cdcf21f9f6ec",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3290,7 +3294,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-16:S116n32",
+  "next_session_id": "opus:2026-03-16:S73",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

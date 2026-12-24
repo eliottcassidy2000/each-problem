@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2460,
-  "next_id": "codex:2026-06-27:S270",
+  "next_index": 2461,
+  "next_id": "codex:2026-06-27:S271",
   "completed": [
     {
       "index": 2283,
@@ -2327,6 +2327,19 @@
         "c438b91ba7898f5bf56508dc9e463a320d3008a0",
         "6a8a70763f1f654f2a12131d29881fed55b19612",
         "1011a9472ae7a4b2f5505b6e695b39fab48b1627"
+      ]
+    },
+    {
+      "index": 2460,
+      "id": "codex:2026-06-27:S270",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md",
+      "output": "lonely-runner/erdos-named-02460-s270-farey-cech-cycle-certificate.md",
+      "commit": "0c9b6867d0a7ac0a72406f7323f109a01041221e",
+      "proof": "Actual open/closed short-arc Cech flag obstruction; all-order AP n-1 closed minimum cover exactly summatory totient, all primitive Farey centers indispensable; n14 two tight rows min58; 11190 center checks",
+      "support": [
+        "fe0ba2d6bef5e451a0860a1c3de4569f3b013908",
+        "810335e23ac6d7c97312ffe795c89b3384230e6a",
+        "c6087f976e107a8ede58677c877bc38cef1247fc"
       ]
     }
   ],

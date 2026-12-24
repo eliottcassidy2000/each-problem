@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2485,
-  "next_id": "kps:2026-06-27:S31al",
+  "next_index": 2486,
+  "next_id": "kps:2026-06-27:S31am",
   "completed": [
     {
       "index": 2283,
@@ -2652,6 +2652,19 @@
         "47dd7089eb7c055b6d67ea59cff300883641c9e9",
         "f08b75996fd48bdb0656dc76db676f3af420e4cb",
         "7973db0895e74fc5ce5861ae81541e095de6a4de"
+      ]
+    },
+    {
+      "index": 2485,
+      "id": "kps:2026-06-27:S31al",
+      "source": "0f36830bec1eab79d4ca20e49fa9cc50b06b8806",
+      "output": "lonely-runner/erdos-named-02485-kps-s31al-infinite-toeplitz-extension-inertia.md",
+      "commit": "d3dd366c35148dad45b1f1117557f0ab41e12862",
+      "proof": "AP zero-tail Toeplitz all dimensions positive iff n≥8; seven-matrix T-I has inertia (1+,6−) iff n≥5. Exact Bernstein and 3983 minors plus norm tail.",
+      "support": [
+        "a013eb5cf6108e5bcd376392fc610878fe017240",
+        "7fe9f8adeaaea0543a4f8b39a71c1028b5f62e26",
+        "16d78e41bdb088d82f221b9a13d61006c5bfbaa8"
       ]
     }
   ],

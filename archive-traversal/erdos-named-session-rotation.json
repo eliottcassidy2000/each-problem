@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2452,
-  "next_id": "codex:2026-06-27:S262b",
+  "next_index": 2453,
+  "next_id": "codex:2026-06-27:S263",
   "completed": [
     {
       "index": 2283,
@@ -2223,6 +2223,19 @@
         "ad85d4e6d6ab59fa7f37be1540fc54f49f3d60df",
         "7e79fecf51c934009fa6634f7cccf5787d62450f",
         "c9edb04a28898c377238aa799d053a51fd7bfe96"
+      ]
+    },
+    {
+      "index": 2452,
+      "id": "codex:2026-06-27:S262b",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02452-s262b-exact-ear-residue-and-root-growth.md",
+      "commit": "79a44caf065f6d1870fb23072568c58b8a7d7e7c",
+      "proof": "Exact all-height periodic ear payload T G+C_r/a; ideal root-radius preservation/strict simple-root growth; Bernstein-Rouché certificates for all actual speeds >=3285/21451/15896",
+      "support": [
+        "6908db4486b4c42911a1c8d9990e6067e415ab11",
+        "aaf4f76a7c902fc7952e2330b30312580a741c12",
+        "96e91fcd5da84fc2484c4a987ce5266c71b95c24"
       ]
     }
   ],

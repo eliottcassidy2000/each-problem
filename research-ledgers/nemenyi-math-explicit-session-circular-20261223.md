@@ -508,4 +508,6 @@ Exclude `SYSTEM:2026-03-05:S1` from the preceding merge (not a mathematical agen
 
 | 239 | 5268 | S236 | [Sharp transverse tower reset](../chan-pak/nemenyi-s236-exact-last-tower-depth.md) — eea8449bba56764acdf8e5ba4958a3f02fa23094 |
 
-Current next index **5269 = S237**, completed **239/5432**.
+| 240 | 5269 | S237 | [Random tail mixing](../chan-pak/nemenyi-s237-random-tail-mixing.md) — 36458ac13f9c48b2074cbd69e4a6f1718507b636 |
+
+Current next index **5270 = kind-pasteur:2026-11-10:S21**, completed **240/5432**.

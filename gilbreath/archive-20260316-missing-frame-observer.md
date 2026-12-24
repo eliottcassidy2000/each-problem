@@ -1,0 +1,7 @@
+# S116n30: compressing missing frames changes a variation observer
+
+[Archived source](https://github.com/eliottcassidy2000/math/commit/0b27caeb24a59403327f295d2a51dcf1a3fe6660). The historical script keeps positively detected frames, then differences the compressed sequence. This computes successive-detection variation, not adjacent-frame variation.
+
+For accepted times i₁<⋯<iₛ and observations x_i, partition the compressed total variation into the terms |x_(i_(j+1))−x_(i_j)| with consecutive indices and those that bridge a missing run. These sums add exactly; their corresponding means do not add unless weighted by their respective term counts. On the data (0, missing, 100), the compressed observer reports a jump of 100 even though it has no adjacent-frame comparison. More generally, if completed observations have per-step change at most M, each gap contributes at most (i_(j+1)−i_j)M, so the duration-normalized slope remains at most M even when the compressed jump is large. The test suggests preserving timestamps as part of the observer rather than inferring an absence or presence of smooth motion from a missing-data quotient.
+
+This records a standalone observation about thresholded sequences. No audio was fetched, reproduced, or reanalyzed, and no claim on the composition or on prime difference dynamics follows.

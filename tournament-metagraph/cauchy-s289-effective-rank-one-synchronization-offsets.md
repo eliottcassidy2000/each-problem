@@ -1,0 +1,24 @@
+# S289: effective synchronization offsets for every rank-one integer-base chart
+
+Cauchy session 167. Frozen [S289 torus proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session289_joint_births_20261112/torus/PROOF.md) reduces acyclic length charts to finite exponential characters, invokes Laurent's torus theorem for qualitative finite affine-lattice structure and explicitly leaves an effective offset compiler. We close the offset problem completely in the rank-one subcase in elementary arithmetic, without a general S-unit algorithm.
+
+## Theorem
+Let integer B≥2, u_i∈Z^r and nonzero rational c_i for i=1,…,s. Consider F(m)=Σ c_i B^(u_i·m) for arbitrary integer vector m. Clear denominators and let C=Σ|c_i| for the resulting integer coefficients. Put K=floor(log_B C), computed by integer powers. The zero locus is an effectively computable finite union of affine integer lattice cosets, with all offsets prescribed by exponent differences in [−(s−1)K,(s−1)K]. This applies to every acyclic physical length chart whose nonzero base vectors are powers of a single integer base B, including signed defects after subtracting1. It does not assume that every physical chart has rank one.
+
+## Proof: gap separation gives bounded local patterns
+At a solution, write e_i=u_i·m and shift all e_i by their minimum so they are nonnegative; this does not change zero equality. Sort them and split into consecutive clusters at every gap greater than K. At a split between e_j and e_(j+1), the sum of all lower terms is an integer divisible by B^e_(j+1), because the higher terms have that factor. Its absolute value is at most C B^e_j < B^e_(j+1), hence it is zero. Differences of consecutive such partial sums prove that each cluster independently sums to zero.
+
+Inside a cluster of size b, exponents span at most (b−1)K. Let d_i∈[0,(b−1)K] be their differences from the smallest exponent, with min d_i=0. Necessarily Σ_(i in cluster)c_i B^d_i=0, an exact finite integer test.
+
+Conversely enumerate every set partition of the s terms, and in each block of size b enumerate every such bounded offset tuple with min0 satisfying the integer test. Impose linear equations (u_i−u_j)·m=d_i−d_j for one fixed j per block. Every solution of these equations makes each block cancel after factoring its common exponential, hence F=0. Additional collisions between clusters cause no problem; no order or exclusion inequalities are needed. The preceding split argument shows every actual solution is covered. Thus this finite union is exact.
+
+Solve each integer-linear system using Smith normal form or ordinary integral linear algebra; reject infeasible systems. Output its particular integer solution and homogeneous lattice basis. Restricting physical lengths m_i≥1 gives exact rational generating functions via the same Presburger step as S289. This is an algorithm with explicit finite enumeration size at most Bell(s)·(1+(s−1)K)^s before linear-system processing. The bound depends on coefficient bit lengths, as it must; support size alone cannot bound the anchor.
+
+## Examples and controls
+- Physical S288 equality gate B=2,F(a,b)=2^a−2^b: only one two-term zero block, offset difference0, hence a=b.
+- Model carry F(a,b,c)=2^a+2^b−2^c: K=1. The only possible normalized triple offset pattern is (0,0,1) (no two-term block partition survives because the singleton is nonzero). Therefore precisely a=b,c=a+1. The nonzero anchor is explicitly found, not merely inferred from a direction.
+- For 2^m−2^N=0, K=N for N≥1, the exact offset is N. Coefficient size, not support, pays for the delayed anchor.
+- Exact replay: enumerated partitions and all bounded offsets for 80 deterministic rank-one test charts over B=2,3,5, with two integer coordinates and two to four terms, then compared to direct evaluation on all integer grid points [−2,5]². All 5120 comparisons agree, including 450 zeros; 224 finite coset candidates. A further 3840 controls on 60 generated charts with no zeros in that grid agree. Negative exponents were evaluated after global minimum shifting. Proof supplies all lengths, not only the grid.
+
+## Bridges and scope
+S288 exact dyadic padding fixes an absolute phase by a bounded gap inequality; S278 marked endpoints expose a bounded correction support before eliminating other variables; S285 stellohedral min-cut shows another case of an exponentially large state graph collapsing to a finite integer description. Lagrange's smooth-exponent first-split method similarly identifies the first incompatible digit, but the mixed 2/3 clocks do not fall under this single-base theorem. The new compiler is a genuine effective subcase of the qualitative torus tier, not an arbitrary mixed-prime S-unit solution. No Chan–Pak theorem follows without physical chart and absolute target supply.

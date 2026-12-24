@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5405,
+  "next_index": 5406,
   "completed": [
     {
       "index": 5227,
@@ -1077,6 +1077,12 @@
       "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
       "commit": "15749d9496664e8ed701e5f40389cf552acf644d",
       "path": "pi-digits/hardy-degree-seven-four-step-radix-fence.md"
+    },
+    {
+      "index": 5405,
+      "id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
+      "commit": "4ec4edbf10934eecd6467270ea3f8a7e330cd4a5",
+      "path": "pi-digits/hardy-F6-negacyclic-relation-orbit.md"
     }
   ],
   "initial_manifest": {

@@ -467,3 +467,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 | 225 | 4870 | 2026-10-23 S42 shared lattices square colors | 4891e0ba5b18f6f2841db3a550f94b415195851f | sharp second sign moment 1/5, equality K1,4 K2,3 K2,4, residual eigenvalue1/25 | Slack 1798101372.704389 |
 
 - 226/5415 · index 4871 · 2026-10-23 S43 observers/phase guards · a2700b1050ee58902170ef0199087b1f077eb6d6 · all-degree transverse finite phase rigidity; shared-line shears sharp · Slack 1798102484.423139.
+
+- 227/5415 · index 4872 · 2026-10-23 S44 guarded native moves · e07419083fc7fd03172ed8841e0d7b88454eb049 · exact mixed prime-power augmentation index and top W layers · Slack 1798102636.165159.

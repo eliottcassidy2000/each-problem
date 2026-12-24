@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5366,
+  "next_index": 5367,
   "completed": [
     {
       "index": 5227,
@@ -843,6 +843,12 @@
       "id": "S306",
       "commit": "39f906f76958cdbe837e77f1e8329a101906f73f",
       "path": "tournaments/hardy-archive-S306-unimodular-relative-probe-bank.md"
+    },
+    {
+      "index": 5366,
+      "id": "S307",
+      "commit": "66d98cf175dde400e4bc7588fe2b05ad00b90a86",
+      "path": "tournaments/hardy-archive-S307-prime-power-cover-orbit-ladder.md"
     }
   ],
   "initial_manifest": {

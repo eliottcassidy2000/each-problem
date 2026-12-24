@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 32,
+  "next_index": 33,
   "completed": [
     {
       "index": 5227,
@@ -1317,6 +1317,12 @@
       "id": "opus:2026-03-05:S11",
       "commit": "b2b00f1825bce76e7f853351dad596776946682b",
       "path": "tournaments/hardy-length-stratified-packing-turan-gap.md"
+    },
+    {
+      "index": 32,
+      "id": "opus:2026-03-05:S12",
+      "commit": "1a969e1f23a48af4ed10d94859eca92d2743f82a",
+      "path": "tournaments/hardy-triple-deck-complete-cycle-register-query-budget.md"
     }
   ],
   "initial_manifest": {

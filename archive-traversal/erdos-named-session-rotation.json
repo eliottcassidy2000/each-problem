@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2369,
-  "next_id": "codex:2026-06-26:S184",
+  "next_index": 2370,
+  "next_id": "codex:2026-06-26:S185",
   "completed": [
     {
       "index": 2283,
@@ -1144,6 +1144,19 @@
         "f0ad6320e45fbfe172232cd70209e56cc3149f31",
         "0f23ec38fc287ae6eeb4875431104540fab8566d",
         "527d1d8a86ea072f0ee847bbcec7e16ad46c8735"
+      ]
+    },
+    {
+      "index": 2369,
+      "id": "codex:2026-06-26:S184",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:07-reflections/lrc14-discrepancy-height-carrier-codex-s184.md",
+      "output": "lonely-runner/erdos-named-02369-s184-ten-farey-defects-and-composite-grid-capacity.md",
+      "commit": "ad01b1fc92274ed631616014f530e3d44e1b0c7f",
+      "proof": "Ten-defect shell excluded, 815720 nodes, independent incremental/full-sort agree; exact composite folded-unit coverage capacity and forced divisor law; c>=80.",
+      "support": [
+        "7e07d4767119ff69ee71ac15d19c9fcadd00c039",
+        "b50b179b148003ab02cf23194a6f765d093384da",
+        "90c9d9c60ac6dedd265b89d640d42c852c86547a"
       ]
     }
   ],

@@ -2403,9 +2403,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S105h",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s105h-deterministic-erasure-cost.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S105j",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s105j-quartic-erasure-reversal.md"
     }
   ],
-  "next": "9169dd44d11a36b3f855f13d0488cd2a28d1f0e0",
+  "next": "026c10776a8933c697a89f291057df8ed3c04463",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2426,7 +2430,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S105j",
+  "next_session_id": "kind-pasteur:2026-03-14:S106",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **540/7425**. Next expanded **6476**, base 1774 chanpak_joint_move_squares_20261201. Wrap at 7424→0 until 5936.
+Completed **545/7425**. Next expanded **6481**, base 1779 collatz_prime_marked_edges_20261201. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -588,3 +588,10 @@ Completed **540/7425**. Next expanded **6476**, base 1774 chanpak_joint_move_squ
 | 6473 | 1771 | chanpak_7_23_49_four_state_20261201 | [four-state-prime-seam-gcd](https://github.com/eliottcassidy2000/each-problem/commit/6cb44769230b400446916c5a275506dcfbca3a0c) |
 | 6474 | 1772 | chanpak_anchored_ternary_bypass_20261201 | [ternary-attachment-forest-bound](https://github.com/eliottcassidy2000/each-problem/commit/731d13e8035bc05452ff6a9e4e449475b06ad555) |
 | 6475 | 1773 | chanpak_coprime_prime_fan_20261201 | [four-leaf-coprime-dyadic-fan](https://github.com/eliottcassidy2000/each-problem/commit/5a7780f387128faaae42843cee6ebfb5b6a30f37) |
+
+
+| 6476 | 1774 | chanpak_joint_move_squares_20261201 | [S6476-independent-width-gap](https://github.com/eliottcassidy2000/each-problem/commit/84870fc463f5b84f55881aa03dab631458f85657) |
+| 6477 | 1775 | chanpak_moore_tandem_shell_transfer_20261201 | [S6477-second-wrapper-ratio](https://github.com/eliottcassidy2000/each-problem/commit/e5f9fff9a3204f974923d9e87d571916ac6e60c3) |
+| 6478 | 1776 | chanpak_pollock_moore_overnight_20261201 | [S6478-residue-cost](https://github.com/eliottcassidy2000/each-problem/commit/a26007224cb9ed18c2f95c20d04187772fce8ada) |
+| 6479 | 1777 | chanpak_prime_seven_torus_20261201 | [S6479-nonuniform-torus-inflation](https://github.com/eliottcassidy2000/each-problem/commit/fc06ccf48902c527b69cd5e76a3dc13a18ebbcda) |
+| 6480 | 1778 | chanpak_two_contacts_moore_six_digit_shell_20261201 | [S6480-affine-parity-orthogonality](https://github.com/eliottcassidy2000/each-problem/commit/67d1c2be8fd81dcd5c9cac637fc6e497964e12d7) |

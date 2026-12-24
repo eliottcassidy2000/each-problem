@@ -31,7 +31,7 @@ A tooth centered at j/x intersects one centered at k/y iff their center distance
 E(x,y)=g[2 ceil(rho(A+B))-1]  exact overlapping pairs,
 K({x,y})=x+y-E(x,y).
 ```
-Here K({x,y}) counts actual components of the common safe set, not the number of nondegenerate intervals. Example x=1,y=2,rho=1/3: E=1, K=2, both isolated contacts. Formula also shows K=(1-2rho)(x+y)+g[1-2 frac(rho(A+B))] at noninteger rho(A+B), whereas at integer it is (1-2rho)(x+y)+g. (The noninteger correction uses ceil L-L=1-frac L.) Thus O(g) deviation is exact, with correct endpoint jump.
+Here K({x,y}) counts actual components of the common safe set, not the number of nondegenerate intervals. Example x=1,y=2,rho=1/3: E=1, K=2, both isolated contacts. Formula also shows K=(1-2rho)(x+y)+g[2 frac(rho(A+B))-1] at noninteger rho(A+B), whereas at integer it is (1-2rho)(x+y)+g. (The noninteger correction uses ceil L-L=1-frac L.) Thus O(g) deviation is exact, with correct endpoint jump.
 
 ## 4. Improved multi-speed gluing cap by a matching
 

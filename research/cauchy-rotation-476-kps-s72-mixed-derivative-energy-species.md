@@ -36,7 +36,7 @@ The weighted numerator Σ_t(t!)²[z^t]P is an integer. For n=6 its values by (s,
 ```
 For example, a spanning path plus singleton has (1,1,0), weighted numerator 16, k=4, scale 1/4, giving squared derivative 4. Two odd nontrivial paths have (0,2,0), numerator 64, squared derivative 16. For the empty mark at n=6 the numerator 668160 gives E H² = 668160/1024 =652.5.
 
-Independently compute G forest weights directly for all edge masks at each n≤6, then run the superset zeta transform to give the sum for every F. Compare to the group-partition recursion: choose the group containing the least remaining component, enumerate its subsets with odd number odd-order components, and multiply by the orientation and nonsingleton weights just proved. All 33,864 masks pass. The 1,933 linear forests in orders 3..6 split as 7,34,206,1486; the rest give zero.
+Independently compute G forest weights directly for all edge masks at each n≤6, then run the superset zeta transform to give the sum for every F. Compare to the group-partition recursion: choose the group containing the least remaining component, enumerate its subsets with odd number odd-order components, and multiply by the orientation and nonsingleton weights just proved. All 33,864 masks pass. The 1,733 linear forests in orders 3..6 split as 7,34,206,1486; the rest give zero.
 
 ## Archive and peer lenses
 - [Path reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203): exact cancellation at top degree, here squared and summed over all legal completions.

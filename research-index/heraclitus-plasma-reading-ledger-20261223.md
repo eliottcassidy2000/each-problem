@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Current contiguous file `paper/parts/front_matter/related_work.tex`, lines 1–440 read; next line 441. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Current contiguous file `paper/parts/front_matter/conventions_and_engines.tex`, lines 1–220 read; next line 221. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 
@@ -19,6 +19,7 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Current
 |---|---|
 | README.md | Complete, initial corpus overview; three open targets and tier definitions. |
 | paper/parts/contents.tex | Complete, source reading order. |
+| paper/parts/front_matter/related_work.tex | Complete 1–1825; blob 2c3aa766bfb331a792a0de0a69406e6ead53b14a. |
 | paper/parts/front_matter/introduction.tex | Complete; 1–2971 inclusive, blob 4bd65df23855d7042308d68ea6f1280353686456. |
 | wiki/theory/models_computation/burst_compression/L9960_three_step_binary_macro_exclusion/_index.md | Complete, actual fixed-positive two-block exclusion explicitly open. |
 | paper/parts/p05_non_reaching_orbits/two_block_words.tex | Complete, 07d5c86987d9fe7198bdcacbd430c3a238d2ac14; [finite nearest-integer cylinders and exact translated overlap](https://github.com/eliottcassidy2000/each-problem/commit/2e1d5d938eb40eae8ddebb8501099565f1dcc6f1). |
@@ -181,3 +182,7 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 - Related work lines 1–220, Dec 24 02:09 UTC: citation standing, three clocks, typical descent, coupled restart and first-entry scale proof, cited component-law TV/countable additivity, Brownian/entrance laws. Read [Lagrange minimal translation obstruction](https://github.com/eliottcassidy2000/math/blob/0e3c90afc91ba58a24bee3f7dd0d999c1d27780b/research/lagrange-plasma-inverse-duration-unbounded-translation-obstructions.md) and [arbitrary pattern decoder](https://github.com/eliottcassidy2000/math/blob/f96096669647a342deeeb0322d06fe82c61c519b/research/lagrange-plasma-inverse-duration-arbitrary-pattern-decoder.md) in full; independently duplicated decoder, then [log-diameter negative certificate](https://github.com/eliottcassidy2000/each-problem/commit/ff3c41615a6e7f2e8c497b29c4aaf917fe34d0eb) extracts literal nonface size at most floor(log_3 D/2)+2. Next 221. [Cube concept card](https://github.com/eliottcassidy2000/abstract-structures/commit/c44be1a0c504594bbcc0d8f6bdbc140895266ff5), [cube translation](https://github.com/eliottcassidy2000/translations/commit/6a6c0df39d5706108ee74e4e667798df61c4fcaf), [Thue/abc translation](https://github.com/eliottcassidy2000/translations/commit/8cad2275d0252d2d60ce7e162f14abdc180ce111) verified.
 
 - 02:20 UTC: related_work lines 221–440 actually read. Source distinguishes fixed-date support from growing windows, correction closure null, deadline entrance. [Two-ended logarithmic ballot packing and critical reciprocal sum](https://github.com/eliottcassidy2000/each-problem/commit/12cf93799aecf38aef8fe8da90343d4e03c243f7) extends Lagrange's fixed-lag proof using original corrected curved-boundary result. Next 441.
+
+- 02:28 UTC: related_work 441–1825 fully read in consecutive blocks, verified EOF 1825. Actual topics: biased high-cell and stopping lengths, multi-date dependence, literal rational word collisions, Walsh sample and Gowers, backward trees and finite-state comparators. Conventions and engines 1–220 read: exact affine/product state and parity bijection. Next 221.
+- Out-of-order actual reading: stopping_times_rates.tex L1–1047 and L1255–1582, including binary/ternary hypercontractivity, correlation aggregate certificate, block replacement and group separation, high-cell upper proof (all its numbered proof paragraphs) and barrier statement. Pending L1048–1254 and L1583–EOF; separate invoked machinery not credited. [High-cell transfer](https://github.com/eliottcassidy2000/each-problem/commit/ac73eb097261824dac33c913e3f350d1c08c31d6) and [strict ternary exponent gain](https://github.com/eliottcassidy2000/each-problem/commit/445820a2cbeeb1dd6af2874162d3b1c899456a04), conditional on source lemmas and printed aggregate data.
+- Out-of-order sparse_values.tex L1–220 and 661–1605 actual read (twelfth moment recurrence, integer supervector bound, pair projection and complete distinct-images theorem), plus paper/checks/moment.py entire source read. The source already gives orbit exponent 0.9082961851, stronger than high-cell route; comparing and improving its actual finite moment certificate. Pending other ranges. No claim of universal descent.

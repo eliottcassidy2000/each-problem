@@ -599,3 +599,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 291/5415 · index 4936 · 2026-10-29 main S90 (pinned session90_even_graphs_odd_descent_20261029/trijection/TREE_COMPRESSION.md) · 8899819b778565ac82999bbdc5a66b56f3652500 · tree-compressed transitive rankings, Baxter path equivalence and exact Wiener cyclic-triangle mean; 948524 checks. Slack 1798150182.061079.
 
 - 292/5415 · index 4937 · 2026-10-29 main S91 (pinned session91_packing_golden_carriers_20261029/operators/GUARDED_FLIP_LEAKAGE.md) · 1b20daae62ae8afbf662aa5bb7f5dff741620d5f · exact integral guarded boundary Smith and mod-two Gram bicycle correction; 1100 labelled graph checks. Slack 1798150276.207559.
+
+- 293/5415 · index 4938 · 2026-10-29 main S92 (pinned session92_joint_order_carriers_20261029/geometry_operator/HOLONOMY_FACE_CARRIER.md) · 3de674b5267d2639e7d48e01c0b6f591a14441ca · integral face cokernel, single-twist exact determinant and asymptotic cube spectral gap. Slack 1798150526.750679.

@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2391,
-  "next_id": "codex:2026-06-26:S205",
+  "next_index": 2392,
+  "next_id": "codex:2026-06-26:S206",
   "completed": [
     {
       "index": 2283,
@@ -1430,6 +1430,19 @@
         "dbd3a7020ad717e195de0d4f52d9609a1d143274",
         "fe830a8cdd58f5d62bc7630994241588fbcbd533",
         "0fa25cf8209edc9854005a15c1f3eccc4f4a68f3"
+      ]
+    },
+    {
+      "index": 2391,
+      "id": "codex:2026-06-26:S205",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f:00-navigation/SESSION-LOG.md#L70685",
+      "output": "lonely-runner/erdos-named-02391-s205-safe-body-exact-inverse.md",
+      "commit": "d3b7d1a2bbadaf1c022c20c5a8e449aed550579d",
+      "proof": "General exact finite inverse of nonempty safe body via bounded admissible speed bank + minimal blocker hypergraph. q23 diagonal fibers 1,2; B and B−24+12 share entire strict roof and named owner strip. Defect14 shell fully closed separately.",
+      "support": [
+        "5c6adf6991f83da1bdfc9ebf8a17c8f89aac04ec",
+        "002f5dae1c021fd4e9bef0e27e917faf1f1ccd64",
+        "bb1ade1396142001e3621022e1b86492b908d435"
       ]
     }
   ],

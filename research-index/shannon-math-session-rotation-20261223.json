@@ -1647,10 +1647,18 @@
       "output": "collatz/shannon-s255-mixed-modulus-jordan-plateau.md",
       "commit": "16118cd786acf4e29212a8a9c42c0f091c42e828",
       "proof": "Generic mixed-modulus eventual Jordan splitting above 3-adic order plateau; physical q63 nonsemisimplicity"
+    },
+    {
+      "index": 5311,
+      "raw_index": 5316,
+      "id": "S256",
+      "output": "chan-pak/shannon-s256-berggren-logarithmic-height-sparsity.md",
+      "commit": "c010d5d8d8b6b222d99fa57d06e6105b856e7680",
+      "proof": "Morphic Berggren length logarithmic in H; polynomial-bit exact inverse and O(log^4 X) two-flank sparsity; sharp sorted spectrum"
     }
   ],
-  "next_index": 5311,
-  "next_id": "S256",
+  "next_index": 5312,
+  "next_id": "S257",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1679,6 +1687,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5316,
+  "raw_next_index": 5317,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

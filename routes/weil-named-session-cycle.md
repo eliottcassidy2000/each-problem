@@ -621,3 +621,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 302/5415 · index 4947 · 2026-10-29 main S102 (pinned 7aa86d85) · 5aa668be0d12fd5b53ac0f911a57eb19e7a63d06 · exact heterogeneous odd/singular rank-one Smith port gluing via small scaled quotient alternating matrix, 960 checks. Slack1798154631.863659.
 
 - 303/5415 · index 4948 · 2026-10-29 main S103 (pinned 7aa86d85) · 5cb67eeb8813e5977310da043bc539b47d709c29 · M_(n−1) permutation interchange covering of converse adjacency, ±A sectors; support-unique iff original unique cover, also n−2 in grammar; 232 M1 examples. Slack1798154846.829819.
+
+- 304/5415 · index 4949 · 2026-10-29 main S104 (pinned 7aa86d85) · 869d817e990c08a26e7b200a4d74493fdf8a7787 · certified finite basin sharpens cheap controller first-return bound to 12.254 log₂n+34 odd visits at N=10001, division clock retained; not ordinary descent. Slack1798155567.073399.

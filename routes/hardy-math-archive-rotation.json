@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 5377,
+  "next_index": 5378,
   "completed": [
     {
       "index": 5227,
@@ -909,6 +909,12 @@
       "id": "S318",
       "commit": "924f3d30c3781186fd66a03cf89541196f6a818d",
       "path": "chan-pak/hardy-archive-S318-reflected-collision-support.md"
+    },
+    {
+      "index": 5377,
+      "id": "S319",
+      "commit": "fa9cfb2b161df6b60b1f27216d249920a94e3ca1",
+      "path": "tournaments/hardy-archive-S319-longest-internal-arc-law.md"
     }
   ],
   "initial_manifest": {

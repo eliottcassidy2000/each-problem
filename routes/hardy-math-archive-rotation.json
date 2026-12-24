@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 14,
+  "next_index": 15,
   "completed": [
     {
       "index": 5227,
@@ -1209,6 +1209,12 @@
       "id": "kind-pasteur:2026-03-05:S14",
       "commit": "0fdd3f7832185ba0270baa3203cb050f646a3eca",
       "path": "tournaments/hardy-all-order-full-tiling-real-rootedness.md"
+    },
+    {
+      "index": 14,
+      "id": "kind-pasteur:2026-03-05:S14b",
+      "commit": "0950324570280085c0ebcbc427c3906d2babe5a3",
+      "path": "tournaments/hardy-full-tiling-root-edge-and-bulk-law.md"
     }
   ],
   "initial_manifest": {

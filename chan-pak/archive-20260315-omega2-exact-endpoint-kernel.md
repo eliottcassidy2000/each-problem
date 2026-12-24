@@ -1,0 +1,8 @@
+# The degree-two path constraint has an integral endpoint basis
+
+Source: [S72](https://github.com/eliottcassidy2000/math/commit/a1e8d50acdbbc6112222e1c3e395704ef2ba6191). For a tournament A, write m_uv=(A²)_uv for the number of two-step paths u→w→v. There is no two-step return to u because edges are never bidirected. A two-step allowed path has exactly one possibly forbidden face, namely its shortcut uv obtained by deleting the middle vertex. The constraint rows thus have disjoint supports indexed by ordered missing arcs u↛v. Each nonempty such row is a row of −1s and supplies exactly one independent constraint over any field or over Z. Consequently
+`rank Ω₂ = Σ_w indeg(w)·outdeg(w) − |{(u,v):u↛v, m_uv>0, u≠v}|.`
+
+There is a direct integral basis. For a present arc u→v retain every path with those endpoints individually, with boundary (w,v)−(u,v)+(u,w). For a missing arc with m_uv>0 choose one path with middle w₀; subtract it from each other path with those endpoints. Their boundaries are four directed-edge terms with alternating signs, and no missing shortcut. Since one coefficient per constrained block is just negative the sum of the others, this basis uses only unit pivots and works in every characteristic. It also supplies an exact H₁ presentation via fundamental cycles of the complete underlying graph after eliminating any spanning tree. All columns are the stated triangles and differences of pairs of two-step paths, not arbitrary directed cycles.
+
+This closes the degree-two dimension question but does not assume β₂=0 or imply that score and triangle counts determine β₁. Higher forbidden-face maps can share support and cannot automatically be replaced by the same endpoint count.

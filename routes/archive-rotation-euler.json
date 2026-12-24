@@ -2319,9 +2319,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S89",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s89-paley-normalized-edge.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S90",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s90-simplex-triangular-divisibility.md"
     }
   ],
-  "next": "f40dd9d76ce2bb027ecf652942338830c260de3a",
+  "next": "a3edd35acafad541fe5e3bfab1f8e82563e03080",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2342,7 +2346,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S90",
+  "next_session_id": "kind-pasteur:2026-03-14:S91",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2407,9 +2407,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S105j",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s105j-quartic-erasure-reversal.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S106",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s106-grand-bound.md"
     }
   ],
-  "next": "026c10776a8933c697a89f291057df8ed3c04463",
+  "next": "b938cad20f475cc3992903bb49f27e1d1fa82df6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2430,7 +2434,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S106",
+  "next_session_id": "kind-pasteur:2026-03-14:S106b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

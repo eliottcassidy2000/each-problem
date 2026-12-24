@@ -4,8 +4,8 @@
   "count": 5413,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2422,
-  "next_id": "codex:2026-06-26:S236",
+  "next_index": 2423,
+  "next_id": "codex:2026-06-26:S237",
   "completed": [
     {
       "index": 2283,
@@ -1833,6 +1833,19 @@
         "d1970f9fd2b1409d225eb729838cba98c2a693a2",
         "252ab39cc44298ed38e95fddc8e387496b3b255a",
         "1717fbca489cb367305b1e0e54f84b91c8d473b9"
+      ]
+    },
+    {
+      "index": 2422,
+      "id": "codex:2026-06-26:S236",
+      "source": "6cb892f2cb39cf37057a0d2aaa992a4e45574c3f",
+      "output": "lonely-runner/erdos-named-02422-s236-route-tree-sharp-median-observer.md",
+      "commit": "44eaf2d62d2699f04e3cc92fbfbcc2fcaa06569c",
+      "proof": "Actual S236 tree median spectrum, 22-state closure, exact fixed/adaptive edge-cut depth6 and robust repeated read budget.",
+      "support": [
+        "eb2643b4847a80d31d82264ef158e6d2c304a0bc",
+        "38a3a5ef2474e676ec43599cb64eca2d0397441e",
+        "4ea9016d6e56bcb3275a6693c60474eb1a286d0c"
       ]
     }
   ],

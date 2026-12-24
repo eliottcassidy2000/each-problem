@@ -591,4 +591,7 @@ Concurrent continuation (not a counted archive pass): [optimal degree-five integ
 | 286 | 5315 | S273 | [Leading fixed-window orbit tilt](../tournament-metagraph/nemenyi-s273-local-orbit-tilt-leading-law.md) — b29ea6fe4a018740ff85ecda55e8cd4f28882d68 |
 | 287 | 5316 | S274 | [Four-chord labelled seam-sector tomography](../tournament-metagraph/nemenyi-s274-four-chord-sector-tomography.md) — 61f6cda47f297d190512a76ec3ddf196b95b303a |
 
-Current next index **5317 = S275**, completed **287/5432**.
+| 288 | 5317 | S275 | [Physical corridor through 151](../chan-pak/nemenyi-s275-corridor-portal-105-to-151.md) — 66c07865c8a320b4021ac766fa4fd7bb5f1e835c |
+| 289 | 5318 | S276 | [Sharp exterior cost of cover probes](../chan-pak/nemenyi-s276-minimum-exterior-cover-probes.md) — a62db37bda1074199ef7b68d906a38ee40da6a38 |
+
+Current next index **5319 = S277**, completed **289/5432**.

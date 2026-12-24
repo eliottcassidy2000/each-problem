@@ -1,0 +1,18 @@
+# Math transfer 0149–0151: the truncated weighted deletion deck
+
+- 149 [S49: the vertex-deletion existence test](https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294). The reported finite homology test quantifies over named deletions, not their aggregate. No proof of the conjectural implication is transferred.
+- 150 [S49c: Hamilton-count speedups and cycle encoding](https://github.com/eliottcassidy2000/math/commit/73ef48638286e61cd4771edd1f97a9946befc708). Algorithmic motivation; the new result is an observation identity, not a worst-case speedup for counting paths.
+- 151 [S50: a single first-homology rank and its residual restriction](https://github.com/eliottcassidy2000/math/commit/9a4e45cb39478e7edfcdc07a2e641d65d1aaa7df). The archive separates restricting a cocycle from retaining a rank summary. The deck theorem likewise recovers profile counts, not named supports.
+
+## Exact inverse
+Combine [Opus's weighted Hamilton excess transform](https://github.com/eliottcassidy2000/each-problem/commit/b2a0a29dd77763ba5a843337a621e24500fb7475) with [Euler's binomial survival law](https://github.com/eliottcassidy2000/each-problem/commit/05868113836bfbee09e5fbb364b76438f77b51cd). For n≥3, the summed full weighted Hamilton polynomials over deletions of sizes 0 through floor(n/3)−1 together determine the entire odd-cycle packing histogram by number of cycles and by occupied vertices. No need for all n deletion sizes. The remaining deck is redundant.
+
+For a pack let c be its cycle count, v its occupied size, and write v−c=2j. Let N_(j,c) be the count of these packs. Fix deletion size l. The weighted polynomials of all cards at that size have the same triangular change of coordinates (on n−l vertices). Thus their sum recovers each summed excess coordinate
+
+    E_(j,l) = Σ_c 2^(2j+c) N_(j,c) binom(n−2j−c,l).
+
+The binomial counts deleting actual unused vertices, not choosing fresh unlabeled packings. The empty pack is known. For j≥1, odd cycles have length at least three so the only candidates for c are 1 through b_j=min(j,n−2j). Therefore for this excess just rows l=0,…,b_j−1 suffice. They are the square evaluation matrix of binomial polynomials at consecutive integers x=n−2j−c, and have determinant ±1: the Vandermonde determinant on consecutive integers is ±∏_(h=1)^(b_j−1) h!, exactly canceled by the leading coefficients 1/l!. Accordingly the weighted histogram can be recovered over the integers, then divided by its known powers of two. The maximum b_j is floor(n/3). Equivalently, form the first b_j Taylor coefficients at t=1 of Σ_c 2^(2j+c)N_(j,c)t^(n−2j−c), divide formally by t^(n−2j−b_j), and recover the remaining polynomial of degree ≤b_j−1.
+
+The number of initial deletion levels per excess is sharp in the *formal histogram model*: on b consecutive exponents the alternating binomial vector of order b−1 annihilates every polynomial of degree <b−1; multiply by a large enough power of two and split its signs into two integral nonnegative pack-count vectors. That argument does not realize the vectors as actual tournaments. At n=6, physical sharpness follows from independently recounting masks 21037 and 21041 (lex pair order, low-to-high bits). Both have E_(2,0)=256; their first summed deletion coordinates are 128 and 192, respectively. Indeed the two five-cycle counts are 4 and 6 and the two disjoint-triangle-pair counts are 2 and 1. All 3- and 5-cycles were traversed with the smallest vertex fixed as start. Neither result reconstructs named supports or settles unrestricted Chan–Pak.
+
+Event input Ev0CV6Q1P7C5. Next manifest index 152.

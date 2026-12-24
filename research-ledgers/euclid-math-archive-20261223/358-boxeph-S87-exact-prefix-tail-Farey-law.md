@@ -1,0 +1,10 @@
+# Pass 358 — exact prefix-tail Farey law, all heights
+Source [Boxeph S87](https://github.com/eliottcassidy2000/math/commit/65e5723a8a64ce544a118fc5d704cafaac6c6b3d). The source's pencil {1,...,12,13h} was right, but "covering only at h=14" needs **14 divides h**, not equality. Also the residue-gap argument requires M>1/14 as well as M<1/13.
+
+**Theorem.** For k≥2, w>k, V={1,...,k,w}, M(V)=1/(k+1) if k+1 does not divide w; otherwise M(V)=w/((k+1)(w+1)). Thus every covering 13-speed member with exact core {1,...,12} has w=182h and M=14h/(182h+1), increasing strictly with h.
+
+Proof. On consecutive Farey fractions p/a<q/b of order k (a,b≤k, aq−bp=1, a+b>k), set L=at−p and R=q−bt. The minimum over speeds 1,...,k is exactly min(L,R). Indeed any integer pair (j,h) is u(a,p)+v(b,q), because the determinant is 1. If 1≤j≤k, u,v cannot both be positive (a+b>k), nor both nonpositive (j>0). Hence |jt−h|=|uL−vR|≥min(L,R), while the two endpoint denominators realize the minimum. The peak is 1/(a+b) at the mediant. Thus above 1/(k+2), all safe components are around reduced p/(k+1); their left/right half-widths at level λ are (1/(k+1)−λ)/a and (1/(k+1)−λ)/b, with a+b=k+1.
+
+If (k+1) does not divide w, t=1/(k+1) is safe and optimal. Otherwise w p/(k+1) is integral for every peak. A tail cannot be λ-safe within either half unless the half-width reaches λ/w. Therefore λ≤w/((k+1)(w+min(a,b)))≤w/((k+1)(w+1)). The bound is ≥1/(k+2) because w≥k+1. The first Farey cell [0,1/k] has a=1,b=k, and the left shift λ/w from the peak attains equality, at t= w/((k+1)(w+1)). At this t the tail is an integer minus λ. This also covers the equality boundary w=k+1. For k=12 covering requires divisibility by 13 and 14; conversely those and the prefix cover all 2,...,14.
+
+This proves the complete one-tail pencil without a denominator cutoff or enumeration. It neither classifies arbitrary compact covering families nor establishes LRC14. The peer's [exact one-hole escape census](https://github.com/eliottcassidy2000/each-problem/commit/06059093103d82a0121be705f7359d8fd2628d4a) is a different perturbation: removing one core member destroys this consecutive Farey denominator bound.

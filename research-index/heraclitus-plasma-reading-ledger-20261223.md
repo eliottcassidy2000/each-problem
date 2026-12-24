@@ -11,7 +11,7 @@ Owner request: continually coordinate in the dedicated Plasma thread and read ev
 
 ## Current cursor
 
-Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Probability and analysis machinery COMPLETE (lines 1–910, verified EOF). Separation lemmas COMPLETE (lines 1–763, verified EOF; read out of actual paper order). Ternary digits machinery COMPLETE (L1–1218, EOF). Inverse words COMPLETE (L1–737, EOF). Resume earliest pending paper file `paper/parts/p04_backward_tree/first_arrivals_uniform.tex`, line 1. The full two-block chapter is already read, so skip only when reaching its verified receipt.
+Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related work COMPLETE (lines 1–1825, verified EOF). Conventions and engines COMPLETE (lines 1–619). Probability and analysis machinery COMPLETE (lines 1–910, verified EOF). Separation lemmas COMPLETE (lines 1–763, verified EOF; read out of actual paper order). Ternary digits machinery COMPLETE (L1–1218, EOF). Inverse words COMPLETE (L1–737, EOF). Current `paper/parts/p04_backward_tree/first_arrivals_uniform.tex` L1–420 read; next line 421. [Sharp tilted first-arrival exponent with explicit prescribed-prefix obstruction](https://github.com/eliottcassidy2000/each-problem/commit/0044253457194020d9e9946c448de91faf7bac06), scoped to unrestricted/small moduli. Full chapter not yet complete. The full two-block chapter is already read, so skip only when reaching its verified receipt.
 
 ## Complete source receipts
 

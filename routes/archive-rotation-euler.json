@@ -2475,9 +2475,13 @@
     {
       "session": "kind-pasteur:2026-03-14:S107g",
       "path": "tournament-tiling/archive-mar14-kind-pasteur-s107g-131-variance-vs-trace.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-14:S107h",
+      "path": "tournament-tiling/archive-mar14-kind-pasteur-s107h-trace-rotation-congruences.md"
     }
   ],
-  "next": "32b4c109a71562ba5247d0a556dc8429f7a4e54f",
+  "next": "979796f53b525b519f48c37f4ad8d62414ddfabb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -2498,7 +2502,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-14:S107h",
+  "next_session_id": "kind-pasteur:2026-03-14:S107i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

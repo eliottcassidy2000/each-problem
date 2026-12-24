@@ -1959,10 +1959,18 @@
       "output": "tournament-metagraph/shannon-kps-s29-endpoint-reflection-half-slot-shadow-test.md",
       "commit": "307edc662c98494797191454092bf5a82252a748",
       "proof": "Exact endpoint reflection D_v(1-q)=(-1)^nD_v(q) and leading score term; half-slot complete uniform exterior shadow test; 37,828 checks."
+    },
+    {
+      "index": 5350,
+      "raw_index": 5355,
+      "id": "kind-pasteur:2026-11-13:S30",
+      "output": "elliptic-curves/shannon-kps-s30-binary-module-linear-primary-interaction.md",
+      "commit": "29351046411e32ecb0160d033b94310394bfdca2",
+      "proof": "Full characteristic and nonlinear primary laws; all-even full similarity; singleton/TT2 mixed linear primary explicit Schur seam; two rungs sharp at 7, 6400 checks."
     }
   ],
-  "next_index": 5350,
-  "next_id": "kind-pasteur:2026-11-13:S30",
+  "next_index": 5351,
+  "next_id": "S290",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1991,6 +1999,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5355,
+  "raw_next_index": 5356,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

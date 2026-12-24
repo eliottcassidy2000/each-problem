@@ -134,3 +134,13 @@ for n in (5,7,9):
  print('H1,H2,H3 ranks',[len(ws[p])-stats[p][0]-stats[p+1][0]+stats[p+1][1] for p in (1,2,3)],flush=True)
 
 ```
+
+## Complement to the new explicit norm-cycle formula
+
+[Peer's uniform norm cycle](https://github.com/eliottcassidy2000/each-problem/commit/a6b942ac9b6e347e268a19838bf7ee98fddd49ff) consists of N times the m+1 orbit columns P. Reduce P directly by the same unit-pivot quotient basis. At n=5,7,9 the residual is exactly the projected matched-triple residual divided by n, up to overall sign. Hence the peer's norm cycle is primitive and equals the matched-triple generator up to sign at all three orders (projection is injective on the parent rank-one integral H3). This extends the mod-two check to integral primitivity at seven and nine. Add these lines immediately following the projected residual calculation in the replay:
+
+```python
+   P={(0,1,2,n):1,(0,1,2,n+1):-1,(0,2,n+1,n):1,**{(0,1,n+j,n+j-1):1 for j in range(2,n)}}
+   rP=reduce(P,B)
+   assert rP=={k:v//n for k,v in rr.items()} or rP=={k:-v//n for k,v in rr.items()}
+```

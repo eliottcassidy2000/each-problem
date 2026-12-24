@@ -1439,10 +1439,18 @@
       "output": "chan-pak/shannon-kps-nov10-s22-abundancy-spectrum-and-phase-crossing.md",
       "commit": "3cee575f6699a625d6776cf25a41e36b3a461c68",
       "proof": "Sharp lower equality, SCC-normalized abundance upper bands first five, generalized fifth-level sqrt13 phase crossing."
+    },
+    {
+      "index": 5285,
+      "raw_index": 5290,
+      "id": "opus:2026-11-10:S90",
+      "output": "chan-pak/shannon-opus-nov10-s90-clean-seam-interactions-full-mobius.md",
+      "commit": "bc31ffc677ed4de591e328373bc21da32b4080a8",
+      "proof": "Zero interaction graph exact seam clique fibers; full distinct clean seam pair tax and higher Mobius formula."
     }
   ],
-  "next_index": 5285,
-  "next_id": "opus:2026-11-10:S90",
+  "next_index": 5286,
+  "next_id": "opus:2026-11-10:S91",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -1471,6 +1479,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5290,
+  "raw_next_index": 5291,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

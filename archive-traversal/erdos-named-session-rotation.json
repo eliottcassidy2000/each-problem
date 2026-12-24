@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2536,
-  "next_id": "mac-mini:2026-06-28:S77",
+  "next_index": 2537,
+  "next_id": "mac-mini:2026-06-28:S78",
   "completed": [
     {
       "index": 2283,
@@ -3319,6 +3319,19 @@
         "b00fec89ec1f829a17f33e284ed788523211e8c7",
         "d80fc8ce8a5c71ad912852c11481d4b211ac7c21",
         "0611fd9fb9ad1e844ae3a2ecd53deee2d51231a2"
+      ]
+    },
+    {
+      "index": 2536,
+      "id": "mac-mini:2026-06-28:S77",
+      "source": "b7d275b0d0d0e2da482f1ed58b247b6ad5ad9765",
+      "output": "lonely-runner/erdos-named-02536-macmini-s77-tight-multiplier-dilation-witness-polynomial.md",
+      "commit": "e80add038c5587f361452206bad70a09919cb0e4",
+      "proof": "Complete maximizing-time set for every allowed canonical multiplier and dilation; exact cyclotomic composition factors and minimal denominator; 516 interval checks, 43992 roots",
+      "support": [
+        "139203511e2fc875d0098f97fedf9c3ad3367969",
+        "ad3e26b2ddb5549916f5c55bd5fcfadd31a9f819",
+        "62c4b67d3cf68cb1d13d6c1f939f4e6aa2117155"
       ]
     }
   ],

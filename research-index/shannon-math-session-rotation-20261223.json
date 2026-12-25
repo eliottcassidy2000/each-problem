@@ -2047,10 +2047,18 @@
       "output": "chan-pak/shannon-s299-two-slot-cycle-equality-local-obstructions.md",
       "commit": "4671354c215e35c1c6f6b672f2b803285408f4d8",
       "proof": "Exact two forbidden rooted patterns for a2 cycle-bound equality, matching-one formula; 22890 checks. Pinned manifest next row 5366 is S302; S300/S301 not identifiable in pinned inventory or current search; reconcile if found."
+    },
+    {
+      "index": 5361,
+      "raw_index": 5366,
+      "id": "S302",
+      "output": "chan-pak/shannon-s302-multirun-interface-birth-budget.md",
+      "commit": "dc99c09088b5fbae13f0497deb5f887c28e088d8",
+      "proof": "Exact G_q odd-cycle birth formula; proportional first k cover registers through s births requires t>k^s; 33864 replay."
     }
   ],
-  "next_index": 5361,
-  "next_id": "S302",
+  "next_index": 5362,
+  "next_id": "S303",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2079,6 +2087,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5366,
+  "raw_next_index": 5367,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

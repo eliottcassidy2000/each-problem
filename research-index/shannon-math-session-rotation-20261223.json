@@ -2495,10 +2495,18 @@
       "output": "tournaments/shannon-triangle-reversal-exact-quartic-variance.md",
       "commit": "f0a6494b6d00d67bd37899745e8bc7fb523d94ac",
       "proof": "Exact degree-three exterior projection of triangle-reversal Hamilton jump, lower bound 288*((n-3)_3+(n-3)_2)/(n)_4^2, exhaustive support certificate."
+    },
+    {
+      "index": 4,
+      "raw_index": 4,
+      "id": "kind-pasteur:2026-03-05:S5",
+      "output": "chan-pak/shannon-one-vertex-plus-two-classification.md",
+      "commit": "da9b42c7e78a0b4da1d922b7e9d5737fe99e2869",
+      "proof": "Complete one-vertex +2 birth characterization; only H=1 or3 bases; labeled masks n!(3n−5), eligible bases n!(n+1)/3; exhaustive n<=6."
     }
   ],
-  "next_index": 4,
-  "next_id": "kind-pasteur:2026-03-05:S5",
+  "next_index": 5,
+  "next_id": "kind-pasteur:2026-03-05:S6",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2527,6 +2535,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 4,
+  "raw_next_index": 5,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 257,
+  "next_index": 258,
   "completed": [
     {
       "index": 5227,
@@ -2667,6 +2667,12 @@
       "id": "kind-pasteur:2026-03-14:S88",
       "commit": "19ba28c934cea87f1bfa46f0e36f6a8a07f2a5e1",
       "path": "research/number-theory/hardy-archive-0443-pascal-modular-aperiodicity.md"
+    },
+    {
+      "index": 257,
+      "id": "kind-pasteur:2026-03-14:S89",
+      "commit": "5ed08022738a141badc3daac84213f605edf7ff8",
+      "path": "research/tournaments/hardy-archive-0444-taxicab-endpoint-orbit-decomposition.md"
     }
   ],
   "initial_manifest": {

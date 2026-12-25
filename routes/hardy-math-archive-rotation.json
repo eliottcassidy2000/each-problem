@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 171,
+  "next_index": 172,
   "completed": [
     {
       "index": 5227,
@@ -2151,6 +2151,12 @@
       "id": "opus:2026-03-09:S51l",
       "commit": "93bcc35dd58ed080006c50a8ce423fd8a2941238",
       "path": "research/rotation/hardy-s51l-three-star-probes-and-exact-lift-Gram-20261225.md"
+    },
+    {
+      "index": 171,
+      "id": "opus:2026-03-09:S51m",
+      "commit": "aa5bf2b4415a23bab3c07ef835309708e29e0bcf",
+      "path": "research/rotation/hardy-s51m-cyclic-apex-exact-positive-parent-deletion-law-20261225.md"
     }
   ],
   "initial_manifest": {

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 214,
+  "next_index": 215,
   "completed": [
     {
       "index": 5227,
@@ -2409,6 +2409,12 @@
       "id": "opus:2026-03-12:S67d",
       "commit": "96a8ff39bdbe6cf0f3d0972805525b8cb124cd59",
       "path": "research/hardy-archive-0400-fibonacci-real-quadratic-factor-congruence.md"
+    },
+    {
+      "index": 214,
+      "id": "opus:2026-03-12:S67e",
+      "commit": "364128dc6eb4c4180d948221c27b05008cce6aad",
+      "path": "research/hardy-archive-0401-factorial-amplification-normalization.md"
     }
   ],
   "initial_manifest": {

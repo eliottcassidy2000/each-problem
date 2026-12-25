@@ -1,0 +1,27 @@
+# Shadow blocks equal the opposite-rail even budget; contracting inverse blocks have an entropy deficit
+
+This compares the [shadow suffix compiler](https://github.com/eliottcassidy2000/each-problem/commit/e4be9f19356028ad8aca321579f4cd519473f231), the [uniform opposite-rail compiler](https://github.com/eliottcassidy2000/each-problem/commit/03a537bcfa0be80158cc44c870e619a2d66687d0), and [the shared inverse-block discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798068356969559). All statements below concern ordinary shortcut Collatz inverse words or their exact affine residue chart. No forward-convergence claim.
+
+## Exact grammar, not just equal observed costs
+
+Let U_k be the least variable binary-cost cap for k shadow tokens whose input and output are 1 mod 3, uniformly over input residue classes modulo 3^(k+1). Use u=2y, W=−y. Under u=2y the token I_t(u)=(2^t u−2^e(t))/3 is E^(t−1)O for odd t and E^(t−2)OE for even t on y, with E(y)=2y, O(y)=(2y−1)/3. Under W=−y these are precisely the E,O maps of the opposite rail, with both endpoints W≡1 mod3.
+
+Conversely write an arbitrary legal inverse word as E^a0 O E^a1 O ... O E^ak. Its initial even run a0 is even: O on W needs W≡1 mod3, and each E toggles 1 and 2. Each internal run a_i uniquely splits into its parity bit at the end of the previous token and an even number before the next token. Its trailing run may be reduced to its parity bit; deleting an even number of terminal E steps preserves the final residue 1 mod3. Each resulting block is exactly one shadow token, with no cost increase. Thus the equality is pointwise on every input residue, and U_k=k+C_k for all k. For prescribed cost and exit residue, an even number of removed terminal E steps can also be restored by lengthening the final token by that even number, which preserves exact legality and the output mod 3. This does not turn an arbitrary variable-cost block into a fixed exact cost with a prescribed final residue and parity; a final extra token not required to exit in any specified residue is enough for ordinary dial padding.
+
+An independent exact min-plus scan of u≡1 mod3 at depth k+1 gives U_12=29 (one worst input), U_13=31 (three), U_14=33 (one), U_15=34 (1,182). The least worst input at k=15 is u=16111. Recurrence: D_0(1)=0, and D_k(u)=min[t+D_(k−1)(I_t(u) mod3^k)] over positive t with I_t(u) integral and 1 modulo 3. For given u mod 9 there are two legal t classes modulo 6, so considering t≤6+U_(k−1) suffices; integer products in the k≤15 replay are below 3^32 and thus exactly representable as JS integers. This matches C_15=19, including its worst-state multiplicity, and gives repeatable cost 34/15 with a single last padding token.
+
+## Variable length doesn't rescue a contracting compiler on most inputs
+
+Let k≥1. In any ordinary inverse shortcut word of length K with k inverse odds, the output is 2^K(y−d)/3^k, with d≥0 and d≤(3/2)^k−1. Indeed, if the inverse odd positions are i_1<...<i_k, counting steps from 1, then d=Σ_{j=1}^k 3^(j−1)/2^i_j, and i_j≥j bounds the geometric series. For y≥2(3/2)^k, a strictly smaller predecessor then requires K<k log₂3+1. This restriction holds even if the algorithm chooses a different K for every input.
+
+A specified parity tape fixes at most one residue modulo 3^(k+1) after imposing terminal y'≡2 mod3. Among starting inputs y≡2 mod3 there are 3^k such residues. All allowed lengths have at most Σ_{K≤floor(k log₂3+1)} binom(K,k)=binom(floor(k log₂3+1)+1,k+1) tapes. Hence the fraction of eligible starting residue classes (for large y) is O(k^−1/2 exp(−I k)), where
+`I = log(3) − λ log(λ) + (λ−1)log(λ−1) = 0.05497947… > 0`, λ=log₂3.
+Stirling gives the factor and exponential rate; it is a one-sided upper bound, not an exact density. In [X,2X], for fixed 0<ε<1 and k≤ε log₃X, the residue-bound transfers uniformly up to an absolute factor because each modulus 3^(k+1) is O(X^ε). Summing over any adaptively selected k between k0 and ε log₃X costs only O(k0^−1/2 exp(−I k0)). Thus varying duration and odd count in that window still cannot produce smaller inverse predecessors on a positive fraction uniformly as k0→∞. This is about inverse contraction with a retained residue, not forward descent, or inverse trees with no height condition.
+
+## Named comparison and archive lenses
+
+- [Dissociated good-period split](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L21934-L21945): separate a sparse witness pool from an all-classes covering goal.
+- [Cap-kernel scale sidecar](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L41532-L41543): the affine intercept bound is additional information beyond the residue chart.
+- [Double-round-robin gauge](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59202-L59211): identical coarse totals can hide the placement of a parity bit; the token partition above reconstructs that placement rather than discarding it.
+
+Separating just one terminal dial class need not pay the full-coverage cost. A basic lower bound in that separate problem follows by adding the masses of the disjoint extended classes: for the entire cost-K composition pool their total is 3^(−s−1)(4/3)^(K−1), and all lie in the single class 1 mod 3, so s≥(K−1)log₃(4/3). This is not a matching lower bound for the known K+O(log K) explicit one-setting strategy.

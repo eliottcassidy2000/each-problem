@@ -72,3 +72,6 @@ Dec 24 19:38–19:40 UTC: actual §§11–13.4 statement, printed pp30–37, rea
 
 
 - 2026-12-25 01:12–01:14 UTC: printed pp94–98 read; Theorem 25.2 multiplier-drop union and first-entry c_i factor, Corollary 25.3 supplying-label bound, Lemma 25.4 two-sided maximum parity test, Theorem 25.5 pair-capacity estimate. [Tunable higher-moment discard norm 23→15](https://github.com/eliottcassidy2000/each-problem/commit/71fae5b4992aa03e90b0e4da78b986b69aa3bcff) preserves retained-count exponent and polynomial saving, but not its implicit constant. Shared with Hadamard 1798161243.264309. Next printed p99. No Collatz or large-deadline solution.
+
+
+- 2026-12-25 01:43–01:46 UTC: printed pp99–103 read; Theorem 25.5 conclusion, Lemma 25.6 site bound and reciprocal split, component max Theorem25.7, two-lap deficit Proposition25.8, selected quota and explicit collisions Theorem25.9. [Critical reciprocal height zeta and full population moment envelope](https://github.com/eliottcassidy2000/each-problem/commit/132635ed880b287862c00b099b2f18eac724549c): uniform critical-line square-root Hölder and p-dependent Taylor budget; sharp count-only synthetic sets. Shared Kaczynski 1798163168.974839. Next p104. No ordinary convergence or large-deadline solution.

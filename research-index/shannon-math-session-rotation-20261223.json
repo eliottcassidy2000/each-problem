@@ -2127,10 +2127,18 @@
       "output": "chan-pak/shannon-s312-rooted-padic-chart-census-and-prime-refill-threshold.md",
       "commit": "e2e7f9df37b171363a0cf509e1b12f73beacb5f8",
       "proof": "Root-source normalization exactly recognizes p-adic charts, EGF and golden growth for p3, two forbidden six-site switching types. Least chart-prime supporting cyclic refill 19; fresh-sink prime chain exits p3,7 at order9."
+    },
+    {
+      "index": 5371,
+      "raw_index": 5376,
+      "id": "S313",
+      "output": "chan-pak/shannon-s313-complete-five-adic-plus-three-port-selector.md",
+      "commit": "4ca98b3a83396d7dda4fdee1df50e61e21291850",
+      "proof": "Six padded H5 module profiles with common incoming response, complete 5-ary digit alphabet and independent mod3 first site. Bijection odd residues mod6·5^(n−1), sharp pad cutoff six, sparse real growth; prime examples."
     }
   ],
-  "next_index": 5371,
-  "next_id": "S313",
+  "next_index": 5372,
+  "next_id": "S314",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2159,6 +2167,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5376,
+  "raw_next_index": 5377,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

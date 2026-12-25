@@ -208,3 +208,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |97|898|[S168](https://github.com/eliottcassidy2000/math/commit/24224de91482a3926095a2587652ae7f69e23355)|[Ranking-library audit: exact all-pair Kemeny energy spectra, first H-neutral/Kemeny-sensitive flip and all-order extension](https://github.com/eliottcassidy2000/each-problem/commit/f4a335a419b0fb95dea851c912d1f1c500afe2cd)|
+
+
+|98|899|[S169](https://github.com/eliottcassidy2000/math/commit/33658dea508c2ab7a20c3866adc949089b7f05ce)|[Exact weighted within-score flip law, orbit-collision asymptotic, corrected census through n7](https://github.com/eliottcassidy2000/each-problem/commit/64534eea4883c306993236e7a2362086df28258c)|

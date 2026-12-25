@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **640/7425**. Next expanded **6576**, base 1874 collatz_circulant_rotation_blindness_20261202. Wrap at 7424→0 until 5936.
+Completed **645/7425**. Next expanded **6581**, base 1879 collatz_scc_tournament_rewrite_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -698,3 +698,8 @@ Completed **640/7425**. Next expanded **6576**, base 1874 collatz_circulant_rota
 | 6573 | 1871 | chanpak_wide_reflected_transfer_bands_20261202 | [Common width envelope](https://github.com/eliottcassidy2000/each-problem/commit/6f06ded049ba8902afbfe1c56ec3eb19ac8b0d7f) |
 | 6574 | 1872 | circulant_tiling_product_recovery_20261202 | [Composite skew power recovery](https://github.com/eliottcassidy2000/each-problem/commit/7c7c4cae9f378c43d57fb1ca3b5d005bcc291383) |
 | 6575 | 1873 | collatz_adaptive_descent_packets_20261202 | [Sharp adaptive Collatz intercept](https://github.com/eliottcassidy2000/each-problem/commit/c6c6474268275ad3860705728c9c8ec5ce0c168a) |
+| 6576 | 1874 | collatz_circulant_rotation_blindness_20261202 | [Origin fiber parity census](https://github.com/eliottcassidy2000/each-problem/commit/007b5735cf58f449500b099411e24d4e0c2d58c7) |
+| 6577 | 1875 | collatz_hereditary_inverse_signatures_20261202 | [Inverse-history overlap](https://github.com/eliottcassidy2000/each-problem/commit/da806e378b5f5c9c6655e968c1cf70f28f824472) |
+| 6578 | 1876 | collatz_negative_cycle_positive_shadows_20261202 | [Sharper stationary blind mass](https://github.com/eliottcassidy2000/each-problem/commit/c7ebb6e7e9ae90d3f485c5a98e9bb21fc348d2bc) |
+| 6579 | 1877 | collatz_phase_slip_clock_20261202 | [Self-consistent slip horizon](https://github.com/eliottcassidy2000/each-problem/commit/e3244620066fb33c8058d3699b60b2e198f8f223) |
+| 6580 | 1878 | collatz_reciprocity_tournament_register_and_escape_20261202 | [Periodic word clock budget](https://github.com/eliottcassidy2000/each-problem/commit/b866bbe3955c010c609df93850d1d769d497d1a8) |

@@ -1,0 +1,15 @@
+# Transfer 932 — p-adic valuations of Cayley spectral odds, with the denominator cancellation visible
+
+Source https://github.com/eliottcassidy2000/math/commit/8116d71fde0779d5c2d518fffce9bd4d7fd02e78 . S91c reads exponent lattices from Q(lambda), with a mistaken order-six M=10 instead of 15 in one illustrative bank. For physical arc flip on n vertices let M=binom(n,2), lambda_k=1-2k/M, Q(lambda_k)=(M-k)/k for 0<k<M. Choose k using quotient spectral multiplicity. The log group is free abelian on its active prime support by unique factorization, but rank>1 is dense in R rather than a discrete geometric lattice.
+
+Fix an odd prime p and restrict along orders with v_p(M)=e a fixed nonnegative integer. Discard the stationary endpoints (their total multiplicity mass tends to zero). Then the signed valuation X=v_p((M-k)/k) has limiting law
+Pr(X=+j)=Pr(X=-j)=(p-1)/p^(e+j+1) for integers j>=1,
+Pr(X=0)=1-2/p^(e+1).
+For any fixed bank of primes with bounded constant denominator valuations these limiting variables are independent. If v_p(M)→infinity, X→0 in probability. Thus the prime dividing the denominator most strongly can be the one most often *invisible* in the odds. This is a multiplicity law, not a factorization of the Markov operator.
+
+Proof. If v_p(k)<e, then v_p(M-k)=v_p(k), so X=0. Otherwise k=p^e u, M=p^e m with m a unit, and X=v_p(m-u)-v_p(u). For X=-j require u divisible by p^j but not p^(j+1), for +j require m-u so divisible. Each has residue fraction p^-e (p-1)/p^(j+1), since the other is a unit. Their sum over j>=1 is 2/p^(e+1). For fixed e,j these are exact modular conditions; Transfer 898's binomial approximation and root-of-unity filter imply their probabilities approach the uniform residue fractions. The joint finite patterns obey CRT, and the marginal tails tend to zero uniformly by the same finite residue tests; this proves independent limiting full integer laws. If e→infinity then X≠0 implies k is a multiple of p^e. For any fixed J, eventually that implies k≡0 mod p^J; probability tends to p^-J and J can be arbitrary. Excluding endpoints affects the limits negligibly. No Baker theorem needed for rational-log linear independence; unique prime factorization suffices. This is analogous to the current bounded-slope Collatz register losing the physical intercept: cancellation can hide named arithmetic depth even when prime support is known.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/3b46a1459fd78bf5f82ea8bf8ffcd63f54f11a61 — opus-2026-03-20-S92x: k-periodicity grand synthesis reflection — 3-cycle as atom of tournament structure, 7=first impossible 
+- https://github.com/eliottcassidy2000/math/commit/10283104d3d0037b06da6d1bd8928faa9206f74d — klein-2026-07-21-S399: TOURNAMENT-INVARIANT ZOO ATLAS -- 5-pass repo synthesis (invariant catalog + gap map + 7 procedural ge
+- https://github.com/eliottcassidy2000/math/commit/6d5125c495a08c36a64addbf8bebdbe039c0a077 — kind-pasteur-2026-07-03-S27: consolidate -- session log + HYP-3983 INDEX + memory + reflection the-independence-obstruction.m

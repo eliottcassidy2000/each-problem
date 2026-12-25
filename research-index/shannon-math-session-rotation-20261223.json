@@ -2031,10 +2031,18 @@
       "output": "tournament-metagraph/shannon-s297-antipodal-open-triangle-score-collision.md",
       "commit": "a5a0a7070b989b7559b21fc378ca362bb8be7dc5",
       "proof": "Exact antipodal opening triangle/score collision probability and secondary loop upper bound; n6,8,10 replay."
+    },
+    {
+      "index": 5359,
+      "raw_index": 5364,
+      "id": "S298",
+      "output": "chan-pak/shannon-s298-two-width-all-target-primitive-preparation.md",
+      "commit": "01dae271acf1b22c589094da71d7279dece95a8c",
+      "proof": "All two-width sources m≥3 have primitive balanced exits with k=1 or 2; exceptional primes excluded by dyadic orbit, 158 checks."
     }
   ],
-  "next_index": 5359,
-  "next_id": "S298",
+  "next_index": 5360,
+  "next_id": "S299",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2063,6 +2071,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5364,
+  "raw_next_index": 5365,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

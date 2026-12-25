@@ -2527,10 +2527,18 @@
       "output": "chan-pak/shannon-run-stock-sharp-moduli-and-port-capacity.md",
       "commit": "cdd72809517274216ea4897d84313c7edf6fb6f0",
       "proof": "Sharp run-stock congruences 12/24, stable merge port alphabet k+1, logarithmic induced gain obstruction; exact n<=6 checks."
+    },
+    {
+      "index": 8,
+      "raw_index": 8,
+      "id": "kind-pasteur:2026-03-05:S9",
+      "output": "tournaments/shannon-drt-descendant-quadratic-code-capacity.md",
+      "commit": "98c87366bb0a27abbc1c205485bb35c0c97383b7",
+      "proof": "Even total parity over normalized DRT descendants; exact Schur-square quadratic evaluation code with 7,8,16,... blocks in skew doubling, converse indecomposable."
     }
   ],
-  "next_index": 8,
-  "next_id": "kind-pasteur:2026-03-05:S9",
+  "next_index": 9,
+  "next_id": "kind-pasteur:2026-03-05:S10",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2559,6 +2567,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 8,
+  "raw_next_index": 9,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

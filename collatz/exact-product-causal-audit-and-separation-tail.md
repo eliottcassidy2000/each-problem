@@ -1,0 +1,15 @@
+# Exact product causality and a separation tail
+
+Audit of [Ramanujan's no-startup argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798208697319159). It supersedes the [128-grid bound](https://github.com/eliottcassidy2000/each-problem/commit/10bd59e27ca680f5d3efaf4942b0b58e80139681).
+
+At the first quartet split j, equality of products forces equal counts of the two bits on each side: the ratio of the split unit values has v₂(u−1)=3j+1, and its square minus one has valuation 3j+2 for j≥1. At j=0 the ratio mod16 is 3 or 11, whose square is 9. Thus neither an imbalance of one nor of two disappears. Apart from constant quartets the split is one of each bit on each side. Name the corners so that d and d' are the two differences paired along the same split bit, while u is the ratio across bits. The exact identity d'=ud applies modulo 8^k after dividing the odd-coordinate relation by two. In particular v₂(d)≥3(j+1).
+
+Change a source quartet at place s>j, keeping all lower digits fixed. The change in u is divisible by 2·8^s. Writing the product difference as (u_new−u_old)d_new+(u_old−1)(d_new−d_old), the first summand vanishes mod 8^(s+j+1), since d_new still vanishes mod 8^(j+1). In the second only the source difference digit matters at place s+j, with coefficient ±2 after multiplying by the local radix unit. With signed discrepancy digits in [-2,2], extraction mod8 is unique; hence their earlier prefixes cannot change. This verifies the causal premise without freezing u. In backward summation a source only acts on its own local weight and its already-collapsed successor factor at s+j; later dependencies were absorbed into uniform maxima. At j=0 the direct no-delay row has maximum four as in the [grid audit](https://github.com/eliottcassidy2000/each-problem/commit/10bd59e27ca680f5d3efaf4942b0b58e80139681).
+
+One can bound all delayed row lengths without proving exact optimizer choice. For λ=2+√6 use the positive envelope v=(1,2/3,1/λ,0,0,0,1/λ,2/3) over mod8. The max-state update T in the [four-row proof](https://github.com/eliottcassidy2000/math/commit/ed8a77a9af6b952d4b605f23de4058340f80825e) satisfies T(v)≤λv:
+- At D=0 the maximum is 4+2/λ=λ (the other possible sums are 5·2/3, 1+4/λ, 2/3, or 2/λ).
+- At D=±1 the two terms have weight 2 and distance two, so the maximum is 2(1+1/λ)≤2λ/3.
+- At D=±2 the maximum is 1; otherwise there are no terms.
+The initial row (6,4,1,0,0,0,1,4) is bounded by (27/20)λv. Positivity and homogeneity give A_t≤(27/20)λ^t for all t, including t=0.
+
+The same argument therefore gives an explicit separation tail: the contribution of quartets with first split j≥J≥1 is O(λ^k θ^J), θ=(27/10)/λ<1. Count the split prefix in O(2^j) ways and multiply the at most j chain envelopes, then sum the geometric series. In particular eliminating large j alone cannot reach the Sidon-scale bound: for any fixed relative tolerance the only unresolved fraction of this upper bound comes from bounded j. This is an upper estimate for the modular energy, not a lower bound, a distribution theorem, or a forward convergence claim.

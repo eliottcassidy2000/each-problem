@@ -190,3 +190,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |91|892|[opus:2026-03-22:S162](https://github.com/eliottcassidy2000/math/commit/3dfb793f5e9bb6b1966c6c4295f4f4fe76c61232)|[Full signed H delta fingerprint through eight, score-ranking correction](https://github.com/eliottcassidy2000/each-problem/commit/7b64c81edae6f797071dc55ee77f8cf9bbf6ff6a)|
+
+
+|92|893|[opus:2026-03-22:S163](https://github.com/eliottcassidy2000/math/commit/cf5025f4cafbd7fac0a5ca6255f994eca2508bac)|[Score Bayes optimum, exact residual, entropy asymptotic and compressed-source audit](https://github.com/eliottcassidy2000/each-problem/commit/3f7afebd032b6f81b93f5b33a08089ec592329d7)|

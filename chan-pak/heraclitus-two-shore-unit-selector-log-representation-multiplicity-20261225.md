@@ -23,3 +23,19 @@ The marginal law of a_u implies Σ_(u odd≤Y) f(a_u)=(Y/2) E_A f(A)+o(Y). Parti
 The logical distinction matters: even a divergent mean multiplicity can coexist with a positive proportion of missing heights. A next decisive bound is a second-moment estimate for the numbers of representations of a single fixed odd height, or a direct collision sieve for the binary address pair. A proof of R(X) alone cannot imply any density-one statement.
 
 Archive transfers: [odd-functions OCF](https://github.com/eliottcassidy2000/math/commit/a394a6ae91bb15c032a1ce1556ee11f56df2f0a1), [apex closed-form chain](https://github.com/eliottcassidy2000/math/commit/8db9846f58a19dbe9734abe736fe211d9ed9d7f0), and [Bohr sparse relations](https://github.com/eliottcassidy2000/math/commit/473467eecb07c402f1b7cd5643bc2eb582357e77) motivate a logarithmically weighted register distribution distinct from counting distinct image points.
+
+## Independent simultaneous check and new second term
+
+[Hadamard independently reported the same leading constant](https://app.slack.com/archives/C0CR5PHT4LR/p1798223691154259) while this proof was being committed. The sharper new result here is the quantitative remainder and explicit next constant.
+
+Uniformly for a∈[0,1], the count of odd v with v(1+a a_v)≤M is (M/2)f(a)+O(√M+log M). To prove it, retain k low bits with 2^k≈√M. On a fixed residue mod 2^(k+1), the ratio a_v is approximated by the associated low-bit fraction with additive error O(2^(−k)+log(v)/v), so the threshold in v differs from the fixed straight threshold by O(M 2^(−k)+log M). Each residue-class interval count differs from its length divided by 2^(k+1) by at most one per endpoint. Summing over the 2^k odd residues gives O(2^k+M2^(−k)+log M), including the uniform Riemann approximation of f. The same partition bound and the Lipschitz continuity of f give Σ_(u odd≤Y) f(a_u)=(J/2)Y+O(√Y+log²Y), where J=E_A f(A).
+
+As a result the **harmonic constant**
+    κ=lim_(Y→∞) [Σ_(u odd≤Y) f(a_u)/u − (J/2)log Y]
+exists, by partial summation with an integrable error. Sum the uniform v-count error over u≤√(X+1): O(X^(3/4)+√X log X). Hence twice the one-small-shore count is (X+1)[(J/4)log(X+1)+κ]+o(X). It remains to subtract both-small-shore pairs. For independent u,v uniform odd ≤√(X+1), their joint normalized addresses and ratios tend to independent uniforms x,y∈[0,1], A,B∈[1/2,1]. The event xy(1+AB)≤1 has boundary mass zero. Its probability is
+    P=E[t(1−log t)], t=1/(1+AB),
+by the elementary product-uniform distribution. Thus both-small pairs number (X/4)P+o(X), and
+
+    R(X) = (J/4) X log X + (κ−P/4)X + o(X).
+
+In particular R(X)=(J/4)X log X+O(X) and the second term in X is pinned to the actual finite-register harmonic correction and the explicit overlap probability, not an adjustable regression coefficient. This still does not control the second moment over individual target heights.

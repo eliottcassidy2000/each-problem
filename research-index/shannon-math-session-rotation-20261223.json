@@ -2839,10 +2839,18 @@
       "output": "tournaments/shannon-transfer-354-signed-resolvent-reciprocity-defect-20261225.md",
       "commit": "3ed583c1d37eb6f487bc30b4cc8699e16ad4e0a4",
       "proof": "Signed squarefree rank-one marked reciprocity iff and exact localized defect; direct near-twin absolute-height density theorem."
+    },
+    {
+      "index": 47,
+      "raw_index": 48,
+      "id": "kind-pasteur:2026-03-06:S23",
+      "output": "tournaments/shannon-transfer-355-balanced-root-tail-swap-20261225.md",
+      "commit": "4b1d0401023c54f4be5f20a89aa20de780ba2724",
+      "proof": "Balanced multiroot signed cover parity by literal tail swap; additive Collatz coolant conductor/translation energy and two-endpoint gate b73bea4d6ee8f3ef9d1238e9f975f92116bc7646"
     }
   ],
-  "next_index": 47,
-  "next_id": "kind-pasteur:2026-03-06:S23",
+  "next_index": 48,
+  "next_id": "kind-pasteur:2026-03-06:S23b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2871,6 +2879,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 48,
+  "raw_next_index": 49,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

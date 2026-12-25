@@ -10,7 +10,7 @@ On the right the pair (Y mod2^d,Q) has its actual joint law and V is independent
 
 ## 1. Arbitrary polynomial real twist, modulo a fixed exceptional register
 
-Let P=2^p and let the Fourier test for the endpoint residue use the source index phase h F_0/(2^(m+p)). A mixed pair beginning at j has odd rank i=J_j+1 and suffix length s=m-j. Its endpoint index phase increment is mu_j(h) with the source's modulus conventions (choose the swap orientation giving this sign; reversing orientation reverses the whole combined increment). Its real S increment for moving the one right is
+Let P=2^p and let the Fourier test for the endpoint residue use the source index phase h F_0/(2^(m+p)). A mixed pair beginning at j has odd rank i=J_j+1 and suffix length s=m-j. Its endpoint index phase increment is mu_j(h) with the source's modulus conventions (moving the one right gives -mu_j(h), and reversing orientation reverses the entire combined phase). Its real S increment for moving the one right is
 ```
 Delta S = r_i/3^i - delta,  r_i=[2^-s]_(3^i), delta in {0,1}.
 ```
@@ -18,18 +18,18 @@ Take X=[-3^-i]_(2^(s+p)), then
 ```
 Delta S = X/2^s + 1/(3^i 2^s) mod 1.
 ```
-The phase convention of the source index formula gives mu_j(h)=-h X/2^(s+p) mod1 for the same movement.
+The phase convention of the source phase definition gives mu_j(h)=-h X/2^(s+p) mod1; the moving-right endpoint increment is -mu_j(h).
 
 Let eta=4^-5 be the source usefulness threshold for spacing 3, choose a fixed integer L>8/eta, and take d=ceil(log_2 L). For **every** real t in a fixed polynomial range in m, the elementary pigeonhole Dirichlet approximation gives integers 1<=l<=L and a with |lt-a|<=1/L<eta/8. This follows by comparing L+1 fractional parts of jt in L equal subintervals. The integer a is polynomial in m whenever t is. For the mixed-pair swap, multiply the phase of the joint test e(h F_0/2^(m+p)+tS) by l. Then it is congruent to
 ```
-mu_j(h') + (lt-a) Delta S + a/(3^i 2^s) mod1,
-                h' = l h - a P.
+-mu_j(h') + (lt-a) Delta S + a/(3^i 2^s) mod1,
+                h' = l h + a P.
 ```
 The error is <eta/4 for large m, uniformly in the source windows, because |Delta S|<1, a is polynomial and s is at least a positive linear fraction of m. If h' is nonzero and useful, the original twisted pair increment has circle distance >=eta/(2L), hence contributes a fixed contraction psi<1 under the source exchange argument. On {J_m=k} all mixed pairs are safe. The count conditioning costs only O(sqrt m).
 
 Choose the endpoint Fourier cutoff 2^(beta' m) strictly inside the cutoff 2^(beta m) of the source saving proposition for this psi, e.g. beta'=beta/2 and p<=beta' m/4. Then |h'|<=L 2^(beta' m)+poly(m)P lies within the original saving cutoff. For each fixed t the map h->h' is injective, so the source frequency-sum bound controls the full sum of twisted coefficients over every nonresonant h, uniformly in polynomial t. We require no independence between different t's.
 
-The sole resonance equation is l h=a P. Because l<=L, any integral h satisfying it has h divisible by P/2^d (for p>=d). This statement also includes h=0. These are exactly the endpoint modes whose dependence on its residue can survive if only its lowest d bits are observed.
+The sole resonance equation is l h=-a P. Because l<=L, any integral h satisfying it has h divisible by P/2^d (for p>=d). This statement also includes h=0. These are exactly the endpoint modes whose dependence on its residue can survive if only its lowest d bits are observed.
 
 ## 2. Cancel the resonances by projection before summing residues
 
@@ -39,7 +39,7 @@ Let M_r(t)=E[1{Y mod P=r} e(tS)] under the uniform composition law. Define subgr
 ```
 Using the source index formula, for a fixed profile the event Y mod P=r corresponds to an arc of length 1/P, translated by -3^-k r/P on the F_0 circle (the exact sign is immaterial for the following cancellation). Smooth the arc upper and lower as in the original Fourier reduction, with identical smoothing translated to each r. Replace the indicator by its upper smoothing; as in the preceding bounded-carry theorem the error for the complex e(tS) weight is bounded by the expectation of upper minus lower smoothing with no twist. The source untwisted saving controls it, after summing profiles, to O_A(P^-1 m^-A), uniformly in r. The Fourier tail beyond the smaller cutoff is exponentially small relative to the 1/P arc by choosing the source smoothing scale for beta'.
 
-For each retained Fourier mode h the residue dependence is solely its arc translation e(±h 3^-k r/P). If l h=aP, then h is a multiple of P/2^d, and this factor is constant when r varies by 2^d. It therefore cancels **exactly** from M-Pi_d M, including the zero mode. Every other retained mode is controlled by the nonresonant combined-frequency estimate in part 1. Its arc Fourier coefficient is bounded by O(1/P); the profile-summed absolute characteristic estimate is superpolynomial. Thus summing over r (the P factor cancels the relative 1/P arc weight) gives
+For each retained Fourier mode h the residue dependence is solely its arc translation e(±h 3^-k r/P). If l h=-aP, then h is a multiple of P/2^d, and this factor is constant when r varies by 2^d. It therefore cancels **exactly** from M-Pi_d M, including the zero mode. Every other retained mode is controlled by the nonresonant combined-frequency estimate in part 1. Its arc Fourier coefficient is bounded by O(1/P); the profile-summed absolute characteristic estimate is superpolynomial. Thus summing over r (the P factor cancels the relative 1/P arc weight) gives
 ```
 sum_r | M_r(t)-(Pi_d M)_r(t) | = O_A(m^-A)
 ```

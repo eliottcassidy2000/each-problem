@@ -2639,10 +2639,18 @@
       "output": "tournaments/shannon-transfer-329-all-rooted-path-leg-tensor-20261225.md",
       "commit": "4341b45d004d191ef7cdc56ccbe245a4b28f94db",
       "proof": "All-arity marked start/end tensor identity resolves S4b INV-001; 681600 coefficient checks. Companion primitive alias 84915 checks and Chan-Pak no infinite regular sublanguage."
+    },
+    {
+      "index": 22,
+      "raw_index": 22,
+      "id": "opus:2026-03-05:S4c",
+      "output": "tournaments/shannon-transfer-330-rooted-claim-b-defect-invoice-20261225.md",
+      "commit": "37a1e67eba7de5a6decacc41c8203c14539ca3df",
+      "proof": "Rooted Claim B all weights and reciprocal defect bridge invoice, 76800 checks; coupled quinary core finite full mod 5^r through r8 and common-fiber seven-path residual."
     }
   ],
-  "next_index": 22,
-  "next_id": "opus:2026-03-05:S4c",
+  "next_index": 23,
+  "next_id": "opus:2026-03-05:S4d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2671,6 +2679,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 22,
+  "raw_next_index": 23,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

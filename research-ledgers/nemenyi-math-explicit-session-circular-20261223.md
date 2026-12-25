@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **29 = opus:2026-03-05:S9**, completed **431/5432**.
+The audit recovery is complete. Current next index **32 = opus:2026-03-05:S12**, completed **434/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -840,3 +840,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 429 | 26 | opus:2026-03-05:S6 | [All-order colored interval recursion and separator audit](../tournaments/nemenyi-opus-s6-tribonacci-colored-interval-bijection-20261225.md) — 9652bb6cb995c95043b6a60fbc6191afe70e1998 |
 | 430 | 27 | opus:2026-03-05:S7 | [Seven-site antihole classification](../tournaments/nemenyi-opus-s7-seven-antihole-classification-20261225.md) — c38dfbf578af76d43aa6a65265f2a5d18dac3924 |
 | 431 | 28 | opus:2026-03-05:S8 | [Paley7 self-converse extension uniqueness and multiplicity audit](../tournaments/nemenyi-opus-s8-paley-extension-full-cycle-deck-20261225.md) — 3a84bd5a63c28cf294cb061ada2238f27a9ee7ce |
+| 432 | 29 | opus:2026-03-05:S9 | [Sharp triangle conflict host size for triangle-free subcubic graphs](../tournaments/nemenyi-opus-s9-sharp-subcubic-intersection-host-size-20261225.md) — 807144df9adcbe7eb0b04befab24d1ccd8cd5f01 |
+| 433 | 30 | opus:2026-03-05:S10 | [Exact degree-only full cycle-packing extension law for arc-transitive tournaments](../tournaments/nemenyi-opus-s10-paley-extension-full-refined-polynomial-20261225.md) — 32fd0f2836e02aa636153317d1c09ca69fa5a85e |
+| 434 | 31 | opus:2026-03-05:S11 | [Triangle-only real-rootedness fails at nine and every larger order](../tournaments/nemenyi-opus-s11-triangle-only-nonreal-root-ladder-20261225.md) — 39eed05dbe80b07a47a4177862d798d8e602df1b |

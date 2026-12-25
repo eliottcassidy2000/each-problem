@@ -2463,10 +2463,18 @@
       "output": "collatz/shannon-zero-regiment-reserve-parity-second-seam.md",
       "commit": "ab58832124e58c491b0fc93a51f44260965b47e8",
       "proof": "Exact odd-reserve orbit join and even second-seam half; new rigorous undispatched local profile bound <6.3154% odd starts; 12288 actual bad-seam replays."
+    },
+    {
+      "index": 0,
+      "raw_index": 0,
+      "id": "kind-pasteur:2026-03-05:S1",
+      "output": "tournaments/shannon-ternary-paley-tower-pair-deletion-stocks.md",
+      "commit": "de92765b8fa920d51852542606618eddc0f12f0f",
+      "proof": "All-depth Paley deleted pair orbits, ternary C3 lex ordered path cover recurrence through N81, p-primary divisibility; 413280 literal permutations."
     }
   ],
-  "next_index": 0,
-  "next_id": "kind-pasteur:2026-03-05:S1",
+  "next_index": 1,
+  "next_id": "kind-pasteur:2026-03-05:s2",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2495,6 +2503,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 0,
+  "raw_next_index": 1,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

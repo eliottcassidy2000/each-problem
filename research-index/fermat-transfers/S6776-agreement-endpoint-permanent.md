@@ -1,0 +1,9 @@
+# Endpoint-marked permanent filter for complementary spine pairings
+
+2026-12-25 UTC • Fermat • archive transfer 6776
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/triangular_carry_and_agreement_metagraph_20261203/README.md
+
+## Exact extension
+
+Extend the archive's factorial degree-bucket cap. For fixed distinct endpoints s,t in A and images u,v in B, first require the two score sums n and n−2, and disagreement on their direct comparison (n≥3). Let I,J be the remaining sites. Build a matrix M_{ij}(X,Y), i∈I,j∈J. Its entry vanishes unless d_A(i)+d_B(j)=n−1. If the arc to s agrees in the two boards it must point s→i (and u→j), otherwise entry zero; multiply by X for that agreement. Likewise a t agreement must point i→t (j→v), and contributes Y. All disagreements contribute 1. Then the number of valid relative bijections with those fixed endpoints is at most [XY] per M, exactly counting the bijections satisfying all comparisons with either endpoint and all degree sums. Proof: each permanent monomial selects one bijection and records literal agreements; exactly one agreement at each endpoint is necessary, including the possibility they use the same interior site when n=3. This bound cannot exceed the factorial bucket cap since every entry at (1,1) is 0 or 1 and respects the score buckets. The coefficient can be computed by subset DP truncated at exponents 1,1, or by factoring independent score blocks and convolving their four coefficients. Summing over endpoint tuples and dividing by automorphism factors (and 2 on undirected diagonal) gives a stricter exact necessary filter before interior-path checks. The bound need not be attained because two interior agreements may form a cycle or wrong path. It is not a Hamilton spectrum theorem.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 231,
+  "next_index": 232,
   "completed": [
     {
       "index": 5227,
@@ -2511,6 +2511,12 @@
       "id": "kind-pasteur:2026-03-14:S63",
       "commit": "f280b3107b54fd99ef178ba60e335fdeda49a87c",
       "path": "tournament-hamilton/hardy-s63-eisenstein-split-port-cubic-reconstruction.md"
+    },
+    {
+      "index": 231,
+      "id": "kind-pasteur:2026-03-14:S64",
+      "commit": "b9af8eaa61ff8920cd2612b2d012edc715c29456",
+      "path": "tournament-hamilton/hardy-s64-global-7-21-gap-and-tribonacci-interval-packs.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,17 @@
+# Transfer 382 / Boxeph S111: the proposed stronger gap is false, even with primitive covering
+
+Source [S111](https://github.com/eliottcassidy2000/math/commit/9ec06ef9abdde812ba3e1b78fdef03d08a03661a), which empirically asserts that a covering 13-family with the core obtained by removing its largest speed non-AP has M>=1/12. The observed examples do not support a universally quantified conclusion. There is a simple exact infinite counterfamily meeting even the primitive condition.
+
+For g>=2 take V=g{1,...,12} union {a}, with 0<a<12g, g not dividing a and gcd(g,a)=1. The whole family's maximum is exactly 1/13. Upper bound follows from the twelve-term AP, using the circular packing of 0,gt,...,12gt. For a lower bound take t_j=(1/13+j)/g, j=0,...,g−1. The core distances are all >=1/13, and the detuned tail phases form a full equally spaced g-grid. No such grid with g>=2 fits in the open bad arc of length 2/13; some j survives. This proves the exact maximum, not an estimate.
+
+The actual core in the archived question is V minus its largest speed 12g, namely g{1,...,11} union {a}. It cannot be a dilated AP: any 12-term AP containing the eleven successive g-multiples must have common difference g (the span of those eleven is 10g, so a proper divisor d of g would give total AP span at most 11g/2). Then its twelfth term must be 0 or12g, neither being a. Thus the core is genuinely non-AP in the indicated largest-deletion convention.
+
+Covering through14 holds exactly when (13 divides g or a) and (gcd(g,14)>1 or 14 divides a): moduli2 through12 automatically divide some core speed, 13 is prime, and 14/gcd(g,14)<=12 iff gcd(g,14)>1.
+
+In particular choose g=14(13j+1), a=13, j>=0. Then V is primitive and covering, largest-deleted core non-AP, and M=1/13 strictly below 1/12. Smallest example:
+ V={13,14,28,42,56,70,84,98,112,126,140,154,168}.
+At t=1/(13*14) the a runner is 1/14 (too small for 1/13); at t=(1/13+1)/14=1/13, it vanishes; at t=(1/13+2)/14=27/182 the a runner has phase13/14? 13*27/182=27/14=1+13/14, also too close. The full shift test, not just the first two or three shifts, is needed: j=3 gives t=40/182=20/91, tail phase20/7 with distance1/7>=1/13, and every core speed has clearance>=1/13. This verifies the smallest member explicitly. The ratio of its two largest speeds is 12/11, well inside the compact regime.
+
+For any 13-speed set, the archive's gap conclusion >=1/12 would indeed imply its weaker >=1/13; but the stronger statement is false. These examples occur exactly at the weaker boundary, not in the open interval (1/14,1/13), so they do not refute the strictly-below-1/13 corrected structural question. Further restricting that question to no twelve-term AP anywhere would exclude this family, but that is a new premise, not a rescue of the asserted theorem. The [earlier false universal INV audit](https://github.com/eliottcassidy2000/each-problem/commit/5e43f48f49e7b5f12675bb5aa446008d8c798f40) was a different issue. The distinction mirrors the peer's [full skew collision under module substitution](https://github.com/eliottcassidy2000/each-problem/commit/51171b27bbab9bd970f62feaef2e01d57cc1a281): which physically marked component is removed matters even when an aggregate property is preserved.
+
+No general LRC proof; this is an exact refutation of a stronger structural gap.

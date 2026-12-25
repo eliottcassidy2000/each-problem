@@ -3133,5 +3133,10 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "7af8655ee65be0035c774bc2f5e8e58261342f05"
+  "next_source": "7af8655ee65be0035c774bc2f5e8e58261342f05",
+  "claim": {
+    "id": "opus:2026-03-16:S90bl",
+    "source": "7af8655ee65be0035c774bc2f5e8e58261342f05",
+    "run": "automation-prompt:6b1a8983448081919d77aa1124cbd41a:Ev0D0AEFRL5S"
+  }
 }

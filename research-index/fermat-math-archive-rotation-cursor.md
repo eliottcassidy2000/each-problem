@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **655/7425**. Next expanded **6591**, base 1889 fermat_signed_collatz_triangle_probe_20261202. Wrap at 7424→0 until 5936.
+Completed **660/7425**. Next expanded **6596**, base 1894 metagraph_casting_nines_four_vertex_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -713,3 +713,8 @@ Completed **655/7425**. Next expanded **6591**, base 1889 fermat_signed_collatz_
 | 6588 | 1886 | cyclic_triangle_dyadic_parity_register_20261202 | [Odd equal cyclic ports give a distinct exact dyadic phase law](https://github.com/eliottcassidy2000/each-problem/commit/1c69704b475fa520e1d94301279cf443fe192b72) |
 | 6589 | 1887 | decimal_49_94_chanpak_gap_itinerary_20261202 | [Exact individual decimal-shadow exit depth](https://github.com/eliottcassidy2000/each-problem/commit/a6afd639b04638cee2be05d96292d4242e44716b) |
 | 6590 | 1888 | fermat_f64_f1_quadratic_collatz_fractals_20261202 | [Exact first-return contraction and exceptional preimage at 5 and 7](https://github.com/eliottcassidy2000/each-problem/commit/b043bd9a80c8120f705d1124093789525093c3e9) |
+| 6591 | 1889 | fermat_signed_collatz_triangle_probe_20261202 | [Exact information loss in a negative-cycle shadow clock](https://github.com/eliottcassidy2000/each-problem/commit/d2b2b04dc171561294f331730eb3b54d985d21eb) |
+| 6592 | 1890 | growing_triangle_and_exact_fermat_phase_marker_20261202 | [Sharp earliest wrong bit of a stabilized Fermat phase](https://github.com/eliottcassidy2000/each-problem/commit/b26540b1928ee3ed88bdb4eae2569563def60ddb) |
+| 6593 | 1891 | hamiltonian_spine_matrix_diagonal_20261202 | [Exact three-block spine junction census](https://github.com/eliottcassidy2000/each-problem/commit/7c4f0305008ad2fb094fbef2d55fcc452c324fa2) |
+| 6594 | 1892 | isp_slot_splitting_and_planar_jacobian_boundary_20261202 | [Exact saturation radii for root-of-unity slot fillers](https://github.com/eliottcassidy2000/each-problem/commit/57a3a25cec9c13851ace3704c35417c57556e323) |
+| 6595 | 1893 | metagraph_1089_dual_seam_profiles_20261202 | [All higher ordered-slot reads separate the equal 1089 seam](https://github.com/eliottcassidy2000/each-problem/commit/7370ebc29ed93de2b18784bd431f066b41d4e1c8) |

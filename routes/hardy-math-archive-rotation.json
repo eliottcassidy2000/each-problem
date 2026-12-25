@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 202,
+  "next_index": 203,
   "completed": [
     {
       "index": 5227,
@@ -2337,6 +2337,12 @@
       "id": "opus:2026-03-12:S60b",
       "commit": "51b0c329ad786875ef86c234d388ea03be22022e",
       "path": "research/hardy-archive-0388-hidden-stock-two-prime-valuation-fence.md"
+    },
+    {
+      "index": 202,
+      "id": "opus:2026-03-12:S62",
+      "commit": "868cfbded194978af8cda98467289a6bbbc6314c",
+      "path": "research/hardy-archive-0389-paley-walsh-top-eigenvector-counterexample.md"
     }
   ],
   "initial_manifest": {

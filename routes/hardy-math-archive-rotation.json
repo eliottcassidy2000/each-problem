@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 143,
+  "next_index": 144,
   "completed": [
     {
       "index": 5227,
@@ -1983,6 +1983,12 @@
       "id": "opus:2026-03-08:S42",
       "commit": "99c3107a2e70219c287097d7cdf09fdfebd0b740",
       "path": "tournaments/hardy-paley-eleven-archived-sphere-correction-mod11.md"
+    },
+    {
+      "index": 143,
+      "id": "opus:2026-03-08:S43",
+      "commit": "c57fe951686b4a4a0639bb71ea7da0a53b7a790b",
+      "path": "tournaments/hardy-relative-h2-actual-quotient-rank-correction.md"
     }
   ],
   "initial_manifest": {

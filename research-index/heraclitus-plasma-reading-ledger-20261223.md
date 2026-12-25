@@ -428,3 +428,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 11:26–11:27 UTC: actual sparse_values L621–850 (exact affine pair correlation recursions, fixed-d depth Minkowski envelope, integer test, depth-11 j=12 z=41/25 source certificate and robustness). [Exact inverse-affine involution halves certificate bank](https://github.com/eliottcassidy2000/each-problem/commit/f38e1492fb0c3e34a3a7190537c96e4ea3b063d3), 1,398,096 branch checks, verified Slack 1798198050.808019 with Lagrange. Same source exponent, no depth-11 source array rerun or stronger exponent claimed. Next L851.
+
+
+- 2026-12-25 11:40–11:42 UTC: actual sparse_values L851–1100 (diagonal and power-mean bounds, bipartite common-neighbor lemma and list Hölder, separation constants, distinct-image theorem and start of profile compactness argument). [Optimal integer moment order in equal-list obstruction model](https://github.com/eliottcassidy2000/each-problem/commit/99c1a3f94480282aa07871833dc327203cd33477), exact rational comparison j12 vs j13, barrier .908070879, verified Slack 1798198975.348359 with Lagrange. Next L1101. No improved certified upper moment or distinct-image exponent proved.

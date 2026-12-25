@@ -96,3 +96,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |55|856|[S20ck](https://github.com/eliottcassidy2000/math/commit/ada5fd264881dec61e8ca7ff1240f06cd518fa7f)|[Three blue sampling laws and exact H=91 width fifteen](https://github.com/eliottcassidy2000/each-problem/commit/5652a24a094ec72499e4c0b2e1542ba5d1241287)|
 
 |56|857|[S20cl](https://github.com/eliottcassidy2000/math/commit/dee3a2b325cd61c390cffa537c2823e6a6f6c8ad)|[Exact marked broken-leg converse repair probability](https://github.com/eliottcassidy2000/each-problem/commit/eaef458799229aa0dbbe92efec830e73aa65aca5)|
+
+|57|858|[S20cm](https://github.com/eliottcassidy2000/math/commit/62c2a8ebfa234c59a16a89b91fcb4291f0a8d4c6)|[Exact five-tournament dyad covariance and integral observer](https://github.com/eliottcassidy2000/each-problem/commit/357ff9582010e1e529ceeceb73779a36850271f4)|

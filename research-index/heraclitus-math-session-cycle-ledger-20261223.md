@@ -205,3 +205,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |96|897|[S167](https://github.com/eliottcassidy2000/math/commit/aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473)|[Exact non-twin quadrangle second scale for neutral physical arcs and improved large-cycle error](https://github.com/eliottcassidy2000/each-problem/commit/3bac9840c09b03175d3c147f8a09a896affa1d9c)|
+
+
+|97|898|[S168](https://github.com/eliottcassidy2000/math/commit/24224de91482a3926095a2587652ae7f69e23355)|[Ranking-library audit: exact all-pair Kemeny energy spectra, first H-neutral/Kemeny-sensitive flip and all-order extension](https://github.com/eliottcassidy2000/each-problem/commit/f4a335a419b0fb95dea851c912d1f1c500afe2cd)|

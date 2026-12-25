@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **56 = kind-pasteur:2026-03-06:S25f**, completed **458/5432**.
+The audit recovery is complete. Current next index **59 = opus:2026-03-06:S1**, completed **461/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -867,3 +867,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 456 | 53 | kind-pasteur:2026-03-06:s25cc | [Marked split palindrome strictly stronger than alternating cancellation](../tournaments/nemenyi-kps-s25cc-palindrome-vs-alternating-zero-20261225.md) — 47016c5a95b4e5cbbc56e58d25ff2bce9d43911a |
 | 457 | 54 | kind-pasteur:2026-03-06:S25d | [Paley tournament validity and exact repair budget at q=1 mod 4](../tournaments/nemenyi-kps-s25d-paley-skew-repair-distance-20261225.md) — 1e85572c25cc8634b12b610dfdbdb88617ecc6d0 |
 | 458 | 55 | kind-pasteur:2026-03-06:S25e | [Full F21 transfer computed by group-normalized endpoint DP](../tournaments/nemenyi-kps-s25e-frobenius21-full-transfer-compressed-dp-20261225.md) — f20bc0e884ce647e0654e71bccb78128df6129f9 |
+| 459 | 56 | kind-pasteur:2026-03-06:S25f | [Universal squarefree tanh transform of signed endpoint path polynomial](../tournaments/nemenyi-kps-s25f-squarefree-tanh-path-cycle-transform-20261225.md) — beee05e302ef5b50ac3df7fdb930ba777ee247a9 |
+| 460 | 57 | kind-pasteur:2026-03-06:S25g | [All-order fourth Walsh coefficient and exact ninth-site signed constant](../tournaments/nemenyi-kps-s25g-universal-fourth-walsh-and-nine-constant-20261225.md) — 99f489e13b283884ff6eda6ee2a83da7f8fe026b |
+| 461 | 58 | kind-pasteur:2026-03-06:S25h | [Backbone flip exact endpoint triangle transport closes GS parity](../tournaments/nemenyi-kps-s25h-endpoint-flip-triangle-exact-transport-20261225.md) — 8e57eacdf8a81295c2df2d097286350a7d6488c0 |

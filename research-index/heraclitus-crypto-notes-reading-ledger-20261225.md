@@ -14,3 +14,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 13:38–13:42 UTC: enumerated immediate ideas/ children (read-only pin unchanged), actual ideas/README.md L1–110 (scope, evidence distinctions, lower-bound, separate model families and first local-test summaries). [Abstract weighted sign-sum binomial majorization](https://github.com/eliottcassidy2000/each-problem/commit/21f267c18159659d887f6518d4eaa29723bc0346) by Boolean symmetric chains. Next ideas/README.md L111; all other unexamined files remain queued. No protocol or security claim.
+
+
+- 2026-12-25 14:12–14:17 UTC: actual ideas/README.md L111–400, named model scope and summaries of hidden/opened tests, selection, local vs joint sampling, state-model limits and across-design metadata. [Pure simultaneous interval-variance rounding uniqueness](https://github.com/eliottcassidy2000/each-problem/commit/1783ac21947b792206d7fc30ada3f2bfb0c3ba07). Read L401 next; no protocol implementation or security claim; individual linked files still queued.

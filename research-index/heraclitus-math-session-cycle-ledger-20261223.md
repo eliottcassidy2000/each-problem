@@ -196,3 +196,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |93|894|[opus:2026-03-22:S164](https://github.com/eliottcassidy2000/math/commit/a68b3b5a78a80fc1338c0b4b030b82a4a967eecd)|[Exact labeled RSK first-row range, checkerboard minimum, Catalan maximal path census](https://github.com/eliottcassidy2000/each-problem/commit/16f7a3a729c8381c4c3a18cc903739a7801643b7)|
+
+
+|94|895|[opus:2026-03-22:S165](https://github.com/eliottcassidy2000/math/commit/7eca1f381cc3d482f6d8bea7efb72af5273388f3)|[Blue skeleton triangle bipartition, odd-cycle pair quotient and conditional parity rank](https://github.com/eliottcassidy2000/each-problem/commit/ce3d98f4d8d177aec4022189cfaa385dbfc549ea)|

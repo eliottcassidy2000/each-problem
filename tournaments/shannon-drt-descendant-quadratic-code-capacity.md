@@ -57,7 +57,7 @@ For N≥8, colspan(X) in the tower is therefore indecomposable. Its extended cod
 
 ## Finite controls
 
-Exact F2 row elimination, then elimination of all pairwise coordinatewise products of a basis, gave ranks at Paley primes 3,7,11,19,23,31,43,47,59,67,71,79,83,103,127 exactly n−1 / n−1 for rank and product rank at n=3 mod8 (product rank n), and (n−1)/2 / n−1 at n=7 mod8. For clarity the n=3 mod8 tuple is (n−1,n); e.g. Paley11=(10,11). The doubled orders N=8,16,32,64,128,256 gave row Schur ranks 6,13,28,59,122,249 and column Schur ranks 6,14,30,62,126,254. Dual elimination recovered blocks at N=128 of sizes 7,8,16,32,64. The proof explains these exactly, without enumerating H of those large boards.
+Exact F2 row elimination, then elimination of all pairwise coordinatewise products of a basis, gave ranks at Paley primes 3,7,11,19,23,31,43,47,59,67,71,79,83,103,127 exactly (n−1,n) for rank and product rank at n=3 mod8, and ((n−1)/2,n−1) at n=7 mod8; e.g. Paley11=(10,11). The doubled orders N=8,16,32,64,128,256 gave row Schur ranks 6,13,28,59,122,249 and column Schur ranks 6,14,30,62,126,254. Dual elimination recovered blocks at N=128 of sizes 7,8,16,32,64. The proof explains these exactly, without enumerating H of those large boards.
 
 To replay: build a binary row matrix X from A; Gaussian-eliminate to any row basis b_i; eliminate the products b_i & b_j; nullspace vectors of that matrix give a signature for each coordinate. Equal signatures give the blocks. For the tower start skew S=[[0,1],[-1,0]] and use the displayed doubling, normalize and delete the first row/column. All these computations were executed using BigInt bitsets.
 

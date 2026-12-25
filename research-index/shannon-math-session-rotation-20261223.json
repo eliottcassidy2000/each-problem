@@ -2391,10 +2391,18 @@
       "output": "pi-digits/shannon-all-degree-decimal-twisted-shift-seam.md",
       "commit": "d138737944ed3bb678936b507d72239e991796f2",
       "proof": "All-degree exact decimal anchored J_r seam iff multiplier fixes coefficient denominator and shift is period."
+    },
+    {
+      "index": 5404,
+      "raw_index": 5409,
+      "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+      "output": "pi-digits/shannon-complete-degree-seven-polynomial-phase-census.md",
+      "commit": "81deb2b5dd708a747abff7e3d6337334baed96f2",
+      "proof": "Complete degree-seven primary/CRT census 116049 scalar, 3275 coherent, 91 persistent; normalized all-prime finite replay."
     }
   ],
-  "next_index": 5404,
-  "next_id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+  "next_index": 5405,
+  "next_id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2423,6 +2431,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5409,
+  "raw_next_index": 5410,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

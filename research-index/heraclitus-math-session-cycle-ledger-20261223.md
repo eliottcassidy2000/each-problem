@@ -166,3 +166,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |83|884|[opus:2026-03-22:S154](https://github.com/eliottcassidy2000/math/commit/e1f37e05f29fcb7ef3789e1cec79077dbc1d5852)|[Exact OCR(7), named class poles and global variance primes](https://github.com/eliottcassidy2000/each-problem/commit/e559091a1fc12922044879d3529c82cf47e67b0d)|
+
+
+|84|885|[opus:2026-03-22:S155](https://github.com/eliottcassidy2000/math/commit/b1dda3c6395cc2e21897d607f4a66b5be471be05)|[SCC factorization of all score-conditioned moments, exact seven-adic strong/reducible cancellation](https://github.com/eliottcassidy2000/each-problem/commit/d586f0a688ff88a028341143c62947a5fd2f3d61)|

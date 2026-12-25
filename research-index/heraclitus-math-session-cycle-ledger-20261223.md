@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **62/5413**. Next **864**, raw865, kind-pasteur:2026-03-22:S20h, source 7bef4510732a1a2763de5f2c86f2179388e0273f (pinned manifest line 867).
+Completed **63/5413**. Next **865**, raw866, kind-pasteur:2026-03-22:S20i, source a198e467b55a22b3e669ce82839b63f770bc01ff (pinned manifest line 868).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -110,3 +110,5 @@ Completed **62/5413**. Next **864**, raw865, kind-pasteur:2026-03-22:S20h, sourc
 
 
 |62|863|[S20g](https://github.com/eliottcassidy2000/math/commit/6932c1a23eabe34caf1ad6aa46e739d6beaab133)|[Exact O(n^ω) matrix cycle and overlap compiler through support eight](https://github.com/eliottcassidy2000/each-problem/commit/bd7169a2f0cbea8ee92910cdca401aa67b44b5ba)|
+
+|63|864|[S20h](https://github.com/eliottcassidy2000/math/commit/7bef4510732a1a2763de5f2c86f2179388e0273f)|[Exact strong one-return odd-packing polynomial, unbounded root bandwidth and nine-site nonreal roots](https://github.com/eliottcassidy2000/each-problem/commit/ca7b39efd59203274fd596a09afab34f6d3d40fe)|

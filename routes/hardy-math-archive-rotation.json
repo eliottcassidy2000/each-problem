@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 233,
+  "next_index": 234,
   "completed": [
     {
       "index": 5227,
@@ -2523,6 +2523,12 @@
       "id": "kind-pasteur:2026-03-14:S65",
       "commit": "9f632293eb855f37a7a3de28c0013ad93373663e",
       "path": "tournament-hamilton/hardy-s65-euler-hamilton-difference-three-color-clock.md"
+    },
+    {
+      "index": 233,
+      "id": "kind-pasteur:2026-03-14:S66",
+      "commit": "da6d4bba5298ef7833d85b535014d280874e7f9c",
+      "path": "tournament-hamilton/hardy-s66-all-order-small-single-cycle-stock-through-fifteen.md"
     }
   ],
   "initial_manifest": {

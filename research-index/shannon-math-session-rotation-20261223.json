@@ -2055,10 +2055,18 @@
       "output": "chan-pak/shannon-s302-multirun-interface-birth-budget.md",
       "commit": "dc99c09088b5fbae13f0497deb5f887c28e088d8",
       "proof": "Exact G_q odd-cycle birth formula; proportional first k cover registers through s births requires t>k^s; 33864 replay."
+    },
+    {
+      "index": 5362,
+      "raw_index": 5367,
+      "id": "S303",
+      "output": "chan-pak/shannon-s303-ternary-normal-form-unlabelled-fibre.md",
+      "commit": "b93885f2a51902a4d0afef875d171305436747fd",
+      "proof": "Eligible runs fixed pointwise by Aut; exact unlabelled matching fiber and Aut(R)×C3^j; 1814 expansion checks."
     }
   ],
-  "next_index": 5362,
-  "next_id": "S303",
+  "next_index": 5363,
+  "next_id": "S304",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2087,6 +2095,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5367,
+  "raw_next_index": 5368,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

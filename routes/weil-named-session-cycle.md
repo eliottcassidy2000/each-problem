@@ -683,3 +683,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 333/5415 · index 4978 · 2026-11-01 main S133 (pinned 7aa86d85) · 867a11c62fcab521b8b502155e7119d8756ec6fc · exact second reduced-core H floor all feasible orders; 27/25 and 125/81 layers classify SCC types; small exceptions and 145 DP controls. Slack 1798168729.969719. Related applicability successor four-bit tariff 3afeff10181dfb22c9afe0fa53de45b3a81fdad8 Slack 1798168609.038459.
 
 - 334/5415 · index 4979 · 2026-11-01 main S134 (pinned 7aa86d85) · 8aabbd1a87dd39192a00e43fb375dc6cee800adf · exponential induced-H gap fence h≤Δ·3^(Δ−1), logarithmic gap and nested-ray density O(X/log X), 684918 exact deletion checks. Slack 1798168837.080649.
+
+- 335/5415 · index 4980 · 2026-11-01 main S135 (pinned 7aa86d85) · 1505e4986df94e787662260a3f67feb535c56421 · exact two/three-control basin tables cap2/cap5, 139832 successful invariance tests, rational densities leave <0.001 unexplained mass. Slack 1798169026.906839.

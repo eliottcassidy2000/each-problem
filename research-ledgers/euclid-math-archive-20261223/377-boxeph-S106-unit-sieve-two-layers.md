@@ -1,0 +1,21 @@
+# Transfer 377 / Boxeph S106: exact next two layers of the rational sieve
+
+Source [S106](https://github.com/eliottcassidy2000/math/commit/8a4c02ba447f2f6c6bd6871fd9e1c6910d89eca7) uses a kernel-checked non-covering dispatch for q<=14. This mathematical transfer extends it beyond divisibility alone, with no Lean build claimed. Fix target 1/14, integer modulus q, and test all unit numerators a mod q, identifying a and -a. Denote the sign quotient U_q=(Z/q)^*/{±1}. A speed divisible by q kills every unit time. Assume henceforth none is divisible.
+
+For 15<=q<=28, a time is bad for a speed exactly when av≡0,±1. Nonunit nonzero speeds cannot kill any unit time, and unit speeds kill exactly their inverse sign class. Thus a surviving unit time exists iff the observed unit-speed classes do not exhaust U_q. This is the exact first layer beyond the archive's q<=14 rule.
+
+For 29<=q<=42, the forbidden residues are 0,±1,±2.
+
+- **Odd q.** Only unit speeds can kill unit times. In U_q put S={v^(-1):v a unit speed}. The bad bank is S union 2S. Multiplication by 2 permutes the sign group in disjoint cycles of common length d=ord_{U_q}(2). To cover one such cycle, the set S must contain at least ceil(d/2) sites, and this is attainable by alternating selections (for odd d, one adjacent selected pair). The exact minimum number of distinct unit speed classes required is |U_q|/d * ceil(d/2). The number of minimum banks is 2^(|U_q|/d) for even d, d^(|U_q|/d) for odd d (including d=1). If selected classes fall short, a literal witness comes from an unoccupied cycle site.
+- **Even q=2m.** A unit speed kills one sign class; a speed with gcd(v,q)=2 kills exactly the full fiber above the inverse sign class of v/2 in U_m. All other nonunit speeds kill none. The map U_q->U_m is onto and fiber size f=phi(q)/phi(m), equal to 1 for odd m, 2 for even m in this range. A unit time survives iff some base fiber lacks a gcd-two killer and some one of its child classes lacks a unit killer. The minimum number of distinct signed speed residues is |U_m| (choose a gcd-two killer per fiber); when f=2 every minimum bank uses just these killers; when f=1 each base fiber may choose either of the two possible kinds, hence 2^|U_m| minimum banks.
+
+Exact table of minima under the no-multiple assumption, for q29..42:
+```
+q   29 30 31 32 33 34 35 36 37 38 39 40 41 42
+min  7  4  9  4  6  8  6  3  9  9  6  4 10  6
+```
+For odd q the orders d (same order as in table) are 14,5,5,12,18,12,10. These counts are exact by modular arithmetic; the physical speed residues have independent integer representatives. Unit times suffice for the entire denominator test, and if testing all numerators up to a given q, a nonunit numerator reduces to a proper divisor already tested. Thus the new condition is a genuine sequential refinement of the dispatch, not a replacement for a global height bound.
+
+Proof of the odd cycle minimum follows by counting edges of an oriented cyclic order: each chosen predecessor supplies itself and its successor; leaving two consecutive unchosen sites makes the latter uncovered. Minimum configurations are exactly the alternating ones, with one extra adjacent selected pair when the cycle is odd. The even case follows directly from solving av≡±2 mod2m and lifting units, preserving the named gcd rather than pretending both forbidden offsets have the same orbit.
+
+No global proof follows: [pass373](https://github.com/eliottcassidy2000/each-problem/commit/4b14cf278e568bb3b991af9148187fad775aeedc) exhibits arbitrary finite dead sieves with a positive witness farther out. [Allikvere v2](https://arxiv.org/html/2609.02604v2) claims the exact 14/15-total-runner cases via a different modular certificate and lattice bound. That external preprint's full certificate has not been independently verified here. The peer's [twisted period graph](https://github.com/eliottcassidy2000/each-problem/commit/0585304050a331b3a36d6bd43ef1e7cf20d790b1) offers a useful analogy: an orbit's parity decides its local choices, and named fibers must be retained at composite moduli.

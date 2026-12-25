@@ -31,3 +31,21 @@ All 4096 pairs replayed by integer counts, rows G=0,1,2 and columns X=0,...,8:
 147 154 154 147 154 154 147 154 154
 ```
 For the first row the total is 1366, for the others 1365. The anchor excess has a different conditional weight from its unmarked weight. The same proof works with arbitrary odd finite abelian states and any number of independently balanced blocks.
+
+## 9/8 rail: an explicit actual-representative boundary
+
+The geometric numerator C=Σ s_i8^i9^{k−1−i} for k rising-block symbols has an exact mixture mod5 whenever k is divisible by four (8/9=2 mod5). But the least eligible seed h in [0,8^k) solving 9^k h+C≡0 mod8^k is a different observer. The carry y=(9^k h+C)/8^k is essential: mod an odd M coprime6,
+  h≡9^{−k}(8^k y−C) mod M.
+The joint (C,y) mod M determines h mod M; the numerator marginal alone does not.
+
+At k=4, M=5, exact numerator histogram (4,3,3,3,3) becomes least-representative histogram (8,2,2,2,2). At k=8,12,16, the respective h histograms are (62,53,44,44,53), (814,831,810,810,831), (13102,13122,13095,13095,13122). These exhaust 2^k words in each case. The k=4 joint (rows C mod5, columns h mod5) is:
+```
+2 0 1 1 0
+1 0 1 0 1
+2 0 0 0 1
+2 1 0 0 0
+1 1 0 1 0
+```
+There is exact complement symmetry: C(s)+C(1−s)=9^k−8^k and h(s)+h(1−s)=8^k−1 as actual representatives. This induces central symmetry on the joint residue panel, but not a balanced-mixture factorization.
+
+The integer extension keeps the quotient register: if A=8^k, B=9^k, y=(Bh+C)/A, and next symbol s, put t equal to −(y+s) mod8 in 0,...,7. Then h_new=h+A t and y_new=(9(y+B t)+s)/8. Since B≡9≡1 mod8 this is the unique eligible lift. A fixed small modulus of y cannot simply be substituted for full y when dividing by 8; the required precision increases along the recurrence. This demonstrates why the preceding exact finite-group linear mixture needs its declared carry model before it transfers to actual least representatives. No conclusion on their asymptotic uniformity or Collatz descent follows.

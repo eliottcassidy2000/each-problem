@@ -97,7 +97,7 @@ let out=[];
 for(let p=1;p<=3;p++)for(let q=1;q<=3;q++){let R=pack(cyc(board(7,155778),p,q)),S=pack(cyc(board(7,25602),p,q)),DR=dh(R),DS=dh(S);if(DR.size!==DS.size||[...DR].some(([k,w])=>w!==DS.get(k)))throw Error("D");
 if(S.get("4,1")-R.get("4,1")!==4n||S.get("4,2")-R.get("4,2")!==-4n)throw Error("grade");
 out.push([p,q,[...DR.values()].reduce((a,b)=>a+b,0n).toString()])}
-text(out);
+console.log(out);
 
 ```
 

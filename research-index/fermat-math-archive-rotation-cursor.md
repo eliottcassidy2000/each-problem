@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **710/7425**. Next expanded **6646**, base 1944 septuple_two_edit_growth_20261202. Wrap at 7424→0 until 5936.
+Completed **715/7425**. Next expanded **6651**, base 1949 tournament_entropy_six_probe_panels_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -768,3 +768,8 @@ Completed **710/7425**. Next expanded **6646**, base 1944 septuple_two_edit_grow
 | 6643 | 1941 | primegame_decimal_lifts_ogg_mazur_20261202 | [One tag prime suffices and is necessary for the literal alternating displacement](https://github.com/eliottcassidy2000/each-problem/commit/b68b53908b70a21b7c4bc572993ac9e60eb78b44) |
 | 6644 | 1942 | pythagorean_midpoint_spectral_filter_20261202 | [Prime midpoint defect gives at most two primitive decompositions](https://github.com/eliottcassidy2000/each-problem/commit/787ae3e3d82a4d11cbcfee5baa83227cb1ee3912) |
 | 6645 | 1943 | reflection_protected_gain_rectangle_20261202 | [The reflected gain diamond has an exact Smith lattice and nonvanishing mutual information](https://github.com/eliottcassidy2000/each-problem/commit/01a61b479c417d6bf84f2ac3340eaacaca63c69a) |
+| 6646 | 1944 | septuple_two_edit_growth_20261202 | [Two-path cover lower envelope](https://github.com/eliottcassidy2000/each-problem/commit/9b774b68f69943a3d4a50e16d6dae59a099f53a5) |
+| 6647 | 1945 | shadow_entropy_prescribed_switch_20261202 | [Three-block Fermat rigidity](https://github.com/eliottcassidy2000/each-problem/commit/22d743e163c0cdafa7090f6fe6d6cc8237206009) |
+| 6648 | 1946 | square_sum25_chanpak23_renewal_20261202 | [Four-step no-repair ceiling for square-sum paths](https://github.com/eliottcassidy2000/each-problem/commit/236a9458ee543fdc68caa8518585d522d5d4fb6d) |
+| 6649 | 1947 | square_sum_hn_keller_common_ports_20261202 | [Exact third-direction defect under a two-contact shear](https://github.com/eliottcassidy2000/each-problem/commit/9fa5a0da8ae49543b1ccfa4dce56c761787268f2) |
+| 6650 | 1948 | tournament_divisor_cubical_curvature_20261202 | [Exact information cost of the divisor fold](https://github.com/eliottcassidy2000/each-problem/commit/80f99f79d7da1dc05b8fc4eae67f2efea78541bf) |

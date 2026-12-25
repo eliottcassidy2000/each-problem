@@ -1,0 +1,3 @@
+# Constant in the untied two-wedge correction
+
+In the [two-fifths adaptive edit ball](https://github.com/eliottcassidy2000/each-problem/commit/7d517180a6eb3fdfcc0ac3e14fbce99117f9f73c), the exact constant in the two-wedge bracket is −3(m−1)/2, not +(m−1)/2. Removing wedges centered at i changes the stock by r_i²/2−(m−1)/2. Removing wedges with endpoint i changes it by −(Rr)_i−(m−1), because R_ji²=1 and the adjacent edge sum excludes i. Thus the coefficient of L_i after the free-stock subtraction is r_i²/2−(Rr)_i−3(m−1)/2. The correction only changes an O(m|D|) deterministic term already included in the estimate, and in the tied identity D=0 it vanishes exactly. The radius and probability bound are unchanged.

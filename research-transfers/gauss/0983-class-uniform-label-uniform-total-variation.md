@@ -1,0 +1,13 @@
+# Transfer 983: exact bias between class-uniform and label-uniform tournament sampling
+
+Source opus S92z https://github.com/eliottcassidy2000/math/commit/563cabad1036b31817cf76c34ebfbf357576e918. The symmetry tax is related to, but not identical to, sampling bias. Let L be the law of the unlabelled class of a uniformly random labelled board, U uniform over unlabelled classes, G=|Aut(T)|, A=E_L[G]−1 and p=L(G>1). Then U/L=G/(1+A). For n>=16,
+**TV(U,L)=A(1−p)/(1+A)**.
+Also A/2>=p and A=o(1), so TV(U,L)~A. This is an exact measure discriminator rather than a guarantee about predictive ranking accuracy.
+
+Proof. Under L each class has probability n!/(G 2^D), D=binom(n,2); hence E_L[G]=T(n)n!/2^D and the density formula follows. Every nontrivial tournament automorphism has odd order (an even-order permutation subgroup would give an involution reversing an edge), so G>=3 on the nonrigid event. For any odd-cycle permutation moving m>=3 vertices every unordered pair touched by those vertices lies in an orbit of length >=3; an orbit of length one would require both fixed or a transposition. Hence a random board is fixed with probability <=2^[−m(2n−m−1)/3]. At most n^m permutations move m vertices, so A<=sum_(m=3)^n (n2^[-(n−1)/3])^m. For n>=16 the base <=1/2 and decreases to zero, hence A<=1/4. Thus G/(1+A)>1 exactly on the nonrigid event. Its U mass is (A+p)/(1+A), giving TV stated. Also G−1>=2 on this event so p<=A/2. The event of a nontrivial stabilizer is an optimal distinguishing test; the asymptotic does not require central-binomial extrapolation. Even a small TV between these ensembles says nothing by itself about semantic accuracy or individual rankings.
+
+Archive connections: the H-spectrum sample is not a uniform distribution on achieved H; dihedral symmetry clarifies measuring actual stabilizers rather than vertex count; the failed five-slot ledger warns against extrapolating a low-order approximation. Compare Riemann's Burnside fertility refund: the quotient weights and individual extension counts are distinct measures.
+
+- https://github.com/eliottcassidy2000/math/commit/7977e82ad6bb32e580ca647894ef9692d8a20af1 — kind-pasteur-2026-03-21-S17c: H-spectrum complete n=9,10,11 results
+- https://github.com/eliottcassidy2000/math/commit/b6f4d97aae74a3dbb7caafc00ff895cf17edcd9f — kind-pasteur-2026-03-15-S116d2: dihedral groups, polygons, cotangent product theorem
+- https://github.com/eliottcassidy2000/math/commit/7ce10cd88a24ecd50171ae2718398bd3d009deac — klein-2026-07-18-S325: close-out — five-slot ledger premise fails on real families (B5<0 everywhere, first clear at B11, S_k 15-211x equidistributed); additive certificates unaffected

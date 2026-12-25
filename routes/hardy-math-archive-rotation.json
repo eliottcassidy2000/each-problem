@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 135,
+  "next_index": 136,
   "completed": [
     {
       "index": 5227,
@@ -1935,6 +1935,12 @@
       "id": "kind-pasteur:2026-03-08:S40",
       "commit": "a07714ce05bde8d1cee99adf21634be08a62bb64",
       "path": "tournaments/hardy-drt-pfaffian-complement-deletion-duality.md"
+    },
+    {
+      "index": 135,
+      "id": "kind-pasteur:2026-03-08:S41",
+      "commit": "72f5aa4d3a5b3887892667b3887169b67b47374c",
+      "path": "tournaments/hardy-relative-h1-root-shore-integral-census.md"
     }
   ],
   "initial_manifest": {

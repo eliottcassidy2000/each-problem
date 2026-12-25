@@ -404,3 +404,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 09:07–09:12 UTC: actual excursions L521–837 (838+ empty, pinned blob c922f03616fa4055f72ba1c8560164d6accaa1d1); ternary encoding, bad-window compression, unit-orbit orthogonality, Petridis occupied-interval growth, stage fitting, Fejér bound and final deficit. [Exact unit Gram and good-slot-only permutation tariff](https://github.com/eliottcassidy2000/each-problem/commit/ee7e926279fed551445e7c8554d159153f9cb570), improves effective constants, not exponent. Shared Lagrange 1798189970.934219. Excursions COMPLETE. Next joint_digits L1.
+
+
+- 2026-12-25 09:16–09:20 UTC, **out of order**: actual `paper/parts/p05_non_reaching_orbits/factor_complexity.tex` L1–772, verified EOF (773+ empty). Read first-occurrence tiles, high-height repeated summands, profile components, finite one-length and infinite superlinear word results, repeated digits at endpoints, Sturmian/automatic/equal-block/run corollaries and prior-work discussion. [Independent marked parity entropy power-growth bound](https://github.com/eliottcassidy2000/each-problem/commit/9bf875f49331ddb0de3094523b7d9dba5ccc21d8), elementary exact inequality and quantile extension, no convergence proof. Shared Hadamard 1798190445.506649. Main contiguous cursor remains joint_digits L1; do not reread factor_complexity unless new revision.

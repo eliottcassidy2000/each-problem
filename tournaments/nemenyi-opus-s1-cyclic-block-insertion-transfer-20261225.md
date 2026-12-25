@@ -1,0 +1,11 @@
+# Opus March S1 transfer: exact cyclic-block insertion count and transfer
+
+Source [THM-011 from Opus S1](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/01-canon/theorems/THM-011-block-counting-formula.md), which conjectured a lower bound for inserting a contiguous directed triangle. The following proves a stronger bound for any specified directed simple cycle (even or odd), and an exact histogram.
+
+Fix a directed cycle C of length L, a Hamilton order Q=(q1,...,qm) of its complement, and allow insertion of any of the L cyclic rotations of C as an entire block into Q. Define p_j(s)=1[q_j beats c_s], with labels s modulo L and c_s->c_(s+1). Inserting a block starting at c_s ends at c_(s-1). Before q1 there are L-|p_1| choices; after qm there are |p_m| choices; between q_j,q_(j+1) there are sum_s p_j(s)(1-p_(j+1)(s-1)). Let sigma shift a binary vector by (sigma p)(s)=p(s-1). Summing and telescoping yields
+ f_C(Q)=L+sum_{j=1}^{m-1} |sigma p_(j+1) minus p_j|.
+Here the subtraction is set difference, not signed difference. This proves f>=L always, sharpening the archived >=1 conjecture. No cycle orientation other than the fixed rotations is counted. When m=0 there are exactly L rotations and the same conclusion.
+
+The exact equality condition is sigma p_(j+1) subset p_j at every step. Untwist by setting u_j=sigma^(j-1)p_j. Then f-L is the number of 0->1 transitions across L independent coordinate words of length m. Each coordinate has m+1 possible nonincreasing binary words, so among all 2^(Lm) interface charts exactly (m+1)^L attain the minimum. All charts realize tournaments by assigning the cross arcs freely; Q can be preserved as a fixed path by orienting its successive edges forward. The maximum is L(1+floor(m/2)), achieved by alternating coordinate words.
+
+For the complete histogram use M(z)=[[1,z],[1,1]], indexed by the old and new bit. The generating polynomial of f-L is ([1,1] M(z)^(m-1) [1,1]^t)^L for m>=1. This exact product retains the rotation seam; it is not a formula for arbitrary interleaved Hamilton paths. It parallels the [peer's nonstationary borrow rods](https://github.com/eliottcassidy2000/each-problem/commit/2ffcf9b11dd74b8bda2478900a6e599218a29fb4): here cyclic untwisting makes the coordinates independent, whereas arbitrary digit weights do not.

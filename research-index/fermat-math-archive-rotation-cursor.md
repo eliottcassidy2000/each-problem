@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **755/7425**. Next expanded **6691**, base 1989 five_site_fermat_lifts_20261203. Wrap at 7424→0 until 5936.
+Completed **760/7425**. Next expanded **6696**, base 1994 golden_eleven_third_gap_wheel_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -813,3 +813,8 @@ Completed **755/7425**. Next expanded **6691**, base 1989 five_site_fermat_lifts
 | 6688 | 1986 | ferrers_zeckendorf_stripe_lanes_20261203 | [Arithmetic progression constraints on Fibonacci stripe joins](https://github.com/eliottcassidy2000/each-problem/commit/312f69fe05d934c283c0c9f3fa8fa598901ee746) |
 | 6689 | 1987 | fibonacci_dyadic_two_dilation_20261203 | [Quantitative two-dilation nonblindness at finite height](https://github.com/eliottcassidy2000/each-problem/commit/1f8445df6a80e9bd7f976e277e19d2972c13d2a2) |
 | 6690 | 1988 | five_seven_twelve_seventeen_moore_splitting_20261203 | [All unequal positive Petersen coarsenings and a negative-sector exclusion](https://github.com/eliottcassidy2000/each-problem/commit/53fd06f5d36d6a7cf1f630b553c3fe1fa7e2712c) |
+| 6691 | 1989 | five_site_fermat_lifts_20261203 | [One-erasure cut panels and the all-color stock obstruction](https://github.com/eliottcassidy2000/each-problem/commit/dd9a4282102252cab4322c947191c3d08d024856) |
+| 6692 | 1990 | five_vertex_fermat_gram_observability_20261203 | [Exact prime circulant Gram multiplicity inventory](https://github.com/eliottcassidy2000/each-problem/commit/3afb742ade2ee8ffd82b290582064c9b8dd32d8e) |
+| 6693 | 1991 | four_ten_pair_sum_rigidity_20261203 | [Perfect exterior pair sums in all finite abelian groups](https://github.com/eliottcassidy2000/each-problem/commit/d4b19166bebc8198c1867abb9657efe1fe2e124b) |
+| 6694 | 1992 | fourth_power_sampling_and_counterexamples_20261203 | [Primitive Collatz token exchange and a 1/1533 physical exclusion](https://github.com/eliottcassidy2000/each-problem/commit/dc32a29ea72e2d12cdbe22774e7400e4449ff2b1) |
+| 6695 | 1993 | golden_colors_quintic_euler_20261203 | [All-power affine Frobenius moment pencil and minimal state](https://github.com/eliottcassidy2000/each-problem/commit/07275017a84d15e7d30cb7f30bb1d30a2838d931) |

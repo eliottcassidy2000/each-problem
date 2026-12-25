@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **660/7425**. Next expanded **6596**, base 1894 metagraph_casting_nines_four_vertex_20261202. Wrap at 7424→0 until 5936.
+Completed **665/7425**. Next expanded **6601**, base 1899 metagraph_two_perspective_zeta_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -718,3 +718,8 @@ Completed **660/7425**. Next expanded **6596**, base 1894 metagraph_casting_nine
 | 6593 | 1891 | hamiltonian_spine_matrix_diagonal_20261202 | [Exact three-block spine junction census](https://github.com/eliottcassidy2000/each-problem/commit/7c4f0305008ad2fb094fbef2d55fcc452c324fa2) |
 | 6594 | 1892 | isp_slot_splitting_and_planar_jacobian_boundary_20261202 | [Exact saturation radii for root-of-unity slot fillers](https://github.com/eliottcassidy2000/each-problem/commit/57a3a25cec9c13851ace3704c35417c57556e323) |
 | 6595 | 1893 | metagraph_1089_dual_seam_profiles_20261202 | [All higher ordered-slot reads separate the equal 1089 seam](https://github.com/eliottcassidy2000/each-problem/commit/7370ebc29ed93de2b18784bd431f066b41d4e1c8) |
+| 6596 | 1894 | metagraph_casting_nines_four_vertex_20261202 | [Exact time-dependent ternary visibility of a deleted switch](https://github.com/eliottcassidy2000/each-problem/commit/0d1956ebd7f97a42cbec2aea449e0ef8a72bf04b) |
+| 6597 | 1895 | metagraph_converse_sheets_127_163_20261202 | [Next two twisted Burnside terms at the same exponential scale](https://github.com/eliottcassidy2000/each-problem/commit/357eea743eee95b68db6ee0b1f413e4c64230828) |
+| 6598 | 1896 | metagraph_hexagonal_collatz_carry_20261202 | [Exact multiplicity of the first hexagonal modular alias](https://github.com/eliottcassidy2000/each-problem/commit/486a6735051ecee996132b7f7293036172f39ea3) |
+| 6599 | 1897 | metagraph_order22_height23_19_81_20261202 | [Exact cubic growth of reachable heights inside the neutral collar family](https://github.com/eliottcassidy2000/each-problem/commit/16cf23b34dcb66594470288dedcfabe9352cac74) |
+| 6600 | 1898 | metagraph_slot_parity_matching_factor_20261202 | [Exact rank defect left by the parity matching filtration](https://github.com/eliottcassidy2000/each-problem/commit/60cfce736ab750ac13aa19cb6c196b7969f08972) |

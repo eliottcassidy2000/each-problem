@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **836/7425**. Next expanded **6772**, base 2070 seventeen_octahedral_sieved_simplex_and_tournaments_20261203. Wrap at 7424→0 until 5936.
+Completed **841/7425**. Next expanded **6777**, base 2075 twin_goldbach_prescribed_lanes_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -894,3 +894,8 @@ Completed **836/7425**. Next expanded **6772**, base 2070 seventeen_octahedral_s
 | 6769 | 2067 | quintic_four_block_rooted_rigidity_20261203 | [Exact all-component extension of the rooted R=h slice](https://github.com/eliottcassidy2000/each-problem/commit/3f5f405ce32415b55dcbbdc1d939343777a062a2) |
 | 6770 | 2068 | ramanujan_ogg_torsion_flags_20261203 | [Three irreducible collisions under odd supersingular group-type tests](https://github.com/eliottcassidy2000/each-problem/commit/70626120f7b2c1d0e4e663efe235cd35ee177b1b) |
 | 6771 | 2069 | septic_double_prime_seams_20261203 | [Exact two-multiplier decoder criterion for the fifteen torsion labels](https://github.com/eliottcassidy2000/each-problem/commit/3d5b89dbe32e978bf4a13aa16539daafab7fb4de) |
+| 6772 | 2070 | seventeen_octahedral_sieved_simplex_and_tournaments_20261203 | [Rank-one positioned return gluing for exact Hamilton heights](https://github.com/eliottcassidy2000/each-problem/commit/0d94e38546b0b45baeba33a3c597eb492ef504f0) |
+| 6773 | 2071 | signed_collatz_twin_goldbach_20261203 | [All-arity local twin-centre sum convolution](https://github.com/eliottcassidy2000/each-problem/commit/ed6ed0438df766b4d9ad905a63b21dd9b191c000) |
+| 6774 | 2072 | square345_pollock_20261203 | [Exact terminal single-neighbor birth in the full square-sum graph](https://github.com/eliottcassidy2000/each-problem/commit/9fa712ec6136ac3ba1aa6c486901c20997cb50b5) |
+| 6775 | 2073 | tetrahedral_switch_signed_collatz_20261203 | [Exact all-mark compatibility for the two mixed Collatz rise branches](https://github.com/eliottcassidy2000/each-problem/commit/b163a48ca8ddbdd7a61035698a00a9dd96b1a327) |
+| 6776 | 2074 | triangular_carry_and_agreement_metagraph_20261203 | [Endpoint-marked permanent filter for complementary spine pairings](https://github.com/eliottcassidy2000/each-problem/commit/fef9a0538e2f62c5f881f7d7b39d6ee3f82a7b3c) |

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 130,
+  "next_index": 131,
   "completed": [
     {
       "index": 5227,
@@ -1905,6 +1905,12 @@
       "id": "opus:2026-03-07:S46d",
       "commit": "c4b2e93a03702f26f9132381a316281982018f83",
       "path": "tournaments/hardy-bernoulli-ocf-cumulant-generating-jet.md"
+    },
+    {
+      "index": 130,
+      "id": "opus:2026-03-07:S46e",
+      "commit": "ef68f08e581d2db9899b63386b30d03ffcc6d161",
+      "path": "tournaments/hardy-random-tournament-h1-asymptotic-two-singleton-core.md"
     }
   ],
   "initial_manifest": {

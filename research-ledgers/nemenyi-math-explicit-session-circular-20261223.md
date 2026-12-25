@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **80 = opus:2026-03-06:S25**, completed **482/5432**.
+The audit recovery is complete. Current next index **83 = opus:2026-03-06:S28**, completed **485/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -891,3 +891,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 480 | 77 | opus:2026-03-06:S22 | [Exact split-polynomial Walsh energy by free forest size](../tournaments/nemenyi-opus-march6-s22-split-walsh-energy-20261225.md) — 36899db63044361473eb37425eb1be4c4f614f79 |
 | 481 | 78 | opus:2026-03-06:S23 | [Exact shared-root covariance of split Walsh coefficients](../tournaments/nemenyi-opus-march6-s23-shared-root-walsh-covariance-20261225.md) — 3b40d98ea4159151134f871202d601d7d30dd1ff |
 | 482 | 79 | opus:2026-03-06:S24 | [All-order unrolled column recurrence in marked skew paths](../tournaments/nemenyi-opus-march6-s24-unrolled-column-skew-path-recurrence-20261225.md) — 5000d3df6830d137ddbe0954b7c01b3d0597bc65 |
+| 483 | 80 | opus:2026-03-06:S25 | [Disjoint-root covariance and complete Johnson-sector spectrum](../tournaments/nemenyi-opus-march6-s25-johnson-covariance-spectrum-20261225.md) — 2f48074fa7c83a5879c099f7defc6cf2641be810 |
+| 484 | 81 | opus:2026-03-06:S26 | [Exact all-order leading nonconstant skew Hamilton coefficient](../tournaments/nemenyi-opus-march6-s26-leading-skew-trace-triangle-coefficient-20261225.md) — 12eaba9b165ae7c3d75a294ed676646eb1a82deb |
+| 485 | 82 | opus:2026-03-06:S27 | [Forward-edge count on a random word: exact variance and extremizers](../tournaments/nemenyi-opus-march6-s27-forward-count-exact-variance-20261225.md) — 2674260699e0a48f9dcfbfd115ba5f687da19fb6 |

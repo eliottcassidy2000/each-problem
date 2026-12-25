@@ -2247,10 +2247,18 @@
       "output": "chan-pak/shannon-s327-sharp-quadratic-log-clock-dyadic-switch-orbit.md",
       "commit": "edb67c9fe07273f18de47adaf9de058d056212ab",
       "proof": "Exact common Q dyadic orbit using 99-unit wrapped cores, log Q Θ(K²) optimal in palette"
+    },
+    {
+      "index": 5386,
+      "raw_index": 5391,
+      "id": "S328",
+      "output": "chan-pak/shannon-s328-rooted-skip-free-equal-clock-dyadic-rotation.md",
+      "commit": "a5f49d111544358e4664803972389cecff7b428e",
+      "proof": "Four-coordinate common rooted warm-up, 99-unit all seam lengths and exact skip-free dyadic selection log(3)K²+O(K)"
     }
   ],
-  "next_index": 5386,
-  "next_id": "S328",
+  "next_index": 5387,
+  "next_id": "S329",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2279,6 +2287,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5391,
+  "raw_next_index": 5392,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

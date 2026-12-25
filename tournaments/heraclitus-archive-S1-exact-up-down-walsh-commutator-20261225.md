@@ -1,0 +1,21 @@
+# Opus S1: literal tournament up/down commutator and exact spectral tower
+
+Source rotation index 883 (raw 884), opus:2026-03-22:S1, math@e5eab78333d1b6768ed673af1a5c1c47b5a67dc1. Read actual source deep_modular_s135.py and output. Its three comparisons (CRT, modular group, score-conditioned modular forms) need distinct algebraic meanings. In particular vertex addition is not an invertible transformation on finite tournaments; S²=1 alone cannot establish (ST)³=1. Here is a genuine operator relation instead.
+
+Let V_n be real relabeling-invariant functions on labeled n-vertex tournaments, uniform probability inner product. Include V_0=R. Define U_n:V_n→V_{n+1} by summing f on the n+1 vertex-deletion cards. Define D_n:V_n→V_{n-1} by averaging over independently fair arcs from a new vertex to a fixed (n−1)-vertex board. Normalize weighted inner products by 1/n!, so U_{n-1}* = D_n: each deletion card contributes the same expectation by exchangeability. On V_n,
+
+  D_{n+1} U_n = I + U_{n-1} D_n,    n>=0, with U_{-1}D_0=0.
+
+Indeed, deleting the newly inserted vertex contributes f itself; deleting an old vertex contributes the expected function of the board with that old vertex replaced by an independent new vertex. This gives the n terms U_{n-1}D_n. The direct sum of graded spaces thus admits a literal creation-annihilation relation, not the claimed PSL(2,Z) action. Converse commutes with U,D because reversing all old and all new arcs preserves the uniform extension law.
+
+## Exact spectral shells
+
+On the labeled n-board, choose signs (+/-) on arcs relative to a fixed label order. A Walsh monomial chi_F is a product on an edge set F. Its physical support is the set of endpoints, of size v(F). On symmetric f the normalized U_{n-1}D_n/n is averaging the n possible star-refresh operators (replace every incident arc by an independent fair sign). Each star-refresh kills chi_F if its vertex lies in the support and fixes it otherwise. Therefore U_{n-1}D_n has eigenvalue n-v on the v-support shell, and D_{n+1}U_n has eigenvalue n+1-v. Relabeling maps Walsh monomials to signed monomials with the same support size, so the invariant subspace splits into these shells exactly, even when a signed orbit invariant vanishes. There is no assumption about Hamilton paths.
+
+U_n is injective (its adjoint product has eigenvalues >=1). Let a_n=dim V_n, the number of unlabeled tournaments. Then the full-support harmonic subspace K_n=ker D_n has dimension a_n-a_{n-1} (a_{-1}=0). It consists exactly of invariant Walsh functions using all n vertices. The entire tower decomposes as the orthogonal sum of raised primitive shells: if f in K_v, then D U^k f=k U^{k-1}f and ||U^k f||²=k!||f||² in the weighted inner products, by the commutator and induction. On V_n, shell v equals U^{n-v}K_v, because the up/down eigenvalues are distinct and the dimensions telescope. With unweighted probability inner products, the averaging deletion map U_n/(n+1) has squared singular values (n+1-v)/(n+1) on each shell. No score projection or modular form assertion is needed.
+
+## Corrections to the archived score analogy
+
+Exact exhaustive DP on all labeled boards n<=5 (1+2+8+64+1024=1099 boards) gives at n=5 E H=15/2, E H²=1185/16, E(E[H|scores]²)=8235/112. The centered variance ratio is 129/133, as in the archive; the *uncentered* squared-norm ratio is 549/553, not 129/133. A projection has only eigenvalues 0 and 1, so high explained variance is not a nontrivial Hecke eigenvalue. The archived POS score class (1,2,2,2,3) has 280 labeled boards, total H=3480, mean 87/7 and actual H values 11,13,15. Three distinct H mod7 occur despite identical scores; the mean is not even 7-integral. The genus-zero or "invisible residue" language cannot explain this literal register. Cauchy's recent strong-board full mod42 register and Hadamard's higher-radix transfer provide stronger independent obstructions to the historical residue interpretation.
+
+This is a precise all-order replacement for the archived modular-group analogy: the tournament insertion/deletion operators satisfy the oscillator relation, with an exact recursive symmetry graded by named endpoint support, not just Walsh degree. It can be applied to higher Hamilton fluctuation shells and differing arc-refresh clocks. No result on classical modularity or Collatz follows from this operator identity.

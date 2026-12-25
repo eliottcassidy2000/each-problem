@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 186,
+  "next_index": 187,
   "completed": [
     {
       "index": 5227,
@@ -2241,6 +2241,12 @@
       "id": "kind-pasteur:2026-03-10:S54",
       "commit": "c7430a66066c3908c90e2768be1cdcea62a85b20",
       "path": "research/tournament-homology/hardy-paley19-unit-end-blocks-degree-eight-20261225.md"
+    },
+    {
+      "index": 186,
+      "id": "opus:2026-03-10:S59",
+      "commit": "d533663ac340788895a039340b852f4992ea1dae",
+      "path": "research/tournament-homology/hardy-primitive-prefix-cone-kills-h3-20261225.md"
     }
   ],
   "initial_manifest": {

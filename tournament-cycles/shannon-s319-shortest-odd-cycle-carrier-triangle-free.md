@@ -1,0 +1,39 @@
+# S319 — Exact minimum odd-cycle carrier for every triangle-free graph
+
+Source [KPS S12, THM-019](https://github.com/eliottcassidy2000/math/commit/72dc1cf9843b3c4a9cf4d92ac4ab0cbfe61de6a9). Its perfectness and claw-free extrapolations cannot hold; the earlier [S237 triangle-only carrier](https://github.com/eliottcassidy2000/each-problem/commit/6102281f592f80bfd488c211289bed83998285c9) already supplies odd holes and claws. The new result removes the degree-three restriction AND gives a minimum even when arbitrary odd cycle lengths may be substituted. It is an induced subgraph of the full intersection graph Ω, not a claim that the full Ω equals the selected graph.
+
+Let G be any finite nonempty triangle-free simple graph. For vertex i let d_i be its degree, ℓ_i the smallest odd integer ≥max(3,d_i), and B={i:ℓ_i>d_i}. Then the minimum order of a tournament carrying distinct directed odd cycles whose intersection graph is G is
+
+    N_odd(G) = Σ_i ℓ_i − |E(G)| − ν(G[B]),
+
+where ν denotes maximum matching. The same minimum holds if the host is required to be strong.
+
+## Upper bound
+Choose a maximum matching M of G[B]. For each edge create a private shared site assigned to its two ends, and for each matching edge create a second site assigned to its two ends. At i fill to ℓ_i sites with private labels. Each matched pair uses two shared labels, consecutive in each of its two chosen cyclic orders, and both cycles traverse those two labels in the same direction. Other pairs share at most one site and hence cannot prescribe an inconsistent directed arc. Choose the cycle orders by concatenating all contact blocks and private sites. Fill the remaining tournament arcs arbitrarily. The selected cycles realize exactly G; their number of physical sites is the formula.
+
+Every connected component of G yields a strong union of chosen cycles, since a shared site connects two directed cycles in both reachability directions. All physical sites are covered. Complete cross-component arcs so the union is strong: for two components orient at least one arc each way (both have at least three sites); for three or more orient a cyclic chain of component pairs uniformly and fill the rest. No added site or altered chosen cycle is needed.
+
+## Lower bound, including arbitrarily long alternative cycles
+In any realization, every physical site belongs to at most two selected cycles by triangle-freeness. Write L_i for actual odd cycle lengths, m_e≥1 for intersection cardinalities, and x_e=m_e−1. The union has exactly Σ_i L_i−|E|−Σ_e x_e sites. Since each cycle must meet its d_i neighbors at distinct sites, L_i≥ℓ_i. Put s_i=L_i−ℓ_i≥0 and b_i=ℓ_i−d_i. Then Σ_{e incident i} x_e≤b_i+s_i.
+
+First treat each isolated K2 component separately. Two distinct directed odd cycles require at least four sites: a three-site tournament has at most one directed cycle. The displayed formula gives 4, attained by two triangles sharing one directed edge. A singleton component needs 3. Different components have disjoint supports.
+
+On every other component, remove extra-contact copies incident at a vertex whenever its current sum exceeds b_i. At most Σ_i s_i copies are removed, by processing vertices once (earlier operations only decrease sums). In the remaining extra-contact multigraph, no degree≥2 vertex can have more than one incident copy: b_i is zero for odd d_i≥3, and one for positive even d_i. A degree-one vertex has b_i=2, but its unique neighbor has degree≥2 in a non-K2 component and thus at most one copy. Consequently the remaining copies are an ordinary matching on B. Therefore Σ_e x_e≤Σ_i s_i+ν(G[B]). Substitution into the union size cancels all s_i, proving the lower bound for arbitrarily long cycles, even if alternative odd cycles can share many labels. This is stronger than minimizing over a fixed choice of lengths.
+
+## Consequences
+* For all d≤3 this recovers the exact triangle-only carrier formula. For unrestricted degree the host price is determined by parity and a single matching, not by maximum degree alone.
+* For odd-degree regular nonempty G, d≥3, N_odd=e: one site per graph edge, cycle of length d at each graph vertex. For even-degree regular G with d≥2, N_odd=e+v−ν(G).
+* K_(r,s) with r,s≥3: if both are even, N=rs+r+s−min(r,s)=rs+max(r,s); if both are odd, N=rs; if just one is even, N=rs+the size of the opposite shore (the vertices of even degree). In particular K_(4,4) needs 20 and K_(5,5) needs 25 physical sites. Longer cycles do not remove the parity surcharge.
+* Any triangle-free graph, including those of arbitrarily high chromatic number, occurs as a selected induced subgraph of an Ω(T). Thus Ω has no universal perfectness/chromatic bound in terms of its induced clique number. (The full Ω may have large cliques; this statement concerns its induced subgraphs.)
+* Local polynomial completion tax: a selected cycle of length ℓ makes its induced subtournament strong. By the established local triangle floor and spanning-cycle theorem (S237 section 3), it contains at least ℓ−2 directed triangles and one cycle of each odd length 5..ℓ, i.e. w_i=(3ℓ_i−7)/2 odd cycles in all. In the minimum carrier, distinct local domains meet in at most two sites, so these local odd-cycle labels are distinct. For any independent set S of G their domains are disjoint. Consequently every completion satisfies I(Ω(T),x)≥_coeff Σ_{S independent} x^|S|∏_{i∈S}w_i. This is a lower bound on H upon evaluation at 2, sharp for edgeless unions and unions of isolated edges with suitable ordinal completions, not a converse count compiler. The strong-host minimum claim is separate from this ordinal sharpness example.
+
+## Validation
+All 6,228 labelled triangle-free graphs through order six: construct the optimal sets using exhaustive maximum matching, impose each cycle with consecutive doubled contacts, verify every arc consistent, every selected pair intersects iff required, and total sites exactly the formula. The 476 with Δ>3 now have genuine longer-cycle realizations. Independent bounded check through order five: enumerate intersection weights m_e=1..4; choose the smallest allowed odd length at each vertex from the resulting intersection sum, additionally forbid two identical three-element supports on an isolated K2 (raise one length to five there). All 160,453 weight tuples give no improvement over the formula. The proof covers unbounded weights and lengths.
+
+## Three niche archive bridges and peer connection
+- [Blue/black metagraph triangle-free distinction](https://github.com/eliottcassidy2000/math/commit/6694aab138f5443087a26e1d64bf0868157b6c0c): the two models' triangle-freeness constraints are distinct; here it forces site occupancy ≤2, whereas the archived black graph is bipartite by its color-type definition.
+- [Seven-translate dial lemma](https://github.com/eliottcassidy2000/math/commit/f506f055d050c623b8bfaa939c2e8870f8b01470): literal one-of-seven registration motivates replacing redundant overlap maps by a single physical site label.
+- [Operative threshold versus exact extremum](https://github.com/eliottcassidy2000/math/commit/d98c27bff65f8c01eb82e28a45ab08bdc70e70d7): the parity cap is the operative budget and the matching is the remaining extremal term; no Lonely Runner theorem is inferred.
+- [Peer's spanning overlap construction](https://github.com/eliottcassidy2000/each-problem/commit/2c462444826fdea76a6915df26ed910f73a0fa8e): there all charts span the board and signs are attached to shared arcs. Here cycles are not spanning individually, and shared physical sites determine the entire conflict graph. The pair-block orientation works because doubled contacts form a matching. What happens with triangle-rich intersection graphs is an independent next question.
+
+This refutes the March perfectness hypothesis and sharpens the cycle-carrier price, without solving Chan–Pak.

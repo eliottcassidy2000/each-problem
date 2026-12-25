@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **635/7425**. Next expanded **6571**, base 1869 chanpak_residual_one_guard_rigidity_20261202. Wrap at 7424→0 until 5936.
+Completed **640/7425**. Next expanded **6576**, base 1874 collatz_circulant_rotation_blindness_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -693,3 +693,8 @@ Completed **635/7425**. Next expanded **6571**, base 1869 chanpak_residual_one_g
 | 6568 | 1866 | chanpak_prime_atoms_paired_septuples_20261202 | [Local residue prime-prefix richness](https://github.com/eliottcassidy2000/each-problem/commit/598df4a23dfa400892f6a1b13d5d167e7bf7d1d5) |
 | 6569 | 1867 | chanpak_reflected_two_guard_carry_20261202 | [Fixed guard monotone strip](https://github.com/eliottcassidy2000/each-problem/commit/d49c24ba7d4126062b9e494b7d3207ef26bfd7d9) |
 | 6570 | 1868 | chanpak_relative_euler_witness_gluing_20261202 | [Relative Lefschetz half-poset](https://github.com/eliottcassidy2000/each-problem/commit/8280956f4deb63c90ea95a0e051faf32d163bb8d) |
+| 6571 | 1869 | chanpak_residual_one_guard_rigidity_20261202 | [Two-guard noise radius](https://github.com/eliottcassidy2000/each-problem/commit/9c34271dbf12566900a81e31bd3707b84617906f) |
+| 6572 | 1870 | chanpak_ternary_prescribed_carry_inverse_20261202 | [Quadratic carry inverse](https://github.com/eliottcassidy2000/each-problem/commit/110d3bb2d1cecbc6358c133d6e6cbc9863799bc6) |
+| 6573 | 1871 | chanpak_wide_reflected_transfer_bands_20261202 | [Common width envelope](https://github.com/eliottcassidy2000/each-problem/commit/6f06ded049ba8902afbfe1c56ec3eb19ac8b0d7f) |
+| 6574 | 1872 | circulant_tiling_product_recovery_20261202 | [Composite skew power recovery](https://github.com/eliottcassidy2000/each-problem/commit/7c7c4cae9f378c43d57fb1ca3b5d005bcc291383) |
+| 6575 | 1873 | collatz_adaptive_descent_packets_20261202 | [Sharp adaptive Collatz intercept](https://github.com/eliottcassidy2000/each-problem/commit/c6c6474268275ad3860705728c9c8ec5ce0c168a) |

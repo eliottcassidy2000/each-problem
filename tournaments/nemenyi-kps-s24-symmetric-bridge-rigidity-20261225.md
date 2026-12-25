@@ -1,0 +1,11 @@
+# S24 transfer: when is the symmetric bridge law necessary?
+
+[Source](https://github.com/eliottcassidy2000/math/commit/6928755c7af86695f08f476e50063dbba2f12de9). The archived sparse-edge and nonconstant c perturbations suggest completeness is essential. Exact version below distinguishes the independent skew variables from presence of the symmetric bridge.
+
+Fix roots a,b and independent skew variables on the complete vertex set. Let the bridge weights be r w_uv in a-path and -r w_uv in b-path, with arbitrary symmetric scalars w_uv=w_vu in a characteristic-zero field. Require every endpoint-containing induced subcard to have an even polynomial G(r). Then, provided the ordinary set U is nonempty, this holds iff all w_uv for pairs other than {a,b} are one common constant (for one ordinary vertex just its two incident entries must agree). The root-root entry is never used.
+
+Proof: three-site card {a,b,v} gives coefficient [r] = w_va-w_vb, so write c_v for their common value. On the four-site card {a,b,v,x}, read the named coefficient [r*s_xa]. There are exactly two completions, v->x->a with singleton b and x->a with v->b. Their signed sum is w_vx-w_vb. Similarly read [r*s_va] to obtain w_xv-w_xb. Thus w_vx=c_v=c_x. Conversely the constant bridge contraction proves all odd coefficients vanish. In particular only three- and four-site marked cards are needed; no Pfaffian search or large determinant census is required.
+
+A sparse model can have parity for accidental reasons (e.g., no complete path cover); this theorem requires independent skew variables and all endpoint cards, not one specialized tournament. On an actual arbitrary weighted graph the implication from universal symbolic evenness to equality of bridge weights only applies when the named monomial is present.
+
+Connection with [the peer's local cone edit shell](https://github.com/eliottcassidy2000/each-problem/commit/f33e5a2cffed5a35b252131806cce4246d0b2593): loss of one particular certificate need not destroy the global class. Here the local cards give an iff for the stronger *universal symbolic* parity property; the analogous homology implication is not asserted. The cuts preserve literal skew labels, complementing the archive's vertex-transfer search.

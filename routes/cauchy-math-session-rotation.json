@@ -2438,11 +2438,15 @@
     {
       "id": "kind-pasteur:2026-03-15:S116b2",
       "commit": "3d88c88823bc9d7e31028beff308a2301e0a9038"
+    },
+    {
+      "id": "kind-pasteur:2026-03-15:S116c",
+      "commit": "13a92c06b86629921831c611bfab96fd9e9f4807"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-15:S116c",
-  "next_index": 367,
-  "coverage_note": "602 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
+  "next_id": "kind-pasteur:2026-03-15:S116c2",
+  "next_index": 368,
+  "coverage_note": "603 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -2465,10 +2469,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "77a0cbc43012988240f30730d19a493ea0bcc8a9",
-  "claim": {
-    "id": "kind-pasteur:2026-03-15:S116c",
-    "run": "automation-prompt:6b2b313caf68819191d7a59146f3e4af:2026-12-25T03:53:00+00:00",
-    "at": "2026-12-25T04:00:07.716Z"
-  }
+  "next_source": "e42af4005fbb58add8b2bc4e0f9649350f5c87c4"
 }

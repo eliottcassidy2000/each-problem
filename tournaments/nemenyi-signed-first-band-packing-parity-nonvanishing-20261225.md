@@ -1,0 +1,9 @@
+# First dyadic band of signed W(0): exact parity test and strong family
+
+Adopt the [tangent valuation](https://github.com/eliottcassidy2000/each-problem/commit/36a6137f4cce0421729d932a3275102394a0bc5b): for n=2m−1 each odd-cycle pack q,d contributes valuation q−v2(m−d). Suppose 2^a<m<2^(a+1) and set ℓ=2(m−2^a)+1. Then
+2^(a−1) W(0) ≡ c_ℓ + [m=3·2^(a−1)] (mod 2)
+in the 2-local ring. Indeed each nonempty pack with q≥2 has valuation ≥2−a; q=1 can have valuation 1−a only if residual m−d=2^a, exactly a cycle of length ℓ. The empty term achieves 1−a precisely when v2(m)=a−1, i.e. the midpoint. All minimal valuation terms have odd normalized unit. If the displayed parity is one, W(0) is nonzero with exact valuation 1−a. If zero, valuation is higher; no vanishing equivalence asserted.
+
+Apply this to the [strong one-return ladder with middle spectators](https://github.com/eliottcassidy2000/each-problem/commit/ca7b39efd59203274fd596a09afab34f6d3d40fe): k directed triples ordinally joined, t transitive sites in between first and last triple, one return from last to first. n=3k+t. For ℓ≥3, parity of external c_ℓ follows from the length enumerator f(z)^2(1+3f(z))^(k−2)(1+z)^t, f=z+z²+z³. Over F2, f²=z²(1+z²+z⁴) and 1+f=(1+z)^3. Thus
+c_ℓ ≡ binom(n−6,ℓ−2)+binom(n−6,ℓ−4)+binom(n−6,ℓ−6)+k[ℓ=3] (mod2).
+Outside valid binomial indices use zero. Lucas arithmetic evaluates this test without enumerating paths. In particular for k fixed even ≥2, n=2^(a+1)+1≥3k (a≥2), t odd and c3=4k−4+t is odd. Here m=2^a+1, ℓ=3 and m is not the midpoint. Hence all such strong boards have v2(W(0))=1−a. This includes infinitely many non-Mersenne orders. The formula also applies to other lengths; at n≥7 and length n, external count parity is controlled by the maximum-length path through every module. No global nonvanishing claim outside the stated parity condition.

@@ -28,7 +28,7 @@ This distinguishes a genuine multicolor symmetry from a binary complement and ex
 
 ## Exact replay
 
-33,858 assignments at n=3 through 7, all six site permutations tested per assignment; plus the complement exclusions tested on the same bank.
+33,866 assignments at n=3 through 7, all six site permutations tested per assignment; plus the complement exclusions tested on the same bank.
 
 ```js
 function perms(L){return L.length?L.flatMap((x,i)=>perms(L.filter((_,j)=>j!==i)).map(p=>[x,...p])):[[]]}

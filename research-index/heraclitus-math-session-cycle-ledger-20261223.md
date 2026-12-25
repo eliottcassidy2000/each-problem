@@ -154,3 +154,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |79|880|[S20x](https://github.com/eliottcassidy2000/math/commit/0686e7d848c097113f328de9222f9b36aa595650)|[All-order SCC cross-flip strictness and weak local minima reduction, 78,330 checks](https://github.com/eliottcassidy2000/each-problem/commit/b28198f65cccc3725e15e05980a71c73476ddd9b)|
+
+
+|80|881|[S20y](https://github.com/eliottcassidy2000/math/commit/b9c1443d4c7c553829b1bae49fb08264faab1dcd)|[Sharp all-clock quasi-elementarity and correction of uniform Fisher maximum](https://github.com/eliottcassidy2000/each-problem/commit/c07df077fad504bd02a3de2e4e74dd9c8cc2cf8a)|

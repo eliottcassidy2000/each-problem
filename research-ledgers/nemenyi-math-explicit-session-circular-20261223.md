@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **44 = kind-pasteur:2026-03-06:S20**, completed **446/5432**.
+The audit recovery is complete. Current next index **47 = kind-pasteur:2026-03-06:S23**, completed **449/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -855,3 +855,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 444 | 41 | kind-pasteur:2026-03-06:S18g | [Regular seven-site coverage tilt crosses twice despite strict packing dominance](../tournaments/nemenyi-kps-s18g-coverage-tilt-regular-seven-crossing-20261225.md) — 4acf07a572db4724b921acc2afdd8b359c77a573 |
 | 445 | 42 | kind-pasteur:2026-03-06:S18h | [Exact DRT triangle-pair variance and cancellation with five-cycles](../tournaments/nemenyi-kps-s18h-drt-disjoint-triangle-exact-variance-20261225.md) — 8804ee4b3fdb33ddbf96ae5608a47854cfadadf6 |
 | 446 | 43 | kind-pasteur:2026-03-06:S19 | [Named noncommuting Redei-Berge function exactly equivalent to all induced Hamilton counts](../tournaments/nemenyi-kps-s19-noncommuting-redei-deck-module-reversal-20261225.md) — 2f9ae58418804ff8b4f9fa96631f95120a500e48 |
+| 447 | 44 | kind-pasteur:2026-03-06:S20 | [Exact signed odd-pack defect for a deleted tournament arc](../tournaments/nemenyi-kps-s20-single-missing-arc-signed-pack-correction-20261225.md) — 92d4b7e3a668f07ca98adfb549b27d7ca62f9eff |
+| 448 | 45 | kind-pasteur:2026-03-06:S21 | [Order-eleven difference-set audit and skew obstruction](../tournaments/nemenyi-kps-s21-difference-set-versus-skew-order-eleven-audit-20261225.md) — 96192da6a36dbe8c5a992f962748ec0fcb8bfc0d |
+| 449 | 46 | kind-pasteur:2026-03-06:S22 | [Exact Hamilton value menu for at most five odd cycles at any order](../tournaments/nemenyi-kps-s22-low-first-coefficient-absolute-hamilton-menu-20261225.md) — d012444199ed43c9963073acb09209e6d96705d1 |

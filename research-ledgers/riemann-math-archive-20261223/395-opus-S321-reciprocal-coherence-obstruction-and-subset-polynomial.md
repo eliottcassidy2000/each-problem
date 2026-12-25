@@ -15,7 +15,7 @@ Take the exact reciprocal pair L=168:
 S  = 1,2,3,6,7,8,12,21,28,42,56,84,168
 S* = 1,2,3,4,6,8,14,21,24,28,56,84,168  (sorted)
 ```
-Both have additive energy E=437; the additive relation matrices have rational rank 9 on 13 marked coordinates, so both have Freiman dimension 13−9−1=3 using the dimension of the space of additive Freiman homomorphisms modulo constants. Their relation matrices have respectively 15 and 18 rows when using each unordered pair and one representative per sum; the verified pivot coordinates (zero-based, sorted lists) are respectively (0,1,2,3,4,5,6,8,9) and (0,1,2,3,4,5,6,7,9), if the latter is ordered by reciprocal labels instead of sorted order one must permute labels. The rank, not the pivot identities, is the asserted common invariant. (The replay below recomputes the rank directly.)
+Both have additive energy E=437; the additive relation matrices have rational rank 9 on 13 marked coordinates, so both have Freiman dimension 13−9−1=3 using the dimension of the space of additive Freiman homomorphisms modulo constants. Their relation matrices have respectively 15 and 18 rows when using each unordered pair and one representative per sum. The replay below recomputes the rank directly without relying on pivot labels.
 
 The source's raw Y* spectrum with denominator cap 13 is also exactly zero in every pair of both sets: if the reduced pair is p<q, then pq divides 168, hence p≤sqrt(168)<13. Choosing the query denominator p and numerator q makes the residual exactly zero. Thus the combined (energy, Freiman dimension, saw, Y* spectrum, maxtree) misses this example, not merely the single coherence scalar.
 

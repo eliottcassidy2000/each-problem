@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 228,
+  "next_index": 229,
   "completed": [
     {
       "index": 5227,
@@ -2493,6 +2493,12 @@
       "id": "opus:2026-03-13:S71",
       "commit": "cf04f04fba57f275a6dc197f005ed823244df89a",
       "path": "tournament-path-homology/hardy-s71-cyclotomic-specialization-and-ramified-trivial-mode.md"
+    },
+    {
+      "index": 228,
+      "id": "opus:2026-03-13:S71b",
+      "commit": "e6edd8ef8ca897c454d219ada47889f1a8bd75ae",
+      "path": "tournament-structure/hardy-s71b-uniform-triangle-conflict-forbids-modules.md"
     }
   ],
   "initial_manifest": {

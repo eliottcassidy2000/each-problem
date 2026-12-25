@@ -2359,10 +2359,18 @@
       "output": "collatz/shannon-worst-sign-switch-four-residues-newton-filtration.md",
       "commit": "01f9a95dd55ed3043dd59dad83eb87588ae4433c",
       "proof": "Exact four hardest signed switch residues ±1/5,±1/7 at e≥4; maximal indicator degree all 3-power precisions."
+    },
+    {
+      "index": 5400,
+      "raw_index": 5405,
+      "id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
+      "output": "arithmetic/shannon-alternating-repunit-parity-fibers-and-modular-rank.md",
+      "commit": "6781b7c464f36e1a80a17404fea4785605164a50",
+      "proof": "Alternating-repunit exact odd-fiber count at power-of-two m and rank of convolution over every prime field."
     }
   ],
-  "next_index": 5400,
-  "next_id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
+  "next_index": 5401,
+  "next_id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2391,6 +2399,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5405,
+  "raw_next_index": 5406,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

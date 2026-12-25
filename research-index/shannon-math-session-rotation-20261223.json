@@ -2455,10 +2455,18 @@
       "output": "tournaments/shannon-signed-score-repair-cograph-and-complete-hardness.md",
       "commit": "9da05ac226fc2bef3efd79bb55a10c6dd49b2d58",
       "proof": "Exact cograph-zero cotree DP and FPT cover; complete-report NP-hardness even all signed scores zero; 550 cograph and 1099 reduction checks."
+    },
+    {
+      "index": 5412,
+      "raw_index": 5417,
+      "id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
+      "output": "collatz/shannon-zero-regiment-reserve-parity-second-seam.md",
+      "commit": "ab58832124e58c491b0fc93a51f44260965b47e8",
+      "proof": "Exact odd-reserve orbit join and even second-seam half; new rigorous undispatched local profile bound <6.3154% odd starts; 12288 actual bad-seam replays."
     }
   ],
-  "next_index": 5412,
-  "next_id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
+  "next_index": 0,
+  "next_id": "kind-pasteur:2026-03-05:S1",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2487,6 +2495,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5417,
+  "raw_next_index": 0,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

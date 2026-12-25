@@ -2239,10 +2239,18 @@
       "output": "chan-pak/shannon-s326-width-two-absolute-joint-source-inverse.md",
       "commit": "b9d6bda572561887e44f5e33d6acf2dab41bdb4a",
       "proof": "Width-two finite capped Hamilton source inverse and joint (H,Q2) 43-pattern transfer; 118 profiles through Q2=1024"
+    },
+    {
+      "index": 5385,
+      "raw_index": 5390,
+      "id": "S327",
+      "output": "chan-pak/shannon-s327-sharp-quadratic-log-clock-dyadic-switch-orbit.md",
+      "commit": "edb67c9fe07273f18de47adaf9de058d056212ab",
+      "proof": "Exact common Q dyadic orbit using 99-unit wrapped cores, log Q Θ(K²) optimal in palette"
     }
   ],
-  "next_index": 5385,
-  "next_id": "S327",
+  "next_index": 5386,
+  "next_id": "S328",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2271,6 +2279,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5390,
+  "raw_next_index": 5391,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

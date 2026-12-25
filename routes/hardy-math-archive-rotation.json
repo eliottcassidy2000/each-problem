@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 260,
+  "next_index": 261,
   "completed": [
     {
       "index": 5227,
@@ -2685,6 +2685,12 @@
       "id": "kind-pasteur:2026-03-14:S91",
       "commit": "6f507e78ff730a38b5de447966762c46d2ad021e",
       "path": "research/tournaments/hardy-archive-0446-mersenne-one-feedback-family.md"
+    },
+    {
+      "index": 260,
+      "id": "kind-pasteur:2026-03-14:S92",
+      "commit": "8f239a51a2b537d72eec92c84b7b51aeb70b7e7f",
+      "path": "research/number-theory/hardy-archive-0447-golden-dyadic-absolute-gap.md"
     }
   ],
   "initial_manifest": {

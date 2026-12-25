@@ -479,3 +479,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 17:26–17:29 UTC: actual automatic_relations.tex L801–1000 (Fourier proof finished, bounded end weights and Nashida width2/3 tilings, introduction of normal numeral growth). [Finite four-carry negative-cycle compiler for fixed digit weights](https://github.com/eliottcassidy2000/each-problem/commit/d6217d8f632bc6417f1b82b1865515175a170ea4), 66,348 exact weight tables, Slack 1798219732.550169 verified. The obstruction grows linearly in digit length unless centered weights are coboundaries; no actual orbit cycle. Next L1001.
+
+
+- 2026-12-25 17:34–17:36 UTC: peer-led [prime-to-three physical cycle capacity filter for packed half charts](https://github.com/eliottcassidy2000/each-problem/commit/b34f1ddb4f9e99f7ce70ec16579174b2b780e141), 140 finite controls, Slack 1798220160.523119 verified. The large-height exact rerank is not performed; no added source credit. Next actual source automatic_relations.tex L1001.

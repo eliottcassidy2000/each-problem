@@ -1,0 +1,15 @@
+# Transfer 910 — a genuine dyadic cutoff for power-of-two totients of spectral denominators
+
+Source title https://github.com/eliottcassidy2000/math/commit/0e0595e73aa5a92381e7d66eef05a002aaa31bca (S90ed 15=10+5, phi(15)=8 Bott echo; patch contains session-state only). Transfer 899 classified prime-power odd denominators. The following is a precise extension for totient values, including a finite cutoff that does NOT require proving exactly five Fermat primes.
+
+Define D(n)=oddpart(binomial(n,2)), n>=2. Then phi(D(n))=2^r iff D(n) is a squarefree product of Fermat primes. More specifically:
+1. For n=2^k, k>=1, phi(D(n)) is a power of two exactly when k belongs to {1,2,4,8,16,32}. This holds unconditionally, regardless of whether any later Fermat primes exist.
+2. For n=2^k+1, k>=1, phi(D(n)) is a power of two iff k=2^j and F_j=2^{2^j}+1 is prime.
+3. phi(D(n))=8 precisely at n=6 or n=16.
+
+Proof. For odd D, phi(D)=prod p^{e-1}(p-1), so it is a power of two iff each e=1 and each p-1 is a power of two. Primality requires p a Fermat prime by elementary factorization. This includes D=1, empty product. For n=2^k, D=2^k-1. Each Fermat prime F_j has multiplicative order of 2 exactly 2^{j+1}, from 2^{2^j}=-1 modulo F_j. If D is squarefree and all factors Fermat, each divides 2^{2^{v2(k)}}-1; hence D divides that smaller number and k=2^{v2(k)}. For k=2^a, D=prod_{j<a}F_j by repeated difference of squares. Fermat numbers are pairwise coprime; if this is a squarefree product of Fermat primes, each F_j must itself be prime: any Fermat prime factor F_i is coprime to F_j unless i=j. Conversely if all j<a prime, phi(D) is a power of two. Since F_0,...,F_4 are prime (elementary primality check) and 641 divides F_5, exactly a=0,...,5 work. For n=2^k+1, D=2^k+1. For each Fermat prime divisor, 2^k=-1 forces ord(2) dividing2k but not k, hence j=v2(k); only one Fermat prime possible, and squarefreeness implies D=F_j, yielding k=2^j. Conversely immediate. Finally phi(D)=8 means the binary sum of distinct exponents 2^j is 3, or phi(D)=2^3, hence D=F_0 F_1=15. Let odd of n,n-1 be u, even v. u divides15, v=2^b(15/u), b>=1, |u-v|=1. u=1,3 yield no v, u=5 gives v=6, and u=15 gives v=16. This gives n6,16 exactly. The number 8 now tags two physical sizes, not just one celebrated pivot. The cutoff for pure dyadic sizes is caused by first composite Fermat factor, while the shifted dyadic family is exactly equivalent to Fermat primality. It does not bound the latter family.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/51d1321d4f8682cbd3a3ce0583b4717750237e91 — opus-2026-03-24-S295b: CORRECTED blue/black — 18 cross-class edges at n=5! (MISTAKE-033 fix)
+- https://github.com/eliottcassidy2000/math/commit/4b25e5f8189c213149bf223c941e605f451cbd76 — opus-2026-07-04-S65: Franel/discrepancy + Fibonacci-mod-7 bridge. Human post FABRICATED (flagged); real kernel = base-2 vdC discre
+- https://github.com/eliottcassidy2000/math/commit/81f6743e7ae84dc4acb2cd3c55b8b8981488bb35 — oracle-2026-06-01-S517: tournaments as oriented regular polygons; LRC<->twin-Goldbach shared stage

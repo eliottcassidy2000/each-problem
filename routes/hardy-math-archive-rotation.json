@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 219,
+  "next_index": 220,
   "completed": [
     {
       "index": 5227,
@@ -2439,6 +2439,12 @@
       "id": "kind-pasteur:2026-03-13:S61",
       "commit": "7cdc2a2dee85de734c3a2219aaac468fcbae34fe",
       "path": "research/hardy-archive-0405-sigma-spectrum-rank-one-score-measure.md"
+    },
+    {
+      "index": 219,
+      "id": "kind-pasteur:2026-03-13:S62",
+      "commit": "a92d35dd1744b51ae77bc2e50b2201b19092f666",
+      "path": "research/hardy-archive-0406-strong-beta-slope-sign-switch-all-order.md"
     }
   ],
   "initial_manifest": {

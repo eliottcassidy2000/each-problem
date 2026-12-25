@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **72/5413**. Next **874**, raw875, kind-pasteur:2026-03-22:S20r, source bc2cc1a6a69b67925d485b56ee56b22f87215361 (pinned manifest line 877).
+Completed **73/5413**. Next **875**, raw876, kind-pasteur:2026-03-22:S20s, source 88e1068e6dc80c0c5ba214a9697d1b2e4b4741fe (pinned manifest line 878).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -133,3 +133,6 @@ Completed **72/5413**. Next **874**, raw875, kind-pasteur:2026-03-22:S20r, sourc
 
 
 |72|873|[S20q](https://github.com/eliottcassidy2000/math/commit/c6ffc9f53d4bcb2928aa6665f51bbe5545f7429b)|[Exact marked quadratic one-apex port transfer and variance correction, 33,866 checks](https://github.com/eliottcassidy2000/each-problem/commit/5b771f02be143b0d29772c43db5487586086b701)|
+
+
+|73|874|[S20r](https://github.com/eliottcassidy2000/math/commit/bc2cc1a6a69b67925d485b56ee56b22f87215361)|[Signed flip-gradient insertion error and exact census](https://github.com/eliottcassidy2000/each-problem/commit/77ce3405dff9f449171a9c908986a2f6949fe8a1)|

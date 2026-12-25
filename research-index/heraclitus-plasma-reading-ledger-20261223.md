@@ -461,3 +461,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 15:37–15:49 UTC: actual cycles.tex L301–650, pinned 356812b5f350b4c518d42897b2b8d17495ff7754. [Two rare-block gap gcd and Farey universal gcd](https://github.com/eliottcassidy2000/each-problem/commit/6f6c863c5e1dadfba6057a76263d0b8456aa1932), 2380 exact checks, Slack 1798213728.783699 verified. Next L651; no unrestricted convergence or positive cycle.
+
+
+- 2026-12-25 16:07–16:17 UTC: actual cycles.tex L651–950, critical-weight lower bounds, entropy prefix argument, periodic exchanges, start primitive-word moment bound. [Overlapping periods: exact denominator and maximal prime-power survival](https://github.com/eliottcassidy2000/each-problem/commit/89a985d7869e225c03de66861e3fe7553f20585c), 5,488 exact checks, Slack 1798215442.474059 verified with Lagrange. Next L951. Separate peer-led [weighted prefix loss closes three signed-cone rungs](https://github.com/eliottcassidy2000/each-problem/commit/90cd09e55368d7227fceb14507358bb0ac2eadf2), verified Slack 1798215337.507709, not additional source coverage. No unrestricted convergence.

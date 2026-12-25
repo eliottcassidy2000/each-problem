@@ -1,0 +1,10 @@
+# First-hit parity cannot be read from both ends and the total
+
+Motivated by [Shannon's two-ended reservoir](https://github.com/eliottcassidy2000/each-problem/commit/0745dc246feea667b0cbdc1962b61ab524f43aa6), and [Ramanujan's exact moving-band ordinal compiler](https://github.com/eliottcassidy2000/math/commit/859ef80d23aeb10401dd6b7901e43e896b098f7b).
+
+For positive shortcut Collatz, take any L>=1, let a=log_2(3/2) and v=floor(La)+1. Consider the two parity words
+bad = 1^L 0^v 1^2 1^L,
+good = 1^L 1^2 0^v 1^L.
+Each length is h=2L+v+2. They agree on the named first and last L bits and have the same total number of odd and even steps. Each word has a unique seed class mod 2^h, so choose positive seeds sufficiently large in its class. On bad, the slope after the initial rise and v halvings is (3/2)^L / 2^v <1. The previous slopes are >1, because v is the least integer exceeding La. The finite affine offset cannot prevent descent for all sufficiently large seeds; thus first descent occurs exactly at L+v. On good, at the lowest slope after its cooling block the exponent of 2 in the slope logarithm is (L+2)a-v>2a-1>0. All other prefixes also have slope >1, so there is no descent in this horizon (positive offsets only help). For the minus rail, the same slopes determine these comparisons for sufficiently large seeds by affine clipping. Thus both-end reads and fixed total count do not suffice for the physical first-hit decision, even on real parity cylinders and even retaining the final multiplicative slope. This is not a collision for a particular full weighted E reservoir nor a global descent counterexample.
+
+The extra mark needed by this family is the least *prefix* slope, equivalently the minimum of k_i log_2 3-i over all prefixes i. The physical affine offsets must still be retained near a boundary; Ramanujan's spacing theorem gives the regime in which their omission is safe.

@@ -10,7 +10,7 @@ Let T be the shortcut map and R a synchronous base-b relation containing every p
     k=min{j≥1:(3/2)^j>w},
     Q=b^m the least power ≥16·6^k,
     Q/b≤u<Q,  wQ≤v<(w+1)Q.
-In particular both numeral lengths are O(N² log b), with absolute implied constants when expressed in base b. The bound controls the size of a false ordering cycle under edge-closure containment, not a positive integer Collatz cycle. Source edge containment plus transitivity suffices for the halted-pair premise.
+In particular both base-b numeral lengths are O(N²), and their binary lengths are O(N² log b), with absolute implied constants. The bound controls the size of a false ordering cycle under edge-closure containment, not a positive integer Collatz cycle. Source edge containment plus transitivity suffices for the halted-pair premise.
 
 ## 1. A common good padded suffix, with a triangular state bound
 
@@ -30,7 +30,7 @@ Set β=(3/2)^k, so w<β≤3w/2. Let
     I=(w/β, min(1,(w+1)/β)).
 Its lower endpoint is ≥2/3>1/b. Since β−w≥2^(−k), I has length at least 3^(−k). Take the closed middle third after multiplying by Q. Its length is ≥Q/(3·3^k)>2^(k+2). The integers in the residue class u=2^k−1 mod 2^(k+1), after excluding multiples of three, have consecutive gaps at most 2^(k+2). Choose one in that middle third. It is >1, has base-b length m, and 3∤u.
 
-Its first k shortcut departures are odd and strictly increasing, because u+1=2^k h for odd h; its even endpoint is v=3^k h−1=β(u+1)−1. The margin to the upper endpoint of I is at least Q/(3·3^k)>1, so the additive term β−1 cannot spoil floor(v/Q)=w. By halted-pair containment R(u,v) holds, and by the common good padded suffix R(v,u) holds. This creates an infinite comparison chain alternating distinct sites; it does not create an actual orbit cycle. Since k≤1+(D+1)log(b)/log(3/2) and m≤1+log_b(16·6^k), the length bound follows.
+Its first k shortcut departures are odd and strictly increasing, because u+1=2^k h for odd h; its even endpoint is v=3^k h−1=β(u+1)−1. The margin to the upper endpoint of I is at least Q/(3·3^k)>1, so the additive term β−1 cannot spoil floor(v/Q)=w. By halted-pair containment R(u,v) holds, and by the common good padded suffix R(v,u) holds. This creates an infinite comparison chain alternating distinct sites; it does not create an actual orbit cycle. Since k≤1+(D+1)log(b)/log(3/2) and m≤1+log_b(16·6^k), the base-b length bound follows by cancellation of log b between the two inequalities; v has at most m+D+1 digits.
 
 ## 3. Exact checks
 

@@ -1,0 +1,6 @@
+# Plasma reading receipt: formal statements appendix (2026-12-25 21:50 UTC)
+Read paper/parts/appendices/formal_statements.tex L1–300, source blob 501a1dddaf46caee4f122f70d41b704d9f904862; read lean/Collatz/Paper/Segments.lean (source blob 2e582f1b5c8ed25c01b951e5c0d50eb0ca22ec36).
+- Scope table distinguishes individual first visits from unrestricted visit sums, fixed-before-null-set geometric progression lengths, G(2) distinct inputs and arbitrary final output, and exact computational checks from propositions.
+- Formal tables explicitly state that type checking propositions neither proves them nor verifies statement agreement. Segments.lean names NonRepeating, Escaping, StartingHeight, OneLength, ComplexityDichotomy, LowComplexity, SparseValues, RisingBlock and NaturalBoundary; no Lean proof is asserted here.
+- Independent extension: [frequency-constrained physical-window entropy](https://github.com/eliottcassidy2000/each-problem/commit/69fcaed86560bf96dcd9c188aa6fbb0ff0e222df). It sharpens the peer's collar entropy fence using actual window frequency; not a proof of the G(2) theorem or of Collatz.
+- Continue formal_statements.tex at L301, preserving source vs extension vs unresolved claims. The supplied synchronized-pairs paper has separately been read and circulated; arbitrary-deadline upper estimate remains open.

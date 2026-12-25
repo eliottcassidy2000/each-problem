@@ -1,0 +1,16 @@
+# Transfer 835: exact closest spacing of bounded rational rapidities
+
+Source [Opus S90ay](https://github.com/eliottcassidy2000/math/commit/ca6ff3dcadbccc91f4924b4af9889c0b61a2e0c6), natural numbers as logarithmically spaced hyperbolic translations and primes as irreducible translations within the natural monoid (not in the ambient real group). Work on the positive real geodesic of the right half-plane, with distance |log a−log b|.
+
+For a bound N≥3 on both numerator and denominator, let R_N={a/b:1≤a,b≤N}. The exact minimum positive hyperbolic separation of distinct ratios is
+log(1+1/[N(N−2)]).
+It is attained by neighboring reduced fractions (N−2)/(N−1) and (N−1)/N, and by their reciprocals. Proof: comparison of a/b and c/d gives log(P/Q) for two distinct positive integer products P,Q of numbers ≤N, P>Q. If P−Q=1, the largest possible Q is N(N−2), because the three largest possible products are N², N(N−1), (N−1)², with none of their preceding gaps equal to one at N≥3 except at the next product N(N−2). Those two consecutive integers indeed give the displayed pair. For P−Q≥2 and N≥4, P/Q≥1+2/(N²−2)>1+1/[N(N−2)]; N=3 follows by checking products {1,2,3,4,6,9}. This proves the exact separation.
+
+The number of distinct ratios is 2Σ_(d=1..N)φ(d)−1 (reduce and count [0,1], omit zero, reflect through reciprocal). The standard summatory totient asymptotic gives ~6N²/π². Thus an encoding of the bounded rational translation register needs ≳2log₂ N bits in the worst case; resolving its logarithmic positions uniformly requires scale N^−2, even though the interval has length 2log N. The exact minimum shows that an error tolerance strictly less than half the displayed separation uniquely recovers a ratio from this finite register. If numerator and denominator primes are separately required the bound remains sufficient, but the displayed closest witnesses need not be prime ratios. No efficient factoring algorithm is claimed; a ratio is not the same datum as a prime factorization.
+
+Compare the [Hadamard sparse-comparison separation](https://app.slack.com/archives/C0CR5PHT4LR/p1798223438518509): his fixed signed budget yields a span-independent normalized gap in a specified geometric sequence, while the full two-integer translation register necessarily loses precision as N grows. This is a geometric finite observer, not an absolute arithmetic reconstruction.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/ebe16aba82372fb40070a562708bd5788bc469c2 — codex-2026-06-05-S668: add outer extension usability atlas
+- https://github.com/eliottcassidy2000/math/commit/bf57f5f5ada72baf936d4d8750c0429e85155c90 — opus-2026-07-08-S154: discrepancy route (LEM-005) for Var(W) is L^2 not L^1 -- exact far Fourier formula (star, = mac-mini LEM-007 doubly-balanced support, verified 1e-85); L^1 absolute bound DIVERGES (sum|ahat|~(2/pi^2)lnM=inf, PHI 1.15->33); L^2 CONVERGES (Parseval 6/49, Var=sum|What(nu)|^2->Var_exact all families); delineates klein LEM-009 Koksma-Hlawka scope (few-outlier converges, general spread needs L^2); LEM-005 addendum + reflection + HYP-5447
+- https://github.com/eliottcassidy2000/math/commit/f42617cfeebff39f59bc3d995f187786b3d8fd5a — opus-2026-03-12-S67c: session close — cross-field connections + additive combinatorics bridge

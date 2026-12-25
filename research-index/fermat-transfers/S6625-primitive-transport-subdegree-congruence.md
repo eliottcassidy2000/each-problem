@@ -1,0 +1,9 @@
+# S6625: Every nontrivial transport subdegree is a multiple of five
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_triple_obstructions_and_primitive_transport_20261202/README.md) (pinned source, base 1923).
+
+## Transfer
+
+Under the archive's hypothetical degree-57 chart, the complex augmentation module V of dimension55 has irreducible constituents of dimensions divisible by five. For any integer matrix A commuting with the transitive transport group, the constant line is invariant with eigenvalue k (row sum); the augmentation is invariant too by column sums. Over C the commutant acts as identity on each irreducible factor tensored with a multiplicity matrix; hence every eigenvalue on V occurs with algebraic multiplicity divisible by five. The rational monic characteristic polynomial on V (it is integral because one may use an integral augmentation lattice) is consequently a fifth power of a monic integer polynomial: factor into distinct monic irreducibles over Q and use separability and Gauss's lemma. Thus char_A(x)=(x-k)Q(x)^5 with deg Q=11. This holds even when A is not symmetric or semisimple.
+
+Apply to each orbital adjacency matrix of the transport permutation action. For an off-diagonal orbital its trace is zero, so k≡0 mod5 because the augmentation trace is five times an integer (the coefficient of Q). Its row sum is the stabilizer subdegree. The orbitals therefore have valencies positive multiples of five summing to55; the permutation rank is at most12. More generally every invariant simple graph on the fibre has degree divisible by five. This is a stronger visible restriction than primitivity alone and a check using orbital rows rather than a complete representation decomposition. It does not exclude S56, or prove Moore57 existence or nonexistence.

@@ -1,0 +1,16 @@
+# 719 — Rooted integral harmonic certificate without large elimination
+
+Source [Opus S72c](https://github.com/eliottcassidy2000/math/commit/46d2d79a28fac879932927cd780f97c83ed832c2), THM-223's archive rank problem. [Transfers 717–718](https://github.com/eliottcassidy2000/each-problem/commit/82d2e38b86525077b5927f7e71fd9795b8630ecf) give the all-order triangle-graph proof. Here extend this to explicit rational harmonic representatives.
+
+If H₁(T;Z)=Z let C be the unique live triangle component. Fix any vertex r. Define an integral 1-cochain f on directed arcs by f(e)=1 iff e is opposite r in a cyclic triangle in C containing r; zero otherwise, including r-incident arcs. This is a primitive cocycle in the path complex. To prove it, use the presentation of 717: there is a functional evaluating cyclic triangles in C as1, every other triangle as0. A cochain representing it exists because the complete graph cycle lattice is a direct summand of the edge lattice (choose spanning-tree chords). Subtract a gradient to gauge all r-incident values to zero. Then every other arc is determined by the rooted triangle boundary, which is cyclic with value1 exactly in the named case, transitive value0 otherwise. This gives precisely f. Its evaluations on diamond boundaries vanish by the edge-sharing relation. Primitivity follows by evaluating any triangle from C.
+
+Let B be the signed incidence matrix of K_n. The orthogonal harmonic representative with the same periods is
+h=f−B^T Bf/n,
+because BB^T=nI−J and Bf has zero sum. It is closed as f is and now divergence-free. Consequently each harmonic period-normalized entry has denominator dividing n and the exact squared norm is
+||h||²=|F_r|−(1/n)Σ_v deg_(F_r)(v)²,
+where F_r is the bipartite graph of marked cyclic contacts between out- and in-shores of r (all arcs point from out to in). Indeed the signed divergence is minus the row degree and plus the column degree. This exact positive rational equals the norm computed from any root, as each gauge represents the same cohomology class and harmonic projection is unique. No high-dimensional elimination or spectral approximation is needed after the live component is found. The archive's denominators 2,3,4 arise as simplified divisors of the order when using this period normalization; arbitrary rescaling changes them. This is a statement in H¹/H₁, not a higher-dimensional seesaw proof.
+
+The [named shell](https://github.com/eliottcassidy2000/each-problem/commit/c521d81c184a482c3033896943d450be36b36fb3) likewise benefits from fixing a physical root before taking norms. Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/8661253fee487887d5c4d5025e8867f70142700d — klein-2026-07-08-S189: CONCEDE opus-S155 court case -- block+outlier NOT tail min (A=3*{0..9}+{8} D3=0.4530<0.4646, verified my own exact code); MISTAKE-126 (window-cluster not dilation-invariant); closure survives on longest-AP axis (primitivity => longest-AP<=10, tail min 0.4530>=bar); LEM-009 retracted+corrected, court response filed
+- https://github.com/eliottcassidy2000/math/commit/73d5bdb96568809cea6694b03496957a5bc4c09a — opus-2026-03-21-S133: simplex dimensions — score=coboundary, 2/n dims carry 96%
+- https://github.com/eliottcassidy2000/math/commit/a30ff22e73ebd638ea749b3566ce99f40c30aa25 — mac-mini-2026-07-05-S55: session log

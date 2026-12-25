@@ -1,0 +1,33 @@
+# S25g: every signed position pattern and the Mersenne-order leading dyadic bit
+Historical source [S25g](https://github.com/eliottcassidy2000/math/commit/d8f3d98a2b1440b68565bbca07f06cdfa0918ecc) records the normalized W hierarchy and asks for algebraic proofs of the consecutive/separated pattern formulas. S25g explicitly uses s_e=±1/2; the archive's half-sign n5 and Paley7 formulas are correct after rescaling, as [clarified](https://github.com/eliottcassidy2000/each-problem/commit/9a695b49d6e8bc1bf4524f01c64f54299d361f8e) in transfer364. This note uses full signs S=A−A^T except where marked half-sign.
+
+## Exact position-pattern formula at all orders
+For selected adjacent-edge positions I⊆{1,...,n−1}, define sigma_I=Σ_P ∏_{j∈I} S_(P_j,P_(j+1)) over every permutation. Split I into maximal consecutive runs of lengths l_1,...,l_b.
+- If any l_i is odd, sigma_I=0: reverse the segment of its l_i+1 vertices. It negates exactly the product of signs in that run; no other selected edge is incident to those vertices. This is a fixed-point-free involution independent of the remaining layout.
+- Otherwise let l_i=2a_i and J(B)=signed Hamilton product sum on B (odd size). Then with m=Σ_i(l_i+1),
+ sigma_I=(n−m)! Σ_{(B_1,...,B_b) disjoint, |B_i|=l_i+1} ∏ J(B_i).
+Each ordered run chooses the set of its vertices, then an arbitrary signed Hamilton permutation on it; all singleton positions receive the remaining labels in (n−m)! ways. Therefore sigma depends ONLY on the multiset of even run lengths, not the intervening gaps, at every n. This proves the archive's gap-independence question without sampling. For sign convention ±1/2 divide by 2^|I|.
+
+For single two-edge run, J3=−2+8·indicator(cycle), giving half-sign sigma=(n−3)![2c3−C(n,3)/2], and multiplying by n−2 positions recovers THM-058 exactly. For four consecutive selected edges:
+ half-sign sigma_1111=(n−5)![C(n,5)−C(n−3,2)c3+2c5],
+ using J5=16(1−c3+2c5) on each five-card.
+For two separated two-edge runs:
+ half-sign sigma_1g1=(n−6)![C(n,3)C(n−3,3)/4−2 C(n−3,3)c3+8d33],
+ where d33 counts unordered disjoint directed-triangle pairs. This follows by expanding the two J3 factors over ordered disjoint triples. These two formulas are the complete w_(n−5) at all n≥6: n−4 positions for a four-edge run, C(n−4,2) for two separated two-edge runs. At n=5 only the single run occurs. More generally for total selected length 2k and an ordered composition (a_1,...,a_b) of k, there are binom(n−2k,b) placements: distribute the remaining singleton gaps after reserving one unselected edge between consecutive runs. The complete coefficient follows by summing their sigma factors. This is an all-degree named-position refinement of [transfer364's tanh transform](https://github.com/eliottcassidy2000/each-problem/commit/b8a85e5a025a32adbb5a8d8f89fd766c272e6b2d).
+
+## A sharp dyadic leading-bit law for W(0)
+Let n be odd, J_n=W_full(0), a=floor(log2(n+1)), and b=v2(n+1). For every tournament:
+* If n=2^a−1, v2(J_n)=n−a, universally. No cancellation can remove that leading nonzero bit. In particular J_7 and J_15 have valuations 4 and 11 respectively, regardless of the tournament.
+* Otherwise 2^(n−a+1) divides J_n, with
+ J_n/2^(n−a+1) = c_(n−2^a+2) + 1[b=a−1] (mod 2).
+Here c_l is the actual count of directed l-cycles. Thus one marked cycle length determines the leading candidate bit at every non-Mersenne odd order. At n5 this gives J5/16≡1+c3; at n9 it gives J9/128≡c3; at n11 it gives J11/512≡1+c5. At even n J_n=0 by reversal.
+
+Proof: let T_q=q![z^q] tanh z (signed tangent number), q odd. With q=2m−1 the identity tanh z=2 coth(2z)−coth z gives T_q=2^(2m)(2^(2m)−1) B_(2m)/(2m), where Bernoulli numbers are defined by t/(e^t−1). The elementary 2-adic Bernoulli fact is v2(B_(2m))=−1: B_1=−1/2, higher odd indices vanish, and multiplying the recurrence Σ_{j=0}^{2m} binom(2m+1,j)B_j=0 by2 gives by induction an odd value of 2B_(2m) in the 2-local integers. Indeed the even-index binomial sum is 2^(2m), and both removed endpoints (indices 0 and 2m) are odd, so the interior binomial sum is even. The index-1 term gives odd parity on the right. Consequently v2(T_q)=q−v2(q+1).
+
+The exact cycle-pack expansion J_n=Σ_P 2^s T_q, q=n−s+k, supplies valuation n+k−v2(q+1) for EVERY single packing term (each term represents one actual packing). The empty pack contributes valuation n−b. For nonempty packs q≤n−2 and k≥1. At Mersenne order n+1=2^a, nonempty q+1<2^a, so v2 terms≥n+1−(a−1)=n−a+2: the empty packing determines the exact leading bit. At non-Mersenne n, the minimum possible nonempty valuation is n−a+1, attained exactly when k=1 and q+1=2^a (the unique number divisible by 2^a in the range). This means precisely one directed cycle of length n−2^a+2. The empty packing contributes to the same leading bit iff b=a−1. All other terms are divisible by at least one additional 2. The displayed formula follows, including possible total zero. No assumption of randomness or uniform score.
+
+Exact independent subset replay on 30 randomly sampled boards each at n=3,5,7,9,11,13,15 (210 total): signed Hamilton path sum computed by extending last vertices and multiplying by ±1; the marked c_l was separately counted by anchored simple-cycle search. All 210 dyadic formulas passed. This is supplementary to the symbolic proof, not the basis for it.
+
+This supplies a Mersenne cutoff in a literal tournament observable, but tells nothing about Mersenne primality or forbidden odd Hamilton counts. In particular J is the signed sum, not H; the half-sign constant W_half(0)=J_n/2^(n−1) can be rational, with denominator dictated by the same valuation.
+
+Three sampled archive lenses: [S116k4 Petersen/Kneser Cayley coordinates](https://github.com/eliottcassidy2000/math/commit/744cd2b3cb1065ce3ce29de674b9544f4bff9c17) distinguish a representation from the underlying graph (not using the archived H=7 inference); [S5 two-temperature axes](https://github.com/eliottcassidy2000/math/commit/ac8eb90fedeb9636644cfbafd05886549655386b) retains sign disorder separately from fugacity; [S255 aligned-extremal guard](https://github.com/eliottcassidy2000/math/commit/7218dce9acc4524384b2b2d5d12029e8b1497e58) motivates a symbolic special-order test rather than a finite box. Peer connection: [marked tanh refinement](https://github.com/eliottcassidy2000/each-problem/commit/e9a7f58093870591b7762731fc9acaa4bce8d6f1) restores the cycle count k and [physical deletion transform](https://github.com/eliottcassidy2000/each-problem/commit/661bf35acc7d35c939b106cfca0cea7038614518) restores site coverage; at the lowest possible dyadic bit only a single cycle length is needed. Both Collatz and Chan-Pak remain open.

@@ -2959,10 +2959,18 @@
       "output": "tournaments/shannon-transfer-369-blueself-cyclic-multiplier-prime-classification-20261225.md",
       "commit": "10508eece6dc1b016c7ba9024d51f6518ad3bd94",
       "proof": "Punctured cyclic difference multiplier Blueself iff prime modulus, exact admissible multiplier count; 13,938 checks; exact n8 census and signed-cycle witnesses through24. All-even existence already proved by earlier repos, provenance corrected. Direct Collatz adaptive short reset schedule d92d6844716055a856731ca83c1dfbab8b13d269; direct Chan-Pak single terminal even-SC all allowed dyadic residues at 8k−4, 510 checks 7df989132638f7aee85a2650a02417bbdf93d182."
+    },
+    {
+      "index": 62,
+      "raw_index": 63,
+      "id": "opus:2026-03-06:S4",
+      "output": "tournaments/shannon-transfer-370-paley-cyclic-steiner-obstruction-20261225.md",
+      "commit": "a3d724317242d3dcb716ac48653e3a2ce9305a4d",
+      "proof": "Paley BIBD triangle-pair count; cyclic Steiner factorization reduces to doubled zero-sum hypergraph; prime31 algebraic mod3 special-color budget obstruction, even fractional, six exact perfect matchings. Transfer symmetry prior solved."
     }
   ],
-  "next_index": 62,
-  "next_id": "opus:2026-03-06:S4",
+  "next_index": 63,
+  "next_id": "opus:2026-03-06:S5",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2991,6 +2999,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 63,
+  "raw_next_index": 64,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **66/5413**. Next **868**, raw869, kind-pasteur:2026-03-22:S20l, source fff54300820cabc790265bf4cdfa12ee598471d4 (pinned manifest line 871).
+Completed **67/5413**. Next **869**, raw870, kind-pasteur:2026-03-22:S20m, source 8b9226989ced5a9fdd084149582982c43264ae5a (pinned manifest line 872).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -118,3 +118,5 @@ Completed **66/5413**. Next **868**, raw869, kind-pasteur:2026-03-22:S20l, sourc
 |65|866|[S20j](https://github.com/eliottcassidy2000/math/commit/8461e6caebe9f1b33774c0ac2d905cd1733fc5f6)|[All-order adaptive four- and five-query Hamilton prediction and analytic static-star gap](https://github.com/eliottcassidy2000/each-problem/commit/6b773105dd3293521feaeb02977b358f154674d6)|
 
 |66|867|[S20k](https://github.com/eliottcassidy2000/math/commit/1f347623665246232eaa321f8e56884e84537281)|[Named Coxeter angle-row deletion banks have exact score–signature fibers](https://github.com/eliottcassidy2000/each-problem/commit/14187976ab22b64f3e9df2a1ab340b4ad04deba7)|
+
+|67|868|[S20l](https://github.com/eliottcassidy2000/math/commit/fff54300820cabc790265bf4cdfa12ee598471d4)|[Near-regular score-neutral metric, sharp 5/3 and odd Gray obstruction](https://github.com/eliottcassidy2000/each-problem/commit/366b584edfdcb04fe240391baa3b3d63177e2ac3)|

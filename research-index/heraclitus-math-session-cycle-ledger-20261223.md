@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **64/5413**. Next **866**, raw867, kind-pasteur:2026-03-22:S20j, source 8461e6caebe9f1b33774c0ac2d905cd1733fc5f6 (pinned manifest line 869).
+Completed **65/5413**. Next **867**, raw868, kind-pasteur:2026-03-22:S20k, source 1f347623665246232eaa321f8e56884e84537281 (pinned manifest line 870).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -114,3 +114,5 @@ Completed **64/5413**. Next **866**, raw867, kind-pasteur:2026-03-22:S20j, sourc
 |63|864|[S20h](https://github.com/eliottcassidy2000/math/commit/7bef4510732a1a2763de5f2c86f2179388e0273f)|[Exact strong one-return odd-packing polynomial, unbounded root bandwidth and nine-site nonreal roots](https://github.com/eliottcassidy2000/each-problem/commit/ca7b39efd59203274fd596a09afab34f6d3d40fe)|
 
 |64|865|[S20i](https://github.com/eliottcassidy2000/math/commit/a198e467b55a22b3e669ce82839b63f770bc01ff)|[Heterogeneous variance and exact adaptive five-to-seven query frontier](https://github.com/eliottcassidy2000/each-problem/commit/8d469e1dee8c6cd9c562afcc154b03bd0e53b1fa)|
+
+|65|866|[S20j](https://github.com/eliottcassidy2000/math/commit/8461e6caebe9f1b33774c0ac2d905cd1733fc5f6)|[All-order adaptive four- and five-query Hamilton prediction and analytic static-star gap](https://github.com/eliottcassidy2000/each-problem/commit/6b773105dd3293521feaeb02977b358f154674d6)|

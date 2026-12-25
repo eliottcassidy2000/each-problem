@@ -30,3 +30,5 @@ Three independently sampled archive lenses:
 - [Opus S6 Pascal scope audit](https://github.com/eliottcassidy2000/math/commit/bfece2fb8a6965155822a596cfacdb556beae122): an observer-level invariant must not be confused with universal recovery of an underlying object; the classified group here is the chart-coordinate group only.
 
 [Peer's named score/translation stabilizer](https://github.com/eliottcassidy2000/each-problem/commit/e725f7e921f2961b1894bb29ab1a7379a6ed1858) treats XOR translations/Walsh, a different action. Our [S1 total-weight observer](https://github.com/eliottcassidy2000/each-problem/commit/4e547592ec1e9fed0ef5f6f65a24ceb7f1d8060b) similarly loses physical incidence even though chart symmetry survives. No unrestricted Hamilton-height, Collatz, or Chan–Pak coverage claim.
+
+Independent exhaustive chart-orbit replay n=3..7 checks all 33,866 charts. Counts by sizes (1,2,3,6): n3=(2,0,0,0), n4=(2,0,2,0), n5=(4,0,12,4), n6=(8,4,56,140), n7=(16,8,496,5208). All match the formulas.

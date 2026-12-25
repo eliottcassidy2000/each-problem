@@ -1,0 +1,25 @@
+# Plasma rising-block overlap dictionary and periodic ascent height fence
+
+Read final sparse_values.tex L1631–1644 (EOF before L1650, source blob 3a3ce3dd2c25b11d5b5361bc256d47b677bd4130), then rising_blocks.tex L1–260, pinned plasma-ai/collatz@356812b5f350b4c518d42897b2b8d17495ff7754, actual chronological next chapter because factor_complexity was previously completed out of order. The final sparse-values remark explicitly separates ineffective compactness from the Subspace-Theorem threshold and leaves convergence open. The rising-block shape lemma supplies exact upper record lengths and a unique palindrome for each.
+
+Let lambda=log_3 2, P_j the length-j prefix of the upper mechanical word p_i=ceil(lambda i)−ceil(lambda(i−1)), i=1,2,... . Let H be the lengths h≥2 satisfying {lambda h}>{lambda i} for 0<i<h (upper fractional-part records). The source proves that the rising word of length h is the palindrome w_h=P_(h−1)1. Its last letter differs from the last letter of P_h, since the record property gives ceil(lambda(h−1))=ceil(lambda h). In particular the set of rising words is prefix-free, and by palindromy suffix-free.
+
+**Exact overlap theorem.** For any two rising lengths h,k (possibly equal), a proper positive overlap of length j<min(h,k) is possible iff {lambda j}<{lambda i} for every 0<i<j, i.e. j is a lower fractional-part record (including j=1). These are exactly the proper borders of each w_h.
+
+Proof: their proper prefixes both equal P_j, while their proper suffixes are reverse(P_j). The overlap condition is exactly P_j palindromic. Its prefix and suffix counts agree at every cut r iff ceil(lambda r)+ceil(lambda(j−r))=ceil(lambda j). By irrationality (no integral case) the alternative sum is ceil(lambda j)+1 exactly when {lambda j}>{lambda r}, as in the source shape proof. Therefore equality at all cuts is precisely the lower-record condition. If h<k, an overlap of all h letters is impossible by the prefix/suffix mismatch already proved. Conversely each allowed j gives a literal consistent concatenation w_h w_k[j:], which is an actual finite Collatz parity word on some residue class modulo a power of 2. There are arbitrarily large positive representatives on which the entire segment is non-repeating, since different prefix slopes imply at most one repetition-causing seed per pair of sites. No infinite extension to positive starts is asserted.
+
+The exact combined score for the union of two overlapping blocks is
+           3 − {lambda h} − {lambda k} + {lambda j}.
+Indeed each rising score is 2−{lambda h}, each proper overlap score 1−{lambda j}. This is why overlapping high-rising witnesses need not contribute two independent unit rises; the same marked interval is being charged twice.
+
+**Minimal period and height fence.** Let j_h be the largest lower-record length below h. The least word period of w_h is p=h−j_h by the exact border characterization (standard period-border equivalence: w_i=w_(i+p) on the region of overlap). Write u as its first p bits. Its score is
+         s(u) = (2−{lambda h})−(1−{lambda j_h})
+              =1−{lambda h}+{lambda j_h} ∈(0,1).
+Thus u has a odd steps with 3^a>2^p. Let T^p on this word be (3^a x+C)/2^p, C>0. Its affine fixed point is the negative rational x*=−C/(3^a−2^p), with odd denominator. If a positive integer follows r consecutive repetitions of u, then
+       (3^a−2^p)x+C ≡0 mod 2^(rp),
+  so x ≥ [2^(rp)−C]/(3^a−2^p).
+To prove the congruence, let K=3^a−2^p; induction iterating the block gives K T^(rp)(x)+C=(3^a)^r(Kx+C)/2^(rp), integral, and 3 is odd. The numerator is strictly positive. Conversely the same congruence defines the unique r-block parity cylinder: the congruence obtained from the formal affine map to ensure integrality is unique modulo 2^(rp) (odd slope numerator), and the actual word occurs in one such class by parity bijection. Endpoints therefore do not synchronize indefinitely in a positive start. Repeating the maximal permitted overlap on w_h gives exactly such a periodic prefix; the formula is an explicit exponential start-height price for long overlapping clusters, not a bound on arbitrary mixtures of different rising lengths.
+
+First upper record lengths (excluding 1) through 200: 3,11,19,84; lower records: 1,2,5,8,27,46,65,149. For h=3 the longest proper overlap is 2 and period 1 gives x*=−1; for h=11 the longest proper overlap is 8 and period 3 is 110, giving x*=−5 (affine map (9x+5)/8). Thus the same −5 negative cycle behind previous signed Collatz rising blocks is forced by the shortest nontrivial mechanical-word overlap, rather than merely a numerical analogy. The next h=19 shares the longest overlap 8 and period 11. These are literal record tests, computable by comparing integer powers 2^h/3^floor(lambda h) with previous maxima/minima.
+
+This gives an exact bordered-word / staircase dictionary for the rising-block packing problem. It does not prove the source's local strip motion (not yet reached in source reading) or global Collatz descent.

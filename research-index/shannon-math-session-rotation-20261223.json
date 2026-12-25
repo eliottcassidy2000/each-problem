@@ -2735,10 +2735,18 @@
       "output": "tournaments/shannon-transfer-341-strong-fixed-order-dyadic-apex-coefficient-cube-20261225.md",
       "commit": "584268da1a82333114b95bc4e2562ea2ca301392",
       "proof": "Strong fixed-order dyadic OCF coefficient cube, t(t+1)+4 vertices and t switches; all 2^t residues, fixed-order Hensel product. Companion Collatz one-even inverse rail AP-free endpoints and uniform exponent census."
+    },
+    {
+      "index": 34,
+      "raw_index": 35,
+      "id": "kind-pasteur:2026-03-06:S17",
+      "output": "tournaments/shannon-transfer-342-paired-switch-cube-interlacing-physical-20261225.md",
+      "commit": "9a0344872030034eee4046748c3bc9abbf5e73fb",
+      "proof": "Hereditary interlacing for ordinal joins of one-apex factors; all-precision one-board nonisometric physical coefficient cube, leading order 3t²/4; no independent highest switch."
     }
   ],
-  "next_index": 34,
-  "next_id": "kind-pasteur:2026-03-06:S17",
+  "next_index": 35,
+  "next_id": "kind-pasteur:2026-03-06:S18",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2767,6 +2775,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 35,
+  "raw_next_index": 36,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

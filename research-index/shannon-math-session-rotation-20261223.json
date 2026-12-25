@@ -2095,10 +2095,18 @@
       "output": "chan-pak/shannon-s307-prime-square-cube-rigidity-and-module-return.md",
       "commit": "f7beddffb4bf4497f21f00674ef6d0220dd47bb4",
       "proof": "Every tournament of H=p² or p³ for p≥5 asymmetric; module return lower H≥3H(M)+F2(M); Collatz two-sided factor fiber companion 62c4d46dada55c91ecf623900ae6394dc177d905."
+    },
+    {
+      "index": 5367,
+      "raw_index": 5372,
+      "id": "S309",
+      "output": "collatz/shannon-s309-density-one-composite-lanes-and-merged-gaussians.md",
+      "commit": "9c4427d2df7db9eeff36ab84d55d5f2de5007409",
+      "proof": "At fixed depth, almost all prime seeds have arbitrarily high prescribed number of large prime divisors at every mixed-sign endpoint. Iterated truncated prime factor clocks independent on distinct affine roots, merged on ties. Depth-two Gaussian mixture 1/2,1/8,1/8,1/4."
     }
   ],
-  "next_index": 5367,
-  "next_id": "S309",
+  "next_index": 5368,
+  "next_id": "S310",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2127,6 +2135,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5372,
+  "raw_next_index": 5373,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

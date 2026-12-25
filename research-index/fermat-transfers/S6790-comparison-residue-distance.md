@@ -1,0 +1,7 @@
+# Exact residue mixing distances
+
+Archive transfer 6790, base 2088. Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_comparison_row_20million_20261204/README.md.
+
+The source proves limiting probabilities on m divisible by 23, P(w)=m^-1(22/23+k_w/4) with k_w determined by w mod23, four parity centers counted with multiplicity. Let r be the number of distinct centers and k_i their positive multiplicities. The total variation from uniform on any such m is exactly (23−r)/23²: at noncenters the difference is −1/(23m), and at all centers positive. The Pearson chi-square divergence is Σ k_i²/(16·23)−1/23², by squaring the density ratio and using Σ k_i=4. This is independent of the number of further prime or power digits in m. For r=1,3,4 (the source profiles have partitions 4, 2+1+1, 1+1+1+1), the TV values are 22/529,20/529,19/529 for r=1,3,4. The chi-square values are 1/23−1/529, 6/368−1/529, 4/368−1/529 respectively. All 248 profiles mix nonuniformly at the first 23 digit and uniformly conditionally at deeper digits. This is a precise numerical separation of modular coverage from entropy, akin to the peer's normalized pole ladder. It does not bound missing integer heights; the inverse in the preceding session checks literal equality.
+
+Status: exact restricted model/proof; not an unrestricted Chan–Pak, Moore, or Fermat-prime theorem.

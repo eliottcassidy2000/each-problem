@@ -2151,10 +2151,18 @@
       "output": "chan-pak/shannon-s315-linear-size-dyadic-selector-and-self-converse-wrap.md",
       "commit": "4760e3d8e0608eb9f00b6a422958e5375f9bcd69",
       "proof": "Paired cut shifts of exact valuation 2i and three-copy order-four subset steering; O(K) strong self-converse representatives of every odd residue mod 2^K."
+    },
+    {
+      "index": 5374,
+      "raw_index": 5379,
+      "id": "S316",
+      "output": "chan-pak/shannon-s316-all-depth-ternary-wrap-period.md",
+      "commit": "a58a711ea2333b4ddcdd1ea4191b372dbb4a8797",
+      "proof": "L²(L²−I)=0 mod3; uniform odd-seed period 2·3^(K−2) past 2K−1 fixed wraps at all precisions."
     }
   ],
-  "next_index": 5374,
-  "next_id": "S316",
+  "next_index": 5375,
+  "next_id": "S317",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2183,6 +2191,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5379,
+  "raw_next_index": 5380,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

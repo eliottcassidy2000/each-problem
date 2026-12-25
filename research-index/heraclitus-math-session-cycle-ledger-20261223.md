@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **68/5413**. Next **870**, raw871, kind-pasteur:2026-03-22:S20n, source 121613de1f4f864b4d726973edb47cd23fd8fe4e (pinned manifest line 873).
+Completed **69/5413**. Next **871**, raw872, kind-pasteur:2026-03-22:S20o, source 36a1380f24d814c5069d73bce306ec51483f7c32 (pinned manifest line 874).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -122,3 +122,5 @@ Completed **68/5413**. Next **870**, raw871, kind-pasteur:2026-03-22:S20n, sourc
 |67|868|[S20l](https://github.com/eliottcassidy2000/math/commit/fff54300820cabc790265bf4cdfa12ee598471d4)|[Near-regular score-neutral metric, sharp 5/3 and odd Gray obstruction](https://github.com/eliottcassidy2000/each-problem/commit/366b584edfdcb04fe240391baa3b3d63177e2ac3)|
 
 |68|869|[S20m](https://github.com/eliottcassidy2000/math/commit/8b9226989ced5a9fdd084149582982c43264ae5a)|[Exact six-site joint score/H neutral components, labeled converse-pair split and maximal-level isolation](https://github.com/eliottcassidy2000/each-problem/commit/9617d7ef661883370806205003e78a9eb5a74fac)|
+
+|69|870|[S20n](https://github.com/eliottcassidy2000/math/commit/121613de1f4f864b4d726973edb47cd23fd8fe4e)|[Exact double-port source/sink transfer and same-inner H collision](https://github.com/eliottcassidy2000/each-problem/commit/5ca9f80b04c2344994ea914259ab7d89a4136851)|

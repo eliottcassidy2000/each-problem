@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 164,
+  "next_index": 165,
   "completed": [
     {
       "index": 5227,
@@ -2109,6 +2109,12 @@
       "id": "opus:2026-03-09:S51e",
       "commit": "da8d90522ee307018293d2b432a5375661da5a7e",
       "path": "research/rotation/hardy-s51e-hamilton-tree-gauge-full-path-bank-20261225.md"
+    },
+    {
+      "index": 164,
+      "id": "opus:2026-03-09:S51f",
+      "commit": "2380bc596c9e43afd55808e73b81f4275e1b519b",
+      "path": "research/rotation/hardy-s51f-hidden-lift-lattice-Smith-20261225.md"
     }
   ],
   "initial_manifest": {

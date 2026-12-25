@@ -1,0 +1,30 @@
+# Transfer 619: the actual information rate of partial superparticular products
+
+Source [KPS S116g3, partial bits](https://github.com/eliottcassidy2000/math/commit/b1bcdb94e6db1131e37425d48d5089d53f63d38e). The full consecutive product telescopes, but arbitrary partial selections need not. The archived tournament code is not a uniform binary code: odd-cycle independence coefficients carry nontrivial support constraints, and OCF is not automatically a faster algorithm than Hamilton subset DP. We instead compute the leading information capacity of one literal partial-product channel in the archive.
+
+## Theorem
+Let V_N={Π_(k∈S)(k+1)/k : S⊆{1,...,N}} as exact positive rationals, and let T_N=|V_N|. Then
+log T_N ~ C N/log N,
+C=Σ_(j≥1) log(2j+1)/(j(j+1)) ≈1.75063.
+In bits, log₂ T_N ~ (C/log 2) N/log N ≈2.52563 N/log N. Thus the arbitrary subset channel has information growing without bound but rate per input bit tending to zero. This is not a bound on achievable tournament Hamilton counts.
+
+## Prime valuation upper bound
+For each prime p≤N+1, the positive and negative valuations of all selected factors are both bounded in magnitude by v_p((N+1)!). Hence
+log T_N ≤ Σ_(p≤N+1) log(2v_p((N+1)!)+1).
+The primes p≤sqrt(N+1) contribute O(sqrt(N)log N), negligible on scale N/log N. For larger p the factorial valuation is floor((N+1)/p). On p∈((N+1)/(j+1),(N+1)/j], the weight is log(2j+1); by PNT, for fixed j its prime count is asymptotic to N/(j(j+1)log N). The tail of this weighted prime sum is uniformly small: for sqrt(N+1)<p≤ε(N+1), split into dyadic intervals (N/2^(a+1),N/2^a]. Chebyshev's prime counting upper bound and log p≥(1/2)log N give contribution O((N/log N) Σ_(a≥floor(log₂(1/ε))−O(1)) (a+1)2^(−a)), which is O(ε log(2/ε)N/log N). Sending ε to zero proves limsup at most C.
+
+## Independent private prime coordinates
+
+Fix ε>0. Consider primes p>ε(N+1). For sufficiently large N these are >sqrt(N+1), so each multiple ap within [2,N] offers one separate +1 valuation through factor ap/(ap−1), and one −1 through factor (ap+1)/(ap). For each p there are j=floor((N+1)/p) such pairs, except that a multiple at N+1 has no outgoing edge. Discard primes dividing N+1 (only O_ε(1) such primes). Distinct multiples of one p are not adjacent. A potential shared physical factor between two large prime coordinates requires ap−bq=±1 with a,b≤1/ε. No site can contain two large primes because their product exceeds N+1.
+
+Only o_ε(N/log N) primes are spoiled by such adjacencies. One proof uses the standard fixed-two-form Selberg upper-bound sieve, O_ε(N/log²N) for each coprime (a,b) (there are finitely many). Equivalently, without any quantitative uniform sieve, fix a finite set of auxiliary primes ℓ not dividing ab: if p,q are both large primes, p avoids the zero class and the single nonzero class solving ap=±1 mod ℓ. By PNT for each fixed progression and CRT, the limsup of the number of admissible p divided by N/log N is at most Π_ℓ(1−1/(ℓ−1)), which tends to zero when this finite bank grows. This also covers nonadmissibility, and gcd(a,b)>1 rules out the adjacency outright. Classical inputs: PNT in fixed AP, e.g. [Pretentious multiplicative functions and the prime number theorem for arithmetic progressions](https://www.cambridge.org/core/journals/compositio-mathematica/article/pretentious-multiplicative-functions-and-the-prime-number-theorem-for-arithmetic-progressions/9DBD8AD24A1E42CF6AC685EEE18628FF), or the two-form upper bound described in [Green–Tao's Selberg sieve work](https://jtnb.centre-mersenne.org/item/JTNB_2006__18_1_147_0/). No lower bound for twin primes is used.
+
+Remove every large prime that is in some adjacency. All remaining prime coordinates have disjoint physical factor pools. In a pool of j positive and j negative factors, choose any exponent from −j to j by selecting that many factors of the desired sign, alone. These choices can be made independently in every surviving pool and their vectors distinguish the resulting rational products, irrespective of low-prime factors. Therefore T_N ≥ product over surviving p of (2 floor((N+1)/p)+1). The loss from discarded primes is o_ε(N/log N), as every removed weight is O_ε(1). Applying PNT to finite j intervals and then ε→0 yields liminf at least C. Together with the upper bound this proves the theorem.
+
+## Three archive roots, peer and atlas
+- [Shifted-prime sieve for perfect seam periods](https://github.com/eliottcassidy2000/math/commit/e7c8690eeadeeebb5e6f7f2f1b3804e9f2342580): the same bounded-cofactor linear-form sieve separates shared vs independent prime labels; our output carrier is the valuation vector, not a period LCM.
+- [All-prime Newton valuation braid](https://github.com/eliottcassidy2000/math/commit/af732063c48d36b15c937ad0d755c8a57a822ab9): all prime valuations matter, not just one leading scalar, here with independent private factor pools.
+- [Five-bit pentagon partial pinch](https://github.com/eliottcassidy2000/math/commit/fba4b806c3bfaa2edba3e2f3db56b7b0a156018a): physical ports cannot be chosen independently if they share a contact. We remove precisely the shared-factor collisions instead of assuming independence.
+- [Atlas prime-prefix root fiber](https://github.com/eliottcassidy2000/abstract-structures/commit/23e1b0e4958b2941a62add2f292651541498da1e) keeps named factorization. The peer's [minimum-triangle terrace sparsity](https://github.com/eliottcassidy2000/each-problem/commit/a0086a4f957a0c053dc593bb2eadb5b654a603ac) likewise obtains an image size from physical coordinate constraints, but its count is polylog in H because it fixes packing rank; it is not the partial-product channel counted here.
+
+Exact controls: iteratively unite the set of reduced fractions with that set multiplied by (N+1)/N. N=1..18 cardinalities 2,4,7,14,24,48,82,133,204,408,680,1360,2306,3596,5087,10174,16710,33420. The finite prefix is not used as asymptotic evidence; the proof above identifies C. For the displayed decimal, the first million terms sum to 1.7506174606 with remainder at most (log(2000003)+1)/10^6.

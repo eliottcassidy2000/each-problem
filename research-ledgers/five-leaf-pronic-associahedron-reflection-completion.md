@@ -1,0 +1,3 @@
+# Reflection realizes the fourth disconnected profile
+
+The [five-leaf ledger](https://github.com/eliottcassidy2000/each-problem/commit/961af03ba1f02a0e6422d534a1f3ee99169b59f0) gives all four Boolean profiles and three explicit arithmetic witnesses. Reversing the ordered leaves sends each proper interval [a,b) to [5−b,5−a), and preserves the product and legality. It swaps 371 and 237, and fixes profiles 349 and 414. Therefore the remaining profile 237 is realized by (27,26,168,195,49), the reverse of the witness for 371, still with total product 10/9. All four disconnected profiles are thus realized, falling into three reflection orbits.

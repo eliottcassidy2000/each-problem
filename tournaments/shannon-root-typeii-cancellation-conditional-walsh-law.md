@@ -25,7 +25,7 @@ Hence conditional mean =−Σ C/8 and conditional variance=(Σ L_i²+Σ C_e²)/6
 Let Hbar=m!/2^(m−1). Uniformly random independent orientations on all m+1 vertices. Then
 
     (A−D)/Hbar  converges in distribution to Normal(0,1/4),
-    E[(A−D)/Hbar]^2 -> 1/4.
+    E[((A−D)/Hbar)^2] -> 1/4.
 
 This is NOT the typical Hamilton-count leading variance itself. The named root adds a different conditional linear interaction.
 

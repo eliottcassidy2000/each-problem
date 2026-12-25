@@ -2439,10 +2439,18 @@
       "output": "pi-digits/shannon-all-prime-power-section-newton-filtration.md",
       "commit": "c00f21c63363ca9b7009b217255f6bd088ee3241",
       "proof": "General p^r-period mod p^e nonlinear section filtration and 56 exact panels; degree17 protected screen and two necessary 101 histograms."
+    },
+    {
+      "index": 5410,
+      "raw_index": 5415,
+      "id": "dated-2026-12-22_stripped_decimal_period_fibers",
+      "output": "pi-digits/shannon-multistride-decimal-gcd-tape-fibers.md",
+      "commit": "ccd800c0f83e36931106b42fb1d4f671a1a74da2",
+      "proof": "Exact quotient-Euclidean merger of multiple signed difference tapes, all-period fiber count and gcd anchor; 157970 joint profiles and 147600 signed query checks."
     }
   ],
-  "next_index": 5410,
-  "next_id": "dated-2026-12-22_stripped_decimal_period_fibers",
+  "next_index": 5411,
+  "next_id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2471,6 +2479,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5415,
+  "raw_next_index": 5416,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

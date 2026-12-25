@@ -22,7 +22,15 @@ The conclusion lifts to D_n. For three endpoints in a progression modulo A^n, mu
 
 **Power-family corollary.** Let m>1 coprime to 3, r=v_3(m²−1)≥1, and choose b≥1 with q=r+v_3(b)≥h. For any positive integer u take powers m^u,m^(u+2b),m^(u+4b). Shift all three by +1 for the z-register. Their first gap has valuation q by LTE, their second difference has valuation 2q. Put n=1+floor(q/h). Then hn>q, hn≤q+h≤2q. The three shifted powers form a nonconstant progression mod3^(hn), so at least one cannot be the terminal state of n blocks in this entire one-even rail. No assumption about its future.
 
-More generally among the first M powers m^(u+2j), at most O_(m,h)(M^(log_3(h+1)/h)) can be endpoints admitting arbitrarily long backward histories in this rail. Choose n with hn≥r+ceil(log_3 M), apply LTE to see distinct addresses modulo A^n, and count D_n. The exponent is 1/2 at h=2, log_3(4)/3 at h=3, and tends to zero as h grows.
+More generally among any interval of M powers m^(u+2j), at most O_h(M^(log_3(h+1)/h)) can be endpoints admitting arbitrarily long backward histories in this rail. The exact complete-period count below gives the uniform constant. The exponent is 1/2 at h=2, log_3(4)/3 at h=3, and tends to zero as h grows.
+
+## Exact exponent deck, including arbitrary low-digit cosets
+
+For given m,u and r=v_3(m²−1), exponents j modulo 3^(hn−r) map bijectively to the coset z≡m^u+1 mod3^r whenever hn≥r, by LTE and equality of cardinalities. Write r=hq+s, 0≤s<h. The coset fixes the first q inverse digits uniquely, if compatible, by the valuation rule. If a required unit fails, there are zero endpoints. Otherwise:
+- s=0: exactly (h+1)^(n−q) admissible residues in the coset.
+- s>0: after the q forced inverse digits the next digit must satisfy one residue mod3^s. Among d_t, the residue zero has h−s+1 choices; any nonzero residue has at most one (distinct valuations of the nonzero d_t). Hence exactly c(h+1)^(n−q−1) endpoints where c is 0, 1, or h−s+1, determined by the truncated unit test.
+
+The remaining digits are free because each partial coset match determines no higher predecessor residue. Choosing n minimal with hn≥r+ceil(log_3 M) makes any interval of M exponent indices inject into this full period and gives the uniform upper bound (h+1)^2 M^(log_3(h+1)/h), independent of m. This is the reverse-rail analogue of the [exact forward odd-power exponent deck](https://github.com/eliottcassidy2000/each-problem/commit/e30969fb2280f984ebea4bdab9cfd349aa08c2d6).
 
 ## Residual complexity on a hypothetical escaping trajectory
 
@@ -30,9 +38,9 @@ On any nonperiodic trajectory following this rail forever, A>B for h≥2 and z_j
 
 ## Exact replay
 
-For h=2 through 5, depth n=1 through 4, the code below checks the size and the no-AP relation on every ordered pair of residues (including endpoints that wrap). It computes terminal residues in z, not x.
+For h=2 through 5, depth n=1 through 4, 2,208,994 ordered unequal-pair checks passed. The code below checks the size and the no-AP relation on every ordered pair of residues (including endpoints that wrap). It computes terminal residues in z, not x.
 ```js
-function inv(a,m){let x=1n;while(a*x%m!==1n)x++;return x}
+function inv(a,m){let b=m,x=1n,y=0n;while(b){let q=a/b;[a,b]=[b,a%b];[x,y]=[y,x-q*y]}return (x%m+m)%m}
 for(let h=2;h<=5;h++){
  let A=3n**BigInt(h),B=2n**BigInt(h+1),D=[0n];
  for(let n=1;n<=4;n++){
@@ -46,6 +54,6 @@ for(let h=2;h<=5;h++){
  }
 }
 ```
-The progression argument is for endpoints admitting a past of named blocks. It does not show that the forward orbit of a power descends, leave the full Collatz conjecture open, and does not assume independent random residue choices.
+The progression argument is for endpoints admitting a past of named blocks. It does not show that the forward orbit of a power descends, leaves the full Collatz conjecture open, and does not assume independent random residue choices.
 
 The S13 transfer's dyadic apex switch bank reads a forward register with a short triangular carry. The new backward rail has a different certificate: one named 3-adic valuation selects the last digit. It is a useful instance of an exact direction-sensitive read rather than an interchangeable arithmetic metaphor.

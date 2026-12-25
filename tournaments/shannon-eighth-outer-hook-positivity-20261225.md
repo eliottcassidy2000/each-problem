@@ -1,0 +1,19 @@
+# The eighth outer hook is universally positive too
+
+Follow-up to [fourth/sixth outer hooks](https://github.com/eliottcassidy2000/each-problem/commit/c2b9eeaaf336b45ea988994b4f55a95c061b796d), from [S10](https://github.com/eliottcassidy2000/math/commit/df40a033254d77228b5d11be044d17e0691559ac). For every tournament of order n≥9, the coefficient of s_(n−8,1^8) in its Rédei–Berge function is strictly positive, and so is its conjugate hook. The key is replacing, rather than merely deleting, the last small cycle on a marked set.
+
+As before nonfull packings have nonnegative hook characters because they have s≥1 singleton sites. For full covers the j=8 hook character is
+χ8=1−c3−c5−c7+binom(c3,2)+c3 c5.
+Here c_l counts constituent cycles of length l, and a packing of r cycles has weight 2^r.
+
+If c3≥1, then 1−c3+binom(c3,2)≥0 and (c3−1)c5≥0. Negative magnitude ≤c7. Delete one triangle: the resulting child has exactly 3 singleton sites, hook coefficient ≥2c7, and half the parent's weight. Unique completion on the leftover triple makes the charge injective.
+
+If c3=0,c5≥2, write a=c5−1≥1. Negative magnitude is a+c7. Divide this evenly among all a+1 deletions of one 5-cycle; each child has 5 singleton sites, coefficient ≥4(a+c7), and at most 3 original parents, each contributing 2(a+c7)/(a+1) in child-weight units. The capacity is sufficient, as 6/(a+1)≤3<4. 
+
+If c3=0,c5=1, negative magnitude is c7. Keep every cycle outside the marked unique 5-cycle support W and replace its 5-cycle by a directed triangle on W. The new child has exactly two singleton sites and exactly one triangle, no 5-cycle, and unchanged cycle-count weight. Its hook coefficient is at least c7 (from a 7-cycle times the single available factor t in (1+t)^(s−1)). For a fixed W and outside packing, there are c5(T[W]) full parents and c3(T[W]) such children. The exact five-site inequality c5≤c3 proves sufficient positive capacity. Every child identifies its group by the unique triangle plus its two singleton sites. Distinct groups have disjoint children.
+
+If c3=c5=0,c7≥2, negative magnitude is c7−1. Select one named 7-cycle support W and keep all outside cycles. Replace the marked cycle by a directed triangle on W. Each child has four singleton sites, exactly one triangle, and original weight, with hook coefficient ≥3(c7−1) (a remaining 7-cycle times a t coefficient of (1+t)^3). Every resulting child recovers W from its four singleton sites and unique triangle. For any such fixed outside packing and W, at most c7(T[W]) full parents charge the group. The exact seven-site bound c7≤3c3 gives enough children to cover the debt. This remains true if the same potential parent is a possible completion for several groups; only the chosen marked support is charged. These four child families are disjoint by singleton counts 3,5,2,4 respectively. Therefore all negative terms can be paid, and the untouched empty packing contributes strictly positively.
+
+**Finite local lemmas:** on all 1,024 five-site labelled tournaments verified c5≤c3 and c5≤3; on all 456 archived complete [seven-site representatives](https://github.com/eliottcassidy2000/math/blob/be40e5580f1fddcb3832186f1b1310eda90db039/05-knowledge/results/n7_class_reps_boxeph_S152.txt) from the [full canonical enumeration](https://github.com/eliottcassidy2000/math/blob/be40e5580f1fddcb3832186f1b1310eda90db039/04-computation/h_spectrum_n7_exhaustive_boxeph_S152.py) independently counted c3,c5,c7 by directed cycle DFS (start at minimum vertex, follow out-arcs until return; no repeats). Max c7/c3=12/7 on boards with c3>0, comfortably below 3. On five sites max c5/c3=3/4. These are finite exact local support bounds; the global hook proof is combinatorial and independent of n.
+
+This extends the universal outer-hook set to j=0,2,4,6,8 and conjugates. It does not assert positivity for all even hooks or the central odd hooks.

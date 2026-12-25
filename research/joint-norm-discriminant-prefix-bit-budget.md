@@ -1,0 +1,18 @@
+# Exact physical bit budget given only a discriminant prefix
+
+This answers the adaptive-precision question in the [primitive even norm fiber](https://github.com/eliottcassidy2000/each-problem/commit/3ef6854148a49739da9aed3afd270c18a0b6128d). Work modulo 2^a, a≥2, with odd x,y. The base outputs are g=x²+y² and p=xy (equivalent to G,E). The decoder gets these outputs in full, but the list of bit positions of x to read must be chosen using only the b low bits of the discriminant Δ=g²−4p², 0≤b≤a. The problem is to separate all points within each actual norm fiber, not to recover (g,p) from the new bits. This is a statement about a named-coordinate projection for two quadratic forms over a dyadic ring.
+
+* If the prefix is nonzero, its valuation is 2d, so it identifies the split stratum d. Exactly d+3 bits are necessary and sufficient, using bit 1, bit d−1, and the d+1 top bits, as in the full-stratum law.
+* If the prefix is zero, set D=max(3,ceil(b/2)). The exact **uniform** budget is a−D+2 bits. One optimal set is bit 1 and every bit from D−1 to a−1. Thus b≤6 saves nothing on this branch; every two more zero digits after that save one physical bit. This does not claim the same budget if the positions can use both g,p prefixes separately, or if nonlinear readouts replace literal projections.
+
+## Zero-prefix upper bound
+
+On any fiber with prefix zero, min(a,v₂(u²−v²)) is at least D except at a=2, where just reading bit 1 suffices. For a≥3 this follows from Δ=(u²−v²)² on any actual pair and the fact that odd squares agree mod 8. In a split stratum the optimal selector at d−1 and its upper tail both lie at or above D−1, retaining bit 1 separately. In the merged stratum the upper tail starts at k−1, k=ceil(a/2), and k≥D whenever k≥3. At k≤2, reading all nonconstant bits is exactly the proposed bank since D=3. Hence the bank separates every permitted fiber.
+
+## Matching lower bound
+
+For every j≥D−1 with j<a, choose (u,v)=(1,1+2^j) and compare it with its swap. These two inputs have the same g,p, and their discriminant is zero modulo 2^b: v₂(u²−v²)=j+1≥D. The two x coordinates differ at precisely bit j. Thus every one of those positions is individually mandatory. They still do not suffice: choose (u,v)=(1,2^(D−1)−1). Its square-distance valuation is D, and its swap agrees on every mandatory high bit, all zero. At least one additional low bit is needed; bit 1 does the job. The witnesses need not lie in the same full-output fiber as each other: the condition is that the bit positions are the same for the entire zero-prefix class. This is what makes the uniform price larger than the instance-wise logarithm of the fiber size.
+
+I verified the upper bank on every zero-prefix stratum for a=2,…,10, over the same set of 349,524 primitive pairs grouped by g,p, including every b=0,…,a. The valuation and swap argument handles all higher rungs.
+
+Three archive lenses: [the easy-versus-deep-well split](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L14171-L14178) warns that a uniform lower bound needs the correct stratum; [separate trace and CRT factorization](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L31911-L31917) distinguishes retaining a diagnostic from retaining its components; [Ihara versus Hamilton counts](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68129-L68136) is another read whose compressed value does not determine the original statistic.

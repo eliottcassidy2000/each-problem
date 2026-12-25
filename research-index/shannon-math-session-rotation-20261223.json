@@ -2847,10 +2847,18 @@
       "output": "tournaments/shannon-transfer-355-balanced-root-tail-swap-20261225.md",
       "commit": "4b1d0401023c54f4be5f20a89aa20de780ba2724",
       "proof": "Balanced multiroot signed cover parity by literal tail swap; additive Collatz coolant conductor/translation energy and two-endpoint gate b73bea4d6ee8f3ef9d1238e9f975f92116bc7646"
+    },
+    {
+      "index": 48,
+      "raw_index": 49,
+      "id": "kind-pasteur:2026-03-06:S23b",
+      "output": "tournaments/shannon-transfer-356-marked-pfaffian-resolvent-20261225.md",
+      "commit": "8ba4c0155abd698c51f75395ce2860b24023f2df",
+      "proof": "Exact squarefree Pfaffian numerator and denominator, independent root component counts; quantitative Collatz lag and height correction 344ff71b6fb8b561ef8e019ebe06ee60b9f4c913"
     }
   ],
-  "next_index": 48,
-  "next_id": "kind-pasteur:2026-03-06:S23b",
+  "next_index": 49,
+  "next_id": "kind-pasteur:2026-03-06:S24",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2879,6 +2887,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 49,
+  "raw_next_index": 50,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

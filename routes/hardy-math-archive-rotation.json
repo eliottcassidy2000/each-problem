@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 223,
+  "next_index": 224,
   "completed": [
     {
       "index": 5227,
@@ -2463,6 +2463,12 @@
       "id": "opus:2026-03-13:S67h",
       "commit": "1855553efedf50a7aba7d9436d74440e35c53546",
       "path": "research/hardy-archive-0409-fixed-winding-rsk-brownian-limit.md"
+    },
+    {
+      "index": 223,
+      "id": "opus:2026-03-13:S67i",
+      "commit": "5c4fdc4084e5f7fc3b97bbb494c5efbc85579120",
+      "path": "research/hardy-archive-0410-exact-threshold-word-complexity.md"
     }
   ],
   "initial_manifest": {

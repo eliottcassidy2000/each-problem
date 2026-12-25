@@ -35,3 +35,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 17:07–17:21 UTC: actual notes/000001-threshold-ml-dsa/map.md L181–260, common-event/marginal distinction and classification tables. Pure finite probability [exact adjacent-root moment LP for common events](https://github.com/eliottcassidy2000/each-problem/commit/a086a815994305fa04600026b297cc3e4c9b2d64), 5,798 root checks, Slack 1798219273.771149 verified. Next L261. No protocol or security claim.
+
+
+- 2026-12-25 17:37–17:49 UTC: actual notes/000001-threshold-ml-dsa/map.md L261–340, classification of joint versus scalar tests and resource rows. [Pure scalar-sum product-chain majorization and equality](https://github.com/eliottcassidy2000/each-problem/commit/769aa645438597c455de98293fc133126ce71a7c); 68,921 controls, Slack 1798220920.925949 verified. Next L341. No protocol/security claim.

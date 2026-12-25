@@ -64,3 +64,49 @@ For replay, enumerate d=1..8, s=0 while 2^(d+s)<3^d, lambda=0..min(1,s). Compute
 - [Jacobsthal path-versus-cycle recurrence](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13): different boundary types change weighted recurrence closure. The single-split flag is precisely a boundary mark needed even when the interior target exponents cancel.
 
 **Scope:** all fixed bounded mixed budgets on sufficiently separated target words, not all parity words, not unrestricted d, and not ordinary Collatz convergence. The next concrete question is whether the exact finite-bank survivor fractions have a positive limiting lower bound as D grows, or shrink to zero. The separation guard also grows with D, so even a zero limit would not settle unbounded trajectories.
+
+## 4. New extension beyond the simultaneous independent compiler: valuation-pruned search and exact plateaux
+
+Kaczynski independently obtained the normal form and compiler through D=9 in [this concurrent proof](https://github.com/eliottcassidy2000/each-problem/commit/449039e8d00e7daf7a40b0cc0f5d58fc5b596728). The following additional results go beyond that census.
+
+**Exact plateau:** Let s_d=floor(d log_2(3/2)). If s_d=s_(d-1), no new source class occurs at d. Given an eligible tuple at d, drop every tail exponent z=d (these are its final terms). They contribute zero modulo 3^(d-1) to the normalized A_tail=sum_j 3^z_j / 2^(z_j+lambda+j); the earlier terms retain their exact indices. The truncated tuple has s'<=s_d=s_(d-1), and has integral ternary value (discarded terms are ternary integers). The same first-cluster valuation proof implies the lower bound -t'C_(t') with its shortened tail length t'. Thus it belongs to the earlier d-1 chart, and covers the original candidate's reduction. This proves the plateau both with and without a split. A rise in surplus budget is necessary, though not sufficient in general, for a new residue.
+
+**Pruned exact enumeration.** In the earlier integer test, let S be the partial sum of B_num of the chosen tuple, and suppose the next exponent index is i=z+L. Every later term has numerator divisible by 3^i, so if S is not divisible by 3^min(i,L), reject the current choice and every larger i. This rejects enormous numbers of tuples without altering even one accepted list. At leaves retain S divisible by 3^L. For each d, lift both prior residue masks by factor 3, then update both masks using the accepted residue, with the no-split mask updated only for lambda=0. This is a strictly stronger replay than unpruned tuple loops.
+
+Exact results, verified by a BigInt search (visits count partial DFS states, including leaves):
+|d| split allowed | no split | split allowed, 3 divides n | no split, 3 divides n | visits | accepted tuples |
+|--:|--:|--:|--:|--:|--:|--:|
+|1|1|1|0|0|1|1|
+|2|4|4|0|0|7|5|
+|3|12|12|0|0|8|6|
+|4|38|37|1|0|45|28|
+|5|114|111|3|0|54|36|
+|6|349|337|13|1|270|165|
+|7|1077|1028|56|8|1177|715|
+|8|3231|3084|168|24|1541|1001|
+|9|9803|9316|566|93|6675|4369|
+|10|29409|27948|1698|279|9055|6189|
+|11|88732|84140|5381|940|39935|27147|
+|12|268711|253906|17581|3358|173220|116416|
+|13|806133|761718|52743|10074|247851|170697|
+|14|2429089|2291497|164378|32596|1087812|736613|
+|15|7287267|6874491|493134|97788|1568722|1082907|
+
+All the first nine entries independently match Kaczynski's counts. **The full bank first crosses one-half at d=11:** 88,732/177,147 > 1/2; its d=15 coverage is 7,287,267/14,348,907, about 50.786%. Among these, 493,134 residues are divisible by 3, with no smaller ordinary ancestor at any depth. The no-split bank still stays under one half through d=15. The plateau at 10, 13 and 15 is exact for all guarded words. Neither convergence nor a positive limiting uncovered fraction follows from this finite census.
+
+For a self-contained implementation of the pruning, replace the tuple enumeration in section 3 by the following pseudocode, with integer arithmetic:
+```
+q[i] = 3^i for i=0..L+d
+term[j,i] = q[i]*2^(d+s-(i-L)-lambda-j) for j=1..t
+visit(j,last,S):
+    if j>t:
+        if S mod q[L] == 0:
+            r = ((S/q[L])*invmod(2^(d+s),3^d)-1) mod 3^d
+            mark(r,lambda)
+        return
+    for i=last..L+d:
+        if S mod q[min(i,L)] != 0: break
+        visit(j+1,i,S+term[j,i])
+visit(1,0,0)
+```
+This keeps the literal ternary carry, rather than assuming the high/low observations are independent.

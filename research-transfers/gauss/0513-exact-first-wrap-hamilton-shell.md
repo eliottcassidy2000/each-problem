@@ -31,7 +31,7 @@ Subtracting proves the closed formula. For n=3 the one-wrap shell is empty, so t
 |29|267976730|—|
 |31|1072758812|—|
 
-Independent replay tracks (visitedMask,lastVertex,wrapCount∈{0,1}) and discards extensions beyond the first wrap. These are counts with start=0; multiply by n for counts relative to a moving origin at each starting vertex. At order19 the one-wrap contribution is only 252944 rooted paths, versus total H/n=62,326,991,777. It cannot by itself explain the crossover.
+Independent replay tracks (visitedMask,lastVertex,wrapCount∈{0,1}) and discards extensions beyond the first wrap. These are counts with start=0; multiply by n for counts relative to a moving origin at each starting vertex. At order19 the one-wrap contribution is only 252944 rooted paths, versus total H/n=62,326,990,777. It cannot by itself explain the crossover.
 
 More generally at most w wraps gives at most (w+1)^(n−1) rooted paths (assign a run to each noninitial site; each run then has forced increasing order). The fixed-w shell is asymptotically negligible: choose three separated intervals of t=floor(n/6)−2 consecutive sites centered roughly n/3 apart, so all cross arcs point cyclically, and alternate arbitrary permutations of their sites to get (t!)³ distinct paths. Each extends to a Hamilton path of T by repeated tournament insertion preserving the existing vertex order (choose first successor position, or end). Distinct paths on those sites remain distinct after extension. By rotation the total rooted count is H/n≥(t!)³/n, and fixed w gives exponentially smaller than that by Stirling. This is an elementary lower bound, not the exact asymptotic or a global Hamilton extremum. Higher wrap sectors require actual color-window contacts.
 

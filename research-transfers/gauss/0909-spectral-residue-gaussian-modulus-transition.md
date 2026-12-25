@@ -1,0 +1,16 @@
+# Transfer 909 — multiplicity-weighted spectral residues have a Gaussian modulus transition
+
+Source title https://github.com/eliottcassidy2000/math/commit/40a0bc9f93cf8e050d069744433507c40bb1459d (S90ec three-filtration of eigenspaces and counts at order six; only metadata patch). Its numeric split/inert/ramified names need an explicit convention; we instead provide a distribution theorem for the degree read of the quotient, extending Transfer 898.
+
+Set M=binom(n,2), choose K with the invariant Walsh degree multiplicity as its probability weight, and put sigma=sqrt(M)/2. For an integer modulus q=q_n, center at c=floor(M/2) and read (K-c) mod q. The asymptotic TV distance to uniform has three regimes:
+* q/sigma→0: distance→0;
+* q/sigma→infinity: distance→1;
+* q/sigma→tau in (0,infinity): distance tends to half the integral over 0<=u<1 of |g_tau(u)-1|, where g_tau(u)=tau sum_{j in Z} phi(tau(u+j)), phi standard normal density.
+The limit in the intermediate regime is strictly between zero and one. Thus individual arithmetic residues can be close to uniform but a sufficiently large joint CRT modulus cannot. The transition scale is order n, not the denominator order n².
+
+Proof. Transfer 898 gives TV distance O(n² 2^{-(n-2)/2}) to Bin(M,1/2), which cannot increase after taking residues. For q=o(sigma) use the root-of-unity filter and bound the total variation by sum_{j>=1} exp(-c0 M j²/q²), tending to zero. For q≫sigma, Chebyshev confines the binomial to an interval of width o(q) with probability 1-o(1) (take width sqrt(q sigma)); its residues have uniform probability o(1), proving distance→1. In the intermediate case the standard binomial local limit follows from Stirling uniformly on |k-M/2|<=R sigma for fixed R; sigma times its pmf approaches phi((k-M/2)/sigma). Summing on residue classes gives q times each probability approximating the truncated wrapped density; the omitted total mass is O(R^-2) by Chebyshev, and the Gaussian tail also tends to zero as R increases. Riemann-sum convergence of the continuous periodized Gaussian then yields the stated integral, first for compact truncations (at most finitely many boundary jumps), then R→infinity. The floor shift is O(1/sigma). The density is positive everywhere and nonconstant: its first Fourier coefficient is exp(-2pi²/tau²)>0 by the Gaussian Fourier transform. Hence TV is strictly between zero and one. For odd q the same TV holds for the numerator M-2K because this is an affine bijection of residues. This is a multiplicity-weighted arithmetic observation, not a distribution of primes or proof of field ramification.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9015f553386dbbf3402952f012ffad0d5087acd4 — opus-2026-03-24-S321: dual bijection — 4 interpretations cover 42% of classes
+- https://github.com/eliottcassidy2000/math/commit/c2e04380d9327cd6ad13819c29205175ed01e76d — mac-mini-2026-06-27-S68: the multi-far floor R'>=c is an ASANO contraction of single-far Lee-Yang factors (HYP-3127 + reflection);
+- https://github.com/eliottcassidy2000/math/commit/f5a136589f467138572a1a136052f8d95a5a897d — opus-2026-03-14-S71h: session close — Ω completeness, cycle-count gaps, H≠21 proof

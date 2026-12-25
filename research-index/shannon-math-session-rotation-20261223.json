@@ -2751,10 +2751,18 @@
       "output": "tournaments/shannon-transfer-343-one-apex-score-fiber-convexity-self-converse-20261225.md",
       "commit": "1d0548ab6adc833fd31a7fb19d8063f05b4eace3",
       "proof": "Exact one-apex score-fiber interval and strict convexity; infinite symmetric score classes whose restricted H optimum is non-self-converse. Companion exact reverse Collatz third energy with four-state matrix h≥5."
+    },
+    {
+      "index": 36,
+      "raw_index": 37,
+      "id": "kind-pasteur:2026-03-06:S18b",
+      "output": "tournaments/shannon-transfer-344-quadratic-pack-deletion-interlacing-exact-census-20261225.md",
+      "commit": "3f5e79f56dab89b0287dc8f74a4ee223a2fe999e",
+      "proof": "Exact weighted quadratic deletion interlacing gate; 144,800/2,097,152 marked order-seven failures. Companion modular/integer 3→5 collision threshold and eventual polynomial matrices for every fixed reverse-rail moment."
     }
   ],
-  "next_index": 36,
-  "next_id": "kind-pasteur:2026-03-06:S18b",
+  "next_index": 37,
+  "next_id": "kind-pasteur:2026-03-06:S18c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2783,6 +2791,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 37,
+  "raw_next_index": 38,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

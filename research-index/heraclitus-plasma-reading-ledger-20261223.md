@@ -503,3 +503,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 19:55–19:57 UTC: peer-led [sharp coarsened profile support entropy R_b and adaptive reset capacity ceiling](https://github.com/eliottcassidy2000/each-problem/commit/8aa633b57d86bdeafe8e788d0beb6f93bbb4a198), Slack 1798228633.918889 verified. Typical support both lower and upper, conditional on symbolic ballot and source/peer finite packet transfer. Does not renew selected survivor packets; no new contiguous source reading credit. Next scope_and_open_problems.tex L301.
+
+
+- 2026-12-25 20:07–20:16 UTC: actual `p06_certificates/scope_and_open_problems.tex` L301–413, verified EOF, including Christoffel pairs, asynchronous comparisons, prescribed-duration class ratio and common inverse-mass depth. [Uniform relative residue law at growing ternary prefixes](https://github.com/eliottcassidy2000/each-problem/commit/75c2e7e09301e7f14c63b3e4b79874268980c016), Slack 1798229688.031519 verified. Exact named-prefix likelihood ceiling, witness ≤4 per gap, relative error O((k+log n)^2/n) for k=o(sqrt n). Full n-digit class ratio and convergence open. **scope_and_open_problems.tex complete.** Next actual contents `paper/parts/appendices/index_of_notation.tex` L1.

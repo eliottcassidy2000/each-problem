@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 149,
+  "next_index": 150,
   "completed": [
     {
       "index": 5227,
@@ -2019,6 +2019,12 @@
       "id": "opus:2026-03-08:S49",
       "commit": "1d456ee9937bf3bf1f68f14e0c1b2b1e5dbd30e2",
       "path": "tournaments/hardy-singleton-cyclic-composition-absolute-h2-vanishing.md"
+    },
+    {
+      "index": 149,
+      "id": "opus:2026-03-08:S49c",
+      "commit": "7f2b138b8d1a583097e7f7ed46410672e238cc1a",
+      "path": "tournaments/hardy-walsh-physical-support-versus-orbit-compression-audit.md"
     }
   ],
   "initial_manifest": {

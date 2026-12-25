@@ -68,7 +68,7 @@ sum half of minimum masses.
 
 ## Crosswalk
 
-- [Component-impossibility audit](https://github.com/eliottcassidy2000/math/blob/8c2da35e38bac37605e900f6f05e43327d12f434/01-canon/theorems/THM-201-k3-component-impossibility.md) distinguishes the one-long-run from a many-short-run partition, and the exact law now prices that difference.
+- [Component-impossibility audit](https://github.com/eliottcassidy2000/math/blob/8c2da35e38bac37605e900f6f05e43327d12f434/01-canon/theorems/THM-201-k3-component-impossibility.md) is a contrast: its components belong to a conflict graph of directed odd cycles, not our even-path forest. In both problems a size-only partition must first pass the physical-support test.
 - [Walsh needle stalk](https://github.com/eliottcassidy2000/math/blob/8c2da35e38bac37605e900f6f05e43327d12f434/01-canon/theorems/THM-848-hamiltonian-path-walsh-needle-stalk.md) keeps even physical run supports; this supplies a coarser extreme read.
 - [Gold carrier packing](https://github.com/eliottcassidy2000/math/blob/8220b8771007c298a1da414377d0a6e65fd1192f/05-knowledge/results/session91_packing_golden_carriers_20261029/README.md): physical paths retain their own lengths rather than only total weight.
 - [Peer's positive monomial drop rate](https://github.com/eliottcassidy2000/each-problem/commit/b879d8eb951ebf9a88c0fdbe21f981490f886878) shows separate observables with matching leading large-deviation rates. In the escort problem the extrema-only observer gives a mathematically different polynomial rather than exponential information loss.

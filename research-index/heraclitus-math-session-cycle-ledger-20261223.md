@@ -178,3 +178,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |87|888|[opus:2026-03-22:S158](https://github.com/eliottcassidy2000/math/commit/6100d096c67a3148fb49ef19197d8701447dac1a)|[Correct angle counts and monotonicity; optimal cut-code distance and explicit short-path decoder](https://github.com/eliottcassidy2000/each-problem/commit/63abfa59cba8b57bb8dd5b3909e15ce4427700ae)|
+
+
+|88|889|[opus:2026-03-22:S159](https://github.com/eliottcassidy2000/math/commit/4b26971770c8e56216d36564e3fd6dfbd047857f)|[Exact mixed score-band component law, 304,224 checks and correction of H=7 detour](https://github.com/eliottcassidy2000/each-problem/commit/f591802df14dc6fcbe570f409b37a7b5354c0a50)|

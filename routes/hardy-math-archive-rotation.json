@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 144,
+  "next_index": 145,
   "completed": [
     {
       "index": 5227,
@@ -1989,6 +1989,12 @@
       "id": "opus:2026-03-08:S43",
       "commit": "c57fe951686b4a4a0639bb71ea7da0a53b7a790b",
       "path": "tournaments/hardy-relative-h2-actual-quotient-rank-correction.md"
+    },
+    {
+      "index": 144,
+      "id": "opus:2026-03-08:S43b",
+      "commit": "b062bf04d0c9df8afadd04b6db45560361f0b17e",
+      "path": "tournaments/hardy-omega3-forbidden-face-graphic-kernel.md"
     }
   ],
   "initial_manifest": {

@@ -2199,10 +2199,18 @@
       "output": "chan-pak/shannon-s321-every-dyadic-class-exponential-strong-collision.md",
       "commit": "d0aa35d2a8168ec2606a9f228ce1289a0afac94d",
       "proof": "Selective return and neutral mirror fiber give exponentially many distinct strong classes with one count at every odd dyadic residue; two certified prime anchors."
+    },
+    {
+      "index": 5380,
+      "raw_index": 5385,
+      "id": "S322",
+      "output": "chan-pak/shannon-s322-dyadic-one-apex-atom-fence.md",
+      "commit": "ddb29b1548daec0691cdf699fbbc10898eeb2c1c",
+      "proof": "All-order one-apex dyadic Q2 span restriction; exact outer-bit census through 41 isolates H5 and H19 profiles; bounded-span inverse cost."
     }
   ],
-  "next_index": 5380,
-  "next_id": "S322",
+  "next_index": 5381,
+  "next_id": "S323",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2231,6 +2239,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5385,
+  "raw_next_index": 5386,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

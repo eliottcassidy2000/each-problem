@@ -94,3 +94,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |54|855|[S20cj](https://github.com/eliottcassidy2000/math/commit/f2de508ae66c009843a8041705ad0f0bb456a46a)|[Blue-ratio collision at order seven, full rank and certified optimal energy ranks](https://github.com/eliottcassidy2000/each-problem/commit/739e5f177c9dad9768df164db142afa6830d6203)|
 
 |55|856|[S20ck](https://github.com/eliottcassidy2000/math/commit/ada5fd264881dec61e8ca7ff1240f06cd518fa7f)|[Three blue sampling laws and exact H=91 width fifteen](https://github.com/eliottcassidy2000/each-problem/commit/5652a24a094ec72499e4c0b2e1542ba5d1241287)|
+
+|56|857|[S20cl](https://github.com/eliottcassidy2000/math/commit/dee3a2b325cd61c390cffa537c2823e6a6f6c8ad)|[Exact marked broken-leg converse repair probability](https://github.com/eliottcassidy2000/each-problem/commit/eaef458799229aa0dbbe92efec830e73aa65aca5)|

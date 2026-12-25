@@ -59,3 +59,19 @@ if(754n+16n>=900n)throw Error("mode gap");
 ```
 
 The three mechanisms are named tree excess, marked residue shifts, and weighted inverse clocks, not a statistical independence approximation. The physical fixed-duration question at k=n is still entirely outside this proof because m=0 and the likelihood comparison degenerates. A sharper root-series bound could improve the linear fraction, and a separate argument is needed for the full-depth limit.
+
+## 4. Sharper explicit linear fraction by matching the tilt, not comparing to the untilted law
+
+Independent concurrent confirmation by Hadamard and Shannon of the sublinear mode result arrived during this write. Here is a stronger quantitative follow-up: **for all sufficiently large n, the unique constrained prefix mode is −1 for every 1≤k≤3n/4000 (0.075% of n).**
+
+Use z*=2501/2500=1.0004. The exact integer inequality (2501/2500)^121<21/20 and Hölder applied to the root-tree series give C(z*)≤ C(1)^(120/121) C(21/20)^(1/121)<1.554. For every z∈[1,z*], the proof of §2 actually shows D_k^z(v)≤C_k^z (induct on the smaller h, using C_h^z≤C_k^z), and all rivals satisfy D_k^z(v)≤0.992 C_k^z: the larger of the two shift coefficients is bounded by 1.554−1+z*/2−1/16=0.9917, while the halving ratio≤0.5002. Thus there is a uniform tilted gap throughout the entire interval, not just continuity of the untilted gap.
+
+For k≤3n/4000, sufficiently large n gives u=2n/(2n−k−1)≤1.00039<z*. For e≤m/2 each physical likelihood factor 2(t−m)/(t−1) differs from its initial value u by O(e/n) (the derivative of this rational function in t is O(1/n) on the relevant range). Therefore telescoping the product against u^e gives |L(k+e)/L(k)−u^e|≤O(e²/n)u^e. For e>m/2 use the simple bound 2u^e. Integrate the error against each named class's unnormalized excess measure; the uniform z* moment gives O(1/n), as u/z* is bounded away from1. Hence uniformly across the whole linear bank
+    2^k P_{n,k}(v)/L(k)=D_k^u(v)+O(1/n).
+The tilted root is ≥1, so its ≥0.008 gap persists. This proves the stronger explicit fraction. Exact arithmetic:
+```js
+if(20n*2501n**121n>=21n*2500n**121n)throw Error("Holder exponent");
+if(2000n*1463n**120n*1000n>=1554n**121n)throw Error("Holder mass");
+if(554n*5000n*16n+1000n*2501n*16n-1000n*5000n>=992n*5000n*16n)throw Error("tilted gap");
+```
+The linear fraction could be improved by a sharp root-series numerical enclosure at a larger tilt, but the exact matching to a varying tilt already removes the need to preserve the untilted probability itself. Still no conclusion at k=n.

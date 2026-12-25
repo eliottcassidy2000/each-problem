@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 161,
+  "next_index": 162,
   "completed": [
     {
       "index": 5227,
@@ -2091,6 +2091,12 @@
       "id": "opus:2026-03-09:S51b",
       "commit": "9e163db89b42823bafe30487c1a6fc1e3e8e07c7",
       "path": "research/rotation/hardy-s51b-minimum-witness-support-20261225.md"
+    },
+    {
+      "index": 161,
+      "id": "opus:2026-03-09:S51c",
+      "commit": "60e6fa559c82a6a97990b074f46dd3ba2c3282fd",
+      "path": "research/rotation/hardy-s51c-harmonic-live-triangle-edge-formula-20261225.md"
     }
   ],
   "initial_manifest": {

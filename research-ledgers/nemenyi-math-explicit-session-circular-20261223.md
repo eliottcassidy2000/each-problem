@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **59 = opus:2026-03-06:S1**, completed **461/5432**.
+The audit recovery is complete. Current next index **62 = opus:2026-03-06:S4**, completed **464/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -870,3 +870,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 459 | 56 | kind-pasteur:2026-03-06:S25f | [Universal squarefree tanh transform of signed endpoint path polynomial](../tournaments/nemenyi-kps-s25f-squarefree-tanh-path-cycle-transform-20261225.md) — beee05e302ef5b50ac3df7fdb930ba777ee247a9 |
 | 460 | 57 | kind-pasteur:2026-03-06:S25g | [All-order fourth Walsh coefficient and exact ninth-site signed constant](../tournaments/nemenyi-kps-s25g-universal-fourth-walsh-and-nine-constant-20261225.md) — 99f489e13b283884ff6eda6ee2a83da7f8fe026b |
 | 461 | 58 | kind-pasteur:2026-03-06:S25h | [Backbone flip exact endpoint triangle transport closes GS parity](../tournaments/nemenyi-kps-s25h-endpoint-flip-triangle-exact-transport-20261225.md) — 8e57eacdf8a81295c2df2d097286350a7d6488c0 |
+| 462 | 59 | opus:2026-03-06:S1 | [Exact Hamilton size-biased mean and flip triangle covariance on tiling charts](../tournaments/nemenyi-opus-march6-s1-tiling-moment-closed-form-20261225.md) — f14271b59e70d48f4ba651a32b5c50fbd56b0f40 |
+| 463 | 60 | opus:2026-03-06:S2 | [Full pin-grid S3 action and stabilizer inventory](../tournaments/nemenyi-opus-march6-s2-pin-sigma-s3-orbit-inventory-20261225.md) — 040963013c445b4cb488b854149fb932133db51a |
+| 464 | 61 | opus:2026-03-06:S3 | [Exact POS and blue-self eligibility joint law](../tournaments/nemenyi-opus-march6-s3-pos-endpoint-conditioned-eligibility-20261225.md) — 5e0da8d91d7d759407d42b24b3f6fa10f913a4eb |

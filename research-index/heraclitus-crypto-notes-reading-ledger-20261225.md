@@ -23,3 +23,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 15:24–15:26 UTC: actual `000001-threshold-ml-dsa/REQUIREMENTS.md` through EOF (build metadata, no instructions executed), and `SOUNDNESS.md` L1–90 plus L91–140 through EOF (named assumption/verification chain, model scope, finite loop bounds, limitations, records). [Pure graph probability: exact marginal certificate-route cut duality](https://github.com/eliottcassidy2000/each-problem/commit/f042901c9f62960e78dd15a5d3a04f3a07646d05), Slack 1798212364.633249, verified. No cryptographic security or implementation claim. Next unexamined pinned 000001 file, traverse immediate child directories; 000001 not complete.
+
+
+- 2026-12-25 15:37–15:49 UTC: actual notes/000001-threshold-ml-dsa/terms.md through EOF; L101+ empty. [Pure combinatorial large-block covering and private witness law](https://github.com/eliottcassidy2000/each-problem/commit/db0c0e92da7bb1ce4b026ae80fd73dc6c7952bb7), verified Slack 1798213732.666689. Next first unread mathematical file in directory queue. No protocol or security claim.

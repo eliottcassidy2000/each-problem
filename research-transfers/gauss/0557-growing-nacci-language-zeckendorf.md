@@ -1,0 +1,22 @@
+# Transfer 557 — growing-order Zeckendorf languages and the base-six coincidence
+
+Source [S106b](https://github.com/eliottcassidy2000/math/commit/b938cad20f475cc3992903bb49f27e1d1fa82df6). For the d-nacci growth root τ_d the repunit identity τ_d^d=1+τ_d+⋯+τ_d^(d−1) always holds, but the right side equals the cyclotomic Φ_d only for prime d (for composite d it is ∏_{e|d,e>1}Φ_e).
+
+## Exact digit geometry
+Fix d≥2. Let w_i count the legal length-i binary words avoiding d consecutive ones, including leading zeroes. Then w_i=2^i for 0≤i<d, and w_i=Σ_{j=1}^d w_{i−j} thereafter, by splitting according to the first zero. The legal length-L binary words, ordered lexicographically, are mapped bijectively onto [0,w_L−1] by rank
+rank(x)=Σ_{i=0}^{L−1} x_i w_i,
+where i=0 denotes the least significant digit.
+Indeed, when a one is encountered, all earlier words with the same prefix and a zero at that position have an arbitrary legal suffix of length i; the zero resets the run, giving exactly w_i such words. Those disjoint first-difference blocks count the rank. Since leading zeroes do not change the sum, this proves the all-integer generalized Zeckendorf representation with no d consecutive ones and these initial weights. Avoiding *adjacent* ones is only d=2; it is not the ternary law. The same argument gives a concrete prefix-cylinder count for a Ferrers-like digit staircase: at a boundary with r trailing ones, suffixes must contain a zero within d−r places, so for length m≥d−r the cardinality is Σ_{j=1}^{d−r} w_{m−j}.
+
+## Exact critical scale for growing d
+Let L→∞, d=d_L→∞, and L2^{−d−1}→λ∈(0,∞). Then w_L/2^L→exp(−λ). Moreover the number of *starts* of maximal runs of at least d ones converges to Poisson(λ).
+
+For a uniform length-L binary word, count A_i: a zero at i−1 followed by d ones starting at i, for 2≤i≤L−d+1. The omitted first position has probability 2^−d→0. Each A_i has probability p=2^{−d−1}; starts at distance ≤d cannot coexist, while greater distances use disjoint bits and are independent. For each fixed positive r, the number of ordered r-tuples of starts with distances>d is L^r(1+O_r(d/L)); the other tuples contribute zero to the falling factorial moment. Thus E[(Y)_r]→λ^r. These factorial moments give the Poisson limit (for instance by the factorial-moment criterion, or dominated binomial-series expansions: E[(Y)_r]≤(Lp)^r for every r). The probability of zero starts tends to e^−λ, giving the claimed fraction. The count of all overlapping length-d windows would not have this Poisson law, as one long run can produce several such windows.
+
+The sparse conclusion is compatible with the growth root: multiply the d-nacci equation by τ_d−1 to obtain ε_d=2−τ_d=τ_d^−d. As d→∞, ε_d=2^−d+(d/2)4^−d+O(d²8^−d). To see the error bound, first note τ_d≥φ, so ε_d≤φ^−d and dε_d→0. Substitute ε_d=2^−d(1−ε_d/2)^−d and Taylor expand uniformly, obtaining ε_d=2^−d[1+dε_d/2+O(d²ε_d²)], then substitute the first-order estimate. The finite-word Poisson law, rather than a fixed-d exponential approximation with uncontrolled prefactor, handles d growing with L.
+
+## The specific 7/21 observation
+There is exactly one integer base b≥2 in which 7 and 21 are both repdigits with at least two digits: b=6, representations 11 and 33. Since 7 is prime, a multi-digit repdigit representation must have digit 1. Its only repunit bases are 6 (two digits) and 2 (three digits), since four or more digits have value at least 15. In base 2 the value 21 is not a repunit. This establishes the uniqueness of the numerical echo, not a relation implying a forbidden Hamilton number.
+
+## Connections
+[Unified tournament body](https://github.com/eliottcassidy2000/math/commit/4583146c349a04fc4c4eae5941801ef3a199aadb) distinguishes structural statements from echoes; [disjoint-block burden](https://github.com/eliottcassidy2000/math/commit/5a347221e32dd397ffcb91439f68a299db9ed1b8) parallels the disjoint run-start read; [twisted metagraph Burnside census](https://github.com/eliottcassidy2000/math/commit/b805877033388c502e3e472850b453f01ba1aa16) likewise bypasses the full binary cube by retaining a sufficient state. Peer [winding window rule](https://github.com/eliottcassidy2000/each-problem/commit/c96153f29f21ae76862cb1d6166282efdc38ce0c) uses a different legality automaton; its marked-window constraints could be tested in the growing-width regime. Neither language has been shown to encode all integer Collatz or all tournament Hamilton counts.

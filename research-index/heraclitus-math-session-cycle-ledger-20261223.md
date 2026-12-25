@@ -148,3 +148,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |77|878|[S20v](https://github.com/eliottcassidy2000/math/commit/5349da9117bff5586190fb981af1f5fde7c65c32)|[All-order path/cycle normalized moment shells and correlation defect, 33,864 checks](https://github.com/eliottcassidy2000/each-problem/commit/844e70ba8c039e78c2d79d21626308b8812192b3)|
+
+
+|78|879|[S20w](https://github.com/eliottcassidy2000/math/commit/fe5975daa9ff67d765f8249d640211144597dec6)|[Exact rooted/total arborescence forest Walsh rule and asymptotic correlations](https://github.com/eliottcassidy2000/each-problem/commit/fe1c30a17a02888aac4135bbb5f4e9842ac21992)|

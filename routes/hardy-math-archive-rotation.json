@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 175,
+  "next_index": 176,
   "completed": [
     {
       "index": 5227,
@@ -2175,6 +2175,12 @@
       "id": "opus:2026-03-09:S52",
       "commit": "94e44af5697e5be6108c48d5b9b1e7484f6420d2",
       "path": "research/tournament-homology/hardy-paley-join-relative-odd-growth-20261225.md"
+    },
+    {
+      "index": 175,
+      "id": "opus:2026-03-09:S53",
+      "commit": "ba2e12c4c34fc47cc2f894709faf3e65319af4f9",
+      "path": "research/tournament-homology/hardy-paley-seven-apex-census-20261225.md"
     }
   ],
   "initial_manifest": {

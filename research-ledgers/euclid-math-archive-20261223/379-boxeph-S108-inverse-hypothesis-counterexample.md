@@ -1,0 +1,18 @@
+# Transfer 379 / Boxeph S108: the formal inverse hypothesis is false as written; repair its domain
+
+Source [S108](https://github.com/eliottcassidy2000/math/commit/c295d8b72342756486453f7c4a8cd7d50f57541f), specifically LRCMSplit.lean. The archived conditional theorem LRC14_of_INV is a valid implication if its supplied premise holds, but the exact universal premise is not a viable remaining conjecture. It asks for any positive indexed 13-family with no 1/13-lonely time to have one speed at least 13 times all others. There is a short counterexample even for distinct primitive positive speeds, not a formalization issue.
+
+Take V={1,...,13}. For every t the 14 circular points 0,t,...,13t contain a pair at distance <=1/14 (by summing circular gaps), and their difference is tested by V. At t=1/14 every tested distance is >=1/14. Hence M=1/14<1/13 exactly. But max speed / second max =13/12<13, so the actual INV premise is false. Moreover V is not covering as defined in S106 (modulus14 is absent), yet it has no 1/13-lonely time. This directly refutes the source sentence that no Lonely13 entails covering through14. It only forces divisibility for moduli<=13.
+
+There are eleven distinct primitive counterexamples to the dominance premise within the AP12-plus-one pencil: V={1,...,12,13m}, m=1,...,11. The [complete maximizing-time deck](https://github.com/eliottcassidy2000/each-problem/commit/54292ba92064bec7f56bc6eddafb88b95cb84779) gives M=m/(13m+1)<1/13 and largest-to-second ratio13m/12<13. (For m=1 the same formula equals 1/14.) None is an LRC counterexample. At m=12 the ratio reaches13. These examples validate the distinction between the stated universal premise and the narrower historical covering-plus-low-clearance research problem.
+
+**Corrected hypothesis and dependency.** Replace the inverse premise by
+
+  for every positive 13-family V with Covering_14(V) and no 1/14-lonely time,
+  there exists vstar with all other v_i <= vstar/13.
+
+Assuming the archived lower-order citation, the following proof is valid: if V already has 1/14 witness, done. Otherwise by sieve dispatch it is covering through14. Apply the corrected inverse premise, then the dominance bridge to obtain the required witness, a contradiction. The tight AP13 and the eleven counterexamples no longer enter. The weaker hypothesis is logically implied by the full LRC14 statement (it is vacuous on a true theorem); conversely together with the lower-case citation it implies LRC14. An assertion of dominance on every covering family with M<1/13 is stronger and is a distinct structural question; it does NOT follow merely from LRC14 existence. No equivalence to an external stronger inverse conjecture is asserted without proof.
+
+One may omit Covering_14 from the corrected hypothesis since no 1/14-lonely time already implies it; retaining it makes the intended domain transparent. This repairs the dependency at the precise proposition level. The historic Lean scripts were read, not recompiled or edited here. The source's conditional theorem does not become false because its antecedent is false, but the premise must never be reported as a plausible universal theorem or as the only remaining sound dependency.
+
+[Allikvere's external preprint](https://arxiv.org/html/2609.02604v2) claims existence for fourteen/fifteen total runners. Its validity would establish the corrected vacuous inverse on 13 moving speeds, not the archived false universal premise, and not a separate quantitative AP-rigidity statement. This is a semantic audit rather than a new LRC proof.

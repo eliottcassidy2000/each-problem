@@ -2287,10 +2287,18 @@
       "output": "collatz/shannon-s332-hidden-carry-split-and-eight-block-adjacent-highway-minimum.md",
       "commit": "9e2093a2a4d070c32b1efb8182fb12a584a71b2a",
       "proof": "Hidden-carry factored split search; exact least seeds for seven and eight 22-step adjacent highway blocks"
+    },
+    {
+      "index": 5391,
+      "raw_index": 5396,
+      "id": "S333",
+      "output": "chan-pak/shannon-s333-five-new-absolute-smooth-rails-5-and-13.md",
+      "commit": "a8a885d93d0248f094d0de1d0c1d66925d22fc7f",
+      "proof": "Five exact new absolute smooth rails 1+c·2^A3^B c=5,13,25,65,169; all-order interpolation and greedy predecessor chain"
     }
   ],
-  "next_index": 5391,
-  "next_id": "S333",
+  "next_index": 5392,
+  "next_id": "S334",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2319,6 +2327,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5396,
+  "raw_next_index": 5397,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

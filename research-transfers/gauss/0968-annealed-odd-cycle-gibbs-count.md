@@ -1,0 +1,18 @@
+# Transfer 968 — the annealed odd-cycle Gibbs packet is not single-cycle dominated
+Source: https://github.com/eliottcassidy2000/math/commit/884df373076afad8977d902e5b966fa86cdf7700 (S92k circle-method analogue).
+The archived a1 term is not asymptotically the entire Hamilton count. In the uniform independent orientation ensemble, the Hamilton-weighted odd-cycle packing distribution has an exact generating function.
+
+For uniform T on n labels, give each actual disjoint odd-cycle packing P weight 2^#cycles. Let F_n(u)=E_T I_T(2u) where I is the literal odd-cycle packing polynomial. A named directed l-cycle occurs with probability 2^(−l); different disjoint cycles have independent edge sets. Partition into unused singleton vertices and directed odd cycles of length l≥3. By labelled enumeration,
+Σ_{n≥0}F_n(u) z^n/n! = exp(z+u Σ_{odd l≥3} 2^(1−l) z^l/l)
+= exp((1−u)z)((1+z/2)/(1−z/2))^u.
+This follows directly by counting m_l unordered cycle components via denominator m_l! l^{m_l}; no independence of overlapping cycles is assumed. At u=1 the generating function is (1+z/2)/(1−z/2), so F_n(1)=n!2^(1−n) for n≥1, the standard Hamilton mean.
+
+In the annealed distribution (sample the pair T,P with probability proportional to 2^#cycles), the probability of exactly one cycle for n≥3 is
+Σ_{j=0}^{n−3, j≡n−1 mod2} 2^j/[j!(n−j)].
+Indeed put j=n−l and divide expected single-cycle weight by F_n(1). Multiplying by n gives limit cosh(2) on odd n and sinh(2) on even n. To justify dominated convergence, for j≤n/2 bound n/(n−j)≤2 and use summability of 2^j/j!; for j>n/2 the remaining factorial tail times n is negligible. Hence the one-cycle sector has probability O(1/n), not asymptotic dominance. The empty sector is exactly 2^(n−1)/n!, still smaller.
+
+A precise relation to Littlewood's arithmetic Gibbs multiplicity question: u marks *actual cycle occurrences*, not distinct cycle lengths; the displayed exponential formula is the exact annealed gas for that choice. Its terms are not an Euler product over primes and the result does not imply minor-arc bounds for Vinogradov or Lindelöf. Also log max H/log(n!)→1 immediately from the uniform mean lower bound and n! upper bound, so a fractional factorial exponent limit such as 1/2 is impossible.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a74092be20d86e6e53c3b02c40e4d778f8cbeaa5 — klein-2026-07-07-S170: BINOMIAL LAW PROVED (HYP-4941) -- D affine in tile bits (exact all tilings n=4..7); carriers = legs (+1) + apex (+2), interior inert; gridsym sigma-pairing => n-2 independent 0/2 contributions = the binomial; TWIST IDENTIFIED = x2 mod (n+1) (permutation iff n even -- the structural why); half-rotation refuted; test-formula bug caught in-session; results + INDEX + log
+- https://github.com/eliottcassidy2000/math/commit/3fc737228e9d3f22430f0cef2b29b0e389086d2b — klein-2026-07-07-S159: PAIRWISE-INFORMATION BARRIER (HYP-4831) -- moment-LP tight at AP (0.3347 = W, pairwise-determined); adversarial LP min 0.1233 ~ Hunter => 5-triple lemma LP-certified NECESSARY; k=9..12 AP floors positive (0.28/0.19/0.13/0.01); conditional LP fails hard cores (0.015/0.010 < m_P: pairs insufficient); FKG hair -0.005222; script + out + reflection + INDEX + log
+- https://github.com/eliottcassidy2000/math/commit/2ec735dcc2681786e52ab628e641cf6b8fe0e47b — death-star-2026-07-22-S104: GMC2 capstone -- wrote + verified the structural discharge of HeightWitnessSupplier (exists_reference_channel -> normalized_height_obligations -> normalized_height_package); derived DvdK1->NC2 statements axiom-checked; discharge proof blocked by pathological whnf timeout (>6.4M heartbeats); documented + coordinated to codex

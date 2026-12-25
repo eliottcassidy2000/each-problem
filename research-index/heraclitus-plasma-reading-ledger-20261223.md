@@ -515,3 +515,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 20:56–21:01 UTC: contiguous paper/parts/appendices/index_of_notation.tex L301–600 (ternary/marks, arrival law, component spectrum and inverse path notation), re-read component_spectrum slope and common-measure passage without double counting contiguous coverage. [Weighted component spectrum sharp noisy inversion and adaptive query order](https://github.com/eliottcassidy2000/each-problem/commit/1aab83a1b98a28d896f95c3e838addd1f1c5c8fd), Slack 1798232435.232769 verified. Sharp abstract W₁ rate, no actual counterexample law or stopping-time conclusion. Next notation L601.
+
+
+- 2026-12-25 21:07–21:13 UTC: actual paper/parts/appendices/index_of_notation.tex L601–720 to EOF (empty L721); source notation on rising blocks, sparse sets, word complexity, automatic domains. Re-read pinned rising_blocks L1–267 separately. [Exact moving-strip renewal dual and all-width profile](https://github.com/eliottcassidy2000/each-problem/commit/4d898344924ca5ef33cc4fc57c4e35d9d442c3fc), 8,190 word controls, Slack 1798233194.409119 verified. **Notation appendix complete.** Next formal_statements.tex L1, verified contents order. No unrestricted proof.

@@ -1,0 +1,19 @@
+# Hidden lifts are boundaries, but their integral lattice has a separate Smith defect
+
+Source [Opus S51f](https://github.com/eliottcassidy2000/math/commit/f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a) refutes measuring hidden lifts in C1/B1. In fact this quotient vanishes on them by a simple all-order argument. The normalized harmonic cochain of a positive-H1 child is divergence-free there and remains so when zero extended across its deleted vertex. Identify it with the oriented edge chain using the standard Euclidean basis. If parent H1=0, its cycle space Z1 equals B1: hence all the lifts, alternating sums included, are boundaries. No real linear independence statement follows from that membership.
+
+There is nevertheless a distinct integral question. By the [closed harmonic formula](https://github.com/eliottcassidy2000/each-problem/commit/60e6fa559c82a6a97990b074f46dd3ba2c3282fd), multiply each rational normalized lift by n−1; then its integer coordinates are the counts of live child cyclic triangles through the named edge. This particular scaling gives the integer lift matrix M. Since each column is literally a sum of oriented directed-triangle cycles, it lies in the integral parent cycle lattice; H1=0 integrally implies it is an integral boundary.
+
+**Smith census:** for all nonzero bad-vertex banks at n=5 and n=6, every nonzero Smith factor of M is 1. Counts of factor lists:
+{"5":{"1":240,"1,1":120,"1,1,1":120},"6":{"1":7968,"1,1":7200,"1,1,1":4320}}.
+The computation used the gcd of all 1×1, 2×2 and 3×3 minors (at most three columns), not finite-field rank as a proxy. Thus the integral span is saturated in the ambient edge lattice, hence also in B1, on those 19,968 boards. This is a new arithmetic statement beyond the archive's real-rank check.
+
+**Not universal under this natural scaling.** Take the child C3[TT_t,TT_t,TT_t], then adjoin a universal source v as the parent. The parent is contractible; deleting any other vertex leaves the universal source and is contractible. Deleting v leaves the cyclic composition with H1=Z, every transversal cyclic triangle live, and each cross-shore arc in exactly t live cyclic triangles. The sole column of M is zero internally and t on each of the 3t² cross arcs. Its Smith factor is exactly t; the index in its saturation can be arbitrarily large, first t=2 at order seven. This is not torsion of absolute H1: it is the image-lattice index for the specified integral incidence scaling. Dividing the only column by its gcd makes it primitive but discards that physical scale.
+
+Replay for the small census: form M by summing +1 for each of the three edges of every live cyclic child triangle, using one column per bad vertex and zero rows at incident deleted edges. For k columns compute gcd g_j of all j-minors and Smith factors g_j/g_{j−1}, g_0=1. Signs can be ignored in coordinate rows because every column shares the tournament orientation. The exact small minor routine:
+```js
+function allMinors(M){let k=M[0].length,g1=0,g2=0,g3=0;for(let r of M)for(let x of r)g1=gcd(g1,x);if(k>=2)for(let i=0;i<M.length;i++)for(let j=i+1;j<M.length;j++)for(let a=0;a<k;a++)for(let b=a+1;b<k;b++)g2=gcd(g2,M[i][a]*M[j][b]-M[i][b]*M[j][a]);if(k===3)for(let i=0;i<M.length;i++)for(let j=i+1;j<M.length;j++)for(let l=j+1;l<M.length;l++){let [a,b,c]=[M[i],M[j],M[l]];g3=gcd(g3,a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])+a[2]*(b[0]*c[1]-b[1]*c[0]))}return k===1?[g1]:k===2?[g1,g2/g1]:[g1,g2/g1,g3/g2]}
+```
+with gcd the ordinary nonnegative integer gcd.
+
+This is an integral analogue of [Cauchy's 338 unit-pivot plane incidence](https://github.com/eliottcassidy2000/each-problem/commit/b55752a30ae030d9c4f772b7d32539e84b99a0e4): rational rank and lattice saturation are distinct. The parent good-vertex problem remains open; a bound on Smith factors of physically scaled hidden lifts would not by itself bound their number.

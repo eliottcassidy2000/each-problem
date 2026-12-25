@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 159,
+  "next_index": 160,
   "completed": [
     {
       "index": 5227,
@@ -2079,6 +2079,12 @@
       "id": "opus:2026-03-09:S50",
       "commit": "cee88fff2566ba43a5b8d07a7ae2b4471f7861f2",
       "path": "research/rotation/hardy-s50-connected-matrix-bivariate-euler-20261225.md"
+    },
+    {
+      "index": 159,
+      "id": "opus:2026-03-09:S51",
+      "commit": "4cd453d23e9b1e01bf42d3bbfb5e571b45179fc7",
+      "path": "research/rotation/hardy-s51-bad-triple-flip-integral-redundancy-20261225.md"
     }
   ],
   "initial_manifest": {

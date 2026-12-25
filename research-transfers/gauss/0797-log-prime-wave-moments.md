@@ -1,0 +1,17 @@
+# Transfer 797 — Prime log-frequency waves have exact multiplicative moments
+
+Source 04cd2156fc6d9748e69c529966b1e53471b13d35 (S116n27) sonifies primes at log-proportional frequencies and amplitude p^(-1/2). No audio is needed for the mathematical question. The finite prime sum is a Dirichlet polynomial, not the explicit formula for prime counts.
+
+Let Z_P(t)=Σ_{p≤P} a_p exp(i t log p), arbitrary complex coefficients. For every positive integer r,
+ lim_{T→∞} T^−1 ∫_0^T |Z_P(t)|^(2r) dt
+ = Σ_{Σ k_p=r} (r!/∏ k_p!)² ∏ |a_p|^(2k_p).
+Expand both powers. The time integral tends to zero unless the products of the r primes on each side are equal. Unique factorization gives exactly the indicated equal multiplicity vectors. More precisely every unequal pair of products A,B≤P^r has |log(A/B)|≥1/P^r, so absolute finite-time error is at most (2P^r/T)(Σ|a_p|)^(2r). This bound keeps finite listening duration distinct from the asymptotic model; no assumption of independent frequencies at a chosen time.
+
+In particular second moment S=Σ|a|², fourth 2S²−Σ|a|⁴. For the real sinusoidal sum with real amplitudes the torus law is the sum of independent uniform-phase sine variables: variance S/2 and fourth cumulant −3Σ a_p⁴/8. This follows by the same exponential expansion for trigonometric polynomials (or the elementary equidistribution criterion since a nonzero integer linear combination of log p cannot vanish). For a_p=p^−1/2, the variance diverges logarithmically in the prime cutoff by Euler's divergence of Σ1/p, while the fourth cumulant stays bounded. The normalized real random-phase sum therefore tends to a standard Gaussian by bounded triangular-array Lindeberg. In the time interpretation this is the ITERATED limit T→∞ first at every finite P, then P→∞. It establishes no uniform simultaneous limit at a fixed listening duration, nor zero information for ζ or RH.
+
+With composite frequency labels n, the fourth observer instead counts all n1 n2=n3 n4, with weighted multiplicative quadruples. Prime-only labels give the trivial diagonal/swapped solutions above. However a set of prime powers p² at distinct primes has exactly the same number of multiplicative relations by multiplicative independence, so a quartic nonresonance test cannot certify actual primality. This is an exact difference between harmonic sound intuition and prime detection. No copyrighted music is fetched or reproduced in this mathematical analysis.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/88bc7eb9163ed0289bdfb7c54114aea9cf15c13c — kps-2026-06-27-S255: q-uniform Chebyshev equioscillation frame (HYP) + session-log + memory + reflection -- LRC(2q) tight = Chebyshev extremal on (Z/2q)* dim (q-1)/2 = mac-mini index (p-1)/2; unifies case split (THM-523 via units + census + floor)
+- https://github.com/eliottcassidy2000/math/commit/4b1b19b041a2b70e03fab73c6cd4b0c76530a48f — kps-2026-07-06-S35: HYP-4507 -- plateau + resonance ladder on slice {1,2,3,4,5,7,x}: M=1/6 plateau (opus HYP-4476 height-indep concrete), resonance at x=0 mod 6 (mac-mini HYP-4542 congruence) => closed-form ladder M=j/(6j+5) at t=(j+1)/(6j+5), lower bound proven; gap (1/8,2/15) catches EXACTLY ONE rung j=3 => x=18 mediant 3/23 at wall; corrects in-session isolation guess (refuted by {1,3,4,5,7,13,18}); reflection + 2 scripts
+- https://github.com/eliottcassidy2000/math/commit/655eb710d8869e07aa8cb89aaf8c775b0ecc67c7 — opus-2026-03-15-S72b: Walsh-β₁ connection + β₁≤1 investigation

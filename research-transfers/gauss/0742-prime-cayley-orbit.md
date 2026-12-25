@@ -1,0 +1,14 @@
+# Transfer 742 — Two prime Cayley reads force the unique 2,3,5,7 orbit
+
+Source https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6. The number portraits include twin prime sandwich {2,4,8}, the four-cycle Q orbit, and the consecutive pair of primes 2,3. Here impose a literal primality condition on two adjacent chart values, rather than attach characters to the numbers.
+
+Let Q(x)=(1+x)/(1−x). Take x=p/q with distinct positive primes p<q. Call a reduced positive fraction prime-paired when numerator and denominator are both primes. Then x and Q(x) are both prime-paired **iff** (p,q)=(3,7) or (2,5). Moreover these two are in the same projective Q orbit up to sign and reciprocal, so the four primes 2,3,5,7 supply the unique two-read orbit.
+
+Proof: If p,q odd, write c=(p+q)/2,h=(q−p)/2. gcd(c,h)=1 (any common divisor divides p,q), and c,h have opposite parity since c+h=q odd. Q(p/q)=c/h, c>h. If both prime, one is 2, but c>h and c≥4 exclude c=2. Therefore h=2, p=c−2,q=c+2 are primes with c. Every triple c−2,c,c+2 hits 0 mod3. The only way that member is itself prime is c−2=3 (c=3 would give p=1, c+2=3 impossible), hence c=5 and (p,q)=(3,7). If p=2, q odd, Q(2/q)=(q+2)/(q−2), already reduced because gcd divides4 and both odd. If both prime, q−2,q,q+2 prime; same mod3 argument forces q=5. Conversely Q(3/7)=5/2 and Q(2/5)=7/3. The projective Q orbit of 3/7 consists 3/7,5/2,−7/3,−2/5; taking absolute and reciprocal yields the other pair. No second orbit exists.
+
+More generally for any odd prime pair with gap 2h the reduced Q denominator is exactly h. Thus an integral Cayley read corresponds exactly to a twin-prime pair; gaps 4,8 give reduced denominator 2,4 respectively. Prime-paired *output* is much stronger than a rational read and forces the finite exception above. This is a complete cutoff for a two-chart *condition*, not for the existence of twin primes or Fermat primes. Hadamard's deep rail three-start exclusions similarly preserve the exact gap and not just the residue class, but the mod3 triplet obstruction here is unconditional.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/0110a98c1321db9b5853129aceda7a37f58191b0 — opus-2026-03-07-S35c7: session close — complete M Walsh formula + corrections
+- https://github.com/eliottcassidy2000/math/commit/7db9e431727337e2790006b5ed89c787825505b9 — kind-pasteur-2026-07-02-S11: LRCFarElementRate.lean (rate_core + length_inter_comb_near + toothClip_sum_near discharging opus hpartial + region form; all kernel-pure) + INDEX/log/letters
+- https://github.com/eliottcassidy2000/math/commit/522f514d0631aadb161317131569e1a31ea33f91 — klein-2026-06-30-S37 follow-up: n=12 spread->construction transition weakly confirmed (randomized probe finds no spread beating 12/133); rungs jump 2,2,4,4,3 (n<=11) -> n (n>=12); update HYP-3732 + session-log

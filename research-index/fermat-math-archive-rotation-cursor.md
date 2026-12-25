@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **760/7425**. Next expanded **6696**, base 1994 golden_eleven_third_gap_wheel_20261203. Wrap at 7424→0 until 5936.
+Completed **765/7425**. Next expanded **6701**, base 1999 golden_septic_paley_pollock_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -818,3 +818,8 @@ Completed **760/7425**. Next expanded **6696**, base 1994 golden_eleven_third_ga
 | 6693 | 1991 | four_ten_pair_sum_rigidity_20261203 | [Perfect exterior pair sums in all finite abelian groups](https://github.com/eliottcassidy2000/each-problem/commit/d4b19166bebc8198c1867abb9657efe1fe2e124b) |
 | 6694 | 1992 | fourth_power_sampling_and_counterexamples_20261203 | [Primitive Collatz token exchange and a 1/1533 physical exclusion](https://github.com/eliottcassidy2000/each-problem/commit/dc32a29ea72e2d12cdbe22774e7400e4449ff2b1) |
 | 6695 | 1993 | golden_colors_quintic_euler_20261203 | [All-power affine Frobenius moment pencil and minimal state](https://github.com/eliottcassidy2000/each-problem/commit/07275017a84d15e7d30cb7f30bb1d30a2838d931) |
+| 6696 | 1994 | golden_eleven_third_gap_wheel_20261203 | [Four-register mixed-line compiler and a representation-height bound](https://github.com/eliottcassidy2000/each-problem/commit/aa5277d5581f9bd946672e0ccf72e832335cf3f2) |
+| 6697 | 1995 | golden_moore_two_bank_number_system_20261203 | [Projective golden clock at arbitrary inert prime powers](https://github.com/eliottcassidy2000/each-problem/commit/d5474ca27ef562cbffd76f0704e85ff0c01a9b59) |
+| 6698 | 1996 | golden_prime_seams_20261203 | [Single-cycle automorphisms give a marked packing congruence](https://github.com/eliottcassidy2000/each-problem/commit/79f87b639077b9f1760e2c29c2b5006e78a36996) |
+| 6699 | 1997 | golden_quintic_recursive_colors_20261203 | [Rational Collatz compiler obstruction and nonliftable golden characteristic](https://github.com/eliottcassidy2000/each-problem/commit/0c9c62dc832d0ef635c8cbb7ba4d92dacfe67075) |
+| 6700 | 1998 | golden_return_restricted_sum_fibres_20261203 | [Fibonacci return fibres factor into discrete uniform run stocks](https://github.com/eliottcassidy2000/each-problem/commit/21e784ea16ff213c43e8aab8b7492adf1f831a4b) |

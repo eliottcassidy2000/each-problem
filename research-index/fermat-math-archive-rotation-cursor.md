@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **630/7425**. Next expanded **6566**, base 1864 chanpak_mod4_mod8_orbit_lift_20261202. Wrap at 7424→0 until 5936.
+Completed **635/7425**. Next expanded **6571**, base 1869 chanpak_residual_one_guard_rigidity_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -688,3 +688,8 @@ Completed **630/7425**. Next expanded **6566**, base 1864 chanpak_mod4_mod8_orbi
 | 6563 | 1861 | chanpak_fixed_width_from_below_20261202 | [Growing modulus below height](https://github.com/eliottcassidy2000/each-problem/commit/22346b9f42c85e065cf38ceeee1ee12fd409514e) |
 | 6564 | 1862 | chanpak_kakeya_flip_face_bits_20261202 | [Exact five-eighths path bit](https://github.com/eliottcassidy2000/each-problem/commit/0b4f8686d5ce4e544b24ff5abb84b207c5f4b1ef) |
 | 6565 | 1863 | chanpak_marked_product_switch_20261202 | [Ternary switch decoder](https://github.com/eliottcassidy2000/each-problem/commit/231fc0cb8163810a19fe4ed0b6171766c021452c) |
+| 6566 | 1864 | chanpak_mod4_mod8_orbit_lift_20261202 | [Full Moore adjacency Smith group](https://github.com/eliottcassidy2000/each-problem/commit/8848806693c4cfdae62f4db1cc5f6c6e3f474355) |
+| 6567 | 1865 | chanpak_modular_complete_protected_bridge_20261202 | [Joint tail residue controllability](https://github.com/eliottcassidy2000/each-problem/commit/359c746828aa5bc00473b95d553c28a831b99c4f) |
+| 6568 | 1866 | chanpak_prime_atoms_paired_septuples_20261202 | [Local residue prime-prefix richness](https://github.com/eliottcassidy2000/each-problem/commit/598df4a23dfa400892f6a1b13d5d167e7bf7d1d5) |
+| 6569 | 1867 | chanpak_reflected_two_guard_carry_20261202 | [Fixed guard monotone strip](https://github.com/eliottcassidy2000/each-problem/commit/d49c24ba7d4126062b9e494b7d3207ef26bfd7d9) |
+| 6570 | 1868 | chanpak_relative_euler_witness_gluing_20261202 | [Relative Lefschetz half-poset](https://github.com/eliottcassidy2000/each-problem/commit/8280956f4deb63c90ea95a0e051faf32d163bb8d) |

@@ -1,0 +1,13 @@
+# Transfer 752: exact chord covariance and the mod-three rebound
+Source: [S116k3](https://github.com/eliottcassidy2000/math/commit/33be08c15c095050cba1b5268bd27216b8b8928e), whose empirical adjacent prime-gap statistic is negative. Here is a separate exact arithmetic analogue for the chord function on consecutive integers, extending [the one-point law](https://github.com/eliottcassidy2000/each-problem/commit/0cb31c173999c59551b8a2714609afb2f0f4ed37).
+
+Let C(n)=prod_(odd p|n)(1+a_p), a_p=1/(p-2). For fixed h>=1, the limiting mean M=prod(1+a_p/p), and the limiting covariance has sign positive iff 3|h, negative otherwise. Precisely, E[C(n)C(n+h)]/M^2 = product over odd primes of (1+1/(p-1)^3) if p|h and (1-1/(p-1)^4) otherwise. In particular consecutive integer chord readings have strictly negative covariance. This is not the actual prime-gap time series.
+
+Proof. Truncate at y; CRT gives independent uniform residues. At p the two divisibility indicators have marginal 1/p and joint probability 1/p if p|h, 0 otherwise. Divide 1+2a_p/p+a_p^2 1[p|h]/p by (1+a_p/p)^2 to obtain the stated factors. Justify removal of truncation in L2: C(n)^2 expands as sum over odd squarefree d|n of b(d), b(p)=2a_p+a_p^2, with nonnegative coefficients. The tail of the mean-square difference is bounded by sum of b(d)/d over d having a prime>y, tending to zero since the Euler product converges absolutely. The same estimate for shifted n holds with factor (N+h)/N. Cauchy-Schwarz then gives the joint mean limit.
+
+If 3 does not divide h, the ratio is <=(15/16)exp(sum_(j>=2)(2j)^-3) <= (15/16)exp(1/32)<1. If 3 divides h it is >=(9/8)(1-sum_(j>=2)(2j)^-4) >=(9/8)(1-5/768)>1. The bounds use decreasing-function integral estimates. Thus higher prime factors cannot change the sign selected by the three-clock. This is a concrete shared-phase complement to Lagrange's [offset-dependent agreement law](https://github.com/eliottcassidy2000/each-problem/commit/9bab30ff10a8068db41d1877926b85b433f78b2d) (the latter is a prescribed-tape moment law, not the native prime sequence). Gilbreath uses actual consecutive prime gaps and remains open.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e0af296071170b03a8d0c3cbd7c47765e069830e — opus-2026-07-17-S338: close-out -- THM-955 cluster gap lemma + LRCClusterGap draft + HYP-7210 + session log
+- https://github.com/eliottcassidy2000/math/commit/7ea9560567016813c2b12b3278a3fb7b2e9dcc5b — death-star-2026-07-17-S40: THM-947 arc wire + batch close-out
+- https://github.com/eliottcassidy2000/math/commit/38ff5ca44c9f8070cbe18b47ea432c57689ec13d — codex-2026-06-21-S72: checkpoint L7 atlas and HYP-2732 guardrail integration

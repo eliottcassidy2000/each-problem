@@ -1,0 +1,16 @@
+# Transfer 961 — unique Bernoulli-denominator fixed point and local convergence
+Source: https://github.com/eliottcassidy2000/math/commit/3ac069aa23c52352bcbe4b2ad13c943da312cd6f (S9 numerical tower crossings).
+Define the arithmetic map V(n)=∏_{p prime, p−1|n} p. For positive even n this is the denominator of B_n by von Staudt–Clausen. The archive identifies 6→42→1806→1806. The mechanism is stronger than the initial Sylvester echoes.
+
+## Theorem
+V has exactly one positive integer fixed point, 1806. It has no nonconstant finite periodic orbit. For any starting positive integer, membership of every fixed prime in the iterated register eventually agrees with 1806; i.e. the squarefree iterates converge coordinatewise in prime-divisibility space. This does not prove that every orbit eventually equals 1806 as an integer.
+
+Proof: every V(n) is even squarefree. For a fixed point n, 2|n implies 3|n, then 6|n implies 7|n, and 42|n implies 43|n. Thus 1806|n. Direct divisor list of 1806=2·3·7·43 is 1,2,3,6,7,14,21,42,43,86,129,258,301,602,903,1806; among d+1 only 2,3,7,43 are prime (259=7·37,1807=13·139). Hence V(1806)=1806. If a different fixed n existed, choose its least prime factor p outside {2,3,7,43}. Since p−1|n, p−1 is squarefree and all its prime factors (strictly smaller than p) lie in the four-element set. Thus p−1 divides 1806, contradicting direct enumeration. This proves uniqueness.
+
+After the first step n_t is squarefree. Then for any prime p, membership of p in V(n_t) is false if p−1 is not squarefree; otherwise it is precisely the conjunction of membership bits of all prime divisors of p−1, each smaller than p. For p=2 the conjunction is empty and always true. Induct on the ordered prime list: the update for each p becomes constant one step after all its smaller dependencies stabilize, and the constant equals the corresponding bit of the known fixed point. This gives explicit stabilization by at most π(p)+1 steps for the bit p, or more sharply by the depth of its dependency tree plus one. In a finite periodic orbit, eventual constancy at every individual prime forces every member's membership bit equal to 1806, so the orbit is constant.
+
+The remaining obstruction to full integer convergence is a possible drifting sequence of ever larger active primes, which coordinatewise convergence cannot exclude. This exact finite-depth arithmetic dependency map is a more substantial structure than the retracted forbidden Hamilton cascade. It links the Sylvester local phase clock (transfer 951) with rooted support parity: a prime's local status is completely determined by smaller named factors, not by global size. No exactly-five-Fermat-prime conclusion follows.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5268de1cd863b2bbbe74994a8dda2fb834b13db3 — kind-pasteur-2026-03-14-S76: session close — GS product code, blueself, tiling coding theory
+- https://github.com/eliottcassidy2000/math/commit/71e813ebe1bc72b478663ad53ee2819dbe48516d — opus-2026-07-20-S437: WOWII-103 inflation/decoupling motif reflection + HYP-8625 (session letter)
+- https://github.com/eliottcassidy2000/math/commit/3ede41e9c5c51161f08ec61bb7e76fc39ff26a11 — opus-2026-07-20-S442: THM-1935 quaternion wall (universal decoupling threshold n=5) + invariants/monoids/orbits trilens reflection + HYP-8690

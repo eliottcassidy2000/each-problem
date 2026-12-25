@@ -1,0 +1,14 @@
+# 723 — Near-transitive spectral asymptotics: Lambert W outlier and Cauchy bulk
+
+Source [Opus S90b](https://github.com/eliottcassidy2000/math/commit/dc318274e8a5c263daf5a09b47364407144b79fa). The exact characteristic polynomial for the transitive order with its extreme edge reversed is p(λ)=λ^m(λ²+1)−(1+λ)^m, m=n−2. The archive's Perron growth n/3 is not asymptotically correct.
+
+Let w=W(m/2)>0 (Lambert W), X=m/(2w)=e^w. The positive root obeys
+ρ=X−w/[2(w+1)]+O(1/X).
+Proof: f(t)=m log(1+1/t)−log(1+t²) strictly decreases from +∞ to −∞, so has a unique positive zero, the Perron root by strongness. At X, m/X=2w=2log X; Taylor gives f(X)=−w/X+O(w/X²), and f'(X)=−(2w+2)/X+O(w/X²). On X±1, f''=O(w/X²). The sign change traps the zero in that interval and one Newton expansion gives the stated correction. Thus ρ~n/(2log n), and the leading additive correction tends to −1/2.
+
+The empirical measure of *all* eigenvalues has another exact limit: the vertical line Re λ=−1/2 with Cauchy imaginary scale1/2. Put z=1+1/λ. Since p(0)=−1, all λ are nonzero; z roots solve (z−1)²(z^m−1)=1, degree m+2. No root can have |z|≥2 for m≥2 by the modulus equation. For each ε>0 no roots have |z|≥1+ε for sufficiently large m, since |z−1|≥ε and |z^m−1| grows uniformly. No roots have |z|≤1−ε either: the limiting polynomial on that disk is −(z−1)²−1, whose zeros 1±i lie outside. Thus every z approaches the circle in modulus. At any fixed positive j and m sufficiently large, Newton sums of z^j are exactly 2, because the leading coefficients agree with z^m(z−1)². Their empirical moments tend to zero; radial concentration and trigonometric polynomial approximation imply angular equidistribution. Push forward by λ=1/(z−1), continuous except at one circle point of zero limiting measure; weak convergence follows by cutting out its arbitrarily small arc. For z=e^(iθ), λ=−1/2−(i/2)cot(θ/2), giving the claimed Cauchy law. The large Perron outlier is invisible to the bulk measure. This is adjacency spectrum, not the odd-cycle packing zero law.
+
+The [one-return packing zero bulk](https://github.com/eliottcassidy2000/each-problem/commit/c6d728fc7b34bb977605fc3981d1673667c02e84) has a different line and Cauchy scale; both arise through an explicit Möbius angular normalization, not identical polynomials. Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/cdd7bfc3579cf847905af71cfafd25fd02427e0a — opus-2026-03-16-S90bx: dual pair products — V*V=16,48,240; Bott duals product=20160=|A_8|; F*L=F(2n) is doubling
+- https://github.com/eliottcassidy2000/math/commit/a02268bf7df0254ad3c54342fe1f11656c09b33d — opus-2026-03-06-S18: DISPROVE real-rootedness at n=9; THM-025 counterexample
+- https://github.com/eliottcassidy2000/math/commit/4ffc7c04b1bb6503caaf8c5a9869b12c6a92567c — opus-2026-03-23-S273b: corrected wiggly = one tile flip, wiggly classes A,B,C per tile

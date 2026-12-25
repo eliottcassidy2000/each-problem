@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 123,
+  "next_index": 124,
   "completed": [
     {
       "index": 5227,
@@ -1863,6 +1863,12 @@
       "id": "opus:2026-03-07:S43",
       "commit": "efe8f9cbd39533ff97df29b035d6af0683a6cc31",
       "path": "tournaments/hardy-minimum-triangle-chain-sharp-good-deletion-count.md"
+    },
+    {
+      "index": 123,
+      "id": "opus:2026-03-07:S43b",
+      "commit": "c933dc5c2ff4d3aad33151240bbd8715770cfbbb",
+      "path": "tournaments/hardy-marked-run-palindrome-sharp-minus-one-multiplicity.md"
     }
   ],
   "initial_manifest": {

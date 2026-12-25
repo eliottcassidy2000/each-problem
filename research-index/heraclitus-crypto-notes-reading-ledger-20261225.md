@@ -29,3 +29,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 16:07–16:22 UTC: actual notes/000001-threshold-ml-dsa/map.md L1–100, classification atlas and conventions. [Pure homogeneous prefix-cover moments and dyadic boundary tariff](https://github.com/eliottcassidy2000/each-problem/commit/dbbedc8d2510b07d44d9d80fc2f1600fb695fbc8), 196,866 checks, Slack 1798215735.260119 verified. Next L101. No protocol or security claim.
+
+
+- 2026-12-25 16:37–16:55 UTC: actual notes/000001-threshold-ml-dsa/map.md L101–180 (evidence conventions, comparison staircase, following classifications). [Pure interval Pareto record-count dynamic program](https://github.com/eliottcassidy2000/each-problem/commit/70ef47e7a3cf8cd918c1fd549b90b11248affcb9), 55,986 checks, Slack 1798217708.840459 verified. Next L181. No security or implementation claim.

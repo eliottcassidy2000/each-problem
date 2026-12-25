@@ -90,3 +90,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |52|853|[S20ch](https://github.com/eliottcassidy2000/math/commit/987e006cff0165dd193b4fab2ebfe5bea1f9d183)|[Singleton interval correction and exact all-order H=3/5 edit path](https://github.com/eliottcassidy2000/each-problem/commit/934738c2157d6e09f2ff484443cee2dd74ce6541)|
 
 |53|854|[S20ci](https://github.com/eliottcassidy2000/math/commit/e895e97296c2ec0b3a348ae66c09b3423f83197a)|[Full second signed Burnside shell and fixed-order rare-event compiler](https://github.com/eliottcassidy2000/each-problem/commit/3b433289faef9ae6ec20c9e0042dcb59be649c20)|
+
+|54|855|[S20cj](https://github.com/eliottcassidy2000/math/commit/f2de508ae66c009843a8041705ad0f0bb456a46a)|[Blue-ratio collision at order seven, full rank and certified optimal energy ranks](https://github.com/eliottcassidy2000/each-problem/commit/739e5f177c9dad9768df164db142afa6830d6203)|

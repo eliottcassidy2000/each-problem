@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **650/7425**. Next expanded **6586**, base 1884 collatz_unit_contact_crowding_20261202. Wrap at 7424→0 until 5936.
+Completed **655/7425**. Next expanded **6591**, base 1889 fermat_signed_collatz_triangle_probe_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -708,3 +708,8 @@ Completed **650/7425**. Next expanded **6586**, base 1884 collatz_unit_contact_c
 | 6583 | 1881 | collatz_signed_modular_blind_probes_20261202 | [Sharp modulus ceiling for blind-return clocks](https://github.com/eliottcassidy2000/each-problem/commit/311edd67589dc72e1126b16728619ca19ac16b48) |
 | 6584 | 1882 | collatz_tournament_growth_floors_20261202 | [Two-port Hamilton lift and a prime obstruction for SCC digit carriers](https://github.com/eliottcassidy2000/each-problem/commit/204fe73f2f5a6113be7ec9cbff522d93f84582a7) |
 | 6585 | 1883 | collatz_two_tree_clocks_20261202 | [Nine-exit improvement of both inverse tree growth floors](https://github.com/eliottcassidy2000/each-problem/commit/299e7dc7c12899cb7eb4ef53cc9730894462d5b5) |
+| 6586 | 1884 | collatz_unit_contact_crowding_20261202 | [Sharper direction alphabet bound using signed lattice balls](https://github.com/eliottcassidy2000/each-problem/commit/31f6040a1e598a66f6f9c7743b6afb5316fad8bc) |
+| 6587 | 1885 | cullen_woodall_gaussian_affine_moore_20261202 | [All prime-norm Gaussian seed pair phases](https://github.com/eliottcassidy2000/each-problem/commit/6e0ac99670a6c2c7b4635d5506837da4d7a3d0b0) |
+| 6588 | 1886 | cyclic_triangle_dyadic_parity_register_20261202 | [Odd equal cyclic ports give a distinct exact dyadic phase law](https://github.com/eliottcassidy2000/each-problem/commit/1c69704b475fa520e1d94301279cf443fe192b72) |
+| 6589 | 1887 | decimal_49_94_chanpak_gap_itinerary_20261202 | [Exact individual decimal-shadow exit depth](https://github.com/eliottcassidy2000/each-problem/commit/a6afd639b04638cee2be05d96292d4242e44716b) |
+| 6590 | 1888 | fermat_f64_f1_quadratic_collatz_fractals_20261202 | [Exact first-return contraction and exceptional preimage at 5 and 7](https://github.com/eliottcassidy2000/each-problem/commit/b043bd9a80c8120f705d1124093789525093c3e9) |

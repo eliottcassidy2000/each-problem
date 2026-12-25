@@ -1,0 +1,23 @@
+# Sparse-even pure Pareto frontier: linear gaps suffice for both strict and equal slopes
+
+2026-12-25. Extends [Kaczynski's separated sparse-even theorem](https://github.com/eliottcassidy2000/each-problem/commit/a4414cbc0562c66cbf41735600a0f039dc0cbc0b). Ramanujan independently noticed the improved numerator 3^w2^e instead of 6^w2^e; his bound isolates every target cluster using O(e²) gaps. The following *cluster occupancy* argument avoids isolating targets in advance. It needs only O(e) target gaps and yields exp(Ω(√h log h)) genuine pure survivors, not merely the cubic-budget lower bound.
+
+Use source conventions: h=k+e, k odds, e evens, suffix-odd exponents c_1<...<c_e of the target and R_W=Σ_i 3^{c_i}/2^{c_i+i}. A pure strict smaller inverse-slope competitor with j≤k odds and f evens must have f<e, k-j<2e; equal slope requires j=k,f=e. Compatibility is R_W−R_V≡0 mod3^j. Let
+ C_e=ceil(log_3(2e·2^e)), L=2C_e+2e+1.
+Assume internal odd gaps c_{i+1}−c_i>3C_e and initial odd run k−c_e≥L. Then **no strict opponent and no distinct equal-slope opponent** in this source class.
+
+Proof: as in the source, sort signed terms from target and rival retaining repetitions and signs. For any consecutive cluster from exponent A through A+w, clear 2^(A+w+e) after factoring 3^A. Each term numerator is 3^d 2^(w−d+e−i), magnitude≤3^w2^e, with d=c−A. At most 2e terms, so a nonzero cluster has valuation ≤A+w+C_e, i.e. at most LAST exponent plus C_e. Partition the sorted list at every consecutive gap >C_e. A nonzero cluster before the last target-containing cluster must have valuation below the next cluster's first exponent, hence <j (the next cluster starts at or before c_e≤k−L<j). Earliest nonzero cluster cannot be canceled by any later term. Thus congruence forces every such earlier cluster to vanish exactly.
+
+**Occupancy charge:** a cluster with t target terms and r rival terms has at most (t+r−1)C_e span. For t≥2 the target gaps force span>3(t−1)C_e. If r≤t this contradicts t+r−1≤2t−1≤3(t−1), even at t=2 because the target inequality is strict. Hence every multi-target cluster needs r>t, solely from connectivity of its exponents; a zero single-target cluster needs r≥1. Target-free earlier clusters can only cost additional rival terms. Thus earlier target clusters require at least their total target count in rival terms. Since f≤e, the final target cluster has r≤t there. The occupancy charge implies t=1 and r≤1. Its largest exponent lies at most c_e+C_e; its valuation if nonzero is at most c_e+2C_e≤k−2e−1<j. It therefore also vanishes, forcing r=1. Summing across target clusters gives f≥e, contradiction for strict rivals. For equal slope all target clusters must have exactly one term of each sign (multi-target clusters strictly exceed their available budget), no rival terms outside. Exact cancellation 3^c/2^(c+i)=3^d/2^(d+r) then gives c=d and i=r, hence the original word. This argument requires neither random primes nor an arbitrary assumption that the final cluster is small; its smallness follows from the global occupancy budget.
+
+## Strict-only improved guard
+If only strict smaller slopes are being excluded (not distinct equal-slope ties), replace >3C_e by >2C_e and L by 2e+1. For t≥2 and r≤t−1, span≤2(t−1)C_e contradicts the guard. Every earlier zero target cluster needs r≥t; since f<e, the last target cluster has r≤t−1, forcing t=1,r=0. Its sole term has valuation c_e<j, contradiction. This weaker certificate does not guarantee uniqueness in an equal-slope fiber, so use the stronger guard for the named Pareto frontier count.
+
+## Exact count and asymptotic
+Required number of odd letters for the stronger guard is Q_e=L+(e−1)(3C_e+1)=(3e−1)C_e+3e. For h≥Q_e+e the source weak-composition count gives
+ N_e(h)≥binom(h−Q_e,e).
+C_e=(ln2/ln3)e+O(log e), Q_e=(3ln2/ln3)e²+O(e log e). Take e=floor((1−1/√ln h)√(h/(3ln2/ln3))). Then h−Q_e≫h/√ln h and binom(h−Q_e,e)≥((h−Q_e)/e)^e. Consequently
+ log N(h) ≥ [1/(2√(3ln2/ln3))+o(1)]√h ln h.
+The leading coefficient of this lower bound is approximately 0.3634. For strict-only guard Q'_e=(2e+1)+(e−1)(2C_e+1) = 2(e−1)C_e+3e, giving coefficient 1/(2√(2ln2/ln3)) if counting strict survivors, not unique equal-slope words. Both stronger than any fixed log² bank. This is a theorem about pure compatible arithmetic rivals; no claim that the physical smallest seed survives an enlarged mixed bank or eventual descent.
+
+Next target: can the occupancy charge be adapted to mixed competitors with extra odds and an initial ternary scale, or can one construct a universal changed-prefix root splice on these separated families? The exact pure frontier is merely the obstruction to fixed unchanged-context libraries.

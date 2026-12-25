@@ -1,0 +1,7 @@
+# Binary axis height distribution
+
+Archive transfer 6791, base 2089. Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_height23_growth_1873_20261204/README.md.
+
+In the source's streaming suffix (or fixed x comparison-row) with nonzero slope A and core height h, consider H_y=C+Ay+hF(y)+b[y odd], y uniform on [0,2^m). The rectangle identity with a split at k=floor(m/2), B=2^k, y=iB+j gives uniform error O(2^{-k}+2^{-(m-k)}) after dividing by 2^m: H_y/2^m=(i/2^(m−k))(A+h Q(j)/B)+O_{A,h,b,C}(2^{-k}+2^{-(m-k)}). F(i)≤i,F(j)≤j. Independent uniform i,j give independent uniform [0,1] limits U,V for i/2^(m−k),Q(j)/B. Hence the limiting law is U(A+hV). Its density is log((A+h)/max(A,z))/h for 0<z<A+h, zero elsewhere. The qth moment, q≥0, is ((A+h)^(q+1)−A^(q+1))/(h(q+1)^2). In particular mean A/2+h/4, variance ((A+h)^3−A³)/(9h)−(A/2+h/4)^2. This is a sharp macroscopic gain law for a literal comparison row, not a distinct height count; atoms can have collisions even though the limiting distribution is continuous. The rectangle inverse is the corresponding finite exact construction. In the strong tape case padding outside the core may be removed without changing H. The normalization keeps the absolute address as well as its inversion phase, unlike the archived modular bank alone.
+
+Status: exact restricted model/proof; not an unrestricted Chan–Pak, Moore, or Fermat-prime theorem.

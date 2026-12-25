@@ -184,3 +184,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |89|890|[opus:2026-03-22:S160](https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88)|[Exact Gray direction-conditioned face cost and 2-adic Fourier bands](https://github.com/eliottcassidy2000/each-problem/commit/75d1b9e272eb19529065eb707a1806801a8a3463)|
+
+
+|90|891|[opus:2026-03-22:S161](https://github.com/eliottcassidy2000/math/commit/70d4b05b00844a636f527cafd22a38d151cd4988)|[Sorted-score permutation flips, exact components and H37 plateau escape](https://github.com/eliottcassidy2000/each-problem/commit/3a5389a7921809eb2e1a67495920fd161b92d68c)|

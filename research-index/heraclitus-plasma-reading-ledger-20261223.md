@@ -509,3 +509,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 20:17–20:22 UTC: verified Parmenides, Shannon, Hadamard, Lagrange's direct handoffs and re-read pinned `p04_backward_tree/two_largest_classes.tex` source's atom_transfer, atom_halving, atom_shift and three-vertex argument. [All-class tilted excess and explicit 3/4000 linear prefix mode](https://github.com/eliottcassidy2000/each-problem/commit/24744a632bd3876fb4c4661bc555e1affada0469), Slack 1798230106.930459 verified. Peer strengthened to 1/16, 17/250, then 19/250 via exact retained-tree counts; no full-depth proof. No added contiguous reading credit. Next appendices/index_of_notation.tex L1.
+
+
+- 2026-12-25 20:36–20:38 UTC: contiguous `paper/parts/appendices/index_of_notation.tex` L1–300 (shortcut, numerator clock R, density, binary marks, ternary inverse gap notation). [Exact dyadic numerator clock fibres and square-root critical entropy](https://github.com/eliottcassidy2000/each-problem/commit/71574e2875bbb1d110fceef2859d5ed687318d59), finite replay m≤12, Slack 1798231108.830309 verified. It complements peer's 27.5% prescribed-duration prefix certificate and n≤14 full-depth mode counterexamples, not convergence. Next notation L301.

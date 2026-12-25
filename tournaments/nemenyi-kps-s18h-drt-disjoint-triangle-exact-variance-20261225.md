@@ -1,0 +1,13 @@
+# S18h: DRT disjoint-triangle gap is exactly the edge-codegree variance
+
+Source [S18h](https://github.com/eliottcassidy2000/math/commit/61a2d8f2c59990a7d90871794b4e452c9486c3cf). Let T be regular odd order n, t directed triangles, r triangles through each vertex, lambda_e triangles through each unoriented edge e. Regularity fixes t=n(n²−1)/24 and r=(n²−1)/8: the directed triangles through v correspond to arc from its outshore to inshore, counted using common degree. Write o_j for unordered distinct triangle pairs intersecting in j vertices (j=0,1,2); no j=3 because support uniquely determines a triangle. Then
+o0=binom(t,2)−n binom(r,2)+sum_e binom(lambda_e,2).
+Count vertex intersections o1+2o2=n binom(r,2), and o2=sum_e binom(lambda_e,2). Since sum_e lambda_e=3t, the mean lambda is (n+1)/4.
+
+For n≡3 mod4, compare any regular T with a doubly regular tournament D (if exists). Its lambda_e=(n+1)/4 for every edge, by subtracting common outneighbors from regular degree. Conversely equality of all triangle edge counts forces common outneighbors uniform and hence DRT. Exact gap:
+o0(T)−o0(D)=1/2 sum_e(lambda_e−(n+1)/4)^2.
+Thus DRT minimizes disjoint triangle pairs, with rigidity. For n≡1 mod4, lambda is integral with half-integer mean; the variance sum is at least number of edges /4, equality precisely when all codegrees are the two adjacent integers. This is a lower bound even without existence of the equality configuration.
+
+More strongly the [regular exact five-cycle identity](https://github.com/eliottcassidy2000/each-problem/commit/7f00585e5ad1b450e2794b29b8bbc0720fab0832) for c5+2o2, together with o0−o2 constant above, gives c5+2o0 constant on the regular class. Hence the apparent c5 increase in DRT cancels its disjoint-triangle loss *exactly* in H's weighted odd-pack expansion. At order seven the entire remaining distinction is c7: H(T)−H(D)=2(c7(T)−c7(D)). For P7 versus carousel, c5=42 vs28, o0=7 vs14, c7=24 vs17; cancellation of the first two terms is 28−28, leaving H difference 14. This refines “alpha1 dominates alpha2”: on regular7 it is specifically the spanning seven-cycle count that decides.
+
+The assertion all five-site P7 cards are regular is false: every pair deletion gives score (1,2,2,2,3) by the [two-point DRT card ledger](https://github.com/eliottcassidy2000/each-problem/commit/4e96d225e95113130097665db2ac0362eadc2741). They instead are isomorphic by arc transitivity and each has two directed Hamilton cycles, giving 42. At higher order c5+2o0 stays fixed, but many extra terms arise. This explains why the peer's [Paley/interval seventh-cycle gap](https://github.com/eliottcassidy2000/each-problem/commit/87f70945f69f88c5f57cf003bc92fd90a79537bd) is relevant yet not sufficient for H-extremality.

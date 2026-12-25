@@ -2967,10 +2967,18 @@
       "output": "tournaments/shannon-transfer-370-paley-cyclic-steiner-obstruction-20261225.md",
       "commit": "a3d724317242d3dcb716ac48653e3a2ce9305a4d",
       "proof": "Paley BIBD triangle-pair count; cyclic Steiner factorization reduces to doubled zero-sum hypergraph; prime31 algebraic mod3 special-color budget obstruction, even fractional, six exact perfect matchings. Transfer symmetry prior solved."
+    },
+    {
+      "index": 63,
+      "raw_index": 64,
+      "id": "opus:2026-03-06:S5",
+      "output": "tournaments/shannon-transfer-371-drt-cross-shore-spectrum-20261225.md",
+      "commit": "fe6ba93fc5f18dc917434e1fc4f3e5ad30b63cd0",
+      "proof": "Exact cross-interface singular polynomial from deleted adjacency spectrum, uniform full rank a(a+1)<2N; direct Collatz minus-one duration crossover 75d08e655acaf6ac6c8789d6e7c2ab9f957653dd"
     }
   ],
-  "next_index": 63,
-  "next_id": "opus:2026-03-06:S5",
+  "next_index": 64,
+  "next_id": "opus:2026-03-06:S6",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2999,6 +3007,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 64,
+  "raw_next_index": 65,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

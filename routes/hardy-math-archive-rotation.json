@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 204,
+  "next_index": 205,
   "completed": [
     {
       "index": 5227,
@@ -2349,6 +2349,12 @@
       "id": "opus:2026-03-12:S62b",
       "commit": "78475dc3bfb40bc774de25e25fc616bf20f721f3",
       "path": "research/hardy-archive-0390-exact-finite-chord-noise-crossover.md"
+    },
+    {
+      "index": 204,
+      "id": "opus:2026-03-12:S62c",
+      "commit": "bbaf8bf86f0117f3e76920e4aaaa66adf22ca8d3",
+      "path": "research/hardy-archive-0391-chord-cube-barrier-exact.md"
     }
   ],
   "initial_manifest": {

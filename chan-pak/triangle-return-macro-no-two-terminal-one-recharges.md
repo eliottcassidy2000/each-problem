@@ -1,0 +1,19 @@
+# Two consecutive return–triangle macros cannot keep terminal-one by arbitrary re-marking
+
+This extends the [original-root macro transfer](https://github.com/eliottcassidy2000/each-problem/commit/a583b0481cbb5c7beb130e7d3080d525e20f0ea2). Let M(L,z) be the right-return followed by a triangle at the return site. Concretely it appends a new directed cycle y→b→w→y; every old vertex beats the three new ones except y→z. On a strong nontrivial input L, no new vertex has exactly one terminating Hamilton path in M(L,z). If a vertex t anywhere in the old L does have that property after the first macro, applying a second macro at t produces a tournament with **no** terminal-one vertex, irrespective of how we choose the following root. This concerns two adjacent uses of this precise macro, not interleaved unrelated gadgets.
+
+## Endpoints after one macro
+
+For any old vertex t (including z), the exact end count is
+`E_t(M(L,z))=Σ_P H(L−V(P))`,
+where P ranges over directed simple paths in L from z to t (only the singleton path if t=z). Indeed if a whole Hamilton path ends in L, it must use its three new vertices in the order b,w,y immediately before z; y→z is the only possible return, and none of the new vertices can occur earlier in a separate segment that exits without using this return. The old prefix and old suffix are thus exactly the two factors. In particular E_t=1 iff the simple directed path is unique and its complement is transitive (or empty). We only use that any complement has at least one Hamilton path, and that any complement containing a directed triangle has at least three.
+
+For the new vertices, paths ending at y or b are at least H(L): append respectively b,w,y or w,y,b to any old Hamilton path. Paths ending at w are at least H(L)−E_z(L): append y,b,w to every old path not ending at z. A Hamilton cycle in the strong old shore gives at least two paths not ending at z by rotation. Thus any terminal-one mark t of the first macro lies in the original L.
+
+## No second terminal-one mark
+
+Write T=M(L,z), and suppose t∈V(L) is the chosen seam for M(T,t). The new vertices of the second macro have at least two terminal paths by the above argument, because T is also strong. Consider an endpoint v in T. If v is in the first added triangle, there are at least two directed simple paths in T from t to v: for t≠z all three triangle vertices are entered directly or via their predecessor; for t=z the two contacts to b,w still give two routes to each vertex of the triangle. Thus the end sum for the second macro is at least two.
+
+If v lies in the original L and there is a t→v path touching the first added triangle, its entry point in L cannot be z, because the exit is y→z and repetition is forbidden. Reroute the entire excursion between that entry point and z either through just y or through b,w,y; both are valid and distinct. If no such path touches the triangle, any directed path from t to v inside L leaves the entire first added triangle in its complement. It consequently contributes at least three to the end sum. The same holds for the singleton t=v. Therefore no vertex of the second macro has terminal-one.
+
+Historical lenses: [three-face join residue](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L10603-L10610) motivates retaining the named residual carrier; [flat-extension atom certificate](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L32834-L32840) suggests counting distinct witnesses rather than only their aggregate; [locally transitive solved face](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59127-L59134) stresses the scope of the exact classification.

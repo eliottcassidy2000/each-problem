@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **770/7425**. Next expanded **6706**, base 2004 growing_abc_prime_repair_20261203. Wrap at 7424→0 until 5936.
+Completed **775/7425**. Next expanded **6711**, base 2009 metagraph_colored_flow_cycle_packets_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -828,3 +828,8 @@ Completed **770/7425**. Next expanded **6706**, base 2004 growing_abc_prime_repa
 | 6703 | 2001 | grh_prefix_hall_signed_metagraph_20261203 | [Exact bounded-delay Hall deficiency and the nonlocal interval ledger](https://github.com/eliottcassidy2000/each-problem/commit/20ec73946a12951cab16e4e367e8ae35fa4c17b3) |
 | 6704 | 2002 | grh_shared_reservoir_products_20261203 | [Optimal shared-reservoir compiler for all higher score jets](https://github.com/eliottcassidy2000/each-problem/commit/db4eb60e54a03f27f83ac317d9d8b6448334112b) |
 | 6705 | 2003 | grh_triangle_invisible_score_compiler_20261203 | [Fixed-mark higher jets and a sparse guarded Collatz latency tariff](https://github.com/eliottcassidy2000/each-problem/commit/e34a428f9aa1e17da8ab33f9f75386c2b702dd44) |
+| 6706 | 2004 | growing_abc_prime_repair_20261203 | [Sorted multicolor transport and exact exponent collisions](https://github.com/eliottcassidy2000/each-problem/commit/fd854c7a7e1e31df682f01d38a5032bcc9b07cfc) |
+| 6707 | 2005 | holtz_tournament_port_pipeline_20261203 | [Minimum seam height and observable quotient](https://github.com/eliottcassidy2000/each-problem/commit/9d87d9caade20fd8e7c9a6549df3405e6e2095e3) |
+| 6708 | 2006 | integer_decomposition_geometry_20261203 | [Integral simplex digit law has a non-Gaussian limit](https://github.com/eliottcassidy2000/each-problem/commit/eb85b2bdf550e5f5600bcf9b769b0c2bb7a85c89) |
+| 6709 | 2007 | isp_open_path_kernel_wilson_growth_20261203 | [All-order marked apex interference from open path kernels](https://github.com/eliottcassidy2000/each-problem/commit/a11cca9b3a06a7da299b178c284b02c9729b2260) |
+| 6710 | 2008 | marked_simplex_rotation_20261203 | [Perron critical window with unequal physical copy stocks](https://github.com/eliottcassidy2000/each-problem/commit/507b778ff6a889f6d629e15b1f74747655343444) |

@@ -1,0 +1,25 @@
+# Transfer 783 — Chebyshev/Lucas prime-chain local admissibility and prescribed composite rungs
+
+Source opus:2026-03-16:S90by: https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac. The dyadic Lucas chain 3,7,47,2207,4870847 breaks its consecutive-prime run at rung five (4870847=1087*4481). This alone does not show every later rung composite; indeed the stated factorization is squarefree, so the partial Fibonacci product remains squarefree there. We use the actual iteration f(x)=x²-2 with variable seed, not a claim about the fixed Lucas seed 3.
+
+## Local exact schedule
+For any odd prime q let b=max(v2(q-1),v2(q+1)). At time j>=0, f^j(x)=0 has exactly 2^j simple roots modulo q iff j<=b-2, and otherwise none. Moreover no seed can have two distinct zero times modulo q, since 0→-2→2→2 and q odd. Each root lifts uniquely to q^e for every e>=1.
+
+Proof: over F_(q²) write x=z+z^-1. Then f^j(x)=z^(2^j)+z^(-2^j). Roots arise precisely from z of order 2^(j+2) (the equation z^(2^(j+1))=-1). The trace x lies in F_q iff z^q is z or z^-1, so such z lie either in F_q^* or the norm-one cyclic group of order q+1. Exactly one of q±1 has 2-adic valuation b>=2. There are 2^(j+1) elements of order 2^(j+2) if available; inversion pairs give 2^j distinct x. At a root, all earlier iterates are nonzero, so derivative 2^j times their product is nonzero modulo q; Hensel gives unique lifting.
+
+Consequently for finite T>=0 the probability that a uniform residue seed modulo q has no zero among times 0..T is exactly
+    1 - [2^(min(T+1,b-1))-1]/q.
+It is strictly positive for every q: 2^(b-1)<= (q+1)/2. For q=2, odd seeds avoid zero forever. For a finite prime bank the product of these factors is the exact avoidance density over complete CRT periods. At q^e, the probability a prescribed time j has valuation at least e is exactly 2^j/q^e when the time is available. The valuations at different rungs at the same prime are mutually exclusive, not independent; across different prime coordinates they are independent under a full CRT-period sample.
+
+## Consecutive-prime chains are locally admissible, yet arbitrary finite failure schedules occur
+Each polynomial f^j(x) is irreducible over Q: its roots are traces z+z^-1 of primitive 2^(j+2)th roots of unity; these have degree 2^j, equal to the monic polynomial degree (j=0 is x). Thus any finite collection f^0,...,f^T is an admissible collection of distinct irreducible positive-leading polynomials, with no fixed-prime obstruction. The conjectural simultaneous-primality prediction would be infinitely many such prime starts for any fixed T; **we do not prove that prediction**.
+
+Unconditionally, for every finite set J of positive times and every choice of positive integers e_j, there exist infinitely many prime seeds a such that
+    v_{q_j}(f^j(a))=e_j
+at prescribed distinct auxiliary primes q_j≡1 mod 2^(j+2), with q_j chosen first independently. Indeed choose finitely many distinct such primes by Dirichlet. At each q_j pick a simple root of f^j and lift to q_j^e_j; among its q_j lifts to q_j^(e_j+1), exactly one remains a root, so choose any other. Because j>=1 this residue is nonzero modulo q_j. CRT gives an integer seed class coprime to the product of the q_j^(e_j+1), and Dirichlet gives infinitely many prime seeds in that class. At all other times the corresponding q_j does not divide the chain. For sufficiently large a all selected iterates exceed q_j^e_j and are composite. In particular every finite string of next-rung failures can be forced even while the seed is prime. This makes clear that a composite cutoff is not a universal consequence of the doubling law, nor can a finite modulus bank forbid arbitrary length prime chains when the seed varies.
+
+Replay: all odd primes q<=79, widths q and q², times 0..7, enumerate every seed residue and compare zero-time histogram; 336 exact counts match. Examples: q=7 ->(1,2,0,...), q=17 ->(1,2,4,0,...), q=31 ->(1,2,4,8,0,...). The proof of the full schedule is independent of replay.
+
+Three archive lenses: [finite Fourier-to-Omega profiles](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df) separates local count from a global prime claim; [primitive failures infinite](https://github.com/eliottcassidy2000/math/blob/04c3f085591d54c6fc6cb6ebd8751024757b02df/01-canon/theorems/THM-1060-primitive-failures-infinite.md) motivates forcing a literal failure class; [Vitali measure-zero witness wall](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57866-L57878) distinguishes a density and a pointwise result. Peer [Chebyshev synchronized CRT count](https://github.com/eliottcassidy2000/each-problem/commit/5e643fc6219f0c73f0b4e9c65cd08b06ac9b087c) handled a common hitting time; the present proof obtains the full mutually exclusive time and valuation schedule and uses it to construct actual prime seeds with any prescribed subsequent finite failures.
+
+This does not resolve fixed-seed Lucas prime infinitude, the five Fermat primes, or Collatz.

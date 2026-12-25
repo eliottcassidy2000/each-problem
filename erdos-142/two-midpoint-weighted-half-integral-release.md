@@ -1,0 +1,23 @@
+# Two removable midpoint centers: weighted half-integrality and the sharp 4/3 repair gap
+
+Continue the [two-shore append formulation and six-point gap](https://github.com/eliottcassidy2000/each-problem/commit/56d2273d827ea4ced6105f86b2b992b50a5bd9e2). Fix AP-free named candidate lists L,R in the separated bands, individually released from the same retained parent. Assume at most two distinct old midpoint centers occur among their cross-shore conflicts. All constraints are triples (x,c,y) with x+y=2c. We allow arbitrary nonnegative deletion costs on the centers and the candidate sites.
+
+**Result.** Every vertex of the standard weighted covering relaxation (site variables nonnegative; center variables between 0 and 1) is half-integral. Integral weighted repair costs at most 4/3 of its fractional optimum, sharply. Moreover the cover is integral for every weight vector exactly when the cross-shore graph has no three-edge path component.
+
+## Physical path cutoff
+
+Edges of a single midpoint color are a matching. Alternating between the two midpoint reflections gives a nonzero translation by 2(c₂−c₁) every two moves, with sign fixed along an oriented alternating path. Thus no cycle occurs; any path with at least four edges places three consecutive translates on one shore, impossible since that shore is AP-free. Every component is a path of at most three edges or a singleton. This uses AP-freeness of each *named* candidate list, not just the two-center coloring.
+
+## Fractional vertices
+
+Let r_j=1−z_j for the center deletion variables z_j. Then an edge of color j asks u_x+u_y≥r_j; the r_j lie in [0,1]. If neither r_j equals 1, the common scaling of all r_j and all site variables gives a two-sided feasible direction unless all variables vanish. Thus at a nonzero vertex at least one r_j is 1. Keep that coordinate fixed. On any component of tight edges, site values propagate as alternating sums from a zero site. A tight component without a zero site has a nonzero alternating perturbation and cannot occur at a vertex (this includes isolated sites). If the other r_j is strictly between 0 and 1, some tight path between two zero sites must force it: otherwise vary that r_j and solve on each component from one pinned zero; all additional pins remain consistent, and inactive inequalities stay inactive for small perturbation.
+
+The path has length at most three. Its two zero endpoints require respectively r_color=0, r₁=r₂, or 2r_color=r_other. The only interior possibility is r_j=1/2, with a three-edge path. Therefore every r_j and every propagated site value is half-integral. In fact no site value can exceed 1 at a vertex: it would have no binding incident inequality. The same argument proves integrality when no length-three component exists.
+
+## Rounding and sharpness
+
+Take a half-integral optimum. Keep the weight-one variables as deletions. Every not-yet-covered triple has at least two half-valued sites, on different parts of the tripartition (left, center, right). Of the three ways to discard the half-valued sites in two parts, the cheapest costs at most 2/3 of their total weight. Together with weight-one sites this is at most 4/3 of the fractional optimum. A length-three path has two same-color end edges and one middle edge of the other color. The corresponding three clauses pairwise meet in distinct sites and have no common site; the old literal six-site example has integral cost two and fractional cost 3/2. If other components exist, assign their shore sites cost zero; hence any length-three component witnesses failure of integrality for some weights. Conversely absence of that component makes all vertices integral as above.
+
+Replay of the geometric cutoff: width six, N=24, all AP-free subsets of each of [−12,−6) and [30,36), and all a<b in [8,15]. All 44,800 combinations give path components of length at most three; the maximum three occurs. For a cover, the linear proof applies to the released sublists and does not require the larger replay lists to be released.
+
+Three archive lenses: [anchored gap subsets](https://github.com/eliottcassidy2000/math/commit/c25c3a62ac35235b96577575c48e9a70df1a53b3) retain exact named endpoint distances; [the dodecahedral cuff double](https://github.com/eliottcassidy2000/math/commit/12990671b75180477e70756b43697d6f270bbebd) preserves a side annotation before gluing; [the second quartic shell](https://github.com/eliottcassidy2000/math/commit/fff751e1102415aa82fbe95088f77a90bbc9b291) likewise distinguishes a named small obstruction from a scalar defect. This says nothing about how often actual extremizers have cheap covers, more than two active midpoint centers, or either signed mean.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 242,
+  "next_index": 243,
   "completed": [
     {
       "index": 5227,
@@ -2577,6 +2577,12 @@
       "id": "kind-pasteur:2026-03-14:S73",
       "commit": "ad7fcf379f519a7fa7caf5b506a57b62a6524df2",
       "path": "tournament-hamilton/hardy-s73-full-fugacity-fourier-even-forest-formula.md"
+    },
+    {
+      "index": 242,
+      "id": "kind-pasteur:2026-03-14:S74",
+      "commit": "06e1f07c9ec4c3eb718b3ff8405d560d6dcf1f7f",
+      "path": "tournament-hamilton/hardy-s74-covering-radius-and-sublevel-connectivity.md"
     }
   ],
   "initial_manifest": {

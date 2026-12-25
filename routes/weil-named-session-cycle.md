@@ -657,3 +657,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 320/5415 · index 4965 · 2026-10-30 main S120 (pinned 7aa86d85) · 0a139c881b4274ad2b9a7a11834be4e5ea15182d · exact normalized 231 sixth/eighth moments, rational norm fences 22/35 imply nonlinear bank loses minima of every even moment ≥4; 1024 rows and 15 independent literal controls. Slack 1798161428.587509.
 
 - 321/5415 · index 4966 · 2026-10-31 main S121 (pinned 7aa86d85) · 780398aecf891a0c9295d6c0027346941b4723b3 · exact all-B C5 composition capacity rows 5,6,7, least period eight, first threshold one; 360 recurrence values and 192 residue inequalities. Slack 1798164255.715719.
+
+- 322/5415 · index 4967 · 2026-10-31 main S122 (pinned 7aa86d85) · a94fa724ec4f19ea3c966ad60c2f4f28b87b133f · exact C5 composition capacity rows 9–12, period16 threshold1, finite positive dual cutoff 56/61/73/39, 320 capacity values and 4880 root checks; S122 credits prior rows5–8. Slack 1798164367.944239.

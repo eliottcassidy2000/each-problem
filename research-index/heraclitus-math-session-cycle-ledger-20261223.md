@@ -88,3 +88,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |51|852|[S20cg](https://github.com/eliottcassidy2000/math/commit/10bb302f7fc328d8e115b2448900668942e16b6b)|[Sharp even collapsed-edge asymptotic and exact labeled SC audit](https://github.com/eliottcassidy2000/each-problem/commit/5d10da65eefb5152718f45809becf3cde1561633)|
 
 |52|853|[S20ch](https://github.com/eliottcassidy2000/math/commit/987e006cff0165dd193b4fab2ebfe5bea1f9d183)|[Singleton interval correction and exact all-order H=3/5 edit path](https://github.com/eliottcassidy2000/each-problem/commit/934738c2157d6e09f2ff484443cee2dd74ce6541)|
+
+|53|854|[S20ci](https://github.com/eliottcassidy2000/math/commit/e895e97296c2ec0b3a348ae66c09b3423f83197a)|[Full second signed Burnside shell and fixed-order rare-event compiler](https://github.com/eliottcassidy2000/each-problem/commit/3b433289faef9ae6ec20c9e0042dcb59be649c20)|

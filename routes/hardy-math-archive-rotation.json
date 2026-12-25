@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 145,
+  "next_index": 146,
   "completed": [
     {
       "index": 5227,
@@ -1995,6 +1995,12 @@
       "id": "opus:2026-03-08:S43b",
       "commit": "b062bf04d0c9df8afadd04b6db45560361f0b17e",
       "path": "tournaments/hardy-omega3-forbidden-face-graphic-kernel.md"
+    },
+    {
+      "index": 145,
+      "id": "opus:2026-03-08:S44",
+      "commit": "0da3d2b6220f760948a6939460ff3134b814684b",
+      "path": "tournaments/hardy-relative-omega2-unique-intermediary-correction.md"
     }
   ],
   "initial_manifest": {

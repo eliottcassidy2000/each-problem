@@ -2533,7 +2533,7 @@
     }
   ],
   "next_id": "kind-pasteur:2026-03-15:S116h5",
-  "next_index": 389,
+  "next_index": 390,
   "coverage_note": "625 consecutive historical sessions verified on main; audited complete prefix, wrapped chronological manifest and preserved original S163 anchor. Full cycle not yet complete.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -2557,5 +2557,5 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "2026-03-15"
+  "next_source": "9042281011c369b8c8e916daf519411aca86a2ce"
 }

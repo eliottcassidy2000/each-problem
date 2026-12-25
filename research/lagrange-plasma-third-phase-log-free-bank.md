@@ -1,0 +1,19 @@
+# A log-free linear-size third-phase bank by interpolation
+
+2026-12-25. This answers the question in [Heraclitus's sparse digital-pair note](https://github.com/eliottcassidy2000/each-problem/commit/e19bca0e271da939b70a27d629faf9cdaa2c5489). It uses a different observer: a tensor product net with nonuniform integration weights, rather than an equal-weight discrepancy bank. Only third-phase point values are queried.
+
+Use the same fixed period P, short arc h<P/2, and smoothing 0<δ<P/2−h. Let f=ν*Uniform[-δ,0], so ||f||∞≤δ⁻¹ and Var(f)≤2δ⁻¹ on the circle. Put B(s,t)=∫f(z)f(z+s)f(z+t) dz. The actual convolution gives a second-variation bound in each coordinate, uniformly in the other. Indeed for fixed t, B(·,t) is a circular convolution of f with the reflection of g_t(z)=f(z)f(z+t). Distributional differentiation twice can put one derivative on each factor. Var(g_t)≤2||f||∞Var(f)≤4δ⁻². The convolution of the two finite signed derivative measures has variation at most their product; hence
+```
+sup_t ||D_s² B(·,t)||_TV,  sup_s ||D_t² B(s,·)||_TV  ≤ 8 δ⁻³.
+```
+This does not require a classical second derivative, and works for atomic underlying ν as well. B is continuous even for those inputs because translations of f are continuous in L¹.
+
+On any periodic one-dimensional mesh of largest gap ρ, let I denote linear interpolation. For a continuous function G with measure second derivative, ||G−IG||₁≤ρ² ||D²G||_TV/8. On each cell [a,b] the difference has zero boundary values and is the Green potential of its second-derivative measure. The integral of the absolute Green kernel for a pole u is (u−a)(b−u)/2≤(b−a)²/8. Sum over cells; atoms on knots do not hurt because the kernel there is zero. For B use interpolation I_s I_t from its measured tensor grid. The first difference B−I_sB costs ≤Pρ²δ⁻³ in L¹. For I_s(B−I_tB), at each s the convex interpolation averages two t-sections, whose L¹ norms are each bounded by ρ²δ⁻³; integrate in s. Perturbing each measured value by ≤e_B changes the resulting interpolant by ≤e_B everywhere because its weights are nonnegative and sum to one. Therefore
+```
+||B−B̃||_1 ≤ 2Pρ² δ⁻³ + P² e_B.
+```
+Integrate each bounded clipped mixed-moment test exactly against this bilinear interpolant. No factor depending on moment degree enters, and the error holds even for any bounded measurable test of sup norm one, not just the displayed mixed powers.
+
+For a convergent denominator q, take m=floor(sqrt q). Snap the m equispaced points in each coordinate to the first q actual shifts, at circular distance ≤3P/q. The m snapped points are distinct for q sufficiently large and their max gap is ≤P/m+6P/q. Query their tensor product: at most m²≤q joint reads, and the uniform integrated-moment error is O_{P,δ}(e_B+1/q), with **no logarithm**. The common bound follows from the density interpolation, not from claiming smaller star discrepancy for a two-dimensional equal-weight set. Apply the existing [anchored moment inverse](https://github.com/eliottcassidy2000/each-problem/commit/fba59db0cfcd87e91c8425e808cda88d79a6dd53) with this common error. This neither gives an optimal lower bound nor improves the asymptotic logarithmic conditioning exponent of that moment inverse.
+
+Archive parallels: [tail shape completion](https://github.com/eliottcassidy2000/math/commit/c7c3b7a98a64a50256411364fa45c077b61baf0a) requires controlling the unsampled shape, here via variation of derivative; [fractional-base fibers](https://github.com/eliottcassidy2000/math/commit/667096e303b485bff4861a4d8849595133dbc354) distinguishes analytic interpolation from a literal intermediate object, here a virtual interpolant versus actual named reads; [zero-loss flip census](https://github.com/eliottcassidy2000/math/commit/c38103dccdb333fe2a03f192ff855a203056cd95) retains the endpoint constraint after adding neutral pieces, here the cell's zero endpoint error is what gives a second power of its width.

@@ -1,0 +1,13 @@
+# Archive S7: the first imperfection is an antihole at seven
+
+Source [Opus S7](https://github.com/eliottcassidy2000/math/commit/f3a02a719c899c5d52ea60c684c5944133a95fee). Its perfectness claim through order seven missed antiholes. Below conflict vertices are named directed odd cycles, and edges represent common physical sites.
+
+For n≤6 every cycle of length 5 is universal in the conflict graph, and the disjointness graph of triangles is a matching (a triple has at most its unique complementary triple). Thus the conflict graph is a complete graph minus a matching, plus universal vertices, and perfect.
+
+At n=7 choose cyclic indices modulo 7 and arcs with steps +2 and +3 (complete the seven ±1 arcs arbitrarily). The seven triangles C_i={i,i+2,i+4} are directed, since the cyclic steps are 2,2,3. They are disjoint exactly for indices differing by ±1. Their conflict graph is the complement of C7, with clique number 3 and chromatic number 4. This proves failure of perfectness at exactly seven.
+
+More strongly every ordered seven-cycle in the triangle disjointness graph at order seven has this shape after labeling. Each physical vertex can occupy at most three of the seven cycle positions, since consecutive positions correspond to disjoint sets. There are 21 incidences; hence every physical vertex occupies exactly three positions. A maximum independent set of C7 is of the form {i,i+2,i+4}. Let m_i denote how many vertices realize this pattern. Each triangle has three sites, so m_i+m_{i-2}+m_{i-4}=3. Subtract the equation shifted by two: m_i=m_{i-6}, forcing all m_i=1. Relabeling gives the displayed triples (reverse indices if desired).
+
+Their orientations have only one common sign: the pair {i,i+2} belongs to C_i and C_{i-2} and both triangles use it in the same direction for forward orientation. The step-two graph of triangle indices is connected. Consequently the 14 step ±2,±3 arc choices are forced by one sign, while the seven ±1 arcs are independent. On a fixed named antihole chart exactly 2^8=256 tournaments realize it. This counts charts, not distinct isomorphism classes or unlabeled tournaments supporting any chart.
+
+The seven-antihole is distinct from the eight-site five-hole or nine-site claw. Roots of I(Omega,x) need not detect it: a seven-site board has independence number at most 2. Our result concerns graph perfection, not a root obstruction. The [old five-hole transfer](https://github.com/eliottcassidy2000/each-problem/commit/e2a35156cef9d1cd823630400b7846fb579c3626) used a single triangle reversal to alter perfection; this classification gives a literal support bank for the obstruction.

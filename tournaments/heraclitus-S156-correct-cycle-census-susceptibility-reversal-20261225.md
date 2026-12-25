@@ -1,0 +1,23 @@
+# S156: corrected all-cycle census, fugacity susceptibility reversal and sharp root-based envelope
+
+Actual chronological session index886 raw887: [S156 source and output](https://github.com/eliottcassidy2000/math/commit/486932e800b1cb1d3aefcab481c9e735c00ad0ab). Its cycle enumeration breaks after the first directed cyclic ordering on each support, hence counts supports rather than named cycles. It also speculates monotonicity of I'(2)/I(2) and a lossless score channel at order five. Correct literal definition I=Σ α_j x^j counts disjoint named directed odd cycles, modulo cyclic rotation only. H=I(2). [Hardy's all-order quadratic root equality classification](https://github.com/eliottcassidy2000/each-problem/commit/a7e94e309637dd0ac83fe1bce5b271e3c639768e) is prior; no duplicate claim of that theorem here.
+
+## Corrected census
+Independent least-vertex cycle enumeration and subset endpoint Hamilton DP agree I(2)=H on all 1,024 order-five and 32,768 order-six labeled tournaments. At order five there are seven distinct polynomial values (constant or linear); at order six **27 distinct polynomials**, not the archived 24. Seven H values collide across distinct polynomials: 9,17,23,29,33,37,45, with respectively 2,2,2,2,3,2,2 different polynomials. This is a collision of the scalar evaluation, not a counterexample to H=I(2).
+For (A,B)=(α1,α2) at order six, the complete labeled inventory follows as rows [A,B,H,multiplicity,least witness bitmask] where bit order is lexicographic i<j, 1 means i→j:
+```json
+[[0,0,1,720,0],[1,0,3,960,2],[2,0,5,2160,4],[4,0,9,2880,8],[2,1,9,80,87],[5,0,11,1440,12],[6,0,13,1440,73],[7,0,15,2208,18],[8,0,17,720,16],[6,1,17,720,83],[9,0,19,1440,20],[11,0,23,1440,24],[9,1,23,1440,81],[12,0,25,1440,89],[11,1,27,480,80],[12,1,29,2160,154],[10,2,29,720,153],[13,1,31,1440,146],[16,0,33,480,88],[14,1,33,1440,156],[12,2,33,720,145],[16,1,37,1440,148],[14,2,37,2160,144],[16,2,41,720,280],[19,1,43,1440,344],[20,1,45,240,1332],[14,4,45,240,408]]
+```
+Only (A,B)=(2,1) is nonconstant double-rooted at this order (80 boards, agreeing with prior theorem). No need to appeal to a claw-free assertion for quadratic polynomials.
+
+## Exact susceptibility reversal
+χ=I'(2)/I(2)=(A+4B)/H at degree ≤2. Among the 27 polynomial types, there are exactly 86 ordered strict reversals H_A<H_B but χ_A>χ_B. For example mask80 gives I_A=1+11x+x², H_A=27, χ_A=5/9; mask88 gives I_B=1+16x, H_B=33, χ_B=16/33. Under an ordinal join no directed cycle crosses an SCC cut, so I multiplies and log derivatives add. Taking m copies gives H_A^m<H_B^m but χ reversal gap 7m/99. At equal H, masks8 and87 have polynomials 1+4x and (1+x)², both H=9; χ=4/9 and 2/3, so arbitrary m-copy joins give equal H=9^m and χ gap 2m/9. These are actual tournaments at every order 6m (singleton padding allowed). Thus neither monotonicity nor H alone determines the exact derivative even far from n=6.
+
+## Sharp conditional envelope for negative-real-rooted packing polynomials
+If a packing polynomial has degree d≥1 and only negative real zeros, write I(x)=Π_i(1+t_i x), t_i>0. Set p_i=2t_i/(1+2t_i); the fugacity-2 random packing size is distributed as a sum of independent Bernoulli variables of these probabilities, exactly as is seen from its probability generating function I(2z)/I(2). Thus M=E size=2χ, variance V=Σ p_i(1−p_i) (the actual derivative of M with respect to log fugacity), and H=Π(1−p_i)^(-1).
+At fixed H and d,
+  (1−H^(-1))/2 ≤ χ ≤ (d/2)(1−H^(-1/d)),
+  V ≤ M(1−M/d).
+The lower follows by union bound or product expansion (strict for d>1); the upper from concavity of 1−exp(−y) for y_i=log(1+2t_i), sum y_i=log H. Variance bound is Cauchy. The upper equalities hold iff all t_i equal. As I has integer coefficients, equality implies t_i=t is a positive integer: t=α1/d rational and t^d=α_d integral. Conversely I=(1+tx)^d attains both upper bounds (some t,d are not realizable by a tournament; d repeated identical packing-number-one SCCs are an exact realization whenever one such SCC has t cycles). At d=2 the exact tournament equality classes are Hardy's prior result. No claim all tournament packing polynomials are real-rooted at higher degree. These envelopes correct the source's informal fragility interpretation with a precise mean/variance distinction.
+
+Replay (least vertex fixed, do NOT terminate after first cyclic traversal): for each bitmask build out[], DFS paths starting v only adding u>v, count each odd length≥3 path closing to v, accumulating count per support bitmask. Sum these counts A; sum products for unordered disjoint support pairs B at n≤6. Verify H by subset-endpoint DP. Count all type pairs by cross multiplication of (A+4B) and H. The above inventory and 86 inversion count are exact.

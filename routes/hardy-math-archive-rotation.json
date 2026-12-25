@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 147,
+  "next_index": 148,
   "completed": [
     {
       "index": 5227,
@@ -2007,6 +2007,12 @@
       "id": "opus:2026-03-08:S45",
       "commit": "6bf504a1ef9410bc648aece6106bb311f13e53cd",
       "path": "tournaments/hardy-arc-flip-omega3-distant-bridge-tariff.md"
+    },
+    {
+      "index": 147,
+      "id": "opus:2026-03-08:S48",
+      "commit": "00f9a567adc8d3c3e3ae13a1c696f7d3c94922f2",
+      "path": "enumeration/hardy-a002854-eulerian-graph-bounded-cycle-low-bit-shell.md"
     }
   ],
   "initial_manifest": {

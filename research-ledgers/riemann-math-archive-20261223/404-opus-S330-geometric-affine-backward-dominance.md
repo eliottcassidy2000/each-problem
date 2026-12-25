@@ -56,7 +56,7 @@ In particular choose Q=6,D=8,A=3000023. The actual integer speeds have gcd1, no 
     B5 ≥ 161/2592 − 17160·8/3000023
         = 9782611/598158432 > 0.016.
 
-This is an explicit nonenumerative escape at base6, with exact size and error. The maximum speed is 6,530,397,073,993,736. It is not an improved small-scale witness over transfer403; it is an analytic family certificate that never enumerates O(max speed) teeth. For Q divisible13, the torus comparator instead has *exact* independent margin 35035/371293. Choosing D sufficiently large compared with the desired absolute Y threshold and A much larger than D Q^12 gives a family of literal Y-clean progressions: for q≤13 and gap r, qD(Q^r−1)<a_i/2 ensures nearest p=qQ^r and remainder qD(Q^r−1). Taking A on a congruence class coprime to D and D(Q−1), and avoiding 13 divisibility as required, gives primitive examples. This last construction has no minimal-height claim.
+This is an explicit nonenumerative escape at base6, with exact size and error. The maximum speed is 6,530,397,073,993,736. It is not an improved small-scale witness over transfer403; it is an analytic family certificate that never enumerates O(max speed) teeth. For Q divisible13, the torus comparator instead has *exact* independent margin 35035/371293. Choosing D sufficiently large compared with the desired absolute Y threshold and A much larger than D Q^12 gives a family of literal Y-clean progressions: for q≤13 and gap r, qD(Q^r−1)<a_i/2 ensures nearest p=qQ^r and remainder qD(Q^r−1). Choose D coprime to 13(Q−1), and impose A≡1 mod D, A≡1−D mod (Q−1), A≡0 mod13 (CRT). Then gcd(A+D,A(Q−1))=1 and all speeds are nonzero mod13, so these are primitive examples. This last construction has no minimal-height claim.
 
 ## 4. Exact replay
 

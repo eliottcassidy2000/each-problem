@@ -21,7 +21,7 @@ For 0<alpha<=1 this is 2 alpha phi(1). This is TV, not squared distance or varia
 
 ## Proof
 
-Use the [universal read-graph wedge tail](https://github.com/eliottcassidy2000/each-problem/commit/c521d8f08739ca5c5cc2cc04f0a6ef055a9d3eb) from transfer 554. For signed outward row sums s_v and degrees d_v, set
+Use the [universal read-graph wedge tail](https://github.com/eliottcassidy2000/each-problem/commit/c521d81c184a482c3033896943d450be36b36fb3) from transfer 554. For signed outward row sums s_v and degrees d_v, set
 ```
 S= sum_v (s_v²-d_v)/2, W=sum_v binom(d_v,2).
 Z_G-1 = -2S/(n)_2 + R,  ||R||_2=O(W/n^4).

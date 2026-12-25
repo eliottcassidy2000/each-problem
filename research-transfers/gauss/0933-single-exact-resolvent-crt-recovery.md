@@ -1,0 +1,14 @@
+# Transfer 933 — one exact rational resolvent read reconstructs bounded spectral multiplicities
+
+Source https://github.com/eliottcassidy2000/math/commit/1402defccec269f7f45f9ecc2e0116076ad39573 . S91d identifies the rational trace resolvent as a ghost of the spectrum. Between real poles it takes every real value (strict monotonicity), but the assertion that it takes every rational value on rational inputs is not generally true: 1/z+1/(z−1)=1 has irrational roots (3±sqrt5)/2. Rational input does imply rational output, which is the forward direction used here.
+
+Let A have eigenvalues in a known finite set of distinct integers k_i, i=1..d, with unknown nonnegative integer multiplicities m_i<=B. The trace resolvent R(z)=sum m_i/(z−k_i) is exact rational at rational z away from poles. There exists a single explicitly constructed integer z at which the rational value R(z) determines every m_i, regardless of missing modes. No recovery of eigenvectors is implied. For a rational eigenvalue grid use a known common denominator to rescale A and z. This is an exact arithmetic observer, not a low-bit complexity claim.
+
+Choose distinct primes p_i>max(B,max_{j,l}|k_j−k_l|,2). By CRT fix integer z satisfying z≡k_i+p_i mod p_i² for every i. Shift it by a multiple of the CRT modulus to avoid all poles. Then v_(p_i)(z−k_i)=1 and (z−k_i)/p_i≡1 mod p_i, while every z−k_j, j!=i, is a p_i-unit. Consequently p_i R(z) is p_i-integral and
+p_i R(z)≡m_i mod p_i.
+The known bound B<p_i determines m_i uniquely. This proves the result and provides a decoder even when m_i=0. The modulus can be enormous, and large integer precision is intrinsic to this particular one-read design; it does not violate information-counting bounds. If rational read precision is restricted, the standard Cauchy matrix of d distinct nonpole reads has nonzero determinant and reconstructs multiplicities over Q with d samples (by multiplying by prod(z−k_i) and interpolating a polynomial of degree <=d−1). The one-read construction uses different p-adic residues in one exact fraction, analogous to the finite multi-join CRT and different primary summands from Transfer 931. Nothing about the full state or H reconstruction follows unless those are functions of the recovered spectrum.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a45272910698062272a72ba94c9ff8a8a4cd45c5 — mac-mini-2026-07-04-S42: sharpen THM-617 to the FULL covering-min M>=14/183 (shift-pigeonhole at threshold c=14/183; same m-r
+- https://github.com/eliottcassidy2000/math/commit/31bbfb87db091bbe70e260fedb2541503bbcf43f — opus-2026-03-24-S318: dark tournaments as first-class objects — 5 major discoveries
+- https://github.com/eliottcassidy2000/math/commit/f988d1bb9ddebad1d704f990060b9df559602df8 — codex-2026-05-30-S359: synthesize Fejer root-sign phase

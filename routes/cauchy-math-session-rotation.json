@@ -2917,5 +2917,10 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "78491270f42b93755e63ad6447989b3f32a3af24"
+  "next_source": "78491270f42b93755e63ad6447989b3f32a3af24",
+  "claim": {
+    "id": "kind-pasteur:2026-03-16:S116n17",
+    "source": "78491270f42b93755e63ad6447989b3f32a3af24",
+    "run": "automation-prompt:6b1a8983448081919d77aa1124cbd41a:Ev0D0878F55X"
+  }
 }

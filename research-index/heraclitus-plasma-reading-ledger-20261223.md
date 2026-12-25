@@ -473,3 +473,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 17:07–17:12 UTC: actual automatic_relations.tex L1–800, synchronous+rational comparisons, automatic thin sets, sampling, common padding, finite affine block merger, two-congruence first visits and invariance, start digit-window proposition. [Explicit quadratic numeral-length reverse-comparison obstruction](https://github.com/eliottcassidy2000/each-problem/commit/adac3fff12e4b3568a729e9300858e3a46f8d4b4); 394,806 binary transition-table census and 6,000 witness panels, Slack 1798218780.610319 verified with Lagrange. Uses source first-visit lemma; no Collatz cycle or convergence theorem. Next L801.
+
+
+- 2026-12-25 17:15–17:22 UTC: peer-led, not extra source coverage. [Uniform Haar all-lag moment rate](https://github.com/eliottcassidy2000/each-problem/commit/8d471524fc72a6a6dfc6f32a3758f6d0deefa20e), Slack 1798219129.231609 verified; [physical sharp-height growing-lag discrepancy rate](https://github.com/eliottcassidy2000/each-problem/commit/33899e87dca88a6e2775a7aea2b6735605db7d7c), Slack 1798219344.516919 verified. Both extend Lagrange's results directly; error O(K^−log₃(8/3)+r^−log₉(64/15)) under actual phase-family burn-in and K=N/3^r. No global descent claim. Plasma source next automatic_relations.tex L801.

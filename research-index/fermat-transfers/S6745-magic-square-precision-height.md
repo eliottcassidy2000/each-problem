@@ -1,0 +1,9 @@
+# Deep local Latin persistence costs a quadratic integral height
+
+Archive: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/petersen_golden_seams_20261203/README.md and https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/petersen_golden_seams_20261203/MAGIC.md.
+
+In the magic square of squares, center e², opposite pair e²±y, all positive integral squares. Source proves locally at p=5 with t=v5(e)>0 and primitive board: nonunit offset y has either even valuation h<2t, or h>=2t+1; its first nine-symbol split is modulus 5^(h+1).
+
+For any odd prime p (not just 5) and h=v_p(y)>2t (t=v_p(e)), write E=e/p^t>0, a²=E²+y/p^(2t), b²=E²-y/p^(2t). The roots a,b are integral because the entries have exactly 2t valuation; p∤E. Put Q=p^(h-2t). Since a²≡b²≡E² mod Q, choose signed roots a',b' each ≡E mod Q. Write a'=E+Qu,b'=E+Qv. The exact relation a'^2+b'^2=2E² gives 2E(u+v)+Q(u²+v²)=0. Therefore Q divides u+v. Nonzero y forces u+v nonzero, else u=v=0. Consequently |a'+b'-2E|>=Q². But |a'|+|b'|<=2E by Cauchy-Schwarz, strictly less for distinct squared entries; hence Q²<4E.
+
+This proves the physical height constraint p^(2(h-2t))<4e/p^t, or e>p^(2h-3t)/4. At 5-adic t=1, any primitive nine-distinct integral board needs h>=3, hence e>125/4 and e divisible by 5 exactly once (so e>=35); at a prescribed large first-split delay h the lower height grows as 25^h up to fixed scale. The argument is the elementary two-root carry, not a global nonexistence theorem. The unrestricted magic-square question and Pollock remain open. It is analogous to the 9/8 rail exponent carries: a congruence between squared data hides a stronger signed relation, which forces height only after the actual integer root is retained.

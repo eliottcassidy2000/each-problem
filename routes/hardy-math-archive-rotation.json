@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 226,
+  "next_index": 227,
   "completed": [
     {
       "index": 5227,
@@ -2481,6 +2481,12 @@
       "id": "opus:2026-03-13:S67k",
       "commit": "4bad0f0fc72d3ded4976c034129a16ebafecfa22",
       "path": "research/hardy-archive-0412-pfaffian-signed-backward-matching-polynomial.md"
+    },
+    {
+      "index": 226,
+      "id": "opus:2026-03-13:S70",
+      "commit": "388d759e8918513fadba451c8a97e77e1d917297",
+      "path": "tournament-path-homology/hardy-s70-omega3-endpoint-grounded-cycle-correction.md"
     }
   ],
   "initial_manifest": {

@@ -220,3 +220,5 @@ Completed **102/5413**. Next **904**, raw905, opus:2026-03-22:S174, source f8302
 |101|902|[S172](https://github.com/eliottcassidy2000/math/commit/464f59eb5aaee87e2b345ebe9bc3e7893879bb13)|[Exact Hamilton-only bit–distortion frontier through n7](https://github.com/eliottcassidy2000/each-problem/commit/2325541ab86b7e1496c98c2947c2bd7717435fcd)|
 
 |102|903|[S173](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd)|[Arbitrary-order raw packing coincidences, distinct Hamilton heights](https://github.com/eliottcassidy2000/each-problem/commit/7f99fd12f6719a71e3a30234fd3f3f3393b720ca)|
+
+|103|904|[S174](https://github.com/eliottcassidy2000/math/commit/f8302ff26e40d63826a7dab76638d7818be3b5ee)|[Sharp ninth-site nonreal cycle-gas zero; exact one-return odd projection](https://github.com/eliottcassidy2000/each-problem/commit/bf5be5bd62953f81146e19a00116254348257355)|

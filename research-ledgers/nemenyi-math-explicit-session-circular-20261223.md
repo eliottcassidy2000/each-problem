@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **65 = opus:2026-03-06:S7**, completed **467/5432**.
+The audit recovery is complete. Current next index **68 = opus:2026-03-06:S11b**, completed **470/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -876,3 +876,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 465 | 62 | opus:2026-03-06:S4 | [Fano double system Heawood overlap and Paley31 nonresolvable cyclic designs](../tournaments/nemenyi-opus-march6-s4-paley-fano-heawood-cyclic-sts-obstruction-20261225.md) — 77e99aba26e2bc7cc4e8dfac9c49fb246f401ab4 |
 | 466 | 63 | opus:2026-03-06:S5 | [Primary-source closure of named Redei-Berge and W-register equivalence](../tournaments/nemenyi-opus-march6-s5-c3-named-path-register-exact-fibers-20261225.md) — 99df7ed63570f14487523d3a9098f55e11de5e67 |
 | 467 | 64 | opus:2026-03-06:S6 | [Exact constant-sum weighted transfer row identities](../tournaments/nemenyi-opus-march6-s6-weighted-transfer-row-and-zero-trace-20261225.md) — 6a9b18e3f7bbbd4941263eca1828b514f70d7e3c |
+| 468 | 65 | opus:2026-03-06:S7 | [Exact GS count by marked anti-involution half-path DP](../tournaments/nemenyi-opus-march6-s7-gs-anti-involution-half-path-register-20261225.md) — 21610ab08d419e0c61459253eca9172566e06f96 |
+| 469 | 66 | opus:2026-03-06:S8 | [Exact n8 self-flip and SC intersection without fingerprint collisions](../tournaments/nemenyi-opus-march6-s8-exact-self-flip-signed-orbit-census-20261225.md) — 52aad0c883fc91bd8e8a8e3075dea3c878564f3a |
+| 470 | 67 | opus:2026-03-06:S10 | [All-order hook Schur positivity from the fundamental descent register](../tournaments/nemenyi-opus-march6-s10-hook-schur-positivity-all-orders-20261225.md) — 437d7715873827e61df8f213185a7f23521b6c27 |

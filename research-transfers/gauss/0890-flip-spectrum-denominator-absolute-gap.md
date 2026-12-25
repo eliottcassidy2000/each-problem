@@ -1,0 +1,14 @@
+# Transfer 890 — Exact common denominator and absolute relaxation scale of the ordinary flip chain
+
+Source: https://github.com/eliottcassidy2000/math/commit/fe9d3f1ab8ee9fd05434b5562591ee031c74b868 (S90dg), retained title claims denominators n and mixing time n/2; the diff contains only session-state metadata. This independent theorem uses the exact weighted chain of S90df (transfer 889).
+
+Let M=binom(n,2), K=floor(n/2), n>=3. The relabelling-invariant Walsh spectrum has eigenvalues 1-2j/M. Their least common positive denominator is exactly **M/gcd(M,2)**. Indeed all denominators divide that number; degrees 2 and 3 both occur at n>=4 (outward wedge and 3-star), and lcm of the denominators of 1-4/M and 1-6/M equals M/gcd(M,2) by gcd(4,6)=2. At n=3 the wedge alone gives -1/3. This rules out the largest-odd-prime denominator extrapolation.
+
+The smallest eigenvalue is exactly -1+2K/M. To see this, let A be the product of all M arc signs in a fixed linear label order. A transforms by the sign of a vertex permutation. Multiplication by A complements Walsh supports and converts invariant functions into sign-alternating ones. An alternating support must touch at least n-1 vertices: swapping two untouched vertices fixes its monomial but negates the character. Hence its degree is >=K. Sharpness: a matching of K disjoint edges covering all sites or all but one has stabilizer acting on its oriented monomial by the sign of the permutation (flipping individual edge endpoints contributes -1, exchanging whole edge pairs is even). Its alternating orbit sum is nonzero. Complementing gives invariants at degree M-K and none higher. This matches the peer's Pfaffian eigenspace construction in a literal support proof.
+
+Combining with the first eigenvalue 1-4/M gives exact absolute nontrivial spectral radius max(|1-4/M|,|-1+2K/M|), with the first expression dominant for all n>=6 (ties at n=4,5). At n=3 both expressions refer to the same nontrivial eigenvalue -1/3. For n>=6 the discrete relaxation time 1/(1-rho)=M/4=Theta(n²), not n/2. A total-variation mixing time is a different observable and is not equal to this relaxation time in general. The nonnegative lazy chain divides the gap by two. The exact denominator holds for the true weighted Markov quotient, not unweighted skeleton walk or a tiling chart.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/bf6242d3abf302144353cf4136ecba7c91f5a7c9 — opus-2026-03-21-S129: session close
+- https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753 — opus-2026-03-09-S54: consecutive seesaw, LES decomposition, relative acyclicity
+- https://github.com/eliottcassidy2000/math/commit/e5eab78333d1b6768ed673af1a5c1c47b5a67dc1 — opus-2026-03-22-S1: three modular structures unified — CRT, PSL(2,Z), Eisenstein/cusp

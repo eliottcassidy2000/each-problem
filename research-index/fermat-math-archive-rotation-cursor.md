@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **831/7425**. Next expanded **6767**, base 2065 prime_transport_fifth_repair_20261203. Wrap at 7424→0 until 5936.
+Completed **836/7425**. Next expanded **6772**, base 2070 seventeen_octahedral_sieved_simplex_and_tournaments_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -889,3 +889,8 @@ Completed **831/7425**. Next expanded **6767**, base 2065 prime_transport_fifth_
 | 6764 | 2062 | prescribed_start_primegame_f1_20261203 | [A lower density exponent for physically attainable five-row starts](https://github.com/eliottcassidy2000/each-problem/commit/276c2d2518ec8952a9a9844713b7885ed2ab20dd) |
 | 6765 | 2063 | prime23_cycle_stripes_euler_cost_20261203 | [Exact finite-characteristic loss in the mixed-radix cost register](https://github.com/eliottcassidy2000/each-problem/commit/9dce2c4132bdc06fd0acf69c0474e9785668ecbc) |
 | 6766 | 2064 | prime_pruned_signed_collatz_20261203 | [First-order fixed-horizon cut density on one signed Collatz sheet](https://github.com/eliottcassidy2000/each-problem/commit/06c1ab656d300d6fcdf8ff5f4cafe029c1536c13) |
+| 6767 | 2065 | prime_transport_fifth_repair_20261203 | [Exact period and equidistribution of signed Collatz affine word actions](https://github.com/eliottcassidy2000/each-problem/commit/e2570335fe0b99bc424fc24456678d48e05b08d1) |
+| 6768 | 2066 | quintic_det_stress_sign_circuit_20261203 | [Exact fixed-site stress cuts on a common circle or line](https://github.com/eliottcassidy2000/each-problem/commit/08bb985c08ed4c3fe4595c9b3c77a05fa3c75bc6) |
+| 6769 | 2067 | quintic_four_block_rooted_rigidity_20261203 | [Exact all-component extension of the rooted R=h slice](https://github.com/eliottcassidy2000/each-problem/commit/3f5f405ce32415b55dcbbdc1d939343777a062a2) |
+| 6770 | 2068 | ramanujan_ogg_torsion_flags_20261203 | [Three irreducible collisions under odd supersingular group-type tests](https://github.com/eliottcassidy2000/each-problem/commit/70626120f7b2c1d0e4e663efe235cd35ee177b1b) |
+| 6771 | 2069 | septic_double_prime_seams_20261203 | [Exact two-multiplier decoder criterion for the fifteen torsion labels](https://github.com/eliottcassidy2000/each-problem/commit/3d5b89dbe32e978bf4a13aa16539daafab7fb4de) |

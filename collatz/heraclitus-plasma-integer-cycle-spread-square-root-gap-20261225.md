@@ -47,3 +47,13 @@ for(let u=0n;u<2000n;u++){
 if(checks!==2005||max!==10)throw Error("count");
 ```
 Three roots: [Syracuse order laws and crossings](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/05-knowledge/results/collatz_procgen_20260922_order_laws.md) retains actual crossing events rather than declaring a purely symbolic rotation; [near-repeat parity-patch denominator fence](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/research/collatz-near-repeat-parity-patch-denominator-fence.md) similarly turns agreement into a divisibility toll; Cauchy's [two-ended halving-word sharp read](https://github.com/eliottcassidy2000/math/blob/46e4d8540202294491ee096be6c4497412b480c6/research/cauchy-collatz-dyadic-ternary-halving-word-sharp-read.md) distinguishes dyadic prefix and ternary suffix. The present bound is independent of checked maximum period, and does not solve the coprime-count moment-growth question left open in the source.
+
+## Effective power-log strengthening from linear forms
+
+The same shared-prefix argument is stronger with the standard effective two-logarithm bound. [Matveev 2000, Theorem 2.1](https://doi.org/10.1070/IM2000v064n06ABEH000314) applied to the fixed algebraic numbers 2 and 3 (their logarithms are independent over the integers by unique factorization) yields effective constants c>0 and C>0 such that for the nonzero form
+    Λ_t=(t+2)log 3−(L_t+3)log 2,
+we have |Λ_t|≥c(t+1)^(-C), since L_t≤2t and the logarithmic heights and field degree are fixed. Decrease c if necessary. As r_t/(4/3)=exp(Λ_t) and r_t∈[1,2), the mean value theorem for log gives |r_t−4/3|≥|Λ_t|. Thus the sufficient forcing condition for h steps becomes
+    m > c^(-1) h^C [δ+2(h+1)/3]
+for h≥1 (the same intercept estimates as above). Choose the previous least h with 2·3^h>δ, so h≤1+log_3(δ/2) for δ≥3. This again contradicts integrality of the common gap. There are effective absolute constants K,C'>0 with
+    δ ≥ K m/(1+log m)^(C')
+for EVERY hypothetical nontrivial positive integer cycle. Indeed in the narrow branch m≤c^(-1)h^C(δ+2(h+1)/3)≤K₀ δ(1+log δ)^C for δ≥3; if δ≥m the conclusion is already trivial, and if 3M+1≥8m then δ≥(2m−1)/3. The elementary square-root bound is much more useful at ordinary finite heights; this asymptotically near-linear bound has a potentially enormous effective log exponent. No fixed multiplicative separation above two is asserted.

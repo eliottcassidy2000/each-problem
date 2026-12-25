@@ -1,0 +1,18 @@
+# Transfer 862 — All polynomial clocks commuting with quadratic Chebyshev doubling
+
+Source: https://github.com/eliottcassidy2000/math/commit/a8134d6a0be854633b23e4f8618a07168c4beb7c (S90bz). The archive asks whether there are exactly three natural chains. The two quadratic maps x²−2 and 2x²−1 are affinely conjugate (x↦2x sends the second to the first); the common integer starting value is not sent to itself. More precisely the whole polynomial centralizer is infinite and exactly classifiable, replacing the “exactly three” speculation.
+
+Theorem (over any characteristic-zero field). Put f(x)=x²−2 and let D_m(x) be the monic Dickson/Chebyshev trace polynomial defined by D_0=2,D_1=x,D_(m+1)=xD_m−D_(m−1). Then every nonconstant polynomial P commuting with f is D_m for its degree m≥1. The constant solutions are 2 and −1. Composition is D_m∘D_n=D_(mn). In particular the only degree-two commuting clock is f itself, but there is a clock at every positive degree. The analogous centralizer of 2x²−1 is T_m(x)=D_m(2x)/2.
+
+Proof: set x=z+z^−1. The polynomials D_m satisfy D_m(z+z^−1)=z^m+z^−m by the recurrence, so commute and compose as stated (the Laurent substitution is injective). For any polynomial P of degree m, put L(z)=P(z+z^−1); it is a symmetric Laurent polynomial with leading term a z^m, a nonzero. Commutation is exactly L(z²)=L(z)²−2. Comparing highest coefficient gives a=a², hence a=1. Let S(z)=z^m+z^−m and E=L−S. If nonzero, symmetric E has greatest exponent k≥0 with k<m. Subtract the two functional equations:
+E(z²)=2S(z)E(z)+E(z)².
+The RHS has greatest exponent m+k with nonzero coefficient, strictly above 2k, contradiction. Therefore E=0 and P=D_m. Constants solve c²−2=c. Conjugate via scaling for the normalized Chebyshev version. This is self-contained and does not use the much broader polynomial centralizer classification.
+
+There is also a sharp integral affine normal form: an integer quadratic g(x)=a x²+b x+c with a≠0 is affinely conjugate to f over Q iff b even, b=2t, and ac=(t−2)(t+1). Indeed z=ax+b/2 turns g into z²+(ac+b/2−b²/4); any monic centered quadratic affine conjugacy is the identity, so the constant must be −2. The integer equation forces b even by reducing modulo4. Conversely the stated conjugation works. Thus the apparent proliferation of quadratic integer chains is a change of integral coordinate and seed, not new commuting directions. The exponential Mersenne update is not a polynomial centralizer element. The archived arbitrary-c conjugacy claim is incorrect: different monic centered constants are not affinely conjugate.
+
+Littlewood's weighted k-nacci rational-root rails https://github.com/eliottcassidy2000/each-problem/commit/b64d65faf6c7380219dbaa2673861006f622362c give another exact classification of possible modes: identify the allowed algebraic operation first, then examine the number-theoretic seeds separately.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/6f21f0645cd67f3d8998dd21a93bcff25faebf9a — opus-2026-07-09-S186 (cont.2): discharge hR0 in lrc14_from_momentfloor_nodes (via lrc14_from_witness_floor -> lonely_of_Mreach_ge); document that {hMoment,hpartA} is BLOCKED by opaque witnessG2/shapeOf (LRCTailDiameter: bridge cannot be a theorem) -- corrects the 'suppliable' over-claim; the 4 remaining legs close only under concretization (coordinated skeleton change); reflection + session log
+- https://github.com/eliottcassidy2000/math/commit/fc32f6e59994998aea3b0a342b17e882359c94d8 — opus-2026-03-25-S352: session close — seesaw proof via LES nearly complete
+- https://github.com/eliottcassidy2000/math/commit/d5bfb4c10ef1f2da33b341f7b3294104e25ebb80 — opus-2026-03-09-S50: derived sequences + A246107 diagonal + A049312

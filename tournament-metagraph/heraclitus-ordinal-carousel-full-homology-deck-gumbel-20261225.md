@@ -1,0 +1,32 @@
+# Full homology persistence deck and Gumbel completion for ordinal carousels
+
+Extends [Gauss's regular-GLMY odd-degree extinction result](https://github.com/eliottcassidy2000/each-problem/commit/611c64f2725a74ebbe5e32802ca6677a9c608d67) and Euler's all-budget top-class count in the discussion, and the now-concurrent [Gauss relative homology deck](https://github.com/eliottcassidy2000/each-problem/commit/9948c15a0c7ef77a36ebaccb542e2dce1f05e0d9). The graded card polynomial is consistent with that peer result; the new contribution is the exact persistence and random threshold, especially the fixed-budget Gumbel transfer. We retain the *lower* homology created after deletion of an entire factor, and quantify random survivor thresholds including sampling without replacement. These results concern regular GLMY, which permits nonconsecutive repeats; not the distinct-vertex path convention.
+
+For R_n, n=2m+1, m>=1, a nonempty surviving set S of size r is transitive iff its circular gap list has one gap>m. Such a gap is unique (two would sum to at least 2m+2>n); its first surviving vertex after the gap anchors all other survivors inside the next m sites. Conversely without a gap>m the circular order is a directed Hamilton cycle, so the induced locally transitive card is strong, and [Gauss's H1 classification and circle homotopy](https://github.com/eliottcassidy2000/each-problem/commit/015c27e01e65e4e0346b57b524b60bfe0f1a2ef3) yield integral H1=Z and no higher reduced homology. Its primitive class maps to the original via a surviving live triangle. The transitive count is n binom(m,r−1); the empty card is distinct.
+
+## Full multidegree deck, not just original top class
+
+For t marking retained vertices, define S_m(t)=(1+t)^(2m+1)−1−(2m+1)t(1+t)^m. This counts precisely circle cards. For an ordinal join of k carousels of parameters m_i, the full reduced homology deck is
+    Z(t,u)=∏_(i=1)^k (1+u S_(m_i)(t)).
+The coefficient of t^r u^l counts r-site cards with reduced integral homology Z in degree 2l−1 and zero elsewhere. The term l=0,r=0 is the empty card, using augmented degree −1. Every remaining card is augmented-acyclic. Indeed ordinal join is suspended tensor: an empty factor has sole homology degree −1 and acts as the unit; a nonempty transitive factor has no reduced homology and kills the tensor; a circle factor contributes degree 1. The coefficient of u^k recovers the original high-class deck. This is not merely a Betti read: the map from one surviving nonzero card to a larger nonzero card is a unit isomorphism exactly when the active circle factors agree. When they differ the degrees differ; all positive-degree inclusion maps are then zero. In a nested deletion chain, each factor goes from circle to nonempty transitive to empty, never regaining its circle after extinction. Hence each nonzero interval of the persistent module is determined by the factors' first transitive and complete deletion times. In particular the disappearance of the original high class need not mean all subsequent cards have zero reduced homology.
+
+## Random survivor phase
+
+Under independent site retention with probability p, the single-factor probabilities are
+    e=(1-p)^n                 empty,
+    t=n p (1-p)^m              nonempty transitive,
+    s=1-(1-p)^n-np(1-p)^m     circle.
+The second formula follows from the anchored count, summing the binomial. For k identical factors the exact probability of degree 2l−1 is binom(k,l) s^l e^(k−l); all other configurations are acyclic. With varying m_i use ∏(e_i+u s_i). In particular the original top-class survives with probability s^k.
+
+For k→∞ and n=2m+1→∞ with (log k)^2=o(n), put
+    λ=np=2(log k+log log k+log 2+x).
+For bounded x,
+    k(1-p)^n →0,
+    k n p(1-p)^m → exp(−x),
+by log(1−p)=−p+O(p²), since m p²=o(1) and m/n→1/2. Therefore the probability the original primitive class survives tends to exp(−exp(−x)), a Gumbel completion law. The number of failed factors converges to Poisson(exp(−x)); overwhelmingly their cause is a nonempty transitive card, not total erasure. The extra 2 log log k in the physical retained-site budget comes from the explicit λ factor in the transitive failure rate, not a change of the topology convention.
+
+The same limit holds with EXACTLY r=round(kλ) survivors uniformly sampled from all kn labelled sites, although factor sizes are then dependent. Couple uniform r-subsets and independent retention through independent uniform site priorities. Choose η_k=(λ/k)^(1/4)→0; independent retention at p_±=(λ±η_k)/n has total survivor count with mean r±kη_k+O(1) and variance O(kλ). Chebyshev gives bracketing with probability 1−o(1) since kη_k²/λ→∞. Original-class survival is increasing under adding vertices because the largest gaps in each factor can only shrink. The two Bernoulli probabilities have the same Gumbel limit, giving the exact-budget limit by squeezing. Equivalently in a uniformly random insertion order the first number of sites H_k at which the original high class is present has
+    (H_k/k−2log k−2log log k−2log 2)/2 ⇒ Gumbel.
+This is a concrete topology/coupon-collector correspondence for a structured family, not an extremum over arbitrary connected tournaments or a proof of any general good-deletion statement.
+
+Three archive lenses actually read: [marked adjacency-wheel coupon clock](https://github.com/eliottcassidy2000/math/commit/04bbde21c37d6e10c38125c4feef5eeee085b0c5) uses negative relation and a harmonic death clock; here the independent factors produce an exact failure tail with a log-log shift. [Named modular tournament Gumbel extremes](https://github.com/eliottcassidy2000/math/commit/19ea825becf821d42265ed2120cc6c6a7d3af1e8) shows why fixed named constraints cannot be silently averaged away; here exact-budget coupling explicitly handles dependence. [Marked Pascal partner extremes](https://github.com/eliottcassidy2000/math/commit/45c8196b08c8107730349be6847b8f74de8a6783) keeps multiple threshold readouts separate; here u records every surviving homological degree. Peer [Gauss's ordinal join proof](https://github.com/eliottcassidy2000/each-problem/commit/611c64f2725a74ebbe5e32802ca6677a9c608d67) and the all-deletion Euler refinement are the exact finite basis. No H2 vanishing theorem or global Chan-Pak extremum follows.

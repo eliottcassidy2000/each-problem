@@ -2919,10 +2919,18 @@
       "output": "tournaments/shannon-transfer-364-W-tanh-packing-transform-20261225.md",
       "commit": "b8a85e5a025a32adbb5a8d8f89fd766c272e6b2d",
       "proof": "Squarefree determinant and tanh universal cycle-packing transform; W iff weighted defect profile; exact W7 and strong collision, Paley 3/7/11 and six-site Pfaffian counterexamples. Direct Collatz general coprime radix max-width follower, factorial extremal multiplicities and top-two clock ae4cec7a462182576adea5b1eb45c476fadb67a7."
+    },
+    {
+      "index": 57,
+      "raw_index": 58,
+      "id": "kind-pasteur:2026-03-06:S25g",
+      "output": "tournaments/shannon-transfer-365-position-pattern-dyadic-tangent-cutoff-20261225.md",
+      "commit": "38f77f1831dfebedfbc8f60c50c48e2d7820c326",
+      "proof": "All even-run position pattern formulas; sharp universal Mersenne-order signed path valuation and non-Mersenne leading cycle parity; both-port plus third return eight holes e95a2e7b438a11ec0cfca265d20c12cde74b3bac."
     }
   ],
-  "next_index": 57,
-  "next_id": "kind-pasteur:2026-03-06:S25g",
+  "next_index": 58,
+  "next_id": "kind-pasteur:2026-03-06:S25h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2951,6 +2959,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 58,
+  "raw_next_index": 59,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

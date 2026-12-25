@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **58/5413**. Next **860**, raw861, kind-pasteur:2026-03-22:S20d, source 4097bef826de75ffbd22507fe748927f8c561a5c.
+Completed **59/5413**. Next **861**, raw862, kind-pasteur:2026-03-22:S20e (verify pinned manifest before reading).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -100,3 +100,5 @@ Completed **58/5413**. Next **860**, raw861, kind-pasteur:2026-03-22:S20d, sourc
 |57|858|[S20cm](https://github.com/eliottcassidy2000/math/commit/62c2a8ebfa234c59a16a89b91fcb4291f0a8d4c6)|[Exact five-tournament dyad covariance and integral observer](https://github.com/eliottcassidy2000/each-problem/commit/357ff9582010e1e529ceeceb73779a36850271f4)|
 
 |58|859|[S20cn](https://github.com/eliottcassidy2000/math/commit/30d14e883cb3223135d07ace0bb471739cb49918)|[Exact marked self-loop witness census through nine](https://github.com/eliottcassidy2000/each-problem/commit/373c657d0f07abe7eb10523a1187a9837ae8750f)|
+
+|59|860|[S20d](https://github.com/eliottcassidy2000/math/commit/4097bef826de75ffbd22507fe748927f8c561a5c)|[Exact cycle/path fugacity crossover, variance sign reversal and three-phase layer](https://github.com/eliottcassidy2000/each-problem/commit/dfe4ed0f0da5c68d4d66ed953c73c821de751ab4)|

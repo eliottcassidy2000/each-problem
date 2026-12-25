@@ -11,7 +11,7 @@ For x≥2000 and 0≤δ/x≤1/25, the prior chart applies. Each entrance is odd,
 
 If all E inputs precede all C inputs and all C outputs precede all E outputs, the actual rank rotation and gap-chain proof of the +40 sector applies unchanged: it uses only δ/x≤1/25. It gives D=2^k−3^a<4.928, impossible mod8.
 
-If an E input w is above a C input z, then w−z≥18 by the mod24 marks. Its E output exceeds (3x+41)/2, since w≥(4x−1)/3+18. In particular that output is too high to be E (compare the E-input ceiling (4P−5)/9, using δ/x≤1/25). It is therefore C. Its next outcome is (27w+23)/32, which exceeds E(x)=(9x+5)/8 by at least 15. So an input inversion forces an output inversion. We may assume some C outcome q is above u=E(x). These are distinct odd entrances. Their difference obeys
+If an E input w is above a C input z, then w−z≥18 by the mod24 marks. Its E output is at least (3x+41)/2, since w≥(4x−1)/3+18. In particular that output is too high to be E (compare the E-input ceiling (4P−5)/9, using δ/x≤1/25). It is therefore C. Its next outcome is (27w+23)/32, which exceeds E(x)=(9x+5)/8 by at least 15. So an input inversion forces an output inversion. We may assume some C outcome q is above u=E(x). These are distinct odd entrances. Their difference obeys
   0<d=q−u≤(3δ−3)/8≤3δ/8.
 
 ## Common parity address until the first separating macro

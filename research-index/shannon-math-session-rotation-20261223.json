@@ -2143,10 +2143,18 @@
       "output": "metagraph/shannon-s314-blue-score-quotient-exact-metric-radius.md",
       "commit": "76c6ae4f601f49d8eaa0865361a4a4c6d8c1f5b8",
       "proof": "Blue score quotient exact distance L1+2 when meet nonstrong; diameter area, radius ceil(area/2) rounded half staircase; detour census via shared first tight prefix."
+    },
+    {
+      "index": 5373,
+      "raw_index": 5378,
+      "id": "S315",
+      "output": "chan-pak/shannon-s315-linear-size-dyadic-selector-and-self-converse-wrap.md",
+      "commit": "4760e3d8e0608eb9f00b6a422958e5375f9bcd69",
+      "proof": "Paired cut shifts of exact valuation 2i and three-copy order-four subset steering; O(K) strong self-converse representatives of every odd residue mod 2^K."
     }
   ],
-  "next_index": 5373,
-  "next_id": "S315",
+  "next_index": 5374,
+  "next_id": "S316",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2175,6 +2183,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5378,
+  "raw_next_index": 5379,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

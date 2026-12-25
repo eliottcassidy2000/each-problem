@@ -2207,10 +2207,18 @@
       "output": "chan-pak/shannon-s322-dyadic-one-apex-atom-fence.md",
       "commit": "ddb29b1548daec0691cdf699fbbc10898eeb2c1c",
       "proof": "All-order one-apex dyadic Q2 span restriction; exact outer-bit census through 41 isolates H5 and H19 profiles; bounded-span inverse cost."
+    },
+    {
+      "index": 5381,
+      "raw_index": 5386,
+      "id": "S323",
+      "output": "automorphism-towers/shannon-s323-sharp-prime-budget-for-divisibility-guard-closure.md",
+      "commit": "b04b508f93cfb96f9ac3bc030a9232d332d2e84e",
+      "proof": "Sharp meet-irreducible chain width prime budget and total exponent budget for native guard closures; all 2550 small closure systems reconstructed."
     }
   ],
-  "next_index": 5381,
-  "next_id": "S323",
+  "next_index": 5382,
+  "next_id": "S324",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2239,6 +2247,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5386,
+  "raw_next_index": 5387,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

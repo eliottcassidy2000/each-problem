@@ -199,3 +199,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |94|895|[opus:2026-03-22:S165](https://github.com/eliottcassidy2000/math/commit/7eca1f381cc3d482f6d8bea7efb72af5273388f3)|[Blue skeleton triangle bipartition, odd-cycle pair quotient and conditional parity rank](https://github.com/eliottcassidy2000/each-problem/commit/ce3d98f4d8d177aec4022189cfaa385dbfc549ea)|
+
+
+|95|896|[S166](https://github.com/eliottcassidy2000/math/commit/a327eb6b724090f90e295115435dd65a128776f8)|[First pointwise mean-reversion failure, seven-site same-H/score opposite drift, exact stationary regression](https://github.com/eliottcassidy2000/each-problem/commit/d9dcd4b023d4130cabd7bad70c2138571e2a63a8)|

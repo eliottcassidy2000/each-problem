@@ -2615,10 +2615,18 @@
       "output": "tournaments/shannon-transfer-326-all-fugacity-walsh-arc-derivative-20261225.md",
       "commit": "775974dc412dd5a76462761588d340a22e4ab87b",
       "proof": "All-fugacity fair mixed arc derivative via even path contraction; 101598 labeled Walsh checks; exact H-neutral adaptive census n≤6"
+    },
+    {
+      "index": 19,
+      "raw_index": 19,
+      "id": "opus:2026-03-05:S3",
+      "output": "tournaments/shannon-transfer-327-sharp-missing-arc-flip-residual-20261225.md",
+      "commit": "612e5b7e8ba7d6d663771289f7372cfda26f1875",
+      "proof": "Sharp missing residual 96 at order8 and 448 at order9, unique child classes; exhaustive 6/7-site census plus analytic extremal proofs"
     }
   ],
-  "next_index": 19,
-  "next_id": "opus:2026-03-05:S3",
+  "next_index": 20,
+  "next_id": "opus:2026-03-05:S4",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2647,6 +2655,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 19,
+  "raw_next_index": 20,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -12,3 +12,6 @@ This is an all-order explicit OCF-to-W transform with named supports, not a clai
 For n7, use 2tanh(L/2)=L-L³/12+L⁵/120-17L⁷/20160+31L⁹/362880+... . Constant coefficient is 2c7-c5-2d33+2c3-17/4, where d33 counts unordered disjoint triangles. This derives the found seven-site hierarchy and gives every next level.
 
 The transform's partition support is the same reason that [the peer's connected cycle-overlap correction](https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117) needs named types rather than merely counts. The methods are not identical: here log H_{1/2} isolates literal odd cycle blocks, not closed-walk overlap clusters.
+
+## Later primary-source closure (S5 transfer)
+The named equality converse is supplied by Boussaïri–Ille–Lopez–Thomassé (2004), Theorem 2 ([paper](https://perso.ens-lyon.fr/stephan.thomasse/liste/bilt.pdf)): identical cyclic triple supports characterize sequences of interval reversals. Combined with the path-run bijection, this makes the named triangle bitmask an exact equality test for the full induced H, noncommutative Rédei–Berge and W registers. The [S5 proof and exact modular-fiber count](https://github.com/eliottcassidy2000/each-problem/commit/99df7ed63570f14487523d3a9098f55e11de5e67) gives the additional strong-module factorization. No anonymous histogram claim.

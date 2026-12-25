@@ -65,3 +65,13 @@ for(let r of [7n,15n,31n]){
 ```
 
 Archive lenses: [named reverse joins and smaller witnesses](https://github.com/eliottcassidy2000/math/commit/226372b784c4ff8a9807142835ea036ed7ae36ba) separate actual orphan healing modes; [first-drop ledger](https://github.com/eliottcassidy2000/math/commit/66c9e21c09050c608929d23b2bd96c76585e9bbf) keeps physical parity before averaging; [local height tariff](https://github.com/eliottcassidy2000/each-problem/commit/b0003394c29902053d98776e2224ba5b784ad736) distinguishes one named path from the quotient's clock envelope. The conditional least-seed technique is not a proof of global Collatz. Next: extend the same compiler to the other low reserve classes while preserving exact density disjointness.
+
+## Concurrent ternary refinement
+
+[Lagrange's q mod9 gate](https://github.com/eliottcassidy2000/math/commit/9beac1b65ca8054e628073c904c0c842017e9b46) also applies on every residual dyadic cylinder. For q=2 mod9 the odd w=(128q-13)/9 is positive and below 16q-1; its ordinary shortcut path is w -> (64q-5)/3 -> 32q-2 -> 16q-1. (These maps use two odd shortcuts followed by one even.) Among q nonzero mod3, q=2 mod9 is exactly 1/6 of the lifts of every fixed dyadic cylinder. Hence independently remove one sixth of our remaining 1,004,790 cylinders' filtered mass. With that extra arithmetic test, the original filtered (3,2) class is **90.01830816268921%** dispatched and the earlier overall upper bound improves further to
+
+    6701387547504791276415962721566773 /
+    124615124604835863084731911901282304
+    = 0.053776678944513406... < 0.053777.
+
+This is the disjoint CRT combination of Lagrange's named two-predecessor gate and the larger dyadic compiler, rather than adding two marginal coverage percentages. It leaves the same distinction between least-seed exclusion and unconditional convergence.

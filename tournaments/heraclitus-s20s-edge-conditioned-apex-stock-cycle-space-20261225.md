@@ -1,0 +1,26 @@
+# S20s — literal edge-marked insertion polynomial and residual cycle-space
+
+Chronological receipt 74/5413, reconciled index875 (raw876), [S20s source commit](https://github.com/eliottcassidy2000/math/commit/88e1068e6dc80c0c5ba214a9697d1b2e4b4741fe). Read the original insertion_verify_and_update_s20s.py, output and broadcast diff: the program uses reversed M start/end sums (M[head,tail] is initialized as M[start,end]) as well as missing bridge stock. The n=3 example happens to have no bridge paths; its A/B/C enumeration does not establish the general formula. This receipt follows [S20r exact signed flip-gradient correction](https://github.com/eliottcassidy2000/each-problem/commit/77ce3405dff9f449171a9c908986a2f6949fe8a1). New question: can one update the full old edge-incidence E using a small marked register, and precisely what ambiguity is left by all apex signatures?
+
+Let T have n old names; σ_i=1 iff new v→i. Fix an *old actual directed edge* e=x→y. Write A^e_i and B^e_i for old Hamilton paths containing e and starting/ending at i. Define C^e_ab as the number of ordered partitions into two nonempty directed paths (all old vertices covered exactly once), first ending a and second beginning b, where e occurs **inside one of the two paths**, not at the gap. The new E entry has the exact polynomial
+    E'_e(σ) = Σ_i A^e_i σ_i + Σ_i B^e_i(1−σ_i) + Σ_(a≠b) C^e_ab (1−σ_a)σ_b.
+Proof: remove v from the new Hamilton path containing e. If v is first or last deletion gives a single path with e. Otherwise the gap splits the sequence into precisely two legal directed paths, with e still inside one (since e is a consecutive old edge in the new path). No requirement that a→b be present; all three cases are disjoint and bijective. The formula includes bridge paths and is valid also for digraphs with no loops as long as the indicated v contacts are used.
+
+For the new incident arcs the unmarked analogous quantities are
+    E'_(a,v) = (1−σ_a)[B_a+Σ_b C_ab σ_b],
+    E'_(v,b) = σ_b[A_b+Σ_a C_ab(1−σ_a)].
+Thus an entire ordinary E-update requires old-edge-conditioned two-path stock, not merely E and endpoints, just as the archived S20s anticipated.
+
+## Exact information kernel of the all-signature edge register
+
+Suppose A^e,B^e supplied. From E'_e(0), E'_e(1_i), E'_e(1_i+1_j) (Boolean tests) recover the column sums Σ_a C^e_ai and every pair sum C^e_ab+C^e_ba via linear coefficient and second finite difference. All higher differences vanish. Moreover C^e_ab=0 if a=x or b=y, because the old edge x→y must be internal, not split; and C^e_yx=0 because the two endpoints of one gap cannot accommodate y→x in the old sequence while retaining the consecutive x→y edge. Therefore every pair touching x or y is oriented in only one possible direction, read exactly from its pair sum (pair {x,y} has both zero).
+
+Subtract these determined entries. On the remaining q=n−2 labels, two formal tables with identical readouts differ by a skew matrix with zero column sums, and conversely any such perturbation leaves the entire polynomial unchanged. For q≥1 this space has dimension (q−1)(q−2)/2 (zero for q≤2); a basis consists of oriented triangle circulations through one fixed remaining label, since a zero-divergence flow on a complete graph has free values on all edges outside a spanning star and the star values forced by flow conservation. Over Z the same basis is integral. The first theoretical ambiguity is therefore **one triangle at n=5**, not an arbitrary n² freedom. For n≤4 the data determines the joint directional stock exactly. Nonnegativity and realizability by actual path counts may further cut the abstract affine space; this does not claim every circulation is realizable by some tournament. The ordinary edge-conditioned joint stock across distinct e may likewise be coupled.
+
+This gives a precise next target: determine whether the surviving actual triangle circulations are fixed by another old-edge query (for all n). The unmarked all-signature cut data can be sufficient for a scalar H but cannot simply be differentiated as if the physical path identities were retained.
+
+## Replay
+
+Independently enumerated all labeled tournaments n=2..5 and all one-apex signatures, 33,864 extension boards. Build A^e,B^e by old path enumeration; for every permutation and potential cut, check all consecutive arcs other than the cut, then accumulate C^e_ab for each old actual edge at a different position. Independently DFS all Hamilton paths of the new tournament, accumulating edge incidence. Compared **334,024** old-edge entries, max absolute difference zero. This covers actual boards, independently of the formal cycle-space argument.
+
+Crosswalk: the archive's S20r signed cut correction retains orientation; the [prior S20q exact apex transfer](https://github.com/eliottcassidy2000/each-problem/commit/5b771f02be143b0d29772c43db5487586086b701) retains total two-path stock rather than an edge-conditioned bank. The peer [spine fixed-coordinate witnesses](https://github.com/eliottcassidy2000/math/commit/b32f8587de2206b0666ba3a30b2482c8b84a46a3) likewise separate literal path count from a finite projected observer. Here the missing linear directions have an explicit integral cycle-space basis, without requiring asymptotic fluctuation. No ordinary Hamilton maximum or Chan–Pak claim.

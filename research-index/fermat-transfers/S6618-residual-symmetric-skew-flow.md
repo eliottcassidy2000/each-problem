@@ -1,0 +1,9 @@
+# S6618: Clean-branch residuals have two distinct circulation channels
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_harmonic_cochain_tomography_20261202/README.md) (pinned source, base 1916).
+
+## Transfer
+
+Use the archive clean-branch gauge, so R_ji=R_ij^T and sum_j R_ij=0. Choose an orientation of the defect graph and split each off-diagonal block into S_ij=(R_ij+R_ij^T)/2 and K_ij=(R_ij-R_ij^T)/2. Then S_ji=S_ij, K_ji=-K_ij, and the row sums separate into sum S=0 and sum K=0. The skew blocks are a literal oriented circulation; the symmetric blocks are in the kernel of the unsigned vertex-edge incidence matrix. This remains integral after doubling. For a bridge, summing skew conservation over one component proves K_bridge=0. If one component after cutting the bridge is bipartite, multiply the symmetric vertex equations there by its two-color signs and sum: each internal edge cancels, leaving just +/-S_bridge=0. Thus a nonzero bridge in the defect graph is necessarily symmetric and separates two nonbipartite pieces. In particular no tree appendage, and no bridge attaching an even cycle alone, can carry a defect.
+
+For a connected k-vertex e-edge component, the oriented incidence kernel has dimension e-k+1. The unsigned matrix has left nullspace dimension one if bipartite and zero otherwise (adjacent vertex coordinates must negate), hence symmetric channel dimension e-k+1 or e-k, respectively. For a unicyclic component the even cycle carries both channels, while an odd cycle carries only the skew channel. This recovers the archive's odd-nine-cycle restriction and gives a necessary named bridge test before attempting the unknown Moore completion. It does not assert that arbitrary flows are realizable residuals.

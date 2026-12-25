@@ -2415,10 +2415,18 @@
       "output": "fermat-primes/shannon-f6-320-three-moment-coset.md",
       "commit": "b2899b66c5f786fb47cf6a851f3d7eb5cc94a4bf",
       "proof": "Exact third high-coefficient loss at index320, explicit 64-root zero set; 317L degree and fixed-family next-moment obstruction."
+    },
+    {
+      "index": 5407,
+      "raw_index": 5412,
+      "id": "dated-2026-12-22_first_excess_two_three_lanes",
+      "output": "pi-digits/shannon-first-excess-many-lane-twisted-alternation.md",
+      "commit": "7468731ff1432feceec850edb2a375fc820d4bab",
+      "proof": "Exact twisted alternation classification for every fixed r and uniform r≤2^(eta b), eta<.377443751; 80 central and 24 full convolutions."
     }
   ],
-  "next_index": 5407,
-  "next_id": "dated-2026-12-22_first_excess_two_three_lanes",
+  "next_index": 5408,
+  "next_id": "dated-2026-12-22_radical_clock_cylinder_packing",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2447,6 +2455,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5412,
+  "raw_next_index": 5413,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

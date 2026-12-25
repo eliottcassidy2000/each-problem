@@ -2543,10 +2543,18 @@
       "output": "research/chan-pak/20261225-shannon-s317-alternating-root-defect-terminal-shore.md",
       "commit": "0dd016440e6ce84e23254167e2674ad824bb3511",
       "proof": "Exact root-defect convolution and unique suffix deletion threshold; 51000 checks"
+    },
+    {
+      "index": 10,
+      "raw_index": 10,
+      "id": "kind-pasteur:2026-03-05:S11",
+      "output": "research/chan-pak/20261225-shannon-s318-tribonacci-ribbon-deletion-compound-poisson.md",
+      "commit": "9efc033274c768c1a9b50fa9b56f45947397574a",
+      "proof": "Exact ribbon deletion product and critical Poisson-series log law; 32752 card checks"
     }
   ],
-  "next_index": 10,
-  "next_id": "kind-pasteur:2026-03-05:S11",
+  "next_index": 11,
+  "next_id": "kind-pasteur:2026-03-05:S12",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2575,6 +2583,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 10,
+  "raw_next_index": 11,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

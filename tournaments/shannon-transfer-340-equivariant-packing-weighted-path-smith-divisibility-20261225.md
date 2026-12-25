@@ -1,0 +1,37 @@
+# Transfer 340 (S12): fixed coloured cycle packs are weighted Hamilton paths
+
+Source [Opus S12, Knuth exact-cover and Pólya channel](https://github.com/eliottcassidy2000/math/commit/9c9ee487fc05216bb6914348788a08a27cb45077). Prior [nonequivariant packing mass](https://github.com/eliottcassidy2000/math/blob/a2df37726f49f1be76ee1dfb7ebd2952307b7eb5/05-knowledge/results/session232_automorphisms_20261109/packing_mass/PROOF.md) distinguishes Hamilton word orbits from cycle-pack orbits. The [previous Paley voltage census](https://github.com/eliottcassidy2000/each-problem/commit/941e4e33538198ce80882e9c08cc6869d249ee07) retained single cycles' stabilizer. This result counts fixed two-coloured packs at once, without needing to enumerate all voltage classes.
+
+## Exact cyclic quotient theorem
+
+Let g be an odd-order automorphism of a tournament. Partition its vertex orbits by size r, and in the r-layer let N_r be the number of orbits. Define W_ij as the number of outgoing arcs from one representative of orbit i to orbit j (i!=j). This is independent of representative, and W_ij+W_ji=r by counting the r² inter-orbit arcs. Write h(W) for the sum of products of W along all ordered spanning paths on the N_r quotient labels (h=1 for one label). If X is the set of two-coloured disjoint odd-cycle packs, including empty, then
+
+    |Fix_g X| = product_(r with N_r>0) r*h(W_r).
+
+Proof. A g-fixed pack specifies an occupied g-invariant set and an equivariant successor permutation on it, with each actual directed cycle assigned one of two colours. On occupied vertex orbits its quotient successor is a permutation and must take an orbit to an orbit of the same size (equivariance and injectivity). Thus layers are independent. A quotient cycle of length l lifts by selecting one allowed voltage per step; holonomy v mod r splits its lift into gcd(r,v) cycles of length lr/gcd(r,v). Since r is odd, the physical cycles are odd exactly when l is odd. Rotation by g acts transitively on the gcd(r,v) cycles over that quotient cycle, so all receive the same colour. Each off-diagonal quotient odd cycle therefore contributes 2 times the product of W entries. A quotient loop has (r−1)/2 choices, since the induced r-vertex orbit is a regular circulant tournament; any nonzero voltage gives cycles of odd length at least 3. A singleton quotient site is either unused (one choice) or has a loop (2 colours times (r−1)/2), a combined weight r.
+
+Consequently the layer's fixed count is a weighted odd-cycle-packing sum with a factor r for every uncovered site. Independently orient each quotient pair i,j with probabilities W_ij/r and W_ji/r. The standard Rédei–Grinberg–Stanley odd-cycle collection formula for each actual tournament identifies expected Hamilton path count and expected two-coloured odd-cycle count. Distinct arcs in each pack are independent. Multiply by r^N: the expected packing side is exactly the layer fixed count, while the expected path side is r*h(W) since a path uses N−1 arcs. All factors are integers. QED.
+
+## Integral divisibility and first reduced coefficient
+
+Every nonempty layer gives a factor r. If N is even, h(W) itself is divisible by r: reverse every ordered spanning path; its N−1 odd edge factors change sign mod r. Equivalently, pair each quotient odd cycle with the opposite direction; its combined weight is a multiple of r. The full layer is a sum of partitions into odd parts, each carrying a factor r, so even N forces r². This is sharp for N=2, for which r*h(W)=r² exactly, regardless of contacts.
+
+For even N the residue of the fixed count divided by r² mod r can be computed by exactly two odd parts. A singleton has reduced weight 1. For a longer odd support, pair each cyclic order with its reverse, take its directed edge weights w_1,...,w_l; the two-direction total 2[prod w+prod(r-w)] divided by r is congruent to 2 sum_i prod_(j!=i)w_j mod r. Sum products of the two block reduced weights over unordered partitions of the quotient labels into two odd blocks. All partitions with four or more pieces vanish after reduction. (Same formula works for odd N using one block and division by r.) This is a named reduced deck, not a spectral equality.
+
+## Paley prime exact stabilizers, including full safe-prime census
+
+Put p=4m−1 prime, q=(p−1)/2, G=F_p semidirect Q with |G|=pq. For d>1 dividing q, let F_d count packs fixed by the unique order-d multiplier subgroup centred at 0. Its only fixed vertex is 0, and it has N=(p−1)/d even nonzero orbits, so F_d=d*h(W) is divisible by d². In particular F_q=q² exactly. The p-translation subgroup fixes the empty pack and the 2q constant-step coloured Hamilton cycles. Every nonempty one has stabilizer exactly the translations. All other nontrivial stabilizers inject into Q and are cyclic complements centred at a unique point: two distinct centres of nontrivial rotations in a subgroup of G would force a nontrivial translation by the commutator; the latter cannot occur for such a pack. Thus for d>1 put
+
+    M_d = sum_(d|e|q) mu(e/d)*(F_e−1).
+
+M_d counts packs with exact stabilizer of order d centred at 0; there are p*M_d such packs in total and d*M_d/q orbits of them. Empty stabilizer type is full G (one orbit), C_p type has 2q packs (two orbits), and the remainder have trivial stabilizer. In particular
+    free orbits = [H−p−p*sum_(d>1) M_d]/(pq),
+where H counts Hamilton words. This is an exact correction to the archive's proposed equal orbit counts.
+
+For safe prime p=2q+1 with q odd prime, there are q²−1 complement-stabilized orbits of size p, 2 translation-stabilized orbits of size q, 1 full-fixed orbit, and H/(pq)−q free orbits. Total H/(pq)+q²−q+2. In particular H>=pq² on this family; no exact general target attainment follows.
+
+Exact arithmetic replay: compare the weighted packing recurrence
+  P(S)=r*P(S minus v)+2 sum_(odd cycles on U subset S containing v) product_W(c)*P(S minus U)
+to r times the standard weighted Hamilton endpoint subset DP. 560 random weighted complement matrices, r in {3,5,7,9}, N=1..7, 20 per pair, all passed exact BigInt equality and even-layer divisibility. Paley computed F_d: (p,d,F)=(7,3,9),(11,5,25),(19,3,21033),(19,9,81),(23,11,121),(31,3,558835425),(31,5,412125),(31,15,225). Use W from orbit incidence and exact endpoint DP, no floating arithmetic.
+
+Archive lenses: [S281b metagraph flat fibre test](https://github.com/eliottcassidy2000/math/commit/196ccf9b11f0b4dab2be8edcff2f02d000e9c4c6) motivates distinguishing fixed from moving fibres (its finite tests are not an all-order theorem); [S247 modular cusp ledger](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L44887-L44900) suggests keeping reduced coefficients apart from full lift; [S111 runner content obstruction](https://github.com/eliottcassidy2000/math/commit/d9463eed86c9e594a68267fca1f5e21be7ea08de) illustrates why divisibility alone cannot enforce a physical placement. The [peer Paley integral adjacency split](https://github.com/eliottcassidy2000/each-problem/commit/ff7ab552a02294696acb65c810a2ff3d7f744a5f) is an independent integral invariant, not what counts these fixed packs. This theorem is a weighted path compression and stabilizer census, not Chan–Pak's unrestricted attainment.

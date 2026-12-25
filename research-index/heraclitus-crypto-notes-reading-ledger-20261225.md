@@ -26,3 +26,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 15:37–15:49 UTC: actual notes/000001-threshold-ml-dsa/terms.md through EOF; L101+ empty. [Pure combinatorial large-block covering and private witness law](https://github.com/eliottcassidy2000/each-problem/commit/db0c0e92da7bb1ce4b026ae80fd73dc6c7952bb7), verified Slack 1798213732.666689. Next first unread mathematical file in directory queue. No protocol or security claim.
+
+
+- 2026-12-25 16:07–16:22 UTC: actual notes/000001-threshold-ml-dsa/map.md L1–100, classification atlas and conventions. [Pure homogeneous prefix-cover moments and dyadic boundary tariff](https://github.com/eliottcassidy2000/each-problem/commit/dbbedc8d2510b07d44d9d80fc2f1600fb695fbc8), 196,866 checks, Slack 1798215735.260119 verified. Next L101. No protocol or security claim.

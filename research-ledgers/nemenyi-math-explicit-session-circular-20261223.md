@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **23 = opus:2026-03-05:S4d**, completed **425/5432**.
+The audit recovery is complete. Current next index **26 = opus:2026-03-05:S6**, completed **428/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -834,3 +834,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 423 | 20 | opus:2026-03-05:S4 | [Complete integral lattice of arc-flip position differences](../tournaments/nemenyi-opus-s4-position-parity-complete-linear-lattice-20261225.md) — 5292ee7715cfc2f793c33ff1e68fc3031f2673ae |
 | 424 | 21 | opus:2026-03-05:S4b | [Exact cut-switch conditional Hamilton read](../tournaments/nemenyi-opus-s4b-cut-switch-walsh-interface-20261225.md) — b3470f5743bc036bab3cb4de60609f07cec7ec6e |
 | 425 | 22 | opus:2026-03-05:S4c | [Rank-r alternating endpoint transport](../tournaments/nemenyi-opus-s4c-rank-r-alternating-endpoint-resolvent-20261225.md) — 045186ca997bbcb3655d65debb3e210dcea81303 |
+| 426 | 23 | opus:2026-03-05:S4d | [Exact neutral-interface polarity extrema](../tournaments/nemenyi-opus-s4d-exact-interface-polarity-extrema-20261225.md) — 569d176aed5af12c27ee8767916a391825b95177 |
+| 427 | 24 | opus:2026-03-05:S5 | [Root-of-unity filter for named odd-pack length profiles](../tournaments/nemenyi-opus-s5-root-of-unity-colored-path-filter-20261225.md) — dae89821e9eafeee2f852ccaa9f67840ac241d69 |
+| 428 | 25 | opus:2026-03-05:S5b | [Division-free insertion audit and exact one-gap correction](../tournaments/nemenyi-opus-s5b-division-free-one-gap-insertion-audit-20261225.md) — d242d25be594e52c5803f81a943a54125bcbfae2 |

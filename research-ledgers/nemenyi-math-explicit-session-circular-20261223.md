@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **14 = kind-pasteur:2026-03-05:S14b**, completed **416/5432**.
+The audit recovery is complete. Current next index **17 = opus:2026-03-05:S1**, completed **419/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -825,3 +825,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 414 | 11 | kind-pasteur:2026-03-05:S12 | [Universal conflict embeddings and sharp odd-hole budgets](../tournaments/nemenyi-s12-universal-induced-conflict-and-sharp-holes-20261225.md) — 509d51b62aba57f5ba8681ccc1da25b0b7ea66f3 |
 | 415 | 12 | kind-pasteur:2026-03-05:S13 | [Exact hard-core coverage observer from Hamilton deletions](../tournaments/nemenyi-s13-hardcore-site-coverage-deletion-transform-20261225.md) — 87e9390ab849d1081bc792fbef8681641f2c56d0 |
 | 416 | 13 | kind-pasteur:2026-03-05:S14 | [Exact number of real roots for single-return triangle ladders](../tournaments/nemenyi-s14-single-return-exact-real-root-count-20261225.md) — 8e33c7528df0533496c9de5a756c5f3fba639cf3 |
+| 417 | 14 | kind-pasteur:2026-03-05:S14b | [Uniform root gap despite pervasive nonreal roots](../tournaments/nemenyi-s14b-single-return-root-gap-20261225.md) — 4e5c97e9733b13c475a89e913ded2985c3db0d4d |
+| 418 | 15 | kind-pasteur:2026-03-05:S15 | [Exact upper-coefficient log-concavity failure window](../tournaments/nemenyi-s15-exact-upper-coefficient-logconcavity-window-20261225.md) — ad3e75dd1bbe3f059c90eadcdbd2eda6e81239fb |
+| 419 | 16 | kind-pasteur:2026-03-05:S16 | [All-order Eulerian Hamming bell curve](../tournaments/nemenyi-s16-eulerian-hamming-bell-curve-20261225.md) — 08fdf9c774d60ac23c2dd79809102ad5857be344 |

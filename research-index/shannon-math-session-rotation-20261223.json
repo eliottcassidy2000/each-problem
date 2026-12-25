@@ -2375,10 +2375,18 @@
       "output": "discrete-geometry/shannon-coordinate-cube-exact-one-weak-coordinate-reciprocal-threshold.md",
       "commit": "e54077755c78407bae274f1e4851f9b5c421dc80",
       "proof": "Exact unequal-large-factor gain and reciprocal threshold for one weak coordinate b≥n−2."
+    },
+    {
+      "index": 5402,
+      "raw_index": 5407,
+      "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
+      "output": "pi-digits/shannon-repunit-quotient-decimal-grid-phase-spectrum.md",
+      "commit": "51e77e2ba5b37361aed3bed1180ce898d299a682",
+      "proof": "Closed Hausdorff support profile for 10^u±1 quotient grids at even lane multiplicity ≤8; exact finite top-half phase count."
     }
   ],
-  "next_index": 5402,
-  "next_id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
+  "next_index": 5403,
+  "next_id": "dated-2026-12-22_degree5_polynomial_phase_census",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2407,6 +2415,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5407,
+  "raw_next_index": 5408,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

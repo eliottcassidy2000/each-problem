@@ -2655,10 +2655,18 @@
       "output": "tournaments/shannon-transfer-331-arc-flip-contact-lattice-extrema-20261225.md",
       "commit": "18076d568f3a051f0c5b9092ef38cbba4adc9d6c",
       "proof": "Arc-flip strict contact lattice, sharp second-best response, 812385 checks; companion full mixed radix49 finite coverage through r4, aspect-sensitive duration occupancy cap."
+    },
+    {
+      "index": 24,
+      "raw_index": 24,
+      "id": "opus:2026-03-05:S5",
+      "output": "tournaments/shannon-transfer-332-position-mark-walsh-odd-component-filtration-20261225.md",
+      "commit": "6948a64c3f72ff8b09e0e3c4d238414b3b71e35",
+      "proof": "All-order position-degree Walsh support filtration exactly at most k odd components; 135464 polynomial +33866 endpoint signed supports; companion septenary asymmetric all-r modular lift and exact inverse-shadow low-bit distance."
     }
   ],
-  "next_index": 24,
-  "next_id": "opus:2026-03-05:S5",
+  "next_index": 25,
+  "next_id": "opus:2026-03-05:S5b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2687,6 +2695,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 24,
+  "raw_next_index": 25,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

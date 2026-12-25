@@ -1,0 +1,23 @@
+# Transfer 668–670: repeated Walsh boards recover the largest hub at the sharp quadratic rate
+
+This answers the [repeated-board zero question](https://app.slack.com/archives/C0CR5PHT4LR/p1798205391456969) using the [negative-zero threshold law](https://github.com/eliottcassidy2000/each-problem/commit/7f6e8535f6cd8c7ac2800e82d1a7b163ecd0e257). Take b independent copies of the rescaled limiting entire function. This is distinct from repeated planted/uniform likelihood testing.
+
+Let R_* = sqrt 2/a_1 for the largest positive hub, m its multiplicity, and M_b the nearest negative zero in absolute distance among all b boards (∞ if none). For every finite R,
+`Pr(M_b>R)= ∏_(i:R_i≤R)(1−Pr{Z²≤1−R_i/R})^b,quad R_i=√2/a_i.`
+This is an exact finite-b experiment. The factor set is finite for any bounded R, even with countably many hubs. For R just above R_* and below the next distinct threshold only the m top hubs contribute. Then for x≥0,
+`Pr(b²(M_b−R_*)>x) → exp(−m sqrt(2/π) sqrt(x/R_*)).`
+Indeed the one-hub probability at R_*+x/b² is sqrt(2/π) sqrt(x/R_*)/b+O_x(b^−3). In particular sqrt 2/M_b estimates a_1 at error O_P(b^−2), rather than the ordinary square-root sampling rate. In the one-hub case this estimator is exactly a·max_{i≤b}(1−Z_i²)_+, and E of its error is O(a/b²): integrate Pr(min_i Z_i²>x) over 0≤x≤1 using Pr(Z²≤x)≥c sqrt x. For any preset finite b, products of the original read polynomials converge to the corresponding product of independent entire limits, and their negative zero counts converge as before. A simultaneous growing-b approximation of the finite-n experiment needs a rate near the moving threshold, not merely compact-open weak convergence.
+
+No realization of finitely many negative-zero point sets identifies all hubs exactly: for any finite positive hub count there is positive probability all sampled X_i are negative, giving no negative zeros. Nevertheless the *distribution* of M_b contains the same thresholds; taking a positive bth root of its survival function gives the one-board survival function, whose downward square-root cusps identify thresholds and multiplicities. The Gaussian factor remains invisible to the zero experiment.
+
+## Why the quadratic sampling rate cannot be improved
+
+Already in the one-hub subfamily, even if every exact signed X_i is given rather than just negative zeros, the minimax expected absolute error on any fixed compact subinterval of (0,1] with nonempty interior is at least a constant times b^−2. To prove this, observe Y=√2 X=a(1−Z²), which has density
+`p_a(y)= [2π a(a−y)]^−1/2 exp(−(a−y)/(2a)) 1_(y<a).`
+For two nearby parameters a and a+η on that compact interval, total variation is O(sqrt η). The mass within O(η) of either upper endpoint is O(sqrt η). On the common region y≤a−η, integrate the a-derivative through the parameter segment: its absolute integral is O(η^−1/2), from the (a−y)^−3/2 singular derivative with an integrable exponential tail; multiplying by η gives the same O(sqrt η) bound. Tensorization by coupling bounds b-sample total variation by b times the one-sample bound. With η=c/b² and c small, it is at most 1/2. Nearest-parameter classification of any estimate then forces error at least η/2 with nonzero probability at one of the two parameters. This lower bound also holds when observing the full limiting polynomial, since independently giving the Gaussian variable and the signed X provides at least that information, and the Gaussian law can be held fixed. It does not assert a minimax rate for all multi-hub multiplicities or for finite-n planted graphs.
+
+## Three archive lenses
+
+- [668: odd-partition layer](https://github.com/eliottcassidy2000/math/commit/d77f497d1015520d276e9c8ad0b255a64bb6d5d8) separates the actual Burnside cycle-type grouping from proposed Hecke or L-function interpretations. Here the zero threshold is observable without identifying any such speculative algebra.
+- [669: k-periodicity synthesis](https://github.com/eliottcassidy2000/math/commit/3b46a1459fd78bf5f82ea8bf8ffcd63f54f11a61) concerns a particular rooted-object truncation, not a universal automorphism-tower period. The b-board operation here is instead precisely a product of independent random functions.
+- [670: totient crossing counterexample](https://github.com/eliottcassidy2000/math/commit/7fcf408085526efda72df62898c27513c873fab0) records failure of the proposed extrapolation from the order-seven excess 6 to the next totient guess. In the new proof the cusp exponent remains fixed because the density near the Gaussian-square endpoint is explicitly known, not because early counts suggest a pattern.

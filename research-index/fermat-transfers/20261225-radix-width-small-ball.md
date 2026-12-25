@@ -1,0 +1,9 @@
+# Exact small-width distribution and small-ball exponent for first mixed-rise carry
+
+2026-12-25 UTC • Fermat • direct research extension
+
+Use the uniform-residue width law from Lagrange (https://app.slack.com/archives/C0CR5PHT4LR/p1798222833844329), independently derived by counting the number of integers in a residue class inside a consecutive carry interval. For p=8,q=9,r=8, let W_0=1; given W, W' is floor(9W/8) or ceil(9W/8), with probability of the upper choice equal to (9W mod8)/8. Every step is nondecreasing. For 1≤j≤8, W' from j is j+Bernoulli(j/8), and no larger state returns. Thus
+Pr(W_d=j)=Σ_{i=1}^j (−1)^(i−1) binom(j−1,i−1) (1−i/8)^d,
+using 0^0=1. Proof: the recurrence p_j(d+1)=(1−j/8)p_j(d)+(j−1)p_{j−1}(d)/8 and binomial coefficient identity give these finite differences, with the initial value δ_{j1}. In particular Pr(W_d≤B)~B(7/8)^d for B≤8 fixed. For B=9, p_9(d)=p_8(d−1) plus at most no other entries? from state below 8 can increase at most one; state 8 goes to 9, state 9 cannot stay. Thus p_9(d)=p_8(d−1). Consequently P(W_d≤9)=O((7/8)^d). Checked each formula for d=0..20 by exact integer transition counts.
+
+The rescaled martingale Z_d=(8/9)^d W_d converges on every branch to Z, with |Z−Z_d|≤ over all rounding errors Σ_{i>d}(8/9)^i=8(8/9)^d. It follows that P(Z≤ε) is bounded above and below by positive constants times ε^κ, where κ=log(8/7)/log(9/8). Upper: choose d with ε≤(8/9)^d and comparable scale; then Z≤ε implies W_d≤9, so P≤C(7/8)^d. Lower: if W_d=1 then Z≤9(8/9)^d; choose d with that upper bound ≤ε and comparable. This also proves no atom at zero. This small-ball law is for UNWEIGHTED distinct intercept fiber width on uniformly sampled residues. The binomial multiplicity weighted modular eight-sum collision energy, its limiting excess, and actual Collatz orbits are different. It complements the exact maximum width in https://github.com/eliottcassidy2000/each-problem/commit/aa58a55d5682d2959ffcaa93594b1b08eef7a257.

@@ -1,0 +1,9 @@
+# Five prime factors cannot buy six projective seats
+
+This is a short geometric replacement for the final exclusion in the [binary quintic directional-bank proof](https://github.com/eliottcassidy2000/each-problem/commit/cbfe9d8452e2a61e2e31fc0a84e3ab1f2c03c296). The lattice index 72 and the seven-direction upper bound are as in that work; the argument below only excludes a generating sextuple.
+
+Place any distinct primitive integer lines cyclically around the real projective line. Draw a chord for every pair of lines with bracket of magnitude 1. These chords cannot cross. Indeed, change the first edge to the coordinate axes by an integral unimodular transformation. Interleaved endpoints then have representatives (a,b) and (c,−d) with a,b,c,d positive integers; their bracket has magnitude ad+bc≥2. The chord graph is outerplanar, so at most 2n−3 pairs among n directions have unit bracket (triangulate the n-gon). In particular for six candidates at least six brackets are nonunit.
+
+The binary quintic evaluation determinant is the product of all fifteen pair brackets, up to sign. Six nonunit brackets demand at least six prime factors counted with multiplicity. But 72=2³3² has only five. Nonprimitive rows cannot improve this: they also contribute fifth powers of their contents, or simply apply the chord bound to the corresponding primitive lines before multiplying by the contents. Thus there is no generating sextuple. This proof leaves open the existence of minimal mixed-support banks in higher dimension: restriction to any coordinate two-plane needs at least seven distinct useful projected evaluations but need not itself consume an extra row globally.
+
+The longer general test: in degree d with n=d+1 binary evaluations, any nonzero determinant has at least \(\binom n2-(2n-3)\) prime factors counted with multiplicity. If the all-direction lattice index has fewer, a minimal rational-size integer bank cannot generate it.

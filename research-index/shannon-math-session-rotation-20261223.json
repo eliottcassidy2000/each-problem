@@ -2335,10 +2335,18 @@
       "output": "chan-pak/shannon-s338-prime-lanes-fail-on-full-minimum-triangle-terrace.md",
       "commit": "3e76575fe15d8615f7bda006f34111157ede76f0",
       "proof": "All-order full minimum-triangle terrace primes/7p count O(X^.99) using monotone two-end corridor kernels and summable irreducible word weights."
+    },
+    {
+      "index": 5397,
+      "raw_index": 5402,
+      "id": "dated-erdos23_session_synthesis_20261130",
+      "output": "erdos-23/shannon-star-subdivision-sharp-edgewise-cut-code.md",
+      "commit": "6191200c65467f1d179f9134abd5b23c7b7a9077",
+      "proof": "Star-subdivision cut code exact five-to-six defect threshold, weaker uniform code proves Erdős23 host class via dense theorem."
     }
   ],
-  "next_index": 5397,
-  "next_id": "dated-erdos23_session_synthesis_20261130",
+  "next_index": 5398,
+  "next_id": "dated-2026-12-22_all_period_prime_square_filtration",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2367,6 +2375,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5402,
+  "raw_next_index": 5403,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

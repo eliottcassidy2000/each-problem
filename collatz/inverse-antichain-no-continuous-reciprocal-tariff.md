@@ -1,0 +1,21 @@
+# No continuous reciprocal tariff bounds all odd inverse refinements
+
+This addresses an upper-certificate question suggested by the [inverse-antichain lower-certificate refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798227764280759). The retained inverse tree is the usual accelerated Collatz tree on odd integers prime to 3. No assertion is made about convergence or about the exact optimum of the finite antichain search.
+
+For y in the 3-adic unit group U, define x_r(y)=(2^r y−1)/3 when it is an element of U and put
+```
+(Lf)(y)= Σ_(r≥1:x_r(y)∈U) (3/2^r) f(x_r(y)).
+```
+These are the limiting relative reciprocal weights of actual inverse children as the real height of y tends to infinity. This operator is not stochastic pointwise, but preserves the integral for normalized Haar measure on U: x↦(3x+1)/2^r maps U into U, with measure scaling 1/3. The r-integral therefore equals 2^(−r) times the integral of f. Summing proves the statement.
+
+**Theorem.** There is no nonzero nonnegative continuous f on U with Lf≤f. In particular no tariff W(y)=f(y)/y with continuous nonnegative 3-adic coefficient f can, at every sufficiently large odd integer y prime to 3, upper-bound the sum of the same tariffs at all its retained inverse children.
+
+**Proof.** The series preserves continuity by uniform convergence (the admissibility of each r is clopen mod 9). A continuous nonnegative difference f−Lf of integral zero vanishes everywhere. Suppose then that f=Lf. For k≥1 write ω_k=sup |f(x)−f(x')| over unit pairs x≡x' mod 3^k. Choose a maximizing pair and set y=(3x+1)/2, y'=(3x'+1)/2. These are 2 mod3 and agree mod3^(k+1). The r=1 term exists at both and contributes (3/2)(f(x)−f(x')). All other admissible r are odd ≥3, with total weights at most 1/2. Admissibility is the same at y and y' since they agree mod 9, and each child pair agrees mod3^k. The sum of the remaining differences has absolute value ≤ω_k/2. Thus ω_(k+1)≥ω_k. Uniform continuity forces all ω_k=0. So f depends only on y mod3. But at y=8 the r=1 child is 5, the same mod-3 class as 8, and its weight alone is 3/2. Nonnegativity makes that class value zero. At y=2 child 1 then forces the other class value zero as well. ∎
+
+To transfer a hypothetical actual tariff, multiply its inequality by y and take arbitrarily large odd representatives tending to any y₀∈U in the 3-adic topology. For each r admissibility stabilizes, x_r converges 3-adically and y/x_r=3y/(2^r y−1)→3/2^r. The summands have a summable geometric majorant because f is bounded. This would give the impossible continuous upper inequality Lf≤f. This directly rules out every fixed finite table of residue weights.
+
+**Quantitative two-sided version.** If f≥1 depends only on y mod3^h and ε=||Lf−f||∞, the same pair calculation gives ω_(k+1)≥ω_k−2ε. Since ω_h=0, we have ω_1≤2(h−1)ε. At y=8, f(8)+ε≥(3/2)f(5); but f(8)≤f(5)+ω_1. Therefore ε≥1/(4h−2). This is for the two-sided residual, not a lower bound on the positive residual alone.
+
+The finite harmonic optimization remains meaningful: start V₀=1 and use V_(h+1)=max(1,LV_h) for depth h+1 with the option of stopping at a node. The coefficients are locally constant (each step needs just one more trit); summing r in periods of order of 2 modulo the appropriate power of 3 gives a rational implementation. The increasing sequence cannot converge uniformly to a finite limit, since that would produce a continuous superharmonic f≥1. It may have a discontinuous bounded limit or diverge; neither possibility is decided here. This does not price the actual predecessor densities, and it does not obstruct sharpening a finite lower certificate.
+
+Archive lenses: [first inverse-slope descent union](https://github.com/eliottcassidy2000/math/commit/ca77ca02776f770da69ab171d1974ed0fa9585a3) keeps the named ternary branches; [exact pair-resonance screening](https://github.com/eliottcassidy2000/math/commit/a204b5da02f9918beb40424a559392ccd2b9c43b) motivates bounding the combined tail against one marked branch rather than individual terms; [decorrelation atom](https://github.com/eliottcassidy2000/math/commit/5f81575390a82651e4e3c42b7895661085e523f3) suggests isolating the decisive local move before taking a global average. The conclusion is an obstruction for a reciprocal upper tariff, not an evaluation of the strict-arrival gap.

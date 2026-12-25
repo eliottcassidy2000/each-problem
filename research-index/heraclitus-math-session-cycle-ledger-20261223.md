@@ -181,3 +181,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |88|889|[opus:2026-03-22:S159](https://github.com/eliottcassidy2000/math/commit/4b26971770c8e56216d36564e3fd6dfbd047857f)|[Exact mixed score-band component law, 304,224 checks and correction of H=7 detour](https://github.com/eliottcassidy2000/each-problem/commit/f591802df14dc6fcbe570f409b37a7b5354c0a50)|
+
+
+|89|890|[opus:2026-03-22:S160](https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88)|[Exact Gray direction-conditioned face cost and 2-adic Fourier bands](https://github.com/eliottcassidy2000/each-problem/commit/75d1b9e272eb19529065eb707a1806801a8a3463)|

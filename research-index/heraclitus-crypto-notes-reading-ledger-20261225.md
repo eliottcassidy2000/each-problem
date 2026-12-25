@@ -38,3 +38,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 17:37–17:49 UTC: actual notes/000001-threshold-ml-dsa/map.md L261–340, classification of joint versus scalar tests and resource rows. [Pure scalar-sum product-chain majorization and equality](https://github.com/eliottcassidy2000/each-problem/commit/769aa645438597c455de98293fc133126ce71a7c); 68,921 controls, Slack 1798220920.925949 verified. Next L341. No protocol/security claim.
+
+
+- 2026-12-25 18:07–18:21 UTC: actual `notes/000001-threshold-ml-dsa/map.md` L341–420, classification tables, local/joint eligibility and resource rows. [Pure coefficientwise balanced block occupancy and exact strictness](https://github.com/eliottcassidy2000/each-problem/commit/cda937eefaa8000b67f3dfa1cbee417c3614a8d2), 157,325 exact checks, Slack 1798222879.727249 verified. Next L421. No operational security or protocol claim.

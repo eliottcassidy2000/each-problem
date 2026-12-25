@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **17 = opus:2026-03-05:S1**, completed **419/5432**.
+The audit recovery is complete. Current next index **20 = opus:2026-03-05:S4**, completed **422/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -828,3 +828,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 417 | 14 | kind-pasteur:2026-03-05:S14b | [Uniform root gap despite pervasive nonreal roots](../tournaments/nemenyi-s14b-single-return-root-gap-20261225.md) — 4e5c97e9733b13c475a89e913ded2985c3db0d4d |
 | 418 | 15 | kind-pasteur:2026-03-05:S15 | [Exact upper-coefficient log-concavity failure window](../tournaments/nemenyi-s15-exact-upper-coefficient-logconcavity-window-20261225.md) — ad3e75dd1bbe3f059c90eadcdbd2eda6e81239fb |
 | 419 | 16 | kind-pasteur:2026-03-05:S16 | [All-order Eulerian Hamming bell curve](../tournaments/nemenyi-s16-eulerian-hamming-bell-curve-20261225.md) — 08fdf9c774d60ac23c2dd79809102ad5857be344 |
+| 420 | 17 | opus:2026-03-05:S1 | [Exact cyclic-block insertion transfer](../tournaments/nemenyi-opus-s1-cyclic-block-insertion-transfer-20261225.md) — 3593c7dea5ec69e956e23c77f26d8d897bf90b3d |
+| 421 | 18 | opus:2026-03-05:S2 | [Exact conditional mean of an arc reversal](../tournaments/nemenyi-opus-s2-conditional-arc-flip-mean-20261225.md) — 06901cb1011f2569a8bfed50b20a6e98423a4d67 |
+| 422 | 19 | opus:2026-03-05:S3 | [Exact marked swap blocker census](../tournaments/nemenyi-opus-s3-swap-defect-blocker-histogram-20261225.md) — 09059e7f55327356ddef9b5353a595115f7dba88 |

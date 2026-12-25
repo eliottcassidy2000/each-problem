@@ -2935,10 +2935,18 @@
       "output": "tournaments/shannon-transfer-366-flip-boundary-score-law-20261225.md",
       "commit": "77c1228d32ede04e4e1dc5fef23821f186025919",
       "proof": "All-order GS flip boundary-score law, 33,866 checks; arbitrary fixed arc set c3 delta from divergence, exact binomial. Direct Chan-Pak fixed-port four-coordinate H-neutral/Kemeny-sensitive all-word family 62a06d95543532f6408aceb91a6db80b1e508f95."
+    },
+    {
+      "index": 59,
+      "raw_index": 60,
+      "id": "opus:2026-03-06:S1",
+      "output": "tournaments/shannon-transfer-367-tiling-weight-exact-variance-20261225.md",
+      "commit": "4e547592ec1e9fed0ef5f6f65a24ceb7f1d8060b",
+      "proof": "Exact chart c3 variance, optimal weight-conditioned mean and retained variance fraction asymptotic 4/(9n), 33,866 checks; archive variance corrected."
     }
   ],
-  "next_index": 59,
-  "next_id": "opus:2026-03-06:S1",
+  "next_index": 60,
+  "next_id": "opus:2026-03-06:S2",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2967,6 +2975,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 60,
+  "raw_next_index": 61,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

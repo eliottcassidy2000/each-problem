@@ -625,3 +625,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 304/5415 · index 4949 · 2026-10-29 main S104 (pinned 7aa86d85) · 869d817e990c08a26e7b200a4d74493fdf8a7787 · certified finite basin sharpens cheap controller first-return bound to 12.254 log₂n+34 odd visits at N=10001, division clock retained; not ordinary descent. Slack1798155567.073399.
 
 - 305/5415 · index 4950 · 2026-10-29 main S105 (pinned 7aa86d85) · 0ae300adf57cbc6e64661ecee04bba63934ac7a5 · exact Gaussian worst-case TV cutoff of fair vertex refresh, labeled and class; planted-transitive lower and named overlap χ² upper. Slack1798156924.052659.
+
+- 306/5415 · index 4951 · 2026-10-29 main S106 (pinned 7aa86d85) · 4f0114fd309f904d8544dcf229f60f2fc87f709c · sharp stable-layer reverse comb widths 9,7,5,3,2,1, native clock uniqueness; all-source width≤27, 10531 checks. Slack1798157123.082209.

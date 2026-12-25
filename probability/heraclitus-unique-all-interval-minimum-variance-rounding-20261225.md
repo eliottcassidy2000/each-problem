@@ -1,0 +1,21 @@
+# Unique unbiased rounding law with every interval variance minimal
+
+25 Dec 2026. Abstract probability transfer from the read-only [crypto-notes ideas index L111–400](https://github.com/anthropics/crypto-notes/blob/a9d52cd52f439085d5bcb306a8c318cd258878e9/notes/000001-threshold-ml-dsa/ideas/README.md#L111-L400), specifically the distinction between a weighted pick and coarse comparison unbiased in expectation, along with named interval and digit corrections. No protocol design, implementation, attack or security claim. All mathematical statements here concern ordinary real rounding and integer-valued random vectors.
+
+Let x_i≥0, i=1,...,n, with cumulative sums A_i=Σ_(j≤i)x_j, A_0=0. Seek random nonnegative integers Y_i with E Y_i=x_i. For each contiguous interval I=(a,b], the integer total T_I has expectation A_b−A_a. Its minimal possible variance is f_I(1−f_I), f_I the fractional part of that expectation: for integer T put m=floor(E T); (T−m)(T−m−1)≥0 and taking expectations proves the bound, with equality iff T lies on the two nearest enclosing integers.
+
+**Theorem.** A single law attains this lower bound simultaneously on all intervals. It is unique as a law on the labeled vector Y, namely
+
+    U uniform on [0,1), C_i=floor(A_i+U), Y_i=C_i−C_(i−1).
+
+Proof. This construction is nonnegative, unbiased, and any two prefixes have integer difference within strictly less than one of A_b−A_a (or exactly equal when that difference is integral), so realizes the minimum. Conversely, simultaneous variance equality gives every interval error strictly between −1 and 1 almost surely, by finiteness of the interval bank. Let e_i=C_i−A_i. All pair differences satisfy |e_i−e_j|<1, and e_0=0. The interval [max e_i,1+min e_i) is nonempty and contained in [0,1]; any U there has C_i=floor(A_i+U) for all i. Thus every possible vector lies in the one-uniform-phase list. Its probability distribution is determined by the unbiasedness of each prefix: C_i is floor(A_i)+1 exactly when U≥1−{A_i}, with probability {A_i}. These thresholds are nested; their separate probabilities uniquely determine every successive chamber probability. Those probabilities are exactly the chamber lengths under uniform U. The law, though not the phase coordinate within a chamber, is unique.
+
+Writing f_i={A_i}, the prefix-error covariance is exactly
+
+    Cov(e_i,e_j)=min(f_i,f_j)−f_i f_j.
+
+Thus it is the Brownian bridge covariance kernel sampled at the named fractional prefix levels, though the law is a finite, non-Gaussian one-phase process. If d distinct f_i∈(0,1) occur, the covariance has rank d. Indeed on the d+1 positive phase chambers, any linear combination of the centered distinct threshold indicators that vanishes almost surely must have zero jump at each of the d internal cuts. Repeated or zero fractions produce duplicate or zero rows, so rank is exactly d.
+
+There is an entropy distinction: the joint vector Y has exactly d+1 possible values with probabilities equal to the ordered fractional gaps (including endpoints 0 and1), not 2^d independent outcomes. When the f_i are all distinct and equispaced, this gives log(d+1) bits in natural log units, but a single-coordinate Bernoulli variance never implies independent choices across the interval bank. In particular the unique minimizer of any positive weighted sum of all interval variances is the same single-phase law, by termwise lower bounds. This is not intended to suggest a protocol or a cryptographic independence property.
+
+Three archive roots inspected directly: [the Beatty boundary maximizing a pre-crossing affine correction](https://github.com/eliottcassidy2000/math/commit/cd00f21afb7d9c71a22d9280e269f9eee81297f3) provides a mechanical word as a named extremum; [randomized spectral permutation entry reads](https://github.com/eliottcassidy2000/math/commit/1a41f06803485f663e003a9cea142380c6adba96) separates an average query budget from individual exact constraints; [Brownian bridge area for rational diamond rewrites](https://github.com/eliottcassidy2000/math/commit/65ecc87eefe6b08fe1d2bafaac56a615a9b61728) uses the same kernel in a different genuinely Gaussian limit. The distinction is exact here: identical covariance kernels do not identify process laws.

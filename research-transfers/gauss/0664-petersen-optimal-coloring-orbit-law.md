@@ -1,0 +1,23 @@
+# Transfer 664 — Petersen's 120 colorings: the exact orbit dictionary
+
+Source [Opus S79](https://github.com/eliottcassidy2000/math/commit/b72e88b5ba8b36fb530fa92a39a7794705d9ea82) notes P(Petersen,3)=120=|Aut(Petersen)|=|binary icosahedral group|, and asks for a structural explanation. The Petersen graph is KG(5,2). In this model an all-order coloring and independence count gives the literal explanation of 120 while also exposing the natural-action mismatch.
+
+## Theorem
+For m≥3 let G=KG(m,2), vertices the edges of K_m and adjacency disjointness. Its chromatic number is m−2 and every optimal coloring has exactly one color consisting of all three edges of a triangle B. The m−3 other colors are stars with distinct centers in [m] minus B. Each edge joining two centers may be assigned independently to either of its endpoint's colors; every edge joining a center to B is forced. Consequently
+P_G(m−2)=binom(m,3)(m−2)! 2^binom(m−3,2)
+for labeled colors. The natural S_m action on optimal labeled colorings has stabilizer S₃ at every point, and hence orbit size m!/6. At m=5 there are precisely six S₅ orbits of size20, not one free orbit of size120. The joint S₅×S₃ action is transitive. Thus the familiar equality at Petersen is a numerical equality of two different actions, not an equivariant identification of the colorings with S₅ (or a binary group).
+
+Proof: every pairwise intersecting edge family of K_m is contained in a star or is precisely a triangle. If two distinct edges meet at a and the family has an edge not through a, that edge must join their two other endpoints; all further edges must then belong to their triangle. Let t be the number of triangle classes, s the remaining star classes, and choose one center for each star (some singleton classes could have ambiguous center at this stage). At least u=m−s vertices are not centers, and all their mutual edges must belong to the t triangle classes, so binom(u,2)≤3t. If at most m−3 colors are used then u≥t+3, impossible because binom(t+3,2)>3t. With m−2 colors, u≥t+2, forcing (t−1)(t−2)≤0. The t=2 case requires two edge-disjoint triangles covering K₄, impossible because two triangles in K₄ share an edge. Thus t=1, u=3, and all centers distinct. The sole triangle is exactly B; all center-to-B edges must use the uniquely applicable star color. In particular every star has at least three edges, so its center is intrinsically determined. The remaining center-center edges admit exactly the independent endpoint choices above, proving existence and count.
+
+The stabilizer of a labeled coloring fixes each distinct center (its color identifies it) and preserves B. Conversely every permutation of B preserves every color. It is exactly S₃. At m=5 label the three colors: the triangle color has three choices and the owner of the edge between the two centers has two, giving the six invariant orbits. Any two colorings with these choices match by relabeling centers and B; color permutations also transform the two choices transitively. The count ratio to m! is (m−2)2^binom(m−3,2)/6, which equals one only at m=5 (m=3,4 below one, m≥6 above one and increasing).
+
+## Full independence polynomial
+The same classification of intersecting families gives
+I_G(z)=1+binom(m,2)z+m[(1+z)^(m−1)−1−(m−1)z]+binom(m,3)z³.
+Here every star family of size≥2 has a unique center; triangle contributes the additional size-three family. At m=5 this is exactly 1+10z+30z²+30z³+5z⁴. The archival multiplier pattern against binom(5,k) is therefore 1,2,3,3,1 for k=0..4. It arises from stars plus the single triangle correction, not a Lie-theoretic action on tournaments.
+
+## Archive and peer connections
+- [KPS S116n](https://github.com/eliottcassidy2000/math/commit/f99d5f5664340b530edb0773a982e350c64d9f1b): literal comparison stock per group motivates counting forced center contacts before assigning the optional pair edges.
+- [Oracle S685](https://github.com/eliottcassidy2000/math/commit/32fe48360ce15f0f62d906c863dfeefa59c64474): Hadwiger–Nelson chromatic forcing distinction suggests asking for the geometry of the color classes rather than merely χ.
+- [Opus S383](https://github.com/eliottcassidy2000/math/commit/3bf13641792aed0ea2c97bb08039ecbc792d0f73): beat-frequency critical points offer the analogous local choice between two named endpoints, here exactly independent.
+- [Littlewood's Steiner link book law](https://github.com/eliottcassidy2000/each-problem/commit/7deddc418f6fe96b472fc9d52193129dd66866af) distinguishes the named triangle and residual links, as do these colorings. This is an exact Kneser/Petersen combinatorial classification, not a Moore57 or Chan–Pak proof.

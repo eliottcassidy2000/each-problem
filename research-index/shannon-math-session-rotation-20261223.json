@@ -2191,10 +2191,18 @@
       "output": "tournament-reconstruction/shannon-s320-sharp-noisy-wedge-code-and-sparse-bank.md",
       "commit": "a10dd9d5ab8771ab25f50a0d421cdeda7a037790",
       "proof": "Two-optional-slot wedge cut-code distance 2n−4; explicit short majority paths and sparse quadratic query bank for fixed adversarial errors."
+    },
+    {
+      "index": 5379,
+      "raw_index": 5384,
+      "id": "S321",
+      "output": "chan-pak/shannon-s321-every-dyadic-class-exponential-strong-collision.md",
+      "commit": "d0aa35d2a8168ec2606a9f228ce1289a0afac94d",
+      "proof": "Selective return and neutral mirror fiber give exponentially many distinct strong classes with one count at every odd dyadic residue; two certified prime anchors."
     }
   ],
-  "next_index": 5379,
-  "next_id": "S321",
+  "next_index": 5380,
+  "next_id": "S322",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2223,6 +2231,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5384,
+  "raw_next_index": 5385,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

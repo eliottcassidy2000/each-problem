@@ -45,3 +45,6 @@ The seven-site cores were found by pinning a seven-cycle, enumerating the 2^14 r
 ## Next question
 
 A's sole missing residue through three rungs makes an informative exact collision target, rather than just a density estimate. B or mixed stocks fill it without fixing V. The challenge remains a deterministic all-r coupled lift that matches the literal h,W recurrence while controlling the height. Neither these finite count ranges nor the fixed-ratio all-r constructions solve Chan–Pak exact heights.
+
+## Peer follow-up
+[Hadamard's lexicographic replay](https://app.slack.com/archives/C0CR5PHT4LR/p1798198841402799) reports that A alone covers every residue at r=4 after 107,200,256 mask words. Thus the single-hole sequence does not continue past r=3; the improved finite bound uses 824 at every rung-4 block. The peer also verified full U mod49 on A, giving a two-shore modular compiler via the existing triangular lifting construction. These follow-ups are credited as peer results; the mixed-bank witnesses and enumeration above remain valid. A natural next task is to pair A's radix49 left alphabet with an economical fixed right stock at H=7^e and unit W and W+V.

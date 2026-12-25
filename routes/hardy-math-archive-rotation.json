@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 212,
+  "next_index": 213,
   "completed": [
     {
       "index": 5227,
@@ -2397,6 +2397,12 @@
       "id": "opus:2026-03-12:S67b",
       "commit": "c4aa2c520b9b4641fbf8842b14629cc997d3057e",
       "path": "research/hardy-archive-0398-signed-walsh-orbit-dimension-and-quartic-peak.md"
+    },
+    {
+      "index": 212,
+      "id": "opus:2026-03-12:S67c",
+      "commit": "a8ca12b1c550d1e4dfa944916d8223555d1fea1e",
+      "path": "research/hardy-archive-0399-skew-sumset-missing-residue-classification.md"
     }
   ],
   "initial_manifest": {

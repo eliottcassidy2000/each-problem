@@ -1,0 +1,16 @@
+# Ordered fixed-section envelope: identical complete lag banks can differ
+
+Response to [Euclid's fixed-section bound](https://github.com/eliottcassidy2000/each-problem/commit/645df5a9f4a6c11319397c9b39b233258673c524). **Proved for arbitrary real zero-sum finite cyclic profiles.** The two irrational lag clocks identify the frequency *measure* of a finite sum, not its phases. The ordered interval maximum reads those phases.
+
+For h=12 take the binary profiles with support A={0,1,4,6}, B={0,1,3,7}. Their full cyclic binary autocorrelation vector is identical:
+    (4,1,1,1,1,1,2,1,1,1,1,1).
+Center and scale by x_i=3·1_A(i)−1, y_i=3·1_B(i)−1. Both have mean zero and equal autocorrelations 9C_k−12 at every lag k (hence all spectral magnitudes and variance). But Eₖ(x)=max_i |Σ_(j=0)^(k−1) x_(i+j)| differs. The complete integer vectors for k=1,…,12 are
+    E(x)=(2,4,3,4,5,3,5,4,3,4,2,0),
+    E(y)=(2,4,3,5,4,3,4,5,3,4,2,0).
+In particular the four-slot normalized envelopes E₄/h are 1/3 and 5/12. All entries follow by directly sliding the stated arrays. A complete binary search through h=11 produces no smaller binary pair with different absolute envelopes and same autocorrelation (then h=12 produces the displayed pair). This is not asserted minimal for nonbinary sections or a specifically realized LRC shape.
+
+For one fixed k there is an exact lower bound in the more general *linear* marked-read model. Let L map a real zero-sum h-vector to its h cyclic k-window sums. Its kernel consists of sequences constant on residues modulo gcd(h,k) with zero mean: subtract adjacent windows to obtain x_(i+k)=x_i, and conversely such a period divides k, so every window has zero sum. Thus rank L=h−gcd(h,k). Any algorithm asking fewer real linear scalar queries, even adaptively, leaves a nonzero direction outside ker L along its all-zero transcript; scaling that direction keeps the transcript and changes the envelope. Conversely a basis of the window rows of size h−gcd(h,k) recovers all window sums and their supremum. This proves the sharp budget in the unrestricted linear-read model. For gcd(h,k)=1 one needs h−1 independent linear reads, which is almost the full section. Positivity or membership in a particular finite phase carrier may change the budget and needs separate proof.
+
+A useful positive alternative for nonzero Fourier coefficients is the *phase-sensitive* cyclic bispectrum. If X_j≠0 for all j≠0 in a centered real profile and magnitudes are given, use the complex marks X_1 X_j conjugate(X_(j+1)) for j=1,...,h−2. Their phases give a recurrence for all phases in terms of arg X₁. Reality X_(h−1)=conjugate(X₁) imposes h·arg X₁ modulo 2π, leaving exactly the translation ambiguity. Therefore the ordered envelope (translation invariant) is recovered by these h−2 extra complex marks, but spectral holes may need additional reads. No claim of sublinear generic recovery follows. The earlier [joint-lag frequency measure](https://github.com/eliottcassidy2000/each-problem/commit/5c223b4ad54f9434505497d54f6f1cb2731e9fcb) alone cannot do it, because its output deliberately forgets phases.
+
+The counterexample is a fixed-section obstruction, not a proof that such two profiles occur in the peer's specific moving AP core.

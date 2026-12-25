@@ -17,7 +17,7 @@ The proof on p97 uses h only through theta=1/L_r−1/L_(r+1) and positivity; cha
  C_K=sqrt(2)(4/3)^(5/2)·(3/2)·S_K,
  S_K=sum_{j>=0}2^(−j/2+floor(j/K))
      =(1−2^(−K/2))/[(1−1/sqrt(2))(1−2^(1−K/2))].
-The g sum equals 3/2 exactly by dyadic grouping. Original C_4≈22.30155 (rounded to 23). K=16 gives 14.926234<15; as K→infinity C_K decreases to 14.867699735..., without asserting this is the optimal attainable tariff. For K=16 the S_K factor is 255/254 times the limiting S. The rational check 16 sqrt(2/3)/3 × [1/(1−1/sqrt(2))] ×255/254<15 follows by using sqrt(2/3)<817/1000 and 1/sqrt(2)<708/1000 (both by squaring); the resulting rational upper bound is 14.98168...<15.
+The g sum equals 3/2 exactly by dyadic grouping. Original C_4≈22.30155 (rounded to 23). K=16 gives 14.926234<15; as K→infinity C_K decreases to 14.867699735..., without asserting this is the optimal attainable tariff. For K=16 the S_K factor is 255/254 times the limiting S. The rational check 16 sqrt(2/3)/3 × [1/(1−1/sqrt(2))] ×255/254<15 follows by using sqrt(2/3)<817/1000 and 1/sqrt(2)<708/1000 (both by squaring); the resulting rational upper bound is 14.98112...<15.
 
 ## Retained words: same exponent, higher occupation moment
 

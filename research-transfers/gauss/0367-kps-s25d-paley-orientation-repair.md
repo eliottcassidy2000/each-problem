@@ -10,7 +10,7 @@ Fix a primitive element g. The quotient F_q^*/U_m is the cyclic group of size N=
 
   2^(2^(v-1)-v).
 
-The first four values at v=1,2,3,4 are 1,1,2,16. At v=1 this is the usual Paley tournament and its converse (equivalent by multiplier). At v=2 all four legal quotient words are translates of 1100. At v=3 the two classes have different circular run types: 11110000 (two runs) and 10110010 (six runs). These are statements about quotient words, not a claim about tournament homology.
+The first four values at v=1,2,3,4 are 1,1,2,16. At v=1 this is the usual Paley tournament and its converse (equivalent by multiplier). At v=2 all four legal quotient words are translates of 1100. At v=3 the two classes have different circular run types: 11110000 (two runs) and 10100101 (six runs). These are statements about quotient words, not a claim about tournament homology.
 
 For q≡1 mod4 the quadratic-residue relation is symmetric. Each unordered pair in the Paley graph has either two directed arcs or zero. Conversion to any tournament requires exactly one toggle per unordered pair and is always possible with that many, including the U_m-invariant orientations just described. Negation preserves quadratic character, so every skew set takes half of the nonzero squares and half of the nonsquares. The number of additions equals the number of removals, exactly q(q-1)/4 each.
 

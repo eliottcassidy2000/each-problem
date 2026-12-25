@@ -2943,10 +2943,18 @@
       "output": "tournaments/shannon-transfer-367-tiling-weight-exact-variance-20261225.md",
       "commit": "4e547592ec1e9fed0ef5f6f65a24ceb7f1d8060b",
       "proof": "Exact chart c3 variance, optimal weight-conditioned mean and retained variance fraction asymptotic 4/(9n), 33,866 checks; archive variance corrected. Direct Chan–Pak independent prime single-arc full-cover ladder 1d2035b3ce448856748c5f99360879f7ae1936b1; direct Collatz all-domain first numerical/multiplicative descent equality through 100,000, affine trie census 99f21ec92f5869ecc02d69ea03534c951064d573 (earlier 10,000 2d2f462b5d4dc805ef788f23c0fabd4e1b06883b). Literature-audited relative moment transfer 8d896f420d55b4493721ad50dd37209ec5c671c7 and subcritical phase-nonconstant moment ratio d1675be72a90e7543a7ec112747100d688a88bdc."
+    },
+    {
+      "index": 60,
+      "raw_index": 61,
+      "id": "opus:2026-03-06:S2",
+      "output": "tournaments/shannon-transfer-368-three-composition-sigma-burnside-20261225.md",
+      "commit": "910afd5ef0fd07453ba690b72d1ee93a7db6620e",
+      "proof": "Literal S3 positive-composition action, exact chart orbit counts 1/2/3/6, all-order H-preserving subgroup C2, 33,866 exhaustive checks."
     }
   ],
-  "next_index": 60,
-  "next_id": "opus:2026-03-06:S2",
+  "next_index": 61,
+  "next_id": "opus:2026-03-06:S3",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2975,6 +2983,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 61,
+  "raw_next_index": 62,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

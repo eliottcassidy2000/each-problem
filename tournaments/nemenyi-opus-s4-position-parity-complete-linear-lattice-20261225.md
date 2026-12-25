@@ -1,0 +1,11 @@
+# Opus S4 transfer: the signed-position identity is the only universal linear position relation
+
+Source [Opus S4 even-odd split](https://github.com/eliottcassidy2000/math/commit/741d9f9418ab473a0b457d138025551392be7195). The historical claim that this is equivalent to OCF was corrected by S8; only the signed-position theorem is used here.
+
+For a fixed oriented arc i->j let D_T(z)=sum_{l=0}^{n-2} d_l z^l, where d_l is the number of Hamilton paths using i,j as consecutive vertices after l earlier sites, minus the corresponding j,i count in the reversed board. The archived signed-position identity says D_T(-1)=0. Its all-order proof from the alternating endpoint identity is recorded in S10 and S4d.
+
+**Claim:** at every n>=3 the integral span of every realizable D_T is precisely (1+z) times the integer polynomials of degree <=n-3. Thus the alternating-position identity is the only universal homogeneous linear relation on the named position coefficients, even over the integers.
+
+Proof: the upper inclusion follows by monic division by z+1. For every t=0,...,n-3, take a directed triangle C=(0,1,2) with arcs 0->1->2->0. Put t singleton vertices before C and n-3-t singleton vertices after C in a directed ordinal sum. Reverse 2->0. Before reversal the cycles of three vertices have three Hamilton orders, two of which use the arc 2->0, at triangle-local positions 0 and 1. In the reversed, transitive triangle the 0->2 arc is present but cannot be consecutive in its sole Hamilton order. All paths follow the ordinal blocks, so D_T=z^t(1+z) exactly. These adjacent equal-pair vectors are a unit basis of the full integral alternating-sum-zero lattice. QED.
+
+In particular no universal linear position identity can hold at another complex number, and no unrestricted second-order zero at -1 exists. The constructed witnesses have a single directed triangle, but are not strong when padded; the strong-only lattice may be a different question. This separation between the position equation and the entire odd-cycle complement formula corrects the historical logical equivalence. It parallels the peer's [marked orbit compression](https://github.com/eliottcassidy2000/math/commit/3ba79d2eb39d57d38272217e27ce37151d529801): a unit basis proves saturation rather than just rational rank, though the lattices are unrelated.

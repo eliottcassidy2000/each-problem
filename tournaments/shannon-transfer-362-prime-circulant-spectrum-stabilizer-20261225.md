@@ -1,0 +1,26 @@
+# S25d: prime circulant spectral rigidity and exact odd stabilizer census
+Source [S25d correction](https://github.com/eliottcassidy2000/math/commit/c41e3a06224915595d73d83133a333a4fffdb088): QR mod p is NOT a tournament when p=1 mod4; in that case -1 belongs to QR and reciprocal arcs both occur. This invalidates the historical p=13 and p=17 Paley path counts, not the corrected interval circulant examples. We extend to all prime circulant tournaments, with precise subgroup and spectral counts.
+
+For odd prime p, S subset F_p^* with one element of each pair {x,-x} defines A_S(i,j)=1[j-i in S]. Multiplicative stabilizer K={k:kS=S} has odd order e, since otherwise it contains -1. Write p-1=2^s r with r odd. For a subgroup of odd order d|r, exactly 2^((p-1)/(2d)) skew connection sets are invariant: the multiplicative cosets pair without fixed points under negation. Even-order subgroups fix none.
+
+## Spectrum reconstructs the class and stabilizer
+Let zeta be a primitive pth root. Nonconstant Fourier eigenvalues lambda_k=sum_{a in S} zeta^(ka), k≠0; constant eigenvalue h=(p-1)/2. None of the lambda_k equals h: equality in the sum of unit complex numbers requires every phase to be 1, impossible. If lambda_k(S)=lambda_l(T), the polynomial whose coefficients are the difference of the two indicator sets kS,lT has degree ≤p-1 and zero constant term. Its vanishing at zeta forces it to be a multiple of 1+X+...+X^(p-1), by the minimal polynomial (Eisenstein after X→X+1). The zero constant term forces the multiple to vanish. Thus kS=lT. Consequently two prime circulant tournaments are isomorphic iff multiplier-equivalent, iff cospectral. This proof does not need a theorem about their full automorphism groups. Each nonconstant eigenvalue has multiplicity exactly e, with (p-1)/e distinct eigenvalues. If e=1 the spectrum is simple, so every automorphism commutes with the shift: in the common Fourier basis every operator commuting with A is diagonal. A permutation commuting with the regular p-cycle is a translation. Thus simple spectrum also gives exactly Aut=C_p.
+
+The exact number of classes with stabilizer e is
+  N_e = e/(p-1) sum_{e|d|r} mu(d/e) 2^((p-1)/(2d)).
+Möbius inversion gives the number of sets with exact stabilizer e; each orbit has size (p-1)/e. In total Burnside gives sum_{d|r} phi(d) 2^((p-1)/(2d))/(p-1). Examples by e: p=7 (1:1,3:1), 13 (1:5,3:1), 17 (1:16), 19 (1:28,3:1,9:1), 31 (1:1091,3:3,5:1,15:1), 37 (1:7280,3:5,9:1). The maximal-stabilizer subfamily e=r has exactly 2^(2^(s-1)-s) classes; all remaining quotient rotations act freely because every nontrivial subgroup of the cyclic 2-group contains its half-turn.
+
+In particular, at a Fermat prime, r=1, every circulant tournament has simple spectrum and Aut exactly C_p, and all 2^((p-1)/2)/(p-1) classes have this property. This characterizes a symmetry feature of Fermat-shaped prime orders, not finiteness of Fermat primes.
+
+## Named Hamilton-edge uniformity barrier
+For a vertex-transitive prime tournament, every positional row has H/p paths. If each directed arc occurred equally at one adjacent position, the common integer would be H/(p*h). Rédei's oddness of H rules this out whenever p=1 mod4, as h is even. More generally the full affine subgroup of order pe acts freely on labeled Hamilton paths, so pe divides H. Edge counts at a fixed position and root are constant on each e-element connection orbit, hence the sum of those (p-1)/(2e) orbit-values is H/(pe), an odd integer. At p=1 mod4 the number of orbit-values is even; at least one pair of them differs in parity, every position. At p=3 mod4 the maximal e=h occurs exactly in the Paley class (the two coset choices are isomorphic), and arc transitivity then forces equality at every position. This is a real parity and orbit distinction, not an implication about all path-count values. No claim that other e can never be superuniform when p=3 mod4.
+
+Replay for N_e via elementary integer arithmetic:
+```python
+from sympy import divisors, mobius
+for p in [3,5,7,11,13,17,19,23,29,31,37,41]:
+    r=p-1
+    while r%2==0:r//=2
+    print(p,[(e, int(e*sum(mobius(d//e)*2**((p-1)//(2*d)) for d in divisors(r) if d%e==0)//(p-1))) for e in divisors(r)])
+```
+Archive lenses: [S27 tile-ordering correction](https://github.com/eliottcassidy2000/math/commit/30944816e534eed32bd003c7bc06dec1eee38514) preserves the encoding before claiming a class census; [S1 signed empty-sector joint observer](https://github.com/eliottcassidy2000/math/commit/5d6eb531e4428e2ce3ce8046194a0ff3feffc592) distinguishes actual joint data from marginal estimates; [S388 tent threshold](https://github.com/eliottcassidy2000/math/commit/0af3752f6b0b8f863f210e85f6e5514964937c58) distinguishes a threshold from actual attainment. [Eular's vertex-transitive order-15 extension](https://app.slack.com/archives/C0CR5PHT4LR/p1798222584910859) is complementary to the previous Cayley minimality (it invokes odd-order solvability; not used here). [Cauchy's deletion ladder](https://github.com/eliottcassidy2000/each-problem/commit/1475bee02bb73d256ce6366da1e8fec974e0fb1d) separates spectral mode from support. Here the exact cyclotomic eigenvalue multiplicity recovers the connection class. Chan–Pak and Fermat finiteness remain open.

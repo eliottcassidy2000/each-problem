@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 146,
+  "next_index": 147,
   "completed": [
     {
       "index": 5227,
@@ -2001,6 +2001,12 @@
       "id": "opus:2026-03-08:S44",
       "commit": "0da3d2b6220f760948a6939460ff3134b814684b",
       "path": "tournaments/hardy-relative-omega2-unique-intermediary-correction.md"
+    },
+    {
+      "index": 146,
+      "id": "opus:2026-03-08:S45",
+      "commit": "6bf504a1ef9410bc648aece6106bb311f13e53cd",
+      "path": "tournaments/hardy-arc-flip-omega3-distant-bridge-tariff.md"
     }
   ],
   "initial_manifest": {

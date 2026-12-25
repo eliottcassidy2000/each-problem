@@ -2319,10 +2319,18 @@
       "output": "chan-pak/shannon-s336-cycle-packing-controls-all-slot-weights.md",
       "commit": "1beebd8f2d61f1738a0b5b0799d9dddf32dca19b",
       "proof": "r eligible slots force r−1 disjoint triangles even nonconsecutive; fixed triangle packing k yields sharp exponential growth base k+1."
+    },
+    {
+      "index": 5395,
+      "raw_index": 5400,
+      "id": "S337",
+      "output": "chan-pak/shannon-s337-sharp-packing-stratified-terrace-spectrum.md",
+      "commit": "a0086a4f957a0c053dc593bb2eadb5b654a603ac",
+      "proof": "Fixed packing k on minimum-triangle terrace: sharp distinct-count sparsity Θ_k((log X)^(2k)), binary superincreasing inverse."
     }
   ],
-  "next_index": 5395,
-  "next_id": "S337",
+  "next_index": 5396,
+  "next_id": "S338",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2351,6 +2359,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5400,
+  "raw_next_index": 5401,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **89 = kind-pasteur:2026-03-07:S28**, completed **491/5432**.
+The audit recovery is complete. Current next index **92 = kind-pasteur:2026-03-07:S31**, completed **494/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -900,3 +900,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 489 | 86 | kind-pasteur:2026-03-07:S26 | [Exact dyadic nonvanishing of signed Hamilton evaluation at Mersenne orders](../tournaments/nemenyi-kps-march7-s26-dyadic-tangent-nonvanishing-20261225.md) — 36a6137f4cce0421729d932a3275102394a0bc5b |
 | 490 | 87 | kind-pasteur:2026-03-07:S27 | [Imaginary Hamilton evaluation as exact tangent and secant packing read](../tournaments/nemenyi-kps-march7-s27-imaginary-evaluation-tangent-secant-20261225.md) — 22f47df42837f76bf102dc7f3692a1b7fb5a5341 |
 | 491 | 88 | kind-pasteur:2026-03-07:S27b | [Imaginary evaluation modulo sixteen reads Hamilton-cycle parity](../tournaments/nemenyi-kps-march7-s27b-imaginary-evaluation-mod16-marked-cycle-constraint-20261225.md) — 41a850d173228e95affa477a69508767422a2b3f |
+| 492 | 89 | kind-pasteur:2026-03-07:S28 | [Primary-source closure of H=21 and exact permanent gaps through 43](../tournaments/nemenyi-kps-march7-s28-permanent-H21-gap-and-small-spectrum-20261225.md) — 27f931aa13120894c9d0f965349a9963334ab67d |
+| 493 | 90 | kind-pasteur:2026-03-07:S29 | [Integral defect-histogram nullspace and parity Smith factors](../tournaments/nemenyi-kps-march7-s29-integral-cycle-type-nullspace-20261225.md) — 1f163ba7f79c8c60c5e3bd55459993d88b4dc684 |
+| 494 | 91 | kind-pasteur:2026-03-07:S30 | [Principal specialization root obstruction on the single-return triple ladder](../tournaments/nemenyi-kps-march7-s30-principal-specialization-single-return-nonreal-20261225.md) — f36896a144e5c63016223286f9a984c03d177123 |

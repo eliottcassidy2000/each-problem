@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **615/7425**. Next expanded **6551**, base 1849 automorphic_grh_tournament_chern_20261202. Wrap at 7424→0 until 5936.
+Completed **620/7425**. Next expanded **6556**, base 1854 chanpak_63_octonion_and_transitive_port_barrier_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -673,3 +673,8 @@ Completed **615/7425**. Next expanded **6551**, base 1849 automorphic_grh_tourna
 | 6548 | 1846 | 1083_crt_wedge_height_archive_20261202 | [Four affine completion classes persist over every Paley prime p>=7](https://github.com/eliottcassidy2000/each-problem/commit/eb4b4c612246517c8aa18dca89557aad2c0ab2d4) |
 | 6549 | 1847 | a000568_fourier_metagraph_spectrum_20261202 | [Exact last two stabilization increments in every large degree](https://github.com/eliottcassidy2000/each-problem/commit/ead7d000d353c040dba2124bdaa17b91c1fbfd00) |
 | 6550 | 1848 | apex_unit_bridge_inverse_20261202 | [Uniform inverse for every fixed positive even apex-row gain](https://github.com/eliottcassidy2000/each-problem/commit/1a53799ce620c23a8f4def77b6deb2f636b32209) |
+| 6551 | 1849 | automorphic_grh_tournament_chern_20261202 | [Chern nilpotency count](https://github.com/eliottcassidy2000/each-problem/commit/501e7649c72860ab70bad2f15ff50d9f9b097f79) |
+| 6552 | 1850 | berggren_sixth_moore_deletions_20261202 | [Complementary signed Moore spectrum](https://github.com/eliottcassidy2000/each-problem/commit/c30a49c1c0649c8b6b04c36ccb8e06fb3ae396e8) |
+| 6553 | 1851 | bsd_local_disk_rank_stencil_20261202 | [Signed nuisance-mode annihilator](https://github.com/eliottcassidy2000/each-problem/commit/5d28530c91680f0c045b9fb9454d68d2b7b457fd) |
+| 6554 | 1852 | bsd_signed_collatz_tournament_resonance_20261202 | [Named boundary multiplicity](https://github.com/eliottcassidy2000/each-problem/commit/dc03445a9c1031c58ea5d03422d25b28cad86f52) |
+| 6555 | 1853 | cayley_dickson_moore_tournament_third_carry_20261202 | [Arbitrary signed carry depth](https://github.com/eliottcassidy2000/each-problem/commit/973b33ec42914901f7645d391367ca1d2658ae0d) |

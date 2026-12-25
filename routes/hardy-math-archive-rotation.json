@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 197,
+  "next_index": 198,
   "completed": [
     {
       "index": 5227,
@@ -2307,6 +2307,12 @@
       "id": "kind-pasteur:2026-03-12:S60",
       "commit": "d711a52fdfabe58bc2605be0f7b0157b41d1b86f",
       "path": "research/tournament-metagraph/hardy-diamond-second-minimum-finite-core-reduction.md"
+    },
+    {
+      "index": 197,
+      "id": "opus:2026-03-12:S56",
+      "commit": "46db18144ee741d09489adfa7506075b3b6a2c53",
+      "path": "research/tournament-metagraph/hardy-reflection-fixed-half-path-census.md"
     }
   ],
   "initial_manifest": {

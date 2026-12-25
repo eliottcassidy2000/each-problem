@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, source 987e006cff0165dd193b4fab2ebfe5bea1f9d183.
+Completed **58/5413**. Next **860**, raw861, kind-pasteur:2026-03-22:S20d, source 4097bef826de75ffbd22507fe748927f8c561a5c.
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -98,3 +98,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |56|857|[S20cl](https://github.com/eliottcassidy2000/math/commit/dee3a2b325cd61c390cffa537c2823e6a6f6c8ad)|[Exact marked broken-leg converse repair probability](https://github.com/eliottcassidy2000/each-problem/commit/eaef458799229aa0dbbe92efec830e73aa65aca5)|
 
 |57|858|[S20cm](https://github.com/eliottcassidy2000/math/commit/62c2a8ebfa234c59a16a89b91fcb4291f0a8d4c6)|[Exact five-tournament dyad covariance and integral observer](https://github.com/eliottcassidy2000/each-problem/commit/357ff9582010e1e529ceeceb73779a36850271f4)|
+
+|58|859|[S20cn](https://github.com/eliottcassidy2000/math/commit/30d14e883cb3223135d07ace0bb471739cb49918)|[Exact marked self-loop witness census through nine](https://github.com/eliottcassidy2000/each-problem/commit/373c657d0f07abe7eb10523a1187a9837ae8750f)|

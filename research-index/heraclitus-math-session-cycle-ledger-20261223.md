@@ -160,3 +160,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |81|882|[S20z](https://github.com/eliottcassidy2000/math/commit/4497dc730d9c99fcf3108b9358274c1378a7b812)|[All-order labeled neutral SCC component series and quotient commutation](https://github.com/eliottcassidy2000/each-problem/commit/7ae2e510e7a56cab034e897ae39d9af42b15c834)|
+
+
+|82|883|[opus:2026-03-22:S1](https://github.com/eliottcassidy2000/math/commit/e5eab78333d1b6768ed673af1a5c1c47b5a67dc1)|[Exact up/down oscillator, endpoint-support primitive decomposition, and corrected score projection](https://github.com/eliottcassidy2000/each-problem/commit/c0063f70f1a2cc16483dba681c68110dd1694893)|

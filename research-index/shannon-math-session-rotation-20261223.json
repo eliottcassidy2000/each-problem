@@ -2719,10 +2719,18 @@
       "output": "tournaments/shannon-transfer-339-one-seam-zero-deck-cauchy-transition-20261225.md",
       "commit": "c6d728fc7b34bb977605fc3981d1673667c02e84",
       "proof": "Two exact limiting Cauchy zero laws; fixed singleton changes parity chart; separate tiny negative root. Companion Collatz near-entropy dispersion and full-order coarse-height count."
+    },
+    {
+      "index": 32,
+      "raw_index": 32,
+      "id": "opus:2026-03-05:S12",
+      "output": "tournaments/shannon-transfer-340-equivariant-packing-weighted-path-smith-divisibility-20261225.md",
+      "commit": "87ab1b42f3021bf20a3ec1120e7578ebd0c71e04",
+      "proof": "Cyclic fixed colored pack count by weighted quotient paths; even quotient divisibility r², safe-prime Paley full stabilizer census. Strong triangle partition long-tile exponent >.20571 companion."
     }
   ],
-  "next_index": 32,
-  "next_id": "opus:2026-03-05:S12",
+  "next_index": 33,
+  "next_id": "opus:2026-03-05:S13",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2751,6 +2759,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 32,
+  "raw_next_index": 33,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

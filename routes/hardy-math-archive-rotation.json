@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 209,
+  "next_index": 210,
   "completed": [
     {
       "index": 5227,
@@ -2379,6 +2379,12 @@
       "id": "opus:2026-03-12:S65",
       "commit": "07dff91bcf81008b2771e6b16095369f85c08e52",
       "path": "research/hardy-archive-0395-simple-cycle-ratio-counterexample.md"
+    },
+    {
+      "index": 209,
+      "id": "opus:2026-03-12:S66",
+      "commit": "d2a7b42fb76a4647187542891177b3848809dce3",
+      "path": "research/hardy-archive-0396-all-fixed-moment-ratio-cotangent-head.md"
     }
   ],
   "initial_manifest": {

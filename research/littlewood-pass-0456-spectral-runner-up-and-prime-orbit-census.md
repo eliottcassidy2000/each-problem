@@ -33,7 +33,7 @@ For S subset Z/p define E(S)=count(x+y=z+w in S). Weighted by actual orbit size,
 Equal E already loses H information at 13; the failure persists at 17/19. At 17 the sets {16,2,3,13,5,6,7,8} and {1,2,14,4,5,6,7,8} have energies 268 and 272, so the better H can have smaller energy. More directly, {1,2,14,4,5,6,7,8} and {16,2,14,4,5,6,7,8} both have E=272, with H=13,551,423,911 and 13,526,567,225. The exact norm runner-up theorem therefore must not be conflated with a scalar-energy monotonicity theorem. Full prime spectrum rigidity from [pass 453](https://github.com/eliottcassidy2000/each-problem/commit/8c2ce8622baefb0bbf4ece50e0bf3d97c6c671a5) is stronger than any single-moment ranking.
 
 ## Replay
-58 orbit representatives at orders7,11,13,17,19 (912 total labeled skew masks); no global all-tournament census.
+58 orbit representatives at orders7,11,13,17,19 (872 total labeled skew masks); no global all-tournament census.
 ```js
 function countRoot(n,S){let N=1<<n,O=Array.from({length:n},(_,i)=>S.reduce((b,s)=>b|(1<<((i+s)%n)),0)),d=new Float64Array((N>>1)*n);d[0]=1;for(let m=1;m<N;m+=2){let base=(m>>1)*n;for(let x=m;x;x&=x-1){let i=31-Math.clz32(x&-x),v=d[base+i];if(!v)continue;for(let y=O[i]&~m;y;y&=y-1){let j=31-Math.clz32(y&-y);d[((m|(1<<j))>>1)*n+j]+=v}}}let h=0;for(let i=0;i<n;i++)h+=d[((N>>1)-1)*n+i];return n*h}
 function energy(n,S){let c=new Uint16Array(n);for(let x of S)for(let y of S)c[(x+y)%n]++;return c.reduce((s,x)=>s+x*x,0)}

@@ -1,0 +1,7 @@
+# S6628: A quantitative interval enclosure would finish the real Moore projection
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_umbral_sieve_and_fourier_gap_20261202/README.md) (base 1926, pinned).
+
+## Transfer
+
+Suppose A is a real symmetric zero-diagonal row-sum-d matrix satisfying A^2+A=(d-1)I+J at n=d^2+1. Assume every entry lies in [-eps,1+eps]. The diagonal identity gives sum_j A_ij(1-A_ij)=0. For each row the total negative contribution from outside [0,1] is at most (n-1)eps(1+eps). Round all entries to the nearest of 0,1, symmetrically, to get B. Inside the interval the absolute rounding error t<=1/2 satisfies t(1-t)>=t/2, so its row sum is <=2(n-1)eps(1+eps); outside the row error is <=(n-1)eps. Hence ||A-B||_{row,1}<=eta=(n-1)eps(3+2eps). Since row sums of A are d and B integral, eta<1 makes B regular. The difference A^2-B^2=A(A-B)+(A-B)B has each entry bounded in modulus by (2+eps)eta using symmetry, column and row bounds, and the entry bounds on A,B. Thus the integer residual B^2+B-(d-1)I-J has entries <=(3+eps)eta. If (3+eps)eta<1 it vanishes exactly, and B is a Moore graph. In particular eps<=1/(10n) suffices for n>=2. For n=3250 this is eps=1/32500. A real circulant solution must violate the enclosure by more than that since its rounded circulant would be an abelian Cayley graph with a 4-cycle at degree57. This quantifies the archive's interval criterion; finding a noncirculant solution inside the tolerance remains open.

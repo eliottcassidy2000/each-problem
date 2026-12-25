@@ -1,0 +1,13 @@
+# Opus March 6 S1 transfer: closed tiling moments
+
+[Source](https://github.com/eliottcassidy2000/math/commit/a9f451f4d37dfabc2c1c9559ded48b33c5e87c74). Uniform independent orientations on every nonbackbone edge, with named Hamilton path 0->...->n-1 fixed. The archive asked for closed mean H on this chart.
+
+**Exact mean**
+E H = 2^{-(n-1)} [ n! + Σ_{j≥1,2j≤n-1} (n-2j)! Σ_{c=1}^j 2^c binom(j-1,c-1) binom(n-2j,c) ].
+Proof: for every ordered full vertex listing, conditional probability all its arcs present is 2^{-(n-1)} times product (1+sign) for each occurring backbone undirected edge. Sign is +1 if traversed in backbone direction, -1 otherwise. Expand product, fixing subset F of backbone edges. Each chosen run must be traversed contiguously. An odd edge-length run's two orientations cancel, an even run contributes 2. If |F|=2j with c even runs, contract them: (n-2j)! orders. Positive even run lengths are 2 times a composition of j into c, giving binom(j-1,c-1). Distribute unused backbone edges in c+1 gaps with the c-1 internal gaps positive: binom(n-2j,c). Sum.
+
+Equivalent second moment in uniform unconstrained tournament: μ=n!/2^(n-1), E_uniform H² = μ E_chart H. All named path events are equally probable, condition on one; thus the formula is a positive two-path moment count. This keeps selected adjacency blocks, not the misleading independence of individual arc locations.
+
+**Triangle covariance** Let b=e0-e_{n-1}, v_e=e_i-e_j for free edge e=(i,j), X_e independent fair signs, centered score s=b+ΣX_e v_e. c3=n(n²-1)/24-||s||²/8. Set L=2n-2, Q=2 binom(n-2,2)+(n-2)binom(n-3,2). Then Var(c3)=(L+Q)/16, Cov(c3(T),c3(flip T))=(Q-L)/16. Backbone flip negates each free sign, changing only linear Walsh part. L=Σ(b·v_e)²; Q=Σ_{e<f}(v_e·v_f)², counting shared vertices of two free edges. Orthogonality gives both identities, and Var(flip difference)=L/4=(n-1)/2. This extends the mean triangle law and matches the [peer's endpoint flux distribution](https://github.com/eliottcassidy2000/each-problem/commit/5fee7f44978e4c7a448c8d10e152b872baeaf0f1) without assuming uniform isomorphism classes.
+
+Independent exhaustive replay all literal tilings through n=7: [{"n":3,"total":2,"meanH":2,"meanC":0.5,"variance":0.25,"cov":-0.25},{"n":4,"total":8,"meanH":4,"meanC":1.5,"variance":0.5,"cov":-0.25},{"n":5,"total":64,"meanH":9.875,"meanC":3.25,"variance":1.0625,"cov":0.0625},{"n":6,"total":1024,"meanH":29,"meanC":6,"variance":2.125,"cov":0.875},{"n":7,"total":32768,"meanH":99.21875,"meanC":10,"variance":3.875,"cov":2.375}]. Algorithm: enumerate nonbackbone arc bits, count H by subset endpoint DP, c3 by score identity, flipped c3 by endpoint difference. Compare mean, variance and covariance exactly (dyadic fractions).

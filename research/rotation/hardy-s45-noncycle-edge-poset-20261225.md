@@ -1,0 +1,14 @@
+# Noncyclic arcs form a neighborhood inclusion poset
+
+Source [KPS S45](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L67151-L67178). Its Ω₂ formula is exact: C(n,3)+2c₃−e_cyc. Each directed two-path is either one of the transitive-triple paths or one of three paths on a cyclic triple. A forbidden endpoint pair admits a disjoint row of constraints; exactly the arcs in a cyclic triangle give one such row. The archive's rank(d₂)={n−1,n} needs correction: rank d₁=n−1, so over a field rank d₂=C(n−1,2)−β₁. No all-degree Boolean claim follows.
+
+## Exact new extremum within a score class
+For an arc u→v, it lies in no directed triangle iff N⁺[v]⊂N⁺[u], where N⁺[x]={x}∪N⁺(x). Indeed no v→w→u exists iff every outgoing neighbor of v is an outgoing neighbor of u. Thus noncyclic arcs are precisely strict comparisons of a partial order of closed out-neighborhoods. They are transitively oriented. In particular every arc of a regular tournament is cyclic.
+
+At even n=2m, suppose scores are m and m−1, each m times. A noncyclic arc must have high tail, low head, and equality of contacts outside the two endpoints because their score difference is exactly one. It is therefore a twin pair. Two such pairs cannot share a vertex: two heads with the same tail would force each to dominate the other, and the dual argument covers common heads. Thus there are at most m noncyclic arcs.
+
+Equality needs every vertex in a twin pair. Collapsing each pair, the quotient is a tournament of order m with twice its outdegree equal to m−1; hence m is odd and the quotient regular. Conversely duplicating every vertex of any regular m-tournament gives equality. If m is even the sharp maximum is m−1. Construction: take any regular quotient on m−1 vertices, replace all by transitive pairs, and append two singleton sites x,y. Each pair beats exactly one singleton; choose m/2 pairs to be beaten by x (and to beat y), remaining m/2−1 beaten by y (and beat x), and orient y→x. The paired scores are m,m−1, and x,y have scores m,m−1 respectively. There are m−1 noncyclic pair arcs, and no more by the upper bound.
+
+Hence in the nearly regular class the maximum number of noncyclic arcs is m−1[m even], and the maximum Ω₂ rank follows by replacing e_cyc with binom(2m,2)−m+1[m even]. Triangle count is fixed by scores. Explicit carousel quotient constructions checked for each n=4,6,…,18; noncyclic counts 1,3,3,5,5,7,7,9.
+
+This also sharpens [Noether's regular-deletion twins](https://github.com/eliottcassidy2000/each-problem/commit/5c19c7cc903697de371de2f52c55054e467092aa) and contrasts with [Euler's active-parent frontier](https://github.com/eliottcassidy2000/each-problem/commit/d3b1d37831f1c1a6935c2198503ac74d4fee832a): the noncyclic poset uses inclusion of actual neighborhoods, not the whole backward arc set. No unrestricted H₂/H₃ claim.

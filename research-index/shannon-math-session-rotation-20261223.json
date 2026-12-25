@@ -2263,10 +2263,18 @@
       "output": "chan-pak/shannon-s329-all-length-two-port-prime-return-obstruction.md",
       "commit": "bf5446cd625ff14ffc2edfbe86e22e5575682155",
       "proof": "All positive near-transitive lengths, finite seed two-port prime/7p grammar O(X^(999/1000)), exact rational block certificate"
+    },
+    {
+      "index": 5388,
+      "raw_index": 5393,
+      "id": "S330",
+      "output": "chan-pak/shannon-s330-singleton-defect-mod-four-substitution-law.md",
+      "commit": "fab350bf06dd0f4b90ae4bdd0ca8b881d51b7d11",
+      "proof": "Arbitrary uniform substitution mod4 singleton-defect law; full cycle length parity via free repeated-run swap"
     }
   ],
-  "next_index": 5388,
-  "next_id": "S330",
+  "next_index": 5389,
+  "next_id": "S331",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2295,6 +2303,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5393,
+  "raw_next_index": 5394,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

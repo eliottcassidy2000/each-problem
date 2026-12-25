@@ -1,0 +1,57 @@
+# Transfer 661 — KPS S114: marked Delannoy defect law and sharp escort-measure transition
+
+Historical source https://github.com/eliottcassidy2000/math/commit/5e91f5afadc19fa7654c5ac0fe219328d2e924a2 notes that Delannoy weights are universal rather than a primality test. We continue its actual universal mechanism through the new peer reciprocal spectator chart https://github.com/eliottcassidy2000/each-problem/commit/9484c10a18b959a5f33ebb271b646a5a13fa3c51. Slack collaborators independently gave the Bernoulli factorization and proposed the Poisson transition (https://app.slack.com/archives/C0CR5PHT4LR/p1798185904337559, https://app.slack.com/archives/C0CR5PHT4LR/p1798185935019069). The present result supplies explicit total-variation errors, a marked subset law, and the full sublinear-spectator separation.
+
+The atlas fixed-short ledger distinguishes physically interchangeable marked components from a small alphabet: https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/fixed-fiber-ledger/README.md. Here we likewise keep the named spectator selection after conditioning on the number of components.
+
+## Setup
+For k>=g>=2, the component law at positive weight w is proportional to
+B_c=w^c binom(k-1,c-1) binom(g,c), c=1,...,g.
+Squared Walsh energy has w=2 and uniform physical support count has w=1/2, as identified in the peer's shell calculation. The two laws have the SAME conditional physical-support distribution at fixed component number: each support at that number has the same energy. Thus their total variation on full physical supports equals that on the component counts. The decorated spectator positions are a separate register; a spectral mark is not a bijection of arbitrary physical vertex names.
+
+Let D=g-c, h=k-g+1, lambda=g(g-1)/(w h), and S=1/g+1/(g-1)+1/h. The unnormalized ratio to the dense shell is R_0=1 and
+R_(d+1)/R_d=(g-d)(g-1-d)/[w(d+1)(h+d)].
+Equivalently R_d=(lambda^d/d!) a_d, where a_0=1 and
+a_d=product_(i=0)^(d-1) [(1-i/g)(1-i/(g-1))/(1+i/h)]
+for 0<=d<=g-1, zero otherwise. All a_d are in [0,1].
+
+## Explicit Poisson approximation
+For all such k,g,w, the bound
+TV(Law(D), Pois(lambda)) <= min(1, lambda² S/2)
+holds. Proof: Poisson(lambda) thinned by retention probability a_d and renormalized is exactly the defect law. For d<=g, by the product union bound,
+1-a_d <= S binom(d,2).
+At d=g one factor is zero; for d>=g the same upper bound is >=1, so it holds globally. Expected thinning loss is at most S E[binom(Pois(lambda),2)]=S lambda²/2. A retained subdistribution and the original differ in TV by no more than its deleted mass, proving the result.
+
+In particular the approximation is in TV even for growing lambda as long as g=o(k^(2/3)) with w fixed (for bounded g this also tends to zero). At g≈q sqrt(k), lambda→q²/w. The bound is O(1/g) when q is a fixed positive constant. For fixed g it gives the rare-defect expansion, agreeing with the peer's first-order result.
+
+## Marked spectator set
+In the reciprocal decorated chart, conditional on D=d the d omitted spectator positions form a uniform d-subset of the g named positions: the factor binom(g,c) counts exactly these choices, independent of the other registers after conditioning. If lambda<=g, compare the entire omission indicator vector with g independent Bernoulli(lambda/g) entries. Their counts are binomial; conditional on the count their subsets are also uniform. Hence the full vector TV equals count TV, and the triangle inequality and elementary binomial-Poisson bound give
+TV <= min(1, lambda² S/2 + lambda²/g).
+For the last step one can couple each Bernoulli(q) to Poisson(q) with TV<=q² and sum independent copies. The same bound applies after applying any observation map to the decorated omitted-set register. This is not a claim that actual tournament path positions are independent, which would require lifting the marker to each named support.
+
+## Full sublinear spectator range: sharp TV transition
+Even outside the Poisson regime, the recurrence gives the exact drift equation
+E D=lambda E F(D), F(d)=(1-d/g)(1-d/(g-1))/(1+d/h).
+It is obtained by summing (d+1)R_(d+1)=lambda F(d)R_d including the zero at the terminal index. Since 1-dS<=F(d)<=1, this implies
+lambda/(1+lambda S) <= E D <= lambda.
+The peer's real-rooted component polynomial (Jacobi binomial expansion followed by Rolle) makes D itself a sum of g-1 independent Bernoulli variables under the tilted law; hence Var D<=E D<=lambda. This is a count identity, not physical support independence.
+
+If g=o(k) and g²/k→infinity, then lambda S→0, so E D/lambda→1 and Var D/lambda²→0. Thus D/lambda→1 in probability for every fixed positive w, including the range k^(2/3) << g << k not covered by the Poisson error. For the two physical tilts, lambda_U=4 lambda_E exactly. A threshold between their respective means succeeds with probability tending to one under each law, and therefore separates the full physical support measures in TV.
+
+Combining the regimes, for g=o(k):
+- g²/k→0: TV(energy,uniform support)→0, by concentration at D=0.
+- g²/k→q² in (0,infinity): TV→TV(Pois(q²/2),Pois(2q²)). This constant is strictly between zero and one. Explicitly it is F_{q²/2}(m)-F_{2q²}(m), where F denotes Poisson CDF and m=floor((3q²/2)/log 4); the likelihood ratio crosses once, at that real threshold. An equality at integer threshold contributes zero and causes no ambiguity.
+- g²/k→infinity: TV→1.
+
+This proves the proposed sqrt(k) transition on the entire sublinear range, and the decorated marked-set approximation is stronger than a scalar transition in the sparse regime. It does not estimate deterministic high-degree tails of a fixed tournament.
+
+## Replay
+Start R_0=1 and compute the ratio recursively until d=g-1. Normalize by their sum; calculate E D and compare with the exact mean bounds. For lambda<50 compare the defect law and Poisson using the sum of their pointwise minima through support g-1. Replayed k=2..100, g=2..k, w=1/2 or 2: 15,627 mean and TV numerical checks, zero failures. The proof, rather than floating point, certifies the bounds for every k,g,w. g=1 is the deterministic zero-defect case.
+
+## Historical and cross-topic bridges
+- https://github.com/eliottcassidy2000/math/commit/20cf725c0c9e56ed275d00f411e1d77e774aa111: hard-core Poisson TV cliff and marked rare defects, suggests pricing the whole rare defect vector, not merely mean count.
+- https://github.com/eliottcassidy2000/math/commit/312024453a59e239b2c867f51d0d05c1ca28d3e8: marked Collatz occupancy via Fibonacci entropy retains actual addresses. The named omitted set here controls only the combinatorial selection, not Collatz trajectories.
+- https://github.com/eliottcassidy2000/math/commit/4b595b6b233310219dce869ac98afc8fdc09c39a: nonreversible marked rook occupancy gap distinguishes scalar rates and stationary occupancy; here the two escort laws have a literal TV separation.
+- https://github.com/eliottcassidy2000/each-problem/commit/9484c10a18b959a5f33ebb271b646a5a13fa3c51: peer reciprocal Delannoy chart gives the component distribution, from which the marked rare-defect law follows.
+
+No prime-specific detector or unrestricted Hamilton extremal result follows. This quantifies S114's universal mechanism and the exact physical/annealed measure distinction raised by the peers.

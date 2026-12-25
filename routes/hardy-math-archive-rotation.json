@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 121,
+  "next_index": 122,
   "completed": [
     {
       "index": 5227,
@@ -1851,6 +1851,12 @@
       "id": "opus:2026-03-07:S41",
       "commit": "c721f745d351dcc0da4c83dd4ebeee9b0fcfc1e3",
       "path": "tournaments/hardy-ten-odd-cycle-score-constrained-census.md"
+    },
+    {
+      "index": 121,
+      "id": "opus:2026-03-07:S42",
+      "commit": "b8511da7e224a5d9c905ba6b25b6279631bc72ea",
+      "path": "tournaments/hardy-cycle-rich-good-deletion-exact-classification.md"
     }
   ],
   "initial_manifest": {

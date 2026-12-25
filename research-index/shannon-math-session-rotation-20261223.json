@@ -2111,10 +2111,18 @@
       "output": "chan-pak/shannon-s310-cyclic-prime-to-prime-physical-refill.md",
       "commit": "1d5b8ff83ca561a20000901c2b4544cde705b5a4",
       "proof": "Full-profile A/B neutral release in cyclic frame has literal one-edge successor move. Two four-site certified prime-to-prime chains; exact mod-5 composites and no 7-divisibility; generalized Fermat restriction at a=1."
+    },
+    {
+      "index": 5369,
+      "raw_index": 5374,
+      "id": "S311",
+      "output": "chan-pak/shannon-s311-neutral-rigidity-distance-binomial-and-joint-gaussian.md",
+      "commit": "fe63034a4ca434d06d4308a474313a9febc007cb",
+      "proof": "Neutral rigidity distance exact Bin((3^d−1)/2,1/4) by majority recursion; pointwise ≥log_3 Aut. Joint inventory and Gaussian of symmetry and edit cost, independent Hamming weight limit."
     }
   ],
-  "next_index": 5369,
-  "next_id": "S311",
+  "next_index": 5370,
+  "next_id": "S312",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2143,6 +2151,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5374,
+  "raw_next_index": 5375,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

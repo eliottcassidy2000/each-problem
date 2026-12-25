@@ -1,0 +1,15 @@
+# Odd absolute and relative ranks grow exponentially under Paley joins
+
+Transfer 361. [S52 archive](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6) proposed a Boolean relative odd-homology mechanism from small tournaments. Its own Paley7 calculation already gives the ingredient for an infinite counterexample at higher odd degrees. Work in the archived distinct-vertex convention.
+
+Let P be Paley(7), arcs i→j iff j−i mod7 ∈ {1,2,4}, and Q=P−0. For F=F2,F3,F5,F101, exact boundary ranks give reduced H(P) supported at degree4, dimension6, and reduced H(Q) supported at degree3, dimension1. The archive gives the same rational profiles. Independently computed path counts A, raw boundary ranks R, forbidden-row ranks J (indices 0..top) for P:
+A=(7,21,63,147,273,315,189); R=(0,6,36,111,246,294,189); J=(0,0,21,84,210,273,168).
+For Q:
+A=(6,15,36,63,78,45); R=(0,5,25,56,75,45); J=(0,0,15,45,69,42).
+Use beta_d=A_d−R_d−R_(d+1)+J_(d+1) for d≥1, with absent terminal entries zero. Eight signed modular computations (four fields, two boards) agree.
+
+**Theorem (in each verified field).** Let T_k be the ordinal join of k copies of P. Its sole reduced homology occurs in degree D=5k−1 and has dimension 6^k. If any one vertex v is deleted, the sole reduced homology of the child lies in degree D−1, dimension 6^(k−1). Consequently relative homology in degree D has dimension 7·6^(k−1). For every even k≥2, D is odd. In particular at 14 vertices, beta_9=36 and relative beta_9=42 at every vertex.
+
+Proof. All cross arcs in the ordinal join point forward, so each path decomposes uniquely into runs in consecutive factors, allowing empty factors. The boundary constraints on forbidden faces separate by runs; hence the augmented allowed differential complex is the tensor product of the augmented factor complexes with degree shift +1 per join. Over a field this follows by choosing a basis of each allowed word space split into the forbidden-boundary kernel and a complement; each complementary factor is independently excluded by its own forbidden rows, since a forbidden face identifies the factor. The signed boundary is the usual tensor boundary after the shift. Künneth gives the two homologies above. For the pair, exactness gives 0→H_D(T)→H_D(T,T-v)→H_(D−1)(T-v)→0 because the other two adjacent terms vanish. Vertex transitivity of P gives all marks. This family is ordinal, not strongly connected.
+
+Gauss's [carousel joins](https://github.com/eliottcassidy2000/each-problem/commit/611c64f2725a74ebbe5e32802ca6677a9c608d67) show a primitive class survives deep deletions in every odd degree; here the Paley factors make both the absolute and relative odd rank unbounded along an explicit degree sequence. Euler's all-budget product is a useful parallel, but the rank jumps here arise at *every* deletion, not only at the extinction cards. Neither this nor the archived small-order exact LES proves the degree-three relative Boolean claim specifically. The universal odd-degree claim is false over the verified fields; no assertion about integral torsion or every prime is made from modular samples.

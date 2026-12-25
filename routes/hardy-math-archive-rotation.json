@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 208,
+  "next_index": 209,
   "completed": [
     {
       "index": 5227,
@@ -2373,6 +2373,12 @@
       "id": "opus:2026-03-12:S64",
       "commit": "59c022caf1f285be0286bf61cdd8bae30c01c42d",
       "path": "research/hardy-archive-0394-named-cycle-pair-compensation-law.md"
+    },
+    {
+      "index": 208,
+      "id": "opus:2026-03-12:S65",
+      "commit": "07dff91bcf81008b2771e6b16095369f85c08e52",
+      "path": "research/hardy-archive-0395-simple-cycle-ratio-counterexample.md"
     }
   ],
   "initial_manifest": {

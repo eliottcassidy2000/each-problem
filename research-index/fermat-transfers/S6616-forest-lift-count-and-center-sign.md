@@ -1,0 +1,9 @@
+# S6616: Forest lifts have an exact count and a center-edge sign test
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_even_graph_gluing_20261202/README.md) (pinned source, base 1914).
+
+## Transfer
+
+Let Q be a forest on d branches with maximum degree <=d-2 in the archived complete reciprocal q=d-1 matching chart. For every connected component of Q containing an edge, choose one of the q leaves at any chosen root. The remaining active leaves are uniquely determined by the matchings along its edges. Distinct assignments yield distinct spanning supports, because an incident cross edge identifies its active leaf. Thus exactly q^c supports realize Q by the single-active-leaf construction, where c counts nontrivial components; isolated branches have no mark and do not contribute q. Every automorphism of Q lifts by transporting active leaves and arbitrarily bijecting the inactive leaves, and the reference sign is exactly its edge orientation sign.
+
+A tree is orientation-even iff it has no automorphism swapping the two ends of its central edge (if it has one). For a single central vertex all edges orient away from it, invariantly. For a central edge orient all other edges away from the central pair; only the central edge can reverse. Its ends can swap iff the two rooted halves after cutting that edge are isomorphic. In a forest, choose the same orientation in isomorphic components. A permutation of components alone is then positive, and any internal negative symmetry gives a negative global symmetry. Hence the above q^c supports are all even iff no bicentered component has isomorphic rooted halves. This is an exact constructor and count conditional on a reciprocal chart, not a degree-57 existence result.

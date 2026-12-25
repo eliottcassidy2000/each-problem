@@ -13,6 +13,7 @@ Details of the exhaustive replay: fix each possible marked first-forest represen
 |first marks / old edges|triple degrees|threshold|high pair-sum tests|actual max in high tests|
 |---|---|---:|---:|---:|
 |0 / 01,02|1,1,1|38|12,726|40|
+|0 / 01,12|1,1,1|38|12,264|40|
 |3 / 01,02|1,1,1|38|2,880|40|
 |0 / 01,23|1,1,1|38|3,351|40|
 |4 / 01,23|1,1,1|38|500|40|
@@ -22,7 +23,7 @@ Details of the exhaustive replay: fix each possible marked first-forest represen
 |02 / 01|2,2,1|60|0|—|
 |23 / 01|2,2,1|60|108|50|
 
-A failed threshold implies actual conflict strictly less than that threshold. Complement symmetry makes every count even; the fifth row's actual upper is therefore 42. All rows include the nonmatching cases, not merely one or two such menus. Separate explicit scan with fixed degree-one menu, degree-two menu, and one matching gives maxima 28/34, 40/50, 32/40 in the shape4/shape32 degree-two order, for the three degree-one nonmatching shapes. This corroborates the relevant cases.
+A failed threshold implies actual conflict strictly less than that threshold. Complement symmetry makes every count even; the fifth row's actual upper is therefore 42. All rows include the nonmatching cases, not merely one or two such menus. The second row is essential: when the removed vertex is a leaf of a four-vertex tree, its marked neighbor can be a center OR an endpoint of the remaining 2-path. The failure masks agree up to component labeling but physical edge-disjointness may differ; we explicitly replayed both. The extra representative has max pair conflict20 at k=5 and max triple40, so the bound is unchanged. In the earlier single-nonmatching degree-five repair, the omitted marked endpoint representative 0 / 01,12 at k=4 was also independently replayed: 3087 matching candidates, max pair12, max special+two subtotal25; the required subtotal-21 graph on2352 surviving candidates has no triangle, hence no dangerous four-clique. Thus the earlier all-one-nonmatching conclusion survives this additional physical type check. Separate explicit scan with fixed degree-one menu, degree-two menu, and one matching gives maxima 28/34, 40/50, 32/40 in the shape4/shape32 degree-two order, for the three degree-one nonmatching shapes. This corroborates the relevant cases.
 
 ## Consequences for degree four
 

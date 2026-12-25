@@ -30,7 +30,7 @@ Thus it has four cyclic triangles, two directed five-cycles and exactly one disj
 
 For d=1 the first two values are 3,5. The peer's exclusion of 7 uses the monotonic triangle count and Moon's five-cycle: a single nontrivial SCC of order>=5 has a strong five-site induced subset, at least three triangles and one odd five-cycle, giving H>=9. Strong components of sizes 3 and 4 give 3 and 5. The five-site reverse-return board with forward mask 8 has three cyclic triangles and one five-cycle, hence H=9 at depth1.
 
-The six-site witness was independently found by enumerating all 32768 labeled tournaments and evaluating the literal odd pack DP. For d=2 at order six the minimum values are 9,17,23,27,29,31,...; the second global value 15 requires seven physical sites (e.g. the ordinal 4+3 construction). The proof of the third value does not rely on a finite census beyond the explicit witness, and no equality classification at the third value is asserted.
+The six-site witness was independently found by enumerating all 32768 labeled tournaments and evaluating the literal odd pack DP. For d=2 at order six the minimum values are 9,17,23,27,29,31,...; the second global value 15 requires seven physical sites (e.g. the ordinal 4+3 construction). The proof of the third value does not rely on a finite census beyond the explicit witness, ; the equality classification is given in the addendum below.
 
 ## Replay
 
@@ -66,4 +66,26 @@ for(let [n,mask,H,d] of [[6,83,17n,2],[5,8,9n,1]]){
 - [Strong condensation](https://github.com/eliottcassidy2000/math/commit/8cfe19e5425dadca368164bb7cc311b6852f2e4d): triangle connectivity yields the actual strong component once contacts are excluded.
 - [Shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943): the extra outside vertex may interact with two bank blocks, not a free independent choice.
 
-Next: classify attainment of the third value and fourth value; the budget at the third rung permits exactly a two-block opposite-shore seam. Chan–Pak remains open.
+Next: classify the fourth value; the third-rung equality geometry is closed below. Chan–Pak remains open.
+
+## Addendum: complete third-rung equality types
+
+At d>=2, suppose H equals exactly 17*3^(d-2). If every bank pair has uniform contact, the strict-budget argument still applies verbatim: all of its prohibited triangle cases cost strictly more than 8*3^(d-2). It leaves only baseline or second rung, contradiction. Thus a bank pair has nonuniform contacts. The peer's lower bound of two extra mixed triangles and two extra five-cycles on those six sites consumes the entire extra-cycle budget. There can be no other extra odd cycle (any would add a strictly positive named pack term), so triangle-connected components are exactly that connected six-site union, the remaining d-2 bank triples, and singleton vertices. The six-site component has H=17. Exact six-site classification by all 32768 orientations and their permutation orbits gives 720 labeled witnesses, all in the single orbit of mask 83. Consequently every third-rung tournament is an ordinal sum of the unique six-site H17 component, d-2 cyclic triangles, and singletons, in any order.
+
+At d=1 and H=9 there is only one nontrivial component. If its order were >=6, Moon supplies a strong five-site subcard (>=3 cyclic triangles and a five-cycle), and an additional vertex outside that card lies on a directed triangle, giving at least four triangles and one pentagon. This would force H>=11, contradiction. Therefore its order is exactly five. Enumeration gives 240 labeled five-site H9 witnesses, in two orbits of size120, with representatives masks 8 and 10. Both have three cyclic triangles and one pentagon. All other components are singletons. This closes all equality cases at the third rung.
+
+Independent exact orbit replay (support-anchored directed cycle enumeration on 6 or 5 sites, then permutation labels), not an isomorphism assumption:
+
+```js
+
+function board(n,mask){let A=Array.from({length:n},()=>Array(n).fill(0)), b=0;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){A[i][j]=(mask>>b++)&1;A[j][i]=1-A[i][j]}return A}
+function perms(a){if(!a.length)return [[]];let p=[];for(let i=0;i<a.length;i++)for(let b of perms(a.filter((_,j)=>j!==i)))p.push([a[i],...b]);return p}
+let perm=perms([0,1,2,3,4,5]);
+let cycles=[];for(let k of [3,5])for(let v of perm)if(v[0]===Math.min(...v.slice(0,k))){let seq=v.slice(0,k);if(!cycles.some(x=>x.join()==seq.join()))cycles.push(seq)}
+function stats(A){let tris=[],c5=0;for(let c of cycles){if(c.every((v,i)=>A[v][c[(i+1)%c.length]]===1)){if(c.length===3)tris.push(c.reduce((m,v)=>m|(1<<v),0));else c5++}}let pair=0;for(let i=0;i<tris.length;i++)for(let j=i+1;j<tris.length;j++)if(!(tris[i]&tris[j]))pair++;return [tris.length,c5,pair]}
+function maskof(A,p){let m=0,b=0;for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)m|=A[p[i]][p[j]]<<b++;return m}
+let seen=new Set(),reps=[],n=0;for(let m=0;m<32768;m++){let A=board(6,m),[c3,c5,pair]=stats(A);if(pair<1||1+2*c3+2*c5+4*pair!==17)continue;n++;if(seen.has(m))continue;let orbit=new Set(perm.map(p=>maskof(A,p)));for(let x of orbit)seen.add(x);reps.push({m,c3,c5,pair,orbit:orbit.size})}
+console.log({n,reps})
+```
+
+At n=5 replace the permutation alphabet by [0,1,2,3,4], mask-bound 32768 by 1024, both board and maskof orders 6 by 5, and the witness guard by H===9 (no pair requirement). Results: n=240, reps=8,10, each orbit=120.

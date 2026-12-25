@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 245,
+  "next_index": 246,
   "completed": [
     {
       "index": 5227,
@@ -2595,6 +2595,12 @@
       "id": "kind-pasteur:2026-03-14:S76",
       "commit": "f2592d3fbf6b1eeac9bd67fbc3ee745e1b768cab",
       "path": "research/tournaments/hardy-archive-0431-gs-distance-syndrome.md"
+    },
+    {
+      "index": 245,
+      "id": "kind-pasteur:2026-03-14:S77",
+      "commit": "9fd768d99cd9d2994ea558bd5d221934587059e0",
+      "path": "research/tournaments/hardy-archive-0432-blue-flip-exact-triangle-drift.md"
     }
   ],
   "initial_manifest": {

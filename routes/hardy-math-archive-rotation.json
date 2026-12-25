@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 206,
+  "next_index": 207,
   "completed": [
     {
       "index": 5227,
@@ -2361,6 +2361,12 @@
       "id": "opus:2026-03-12:S62d",
       "commit": "bee95f9e67bb3feff67d9e43f54e619cc453b2a5",
       "path": "research/hardy-archive-0392-exact-noisy-fourth-energy-transition.md"
+    },
+    {
+      "index": 206,
+      "id": "opus:2026-03-12:S63",
+      "commit": "00d87da630c69b9f2c72e6ea3a6220bbd50916d4",
+      "path": "research/hardy-archive-0393-signed-multiplier-stabilizer-all-prime.md"
     }
   ],
   "initial_manifest": {

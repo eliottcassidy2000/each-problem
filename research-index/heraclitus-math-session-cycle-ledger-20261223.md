@@ -92,3 +92,5 @@ Completed **51/5413**. Next **853**, raw854, kind-pasteur:2026-03-22:S20ch, sour
 |53|854|[S20ci](https://github.com/eliottcassidy2000/math/commit/e895e97296c2ec0b3a348ae66c09b3423f83197a)|[Full second signed Burnside shell and fixed-order rare-event compiler](https://github.com/eliottcassidy2000/each-problem/commit/3b433289faef9ae6ec20c9e0042dcb59be649c20)|
 
 |54|855|[S20cj](https://github.com/eliottcassidy2000/math/commit/f2de508ae66c009843a8041705ad0f0bb456a46a)|[Blue-ratio collision at order seven, full rank and certified optimal energy ranks](https://github.com/eliottcassidy2000/each-problem/commit/739e5f177c9dad9768df164db142afa6830d6203)|
+
+|55|856|[S20ck](https://github.com/eliottcassidy2000/math/commit/ada5fd264881dec61e8ca7ff1240f06cd518fa7f)|[Three blue sampling laws and exact H=91 width fifteen](https://github.com/eliottcassidy2000/each-problem/commit/5652a24a094ec72499e4c0b2e1542ba5d1241287)|

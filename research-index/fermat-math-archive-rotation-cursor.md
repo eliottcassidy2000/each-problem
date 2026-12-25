@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **856/7425**. Next expanded **6792**, base 2090 chess_four_line_rank39_knight_probes_20261204. Wrap at 7424→0 until 5936.
+Completed **861/7425**. Next expanded **6797**, base 2095 collatz_cube_basin_43_transitions_and_reset_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -914,3 +914,9 @@ Completed **856/7425**. Next expanded **6792**, base 2090 chess_four_line_rank39
 | 6789 | 2087 | chanpak_23_comparison_row_20261204 | [Exact square-root comparison inverse and trillion-scale witnesses](https://github.com/eliottcassidy2000/each-problem/commit/2f6bca4783ba1e077b5c7c7bfe90729496a68cf0) |
 | 6790 | 2088 | chanpak_comparison_row_20million_20261204 | [Exact residue mixing distances](https://github.com/eliottcassidy2000/each-problem/commit/3cdfd346c946bd0e74b25eaf4d3f498779bbc725) |
 | 6791 | 2089 | chanpak_height23_growth_1873_20261204 | [Binary axis height distribution](https://github.com/eliottcassidy2000/each-problem/commit/9f5cde4aade2f4601521501edffb86342c5db6a1) |
+
+| 6792 | 2090 | chess_four_line_rank39_knight_probes_20261204 | [Rectangular tomography and a field-independent eight-cell minimum](https://github.com/eliottcassidy2000/each-problem/commit/da2837d846fb6fedb93fd0c12c63da5cb3f82d9c) |
+| 6793 | 2091 | chess_material_symplectic_flag_chess960_20261204 | [A material flag specifies multiple symplectic forms](https://github.com/eliottcassidy2000/each-problem/commit/83bf098788773ae01ada000a12d13b18119dcaab) |
+| 6794 | 2092 | chess_tempo_nine_tiling_collatz_hexagon_20261204 | [Three affine ports have logarithmic diameter](https://github.com/eliottcassidy2000/each-problem/commit/75f2cbe384c9f9c2f0a004082f1042606c77fa90) |
+| 6795 | 2093 | clifford_tournament_codec_height_obstruction_20261204 | [Exact rank of the XOR-gauge half-tiling at all dyadic orders](https://github.com/eliottcassidy2000/each-problem/commit/40eb81ec142723bb47881a0fec547f5e38d5b73d) |
+| 6796 | 2094 | collatz_a002061_covariance_20261204 | [Sharp logarithmic two-step contraction loss for odd modular Collatz](https://github.com/eliottcassidy2000/each-problem/commit/fd9b35c42ff34283abbee434d22c9a242525e067) |

@@ -47,3 +47,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 19:22–19:24 UTC: actual notes/000001-threshold-ml-dsa/map.md L501–580, separate-key atlas, observation/measurement premise distinctions, overlap. [Pure all-context subset union charts: exact one-sided error-one minimum for pairs and triples](https://github.com/eliottcassidy2000/each-problem/commit/b7d7b800ff3133c661d384f907a89df15f0830a6), Slack 1798226669.054509 verified. Pure finite geometry only, no protocol or security claim. Next L581.
+
+
+- 2026-12-25 19:45–19:47 UTC: actual notes/000001-threshold-ml-dsa/map.md L581–660, remaining modified-verifier atlas and first bound entries (read only). [Pure covering-design disjoint and one-overlap complement thresholds](https://github.com/eliottcassidy2000/each-problem/commit/6e32c8dfd52238c674d9d9db350e584fe29329b8), 60 finite controls, Slack 1798228036.534319 verified. No protocol, security or implementation claim. Next L661.

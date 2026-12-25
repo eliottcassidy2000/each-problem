@@ -2437,5 +2437,10 @@
     "kind-pasteur:2026-06-22:s31b",
     "kind-pasteur:2026-06-22:s36"
   ],
-  "next_source": "5c274c44e8db140570cc42a80e88bd012b0482f7"
+  "next_source": "5c274c44e8db140570cc42a80e88bd012b0482f7",
+  "claim": {
+    "id": "opus:2026-03-14:S88",
+    "run": "automation-prompt:6b1a8983448081919d77aa1124cbd41a:Ev0D03QZN43C",
+    "at": "2026-12-25T03:08:16.399Z"
+  }
 }

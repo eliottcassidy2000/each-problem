@@ -1,0 +1,16 @@
+# Transfer 860 — Integral curvature-dual pairs have a coprime-ratio normal form
+
+Source: https://github.com/eliottcassidy2000/math/commit/cdd7bfc3579cf847905af71cfafd25fd02427e0a (S90bx). The Platonic dual count product is V·F. A separate, literal curvature duality appears in the archive: 1/n+1/m=1/3. Generalize the pivot to any integer c≥1.
+
+Theorem. Ordered positive integer solutions of 1/n+1/m=1/c are in bijection with ordered coprime positive pairs a,b and t≥1 such that tab=c:
+n=ta(a+b), m=tb(a+b).
+Thus gcd(n,m)=t(a+b), lcm(n,m)=c(a+b), and nm=t²ab(a+b)². There are τ(c²) ordered pairs, and exactly ∏_(p^e||c)(2 floor(e/2)+1) have square product. In the latter, a,b are individually squares: the shared divisor is t(u²+v²), with coprime u,v and tu²v²=c. A prime coordinate occurs if and only if c+1 is prime, in which case the unordered pair is {c+1,c(c+1)}. No two distinct prime coordinates are possible. The literal c=3 case has unordered pairs {4,12},{6,6}, neither with a prime coordinate.
+
+Proof: since 1/n,1/m>0, n,m>c and (n−c)(m−c)=c² gives τ(c²) directly. Write n/m=a/b in lowest terms, so n=sa,m=sb. Then s=c(a+b)/(ab); gcd(ab,a+b)=1 forces ab|c and s=t(a+b). Conversely substitution proves every such normal form. Square product iff ab square, since t²(a+b)² is a square; a,b coprime makes each square. For each prime factor p^e of c, exponent in a or b is zero or a positive even exponent≤e (two shores), yielding the product formula. If n prime then n=sa and s=t(a+b)>1 forces a=1 and t=1, so b=c and n=c+1. This also shows a prime-paired curvature is a rigid reduced denominator condition, not a gap-statistics explanation.
+
+The normal form is an elementary divisor-board decomposition: a p^e slot can choose one shore or neither, never both. The square-product restriction is the even-exponent staircase; unlike the Platonic 16,48,240 sequence, the general pivot has a full multiplicative counting law. It is related to Cauchy's index-two Hurwitz exponent constraint https://github.com/eliottcassidy2000/each-problem/commit/669ad1ac8a81adff4c734a294c16427ba3266cd9: a lattice parity label imposes actual restrictions, not just a numerical product coincidence.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d9239399e06d6455919f802291ffbb79b034abca — mac-mini-2026-06-29-S18: HYP-3551 -- where 7/89 comes from (binding pair 5+84=89, packing radius 7); {1..12,182}=14/183 (+7.1%) SUPERSEDES 7/89 as the tightest covering set (densest core {1..12} + minimal killer 182=lcm(13,14)); the LRC is anti-Littlewood (positive floor on the simultaneous-approx product)
+- https://github.com/eliottcassidy2000/math/commit/0175e8c8177046848b2d4d814f243bc63e9ebfa2 — kind-pasteur-2026-07-07-S68: checkpoint - reserve HYP-5057 (anchored-gap subset lemma finitizes the 2-anchor tail (A') for all k + the mechanism synthesis: worked/failed angles as reusable structural knowledge)
+- https://github.com/eliottcassidy2000/math/commit/c7913abd0a966defd7f69119c847e34a212d7329 — kps-2026-06-21-S28: general bounded-base R-tail COMPLETED (N<=15 base-independent, T=12zeta3, room>=0.19, window [15,44]); proof reduces to THM-527; session-log + memory + HYP-2817/2818/2819/2821

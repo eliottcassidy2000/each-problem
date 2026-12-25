@@ -2079,10 +2079,18 @@
       "output": "collatz/shannon-s305-cap-three-38-step-exclusion.md",
       "commit": "8709ef02408de58a6c632c734208ea0f0b5b01cd",
       "proof": "Cap-three 38-step exclusion on one full 64-bit cylinder, 52644 merged affine states; bound must be ≥39."
+    },
+    {
+      "index": 5365,
+      "raw_index": 5370,
+      "id": "S306",
+      "output": "chan-pak/shannon-s306-integral-visit-hierarchy-and-sharp-probe-strength.md",
+      "commit": "d1f4d17f9aeff617c20f9ac33e9c7e2e9f24c9ac",
+      "proof": "Exact Smith visit lattice factorials; minimal and one-spare-site max deepest probe; 101523 modular divisibility checks."
     }
   ],
-  "next_index": 5365,
-  "next_id": "S306",
+  "next_index": 5366,
+  "next_id": "S307",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2111,6 +2119,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5370,
+  "raw_next_index": 5371,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

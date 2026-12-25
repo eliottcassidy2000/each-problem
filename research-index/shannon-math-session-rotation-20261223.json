@@ -2671,10 +2671,18 @@
       "output": "tournaments/shannon-transfer-333-ocf-two-port-insertion-identity-20261225.md",
       "commit": "3fbbd19bafc82e51c8745f55f5caa3e58a4e07d8",
       "proof": "Archived alpha_H=alpha_I closed via squarefree complementary-port reciprocal, 12600 exact coefficient checks; companion inverse-shadow balanced full precision histogram and short residual unrank."
+    },
+    {
+      "index": 26,
+      "raw_index": 26,
+      "id": "opus:2026-03-05:S6",
+      "output": "chan-pak/shannon-transfer-334-tribonacci-ribbon-explicit-marked-bijection-20261225.md",
+      "commit": "ab3e4082a33cb7e162d0d8bd8965d70a001070b3",
+      "proof": "Explicit reversible 1/2/3 reduction tape for width-one paths and two-colored odd packings; named cycle statistic #3+#21, 4841 checks; companion exact Catalan-gap low-active difference alphabet, 54 descriptor checks."
     }
   ],
-  "next_index": 26,
-  "next_id": "opus:2026-03-05:S6",
+  "next_index": 27,
+  "next_id": "opus:2026-03-05:S7",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2703,6 +2711,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 26,
+  "raw_next_index": 27,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

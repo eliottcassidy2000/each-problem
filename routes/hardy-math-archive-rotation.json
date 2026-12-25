@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 230,
+  "next_index": 231,
   "completed": [
     {
       "index": 5227,
@@ -2505,6 +2505,12 @@
       "id": "opus:2026-03-13:S71c",
       "commit": "4ba35ba3aa21fdef56bf4d4fdf48e2a5e724078d",
       "path": "tournament-hamilton/hardy-s71c-small-residue-third-fugacity.md"
+    },
+    {
+      "index": 230,
+      "id": "kind-pasteur:2026-03-14:S63",
+      "commit": "f280b3107b54fd99ef178ba60e335fdeda49a87c",
+      "path": "tournament-hamilton/hardy-s63-eisenstein-split-port-cubic-reconstruction.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,11 @@
+# KPS S18e: deletion maximality needs a coverage mark
+
+Source [S18e](https://github.com/eliottcassidy2000/math/commit/a0d23080d44c9118924cf599b7853e7f02d9bbc0) conjectures every one-point Paley deletion is a Hamilton maximizer, drawing on P7. The exact marked identity is as follows. Let G_T(u,z) sum over odd-cycle packs 2^{#cycles}u^{covered sites}, with the auxiliary z marking any other pack statistic (or take z=1). For every d,
+sum_{|D|=d} H(T−D) = sum_P 2^{#cycles(P)} binom(n−|supp P|,d) = [t^d](1+t)^n G_T((1+t)^−1,1).
+Proof: exactly the deletions disjoint from a pack leave it unchanged. Thus if automorphisms are transitive on d-subsets, each deletion H is this quantity divided by binom(n,d). Vertex- and unordered-pair transitivity of Paley tournaments follows from translations and multiplication by squares, allowing interchange of the pair. The first two factorial moments of uncovered sites recover single and pair deletion counts exactly without averaging inequivalent marks.
+
+For P7 the single/pair deletions give 45,13; for P11 they give 15745,2879 (exact Hamilton subset DP). On P11 the pair deletion score multiset is (3²,4⁵,5²): in general a DRT of order 4m+3 leaves (2m−1)^m, (2m)^(2m+1), (2m+1)^m after deleting two sites, since common inneighbors and outneighbors each number m. This is a score statement, not a Hamilton maximum.
+
+For order 11 enumerate all 32 skew subsets S picking exactly one of each {i,−i}, i=1,...,5. Create the directed circulant with arc i→j iff j−i∈S; delete site 10, compute subset DP H. Of all 32 circulant deletion charts exactly two reach 15745, both Paley-converse steps {1,9,3,4,5} and {10,2,8,7,6}; the next largest value is 15381. Hence deleting a vertex from Paley11 is optimal within this complete circulant-deletion family. It does not establish optimality among arbitrary order-ten tournaments. This restriction matters: the [order13 circulant phase census](https://github.com/eliottcassidy2000/each-problem/commit/a8093f76b16bdbb135c305184ed3db4c1a7e987c) shows a global evaluation need not be dominated by one symmetric class at all fugacities.
+
+Replay recurrence H[S,j]=sum_{i∈S−j,i→j} H[S−j,i], H[{j},j]=1. Count all length moments by the exact packing-covered-size formula above. A deletion count is a weighted coverage moment, and equality of H by itself cannot force heredity.

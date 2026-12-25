@@ -485,3 +485,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 17:37–17:44 UTC: actual automatic_relations.tex L1001–1400, progression digit law, normal expansion, two synchronous comparisons, cost-per-digit full-component argument. [Smaller progression budget and improved base-independent normal growth ratios](https://github.com/eliottcassidy2000/each-problem/commit/8d50849bb5f1c78114a45a8c37693cc748175518), Slack 1798220659.176219 verified. No global descent claim. Next L1401.
+
+
+- 2026-12-25 18:07–18:09 UTC: actual automatic_relations.tex L1401–1800, rectangle-index randomization, normal window replacement, one-column transducer, thin-set leading-fraction limit sets and odd-base LTE, start of mixed-base multiplicative invariance. [Effective zero-source SCC column and exact border-renewal tariff](https://github.com/eliottcassidy2000/each-problem/commit/c753e6c121d7da2a7f8a5bc822c9c3611cf835e0), Slack 1798222139.414779 verified. Bound 2(N−|S|) on source witness length; finite positive cost-rate gap when zero graph not full. Conditional on source normal-growth/first-visit claims; no global descent. Next L1801.

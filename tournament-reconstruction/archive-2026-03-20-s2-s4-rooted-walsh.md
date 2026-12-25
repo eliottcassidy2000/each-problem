@@ -1,0 +1,26 @@
+# Rooted Walsh forests: precisely what a named start restores
+
+Historical transfer 638–640, kind-pasteur March 20 sessions [S2](https://github.com/eliottcassidy2000/math/commit/a9e63029fcb5059015cd893b6cb13bdc14d8c08a), [S3](https://github.com/eliottcassidy2000/math/commit/3a23ffecba550afe2415e98fca95dcebac698422), [S4](https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6), in the [pinned transfer manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv#L640-L642). S2 supplies the unrooted Walsh-degree question; S3 motivates inspecting exact arc-flip Fourier responses rather than only residue histograms; S4 distinguishes a named vertex role from the unrooted class. We do not use finite forbidden-value evidence as an all-order theorem. The [atlas edit cube](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/tournament-edit-cube/archive-notes.md) gives the orientation-sign coordinates; the graph quotient forgets the root.
+
+For a labeled tournament write xi_ij for the sign of arc i→j when i<j, and xi_ji=−xi_ij. Let H_v count spanning directed paths starting at v. Fix any edge set S and use Walsh monomials in the unordered-edge coordinates.
+
+**Exact signed coefficient.** A coefficient of H_v can be nonzero only if S is a disjoint union of paths (including isolated vertices), v is an endpoint of its own component, and all components other than its own have even edge length. If these conditions hold, let m be the number of components and s the number of nontrivial components not containing v. The coefficient is
+```
+2^(−(n−1)) (m−1)! 2^s times the orientation sign.
+```
+Orient the root component away from v; the other components may be oriented arbitrarily, since their edge lengths are even. The orientation sign is the product of the signs of the steps relative to increasing labels.
+
+Indeed expand the indicator of each vertex permutation starting at v as the product of (1+xi_step)/2. Each selected path component must occupy one contiguous block. Its directions have opposite signs exactly when its edge length is odd. The root block must come first with its direction fixed; permute the other blocks arbitrarily. All n≥2 then have rooted Walsh degree n−1. In contrast, the sum over starts kills every odd-degree forest and retains precisely the forests where every component is even. Its degree is the largest even integer ≤n−1.
+
+## The optimal universal weighted start
+
+For a bank W=sum_v w_v H_v with **nonnegative integer** weights, call a mask readable if its coefficient in at least one H_v is nonzero. A single weighted scalar retains all readable Walsh supports *if and only if* the weights are pairwise distinct.
+* A forest with one odd component has two available starts, the component endpoints u,v. It contributes the common signed factor times (w_u−w_v), because its two directions have opposite signs.
+* A forest with all even components has all component endpoints available (an isolate counts once), with one common sign. There are at least two available vertices for n≥2. Distinct nonnegative weights make the magnitude strictly positive, after extracting the common sign.
+* Two odd components are already invisible to the entire starting-root bank. Conversely the one-edge forest uv forces w_u≠w_v for every pair.
+
+The sharp integer span is n−1, and the sharp maximum among nonnegative weights is n−1, both attained by 0,…,n−1. If only individual starts with unit weight are allowed, at least n−1 distinct starts are necessary and sufficient to witness every readable mask: the one-edge masks require a vertex cover of K_n, and every readable mask has at least two starts. These are support budgets, not a theorem reconstructing a tournament from one evaluation of W. Over finite fields factorial and power-of-two factors can matter, so the claim here is over the rationals.
+
+Replay: for each n=2,…,6 enumerate all permutations; expand over its 2^(n−1) edge subsets, accumulating signs by first vertex and mask. Compare with the block formula for every vertex and every mask, including nonforests. All 202,012 signed integer numerator checks agree.
+
+Cross-topic lenses: [pointwise OCF gain/loss](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L9362-L9369) keeps the named flip before quotienting; [the exact tight-window denominator](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L31256-L31260) similarly distinguishes available support from the scale of its coefficient; [the half-turn tie](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L57919-L57925) is a separate geometric case of a symmetry destroying an orientation distinction. [Cauchy's primitive Eisenstein coordinate](https://github.com/eliottcassidy2000/each-problem/commit/13192b93f9e22921c00c1cb8c665ebc357921f05) also optimizes a single weighted read, but its residual ambiguity comes from nonlinear lifts. Here the odd-component obstruction is exactly the diagonal arrangement w_u=w_v.

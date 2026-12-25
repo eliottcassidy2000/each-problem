@@ -16,7 +16,7 @@ Q=18 ground profile: (4,4,0,4,4,0,2,0), 4 states.
 Q=19 strict shelf:   (4,4,0,4,4,0,2,1), 4 states.
 Q=20 shelf profile:  (4,4,0,4,4,2,2,0), 8 states.
 ```
-The last eight have no literal palindrome frustration just like the ground states. The concrete complement-fixed mask 32664 in lexicographic active chord order is a 20-crossing local minimum with palindromic count zero. Other Q=20 states have count two; the two Q=26 states have count two as well, so the count is not even monotone with energy. At n=9 ground and all seven shelf energies share the literal zero and overlap in the broader reflection counts.
+The last eight have no literal palindrome frustration just like the ground states. The concrete complement-fixed mask 32664 in lexicographic active chord order is a 20-crossing local minimum with palindromic count zero. Other Q=20 states have count two; the two Q=26 states have count two as well, so the count is not even monotone with energy. At n=9 ground and all six shelf energies share the literal zero and overlap in the broader reflection counts.
 
 This is a counterexample to extrapolating the six-site separator, not to its actual computation. The preceding [transfer](https://github.com/eliottcassidy2000/each-problem/commit/8c0d61256aa2b3dfe184c690990e3831b53b5d08) gives the exact energy shelf census and the sharper all-order orbit-instability theorem.
 

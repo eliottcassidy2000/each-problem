@@ -1,0 +1,9 @@
+# Exact rank defect left by the parity matching filtration
+
+Source: [slot parity matching factor](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_slot_parity_matching_factor_20261202/README.md). Transfer 665/7425, base1898.
+
+Write A for the loopless parity adjacency of the unmerged metagraph, B for fixed blue, D for paired black, as in the source. Its characteristic polynomial splits, but rank can still see couplings. When B is invertible (including empty), use the basis (paired sums, fixed vertices, one rep per pair). The operator has block form
+ A'=[[D,X,Y],[0,B,Z],[0,0,D]].
+The original standard dot product has Gram [[0,0,I],[0,I,0],[I,0,I]] in this basis. Since A is symmetric, D,B are symmetric, X=Z^T and Y is symmetric (check multiplying Gram by A'). Let K=ker D. Eliminating the fixed coordinates using B gives the exact nullity formula
+ null(A)=2 dim K − rank((Y+X B^(-1) Z)|_(K×K)).
+The restriction is the *bilinear* form on K, not the endomorphism of K; equivalently the map K→coker D. Proof: kernel vectors (u,v,w) have Dw=0, v=B^-1 Zw in characteristic2, and Du=(Y+X B^-1 Z)w. Since im D is orthogonal complement of K, existence of u is exactly vanishing against K. Every qualifying w admits dim K free choices of u. Thus nullity is 2dim K minus rank of the residual form. This explains how the off-diagonal seam can kill kernel even when characteristic factors remain unchanged. At tournament order6 the source ranks B=12 of12, D=18 of22, A=48 of56 give residual rank zero. At order7 D is invertible; solving the paired blocks first shows null(A)=null(B)=8 independently of X,Y. This is an exact abstract matrix identity valid at every order under the stated hypothesis, not an extrapolation of actual metagraph nullities. It links Cauchy's primitive affine marks to the need for a residual transport form beyond graded multiplicity.

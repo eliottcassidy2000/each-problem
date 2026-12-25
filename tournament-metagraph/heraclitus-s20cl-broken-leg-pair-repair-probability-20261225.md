@@ -26,7 +26,7 @@ Consequently deleting one member of an exchanged pair in a size-even chart keeps
 
 Exact bit enumeration over all cross and B arc assignments with m=0,2,4 and b<=4 when mb+binom(b,2)<=17:
 [{"m":0,"b":1,"M":0,"count":1,"total":1},{"m":0,"b":2,"M":1,"count":2,"total":2},{"m":0,"b":3,"M":3,"count":8,"total":8},{"m":0,"b":4,"M":6,"count":48,"total":64},{"m":2,"b":1,"M":2,"count":2,"total":4},{"m":2,"b":2,"M":5,"count":8,"total":32},{"m":2,"b":3,"M":9,"count":88,"total":512},{"m":2,"b":4,"M":14,"count":768,"total":16384},{"m":4,"b":1,"M":4,"count":4,"total":16},{"m":4,"b":2,"M":9,"count":32,"total":512},{"m":4,"b":3,"M":15,"count":752,"total":32768}]
-Replay: enumerate involutions on the orphan labels recursively, list every edge incident to B, read each mapped edge under tau union sigma, require XOR=1 if ordered endpoints remain increasing and XOR=0 if order reverses. The core adjacency need not be enumerated as it is already anti-invariant. The 50,990+ finite assignments are illustrative; probability proof is exact for all legal m.
+Replay: enumerate involutions on the orphan labels recursively, list every edge incident to B, read each mapped edge under tau union sigma, require XOR=1 if ordered endpoints remain increasing and XOR=0 if order reverses. The core adjacency need not be enumerated as it is already anti-invariant. The 50,303 finite assignments are illustrative; probability proof is exact for all legal m.
 
 ## Archive and peer connections
 

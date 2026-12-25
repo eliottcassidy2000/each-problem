@@ -29,6 +29,7 @@ Combining 3nL/32 - 3/2 - 3L/8 +3q/8 - binom(q,2)/16 - 3L/16 yields the formula.
 The initial exhaustive cyclic replay (orders 9,11,13,15,17,19,21,25,27) tested 1672 four-direction subsets. Independent extension to noncyclic C3×C3, C3^3, C5^2, C3×C9 plus C17 checks 1996 further subsets, all exact. Integer replay below: center using 4R_g-(n-3), average the fourfold product, subtract 48, then compare with 256 times the claimed cumulant. All arithmetic in these bounded tests stays exact in JavaScript.
 
 ```javascript
+console.log((()=>{
 function replay(mods){
  const n=mods.reduce((a,b)=>a*b,1), coord=x=>mods.map(m=>{let r=x%m;x=Math.floor(x/m);return r}), encode=c=>c.reduceRight((a,b,i)=>a*mods[i]+b,0), tab=Array.from({length:n},(_,x)=>Array.from({length:n},(_,y)=>encode(coord(x).map((v,i)=>(v+coord(y)[i])%mods[i])))), neg=Array.from({length:n},(_,x)=>encode(coord(x).map((v,i)=>(mods[i]-v)%mods[i]))), reps=Array.from({length:n-1},(_,i)=>i+1).filter(x=>x<neg[x]), h=reps.length,W=2**h;
  function L(g){let c=0;for(let s=0;s<1<<g.length;s++){let x=0;for(let j=0;j<g.length;j++)x=tab[x][(s>>j&1)?g[j]:neg[g[j]]];if(x===0)c++}return c}
@@ -37,6 +38,7 @@ function replay(mods){
  let fails=[];for(let p of qs){let lhs=p.sum/W-48,rhs=24*(n-6)*p.L-384+96*p.q-8*p.q*(p.q-1);if(lhs!==rhs)fails.push({g:p.a.map(i=>reps[i]),lhs,rhs})}return {mods,n,W,checks:qs.length,fail:fails.slice(0,4)}
 }
 return [[3,3],[3,3,3],[5,5],[3,9],[17]].map(replay)
+})());
 ```
 
 ## Three archival mechanisms

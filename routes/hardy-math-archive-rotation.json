@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 221,
+  "next_index": 222,
   "completed": [
     {
       "index": 5227,
@@ -2451,6 +2451,12 @@
       "id": "opus:2026-03-13:S67f",
       "commit": "bdb17f33f94df45aed7d8a1d4d4f9c8af4f27b80",
       "path": "research/hardy-archive-0407-lexicographic-spectral-determinant-and-norm-one-obstruction.md"
+    },
+    {
+      "index": 221,
+      "id": "opus:2026-03-13:S67g",
+      "commit": "769cd70a6ab9e514669be4f0f9aae66c5d1b774e",
+      "path": "research/hardy-archive-0408-all-integer-unit-fugacities-carousel.md"
     }
   ],
   "initial_manifest": {

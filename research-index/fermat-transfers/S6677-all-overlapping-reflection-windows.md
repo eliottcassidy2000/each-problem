@@ -1,0 +1,9 @@
+# All overlapping blue windows have an exact alternating stripe inventory
+
+Source: [Fibonacci ropes and tournament reflection seams](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/color_ferrers_ropes_tournament_seams_20261203/README.md). The archived case of two consecutive (N−1)-site windows admits parity phases. Generalize to N=n+k, n≥4, k≥1, require each of the k+1 consecutive n-vertex windows to be blue in the fixed Hamilton-spine chart.
+
+A chord gap g≥2 has stripe length L=N−g. If g≤n−2, its every consecutive window of width w=n−g≥2 must be a palindrome. The first two consecutive window reflections identify positions two apart, and sliding the pair of windows throughout the stripe propagates this equality across the full stripe. If w is even, reflection within a window swaps the two phases and hence forces a constant. If w is odd, any two-periodic stripe meets every palindrome condition. For g≥n−1 each window sees at most one bit, hence the full stripe is free. Therefore the number of labeled presentations is
+2^[n−3+floor((n−3)/2)+(k+1)(k+2)/2].
+(The first term counts each constrained stripe, the second its odd widths, the last is the sum of lengths 1…k+1.) This matches the archived k=1 count.
+
+If whole-board reflection is also required, the odd-width alternating stripes lose their second phase precisely when k is odd, since L=w+k then is even. Every free stripe becomes an arbitrary palindrome with ceil(L/2) bits. The exact exponent becomes n−3+[k even]floor((n−3)/2)+Σ_{L=1}^{k+1}ceil(L/2). Thus adding a global test can consume a number of independent physical bits growing with both window width and outer shell. No unmarked class count follows. This is useful against overcompressing a seam to its current blue bit.

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **59/5413**. Next **861**, raw862, kind-pasteur:2026-03-22:S20e, source 74c0d058f65999610a9273197c50b7bfed6d5aed (pinned manifest line 864).
+Completed **60/5413**. Next **862**, raw863, kind-pasteur:2026-03-22:S20f, source 229c0aba90fb5ba82365436a69cc455404a20088 (pinned manifest line 865).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -102,3 +102,5 @@ Completed **59/5413**. Next **861**, raw862, kind-pasteur:2026-03-22:S20e, sourc
 |58|859|[S20cn](https://github.com/eliottcassidy2000/math/commit/30d14e883cb3223135d07ace0bb471739cb49918)|[Exact marked self-loop witness census through nine](https://github.com/eliottcassidy2000/each-problem/commit/373c657d0f07abe7eb10523a1187a9837ae8750f)|
 
 |59|860|[S20d](https://github.com/eliottcassidy2000/math/commit/4097bef826de75ffbd22507fe748927f8c561a5c)|[Exact cycle/path fugacity crossover, variance sign reversal and three-phase layer](https://github.com/eliottcassidy2000/each-problem/commit/dfe4ed0f0da5c68d4d66ed953c73c821de751ab4)|
+
+|60|861|[S20e](https://github.com/eliottcassidy2000/math/commit/74c0d058f65999610a9273197c50b7bfed6d5aed)|[Strong reciprocal family, exact odd-cycle correction, triangle-count ULC through order nine](https://github.com/eliottcassidy2000/each-problem/commit/bbcd804281cc66d25fcd78f82e6ddada6f2dbb98)|

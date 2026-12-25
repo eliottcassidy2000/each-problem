@@ -1,0 +1,10 @@
+# S6573 — A common quadratic envelope across reflected width jumps, with a no-return band
+
+Source: [wide reflected transfer bands](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_wide_reflected_transfer_bands_20261202/README.md). **Proved in the specified guard model.** Write d=71/23 and T=X+Y+dB. The exact inner guard is −46(T+1), so different widths with the same two guards necessarily share T. The base height can therefore be rewritten
+    H=368 X(T−X)+276T+71B+196+E,
+    E=−71 rev_j(Y)+23(F(X)+F(Y)+1−[Y≥B/2]).
+This is the same quadratic in X at every permitted width, not just a within-width reflection. The source's order-11 congruence says distinct dyadic widths on that guard fiber differ by a factor at least 2048. 
+
+Here is a useful obstruction beyond the same-width band. For fixed residual R, take a sufficiently large same-width eligible starting board, so the source proves 2.6B≤X≤4.7B, 0≤Y<B and H≥2800B². Hence T<9B. An alternative width B'≥2048B cannot satisfy X'+Y'=T−dB'>0. At any smaller permitted width B'≤B/2048, we have T−X'=dB'+Y'<(d+1)B', X'<T<9B. Hence the competing quadratic part is bounded by 368·9(d+1)B²/2048<7B². The remaining terms are O(B) uniformly because S'<9B, B'≤B and 0≤F(X')+F(Y')≤S'. Therefore no alternative width on the same guard fiber can realize a fixed small net residual from such a start for all sufficiently large B. The width-jump freedom does not rescue *these* starting boards; other starts, with no same-width residual beforehand, are not covered.
+
+For macroscopic within-width displacements q≥εB, the same formula yields sharper normalized bounds than the coarse band: put x=X/B,y=Y/B,z=q/B. With q(dB+Y−X−q)=O(B) under the source bounds and fixed R, x=d+y−z+O(1/(εB)), so x belongs to [d,d+1] up to that error. H/B² lies in [368d²,368(d+1)²] up to O(1/(εB)), since 0≤z≤y<1. This pins a genuinely long reflected jump to a narrow physical scale. The proof leaves small q and starts outside the same-width eligible band separate. No unrestricted Chan–Pak coverage or noncoverage claim.

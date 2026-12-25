@@ -643,3 +643,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 313/5415 · index 4958 · 2026-10-30 main S113 (pinned 7aa86d85) · ddbd7de80c4d3d424bf3caea5d2610864fb2f10e · exact five-adic hidden-phase epoch envelope, radix histogram, covariance and variance ≤3k/8, 315239 phase and 1582 histogram controls. Not uniform global bound. Slack 1798159116.967789.
 
 - 314/5415 · index 4959 · 2026-10-30 main S114 (pinned 7aa86d85) · f0272620924d1afb631cc1e36241f2f10175f6ae · arbitrary-entry fixed-controller maximum reduces to cyclic rotations, simultaneous marked-depth coset dominance; physical repeated word exact modulus 2^(NA+1), 114424 checks. Slack 1798159220.041559.
+
+- 315/5415 · index 4960 · 2026-10-30 main S115 (pinned 7aa86d85) · 7a02fed787cfaa109e691db6d0574d0b9408528f · exact weighted mixed-radix suffix deficit transfer, second-best loss/count, no positive gap among unrestricted entries; 1110 exact histogram controls plus 2929 diagnostic physical parameter tests. Slack 1798160573.979629.

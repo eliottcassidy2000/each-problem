@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **41 = kind-pasteur:2026-03-06:S18g**, completed **443/5432**.
+The audit recovery is complete. Current next index **44 = kind-pasteur:2026-03-06:S20**, completed **446/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -852,3 +852,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 441 | 38 | kind-pasteur:2026-03-06:S18d | [Eight-site blueself maximum strictly below 661](../tournaments/nemenyi-kps-s18d-blueself-eight-site-maximum-20261225.md) — 141b0e74d90579f9a7a58f4650feebca3f64a377 |
 | 442 | 39 | kind-pasteur:2026-03-06:S18e | [Paley deletion moment register and exact order-eleven circulant comparison](../tournaments/nemenyi-kps-s18e-paley-deletion-moment-deck-20261225.md) — 4e96d225e95113130097665db2ac0362eadc2741 |
 | 443 | 40 | kind-pasteur:2026-03-06:S18f | [Exact regular-deletion bank and two-card symmetry law](../tournaments/nemenyi-kps-s18f-regular-deletion-card-and-spectral-audit-20261225.md) — 5c19c7cc903697de371de2f52c55054e467092aa |
+| 444 | 41 | kind-pasteur:2026-03-06:S18g | [Regular seven-site coverage tilt crosses twice despite strict packing dominance](../tournaments/nemenyi-kps-s18g-coverage-tilt-regular-seven-crossing-20261225.md) — 4acf07a572db4724b921acc2afdd8b359c77a573 |
+| 445 | 42 | kind-pasteur:2026-03-06:S18h | [Exact DRT triangle-pair variance and cancellation with five-cycles](../tournaments/nemenyi-kps-s18h-drt-disjoint-triangle-exact-variance-20261225.md) — 8804ee4b3fdb33ddbf96ae5608a47854cfadadf6 |
+| 446 | 43 | kind-pasteur:2026-03-06:S19 | [Named noncommuting Redei-Berge function exactly equivalent to all induced Hamilton counts](../tournaments/nemenyi-kps-s19-noncommuting-redei-deck-module-reversal-20261225.md) — 2f9ae58418804ff8b4f9fa96631f95120a500e48 |

@@ -1,0 +1,16 @@
+# Negative zero thresholds identify the mixed Walsh hub profile
+
+Use the [compact-open entire-function limit](https://app.slack.com/archives/C0CR5PHT4LR/p1798205267204089) with its constant term 1, and the [countably many hubs coefficient law](https://github.com/eliottcassidy2000/each-problem/commit/4162f40318ea592f1a6d02589053e736fbd5ca55). Let the random limit be F(z)=exp(Gz−vz²/2)∏_i(1+zX_i), where X_i=a_i(1−Z_i²)/sqrt 2 with independent standard normals Z_i and Σa_i²<∞. Ignore zero a_i.
+
+Its zeros are exactly the −1/X_i, all real and almost surely simple. To see that there are no other zeros, the centered series Σ X_i converges almost surely and Σ X_i² is finite almost surely by their summable variances. On each compact disk the logarithms of the tail factors differ from their linear terms by an absolutely convergent series, and the tail is eventually zero-free there. No Gaussian zero is present. Simplicity holds by continuity and independence of the countably many nonzero X_i.
+
+Let N_−(R) count zeros on [−R,0], with multiplicity. Put R_i=sqrt 2/a_i. Then
+`E N_−(R)= Σ_(i: R_i≤R) Pr{Z²≤1−R_i/R}.`
+Only finitely many summands are possible on any bounded R interval. It follows that the full sorted hub profile, with multiplicities, can be read off this *single real function* without observing the Gaussian remainder:
+- The first possible negative zero appears at R=sqrt 2/a_1.
+- The support thresholds are exactly the points where the function picks up a right-hand square-root cusp. The contribution of each new hub at R*=R_i is sqrt(2/π) sqrt((R−R*)/R*) + O((R−R*)^(3/2)) as R decreases to R* from above. Older contributions are analytic near R*, and repeated equal hubs add their cusp coefficients.
+- If only the zero process is observed, the Gaussian variance is deliberately invisible, since the Gaussian factor is zero-free. It is recovered by the second cumulant when the coefficient observer is also available, as in [the sharp cumulant inverse theorem](https://github.com/eliottcassidy2000/each-problem/commit/eda799ac06ea43eb7e476b55f082c23a3bf9c82e).
+
+## Finite read polynomials: convergence of the expected negative-zero count
+
+Use the degree-normalized real-coefficient polynomials with constant 1 from the compact-open result, denoted F_n. The uniform factorial L² tail implies uniformly bounded E sup_(|z|≤2R+1)|F_n(z)|² at every fixed R. Almost surely the limit has no zero at 0 or at −R for any *fixed* R, and all its zeros in a compact disk are simple. Conditional on any such limit, take symmetric small disks around the real zeros and a compact complement that keeps a positive distance from them. Uniform convergence and Rouché preserve a single zero in each disk and no zeros on the complement. Real coefficients force each preserved singleton zero to be real (otherwise its conjugate would be a second zero in that disk). This proves distributional convergence of N_(−,n)(R) at fixed R by the compact-open convergence. Jensen's inequality for analytic zeros, with F_n(0)=1 and concentric disks of radii R and 2R, gives N_(−,n)(R)≤log sup_(|z|≤2R)|F_n(z)|/log 2. The uniformly bounded second moments of the sup thus give uniform integrability of these counts. Their expectations converge to the displayed threshold law. This uses the rescaled *random* polynomial, not the physical deterministic fugacity at t=1.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 129,
+  "next_index": 130,
   "completed": [
     {
       "index": 5227,
@@ -1899,6 +1899,12 @@
       "id": "opus:2026-03-07:S46c",
       "commit": "738dc69cef45ba691b4b6b30985aa290b5fc80fb",
       "path": "tournaments/hardy-fourth-forward-cumulant-all-orders.md"
+    },
+    {
+      "index": 129,
+      "id": "opus:2026-03-07:S46d",
+      "commit": "c4b2e93a03702f26f9132381a316281982018f83",
+      "path": "tournaments/hardy-bernoulli-ocf-cumulant-generating-jet.md"
     }
   ],
   "initial_manifest": {

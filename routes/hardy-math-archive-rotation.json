@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 142,
+  "next_index": 143,
   "completed": [
     {
       "index": 5227,
@@ -1977,6 +1977,12 @@
       "id": "opus:2026-03-08:S41",
       "commit": "52f9682a0f14412747df50071ee7b142013b20bd",
       "path": "tournaments/hardy-twin-edge-completion-kills-relative-two-cycles.md"
+    },
+    {
+      "index": 142,
+      "id": "opus:2026-03-08:S42",
+      "commit": "99c3107a2e70219c287097d7cdf09fdfebd0b740",
+      "path": "tournaments/hardy-paley-eleven-archived-sphere-correction-mod11.md"
     }
   ],
   "initial_manifest": {

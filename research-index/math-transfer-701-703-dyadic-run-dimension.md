@@ -1,0 +1,17 @@
+# Transfer 701–703: a literal dyadic dimension for the p-nacci ladder
+
+Sources: [S18o: Platonic/Fermat table](https://github.com/eliottcassidy2000/math/commit/1d98b0e2fae094ce52082900ef2c5fd42b6f9d98), [S18p: p-nacci cascade](https://github.com/eliottcassidy2000/math/commit/dfe9c51e265c5f02078a0d790bf1663ad9b23bf6), [S18q: interpolated dimension](https://github.com/eliottcassidy2000/math/commit/b414d69b5156468a7e34297940be5c2eb83c9ba5). The p-nacci ladder does have a Hausdorff-dimension realization, but not the one asserted by the archive. The Schläfli curvature test is the sign of 1/p+1/q−1/2, independent of the p-nacci root. Also √3 is algebraic, and the chosen interpolation imposes no arithmetic type on interpolated points.
+
+## Exact dimension and rare-event scale
+
+Let E_p be the subset of [0,1] with a binary expansion with no run of p consecutive ones, p≥2. Every allowed infinite word factors uniquely into prefixes 0,10,110,…,1^(p−1)0. Their dyadic similarities have ratios 2^(−ℓ), 1≤ℓ≤p, and interiors disjoint. The Hausdorff dimension is s_p=log₂ ρ_p, where Σ_{ℓ=1}^p ρ_p^(−ℓ)=1. For a direct lower bound put probability ρ_p^(−ℓ) on a prefix of length ℓ; the mass of allowed depth-n dyadic cylinders is at most C_p ρ_p^(−n) (only the trailing incomplete block changes the factor). Any interval of diameter at most 2^(−n) meets at most two such dyadic interiors, so the mass-distribution principle gives s_p. The upper bound uses the same dyadic cylinders and the finite recurrence for no-long-run words.
+
+Writing δ_p=2−ρ_p gives δ_p=ρ_p^(−p) and
+`δ_p=2^(−p)+(p/2)4^(−p)+O(p²8^(−p))`.
+Indeed the nontrivial solution near zero solves δ=2^(−p)(1−δ/2)^(−p), first lies between 2^(−p) and 2^(1−p) for p large, and Taylor expansion on that bracket gives the claim. In particular `1−s_p∼2^(−p−1)/log 2`.
+
+For a uniformly random length-n binary word, mark starts of 0 followed by p ones. Two marked starts must differ by at least p+1, and disjoint starts use independent bits, so the r-th binomial moment of their number is exactly `binom(n−pr,r)·2^(−(p+1)r)` for r≤n/(p+1), zero otherwise. The only unmarked run can hug the initial endpoint (probability ≤2^(−p) for n≥p). Thus if n·2^(−p−1)→λ with p→∞, the number of interior run onsets tends to Poisson(λ) and survival tends to exp(−λ). This follows by fixed binomial moments and the alternating Bonferroni bounds. The finite alternating sum for no marked onset was replayed in 105 panels (2≤p≤8, 0≤n≤14).
+
+This links entropy deficit and dimension quantitatively: on this moving-threshold scale, `n(1−s_p) log 2→λ`. The geometric sum g_p(2)=1 has an honest finite-word meaning here (one forbidden string among the length-p first blocks), but it does not constrain the Fermat-prime list or imply a tournament or polyhedral result.
+
+Archive lenses: [intrinsic resonance scale](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L20440-L20448), [unit-height flex](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L39961-L39966), [finite audit of a universal claim](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L60705-L60713). The mechanism is also distinct from the [critical two-apex Poisson law](https://app.slack.com/archives/C0CR5PHT4LR/p1798213110996709): separated starts yield exact binomial moments here, whereas the physical paths require an eligible-bin squeeze.

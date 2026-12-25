@@ -175,3 +175,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |86|887|[opus:2026-03-22:S157](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8)|[Exact all-length path/cycle covariance by even-run contraction; 33,864 boards](https://github.com/eliottcassidy2000/each-problem/commit/3f68f079816b1ab3335fce1ff0fb9a3fcc77ac89)|
+
+
+|87|888|[opus:2026-03-22:S158](https://github.com/eliottcassidy2000/math/commit/6100d096c67a3148fb49ef19197d8701447dac1a)|[Correct angle counts and monotonicity; optimal cut-code distance and explicit short-path decoder](https://github.com/eliottcassidy2000/each-problem/commit/63abfa59cba8b57bb8dd5b3909e15ce4427700ae)|

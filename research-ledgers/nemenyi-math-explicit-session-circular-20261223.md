@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **92 = kind-pasteur:2026-03-07:S31**, completed **494/5432**.
+The audit recovery is complete. Current next index **95 = kind-pasteur:2026-03-07:S35**, completed **497/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -903,3 +903,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 492 | 89 | kind-pasteur:2026-03-07:S28 | [Primary-source closure of H=21 and exact permanent gaps through 43](../tournaments/nemenyi-kps-march7-s28-permanent-H21-gap-and-small-spectrum-20261225.md) — 27f931aa13120894c9d0f965349a9963334ab67d |
 | 493 | 90 | kind-pasteur:2026-03-07:S29 | [Integral defect-histogram nullspace and parity Smith factors](../tournaments/nemenyi-kps-march7-s29-integral-cycle-type-nullspace-20261225.md) — 1f163ba7f79c8c60c5e3bd55459993d88b4dc684 |
 | 494 | 91 | kind-pasteur:2026-03-07:S30 | [Principal specialization root obstruction on the single-return triple ladder](../tournaments/nemenyi-kps-march7-s30-principal-specialization-single-return-nonreal-20261225.md) — f36896a144e5c63016223286f9a984c03d177123 |
+| 495 | 92 | kind-pasteur:2026-03-07:S31 | [Sharp cyclic-support budget and stability from strong component factors](../tournaments/nemenyi-kps-march7-s31-sharp-cyclic-support-budget-20261225.md) — 94cf8e5e90f668bcae78622953e715bfbc05688a |
+| 496 | 93 | kind-pasteur:2026-03-07:S33 | [Cycle-rich support and sharp triangle count by constructive strong growth](../tournaments/nemenyi-kps-march7-s33-triangle-rich-scc-growth-certificate-20261225.md) — c79a6ef2823983cacbcdd77d84006d579668fd25 |
+| 497 | 94 | kind-pasteur:2026-03-07:S34 | [Minimal quiver mutation repair has exact matching gate and first regular obstruction](../tournaments/nemenyi-kps-march7-s34-quiver-minimal-repair-Hall-obstruction-20261225.md) — 7519204c03b3d0cab8a44bde0655be16015d94dc |

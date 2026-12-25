@@ -1,0 +1,13 @@
+# Transfer 948 — quadratic cycle information survives a perfectly balanced degree register
+Source: https://github.com/eliottcassidy2000/math/commit/5da38a56943d80d1c857ea32cfd8a884c6ab2b36 (S92c, streaming sieve).
+A direct strengthening of transfer 945: even when all possible prefixes have the *same named in- and out-degree totals*, an exact directed-cycle monitor needs quadratic additional information.
+
+Take m even, with A and B each of size m. Split each shore into m/2 named pairs. For every pair of pairs (i,j), insert either the parallel matching a_{i,0}→b_{j,0},a_{i,1}→b_{j,1}, or the crossed matching a_{i,0}→b_{j,1},a_{i,1}→b_{j,0}. These independent binary choices produce 2^(m²/4) acyclic orientations of bipartite subgraphs. Every named A vertex has outdegree m/2 and indegree 0; every named B vertex has indegree m/2 and outdegree 0. All have the same equal-weight additive evidence and observation vectors. Prefix length also ties.
+
+Query bit (i,j) by appending b_{j,0}→c→a_{i,0}, where c is a fresh single vertex. A directed cycle exists iff the parallel matching was chosen because all old arcs go A→B. Thus any exact one-pass monitor, even given the degree and observation registers for free, must distinguish all 2^(m²/4) prefixes. Deterministic additional memory ≥m²/4 bits. Uniform independent bits and a public random tape yield ≥(m²/4)(1−h₂(ε)) bits for worst-case error ε<1/2, by the coordinate entropy argument of 945. The construction is oriented, simple and has 2m+1 vertices. The same degree-register collision persists after the fixed query insertions. This establishes a quadratic separation even *inside one named score fiber*, not just between arbitrary graphs.
+
+The prefix choices are literal two-by-two checkerboard blocks, paralleling the earlier return-fiber H3 checkerboards and Lagrange's residual-flow comparison examples. Reading all row/column marginals loses the joint pairing. A sieve may still be useful for ranking possible issues, but this model rules out universal exactness from its advertised summaries.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/f39d85e82001e2933b38ac08d2c8db5a9c862d14 — monad-compute-2026-06-04-S9: all 157 n=9 high gaps unlock at n=10 (OPEN-Q-055 addendum + session log)
+- https://github.com/eliottcassidy2000/math/commit/2eb6c723984f663a0f6d377eebc7aa98b0552b10 — monad-compute-2026-06-03-S3: add n14 carry-fiber bounded search (S612), strengthen HYP-2167
+- https://github.com/eliottcassidy2000/math/commit/6a4a9ea47127649f61d51db62a153e73e72f27ee — kind-pasteur-2026-03-22-S20bf: permutohedron deep -- polytope interpretation of everything

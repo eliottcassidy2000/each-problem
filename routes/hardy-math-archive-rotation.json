@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 127,
+  "next_index": 128,
   "completed": [
     {
       "index": 5227,
@@ -1887,6 +1887,12 @@
       "id": "opus:2026-03-07:S46",
       "commit": "a6a140a0959295cff8db6d818f65649bbf50527c",
       "path": "tournaments/hardy-perron-score-resolvent-exact-gap.md"
+    },
+    {
+      "index": 127,
+      "id": "opus:2026-03-07:S46b",
+      "commit": "62a84cd0bf57ae7d3023c87be58ae27b437da3e9",
+      "path": "tournaments/hardy-worpitzky-color-gas-exact-coupling.md"
     }
   ],
   "initial_manifest": {

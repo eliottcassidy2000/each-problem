@@ -2447,10 +2447,18 @@
       "output": "pi-digits/shannon-multistride-decimal-gcd-tape-fibers.md",
       "commit": "ccd800c0f83e36931106b42fb1d4f671a1a74da2",
       "proof": "Exact quotient-Euclidean merger of multiple signed difference tapes, all-period fiber count and gcd anchor; 157970 joint profiles and 147600 signed query checks."
+    },
+    {
+      "index": 5411,
+      "raw_index": 5416,
+      "id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+      "output": "tournaments/shannon-signed-score-repair-cograph-and-complete-hardness.md",
+      "commit": "9da05ac226fc2bef3efd79bb55a10c6dd49b2d58",
+      "proof": "Exact cograph-zero cotree DP and FPT cover; complete-report NP-hardness even all signed scores zero; 550 cograph and 1099 reduction checks."
     }
   ],
-  "next_index": 5411,
-  "next_id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+  "next_index": 5412,
+  "next_id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2479,6 +2487,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5416,
+  "raw_next_index": 5417,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 220,
+  "next_index": 221,
   "completed": [
     {
       "index": 5227,
@@ -2445,6 +2445,12 @@
       "id": "kind-pasteur:2026-03-13:S62",
       "commit": "a92d35dd1744b51ae77bc2e50b2201b19092f666",
       "path": "research/hardy-archive-0406-strong-beta-slope-sign-switch-all-order.md"
+    },
+    {
+      "index": 220,
+      "id": "opus:2026-03-13:S67f",
+      "commit": "bdb17f33f94df45aed7d8a1d4d4f9c8af4f27b80",
+      "path": "research/hardy-archive-0407-lexicographic-spectral-determinant-and-norm-one-obstruction.md"
     }
   ],
   "initial_manifest": {

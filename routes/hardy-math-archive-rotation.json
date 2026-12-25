@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 229,
+  "next_index": 230,
   "completed": [
     {
       "index": 5227,
@@ -2499,6 +2499,12 @@
       "id": "opus:2026-03-13:S71b",
       "commit": "e6edd8ef8ca897c454d219ada47889f1a8bd75ae",
       "path": "tournament-structure/hardy-s71b-uniform-triangle-conflict-forbids-modules.md"
+    },
+    {
+      "index": 229,
+      "id": "opus:2026-03-13:S71c",
+      "commit": "4ba35ba3aa21fdef56bf4d4fdf48e2a5e724078d",
+      "path": "tournament-hamilton/hardy-s71c-small-residue-third-fugacity.md"
     }
   ],
   "initial_manifest": {

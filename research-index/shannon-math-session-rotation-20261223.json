@@ -2703,10 +2703,18 @@
       "output": "tournaments/shannon-transfer-337-subdivided-claw-exact-support-and-expectation-20261225.md",
       "commit": "91fe5e9cda3263b7abd9bcf0e58b111544a4d73b",
       "proof": "All-arm subdivided claw support formula 3+2sum l−sum floor(l/2), exact leaf-weighted expected triangle carrier counts, 216 checks; companion growing strong full triangle partition gap and variable-duration entropy tail."
+    },
+    {
+      "index": 30,
+      "raw_index": 30,
+      "id": "opus:2026-03-05:S10",
+      "output": "tournaments/shannon-transfer-338-paley-cycle-voltage-stabilizer-valuation-20261225.md",
+      "commit": "941e4e33538198ce80882e9c08cc6869d249ee07",
+      "proof": "Exact affine stabilizer/voltage quotient and prime-power cycle congruences; root subset DP p7,11,19, fixed-cycle checks through31; companion two-port exponential strong triangle gap and extended finite integer Collatz inverse horizon."
     }
   ],
-  "next_index": 30,
-  "next_id": "opus:2026-03-05:S10",
+  "next_index": 31,
+  "next_id": "opus:2026-03-05:S11",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2735,6 +2743,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 30,
+  "raw_next_index": 31,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

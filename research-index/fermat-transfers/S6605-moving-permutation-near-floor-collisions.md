@@ -1,0 +1,9 @@
+# Near-floor moving-address charts permit only a tiny collision budget
+
+Source: [moving address Gram](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore57_moving_address_gram_20261202/README.md). Transfer 670/7425, base1903; conditional on existence.
+
+For arbitrary proposed permutations of equal-size k address cells, write r total wrong physical contacts, delta_a=k-N_aa per strip after relabeling, N_ac offdiagonal counts. Define the nonnegative even integer
+ L=sum_strips [sum_a delta_a(delta_a−1)+sum_(a≠c) N_ac(N_ac−1)].
+The source identity gives tr(D*D)=[4(k−1)r−2L]/k² exactly, not just an upper bound. Its trace minimum s(15−s) is strict here: equality would force precisely one fractional eigenvalue and leakage rank one. Any nonpermutation strip with dispersion has residuals nonzero in both directions (same Frobenius norm because the compression blocks are transposes). The column subspaces of its two branches have zero residual blocks within their own branches and nonzero residual into the other, so contain independent vectors. Thus rank>=2, excluding equality. This argument works with multiple cell columns, and the leakage vanishes on branch constants.
+
+For eight addresses of seven sites, source floor r>=74. At r=74, s(15−s)=36, hence 4*6*74−2L>49*36, so L<6 and evenness gives L<=4. For seven addresses of eight sites, r>=124, bound 54: 4*7*124−2L>64*54, so L<8 and L<=6. Consequently at the first possible error budget there are at most two repeated-row/offdiag collision pairs in the eight-address case, three in seven-address case, counted with multiplicity as L/2. Indeed each component contributes binom(delta,2) or binom(N_ac,2). This sharply constrains the actual contingency board without assuming a common group, translations or any specific cell permutation. All contacts remain conditional, and attainability of the error floors is unknown.

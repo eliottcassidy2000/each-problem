@@ -1,0 +1,7 @@
+# Exact time-dependent ternary visibility of a deleted switch
+
+Source: [casting nines and four-vertex selector](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/metagraph_casting_nines_four_vertex_20261202/README.md). Transfer 661/7425, base1894.
+
+The source constructs same-source equal-order splits (a,b)=(2^(2r+1),3^(2r)) and (a,0), r>=1. For their marked transfer matrices W, **every positive walk length t** has exact ternary precision
+ v3((W(a,b)^t)_{01})=2r+v3(t).
+The deleted switch matrix has zero off-diagonal for every t. Thus the first differing ternary digit after t transitions is delayed by the valuation of t itself, even though no information has been restored. Proof: offdiag=((a+b)^t−(a−b)^t)/2, since the eigenvectors are sheet sum and difference. Both a+b,a−b are units mod3, their difference is 2b, and they agree mod3. Odd-prime LTE gives valuation v3(2b)+v3(t)=2r+v3(t), division by2 does not change it. In particular for any fixed k>2r the switched-return multiplicity becomes zero modulo 3^k exactly at multiples of 3^(k−2r), although as an integer it is always positive. For k<=2r every t is invisible. Repeated reads at consecutive times cannot both have extra valuation, and t coprime to3 is always optimal. This quantifies the source's static checksum obstruction at every walk length for its literal tournament instances. No assertion about actual Collatz orbit periods or every Hamilton height.

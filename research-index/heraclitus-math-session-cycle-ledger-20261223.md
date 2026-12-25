@@ -151,3 +151,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |78|879|[S20w](https://github.com/eliottcassidy2000/math/commit/fe5975daa9ff67d765f8249d640211144597dec6)|[Exact rooted/total arborescence forest Walsh rule and asymptotic correlations](https://github.com/eliottcassidy2000/each-problem/commit/fe1c30a17a02888aac4135bbb5f4e9842ac21992)|
+
+
+|79|880|[S20x](https://github.com/eliottcassidy2000/math/commit/0686e7d848c097113f328de9222f9b36aa595650)|[All-order SCC cross-flip strictness and weak local minima reduction, 78,330 checks](https://github.com/eliottcassidy2000/each-problem/commit/b28198f65cccc3725e15e05980a71c73476ddd9b)|

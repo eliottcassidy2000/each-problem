@@ -104,3 +104,6 @@ Completed **60/5413**. Next **862**, raw863, kind-pasteur:2026-03-22:S20f, sourc
 |59|860|[S20d](https://github.com/eliottcassidy2000/math/commit/4097bef826de75ffbd22507fe748927f8c561a5c)|[Exact cycle/path fugacity crossover, variance sign reversal and three-phase layer](https://github.com/eliottcassidy2000/each-problem/commit/dfe4ed0f0da5c68d4d66ed953c73c821de751ab4)|
 
 |60|861|[S20e](https://github.com/eliottcassidy2000/math/commit/74c0d058f65999610a9273197c50b7bfed6d5aed)|[Strong reciprocal family, exact odd-cycle correction, triangle-count ULC through order nine](https://github.com/eliottcassidy2000/each-problem/commit/bbcd804281cc66d25fcd78f82e6ddada6f2dbb98)|
+
+
+|61|862|[S20f](https://github.com/eliottcassidy2000/math/commit/229c0aba90fb5ba82365436a69cc455404a20088)|[Full score-histogram dual cube resistance, exact upper barrier and optimized ground charges](https://github.com/eliottcassidy2000/each-problem/commit/ea150d097ddafebcb9be435f9c04533314a262b5)|

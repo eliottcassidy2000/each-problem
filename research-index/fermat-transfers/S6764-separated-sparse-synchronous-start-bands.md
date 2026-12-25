@@ -1,0 +1,7 @@
+# A lower density exponent for physically attainable five-row starts
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prescribed_start_primegame_f1_20261203/README.md
+
+Keep the source's 14-vertex core and marked-score function P(x)=F(x)+3F(x+2), F(w)=(w³−w)/6, x=5+t. Restrict spectator index to 2≤w≤floor(x^(2/3)), so w≤t eventually. For all sufficiently large x, F(w)≤x²/6 while P(x+1)−P(x)=2x²+8x+9 (by the binomial difference), hence these bands for distinct x are disjoint; inside one band F(w) is strictly increasing. Choose x≤c X^(1/3) with sufficiently small fixed c so whole band lies below X. Then there are Ω(sum_{x≤cX^(1/3)} x^(2/3))=Ω(X^(5/9)) DISTINCT starts, all with a literal marked score unit switch and the fixed pair of actual Hamilton counts of the inherited board. This complements the source's O(X^(2/3)) total parameter upper bound.
+
+For each fixed modulus M and prescribed residue, the source's local CRT proof supplies independent progressions x≡x0,w≡w0 modulo some fixed modulus (including the denominator periods at 2,3). Restrict the same disjoint-band construction to those two progressions. Every sufficiently large x progression has Ω_M(x^(2/3)) w choices, giving Ω_M(X^(5/9)) distinct physical starts IN THAT RESIDUE. No claim of arbitrary absolute starts with five rows or arbitrary H is made. This restores an actual distinct-height lower count rather than conflating the two independent local residues with their summed height.

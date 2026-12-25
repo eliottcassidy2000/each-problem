@@ -20,3 +20,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 14:31–14:37 UTC: actual ideas/README.md L401–EOF, including across-design index, chain/seed sections, published and methods; L551+ empty. Complete ideas/README.md (linked files not yet covered). [Pure set-sampling minimax design uniqueness threshold](https://github.com/eliottcassidy2000/each-problem/commit/e9d34263e71af93870eefecc38fd1c1c11f1139f). No protocol or security claim. Next enumerate first unread file in 000001 directory queue; 000001 not complete.
+
+
+- 2026-12-25 15:24–15:26 UTC: actual `000001-threshold-ml-dsa/REQUIREMENTS.md` through EOF (build metadata, no instructions executed), and `SOUNDNESS.md` L1–90 plus L91–140 through EOF (named assumption/verification chain, model scope, finite loop bounds, limitations, records). [Pure graph probability: exact marginal certificate-route cut duality](https://github.com/eliottcassidy2000/each-problem/commit/f042901c9f62960e78dd15a5d3a04f3a07646d05), Slack 1798212364.633249, verified. No cryptographic security or implementation claim. Next unexamined pinned 000001 file, traverse immediate child directories; 000001 not complete.

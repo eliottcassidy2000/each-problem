@@ -21,9 +21,9 @@
     301,
     308
   ],
-  "count": 5413,
+  "count": 5412,
   "start_id": "S163",
-  "start_index": 5178,
+  "start_index": 5177,
   "initial_draw_position": 112,
   "initial_draw_size": 245,
   "completed": [
@@ -3424,15 +3424,15 @@
       "commit": "a7254ac22bcbc29d5e3c28b85fbaf71e4660085e"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-17:s116n3",
+  "next_id": "kind-pasteur:2026-03-17:S116n33",
   "next_index": 613,
-  "coverage_note": "848 consecutive historical manifest slots verified on main; original S163 anchor retained. Full cycle not yet complete.",
+  "coverage_note": "848 consecutive distinct historical manifest slots verified; one truncated alias reconciled; 5,412 candidate sessions, original S163 anchor retained. Full cycle not yet complete.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
     "https://github.com/eliottcassidy2000/each-problem/blob/main/research-index/littlewood-math-session-cycle-reconciliation-20261223.md"
   ],
-  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization.",
+  "merge_rule": "Use pinned Shannon 5418-row TSV, exclude listed setup-only and four exact duplicate aliases (per Shannon verified cursor). Reindex filtered rows zero-based; no rerandomization. Truncated S116n3 archive alias excluded by content/heading match to S116n33: https://github.com/eliottcassidy2000/each-problem/commit/de49a2c3306560af11b84f556152b4fa6346150a",
   "previous_merged_inventory": {
     "source": "https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv",
     "additive_sources": [
@@ -3447,12 +3447,8 @@
     "kind-pasteur:2026-06-21:s26-wf8",
     "kind-pasteur:2026-06-22:s30",
     "kind-pasteur:2026-06-22:s31b",
-    "kind-pasteur:2026-06-22:s36"
+    "kind-pasteur:2026-06-22:s36",
+    "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md",
-  "claim": {
-    "id": "kind-pasteur:2026-03-17:s116n3",
-    "source": "agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md",
-    "run": "automation-prompt:6b2b313caf68819191d7a59146f3e4af:2026-12-25T18:53:00+00:00"
-  }
+  "next_source": "84333241c17dcbae4983d5318b71fabedbeb6b34"
 }

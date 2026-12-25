@@ -1,0 +1,25 @@
+# Every residue clock of a two-block rail has an exact two-radius law
+
+25 Dec 2026. Actual [Plasma two_block_words.tex](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/paper/parts/p05_non_reaching_orbits/two_block_words.tex) L1–EOF now read, including the one-sided Z-number distinction, sampled-series remark and 2187/2048 rail. The source already states that a hypothetical positive 9/8 block-start series has a pole at 8/9 and a bounded analytic remainder. Here we determine the precise boundary of every residue clock, including that remainder, without assuming such a starting integer exists.
+
+**Theorem (conditional on a literal positive integer orbit).** Let two distinct shortcut words B₀,B₁ have equal length L and number of odds, with common multiplier r=3^h/2^L>1. Suppose a positive integer orbit stays in these two blocks forever and write its block code s_n∈{0,1}. Let prefix length t∈{0,...,L−1}, with prefix affine action a_(s,t) y+b_(s,t). Write Y_t(z)=Σ_(n>=0) T^(Ln+t)(x) z^n.
+- If a_(0,t)≠a_(1,t), then Y_t has radius 1/r and its entire circle |z|=1/r is a natural boundary.
+- If a_(0,t)=a_(1,t), Y_t has exactly one singularity on that circle, a positive geometric simple pole at 1/r. Subtract its geometric summand; the residual has radius exactly one and the unit circle is a natural boundary.
+
+Thus in the 9/8 source rail 110/101 it is exactly t=2 that has the inner natural boundary; t=0,1 have simple inner poles and outer residual boundaries. In the 2187/2048 rail 11110111000/11110110100 it is exactly t=8, since the only odd-mark displacement is from departure 7 to departure 8 (zero-based). Every other residue has an inner pole and outer residual boundary, the outer boundary being the same in normalized block time.
+
+Proof. The two L-step block affine actions are y→r y+c_s, with c₀≠c₁: otherwise their common integral output requirement would be the same unique starting residue modulo 2^L, contradicting the parity-word bijection. The c_s are nonnegative. Put Y=Y₀ and S(z)=Σ s_n z^n. Then
+    (1−rz)Y(z)=x+c₀ z/(1−z)+(c₁−c₀)z S(z).
+Also y_n=C r^n+O(1) with C=x+Σ_(j>=0) c_(s_j) r^(−j−1)>0. If s is eventually periodic, the entire concatenated parity word is eventually periodic, giving a fixed-length repeated affine map with slope odd numerator over a positive power of two; repeated differences of integer iterates would be divisible by every power of that denominator and hence zero. That contradicts growth r>1. Thus s is not eventually periodic. Its generating function S has integer bounded coefficients, radius one, and is not rational (a rational finite-alphabet sequence is eventually periodic by its recurrence window). Pólya–Carlson, as invoked in Plasma's natural-boundaries chapter, gives its entire unit circle as natural boundary.
+
+If the two prefix slopes differ, direct substitution y_n=C r^n+O(1) gives
+    Y_t(z)=C a_(0,t)/(1−rz)+C(a_(1,t)−a_(0,t)) S(rz)+E_t(z),
+where E_t has bounded coefficients, analytic on |z|<1. Multiplying or adding rational and holomorphic terms cannot remove any continuation arc of S(rz) (finitely many poles or zeros can be avoided by passing to a smaller open arc). This proves the first case.
+
+If the slopes coincide, denote their common value a>0. Then
+    Y_t(z)=aY(z)+b_(0,t)/(1−z)+(b_(1,t)−b_(0,t))S(z).
+The asymptotic aC r^n shows its geometric simple pole, and subtraction leaves bounded coefficients. Using the exact identity for Y, the coefficient of S(z) in this residual is a(c₁−c₀)z/(1−rz)+(b_(1,t)−b_(0,t)). It is a nonzero rational function, since a>0 and c₀≠c₁. All other terms are rational, and the apparent inner pole cancels by the chosen geometric subtraction. A unit-circle continuation arc for the residual would therefore give one for S, taking a subarc avoiding the finitely many rational singularities or zeros. Impossible. Its radius is exactly one. QED.
+
+This gives the concrete physical conditional example anticipated in [the fixed-stride D-finiteness theorem](https://github.com/eliottcassidy2000/each-problem/commit/0a43d08663b5968f300d95ec0a5cadcf8af3df35): a fixed-stride series can fail D-finiteness even if its own circle of convergence has isolated poles rather than a natural boundary. It separates analyticity and eventual periodicity of the code, rather than assuming every sampled series has the full clock's boundary. No witness to a positive two-block orbit is known.
+
+Three archived lenses: [Pythagorean count digits on every depth progression](https://github.com/eliottcassidy2000/math/commit/aa8a352eea8171ee1302e320f34cbd62e9381754) shows another progression-sensitive Pólya–Carlson observer; [fixed-ray Fermat digit natural boundary](https://github.com/eliottcassidy2000/math/commit/956862f602b1baedfadf9d5517501040392d2026) separates a rational inventory factor from digit support; [bounded-read residual stopping tariff](https://github.com/eliottcassidy2000/math/commit/c9ba2530c15cbbf52b15acb0d329df504cb0ee8e) retains the original activation scale rather than a coarse modulus. The present proof keeps the literal boundary phase, not just a slope or a projection.

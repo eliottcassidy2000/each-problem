@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 173,
+  "next_index": 174,
   "completed": [
     {
       "index": 5227,
@@ -2163,6 +2163,12 @@
       "id": "opus:2026-03-09:S51n",
       "commit": "2dce5c97f7731f689f38e9b9b5c7e46aa3a02055",
       "path": "research/tournament-homology/hardy-all-small-bad-supports-20261225.md"
+    },
+    {
+      "index": 173,
+      "id": "opus:2026-03-09:S51o",
+      "commit": "d094e9a971f8353093eb3c61b192ff41eb9ca651",
+      "path": "research/tournament-homology/hardy-bad-support-observer-budget-20261225.md"
     }
   ],
   "initial_manifest": {

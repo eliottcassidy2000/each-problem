@@ -163,3 +163,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |82|883|[opus:2026-03-22:S1](https://github.com/eliottcassidy2000/math/commit/e5eab78333d1b6768ed673af1a5c1c47b5a67dc1)|[Exact up/down oscillator, endpoint-support primitive decomposition, and corrected score projection](https://github.com/eliottcassidy2000/each-problem/commit/c0063f70f1a2cc16483dba681c68110dd1694893)|
+
+
+|83|884|[opus:2026-03-22:S154](https://github.com/eliottcassidy2000/math/commit/e1f37e05f29fcb7ef3789e1cec79077dbc1d5852)|[Exact OCR(7), named class poles and global variance primes](https://github.com/eliottcassidy2000/each-problem/commit/e559091a1fc12922044879d3529c82cf47e67b0d)|

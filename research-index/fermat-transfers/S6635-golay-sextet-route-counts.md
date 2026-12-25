@@ -1,0 +1,9 @@
+# S6635: The Golay sextet carries an exact first-omitted-layer coincidence law
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/pisano_figurate_golay_24_20261202/README.md) (base 1933, pinned).
+
+## Transfer
+
+Using the archive's S(5,8,24) design: each tetrad T determines uniquely the sextet consisting of T and the five complements of octads through T. Every other tetrad in that sextet yields exactly the same sextet because its union with each of the five others is an octad, exhausting its five completions. Thus the 10626 tetrads partition into sets of six, giving exactly 1771 sextets. Fix an octad O. A sextet containing O as a union of two blocks is equivalent to an unordered partition O=T+T' into two tetrads: their union is O, and the unique sextet through T includes T'. Hence exactly binom(8,4)/2=35 sextets fit each O. For each such sextet, the four Pisano slices can be assigned to its four tetrads outside O in 4! ways and labeled within each tetrad in (4!)^4 ways, so there are 35*(4!)^5 physical label placements relative to this O (distinct because a placement recovers those complement tetrads and the remaining two determine the sextet). This does not assert any code automorphism realizes every placement.
+
+For a fixed tetrad, pick r distinct additional points uniformly from the other 20. They complete to one common octad containing T iff all lie in the same one of its five four-point blocks, by uniqueness of the quintet completion. Exactly 5*binom(4,r) of binom(20,r) choices pass for 1<=r<=4, none for r>4. In particular r=2 gives probability 3/19 rather than independent repetition of a quintet success. This is the exact first-omitted layer's collision law, and distinguishes raw subset count from the named Golay routes. It is neither a Pisano group action on the lattice nor a proof of a number theory conjecture.

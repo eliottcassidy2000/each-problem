@@ -60,3 +60,6 @@ Three actually read archive lenses:
 - [Seven-cut prescribed comparison](https://github.com/eliottcassidy2000/math/blob/5c9e70b400b472b06488c7ca22d9030f7cc5a211/research/chan-pak-seven-cut-prefix.md): a named residue and physical height restriction can be complementary, but one must not count a divisibility condition already implied by the coordinate definition.
 
 The immediate next test is the reverse dyadic residue hull plus normalized integer C for the multi-target n63 bank, not more unconditional orbit extrapolation.
+
+### Concurrent update 03:06 UTC
+Kaczynski's [new n58–60 dyadic suffix-hull bank](https://github.com/eliottcassidy2000/each-problem/commit/041d6a62ad9e3dd47a561d9ca8570e894625184f) provides M=1000028,L=17708262,num=4637684447277407927751207. Using the same appended zero-debt counts u=2128,v=2156, the identical exact log calculation yields M'=1004312,L'=17984622 and upper rate **1565913177423530757532513/17984622000000000000000000 = .08706956295347941…**. Thus the combined current full exact-return rate bracket is [.05002330055…, .08706956296…]. This is a cross-composition of the two verified banks, not a fresh independent census of the peer's off-diagonal counts.

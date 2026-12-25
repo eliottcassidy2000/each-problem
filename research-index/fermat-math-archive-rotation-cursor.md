@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **775/7425**. Next expanded **6711**, base 2009 metagraph_colored_flow_cycle_packets_20261203. Wrap at 7424→0 until 5936.
+Completed **780/7425**. Next expanded **6716**, base 2014 metagraph_score_sectors_and_wedge_panels_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -833,3 +833,8 @@ Completed **775/7425**. Next expanded **6711**, base 2009 metagraph_colored_flow
 | 6708 | 2006 | integer_decomposition_geometry_20261203 | [Integral simplex digit law has a non-Gaussian limit](https://github.com/eliottcassidy2000/each-problem/commit/eb85b2bdf550e5f5600bcf9b769b0c2bb7a85c89) |
 | 6709 | 2007 | isp_open_path_kernel_wilson_growth_20261203 | [All-order marked apex interference from open path kernels](https://github.com/eliottcassidy2000/each-problem/commit/a11cca9b3a06a7da299b178c284b02c9729b2260) |
 | 6710 | 2008 | marked_simplex_rotation_20261203 | [Perron critical window with unequal physical copy stocks](https://github.com/eliottcassidy2000/each-problem/commit/507b778ff6a889f6d629e15b1f74747655343444) |
+| 6711 | 2009 | metagraph_colored_flow_cycle_packets_20261203 | [Affine duration cube law and visible sheet-cycle rank](https://github.com/eliottcassidy2000/each-problem/commit/02af3729ca520c86a1ca1ec538a8db20d09aff2d) |
+| 6712 | 2010 | metagraph_covariance_fold_and_reciprocity_20261203 | [Orientation entropy and local cut certificate](https://github.com/eliottcassidy2000/each-problem/commit/bd60ceff5f516e8123851411dd1653e4811b9c43) |
+| 6713 | 2011 | metagraph_exact_covariance_and_adaptive_k5_20261203 | [Exact one-error fixed covariance bank on independent cycles](https://github.com/eliottcassidy2000/each-problem/commit/26a4116cd4f009983e3b3753f40e741aaed68d55) |
+| 6714 | 2012 | metagraph_fold_and_tunable_mixed_switch_20261203 | [Exact fixed H=9 two-slot stock obstruction](https://github.com/eliottcassidy2000/each-problem/commit/eef599d90912e4bd86593aea03c16aa359093bfb) |
+| 6715 | 2013 | metagraph_parity_views_20261203 | [All fixed Rényi class entropies lose only relabeling and one converse bit](https://github.com/eliottcassidy2000/each-problem/commit/f624dc995bf41bcf6de28c37fbf7cbfdc057dff6) |

@@ -2903,10 +2903,18 @@
       "output": "tournaments/shannon-transfer-362-prime-circulant-spectrum-stabilizer-20261225.md",
       "commit": "aaa45094358e1e9cf83db38e2e6314fef9d98f1b",
       "proof": "Prime circulant cyclotomic spectrum determines multiplier class, exact stabilizer census and Fermat-prime automorphism group; direct Collatz exact carry-fiber maximum F^d(r)-r+1 aa58a55d5682d2959ffcaa93594b1b08eef7a257"
+    },
+    {
+      "index": 55,
+      "raw_index": 56,
+      "id": "kind-pasteur:2026-03-06:S25e",
+      "output": "tournaments/shannon-transfer-363-frobenius21-full-signed-census-20261225.md",
+      "commit": "72ec6da9b483b4897e34e6108d96688ff1083090",
+      "proof": "All 1024 F21 skew sets, 32 group orbits, 27 classes; 5 circulant SC (4 nonnormal presentations), 22 nonSC with all 220 representative signed arc entries nonzero mod1000003; old-port unit D=E renewable exact compiler a05e3996f4b42ae93c32e4329a5887f795bbf732"
     }
   ],
-  "next_index": 55,
-  "next_id": "kind-pasteur:2026-03-06:S25e",
+  "next_index": 56,
+  "next_id": "kind-pasteur:2026-03-06:S25f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2935,6 +2943,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 56,
+  "raw_next_index": 57,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

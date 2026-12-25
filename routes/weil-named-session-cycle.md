@@ -659,3 +659,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 321/5415 · index 4966 · 2026-10-31 main S121 (pinned 7aa86d85) · 780398aecf891a0c9295d6c0027346941b4723b3 · exact all-B C5 composition capacity rows 5,6,7, least period eight, first threshold one; 360 recurrence values and 192 residue inequalities. Slack 1798164255.715719.
 
 - 322/5415 · index 4967 · 2026-10-31 main S122 (pinned 7aa86d85) · a94fa724ec4f19ea3c966ad60c2f4f28b87b133f · exact C5 composition capacity rows 9–12, period16 threshold1, finite positive dual cutoff 56/61/73/39, 320 capacity values and 4880 root checks; S122 credits prior rows5–8. Slack 1798164367.944239.
+
+- 323/5415 · index 4968 · 2026-10-31 main S123 (pinned 7aa86d85) · 66a1fa28cfd4754532981a29976ac981cfe22f73 · weighted Boolean Gram integral Smith law and arbitrary-support missing-port compression; determinant one iff downset; 41640 entries,1584 modular ranks,255 marked-support checks. Archived all-budget kernel credited for prior numeric rows. Slack 1798164492.586809.

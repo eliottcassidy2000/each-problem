@@ -633,3 +633,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 308/5415 · index 4953 · 2026-10-30 main S108 (pinned 7aa86d85) · 505c322de3e2402d08b60435bde508c33a342804 · AGL-palette quotient sharp critical q/n²→λ duplicate Poisson profile, homogeneous extremizer, q≫n² two-coupon threshold; GL fixed zero retains one-coupon. Slack 1798157558.500189.
 
 - 309/5415 · index 4954 · 2026-10-30 main S109 (pinned 7aa86d85) · 236090698621abeef22c232169fb13e50792dceb · arbitrary discriminant depth h Pisano nonmaximal order Smith/orbit bank, fixed branching p or 2p−1, 1588 checks; coherence unchanged. Slack 1798157751.348029.
+
+- 310/5415 · index 4955 · 2026-10-30 main S110 (pinned 7aa86d85) · 141f4c4f0608fece73ff3def3a18e1f3e8fd8534 · Exact simultaneous minimal quotient Fourier energies at every discriminant depth; forced norm scale p^(min(k,h)/2)√N. Slack 1798157881.315679.

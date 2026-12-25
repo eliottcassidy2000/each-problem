@@ -1,0 +1,40 @@
+# Transfer 469 — classify every three-bad tournament, prove HYP-362, and enumerate them
+
+Source [Opus S51c](https://github.com/eliottcassidy2000/math/commit/721afae065fe3d5331f817db68c3c2571632a0e3) conjectures that the normalized bad-face witness is exactly the H1 class obtained by flipping the long arc. [Transfer 468](https://github.com/eliottcassidy2000/each-problem/commit/2b82941f445de85812daef3b23953e25acbf52aa) proved at most three bad deletions and primitive rank-criticality. Here is the complete structure at equality.
+
+## Theorem
+A tournament with H1=0 has exactly three bad vertices iff it is obtained by reversing one arc x→y between consecutive blocks B0→B1 in an H1-positive carousel substitution of coarse order q=2m+1≥5, with the opposite block B_(m+1)={z} singleton. Arbitrary internal blocks, and arbitrary marked x∈B0, y∈B1, are allowed. The bad set is exactly {x,y,z}. The unique reverse construction flips the long edge of that transitive bad triple, giving back the positive tournament. This proves HYP-362, including its primitive cocycle assertion. The more restrictive surgical subtype in [Transfer 467](https://github.com/eliottcassidy2000/each-problem/commit/ce35f99a50e502bfa8dc6c3f5a83b245f5aa7e9a) occurs when x is a sink of B0 and y a source of B1; not every triple-bad board has that subtype.
+
+### From three bad roots to the positive flip
+Let a→b→c with a→c be the bad triple in T. The pair-zero-common-card case in Transfer 468 already gives the asserted R5 seam with a singleton middle block. Otherwise patch the three primitive cocycles in the shared root gauge as in that proof. The antisymmetric cochain w annihilates every TT except abc and evaluates either +1 or −1 on abc in that ordered orientation. Its evaluation on any cyclic triangle in its cyclic orientation is 0 or 1, since each such triangle is contained in a positive deletion card.
+
+For any outside vertex u, the orientation pattern toward (a,b,c) cannot be an insertion in the transitive order: the corresponding 4-site tournament would be transitive and its simplex tetrahedral relation would force w(abc)=0. Encode the pattern by three bits, 1 if u beats that vertex. The only remaining choices are 010,101,100,110.
+
+If 010 or 101 occurs, the tetrahedral relation on a,b,c,u gives w(abc)=+1: the sole cyclic face is oriented b,c,u or a,b,u and contributes positively to w(abc), and the other TT faces vanish.
+
+Suppose no such pattern occurs. Every outsider then satisfies c→u→a. Partition outsiders P={u:u→b}, Q={u:b→u}. Both are nonempty because otherwise T−a has b as a source or T−c has b as a sink. In T−a, root c, the rooted cyclic triangles c→p→b→c for p∈P form one connected triangle component along b→c. If p→q for any q∈Q, then q is dominated by c,p,b, killing that component. No other rooted cyclic triangles exist, contradicting positive H1(T−a). Therefore Q→P. But then T is the R5 substitution in coarse order (a,b,c,Q,P), contradicting H1(T)=0. Thus w(abc)=+1 necessarily.
+
+Now reverse a→c. A previously cyclic triangle on a,c,u becomes transitive exactly for patterns 100,110. In the former, the oriented tetrahedral relation gives w(abc)=w(abu)−w(acu); in the latter it gives w(abc)=w(bcu)−w(acu). Since all cyclic-face evaluations are 0/1 and w(abc)=1, in both cases w(acu)=0. Hence every new TT vanishes under w; all unchanged TT faces already vanish. The new cyclic triangle a→b→c→a evaluates 1. Therefore the flipped tournament P has H1=Z, with this primitive cocycle exactly its H1 generator. The only new cyclic triangle is abc, because no outside pattern admits a→u→c. Some previously cyclic triangles may be destroyed: the old no-new-TT claim was too strong.
+
+### From the positive flip to its canonical quotient
+By Transfer 462, P is a carousel substitution. The reversed-back edge c→a must be external, since an internal reversal preserves H1. It belongs to exactly one cyclic triangle in P. As in Transfer 467 this forces consecutive quotient blocks and a singleton opposite block (the third site b). It does not constrain the marked endpoints inside their own fibers.
+
+The coarse order cannot be three. If P=C3[A,B,{b}] and the flipped-back arc is x→y from A to B (x=c,y=a), then |A|,|B|≥2, because deleting either marked endpoint is bad and equals its deletion from P. In T−b there is just one return edge y→x between those two modules. All internal cyclic triangles are uniformly cone-killed by any site in the other shore other than its marked endpoint. Any live triangle must therefore be cross-module, contain y→x, and have third site u with x→u inside A or u→y inside B. Every vertex in a live component must be in one of its triangles; positivity of H1(T−b) forces x to dominate A∖{x} and y to be dominated by B∖{y}. But T is then the R5 substitution with coarse order (x,A∖{x},B∖{y},y,b), again contradicting zero H1. Thus q≥5.
+
+### Converse
+Take any q≥5 carousel substitution, two marked vertices x∈B0,y∈B1, and singleton opposite block z∈B_(m+1), then reverse x→y. To see H1=0, root at x. All unchanged external rooted triangles lie in one connected staircase component: external out-rows in B1,…,Bm (omitting y) meet the column z, and every external rooted triangle shares its out-row with that column. A row in B2 is available since m≥2, and the triangle on x,that row,z is cone-killed by y. All unchanged internal rooted triangles are cone-killed by z. Any newly cyclic rooted triangle contains x,y and another site in B0 or B1 (no intermediate coarse block), and is cone-killed by any site in B_(m+2), which dominates both B0 and B1. Thus there is no live component through x and H1=0.
+
+Deleting x or y equals the corresponding positive deletion of the original carousel substitution. Deleting z merges B0 and B1 into one module: beyond these blocks and z their quotient contacts agree. The reversal then is internal to that merged module and preserves the positive H1 of the original deletion. Hence all three are bad; Transfer 468 excludes any additional ones.
+
+## Exact unlabelled enumeration
+Let A(t)=sum_{j≥1} A000568(j)t^j and R(t)=sum_{j≥1} r_j t^j for rooted tournament isomorphism types (marked vertex, ordinary isomorphism preserves the mark). The class generating function of zero-H1 boards with three bad vertices is
+
+t R(t)^2 A(t)^2/(1−A(t)^2).
+
+The unique repair reconstructs the positive parent and its distinguished directed adjacent arc. Rotate the canonical carousel so its marked arc sits between block 0 and block 1. Then the endpoints are rooted blocks, the opposite singleton contributes t, and the remaining q−3 unmarked blocks contribute A^(q−3); summing q=5,7,… gives the formula. No reflection factor: the carousel's automorphisms are precisely rotations, and the marked arc fixes a rotation. For labelled boards replace A by B(t)=sum_{j≥1}2^binom(j,2)t^j/j! and R by t B'(t) to get the exponential generating function.
+
+The first counts n=5,6,7,8 are 1,6,26,104, agreeing with the exact isomorphism-class census. In particular the nonsurgical mechanism already occurs at n6 mask344: one created cycle and one destroyed. At n8 the three-bad types split by newly destroyed cycle count d=0,1,2,3 into 40,38,20,6 respectively. All repair to positive H1. The q=5,7 quotient counts are 96,8. This proves the equality structure independent of finite census.
+
+Three archive lenses: [formal-group telescopes](https://github.com/eliottcassidy2000/math/commit/50cfd6837af151c9f52ad41aeb07d4897471f91b) motivates composing the shared restrictions; [nucleus plus mirror](https://github.com/eliottcassidy2000/math/commit/13592888ea555bb3a4977bc474a731bc200ecf65) distinguishes the unique repaired core from its module fillings; [odd dihedral face](https://github.com/eliottcassidy2000/math/commit/eb67d0aafa5515849cd995de72555e4bef56e75e) highlights the odd carousel quotient. Hardy's [primitive cocycle gauge census](https://github.com/eliottcassidy2000/each-problem/commit/da8d90522ee307018293d2b432a5375661da5a7e) uses actual named witnesses; the present proof identifies the unique global repair.
+
+No implication of H2(T)=0 without control of relative H2.

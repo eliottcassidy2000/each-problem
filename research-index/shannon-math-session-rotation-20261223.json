@@ -2879,10 +2879,18 @@
       "output": "tournaments/shannon-transfer-359-ordinal-block-fibonacci-smith-20261225.md",
       "commit": "6d2c48171b057251b1cd009a794cc45d0dcc4da6",
       "proof": "Exact block-tridiagonal transfer of ordinal sums, Fibonacci last Smith factor, scalar block determinant; deterministic physical Collatz coolant mean 37/10 tariff e76543c9cbc63f61453db0220aa5b6d5daf98ad7"
+    },
+    {
+      "index": 52,
+      "raw_index": 53,
+      "id": "kind-pasteur:2026-03-06:S25c",
+      "output": "tournaments/shannon-transfer-360-position-uniform-circulation-20261225.md",
+      "commit": "19a4e252b581b1077747b373081148f164c1cfae",
+      "proof": "Signed NONHAM counterexample, exact position-uniform circulation and pair palindrome criteria; new cycle coolant tariff and mod-nine CRT capacity c19662d39c63547b76af251e7c488fa00c6b2dc0"
     }
   ],
-  "next_index": 52,
-  "next_id": "kind-pasteur:2026-03-06:S25c",
+  "next_index": 53,
+  "next_id": "kind-pasteur:2026-03-06:s25cc",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2911,6 +2919,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 53,
+  "raw_next_index": 54,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 199,
+  "next_index": 200,
   "completed": [
     {
       "index": 5227,
@@ -2319,6 +2319,12 @@
       "id": "opus:2026-03-12:S57",
       "commit": "fa6a642d28836af0b9adb0d9464cb10fd7279f66",
       "path": "research/tournament-metagraph/hardy-reflection-fixed-directed-cycle-burnside.md"
+    },
+    {
+      "index": 199,
+      "id": "opus:2026-03-12:S58",
+      "commit": "e43a2a6dc5e7d47fcb031d9fe3754e604e0fa667",
+      "path": "research/hardy-archive-0386-interval-all-fixed-wrap-transfer.md"
     }
   ],
   "initial_manifest": {

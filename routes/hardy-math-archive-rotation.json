@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 141,
+  "next_index": 142,
   "completed": [
     {
       "index": 5227,
@@ -1971,6 +1971,12 @@
       "id": "opus:2026-03-08:S40",
       "commit": "ce3847476bd6e11a9cbdc4f33a663107e4873180",
       "path": "tournaments/hardy-paley-eleven-full-omega-and-rational-betti.md"
+    },
+    {
+      "index": 141,
+      "id": "opus:2026-03-08:S41",
+      "commit": "52f9682a0f14412747df50071ee7b142013b20bd",
+      "path": "tournaments/hardy-twin-edge-completion-kills-relative-two-cycles.md"
     }
   ],
   "initial_manifest": {

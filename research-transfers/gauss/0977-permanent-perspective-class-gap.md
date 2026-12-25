@@ -1,0 +1,13 @@
+# Transfer 977: the perspective/class gap is permanent
+
+Source: opus S92t https://github.com/eliottcassidy2000/math/commit/e0091bee562c27a2e78f32ececc4f2cab0bb5b52. Let T(n) count unlabeled tournaments and P(n) rooted unlabeled tournaments. The archived first break is n=5. Here is an all-order inequality rather than an extrapolation from score ties.
+
+**Theorem:** for every n>=5, T(n+1)>(16/15)P(n). In particular the early equality never returns.
+
+Proof via weighted Burnside. Only permutations with all cycle lengths odd fix tournaments (an even cycle reverses an antipodal edge). For each odd partition λ of n, let r be the number of fixed points, c the total number of cycles, and W(λ)=2^(number of edge orbits)/z_λ, with z_λ the permutation centralizer order. Then T(n)=sum W(λ), P(n)=sum r W(λ). Append a fixed point to λ. This gives an injective map to partitions of n+1. Its weight is W(λ) 2^c/(r+1): each existing cycle contributes one independent incident orbit to the new fixed point, and the centralizer gains r+1. For r>=1 the ratio to the rooted term is 2^c/[r(r+1)]. If r>=5, this is >=2^r/[r(r+1)]>=16/15, since the sequence increases after r=2. If 1<=r<=4 and n>=5, at least one nontrivial cycle occurs, so c>=r+1; ratios are at least 2,4/3,4/3,8/5 respectively. All r=0 terms are nonnegative. Strictness holds because at n=5 there are partitions with r=2, and for each n>=6 the identity term already has ratio >16/15. This argument does not depend on a hypothetical rooting-to-extension bijection or classification by score. Exact small values are those archived.
+
+Archive connections: the full bad-indicator span warns against replacing named fixed points by a scalar score tie; the sparse Bezout branch decomposition inspires the fixed-point/long-cycle split; the QR7/Fano trichotomy supplies a reason that a regular score alone cannot read the Burnside mode. Lagrange's DRT primary relation decoder likewise retains the literal labeled constraint rather than conflating two counts.
+
+- https://github.com/eliottcassidy2000/math/commit/fcbab37127c5d3e2469ebd12d5738eca618a7633 — opus-2026-03-09-S51n: compat-subspace S exhaustively refuted — span=full R^n
+- https://github.com/eliottcassidy2000/math/commit/5451db802649ef674ce9c56ab99c27b344bb9fbf — death-star-2026-07-17-S49: THM-964 sparse Bezout-branch decomposition (kernel-pure x6) + complete 78-pair ledger + B5 dissociation scope finding
+- https://github.com/eliottcassidy2000/math/commit/2f9891d02244a6a2637abb495cb81380862d0a65 — opus-2026-03-14-S87b: session close — QR₇-CP(7) theorem, 14 new hypotheses, complete regular n=7 classification

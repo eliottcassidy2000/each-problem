@@ -1,0 +1,11 @@
+# S6556 — Uniform optimum for large derangement panels
+
+Source: [63 octonion and transitive-port barrier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_63_octonion_and_transitive_port_barrier_20261202/README.md). **Proved for the permutation panel class, not Moore existence.** For a derangement P on M≥20 symbols and real s≥2, consider (sP−I)/(s²−1) on the real zero-sum subspace. Put c=cos(π/3) if 3 divides M and c=cos(π/5) otherwise. Its minimum possible singular-value spread is
+
+    (sqrt(s²+1+2s c)−(s−1))/(s²−1).
+
+The minimizers are exactly all 3-cycles when 3|M, and all odd cycles of lengths 3 or 5 with at least one 5 otherwise. Indeed if P has at least two cycles then the zero-sum subspace contains a fixed unit vector so the smallest singular value is (s−1)/(s²−1). An even cycle has eigenphase π and maximal singular value (s+1)/(s²−1). An odd cycle of length k has farthest phase π−π/k and maximal singular value sqrt(s²+1+2s cos(π/k))/(s²−1), increasing in k. With no fixed points the least possible largest odd length is 3 when 3|M and 5 otherwise: M≡2 mod3 uses one 5, M≡1 uses two 5s, and M≥20 ensures the remaining 3s fit.
+
+A single cycle cannot improve this. In the unnormalized spread formula its maximal singular value is at least sqrt(s²+1+2s cos(π/M)), and minimum sqrt(s²+1−2s cos(2π/M)). Relative to the candidate, the extra maximal value is at least s[cos(π/M)−cos(π/5)]/(s+1) > 0.17s/(s+1). The extra minimum is at most s[1−cos(2π/M)]/(s−1)<0.05s/(s−1), by rationalizing the square roots. Since 0.17/(s+1)>0.05/(s−1) for s≥2, its spread is strictly greater. (The cosine estimates hold for M≥20 by monotonicity, e.g. cos(π/20)>0.98, cos(π/5)<0.81 and cos(π/10)>0.95.) 
+
+Distance to scalar orthogonal maps is exactly half the spread for any such panel: the lower bound is the singular-value perturbation inequality, and the upper bound is attained by the orthogonal polar factor times the midpoint of extreme singular values. For M=56,s=8 this recovers the archived 3¹⁷5 minimizer but also shows all feasible 3/5 partitions attain the same bound. No assertion that any of the minimizers occur in a Moore graph.

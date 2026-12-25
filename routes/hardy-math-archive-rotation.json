@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 132,
+  "next_index": 133,
   "completed": [
     {
       "index": 5227,
@@ -1917,6 +1917,12 @@
       "id": "opus:2026-03-07:S46f",
       "commit": "4f8521d4d12c4d4b1a068f6a0180f3f8651184c1",
       "path": "tournaments/hardy-a000568-low-two-adic-shell-odd-even.md"
+    },
+    {
+      "index": 132,
+      "id": "opus:2026-03-07:S46g",
+      "commit": "3b598cc8af235474dee4a1d16c27b70bf93b1d51",
+      "path": "tournaments/hardy-a000568-low-bit-bounded-cycle-enumeration.md"
     }
   ],
   "initial_manifest": {

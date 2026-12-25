@@ -37,7 +37,7 @@ Consequently in both parities the residue polynomial forgets every forced-sign b
 
 ## Reproducible checks
 
-Exhaust all 4,690 paired anti-involution models for m≤3 (even and odd orders) and sample 2,000 models m=4: 6,690 comparisons of entire mod-2 polynomials all pass. Replays use smallest vertex first to count each cycle once, then a vertex-subset packing DP. The following generator checks the formula independently on the full tournament:
+Exhaust all 4,694 paired anti-involution models for m≤3 (even and odd orders) and sample 2,000 models m=4: 6,694 comparisons of entire mod-2 polynomials all pass. Replays use smallest vertex first to count each cycle once, then a vertex-subset packing DP. The following generator checks the formula independently on the full tournament:
 ```js
 function pack(A){let n=A.length,N=1<<n,C=new Uint8Array(N),P=Array.from({length:N},()=>new Uint8Array(Math.floor(n/3)+1));P[0][0]=1;
  for(let s=1;s<N;s++){let l=0;while(!(s>>l&1))l++;let k=s.toString(2).replace(/0/g,"").length;if(k<3||k%2===0)continue;function f(rem,last){if(!rem)return A[last][l];let z=0;for(let i=l+1;i<n;i++)if(rem>>i&1&&A[last][i])z^=f(rem^(1<<i),i);return z}C[s]=f(s^(1<<l),l)}

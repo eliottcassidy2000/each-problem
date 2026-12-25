@@ -1,0 +1,7 @@
+# S6622: The spacer endpoint deck gives an exact three-term cover transform
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_orientation_spacers_and_dense_hamilton_bounds_20261202/README.md) (pinned source, base 1920).
+
+## Transfer
+
+For any nonempty directed graph D add k independent spacers with arcs both ways to all old vertices, as in the archive. Write p_j for the number of unordered spanning path covers of D with j nonempty pieces (p_j=0 outside 1..n). A Hamilton path of the expanded digraph has no adjacent spacers. With both endpoints old, the old pieces number k+1; with exactly one endpoint a spacer, they number k; with both endpoints spacers, they number k-1. The exact counts are respectively k!(k+1)! p_{k+1}, 2(k!)^2 p_k, and k!(k-1)! p_{k-1} for k>=1 (third term zero if k=1). Proof: deleting the spacers yields the unique ordered path cover; conversely order the k named spacers and the j distinct path pieces, and choose the starting type. Thus the unmarked path count divided by k! is (k+1)!p_{k+1}+2k!p_k+(k-1)!p_{k-1}. For k=0 the count is p_1. The unmarked counts for k=0..n-1 therefore determine all p_j by triangular recursion, without marking endpoints, although one unmarked count generally does not. The binomial second-difference shape is a literal endpoint-loss transform. This is a digraph construction with bidirectional arcs and not an ordinary tournament Chan-Pak realization.

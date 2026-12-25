@@ -1,0 +1,27 @@
+# Positive cycle-length mixtures can cancel the dominant quartic term, optimally in L²
+
+Extends Parmenides' [optimal cycle-plus-uniform mixture](https://github.com/eliottcassidy2000/each-problem/commit/51c3c34d7b365df4ffd877fe66125f3c4fe650a4) and [common Walsh shell formula](https://github.com/eliottcassidy2000/each-problem/commit/844e70ba8c039e78c2d79d21626308b8812192b3). The [score-calibrated reverse comparison](https://github.com/eliottcassidy2000/each-problem/commit/1ab04fe14ff194097b286b911359b5cb683b27d5) independently recovered the chi-square residual. Here a new positive distribution eliminates that residual without using path planting itself.
+
+## Cycle planted on a random subset
+Let C_m be the count of all simple directed m-cycles in a tournament on n sites (m≥3). Its normalized likelihood c_m=C_m/E C_m is the law that chooses a uniformly random ordered m-cycle modulo rotation and forces its arcs, then orients remaining edges fairly. Let c_0=1 be uniform. On a specified even-run path forest with k edges and j path components, the number of named vertices is k+j. Conditional on selecting all these vertices in the planted m-set, the cycle coefficient is signed 2^j(m−k−1)!/(m−1)!; inclusion probability (m)_(k+j)/(n)_(k+j). The full Hamilton path likelihood h has coefficient signed 2^j(n−k)!/n!. Consequently their coefficient ratio is
+ R_{k,j}(m)=m(m−k−1)_(j−1)/(n−k)_j
+ when m≥k+j, and zero otherwise. Here (a)_b is falling factorial and product with index0 is1. This is exact for all proper forests; c_m additionally has pure m-cycle support coefficients when m is even.
+
+Degree2 k=2,j=1: R=m/(n−2). Degree4 disjoint two-wedge k=4,j=2: R=m(m−5)/((n−4)(n−5)). Single length-four path k=4,j=1: R=m/(n−4) for m≥5.
+
+## Main positive mixture
+For n≥11 choose m=n with probability3/5 and m=n−5 with probability2/5. Then E m=n−2 and Var m=6, so E[m(m−5)]=(n−2)(n−7)+6=(n−4)(n−5). Thus BOTH degree2 and the entire disjoint two-wedge degree4 shell cancel exactly under the mixture q=(3/5)c_n+(2/5)c_(n−5). This is a genuine probability law, with no signed subtraction or clipping.
+The remaining degree4 single-path ratio is (n−2)/(n−4)=1+2/(n−4). Thus it does not cancel. In particular
+ **E_uniform[(q−h)²] = 8/n⁵+O(n^−6), TV(q,h)=O(n^−5/2).**
+This improves the order n^−2 of the optimal cycle-plus-uniform mixture, using a literal two-size random cycle bank.
+
+Proof of upper tail: write m=n−a, a=0 or5. For k≤n/2 (and sufficiently large n; j≤k/2), ratio =
+ [1+(k−a)/(n−k)] ∏_{l=1}^{j−1}[1−a/(n−k−l)].
+As j≤n/4 and each factor differs from1 by O(1/n), expanding the product to first order with total remainder O((k+1)^2/n²) gives R=1+(k−ja)/n+O((k+1)^2/n²), uniformly. For maximal j=k/2 the mean linear term cancels since E a=2; for j<k/2 the mean difference is O((k+1)/n). Original path-shell mass at fixed (k,j) is W_{k,j}=2^j binom(k/2−1,j−1) binom(n−k,j)/(n)_k. The earlier geometric bound shows Σ W_{k,k/2}(k+1)^4 for k≥6 is O(n^−3), and Σ_{k≥6,j<k/2}W_{k,j}(k+1)^2 is O(n^−4) (one extra lost power of n in the numerator). Multiply by n^−4 and n^−2 respectively to get O(n^−6). For k>n/2 all shell masses are superpolynomially small and R≤n/(n−k) (or zero). The separate pure cycle shell norm squared ≤2/[binom(n,m)(m−1)!], also negligible for these two m: choose the m sites and count unoriented cycle edge supports, two directions combine on even m. Therefore the dominant single length-four path shell has W_{4,1}=2(n−4)/(n)_4~2/n³ and multiplier difference squared 4/(n−4)², proving the exact L² leading constant. TV≤half L² norm. No claim of exact TV constant for this finer mixture yet.
+
+## Asymptotically optimal L² among score-matched positive cycle-length laws
+Allow *any* probability distribution of m∈{0,3,4,...,n}, with m=0 uniform. Matching the degree2 likelihood to h forces E m=n−2. Therefore E[n−m]=2; the mass at m≤4 is at most2/(n−4), so E[m 1_{m≤4}]≤8/(n−4). On the single length-four path shell, which short cycles cannot realize, the mean ratio is
+ E[m 1_{m≥5}]/(n−4) ≥ (n−2−8/(n−4))/(n−4)=1+2/n+O(n^−2).
+Consequently every such positive mixture has squared L² discrepancy at least (8−o(1))/n⁵, by orthogonality and W_{4,1}. The two-length construction above attains this lower bound to leading order. No mixture using only cycle lengths and uniform can cancel every degree4 monomial while exactly matching degree2 for all sufficiently large n. A genuinely different positive planted shape (e.g. several cycles or open paths in a nontrivial geometry) would be needed to evade this bound. The target full Hamilton path plant itself is not allowed in this comparison.
+
+This gives the physical positive-consumer version of the [independent wedge-pair reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/1ab04fe14ff194097b286b911359b5cb683b27d5). The dominant chi-square component is removed by matching the first two factorial moments of the length register, while the less numerous single-path component cannot be repaired by those moments. Historical parallels: [named support onset](https://github.com/eliottcassidy2000/math/commit/b66eb408775ab49f6558e8fd25e759adc8978a81), [mixed quartic Walsh mass](https://github.com/eliottcassidy2000/math/commit/53a2ae41afdbd705d6232117ec14f28be9f3e179), and [two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95). Statistical planting laws, not Hamilton-count existence.

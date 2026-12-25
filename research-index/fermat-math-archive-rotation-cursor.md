@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **665/7425**. Next expanded **6601**, base 1899 metagraph_two_perspective_zeta_20261202. Wrap at 7424→0 until 5936.
+Completed **670/7425**. Next expanded **6606**, base 1904 moore57_oriented_supergraphs_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -723,3 +723,8 @@ Completed **665/7425**. Next expanded **6601**, base 1899 metagraph_two_perspect
 | 6598 | 1896 | metagraph_hexagonal_collatz_carry_20261202 | [Exact multiplicity of the first hexagonal modular alias](https://github.com/eliottcassidy2000/each-problem/commit/486a6735051ecee996132b7f7293036172f39ea3) |
 | 6599 | 1897 | metagraph_order22_height23_19_81_20261202 | [Exact cubic growth of reachable heights inside the neutral collar family](https://github.com/eliottcassidy2000/each-problem/commit/16cf23b34dcb66594470288dedcfabe9352cac74) |
 | 6600 | 1898 | metagraph_slot_parity_matching_factor_20261202 | [Exact rank defect left by the parity matching filtration](https://github.com/eliottcassidy2000/each-problem/commit/60cfce736ab750ac13aa19cb6c196b7969f08972) |
+| 6601 | 1899 | metagraph_two_perspective_zeta_20261202 | [Closed formula for every odd-perspective return of a balanced bundle](https://github.com/eliottcassidy2000/each-problem/commit/424968177b20739813ac65e7f44e7359eb50c43d) |
+| 6602 | 1900 | moore57_address_fourier_leakage_20261202 | [Near-floor balanced-bit errors must be spread across many strips](https://github.com/eliottcassidy2000/each-problem/commit/b19bdc65a3a2e61d90c77ca5627b9d609b435426) |
+| 6603 | 1901 | moore57_deficit_propagation_gap_20261202 | [Petersen support at least 37 and nonmaximal gap at least 57](https://github.com/eliottcassidy2000/each-problem/commit/e68dd8aca59077737a9101f7f75867acdb789b2a) |
+| 6604 | 1902 | moore57_matching_parity_deletion_20261202 | [Exact first three critical perfect-matching deletion parities](https://github.com/eliottcassidy2000/each-problem/commit/114cf05de3a55f318d62105e281eda7805291593) |
+| 6605 | 1903 | moore57_moving_address_gram_20261202 | [Near-floor moving-address charts permit only a tiny collision budget](https://github.com/eliottcassidy2000/each-problem/commit/738cbc0e8446934362e049d525d2be145bd79a4d) |

@@ -1,0 +1,9 @@
+# S6619: Opposite Collatz rails have complementary repeated-growth addresses
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_marked_child_51_and_least_growth_address_20261202/README.md) (pinned source, base 1917).
+
+## Transfer
+
+For a fixed parity word w of length l with s odd steps, set A=3^s>B=2^l, positive C the unsigned affine offset. On sign rails T_+ and T_- the block maps are (Ax+C)/B and (Ax-C)/B. The signed fixed points are -p/q and +p/q where p/q=C/(A-B) is reduced with odd q. On the m-repeat cylinders, qx_+ +p=0 mod B^m and qx_- -p=0 mod B^m, by the unique dyadic word residue. Therefore any pair of positive integer starts on opposite rails satisfies x_++x_- >= B^m and is a multiple of B^m. When B^m>p, p!=0 and B^m does not divide p, the least positive starts have exact sum B^m (complementary residues). In particular at least one rail needs height >=B^m/2; two positive starts <=H cannot realize the same repeat with B^m>2H. If a physical comparison clips each rail to [L_+,U_+], [L_-,U_-], the exact possible total values are B^m j in their Minkowski interval, but feasibility also requires an integer in the intersection of [L_+,U_+] and [B^m j-U_-,B^m j-L_-] in the required residue. This is the paired version of the clipped CRT observer; no assumption of independent rail choices.
+
+For w=1110, (A,B,p,q)=(27,16,19,11), the archive's minus addresses 9,25,3353,23833,285977 pair with plus addresses 7,231,743,41703,762599. Their sums are 16^m. Direct parity simulation verifies each pair; the plus affine slope is >1 and the minus addresses exceed the positive fixed point. Thus the complementary height bound also applies to the strict growing pair for this word. Arbitrary words and unbounded excursions are not excluded.

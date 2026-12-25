@@ -1,0 +1,17 @@
+# Countably many hubs in every fixed Walsh shell, at arbitrary wedge scale
+
+This strengthens the independently derived [critical-scale finite-hub recurrence](https://github.com/eliottcassidy2000/each-problem/commit/a5774638b56dd76781a8f1c823d1a943bf4b9056) and the [finite-hub arbitrary-scale result](https://app.slack.com/archives/C0CR5PHT4LR/p1798205229827689). Use the signed even-path expansion and injective wedge splitting of the [read-graph shell proof](https://github.com/eliottcassidy2000/each-problem/commit/c521d81c184a482c3033896943d450be36b36fb3).
+
+Let the wedge count W tend to infinity, and d_(i)/sqrt(2W)→a_i for each fixed i in the degree ranking. Necessarily Σa_i²≤1 (for any finite initial segment, d² differs from d(d−1) by only O(sqrt W) per vertex). Normalize the observed degree-2k shell by S_k=(n)_(2k) P_(2k)/(2 sqrt W)^k. For all finitely many fixed k jointly,
+`S_k ⇒ Σ_(j=0)^k e_j(X_1,X_2,…) He_(k−j)(G;v)/(k−j)!`,
+where X_i=−a_i(Z_i²−1)/sqrt 2, v=1−Σa_i² and G∼N(0,v) independent of the independent standard normals Z_i. Here every elementary symmetric series is defined as an L² limit, not as an absolutely convergent power series.
+
+## Intermediate hub removal
+
+Put R_v=Σ_{u~v}(d_u−1), the number of wedges in which v is an endpoint. Since nonisolated degrees satisfy Σ(d−1)²≤2W and d_v≤1+sqrt(2W), Cauchy–Schwarz gives max R_v=O(W^(3/4)). Choose H=H(n)→∞ sufficiently slowly that H=o(W^(1/4)) and Σ_{i≤H} binom(d_(i),2)/W→Σ_i a_i², by diagonal convergence of every fixed initial segment. Monotonicity and square summability imply d_(H+1)=o(sqrt W).
+
+Fix h. Delete the vertices ranked h+1 through H from the **read graph** (leave them as isolated positions on the tournament's n-vertex bank). The number of lost wedges, divided by W, is at most Σ_{i>h}a_i²+o(1): the centered wedges at those vertices give this tail, and wedges hitting them as endpoints are O(H W^(3/4))=o(W). The cut from the full shell to this new read graph costs O_k(sqrt(Σ_{i>h}a_i²+o(1))) in normalized L². Indeed the deleted Walsh supports must use at least one deleted wedge in the canonical wedge split, giving O_k(W^(k−1) times lost wedges); orthogonality and the bounded normalized coefficients prove the estimate.
+
+The cut graph has only h non-diffuse vertices. To see that their degrees retain their limit, at most H incident edges per retained hub were removed and H=o(sqrt W). Its diffuse wedge count, divided by original W, tends to v: remove all top H vertices from the original bank and use the same endpoint error plus the diagonal limit. Apply the independently checked finite-hub theorem, rescaling by the original W; if the cut graph carries o(W) wedges the limit is identically zero by orthogonality. The recurrence proof also works directly with sqrt W in place of n: at background max degree Δ=o(sqrt W), the one-erased-edge squared error at order m is O(W^m Δ²/W^(m+1))=o(1). This is separate from the Eulerian-coincidence proof in the peer result.
+
+Finally let h→∞. Products of distinct centered independent X_i are orthogonal, and the squared norm of the jth elementary symmetric series is at most (Σ a_i²)^j/j!. Its tails tend to zero, giving convergence of the finite-hub limit to the displayed series in L². The normalized finite-graph deletion error tends to zero uniformly after the fixed-h limit. The converging-together argument yields the asserted joint convergence at fixed degrees. No statement about evaluation at t=1, finite-board high-moment convergence or a criterion for prime adjacency follows.

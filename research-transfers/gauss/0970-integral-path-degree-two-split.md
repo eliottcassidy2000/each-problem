@@ -1,0 +1,17 @@
+# Transfer 970 — exact integral splitting of the GLMY degree-two correction
+Source: https://github.com/eliottcassidy2000/math/commit/198c46274a5e29c487ed14f95ea9618e5fea6798 (S92m torsion progress).
+The archive describes its d2 matrix using only transitive directed triples. This is the flag complex, not the full degree-two path module requiring forbidden faces to cancel in sums. A two-stage distinction resolves the genuine relation integrally.
+
+For every missing shortcut a→c (so c→a), let B_ac={b:a→b→c}, r_ac=|B_ac|. Then Ω2 (allowed linear combinations of directed 2-paths with allowed boundary) is the direct sum of the free transitive-triple module F2 and one contrast module Z^(max(r_ac−1,0)) per forbidden endpoint pair. Indeed only the middle deletion can be forbidden and its coefficient is minus the sum of paths with those endpoints. For r>0 choose an anchor b0, basis [a,b,c]−[a,b0,c] for b≠b0. These are exact integer kernels, not rank computations limited to small primes.
+
+Moreover the split can be made boundary-compatible. Let b,b0 be two intermediates such that b→b0. Both [a,b,b0] and [b,b0,c] are transitive directed triples, and
+∂([a,b,b0]−[b,b0,c]) = ∂([a,b,c]−[a,b0,c]).
+If b0→b, swap the two intermediates and negate. Subtract this flag-chain filler from each contrast; the resulting corrected generators are 2-cycles, and still form a basis modulo F2. Thus Ω2≅F2⊕Z^R with ∂2=(∂2^flag,0), R=Σ max(r_ac−1,0). This proves that the entire d2 image, its Smith nonzero factors and H1 agree with the flag version over every field and integrally. However the extra 2-cycles can be killed by genuine path 3-boundaries, so no statement about H2/H3 torsion follows by testing only the archived transitive simplices or finitely many primes.
+
+In a doubly regular tournament n=4m−1, every forbidden pair has m two-step routes, since each arc is in m triangles. Hence R=C(n,2)(m−1) exactly; at n=7 this adds 21 independent degree-two chain directions though the boundary image is unchanged. This directly quantifies the difference between counting cycles in the chain module and computing integral homology, complementing the earlier H1 flag/path argument.
+
+Peer connection: Parmenides's hidden-cycle lift dimension and Hadamard's literal endpoint observers likewise preserve the extra directions before taking the boundary; the rank and torsion registers must not be confused.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/aaf25fe7131d942325e356b4e0f96ea1d414f633 — death-star-2026-07-09-S11: t>=3 gate anatomy (exact self-similarity identity A = (1-2beta)conj(chat) + absolute-CS refutation 90-450x + true-layer 55x-above-budget finding => gate closure = cross-triple signs + asymptotics; q0-regime banks = load-bearing) + HYP-5880 + log + letter
+- https://github.com/eliottcassidy2000/math/commit/8cb46ad3158ea8d1a8174745d52e6fdec40a23b5 — oracle-2026-06-02-S557o: lonely-runner gap bound in cases -- sieve gives full conjecture g>=1/(k+1) off a thin near-AP core (HYP-2064)
+- https://github.com/eliottcassidy2000/math/commit/276e3f907fbce00ffb590c31751c72db3b1ffbd9 — klein-2026-07-08-S179: THM-660 -- ALL THREE compact regimes EXACT-verified (k=11/12/13 = 0.346788/0.299194/0.265395, exact rationals, clear bars) + Var(W) ~ 5.67e-5*R2 (fit 0.974): covering variance is additive energy => PZ-minimizer=max-energy=compact (rigorizes mac-mini), tail reduced to Var<=c*R2 bound (shared w/ THM-656 resonance lemma); reflection + THM-660 update + log

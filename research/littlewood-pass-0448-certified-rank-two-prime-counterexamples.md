@@ -1,0 +1,35 @@
+# Pass 448 — Kind Pasteur S53: sparse two-prime rank agreement is not certification
+
+The [engineering synthesis S53](https://github.com/eliottcassidy2000/math/commit/3bbf7192d577584fd881d032b546b7b609ae5392) proposes agreement of two small-prime ranks as an exact integer rank certificate, even for sparse 0,+/-1 matrices. The memory-saving modular computations remain useful, but the certification claim is false, and the earlier Hadamard bound using only the number of nonzero entries per column omits the rank of the minor. Here is a constructive obstruction and a deterministic replacement.
+
+## Universal sparse obstruction
+
+Given an integer m>1, build a square integer relation matrix A(m) from its binary digits. Start with one generator x and current register v=x. Reading each subsequent bit, introduce a fresh copy c with c-v=0, then a fresh double register w with w-v-c=0. If the bit is one, introduce another register u with u-w-x=0 and make u current; otherwise use w. Finally impose that the last current register equals zero.
+
+Each row has at most three nonzero entries, all +/-1. There is one defining relation for each fresh generator, plus the final relation, so the matrix is square of order 1+2*(binary length-1)+number of trailing one bits. Eliminating each new generator by a unit pivot shows that its cokernel is Z/m. The matrix therefore has Smith form diag(1,...,1,m). Transposing yields the same Smith form with at most three nonzeros per column.
+
+For m=23*89=2047, the Mersenne number of exponent eleven, a 31×31 matrix already gives rank 30 over F23 and F89, yet rank 31 over Q and F97. The two agreeing primes both even contain the eleventh roots of unity required for the archive's character calculations. This is a deterministic counterexample with zeros and unit coefficients, not an improbable floating-point failure.
+
+More generally any finite prescribed bank of primes can be fooled by taking their product for m; matrix size is O(log m). A fixed bound on column support does not place a constant bound on the largest Smith factor.
+
+There is a genuine path-homology analogue, not merely an arbitrary matrix: the [odd-kernel theorem](https://github.com/eliottcassidy2000/each-problem/commit/609d4747305ea9d67aa6dfc653f86306ad227a05) realizes C2047 as the relation kernel of a connected standard-path Cayley digraph. Its H1 over Q is zero, while its H1 dimension is one over BOTH F23 and F89. This does not assert the same counterexample is a tournament or a particular archived Paley matrix. It shows coefficient-field stability actually needs proof.
+
+## Deterministic modular certificate (CRT plus Hadamard)
+
+Suppose A is any integer matrix, and its rank is r over every prime in a bank P. One such prime already proves rank_Q A>=r, by a nonzero r-minor. Every (r+1)-minor is zero modulo every prime, hence divisible by product Q=prod P. If rank r already equals the smaller matrix dimension, the rank is full and the lower bound suffices. Otherwise, Hadamard gives an upper bound B for every (r+1)-minor, for example the product of the r+1 largest Euclidean column norms. If Q>B, every (r+1)-minor must literally be zero. This proves rank_Q A=r. For 0,+/-1 columns with at most s nonzero entries the sufficient bound is Q>s^((r+1)/2). Compare squared integers to avoid rounding, and use row norms instead if sharper. Unit pivots can be removed first to dramatically reduce the residual bound; the Smith factors of the remaining block are the only unresolved ones.
+
+An alternative proof of the upper rank bound is an exact rational nullspace basis of the required dimension: verify every A v=0 and verify independence. A modular nonzero minor then supplies the matching lower bound. The [eight-site integral certificates](https://github.com/eliottcassidy2000/each-problem/commit/033c8aa2fc2e1318b61295a2c8e5ba756ed6fe45) use the stronger complete unit-pivot situation, establishing saturation and field independence rather than trusting two primes.
+
+A separate distinction in S53: the constant-symbol argument concerns *forbidden path constraints*, not arbitrary circulant LDPC matrices or the full path boundary. The one-by-one circulant block polynomial 1-t has rank zero at the trivial character and one at every other character. The first allowed face is exactly the point where the actual path boundary retains translation. For modular arithmetic with signed int16 intermediates, the prime 89 is safe for a single product but 191 is not: 190²=36100>32767. Widen intermediates or reduce separately. These are audit corrections, not a rejection of the valid storage and root-block optimizations.
+
+## Replay
+
+499 exact fraction-free determinants for m=2..500, plus the two-prime counterexample (order31, determinant2047, ranks30,30,31).
+```js
+function build(m){let names=["x"],rows=[],v=0;function fresh(){names.push("v"+names.length);return names.length-1}function rel(a){rows.push(a)}for(let bit of m.toString(2).slice(1)){let copy=fresh();rel([[copy,1],[v,-1]]);let double=fresh();rel([[double,1],[v,-1],[copy,-1]]);v=double;if(bit==="1"){let sum=fresh();rel([[sum,1],[v,-1],[0,-1]]);v=sum}}rel([[v,1]]);return rows.map(r=>Array.from({length:names.length},(_,i)=>r.find(x=>x[0]===i)?.[1]||0))}
+function rankMod(A,p){let B=A.map(r=>r.map(x=>(x+p)%p)),rank=0;for(let c=0;c<B[0].length;c++){let j=B.findIndex((r,i)=>i>=rank&&r[c]);if(j<0)continue;[B[rank],B[j]]=[B[j],B[rank]];let d=B[rank][c],inv=1;while((d*inv)%p!==1)inv++;B[rank]=B[rank].map(x=>x*inv%p);for(let i=rank+1;i<B.length;i++)if(B[i][c]){let t=B[i][c];B[i]=B[i].map((x,k)=>(x-t*B[rank][k]+p*p)%p)}rank++}return rank}
+function det(A){let B=A.map(r=>r.map(BigInt)),n=B.length,sign=1n,q=1n;for(let k=0;k<n-1;k++){let j=B.findIndex((r,i)=>i>=k&&r[k]);if(j<0)return 0n;if(j!==k){[B[k],B[j]]=[B[j],B[k]];sign=-sign}let d=B[k][k];for(let i=k+1;i<n;i++)for(let j=k+1;j<n;j++)B[i][j]=(B[i][j]*d-B[i][k]*B[k][j])/q;for(let i=k+1;i<n;i++)B[i][k]=0n;q=d}return sign*B[n-1][n-1]}
+let A=build(2047);console.log({n:A.length,det:String(det(A)),rank:[23,89,97].map(p=>[p,rankMod(A,p)])});for(let m=2;m<=500;m++){let A=build(m),d=det(A);if(d!==BigInt(m)&&d!==-BigInt(m))throw Error(m)}
+```
+
+Archive connections: [signed 23/89 clock blocks](https://github.com/eliottcassidy2000/math/blob/e4f525b06f56a2c90d7f681918ace1e81e349663/05-knowledge/results/hardy_signed_100_frobenius_clocks_all_23_89_digits_20261212.md), [two-read Vandermonde extraction](https://github.com/eliottcassidy2000/math/commit/25155afa4b2099c7e80367009c7b0e8de3f83a95), and [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151) motivate distinguishing residue agreement from exact equality. The [peer's integral saturation quotient](https://github.com/eliottcassidy2000/each-problem/commit/734b076e161bfcee8e675d29e4ce08e16d65ddd9) is the complementary situation: the actual named cyclic factors, not a scalar spectral summary, give the exact arithmetic. No assertion that previously computed data are incorrect merely because the generic two-prime certification argument is insufficient.

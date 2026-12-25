@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 185,
+  "next_index": 186,
   "completed": [
     {
       "index": 5227,
@@ -2235,6 +2235,12 @@
       "id": "kind-pasteur:2026-03-10:S53",
       "commit": "6efb4216cb8655c20292a829d40697f544ec8a2d",
       "path": "research/tournament-homology/hardy-two-endpoint-block-rank-certificate-20261225.md"
+    },
+    {
+      "index": 185,
+      "id": "kind-pasteur:2026-03-10:S54",
+      "commit": "c7430a66066c3908c90e2768be1cdcea62a85b20",
+      "path": "research/tournament-homology/hardy-paley19-unit-end-blocks-degree-eight-20261225.md"
     }
   ],
   "initial_manifest": {

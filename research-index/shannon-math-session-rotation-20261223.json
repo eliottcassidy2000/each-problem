@@ -2775,10 +2775,18 @@
       "output": "tournaments/shannon-transfer-346-blueself-half-order-signed-lift-n10-n12-20261225.md",
       "commit": "be06dbed1eb2d0e3b933de2e1625d007324ea8e5",
       "proof": "Canonical colored half-order GF(2) blueself compiler, exact n10/12 counts and actual strict counterexamples to archived maximizer rule. Companion exact reverse rail power base cutoff."
+    },
+    {
+      "index": 39,
+      "raw_index": 40,
+      "id": "kind-pasteur:2026-03-06:S18e",
+      "output": "tournaments/shannon-transfer-347-signed-transversal-cycle-lift-20261225.md",
+      "commit": "e8398230aa5261ce24ae69a7720f8a423489d316",
+      "proof": "Exact integer signed transversal-cycle lift and fixed-pack inventory; complementary finite mixed Collatz factor-complexity descent gate df5e7abeac8daa4e349317a044b7c29cf3de2688"
     }
   ],
-  "next_index": 39,
-  "next_id": "kind-pasteur:2026-03-06:S18e",
+  "next_index": 40,
+  "next_id": "kind-pasteur:2026-03-06:S18f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2807,6 +2815,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 40,
+  "raw_next_index": 41,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,17 @@
+# S23 transfer: exact named coefficient law
+
+Source: [KPS S23](https://github.com/eliottcassidy2000/math/commit/9236511148700ffdce573cf834582300d8378735). The archive found cancellation but the even-cycle reversal cannot act directly on its two rooted paths. Instead fix the literal skew-edge monomial.
+
+Let U contain m ordinary sites and let a,b be distinct roots. Write G as the sum over two disjoint paths covering U+a+b, ending respectively at a,b, weighted by s_uv+r on the first and s_uv-r on the second, with s_vu=-s_uv, independent variables for u<v. The archived M, with the second path starting at b and sign (-1)^|S|, is (-1)^m G by reversal of the second path.
+
+**Theorem.** In the coefficient of r^k fix a (squarefree) skew monomial with undirected edge set F. Its coefficient vanishes unless F is a spanning linear forest with a,b in separate components and both roots endpoints, k free components (including singleton components), all free paths having even edge length, and k even. Otherwise the coefficient is exactly epsilon * k! * 2^h, where h counts nonsingleton free paths and epsilon is the product of orientation signs of the anchored paths directed toward their roots and arbitrary orientations of the even free paths. This product is independent of the arbitrary choices.
+
+Proof: delete all promoted r edges from each cover. The surviving skew forest has m-k edges and k+2 components. The two root components are anchored; every free component must occur as a contiguous block upstream of one root. Reversing a free block of odd edge length pairs opposite coefficients, keeping all bridge weights unchanged because the symmetric weight is constant. Even nonsingleton blocks contribute a factor two. For each ordering of the k named blocks, cut the ordering after j blocks: prepend the first j in that order to the a-component, prepend the rest to the b-component. This is a bijection with completed ordered covers. It contributes (-1)^(k-j), independent of the block sizes. Sum over j=0,...,k: zero if k odd, one if even. This also supplies a genuine term-level involution (pair neighboring cuts 0/1,2/3,... when k odd), despite the failure of global cycle reversal. Hence G(r)=G(-r), and M[a,b]=M[b,a] by exchanging roots and reversing r.
+
+Exact independent expansion, ordinary sites m=0..6:
+```json
+[{"m":0,"terms":1,"nonzero":1,"coeffs":{"0":1}},{"m":1,"terms":4,"nonzero":2,"coeffs":{"0":2}},{"m":2,"terms":24,"nonzero":7,"coeffs":{"0":6,"2":1}},{"m":3,"terms":192,"nonzero":30,"coeffs":{"0":24,"2":6}},{"m":4,"terms":1920,"nonzero":169,"coeffs":{"0":120,"2":48,"4":1}},{"m":5,"terms":23040,"nonzero":1090,"coeffs":{"0":720,"2":360,"4":10}},{"m":6,"terms":322560,"nonzero":8521,"coeffs":{"0":5040,"2":3330,"4":150,"6":1}}]
+```
+Replay in plain pseudocode: for each permutation p of U, every cut j, take paths p[:j]+[a] and p[j:]+[b]. For each subset R of the m edges, add coefficient sign (-1)^(number of promoted edges on b path) times sign of each unpromoted edge relative to ascending label into key (|R|, sorted unordered unpromoted edges). Compare magnitudes with k!2^h for each nonzero key; odd k vanish. No parity assumptions on tournament orientation are needed; the identity holds in Z[r,s].
+
+Cross-carrier: the named forest retains the actual support, as in the [peer's first-root constraint split](https://github.com/eliottcassidy2000/each-problem/commit/0994a7e2139587e28e7ca69fb02c6e2ab324a6bb), but here the root-crossing completion can be summed exactly. This is not a path-homology theorem.

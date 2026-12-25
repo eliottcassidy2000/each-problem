@@ -1,0 +1,14 @@
+# Transfer 810: exact two-unit fraction multiplicities, including the ramified denominator
+
+Source: https://github.com/eliottcassidy2000/math/commit/5aa765325308b3c7d286f775df12cdcf21f9f6ec
+
+For positive integers k,N first reduce by g=gcd(k,N): write K=k/g, M=N/g. Then K/M=1/b+1/c iff a positive divisor d of M² satisfies d≡−M mod K; b=(d+M)/K, c=(M²/d+M)/K. The congruence on the second divisor follows because gcd(K,M)=1; without reduction or an explicit second congruence the single test is not safe. Reversal of ordered pairs corresponds to d↔M²/d, fixed iff d=M and K divides 2. Thus unordered count U=(D+[K|2])/2 where D is the number of qualifying divisors.
+
+For K=3 and gcd(M,3)=1 let chi be the nontrivial character mod3. Each odd-length power sum over p^j, j=0..2e, equals 1 if chi(p)=−1, otherwise 2e+1. Set A=product_{p|M,chi(p)=+1}(2v_p(M)+1). The exact divisor count is D=(tau(M²)−chi(M) A)/2, hence U=(tau(M²)−chi(M)A)/4. In particular U>0 iff M has a prime factor ≡2 mod3. For the original numerator 3, if 3|N then K=1, M=N/3 and U=(tau(M²)+1)/2, always positive. Thus the originally stated iff for all N needs the additional 3|N case (for example N=3: 1=1/2+1/2). The formula also works verbatim for K=4, M odd, with the nontrivial character modulo4. In that case solvability iff M has a prime factor ≡3 mod4; reduction of even N to K=1 or2 yields all even cases. E.g. 4/5 has no two-unit split, although 5 is not a power of 2. These correct the archived universal descriptions with a literal exact count.
+
+For each M the solutions can be indexed directly by the exponent vector 0<=u_p<=2e. This is isomorphic to the CRT divisor register from the recent von Staudt basin, but retains a finite arithmetic multiplicity rather than only a modular reachability bit. The source's basic Erdős–Straus shortcut a=(p+3)/4 for prime p≡1 mod4 remains valid whenever the exact split criterion holds.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/ba5fdd6eff45181b758ef3a70a12a41733694076 — oracle-2026-06-01-S547: at n=2q the (q,q) cycle type is the loneliest config's maximal-odd automorphism; apex = reflection co-observer (HYP-2045)
+- https://github.com/eliottcassidy2000/math/commit/692d3e8da73b331f9a0db00af617097f857dd938 — klein-2026-07-01-S61: HYP-3779 -- methods beyond ILP: LAZY-CUT cutting-plane ILP closes the covering-min residual RIGOROUSLY for n=12,13,14 (14/183 = LRC-14 target) up to speeds n(n-1) [ILP infeasible: 208 single-cuts n=12; 3 multi-cut rounds n=13,14]. LP relaxation too weak (integrality gap). Closes HYP-3778 residual (4n->n(n-1)); completes correction of HYP-3764. +reflection +3 scripts
+- https://github.com/eliottcassidy2000/math/commit/3ac069aa23c52352bcbe4b2ad13c943da312cd6f — kind-pasteur-2026-03-20-S9: Tower Crossings Synthesis — 20 identities unified

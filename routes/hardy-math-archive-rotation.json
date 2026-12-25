@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 227,
+  "next_index": 228,
   "completed": [
     {
       "index": 5227,
@@ -2487,6 +2487,12 @@
       "id": "opus:2026-03-13:S70",
       "commit": "388d759e8918513fadba451c8a97e77e1d917297",
       "path": "tournament-path-homology/hardy-s70-omega3-endpoint-grounded-cycle-correction.md"
+    },
+    {
+      "index": 227,
+      "id": "opus:2026-03-13:S71",
+      "commit": "cf04f04fba57f275a6dc197f005ed823244df89a",
+      "path": "tournament-path-homology/hardy-s71-cyclotomic-specialization-and-ramified-trivial-mode.md"
     }
   ],
   "initial_manifest": {

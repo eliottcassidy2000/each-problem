@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **625/7425**. Next expanded **6561**, base 1859 chanpak_exact_prime_discrepancy_20261202. Wrap at 7424→0 until 5936.
+Completed **630/7425**. Next expanded **6566**, base 1864 chanpak_mod4_mod8_orbit_lift_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -683,3 +683,8 @@ Completed **625/7425**. Next expanded **6561**, base 1859 chanpak_exact_prime_di
 | 6558 | 1856 | chanpak_distinct_height_prime_prefix_20261202 | [Relative-window prime-prefix richness](https://github.com/eliottcassidy2000/each-problem/commit/6cff06cd5e07a5496c63192c8785e226a87a1261) |
 | 6559 | 1857 | chanpak_downward_cap_phase_242526_20261202 | [Arbitrary cap-address count](https://github.com/eliottcassidy2000/each-problem/commit/190baf8fc0a6b0262ec4a98159e5c2bce49579ec) |
 | 6560 | 1858 | chanpak_endpoint_product_tournament_switch_20261202 | [Rank-three endpoint decoder](https://github.com/eliottcassidy2000/each-problem/commit/f9d9697376efd490696f5b1603a7e1c13a070af4) |
+| 6561 | 1859 | chanpak_exact_prime_discrepancy_20261202 | [Prime wheel discrepancy clock](https://github.com/eliottcassidy2000/each-problem/commit/fffa366cc3add9c7eb3ec6813db9601308362f10) |
+| 6562 | 1860 | chanpak_fermat_tails_309_20261202 | [Sharp cyclic block drift](https://github.com/eliottcassidy2000/each-problem/commit/1e89787f83e8fb342fc58cca10677f36e0d91ee1) |
+| 6563 | 1861 | chanpak_fixed_width_from_below_20261202 | [Growing modulus below height](https://github.com/eliottcassidy2000/each-problem/commit/22346b9f42c85e065cf38ceeee1ee12fd409514e) |
+| 6564 | 1862 | chanpak_kakeya_flip_face_bits_20261202 | [Exact five-eighths path bit](https://github.com/eliottcassidy2000/each-problem/commit/0b4f8686d5ce4e544b24ff5abb84b207c5f4b1ef) |
+| 6565 | 1863 | chanpak_marked_product_switch_20261202 | [Ternary switch decoder](https://github.com/eliottcassidy2000/each-problem/commit/231fc0cb8163810a19fe4ed0b6171766c021452c) |

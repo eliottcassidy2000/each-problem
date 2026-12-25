@@ -2783,10 +2783,18 @@
       "output": "tournaments/shannon-transfer-347-signed-transversal-cycle-lift-20261225.md",
       "commit": "e8398230aa5261ce24ae69a7720f8a423489d316",
       "proof": "Exact integer signed transversal-cycle lift and fixed-pack inventory; complementary finite mixed Collatz factor-complexity descent gate df5e7abeac8daa4e349317a044b7c29cf3de2688"
+    },
+    {
+      "index": 40,
+      "raw_index": 41,
+      "id": "kind-pasteur:2026-03-06:S18f",
+      "output": "tournaments/shannon-transfer-348-marked-grid-deletion-noise-radius-20261225.md",
+      "commit": "dc52f9615c05823f1d23ba4d65084ccb4adbf8d7",
+      "proof": "Sharp marked deletion-grid noise radius and two-seed mixed Collatz difference register f707fb212dae83af0e6fd76f240bcb3a6396c685"
     }
   ],
-  "next_index": 40,
-  "next_id": "kind-pasteur:2026-03-06:S18f",
+  "next_index": 41,
+  "next_id": "kind-pasteur:2026-03-06:S18g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2815,6 +2823,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 41,
+  "raw_next_index": 42,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

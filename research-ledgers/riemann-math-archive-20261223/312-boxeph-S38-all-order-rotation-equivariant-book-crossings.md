@@ -43,7 +43,7 @@ The fixed-page minimum exceeds this by n m(m−1)/8 when m even. Hence the exact
 
 ## 4. Replay
 
-Direct interleaved quadruple enumeration of all length assignments modulo global complement for 4≤n≤23, and both branches whenever n divisible by 4, verifies each minimum and optimizer count. 4,088 fixed-page assignments plus 341 swap assignments (counts can be reproduced from loops below). The proof above does not depend on this finite sweep.
+Direct interleaved quadruple enumeration of all length assignments modulo global complement for 4≤n≤23, and both branches whenever n divisible by 4, verifies each minimum and optimizer count. 2,046 fixed-page assignments plus 341 swap assignments (counts can be reproduced from loops below). The proof above does not depend on this finite sweep.
 
 ```python
 from itertools import combinations

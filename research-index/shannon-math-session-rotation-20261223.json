@@ -2767,10 +2767,18 @@
       "output": "tournaments/shannon-transfer-345-anti-involution-quotient-odd-cycle-packing-parity-20261225.md",
       "commit": "cb619b4ee0a9b0849592c95380db324236f295c9",
       "proof": "Canonical anti-involution half-order tournament; exact even and marked odd OCF parity recursion. Companion reverse rail valuation ceiling h+1 and constant-shore product aggregation."
+    },
+    {
+      "index": 38,
+      "raw_index": 39,
+      "id": "kind-pasteur:2026-03-06:S18d",
+      "output": "tournaments/shannon-transfer-346-blueself-half-order-signed-lift-n10-n12-20261225.md",
+      "commit": "be06dbed1eb2d0e3b933de2e1625d007324ea8e5",
+      "proof": "Canonical colored half-order GF(2) blueself compiler, exact n10/12 counts and actual strict counterexamples to archived maximizer rule. Companion exact reverse rail power base cutoff."
     }
   ],
-  "next_index": 38,
-  "next_id": "kind-pasteur:2026-03-06:S18d",
+  "next_index": 39,
+  "next_id": "kind-pasteur:2026-03-06:S18e",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2799,6 +2807,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 39,
+  "raw_next_index": 40,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

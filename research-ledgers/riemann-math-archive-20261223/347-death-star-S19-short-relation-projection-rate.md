@@ -27,7 +27,7 @@ For any integer n, if there is exactly one k with ||k||_infty<=H and k·v=n, the
 
 If there is no such k the first coefficient is <=delta in magnitude. In particular if the shortest nonzero exact homogeneous relation k·v=0 has supnorm > H+|a| and 0<|a|<=H, then n=a v_i has the unique k=a e_i. (A difference from that vector would be a forbidden relation.) This gives a direct quantitative version of the *total* S law, not just the owner contribution.
 
-For the i-th coordinate with section p, the conditional Haar mean g(p) is 120/7^5 if p=0, zero if p=s, and 480/7^5 otherwise. This follows by counting words on the other five section coordinates: anchor plus owner need five missing labels at p=0 (5!), or four missing labels at p not in {0,s} (5!+4*5!/2). For a nonzero a, integrate the exponential over each section of length 1/7 to obtain
+For the i-th coordinate with section p, the conditional Haar mean g(p) is 120/7^5 if p=0, zero if p=s, and 480/7^5 otherwise. This follows by counting words on the other five section coordinates: anchor plus owner need five missing labels at p=0 (5!), or four missing labels at p not in {0,s} (2*5!+4*5!/2). For a nonzero a, integrate the exponential over each section of length 1/7 to obtain
 
     | S_v(a v_i)/v_i - (1-e(a/7))*sum_{p=0}^6 g(p)e(ap/7) |
          <= 4 pi |a| delta.
@@ -73,7 +73,7 @@ Let R run through positive multiples of 42 with R>=42, set d_i=10+i (i=0,...,5),
     v_i = d_i B + R^i,
     w = v_0+v_1 = 21 B + 1+R.
 
-The six speeds are distinct, comparable (max/min tends to 15/10), and w>max v. The least nonzero exact homogeneous relation has height >(R-1)/2: a relation in that cube first forces sum d_i k_i=0 because B dominates the sum of low powers, then the balanced base-R expansion sum k_i R^i=0 forces every k_i=0 (reduce successively mod R). With H=floor((R-1)/14), one has 7H<=(R-1)/2, so the rank-one condition holds for r=e_0+e_1 using w>max v. Also gcd(w,7 lcm v)=1: a common prime of w and v_i divides u R^i-d_i(1+R), hence divides B, then divides 1+R. But for such a prime the expression reduces to u(-1)^i, impossible because R is divisible by u and the prime divides 1+R. The separate prime 7 is avoided since both R and B are divisible by 7.
+The six speeds are distinct, comparable (max/min tends to 15/10), and w>max v. The least nonzero exact homogeneous relation has height >(R-1)/2: a relation in that cube first forces sum d_i k_i=0 because B dominates the sum of low powers, then the balanced base-R expansion sum k_i R^i=0 forces every k_i=0 (reduce successively mod R). With H the largest even integer <=floor((R-1)/14), one has 7H<=(R-1)/2, so the rank-one condition holds for r=e_0+e_1 using w>max v. Also gcd(w,7 lcm v)=1: a common prime of w and v_i divides u R^i-d_i(1+R), hence divides B, then divides 1+R. But for such a prime the expression reduces to u(-1)^i, impossible because R is divisible by u and the prime divides 1+R. The separate prime 7 is avoided since both R and B are divisible by 7.
 
 Consequently for s=1 the clean frame has
 

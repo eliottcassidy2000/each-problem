@@ -1,0 +1,16 @@
+# Transfer 906 — the exact singular values of tournament deletion and clock intertwiners
+
+Source title https://github.com/eliottcassidy2000/math/commit/b3040f074d57aad3e83177b90d2b7c34033f7357 (S90dz parent map and self-similarity of laws; session-state diff only); neighboring archive broadcast at https://github.com/eliottcassidy2000/math/commit/504e6967c58b3a193a15f88493c0163fde558be8 identifies the projected cube. The following gives a literal, all-order parent operator rather than an analogy.
+
+For m<=n let U_{m,n} lift any unlabelled observable f of m vertices to its average over all induced m-subsets of an n-tournament. Use stationary labelled-mass scalar products at each order. The signed invariant Walsh orbit basis gives the exact nonzero singular values of U: for each viable signed support graph F with v nonisolated vertices <=m, the singular value is sqrt((m)_v/(n)_v). Here viability means the monomial orientation sign is fixed by all support automorphisms; empty support has v=0. Supports having the same v contribute repeated identical values irrespective of edge count. Consequently U is injective and its adjoint has the exact complementary zero bank indexed by supports with v>m. In particular for one-vertex deletion the squared singular value is (n-v)/n. For fixed v and m/n→a the value tends to a^(v/2).
+
+Proof. Let unnormalized f_F^n be the sum of the signed Walsh characters over all distinct named supports of F; transport signs from an orientation, well-defined by viability. Orthogonality follows from disjoint Walsh supports, and ||f_F^n||²=(n)_v/|Aut F|. Any one support appears in the random induced m-subset with probability (m)_v/(n)_v, hence U f_F^m=((m)_v/(n)_v) f_F^n. On normalized bases this is exactly the stated singular factor. These bases span by the signed-orbit average argument; no other singular values. The factors multiply through intermediate sizes, so U_{k,n}=U_{m,n}U_{k,m} for k<=m<=n.
+
+Write P_n for the single-edge flip, M_n=binom(n,2), and assume m>=2. On a support with e edges its eigenvalue is 1-2e/M_n; therefore
+P_n U = U[(1-M_m/M_n)I+(M_m/M_n)P_m].
+Equivalently the continuous-time semigroups intertwine after retiming by M_m/M_n. This also has direct coupling: a random n-edge flip hits a named m-subset with probability M_m/M_n. This separates support-size information loss (v) and physical clock (e). The four-class adaptive query law is another example where a named support, not the raw number of coordinates, determines a budget. The deletion result does not assume that H itself is homogeneous or that a deletion deck reconstructs each tournament.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a0419d22c1e0fe30e3d1b645ecdc5ad15b2c7b67 — klein-2026-07-13-S296: attempted AP-stability theorem — found mechanism (resonance-SHADOW gaps: middle good-arcs open at j/k of release
+- https://github.com/eliottcassidy2000/math/commit/13d589b2d3a6ddf40963b99aa1a0c2b437ca58f2 — monad-explorer-2026-07-09-S12: MISTAKE-132 (escape-shape crossover; THM-682 re-scoped: ladder terminal B<=31, core B>=32 stands, B=32/3
+- https://github.com/eliottcassidy2000/math/commit/dc318274e8a5c263daf5a09b47364407144b79fa — opus-2026-03-15-S90b: THEOREM — char poly of near-transitive = λ^n + λ^{n-2} - (1+λ)^{n-2}

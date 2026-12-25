@@ -1,0 +1,11 @@
+# Fixed-point suffix tests transfer to every non-descending contracting macro
+
+Let the physical mixed-rise/cooling macro be as in [joint loss](https://github.com/eliottcassidy2000/each-problem/commit/75ae8fe1b45eccf2bc3a4359c7910ce992c1adfc). With Y=x+7, exit x' and δ=x'−x, the exact ledger is
+δ+(1−α)Y+α L+8β+E=8.
+Assume α<1 and δ≥0. As both physical endpoints are integers, δ is in {0,...,7}. For d at most the number of cooldown blocks define W_d(t) to be the minimum reverse discounted cooling loss across all d legal reverse blocks 0 or 10 from endpoint t>0. That minimum is attained by the independently derived greedy reverse rule in [Shannon's suffix proof](https://github.com/eliottcassidy2000/each-problem/commit/7db426ab88d1b5c7ad7c28faf6dcb8b1de6fdda1). The proof of the following transfer does not need the greedy characterization: all-reverse-0 is always legal, hence 0≤W_d(t)≤1−2^(−d).
+
+If δ=0, the actual last d blocks give E≥W_d(x). If δ≥1, then δ+E≥1>W_d(x), even though the actual terminal point is not x. Consequently every non-descending contracting macro with at least d cooldown blocks satisfies
+(1−α)(x+7)+α L+8β+W_d(x)≤8.
+Thus any exclusion proof that uses only this suffix-budget test at the fixed-point endpoint x also excludes the same entire non-descending physical macro class. It is not necessary to enumerate the possible terminal differences or assume x'=x. The full equality-derived 3-adic location constraint on x' does not transfer unchanged; what transfers is the bounded discount budget. If the remaining slack before suffix charge is <1, the stronger conclusion δ=0 follows immediately, so exact terminal CRT tests do transfer on that narrower branch.
+
+This is a useful distinction for the next fixed-macro signed cone experiment: a positive integer exit costs an entire unit, more than the complete reverse-0 discount. Combine with the weighted inversion lower bounds as E≥max(W_d(x)−δ,E_inversion), or equivalently δ+E≥max(W_d(x), E_inversion), never add two lower estimates for the same loss. Actual finite cone ranges still require that the other inequalities used in their pruning hold for non-descent, not merely equality. No unrestricted Collatz conclusion.

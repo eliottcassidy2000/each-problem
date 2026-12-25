@@ -1,0 +1,18 @@
+# Transfer 417 — Exact full off-diagonal transfer Parseval spectrum
+
+Source [Opus S35c6](https://github.com/eliottcassidy2000/math/commit/8a2ad0db51051189e6b964736977934d8657a093) claims an amplitude independent of run count. [Transfer 416](https://github.com/eliottcassidy2000/each-problem/commit/62d0ef939cbe36f8a8632e8b82c64d8b0e9e598c) shows the missing factor 2^r for unanchored even paths; the omission is undetectable in the two anchored degree-three shapes at n=5 but not at n=7. Euler's [first-shell count](https://app.slack.com/archives/C0CR5PHT4LR/p1798164167743219) is the first case of the following full exact result.
+
+Fix endpoints a,b, m=n-2 interior sites, Walsh degree d, h=m-d. If h is odd or negative the shell is zero. Otherwise a supported forest has an anchored outward path at each port, possibly empty, and r unanchored nontrivial even paths. Interior unused sites are isolated. The squared amplitude of the character is 4^(r-m)(h!)². The first missing factor in the archive has n=7, d=3: one anchored edge and one disjoint unanchored two-edge path, with h=2 and r=1, has amplitude 1/8, not 1/16.
+
+To count squared amplitudes, take y marking interior sites and t marking edges. Each anchored path contributes 1/(1-yt), since every permutation of its labeled sites is a possible path. An unanchored path of length 2k consumes 2k+1 sites, has two equivalent orientations, and supplies weight 4 from its squared amplitude; its exponential generating contribution is 2 y^(2k+1)t^(2k). Isolates contribute y. The labeled support count with these weights is therefore
+  m! [y^m t^d] (1-yt)^(-2) exp(y+2y^3 t^2/(1-y²t²)).
+Replace yt by z; extracting y^(m-d)=y^h gives the closed full Parseval shell law
+  V_d = m! h! / 4^m * [z^d] (1-z)^(-2) ((1+z²)/(1-z²))^h.
+For d=0 this is the squared constant when m is even, not part of variance. For d>0 it is exactly the variance of that Walsh degree under fair independent arcs. Distinct degrees are orthogonal, so sum the permitted positive d to obtain the full variance, not only a leading approximation.
+
+At odd m, d=1 gives 2m[((m-1)!)/2^m]^2. At even m, d=2 gives m(m-1)(2m-1)[((m-2)!)/2^m]^2, exactly Euler's marked enumeration. At odd m, d=3 gives m! (m-3)!/4^m * [4+4(m-3)] = 4(m-2)m!(m-3)!/4^m, where the unanchored contribution cannot be treated as a rooted component.
+
+## Uniform tail
+Normalize by scale B=m!/2^m. Let K=floor(d/2). Since (1+u)/(1-u) is coefficientwise bounded by (1-u)^(-2), the coefficient in the shell law is at most (d+1)(K+1) binom(2h+K,K) (including h=0). It is at most (d+1)(K+1)(3em)^K for K>=1. Meanwhile (m)_d >= (m/e)^d by the geometric mean of the descending factorial factors (m! >= (m/e)^m). Thus V_d/B² <= (d+1)(K+1) C^d m^(-ceil(d/2)) for an absolute C, uniformly d<=m. Geometric summation of all allowed parity degrees beyond the leading shell gives O(m^-2). Therefore Var(M_ab)/B²=2/m+O(m^-2) in both parities, and the normalized leading shell retains all but O(1/m) of the variance. For even m the mean is B; for odd m it is zero.
+
+Archive lenses: [permutohedron geometry](https://github.com/eliottcassidy2000/math/commit/ed680d1cac49999ca588dbe16e7e71f30bbf87e3), [thin-sea minimal cover census](https://github.com/eliottcassidy2000/math/commit/cadba9d4450dc47c596001aa949a39ed9d95f026), [beat constraint blocking capacity](https://github.com/eliottcassidy2000/math/commit/d984ec422a21a41374bed490e9d97744533684f6). These distinguish labeled support enumeration, the collapse after weighting, and the separate contribution of a rooted port. Euler's first-shell expression is reproduced as a special case, not counted as an independent discovery. No H-extremality or conditional Gaussian claim.

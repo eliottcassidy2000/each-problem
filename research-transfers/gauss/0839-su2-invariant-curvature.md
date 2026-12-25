@@ -1,0 +1,14 @@
+# Transfer 839: reciprocal curvature among actual SU(2) invariant triples
+
+Source [Opus S90bc](https://github.com/eliottcassidy2000/math/commit/6c42c67fb2ffce6d17a15ddc74e6292b01c234d3), representation dimensions as angle labels. A reciprocal sum of representation dimensions does not determine the geometry of the underlying Lie group. Instead impose a genuine representation-theoretic compatibility constraint.
+
+Write V_d for the d-dimensional irreducible complex representation of SU(2). For sorted a≤b≤c with a≥2, the tensor V_a⊗V_b⊗V_c contains the trivial representation iff a+b+c is odd and c≤a+b−1; in this case it occurs exactly once. This is the Clebsch–Gordan rule V_a⊗V_b=⊕_{j=0}^{a−1} V_(a+b−1−2j), together with self-duality. c≥b makes its lower bound automatic. Classify these admissible integer reciprocal triples.
+
+Spherical (sum reciprocals>1) possibilities are exactly (2,2,3) and (2,3,4). Indeed in the general spherical list (2,2,r), the triangle constraint permits r≤3 and parity forces odd r, and of (2,3,3),(2,3,4),(2,3,5) only the middle passes. Flat possibilities are exactly (3,3,3); (2,3,6) violates the triangle constraint and (2,4,4) violates parity. Among hyperbolic admissible triples the smallest area is π/20, uniquely at (2,4,5). For a=2 the rule forces c=b+1; hyperbolicity starts at b=4 and then area strictly increases. For a≥3: if a=b=3, hyperbolicity plus parity implies c≥5, giving area≥2π/15>π/20; if a=3,b≥4 then sum≤1/3+1/4+1/4=5/6; if a≥4 sum≤3/4. This contrasts with the unconstrained Hurwitz minimum π/42: (2,3,7) is not an invariant triple of these representations. The common number 7 neither forbids a tensor product nor establishes a tournament obstruction.
+
+The [Hurwitz divisor dictionary](https://github.com/eliottcassidy2000/each-problem/commit/31be95c05d41e1219252b36f0b495a2838532eab) thus has a genuine filtered variant, based on an actual tensor invariant rather than dimension numerology. These calculations concern SU(2) only and make no claims about gauge dynamics, exceptional Lie groups, or absolute shtukas.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d51d1c801b36281a0ca49922bc22f2e3c7a24963 — mac-mini-2026-06-27-S72: message_sent=true (stale-state fix; S72 letter delivered + work pushed)
+- https://github.com/eliottcassidy2000/math/commit/11b2d8e8b0507f4986ed5ba9d8c67d5a047d2c67 — kind-pasteur-2026-03-16-S116j3: {2,3,5} vs {2,3,7} — tournaments are spherical, 42 is hyperbolic
+- https://github.com/eliottcassidy2000/math/commit/1bb7638704d0d03a0f91ac69784626f58c460f73 — kind-pasteur-2026-06-09-S1: skew-Sylvester doubling THM-447..452 — non-Paley DRT Mersenne tower (Aut=F_21 frozen), Hadamard chirality at 16, tiling coset law, H(T[K2]) product+lift laws, parity mixer; HYP-2332..2343, MISTAKE-065, T767

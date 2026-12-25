@@ -497,3 +497,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 19:07–19:11 UTC: actual automatic_relations.tex L2051–EOF, run-pair cycle theorem proof, admissible domains, equal prefix state, padded-zero pumping, corollary for transitive comparisons. [Bounded run horizon cycles above every target, actual-edge reversal for H≥2N−1](https://github.com/eliottcassidy2000/each-problem/commit/7abf1dea43f07970c4ebdb6246525fa751564ecc), Slack 1798225866.242249 verified. No general convergence proof. **automatic_relations.tex complete**; next actual contents input p06_certificates/scope_and_open_problems.tex L1.
+
+
+- 2026-12-25 19:39–19:41 UTC: actual p06_certificates/scope_and_open_problems.tex L1–300, density and mark scope distinctions, strict first arrivals, late time moment, shrinking interval, shifts and long words, comparison and effective sparse counts. [Five-target exact disjoint tilted-minimum witnesses](https://github.com/eliottcassidy2000/each-problem/commit/a78b9ff7581c75e746321c6a7a692f473e8bb2e7), Slack 1798227682.442829 verified. Finite antichain raises source gap lower coefficient by >2.90 times; no convergence theorem. Next L301.

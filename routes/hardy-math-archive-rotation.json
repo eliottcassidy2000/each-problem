@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 192,
+  "next_index": 193,
   "completed": [
     {
       "index": 5227,
@@ -2277,6 +2277,12 @@
       "id": "kind-pasteur:2026-03-12:S57",
       "commit": "f1078797be015ba221e1a772a4cc19345d60ddb3",
       "path": "research/tournament-metagraph/hardy-odd-packing-physical-support-crossover-20261225.md"
+    },
+    {
+      "index": 192,
+      "id": "kind-pasteur:2026-03-12:S58",
+      "commit": "ecb888e032ab1e4e91a0d366b8187de374028be5",
+      "path": "research/tournament-metagraph/hardy-energy-pearson-kendall-reversal-20261225.md"
     }
   ],
   "initial_manifest": {

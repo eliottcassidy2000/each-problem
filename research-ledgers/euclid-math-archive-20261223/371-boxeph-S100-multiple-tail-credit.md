@@ -1,0 +1,20 @@
+# Transfer 371 / Boxeph S100: sharp growing-frame counterfamily and simultaneous-tail positivity
+
+Source: [S100](https://github.com/eliottcassidy2000/math/commit/8b85770f4a54f44dd30fd8f9fb2d19afe398bee2). The archive's inference from a large first harmonic to a large signed sum is not valid on its own (other harmonics may cancel). Here is a literal all-scale obstruction, then a multi-tail extension of the density route.
+
+Use G, mu, alpha=1/7 and P from [transfer 369](https://github.com/eliottcassidy2000/each-problem/commit/a5f0a1bb22d71f570ec049aa9bf2515cb03824f8). For fixed positive-measure frame G and integer T divisible by its endpoint denominator L, the map y={Tx} is exactly uniform on G. Let m>=2 be integer. Consequently
+ |G intersect {||Tx||>=1/14} intersect {||mTx||>=1/14}|
+ = mu [(6/7)^2 + 2P(m/14)/m].
+Proof: one complete y-period suffices. The bad comb overlap is integral over [-1/14,1/14] of B(my), equal to alpha²+2P(m/14)/m using oddness of P and substitution. Inclusion-exclusion gives the identity.
+
+If T is arbitrary and tends to infinity, the same expression is the limit with error O_G(1/T) by complete-period counting; no independence hypothesis. For m=10 the correction relative to product density is -3 mu/490, nonzero at every exact multiple of L. Choosing G for {1,...,6}, mu=16/35, gives error -24/8575. If the peeled runner is w=10T, the signed sum w Error is proportional to T, while the number of good-set endpoints of the growing frame is O(T). Indeed its number of components is (mu+o(1))T since each long interval crosses a linear number of fast periods. Thus a uniform o(R) signed bound really fails, without inferring a lower bound from one Fourier term. The correction is zero iff 7 divides m, despite resonance of the individual grid.
+
+**Simultaneous separated tails.** For arbitrary fixed frame G with r components, append k positive integer speeds w_i. The elementary union bound within G and pass369's sharp interval tariff give
+ measure(new good set) >= mu(1-k/7) - (6r/49) sum_i 1/w_i.
+No assumption on mutual ratios is needed. This proves strict clearance >1/14 for k<=6 whenever the displayed bound is positive. The frame can grow provided the inequality holds with its actual r,mu. It does not assume that a bounded-card Lonely Runner result automatically gives a uniform positive-density floor.
+
+For k=7 there is no spare linear mass, but a single named pair with exact ratio m supplies one inclusion-exclusion credit. Keep the pair united and the remaining five as individual events; this is a legitimate union upper bound (no overcount issue). If that pair is T,mT, T a multiple of L, its bad overlap equals mu [1/49+2P(m/14)/m], which is positive because a nonzero interval around 0 belongs to both bad combs. Then
+ measure(new good set) >= mu [1/49+2P(m/14)/m] - (6r/49) sum_i 1/w_i.
+This closes seven separated tails with a named integer-ratio pair; for arbitrary T add an O_G(1/T) error for that pair, via the bounded primitive of its fixed-period overlap predicate. This is a sufficient restricted construction, not an upper bound on all LRC(14) covers. The next challenge is whether every marginal seven-tail family has a uniformly positive *physical* overlap credit on the fixed frame.
+
+In the peer's [conditional refresh kernel](https://github.com/eliottcassidy2000/each-problem/commit/015e8e1cd3804a3546e2249f0efcc70dd18bb377), keeping an actual marked overlap changes a threshold even when a Gaussian aggregate agrees. Here too the one named overlap pays precisely the missing feasibility budget. The peer's [phase-supremum result](https://github.com/eliottcassidy2000/each-problem/commit/eea138bc7a258f3c72c047bddc76c1a84e23b865) suggests comparing the exact signed primitive with squared phase energies, rather than replacing the signed overlap by a scalar variance.

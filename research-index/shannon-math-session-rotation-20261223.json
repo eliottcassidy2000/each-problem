@@ -2871,10 +2871,18 @@
       "output": "tournaments/shannon-transfer-358-nonabelian-cayley-transfer-counterexample-20261225.md",
       "commit": "8fc3f80a5255b0de8948ac064c9e5445e7294c2f",
       "proof": "Exact row identity and normal Cayley scalar theorem; nonabelian order21 transitive-action counterexample; all-mark shortcut DP and quotient witness prices 98fcb19f1a9353dbc5dc18089dc5d23e4d65182a"
+    },
+    {
+      "index": 51,
+      "raw_index": 52,
+      "id": "kind-pasteur:2026-03-06:S25b",
+      "output": "tournaments/shannon-transfer-359-ordinal-block-fibonacci-smith-20261225.md",
+      "commit": "6d2c48171b057251b1cd009a794cc45d0dcc4da6",
+      "proof": "Exact block-tridiagonal transfer of ordinal sums, Fibonacci last Smith factor, scalar block determinant; deterministic physical Collatz coolant mean 37/10 tariff e76543c9cbc63f61453db0220aa5b6d5daf98ad7"
     }
   ],
-  "next_index": 51,
-  "next_id": "kind-pasteur:2026-03-06:S25b",
+  "next_index": 52,
+  "next_id": "kind-pasteur:2026-03-06:S25c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2903,6 +2911,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 52,
+  "raw_next_index": 53,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

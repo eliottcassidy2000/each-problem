@@ -1,0 +1,13 @@
+# Packed gap stages give a subquadratic common order for modular Hamilton coverage
+
+Every odd residue modulo 2^e is a Hamilton path count modulo 2^e of a strong tournament at one order O(e²/log(e+2)), and at every larger order. This improves the [one-gap-per-bit construction](https://github.com/eliottcassidy2000/each-problem/commit/1f0f9f46db51f5d9586741c7cc1ae9d5357861d1) and the [five-site quadratic stock](https://app.slack.com/archives/C0CR5PHT4LR/p1798215798175149) asymptotically, by packaging consecutive bits instead of adding a factor for each bit.
+
+For e≥4 start with the same 2e+6-vertex gap-zero gadget and three triples (9 vertices). This covers all odd residues mod 16 before higher stages. Let h=max(1, floor(log₂ e)−1). Partition bits 4,…,e−1 into consecutive blocks of length at most h, using h except perhaps for the final block. A stage of size w starting at bit s uses the three-apex gap form g=s−4. Let a_0 be the least even integer ≥e. Vary a=a_0+2t, b=e+2(2^w−1−t), for 0≤t<2^w. Both shoulders stay ≥e, and the physical order is exactly
+`a_0+e+2(2^w−1)+g+5`
+for every t in the stage. The stage count is `1+2^(s−3)(3^a−1)` mod 2^e. It is 1 mod 2^s, and successive phase comparisons satisfy
+`v₂(G(t)−G(t′))=s+v₂(t−t′)`
+for distinct t,t′, read within the working precision; this follows from v₂(9^ℓ−1)=3+v₂(ℓ). Thus the stage covers **every** lift of 1 mod 2^s to mod 2^(s+w). Multiplying into the previously chosen odd product selects exactly the next w bits. Later stages leave those bits undisturbed.
+
+Finish with ordinal composition, an e-site transitive tail, and uniform E strongification as in the original gap construction. The tail kills the ordered-two-cover term mod 2^e; extra transitive padding gives all larger orders. Because 2^(h+1)≤e, each stage uses at most 4e+O(1) vertices and only ceil((e−4)/h) stages are needed. This is a modular existence statement, not an exact-count realization.
+
+Historical lenses: [Ostrowski rung separation](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L14794-L14801) suggests pricing stages by their actual gap; [cut-signature recursion](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L39802-L39809) keeps an ordered sequence of separate registers; [metagraph CRT quotient](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L58750-L58758) illustrates distinguishing a multicoordinate physical carrier from one flattened residue.

@@ -2918,7 +2918,7 @@
       "id": "kind-pasteur:2026-03-06:S25f",
       "output": "tournaments/shannon-transfer-364-W-tanh-packing-transform-20261225.md",
       "commit": "b8a85e5a025a32adbb5a8d8f89fd766c272e6b2d",
-      "proof": "Squarefree determinant and tanh universal cycle-packing transform; W iff weighted defect profile; exact W7 and strong collision, Paley 3/7/11 and six-site Pfaffian counterexamples."
+      "proof": "Squarefree determinant and tanh universal cycle-packing transform; W iff weighted defect profile; exact W7 and strong collision, Paley 3/7/11 and six-site Pfaffian counterexamples. Direct Collatz general coprime radix max-width follower, factorial extremal multiplicities and top-two clock ae4cec7a462182576adea5b1eb45c476fadb67a7."
     }
   ],
   "next_index": 57,

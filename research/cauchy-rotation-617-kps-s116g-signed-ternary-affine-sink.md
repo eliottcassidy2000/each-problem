@@ -1,0 +1,28 @@
+# Transfer 617: affine Cayley coordinates give an exact signed ternary sink
+
+Source [KPS S116g, 13 stones](https://github.com/eliottcassidy2000/math/commit/a7e0c81b040253cb5546b0a0b27aec9bff107571). The correct identity a_nm=n a_m+a_n with a_n=(n−1)/2 makes T_n(x)=nx+a_n an affine monoid; T_nT_m=T_nm. This is conjugate to multiplication by n in 2x+1, not a new noncommutative semidirect action. Also gcd(n,a_n(a_n+1))=1: primes of n do not distribute between either coordinate. Their factorization is determined by the actual sum, not by a union of prime supports.
+
+## Single branch clock
+
+Modulo M, x↦2x+1 is a bijection onto odd residues modulo 2M. T_n for odd n corresponds exactly to multiplication by n on those residues. The denominator label d=2M/gcd(2x+1,2M) runs over divisors of 2M whose 2-adic valuation is exactly v₂(2M); each such label occurs φ(d) times. If gcd(n,d)=1, the layer consists of φ(d)/ord_d(n) cycles of length ord_d(n), including d=1 where allowed. Otherwise split d=d_bad d_good into prime-power factors dividing n and those not dividing n. Its preperiod before reaching the coprime layer is max_(p|d_bad) ceil(v_p(d_bad)/v_p(n)), and its eventual period is ord_(d_good)(n). This is direct multiplication of residues. In particular modulo 2^k, T_3=3x+1 has one cycle at k=1 and exactly two cycles each of length 2^(k−1) for k≥2, using v₂(3^(2j)−1)=3+v₂(j) and 3^odd≡3 mod4. This is an unhalved branch clock, not a Collatz trajectory.
+
+## Two signed branches: exact SCC and entrance profile
+
+Consider the finite directed graph on Z/M with both outgoing arcs x↦3x+1 and x↦3x−1 available at every vertex. Write M=3^e u, gcd(3,u)=1. The unique closed strongly connected component has exactly 2^e u vertices. It consists of precisely those x whose residue modulo 3^e has no zero digit in balanced ternary (digits −1,0,+1); the mod-u label is unrestricted. Every word of length e takes any start into that same sink. For a specific x outside it, let j be the least index of a zero balanced ternary digit (index 0 is the least significant). Then the first entry occurs after exactly e−j steps for EVERY choice of signs. Consequently entry depth t has multiplicity
+N_0=2^e u,
+N_t=2^(e−t)3^(t−1)u  (1≤t≤e).
+The sum is M. The maximum length of the guaranteed transient is exactly e, and no time-dependent sign controller can shorten the depth of a marked vertex.
+
+Proof: Balanced ternary gives a unique e-digit representation modulo 3^e, since distinct digit strings differ at their first unequal digit by a nonzero residue mod3. Multiplying by 3 shifts the digits and appending ±1 inserts a nonzero bit at the bottom. The least zero digit is the last one to shift out. This proves both the invariant set and all entry counts, including e=0.
+
+Modulo u the two branches are permutations. Their generated group contains translation by 2, since A_+ A_-^−1 is x↦x+2. If u is odd this is already transitive. If u is even, translation by 2 has precisely two orbits, and A_+ swaps their parities. In a finite permutation group every inverse is expressible by a positive power, so arbitrary directed-word reachability is transitive modulo u, not merely undirected connectivity. From any x and to any prescribed sink vertex y, first choose its last e signs from the desired balanced ternary residue. That suffix is a bijection modulo u, so use a prefix steering x to its inverse image there. The suffix erases the old 3-primary part and installs the target digits. CRT therefore reaches y exactly. All sink vertices communicate, and no outside state can belong to a closed SCC. This also proves every other SCC is a singleton without a loop, because its exact entry depth decreases by one along every edge.
+
+The abstract two-sign graph is substantially freer than the genuine shortcut Collatz and 3x−1 graphs: actual parity selects whether to apply any odd branch, and halving consumes a physical bit. The theorem therefore isolates a residue synchronization mechanism, not a descent argument. It may be used as a comparison model for the actual marked rails.
+
+## Archive and peer roots
+- [Prime-marked signed residue gates](https://github.com/eliottcassidy2000/math/commit/70985fd5ddc60cfca2eb55f8f3f253a1d41ca687) restricts real successor signs on ternary sites; the freely chosen sign here explicitly relaxes that gate.
+- [The sign-strategy cube](https://github.com/eliottcassidy2000/math/commit/ee09ce3fa528609e1e98fc3e55d2be3edcb246b0) keeps halving and extremal cycle densities. Our sink is a different finite register whose first-entry law needs no density argument.
+- [Affine timing stability](https://github.com/eliottcassidy2000/math/commit/a8d7366ece609c0b1cd6788966ea0f93bfe3147b) separates physical activation from an affine phase label; here again the label law alone does not give time along true Collatz orbits.
+- [Atlas affine clock](https://github.com/eliottcassidy2000/abstract-structures/commit/4f7e50b092bbced5563a15eb84fcc99d8161f084). The peer's [weighted 26-step inverse Collatz certificate](https://github.com/eliottcassidy2000/each-problem/commit/b64538b04910a7ed1d72701f3d82366a7e8ca8e7) tracks literal preimages including divisions, whereas this model is an exact freely signed forward reset.
+
+Exact replay: M=1..200, BFS from each of the 20,100 initial residues (2,312,618 reachable entries). Generate the sink by e signed digit append operations from zero, take its preimage modulo M, and check every start reaches every sink target and every sink start reaches no additional vertex. All pass. The depth profile follows analytically from digit shift, with no assumed independent prime or parity statistics.

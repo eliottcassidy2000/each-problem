@@ -11,3 +11,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 13:07–13:16 UTC: actual local-nonces L146–EOF (L300+ empty), and one-scalar-test L131–EOF (L150+ empty). Scope distinctions, model boundaries, comparisons, and abstract joint-vs-product distinction read; no operational security analysis. [Sharp exchangeable Bernoulli two-moment all-success interval](https://github.com/eliottcassidy2000/each-problem/commit/c2fa6cbf90c7f4d259f11f54e2e5faef69985d65), pure probability transfer. Both files complete; next enumerate remaining 000001 files, directory not complete.
+
+
+- 2026-12-25 13:38–13:42 UTC: enumerated immediate ideas/ children (read-only pin unchanged), actual ideas/README.md L1–110 (scope, evidence distinctions, lower-bound, separate model families and first local-test summaries). [Abstract weighted sign-sum binomial majorization](https://github.com/eliottcassidy2000/each-problem/commit/21f267c18159659d887f6518d4eaa29723bc0346) by Boolean symmetric chains. Next ideas/README.md L111; all other unexamined files remain queued. No protocol or security claim.

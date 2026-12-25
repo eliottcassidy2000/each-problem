@@ -1,0 +1,16 @@
+# Transfer 760: the dyadic Lucas chain has an infinite fresh-prime continuation
+Source [S116l5](https://github.com/eliottcassidy2000/math/commit/c4815e06d588f3f9f6d0a337b557d074a7a02e41) observes 3,7,47,2207,L32 composite via L_(rank(p)). The proposed prime chain breaks, but the marked rank chain never does. There is an infinite exact Fermat-like analogue.
+
+Let U_k=L_(2^k) for k≥1, hence U_1=3, U_(k+1)=U_k²−2. Every prime p dividing U_k is odd and not5, has Fibonacci entry rank 2^(k+1), and satisfies exactly one of:
+* split (5/p)=+1: p≡1 mod 2^(k+2);
+* inert (5/p)=−1: p≡2^(k+1)−1 mod 2^(k+2), i.e. v2(p+1)=k+1.
+Each U_k has an odd total multiplicity of inert primes; in particular at least one. Distinct rungs are coprime. Thus there exists a choice of fresh inert prime at every rung with rank doubling forever, although the full Lucas numbers need not be prime.
+
+Proof: U_k odd by recurrence, U_k²−5 F_(2^k)²=4 rules out p5 and ensures p cannot divide both. In the split or inert field let α=(1+sqrt5)/2. For even m=2^k, L_m=α^m+α^-m, so α^(2m)=−1 and ord(α)=4m=2^(k+2). If split, order divides p−1. If inert, Frobenius α^p=−α^-1, so α^(p+1)=−1; hence p+1≡2m mod4m. For the entry rank, α/β=−α², whose order is 2m for k≥1 (in exponent modulo 4m it is α^(2+2m); gcd of 4m and 2+2m is 2). Thus rank is 2m, proving disjointness of prime supports. Finally U_1+1=4, U_(k+1)+1=(U_k−1)(U_k+1), and U_k≡3 mod4, so v2(U_k+1)=k+1. In particular U_k≡2^(k+1)−1 mod2^(k+2). Inert factors all have that residue and square to 1 in the modulus, split factors all 1. Therefore the number of inert factors with multiplicity is odd. This is an arithmetic reason for rank-doubling that survives the composite rung, without implying a Fermat-prime cutoff or new general prime distribution theorem.
+
+The factor p may vary but each choice has its next rank 2m; L_(rank(p)) is the whole next U_(k+1), so an infinite path in the graph of prime factors of successive Lucas rungs is well-defined without assuming those whole terms prime. The previous [mutual Fibonacci rank proof](https://github.com/eliottcassidy2000/each-problem/commit/6d0900cd7d9689012dd0bd75325edee1b4978b6d) likewise retains the signed local rank, and Cauchy's recent [octal cyclotomic pairing](https://github.com/eliottcassidy2000/each-problem/commit/623929723e20fee39105ef63ba87ce1824b9c6a8) distinguishes local signed Frobenius slots.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/bb4b25f1b9791286371cd99b376a3d9aa934f5de — opus-2026-03-12-S67d: session close — Fibonacci lattice gas bridge, Cassini proved, disc(Q)=p^{m-1}
+- https://github.com/eliottcassidy2000/math/commit/b8330a029b358967f7e9798170e6ec06168712aa — klein-2026-07-12-S266: VERIFY consolidated frontier -- break TWO fresh-CONFIRMED floors: opus-S246 empty-window/M<2/27-rigidity (GW {1..11,13,24} at M=1/14 non-AP + 3/41 third-mediant, both non-covering) and boxeph DC>=1/13 (deep well {1..12,182}=14/183, MISTAKE-097, Vmax box artifact); corrected to COMPRESSED DC>=1/13 + far-peel + non-DC; HYP-6165
+- https://github.com/eliottcassidy2000/math/commit/74c0d058f65999610a9273197c50b7bfed6d5aed — kind-pasteur-2026-03-22-S20e: Independence polynomial — roots, Mahler, growth rate, H as root-distance product

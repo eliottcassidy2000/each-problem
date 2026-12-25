@@ -1,0 +1,24 @@
+# Transfers 719–721: what one hard-core read does not preserve
+
+## 719 / S19g: spanning-tree ratios and when cycle surplus really matters
+
+The [source](https://github.com/eliottcassidy2000/math/commit/6d528e234f9672b6471776d0f5c402d9fe868cb8) defines κ_T(G,x)=I(G,x)/I(T,x) for a spanning tree T. At x>0 the ratio is positive and is strictly below one whenever G≠T, by loss of the independent pair at any added edge. But the choice of spanning tree is substantive: for K₄ at x=2, the star denominator is 29 and the path denominator 21, while the numerator is 9.
+
+There is no universal multicycle threshold like 3/4. Choose k hub vertices joined through a common center, and hang m private leaves from each hub. This is the spanning tree T. Add any desired graph (e.g. the full clique) between the hubs. Under the weighted independent-set law of T, each given pair of hubs is jointly occupied with probability at most [x/(1+x)^m]²: condition on the central site, then the stars are either forced off at their hubs or independent, each hub occupied with probability x/[x+(1+x)^m]. Therefore κ_T≥1−binom(k,2)[x/(1+x)^m]², as close to one as desired at arbitrarily large cycle surplus.
+
+On the other hand, bounded maximum degree Δ gives an exponential bound in the cycle surplus e. Add the e non-tree edges one at a time, and condition at a prospective edge uv on the independent set outside N[u]∪N[v]. Both u and v are free of any outside constraint. To bound the local partition function from above, drop all local edges except those assigning each remaining neighbor to one of its two incident centers; then it is a disjoint union of two stars of degree at most Δ−1. This gives conditional probability of simultaneous u,v occupancy at least x²/[x+(1+x)^(Δ−1)]². Adding that edge removes at least that fraction of the current partition function. Consequently κ_T≤(1−x²/[x+(1+x)^(Δ−1)]²)^e, uniformly over T. It is the degree constraint, not the cycle count alone, that forces a fixed per-edge penalty. None of these statements validates a physical conductivity predictor.
+
+## 720–721 / S19h–i: the order-six loss is real, even for strong boards
+
+The [dimension-transfer](https://github.com/eliottcassidy2000/math/commit/c80da56a61adf08a354e361b5f87daef89559c62) and [first quadratic coefficient](https://github.com/eliottcassidy2000/math/commit/d3fbc4af0cbf94e76812bd15f06c401478403b7a) notes concern the odd-cycle packing polynomial J_T(x), not the different label-ascent polynomial from the [three-observer collision](https://github.com/eliottcassidy2000/each-problem/commit/5a519c3322db794c0dae32c6e8da9184348cc37b). The packing polynomial has constant one and degree at most floor(n/3). This proves that J(1) determines J(2) and the entire J for n≤5. Degree is an upper bound, not a proof that every coefficient or every interpolation obstruction occurs.
+
+Here are literal strong witnesses for the first information loss, with outgoing-neighbor row masks:
+```
+A=[42,4,1,6,15,30]  J_A=1+7x          J_A(1)=8, H=15
+B=[38,8,2,5,15,30]  J_B=1+6x+x²        J_B(1)=8, H=17
+```
+A has triangles 012,032,052,054 and directed pentagons 05312,05412,05432. All its triangles meet vertex 0. B has triangles 013,053,054,132 and pentagons 05213,05413. Its unique disjoint triangle pair is 054 with 132. There are no larger odd cycles and any disjoint pair must be two triangles, so these lists certify both polynomials. Reachability from each vertex and literal Hamilton-path counts were checked independently. One may also verify strength by finding a directed cycle spanning each board. Distinct nonzero evaluations at n=6 always recover the two coefficients by a 2×2 Vandermonde determinant. The interpretation at x=−1 needs the empty simplex convention: the ordinary Euler characteristic of the independence complex is 1−J_T(−1), not J_T(−1).
+
+The [strong packing-depth comparison](https://github.com/eliottcassidy2000/each-problem/commit/00ab05969ed1e6415e7cd80022da434dfff61ea0) is a complementary observer: fixing a maximal packing size is weaker than retaining the coefficient, while the two evaluation examples demonstrate a different exact loss. Three archive connections: [the one-apex reset obstruction](https://github.com/eliottcassidy2000/math/commit/ea527990b8322a229b4172e00a4cfc023ce7ab9f) suggests asking what an edit really unblocks; [the Bohr dimension/sparse-relations atlas](https://github.com/eliottcassidy2000/math/commit/473467eecb07c402f1b7cd5643bc2eb582357e77) distinguishes theoretical dimension from attained witnesses; [the signed rotation register](https://github.com/eliottcassidy2000/math/commit/084913b4b621ba5503e8d0a9c6871a49559173f9) motivates verifying the cyclic words prior to quotienting. This is a theorem about the two explicit mathematical observers, not an unrestricted Chan–Pak claim.
+
+Next manifest index: 722.

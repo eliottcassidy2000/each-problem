@@ -116,3 +116,5 @@ Completed **65/5413**. Next **867**, raw868, kind-pasteur:2026-03-22:S20k, sourc
 |64|865|[S20i](https://github.com/eliottcassidy2000/math/commit/a198e467b55a22b3e669ce82839b63f770bc01ff)|[Heterogeneous variance and exact adaptive five-to-seven query frontier](https://github.com/eliottcassidy2000/each-problem/commit/8d469e1dee8c6cd9c562afcc154b03bd0e53b1fa)|
 
 |65|866|[S20j](https://github.com/eliottcassidy2000/math/commit/8461e6caebe9f1b33774c0ac2d905cd1733fc5f6)|[All-order adaptive four- and five-query Hamilton prediction and analytic static-star gap](https://github.com/eliottcassidy2000/each-problem/commit/6b773105dd3293521feaeb02977b358f154674d6)|
+
+|66|867|[S20k](https://github.com/eliottcassidy2000/math/commit/1f347623665246232eaa321f8e56884e84537281)|[Named Coxeter angle-row deletion banks have exact score–signature fibers](https://github.com/eliottcassidy2000/each-problem/commit/14187976ab22b64f3e9df2a1ab340b4ad04deba7)|

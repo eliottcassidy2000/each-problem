@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 225,
+  "next_index": 226,
   "completed": [
     {
       "index": 5227,
@@ -2475,6 +2475,12 @@
       "id": "opus:2026-03-13:S67j",
       "commit": "058cc663f3675291e4139463823342f1b3fe8b8d",
       "path": "research/hardy-archive-0411-paley19-two-physical-arc-saddle.md"
+    },
+    {
+      "index": 225,
+      "id": "opus:2026-03-13:S67k",
+      "commit": "4bad0f0fc72d3ded4976c034129a16ebafecfa22",
+      "path": "research/hardy-archive-0412-pfaffian-signed-backward-matching-polynomial.md"
     }
   ],
   "initial_manifest": {

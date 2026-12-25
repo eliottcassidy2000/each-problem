@@ -667,3 +667,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 325/5415 · index 4970 · 2026-10-31 main S125 (pinned 7aa86d85) · 07dc841312da6630059a2d0a870a3d0e92879d1e · rooted forest apex tomography, exact integer square read, missing-pair unsigned incidence rank and Smith factors, 1096 graphs and 5400 withheld entries. Slack 1798165152.478229.
 
 - 326/5415 · index 4971 · 2026-10-31 main S126 (pinned 7aa86d85) · 4a7ddde0e59932151f71390833d421a6e2bea074 · exact cyclic Rule150 transient, rank, preimage and period laws on dyadic norm-circle families, 64 cyclic rings and 321 polynomial checks. Slack 1798165254.784399.
+
+- 327/5415 · index 4972 · 2026-10-31 main S127 (pinned 7aa86d85) · 39dce496a5f01a229fb2919e7bdc322be4116712 · global all-k>=4 inverse-power sparse lattice classification, exact three congruence residues at every 2-adic precision, 80 full period sweeps; closes cyclic quartic/quintic sparse hit question. Slack 1798165458.405859.

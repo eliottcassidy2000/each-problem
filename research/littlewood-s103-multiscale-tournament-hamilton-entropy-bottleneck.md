@@ -15,7 +15,7 @@ Then
     log H = (sum_{a_i=1} c_i b_i) t log t + O(t log log t),
     lim log H/log(N!) = (sum_{a_i=1} c_i b_i)/C.
 
-Constants may depend on the fixed template, exponents and c_i. If D is strong the blow-up is strong for every t. Thus the dimension can take *every real value in [0,1]* even in strong tournaments. It is not a universal certificate of consensus robustness.
+Constants may depend on the fixed template, exponents and c_i. If D is strong and has at least three types, the blow-up is strong for every t (the one-type case is transitive). Thus the dimension can take *every real value in [0,1]* even in strong tournaments. It is not a universal certificate of consensus robustness.
 
 ### Exact finite run formula and upper bound
 

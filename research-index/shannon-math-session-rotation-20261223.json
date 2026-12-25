@@ -2311,10 +2311,18 @@
       "output": "chan-pak/shannon-s335-four-slot-gauge-support-and-peak-obstruction.md",
       "commit": "602466b0503767a7aaacdfb56db98a9ddc162224",
       "proof": "Four nonempty forest slots, 64 XOR charts, sharp support 46 and min peak 6 (52360 normalized endpoint multisets)."
+    },
+    {
+      "index": 5394,
+      "raw_index": 5399,
+      "id": "S336",
+      "output": "chan-pak/shannon-s336-cycle-packing-controls-all-slot-weights.md",
+      "commit": "1beebd8f2d61f1738a0b5b0799d9dddf32dca19b",
+      "proof": "r eligible slots force r−1 disjoint triangles even nonconsecutive; fixed triangle packing k yields sharp exponential growth base k+1."
     }
   ],
-  "next_index": 5394,
-  "next_id": "S336",
+  "next_index": 5395,
+  "next_id": "S337",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2343,6 +2351,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5399,
+  "raw_next_index": 5400,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **725/7425**. Next expanded **6661**, base 1959 two_into_one_circulant_folds_20261202. Wrap at 7424→0 until 5936.
+Completed **730/7425**. Next expanded **6666**, base 1964 a002061_minimal_tournaments_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -783,3 +783,8 @@ Completed **725/7425**. Next expanded **6661**, base 1959 two_into_one_circulant
 | 6658 | 1956 | tournament_local_coherence_energy_20261202 | [Sharp stationary-phase loss for two neutral tags](https://github.com/eliottcassidy2000/each-problem/commit/bb3372beedc975a3b7704ddce31f066caca5fbb3) |
 | 6659 | 1957 | tournament_pointing_derivative_20261202 | [All-order converse merger collision increment](https://github.com/eliottcassidy2000/each-problem/commit/01a50a3da958ed116a7355c3bd08c554f60f1de7) |
 | 6660 | 1958 | tournament_tensor_holonomy_20261202 | [Parity-restricted holonomy moments](https://github.com/eliottcassidy2000/each-problem/commit/862f36c98bae34d05d7dcf5fcd7f5cb05e2bcaac) |
+| 6661 | 1959 | two_into_one_circulant_folds_20261202 | [Exact fold-fibre size law and adaptive pins](https://github.com/eliottcassidy2000/each-problem/commit/57e5f958e768394addf940dce38317fcc962eaea) |
+| 6662 | 1960 | two_sided_binary_metagraph_memory_20261202 | [Exact positive and negative memory ranks](https://github.com/eliottcassidy2000/each-problem/commit/f3c7327379f33affe1785d2b21aee7b9ba6234d7) |
+| 6663 | 1961 | chanpak_absolute_entropy_27_31_33 | [Actual orbit periods versus group-element periods](https://github.com/eliottcassidy2000/each-problem/commit/6ee62aa712ad6fb6eef4d7fccc5c64830fc967c0) |
+| 6664 | 1962 | 30240_jacobian_moore_forced_balance_20261203 | [Real Moore equation as a constant-diagonal projection locus](https://github.com/eliottcassidy2000/each-problem/commit/6f8080890106b24025eb5b2a327f198799f0924e) |
+| 6665 | 1963 | 5988_recentered_unit_score_transport_20261203 | [Square-root many unit recenterings at every center](https://github.com/eliottcassidy2000/each-problem/commit/1ca8c4669a80ade7972e28307b2de64f88a94b38) |

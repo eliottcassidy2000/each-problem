@@ -193,3 +193,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |92|893|[opus:2026-03-22:S163](https://github.com/eliottcassidy2000/math/commit/cf5025f4cafbd7fac0a5ca6255f994eca2508bac)|[Score Bayes optimum, exact residual, entropy asymptotic and compressed-source audit](https://github.com/eliottcassidy2000/each-problem/commit/3f7afebd032b6f81b93f5b33a08089ec592329d7)|
+
+
+|93|894|[opus:2026-03-22:S164](https://github.com/eliottcassidy2000/math/commit/a68b3b5a78a80fc1338c0b4b030b82a4a967eecd)|[Exact labeled RSK first-row range, checkerboard minimum, Catalan maximal path census](https://github.com/eliottcassidy2000/each-problem/commit/16f7a3a729c8381c4c3a18cc903739a7801643b7)|

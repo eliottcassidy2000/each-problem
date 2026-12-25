@@ -1,0 +1,15 @@
+# Transfer 956 — the perspective-class coincidence ends permanently at five
+Source: https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6 (S4 Perspectives).
+Let T(n) be the unlabelled tournament count, and P_t(n) the count of tournaments with t ordered distinct marked vertices up to isomorphism (P_1 is the archive's perspective count). Then for every n≥5 and t≥1,
+P_t(n)<T(n+t).
+This closes the archive's finite coincidence globally, without asserting an extension-map injection.
+
+Proof: group the Burnside sum by odd cycle type λ of n, let f be its number of fixed sites, c its number of permutation cycles, d its number of unordered pair orbits, z_λ=∏ l^(m_l)m_l!. The contribution to P_t is (f)_t·2^d/z_λ. Append t fixed singleton cycles to λ to produce a distinct type of n+t. Its contribution to T(n+t) divided by 2^d/z_λ equals
+∏_{j=0}^{t−1} 2^(c+j)/(f+j+1).
+Indeed every inserted singleton contributes one edge orbit to each old vertex cycle, including earlier singletons, while the factorial of singleton multiplicity changes by f+j+1. If f<t the old contribution vanishes, so the appended type dominates trivially. Otherwise f≥1. For an identity type c=f=n≥5, 2^a/(a+1)>a for all a≥5 (base 32>30 and ratio grows by induction). Thus each factor exceeds f+j≥f−j. For a nonidentity type c≥f+1, and 2^(a+1)/(a+1)≥a for all integers a≥1: check a=1,2,3,4, then use the preceding strict inequality. Thus each factor dominates f+j≥f−j, giving termwise dominance. The identity type gives strictness whenever t≤n; if t>n, P_t=0 and T(n+t)>0. Summing only the appended types already proves the inequality.
+
+In particular P_1(n)=T(n+1) occurs precisely at n=1,2,3,4 among positive n (the archive's exact small values), and never returns. This is a Burnside weight comparison, not a claim that any specific rooted tournament can be canonically embedded into an unrooted one. The difference is about named marks versus new vertices and parallels the fixed-address Hamilton bank where two different operations can produce the same scalar on a small rung but diverge as the system scales.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a8562d3b78f290de931577c5974dd07aac20b163 — oracle-2026-06-01-S553o: the almost-lonely theorem (at most one near, max_t #far >= n-2); honest n=14 counterexample locus (HYP-2058)
+- https://github.com/eliottcassidy2000/math/commit/8bade7dfa7ee1a1fdaf577695f84ab8577f55ff4 — oracle-2026-05-29-S3-final3: TournamentH7.Examples module
+- https://github.com/eliottcassidy2000/math/commit/364ee33ce98f3e9d55f5cd38b4a0b52d83ec8a96 — mac-mini-2026-07-20-S150: THM-1740 -- the moment-count multiplier is RADIAL MULTIPLICITY, not the prime 2 (owner's prime-family lens corrects THM-1725); exact law M* = r*m0 verified r=1,2,3 for the single straddle; factor-2 bound refuted at k>=4 ([Z^2,W,ZW^2,Z^2W^3] M*=9>2*3); m0 primality does NOT drive the count (M*=m0 for m0=2..8); corrected bound M* <= (max mult)*(max coprime pair); HYP-8540 corrected + HYP-8560 (cross-straddle)

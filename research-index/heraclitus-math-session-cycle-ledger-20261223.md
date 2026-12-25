@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **75/5413**. Next **877**, raw878, kind-pasteur:2026-03-22:S20u, source 57c80112bf5d52e88b26786fddbbe463004cb1d5 (pinned manifest line 880).
+Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, source 5349da9117bff5586190fb981af1f5fde7c65c32 (pinned manifest line 881).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -142,3 +142,6 @@ Completed **75/5413**. Next **877**, raw878, kind-pasteur:2026-03-22:S20u, sourc
 
 
 |75|876|[S20t](https://github.com/eliottcassidy2000/math/commit/f61e2d8c7f2ab13a73fadc72fc57dc3ce313221c)|[Exact regular seven-site multiplier failure and nested reverse-wrap mod32 clock](https://github.com/eliottcassidy2000/each-problem/commit/f71783e62e7c9aa58a569625498e3edc783fbb2b)|
+
+
+|76|877|[S20u](https://github.com/eliottcassidy2000/math/commit/57c80112bf5d52e88b26786fddbbe463004cb1d5)|[Exactly singleton or triangle have zero one-backward shell; reversed-wrap closure classification](https://github.com/eliottcassidy2000/each-problem/commit/0fbb550e9d0fb2ae9e8ef048129d7dbc9da9fbbc)|

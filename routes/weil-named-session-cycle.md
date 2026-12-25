@@ -631,3 +631,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 307/5415 · index 4952 · 2026-10-29 main S107 (pinned 7aa86d85) · 450f467b032eaa543ef001b3f6de3816ac4e5d3b · Growing-palette refresh Gaussian cutoff R=2log₂(n/q), Gumbel at q≫n, critical labeled Poisson/clique profile, exact colored class type kernel and 42 controls. Slack 1798157466.438059.
 
 - 308/5415 · index 4953 · 2026-10-30 main S108 (pinned 7aa86d85) · 505c322de3e2402d08b60435bde508c33a342804 · AGL-palette quotient sharp critical q/n²→λ duplicate Poisson profile, homogeneous extremizer, q≫n² two-coupon threshold; GL fixed zero retains one-coupon. Slack 1798157558.500189.
+
+- 309/5415 · index 4954 · 2026-10-30 main S109 (pinned 7aa86d85) · 236090698621abeef22c232169fb13e50792dceb · arbitrary discriminant depth h Pisano nonmaximal order Smith/orbit bank, fixed branching p or 2p−1, 1588 checks; coherence unchanged. Slack 1798157751.348029.

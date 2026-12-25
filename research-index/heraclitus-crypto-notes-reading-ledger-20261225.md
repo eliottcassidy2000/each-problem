@@ -50,3 +50,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 19:45–19:47 UTC: actual notes/000001-threshold-ml-dsa/map.md L581–660, remaining modified-verifier atlas and first bound entries (read only). [Pure covering-design disjoint and one-overlap complement thresholds](https://github.com/eliottcassidy2000/each-problem/commit/6e32c8dfd52238c674d9d9db350e584fe29329b8), 60 finite controls, Slack 1798228036.534319 verified. No protocol, security or implementation claim. Next L661.
+
+
+- 2026-12-25 20:07–20:24 UTC: actual notes/000001-threshold-ml-dsa/map.md L661–740, B9–B46 structural bound summaries and beginning of chart. [Pure Gaussian mixed-moment minimal spherical radius, alternating Laguerre and zero-node quadrature](https://github.com/eliottcassidy2000/each-problem/commit/d3d48a5ef89f5bd806392777ee23fb6d188fa429), 6,552 exact orthogonality checks, Slack 1798230294.182709 verified. Pure probability and geometry only, no operational security or protocol claim. Next L741.

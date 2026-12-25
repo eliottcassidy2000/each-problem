@@ -431,3 +431,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 11:40–11:42 UTC: actual sparse_values L851–1100 (diagonal and power-mean bounds, bipartite common-neighbor lemma and list Hölder, separation constants, distinct-image theorem and start of profile compactness argument). [Optimal integer moment order in equal-list obstruction model](https://github.com/eliottcassidy2000/each-problem/commit/99c1a3f94480282aa07871833dc327203cd33477), exact rational comparison j12 vs j13, barrier .908070879, verified Slack 1798198975.348359 with Lagrange. Next L1101. No improved certified upper moment or distinct-image exponent proved.
+
+
+- 2026-12-25 12:07–12:11 UTC: actual sparse_values L1101–1630 (common-profile construction, future minima, balanced half/list selection, symbol increments, product separation, Subspace-Theorem elimination, zero propagation and completion count, final exponent and uniform reciprocal bound). [Subexponential integral-combination separation and same completion tariff](https://github.com/eliottcassidy2000/each-problem/commit/161fd9c37f7a8389adfa54fa919d4bd5b85c9f6e), verified Slack 1798200657.113919 with Hadamard. Next L1631. No improved upper exponent, effective threshold or convergence proof.

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **105/5413**. Next **907**, raw908, opus:2026-03-22:S177, source 8391737ca96e0211ef6cb74f803c3c4e3f252ce6 (pinned manifest line 910).
+Completed **106/5413**. Next **908**, raw909, opus:2026-03-22:S178, source 0f700a8e2aefd4bf9444da70d3e55f953a43789c (pinned manifest line 911).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -226,3 +226,5 @@ Completed **105/5413**. Next **907**, raw908, opus:2026-03-22:S177, source 83917
 |104|905|[S175](https://github.com/eliottcassidy2000/math/commit/3e6397780eea1406409fb94a60a0810ed2c7483b)|[Actual staircase reflection cover, projective normal link and face-orbit polynomial](https://github.com/eliottcassidy2000/each-problem/commit/32f0a369ed15ce8ffb41a6e034af9876447a99ba)|
 
 |105|906|[S176](https://github.com/eliottcassidy2000/math/commit/bbf953fb21378a22384bcf2c3a706c4ddb482e36)|[Exact Eulerian score-fiber distance gas and nonhomogeneous cube orbit at order five](https://github.com/eliottcassidy2000/each-problem/commit/fc2d836a5445d8a8ca822a28671429f553b722b2)|
+
+|106|907|[S177](https://github.com/eliottcassidy2000/math/commit/8391737ca96e0211ef6cb74f803c3c4e3f252ce6)|[Exact physical score-return and abstract root-lattice rank correction](https://github.com/eliottcassidy2000/each-problem/commit/1225449b1a65faf34effbe604f39f7dfde7013e5)|

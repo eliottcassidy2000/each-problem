@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **95 = kind-pasteur:2026-03-07:S35**, completed **497/5432**.
+The audit recovery is complete. Current next index **98 = kind-pasteur:2026-03-07:S38**, completed **500/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -906,3 +906,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 495 | 92 | kind-pasteur:2026-03-07:S31 | [Sharp cyclic-support budget and stability from strong component factors](../tournaments/nemenyi-kps-march7-s31-sharp-cyclic-support-budget-20261225.md) — 94cf8e5e90f668bcae78622953e715bfbc05688a |
 | 496 | 93 | kind-pasteur:2026-03-07:S33 | [Cycle-rich support and sharp triangle count by constructive strong growth](../tournaments/nemenyi-kps-march7-s33-triangle-rich-scc-growth-certificate-20261225.md) — c79a6ef2823983cacbcdd77d84006d579668fd25 |
 | 497 | 94 | kind-pasteur:2026-03-07:S34 | [Minimal quiver mutation repair has exact matching gate and first regular obstruction](../tournaments/nemenyi-kps-march7-s34-quiver-minimal-repair-Hall-obstruction-20261225.md) — 7519204c03b3d0cab8a44bde0655be16015d94dc |
+| 498 | 95 | kind-pasteur:2026-03-07:S35 | [Exact mixed flip derivative via directed linear forests](../tournaments/nemenyi-kps-march7-s35-mixed-flip-linear-forest-contraction-20261225.md) — 70051c8c9544875c2e2ccaface5aafda4401918b |
+| 499 | 96 | kind-pasteur:2026-03-07:S36 | [Uniform cyclotomic valuation from factorial digit sums](../tournaments/nemenyi-kps-march7-s36-uniform-cyclotomic-factorial-digit-bound-20261225.md) — 706f6b1d0e159ffe75d965b9962dce18576aba03 |
+| 500 | 97 | kind-pasteur:2026-03-07:S37 | [Exact all-prime modular forward-polynomial quotient rank on actual tournaments](../tournaments/nemenyi-kps-march7-s37-all-prime-forward-observer-rank-20261225.md) — 5350ea88e1b4c25f40f3d024b340957577591ec4 |

@@ -2647,10 +2647,18 @@
       "output": "tournaments/shannon-transfer-330-rooted-claim-b-defect-invoice-20261225.md",
       "commit": "37a1e67eba7de5a6decacc41c8203c14539ca3df",
       "proof": "Rooted Claim B all weights and reciprocal defect bridge invoice, 76800 checks; coupled quinary core finite full mod 5^r through r8 and common-fiber seven-path residual."
+    },
+    {
+      "index": 23,
+      "raw_index": 23,
+      "id": "opus:2026-03-05:S4d",
+      "output": "tournaments/shannon-transfer-331-arc-flip-contact-lattice-extrema-20261225.md",
+      "commit": "18076d568f3a051f0c5b9092ef38cbba4adc9d6c",
+      "proof": "Arc-flip strict contact lattice, sharp second-best response, 812385 checks; companion full mixed radix49 finite coverage through r4, aspect-sensitive duration occupancy cap."
     }
   ],
-  "next_index": 23,
-  "next_id": "opus:2026-03-05:S4d",
+  "next_index": 24,
+  "next_id": "opus:2026-03-05:S5",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2679,6 +2687,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 23,
+  "raw_next_index": 24,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

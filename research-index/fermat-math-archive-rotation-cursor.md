@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **720/7425**. Next expanded **6656**, base 1954 tournament_interval_transport_descent_20261202. Wrap at 7424→0 until 5936.
+Completed **725/7425**. Next expanded **6661**, base 1959 two_into_one_circulant_folds_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -778,3 +778,8 @@ Completed **720/7425**. Next expanded **6656**, base 1954 tournament_interval_tr
 | 6653 | 1951 | tournament_fault_tolerant_wheel_20261202 | [Prime wheel with arbitrary distance](https://github.com/eliottcassidy2000/each-problem/commit/cb73c055d3b60e5d5e3464379cee65593edbf2c6) |
 | 6654 | 1952 | tournament_fourier_three_halves_defect_20261202 | [Sharp top three coefficients of the defect bank](https://github.com/eliottcassidy2000/each-problem/commit/9da192a111b5035379e33be80d876450d292ae48) |
 | 6655 | 1953 | tournament_holography_exact_reentry_20261202 | [Slot polynomial as a positive thermal defect law](https://github.com/eliottcassidy2000/each-problem/commit/c7e3f58143787230d57a92836e74bdc191a1183f) |
+| 6656 | 1954 | tournament_interval_transport_descent_20261202 | [Exact endpoint marginal in strict cover transport](https://github.com/eliottcassidy2000/each-problem/commit/93190b39add625d590d5b21dffbc4ebd3147b710) |
+| 6657 | 1955 | tournament_kahler_circulation_and_set_mapping_20261202 | [Exact mod-three circulation fibres](https://github.com/eliottcassidy2000/each-problem/commit/03c74594ba4f46206fd0528a00aba80948340af3) |
+| 6658 | 1956 | tournament_local_coherence_energy_20261202 | [Sharp stationary-phase loss for two neutral tags](https://github.com/eliottcassidy2000/each-problem/commit/bb3372beedc975a3b7704ddce31f066caca5fbb3) |
+| 6659 | 1957 | tournament_pointing_derivative_20261202 | [All-order converse merger collision increment](https://github.com/eliottcassidy2000/each-problem/commit/01a50a3da958ed116a7355c3bd08c554f60f1de7) |
+| 6660 | 1958 | tournament_tensor_holonomy_20261202 | [Parity-restricted holonomy moments](https://github.com/eliottcassidy2000/each-problem/commit/862f36c98bae34d05d7dcf5fcd7f5cb05e2bcaac) |

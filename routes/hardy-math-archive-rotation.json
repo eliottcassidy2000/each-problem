@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 178,
+  "next_index": 179,
   "completed": [
     {
       "index": 5227,
@@ -2193,6 +2193,12 @@
       "id": "opus:2026-03-09:S55",
       "commit": "e5f73047ba90b7a648c81db520a861b2e824a226",
       "path": "research/tournament-homology/hardy-zero-inclusion-amplification-20261225.md"
+    },
+    {
+      "index": 178,
+      "id": "opus:2026-03-09:S56",
+      "commit": "b262ec3ef07f0ed7fc1e14c07bd8549cd322a957",
+      "path": "research/tournament-metagraph/hardy-pin-grid-prism-and-evacuation-audit-20261225.md"
     }
   ],
   "initial_manifest": {

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **71 = opus:2026-03-06:S16**, completed **473/5432**.
+The audit recovery is complete. Current next index **74 = opus:2026-03-06:S19**, completed **476/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -882,3 +882,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 471 | 68 | opus:2026-03-06:S11b | [Exact five-site spectral flow counterexample and nonconstant position bank](../tournaments/nemenyi-opus-march6-s11b-spectral-flow-counterexample-20261225.md) — 9bf05518bc6c331efb00715478acbaa198af1668 |
 | 472 | 69 | opus:2026-03-06:S12 | [Exact Paley safe-prime packing divisibility and second residue](../tournaments/nemenyi-opus-march6-s12-safe-prime-paley-packing-divisibility-20261225.md) — 90b7421aeb2ffd2ff2acab87f084a99cf767ca88 |
 | 473 | 70 | opus:2026-03-06:S15 | [All-order quadratic discriminant equality via SCC decomposition](../tournaments/nemenyi-opus-march6-s15-discriminant-equality-scc-classification-20261225.md) — 44d390207b23dc6b097e453dc505e605d9b4718b |
+| 474 | 71 | opus:2026-03-06:S16 | [Grid symmetry gives an exact score-polynomial difference](../tournaments/nemenyi-opus-march6-s16-grid-score-generating-difference-20261225.md) — 6e8ce0306b9246d011541d448d7ea9446e9bd29f |
+| 475 | 72 | opus:2026-03-06:S17 | [Exact triangle-conflict degree ledger and failure of universal quasi-regularity](../tournaments/nemenyi-opus-march6-s17-triangle-conflict-degree-regularity-20261225.md) — fe8dcf10cd0e3aa33bac9a585d2eb682b5dc7ea7 |
+| 476 | 73 | opus:2026-03-06:S18 | [Strong triangle-packing nonreal roots at every order at least twenty](../tournaments/nemenyi-opus-march6-s18-strong-nonreal-triangle-packing-family-20261225.md) — f0bca82719d388f57fddb9b2c86f1958edcb6d53 |

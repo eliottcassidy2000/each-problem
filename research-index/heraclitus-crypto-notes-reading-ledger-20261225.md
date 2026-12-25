@@ -44,3 +44,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 18:37–18:47 UTC: actual notes/000001-threshold-ml-dsa/map.md L421–500, classification evidence and joint/public to separate eligibility distinction. [Pure unequal-quota first-surplus DP and nonnested optima](https://github.com/eliottcassidy2000/each-problem/commit/3bf6ca5748c9e49c274c48522eb7259848a7719f), Slack 1798224436.330349 verified. Next L501. Pure finite combinatorics only; no operational security claim.
+
+
+- 2026-12-25 19:22–19:24 UTC: actual notes/000001-threshold-ml-dsa/map.md L501–580, separate-key atlas, observation/measurement premise distinctions, overlap. [Pure all-context subset union charts: exact one-sided error-one minimum for pairs and triples](https://github.com/eliottcassidy2000/each-problem/commit/b7d7b800ff3133c661d384f907a89df15f0830a6), Slack 1798226669.054509 verified. Pure finite geometry only, no protocol or security claim. Next L581.

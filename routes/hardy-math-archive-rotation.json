@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 168,
+  "next_index": 169,
   "completed": [
     {
       "index": 5227,
@@ -2133,6 +2133,12 @@
       "id": "opus:2026-03-09:S51i",
       "commit": "4476f40a24c279487fb27ffaa433776d008d4bcb",
       "path": "research/rotation/hardy-s51i-selected-star-rooted-graph-quotient-20261225.md"
+    },
+    {
+      "index": 168,
+      "id": "opus:2026-03-09:S51j",
+      "commit": "0ba69beabdd206ff90000965fc36f147c52c0c2e",
+      "path": "research/rotation/hardy-s51j-Euler-Hamilton-telescope-Smith-20261225.md"
     }
   ],
   "initial_manifest": {

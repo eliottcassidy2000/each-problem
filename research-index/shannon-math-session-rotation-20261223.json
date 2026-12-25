@@ -2695,10 +2695,18 @@
       "output": "tournaments/shannon-transfer-336-paley-extension-quadratic-clone-mu-audit-20261225.md",
       "commit": "d033c13f8b3c545d541bb8b08d1e15eeca6555ec",
       "proof": "General arc-transitive apex quadratic and regular clone classification, all128 Paley contact masks and full vs triangle-only mu audit; companion fixed-cost ternary suffix dial and six-prime width-two overlap-conditioned CRT."
+    },
+    {
+      "index": 29,
+      "raw_index": 29,
+      "id": "opus:2026-03-05:S9",
+      "output": "tournaments/shannon-transfer-337-subdivided-claw-exact-support-and-expectation-20261225.md",
+      "commit": "91fe5e9cda3263b7abd9bcf0e58b111544a4d73b",
+      "proof": "All-arm subdivided claw support formula 3+2sum l−sum floor(l/2), exact leaf-weighted expected triangle carrier counts, 216 checks; companion growing strong full triangle partition gap and variable-duration entropy tail."
     }
   ],
-  "next_index": 29,
-  "next_id": "opus:2026-03-05:S9",
+  "next_index": 30,
+  "next_id": "opus:2026-03-05:S10",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2727,6 +2735,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 29,
+  "raw_next_index": 30,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

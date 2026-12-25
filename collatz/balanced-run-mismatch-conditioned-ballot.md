@@ -1,0 +1,7 @@
+# Exact mismatch-conditioned no-return subbank
+
+The [no-balanced-return reflection count](https://github.com/eliottcassidy2000/each-problem/commit/9c9f25a11ba88d0a23ce859c7fce1ae3a083370f) localizes directly to the [complement of the sparse-mismatch lane](https://app.slack.com/archives/C0CR5PHT4LR/p1798201434326399). Among length-B word pairs each with q ones and exactly 2r mismatches, the fraction satisfying D_t≠0 at every internal t is **2r/[B(B−1)]**, for 1≤r≤min(q,B−q).
+
+Indeed, the 2r mismatch sites carry r positive and r negative increments. A pair has no internal return precisely when its first and last sites are mismatches and the signed mismatch walk is a strict excursion in either direction. The exact numerator is binom(B−2,2r−2)·2Cat_(r−1)·binom(B−2r,q−r), while the denominator is binom(B,2r)·binom(2r,r)·binom(B−2r,q−r). Their quotient is as stated (the strict excursion direction is free). Matching steps between mismatches are allowed but cannot change the nonzero balance.
+
+Thus on every positive mismatch-density stratum one can keep a Θ(1/B) fraction with **zero** charge even under a penalty using all balanced common runs. Hölder across residue differences gives that stratum's diffuse lower bound to exponential order. This is stronger than surviving after deleting a sparse mismatch lane, but still does not yield an upper bound on local moments or a statement for the actual retained integer orbit family.

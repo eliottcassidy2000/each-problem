@@ -145,3 +145,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |76|877|[S20u](https://github.com/eliottcassidy2000/math/commit/57c80112bf5d52e88b26786fddbbe463004cb1d5)|[Exactly singleton or triangle have zero one-backward shell; reversed-wrap closure classification](https://github.com/eliottcassidy2000/each-problem/commit/0fbb550e9d0fb2ae9e8ef048129d7dbc9da9fbbc)|
+
+
+|77|878|[S20v](https://github.com/eliottcassidy2000/math/commit/5349da9117bff5586190fb981af1f5fde7c65c32)|[All-order path/cycle normalized moment shells and correlation defect, 33,864 checks](https://github.com/eliottcassidy2000/each-problem/commit/844e70ba8c039e78c2d79d21626308b8812192b3)|

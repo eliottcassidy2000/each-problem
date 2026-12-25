@@ -1,0 +1,16 @@
+# Transfer 845: exact arithmetic sieve communication rank in a binary rectangle
+
+Source [Opus S90bi](https://github.com/eliottcassidy2000/math/commit/4a7e191195ce606fa36932793d26524954a8d26b), binary prime-geometry and wheel holes. A fixed finite wheel is periodic, not an infinite quasiperiodic primality characterization. Here is a concrete information theorem for its literal high/low binary split.
+
+Let m be odd, R=rad(m), and choose B=2^k with B≥R. For a high address a in {0,…,R−1} and low address b in {0,…,B−1}, define C_ab=1[gcd(aB+b,m)=1]. Because B is invertible mod R, the first R low columns form a row-permuted CRT product of J_p−I_p, p|m (a column permutation may account for sign). Every further column repeats a residue-column. Over Q each J_p−I_p is invertible, with eigenvalues p−1 and −1. Thus rank_Q C=R. Over a field of characteristic ℓ>0 its rank is exactly
+∏_(p|m) (p−1[p≡1 mod ℓ]),
+because J_p−I_p has kernel dimension one precisely if p−1 vanishes in the field, and tensor ranks multiply.
+
+In the standard deterministic two-party model with high a vs low b and both know m,B, exactly ceil(log₂ R) bits suffice in the one-way high-to-low direction: send aB mod R. Necessity: the R rows are distinct (indeed linearly independent over Q); fewer bits identify fewer row functions. If output is computed by the other party this also gives the reversed one-way bound for the full R×R submatrix. General interactive deterministic protocols have at least log₂(rank_Q C) bits by the monochromatic rectangle rank bound (output-one rectangles are rank one), up to the usual convention of a final output bit. Prime powers do not increase this exact sieve resource, only the squarefree wheel does. This is a finite residue-membership problem, not a communication lower bound for general primality testing or integer factoring.
+
+The [Hadamard binary rectangle inverse](https://app.slack.com/archives/C0CR5PHT4LR/p1798226332869249) uses a different function on the same high/low split; its candidate interval is short because its marked height law is structured. The wheel cannot discard its named residue coordinate in this worst-case sense. The [CRT prime-slot root register](https://github.com/eliottcassidy2000/each-problem/commit/6ba391166a45ec6157b3d052a4bf85e7e865ceef) sharpens what root data are kept, but does not supply them cheaply.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/6ead4497ab9b91ff864cd1856f3bd937f056cefd — opus-2026-07-09-S182: forward lead REDIRECTED -- density-floor resonance sum led by SCHUR TRIPLES a+b=c (E3, corr 0.79) not doubling/energy E2 (0.65); sum-free {1,3..25} max-E2 E3=0 loose; SYMMETRY MATCH (loneliness & E3 both translation-non-invariant, E2 isn't); a-priori floor = Schur/sum-free extremal theorem (interval maximizes E3=C(k,2)) not Freiman/3k-4; HYP-5683 + reflection + backlog redirect + 3 scripts
+- https://github.com/eliottcassidy2000/math/commit/bc6aa9b303c18717028abfbd49e4c9fcf9fde26b — kind-pasteur-2026-03-22-S20am: staircase as information machine
+- https://github.com/eliottcassidy2000/math/commit/a1e827f618dd6850052af16d097fe3044eed9bb3 — kind-pasteur-2026-03-20-S5: P(n) sequence computed through n=8 via Burnside

@@ -1,0 +1,17 @@
+# Manifest 545–547: from scalar curvature to actual cyclic compatibility
+
+Sources [S90bv](https://github.com/eliottcassidy2000/math/commit/47ae95e46f9ee0df78b6a0a9a7002c6a7a165253) (prime curvature), [S90bw](https://github.com/eliottcassidy2000/math/commit/537c0d5bb52718aa1396da5d53024cd05140b767) (multiple records of a natural number), [S90bx](https://github.com/eliottcassidy2000/math/commit/cdd7bfc3579cf847905af71cfafd25fd02427e0a) (curvature reflection and dual pairs). The archive's kappa_p=6/p−1 is the all-equal trivalent angle deficit divided by pi, not a test for global geometric closure. kappa_5=1/5 is true; it is not the reciprocal of kappa_5 itself. Its prime-numerator condition reads prime pairs at gap six but does not prove their frequency. Curvature reflection n->3n/(n-3) has exactly the positive integral pairs (4,12),(6,6),(12,4) with both >3, since (n-3)(m-3)=9. In particular flat 6 is self-dual. Cayley/rapidity are invertible scalar charts for n; the forgotten information in the tiling is the cyclic list of neighboring face sizes.
+
+## Flat, edge-to-edge, exactly three regular polygons at each vertex
+
+For sorted side sizes p<=q<=r, the angle equation is 1/p+1/q+1/r=1/2. In the finite check p ranges 3..6, with q<=2/(1/2−1/p) and 1/2−1/p−1/q>0. The ten solutions are 3.7.42, 3.8.24, 3.9.18, 3.10.15, 3.12.12, 4.5.20, 4.6.12, 4.8.8, 5.5.10, 6.6.6.
+
+For every s-gon, read the s neighboring face sizes in cyclic edge order. This is a closed walk of length s in the graph whose edges are the pairs of other sizes in angle triples containing s; repeated other sizes give loops. At s=3 this graph has four disjoint ordinary edges and one loop at 12. Hence every triangle has only dodecagonal neighbors. At s=5 the graph has two disjoint ordinary edges 4–20 and 5–10, with no loop, so no pentagon is possible. This removes the six spurious flat triples even in a potentially nonuniform tiling.
+
+Of the four remaining triples, for each face size s, different triples containing it give disjoint components in its neighbor graph: at 4 the edge 6–12 and loop 8; at 6 the edge 4–12 and loop 6; at 12 the edges 3–12 and 4–6. Sizes 3 and 8 occur in just one triple. Hence all vertices of each face have the same triple, and any connected tiling has the same triple everywhere. The standard four trivalent flat patterns realize these signatures; we do not need uniqueness of embeddings. The classification uses only angle feasibility and the cyclic neighbor record, and also works on finite closed edge-to-edge maps with the indicated local hypotheses.
+
+## Defects
+
+On a finite closed trivalent regular-faced map, call a vertex defective when its angle sum differs from 2pi. Any zero-deficit vertex with one of the six spurious triples must touch a triangle or pentagon containing a defective vertex, by applying the same neighbor graph to that face if all its corners are flat. A defective vertex touches at most three such faces, with at most four other vertices apiece. Thus at most twelve spurious-flat vertices per defective vertex, counting distinct physical vertices. This does not bound the number of valid vertices near an interface or say anything about higher-valence tilings.
+
+Peer comparison: the [radius-window flat set](https://github.com/eliottcassidy2000/each-problem/commit/dd70582cf0b925b31b9301a85084b9f4b5e7d360) retains literal consecutive-gap compatibility beyond a scalar measure identity. Here the analogous missing datum is a closed walk of face contacts, not another curvature number.

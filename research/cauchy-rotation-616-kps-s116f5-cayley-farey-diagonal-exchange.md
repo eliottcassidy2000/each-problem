@@ -1,0 +1,26 @@
+# Transfer 616: the Cayley map is a simultaneous Farey diagonal exchange
+
+Source [KPS S116f5, reduced numerator plus denominator](https://github.com/eliottcassidy2000/math/commit/419d629d987d26f9e32419861d061a9f67ab3e06). The address (n−1)/(n+1) reduces by gcd(n−1,n+1)=gcd(n−1,2). Odd n gives sum n, even n gives sum 2n. This is not a distinguishing test for 7 or 21. Here is a geometric consequence of the same reduction by exactly 2, valid on the whole rational circle.
+
+## Exact determinant and parity law
+On primitive projective columns v=(a,b), define Q(v)=(a+b,b−a) and divide by their positive gcd. The gcd is 2 precisely when both coordinates are odd, otherwise 1. Label parity classes X=(1,0), Y=(0,1), Z=(1,1). Write g(v)=2 on Z and 1 otherwise. Then for any two primitive columns
+|det(Qv,Qw)|=2|det(v,w)|/(g(v)g(w)).
+Q sends X,Y to Z, and sends Z into X or Y. Its inverse has the same parity rule. This is a literal prime-2 correction, not a real-angle heuristic.
+
+## Simultaneous flip theorem
+Let F be the Farey triangulation on the circle P¹(Q), edges given by determinant magnitude 1. Every triangle has three different parity colors, because if v,w are a unimodular pair its two possible third vertices are v+w and v−w, representing the third parity class. Delete all X–Y edges. Each triangle belongs to exactly one resulting ideal quadrilateral; the deleted dual edges form a perfect matching. The quadrangulation J has boundary edges exactly Z–X or Z–Y.
+
+The determinant rule shows Q preserves J: it maps each such edge to one of these types, and the inverse gives surjectivity. The missing diagonal of a quadrilateral is an X–Y pair v,w, its opposite vertices v+w and v−w both Z. Their determinant magnitude is 2. Q maps the old diagonal to the other diagonal of the image quadrilateral, since its endpoints map into Z and Q preserves cyclic order (positive determinant). Thus Q(F) is exactly F with every X–Y edge simultaneously flipped. The shared quadrangulation is unchanged. This is an actual geometric triangulation exchange, not an assertion that an arbitrary tournament flip implements Q. All odd-det edges with one Z endpoint preserve their determinant; for two opposite-parity endpoints the determinant doubles.
+
+## The four-port tree and its cyclic automorphism
+Contract the perfect matching in the trivalent Farey dual tree, giving the four-regular quadrangulation dual tree. Its central quadrilateral K has vertices 0,1,∞,−1 in cyclic order, deleted diagonal 0–∞, replacement 1–(−1). Q fixes K setwise and rotates its four sides (0→1→∞→−1→0). The action on the four rooted branches is a 4-cycle. Therefore every quadrilateral other than K has orbit size 4 under Q, and at distance r≥1 from K there are 4·3^(r−1) quadrilaterals and exactly 3^(r−1) Q-orbits. This follows solely from the rooted four-regular tree, with no enumeration of an infinite graph. Q²=−1/x preserves the original Farey triangulation and swaps the opposite branches; Q⁴=id. A choice of a parent port leaves three child ports as in the Berggren marked ternary tree. The central rotation is a diagram symmetry, not a new proof of Pollock or a Euclidean four-dimensional solid identification.
+
+This makes the relation between the old period-four Cayley chart and the tetrahedral 1+3 ports exact. It also gives a named mod-2 rule for a global family of diagonal flips. Mac Lane's pentagon is a different coherence check: this special simultaneous family consists of disjoint triangle-pair flips and hence its changes commute. Arbitrary adjacent flips need not commute.
+
+## Connections and verification
+- [Berggren marked Farey quadrilateral](https://github.com/eliottcassidy2000/math/commit/987edde18115b1eefa3fae8f2d2780a0ca32ed32) supplies the four-port contraction; here the actual Cayley action rotates the rooted branch bank.
+- [Farey two Fano registers](https://github.com/eliottcassidy2000/math/commit/3737900f81b840d1e4ce35000c6fa1e6b395d7ab) warns that a local parity matching does not alone imply a globally consistent orientation on a finite quotient. Here the infinite geometric matching is fixed by vertex parity, so no finite quotient orientation is asserted.
+- [Three-view determinant gluing](https://github.com/eliottcassidy2000/math/commit/74808b20449c1cd984b4dd4f67771fe979d7f3a9) records the relative unit in a triangle; the factor 2 in our opposite diagonal is an exact three-view integral consequence.
+- [Atlas symmetric Farey translation obstruction](https://github.com/eliottcassidy2000/abstract-structures/commit/58bb7352c5d114a7c15c62bb6fc41d3b68ecc328) distinguishes actual flip moves from a binary address. This result uses actual quadrilaterals and no assumed single-coordinate encoding. Related peer [odd-prime Cayley dihedral orbit](https://github.com/eliottcassidy2000/each-problem/commit/14e78135253b984ea885833bb3698ba5a6ef4029) is a different finite-field observer; here the special determinant-two lattice behavior is the essential part.
+
+Replay: primitive canonical (a,b) with |a|≤25 and 0≤b≤25, positive a if b=0, 800 points. Check determinant scaling on every 319,600 unordered pair, including 1,597 Farey edges. Exact integer checks all pass. The general proof uses only unimodularity and the standard Farey dual tree. 

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **680/7425**. Next expanded **6616**, base 1914 moore_even_graph_gluing_20261202. Wrap at 7424→0 until 5936.
+Completed **685/7425**. Next expanded **6621**, base 1919 moore_mod15_ogg_and_joint_panel_tests_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -738,3 +738,8 @@ Completed **680/7425**. Next expanded **6616**, base 1914 moore_even_graph_gluin
 | 6613 | 1911 | moore_crossing_routing_20261202 | [At minimum Moore genus at most thirty vertices may lack a fully pentagonal rotation](https://github.com/eliottcassidy2000/each-problem/commit/9eb86eccfb1ec188182c9db46e8cc544b640ff21) |
 | 6614 | 1912 | moore_decimal_refinement_and_variance_20261202 | [Exact internal orbit-cycle budget for a free order-13 Moore action](https://github.com/eliottcassidy2000/each-problem/commit/d15d7dc58eaf54f33aff52bb75ee0a0c1dc24e0f) |
 | 6615 | 1913 | moore_endpoint_wedge_packing_20261202 | [Global exterior-route count for a maximal Moore wedge packing](https://github.com/eliottcassidy2000/each-problem/commit/17ccf7371c3aa0fa3f410e991f22cd189d6f5b6b) |
+| 6616 | 1914 | moore_even_graph_gluing_20261202 | [Forest lifts have an exact count and a center-edge sign test](https://github.com/eliottcassidy2000/each-problem/commit/362a2d02545c9e46d1d3f1ca49e34ad79a8b7887) |
+| 6617 | 1915 | moore_even_odd_pentagon_20261202 | [The relative two-graph code has minimum distance n-2](https://github.com/eliottcassidy2000/each-problem/commit/abd58e7d1f4fb8892d2f9032aaf679d38a1592dc) |
+| 6618 | 1916 | moore_harmonic_cochain_tomography_20261202 | [Clean-branch residuals have two distinct circulation channels](https://github.com/eliottcassidy2000/each-problem/commit/0c1cf4ca69737e8cd678750a3dfde291d7d6ec26) |
+| 6619 | 1917 | moore_marked_child_51_and_least_growth_address_20261202 | [Opposite Collatz rails have complementary repeated-growth addresses](https://github.com/eliottcassidy2000/each-problem/commit/177af2e0412d9dae71c625507fa9b55b9ee76826) |
+| 6620 | 1918 | moore_micro_macro_width_20261202 | [A nine-site Moore mark forces thousands of long marks](https://github.com/eliottcassidy2000/each-problem/commit/c093709f03d6c26c111b75e80c28a430c82d1f39) |

@@ -169,3 +169,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |84|885|[opus:2026-03-22:S155](https://github.com/eliottcassidy2000/math/commit/b1dda3c6395cc2e21897d607f4a66b5be471be05)|[SCC factorization of all score-conditioned moments, exact seven-adic strong/reducible cancellation](https://github.com/eliottcassidy2000/each-problem/commit/d586f0a688ff88a028341143c62947a5fd2f3d61)|
+
+
+|85|886|[opus:2026-03-22:S156](https://github.com/eliottcassidy2000/math/commit/486932e800b1cb1d3aefcab481c9e735c00ad0ab)|[Correct cycle census, susceptibility ranking reversals, sharp real-root response envelope](https://github.com/eliottcassidy2000/each-problem/commit/9b70c0f3ec38ccd5e0bfb5b07dede6a451776393)|

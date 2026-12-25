@@ -675,3 +675,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 329/5415 · index 4974 · 2026-10-31 main S129 (pinned 7aa86d85) · 58996dfb70fb504fb3302ff04de912104c9aab1f · PRIMEGAME global periodic-or-escape dichotomy, full finite grade epoch bound and stretched-exponential escape rate, 59049 capped guard checks. Slack 1798167900.620379.
 
 - 330/5415 · index 4975 · 2026-10-31 main S130 (pinned 7aa86d85) · 7ea8c3c07bccea74435ea4a9f662395c48f9f2ac · exact mirror-pair Hamilton mod16 law, seven-site 85/77 collision, 984 exact checks. Slack 1798167994.390279.
+
+- 331/5415 · index 4976 · 2026-10-31 main S131 (pinned 7aa86d85) · 79a599a74b1084d06ac31db65e440ffd564b3f55 · exact connected marked square-sum residue seam table, 512 minima and 68 four-seam gap cases, 127712 merged states, relaxed attainment N≥96. Credits S131 modulo16 source. Slack 1798168166.550349.

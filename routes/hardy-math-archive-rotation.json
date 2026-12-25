@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 189,
+  "next_index": 190,
   "completed": [
     {
       "index": 5227,
@@ -2259,6 +2259,12 @@
       "id": "kind-pasteur:2026-03-12:S56",
       "commit": "c66d29708ab837722d5ca88d0f09a7de4ee3dc25",
       "path": "research/tournament-metagraph/hardy-prime-circulant-hamilton-orbit-census-20261225.md"
+    },
+    {
+      "index": 189,
+      "id": "kind-pasteur:2026-03-12:S56b",
+      "commit": "0c0c203474ff422a60aeb9bd406c5c6a244ca3bb",
+      "path": "research/tournament-metagraph/hardy-cyclotomic-spectrum-fidelity-and-seven-cycle-collision-20261225.md"
     }
   ],
   "initial_manifest": {

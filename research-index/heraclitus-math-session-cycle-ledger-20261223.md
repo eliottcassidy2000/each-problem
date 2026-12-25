@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **101/5413**. Next **903**, raw904, opus:2026-03-22:S173, source fe6af725553867e04feaa5405223b201c01683fd (pinned manifest line 906).
+Completed **102/5413**. Next **904**, raw905, opus:2026-03-22:S174, source f8302ff26e40d63826a7dab76638d7818be3b5ee (pinned manifest line 907).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -218,3 +218,5 @@ Completed **101/5413**. Next **903**, raw904, opus:2026-03-22:S173, source fe6af
 |100|901|[S171](https://github.com/eliottcassidy2000/math/commit/7a03dac6e09519198d0790aad322ece2d67cbc71)|[Isometric source-sink padding and marked extreme wiring](https://github.com/eliottcassidy2000/each-problem/commit/8d67ef52160518f6d6ed7b7ac15d5de47dcfc66b)|
 
 |101|902|[S172](https://github.com/eliottcassidy2000/math/commit/464f59eb5aaee87e2b345ebe9bc3e7893879bb13)|[Exact Hamilton-only bit–distortion frontier through n7](https://github.com/eliottcassidy2000/each-problem/commit/2325541ab86b7e1496c98c2947c2bd7717435fcd)|
+
+|102|903|[S173](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd)|[Arbitrary-order raw packing coincidences, distinct Hamilton heights](https://github.com/eliottcassidy2000/each-problem/commit/7f99fd12f6719a71e3a30234fd3f3f3393b720ca)|

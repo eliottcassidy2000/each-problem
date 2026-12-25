@@ -17,3 +17,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 14:12–14:17 UTC: actual ideas/README.md L111–400, named model scope and summaries of hidden/opened tests, selection, local vs joint sampling, state-model limits and across-design metadata. [Pure simultaneous interval-variance rounding uniqueness](https://github.com/eliottcassidy2000/each-problem/commit/1783ac21947b792206d7fc30ada3f2bfb0c3ba07). Read L401 next; no protocol implementation or security claim; individual linked files still queued.
+
+
+- 2026-12-25 14:31–14:37 UTC: actual ideas/README.md L401–EOF, including across-design index, chain/seed sections, published and methods; L551+ empty. Complete ideas/README.md (linked files not yet covered). [Pure set-sampling minimax design uniqueness threshold](https://github.com/eliottcassidy2000/each-problem/commit/e9d34263e71af93870eefecc38fd1c1c11f1139f). No protocol or security claim. Next enumerate first unread file in 000001 directory queue; 000001 not complete.

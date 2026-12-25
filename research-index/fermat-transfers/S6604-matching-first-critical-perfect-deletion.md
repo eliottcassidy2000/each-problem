@@ -1,0 +1,7 @@
+# Exact first three critical perfect-matching deletion parities
+
+Source: [Moore57 matching parity deletion tomography](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore57_matching_parity_deletion_20261202/README.md). Transfer 669/7425, base1902; Moore57 existence conditional.
+
+For even deleted size |S|=2s, source formula M_R(z)=(1+z)^865 M_S(z/(1+z)). Let h_j be the coefficients of M_S(1+w)=sum_j h_j w^j over F2, the Hasse jet of the deleted matching polynomial at one. Then M_R(z)=sum_j h_j(1+z)^(865−j). For |S|<=1730 this is polynomial termwise. If h_0,...,h_{v−1}=0 and h_v=1, its degree is exactly 865−v: top term cannot cancel because all other degrees are lower. Therefore the largest odd matching size of the remaining graph is read from the order of vanishing of M_S at 1. For the first sizes at which a perfect matching of the remainder can be odd, |S|=1520+2u, its required degree is 865−u; its parity is exactly
+ sum_(j<=u) h_j binom(865−j,u−j) mod2.
+In particular at u=0,1,2 the values are h0, h0+h1, h2 respectively: 865 odd, 864 even, and binom(865,2) even. Thus at 1520 deleted vertices the first potentially odd perfect matching count is det(I+A_S) mod2, since M_S(1)=chi_S(1). At 1522 the first two Hasse coefficients are needed, at 1524 the second alone. This complements the earlier all-even perfect-matching result for <=1518 deletions. It is a necessary parity decoding law, not a guarantee that any size yields an odd perfect matching in an actual Moore57 graph.

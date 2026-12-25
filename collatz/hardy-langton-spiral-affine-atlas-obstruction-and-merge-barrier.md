@@ -48,3 +48,47 @@ const result=replay();if(result.miss||result.count!==233632||result.entry.join()
 for(let flip of [0,1])for(let [key,bits] of Object.entries(w)){let [a,b,d]=affine(bits,flip);if(a>=d)throw Error(key);console.log(flip,key,(b+d-a-1n)/(d-a));}
 ```
 The theorem about contracting words and the chart-origin obstruction are elementary exact deductions; the source contains the independent all-scale ant geometry. No archive lap tick for this new requested lane.
+
+
+## Addendum (Dec 25): the perpetual increment test for arithmetic counter compilers
+
+An unrestricted counter-machine simulation must in particular implement the program that increments one counter forever while the other counter remains fixed. Test that program first. This extends the finite common-origin obstruction above to arbitrary noncommuting offsets and even completely adaptive guards.
+
+Suppose the positive integer checkpoint at the n-th increment equals one of S **nonconstant** polynomial charts P_s(n), deg P_s≤D. Each increment is simulated by a nonempty parity word from a finite menu W; chart and word choices may depend on all history. A possible triple (s,w,t) must obey
+
+    P_t(n+1) = (3^a P_s(n)+b_w)/2^l,
+
+where l>0 and a is its odd count. Let E be the number of available triples (at most S²|W|). If this equation is not a polynomial identity, that triple occurs at at most D integer n. If it is an identity, degrees are equal and the leading coefficients satisfy c_t=(3^a/2^l)c_s. The directed identity graph is acyclic: along any cycle, nonzero leading coefficient returns to itself, forcing 3^A=2^L with L>0, impossible. Between exceptional moves at most S−1 identities can occur. Therefore the increment loop lasts at most **SDE+S−1** moves. Physical parity can only remove transitions from this relaxed arithmetic test. Constant charts are excluded by hypothesis; a faithful injective encoding can use each constant checkpoint at most once, and these can be charged as additional exceptional visits.
+
+The same bound with 2D holds for nonconstant rational charts with numerator and denominator degrees≤D: cross multiplication gives degree≤2D; for an identity compare the coefficient of the first nonconstant Laurent term at infinity (highest positive power if growing, else first negative power after constant). Replacing n by n+1 leaves that coefficient and exponent unchanged. A directed cycle again forces slope product one. Poles are not allowed checkpoints. No assumption about regularity of guard or menu selection is used.
+
+**Quantitative unbounded-macro requirement.** If the first M increments use words of length at most L, then E≤S²(2^(L+1)−2), hence M≤S³D(2^(L+1)−2)+S−1. For fixed finite S,D this forces the maximum length among the first M macros to grow at least log₂ M−O(1); twice D works for rational charts. This is not a sufficient condition for a simulator.
+
+**Integer-exponential and Zeckendorf-type chart obstruction.** More generally suppose each chart has growing asymptotic form P_s(n)∼c_s n^(d_s) q_s^n with c_s>0, q_s≥1 and P_s(n)→∞. Retain only triples used infinitely often (the others disappear after a finite index). Every retained edge forces equality of (q,d), and q c_t=(3^a/2^l)c_s from the leading asymptotics. The finite retained graph contains a directed cycle of k edges, hence
+
+    q^k = 3^A/2^L, L>0.
+
+This is impossible when q is an algebraic integer: its power would be a rational algebraic integer, hence an integer, whereas 3^A/2^L is in lowest terms with a nontrivial denominator. In particular integer prime-power registers fail, and so do fixed Fibonacci-growth charts (q=φ) and ordinary exponential-polynomial charts whose growth base is a positive algebraic integer. The algebraic-integer extension is new relative to the basic exponential-register test; it does not exclude arbitrary associative encodings of Zeckendorf words, since those need not obey this asymptotic form. If q is not an algebraic integer, the displayed cycle relation is a necessary arithmetic condition, not an existence criterion.
+
+Independent background replay: all 28 affine charts with slopes 1–4 and offsets −3..3, 14 nonempty parity words of lengths 1–3, 21,952 ordered three-chart banks; no identity cycle. 545,272 positive-input triple tests at n=1..50 included 116,844 physically legal word executions, each checked against the affine formula, and no nonidentity triple matched at two indices. The clean-run bound S−1 is attained in the relaxed chart compiler by P_s(n)=2^(S−1−s)(n−s+17) and one even step, starting at n=0, s=0 (until the final chart); the starting checkpoint doubles appropriately so intermediate moves are indeed even.
+
+Reproducible identity and physical-transition check (all 28 charts, 14 words, n=1..50):
+```js
+const charts=[];for(let c=1;c<=4;c++)for(let b=-3;b<=3;b++)charts.push([c,b]);
+const words=[];for(let l=1;l<=3;l++)for(let k=0;k<1<<l;k++)words.push(k.toString(2).padStart(l,"0"));
+const aff=w=>{let a=1,b=0,d=1;for(const x of w){if(x==="1"){a*=3;b=3*b+d}d*=2}return [a,b,d]};
+let identities=0,tests=0;
+for(const [u,v] of charts)for(const w of words)for(const [r,s] of charts){
+ const [a,b,d]=aff(w),id=d*r===a*u&&d*(r+s)===a*v+b;let hits=0;
+ if(id)identities++;
+ for(let n=1;n<=50;n++){let x=u*n+v;if(x<=0)continue;tests++;
+  let y=x,legal=true;for(const bit of w){if((y%2)!==+bit){legal=false;break}y=bit==="1"?(3*y+1)/2:y/2}
+  if(legal&&d*y!==a*x+b)throw Error("affine mismatch");
+  if(d*(r*(n+1)+s)===a*x+b)hits++;
+ }if(!id&&hits>1)throw Error("nonidentity repeated");
+}
+console.log(identities,tests);
+// Identity DAG follows from the exact leading-coefficient relation, not the finite check.
+```
+
+This is a compiler obstruction for a direct faithful simulation with an unbounded increment program, NOT a proof that ordinary Collatz is not Turing-complete, nor that all trajectories descend. Generalized Collatz undecidability is a different model; the next constructive question is an actual increment implementation whose macro lengths grow, or whose growth escapes algebraic-integer exponential charts. Relevant connections: the old [separate Lucas and Mersenne returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [affine timing](https://github.com/eliottcassidy2000/math/commit/a8d7366ece609c0b1cd6788966ea0f93bfe3147b), [CRT window peel](https://github.com/eliottcassidy2000/math/commit/5d9fc48308356f1d00b5459cdc7e50bae8e77638). The recent [8000-step lower-slope basin certificate](https://github.com/eliottcassidy2000/each-problem/commit/f0138c684f6b31ca782488886ccd4a370801604a) treats a different actual orbit situation; neither it nor this increment test bounds arbitrary macro lengths. The [two-sided factor fiber](https://github.com/eliottcassidy2000/each-problem/commit/62c4d46dada55c91ecf623900ae6394dc177d905) retains word-level structure the leading-scale test forgets.

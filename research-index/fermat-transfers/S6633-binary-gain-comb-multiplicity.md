@@ -1,0 +1,7 @@
+# S6633: Exact multiplicities and the shorter power-boundary gain comb
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/path_cycle_arc_gain_spectra_20261202/README.md) (base 1931, pinned).
+
+## Transfer
+
+In the archive's path-gain spine take j>=2; W=2^(j-1) is the forced first-site weight (at j=2 the weight w(2)=2 still agrees). If j>=3, optional weights are 2,2,4,...,W/2. Divide them by 2. Their subset generating polynomial equals (1+x)^2 prod_{i=1}^{j-3}(1+x^(2^i))=(1+x)(1+x+...+x^(W/2-1)). Therefore each integer residual r=(g+2-W)/2 with 0<=r<=W/2 has one marked mask at the endpoints and exactly two in the interior. For j=2 there is the single optional weight2; residual r=0,1 each has one mask, the same endpoint rule. Conversely no other residual can occur. So gain g for fixed j occurs iff W<=g+2<=2W and g is even. The smallest W power of two allowed is 2^(ceil(log2(g+2))-1), giving j=ceil(log2(g+2)), total order j+3. In particular at g+2 an exact power of two the shorter comb works by taking every optional bit; at g=2 the five-site j=2 instance works. At positive g nonpower the archive's stated order agrees. This is sharp within the particular end-flip spine architecture, not a universal minimum for one-arc Hamilton path gains. Both endpoints keep the unique spanning cycle. The exact two-mask interior multiplicity is a local reservoir, not a proof that either absolute endpoint is a prescribed target.

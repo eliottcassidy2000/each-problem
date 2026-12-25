@@ -482,3 +482,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 17:34–17:36 UTC: peer-led [prime-to-three physical cycle capacity filter for packed half charts](https://github.com/eliottcassidy2000/each-problem/commit/b34f1ddb4f9e99f7ce70ec16579174b2b780e141), 140 finite controls, Slack 1798220160.523119 verified. The large-height exact rerank is not performed; no added source credit. Next actual source automatic_relations.tex L1001.
+
+
+- 2026-12-25 17:37–17:44 UTC: actual automatic_relations.tex L1001–1400, progression digit law, normal expansion, two synchronous comparisons, cost-per-digit full-component argument. [Smaller progression budget and improved base-independent normal growth ratios](https://github.com/eliottcassidy2000/each-problem/commit/8d50849bb5f1c78114a45a8c37693cc748175518), Slack 1798220659.176219 verified. No global descent claim. Next L1401.

@@ -1,0 +1,16 @@
+# Transfer 952 — global uniqueness of the exponential-polynomial-factorial crossing
+Source: https://github.com/eliottcassidy2000/math/commit/40b68c2cef59a9a801794486a029324b4af9d072 (S11).
+The source claimed uniqueness after a bounded search. Here is an all-positive-integer proof for the actual equation
+x^y=y^(x+1)+(x+2)!.
+
+First x=1 is impossible. For x≥2 any solution satisfies y>(x+1)/2. Indeed pair factors i and x+3−i of (x+2)!; each pair has product at least x+2, and there are floor((x+2)/2)≥(x+1)/2 pairs for odd x and even x alike. Hence (x+2)!>x^((x+1)/2)≥x^y if y≤(x+1)/2. This contradicts the equation.
+
+Let p|x, e=v_p(x), V=v_p((x+2)!). For odd p, Legendre's formula gives V≤(x+1)/(p−1)≤(x+1)/2 (since the base-p digit sum of x+2 is at least1). Thus ey>V; subtracting the factorial from x^y implies v_p(y^(x+1))=V. But 0<V<x+1, contradicting divisibility of V by x+1. So x must be a power of 2. If x=2^e with e≥2, V=x+2−s_2(x+2)=x, and ey>x+1>V, again contradicting V divisible by x+1. Thus x=2.
+
+Now 2^y=y³+24 implies y≥5 and even (indeed y>3, and comparison with the factorial excludes y≤4). Valuation gives v_2(y)=1. Test y=6 (64<216+24) and y=10 (1024=1000+24). For y≥10 the difference f(y)=2^y−y³ is strictly increasing: f(y+1)−f(y)=2^y−(3y²+3y+1)>0 at y=10 and remains positive since 2(3y²+3y+1)−[3(y+1)²+3(y+1)+1]=3y²−3y−5>0 there. Hence no y>10 solves it. Values y=2,4,8 are already excluded by valuation or size. Therefore (2,10) is the unique solution.
+
+This proves the full integer statement without relying on any finite rectangle. The accompanying 1024=1000+24 tournament count remains a numerical interpretation of its unique crossing, not an all-order structural identity. It also illustrates the value of a prime-power threshold rather than a scalar factorial approximation, as in Littlewood's Cayley threshold obstruction.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/f2f19917f509555df37f53140dedb02b32db64f7 — kps-2026-07-11-S127 (cont.70): flag for opus -- worst |core|=1 body {1..11,13,84} is the crack between runner-1 lemma Args A (fails |S_rest|<1/14) and B (stressed, long run); LRC holds eps_1=0.777<6/7; refinement = multi-runner Arg A (long run rescues A); opus S268 sample missed it; reflection + HYP-6248 + script
+- https://github.com/eliottcassidy2000/math/commit/f9588a2752e26bbd78d11455da5d61ce22d97392 — mac-mini-2026-06-22-S50: message_sent=true
+- https://github.com/eliottcassidy2000/math/commit/f1b0b8b04948e6bbeab499ca6e4bedc2c49cfc35 — opus-2026-07-11-S215: LEM-022 t2 Fourier-completion node COMPLETE (LRCFourierCompletionC.lean, kernel-pure, foundational-only, root-wired) -- eInt/bandDFT periodicity + completion_final (integrate my range-q completion identity with kps ZMod-q offDiag_bandSum_le_closed via sum_nbij' reindex + twist periodicity + k=0 split + /q) + norm_bandDFT_Icc_le (band bridge: B_hat(interval)=B.2 exp-sum via sum_Ico_eq_sum_range + periodicity + cdist_neg) + completion_band (FULL LEM-022 t2 bound ||C_w-b^2/q||<=5q(log2 q+1)^2/P for the interval band, UNCONDITIONAL). Five-way fleet composition (death-star Stage A + opus B.1/B.2/identity + kps aggregation). Closes the OffLine-gate t2 ingredient. Session log + reflection (one-analytic-node-five-agents)

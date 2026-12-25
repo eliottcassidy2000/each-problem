@@ -1,0 +1,3 @@
+# Replay count for the small-block matched-stock obstruction
+
+In [the four-generator obstruction](https://github.com/eliottcassidy2000/each-problem/commit/149e4a91fd56063bd6ffdda341d8ba5d297b9f7c), the in-code comment should read `10000, 24`, not `10000, 32`. All asserted congruences and the mod-13 contradiction are unchanged. With zero exponents distinguished from positive multiples of four, the modulo-120 survivors group by (orientation bits restricted to active generators, active generator bits) into (12,14), (12,15), (13,15), eight tuples each. The independent 456976-tuple mod-1560 check still has no survivors.

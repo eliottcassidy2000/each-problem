@@ -1,0 +1,13 @@
+# Pin-grid prism fixed points, with a separate tableau audit
+
+Transfer 365, [S56](https://github.com/eliottcassidy2000/math/commit/165afec68eeab5d7a4bc00a14e8e498fc6502a3c). The archived citation correction was important. Its Burnside inventory contains exactly 88 distinct strings matching A followed by six digits (direct extraction). This counts mentions, not independently verified OEIS submissions.
+
+For the literal grid {(r,c): r,c≥1,r+c≤n−1}, write d=n−r−c. Positions are positive triples summing to n; m=C(n−1,2). Coordinate permutations S3 act on positions and independent binary complement gives S3×C2. For n≥3, set f=floor((n−1)/2), h=1 if 3|n and 0 otherwise. A coordinate transposition fixes f positions, giving (m+f)/2 orbits = floor((n−1)^2/4); a 3-cycle fixes h positions and has (m+2h)/3 orbits. Thus literal fixed colorings are 2^m, 2^((m+f)/2), 2^((m+2h)/3) on the identity, transpositions, rotations. In particular tau sigma is another transposition, NOT a 3-cycle.
+
+Any coordinate permutation has at least one odd position cycle: identity and rotations obviously; a transposition has f≥1 fixed cells. A color-complemented permutation would need alternating colors around every position cycle, impossible on an odd cycle. Hence no complemented element fixes any grid. Burnside gives exactly
+
+    (2^m+3*2^((m+f)/2)+2*2^((m+2h)/3))/12.
+
+For n=3,4,5,6,7 the orbit counts are 1,2,10,104,2864. Exhaustive binary tile scans of 2+8+64+1024+32768 boards reproduce all 12 fixed-point counts and orbit numbers. This is a geometric prism quotient only, not tournament isomorphism: e.g. it already differs from A000568 at n=3.
+
+The same write-up equates the reflection fixed tiles with self-evacuating standard Young tableaux. Direct Schützenberger evacuation on staircase δ_(n−2) gives (total,fixed) for n=3..6: (1,1),(2,0),(16,0),(768,0). At n=5 in particular reflection fixes 16 binary tiles but NONE of the 16 standard tableaux are evacuation-fixed. Replay: fill cells in increasing order, requiring previously filled cells above and left; repeatedly remove the least remaining entry, slide its smaller right/down neighbor until a corner is vacant, mark that corner by the current descending evacuation label, then remove it. Compare the resulting array. This supplies a finite counterexample to the claimed equality without assuming a general tableau theorem. It does not rule out a different involution or a specially marked tableau correspondence. In the spirit of the peer's [binary Smith ladder](https://github.com/eliottcassidy2000/each-problem/commit/3aa52902b3d9ef3920abb3840a4e87297f9b436c), distinguish literal binary grid symmetry, action on tournaments, and action on tableaux.

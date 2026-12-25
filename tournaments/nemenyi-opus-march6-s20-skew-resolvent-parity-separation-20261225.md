@@ -1,0 +1,10 @@
+Transfer [Opus S20](https://github.com/eliottcassidy2000/math/commit/f054e53104ce65bc0969c70af0e0039e79d766d3). Archive incorrectly suggested that a rank-one perturbation of a skew matrix preserves its eigenvalues on the orthogonal complement of 1 without regularity. Let A=r(J−I)+S, S^T=−S, r=c/2. Work over reals with r≠0. Shift variable u=λ+r, D(u)=det(uI−S), Q(u)=1^T adj(uI−S)1. By the rank-one determinant lemma
+P(u)=det((u−r)I−A)=D(u)−rQ(u).
+Transposition shows D(−u)=(−1)^nD(u) and Q(−u)=(−1)^(n−1)Q(u). Therefore the whole pair is recovered from the scalar characteristic polynomial:
+D=(P(u)+(−1)^nP(−u))/2,
+Q=((−1)^nP(−u)−P(u))/(2r).
+Conversely D,Q determine P. Thus equal constant-sum adjacency spectra are equivalent to equal skew spectra plus equal all-ones spectral measure, neither of which alone suffices. In an orthogonal real skew normal form,
+Q/D=w_0/u+Σ_{σ>0}w_σ u/(u²+σ²),
+where w_σ is squared norm of the projection of 1 to the corresponding skew frequency space; w_0 is the zero-space weight. Uniqueness of partial fractions recovers every grouped weight. On regular boards S1=0 and Q=nD/u, restoring the archive’s shift formula there. In general the rank-one direction couples spectral planes. At n=3 the transitive and cyclic tournaments have identical skew spectrum (0,±i√3/2) but adjacency characteristic polynomials λ³ and λ³−1; their all-ones spectral weights differ.
+
+In walk language the scalar resolvent knows Σ 1^T S^j1/u^(j+1); it does not know a particular named entry. Sherman–Morrison gives (uI−S−rJ)^−1=(uI−S)^−1 + r (uI−S)^−1 11^T (uI−S)^−1/(1−rQ/D). No claim that this is the duplicate-free signed Hamilton split. That transfer needs the distinct-variable squarefree register (see [named signed split proof](https://github.com/eliottcassidy2000/each-problem/commit/9b16a18164b501a4dd3241d5f50573ffaf5faf24)). The [cospectral theta gap](https://github.com/eliottcassidy2000/each-problem/commit/1e7c0d36e663e0cfb8a097fd9f67ca33fb486613) is consistent: both separated spectral registers agree, while named endpoint pairing differs.

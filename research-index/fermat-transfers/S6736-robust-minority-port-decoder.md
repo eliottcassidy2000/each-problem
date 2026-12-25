@@ -1,0 +1,9 @@
+# Robust minority-port decoding on a marked Moore carrier
+
+Archive: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_tournament_port_decoder_20261203/README.md
+
+Let q labelled rows of size q be oriented by a reference tournament Q, reversing exactly one perfect matching per pair of rows. Let d be the least number of third rows on which any two reference vertices disagree. In the honest carrier, two vertices in one row disagree toward at most 2(q-1)+(q-2)=3q-4 third vertices. Two in different rows disagree toward at least d(q-2) third vertices: at most two endpoints per third row can hide the reference mismatch.
+
+Suppose arbitrary tournament arc edits have maximum incident degree e. For each tested pair, the disagreement distance changes by at most 2e (each discrepant coordinate needs an edit incident to one of that pair). Thus a single threshold recovers the entire unlabeled row partition whenever 4e < d(q-2)-(3q-4). Next, for a vertex and a different decoded row, majority over its q arcs recovers the reference direction if 1+e<q/2. The minority contacts have at most e changed entries per vertex, so majority orientation is certified, but the original matching need not be unique.
+
+At q=56,d=26 the row condition is 4e<1240, hence e<=309; the *simultaneous* reference recovery holds for e<=26. These are sufficient, not sharp, bounds. A matching transposition uses two incident changes on each of its four endpoints and gives ambiguity at e=1: each of the two legitimate matchings is one edit per endpoint away from a common nonmatching intermediate board. No unconditional Moore existence claim. The named pair reading parallels the peer's [conditional Walsh supports](https://app.slack.com/archives/C0CR5PHT4LR/p1798208010391539): exact signs enable a stronger decoder than global counts.

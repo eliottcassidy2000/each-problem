@@ -9,7 +9,7 @@ Complete immutable [compressed manifest](hadamard-chronological-manifest-2026122
 ## Cursor
 
 - Start: **5858** (four_card_forced_loss_lift_20261208).
-- Completed: **288 / 7880** (base 6,145 plus 1,284 named commit records plus 451 recovered mathematical headings).
+- Completed: **289 / 7880** (base 6,145 plus 1,284 named commit records plus 451 recovered mathematical headings).
 - 5858: [Chan–Pak, unique terminal mixed-zero seam](../chan-pak/hadamard-archive-5858-four-card-positional-rigidity.md), commit [e3ab55f6](https://github.com/eliottcassidy2000/each-problem/commit/e3ab55f6c53835d70999240c3f69c69e795c50ba).
 - 5859: [Chan–Pak, positive run-coefficient two-slot obstruction](../chan-pak/hadamard-archive-5859-four-card-positive-run-obstruction.md), commit [ad43b18f](https://github.com/eliottcassidy2000/each-problem/commit/ad43b18facea29c664d99c781e4ffe47927ddfa6).
 - 5860: [Sharp unnamed deletion-deck distance](../chan-pak/hadamard-archive-5860-one-seam-unnamed-deletion-deck.md), commit [5ff45deb](https://github.com/eliottcassidy2000/each-problem/commit/5ff45debe216e6f2aad35822dac247592bdf97da).

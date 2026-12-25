@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **98 = kind-pasteur:2026-03-07:S38**, completed **500/5432**.
+The audit recovery is complete. Current next index **101 = opus:2026-03-07:S31**, completed **503/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -909,3 +909,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 498 | 95 | kind-pasteur:2026-03-07:S35 | [Exact mixed flip derivative via directed linear forests](../tournaments/nemenyi-kps-march7-s35-mixed-flip-linear-forest-contraction-20261225.md) — 70051c8c9544875c2e2ccaface5aafda4401918b |
 | 499 | 96 | kind-pasteur:2026-03-07:S36 | [Uniform cyclotomic valuation from factorial digit sums](../tournaments/nemenyi-kps-march7-s36-uniform-cyclotomic-factorial-digit-bound-20261225.md) — 706f6b1d0e159ffe75d965b9962dce18576aba03 |
 | 500 | 97 | kind-pasteur:2026-03-07:S37 | [Exact all-prime modular forward-polynomial quotient rank on actual tournaments](../tournaments/nemenyi-kps-march7-s37-all-prime-forward-observer-rank-20261225.md) — 5350ea88e1b4c25f40f3d024b340957577591ec4 |
+| 501 | 98 | kind-pasteur:2026-03-07:S38 | [Sharp minimum Taylor valuation for every odd prime](../tournaments/nemenyi-kps-march7-s38-sharp-prime-taylor-valuation-20261225.md) — 758b1fd51c9fa63b9a25300c9caf75d6a2dffcaa |
+| 502 | 99 | kind-pasteur:2026-03-07:S39 | [A000568 sharp first automorphism correction and typical cyclic triple module](../tournaments/nemenyi-kps-march7-s39-a000568-leading-automorphism-correction-20261225.md) — bdc4e054aa987e7d77e0eec7949dd26e5853771f |
+| 503 | 100 | kind-pasteur:2026-03-07:S39b | [Exact cubic-time named overlap correction for seventh traces](../tournaments/nemenyi-kps-march7-s39b-seventh-trace-local-overlap-ledger-20261225.md) — 6dc9cbbb6f1b6175ffa42652e6af84405a14338f |

@@ -1,0 +1,11 @@
+# S113: exact maximum of every sufficiently translated primitive offset chart
+Source: https://github.com/eliottcassidy2000/math/commit/d52d8dacddb11d12d67c26020646350777fd166a. This extends the specific compact-shift example in transfer 383, not the conjectural inverse reduction. The archived descent loses a factor of about two near ratio one; here the envelope is exact.
+
+Let A be any finite set of integer offsets containing 0 and D=max A>0, with gcd(A)=1. Choose integers u_a with sum u_a a=1 and K=sum |u_a|. For integer N>K D², the speeds V=N+A have
+M(V)=N/(2N+D), and the only maximizing times mod 1 are ±1/(2N+D).
+
+Proof: t0=1/(2N+D) places all phases in [N/(2N+D),(N+D)/(2N+D)], so the claimed value is attained. If a time t attains at least this value, put eps=D/[2(2N+D)]. Each phase is within eps of a half-integer. Subtract the phase at N: ||at||≤2eps. Bezout gives ||t||≤2K eps. By reflection take t∈[0,1/2]. Then Dt≤2KD eps<1/2, and 2eps<1/2. The nearest half-integers of Nt and (N+D)t must be the same, because otherwise their difference is at least 1−2eps>1/2. Therefore Dt≤2eps, or t≤t0. Since Nt≤Nt0<1/2, the minimum cannot reach Nt0 unless t=t0. QED.
+
+Consequences: M tends to 1/2 irrespective of the additive pattern; gcd(V)=1. Any fixed offset chart C with at least two sites and primitive differences has the same large-translation limit, including the core obtained by deleting the largest if its differences are primitive. For A={0,...,12}, both core and parent tend to 1/2 and the ratio tends to one; the archive's scalar descent lower bound tends to 1/4. This is an actual family showing the loss, not an assertion that descent is sharp as a universal inequality. The theorem also applies to offset charts with minimum additive energy (next transfer).
+
+Independent replay: all 487 subsets of {0,...,D} for 2≤D≤9 that contain 0,D, have at least three sites and gcd 1. Iterative Euclidean coefficients produce K and choose N=KD²+1. For each q in {v+w : v,w in V} (allow equal), and numerator 0≤i≤q/2, compare min_v min(iv mod q,q−iv mod q)*(2N+D) ≤ Nq. All 866,674 integer checks passed. The positive maximum of the continuous piecewise-linear minimum occurs at an increasing/decreasing crossing or at a single peak, so this grid is sufficient. This is an elementary theorem with no formal Lean build.

@@ -2559,10 +2559,18 @@
       "output": "tournament-cycles/shannon-s319-shortest-odd-cycle-carrier-triangle-free.md",
       "commit": "a3209d6031b278f3b404440e2c16ef5acc98fe95",
       "proof": "Exact arbitrary odd-cycle carrier order for triangle-free graphs; parity and matching; 6228 graphs, 160453 weight tuples"
+    },
+    {
+      "index": 12,
+      "raw_index": 12,
+      "id": "kind-pasteur:2026-03-05:S13",
+      "output": "research/chan-pak/20261225-shannon-s320-single-wrap-hard-core-parity-sampler.md",
+      "commit": "c4d623bc0edd33e69e02a515a29996f2fb3196d2",
+      "proof": "Full one-wrap hard-core polynomial, exact parity sampler, TV and stock law; 100 board checks"
     }
   ],
-  "next_index": 12,
-  "next_id": "kind-pasteur:2026-03-05:S13",
+  "next_index": 13,
+  "next_id": "kind-pasteur:2026-03-05:S14",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2591,6 +2599,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 12,
+  "raw_next_index": 13,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

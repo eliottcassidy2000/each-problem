@@ -2607,10 +2607,18 @@
       "output": "tournaments/shannon-transfer-325-marked-path-mu-exact-failure-20261225.md",
       "commit": "91cafa8ad67821cd82ae506196401007cc3222d3",
       "proof": "Exact all-order marked-path μ equality counts by descent geometry; 50 independent census matches; companion peer Fibonacci unit-shift obstruction 47b43b646d2a9da98937603269d04877d4df5b74"
+    },
+    {
+      "index": 18,
+      "raw_index": 18,
+      "id": "opus:2026-03-05:S2",
+      "output": "tournaments/shannon-transfer-326-all-fugacity-walsh-arc-derivative-20261225.md",
+      "commit": "775974dc412dd5a76462761588d340a22e4ab87b",
+      "proof": "All-fugacity fair mixed arc derivative via even path contraction; 101598 labeled Walsh checks; exact H-neutral adaptive census n≤6"
     }
   ],
-  "next_index": 18,
-  "next_id": "opus:2026-03-05:S2",
+  "next_index": 19,
+  "next_id": "opus:2026-03-05:S3",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2639,6 +2647,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 18,
+  "raw_next_index": 19,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

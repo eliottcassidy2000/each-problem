@@ -2511,10 +2511,18 @@
       "output": "chan-pak/shannon-one-vertex-plus-four-classification.md",
       "commit": "21351596271e95cedfc6650afec0f377ebfc26ad",
       "proof": "Exact gain-four birth classification H(U)=1 or5; 2(n−2) or5 masks; induced-extension obstruction at H>=7; exhaustive n<=6."
+    },
+    {
+      "index": 6,
+      "raw_index": 6,
+      "id": "kind-pasteur:2026-03-05:S7",
+      "output": "chan-pak/shannon-bounded-gain-linear-core-and-stock-three.md",
+      "commit": "017c5429d786410fac496dadca5b703e13147594",
+      "proof": "Linear 3w old vertex core for all positive Hamilton gains 2w; induced bounded gain obstruction H≤(3w)!; mixed stock-three gain-six classified."
     }
   ],
-  "next_index": 6,
-  "next_id": "kind-pasteur:2026-03-05:S7",
+  "next_index": 7,
+  "next_id": "kind-pasteur:2026-03-05:S8",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2543,6 +2551,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 6,
+  "raw_next_index": 7,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

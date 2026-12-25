@@ -1,0 +1,20 @@
+# Fibonacci spectral factors live in the p-quadratic field, not generally Q(sqrt5)
+
+Source https://github.com/eliottcassidy2000/math/commit/bb4b25f1b9791286371cd99b376a3d9aa934f5de . The archive's Q(sqrt5) subfield criterion p≡±1 mod5 is false. For prime p≠5 the cyclotomic fields of conductors p and5 intersect trivially: their compositum has degree φ(5p)=φ(5)φ(p). Since sqrt5 belongs to Q(ζ5), it cannot belong to Q(ζp). At p5 the real field indeed is Q(sqrt5). This is independent of whether five is a quadratic residue mod p.
+
+For p≡1 mod4 let ζ=e^(2πi/p), Q_a=1/[(1+ζ^a)(1+ζ^-a)] for a modulo ±. These are the interval squared adjacency modes. Define R_+=∏_(QR pairs)(1+Q_a), R_− over NQR pairs. Inversion lies in QR, so these are two well-defined conjugate half-products. Each is an algebraic integer because 1/(1+ζ^a)=−Σ_(odd j=1..p−2)ζ^(aj). They are fixed by all QR multipliers and exchanged by NQR, hence belong to the real quadratic field Q(sqrt p) (the quadratic Gauss period gives sqrt p). Consequently R_±=(A±B sqrt p)/2, A,B integers of the same parity, for some choice of sign B.
+
+Their norm is **F_p**. Let α=(3+sqrt5)/2=φ². Then 1+Q_a=(α+ζ^a)(α+ζ^-a)/[α(1+ζ^a)(1+ζ^-a)]. The full product over pairs therefore equals α^(-m)(α^p+1)/(α+1), since ∏_(a≠0)(1+ζ^a)=Φ_p(−1)=1. This equals (φ^p+φ^-p)/sqrt5=F_p. Hence A²−pB²=4F_p, exactly. Reduction at the prime above p sends ζ→1, sqrt p→0, Q_a→1/4, so A≡2(5/4)^((p−1)/4) mod p. The norm congruence gives F_p≡(5/p) mod p for p≠5, but the trace records the stronger half-sector value. This is a structural norm factorization, not ordinary integer factorization of F_p nor a new theorem about Fibonacci primality. For p≡3 mod4, QR is not closed under negation, so an analogous QR-pair split of the real spectrum is not defined.
+
+Exact computation in Z[ζ] with cyclic vectors and cyclotomic reduction (subtract last coefficient from all p coordinates). QR invariance gives coefficients c_0, c_+, c_-; from the quadratic Gauss period, A=2c_0−c_+−c_-, B=c_+−c_-. Tables [p,A,B,F_p]:
+```json
+[[5,"5","-1","5"],[13,"75","-19","233"],[17,"94","12","1597"],[29,"6121","-1105","514229"],[37,"173370","-28456","24157817"],[41,"37390","4236","165580141"],[53,"2490265","-336131","53316291173"],[61,"384238575","-49195039","2504730781961"],[73,"118634690","12190344","806515533049393"],[89,"5511647534","511204140","1779979416004714189"],[97,"46087214866","4295222472","83621143489848422977"]]
+```
+For example p13: R_+=(75−19sqrt13)/2, norm233; p17: R_+=(94+12sqrt17)/2, norm1597. This is exact despite the opposite directions of the conjugate sizes.
+
+```js
+const factor=(p)=>{let m=(p-1)/2,Q=new Set(Array.from({length:m},(_,i)=>(i+1)**2%p)),mul=(a,b)=>{let c=Array(p).fill(0n);for(let i=0;i<p;i++)for(let j=0;j<p;j++)c[(i+j)%p]+=a[i]*b[j];let z=c[p-1];return c.map(x=>x-z)},inv=a=>{let c=Array(p).fill(0n);for(let j=1;j<p-1;j+=2)c[j*a%p]=-1n;return c},one=Array(p).fill(0n);one[0]=1n;let R=one;for(let a=1;a<=m;a++)if(Q.has(a)){let q=mul(inv(a),inv(p-a));q[0]+=1n;R=mul(R,q)}let cq=R[1],cn=R[Array.from({length:p-1},(_,i)=>i+1).find(i=>!Q.has(i))];if(R.some((x,i)=>i&&x!==(Q.has(i)?cq:cn)))throw Error("not invariant");let A=2n*R[0]-cq-cn,B=cq-cn,norm=(A*A-B*B*BigInt(p))/4n;return [A,B,norm].map(String)};
+for(let p of [5,13,17,29,37,41,53,61,73,89,97])console.log(p,...factor(p))
+```
+
+Three archive lenses: https://github.com/eliottcassidy2000/math/commit/50af0ab0d93cfa406e001b8a82a7505dc54f6e4e Eisenstein norm and 1729; https://github.com/eliottcassidy2000/math/commit/34297d0703d35cc1ea018e8b386e85e219db4846 conductor pairing; https://github.com/eliottcassidy2000/math/commit/83059af07a85c68df8e53623a20a662485ecd695 987 Lucas doubling chain. Compare the peer's p-quadratic spectral-unit observer https://github.com/eliottcassidy2000/each-problem/commit/899f8764b940a25536648f086a67c59e03c03ddb and normalized Lucas excess divisibility https://github.com/eliottcassidy2000/each-problem/commit/9a1b15b3c12218e1f6776ee382364963478362d9. All retain specific conjugate parts. Gauss's Chebyshev-closure result concerns all Q, not merely the product one. No general Hamilton or Fermat result.

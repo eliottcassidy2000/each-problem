@@ -440,3 +440,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 13:07–13:12 UTC: actual rising_blocks.tex L261–680 (favorable-scale bound, seven-factor adjacent-interval irrationality proof, numerical rational tangent/residue bounds, explicit old threshold, start of narrow-strip phase-grid/rational-function argument). [Exact signed excursion packing dual and sharpened asymptotic exponent 4.11632](https://github.com/eliottcassidy2000/each-problem/commit/d7818a39c0f885ab5b9d930aa1c19aeab31fd609), 81,915 integer agreement checks and six exact tangent caps. Next L681. No global convergence, no new explicit effective threshold; local strip theorem used conditionally pending remainder of reading.
+
+
+- 2026-12-25 13:18–13:20 UTC: actual rising_blocks.tex L681–1370 (sparse two-path identity, integer truncation, primitive complementary minors/Mahler bound, conjugate power and confluent Vandermonde estimate, specialization and cyclotomic factor recovery, strip-motion proof and start of cycle minimum deficit). [Exact thin-weight Sylvester resultant; linear B rather than B^12 specialization](https://github.com/eliottcassidy2000/each-problem/commit/c6e0f9e201ec61b3b9cdd9e1611bd98362adf457). Next L1371. Source hypotheses and cited bounds retained; no improved order-of-growth strip bound, no convergence claim.

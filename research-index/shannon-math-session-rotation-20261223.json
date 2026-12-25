@@ -2983,10 +2983,18 @@
       "output": "tournaments/shannon-transfer-372-signed-seam-endpoint-conservation-20261225.md",
       "commit": "1b68f09a69d8bf22dd17d84f195c8c334d68b09d",
       "proof": "Both named Hamilton endpoint vectors from diagonal and oriented seam currents; 5404 checks. Side track unique Collatz mode for all sublinear prefixes fc93b90138e282c13512e32646a87aaae476c9a2."
+    },
+    {
+      "index": 65,
+      "raw_index": 66,
+      "id": "opus:2026-03-06:S7",
+      "output": "tournaments/shannon-transfer-373-odd-pinned-self-flip-rate-20261225.md",
+      "commit": "686ed1dd1d419978ea0d8b035ff6742334403a71",
+      "proof": "Odd-order pinned self-flip lower bound matches quadratic exponent; direct Collatz prefix mode 10.2% b6abcdae234c7a31506c3da0a6d6b708b6bbb777."
     }
   ],
-  "next_index": 65,
-  "next_id": "opus:2026-03-06:S7",
+  "next_index": 66,
+  "next_id": "opus:2026-03-06:S8",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3015,6 +3023,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 66,
+  "raw_next_index": 67,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

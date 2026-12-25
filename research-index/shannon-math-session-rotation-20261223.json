@@ -2039,10 +2039,18 @@
       "output": "chan-pak/shannon-s298-two-width-all-target-primitive-preparation.md",
       "commit": "01dae271acf1b22c589094da71d7279dece95a8c",
       "proof": "All two-width sources m≥3 have primitive balanced exits with k=1 or 2; exceptional primes excluded by dyadic orbit, 158 checks."
+    },
+    {
+      "index": 5360,
+      "raw_index": 5365,
+      "id": "S299",
+      "output": "chan-pak/shannon-s299-two-slot-cycle-equality-local-obstructions.md",
+      "commit": "4671354c215e35c1c6f6b672f2b803285408f4d8",
+      "proof": "Exact two forbidden rooted patterns for a2 cycle-bound equality, matching-one formula; 22890 checks. Pinned manifest next row 5366 is S302; S300/S301 not identifiable in pinned inventory or current search; reconcile if found."
     }
   ],
-  "next_index": 5360,
-  "next_id": "S299",
+  "next_index": 5361,
+  "next_id": "S302",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2071,6 +2079,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5365,
+  "raw_next_index": 5366,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

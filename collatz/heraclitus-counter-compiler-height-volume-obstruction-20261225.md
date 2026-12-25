@@ -19,7 +19,7 @@ Indeed sum the odd count at X/2^j over j≤log₂ X. For j≤(log₂ X)/2, the l
 A faithful perpetual increment compiler has distinct positive checkpoints x_1,x_2,… lying chronologically on one actual Collatz orbit. Define X(M)=max_{n≤M} x_n. Necessarily
     M≤C X(M)^θ/(ln X(M))^κ,
     hence X(M)≥c M^(1/θ)(ln M)^(κ/θ)
-for all sufficiently large M, by first dropping the log factor to bound ln X from below, then substituting it back. Numerically 1/θ=1.03585666… and κ/θ≈.36898. This excludes every encoding with X(M)=O(M^a(ln M)^b) where a<1/θ, or a=1/θ and b<κ/θ. In particular **any finite bank of affine charts is impossible even with arbitrary unbounded macro lengths**. This is independent of Hardys finite identity-DAG argument and stronger precisely in the linear-chart case.
+for all sufficiently large M, by first dropping the log factor to bound ln X from below, then substituting it back. Numerically 1/θ=1.03585676… and κ/θ≈.36898. This excludes every encoding with X(M)=O(M^a(ln M)^b) where a<1/θ, or a=1/θ and b<κ/θ. In particular **any finite bank of affine charts is impossible even with arbitrary unbounded macro lengths**. This is independent of Hardy’s finite identity-DAG argument and stronger precisely in the linear-chart case.
 
 More generally suppose an adaptive compiler uses some high-growth charts as well as a finite family satisfying x_n=O(n^a(ln n)^b) on the low chart visits (a>0). Among the first M increments the number whose checkpoint lies in those low charts is
     O(M^(aθ)(ln M)^(bθ−κ)).

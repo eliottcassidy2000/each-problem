@@ -1,0 +1,31 @@
+# Transfer 462 — all-order classification of nonzero H1 tournaments by a unique carousel quotient
+
+Source [KPS S43](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L67249-L67280) asks for a global structural characterization of b1=1 to support the good-deletion premise. We get such a characterization, independent of the still-open deletion bound.
+
+## Theorem
+A tournament has integral H1=Z iff it is a substitution into an odd carousel R_(2m+1), m≥1, with arbitrary nonempty tournament blocks. Its canonical blocks are exactly the equivalence classes of the relation x~y iff x=y or their connecting arc is in no live cyclic triangle. The quotient and its cyclic order (up to rotation) are intrinsic.
+
+Proof. Use the [triangle-component presentation](https://github.com/eliottcassidy2000/each-problem/commit/f33e5a2cffed5a35b252131806cce4246d0b2593) and [rank-one four-site proof](https://github.com/eliottcassidy2000/each-problem/commit/985a5bee218ae828d2c88efb75a5349ad550327a). When H1=Z there is exactly one live component L. A vertex outside any triangle of L is mixed toward that triangle (otherwise cone-kills it), and forms a cyclic triangle in L with exactly two of its sites.
+
+Transitivity of ~: if x~y and y~z but x,z belong to a live triangle, then y is outside that triangle and its new live triangle uses two of the three old sites. At least one is x or z, contradicting the relation. Thus ~ partitions the vertices.
+
+For x~y, z outside their class, the edge xz is live, so choose a live triangle on x,z. The vertex y cannot lie in it and its newly formed live triangle cannot use x. It therefore replaces x, retaining the opposite edge of the triangle and exactly x's orientation to z. Hence x and y have identical orientation to every outside vertex: canonical classes are modules.
+
+Every arc of the quotient lies in a live triangle; every cyclic quotient triangle is live because its lift shares an arc with an already live triangle. No quotient triangle has a cone. Consequently both out- and in-neighborhoods of any quotient vertex are transitive: a cyclic triangle contained in either would have that vertex as a cone.
+
+Fix quotient root v. Order its out-shore A_1→…→A_p and in-shore B_1→…→B_q in transitive order. By the binary rooted cocycle of transfer 458, w(A_i→B_j)=1 on all crossing arcs in that direction, and w=0 on other arcs. Its transitive triangle equations imply that each row of A→B contacts is a prefix: if j<l with B_j→A_i→B_l, then the transitive triangle B_j,A_i,B_l would violate w(B_j,A_i)+w(A_i,B_l)=w(B_j,B_l). The prefix lengths r_i are nondecreasing: if i<h has A_i→B_j→A_h, then the triangle A_i,B_j,A_h would likewise violate the equation. They are strictly increasing because every arc A_i→A_h belongs to some live triangle, whose third vertex must be in B and separate the two rows. Likewise the B columns are distinct, by the identical argument using cycles through their mutual arcs. Each row has positive length and each column at least one incident A→B arc, since every root arc is live. In particular r_p=q. Strict rise of positive r_i≤q gives p≤q; distinct neighboring B columns force every threshold 1,…,q−1 to occur, together with q, giving p≥q. Hence p=q=m and r_i=i. This is exactly the carousel R_(2m+1) in cyclic order (v,A_1,…,A_m,B_1,…,B_m), where a vertex beats the next m sites. The formula also proves that its automorphism group consists of rotations: fixing v forces both transitive shore orders.
+
+Conversely every carousel has transitive shores and every arc belongs to a cyclic triangle (for a forward displacement s∈[1,m], take the site at displacement m+1 from the tail). No cyclic triangle is cone-killed. H1=Z by the rank-one theorem. Arbitrary substitution preserves H1 by [Transfer 456](https://github.com/eliottcassidy2000/each-problem/commit/a2c90b802e4ad9a29d61d106d96cd66f935a13e0). External triangle lifts are precisely live, while interior triangles are cone-killed, proving uniqueness of the blocks and the stated intrinsic relation.
+
+## Enumerating every positive-H1 type
+Write A(x)=sum_{j≥1} a_j x^j for A000568, the number of tournament isomorphism classes on j sites. The generating function of positive-H1 isomorphism types is exactly
+
+sum_{q≥3 odd} (1/q) sum_{d|q} φ(d) A(x^d)^(q/d).
+
+This is weighted necklace Burnside: canonical block names are cyclically ordered, rotations are the only quotient automorphisms, and repeated colors require identical internal isomorphism types. For labelled board counts the corresponding exponential generating function is sum_{q≥3 odd} B(x)^q/q, where B(x)=sum_{j≥1}2^binom(j,2) x^j/j!. This follows by choosing a named ordered block partition and dividing by the free q rotations on nonempty disjoint named blocks.
+
+Replay: the complete 6,880-type eight-site bank has 119 positive types. Their canonical quotient orders 3,5,7 occur 104,14,1 respectively; every cross-class arc is uniform and every quotient regular. The proof applies at every order and over every field.
+
+A prime tournament has H1≠0 precisely when it is an odd carousel (including order three). Every remaining prime, and every substitution whose top quotient is not a carousel, has H1=0. This makes the good-vertex problem more concrete: on a prime noncarousel parent, bound the number of vertex-deleted cards whose canonical top quotient is a carousel. It does not itself establish the bound three or H2 vanishing.
+
+Three archive lenses: [drag(12) ladder/free-rider mechanism](https://github.com/eliottcassidy2000/math/commit/829b774c31a44780e1ec9c2102807bd4f4382b49) motivates collapsing internal spectator blocks; [one tightener useless at every scale](https://github.com/eliottcassidy2000/math/commit/754c876684b73e6c27f4dc4a1a74b2b1ad419364) distinguishes single-module changes from quotient changes; [relation-code marginal matching](https://github.com/eliottcassidy2000/math/commit/0f9d8ceeb4445daa2c9569b5c01224bd2c4e96df) keeps joint named contacts. Hardy's [rooted partial TT-star quotient](https://github.com/eliottcassidy2000/each-problem/commit/4476f40a24c279487fb27ffaa433776d008d4bcb) gives a related integral rooted observer; the all-live case here forces the unique staircase after quotienting nonlive arcs.

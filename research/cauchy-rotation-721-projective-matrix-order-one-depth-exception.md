@@ -1,0 +1,28 @@
+# Exact projective matrix clocks: one special dyadic squaring, not a spectral trichotomy
+
+Transfer 721, [S116n22](https://github.com/eliottcassidy2000/math/commit/7a84521cb023192a10b420d1c0a0e8255c7d7ed6), treats real eigenvalues, Jordan blocks and complex rotation planes as one mutually exclusive arithmetic trichotomy. These are distinct notions; complex eigenvalues can themselves have nontrivial Jordan blocks, and real stability depends on modulus, not merely eigenvalue type. A literal finite arithmetic alternative is the complete lifting formula for the order of an arbitrary unit-determinant-in-valuation two-site matrix over prime powers.
+
+Let A∈GL₂(Z_p), m its projective order on reduction mod p, and define
+    d(B)=min(v_p(B₁₂), v_p(B₂₁), v_p(B₁₁−B₂₂)).
+This is the exact scalar-agreement depth; d=∞ for a scalar. It is invariant under integral invertible conjugation (the condition B scalar mod p^s is invariant). Put s=d(A^m)≥1. For any n not divisible by m, d(A^n)=0. For n=mk, k≥1, the following is exact:
+
+- odd p, or p=2 with s≥2: d(A^(mk))=s+v_p(k);
+- p=2, s=1: for odd k, d=1; for even k,
+      d(A^(mk))=1+τ+v₂(k/2),   τ=v₂(tr(A^m)).
+- if s=∞ the return is already scalar; if τ=∞ in the second case, every even multiple of m is scalar.
+
+**Proof.** For any finite s≥1 write B=A^m=uI+p^s C, with u a scalar unit and C nonscalar modulo p. For a power coprime to p the first nonscalar binomial term has valuation s and all higher terms vanish at precision s+1. For the pth power the nonscalar term p^{s+1}u^{p−1}C is the first at precision s+2 if p is odd (the last term has valuation ps≥s+2), or s≥2 at p2. It therefore raises d exactly one. The sole exceptional operation is squaring at p2,s=1. Cayley–Hamilton B²=tr(B)B−det(B)I gives d(B²)=s+v₂(tr B), exactly, because scalar parts cancel in the three marked coordinates. Here tr B is even and afterwards depth is at least 2 unless scalar exactly. Repeat the ordinary law. This shows that all subsequent lifting is fixed by one depth and (in the exceptional case) one trace valuation.
+
+Equivalently the exact projective order mod p^a is m p^max(0,a−s) in the ordinary cases, or at p2,s=1 it is m for a=1 and m·2^(1+max(0,a−1−τ)) for a>1 (if τ=∞ interpret max as zero). CRT takes the lcm of the independently computed local orders. The exceptional extra delay really is arbitrary: A=[[1,2],[0,2^τ−1]] at p=2 has m=1,s=1, trace 2^τ, exact agreement depth τ+1 upon squaring. It can remain at order two for arbitrarily many precision levels even though it is not scalar at precision two. The variant with bottom-right −1 has exact scalar square.
+
+## Sharp maximum order by prime power
+
+Over F_p, a nonscalar two-by-two invertible matrix has projective order dividing p−1 (two distinct split eigenvalues), dividing p+1 (nonsplit eigenvalues), or equal p (nontrivial Jordan block with repeated eigenvalue). This follows from the ratio of the two eigenvalues in the first two cases (norm-one ratio in the nonsplit case), and from powers of 1+nilpotent in the third. Thus at odd p the maximum mod p^a is (p+1)p^(a−1). It is attained: choose a lift A of multiplication by a primitive element of F_(p²), so m=p+1. The commuting perturbation A(I+ptA) changes the first projective coefficient of A^m modulo p² by a nonzero scalar times tA mod p. At most one t mod p cancels, hence choose s=1 and apply the formula. This is an existence argument over the full ring, not a claim that an arbitrary matrix attains the bound.
+
+At p2 the maximum is 3 for a=1, 6 for a=2, and **2^a for a≥3**. Indeed m∈{1,2,3}; the first two cases are bounded by 2^a, attained by the upper shear [[1,1],[0,1]]. When m=3 and s=1 the C in B=uI+2C commutes with A, so mod2 it belongs to the F4 centralizer of the irreducible reduction A. Its nonscalar residue has trace1, making τ≥2. Thus its order is at most 6 for a=2 and 3·2^(a−2) thereafter, less than 2^a. If s≥2 the ordinary formula gives the same bound. At a=2 use the order-three lift A₀=[[0,−1],[1,−1]] and A=A₀(I+2A₀); the cube is nonscalar mod4 by the nonzero first perturbation, giving order6. At a=1 an order-three element exists. The peer's [exact order-four Cayley obstruction](https://github.com/eliottcassidy2000/each-problem/commit/9cec6213b4c3702a43ab2f7c7568a60ac8b554d8) concerns a different rational class with odd determinant valuation, hence no unit-determinant lattice representative; the 2-adic shear of order 2^a here is a finite-level order, not an exact order-four element of PGL₂(Q₂).
+
+## Replay and transfer
+
+Enumerate every invertible 2×2 residue matrix modulo 16,9,25, compute its projective order by successive modular multiplication until both off-diagonals and diagonal difference vanish, and compare the formula starting with the first scalar return mod p and truncated s,τ. 24,576 + 3,888 + 300,000 = 328,464 exact integer tests, maxima 16,12,30 respectively. Truncating depth at precision a is sufficient for the formula there.
+
+Three archive roots: [projective versus affine Frobenius clocks](https://github.com/eliottcassidy2000/math/commit/3991bfbf9733a92d2af4116e5702d47cbd22647f) keeps scalar and genuine motion distinct; [two Jordan Pascal Smith budgets](https://github.com/eliottcassidy2000/math/commit/2ce0386602f1410d3408b8ad61327011f32c8eeb) tracks actual coefficient valuations rather than matrix size; [disjoint-pair Jordan clock](https://github.com/eliottcassidy2000/math/commit/2db7ddba7270e90aa7269e669bbdb5e1c60d7d3c) distinguishes equal-rank observables via their return structure. This is a finite scalar-return theorem, not a proof that eigenvalue type determines ordinary automorphism towers, that a local Frobenius chart supplies a global absolute shtuka, or that Collatz converges.

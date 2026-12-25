@@ -20,7 +20,7 @@ P_4(n) = (n)_5 2^12/5 + (n)_6 2^14/18.
 ```
 The next layer consists of single 7, 5+3, and 3+3+3. Formula gives:
 ```
-P_6(n)=(n)_7 2^24/7 + (n)_8 2^26/15 + (n)_9 2^30/162.
+P_6(n)=(n)_7 2^24/7 + (n)_8 2^24/15 + (n)_9 2^30/162.
 ```
 This is a high-relative-precision compiler: fixed requested relative exponential depth needs only a finite support bank, unlike an exact count which needs all partitions. It makes no claim that a particular leading binary prefix is always certified (a carry across a dyadic boundary may spoil it). The corrected relaxation denominator is M/gcd(M,2), proven in transfer 890, not the odd part of M in general. This provides two distinct resource bounds: exact high-relative-precision arithmetic and low-bit extraction.
 

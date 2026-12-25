@@ -2575,10 +2575,18 @@
       "output": "tournament-cycles/shannon-s321-wrapped-triangle-real-root-count-and-cauchy-zero-law.md",
       "commit": "5d540c6a5f5c0822a54eed28dcfd47b2b73cc1be",
       "proof": "Exact real-root count one/two, complex Cauchy limit for full wrapped triangle packing polynomial"
+    },
+    {
+      "index": 14,
+      "raw_index": 14,
+      "id": "kind-pasteur:2026-03-05:S14b",
+      "output": "tournament-cycles/shannon-s322-matched-wrap-stock-zero-curve-and-root-gap.md",
+      "commit": "62e218aec3c274397d98be91d4ba100f15811ac1",
+      "proof": "Matched-stock explicit zero curve, uniform root phase measure and positive smallest-root gap"
     }
   ],
-  "next_index": 14,
-  "next_id": "kind-pasteur:2026-03-05:S14b",
+  "next_index": 15,
+  "next_id": "kind-pasteur:2026-03-05:S15",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2607,6 +2615,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 14,
+  "raw_next_index": 15,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -665,3 +665,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 324/5415 · index 4969 · 2026-10-31 main S124 (pinned 7aa86d85) · 3a825de0fba50842e721c73fbfc4285caab0ae01 · exact transitive-deletion dyadic pair weights, one-crossing tariff, strong n>=5 minimum gain>=6; 192410 marked pairs and 28671 one-crossing controls. Slack 1798164839.886319.
 
 - 325/5415 · index 4970 · 2026-10-31 main S125 (pinned 7aa86d85) · 07dc841312da6630059a2d0a870a3d0e92879d1e · rooted forest apex tomography, exact integer square read, missing-pair unsigned incidence rank and Smith factors, 1096 graphs and 5400 withheld entries. Slack 1798165152.478229.
+
+- 326/5415 · index 4971 · 2026-10-31 main S126 (pinned 7aa86d85) · 4a7ddde0e59932151f71390833d421a6e2bea074 · exact cyclic Rule150 transient, rank, preimage and period laws on dyadic norm-circle families, 64 cyclic rings and 321 polynomial checks. Slack 1798165254.784399.

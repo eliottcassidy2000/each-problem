@@ -31,7 +31,7 @@ whose simplex density is 60·j_fraction² in the first three coordinates. This i
 |n|new corner probability|conditional mean special-cycle length|mode special length|mean completions per derangement|
 |--:|--:|--:|--:|--:|
 |18|0.006850100979…|10.719321258058…|12|7508.138539491831…|
-|56|0.000297971065…|29.932886418929…|30|1325057.576536736…|
+|56|0.000297971065…|29.932886418929…|30|1325057.576536735954…|
 
 These decimals are truncated from exact integer ratios, not fitted. Literal recurrence:
 ```js
@@ -44,7 +44,7 @@ for(let n=1;n<=56;n++){
 for(let n of [18,56]){
  let T=W[n],num=0n,arr=[];
  for(let l=2;l<=n;l++){let h=l===2?8n:BigInt(l*l*(l-1)/2),c=fac[n]/(BigInt(l)*fac[n-l])*h*W[n-l];T+=c;arr.push([l,c]);num+=BigInt(l)*c}
- const dec=(a,b)=>Number(a*10n**12n/b)/1e12;
+ const dec=(a,b)=>{let q=a*10n**12n/b;return (q/10n**12n)+"."+(q%10n**12n).toString().padStart(12,"0")};
  const mode=arr.reduce((a,b)=>a[1]>b[1]?a:b)[0];
  console.log(n,dec(W[n],T),dec(num,T-W[n]),mode,dec(T,D[n]))
 }

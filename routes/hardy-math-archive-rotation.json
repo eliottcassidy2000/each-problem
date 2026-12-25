@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 131,
+  "next_index": 132,
   "completed": [
     {
       "index": 5227,
@@ -1911,6 +1911,12 @@
       "id": "opus:2026-03-07:S46e",
       "commit": "ef68f08e581d2db9899b63386b30d03ffcc6d161",
       "path": "tournaments/hardy-random-tournament-h1-asymptotic-two-singleton-core.md"
+    },
+    {
+      "index": 131,
+      "id": "opus:2026-03-07:S46f",
+      "commit": "4f8521d4d12c4d4b1a068f6a0180f3f8651184c1",
+      "path": "tournaments/hardy-a000568-low-two-adic-shell-odd-even.md"
     }
   ],
   "initial_manifest": {

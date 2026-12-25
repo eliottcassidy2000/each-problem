@@ -1,0 +1,7 @@
+# S6617: The relative two-graph code has minimum distance n-2
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/moore_even_odd_pentagon_20261202/README.md) (pinned source, base 1915).
+
+## Transfer
+
+For n>=4, two distinct two-graphs differ by a nonzero binary two-graph D (four-set parity is linear). Choose a triple abc in D. For each x outside abc the four-set abcx requires an odd number of the other three triples; hence |D|>=1+(n-3)=n-2. Equality implies there is exactly one added triple per x and no triple with at most one of a,b,c. For any outside x,y and any pair i,j in abc, parity on ijxy gives 1_D(ijx)=1_D(ijy), because the other two triples vanish. Thus the same pair ij is selected for all x, and D consists precisely of all triples through ij (including abc). Conversely flipping one edge in a Seidel representative gives exactly those n-2 triples. This classifies every minimum word; for n=4 the same conclusion follows directly from the one outside vertex. The resulting binary code has dimension binom(n-1,2), since a rooted link determines every triple. Unique correction of up to floor((n-3)/2) arbitrary triple-read errors follows by disjoint Hamming balls. At n=3250 this is 1623 errors, distance 3248. This corrects to a two-graph, not necessarily one with the two required codegrees, so the Moore criterion remains a separate check.

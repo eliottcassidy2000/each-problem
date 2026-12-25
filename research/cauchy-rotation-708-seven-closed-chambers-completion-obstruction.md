@@ -1,0 +1,24 @@
+# Seven forced-arc-closed chambers, but no seven-path completion
+
+Chronological transfer 708, [S116n9](https://github.com/eliottcassidy2000/math/commit/5e58849ecd43b2d0aa5ddb8baf2db9e61ae75df7), claimed a seven-chamber subcomplex is topologically forbidden. The known H=7 obstruction is a tournament constraint, not a ban on choosing seven closed simplices in the cube. This is a sharper separation: even consistency and closure under all forced arcs do not imply realizability as the full path set.
+
+Given a family C of named permutations, let F(C) be all consecutive ordered arcs in them. If there is an opposite pair, no tournament can contain C. Otherwise all completions of F contain C. A permutation lies in their intersection exactly when every one of its consecutive arcs lies in F: if an arc is forced opposite it cannot appear, and if unassigned, orient it backward. Thus closure Cl(C)=Hamilton paths of F is the exact intersection of every completion's Hamilton set, not necessarily the set of some completion.
+
+For an outsider path not already contradicted by F, forbid it by a clause saying at least one of its missing arcs is oriented opposite the path. These clauses together are a necessary and sufficient finite Boolean completion criterion; closure only rules out empty clauses.
+
+## Minimal seven-chamber witness
+
+On sites 0..4 take C={01234,12340,12403,14023,23401,34012,40123}. F contains all forward arcs except that 4→0 is backward and {1,3} is unassigned. Its nine arcs are 01,02,03,40,12,14,23,24,34. Exactly the seven permutations in C use only these arcs. This can be checked by scanning all 120 permutations; more directly, the two completions have path sets:
+
+- 1→3: C together with 13402,24013, total 9.
+- 3→1: C together with 02314,03124,23140,24031,31240,31402,40231,40312, total 15.
+
+The intersection is C, but the outsider 13402 requires 1→3 and 02314 requires 3→1. Excluding both imposes contradictory unit clauses. This is minimal **in vertex order for a seven-member witness**: the 64 labelled order-four boards have at most five Hamilton paths (direct permutation census). There is no contradiction with forbidden H=7.
+
+## Unlimited products
+
+Both the starts and ends of the seven named paths cover all five labels. On r ordered blocks take C_r to be every concatenation of one member of C in each block. Then all cross arcs between *successive* blocks are forced forward, since endpoints vary independently. For non-successive blocks none of the cross arcs is forced by consecutive path membership. To get the exact product spectrum of completions, explicitly impose those remaining cross arcs forward as an additional partial-orientation constraint G_r. The Hamilton sets of G_r are exactly C_r because a spanning path cannot return to an earlier block. Thus G_r has 7^r paths and exactly r unresolved arcs, and its completions have precisely 9^(r−k)15^k paths with multiplicity binom(r,k), k=0..r. This distinction matters: F(C_r) itself need not be G_r for r≥3, but its path set is still C_r since F(C_r)⊆G_r and C_r⊆paths(F(C_r)). In **any** completion of F(C_r), whether or not nonconsecutive block arcs are forward, at least 9^r paths exist by concatenating the completed block paths using the forced adjacent-block arcs. Equality attained by all-forward interblock completion with 1→3 in every block. Arbitrary transitive sink padding preserves the lower bound by extending each concatenation using the forced edges into the first sink and along the selected sink chain; the last-vertex coverage ensures each possible last label can enter the sink. This constructs an exponentially growing gap between forced closure and minimum realizable path count. It does not say 7^r is forbidden for arbitrary other tournaments.
+
+## Replay and connections
+
+Enumerate the 64 order-four boards and the 120 permutations; then the two five-site completions by literal adjacency checks. The new register has one binary uncertainty with two opposite unit clauses, not a topological impossibility in the unmarked permutohedron. [Rule30 forced-child codec](https://github.com/eliottcassidy2000/math/commit/ff7afde3b058397f6ae24a840f9e1c2c1514eb9b) keeps the unforced branch; [diamond capped incidence reads](https://github.com/eliottcassidy2000/math/commit/829beb7937fe30d73150d5b85f664f6241fdcccd) lose named arc adjacency; [three-chart minimum completion](https://github.com/eliottcassidy2000/math/commit/7061a693ba78332bbc90c293f010d3da66ccc736) similarly separates local admissibility from full extension. The peer's [single-fiber run formula](https://app.slack.com/archives/C0CR5PHT4LR/p1798198050170069) keeps mandatory/optional gaps; here all seven paths are mandatory and choosing a single optional arc forces additional paths. No new unrestricted Chan–Pak coverage claim.

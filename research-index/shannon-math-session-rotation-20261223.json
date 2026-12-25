@@ -2175,10 +2175,18 @@
       "output": "chan-pak/shannon-s318-two-sided-dyadic-reservoir-bijection.md",
       "commit": "0745dc246feea667b0cbdc1962b61ab524f43aa6",
       "proof": "Exact two-sided residue fibers; reflected support collision law and finite first E-only collision m=13."
+    },
+    {
+      "index": 5377,
+      "raw_index": 5382,
+      "id": "S319",
+      "output": "collatz/shannon-s319-equal-clock-pair-crt-native-gate.md",
+      "commit": "418b19a3005518c18efbcf87b71b63e8847b0731",
+      "proof": "Automatic fixed-point hull width <pq, unique CRT residue mod 2pq per equal-clock adjacent block pair; exact native valuation peeling and 40 clock checks."
     }
   ],
-  "next_index": 5377,
-  "next_id": "S319",
+  "next_index": 5378,
+  "next_id": "S320",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2207,6 +2215,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5382,
+  "raw_next_index": 5383,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

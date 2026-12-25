@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 124,
+  "next_index": 125,
   "completed": [
     {
       "index": 5227,
@@ -1869,6 +1869,12 @@
       "id": "opus:2026-03-07:S43b",
       "commit": "c933dc5c2ff4d3aad33151240bbd8715770cfbbb",
       "path": "tournaments/hardy-marked-run-palindrome-sharp-minus-one-multiplicity.md"
+    },
+    {
+      "index": 124,
+      "id": "opus:2026-03-07:S44",
+      "commit": "9b5af9574228f7e2d0530394a4ae53c0cbeae8c9",
+      "path": "tournaments/hardy-forward-specialization-exact-difference-ideal.md"
     }
   ],
   "initial_manifest": {

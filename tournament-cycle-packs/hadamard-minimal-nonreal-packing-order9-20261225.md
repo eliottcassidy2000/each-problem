@@ -1,6 +1,6 @@
 # First failure order of full odd-cycle pack real-rootedness is exactly nine
 
-The [eleven-site disproof](https://github.com/eliottcassidy2000/each-problem/commit/5d0333eeb903e9c19c826270614bc9dde0d0808d) descends by two literal vertex removals to a nine-vertex counterexample with out-neighbor bitmasks
+The [eleven-site disproof](https://github.com/eliottcassidy2000/each-problem/commit/5d0333eeb903e9c19c826270614bc9dde0d0808d) motivated a deletion-seeded local arc-flip search, which found a nine-vertex counterexample with out-neighbor bitmasks
 
 `[238,280,442,192,201,282,166,34,217]`.
 
@@ -8,7 +8,7 @@ The exact odd-cycle counts by length (3,5,7,9) are (21,71,184,84). Counting pair
 
 **I(z)=1+360z+150z²+16z³**, with discriminant **−67,938,912**.
 
-The intermediate order-ten counterexample has rows `[470,560,626,1015,896,401,562,326,70,417]`, polynomial 1+608z+233z²+24z³, discriminant −1,497,273,508. Both were independently reproduced by the literal DFS/pair/triple replay in the linked eleven-site note (replace the rows).
+An order-ten counterexample from the same search has rows `[470,560,626,1015,896,401,562,326,70,417]`, polynomial 1+608z+233z²+24z³, discriminant −1,497,273,508. Both were independently reproduced by the literal DFS/pair/triple replay in the linked eleven-site note (replace the rows).
 
 ## Minimality proof, without a census
 

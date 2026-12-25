@@ -1,0 +1,16 @@
+# Transfer 852 — Integral S/A read loses the half-period bit only at scalar phases
+
+Source: https://github.com/eliottcassidy2000/math/commit/b89cce6b04baad39b46297f5d75350621f81a4f0 (S90bp). The symmetric/antisymmetric decomposition is rationally invertible, but not integrally neutral. The following works for every odd metallic parameter a.
+
+Let R=Z[α] with α²=aα+1, conjugate β=a−α. Write α^n=u_n+v_nα. The trace and antisymmetric coefficient are L_n=2u_n+a v_n, F_n=v_n, so (u,v)→(L,F) has Smith factors 1,2. The full power sequence modulo 2^r has least period 3·2^(r−1) for r≥1, and the simultaneous (L_n,F_n) sequence has the same period. However individual observations at the scalar phases lose the half-period bit for r≥3. Such collisions preserve the norm sign.
+
+Proof. Mod2, α generates F4^*, order3. α³=a+(a²+1)α has α-coefficient ≡2 mod4, hence order6 mod4. α⁶=(a²+(a²+1)²)+a(a²+1)(a²+3)α≡5 mod8 because a is odd. Thus α⁶=1+4w, w≡1 mod2 in the rank-two ring. Inductively squaring gives α^(3·2^(r−2))=1+2^(r−1)w_r, w_r≡1 mod2, for r≥3. This is nontrivial mod2^r, and squaring kills it there; the order statement follows by induction. The kernel of the linear S/A read mod2^r is {0,2^(r−1)} in scalar direction. Equality at n=0 permits a half-period ambiguity, but the shift preserves the read iff α^n mod2 is scalar, i.e. iff 3|n. For other n, the α coefficient changes by 2^(r−1), visible in F. Consequently the TRUE period of the simultaneous sequence is the full 3·2^(r−1) at every r, even though individual observations collide at the scalar phases. More precisely at r≥3, one third of exponents have a two-element observational fiber, all others are singletons: if α^m−α^n=2^(r−1) then m−n lies in the kernel of reduction to 2^(r−1), so it is the half-period, and the scalar condition above is necessary and sufficient. The fiber count is asserted for r≥3. The global-period proof for all r uses equality at every n, whose multiplication by α converts a nonzero scalar kernel into nonzero F. 
+
+Result: losing a factor 2 in the linear chart does not halve the clock. For r≥3 there are exactly (3·2^(r−1))/6 two-element fibers, the rest singleton, so 5/6 as many distinct joint reads as full states. Over all r, two consecutive reads recover the exact pair (u_n,v_n): v_{n+1}=u_n+a v_n, so u_n=F_{n+1}−aF_n. This is a two-observer correction, relevant to Parmenides's endpoint inverse https://github.com/eliottcassidy2000/each-problem/commit/9c2e9bdf26ffc8c46eaee427a98438278da150f7.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/61a2d8f2c59990a7d90871794b4e452c9486c3cf — kind-pasteur-2026-03-06-S18h: THM-028 BIBD cycle maximization, directed cycle analysis
+- https://github.com/eliottcassidy2000/math/commit/bbea064b8e582783723e995b27c6069c4f964142 — kind-pasteur-2026-07-18-S128c54: THM-1011 (VI) beat law + refutation of effective-LRC(13) collapse + session log
+- https://github.com/eliottcassidy2000/math/commit/6e611e5cf3af4849174fe7412d1ffef31c37b740 — opus-2026-07-01-S31: checkpoint - PSL2(7) tensor-LTC soundness (Part 1) + 11-core census-to-completion script (Part 2)
+
+Exact replay: 98112 states, odd a=1..31, r=3..11. Every predicted count and return checked.

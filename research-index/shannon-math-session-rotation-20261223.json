@@ -2431,10 +2431,18 @@
       "output": "pi-digits/shannon-radical-grid-repunit-rigidity-half-packing.md",
       "commit": "26923eade55754aed24a143ff7ef5cc9c2bc5174",
       "proof": "Unique phase full packing and exact half-packing off-phase for repunit-neighbor grids; finite phase radius and physical radical-clock half bound."
+    },
+    {
+      "index": 5409,
+      "raw_index": 5414,
+      "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+      "output": "pi-digits/shannon-all-prime-power-section-newton-filtration.md",
+      "commit": "c00f21c63363ca9b7009b217255f6bd088ee3241",
+      "proof": "General p^r-period mod p^e nonlinear section filtration and 56 exact panels; degree17 protected screen and two necessary 101 histograms."
     }
   ],
-  "next_index": 5409,
-  "next_id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+  "next_index": 5410,
+  "next_id": "dated-2026-12-22_stripped_decimal_period_fibers",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2463,6 +2471,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5414,
+  "raw_next_index": 5415,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

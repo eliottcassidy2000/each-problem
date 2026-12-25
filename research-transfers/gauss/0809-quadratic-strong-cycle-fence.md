@@ -1,0 +1,22 @@
+# Transfer 809: the odd-cycle cover head gives a finite rank fence for forbidden small Hamilton counts
+
+Source: https://github.com/eliottcassidy2000/math/commit/5e58849ecd43b2d0aa5ddb8baf2db9e61ae75df7
+
+The archived butterfly argument mixes pairwise-disjoint cycles with the first OCF coefficient. Use instead the ordinary odd-cycle cover identity H=1+sum_{nonempty disjoint odd-cycle packs}2^(number of cycles) (the archive's Grinberg–Stanley identity); in particular H>=1+2 sum_{odd k>=3} c_k. Every strongly connected tournament on n>=3 has c_k>=n−k+1 for 3<=k<=n, with an elementary proof. Any directed cycle C of length k<n can grow to a cycle of length k+1 through any specified vertex already on C: if an outside vertex has both incoming and outgoing contacts to C, insert it at a transition. Otherwise the outsiders split into those dominating C and those dominated by C. Strongness forces a dominated outsider u with an arc to a dominating outsider v. Replace a single vertex of C other than the specified vertex by u,v, joining the two ends of the remaining cyclic path. This yields the desired k+1 cycle. Every vertex starts in a triangle, since otherwise no edge can go from its out-neighbors to its in-neighbors and it cannot be strong. Hence every vertex lies on every length. In particular a strong induced n−1 board exists by taking an n−1 cycle; induction supplies n−k cycles there and at least one more through the removed vertex (base n=k gives a cycle).
+
+Thus for a strong board
+H >= 1 + 2 floor((n−1)^2/4).
+For any fixed H bound B this limits each nontrivial SCC to order <=1+2 sqrt((B−1)/2+1), so only finitely many core SCC types are relevant, independent of arbitrary singleton padding. For H<=21 the exact integer inequality excludes n>=8. An exact isomorphism census of strong boards up to seven gives:
+```json
+[[2,1,0,null,{}],[3,2,1,3,{"3":[2]}],[4,4,1,5,{"5":[4]}],[5,12,6,9,{"9":[8,258],"11":[97],"13":[68],"15":[76,40]}],[6,56,35,15,{"15":[8196,2050],"17":[16,8706],"19":[3074,321],"23":[12356,385,2056,260],"25":[8385,12866]}],[7,456,353,25,{"25":[131076]}]]
+```
+Each row is n, total tournament isomorphism types, strong types, minimum strong H, and masks for every strong H<=25. To replay, begin with the singleton. Extend every representative with each of 2^(n−1) attachment patterns. Canonicalize by placing vertices in increasing outdegree blocks and minimizing the lexicographic pair bitmask over permutations within each block (1 means i->j for i<j). This is complete since any isomorphism preserves the score classes and each n-board deletes to a previously represented (n−1)-board. Test strongness by reachability from all vertices; compute H by endpoint subset DP. The lists have 1,2,4,12,56,456 representatives at n=2..7.
+
+The strong counts <=21 are {3,5,9,11,13,15,17,19}; n7 contributes none. Ordinal decomposition multiplies H over its SCCs; singleton components contribute 1. Products <=21 of the displayed values introduce no other value (only 3·3=9 or3·5=15, aside from 1). Consequently 7 and 21 are both globally forbidden, independently of the moment/cuboid metaphor, with a small finite proof using the quadratic cycle fence. All other odd heights <=21 occur. The odd-cycle lower bound gives a general finite algorithm for any fixed height, not a universal Chan–Pak theorem.
+
+Peer bridge: Littlewood's minimum-triangle chain and fixed overlap-debt bounds likewise convert a local cycle budget into a size-limited core, while our bound uses all odd cycle lengths rather than just triangle overlaps.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff — kind-pasteur-2026-11-13-S27: checkpoint (pre-audit) - THM-5152 the 3-adic chart class (Session 312) omits 7, 21, 31, 35, 53, 113, 127, 149, 173, 181, 203, 217, 251, 263, 277, 287, 341, 343 at every order (Busch + heredity; order <= 11 computed; P1 CONFIRMED), HYP-9679, SELECTION_MAP from three repository sweeps. Chan-Pak OPEN.
+- https://github.com/eliottcassidy2000/math/commit/6d79074772d2452c6bd91bcec3f5f69ed7e648d1 — opus-2026-07-05-S78: HYP-4107 the l >= 7 spread residual CLOSED (pigeonhole + height-forcing >= 14r + citation-margin 1/6 multi-far window; numeric floor 3/19; lift-rigidity quantifier map complete) + logs
+- https://github.com/eliottcassidy2000/math/commit/fba47a53caea255664201095f651a683fd15ff98 — codex-2026-05-31-S421: add LRC two-mode adic recursion

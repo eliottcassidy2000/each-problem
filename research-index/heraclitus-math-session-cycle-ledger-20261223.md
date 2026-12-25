@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **102/5413**. Next **904**, raw905, opus:2026-03-22:S174, source f8302ff26e40d63826a7dab76638d7818be3b5ee (pinned manifest line 907).
+Completed **104/5413**. Next **906**, raw907, opus:2026-03-22:S176, source bbf953fb21378a22384bcf2c3a706c4ddb482e36 (pinned manifest line 909).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -222,3 +222,5 @@ Completed **102/5413**. Next **904**, raw905, opus:2026-03-22:S174, source f8302
 |102|903|[S173](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd)|[Arbitrary-order raw packing coincidences, distinct Hamilton heights](https://github.com/eliottcassidy2000/each-problem/commit/7f99fd12f6719a71e3a30234fd3f3f3393b720ca)|
 
 |103|904|[S174](https://github.com/eliottcassidy2000/math/commit/f8302ff26e40d63826a7dab76638d7818be3b5ee)|[Sharp ninth-site nonreal cycle-gas zero; exact one-return odd projection](https://github.com/eliottcassidy2000/each-problem/commit/bf5be5bd62953f81146e19a00116254348257355)|
+
+|104|905|[S175](https://github.com/eliottcassidy2000/math/commit/3e6397780eea1406409fb94a60a0810ed2c7483b)|[Actual staircase reflection cover, projective normal link and face-orbit polynomial](https://github.com/eliottcassidy2000/each-problem/commit/32f0a369ed15ce8ffb41a6e034af9876447a99ba)|

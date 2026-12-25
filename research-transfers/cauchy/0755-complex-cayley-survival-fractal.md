@@ -1,0 +1,22 @@
+# Transfer 755 — Complex Cayley charts, flat metric, and an exact powering-survival fractal
+
+Source [Opus S90aw](https://github.com/eliottcassidy2000/math/commit/6edfe87edb49c9a5693ada27a747f372fd63f0ef) describes a complex rapidity chart as a Poincare disk. The right distinction produces a sharp new dynamical theorem.
+
+The group F(w,v)=(w+v)/(1+wv) on the complex sphere minus {−1,1}, with its natural pole values, is isomorphic to C* via Q=(1+w)/(1−w). It is not a group on the open unit disk: e.g. w=v=3i/4 gives modulus >1. The disk corresponds to Re Q>0; the principal rapidity z=(1/2)Log Q maps the disk biholomorphically onto the flat strip |Im z|<pi/4. The metric |d(atanh w)|=|dw|/|1−w²| is flat (a pullback of Euclidean length), and is incomplete at the finite-distance circular boundary away from ±1. It is not the complete negative-curvature Poincare metric 2|dw|/(1−|w|²). The universal-cover rapidity space of the full punctured sphere is C, with period pi i; its flat quotient is a cylinder.
+
+## Exact survival theorem
+
+Let m>=2 be an integer. Iterate the formal-group power [m], i.e. Q↦Q^m, starting inside the disk. Normalize the initial phase t=Arg Q/(2pi)∈I=(−1/4,1/4). Let E_j consist of phases for which the first j iterates also stay inside the disk. Then
+|E_j| = (1/2)(B_m/m)^j,
+where
+B_m = m/2 if m≡0 mod4,
+B_m = 2 floor((m−1)/4)+1 otherwise.
+The infinite survivor set has Hausdorff dimension log B_m/log m in phase. In the complex disk its dimension is 1+log B_m/log m, since the log-radius is free. All statements concern the genuine complex powering map, not the translation that lists all successive natural powers.
+
+Proof. Staying in the disk is exactly m^l t mod1∈I for l=1,...,j. Preimage branches are f_a(t)=(a+t)/m for integer a. When m is not divisible by four, the branches lying fully inside I are exactly |a|<=(m−1)/4. All others are disjoint from I up to endpoints; therefore E_j is a union of B_m^j disjoint open intervals of length 1/(2m^j). For m=4a, there are 2a−1 full branches and two half branches at ±a. Split I into its positive and negative halves. From either initial half, exactly a inverse branches map each target half into it: central branch preserves the sign, the a−1 interior offsets can receive either sign, and the boundary branch receives only the opposite sign. Thus the two-state transfer matrix has all entries a and constant row sum 2a=B_m. Iterating gives 2 B_m^j half intervals of length 1/(4m^j), up to the finitely many removed partition points. Measure is unchanged.
+
+For dimension, the closures of these intervals form a finite graph-directed similarity construction with contraction 1/m and B_m choices at every vertex. Direct cover gives dimension <= log B_m/log m; uniform branch weights B_m^(-j) give the reverse bound by the mass-distribution estimate (any interval of length O(m^(-j)) meets only O(1) level-j equal-size grid intervals with disjoint interiors). Removing the countable endpoint preimages does not affect positive dimension. When B_m=1, the open survivor is just t=0 with dimension zero. The full complex set is locally smoothly equivalent to R times the phase set on compact charts; the same interval cover and product measure with one-dimensional Lebesgue prove the stated dimension. In particular m=2 and m=3 have no nonreal infinite survivor, whereas m>=4 admits a positive-dimensional phase fractal. This is an explicit kind of local-to-global reachability failure: finitely many admissible iterations leave a substantial band, infinite admissibility is much more restrictive.
+
+Exact replay: integer endpoints scaled by 4m^j for 2<=m<=32, 1<=j<=4 give 124 matching interval measures; no floating-point interval predicates. The proof holds for arbitrary m and depth.
+
+Archive lenses: [two-circle certificate](https://github.com/eliottcassidy2000/math/commit/66886988f17d8968664eb91d559cd742cc21bbd5), [first contact versus phase chart](https://github.com/eliottcassidy2000/math/commit/5ff00cbde10f61f4650731a980e965bb9cf8a3c), [residual-window isolation](https://github.com/eliottcassidy2000/math/commit/0be63cfa6bd5b8628b9d816a9e2390bce6a2f2b0). Compare the peer [odd-radix Kaprekar cycles](https://github.com/eliottcassidy2000/each-problem/commit/45c9974f3f606bd67b80674053a884dcb623ceca), also an exact doubling action modulo sign but on a finite gap coordinate. Here the right-half-plane condition yields a hole in the phase action and a survivor fractal. This does not imply a Collatz descent theorem or a tournament extremal result.

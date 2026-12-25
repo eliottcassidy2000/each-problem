@@ -2975,10 +2975,18 @@
       "output": "tournaments/shannon-transfer-371-drt-cross-shore-spectrum-20261225.md",
       "commit": "fe6ba93fc5f18dc917434e1fc4f3e5ad30b63cd0",
       "proof": "Exact cross-interface singular polynomial from deleted adjacency spectrum, uniform full rank a(a+1)<2N; direct Collatz minus-one duration crossover 75d08e655acaf6ac6c8789d6e7c2ab9f957653dd"
+    },
+    {
+      "index": 64,
+      "raw_index": 65,
+      "id": "opus:2026-03-06:S6",
+      "output": "tournaments/shannon-transfer-372-signed-seam-endpoint-conservation-20261225.md",
+      "commit": "1b68f09a69d8bf22dd17d84f195c8c334d68b09d",
+      "proof": "Both named Hamilton endpoint vectors from diagonal and oriented seam currents; 5404 checks. Side track unique Collatz mode for all sublinear prefixes fc93b90138e282c13512e32646a87aaae476c9a2."
     }
   ],
-  "next_index": 64,
-  "next_id": "opus:2026-03-06:S6",
+  "next_index": 65,
+  "next_id": "opus:2026-03-06:S7",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3007,6 +3015,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 65,
+  "raw_next_index": 66,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

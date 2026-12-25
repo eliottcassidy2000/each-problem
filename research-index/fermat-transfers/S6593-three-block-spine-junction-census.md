@@ -1,0 +1,12 @@
+# Exact three-block spine junction census
+
+Source: [Hamiltonian spine matrix diagonal](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/hamiltonian_spine_matrix_diagonal_20261202/README.md). Transfer 658/7425, base1891.
+
+The source contracts selected consecutive spine arcs to oriented blocks. When exactly three blocks remain and all are nontrivial, only their six distinct endpoints matter. The twelve cross-block endpoint arcs can be chosen freely (two fixed unselected spine seams may instead specify two of these bits; the complete census varies them). Classify by o, the number of blocks whose selected arc length is odd. The mixed-difference histogram over all 2^12 endpoint charts is:
+o=0: 8:450,10:960,12:1432,14:768,16:396,18:64,20:24,24:2.
+o=1: -16:16,-12:128,-8:448,-4:896,0:1120,4:896,8:448,12:128,16:16.
+o=2: -8:10,-6:64,-4:376,-2:832,0:1532,2:832,4:376,6:64,8:10.
+o=3: 0:4096.
+The o=3 vanishing follows also by the following expansion: sum over each possible middle block and its two orientations, then its left and right neighbors and their orientations. A summation over either outside odd block produces the difference of the two binary contacts, while reversal of the three-block order complements both contact matrices and changes the sign of the three orientations. More directly the 4096 exact exhaustive charts certify the finite endpoint theorem, hence every physical spine length with these parity types. A fixed seam simply restricts the bank and cannot create a coefficient outside its spectrum.
+
+Replay pseudocode (exact integers): endpoints of block i are 2i,2i+1. Enumerate 12 cross arcs as all choices i<j and a,b in {0,1}. For every 6 permutation p of blocks and every 8 orientation mask M set en(i)=2i+bit_i(M), ex(i)=2i+1-bit_i(M). If both ex(p0)→en(p1) and ex(p1)→en(p2) are present, add (-1)^popcount(M & (2^o-1)). Canonicalize o odd blocks as the first o labels by permuting the complete census. Count the resultant integer for each chart. This enumerates exactly 4096*6*8 physical endpoint-order tests at each parity type. Each histogram totals 4096. No unselected off-diagonal arc other than those endpoints can enter the mixed difference, since all selected runs must be contiguous. This sharp three-block read distinguishes path parity from a nominal degree. It does not bound the ordinary Hamiltonian maximum.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 151,
+  "next_index": 152,
   "completed": [
     {
       "index": 5227,
@@ -2031,6 +2031,12 @@
       "id": "opus:2026-03-08:S50",
       "commit": "92a21f76b2c0cd654ec04d48a5a9ed0edca53713",
       "path": "tournaments/hardy-integral-relative-h2-split-bad-root-tariff.md"
+    },
+    {
+      "index": 151,
+      "id": "opus:2026-03-08:S51",
+      "commit": "3815701e67fd7230b709778a8f0bf2e5419acc44",
+      "path": "research/rotation/hardy-s51-kary-matrix-two-quotients-20261225.md"
     }
   ],
   "initial_manifest": {

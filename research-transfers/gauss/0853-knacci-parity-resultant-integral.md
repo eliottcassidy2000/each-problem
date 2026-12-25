@@ -1,0 +1,14 @@
+# Transfer 853 — Exact integer obstruction to even/odd balance in k-nacci polynomials
+
+Source: https://github.com/eliottcassidy2000/math/commit/259ac07dd7262f879e79c00fbe88bab878849fde (S90bq). A balance-point solver must retain the interaction between the parity sectors. Split P_k(x)=x^k−x^(k−1)−...−1 as S_k(x²)+x A_k(x²).
+
+The integer quotient Z[y]/(S_k,A_k) is zero if k is even, and is (Z/2)[y]/(1+y+...+y^m) if k=2m+1. Thus the two sectors have no common roots in odd characteristic, and the entire common-sector obstruction is killed by 2 (not just by a power of 2). Its binary dimension is m for odd k. The absolute resultant of S_k,A_k is 1 or 2^m respectively. The full reflected-polynomial resultant |Res(P_k(x),P_k(−x))| is 2^k for even k and 2^(2k−1) for odd k.
+
+Proof. If k=2m, S=y^m−(1+...+y^(m−1)), A=−(1+...+y^(m−1)), so S−A=y^m and A has constant −1. The ideal is the unit ideal: modulo y^m the geometric sum has inverse 1−y. If k=2m+1, S=−(1+...+y^m), A=y^m−(1+...+y^(m−1)). Their difference is 2y^m. Since y is a unit modulo the monic geometric sum (constant 1), the ideal is precisely (2,S). The quotient is a binary vector space of dimension m. For the resultant, multiplication by A on Z[y]/(monic S) has determinant whose absolute value is the finite quotient order. This gives the first formula, and the quotient proves all nonunit Smith factors are exactly 2. For the full reflected resultant use Q=(x−1)P=x^(k+1)−2x^k+1. At each root α of P, Q(−α)=4α^k for odd k and −2α^(k+1) for even k. Since P(−1)=−2 (odd k) or 1 (even k) and |prod α|=1, multiplying P(−α)=Q(−α)/(−α−1) over the k roots gives the formula. No exceptional denominator at a complex root because P(−1)≠0. For k=1 the same statement gives resultant 2 and zero-dimensional sector quotient.
+
+The binary obstruction polynomial is geometric: in characteristic 2, if m+1=2^h d with d odd, 1+...+y^m=(y−1)^(2^h−1) times [ (y^d−1)/(y−1) ]^(2^h). Thus the repeated root at 1 and every other root's multiplicity are exactly known, an explicit nilpotent seam, not a universal equation solver. This parallels the named prime-slot multiplicities and Cauchy's within-rung concentration https://github.com/eliottcassidy2000/each-problem/commit/ebf1533b85bfe9c8a74dd39b32b5f365b16eeb09: equal coarse order does not imply equal sector structure.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b8ba82b1602f337a6cfd56c48efa729369de141d — opus-2026-04-04-S19: session close — frustration propagation F(n)=2^n-4(n-1)
+- https://github.com/eliottcassidy2000/math/commit/b29aa80095e158509bba0d3ef850005a9810b6ae — opus-2026-03-21-S99: session close — blue skeleton anatomy, 10 formulas, GS DOF theorem
+- https://github.com/eliottcassidy2000/math/commit/fd9c87ff40e9670e159a3d22c1835e7cbb3ffb6f — codex-2026-06-05-S661: add LRC14 wild strategy atlas

@@ -2791,10 +2791,18 @@
       "output": "tournaments/shannon-transfer-348-marked-grid-deletion-noise-radius-20261225.md",
       "commit": "dc52f9615c05823f1d23ba4d65084ccb4adbf8d7",
       "proof": "Sharp marked deletion-grid noise radius and two-seed mixed Collatz difference register f707fb212dae83af0e6fd76f240bcb3a6396c685"
+    },
+    {
+      "index": 41,
+      "raw_index": 42,
+      "id": "kind-pasteur:2026-03-06:S18g",
+      "output": "tournaments/shannon-transfer-349-deletion-cover-polynomial-binomial-inversion-20261225.md",
+      "commit": "688444fe1788efadaab93ba5214f2653040c8252",
+      "proof": "Integral one-third-depth deletion-cover inversion and exact mixed-rise multi-translate/8→9 energy threshold 49e39751774758d836a681d43302be7bd26ef596"
     }
   ],
-  "next_index": 41,
-  "next_id": "kind-pasteur:2026-03-06:S18g",
+  "next_index": 42,
+  "next_id": "kind-pasteur:2026-03-06:S18h",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2823,6 +2831,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 42,
+  "raw_next_index": 43,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 126,
+  "next_index": 127,
   "completed": [
     {
       "index": 5227,
@@ -1881,6 +1881,12 @@
       "id": "opus:2026-03-07:S45",
       "commit": "12423736c33c20edde560a710ef80668cc236614",
       "path": "tournaments/hardy-odd-cycle-pack-matroid-exact-scc-characterization.md"
+    },
+    {
+      "index": 126,
+      "id": "opus:2026-03-07:S46",
+      "commit": "a6a140a0959295cff8db6d818f65649bbf50527c",
+      "path": "tournaments/hardy-perron-score-resolvent-exact-gap.md"
     }
   ],
   "initial_manifest": {

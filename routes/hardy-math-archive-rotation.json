@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 241,
+  "next_index": 242,
   "completed": [
     {
       "index": 5227,
@@ -2571,6 +2571,12 @@
       "id": "kind-pasteur:2026-03-14:S72",
       "commit": "1b4a8cceb7d0c033c5af291d2576ddad80be06e7",
       "path": "tournament-hamilton/hardy-s72-random-arc-derivative-live-threshold.md"
+    },
+    {
+      "index": 241,
+      "id": "kind-pasteur:2026-03-14:S73",
+      "commit": "ad7fcf379f519a7fa7caf5b506a57b62a6524df2",
+      "path": "tournament-hamilton/hardy-s73-full-fugacity-fourier-even-forest-formula.md"
     }
   ],
   "initial_manifest": {

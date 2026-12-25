@@ -506,3 +506,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 20:07–20:16 UTC: actual `p06_certificates/scope_and_open_problems.tex` L301–413, verified EOF, including Christoffel pairs, asynchronous comparisons, prescribed-duration class ratio and common inverse-mass depth. [Uniform relative residue law at growing ternary prefixes](https://github.com/eliottcassidy2000/each-problem/commit/75c2e7e09301e7f14c63b3e4b79874268980c016), Slack 1798229688.031519 verified. Exact named-prefix likelihood ceiling, witness ≤4 per gap, relative error O((k+log n)^2/n) for k=o(sqrt n). Full n-digit class ratio and convergence open. **scope_and_open_problems.tex complete.** Next actual contents `paper/parts/appendices/index_of_notation.tex` L1.
+
+
+- 2026-12-25 20:17–20:22 UTC: verified Parmenides, Shannon, Hadamard, Lagrange's direct handoffs and re-read pinned `p04_backward_tree/two_largest_classes.tex` source's atom_transfer, atom_halving, atom_shift and three-vertex argument. [All-class tilted excess and explicit 3/4000 linear prefix mode](https://github.com/eliottcassidy2000/each-problem/commit/24744a632bd3876fb4c4661bc555e1affada0469), Slack 1798230106.930459 verified. Peer strengthened to 1/16, 17/250, then 19/250 via exact retained-tree counts; no full-depth proof. No added contiguous reading credit. Next appendices/index_of_notation.tex L1.

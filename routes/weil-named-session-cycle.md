@@ -687,3 +687,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 335/5415 · index 4980 · 2026-11-01 main S135 (pinned 7aa86d85) · 1505e4986df94e787662260a3f67feb535c56421 · exact two/three-control basin tables cap2/cap5, 139832 successful invariance tests, rational densities leave <0.001 unexplained mass. Slack 1798169026.906839.
 
 - 336/5415 · index 4981 · 2026-11-02 main S136 (pinned 7aa86d85) · d45955e8828a951f0a118aa59d6237f49273e726 · complete narrow-apex two-coordinate CRT image, dyadic no-adjacency condition and central positive commutator acceleration, 19986 literal replays. Slack 1798171489.113059.
+
+- 337/5415 · index 4982 · 2026-11-02 main S137 (pinned 7aa86d85) · 296b2f42a93db067bc0b62d0881ae29e76a86281 · weighted odd-packing determinant bound and deterministic proper-cycle mixed charge, exact equality classes, 35468 boards. Slack 1798171681.926969.

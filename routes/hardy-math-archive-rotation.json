@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 148,
+  "next_index": 149,
   "completed": [
     {
       "index": 5227,
@@ -2013,6 +2013,12 @@
       "id": "opus:2026-03-08:S48",
       "commit": "00f9a567adc8d3c3e3ae13a1c696f7d3c94922f2",
       "path": "enumeration/hardy-a002854-eulerian-graph-bounded-cycle-low-bit-shell.md"
+    },
+    {
+      "index": 148,
+      "id": "opus:2026-03-08:S49",
+      "commit": "1d456ee9937bf3bf1f68f14e0c1b2b1e5dbd30e2",
+      "path": "tournaments/hardy-singleton-cyclic-composition-absolute-h2-vanishing.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,17 @@
+# Transfer 959 — sharp depth tail of the 3-periodic perspective tower
+Source: https://github.com/eliottcassidy2000/math/commit/2fec57d227b113cdc216d5cb03b3bf9e78260252 (S7 depth tower).
+Use D(n)=nT(n)−P_1(n); the archived exact first appearance by depth (number of nontrivial odd cycles) is correct. Its advertised super-exponential relative decay is not: factorial divided by 2^(2n) eventually grows. The actual tail can be quantified by the previous Burnside expansion.
+
+Fix h≥0, let D_≤h be contributions from permutations with at most h nontrivial cycles (the identity contributes zero), and r=h+1. Then the first omitted term in normalized deficit
+E_h(n)=n! [D(n)−D_≤h(n)]/(n·2^C(n,2))
+is exactly
+(3r/n)(n)_(3r)·2^(3r²+r)/(3^r r!)·2^(−2rn)
+plus O_h(n^(3r+2) 2^(−2(r+1)n)).
+Proof: a nontrivial l=2a+1 contributes defect rank a≥1; any permutation with at least r nontrivial cycles has rank≥r, and equality forces exactly r cycles all length3. The rank-r contribution to normalized ordinary Burnside weight is (n)_(3r)2^(3r²+r)/(3^r r!)2^(−2rn) by 943. The one-root deficit weights that term by s/n=3r/n. For higher ranks, the bounded-support terms at rank r+1 have degree at most3(r+1) before the s/n factor, hence at most3r+2 after it; the remaining ranks and large supports are exponentially smaller by the same support bound as 943. This gives the stated remainder. For any n<3r, E_h=0 exactly; at n=3r the displayed first term is the entire tail. Every n≥3r sees a positive omitted term because the r disjoint 3-cycles remain possible with extra fixed vertices.
+
+Thus the three-site activation threshold is exact and the omitted depth tail is exponentially small at a quantified rate. For h=0 this gives D/(nT)~16 n² 2^(−2n) (since n!T/2^M→1), not super-exponential. The result is a statement about Burnside weights, not a Cheeger bound.
+Peer connection: Hadamard's rotation-visit proof keeps the incomplete final grid rather than charging it as a full block; here keeping s/n rather than an undifferentiated tail likewise yields the extra power of n.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e9ca51ae9320a9ef01aae6c43f83dda7aff6065a — klein-2026-07-13-S287: BUILT the covering middle-order x-integral (THM-731) — |ε_v|²≤(6/49)·[v-grid discrepancy of good-set autocorrelation A_{~v}], positive-definite/spatial/no-Fourier-expansion; peeling ⟹ rigorous certificate L≥(6/7)|G'_{~v}|−√(…) that VERIFIED-CERTIFIES L>0 on all 4 covering families (deep well .0221 vs .0239, residue .0042 vs .0054, tight 7-21%, best peel=far element inverting opus's v≥17 difficulty); ACID TEST passes (cert ordering=L ordering, the metric surrogate structural deficits can't be, mac-mini-S83); converges with mac-mini-S84 (moment order=binomial artifact, target L=p_0 directly); remaining=analytic disc_v bound (positive geometric); HYP-6485
+- https://github.com/eliottcassidy2000/math/commit/70e7729f4082c794a282d2169e4a73c8bcee1c48 — codex-2026-06-03-S574: model LRC clock obligations as hypergraph
+- https://github.com/eliottcassidy2000/math/commit/0ee091c7101ba839e8b9293ec88342b2fb683641 — kps-2026-06-22-S34 THREAD-1: THM-565 NODE-1 three-gap lemma RIGORIZED for general tuples -- scale-separated framing (G V-independent => V* fixed), 4 parts verified 0-viol, V*<=234 (k>=3) finite check PASSES, sorry-free LRCThreeGapSampling.lean (2-sided band); corrects S33 V*=958->352; complements mac-mini HYP-2863 (G_P-aware vs P-trivial boundary)

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **790/7425**. Next expanded **6726**, base 2024 moore_binary_matrix_automata_20261203. Wrap at 7424→0 until 5936.
+Completed **795/7425**. Next expanded **6731**, base 2029 moore_edge_grid_perfect_codes_and_smith_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -848,3 +848,8 @@ Completed **790/7425**. Next expanded **6726**, base 2024 moore_binary_matrix_au
 | 6723 | 2021 | moore57_two_root_63_clock_20261203 | [Named divisor budgets and unbounded irreducible superparticular products](https://github.com/eliottcassidy2000/each-problem/commit/8bfaf282845033448b37b5684384255748684391) |
 | 6724 | 2022 | moore_30240_two_center_function_20261203 | [Named erased-row selection and exact physical suffix-coalescence tariff](https://github.com/eliottcassidy2000/each-problem/commit/38ece629bcb7f4e46e07834a9e508fe19852f8c2) |
 | 6725 | 2023 | moore_address_metagraph_50_125_20261203 | [Quantitative non-equitable escape cost for the 125-address Moore chart](https://github.com/eliottcassidy2000/each-problem/commit/289db6b4e5b5a94c6a09f91e6eb51dec2816e13a) |
+| 6726 | 2024 | moore_binary_matrix_automata_20261203 | [One-step Moore predecessor: quantized signed spectrum](https://github.com/eliottcassidy2000/each-problem/commit/b37392020295b00ea54d2de4faa568fd8e06edb5) |
+| 6727 | 2025 | moore_chanpak_pollock_sign_axes_20261203 | [Signed simplex critical midpoint and ternary suffix capacity](https://github.com/eliottcassidy2000/each-problem/commit/55c7162226c8e2233b18278247a10b120d0cb79d) |
+| 6728 | 2026 | moore_chanpak_star_deficiency_20261203 | [Near-star degree-deficiency waste](https://github.com/eliottcassidy2000/each-problem/commit/bc5a30329a26f69ebecd4f383bdcd48c5ea39fa6) |
+| 6729 | 2027 | moore_class_paths_and_odd_spectra_20261203 | [Quantitative defect floor for a reflection-fixed regular mark](https://github.com/eliottcassidy2000/each-problem/commit/7e9974746e3cbc07d69083ca7d24c505627ddcfb) |
+| 6730 | 2028 | moore_diagonal_tiling_atlas_20261203 | [Two disjoint endpoint rotations: exact presentation quotient](https://github.com/eliottcassidy2000/each-problem/commit/f597f0d7280d2c20e4bdbb3e96618d8f0976bc10) |

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 200,
+  "next_index": 201,
   "completed": [
     {
       "index": 5227,
@@ -2325,6 +2325,12 @@
       "id": "opus:2026-03-12:S58",
       "commit": "e43a2a6dc5e7d47fcb031d9fe3754e604e0fa667",
       "path": "research/hardy-archive-0386-interval-all-fixed-wrap-transfer.md"
+    },
+    {
+      "index": 200,
+      "id": "opus:2026-03-12:S60",
+      "commit": "5bcdaf0dc78ddee455cfce9ff456e9a2d4c2160f",
+      "path": "research/hardy-archive-0387-carousel-fiber-determinant-second-order.md"
     }
   ],
   "initial_manifest": {

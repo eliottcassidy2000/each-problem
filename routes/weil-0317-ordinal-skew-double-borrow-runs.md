@@ -32,6 +32,18 @@ Then B P(0) is exactly the joint deficit polynomial, and z_i=X^(weight at the ne
 
 ## Verification
 
-1,529 ordinal pairs checked by exhaustive literal twin-free subsets, all labeled boards on blocks of sizes 1..4, combined size <=7. The core classification in the proof is all-size. Exact run weights may be multiplied before normalization to avoid floating arithmetic; in the following generic replay the normalized coefficients are checked by multiplying by the common integer B (or use rational arithmetic).
+1,529 ordinal pairs checked by exhaustive literal twin-free subsets, all labeled boards on blocks of sizes 1..4, combined size <=7. The core classification in the proof is all-size. Exact run weights were multiplied before normalization to avoid floating arithmetic. All 1,110 L across the five radix banks from transfer 315 matched the literal joint borrow masks using the unnormalized disjoint-run recursion. The total includes all actual digit choices, not just scalar loss.
 
 Archives beyond the primary paper: [point-defect circuits](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session117_ramsey_circuit_interfaces_20261030/circuits/POINT_DEFECT_CIRCUITS.md) separate a single exceptional location from the bulk; [affine Ramsey gate gap](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session117_ramsey_circuit_interfaces_20261030/affine_ramsey/AFFINE_RAMSEY_GATE_GAP.md) warns that identical coarse geometry need not determine a circuit; [bilinear barrier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session117_ramsey_circuit_interfaces_20261030/bilinear/BILINEAR_BARRIER.md) separates Walsh rank from true computational cost. Neither factorization is a proof of Turing completeness or a lower bound for arbitrary circuits.
+
+Exact borrow replay:
+```js
+for(let rad of [[2,5,5,5],[5,2,5,5],[5,10,5],[3,4,2,5],[2,5,2,3,4]])for(let L=0;L<rad.reduce((a,b)=>a*b,1);L++){
+ let G=1,places=rad.map(p=>G*=p),x=L,ds=[];for(let p of rad){ds.push(x%p);x=Math.floor(x/p)}
+ let m=rad.length,A=new Map();for(let j=0;j<=L;j++){let d=places.reduce((s,g,i)=>s+(1<<i)*Number(j%g>L%g),0);A.set(d,(A.get(d)||0)+1)}
+ let P=Array(m+1);P[m]=new Map([[0,1]]);
+ for(let i=m-1;i>=0;i--){P[i]=new Map([...P[i+1]].map(([k,v])=>[k,v*(ds[i]+1)]));let w=rad[i]-1-ds[i],bits=0;
+  for(let j=i;j<m-1;j++){if(j>i)w*=rad[j]-ds[j];bits|=1<<j;let c=w*ds[j+1];if(c)for(let [k,v] of P[j+2])P[i].set(k|bits,(P[i].get(k|bits)||0)+c*v)}}
+ if(A.size!==P[0].size||[...A].some(([k,v])=>P[0].get(k)!==v))throw Error("runs");
+}
+```

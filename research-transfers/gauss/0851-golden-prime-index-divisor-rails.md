@@ -1,0 +1,17 @@
+# Transfer 851 — Golden prime-index divisors occupy two distinct local rails
+
+Source: https://github.com/eliottcassidy2000/math/commit/4d25a72bc40151969d17278d86267d9c194ecb01 (S90bo). The archive's finite 80% prime-index visibility is not an asymptotic theorem; coprimality does not establish independence. Here is an exact local sieve and a global uniqueness property.
+
+For any odd prime p>5, every prime q dividing F_p satisfies q≡1 mod4 and q≡(5/q) mod 2p. Every prime q dividing L_p satisfies (5/q)=1 and q≡1 mod2p. In particular:
+* F-p rail: the two possible residue classes modulo 4p are 1 and 2p−1, subject respectively to (5/q)=+1 and −1.
+* L-p rail: q≡1 mod2p and q≡±1 mod5.
+Neither rail admits q≤2p−2. Moreover a prime q cannot occur at two distinct odd prime indices across either rail (apart from index 3 and q=2, and q=5 at index 5).
+
+Proof. The identity L_n²−5F_n²=4(−1)^n gives −1 a square modulo any odd q dividing F_p, and 5 a square modulo any odd q dividing L_p. Both sequences are odd unless 3|n, from the mod-two recurrence. F_n mod5 vanishes precisely for 5|n (the repeated characteristic root 3 gives F_n ≡ n 3^(n−1)); L_n mod5 is 2·3^n nonzero. In the quadratic split or nonsplit algebra over F_q, put α=(1+√5)/2, β=(1−√5)/2 and R=α/β. The roots are distinct nonzero. The order of R divides q−χ where χ=(5/q): in the split case by Fermat, in the nonsplit case by Frobenius swapping the roots. F_p=0 iff R^p=1, and R≠1, so the order is exactly p. L_p=0 iff R^p=−1; the order is exactly 2p since R≠−1 (α+β=1). As q is odd this forces q≡χ mod2p. The norm identity then gives the stated refinements. A fixed R has one order, so it cannot support two different indices or both rails. For p>5 all factors exceed 2p−2, and the total number of prime factors with multiplicity of either value is at most log(value)/log(2p−1). This is a structural sieve, not a proof of infinitely many primes or a probabilistic independence statement.
+
+The exact disjointness applies across prime indices as well as within an index: the two order labels p and 2p are an arithmetic analogue of named spectral modes, unlike a scalar golden norm. Compare Littlewood's joint norm/H collisions https://github.com/eliottcassidy2000/each-problem/commit/4cfc183f683aee60c6e4e43e2295b30fd4402a24.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/cc7f78e3aaf5ec64c050f5240d712df295f54af5 — kind-pasteur-2026-06-13-S5: spectral-reframe boundary - THM-499 (H=1+2(c3+c5)+4D exact; H finer than spectrum from n=6 via cospectral pairs; D=alpha_2 first non-spectral ingredient; det(I+S) spectral => explains d-perp-H); c5=10 gap PROVED by score stratification; HYP-2494..2496 incl. esoteric hunt seeds (eta^{-b}, Faulhaber); reflection coda
+- https://github.com/eliottcassidy2000/math/commit/42c54d4e60dd190a82d5a72337b04edc45166bc0 — klein-2026-07-02-S97: HYP-4005 -- w-band sweeps (explicit K/W0 per row, zero over-cap w<=400, remainders queued) + G2 divisor-chain rigidity written (doubling bound; THM-595 G2 leg closed on paper). queue -2
+- https://github.com/eliottcassidy2000/math/commit/202ba1332e4aa132d271457d15570b3b807dc62f — opus-2026-07-20-S433: THM-1810 -- binary-form/tournament sub-questions: d(Paley)=((p+1)/4)^{(p-1)/2} Gauss-sum closed form (spectrum +-i sqrt p); Q1 max-3-cycle 4-tournament=equianharmonic j=0 SL(2)-special; Q3 Redei parity=discriminant nonvanishing mod 2 (THM-1425); max intransitivity=SL(2)-special stratum

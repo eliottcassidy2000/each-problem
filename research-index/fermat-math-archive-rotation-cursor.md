@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **800/7425**. Next expanded **6736**, base 2034 moore_tournament_port_decoder_20261203. Wrap at 7424→0 until 5936.
+Completed **805/7425**. Next expanded **6741**, base 2039 odd_leg_fifteen_chanpak_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -858,3 +858,8 @@ Completed **800/7425**. Next expanded **6736**, base 2034 moore_tournament_port_
 | 6733 | 2031 | moore_loop_insertion_tworegular_obstruction_20261203 | [All arithmetic candidates for a two-shore equitable cut](https://github.com/eliottcassidy2000/each-problem/commit/b5567631ae3e7efe5c17c7a9492e4ab588808eeb) |
 | 6734 | 2032 | moore_recursive_ternary_rule_20261203 | [Every nontrivial Moore57 symbol suborbit is divisible by five](https://github.com/eliottcassidy2000/each-problem/commit/ee3d646224ae4b77769de4c7591b73da300ac498) |
 | 6735 | 2033 | moore_three_heights_single_mark_host_20261203 | [Strong triangle partition forces growing Chan–Pak width gap](https://github.com/eliottcassidy2000/each-problem/commit/126f1ca2a034f810ceddbd7589402983864577a3) |
+| 6736 | 2034 | moore_tournament_port_decoder_20261203 | [Robust minority-port decoding on a marked Moore carrier](https://github.com/eliottcassidy2000/each-problem/commit/b0ac34e80d653c366f09a5d6ad3f1582cd7abc0c) |
+| 6737 | 2035 | moore_zeckendorf_color_cuts_20261203 | [Exact color-cut variance for independently shuffled rows](https://github.com/eliottcassidy2000/each-problem/commit/8f72c31d54125cd71162bb2c0d1a19007e8af46c) |
+| 6738 | 2036 | multiplicative_15_petersen_rank11_handoff_20261203 | [The Petersen cap is the first folded odd-circuit middle layer](https://github.com/eliottcassidy2000/each-problem/commit/0046f773d48fd031cbc3457de35864f6fb903964) |
+| 6739 | 2037 | multiplier35_8_mixed_radix_periods_20261203 | [All low-order additive energies of the two-block Collatz rail](https://github.com/eliottcassidy2000/each-problem/commit/7b3d05ece3838024fd5b1f57257f61153a474ca2) |
+| 6740 | 2038 | norm50_rational_cycle_phase_collision_20261203 | [Three quadratic probes recover three integer reflected offset pairs](https://github.com/eliottcassidy2000/each-problem/commit/4cbe38e48373bc37a93cdb3d24cd5a4effbc9985) |

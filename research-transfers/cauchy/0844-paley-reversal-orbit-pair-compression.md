@@ -21,7 +21,7 @@ Size | Hamilton paths | square-affine orbit count | D_p | fixed orbit count | pa
 3 | 3 | 1 | 1 | 1 | 0
 7 | 189 | 9 | 9 | 3 | 3
 11 | 95095 | 1729 | 185 | 37 | 846
-19 | 1172695746915 | 6857869865 | 573057 | 63673 | 3428907596
+19 | 1172695746915 | 6857869865 | 573057 | 63673 | 3428903096
 23 | not replayed | not replayed | 63871533 | 5806503 | not replayed
 31 | not replayed | not replayed | 2108041228485 | 140536081899 | not replayed
 

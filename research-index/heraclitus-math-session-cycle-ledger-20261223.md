@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **99/5413**. Next **901**, raw902, opus:2026-03-22:S171, source 7a03dac6e09519198d0790aad322ece2d67cbc71 (pinned manifest line 904).
+Completed **100/5413**. Next **902**, raw903, opus:2026-03-22:S172, source 464f59eb5aaee87e2b345ebe9bc3e7893879bb13 (pinned manifest line 905).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -214,3 +214,5 @@ Completed **99/5413**. Next **901**, raw902, opus:2026-03-22:S171, source 7a03da
 
 
 |99|900|[S170](https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb)|[Four-colour chart on almost all tournament classes, asymptotic meta-independence bounds 1/4–1/2, corrected small census](https://github.com/eliottcassidy2000/each-problem/commit/d5da59e8a680ae9f3e9c08a47ce7364631f18385)|
+
+|100|901|[S171](https://github.com/eliottcassidy2000/math/commit/7a03dac6e09519198d0790aad322ece2d67cbc71)|[Isometric source-sink padding and marked extreme wiring](https://github.com/eliottcassidy2000/each-problem/commit/8d67ef52160518f6d6ed7b7ac15d5de47dcfc66b)|

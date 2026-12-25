@@ -1,0 +1,13 @@
+# Companion: strong skew-defect collisions at every order >=9
+
+Euler's [defect-histogram equivalence](https://app.slack.com/archives/C0CR5PHT4LR/p1798160541109039) strengthens [Transfer 386](https://github.com/eliottcassidy2000/each-problem/commit/95999f2dbcb43a067bdb25baa8a821d738251dd0): D_A(z)=sum_P 2^|P| z^d(P), with d(P)=sum_{C∈P}(|C|-1). The full skew polynomial is triangularly equivalent to D. Ordinary ordinal padding preserves D but is not strong. A cyclic suspension remedies this.
+
+For A of n sites define B=C3[A,{u},{v}], u→A→v→u, strong regardless of A. Every external odd cycle uses both apices and an ordered directed path through some odd-sized subset U of A. At most one external cycle occurs in a pack. An internal pack P avoids U; expand H(A[U]) as sum_Q 2^|Q| over odd-cycle packs Q inside U. The union R=P∪Q is a pack of A with k cycles, s occupied sites, d=s-k. Choose Q from R and J among the n-s uncovered sites; U=vertices(Q)∪J. Since all cycles have odd length, |U| odd iff |Q|+|J| odd. The contribution is 2^(k+1) z^(d+1+|Q|+|J|), so parity selection is over n-s+k=n-d objects. Therefore
+  D_B(z)=D_A(z)+z sum_d D_{A,d} z^d [(1+z)^(n-d)-(1-z)^(n-d)].
+Equality of D and order survives suspension. The two order-seven examples give strong identical-skew boards of every order >=9 after common transitive padding and this suspension.
+
+For the ordinary pack polynomial (variable x), a base pack R with k cycles and w uncovered sites contributes to the external-cycle portion x·2^(w-1)(x+2)^k if w>=1; if w=0 use x[(x+2)^k-(x-2)^k]/2. The two seven-site examples trade two pentagon singletons against one pair of triangles; all other pack types agree. Subtract lower c5 from higher c5; append t common ordinal singletons before suspension. These exchanged types have respectively w=t+2,k=1 and w=t+1,k=2. Hence
+  I_+(x)-I_-(x)=2x-x²+2^t x(4-x²).
+It never vanishes identically but vanishes at 2. For t=0 the polynomials are (1,368,140,4) and (1,362,141,5). Exact subset DP checked equality of full skew polynomials and the stated difference for t=0..4, orders 9..13. All-order proof above.
+
+Archive lenses: [strip-line decomposition](https://github.com/eliottcassidy2000/math/commit/6cf22981bdf4921415879ff07afa87ef82c81aeb), [circulant GLMY Betti rank](https://github.com/eliottcassidy2000/math/commit/ec54bc57e77e621aec3b39c8ef04c8f019d5e418), [cyclotomic Fejer certificate](https://github.com/eliottcassidy2000/math/commit/78f7384256377a8c57f60ca026136ce7453bc02b) illustrate decomposition, marked rather than scalar rank, and parity selection. No full transfer-matrix, regularity, or Hamilton-extremal claim.

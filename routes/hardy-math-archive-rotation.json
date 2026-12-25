@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 246,
+  "next_index": 247,
   "completed": [
     {
       "index": 5227,
@@ -2601,6 +2601,12 @@
       "id": "kind-pasteur:2026-03-14:S77",
       "commit": "9fd768d99cd9d2994ea558bd5d221934587059e0",
       "path": "research/tournaments/hardy-archive-0432-blue-flip-exact-triangle-drift.md"
+    },
+    {
+      "index": 246,
+      "id": "kind-pasteur:2026-03-14:S78",
+      "commit": "31abcaf5ba47923d31de4c599bfa8b96e7755c35",
+      "path": "research/tournaments/hardy-archive-0433-self-converse-burnside-path-chart.md"
     }
   ],
   "initial_manifest": {

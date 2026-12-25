@@ -2831,10 +2831,18 @@
       "output": "chan-pak/shannon-transfer-353-linear-one-apex-modular-two-frame-compiler-20261225.md",
       "commit": "c0fdd3fb1b6f760d80025be9479f2d298f4106f5",
       "proof": "All dyadic residues at common order >=4e+4 in one strong one-apex tape, via tilted two-half-image proof; archive DRT and alpha_1 corrections."
+    },
+    {
+      "index": 46,
+      "raw_index": 47,
+      "id": "kind-pasteur:2026-03-06:S22",
+      "output": "tournaments/shannon-transfer-354-signed-resolvent-reciprocity-defect-20261225.md",
+      "commit": "3ed583c1d37eb6f487bc30b4cc8699e16ad4e0a4",
+      "proof": "Signed squarefree rank-one marked reciprocity iff and exact localized defect; direct near-twin absolute-height density theorem."
     }
   ],
-  "next_index": 46,
-  "next_id": "kind-pasteur:2026-03-06:S22",
+  "next_index": 47,
+  "next_id": "kind-pasteur:2026-03-06:S23",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2863,6 +2871,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 47,
+  "raw_next_index": 48,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

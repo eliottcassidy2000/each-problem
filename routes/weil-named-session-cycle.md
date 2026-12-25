@@ -673,3 +673,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 328/5415 · index 4973 · 2026-10-31 main S128 (pinned 7aa86d85) · 2f378e8c26d50f1590f2063859370ba23f0a4742 · integral feedback order Smith staircase, exact conductor and distinct image quotient; all determinantal divisors checked for multinacci k=3..10 and cubic exceptional gain. Slack 1798167786.592199.
 
 - 329/5415 · index 4974 · 2026-10-31 main S129 (pinned 7aa86d85) · 58996dfb70fb504fb3302ff04de912104c9aab1f · PRIMEGAME global periodic-or-escape dichotomy, full finite grade epoch bound and stretched-exponential escape rate, 59049 capped guard checks. Slack 1798167900.620379.
+
+- 330/5415 · index 4975 · 2026-10-31 main S130 (pinned 7aa86d85) · 7ea8c3c07bccea74435ea4a9f662395c48f9f2ac · exact mirror-pair Hamilton mod16 law, seven-site 85/77 collision, 984 exact checks. Slack 1798167994.390279.

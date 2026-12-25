@@ -172,3 +172,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |85|886|[opus:2026-03-22:S156](https://github.com/eliottcassidy2000/math/commit/486932e800b1cb1d3aefcab481c9e735c00ad0ab)|[Correct cycle census, susceptibility ranking reversals, sharp real-root response envelope](https://github.com/eliottcassidy2000/each-problem/commit/9b70c0f3ec38ccd5e0bfb5b07dede6a451776393)|
+
+
+|86|887|[opus:2026-03-22:S157](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8)|[Exact all-length path/cycle covariance by even-run contraction; 33,864 boards](https://github.com/eliottcassidy2000/each-problem/commit/3f68f079816b1ab3335fce1ff0fb9a3fcc77ac89)|

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 160,
+  "next_index": 161,
   "completed": [
     {
       "index": 5227,
@@ -2085,6 +2085,12 @@
       "id": "opus:2026-03-09:S51",
       "commit": "4cd453d23e9b1e01bf42d3bbfb5e571b45179fc7",
       "path": "research/rotation/hardy-s51-bad-triple-flip-integral-redundancy-20261225.md"
+    },
+    {
+      "index": 160,
+      "id": "opus:2026-03-09:S51b",
+      "commit": "9e163db89b42823bafe30487c1a6fc1e3e8e07c7",
+      "path": "research/rotation/hardy-s51b-minimum-witness-support-20261225.md"
     }
   ],
   "initial_manifest": {

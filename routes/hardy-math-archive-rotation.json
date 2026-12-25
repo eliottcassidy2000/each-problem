@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 213,
+  "next_index": 214,
   "completed": [
     {
       "index": 5227,
@@ -2403,6 +2403,12 @@
       "id": "opus:2026-03-12:S67c",
       "commit": "a8ca12b1c550d1e4dfa944916d8223555d1fea1e",
       "path": "research/hardy-archive-0399-skew-sumset-missing-residue-classification.md"
+    },
+    {
+      "index": 213,
+      "id": "opus:2026-03-12:S67d",
+      "commit": "96a8ff39bdbe6cf0f3d0972805525b8cb124cd59",
+      "path": "research/hardy-archive-0400-fibonacci-real-quadratic-factor-congruence.md"
     }
   ],
   "initial_manifest": {

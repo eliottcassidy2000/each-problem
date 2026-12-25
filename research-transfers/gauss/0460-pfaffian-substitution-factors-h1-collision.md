@@ -1,0 +1,21 @@
+# Transfer 460 — Pfaffian substitution factors separate skew determinant from H1
+
+Source [KPS S40](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L67612-L67635) investigates Pfaffian separation of selected Betti phases and H-maximizers. We give a precise obstruction to any unrestricted Pfaffian detector of H1, along with a general product law.
+
+## Exact product law
+Let T=Q[B_1,…,B_k] with total order even, and order sites in consecutive module blocks. S is skew adjacency with +1 on an arc and −1 on its reverse. Let O be indices of odd-sized blocks. Then
+
+Pf(S_T) = Pf(S_(Q[O])) · product_{i even-sized} Pf(S_Bi) · product_{i odd-sized} Pf([[S_Bi, 1], [−1^T, 0]]).
+
+Here the empty Pfaffian is 1 and the bordered vector is all ones. The signs are relative to the given consecutive module ordering. In particular if all modules are transitive, Pf(S_T)=Pf(S_(Q[O])).
+
+Proof. Any even-size tournament skew matrix is nonsingular over Q: modulo 2 its Pfaffian counts perfect matchings of a complete graph of even order, an odd number. Each even block has external columns proportional to its one vector. Eliminating it by skew Schur complement multiplies the Pfaffian by its Pfaffian and leaves the external matrix unchanged because 1^T C^(−1) 1=0 for skew C. For each odd block peel an even principal submatrix C leaving the last site, with column u from C to that site. Its couplings to external sites become (1+u^T C^(−1)1) times the coarse couplings, by the same Schur formula. Eliminating C multiplies by Pf(C). The multiplier times Pf(C) is exactly the Pfaffian of the odd block bordered by the all-ones vector, by the two-site Schur complement applied to that bordered matrix. Interleaving these eliminations is valid since the external rank-one form is preserved and only the remaining representative of that block is rescaled. Moving any even eliminated block to the front has even permutation sign. After peeling, the remaining matrix is the coarse skew matrix on O scaled diagonally by the individual multipliers. Pf(D S D)=det(D)Pf(S) completes the formula. Transitive matrices and their transitive one-site borders have Pf=1 by expansion along the first row (the alternating sum has an odd number of terms).
+
+## Infinite strong collision family
+For every even N≥10 there are strongly connected tournaments of order N with the same Pfaffian +1 but with H1 respectively 0 and Z.
+
+Take Q0 the five-vertex board of upper edge mask 10 (lexicographic pair order, 1=low→high). It is strong via cycle 0→4→3→2→1→0. Its cyclic triangles 012,014,034 lie in one shared-edge component, and 012 has a cone at 3. Thus H1(Q0)=0. Take Q1=C3, with H1=Z. Replace each site of each quotient by an even-sized transitive block, initially size 2, then pad an arbitrary block by an even amount to total N. Both substituted boards are strong, since the quotient is strong. Their Pfaffians are +1 by the product law (all blocks even), while [Transfer 456](https://github.com/eliottcassidy2000/each-problem/commit/a2c90b802e4ad9a29d61d106d96cd66f935a13e0) proves H1 is invariant under this substitution. Even positivity and strong connectivity do not restore the lost topological information.
+
+The n=8 complete isomorphism-class bank also shows overlapping H1 values at |Pf|=1,3,5,7,9, without the restriction to maximizers. This does not refute a specialized separation between particular S-phase classes at a fixed order or Hamilton count. Nor does it determine higher path Betti numbers.
+
+Archive lenses: [V-shaped OCR correction](https://github.com/eliottcassidy2000/math/commit/86bc95633d565b980dfa516a8457601a92d9d299) separates a projected read from its residual; [simplex/polygon ladder audit](https://github.com/eliottcassidy2000/math/commit/3662704a9a9e709c0a893df0224b5eabf385f05b) keeps local dimension shifts; [mod-six three-channel parity](https://github.com/eliottcassidy2000/math/commit/e6f24757cd18f1040ca4fec861c9ae83816d721a) motivates distinguishing parity slots rather than their total. Littlewood's [DRT spectral scar](https://github.com/eliottcassidy2000/each-problem/commit/189e2c62358b8398eb3f961d64492fbe9a6bbd65) shows another spectrum can miss Hamilton data; this exact Pfaffian factorization identifies what its determinant specialization also loses.

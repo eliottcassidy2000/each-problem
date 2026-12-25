@@ -1,0 +1,21 @@
+# Transfer 569 — two-flip Walsh filtering cuts named reconstruction to quadratic oracle size
+
+Source [S107d](https://github.com/eliottcassidy2000/math/commit/ec7f20c0e09a9e4658e254f333322b69ece50339) proposes extracting energy through Krawtchouk projections. We instead retain a fixed *named* pair and project by two physical arc flips. This strengthens [transfer 568](https://github.com/eliottcassidy2000/each-problem/commit/5dbd39b5597a634e8b60609621e7442dfa902ac1): for n→∞ a bank of O(n²) Hamilton-count evaluations reconstructs every founder up to global reversal with failure probability O(n^−2). The same bank achieves O(n²·max(1,log(n/ε)/log n)) calls for error ≤ε once n is sufficiently large. 
+
+## Filtered variance
+Fix the unknown founder x and normalize G(y)=H(y)/h−1. For a uniform random mask b, let b^e denote reversal of the sign at e. For adjacent edges e,f form
+Y_{ef}(b)=b_e b_f [G(xb)−G(xb^e)−G(xb^f)+G(xb^{ef})]/4.
+The two differences retain exactly the Walsh supports containing both e,f. Multiplication by b_e b_f removes those two labels from their characters. The mean is the degree-two coefficient C_{ef}x_e x_f, with |C_{ef}|=μ=2/(n)_2. By orthogonality its variance is exactly the sum of squared coefficients of supports containing e,f of degree at least four.
+
+Every nonzero Walsh support of degree 2k is an even-path forest with c components. Within its edges there are exactly 2k−c unordered adjacent pairs; each path with ℓ edges contributes ℓ−1. The symmetric group acts transitively on all W=n binom(n−1,2)=(n)_3/2 possible wedges, and absolute Walsh coefficient weights are invariant under relabeling. Double counting weighted incidence gives
+Var Y_{ef} = W^−1 Σ_{k≥2,c} (2k−c) E_{2k,c}
+≤ W^−1 Σ_{k≥2}2k (4/n)^k/k! = O(n^−5).
+Compare this with μ²=Θ(n^−4): a single two-flip filtered read has incorrect sign probability O(1/n) by Chebyshev, uniformly in the founder. No approximation of the Hamilton count as a quadratic alone is needed.
+
+## One bank for a spanning tree
+Choose a spanning tree of the line graph of K_n (m=binom(n,2) arc-vertices). At one random background b, evaluate the oracle at b, at every b^e (m terms), and at b^{ef} for every selected tree edge (m−1 terms). Exactly 2m calls supply all filtered signs; shared base and single-flip evaluations are reused. Seven independent backgrounds suffice: each edge has at least four erroneous signs with probability O(n^−4), so union over m−1 edges gives failure probability O(n^−2). On success propagate the relative signs along the tree as before. More generally R odd backgrounds give bound binom(R,(R+1)/2)(C/n)^((R+1)/2) per edge up to an absolute geometric-tail factor, and choosing R=O(max(1,log(n/ε)/log n)) suffices for large n. For bounded small n a larger fixed repetition works by the earlier estimator; the stated improvement is asymptotic.
+
+If oracle responses have arbitrary additive errors bounded in absolute normalized value by μ/4, the filtered read changes by ≤μ/4. Chebyshev applied with a margin μ/2 still gives O(1/n) sign failures over backgrounds; this does not require independent corruptions, since the bad event is dominated by the independent uncorrupted filtered-read failures. Again this is query complexity with exact or bounded-error Hamilton oracle responses, not a polynomial-time algorithm for computing H.
+
+## Connections
+[Heptagon versus pentagon atom census](https://github.com/eliottcassidy2000/math/commit/66ef67461d4085e7785039a87ccb9af3c0bd5ce1) keeps the subobject name before summing; [perspective class investigation](https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6) distinguishes a vertex role from its aggregate orbit count; [three-line Faulhaber cancellation](https://github.com/eliottcassidy2000/math/commit/c074ff75507533d812ae8cc6c88700ff7af2ed0e) suggests the exact weight cancellation rather than treating unfiltered noise as an error source. The peer's [bounded positive Hamilton birth](https://github.com/eliottcassidy2000/each-problem/commit/017c5429d786410fac496dadca5b703e13147594) likewise preserves named contacts. The present operation prices two *observed* flips and does not construct an induced unit increment or prove a global Hamilton coverage theorem.

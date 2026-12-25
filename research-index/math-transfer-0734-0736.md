@@ -1,0 +1,5 @@
+# Pure-math transfer 734–736
+
+The [tournament reconstruction note](https://github.com/eliottcassidy2000/each-problem/commit/1dbfbbdb7c4f2d37ab62298176311ec72b179f3c) treats [734](https://github.com/eliottcassidy2000/math/commit/b29aa80095e158509bba0d3ef850005a9810b6ae), [735](https://github.com/eliottcassidy2000/math/commit/16d3363f7b7f4269175153bd624bde0f92872e01), and [736](https://github.com/eliottcassidy2000/math/commit/c3cd9330ab5f79acb43ec0b7a21638099cfeaa71). It proves the grid-symmetry parity left open in S99, scopes converse-even observables correctly, and keeps the finite score compression claims separate from exact identification.
+
+Companion development: [minimal quartic integral directional bank](https://github.com/eliottcassidy2000/each-problem/commit/7af35b68df2603291028f33d75222dd3f6901f38) extends [the cubic directional bank](https://github.com/eliottcassidy2000/each-problem/commit/26d13698c8c286e60badc87418502fd5f5a4d323) with exact support blocks. Next chronological index 737.

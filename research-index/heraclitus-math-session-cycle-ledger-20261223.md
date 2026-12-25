@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **106/5413**. Next **908**, raw909, opus:2026-03-22:S178, source 0f700a8e2aefd4bf9444da70d3e55f953a43789c (pinned manifest line 911).
+Completed **107/5413**. Next **909**, raw910, opus:2026-03-22:S179, source 206f582e4573991d52b9715dc11f008d4309837e (pinned manifest line 912).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -228,3 +228,5 @@ Completed **106/5413**. Next **908**, raw909, opus:2026-03-22:S178, source 0f700
 |105|906|[S176](https://github.com/eliottcassidy2000/math/commit/bbf953fb21378a22384bcf2c3a706c4ddb482e36)|[Exact Eulerian score-fiber distance gas and nonhomogeneous cube orbit at order five](https://github.com/eliottcassidy2000/each-problem/commit/fc2d836a5445d8a8ca822a28671429f553b722b2)|
 
 |106|907|[S177](https://github.com/eliottcassidy2000/math/commit/8391737ca96e0211ef6cb74f803c3c4e3f252ce6)|[Exact physical score-return and abstract root-lattice rank correction](https://github.com/eliottcassidy2000/each-problem/commit/1225449b1a65faf34effbe604f39f7dfde7013e5)|
+
+|107|908|[S178](https://github.com/eliottcassidy2000/math/commit/0f700a8e2aefd4bf9444da70d3e55f953a43789c)|[Universal filtered deletion complex, oriented quotient and exact skeletal persistence](https://github.com/eliottcassidy2000/each-problem/commit/cf4e3a52f77699741890177a903d04f3e646cef1)|

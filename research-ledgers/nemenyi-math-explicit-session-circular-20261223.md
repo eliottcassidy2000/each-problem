@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **11 = kind-pasteur:2026-03-05:S12**, completed **413/5432**.
+The audit recovery is complete. Current next index **14 = kind-pasteur:2026-03-05:S14b**, completed **416/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -822,3 +822,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 411 | 8 | kind-pasteur:2026-03-05:S9 | [Minimum Hamilton counts and named triangle module](../tournaments/nemenyi-s9-minimum-hamilton-classification-20261225.md) — c73f3308bd7a154daec713309857bacae79f4742 |
 | 412 | 9 | kind-pasteur:2026-03-05:S10 | [Exact alternating endpoint defect transport](../tournaments/nemenyi-s10-alternating-endpoint-defect-transport-20261225.md) — d2b0dfde7966ec5a350c8db484556c75016056ac |
 | 413 | 10 | kind-pasteur:2026-03-05:S11 | [All named Tribonacci deletion cards](../tournaments/nemenyi-s11-tribonacci-deletion-deck-20261225.md) — 587bb149e94fd3777965c3e5aaa032f2e6ff89ca |
+| 414 | 11 | kind-pasteur:2026-03-05:S12 | [Universal conflict embeddings and sharp odd-hole budgets](../tournaments/nemenyi-s12-universal-induced-conflict-and-sharp-holes-20261225.md) — 509d51b62aba57f5ba8681ccc1da25b0b7ea66f3 |
+| 415 | 12 | kind-pasteur:2026-03-05:S13 | [Exact hard-core coverage observer from Hamilton deletions](../tournaments/nemenyi-s13-hardcore-site-coverage-deletion-transform-20261225.md) — 87e9390ab849d1081bc792fbef8681641f2c56d0 |
+| 416 | 13 | kind-pasteur:2026-03-05:S14 | [Exact number of real roots for single-return triangle ladders](../tournaments/nemenyi-s14-single-return-exact-real-root-count-20261225.md) — 8e33c7528df0533496c9de5a756c5f3fba639cf3 |

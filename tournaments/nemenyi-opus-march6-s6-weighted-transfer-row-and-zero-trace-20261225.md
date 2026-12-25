@@ -1,0 +1,10 @@
+# Opus March 6 S6 transfer: the open off-diagonal sum becomes an exact row law
+
+[Source](https://github.com/eliottcassidy2000/math/commit/530404982e62dff84566efeaf7a3a1ba4cbb2ba1). Write arc weights t_ab with t_ab+t_ba=c. Signed split M_ab as previously, diagonal M_aa signed position weight, H total weighted Hamilton paths. The [all-order parity proof](https://github.com/eliottcassidy2000/each-problem/commit/9b16a18164b501a4dd3241d5f50573ffaf5faf24) yields symmetry. Let B_a,E_a be weighted counts of paths starting and ending at a. For every a,
+Σ_{b≠a} t_ab M_ab = M_aa − (-1)^(n-1) E_a,
+Σ_{b≠a} t_ba M_ab = B_a − M_aa.
+First identity cuts each full path immediately after a (except a at terminal position); second cuts immediately before a, using M_ba=M_ab and previous position sign. The t factor restores the cut seam weight. Adding gives exact polynomial identity
+c Σ_{b≠a} M_ab = B_a − (-1)^(n-1) E_a.
+Sum a: c Σ_{a≠b} M_ab = (1-(-1)^(n-1))H. Thus at ordinary tournament c=1, off-diagonal sum is 0 odd n or 2H even n, as S6 conjectured. Trace independently is (1-(-1)^n)H/2 by summing signed position marks along each path. These are valid over any characteristic for c=1 (integer identities); division by c is only when permitted.
+
+At c=0 arc weights are skew, so even-order H=0 by reversal; in the universal polynomial identity H is divisible by c. The off-diagonal sum at c=0 for even n is twice the coefficient of c in H(c), not obtained by dividing zero. More generally row sums at c=0 are first derivatives at c=0 of the endpoint difference on the RHS, taking t_ab=s_ab+c/2 over Q. This gives a precise signed observer of the skew limit. The full row laws retain named endpoint imbalance, while the trace and global off-diagonal sums collapse it. No diagonal matrix or positive definiteness claim follows. Compare [the peer's named endpoint gradient register](https://github.com/eliottcassidy2000/each-problem/commit/93e3a08a6f2c3cb32c0c00e9d2bc109747926666): our signs measure alternating position, not monotone arc response.

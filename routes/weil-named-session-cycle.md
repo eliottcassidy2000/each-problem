@@ -647,3 +647,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 315/5415 · index 4960 · 2026-10-30 main S115 (pinned 7aa86d85) · 7a02fed787cfaa109e691db6d0574d0b9408528f · exact weighted mixed-radix suffix deficit transfer, second-best loss/count, no positive gap among unrestricted entries; 1110 exact histogram controls plus 2929 diagnostic physical parameter tests. Slack 1798160573.979629.
 
 - 316/5415 · index 4961 · 2026-10-30 main S116 (pinned 7aa86d85) · 026cb3085ee39c3e18c7ef8262bdc51cd594a35c · exact sufficient precision for clock-bounded entry optimizer and two-sided deficit window Ω_w(3^(-H)) to O_w(1/H); 12288 integer height controls. Explicit archive credit for overlapping S114 transfer. Slack 1798160678.955169.
+
+- 317/5415 · index 4962 · 2026-10-30 main S117 (pinned 7aa86d85) · 08598fb8b8a650b413d465b873b5d9c8761016f7 · exact skew-double twin-free ordinal component defect factoring and borrow-run joint hard-rod separator, 1529 ordinal pairs and 1110 all-mask controls. Slack 1798160798.817909.

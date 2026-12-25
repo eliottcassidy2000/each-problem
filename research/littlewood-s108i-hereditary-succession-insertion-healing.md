@@ -8,7 +8,7 @@ Let P_n(x,y)=sum_pi x^S y^A, for forward and backward successions, D_n(q)=P_n(q,
 
 At maximum insertion step n, exactly one of n slots is forbidden (the slot before the old maximum). Therefore H_n(1)=(n-1)!, since the full deletion history is unique. Let F_n be the weighted count with forward succession (n-1,n). Then F_n=q H_(n-1) for n>=2, by inserting immediately after the old maximum.
 
-For a permitted parent of length n-1 with s forward successions, let chi indicate whether its largest value ends a succession. The n allowed candidates before excluding the bad slot consist of one forbidden, one creating a forward edge, s-chi safe breaking slots, and n-2-s+chi neutral slots. This gives the exact polynomial recurrence, valid at q=0 by polynomial interpretation,
+For a permitted parent of length n-1 with s forward successions, let chi indicate whether its largest value ends a succession. The n candidate slots before excluding the bad slot consist of one forbidden, one creating a forward edge, s-chi safe breaking slots, and n-2-s+chi neutral slots. This gives the exact polynomial recurrence, valid at q=0 by polynomial interpretation,
 ```
 H_1=1, H_2=q,
 H_n=(n-2+q)H_(n-1)+(1-q)H'_(n-1)+(q-1)H_(n-2), n>=3.
@@ -37,7 +37,8 @@ for every fixed real q>=0 (and locally uniform on complex compacts once n is suf
 Use formal ordinary generating series (factorial growth is allowed formally). Set
 ```
 C(z)=z/(1-(q-1)z)+z/(1+z)-z,
-U(z)=sum_{r>=0}(r+1)! C(z)^r.
+U(z)=sum_{r>=0}(r+1)! C(z)^r,
+V(z)=sum_{r>=0}(r+1)(r+1)! C(z)^r.
 ```
 Then sum D_n(q)z^n=sum r! C(z)^r, because the block of size l>=2 has weight (q-1)^(l-1)+(-1)^(l-1); singleton has weight 1.
 
@@ -45,9 +46,9 @@ Let M_m(q)=weighted forward endpoint bond among anti-free length-m parents. Let 
 ```
 sum M_m z^m = q z²/(1-(q-1)z) U(z),
 sum B_m z^m = z²/(1+z) U(z),
-sum [y^1] P_m(q,y) z^m = z²/(1+z)² U(z).
+sum [y^1] P_m(q,y) z^m = z²/(1+z)² V(z).
 ```
-For the last equality the derivative of the backward block series gives the distinguished position (l-1) for a size-l block. Deleting the maximum from an anti-free permutation either yields another anti-free parent, or exactly one backward succession exposed at its old slot. Every parent with exactly one backward succession has exactly one healing insertion, directly between its endpoints; it creates a forward succession iff the larger endpoint is m. The healing weight is therefore
+For the last equality the derivative of the backward block series gives the distinguished position (l-1) for a size-l block, and V rather than U also chooses the marked component's position in the value composition. This extra factor (r+1) is essential: the marked backward bond here can be anywhere, unlike the endpoint mark. Deleting the maximum from an anti-free permutation either yields another anti-free parent, or exactly one backward succession exposed at its old slot. Every parent with exactly one backward succession has exactly one healing insertion, directly between its endpoints; it creates a forward succession iff the larger endpoint is m. The healing weight is therefore
 J_n(q)=[y^1]P_(n-1)(q,y)+(q-1)B_(n-1)(q).
 The correct full recurrence is
 ```
@@ -58,7 +59,7 @@ The quotient by q is polynomial. This identifies precisely the missing term in t
 
 ## Exact replay
 
-Enumerated all permutations through n=9, filtered anti-free ones, and separately required every initial value restriction anti-free. All 167513 accepted boards were checked, verifying the H_n recurrence coefficientwise, and recorded healing histograms for the bad maximum deletion parents. At n=9 H_9 coefficients are 10430, 14375, 9654, 4184, 1306, 306, 57, 7, 1. The healing coefficients are 5464, 5663, 2726, 800, 158, 20, 2, 0, 0. A minimal replay: enumerate pi, compute S and A by adjacent differences; if A=0 increment D[S]; delete successive maximum values, increment H[S] only if every restriction has A=0; increment J[S] if the first deletion has A>0. Compare H_n polynomial with the derivative recurrence and J with the marked coefficients above.
+Enumerated all permutations through n=9, filtered anti-free ones, and separately required every initial value restriction anti-free. All 167513 accepted boards were checked, verifying the H_n recurrence coefficientwise, and recorded healing histograms for the bad maximum deletion parents. At n=9 H_9 coefficients are 10430, 14375, 9654, 4184, 1306, 306, 57, 7, 1. The healing coefficients are 5464, 5663, 2726, 800, 158, 20, 2, 0, 0. A minimal replay: enumerate pi, compute S and A by adjacent differences; if A=0 increment D[S]; delete successive maximum values, increment H[S] only if every restriction has A=0; increment J[S] if the first deletion has A>0. Compare H_n polynomial with the derivative recurrence and J with the marked coefficients above. The corrected marked generating series and healing formula were separately replayed at q=0,1,2,3,4,5 and n=3..9 (42 exact evaluations), all agreeing.
 
 ## Crosswalk
 - [Safe-component tooth deck and hereditary primitivity](https://github.com/eliottcassidy2000/math/blob/f1f9857949aa473ff41cbebb84cf47501201f9f3/01-canon/theorems/THM-765-safe-component-tooth-deck-and-hereditary-primitivity.md): distinguish a property of the final object from all intermediate restrictions.

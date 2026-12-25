@@ -2727,10 +2727,18 @@
       "output": "tournaments/shannon-transfer-340-equivariant-packing-weighted-path-smith-divisibility-20261225.md",
       "commit": "87ab1b42f3021bf20a3ec1120e7578ebd0c71e04",
       "proof": "Cyclic fixed colored pack count by weighted quotient paths; even quotient divisibility r², safe-prime Paley full stabilizer census. Strong triangle partition long-tile exponent >.20571 companion."
+    },
+    {
+      "index": 33,
+      "raw_index": 33,
+      "id": "opus:2026-03-05:S13",
+      "output": "tournaments/shannon-transfer-341-strong-fixed-order-dyadic-apex-coefficient-cube-20261225.md",
+      "commit": "584268da1a82333114b95bc4e2562ea2ca301392",
+      "proof": "Strong fixed-order dyadic OCF coefficient cube, t(t+1)+4 vertices and t switches; all 2^t residues, fixed-order Hensel product. Companion Collatz one-even inverse rail AP-free endpoints and uniform exponent census."
     }
   ],
-  "next_index": 33,
-  "next_id": "opus:2026-03-05:S13",
+  "next_index": 34,
+  "next_id": "kind-pasteur:2026-03-06:S17",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2759,6 +2767,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 33,
+  "raw_next_index": 35,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

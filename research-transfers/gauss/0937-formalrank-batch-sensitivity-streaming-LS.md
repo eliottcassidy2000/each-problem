@@ -1,0 +1,18 @@
+# Transfer 937 — batch dependence of FormalRank and exact streaming least-square repair
+
+Source https://github.com/eliottcassidy2000/math/commit/976210d2c9a433a49a494f59291ad67765a502fb . S91h formalrank.py explicitly adds atanh((wins-losses)/(wins+losses)) per batch, clamped at ±.9999, and advertises one-pass exact evidence and Bradley-Terry equivalence. These are not the same with arbitrary batching. This note is an analysis/alternative mathematical estimator, not a production patch or empirical quality claim.
+
+Counterexample: A vs B seven wins and three losses and A vs C one win and two losses. Batch A/B as one and A/C as one, and the scores are A=(log(7/3)-log2)/2≈.077, C=(log2)/2≈.347, B=−log(7/3)/2, so C>A. Split the same A/B observations into ten individual events and leave A/C batch: clamped A/B evidence becomes 4 atanh(.9999), so A>C. The raw win/loss data are identical. Even using unclamped positive mixed batches, sums of log empirical odds are not log odds of pooled counts. The rank method also sorts and is O(n log n), not O(n) in general. Neither empirical log-odds summation nor its chosen tanh confidence is general Bradley-Terry MLE or calibrated certainty.
+
+## Exact streaming alternative for a specified weighted least-square model
+On a connected comparison graph with weighted signed edge observations y_e on oriented pairs, minimize ∑ w_e(y_e-b_e^T theta)² over zero-sum potentials, b_e=e_i-e_j. Let L=∑w_e b_e b_e^T and h=∑w_e y_e b_e, theta=L^+h. Add one observation of weight w>0, pair b, value y. Then
+theta'=theta + [w/(1+wR)] L^+b (y-b^T theta), R=b^T L^+b,
+and optimal residual increases by w(y-b^T theta)²/(1+wR).
+The inverse on zero-sum space updates by L'^+=L^+−(w/(1+wR)) L^+ b b^T L^+, extended as zero on constants. For grouped observations of the same edge, the weighted sum and total weight aggregate associatively; for the objective also retain the sum w y², so regrouping does not change the optimizer or residual.
+
+Proof. Restrict to the zero-sum space, where connected positive-weight graph Laplacian is positive definite. The Sherman–Morrison formula is verified by multiplying the claimed update by L+wbb^T. Also h'=h+wyb, so rearrangement gives the theta' formula. Completing the square in the old objective around theta gives min increment min_d [d^T L d + w(y-b^T theta-b^T d)²], attained at the displayed rank-one shift; substitution gives the residual expression. The aggregation statement follows directly from the quadratic sufficient statistics. This is an honest one-update formula (dense inverse maintenance O(n²) per observation, not constant), and a **different estimator** from aggregated binomial likelihood. If instead the desired evidence is Bayesian for two fixed win-probability hypotheses p1,p0, the exact additive log-likelihood is wins log(p1/p0)+losses log((1−p1)/(1−p0)), not the empirical log ratio; its additivity is due to independent observations under the stipulated hypotheses. It separates literal data collection from the choice of statistical model.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/6d5125c495a08c36a64addbf8bebdbe039c0a077 — kind-pasteur-2026-07-03-S27: consolidate -- session log + HYP-3983 INDEX + memory + reflection the-independence-obstruction.m
+- https://github.com/eliottcassidy2000/math/commit/05ee40b924659b9d5a83e89ff7c08c28a4ef04d2 — mac-mini-2026-06-30-S54: the RADIUS-1 BAND over-constraint FORCES the construction for n>=12. Consecutive base {1..n-2} cover
+- https://github.com/eliottcassidy2000/math/commit/6f38b1c44b97c854268163340a39e39e4db46427 — mac-mini-2026-07-07-S51: close-out -- cylinder tiling model validated (Z(n) exact n=5..8, winding-bit crossing rule derived);

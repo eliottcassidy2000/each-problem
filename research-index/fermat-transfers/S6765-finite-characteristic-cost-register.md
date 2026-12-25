@@ -1,0 +1,7 @@
+# Exact finite-characteristic loss in the mixed-radix cost register
+
+Source: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/prime23_cycle_stripes_euler_cost_20261203/README.md
+
+The integer cyclotomic cost polynomial recovers the multiset of radices, but reduction modulo a prime p forgets a precise extra coordinate. Write each b=p^a c with (p,c)=1, c≥1. In F_p[X],
+[b]_X=(X−1)^(p^a−1) [c]_X^(p^a).
+This follows by Frobenius from X^b−1=(X^c−1)^(p^a). For a radix list let T_c=sum of p^a over entries with prime-free part c, and k be its length. The polynomial over F_p determines exactly T_c for every c>1 and D=sum_b(p^a−1). Indeed primitive mth roots with p∤m, m>1 give multiplicity sum_{c:m|c}T_c; primitive orders are disjoint in an algebraic closure even when cyclotomic factors split. Finite Möbius inversion recovers the T_c. The root 1 has multiplicity D. Conversely these invariants determine the monic polynomial. If k is also supplied, T_1=D+k−sum_{c>1}T_c. They cannot in general recover the individual a's even with k fixed. Over F_2, radix lists (2,2,8) and (4,4,4) have k=3 and cost polynomial (X−1)^9 in both, but products 32 and 64 over integers. Thus the full polynomial, when reduced to one characteristic, need not even recover the original integer height. This is a named ramification/Frobenius loss, not an identification with the 23-adic dynamics or a lattice isometry.

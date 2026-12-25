@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **62 = opus:2026-03-06:S4**, completed **464/5432**.
+The audit recovery is complete. Current next index **65 = opus:2026-03-06:S7**, completed **467/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -873,3 +873,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 462 | 59 | opus:2026-03-06:S1 | [Exact Hamilton size-biased mean and flip triangle covariance on tiling charts](../tournaments/nemenyi-opus-march6-s1-tiling-moment-closed-form-20261225.md) — f14271b59e70d48f4ba651a32b5c50fbd56b0f40 |
 | 463 | 60 | opus:2026-03-06:S2 | [Full pin-grid S3 action and stabilizer inventory](../tournaments/nemenyi-opus-march6-s2-pin-sigma-s3-orbit-inventory-20261225.md) — 040963013c445b4cb488b854149fb932133db51a |
 | 464 | 61 | opus:2026-03-06:S3 | [Exact POS and blue-self eligibility joint law](../tournaments/nemenyi-opus-march6-s3-pos-endpoint-conditioned-eligibility-20261225.md) — 5e0da8d91d7d759407d42b24b3f6fa10f913a4eb |
+| 465 | 62 | opus:2026-03-06:S4 | [Fano double system Heawood overlap and Paley31 nonresolvable cyclic designs](../tournaments/nemenyi-opus-march6-s4-paley-fano-heawood-cyclic-sts-obstruction-20261225.md) — 77e99aba26e2bc7cc4e8dfac9c49fb246f401ab4 |
+| 466 | 63 | opus:2026-03-06:S5 | [Primary-source closure of named Redei-Berge and W-register equivalence](../tournaments/nemenyi-opus-march6-s5-c3-named-path-register-exact-fibers-20261225.md) — 99df7ed63570f14487523d3a9098f55e11de5e67 |
+| 467 | 64 | opus:2026-03-06:S6 | [Exact constant-sum weighted transfer row identities](../tournaments/nemenyi-opus-march6-s6-weighted-transfer-row-and-zero-trace-20261225.md) — 6a9b18e3f7bbbd4941263eca1828b514f70d7e3c |

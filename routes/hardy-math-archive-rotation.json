@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 170,
+  "next_index": 171,
   "completed": [
     {
       "index": 5227,
@@ -2145,6 +2145,12 @@
       "id": "opus:2026-03-09:S51k",
       "commit": "451907bd6aa08e2ed2d24a441fbb7c85eabb63e5",
       "path": "research/rotation/hardy-s51k-cycle-pairing-Smith-versus-edge-lifts-20261225.md"
+    },
+    {
+      "index": 170,
+      "id": "opus:2026-03-09:S51l",
+      "commit": "93bcc35dd58ed080006c50a8ce423fd8a2941238",
+      "path": "research/rotation/hardy-s51l-three-star-probes-and-exact-lift-Gram-20261225.md"
     }
   ],
   "initial_manifest": {

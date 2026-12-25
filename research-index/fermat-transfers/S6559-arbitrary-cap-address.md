@@ -1,0 +1,11 @@
+# S6559 — Arbitrary cap-address count with three marked core registers
+
+Source: [downward cap phase](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/chanpak_downward_cap_phase_242526_20261202/README.md). **Proved.** Take a tournament T with marked u, append a transitive sink cap D on r sites z₁,…,zᵣ, and reverse any marked subset J of the contact arcs u→z_i. Let H=H(T), h₀=H(T−u), E=E_u(T), L=L_u(T) as in the source. For each nonempty subset C of cap sites, call it eligible if its greatest index belongs to J. Let Q(J)=Σ_(i∈J)2^(i−1), the number of eligible subsets. Let P(J) count eligible subsets whose complement is empty or whose least complementary index is not in J. Then the exact height after the cap flips is
+
+    H − [1∈J]E + Q(J)(L−h₀) + P(J)h₀.
+
+Proof: paths that never return from the cap to T are the original ordered join paths, except those ending at u before entering z₁ when that arc has flipped. Every other path uses a unique cap-to-T return because all returns lead to the same u. Its word is T₁, C in increasing order, T₂ starting at u, complement C in increasing order. T₁ may be empty. The nonempty C must be eligible. If T₂ contains another site then its last site is not u and the final cap connection is free, giving L−h₀ possible ordered splits. If T₂={u}, its outgoing contact to the remaining cap must be available; this is exactly the P(J) restriction. This classifies all paths without overcounting.
+
+For J=all r sites, P=1, Q=2^r−1. The full star reversal has gain (2^r−1)(L−h₀)+h₀−E, different from a single reversal plus transitive padding. For J={i} with i>1, Q=2^(i−1) and P=Q: i belongs to C, so no complement can have minimum i. Hence and the gain for i>1 is exactly 2^(i−1)L. For i=1, Q=P=1, gain L−E, the archived one-cap case. This gives an independent physical cap position for each power-of-two valuation (provided L odd), with fixed lower height and all remaining contacts unchanged. Multiple chosen indices require the correction P and cannot be treated as independent switches.
+
+Replay: direct subset Hamilton DP confirmed the full formula on all 2,220 combinations of tournament orders 2–4, any labelled orientation, mark 0, cap sizes 1–4 and all J. This is not control of both endpoint heights or strong lower boards.

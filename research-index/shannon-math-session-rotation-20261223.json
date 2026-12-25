@@ -2327,10 +2327,18 @@
       "output": "chan-pak/shannon-s337-sharp-packing-stratified-terrace-spectrum.md",
       "commit": "a0086a4f957a0c053dc593bb2eadb5b654a603ac",
       "proof": "Fixed packing k on minimum-triangle terrace: sharp distinct-count sparsity Θ_k((log X)^(2k)), binary superincreasing inverse."
+    },
+    {
+      "index": 5396,
+      "raw_index": 5401,
+      "id": "S338",
+      "output": "chan-pak/shannon-s338-prime-lanes-fail-on-full-minimum-triangle-terrace.md",
+      "commit": "3e76575fe15d8615f7bda006f34111157ede76f0",
+      "proof": "All-order full minimum-triangle terrace primes/7p count O(X^.99) using monotone two-end corridor kernels and summable irreducible word weights."
     }
   ],
-  "next_index": 5396,
-  "next_id": "S338",
+  "next_index": 5397,
+  "next_id": "dated-erdos23_session_synthesis_20261130",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2359,6 +2367,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5401,
+  "raw_next_index": 5402,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

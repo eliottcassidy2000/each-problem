@@ -33,7 +33,7 @@ The two new charges constrain the *same* P_R,Q_R,P_B,Q_B,P_O ledger. Maximizing 
 
 ## Exact relaxed census
 
-Start with the 57 overapproximating (r,T,Z) rows determined by the old Jensen and L constraints (the replay reports the actual count). Keep only those passing the old r−136 test with its relaxed ledger. For each, enumerate integer P_O,Q_R,Q_B,P_R, determine P_B from D, and set P_B8 to its largest allowed value (which only weakens charge 2). Apply the three necessary inequalities above. Only the following two rows survive:
+Start with the 61 overapproximating (r,T,Z) rows determined by the old Jensen and L constraints (the replay reports the actual count). Keep only those passing the old r−136 test with its relaxed ledger. For each, enumerate integer P_O,Q_R,Q_B,P_R, determine P_B from D, and set P_B8 to its largest allowed value (which only weakens charge 2). Apply the three necessary inequalities above. Only the following two rows survive:
 - (138,0,0): 1167 relaxed ledgers;
 - (138,1,0): 1 relaxed ledger.
 

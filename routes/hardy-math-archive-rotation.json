@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 210,
+  "next_index": 211,
   "completed": [
     {
       "index": 5227,
@@ -2385,6 +2385,12 @@
       "id": "opus:2026-03-12:S66",
       "commit": "d2a7b42fb76a4647187542891177b3848809dce3",
       "path": "research/hardy-archive-0396-all-fixed-moment-ratio-cotangent-head.md"
+    },
+    {
+      "index": 210,
+      "id": "opus:2026-03-12:S67",
+      "commit": "8f361073b57da456bac126a903ce836d1079728d",
+      "path": "research/hardy-archive-0397-interval-H1-all-deletion-cards.md"
     }
   ],
   "initial_manifest": {

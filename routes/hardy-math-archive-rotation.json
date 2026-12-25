@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 122,
+  "next_index": 123,
   "completed": [
     {
       "index": 5227,
@@ -1857,6 +1857,12 @@
       "id": "opus:2026-03-07:S42",
       "commit": "b8511da7e224a5d9c905ba6b25b6279631bc72ea",
       "path": "tournaments/hardy-cycle-rich-good-deletion-exact-classification.md"
+    },
+    {
+      "index": 122,
+      "id": "opus:2026-03-07:S43",
+      "commit": "efe8f9cbd39533ff97df29b035d6af0683a6cc31",
+      "path": "tournaments/hardy-minimum-triangle-chain-sharp-good-deletion-count.md"
     }
   ],
   "initial_manifest": {

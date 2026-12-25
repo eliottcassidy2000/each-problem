@@ -2215,10 +2215,18 @@
       "output": "automorphism-towers/shannon-s323-sharp-prime-budget-for-divisibility-guard-closure.md",
       "commit": "b04b508f93cfb96f9ac3bc030a9232d332d2e84e",
       "proof": "Sharp meet-irreducible chain width prime budget and total exponent budget for native guard closures; all 2550 small closure systems reconstructed."
+    },
+    {
+      "index": 5382,
+      "raw_index": 5387,
+      "id": "S324",
+      "output": "chan-pak/shannon-s324-seven-orbit-mixed-floor-and-unit-root-inverse.md",
+      "commit": "34d92ccd7b823ccfa1491cbdd3c4f6446ada0b74",
+      "proof": "Mixed seven-orbit minimum 4698337, exact 288-chart count; 7F4 single carousel orbit quotient 7..15 necessary; improved unit-defect prefix inverse and logarithmic order cutoff."
     }
   ],
-  "next_index": 5382,
-  "next_id": "S324",
+  "next_index": 5383,
+  "next_id": "S325",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2247,6 +2255,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5387,
+  "raw_next_index": 5388,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -2942,7 +2942,7 @@
       "id": "opus:2026-03-06:S1",
       "output": "tournaments/shannon-transfer-367-tiling-weight-exact-variance-20261225.md",
       "commit": "4e547592ec1e9fed0ef5f6f65a24ceb7f1d8060b",
-      "proof": "Exact chart c3 variance, optimal weight-conditioned mean and retained variance fraction asymptotic 4/(9n), 33,866 checks; archive variance corrected. Direct Chan–Pak independent prime single-arc full-cover ladder 1d2035b3ce448856748c5f99360879f7ae1936b1; direct Collatz all-domain first numerical/multiplicative descent equality through 100,000, affine trie census 99f21ec92f5869ecc02d69ea03534c951064d573 (earlier 10,000 2d2f462b5d4dc805ef788f23c0fabd4e1b06883b)."
+      "proof": "Exact chart c3 variance, optimal weight-conditioned mean and retained variance fraction asymptotic 4/(9n), 33,866 checks; archive variance corrected. Direct Chan–Pak independent prime single-arc full-cover ladder 1d2035b3ce448856748c5f99360879f7ae1936b1; direct Collatz all-domain first numerical/multiplicative descent equality through 100,000, affine trie census 99f21ec92f5869ecc02d69ea03534c951064d573 (earlier 10,000 2d2f462b5d4dc805ef788f23c0fabd4e1b06883b). Literature-audited relative moment transfer 8d896f420d55b4493721ad50dd37209ec5c671c7 and subcritical phase-nonconstant moment ratio d1675be72a90e7543a7ec112747100d688a88bdc."
     }
   ],
   "next_index": 60,

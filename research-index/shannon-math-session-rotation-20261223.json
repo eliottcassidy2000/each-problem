@@ -2063,10 +2063,18 @@
       "output": "chan-pak/shannon-s303-ternary-normal-form-unlabelled-fibre.md",
       "commit": "b93885f2a51902a4d0afef875d171305436747fd",
       "proof": "Eligible runs fixed pointwise by Aut; exact unlabelled matching fiber and Aut(R)×C3^j; 1814 expansion checks."
+    },
+    {
+      "index": 5363,
+      "raw_index": 5368,
+      "id": "S304",
+      "output": "collatz/shannon-s304-finite-forbidden-signed-descent-profile.md",
+      "commit": "226c2ee9160cc2178a039266a44a42249937a6a6",
+      "proof": "Arbitrary finite forbidden set, sharp worst asymptotic depth-L mixed-signed contraction; 1560 BFS checks."
     }
   ],
-  "next_index": 5363,
-  "next_id": "S304",
+  "next_index": 5364,
+  "next_id": "S305",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2095,6 +2103,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5368,
+  "raw_next_index": 5369,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

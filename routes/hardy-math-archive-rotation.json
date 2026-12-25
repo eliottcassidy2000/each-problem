@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 150,
+  "next_index": 151,
   "completed": [
     {
       "index": 5227,
@@ -2025,6 +2025,12 @@
       "id": "opus:2026-03-08:S49c",
       "commit": "7f2b138b8d1a583097e7f7ed46410672e238cc1a",
       "path": "tournaments/hardy-walsh-physical-support-versus-orbit-compression-audit.md"
+    },
+    {
+      "index": 150,
+      "id": "opus:2026-03-08:S50",
+      "commit": "92a21f76b2c0cd654ec04d48a5a9ed0edca53713",
+      "path": "tournaments/hardy-integral-relative-h2-split-bad-root-tariff.md"
     }
   ],
   "initial_manifest": {

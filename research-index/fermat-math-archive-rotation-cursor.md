@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **846/7425**. Next expanded **6782**, base 2080 120_mathieu_golay_golden_fold_20261204. Wrap at 7424→0 until 5936.
+Completed **851/7425**. Next expanded **6787**, base 2085 central_polygonal_square_star_two_pell_clocks_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -904,3 +904,8 @@ Completed **846/7425**. Next expanded **6782**, base 2080 120_mathieu_golay_gold
 | 6779 | 2077 | two_centers_23_133_seven_rail_20261203 | [Exact 7-adic valuation density on the physical times-seven rail](https://github.com/eliottcassidy2000/each-problem/commit/b960ee9f2eb73612e262ad02e8b26c235ffc1a1f) |
 | 6780 | 2078 | two_hundred_switches_20261203 | [All exact equal-displacement Lee-shell pairs](https://github.com/eliottcassidy2000/each-problem/commit/74713897df6002730df5b79d6062202b83c96971) |
 | 6781 | 2079 | 120_marked_torsors_golden_tower_20261204 | [Integral cross-family disjointness on cyclic duad clocks](https://github.com/eliottcassidy2000/each-problem/commit/c9dd3244b92f53089996983f0e79bb56a1700050) |
+| 6782 | 2080 | 120_mathieu_golay_golden_fold_20261204 | [Exact support-rank extension of pinned Golay exterior sectors](https://github.com/eliottcassidy2000/each-problem/commit/0296da40edecd7b11169a0653799a9f7ae0253d3) |
+| 6783 | 2081 | a002061_live_chords_and_moore_duads_20261204 | [Singleton-root equitable Moore addresses force leaf-block divisibility](https://github.com/eliottcassidy2000/each-problem/commit/10118d075ff74367f49723e79bb61a5967001d7c) |
+| 6784 | 2082 | a002061_minimum_atlas_projective_moore_20261204 | [Finite all-candidate fence for a fixed multiplier on the Eisenstein rail](https://github.com/eliottcassidy2000/each-problem/commit/ec7997e0ef3791a6034ebd90f11f5b8e8a3fc3dd) |
+| 6785 | 2083 | aliquot_untouchable_pair_sevenfold_dyadic_barrier_20261204 | [Uniform tail bound for deep even-source aliquot layers](https://github.com/eliottcassidy2000/each-problem/commit/02bcd72cf706a8fcc99d8c6a4cc4afa199e30315) |
+| 6786 | 2084 | bridge_19_20_21_symmetry_grammar_20261204 | [Free-row extremizers and full local Collatz return clocks](https://github.com/eliottcassidy2000/each-problem/commit/9c0f8aadbab64154c7c6c4e24d49db455e0dc4dd) |

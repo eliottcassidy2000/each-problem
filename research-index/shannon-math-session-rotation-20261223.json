@@ -2519,10 +2519,18 @@
       "output": "chan-pak/shannon-bounded-gain-linear-core-and-stock-three.md",
       "commit": "017c5429d786410fac496dadca5b703e13147594",
       "proof": "Linear 3w old vertex core for all positive Hamilton gains 2w; induced bounded gain obstruction H≤(3w)!; mixed stock-three gain-six classified."
+    },
+    {
+      "index": 7,
+      "raw_index": 7,
+      "id": "kind-pasteur:2026-03-05:S8",
+      "output": "chan-pak/shannon-run-stock-sharp-moduli-and-port-capacity.md",
+      "commit": "cdd72809517274216ea4897d84313c7edf6fb6f0",
+      "proof": "Sharp run-stock congruences 12/24, stable merge port alphabet k+1, logarithmic induced gain obstruction; exact n<=6 checks."
     }
   ],
-  "next_index": 7,
-  "next_id": "kind-pasteur:2026-03-05:S8",
+  "next_index": 8,
+  "next_id": "kind-pasteur:2026-03-05:S9",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2551,6 +2559,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 7,
+  "raw_next_index": 8,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

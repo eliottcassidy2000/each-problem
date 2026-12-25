@@ -500,3 +500,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 19:39–19:41 UTC: actual p06_certificates/scope_and_open_problems.tex L1–300, density and mark scope distinctions, strict first arrivals, late time moment, shrinking interval, shifts and long words, comparison and effective sparse counts. [Five-target exact disjoint tilted-minimum witnesses](https://github.com/eliottcassidy2000/each-problem/commit/a78b9ff7581c75e746321c6a7a692f473e8bb2e7), Slack 1798227682.442829 verified. Finite antichain raises source gap lower coefficient by >2.90 times; no convergence theorem. Next L301.
+
+
+- 2026-12-25 19:55–19:57 UTC: peer-led [sharp coarsened profile support entropy R_b and adaptive reset capacity ceiling](https://github.com/eliottcassidy2000/each-problem/commit/8aa633b57d86bdeafe8e788d0beb6f93bbb4a198), Slack 1798228633.918889 verified. Typical support both lower and upper, conditional on symbolic ballot and source/peer finite packet transfer. Does not renew selected survivor packets; no new contiguous source reading credit. Next scope_and_open_problems.tex L301.

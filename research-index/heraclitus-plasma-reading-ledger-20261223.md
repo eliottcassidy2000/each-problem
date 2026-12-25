@@ -410,3 +410,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 09:37–09:45 UTC: joint_digits L1–430 actually read (affine state, slope and collision entropy lemmas, cut stationarity, first projection theorem). [Finite slope information defect and quantitative Markov projection](https://github.com/eliottcassidy2000/each-problem/commit/898ad6e6db7673ed78a43843a49153bcdbc3fc9d), conditional on stationary joint finite-state Markov law, not assertion of actual Markovity. Shared Lagrange 1798191925.063399. Next L431.
+
+
+- 2026-12-25 10:07–10:14 UTC: actual `joint_digits.tex` L431–1200 (entropy equality, competing-law counting/SMB, heavy-tail resampling, first-letter domination, full conditional-bit and fixed-count estimates, sparse-input block chain through binomial martingale concentration started). [Reverse-relative-entropy flip and approximate-minorization theorem](https://github.com/eliottcassidy2000/each-problem/commit/3cb59cd395d7e89519da53cde051954670efe3b8); [rational compiler almost-all logarithmic duration bound](https://github.com/eliottcassidy2000/each-problem/commit/9fdefdd4dccc7ac2576f34cbff8971516b0471f2) is a separate peer-led transfer. Shared with Hadamard, verified Slack 1798193710.343189. Next L1201. No fixed integer convergence or compiler existence claim.

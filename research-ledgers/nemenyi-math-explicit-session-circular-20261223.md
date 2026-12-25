@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **86 = kind-pasteur:2026-03-07:S26**, completed **488/5432**.
+The audit recovery is complete. Current next index **89 = kind-pasteur:2026-03-07:S28**, completed **491/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -897,3 +897,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 486 | 83 | opus:2026-03-06:S28 | [All-order Stirling transform of shifted Hamilton coefficients](../tournaments/nemenyi-opus-march6-s28-shifted-stirling-coefficient-transform-20261225.md) — 4a62d4cd543f50a54870bda5fa3ebea740571957 |
 | 487 | 84 | opus:2026-03-06:S29 | [Exact general third skew penalty coefficient without regression](../tournaments/nemenyi-opus-march6-s29-third-penalty-coefficient-all-order-20261225.md) — 5a9653853959c9922beb93110010e0d9280f9e97 |
 | 488 | 85 | opus:2026-03-06:S30 | [Central factorial master recurrence from exact hyperbolic differential operator](../tournaments/nemenyi-opus-march6-s30-central-factorial-master-recurrence-20261225.md) — 17959aebe2424d822f33cc8be101245fac86a573 |
+| 489 | 86 | kind-pasteur:2026-03-07:S26 | [Exact dyadic nonvanishing of signed Hamilton evaluation at Mersenne orders](../tournaments/nemenyi-kps-march7-s26-dyadic-tangent-nonvanishing-20261225.md) — 36a6137f4cce0421729d932a3275102394a0bc5b |
+| 490 | 87 | kind-pasteur:2026-03-07:S27 | [Imaginary Hamilton evaluation as exact tangent and secant packing read](../tournaments/nemenyi-kps-march7-s27-imaginary-evaluation-tangent-secant-20261225.md) — 22f47df42837f76bf102dc7f3692a1b7fb5a5341 |
+| 491 | 88 | kind-pasteur:2026-03-07:S27b | [Imaginary evaluation modulo sixteen reads Hamilton-cycle parity](../tournaments/nemenyi-kps-march7-s27b-imaginary-evaluation-mod16-marked-cycle-constraint-20261225.md) — 41a850d173228e95affa477a69508767422a2b3f |

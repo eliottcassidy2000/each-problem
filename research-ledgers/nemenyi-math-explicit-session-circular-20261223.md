@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **35 = kind-pasteur:2026-03-06:S18**, completed **437/5432**.
+The audit recovery is complete. Current next index **38 = kind-pasteur:2026-03-06:S18d**, completed **440/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -846,3 +846,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 435 | 32 | opus:2026-03-05:S12 | [Prime-order affine fixed odd-pack gain quotient](../tournaments/nemenyi-opus-s12-prime-order-affine-gain-quotient-20261225.md) — 2c217b0fe35cebb4013e5e80bd1e1d64e7c95889 |
 | 436 | 33 | opus:2026-03-05:S13 | [Exact transitive-cone Hamilton extrema and sorting tariff](../tournaments/nemenyi-opus-s13-transitive-apex-degree-extrema-20261225.md) — d75b7c38c50da0942c51ae139c023204029061a9 |
 | 437 | 34 | kind-pasteur:2026-03-06:S17 | [Explicit noninterlacing even with real-rooted parent and child](../tournaments/nemenyi-kps-s17-real-rooted-deletion-noninterlacing-20261225.md) — c5a9cf9ae1316ee51115b1cfe62220d592759242 |
+| 438 | 35 | kind-pasteur:2026-03-06:S18 | [Non-self-converse board reaches the self-converse score maximum](../tournaments/nemenyi-kps-s18-nonselfconverse-661-tie-20261225.md) — 80d165e421dee839e707d4b47a972ab113f9f564 |
+| 439 | 36 | kind-pasteur:2026-03-06:S18b | [Sharp first deletion interlacing failure and quadratic exact test](../tournaments/nemenyi-kps-s18b-deletion-interlacing-sharp-order-seven-20261225.md) — a1227fc8bf662730163d07a2ee0194f58722996f |
+| 440 | 37 | kind-pasteur:2026-03-06:S18c | [Anti-involution fixed cycle packing ledger and mod-eight law](../tournaments/nemenyi-kps-s18c-anti-involution-fixed-cycle-pack-mod8-20261225.md) — 303190fb89fa008950d9b5d10f0d0978e42ee39f |

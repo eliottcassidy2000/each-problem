@@ -1,0 +1,23 @@
+# Factor-nine entropy: exact sign and size of the pin interaction
+
+2026-12-25. This extends [the rare-wall slope](https://github.com/eliottcassidy2000/each-problem/commit/f42b63af380973bd9d36ab8e63bb9abe13f1ac07) and [the quantitative spacing argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798161690135509), isolating a signed interaction not visible from the tangent or its small remainder.
+
+Let beta=log_3(2), A=(1-delta,1), and let p(theta) be the two-sided *unconditioned* probability of sheet zero at phase theta in the full two-sheet model. Let Q=min{d>=1: ||d beta||<delta} for 0<delta<1/4. Then
+```
+E(1-delta)=E(1)+integral_A log2 p(theta) dtheta + I(delta)
+c (delta-||Q beta||) 4^(-Q) <= I(delta) <= C delta 4^(-floor(Q/3)).
+```
+In particular the independent product of the actual phase-dependent one-site marginals always overprices the entropy loss, strictly. The interaction here is relative to the integrated one-site cost, NOT relative to the endpoint tangent. This is only a corridor word/population result, not an ordinary orbit-duration improvement.
+
+Proof. The uniform measure on allowed full sheet words is a two-state inhomogeneous Markov chain after conditioning on its terminal vector. For successive marked sites i<j, conditioning site i to be zero screens off all earlier pins. Let L=(l0,l1) be the normalized unconditioned incoming row at i, R=(r0,r1) the normalized outgoing column at j, and M the ordered product of the U,D factors from i to j. These messages exist in the infinite limit by the uniform three-step contraction. All message coordinates are bounded below by an absolute constant, because every block of three has a mixed pair and its positive product has bounded entries. The exact conditional gain is
+```
+Pr(sheet j=0 | sheet i=0) / Pr(sheet j=0)
+= 1 + l1 r1 / ((m00 r0 + m01 r1)(l0 m00 + l1 m10)).
+```
+Indeed the difference of the cross-multiplied numerators is l1 r1 det M, and both U and D have determinant one. Taking logs thus gives an explicit positive phase function J(theta) with M the transfer word from theta's immediately preceding visit to A. The first return is bounded for each fixed delta by compactness and density of the irrational rotation. The piecewise continuous phase functions for finite-depth incoming and outgoing messages approximate J and log p uniformly, so the infinite phase functions are Riemann integrable. Endpoints of the finitely many return cells have measure zero. At fixed delta the bounded initial and terminal portions of any finite word have negligible effect on the per-step log count; the first-pin cost is bounded, and messages for every other pin are approximated uniformly outside boundary buffers. Therefore equidistribution and the chain rule give the formula with I(delta)=integral_A J(theta) dtheta.
+
+If the gap is d, the two factors in the gain denominator are each at most 2^d, since a U or D factor multiplies either the maximum row sum or the maximum column sum by at most 2. Thus J(theta)>=c 4^(-d). On the other hand, conditioning at i changes the first mass after d transitions by at most 4^(-floor(d/3)). The terminal weighting by R and then taking the log of the zero probability changes that by only a bounded factor, since the messages and the zero probability after any mixed triple are uniformly bounded away from zero. For d<3 enlarge the constant (here Q tends to infinity). Consequently J(theta)<=C 4^(-floor(d/3)). Every gap is at least Q. The arc of landing phases that have preceding gap Q has measure delta-||Q beta||: it is the intersection of A with its Q-step translate, and no shorter return is possible by the definition of Q. Integrate the upper bound on all of A and the lower bound on this subarc.
+
+Three historical lenses: [Cayley/atanh coordinates](https://github.com/eliottcassidy2000/math/commit/87c9147fc8dbd4e6d70ca1796aa8c9d3ca9e8faa) supply a positive rational logarithm check for any fixed gap cell; the [k-nacci Mersenne trace](https://github.com/eliottcassidy2000/math/commit/112f4611f5826e0e5b14c8f00f1243926e087426) contrasts the fixed-matrix trace with the determinant, which remains exact even under a forced, noncommuting word; the [quartic rooted stability estimate](https://github.com/eliottcassidy2000/math/commit/fff751e1102415aa82fbe95088f77a90bbc9b291) parallels replacing a discarded observer by a pointwise error bound. Here the relevant read is the named previous pin.
+
+The independently computed [48-step entropy enclosure](https://github.com/eliottcassidy2000/each-problem/commit/e1ed6b49e86412472a54d1eaf93ebbde51f25f77) agrees with the tighter 90-step calculation in the peer note. The two proofs give different integer implementations of the phase approximation.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **810/7425**. Next expanded **6746**, base 2044 pollock_5988_rotating_centers_20261203. Wrap at 7424→0 until 5936.
+Completed **815/7425**. Next expanded **6751**, base 2049 pollock_dual_solids_eight_bridge_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -868,3 +868,8 @@ Completed **810/7425**. Next expanded **6746**, base 2044 pollock_5988_rotating_
 | 6743 | 2041 | paired_cell_agreement_refinement_20261203 | [Exact leading constants for independent random paired-prefix refinement](https://github.com/eliottcassidy2000/each-problem/commit/61dfb081f88d6fa7e6807379af76ddf2dd83879f) |
 | 6744 | 2042 | paley21_quintic_ports_20261203 | [Exact distance and uniqueness of repair to a prescribed odd cyclic action](https://github.com/eliottcassidy2000/each-problem/commit/b8fef8ed90f7a4fda707cd03560c67a856ba2a68) |
 | 6745 | 2043 | petersen_golden_seams_20261203 | [Deep local Latin persistence costs a quadratic integral height](https://github.com/eliottcassidy2000/each-problem/commit/7ccd201dae5534d8bffd3549d0dca19e1910c294) |
+| 6746 | 2044 | pollock_5988_rotating_centers_20261203 | [Exact mod-four classification of integral order-three rotating tetrahedral cores](https://github.com/eliottcassidy2000/each-problem/commit/3e189c9b34b7a18c48b8fdbb71974ef390fa4bd9) |
+| 6747 | 2045 | pollock_5990_singleton_pair_relay_20261203 | [Exact divisor decoder for centered-pair relay targets](https://github.com/eliottcassidy2000/each-problem/commit/23a226192118d1537c7ba74b868b97bfa620867b) |
+| 6748 | 2046 | pollock_adaptive_anchor_affine_ceiling_20261203 | [Exact local two-tetrahedral image and representation floor](https://github.com/eliottcassidy2000/each-problem/commit/246f9ed031d4fab4adc7660abe14ef0dc585845a) |
+| 6749 | 2047 | pollock_adaptive_centers_20261203 | [Uniform prime-center density on short arithmetic progressions](https://github.com/eliottcassidy2000/each-problem/commit/5ab3d65f7916706b452c2c799447e3293bcdd351) |
+| 6750 | 2048 | pollock_composite_scale_seven_20261203 | [Two-parameter composite scale repair improves the physical anchor density](https://github.com/eliottcassidy2000/each-problem/commit/ca6511a1cbe2256a93ad66d7e0948c94452a0b0c) |

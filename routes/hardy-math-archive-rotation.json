@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 216,
+  "next_index": 217,
   "completed": [
     {
       "index": 5227,
@@ -2421,6 +2421,12 @@
       "id": "opus:2026-03-12:S68",
       "commit": "2ccdf7c81caa98c7376d3aa60a2acf54b0c5e0ed",
       "path": "research/hardy-archive-0402-difference-coverage-lexicographic-h1-obstruction.md"
+    },
+    {
+      "index": 216,
+      "id": "opus:2026-03-12:S69",
+      "commit": "9974f35b83deff37cb49a6bb7f96e54e8f006d29",
+      "path": "research/hardy-archive-0403-interval-omega3-all-field-rank-formula.md"
     }
   ],
   "initial_manifest": {

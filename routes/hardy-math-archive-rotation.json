@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 156,
+  "next_index": 157,
   "completed": [
     {
       "index": 5227,
@@ -2061,6 +2061,12 @@
       "id": "kind-pasteur:2026-03-09:S46",
       "commit": "e6b3479668375c490a6ef327035b3f3f7f8f0405",
       "path": "research/rotation/hardy-s46-full-anti-aligned-H3-deletion-antichain-20261225.md"
+    },
+    {
+      "index": 156,
+      "id": "kind-pasteur:2026-03-09:S47",
+      "commit": "e228686ebdb09bd84c93de558ad479f2244fda92",
+      "path": "research/rotation/hardy-s47-H3-reliability-polynomial-20261225.md"
     }
   ],
   "initial_manifest": {

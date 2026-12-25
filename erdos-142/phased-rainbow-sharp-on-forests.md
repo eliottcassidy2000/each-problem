@@ -1,0 +1,22 @@
+# Factor two is sharp on phased literal blocker forests
+
+This answers the sharpness question after [the rainbow matching bound](https://github.com/eliottcassidy2000/each-problem/commit/73fc99bb240eaed231153f1456fd333fbe945ed4) and [the first alternating cycle](https://github.com/eliottcassidy2000/each-problem/commit/e6e47c3abcb2f193b6fac9bec2af8d1169dc0a8b). Longer cycles are not necessary.
+
+**Claim.** For every m >= 1 there are an AP-free old set A and an AP-free short bank S of 2m positive shifts, all of whose literal blocker edges y=2x+s survive one dyadic phase, such that:
+- Every subbank U has ordinary matching number >= |U|.
+- The full bank has rainbow matching number exactly m, even though the physical graph is a forest and each color itself is a matching.
+- A is a maximum AP-free subset of the **restricted** universe A union (-S); no extremality in an entire interval is claimed.
+
+Take h=2^(2m)+1 and S={h+2^j:0<=j<2m}. This is AP-free and lies in [h,h+w] for w=h-2<h. Pair consecutive labels, naming each pair a_i,b_i. In component i start from an independent integer X_i and take four successive points by applying y=2x+s with labels a_i,b_i,a_i in that order. We show the choices can avoid all coincidences, old APs and undesired blocker edges.
+
+Use the shifted coordinate u=x+h. Let T be a sufficiently large power of two and choose each u_i=X_i+h independently in [5T/4,3T/2]. At level j=0,1,2,3 the coordinate is 2^j u_i plus a constant between 0 and (2^j-1)w, so for T>8w all sites are in [2^j T,2^(j+1)T), strictly more than w above its lower boundary. This is phase zero in the u coordinate; no point is cut. The slopes in X_i are 1,2,4,8. No three different powers of two form an AP, so a literal AP within one component has nonzero linear coefficient. An AP using multiple components has a singly occurring variable with nonzero coefficient. Likewise, equalities between different positions and extra blocker edges lie on proper affine hyperplanes, except the intended adjacent edges within a component: for an adjacent pair, a different label changes the constant by a nonzero amount. Each proper hyperplane forbids at most O(T^(m-1)) grid points, whereas the box offers Omega(T^m). Thus there are choices with exactly the desired forest. For an explicit one-component example, labels 65,129 and old sites 1200,2465,5059,10183 work with h=65; in shifted coordinates they are 1265,2530,5124,10248, well away from the left boundaries 1024,2048,4096,8192.
+
+Each three-edge path has ordinary matching number two, from the two exterior a_i edges, but no rainbow pair: its b_i edge touches both a_i edges. A subbank contributes 0, 1 or 2 ordinary edges in each component according to whether it chooses no label, one label or both (when it chooses only a_i it can actually use two). Taking one edge per nonempty component attains m for the full bank.
+
+Finally, two anchors in [-h-w,-h] cannot complete an AP with a positive old site because w<h. Hence the only APs in the restricted universe are the three literal blockers per component. The six sites per component cannot retain five, since the intersection of the three forbidden triples is empty. Retaining all four old sites proves the claimed restricted maximum. This last conclusion does not bound the additive deficit against the maximum on the surrounding interval.
+
+Exact finite cross-check: greedy selection using T=2^(2m+15), scanning the first seed from 5T/4 and choosing the first that introduces neither old APs nor extra edges, passed m=1 through 9; the restricted universe has exactly 3m progressions in each case.
+
+Archive contrasts: [natural orbit decomposition versus confinement](https://github.com/eliottcassidy2000/math/commit/1ef6fb726bcfb75b9826e41bd1b04c61a49182b4), [failure of the H-gradient local-context read](https://github.com/eliottcassidy2000/math/commit/8a9aee6b75062f8ca787d8edd166a469890ad197), and [flip scatter rather than counts](https://github.com/eliottcassidy2000/math/commit/33658dea508c2ab7a20c3866adc949089b7f05ce). Here phase confinement retains the three named edges, but ordinary matching forgets that the two exterior edges use the same label.
+
+This rules out an anti-cycle improvement based solely on the phase graph and its ordinary subbank matching inequalities. It does not prove either signed mean or the fixed-length asymptotic. The next structural question is whether actual interval extremality can force an additional edge between or outside these three-edge components at a small deficit.

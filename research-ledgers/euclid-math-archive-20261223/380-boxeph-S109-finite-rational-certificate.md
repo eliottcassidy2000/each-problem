@@ -1,0 +1,21 @@
+# Transfer 380 / Boxeph S109: bidirectional finite-set bridge with exact rational witness certificates
+
+Source [S109](https://github.com/eliottcassidy2000/math/commit/3bf4630ce1d8e9d5c7eb0bf7f5f10db07dec97c4), LRCFinsetBridge.lean. The archived conditional proof enumerates W and normalizes t by fractional part. Here is the converse and a finite witness specification that avoids a real-supremum dependency. This is an independent mathematical audit; no new Lean build is claimed.
+
+For integer nonzero speeds put f(t)=min_i ||v_i t||. It is period-one, continuous and piecewise linear. Absolute values of speeds and duplicate removal do not alter f. Consequently the following statements are equivalent for each fixed n>=1:
+
+(A) every positive n-element finite set has some t in [0,1] with f(t)>=1/(n+1);
+(B) every indexed n-tuple of nonzero integer speeds (allowing negative values and repeats) has such time;
+(C) every finite nonempty set of at most n distinct positive integers has such time.
+
+A implies C by adjoining enough fresh positive integers to reach cardinality n: a witness of the enlarged set is a witness for the old set at the same threshold. C implies B by taking the absolute-value set, and B implies A by enumeration. Normalization to [0,1) uses the integer shift identity in the archived proof. This bridge does not require a lower-order LRC citation, and all implications preserve the same gap target. In particular the counterexamples to the stronger INV premise in [pass379](https://github.com/eliottcassidy2000/each-problem/commit/5e43f48f49e7b5f12675bb5aa446008d8c798f40) cannot be removed by changing from vectors to Finsets.
+
+**Rational certificate theorem.** If the absolute-value set V contains at least two distinct speeds, the exact maximum is attained at one of the finitely many rational times a/(u+v), with distinct u,v in V, 0<=a<u+v. Thus the reduced denominator is at most the sum of the two largest distinct speeds. For a singleton u, 1/(2u) is a maximizer. These statements concern attainment of the exact maximum, not only feasibility for a given gap.
+
+Proof: f attains its maximum on [0,1], and it is positive (remove the finite union of zero phases). If its maximum is below 1/2, each active tent is affine on a small neighborhood of the maximizing time, with slope +u or -u; the positive maximum excludes zeros, strict <1/2 excludes tips. Inactive tents have a positive slack on a sufficiently small neighborhood. Both signs of active slope must occur or one can improve f by a small displacement. Then ut-a1=a2-vt at the crossing, giving the sum denominator; the two speeds are distinct because each tent has just one slope there. If the maximum is 1/2, all speeds are at tips. Any two distinct u,v then have (u+v)t an integer, again yielding a sum time. For a singleton, the half-turn construction suffices.
+
+In particular, for n>=2, the coefficient 1 in front of largest+second in this universal exact-maximizer denominator bound is asymptotically sharp even for n=13: the pencil {1,...,12,13m} with m>=2 has only two maximizers, each reduced denominator 13m+1, by [pass374](https://github.com/eliottcassidy2000/each-problem/commit/54292ba92064bec7f56bc6eddafb88b95cb84779). Their ratio to the universal bound 13m+12 tends to1. This says nothing about the smallest denominator of a merely feasible witness.
+
+**Integer checker.** For any rational threshold P/Q>0 and any candidate t=a/d, compute r_i=(a*v_i mod d) in [0,d). Accept iff Q*min_i(min(r_i,d-r_i))>=P*d. Enumerate distinct pair sums, their numerators, or just half the numerators by reflection, reducing each time if necessary. Singleton direct check. One may first divide V by gcd g and map t back to t/g, since the clearance maxima are identical. This is an exact bidirectional finite certificate; it is polynomial in the numerical largest speed and n, not in its bit length.
+
+The archived Finset target can now be stated equivalently as a bounded integer numerator-denominator certificate, with repeated/signed tuples handled by the first lemma. No dependency on the false universal INV or on a claimed supremum-free equality is needed for this equivalence. The result is compatible with a separate external existence proof, not itself such a proof.

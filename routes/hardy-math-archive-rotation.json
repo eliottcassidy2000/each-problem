@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 176,
+  "next_index": 177,
   "completed": [
     {
       "index": 5227,
@@ -2181,6 +2181,12 @@
       "id": "opus:2026-03-09:S53",
       "commit": "ba2e12c4c34fc47cc2f894709faf3e65319af4f9",
       "path": "research/tournament-homology/hardy-paley-seven-apex-census-20261225.md"
+    },
+    {
+      "index": 176,
+      "id": "opus:2026-03-09:S54",
+      "commit": "8381dc2b8c28e8ee12e3587d5d26ec6aef3fc2e7",
+      "path": "research/tournament-homology/hardy-consecutive-homology-bands-20261225.md"
     }
   ],
   "initial_manifest": {

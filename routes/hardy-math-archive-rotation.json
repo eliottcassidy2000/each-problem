@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 140,
+  "next_index": 141,
   "completed": [
     {
       "index": 5227,
@@ -1965,6 +1965,12 @@
       "id": "opus:2026-03-08:S39",
       "commit": "0e1f4b93ba8619c447fea0a9109b9e88acb31c93",
       "path": "tournaments/hardy-paley-seven-integral-homology-ramified-rotation.md"
+    },
+    {
+      "index": 140,
+      "id": "opus:2026-03-08:S40",
+      "commit": "ce3847476bd6e11a9cbdc4f33a663107e4873180",
+      "path": "tournaments/hardy-paley-eleven-full-omega-and-rational-betti.md"
     }
   ],
   "initial_manifest": {

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 249,
+  "next_index": 250,
   "completed": [
     {
       "index": 5227,
@@ -2619,6 +2619,12 @@
       "id": "kind-pasteur:2026-03-14:S80",
       "commit": "ce5cbfafd4e119f65d273e9cfbb408c9db1645fa",
       "path": "research/tournaments/hardy-archive-0435-spine-conditioned-eulerian-bonds.md"
+    },
+    {
+      "index": 249,
+      "id": "kind-pasteur:2026-03-14:S81",
+      "commit": "8ae71e259126d6a805b2ed190c300321c05fc152",
+      "path": "research/tournaments/hardy-archive-0436-substitution-run-equality.md"
     }
   ],
   "initial_manifest": {

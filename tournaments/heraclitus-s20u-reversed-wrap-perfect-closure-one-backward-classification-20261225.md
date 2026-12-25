@@ -1,0 +1,22 @@
+# S20u: exact perfect closure classification for reversed wraps
+Chronological receipt 76/5413, reconciled index877 (raw878), [archive S20u](https://github.com/eliottcassidy2000/math/commit/57c80112bf5d52e88b26786fddbbe463004cb1d5). Read original hp_vs_hc_s20u.py, output and broadcast diff. It correctly records H=n HC+L and HC=floor(H/n) only through n=4; it incorrectly uses the floor after its own n=5 counterexamples and claims perfect wrap closure persists approximately. [Previous S20t pass](https://github.com/eliottcassidy2000/each-problem/commit/f71783e62e7c9aa58a569625498e3edc783fbb2b) corrected the multiplier. Here we classify exactly when every path of a reversed wrap closes, at arbitrary order.
+
+For a nonempty tournament T on n vertices, let B_1(T) count permutations with exactly one backward consecutive edge relative to T. For ordered two-path stock J(T)=Σ_S H(T[S])H(T[V\S]), every forward Hamilton permutation has n+1 legal splits, and every exactly-one-backward permutation has exactly one legal split. Thus
+    J(T)=(n+1)H(T)+B_1(T).
+In W(T)=s→T→t→s, H(W)=H+J, HC(W)=H (every spanning cycle uniquely uses t→s and an old spanning path). Consequently
+    L(W)=H(W)−(n+2)HC(W)=B_1(T).
+In particular the closure defect is exactly the one-backward-word coefficient, not H mod(n+2). Unlike the original note, the order-seven wrap of regular five-site inner H=15,J=120 has HC=15, L=30, not HC=19,L=2. The genuine nested wrap has n'=7,H=123,HC=15,L=18.
+
+## Theorem: B_1(T)=0 iff T is the singleton or directed triangle
+
+Singleton and directed triangle have no such permutation. Conversely take n≥2 and assume B_1=0. For every v and any Hamilton path w_1…w_(n−1) of T−v (Rédei), set b_i=1[v→w_i]. Inserting v before w_1 creates exactly one backward edge if b_1=0; inserting after w_(n−1) does so if b_last=1. Inserting between two consecutive w_i,w_(i+1) creates exactly one backward edge iff their bits agree (the two new arcs are w_i→v and v→w_(i+1)). Hence the bits must alternate 1,0,1,0,…,0. In particular n is odd.
+
+Every Hamilton path of T closes: delete its last vertex v, and the required first bit b_1=1 says that v beats its first vertex. A Hamilton path exists by Rédei, so there is a directed Hamilton cycle. Label it cyclically by 0,…,n−1. Apply alternation to the path obtained by deleting each v from the cycle; this forces v to beat precisely odd forward distances 1,3,…,n−2 on the cyclic labels. Now if n≥5 then the step n−2 is odd and coprime to n, so the successive steps n−2 form another directed Hamilton cycle. Its distance-two arc has original forward distance n−4, which is odd, so it is directed forward. But alternation applied to this new cycle requires its distance-two arc to be directed backward. Contradiction. Thus n=3, and the directed triangle is the only possible board.
+
+It follows that reversed wraps have perfect closure **only for orders three and five**, exactly the cases where the archived observations actually worked. Not every tournament with perfect closure is classified by this argument; this classifies reversed wraps, and the one-backward condition on the inner tournament.
+
+Further, at even inner order every v and every deletion Hamilton path admits ≥1 exactly-one-backward insertion by the same alternating parity argument. Count such insertion events; a permutation with exactly one bad edge can be produced by deleting at most one of its two endpoints (at most two choices total). Hence B_1(T)≥(1/2)Σ_v H(T−v)≥n/2. This is a universal explicit even-inner closure deficit.
+
+Exact census n=2…6 confirms min B1=1,0,7,18,57 respectively (counts of zero boards 0,2,0,0,0). Replay subset DP for H(S), summing J and subtracting (n+1)H, all 33,866 labeled boards of n=2…6. The minimum at n=6 is attained by a transitive tournament.
+
+Archive lenses: [S20t wrap correction](https://github.com/eliottcassidy2000/each-problem/commit/f71783e62e7c9aa58a569625498e3edc783fbb2b), [S20s edge-conditioned insertion](https://github.com/eliottcassidy2000/each-problem/commit/f87fe2d786970505808ee80ac42490f4893b44b6), [S20o recursive score boundary](https://github.com/eliottcassidy2000/math/commit/36a1380f24d814c5069d73bce306ec51483f7c32). Euler's recent arbitrary-reference descent variance gives an ensemble version of the backward-step observer; here the forbidden one-step shell is classified deterministically. No unrestricted Hamilton realization theorem.

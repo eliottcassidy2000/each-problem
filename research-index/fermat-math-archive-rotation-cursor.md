@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **620/7425**. Next expanded **6556**, base 1854 chanpak_63_octonion_and_transitive_port_barrier_20261202. Wrap at 7424→0 until 5936.
+Completed **625/7425**. Next expanded **6561**, base 1859 chanpak_exact_prime_discrepancy_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -678,3 +678,8 @@ Completed **620/7425**. Next expanded **6556**, base 1854 chanpak_63_octonion_an
 | 6553 | 1851 | bsd_local_disk_rank_stencil_20261202 | [Signed nuisance-mode annihilator](https://github.com/eliottcassidy2000/each-problem/commit/5d28530c91680f0c045b9fb9454d68d2b7b457fd) |
 | 6554 | 1852 | bsd_signed_collatz_tournament_resonance_20261202 | [Named boundary multiplicity](https://github.com/eliottcassidy2000/each-problem/commit/dc03445a9c1031c58ea5d03422d25b28cad86f52) |
 | 6555 | 1853 | cayley_dickson_moore_tournament_third_carry_20261202 | [Arbitrary signed carry depth](https://github.com/eliottcassidy2000/each-problem/commit/973b33ec42914901f7645d391367ca1d2658ae0d) |
+| 6556 | 1854 | chanpak_63_octonion_and_transitive_port_barrier_20261202 | [Uniform derangement panel spread](https://github.com/eliottcassidy2000/each-problem/commit/7f1cf60e4e097bad499ad37837ea676ce7c6cdcd) |
+| 6557 | 1855 | chanpak_binary_matrix_one_defect_boundary_20261202 | [Cross-component missing seven](https://github.com/eliottcassidy2000/each-problem/commit/6ba3cbc0d44445776f83ebffde3e2eba1cd2491c) |
+| 6558 | 1856 | chanpak_distinct_height_prime_prefix_20261202 | [Relative-window prime-prefix richness](https://github.com/eliottcassidy2000/each-problem/commit/6cff06cd5e07a5496c63192c8785e226a87a1261) |
+| 6559 | 1857 | chanpak_downward_cap_phase_242526_20261202 | [Arbitrary cap-address count](https://github.com/eliottcassidy2000/each-problem/commit/190baf8fc0a6b0262ec4a98159e5c2bce49579ec) |
+| 6560 | 1858 | chanpak_endpoint_product_tournament_switch_20261202 | [Rank-three endpoint decoder](https://github.com/eliottcassidy2000/each-problem/commit/f9d9697376efd490696f5b1603a7e1c13a070af4) |

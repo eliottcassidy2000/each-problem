@@ -2807,10 +2807,18 @@
       "output": "tournaments/shannon-transfer-350-global-five-cycle-deficit-double-regular-20261225.md",
       "commit": "bd9ffe94fe015baa2556adba13a400b99d04b743",
       "proof": "Global odd-order c5 deficit and additive tuple repulsion d6d65ecc0bde61bc7e2cbe1f86995923a40a921b"
+    },
+    {
+      "index": 43,
+      "raw_index": 44,
+      "id": "kind-pasteur:2026-03-06:S19",
+      "output": "chan-pak/shannon-transfer-351-transitive-module-exact-modular-context-clock-20261225.md",
+      "commit": "42a8f9b9a2e85a76a6d57f9f4ef4ee3bbb2bb28b",
+      "proof": "Exact transitive module context modulus periods, excursion factorial and strong nested apex separation."
     }
   ],
-  "next_index": 43,
-  "next_id": "kind-pasteur:2026-03-06:S19",
+  "next_index": 44,
+  "next_id": "kind-pasteur:2026-03-06:S20",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2839,6 +2847,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 44,
+  "raw_next_index": 45,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

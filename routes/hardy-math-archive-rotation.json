@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 166,
+  "next_index": 167,
   "completed": [
     {
       "index": 5227,
@@ -2121,6 +2121,12 @@
       "id": "opus:2026-03-09:S51g",
       "commit": "a658459d16a3f3fe9cfe8cc0f10d4964297b0b86",
       "path": "research/rotation/hardy-s51g-exact-bad-face-coefficient-law-20261225.md"
+    },
+    {
+      "index": 166,
+      "id": "opus:2026-03-09:S51h",
+      "commit": "0096c8e373c6acd9d2071c895609e382d64dcc0a",
+      "path": "research/rotation/hardy-s51h-residual-lifts-injective-off-bad-triangle-20261225.md"
     }
   ],
   "initial_manifest": {

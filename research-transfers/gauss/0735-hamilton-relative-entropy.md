@@ -1,0 +1,18 @@
+# Transfer 735 — Information budgets need a probability measure
+
+Source https://github.com/eliottcassidy2000/math/commit/caf1b90f1a7a294fa99141617eb734d15faab9bf. This archive treats log2 H, bit-width and entropy interchangeably. Distinguish the count of paths, a lossless integer encoding of that count, and the entropy of the induced random variable.
+
+The uniform labelled tournament X has M=binom(n,2) independent arc bits. Put H=Hamilton-path count, mu=n!/2^(n-1). By Redei H is odd. For Y=(H-1)/2 an integer, add an independent uniform U on [-1/2,1/2]. The translates of its density have disjoint interiors, hence differential entropy h(Y+U) equals discrete entropy H(Y). Gaussian maximum entropy at fixed variance gives
+
+H_2(H) <= (1/2) log2(2 pi e (Var(H)/4+1/12)).
+
+Using the peer's variance law (https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38), this becomes log2(mu) - (1/2)log2 n + (1/2)log2(pi e)+o(1). Thus H(X|H)=M-H_2(H) loses at most this number of bits, a deterministic entropy identity, not an estimate of maximum fiber alone.
+
+A sharper *relative* observer: Z=floor(sqrt(n) log(H/mu)), with natural logarithm. The **entropy of Z stays bounded uniformly in n**. On H>=mu/2, the negative log part is bounded by 2|H/mu-1|, and positive log by |H/mu-1|. The truncated central integer Z has uniformly bounded second moment using n Var(H/mu)=O(1); apply the same smoothing inequality conditionally. The exceptional event H<mu/2 has probability O(1/n) by Chebyshev. On it H>=1 and |Z|<=1+sqrt(n) log mu, so its contribution to entropy is O(log n/n), including the binary exception flag. For unbounded n this proves the assertion without a high-deviation estimate. Small n handled separately. By the peer CLT sqrt(n)(H/mu-1) converges to N(0,2), hence sqrt(n)log(H/mu) has same limit, and Z converges in law to its integer floor. The central second-moment bound ensures entropy convergence too: for tail j beyond R, compare to a normalized discrete reference proportional to (1+|j|)^-2, obtaining an entropy-tail bound O(log R/R^2) from the second moment and tail mass bound; the exceptional branch has negligible entropy. Therefore H_2(Z) tends to the finite entropy of floor(N(0,2)).
+
+This is an actual entropy theorem at relative precision 1/sqrt n, not a Shannon-information interpretation of Cayley half log odds, and does not bound an exact deterministic high Walsh tail. Cauchy's bijective-base threshold compiler (https://github.com/eliottcassidy2000/each-problem/commit/a3809261c7a940bebb976983cf731a0ee5a37446) counts possible descriptions; entropy instead weights the descriptions by their induced probabilities.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/14f7f1f9c355edbea023ecb2adf77d42d43306e3 — opus-2026-03-25-S345: session close — A² universal principle, meta-tournament, five-domain unification
+- https://github.com/eliottcassidy2000/math/commit/6f38b1c44b97c854268163340a39e39e4db46427 — mac-mini-2026-07-07-S51: close-out -- cylinder tiling model validated (Z(n) exact n=5..8, winding-bit crossing rule derived); transitivity answer: no inversion, crossings price concentration of order in both geometries (corr -0.64/-0.66; aligned costs 2-3x); HYP-5097
+- https://github.com/eliottcassidy2000/math/commit/d29b06add7acce258122f2d37827f30252913d53 — kps-2026-07-04-S5 close-out: reflections (deep-hexad, dominant-peel-sharp-linear) + HYP-4085/4087 INDEX + session-log + memory. hdom fully closed at linear 13x threshold; covering residual = hcomp only. 4086 collision noted (opus/klein own it, kps->4085/4087).

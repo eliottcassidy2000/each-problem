@@ -2487,10 +2487,18 @@
       "output": "tournaments/shannon-root-typeii-cancellation-conditional-walsh-law.md",
       "commit": "87a482cbae014abf381b7d67f7db09093321cf34",
       "proof": "Exact root TypeII flip-derivative directed cut, conditional moments, exact mean cancellation and N(0,1/4) asymptotic; 33864 signatures."
+    },
+    {
+      "index": 3,
+      "raw_index": 3,
+      "id": "kind-pasteur:2026-03-05:S4",
+      "output": "tournaments/shannon-triangle-reversal-exact-quartic-variance.md",
+      "commit": "f0a6494b6d00d67bd37899745e8bc7fb523d94ac",
+      "proof": "Exact degree-three exterior projection of triangle-reversal Hamilton jump, lower bound 288*((n-3)_3+(n-3)_2)/(n)_4^2, exhaustive support certificate."
     }
   ],
-  "next_index": 3,
-  "next_id": "kind-pasteur:2026-03-05:S4",
+  "next_index": 4,
+  "next_id": "kind-pasteur:2026-03-05:S5",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2519,6 +2527,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 3,
+  "raw_next_index": 4,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

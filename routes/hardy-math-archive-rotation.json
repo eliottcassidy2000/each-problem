@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 180,
+  "next_index": 181,
   "completed": [
     {
       "index": 5227,
@@ -2205,6 +2205,12 @@
       "id": "opus:2026-03-09:S57",
       "commit": "0b37323e2515d101d9d818548dcd81f5d5a3fafb",
       "path": "research/tournament-homology/hardy-score-neutral-deletion-rank-toggle-20261225.md"
+    },
+    {
+      "index": 180,
+      "id": "opus:2026-03-09:S58",
+      "commit": "a513e9fb2eb30fc9ee2d50f99f1f994c08df5d13",
+      "path": "research/tournament-homology/hardy-ghost-free-zero-inclusion-20261225.md"
     }
   ],
   "initial_manifest": {

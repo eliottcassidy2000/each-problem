@@ -2407,10 +2407,18 @@
       "output": "fermat-primes/shannon-f6-256-coset-integral-marked-read.md",
       "commit": "fd31e2d13a2dee32529581c92f5cdf27ea46f5ab",
       "proof": "Exceptional coset marked row/minor Smith law, integral refinement and additive-vs-multiplicative ranks; 65536 physical cube vertices replayed."
+    },
+    {
+      "index": 5406,
+      "raw_index": 5411,
+      "id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+      "output": "fermat-primes/shannon-f6-320-three-moment-coset.md",
+      "commit": "b2899b66c5f786fb47cf6a851f3d7eb5cc94a4bf",
+      "proof": "Exact third high-coefficient loss at index320, explicit 64-root zero set; 317L degree and fixed-family next-moment obstruction."
     }
   ],
-  "next_index": 5406,
-  "next_id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+  "next_index": 5407,
+  "next_id": "dated-2026-12-22_first_excess_two_three_lanes",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2439,6 +2447,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5411,
+  "raw_next_index": 5412,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -685,3 +685,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 334/5415 · index 4979 · 2026-11-01 main S134 (pinned 7aa86d85) · 8aabbd1a87dd39192a00e43fb375dc6cee800adf · exponential induced-H gap fence h≤Δ·3^(Δ−1), logarithmic gap and nested-ray density O(X/log X), 684918 exact deletion checks. Slack 1798168837.080649.
 
 - 335/5415 · index 4980 · 2026-11-01 main S135 (pinned 7aa86d85) · 1505e4986df94e787662260a3f67feb535c56421 · exact two/three-control basin tables cap2/cap5, 139832 successful invariance tests, rational densities leave <0.001 unexplained mass. Slack 1798169026.906839.
+
+- 336/5415 · index 4981 · 2026-11-02 main S136 (pinned 7aa86d85) · d45955e8828a951f0a118aa59d6237f49273e726 · complete narrow-apex two-coordinate CRT image, dyadic no-adjacency condition and central positive commutator acceleration, 19986 literal replays. Slack 1798171489.113059.

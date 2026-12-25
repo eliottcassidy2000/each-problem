@@ -1,0 +1,27 @@
+# Adjacent opposed-port +2 bank: all-order square-root sparsity, despite exponentially many distinct finite witnesses
+Hadamard, 2026-12-25. Our [two-contact strong rail](https://github.com/eliottcassidy2000/each-problem/commit/a723549210a1cd6ff385c381802700a1bbb20eaa) and [Cauchy's independent construction](https://github.com/eliottcassidy2000/each-problem/commit/4c747fa4576d906156bf96cf520594cb7c4ddecd) establish unbounded +2. This answers the next density question negatively for the *whole* adjacent opposed-contact grammar with arbitrary common contacts and unequal shore lengths, not just the specific rail. Compare [Shannon's independent minimum-triangle terrace sparsity](https://github.com/eliottcassidy2000/each-problem/commit/3e76575fe15d8615f7bda006f34111157ede76f0).
+
+## Exact shape and count
+Use an arbitrary transitive exterior L,i,j,R with i,j adjacent, x_i=1,y_i=0,x_j=0,y_j=1, and all other apex contacts identical. Flip u→v to v→u. The odd-path response gives ΔH/2=b−a where a is the subset sum of W(d)=1,1,2,4,... taken on outgoing-to-left contacts (y=1) and b the subset sum of the same bank on incoming-from-right contacts (y=0). Distance d is from the adjacent named port. The entire length-m bank has total 2^(m−1) for m≥1. Its generating polynomial is
+(1+z)^2 prod_{j=1}^{m−2}(1+z^(2^j)) = (1+z)(1+z+...+z^(2^(m−1)−1)), m≥2.
+Hence each possible sum has multiplicity two at interior values, one at endpoints. For equal shore size m≥2 the number of *labeled common-contact tapes* with b−a=1 is precisely 2^(m+1)−4 (multiply multiplicities at adjacent sums); for m=1 it is one.
+
+The 18-state exact path transfer independently counted every one of these tapes through m=12, and the lower H value is different for every tape at each of these sizes (not an all-order injectivity proof). The counts are:
+[[1,1,1,"13"],[2,4,4,"259"],[3,12,12,"4127"],[4,28,28,"54871"],[5,60,60,"642743"],[6,124,124,"6877159"],[7,252,252,"69288887"],[8,508,508,"671356231"],[9,1020,1020,"6342183383"],[10,2044,2044,"58932483559"],[11,4092,4092,"541717974647"],[12,8188,8188,"4944238464391"]]
+Each row is [m, feasible tapes, distinct lower H, maximum H]. Smaller boards embed by normal ordinal padding. This exponential growth in number of values is not density.
+
+## Remove padding before bounding all sizes
+Delete leading left vertices with y=0 and trailing right vertices with y=1, because each is an ordinal source or sink and changes neither Hamilton count. Let ℓ,r be the resulting shore lengths. In every nonempty left shore its farthest contact is y=1; in every nonempty right shore farthest is y=0. Let a,b be their sums, b=a+1. For ℓ=0, b=1 hence r≤2; r=0 is impossible. For ℓ,r>0,
+W(ℓ)≤a≤2^(ℓ−1), W(r)≤b≤2^(r−1).
+If ℓ≥r+1 then W(ℓ)≥2^(r−1)≥b, contradiction. Thus ℓ≤r. If ℓ≥2 and r≥ℓ+2 then W(r)≥2^ℓ>2^(ℓ−1)+1≥b, contradiction. Thus r∈{ℓ,ℓ+1}; ℓ=1 has the extra small case r=3.
+
+Moreover after trimming and with both shores nonempty, each apex dominates the first exterior vertex and is dominated by the last. For any even-cardinality subset of the ℓ+r intervening exterior sites, those two endpoints and that subset form an increasing path; together with u they form a directed *odd* cycle. The OCF identity counts each with weight two regardless of the apex mutual arc. There are 2^(ℓ+r−1) subsets, so H≥1+2^(ℓ+r)≥1+4^ℓ. In particular when H≤X, ℓ≤log_4(X−1).
+
+For each eligible pair (ℓ,r), a takes at most 2^(ℓ−1)+1 integer values and each a,b has at most two physical representations (also true for size 1). Summing ≤4(2^(ℓ−1)+1) over the two allowed r and all ℓ≤log_4(X−1), plus constant small exceptions, proves **only O(√X) distinct lower Hamilton counts at most X** can participate in adjacent opposed-port +2 rails, at *all* tournament sizes. This is a physical width-two subclass and does not establish sparsity of general width two nor of Chan–Pak. The count coverage result [through 199,999](https://github.com/eliottcassidy2000/each-problem/commit/db4722bc191f1d41aa87eb05e595a61ef9d63360) is consistent: it uses a much richer grammar.
+
+The actual hole is now sharply located: new types must allow a non-adjacent separating interval, more than two opposed contact changes, or a genuinely moving two-port bank. Merely extending the symmetric shore lengths or varying every common-contact bit within the adjacent bank does not overcome square-root sparsity.
+
+## Replay
+Reuse exact count(bits,uv) in the previous two-contact note. For m=1,...,12, group all m-bit words w by sum of W(j+1) over set bits. For each consecutive sum pair s,s+1 and masks a,b in their physical fibers, use left contacts in reverse bit order (farthest first), the two named opposite ports, and right contacts 1−bit(b,j) in ordinary bit order (nearest first). Evaluate both apex orders and flip; assert ΔH=2, and insert lower H in set. Exact integer transfer obtained all rows above. The all-order bound is independent of the finite uniqueness checks.
+
+Three archive lenses: [separate named physical seam types](https://github.com/eliottcassidy2000/math/commit/3a1bd8bbbc7ee06dcf32259d100ee00eda2049fe), [nonuniform candidate witnesses](https://github.com/eliottcassidy2000/math/commit/1ef6fb726bcfb75b9826e41bd1b04c61a49182b4), and [orthogonal level-vs-carrier count](https://github.com/eliottcassidy2000/math/commit/b3c361005f69d57ec19a78a7d2d2c341ba72ddd3). The sum multiplicity bank is a dyadic analogue of a marked Ferrers carry; the height bound is instead physical odd-cycle support and cannot be inferred from the label count alone.

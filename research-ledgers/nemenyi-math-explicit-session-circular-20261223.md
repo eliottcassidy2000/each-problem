@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **77 = opus:2026-03-06:S22**, completed **479/5432**.
+The audit recovery is complete. Current next index **80 = opus:2026-03-06:S25**, completed **482/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -888,3 +888,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 477 | 74 | opus:2026-03-06:S19 | [Single-return triangle packing cubic at arbitrary span](../tournaments/nemenyi-opus-march6-s19-single-return-triangle-cubic-20261225.md) — 79f89cbdad27a0fcf14745d23cbe4869f33553e9 |
 | 478 | 75 | opus:2026-03-06:S19b | [Full odd-cycle nonreal roots on a strong single-return ladder](../tournaments/nemenyi-opus-march6-s19b-single-return-full-odd-packing-20261225.md) — 3a80dca724997bbb1c033b034d30c670f290ed3d |
 | 479 | 76 | opus:2026-03-06:S20 | [Constant-sum tournament spectrum separates skew spectrum and marked resolvent](../tournaments/nemenyi-opus-march6-s20-skew-resolvent-parity-separation-20261225.md) — c09e0d792619957f623d15193bed843c958452bd |
+| 480 | 77 | opus:2026-03-06:S22 | [Exact split-polynomial Walsh energy by free forest size](../tournaments/nemenyi-opus-march6-s22-split-walsh-energy-20261225.md) — 36899db63044361473eb37425eb1be4c4f614f79 |
+| 481 | 78 | opus:2026-03-06:S23 | [Exact shared-root covariance of split Walsh coefficients](../tournaments/nemenyi-opus-march6-s23-shared-root-walsh-covariance-20261225.md) — 3b40d98ea4159151134f871202d601d7d30dd1ff |
+| 482 | 79 | opus:2026-03-06:S24 | [All-order unrolled column recurrence in marked skew paths](../tournaments/nemenyi-opus-march6-s24-unrolled-column-skew-path-recurrence-20261225.md) — 5000d3df6830d137ddbe0954b7c01b3d0597bc65 |

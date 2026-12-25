@@ -1,0 +1,9 @@
+# Correction: the twelve-support classification by invariant swap classes
+
+In the [complement-slice note](https://github.com/eliottcassidy2000/each-problem/commit/654e9b08848ef0a03386e2c4ba2d0f167c46d42b), the paragraph inferring at most one majority deviation per coordinate from an invariant swap overcounts: that swap can allow two deviations. Replace that paragraph by the argument below. The minimum-support proof, pair equations, and final exclusion are unchanged.
+
+Let F have exactly twelve support shores. Every non-invariant transposition separates its endpoints on at least ten of those shores, because its restricted derivative has support at least ten by the quadratic lemma. Hence among the six complementary pairs, the two sites agree in at most one pair. Define i~j when their transposition preserves F (and include i=j). This is an equivalence relation: if two transpositions preserve F then so does their conjugate. If there were three classes, choose one vertex from each. In each of the six complementary pairs at least two of these three bits agree, but each of their three pairs agrees in at most one complementary pair. Contradiction. One class would make F constant, so there are exactly two classes.
+
+F is invariant under all permutations within each class. If the smaller class has size m≤5, the size of the orbit of a five-shore with r vertices in it is binom(m,r) binom(10-m,5-r). For m=1,2,3 all orbit sizes exceed twelve. For m=4 the only orbits of size at most twelve are r=0 and r=4, each of size six; they are exchanged by complement. For m=5 only r=0 and r=5 are small enough, each of size one, and together they cannot give twelve. Thus the twelve-support case consists precisely of the five-subsets of one six-set and their complements, as required for the R=0 pair-equation contradiction.
+
+It follows that all obstructing banks have odd X on the middle slice and R even, leaving R=0,2,4,6. This is not a full budget-24 closure.

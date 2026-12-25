@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 211,
+  "next_index": 212,
   "completed": [
     {
       "index": 5227,
@@ -2391,6 +2391,12 @@
       "id": "opus:2026-03-12:S67",
       "commit": "8f361073b57da456bac126a903ce836d1079728d",
       "path": "research/hardy-archive-0397-interval-H1-all-deletion-cards.md"
+    },
+    {
+      "index": 211,
+      "id": "opus:2026-03-12:S67b",
+      "commit": "c4aa2c520b9b4641fbf8842b14629cc997d3057e",
+      "path": "research/hardy-archive-0398-signed-walsh-orbit-dimension-and-quartic-peak.md"
     }
   ],
   "initial_manifest": {

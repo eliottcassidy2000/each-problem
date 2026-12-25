@@ -2815,10 +2815,18 @@
       "output": "chan-pak/shannon-transfer-351-transitive-module-exact-modular-context-clock-20261225.md",
       "commit": "42a8f9b9a2e85a76a6d57f9f4ef4ee3bbb2bb28b",
       "proof": "Exact transitive module context modulus periods, excursion factorial and strong nested apex separation."
+    },
+    {
+      "index": 44,
+      "raw_index": 45,
+      "id": "kind-pasteur:2026-03-06:S20",
+      "output": "chan-pak/shannon-transfer-352-deep-defect-pairing-universal-dyadic-clock-20261225.md",
+      "commit": "17a1c1ed50ebc6284d55c3a4a43859e6eb2abb3e",
+      "proof": "Exact all-separated-deep exterior-defect modular preservation via forced adjacency selection and degree-one parity cancellation."
     }
   ],
-  "next_index": 44,
-  "next_id": "kind-pasteur:2026-03-06:S20",
+  "next_index": 45,
+  "next_id": "kind-pasteur:2026-03-06:S21",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2847,6 +2855,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 45,
+  "raw_next_index": 46,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

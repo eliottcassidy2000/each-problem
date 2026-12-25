@@ -26,7 +26,7 @@ More generally, for fixed r≥3,
 ```
 E Z_r = r ((r−1)/2)^(n−1) [1+O_r(n ((r−2)/(r−1))^(n−1))].
 ```
-Any missing color has at most r−1 usable colors. For each invalid seam cut just after last i, the initial interval omits i+1 and the final interval omits i, so O_r(n(r−2)^(n−1)) words can fail. For forced seam choose the extreme neighboring pair, with prefix omitting i+1 and suffix omitting i, same bound. Weight is at most 2^(r−1); all remaining words have weight one. For r=2 the limiting positive-mean formula is invalid: the Hardy two-run rare shared bank is correct.
+Any missing color has at most r−1 usable colors. For each invalid seam cut just after last i, the initial interval omits i+1 and the final interval omits i, so O_r(n(r−2)^(n−1)) words can fail. For forced seam choose the extreme neighboring pair, with prefix omitting i+1 and suffix omitting i, same bound. Weight is at most 2^(r−1); all remaining words have weight one. For r=2 the exact mean is 2^(2−n) for n≥5, consistent with the leading factor but arising from Hardy's rare shared bank; the error estimate above is stated only for r≥3.
 
 ## Exponentially large second moment relative to mean squared
 For each fixed r≥3 there is a positive constant c_r such that

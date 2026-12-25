@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 137,
+  "next_index": 138,
   "completed": [
     {
       "index": 5227,
@@ -1947,6 +1947,12 @@
       "id": "kind-pasteur:2026-03-08:s42",
       "commit": "0e02a26918893e535f2e18403dd4edc86b222695",
       "path": "tournaments/hardy-cyclic-apex-relative-h2-integral-filling.md"
+    },
+    {
+      "index": 137,
+      "id": "kind-pasteur:2026-03-08:S43",
+      "commit": "add234e6e8f11d64ff24ea956a85961fd3db884a",
+      "path": "tournaments/hardy-random-h1-second-giant-module-shell.md"
     }
   ],
   "initial_manifest": {

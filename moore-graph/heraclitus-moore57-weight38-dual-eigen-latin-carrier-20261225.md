@@ -10,7 +10,7 @@ Put w on branches 0,1,j with values (−v,v,v), zero elsewhere. Inter-branch mat
 
 Set z=(Pw+2w)/3. It vanishes on the three inside branches and has integer values +1 on the +++ sites, −1 on the −−− sites and 0 otherwise. The support has zero sum separately in each outside branch. Directly from the quadratic equation,
     Pw=−2w+3z,    Pz=18w+z.
-The norm ||w||²=114, self-adjointness and disjoint supports give ||z||²=6||w||²=684, hence 342 sites of each sign. The integer +7 eigenvector is 2w+z, and −8 eigenvector is w−? solving P(w−?z): w coefficient −2−18a=−8 gives a=1/3, vector 3w−z. Thus the +7 and −8 eigenvectors are 2w+z and 3w−z respectively.
+The norm ||w||²=114, self-adjointness and disjoint supports give ||z||²=6||w||²=684, hence 342 sites of each sign. The full-plane integer eigenvectors are 2w+z and 3w−z, with eigenvalues +7 and −8 respectively, by direct multiplication of the displayed two-by-two matrix.
 
 There is a second, orthogonal invariant plane: put y=9 on the nonzero w sites and −19 on its zero sites WITHIN the three branches, and zero outside. Each branch sum is 38·9−18·19=0. Inside, matchings preserve y, so Py=2y+f where f outside equals 27 on +++/−−−, −57 on 000 and −1 at mixed sites. Again the quadratic relation gives
     Py=2y+f,     Pf=50y−3f.

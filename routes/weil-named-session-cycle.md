@@ -671,3 +671,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 327/5415 · index 4972 · 2026-10-31 main S127 (pinned 7aa86d85) · 39dce496a5f01a229fb2919e7bdc322be4116712 · global all-k>=4 inverse-power sparse lattice classification, exact three congruence residues at every 2-adic precision, 80 full period sweeps; closes cyclic quartic/quintic sparse hit question. Slack 1798165458.405859.
 
 - 328/5415 · index 4973 · 2026-10-31 main S128 (pinned 7aa86d85) · 2f378e8c26d50f1590f2063859370ba23f0a4742 · integral feedback order Smith staircase, exact conductor and distinct image quotient; all determinantal divisors checked for multinacci k=3..10 and cubic exceptional gain. Slack 1798167786.592199.
+
+- 329/5415 · index 4974 · 2026-10-31 main S129 (pinned 7aa86d85) · 58996dfb70fb504fb3302ff04de912104c9aab1f · PRIMEGAME global periodic-or-escape dichotomy, full finite grade epoch bound and stretched-exponential escape rate, 59049 capped guard checks. Slack 1798167900.620379.

@@ -635,3 +635,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 309/5415 · index 4954 · 2026-10-30 main S109 (pinned 7aa86d85) · 236090698621abeef22c232169fb13e50792dceb · arbitrary discriminant depth h Pisano nonmaximal order Smith/orbit bank, fixed branching p or 2p−1, 1588 checks; coherence unchanged. Slack 1798157751.348029.
 
 - 310/5415 · index 4955 · 2026-10-30 main S110 (pinned 7aa86d85) · 141f4c4f0608fece73ff3def3a18e1f3e8fd8534 · Exact simultaneous minimal quotient Fourier energies at every discriminant depth; forced norm scale p^(min(k,h)/2)√N. Slack 1798157881.315679.
+
+- 311/5415 · index 4956 · 2026-10-30 main S111 (pinned 7aa86d85) · d4bd99b776cbd2d4444700c156b5aaa61a0e8659 · Prime ramified bank Sylow Burnside count by exact ideal-interval gcd action and smallest-cut recurrence, 4565 controls. Slack 1798158074.810679.

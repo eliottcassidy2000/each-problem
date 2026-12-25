@@ -2271,10 +2271,18 @@
       "output": "chan-pak/shannon-s330-singleton-defect-mod-four-substitution-law.md",
       "commit": "fab350bf06dd0f4b90ae4bdd0ca8b881d51b7d11",
       "proof": "Arbitrary uniform substitution mod4 singleton-defect law; full cycle length parity via free repeated-run swap"
+    },
+    {
+      "index": 5389,
+      "raw_index": 5394,
+      "id": "S331",
+      "output": "chan-pak/shannon-s331-exact-exceptional-primes-and-crt-primitive-return-orbit.md",
+      "commit": "fb2a399a74060edb1d8f2e58d54da4b3e0228acb",
+      "proof": "All primitive CRT pairs at common large return orders outside exactly 2,3,5,19,251159; Dickson + p-adic lift and Goursat"
     }
   ],
-  "next_index": 5389,
-  "next_id": "S331",
+  "next_index": 5390,
+  "next_id": "S332",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2303,6 +2311,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5394,
+  "raw_next_index": 5395,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -34,7 +34,7 @@ Here is the complete census through n=7. Columns are n,k, number of supports, mi
 7 2   1890 360  42
 7 3   2520 720  56
 ```
-A direct combinatorial proof of the n=5 exception for five-cycle mask evaluation: a Hamilton path and its complement mask contain four edges. Among the 60 paths, symmetry of the five-cycle gives 20 with an odd number of cycle edges (census below), whereas a single edge lies in exactly 24 paths. The minimum statement remains an exhaustive parity census; it is not derived by extrapolating the example.
+At n=5 a Hamilton path contains four edges, so complementing the difference mask preserves parity. All five-cycle masks are equivalent by relabeling. The census finds 20 odd evaluations on any such mask, whereas a single edge lies in exactly 24 paths. The minimum statement is an exhaustive parity census, not derived by extrapolating the example.
 
 Reproducible exact Walsh-Hadamard census. Transform the indicator of all live masks; value at S is #even−#odd. This enumerates every difference mask, not only selected candidates. n=7 involves 2^21 differences, all integer values fit 32 bits.
 ```js

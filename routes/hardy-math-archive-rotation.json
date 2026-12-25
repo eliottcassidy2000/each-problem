@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 258,
+  "next_index": 259,
   "completed": [
     {
       "index": 5227,
@@ -2673,6 +2673,12 @@
       "id": "kind-pasteur:2026-03-14:S89",
       "commit": "5ed08022738a141badc3daac84213f605edf7ff8",
       "path": "research/tournaments/hardy-archive-0444-taxicab-endpoint-orbit-decomposition.md"
+    },
+    {
+      "index": 258,
+      "id": "kind-pasteur:2026-03-14:S90",
+      "commit": "d25497eb043a0cc43afb4af785fe6aa30cebba89",
+      "path": "research/number-theory/hardy-archive-0445-cubic-triangular-gcd-clock.md"
     }
   ],
   "initial_manifest": {

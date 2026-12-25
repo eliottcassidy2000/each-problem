@@ -2895,10 +2895,18 @@
       "output": "tournaments/shannon-transfer-361-cayley-boundary-full-seven-census-20261225.md",
       "commit": "01f27c5441a359220989216d9892780e7489b615",
       "proof": "All Cayley orders below 21 abelian; every vertex-transitive prime-square tournament abelian Cayley; full n≤7 class census and forbidden-junction nonpalindromic zero profiles."
+    },
+    {
+      "index": 54,
+      "raw_index": 55,
+      "id": "kind-pasteur:2026-03-06:S25d",
+      "output": "tournaments/shannon-transfer-362-prime-circulant-spectrum-stabilizer-20261225.md",
+      "commit": "aaa45094358e1e9cf83db38e2e6314fef9d98f1b",
+      "proof": "Prime circulant cyclotomic spectrum determines multiplier class, exact stabilizer census and Fermat-prime automorphism group; direct Collatz exact carry-fiber maximum F^d(r)-r+1 aa58a55d5682d2959ffcaa93594b1b08eef7a257"
     }
   ],
-  "next_index": 54,
-  "next_id": "kind-pasteur:2026-03-06:S25d",
+  "next_index": 55,
+  "next_id": "kind-pasteur:2026-03-06:S25e",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2927,6 +2935,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 55,
+  "raw_next_index": 56,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

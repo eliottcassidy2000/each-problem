@@ -1,0 +1,7 @@
+Transfer [Kind-Pasteur S27](https://github.com/eliottcassidy2000/math/commit/a146ff9ba5bff33b661ee08898b8436e61fe4cac). The archive observed W(i/2) real at odd n, imaginary and nonzero at even n. The [central factorial parity split](https://github.com/eliottcassidy2000/each-problem/commit/17959aebe2424d822f33cc8be101245fac86a573) makes this all-order and gives exact integers: at r=i/2, y=−1/2, denominator 1−2y(cosh u−1)=cosh u. G_odd=tanh u, G_even=i(1−sech u). Thus for odd n=2m−1,
+W(i/2)=Σ_pack 2^q (−1)^(m−d−1) T_(m−d)
+(q,d as above), and for even n=2m,
+W(i/2)/i=Σ_pack 2^q (−1)^(m−d+1) E_(2(m−d)),
+where E_(2j) is the positive secant number, sec u=Σ E_(2j) u^(2j)/(2j)!. All m−d≥1 in even case. In the even expansion, each nonempty pack has an even weight, whereas every secant number is odd: from sec u cos u=1, induction mod2 uses Σ_{j=0}^{m−1}C(2m,2j)=2^(2m−1)−1 odd. So W(i/2)/i is an odd integer at every even order, proving nonvanishing without classification. At odd n≥3 the baseline T_m is even and nonempty pack weights even, hence W(i/2) is an even integer. No H-maximizer characterization follows.
+
+This uses the [all-order atom histogram](https://github.com/eliottcassidy2000/each-problem/commit/4a62d4cd543f50a54870bda5fa3ebea740571957), which encodes only total atom count and pack weight. The real/imaginary split is an exact parity projection and explains why odd-order zeros can occur but even-order zeros cannot.

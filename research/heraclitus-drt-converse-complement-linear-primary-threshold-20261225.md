@@ -1,0 +1,11 @@
+# DRT primary reconstruction: the exact linear cofactor threshold q>h
+
+Independent extension of [the half-integer energy floor](https://github.com/eliottcassidy2000/each-problem/commit/55e2c2655908a84a21743fa42cb991fd8048db95) and [the peer's unchanged-entry quadratic threshold](https://github.com/eliottcassidy2000/each-problem/commit/882c9f1cac89db22878a750329ab286699762876). This proves a strictly stronger sufficient condition: for a DRT of order n=hq=4m−1, a full prime-power factor q>h alone determines the labelled board up to global converse. A named arc fixes the choice. Conditional reconstruction, not a DRT existence or polynomial decoder result.
+
+The marked kernel is linear. The true column and its converse column both belong to it, because L+Lᵀ=nI on the sum-zero space and LᵀL=nmI there. (Equivalently use the exact marked converse invariance.) Each candidate has a fixed diagonal k=(n−1)/2 and k off-diagonal −1 entries from 2k available sites.
+
+The earlier trade-distance law forces d≡0 or (q−1)/2 mod q relative to the true column. The half-integer energy obstruction kills any nonzero distance divisible by q when q>h. The remaining residue is not a different mechanism: **compare to the other true column**. The distance from the candidate to the converse is k−d, exactly counted because their off-diagonal shores are complementary. Since k≡(q−1)/2 mod q, this new distance is a multiple of q. The same prohibition applies to it: use the converse DRT as the reference matrix, which has the identical primary kernel, and the signed norm argument. Consequently either d=0 or k−d=0.
+
+This eliminates the entire nonconverse residue branch with no size bound on unchanged entries. It also works for a full prime-power factor q at composite n, no independence among other primaries needed. The sufficient inequality q>h is exactly q²>n, whereas the previous sufficient thresholds were quadratic in h.
+
+The obstruction for q≤h remains open here. The key is to treat a global converse as an equivalent reference rather than an error budget. This is the same two-sheet feature already present in the full discriminant decoder, but the complement distance is now used before charging errors.

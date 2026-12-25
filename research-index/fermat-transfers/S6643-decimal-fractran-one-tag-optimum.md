@@ -1,0 +1,9 @@
+# S6643: One tag prime suffices and is necessary for the literal alternating displacement
+
+Source: [chronological archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/primegame_decimal_lifts_ogg_mazur_20261202/README.md) (base 1941, pinned).
+
+## Transfer
+
+The archive's least displacement m_r−4 is 5*9^r on odd r, 15*9^r on even r, with alternating multipliers 27 and 3. Choose one prime q outside {2,3,5}. On seed 2 run the ordered FRACTRAN list (27/q,45q/2,3q). First 45q/2 sends 2 to 45q; this represents the r=1 displacement 45 with the tag present. Thereafter 27/q removes exactly one q and multiplies payload by27, so reaches the untagged even-round state. At an untagged state no first or startup fraction applies and 3q attaches q and multiplies by3, returning to odd phase. Thus multiply-by-27/multiply-by-3 is implemented exactly using one extra prime indicator and three instructions, rather than two one-hot control primes. If starting directly at 45q the startup instruction can be omitted.
+
+Zero extra tag primes cannot generate this exact displacement stream by any finite ordered FRACTRAN list whose actual successive states are the literal displacements. The 3 exponent tends monotonically to infinity, the 5 exponent is fixed at one, and all other exponents are zero. After the finite maximum denominator 3-depth is exceeded, every fraction's eligibility is constant along the proposed stream. Fixed priority then chooses one and the same multiplier forever, contradicting alternating 27,3. This proves optimality of one auxiliary prime for the literal per-step representation, not for arbitrary compressed encodings, skipped readouts or other machine semantics. It exemplifies why a modular gate does not reconstruct the absolute displacement without a physical control mark.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 198,
+  "next_index": 199,
   "completed": [
     {
       "index": 5227,
@@ -2313,6 +2313,12 @@
       "id": "opus:2026-03-12:S56",
       "commit": "46db18144ee741d09489adfa7506075b3b6a2c53",
       "path": "research/tournament-metagraph/hardy-reflection-fixed-half-path-census.md"
+    },
+    {
+      "index": 198,
+      "id": "opus:2026-03-12:S57",
+      "commit": "fa6a642d28836af0b9adb0d9464cb10fd7279f66",
+      "path": "research/tournament-metagraph/hardy-reflection-fixed-directed-cycle-burnside.md"
     }
   ],
   "initial_manifest": {

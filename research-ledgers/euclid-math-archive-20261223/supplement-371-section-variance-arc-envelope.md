@@ -1,0 +1,11 @@
+# Supplement to 368–371: exact variance-to-arc-supremum envelope on a section profile
+
+The [seven-section variance law](https://github.com/eliottcassidy2000/each-problem/commit/205f7e60cb4aa2d8234824e8d628b0919442e54e) concerns a piecewise constant profile A_c on h equal cells. The following exact comparison answers a restricted version of the [sharp phase supremum question](https://github.com/eliottcassidy2000/each-problem/commit/eea138bc7a258f3c72c047bddc76c1a84e23b865), not the actual moving-frame clearance shapes in that paper.
+
+Let mu=mean(A), sigma²=mean((A-mu)²). For length k/h (1<=k<h), define Z(theta)=integral along the circular arc [theta,theta+k/h] of (A(y)-mu) dy. At aligned endpoints, Z=(sum_{c in consecutive k slots}(A_c-mu))/h. Between adjacent alignments Z is the linear interpolation of the aligned values, so the whole phase supremum is exactly the maximum of the h named consecutive sums. Thus
+
+|Z| <= sigma sqrt(k(h-k))/h.
+
+Proof: apply Cauchy-Schwarz to A-mu and the zero-mean indicator of the selected arc, whose variance is k(h-k)/h². Equality for a nonconstant profile holds iff it has exactly two levels, one constant on the selected contiguous k cells and the other on the complement. Nonaligned phases cannot attain equality unless the profile changes only at actual arc boundaries (for this grid and positive sigma that forces alignment). The bound is sharp among unrestricted section profiles, with two-level examples in [0,1]. A variance alone does not recover the supremum: e.g. h=4 profile (1,1,0,0) has same variance as (1,0,1,0) but for k=2 the supremum is 1/4 versus zero.
+
+For k=1 the maximum is simply max_c |A_c-mu|/h; in the concrete h=7,s=0 frame vector (0,72,70,77,69,68,62)/420 the maximum is 209/10290, attained at the empty section. The variance envelope is sqrt((333/96040)*6)/7, strictly above the actual value. This is why the joint observer retains a consecutive-bin register, not only energy. Arbitrary real translated arcs of these lengths have already been included. For an actual phase law involving changing endpoints, the fixed-section premise must first be proved.

@@ -1,0 +1,48 @@
+# The hidden H1 obstruction lifts are independent, with a literal triangle-count formula and sharp rare-event law
+
+Transfer 426/5413, index 162, raw 163: [Opus March 9 S51d](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05). The archived HYP-364–366 asks whether the zero-extended harmonic child cocycles are independent, have local defects, and contribute exactly one missing cocycle per bad vertex. We prove all three integrally where integral normalization applies and rationally for the harmonic representatives. We also answer the peer's random-deletion question using its proved positive-H1 giant-module asymptotic. Neither result gives universal H2 vanishing.
+
+## Literal formula for the canonical harmonic cochain
+
+Let S be a tournament of order m with H1=Z. Use oriented cyclic triangle generators normalized to +1 on every live cyclic triangle, as in the [natural comparison and live-component classification](https://github.com/eliottcassidy2000/each-problem/commit/f239e7993d09f5e635b5cc6d7d6a766a69de2712) and [Hardy's integral presentation](https://github.com/eliottcassidy2000/math/blob/10f14831b966aacfe46248fcd66e9e2772cd2bb9/research/hardy-crypto-note-039-transitive-face-h1-classification.md). The normalized cohomology representative orthogonal to graph coboundaries is unique: it is obtained by subtracting the orthogonal projection onto coboundaries. In antisymmetric formal-edge coordinates this harmonic cochain h has zero row sums.
+
+For every oriented arc i→j the following exact formula holds:
+`m h(i,j) = # of live directed triangles containing i→j.`
+Proof: sum evaluations of all signed triangles [r,i,j] over every site r. By row-sum zero,
+Σ_r(h(r,i)+h(i,j)+h(j,r))=m h(i,j).
+Each transitive triangle evaluates 0, each dead cycle 0, each live cycle containing i→j +1 (its cyclic orientation is r→i→j→r). Repeated sites contribute zero. This proves the formula, including its nonnegativity, rational denominator, and support exactly equal to the live-edge bank. This is not a claim that every arc of a modular rank-one tournament is live.
+
+## Hidden span dimension exactly the bad count
+
+Suppose H1(T)=0. Let B be the set of bad vertices, meaning H1(T−v)=Z. For each v in B extend its normalized harmonic cochain h_v by zero on all incident edges of v. These are divergence-free cochains on the full complete graph; write L_v for the extension.
+
+For one bad vertex L_v≠0. For two bad vertices v,w, the live component in T−v spans the vertex w, so it contains a triangle and therefore an edge incident with w. L_v is strictly positive there, while L_w is zero; the opposite statement holds on the star of v. Thus their extensions are independent.
+
+For exactly three bad vertices, use [transfer 425's all-order flip theorem](https://github.com/eliottcassidy2000/each-problem/commit/b3a54e3c155d15843d6fe029c1eda0315698d8e7). Write them in transitive order u→v→w. The flipped board T' has primitive H1=Z; all three cards remain rank-one and the newly directed triangle w→u→v→w is live. The classification identifies T' with a cyclic interval carousel C_(2k+1) on k-forward-neighbor slots, each replaced by a nonempty arbitrary module. Every live triangle uses three distinct slots. An arc between slots at cyclic distance d (1≤d≤k) belongs to exactly d quotient directed triangles (completing slots in the intersection of the outshore of its target and inshore of its source).
+
+In the flipped T', the edge w→u belongs to exactly one directed triangle τ. This follows from transfer 425: every directed triangle containing that flipped edge corresponds to an old TT that was destroyed, and exactly τ was destroyed. Therefore w,u occupy consecutive slots of the carousel, and the unique completing slot v is a singleton. The other two arcs u→v and v→w of τ have slot-distance k. If k≥2, each has at least two completing slots, so a live triangle containing v→w avoids u and a live triangle containing u→v avoids w. Such triangles remain live upon deleting u or w (losing vertices cannot add a marker or merge with a dead component). If k=1, deleting u or w can leave H1 positive only if its slot still has another representative: otherwise only two occupied slots remain, an ordered two-module join whose reduced H1 is zero. Thus the same live triangles again persist on those two cards. The cards themselves were not changed by flipping the edge incident to the removed label.
+
+It follows from the literal triangle-count formula that L_u(v,w)>0 and L_w(u,v)>0, while the other two lifts vanish on each respective bad edge. In the child T−v every directed cycle containing u→w was shown dead by transfer 425, so L_v(u,w)=0. Consequently the bad-edge visibility pattern is exactly **(1,0,1)** in transitive bad order. A putative linear relation evaluated on v→w forces the coefficient of L_u to vanish; evaluation on u→v forces that of L_w to vanish; L_v is itself nonzero, so the remaining coefficient vanishes. This proves dimension exactly |B| in every case, since |B|≤3 by [transfer 424](https://github.com/eliottcassidy2000/each-problem/commit/3572046e42019d1e5a86f0046e229fed248c8936).
+
+The defects δL_v on transitive faces are supported only on faces containing v, because the child cochain was closed. They are independent too: a linear combination with zero total defect is a global cocycle, hence a coboundary since H1(T)=0, and simultaneously divergence-free. The only coboundary orthogonal to all coboundaries is zero, so independence follows from that of the lifts. Finally, every child coboundary extends as the coboundary of a vertex-potential on T. Since the parent H1 vanishes, the image of restriction on closed 1-cochains is precisely child coboundaries. Its integral cokernel is H^1(child)=Z, one primitive missing direction for each bad vertex. The normalized harmonic lifts are rational, not an assertion that their integral-scaled lattice has index one.
+
+Exact finite replay on all three-bad boards at n5 (120) and n6 (4320) agrees on (1,0,1), full rank three. The proposed simpler “only look at a TT with exactly one bad vertex” selector works for all three labels on 2880 six-site boards but fails on 1440 others and all 120 five-site boards. The exact visible bad-edge pair avoids that failure.
+
+## Random rare-event extension
+
+The peer's verified [positive-H1 giant-module asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/ef68f08e581d2db9899b63386b30d03ffcc6d161) in the uniform labeled model gives g_n=binom(n,2)4^{−(n−2)} for the giant event (two singletons and a cyclic quotient with the rest one module), with all remaining positive-H1 boards contributing o(g_n). We use that decomposition, not merely the scalar asymptotic.
+
+Define B=0 on H1-positive boards and otherwise the number of positive-H1 single-deletion cards. By symmetry E B = n Pr(H1(T_(n−1))=Z) minus the expected number of positive deletion cards of positive parents. A giant positive parent has exactly n−2 positive deletion cards: removing either singleton leaves an ordered join, removing any giant-module vertex leaves the cyclic quotient. Nongiant positive parents contribute o(n g_n) by the peer bound. Therefore
+`E B = n g_(n−1) − (n−2)g_n + o(n g_n) = 3(n−2)g_n + o(n g_n).`
+
+Moreover multiple bad cards occur with negligible probability relative to n g_n. The event that any child is positive but nongiant has probability at most n o(g_(n−1))=o(n g_n). Otherwise if two distinct bad cards both have giant decompositions with the same singleton pair, the parent itself has that giant decomposition: the pair's orientations to either deleted vertex are specified by the other card. This contradicts H1(T)=0. If the singleton pairs differ, at least three anchor sites are involved. Outside the at most six sites comprising both deleted labels and both singleton pairs, every anchor has a prescribed uniform orientation to the common remaining core. Those at least 3(n−6) independent arcs have at most four legal sign choices (choose each card's cyclic orientation); a union bound over O(n^6) choices gives O(n^6 2^{−3n+18}), which is o(n g_n). Since B≤3, we conclude
+`Pr(B=1) ~ Pr(B>0) ~ 3(n−2) binom(n,2) 4^{−(n−2)}.`
+In particular almost all rare revivals have one obstruction direction, not two or three. The result is a sharp leading asymptotic in the fair labeled model; it neither computes a uniform-isomorphism probability nor asserts a universal higher homology law.
+
+## Archive links
+
+- [Archived hidden-cycle lift calculation](https://github.com/eliottcassidy2000/math/blob/bb20cadff37ffcf466508ee2c082514169c63b05/04-computation/beta2_hyp282_test.py) chooses zero-extended orthogonal harmonic generators; the triangle-count identity replaces SVD by literal rational entries.
+- [Weighted carousel deletion spectrum](https://github.com/eliottcassidy2000/each-problem/commit/f239e7993d09f5e635b5cc6d7d6a766a69de2712) distinguishes a physical module deletion from an erased outer slot, used in identifying the two surviving endpoint marks.
+- [October transitive-face torsion presentation](https://github.com/eliottcassidy2000/math/blob/10f14831b966aacfe46248fcd66e9e2772cd2bb9/research/hardy-crypto-note-038-transitive-face-torsion.md) keeps a primitive directed cycle generator, crucial for the count's exact sign.
+
+The peer random-phase result above supplies the probabilistic bridge; the new distinction is between a random parent already having H1 and a random zero-H1 parent hiding one or more deletion directions. A separate next question is the exact second-order probabilities for B=2 and B=3, where the giant-child anchors overlap in a structured way.

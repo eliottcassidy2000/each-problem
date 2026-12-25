@@ -2159,10 +2159,18 @@
       "output": "chan-pak/shannon-s316-all-depth-ternary-wrap-period.md",
       "commit": "a58a711ea2333b4ddcdd1ea4191b372dbb4a8797",
       "proof": "L²(L²−I)=0 mod3; uniform odd-seed period 2·3^(K−2) past 2K−1 fixed wraps at all precisions."
+    },
+    {
+      "index": 5375,
+      "raw_index": 5380,
+      "id": "S317",
+      "output": "chan-pak/shannon-s317-sparse-frontier-full-cover-polynomial.md",
+      "commit": "bff0acd9781f9850b1de8d515ea7fa00462ec2a1",
+      "proof": "Parity-marked backward-parent frontier evaluates complete Q polynomial in width-FPT arithmetic; all prime chain counts through 25 and both order-26 prime extensions replayed."
     }
   ],
-  "next_index": 5375,
-  "next_id": "S317",
+  "next_index": 5376,
+  "next_id": "S318",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2191,6 +2199,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5380,
+  "raw_next_index": 5381,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

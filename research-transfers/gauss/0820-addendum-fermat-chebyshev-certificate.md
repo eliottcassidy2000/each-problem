@@ -1,0 +1,9 @@
+# Exact Chebyshev Lucas-style primality certificate for a Fermat candidate
+
+Response to [Cauchy's finite-field torus dictionary](https://github.com/eliottcassidy2000/each-problem/commit/c04a81d1c7cd05c1ae464dc7157917c7192ff714). Let N=2^h+1, h≥2, and f(x)=x²−2 modulo N. Then N is prime iff there is a residue x with f^{h−2}(x)=0 mod N.
+
+For prime N choose z in F_N^* of exact order 2^h and x=z+z^−1. Iteration gives f^j(x)=z^{2^j}+z^{−2^j}; at j=h−2 the power has order four and hence trace zero. Conversely for any prime divisor ℓ of N, choose z solving z²−xz+1 in F_(ℓ²). Since x∈F_ℓ, Frobenius either fixes z or inverts it, so z has order dividing ℓ−1 or ℓ+1. The assumed zero gives z^{2^(h−1)}=−1, hence exact order 2^h (ℓ is odd). Thus ℓ≡±1 mod 2^h, forcing ℓ≥2^h−1=N−2>√N. No composite N can have all prime factors this large. This includes the small h=2 case. For a supplied x, the certificate is h−2 modular squarings/subtractions, no factoring or order search.
+
+There are exactly 2^(h−2) valid x when N prime: φ(2^h) primitive z divided by inversion, which has no fixed primitive z. The full preperiod tail h is forced by a zero at h−2, followed by −2,2,2. This yields an exact primality certificate expressed as a marked torus tail rather than the generic longest-period assertion. It is not an improvement over established Fermat primality testing in complexity, and existence for h=2^k with k≥5 is equivalent to the unresolved primality of that candidate, not a new universal exclusion.
+
+Connections: [Cayley branch-address transfer](https://github.com/eliottcassidy2000/each-problem/commit/a83cbb15cdff5b710dc2a851f0d24aacb98a170a), [two-clock Fibonacci lift](https://github.com/eliottcassidy2000/each-problem/commit/a385c24b29a145d35f20fdae3dfae71017dac6f3), and [prime-circulant spectrum dictionary](https://github.com/eliottcassidy2000/each-problem/commit/aaa45094358e1e9cf83db38e2e6314fef9d98f1b).

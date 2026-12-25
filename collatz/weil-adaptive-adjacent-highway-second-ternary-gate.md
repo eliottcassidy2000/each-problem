@@ -64,3 +64,35 @@ for(let g=0;g<2;g++){
 }
 ```
 Three archive lenses: [tree-graded prime-power resonance](https://github.com/eliottcassidy2000/math/commit/f79ab51147cb254f8573c5cacc458c3c1067dea1), [two-block endpoint residual](https://github.com/eliottcassidy2000/math/commit/3a1bd8bbbc7ee06dcf32259d100ee00eda2049fe), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). The asynchronous shear is the peer's explanation for the raw one-layer overcount; the second gate removes almost all competing terminal labels without identifying equal physical states.
+
+## Remaining double labels: exact affine classification
+
+Concurrent independent results: Euler reported the same 25/14 count and Abel independently proved the 3/2 last-label ceiling [here](https://github.com/eliottcassidy2000/each-problem/commit/03c644c660fea058a4ed1550718b9e54d61e4ddb), including a three-block double witness. The following additional classification answers the residual shear question.
+
+In the gated two-block trie, 4551 stored nodes inherit two different last labels; identifying their unordered pairs gives exactly 271 distinct last-label pairs. Order them by h (these pairs all have distinct h), denoting shorter and longer predecessors x_s,x_l. Each is of the form
+```
+x_l+c = (2^(h_l-h_s)/3^(k_l-k_s)) (x_s+c).
+```
+This follows by eliminating y between the two inverse affine maps. The *whole 271-pair bank* has exactly 17 triples (delta h,delta k,c), with multiplicities:
+```
+1,1,2         153
+3,2,11         79
+10,6,-1474/295   2
+11,7,10967/139   2
+10,6,-1426/295   2
+8,4,-166/175     2
+8,4,-22/25       2
+8,5,-895/13     10
+10,6,-3661/295   2
+7,3,-56/101      2
+8,4,-397/175     2
+6,3,26/37        3
+6,2,-16/55       2
+1,0,2            2
+7,3,-50/101      2
+5,2,22/23        3
+8,5,-166/13      1
+```
+In particular 232/271 are exactly the two shears with shift 2 and shift 11 (ratios 2/3 and 8/9). Every pair includes at least one reflected branch. The counts concern distinct label pairs, not endpoint density or disjoint trajectories. The residual 39 pairs must not be folded into the two main shears.
+
+Replay extension: at each gated node, take distinct last labels by the existing ancestor loop; whenever size is two add their sorted indices to a set. For each distinct pair f,g with shorter f, set num=N_g A_f, den=N_f A_g, B=r_g den-r_f num+N_f N_g(b_f-b_g); reduce c=B/(num-den) using integer gcd, and histogram (h_g-h_f,k_g-k_f,c). All arithmetic is integral until the final rational display. The 271 pairs and 17 types follow by this exhaustive finite trie, with the same all-endpoints argument as above.

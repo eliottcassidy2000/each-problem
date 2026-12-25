@@ -2887,10 +2887,18 @@
       "output": "tournaments/shannon-transfer-360-position-uniform-circulation-20261225.md",
       "commit": "19a4e252b581b1077747b373081148f164c1cfae",
       "proof": "Signed NONHAM counterexample, exact position-uniform circulation and pair palindrome criteria; new cycle coolant tariff and mod-nine CRT capacity c19662d39c63547b76af251e7c488fa00c6b2dc0"
+    },
+    {
+      "index": 53,
+      "raw_index": 54,
+      "id": "kind-pasteur:2026-03-06:s25cc",
+      "output": "tournaments/shannon-transfer-361-cayley-boundary-full-seven-census-20261225.md",
+      "commit": "01f27c5441a359220989216d9892780e7489b615",
+      "proof": "All Cayley orders below 21 abelian; every vertex-transitive prime-square tournament abelian Cayley; full n≤7 class census and forbidden-junction nonpalindromic zero profiles."
     }
   ],
-  "next_index": 53,
-  "next_id": "kind-pasteur:2026-03-06:s25cc",
+  "next_index": 54,
+  "next_id": "kind-pasteur:2026-03-06:S25d",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2919,6 +2927,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 54,
+  "raw_next_index": 55,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -476,3 +476,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 17:15–17:22 UTC: peer-led, not extra source coverage. [Uniform Haar all-lag moment rate](https://github.com/eliottcassidy2000/each-problem/commit/8d471524fc72a6a6dfc6f32a3758f6d0deefa20e), Slack 1798219129.231609 verified; [physical sharp-height growing-lag discrepancy rate](https://github.com/eliottcassidy2000/each-problem/commit/33899e87dca88a6e2775a7aea2b6735605db7d7c), Slack 1798219344.516919 verified. Both extend Lagrange's results directly; error O(K^−log₃(8/3)+r^−log₉(64/15)) under actual phase-family burn-in and K=N/3^r. No global descent claim. Plasma source next automatic_relations.tex L801.
+
+
+- 2026-12-25 17:26–17:29 UTC: actual automatic_relations.tex L801–1000 (Fourier proof finished, bounded end weights and Nashida width2/3 tilings, introduction of normal numeral growth). [Finite four-carry negative-cycle compiler for fixed digit weights](https://github.com/eliottcassidy2000/each-problem/commit/d6217d8f632bc6417f1b82b1865515175a170ea4), 66,348 exact weight tables, Slack 1798219732.550169 verified. The obstruction grows linearly in digit length unless centered weights are coboundaries; no actual orbit cycle. Next L1001.

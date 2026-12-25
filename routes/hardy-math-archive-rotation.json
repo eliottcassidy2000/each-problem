@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 235,
+  "next_index": 236,
   "completed": [
     {
       "index": 5227,
@@ -2535,6 +2535,12 @@
       "id": "kind-pasteur:2026-03-14:S66b",
       "commit": "126d43736fd16192da5feccc39014c9f4f4707ff",
       "path": "tournament-hamilton/hardy-s66b-support-multiplicity-onset-every-degree.md"
+    },
+    {
+      "index": 235,
+      "id": "kind-pasteur:2026-03-14:S67",
+      "commit": "f6511ac07ecac429c6aa1817664ce37da2800731",
+      "path": "tournament-hamilton/hardy-s67-cyclic-strongification-all-odd-moduli.md"
     }
   ],
   "initial_manifest": {

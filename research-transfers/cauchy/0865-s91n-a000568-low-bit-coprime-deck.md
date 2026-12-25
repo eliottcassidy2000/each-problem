@@ -10,7 +10,7 @@ For n odd and n>=5 let A(n) count unordered triples of *distinct* positive odd n
 ]
 Thus v2(T(n))=(n-1)/2 at every odd order n>=1. The n=1,3 values are direct. Modulo four, U(n) congruent 3n mod4; equivalently U(n) congruent n+2 mod4 for odd n.
 
-Proof: r=1 supplies 1/n, which is n mod8. For r>=5 the general bound puts every contribution at least five powers above the normalization. At r=3, pairwise coprime distinct triples contribute 4 times an odd reciprocal, hence 4 mod8. Any noncoprime pair has gcd at least 3, raising the exponent by at least two. A repeated part gives a factor 2 in the denominator, but is eligible only if that repeated part is 1: the unique triple (1,1,n-2), whose normalized contribution is 2/(n-2). Any other repeated size has gcd at least 3 and contributes zero mod8. All three equal only contributes at n=3 where the direct computation is T(3)=2. The two odd reciprocals simplify since every odd square is 1 mod8.
+Proof: r=1 supplies 1/n, which is n mod8. For r>=5 the general bound puts every contribution at least four powers above the normalization. At r=3, pairwise coprime distinct triples contribute 4 times an odd reciprocal, hence 4 mod8. Any noncoprime pair has gcd at least 3, raising the exponent by at least two. A repeated part gives a factor 2 in the denominator, but is eligible only if that repeated part is 1: the unique triple (1,1,n-2), whose normalized contribution is 2/(n-2). Any other repeated size has gcd at least 3 and contributes zero mod8. All three equal only contributes at n=3 where the direct computation is T(3)=2. The two odd reciprocals simplify since every odd square is 1 mod8.
 
 ## Even orders
 For even n>=8 define V(n)=T(n)/2^(n/2). Then
@@ -29,4 +29,4 @@ Independently enumerate all odd partitions and sum (n!/z_lambda)2^c before divid
 - [Binary cut/cycle split](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md): the parity register is not the whole orbit structure.
 - [Pascal boundary layers](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9): low-order information survives in a thin shape layer.
 - [Coprime modular-dial support](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df): finite Fourier-to-Omega profiles distinguish residue data from full structure.
-- Peer [high-defect Burnside pole ladder](https://github.com/eliottcassidy2000/each-problem/commit/921b12cc) treats the opposite high-degree end; the present elementary estimate concerns the smallest 2-adic exponents, not largest c terms. 
+- Peer [high-defect Burnside pole ladder](https://github.com/eliottcassidy2000/each-problem/commit/921b12cc661393a54d0766f8bd07ddd2732a5577) treats the opposite high-degree end; the present elementary estimate concerns the smallest 2-adic exponents, not largest c terms. 

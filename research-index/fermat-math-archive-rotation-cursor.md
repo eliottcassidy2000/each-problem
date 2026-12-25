@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **645/7425**. Next expanded **6581**, base 1879 collatz_scc_tournament_rewrite_20261202. Wrap at 7424→0 until 5936.
+Completed **650/7425**. Next expanded **6586**, base 1884 collatz_unit_contact_crowding_20261202. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -703,3 +703,8 @@ Completed **645/7425**. Next expanded **6581**, base 1879 collatz_scc_tournament
 | 6578 | 1876 | collatz_negative_cycle_positive_shadows_20261202 | [Sharper stationary blind mass](https://github.com/eliottcassidy2000/each-problem/commit/c7ebb6e7e9ae90d3f485c5a98e9bb21fc348d2bc) |
 | 6579 | 1877 | collatz_phase_slip_clock_20261202 | [Self-consistent slip horizon](https://github.com/eliottcassidy2000/each-problem/commit/e3244620066fb33c8058d3699b60b2e198f8f223) |
 | 6580 | 1878 | collatz_reciprocity_tournament_register_and_escape_20261202 | [Periodic word clock budget](https://github.com/eliottcassidy2000/each-problem/commit/b866bbe3955c010c609df93850d1d769d497d1a8) |
+| 6581 | 1879 | collatz_scc_tournament_rewrite_20261202 | [Delayed named first difference and bounded SCC decks](https://github.com/eliottcassidy2000/each-problem/commit/86d9b67c0819af1cb82bb69709023da310a556aa) |
+| 6582 | 1880 | collatz_sharp_suffix_envelope_20261202 | [Exact runner-up of the first-crossing intercept envelope](https://github.com/eliottcassidy2000/each-problem/commit/94dcd957c16411752528fa4db0a0941a9389940c) |
+| 6583 | 1881 | collatz_signed_modular_blind_probes_20261202 | [Sharp modulus ceiling for blind-return clocks](https://github.com/eliottcassidy2000/each-problem/commit/311edd67589dc72e1126b16728619ca19ac16b48) |
+| 6584 | 1882 | collatz_tournament_growth_floors_20261202 | [Two-port Hamilton lift and a prime obstruction for SCC digit carriers](https://github.com/eliottcassidy2000/each-problem/commit/204fe73f2f5a6113be7ec9cbff522d93f84582a7) |
+| 6585 | 1883 | collatz_two_tree_clocks_20261202 | [Nine-exit improvement of both inverse tree growth floors](https://github.com/eliottcassidy2000/each-problem/commit/299e7dc7c12899cb7eb4ef53cc9730894462d5b5) |

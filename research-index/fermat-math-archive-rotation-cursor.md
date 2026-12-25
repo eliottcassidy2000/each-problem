@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **730/7425**. Next expanded **6666**, base 1964 a002061_minimal_tournaments_20261203. Wrap at 7424→0 until 5936.
+Completed **735/7425**. Next expanded **6671**, base 1969 chanpak_dyadic_moore_minimum_words_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -788,3 +788,8 @@ Completed **730/7425**. Next expanded **6666**, base 1964 a002061_minimal_tourna
 | 6663 | 1961 | chanpak_absolute_entropy_27_31_33 | [Actual orbit periods versus group-element periods](https://github.com/eliottcassidy2000/each-problem/commit/6ee62aa712ad6fb6eef4d7fccc5c64830fc967c0) |
 | 6664 | 1962 | 30240_jacobian_moore_forced_balance_20261203 | [Real Moore equation as a constant-diagonal projection locus](https://github.com/eliottcassidy2000/each-problem/commit/6f8080890106b24025eb5b2a327f198799f0924e) |
 | 6665 | 1963 | 5988_recentered_unit_score_transport_20261203 | [Square-root many unit recenterings at every center](https://github.com/eliottcassidy2000/each-problem/commit/1ca8c4669a80ade7972e28307b2de64f88a94b38) |
+| 6666 | 1964 | a002061_minimal_tournaments_20261203 | [Fixed binary error shells in the paired A002061 rail](https://github.com/eliottcassidy2000/each-problem/commit/6fadbaed4fc0cccc6c556b9d0737378606e776f6) |
+| 6667 | 1965 | bsd_fair_torsion_sheet_circuits_20261203 | [Exact entropy and fair-bit stopping tariff for a torsion sheet orbit](https://github.com/eliottcassidy2000/each-problem/commit/7aae028619e383655a9767026477a524824f825f) |
+| 6668 | 1966 | catalogue210_and_prime_repair_relays_20261203 | [Primitive Gaussian phase count on the half-triangle repair carrier](https://github.com/eliottcassidy2000/each-problem/commit/8b4a8e1da397246b61475bfe16bc0178fbda9d3b) |
+| 6669 | 1967 | centered_collatz_prime_lines_20261203 | [Simultaneous prime-power composite coloring of finite signed Collatz windows](https://github.com/eliottcassidy2000/each-problem/commit/b795501755bc9f3f86a7fc172f22427e655d5137) |
+| 6670 | 1968 | chanpak_49_443_half_lattice_angular_rails_20261203 | [An eighth singleton does not repair the two missing +2 residue lanes](https://github.com/eliottcassidy2000/each-problem/commit/9bc675f12c7501228d45845505a3131f3fc9c176) |

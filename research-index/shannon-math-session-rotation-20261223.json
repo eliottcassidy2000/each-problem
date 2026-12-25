@@ -2343,10 +2343,18 @@
       "output": "erdos-23/shannon-star-subdivision-sharp-edgewise-cut-code.md",
       "commit": "6191200c65467f1d179f9134abd5b23c7b7a9077",
       "proof": "Star-subdivision cut code exact five-to-six defect threshold, weaker uniform code proves Erdős23 host class via dense theorem."
+    },
+    {
+      "index": 5398,
+      "raw_index": 5403,
+      "id": "dated-2026-12-22_all_period_prime_square_filtration",
+      "output": "collatz/shannon-signed-forced-halving-ternary-bank-newton-degree.md",
+      "commit": "157fe97a048f5ccb8ee2ecde2b5a82d9d41083d0",
+      "proof": "Forced signed h=1,2 physical ternary banks: 2^e fixed sign vs all units free sign, exact maximal prime-square Newton degree vs 4."
     }
   ],
-  "next_index": 5398,
-  "next_id": "dated-2026-12-22_all_period_prime_square_filtration",
+  "next_index": 5399,
+  "next_id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2375,6 +2383,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5403,
+  "raw_next_index": 5404,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

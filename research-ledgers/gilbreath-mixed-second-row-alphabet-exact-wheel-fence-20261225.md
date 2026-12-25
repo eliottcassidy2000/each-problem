@@ -17,7 +17,7 @@ Witnesses in the M=255255 relaxation:
 - A={0,1}: start r=3313, g-word 12343323454543234323334323454566 (length32).
 - A={1,2}: start r=84296, g-word 2135421212454243534324653123435346542123432454656456424564321323424243242343534656424321 (length88).
 - A={0,1,2}: start r=75913, length150, recorded by exact replay below (retain parent pointers).
-Every witness is modular only; none is asserted to be a genuine prime run. The 32,88,150 caps are mathematical finite wheel theorems, not inferred from prime samples or from the unit-only 20. M=105=3·5·7 is the Mersenne quantizer product echo; 31 is a Mersenne prime, 32 is a power of two, and 88 is A000568's previously noted self-converse count at order7, all distinct carriers.
+Every witness is modular only; none is asserted to be a genuine prime run. The 32,88,150 caps are mathematical finite wheel theorems, not inferred from prime samples or from the unit-only 20. M=105=3·5·7 is the Mersenne quantizer product echo; 31 is a Mersenne prime, 32 is a power of two, and 88 is the previously noted self-converse tournament count at order7 (distinct from A000568), all distinct carriers.
 
 Reproduction (pure integer):
 ```python

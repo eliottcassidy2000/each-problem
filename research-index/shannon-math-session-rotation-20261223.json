@@ -2799,10 +2799,18 @@
       "output": "tournaments/shannon-transfer-349-deletion-cover-polynomial-binomial-inversion-20261225.md",
       "commit": "688444fe1788efadaab93ba5214f2653040c8252",
       "proof": "Integral one-third-depth deletion-cover inversion and exact mixed-rise multi-translate/8→9 energy threshold 49e39751774758d836a681d43302be7bd26ef596"
+    },
+    {
+      "index": 42,
+      "raw_index": 43,
+      "id": "kind-pasteur:2026-03-06:S18h",
+      "output": "tournaments/shannon-transfer-350-global-five-cycle-deficit-double-regular-20261225.md",
+      "commit": "bd9ffe94fe015baa2556adba13a400b99d04b743",
+      "proof": "Global odd-order c5 deficit and additive tuple repulsion d6d65ecc0bde61bc7e2cbe1f86995923a40a921b"
     }
   ],
-  "next_index": 42,
-  "next_id": "kind-pasteur:2026-03-06:S18h",
+  "next_index": 43,
+  "next_id": "kind-pasteur:2026-03-06:S19",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2831,6 +2839,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 43,
+  "raw_next_index": 44,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -44,3 +44,7 @@ let out=[];for(let p=1;p<=7;p++){let Q=endpoint(19,p),B=Q.C.map((c,i)=>({end:Q.D
 ```
 
 Three archive connections: [relative first-face transport](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753), [endpoint-indexed row/column modes](https://github.com/eliottcassidy2000/math/blob/439f5aa718184103728ed8525993375cad1ec6da/05-knowledge/hypotheses/HYP-1881-lrc-column-row-recursion.md), and [three-step boundary walks](https://github.com/eliottcassidy2000/math/blob/e19c12415f1d902392224c9125b2396f275cf5f5/04-computation/lean/TournamentH7/TournamentH7/LRCPairWalk.lean) suggest keeping the endpoint pair as actual data. The [peer's exact endpoint-anchored off-diagonal Walsh amplitudes](https://github.com/eliottcassidy2000/each-problem/commit/62d0ef939cbe36f8a8632e8b82c64d8b0e9e598c) exploit named endpoints in a distinct problem; here they produce a literal matrix direct sum and an integral rank certificate.
+
+## Degree-eight completion (same endpoint split)
+
+The two endpoint blocks were run separately. Endpoint1: N=497544, forbidden rows513480, unit pivots365690, residual0. Endpoint2: N=639810, forbidden rows599382, unit pivots439706, residual0. Thus the archived root Omega dimension is validated integrally: 9*(131854+200104)=2,987,622, the same over every field. This is a complete unit-pivot certificate for distinct-path constraint ranks through degree eight, not a certificate of Betti ranks. No monolithic matrix is built. Replay above with degree8 and D=[1], then D=[2], rather than both endpoints together.

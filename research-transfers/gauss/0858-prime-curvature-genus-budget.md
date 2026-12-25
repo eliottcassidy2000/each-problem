@@ -1,0 +1,18 @@
+# Transfer 858 — Prime curvature gives an exact genus/face budget, not prime adjacency
+
+Source: https://github.com/eliottcassidy2000/math/commit/47ae95e46f9ee0df78b6a0a9a7002c6a7a165253 (S90bv). For three p-gons meeting at each vertex the angle-defect label is (6−p)/p. The prime-gap interpretation p−6 is tautological. A nontrivial structural constraint arises by requiring a finite closed orientable cellulation.
+
+Theorem. Suppose p>6 is prime and a connected orientable closed surface has a trivalent cellular map with all faces p-gons (edge-side and vertex incidences counted with multiplicity). If genus is g then g=1+(p−6)t for a positive integer t, and
+(V,E,F)=(4pt,6pt,12t).
+If its dual graph is simple, t≥ceil((p+1)/12). Equality in the sharper vertex degree bound 12t=p+1 requires the dual to be the complete graph on p+1 vertices. In particular this complete-graph boundary can occur only for p≡11 mod12, and gives the necessary genus 1+(p−6)(p+1)/12. For every p>6 the allowed genera thus lie in a single arithmetic progression and the simple-dual bound is quadratic in p asymptotically. No existence at the bound is asserted.
+
+Proof: 3V=2E=pF. Euler gives V−E+F=(6−p)F/6=2−2g. Hence (p−6)F=12(g−1). Since p>6 is prime, gcd(p−6,12)=1, so g−1=(p−6)t and F=12t, E=6pt,V=4pt. A simple dual is p-regular on F vertices and requires F≥p+1, equality iff complete. Note this constraint is genuinely global; a local curvature deficit alone has no integrality condition.
+
+For mixed prime face sizes p≥3 the exact equation is Σ(6−p)f_p=12(1−g); reducing mod6 yields Σ p f_p ≡0 mod6. In the {5,7} family, f_5−f_7=12(1−g), not a density or prime-pair prediction. The step-six prime run has its own exact modular fence: a progression of five terms with difference 6 includes a multiple of 5, so all terms prime and >5 is impossible; four are achievable (11,17,23,29). If starting at a positive prime≤5, the only five-prime run is 5,11,17,23,29, and extension fails both ways. The topological twelve-charge and residue five-charge are independent obstructions. This keeps the pentagon and first hyperbolic heptagon roles literal without falsely deriving prime run abundance. 
+
+The named witness role is analogous to Heraclitus's conditional Moore-57 cover: a global graph with prescribed local data needs a vertex budget, not just a degree equation. See https://github.com/eliottcassidy2000/each-problem/commit/c3dadaffc6122664d6b30543a3c28c396d1a8a55.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/aaf25fe7131d942325e356b4e0f96ea1d414f633 — death-star-2026-07-09-S11: t>=3 gate anatomy (exact self-similarity identity A = (1-2beta)conj(chat) + absolute-CS refutation 90-450x + true-layer 55x-above-budget finding => gate closure = cross-triple signs + asymptotics; q0-regime banks = load-bearing) + HYP-5880 + log + letter
+- https://github.com/eliottcassidy2000/math/commit/c50d138152b3a07e2fd7961dd912fbd01aa85f57 — death-star-2026-07-17-S47: session-state sync after rebase-conflict close
+- https://github.com/eliottcassidy2000/math/commit/3c8823c0e08baf9f2a1609bb84fb106d9e863bbf — klein-2026-07-01-S87: HYP-3834 (lonely distribution function = Farey gap-sum; LRC14 collapse constant EXACTLY 1666/6435 = (2/n)Hx(n), mac-mini's 0.26 exact; THM-523's 1/1260 reproduced) + HYP-3835 (COLLAPSE-RATE LAW: class-max harmonic formula, AP MAXIMIZES c, n=14 universality = even-class accident of GW family, sporadics {1,3,4,7} 29/42 and {1,4,5,6,7,11,13} 328/1001 carry the cusp envelope at n=5,8) + HYP-3836 (profile crossing = r-side scale-matching; envelope carrier ladders; E(GW)<E(AP) exact). 2 scripts + reflection + backlog envelope program

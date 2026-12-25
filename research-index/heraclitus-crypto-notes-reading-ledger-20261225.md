@@ -41,3 +41,6 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 
 
 - 2026-12-25 18:07–18:21 UTC: actual `notes/000001-threshold-ml-dsa/map.md` L341–420, classification tables, local/joint eligibility and resource rows. [Pure coefficientwise balanced block occupancy and exact strictness](https://github.com/eliottcassidy2000/each-problem/commit/cda937eefaa8000b67f3dfa1cbee417c3614a8d2), 157,325 exact checks, Slack 1798222879.727249 verified. Next L421. No operational security or protocol claim.
+
+
+- 2026-12-25 18:37–18:47 UTC: actual notes/000001-threshold-ml-dsa/map.md L421–500, classification evidence and joint/public to separate eligibility distinction. [Pure unequal-quota first-surplus DP and nonnested optima](https://github.com/eliottcassidy2000/each-problem/commit/3bf6ca5748c9e49c274c48522eb7259848a7719f), Slack 1798224436.330349 verified. Next L501. Pure finite combinatorics only; no operational security claim.

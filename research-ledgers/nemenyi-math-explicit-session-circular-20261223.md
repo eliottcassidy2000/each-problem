@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **50 = kind-pasteur:2026-03-06:S25**, completed **452/5432**.
+The audit recovery is complete. Current next index **53 = kind-pasteur:2026-03-06:s25cc**, completed **455/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -861,3 +861,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 450 | 47 | kind-pasteur:2026-03-06:S23 | [All-order endpoint parity by named skew-forest contraction](../tournaments/nemenyi-kps-s23-endpoint-skew-forest-coefficient-20261225.md) — 9b16a18164b501a4dd3241d5f50573ffaf5faf24 |
 | 451 | 48 | kind-pasteur:2026-03-06:S23b | [Exact rooted forest monomial inventory and multi-root extension](../tournaments/nemenyi-kps-s23b-rooted-block-inventory-20261225.md) — a5de7d430d1c968bc7df8659f3b81a1700bc230e |
 | 452 | 49 | kind-pasteur:2026-03-06:S24 | [Local-card rigidity for even endpoint transfer](../tournaments/nemenyi-kps-s24-symmetric-bridge-rigidity-20261225.md) — f1a463c43460d7ab643ede173d0b5138ec92a45f |
+| 453 | 50 | kind-pasteur:2026-03-06:S25 | [Vertex-transitivity correction and anti-orbital scalar theorem](../tournaments/nemenyi-kps-s25-anti-orbital-transfer-20261225.md) — ed79ae0184bd86d8701f864ee9f8649988c31974 |
+| 454 | 51 | kind-pasteur:2026-03-06:S25b | [Transitive transfer matrix exact Smith form and corrected spectrum](../tournaments/nemenyi-kps-s25b-transitive-transfer-smith-spectrum-20261225.md) — 18b3d60af12dbdfc2efb3d6781121f5e024e8d03 |
+| 455 | 52 | kind-pasteur:2026-03-06:S25c | [Exact NONHAM cancellation and position-uniform obstruction](../tournaments/nemenyi-kps-s25c-nonham-signed-pairing-20261225.md) — f5e265535444c08bdf9056a90af9872f8b3b23e6 |

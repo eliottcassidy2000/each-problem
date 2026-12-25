@@ -8,7 +8,7 @@ Proof. For unequal slopes s_L<s_U, the shifted coordinate u+1 gives the correcti
 
     log(s_U/s_L) ≤ 2/(B+1)+E(h_L)/(2B+3).
 
-The previous bound charged all h_L sites, although odd sites pay zero correction.
+The earlier 8,000 proof charged all h_L sites, although odd sites pay zero correction. Concurrently [Lagrange's 21,700-step result](https://github.com/eliottcassidy2000/math/commit/4b2fe9776cab91d9b102018c8e9444d3f0413f43) independently used this even-only budget for all positive contacts above the excursion peak. Here we combine it with Hadamard's nonconvergence direction and the extra slope-specific horizon loss below.
 
 For exponent differences of the same nonzero sign write a=|h_U−h_L|, b=|k_U−k_L|, and ρ=3^b/2^a. If ρ>1 then the higher slope uses the larger h, so h_L≤H−a; if ρ<1 the lower slope uses the larger h and h_L≤H. This is a directional loss of available clock horizon, not merely a smaller generic logarithm bound. Put r=H−a if ρ>1 and r=H otherwise. A necessary condition for unequal clocks is
 

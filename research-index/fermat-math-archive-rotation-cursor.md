@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **820/7425**. Next expanded **6756**, base 2054 pollock_octahedral_eight_divisor_shell_20261203. Wrap at 7424→0 until 5936.
+Completed **821/7425**. Next expanded **6757**, base 2055 pollock_overnight_euler_and_16b_cover_20261203. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -878,3 +878,4 @@ Completed **820/7425**. Next expanded **6756**, base 2054 pollock_octahedral_eig
 | 6753 | 2051 | pollock_five_adic_scale_branch_20261203 | [Exact higher-prime-power quotient dial for a physical Pollock scale](https://github.com/eliottcassidy2000/each-problem/commit/b34ac5793923c636fec28bcbccb7997aa86762d8) |
 | 6754 | 2052 | pollock_graph_cancellation_and_billion_seed_20261203 | [Density-one missed residuals for every fixed finite nonlinear ray bank](https://github.com/eliottcassidy2000/each-problem/commit/f0cb85cb37cfafc528c74b64d4cc3220a4ba6498) |
 | 6755 | 2053 | pollock_middle_axes_20261203 | [Canonical minimum compiler for the union of two physical one-return SCC stocks](https://github.com/eliottcassidy2000/each-problem/commit/25fc6576e8f15a0341109c4a58b943d09bf4d001) |
+| 6756 | 2054 | pollock_octahedral_eight_divisor_shell_20261203 | [Prime-marked eight-term density](https://github.com/eliottcassidy2000/each-problem/commit/416ca11264820d1e455a7a8f56ea80901acc9666) |

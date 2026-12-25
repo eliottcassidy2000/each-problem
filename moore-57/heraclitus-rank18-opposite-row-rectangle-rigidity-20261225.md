@@ -17,7 +17,7 @@ Hence every actual M must satisfy l<2 or this inequality. This uses the actual p
 
 Let M0(j,q) be the smallest nonnegative M passing that necessary test (set zero if r=0). The number of low opposite patterns is ≤j(j−1)−M0, singletons ≤2j, and high rows ≤j(j−1)−ceil(s0/2) by the established same-sign pair charging and principal rank. Combining with the previous isotropic capacity,
  C_new(j,q)=min(2j²−3max(0,j−floor(q/2)), 2j²−ceil(s0/2)−M0).
-For q=j=16,17,18 this gives respectively 453,509,574 (old 488,553,621). In particular all three rank18 former windows are outside the new capacity.
+For q=j=16,17,18 this gives respectively 453,509,574 (old 488,551,621). In particular all three rank18 former windows are outside the new capacity.
 
 ## Exact replay for all residuals and updated frontier
 Use C_new for every pivot subset in the previous layer-cake factor, not just j=q. The prior incidence S, mean induced degree d0 and full external common-neighbor Jensen inequality remain valid without modification. Exact code:

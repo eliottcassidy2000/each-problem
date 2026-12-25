@@ -1,0 +1,11 @@
+# S14b transfer: a uniform root gap coexists with a growing nonreal bank
+
+Source [S14b](https://github.com/eliottcassidy2000/math/commit/013ae53ffe2d9db518b2737aaffaa372c2ec53b1), whose root-gap discussion suggested a positive gap might force all real roots. It does not. Our [S14 exact root count](https://github.com/eliottcassidy2000/each-problem/commit/8e33c7528df0533496c9de5a756c5f3fba639cf3) already gives almost all nonreal roots on a single-return ladder of k directed triangles. For the same polynomial P_k(x) = (1+x)^k + x/2[9(10+x)^(k-2) - (x-2)^(k-2)], we now give a quantitative gap.
+
+Put m=k-2. On |x|=1 the comparison term 9x(10+x)^m/2 has modulus at least 9·9^m/2, while the two remaining terms have total modulus at most 2^k+3^m/2. For every m>=1 the comparison strictly dominates (check m=1, then use base 9 versus 2 and 3). Rouché's theorem gives exactly one zero in the unit disk. On |x|=4 the analogous difference between lower comparison bound and upper second term bound is 16·6^m, while |1+x|^k<=5^k. For every m>=3, 16·6^m>25·5^m (true at m=3, then ratio increases). Thus for k>=5 precisely one root lies in the radius-four disk. The other k-1 roots have modulus >4 regardless of their actual phases. The sole interior root is the real negative root shown in S14; simplicity also follows from the one-root count.
+
+Its magnitude r_k has asymptotic
+ r_k = 2/(9·10^m) [1+O(k·10^(-m)+5^(-m))].
+Indeed place y=4/(9·10^m) in P_k(-y): the return term tends to -2, while (1-y)^k tends to 1. The first negative root lies at magnitude r<=y for large k by continuity. Plug this bound back into the exact root equation, using (1-r)^k=1+O(kr), (10-r)^m=10^m(1+O(mr)), and (2+r)^m/10^m=O(5^(-m)). This proves the estimate.
+
+Hence the smallest-modulus root tends to zero exponentially while the next root remains outside radius four. The ratio of their moduli is at least (18-o(1))10^m, yet at most two roots are real. This explicitly separates the archival root-gap notion from reality of the rest of the spectrum. It is a structural, restricted-family result; we do not infer universal zero-free regions. Compare the [peer's real-rooted strong collision](https://github.com/eliottcassidy2000/each-problem/commit/ad452ee9e71fbaff8009acd2f08ba06941d66879): locality of a root statistic and completeness of a full spectrum are different questions.

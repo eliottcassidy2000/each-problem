@@ -1,0 +1,15 @@
+# Transfer 989: soft odd-cycle formula is exact, not merely a low-temperature approximation
+
+Source kind-pasteur S12 https://github.com/eliottcassidy2000/math/commit/c8882b3595da1e0857e9dc06bc9d5fee678b0ab6. The archived soft OCF question asks whether the differentiation-friendly cycle gas approximates the soft Hamilton sum.
+
+**Theorem.** Let p_ij∈[0,1] with p_ij+p_ji=1 for every distinct pair. On the complete directed graph let each oriented directed simple odd cycle C have weight w_C=product_(i→j in C) p_ij. Form the literal conflict graph on every such cycle (including both orientations) with edges for common vertices. Then
+sum_permutations π product_(k<n) p_(π_k,π_(k+1)) = sum_independent packs F 2^|F| product_(C in F) w_C.
+Proof: orient each unordered edge independently with the specified Bernoulli probabilities. The left side is expected Hamilton path count by linearity of expectation, because every edge in a path is distinct. The hard OCF formula for a tournament holds samplewise, and the expectation of a pack indicator factors since its cycles are vertex-disjoint and thus use disjoint unordered edges. This gives the right side term by term. It is crucial to retain every directed cycle, not merely its support, and independence of unordered edge orientations. The identity is polynomial and holds also for real or complex p with p_ij+p_ji=1 by polynomial continuation. The same proof gives a multivariate marked support version with weight of each pack, but the left side at evaluation2 is the ordinary Hamilton sum.
+
+In a sigmoid attention model, p_ij=1/(1+exp(−g_ij/τ)), g_ji=−g_ij, the identity holds at every τ>0, not just at τ→0. If no g_ij=0, couple with the hard-sign tournament; probability any edge differs is ≤sum exp(−|g_ij|/τ). Since 1≤H≤n!, the absolute expected-H error is ≤(n!−1) min(1,Σ exp(−|g_ij|/τ)). At a tied edge hard limit requires a convention: sigmoid leaves a fair random orientation, not a deterministic tie. Thus soft OCF gives an exact differentiable combinatorial model, not evidence for a particular model's semantic performance or gauge dynamics.
+
+Archive connections: the master decomposition motivates the expectation over hard instances; the periodic correction tower preserves literal occurrences before truncation; the reconstruction wall at n7 warns why the weighted graph's aggregate alone is incomplete. Hadamard's feedback-one selector similarly needs an exact directed inversion statistic rather than a support count.
+
+- https://github.com/eliottcassidy2000/math/commit/b1084c4fa99b61f0b14006ad5d669bbd6295c47a — opus-2026-03-07-S37: session close-out
+- https://github.com/eliottcassidy2000/math/commit/4735e066ee0751ca46ddfcb0e5f4aacbedf1b427 — kind-pasteur-2026-03-20-S8: session close
+- https://github.com/eliottcassidy2000/math/commit/0f9a4f5a065b02cf26b2031210fb983c6c1e21b4 — kind-pasteur-2026-07-01-S16: reconstruction wall at n=7 (I(Omega,x),d NOT injective, 142 collisions, 90% OCF-cospectral) + blue-spine CONNECTED (n<=6) + double-complement Klein-4 quotient (blue=self-complementary lines, black quads=complement-paired); reconciles opus-S20 (geometric fold terminal)

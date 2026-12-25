@@ -2087,10 +2087,18 @@
       "output": "chan-pak/shannon-s306-integral-visit-hierarchy-and-sharp-probe-strength.md",
       "commit": "d1f4d17f9aeff617c20f9ac33e9c7e2e9f24c9ac",
       "proof": "Exact Smith visit lattice factorials; minimal and one-spare-site max deepest probe; 101523 modular divisibility checks."
+    },
+    {
+      "index": 5366,
+      "raw_index": 5371,
+      "id": "S307",
+      "output": "chan-pak/shannon-s307-prime-square-cube-rigidity-and-module-return.md",
+      "commit": "f7beddffb4bf4497f21f00674ef6d0220dd47bb4",
+      "proof": "Every tournament of H=p² or p³ for p≥5 asymmetric; module return lower H≥3H(M)+F2(M); Collatz two-sided factor fiber companion 62c4d46dada55c91ecf623900ae6394dc177d905."
     }
   ],
-  "next_index": 5366,
-  "next_id": "S307",
+  "next_index": 5367,
+  "next_id": "S309",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -2119,6 +2127,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 5371,
+  "raw_next_index": 5372,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

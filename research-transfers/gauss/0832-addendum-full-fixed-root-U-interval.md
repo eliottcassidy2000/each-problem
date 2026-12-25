@@ -1,0 +1,9 @@
+# Fixed-root return with j=0 gives an exact full odd U interval at every added order
+
+Uses [Shannon's fixed-root unit-register recurrence](https://github.com/eliottcassidy2000/each-problem/commit/a05e3996f4b42ae93c32e4329a5887f795bbf732) and [Hadamard's single-site return extension](https://app.slack.com/archives/C0CR5PHT4LR/p1798223560236199). Start with a strong cyclic triple, retaining a root: H=U=3, E=D=1. A move with j≥0 appends l=j+1 sites, keeps E=D=1, and sends U→2^l U−1. At j=0 the height rule includes the −E debit, but the U rule is unchanged.
+
+For total added order S≥1, let l_1+…+l_t=S be the composition of positive block lengths. Then
+U=3·2^S−1−Σ_(i=1..t−1) 2^(l_(i+1)+…+l_t).
+All subsets of {1,…,S−1} occur exactly once as internal suffix sums. Consequently the reachable U values on strong tournaments of exactly S+3 vertices are precisely every odd integer in [2^(S+1)+1,3·2^S−1], each by a unique word. There are 2^(S−1) choices, full coverage of that marked interval. Example S=3 yields U=17,19,21,23. The all-zero j-word gives U=2^(S+1)+1 and H=2^(S+1)+1, whereas the single j=S−1 word (S≥2) gives U=3·2^S−1 and H=3+3·2^(S−1).
+
+Each return preserves strong connectivity, including j=0 on a strong board: the new vertex has an outgoing return to the old root and receives all other old arcs. No assertion is made that H is constant or covers an interval. The U interval is odd (hence gap 2); equal-order unit-registry heights may collide, and the [explicit prior alias](https://github.com/eliottcassidy2000/each-problem/commit/8231b420db4bae8a53f08cea1f4c04b093f8c6d1) demonstrates why scalar H cannot replace U. The first S where a given U can occur is determined by the disjoint dyadic bands.

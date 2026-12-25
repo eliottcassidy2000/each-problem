@@ -202,3 +202,6 @@ Completed **76/5413**. Next **878**, raw879, kind-pasteur:2026-03-22:S20v, sourc
 
 
 |95|896|[S166](https://github.com/eliottcassidy2000/math/commit/a327eb6b724090f90e295115435dd65a128776f8)|[First pointwise mean-reversion failure, seven-site same-H/score opposite drift, exact stationary regression](https://github.com/eliottcassidy2000/each-problem/commit/d9dcd4b023d4130cabd7bad70c2138571e2a63a8)|
+
+
+|96|897|[S167](https://github.com/eliottcassidy2000/math/commit/aff2010c3cae3a7f73942bdb4a00c3c9a6bd8473)|[Exact non-twin quadrangle second scale for neutral physical arcs and improved large-cycle error](https://github.com/eliottcassidy2000/each-problem/commit/3bac9840c09b03175d3c147f8a09a896affa1d9c)|

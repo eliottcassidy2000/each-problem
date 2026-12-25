@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 215,
+  "next_index": 216,
   "completed": [
     {
       "index": 5227,
@@ -2415,6 +2415,12 @@
       "id": "opus:2026-03-12:S67e",
       "commit": "364128dc6eb4c4180d948221c27b05008cce6aad",
       "path": "research/hardy-archive-0401-factorial-amplification-normalization.md"
+    },
+    {
+      "index": 215,
+      "id": "opus:2026-03-12:S68",
+      "commit": "2ccdf7c81caa98c7376d3aa60a2acf54b0c5e0ed",
+      "path": "research/hardy-archive-0402-difference-coverage-lexicographic-h1-obstruction.md"
     }
   ],
   "initial_manifest": {

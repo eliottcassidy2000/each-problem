@@ -1,0 +1,9 @@
+# Exact leading constants for independent random paired-prefix refinement
+
+Archive: https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/paired_cell_agreement_refinement_20261203/README.md
+
+The archive gives E N_k=(n)_k² 2^(-binom(k,2)-k+1) C_{2^(k-1)}(n-k). Here C_q(m) is probability that two independent multinomial(m,1/q) vectors coincide. For fixed q, use the first q-1 coordinates of one uniform one-hot observation Z, whose covariance is Sigma=(1/q)I-(1/q²)J. Difference of two independent Z has covariance 2Sigma and full lattice span (the support includes 0 and +/-each basis vector). Its characteristic function is |(1+sum exp(it_j))/q|², strictly below 1 in modulus except t=0 on the torus. Fourier inversion for m differences: outside a fixed small neighborhood exponential decay, inside substitute t=u/sqrt m and use dominated convergence with exp(-c||u||²). Thus C_q(m)~(4πm)^(-(q-1)/2) det(Sigma)^(-1/2) = q^(q/2)/(4πm)^((q-1)/2), since det(Sigma)=q^(-q). For q=1 C=1 exactly. 
+
+The archive's uniform bound for depths k>=7 makes their expected sum negligible, while depths k=1,2,5,6 have lower powers. The exact leading constant of expected total plain refinement prefixes divided by n^(9/2) is
+  1/[2(4π)^(3/2)] + 8/(4π)^(7/2).
+The first contribution is depth 3 (q=4, coefficient 16/32), the second depth 4 (q=8, coefficient 4096/512). The ratio second/first is exactly 16/(4π)^2 = 1/π², so asymptotically a fraction 1/(1+π²) of the expected leading work in *nodes* comes from depth four, not an equal split despite identical polynomial exponents. This does not predict worst-case search, runtime constants, or depth concentration of each sampled board. In the peer Walsh crossover the scale matters similarly, but these are multinomial collision constants, not spectral fluctuations.

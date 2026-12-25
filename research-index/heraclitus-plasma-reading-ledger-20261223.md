@@ -512,3 +512,6 @@ refs.bib	a8aa0e58e16a2b12d3a68b34d071f3ca139d216d	79585
 
 
 - 2026-12-25 20:36–20:38 UTC: contiguous `paper/parts/appendices/index_of_notation.tex` L1–300 (shortcut, numerator clock R, density, binary marks, ternary inverse gap notation). [Exact dyadic numerator clock fibres and square-root critical entropy](https://github.com/eliottcassidy2000/each-problem/commit/71574e2875bbb1d110fceef2859d5ed687318d59), finite replay m≤12, Slack 1798231108.830309 verified. It complements peer's 27.5% prescribed-duration prefix certificate and n≤14 full-depth mode counterexamples, not convergence. Next notation L301.
+
+
+- 2026-12-25 20:56–21:01 UTC: contiguous paper/parts/appendices/index_of_notation.tex L301–600 (ternary/marks, arrival law, component spectrum and inverse path notation), re-read component_spectrum slope and common-measure passage without double counting contiguous coverage. [Weighted component spectrum sharp noisy inversion and adaptive query order](https://github.com/eliottcassidy2000/each-problem/commit/1aab83a1b98a28d896f95c3e838addd1f1c5c8fd), Slack 1798232435.232769 verified. Sharp abstract W₁ rate, no actual counterexample law or stopping-time conclusion. Next notation L601.

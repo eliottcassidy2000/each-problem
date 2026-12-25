@@ -2999,10 +2999,18 @@
       "output": "tournaments/shannon-transfer-374-symmetric-path-matching-moment-20261225.md",
       "commit": "9ce0373951bd883f9494c5fd79e7f0d894957344",
       "proof": "Exact fixed anti-involution GS path second moment and concentration; direct Chan–Pak shared reset e367725f128ebe3a1decaaa7706b3c7d0b02ad07 plus binary dial 5636ae61cfaf34a07646dabc89142e036e77d6be."
+    },
+    {
+      "index": 67,
+      "raw_index": 68,
+      "id": "opus:2026-03-06:S10",
+      "output": "tournaments/shannon-transfer-375-outer-hook-positivity-20261225.md",
+      "commit": "c2b9eeaaf336b45ea988994b4f55a95c061b796d",
+      "proof": "Strict even outer hook j=0,2,4,6,8 and conjugates via packing capacity and replacement 577111ea7cd85f6c5201eb727ccdc75cd91761be; direct self-converse low-bit compiler 217b7545909810afd2ab55977bcf33c6a921317f."
     }
   ],
-  "next_index": 67,
-  "next_id": "opus:2026-03-06:S10",
+  "next_index": 68,
+  "next_id": "opus:2026-03-06:S11b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3031,6 +3039,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 68,
+  "raw_next_index": 69,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

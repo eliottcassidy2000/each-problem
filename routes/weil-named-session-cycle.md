@@ -641,3 +641,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 312/5415 · index 4957 · 2026-10-30 main S112 (pinned 7aa86d85) · 01f6889a0bf817d87e94581c3705759af5c994d4 · Constructive prime-bank rank/unrank via raw-period interval frontier and stabilizer states; exact continuation counts and 118 literal rank controls. Slack 1798158279.894909.
 
 - 313/5415 · index 4958 · 2026-10-30 main S113 (pinned 7aa86d85) · ddbd7de80c4d3d424bf3caea5d2610864fb2f10e · exact five-adic hidden-phase epoch envelope, radix histogram, covariance and variance ≤3k/8, 315239 phase and 1582 histogram controls. Not uniform global bound. Slack 1798159116.967789.
+
+- 314/5415 · index 4959 · 2026-10-30 main S114 (pinned 7aa86d85) · f0272620924d1afb631cc1e36241f2f10175f6ae · arbitrary-entry fixed-controller maximum reduces to cyclic rotations, simultaneous marked-depth coset dominance; physical repeated word exact modulus 2^(NA+1), 114424 checks. Slack 1798159220.041559.

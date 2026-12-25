@@ -19,13 +19,13 @@ If zeta has exact order d>1, the minimal field degree of zeta+zeta^(-1) is the f
 For d=3,5,7,9 the respective (r,b) are (1,1),(2,3),(3,7),(3,7). For the user's 27 versus 125 theme, both use primitive-root powers of 2 at the full cyclotomic level. For d=27, r=9 and b=511=7·73. For d=25, r=10 and b=1023=3·11·31. For d=125, r=50 and b=2^50−1=1125899906842623. This gives maximum periods:
 - n=27: 511, with stable dimension 26.
 - n=125: 1125899906842623, with stable dimension 124.
-- multiplying either ring size by 2^a multiplies its maximal period by 2^a and adds a nilpotent component of dimension 2^a; nilpotent height is ceil(2^a/2).
+- multiplying either ring size by 2^a multiplies its maximal period by 2^a and gives a nilpotent component of dimension 2^a; nilpotent height is ceil(2^a/2).
 
 The lower d=3,9 periods divide 511, and lower d=5,25 periods divide 2^50−1. The calculations do not assert primality of either Mersenne number or a general formula for b on every prime-power order.
 
 ## Exact replay of the orders
 
-For d=p^e use polynomial Phi_d(x)=sum_{j=0}^{p-1} x^(j p^(e−1)) over F2. For the listed prime powers, 2 has multiplicative order phi(d) mod d (check elementary modular powers), so the polynomial is irreducible; it suffices to check one primitive root. Polynomial long division and binary powering establish u^B=1 for B=2^r−1 and u^(B/l) != 1 for each prime l dividing B. The following bitmask hexadecimal residues specify the certificate (bit i is coefficient of x^i). For d=27, l=7,73 yield 8048,2a9fe. For d=125:
+For d=p^e use polynomial Phi_d(x)=sum_{j=0}^{p-1} x^(j p^(e−1)) over F2. For the listed powers of 3 and 5, 2 has multiplicative order phi(d) mod d (check elementary modular powers), so the polynomial is irreducible; it suffices to check one primitive root. For d=7 the cyclotomic polynomial splits into two irreducibles of degree three; either root has nonzero u other than 1, since u=1 would force zeta^2+zeta+1=0 and order three. Therefore b=7 for both factors. The quotient-ring replay modulo the full Phi_7 also confirms this. Polynomial long division and binary powering establish u^B=1 for B=2^r−1 and u^(B/l) != 1 for each prime l dividing B. The following bitmask hexadecimal residues specify the certificate (bit i is coefficient of x^i). For d=27, l=7,73 yield 8048,2a9fe. For d=125:
 - 3: 8000004000000000001
 - 11: 42008000084210840100021
 - 31: 802000000000010040000000

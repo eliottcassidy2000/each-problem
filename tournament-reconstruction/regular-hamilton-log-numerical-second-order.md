@@ -1,0 +1,19 @@
+# Numerical second order for the uniform regular Hamilton log
+
+Together with the [three-statistic expansion](https://github.com/eliottcassidy2000/each-problem/commit/3b7569d5c2952ee8f35ccd90bcc82ddec011613e), the following explains why none of those three statistics fluctuates at the 1/n² scale. For each fixed p>=1, uniformly for real |t|<=1 on odd-order uniform regular tournaments,
+
+    log F_n(t)=t²−(3/2)t⁴/n + [−3t⁴+(10/3)t⁶]/n² + o_Lp(n^(-2)).
+
+In particular E_reg log(H/E_iid H)=1−3/(2n)+1/(3n²)+o(n^(-2)), and Var_reg(log H)=o(n^(-4)). No sharp smaller fluctuation scale or deterministic founder result is claimed.
+
+## Spectral moments under regular conditioning
+
+Use the [score-mode lower bound](https://app.slack.com/archives/C0CR5PHT4LR/p1798182802544699) as an inequality for the uniform fair-sign tournament: P(regular)>=exp(−O(n log n)). The iid sphere-net argument gives ||S||<=K sqrt(n log n) with conditioned failure O(n^(-A)) for any fixed A by choosing K appropriately (and an unconditioned exponential tail). Put W=iS/sqrt(n), Hermitian. For r=2,3, continue f(x)=x^(2r) by its tangent lines outside |x|<=K sqrt(log n). The continued function is convex and has Lipschitz constant O(log^(r−1/2)n). [Guionnet–Zeitouni's convex spectral concentration](https://emis.de/ft/41490#page=3) for independent bounded upper-triangular coordinates gives, for example at deviation 1/log n, a tail exp(−c n²/log^(2r+1)n) about the unconditioned expectation of the clipped statistic. This absorbs the regular conditioning denominator. On the norm event the clipped statistic equals n^(-1)tr(W^(2r)). Under the iid law the clipping changes its expectation by less than every inverse polynomial by the same unconditioned net tail and the deterministic polynomial bound; the old moment calculation gives limiting values 2,5. For completeness, each nonvanishing closed walk uses each unoriented edge at least twice. The leading walks have r edges and r+1 distinct sites, hence form a tree traversed once each way per edge. They contribute +1 each since (i S_ab)(i S_ba)=1, and there are Catalan(r) explore/return shapes; all other walks contribute O(1/n) after normalization. It follows that T4/n³ -> 2 and T6/n⁴ -> −5 in every fixed Lp on the regular class. Growing K as a function of the target p suffices to absorb the deterministic polynomial bound on the norm exception.
+
+## Off-diagonal cubic: use a matching before conditioning
+
+Let M=SS^T, so |M_ij|=|(S²)_ij|. On the norm event, positive semidefiniteness gives (M²)_ii<=||M|| M_ii=O(n² log n); sum over i to get ||M||_F²=O(n³ log n). At threshold U=n/log²n, the total absolute cube sum over low off-diagonal entries is at most U||M||_F²=O(n⁴/log n).
+
+The graph of high unordered pairs |M_ij|>U has maximum degree O(log^5 n), by the same row-square bound. If the high entries contribute more than n⁴/log n in ordered absolute cube sum, there are at least n/(2 log n) high pairs since every entry is <=n. A greedy matching then yields k= floor(c n/log^6 n) disjoint high pairs, with c depending only on K. For any fixed matching, ignore all its 2k endpoint columns in each overlap. They contribute at most 2k<U/2. Each remaining overlap is a sum of independent fair sign products across columns. Moreover all k such sums, one per disjoint pair, use disjoint tournament arcs and hence are independent under the iid law. Hoeffding and a union bound over at most n^(2k) choices of matching give exp(−Omega(n²/log^10 n)) for existence of that matching. Dividing by P(regular) still makes this negligible. Thus n^(-4) sum_(i!=j)|M_ij|³ ->0 in fixed Lp, absorbing the norm exception with its polynomial bound. No single-pair tail is naively transferred through the rare conditioning.
+
+Insert 2,−5,0 into the three-statistic formula: 23/3−6+5/3=10/3, and −3+10/3=1/3 at t=1. Taking first and second moments of the established uniform Lp expansion gives the claims.

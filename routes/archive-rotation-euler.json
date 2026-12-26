@@ -4319,9 +4319,13 @@
     {
       "session": "opus:2026-03-21:S122",
       "path": "tournaments/march21-s122-petersen-hard-core-and-edge-identity.md"
+    },
+    {
+      "session": "opus:2026-03-21:S123",
+      "path": "tournaments/march21-s123-commuting-graph-hard-core-all-orders.md"
     }
   ],
-  "next": "f1429176e587680866dc0305326189f0d1bdc712",
+  "next": "045b0b21798078fce55bd453b35ec412721545aa",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4342,7 +4346,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S123",
+  "next_session_id": "opus:2026-03-21:S124",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -793,3 +793,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 388/5415 · index5033 · 2026-11-04 main S188 (pinned 7aa86d85) · c2de10da0405c164dea637868293be2e0db6d87a · fixed-K Collatz multi-reset exponential worst-phase bound (2K!*3^(L+K-1))^(1/K)(1-o(1)), guarded reverse alphabet capacity and unrestricted suffix linear fixed-template bound, 198 checks. Slack1798328262.692219. Next index5034 S189.
 
 - 389/5415 · index5034 · 2026-11-04 main S189 (pinned 7aa86d85) · 1ebe4504171c43c3fb0f9554ed6e6e5be0f7cb01 · exact transitive geometric-profile threshold N>=L and ord_(2^L)(3)|N, q2/q3 suffice; min named cubic valuation and tapered prime-tree cells preserve source-relative separation, 49152 tests. Slack1798328419.986069. Next index5035 S190.
+
+- 390/5415 · index5035 · 2026-11-04 main S190 (pinned 7aa86d85) · b849e17b1fd6b59c6657802e8677012575607b60 · all-port planar parity rank ((2+sqrt2)^k+(2-sqrt2)^k-2*2^k)/4 via crossing smoothing and CKN rank; sparse physical pivot probes, 203455 pair checks. Slack1798328508.881639. Next index5036 S191.

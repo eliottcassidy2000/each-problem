@@ -1,0 +1,13 @@
+# Transfer 1665 — exact low-tax product-sum families
+Source: https://github.com/eliottcassidy2000/math/commit/fba47a53caea255664201095f651a683fd15ff98
+Extending transfer 1653, write common product/sum P, length k, no-one core a_i≥2, and tax E=P−k−log_2 P=Σ_i(a_i−1−log_2 a_i).
+## Theorem
+All repaired cores with E<1 consist of copies of 2 and at most two copies of 3. Conversely all such cores satisfy E<1. Proof: the factor tax is zero at2, 2−log_2 3 in (1/3,1/2) at3, and ≥1 at4 and thereafter by monotonicity. Therefore three threes cost>1, two cost<1, and no factor≥4 can occur. These are exact discrete near-envelope families, not a continuous approximation.
+For r≥1 and j∈{1,2}, set P=2^r3^j, k=P−r−2j. Then the minimum product-sum number of arity k is exactly P, with unique core r twos and j threes. For j=0 take r≥2 (already transfer1653). Proof: these cores are valid by nonnegative repair and realize that length. For all smaller P'≥2, k'≤P'−log₂P'≤(P−1)−log₂(P−1). But
+P−log₂P−[(P−1)−log₂(P−1)] = 1−log₂(P/(P−1)).
+For j=1, P≥6 so this is ≥1−log₂(6/5)>2−log₂3. For j=2, P≥18 so it is ≥1−log₂(18/17)>4−2log₂3. Thus k is strictly larger than the envelope for P−1. At the same P,k the tax is fixed and <1, forcing only twos and at most two threes, whose multiplicities are unique by prime factorization. At r=0,j=2 the length is5, and P9 does not minimize (P8 already attains5); the condition is substantive.
+This gives three explicit infinite exact branches in the repository's top-row/dyadic product-sum correspondence. For j=2,r=1, it recovers m(13)=18. It is not a classification of every arity or an LRC reduction.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff — kind-pasteur-2026-11-13-S27: checkpoint (pre-audit) - THM-5152 the 3-adic chart class (Session 312) omits 7, 21, 31, 35, 53, 113, 127, 149, 173, 181, 203, 217, 251, 263, 277, 287, 341, 343 at every order (Busch + heredity; order <= 11 computed; P1 CONFIRMED), HYP-9679, SELECTION_MAP from three repository sweeps. Chan-Pak OPEN.
+- https://github.com/eliottcassidy2000/math/commit/f4d651da7c2d28b46952d4bb8a9c9be4a59fdbb6 — kind-pasteur-2026-03-16-S116k2: extended prime gap chord theory
+- https://github.com/eliottcassidy2000/math/commit/ca93390b932d56bd4e81288e75380d6617c99875 — boxeph-2026-07-16-S36: close-out -- the 4-subset census bridge (local-transitivity characterization; closed-form rotational censuses; the n=9 tangency theorem at 36) + T1546 + HYP-7054

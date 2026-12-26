@@ -1,0 +1,7 @@
+# S93a scope: multiplicative attainment does not prove multiplicative exclusion
+
+[Archive S93a](https://github.com/eliottcassidy2000/math/commit/f55a62b449a75a69438defc3ed50c56808d4628a) distinguishes the numerical equalities 7·3=21 and 21·2=42 from mechanisms. The constructive product rule for Hamilton counts is only one-way: an ordinal sum of tournaments with counts a,b has count ab. The contrapositive says if ab is impossible then at least one factor is impossible. It does not say that an impossible factor makes ab impossible. In particular a multiplicative construction alone cannot transfer any exclusion of 7 to 21. The Bernoulli denominator relation follows from the entirely different divisibility test p−1|6. The exact abstract conflict-graph fiber at 21 is the six-type classification in the [S92s audit](https://github.com/eliottcassidy2000/each-problem/commit/224d6bc4e13c6d5dd859512e92807b9887aebea5), not all coefficient tuples that solve a linear equation.
+
+For the [sparse fixed-apex family](https://app.slack.com/archives/C0CR5PHT4LR/p1798293284557439) I independently replayed t=0,1,2,3,4 using subset DP; the Hamilton counts are 69,413,2813,21533,177053. The counts at positive t match the proposed exponential formula and are 2 mod 3. This finite replay is not an independent derivation of the symbolic ledger or a proof of interval coverage.
+
+For Gilbreath, multiplicative closure similarly provides a way to build witnesses, not a rule declaring all witnesses factorable. This does not supply the missing first-contact bound on consecutive primes.

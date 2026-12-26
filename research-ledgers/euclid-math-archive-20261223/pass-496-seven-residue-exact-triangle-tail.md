@@ -12,7 +12,7 @@ where f is the triangular tent supported on [0,N], with f(t)=t/q up to q and (N-
 
 Write B_7(t)=j(7-j) for j=t mod7 in {0,..,6}. Then
 
-    J(p,q)=3/49 + (A/q? see fixed convention below)/(49N)
+    J(p,q)=3/49 + (A/p+B/q)/(49N)
            =3/49 + (A q+B p)/(49 N p q),
 
 where the fixed exact convention is

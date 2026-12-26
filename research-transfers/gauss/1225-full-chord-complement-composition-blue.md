@@ -1,0 +1,24 @@
+# Transfer 1225 — full chord-complement tournament: exact path and blue-tiling laws
+
+Source: https://github.com/eliottcassidy2000/math/commit/bebb8572d03be3a68678209c6b6fe6b7cde8f200, March 22 S181. The archive extrapolates the Hamilton count of the all-chord complement of the transitive path as 1+2^(n−2). The true sequence is tribonacci after order three; the following composition bijection also reads its grid-symmetric tilings exactly.
+
+Let U_n have arcs i→i+1 for consecutive names 1<=i<n and j→i whenever j>=i+2. It is obtained by complementing every non-base-path bit while leaving the increasing base path. Let h_n be its Hamilton-path count, h_0=1. Theorem:
+ Σ_(n>=0) h_n z^n=(1−z²)/(1−z−z²−z³),
+ so h_1=h_2=1, h_n=h_(n−1)+h_(n−2)+h_(n−3) for n>=3.
+For n>=4, Aut(U_n) trivial and the number of tilings in its class is h_n. The number of BLUE (grid-reflection-fixed) tilings is exactly h_(floor(n/2)+1), also valid n=3. Thus the blue proportion tends to zero exponentially as Theta(lambda^(-n/2)), where lambda>1 solves lambda³=lambda²+lambda+1.
+
+Proof. Every ascent in a path of U_n is adjacent and consecutive in value. Therefore its maximal increasing runs are disjoint consecutive value intervals partitioning [n]. Runs must occur in descending order of interval position: each seam is a descent, which, for disjoint intervals, is possible only toward a lower interval. The seam from the maximum upper interval value to the minimum lower interval value drops by sum of their lengths minus1. This is legal iff those lengths are not both1. Conversely any composition of n with no consecutive singleton parts gives a unique path by partition into value intervals and descending block order with increasing runs. Let B=z²/(1−z) be the weight of a part>=2. Such compositions ending with non-singleton or empty have GF E=1+B(1+z)E, and arbitrary ones have GF C=(1+z)E. Hence C=(1−z²)/(1−z−z²−z³). This proves the recurrence without relying on a finite match to powers of two.
+
+The score list of U_n in label order is (1,1,2,3,...,n−3,n−2,n−2) for n>=4 (interior formula d_i=i−1 using labels 1..n). Each named score occurs at most twice. Any automorphism is contained in permutations of those two endpoint pairs; since a tournament has odd-order automorphism group (an involution would reverse a swapped pair), it must be identity. The reflection rho(i)=n+1−i is an anti-involution; composing with any other anti-isomorphism gives an automorphism, so it is unique. Hamilton paths with reverse order under rho are precisely grid-reflection-fixed tilings, by transporting labels along the path. In the composition bijection they are exactly palindromic compositions having no consecutive singleton parts: reverse plus reflect the intervals changes the order of lengths to its reversal.
+
+Their GF P(z) counts even-center (no central part) halves ending in non-singleton or empty E(z²); odd center length1 contributes zE(z²); odd center>=2 contributes B(z)C(z²). Combine:
+ P(z)=(1+z)E(z²)+B(z)C(z²)=(1+z)(C(z²)−1)/z².
+Hence [z^n]P=h_(floor(n/2)+1). At n=3 U_3 is a directed triangle with H=3 and Aut size3; its sole tiling is blue, so the formula still works. The positive tribonacci recurrence gives h_n=Theta(lambda^n) (unique dominant positive root by Perron-Frobenius or direct rational GF), yielding exponential blue fraction. No claim about other classes' blue proportions.
+
+Replay: for n=3..14 enumerate compositions forbidding adjacent ones; path counts 3,5,9,17,31,57,105,193,355,653,1201,2209. Palindrome counts 1,3,3,5,5,9,9,17,17,31,31,57. Independently endpoint-subset DP on U_n agrees for n<=12. At n7 the claimed 1+2^(n−2)=33 fails against 31. This gives explicit inverse address and rank/unrank by compositions; for palindrome tilings the half composition is sufficient, not a whole independent pin-grid bank.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/fb48e011aa4dd4d00d001c35053d67cf096d0d6c — opus-2026-03-05-S9: zero-free region research, S_{1,1,1} computation, line graph disproof
+- https://github.com/eliottcassidy2000/math/commit/7eca1f381cc3d482f6d8bea7efb72af5273388f3 — opus-2026-03-22-S165: deep PoS/skeleton/blueself/blackself analysis — quotient flip graph, 5 analogues, manifest vs hidden symmetry
+- https://github.com/eliottcassidy2000/math/commit/84333241c17dcbae4983d5318b71fabedbeb6b34 — kind-pasteur-2026-03-17-S116n33: final session close
+Hadamard's guarded same-score compiler has a distinct palindrome transfer; Parmenides' joint bounded-observer counterexample (https://github.com/eliottcassidy2000/each-problem/commit/f5105170ce2ee878aa95e961412830986c3ed424) cautions that in other carriers the run histogram does not determine H. Here the whole named Hamilton path is recoverable from its ordered composition, a special property of the transitive chord-complement class. No general Chan–Pak coverage follows.

@@ -1,0 +1,21 @@
+# Transfer 1716 — Higher zero-mass q gauges have exact sign, Mellin lattice and variation
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59593. The S396 q_{1/4} with Mellin multiplier 1−2^(s−1) is the first member of a full signed hierarchy.
+
+Let a>1, f(x)=x on (0,1] and 0 elsewhere. D_a f(x)=a^(-1)f(x/a) preserves integral. Set q_r=(I−D_a)^r f for integer r>=1. Then the Mellin transform, absolutely convergent for Re s>−1, is
+M_r(s)= (1−a^(s−1))^r/(s+1).
+This gives zeros of exact multiplicity r at s=1+2pi i k/log a for every integer k, no other zeros in its half-plane. At s=1 the first r log moments vanish: integral (log x)^j q_r dx=0 for j<r, and the first surviving log moment at j=r is r! (−log a)^r/2. The r=1,a=2 case is the archived q_{1/4} exactly.
+
+**Sharp variation cost and geometry.** Put t=a^(-2). On shell a^(k−1)<x<=a^k, k=1,...,r, q_r(x)/x=sum_{j=k}^r (−1)^j binom(r,j)t^j. On (0,1] the coefficient is (1−t)^r. For k>=1 the tail is the Taylor remainder after order k−1 of (1−t)^r, whose integral remainder has strict sign (−1)^k on 0<t<1. Thus precisely r sign changes occur. This is the minimum possible for any nonzero signed density with the first r log moments zero and finitely many sign changes: with fewer than r transitions, the product of linear factors in log x at those transition sites has degree<r and can be signed to agree with the density, contradicting zero integral against that product. This assertion assumes the integrable log moments and actual sign-transition decomposition, as here.
+
+The exact L1 cost is
+||q_r||_1 = [(1−t) 2^r + 2t(1−t)^r]/[2(1+t)].
+Proof: integrate each shifted triangle D_a^j f against the alternating shell sign function. Multiplying by (−1)^j gives integral 1/2[(-t)^j+(1−t) sum_{l=0}^{j−1}(-t)^l] =1/2[(1−t)/(1+t)+2t/(1+t)(−t)^j]. Summation with binom(r,j) gives the displayed identity. In particular the normalized cost ||q_r||_1/2^r tends to (1−t)/(2(1+t)), despite all low log moments vanishing. For dyadic a=2 these values for r1..8 are [[1,"3/4"],[2,"21/16"],[3,"159/64"],[4,"1245/256"],[5,"9879/1024"],[6,"78789/4096"],[7,"629583/16384"],[8,"5034477/65536"]]. Exact integer replay: for a=2,3,4 and r1..12, use common denominator 2a^(2r); sum absolute shell coefficients times shell interval integrals and compare cross products with the formula, all36 pass.
+
+For a linear combination of r+1 consecutive multiplicative shifts, the same r vanishing log moments force its shift polynomial to be a scalar multiple of (1−z)^r, because Mellin factorization turns them into a zero of order r at z=1. On fewer shifts it is impossible unless zero, so this is also a minimal bank among consecutive shifts. This is not a claim of minimal coefficient L1 among arbitrary longer banks.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/0501e1800d24ea1af10a1f601dd04ae524fd8a54 — opus-2026-07-17-S355: close-out -- LRCSharpWallBound kernel-pure (THM-1012 wired into the Hunter assembly; second bridge discharged) + THM-964 note + picture row + HYP-7380 + session log
+- https://github.com/eliottcassidy2000/math/commit/ccc0091a870043201b42833a9e52788c2ec74014 — mac-mini-2026-07-13-S92: FOUND arc-transitivity breaker = danger circle Z/14=Z/2xZ/7 (complement factors W_2*W_7=W_14); Paley-Z_7 c3=14; tournament:runner::X(1):X_0(14); HYP-6575 + reflection
+- https://github.com/eliottcassidy2000/math/commit/392599aca4f58d26deef0d23b1f54cdb1ee073af — kind-pasteur-2026-10-18-S1: close - final ranges (L_{-4/3}(sl2) free through 16 = KW 19740; W_3(3,7) free through 26) and session letter
+The danger-circle product decomposition and the kernel-pure wall bound suggest isolating the exact scale multiplier before counting signs. The free-range archive is a parallel finite-degree cutoff. This directly complements Heraclitus's dyadic wavelet reverse-transfer observation (Slack 1798326338.357839): named scale modes retain information annihilated by a mass read.

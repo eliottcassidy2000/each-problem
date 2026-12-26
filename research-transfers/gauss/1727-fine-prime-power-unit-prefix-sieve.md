@@ -1,0 +1,19 @@
+# Transfer 1727 — Fine prime-power unit grids have exact conditional capacity
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59576. Oracle S18 formalizes the coarse rational denominator sieve in Lean. Here is a sharp paper extension at the first genuinely fine prime-power rows. No new Lean build is claimed.
+
+General integer threshold denominator n>=3 and rational grid q. For speed v write g=gcd(v,q), d=q/g, w=v/g. Unit grid points a/q reduce under this speed to w a mod d, uniformly over U(d), since unit reduction U(q)->U(d) is onto. If d=1 all units are strictly protected; if 2<=d<=n none is. If d>n the exact number strictly protected is
+2 phi(q)/phi(d) * #{1<=b<d/n : gcd(b,d)=1},
+with strict endpoint rounding. This is an exact fine-grid divisibility-band count; reducing it to d rather than q avoids a false uniformity claim.
+
+**Prime-power seam:** take n=p^c>=3, q=p^A, and speed with effective denominator d=p^k>n, k=A−min(A,v_p(v)). On any fixed unit residue a ≡ r mod p^h, 1<=h<=k−c, the strict protected proportion is exactly 2/p^c=2/n. Indeed w is a unit, so wa covers one unit class modulo p^h. The two positive/negative bands on U(p^k) are 1..p^(k−c)−1 and p^k−p^(k−c)+1..p^k−1. Their endpoints are divisible by p, hence cannot coincide with a unit. Each band contains exactly p^(k−c−h) representatives of any given unit class mod p^h. Dividing by p^(k−h) or lifting back to p^A gives the asserted fraction. The same unconditional fraction follows by averaging over h=1. For k<=c with k>=1 strict coverage is zero; k=0 (speed divisible by q) protects every unit grid point.
+
+Consequently on a fine unit grid with no q-gate, at least ceil(n/2) eligible speeds are necessary to cover all units. More strongly, a highest effective-denominator mask whose depth k is separated by at least c from every other mask of depth S can never close a nonempty residual bank: the entire shallower Boolean algebra depends on low S digits and the deepest mask covers only 2/n of each such cell. For n>=3 this is strictly below one. An inclusion-minimal all-unit cover with no q-gate therefore cannot have a solitary deepest mask separated by c or more from the second deepest. No independence of neighboring depths is implied. This is the exact fine-grid counterpart of transfer1713's physical owner-center prefix theorem, not a substitution of residue tests for full coverage.
+
+Replay: p=2,3,5,7,c1..3,n>=3,k=c+1..min(c+3,6),p^k<=20000; for every h1..k−c enumerate unit residues a mod p^k in the strict two bands and histogram by a mod p^h, then compare every unit prefix with 2p^(k−c−h). 1432 exact counts all match. The proof handles every prime power and arbitrary depth. For general composite n the displayed Euler count remains exact, but its value need not be 2/n.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/aa45aa11b0e5714313816dd48625fc6582bf803c — kind-pasteur-2026-03-15-S116h6: rapidity is base-independent; commas live between bases
+- https://github.com/eliottcassidy2000/math/commit/9e28ca545304f34b4e703047d3c140bf559a3dce — opus-2026-03-14-S71t: golden depths — ontological monogeneration, 7-session chain complete
+- https://github.com/eliottcassidy2000/math/commit/3c3a18ed2781b76446a3ef83ba88103252eec476 — mac-mini-2026-06-11-S1: Reed-Muller on the tiling cube — THM-477 (blue code: dual-containing, hypotenuse = self-dual defect, Plotkin=ModeB) + THM-478 (digit ladder: Redei=repetition, deg(H mod 4)=D proved+tight n<=7, (D+1)-flat XOR recurrences) + HYP-2406..2408, T779, reflection; all adversarially verified
+The radix-independent rapidity note and Reed–Muller digit ladder both distinguish the structural operation from the chosen numeral clock. Here the prefix capacity is genuinely a physical p-adic uniformity, with an explicit range.

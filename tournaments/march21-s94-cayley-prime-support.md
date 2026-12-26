@@ -1,4 +1,4 @@
-# S94: the six-site Cayley read really needs log 5
+# S94: the six-site Cayley read really needs log 13
 
 The [archived S94 question](https://github.com/eliottcassidy2000/math/commit/82195bf9ea49fdb2b7d25e7d817bca653d851b19) asks whether the logs of 2,3,7 still suffice for eigenvalue rapidities at order six. For a real eigenvalue lambda=k/N in (−1,1), twice its rapidity is log((N+k)/(N−k)). It belongs to the integer span of log p for a fixed prime bank exactly when the reduced ratio has support in that bank, by exponentiation and unique prime factorization. Even rational spans give the same membership condition upon clearing denominators.
 

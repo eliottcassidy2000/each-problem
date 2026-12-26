@@ -94,6 +94,7 @@ def D(p,q):
 def rem(p,q):return 2 if p==q==1 else q
 def G(q):return max(F(1,105),F(1,49)-F(1,3*q*q))
 keys=[(p,q) for p in range(1,7) for q in range(1,p+1) if gcd(p,q)==1 and p+q<=7]
+keys.sort(key=lambda z:F(*z))  # fix traversal order for reported node counts
 assert max(44*(q*G(q)+F(6,7))/(G(q)-K(max(5,q))/M) for q in range(1,M+1))==F(626691089920,79168109)
 assert max(44*F(6+rem(p,q),7)/(F(1,98-7*p)-D(p,q)/M) for p,q in keys)==F(196894544,24851)
 def tent(p,q,t):

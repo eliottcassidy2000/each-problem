@@ -4243,9 +4243,13 @@
     {
       "session": "opus:2026-03-21:S104",
       "path": "tournaments/march21-s104-score-explained-variance-drop.md"
+    },
+    {
+      "session": "opus:2026-03-21:S105",
+      "path": "tournaments/march21-s105-shadow-residual-all-degrees.md"
     }
   ],
-  "next": "9a119de1ec02ca9c3b9d7a406aa572ad8ccad357",
+  "next": "28cdf1370da7f0bae639915852f031921e430b15",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4266,7 +4270,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S105",
+  "next_session_id": "opus:2026-03-21:S106",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

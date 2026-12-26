@@ -751,3 +751,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 367/5415 · index5012 · 2026-11-03 main S167 (pinned 7aa86d85) · 659194cece64f6d4ab650876a3eff72f5371e943 · sharp cubic root bound 144.4554 from 1792; maximal class-number-one tribonacci order; every descent root in bijection with ideals of norm K, prime-factor coefficient formula, 100 exact checks. Slack1798324142.346629. Next index5013 S168.
 
 - 368/5415 · index5013 · 2026-11-03 main S168 (pinned 7aa86d85) · 57579e14b7e48475d8b659caebc862780874f015 · internal machine latch and head/cell layout in deterministic unmarked class rewrite preserving profile per nongrowth flip; bounded arc changes. Slack1798324345.449709. Direct Collatz 938765c395cdb59cacd4c64c2c801c5822ae30fd · periodic spectator tape obstruction N<2^(pB+1) to injective bounded-clock compiler; Slack1798324312.500779. Next index5014 S169.
+
+- 369/5415 · index5014 · 2026-11-03 main S169 (pinned 7aa86d85) · 68db25caf546fbb8d817048f0465d96dd472d30c · entire integral cubic lattice L4=L5 index 2^16, radius-four 11 physical generator bank, radius-three rank8 mod3 obstruction. Slack1798324537.150159. Next index5015 S170.

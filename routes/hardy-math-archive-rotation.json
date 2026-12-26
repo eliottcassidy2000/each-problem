@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 284,
+  "next_index": 285,
   "completed": [
     {
       "index": 5227,
@@ -2829,6 +2829,12 @@
       "id": "kind-pasteur:2026-03-14:S106d",
       "commit": "f7202505a28c21453b56e10cd38ba108c5a60c0b",
       "path": "research/hardy-s106d-fixed-hamilton-value-counting.md"
+    },
+    {
+      "index": 284,
+      "id": "kind-pasteur:2026-03-14:S106e",
+      "commit": "b4280215cad85cb4c0bb83d354ef2df0aa8153d3",
+      "path": "research/hardy-s106e-baer-360-intersection-spectrum.md"
     }
   ],
   "initial_manifest": {

@@ -31,10 +31,21 @@ Moreover let J_ℓ(t) count positive return times ≤t to the initial length-ℓ
 `
 log_3 J_ℓ(t) + αℓ ≤ B(t)+(1/9)log_3(t+1)+log_3(3x_0).
 `
-This prices an entire named recurrence population, not merely the first return. It gives a conditional quantitative lower bound on recurrence scales: if D_s≤C s^β for 0<β<1, any return at length ℓ requires τ≥(α/C)^(1/β) ℓ^(1/β)(1−o(1)); if D_s≤C ln(s+1), τ+1≥exp[(αℓ−log_3(3x_0))/(C+1/(9ln3))]. For a square-root times log-log envelope, the resulting lower scale is Ω(ℓ²/log log ℓ). These are implications for putative nonrepeating orbits and do not replace a proof of the discrepancy envelope.
+This prices an entire named recurrence population, not merely the first return. It gives a conditional quantitative lower bound on recurrence scales: if D_s≤C s^β for 0<β<1, any return at length ℓ requires τ≥(α/C)^(1/β) ℓ^(1/β)(1−o(1)); if D_s≤C ln(s+1), τ+1≥exp[(αℓ−log_3(3x_0))/(C+1/(9ln3))]. For a envelope D_s≤C√(s log log s), the resulting lower scale is Ω(ℓ²/log log ℓ). These are implications for putative nonrepeating orbits and do not replace a proof of the discrepancy envelope.
 
 The same proof applies from a later marked time s with x_s in place of x_0 and with 2^ℓ>x_s; no uniformity in s is asserted. Mere repeats of unmarked binary words need not be height increases.
 
 ## Existing work and remaining gap
 
 Earlier [L44 finite distinct-prefix gap](https://github.com/eliottcassidy2000/each-problem/commit/bbc1f7904992e3f324c549765ea4564e1c5ccc86) also rules out bounded-above discrepancy. The present result is specifically a recurrent-word population bound, with explicit coprime-six exponent and no bounded-carry hypothesis. If a nonrepeating orbit has a strongly positive linear drift or sufficiently slow recurrence, these inequalities alone do not contradict it. A counterexample consisting of a nontrivial positive cycle is not covered by distinctness. No unrestricted Collatz claim.
+
+
+## Finite integer replay
+
+Checked 99,840 distinct transitions on seeds 1..2000 (up to 150 steps), and seeds 2^K−1 for K=5..100 (up to 2K steps), stopping at first repetition. 73 congruent-prefix return events satisfying the height cutoff; all population checks passed. These are finite illustrations of the proved bound. Exact carry test raises both sides to the ninth power.
+
+```js
+let checks=0,returns=0,states=0;const T=x=>x%2n?(3n*x+1n)/2n:x/2n;
+function run(x,steps){let a=[x],seen=new Set([x.toString()]),p=1n,q=1n,k=0;for(let j=0;j<steps;j++){let y=T(x);if(seen.has(y.toString()))break;if(x%2n){p*=3n*x+1n;q*=3n*x;k++}if(p**9n>=3n**9n*BigInt(k+1)*q**9n)throw 'carry';checks++;a.push(y);seen.add(y.toString());x=y}states+=a.length;for(let l=1;l<=20;l++){let m=1n<<BigInt(l);if(m<=a[0])continue;let J=0;for(let z=1;z<a.length;z++)if((a[z]-a[0])%m===0n){J++;if(a[z]<a[0]+m)throw 'return';returns++;}if(J&&a.reduce((u,v)=>u>v?u:v)<a[0]+BigInt(J)*m)throw 'population';}}
+for(let n=1;n<=2000;n++)run(BigInt(n),150);for(let K=5;K<=100;K++)run((1n<<BigInt(K))-1n,2*K);console.log({checks,returns,states});
+```

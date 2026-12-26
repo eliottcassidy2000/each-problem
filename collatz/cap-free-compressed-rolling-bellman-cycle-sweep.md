@@ -20,7 +20,7 @@ Work O(3^L) integer operations, space two arrays of 3^(L−1) integer entries (o
 
 ```javascript
 const S=1000000;let old=null;
-for(let L=1;L<=13;L++){
+for(let L=1;L<=14;L++){
  const n=3**(L-1),M=3*n,Q=3*M;
  let g=new Int32Array(n),z=new Int32Array(n);
  if(old)for(let i=0;i<n;i++)g[i]=old[i%old.length];
@@ -50,13 +50,14 @@ for(let L=1;L<=13;L++){
 }
 ```
 
-Independent integer replay at scale 10^6 produced L=10,11,12,13 residual numerators (denominator 3·10^6):
+Independent integer replay at scale 10^6 produced L=10,11,12,13,14 residual numerators (denominator 3·10^6):
 ```
 10 19683 42 [5454205,5454211]
 11 59049 48 [5427805,5427811]
 12 177147 51 [5403955,5403961]
 13 531441 56 [5382529,5382535]
+14 1594323 70 [5362972,5362978]
 ```
-The latter certifies mean adjusted cost ≤1.79417833333334, agreeing with the independently constructed finite-token rolling policy. The smaller stored table and unbounded-token sweep are the new exact checks, not a claim of a better horizon than the larger rolling banks. The coefficient of prepaid credit is (2−ρ)/log₂3. For any fixed margin or a growing sub-Gaussian margin from the finite horizon, the physical proof is the same as the sourced prepaid argument.
+The latter certifies mean adjusted cost ≤1.78765933333334, agreeing with the independently constructed finite-token rolling policy. The smaller stored table and unbounded-token sweep are the new exact checks, not a claim of a better horizon than the larger rolling banks. The coefficient of prepaid credit is (2−ρ)/log₂3. For any fixed margin or a growing sub-Gaussian margin from the finite horizon, the physical proof is the same as the sourced prepaid argument.
 
 The actual trit is still necessary for the arithmetic transition even when all three fine lifts share an optimal action. The compressed potential is a pricing register, not a sufficient state to follow a named integer. Conditional choice entropy, physical transport, and average cost must be kept separate.

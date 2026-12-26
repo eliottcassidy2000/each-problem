@@ -1,0 +1,7 @@
+# S90v: literal Paley cycle counts at 3, 7 and 11
+
+The [Paley triple card](https://github.com/eliottcassidy2000/math/commit/f6a518035815818dc06236c7f3583731923054c4) uses 3,7,11 both as tournament orders and as names for unrelated spectral or transfer quantities. Here is a precise shared counting rule. In a Paley tournament of odd prime order q≡3 mod4, the numbers of directed triangles and directed four-cycles, counted up to cyclic rotation, are respectively
+  q(q²−1)/24 and q(q−1)(q−3)(q+1)/64.
+At q=3,7,11 these are (1,0), (14,21), (55,165). Thus 21 really is a named cycle count at order seven in addition to its other numerical echoes.
+
+Proof: every degree is (q−1)/2, so the triangle count is binom(q,3)−q binom((q−1)/2,2). For the fourth count let S=A−A^T be skew adjacency. For distinct sites the row correlation of S is −1: translate and rescale the difference and use Σ_x χ(x(x−1))=−1, which follows by counting points with y²=x(x−1) via (2x−1−2y)(2x−1+2y)=1. Diagonal entries of SS^T are q−1, so S²=J−qI, S1=0. Since A=(J−I+S)/2, its constant eigenvalue is (q−1)/2 and the remaining eigenvalues are (−1±i√q)/2 with equal multiplicity. Every length-four closed directed walk has distinct vertices (repetition would force a loop or a two-cycle). Taking tr(A⁴)/4 gives the stated formula. Nothing in this calculation asserts a forbidden Hamilton count or addresses Gilbreath's consecutive prime gaps.

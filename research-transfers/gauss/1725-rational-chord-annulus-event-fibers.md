@@ -1,0 +1,19 @@
+# Transfer 1725 — Rational chord switch event fibers and exact annulus collisions
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59325. S480 asks for physical metric-switch event ledgers. For points at speeds v_i, a chord threshold 2 sin(pi a/q) on the unit circle corresponds to circular distance a/q, 0<a/q<1/2 reduced. Let d=|v_i−v_j|>0, and E_d(a/q)={t mod1:||dt||=a/q}. Per edge, each of the 2d event sites really crosses the threshold since no event is a cusp. Duplicate differences are separate named edges.
+
+For reduced t=z/B, an event requires B=q b with b|d and a coprime to q. More precisely (d/b)z≡±a mod q; hence gcd(d/b,q)=1. Conversely these conditions suffice. This is transfer1717 with the right side ±a replacing ±1. Thus for each b and unit sign class r of U(q)/±, let the named edge bank be d with b|d and [d/b]=r. Exactly 2 phi(qb)/phi(q) distinct event points belong to that bank, at numerator classes [z]=[a]r^(-1). This proves the entire named simultaneous-event histogram for any integer speed set. It is independent of the reduced threshold numerator a.
+
+In fact choose M=lcm_d(qd) and a unit c mod M with c≡a' a^(-1) mod q; the unit reduction is onto by CRT. Multiplication by c permutes the event time grid and gives a bijection of all named event banks for a/q and a'/q, preserving lower/upper boundary signs. This is not in general chronological: multiplication by c retimes the set many-to-one as a real circle map, and even its grid permutation need not preserve adjacency of event times. Thus the full tournament movie, and counts of distinct states visited, are not established by the event histogram.
+
+**Mixed rational thresholds (annulus).** For positive edge differences u,v, g=gcd(u,v), A=u/g,B=v/g, two reduced thresholds a/q,c/r in (0,1/2), the number of common events is exactly
+g * #{(eps,eta) in {±1}² : B eps a/q − A eta c/r is integral}.
+Indeed x=g t satisfies A x=eps a/q and B x=eta c/r mod1. Bézout coefficients hA+kB=1 give unique candidate x=h eps a/q+k eta c/r, which satisfies both equations exactly iff the displayed compatibility holds. Different sign pairs give distinct x since each threshold is strictly between0 and1/2. Each x gives g physical lifts. Thus intersections are 0,2g or4g by simultaneous polarity symmetry. The 4g case really occurs (u,v)=(3,2), thresholds1/4,1/6. This is the exact two-threshold contact ledger, not a Fourier approximation. At a single threshold it specializes to the sign-class formula.
+
+Replay: u,v1..12 and all reduced thresholds with denominators3..12, numerator positive below half. Enumerate unique reduced event fractions (qj±a)/(qd) and count their intersection directly. [69696,644], [69696 total comparisons,644 fourfold cases], all match. This provides a physical count budget for S480's chord/annulus switches; a sign-change threshold orbit still needs the actual chronological edge ordering.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/869ed18263d87cfdae624b737e4c4cee740ef16d — kind-pasteur-2026-07-18-S128c69: THM-1141 beat route refuted, nonuniformity is the lever + HYP-7555 + session log
+- https://github.com/eliottcassidy2000/math/commit/2898fd35689124e156ad8795512310d1f248ed31 — codex-2026-06-03-S609: add n14 Res27 fixed bridge
+- https://github.com/eliottcassidy2000/math/commit/6db2550ecf3e90d6779efebadcb0f1df9d253414 — opus-2026-03-24-S323: bit-level inductive engine — layer-by-layer construction
+The nonuniformity lever and Res27 fixed bridge warn that equal cardinalities need not give the same temporal alignment; the bit-level staircase engine suggests retaining edge names as one moves across a threshold.

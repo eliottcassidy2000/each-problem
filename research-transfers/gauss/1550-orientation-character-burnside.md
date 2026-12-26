@@ -1,0 +1,17 @@
+# Transfer 1550 — one universal Burnside formula with a reversed-orbit register
+
+Source: https://github.com/eliottcassidy2000/math/commit/955f0f4d7c1b39162f87f848e79435865dfcd339 (Opus S28).
+The archived oriented-graph discrepancy comes from the diameter orbit of every even vertex-cycle. A single additional register repairs it for all orders.
+
+Let a finite palette of size q have an involution reversing edge orientation, with f fixed colors. A structure assigns a color to each oriented pair with the reverse pair forced by the involution. For permutation cycle lengths l_1,...,l_k, the unordered pair orbit count is
+ e=sum_i floor(l_i/2)+sum_{i<j} gcd(l_i,l_j).
+ Among these, exactly v=#even l_i orbits have an orientation-reversing stabilizer. Indeed if a permutation power exchanges two vertices, they must lie in the same vertex cycle at antipodal distance, and that cycle must be even. All antipodal pairs there form one orbit. All other edge orbits permit q freely chosen colors; each antipodal orbit permits precisely f fixed colors. Thus the exact fixed count is q^(e-v) f^v (0^0=1).
+
+Burnside averages this over partitions with weight 1/z_lambda. Simple graphs: (q,f)=(2,2); tournaments (2,0); oriented graphs allowing absence (3,1); loopless arbitrary digraphs (4,2) with palette (absent,both,one direction,other direction). For diagonal loops, independent q0 colors multiply by q0^k, giving the corresponding loop-allowed variants. This establishes the formula without submitting sequence terms to external sites. It also clarifies that oriented graphs and tournaments have different fixed weights even on a transposition: the ratio to identity for oriented graphs is 3^{-(n-1)}, not 3^{-(n-2)}. For digraphs the ratio is 4^{-(n-2)}/2.
+
+The extra register is an actual orientation character at stabilizers. In contrast with the archived OCF reconstruction wall, this one bit per orbit suffices because every edge orbit is a transitive cyclic action and there are no simultaneous constraints between different edges. It parallels the exact named phase obstruction in the preceding two-cycle merge theorem.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/6b6249342e2aa8fdd7563a74ba12634724d94f04 — opus-2026-07-20-S446: THM-1975 path-cover poly = refined compositional invariant (H(C3[.]) pc-determined 0/20, not scalar-H 3/4; resolves THM-1970 Q2 + THM-1960 cyclic-H) + relative defect grows 0.53/0.62/0.92 (resolves THM-1970 Q1) + HYP-8725; cross-refs kps THM-1980/1870
+- https://github.com/eliottcassidy2000/math/commit/2d4143c85723c9923d1cb33a09433c677f6456a6 — opus-2026-07-14-S292: THM-755 COMPLETED IN LEAN sorry-free kernel-pure -- Fourier envelopes instantiated: fourierCoeff (interval-family coefficient, genuine interval integrals), fourierCoeff_norm_le_measure (origin cap via norm-of-integral), fourierCoeff_norm_le_env (spoke envelope via integral_exp_mul_complex closed form, n/(pi m)), spectral_thm755 (composition with capped_envelope_kernel: Sum ||c(lv)||^2 <= m G^2 + (n/(pi v))^2/m); all audited [propext, Classical.choice, Quot.sound]; remaining bridge = Poisson (klein THM-731 chain, named). Canon Lean section + HYP-6725 + build field notes
+- https://github.com/eliottcassidy2000/math/commit/cf65f4057f67adad02aea6baa6fbec295d58b335 — opus-2026-06-02-S562b: LRC multi-sieve recursive — apex dissolves (single-modulus artifact); natural moduli are pair-sums; pinch sieve complete (HYP-2075)

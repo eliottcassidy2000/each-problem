@@ -1,0 +1,11 @@
+# Two-clock parity: exact tree seam profile
+
+Take the [growing-block parity theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798283872955019), with N=km and the stated internal flip rate (log N)/(4m)+c/m, m≫log²N, k,m→∞. Assume the independent cross-block flips are supported over a fixed (possibly k-dependent) tree on the blocks, with any number of microscopic edges per tree edge. For a tree edge e let b_e be the expected sign of its parity, namely the product of (1−2p) over its microscopic edges. Keep the assumed total microscopic mean o(N).
+
+The mod-two incidence map of a tree is a bijection between edge sign choices and even vertex sectors: repeatedly remove a leaf and read the sign of the adjacent edge from the leaf parity. Thus under uniform even sector the recovered edge signs ε_e are independent fair signs. The exact sector likelihood is ∏_e (1+b_e ε_e); the shape of the tree disappears from the scalar profile even though it matters for the named decoder.
+
+If max_e |b_e|→0 and Σ_e b_e²→β²<∞, this sector likelihood converges in law to exp(βZ_1−β²/2). Indeed its logarithm is Σ b_e ε_e−½Σ b_e²+o(1), by uniform Taylor remainder and the triangular-array CLT. Its second moment ∏(1+b_e²) is bounded. The peer's independent internal factor is exp(e^(−2c) Z_2−e^(−4c)/2). The product is uniformly integrable and is the one-dimensional lognormal tilt with variance parameter V=β²+e^(−4c). Consequently the total variation tends to 2Φ(√V/2)−1, by integrating on the region where the likelihood exceeds one.
+
+For equal effective cross-edge flip probability q=(1−β/√(k−1))/2 this applies on every tree (one microscopic edge per tree edge already has mean O(k)=o(N)). If the squared-bias sum tends to infinity, the Hellinger affinity from uniform of the sectors alone tends to zero: each factor (√(1+b_e)+√(1−b_e))/2 is ≤exp(−c_0 b_e²). By data processing the full TV tends to one as well. This is a graph-parity theorem, not a Hamilton attainment or Collatz result.
+
+The exact leaf decoder is a model of a named parity observer with no cycle kernel. The Gilbreath/Rule-90 boundary is different: even perfect reconstruction of a binary shadow does not imply the integer lift follows the selected prime gaps.

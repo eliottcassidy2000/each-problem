@@ -61,3 +61,12 @@ with index 31. The two-group residue argument explains why the tie does not canc
 For actual unlabeled tournament diagonal heat with rational spectral weights, the [complete local radical denominator theorem](https://github.com/eliottcassidy2000/each-problem/commit/4f0590d5a11d984d004f7a76a57ffacf0ba5e798) supplies d=D or D/2 depending on converse. At q=p, multiply heat by p to shift the extremal exponent, reduce u^d=p, remove the constant, and primitively scale the remaining coefficients by a power of p. Positivity before subtracting the constant means coefficients within a residue class of exponents cannot cancel, so the nonconstant support retains the denominator gcd. The complete integral-order index is then the finite formula above. The radical field and integral ideal conductor are different invariants.
 
 The [local Eisenstein rectification archive](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/research/absolute-shtuka-eisenstein-kernel-minimal-index-rectification.md) supplies a separate integral-lattice lens; this is not a global absolute-shtuka construction. The valuation comparison respects wild points and local coefficient divisibility rather than importing the global trace's first-wedge normalization.
+
+### Actual local heat example: four vertices, same field, different primitive order
+
+For n=4, m=6, d=3 at every class. Exact orbit distance enumeration gives two diagonal spectral numerator vectors (multiply all weights by 64):
+
+    class size24: (24,0,32,0,8,0,0);
+    class size8:  (8,0,0,32,24,0,0).
+
+Each occurs at two classes. For a size24 class, after removing rational terms the numerator of pK(log p) is 32u²+8pu. For odd primes p the primitive index is 1 (leading u²; the u term has one extra p). At p=2 primitive normalization gives 2u²+u up to a unit, so index0. For a size8 class the numerator is just 24pu after removing rational terms; primitive normalization always gives a unit times u, hence index0 at every p. (All weights are divided by the same64, which cancels in primitive normalization.) Thus even at the same exact radical degree3, true local classes have different normalized integral orders. Independently enumerated all four orbit indicators over the 64 labeled boards and their coefficient polynomials; no numerical projectors are needed.

@@ -1,0 +1,14 @@
+# Transfer 1623 — quantitative generic lonely-runner witness via independent prime clocks
+
+Archive https://github.com/eliottcassidy2000/math/commit/9986757ea20ca652656817fb7dbb16abf8eafc6f (Codex May30 S361). It distinguishes metric/Diophantine density from the exceptional endpoint problem. Here is a simple rate for fixed k≥2 and integer speeds bounded by H; the theorem deliberately says nothing about every speed set.
+
+Let n=k+1≥3, choose independent uniform v_1,...,v_k∈[1,H]. For a prime p>2n, the rational clock t=1/p is STRICT-safe if every residue a_i=v_i mod p has min(a_i,p−a_i)>p/n. At least p−2 floor(p/n)−1 residues satisfy this, fraction ≥1−2/n−1/p≥1−5/(2n)>0. Therefore under uniform vectors mod p, probability of strict witness ≥c_k=(1−5/(2n))^k.
+
+Take all primes in (2n,Y], with Y=c log H for a sufficiently small absolute c>0, and product P. By standard Chebyshev bounds (or PNT), log P=O(Y), so P≤√H by choosing c small, and number L of these primes is Ω(log H/loglog H) for fixed k. Under uniform vector modulo P, CRT makes the L clocks independent. Failure to get a strict witness at any of these named rational points has probability at most (1−c_k)^L. The original integer sampling, reduced mod P, differs from the uniform product modulo P by total variation ≤kP/H (each one-dimensional count is floor(H/P) or ceil(H/P), and product telescoping). Hence
+  Pr(no strict witness in the prime bank) ≤ exp(−c'_k log H/loglog H)+O_k(H^−1/2).
+This is an explicit sieve density rate, using only short logarithmic prime denominators, not a generic measure heuristic. In particular the true exceptional sets are a subset of the failing bank, so satisfy the same upper bound. Conditioning on distinct speeds changes the probability by O_k(1/H); conditioning on primitivity preserves the order of the bound, since fixed k≥2 gives a positive limiting primitive fraction (or direct gcd union bound). This is not new unrestricted LRC, and the constants deteriorate with k. Nor is it a uniform upper bound on the least witness denominator for every tuple. Riemann's enormous CRT beat-certificate obstruction is consistent with this: adversarial tuples can lie in the sparse primorial-residue exceptional set. The actual endpoint problem remains precisely those survivors, not the generic majority.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9986757ea20ca652656817fb7dbb16abf8eafc6f — codex-2026-05-30-S361: connect diophantine approximation to LRC
+- https://github.com/eliottcassidy2000/math/commit/13d150f71366ba520f219679b2c5f34334455e2c — opus-2026-03-24-S328: UNIVERSAL BINARY CODEC — any N×N matrix = two triangular tilings
+- https://github.com/eliottcassidy2000/math/commit/4a7e191195ce606fa36932793d26524954a8d26b — opus-2026-03-16-S90bi: prime geometry — torus helix, binary quasicrystal, phi(30)=8=Bott, RH as gentle resonance

@@ -1,0 +1,18 @@
+# Transfer 1612 — sharp upward-tile toll diameter for fixed-path reachability
+
+Archive https://github.com/eliottcassidy2000/math/commit/e865bf222eed8725de27a2f069c0c65ccc82450c (Oracle S3 continuation), THM-330 SC iff every cut is crossed. The ordinary yes/no reachability proof can be strengthened to a sharp count of upward steps.
+
+Number path sites 0,...,n−1 in forward direction i→i+1. Give traversal of a forward arc cost zero, traversal of an upward (backward) free arc h→l, h−l≥2, cost one. This toll counts only the costly returns, not ordinary directed distance. Starting at v, all sites ≥v are reachable at toll zero by the base chain. Define L_0=v and
+ L_(k+1)=min(L_k, min{l : upward tile h→l with h≥L_k}).
+Then the set reachable with toll ≤k is exactly the suffix [L_k,n−1]. Proof: all forward steps preserve this suffix, and any permitted upward arc reaches its lower endpoint and hence the entire larger suffix from there; induction gives both necessity and sufficiency. For the full SC test start from n−1; greedy reach 0 iff T strong. This describes exact minimal paid-upward-step distance to every named target, without enumerating paths.
+
+Sharp worst case for strong tournaments n≥3: max minimum toll from n−1 to 0 is floor(2(n−1)/3). Indeed each strictly descending greedy step has positive drop; the first drops at least 2, since there is no upward length-one arc available at n−1. No two consecutive drops of size 1 can occur: after a unit drop the ONLY newly available tail is the new minimum L, whose upward arc drops at least 2. If no new tail has a return, greedy stops (but strongness forbids stopping above0). Thus with k steps total drop≥ceil(3k/2), implying k≤floor(2(n−1)/3).
+
+Attainment: choose a drop sequence of 2 and 1 adding to n−1, first2 and no consecutive1, of length floor(2(n−1)/3): for distance3h use h copies of (2,1), for 3h+2 append2, for 3h+1 with h≥1 take h−1 pairs then (2,2). Starting L=n−1, if desired drop2 add only tile L→L−2; for desired drop1 add tile (L+1)→(L−1), available because previous drop was2. All remaining tiles down. Each chosen arc has its first availability exactly at its designated step, since its tail is below the previous threshold, and later selected tails remain below the current threshold. Therefore greedy makes exactly the prescribed drops and reaches 0, so T is strong. No ordinary diameter assertion follows from this cost metric; a long forward excursion may be free. This gives an exact combinatorial toll ruler extending the archive's qualitative SCC axiom. It parallels the current Collatz short-word receipt frontier only as an analogy: here the suffix geometry makes greedy optimal, not in native Collatz.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9b614df09b5f65e14ea475bf13a5f9821ec8b5e5 — kind-pasteur-2026-03-23-S20dc: class color type — ALWAYS exactly 2 PURE BLUE classes at every n, one SC one NS. Blue fraction has universal structure.
+- https://github.com/eliottcassidy2000/math/commit/16c66594011ca06e4b59d3c11b9d93b116f8b1a7 — opus-2026-03-16-S90aj: THE OCF AS A PARTIAL BIT MACHINE
+- https://github.com/eliottcassidy2000/math/commit/bbc1370d1d649dbb04877a187e8e446b96258f55 — opus-2026-06-03-S584: rigidity in LRC -- symmetry pins the clock; AP lonely at j/n iff gcd(j,n)=1; local pinch cascades via (Z/n)*; non-units = C' (HYP-2124)
+
+Literal all-mask replay through n7 [n,maximum toll,number attaining,strong charts]: [[3,1,1,1],[4,2,1,5],[5,2,18,50],[6,3,7,903],[7,4,1,30773]]. Agreement with floor(2(n−1)/3).

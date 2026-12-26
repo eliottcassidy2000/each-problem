@@ -1,0 +1,18 @@
+# Transfer 1470 — Exact scheduling count via weighted tournament completions
+Source: https://github.com/eliottcassidy2000/math/commit/976adf50c88cbdd9b8d07468f80e900ec1c0445f
+
+The archive equates topological schedules of a dependency DAG with Hamilton paths of a tournament. These are not identical: tournament Hamilton-path count is always odd by Rédei, yet a two-element antichain has two schedules. Moreover a directed Hamilton path only tests consecutive comparisons and can violate nonadjacent dependencies. A precise weighted bridge exists.
+
+Let P be a finite poset on n named tasks. Fix arcs x→y for every comparable pair x<y. Choose orientations of incomparable pairs independently uniformly to obtain completion T. For a linear extension π=(π₁,...,π_n), let b(π) count adjacent incomparable pairs. Then the probability π is a directed Hamilton path of T equals 2^−b(π). Every adjacent comparable pair already points forward. Required incomparable edges are distinct, hence independent. Consequently
+E_T [Σ_{π∈LinExt(P)∩Ham(T)} 2^b(π)] = |LinExt(P)|.
+This is exact over any finite poset, not a claim that unweighted H(T) recovers the count.
+
+Even better a formal polynomial in a single parameter recovers all schedule classes: average over uniform completions the polynomial Σ_{π∈LinExt∩Ham} (2z)^b(π). It equals Σ_{π∈LinExt} z^b(π). At z=1 get total schedules, at z=0 the number of fully comparable adjacent chains (one only for total order, otherwise zero since transitivity forces all comparable). For an antichain b=n−1 for every permutation; E H=n!/2^(n−1) and the correction gives n!. For a total order there is exactly one completion and schedule, b=0.
+
+The restriction to LinExt cannot be dropped. Example P imposes 0<2, with 1 incomparable to both. Completion arcs 0→2,2→1,1→0 gives Hamilton path (2,1,0) violating 0<2. The expected weighted count without filtering would instead count permutations with no backwards comparable *adjacent* pair, since nonadjacent comparable edges are not tested. This is the exact obstruction to viewing a DAG simply as a tournament. The formula can be computed by a subset DP for the ideal of already scheduled tasks: state (I,last), append minimal element of remaining poset, weight z if previous task incomparable. Complexity O(n²2^n) worst case. Theoretical formula relates scheduling freedoms and tournament completions, but is not an efficient general count or a program-compression theorem.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b9110ba7695d3870689c78941b24bb725b9a2212 — opus-2026-07-09-S171: E_grid[W] residual bounded ABSOLUTELY (R_abs<(6/7)^k for all clusters incl 7-structured MISTAKE-128, adversarial) => kps route a-priori-closable no cancellation; NOVEL master-law What=SUM prod g-hat = tournament Walsh-OCF factorization THM-076 (clean truncation), 7-suppression=heptagon Cayley; Lean abs_residual_lt kernel-pure; HYP-5577 + reflection + 4 backlog leads + 2 scripts
+- https://github.com/eliottcassidy2000/math/commit/5349da9117bff5586190fb981af1f5fde7c65c32 — kind-pasteur-2026-03-22-S20v: HC lens — OCR(HC)=81%, L=2 missing = H=7 forbidden, Moon verified, L=0 only at max H
+- https://github.com/eliottcassidy2000/math/commit/5bfd341176e3429a06def0e8a1ec632b5ac880f6 — opus-2026-06-03-S587: tournament parity sectors -- Redei odd/flip even/self-converse odd; addition certifies multiplication; worry-set = odd sector (HYP-2129)
+The controlled Walsh residual, HC/OCR lens and tournament parity sectors distinguish count versus named compatibility. The independent core register compiler likewise cannot remove actual order constraints simply by invoking a weighted Bézout combination; physical completions are the relevant objects.

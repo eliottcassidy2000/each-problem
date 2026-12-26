@@ -96,7 +96,7 @@ Selected minimum-width certificates (q(h)=min α₁ with H=h):
 |127|>35, if attainable|—|
 |173|>35, if attainable|—|
 
-Notably q(47)=23, q(63)=31, q(67)=23, q(71)=25, q(73)=20, q(77)=18, q(97)=18. All counts through105 except7 and21 already occur in this bounded budget. H=107 is the next absent from the width-35 bank; neither 107 nor any later absent value is asserted globally forbidden. Only 7 and 21 follow globally from a missing budget count at ≤(H−1)/2, already known.
+Notably q(47)=23, q(63)=31, q(67)=23, q(71)=25, q(73)=20, q(77)=18, q(97)=18. All odd counts through105 except7 and21 already occur in this bounded budget. H=107 is the next absent from the width-35 bank; neither 107 nor any later absent value is asserted globally forbidden. Only 7 and 21 follow globally from a missing budget count at ≤(H−1)/2, already known.
 
 A complete natural carrier K_w, w>0, must come from a single nonsingleton SCC and have P=1+wz. The complete clique-width exclusions through35 are
 

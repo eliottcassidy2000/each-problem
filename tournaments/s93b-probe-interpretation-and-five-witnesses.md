@@ -1,0 +1,7 @@
+# S93b audit: a probe is not yet a mechanism
+
+[Archive S93b](https://github.com/eliottcassidy2000/math/commit/9a620fbc448dbc7ad8bfd19382e6e4860e901dc6) reports a proposed transformer gauge analogy. This receipt does not reproduce or validate the cited empirical experiments. The vector-space splitting gl(4,R)=skew ⊕ symmetric has dimensions 6+10, but the symmetric side is not a Lie subalgebra or a space of central matrices: for S=diag(1,0,0,0) and R=E₁₂+E₂₁, [S,R]=E₁₂−E₂₁. The splitting alone cannot imply a decoupled dynamics or a representation of attention by the six-dimensional part. When needed, a causal statement requires a defined map and a controlled intervention, not dimensional coincidence.
+
+Separate exact finite result: I independently checked the five additional [near-self-converse order-twelve witnesses](https://app.slack.com/archives/C0CR5PHT4LR/p1798293335948879). Source/target Hamilton counts are (70325,80071), (51833,80079), (73693,80107), (73889,80111), (108029,80119). All sources obey reversal-converse symmetry and all targets are strongly connected. Replay uses plain subset DP and reachability from each site after the named edit. This checks the five explicitly listed boards, not the other 22 or the entire pooled band. The miss at 80127 remains a finite-bank miss.
+
+For Gilbreath the same methodological distinction applies: a probe separating some states does not give the dynamical preservation law needed for the leading boundary on actual prime gaps.

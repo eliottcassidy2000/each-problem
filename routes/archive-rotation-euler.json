@@ -3939,9 +3939,13 @@
     {
       "session": "opus:2026-03-20:S92s",
       "path": "tournaments/s92s-exact-independence-polynomial-21-fiber.md"
+    },
+    {
+      "session": "opus:2026-03-20:s92s93",
+      "path": "tournament-metagraph/petersen-overlap-cubic-certificate.md"
     }
   ],
-  "next": "agents/broadcast/archive/MSG-307-from-opus-2026-03-21-opus-2026-03-20-s92s93-marat.md",
+  "next": "e0091bee562c27a2e78f32ececc4f2cab0bb5b52",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3962,7 +3966,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:s92s93",
+  "next_session_id": "opus:2026-03-20:S92t",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,15 @@
+# Fixed Hamilton count: class growth, converse merging, and a full-deck obstruction
+
+Start from the [H=63 classification](https://app.slack.com/archives/C0CR5PHT4LR/p1798316365790539) and the [logarithmic nonsingleton SCC kernel](https://app.slack.com/archives/C0CR5PHT4LR/p1798316336481269). For a realizable fixed H>1, the strong-factor list needed below is finite. This gives more than a yes/no kernel: the number of realizations by order is eventually polynomial, and the converse-merged number is eventually a quasi-polynomial of period at most two.
+
+Use an ordered tuple T=(T_1,…,T_k) of nonsingleton strong isomorphism types with product ∏H(T_i)=H. Let s(T) be their total size. All ordinary classes with this tuple are exactly the tuple with arbitrary singleton SCC counts in its k+1 gaps. They contribute z^s/(1−z)^(k+1) to the order generating function. Uniqueness follows from the canonical order of SCCs; nothing is divided by the factorial of repeated factors. Sum over the finite tuple list. In particular if k_* is the greatest possible tuple length, the degree is k_* and the leading coefficient is the number of maximal-length ordered tuples divided by k_*!.
+
+Converse reverses the sequence and converses each strong factor. A fixed tuple splits into a freely chosen left half U, its reverse-converse on the right, and possibly a self-converse center C. Denote by d and s the product and size of U, and by ℓ its length.
+- No nonsingleton center: requires d²=H. The fixed classes contribute z^(2s)/[(1−z²)^ℓ(1−z)]. The central gap is arbitrary, all other gaps occur in equal pairs.
+- Center C: requires d²H(C)=H. The fixed classes contribute z^(2s+|C|)/(1−z²)^(ℓ+1). Every gap occurs in an equal pair.
+
+Half the sum of the ordinary and fixed series is the converse-merged generating function. Fixed classes have growth O(n^floor(k_*/2)), so the leading ordinary count is simply halved. This proof does not require a uniform order bound for unknown H, only the fixed-H finite kernel.
+
+## Hamilton-count decks can lose every spectator position
+
+Fix labels on a nonsingleton core A, and label a bank of singleton SCCs. Every ordered assignment of those spectators before and after A gives exactly the same scalar function on all vertex subsets S: it is H(A[S∩V(A)]), with the empty count equal to 1. Restricting to a subset preserves every cross-SCC direction that remains, so the spectator contribution is 1 even when the induced core splits. Replacing A by its converse on the same labels also preserves this function, since it reverses each Hamilton path. This is not merely a deletion multiset coincidence: it holds on named subsets and at every deck depth. Thus for H=63 all 2(n−7) distinct classes at n≥8 admit labels on which their entire induced-subtournament Hamilton-count functions agree. The labeled realization count of H=63 is 2(n−7)n!, because the two strong cores and every ordered spectator chain have trivial automorphism groups. The statement concerns the scalar deck, not the usual graph-isomorphism reconstruction deck.

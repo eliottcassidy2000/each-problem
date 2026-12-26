@@ -3775,9 +3775,13 @@
     {
       "session": "opus:2026-03-17:S91e",
       "path": "tournament-tiling/euler-s91e-heat-trace-prime-time-nonrationality.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91ef",
+      "path": "tournaments/euler-s91ef-algebraic-heat-counterexample.md"
     }
   ],
-  "next": "fdc2c705751c687c33484c921400fd93783a95a1",
+  "next": "f93e1aedfbc04c4d8f031d8fd8a8c4846e997441",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3798,7 +3802,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91ef",
+  "next_session_id": "opus:2026-03-17:S91g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

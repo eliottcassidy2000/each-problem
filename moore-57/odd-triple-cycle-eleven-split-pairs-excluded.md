@@ -58,3 +58,5 @@ let q=1n;while(q){let b=q&-q;if(!M.has(b))break;q^=M.get(b)}if(q===0n){counts.pa
 out.push({...counts,survivors})}return out;
 ```
 Other row types, even cycles and unrestricted Moore-57 remain open.
+
+Concurrent ten-edge credit: [Parmenides's exact moving-gauge replay](https://github.com/eliottcassidy2000/each-problem/commit/dd0ed674519af531a94b742b362bbd93726b884f) establishes the ten-edge exclusion even though the K4-with-two-ears sidecars can move. The previously reported mean-zero deduction was corrected. The lower bound twelve combines that physical result with the independent eleven-edge exclusion above.

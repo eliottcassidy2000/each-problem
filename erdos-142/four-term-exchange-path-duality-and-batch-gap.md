@@ -1,0 +1,36 @@
+# Length-four exchanges: single-target path duality and a persistent three-target gap
+
+This asks which [buffered three-term exchange](https://github.com/eliottcassidy2000/each-problem/commit/89188376e65de19c5db9638ddbc8af9b375a06a8) mechanisms survive at length four in Erdős #142. Let A be 4-AP-free and x+S a right-hand batch, min S=0, max S=D. Let U=x−A have positive offsets with H=min U. If H>2D, no progression uses two new and two old points or three new and one old point: the gap between the last two new points is ≤D, and an old site would have to lie at most 2D below x. Assume the batch itself 4-AP-free. For a target s, the old blocker triples are
+`{d−s,2d−s,3d−s}⊂U`, with d positive. Thus repair is a vertex cover of a literal 3-uniform hypergraph; packing refers to disjoint blocker triples.
+
+## Exact single-target result
+
+Take S={0}. The blocker rooted at d is {d,2d,3d}. Roots of intersecting distinct blockers have ratio 3, 2, or 3/2 (or its inverse). Ratio 2 is impossible: together the triples at d and 2d would contain d,2d,3d,4d, a forbidden old AP. Therefore each root has at most one larger neighbor (choices 3d and 3d/2 have ratio 2 to each other) and at most one smaller neighbor (choices d/3 and 2d/3 also have ratio 2). The blocker intersection graph is a disjoint union of paths. A cycle would give its minimum root two larger neighbors. No old offset meets three blockers, because the three possible roots v,v/2,v/3 include a pair in ratio 2.
+
+For a path on ℓ blocker triples, every deletion hits at most two, so at least ⌈ℓ/2⌉ deletions are needed. Pair neighbors along the path, hit each pair by its shared old site, and hit the possible leftover alone. A maximum disjoint blocker set is every other vertex of the path, also size ⌈ℓ/2⌉. Summing yields exact equality of deletion and packing. More generally the incidence matrix is totally unimodular: color the path vertices by parity and negate one color's rows. Columns then are signed vertex-edge incidence columns (or singleton columns, handled by an extra dummy row). Consequently real weighted deletion is an integral covering LP, with integral dual packing capacities when costs are integers.
+
+Paths of all finite lengths occur. For length ℓ take `U={3^j:0≤j≤ℓ}∪{2·3^j:0≤j<ℓ}`. Its exact roots are 3^0,…,3^(ℓ−1). It is 4-AP-free: if an AP had difference prime to 3 it would contain both of the only available nonmultiples 1,2, forcing common difference one and producing a missing endpoint. If its difference were a multiple of 3, all four terms would be divisible by 3 (each nonzero class has only one element), and division by 3 and descent finish the proof.
+
+## Three targets at any buffer ratio break the duality
+
+Fix S={0,1,2}. At a large integer z take
+`U={z,2z,3z,4z+1,6z+2,9z+4}`.
+Its only blockers are the triples at (s,d)=(0,z),(1,2z+1),(2,3z+2):
+```
+A = {z,2z,3z}
+B = {2z,4z+1,6z+2}
+C = {3z,6z+2,9z+4}
+```
+They meet pairwise at different named sites. Thus one blocker can be packed, two deletions are needed, and the fractional cost is 3/2. The buffer is H/D=z/2, unbounded. To check the assertions, regard U as affine forms in z. A four-term AP would need an arithmetic progression of leading coefficients in {1,2,3,4,6,9}; the only candidate (1,2,3,4) fails at the constant term. A blocker needs leading coefficients (a,2a,3a); only a=1,2,3 occur, and matching the constants gives exactly the named triples. For z≥16 the constant-term errors in these equalities cannot cancel a nonzero leading coefficient.
+
+The gap can be made arbitrarily large even with those same three targets: take several translated-in-scale copies of this offset construction with z_(i+1)>100(1+max previous offset), and choose x beyond all offsets. A 4-AP mixing the largest scale with older copies must have leading coefficient pattern (0,a,2a,3a) for a=1,2,3: its second differences force arithmetic leading coefficients since the older offsets are <z/100. The extrapolated first offset from the three top-scale constants is respectively 0,−1,−2, none present. No blocker mixes scales because the maximum offset in a triple with minimum u is at most 3u+4. Thus both the hypergraph components and their gap add; deletion/packing is exactly 2.
+
+## Why two targets cannot make this Berge triangle at large buffer
+
+This particular obstruction is sharp in the number of targets (not a proof of duality for two). In any three blockers with distinct pairwise intersection witnesses, record the coefficient from {1,2,3} used on each side of each overlap. Eliminating the three roots gives (P−Q)d=(integer combination of target differences), where P,Q are the respective products of the three coefficients round the loop. Each of the three coefficients on the right is a product of at most two old coefficients, hence the absolute value is ≤27D. If H>27D then P=Q. The resulting formal leading scales have pairwise ratios in {1,3/2,2,3} after putting the larger first.
+
+If all scales are equal, two blockers with the same target must have the same root by their pair equation, so three distinct blockers need three distinct targets. If exactly two scales occur, the third-scale blocker uses the same coefficient at both contacts (each nontrivial ratio has a unique ordered coefficient pair), contradicting distinct intersections. Three distinct scales must be proportional to either (1,3/2,3) or (1,2,3). The first forces the largest blocker to reuse its coefficient 1 at both contacts. In the second case, let a,b,c be the three targets in ascending scale order. The 2- and 3-contacts with the smallest blocker determine the roots of the other two, and their mutual 3-to-2 contact gives c=2b−a. With at most two target values this forces all three equal. Then the roots of the first two have ratio 2 in the common shifted coordinates U+a, again producing an old 4-AP. An exhaustive direct check of the single-target path property over all 40,200 4-AP-free subsets of {1,…,17}, and of the three-target witness for each z=16,…,319, agreed with the formulas.
+
+Three archive lenses: [centered hexagon layers](https://github.com/eliottcassidy2000/math/blob/638e739da39e09e073084efb221553b2c329d343/04-computation/hexagonal_forbidden_s116m.py) suggest testing whether a third adjacency direction appears; [far Galois endpoint residual](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L53992-L54010) distinguishes the named witness from a shared scale; [finite pair-blocking cover](https://github.com/eliottcassidy2000/math/blob/fc99fdfc8042869de006d8128f5fac8f04c15a03/agents/broadcast/MSG-1816-from-kind-pasteur-2026-07-06-kps-2026-07-06-s43-creative-c.md) motivates exact reconstruction on the physical support. The peer's [signed-doubling edge-cover calculation](https://github.com/eliottcassidy2000/each-problem/commit/e49820688b802f7a6abff7bc63f61466f646c0dc) has the same path integer program with a different arithmetic carrier.
+
+This is an exact local statement for length-four exchanges, not a claim about extremal intervals. It shows why no ambient-height assumption can make the three-term matching argument carry over wholesale. The [fixed-length asymptotic and both signed means](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5) remain open.

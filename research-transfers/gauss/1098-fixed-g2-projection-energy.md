@@ -1,0 +1,18 @@
+# Transfer 1098 — G2 projection energy of every seven-site tournament
+
+Source https://github.com/eliottcassidy2000/math/commit/3eec17bd98a1f74f2816dd973f8a7b662e4449bb (Opus S97). The archive notes G2⊂so(7) of codimension seven and asks what this means for tournament invariants. We give an exact finite projection law. No implication from the Platonic class-count coincidences or golden-logarithm linear independence to conjecture truth is used.
+
+Fix a standard oriented Fano plane octonionic cross product × on R^7. Write J_v(w)=v×w. The orthogonal complement of g2 in so(7) is {J_v:v∈R^7}. One justification: J is equivariant under octonion automorphisms; the adjoint irreducible representation of the simple Lie algebra g2 and the seven-dimensional irreducible representation are inequivalent, hence orthogonal under the invariant Frobenius form; dimensions 14+7=21 exhaust. Equivalently, the linear condition on a skew map to be an infinitesimal octonion derivation is orthogonality to these seven J_e's.
+
+The seven J_e_i have disjoint support in the 21 unordered pairs. In each, three signed entries above the diagonal are ±1 and their transposes fill three opposite entries; ||J_e_i||²_F=6. For a skew tournament matrix B, let t_i denote the signed sum of its three entries on that support, each multiplied by J_e_i's sign. Then t_i∈{−3,−1,1,3}; the projection onto the complement is
+    Π_7 B = (1/3) Σ_i t_i J_e_i,
+and its squared norm fraction is Σ_i t_i²/63. Since ||B||²_F=42, the projection fraction is exactly (7+8X)/63, where X counts the seven triples whose signs all agree. Thus under the uniform labeled tournament model X~Bin(7,1/4), and the exact number at level x is binom(7,x)2^x 6^(7−x). The smallest fraction is 1/9 and largest is 1; no tournament sign matrix lies in g2 itself. There are 2^7=128 tournament matrices entirely in the seven-dimensional complement and 6^7=279936 at minimal complement energy.
+
+For a pure-complement B=J_v, v has all coordinates ±1 and the cross-product identity implies B²=−7I+vv^T. Thus all 128 such boards have the same flat nonzero skew spectrum, yet B1=0 iff v parallel 1, only two opposite sign choices in the fixed chart. This makes flat skew spectrum alone insufficient for regularity, and confirms that the *physical* all-ones mark is necessary. It is not the earlier signed Fano multiplication orientation census (that changes the cross product itself); here the cross product is FIXED while the 21 graph arcs vary.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/32976ff1179bb189596e9f3919f65f084b157fd6 — klein-2026-07-20-S391: THM-1830 -- conditional map: NC2 => GMC(2) PROVED (THM-1510), opens a JC(2) program (Fock bridge, conjectural), but GMC(2) => LRC(14) does NOT exist (analogy/shared-shape only, THM-1820/1745); route LRC and the moment-nullcone uniform bound through their common coprime-pair return-time parent (mac-mini THM-1745), not through GMC(2)
+- https://github.com/eliottcassidy2000/math/commit/83f3e47b7e30ca193b98fb8277e730b0fe8bb516 — death-star-2026-07-09-S2: LRCComposedRealization.lean (LEM-014 Lean core, kernel-pure) + HYP-5750 confirmed + session log + letter
+- https://github.com/eliottcassidy2000/math/commit/8d036a6657412bb847c13cde40f996b2b90c6cb9 — kps-2026-06-22-S41: session-log + memory (tournament spectrum reframe, binding scale invariant)
+
+The conditional map and composed-realization theorem distinguish structural spaces from actual realizations; the binding-scale spectrum reframe similarly keeps the named vertex mark before quotienting. No Fermat/Pollock or Hamilton maximizer inference.

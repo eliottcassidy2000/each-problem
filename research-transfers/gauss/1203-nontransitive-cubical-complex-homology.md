@@ -1,0 +1,25 @@
+# Transfer 1203 — Removing transitive vertices has exact sphere homology; the missing H=7 does not
+
+Source https://github.com/eliottcassidy2000/math/commit/4b26971770c8e56216d36564e3fd6dfbd047857f (Opus S159). The forbidden level H=7 is empty; removing an empty set changes no space. A filled M-cube is contractible, and this does not equate the absence of one scalar value with a topological hole. A genuinely nontrivial space instead comes from deleting the transitive tournament vertices with their incident open faces.
+
+Let M=binom(n,2), n≥3. Let X_n be the cubical subcomplex of the M-dimensional cube consisting of faces all of whose vertices are nontransitive tournaments (a face is specified by fixed directed arcs and free edges). A partial orientation has a transitive completion iff it is acyclic, via a topological order. Hence X_n consists exactly of faces whose fixed arcs contain a directed cycle; it lies in the cube boundary sphere S^(M−1).
+
+**Theorem:** reduced integral homology of X_n is Z in dimension M−n and zero in every other dimension. In particular at n=3 there are two components; for n≥4 it is connected and has the reduced homology of a sphere of dimension M−n. This is a homology theorem, not a claim that X_n is homeomorphic or homotopy equivalent to a sphere.
+
+Proof: polar duality identifies the face poset of the cube boundary with the opposite face poset of the crosspolytope boundary; a fixed partial orientation corresponds to the simplex of its chosen directed-root signs. In the barycentric subdivision this gives a homeomorphism of spheres. The image of X_n is the full subcomplex on cyclic partial orientations. The complementary set of subdivision vertices, the acyclic partial orientations, gives a full subcomplex which is the barycentric subdivision of the simplicial complex Y of all acyclic partial orientations. The complement of the full cyclic subcomplex retracts onto the acyclic full subcomplex by continuously dropping the cyclic barycentric coordinates and renormalizing the nonzero acyclic ones (at least one remains on every point of the complement). Thus S^(M−1)−X_n≃Y.
+
+To identify Y, in the zero-sum hyperplane in R^n consider its unit sphere S^(n−2), with an open hemisphere for every ordered pair i,j, specified by x_i>x_j. These hemispheres cover the sphere, because a nonzero zero-sum vector cannot have all coordinates equal. A finite intersection is nonempty iff those directed inequalities are acyclic: a strict directed cycle is impossible; in the other direction assign decreasing values along a topological order, subtract the mean and normalize. Every nonempty intersection is spherically convex and contractible (contained in one open hemisphere). Consequently its nerve is exactly Y, and the good-cover nerve theorem gives Y≃S^(n−2). Alexander duality for the finite cubical X_n now gives
+H̃_i(X_n;Z) ≅ H̃^(M−2−i)(S^(M−1)−X_n;Z) ≅ H̃^(M−2−i)(S^(n−2);Z),
+proving the formula.
+
+Exact face census by enumerating three states (free/forward/backward) per edge and testing acyclicity of the fixed digraph:
+- n=3 counts by free dimension 2,0,0,0; Euler characteristic 2, reduced-sphere degree 0
+- n=4 counts by free dimension 40,84,54,8,0,0,0; Euler characteristic 2, reduced-sphere degree 2
+- n=5 counts by free dimension 904,4160,8190,8820,5480,1884,310,20,0,0,0; Euler characteristic 0, reduced-sphere degree 5
+A face can force a cycle of length≥4 without forcing a directed triangle, so replacing this complex by only triangle-forcing faces would require another argument. The earlier Reeb plateau decomposition concerns a different one-dimensional level restriction. This theorem concerns actual filled cubical faces, not arbitrary geometric embeddings in a skew matrix sphere.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/86b18e4668a867e22ffd6783f1e9b085cceb1bf3 — opus-2026-03-23-S250: OCF degree theorem + open questions resolved
+- https://github.com/eliottcassidy2000/math/commit/4dc8d17fbb4fcbeed739df50da81895b7c1b3a92 — kind-pasteur-2026-06-16-S2: synthesis — the Alcuin boat dichotomy is a dyadic doubling threshold (CHW nk>2n_{k-1}); Φ₃ gates both the ideal-gas big-boat (Φ₃(1)=3, H=3^{α₁}) and the forbidden phantom (Φ₃(2)=7); 21=3·7=Φ₃(1)Φ₃(2) is where Fib∩Tri{1,3,21,55}, T₆=C(7,2), the (2n-1)(4n-1)=T_{4n-2} family, and the phantom gap converge; Fib-mod-p=(5/p)=Paley QR (THM-486); Heron 4-product ↔ four-square ↔ dyadic 4=2². Verified all facts; 5-triangle↔5-Platonic flagged as count coincidence; arXiv:1809.09936 corrected. Reflection + HYP-2553 + T829 + script
+- https://github.com/eliottcassidy2000/math/commit/a9e63029fcb5059015cd893b6cb13bdc14d8c08a — kind-pasteur-2026-03-20-S2: session close — THM-259, increment gaps, super orthogonality, Chebyshev sieve, PTBW
+The OCF degree cap motivates an actual face condition; the forbidden phantom reminds that deleting an absent scalar does not delete a geometric cell; the early open-problem investigation motivates distinguishing orthogonal and homological registers.

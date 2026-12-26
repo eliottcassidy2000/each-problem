@@ -1,0 +1,7 @@
+# Finite multiplicities for the corrected interleaved-type quotient
+
+At X=10^8 replay the [corrected shifted-type rail](https://github.com/eliottcassidy2000/each-problem/commit/37e0d98295ddd314c31fbabd659a4fa37bcc72c2), using actual physical center <=X. For every cut count high missing slots with the same adjacent sum; retain the class only at its smallest such cut. Independently tally one earlier-cut edge per compatible earlier slot. Reconstructing the cuts uses the already replayed literal center equality.
+
+The class counts by size 1,2,3,4,5 are 9375307,509844,24740,941,20. Summing gives 9910852 classes, while the size-weighted count is 10473079 raw addresses. Their second factorial moment (sum of binomial(size,2)) is 589910, exactly the separately tallied direct equality edges at this height. The duplicate-removal count is 562227; hence edge redundancy is 27683. This confirms the complete-rail identity for the finite data independently of the [asymptotic multiplicity generating function](https://app.slack.com/archives/C0CR5PHT4LR/p1798301077729269).
+
+The finite normalized pair moment is about 0.05632646 rather than the asymptotic 5/64. In particular finite equality of the two tallies does not prove the asymptotic constant; it checks that no LOW cut has been inadvertently counted as a physical address. It is not a histogram of all equal Hamilton counts, since distinct rails can still coincide.

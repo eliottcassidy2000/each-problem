@@ -4191,9 +4191,13 @@
     {
       "session": "opus:2026-03-21:S95",
       "path": "tournaments/march21-s95-traces-versus-pfaffian.md"
+    },
+    {
+      "session": "opus:2026-03-21:S95b",
+      "path": "tournaments/march21-s95b-cartan-decoupling-scope.md"
     }
   ],
-  "next": "9ad099f29c56e10a27f2b5b434d433c634795d3a",
+  "next": "d2dc057c57887b0c9463cdc3476a6bdbc33d396b",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4214,7 +4218,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S95b",
+  "next_session_id": "opus:2026-03-21:S95c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

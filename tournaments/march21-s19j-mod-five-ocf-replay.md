@@ -1,0 +1,5 @@
+# S19j: exact five-site residue replay
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/30952d0f0384fb2e95f2106106ab68335d3fa74f) gives H mod 5 != 2 at order five. Independently enumerate all 2^10 orientations; for each count directed triangles c3 and Hamilton directed 5-cycles c5, anchoring the latter at vertex 0. Since no disjoint odd cycles fit at this order, H=1+2(c3+c5). The exact labeled histogram is {1:120, 3:120, 5:240, 9:240, 11:120, 13:120, 15:64}. In particular c3+c5 is 0,1,2,4,5,6,7 (the archive's list omitted 7 in one line, with no effect on the mod 5 exclusion). Counting triangles alone would falsely allow c3=3 in 240 boards, so the five-cycle channel is essential.
+
+Replay recipe: for each orientation produce rows of the Boolean adjacency. For each i<j<k, test whether the arc bits along i,j,k,i are all equal, which counts the physical directed triangle once. For c5 sum the arc-indicator product along 0,u1,u2,u3,u4,0 over all permutations of 1,2,3,4. The histogram totals 1024. This is a fixed-order residue barrier, not a statement that larger orders miss the same residue.

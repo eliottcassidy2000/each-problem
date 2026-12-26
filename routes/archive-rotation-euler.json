@@ -4295,9 +4295,13 @@
     {
       "session": "opus:2026-03-21:S116",
       "path": "tournaments/march21-s116-overlap-variance-normalization.md"
+    },
+    {
+      "session": "opus:2026-03-21:S117",
+      "path": "tournaments/march21-s117-knacci-versus-fugacity.md"
     }
   ],
-  "next": "fffdeb2fccdf8f59a3757105114b53fd3d1a8c1b",
+  "next": "86812454afd77da03285bdb0d0bd7dd3d5bb6b03",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4318,7 +4322,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S117",
+  "next_session_id": "opus:2026-03-21:S118",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

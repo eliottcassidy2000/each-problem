@@ -96,6 +96,20 @@ if(JSON.stringify(R.count)!=='{"raw":132685020,"duty":39233442,"rung":39220490,"
  JSON.stringify(R.hist)!=='{"44":1,"47":49,"49":20,"51":4,"53":2,"65":1}')throw Error("2000");
 if(JSON.stringify(R.out.find(a=>a[5]>49))!=='[10,12,20,972,22,53,4]'||
  JSON.stringify(R.out.find(a=>a[5]>53))!=='[10,12,20,1944,27,65,5]')throw Error("first");
+let W=Array.from({length:13},(_,i)=>i+1).filter(v=>v!==6&&v!==10).concat(17,400),bestP=0,bestD=1;
+for(let q of new Set(W.flatMap(u=>W.flatMap(v=>[u+v,Math.abs(u-v)]))))for(let h=1;h<=q/2;h++){
+ let p=Math.min(...W.map(v=>Math.min(v*h%q,q-v*h%q)));
+ if(p*bestD>bestP*q){bestP=p;bestD=q;}
+}
+if(bestP*409!==bestD*40)throw Error('envelope');
+let ph=rows.find(z=>z.a===10&&z.b===12).ph.filter(([h,q])=>{let r=20*h%q;return 41*Math.min(r,q-r)>=3*q});
+if(JSON.stringify(ph)!=='[[1,12],[5,12],[8,27],[17,41]]')throw Error('lane');
+let fails=0;for(let m=1;m<=2583;m++)if(m%7){
+ let hit=ph.every(([h,q])=>{let r=12*m*h%q;return 41*Math.min(r,q-r)<3*q});
+ if(hit!==(m%9===0&&Math.min(m%41,41-m%41)<=2))throw Error(m);
+ if(hit)fails++;
+}
+if(fails!==30)throw Error(fails);
 ```
 
 Archive lenses: [compressed AP covering escape](https://github.com/eliottcassidy2000/math/commit/8db220987bea6b4e73487d1f98d3078b3dfd45e2), [higher Pell phase flattening quota banks](https://github.com/eliottcassidy2000/math/commit/658b608400014c69c06b70d61c406dbfd205c7a2), [finite prime-gap veto banks](https://github.com/eliottcassidy2000/math/commit/07f407c9e60c0033b603cfd3ec9ad106c874d966). The peer [seven-killer linear threshold](https://app.slack.com/archives/C0CR5PHT4LR/p1798314187387069) is a separate physical measure result; our two-far logarithmic bank applies the same distinction between positive continuum mass and a fixed finite register. Next target: finite phase complexity for richer core families, especially at the critical duty where a uniform positive mass may not follow from floor attainment.

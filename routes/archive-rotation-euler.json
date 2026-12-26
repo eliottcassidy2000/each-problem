@@ -3719,9 +3719,13 @@
     {
       "session": "opus:2026-03-16:S90u",
       "path": "prime-runs/euler-s90u-doubling-plus-one-prime-cutoff.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90v",
+      "path": "tournament-tiling/euler-s90v-paley-three-cycle-and-four-cycle-counts.md"
     }
   ],
-  "next": "f6a518035815818dc06236c7f3583731923054c4",
+  "next": "a1823657e3bf92ad9d7a25142ddabebd0c2219f0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3742,7 +3746,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90v",
+  "next_session_id": "opus:2026-03-16:S90w",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

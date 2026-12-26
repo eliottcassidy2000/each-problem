@@ -1,0 +1,5 @@
+# S95c: exact rank-two score commutator
+
+For an n-vertex tournament let X be its zero-one adjacency, A=(X−X^T)/2, S=(X+X^T)/2, and d=A1 (centered outdegrees). Then S=(J−I)/2 and [A,S]=(d1^T+1d^T)/2. This is symmetric because A is skew; it is trace free since d is orthogonal to 1. If d is nonzero its only nonzero eigenvalues are ±sqrt(n)*||d||/2: use the ordered orthonormal span of 1 and d, where the matrix is off-diagonal with that entry. In particular the squared Frobenius norm is n||d||²/2 and the operator norm sqrt(n)||d||/2. The commutator recovers each named centered score from its diagonal, not just the variance. It does not recover the remaining tournament data.
+
+This checks and refines the score mechanism in the [archived Cartan session](https://github.com/eliottcassidy2000/math/commit/d2dc057c57887b0c9463cdc3476a6bdbc33d396b) without treating a fitted attention interpretation as a theorem. In the regular case the commutator vanishes, and this invariant therefore gives no ordering within that class.

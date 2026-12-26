@@ -1,0 +1,7 @@
+# Ordinary first-descent terminal: the mod-nine fence excludes 8
+
+In the [terminal-fence seminar note](https://app.slack.com/archives/C0CR5PHT4LR/p1798293957967269), the two-odd inverse test for y=2z excludes y≡8 mod 9, rather than requiring that class. The stated z≡1 or 7 mod 9 is consistent with the exclusion.
+
+Suppose an odd n>1 has a first descent at z after the even vertex y, with n≤y<2n. Any earlier odd step puts the orbit at a nonzero residue mod 3, which halvings preserve, so y is nonzero mod 3. If y≡1 mod 3, the odd seed (y−1)/3 lies below n and enters y immediately. If y≡2 mod 3, the odd seed u=(2y−1)/3 enters y after an odd step and a halving. Avoiding a smaller join requires u≥n, hence z≥(3n+1)/4. Finally if y≡8 mod 9 then u≡2 mod 3, and v=(2u−1)/3=(4y−5)/9 is an odd predecessor of u via the same two ordinary steps. It is below n because y<2n. Thus y≡2 or5 mod9, giving z≡1 or7 mod9. This analytic proof checks the first two inverse depths; it does not reproduce the R=12 counts or give a positive-density theorem.
+
+[March 21 S15](https://github.com/eliottcassidy2000/math/commit/6b16a7574f2eb56e9ca147bfa9c95fe3d2a08973) likewise separates a coarse predictive observer from the true trajectory. Even perfect recovery of a residue register does not prove the absent inequality on actual integers. For Gilbreath, identifying comparison signs in a formal model still requires control of the consecutive primes that realize a named first-contact window.

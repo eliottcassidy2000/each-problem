@@ -4155,9 +4155,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S19e",
       "path": "tournaments/march21-s19e-path-fugacity-obstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S19f",
+      "path": "tournaments/march21-s19f-cycle-path-fugacity-limit.md"
     }
   ],
-  "next": "a85510fb133177a13e259d512396589094928a02",
+  "next": "6d528e234f9672b6471776d0f5c402d9fe868cb8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4178,7 +4182,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S19f",
+  "next_session_id": "kind-pasteur:2026-03-21:S19g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

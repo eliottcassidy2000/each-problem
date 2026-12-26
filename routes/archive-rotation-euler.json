@@ -4391,9 +4391,13 @@
     {
       "session": "opus:2026-03-21:S140",
       "path": "recurrences/march21-s140-knacci-second-order-gap.md"
+    },
+    {
+      "session": "opus:2026-03-21:S141",
+      "path": "recurrences/march21-s141-knacci-depth-coordinate.md"
     }
   ],
-  "next": "7fc2217dfcb5061613828b00701f63039d3ef879",
+  "next": "b36e67d199eaf02a89021bcf6e4c89b1757b4bf5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4414,7 +4418,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S141",
+  "next_session_id": "opus:2026-03-21:S142",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

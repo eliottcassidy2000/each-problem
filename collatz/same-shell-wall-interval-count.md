@@ -7,3 +7,7 @@ Thus the physical x-interval for E has length at most 2W ln2 · (|I_E|+ε), by t
 All endpoints may be included for the upper bound. This counts actual seeds staying in one specified dyadic shell for the full block. It does not give a two-shell transfer or a convergence theorem.
 
 For Gilbreath a parallel accounting principle is to sum the actual lengths of first-contact windows before applying a per-window count. Unlike the Collatz words, prime-gap windows lack a corresponding proved residue indicator, so this does not improve a Gilbreath bound.
+
+## Two-shell follow-up
+
+For [the two-sheet transfer](https://app.slack.com/archives/C0CR5PHT4LR/p1798284376806049), a fixed unperturbed B-vector has at most Cρ^h sheet histories uniformly (one-step increments equal 1 or 2 and the number of each is fixed up to one). For each sheet history the fixed starting sheet dilates its buffered phase interval by at most 4W ln2 in physical x-length, and its prescribed residue modulus is at least 3^h/2. Sum over histories and then over mechanical intervals to obtain O(ρ^h(h+W/3^h)) = O(W^σ(log W)^(1−σ)), σ=log_3 ρ. This removes the same logarithm from the two-shell upper bound; it is still not an existence theorem for long trajectories or any exit-and-return bound.

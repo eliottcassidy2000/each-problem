@@ -1,0 +1,16 @@
+# Composition counting sharpens the finite Collatz height bound
+
+Let \(a_0,\ldots,a_k\) be distinct consecutive odd vertices of the positive accelerated Collatz map, contained in any physical interval of width \(X\ge2\). Put \(J_i=v_2(3a_i+1)\), \(T=\sum_{i<k}J_i\), and \(\rho=\log_2 3\). Choose the least positive \(r\) with \(2\cdot3^r>X\), and suppose \(r\le k\). For every integer \(L\ge r+1\) one has the following finite bound:
+\[
+L(k-r+1)-rT\le \binom L{r+1}.
+\tag{1}
+\]
+Consequently \(k\ll X^\alpha/\sqrt{\log(2X)}\), with an absolute constant and \(\alpha=G(\rho)/\log3\approx0.94995518\), where \(G(z)=z\log z-(z-1)\log(z-1)\). Thus the span of the first \(k+1\) odd sites on a nonperiodic orbit is \(\gg(k\sqrt{\log k})^{1/\alpha}\), with no arbitrary exponent loss. The earlier [translated occupancy theorem](https://github.com/eliottcassidy2000/math/commit/f424d5cdf976e4ae06a9d949f4a7812c0aaeab7d) already gives this scale for a globally injective invariant carrier by a different argument. Here (1) is a single finite trajectory certificate, with explicit outgoing budget, requiring no infinite extension or recurrence.
+
+**Proof.** Each \(a_r,\ldots,a_k\) is determined modulo \(3^r\) by its preceding \(r\) valuations. No two such residues coincide: all vertices are odd and their span is less than \(2\cdot3^r\). Hence the \(k-r+1\) words are distinct. Their total letter sum is at most \(rT\), as each \(J_i\) is counted at most \(r\) times. The number of positive \(r\)-letter words with sum at most \(b\) is \(\binom br\). Sum the positive part of \(L-\text{sum}\) over all words to get \(\sum_{b=r}^{L-1}\binom br=\binom L{r+1}\), proving (1). The log identity and distinctness imply \(T\le k\rho+O(\log(X+2))\) uniformly in the location: the endpoint ratio is at most \(1+X\), and the correction sum is bounded by a harmonic series of \(k\le X+1\) distinct positive integers. If \(k\le(\log(X+2))^3\), the claimed estimate is trivial after increasing the absolute constant. Otherwise \(rT/(k-r+1)\le r\rho+O(1)\), uniformly. Take \(L\) its ceiling plus one; then (1) bounds \(k-r+1\) by \(O(\exp(rG(\rho))/\sqrt r)\) by Stirling, with \(r=\log_3 X+O(1)\).
+
+**Critical cycle tail.** On a cycle with \(k\) distinct odd sites and mean valuation \(\lambda>1\), fix any length-\(2q\) physical half-open interval, \(q=3^r\). If it contains \(m\) cycle sites, their cyclic predecessor words of length \(r\) are distinct by the same argument. All words have weight at least \(r\), and total weight over the cycle is \(kr\lambda\). In place of (1) this gives
+\[
+(L-r)m\le kr(\lambda-1)+\binom L{r+1}.
+\]
+When \(r=\lfloor(\log k-1)/G(\lambda)\rfloor\) and \(\lambda\) stays near \(\rho\), put \(L=\lfloor\lambda r+c\log r\rfloor\) with fixed small \(c>0\) so that \(cG'(\lambda)<1/2\) uniformly. The binomial term is \(O(k r^{c G'(\lambda)-1/2})=o(k)\). Therefore \(k-m\gg k\log r/r\). At the critical \(q\asymp k^{\log3/G(\lambda)}\), the log-product loss is at least this tail count times \(f(B)-f(B+2q)\), \(f(x)=\log(1+1/(3x))\). That improves the one-residue-entropy-only tail count by a \(\log\log k\) factor, without a high-minimum premise. The extra information is that the short-window words are genuinely distinct among compositions, not just that the residue entropy is bounded. No convergence or cycle exclusion follows.

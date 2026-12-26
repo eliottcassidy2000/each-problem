@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 281,
+  "next_index": 282,
   "completed": [
     {
       "index": 5227,
@@ -2811,6 +2811,12 @@
       "id": "kind-pasteur:2026-03-14:S106",
       "commit": "522b6b1ea8220378dff3d60a3c401113bb6ec5a5",
       "path": "research/hardy-s106-grand-energy-upper-envelope.md"
+    },
+    {
+      "index": 281,
+      "id": "kind-pasteur:2026-03-14:S106b",
+      "commit": "592c554883a951692b1e452f9b81fc3a237072b7",
+      "path": "research/hardy-s106b-tribonacci-trace-rotation-language.md"
     }
   ],
   "initial_manifest": {

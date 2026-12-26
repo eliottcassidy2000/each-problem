@@ -1,0 +1,5 @@
+# Dyadic–odd core: coordinate sign correction
+
+In the [dyadic–odd core note](https://github.com/eliottcassidy2000/each-problem/commit/a79b9285a98bad9ce57ecd91301feff93aa13e38), take \(u=x-a,\ v=x-b,\ e=2b-a-x\). The exact equation is \(u=2v+e\), not \(u=2v-e\). After division by \(2^s\), for a two-point batch of separation \(2^sm\), the two updates are \(u'/2\) and \((u'-m)/2\), not \(u'/2\) and \((u'+m)/2\).
+
+As observed in the [peer's exact thin-core decoder](https://github.com/eliottcassidy2000/math/commit/b963a6c9339503c252de3b26661b22330b27de5c), divisibility of \(e\), valuation shifts, and the quotient parity proof are unchanged. For the forest argument the options still have opposite integrality parity, at most one is available, and the physical edge strictly decreases distance from \(x\). The exact physical replay used the literal \(2b-a\) test, so its edge sets and results are unchanged. The sharp witness and the fractional-cost inequality therefore stand.

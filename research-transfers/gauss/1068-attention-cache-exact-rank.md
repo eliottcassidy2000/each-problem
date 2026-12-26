@@ -1,0 +1,22 @@
+# Transfer 1068 — exact attention-cache compression rank with arbitrary future queries
+
+Source: https://github.com/eliottcassidy2000/math/commit/b1739972acd257c54650e66dbfccf2013565a5a6, Opus S130 proposes replacing the attention cache with score totals. No benchmark or inference-quality guarantee follows from the random tournament OCR result. Here is a rigorous necessary and sufficient condition for a simplified attention value-compression problem.
+
+Fix n known key vectors k_i∈R^d and arbitrary scalar values v_i∈R. Future queries q∈R^d are not known at cache-compression time. The exact response is
+```
+F_v(q) = Σ_i exp(q·k_i) v_i / Σ_i exp(q·k_i).
+```
+Partition indices by identical keys into r groups with distinct key vectors a_j and multiplicities m_j. Then the **minimal linear sketch rank** of the values sufficient to recover F_v(q) for every q and every v is exactly r. In particular for distinct keys it is n, not one score total. With vector values of dimension d_v, the corresponding necessary and sufficient rank is r d_v (linear sketches over the entire flattened value table).
+
+Proof: storing the r group sums S_j=Σ_{i:key_i=a_j}v_i suffices. Conversely, if two value tables have identical full query responses, their difference obeys Σ_j exp(q·a_j)ΔS_j=0 for every q. Choose one direction u such that u·a_j are all distinct; this is possible outside finitely many proper hyperplanes. On q=tu, differentiating at t=0 through orders0,...,r−1 yields the Vandermonde system with entries (u·a_j)^h, which is nonsingular. Hence ΔS=0. For any linear sketch permitting arbitrary exact decoder, ker(sketch) must be contained in ker(group-sum map). Its rank is at least r, attained by the sums. With vector values the same argument applies to each coordinate and gives total kernel codimension r d_v. This theorem assumes keys known; compressing the keys as well is harder, not easier. Row and column sums of a fixed attention matrix do not even encode the value table, and the normalized Hamilton OCR is not an error bound for these responses.
+
+Even uniform bounded-error recovery needs care. For n distinct one-hot keys in R^n, query q=β e_j makes attention weight on j equal p=e^β/(e^β+n−1); all other weights sum to 1−p. If a linear sketch of scalar values has rank<n, pick a nonzero kernel vector w with ||w||_∞=1, and the two tables ±w in [−1,1]^n. Choose j with |w_j|=1. Their identical sketches give the same decoded answer at q=βe_j, although the true responses have difference at least 2(2p−1) for p>1/2. Thus worst-case absolute error is at least 2p−1, which can approach 1 as β grows. In this query regime a score-only cache cannot guarantee uniform high fidelity even approximately. This lower bound applies to a linear sketch with arbitrary decoder and bounded values, not every possible nonlinear finite-bit compression scheme.
+
+Positive scope: repeated keys or a restricted future-query subspace can create an actual low rank (replace keys by their projections onto that subspace in the same proof). Such structural assumptions should be measured in a real model. Causal restrictions, approximation on a specified query distribution, quantization and learned summaries are different questions; no operational speedup or language-model quality claim is made.
+
+Connection to previous score reconstruction result 1039: conditional expectation can estimate a special statistic well while retaining only a vanishing fraction of native matrix energy. Here all possible query directions require the actual r grouped registers; an aggregate statistic cannot arbitrarily replace them.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/2af4100f3d3982931feb0bfe2ec5dfa558b63932 — codex-2026-05-30-S360: formalize LRC endpoint protection
+- https://github.com/eliottcassidy2000/math/commit/6348055db51318ed1c0ff0d001f95b507f8b4c52 — opus-2026-07-09-S183: PROVED LEM-014 (interval maximizes Schur triples E3<=C(k,2), equality iff dilated interval) + Lean upper bound schurTriple_card_le (LRCSchurTriples.lean, kernel-pure, wired to root) via injection (a,b)->{a,a+b} into powersetCard 2; schurTriple_interval_13=78 by decide; step (1) of the redirected forward lead; exhaustive k=3,4,5 verify + script
+- https://github.com/eliottcassidy2000/math/commit/4a18022b6d72dd2adaf70a93c335b1ffac9aa4bc — klein-2026-07-18-S319: close-out — MISTAKE-161 retraction of the n=9 threshold; HYP-7355 at n=14 strengthened (160,393 anchored compact covering sets, zero below 1/13)

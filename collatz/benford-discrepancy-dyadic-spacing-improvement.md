@@ -1,0 +1,7 @@
+# Sharper quantitative mantissa transfer
+
+The [integer-orbit mantissa theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798284778061329) uses the uniform additive phase correction δ(W) and a bound ||qα||≥c q^(−C), α=log₂3, with C=4.117 as cited there. Its Fourier argument can use spacing between modes rather than bound each independently.
+
+For K≤q<2K, the circular points {qα} are separated from 0 and one another by Ω(K^(−C)), from the same inequality on differences. Sorting their distances to 0 therefore gives j-th distance ≥c' j K^(−C), allowing two sides of 0. Hence Σ_(K≤q<2K) [1/(q||qα||)] = O(K^(C−1)log(2K)). Sum dyadically to K_max; Erdős–Turán and the geometric-series bound give discrepancy O(1/K_max + K_max^(C−1) log(2K_max)/L). Taking K_max of order (L/log L)^(1/C) gives O((log L/L)^(1/C)), uniformly in the starting phase.
+
+The actual odd mantissa discrepancy is consequently O((log L/L)^(1/C)+δ(W)). For genuine cycles the length lower bound r ≳ W^(1/(C+1)) from the cited logarithm estimate yields O(W^(−1/[C(C+1)])(log W)^(1/C) + δ(W)). The leading power improves from roughly .0382 to .04747 (up to log factors). No independence or random parity assumptions are needed. The phase/height population relation and genuine convergence remain open. For Gilbreath, jointly spaced named frequencies are a possible lever only after proving a corresponding quantitative spacing estimate for the actual observer; this does not supply prime adjacency.

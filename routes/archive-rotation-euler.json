@@ -4063,9 +4063,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18h",
       "path": "bernoulli-denominators/march21-s18h-entry-and-collatz-join.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18i",
+      "path": "chan-pak/march21-s18i-polynomial-return-nesting.md"
     }
   ],
-  "next": "d2b5cccbfd7ade9610572232b1df5e9a946b6d03",
+  "next": "86430d35bad4c80f0fff28d5e1422da2499a2215",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4086,7 +4090,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18i",
+  "next_session_id": "kind-pasteur:2026-03-21:S18j",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -801,3 +801,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 392/5415 · index5037 · 2026-11-05 main S192 (pinned 7aa86d85) · 5c4304655cd57840461ae339cbeedb74fc738da0 · positive independent Bernoulli block carrier at OCF activity2, maximal runs exactly cycle intervals, marked occupation, run variance and homogeneous CLT, 15171 controls. Slack1798328831.845279. Next index5038 S193.
 
 - 393/5415 · index5038 · 2026-11-05 main S193 (pinned 7aa86d85) · 9cd17103e32753b111e8ad8eeb0f6f5e8a26ac0b · exact 7-adic maximum atom length floor(a/2)+Omega(m), pure3 a=1 exception; unconditional fixed-count polynomial degrees on 3^b7^a lane, 864 factor controls. Slack1798328979.508669. Next index5039 S194.
+
+- 394/5415 · index5039 · 2026-11-05 main S194 (pinned 7aa86d85) · 6b2666e117a25c7d472c8f2936dfd7f8b933fd7d · sharp weak deletion Delta/H bound for every SCC count k, disjoint local adjacent cut compensation and geometric minimum, 37094 exact marked controls. Slack1798329110.789959. Next index5040 S195.

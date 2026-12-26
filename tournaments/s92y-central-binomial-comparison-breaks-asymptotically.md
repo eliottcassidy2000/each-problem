@@ -1,0 +1,7 @@
+# S92y: the central-binomial comparison fails by a growing factor
+
+[The archive implementation](https://github.com/eliottcassidy2000/math/commit/7fcf408085526efda72df62898c27513c873fab0) proposes tracking departures from 2 binom(2(n−3),n−3). The half-deficit first exceeds that central binomial by 6 at n=7, but this is an aggregate residual, not the new 7-cycle contribution, which is 4 to the half-deficit. At n=8,9,10 the full exact deficits are 784,7216,117088, so the half-deficit excesses are 140,2684,55112.
+
+Already the single 3-cycle layer contributes 2^(1+binom(n−2,2))/(n−3)! to the full deficit. By the [S7 orbit-loss estimate](https://github.com/eliottcassidy2000/each-problem/commit/bc1b0df9a42f492fb4e3fb8506083b1f866dad03) this single layer is asymptotic to the full deficit. Thus the logarithm of the ratio to the central-binomial approximation grows as (log 2)n²/2−n log n+O(n): the earliest layer alone eventually forces failure. The coincidence tracks neither a stable approximation nor a sequence of new-prime activations.
+
+The [ordinary versus shortcut endpoint comparison](https://app.slack.com/archives/C0CR5PHT4LR/p1798293148249649) is a useful contrast: equality of the hit sets at an odd mark has a direct reason (no odd visit is dropped), while the same inference fails at some even marks. Gilbreath would need a structural guarantee that the relevant prime-gap observer does not drop the first wall contact. Nothing in this deficit comparison supplies it.

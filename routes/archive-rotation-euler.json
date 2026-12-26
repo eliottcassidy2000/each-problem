@@ -4003,9 +4003,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S15",
       "path": "collatz/march21-s15-ordinary-terminal-two-inverse-fence.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S16",
+      "path": "tournaments/march21-s16-ocr-normalization-and-length-register.md"
     }
   ],
-  "next": "39724d73d3090c353a5e3cfec3a5298a6674e7fe",
+  "next": "4242049577c4e48376c18697396d76838d82ab85",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4026,7 +4030,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S16",
+  "next_session_id": "kind-pasteur:2026-03-21:S16b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

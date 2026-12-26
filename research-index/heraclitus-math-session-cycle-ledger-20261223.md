@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **112/5413**. Next **914**, raw915, opus:2026-03-22:S184, source 81f9d14c7ee79472cddcf10466c4bc6130b5a38f (pinned manifest line 917).
+Completed **113/5413**. Next **915**, raw916, opus:2026-03-22:S185, source bdb1566fa8436f4d06c814df65fd219b96a05b0c (pinned manifest line 918).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -240,3 +240,5 @@ Completed **112/5413**. Next **914**, raw915, opus:2026-03-22:S184, source 81f9d
 |111|912|[S182](https://github.com/eliottcassidy2000/math/commit/5156d3f1bd54f63685fb2b8d42882acaf29110e6)|[Correct symmetry asymptotic and exact tiling triangle-module correction](https://github.com/eliottcassidy2000/each-problem/commit/2c609e7484d310ed669ee5c60a3b43c2b51b00c0)|
 
 |112|913|[S183](https://github.com/eliottcassidy2000/math/commit/6b4e23170f7a6de6fe439a9da410205e91b7aeaf)|[Exact grid-symmetric full-tiling module moments](https://github.com/eliottcassidy2000/each-problem/commit/20fb898c98b01b7ec5ade0b2441e9ba9aaf279d3)|
+
+|113|914|[S184](https://github.com/eliottcassidy2000/math/commit/81f9d14c7ee79472cddcf10466c4bc6130b5a38f)|[Exact signed cycle-index Markov spectrum and extreme eigenvalues](https://github.com/eliottcassidy2000/each-problem/commit/9d6313ed2167b07aa7565deca441ecc0afa98b23)|

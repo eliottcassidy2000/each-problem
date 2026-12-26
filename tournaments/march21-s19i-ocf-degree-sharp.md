@@ -1,0 +1,5 @@
+# S19i: sharp support degree and the actual first thresholds
+
+In the [archived Petersen-unit analogy](https://github.com/eliottcassidy2000/math/commit/d3fbc4af0cbf94e76812bd15f06c401478403b7a), the exact upper degree bound floor(n/3) comes from the disjointness of directed odd cycles. It is sharp at every order by taking an ordered join of floor(n/3) directed triangles and a transitive remainder. No cycle can cross an ordered cut, so the polynomial is (1+q)^floor(n/3).
+
+Thus the first variable coefficient occurs at order 3, not at the 10-arc order 5. The second coefficient first occurs at order 6. More generally using any number j<=floor(n/3) of triangle blocks and transitive padding supplies polynomials (1+q)^j. These are linearly independent (their highest degrees differ), so at fixed n the affine hull of attainable coefficient vectors has full dimension floor(n/3). This is a literal linear-information read, not an arcs-per-parameter conservation law. The Petersen graph still appears as the disjointness graph on the ten 2-subsets of five labels, a different set from the odd-cycle packings of the tournament.

@@ -1,0 +1,9 @@
+# S7: exact depth onset, exponential relative deficit
+
+[Archive S7](https://github.com/eliottcassidy2000/math/commit/2fec57d227b113cdc216d5cb03b3bf9e78260252) correctly observes that keeping at most d nontrivial permutation cycles is exact through n=3d+2. At n=3d+3 the unique missed type is r=d+1 triples, so the exact first additive error is 3r·2^[(3r²−r)/2]/(3^r r!). It is positive even though individual Burnside terms need not be integers.
+
+The archived factorial-over-exponential expression for the relative deficit is not a decay estimate. The correct equivalent is
+(n T(n)−P(n))/(n T(n)) ∼ (n−1)(n−2)·2^(−2n+4).
+Here T and P are unrooted and rooted tournament counts. To see this, write M=binom(n,2). Identity contributes 2^M/n! to T and zero to the deficit. The single 3-cycle loses 2n−4 edge-orbit freedoms; its contribution to the deficit divided by n·2^M/n! is exactly the displayed expression. Any other contributing permutation moves s≥5 sites, since only odd cycle lengths are allowed. All unordered pairs touching the moved support have orbit length at least three, because the permutation order is odd and none of these pairs is fixed. Thus the exponent loss is at least s(2n−s−1)/3, and there are at most n^s such permutations. For 5≤s≤n/2 the sum is bounded by a geometric series starting at n⁵·2^(−5(n/2−1/3)), exponentially smaller than the single-triple term. For s>n/2 the lost exponent is Ω(n²) and the total number is at most n!. The same estimates show T(n)∼2^M/n!.
+
+The [one-flip finite band](https://app.slack.com/archives/C0CR5PHT4LR/p1798290130343089) has a different kind of exact cutoff: its coverage does not bound the first missing squarefree core beyond the tested range. Likewise, a Gilbreath truncation needs a reason no new physically realized obstruction can enter after its cutoff; the cycle-size proof above works only because its omitted types carry a support-size certificate.

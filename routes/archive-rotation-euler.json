@@ -4211,9 +4211,13 @@
     {
       "session": "opus:2026-03-21:S97b",
       "path": "tournaments/march21-s97b-marked-score-flip.md"
+    },
+    {
+      "session": "opus:2026-03-21:S98",
+      "path": "tournaments/march21-s98-role-count-observer.md"
     }
   ],
-  "next": "732c8102d90e0d258d96726eba7221fe36c7fdd5",
+  "next": "32312c00792a6b4c621f50ec6161cf0484992234",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4234,7 +4238,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S98",
+  "next_session_id": "opus:2026-03-21:S98b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

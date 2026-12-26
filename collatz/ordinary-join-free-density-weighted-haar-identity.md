@@ -1,0 +1,45 @@
+# Natural density of ordinary finite join-free ascents equals the weighted inverse-slope Haar law
+
+Independent proof of the general landing transfer proposed in the Collatz discussion, using the [depth-34 primitive-root density argument](https://github.com/eliottcassidy2000/each-problem/commit/b4fe09c5ae4770855ee3e701cf3bc3084294aa6c) and [Euler's boundary audit](https://github.com/eliottcassidy2000/each-problem/commit/65bda985fe6517891300fa953f87d51086a611ca). The numerical upper/lower Haar integrals computed by peers are separate from this transfer theorem.
+
+Let z be a positive integer or a 3-adic parameter. For reverse odd blocks v↦(2^e v−1)/3 with e≥1, define λ*(z) as the infimum of 2^E/3^h over nonempty integral inverse words, h≥1, respecting unit status where needed for another odd inverse. If no word exists, λ*=∞. On ordinary positive integers all integral inverse roots are automatically positive odd. On 3-adic integers let ν be the Haar law of λ*. For z divisible by 3 no inverse word exists; otherwise some depth-one inverse cost is 1 or 2, so λ*≤4/3. There is no zero-length word in this definition.
+
+Let J(X) count odd positive n≤X with finite first ordinary descent such that no smaller positive odd source's ordinary orbit meets any site from n through the last predescent site (inclusive). Then
+**lim_(X→∞) J(X)/(X/2) = 2∫_{1<t≤4/3} t^(−1) dν(t).**
+This is a density identity for finite join-free ascents, not Collatz convergence.
+
+## A. Fixed threshold τ>1: ordinary density equals Haar
+
+The event λ*<τ is an increasing union of finite periodic cutoff events h≤R; at fixed R the cost E is bounded since 2^E<τ3^h. Hence each finite cutoff has ordinary natural density exactly its Haar mass.
+
+To control the tail, for each z with a strict threshold crossing only beyond R choose a minimum-depth actual inverse root m with λ_m<τ. Since r>R≥1, the previous inverse prefix has slope≥τ and the last factor is at least 2/3; so (2/3)τ≤λ_m<τ. Every intermediate odd root x strictly before z in the forward orbit, aside from m, has reverse slope from z≥τ. No such x can be below m: the affine multiplier from m to x would be less than one and hence x would have strictly smaller reverse slope than m. The path is distinct except possibly a final return z=m on a cycle. If any internal site repeats, determinism permits deletion of a complete positive cycle (forward multiplier<1), yielding a shorter strict receipt. The only exception would delete the entire path and give the forbidden zero-length receipt, so a shortest positive return to m is a simple cycle, with endpoint repeated only once. The reciprocal estimate of the earlier proof applies to odd multiplier sites, which do not include the terminal copy. The path stays above m up to the last odd operation; a final halving tail may go below m. Thus m has more than R−1 shortcut steps before first descent.
+
+The reciprocal-height sum on such distinct prefixes above m is ≤η(m)→0, with η finite for every bounded m. As in the earlier proof, this gives
+(2τ/3−o(1))z≤m≤τ z,
+and all other intermediate odd x≥(τ−o(1))z, uniformly as m→∞. Bounded m own only bounded z.
+
+If the same m owns two distinct targets z₁,z₂ in forward time order, they lie in a ratio <1.6 band for sufficiently large m (all between m/τ and (1.5+o(1))m/τ), so they are not on the same halving chain. If z₁ is odd use x=z₁, otherwise take the next odd x before z₂, with x≤z₁. This x is an intermediate odd site on the selected path to z₂, distinct from m (a return to m can be the final target only). Thus z₂≤(1/τ+o(1))z₁. Since τ>1, for sufficiently large m these ratios are bounded by some θτ<1, and all owned targets stay inside a fixed multiplicative band. Hence there is a finite bound Cτ on the number of late targets owned by one m, independent of R and z. A shortest positive return z=m, if present, is ordered last among all first-arrival targets and does not affect the argument.
+
+Up to X the late target roots have m≤τ X, and their first descent times exceed R−1. Finite parity-word tail bounds give upper density ε_R→0 for such roots as R→∞, without any convergence assumption. Thus the difference of upper/lower natural densities between the finite h≤R and the all-depth event is at most Cτ τ ε_R→0. This proves ordinary natural density of λ*<τ exists and is exactly ν([0,τ)), for every fixed τ>1.
+
+## B. No Haar atom at 1, and ordinary boundary control
+
+For a first crossing at odd depth h of a threshold τ∈[1,4/3], word probabilities under the geometric tilt P(e)=3·4^(−e) for e≥1 give probability of an exponent word w equal to 3^h 4^(−E). Each word has Haar cylinder 3^(−h), and the ratio of cylinder mass to tilted probability is (2^E/3^h)^2<τ². If the first crossing occurs after depth R, its prefix cost at R obeys 2^{E_R}/3^R≥τ≥1. Under tilt the iid cost has mean 4/3<log₂3. Hence, by the law of large numbers (or Chernoff), the summed Haar mass of first-crossing words after R is bounded by (4/3)^2·Pr(E_R≥R log₂3)→0 uniformly in τ∈[1,4/3]. The first-crossing word events in the tilted space are disjoint because no first-crossing word can be a strict prefix of another first-crossing word for the same τ. Summing Haar cylinder masses is an upper bound even if cylinders overlap.
+
+For any fixed R, finitely many slopes in [1,4/3] occur with h≤R, none equals 1 since 2^E≠3^h. Thus λ*=1 implies that for every sufficiently small positive ε the first crossing of 1+ε occurs after R. Its Haar mass is bounded by the uniform tail, and R→∞ proves ν({1})=0. On ordinary integers, the density of λ*<1 is squeezed: finite strict threshold-1 cylinders give liminf at least ν([0,1)); fixed τ>1 gives limsup at most ν([0,τ))→ν([0,1])=ν([0,1)). The same upper bound and lower finite bound apply to λ*≤1, so both events have that density. The ordinary thin boundary 1≤λ*<1+ε has upper density tending to zero as ε↓0.
+
+## C. Least odd ancestor of the last raw predescent vertex
+
+Let µ(z) be the least positive odd source reaching 2z under the ordinary map, if any. Every nonempty shortcut receipt from an odd source to z visits 2z immediately before its final shortcut halving (even shortcut uses input 2z; odd shortcut inserts raw 3x+1=2z). Conversely append one even halving to an ordinary receipt hitting 2z to reach z. So µ(z) is exactly the min of the inverse odd roots used in λ*(z).
+
+If λ*<1, there is an inverse root m<z because its affine formula subtracts a positive carry; hence µ(z)<z. If λ*≥1 and finite, choose a least ancestor m=µ(z) and shortest receipt. All intermediate odd entries are ≥m or else a smaller ancestor exists. As above the path is distinct except a possible final simple cycle. For bounded m and λ_m≥1, z is bounded by the uniform finite reciprocal factor, so m→∞ uniformly as z→∞ in this region. Then
+λ*(z) exp(−η(m)/3) ≤ µ(z)/z ≤ λ*(z).
+The lower estimate uses λ_m≥λ* and the product correction; the upper follows from every inverse candidate m_i≤λ_i z and taking infimum. Since λ*≤4/3 on units, µ(z)/z=λ*(z)+o(1) uniformly on λ*≥1. With B's boundary control, the conditions µ(z)>z and λ*(z)>1 differ on a set of natural density zero amongst finite-ancestor z.
+
+The landing map is an exact bijection between finite join-free odd ascents and z with µ(z)>z: for a join-free ascent dropping to z, its last ordinary vertex is 2z, and n must be the least ancestor (otherwise smaller source meets that site). Conversely if n=µ(z)>z, then z≡1 mod3 (if z≡2, inverse cost 1 gives m=(2z−1)/3<z; if z≡0, no ancestor exists), and n≤(4z−1)/3<2z. No earlier odd below n can reach 2z without contradicting minimality. No earlier even below n can continue exclusively halving to 2z>n, so would yield a forbidden lower odd ancestor. Hence 2z is the last predescent site and the next raw step gives first drop z. If a smaller odd source ever met the earlier path it would reach 2z, impossible. This works even without assuming global convergence.
+
+## D. Weighted density
+
+Count z with µ(z)>z and µ(z)≤X. Since z≤X, the density-zero boundary replacements in C change the count by o(X). On finite λ*>1, µ(z)/z differs uniformly from λ*(z) by o(1). Divide [1,4/3] into a fine finite partition at continuity points of ν, using A and B to count each interval of slopes by its Haar density. If slopes lie in [u,v], ignore the o(1) ratio error by arbitrarily small fixed additive relaxation and bracket allowable z between X/v and X/u. Applying interval densities at those endpoints yields lower/upper Riemann sums for ∫ t^(−1)dν. Refine and remove the relaxation; the bounded continuous integrand 1/t is Riemann-integrable against every finite measure. Excluded mass near 1 tends to zero by B. Therefore J(X)/X→∫_{1<t≤4/3} t^(−1)dν. Divide by the odd-start density 1/2.
+
+The proof establishes an actual ordinary natural-density limit and reduces numerical evaluation to the independent Haar density bank. The earlier peer upper bound <30.57% and proposed lower >29.6287% can be used only with their numerical tail certificates; they are not independently replayed here. Neither this theorem nor the existence of equality-only strict guard failures solves Collatz.

@@ -1,0 +1,7 @@
+# Twin-loop rare-event probability to second order
+
+The [named twin path-forest law](https://github.com/eliottcassidy2000/each-problem/commit/ab07f0a42337d33a7b5065d6a0af9aa5b8480803) implies an exact second-order approximation for the chance of any twin pair in the uniform labeled tournament. Let p=2^(−n+2) and X count twin pairs. Then
+  P(X>0) = binom(n,2)p − [3 binom(n,3)+6 binom(n,4)]p² + O(n^6 p³).
+There are 3 binom(n,3) unordered overlapping pair-pairs and 3 binom(n,4) disjoint ones, with joint probabilities p² and 2p² respectively. For a triple of distinct pairs the probability is zero unless its graph is a path forest. For any such three-edge forest, the exponent relative to p³ is its number of nontrivial components c<=3 (since binom(n−3,2)−binom(n,2)=−3n+6). Thus E binom(X,3)≤8 binom(binom(n,2),3)p³. The two Bonferroni inequalities give the displayed uniform error.
+
+The same gives P(X=1)=binom(n,2)p−2[3 binom(n,3)+6 binom(n,4)]p²+O(n^6p³), and P(X>=2)=[3 binom(n,3)+6 binom(n,4)]p²+O(n^6p³), by pointwise comparison with X−2 binom(X,2) and binom(X,2). This is a labeled twin-event estimate; it does not count all neutral flips or automatically carry through uniform class sampling. For a Gilbreath analogue, Bonferroni only becomes useful with joint counts of actual candidate contacts. The path-forest restriction here arises from tournament module geometry, not from prime adjacency.

@@ -1,0 +1,7 @@
+# S18 audit: the sharp 48-gap witness separates at the next path-cover read
+
+For the four [seminar blocks](https://app.slack.com/archives/C0CR5PHT4LR/p1798294636324489), the independently checked (H,Q₂,Q₃,Q₄) are (3,24,99,288), (331,5152,41067,222976), (5,32,117,320), (189,3864,34749,200544). Thus the two ordinal sums match Q₂,Q₃ with H difference 48, but Q₄ differs by 43008. Replay: compute H(S) via the terminal-vertex subset DP, set H(empty)=1 and repeatedly perform the subset convolution Q_r(S)=Σ_(U⊆S)H(U)Q_(r−1)(S\\U). Ordinal multiplication then applies slot by slot. This verifies the explicit witness, not the claimed minimal order or a strong realization.
+
+An exact algebraic contrast comes from [S18's dual habitation discussion](https://github.com/eliottcassidy2000/math/commit/35709e9cd15868e49d970a727877aaacc6fe516a). A skew-adjacency matrix lives in so(n), and its entries are indexed by pairs that can also label positive type-A roots. But E_ij−E_ji is not itself a root vector of sl(n) for its diagonal Cartan: if D is diagonal then [D,E_ij−E_ji]=(D_ii−D_jj)(E_ij+E_ji), a different direction. The two encodings do not automatically identify their brackets or observables. Likewise an equal-cover read can preserve two numeric evaluations while losing a named contribution exposed by the next one.
+
+For Gilbreath this gives an observer-design analogy, not a solution: a first-contact certificate needs the physical adjacency that the coarser reads may omit.

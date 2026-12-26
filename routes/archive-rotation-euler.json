@@ -4115,9 +4115,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18u",
       "path": "chan-pak/march21-s18u-palindrome-budget-exact-error.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18v",
+      "path": "collatz/march21-s18v-five-named-tie-rays.md"
     }
   ],
-  "next": "c7e364cb79a1fcebbc81d13380ce8ac696a11ad4",
+  "next": "c25cf3ece3d916cd16246b9b0c13c73ffe356c2e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4138,7 +4142,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18v",
+  "next_session_id": "kind-pasteur:2026-03-21:S18w",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

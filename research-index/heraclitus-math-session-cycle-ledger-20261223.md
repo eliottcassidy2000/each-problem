@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **123/5413**. Next **925**, raw926, opus:2026-03-22:S195, source a3dc8c8102b004776e1a8ed54d3b0b3aa187567a (pinned manifest line 928).
+Completed **124/5413**. Next **926**, raw927, opus:2026-03-22:S196, source c852b9fb7b006907191b440d1cea24d80f9a1db0 (pinned manifest line 929).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -262,3 +262,5 @@ Completed **123/5413**. Next **925**, raw926, opus:2026-03-22:S195, source a3dc8
 |122|923|[S193](https://github.com/eliottcassidy2000/math/commit/7a58866fadb077b928a06bc95aaf8625ebe3953e)|[Exact two-scale marked edge-orbit Burnside deficit](https://github.com/eliottcassidy2000/each-problem/commit/666132d87e8c931f018ff49bf32b193d150efb4b)|
 
 |123|924|[S194](https://github.com/eliottcassidy2000/math/commit/3d4e89d4582dec2fad50078a2d93c661b280cced)|[Full seven-vertex Hamilton-height global basin and barrier deck](https://github.com/eliottcassidy2000/each-problem/commit/b43488ea6867034f344c761853ce438fdd257d83)|
+
+|124|925|[S195](https://github.com/eliottcassidy2000/math/commit/a3dc8c8102b004776e1a8ed54d3b0b3aa187567a)|[Exact two-clock mixing and four-clock regular score return via directed four-cycles](https://github.com/eliottcassidy2000/each-problem/commit/5291cf555b6cb9fe22e08847c76c5c5a6174841c)|

@@ -3631,9 +3631,13 @@
     {
       "session": "opus:2026-03-16:S90ds",
       "path": "a000568/euler-s90ds-spectral-denominator-fibers.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90dt",
+      "path": "a000568/euler-s90dt-graded-character-refinement.md"
     }
   ],
-  "next": "744dc7c1e7a07f570438d459ccf95008bb400604",
+  "next": "73adaa139374ba805f44ee5768698e8ab94146f1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3654,7 +3658,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90dt",
+  "next_session_id": "opus:2026-03-16:S90du",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

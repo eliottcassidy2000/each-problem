@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 262,
+  "next_index": 263,
   "completed": [
     {
       "index": 5227,
@@ -2697,6 +2697,12 @@
       "id": "kind-pasteur:2026-03-14:S93",
       "commit": "4e94c524b667a6eaffabbd73a8c5256c00829e0f",
       "path": "research/tournaments/hardy-archive-0448-rational-fugacity-27-100-collision.md"
+    },
+    {
+      "index": 262,
+      "id": "kind-pasteur:2026-03-14:S94",
+      "commit": "1cbeaf052833e4bcfcf16ba59be0b0d1c61811c0",
+      "path": "research/tournaments/hardy-archive-0449-cyclotomic-degree-no-cubic-wall.md"
     }
   ],
   "initial_manifest": {

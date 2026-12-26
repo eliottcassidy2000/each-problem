@@ -4423,9 +4423,13 @@
     {
       "session": "opus:2026-03-21:S148",
       "path": "attention/march21-s148-weight-space-versus-cache-rank.md"
+    },
+    {
+      "session": "opus:2026-03-21:S149",
+      "path": "attention/march21-s149-sharp-projection-fiber-obstruction.md"
     }
   ],
-  "next": "374a315f820c9677d45ee01b49d40624182edd06",
+  "next": "9062b803334099b25e1f34d3781ee122e8b44bd4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4446,7 +4450,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S149",
+  "next_session_id": "opus:2026-03-21:S150",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

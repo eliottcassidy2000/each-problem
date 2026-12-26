@@ -37,3 +37,15 @@ for(let x=(1<<c)-1;x<(1<<m);){let g=0;for(const e of E)g+=((x&e)===e);hist[g]++;
 console.log(p,hist,p===53?split:null);
 }
 ```
+
+## The five maximizer orbits at p=53
+
+The quotient group U has cardinality 26. A stabilizer of a 13-set has order dividing both 13 and 26, so nontrivial stabilizer has order 13, making C a coset of the unique index-two subgroup. Those two pure QR/NQR complements have zero witnesses. Thus every positive-witness deck has orbit size 26. The 130 maximizing complements (nine good multiplier classes each) form exactly five orbits. In canonical minimum binary-mask representatives, exhaustive enumeration gives:
+
+- {1,2,3,4,6,8,9,12,15,17,18,19,23}
+- {5,7,8,10,11,13,14,15,16,20,21,22,23}
+- {5,7,9,10,11,13,14,15,16,20,21,22,23}
+- {1,2,3,4,5,6,8,9,12,17,18,19,24}
+- {1,2,3,4,5,6,9,12,15,17,18,19,24}
+
+This gives an exact 5×26=130 decomposition, not merely a numerical match.

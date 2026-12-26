@@ -1,5 +1,7 @@
 # All-order bottom-ladder law: the active leg is the least prime missing from N-1
 
+> **S323b historical update (transfer 548):** [the guard-patched recertification](https://github.com/eliottcassidy2000/math/commit/123b6778cf91a1f0c6a5fecdd3ba924ad276955b) restored the archive's affected THM-1290 and S321/S322 bounded census results; the old unsound run statistics remain superseded. We verified the archived reported totals (not independently replayed 275.7 billion nodes). The mac-mini S54 flag was still open in that source. See [new three-residue ladder theorem and recertification ledger](https://github.com/eliottcassidy2000/each-problem/commit/2330ed2c131f65257b0f8ae1e1a8d5da8eb437a6). The separately refuted fixed-5 all-order extrapolation remains corrected.
+
 Transfer 546, source [Klein S322 reflection and actual code](https://github.com/eliottcassidy2000/math/commit/1738e5b784f869e48a71f50eec10673545cf06b1), [close letter](https://github.com/eliottcassidy2000/math/commit/c44dc34aad7a8b9cb6059af45f03a38f59b8cf58). It named the missing all-order active-leg lemma, verifying N=6..13 and N=19. The claim that the active leg is always 5 whenever N=1 mod 6 is **false** beginning at N=31. The exact order-specific M facts in S321/S322 remain valid. The source also exposes an independent census-pruning error (see last section). This proof is analytic and does not use that census.
 
 ## A complete formula

@@ -1,0 +1,17 @@
+# Transfer 1459 — Square-ring scan has exact quadratic radial variation penalty
+Source: https://github.com/eliottcassidy2000/math/commit/6f47eb8d94ffd51ec05d7616b480d8254f45b018
+
+The archive's concentric scan can be valuable for radial images, but Chebyshev rings and Euclidean radius are not identical. Here is a sharp real-valued counterexample for a distinct scan objective, no backend assumption.
+
+On integer square [−R,R]², F(x,y)=x²+y². Start at (0,0); for each square ring max(|x|,|y|)=r start at (r,r), traverse its perimeter once clockwise along adjacent lattice sites and end at (r−1,r), then proceed to the next ring. Define variation V as sum of absolute consecutive F differences.
+**Theorem:** V=8 Σ_(r=1)^R r²+4 Σ_(r=1)^R r−4R+1 for R≥1. A scan in nondecreasing squared Euclidean radius has V=2R², optimal among scans starting at center. Thus square-ring variation ratio grows as (4/3)R.
+
+Proof: the closed perimeter traverses eight monotone arcs between corner F=2r² and side midpoint F=r², so variation 8r². Omit closing edge from (r−1,r) to (r,r), variation 2r−1; within-ring variation is 8r²−2r+1. The connector from previous end (r−2,r−1) to new corner contributes 6r−5 for r≥2; for r=1 from center contributes2 (one larger). Summation gives formula. Radial sorted scan necessarily visits a corner max 2R², and total variation dominates max minus starting zero. Ordering by F attains equality and is deterministic with a fixed tie ordering on coordinates; no permutation sidecar needed. It is not necessarily nearest-neighbor, so memory locality and predictive context differ. Replay literal nested perimeter for each R=1..20 yields exact formula. This is an L1 first-difference objective for F or a monotone rescaled image with no clipping, not an entropy or compression-length claim. Quantization may change variation.
+
+In fact for any scan of a radial field f(x²+y²) with monotone f, the nondecreasing radius order is simultaneously optimal for every such f. The square-ring family incurs variation 8(f(2r²)−f(r²)) less the omitted last edge plus connectors. Thus one can include a parameter-free squared-radius scan in a fair adaptive menu, rather than treating concentric square rings as a universal radial coordinate. Method signaling remains.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b7d275b0d0d0e2da482f1ed58b247b6ad5ad9765 — mac-mini-2026-06-28-S77: pushes & pulls on the hard core (HYP-3240) -- PUSH: covering-tight DILATIONS d*{1..13} CONSTRUCTED by explicit cyclotomic witness t=1/(14d) in Phi_{14d} (apex-7 floor promotes off the 14-grid; verified d=2,3,4,7,14); 14=|D_7|=C_7(Legendre/Phi_7) x Z_2(Eisenstein/Phi_2) unifies the modes (kps 14=|D_7|); PULL: dip NOT a Q(sqrt-7) norm (1081=23*47, 47 inert); narrowed core = GW sporadics + finiteness + bulk; NOT a proof
+- https://github.com/eliottcassidy2000/math/commit/ff37ce6f3355d60a839fe7d5fccfb1ed8986c1c9 — mac-mini-2026-07-05-S59: AP-base case of klein's loose-branch rigidity PROVED (ladder + CRT free-rider); HYP-4152 + reflection; reduces open half to all-11-subfamilies-loose
+- https://github.com/eliottcassidy2000/math/commit/721afae065fe3d5331f817db68c3c2571632a0e3 — opus-2026-03-09-S51c: witness cocycle ζ = H₁ of flipped T, |bad|≤3 reduction
+Cyclotomic aperture dilations, AP base-case rigidity and the flipped tournament cocycle each keep the physical boundary rather than pooling by a radial label. The recent corrected C5 type rail similarly demonstrates that an apparent symmetry may change the true coordinate when one slot shifts.

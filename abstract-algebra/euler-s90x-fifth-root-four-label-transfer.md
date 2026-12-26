@@ -1,0 +1,7 @@
+# S90x: fifth-root data has four labels, with a literal golden transfer
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/0283b396f19398a22523ce9a042749d2840a74ba) identifies the fifth-root Jones setting with level three but then includes spin 2, treating it as five labels. In the unitary SU(2)_3 theory the labels are 0,1,2,3 in doubled-spin notation (see [Wang's Jones theory treatment](https://web.math.ucsb.edu/~zhenghwa/data/course/cbms.pdf#page=35)). The two-label Fibonacci sector keeps labels 0 and 2. A fifth root, a set of five Platonic solids, and four level-three labels are three different counts.
+
+Fusion by the fundamental label on the whole four-state sector is the adjacency matrix P of the path 0–1–2–3. By sine modes its eigenvalues are 2cos(jπ/5), j=1,2,3,4, i.e. ±φ and ±φ^−1. At even times, two-step return to the even labels has transfer matrix [[1,1],[1,2]], the square of the Fibonacci matrix in the convention [[0,1],[1,1]]. Thus (P^(2m))_(0,0)=F_(2m−1) for m>=1, and odd-time return vanishes. This is a literal path-count bridge with named endpoints; it does not identify the braid group representation with the finite icosahedral rotation group.
+
+Compare [the marked extreme-port compiler](https://app.slack.com/archives/C0CR5PHT4LR/p1798286244860089): both are exact finite transfers once the relevant endpoints are fixed, but their spectra and composition rules are different. Neither determines a physical Gilbreath contact.

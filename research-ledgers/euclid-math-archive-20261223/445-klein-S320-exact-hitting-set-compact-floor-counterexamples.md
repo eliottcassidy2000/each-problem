@@ -52,3 +52,6 @@ function trial(n,B){
 for(let [n,B]of [[9,32],[10,32],[11,32],[12,56],[13,56],[14,56]])console.log(trial(n,B));
 ```
 This is an actual improvement over the dense-core random sampler and over the prior fixed small boxes. Exact masks rather than total moments drive the branch. The actual compact-floor conjecture at n14 remains open, and the earlier [explicit strict-gap bound](https://github.com/eliottcassidy2000/each-problem/commit/0410bfb73c6175d507db8d96dec9f554b8f5d4e4) is much larger than this box. No unrestricted LRC proof.
+
+## Attribution correction after reading the next chronological session
+[Klein S321](https://github.com/eliottcassidy2000/math/commit/2369b89e356c5ecd90cf5b21c3d6b6fe6f653708) already found exactly the displayed n10 board and the first n11 board by witness-first search. They are independent rediscoveries here, not new historical discoveries. The second n11 board and complete B32/B56 hitting-set certificates are the added work. The next transfer extends the finite n12 cutoff beyond B56.

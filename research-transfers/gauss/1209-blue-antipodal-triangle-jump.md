@@ -1,0 +1,17 @@
+# Transfer 1209 — exact blue antipodal triangle transport
+
+Source: https://github.com/eliottcassidy2000/math/commit/7eca1f381cc3d482f6d8bea7efb72af5273388f3, Opus March 22 S165. Fix the path 0->1->...->n-1. Reflect non-base arcs by (i,j)->(n-1-j,n-1-i), i<j. A grid-symmetric assignment gives an anti-involution reversing this path. The flip complements every non-base bit and leaves the path arcs fixed.
+
+Theorem. For ANY path tiling, the change in cyclic triangle count under flip is d_0-d_(n-1)-1, with d the old named outdegrees. For a symmetric tiling it is exactly 2d_0-n. Let g=floor((n-1)^2/4) be the number of reflection orbits. On uniformly weighted symmetric tilings the jump distribution is
+  Delta=2B-(n-2), B~Bin(n-2,1/2),
+and the exact number of directed tilings with jump 2k-(n-2) is 2^(g-(n-2))*binom(n-2,k) for n>=3 (at n=3 exponent zero). The resulting weighted directed blue edge ledger has mean 0, variance n-2, maximal jump n-2, and jump-zero mass zero at odd order and 2^(-(n-2))*binom(n-2,(n-2)/2) at even order. Jump-zero does not imply an isomorphism loop.
+
+Proof. Flip is converse followed by reversal of all n-1 path edges together. All internal vertices have one incoming and one outgoing path edge and their converse scores do not change; endpoints have score adjustments +1,-1. Use c3=binom(n,3)-sum_i binom(d_i,2). Subtract the converse triangle count (equal to the original), which yields d_0-d_(n-1)-1. Grid symmetry gives d_(n-1)=n-1-d_0. The n-2 non-base arcs from 0 belong to distinct reflection orbits: their mirrors have endpoint n-1, and only the corner arc is fixed. Therefore d_0=1+B under independent fair orbit bits. Count assignments by choosing k of these orbits then arbitrary choices for the rest. This proves the distribution and parity alternation on every odd-order blue skeleton even if quotienting identifies tilings. At even order it explicitly quantifies the zero-height edge bank, without claiming self-loop counts.
+
+Exact replay: generate reflection orbits, assign each one a bit, compute both score vectors, and compare the difference of sums of binomial(score,2) with 2*d_0-n. At n=3..9 the number of checks is 2,4,16,64,512,4096,65536. At n=9 jump histogram at -7,-5,-3,-1,1,3,5,7 is 512,3584,10752,17920,17920,10752,3584,512. At n=8 the zero-jump count is 1280. These are directed physical tiling counts, not uniform isomorphism-class probabilities.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/73865e68965f7ef3a39e2aa61f4297b4f925627f — mac-mini-2026-07-01-S84: HYP-3809 conjecture atlas + reflection + SESSION-LOG (parity = complement-mirror fixed-point count; structure=constraint under-determined; twin-pairing)
+- https://github.com/eliottcassidy2000/math/commit/0f0d856e1272960fe83eb1fdc6cb478d060806e5 — opus-2026-03-21-S153: deep modular structures — CRT channels, H mod p obstructions, ord_p(2) distinguishes tournament primes, two modular meanings unified
+- https://github.com/eliottcassidy2000/math/commit/983768efde8483643fc3c6ba488eee04622ebd2d — opus-2026-10-26-S58: close - session letter (THM-4800/4801, HYP-9410, audit MISTAKE-673)
+The parity and CRT rails give different information from the exact endpoint ledger. Parmenides' score-word conditional rank https://github.com/eliottcassidy2000/each-problem/commit/d9bd644053c9a7aad8967eb1895ac56e0beda10b likewise retains names lost in a projection. Here the endpoint score alone does read the full jump, but still not the target isomorphism class or Hamilton count.

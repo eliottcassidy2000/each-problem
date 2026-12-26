@@ -1,0 +1,15 @@
+# Repeated probes do not improve the adaptive one-error identity budget
+
+Companion to [S170 balanced holonomy probe bounds](https://github.com/eliottcassidy2000/each-problem/commit/28c5e289ce26dc0722db10e44e1ca8c2dbde10f3). There repeated lower-index reads were excluded; here they are allowed, including distinct physical signed units having the same lower index. On promised balanced returns h in the extended binary Hamming code on M=2^d points, even an adaptive identity-versus-nonidentity test with one adversarial wrong read still requires M-1 probes in the worst case. Sufficiency is the original distinct-coordinate correction bank. No general Cayley–Dickson transport or arbitrary-noise assertion.
+
+Follow the all-zero transcript of an adaptive algorithm and let T be the set of never-read lower indices, t=|T|. For correctness under one error, no nonzero codeword can have total weighted read weight <=1; weights are the number of reads at each coordinate. In particular no nonzero codeword is supported in T. Since the extended Hamming parity checks are the column vectors (1,y), this means the vectors for y in T are independent, i.e. T is affinely independent.
+
+For every triple of distinct a,b,c in T, its fourth in the affine plane is z=a+b+c. It is outside T by independence. The plane's codeword is zero at every queried coordinate except z, so z must have been read at least twice. The fourth points of distinct unordered triples of T are distinct: a collision would give a nonempty even-cardinality dependence among the columns of T. Hence the all-zero transcript has at least
+M-t+binom(t,3)
+reads. Its minimum over integers t>=0 is M-2, attained only at t=2 or t=3.
+
+Suppose worst-case budget were M-2. The all-zero branch must have exactly M-2 reads. If t=2, all read coordinates have been read once. If t=3, the sole repeated location is z=sum_(a in T) a, read exactly twice; all others not in T are read once. Now change only the very last response on that branch to 1. The same sequence of queries occurs up to and including that response. The budget is exhausted, so the algorithm must answer identity on this transcript, which identity can realize with one error.
+
+But in the t=2 case, with T={a,b} and last queried y, the nonzero codeword of {a,b,y,a+b+y} realizes the transcript with only the reading of a+b+y erroneous. In the t=3 case, if the last query is the repeated z, use the codeword of T union {z}: its earlier z reading is the sole error. If the last query is y!=z, take any two a,b in T. The fourth w=a+b+y is not in T (otherwise y=z) and is not z (otherwise y is the third member of T). Hence it was read only once, and the flat {a,b,y,w} realizes the transcript with its w reading erroneous. In every case a promised nonzero defect and the identity produce exactly the same adaptive transcript under at most one error. Contradiction.
+
+Consequently even using repeated visits or different copies of the same lower-index sign, M-1 probes are needed. The two codewords in the ambiguity correspond to actual promised sign functions (S170's affine-flat commutators), not formal vectors lying outside the transport group.

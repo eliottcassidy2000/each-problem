@@ -4203,9 +4203,13 @@
     {
       "session": "opus:2026-03-21:S96",
       "path": "tournaments/march21-s96-spectral-zeta-rigidity.md"
+    },
+    {
+      "session": "opus:2026-03-21:S97",
+      "path": "tournaments/march21-s97-golden-rapidity-identity.md"
     }
   ],
-  "next": "3eec17bd98a1f74f2816dd973f8a7b662e4449bb",
+  "next": "12de24f9d0d44d083644bb8d4d8cb7e560ff475d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4226,7 +4230,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S97",
+  "next_session_id": "opus:2026-03-21:S97b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

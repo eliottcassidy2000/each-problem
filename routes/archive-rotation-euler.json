@@ -3763,9 +3763,13 @@
     {
       "session": "opus:2026-03-17:S91a",
       "path": "tournament-tiling/euler-s91a-crt-numerator-sign-audit.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91c",
+      "path": "abstract-algebra/euler-s91c-dense-rapidity-group.md"
     }
   ],
-  "next": "8116d71fde0779d5c2d518fffce9bd4d7fd02e78",
+  "next": "1402defccec269f7f45f9ecc2e0116076ad39573",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3786,7 +3790,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91c",
+  "next_session_id": "opus:2026-03-17:S91d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,3 @@
+# Chronological checkpoint 809–811: width-two score fibers
+
+Read [the pinned shared manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv#L811-L813). Entries 809–811 are S20as/S20at/S20au. Earlier transfers audited scoring and repaired the band decoder; this transfer proves the exact maximum fiber size, all maximizing named headers, and the exact constrained Hamming-Bayes regret. [Proof and source crosswalk](https://github.com/eliottcassidy2000/each-problem/commit/99e9da35b9bf57831195fd7aad429efc18b7e06b). Next manifest index: **812**.

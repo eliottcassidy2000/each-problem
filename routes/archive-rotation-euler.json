@@ -4179,9 +4179,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S19k",
       "path": "tournaments/march21-s19k-crt-collision-scope.md"
+    },
+    {
+      "session": "opus:2026-03-21:S93",
+      "path": "tournaments/march21-s93-cartan-bracket-scope.md"
     }
   ],
-  "next": "fa3186cf9aa400c8c0d5071cb479974e4ed74601",
+  "next": "82195bf9ea49fdb2b7d25e7d817bca653d851b19",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4202,7 +4206,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S93",
+  "next_session_id": "opus:2026-03-21:S94",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

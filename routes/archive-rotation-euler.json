@@ -4079,9 +4079,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18l",
       "path": "collatz/march21-s18l-closed-avoidance-and-positive-integers.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18m",
+      "path": "tournaments/march21-s18m-top-walsh-and-weighted-packings.md"
     }
   ],
-  "next": "497fad88b999d9e491d91cb1c1ec4a9e8d5d838f",
+  "next": "70eba323f25df04a74927e248e9a21754b98296f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4102,7 +4106,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18m",
+  "next_session_id": "kind-pasteur:2026-03-21:S18n",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

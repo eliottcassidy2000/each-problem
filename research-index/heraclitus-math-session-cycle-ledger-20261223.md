@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **132/5413**. Next **934**, raw935, opus:2026-03-22:S204, source 8f310e67456c0860da4036365dd0eb04fa032c12 (pinned manifest line 937).
+Completed **133/5413**. Next **935**, raw936, opus:2026-03-22:S205, source e2da65ab3629ad2d4082b25aa88261a728b98231 (pinned manifest line 938).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -280,3 +280,5 @@ Completed **132/5413**. Next **934**, raw935, opus:2026-03-22:S204, source 8f310
 |131|932|[S202](https://github.com/eliottcassidy2000/math/commit/04223af50cca998c5608fabf4973cda7cb2daef4)|[Named permutohedron fixed-defect quartic shore coupling](https://github.com/eliottcassidy2000/each-problem/commit/fccd3cbc0bafe26701f222ac5bc7ec3ccb8c1293)|
 
 |132|933|[S203](https://github.com/eliottcassidy2000/math/commit/fc40314e91c29f80b27caa3600af00f9f89a0237)|[Corrected cyclic quotient and exact transitive-triple relabel distance](https://github.com/eliottcassidy2000/each-problem/commit/f6aec19a034341c3441fb0d9121ed37cadcac403)|
+
+|133|934|[S204](https://github.com/eliottcassidy2000/math/commit/8f310e67456c0860da4036365dd0eb04fa032c12)|[Exact orientable genus two and named Hamiltonian reversal census](https://github.com/eliottcassidy2000/each-problem/commit/e4bffb30f4bbb2e65a01d27c342311bc0a90a4e6)|

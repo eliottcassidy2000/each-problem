@@ -4095,9 +4095,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18p",
       "path": "chan-pak/march21-s18p-reflected-cluster-budget.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18q",
+      "path": "linear-recurrences/march21-s18q-knacci-axis-speed.md"
     }
   ],
-  "next": "b414d69b5156468a7e34297940be5c2eb83c9ba5",
+  "next": "f13d381f33a8731840259ceea3ff07a635936e3a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4118,7 +4122,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18q",
+  "next_session_id": "kind-pasteur:2026-03-21:S18r",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

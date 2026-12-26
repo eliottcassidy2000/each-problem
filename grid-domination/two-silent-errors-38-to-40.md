@@ -1,0 +1,11 @@
+# Two silent errors: 38–40 adaptive grid-phase reads
+
+This uses the same 184 phases and radius-eight physical query sites as the [one-error decoder](https://github.com/eliottcassidy2000/each-problem/commit/0614d0a9e6e82fa83b11ff0ef822227890381771). An arbitrary site covers 16 out of 184 phase labels. Follow 33 zero replies. Let a,b,c be the numbers of phases with zero, one, and two disagreements. The 528 incidences give 3a+2b+c>=24. This ensures the prefix is feasible. A 37-read policy would have only 4 questions left, allowing at most 16 transcripts against a requirement of 11a+5b+c>=24. The number for one phase counts all choices of its remaining error positions; even in an adaptive tree these produce distinct transcript strings. Therefore at least 38 reads are necessary, even with arbitrary locations and rereads. With five further reads, feasibility implies 16a+6b+c<=32, so a=0,b<=2. This is a restriction, not a proof that 38 is impossible.
+
+An upper policy can use 40 distinct queried sites. Enumerate the 145 lattice points |x|+|y|<=8 lexicographically. Phase i has orientation floor(i/46) corresponding to x+7y,x−7y,y+7x,y−7x in that order, and translation i mod46. The answer is one if orientation−translation mod46 belongs to {0,7,14,21}. Track candidate phase labels at disagreement counts e=0,1,2. With r remaining reads, for each unused physical question branch q, update each candidate's disagreement count and drop if it exceeds 2. The branch score is (1+(r−1)+binom(r−1,2))*|L0|+r*|L1|+|L2| after the update. Select a site minimizing maximum branch score. Break ties by this fixed order:
+```js
+const order=Array.from({length:145},(_,i)=>i); let s=4*112819;
+for(let i=144;i>0;i--){s^=s<<13; s^=s>>>17; s^=s<<5;
+ const j=(s>>>0)%(i+1); [order[i],order[j]]=[order[j],order[i]];}
+```
+Stop on a singleton phase. At start take r=40 and L0 all phases. The first ten priority indices are 57,106,45,32,69,5,13,71,116,7. Independently traverse both feasible reply branches at each step, marking the selected site used for that branch and removing it on backtracking. There are 24807 leaves, all singletons, of which 12 occur at depth 40. Thus the adaptive range is rigorously 38–40, not known exact. No path uses a site twice.

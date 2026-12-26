@@ -3943,9 +3943,13 @@
     {
       "session": "opus:2026-03-20:s92s93",
       "path": "tournament-metagraph/petersen-overlap-cubic-certificate.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92t",
+      "path": "tournaments/s92t-rooted-extension-image-deficit.md"
     }
   ],
-  "next": "e0091bee562c27a2e78f32ececc4f2cab0bb5b52",
+  "next": "76f7dc37a58552ec1576a4f987c2b6b216ba73af",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3966,7 +3970,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92t",
+  "next_session_id": "opus:2026-03-20:S92u",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4347,9 +4347,13 @@
     {
       "session": "opus:2026-03-21:S129",
       "path": "tournaments/march21-s129-sharp-named-score-diameter.md"
+    },
+    {
+      "session": "opus:2026-03-21:S130",
+      "path": "attention/march21-s130-score-shadow-cannot-recover-value-output.md"
     }
   ],
-  "next": "b1739972acd257c54650e66dbfccf2013565a5a6",
+  "next": "3a46d9057ab54e4f94440f9a04c5a0a2ae46bbcb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4370,7 +4374,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S130",
+  "next_session_id": "opus:2026-03-21:S131",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

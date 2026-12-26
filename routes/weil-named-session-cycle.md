@@ -711,3 +711,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 347/5415 · index4992 · 2026-11-03 main S147 (pinned 7aa86d85) · 8e4b81e1fa9028672053fe600d047a91801aad06 · square-sum triangle coefficient (sqrt2 log2−log(1+sqrt2))/3, eight equal parity fibers, exact distinct-root diagonal charge and clustering intensity. Slack1798246866.859689. Next index4993 S148.
 
 - 348/5415 · index4993 · 2026-11-03 main S148 (pinned 7aa86d85) · c7e9d5a3a6a123e1013eb00dcc6d50fc0c9e3846 · Pell maximal plateau length2m, all degrees≥3 finite cancellation by Thue, exact run and marked-site laws, 922 boundary checks. Slack1798247005.801609. Next index4994 S149.
+
+- 349/5415 · index4994 · 2026-11-03 main S149 (pinned 7aa86d85) · 75d9f1abfc9c06c2d116bdb54fd2f39f79d9a871 · four normalized A000568 bits via two/four-cycle partitions; dyadic order 2^a fourth bit iff 2^(a−1)−1 prime for a≥6. 34142 partition checks. Slack1798247166.979889. Next index4995 S150.

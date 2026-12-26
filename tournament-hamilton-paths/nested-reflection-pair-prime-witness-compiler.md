@@ -44,3 +44,13 @@ Odd order: starting from r, f(1),f(2) are opposite mod3 and f(3)≡0. A preserve
 Direct physical signed-half subset DP and independent full ordered-slot subset DP for r=1,2 checked all 124 labeled masks at m=1..5 on both even and odd shores. All 372 comparisons agreed with the formulae above. The half count distinguishes reversal bits only in the even family; a general anti-invariant tournament needs the controller plus flags.
 
 The canonical marked deletion key and the cycle/run resolvent retain different structures. A reflected scalar count by itself is insufficient to determine the full count in the odd family, even though both share the same physical controller. No unrestricted Chan–Pak or prime-spectrum assertion follows.
+
+## Next dyadic precision without the full slot triangle
+
+Index the reversal bits b_j now from **innermost to outermost** (missing bits zero). For the even-order family,
+
+    H ≡ 1+4b_2+16[(1−b_2)b_3+sum_(odd j≥5) b_(j−1)b_j] (mod32).
+
+After two pairs the two possible polynomials are r^4 and r^4+4r². Every even-r value is divisible by16, while all odd-r values coincide modulo8. These properties persist under A and B, as the even-r B correction is r times the difference of two congruent odd-r values, with the stronger modulo-16 congruence at the preceding step accounted for below. More explicitly, at odd r the update B equals A modulo16 if the even values are divisible16; so for odd r the residue after m≥2 pairs is (1+4b_2) r^(2(m−2)) mod16. In particular f_m(r+1)−f_m(r−1) at even r is divisible by8 (odd squares are 1 mod8); multiplying by even r preserves divisibility16. Thus the invariants hold by induction. It follows f_m(3)−f_m(1)≡8·1[m odd] mod16; f_(m+1)(2)≡16·1[m odd]b_(m+1) mod32. Also f_2(2)≡16(1−b_2). Adding the B-increments H_(m+1)−H_m=b_(m+1)f_m(2) proves the formula. Verified all 32,766 words up through 14 pairs.
+
+At any fixed p-adic precision p^s, expand the operators as weighted walks in positive integer slot rank, from rank 1; A stays with weight r², B also steps up/down with signed weight ±r. Every walk that reaches rank R has weight divisible by (R−1)! from its first upward departures. Truncate at the first R with v_p((R−1)!)≥s: all discarded walks vanish mod p^s. This is an exact fixed-width two-matrix compiler, O(m R) time and O(R) memory, not reconstruction of unbounded H from a fixed number of bits.

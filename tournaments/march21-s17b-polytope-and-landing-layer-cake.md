@@ -1,0 +1,9 @@
+# S17b: scalar gaps are not holes in a convex image
+
+[Archive S17b](https://github.com/eliottcassidy2000/math/commit/223a79e08677127a0e9d774a9fa4b520699a5a88) describes unattainable Hamilton counts as gaps outside an achievable polytope image. The true coefficient set is discrete: a linear image of its convex hull is an interval and fills every intermediate gap. The failure persists even if one restricts to lattice points of the hull. At n=5 each packing polynomial is 1+c x, and the actual values of c are 0,1,2,4,5,6,7. Both c=2 and c=4 are attained, so the integer point c=3 belongs to the convex hull but gives the excluded H=7. Thus any meaningful polyhedral obstruction requires a more detailed integer presentation or an additional constraint, not just the hull of these coefficients. Likewise a within-score range does not by itself determine conditional variance: it omits the masses on the fibers.
+
+## Separate landing layer-cake check
+
+In the [ordinary Collatz density refinement](https://app.slack.com/archives/C0CR5PHT4LR/p1798294436553989), integrate over z≡1 mod3, a carrier of measure 1/3 on which λ_R≤4/3 via the one-odd cost-two inverse. For F_R(t)=measure of λ_R<t on that carrier, the exact formula is
+∫1[λ_R≥1]/λ_R dμ = 1/2−F_R(1)+∫_1^(4/3) F_R(t)t^(−2)dt.
+For a surviving value λ, write 1/λ=3/4+∫_λ^(4/3)t^(−2)dt. Excluding λ<1 from the constant term and from every integral gives the stated expression. Since going deeper increases F_R(t), omitting the additional negative F_R(1) contribution is valid for an upper bound on the increase. This checks the formula and comparison, not the numerical tail ledger. It is important to restrict F_R to the physical carrier; using all ternary units would change the baseline. This argument supplies no actual prime-adjacency certificate for Gilbreath.

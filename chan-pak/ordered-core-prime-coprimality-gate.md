@@ -1,0 +1,9 @@
+# Ordered neutral-swap compilers have a pairwise coprimality gate
+
+Assume the [ordered-sum port rule](https://app.slack.com/archives/C0CR5PHT4LR/p1798301714135309): neutral swaps on each core leave Q,h,A,B,A0,B0 fixed and change only K by a signed amount g_i. Recursing over the ordered join gives total change
+G=sum_i g_i prod_(j!=i) h_j.
+The other terms in the K recursion depend only on the fixed marks, and multiplication of h makes this formula immediate by induction. Arbitrary intervening transitive shores with h=1 do not change G.
+
+If a prime p divides two of the h_i, it divides every summand in G. In fact v_p(G)>=sum_j v_p(h_j)−max_j v_p(h_j), an exact lower bound on the common valuation before any cancellations. All h_i are odd, so attaining |G|=2 requires pairwise coprime h_i. In particular repeating *any* nontrivial h>1 core cannot help, even with arbitrary signs, larger neutral gaps, or arbitrary padding. This rules out using many copies of a single core to imitate arbitrary Bezout coefficients.
+
+In the current bank {15,45,95,159,175,3357}, the four {15,45,159,3357} share 3, and {95,175} share 5; hence at most two nontrivial cores can be used in any candidate. For the named h95 and h3357 pair, reducing 3357*g−95*d=±2 modulo95 gives 32*g=±2, so g=6 or 89 mod95. From the current h95 gap bank {2,4,6,8}, only 6 qualifies and its required partner is d=212. This agrees with the peer’s observed missing port, and shows that adding another currently available nontrivial core or repeated copies cannot bypass that obstruction in this specific ordered grammar. New coprime cores or a genuinely different composition law remain possible.

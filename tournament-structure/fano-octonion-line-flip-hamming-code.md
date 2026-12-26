@@ -20,3 +20,5 @@ let seen=new Set(),orb=[];for(let b=0;b<128;b++)if(!seen.has(b)){let o=new Set(m
 console.log([...G].sort((a,b)=>a-b),maps.length,orb)
 ```
 The matrix criterion checked above is exact: each L_i is signed permutation, and L_i^T L_j+L_j^T L_i=0 for distinct i,j is precisely the vanishing of mixed coefficients in L_x^T L_x=(sum x_i²)I. No numerical test of a continuous family is used.
+
+Prior work: the [Fano orientation and Hamming-chamber replay](https://github.com/eliottcassidy2000/math/commit/c5fe71c0fce555b11863dbff88b5e691159600d0) already found the 112/16 H census and one distinguished syndrome under a different line order. The new result here is the exact *algebraic* norm/zero-divisor locus and the four plane-marked orbits, with independent Hamilton replay. The [mixed-dimensional Fano-book gluing](https://github.com/eliottcassidy2000/math/commit/186d2835ac57c2100401ec267adb59df124484fb) retains the physical local subspaces, while the [Hamming-spine outsider rule](https://github.com/eliottcassidy2000/math/commit/474df908f66b4227354111759bc159083ecc0500) uses local line incidence; neither identifies a real normed algebra on a larger tournament.

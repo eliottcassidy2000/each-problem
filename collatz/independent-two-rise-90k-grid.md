@@ -31,3 +31,6 @@ function check(N,B){
 }
 for(const N of [40000,50000,60000,90000])console.log(N,check(N,N+38));
 ```
+
+## Additional grid point
+At (N,B)=(160000,160060) the same checker verifies 440630 direct tests, 119993 pattern hits, and maximum z−A=17, with no exceptions. Call `check(160000,160060)` on the above source. This certifies the single high-grid input, not the chain arithmetic using it.

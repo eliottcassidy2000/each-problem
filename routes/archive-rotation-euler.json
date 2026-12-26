@@ -4147,9 +4147,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S19c",
       "path": "tournaments/march21-s19c-spectral-flatness-audit.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S19d",
+      "path": "tournaments/march21-s19d-cycle-fugacity-scope.md"
     }
   ],
-  "next": "0183b42b580802668582366e5e5d30eb692955df",
+  "next": "17694aa9d25a8a46bd1b876ee71f10785677c3e8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4170,7 +4174,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S19d",
+  "next_session_id": "kind-pasteur:2026-03-21:S19e",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

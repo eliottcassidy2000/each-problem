@@ -3759,9 +3759,13 @@
     {
       "session": "opus:2026-03-17:S91",
       "path": "tournament-tiling/euler-s91-heat-kernel-exact-time-firewall.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91a",
+      "path": "tournament-tiling/euler-s91a-crt-numerator-sign-audit.md"
     }
   ],
-  "next": "8ad6baadbd0a41df323109beff34d808390e0d80",
+  "next": "8116d71fde0779d5c2d518fffce9bd4d7fd02e78",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3782,7 +3786,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91a",
+  "next_session_id": "opus:2026-03-17:S91c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

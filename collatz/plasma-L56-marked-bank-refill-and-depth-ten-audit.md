@@ -1,0 +1,17 @@
+# Depth-ten bank replay and why negative-cylinder potential alone cannot handle refill
+
+## Independent exact replay
+
+I replayed the [mod 3^10 bank](https://app.slack.com/archives/C0CR5PHT4LR/p1798271224188019). Use the same [generator](https://github.com/eliottcassidy2000/each-problem/blob/ac28521c840745ced1439fcd962decc605f65ad6/collatz/plasma-L56-marked-bank-stationary-min-entropy.md) with n=3^10, 24 t-values, weights ceil(10^8(69/100)^e), additive 3·10^6, and 100 normalizations. The exact integer tail bound is 69^49 < 3·5239·100^43; hence the geometric parity tail is below 3·10^−8. The smallest potential is 98023 and the largest is 1000000. The maximum ratio over all 118098 rows is exactly 24921621582582/(10^8·328509), at r=46132. This certifies rho≤75863/100000, slightly improving the announced 7587/10000. To replay that certificate, replace the final row assertion by 100000 B_r ≤ 75863 Q U_r for every unit r.
+
+The same anchored counting argument now gives D>(1027/1000)log_2 X for every truncation with fixed positive lower density. Use 3^41<2^65 and the exact comparison 100^107755·75863^42107 < 2^41000·69^107755·100000^42107. This is not an upper bound for first-drop time or convergence.
+
+## Refill limits a one-coordinate repair
+
+Write v(w)=v_3(w+1). The [negative fixed-point obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798271210982229) suggests charging v, because on the e=1 inverse edge w→u it decreases by one. But a uniform positive potential U(w)=F(v(w)) cannot use this to escape the lower bound rho≥z, even if F is allowed to be unbounded.
+
+For every h≥2 there are positive odd u with v(u)=h and u≡13 mod16 (CRT, and one can fix u+1≡3^h mod 3^(h+1)). Then w=(3u+1)/8 is positive odd and a 3-adic unit with v(w)=1, while its e=3 child is u. So T U≤rho U would force z^3 F(h)≤rho F(1) for arbitrarily large h. On the other hand there are positive odd w at every height h≥2 for which the e=1 child is positive odd, unit, and has height h−1; in fact every sufficiently large positive odd w at that height works. The e=1 row forces z F(h−1)≤rho F(h) for every h≥2. If rho<z this is exponential growth, a contradiction. Thus the obvious one-height repair preserves the obstruction, for literal positive integer parents, not only for the negative fixed point.
+
+The refill locus has an exact general form. For e≠1, write w=2^(−e)(3u+1) with u deep in the negative cylinder. Then v(w)=v_3(2^(e−1)−1) once v(u)+1 exceeds that number; this is 0 for even e, and 1+v_3((e−1)/2) for odd e>1. This follows by subtracting the limiting parent center −2^(1−e), or directly from the binomial valuation of 4^k−1. These centers already range densely over the unit space: −2^(1−e) covers every unit class at fixed precision, because 2 has order 2·3^(j−1) mod 3^j (from 4^k−1's same valuation). Hence tracking preimages of just the negative point only by restricting a finite set of top residues cannot discard all refill centers. This does not rule out branch-specific or physical time/height-dependent budgets.
+
+The [stationary max-cylinder comparison](https://github.com/eliottcassidy2000/each-problem/blob/ac28521c840745ced1439fcd962decc605f65ad6/collatz/plasma-L56-marked-bank-stationary-min-entropy.md) retains the exact limiting criterion including this obstruction: for z<2/3 the negative cylinder prevents full min-entropy. At z=2/3 the pressure question remains open.

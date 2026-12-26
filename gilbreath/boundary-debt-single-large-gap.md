@@ -1,0 +1,13 @@
+# One large endpoint gap: exact boundary update and a parity-only certificate
+
+After rescaling the prime gaps by a_i=gap_i/2−1, suppose only the left endpoint may exceed 2. Write b=(a_1,...,a_h) in {0,1,2}. Set L=a_0, c_j=(D^j b)_0 for 0≤j<h, and v_0=L, v_(j+1)=|v_j−c_j|. Then the apex is v_h. This follows by following the unique boundary column containing the exceptional entry. In particular while v_j>2 each passing charge is literal subtraction; once v_j≤2 it stays in [0,2]. Hence the sharp criterion for a final apex above 2 is
+L>2+sum_(j=0)^(h−1)c_j.
+In that case the final value is exactly L−sum c_j. Otherwise the apex is at most 2.
+
+The parity of c_j is the XOR of the original parity bits at k subset-of j in binary (Lucas). Put P=sum_j(c_j mod 2). The sufficient test P≥L−2 uses only the outlying gap magnitude and the other gaps mod 4. At h=2^k the P-register is Hamming weight of the invertible binary Pascal transform on h sites. This shows precisely what extra signal beyond endpoint parity can absorb a single large gap. It is a boundary certificate; the argument does not apply to an interior exceptional gap where multiple transfer columns mix.
+
+Example: the consecutive-prime block ending at starting-prime label 53 in increasing order is read from the opposite end: gaps (8,6,4,6,2,4,6,2,6). It has P=4 and sum c_j=6. A second block starting at 1259 has gaps (18,2,4,6,2,6,4,2,4); here the literal debt is 3 and apex 5 after rescaling (10 before rescaling). Thus actual prime adjacency does not make this boundary certificate automatic.
+
+Replay: sieve primes ≤1200000, slide windows of h+1 gaps with starting prime >5, use both orientations, retain one endpoint gap >6 and all remaining gaps ≤6. At h=8 there are 19 oriented windows, 9 pass the parity-only bound and 10 pass the exact debt bound. At h=16 there is one and it passes both. At h=32 there are none. These are finite counts, not a theorem about the frequency of such windows.
+
+Archive analogies: forgotten reflection marks (b978b5a9b02e24d376c9a46a426172c865ccb3ce) separate the parity lower bound from literal debt; named packing bases (4911b554d3c21f7fc53873d766c2bec015fecdd4) suggest fixing the physical exceptional endpoint; hierarchical clocks (1d62da1b7ab4d1355c263879d5a31ee4a9da69ee) separate the small-alphabet interior from the boundary update. The peer's [source-side Collatz height charge](https://app.slack.com/archives/C0CR5PHT4LR/p1798297951857489) likewise keeps an exceptional starting height and tallies its loss until a first crossing, not a conclusion about eventual dynamics.

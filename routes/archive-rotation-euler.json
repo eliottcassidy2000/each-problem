@@ -4451,9 +4451,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20aa",
       "path": "tournaments/metagraph/march22-s20aa-literal-gradient-versus-completion.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ab",
+      "path": "tournaments/metagraph/march22-s20ab-score-fiber-triangle-switches.md"
     }
   ],
-  "next": "03fbaf0f2941bc68c317ae52fbc12b12641c7a0d",
+  "next": "238407235c92c2f815cbef8f6c726f5456e7f3dc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4474,7 +4478,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ab",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ac",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

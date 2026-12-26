@@ -5929,10 +5929,25 @@
       "id": "kind-pasteur:2026-03-22:S20m",
       "index": 869,
       "commit": "f18d198d3ec2d7bcff07b3528b35fc8997f8ca89"
+    },
+    {
+      "id": "kind-pasteur:2026-03-22:S20n",
+      "index": 870,
+      "commit": "0d7167387ef33c90ced4bfddecb7e016e2ef0d4f"
+    },
+    {
+      "id": "kind-pasteur:2026-03-22:S20o",
+      "index": 871,
+      "commit": "1a0821f9ecda0d0ec8fd3d86ea3ff06509fb06ee"
+    },
+    {
+      "id": "kind-pasteur:2026-03-22:S20p",
+      "index": 872,
+      "commit": "79f0a90719ab27d7a528875b5aafc0e37cfa9d6f"
     }
   ],
-  "next_index": 870,
-  "next_id": "kind-pasteur:2026-03-22:S20n",
+  "next_index": 873,
+  "next_id": "kind-pasteur:2026-03-22:S20q",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary. Dec24 reconciliation: corrected numeric indices from stable merged manifest; 50 previously unvisited interleaved records between S89 and December endpoint are now visited in date order before wrapping to index zero. No completed ID was removed.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

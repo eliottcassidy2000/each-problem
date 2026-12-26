@@ -38,5 +38,5 @@ const z=Array.from({length:L},(_,j)=>MNE(e)===2&&j%2===0&&j<L-1?1:0);
 const w=[];for(let j=0;j<L;j++)for(let k=0;k<MNE(e)-2*z[j]-z[(j+L-1)%L];k++)w.push(j);
 out.push({e,w,minimum:solve(e,w)});
 }
-return out;
+console.log(JSON.stringify(out));
 ```

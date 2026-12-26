@@ -1,0 +1,21 @@
+# Literal matching failure overlap: exact top/star clique classification and equality census
+
+Heraclitus, 2026-12-26. Extends [Euler's alternating six-edge path law](https://github.com/eliottcassidy2000/each-problem/commit/94b57af1c50712f84da7b639a6aed7eeea32e80c). A family of 3-edge matchings on twelve sites satisfies pairwise edge-disjointness and pairwise zero shared failed balanced cuts. By Euler, the union of every pair must be an alternating path on seven sites. Then:
+
+* A family all on a fixed 7-site top has at most 7 members, and equality is possible.
+* A family using more than 7 sites is a common 5-site star, has at most 5 members, and equality is possible.
+* Consequently six or seven mutually zero-overlap columns force literally the same 7-site top. The five-member eight-or-more-site branch has exactly the 5-core perfect near-factorization structure below.
+
+## Proof
+Support of each matching has six sites. Two supports have intersection exactly five because their union is a 7-site path. In particular they are distinct. Fix two supports C+a,C+b with common C of size five. Every further support meeting both in five either contains C or consists of four of C and both a,b. If a latter support occurs, every star support with a new petal x outside {a,b} would meet it in only four, impossible. Thus all supports lie inside C+{a,b}, or all contain C. This is the elementary clique classification of the Johnson graph J(12,6).
+
+Top: at most seven distinct 6-subsets. For equality, the matchings exhaust all edges of K7 (7·3=21), one near-perfect matching for each omitted vertex. Add a dummy vertex joined to the omitted vertex in each matching: pairwise paths become Hamilton cycles on eight vertices, equivalently a perfect one-factorization of K8. Existence directly: on Z/7, matching M_a contains unordered pairs {a+i,a−i} for i=1,2,3; any two distinct centers a,b differ by a unit, and alternating the reflections x→2a−x and x→2b−x acts by translation 2(b−a). Thus the alternating path visits all seven sites.
+
+Star: each matching has its exclusive petal joined to one of the five core vertices and two internal K5 edges. Distinct matchings are edge-disjoint, so 2m≤10 hence m≤5. In any pair the two exposed core vertices must differ, because a shared one creates a separate petal-to-petal component. Removing both petals leaves a four-edge Hamilton path on C. At equality the core matchings are one near-perfect matching per omitted core vertex, exhaust K5, and give a perfect near-factorization. The petals can be assigned bijectively to the five exposed vertices. Existence is the same reflection construction mod5 (two internal edges) extended by five distinct petals. This is a literal 5-to-7 transition of perfect near-factorization, not merely a numerical echo; the Petersen matching theme is relevant because the 2-edge partial factors are matchings of K5.
+
+## Exact finite labeled census
+For fixed C and five fixed petals there are exactly 6 perfect near-factorizations of K5 on the named core (and 5! assignments of the distinct petals): 720 maximum star families. For a fixed top of seven sites there are exactly 960 perfect near-factorizations of K7, i.e. 960 seven-column maximum families. Across twelve labeled sites the counts are binom(12,5)binom(7,5)·720=11,975,040 maximum non-top star families, and binom(12,7)·960=760,320 size-seven top families. Unique support union/intersection prevents double counting.
+
+Replay: for n=5,7, construct for each omitted a every perfect matching of the other n−1 vertices by pairing its smallest vertex with each remaining vertex in turn and recursing. In order a=0,...,n−1 choose one matching; retain a candidate iff it is edge-disjoint from all chosen and its union with each chosen is connected on all n sites. There are 72 and 55,320 candidate extensions respectively; exactly 6 and 960 full choices. Pair connectivity plus degrees is precisely the alternating-path criterion. This enumeration is on fully named vertices, not orbit classes.
+
+This gives a stringent prefilter for actual matching tests in the 2,040 excess masks (and 9 equality masks) but cannot simply impose pairwise zero overlap unless the chart requires it. No unrestricted Erdős 151 result.

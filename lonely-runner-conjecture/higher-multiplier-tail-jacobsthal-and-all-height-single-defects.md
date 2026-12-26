@@ -73,7 +73,7 @@ The 22,517 tested cards leave only plateau-to-plateau moves for d≤66 (2 ordere
 
 ## Replay
 
-The independent rational closed-interval clipping uses integer endpoint numerators/denominators; comparisons are integer cross-products. All magnitudes in this finite bank are <2^53, and floor/ceil arguments have integer numerator and denominator small enough that quotient rounding cannot change the enclosing integer (exact integers are representable). The following reproduction was run: 22,517 local cards, 340 independent j=3 doublings, 1,554 m=2 cards j=1..12, and 2,616 m=3..6 cards j=1..8. No strict-margin disagreement with the generalized criterion. The m≥3 bank hits (m,j,u)=(3,1,30),(3,1,60),(3,1,90). No claim of enumerating huge minimal-height examples is needed; those follow from the theorem.
+The independent rational closed-interval clipping uses integer endpoint numerators/denominators; comparisons are integer cross-products. All magnitudes in this finite bank are <2^53, and floor/ceil arguments have integer numerator and denominator small enough that quotient rounding cannot change the enclosing integer (exact integers are representable). The following reproduction was run: 22,517 local cards, 340 independent j=3 doublings, 1,554 m=2 cards j=1..12, and 2,616 m=3..6 cards j=1..8. No strict-margin disagreement with the generalized criterion. The m≥3 bank hits (m,j,u)=(3,1,30),(3,1,60),(3,1,90). No claim of enumerating huge minimal-height examples is needed; those follow from the theorem. The separate exact full-envelope controls for both order-73 cards return P=1,D=74, witness 1/74.
 
 ```js
 const cmp=(x,y)=>x[0]*y[1]-y[0]*x[1];
@@ -102,6 +102,20 @@ if(cards!==22517)throw Error(cards);
 for(let u=11;u<=350;u++)check(2,3,u);
 for(let j=1;j<=12;j++)for(let u=3*j+2;u<=150;u++)check(2,j,u);
 for(let m=3;m<=6;m++)for(let j=1;j<=8;j++)for(let u=m*(j+1)+j;u<=110;u++)check(m,j,u);
+function exact(W){let Q=new Set();for(let a of W)for(let b of W){Q.add(a+b);if(a>b)Q.add(a-b);}let P=0,D=1,witness=[];for(let q of Q)for(let h=1;h<=q/2;h++){let v=q;for(let a of W){let r=a*h%q;v=Math.min(v,r,q-r);if(!v)break;}if(v*D>P*q){P=v;D=q;witness=[h,q];}}return {P,D,witness};}
+for(let m of [1,2]){
+ let W=[...Array(71)].map((_,i)=>i+1).concat(73,72*m).filter(x=>x!=70).concat(140);
+ let r=exact(W);if(r.P*74!==r.D)throw Error(r);
+}
+for(let m=2;m<=5;m++)for(let j=1;j<=5;j++){
+ let P=[];for(let p=2;p<m*(j+1);p++)if(P.every(q=>p%q))P.push(p);
+ let best=Infinity;
+ for(let mask=0;mask<2**P.length;mask++){
+  let v=1;for(let i=0;i<P.length;i++)if(mask>>i&1)v*=P[i];
+  if(v<best&&[...Array((m-1)*(j+1))].every((_,i)=>gcd(v,j+1+i)>1))best=v;
+ }
+ console.log(m,j,best);
+}
 ```
 
 Archive cross-links: [Goddyn–Wong accelerated tail atoms](https://github.com/eliottcassidy2000/math/commit/095bdb3367311c021b556ea650b551c84b88074c); [second-layer gcd window](https://github.com/eliottcassidy2000/math/commit/853b5af305c3d5a32443c34945034a3148d5cbc7); [D=2/K-ladder cross-walk](https://github.com/eliottcassidy2000/math/commit/5c256b0e44e698bd8914f0549fa1bd4a85b3158a). Peer [seven-killer zero-slice rate atlas](https://github.com/eliottcassidy2000/each-problem/commit/67b1834b89022a1ff9288af4122359a62201a417) likewise retains literal tilings but concerns quite different fixed slices. Next: simultaneous acceleration of two tail speeds with shared duty windows, and how additional plateau sheets create new neighbors. No unrestricted LRC conclusion.

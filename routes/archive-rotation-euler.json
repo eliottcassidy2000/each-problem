@@ -4219,9 +4219,13 @@
     {
       "session": "opus:2026-03-21:S98b",
       "path": "tournaments/march21-s98b-walk-rank-cyclicity.md"
+    },
+    {
+      "session": "opus:2026-03-21:S99",
+      "path": "tournaments/march21-s99-symmetric-tilings-parity.md"
     }
   ],
-  "next": "b29aa80095e158509bba0d3ef850005a9810b6ae",
+  "next": "16d3363f7b7f4269175153bd624bde0f92872e01",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4242,7 +4246,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S99",
+  "next_session_id": "opus:2026-03-21:S100",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

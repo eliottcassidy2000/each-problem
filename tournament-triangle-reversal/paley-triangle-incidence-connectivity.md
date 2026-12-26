@@ -1,0 +1,11 @@
+# All prime Paley triangle-incidence graphs are connected
+
+The [archive S1](https://github.com/eliottcassidy2000/math/commit/729324904ca035c2fb95797c2de3b76740d5ad7d) links quadratic symbols to Paley tournaments. The [seminar mod-three example](https://app.slack.com/archives/C0CR5PHT4LR/p1798289161208219) distinguishes total arc count from incidence-component divisibility. Here is an exact scope restriction on that approach.
+
+Let p ≡ 3 mod 4 be prime and Q the nonzero squares. The arc from x to x+a is identified by (x,a) with a in Q. Define R={r∈Q: −1−r∈Q}. Its size is (p+1)/4: every arc of the doubly regular Paley tournament belongs to (p+1)/4 directed triangles. For a direct count, the indicator product (1+χ(r))(1+χ(−1−r)) sums over the field to p+1, since the product character sums to +1 by the quadratic character sum and χ(−1)=−1. The summands at 0 and −1 vanish. One can prove the quadratic character sum for r(r+1) is −1 by counting (2r+1−2y)(2r+1+2y)=1.
+
+Whenever a,b,c∈Q sum to zero, the incidence component of (x,a) contains (x+a,b) via the triangle with steps a,b,c. From that second arc take the triangle with steps b,a,c, reaching (x+a+b,a). This gives translation by −c, which spans the additive group since p is prime. For each a, one legal pair b,c exists. Thus once a component contains one arc of step a, it contains every arc of that step. It also contains steps ar for every r∈R. Because R contains strictly more than half of Q, it generates Q; all arc vertices, then all triangle vertices, are reached.
+
+Consequently no prime Paley tournament can hide a component-wise divisibility obstruction inside a globally divisible edge count. For the three-incidence case, (p+1)/4=3 forces p=11, whose arc count 55 already explains the obstruction. This does not rule out non-Paley connected examples or failure for other reasons. The proof uses literal step permutations and does not invoke spectral estimates.
+
+**Gilbreath scope.** The two-step permutation works because every translated copy of both named faces exists. Residue-only realizability of a finite prime-gap shape supplies no corresponding closure under translations among consecutive primes. One would need a separate adjacency estimate to use such a propagation rule on the prime array.

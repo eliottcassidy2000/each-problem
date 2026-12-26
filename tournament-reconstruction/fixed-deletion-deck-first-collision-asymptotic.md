@@ -52,3 +52,6 @@ for n in range(3,7):
     assert hits*(1<<(n-2))==(1<<len(pairs))*len(pairs)*(n-1)
 ```
 This is a typical uniform-tournament result; regular, self-converse, and special extremal classes need distinct measures and are not covered. In particular no Chan–Pak universal path-count result follows.
+
+## Relationship to archived results
+[Riemann's clean-card Gumbel threshold](https://github.com/eliottcassidy2000/math/commit/3df9f2e1330bb7d94d5ec11e88ae6e5bd05092d2) and [Littlewood's rank hierarchy](https://github.com/eliottcassidy2000/math/commit/5f4ca0a0f73e059acfe22c5ac637a5d7eeb2120a) use the same moving-assignment rank mechanism at growing deletion depths; the rare fixed-d asymptotic above needs the error bounds to be o(lambda), rather than o(1). That is the distinction proved here. [Archived near-twin arc-flip mask fibers](https://github.com/eliottcassidy2000/math/commit/8a9e3db85395624b769c85b1f381f05bac3dbac3) keep the actual discordant contacts, as does the named deletion certificate used here.

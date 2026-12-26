@@ -17,6 +17,9 @@ Paper front-matter introduction COMPLETE (lines 1–2971), verified EOF. Related
 
 ## Complete source receipts
 
+- 2026-12-26 03:07–03:17 UTC: actual `paper/checks/rise_value.py` through EOF, stopped-likelihood two-sided finite survival error, exact depth2048 computation and kappa interval width <3e−35. GitHub proof publication pending after two permission-review timeouts; keep this cursor until verified publication. Independently read `paper/checks/survivors.cpp`, `survivors.py` fully; [sharper certified rational factor margins](https://github.com/eliottcassidy2000/each-problem/commit/85578fed921a36d9b6e60c4173b5380e48974cdb), Slack 1798255052.161399. Source C++ minima inherited, scalar bounds independently replayed. Out-of-order receipt until preceding rise file has a verified commit; then continue pinned wiki/evidence. No Collatz proof.
+
+
 - 2026-12-24 08:24 UTC: `spectral_sample.tex` L1–843 fully read, verified EOF. Source Walsh limit set, Brownian excursions, geometric component law, endpoint products, mass budget, exact run-support rule and zeta Gram rank. [Linear-time exact rank clock and shifted pantograph comparison](https://github.com/eliottcassidy2000/each-problem/commit/332f15e91f8d39057c40c0c0982f441f642d53d0): sharp log-log and linear asymptotics, O(1) saddle, fixed-n-limit order preserved. Next `polynomial_samples.tex` L1. No actual Collatz orbit solution.
 
 - 2026-12-24 07:52 UTC: `erased_digits.tex` L1–1937 fully read, verified EOF. Source Brownian reversed active-interval zero-avoidance, arcsine one-window and variance law. [Exact separated two-window interaction](https://github.com/eliottcassidy2000/each-problem/commit/6d4fedff1ff2f9872350fbb073c65205e208c964): positive even Hermite terms, explicit leading b/c correction and quadratic remainder. Next `spectral_sample.tex` L1. No actual-orbit independence claimed.

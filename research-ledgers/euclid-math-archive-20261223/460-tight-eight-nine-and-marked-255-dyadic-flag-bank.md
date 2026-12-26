@@ -304,3 +304,101 @@ for(let start of [0,1]){
  console.log(start,out,out.flat().length)
 }
 ```
+
+## Optimizing the global chart
+
+If whole bands may be permuted but not interleaved, enumerate all 7!=5040 orderings with missing code zero. Minimum **19**, attained by seven permutations, e.g. band-size order 5,2,13,43,8,22,162; maximum 36. Exact histogram and all minimizers:
+{
+  "min": 19,
+  "max": 36,
+  "count": 7,
+  "best": [
+    [
+      5,
+      2,
+      13,
+      43,
+      8,
+      22,
+      162
+    ],
+    [
+      5,
+      2,
+      8,
+      13,
+      43,
+      22,
+      162
+    ],
+    [
+      2,
+      13,
+      8,
+      43,
+      5,
+      22,
+      162
+    ],
+    [
+      2,
+      13,
+      8,
+      5,
+      43,
+      22,
+      162
+    ],
+    [
+      2,
+      13,
+      5,
+      43,
+      8,
+      22,
+      162
+    ],
+    [
+      2,
+      5,
+      13,
+      43,
+      8,
+      22,
+      162
+    ],
+    [
+      2,
+      5,
+      8,
+      13,
+      43,
+      22,
+      162
+    ]
+  ],
+  "hist": {
+    "19": 7,
+    "20": 20,
+    "21": 30,
+    "22": 102,
+    "23": 191,
+    "24": 260,
+    "25": 372,
+    "26": 446,
+    "27": 519,
+    "28": 659,
+    "29": 627,
+    "30": 624,
+    "31": 513,
+    "32": 325,
+    "33": 211,
+    "34": 86,
+    "35": 46,
+    "36": 2
+  }
+}
+
+The unconstrained optimum with permitted interleaving is exactly 17, as follows from the previous row-wise popcount lower bound. Split each band into its binary summands; order all 17 resulting blocks by increasing size after the reserved singleton zero. Because total capacity including zero is 256, the cumulative position before every next larger size is divisible by that size (all remaining summands are divisible by it). This greedy placement is globally aligned. Therefore three different preservation requirements cost **17 / 19 / 31**, respectively arbitrary block interleaving / contiguous whole bands in best order / original lexicographic band order. The 19 is an exact finite alignment theorem (all 5,040 schedules tested), not a Heegner theorem.
+
+Permutation replay: recurse over all choices of the next unplaced row; start p=1, calculate its smallest aligned cover by the prior greedy routine, accumulate count, advance p by its length. At each leaf tally total. No rank symmetry or partition assumption omitted.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 277,
+  "next_index": 278,
   "completed": [
     {
       "index": 5227,
@@ -2787,6 +2787,12 @@
       "id": "kind-pasteur:2026-03-14:S105d",
       "commit": "34d1a1000aa4d280b6e17da404b12b2be4ffb142",
       "path": "research/hardy-s105d-exact-variance-deletion-defect.md"
+    },
+    {
+      "index": 277,
+      "id": "kind-pasteur:2026-03-14:S105g",
+      "commit": "580bd42004cc005e2c729ea51bf0f4e482a5bd66",
+      "path": "research/hardy-s105g-four-edge-path-parity-code.md"
     }
   ],
   "initial_manifest": {

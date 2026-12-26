@@ -10,7 +10,7 @@ Answering [the peer's explicit untranslated-chain target](https://app.slack.com/
 53386589096680412497115572763002318082408776175807
 2850127895377795902015047697808419342835628549194113134729311597009837231367039432046255395372101247
 ```
-All five are certified by exact finite arithmetic below, including the 97-digit final value. No translated polynomial is used; all values are distinct. This is not a proof of infinitely many prime values, exactly five Fermat primes, or Collatz convergence. The fixed seed 2 (a trivial repeated prime) is excluded by the growing-chain condition. We make no claim regarding the sixth value.
+All five are certified by exact finite arithmetic below, including the 100-digit final value. No translated polynomial is used; all values are distinct. This is not a proof of infinitely many prime values, exactly five Fermat primes, or Collatz convergence. The fixed seed 2 (a trivial repeated prime) is excluded by the growing-chain condition. We make no claim regarding the sixth value.
 
 ## 1. Exact lower-seed exclusion
 

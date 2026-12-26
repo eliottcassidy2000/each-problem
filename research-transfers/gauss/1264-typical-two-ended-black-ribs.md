@@ -1,0 +1,21 @@
+# Transfer 1264 — typical black rib is a two-ended subdivision, not a leaf
+
+[Kind-Pasteur S20cr](https://github.com/eliottcassidy2000/math/commit/5f34fe224e005b81c6c37dc9d700604a84bd05e6) proposes blue spine + black ribs + blue bulk. The blue-cube theorem (1263) supplies the typical spine components. We can now retain the actual other endpoint of a black rib.
+
+Let S=SC_n, n=2m+f, M=binom(n,2). In the ordinary graph a typical SC vertex has M-m NS neighbors. In the converse-merged graph:
+1. a typical SC vertex has precisely (M-m)/2 black neighbors;
+2. every one of these neighbors has precisely two SC neighbors, both explicit;
+3. the number of NS merged nodes incident to any SC is (1+o(1)) S(M-m)/4, and a 1-o(1) fraction of those nodes have exactly two SC neighbors.
+
+Proof. Strengthen the near-relabeling estimate of transfer 1255 from discrepancy <=2 to <=4: if g(v)=j(v) on four moved sites there are six discrepancies (all counted in the single board), so |B|<=3. Replace binom(3,2) by binom(4,2) in the count of fixed pairs of jg, and allow four failures among the matching equations. Only polynomial prefactors change. Hence for 1-exp(-cn) of SC classes, with anti-involution j, no nonidentity g moves the labelled T by Hamming distance <=4.
+
+For a nonfixed pair e, N=T^e is NS by the distance-two conclusion. Its converse is isomorphic to T^{j(e)}; all physical flips of T are pairwise nonisomorphic, so merged NS neighbors occur exactly in pairs {e,j(e)}. Now let U be an SC neighbor of N. Lift its edge as U=N^a for a named pair a, and choose h anti of U; we have d(T,U)<=2, so d(T,jhT)<=4. It follows h=j. The flipped set {e,a} (or empty when a=e) must be invariant under j since T and U are both j-anti. Hence a=e or a=j(e), giving exactly T and T^{e,j(e)}. Distinctness follows from the same no-near-relabeling event because their labelled distance is two. This remains true after converse merge, since both are SC. In literal j-registers, a black merged neighbor subdivides a flip of one two-coordinate anti orbit, while SC blue flips change one of the m fixed pair coordinates.
+
+Let good SC vertices be those with the stated no-near-relabeling condition. All their black neighbors have degree exactly two to SC. Count every black edge from a good SC, giving (1-o(1)) S(M-m)/2 incidences, and note that all bad SC vertices together contribute O(S M e^-cn) incidences. Each NS node meeting a good SC has exactly two incident edges in total; every remaining boundary NS node must meet a bad SC and thus is at most the number of bad incidences. Dividing the leading edge count by two proves item 3 and the conditional boundary fraction. The fraction of ALL NS classes having any black incidence still vanishes superexponentially as S/V->0 by the anti cycle index. The small-n intuition can thus be correct conditional on a rib existing, but false for generic NS nodes.
+
+This is a local physical subdivision law rather than a claim of global Cartesian-product metagraph topology.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/dc2888165ea4b5068def5bb2cb65f213b0b196e9 — mac-mini-2026-06-15-S2: free gas (OCF lattice gas, free board = ideal gas, forbidden values = interaction obstructions, overlap defects = Mayer integrals) + B2 atom (triangular T(x)=f·g ≅ four 4-tournaments, c3=|subset|, transpose=a↔b swap) — THM-510, HYP-2529..2531, OPEN-Q-100, T821, reflection; n=4 hand-verified under full-disk constraint
+- https://github.com/eliottcassidy2000/math/commit/679136cf8bdbf8f5dcd7bf4abdab3fb4d1d2f5d2 — mac-mini-2026-06-29-S30: HYP-3585 -- CUSP EXPLORATION: mapped the apex cusp (finite 128-core Z_7 gap landscape; 5 cyclotomic values {0,0.198,0.308,1,2}; doublets bind at 4cos^2(3pi/7)=THM-578 R-tail; gap=0 only at O=Z_7; Fano cores optimal; 30/126 averaging overshoot confirms klein-S9) + FOUND the missing cusp rehearsal: metagraph H->1 corner binds at the 3-cycle = the LRC doublet's mirror (both the minimal relation); thread doublet<->3-cycle<->R-tail(THM-578)<->cyclicity(THM-588)
+- https://github.com/eliottcassidy2000/math/commit/e91d7a5ea8ec637c87de85d5e5cb3d7b0ff1cfa6 — kind-pasteur-2026-03-16-S116m8: discretization error, fractional bits, aliasing

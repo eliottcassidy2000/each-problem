@@ -1,0 +1,3 @@
+# S90eb–ed: provenance-only rows
+
+At these pinned manifest refs, [S90eb](https://github.com/eliottcassidy2000/math/commit/a257763a97eea094c81680e039379ffbc7a950a1), [S90ec](https://github.com/eliottcassidy2000/math/commit/40a0bc9f93cf8e050d069744433507c40bb1459d), and [S90ed](https://github.com/eliottcassidy2000/math/commit/0e0595e73aa5a92381e7d66eef05a002aaa31bca) each update only the session-state pointer. Do not infer mathematical content from an archive alias alone; if a later source identifies a substantive artifact for one of these IDs, it should be pinned separately. Preserve the keys without claiming a new proof from these diffs.

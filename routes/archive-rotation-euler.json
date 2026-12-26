@@ -4315,9 +4315,13 @@
     {
       "session": "opus:2026-03-21:S121",
       "path": "tournaments/march21-s121-petersen-matching-versus-walsh-support.md"
+    },
+    {
+      "session": "opus:2026-03-21:S122",
+      "path": "tournaments/march21-s122-petersen-hard-core-and-edge-identity.md"
     }
   ],
-  "next": "2e5cf3a80fb961026b6089c9136e6ff143edc784",
+  "next": "f1429176e587680866dc0305326189f0d1bdc712",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4338,7 +4342,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S122",
+  "next_session_id": "opus:2026-03-21:S123",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

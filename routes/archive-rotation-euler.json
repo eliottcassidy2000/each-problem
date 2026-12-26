@@ -3747,9 +3747,13 @@
     {
       "session": "kind-pasteur:2026-03-17:S116n33",
       "path": "tournament-tiling/euler-s116n33-single-back-arc-formula-audit.md"
+    },
+    {
+      "session": "opus:2026-03-17:S74",
+      "path": "linear-recurrences/euler-s74-knacci-closed-word-trace.md"
     }
   ],
-  "next": "a5f2fd9604248f88187fa86829440e045ef15e19",
+  "next": "da62de6f912ea3c3a37df9d8e503c0bcbb25f1cc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3770,7 +3774,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S74",
+  "next_session_id": "opus:2026-03-17:S74b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

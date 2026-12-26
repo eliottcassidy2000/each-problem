@@ -276,3 +276,5 @@ Completed **130/5413**. Next **932**, raw933, opus:2026-03-22:S202, source 04223
 |129|930|[S200](https://github.com/eliottcassidy2000/math/commit/9a9cdc0d77515fc031b9f64d899375d018c8036b)|[Exact regular-tournament marked covariance projector and reference width](https://github.com/eliottcassidy2000/each-problem/commit/1e2c53adaf9be2c0b02af318310744956e904ae5)|
 
 |130|931|[S201](https://github.com/eliottcassidy2000/math/commit/2d1bd1a9960cbae654610ba6c523cf7e76f4ba52)|[Exact G5 vertex planarization and deletion-card minor deck](https://github.com/eliottcassidy2000/each-problem/commit/8a24251b0e689c2e2dbd2f9ba88193e641304032)|
+
+|131|932|[S202](https://github.com/eliottcassidy2000/math/commit/04223af50cca998c5608fabf4973cda7cb2daef4)|[Named permutohedron fixed-defect quartic shore coupling](https://github.com/eliottcassidy2000/each-problem/commit/fccd3cbc0bafe26701f222ac5bc7ec3ccb8c1293)|

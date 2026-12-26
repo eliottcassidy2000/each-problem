@@ -763,3 +763,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 373/5415 · index5018 · 2026-11-03 main S173 (pinned 7aa86d85) · 308a1c6dca6e9850c069a9c9cc22cbba101f2390 · all-order square-sum double-placement t=1,2 cut obstruction; minimum n36, next48, complete 119-pair census through64 with seven witnesses. Slack1798325405.694509. Next index5019 S174.
 
 - 374/5415 · index5019 · 2026-11-03 main S174 (pinned 7aa86d85) · 32915dcd5cefb20d96d5ea46ca1df8723e0b92ba · arbitrary mirrored feedback three-square kernel; mod8 independent of A, transitive feedback excludes all 7 mod8 counts, 121 exact controls. Slack1798325590.646999. Next index5020 S175.
+
+- 375/5415 · index5020 · 2026-11-04 main S175 (pinned 7aa86d85) · d4ad7be8a2dcbef3c18fd3b335f547e130aa11c9 · growing clone-library density-zero cutoff sqrt(2 log2 N)−1.75503−eps via Busch total size and weighted Burnside; no global missing count. Slack1798325711.259029. Next index5021 S176.

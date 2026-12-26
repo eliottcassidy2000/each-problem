@@ -3891,9 +3891,13 @@
     {
       "session": "opus:2026-03-20:S92g",
       "path": "tournaments/s92g-cycle-support-is-not-cycle-multiplicity.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92h",
+      "path": "tournaments/s92h-converse-collisions-and-neutral-witnesses.md"
     }
   ],
-  "next": "2f275a84794e4216b22b74f1a56d6eb4b3357138",
+  "next": "da54869067143b33b33cb60748be3f714db05069",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3914,7 +3918,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92h",
+  "next_session_id": "opus:2026-03-20:S92i",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

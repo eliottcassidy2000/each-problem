@@ -1,0 +1,20 @@
+# Transfer 1107 — Undirected random graph edge-count observer is asymptotically sufficient in mean square
+
+Source https://github.com/eliottcassidy2000/math/commit/d2bd4b7208da3066dc66a2ea6186048b4fd04f7a (KPS S20ad). The source compares score/degree OCR at five sites and suggests tournaments uniquely retain most objective variance. This exact all-order comparison shows why a finite OCR table cannot support that uniqueness claim.
+
+Let G be G(n,1/2), H_g count **oriented orderings** of undirected Hamilton paths (each path counted in both directions), h=n!/2^(n−1), and E_g its edge count among N=binom(n,2) possible edges. Then
+    Var(H_g/h)→e²−1,
+    Var(E[H_g/h | E_g])→e²−1.
+Consequently edge-count OCR tends to 1, whereas the best *linear* prediction from edge count captures fraction 2/(e²−1). No degree sequence is even needed asymptotically for this particular mean-square statistic.
+
+Proof: two independent uniform path orderings have common unordered edge count X. The normalized second moment equals E[2^X]. For fixed first path, E binom(X,k) sums over its k-edge subsets. Each is a linear forest with r runs and conditional inclusion in second path occurs with probability 2^r(n−k)!/n!, by ordering the collapsed blocks. Hence this moment is at most 2^k/k!, because r≤k and binom(n−1,k)/(n)_k≤1/k!. For fixed k, all but O_k(n^(k−1)) k-edge subsets are disjoint matchings with r=k, so the moment tends to 2^k/k!. The exact binomial expansion and dominated convergence yield E2^X→e².
+
+For a fair-edge Walsh expansion of H_g/h, the coefficient on a k-edge forest F is the probability a random ordering contains F, i.e. 2^r/(n)_k; all impossible edge sets have zero coefficient. Conditioning on total edge count is orthogonal projection onto the subspace of functions invariant under arbitrary permutations of the N edge coordinates, not just vertex permutations. At degree k its coefficient is the average over all k-edge subsets; equivalently each path contains exactly binom(n−1,k) subsets, so that coefficient is binom(n−1,k)/binom(N,k). Its exact contribution to projected variance is therefore binom(n−1,k)^2/binom(N,k), tending for fixed k to 2^k/k!. Summing finitely many degrees and taking liminf gives at least e²−1 as the number retained increases; total variance bounds above give equality. For k=1 the exact contribution is (n−1)^2/N=2(n−1)/n, proving the linear OCR limit. Equivalently the exact conditional mean given m present edges is H_g mean n!·(m)_(n−1)/(N)_(n−1), a nonlinear edge-count function.
+
+The distinction matters: the undirected objective has nonzero odd Walsh degrees; the tournament objective has only even ones due converse symmetry. Their mean-square observers have different spectra, not a universal linear marginal law. No claim about worst-case graph encodings, Hamilton existence, or graph neural network accuracy follows.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/f9d3b386daaa9aaa047ff06ab2f6e60a4521417b — klein-2026-06-29-S34: HYP-3728 -- the Bass factorization IS the GF(2) cut(+)cycle split (metazeta = even-graph(+)sandpile); Ramanujan=Ihara-RH (K_4,K_5,C_5,Petersen verified); Ihara MEETS Heegner (K_n cut-factor disc 9-4n hits -3,-7,-11,-19,-43; K_4=Klein-four carries sqrt-7; C_5 golden ratio); H-gradient=prime cycles above observer's 1. Resolve HYP-3726 collision (Heegner->3727)
+- https://github.com/eliottcassidy2000/math/commit/ecc0eafdeda41a1b80b88408231117933688d9a1 — opus-2026-07-06-S101: HYP-4336 -- THE (A) LEG REDUCES TO THE (C) LEG (projection floor + pigeonhole rigidity; coupled-torus census not separate) + unshifted CircleClearFloor l<=11 formal (citation corollary); LRCCircleUnshifted + LRCTorusReduction GREEN, corpus 8695; draft + logs
+- https://github.com/eliottcassidy2000/math/commit/840da2fead4b88b7d8411973cf8a0bbf4869652c — kind-pasteur-2026-03-16-S116: final session close
+The Bass determinant factorization gives distinct cut/cycle objects; projection and pigeonhole rigidity require a real invariant; the forbidden geometry archive separates a count obstruction from broader coverage.

@@ -1,0 +1,19 @@
+# Transfer 1556 — ternary metagraph exact spectral gap and full Walsh degree
+
+Source: https://github.com/eliottcassidy2000/math/commit/e6b93311eeb95d9363292ccf8a17bfc0f620cf60 (Oracle May 2 S1).
+The ternary palette (+,-,tie) has a reversal involution exchanging + and - and fixing tie. The underlying labeled edge space is the q=3 Hamming graph on M=binom(n,2) coordinates, not the smaller path-pinned chart (which is not invariant under arbitrary vertex relabeling).
+
+For the normalized walk choosing an edge uniformly and switching to either other state with probability 1/2, Hamming eigenspaces of degree k have eigenvalue 1-3k/(2M). Passing to the unlabeled orbit quotient retains precisely the S_n-invariant functions (stationary weights proportional to orbit size). The degree-one function #ties-M/3 is invariant, nonconstant, and has eigenvalue 1-3/(2M); no other eigenvalue exceeds it below 1. Thus the exact relaxation gap is 3/(2M), not an approximate 3/(2n). For n>=3 this is also the absolute gap since all eigenvalues >=-1/2. The globally defined coordinatewise cyclic three-color shift does NOT commute with endpoint reversal: the reversal involution conjugates the 3-cycle to its inverse, so it does not automatically descend to an S_n quotient. The tie<->absence bijection, by contrast, does commute with relabeling.
+
+## Exact degree of positive Hamilton-count function
+
+H+ is a sum of monomials over ordered Hamilton paths, each product of n-1 distinct edge indicator functions, so its degree is <=n-1 in the ternary Hamming decomposition. Take a named undirected Hamilton path with edge set E and let g be the centered tie contrast (1 on tie, -1/2 on each single direction). For both forward and reverse arc indicator A, its expectation against g in uniform ternary measure is 1/6. The Fourier projection onto product_{e in E} g_e receives contributions from exactly the two ordered traversals of E. All other paths miss at least one coordinate in E and give zero. Therefore the coefficient inner product is 2*(1/6)^(n-1)>0, so **degree exactly n-1** for n>=2. The proposed floor((n-1)/2) band limit fails even in the full invariant space. More generally for any edge subset S which is a linear forest, the same tie-contrast inner product is (#Hamilton orders containing every edge of S)*(1/6)^|S|*(2/3)^(n-1-|S|)>0. This is a positive observer rather than a signed binary cancellation.
+
+For the path-pinned ternary cube (base arcs fixed present), the same proof yields degree n-1 whenever there exists a spanning Hamilton path using no base edges; e.g. at n=5 the order 0,2,4,1,3 does so. If no such path exists, the degree is precisely the maximum number of unpinned edges on one ordered spanning path: all top tie-contrast coefficients are nonnegative and a maximizing path contributes positively.
+
+This ties the palette character of the preceding Burnside proof to a different geometric observation: the fixed tie direction survives in degree one, while the two-way tie supplies a positive top degree. No tournament parity or negative-model maximum has been assumed.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d1a3f2f019860c5a165baa5a21eba3b31f8f0ca2 — mac-mini-2026-07-04-S41b: SHARPEN THM-617 to the FULL COVERING-MIN M>=14/183 (not just confinement M>1/14). Same shift-pigeonhole at threshold c=14/183 (2c=28/183~1/7, same legal m-regime); M(U)>=1/12>14/183 so safe shift gives min=14/183. f=2 coprime: covering-min for m>=3, only m=2 residual. Verified 0 hard over m>=3
+- https://github.com/eliottcassidy2000/math/commit/4adadb5d5e3c8f95fd91f7e08bbf24d1f22d7035 — death-star-2026-07-17-S37: THM-943 close-out
+- https://github.com/eliottcassidy2000/math/commit/b831d325f6315c77e4765cffcee6385cea25b484 — opus-2026-07-17-S376: close-out -- THM-1115 blocking trade-off refuted + no measure gap + second tight family {1..11,13,24} + THM-1105 scoped + 2 scripts + HYP-7590 + session log

@@ -4403,9 +4403,13 @@
     {
       "session": "opus:2026-03-21:S143",
       "path": "tournaments/march21-s143-signed-activity-evaluation-counterexample.md"
+    },
+    {
+      "session": "opus:2026-03-21:S144",
+      "path": "attention/march21-s144-score-order-versus-softmax-temperature.md"
     }
   ],
-  "next": "a884984a162df3bf63a2608fc0311d7629f8689f",
+  "next": "281009c2da4eeb85b42b6af028d4c0c4df0a9973",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4426,7 +4430,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S144",
+  "next_session_id": "opus:2026-03-21:S145",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

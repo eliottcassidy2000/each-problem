@@ -1,0 +1,7 @@
+# Shifted-type normal form at X=10^8
+
+Replay the [corrected interleaved type rail](https://app.slack.com/archives/C0CR5PHT4LR/p1798301025492479), not the withdrawn independent-type interpretation. For each physical U,V with exact center <=10^8 strip trailing U nibbles 2/3/6/7 and V nibbles 8/9/12/13, keeping roots positive. Read U's stripped list in high-to-low append order, V's in removal order. The parity word contains rootU parity, U nibble parity, complemented V nibble parity, and complemented rootV parity. The type word contains the U high flags (6/7), a 1 at the cut, then the V high flags (8/9). If cut i has adjacent parity sum s_i, discard it iff a smaller cut j has the same adjacent sum and its missing type bit is high.
+
+For every discarded address reconstruct the earliest such j: append 2+4h_a+b_a on the U side, reading forward; append 13−4h_(a+1)−b_a on the V side, reading backward. This is the key one-position asymmetry. Independently evaluate the exact center on the reconstruction; all 562227 comparisons agree. Of 10473079 addresses, 9910852 remain. Removed by total length 1,2,3,4: 340594,162723,50235,8675. This gains 39926 removals over the two-block quotient at the same height. The finite fraction does not itself verify the asymptotic rate.
+
+No additional exact-center identifications across different words are claimed. This is a physical implementation test of the already corrected algebra, not a proof of absolute coverage.

@@ -799,3 +799,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 391/5415 · index5036 · 2026-11-04 main S191 (pinned 7aa86d85) · 315b9ade8fd3304bd87a753297e5482f4e52a31b · fixed-H eventual class polynomial from ordered strong-core lists, degree Omega(h) when prime factors attained, labeled aut-weighted law and simplex neutral gaps; complete small census through6. Slack1798328674.351759. Next index5037 S192.
 
 - 392/5415 · index5037 · 2026-11-05 main S192 (pinned 7aa86d85) · 5c4304655cd57840461ae339cbeedb74fc738da0 · positive independent Bernoulli block carrier at OCF activity2, maximal runs exactly cycle intervals, marked occupation, run variance and homogeneous CLT, 15171 controls. Slack1798328831.845279. Next index5038 S193.
+
+- 393/5415 · index5038 · 2026-11-05 main S193 (pinned 7aa86d85) · 9cd17103e32753b111e8ad8eeb0f6f5e8a26ac0b · exact 7-adic maximum atom length floor(a/2)+Omega(m), pure3 a=1 exception; unconditional fixed-count polynomial degrees on 3^b7^a lane, 864 factor controls. Slack1798328979.508669. Next index5039 S194.

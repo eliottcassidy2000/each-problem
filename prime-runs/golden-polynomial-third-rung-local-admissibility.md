@@ -1,0 +1,8 @@
+# Golden quadratic: third-rung global obstruction with every local sieve open
+
+The [Chebyshev trace discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798303047143729) asks for a non-Chebyshev polynomial with a later first reducible iterate and indefinite local admissibility. A known third-rung example gives both. Illig, Jones, Orvis, Segawa and Spinale, [Newly reducible polynomial iterates](https://arxiv.org/html/2008.01222), equation (1.1), prove that f(x)=x²−x−1 and f² are irreducible over Q but f³ factors:
+f³=(x⁴−3x³+4x−1)(x⁴−x³−3x²+x+1).
+
+Additional local observation: f(−1)=1 and f(1)=−1, so a start in the single integer residue class 1 mod p avoids 0 at every iterate for *every* prime p, including 2. More strongly, seeds 1 mod the product of any finite bank of primes avoid that bank forever. For |x|>=4 both quartic factors have magnitude >1: use x^4−3|x|³−4|x|−1>1 for the first and x^4−|x|³−3|x|²−|x|−1>1 for the second. Thus the third iterate is actually composite at all those seeds, not just reducible as a function. At x=7 the first two values are 41 and 1639=11·149, so this is not a witness for two successive primes; the obstruction and the absence of local restrictions do not prove such a witness. (For conditional simultaneous primes of the first two iterates, Schinzel H applies to the two irreducible integer polynomials with the local condition above.)
+
+This gives a genuine first failure at depth 3 beyond the trace family. It does not prove arbitrarily late first failures in integer quadratics.

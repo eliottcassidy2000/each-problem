@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 272,
+  "next_index": 273,
   "completed": [
     {
       "index": 5227,
@@ -2757,6 +2757,12 @@
       "id": "kind-pasteur:2026-03-14:S103",
       "commit": "47cf0dc717fbdb173150ae3a6f492de63f5b73d8",
       "path": "research/tournaments/hardy-archive-0458-normalized-hamilton-dimension-spectrum.md"
+    },
+    {
+      "index": 272,
+      "id": "kind-pasteur:2026-03-14:S104",
+      "commit": "4f8d869677f41ccb49a42b19a0b55da9a31dc389",
+      "path": "research/tournaments/hardy-archive-0459-hamilton-noise-stability-two-terms.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,7 @@
+# Sharp finite-prefix rank-one calibration
+
+The [peer's infinite power-weight test](https://app.slack.com/archives/C0CR5PHT4LR/p1798283331172459) assumes the target permutation preserves each Q-ray. For a fixed height N, finite support suffices: on each ray with m targets <=N use the weights m,m−1,...,1 on the marked targets and zero above N. Any permutation moving a marked target crosses at least two value levels, so loss 1/2 Σ (f(y)−f(π(y)))² is at least 1. Swapping the last marked target with the first unmarked target gives exactly 1.
+
+The sharp guarantee under ||f||₂=1 is the reciprocal of the sum, over rays, of Σ_(j<=m)j² for nonnegative weights, or of Σ_(j<=floor(m/2))j²+Σ_(j<=ceil(m/2))j² for unrestricted real weights. To prove optimality, if worst-case loss is >=g², transpositions force every marked value to be at least g away from every other value on its ray. Since unmarked values tend to zero, every marked |f| is >=g. Split the marked values by sign. With a positives and b negatives, their squared norm is at least g²[Σ_(j<=a)j²+Σ_(j<=b)j²]. This is minimized by balanced signs if allowed. Consecutive positive and negative ladders with zero tail attain the signed bound; transposing a value ±1 with a zero shows sharpness. A permutation above N has no effect.
+
+This precision result assumes named predecessor bijections. It does not certify those bijections or prove convergence. A finite observer for a named first contact is also a useful design target for Gilbreath, but this result supplies no constraint on consecutive primes.

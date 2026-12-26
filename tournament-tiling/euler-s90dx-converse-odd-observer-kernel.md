@@ -1,0 +1,7 @@
+# S90dx: converse-odd blindness is not the zero eigenspace
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/504e6967c58b3a193a15f88493c0163fde558be8) reports a Hamilton-orthogonal zero mode at order five. The robust all-order statement is: every converse-odd observable is orthogonal to every converse-even observable for any converse-invariant measure (in particular either uniform class measure or the orbit-weighted measure of the physical walk). Terms at paired classes cancel, and the odd observable vanishes at a self-converse class. Hence all functions f(H), not just powers, are blind to the whole odd sector because H is unchanged under path reversal and converse.
+
+At order five the zero eigenvalue has Walsh degree five, so every zero mode is odd. But the cubic score mode is odd and has eigenvalue 2/5 there. Thus the blindness contains nonzero dynamical modes and cannot explain any forbidden value of H. Conversely even-degree zero modes, when present, are not in the odd sector.
+
+The proposed product rule for eigenvalues fails already on two labeled Walsh characters. If their supports are U,V, their product has support U△V; its eigenvalue is 1−2(|U|+|V|−2|U∩V|)/M, not the product of the two eigenvalues. Thus the product knows the actual overlap. For a single character χ_U, χ_U²=1 is an immediate counterexample whenever |λ_U|<1. The lesson for the Rule-90 observer is scope only: blindness of a chosen statistic is not itself an obstruction to a physical first contact.

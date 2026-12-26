@@ -707,3 +707,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 345/5415 · index 4990 · 2026-11-03 main S145 (pinned 7aa86d85) · 49da82aafcead4fa4a9e0db281b0f689a10b887b · exact pooled-parity carrier ranks n7/8/9=2668/13028/65908 via degree-profile triangularization and small signed partial-matching blocks, 196995 literal checks. Slack1798246344.851629.
 
 - 346/5415 · index 4991 · 2026-11-03 main S146 (pinned 7aa86d85) · 05316e90d2904a3316fac9724c71721bef5bd7fa · all-bank wheel path fragmentation, exact marked shift-stencil first-hit, B7 anchored periodic dilation 77/17017/215656441 at 1/2/4 periods, 1540 checks. Source confirms n10 rank345106. Slack1798246675.772329. Next index4992 S147.
+
+- 347/5415 · index4992 · 2026-11-03 main S147 (pinned 7aa86d85) · 8e4b81e1fa9028672053fe600d047a91801aad06 · square-sum triangle coefficient (sqrt2 log2−log(1+sqrt2))/3, eight equal parity fibers, exact distinct-root diagonal charge and clustering intensity. Slack1798246866.859689. Next index4993 S148.

@@ -74,3 +74,5 @@ for(const [R,bad,count,steps] of [
 }
 ```
 In the reused object, "bip" counts templates, not bipartiteness. This method also provides a general two-stage extension audit for arbitrary finite cores. A further optimization may discard an old boundary edge if its endpoints have no common outside neighbor: every triangle created by adding edges contains at most one old edge, and then that edge shares a common outside neighbor. Thus such irrelevant old edges cannot affect feasibility.
+
+Independent uncompressed replay (all 495 overlaps on each core): 747,717 and 614,595 maximal old masks respectively, zero failures; 7,281,876 and 5,726,306 solver calls, maximum 17 and 16. This validates the accelerated 983/990 universal-mask shortcut against the original full enumeration. Subsequent [all-overlap dual proof](https://github.com/eliottcassidy2000/each-problem/commit/9540e428827431c456ecf4ca2ff2ef18612a9d3d) closes larger boundaries.

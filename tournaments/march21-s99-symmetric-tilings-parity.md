@@ -1,0 +1,7 @@
+# S99: the symmetric tiling count is odd on every self-converse class
+
+The [archived blue skeleton session](https://github.com/eliottcassidy2000/math/commit/b29aa80095e158509bba0d3ef850005a9810b6ae) leaves the oddness of the number of grid-symmetric tilings in an individual self-converse class open. It follows directly from an action on its Hamilton-path chart.
+
+Fix a directed Hamilton spine with named positions and assign orientations to all nonconsecutive pairs. Each tournament class T has exactly H(T)/|Aut(T)| tilings: each directed Hamilton path gives a chart, and charts agree precisely when an automorphism maps one path to the other. This action is free since a path lists every vertex. The numerator is odd by Redei. The denominator is odd because a nontrivial involution on vertices swaps at least one pair, impossible for a tournament automorphism; Cauchy's theorem then excludes even group order. Hence each tiling fiber has odd size.
+
+Converse followed by reversing the spine positions acts on the tiling fiber of a self-converse class by an involution and is precisely the archived position reflection (fix the orientation convention on the spine). The fixed tilings have odd cardinality, since every other orbit has size two. A paired class has none because fixed tilings are self-converse. This uses neither a quotient tournament of vertex pairs nor a bijection of marked palindromic paths; it is a parity statement about the actual chart. It does not classify the precise number of fixed tilings or black/blue intraclass pairs.

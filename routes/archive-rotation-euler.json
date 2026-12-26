@@ -3879,9 +3879,13 @@
     {
       "session": "kind-pasteur:2026-03-20:S12",
       "path": "power-factorial-tower/s12-fixed-factorial-finite-search.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92e",
+      "path": "tournaments/s92e-spectrum-and-two-edit-common-path.md"
     }
   ],
-  "next": "ac6accfb60037a302384a81b32ce427321e63c8a",
+  "next": "4396d5db9e87a05c38a2ea540e50e41390a4443e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3902,7 +3906,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92e",
+  "next_session_id": "opus:2026-03-20:S92f",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

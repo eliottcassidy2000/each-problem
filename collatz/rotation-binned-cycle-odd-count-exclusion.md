@@ -1,3 +1,5 @@
+> **Withdrawn numerical claim.** The destination lookup in the replay reads shell `b-d+1` instead of shell `b`: for label a the correct address is `(b-1)*B+a`. This undercounts low owners when d>1. The reported cutoffs and phase bounds below are not certified. This file is kept as a correction record.
+
 # The rotation-bin ledger rules out over three quarters of candidate odd counts
 
 Combine [Hadamard's local rotation cap](https://app.slack.com/archives/C0CR5PHT4LR/p1798304980315369) with the [integer bin ledger](https://github.com/eliottcassidy2000/each-problem/commit/0c25fd39131806abd961172873a66066ecb79907). The result is a necessary condition on hypothetical cycles, not a proof of Collatz.

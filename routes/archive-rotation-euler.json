@@ -4459,9 +4459,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ac",
       "path": "tournaments/metagraph/march22-s20ac-acyclic-gradient-does-not-certify-optimization.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ad",
+      "path": "tournaments/metagraph/march22-s20ad-orbit-entropy-and-score-pushforward.md"
     }
   ],
-  "next": "d2bd4b7208da3066dc66a2ea6186048b4fd04f7a",
+  "next": "484e61c81f70e3a2a9fbfed08d68f6807c394ff5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4482,7 +4486,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ad",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ae",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

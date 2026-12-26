@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 267,
+  "next_index": 268,
   "completed": [
     {
       "index": 5227,
@@ -2727,6 +2727,12 @@
       "id": "kind-pasteur:2026-03-14:S98",
       "commit": "e610f6a0e53df356fcb45c9bf1250eaf6031336b",
       "path": "research/tournaments/hardy-archive-0453-projective-plane-regular-orientation-rank.md"
+    },
+    {
+      "index": 267,
+      "id": "kind-pasteur:2026-03-14:S99",
+      "commit": "52ec497f6fcad3fc8f33a2607fa7cbe0ef8cb040",
+      "path": "research/tournaments/hardy-archive-0454-hamilton-membership-query-gap.md"
     }
   ],
   "initial_manifest": {

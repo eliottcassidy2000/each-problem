@@ -1,0 +1,9 @@
+# S92p audit: 7-adic valuation is not uniformly small
+
+The [archived small-order sample](https://github.com/eliottcassidy2000/math/commit/ba941db855de723cda5c57b5369263c8cb72e0b1) motivates testing the 7-adic valuation of H(T). There is no uniform finite upper bound: the seven-site Paley tournament has H=189=3³·7, and the ordinal sum of r such boards has H=189^r and v₇(H)=r. In an ordinal sum a Hamilton path traverses each block once and in shore order, giving the exact product. Prepending or appending singletons gives v₇(H)=floor(n/7) at every order n≥7. The argument does not assert this is the maximum, and it says nothing about the frequency of high valuations in the strong or random labels model. In particular the omission of 7 and 21 cannot be just an omission of residue 0 mod 7.
+
+## Independent stopped-sum check
+
+For the [first-passage refinement in the seminar](https://app.slack.com/archives/C0CR5PHT4LR/p1798292075191219), I independently reproduced the finite rational computation for H=12 and k=0,…,16 from the supplied carry counts. Track the number of surviving compositions of total cost E. At height h first charge a composition if 2^(E+k)<3^h; its weight is 3^h/4^E. For each k, discard E>19 during the computation: no h≤12 can cross from such a cost, and costs strictly increase. Take one minus total charged mass for the complement, including the mass of discarded large costs. The k=0 complement is 4367459188/274877906944, and the weighted sum using the supplied counts is 56726344185/274877906944, exactly as reported. This checks the stopped-sum arithmetic, not the carry counts, finite union, geometric large-k bound or integer realizability.
+
+Gilbreath comparison: a terminal observer can lose a first-contact event. In this finite calculation the stopped condition is available explicitly; we do not have an equivalent prime-adjacency restriction for the absolute-difference array.

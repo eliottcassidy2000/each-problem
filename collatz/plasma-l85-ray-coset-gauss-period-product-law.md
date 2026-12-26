@@ -9,7 +9,7 @@ Pr(sum=0) = (1/p)[1 + T^{-k} sum_{a≠0} product_{j=0}^{k-1} η(a 3^j)].
 
 When d|k, write k=dm. The product factors into m repetitions of the d distinct A-cosets in H. Define the period norm on each H-coset C=aH by
 N_C=product_{j=0}^{d-1} η(a3^j).
-It is independent of the representative a, and is a real algebraic integer since conjugation either fixes or permutes the appropriate opposite H-coset; if -1 not in H, N_{-C}=conjugate(N_C) instead. The exact ray-coset formula is
+It is independent of the representative a, and is an algebraic integer. If -1 lies in H then N_C is real; otherwise N_{-C}=conjugate(N_C), so the sum over H-cosets is real. The exact ray-coset formula is
 
 **|S_k(p)| = T^{k-1}/p [1 + |H| sum_{C∈Fp*/H} (N_C/T^d)^m].**
 

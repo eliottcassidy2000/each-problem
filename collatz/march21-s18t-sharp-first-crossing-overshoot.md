@@ -1,0 +1,7 @@
+# S18t: the exact two-thirds factor is an overshoot bound
+
+[Archive S18t](https://github.com/eliottcassidy2000/math/commit/7cfc68e242ae32399c4830d5034ce5849ad9f30d) compares three uses of 2/3. Their mechanisms differ. At n=11 the transitive-triple ratio 2/3 is exact (unique-source count). In gl(4,R) the symmetric fraction including the scalar line is 10/16=5/8; excluding that line from numerator and denominator gives 9/15=3/5, neither 2/3. A measured layer-index proportion and the square-diagonal interpolation cannot identify those fractions.
+
+There is a separate literal 2/3 in the [strict-slope density bridge](https://app.slack.com/archives/C0CR5PHT4LR/p1798296853259909). Each extra reverse odd operation multiplies the slope by 2^e/3 with e≥1. A first crossing below threshold S therefore lies in [(2/3)S,S); it must have e=1 because all e≥2 multiply by more than one. The band does not shrink merely by increasing inverse depth. However, the bounded-multiplicity transfer only needs the uniform factor 2/3, a target spacing bound, and the uniform control of affine corrections along the selected distinct prefix. This is the meaningful exact use of the number in these sessions, not a cross-identification of the three archived readings.
+
+This note does not independently evaluate the claimed >13.1163% Haar mass or give an explicit isolated ordinary parameter. For Gilbreath no comparable overshoot law on actual consecutive-prime first contacts has been established here.

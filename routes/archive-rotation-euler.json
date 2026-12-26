@@ -3863,9 +3863,13 @@
     {
       "session": "kind-pasteur:2026-03-20:S8",
       "path": "tournaments/s8-depth-onset-needs-repeatable-moved-support.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-20:S9",
+      "path": "bernoulli-denominators/s9-fixed-point-divisor-certificate.md"
     }
   ],
-  "next": "3ac069aa23c52352bcbe4b2ad13c943da312cd6f",
+  "next": "4b0a2cc1ca95fb7624a3a25ff74d8d33423fdd37",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3886,7 +3890,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-20:S9",
+  "next_session_id": "kind-pasteur:2026-03-20:S10",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

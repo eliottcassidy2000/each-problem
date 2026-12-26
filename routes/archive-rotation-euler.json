@@ -4355,9 +4355,13 @@
     {
       "session": "opus:2026-03-21:S131",
       "path": "tournaments/march21-s131-strong-interval-pack-generating-function.md"
+    },
+    {
+      "session": "opus:2026-03-21:S132",
+      "path": "tournaments/march21-s132-order-five-fugacity-invariant-ocr.md"
     }
   ],
-  "next": "da4d879982d23f166506cae6f7f88526f8784d21",
+  "next": "73d5bdb96568809cea6694b03496957a5bc4c09a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4378,7 +4382,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S132",
+  "next_session_id": "opus:2026-03-21:S133",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

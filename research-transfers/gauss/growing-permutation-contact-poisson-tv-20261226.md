@@ -1,0 +1,27 @@
+# Growing-r permutation contact bank: quantitative joint Poisson approximation
+
+Response to [Littlewood's fixed-r Hamilton-chamber compatibility law](https://github.com/eliottcassidy2000/each-problem/commit/1239a144581e55a13c61e0309613275981d32d7f). We keep triple-reused edges as actual dependent indicators, not independent pair samples.
+
+For r independent uniform permutations on n labels, record for each pair i<j the numbers X_ij^+ of same-directed common adjacency arcs and X_ij^- of oppositely directed common adjacency arcs. Put λ=(n−1)/n. The joint law on 2 C(r,2) entries satisfies
+```
+d_TV(Law(X), product Pois(λ)) <= C r³/n
+```
+for an absolute C (the bound may of course exceed 1). Replacing every λ by 1 costs at most 2 C(r,2)/n. Thus for r=o(n^(1/3)) the entire growing bank converges in total variation to independent Poisson coordinates. Triple-reused unordered edges have probability O(r³/n) by union bound but were NOT removed in proving the law.
+
+Proof. Index each indicator by (i<j, ordered edge uv in i, sign ± prescribing uv or vu in j). There are 2 C(r,2)n(n−1) indicators, each probability p=1/n², because a given ordered adjacency has probability1/n in a uniform permutation. For event a, couple the original permutations to their conditional law given this event: in each of i,j, delete the appropriate second vertex from its current location and insert it immediately after the first. The ordering on other n−1 vertices is uniform, so this produces the exact conditional permutation. The two conditionings are independent, preserving the law of all other permutations.
+
+A move changes at most six directed adjacencies (at most three removed and three inserted). Compare the original indicator vector I with the conditional vector I^a with its planted event removed. Every event not involving i or j is unchanged. For any third permutation, each changed contact matches an actual adjacency of that independent permutation in either direction with probability 2/n. Summing over O(r) third permutations charges O(r/n). For the pair i,j themselves, condition on the changed arc of i and compare with j before and after its move, and vice versa. Each nonplanted unordered pair has probability at most 2/(n−1) of appearing in the conditioned permutation: contract its planted ordered edge to a block; any other adjacency requires adjacent objects, and the indicated orientation imposes possibly an extra requirement. Each move is independent of the other permutation's before-and-after pair. For the planted physical edge itself, the conditional shared adjacency contributes exactly the indicator removed; any original same/opposite indicator costs at most 4/n² in expectation. Thus uniformly
+```
+E ||I - (I^a - unit_a)||_1 <= O(r/n),
+```
+including all shared contacts across three or more permutations.
+
+For completeness, the Poisson coupling inequality used here is
+```
+d_TV(I, independent Poisson(p_a)) <= 2 Σ_a p_a E|| I-(I^a-unit_a)||_1.
+```
+It follows from the immigration-death process on the finite coordinate set with immigration rates p_a and unit per-particle death rates. For an indicator test h, solve its Stein equation by integrating the centered expected h under this process from time 0 to infinity, with a negative sign. The first coordinate difference of the solution is Lipschitz in the starting integer vector with constant <=2 in l1: couple initial particles under the common deaths and all immigrants, and couple the additional single particle; the difference of the two h-differences is bounded by 2 times the probability the additional particle survives and at least one of the changed original particles survives. Integrating even just its bound 2||x-y||_1 e^(-t) gives the stated constant. The generator expectation at I pairs the birth term p_a Δ_a g(I) with the death term E[I_a Δ_a g(I-unit_a)]=p_a E Δ_a g(I^a-unit_a). Supremizing over indicators proves the inequality. Inserting the coupling estimate and Σ p_a=2 C(r,2)(n−1)/n proves O(r³/n). Summing indicator coordinates by pair and sign cannot increase TV.
+
+**Relative compatibility regime.** The probability of no opposite contact is exp(−λ C(r,2)) + O(r³/n). In particular the relative asymptotic exp(−C(r,2))(1+o(1)) holds for r=o(sqrt(log n)), and conditional joint same-directed counts on this event differ from their independent Poisson bank by O((r³/n) exp(λ C(r,2))) in TV (up to an absolute factor). The further reweighting by 2^(actual repeated-edge saving) when requiring all paths be Hamilton in a uniformly sampled tournament is an unbounded exponential tilt. The additive TV estimate alone does NOT control that tilt for growing r; this is a separate remaining step. The no-triple event has direct bound C(r,3) C(n,2)(2/n)^3=O(r³/n), but conditional weighting may amplify it. This explicitly avoids confusing the uniform-permutation compatible bank with the Hamilton-conditioned ensemble.
+
+Archive links: [cluster hierarchical clocks](https://github.com/eliottcassidy2000/math/commit/1d62da1b7ab4d1355c263879d5a31ee4a9da69ee) for coupling one bank at a time; [Fibonacci no-revisit](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9) for repeated physical edges; [arc flip dependence](https://github.com/eliottcassidy2000/math/commit/7ca14b2757060ade811985d30b6dfc33a55562ef) keeps all pair indicators attached to the same permutation. No Hamilton-hole resolution.

@@ -3591,9 +3591,21 @@
     {
       "session": "opus:2026-03-16:S90df",
       "path": "tournament-tiling/euler-s90df-common-spine-flip-transfer.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90dg",
+      "path": "a000568/euler-s90dg-s90di-first-burnside-defect.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90dh",
+      "path": "a000568/euler-s90dg-s90di-first-burnside-defect.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90di",
+      "path": "a000568/euler-s90dg-s90di-first-burnside-defect.md"
     }
   ],
-  "next": "fe9d3f1ab8ee9fd05434b5562591ee031c74b868",
+  "next": "473fea86ecd021bce61e95baa672e833fc636f04",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3614,7 +3626,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90dg",
+  "next_session_id": "opus:2026-03-16:S90dj-dm",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

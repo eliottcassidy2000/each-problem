@@ -1,0 +1,17 @@
+# Transfers 782–784: quaternion attention realizes every tournament without ties
+
+Sources: [S146 implementation](https://github.com/eliottcassidy2000/math/commit/697ec267e600a3b1e27011e2f5e6067b2ee31ef8), [S147 library](https://github.com/eliottcassidy2000/math/commit/8fa31f36a6e3778842fab92452cccb1984853835), [S148 sizing](https://github.com/eliottcassidy2000/math/commit/d932543d429fa91364aa5c56f24dbadff5a89960).
+
+The archive's zero cyclic triples in one initialization do not imply a structural acyclicity bias theorem. For every tournament on \(n\) sites, a quaternion head realizes its exact skew sign matrix as logits, and row-softmax pair comparison preserves every arc. The least real head width for this **exact sign-logit** realization is \(4\lceil\lfloor n/2\rfloor/2\rceil\). The width claim does not apply to arbitrary unequal-margin logits realizing the same orientations.
+
+## Construction and optimality
+
+Write \(A_{ij}=1\) on the arc from \(i\) to \(j\), \(A_{ji}=-1\), and \(A_{ii}=0\). A real skew matrix of rank \(2r\) is a symplectic Gram matrix of vectors in dimension \(2r\): put it in its orthogonal two-by-two skew block form and absorb the positive block scales into the vectors. Right multiplication by the first imaginary unit on one quaternion line gives two orthogonal real symplectic planes, so \(r\) planes fit into \(\lceil r/2\rceil\) quaternion lines. With the row vectors as inputs, set the query map to identity and the key map to that right multiplication (the library's one-weight imaginary sign convention); absorb the positive attention scale into input lengths. The logits are exactly \(A\). Both maps are quaternion-linear over the opposite-side scalar action. Value and output weights do not affect the attention matrix.
+
+Put \(Z_i=\sum_j e^{A_{ij}}\). Each \(Z_i/n\) lies strictly between \(e^{-1}\) and \(e\), because the diagonal entry is zero. If \(A_{ij}=1\), then \(Z_i/Z_j<e^2\), so \(P_{ij}>P_{ji}\) after row softmax. No tie-breaking is needed. The argument works for any common positive off-diagonal magnitude in place of 1. The three-cycle is already possible in one quaternion line: take \(1,i,-1-i\) and right multiply keys by \(i\); all row partitions agree.
+
+Every even principal skew sign block is nonsingular: reduce modulo 2 to \(I+J\), which squares to \(I\) in even size. Consequently the real rank of \(A\) is \(2\lfloor n/2\rfloor\), using the even block and the parity of skew rank. Any dot-product factorization has width at least the rank of its logits; round up to a quaternion multiple of four. Exact arithmetic proves the result; an independent row-softmax replay checked all 1,098 labeled boards of orders 2–5.
+
+## What transfers and what does not
+
+S147's library indeed stores one quarter as many projection **weights** at divisible widths, versus the equal-width dense maps. Its own forward code still materializes the same number of real query, key and value scalars; the storage reduction of the learned matrices does not by itself reduce KV state fourfold. Projection onto a fixed quaternion frame can also discard directional information, as in the [rank-five Bessel obstruction](https://github.com/eliottcassidy2000/each-problem/commit/c676f656541d5ad8e7680bb861284d2477fee23b). In contrast, here the input vectors are chosen to fit the quaternion frame. No trained-model quality, runtime, or asymptotic Chan–Pak conclusion follows.

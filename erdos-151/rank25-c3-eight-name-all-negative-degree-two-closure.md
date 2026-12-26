@@ -70,3 +70,28 @@ let n9=[1111,1117,1141,1937,2501,2757,2885,3473,3729];console.log(weak([n9]));
 ```
 
 Archive lenses: [shadow or loose correction](https://github.com/eliottcassidy2000/math/commit/9fa4a94ab9a22f92b8b7f3082ed73699bd1c7d83), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [single-core signature gaps](https://github.com/eliottcassidy2000/math/blob/963883784945a24595973244a5eb1e9d7c528909/05-knowledge/hypotheses/HYP-2198-single-core-signature-gap-complete.md). The physical anchor and the forbidden shared failures, rather than the scalar price alone, close the exact branch.
+
+Exact scalar replay table: columns partition, z=3528 Z, numerator and denominator of W/15, numerator and denominator after one non-+4 entry (all latter numerators strictly smaller than denominators):
+
+```
+11111111,448,1792,2184,88200,137592
+2111111,462,1848,2142,91728,134946
+221111,476,1904,2100,95256,132300
+22211,490,1960,2058,98784,129654
+311111,496,1984,2040,100296,128520
+2222,504,2016,2016,88200,112896
+32111,510,2040,1998,103824,125874
+3221,524,2096,1956,107352,123228
+3311,544,2176,1896,112392,119448
+332,558,2232,1854,100296,103824
+```
+Count-only complement-budget standalone replay:
+```js
+function solve(names,A){const pc=x=>{let n=0;while(x){x&=x-1;n++}return n},pop=x=>{let n=0;while(x){x&=x-1n;n++}return n};let cuts=Array.from({length:2048},(_,i)=>2*i+1).filter(x=>pc(x)===6),E=[],pairs=[];for(let i=0;i<12;i++)for(let j=i+1;j<12;j++){let z=0n;for(let k=0;k<462;k++)if(((cuts[k]>>i)^(cuts[k]>>j))%2===0)z|=1n<<BigInt(k);E.push({i,j,s:1<<i|1<<j,z,m:1n<<BigInt(E.length)})}
+let bank=new Map;for(let i=0;i<66;i++)for(let j=i+1;j<66;j++)for(let k=j+1;k<66;k++){let a=E[i],b=E[j],c=E[k],s=a.s|b.s|c.s;if(pc(s)!==6)continue;if(!bank.has(s))bank.set(s,[]);bank.get(s).push({z:a.z&b.z&c.z,m:a.m|b.m|c.m,edges:[[a.i,a.j],[b.i,b.j],[c.i,c.j]]})}
+let opts=names.map(s=>[...bank.get(s),...bank.get(4095^s)]),budget=46*A+42*(9-A)+84-462,nodes=Array(A+1).fill(0),prune=Array(A+1).fill(0),minLoss=Infinity,witness=null;
+function rec(remaining,used,covered,loss,depth,chain){nodes[depth]++;if(!remaining.length){if(loss<minLoss){minLoss=loss;witness=chain}return}let lower=loss,best=null;for(let i of remaining){let live=[],min=Infinity;for(let x of opts[i])if(!(x.m&used)){let d=pop(x.z&covered);if(loss+d<=budget){live.push([x,d]);min=Math.min(min,d)}}if(!live.length){prune[depth]++;return}lower+=min;if(!best||live.length<best.live.length)best={i,live}}if(lower>budget){prune[depth]++;return}let todo=remaining.filter(i=>i!==best.i);for(let [x,d]of best.live){rec(todo,used|x.m,covered|x.z,loss+d,depth+1,[...chain,{name:names[best.i],edges:x.edges}])}}
+rec(names.map((_,i)=>i),0n,0n,0,0,[]);return {A,budget,nodes,prune,minLoss,witness}}
+console.log(solve([373,629,821,1191,1203,2205,2889,3101],8));
+console.log(solve([1111,1117,1141,1937,2501,2757,2885,3473,3729],9));
+```

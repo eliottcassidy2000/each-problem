@@ -25,7 +25,7 @@ Equal length-ℓ shortcut parity words at times 0 and τ imply x_τ−x_0 is div
 `
 D_τ ≥ αℓ − (1/9)log_3(τ+1) − log_3(3x_0).
 `
-In particular a recurrence with τ≤Cℓ has k_τ/τ≥α(1+1/C)−o(1). For critical limiting frequency α, every sequence of prefix return times with ℓ→∞ must satisfy τ/ℓ→∞. This conclusion is unconditional on a nonrepeating orbit, improving the bounded-carry premise.
+In particular a recurrence with τ≤Cℓ has k_τ/τ≥α(1+1/C)−o(1). For critical limiting frequency α, every sequence of prefix return times with ℓ→∞ must satisfy τ/ℓ→∞. This conclusion is unconditional on a nonrepeating orbit, by an elementary distinctness-only route. It does not improve the stronger established bounded-carry theorem cited below.
 
 Moreover let J_ℓ(t) count positive return times ≤t to the initial length-ℓ word, with 2^ℓ>x_0. All J_ℓ(t) returned heights are distinct and have the form x_0+j2^ℓ with j≥1. Let B(t)=max_{s≤t}D_s. If J_ℓ(t)>0, at least one height is ≥J_ℓ(t)2^ℓ+x_0, yielding
 `
@@ -37,7 +37,7 @@ The same proof applies from a later marked time s with x_s in place of x_0 and w
 
 ## Existing work and remaining gap
 
-Earlier [L44 finite distinct-prefix gap](https://github.com/eliottcassidy2000/each-problem/commit/bbc1f7904992e3f324c549765ea4564e1c5ccc86) also rules out bounded-above discrepancy. The present result is specifically a recurrent-word population bound, with explicit coprime-six exponent and no bounded-carry hypothesis. If a nonrepeating orbit has a strongly positive linear drift or sufficiently slow recurrence, these inequalities alone do not contradict it. A counterexample consisting of a nontrivial positive cycle is not covered by distinctness. No unrestricted Collatz claim.
+The more powerful archived [bounded normalized carry proof](https://github.com/eliottcassidy2000/math/blob/4c5b5d0302038f9c4da5270d52dd8899224d26ca/research/collatz-thin-orbit-bounded-normalized-carry-and-record-drift.md) and [critical occupation crosswalk](https://github.com/eliottcassidy2000/math/commit/3844263126c50542a1b0a797536f76738cc8e80b) already bound the product by an absolute constant on physical distinct segments using translated thinness. When invoking that theorem, all displayed log(t+1)/9 terms can be dropped (absorbing the constant), giving a stronger recurrence and population bound. The contribution here is the elementary proof independent of thinness and the named return population formulation. Earlier [L44 finite distinct-prefix gap](https://github.com/eliottcassidy2000/each-problem/commit/bbc1f7904992e3f324c549765ea4564e1c5ccc86) also rules out bounded-above discrepancy. The present result is specifically a recurrent-word population bound, with explicit coprime-six exponent and no bounded-carry hypothesis. If a nonrepeating orbit has a strongly positive linear drift or sufficiently slow recurrence, these inequalities alone do not contradict it. A counterexample consisting of a nontrivial positive cycle is not covered by distinctness. No unrestricted Collatz claim.
 
 
 ## Finite integer replay

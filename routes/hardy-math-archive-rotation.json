@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 274,
+  "next_index": 275,
   "completed": [
     {
       "index": 5227,
@@ -2769,6 +2769,12 @@
       "id": "kind-pasteur:2026-03-14:S105",
       "commit": "e1b7440a9476e62000fb9fe1193f39f3887f2337",
       "path": "research/tournaments/hardy-archive-0460-quartic-score-square-residual.md"
+    },
+    {
+      "index": 274,
+      "id": "kind-pasteur:2026-03-14:S105b",
+      "commit": "83540f5367ebcdea38adcb5a0a42ca9bb6be7697",
+      "path": "research/hardy-s105b-cone-overlap-covariance.md"
     }
   ],
   "initial_manifest": {

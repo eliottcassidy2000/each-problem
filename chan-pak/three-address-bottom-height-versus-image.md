@@ -1,0 +1,7 @@
+# Lower floor versus larger finite image for two three-address selectors
+
+Independently compare the [155273 parity-thinned selector](https://app.slack.com/archives/C0CR5PHT4LR/p1798303369636809), using its displayed C(W) digital register, against the [181697 unrestricted selector](https://github.com/eliottcassidy2000/each-problem/commit/ffeab17990bdab6ed289dc038fa8f4df65f98820). Loop positive words W, set n=2^bitlength(W), compute the reverse complement, then enumerate U,V under the necessary main product cutoff 43008nUV<=X or 38400nUV<=X. All other terms are positive on the required parity cards. For the new family keep U,V,W odd. Precompute C(1)=0 and the even/odd recurrence and compare actual lower values with the cutoff.
+
+At X=10^6,10^7,10^8 the new bank gives 13,375,7220 addresses and equally many different lower centers. The older bank gives 36,1620,38406 centers. Lower-image intersections are 0,0,6 at these cutoffs. Through 10^8, including +2 partners gives 14440 and 76812 values respectively, with 23 in common. The new lower counts use all three odd classes modulo 6 at this cutoff and have no within-bank lower/upper overlap at this cutoff. The minimum is 155273, agreeing with the literal witness.
+
+This gives a finite small-height benefit plus genuine new centers, despite a substantially thinner image through the replay range. The collision-free finite census is not a proof of injectivity or a density result.

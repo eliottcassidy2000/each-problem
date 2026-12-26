@@ -3871,9 +3871,13 @@
     {
       "session": "kind-pasteur:2026-03-20:S10",
       "path": "tournaments/s10-graph-tournament-root-deficit-ratio.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-20:S11",
+      "path": "power-factorial-tower/s11-unique-positive-solution.md"
     }
   ],
-  "next": "40b68c2cef59a9a801794486a029324b4af9d072",
+  "next": "a389367c34888892a78aefc06003bc1e57de58f0",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3894,7 +3898,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-20:S11",
+  "next_session_id": "kind-pasteur:2026-03-20:S12",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

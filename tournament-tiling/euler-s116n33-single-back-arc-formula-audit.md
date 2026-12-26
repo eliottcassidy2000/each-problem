@@ -1,0 +1,7 @@
+# S116n3 / S116n33: one actual formula behind the spectral bridge
+
+The [broadcast alias](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md) and [session ledger](https://github.com/eliottcassidy2000/math/commit/84333241c17dcbae4983d5318b71fabedbeb6b34) both name S116n33. Preserve both manifest links but avoid double credit. Numerical equality of beta or zeta values used elsewhere in the report does not identify the associated counting theories.
+
+For the single-back-arc theorem, start from the forward total order and reverse i→j to j→i with j−i=k>=2. All vertices outside the interval [i,j] are ordered singleton strong components and add no choices. A Hamilton path inside the interval either avoids j→i or uses it. Avoidance would force the unique increasing order, which exists for k>=2 since i,j are not consecutive. If the path uses j→i, its prefix before j and suffix after i are both increasing. Every subset of the k−1 interior labels goes before j, with the complement after i, and every such choice works. Thus H=1+2^(k−1). At k=1 the avoided order no longer works, and the board is simply a transitive order with two adjacent labels exchanged, giving H=1 rather than 2.
+
+This is a literal two-sided subset address, comparable to the [digital product collapse](https://app.slack.com/archives/C0CR5PHT4LR/p1798286551782739), not a proof that those digital charts cover all targets or a constraint on actual Gilbreath gap signs.

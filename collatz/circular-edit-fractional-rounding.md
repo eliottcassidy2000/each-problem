@@ -1,0 +1,7 @@
+# Circular edit multicover loses less than one position to integrality
+
+For the [circular edit bank](https://github.com/eliottcassidy2000/each-problem/commit/1f9e14cb1d78d2f2c07ee4ad1a6416ab58d05a82), allow real edit weights in [0,1] and minimize their total. If the optimum is K*, the exact integer optimum is ceil(K*).
+
+Indeed, a fractional solution of mass K* can be increased to mass ceil(K*) by raising weights that have not reached their unit capacities, since all interval constraints are lower demands. At an integer total K the difference constraints in prefix variables have integer weights (the only wrap terms are ±K); hence any feasible real potential has an integer replacement, obtained by adding a common source and taking shortest distances. The discrete differences then belong to {0,1}. More explicitly one can round all prefix values down at once: if S_b−S_a≥integer d, then floor(S_b)−floor(S_a)≥d, and floor(S_(i+L))=floor(S_i)+K because K is integer. The lower bound on any integral solution follows from the LP relaxation.
+
+This is exact for arbitrary overlapping circular windows with integral demands and unit per-position capacities. For example, three cyclic two-site intervals each demanding one edit have fractional optimum 3/2 but integer optimum 2. For weighted editing costs the same rounding need not minimize cost. The result applies to the [named-height replay](https://app.slack.com/archives/C0CR5PHT4LR/p1798311147281549) once its actual circular interval bank is supplied; it does not certify a new Collatz height restriction.

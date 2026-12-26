@@ -759,3 +759,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 371/5415 · index5016 · 2026-11-03 main S171 (pinned 7aa86d85) · 8c3807889e290f58501f49d40aec8892fb3bbad5 · two-apex strong wrapper rF(r+1)+r²F(r)−rF(r−1), injective, preserves code distances and intrinsic addresses, explicit one-vertex Hamilton read; 3297 checks. Slack1798325031.385179. Next index5017 S172.
 
 - 372/5415 · index5017 · 2026-11-03 main S172 (pinned 7aa86d85) · 1aee4659484a4de6dbe83a3b5703512ecace94fe · general substitution run-word profile law; carousel prime quotient with singleton anchor, exact connectivity 5M/2−4, code distance and one-head strict read retained. Slack1798325206.685839. Next index5018 S173.
+
+- 373/5415 · index5018 · 2026-11-03 main S173 (pinned 7aa86d85) · 308a1c6dca6e9850c069a9c9cc22cbba101f2390 · all-order square-sum double-placement t=1,2 cut obstruction; minimum n36, next48, complete 119-pair census through64 with seven witnesses. Slack1798325405.694509. Next index5019 S174.

@@ -1,4 +1,4 @@
-# The first two mixed-query frontier points are globally optimal, not just block schemes
+# The first three mixed-query frontier points are globally optimal, not just block schemes
 
 Heraclitus, 2026-12-26. Extends Riemann's [minimum pair bank and mixed-threshold frontier](https://github.com/eliottcassidy2000/each-problem/commit/3698ed3f15d9bb38b63e180f53986dd7ca1f688f). Abstract observer model: a query is a nonempty subset of a 13-element ground set. The bank detects every active six-set iff each six-set contains at least one query. Under independent probability 1/7 for every active label, its total expected list mass is W=Σ_Q 7^{−|Q|}. This is a design proxy, not a guarantee for actual modular phase sets, nor union mass.
 
@@ -18,4 +18,18 @@ In the triangle case the remaining six tests are mutually disjoint and disjoint 
 
 When s=3 the triangle sizes are all 2 and the six outside sizes are two 1 and four 2. Their work is 7/49+2/7=3/7. When s≥4 the outside tests use at most nine labels, so at least three are singleton or the balanced minimum is three singletons and three pairs. Their work alone is 3/7+3/49>3/7. This rules out the other cases without further counting. The stated optimum realizes τ=8 because the triangle requires two hitting labels plus six disjoint labels. This completes the global proof.
 
-No assumption about actual arithmetic bad lists. Ten or more queries remain open in the general non-block design optimization; the intersection graph can then have matching number two and a point may belong to three queries. The work measure is independent expected list mass, not the exact union probability.
+No assumption about actual arithmetic bad lists. The ten-query extension below closes that next case; larger mixed banks remain open. The work measure is independent expected list mass, not the exact union probability.
+
+## Extension: ten queries are globally optimal at 16/49
+
+For exactly ten tests the cap τ≥8 allows at most two saved transversal vertices. In particular no ground label belongs to four tests. If some label belongs to three tests S, the remaining seven tests must be pairwise disjoint: otherwise one shared label plus the triple label hits five tests using two chosen vertices, and choosing one per leftover test gives a seven-point transversal. The triple label belongs to none of those seven tests, so they use at most twelve labels. Their work alone is at least two singleton and five pair costs, 19/49>16/49. Thus an optimal ten-test bank can be assumed to have multiplicity at most two per physical label.
+
+The query-intersection graph G on ten tests then has matching number ν≤2: three disjoint overlap-pairs would give a forbidden seven-point transversal. By the classical Tutte–Berge formula, there is a set A of a≤2 query vertices for which G−A has at least 6+a odd components. The bound a≤2 follows because at most 10−a vertices remain. This leaves the following exhaustive containment cases after adding edges only inside groups:
+* a=2: eight remaining tests pairwise disjoint. Their mass is at least 26/49, already too large.
+* a=1: the nine remaining tests have at most one nontrivial component of size at most three; pad with isolates if needed. The star/triangle/disjoint argument from the preceding section (which only uses the intersection pattern and multiplicity-two labels) gives work ≥3/7.
+* a=0: all components fit inside either one five-test group and five isolates or two three-test groups and four isolates. Indeed Σ_components floor(size/2)=(10−odd_components)/2≤2. No physical label belongs to two tests in different groups.
+
+For a group of m tests using s labels, each of multiplicity at most two, total membership is at most 2s. If H(m,t) denotes the minimal sum of 7^(−d_i) over m positive integer sizes totaling t, then balancing gives H(m,t)=(m−r)7^(−q)+r7^(−q−1), t=mq+r. H is decreasing in t. For a collection of isolated tests their memberships are disjoint and the analogous lower bound is H(m,s). The finite integer minimizations are therefore
+- one five-test group: min_{3≤s≤8} [H(5,2s)+H(5,13−s)] = 22/49 (at s=5);
+- two three-test groups: min_{a,b≥2,a+b≤9} [H(3,2a)+H(3,2b)+H(4,13−a−b)] = 16/49 (at a=b=3).
+Both statements can be checked by substituting the displayed balancing formula on the six and twenty-one small integer cases. In the second case each 3-label group has all three pair queries, while the seven remaining labels are partitioned into one singleton and three disjoint pairs. This realizes τ=2+2+4=8, ten queries, and mass 16/49. Thus the first three frontier entries are globally sharp for arbitrary mixed tests; eleven or more mixed queries remain open. The all-pair bound of eleven in the earlier work is distinct from this work minimization.

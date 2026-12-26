@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **125/5413**. Next **927**, raw928, opus:2026-03-22:S197, source cb648f61698f5e6b1bd303088244598ca12c708f (pinned manifest line 930).
+Completed **126/5413**. Next **928**, raw929, opus:2026-03-22:S198, source 423aa57e90f4d7c044c711750e93501f13f0b694 (pinned manifest line 931).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -266,3 +266,5 @@ Completed **125/5413**. Next **927**, raw928, opus:2026-03-22:S197, source cb648
 |124|925|[S195](https://github.com/eliottcassidy2000/math/commit/a3dc8c8102b004776e1a8ed54d3b0b3aa187567a)|[Exact two-clock mixing and four-clock regular score return via directed four-cycles](https://github.com/eliottcassidy2000/each-problem/commit/5291cf555b6cb9fe22e08847c76c5c5a6174841c)|
 
 |125|926|[S196](https://github.com/eliottcassidy2000/math/commit/c852b9fb7b006907191b440d1cea24d80f9a1db0)|[Biased-order Pochhammer neutral-flip crossover and compression entropy correction](https://github.com/eliottcassidy2000/each-problem/commit/9836e8c4f2489c76ba8d8c0a1fa733d09294ab06)|
+
+|126|927|[S197](https://github.com/eliottcassidy2000/math/commit/cb648f61698f5e6b1bd303088244598ca12c708f)|[Correlated block neutral-flip three-scale law](https://github.com/eliottcassidy2000/each-problem/commit/b762f0fadb46c1a25aee25c8e565e39b19c4a2d6)|

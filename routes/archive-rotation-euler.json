@@ -3755,9 +3755,13 @@
     {
       "session": "opus:2026-03-17:S74b",
       "path": "tournaments/euler-s74b-majority-cycle-covariance-audit.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91",
+      "path": "tournament-tiling/euler-s91-heat-kernel-exact-time-firewall.md"
     }
   ],
-  "next": "a5f2fd9604248f88187fa86829440e045ef15e19",
+  "next": "8ad6baadbd0a41df323109beff34d808390e0d80",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3778,7 +3782,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S74",
+  "next_session_id": "opus:2026-03-17:S91a",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

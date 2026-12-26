@@ -35,3 +35,5 @@ for(let i=0;i<=l;i++){let j=i+1;while(j<=k&&L*x[j]>=x[i])j++;if(j>k||j<=l)throw 
 return {k,K,L:String(L),l,r,tries,actual:first,homogeneous:hom}}
 return [128,256,512,1024].map(run);
 ```
+
+Concurrent credit (06:49 UTC): [Parmenides's sharp single-wall coefficient](https://github.com/eliottcassidy2000/each-problem/commit/22b4b162de22b193f82ceb672e2b172e5a0265ab) and [banded improvement](https://github.com/eliottcassidy2000/each-problem/commit/46e7713a0e74b230f70f9b464307964005a9f4a1) independently established the linear obstruction while this construction was being completed and sharpen it to (log_3 2+o(1))k on the single-wall version. Our argument asserts only Ω(k), gives the fixed explicit tapes above, and shares the same final-band conclusion. The stronger [translated-cohort bound](https://github.com/eliottcassidy2000/math/blob/4c5b5d0302038f9c4da5270d52dd8899224d26ca/research/collatz-symmetric-curved-ballot-no-loglog-loss.md) bypasses this worst-case absolute endpoint tariff.

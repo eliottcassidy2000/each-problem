@@ -3811,9 +3811,13 @@
     {
       "session": "opus:2026-03-17:S91n",
       "path": "a000568/euler-s91n-second-odd-burnside-sector.md"
+    },
+    {
+      "session": "opus:2026-03-19:S92",
+      "path": "tournaments/euler-s92-ordinal-priority-scoring-audit.md"
     }
   ],
-  "next": "9dfdfc63d26f8418203ab49f3c6f896f88b3b51d",
+  "next": "a9cb02c7cab4539a894d083328e20717682b291c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3834,7 +3838,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-19:S92",
+  "next_session_id": "opus:2026-03-19:S92a",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

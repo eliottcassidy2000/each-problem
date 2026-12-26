@@ -290,3 +290,5 @@ Completed **137/5413**. Next **939**, raw940, opus:2026-03-22:S209, source b17e6
 |136|937|[S207](https://github.com/eliottcassidy2000/math/commit/f3133af3c934a26142be69842e7a74cd761f96e0)|[Exact cactus score entropy and effective-size counterfamily](https://github.com/eliottcassidy2000/each-problem/commit/42533ba170da06858ab5633de66bb821904f21d2)|
 
 |137|938|[S208](https://github.com/eliottcassidy2000/math/commit/5e49d9162dbe31cdde77f89e7192572a094316d7)|[All 4096 STS9 signs, maximum H=3333 versus named H=3357, 16 marked orbits](https://github.com/eliottcassidy2000/each-problem/commit/3accbd4cf798cd2377e1eabf655f11645da52a68)|
+
+|138|939|[S209](https://github.com/eliottcassidy2000/math/commit/b17e63404c8e4f0901e136dac4dcebfaa7e56ca4)|[First strict Hamilton-score majorization reversal, order six, all-order padding](https://github.com/eliottcassidy2000/each-problem/commit/7e27e0780342ccc5ec4cc03f60f14efd5b11c0c0)|

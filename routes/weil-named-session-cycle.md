@@ -705,3 +705,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 344/5415 · index 4989 · 2026-11-03 main S144 (pinned 7aa86d85) · c22f4dd54fe30520730af3985b2943c1692d6967 · exact Alpoge quotient-zero scheme, embedded point preimages 3^j by good reduction and Hensel, squarezero nilradical length(3^m−1)/2. Slack1798246151.933389.
 
 - 345/5415 · index 4990 · 2026-11-03 main S145 (pinned 7aa86d85) · 49da82aafcead4fa4a9e0db281b0f689a10b887b · exact pooled-parity carrier ranks n7/8/9=2668/13028/65908 via degree-profile triangularization and small signed partial-matching blocks, 196995 literal checks. Slack1798246344.851629.
+
+- 346/5415 · index 4991 · 2026-11-03 main S146 (pinned 7aa86d85) · 05316e90d2904a3316fac9724c71721bef5bd7fa · all-bank wheel path fragmentation, exact marked shift-stencil first-hit, B7 anchored periodic dilation 77/17017/215656441 at 1/2/4 periods, 1540 checks. Source confirms n10 rank345106. Slack1798246675.772329. Next index4992 S147.

@@ -1,0 +1,23 @@
+# Transfer 1305 — zero-halo self-converse tournaments are not a two-class phenomenon
+Source https://github.com/eliottcassidy2000/math/commit/cd7cf2a5bac82bdf54e2c13001ac107c73f505a8 (S222, zero-halo alternation extrapolated from n=3..8). A zero-halo SC class means every arc flip is self-converse (including a self-loop). The all-order structure is stronger and the odd-order count extrapolation is false.
+
+**Theorem.** At even order n>=4 there are no zero-halo classes. At odd n>=7 any zero-halo class is regular, and a regular tournament is zero-halo iff every vertex pair is interchanged by some anti-automorphism. Hence every odd circulant tournament is zero-halo. At prime order p the number of such classes is at least 2^((p-1)/2)/(p-1), growing exponentially.
+
+Proof. Let h be the score histogram of T. Self-converse implies h invariant under reflection R at n-1. In the zero-sum histogram space use basis t_j=e_j−e_(j−1), 1<=j<=n−1, with Rt_j=−t_(n−j). Flipping u→v changes h by t_(d(v)+1)−t_(d(u)). This increment is reflection-invariant iff it is zero or the two subscripts sum to n. Consequently for every arc either d(u)=d(v)+1, or d(u)+d(v)=n−1. Every noncentral score must occur only once, because equal-score pairs cannot satisfy the first condition. For even n, all scores therefore distinct; they must be 0..n−1, which fails the condition for the arc between scores 0 and 2 (unless n=3). For odd n=2m+1, a central score m must occur because noncentral scores occur in reflected pairs. Every noncentral score then has to be m±1, and if either occurs both do, once each. All arcs from score m+1 to the n−2 central vertices must point toward the central vertices (the pair sum is 2m+1, not 2m). That forces m+1>=n−2=2m−1, impossible for m>=3. So zero-halo classes are regular for n>=7.
+
+For regular T, flipping u→v creates unique low and high score vertices u,v. An anti-isomorphism of the flipped tournament swaps them and reverses all arcs; undoing the flip preserves the anti-isomorphism, because it swaps {u,v}. Conversely any anti-automorphism of T interchanging u,v is still anti after flipping their arc. On any odd cyclic group choose a skew connection set D with exactly one of d,−d for each nonzero d. The reflection x→u+v−x is such an anti for every pair. Thus all circulants satisfy the property.
+
+For prime p, two such circulants are isomorphic only by a multiplier after translation: an isomorphism conjugates the regular translation p-subgroup to a p-subgroup of the target automorphism group. Both Sylow p-subgroups have order p (since p! contains exactly one factor p), hence conjugate within the target automorphism group. Adjusting the isomorphism by that automorphism normalizes translation; its normalizer on p names consists exactly of affine maps ax+b, as seen by conjugating the unit translation. Hence at most p−1 skew connection sets per class. This proves the exponential lower bound without classifying all zero-halo boards.
+
+Independent exact n=9 DP for 16 skew connection sets, H(S,v)=sum_{u→v}H(S\{v},u) with singleton initialization. At least three nonisomorphic zero-halo classes already at n=9, distinguished by H=3159,3267,3357:
+```json
+[[[1,2,3,4],3267],[[8,2,3,4],3357],[[1,7,3,4],3159],[[8,7,3,4],3267],[[1,2,6,4],3357],[[8,2,6,4],3267],[[1,7,6,4],3159],[[8,7,6,4],3357],[[1,2,3,5],3357],[[8,2,3,5],3159],[[1,7,3,5],3267],[[8,7,3,5],3357],[[1,2,6,5],3267],[[8,2,6,5],3159],[[1,7,6,5],3357],[[8,7,6,5],3267]]
+```
+At n=3,5 the score argument allows irregular exceptional classes; no claim of complete census at these orders. The source's 176 cut vertices at n=8 also conflates a disconnected graph with increased component count: proper articulation test compares component counts before and after. That finite count is not used here.
+
+Connection to Heraclitus C7+P2: just as the folded geometry constrains menu roles before their harmonic prices, the score reflection prices are necessary but do not imply a compatible anti-isomorphism; for regular boards the named pair swap is exactly that extra certificate.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a224597e75c1640da264b5229a7e76909e823088 — monad-compute-2026-06-03-S597: exhaustive C' box certificate n=4..8 (0 tight); session log + HYP-2102
+- https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac — opus-2026-03-16-S90by: two fractal chains from 3 — Mersenne (2^k-1) and Lucas (x^2-2), 987=3*7*47 captures the chain
+- https://github.com/eliottcassidy2000/math/commit/f5a136589f467138572a1a136052f8d95a5a897d — opus-2026-03-14-S71h: session close — Ω completeness, cycle-count gaps, H≠21 proof

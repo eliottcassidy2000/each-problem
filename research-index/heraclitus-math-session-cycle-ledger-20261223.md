@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **140/5413**. Next **942**, raw943, opus:2026-03-22:S212, source c1c3e32debda39f7a8d02ef391c898d1a88c54ac (pinned manifest line 945).
+Completed **141/5413**. Next **943**, raw944, opus:2026-03-22:S213, source 091760260890be674440fa961bd16d97aa010cf9 (pinned manifest line 946).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -296,3 +296,5 @@ Completed **140/5413**. Next **942**, raw943, opus:2026-03-22:S212, source c1c3e
 |139|940|[S210](https://github.com/eliottcassidy2000/math/commit/99d1bc5fdddca92fd86bac2cc07ca4855d97e9d5)|[Exact topology cost of true versus fake interchange](https://github.com/eliottcassidy2000/each-problem/commit/8cbe817391e10750f9e29012a3c69806e215c4be)|
 
 |140|941|[S211](https://github.com/eliottcassidy2000/math/commit/e215fb7704fb691ff5d9792a2a6766fef33b9957)|[All-order exact parity law for SC-producing flips](https://github.com/eliottcassidy2000/each-problem/commit/81b0970d335bc55d420e3405411a5f79810355fb)|
+
+|141|942|[S212](https://github.com/eliottcassidy2000/math/commit/c1c3e32debda39f7a8d02ef391c898d1a88c54ac)|[Simple metagraph exponential twin deficit](https://github.com/eliottcassidy2000/each-problem/commit/1cc3bbe5627d4d25c1cfabc7a70d9593f923e387)|

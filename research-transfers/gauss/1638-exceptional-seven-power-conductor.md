@@ -1,0 +1,11 @@
+# Transfer 1638 — exact exceptional-prime power family
+Source: https://github.com/eliottcassidy2000/math/commit/dc31f274f501d54b9e99f24658aa9a494c1b459d
+The archive excludes H=7 and H=21 globally; this does not exclude their higher powers or multiples. Here is a finite arithmetic generator for every H=7^e with e≥2. Use the following outgoing row masks, bit j indicating an arc from i to j, zero-based:
+- n=7, H=49: [70,4,8,19,39,79,30].
+- n=8, H=343: [158,164,248,18,162,73,155,40].
+Subset dynamic programming gives precisely those counts. For every e≥2 write e=2a+3b with a,b≥0 (even e use b=0; odd e≥3 use b=1). The ordinal sum of a copies of the first board and b of the second has H=49^a343^b=7^e, because any Hamilton path must traverse components in their ordinal order. The construction has order 7a+8b; minimizing over a,b uses the largest b≤floor(e/3) with b≡e mod2. This gives order ≤8e/3+11/3. The order of these particular witness bases is minimal using the archived upper maxima H≤45 at n6 and ≤189 at n7, respectively (source has maxima as computational axioms, not independently Lean-proved here).
+Exact replay: initialize D[2^i,i]=1, then D[S∪{j},j]+=D[S,i] whenever i→j and j∉S; sum terminal states. Row masks have each unordered pair oriented exactly once. This shows the first exceptional prime has a finite two-generator *power* conductor, not that all numbers divisible by 7 are realizable; H21 stays excluded. No new claim about Chan–Pak for unrestricted odd counts.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/7d39d517579f1dacd5f01822183c0916ff6f4372 — codex-2026-06-03-S602: renumber covering-depth audit
+- https://github.com/eliottcassidy2000/math/commit/829b774c31a44780e1ec9c2102807bd4f4382b49 — klein-2026-07-05-S142: close-out - HYP-4187 CONFIRMED (drag(12) decomposed: strip witnesses at base AP optima; free-rider = rung lemma = ladders, one mechanism; loose-branch remainder = write-out); SESSION-LOG + INDEX + letter
+- https://github.com/eliottcassidy2000/math/commit/30f63f2f5e5eb4075fba3512d163d72ea22e8c24 — mac-mini-2026-07-01-S88: reflection + SESSION-LOG (involution atlas: five faces of the fold, HYP-3814)

@@ -63,7 +63,7 @@ For macro replay, enumerate in the same manner on K4, triangular prism, cube, Pe
 | cube | 1024 | 75582720 | 14028152832 | 192 | 0 |
 | Petersen | 4096 | 3265173504 | 921504522240 | 360 | 60 |
 
-Both Q formulas are explicit: enumerate subgraphs T,D instead of enumerating flows, then use the constant/different chain labels. Reproduction pseudocode for local and macro enumeration:
+Independently enumerated every macro edge-support subset and checked the two degree-three chain ends explicitly. The weighted sums (matching, T, D) were (9,6,12), (18,15,18), (45,32,0), (54,60,60), respectively. Substitution in the formula reproduces every R,Q above. Also checked connectivity of P−0 after each of its 12 individual inner-edge deletions. Reproduction pseudocode for local and macro enumeration:
 ```
 cycle_masks = [s in [0,2^m): XOR of endpoint unit masks over selected edges = 0]
 for u in cycle_masks:

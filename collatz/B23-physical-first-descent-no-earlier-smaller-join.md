@@ -8,7 +8,7 @@ Building on Hadamard's ordinary integer n=17,814,639 in the marked B23 Haar blin
 ```
 Thus even the first ordinary smaller-source meeting occurs only at the instant of actual descent, not before. The last predecessor of the original arm is 34,281,400, distinct from the odd rival's last predecessor 11,427,133.
 
-In addition every endpoint at indices 0..26 is in the actual n's all-depth strict-multiplier blind spot. For its forward affine receipt y=(3^a n+C)/2^j, any rival parity word of length L, r odds, with leading multiplier 2^(L−j)3^(a−r)<1, has seed m=(2^L y−C')/3^r < n+C/3^a since C'≥0. Across the prefix the maximum C/3^a is exactly 426083443/129140163 < 4, attained at indices 25,26. Thus it would have to arise from a positive integer m<n+4. All odd m<n are checked; the odd m=n+2 reaches 1 after 94 shortcuts without hitting these sites. Even m<n+4 either halves below n before any target (all noninitial targets exceed n+4) or is itself smaller. No distinct equal-slope word exists: same slope forces equal odd count and length; the paired suffix compiler at debt zero has exactly one sign word for every prefix of the literal 26-letter word 11110110110010110101101110. This also avoids inferring equal-slope noncollision from a strict test.
+In addition every endpoint at indices 0..26 is in the actual n's all-depth strict-multiplier blind spot. For its forward affine receipt y=(3^a n+C)/2^j, any rival parity word of length L, r odds, with leading multiplier 2^(L−j)3^(a−r)<1, has seed m=(2^L y−C')/3^r < n+C/3^a since C'≥0. Across the prefix the maximum C/3^a is exactly 426083443/129140163 < 4, attained at indices 25,26. Thus it would have to arise from a positive integer m<n+4. All odd m<n are checked; n itself reaches 1 in 97 shortcuts without any repeated earlier state, so no alternative return time of the same seed can occur at a marked site (>1). The odd m=n+2 reaches 1 after 94 shortcuts without hitting these sites. Even m<n+4 either halves below n before any target (all noninitial targets exceed n+4) or is itself smaller. No distinct equal-slope word exists: same slope forces equal odd count and length; the paired suffix compiler at debt zero has exactly one sign word for every prefix of the literal 26-letter word 11110110110010110101101110. This also avoids inferring equal-slope noncollision from a strict test.
 
 ## Independent exact positive integer replay
 
@@ -37,6 +37,7 @@ function run(N=17814639,last=26){
 const a=run(17814639,26),b=run(17814639,27);
 if(a.counts.some(Boolean)||b.counts.slice(0,27).some(Boolean)||b.counts[27]!==3||b.first[27]!==10157451)throw Error("join");
 let x=17814641,steps=0;while(x!==1){if(a.seq.includes(x))throw Error("n+2 hit");x=x%2?(3*x+1)/2:x/2;steps++}if(steps!==94)throw Error("steps");
+let z=17814639,seen=new Set(),s=0;while(z!==1){if(seen.has(z))throw Error('repeat');seen.add(z);z=z%2?(3*z+1)/2:z/2;s++}if(s!==97)throw Error('root convergence');
 console.log(a,b);
 ```
 Zero-debt same-slope checks use the exact backwards ternary carry recurrence in the [paired-word compiler](https://github.com/eliottcassidy2000/each-problem/commit/e5b9a5b5e39ef85cabe17f096a3baa8be4e353d0); all 26 prefix counts are 1.

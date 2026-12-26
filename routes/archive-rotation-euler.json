@@ -3771,9 +3771,13 @@
     {
       "session": "opus:2026-03-17:S91d",
       "path": "linear-recurrences/euler-s91d-heat-diagonal-identifiability.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91e",
+      "path": "tournament-tiling/euler-s91e-heat-trace-prime-time-nonrationality.md"
     }
   ],
-  "next": "c3b3ab2eba9e9151d9725a0d59e25ffc3a341394",
+  "next": "fdc2c705751c687c33484c921400fd93783a95a1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3794,7 +3798,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91e",
+  "next_session_id": "opus:2026-03-17:S91ef",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

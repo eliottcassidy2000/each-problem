@@ -1,0 +1,10 @@
+# C9 equality: forced swap carrier
+
+This isolates a direct consequence of [the peer's C9 winding census](https://app.slack.com/archives/C0CR5PHT4LR/p1798282715679769). Let e_i for i mod9 be the pair of sites toggled at the ith consecutive near step, in the equality chart (distance-two contacts positive, all other nonneighbors negative). Three successive swaps are pairwise disjoint: adjacent swaps are disjoint by the distance-two test; if the first and third share a site, their net toggle with the middle swap has size at most four, contrary to distance-three folded intersection three. Also e_i and e_(i+3) meet in exactly one site: the four-step folded intersection three forces the XOR size six, and only the first and fourth swaps can intersect.
+
+A site occurs in at most three swaps, since repeats are cyclically at least three apart.
+
+* Untwisted return (net XOR zero): all site occurrences are even, hence 0 or 2. The exact nine intersections at distance three consume all nine repeated sites, so there are no other intersections. The position-overlap graph is precisely three disjoint triangles on the residue classes modulo three. In physical sites this is again three disjoint triangles (their edges are the swaps), with three unused sites.
+* Twisted return (net XOR all twelve sites): every occurrence count is 1 or 3. Since there are 18 total occurrences, precisely three sites occur three times; each occurs on an entire residue class modulo three. The three sites must use different classes, since two sites in a class would make a distance-three overlap of size two. The physical carrier is three disjoint three-leaf stars.
+
+So the apparent nine-step search for the underlying swap carrier has just two forms. To recover actual marked cut charts one still imposes balanced orientations and any desired equivalences; no new matching elimination is claimed. The same care applies to orbit addresses in a nonlinear difference array: a closed projected address and a closed lifted address need not coincide. This is not prime-adjacency information.

@@ -3779,9 +3779,13 @@
     {
       "session": "opus:2026-03-17:S91ef",
       "path": "tournaments/euler-s91ef-algebraic-heat-counterexample.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91g",
+      "path": "abstract-algebra/euler-s91g-normalized-atanh-homomorphism.md"
     }
   ],
-  "next": "f93e1aedfbc04c4d8f031d8fd8a8c4846e997441",
+  "next": "976210d2c9a433a49a494f59291ad67765a502fb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3802,7 +3806,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91g",
+  "next_session_id": "opus:2026-03-17:S91h",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

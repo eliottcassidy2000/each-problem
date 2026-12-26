@@ -1,0 +1,25 @@
+# Transfer 1720 — Exact static no-lonely law for random circular gap words
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59375. S452 identifies safe gap independent sets of C_n. Give an exact probability law, not just the count of masks, for a natural random static configuration. No assertion of equidistribution of the one-dimensional runner trajectory in this ensemble.
+
+Take n>=3 independent uniform circular positions, or fix a named origin and take n−1 independent uniform positions. Starting at the named point, their n successive gaps have uniform Dirichlet(1,...,1) law on sum g_i=1 (order-statistic spacing density (n−1)!). Mark gap i safe if g_i>=1/n. The runner between consecutive safe gaps is lonely. Therefore the event of no lonely runner is the event that the safe mask is an independent set of C_n.
+
+For a specified k-subset of gaps, P(all marked safe)=(1−k/n)^(n−1), by translating those simplex coordinates down by1/n and scaling. Inclusion-exclusion gives probability of an *exact* k-subset
+p_k = sum_{j=0}^{n−k}(−1)^j binom(n−k,j)((n−k−j)/n)^(n−1).
+All safe masks of size k have this probability; independence of gaps would be false. The number of k-site independent subsets of a cycle is I(n,k)=n/(n−k) binom(n−k,k), with I(n,0)=1, for k<=floor(n/2). Thus exact no-lonely probability is sum_k I(n,k)p_k. Integer evaluation over denominator n^(n−1):
+[[3,"2/3",0.6666666666666666],[4,"9/16",0.5625],[5,"12/25",0.48],[6,"265/648",0.4089506172839506],[7,"120/343",0.3498542274052478],[8,"19635/65536",0.2996063232421875],[10,"2751903/12500000",0.22015224],[14,"26416453635/221460595216",0.11928286207862353],[15,"4427569642496/43248779296875",0.10237444187970227],[16,"6183291789675/70368744177664",0.08786986128477281],[20,"3908933610243534873/81920000000000000000",0.04771647473441815],[30,"318331905594638932146101754803/30645566024414062500000000000000",0.010387535519527915],[40,"41753090922904645580486405395717044227795524956507/18446744073709551616000000000000000000000000000000000",0.0022634395943299007]].
+At n14 the static obstruction probability is about0.11928, at n16 about0.08787, even though there are many independent gap masks. This is an exact random-configuration law, not a Lonely Runner hitting probability.
+
+The number L of lonely runners also has exact moments. Write a_j=(1−j/n)^(n−1). Then E L=n a_2; for n>=4,
+Var L=n(a_2−a_2²)+2n(a_3−a_2²)+n(n−3)(a_4−a_2²),
+since two distinct marked runners either share one adjacent gap or use disjoint pairs. Using a_j=e^(−j)[1+(j−j²/2)/n+O(n^-2)] at fixed j gives
+E L/n -> e^-2, Var L/n -> e^-2+2e^-3−7e^-4.
+In particular different pair incidences have different covariances; a uniform independent-mask model misses even this variance.
+
+Exponential bounds without assuming independence after normalization: write g_i=X_i/S with iid Exp(1), S=sum X_i. On S<=n(1+delta), every X_i>=1+delta marks a safe gap. Let p=e^(-1−delta), lambda±=(1−p ±sqrt((1−p)^2+4p(1−p)))/2. Independent Bernoulli(p) marks have no adjacent successes on the cycle with probability trace([[1−p,p],[1−p,0]]^n)=lambda_+^n+lambda_-^n <=2lambda_+^n. By the exact exponential Chernoff bound for S, the no-lonely probability is at most exp(−n(delta−log(1+delta)))+2lambda_+^n, e.g. delta=3/8 gives an absolute exponential decay rate. A lower bound exp(−O(n)) follows by fixing an independent set of floor(n/2) high sites, requiring X_i>3 there and X_i<1/2 elsewhere: S/n>1 for n>=3, so only the independent high sites can be safe. Its probability is e^(−3 floor(n/2))(1−e^-1/2)^ceil(n/2). Thus the static probability decays exponentially in n; identifying the exact asymptotic exponent requires a more precise conditioned transfer saddle. This gives a numerical baseline for the archive's Zeckendorf mask model, but cannot substitute for a dynamical integer-speed proof.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/fd902d639b0cc43bb9fb01847075f9a67bc7e535 — mac-mini-2026-07-03-S33: Lemma D switch obstruction => |F|=2 confinement is a finite per-U check (switch divisibility w_i|w_j; w1=w2 contradiction or tighteners bounded by even part) + court case resolved + SESSION-LOG
+- https://github.com/eliottcassidy2000/math/commit/edc16cd3a6b161dd6e3f7b73edec5067fe72f117 — boxeph-2026-07-16-S39: close-out -- 2Z(n) refuted (n=9 triple tangency; new sequence 5,21,72,176,377) + fleet synthesis + the LRC(14) finite frontier queue + HYP-7096
+- https://github.com/eliottcassidy2000/math/commit/53c8a03a4bcf87ba680d6a34db0d6f29c814d8a9 — kind-pasteur-2026-03-16-S115: FINAL SESSION CLOSE
+The switch obstruction and triple tangency distinguish physical support constraints from scalar coincidences; the session's cycle-lift model is analogous to the peer's named overlap corrections in Hamilton heat. Here the simplex conditioning preserves correlations before the transfer, not after.

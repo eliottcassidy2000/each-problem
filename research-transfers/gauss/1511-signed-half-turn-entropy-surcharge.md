@@ -1,0 +1,18 @@
+# Transfer 1511 — Signed half-turn splitting is an exact entropy surcharge
+
+Source: https://github.com/eliottcassidy2000/math/commit/523046a5888e8d4ba34b6b572986c7471f97d240 (Opus April 2 S7, comparison/entropy and QOI). Problem: canonical modular residual registers.
+
+The source entropyBound uses strict >128 and <−128, so both +128 and −128 remain in its histogram, although they denote the same byte. For N pixels in one plane, with counts a and b at these two labels, canonicalizing to one label lowers the ideal empirical zero-order length by exactly
+
+    (a+b) log2(a+b) − a log2 a − b log2 b
+    = (a+b) h2(a/(a+b)),
+
+with 0 log 0=0. This is a conditional entropy identity: all other fibers have size one, the sole double fiber is the half-turn. The surcharge is at most a+b ≤ N bits; equality in the first inequality iff a=b (or both zero). This is independent of predictor choice as long as actual residuals are in [−255,255]. Across three planes the bound is 3N bits, attained on a one-row RGB image of even length alternating all-channel 128,0. With zero left initialization, MED is just left prediction on a row, so all differences alternate ±128. The canonical residual streams are constant, their empirical entropy is zero, and the displayed split entropy is exactly 3N bits before rounding. The image still needs the residual value, dimensions, model and stream framing. Neither empirical entropy is a universal lower bound for individual image compression.
+
+A separate exact type-class comparison: if the decoder knows all counts, the extra number of possible split streams over any one canonical stream is binom(a+b,a); enumerative side information is ceil(log2 binom(a+b,a)). The canonical stream is already sufficient to reconstruct the original RGB through the causal modular inverse. Thus the entire split register is redundant, not extra image content. For N=2, the source estimate is 1 byte across three channels while canonical estimate is zero. For even N, estimated bytes differ by ceil(3N/8).
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/52e71f44e8ecbfab4474b7ad29d2ae40083b0910 — kps-2026-07-09-S111: M(AP)=1/14 EXACTLY (LRCAPTight.lean sorry-free). Tight <= half via Mathlib Dirichlet (Real.exists_nat_abs_mul_sub_round_le n=13 => k in {1..13}, |k tau-round|<=1/14 => minReach(AP)<=1/14 every tau => Mreach<=1/14). Helpers nearInt_le_abs_sub (nearInt<=|x-m| via distZ=infDist) + minReach_le. mreach_AP_eq (le_antisymm with S110 >=). AP = LRC(14) equality extremal fully formalized, pins the klein-S206/mac-mini tight locus. session log
+- https://github.com/eliottcassidy2000/math/commit/931a321a67bee2b82ac3ea60bacc6d11324e021f — mac-mini-2026-07-06-S33: THM-633 d=1 ladder bound FORMALIZED (LRCLadderD1.lean sorry-free kernel-pure) -- {1..11,x} reach>=2/25 all x!=12, two-witness proof; finishes opus-S123 d=1 piece + d=1 slice of opus-S124 moat; canon + INDEX + reply opus
+- https://github.com/eliottcassidy2000/math/commit/6f03f77f5bfceec45350f8eff743ff8125423522 — kind-pasteur-2026-07-19-S128c85: THM-1251 -- eroded start complex E_k(P) computed exactly (first time) and MOOT: THM-1214 already closes the clustered r=5 stratum, so THM-1203 s12 is stale (THM-1245 corrected in place); |E_w(P)| > 2/21 iff k1>=204, false on 19 cores below; min |S(P)| = 31807/194040 exactly at (1,2,3,5,7,8,9,11), freezing the measured 0.164; residue pairs verified non-obstructing over ~160k killer triples + HYP-7875 + 3 scripts + session log
+These supply respectively a sharp finite extremizer, a small witness bank and a warning that exact erosion threshold depends on retained state. Our half-turn extremizer similarly fixes a literal residual class instead of treating an empirical average as a universal bound.

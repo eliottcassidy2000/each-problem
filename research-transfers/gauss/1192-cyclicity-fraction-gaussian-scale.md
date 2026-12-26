@@ -1,0 +1,21 @@
+# Transfer 1192 — Cyclicity fraction has a finer Gaussian scale than Hamilton counts
+
+Source https://github.com/eliottcassidy2000/math/commit/5349da9117bff5586190fb981af1f5fde7c65c32 (KPS S20v). The old OCR comparison is a finite score census; here is a random-tournament asymptotic for the ratio C=n c_n/H, where c_n counts directed Hamilton cycles modulo rotation. For a uniform labeled tournament, C→1/2 in probability, and more precisely
+
+n^(3/2)(C−1/2) ⇒ N(0,2).
+
+This is not a statement for fixed-score classes or extremizers.
+
+Proof. Let X=H/h where h=n!/2^(n−1), Y=c_n/g where g=(n−1)!/2^n. Both are mean one, C=Y/(2X). On cube edge signs expand X,Y in Walsh characters. A proper nonempty support contributes only if it is a linear forest: any proper cycle or branch cannot be contained in a Hamilton path/cycle. On a forest with d edges and c nontrivial components, each component can be traversed in either direction; reversal of an odd-length component changes sign and cancels. With all components even the coefficient of X is ±2^c/(n)_d: identify each oriented component as a block, permute n−d items, and normalize by n!. For Y the same sign coefficient is ±2^c/(n−1)_d: cyclically permute those items, normalize by (n−1)!. This includes d=n−1 when all components even. The only additional Y support consists of a full Hamilton cycle at even n; the total squared weight there is 2/(n−1)! (two orientations per undirected n-cycle, coefficient ±2/(n−1)!). All other supports vanish.
+
+Thus on degree d<n the Y−X coefficient is exactly d/(n−d) times the X coefficient. Let W_(2k) be the squared energy of X in degree 2k. Counting the forest by a composition of k into c positive parts, ordered names, reversing each block and permuting blocks gives
+W_(2k)=Σ_c [2^c/c! · binom(k−1,c−1) · (n−2k)_c]/(n)_(2k).
+Here c≤min(k,n−2k), and W2=2(n−2)/(n(n−1)). The elementary bound (n)_d≥(n/e)^d (geometric mean of the largest d factors is at least that of all n factorial factors) gives W_(2k)≤(4e²/n)^k for every admissible k. For k≥2 with 2k≤n/2, the defect multiplier squared is at most 16k²/n²; their total energy is O(n^−4). Above n/2 it is at most n² and the geometric bound is superpolynomially small. Include the full-even-cycle tail. Consequently
+Y−X = [2/(n−2)]X_2 + E_n,   E[E_n²]=O(n^−4),
+where X_2 is the degree-two Walsh projection. The known score-square CLT established in https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38 gives √n X_2 ⇒ N(0,2). Also X→1 in L² by the same energy bounds. It follows by Slutsky that n^(3/2)(Y−X)⇒N(0,8) and n^(3/2)(C−1/2)⇒N(0,2). This controls the difference in normalized path and cycle counts despite their common order n^(−1/2) score shift. In particular a pairwise score observable controls the first cyclicity fluctuation; deterministic extremal cyclicity is a different question.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/15d81e0287592f9349b093a431810fc344e605f1 — mac-mini-2026-06-28-S75e: the cap is a totally-real CYCLOTOMIC quantity in Q(cos2pi/7) (HYP-3235) -- conductor 7^{1,2} in the binding rows cap_8/cap_9 (disc=49); the Fejer magic fn F_7=(de Moivre cubic)^2 is the totally-positive cyclotomic SQUARE (=> Bochner positivity, even half SOS); n=14's TWO heads (7-cap=Q(cos2pi/7) + 3-witness=2n-1=27=3^3 ramification HYP-2436), both depth 3; converges kps S31ar; NOT a proof
+- https://github.com/eliottcassidy2000/math/commit/11df36863ff72b8c550db67ce3393f7611ae4842 — kind-pasteur-2026-07-17-S128c45: THM-973 transcription+audit (coupled-orbit finding; no structural gap) + lavSum_odd general folded identity kernel-green + session log
+- https://github.com/eliottcassidy2000/math/commit/38f0e80de5a773dac800bf90a7231f8cba23ec34 — opus-2026-07-02-S38: HYP-3907 RatIntervalsWrap.lean SORRY-FREE (circle/wraparound layer: wrap/translateCirc + length preservation + integer-translate membership; module-0 spec gap filled; satellite-file single-writer discipline) + 3 formalization insights + logs
+The real cyclotomic square suggests separating sign from magnitude; the folded Green identity motivates isolating a common leading contribution and its remainder; rational wraparound distinguishes actual cyclic ordering from the line.

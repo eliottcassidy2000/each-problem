@@ -1,0 +1,19 @@
+# Transfer 1608 — quantitative alpha-descent from mixed triangle interfaces
+
+Archive https://github.com/eliottcassidy2000/math/commit/73f7f26044120582d8e126e0f4427303287f459f (Oracle May29 S1). The foundational subset-bound alpha lemma can be strengthened with literal extra cycle contacts.
+
+Fix k disjoint directed triangles (any odd-cycle pack can be shortened by taking a triangle inside each). For any other odd directed cycle C, set t(C)=number of selected triangles meeting C. Counting j-packs with zero or exactly one nonselected cycle yields
+  α_j ≥ binom(k,j) + Σ_{C outside bank} binom(k−t(C),j−1)
+(with infeasible binomial zero). The terms are disjoint because the unique outside cycle is part of the data. In particular on a strong saturated 3k-site board, c3≥3k−2, so for k≥4:
+  α_j ≥ binom(k,j)+(2k−2)binom(k−3,j−1).
+This gives a vector of independent degree bounds beyond the basic subset bound, though not the best Hamilton extremum.
+
+A sharper bound near the top uses two-block interfaces. Call an interface mixed if arcs between two selected triangles go in both directions. The six-vertex subtournament they induce is strong (there is a path within either triangle to an arc of each direction and across); hence by the standard strong size bound it has ≥4 directed triangles and ≥2 pentagons. Removing the two selected triangles leaves at least FOUR distinct extra odd cycles, each of which hits exactly those two selected blocks. Different pair interfaces give disjoint banks of extra cycles (the selected triangles are disjoint and cycle support intersects precisely its named pair).
+Thus if M is the number of mixed interfaces,
+  α_(k−1) ≥ k + 4M.
+More generally α_j≥binom(k,j)+4M binom(k−2,j−1). This may overlap the preceding triangle-only inequality, so the two right sides are not blindly added. It yields the single-interface equality on the long single-return triangle chains: α_(k−1)=k+4 for all k≥2 by the exact polynomial from the previous transfer. This explains a named top-degree charge without global elimination. The peer's strong-minimum bridge uses a more refined H charge, not a top-coefficient bound, and no optimal H statement follows just from this inequality.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/cc7f78e3aaf5ec64c050f5240d712df295f54af5 — kind-pasteur-2026-06-13-S5: spectral-reframe boundary - THM-499 (H=1+2(c3+c5)+4D exact; H finer than spectrum from n=6 via cospectral pairs; D=alpha_2 first non-spectral ingredient; det(I+S) spectral => explains d-perp-H); c5=10 gap PROVED by score stratification; HYP-2494..2496 incl. esoteric hunt seeds (eta^{-b}, Faulhaber); reflection coda
+- https://github.com/eliottcassidy2000/math/commit/e708f5c71c9c53da097e686ca2d315866e9a7cc3 — klein-2026-07-10-S234: THM-685 KRONECKER TRANSFER (HYP-5895) -- |LM(q) - q*mu(S)| <= K(S) <= Sum(v) proved elementary (rounding identity + crossing count + interval sampling; q arbitrary, primality nowhere; no ET/Weyl -- the line is closed for integer v). Measure floors => live certificates at ALL q > Sum(v)/mu: per-family certification A PRIORI COMPLETE ([bank q <= Sum v/mu_0] + [floor]); dead ruler => mu <= Sum(v)/q. Forensic: 102 isolated tight points (DIL) are real closed components -- K counts them, bound near-sharp at q=7000. Exact constants: c2(doubling) = 5/98 = boxeph mu_2 - (6/7)^2 (chain ladder = connected cascade); deep well mu = 4637/194040 (K=24). Lattice series alternating, NOT truncatable => series = diagnostic, mu-exact + transfer = certificate. Remaining analytic content of covering case = measure floors. Script + out + canon + INDEX + backlog + log + memory
+- https://github.com/eliottcassidy2000/math/commit/8c40abf4f3f5f99aa9e6f66d0a90e4442bf52bbc — mac-mini-2026-07-13-S76: session log -- last inch is 3rd-order (E3/Schur not E2/Freiman); pairwise+truncated-moment provably blind; converges with opus-S182; corpus sweep integrated

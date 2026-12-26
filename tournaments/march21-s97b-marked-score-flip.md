@@ -1,0 +1,5 @@
+# S97b: the exact marked triangle change under one arc flip
+
+For tournament outdegrees d_i and c3 directed triangles, c3=binom(n,3)−sum_i binom(d_i,2)=(n^3−n)/24−(1/2)sum_i(d_i−(n−1)/2)^2. This follows by classifying the transitive triples by their unique source.
+
+Reverse an existing arc i->j. The scores become d_i−1,d_j+1 and the directed-triangle count changes by d_i−d_j−1. In particular a triangle-neutral reversal joins named endpoints whose outdegree difference is exactly one in the direction of the edge. The reversal swaps their scores and therefore preserves the entire sorted score multiset. Conversely every triangle-neutral reversal has that swapping form. A directed triangle reversal keeps each named score and so preserves c3, but can alter other path or homology information. Thus the [archived score identity](https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d) teaches an exact local criterion, but the numerical Hamilton regression is a different and lossy statistic.

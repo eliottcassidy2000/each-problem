@@ -3803,9 +3803,13 @@
     {
       "session": "opus:2026-03-17:S91l",
       "path": "tournaments/euler-s91l-mathematical-oracle-domain-certificates.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91m",
+      "path": "tournaments/euler-s91m-softmax-polynomial-margin-certificate.md"
     }
   ],
-  "next": "9bdeada8a49c33df711bb829205111fc698ce4bf",
+  "next": "5e8fdfd5363869bba6567c09b2caa0463335fa72",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3826,7 +3830,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91m",
+  "next_session_id": "opus:2026-03-17:S91n",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

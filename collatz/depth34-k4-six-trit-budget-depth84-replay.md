@@ -1,0 +1,3 @@
+# k=4 strict-terminal replay through 84 inverse odds
+
+Use `fastTerm(84)` from the [six-trit budget compiler](https://github.com/eliottcassidy2000/each-problem/commit/700eb7d655b029570215b585d8a44465c77c1505). Exact replay on Y=139105294994: H=84, cap=132, 421123165 visited prefixes, 171617199 early stops, hit=null. There is no strict multiplier at the terminal site through H84. By appending the forward suffix, at an earlier position with a already-spent odd shortcuts, this excludes strict rivals with at most 62+a inverse odd steps. In particular the uniform cap is 62 on the whole ascent. No conclusion at H85 or beyond, and no all-depth ordinary equality-only claim. The H88 execution was stopped without a result.

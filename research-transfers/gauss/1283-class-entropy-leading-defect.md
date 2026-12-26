@@ -1,0 +1,22 @@
+# Transfer 1283 — exact leading entropy defect of tournament isomorphism classes
+
+Source [Opus S194](https://github.com/eliottcassidy2000/math/commit/63f756a225eac7495fe1bb84914a4fabdc3c114d) distinguishes the uniform class entropy log V from the class-size-weighted entropy but only gives the qualitative inequality. Here is the leading asymptotic in every fixed positive Rényi order.
+
+Let M=binom(n,2), B=2^M/n!, V the number of tournament classes, g(T)=|Aut T|, and p the distribution of the class of a uniformly random labeled tournament. Thus p(C)=1/(B g(C)); E_p g=V/B. Put A=binom(n,3) 2^(-2n+4). In natural logarithms, as n→infty,
+log V−H_q(p) = A [2−(3^(1−q)−1)/(1−q)] + o(A), q>0, q≠1.
+At q=1 this is A(2−log 3)+o(A); at q=infinity it is 2A+o(A). Use division by log 2 for bits.
+
+Proof: every single 3-cycle automorphism forces the three moved names to be a homogeneous cyclic triple module: probability 1/4 for the cyclic orientation and 1/4 per exterior vertex for uniform relations, so expected number of such automorphisms is 2A. Distinct cyclic triple modules cannot overlap by strong connectivity (the overlap argument in [transfer 1282](https://github.com/eliottcassidy2000/each-problem/commit/9bc5bdfb689e2b6cbb735ef326225ec143923463)). Thus if a group has two different triple supports it has another permutation (their product); any group not trivial or exactly C3 contains an automorphism not a single 3-cycle or the identity.
+
+For all other automorphisms, allowed cycle lengths are odd, moved support s>=5, and the pair-orbit loss is at least (2s/3)(n−s)+(2/3)binom(s,2), since nonfixed unordered pairs orbit in lengths >=3. For s=5,6 one may sharpen the cross loss to 4(n−s), as s=5 is one 5-cycle, s=6 two 3-cycles. For 7<=s<=15 the cross cost is >=5(n−s). For 16<=s<=n/2 use >=sn/3; for s>n/2 use the quadratic internal loss. Multiplying by <=n^s possible permutations and summing gives expected number of other automorphisms O(poly(n)2^-4n). On the bad event with an additional automorphism, g<=1+2binom(n,3)+number of others, hence E[g 1_bad] = o(A). Thus exact C3 occurs with probability A+o(A), trivial with 1−A+o(A), and all other groups have vanishing contribution relative to A for any observable bounded in magnitude by O(g).
+
+In particular V/B=1+2A+o(A); E_p log g=A log3+o(A). For q≠1,
+sum_C p(C)^q = B^(1−q) E_p[g^(1−q)],
+and g^(1−q)<=g for every fixed q>0. Expand the log to obtain the result. For q=infinity the maximum class mass is 1/B, since rigid classes exist (the transitive tournament is one). At q=0 the deficit is identically zero. In the limit q→1 the displayed coefficient is continuous. The leading gap is nonzero but exponentially small; it measures rigidity rather than edge connectivity, and does not follow from a histogram of Hamilton path counts.
+
+The rare triple-module mechanism is analogous to [Littlewood's frozen-converse family](https://github.com/eliottcassidy2000/each-problem/commit/f2971e9e8d0560f83e83c19d502bd0e156547ac6): a class-level scalar can entirely forget named arc disagreement. Here the orbit weighting rather than an error in the Hamilton count measures that information loss.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/1e0972affaca5b18d7310773aea41c11e282d2d8 — opus-2026-05-27-S7: New A038375 terms a(18,19,22,23) + circulant algorithm + THM-336,337,338
+- https://github.com/eliottcassidy2000/math/commit/2b37d179160697162a78212776f405f290a774de — kps-2026-07-08-S84: self-correction -- opus-S152 inactive-arc damping resolves the resonance sign I called non-perturbative (I excluded spectator m_i=0 coords); retract S82/S84 framing, LEM-008 stands as complementary (mean vs variance kernels), offered opus the Lambda_S->E_3/E_4 connection; session log + finish
+- https://github.com/eliottcassidy2000/math/commit/8355084978223782c65c3b776ce2db94106188e8 — opus-2026-07-11-S229: hB5 empirically COMPLETE -- prime-rich core (39%, not prime-ruled) is 400/400 covered by pair-sum clean rulers => every residual has a clean ruler. Rigorous finish = [pair-sum shallow, kps] + [base census, klein/mac-mini] + [Lean wiring], no new open math. Honest note: my S228 prime ruler duplicates kps THM-712 (LRCPrimeCleanRuler); keep kps's canonical. Log

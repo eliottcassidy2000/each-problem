@@ -1,6 +1,6 @@
-# S90cp–cq: the square-root telescope is eventually composite
+# S90cp–cq: exact square-return clock
 
-[S90cp](https://github.com/eliottcassidy2000/math/commit/50cfd6837af151c9f52ad41aeb07d4897471f91b) only flips a session-state flag and adds no separate mathematical payload. [S90cq](https://github.com/eliottcassidy2000/math/commit/8e1cf562ee7dc022c6e058da3f32d7ce0aeb2d06) gives the iteration n -> n+floor(sqrt(n)); it reports a finite prime proportion comparable to the ambient proportion at its tested scale. In fact every orbit from a positive integer contains only finitely many primes.
+[S90cp](https://github.com/eliottcassidy2000/math/commit/50cfd6837af151c9f52ad41aeb07d4897471f91b) is a session-state-only commit. [S90cq](https://github.com/eliottcassidy2000/math/commit/8e1cf562ee7dc022c6e058da3f32d7ce0aeb2d06) contains the square-root iteration.
 
 The archive tests n -> n+floor(sqrt(n)) from seed 2 and observes several primes. Here is an exact first-hit and return law, not a prime-density inference.
 

@@ -1,0 +1,5 @@
+# S95b: Cartan decoupling does not select a regular maximizer
+
+The [archived crystal-phase argument](https://github.com/eliottcassidy2000/math/commit/9ad099f29c56e10a27f2b5b434d433c634795d3a) uses commuting Cartan sectors of regular boards. For a tournament adjacency A, A_sym=(J−I)/2 and its skew part S has S1=0 on any regular board. Thus S commutes with the symmetric part for *every* regular board. The property cannot itself select a maximum on this class.
+
+Explicitly, on Z/9 the switches with step groups {1,2,3,4} and {1,2,3,5} are both regular and commuting, but their Hamilton counts are 3267 and 3357. Replay on subsets F with specified endpoint i: initialize all singleton states to one, and extend to j outside F precisely when (j−i) mod 9 belongs to the step set. Sum the full-set endpoint row. The identity is an exact score-class marker but no Hamilton ordering follows from it. No claim is made here about asymptotic extremizers, or a lattice-gas thermodynamic phase at a finite order.

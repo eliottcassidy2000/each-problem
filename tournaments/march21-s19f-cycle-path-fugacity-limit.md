@@ -1,0 +1,5 @@
+# S19f: cycle/path ratio is an endpoint-wire statistic
+
+For q>0 let a>b be the roots of x²−x−q, with a>0>b and |b|<a. The [archive](https://github.com/eliottcassidy2000/math/commit/a85510fb133177a13e259d512396589094928a02) notes the limiting ratio 3/4 at q=2. The recurrences give I(C_n,q)=a^n+b^n and I(P_n,q)=(a^(n+2)−b^(n+2))/(a−b). Therefore the exact ratio for n>=3 is (2a−1)/a² times (1+(b/a)^n)/(1−(b/a)^(n+2)). The deviation from the limit has the sign of (−1)^n since its numerator difference is (b/a)^n(1+(b/a)^2).
+
+The limit decreases strictly from 1 to 0 as q increases from 0 to infinity: its derivative with respect to a is −2(a−1)/a³, and a strictly increases. It is also one minus the limiting probability that both endpoints of the open path are occupied, since closing the path excludes exactly that event. The exact excluded weight is q² I(P_(n−4),q) for n>=4. This is an endpoint constraint, not a conductivity law.

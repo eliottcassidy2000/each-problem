@@ -1,0 +1,23 @@
+# Outer AP blocker graphs have an exact odd-girth fence
+
+2026-12-26. Continue the [dyadic seam packing](https://github.com/eliottcassidy2000/each-problem/commit/9b9dad6c0efecf570652a2795b1ca06f2c1b0876). Let A⊂[1,N] and exterior B⊂[u,u+W] be AP-free, with u−W>N. Edges join a<b in A when 2b−a∈B. Put m=min_{a∈A}(u−a)>W. Every odd cycle of length 2r+1 in this graph satisfies
+```
+r W ≥ 2m.
+```
+In particular there are no triangles or pentagons. The bound is sharp just above each threshold W/m=2/r for r≥3, even for AP-free old and exterior sets, though these sharp examples are not known to be actual extremizers.
+
+## Cycle lemma with an affine drift
+
+Use distances t=u−a. An edge in the increasing direction of distance sends t→2t+δ, 0≤δ≤W; in the decreasing direction it sends t→(t−δ)/2. Traverse an odd cycle in the orientation with fewer increases. Write +1 for an increase and −1 for a decrease. The total is at most −1. If the excess of decreases is h=2s+1, rotate the word at its first overall minimum (allow the endpoint) so every partial sum before wrapping is nonnegative, and every wrapped partial sum is at least −h+1. For a direct bound we can instead use the following cut: stop the rotated walk at its **first** visit to level −1. During that prefix it has at most r increases, each at level ≥0, where r=(cycle length−1)/2. The endpoint physical distance need not be the starting one, so use the reverse cumulative split into h such prefixes as follows.
+
+Partition the cycle into h excursions of total jump count −1 with their intermediate prefix heights nonnegative. This is obtained by the same first-minimum cut, breaking at the first visits to −1,−2,…,−h; the final visit to −h occurs at the end because the cut is at the first minimum. On an excursion normalize by 2^(relative height). Each increase adds at most W/2 to the normalized distance, and decreases subtract nonnegative amounts. Thus if the excursion starts at t_j and ends at t_(j+1), then 2t_(j+1)−t_j≤r_j W/2, where r_j is its number of increases. Sum cyclically. The left side is sum_j t_j ≥h m. The right side is at most r W/2. This proves the fence, and gives the stronger r_up W≥2hm when the walk has imbalance h.
+
+## Sharpness and a literal seven-cycle
+
+Fix rational m,W with 2m/r<W<min(m,2m/(r−1)). Start the low distance at m. Take r up-down pairs t_{j−1}→2t_{j−1}+α_j→t_j=t_{j−1}+(α_j−β_j)/2, with α_j near W and β_j near zero inside (0,W). Then t_r lies strictly between 2m and 2m+W and the final decrease to m uses δ=t_r−2m. Choose the parameters rational and generically in this open set. The old distances are AP-free generically: low and high distances have respective coefficients 1 and 2 of m, so any putative identity uses a single type. Within each type the ordered prefix coefficients of the β_j distinguish three distinct indices and forbid an affine AP identity. The exterior offsets α_j,β_j,δ are also generically AP-free, since only δ depends on m. Clear denominators and choose u sufficiently large to obtain positive old integers with N=u−m. The fence excludes shorter odd cycles. At r=3 a literal example is A={161,198,243,276,300,319,336}, B={391,395,396,402,429,439,440}, N=339. The seven blocker edges, and no others, form the cycle 161,276,336,243,319,198,300.
+
+## Exact seam deletion cost at a fixed phase
+
+The bad old edges in the log-shell parity coloring join two shells whose numbers differ by exactly two: their distance ratio is in [2,3), and equality of parity excludes a one-shell step. This bad-edge graph is itself bipartite, colored by floor(shell number/2) mod2. Consequently the cheapest old-site deletion to repair the proposed parity coloring is exactly its matching number, by König. On each original edge the bad phases have measure log₂(1+δ/(2t)), where t is the upper old endpoint's distance to u. Taking all active upper endpoints yields a phase with deletion cost at most floor(sum_b log₂(1+δ_max(b)/(2(u−b)))), with δ_max only over actual blocker edges ending at b. This upper charge can be used in place of the earlier all-site bound in the Dyadic–Ryser argument. It retains the literal endpoints but still supplies no uniform cheap phase in actual short-plateau extremizers. Neither signed mean follows.
+
+Archive lenses: [circular majorization cut](https://github.com/eliottcassidy2000/math/commit/64dc7b3f96542e5ae0f10f70972167d3ab775ade), [cyclic reflection voltage girth](https://github.com/eliottcassidy2000/math/commit/82cbba7857355729633a1439b2285814eff64ea3), and [dyadic Pollock shell parity](https://github.com/eliottcassidy2000/math/commit/e7ae72e2eff33db75ace24bdabee8a4c6c4287a0).

@@ -1,0 +1,16 @@
+# Transfer 1477 — Single-keyframe motion fiber and exact stabilizer tariff
+Source: https://github.com/eliottcassidy2000/math/commit/67497c82156505ef82e83b69697af5fa6f52439e
+
+The TIC Live demo compresses a video keyframe or first GIF frame but plays the original clip retained in memory. This tests a visual preview and its stored-image codec; it is not a lossless moving-image representation. Here is the exact information distinction, for silent pixel arrays only.
+
+For F named frames each with N q-ary pixels, fixing frame1 leaves q^{N(F−1)} possible completions. No method using only its keyframe can reconstruct arbitrary remaining frames. An independent sidecar requires N(F−1) log₂ q bits in the worst case (ceil for fixed binary register).
+
+**Structured motion theorem:** assume instead all frames are translations of a fixed image I on a finite periodic pixel group G (e.g. rectangular torus). Let H={g∈G: g·I=I} be its stabilizer. The distinct images obtainable by a translation are exactly the cosets G/H, so there are M=|G|/|H|. For F−1 arbitrary later translated frames, the number of distinct continuations is M^{F−1}, hence optimal fixed register size ceil((F−1)log₂ M) bits when the model, first frame and F are known. Choose a public enumeration of cosets, encode their indices in base M, decode by chosen representatives. If recording successive relative translations rather than absolute offsets, the quotient group law reconstructs the same physical frames; there is no extra entropy for revisits. For translations selected by an arbitrary distribution, expected ideal cost is entropy of the joint coset-index word, not entropy of the raw offsets. This is a literal orbit-stabilizer correction, not a claim that general real videos are only translations.
+
+Example on N×N torus with even N, a checkerboard has stabilizer index2, so one bit per extra frame suffices for its translated motion; a single isolated bright pixel has trivial stabilizer, requiring ceil(2(F−1)log₂ N) bits. A constant image has index1 and requires no motion sidecar. All three may have the same dimensions and first-frame count, but different physical motion freedom. Any innovations, occlusions, changes of color, object movement beyond global translations, and sound need separate data; this theorem is restricted to silent pixel sequences and does not generate media.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/dec09413bfd7071cea4805b666c0179e992a058b — boxeph-2026-07-09-S16: LRCChainMeasures.lean kernel-pure (mu_3: triple_danger_subset 5 intervals + volume <= 2/7), root-wired; scaling law documented; log
+- https://github.com/eliottcassidy2000/math/commit/53c8a03a4bcf87ba680d6a34db0d6f29c814d8a9 — kind-pasteur-2026-03-16-S115: FINAL SESSION CLOSE
+- https://github.com/eliottcassidy2000/math/commit/99a9e024c0413b38ac40fbe30b72f7ba555310f1 — codex-2026-06-22-S87e: incorporate resonant nbhd-width rigor checkpoint (commit 591d9f86)
+The chain-measure constraints, previous final session history and resonant-neighborhood width emphasize naming the actual allowed states. The three-address alias quotient similarly divides physical address count by true stabilizer-like fibers, not by a guessed fixed compression factor.

@@ -4327,9 +4327,17 @@
     {
       "session": "opus:2026-03-21:S124",
       "path": "tournaments/march21-s124-signed-root-score-versus-skew-spectrum.md"
+    },
+    {
+      "session": "opus:2026-03-21:S125",
+      "path": "tournaments/march21-s125-s126-root-cycle-profile-order-seven.md"
+    },
+    {
+      "session": "opus:2026-03-21:S126",
+      "path": "tournaments/march21-s125-s126-root-cycle-profile-order-seven.md"
     }
   ],
-  "next": "61c192dcba4faa29e71addd5cd5c8ae324bc229a",
+  "next": "50c720b717e155818ce68f79afd292eb4ec68167",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4350,7 +4358,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S125",
+  "next_session_id": "opus:2026-03-21:S127",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

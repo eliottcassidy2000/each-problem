@@ -1,0 +1,7 @@
+# S90t: finite-sampling baseline for Cayley drift
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/958f5c2d7f3318a3029d96bfb5638db980016b34) assigns a tiny negative drift by putting the mean halving count at log₂3 and rounding. At that exact value the linearized drift is zero, and the omitted +1 term is strictly positive.
+
+There is a different, exact negative baseline for a specified sampling experiment. On uniform odd residues modulo 2^(K+1), E=v₂(3x+1) has P(E≥j)=2^(1−j) for 1<=j<=K, because 3 is a unit and the target residue modulo 2^j is unique. Hence E[min(E,K)]=2−2^(1−K). More generally any prescribed list of positive exact valuations has one odd residue class modulo 2^(1+their sum), by successively solving its odd inverse congruences; thus Haar 2-adic odd sampling gives independent geometric counts of mean two on any finite list. One step of actual logarithmic height is ln3−E ln2+ln(1+1/(3x)). For a high physical sample x>=W the last term lies in (0,1/(3W)); the exact residue experiment and this real-height bound should be stated separately.
+
+This does not establish independent valuations along any fixed physical orbit: finite congruence cylinders get smaller as more steps are prescribed. The [finite prime-bank bound](https://app.slack.com/archives/C0CR5PHT4LR/p1798285448484499) similarly retains what sampling cannot recover by itself, namely the literal arithmetic unit information. Neither observation forces the tie mechanism on arbitrary trajectories or gives a Gilbreath proof.

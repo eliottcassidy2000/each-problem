@@ -777,3 +777,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 380/5415 · index5025 · 2026-11-04 main S180 (pinned 7aa86d85) · 978c5da9b2a84b498c7778ffa6ef68a7940605dd · ternary Cantor-residue fixed-suffix clock bound O(n^log3 2), bank Ω(2^n/n^log3 2), 500000 finite checks. Slack1798326719.583019. Next index5026 S181.
 
 - 381/5415 · index5026 · 2026-11-04 main S181 (pinned 7aa86d85) · 002c650e57e3098b5b92526bfa100c142e27e70a · multiport J>=2^(d−1) within transitive module, bounded/subexponential defect fixed-quotient bank impossible, 84 checks. Slack1798327182.017189. Next index5027 S182.
+
+- 382/5415 · index5027 · 2026-11-04 main S182 (pinned 7aa86d85) · 081fde2e7bd14ed8f3fea65af76606365d3bcaff · all-order transitive multiport shared-clock digit classification via reverse-bit gap, only7→21 times2^v +4, no+2 and no continuation, 48 odd kernels. Slack1798327317.688189. Next index5028 S183.

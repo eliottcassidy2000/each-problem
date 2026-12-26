@@ -1,0 +1,24 @@
+# The first extra induced edges in the ordinary tournament metagraph
+
+Compare the [generic induced cube chart](https://github.com/eliottcassidy2000/each-problem/commit/5c56a9a2fefeebe21f66217494dccba7b90ccc55) with the [archived first **metric** shortcut](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/05-knowledge/results/shannon_metagraph_first_shortcut_exact_census_20261210.md), which occurs near a quarter of the nearest alignment distance and may use vertices outside the chart. Here we count extra **induced adjacency** at about half that distance. The quotient is the ordinary simple isomorphism metagraph, with loops omitted.
+
+Let X be the labeled root; assume its unique closest nonidentity relabeling g is a transposition at distance D=2k+1, k>=1. Write pi for its permutation of the arc coordinates. The discrepancy set S=X triangle gX consists of the single fixed mate coordinate and k two-coordinate pairs. The projection is an induced cube isomorphism up to radius k-1. At radius k it is still injective, but has exactly
+`((k+1) binom(2k+1,k)-2^k)/2`
+extra edges. At radius k+1 injectivity fails. In particular the largest induced radius is exactly (D-3)/2 under the stated uniqueness hypothesis. The [archived Poisson extreme-process theorem](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/05-knowledge/results/metagraph_nearest_relabel_poisson_gumbel_20261210/README.md) gives this hypothesis with high probability and transfers its Gumbel fluctuation to the radius with that exact integer offset.
+
+A more detailed count records the old cube distance of the endpoints of each extra edge. Set P(x,z)=z^2+2x+z^2 x^2. The ordinary generating polynomial of that distance over unordered extra edges is
+```
+( [x^k](P(x,z)^k + 2k z^2 (1+x)^2 P(x,z)^(k-1)) - 2^k )/2 .
+```
+
+## Proof
+
+Surjectivity on the induced ball follows by lifting a class walk from X. The distance triangle inequality gives injectivity if 2r<D and no possible extra edge if 2r+1<D. At r=k every extra edge must come from the unique minimizing transposition, because an aligning relabeling has distance <=2k+1. All these inequalities must be equalities. Represent the first endpoint by its relative edit set U contained in S, |U|=k. Its neighbor before relabeling has edit set U union {e}, for e in S minus U; the second endpoint in the original chart has edit set V=pi(S minus (U union {e})). These are all candidates because every such U,e realizes equality. The two size-k endpoints have even mutual distance, so if they differ they were not adjacent in the cube. The pair is counted twice, by symmetry of the transposition; each ordering determines e uniquely.
+
+A candidate with U=V has e=pi(e), since the single differing coordinate between the two transposed copies of the same tape must be fixed by pi. Thus e is the mate coordinate, and then U must pick one element from each two-coordinate pair. These give exactly 2^k self-pairs to discard, proving the unweighted count.
+
+If e is the mate coordinate, each of the k pairs contributes 2 to the old distance when zero or two of its sites lie in U, and zero when just one lies in U. This gives [x^k] P^k. If e belongs to one of the k moving pairs, its own pair contributes distance one regardless of whether its other site is in U. The fixed mate coordinate also contributes one. Selecting the free site from the former and the mate from the latter gives (1+x)^2, with the common distance factor z^2. There are 2k choices of e, giving the other term.
+
+Finally take a midpoint in the radius-(k+1) balls about X and gX. A transposition fixes no tournament, so it and its transposed copy are distinct labeled tapes in the radius-(k+1) ball about X with the same class. This finishes the separation of metric shortening, induced adjacency, and vertex identification.
+
+Archive parallels: [three marked carry extremes](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/research/tagged-carry-extreme-cell-spacing-three-mark-law.md) separate genuinely different random marks (here the three radii are tied to one nearest alignment instead); [first metric-shortcut census](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/05-knowledge/results/shannon_metagraph_first_shortcut_exact_census_20261210.md) counts a different observable and does not give induced excess adjacency; [Gaussian circulation edit-boundary extremes](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/05-knowledge/results/lagrange_gaussian_circulation_tournament_score_extremes_and_edit_boundary_20261211.md) illustrate that a Gumbel limit needs its specified ensemble. This counting result needs no surface model.

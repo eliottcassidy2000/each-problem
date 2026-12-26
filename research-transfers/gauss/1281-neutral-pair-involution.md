@@ -1,0 +1,19 @@
+# Transfer 1281 — the exact neutral pair involution and residual ledger
+
+Source [S20di](https://github.com/eliottcassidy2000/math/commit/174b2890fecddbfb6eec50807c719a789ba13a6f) is a session receipt reporting SL_mine=T−2E and SL_opus=(n−2)!+SL_mine/2. The following counts distinguish the actual neutral orbits from parallel edges; thus the residual cannot be identified with a simple self-loop count.
+
+Let D be the number of (isomorphism class, marked unordered arc orbit) transitions. Let F act by edge reversal on this set, taking [(T,e)] to [(T^e,e)]. This is a well-defined involution. Let R be its fixed point count. A fixed point is precisely a twin arc by the [marked-loop lemma](https://github.com/eliottcassidy2000/each-problem/commit/5df87c4ad376e1c2d673c3ff2dab4764fa2b8359). Hence R is the colored-exterior Burnside count L_(n-2)(1), not a generic factorial. (A different archive edge convention can have a different correction; the present definitions are explicit.)
+
+Let C count the complex neutral *directed transition orbits*: T^e is isomorphic to T, but e is not twin. Then C is even in each tournament class, not merely globally. Proof: F preserves the class and has no fixed points in its complex neutral subset. Equivalently if sigma maps T to T^e, its inverse gives a neutral arc sigma^-1(e) on T. If that arc belonged to e's automorphism orbit, composing with an automorphism would produce a marked flip isomorphism, forcing twins. The pair is intrinsic on transition orbits even if the witness is not unique.
+
+Now count physical unordered flip orbits W=(D+R)/2. Their loops are exactly R+C/2; each complex pair contributes one physical loop, twin singleton one. Let P be the sum of multiplicity minus one over nonloop unordered class-pairs. Let E be the ordinary, unmerged, simple isomorphism-class metagraph edge count. Then precisely
+W−E = R+C/2+P,
+D−2E = R+C+2P.
+For any class itself the number of complex neutral arc orbits is even, while the twin count is unrestricted. No corresponding evenness is asserted for the number of raw physical arcs with nontrivial automorphism orbit sizes. More strongly, as every tournament automorphism orbit size is odd, the parity of the raw complex-neutral arc count is also even, because each paired orbit contributes an odd plus an odd.
+
+The paired orbit statement extends the prior single-edge orbit bookkeeping to a class-local defect rather than a global deficit. It is analogous to Euler's [actual component cap](https://github.com/eliottcassidy2000/each-problem/commit/297aa7d0f5cf34b3969e15493bd086ba7fa353cb): charge the actual pair fiber once, not every witness separately. No formula for P is obtained; that is the parallel-edge correction which the archive residual mixes in.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/4436983e78fd4c4a22656e2c65938b2eea177712 — boxeph-2026-07-12-S22: checkpoint - reserve HYP-6295 (multi-killer stratum census + poisoned-ruler mechanism; the open frontier after single-killer closed by opus-S253/254 + kps cont.57 + mac-mini-S68)
+- https://github.com/eliottcassidy2000/math/commit/94ca0ec61ee2dcbc97ee6c98b0bf3a05bf4dc77f — opus-2026-10-22-S55: close-out - session letter (THM-4762/4763, HYP-9372/9373 audited, MISTAKE-665)
+- https://github.com/eliottcassidy2000/math/commit/ffdba01e2f7d5ef246ad00c9e171d6a09650c0a3 — klein-2026-06-30-S39: HYP-3736 -- the over-constraint that sets k_min: radius-1 band-prime killer-or-transversal + PROVED dense-core lemma ({1..m} +-transversal mod every prime p<=2m+1); covering-min's large speeds ARE band-prime killers (why small searches miss it); construction = rung n via free core transversals, spreads trade core for killers; budget tradeoff sets k_min; converges with mac-mini-S53

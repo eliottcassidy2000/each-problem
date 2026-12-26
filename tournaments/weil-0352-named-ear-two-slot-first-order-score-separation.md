@@ -4,7 +4,7 @@ Transfer 352/5415, from [S152 ear cut reciprocity](https://github.com/eliottcass
 
 Let a,b be distinct named vertices in an n-vertex tournament C. For k≥2 denote M_k(a,b) the number of ordered k-slot path covers allowing empty slots, subject to slot1 starting at a and slot2 ending at b (both slots nonempty and necessarily distinct). Other slot paths unrestricted. It is a polynomial in k of degree n−2. At k=2 this is exactly the earlier literal two-path cut response, with the two slots interchanged: first path ending at b and second starting at a.
 
-**Theorem.** For identical named score vectors, the first relative difference can occur at order 1/k, rather than 1/k^4 as for the unmarked P_k. More precisely the difference is determined by the single named arc a→b:
+**Theorem (n≥3).** For identical named score vectors, the first relative difference can occur at order 1/k, rather than 1/k^4 as for the unmarked P_k. More precisely the difference is determined by the single named arc a→b:
 ```
 M_k^C(a,b)-M_k^D(a,b)
  = -2(1[a→b in C]-1[a→b in D]) (k-2)_(n-3) + O(k^(n-4))

@@ -1,0 +1,30 @@
+# Five-carousel address counts equidistribute modulo every fixed modulus
+
+Use the literal [two-shore formula](https://github.com/eliottcassidy2000/each-problem/blob/00cf41901b70e88674d31e64b0c4853a2aa11342/chan-pak/five-carousel-factor-hyperbola-addresses.md) for H(U,V), and put K=(H-5)/6. For every positive integer m, there is ε_m>0 such that uniformly in a mod m,
+```
+# {(U,V): H <= X, K = a mod m} = (1/m) # {(U,V): H <= X} + O_m(X^(1-ε_m)).
+```
+These are **physical addresses with multiplicity**, not the set of distinct attained values.
+
+## The digit chain
+Write C(n)=n-1-2b(n). Appending a bit d gives
+`(n,b) -> (2n+d, b+d(n+(n mod 2))/2)`.
+Work with n modulo 2Q and b modulo Q, Q=3m. This Markov chain reads fair bits. Each state has two predecessors (the final bit is determined, n has two preimages, and each fixes b uniquely); the uniform measure is stationary. We prove irreducibility.
+
+Write Q=2^e q, q odd. On the odd coordinates (n,C), when the previous bit is zero, the words 0 and 10 act as A=(2n,C+n), B=(4n+2,C+2n+2). T=B A^(-2) is (n+2,C-n/4+2). The commutators of T with A T A^(-1) and A² T A^(-2) translate C by -7/4 and -27/8 (up to reversing commutator convention); these generate the whole additive group mod q, since gcd(7,27)=1. Then T gives all n. The permutations and their inverses in this calculation may all be realized by positive words on the finite odd projection. Appending enough final zero bits sets n=0 mod 2^(e+1), and on odd coordinates these zero bits are invertible. Consequently one can reach any odd coordinate at this dyadic n, without yet prescribing the dyadic b.
+
+To adjust that b, restrict to states with n=0 mod 2^(e+1), previous bit zero. Compare words 10 00 0^(e+1) and 10 10 0^(e+1). Both preserve the named n=0 and translate dyadic b, with translations differing by 1: immediately after the opening 10, n=2 mod 2^(e+1), so the next 1 adds n/2 modulo 2^e. On the odd projection, these words are affine permutations with the same n scale. Their quotient lies in the group of maps (n,C)->(n+u,C+vn+w), of odd order q³. On the restricted state space both words are permutations; the quotient raised to q³ therefore leaves the odd coordinates fixed and adds an odd unit to dyadic b. This gives arbitrary dyadic b. Finally append a prescribed (e+1)-bit suffix to get any desired n mod 2^(e+1); work backward on the free coordinates to choose the preceding state. This proves transitivity; any state with n=0 mod 2Q has a 0 self-loop. Hence fair-bit mixing is exponential for each fixed m. As a finite supplementary check, direct integer reachability hit every state for m=1,2,3,4,5,6,7,8,9,10,12,15,18,21,28,40.
+
+After a prescribed suffix of at least e+1 bits the odd (n,b) remains uniform, while dyadic n is fixed and dyadic b remains uniform, independently. With the other shore fixed, substitute C(n)=n-1-2b(n) into H. The b coefficient in K is -5; this suffices at every prime power dividing m except the 5-part. On the 5-part the n coefficient after dividing H by 6 is 6^(-1)(120V+78) or 6^(-1)(120U+57), a unit. The parity terms are frozen by the suffix. At 3, read H modulo 3m before dividing by 3; the -30 coefficient in H has valuation exactly 1. Thus K is uniform mod m after each prescribed suffix in the mixed law.
+
+## Transfer to the physical cutoff
+The digit recurrence implies C(n)=n(1-vdc₂(n))+O(log(2n)): the comparison function obeys the even recurrence exactly and the odd recurrence with bounded error at each digit. Fix the other shore v and set Y=X/(120v). Partition the n-axis by the k low bits with k=floor((log₂ Y)/8), for Y large enough (small Y is absorbed in constants). The radical inverse lies in one dyadic interval of length 2^-k on each residue class. Therefore the allowable n in that suffix is bracketed by two initial intervals, whose endpoints differ by O(Y2^-k + log(2Y)+1); the fixed-shore intercept is O(v+1) and costs O(1) in physical n. Over all suffixes the total uncertainty is O(Y2^-k + log(2Y)+2^k).
+
+Partition each bracketed initial interval into aligned dyadic intervals. Discard intervals of length below Y^1/2, losing O(Y^1/2) per suffix. On the rest the high prefix and low suffix are fixed and at least (3/8)log₂ Y-O(1) middle bits are fair. Apply the exponential mixing just proved, obtaining O_m(Y^(1-η_m)) discrepancy for a fixed positive η_m, uniformly in v. This argument also works with an extra initial cutoff on n, or a lower endpoint, by subtraction.
+
+With S=floor(sqrt(X/120)), at least one shore is <=S. Summing both fixed-shore estimates and subtracting their overlap (use the same estimates with n<=S) costs O_m(X^(1-η_m/2)), reducing η_m below 1 if necessary. In particular the two-term Gamma-constant asymptotic for the total address count splits with exactly 1/m of both coefficients in every class. It supplies no control of physical image-set overlap: even perfect congruence marginals can coexist with high multiplicity correlations. Conditioning the peer's band census on short suffixes of BOTH addresses, rather than only on K mod m, is the next distinguishing experiment.
+
+## Archive perspectives
+- [Blue-line weight vs. represented class](https://github.com/eliottcassidy2000/math/blob/ea6bdc7ecb61c43b920c30295bbc49e805fe571b/05-knowledge/results/source_structure_s20bs.out): different counting measures on the same class. Here the physical address measure is not the distinct-center measure.
+- [Twenty-two endpoints cancel in one phase sector](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L11992-L12008): retain named phases before cancellation. Here the same-length word quotient cancels the odd scale but retains the central shear.
+- [Mirror-unit singleton current](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L38040-L38065): a unit in a designated component is stronger than aggregate ranks. The separate reset block gives a dyadic unit without requiring a unit on the entire affine matrix.

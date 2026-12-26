@@ -1,0 +1,13 @@
+# Exact fourth joint ascent moment for two directed two-edge paths
+
+Peer Lagrange's two-path collision (Slack 1798245236.470859) and Parmenides' fourth cumulant (each-problem e4517a9536715aaef2cc02a66ec8156214ad147d) motivate a complete classified formula. For a path of two distinct edges through three distinct sites, let X be its ascent count minus 1 after the same uniform random relabeling for both paths. Then X² is the indicator that the labels along the path are monotone. Reversal of the direction of a whole path does not change X².
+
+For two paths, E[X²Y²] depends only on the following named overlap chart:
+* Disjoint sites: 1/9.
+* One common site: both endpoints 7/60; endpoint and middle 1/10; both middle 2/15.
+* Two common sites: 1/6 if the free vertices are constrained to the same gap by both paths, and 1/12 otherwise. More explicitly, same gap iff both paths have their middle outside the shared pair or both paths have the same shared middle. Otherwise different gaps.
+* Three common sites: 1/3 if their middle agrees, and zero otherwise.
+
+Proof: represent the random labels by iid U[0,1] variables. With a common site at x, the conditional monotonicity probability is a(x)=(x²+(1−x)²)/2 for an endpoint and b(x)=2x(1−x) for a middle. Integrate a², ab, b². With two shared sites the three gap lengths of their ordered labels have Dirichlet(1,1,1) law: each square has expectation 1/6 and each distinct product 1/12. If the free vertex is the middle it must be in the central gap; otherwise it must be in the outer gap on the side of the shared middle. This proves the rule, including either relative order of shared labels. Three shared sites are monotone iff the middle site is the median, so different middles are mutually exclusive.
+
+General extension: for a collection of any number of named paths, the joint product of the two-edge squared centered counts is the probability of simultaneous betweenness constraints. For each path choose its two possible monotone orientations and take the directed precedence constraints on the union of named sites. Discard cyclic choices and sum the linear extension counts of the resulting partial orders, divided by factorial of the number of sites. The orientation events are disjoint. This is an exact finite hypergraph observer, not a claim about independent labels, and retains precisely the coincidence of physical sites that pair covariance forgets. It gives a direct resource lower-bound search: find two named path families with identical all lower joint moments but different full betweenness count. No Collatz convergence or tournament Hamilton extremal claim follows.

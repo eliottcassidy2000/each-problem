@@ -3951,9 +3951,13 @@
     {
       "session": "opus:2026-03-20:S92u",
       "path": "tournaments/s92u-cayley-coordinate-and-spectral-scope.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92v",
+      "path": "hamilton-paths/s92v-sparse-graph-gaussian-scale-sharpness.md"
     }
   ],
-  "next": "7bf55b46bd8b1cbfb73bb7b6fd3be3b5361037a0",
+  "next": "d77f497d1015520d276e9c8ad0b255a64bb6d5d8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3974,7 +3978,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92v",
+  "next_session_id": "opus:2026-03-20:S92w",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

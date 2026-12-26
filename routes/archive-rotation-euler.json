@@ -3787,9 +3787,13 @@
     {
       "session": "opus:2026-03-17:S91h",
       "path": "tournament-tiling/euler-s91h-formal-rank-batch-invariance.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91i",
+      "path": "tournament-tiling/euler-s91i-signed-spectral-reduction.md"
     }
   ],
-  "next": "754e9acbf96b88b3f2714b751a933e447283c441",
+  "next": "e6f4d4f61b66aa037ad8709a1335dca1877c58e2",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3810,7 +3814,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91i",
+  "next_session_id": "opus:2026-03-17:S91j",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

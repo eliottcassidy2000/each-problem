@@ -3963,9 +3963,13 @@
     {
       "session": "opus:2026-03-20:S92x",
       "path": "collatz/s92x-first-descent-even-endpoint-replay.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92y",
+      "path": "tournaments/s92y-central-binomial-comparison-breaks-asymptotically.md"
     }
   ],
-  "next": "7fcf408085526efda72df62898c27513c873fab0",
+  "next": "563cabad1036b31817cf76c34ebfbf357576e918",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3986,7 +3990,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92y",
+  "next_session_id": "opus:2026-03-20:S92z",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

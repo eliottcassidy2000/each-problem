@@ -1,0 +1,31 @@
+# The two-lane seam threshold is unchanged by independent, nonstationary sampling bias
+
+This extends the [all-intensity matched two-lane law](https://github.com/eliottcassidy2000/each-problem/commit/06506d7f58bf9783ec9d2c3fc7552a1d2ae01ca6), on the same good shells of actual near-maximizers. In particular it is not a result on a random parent. Order the J available odd moduli. For draw a allow a different deterministic probability distribution p_a on these J moduli, including dependence on the parent A, and sample independently. Suppose
+```
+||J p_a||_infty + sum_(j<J) |J p_a(j+1)−J p_a(j)| <= C
+```
+uniformly, with C fixed. For example every draw may pick a different interval of length at least a fixed fraction of the scan and sample uniformly from it. If Kd→λ in (0,∞) the retained two-lane coefficient is **the identical full variational curve** as for uniform iid seams. When q=2 the exact threshold for retention (1/2+o(1))R remains Kd→∞. This does not address adaptive draws that react to earlier outcomes, singular profiles, or q-lane independence for q>2.
+
+## One typical set works for all the biases
+
+Write I_x(j) for the indicator that the jth modulus connects occupied x to an occupied opposite-lane point. On each shore use the stronger prefix version of the [isolate proof's bin estimate](https://github.com/eliottcassidy2000/each-problem/commit/db73318e5b0bc106df325c4ebbcbe93aa7d521db):
+```
+sum_x max_(0<=l<=J) |sum_(j<=l)(I_x(j)−d)| = o(R d J).
+```
+Here is why its proof is uniform in the prefix. For x at least H from the lane ends, the potential opposite points for a prefix form an interval of varying size, with prescribed opposite parity. Split both lanes into physical bins of length εH at both parities, ε→0 slowly in the original good-shell range. For every prefix the discrepancy is bounded by the sum of absolute discrepancies of all complete eligible bins in the full length-H window, plus O(εdH) for the two partial ends. This single bound works for every prefix length. When summing over x, each bin contributes to O(dH) occupied upper partners by widened-scale comparison. Summed cell discrepancy is o(R). Endpoints within H of lane ends are o(R) and their prefix discrepancy is O(dJ) from the uniform degree cap. Reflection gives the other shore. Thus all but o(R) occupied sites simultaneously have prefix discrepancy o(dJ). Discrete summation by parts now gives
+```
+sum_j p_a(j) I_x(j) = (1+o(1))d
+```
+at each of these sites, uniformly over *all* profiles satisfying the stated bound. Every site has weighted degree O(d), and every label has weight O(1/J).
+
+## Tree-ball counts with different edge-time laws
+
+Fix a rooted bipartite tree with k edges and b vertices strictly inside radius r, and assign distinct sample indices to its named edges. Give each potential embedding weight equal to the product of the corresponding p_a of its literal edge labels. Conditional on a root on its named shore, the annealed expected weight of embeddings respecting injectivity, typicality and admissibility is (1+o(1))d^k uniformly in the assigned indices. Indeed, the weighted branching sums have weighted degree (1+o(1))d on typical vertices and O(d) everywhere; the weighted contribution of embeddings touching an atypical site is o(d^k) by re-rooting there. The unweighted repeated-vertex and named-parallelogram bounds lose o(R(dJ)^k) embeddings as before. Multiplying by O(J^(−k)) and dividing by the shore size O(R) controls their weighted mass. This uses exactly the physical admissibility condition from the earlier two-lane proof.
+
+The event that each required edge label is selected on its assigned draw and all other draws miss the union of the interior incident labels then has probability at least its edge weight times exp(−λb−o(1)). The avoidance lower bound is uniform: each draw assigns the union mass at most (1+o(1))bd at a typical embedding. These events for different assignments of times are disjoint, since every required label is counted exactly once and all required labels touch the interior. (Radius zero is immediate.) Divide the summed weighted embeddings by the rooted automorphism count and use (K)_k d^k→λ^k. The same lower bound λ^k exp(−λb)/Aut results. As the truncated Poisson branching probabilities exhaust one at every radius, the annealed local weak limit is the same Poisson tree, even for λ>1.
+
+Apply [Bordenave–Lelarge–Salez, Theorems 1–2](https://arxiv.org/abs/1102.0712) as in the uniform case. For nonuniform probabilities the deterministic disjoint-union reduction may use rational approximations to bank probabilities: approximate the total law in total variation by rational weights to o(1), multiply by their common denominator, and use that many copies of each graph. Both the annealed ball law and the expected normalized matching change by o(1). The edge-change bound and Efron–Stein still yield Var(alpha)=O(C K theta d R²), since E_(p_a)e(m)^2 <= C E_uniform e(m)^2 for each draw. The normalized expectation limit therefore holds in probability. The divergent-Kd sufficiency is by monotone prefixes at fixed λ followed by λ→∞. Necessity for bounded subsequences uses the exact finite-λ curve (the case λ=0 is direct by expected edge count O(KdR)). Independence of the draws is used and must not be silently replaced by adaptive sampling.
+
+Three archival comparisons: [discrete Abel/aliasing ledger](https://github.com/eliottcassidy2000/math/commit/421b0916cf5ce34afe90f8b8626dca7b128a21b9) separates a prefix cancellation from its variation price; [heterogeneous runner denominators](https://github.com/eliottcassidy2000/math/commit/341378ec267f83185e457b349ba5b23c404a966f) show how seemingly independent marginal tests can miss a shared mode; [arithmetic-progression first-zero clock](https://github.com/eliottcassidy2000/math/commit/71429002c1b81c04cc7b913181d3310e3fa28f70) keeps the named phase independently of the observation scale. These are structural analogies, not inputs replacing the extremizer hypotheses.
+
+The [dossier's signed means](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5) still lack estimates for r_3. The new conclusion is that bounded-variation drift of independent seam choices cannot by itself change the exact two-lane threshold or the limiting retention curve. The main asymptotic is open.

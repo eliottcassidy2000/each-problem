@@ -1,0 +1,7 @@
+# Forward law for the binary right-spine suffix
+
+Let the top (deep) suffix of a right spine R consist of zeros and ones, with B ones, preceded in shallow-to-deep order by an arbitrary prefix. Suppose the next-shallow entry exists and is >1. When appending a half-gap x, first pass it through the shallow prefix to its boundary with this binary suffix, producing z>=0. The new subsequent entries are obtained by the zero/one maps y->y and y->|y−1|.
+
+If z>=2, the output stays above one until the (z−1)-st suffix one has subtracted it to one. Thereafter it is binary and toggles on each remaining one. Consequently the new apex is z−B if z>B, and is (z−B) mod 2 otherwise; in particular it is good iff z<=B+1. If z is 0 or 1 it stays binary and its apex is (z−B) mod 2. The suffix itself thus has an exact catch-up capacity B+1 for the value entering it, not just for the original x. General c in the shallow portion may reduce or raise x, so one must not replace z by x without a bound.
+
+In the binary suffix that starts at the (z−1)-st one (when 2<=z<=B+1), each consumed one is an event at a named original position. In the remaining stretch the new state alternates in parity of the consumed-one counter. Thus the number of new ones is a sum of alternate gaps between old ones, including the terminal gap with its correct phase. This provides an exact recursive resource for leading-apex analysis: move beyond lower bounding the current B by checking the alternate-gap reservoirs separately. It is not an automatic persistence theorem.

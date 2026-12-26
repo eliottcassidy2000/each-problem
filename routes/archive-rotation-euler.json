@@ -4091,9 +4091,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18o",
       "path": "tournaments/march21-s18o-spherical-cutoff-and-contact-signature.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18p",
+      "path": "chan-pak/march21-s18p-reflected-cluster-budget.md"
     }
   ],
-  "next": "dfe9c51e265c5f02078a0d790bf1663ad9b23bf6",
+  "next": "b414d69b5156468a7e34297940be5c2eb83c9ba5",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4114,7 +4118,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18p",
+  "next_session_id": "kind-pasteur:2026-03-21:S18q",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

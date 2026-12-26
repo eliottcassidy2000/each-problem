@@ -36,6 +36,10 @@ This interval has fixed positive relative width, and the root-uniform floor give
 
 This supplies a common-scale physical bridge from a known basin to every finite dyadic-ternary window. It cannot exclude a zero-density missing basin: the lower floor is far below linear, its constants depend badly on the fixed window, and the source uses a known chosen root. In particular no interchange of growing residue-bank and height limits is implied.
 
+## 4. A uniformly growing residue bank
+
+Put R=X/m and fix 0<β<1. For all s+h≤β log_3(log R), the preceding argument also gives R^(27/64−o(1)) points uniformly over every one of the residue classes, in the same fixed relative-width shell. Indeed k≤s, so L=1+2·3^{k+h+1}=O((log R)^β). The fixed-scale multiplier and maximal absolute shift satisfy λ, λ^(-1), 1+B_P=exp(O((log R)^β+s))=R^o(1). To see the shift estimate explicitly, the recurrence for A gives A≤s·3^s·2^s. Thus the incoming shell, after dividing its height by λ, still has root-relative size R^(1−o(1)), and B_P=o(X) uniformly (m≥1). The original shell constants depend only on epsilon, not on the residues or s,h. This proves the uniform assertion. For any fixed β the number of prescribed residue classes may grow as a power of log R; the theorem does not approach a positive-density lower bound.
+
 ## Exact replay
 
 4,030 finite checks over 0≤s≤4, 0≤h≤2, every residue pair and 1≤v≤15 with 3∤v. Each check tests exact integrality, the positive shortcut prefix, recovery, residue marks, common exponent, and both odd inverse legs. BigInt arithmetic throughout. Run the following as a function:

@@ -4075,9 +4075,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18k",
       "path": "collatz/march21-s18k-equal-slope-physical-witness.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18l",
+      "path": "collatz/march21-s18l-closed-avoidance-and-positive-integers.md"
     }
   ],
-  "next": "3a2fd3eca02d9f9f0faf1844e373166e929af28e",
+  "next": "497fad88b999d9e491d91cb1c1ec4a9e8d5d838f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4098,7 +4102,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18l",
+  "next_session_id": "kind-pasteur:2026-03-21:S18m",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

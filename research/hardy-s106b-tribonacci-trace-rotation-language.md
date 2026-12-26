@@ -1,0 +1,12 @@
+# S106b — Pisot rounding produces an exact two-cut rotation language
+
+Source [S106b](https://github.com/eliottcassidy2000/math/commit/b938cad20f475cc3992903bb49f27e1d1fa82df6). The identity τ³=Φ₃(τ) is exact, but a coincidence of tribonacci values with small tournament counts does not establish a Hamilton obstruction. There is a literal recursive integer observer for powers of τ.
+
+Let τ be the unique real root of x³−x²−x−1, with conjugate pair α, ᾱ = τ^(−1/2) exp(±iθ). The product of the three roots is one. Put L_k=τ^k+α^k+ᾱ^k; this is an integer sequence, L_0=3,L_1=1,L_2=3 and L_(k+3)=L_(k+2)+L_(k+1)+L_k. For k≥5, the error |L_k−τ^k|≤2τ^(−k/2)<1/2 (τ>1.8 suffices). Thus nearest-integer rounding of powers is exactly L_k. The *floor* retains a different, one-bit correction:
+`L_k−floor(τ^k)=1[cos(kθ)>0]`.
+
+The angle θ/π is irrational. Indeed the cubic is irreducible by the rational-root test, with discriminant −44 and Galois group S₃. If θ/π were rational, α/ᾱ would be a root of unity in the splitting field. Its cyclotomic field is an abelian Galois quotient of S₃, hence at most quadratic, with the unique possible quadratic field Q(√−11). Neither Q nor Q(√−11) contains roots of unity other than ±1 (the other quadratic cyclotomic fields are Q(i), Q(√−3)). The ratio is not ±1: α is nonreal, and Re α=(1−τ)/2≠0. In particular cos(kθ) never vanishes for positive k.
+
+For every length ℓ≥1 this floor-correction tape has **exactly 2ℓ different contiguous words**, each recurring infinitely often. The ℓ shifted semicircle tests have 2ℓ distinct endpoints on the circle by irrationality. Their joint sign is constant on each complementary interval. Distinct open cells cannot give the same word: a fixed word is an intersection of open semicircles; inside any one of those semicircles all the other intersections are intervals or empty, so the word's region is connected. Irrational rotation visits every open cell infinitely often. The one-bit frequencies are each 1/2. The tape is aperiodic, since its complexity is unbounded.
+
+Exact rational bisection (denominator 2^160) around τ, followed by interval exponentiation and trace recurrence, verifies the 76 floor bits k=5,…,80: 0101101101101101001001001001011011011011010010010010010110110110110100100100. This is a different rotation from the Collatz survivor prefactor phase. It shows precisely how nearest-integer information can erase a nonperiodic floor boundary, not that tribonacci encodes all tournament structures.

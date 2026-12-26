@@ -4375,9 +4375,13 @@
     {
       "session": "opus:2026-03-21:S136",
       "path": "tournaments/march21-s136-substitution-associativity.md"
+    },
+    {
+      "session": "opus:2026-03-21:S137",
+      "path": "tournaments/march21-s137-named-triangle-shadow-misses-seven-cycles.md"
     }
   ],
-  "next": "c1a39f05c414c945ef768e02c4f1a0f6ac0f0233",
+  "next": "084913b4b621ba5503e8d0a9c6871a49559173f9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4398,7 +4402,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S137",
+  "next_session_id": "opus:2026-03-21:S138",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

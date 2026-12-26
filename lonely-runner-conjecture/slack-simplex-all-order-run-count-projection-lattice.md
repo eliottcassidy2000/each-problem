@@ -55,7 +55,7 @@ More precisely, for fixed D, replacing a by a+14 and b by b−14 subtracts 2 fro
 ```json
 [{"r":0,"gain":[]},{"r":1,"gain":[]},{"r":2,"gain":[]},{"r":3,"gain":[]},{"r":4,"gain":[7]},{"r":5,"gain":[2,3,6]},{"r":6,"gain":[]},{"r":7,"gain":[]},{"r":8,"gain":[4]},{"r":9,"gain":[2,3,7]},{"r":10,"gain":[]},{"r":11,"gain":[]},{"r":12,"gain":[]},{"r":13,"gain":[]}]
 ```
-Restrict to a<D/2 and gcd(a,D)=1. Thus the maximum equals P(1,D−1)+1 exactly when D=4 mod14 and D>=18, D=5 mod14, or D=9 mod14; the r8 gain requires a=4, never coprime to even D. Otherwise maximum is P(1,D−1). For D=14k+r, k>=1, maximum P is 3k for r=0,1,2; 3k+1 for r=3,4,5,6; 3k+2 for r=7,...,13. In particular minimum D realizing P=3k,3k+1,3k+2 is respectively 14k,14k+3,14k+7 (positive P; first P=1,2 at D=3,7). This supplies the archived minimal witness ladder with explicit necessary lower thresholds *within the additive family*, not an all-direction extremal classification.
+Restrict to a<D/2 and gcd(a,D)=1. Thus the maximum equals P(1,D−1)+1 exactly when D=4 mod14 and D>=18, D=5 mod14, or D=9 mod14; the r8 gain requires a=4, never coprime to even D. Otherwise maximum is P(1,D−1). For D=14k+r, k>=1, maximum P is 3k for r=0,1,2; 3k+1 for r=3,4,5,6,8; 3k+2 for r=7,9,10,11,12,13. In particular minimum D realizing P=3k,3k+1,3k+2 is respectively 14k,14k+3,14k+7 (positive P; first P=1,2 at D=3,7). This supplies the archived minimal witness ladder with explicit necessary lower thresholds *within the additive family*, not an all-direction extremal classification.
 
 ## Remaining finite directions: exact census through 63
 

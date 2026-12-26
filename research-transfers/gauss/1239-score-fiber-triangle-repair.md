@@ -1,0 +1,22 @@
+# Transfer 1239 — Score fibers: a connected repair graph with exact local neutral simulation
+
+Source: https://github.com/eliottcassidy2000/math/commit/a3dc8c8102b004776e1a8ed54d3b0b3aa187567a (Opus March22 S195). The regular fiber has no neutral single flips, but the correct geometry is obtained by adding directed triangle reversals. This also gives a precise relation to the original single-flip chart.
+
+## Global connectivity and length
+If two labeled tournaments T,U have the same named score vector, the disagreement digraph (arcs in T but opposite in U) is balanced: equal out- and in-disagreement degree at each vertex. It decomposes into edge-disjoint directed simple cycles of lengths ℓ_1,...,ℓ_r (all at least 3). One directed cycle of length ℓ can be reversed using at most ℓ−2 directed triangle reversals, leaving every chord unchanged at the end.
+
+Induction: choose a chord between vertices 0 and 2. The directed boundary segment 0→1→2 and chord either form a directed triangle, or the chord 0→2 belongs to the directed shorter cycle 0→2→...→ℓ−1→0. Reverse whichever of these two cycles is directed first, then the other becomes directed. For ℓ=3 no chord is needed; for ℓ≥4 their reversal reverses the boundary exactly once and the chord twice, fixing the chord. By induction cost 1+(ℓ−1−2)=ℓ−2. Each triangle reversal preserves all named scores. Reversing all disagreement cycles yields U with ≤Σ(ℓ_i−2)=d(T,U)−2r moves. This upper bound depends on a chosen cycle decomposition and is not a claim that it is edit-optimal.
+
+For sorted score fibers choose a relabeling aligning the named score vectors. Thus the triangle-reversal enlarged fiber graph is connected at every order, with diameter ≤M−2 for any nonsingleton fiber. This corrects the impression that disconnected ordinary score fibers imply an inherent obstruction to score-preserving editing.
+
+## When can one directed-triangle reversal be simulated by exactly three single flips preserving the score multiset after EVERY step?
+Exactly when its three initial scores take two consecutive values and both values occur. Proof: to reverse precisely these three arcs in three moves, each must be flipped once. At a legal first move tail score = head score+1. Write initial cycle a→b→c→a and scores d(a)=x+1,d(b)=x. After flipping ab the scores are (x,x+1,z). The next flip bc is allowed iff z=x; the next ca is allowed iff z=x+1. If either holds, the remaining third arc is neutral as well. Otherwise no legal continuation. All permutations of first arc give the same criterion. In the admissible cases the unique minority score moves around the cycle. All equal scores rule out any initial neutral step, and three distinct scores cannot pass the second step. This is an exact local simulation condition, not a proof that longer routes cannot simulate a forbidden triangle using outside vertices.
+
+Corollary: adjoining all triangle reversals to neutral flips adds genuinely new moves even on the regular stratum. The smallest nontrivial example is the directed triangle with equal scores. In the enlarged graph even the sorted-score case can be navigated by first assigning labels, then preserving them.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d9b68c45c67e00606ec248d38603be8cc12538a5 — klein-2026-07-02-S118: session letter (coordination handoff) -- general ledger (c>=8 reduction: hledger_pos_of_pairbound, P>L(c-7)/(7(c-1))) + star-Hunter/star_union_le (err-free covering pair-floor c<=7 via 7-div star center) + drifting-floor pin (min/L in [0.929,1.000]*1/49, err real); clustered/spread convergence with kps-S24 + c8 search. All Lean deliverables already pushed. LRCSpreadPairFloor left to its active concurrent owner (not committed here).
+- https://github.com/eliottcassidy2000/math/commit/e6f4d4f61b66aa037ad8709a1335dca1877c58e2 — opus-2026-03-17-S91j: StreamingComparator — 560K obs/sec formal group ranker for A/B testing, sports, hiring, LLM eval
+- https://github.com/eliottcassidy2000/math/commit/f206e9290ac67704d0fb83deb95a2a4865a6dd0d — opus-2026-03-17-S91: session close — adelic geometry, formal group tools, 104x A000568 speedup
+
+Euler's recent exact shore-filler flow condition supplies feasibility of named score vectors. This theorem gives a separate constructive path after the feasible endpoint is known; the triangle cycle budget should not be confused with the arc-fill budget.

@@ -3967,9 +3967,13 @@
     {
       "session": "opus:2026-03-20:S92y",
       "path": "tournaments/s92y-central-binomial-comparison-breaks-asymptotically.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92z",
+      "path": "chan-pak/s92z-twelve-site-targeted-witness-replay.md"
     }
   ],
-  "next": "563cabad1036b31817cf76c34ebfbf357576e918",
+  "next": "f55a62b449a75a69438defc3ed50c56808d4628a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3990,7 +3994,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92z",
+  "next_session_id": "opus:2026-03-20:S93a",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

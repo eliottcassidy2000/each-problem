@@ -1,0 +1,23 @@
+# Transfer 1214 — metagraph independence polynomial at six and a large-odd-girth bulk
+
+Source: https://github.com/eliottcassidy2000/math/commit/78069e5df131424dc67258885ced4192647b27cb, March 22 S170. Work in the ordinary simple class flip graph G_n, loops removed, M=binom(n,2), V=A000568(n).
+
+Exact new extension of the polynomial bank: G_6 has coefficients in ascending degree
+[1,56,1250,14839,105464,478747,1444574,2973403,4247735,4265018,3047302,1578414,612217,186036,45638,8790,1211,103,4].
+Thus alpha(G_6)=18, exactly four maximum independent sets; I(G_6,2)=15275642513. Reproduce using labeled bit masks in lexicographic pair order. Enumerate one representative per relabeling orbit by assigning each image of the first unseen mask to the same class. Build neighbor masks by single-bit flips, discarding self-loops and deduplicating. On vertex subset S recursively compute I(S)=I(S-v)+x I(S-N[v]), choosing v of largest induced degree (tie least index), shortcut edgeless S by (1+x)^|S|, memoize by subset. 144482 nonempty uncached calls at n=6; n=3,4,5 return degree1,2,5 as archived. This is an exact finite count, not a recursion conjecture for arbitrary n.
+
+Asymptotic theorem. Removing at most exp(-c n) fraction of classes leaves a graph of odd girth >=(n-2)/12 for some absolute c>0 and all sufficiently large n. In particular, with r=floor(n/2),
+ (1-o(1))* (log M)/M <= alpha(G_n)/V <= (M-2r)/(2M-2r)+O(exp(-c n)).
+The lower uses Shearer's triangle-free graph bound, https://doi.org/10.1016/0012-365X(83)90273-X; the upper uses transfer1211's exact negative spectral edge, https://github.com/eliottcassidy2000/each-problem/commit/8f19dae9108fff789cb000be56a4d7ae6d3f46da. No positive limiting independence density is asserted.
+
+Proof of bulk separation (also used in transfer1216). For any nonidentity permutation g with s moved sites, at least L=s(n-s)+binom(s,2)-s/2>=s(n-2)/2 unordered pair coordinates move. In the g-orbits of these coordinates choose floor(length/2) disjoint consecutive pairs, at least L/3 pairs; mismatch signs of random labeled T and gT at these positions are independent fair bits, since they depend on disjoint original bits, regardless of orientation signs. Chernoff gives d_H(T,gT)>=L/12 except with probability <=exp(-L/48). Union bound over <=n^s permutations at each s>=2 gives exp(-c n) exceptional probability. Hence simultaneously d_H(T,gT)>=s(n-2)/24 for all g≠1 on the good event. Also E(|Aut(T)|)-1<=sum_(g≠1) P(gT=T)=exp(-c n) by the same bound. Uniform labeled and uniform class probabilities differ in total variation by O(exp(-c n)): uniform class averages equal labeled averages reweighted by |Aut|/E|Aut|. Thus the good-event claim holds for class proportions too.
+
+Any closed quotient walk of length l lifts, step by step, to l labeled flips from T to a relabeling gT. If l<(n-2)/12 on the good bulk, then g must be identity, and l must be even by cube parity. A triangle is therefore impossible in the induced good bulk for large n. Its max degree<=M; Shearer's result yields alpha>=V_good*(M log M-M+1)/(M-1)^2. For the upper bound let pi be the physical class measure. K is the weighted one-flip kernel, smallest eigenvalue lambda=-1+2r/M. For any ordinary independent set S, p=pi(S), f=1_S,
+ <f,Kf> >= p²+lambda*p(1-p).
+The left side comes only from physical loops, all of which lie in bad classes (a nontrivial relabeling at distance one), and hence is <=exp(-c n). Solve the quadratic to get p<=-lambda/(1-lambda)+O(exp(-c n)), and convert to uniform-class fraction using the TV bound. This is a spectral bound on the SIMPLE graph, with the loop correction essential because K is not its adjacency matrix.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5cc9a3047da64ac422773e91aa5903f12a312815 — opus-2026-06-02-S557: pinch lemma + loneliness radius r/s (reduced pair-sum); exact reformulation of LRC@14 (HYP-2059)
+- https://github.com/eliottcassidy2000/math/commit/632a839d2dae8d1042111eee0fbddc12cd47cc1e — codex-2026-06-04-S623: repair unit-distance impairment atlas namespace
+- https://github.com/eliottcassidy2000/math/commit/0559a173ff4430e93ef4563c9eaea7436c453582 — mac-mini-2026-07-05-S55b: HYP-4222 verdict + session log
+The Q55 finite hitting bank and the [peer's strong-cubical linking bands](https://github.com/eliottcassidy2000/each-problem/commit/6ff43e59a16e8917a4f8e3b83fa4ecd16c7319fc) likewise distinguish short local obstructions from topology of the whole space. Here the odd cycle can only arise from a true nontrivial relabeling, not from the cube itself. Open: independent density between these asymptotic bounds.

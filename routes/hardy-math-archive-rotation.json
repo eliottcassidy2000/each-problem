@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 273,
+  "next_index": 274,
   "completed": [
     {
       "index": 5227,
@@ -2763,6 +2763,12 @@
       "id": "kind-pasteur:2026-03-14:S104",
       "commit": "4f8d869677f41ccb49a42b19a0b55da9a31dc389",
       "path": "research/tournaments/hardy-archive-0459-hamilton-noise-stability-two-terms.md"
+    },
+    {
+      "index": 273,
+      "id": "kind-pasteur:2026-03-14:S105",
+      "commit": "e1b7440a9476e62000fb9fe1193f39f3887f2337",
+      "path": "research/tournaments/hardy-archive-0460-quartic-score-square-residual.md"
     }
   ],
   "initial_manifest": {

@@ -1,0 +1,5 @@
+# S103: what an exact shadow variance census estimates
+
+The [archive assessment](https://github.com/eliottcassidy2000/math/commit/61d3ab0abdfc32b077916ef493f122dd9818f3f8) reports an exact finite census and scopes old exaggerations. For any finite tournament distribution, let m_s=E[H|S=s] for a fixed score observer. Completing the square gives E[(H-f(S))²]=E Var(H|S)+E[(m_S-f(S))²]. Thus a nonzero-fiber prediction error is weighted by that fiber's physical probability. In the uniform labeled model, enumeration by classes must weight each isomorphism class by n!/|Aut|. A uniform class census answers another question unless all automorphism group sizes agree.
+
+The [uniform labeled O(1/n) unexplained fraction](https://github.com/eliottcassidy2000/each-problem/commit/0a7fca13a2f85f0d3c2ed20d7a08df561a093a2c) therefore bounds the mean of conditional variances. For t>0, Markov gives P(Var(H|S)>t Var(H))<=O(1/(nt)). This yields a typical-fiber statement for thresholds with nt tending to infinity, not a claim for every score sequence or the maximum residual.

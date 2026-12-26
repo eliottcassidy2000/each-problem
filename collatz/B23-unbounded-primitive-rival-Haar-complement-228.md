@@ -26,7 +26,7 @@ In the backwards carry recursion start with maximum possible odd position B+d−
 
 ## 3. Exact 400-depth tail bound without head-word enumeration
 
-For each debt d maintain dp_j(s): number of cost sequences of j inverse odds with cumulative cost s, still above the barrier d+s≥floor(jα)+1 at every positive rung. Start dp_0(0)=1. Before applying the barrier at j, the number at cost s is Σ_(u<s)dp_(j−1)(u). Terms with d+s≤floor(jα) are first crossings; add their count C_(j,d), drop them from dp. Others survive. This exact cumulative-sum recurrence never enumerates any words; truncate s at floor(400α)−d and d at floor(400α)−200, because all earlier first crossings lie inside those limits.
+For each debt d maintain dp_j(s): number of cost sequences of j inverse odds with cumulative cost s, still above the barrier d+s≥floor(jα)+1 at every positive rung. Start dp_0(0)=1. Before applying the barrier at j, the number at cost s is Σ_(u<s)dp_(j−1)(u). Terms with d+s≤floor(jα) are first crossings; add their count C_(j,d), drop them from dp. Others survive. This exact cumulative-sum recurrence never enumerates any words; truncate s at floor(400α)−d and d at floor(400α)−400, because all earlier first crossings lie inside those limits.
 
 Let U_d equal the measured N_d for d≤22 and the polynomial envelope otherwise. Then the mass of the h=13..400 union is at most Σ_h Σ_d U_d C_(h,d)/3^h. BigInt arithmetic gives the exact rational
 ```

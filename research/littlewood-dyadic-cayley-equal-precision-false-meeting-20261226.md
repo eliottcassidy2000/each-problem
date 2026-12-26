@@ -57,4 +57,28 @@ Three archival lenses:
 - [Base-four six-edge atlas](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/05-knowledge/results/base4_six_edge_atlas_gluing_obstruction_20261209.md) keeps the three opposite pairs and the choice of tetrahedron stars; at level 4 our six-point board acquires an eight-point refinement, not an action of the original six-point permutation group.
 - [Fixed dyadic covector section](https://github.com/eliottcassidy2000/math/blob/fc0153da6592754aa0a02ae4d3492a5a4c2a406e/01-canon/theorems/THM-2203-fixed-dyadic-coordinate-section-and-covector-intersection.md) is another marked extension where the precision anchor matters. The square chart similarly separates a common invariant cut from mere pairwise possible alignment.
 
-An open extension is to compare the induced graph of possible matches for the unrefined chart with the odd CRT factor retained, keeping the common group element. No Collatz, Bott, or physics theorem follows.
+No Collatz, Bott, or physics theorem follows.
+
+## 6. The mixed CRT chart: direct mates versus closure (new after peer's component result)
+
+The [peer's physical-component census](https://github.com/eliottcassidy2000/each-problem/commit/8a2db117a1af901fce0f630155213a082480fdcf) counts the equivalence closure. The direct *possible-mate* count is smaller. In the notation of sections 3–4 (k≥2), it is exactly
+R(k,q)=28mP−(8+20f)T.
+The closure count is
+T(k,q)=36mP−36fT.
+The false transitive meetings are therefore 8mP+(8−16f)T, which is strictly positive.
+
+Proof: fix an ordered sector pair j,h. Exactly two dihedral words map j to h, one preserves t and the other negates t. For each sign, count possible pairs of t bins: m in an even/even or mixed pair, l in odd/odd. In even/even the two sign relations overlap at 2 t-pairs; in odd/odd at f; in mixed at 2f. The odd CRT action maps P points for each specific word; the two images agree exactly at the T fixed points of the even reflection stabilizing the source sector. Thus for each of the four even/even sector pairs the count is 2mP−2T, each of four odd/odd pairs 2lP−fT, each of eight mixed pairs 2mP−2fT. Their sum is R(k,q).
+
+For closure, coarsen t to l precision in every sector, but keep the odd point. Every fiber is joined by a two-edge path via an odd sector: choose one fixed rotation taking the even source sector to an odd one, then apply its inverse to return to either higher t lift while returning the odd point exactly. Consequently closure is precisely the lifted coarse-group orbit partition. Its 4fT size-four coarse points produce fT components of physical size 6; the remaining 4lP−4fT points give components of size 12. Sum their squared physical sizes for T(k,q). This is the distinction between losing the common group's word and losing a bit within that word.
+
+At modulus 24 (k=3,q=3) there are 352 direct pairs and 432 closure pairs, so 80 false transitive meetings. At modulus 120 (k=3,q=15) the corresponding counts are 2496,3168,672. A separate exact replay checked the common word on the odd coordinates in addition to the dyadic signs, across q=3,5,7,9,15,17,21,25,35,45,65,105 and k=2..6: 1,051,520 action-pair observations. Rows (q,k,direct,closure,extra):
+3, 2, 168, 216, 48;
+3, 3, 352, 432, 80;
+3, 4, 800, 1008, 208;
+15, 2, 1232, 1584, 352;
+15, 3, 2496, 3168, 672;
+15, 4, 5184, 6624, 1440;
+105, 2, 10528, 13536, 3008;
+105, 3, 21120, 27072, 5952;
+105, 4, 42624, 54720, 12096.
+

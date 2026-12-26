@@ -3907,9 +3907,13 @@
     {
       "session": "opus:2026-03-20:S92k",
       "path": "tournaments/s92k-paley-spectrum-and-literal-pairing.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92l",
+      "path": "hamilton-paths/s92l-walsh-orthogonality-not-three-wise-independence.md"
     }
   ],
-  "next": "a1be8b68eeffd3cb42426e698eb180575cfc1836",
+  "next": "198c46274a5e29c487ed14f95ea9618e5fea6798",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3930,7 +3934,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92l",
+  "next_session_id": "opus:2026-03-20:S92m",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -85,3 +85,17 @@ for(let p of [3,5,7,11,13])for(let a of [2,3]){let R=p**(a-1),q=p*R;for(let z=0;
 }}
 console.log({n,checks}); // 16880,178960
 ```
+
+## Tree factorization: the literal 42/40 split
+For L=1 write x_r=1 when r is lifted. The six covering clauses in order q=7,...,12 are
+```
+(¬x7 ∨ x1 ∨ x8)
+(¬x8 ∨ x3 ∨ x11)
+(¬x9 ∨ x5)
+(¬x10 ∨ x7)
+(¬x11 ∨ x9)
+(¬x12 ∨ x11)
+```
+The incidence graph is a tree on nine used binary variables and six clauses (14 incidence edges). Three spectators x2,x4,x6 are free. Root the tree at x11. In the q7/q10 branch, conditioned on x8=0 or 1, the counts of (x1,x7,x10) are 4 and 6. Through q8 with x3 free, the branch count is 14 if x11=0, 20 if x11=1. The q11/q9 branch has counts 3 and 1, and q12 leaf has counts 1 and 2. Root products are **42 and 40**. Consequently the two full root counts are 336 and 320, sum 656. The all-even nonprimitive choice lives in the latter branch, giving 336 and 319 for primitive sets. Replayed all 4096 masks. This is a direct finite tree computation, not an interpretation of group order or Euclidean kissing.
+
+The 12 binary choices may be indexed by six ordered pairs (x_(q−6),x_q) over q=7,...,12, hence a pair of labeled four-vertex tournaments once the six pairs are identified with the K4 edges. There are 2^6=64 options per sheet and 64²=4096 in all. The actual clauses and 42/40 root products are *not* invariant under arbitrary vertex relabeling; this is a labeling bijection, not an isomorphism between covering and tournament structure. The tree is the meaningful extra constraint.

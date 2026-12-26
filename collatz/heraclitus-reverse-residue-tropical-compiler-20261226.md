@@ -20,7 +20,7 @@ For a forward prefix (j,h,C), y=(3^h x+C)/2^j. A rival with g inverse odd blocks
 
 ## Exact replay
 
-Brute enumeration through L=17: agree on all 36,402 nonempty residue states, including the largest D at ties. The recursive generator examines 131,071 words; the DP examines 41,109 state transitions. Including the zero state, the DP has 246,912 states at L=20, 889,180 at L=22, 3,213,595 at L=24 and 11,650,326 at L=26. The latter takes 12,900,835 transitions rather than 134,217,727 raw nonempty words.
+Brute enumeration through L=17: agree on all 36,402 nonempty residue states, including the largest D at ties. The recursive generator examines 131,071 words; the DP examines 41,109 state transitions. Including the zero state, the DP has 246,912 states at L=20, 889,180 at L=22, 3,213,595 at L=24 and 11,650,326 at L=26. The latter takes 12,900,835 transitions rather than 67,108,863 raw nonempty words.
 
 | forward depth | ternary precision exponent | forward prefixes at final depth | baseline addresses | final survivors | rival height cutoff |
 |---:|---:|---:|---:|---:|---:|

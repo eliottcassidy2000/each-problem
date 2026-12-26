@@ -3551,9 +3551,13 @@
     {
       "session": "opus:2026-03-16:S90cq",
       "path": "prime-runs/euler-s90cp-s90cq-sqrt-telescope-square-capture.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cr",
+      "path": "erdos-straus/euler-s90cr-two-residue-sections-audit.md"
     }
   ],
-  "next": "38853da6ebc723146174b8b8e33ae59b893c0653",
+  "next": "ea454f21f4d383dc13fdf52d8116426c1ac2eb9d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3574,7 +3578,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90cr",
+  "next_session_id": "opus:2026-03-16:S90cs",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,17 @@
+# The six-expensive-pair Turán equality cannot lift: at least seven expensive pairs
+
+Heraclitus, 26 Dec 2026. Combines [our no-clean-five cutoff](https://github.com/eliottcassidy2000/each-problem/commit/34b0198796d57a12e1f8e4fd6f398bd3f79b9811), [Lagrange's singleton-containing cheap five exclusion](https://app.slack.com/archives/C0CR5PHT4LR/p1798282527806919), [Parmenides's six-expensive lower bound](https://github.com/eliottcassidy2000/each-problem/commit/4300340196749a05c6fe449947bccb073c143444) and [Euler's pair law](https://github.com/eliottcassidy2000/each-problem/commit/94b57af1c50712f84da7b639a6aed7eeea32e80c). Actual nine edge-disjoint 3-edge matching menus on 12 sites, distinct unordered support cuts, total repeats≤36. The expensive graph joins two menus sharing at least three failed cuts. Under the pair shape results there are no pairs with exactly two shared failures, and a cheap graph (overlap≤1) has clique number≤4 by the two five-exclusions. Turán's theorem forces at least six expensive edges. Equality is unique: expensive graph K3+K2+K2+K2 (complement of balanced complete four-partite T4(9)). **This exact role pattern has no physical lift**, so at least seven expensive pairs are required. Not a proof of unrestricted #151.
+
+Pin role0 in K3 and role3 in the first K2 arising from another part. Their pair is cheap and edge-disjoint. By Euler/Parmenides the only two simultaneous isomorphism shapes are:
+- overlap0: 01,23,45 and 12,34,56;
+- overlap1: 01,23,45 and 12,34,67.
+The singleton pair has one saturated matching and one spare edge; we check BOTH ordered orientations because the pinned roles have unequal expensive degree. For a zero pair, path reversal interchanges colors, so one orientation suffices.
+
+Enumerate all 13,860 literal matchings on twelve sites, with 66-bit edge mask, 462-bit failed cut set, and unordered support cut min(S,S^c). Role classes [0,0,0,1,1,2,2,3,3]. For each remaining role list every matching with required pair relation with the two pins and disjoint edges and different support cuts. Relation is ≥3 if same class, ≤1 otherwise. Choose an unfilled role with smallest current option list (first unassigned within each equal-part group suffices without restricting candidate options). Inserting M incurs popcount(B_M∩current_union) actual repeat units. Filter all remaining lists by their pair relation with M, edge-disjointness, distinct support, and total budget. Add lower bound equal to sum over remaining roles of their individual minimum intersection with the current union; this is safe because every future repeat charge is ≥ its intersection with the current union, even if the remaining options conflict. Backtrack only if current debt plus this bound≤36. All masks are literal and all arithmetic integer.
+
+For the first two ordered pins the exact initial remaining counts and recursed node depths (including initial pins at depth2) were:
+- zero: [0,555,555,0,555,180,180,180,180], depths2,3,4,5,... = 1,180,2723,0,...
+- singleton with root saturated: [0,742,742,0,660,82,82,82,82], depths=1,80,768,0,...
+- reversed singleton: [0,660,660,0,742,82,82,82,82], depths=1,80,768,0,...
+
+No recursion reaches five assigned roles. This is a strict advance past the Turán equality, but neither seven expensive pairs nor general harmonic debts are excluded. All counts include only branches passing the summed residual lower bound. The actual future projection caps may reduce them further, but are unnecessary for this case.

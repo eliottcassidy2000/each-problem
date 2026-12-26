@@ -19,3 +19,7 @@ Consequences:
 * At s=30,k=3 the explicit board 1..29,31,90 has M=1/32, by the theorem; not reaching n=12 or proving any general conjecture.
 
 Exact finite replay: all 340 boards s=3..36,k=1..10 matched evaluating candidate sums a+c (including a=c) and p/(a+c), by integer cross products. In particular s30,k3 checked independently. The formula closes the near-multiplier range, not only the large-w envelope. This is an exact new restriction and an explicit counterexample to the archived height conjecture, not to Lonely Runner itself.
+
+## Explicit refutation of any universal linear height cap
+
+Take s equal to the primorial through the previous prime, so b is the next prime. The largest tight multiplier k=floor(b/2) grows unbounded, and the ratio max(A)/(s+1)=ks/(s+1) tends to infinity along this sequence. Primitive holds from the speed 1. For s=210, b=11, exactly k=1,..,5 attain 1/212; maximum speed1050 at n211 exceeds 3n as well as 2n. The next k=6 has maximum 6/1271. Direct pair-sum replay confirmed (s,k,M)=(30,3,1/32),(210,5,1/212),(210,6,6/1271) using exact integer cross products. This refutes the old all-n empirical height conjectures; it does not refute the separately fixed-n=12 height question or establish a proof of any general loneliness floor. The sharp count five in the b=11 branch is a local arithmetic cutoff, not a Fermat-prime theorem.

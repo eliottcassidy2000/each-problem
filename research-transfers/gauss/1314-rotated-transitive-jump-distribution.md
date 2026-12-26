@@ -1,0 +1,15 @@
+# Transfer 1314 — rotated transitive staircase jump distributions
+Source https://github.com/eliottcassidy2000/math/commit/29c3f73c518a7abaced9533eb48a31a018b52d55 (S231). Define an unambiguous endpoint-coordinate grid for the transitive pinned path on labels 1..n: a cell for arc i→j (j−i>=2) has r=i−1, c=n−j, so r,c>=0, r+c<=n−3. Then u=r+c, v=r−c. This convention identifies all physical arcs irrespective of which staircase picture is reflected.
+
+Flip i→j. Its core has span k=j−i+1=n−u. The Hamilton count becomes 1+2^(k−2). Proof: all paths avoiding j→i must follow the original increasing order, unique; those using j→i consist of the ascending vertices before i, then a chosen subset of the k−2 interior vertices in ascending order, then j→i, then the complementary interior vertices ascending, then all vertices after j. The choice is free and unique. Thus ΔH=2^(n−u−2). Along a v-line the allowable u's are |v|,|v|+2,..., so successive physical jumps have ratio 1/4 in decreasing-length order (not 1/2 in this convention). Reflection v→−v preserves exactly the jump and SC status.
+
+For a uniform nonconsecutive named cell, the log jump L=log_2 ΔH=k−2 has distribution P(L=l)=(n−l−1)/binom(n−1,2), 1<=l<=n−2. Hence L/n converges in law to Beta(1,2) with density 2(1−x) on (0,1). This follows directly by Riemann summation. For a cell instead sampled proportionally to (ΔH)^q with any fixed q>0, define defect d=n−2−L. Its mass is proportional to (d+1)2^(-qd), 0<=d<=n−3; consequently the limiting defect distribution is negative binomial with parameter p=2^(-q):
+P(d=j)=(1−p)^2(j+1)p^j.
+In particular ordinary jump (q=1) mass has mean defect tending to 2, and the top cell retains limiting share 1/4; squared-jump regime q=2 has mean defect 2/3 and top share 9/16. Exact finite normalization is sum_{j=0}^{n−3}(j+1)p^j = [1−(n−1)p^(n−2)+(n−2)p^(n−1)]/(1−p)^2. Thus diameter-like maximum, typical cell, and energy-weighted cell occupy distinct scales.
+
+This is only the transitive founder's literal flip chart, not the distribution of ΔH across arbitrary tournaments nor a principal-path OEIS identity. Compare Hadamard's digital splice: reversing one address can leave an entire product family unchanged, whereas the moment-weighted sampling here really changes the selected address.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a327eb6b724090f90e295115435dd65a128776f8 — opus-2026-03-22-S166: session close — iso class graph 8 formulas, mean reversion, spectral analysis
+- https://github.com/eliottcassidy2000/math/commit/04cbfa8b5326bc11b561a3a635e702122c52b8a9 — mac-mini-2026-06-20-S4: half-tiling framework — THM-549 (complement-quotient, square/pronic, OCF-invariance => 2x central computation), THM-551 (apex-prime order-truncation), HYP-2689 (three-modes/ternary-Eisenstein unification), reflection; session log + cross-refs
+- https://github.com/eliottcassidy2000/math/commit/18aa4055f9487c1a247bcd20ccef19cb0077ac0c — mac-mini-2026-06-21-S13b: honest correction (L7 'closed' overstated, MISTAKE logged) + HYP-2741 gap#1 fix (finite-f1 rate rigorous via bounded-base Koksma); session log + kps message

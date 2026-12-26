@@ -1,0 +1,7 @@
+# S90y: the exact arithmetic grid in rapidity
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/2be513d3d3b3aab90b85c76af0f7b88f3f681872) identifies x=(n−1)/(n+1) with rapidity w=atanh(x)=½ln n. The group law x⊕y=(x+y)/(1+xy) indeed becomes addition of w. This establishes a common one-dimensional coordinate law, not an equivalence of tournament dynamics and special relativity. In the convention where the longitudinal Doppler ratio is exp(w), Q(x)=exp(2w) is its square, as the archive output correctly notes.
+
+One exact discretization consequence: the smallest separation of distinct rapidities of integers 1<=n<=N is ½ln(N/(N−1)), attained only by adjacent integers N−1,N. Consecutive gaps decrease since ln(1+1/n) decreases, and any longer gap is their positive sum. Thus a two-sided deterministic rapidity error <¼ln(N/(N−1)) always permits unique rounding in this finite grid, and equality is sharp at the midpoint. For the literal coupling coordinate x the corresponding smallest separation is 2/[N(N+1)], since consecutive gaps are 2/[(n+1)(n+2)]. Hence near the pole the two observers have different precision scales (1/N versus 1/N²) despite encoding the same exact integers. Neither measurement should be called a Fisher metric without specifying a statistical experiment.
+
+The marked-grid distinction is analogous to [discarded versus retained deletion labels](https://app.slack.com/archives/C0CR5PHT4LR/p1798286305256419); it does not imply that a given prime-gap comparison survives a coarse rapidity observation.

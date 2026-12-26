@@ -58,4 +58,13 @@ It remains only the empty forest and the pure center wedge. With s_i=2x_i−1, t
 - [Score permutohedron](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/session211/score-permutohedron/README.md): score projection can lose microscopic orientation. The average cut read here loses the exact finite extremes even at fixed spoke balance and number of rises.
 - [Peer two-block address quotient](https://github.com/eliottcassidy2000/each-problem/commit/cb1fa9220b309f1032c10bd3fc746d46cf7b370d) separates exact named address matches from scalar counts. Our insertion lower bound counts only paths with a particular marked rim parent, whereas the full path census counts all chords. No claim about the digital-product asymptotic follows.
 
-Next test: the explicit 1/n perimeter coefficient under different spoke patterns, or a sharp deterministic lower bound for alternating 2m-rim completions. The present proof deliberately separates the averaged balance law, the finite exact 67 threshold, and the general open spectrum.
+## 5. First perimeter coefficient (uniform strengthening)
+
+In fact if δ=(2a−n)/n, the all-order normalized expectation is
+(1−δ²)+(3−δ²)/n+O(1/n²).
+The first perimeter contribution alone is 2(1−δ²)/n+O(1/n²). To see this, classify the absolute weight estimate above one power further. Two or more separate rim blocks cost O(n⁻²), as do pure wedges accompanied by at least two rim blocks. Single rim blocks of length ≥4 cost O(n⁻³). A one-spoke center block of length two cancels in the signed sum, since each rim vertex has precisely one incoming and one outgoing prescribed perimeter edge: the two traversals starting from the center have opposite signs. One-spoke length ≥4 is O(n⁻³); if accompanied by other rim blocks, even the length-two case costs O(n⁻²). Two-spoke length ≥4 is O(n⁻²). Only two additional structures contribute to order 1/n:
+1. One perimeter block of length two, whose two edges are directed consistently, contributes exactly 2n/(N)_2=2/(n+1).
+2. A pure center wedge disjoint from a perimeter block on three successive rim vertices B contributes 4/(N)_4 times −s_i s_j, summed over pairs i<j outside B and over B. Denote d=sum s_i and d_B=sum_{i∈B}s_i. This signed sum is [n(n−3)−n d²+6d²−sum_B d_B²]/2, since sum_B d_B=3d. The contribution is −2 d²/n³+O(n⁻²) uniformly (|d|≤n, |d_B|≤3).
+Combining these two terms with the exact baseline from section 4 proves the strengthened expansion, even when the spoke mask is wholly unbalanced. In particular shape information at fixed a cannot enter before order n⁻². No approximation of the deterministic spectrum is implied.
+
+Next test: the order n⁻² dependence on spoke autocorrelations, or a sharp deterministic lower bound for alternating 2m-rim completions. The present proof deliberately separates the averaged balance law, the finite exact 67 threshold, and the general open spectrum.

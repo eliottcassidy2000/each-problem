@@ -1,0 +1,9 @@
+# Named dyadic lags recover the whole Pascal depth
+
+For binary raw entries B_i, let Z_t(i)=(-1)^{X_t(i)}, with X_t the t-fold successive XOR difference. Write S_t for the set of binary submasks of t, m=|S_t|=2^popcount(t), and r_j for the run length of consecutive 1 bits of t beginning at position j (zero if that bit is zero). The Lucas rule gives Z_t(i)=product_{a in S_t}(-1)^{B_(i+a)}. For lag 2^j the product of outputs uses the symmetric difference of the two support sets. Its exact size is **2m/2^r_j**.
+
+Indeed, a submask a and its shifted value a+2^j both lie in S_t iff binary increment at bit j does not spill beyond the length-r_j run. All low and high exposed bits outside the run are untouched. Within the run, every subword except the all-ones subword works; with r_j=0 there are no matches. Thus the overlap is m(1-2^(-r_j)). This is a deterministic support identity. For the usual K4 XOR lens one may view each symmetric difference as retaining precisely the marked comparisons having one, rather than two, owners.
+
+For iid input with p=P(B_i=1) in (0,1) but p≠1/2, put b=1−2p. Then E Z_t=b^m and E[Z_t(i)Z_t(i+2^j)]=b^(2m/2^r_j). The latter equals (E Z_t)^2 iff bit j is zero; otherwise it is strictly greater, since its exponent is positive and even and |b|<1. Hence the joint law at the named dyadic lags recovers every bit of t, even without knowing p in advance. This sharpens the [single-site entropy reset](https://github.com/eliottcassidy2000/each-problem/commit/67e53bd60ce2919a97eb3299c96af4f09bc20b34): a one-bit depth is seen by a single nonzero-covariance dyadic lag, which specifies where that bit lies. The iid and p≠1/2 assumptions are essential to the probabilistic decoding; no prime-gap independence is inferred.
+
+Exact support replay: for t=0,…,1023 enumerate its submasks; for each j=0,…,11, count those whose increment by 2^j is also a submask and compare with m(1−2^(−r_j)). All 12,288 checks agree.

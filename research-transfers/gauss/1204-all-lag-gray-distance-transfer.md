@@ -1,0 +1,22 @@
+# Transfer 1204 — All-lag reflected Gray distance law and exact maximum mean
+
+Source https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88 (Opus S160). Gray-code total height variation is not invariant of the abstract cube: at n=4, standard lex edge coordinate order gives Σ|ΔH|=88 on the reflected Gray path, reversing coordinate order gives 100 (both traversals start at mask 0). Earlier transfer 1182 handled dyadic lags after random coordinate permutation/translation. Here is the complete distance law at every lag and an exact upper envelope.
+
+Let w=2^m and g(t)=t xor (t>>1), t modulo w. For a fixed lag l∈[0,w), write b_i for its binary bits (least significant first). Take t uniform and let c_i be the carry into bit i in t+l, with c0=0; overflow is discarded. The xor of ordinary binary digits at i is d_i=b_i xor c_i. The Gray xor has weight
+D=Σ_{i=0}^{m−2}(d_i xor d_(i+1))+d_(m−1).
+Given c_i=c, if b_i=c then c_(i+1)=b_i deterministically; otherwise c_(i+1) is a fair bit, independent of earlier bits. Thus the PGF of D is exactly a two-state product: start row (1,0), for i=0..m−2 multiply the 2×2 matrix with entry
+P_i(c,c') z^[(b_i xor c) xor (b_(i+1) xor c')],
+where P_i is the carry transition just stated. Multiply by the final column (z^b_(m−1), z^(1−b_(m−1))). This gives every distance bin with exact dyadic coefficients, using O(m²) integer polynomial operations, rather than enumerating 2^m starts.
+
+**Exact maximum mean for m≥2:**
+max_l E D = 2(m−1)/3 + (8/9)(1−(−1/2)^(m−1)).
+A maximizing lag can be chosen with b0=0 and alternating subsequent bits. Proof: put p_i=P(d_i=1). If b_(i+1)=b_i then p_(i+1)=p_i/2; otherwise p_(i+1)=1−p_i/2. In either case the probability of a Gray change between these bits is precisely p_(i+1), by conditioning on whether d_i=0 or1. Hence E D=p1+...+p_(m−2)+2p_(m−1).
+For the dynamic program with j remaining transitions, the final step value F1(p)=2−p (choose 1−p/2); the previous F2(p)=2 identically, either branch. Inductively if F_j(p)=C−a p with 0≤a≤1 then F_(j+1)(p)=max_q(q+F_j(q)) with q=p/2 or 1−p/2; choose the larger q because 1−a≥0, giving the same form with a'=(1−a)/2. Thus b0=0 maximizes the nonincreasing value function and alternation is one optimum. Its p_i=(2/3)(1−(−1/2)^i). Sum with terminal weight two to obtain the displayed expression. In particular even the lag with greatest mean Gray distance moves only about 2m/3 bits, not m.
+
+Full exact scan m=2..10 of all t,l (1,398,096 pairs) matches the transfer PGFs and maxima. Example maxima m=6,7,8,9,10: 4.25,4.875,5.5625,6.21875,6.890625. This supplies all-lag two-time noise on the cube if one independently randomizes translation and coordinate permutation: conditional on D, the changed set is uniform among D-subsets, giving the standard Krawtchouk noise law. It does not make the fixed traversal a mixing Markov chain. The negative-cylinder Collatz obstruction similarly needs the carry's actual local state rather than a scalar average, but is not solved by this binary result.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a868b63ff04258f237b1204c9b5abbf935d350b6 — opus-2026-06-03-S589: tangent atlas (adelic/covering-radius/RG/hyperoperation/quasicrystal); n=14 obstruction localizes to the prime 2 (HYP-2131)
+- https://github.com/eliottcassidy2000/math/commit/712a46e6e356398a7adfefafcdaa64a22bd1ff45 — codex-2026-05-31-S431: lift LRC neighbor tournaments
+- https://github.com/eliottcassidy2000/math/commit/05d2defbbf5686db531e691257cecbe2764bc06f — kind-pasteur-2026-07-01-S6: LRC(14) finish sweep -- reduced target inf meas(L_C)>=1/36 over 11-cores is TIGHT (1.16x, extremizer {1..13}\{6,10}), NOT an 87% freebie; hard-search min=313/9702, reverse-Markov/Paley-Zygmund dead-ends; 3 ranked finish-tools CONVERGE w/ HYP-3787 (O(1/w) proven r=1 & <=6-far, mac-mini-S75/klein-S66) + HYP-3789 (Toeplitz flat-ext, mac-mini-S76) + HYP-3790 (two-regime, opus-S11); load-bearing finish = 11-speed near-tight census; reserved no HYP; preserved codex Lean leftover
+The tangent atlas motivates preserving a prime-local state; the lifted neighbor tournament uses actual marked transitions; the finite finish sweep cautions that optimal local clocks do not prove global coverage.

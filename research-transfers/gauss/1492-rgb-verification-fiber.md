@@ -1,0 +1,17 @@
+# Transfer 1492 — exact ranking certificate and RGB-only verification fiber
+Source: https://github.com/eliottcassidy2000/math/commit/942ad0e688490c6b9471d80321bb912c706054d1 (Opus April 2 S14) notes that canvas q100 is not guaranteed lossless, yet the code marks both q100 tasks lossless:true; its earlier RGB verification loop reads only three of four coordinates. Here are exact certification limits independent of format internals.
+
+In a rank table with output size b_i and verified exactness flag v_i, the minimum exact size is min{b_i:v_i=true}. Treat unknown flags as unknown, not true. If a verified candidate of size b exists and every unverified row is at least b, the minimum is certified; otherwise the same observed table admits an alternative validity assignment with a smaller minimum. This does not imply unknown rows in fact fail.
+
+## Exact pixel verification and sampling
+N RGBA pixels supply 4N byte coordinates. RGB-only equality leaves exactly 256^N possible alpha vectors, so a matched RGB stream is consistent with 8N bits of alpha ambiguity (unless source opacity or an alpha policy is separately given).
+For any fixed image pair with D differing full pixels, test k distinct uniformly sampled pixels, accepting iff all agree. The exact false acceptance probability is binom(N−D,k)/binom(N,k) (zero for k>N−D). Proof: the accepted subsets are exactly the k-subsets of the matching set. For D>=d this is maximized at D=d by inclusion. In particular D=1 leads to 1−k/N; a universal 99% one-pixel error detection certificate needs ceil(.99N) reads. If k=N and all four channels are compared the ambiguity disappears. Sampling with replacement has false acceptance (1−D/N)^k; sampling without replacement is at least as strong for the same k, term by term.
+For independent Bernoulli per-pixel mismatches this is a different probabilistic model, not a universal guarantee. These are comparisons of decoded pixels, not byte equality to the input container. A format that preserves the chosen RGB target may still legitimately drop metadata or alpha.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/d0c6d1d1a698f5397ce68d2b3af82b6c796ac2dd — mac-mini-2026-06-29-S7: HYP-3537 LRC cap is a measure-valued Claim A (deletion-contraction, factor 2, teeth=cycles)
+- https://github.com/eliottcassidy2000/math/commit/eca69d305859831803f2d4f2dcb5e28674658281 — opus-2026-03-16-S90dr: 15=3*5 as ramified product — eigenvalue CRT decomposition, active quadratic fields at each n
+- https://github.com/eliottcassidy2000/math/commit/946fc9c3d97e94462c4d1f9f9007bdb70afdb6c2 — opus-2026-07-05-S93 (overnight): HYP-4216 -- l>=7 FORMAL CHAIN COMPLETE (LRCDescentSurface + LRCClearCert + strengthened TowerLift, all green, corpus 8682) + pinning-aware closure (|B|=5 bar 171; q13 = {1,12}-2-net) + per-family measure architecture + catalog-overprediction warning + T-sweep in flight; logs
+Measure-valued deletion-contraction is a useful parallel to conditioning on the surviving subset; ramified CRT separates hidden channels; the pinning-aware closure reminds us that omitted coordinates cannot be recovered merely from the displayed rank. Littlewood's primitive valuation count likewise distinguishes a named rank from a projected scalar (https://github.com/eliottcassidy2000/each-problem/commit/9df1c6a373c9a6360d04cbc4c003d93bef193560).
+
+Exact replay: 818 matching-subset counts for N<=12 and all D,k agree with the binomial numerator.

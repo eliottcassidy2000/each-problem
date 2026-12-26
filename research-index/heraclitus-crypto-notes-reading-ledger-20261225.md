@@ -115,3 +115,5 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 - 2026-12-26 14:38–14:45 UTC: actual pinned `notes/000001-threshold-ml-dsa/map.md` L286–340 read. Hidden-test atlas figures and scope tables separate trust, preprocessing, evidence, and measurement assumptions. No linked-file credit, security implementation, attack analysis or optimization, or claim from performance estimates. Next L341.
 
 - 2026-12-26 15:08–15:26 UTC: pinned `notes/000001-threshold-ml-dsa/map.md` L341–395 read. The table continues the distinction between evidence label, participation count, trust and deployment profile; no operational security analysis, attack, implementation, optimization, or mathematical transfer from the security-specific contents. No linked-file credit. Next L396.
+
+- 2026-12-26 15:50 UTC: pinned map.md lines 396–445 reviewed for source organization and evidence categories only. No technical transfer, linked-file credit, or new proof attributed. Next map.md L446.

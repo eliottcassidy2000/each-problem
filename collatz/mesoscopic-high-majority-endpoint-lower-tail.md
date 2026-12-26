@@ -1,0 +1,21 @@
+# The large-deviation exponent for a high synchronized Collatz majority
+
+For the shortcut map T(u)=(3u+1)/2 for odd u and u/2 otherwise, let X tend to infinity through positive integers, t=floor(log2 X), and 1<=L=L(X)=exp(o(sqrt(log X))). Use windows of L consecutive positive integers starting at n in [X,2X). Fix log2(3)/2 < alpha < log2(3), set q=alpha/log2(3), and put I(q)=1+q log2 q+(1-q)log2(1-q).
+
+There are X^(1-I(q)+o(1)) starts n for which **at least one** endpoint after exactly t shortcut steps is at least X^alpha. In fact with the same logarithmic exponent there are windows where a (1-o(1))-fraction of the seeds reach **one common endpoint** at least X^alpha, with identical total odd count and therefore also at the same ordinary clock. The o(1) fraction here can be chosen deterministically from X and L. This is a fixed-clock height result, not a statement that the high seeds did not descend earlier.
+
+## Upper bound: count the named parity cylinders
+
+If k is the time-t odd count and u in a window, explicit expansion gives
+```
+3^k u / 2^t <= T^t(u) <= 3^k (u/2^t + 1).
+```
+For the upper bound every odd intercept term has ternary factor at most 3^k, and the sum of its dyadic coefficients is less than 1. Thus on the given windows, 3^k <= T^t(u) <= 7*3^k for all large X. Each t-bit parity word is one class modulo 2^t. The event k>=qt-O(1) has Haar mass 2^(-t I(q)+o(t)) by the binomial estimate (Stirling); on length X any residue event has relative density at most twice its Haar mass, since 2^t<=X. Summing over L positions costs only X^o(1). In particular the old subtract-log-log time buffer is not necessary when using a multiplicative comparison.
+
+## Lower bound: first synchronize, then choose the common tail
+
+Use the [fixed-displacement synchronized-pair bound](https://github.com/eliottcassidy2000/each-problem/commit/95bcc4d23975cab2104638ee1f85eb38b76e7d62). Choose h=o(t), h→infinity, with log(2+L)=o(sqrt(h)); for example h=ceil(sqrt(t) log(2+L)). For n uniform modulo 2^h, label each window seed by its affine endpoint under h steps **and** its h-step odd count. Equal-count equal-endpoint coincidences are literal affine identities on the entire residue cylinder. The expected pair disagreement among the L seeds is o(1), by averaging the uniform pair estimate over offset differences at most L. Therefore for a (1-o(1))-fraction of prefix residues one label covers (1-o(1))L inputs: if p is the label distribution, 1-max p <= 1-sum p^2, followed by Markov. This uses only the prefix, before choosing its continuation.
+
+For any such prefix r write n=r+2^h z. All seeds of its common label have h-step endpoint y_r+3^k z, with k the common odd count and y_r an integer depending on the prefix. The multiplier is odd, so as z runs modulo 2^(t-h), the parity tail of that shared endpoint runs over every (t-h)-bit word once. Request at least ceil(q log2 X) odd steps **in the tail alone**. This is feasible for large X since q<1 and h=o(t). The binomial mass is 2^(-t I(q)+o(t)), uniformly over the prefix, since the tail length is t-o(t) and the relative threshold tends to q. It gives at least X^alpha at time t by the lower affine bound, even without credit for the prefix odds. All the merged seeds have the same concatenated odd count. At least one representative of every resulting class modulo 2^t is in [X,2X); at most twice the expected number can occur. This proves the lower estimate for the majority event and hence for the containing any-endpoint event. No independence between a prefix coalescence event and the original pair of trajectories was assumed: the continuation is uniform only after reducing to one shared affine endpoint.
+
+At alpha=1 the exponent I(1/log2 3)=0.05004447... . Requiring endpoint at least 3X instead only changes the tail cutoff by O(1) and keeps the same exponent, giving windows where the common endpoint is above every initial height **at that clock**. This cannot certify an earlier first-hit failure, persistence under a new window chosen from the endpoint, or nonconvergence. A useful next test would retain the moving minimum of the cumulative parity counts during the prefix/tail splice; endpoint height alone cannot distinguish an ascent from a return after descent.

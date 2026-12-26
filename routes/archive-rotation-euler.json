@@ -4407,9 +4407,13 @@
     {
       "session": "opus:2026-03-21:S144",
       "path": "attention/march21-s144-score-order-versus-softmax-temperature.md"
+    },
+    {
+      "session": "opus:2026-03-21:S145",
+      "path": "tournaments/hamilton-paths/three-swap-blocked-interfaces-six-pack-exclusion.md"
     }
   ],
-  "next": "281009c2da4eeb85b42b6af028d4c0c4df0a9973",
+  "next": "697ec267e600a3b1e27011e2f5e6067b2ee31ef8",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4430,7 +4434,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S145",
+  "next_session_id": "opus:2026-03-21:S146",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,5 @@
+# Connector correction for the unified nine-site switch
+
+In the [unified construction](https://github.com/eliottcassidy2000/each-problem/commit/b636241d9178b23cf99648c9a49cad3bf734afb6), use the following corrected stock for the **fixed final connector**. The main three-prime switch and low stock are unchanged.
+
+To correct the \(3\)-adic ratio at valuation \(k=1\), apply \(W_2\) to the bare twin. For \(k\ge2\), first append **one \(C_3\)** and \(k-2\) singleton sinks, then apply \(W_2\). The \(P_3\) multiplier is \(465\,3^{k-2}\), with \(v_3=k-1\), so the two \(P_2'\) values still differ at exact \(3\)-adic valuation \(k\) while \(H'\) is equal. The \(C_3\) mark forces \(P_2\equiv0\bmod5\) before \(W_2\), making \(H'\equiv-H\bmod5\) a unit. Using only \(k-1\) sinks as initially described would allow a mod-5 zero if \(k-1\equiv2\bmod4\). Both corrected choices also have \(H'\) and \(P_2'\) units modulo three. Their sizes stay linear in \(k\), so the scheme and common quadratic order bound are unchanged.

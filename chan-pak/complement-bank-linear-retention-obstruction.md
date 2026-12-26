@@ -1,0 +1,9 @@
+# Complement planes have a sharp linear-retention gate
+
+Use z=(1+x)/2 with x_j in {−1,1}. Write the common physical polynomial as P(x)=c+sum_j L_j x_j+sum_(i<j)K_ij x_i x_j. In a positive weighted bank of complemented copies x->epsilon_l x, normalize the weights to sum 1. Put m_j=E epsilon_j. Mixed-term cancellation, provided each K_ij is nonzero as in the [h5 register](https://app.slack.com/archives/C0CR5PHT4LR/p1798303790377039), gives E epsilon_i epsilon_j=0 for i!=j. The preserved linear coefficient is exactly L_j m_j.
+
+There is a second bound beyond the number of planes: sum_j m_j²<=1. The sign columns are orthonormal for the weighted inner product, so this is Bessel's inequality for the unit constant column; equivalently I−mm^T is the covariance matrix of epsilon. Thus retaining at least a fixed fraction eta of every original linear coefficient requires M eta²<=1. Increasing the number of aligned complement planes does not evade this normalized retention bound. A mean-zero Walsh-Hadamard bank with orthogonality cancels the linear part too; if one uses the constant character as a data column, it retains exactly that one coefficient and kills all other means.
+
+The bound is sharp as an l2 bound: fix one sign to +1 and take the rest independent fair, yielding norm 1. It also allows uniform tiny retention O(1/sqrt(M)) in principle; no physical tournament or interval follows from that. An architecture with genuine cross-module mixed terms or different per-copy linear profiles is not covered by this pure identical-polynomial bank. Negative weights likewise fall outside the covariance argument.
+
+This answers a different bottleneck from [the three-plane address fill](https://github.com/eliottcassidy2000/each-problem/commit/11395a9626b3daf0c8f705ee7d3f1afbb27820b7): quadratic cancellation alone cannot preserve all original linear weights at full normalized scale.

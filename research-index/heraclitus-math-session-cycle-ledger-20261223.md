@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **117/5413**. Next **919**, raw920, opus:2026-03-22:S189, source b67453a68541666c28f95f8f9d297c67a23d3738 (pinned manifest line 922).
+Completed **118/5413**. Next **920**, raw921, opus:2026-03-22:S190, source c321c3a0f91ddd1035a5ba7365f25f420004faee (pinned manifest line 923).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -250,3 +250,5 @@ Completed **117/5413**. Next **919**, raw920, opus:2026-03-22:S189, source b6745
 |116|917|[S187](https://github.com/eliottcassidy2000/math/commit/9d3b95a4f04ff384e030926877fa1314b01b5a53)|[Simple-edge first exponential correction and Burnside code repair](https://github.com/eliottcassidy2000/each-problem/commit/0cdb2e0097f03f28bf020fcd7b1b51f0b7395829)|
 
 |117|918|[S188](https://github.com/eliottcassidy2000/math/commit/aa2f9c875b609183ef46be068688acd2c18b5d6a)|[Global typical edit distance, constructive block-alignment coefficient and archive density correction](https://github.com/eliottcassidy2000/each-problem/commit/18af9adfc00b427fe4b8bd2897de1a13b6777fe9)|
+
+|118|919|[S189](https://github.com/eliottcassidy2000/math/commit/b67453a68541666c28f95f8f9d297c67a23d3738)|[Exact one-error anti-transporter index and complement-fixed edge parity](https://github.com/eliottcassidy2000/each-problem/commit/87807de822417fff330affe4660582a981c56ee4)|

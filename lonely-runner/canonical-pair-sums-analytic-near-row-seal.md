@@ -31,3 +31,16 @@ For the seven archived rungs, the far **unreduced** rows have clearance c=floor(
 - N=30031,D=9: source pair-sums 90091 -> 30031 far rows; clearance counts {"8":16,"9":30014,"17":1}; 1966451 interval pieces, 79976 gaps / 79977 points, every complementary point a nonunit.
 
 The full exact heights including 4/367 and 6/1271 have independent complete grouped reduced-denominator checks in [pass 513](https://github.com/eliottcassidy2000/each-problem/commit/084919413709c34a1786048a205738259bd35745). This transfer gives an analytic coverage and near-row discharge theorem, which is stronger than just splitting a long Boolean membership computation. No timing or kernel claims for an unexecuted Lean refactor.
+
+## Exact dyadic Mersenne-to-Mersenne gate
+
+Combine the [all-order canonical missing-prime gate](https://github.com/eliottcassidy2000/each-problem/commit/e23ac2adaea5b494491f773d9ce5cb0f088f9363) with N=2^k−1 (k≥3) and D=2^d, d≥1. The strict first-gap member requires 3D/2<p<2D, with p the least prime not dividing N−1. Its reduced height denominator Q=D(N−1)+p is a Mersenne number iff p=2D−1: Q lies between D2^k−D/2 and D2^k, containing only the candidate 2^(k+d)−1. There is no cancellation of D and Q because p is odd.
+
+If p=2D−1=2^(d+1)−1 is prime, s=d+1 is prime. When s=2, p=3 is the lower boundary 3D/2, not a strict gap. For s≥5 odd prime, 2^s+1 is divisible by 3 exactly once: v3(2^s+1)=1+v3(s)=1 by LTE. Choose any prime l dividing (2^s+1)/3. Then l≠3, l<p, and the order of 2 modulo l is 2s, since 2^s≡−1 and the only smaller order dividing 2s but not s is 2, which would force l=3. If p were the first prime missing from 2(2^(k−1)−1), we would require l|2^(k−1)−1, hence 2s|k−1. But then p divides 2^(k−1)−1 too, contradiction.
+
+Thus **the only strict canonical power-of-two multiplier giving Mersenne order AND Mersenne height denominator is D=4, p=7**. It works precisely at k≡1 mod4 and k not congruent to 1 mod3 (since 3,5 must divide N−1 and 7 must not). Equivalently k≡5 or9 mod12; k≥3. Heights and witnesses are
+
+    N=2^k−1, Q=2^(k+2)−1, h=4/Q,
+    t=(rQ+4)/(7Q), r=3 if k≡2 mod3, r=1 if k≡0 mod3,
+
+together with reflection. To see this, 7 times the numerator is rQ+4, and N−1=2^k−2; multiplication by the virtual index produces residue -1 mod Q, as required by the canonical gate. For k=5 use Q=127, t=55/127; k=9 Q=2047=23·89, t=293/2047; k=17 Q=524287, t=224695/524287. k=13 is excluded, and every higher Mersenne prime multiplier is excluded by a smaller prime from 2^s+1. This is a Zsigmondy-type order obstruction without requiring Zsigmondy's theorem, and only a restricted cutoff (no implication about the number of Mersenne or Fermat primes).

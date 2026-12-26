@@ -1,0 +1,11 @@
+# Maximum difference rigidity at all depths
+
+For any real alphabet [0,M], M>0, and any depth h>=1, the apex reaches M exactly when all h+1 inputs belong to {0,M} and the XOR on the Lucas support of row h is 1. The dyadic result is just the endpoint instance.
+
+Induct on h. An apex M means the two depth-(h−1) windows have values M and 0. The M window pins its inputs to the two extremes by induction. The other window has one unknown endpoint x, with all other inputs at extremes. Follow x along that window's outside boundary; every step is x->|x−c| with c either 0 or M. Composing these maps yields x or M−x. Since the other window's value is 0, x is extreme too. The h=1 case is the direct equality condition, and on the resulting binary alphabet the apex is the Pascal XOR. Translation yields the same theorem on any interval of length M.
+
+## Consecutive prime gaps up to eight
+
+For a block of h+1 gaps from {2,4,6,8}, starting above 5, and every h>=4, the unscaled apex is exactly 0 or 2, given by the sum mod 4 of those gaps whose indices are submasks of h. Apply the rescaling a=g/2−1. By mod 3 there is no adjacency of gaps 2 and 8, so after the first difference the alphabet is {0,1,2}. If its later apex is 2, the real-alphabet theorem makes all first differences even. Thus the original gaps lie in one mod-4 class. The class {4,8} must alternate mod 3, giving a constant first difference and zero thereafter. In the class {2,6} there is at most one gap 2, again mod 3; no run of four gap 6's is allowed mod 5. Thus h>=7 is impossible, and for h=4,5,6 the only possible positions of the unique 2 are respectively {1,2,3}, {2,3}, {3} in zero-based indexing. None is on the corresponding Pascal supports {0,4}, {0,1,4,5}, {0,2,4,6}. The all-6 word also has apex zero. This excludes 2 in the normalized alphabet. Mod-2 linearity gives the stated exact parity reconstruction. The consecutive block 47,53,59,61 shows depth 2 cannot be included.
+
+The midpoint approach in [the prior dyadic note](https://github.com/eliottcassidy2000/each-problem/commit/0d9e12af17a2e10aa2c57af198fc24cd68f8303d) is valid but unnecessary: peeling a single boundary makes the induction universal. The result is about bounded-gap blocks, not the leading Gilbreath column.

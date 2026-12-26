@@ -1,0 +1,5 @@
+# S98b: simple spectrum does not imply a full walk chart
+
+The [archived walk matrix](https://github.com/eliottcassidy2000/math/commit/32312c00792a6b4c621f50ec6161cf0484992234) is W=[1,A1,...,A^(n−1)1]. For a diagonalizable matrix A, its rank over C is the number of distinct eigenvalues whose spectral projections of 1 are nonzero. Indeed decompose 1 into those nonzero eigenspace vectors; powers multiply each vector by lambda^j, and the rectangular Vandermonde matrix has full row rank for distinct eigenvalues. In particular simple spectrum alone is insufficient; the starting vector must be cyclic.
+
+There is a tournament counterexample already at order 3. The directed triangle adjacency is a permutation 3-cycle, with three distinct eigenvalues, yet A1=1 and W has rank 1. Every regular tournament has the same rank-one phenomenon because the constant vector is an eigenvector. So the walk read cannot separate two ordinary regular boards by its rank (or by its entire repeated constant-column chart at fixed order), even if the Hamilton counts differ. This is an exact named limitation, not a statement against all spectral corrections.

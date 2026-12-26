@@ -1,0 +1,4 @@
+# S117: two exact appearances of 2, with different mechanisms
+The [archived identity](https://github.com/eliottcassidy2000/math/commit/fffdeb2fccdf8f59a3757105114b53fd3d1a8c1b) is valid: the dominant k-nacci root rho solves rho+rho^(-k)=2. For the weighted renewal with lengths 1…k−1 at weight 1 and length k at weight w, multiplying rho^k=rho^(k−1)+…+rho+w by rho−1 gives rho^(k+1)=2rho^k+(w−1)rho−w, hence rho+(1−w)rho^(1−k)+w rho^(−k)=2. At w=1 it simplifies to the stated two-term identity.
+
+For the odd-cycle packing identity H=sum 2^(number of cycles) over vertex-disjoint odd directed cycles, the first cyclic triangle already pins its fugacity: H=3, while its packing polynomial is 1+z. Thus z=2 there independently of the tribonacci recurrence. The geometric-series collapse with w=1 should not by itself be read as a derivation of the tournament fugacity, nor an arbitrary-tournament recurrence.

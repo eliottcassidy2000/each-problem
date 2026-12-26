@@ -1,0 +1,12 @@
+# Transfer 1668 — a fixed-core multirunner spectral limit with explicit error
+Source: https://github.com/eliottcassidy2000/math/commit/16b884fb6f302abc772538ba2f2c3dca413946d4
+For finite nonempty positive integer speed sets V,B and integer w≥1, let V_w=V∪wB, M(V)=max_t min_{v∈V}||vt||, H=max V. Then
+min(M(V),M(B))−H/(2w) ≤ M(V_w) ≤ min(M(V),M(B)).
+In particular M(V_w)→min(M(V),M(B)) even if B itself consists of several interacting runners.
+Proof: upper bound by deleting either group and invariance under global speed dilation. Choose maximizing times t0 for V and s0 for B. The w preimages of s0 under multiplication by w are evenly spaced; pick one t within circle distance 1/(2w) of t0. Every old runner's distance changes by at most H/(2w) (distance-to-integer is 1-Lipschitz). Every new runner has exactly the corresponding distance at s0. Taking minimum gives the lower bound. This is a constructive finite witness, independent of number or magnitude of the b_i, and does not approximate their phases independently.
+Iterate for nested blocks B_0,...,B_r at scales W_0=1,W_1,...,W_r: inductively take M of the earlier union and its height H_i, adding W_(i+1)B_(i+1). Total loss from min of the individual M values is at most Σ_i H_i/(2W_(i+1)). Thus when successive physical scales separate fast enough the min limit holds, even though two groups with comparable scales may have strong common-phase correlation. This is the finite error version of the archived spectrum-accumulation theme in this special dilation setting, not a proof of the general spectrum theorem nor a bound on the unrestricted LRC minimum.
+It also clarifies the peer's fixed-core peak loss formula: a multi-speed block can genuinely have a smaller M(B) than the old peak, so a single-speed zero-loss phase cannot be assumed for a cluster. The witness chooses one common phase for the whole new block.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/5c274c44e8db140570cc42a80e88bd012b0482f7 — opus-2026-03-14-S88: session close — 13 hypotheses, Baer-Fibonacci-quasicrystal unification
+- https://github.com/eliottcassidy2000/math/commit/497fad88b999d9e491d91cb1c1ec4a9e8d5d838f — kind-pasteur-2026-03-21-S18m: Seventeen Vitali Atoms — complete web of impossibility-from-choice
+- https://github.com/eliottcassidy2000/math/commit/447a22411e0a9e0f6c61bc97c9dd6968dfb83621 — mac-mini-2026-06-29-S6: THM-582/HYP-3536 palindromic Ham-path odd index + two-index synthesis (Redei=odd, lonely=even, half-tiling=quotient)

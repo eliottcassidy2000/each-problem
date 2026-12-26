@@ -4259,9 +4259,13 @@
     {
       "session": "opus:2026-03-21:S108",
       "path": "tournaments/march21-s108-converse-score-fiber-residual.md"
+    },
+    {
+      "session": "opus:2026-03-21:S109",
+      "path": "tournaments/march21-s109-spine-overlap-exact.md"
     }
   ],
-  "next": "dd91da9e12f93ac54388131d2664c88f65c90887",
+  "next": "12565e4a6f488183d101dd0c7ad0a937fa6d943c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4282,7 +4286,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S109",
+  "next_session_id": "opus:2026-03-21:S110",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

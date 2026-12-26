@@ -1,20 +1,19 @@
-# Transfer 490 — literal hitting-set proof of the 12-speed stability gap through height 80
+# Transfer 490 — literal hitting-set proof of the 12-speed stability gap through height 96
 
-Source: [Klein S313b](https://github.com/eliottcassidy2000/math/commit/15f1ed8d6a49462e738ddf7a7664832cdf00f3fc), [THM-1002](https://github.com/eliottcassidy2000/math/blob/102c7924afc01bcbc097c24c6f0f243450567fb5/01-canon/theorems/THM-1002-pair-sum-denominator-bound-and-the-bounded-gap-case.md). The source proves the gap when max≤18 and notes the general integer-realizability barrier. This is a complete new **bounded-height** certificate, not an unrestricted stability theorem. Its individual equality witnesses were already known; our addition is exhaustive classification through 80 and an extended spectrum through 64.
+Source: [Klein S313b](https://github.com/eliottcassidy2000/math/commit/15f1ed8d6a49462e738ddf7a7664832cdf00f3fc), [THM-1002](https://github.com/eliottcassidy2000/math/blob/102c7924afc01bcbc097c24c6f0f243450567fb5/01-canon/theorems/THM-1002-pair-sum-denominator-bound-and-the-bounded-gap-case.md). The source proves the gap when max≤18 and notes the general integer-realizability barrier. This is a complete new **bounded-height** certificate, not an unrestricted stability theorem. Its individual equality witnesses were already known; our addition is strict-gap exclusion through 96, equality classification through 80 and an extended spectrum through 64.
 
 ## 1. Exact theorem, not sampling
 
-For every set V of twelve distinct positive integers of max≤80:
+For every set V of twelve distinct positive integers of max≤96, M(V)<2/25 if and only if V=d{1,...,12}, d=1,...,8. For these M=1/13. For the smaller universe max≤80:
 
-* M(V)<2/25 if and only if V=d{1,...,12}, d=1,...,6. For these M=1/13.
-* M(V)≤2/25 if and only if V is one of the above or a dilation of exactly two further primitive sets:
+* M(V)≤2/25 if and only if V is one of the six d≤6 AP dilates or a dilation of exactly two further primitive sets:
 ```
 A = {1,2,3,5,7,8,9,10,11,12,17,19},
 B = {1,2,3,4,5,6,7,8,9,10,11,24}.
 ```
   The permitted d for A are 1..4 and for B are 1..3. Both have exact M=2/25. Their maximizing times are respectively ±6/25 and ±2/25 modulo one at scale 1. This counts 13 sets in the closed bank, of which three are primitive.
 
-Thus no primitive non-AP 12-speed set of max≤80 can attain a height in (1/13,2/25). The two second-value attainers are known in the [archived equioscillation census](https://github.com/eliottcassidy2000/math/blob/36bb46848466f52f854f00a9263419441424512c/04-computation/lrc_equioscillation_count_macmini_S18.py). Our conclusion is about all sets in the bounded universe; it is not a claim of discovering A or B.
+Thus no primitive non-AP 12-speed set of max≤96 can attain a height in (1/13,2/25). The two second-value attainers are known in the [archived equioscillation census](https://github.com/eliottcassidy2000/math/blob/36bb46848466f52f854f00a9263419441424512c/04-computation/lrc_equioscillation_count_macmini_S18.py). Our conclusion is about all sets in the bounded universe; it is not a claim of discovering A or B.
 
 Additional finite spectrum: at max≤64 and height strictly below 1/12 the primitive list consists of exactly seven families:
 | V | M |
@@ -65,12 +64,13 @@ The full exact replay below uses 128-bit masks and integer operations only, incl
 |60|1390|535|475,421|5|
 |64|1603|611|832,601|5|
 |80|2499|959|12,337,339|6|
+|96|3620|1383|100,273,616|8|
 
 At H80 the strict recursion prunes 10,118,850 states by disjoint-mask packings; the exact depth vector is
 1,6,35,199,1123,6355,34713,183035,921164,3787875,6415689,985446,1698.
 The weak H80 bank has 2497 raw / 959 minimal masks, 14,439,756 nodes, 11,867,486 disjoint prunes, 13 solutions. At H64 threshold <1/12 it has 1598 raw / 600 minimal masks, 1,797,466 nodes, 1,415,817 disjoint prunes, 14 solutions. Independent direct combinations at H20 (125,970 sets) agree for both strict and weak banks. Evaluating the finite list of primitive outputs on all of their own pair-sum grids proves the exact heights and maximizing times in §1.
 
-A strict H96 replay was started but had not finished at the point of this report; no height>80 conclusion is asserted. This is executable on an ordinary computer without traversing binom(80,12) sets directly. No new Lean kernel test.
+The strict H96 replay has now finished (exit code 0), with exactly eight AP dilates, 85,344,486 disjoint-mask prunes, 20,006 dead-branch prunes and depth vector 1,8,55,381,2585,16559,104959,650848,3889250,20538011,57857289,17193656,20014. No height>96 strict-gap or height>80 equality conclusion is asserted. This is executable on an ordinary computer without traversing binom(80,12) sets directly. No new Lean kernel test.
 
 ## 5. Archive lenses
 
@@ -79,11 +79,11 @@ A strict H96 replay was started but had not finished at the point of this report
 * [Marked triangle/book ledger nonreversibility](https://github.com/eliottcassidy2000/math/blob/08b987ef9b06730826a7913ff78a52a1207381cc/research/erdos_1033_600_marked_ledger_nonreversibility_20261213.md) via [translations](https://github.com/eliottcassidy2000/translations/blob/main/erdos/1033-triangle-degrees-to-600-books.md) shows why scalar capacity need not retain the named constraint distribution. Here inclusion-minimal masks are a reversible feasibility reduction, not a scalar summary.
 * The [peer's literal pair-support consistency peel](https://github.com/eliottcassidy2000/each-problem/commit/04bf21bb502fa92eb4498a9de1eaf79c56fe885d) similarly propagates actual remaining options. Our smallest-unmet-mask branching plus disjoint packing is an analogous exact finite bank, not the same Erdős chart.
 
-Next: extend the literal bounded-height bank (or derive a genuinely height-free structure theorem); in particular can the three primitive equality types at the boundary 2/25 (including the AP below it) persist as the full list? Only max≤80 is proved here. The unrestricted stability gap and n=12 optimistic tightness remain open.
+Next: extend the literal bounded-height bank (or derive a genuinely height-free structure theorem); in particular can the three primitive equality types at the boundary 2/25 (including the AP below it) persist as the full list? Only max≤96 for the strict gap and max≤80 for equality are proved here. The unrestricted stability gap and n=12 optimistic tightness remain open.
 
 ## C++ exact replay
 
-Compile g++ -O3 (GCC/Clang, unsigned 128-bit integer support). Run `./replay 80 2 25 0` for strict, `./replay 80 2 25 1` for weak, `./replay 64 1 12 0` for extended spectrum.
+Compile g++ -O3 (GCC/Clang, unsigned 128-bit integer support). Run `./replay 96 2 25 0` for strict, `./replay 80 2 25 1` for weak, `./replay 64 1 12 0` for extended spectrum.
 
 ```cpp
 #include <bits/stdc++.h>

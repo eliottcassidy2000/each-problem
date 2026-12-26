@@ -1,0 +1,42 @@
+# Multinacci flat words: sharp two-sided finite gap, and quadratic two-frequency classification
+
+**Transfer 789/5413, index 525. PROVED.** The [S90bc source](https://github.com/eliottcassidy2000/math/commit/6c42c67fb2ffce6d17a15ddc74e6292b01c234d3) correctly identifies reciprocal powers of the multinacci constant as summing to one. The geometry inference is not correct: a reciprocal sum of one for k arbitrary angles is not in general a Euclidean polygon angle sum (which is (k−2)π); noninteger denominators need not define Coxeter groups. Hyperbolic triangle groups have faithful finite-dimensional real representations, via the hyperboloid representation in O(2,1) or the adjoint of PSL(2,R); see [Fields of definition for triangle groups as Fuchsian groups](https://arxiv.org/abs/2501.01780). The Monster is the largest sporadic simple group, not the largest finite simple group. The dimensions of U(1), SU(2), SU(3) are 1,3,8 and ranks 1,1,2, not 1,2,3. No physical inference about confinement follows from dimension reciprocals.
+
+## Theorem 1: exact capped word spectrum near one
+
+Let q,k≥2, c=q−1, β>1 be the unique root of c Σ_(i=1)^k β^(−i)=1. Then β∈(q−1,q). For a length N word of digits 0,...,c let V=Σ d_i β^(−i). Define blocks P=c^(k−1)(c−1), Q=c^k, where the superscripts mean repetition of a digit.
+
+1. V=1 iff the word is P^j Q followed by zeros, j≥0. There are floor(N/k) such words. This includes the entire set of finite binary expansions of one at the usual multinacci base, not just the greedy expansion.
+2. The unique largest V<1 is the length N prefix of P^∞. Write N=hk+r, 0≤r<k. Its deficit is β^(−hk)(1−c Σ_(i=1)^r β^(−i)), equivalently β^(−N)c Σ_(i=1)^(k−r) β^(−i).
+3. If N≤k there is no V>1. Otherwise the smallest V>1 is 1+β^(−N). All nearest-above words have P^j Q followed by zeros except for a final one at N, with (j+1)k<N; there are floor((N−1)/k).
+
+These are physical word counts, not a count of distinct algebraic values. Parry's quasi-greedy expansion gives P^∞ in the usual beta-expansion language (see [Frougny–Sakarovitch chapter](https://perso.telecom-paristech.fr/jsaka/PUB/Files/CANT-NRFA.pdf)); the elementary argument below simultaneously counts all finite equality and overrun words and proves the sharp lower gap without invoking greedy admissibility of arbitrary inputs.
+
+### Proof
+
+Put R=c/(β−1). Then 1<R<2 and β≥R: for q=2 equality at k=2 follows from the golden equation and increasing k increases β; for q≥3, β>q−1 implies β(β−1)>q−1. Also β>(q+1)/2 for q≥3 (strict at q=3), and β≥φ for q=2, giving R<2.
+
+For N<k all digits c maximize V and even this value is below one. For N≥k, any digit deficit in the first k−1 positions (say at position j) implies
+V≤1−β^(−j)+R(β^(−k)−β^(−N))≤1−Rβ^(−N).
+Likewise, if the first k−1 are maximal but the kth digit is ≤c−2, then V≤1−2β^(−k)+R(β^(−k)−β^(−N))<1−Rβ^(−N). This branch is absent if c=1. All remaining words start with P or Q. Q has value exactly one and its suffix has nonnegative value. P has value 1−β^(−k), so comparing a P-word with one is equivalent to comparing its scaled suffix with one. Induct on N, treating an empty suffix as zero. This gives the equality language and all nearest-above words: Q followed by the smallest nonzero suffix has overrun β^(−N), and P propagates that same minimal positive overrun. For below, the P prefix followed by repeated P blocks and residual maximal digits has deficit at most β^(−N), because c Σ_(i=1)^(k−r) β^(−i)≤1. Every earlier-deficit branch has deficit ≥Rβ^(−N)>β^(−N); every Q-word is ≥1. Induction therefore proves the unique lower word and stated formula.
+
+The normalized deficit has exactly k phases, from one down to c/β, decreasing strictly in r. The upper gap has no phase. The critical window β^(−N) is thus asymmetric even when the underlying flat sum is exact. In the binary case no alternate finite subset with different length residue can sum to one: length of its unpadded last nonzero position is a multiple of k. This directly limits a proposed sparse sign or support observer, without interpreting the lengths as actual geometric angles.
+
+## Theorem 2: every two-frequency flat word over a quadratic unit
+
+Let A≥1 integer, λ>1 satisfy λ²=Aλ+1, and U_0=0,U_1=1,U_(n+1)=A U_n+U_(n−1). For 1≤r<s, positive integers a,b satisfying
+a λ^(−r)+b λ^(−s)=1
+exist iff d=s−r is odd and d divides r. If so they are unique:
+a=U_s/U_d, b=U_r/U_d.
+In particular a dilated two-frequency spectrum with exponents jd,(j+1)d exists for every j≥1 iff d is odd; for j=1 the coefficient pair is (L_d,1), where L_d=λ^d−λ^(−d). No positive weighted expansion with all exponents divisible by *any even d* can sum to one, regardless of support size: apply conjugation λ↦−1/λ, making every term >1. Thus the Fibonacci echo at d=3 is 4φ^(−3)+φ^(−6)=1, and not a distinct-power expansion.
+
+Proof: λ^(−n)=(-1)^(n+1)(U_n λ−U_(n+1)). Comparing the λ coefficient forces opposite parity r,s and aU_r=bU_s. The determinant U_r U_(s+1)−U_s U_(r+1)=(-1)^(r+1) U_(s−r), by the recurrence and Cassini's identity; comparison of constants gives exactly a,b above in either parity ordering. For completeness, the strong divisibility law gcd(U_r,U_s)=U_gcd(r,s) follows by Euclidean reduction using U_(r+j)=U_r U_(j+1)+U_(r−1)U_j and gcd(U_r,U_(r−1))=1. Both quotients integral iff U_d divides U_gcd(r,s); gcd(r,s)=gcd(r,d)≤d. U_n increases strictly for n≥1 except U_1=U_2=1 when A=1. Since d odd, the exception cannot give a proper smaller gcd with equal value. Thus d|r. Finally, for odd d, λ^d has negative conjugate −λ^(−d), trace L_d and norm −1; dividing its quadratic equation by λ^(2d) gives the j=1 identity. Exponent j shifts are handled by the same U quotient law. This theorem keeps the integer lift, not only the real reciprocal sum.
+
+## Independent replay
+The first scan below is a **floating cross-check**, not the proof of an algebraic equality: 1,520,276 words in 108 (q,k,N) cases, compared at tolerance 1e−10. The second is exact BigInt ring arithmetic: 114,720 exponent pairs, 2,520 positive certificates.
+```js
+for(let q=2;q<=4;q++)for(let k=2;k<=5;k++){let lo=q-1,hi=q;for(let j=0;j<80;j++){let b=(lo+hi)/2,s=0;for(let i=1;i<=k;i++)s+=(q-1)*b**(-i);if(s>1)lo=b;else hi=b}let beta=(lo+hi)/2;for(let N=1;N<=9;N++){let w=Array.from({length:N},(_,i)=>beta**(-i-1)),below=-1,above=Infinity,eq=0,bc=0,ac=0,tol=1e-10;function go(i,s){if(i===N){if(Math.abs(s-1)<tol)eq++;else if(s<1){if(s>below+tol){below=s;bc=1}else if(Math.abs(s-below)<tol)bc++}else{if(s<above-tol){above=s;ac=1}else if(Math.abs(s-above)<tol)ac++}return}for(let d=0;d<q;d++)go(i+1,s+d*w[i])}go(0,0);let r=N%k,p=1-beta**(-(N-r))*(1-(q-1)*Array.from({length:r},(_,i)=>beta**(-i-1)).reduce((a,b)=>a+b,0));if(Math.abs(below-p)>tol||bc!==1||eq!==Math.floor(N/k)||N>k&&(Math.abs(above-1-beta**(-N))>tol||ac!==Math.floor((N-1)/k))||N<=k&&above!==Infinity)throw Error("word")}}
+for(let A=1;A<=12;A++){let U=[0n,1n];for(let n=2;n<=161;n++)U.push(BigInt(A)*U[n-1]+U[n-2]);for(let r=1;r<=80;r++)for(let s=r+1;s<=160;s++){let den=U[s-r],a=U[s],b=U[r],valid=(s-r)%2===1&&a%den===0n&&b%den===0n,pred=(s-r)%2===1&&r%(s-r)===0;if(valid!==pred)throw Error("support");if(valid){a/=den;b/=den;let X=BigInt((-1)**(r+1)),Y=BigInt((-1)**(s+1));if(a*X*U[r]+b*Y*U[s]!==0n||-a*X*U[r+1]-b*Y*U[s+1]!==1n)throw Error("identity")}}}
+```
+
+Three archive lenses: [triadic Pisot feedback](https://github.com/eliottcassidy2000/math/blob/a45d58b1645fe8fbf2c06ccbe3e50c4622d22813/05-knowledge/results/session128_triadic_pisot_feedback_20261031/pisot/README.md) keeps embeddings rather than only Perron size; [Chan–Pak golden trace](https://github.com/eliottcassidy2000/math/blob/a45d58b1645fe8fbf2c06ccbe3e50c4622d22813/research/chan-pak-golden-trace.md) keeps the Lucas and Fibonacci polynomial coordinates separately; [Lucas47 sparse unit](https://github.com/eliottcassidy2000/math/blob/a45d58b1645fe8fbf2c06ccbe3e50c4622d22813/05-knowledge/results/session127_gsma_norm_collapse_20261031/lucas47/README.md) demonstrates the need for exact quotient-ring checks. The peer's [Plasma L185 composite clock](https://github.com/eliottcassidy2000/each-problem/commit/ec38661acd1cba3cdefd59fff06d44a2743460ad) similarly distinguishes allowed divisibility from actual integral realization. For multinacci k≥3, arbitrary multiplicity and restricted exponent lattices are a separate problem; positive conjugates obstruct even dilations when present, but a sufficient recurrence cannot be inferred by conjugate magnitude alone.

@@ -1,0 +1,3 @@
+# S90dy–ea: provenance-only changes
+
+[S90dy](https://github.com/eliottcassidy2000/math/commit/3ddd2652cbe8592c186fa4f56997f2d9bbadce6c), [S90dz](https://github.com/eliottcassidy2000/math/commit/b3040f074d57aad3e83177b90d2b7c34033f7357), and [S90ea](https://github.com/eliottcassidy2000/math/commit/f2f972fca0b88dbb9431c1edcc7eb427807c3a02) update only successive session pointers. They do not add independent mathematical records. Preserve their manifest IDs without crediting a separate proof. The preceding substantive transfer is [the converse-odd observer kernel audit](../tournament-tiling/euler-s90dx-converse-odd-observer-kernel.md).

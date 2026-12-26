@@ -1,0 +1,8 @@
+# An exact test for a constant apex-swap rail
+In the [fixed-score apex quadratic](https://app.slack.com/archives/C0CR5PHT4LR/p1798309283063019), H(x)=const+A·x−sum_{i<j}W_ij x_i x_j. Fix contacts i,j and exchange x_i=1,x_j=0 for x_i=0,x_j=1, leaving a set U of r=k−1 selected contacts among the m−2 outsiders. Then the Hamilton change is
+[
+H(U\cup\{j\})-H(U\cup\{i\})=A_j-A_i+\sum_{u\in U}(W_{iu}-W_{ju}).
+]
+Thus its extrema are obtained by summing the r smallest and r largest entries of that named row difference. For uniformly chosen U its variance is r(m−2−r)/[(m−2)(m−3)] times the sum of squared deviations of the row difference from its mean (once m>3). In particular, for 1≤r<m−2 it is a constant iff the row difference on the outsider sites is constant. Pairwise equality of subset sums forces equality of each two outsider entries by a single exchange. This condition is equivalently equality of the corresponding zero-row-sum Johnson residual rows off the two distinguished ports: subtracting the two additive row potentials changes the differences by one constant, and zero row sums force that residual difference constant to be zero.
+
+The actual constant must still be +2 or −2 to realize that rail; curvature only says it is unchanged across the chosen backgrounds. If some contacts are frozen, apply the criterion to the remaining free outsider sites and absorb the frozen ones into the constant. Endpoints r=0 or r=m−2 are single backgrounds and impose no row criterion. This is an exact fixed-score test, not the assertion that any tournament grammar realizes all odd counts.

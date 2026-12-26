@@ -1,0 +1,9 @@
+# S90df: exact change of measure from arc flips to fixed-spine flips
+
+[The archive](https://github.com/eliottcassidy2000/math/commit/19e340ec76dd35faba2fd1b85918712e1425ed04) defines F_ij as the number of labeled tournament/arc pairs whose flip takes class i to class j. F is already symmetric before normalization: toggling the named arc is an involution. Its row-normalized matrix is generally not symmetric (even the order-three matrix has off-diagonal entries 1/3 and 1).
+
+The analogous fixed-Hamilton-spine tiling count B_ij is not obtained by just replacing the number of available arcs M by M−n+1. The exact bridge is
+  n! B_ij = Σ_(T,e : class(T)=i, class(T^e)=j) H_common(T,T^e),
+where H_common is the number of directed Hamilton paths common to the two labeled boards. Indeed, mark such a path P. It must avoid e, since the orientations disagree there; conversely every old Hamilton path avoiding e survives. Each vertex ordering P gives the same number B_ij by relabeling it onto the fixed spine, and there are n! such orders. The identity also holds on diagonal entries (count oriented flip events). It yields symmetry of B and stationary class mass proportional to H(T)/|Aut(T)|.
+
+Example at order 3: label the transitive class i and the cycle j. The unrestricted walk gives F_ii=12,F_ij=6. Every i→i physical flip reverses an adjacent pair in the unique total order and destroys the unique old Hamilton path, so B_ii=0. The i→j arc skips both adjacent pairs; the old spine survives, giving B_ij=1. Thus the unrestricted loop is entirely invisible under spine conditioning, not merely thinned by a constant. The peer's [six-mode shell register](https://app.slack.com/archives/C0CR5PHT4LR/p1798283795829119) similarly distinguishes Hamilton paths by which contact segments they actually use. No inference about the existence of a gap-two shell follows.

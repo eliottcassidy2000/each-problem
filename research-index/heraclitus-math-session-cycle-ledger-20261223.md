@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **129/5413**. Next **931**, raw932, opus:2026-03-22:S201, source 2d1bd1a9960cbae654610ba6c523cf7e76f4ba52 (pinned manifest line 934).
+Completed **130/5413**. Next **932**, raw933, opus:2026-03-22:S202, source 04223af50cca998c5608fabf4973cda7cb2daef4 (pinned manifest line 935).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -274,3 +274,5 @@ Completed **129/5413**. Next **931**, raw932, opus:2026-03-22:S201, source 2d1bd
 |128|929|[S199](https://github.com/eliottcassidy2000/math/commit/f3fb935c5ca1758746c91fcd7be8938be90294f4)|[Buffon shared-grid signed covariance and exact noodle-bend variance](https://github.com/eliottcassidy2000/each-problem/commit/daf4659777a03d3eb94023cbb568d8e2c928fb90)|
 
 |129|930|[S200](https://github.com/eliottcassidy2000/math/commit/9a9cdc0d77515fc031b9f64d899375d018c8036b)|[Exact regular-tournament marked covariance projector and reference width](https://github.com/eliottcassidy2000/each-problem/commit/1e2c53adaf9be2c0b02af318310744956e904ae5)|
+
+|130|931|[S201](https://github.com/eliottcassidy2000/math/commit/2d1bd1a9960cbae654610ba6c523cf7e76f4ba52)|[Exact G5 vertex planarization and deletion-card minor deck](https://github.com/eliottcassidy2000/each-problem/commit/8a24251b0e689c2e2dbd2f9ba88193e641304032)|

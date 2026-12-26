@@ -3995,9 +3995,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S13",
       "path": "collatz/march21-s13-ordinary-ascent-endpoint-replay.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S14",
+      "path": "chan-pak/march21-s14-cover-register-replay.md"
     }
   ],
-  "next": "33588653d5511c9e8bc1a3caf54e27a6273622b6",
+  "next": "6b16a7574f2eb56e9ca147bfa9c95fe3d2a08973",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4018,7 +4022,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S14",
+  "next_session_id": "kind-pasteur:2026-03-21:S15",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,7 @@
+# S90w: local angular defects for the actual metagraph atlas
+
+The [Schläfli pivot card](https://github.com/eliottcassidy2000/math/commit/a1823657e3bf92ad9d7a25142ddabebd0c2219f0) correctly records the Euclidean comparison angle π/3: q equilateral Euclidean sectors have defect (6−q)π/3. For a regular spherical or hyperbolic tiling the actual angles are instead 2π/q; the Euclidean reference defect correctly detects the sign of the required curvature, but is not an actual angular defect in those smooth tilings. Nor does q=7 imply that the number 7 cannot be a Hamilton count.
+
+The same bookkeeping applies literally to a finite orientable cellular embedding. For a vertex v use the normalized combinatorial curvature κ(v)=1−deg(v)/2+Σ_(incident face corners f)1/|f|, counting corner multiplicities. Summing over vertices gives V−E+F=2−2g. In a quadrangulation κ(v)=1−deg(v)/4; in a triangulation κ(v)=1−deg(v)/6. Thus the [quadrangular atlas](https://app.slack.com/archives/C0CR5PHT4LR/p1798285690547459) is governed by the flat reference degree four, not the triangular threshold six. Large typical degree produces negative reference curvature; the small exceptional face bank explains the error term in the global genus rather than determining any missing Hamilton value.
+
+More explicitly if F_l counts faces of degree l, then E−2F=½Σ_l(l−4)F_l, so g=1−V/2+E/4+⅛Σ_l(l−4)F_l. This isolates the signed facial correction to the quadrangulation baseline. It is exact for a connected cellular embedding, not a bound on homology of any tournament path complex or on Gilbreath.

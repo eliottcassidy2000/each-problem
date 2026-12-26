@@ -761,3 +761,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 372/5415 · index5017 · 2026-11-03 main S172 (pinned 7aa86d85) · 1aee4659484a4de6dbe83a3b5703512ecace94fe · general substitution run-word profile law; carousel prime quotient with singleton anchor, exact connectivity 5M/2−4, code distance and one-head strict read retained. Slack1798325206.685839. Next index5018 S173.
 
 - 373/5415 · index5018 · 2026-11-03 main S173 (pinned 7aa86d85) · 308a1c6dca6e9850c069a9c9cc22cbba101f2390 · all-order square-sum double-placement t=1,2 cut obstruction; minimum n36, next48, complete 119-pair census through64 with seven witnesses. Slack1798325405.694509. Next index5019 S174.
+
+- 374/5415 · index5019 · 2026-11-03 main S174 (pinned 7aa86d85) · 32915dcd5cefb20d96d5ea46ca1df8723e0b92ba · arbitrary mirrored feedback three-square kernel; mod8 independent of A, transitive feedback excludes all 7 mod8 counts, 121 exact controls. Slack1798325590.646999. Next index5020 S175.

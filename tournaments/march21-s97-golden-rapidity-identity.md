@@ -1,0 +1,5 @@
+# S97: golden rapidity is 3/2 log(phi), with a norm proof of rational-log separation
+
+The [archive](https://github.com/eliottcassidy2000/math/commit/3eec17bd98a1f74f2816dd973f8a7b662e4449bb) identifies a golden rapidity. Indeed, for phi=(1+sqrt(5))/2 the Cayley ratio (1+1/phi)/(1−1/phi)=(phi+1)/(phi−1)=phi³, so arctanh(1/phi)=(3/2)log(phi).
+
+This rapidity is not in the rational span of half-logarithms of positive rational numbers. If it were, clear denominators and exponentiate: phi^k would be positive rational for some nonzero integer k. Its conjugate is (−1/phi)^k; equality of their absolute values would force phi^(2k)=1, impossible. Equivalently, the golden log extends any finite bank of rational logs as a new Q-linear direction (not a claim of algebraic independence). The argument does not imply that a tournament matrix cannot have a golden-ratio eigenvalue; it only obstructs using a rational Cayley eigenvalue to encode that exact rapidity.

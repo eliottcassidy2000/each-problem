@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **108/5413**. Next **910**, raw911, opus:2026-03-22:S180, source 9bf3844ee6284c85688c9ee119dbdd09e8c3b79c (pinned manifest line 913).
+Completed **109/5413**. Next **911**, raw912, opus:2026-03-22:S181, source bebb8572d03be3a68678209c6b6fe6b7cde8f200 (pinned manifest line 914).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -232,3 +232,5 @@ Completed **108/5413**. Next **910**, raw911, opus:2026-03-22:S180, source 9bf38
 |107|908|[S178](https://github.com/eliottcassidy2000/math/commit/0f700a8e2aefd4bf9444da70d3e55f953a43789c)|[Universal filtered deletion complex, oriented quotient and exact skeletal persistence](https://github.com/eliottcassidy2000/each-problem/commit/cf4e3a52f77699741890177a903d04f3e646cef1)|
 
 |108|909|[S179](https://github.com/eliottcassidy2000/math/commit/206f582e4573991d52b9715dc11f008d4309837e)|[Hadamard three-matching score product and D4 equivariance obstruction](https://github.com/eliottcassidy2000/each-problem/commit/8118d678c036d22f477ff4830193f0792dbae255)|
+
+|109|910|[S180](https://github.com/eliottcassidy2000/math/commit/9bf3844ee6284c85688c9ee119dbdd09e8c3b79c)|[Correct f-vector indexing and sharp fixed automorphism moments](https://github.com/eliottcassidy2000/each-problem/commit/efbb58e39c368b08662653b686d4f9caec441e71)|

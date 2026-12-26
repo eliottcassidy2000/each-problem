@@ -1,0 +1,9 @@
+# S90dg–di: first correction to the labeled-orbit estimate
+
+[S90dg](https://github.com/eliottcassidy2000/math/commit/fe9d3f1ab8ee9fd05434b5562591ee031c74b868) is only a state-pointer change. The unfiltered [S90dh computation](https://github.com/eliottcassidy2000/math/commit/c815f63b390aa5cbcf3a17f91d082c9e7640d3c0), and [S90di](https://github.com/eliottcassidy2000/math/commit/b2643b15447707fc984f51151eff6b39d2ad5c3e) has the revised run. The unfiltered partition sum counts undirected graphs, not tournaments, as its first values 1,1,2,4,11 reveal.
+
+For tournaments a permutation with any even vertex cycle contributes zero: the half turn reverses the pair of antipodes. If all cycles are odd, the permutation has odd order, so no unordered pair orbit can come back with its endpoints reversed; its orbit contributes one free bit. This is precisely the ordinary odd-cycle-filtered Burnside sum.
+
+Write M=binom(n,2). The first relative correction to 2^M/n! is exactly 2 binom(n,3) 2^(−2n+4) from a single 3-cycle: pairs meeting the three moved vertices contribute deficit 2(n−3)+2. All other allowed permutations move s>=5 vertices. In that case fewer than or equal to binom(n−s,2) pairs are fixed (no transpositions); all other pair orbits have length at least 3. The deficit is thus >=s(2n−s−1)/3. There are at most n^s permutations with support s. For 5<=s<=n/2, bound the normalized sum by a geometric series in n·2^(−n/2+1/3), starting at fifth power. For s>n/2 it is <= n·n^n·2^(−n(n−1)/6). Both are o(n³ 2^(−2n)). Hence
+  n! T(n)/2^M = 1 + (1+o(1)) 2 binom(n,3) 2^(−2n+4).
+This is an explicit audit of the first source of the correction, not an exact formula for class probabilities under arbitrary sampling. It also illustrates a distinction relevant to Gilbreath: grouping a census by valid cycle type is safe only after proving that the discarded types cannot lift; an unsigned position-orbit count is not enough.

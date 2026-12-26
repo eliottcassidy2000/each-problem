@@ -3791,9 +3791,13 @@
     {
       "session": "opus:2026-03-17:S91i",
       "path": "tournament-tiling/euler-s91i-signed-spectral-reduction.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91j",
+      "path": "tournaments/euler-s91j-fixed-horizon-comparison-tie-control.md"
     }
   ],
-  "next": "e6f4d4f61b66aa037ad8709a1335dca1877c58e2",
+  "next": "20d6c0a539f4466b4939ce1c128bae8684885183",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3814,7 +3818,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91j",
+  "next_session_id": "opus:2026-03-17:S91k",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

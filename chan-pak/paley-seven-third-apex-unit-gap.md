@@ -1,0 +1,6 @@
+# A mixed added apex preserves the gap of two
+Take the [Paley7 two-apex founder](https://app.slack.com/archives/C0CR5PHT4LR/p1798308448953659) with original labels 0…6, apices 7,8, and varying edge 0–8. Add apex 9 with outneighbor mask 355 or 423 (bits 0…8). Both masks are genuinely mixed.
+
+For mask 355 the outneighbor rows before the flip are [278,300,600,689,738,453,395,775,28,355]. Counts are 14133 before and 14135 after reversing 0→8. For mask 423 the rows are [278,300,88,689,738,453,907,263,28,423], giving 10867 before and 10865 after. All four boards are prime, of vertex connectivity exactly three. An exhaustive scan of all 512 contact masks revealed just four masks with absolute gap two: 0,355,423,511. The other two masks simply add a sink or source and retain the original counts.
+
+Checks: use the literal subset/endpoint recurrence for H, and toggle bit 8 in row 0 and bit 0 in row 8. For primeness, test every proper subset of size at least two; it is a module precisely if every exterior row restricts to either the entire subset or the empty set. For connectivity test reachability in each induced subgraph after deleting at most three vertices. It always passes below three and sometimes fails at three, for each board. This is a one-vertex genuinely mixed lift, not a general Paley inflation or all-target selector.

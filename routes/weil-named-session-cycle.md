@@ -729,3 +729,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 356/5415 · index5001 · 2026-11-03 main S156 (pinned 7aa86d85) · 0ea92eda4d69582e3b6a02ccaa8d8da29ea75980 · whole-type strong separating path gives sharp H≥2^t+1, halves bounded-feedback cutoff; 7462 codes. Slack1798250315.038999. Next index5002 S157.
 
 - 357/5415 · index5002 · 2026-11-03 main S157 (pinned 7aa86d85) · 52e3fe43f5ee0e6814856525152a51ec48ba1a60 · six-vertex 21-gap proof compression: weighted torus cut, D>0 table-free, D=0 thirteen rows via chord clauses. Slack1798252373.972719. Next index5003 S158.
+
+- 358/5415 · index5003 · 2026-11-03 main S158 (pinned 7aa86d85) · 0f9df6e3645ea5f6913f7d220e2907fdf3c873a2 · reflection sandwich fixed Hamilton B=r+h−s, H=B²+2rs excludes 5 mod8, arbitrary portals, 76 checks. Slack1798252709.588489. Direct Collatz negative Pell rival ddbd999f37e02465725a108c7a79b238ba2fdeba, asynchronous exclusion y>3·9^R and exact ascent clock L=2+v2(k+1), Slack1798252562.094499. Next index5004 S159.

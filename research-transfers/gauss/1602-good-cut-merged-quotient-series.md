@@ -1,0 +1,14 @@
+# Transfer 1602 — good-cut height descends to the quotient, exact bivariate isomorphism series
+
+Archive https://github.com/eliottcassidy2000/math/commit/f837bd1f8b736359872c8f09b3247bc28df10684 (Opus May29 S13), HYP-1764. The computational purity conjecture is an all-order theorem.
+
+For any fixed Hamilton path labeling, bad cuts are precisely the boundaries between consecutive strongly connected components. Every SCC is contiguous, because the condensation of a tournament is totally ordered and a Hamilton path cannot return to an earlier component. At a component boundary all cross arcs follow the path; at a cut within a component some cross arc must oppose the path, otherwise that component is not strong. Thus
+  goodCutCount(T)=n−#SCC(T)=Σ_{C∈SCC}(|C|−1),
+independent of the chosen Hamilton path. Converse reverses the order of SCCs and preserves their count. Even the full list of good-run lengths (retaining intervening singleton components) is the ordered SCC size sequence, and reverses under converse. This proves merged-class purity at every n and implies any nonzero Δg forces an actual tournament-class change, not merely finite experimental evidence.
+
+For exact unlabelled class counts let a_l count strong tournament isomorphism classes at order l (a_1=1,a_2=0), b_l count self-converse strong classes. Put A=Σ a_l z^l t^(l−1), B=Σ b_l z^l t^(l−1), C=Σ a_l z^(2l)t^(2l−2). Unique SCC decomposition into an ordered word gives class generating series U=1/(1−A). Its converse-fixed words have mirrored pairs (any strong class on one side fixes the converse on the other), and optional self-converse center, so R=(1+B)/(1−C). Burnside yields merged series (U+R)/2, including empty at z^0. Coefficient of z^n t^g reads the exact quotient bucket, using strong class counts rather than base-path tiling weights. For g fixed sparse, singleton padding occurs at fixed positions and gives binomial polynomials in n. This also proves the parity reflection result conceptually. The quotient-bucket feature is topological (number of condensation components), not a new graph homology invariant or a full isomorphism test. No new Lean compilation asserted.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/c0f9c82e09ceac2905a48bd49fa2016fb11f0131 — mac-mini-2026-07-02-S2: owner policy LRC(<=13)=SETTLED (CLAUDE.md Key Principles + ledger); 7-commensuration lemma PROVED (exact tiling, ov identically (2r)^2); complete depth-5 dangerous census = 30 patterns; rank-1 lattice censuses j=3,4; DAG-node signature spec (8 rows); HYP-3859
+- https://github.com/eliottcassidy2000/math/commit/9a8253c4c69664f5a3069920d8b1d234442d3b70 — kind-pasteur-2026-03-05-S5: PROP-001 arc-flip identity; new proof strategy for OCF/Claim A
+- https://github.com/eliottcassidy2000/math/commit/8ae158d51f41161d382aeb1f28b9d21e4832f00f — kind-pasteur-2026-03-14-S106j: GRAND ENERGY FORMULA VERIFIED — E_{2k}/E_0 = 2(n-2k)^k/P(n,2k)

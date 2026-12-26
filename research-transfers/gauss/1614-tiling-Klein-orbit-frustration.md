@@ -1,0 +1,13 @@
+# Transfer 1614 — exact Klein-four tiling orbits and the frustrated reflected-complement axis
+
+Archive https://github.com/eliottcassidy2000/math/commit/a19f6516b2f33a208188852fb944cf9029504968 (Oracle S3-final2). The source removes the false equality between tile-complement and reflected converse. Make the distinction completely explicit.
+
+On n vertices, free tiles e={i,j} with 0≤i<j≤n−1 and j−i≥2, m=binom(n−1,2). Reflection R permutes them by (i,j)→(n−1−j,n−1−i), and on reconstructed tournaments R equals path-reversal relabeling of the converse: an arc opposite the base path remains opposite after both operations; consecutive arcs remain fixed. Tile complement C flips every free bit (and leaves base arcs), not a relabeling of the converse in general. C and R commute. On n≥4 they give a faithful Klein-four action (n3 R identity); fixed tile count f=floor((n−1)/2) is from i+j=n−1, excluding the consecutive middle pair at even n. The remaining p=(m−f)/2 tiles form R-transpositions.
+Thus #R-fixed tilings=2^(p+f); no C-fixed tiling for m>0; no CR-fixed tiling since its coordinate equations at an R-fixed tile require bit=1−bit. Burnside orbit count (2^m+2^(p+f))/4, with size2 orbits 2^(p+f−1) and size4 orbits (2^m−2^(p+f))/4 (valid for n3 too, with size4 absent).
+
+For any vertex of the tiling cube let b count reflected pairs of unequal bits. Then d(x,Rx)=2b, d(x,CRx)=m−2b, and exact distance from x to R-fixed subspace is b (repair one bit per unequal pair). Under uniform x, b~Bin(p,1/2), so the complete joint distance histogram has 2^(p+f) binom(p,b) tilings at each b. The closest any tiling comes to CR invariance is distance f, attained exactly when every transposed pair is unequal, by 2^(p+f) tilings. This is a physical frustration floor carried by the fixed-axis tiles, not a statement about self-flip isomorphism classes. The full graph of the Klein orbit has side lengths 2b,m−2b and m; no correlation with H is implied. The source's n4 example (1,0,0) therefore necessarily distinguishes C from R. This complements the current marked hook/character arguments by keeping affine bit flips distinct from coordinate permutations.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9ba573368883ed3cbca342977c096e9de58451d3 — kind-pasteur-2026-03-14-S110: session close — tiling breakthroughs
+- https://github.com/eliottcassidy2000/math/commit/d598e89243a649d895fc2c1bed51d8b9a6a5ff15 — kps-2026-06-22-S32: clean inequality (witness floor G2>=m_P) CLOSES via pigeonhole+resonant-nbhd; witness route q-uniform (LRC(6),(10),(14)); HYP-2842..2846 + memory + session-log
+- https://github.com/eliottcassidy2000/math/commit/f054e53104ce65bc0969c70af0e0039e79d766d3 — opus-2026-03-06-S20: walk GF analysis for c-tournament symmetry

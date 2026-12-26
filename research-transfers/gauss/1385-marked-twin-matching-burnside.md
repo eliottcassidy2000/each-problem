@@ -1,0 +1,21 @@
+# Transfer 1385 — matching the named twin seams
+Source: [Opus S292](https://github.com/eliottcassidy2000/math/commit/8f1dd304f7c8920f0d10551d9f9af4d0db988c3f). The old marked single-pair partition read is extended to arbitrarily many **disjoint** pairs; neither an unmarked twin count nor a quotient-edge count is substituted.
+
+## Theorem
+Let B(n,r) count isomorphism classes of tournaments with an unordered matching of r marked twin pairs (two vertices with identical orientations to every other vertex). Then with h=n-r,
+B(n,r) = sum over odd partitions λ of h of 2^{q(λ)} [z^r] prod_{l in λ}(1+z^l) / z_λ,
+where q=sum_i (l_i−1)/2 + sum_{i<j} gcd(l_i,l_j), z_λ=prod_l l^{m_l}m_l!. This is zero for r>h.
+
+Proof: contract each twin pair, retaining its marked color. All arcs between two contracted blocks are uniform by twinhood. Conversely inflate each marked vertex to a transitive pair; its internal direction determines its unique ordering, so the two operations are inverse on isomorphism classes. The automorphism group of a marked matching equals the color-preserving automorphism group of the contraction, since each two-site transitive block has no internal automorphism. Burnside: an even vertex cycle fixes no tournament (the halfway power reverses an antipodal edge); for odd cycles every unordered-pair orbit has two choices. Within a cycle l there are (l−1)/2 orbits, between cycles gcd(l_i,l_j). The marked subset must be a union of cycles. This gives the formula, including the orientation factor omitted by a naive independent-pair multiplication. For fixed r, B(n,r)∼binom(n−r,r) 2^{C(n−r,2)}/(n−r)!: nonidentity Burnside mass bounded by binom(h,r) times the usual exponentially small unmarked mass. For r=1, B(n,1)=sum fixed-vertex counts under the contracted action, not merely half a labeled twin count.
+
+## Physical matching polynomial
+In an individual tournament the twin graph has maximum degree two: if x has two out-twins y,z, comparison y→z or z→y contradicts one twin relation; likewise in-twins. A chain of twin edges therefore runs consistently in one direction, and induction gives all its forward chords: for x_i→x_{i+1}→...→x_j use twinhood of the first adjacent pair. A cycle would contradict this, so components are paths; an outside vertex has the same relation to every site of a component. For a run of a vertices the matching enumerator is sum_j binom(a−j,j) z^j (select j nonadjacent edges), hence the physical all-matching polynomial is the product of these Fibonacci polynomials. This counts physical matches, whereas B counts marked isomorphism types.
+
+Replay: exhaustive labeled tournaments n=2..5, enumerate every disjoint twin matching and canonicalize the marked pair of masks under all permutations. Independently enumerate all permutations on h and extract the color coefficient. Rows for r=0,...,floor(n/2): [[2,[1,1]],[3,[2,2]],[4,[4,4,1]],[5,[12,12,4]]]. These are exact small cases; the proof is all orders.
+
+Archive links:
+- https://github.com/eliottcassidy2000/math/commit/38c5381b3074b78fe225f057b8bf0d212f13d5e2 — kps-2026-07-09-S92: capstone finish-math + formalize -- (math) the a-priori ABSOLUTE bound Sum|W-hat|min(N,1/2||.||) ~20x the target N(6/7)^k while signed r_N=0.08-0.26 => cancellation ESSENTIAL, absolute route hopeless,
+- https://github.com/eliottcassidy2000/math/commit/f627261b368c450536bb60f42cc8b0581a4bd763 — opus-2026-07-06-S105: HYP-4376 -- LRCPinnedFloor.lean GREEN (floor_of_no_dvd_13 + floor_of_pinned_lift): M >= 1/13 on the whole pinned locus, tight-side anchor via S104 at prime 13; integrated mac-mini-S12 route correcti
+- https://github.com/eliottcassidy2000/math/commit/e9c4fbf8b242f97c19373a8f0c14d81b983710c7 — kps-2026-07-04-S3: {12,24}<->{7,21} analogy -- literal H-bridge FALSE (AP tournament H=2,641,713 not 7/21) but structural shape identical (both base*{1,m} exceptional 2-sets, 12*{1,2} rigidity-OPEN vs 7*{1,3} H-gap-PROVE
+The pinned-locus and exceptional-set analogies both distinguish the specified witness from the scalar count; the cancellation note cautions against replacing overlapping runs with independent edges.
+Scope: no general Hamilton spectrum result.

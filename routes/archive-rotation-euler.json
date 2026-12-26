@@ -3915,9 +3915,13 @@
     {
       "session": "opus:2026-03-20:S92m",
       "path": "tournaments/s92m-cayley-torsion-and-projection-memory.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92n",
+      "path": "tournaments/s92n-exact-chebyshev-transform.md"
     }
   ],
-  "next": "86978ccc91adf3b9af4c517eb80cac31eac76d91",
+  "next": "dae9301dddd537b13fd25467470d0aaea9b95155",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3938,7 +3942,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92n",
+  "next_session_id": "opus:2026-03-20:S92o",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

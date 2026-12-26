@@ -755,3 +755,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 369/5415 · index5014 · 2026-11-03 main S169 (pinned 7aa86d85) · 68db25caf546fbb8d817048f0465d96dd472d30c · entire integral cubic lattice L4=L5 index 2^16, radius-four 11 physical generator bank, radius-three rank8 mod3 obstruction. Slack1798324537.150159. Next index5015 S170.
 
 - 370/5415 · index5015 · 2026-11-03 main S170 (pinned 7aa86d85) · 28c5e289ce26dc0722db10e44e1ca8c2dbde10f3 · exact promised balanced holonomy extended-Hamming single-error detection M−2, correction M−1 and adaptive identity-test M−1 distinct probes. Slack1798324658.440489. Next index5016 S171.
+
+- 371/5415 · index5016 · 2026-11-03 main S171 (pinned 7aa86d85) · 8c3807889e290f58501f49d40aec8892fb3bbad5 · two-apex strong wrapper rF(r+1)+r²F(r)−rF(r−1), injective, preserves code distances and intrinsic addresses, explicit one-vertex Hamilton read; 3297 checks. Slack1798325031.385179. Next index5017 S172.

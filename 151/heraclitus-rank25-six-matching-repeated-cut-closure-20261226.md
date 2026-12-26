@@ -17,9 +17,13 @@ Use the [five-support localization theorem](https://github.com/eliottcassidy2000
 
 But the four matching menus named by the two cuts cannot fail the other cut: their support intersection with either other shore is odd. Each of those four menus uses exactly two edges inside one of the five-site common cells. Those eight distinct physical edges are *additional* to the eighteen used by the six jointly failed menus. Twenty cannot pay twenty-six. This excludes two repeated supports without any residual-menu search.
 
-If the exceptional five-support trade occurs, the common literal five-site core X gives two edges in K_X per matching, so at most five matching menus can occur, regardless of trade parameter h. (A complement orientation for a repeated named support is impossible in this geometry only after the following justification: a literal complement-supported matching on the same cut would share ten failure cuts with the original, whereas their twenty-edge capacity / exact pair count imposes that all ten must be named. In the exceptional star trade all ten named cuts are the A and B cuts; at least one common failure outside these ten occurs since any matching on X+y, together with a complementary perfect matching, has ten failure cuts from choosing three of six edge pairs, and all ten would have to include all four other A cuts. Such an A cut intersects X+y in five sites, so the original matching cannot fail there. Thus complementary repetition is impossible.) With all orientations fixed, six or more matching menus consume more than the ten K_X edges.
+## The exceptional five-support trade: keep the literal orientation
 
-Consequently in C=3,A≥6 with at most five distinct unordered matching cuts, only A=6 with five named supports of profile (2,1,1,1,1) can remain, outside the star trade. Here complementary literal supports are impossible since their joint failure count is ten but at most five cuts are nonsingleton.
+In the exceptional kernel trade, surplus lies on ten unordered cuts A_i=X∪{y_i}, B_j=(X\{x_j})∪Z with |X|=|Y|=5, |Z|=2. The literal support of a matching may be A_i **or its complement**, and this matters. A matching on A_i fails exactly one B_j: y_i is matched to x_j. It fails none of A_k for k≠i, since the intersection is odd. Therefore a pair with opposite orientations on different A cuts has at most one common failure (on the B shore), while its literal support union is eleven sites and the six-edge bank requires F≥4. On the same A cut, oppositely oriented matchings have F=10, while at most two common failures can be named (one A and one B). Thus all orientations are identical, even when a support repeats.
+
+If all literal supports are A_i, each matching uses two edges of K_X, so at most five matchings occur. If all are complements A_i^c=(Y\{y_i})∪Z, every matching gives one physical incident edge at each vertex of Z, in the seven-site union Y∪Z, so at most six matchings occur. For six matchings the repeated role is arbitrary by symmetry; set it to i=0. For each h=0,...,4 exact enumeration yields 192 banks satisfying physical edge disjointness, ordinary-cut uniqueness and named quotas (9−h,5−h,5−h,5−h,5−h; five times 1+h). Each has zero possible residual menus. This closes the top orientation with A=6. For A=5, the earlier star-oriented search covered only literal A_i. The complementary top orientations have 1,152 matching banks for each h, all failing the union test, completing that orientation as well. These are new physical checks, not an assumption that complementing a support preserves menus.
+
+Consequently in C=3,A≥6 with at most five distinct unordered matching cuts, only A=6 with five named supports of profile (2,1,1,1,1) outside the star trade reaches the following search.
 
 ## Exact finite closure for the remaining six-matching repeated case
 
@@ -56,4 +60,15 @@ for(let bank of [E,Z]){
  out.push({types:bank.length,tries:a.reduce((s,v)=>s+v.tries,0),empty:a.reduce((s,v)=>s+v.empty,0),nodes:a.reduce((s,v)=>s+v.nodes,0),maxcand:Math.max(...a.map(v=>v.maxcand)),sol:a.filter(v=>v.sol.length)});
 }
 console.log(out); if(out[0].tries!==960||out[0].empty!==960||out[0].maxcand||out[0].nodes||out[1].tries||out.some(t=>t.sol.length))throw Error("replay");
+```
+
+## Additional exact replay for the complementary star/top orientations
+
+Use the functions from the earlier replay, with `generalSearch` modified to accept named independently of supports (replace its initial destructuring with `let {supports,target,named=supports}=namedFn(t),marks=[...new Set(named.map(cb))]`). Then run:
+```js
+let A=Array.from({length:5},(_,i)=>31|(1<<(5+i))),B=Array.from({length:5},(_,i)=>(31^(1<<i))|3072),supports=A.map(a=>4095^a),named=[...A,...B];
+let bank=Array.from({length:5},(_,h)=>({h,count:[h]}));
+let six=generalSearch(setup,bank,6,3,3,t=>({supports:[...supports,supports[0]],named,target:[9-t.h,...Array(4).fill(5-t.h),...Array(5).fill(1+t.h)]}));
+let five=generalSearch(setup,bank,5,4,3,t=>({supports,named,target:[...Array(5).fill(5-t.h),...Array(5).fill(1+t.h)]}));
+if(six.some(x=>x.tries!==192||x.empty!==192||x.maxcand||x.nodes||x.sol.length)||five.some(x=>x.tries!==1152||x.empty!==1152||x.nodes||x.sol.length))throw Error("top replay");
 ```

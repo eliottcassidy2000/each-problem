@@ -3919,9 +3919,13 @@
     {
       "session": "opus:2026-03-20:S92n",
       "path": "tournaments/s92n-exact-chebyshev-transform.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92o",
+      "path": "tournaments/s92o-fano-matching-in-paley-seven.md"
     }
   ],
-  "next": "dae9301dddd537b13fd25467470d0aaea9b95155",
+  "next": "ba941db855de723cda5c57b5369263c8cb72e0b1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3942,7 +3946,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92o",
+  "next_session_id": "opus:2026-03-20:S92p",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -4251,9 +4251,13 @@
     {
       "session": "opus:2026-03-21:S106",
       "path": "tournaments/march21-s106-exact-variance-denominators.md"
+    },
+    {
+      "session": "opus:2026-03-21:S107",
+      "path": "tournaments/march21-s107-score-residual-prediction-counterexample.md"
     }
   ],
-  "next": "fa1855dab253bfda4d023b57c84a676033585490",
+  "next": "01368629c3b79d1730f5a1ec5d010dcd28ae3e2e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4274,7 +4278,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S107",
+  "next_session_id": "opus:2026-03-21:S108",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

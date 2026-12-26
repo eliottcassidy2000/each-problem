@@ -9,3 +9,8 @@ Exact table (lag : all edges, baseline edges, preserve shifted product, preserve
 16 : 0,0,0,0
 
 Overall 44111 edges land on 38035 target centers. At lag four the full family supplies 39010 of the 67924 observed cross-band address pairs; exactly 19497 of the new edges change the shifted product. At lag eight there are 3840 shifted-product changes; at lag twelve 461. Thus the earlier product-changing collision pile includes verified exact aliases, not just arithmetic near misses. Edge counts should not be subtracted as if they were the number of redundant addresses: the equality graph may share endpoint vertices.
+## Exact simultaneous four-bit quotient through 10^8
+
+Independently replay the [adjacent-sum cut rule](https://app.slack.com/archives/C0CR5PHT4LR/p1798300879896159). At each positive address, peel trailing U nibbles 6/7 (decode as nibble−6) and V nibbles 9/8 (decode as 9−nibble), leaving each root positive. Combine reversed peeled U list and the directly peeled V list between endpoint bits rootU mod 2 and 1−rootV mod 2. The cut is the number of U nibbles. Remove the address exactly when its adjacent sum has occurred at an earlier cut. For every removal, reconstruct the earlier address and check its literal H agrees.
+
+Of 10,473,079 physical addresses, remove 522,301, leaving 9,950,778. Removals at word lengths 1,2,3,4: 422021,87650,11772,858. All 522301 checked equalities hold; lower-center coverage is unchanged. At this finite height the forced loss is about 4.987%; the asymptotic 232/3585 is a distinct claim. The longer suffix relations generate additional edges and have not been completely quotiented here.

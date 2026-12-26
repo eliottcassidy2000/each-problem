@@ -5,8 +5,8 @@
 For 0<a<b<D primitive, P is the number of mirror pairs of positive-length runs in B. Write D=14k+r. For D>=3 the maximum over all a,b is attained in the additive family a+b=D. Explicitly the maximum is:
 ```
 3k       r=0,1,2
-3k+1     r=3,4,5,6
-3k+2     r=7,8,9,10,11,12,13
+3k+1     r=3,4,5,6,8
+3k+2     r=7,9,10,11,12,13
 ```
 except D=4 gives zero (and D<3 is excluded). This follows from the previous additive formula and the global exclusion proved below. For D=5,7,9 it agrees as written. There is consequently an **exact global minimum D** for P>=1: for P=3k,3k+1,3k+2 the threshold is 14k,14k+3,14k+7 respectively; the first two are D=3,7. Nonadditive positive-maximizer ties occur only at D=6 and 8, in the six explicitly listed directions. At D4 the maximum is zero.
 

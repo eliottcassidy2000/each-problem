@@ -3931,9 +3931,13 @@
     {
       "session": "opus:2026-03-20:S92q",
       "path": "linear-recurrences/s92q-labeled-circular-k-nacci-words.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92r",
+      "path": "tournaments/s92r-trace-generating-function-and-apex-curvature.md"
     }
   ],
-  "next": "760e42a9fd8d6ff9540d070b03e8e9b82d4fa10a",
+  "next": "d59a767c0503139ca1a7705dbae5125ba4c593ef",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3954,7 +3958,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92r",
+  "next_session_id": "opus:2026-03-20:S92s",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

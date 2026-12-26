@@ -16,7 +16,7 @@ Let I={m,m+1,...,H}, 2<=m<H and q=m+H. Then M(I)=m/q and precisely t=1/q and 1�
 
 For H<2m−1, the lower bound h0=m/q>1/3. Restrict t to [0,1/2] by reflection. If min>=h0, consecutive phases cannot wrap: a wrap between v and v+1 when both lie in [h0,1−h0] requires t>=2h0>1/2. Hence all v t, m<=v<=H, have the same integer part b>=0. The inequalities mt−b>=h0 and b+1−Ht>=h0 give (H−m)b<=m−q h0=0; thus b=0 and t=1/q.
 
-For H>=2m−1, use the Farey fractions of order H. Every denominator d<=H has some multiple in I, the smallest being k_d=d ceil(m/d). For adjacent Farey fractions a/d<b/e with bc? the determinant is b*d-a*e=1 and d+e>H; their gap is 1/(de). At any time between these fractions the minimum is at most the lower of the two endpoint distance functions k_d(t−a/d), k_e(b/e−t). Their equioscillation height is
+For H>=2m−1, use the Farey fractions of order H. Every denominator d<=H has some multiple in I, the smallest being k_d=d ceil(m/d). For adjacent Farey fractions a/d<b/e with determinant b*d-a*e=1 and d+e>H; their gap is 1/(de). At any time between these fractions the minimum is at most the lower of the two endpoint distance functions k_d(t−a/d), k_e(b/e−t). Their equioscillation height is
 
     k_d k_e/(de(k_d+k_e)).
 

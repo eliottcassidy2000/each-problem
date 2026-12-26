@@ -789,3 +789,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 386/5415 · index5031 · 2026-11-04 main S186 (pinned 7aa86d85) · a82aff6275ffc023a17ef99012cca9de447a5b09 · positive two-module Newton cover chart, all mixed differences contracted literal counts; one external anchor sorts known transitive module, key gap>=2; 2664 controls. Slack1798328068.939679. Next index5032 S187.
 
 - 387/5415 · index5032 · 2026-11-04 main S187 (pinned 7aa86d85) · 2d1dcbba7cb823b207d33a438795695aa1bf594f · named modular converse cubic even parent XOR of odd cards; odd-parent card XOR zero, all-card binomial support filter, 498501 checks. Slack1798328149.047649. Next index5033 S188.
+
+- 388/5415 · index5033 · 2026-11-04 main S188 (pinned 7aa86d85) · c2de10da0405c164dea637868293be2e0db6d87a · fixed-K Collatz multi-reset exponential worst-phase bound (2K!*3^(L+K-1))^(1/K)(1-o(1)), guarded reverse alphabet capacity and unrestricted suffix linear fixed-template bound, 198 checks. Slack1798328262.692219. Next index5034 S189.

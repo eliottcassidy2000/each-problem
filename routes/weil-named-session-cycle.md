@@ -713,3 +713,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 348/5415 · index4993 · 2026-11-03 main S148 (pinned 7aa86d85) · c7e9d5a3a6a123e1013eb00dcc6d50fc0c9e3846 · Pell maximal plateau length2m, all degrees≥3 finite cancellation by Thue, exact run and marked-site laws, 922 boundary checks. Slack1798247005.801609. Next index4994 S149.
 
 - 349/5415 · index4994 · 2026-11-03 main S149 (pinned 7aa86d85) · 75d9f1abfc9c06c2d116bdb54fd2f39f79d9a871 · four normalized A000568 bits via two/four-cycle partitions; dyadic order 2^a fourth bit iff 2^(a−1)−1 prime for a≥6. 34142 partition checks. Slack1798247166.979889. Next index4995 S150.
+
+- 350/5415 · index4995 · 2026-11-03 main S150 (pinned 7aa86d85) · 13e28e41c0cfc9f542eccaa02a2628ad01d9326f · arbitrary fixed-root block product law for H and possibly-empty two-cover P; finite d-library O(log^d X) obstruction, 3124 rooted replays. Slack1798247340.287359. Next index4996 S151.

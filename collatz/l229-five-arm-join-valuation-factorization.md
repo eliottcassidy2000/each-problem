@@ -1,0 +1,7 @@
+# Two inverse rails behind the five-arm L229 join
+
+The [five exact candidates](https://github.com/eliottcassidy2000/each-problem/commit/35d4bc7bcda3d62551e163daca7ed8b15e44d5e9) meet at two intermediate odd minima, not five. Their two-block exponents, written as (initial odd run, subsequent halving run; next odd run, next halving run), are (53,1;28,2), (54,1;28,2), (55,1;28,2), (56,2;27,2), (57,2;27,2).
+
+Put Y=13087615932931718634366889361407; the other intermediate minimum is Y'=(3Y+1)/2. Their final runs therefore merge by removing the first odd step of the longer run. On each initial rail the inverse formula is m+1=(2^k/3^k)(2^l y+1). In particular increasing k by one sends m+1 to 2(m+1)/3. The valuations of 2Y+1 and 4Y'+1 are respectively 56 and 57, while their 3-free part is the same 150015 since 4Y'+1=3(2Y+1). Reducing to the stated L229 starting interval along these two rails gives the observed splits 3+2.
+
+There is an elementary general uniqueness test here. For an odd target y with 3∤y, suppose 3^v divides 2^l0 y+1. Any other l giving divisibility by 3^v must differ from l0 by a multiple of ord_(3^v)(2)=2*3^(v−1). If |l−l0|<2*3^(v−1), they therefore cannot both give a long odd climb. This mechanism retains the named target and can shorten inverse searches when the threshold for k is already large. It does not by itself show that all future residue survivors have these two targets, or extend the L229 cycle bound.

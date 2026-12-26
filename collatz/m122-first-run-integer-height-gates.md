@@ -22,3 +22,7 @@ for(let k=1n;k<=8n;k++){const a=3n**k-2n**k,b=3n**k;console.log(String((a*(S-U)+
 ```
 
 Here lower(3)/S bounds ln 2 and lower(5)/S bounds ln(3/2). The truncation tail is less than 1/S in both cases, by the geometric bound at 1/3 starting with exponent 221; the 110 floor operations lose less than 110/S. The absolute upper bound 112/S is therefore safe. For a larger verified gate, one can instead certify −ln(1−q) and exponential bounds directly at the rational endpoint; the difference here is negligible relative to a bit, but the rounded integer is a sufficient lower gate, not claimed to be the exact least feasible n. The shape remains open.
+
+## Simultaneous rank budget
+
+The contributions from different local-minimum odd runs are disjoint in the orbit, so sum their certified lower defects before comparing to λ. If the q-th smallest minimum is ≤N, then λ≥q/(3N+1), since every such minimum supplies at least its first odd factor. Thus the q-th smallest minimum is at least ceil((q/U−1)/3), independently of the physical multi-rise bank. It follows that at most two minima can be ≤2^73, and the third is at least 11235001691093021257301 (a safe rounded gate using the first-run rational U). To reproduce a particular rank, use `ceil((q*S-U)/(3*U))` with the scaled integer U above. The same budget credits runs of lengths k_i by summing (3^k_i−2^k_i)/(3^k_i n_i+3^k_i−2^k_i). This is a necessary sum test, not a standalone exclusion.

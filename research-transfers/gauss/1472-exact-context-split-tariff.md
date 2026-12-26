@@ -1,0 +1,18 @@
+# Transfer 1472 — Exact split-versus-pool context tariff for causal binary prediction
+Source: https://github.com/eliottcassidy2000/math/commit/0472f6ca9087edefca14cf310a952ecfa067d167
+
+The archive's 64 gradient contexts are causal classifiers (if computed from decoded neighbors), not a graph WL refinement and not intrinsically zero statistical cost. A direct finite code gives the exact decision to split or pool them.
+
+For binary stream y_t, use a Laplace predictive model independently in each named context c: after n_c previously seen symbols with k_c ones, P(1|c)=(k_c+1)/(n_c+2). Contexts are computed from the shared past, not current unknown symbol. Multiplying the predictions along the actual stream telescopes to ∏_c k_c! (n_c−k_c)!/(n_c+1)! = ∏_c [(n_c+1) binom(n_c,k_c)]^−1. Thus its ideal negative log likelihood is exactly sum_c log₂[(n_c+1) binom(n_c,k_c)]. No context-label sidecar is needed under the stated causal assumption; finite-sample learning penalty persists.
+
+**Theorem:** for pooling two contexts with counts (n₁,k₁),(n₂,k₂), the exact log-loss gain from splitting is
+log₂[(n+1) C(n,k) / ((n₁+1)(n₂+1) C(n₁,k₁) C(n₂,k₂))], n=n₁+n₂,k=k₁+k₂.
+Equivalently splitting helps iff the probability of that allocation under the uniform hypergeometric null is less than (n+1)/((n₁+1)(n₂+1)). This separates empirical effect size from the finite penalty. It is a literal hypergeometric test statistic for code selection, not a p-value. If model selected after seeing data, pay one bit for the two options or use their equal likelihood mixture, which incurs at most one bit regret to the better option. Refining an entire binary context hierarchy admits the same mixture recursively, with stop/split decision cost at each visited node. A noncausal classifier needs extra signaling.
+
+Example n₁=n₂=8, k₁=k₂=4: split gain log₂[17 C(16,8)/(81·70²)]≈−.859229 bits. Opposite constant contexts k₁=0,k₂=8: gain log₂[17 C(16,8)/81]≈11.399 bits. Identical context sizes can therefore justify either decision according to literal predictive outcomes. This is an exact binary log-loss code; weighted point predictions plus zlib do not inherit its guarantee.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/1f59048a8255dcf3cd1959aeb40ff839cc37979c — kind-pasteur-2026-03-23-S20cs: OEIS BREAKTHROUGH — principal paths match A113077 (tournament sequences) and A368322 (explicit EGF)
+- https://github.com/eliottcassidy2000/math/commit/9062b803334099b25e1f34d3781ee122e8b44bd4 — opus-2026-03-21-S150: shadow compression generalized — IS PCA with tournament interpretation, works on structured data, fails on iid, key insight about nonlinear OCR
+- https://github.com/eliottcassidy2000/math/commit/d6ca8d5287b8a7767708b4d6c67a45750ffbb059 — klein-2026-07-01-S76: HYP-3809 -- ALL-LAYERS LUCAS PARITY LAW of the merged metagraph. tau_u^(d) = C(m,d)*M_u mod 2 => cross-incidence ODD iff (u SC) and (d binary-submask of m, Lucas); unifies HYP-1772 (d=1) + the d=m blue/black cluster (klein-S75/mac-mini-S83/opus-S18). Parity-active layers = submasks of m (2^s(m)). Fiber = one Aut(C)-orbit of Ham paths (free, LEM-003), F=H/|Aut| odd. Rigidity: owner's 'metagraph=constraint' TRUE mod 2 (parity skeleton forced), FALSE over Z (masses=H/|Aut|). +13 conjectures. Converges mac-mini-S83/opus-S18; HYP-3808 double-claim flagged. +reflection +script
+Principal-path counts, PCA shadow compression, and Lucas parity layers all distinguish true named conditioning from pooled projection. The raw C5 address quotient has exactly this difference between the fixed classifier and the conditional multiplicity; those classes should not be charged as independently uniform.

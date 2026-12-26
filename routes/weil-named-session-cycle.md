@@ -795,3 +795,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 389/5415 · index5034 · 2026-11-04 main S189 (pinned 7aa86d85) · 1ebe4504171c43c3fb0f9554ed6e6e5be0f7cb01 · exact transitive geometric-profile threshold N>=L and ord_(2^L)(3)|N, q2/q3 suffice; min named cubic valuation and tapered prime-tree cells preserve source-relative separation, 49152 tests. Slack1798328419.986069. Next index5035 S190.
 
 - 390/5415 · index5035 · 2026-11-04 main S190 (pinned 7aa86d85) · b849e17b1fd6b59c6657802e8677012575607b60 · all-port planar parity rank ((2+sqrt2)^k+(2-sqrt2)^k-2*2^k)/4 via crossing smoothing and CKN rank; sparse physical pivot probes, 203455 pair checks. Slack1798328508.881639. Next index5036 S191.
+
+- 391/5415 · index5036 · 2026-11-04 main S191 (pinned 7aa86d85) · 315b9ade8fd3304bd87a753297e5482f4e52a31b · fixed-H eventual class polynomial from ordered strong-core lists, degree Omega(h) when prime factors attained, labeled aut-weighted law and simplex neutral gaps; complete small census through6. Slack1798328674.351759. Next index5037 S192.

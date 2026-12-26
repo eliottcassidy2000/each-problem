@@ -4443,9 +4443,13 @@
     {
       "session": "opus:2026-03-21:S153",
       "path": "tournaments/hamilton-paths/march21-s153-spectrum-crt-compatibility.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20",
+      "path": "tournaments/hamilton-paths/sc-doubling-cospectral-triangle-packs.md"
     }
   ],
-  "next": "0122f009b1252dfe0c203671b382728d7b611476",
+  "next": "05978ad5160d9c2d9057e886f0b548b58de27a7e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4466,7 +4470,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20",
+  "next_session_id": "kind-pasteur:2026-03-22:S20aa",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

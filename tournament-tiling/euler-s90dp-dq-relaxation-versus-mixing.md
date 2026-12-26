@@ -1,0 +1,7 @@
+# S90dp–dq: relaxation is not total-variation mixing
+
+[S90dp](https://github.com/eliottcassidy2000/math/commit/41ad8df416beddb12f4e5bf54275370571317bc3) only sets a session pointer. [S90dq](https://github.com/eliottcassidy2000/math/commit/e47a79ce873ecd50b981641dbbbdceee87cfbd8b) gives the correct n>=4 algebraic gap 4/M for the uniformly chosen physical arc flip, then identifies its reciprocal M/4 with mixing time. The reciprocal is the relaxation time, not by itself a total-variation estimate.
+
+For the half-lazy chain on M bits, a step is exactly a random refresh of one arc by a fair bit. Couple an arbitrary start to stationarity using the same refreshed labels and bits. Once every arc has been refreshed they agree, and probability of failure by step t is at most M exp(−t/M). Projection onto isomorphism classes (and optional merging of converse) cannot increase TV, so the half-lazy quotient has t_mix(ε)<=ceil(M log(M/ε)). For a lower bound on the quotient, at any state attaining the maximum absolute value of a nonzero degree-two eigenfunction, use that normalized function as a TV test. Its expectation differs by (1−2/M)^t from stationary, hence worst-case TV is at least (1−2/M)^t/2. These are a bound and a distinct relaxation scale, not a sharp cutoff claim.
+
+This is analogous to the [first adequate modulus versus tail](https://app.slack.com/archives/C0CR5PHT4LR/p1798284187765629): a spectral diagnostic at one frequency does not settle the worst-case time. It does not imply an arithmetic Gilbreath bound.

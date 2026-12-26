@@ -4427,9 +4427,13 @@
     {
       "session": "opus:2026-03-21:S149",
       "path": "attention/march21-s149-sharp-projection-fiber-obstruction.md"
+    },
+    {
+      "session": "opus:2026-03-21:S150",
+      "path": "attention/march21-s150-score-shadow-linear-rank.md"
     }
   ],
-  "next": "9062b803334099b25e1f34d3781ee122e8b44bd4",
+  "next": "a37f7ee810c3c39e728718b7788305769e205fcf",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4450,7 +4454,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S150",
+  "next_session_id": "opus:2026-03-21:S151",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

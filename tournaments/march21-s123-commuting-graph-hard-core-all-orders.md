@@ -1,0 +1,6 @@
+# S123: the commuting basis and the all-order partition function
+For distinct basis elementary skew matrices E_ij, the bracket is zero exactly for disjoint index pairs. Thus the [S123 dictionary](https://github.com/eliottcassidy2000/math/commit/f1429176e587680866dc0305326189f0d1bdc712) is literal on the **named coordinate basis**, and a largest matching gives a coordinate Cartan subalgebra by taking its real span. This does not identify the full commuting relation on arbitrary linear combinations with a finite graph.
+
+The star-or-triangle classification gives the full hard-core polynomial
+I(K(n,2),z)=1+binom(n,2)z+n[(1+z)^(n−1)−1−(n−1)z]+binom(n,3)z³.
+For size at least two the center of a star is unique; exceptions are exactly the three triangle edges. Hence I(K(n,2),2)=1+n(3^(n−1)−n)+8binom(n,3). More pointedly, I(K(n,2),z)=(1+z)^binom(n,2) exactly for n<=3, while n=4 gives I=(1+2z)^3 because K(4,2) is three disjoint edges. This explains 27 and 125 at z=2 by empty versus matching graph decompositions, not by common growth or eigenvalues. The two labeled Hamilton mean normalizations differ: n!/2^(n−1) first exceeds tau^n at 7, while n!/2^n first does at 8.

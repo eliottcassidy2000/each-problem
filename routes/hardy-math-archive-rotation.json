@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 264,
+  "next_index": 265,
   "completed": [
     {
       "index": 5227,
@@ -2709,6 +2709,12 @@
       "id": "kind-pasteur:2026-03-14:S95",
       "commit": "c2ae6361ed048cd3719706c124ffd523fe599ab7",
       "path": "research/tournaments/hardy-archive-0450-normalized-cycle-leibniz-law.md"
+    },
+    {
+      "index": 264,
+      "id": "kind-pasteur:2026-03-14:S96",
+      "commit": "610f73a840c40fc2213be5e4673591a5c3379129",
+      "path": "research/tournaments/hardy-archive-0451-eulerian-cyclotomic-pole-and-marked-norm.md"
     }
   ],
   "initial_manifest": {

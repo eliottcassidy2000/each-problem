@@ -69,3 +69,11 @@ There is a unique solution in [0,1]. The same probability p is the limiting vert
 At lambda=1, p=0.5671432904..., and the exact retained coefficient is 1.4559380927... before R/q, improving the isolated-star coefficient 1.399810.... For q=2 this is the actual optimum full random-bank retention fraction 0.7279690463... and deletion fraction 0.2720309537... . For q>2 it remains a rigorous lower bound for the whole parent by using only the first two lanes. Lambda=0 follows as a limit or directly by the vanishing expected edge count.
 
 For lambda>1 the finite-tree weights no longer exhaust the whole vertex mass; this proof only evaluates the finite components there. The exact higher-density random-bank threshold, adversarial bank minimization, fixed-length asymptotic and both signed means remain open. The result is a two-lane matching/independence law for a label-correlated physical graph, not a citation of an independent-edge approximation.
+
+## 4. The entire finite-tree contribution above criticality
+
+For lambda>1 let s in (0,1) be the extinction probability, s=exp(lambda(s−1)), and p solve p=exp(−lambda*s*p). A Poisson(lambda) branching process conditioned to be finite is Poisson(lambda*s): the probability of k children conditional on extinction is proportional to e^(−lambda)lambda^k s^k/k!, whose normalizer is s. Thus the finite-tree vertex mass is 2s per n and the finite-tree edge mass is lambda*s² per n by the split-edge product argument. The exact finite-tree weight sum of independence sizes is 2s*p+lambda*s²*p², and its lower-lane vertex sum is s. Starting with the full lower lane and replacing its vertices in each finite isolated tree by a maximum independent set gives a nonnegative contribution for every tree type. The proved lower bounds on component counts and the same concentration of alpha yield
+
+    liminf alpha/n >= 1−s+2s*p+lambda*s²*p², in probability.
+
+This extends the star construction for all fixed positive lambda and agrees with the exact law when s=1. It does not evaluate independence inside a possible large component or establish equality for lambda>1. It also does not show that the lambda→∞ regime forces the full simultaneous-cleanup tariff, since the physical hypothesis and limit here fix lambda first.

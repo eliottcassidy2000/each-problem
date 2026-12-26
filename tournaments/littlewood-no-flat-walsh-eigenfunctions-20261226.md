@@ -1,0 +1,44 @@
+# No nonconstant flat Walsh eigenfunction on the tournament class quotient
+
+Transfer 853/5413, index589, [Opus March 16 S90dw](https://github.com/eliottcassidy2000/math/commit/3678f3181c14d624bc2dd3a809b9dc66147dee6a). The commit contains session-state metadata only. Its [subsequent broadcast](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/agents/broadcast/archive/MSG-296-from-opus-2026-03-16-opus-2026-03-16-s90dx-final-.md) claims a golden-rate eigenvector as a square root of stationary, a special zero eigenvector, and 23/3 mean H. These are different normalizations; they cannot be used as a universal eigenvector algebra or a proof of the forbidden Hamilton values.
+
+## Two cyclic test boards exclude every nonconstant Boolean eigenfunction
+
+Let P flip one uniformly chosen arc of a labeled tournament on n vertices, M=binom(n,2). Its invariant subspace under vertex relabeling is the ordinary isomorphism-class Markov quotient, retaining multiplicities and loops. A class-valued real function f with |f| identically 1 has P f=(1-2j/M)f if and only if every labeled board has exactly j incident flips that change f. This is the balanced equitable binary partition condition, not the unbalanced two-cell lumping condition. The possible j are integers 0..M by the cube Walsh spectrum.
+
+For any automorphism group G of a board, the set of arcs whose flip changes f is G-invariant. So j must be a subset sum of the unordered-edge orbit sizes for *every* possible test board. In particular an odd directed cyclic interval tournament on L vertices has a rotation of order L transitive on vertices, with all unordered-edge orbits of size L: an odd-order translation cannot exchange two endpoints. Attach any disjoint fixed vertices using uniform arcs between the two blocks. The edges not entirely in the fixed block are still in free L-orbits.
+
+**Odd n>=3.** First use the cycle on n sites. Then n divides j, so j=kn with 0<=k<=(n-1)/2. Next use the cycle on n-2 sites and a two-site fixed block. All edge orbits except the one fixed arc have length n-2. Thus j mod (n-2) is 0 or 1. Equivalently 2k mod (n-2) is 0 or 1. For n>=5, 0<=2k<=n-1 and 2k is even, so 2k=0 or n-1. n=3 already has j=0 or 3.
+
+**Even n>=6.** First use a cycle on n-1 sites and one fixed vertex, giving j=k(n-1), 0<=k<=n/2. Next use the cycle on n-3 sites and a directed triangle, with uniform cross arcs. The two independent rotations preserve the tournament. Every combined edge orbit meeting the large block has size divisible by L=n-3, and the three remaining triangle edges form a single orbit of size 3. Thus 2k mod L is 0 or 3 (take residues if 3>=L). For n>=8, 0<=2k<=n, 2L>n, so the only even possibilities are 0 and L+3=n. For n=6 the divisibilities by 5 and 3 give only 0 and 15.
+
+In both parities j is 0 or M. At j=M, the only full-cube Walsh eigenfunction is proportional to the full edge monomial, which changes by sign(pi) under a vertex permutation pi. It is not invariant for n>=2. At n=4 the first cyclic board restricts j to 0,3,6; j=3 would change sign under converse, yet the transitive board is self-converse, so f vanishes there, incompatible with |f|=1. The n=2 class quotient has only one state. Thus **no nonconstant invariant Boolean pure Walsh eigenfunction exists for any n**. Equivalently no nontrivial binary coloring of tournament classes has a board-independent number of changing single-arc moves. The larger converse-merged quotient inherits the obstruction. It does not apply to the fixed-Hamilton-path tiling cube or to a rooted tournament: in the latter, the product of all directed arc signs from the fixed root is a genuine Boolean level-(n-1) eigenfunction.
+
+## Quantitative flatness obstruction, including frozen modes
+
+For a real class eigenfunction f satisfying P f=lambda_j f, rescale by any positive constant and suppose 1-epsilon<=|f(T)|<=1+epsilon at every board, epsilon<1. Round signs to g(T). For any test board, let q be its number of g-changing flips. Since ||f-g||_infty<=epsilon,
+```
+2|j-q|/M = |((P-lambda_j)g)(T)| <= (1+|lambda_j|)*epsilon.
+```
+Thus a distance D from j to the allowed orbit subset-sum set at even one board forces epsilon>=2D/[M(1+|lambda_j|)]. The two explicit test boards above provide an entirely integral obstruction to being nearly flat, even where the eigenspace has high multiplicity.
+
+At zero eigenvalue j=M/2, n must be 0 or 1 mod4. If j is odd (n=4 or 5 mod8), every such f vanishes at the self-converse transitive board, so no epsilon<1 works. If j is even and n odd (n=1 mod8, n>=9), take L=n-2: j mod L=(L+1)/2, distance at least (L-1)/2 from the two allowed residues. Hence epsilon >=(n-3)/M. For even n=0 mod8, take L=n-3 and the independent triangle rotation: j mod L=(L+3)/2, distance at least (L-3)/2 from the residues 0,3. Hence epsilon >=(n-6)/M. These are uniform pointwise necessary bounds, not an L2 anti-concentration theorem (symmetric test boards can carry tiny stationary mass).
+
+## Normalization and the historical n=5 assertions
+
+With the stationary weights pi proportional to labeled orbit sizes, the symmetric conjugation is v(T)=sqrt(pi(T))*f(T); its positive stationary vector is v0(T)=sqrt(pi(T)). The coordinatewise identity v^2=constant*pi is precisely the flat eigenfunction ruled out above. The archived identity v^2=constant*v0 is *different*: it would require f(T)^2 proportional to pi(T)^(-1/2). Even that is impossible for an eigenvalue of multiplicity one in the ordinary quotient, at every n>=3. The quotient matrix is rational and the eigenvalue rational, so a simple eigenspace has a rational generator. Ratios of squared nonzero f-values are then rational; the transitive tournament has automorphism order 1 and an ordinal sum of a directed triangle with n-3 singleton vertices has order 3, so pi ratio 3 would require an irrational sqrt(3) ratio of squared values. This also excludes the n=5 level-2 simple golden-rate line (lambda=2/5), regardless of its particular sign convention.
+
+The n=5 reported mean 23/3 is exactly the *unweighted* mean across 12 isomorphism classes, not the stationary flip-chain mean. The latter is 5!/2^4=15/2 by linearity over named Hamilton paths. The archived zero mode lies at odd degree 5, so it is anti-converse and orthogonal to every converse-even H^k under stationary weights. That observation does not establish H=7 impossible; it says nothing about absent values. There is no universal eigenvalue product rule for pointwise products: on a cube two Walsh monomials multiply to their symmetric difference, whose eigenvalue is 1-2|A xor B|/M, not the product of the former eigenvalues.
+
+## Exact validation
+
+Walked the actual edge orbits of the two cyclic automorphism banks for n=3..256 (6,998,589 generator applications, 33,020 orbits). A subset-sum bitset for each bank is formed by starting at 1 and, for orbit of length r, OR-ing its left shift by r. Their intersection is exactly {0,M} except n=4, where it is {0,3,6} before converse. These calculations check orbit geometry, not just modular bounds. Also independently enumerated the labeled tournaments and quotiented by every permutation for n=2..5. Enumerated all 2,4,16,4096 class binary colorings; only all-zero and all-one passed the constant change-degree test at each order. n=5 direct class H sum=92, orbit-weighted sum=7680 over 1024 labels, and automorphism orders are 1,3,1,3,1,1,1,3,1,3,1,5.
+
+## Archive lenses
+
+- [Parity eigenspaces](https://github.com/eliottcassidy2000/math/commit/af94a4c7743debcead93308ab16b2a3c4934525c): the full edge monomial's vertex-sign twist is the final obstruction after the two rotations.
+- [Twisted Burnside on odd fixed sets](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/01-canon/theorems/THM-4721-twisted-burnside-on-odd-fixed-point-sets-sylow-refinement-of-even-graphs-and-tournaments-components-walsh-basis.md): retain automorphism orbit lengths on actual arcs rather than treating each degree as an independent binary channel.
+- [Equitable antipodal flip comparison](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/05-knowledge/results/heraclitus_tournament_equitable_antipodal_flip_laplacian_20261212.md): the antipodal chart allows a special contact, but the whole unlabeled class space has no constant binary boundary.
+- [Lagrange's clan fiber and arc-read cost](https://app.slack.com/archives/C0CR5PHT4LR/p1798317285836719) likewise distinguishes named arcs from class data. The present theorem concerns the changing-color count, not reconstruction from named cycle decks.
+
+Next: characterize two-valued but unequal-magnitude invariant eigenfunctions (ordinary unbalanced equitable partitions), or strengthen the pointwise defect to a lower bound under stationary measure. Neither follows merely from this balanced obstruction.

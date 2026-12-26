@@ -1,0 +1,37 @@
+# Ordinary finite join-free Collatz ascents have an exact limiting density
+
+This audits the [proposed general landing transport](https://app.slack.com/archives/C0CR5PHT4LR/p1798296786234269), building on the [shortest-owner audit](https://github.com/eliottcassidy2000/each-problem/commit/276f456272ab7e0ee4897e85b9ad7076f44ec340) and the earlier [one-sided weighted bound](https://github.com/eliottcassidy2000/math/commit/7cdf71e5daf0a7ad210571d77123640145571771). The **first reverse exponent must be at least one**, even when z is even: the joint ancestor is defined at **2z**, not a bare raw landing z. With this normalization the proposed density formula holds.
+
+Count odd starts n with a finite ordinary first descent and no smaller positive start meeting any predescent vertex, including the initial vertex and raw odd landings. If J(X) is their count up to X, then
+```
+lim J(X)/(X/2) = 2∫_(1<λ≤4/3) (1/λ) dν(λ),
+```
+where ν is the Haar distribution of the infimum λ(z) of multipliers 2^E/3^h for admissible inverse words ending at z, h≥1 and **all** e_i≥1. Set λ=∞ on multiples of 3. The formula, not a new numerical value, is proved below. It concerns join-free finite ascents, not whether every Collatz orbit converges.
+
+## The exact inverse convention and landing bijection
+
+The reverse word uses the usual odd extraction x→(2^e x−1)/3 with positive odd output, e≥1. At its very first inversion from z this is exactly the inverse bank for positive odd ancestors of 2z: the exponent from 2z is e−1≥0. Conversely any odd start reaching 2z gives such a receipt to z after adding the halving. The congruence for a word of depth h is a single class mod 3^h, and for positive z in that class all intermediate odd values are positive. Using e=0 directly at even z would include a raw hit on z which never passed 2z: for instance 3 reaches 10 but does not reach 20.
+
+Let μ(z) be the least positive odd ancestor of 2z when z is a unit mod 3; it exists by the one-inverse word. For z=1 mod 3 this word gives μ(z)≤(4z−1)/3; for z=2 mod 3 it gives μ(z)≤(2z−1)/3<z. For z a multiple of 3 no positive odd ancestor exists, since entering a positive even value from an odd step and then halving never yields a multiple of 3.
+
+A join-free start n has last ordinary predescent vertex 2z, with z<n and n=μ(z); any earlier join would continue to the same terminal 2z. Conversely if n=μ(z)>z, then z<n<2z by the one-inverse bound. No smaller odd site occurs before 2z on that orbit by minimality. An earlier even site below n would either lead to a smaller odd site before 2z, or reach 2z by halvings only, impossible since 2z>n. Thus 2z is its actual last predescent vertex. Any smaller start (odd or even) hitting any earlier vertex would reach 2z. If even, it must eventually reach an odd value still smaller than n before 2z (pure halving cannot go from below n to 2z); this again contradicts minimality. This proves the bijection z↔n. The harmless seed 1 can be ignored.
+
+## Transfer at every τ>1
+
+For fixed τ>1 let F_R(τ) be Haar mass of λ_R<τ for the finite bank, where depth≤R is imposed. That bank is periodic also on ordinary z: at most finitely many costs satisfy the inequality. A point with a later qualifying receipt but no depth-R receipt can be charged to the root m of a qualifying word of minimum odd count h>R. This word is distinct through 2z: removing a repeated positive Collatz loop strictly increases the forward slope and lowers odd count. It has no smaller odd intermediate before 2z, since the positive additive term would imply that the suffix from that intermediate has even larger forward slope, again shorter and qualifying. All its odd sites are therefore ≥m; an even dip below m before its last odd operation would lead to a smaller odd site, also impossible.
+
+At first inverse crossing, the cost factor is at least 2/3. Since h>R≥1, this crossing is not the initial inversion. The uniform reciprocal tail bound on distinct prefixes (see the linked audit) puts the product of odd-step corrections at 1+o(1) for large m. The global finite reciprocal bound first ensures m→∞ with z. In particular
+```
+(2τ/3−o(1)) z ≤ m ≤ τ z,
+```
+and every intermediate odd site x in the suffix to z satisfies x≥(τ−o(1))z, since its reverse multiplier was not yet qualifying. Appending the final halving to z does not repeat any odd site.
+
+Thus all targets z owned by one sufficiently large m lie in a band of multiplicative width 1.5+o(1)<2. Two successive targets on the same literal orbit cannot lie on one halving chain. Starting from the earlier target z_1, take that odd site itself if it is odd, otherwise the next odd site x≤z_1. It occurs before the later target z_2. The suffix estimate gives z_2≤(1/τ+o(1))z_1. Hence the number owned is bounded by a finite constant depending only on τ. For bounded m only finitely many z can be owned, by the global reciprocal bound.
+
+Each late owner is predescent at least through its first R shortcuts, because its >R odd operations all precede any possible final even drop. For fixed R, the upper natural density of such odd owners is bounded by the large-odd-count binomial tail at α=log₃2>1/2. Charge z≤X to m≤τX and let X→∞ then R→∞. The tail density vanishes, proving ordinary density F(τ)=ν(λ<τ). No infinite collection of cylinders is asserted periodic.
+
+## Boundary at one and the passage to the actual root
+
+There is no Haar atom at λ=1. For 1<τ≤4/3 a primitive first-crossing word of depth h has residue measure 3^(−h), at most τ² times its word probability under independent e with P(e)=3·4^(−e), since 4^E/3^(2h)≤τ². The total weight of late primitive crossings is bounded by the probability of having no crossing by H under this tilt. That event forces E_H≥H log₂3, while the tilted mean cost is 4/3<log₂3, giving a uniform exponentially small tail. For any fixed H no finite multiplier equals one and the bounded menu above one has a positive gap to one. Thus points with λ=1 can cross τ only later than H if τ is sufficiently close to one, proving the zero atom. In ordinary counting, lower density of {λ<1} is at least its Haar measure by finite cutoff inclusion. Its upper density is bounded by F(τ) for τ>1; taking τ down to one and using the zero atom gives equality. This also shows ordinary mass at the boundary is zero.
+
+On λ<1 a finite strict word gives μ(z)<z by its positive additive intercept in the forward equation. On λ≥1 finite, a least-root receipt has no earlier smaller odd value before 2z (any such value is another ancestor), and can be chosen with distinct sites through 2z. Its actual root is at least c z by the global reciprocal bound, because its inverse slope is ≥1. The uniform large-prefix reciprocal estimate then yields μ(z)/z≥(1−o(1)) λ(z), while μ(z)/z≤λ(z) follows by taking the infimum over all admissible affine receipts. On the finite unit portion λ≤4/3, this is a uniform o(1) approximation. Consequently μ(z)>z and λ(z)>1 agree in density, and the boundary error for counting μ(z)≤X tends to zero under arbitrarily fine ordinary Riemann partitions at continuity values of τ. On each interval [u,v] contained in (1,4/3], the normalized contribution is between its Haar mass times 1/v and times 1/u, after normalization by X; constant relative scaling of the physical interval uses the established natural densities. Isolate the endpoint neighborhood above one (zero atom there), then refine the partition. The landing bijection gives exactly the displayed integral, including the factor two for the odd-start denominator.

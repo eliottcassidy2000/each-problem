@@ -753,3 +753,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 368/5415 · index5013 · 2026-11-03 main S168 (pinned 7aa86d85) · 57579e14b7e48475d8b659caebc862780874f015 · internal machine latch and head/cell layout in deterministic unmarked class rewrite preserving profile per nongrowth flip; bounded arc changes. Slack1798324345.449709. Direct Collatz 938765c395cdb59cacd4c64c2c801c5822ae30fd · periodic spectator tape obstruction N<2^(pB+1) to injective bounded-clock compiler; Slack1798324312.500779. Next index5014 S169.
 
 - 369/5415 · index5014 · 2026-11-03 main S169 (pinned 7aa86d85) · 68db25caf546fbb8d817048f0465d96dd472d30c · entire integral cubic lattice L4=L5 index 2^16, radius-four 11 physical generator bank, radius-three rank8 mod3 obstruction. Slack1798324537.150159. Next index5015 S170.
+
+- 370/5415 · index5015 · 2026-11-03 main S170 (pinned 7aa86d85) · 28c5e289ce26dc0722db10e44e1ca8c2dbde10f3 · exact promised balanced holonomy extended-Hamming single-error detection M−2, correction M−1 and adaptive identity-test M−1 distinct probes. Slack1798324658.440489. Next index5016 S171.

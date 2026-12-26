@@ -27,3 +27,9 @@ The integer sequence c_d=(A^d)_00 has initial values 1,1,2 and generating functi
 for a nonzero fixed complex beta from the other simple poles (the generating numerator is 1, so neither residue vanishes). Its absolute value is O(tau^(-3d/2)), with an oscillatory term and no monotonicity assertion. This gives a sharp spectral decay scale of the literal named arc observer, not a statement about arbitrary tournaments.
 
 The bulk renewal also determines number-of-used-arcs fluctuations without treating the adjacent arc bits as iid. A finite exact verification is immediate by enumerating internal boundary words with no 111 and comparing to the displayed rank-one product. The historical geometric complement and converse are separate; this proof uses the named arc condition of the actual full tournament. Next chronological S182; no Chan–Pak implication.
+
+## Independent replay
+All 1,022 ascending-arc subset requirements for n=2..10 were checked against literal no-111 boundary words. Replay:
+```js
+let checks=0;for(let n=2;n<=10;n++){let M=1<<(n-1),cnt=new Int32Array(M);for(let x=0;x<M;x++){let s=1,ok=true;for(let j=0;j<n-1;j++){if(x>>j&1){s++;if(s===3){ok=false;break}}else s=0}if(!ok||s+1===3)continue;let z=(M-1)^x;for(let y=z;;y=(y-1)&z){cnt[y]++;if(!y)break}}for(let req=0;req<M;req++){let v=[0,1,0];for(let j=0;j<n-1;j++){let sum=v[0]+v[1]+v[2];v=req>>j&1?[sum,0,0]:[sum,v[0],v[1]]}if(v[0]+v[1]!==cnt[req])throw Error('mismatch');checks++}}if(checks!==1022)throw Error('count');
+```

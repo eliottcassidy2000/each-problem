@@ -4363,9 +4363,13 @@
     {
       "session": "opus:2026-03-21:S133",
       "path": "tournaments/march21-s133-tree-complement-score-reconstruction.md"
+    },
+    {
+      "session": "opus:2026-03-21:S134",
+      "path": "tournaments/march21-s134-petersen-incidence-smith-defect.md"
     }
   ],
-  "next": "134a55c4e68a61da8346a41cc1ede465bec17700",
+  "next": "b32257d02ba66ecdb2ea7edce5906e8a687d0cee",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4386,7 +4390,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S134",
+  "next_session_id": "opus:2026-03-21:S135",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

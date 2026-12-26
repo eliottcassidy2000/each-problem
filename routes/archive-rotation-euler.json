@@ -3707,9 +3707,13 @@
     {
       "session": "opus:2026-03-16:S90r",
       "path": "tournament-tiling/euler-s90r-simplicial-ranking-unique-certificate.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90s",
+      "path": "tournament-tiling/euler-s90s-cayley-filter-pole-calibration.md"
     }
   ],
-  "next": "6c5355885c7d23baaae8044fbdf31bf2da5585b9",
+  "next": "958f5c2d7f3318a3029d96bfb5638db980016b34",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3730,7 +3734,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90s",
+  "next_session_id": "opus:2026-03-16:S90t",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

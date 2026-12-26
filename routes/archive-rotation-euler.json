@@ -4343,9 +4343,13 @@
     {
       "session": "opus:2026-03-21:S128",
       "path": "tournaments/march21-s128-johnson-kneser-integer-boundaries.md"
+    },
+    {
+      "session": "opus:2026-03-21:S129",
+      "path": "tournaments/march21-s129-sharp-named-score-diameter.md"
     }
   ],
-  "next": "bf6242d3abf302144353cf4136ecba7c91f5a7c9",
+  "next": "b1739972acd257c54650e66dbfccf2013565a5a6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4366,7 +4370,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S129",
+  "next_session_id": "opus:2026-03-21:S130",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

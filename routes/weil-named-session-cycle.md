@@ -721,3 +721,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 352/5415 · index4997 · 2026-11-03 main S152 (pinned 7aa86d85) · 022d0a124332fccf9d1953e22e65ebc9de5bf564 · separate named start/end path slots read arc orientation at first relative order, exact six-site coefficients. Slack1798249219.815649. Direct Collatz weighted two-register mismatch Lyapunov proof of known full-Haar counted fusion 46a402f42157969d0de86c85922065aae8b4e362, Slack1798249111.091919. Next index4998 S153.
 
 - 353/5415 · index4998 · 2026-11-03 main S153 (pinned 7aa86d85) · c56c403c26fcf9386902718e2557493e2f1bc763 · critical affine pressure loss from exact map collisions, shortlex rewriting plus Perron path avoidance. Slack1798249559.002079. Next index4999 S154.
+
+- 354/5415 · index4999 · 2026-11-03 main S154 (pinned 7aa86d85) · b9887d1b45116ca5b6bcf6a4ee6cafd9c91a7cab · full mixed golden-prefix orbit over every modulus coprime30, Dickson exclusion except solvable 11, all SL2 prime-power layers, Goursat independence. Slack1798249835.343129. Next index5000 S155.

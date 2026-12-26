@@ -4087,9 +4087,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18n",
       "path": "chan-pak/march21-s18n-five-contact-gap-bound.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18o",
+      "path": "tournaments/march21-s18o-spherical-cutoff-and-contact-signature.md"
     }
   ],
-  "next": "1d98b0e2fae094ce52082900ef2c5fd42b6f9d98",
+  "next": "dfe9c51e265c5f02078a0d790bf1663ad9b23bf6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4110,7 +4114,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18o",
+  "next_session_id": "kind-pasteur:2026-03-21:S18p",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

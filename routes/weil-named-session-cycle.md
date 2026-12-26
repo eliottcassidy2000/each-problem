@@ -695,3 +695,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 339/5415 · index 4984 · 2026-11-02 main S139 (pinned 7aa86d85) · 20601786621548fc661a241f918c35f8cf7cdaa9 · exact individual modular padding clocks via factorial-weighted ordinary evaluation, Paley11 exact content55, 225056 comparisons. Slack 1798172501.170339. Source credits global n>=48 stability frontier.
 
 - 340/5415 · index 4985 · 2026-11-02 main S140 (pinned 7aa86d85) · b64538b04910a7ed1d72701f3d82366a7e8ca8e7 · 12-port weighted ordinary Collatz inverse growth base1.2574153566 via exact26-clock mass ratio242716/629; 28.7M residue rows and 12 literal witnesses. Slack 1798172801.653249. Direct adaptive highway exception excluded by third-history mod81=58, 99adae8d70ffe27cd29c3e17fa2cee8f5f6310f7 Slack 1798172911.682309.
+
+- 341/5415 · index 4986 · 2026-11-02 main S141 (pinned 7aa86d85) · eaade1ec8a3b69e1cf05ac5d6c95e09fb6b9bad0 · square-sum guarded-path exact polys n25..33, first missing19 at31, bands16..31 at32 and19..32 at33, two complementary high cubes, two exact replays. Slack 1798245283.314949.

@@ -1,0 +1,30 @@
+# Beyond the join-free density: an atomic Haar spectrum and a named first-ascent word law
+
+Extends [the exact weighted ordinary join-free density identity](https://github.com/eliottcassidy2000/each-problem/commit/f196ccf4b3ce769efd7bc68dd3a71347244fc152). Definitions are the same: nonempty reverse odd-cost words with e_i≥1, λ(w)=2^E/3^h, λ*(z)=inf over valid integral reverse words to z. No inverse word at multiples of 3; for units λ*≤4/3. Let ν be Haar distribution over z∈Z₃.
+
+## A. The entire finite positive spectrum is atomic
+
+For any fixed α>0, on the event λ*(z)≥α every valid reverse word has all its nonempty prefixes with slope ≥α. Consider a length-h word that also has λ(w)≤4/3. Every such candidate belongs to the event that its length-(h−1) prefix cost E_{h−1} satisfies 2^{E_{h−1}}/3^{h−1}≥α. Under the same iid geometric tilt P(e)=3·4^(−e), multiplying word probability by (2^E/3^h)^2 gives its Haar cylinder weight 3^(−h), because each inverse word prescribes a single ternary residue. Thus the Haar *expected count* of these h-word candidates satisfying the necessary prefix fence is at most
+(4/3)^2 Pr(E_{h−1}≥(h−1)log₂3+log₂α).
+The right side is exponentially summable in h: E(e)=4/3<log₂3, and Chernoff with any t>1 sufficiently close to one suffices (e.g. t=3/2 gives E[t^e]=9/5 and (9/5)/(3/2)^{log₂3}<1). Here the first finitely many small h are harmless.
+
+Hence the expected total number of such candidates is finite, so Haar-a.e. z with λ*≥α has only finitely many actual valid words with slopes≤4/3. Use countably many α=1/j. For a.e. unit z with 0<λ*<∞, the infimum is thus attained by a finite word. The law ν is entirely atomic, supported on {0,∞}∪{2^E/3^h:h≥1,E≥h}. The value ∞ has mass 1/3; we do not evaluate the atom at zero. Since 2^E≠3^h, ν has no atom at 1 (a new direct proof using the stronger summability). This is a statement about the marked reverse-word Haar law, not stochastic independence of actual Collatz orbits.
+
+## B. A canonical minimum word including integer carry
+
+Each reverse word w is affine m_w(z)=λ(w)z−C(w), where C(w)>0 is fixed by its extraction list. On the Haar event λ*>1, finitely many words of slope≤4/3 are valid almost surely. Order those by lowest λ and then highest C; write w*(z) for the winning named word. It is unique: equal slopes imply identical h,E by prime factorization, and equal C gives the same affine inverse root, so distinct words would prescribe different parity trajectories for the identical positive root with identical shortcut length E, impossible (a residue cylinder has arbitrarily large positive representatives). Equivalently use any deterministic tie-break if no positivity convention is desired; the event is the same.
+
+For finite R restrict to h≤R, λ≤4/3, and let w_R(z) be the same minimum-slope/max-carry choice. This is a finite periodic table on z mod3^R. On λ*>1 it stabilizes at w* for Haar-a.e. z as R→∞. For ordinary z sufficiently large (a finite threshold depending on R), this finite choice is also exactly the **least positive odd source among all h≤R words**. Indeed a depth-one competitor for any unit costs ≤2 with slope≤4/3. If h≤R and λ>4/3, the next possible slope at fixed bounded h is separated by a positive gap; while C(w)/λ(w)=Σ3^{i-1}2^(−E_i) is bounded by Σ_{i≤R}3^{i-1}/2^i. Hence m_w(z) exceeds the depth-one competitor for large z, irrespective of any large E. The remaining finite candidate list is ordered by λ, then −C, for large z. All statements use physical positive roots because inverse steps preserving integrality are positive for positive z.
+
+## C. Exact ordinary law of named least-ancestor receipts
+
+For each fixed word w define J_w(X) as the count of odd starts n≤X with finite completely join-free ordinary ascents whose route to first-drop z has reverse odd-cost word w. As in the weighted identity, the landing bijection n=µ(z) holds where µ(z)>z. The least root may return cyclically to itself at some other parameter, but on µ(z)>z the path before first drop is distinct and its word unique.
+
+Then the ordinary relative density exists and is
+**lim J_w(X)/(X/2)= (2/λ(w)) · Haar{z:λ*(z)>1,w*(z)=w}.**
+
+Proof. The threshold-density transfer remains valid after intersection with *any fixed periodic ternary cylinder bank C*: the global late-root counting charge bounds its restricted error as well, and finite cutoff intersections have exact ordinary density equal to Haar measure. The τ↓1 squeeze and zero atom at 1 apply to the intersection too. In particular, for fixed R and word w, the ordinary set {w_R=w, λ*>1} has precisely its Haar density. The set where the actual condition µ(z)>z differs from λ*>1 has density zero, from the previous weighted theorem. With w_R=w, the physical finite-bank root is exactly λ(w)z−C(w) for all sufficiently large z, so the condition root≤X cuts z at (X+C(w))/λ(w). Thus counts of this finite-bank selection subject to λ*>1 have relative density equal to (2/λ(w)) Haar{w_R=w,λ*>1}.
+
+To compare with actual least ancestor, if µ(z)>z and its receipt has ≤R odd steps, it equals the finite-bank root for large z. If it has >R odd steps, the corresponding unique join-free n=µ(z) is a start with at least R shortcut steps before first descent. Their count ≤ε_R X+o(X) with ε_R→0 by the same finite parity-binomial tail and injective landing map. This bounds both missing and excess finite-bank hits in [1,X]: if the finite root ≤X, the actual root is no larger. The density-zero λ*/µ comparison also only affects z≤X+O(1), since λ(w)>1. Let R→∞. Haar stabilization of w_R yields the formula.
+
+Summing the named-word weights recovers the total density 2∫_{1<t≤4/3}t⁻¹ dν(t). In particular the fraction for exactly one odd step is 3/2 times ν({4/3}) (the only safe physical depth-one word is extraction e=2). The result gives an exact **marked, countably atomic** law, beyond a scalar weighted integral: every named approach word has a well-defined physical ordinary density. No claim of computing all masses or Collatz convergence. The earlier peer numerical integral bounds are separate.

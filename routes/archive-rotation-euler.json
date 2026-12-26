@@ -3795,9 +3795,13 @@
     {
       "session": "opus:2026-03-17:S91j",
       "path": "tournaments/euler-s91j-fixed-horizon-comparison-tie-control.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91k",
+      "path": "tournaments/euler-s91k-mergeable-pair-score-sufficiency.md"
     }
   ],
-  "next": "20d6c0a539f4466b4939ce1c128bae8684885183",
+  "next": "c5a9c529ab7a5fd3ba609aa4a683a253fe6abcd9",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3818,7 +3822,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91k",
+  "next_session_id": "opus:2026-03-17:S91l",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

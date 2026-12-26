@@ -38,3 +38,18 @@ All compositions E<=floor(163r/100) for r=1..10 were enumerated: counts 1,3,4,15
 ## Source and boundaries
 
 The pinned [Plasma L284 proof](https://github.com/plasma-ai/collatz/blob/356812b5f350b4c518d42897b2b8d17495ff7754/wiki/theory/wall/wallk/L284_diagonal_exact_mu/_proof.md) uses the same exact affine margin and composition count at E=r for the anchor 1. Here the anchor varies through actual positive integers and all deep prefixes are controlled together. The older [first-spill slope/carry optimization](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/research/collatz-first-spill-exact-odd-budget-negative-tree-optimization.md) separates an eventual slope gap from the accumulated carry; our entropy margin bounds it simultaneously. The [cap-free inverse credit compiler](https://github.com/eliottcassidy2000/each-problem/commit/ab67f378283fcf4410a66d3bd092c1d6fc2d71ed) concerns E<2r, not multiplier contraction. None proves ordinary Collatz or all-depth exclusion.
+
+## Approaching the exact entropy transition with only logarithmic debt
+
+The fixed-a theorem can be improved simultaneously at every depth, rather than merely near the critical window. Write a0=1.64179412077..., d=f'(a0)=log_2(a0/(a0-1))=1.35509074722..., and choose any K>1/(2d)=0.36897897873.... Put b=1/2+Kd>1, R=log_3 T, and for any fixed epsilon>0 take
+
+    H=floor(R+(b-epsilon)log_3 R).
+
+For L growing as before, apart from O_K(T L^(1-b)+T R^(-epsilon)+T/sqrt(X)+1) roots, **all literal words of depths L<=r<=H** obey
+
+    E_r > a0 r - K log_2 r,
+    w_r >= (y/2) (2^a0/3)^r r^(-K).
+
+Indeed set a_r=a0-K log_2(r)/r. For large r this stays in a fixed compact interval of (1,infinity). Concavity of f gives r f(a_r)<=r log_2 3-Kd log_2 r. Thus the word count is O_K(3^r/r^b). CRT and summation cost O(T L^(1-b)+3^H/H^b), with 3^H/H^b=O(T R^(-epsilon)). The same bound holds for every prefix beyond L. Its carry contribution is bounded by the convergent sum (1/3) sum_{j>=L} j^K (3/2^a0)^j. Early prefixes are bounded as before. The stated endpoint factor follows.
+
+For instance K=1 buys a (1.85509-epsilon) log_3 R extension beyond R, simultaneously with E_r>a0 r-log_2 r. At r=floor(R) on unconditioned roots the lower endpoint factor is at least a fixed positive constant times X^0.03585676003/log X. This large-depth statement holds on a density-one set, not just on the fixed positive-density bank with no first multiplier crossing. Intersecting with that bank leaves its lower density unchanged. It rules out inverse convergence toward a small root in this named finite address range, not ordinary forward Collatz.

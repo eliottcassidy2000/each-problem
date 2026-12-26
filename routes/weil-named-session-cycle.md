@@ -783,3 +783,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 383/5415 · index5028 · 2026-11-04 main S183 (pinned 7aa86d85) · 8f7767d7efcde7ca1ecdb04bb814810148ca21fc · all odd shared-clock multipliers reverse-bit escape; no infinite bounded-digit lineage for finite odd multiplier alphabet, 25000 checks. S183 independently confirms S182 ternary classification; advance here genuinely multiplies scope. Slack1798327425.039719. Next index5029 S184.
 
 - 384/5415 · index5029 · 2026-11-04 main S184 (pinned 7aa86d85) · 609d546147e588e92c4e1f7694052209693842c8 · prime-hole positive semiprime atom target cost exactly vertex cover; mixed atom status feasibility encodes 3SAT with Ω≤3 and given factorizations; 9088 controls. Slack1798327587.619529. Next index5030 S185.
+
+- 385/5415 · index5030 · 2026-11-04 main S185 (pinned 7aa86d85) · 3aac88e5a402ccad701d8d70b985aed969322055 · complete finite all-order ordered-context decision for negative c, product H bound, port count and logarithmic singleton-gap charge; free initial padding only. Slack1798327717.030889. Next index5031 S186.

@@ -1,0 +1,30 @@
+# S185 — a complete all-order finite decision for negative-constant ordered-context returns
+
+Source: [S185 ordered-context barrier](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session185_proof_frontiers_20261104/mining/PROOF.md), which excludes both particular digits for two large-port negative suffixes. Here prove that *every* fixed negative-constant suffix admits a finite all-orders search for arbitrary preceding/following marked contexts and arbitrary fixed clock shifts. This does not decide general internal rewrites or reusable closure.
+
+For a marked suffix B write h_B=H(B), J_B its joint bad-join sum, c_B=h_B−J_B<0, F_B the marked first-slot count. In particular B has at least one actual port. The attachment with transitive prefix length t has H_t=c_B+2^t F_B. The inherited ordered-sum identity for marked X,Y gives
+
+    c_(X→Y)=c_X h_Y − h_X J_Y − e_X s_Y − G_X F_Y
+           =h_X c_Y − J_X h_Y − e_X s_Y − G_X F_Y.
+
+All subtracted terms are nonnegative. For target c=C and odd-part coefficient f0>0 (e.g. C=3c_B+d and f0=oddpart(3F_B)), ask whether some actual marked X→B→Y, with B unchanged and X,Y possibly empty, has terminal marked SCC (strong full attachment), c=C and oddpart(F)=f0. This is exactly the numerical shared-clock condition with some fixed legal integer clock shift; native operations need separate proof.
+
+If C>=0 or |C|<|c_B|, none exists. Otherwise write K=floor(|C|/|c_B|)>=1. Applying the identity twice gives c_(X→B→Y)<=h_X h_Y c_B, so h_X h_Y<=K, with empty context H=1. Thus h_total<=h_B K and J_total=h_total−C<=D:=h_B K+|C|.
+
+## Bounding all significant components and ports
+
+By SCC multiplicativity and positive odd Hamilton counts, each nontrivial strong component in either X or Y has at least 3 paths. There are therefore at most floor(log_3 K) such components in total; each has order <=floor(1+3 log_5 K) by [Busch's lower bound](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v13i1n3). Their graphs and port choices range over a finite set.
+
+Every unordered pair of ports contributes at least 2 to J by the [positive pair-capacity identity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session176_tournament_information_20261104/circuits/PROOF.md). Thus the total number of marked physical vertices is at most (1+sqrt(1+4D))/2. In particular the number of marked singleton SCCs in the contexts is bounded. Neither statement restricts the count of unmarked singleton SCCs, so that issue must be handled before claiming a finite decision.
+
+## Pricing unmarked singleton runs by actual joint covers
+
+Consider a consecutive run of k unmarked singleton SCCs with some marked SCC on either side. Select a port u in a component before the run and v in one after it. Then K_total(v,u)>=2^k, because there are two ordered spanning paths with first ending v and second starting u: take a Hamilton path starting at u in its entire component and a Hamilton path ending at v in its entire component (Camion's standard Hamilton-cycle theorem for a nontrivial strong tournament; the singleton case is immediate). Assign every component before u's component to the first path, every component after v's component to the second, and all other intermediate components except the run to the first. Independently assign the k singleton vertices of the run to either path. Concatenating each slot in SCC order is legal. First path ends at v and second starts at u, and every assignment is a distinct literal cover. Hence J_total>=2^k and k<=floor(log_2 D).
+
+Any run of unmarked singleton SCCs before the first marked component may be arbitrarily long. Such **external** prefix singleton components can be moved among the earlier unmarked components without changing their combined h or p (both multiply, and all port coordinates vanish). Removing all these external unmarked singleton components restores the same c and divides F by their dyadic factor. Because clock shifts are arbitrary, oddpart(F) is unchanged. We never remove any vertex of the fixed B; if B contains some leading unmarked singleton components those remain intact. The terminal marked SCC requirement excludes all unmarked singleton suffix runs after the last mark.
+
+Consequently after deleting only irrelevant external initial unmarked singleton padding, every remaining run of such singleton components in X,Y has length <=floor(log_2 D), and the number of runs is bounded by the number of significant external components plus the fixed number of SCCs of B plus two. Indeed if there is an unmarked external singleton before the first marked component we have removed it; all remaining unmarked singleton runs have earlier and later marked components as required by the lemma. Consecutive unmarked singletons with no intervening component are one run; splitting by nontrivial unmarked components does not invalidate the bound on each individual run.
+
+This supplies a completely explicit finite search: enumerate all significant SCCs within the size/count bounds, their actual arbitrary port sets and their ordered positions relative to B, interleave bounded singleton runs, and compute the inherited exact signatures. Retain precisely c=C, oddpart(F)=f0 and terminal marked SCC. If a candidate exists, the dyadic exponent difference determines an actual fixed shift and sufficiently large clocks are legal. If no candidate exists, free padding cannot create one. All representatives are real tournaments, not unrestricted integer signature vectors.
+
+This includes arbitrary nontransitive contexts of unbounded nominal order, with a finite reduction rather than an arbitrary enumeration cutoff. It does not provide an efficient algorithm, an internal edit or native guard construction, or a global proof of spectrum completeness. It illuminates why allowing genuinely more complicated exterior graphs around a fixed negative carrier cannot by itself evade the joint count budget.

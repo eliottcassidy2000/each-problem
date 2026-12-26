@@ -1,0 +1,15 @@
+# Exact fixed grid-phase banks for mixed faults, without rereads
+
+For the 184 phases in the [adaptive analysis](https://github.com/eliottcassidy2000/each-problem/commit/c5a1170cfc46a29086d29b578a194ca7fc99abbd), allow queries anywhere in the lattice. For up to h silent errors and s flagged erasures let d=2h+s+1. For d>=2 the exact fixed budget is 2 ceil(23d/2). In particular the budgets for one and two silent errors are exactly 70 and 116. This is not a radius-eight upper bound.
+
+A bank corrects these faults iff its binary signatures have pairwise distance at least d: otherwise erase up to s distinct differing coordinates, then divide the rest between the two possible error patterns. For any single orientation, phases t and t+7 disagree only when the linear form has value t or t+28 mod 46. Those comparisons form two disjoint 23-cycles on residues, one per parity. Every edge needs d observations and each queried site pays into exactly two edges of its own parity. Each parity therefore needs ceil(23d/2) sites.
+
+For attainment, lift a point (u,v) in Z/23² to either specified parity of x+y by adding 23 to x if necessary. In even parity use the 23 points (i,3i); in odd parity use (i,8i). For f=(x+7y,x−7y,y+7x,y−7x), the slopes along those two lines are respectively (22,3,10,19) and (11,14,15,1) modulo 23. Thus f runs bijectively through the physical residues in each parity and any two orientations have distinct slopes even up to sign. Each phase has two positive sites per parity and the unordered separation of their indices is ±14/(slope). Therefore different orientations can share at most one positive in each parity and have distance at least four. Within an orientation, distance is two exactly at translation difference ±7 and otherwise at least four.
+
+For one further unit of distance on those pairs, lift each of these twelve points into BOTH parities:
+(19,19), (19,4), (11,0), (8,15), (0,11), (8,8), (15,15), (0,12), (15,8), (12,0), (4,19), (4,4).
+Their projection in each orientation is D={1,2,5,8,9,11,12,14,15,18,21,22}; D union (D+5) fills all residues modulo 23. Hence the 24 extra sites hit all potentially distance-two comparisons. Use m copies of the 46-site bank for distance 2m; add the 24 sites for distance 2m+1, m>=1. Translate copies by separate multiples of (46,0) to keep sites physically distinct.
+
+Independent comparison of all 16,836 unordered pairs on the base bank gives distance counts 184, 568, 3,832, 12,252 at distances 2,4,6,8. The 24 residual sites distinguish 176 of the closest pairs once and 8 twice. The fixed noiseless optimum (d=1) is left open; the 24 residual sites are not a full decoder. The local adaptive budgets remain 27 for one error and 38–40 for two.
+
+Archive parallels: [mixed faults at a physical seam](https://github.com/eliottcassidy2000/math/commit/59262a3b33a88de659623487e286e754965289b6), [nine-cube fixed bank](https://github.com/eliottcassidy2000/math/commit/cc34b38b89cd8736d901fd16185d616a243a8e03), [cubic gauge banks with physical copies](https://github.com/eliottcassidy2000/math/commit/065ee16355570a52d4239ae6e661df855d3ce119).

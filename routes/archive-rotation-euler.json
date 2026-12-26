@@ -4199,9 +4199,13 @@
     {
       "session": "opus:2026-03-21:S95c",
       "path": "tournaments/march21-s95c-cartan-commutator-score.md"
+    },
+    {
+      "session": "opus:2026-03-21:S96",
+      "path": "tournaments/march21-s96-spectral-zeta-rigidity.md"
     }
   ],
-  "next": "4fd7e4a75aa0500c6bc9ac457b837b1965cf845a",
+  "next": "3eec17bd98a1f74f2816dd973f8a7b662e4449bb",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4222,7 +4226,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S96",
+  "next_session_id": "opus:2026-03-21:S97",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

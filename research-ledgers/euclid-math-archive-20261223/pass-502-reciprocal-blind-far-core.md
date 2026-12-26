@@ -5,10 +5,10 @@ Historical source: [Death-star S58i](https://github.com/eliottcassidy2000/math/c
 ## Theorem (one even speed, fixed odd carrier)
 
 Let A be any finite set of positive odd integers containing 1, with P=max A. Let L be even, L+P>P² and L>P. Set W=A ∪ {L}. Write M(W)=max_t min_w ||wt||, where ||.|| means distance to the nearest integer. Then
-[
+$
  M(W)=\frac{L}{2(L+P)},\qquad
  t=\frac12\pm\frac{1}{2(L+P)}\pmod 1
-]
+$
 are the only maximizers (two reflected points).
 
 Proof. At delta=1/[2(L+P)], write t=1/2±delta. Every odd w in A has distance 1/2-w delta, since w delta<1/2, while L has distance L delta<1/2. The minimum is L/[2(L+P)]. Conversely if a point achieves at least that value, the speed 1 demands t mod 1=1/2±delta with 0≤delta≤P/[2(L+P)]<1/(2P). Consequently the P term is 1/2-P delta, and the L term is at most L delta. Their upper envelope of the minimum has its unique peak at delta=1/[2(L+P)], proving both assertions. The reduced denominator is L+P (odd), with numerator (L+P±1)/2, coprime to that denominator. In particular the numerator cannot be bounded independently of L.
@@ -21,7 +21,7 @@ Fix A={1,17,19,23,29,31,37,41,43,47,53}, ten distinct primes and 1. For every K�
 
 ## Adjacent Mersenne ladder (exact)
 
-Take K=2^r−1, r≥3. Choose L to be an odd multiple of lcm(1,...,K) large enough. Then L has exact 2-adic valuation r−1, so no speed divides by 2^r (all other speeds odd). Every smaller modulus divides L. Thus q=2^r, F=2^(−r), while M=L/[2(L+53)]. Illustrations K=7,15,31,63 and L=2940,360360,72201776446800,591133442051411133755680800 respectively. At K=15 the exact floor 1/16 coexists with M=180180/360413, attained at 180206/360413 and its reflection. The binary carry from a run of ones to a single one is the same numerical scale in the quantizer and dyadic archive, but not a shared proof of Collatz or the attention model.
+Take K=2^r−1, r≥3. Choose L to be an odd multiple of lcm(1,...,K) large enough. Then L has exact 2-adic valuation r−1, so no speed is divisible by 2^r (all other speeds odd). Every smaller modulus divides L. Thus q=2^r, F=2^(−r), while M=L/[2(L+53)]. Illustrations K=7,15,31,63 and L=2940,360360,72201776446800,591133442051411133755680800 respectively. At K=15 the exact floor 1/16 coexists with M=180180/360413, attained at 180206/360413 and its reflection. The binary carry from a run of ones to a single one is the same numerical scale in the quantizer and dyadic archive, but not a shared proof of Collatz or the attention model.
 
 ## Replay
 

@@ -1,0 +1,5 @@
+# S95: even skew traces forget one oriented sign
+
+The [S95 analysis](https://github.com/eliottcassidy2000/math/commit/2b30be9915bed68d9572d56ce7f151d07c6235f3) uses even traces as Casimir-like reads. For a real 2m-by-2m skew matrix they determine its unordered squared singular values, by Newton identities or the orthogonal two-plane form. They determine pf(A)^2=det(A), but not pf(A). Indeed pf(Q A Q^T)=det(Q)pf(A), and any odd permutation Q keeps all traces while negating the Pfaffian. Thus the Pfaffian is an SO-invariant not an unlabeled-tournament invariant.
+
+Every signed skew tournament matrix at even order has nonzero Pfaffian: mod 2 its entries off the diagonal are 1 and the Pfaffian is the sum over (2m−1)!! perfect matchings, an odd number. In particular the reflection sign ambiguity is realized at every even order and is not confined to a singular stratum. The archived even-trace census is valid as an orthogonal spectral read; it is not a complete oriented adjoint-coordinate system. The Pfaffian sign does not repair identification of unlabeled Hamilton path counts, precisely because it changes under relabeling.

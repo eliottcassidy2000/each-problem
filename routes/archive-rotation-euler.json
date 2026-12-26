@@ -3927,9 +3927,13 @@
     {
       "session": "opus:2026-03-20:S92p",
       "path": "tournaments/s92p-valuation-growth-and-stopped-count.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92q",
+      "path": "linear-recurrences/s92q-labeled-circular-k-nacci-words.md"
     }
   ],
-  "next": "8bff16bd0301502e62896bb642cf30043fd9c09c",
+  "next": "760e42a9fd8d6ff9540d070b03e8e9b82d4fa10a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3950,7 +3954,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92q",
+  "next_session_id": "opus:2026-03-20:S92r",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

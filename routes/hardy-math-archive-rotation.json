@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 297,
+  "next_index": 298,
   "completed": [
     {
       "index": 5227,
@@ -2907,6 +2907,12 @@
       "id": "kind-pasteur:2026-03-14:S107g",
       "commit": "4947e7e14a3018e27a020dd4e33e4b629ec77541",
       "path": "research/hardy-s107g-independent-permutation-pair-energy-replay.md"
+    },
+    {
+      "index": 297,
+      "id": "kind-pasteur:2026-03-14:S107h",
+      "commit": "06680f5d6b426ee6ae59cf3f5aeca434ec84fd26",
+      "path": "research/hardy-s107h-tribonacci-trace-dyadic-period.md"
     }
   ],
   "initial_manifest": {

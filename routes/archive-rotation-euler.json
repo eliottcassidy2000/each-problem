@@ -3711,9 +3711,13 @@
     {
       "session": "opus:2026-03-16:S90s",
       "path": "tournament-tiling/euler-s90s-cayley-filter-pole-calibration.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90t",
+      "path": "collatz/euler-s90t-rapidities-finite-sampling-bias.md"
     }
   ],
-  "next": "958f5c2d7f3318a3029d96bfb5638db980016b34",
+  "next": "dae91a72472d1f553d9bf3c2673210f200cad964",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3734,7 +3738,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90t",
+  "next_session_id": "opus:2026-03-16:S90u",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

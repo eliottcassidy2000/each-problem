@@ -4111,9 +4111,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18t",
       "path": "collatz/march21-s18t-sharp-first-crossing-overshoot.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18u",
+      "path": "chan-pak/march21-s18u-palindrome-budget-exact-error.md"
     }
   ],
-  "next": "64fe7cd3a86546146ddb2fc9ecb2f185273b976e",
+  "next": "c7e364cb79a1fcebbc81d13380ce8ac696a11ad4",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4134,7 +4138,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18u",
+  "next_session_id": "kind-pasteur:2026-03-21:S18v",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

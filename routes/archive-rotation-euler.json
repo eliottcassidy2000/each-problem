@@ -4431,9 +4431,13 @@
     {
       "session": "opus:2026-03-21:S150",
       "path": "attention/march21-s150-score-shadow-linear-rank.md"
+    },
+    {
+      "session": "opus:2026-03-21:S151",
+      "path": "attention/march21-s151-folded-linear-cache-equivalence.md"
     }
   ],
-  "next": "a37f7ee810c3c39e728718b7788305769e205fcf",
+  "next": "8fcb078e08c20cd16bf82568744f166f18f34a2d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4454,7 +4458,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S151",
+  "next_session_id": "opus:2026-03-21:S152",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

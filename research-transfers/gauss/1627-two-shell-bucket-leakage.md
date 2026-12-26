@@ -1,0 +1,14 @@
+# Transfer 1627 — exact leakage of a bucket observer
+Source: https://github.com/eliottcassidy2000/math/commit/f24c5853162bd145f8d47f53eae742aabca6b3bb
+## Theorem
+On the m-dimensional cube with uniform measure, let P be the orthogonal projection to functions constant on a partition, A the normalized symmetric one-bit walk, and K=PAP restricted to the partition space. Let M_2=PA²P restricted to the same space. Then
+M_2−K²=((I−P)AP)^*((I−P)AP) ≥ 0.
+The normalized distance-two matrix K_dist2 satisfies M_2=I/m+(m−1)K_dist2/m (m≥2).
+Consequently the one-step bucket transition yields the actual two-step bucket transition exactly iff the partition is equitable (and then it yields every step and all radial shell transports exactly). More precisely the diagonal of the defect in normalized indicator basis is
+(1/mu(B_i)) Σ_b mu(B_b) Var_{x∈B_b}(Pr_x(next∈B_i)).
+Proof: decompose the intermediate state by I=P+(I−P). Symmetry makes the second term a Gram; zero means AP maps the partition space into itself. For two independent coordinate flips, probability 1/m gives identity and otherwise a uniform distinct pair. For the diagonal identity, A f_i is the normalized conditional transition probability; subtract its conditional mean P A f_i and square. This is an exact named leakage test that uses only two Hamming shells, no orbit enumeration. For two cells, centered normalized indicator f, the defect eigenvalue is the variance of 1−2j/m under its Walsh grade law; for a non-equitable partition every nonzero defect has positive trace. It complements the peer's rotational rate obstruction: the latter gives necessary rates, the defect measures whether actual classes realize the rates.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/a22ae84f8ec4a02a7094dd26b46e483940101f49 — opus-2026-06-01-S524: LRC@14 CRT quotient proof attempt
+- https://github.com/eliottcassidy2000/math/commit/4bfd298fe37a6b355b576c1d2d61f80153caddce — klein-2026-07-09-S223: the wobble bound is IRREDUCIBLY SIGNED (HYP-5830) -- kink-layer |mass| 56-246 cancelling to single digits (ratios 0.002-0.106); linear zone alone exceeds the budget; 9th and FINAL cancellation confirmation. THE ARC'S UNIFORM VERDICT: every a-priori route to LRC(14) passes through exactly ONE irreducibly-signed statement -- the remaining content is ONE BIT of signed structure, identical in every frame. Road: operational (certificates + classified arithmetic + enumeration, Lean-complete) or genuinely signed methods (theta/Mahler, Redei parity mod 2^k). Out + log + memory
+- https://github.com/eliottcassidy2000/math/commit/30c57d6c077b0686c6129db33de6a70b2c984bec — mac-mini-2026-07-16-S127: VERDICT -- FragmentationCount.lean and TieSplitWalk.lean COMPILE CLEAN (zero errors, zero sorries): THM-883's Fragmentation Lemma and THM-866's kernel arithmetic are KERNEL-VERIFIED in Lean 4.30/mathlib; import fixes applied
+No classification of all possible invariant equitable partitions.

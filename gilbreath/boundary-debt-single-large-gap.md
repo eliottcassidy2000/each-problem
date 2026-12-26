@@ -6,7 +6,7 @@ In that case the final value is exactly L−sum c_j. Otherwise the apex is at mo
 
 The parity of c_j is the XOR of the original parity bits at k subset-of j in binary (Lucas). Put P=sum_j(c_j mod 2). The sufficient test P≥L−2 uses only the outlying gap magnitude and the other gaps mod 4. At h=2^k the P-register is Hamming weight of the invertible binary Pascal transform on h sites. This shows precisely what extra signal beyond endpoint parity can absorb a single large gap. It is a boundary certificate; the argument does not apply to an interior exceptional gap where multiple transfer columns mix.
 
-Example: the consecutive-prime block ending at starting-prime label 53 in increasing order is read from the opposite end: gaps (8,6,4,6,2,4,6,2,6). It has P=4 and sum c_j=6. A second block starting at 1259 has gaps (18,2,4,6,2,6,4,2,4); here the literal debt is 3 and apex 5 after rescaling (10 before rescaling). Thus actual prime adjacency does not make this boundary certificate automatic.
+Example: the consecutive-prime block starting at 53 in increasing order is read from the opposite end: gaps (8,6,4,6,2,4,6,2,6). It has P=4 and sum c_j=6. A second block starting at 1259 has gaps (18,2,4,6,2,6,4,2,4); here the literal debt is 3 and apex 5 after rescaling (10 before rescaling). Thus actual prime adjacency does not make this boundary certificate automatic.
 
 Replay: sieve primes ≤1200000, slide windows of h+1 gaps with starting prime >5, use both orientations, retain one endpoint gap >6 and all remaining gaps ≤6. At h=8 there are 19 oriented windows, 9 pass the parity-only bound and 10 pass the exact debt bound. At h=16 there is one and it passes both. At h=32 there are none. These are finite counts, not a theorem about the frequency of such windows.
 

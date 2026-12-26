@@ -16,3 +16,11 @@ function val(w){let p=w.length,R=0n,C=Array(p).fill(0n);for(let i=0;i<p;i++)if(w
 let A=Array.from({length:12},(_,i)=>+[0,1,4,6].includes(i)),B=Array.from({length:12},(_,i)=>+[0,1,3,7].includes(i));
 for(let b=0;b<=50;b++){let f=w=>[...Array(b+1).fill(w[0]),...w.slice(1)];let [a,da]=val(f(A)),[c,dc]=val(f(B));if(da!==dc||a-c!==-240n*((1n<<BigInt(b))-1n))throw Error("difference");}
 ```
+
+## Multiple named dilations: exact polynomial and recoverability
+
+Lagrange independently obtained the one-mark affine formula and checked the same pair. The generalization is to let each site i have b_i extra copies, X_i=2^{b_i}. Write δ for the clockwise distance from an original zero i to original one j, and (j,i) for the strictly interior vertices of the reverse clockwise arc. The total weighted numerator contribution of their copied pairs is exactly
+
+    2^(p−δ) · product_{k in (j,i)} X_k · (2X_i−1)(2X_j−1).
+
+Indeed the copied pair can be indexed by source offset s and target offset t, and the exponent after clearing the new period denominator is p−δ+s+b_j−t+Σ_{k in (j,i)} b_k. Summing the two geometric series gives the displayed factors. The run term is 2(2^p product_i X_i−1)R. Thus the entire numerator is a multiaffine polynomial in the X_i. Fixed r named marks require only their 2^r binary-doubling combinations to interpolate the entire r-variable dilation law; invoking higher stretches supplies no new polynomial information. In the all-sites case this polynomial determines the entire labeled word up to complement, from a clean formal decoder: set X_i=X_j=1 and all other X_k=1/2. Subtract the known run term. The factor 2X_k−1 kills every opposite pair involving any other site; if i,j are opposite, their sole directed zero-to-one term is exactly 2 (because the complementary arc contains p−δ−1 interior sites). If they agree, the remaining term is zero. This reads every pair XOR, enough for the word modulo complement. The rational 1/2 substitution is formal interpolation, not a permissible physical shrinking; the underlying physical observations are only X_i=1 or2. This proves complete distinguishability by SOME binary-doubling subset, but the 2^p bank is not an efficient universal recovery algorithm, and does not assert that the p singleton marks suffice.

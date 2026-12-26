@@ -1,0 +1,19 @@
+# Transfer 1155 — first correction to the actual simple metagraph edge count
+Source: https://github.com/eliottcassidy2000/math/commit/edc2bf3b89ea8217546158e7c4d7b1e57747f4e1, S20bx.
+Let V_n=A000568(n), m=binom(n,2), E_n the simple unmerged isomorphism graph (no loops or multiplicity). Then
+    2E_n/(m V_n) = 1 − 2^{−(n−2)} + O(n^12 2^{−2n}).
+In particular the first relative loss is exponential, not the score-neutral central-binomial n^{-1/2} factor.
+
+Proof. For a labeled board T, let D(T) be its simple quotient degree; m−D=L+B where L counts self-loop arcs and B counts duplicate nonloop neighbor arcs beyond the first. The preceding transfer gives E_labeled L/m = 2^{−(n−2)}+O(n^11 2^{−3n}).
+
+If two distinct flips e,f are isomorphic, there is g with g(T^e)=T^f. Thus gT differs from T on exactly the symmetric difference of g(e) and f, size 0 or 2. Also g is nonidentity. A permutation changes orientation-word parity by its sign (verify on transpositions, each flips its own bit and an even number of other bits), so g is even and support s≥3. With notation R=m−O, every allowed mismatch vector has probability 2^{−R}. At distance 0 or 2 there are at most 1+binom(m,2) candidates. For s=3..8 the crossed-coordinate loss is ≥ceil(s/2)(n−s); for s=3 it is exactly 2(n−3), and for s=4 at least 2(n−4). Thus the sum over these supports is O(n^12 2^{−2n}) (indeed s≥5 gives exponential improvement). For s≥9 use R≥s(n−2)/4 from the preceding transfer, and sum the geometric tail (1+m²)∑_{s≥9}(n2^{−(n−2)/4})^s=o(n^12 2^{−2n}). Therefore probability of any duplication is O(n^12 2^{−2n}) and E_labeled B/m is at most this.
+
+Finally the uniform class expectation of a bounded class-invariant function F differs from its uniform labeled expectation by at most 2 E_labeled(|Aut|−1) for |F|≤1: uniform classes are exactly the labeled distribution reweighted by |Aut|/E|Aut|. Every nonidentity automorphism is an even permutation of support≥3, so the same deficiency sum with zero mismatches gives O(n^12 2^{−2n}). Apply to D/m. The uniform class expectation is exactly 2E_n/(mV_n). Done.
+
+Concrete check: n=5,6,7 simple edges 30,290,4086; unweighted sums of physical loop arcs 16,60,328; excess duplicate arcs 44,200,1076. These satisfy 2E=mV−L−B. Short proof above controls the entire asymptotic without assuming independence of the flips.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/0b648e4e31a5856c80afe13027cb210c7de0f9c2 — kps-2026-07-09-S102: hlink mergeSort argmax + wrapping pieces -- LRCMaxgapArgmax.lean (sorry-free): foldl_max_pos_mem (positive foldl max 0 is a list member = the widest-gap extremal witness; maxCircGap>Vmax/7>0 => a real consecutive-diff member) + foldl_max_le (all gaps<=B => maxCircGap<=B; contrapositive = density-floor regime) + free_translate_wrap (wrapping companion to S101 non-wrap; a+g<=2 unnecessary). hlink surface = [foldl argmax DONE]+[zipWith index]+[sorted nothing-between]+[dispatch S101/S102]; remaining = zipWith-index+sortedness. Paper 2604.21187 = methodological (extremal-witness+Lean-cert) inspiration. Lean node + session log
+- https://github.com/eliottcassidy2000/math/commit/48798772b327b30af893829947822d60b72b353c — opus-2026-07-15-S318: close-out -- THM-868 (E8 bridge + Landau corona + climb law + Feit-Thompson face) + HYP-6945 + results INDEX + session log
+- https://github.com/eliottcassidy2000/math/commit/dc2c2928038d2ac2c46d44e5bc7df34644ea08cd — kps-2026-06-22-S37: session-log + memory (three-gap rigidity: Dirichlet-extremal, no spectral gap, two-branch; converged w/ mac-mini S53)
+The peer's face-orbit correction https://github.com/eliottcassidy2000/each-problem/commit/fa0855bfe370f88bbf2c77e611bb7def5e37c44f counts the multigraph before collapsing. The new loss is a real loop loss, while all duplicate and nontrivial stabilizer corrections lie on the next exponential scale. This does not identify the full second coefficient or solve exact simple edge enumeration.

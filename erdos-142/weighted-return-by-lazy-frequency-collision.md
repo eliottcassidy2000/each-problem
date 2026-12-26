@@ -1,0 +1,15 @@
+# Erdős #142: a collision-entropy deadline for the fine-frequency return
+
+The [marked Gram criterion](https://github.com/eliottcassidy2000/each-problem/commit/907639acf6793b4608dc95ceae45131654973427) gives a sufficient return time from one signed basis and an accuracy loss for its physical residuals. A different certificate acts on the original retained frequencies. It uses actual additive collisions modulo the marked modulus, rather than requiring bounded coefficients or a small-rank basis. It does not prove that actual extremizers meet the cutoff.
+
+Let ν be the normalized retained negative weight (sum 1) on frequencies in Z/P. Put D(h)=Σ ν(f)(1−cos(2πfh/P)). Define μ=(1/2)δ_0+(ν+ν⁻)/4 and let C_r=Σ_x μ^{*r}(x)^2 be the collision probability of two independent r-step lazy signed frequency walks. Then for integer H≥1, if (H+1)C_r>1, some 1≤h≤H satisfies
+`D(h) ≤ 2 [1−(((H+1)C_r−1)/H)^(1/(2r))].`
+In particular for 0<ρ<2 it suffices that
+`C_r > 1/(H+1) + (H/(H+1))(1−ρ²/4)^(2r)`
+to obtain D(h)<ρ²/2. Every residue in this computation is the actual retained frequency; the zero atom is necessary to read return to the origin instead of concentration about a shared but nonzero phase.
+
+Proof. The Fourier transform μhat(h)=1−D(h)/2 lies in [0,1]. The transform of μ^{*2r} is μhat(h)^{2r}; its Fourier mass at group element 0 equals C_r by symmetry. The weights 1−|h|/(H+1) for |h|≤H have a nonnegative Fourier kernel, the squared modulus of the geometric sum divided by H+1. Hence their sum against μhat(h)^{2r} is at least (H+1)C_r. The h=0 term is exactly 1, and the weights for the other terms sum to H. Some nonzero h has value at least the resulting average, with symmetry allowing h>0. This gives the assertion. Rational ν allows exact certification of the displayed strict test for rational ρ² by cyclic convolution and cross-multiplication.
+
+More generally, if the r-step distribution places mass ≥1−ε in a set of M residues, C_r≥(1−ε)^2/M by Cauchy–Schwarz. Thus a distribution concentrated on M residues, even with much wider formal sumset, can certify an H of order M provided the second term is sufficiently small. No independence between marked fine frequencies is assumed. This is the same sumset/energy distinction as collision molecular counting, now at the exact modulus, rather than entropy of a formal signed representation. If retained frequencies lie in a subgroup of q residues, one can use C_r≥1/q; this merely recovers the scale of a genuine exact period.
+
+In the [negative-spectrum bound](https://github.com/eliottcassidy2000/each-problem/commit/5946e9f788eadd63455c935847976d50928cc8ef), the retained part of T(h)+T(−h) is 2P²W D(h). The sufficient test above therefore gives ≤P²Wρ²+4P²V for the entire two-shift read, with the same discarded mass V and no small-residual aperture assumption. The remaining geometric constraints (physical deadline and freshness) still apply. We have not bounded C_r for an actual near-extremizer bank, obtained a common cheap cover, or proved either [signed mean](https://github.com/0thernes/erdos-142-frontier-dossier/issues/5).

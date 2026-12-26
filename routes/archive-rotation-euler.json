@@ -3739,9 +3739,17 @@
     {
       "session": "opus:2026-03-16:S90z",
       "path": "abstract-algebra/euler-s90z-cayley-resolution-window.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-17:s116n3",
+      "path": "tournament-tiling/euler-s116n33-single-back-arc-formula-audit.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-17:S116n33",
+      "path": "tournament-tiling/euler-s116n33-single-back-arc-formula-audit.md"
     }
   ],
-  "next": "agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md",
+  "next": "a5f2fd9604248f88187fa86829440e045ef15e19",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3762,7 +3770,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-17:s116n3",
+  "next_session_id": "opus:2026-03-17:S74",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

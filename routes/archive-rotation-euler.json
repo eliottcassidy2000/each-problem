@@ -4307,9 +4307,13 @@
     {
       "session": "opus:2026-03-21:S119",
       "path": "recurrences/march21-s119-renewal-entropy-versus-unused-code.md"
+    },
+    {
+      "session": "opus:2026-03-21:S120",
+      "path": "tournaments/march21-s120-stirling-crossing-at-eight.md"
     }
   ],
-  "next": "2a998dfa1c9f4a542649e1aea98a61468e4658a2",
+  "next": "1ba5093ef9ee87fe90ab878def344eb4a647d922",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4330,7 +4334,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S120",
+  "next_session_id": "opus:2026-03-21:S121",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

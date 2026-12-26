@@ -4283,9 +4283,17 @@
     {
       "session": "opus:2026-03-21:S114",
       "path": "tournaments/march21-s114-surprise-prime-cancels.md"
+    },
+    {
+      "session": "opus:2026-03-21:S114b",
+      "path": "tournaments/march21-s114b-s115-label-averaging.md"
+    },
+    {
+      "session": "opus:2026-03-21:S115",
+      "path": "tournaments/march21-s114b-s115-label-averaging.md"
     }
   ],
-  "next": "97639d4ed3960db5dba68e2b654837f78eaa9bce",
+  "next": "c6814dea8abefeb3f3703d664b4d48a88343a9aa",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4306,7 +4314,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S114b",
+  "next_session_id": "opus:2026-03-21:S116",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

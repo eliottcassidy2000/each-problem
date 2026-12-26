@@ -91,3 +91,7 @@ if(cases!==6138||steps!==67578)throw Error("census");
 ## Missing step
 
 The required core range is exponentially larger than a fixed core, and one cannot transfer the theorem to a fixed a by conditioning after all its bits have been used. The proof isolates exactly the finite-prefix budget needed for the Gaussian first-height clock. A plausible next test is the conditional physical suffix after selecting an atypical core by a first-passage constraint; it needs extra arithmetic, not another independent draw.
+
+## Prior-source credit
+
+The Gaussian first-passage constants and CLT were previously obtained for the historical Pell-marked growing-rung two-square join in [collatz-pell-growing-rung-gaussian-first-drop.md](https://github.com/eliottcassidy2000/math/blob/9b4e1d914b0c90a34822b44105ba7215e0e34c90/research/collatz-pell-growing-rung-gaussian-first-drop.md). The new contribution of this note is transfer to every ordinary odd-core family, the sufficient finite-prefix bit budget with vanishing TV, and the uniform exact physical affine error. That distinction was also recorded in the original Slack report. The constants are not claimed new.

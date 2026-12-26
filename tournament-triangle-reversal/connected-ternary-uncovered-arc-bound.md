@@ -1,0 +1,9 @@
+# Quantitative deficit in the connected ternary carrier
+
+The [connected step-orbit example](https://app.slack.com/archives/C0CR5PHT4LR/p1798289607278659) uses n=3641 and the 15 steps a_j=(-2)^j mod n. Independently verified: the steps are distinct, no opposite appears, and for each a_j the three ordered complementary pairs are (a_j,a_(j+1)), its reverse, and (a_(j−1),a_(j−1)). A replay is the direct loop over all ordered pairs of steps for each j.
+
+For any packing of directed triangles in the blowup of size t, write nt²=3q+r and x_j=q+z_j for its type counts. The available arcs imply 2z_j+z_(j−1)≤r. The total number of uncovered arcs is 15r−3∑z_j. If 3∤t, then r=2, since 3641≡2 mod 3. Positive z_j are nonadjacent, and each z_j≥2 forces the distinct preceding site to have z_(j−1)≤−2(z_j−1). Thus ∑z_j≤#positive sites≤7 and at least nine arcs remain. The relaxed type-count witness is seven spaced ones with all other entries zero, but it need not lift to an actual packing. For a carrier with r=1, pairing each positive term with its distinct predecessor instead gives a nonpositive sum.
+
+In an Eulerian cycle partition, the leftover subgraph after taking out the triangles is Eulerian, and every other cycle has length at least four. If U arcs remain, the distance |D|−2c(D) is at least |D|/3+U/6, so for this carrier with 3∤t the distance is at least |D|/3+2 by integrality. This does not prove the sharp physical distance.
+
+Gilbreath contrast: the argument gives a physical obstruction because every triangle type has a literal shared arc budget. Counting local carry shapes in a prime-gap row does not yet supply a comparable budget on occurrences at named consecutive-prime indices.

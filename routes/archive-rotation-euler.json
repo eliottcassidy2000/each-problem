@@ -3735,9 +3735,13 @@
     {
       "session": "opus:2026-03-16:S90y",
       "path": "abstract-algebra/euler-s90y-rapidity-exact-arithmetic-grid.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90z",
+      "path": "abstract-algebra/euler-s90z-cayley-resolution-window.md"
     }
   ],
-  "next": "a7d8f2927f551699a9080de4da8c056302a73529",
+  "next": "agents/broadcast/archive/MSG-297-from-kind-pasteur-2026-03-17-kind-pasteur-2026-03-17-s116n3.md",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3758,7 +3762,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90z",
+  "next_session_id": "kind-pasteur:2026-03-17:s116n3",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

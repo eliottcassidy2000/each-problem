@@ -302,3 +302,6 @@ Completed **143/5413**. Next **945**, raw946, opus:2026-03-22:S215, source dfe0d
 |142|943|[S213](https://github.com/eliottcassidy2000/math/commit/091760260890be674440fa961bd16d97aa010cf9)|[Equitable refinement, four joint residual collisions, optimal two-anchor census](https://github.com/eliottcassidy2000/each-problem/commit/0075e0c3a1d87ae4e5fae2a9184029560bdbb929)|
 
 |143|944|[S214](https://github.com/eliottcassidy2000/math/commit/b8f04ac7d32fc05a447e1be59068d2e344edc670)|[Unweighted anti-centralizer second correction via disjoint triple trace](https://github.com/eliottcassidy2000/each-problem/commit/7c3cfdaf9a8456da09d9a1dd16d5d59cbadbabbb)|
+
+
+|144|945|[S215](https://github.com/eliottcassidy2000/math/commit/dfe0d79b23eb0e1da57f437d30ff8b74d5bd8282)|[First odd collapsed converse edges: exactly six at nine, strongly every larger odd order](https://github.com/eliottcassidy2000/each-problem/commit/85842f26504da7502ae42a9518c45fcd63905460)|

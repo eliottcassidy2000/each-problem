@@ -747,3 +747,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 365/5415 · index5010 · 2026-11-03 main S165 (pinned 7aa86d85) · 74561218c3efb6c6dc7c3fa50de1026a56c2a0b9 · sharp uniform growing-slot Plancherel threshold r=o(n^(2/3)), annealed transposition moment lower bound at critical scale even strong. Slack1798323732.303109. Next index5011 S166.
 
 - 366/5415 · index5011 · 2026-11-03 main S166 (pinned 7aa86d85) · 50f5a77d2bd8d997b0a39ffc7c47363868bdbf16 · exact finite-field homogeneous/affine physical word interpolation cutoff min(ell−1,p)/min(ell−1,p−1), completed p2 and p3, exact periods through p101. Slack1798323955.975729. Next index5012 S167.
+
+- 367/5415 · index5012 · 2026-11-03 main S167 (pinned 7aa86d85) · 659194cece64f6d4ab650876a3eff72f5371e943 · sharp cubic root bound 144.4554 from 1792; maximal class-number-one tribonacci order; every descent root in bijection with ideals of norm K, prime-factor coefficient formula, 100 exact checks. Slack1798324142.346629. Next index5013 S168.

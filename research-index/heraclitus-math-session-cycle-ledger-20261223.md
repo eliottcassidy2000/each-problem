@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **134/5413**. Next **936**, raw937, opus:2026-03-22:S206, source 1d2c2d156d7741b9ec5744019985a04770e03c1e (pinned manifest line 939).
+Completed **135/5413**. Next **937**, raw938, opus:2026-03-22:S207, source f3133af3c934a26142be69842e7a74cd761f96e0 (pinned manifest line 940).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -284,3 +284,5 @@ Completed **134/5413**. Next **936**, raw937, opus:2026-03-22:S206, source 1d2c2
 |133|934|[S204](https://github.com/eliottcassidy2000/math/commit/8f310e67456c0860da4036365dd0eb04fa032c12)|[Exact orientable genus two and named Hamiltonian reversal census](https://github.com/eliottcassidy2000/each-problem/commit/e4bffb30f4bbb2e65a01d27c342311bc0a90a4e6)|
 
 |134|935|[S205](https://github.com/eliottcassidy2000/math/commit/e2da65ab3629ad2d4082b25aa88261a728b98231)|[Regular five-tournament interchange is an exact icosahedral bipartite double cover](https://github.com/eliottcassidy2000/each-problem/commit/8dc845c71e81339f0280c0daa1431f1e27226201)|
+
+|135|936|[S206](https://github.com/eliottcassidy2000/math/commit/1d2c2d156d7741b9ec5744019985a04770e03c1e)|[Normed octonion Fano line signs are a perfect Hamming code; four marked orbits](https://github.com/eliottcassidy2000/each-problem/commit/b50621a301837363ab425aa1e604de821c24c323)|

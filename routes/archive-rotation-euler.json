@@ -4103,9 +4103,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18r",
       "path": "collatz/march21-s18r-primitive-root-density-audit.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18s",
+      "path": "collatz/march21-s18s-landing-density-boundary-audit.md"
     }
   ],
-  "next": "a9192358c7d7bfd883d3c08916532a67ba38e6fd",
+  "next": "7cfc68e242ae32399c4830d5034ce5849ad9f30d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4126,7 +4130,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18s",
+  "next_session_id": "kind-pasteur:2026-03-21:S18t",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

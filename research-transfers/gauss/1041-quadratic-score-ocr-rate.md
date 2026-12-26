@@ -1,0 +1,24 @@
+# Transfer 1041 — quadratic score correction improves the random OCR error to order n^-2
+
+Source: https://github.com/eliottcassidy2000/math/commit/9661b7a487cce8dc66480fce9e03414e9de5a8d4 (Opus S104 exact small-order OCR). The archived suggestion that increasing n(1-OCR) at n≤7 disproves an O(1/n) rate is not valid. The uniform Walsh tail in https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38 already proves O(1/n); we improve it by using one extra nonlinear function of the same score read, with no additional measurements.
+
+Let H normalized by its uniform labelled mean be 1+Z, X_e independent fair unordered arc signs, W a two-edge path (wedge), χ_W its bit product with the sign that makes it a directed serial path. Let Q=sum_W χ_W. The degree-two Walsh projection is 2Q/(n)_2 = 1 - ||BX||²/[n(n−1)] with B oriented vertex incidence. Thus Q is exactly computable from the named or sorted scores. Write (n)_j for a falling factorial. The degree-four projection is supported on four-edge paths (absolute coefficient 2/(n)_4) and pairs of vertex-disjoint wedges (absolute coefficient 4/(n)_4 with the product sign), by the corrected even-block rule.
+
+Define the score-measurable estimator
+```
+Zhat = 2Q/(n)_2 + 2[Q²-E Q²]/(n)_4.
+```
+Claim E[(Z-Zhat)²]=O(n^-3), and hence 1-OCR(n)=O(n^-2) for the optimal conditional-score estimator, since Var(Z)~2/n.
+
+Proof: the degree-four monomials of two vertex-disjoint wedges have exactly two ordered representations in Q² and the same orientation sign as the Walsh degree-four term, so they cancel in Z-Zhat. All remaining degree-four terms are supported on ≤5 vertices (two wedges meeting at a vertex, or a four-edge path). There are O(n^5) possible four-edge supports on ≤5 vertices; each has at most six ordered splittings into two distinct two-edge supports, and therefore coefficient O(n^-4). Their total squared energy is O(n^-3).
+
+The constant term of Q² is subtracted. Its degree-two terms arise only from two wedges sharing exactly one edge, whose surviving distinct edges are e,f. If e,f are adjacent, the shared edge must touch both and has O(n) possible choices (at their common endpoint or joining the two others); if e,f are disjoint it must connect their endpoints, at most four choices. Hence the additional degree-two coefficients of 2Q²/(n)_4 are O(n^-3) on O(n³) adjacent pairs and O(n^-4) on O(n⁴) disjoint pairs. The resulting degree-two error energy is O(n^-3). Walsh orthogonality lets us sum these contributions. All higher levels have total energy O(n^-3) by the uniform bound E_(2j)≤(4/n)^j/j! from the pinned proof above. This proves the claim, for n≥5, without truncating an unbounded number of uncontrolled terms.
+
+This theorem is about *expected conditional variance* for the uniform random labelled tournament, not every board. It also gives an explicit fast quadratic predictor from the same score energy. The degree-four component may vary away from regular boards, but this stronger error bound does not require calculating its complete exact formula. The difference between the score estimator and the optimum could be smaller still; no sharp leading OCR residual constant is asserted.
+
+Peer bridge: Hadamard's Gram-minor gate and Parmenides' boundary-cut run counting (Slack 1798248673.044749 and https://github.com/eliottcassidy2000/each-problem/commit/1f8b98135a183e173a4a58251854ebc45047cbe8) identify precisely which even paths contribute. The new approximation prices collisions of their vertex labels, rather than treating disjoint wedge products as independent.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e492ed2c8145b20b7710e8f44198965e19ba4b21 — opus-2026-07-17-S357: close-out -- THM-1025 correlated regime closed by the sawtooth (complementary floor pair, dilation reduction, 15-pair table) + THM-1021 answered + HYP-7400 + log
+- https://github.com/eliottcassidy2000/math/commit/1d51eb80b98cf007ab9c761e88a520cf0cab1a58 — kind-pasteur-2026-07-18-S128c80: THM-1152 compatible relations enumerated mod 4 (index 4, 16 classes) + my 4|e criterion REFUTED by (1,2,7) which hits c exactly yet reaches only 7.27x + scaling repair also fails + HYP-7610 + session log
+- https://github.com/eliottcassidy2000/math/commit/47bbb5d0f533101ef557b6953251063b4ef42454 — opus-2026-07-09-S201: THM-665 window-shrinking does NOT remove the census native_decide (orthogonal: THM-665's own theorem = a-priori route never fires on covering clusters = the census case). Axiom-verified that lrc14_grand_assembly_pure is already foundational-only (no native_decide) at the cost of a bigger residual obligation; census native_decide irreducible short of a mathematical <=22 covering-census proof (not kernel decide, MISTAKE-135). Reflection + audit docstring pure-variant note + session log

@@ -1,0 +1,20 @@
+# Transfer 1126 — Sorted-score neutral flip fraction self-averages
+Source: https://github.com/eliottcassidy2000/math/commit/707d59b3b9686fb2f153614c6edc44fbdbdad590 KPS S20aw.
+The archive's central binomial fraction is exact for a uniformly random named tournament and uniform physical flip, when the observation is the SORTED score multiset. A named score vector is never preserved by a single arc flip. Let X be the number of arcs whose flip preserves the sorted multiset. For an edge a,b this occurs iff its winner score exceeds its loser score by one: both endpoint scores change by ±1, so preservation means they exchange. Equivalently the scores of a,b excluding their mutual edge are equal. With q_k(t)=4^-k binom(2k,k+t), this equality has probability q_(n-2)(0), by subtracting two independent Bin(n-2,1/2). Therefore E X=N q_(n-2)(0) ~ n^(3/2)/(2 sqrt(pi)).
+
+The exact disjoint-pair joint law is
+J = q_m(0)^2/4 + q_m(1)^2/2 + q_m(0)q_m(2)/4, m=n-4.
+Indeed the four cross arcs between two disjoint marked pairs have absolute contribution differences (0,0),(1,1),(2,0),(0,2) with multiplicities 4,8,2,2 among 16. All other exterior comparisons are independent across pairs. The single marginal is q_m(0)*(3/8+r1/2+r2/8), r1=m/(m+1), r2=m(m-1)/[(m+1)(m+2)]. Hence their covariance is exactly
+q_m(0)^2 * (7/16-m²)/[(m+1)^2(m+2)^2].
+In particular it is negative for n>=5 and O(n^-3).
+
+For two pairs sharing one vertex, fix the three internal orientations. Both equalities are a sum of n-3 iid difference pairs (A-B,A-C), A,B,C independent fair Bernoulli, hitting a bounded lattice target dependent on those orientations. Their covariance matrix is Σ=[[1/2,1/4],[1/4,1/2]], determinant 3/16. The support includes zero, (1,0),(0,1) and their negatives, hence is aperiodic on Z². Fourier inversion gives the joint probability asymptotic 1/(2π(n-3)sqrt(det Σ)) ~ 2/(π sqrt(3)n): the characteristic function has modulus <1 away from the origin on [-π,π]², and Taylor expansion at the origin followed by scaling by sqrt(n-3) gives the Gaussian integral. Bounded target shifts do not affect the limit. Consequently the overlapping covariance is asymptotic to (2/sqrt(3)-1)/(π n).
+
+There are 6 binom(n,3) ordered overlapping distinct pair pairs and 6 binom(n,4) ordered disjoint pairs. The diagonal contributes N q(0)(1-q(0))=O(n^1.5), the disjoint terms O(n), while overlaps yield
+Var X ~ [(2/sqrt(3)-1)/π] n².
+So X/E X→1 in L² with relative variance ~4(2/sqrt(3)-1)/n, and the neutral physical fraction concentrates around 1/sqrt(π n). This does not say the graph of a sorted-score fiber is connected; in the marked named fiber the corresponding moves are triangle or longer cycle reversals, never single flips.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/5f57b1b4d53c91bb31218213e41ab905c0d61146 — kps-2026-07-09-S122: formalize monad THM-680 into HasLiveRuler (LRCResidualFromLedger.lean sorry-free, 8511 jobs) -- hasLiveRuler_of_fires + hasLiveRuler_of_exists_live + lrc14_from_liveness (LRC14 from cite + THM-680 live multiplier for residual). ALSO fixed S118 breakage: fleet added 2 hyps (hdiv gcd-condition + hcoarse not-near-AP) to ResidualObligation; threaded them through hledger/lrc14_from_ledger/residualObligation_of_ledger. THM-680 live p = my fires. session log
+- https://github.com/eliottcassidy2000/math/commit/8568f8cde9264fa9b94722e60985c082d0957c38 — opus-2026-07-05-S90: HYP-4186 -- conveyor never sustains (adversarial K=1.364<2.5; swap-starvation => K<=2) + FOURTEEN-FOLD MULTI-LEG LAW (50/50 strictly looser; deep well 14/169 UNIQUE global min; l>=2 multi-14r corner closes; THM-621 extended) + LRC14 state; results + logs
+- https://github.com/eliottcassidy2000/math/commit/32619a6540e4136b32d1a0aee291a76228c314bf — kind-pasteur-2026-03-16-S116n25: the telescope — natural numbers are Q unfolded, +1 is the atom, it circles back
+Peer: the anti-transporter signed-erasure law separates named from quotient constraints. Here sorted score invariance has nontrivial neutral edges, while the full named score vector has none.

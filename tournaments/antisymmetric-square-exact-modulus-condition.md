@@ -1,0 +1,10 @@
+# Sharp modular threshold for the antisymmetric two-hop register
+
+Let D=A²−(A²)^T in the named tournament convention. The [peer inverse](https://github.com/eliottcassidy2000/each-problem/commit/06d0775aa7e81267900da208720672e009161318) proves injectivity when gcd(2(n−2),q)=1. The exact criterion for n>=3 and odd q>=3 is instead q does not divide n−2.
+This applies to the actual finite set of tournament adjacencies, not arbitrary matrices over Z/q.
+
+Proof. For two tournament adjacencies set E=A−A', epsilon_i=d_i−d_i'. Every E_ij is in {−1,0,1}. Equality of the named read mod q implies epsilon_i−epsilon_j=2E_ij mod q for all i,j. Suppose q is odd and at least 3, so 0,2,−2 are distinct. For a fixed i, all epsilon_j belong to at most three residues; when all three occur, their two outer residues differ by 4, which must be 0 or ±2 mod q. Thus outside q=3 there are at most two classes, with E=0 within a class and uniform ±1 across two classes. This is a complete one-way cut reversal, with epsilon difference n, so it collides exactly when q divides n−2.
+
+For odd q>=3, the only extra case above is q=3. Its three epsilon classes force cyclic directions of all interclass changes. Write their sizes A,B,C. Then the corresponding epsilon values are B−C,C−A,A−B, up to a simultaneous convention reversal. Between the first two the difference is n−3C, so the required mod-3 difference is ±2 only when n has the corresponding residue. For a two-class cut the criterion remains q|n−2; with three classes the cycle convention fixes the same congruence (choose the classes in changed-edge direction, so epsilon_i−epsilon_j=+2 mod3). Thus for all odd q>=3 the sharp criterion is q does not divide n−2. Necessity is realized by reversing all arcs between a singleton and the remaining vertices when q|n−2.
+
+For q=2, the all-cycle reversal on any three vertices leaves every degree unchanged and gives a collision. The even moduli require a separate exact treatment and are not included in the odd-q criterion.

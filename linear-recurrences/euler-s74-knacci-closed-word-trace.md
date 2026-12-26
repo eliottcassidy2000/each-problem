@@ -1,0 +1,7 @@
+# S74: literal word counts behind the k-nacci trace
+
+The [S74 audit](https://github.com/eliottcassidy2000/math/commit/a5f2fd9604248f88187fa86829440e045ef15e19) distinguishes the Riemann values ζ(−3)=1/120 and ζ(−5)=−1/252 from the tribonacci traces 7 and 21. Here is a closed-word interpretation that needs neither spectral zeta nor a tournament analogy.
+
+Use states 0,...,k−1 for the length of the current run of zeros. A 1 sends every state to 0; a 0 increases the state by one unless it would reach k. The adjacency matrix of these two transitions has characteristic polynomial x^k−x^(k−1)−...−1 (expand the Hessenberg determinant or use an eigenvector recurrence). Its trace at power r counts length-r binary words with indexed positions that avoid k consecutive zeros in the periodic repetition. Every accepted periodic word contains a 1, which determines the whole state itinerary uniquely; the all-zero word is never accepted, even when r<k. These are indexed cyclic words, not necklaces.
+
+For k=3 and r=3 this gives all seven nonzero words. For r=5 it gives 21: with two ones, the five words with those ones adjacent are forbidden; with one or zero ones all six words fail; every word with at least three ones survives. This identifies both numbers as literal automaton counts. It gives no obstruction to a tournament Hamilton value and no restriction on the physical signs in Gilbreath's array.

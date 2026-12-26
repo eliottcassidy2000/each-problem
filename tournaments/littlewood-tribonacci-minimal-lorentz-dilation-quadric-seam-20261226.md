@@ -1,0 +1,60 @@
+# When the three-state transfer really admits a Lorentz dilation
+
+Transfer 875/5413, index611/raw612: [Opus March 16 S90y](https://github.com/eliottcassidy2000/math/commit/2be513d3d3b3aab90b85c76af0f7b88f3f681872). The rapidity identity on the scalar Cayley line is real mathematics; its assertion that the tournament transfer is a Lorentz boost and forbids H=7 or 21 is not. There is instead a sharp **4/5/6-dimensional extension theorem**, with the genuine unscaled Lorentz seams at exactly x=1±sqrt(2).
+
+## Model and statements
+
+Take M_x=[[1,2x,0],[0,0,1],[1,x,0]], x nonzero real, with characteristic polynomial p_x(z)=z^3-z^2-xz-x and determinant x. It is cyclic: the columns e_3,M_x e_3,M_x^2 e_3 have determinant of magnitude 2|x|. Thus it is similar to the companion C_x=[[0,0,x],[1,0,x],[0,1,1]], multiplication by z on the cubic quotient. We call a dilation an injective linear identification of its 3-space with an invariant subspace of an invertible ambient linear map P admitting a nondegenerate real symmetric form J with P^T J P=cJ. The factor c is positive; c=1 means unscaled isometry. This is an exact algebraic notion, not a physical identification. A Lorentz dilation means one of the two signature indices of J is exactly one.
+
+1. On the original 3-space there is no nondegenerate real conformal form for any nonzero real x, allowing arbitrary positive c.
+2. For **unscaled** isometry the minimum dilation dimension is 6 except at x=1±sqrt(2), where it is 4 and Lorentz signature is attainable. At all other x no unscaled Lorentz dilation exists in any dimension.
+3. Allow c to depend on x. Except the discriminant branches x=(11±5sqrt(5))/2, minimum dimension is 4; on the branches it increases to 5. A Lorentz conformal dilation of any dimension exists iff p_x has a nonreal pair, i.e. 4x(x²−11x−1)<0. In that case dimension 4 suffices.
+4. For two different nonzero real x, if the embedded 3-space and ambient form must be the same (the ambient maps and scales may differ), dimension **6** is always necessary and sufficient. No common Lorentz geometry exists. The moving 4D choice cannot be made into one common 4D model.
+
+## 1. Nondegenerate and unscaled tests
+
+If S is nonsingular and M^T S M=cS, then M is similar to cM^(-T). Since tr M=1 and tr M^(-1)=-1 from its characteristic polynomial, c=-1; taking determinants forces x²=c³=-1. Thus there is no real x. Over C the two exceptional parameters x=±i do work with c=-1: the factorization is (z+x)(z²-(1+x)z-1), distinct roots, the singleton squares to -1 and the other two multiply to -1. Pairing the two latter eigenspaces and giving the singleton a nonzero self pairing produces a nonsingular complex symmetric form. These are precisely the Cayley quarter-turn fixed points, but not real Lorentz boosts.
+
+For the unscaled invariant form on the companion, write S symmetric entries a,b,d on its first row, e,f on second, g on third. Solving C^T S C=S gives e=g=a, f=b, d=0, a=(1-x)b, and (1+2x-x²)b=0. The calculation uses x!=0: the (1,3) equation gives d=x(a+b)+b; (3,3) gives 0=x(a+b)+d+b, whence d=0; (2,3) gives b=xb+a. Thus all invariant forms are zero except at x=1±sqrt2, when they are scalar multiples of
+
+S_x = [[1-x,1,0],[1,1-x,1],[0,1,1-x]].
+
+At either seam this matrix has rank two and is semidefinite (eigenvalues 1-x+sqrt2,1-x,1-x-sqrt2). It factors through the quotient pair and its radical is the real x-eigenline. The characteristic factorization there is (z-x)(z²-(1-x)z+1). The two other eigenvalues are e^(±3pi i/4) at the positive seam or e^(±pi i/4) at the negative seam.
+
+General dimension obstruction: for a 3-dimensional invariant subspace U with restriction rank r, its radical has dimension 3-r and injects, via J, into (ambient/U)*. Thus dim ambient >=6-r. In the generic unscaled case U is totally isotropic of dimension 3, forcing both signature indices >=3. The split extension diag(C,C^(-T)) with block form [[0,I],[I,0]] realizes dimension 6. At a seam take the real two-dimensional rotation block and the scalar eigenvalue x on a null line of a new two-dimensional hyperbolic plane; extend by reciprocal x^-1 on the other null line. This gives dimension 4 and signature (3,1) up to overall sign, as required by the lower bound. At x=1+sqrt2 the positive boost has rapidity log(1+sqrt2)=asinh(1), with cosh=sqrt2 and sinh=1; the spatial rotation angle is 3pi/4. At x=1-sqrt2 the null multipliers are negative (time-reversing). This connects to the earlier [exact conjugate-mode stability threshold](https://github.com/eliottcassidy2000/each-problem/commit/63df16533e528f1abd01d2895c8903d7d383f841), not to a forbidden Hamilton count.
+
+## 2. Moving conformal factor and the branch-point dimension jump
+
+For each real x!=0 choose the real root t whose complementary pair is either conjugate nonreal or two real roots of the same sign. Such t always exists: for x>0 there is a root t>1 and the other two (when real) are negative by their sum 1-t and positive product; for x<0 there is a root -1<t<0 and the other two (when real) are positive. Set s=1-t, c=x/t>0. The complementary quadratic is h(z)=z²-sz+c, since x=t²(t-1)/(t+1). Define
+
+L = [[1,0,-c],[0,1,s]],  D=[[0,-c],[1,s]],  J_2=[[1,s/2],[s/2,c]].
+
+L is the projection modulo h. Directly LC=DL and D^T J_2 D=c J_2, by multiplying two matrices. Thus S=L^T J_2 L is a conformal quadratic read, nondegenerate on the pair exactly when s²!=4c. Its signature on the pair is definite for s²<4c (conjugate pair) and split for s²>4c (two distinct real roots). In either case rank two, and dim>=4 by the first section.
+
+The real t factor and h are coprime (including on the repeated-root branches). CRT gives an injection into the extension D ⊕ diag(t,c/t), by v↦(Lv,v(t),0) in coefficient coordinates, preserving J_2 ⊕ [[0,1],[1,0]] conformally. This is dimension4, signature (3,1) in the complex chamber and (2,2) in the all-real chamber. In the real simple chamber no positive conformal scale gives a rank-two semidefinite form: opposite eigenspaces cannot have equal absolute value (substituting a pair lambda,-lambda into p would force x=0), and every nonzero off-diagonal invariant pairing is between reciprocal scaled eigenvalues, producing a split form. A rank-two split restriction with a one-dimensional radical gives a two-dimensional totally isotropic subspace; rank<=1 also gives radical dimension>=2. Thus not even a higher-dimensional index-one form can realize the all-real chamber.
+
+At a discriminant branch the roots are a double lambda solving lambda²+lambda-1=0 and t=1-2lambda, opposite signs. The cyclic companion's double block has a size-two Jordan block. A positive c can pair it only internally (scale lambda²), or pair the simple line to itself (scale t²). There cannot be a pairing across opposite-sign eigenspaces; lambda²!=t². On the double block with scale lambda² the normalized Jordan block I+N has only rank-one symmetric invariant forms (solve the 2x2 equations). Therefore maximum rank is one and dimension>=5. Take c=t², pair the entire double block D with cD^(-T) via the split form, and retain the t line with its own squared norm. This realizes 5 and signature (3,2) up to reversal. The index-one impossibility follows from radical dimension>=2. The two branch points are x=(11±5sqrt5)/2; x=0 is singular and cannot restrict an invertible conformal map to an invariant finite-dimensional subspace.
+
+This gives the exact 4→5→4 chamber pattern for a moving scale, not the claimed physical transition. In the complex chamber the scale-normalized transformation has two null multipliers t/sqrt(c),sqrt(c)/t and an elliptic pair; its normalized real eigenvalue cannot have modulus one since t²=c would imply x=t³, then p_x(t)=-t²-t^4=0.
+
+## 3. Two distinct parameters require a totally isotropic common carrier
+
+Here use the actual source's M_x, rather than changing bases independently with x. Any common restriction S on the embedded 3-space would satisfy M_x^T S M_x=c_x S and M_y^T S M_y=c_y S. Rank three is already excluded. A nonzero rank-one or rank-two form has a proper nontrivial radical, invariant under both matrices.
+
+But M_x and M_y have no common invariant line or plane when x!=y and xy!=0. If u spans a common invariant line, subtract the two eigen-equations: difference is (x-y)u_2(2,0,1). When u_2!=0 this would make u parallel (2,0,1), contradiction. When u_2=0 the actual action sends (u_1,0,u_3) to (u_1,u_3,u_1), and an eigenvector must have u_3=u_1=0. A common invariant plane would give a common eigenline for the transpose. Here the difference is (x-y)(2u_1+u_3)e_2. If nonzero, u is parallel e_2 but M_x^T e_2=e_3. If zero, the image is (u_1+u_3,0,u_2); invertibility forces u_2=u_3=u_1=0. Hence no proper common invariant subspace.
+
+It follows S=0, the common carrier is totally isotropic of dimension3, and any common dilation has ambient dimension at least6, with both signature indices >=3. The same split form and common first-coordinate subspace work for the entire family via diag(M_x,M_x^(-T)), with c=1, proving sharpness even for arbitrarily many parameters. This resolves the important distinction between a separate realization of an individual transfer and a shared geometric action of a varying transfer family.
+
+## Replay and scope
+
+Independent integer-cleared linear system (six symmetric coordinates) checks at all x=a/b with -60<=a<=60 nonzero, 1<=b<=40: 4800 matrices have no unscaled invariant forms, as predicted. Independently take t=a/b with -b<a<0 or b<a<=3b, b=1..40, x=t²(t-1)/(t+1), c=t(t-1)/(t+1). 2420 exact systems have one-dimensional conformal-form kernel. The literal pullback L^T J_2 L independently checks at all these 2420 parameters: every invariant equation vanishes exactly and rank is two. Irrational seams and branches follow from the symbolic calculations, not the rational scan. The negative and positive discriminant values are handled explicitly.
+
+The scalar original Cayley identity Q(tanh w)=e^(2w) and hyperbolic addition hold on the real interval. But Q's finite Mobius group generated with negation is dihedral (reflection conjugates Q to Q^(-1)), not Z4×Z2 and not the real continuous boost group. All finite real positive boosts have infinite order unless trivial. On the unit circle Q(e^(i theta))=i cot(theta/2), hence the complex rapidities of the nontrivial fifth roots have real parts (1/2)log|cot(theta/2)| and imaginary parts ±pi/4 modulo i pi, not merely i pi/5. The source's floating equality test incorrectly assigns infinite rapidities to some nontrivial roots. The scalar identity cannot impose constraints on H; the present dimension result belongs only to the explicit transfer family.
+
+Archive lenses:
+* [S116b rapidity lens](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/04-computation/rapidity_lens_s116b.py) distinguishes the additive scalar parameter from the extra matrix action (now audited).
+* [S116d cross-domain squeeze patterns](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/04-computation/cross_domain_patterns_s116d.py) supplies a motivation for asking for a common invariant form, which actually fails.
+* [S112 twist experiment](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/05-knowledge/results/twist_s112.out) treats the extra state as a time register; the radical and its reciprocal line give an exact alternative.
+* The [peer two-cohomology-mark strand theorem](https://github.com/eliottcassidy2000/each-problem/commit/34b1399b6492906bddd73d2f8352aa29497d8ea5) separates a fixed local form from the global admissibility register, a different instance of the necessity of retaining a missing dimension. No proof of the physical conjectures, prime spectrum, Collatz or Moore57 follows.
+
+Next: seek the arithmetic lattice version of the split extension at x an integer or unit of a number field, with the invariant pairing's Smith factors and minimal denominators rather than only real signature.

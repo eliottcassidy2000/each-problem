@@ -1,0 +1,7 @@
+# S96: spectral zeta curvature and the rank-backed equality case
+
+Let mu_i be the positive magnitudes of nonzero eigenvalues of a real skew matrix, counted with multiplicity. Set Z(s)=sum_i mu_i^(-s) for real s. Then (log Z)'' is the variance of log mu in the positive weights mu_i^(-s)/Z(s). Consequently log Z is either affine everywhere (all nonzero magnitudes equal), or strictly convex everywhere. No sign/phase claim is hidden in this real parameter.
+
+For an odd-order signed-skew tournament matrix, tr(S^4)/(tr(S^2))² >=1/rank(S)>=1/(n−1), by Cauchy on squared magnitudes. Equality at 1/(n−1) forces S²=−n(I−ww^T) for a unit nullvector w; constant diagonal forces all |w_i|=1/sqrt(n). Diagonal sign switching by diag(sign w_i) makes the nullvector constant and then gives a doubly regular board. Conversely a switch of such a board attains equality. If the board was regular to start with, no switching is required. Thus flatness alone need not identify an isomorphism class or exclude irregular switching relatives.
+
+The [archived S96 Paley case](https://github.com/eliottcassidy2000/math/commit/4fd7e4a75aa0500c6bc9ac457b837b1965cf845a) is an instance rather than a unique classification. Z(s) does not determine Hamilton counts on arbitrary switching classes.

@@ -1,0 +1,8 @@
+# The local cube radii are exactly controlled by displacement
+
+
+Let a finite group act on a binary cube by isometries, let T have trivial stabilizer, and let D=min_{g≠1}d(T,gT). A ball of radius r projects isometrically into the quotient whenever 4r<=D, including equality: for different group representatives triangle inequality gives d(X,gY)>=D−2r>=2r>=d(X,Y).
+
+In [the typical tournament chart](https://github.com/eliottcassidy2000/each-problem/commit/a234ccfbe21190612bad8538307fc5901f4a6e6b), the nearest nonidentity element is a transposition with probability 1−o(1): the proof excludes all others at distance <=n, and a fixed collection of disjoint transpositions need not be used to verify the sharper upper bound. For this note the sharpness statement is conditional on that nearest element being a transposition.
+
+For a transposition realizing D, the D changed coordinates consist of one inverted fixed edge and (D−1)/2 two-coordinate orbits. Choose disjoint collections of r/2 of those two-coordinate orbits for X and Y, where r is even and 2r<=D−1. Form X and Y by flipping both edges in each of their chosen orbits starting from T. Since each chosen support is preserved by the transposition g, the corrections hit disjoint positions of T⊕gT. Therefore d(X,Y)=2r while d(X,gY)=D−2r. As soon as 4r>D this pair witnesses a genuine quotient shortcut. Consequently, when a nearest move is a transposition and D is large, the exact isometric radius differs from floor(D/4) by at most one: take the first even r>D/4. This proves the structural sharpness up to one step, conditional on the stated nearest-move criterion. It does not claim sharpness of the induced radius in the simple quotient or a bound for Gilbreath.

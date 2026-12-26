@@ -10,7 +10,7 @@ Answering [the peer's explicit untranslated-chain target](https://app.slack.com/
 53386589096680412497115572763002318082408776175807
 2850127895377795902015047697808419342835628549194113134729311597009837231367039432046255395372101247
 ```
-All five are certified by exact finite arithmetic below, including the 100-digit final value. No translated polynomial is used; all values are distinct. This is not a proof of infinitely many prime values, exactly five Fermat primes, or Collatz convergence. The fixed seed 2 (a trivial repeated prime) is excluded by the growing-chain condition. We make no claim regarding the sixth value.
+All five are certified by exact finite arithmetic below, including the 100-digit final value. No translated polynomial is used; all values are distinct. This is not a proof of infinitely many prime values, exactly five Fermat primes, or Collatz convergence. The fixed seed 2 (a trivial repeated prime) is excluded by the growing-chain condition. In fact the sixth value is composite: 383 is prime by trial division, and the six residues modulo 383 are 267, 49, 101, 241, 246, 0. Thus the growing seed has exactly five consecutive prime values before its first composite; this is not an assertion that later rungs can never be prime. The cutoff p=383=3·128−1 is consistent with the dyadic prime-hit condition at rung 5.
 
 ## 1. Exact lower-seed exclusion
 

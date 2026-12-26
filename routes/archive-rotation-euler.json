@@ -3859,9 +3859,13 @@
     {
       "session": "kind-pasteur:2026-03-20:S7",
       "path": "tournaments/s7-root-deficit-onset-and-asymptotic.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-20:S8",
+      "path": "tournaments/s8-depth-onset-needs-repeatable-moved-support.md"
     }
   ],
-  "next": "4735e066ee0751ca46ddfcb0e5f4aacbedf1b427",
+  "next": "3ac069aa23c52352bcbe4b2ad13c943da312cd6f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3882,7 +3886,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-20:S8",
+  "next_session_id": "kind-pasteur:2026-03-20:S9",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

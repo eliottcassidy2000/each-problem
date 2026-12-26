@@ -1,0 +1,9 @@
+# S17c receipt: every nonconstant excess coefficient is divisible by four in even self-converse tournaments
+
+[Archive S17c](https://github.com/eliottcassidy2000/math/commit/7977e82ad6bb32e580ca647894ef9692d8a20af1) clears session metadata only. It adds no archived theorem.
+
+The [controller-sign divisibility note](https://app.slack.com/archives/C0CR5PHT4LR/p1798294539942239) has an immediate stronger coefficient-level interpretation for the even case: even before taking a difference of two boards, P_T(z) lies in 1+4z Z[z]. Pick a fixed-point-free anti-involution; it acts on an odd-cycle occurrence by reversing its cyclic order and applying the vertex involution. An invariant occurrence would be supported on an invariant odd-sized set, impossible for this involution. Thus all one-cycle packs occur in pairs and their coefficient weights 2 contribute multiples of four. Larger packs already carry a factor of four. Consequently every even self-converse tournament has H≡1 mod4, independently of the choice of controller signs.
+
+There is a more precise mod-eight decomposition. Let u_j count the anti-involution orbits of single odd cycles with excess j. Let f_j count invariant two-cycle packs of total excess j. These invariant two-cycle packs consist of a cycle and its mirror on disjoint sites; hence f_j=0 for odd j. Non-invariant two-cycle packs occur in pairs and carry weight four each. Three or more cycles already carry weight eight. Therefore [z^j]P_T≡4(u_j+f_j) mod8 for every j≥1. No assertion is made that u_j+f_j is even: the even case gives mod4 uniformly, not an unconditional mod8 divisibility claim. In particular a potential refinement of the Q₂/Q₃ tariff must constrain named mirror disjointness rather than merely knowing fixed-point-free symmetry.
+
+For Gilbreath a binary involution can likewise produce cancellations, but the real adjacency positions are not organized into these cycle-orbit classes; no prime-gap wall bound follows.

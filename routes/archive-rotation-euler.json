@@ -4275,9 +4275,13 @@
     {
       "session": "opus:2026-03-21:S112",
       "path": "tournaments/march21-s112-periodic-table-field-scope.md"
+    },
+    {
+      "session": "opus:2026-03-21:S113",
+      "path": "tournaments/march21-s113-score-fiber-variance-versus-determination.md"
     }
   ],
-  "next": "cc5cba4cbbca423b80bf0ea8c4ecba2b751b8f39",
+  "next": "d00999264aa37195acd765d3a84a68876ddb8c17",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4298,7 +4302,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S113",
+  "next_session_id": "opus:2026-03-21:S114",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -77,3 +77,28 @@ This completes the proof for k>=3.
 The k=2 known map is consistent with the identity. Substituting A=(1+t)^3,D=3(1+t)^2,E=2−3t,B=(1+t)(4+3t),C=1+12t+9t² gives U=(1+t)(2+t), V=4t+6; the determinant above reduces to −2. The restriction k>=3 is sharp in this chart. The exclusion goes beyond the source degree caps and gives a reason why its k3 numerical hunts found nothing. It does not exclude an E1(t) that is nonconstant, nonlinear dependence on s, or equivariant coefficients in s beyond this z-linear ansatz. In particular it does not contradict later constructions of higher generic-degree counterexamples in dimension three in other charts, does not settle the plane Jacobian conjecture, and does not assert the known map globally isolated.
 
 The useful next branch is a nonconstant E1 or a second s-dependent row; there the quadratic determinant class and the forced leading-root cancellation may change. The arithmetic 2→3 cutoff here is a literal theorem of polynomial multiplicity, rather than a general principle about prime finiteness or Platonic solids.
+
+## 6. Stronger result: the k=2 chart is exactly one orbit
+
+The same argument classifies **all** Keller maps in this chart at k=2, without any degree cap. With V nonconstant, the degree argument again forces degD=2; odd degree is excluded by the multiplicity relation. Hence D=d(v-r)^2 and A=A3(v-r)^3, with v=V. If r=0, the v coefficient of the second bracket is nonzero since beta≠0, contradiction. When r≠0, the v² coefficient forces A3=4alpha*d/3; the v and constant coefficients then both require beta=−alpha*r². Thus alpha,d,r all nonzero, and
+
+    V=m t+v0,
+    U=alpha(V²-r²),
+    D=d(V-r)²,
+    A=(4alpha*d/3)(V-r)³.
+
+At t=0 the defining divisibilities force V(0)=E(0)D(0) and U(0)=E(0)A(0). Since A(0) and E(0) are nonzero, v0-r≠0 and v0≠0. Substituting then dividing by alpha(v0-r) gives v0+r=(4/3)v0, so v0=3r. The value and first derivative of E follow from t² dividing U-EA:
+
+    E(0)=3/(4 d r),
+    E'(0)=−9m/(16 d r²).
+
+Every higher coefficient of E is free but removable by the triangular input shear z→z+t² K(t)/x²=z+y²K(t), which changes s by t²K(t). Indeed writing E=E(0)+E'(0)t+t²K(t), precompose with that shear to remove the t²K(t) term from F3, while U,V stay fixed and B,C change correspondingly.
+
+The constant-V case cannot occur: U linear, the degree argument forces degD=2 (degD=0 impossible), D=d(t−r)² and A=a(t−r)³. Then V0A'+2U'D−2UD'=0 forces U(r)=0 and U'=3aV0/(2d). But at t=0, U(0)=E(0)A(0)=V0(a/d)(−r) and U=U'(t−r), with r≠0, forcing U'=aV0/d. Contradiction.
+
+Finally normalize the linear-V case explicitly. Set old x=X, old y=(2r/m)Y, old z=(3/(8dr))Z, so old t=(2r/m)XY. After the shear above, scale each output separately to make its z, XZ or −X³Z coefficient the known one. In detail, multiply a by 3/(32alpha*d*r³ * (3/(8dr))), b by 3/(4d r²*(3/(8dr))), c by 8dr/3. The invariant polynomials in new t=XY become
+
+    A=(1+t)^3, D=3(1+t)^2,
+    E=2-3t, U=(1+t)(2+t), V=4t+6.
+
+B=(U−EA)/t²=(1+t)(4+3t), C=(V−ED)/t=1+12t+9t². Hence every Keller map of the stated chart for k=2 is equivalent by explicit equivariant input scalings, one triangular shear and output scalings to the Alpöge–Fable map. This is global classification within the specified z-linear constant-E1 chart, not just infinitesimal rigidity. For k>=3 the chart is empty by Sections 3–4. The only possible escape requires changing the form, not merely enlarging polynomial degree.

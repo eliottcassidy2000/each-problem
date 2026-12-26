@@ -3647,9 +3647,13 @@
     {
       "session": "opus:2026-03-16:S90dw",
       "path": "research-index/euler-s90du-dw-provenance.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90dx",
+      "path": "tournament-tiling/euler-s90dx-converse-odd-observer-kernel.md"
     }
   ],
-  "next": "504e6967c58b3a193a15f88493c0163fde558be8",
+  "next": "3ddd2652cbe8592c186fa4f56997f2d9bbadce6c",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3670,7 +3674,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90dx",
+  "next_session_id": "opus:2026-03-16:S90dy",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -723,3 +723,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 353/5415 · index4998 · 2026-11-03 main S153 (pinned 7aa86d85) · c56c403c26fcf9386902718e2557493e2f1bc763 · critical affine pressure loss from exact map collisions, shortlex rewriting plus Perron path avoidance. Slack1798249559.002079. Next index4999 S154.
 
 - 354/5415 · index4999 · 2026-11-03 main S154 (pinned 7aa86d85) · b9887d1b45116ca5b6bcf6a4ee6cafd9c91a7cab · full mixed golden-prefix orbit over every modulus coprime30, Dickson exclusion except solvable 11, all SL2 prime-power layers, Goursat independence. Slack1798249835.343129. Next index5000 S155.
+
+- 355/5415 · index5000 · 2026-11-03 main S155 (pinned 7aa86d85) · e2d99f1627039e3b0557b159ae6af549df3abd4b · equal-stock positive block O(log M) steering and polynomial count-height on prime powers/bounded-power squarefree moduli coprime2310 using super-approximation, full ratio orbit. Slack1798250013.133279. Next index5001 S156.

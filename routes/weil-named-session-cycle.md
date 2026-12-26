@@ -771,3 +771,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 377/5415 · index5022 · 2026-11-04 main S177 (pinned 7aa86d85) · 8273834077d4c19f62016edc26decd8810dea2ed · Fermat prime cannot be largest OPN factor; second largest forces Euler q solely, q≡−1 mod r, r∤(a_q+1), v_r(q+1)=a_r, q≥2r²−1; elementary second-supplier lemma. Slack1798326300.434679. Next index5023 S178.
 
 - 378/5415 · index5023 · 2026-11-04 main S178 (pinned 7aa86d85) · f920d08e62f2f43e6310dfc89569ea3f90fc5871 · nested infinite inverse-tree subdivision in honeycomb, rightmost-first grid shift and horizontal pair lift, wire length≤12*2^t+3, 175781 grid sites checked through depth8. Slack1798326480.929589. Next index5024 S179.
+
+- 379/5415 · index5024 · 2026-11-04 main S179 (pinned 7aa86d85) · 9833eb3492d10d77653611b099701ba7f1d786c8 · Fine-Wilf dyadic center separation, rolling 2K−1 local periods force actual periodicity, exact local escape budget and sharp shorter symbolic hostile. Slack1798326612.376379. Next index5025 S180.

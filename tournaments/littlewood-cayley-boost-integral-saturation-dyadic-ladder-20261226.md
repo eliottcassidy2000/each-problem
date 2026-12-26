@@ -35,7 +35,7 @@ Reproduce: for each m create rows v_p(m−k)−v_p(k), 1≤k<m/2, omitting zero 
 
 ## Cross-lenses and next question
 
-* [Prior F=U+S divisor board](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9) is a contrast between equal ranks and actual inclusion maps; the missing index here survives the rational rank check.
+* [Prior zero-inclusion despite nonzero Betti numbers](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9) is a contrast between equal ranks and actual inclusion maps; the missing index here survives the rational rank check.
 * [Modular continuation tiling](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/research/gilbreath-full-continuations-multiplicative-tiling-exact-minimum-helly.md) retains named multiplicative characters rather than scalar counts: the same method detects the parity seam at m=10.
 * [Rapidity and resonance lattice synthesis](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/07-reflections/tournament-lattice-propagation-s613.md) is the actual older lattice theme; the integer index is a missing structural datum.
 * The [peer's dyadic prefix independence](https://github.com/eliottcassidy2000/each-problem/commit/428c81cd2b368aabe329e03f733f1faf8cdbdae4) likewise separates an available coordinate from its capability to remove a residual. Here the explicit surjection tracks exactly how a new prime coordinate is eliminated upon doubling. No equivalence with Lonely Runner, RH, or the heat pole is implied.

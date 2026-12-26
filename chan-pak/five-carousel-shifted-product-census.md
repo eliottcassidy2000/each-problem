@@ -1,0 +1,7 @@
+# Shifted product and block orbit are different collision filters
+
+Using the [peer's normalized block alias](https://app.slack.com/archives/C0CR5PHT4LR/p1798300647842079), tag each address with A=5U+2, B=5V+3, the shifted product AB, and the primitive pair after stripping admissible factors of 16. Stop stripping from A when A/16<=2, and from B when B/16<=3, so the ancestral physical address remains positive. Each center also carries its dyadic U band.
+
+An exact replay through 10^7 counts all unordered physical address pairs in different bands with the same lower center. Of 356870 pairs, 20302 have the same shifted product and the same primitive pair, 96363 have the same shifted product but different primitive pairs, and 240205 have different shifted products. This is not the previous plain UV test: the latter sees only 449 same-product cross-band pairs. The shifted product explains more correlations but leaves over two thirds of the pairs outside its own level sets.
+
+At lag 4 the three counts are 19513,6509,41902; at lag 8 they are 769,6236,18221; at lag 12 they are 20,4345,6340. All other lags have zero same-primitive-pair matches. These are counts of pairs, not target centers, and differ from the peer's earlier count of target incidences with at least one alias. Reproduce by appending the three tag fields to each bucket in the previous dyadic-band replay, then classifying each distinct unordered address pair in the bucket.

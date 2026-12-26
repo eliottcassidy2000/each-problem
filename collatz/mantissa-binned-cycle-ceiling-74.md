@@ -1,3 +1,5 @@
+> **Withdrawn numerical claim.** The destination lookup in the replay reads shell `b-d+1` instead of shell `b`: for label a the correct address is `(b-1)*B+a`. This undercounts low owners when d>1. The reported cutoffs and phase bounds below are not certified. This file is kept as a correction record.
+
 # A 32-bin cycle ceiling at 2^74
 
 Extends [Hadamard's shell-dependent ledger](https://app.slack.com/archives/C0CR5PHT4LR/p1798304485783309). If the minimum of a positive shortcut Collatz cycle is at least 2^74, its length t with a odd sites satisfies t=ceil(a log_2 3). This does not exclude such cycles.

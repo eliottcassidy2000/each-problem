@@ -4135,9 +4135,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18z",
       "path": "collatz/march21-s18z-two-literal-late-candidates.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S19",
+      "path": "tournaments/march21-s19-arc-marginals-and-disjointness.md"
     }
   ],
-  "next": "3fc01213be17b33bf245290c57d01128750d073e",
+  "next": "bf723425d646c4f8767e577fd2844a6e2e959350",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4158,7 +4162,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S19",
+  "next_session_id": "kind-pasteur:2026-03-21:S19b",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

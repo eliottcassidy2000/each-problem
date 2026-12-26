@@ -3831,9 +3831,13 @@
     {
       "session": "opus:2026-03-19:S92d",
       "path": "cache-eviction/s92d-phase-change-permanent-pinning.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-20:S1",
+      "path": "tournament-triangle-reversal/paley-triangle-incidence-connectivity.md"
     }
   ],
-  "next": "729324904ca035c2fb95797c2de3b76740d5ad7d",
+  "next": "a9e63029fcb5059015cd893b6cb13bdc14d8c08a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3854,7 +3858,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-20:S1",
+  "next_session_id": "kind-pasteur:2026-03-20:S2",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

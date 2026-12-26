@@ -29,7 +29,7 @@ when its denominator is positive and c integral, then b=c+j, a=b+d, m=(d+j)/D, n
 
 The formula excludes d=1 trivially, and d=2: only j=1,D|3, D²<3 allows D=1, giving c=3/2, not integral. Conversely every odd d>=3 and every d divisible by4 is realized by n=d+1,m=d-1: the reduced ratio is [(d+2)(d-1)]/[(d-2)(d+1)] and the unreduced gap 2d is divided by exactly2. (For d odd the gcd with d is1; for d≡0 mod4 both numerator and denominator have v2=1, and no odd factor of d divides either.) All remaining possible missing gaps are 2 mod4, with the finite compiler deciding each.
 
-Through d=300 the exact compiler finds 874 address pairs, 262 realized gaps, no ratio collision. The 38 missing gaps are
+Through d=300 the exact compiler finds 874 address pairs, 261 realized gaps, no ratio collision. The 39 missing gaps are
     1,2,6,10,18,30,38,42,70,74,78,90,102,110,114,126,130,134,138,
     154,162,166,170,174,178,186,190,198,206,210,222,230,234,258,270,282,290,294,298
 The largest address in this finite bank is599, although the mathematical cutoff is much bigger. Independently scanned all 1,997,001 pairs n<=2000; no repeated ratio and the same 874 pairs for d<=300. Neither finite scan proves global ratio injectivity.

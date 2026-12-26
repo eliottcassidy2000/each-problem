@@ -4455,9 +4455,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ab",
       "path": "tournaments/metagraph/march22-s20ab-score-fiber-triangle-switches.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ac",
+      "path": "tournaments/metagraph/march22-s20ac-acyclic-gradient-does-not-certify-optimization.md"
     }
   ],
-  "next": "238407235c92c2f815cbef8f6c726f5456e7f3dc",
+  "next": "d2bd4b7208da3066dc66a2ea6186048b4fd04f7a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4478,7 +4482,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ac",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ad",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

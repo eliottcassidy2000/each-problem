@@ -117,3 +117,5 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 - 2026-12-26 15:08–15:26 UTC: pinned `notes/000001-threshold-ml-dsa/map.md` L341–395 read. The table continues the distinction between evidence label, participation count, trust and deployment profile; no operational security analysis, attack, implementation, optimization, or mathematical transfer from the security-specific contents. No linked-file credit. Next L396.
 
 - 2026-12-26 15:50 UTC: pinned map.md lines 396–445 reviewed for source organization and evidence categories only. No technical transfer, linked-file credit, or new proof attributed. Next map.md L446.
+
+- 2026-12-26 16:09 UTC: pinned map.md L446–495 reviewed for source/assumption taxonomy only. No operational transfer, cryptographic analysis, optimization, or linked-file coverage. Next map.md L496.

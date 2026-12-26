@@ -1,0 +1,14 @@
+# S20ab: the Hamilton score residual sits in one three-class switch star
+
+The [S20ab unlabeling audit](https://github.com/eliottcassidy2000/math/commit/03fbaf0f2941bc68c317ae52fbc12b12641c7a0d) groups tournaments by sorted score, squared score sum, and H. For any n, the cyclic-triangle count c3 equals C(n,3)−Σ_i C(d_i,2), so c3 and squared score sum are exactly the same partition. The H partition need not be nested with either. At n=5 all but one score fiber are H-constant. The exceptional sorted score is (1,2,2,2,3); it has class minima 12,41,40, respective counts H=11,13,15, and labeled multiplicities 120,120,40. With the uniform labeled convention the conditional mean there is 87/7, the conditional variance 104/49, and the contribution to the *unconditional* squared residual on the unnormalized 1024-board scale is 4160/7. The total sum of squared deviations is 18240, so the score-explained fraction is 197/203. The uniform unlabelled convention is different.
+
+Retain just directed triangle reversals, which preserve every named score. On the three exceptional classes the nonloop quotient is a star centered at mask 12, with leaves 41 and 40. There are 240 physical reversal pairs on edge 12–41 and 120 on edge 12–40 (each counted once from the smaller numeric mask's class). The only other nonloop edge among all score fibers is the tie 8–10 at H=9, with 120 pairs. Thus the worst score-preserving H gap equals 4 across a *single* reversal; it does not require changing several arcs independently. Separating switches from a completed total H-order recovers the actual local obstruction.
+
+For the normalized mean calculation: sum (120·11+120·13+40·15)=3480, total weight 280. The variance is `(120(11−87/7)^2+120(13−87/7)^2+40(15−87/7)^2)/280`. No analogical claim about prime gaps: this is a finite demonstration that a good parity or score observer can miss a named local move.
+
+```js
+const E=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)E.push([i,j]);function p(V){if(!V.length)return [[]];return V.flatMap(x=>p(V.filter(y=>y!==x)).map(q=>[x,...q]))}const P=p([0,1,2,3,4]), W=Array.from({length:5},()=>Array(5));E.forEach(([i,j],k)=>{W[i][j]=k;W[j][i]=~k});function arc(m,i,j){let k=W[i][j];return k>=0?(m>>k)&1:1-((m>>~k)&1)}
+let C=[],M=new Map,I=[];for(let z=0;z<1024;z++){let c=1024;for(const q of P){let zz=0;for(let k=0;k<10;k++)if(arc(z,q[E[k][0]],q[E[k][1]]))zz|=1<<k;c=Math.min(c,zz)}
+if(!M.has(c)){M.set(c,C.length);C.push({c,h:P.filter(q=>q.slice(1).every((i,j)=>arc(z,q[j],i))).length,size:0})};I[z]=M.get(c);C[I[z]].size++}
+let T=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)for(let k=j+1;k<5;k++)T.push([i,j,k]);const out={};for(let z=0;z<1024;z++)for(let [i,j,k] of T)if((arc(z,i,j)&&arc(z,j,k)&&arc(z,k,i))||(arc(z,j,i)&&arc(z,k,j)&&arc(z,i,k))){const w=z^(1<<W[i][j])^(1<<W[i][k])^(1<<W[j][k]);let a=C[I[z]].c,b=C[I[w]].c;if(a<b){const key=a+','+b;out[key]=(out[key]??0)+1;}}text(out);
+```

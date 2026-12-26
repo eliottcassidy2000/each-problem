@@ -1,0 +1,21 @@
+# Transfer 1178 — sharp free-energy envelope from cycle count and packing number
+Source: https://github.com/eliottcassidy2000/math/commit/7bef4510732a1a2763de5f2c86f2179388e0273f (S20h).
+The archive's degree-one log-helix picture misses that the leading coefficient moves with the roots; for fixed leading coefficient, moving a real negative root *toward* 2 actually decreases H. The exact crossover log(2a)=π is a=e^π/2, not e^π. Neither number establishes moonshine. Here is a root-free bound valid even with nonreal roots.
+
+Let G be the conflict graph of actual named odd directed cycles, a=|V(G)|, d=α(G) maximum pack size, and Z(x) its independence polynomial. For a≥d≥1 and x>0,
+    (1+x)^d + (a−d)x ≤ Z(x) ≤ (1+xq)^{d−r}(1+x(q+1))^r,
+    q=floor(a/d), r=a−qd.
+In particular H=Z(2) is bounded by the corresponding expressions, with universal upper envelope ≤(1+2a/d)^d. For d=0, no cycles, H=1. The lower bound just counts all subsets of one maximum pack and each remaining singleton, without double counting. For the upper bound pass to the complementary compatibility graph F, with clique number d, so Z counts weighted cliques.
+
+## Self-contained weighted clique symmetrization
+If nonadjacent vertices u,v have distinct open neighborhoods, their clique-polynomial contributions at fugacity x are x times the weighted clique polynomials of their induced neighborhoods. Replace one vertex's entire neighborhood by the other's (keeping them nonadjacent); no clique can contain both, and no larger clique is created, so cloning the higher-contribution vertex cannot decrease the polynomial's evaluated value. To ensure termination, work with equivalence classes of mutually nonadjacent vertices of identical neighborhood (false twins). If two such classes A,B have no cross edges, clone all of one into the other. Both old and new polynomial values are linear in these two class sizes given the exterior, so choose a nondiminishing direction. All other equivalence classes remain unsplit, and A,B merge, strictly reducing their number. Repeat until every two classes are completely joined, a complete multipartite graph. Its number of parts is ≤d. If fewer than d, split a part of size≥2 into two positive parts; clique number remains ≤d and the product strictly grows because (1+xb)(1+xc)>1+x(b+c). Finally balance the d part sizes: replacing p≥q+2 by p−1,q+1 raises their product by x²(p−q−1)>0. This gives the stated product.
+
+The bounds require no root-coordinate concavity assumption. The upper envelope is attained by actual tournament families: take ordinal joins of d copies of any one-return staircase (transitive order with the end-to-start edge reversed). All cycles within a component contain that return edge, hence their conflicts are complete, and components have no cross conflicts. For component order m≥3 its odd cycle count is 2^{m−3} (choose an odd nonempty subset of the m−2 interior ascending vertices), so a=d·2^{m−3} and H=(1+2^{m−2})^d realizes the bound. This gives arbitrarily large positive a and d with equality, not an assertion that every balanced integer pair can be realized. The lower bound is sharp at a=d via an ordinal union of d directed triangles.
+
+The inequality is useful for comparing real evaluations and entropy, but not sufficient to identify the maximizing tournament at fixed n, because a and d are not independent. The whole source's degree floor(n/3) is an upper bound, not the actual degree of every board; transitive tournaments have d=0.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/7a67388a3d1f75968e9a58b73220ebe8f01bc294 — opus-2026-03-08-S49: key claim verified (β₁ deletion existence), proof structure v2
+- https://github.com/eliottcassidy2000/math/commit/b2a2592b968bc39ed74364a5065092a2147f06f6 — kind-pasteur-2026-03-05-S1: register agent; process T11 inbox doc; argue DISC-001 Position A
+- https://github.com/eliottcassidy2000/math/commit/315f56f05dbec5b3533afe1c62cb7e88b735daab — codex-2026-06-02-S562: checkpoint - recursive multi-tier CRT sieve
+The preceding reciprocal-packing witness https://github.com/eliottcassidy2000/each-problem/commit/44b52be4537f751338ee6ea678ac7c5249dedde9 illustrates why a=constant and d=constant do not certify equal coefficients; the envelope is an inequality and an exact balancing construction only.

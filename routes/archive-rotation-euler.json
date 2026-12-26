@@ -4027,9 +4027,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S17b",
       "path": "tournaments/march21-s17b-polytope-and-landing-layer-cake.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S17c",
+      "path": "chan-pak/march21-s17c-even-converse-hamilton-congruence.md"
     }
   ],
-  "next": "7977e82ad6bb32e580ca647894ef9692d8a20af1",
+  "next": "35709e9cd15868e49d970a727877aaacc6fe516a",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4050,7 +4054,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S17c",
+  "next_session_id": "kind-pasteur:2026-03-21:S18",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

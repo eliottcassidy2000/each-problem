@@ -767,3 +767,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 375/5415 · index5020 · 2026-11-04 main S175 (pinned 7aa86d85) · d4ad7be8a2dcbef3c18fd3b335f547e130aa11c9 · growing clone-library density-zero cutoff sqrt(2 log2 N)−1.75503−eps via Busch total size and weighted Burnside; no global missing count. Slack1798325711.259029. Next index5021 S176.
 
 - 376/5415 · index5021 · 2026-11-04 main S176 (pinned 7aa86d85) · e3acab77dd275deb470178d33e65b38cad8cd113 · strong arbitrary-quotient labelled triangle code blind to all global one-head responses, uniform two-head decoder has one-run difference2, 368 probes, high-connectivity carousel. Slack1798326147.893089. Next index5022 S177.
+
+- 377/5415 · index5022 · 2026-11-04 main S177 (pinned 7aa86d85) · 8273834077d4c19f62016edc26decd8810dea2ed · Fermat prime cannot be largest OPN factor; second largest forces Euler q solely, q≡−1 mod r, r∤(a_q+1), v_r(q+1)=a_r, q≥2r²−1; elementary second-supplier lemma. Slack1798326300.434679. Next index5023 S178.

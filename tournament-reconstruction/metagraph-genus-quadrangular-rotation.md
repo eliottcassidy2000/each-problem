@@ -1,0 +1,31 @@
+# Stable score frames give the leading genus of the tournament flip metagraph
+
+Let M_n be the simple graph of unlabeled n-vertex tournaments linked by one arc reversal. Put m = binom(n,2) and V0 = 2^m/n!. Then the orientable genus satisfies **g(M_n) ~ m V0 / 8**. In particular the lower constant in the [typical-neighborhood bound](https://github.com/eliottcassidy2000/each-problem/commit/99779dc5683d43a93e5510394bace289927fc580) is sharp. The new ingredient is a canonically ordered labeling that is unchanged on almost every relevant two-flip square. This concerns the flip metagraph, not Collatz convergence or Hamilton-count attainment.
+
+## 1. Stable intrinsic labels
+
+Use natural logarithms and let h = floor((n-1)/2 + sqrt(0.45 n log n)). The anchors are the vertices of outdegree at least h. Where their outdegrees are distinct, order them by outdegree, then order the other vertices lexicographically by their incident orientation bits to the ordered anchors, provided those words are distinct. This gives an intrinsic labeling on its domain, with no arbitrary tie-break. Write A for the anchor set.
+
+For a uniform labeled tournament, let B be binomial (n-1,1/2), and p = Pr(B >= h). The point probabilities within a bounded distance of h are n^(-1.4+o(1)), and p = n^(-0.9+o(1)). Indeed Stirling at offset sqrt(0.45 n log n)+O(1) gives the first formula, uniformly also with n-2 trials. Hoeffding gives the upper bound for the tail; summing the first floor(sqrt(n/log n)) point probabilities above h gives the lower bound. The maximum binomial point mass at or above h-O(1) has the same bound by unimodality.
+
+* Two degrees share one arc. Conditional on that arc they are independent, with offsets 0 and 1 in opposite order. Thus the two threshold indicators have nonpositive covariance. The anchor count has variance at most its mean n p, so with probability 1-o(1) it is between (n p)/2 and 2 n p. In particular it exceeds 4 log_2(n) and is o(n).
+* No degree is within two of h with probability 1-o(1), by the point bound and a union bound. A specified pair ties at or above h with probability at most n^(-0.9+o(1)) n^(-1.4+o(1)), by conditioning on its common arc and bounding one tail and the other point mass. The union bound over pairs is n^(-0.3+o(1)).
+* For a proposed pair u,v of nonanchors, expose the tournament with u,v removed and mark its vertices of outdegree at least the **same** h. On the event of no degree near h this exposed set equals A, since removing the pair subtracts at most two from any remaining outdegree. Given the exposed tournament, the words of u and v on its marked set use independent fair arcs. If that set has at least 4 log_2(n) vertices, the collision probability is at most n^(-4). This bound applies to the intersection of the collision and good events without conditioning on the good events. Union-bound over u,v.
+
+On this high-probability event any two flips whose endpoints are all outside A preserve the frame at all four corners of the square. Anchor scores do not change, no new anchor crosses the margin, and no word to an anchor is touched.
+
+## 2. A global rotation with almost all darts on square faces
+
+At every class with an intrinsic frame and m distinct nonloop neighbors put the incident coordinates in lexicographic cyclic order of their pairs of intrinsic labels. Reverse this order if the number of forward arcs in the intrinsic frame is odd. Elsewhere choose arbitrary cyclic orders. These rotations, one at each vertex, define an orientable cellular embedding. A face successor reverses the incoming dart and then takes its successor in the new local order.
+
+Also discard as potential *starting vertices* the classes whose tapes have distance at most 8 from a nonidentity relabeling. The signed-orbit estimate in the peer proof works for any fixed radius, including 8. On a typical starting class even the four corner tapes have no transporter of distance <=4, by the triangle inequality, so the corner neighborhoods have full degree and a named two-flip square does not identify distinct corners under the quotient. The combined good event is invariant under relabeling and has probability 1-o(1), with trivial stabilizers. It therefore supplies (1-o(1))V0 starting vertices.
+
+At a starting vertex, for each dart the local face corner pairs its incoming coordinate i with its cyclic successor j. Exclude corners in which i or j touches an anchor. There are at most 2 n |A| = o(m) excluded corners. For a retained corner the frame is the same at all four vertices of the square on i,j. Parity reverses after each flip. Thus the face reached by entering on i leaves along j, i, j and returns along i to the starting corner, giving a four-dart face. The statement concerns the actual global rotations, not a count of abstract squares. The alternating successor rule was replayed on all 18,432 labeled cube darts in dimensions 2 to 10.
+
+It follows that (1-o(1))m V0 darts lie on square faces, so F is at least (1-o(1))m V0/4. The graph is connected and E ~ m V0/2, so the embedding gives genus at most (1+o(1))m V0/8 by Euler. The triangle-free typical-subgraph lower bound in the peer proof gives the reverse inequality. This does not assert exact quadrangulation, or a finite error term sharp enough to count all exceptional faces.
+
+## Three comparisons
+
+* [Rule 30 cone rotation surgery](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/05-knowledge/results/cauchy_rule30_cone_single_vertex_rotation_barrier_20261211.md): trace the face permutation, not the stock of local squares. The four-step trace here is valid wherever the frame survives both flips.
+* [E8 frame–root incidence](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/research/nemenyi-e8-frame-root-incidence-two-moore-shadows.md): equal-sized slot banks do not supply cross-frame labels. The anchor words above construct literal matching across the four charts.
+* [M3c score frieze](https://github.com/eliottcassidy2000/math/blob/aaf3069d0395dcb4ecfa79110681db705ff2b68a/research/m3c-frieze-tournament-simplex-exact-score-recovery.md): a global external tie-break does not descend to unlabeled classes. Use scores only for the sparse collision-free anchor set, then read the other labels relationally.

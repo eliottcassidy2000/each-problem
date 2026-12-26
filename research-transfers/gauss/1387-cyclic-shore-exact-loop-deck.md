@@ -1,0 +1,19 @@
+# Transfer 1387 — exact strict-loop profile at a cyclic transitive shore
+Source [Opus S294](https://github.com/eliottcassidy2000/math/commit/dcee64b69dbd12501f8bd7f1d55e21b016a0ed85). The old "crystal" claim is refined: a relabeling need not carry one Hamilton path to another in the *same* strict chart. Even rigid strong self-converse tournaments have rapidly diverging loop profiles.
+
+Let T=C3[TT_a,1,1], a≥4, with transitive A={1,...,a}, arcs A→b→c→A. H=2^a+1. The only path types are (increasing subset A) b c (complement in increasing order), both subsets possibly empty, or c A b. Indeed b must be followed by c or be last, and c must be preceded by b or be first. The module A is the unique nontrivial maximal proper module: any module meeting two shores must contain the third, by the cyclic arcs, and then all A. The quotient fixed by the unique large shore has trivial automorphism; TT_a is rigid. Reversing A order and swapping b,c gives self-converse.
+
+## Full neutral bank
+An orientation reversal preserving isomorphism must preserve the score multiset, so the arc must go from a vertex of score d to one of score d−1. In A these are exactly consecutive twins and each such reversal is neutral by swapping the two vertices. Cross candidates are (a−1)→b and c→2; b→c has scores 1,a. The two cross candidates are exchanged by converse. For (a−1)→b, the old paths using it have cardinality 2^{a−2} (a−1 last of first A-run, a in second). New paths containing b→a−1 must start at c (no other predecessor can enter c except b); every A-site below a−1 precedes b, and a is freely before or after b. Thus two new paths, and H changes by 2−2^{a−2}≠0. Consequently only the a−1 internal consecutive edges are neutral.
+
+## Chart law
+A strict chart obtained from a Hamilton path excludes its used edges from the physical flip menu. Since T is rigid, each path gives a distinct chart. With subset word x∈{0,1}^a in the b c type, a consecutive A-edge is excluded iff x_i=x_{i+1}; the available neutral edges are exactly transitions. The c A b path has none available. The exact generating polynomial for the number of same-class strict neighbors over all charts is
+  2(1+z)^{a−1}+1.
+Every named transition vector appears twice, with one extra copy of zero. It is therefore uniform modulo that atom, and yields normalized mean (a−1)2^{a−1}/(2^a+1), variance (a−1)/4+O(a²2^{-a}), entropy of the named pattern tending to a−1 bits with exponentially small deficit. The positive loop count is not a group action invariant on the restricted charts. Replay for a=4..11 enumerated all paths directly, verified every histogram and subset DP for the cross flip. For a=4 histogram (3,6,6,2), cross target H=15; a=11 histogram (3,20,90,240,420,504,420,240,90,20,2), target H=1539.
+
+Archive:
+- https://github.com/eliottcassidy2000/math/commit/65c7dd1052f8e429ff66a61b185c63e3bc81243d — oracle-2026-06-01-S519: walk-on-metagraph attempt at n=14 (honest negative; HYP-1997)
+- https://github.com/eliottcassidy2000/math/commit/33658dea508c2ab7a20c3866adc949089b7f05ce — opus-2026-03-22-S169: 30 new sequences from G_n, multiple confirmed NOT in OEIS
+- https://github.com/eliottcassidy2000/math/commit/60366681dc79b2490ad0bfa3745f524eabc36bee — codex-2026-06-03-S568: triage LRC safe-box clocks
+The walk-on-metagraph caution is literal: actual path deletion changes the menu. The earlier neutral-arc transitive theorem supplies the interior bank, and safe-box clocks motivate retaining the marked boundary rather than only the sum.
+Scope: no general Chan–Pak assertion; this class supplies exactly one elementary strong self-converse count family and an exact counterexample to profile constancy.

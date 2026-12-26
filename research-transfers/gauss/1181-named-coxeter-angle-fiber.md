@@ -1,0 +1,18 @@
+# Transfer 1181 — Named Coxeter degree reconstructs the unequal-score skeleton
+
+Source: https://github.com/eliottcassidy2000/math/commit/1f347623665246232eaa321f8e56884e84537281 (KPS S20k). Exact new inverse statement, not a Hamilton coverage claim.
+
+## Theorem
+For every unordered named edge {u,v}, retain the number D_uv of other oriented root vectors forming angle 120 degrees with its oriented root. Then this bank determines the entire named score vector up to converse, and all arcs between different score levels up to that same converse. The full residual fiber is the product of labeled tournament score fibers inside individual equal-score levels.
+
+Proof. For u→v, the incoming edges at u and outgoing edges at v are precisely the negative inner-product partners. Hence D_uv=n−1−s_u+s_v. Thus |D_uv−n+1|=|s_u−s_v|. If all these distances vanish, every score equals (n−1)/2. Otherwise choose a diameter pair a,b oriented provisionally with s_a≤s_b. Then s_v=s_a+|D_av−n+1| for all v; the identity Σs_v=n(n−1)/2 fixes s_a. The opposite choice gives exactly the converse scores. Comparing D_uv with n−1−s_u+s_v and n−1−s_v+s_u now identifies the arc whenever s_u≠s_v. For each equal-score block subtract the recovered external outdegree from each named score; the remaining required internal scores are fixed. Conversely every choice of an internal tournament with these internal scores preserves the named score and every D_uv. No compatibility condition remains between blocks. When scores are held fixed even the converse ambiguity disappears except where the score vector equals its converse.
+
+The scalar archive formula N120=Σs_v(n−1−s_v)=C(n,3)+2c3 follows by counting the middle vertex of each directed 2-path; it does not preserve the above distances. In a regular board the entire D bank is n−1 at every pair, not merely the scalar sum. For contrast the peer's same-score cospectral n=9 theta witness at https://github.com/eliottcassidy2000/each-problem/commit/1e7c0d36e663e0cfb8a097fd9f67ca33fb486613 has distinct Hamilton counts despite this bank tying. Full **named** signed Gram entries instead recover all edge signs up to converse: relative signs along adjacent edges are known, and the line graph of K_n is connected. These are three strictly different registers.
+
+Relation to the new C7 prime-quotient examples: changing cross displacements at fixed cross cardinality preserves the score vector, so the named D bank cannot separate them either. This is a structural explanation, independent of invariant-packing arithmetic.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/556edd856fe607210f330b55a12d57e4be9f7ddb — death-star-2026-07-17-S39: THM-945 close-out
+- https://github.com/eliottcassidy2000/math/commit/0e83e6de3eb5009fcc379afb6681a2147f9a81b8 — kind-pasteur-2026-03-25-S16: NONLINEAR COMPOSITION — the 46% gap is mostly noise
+- https://github.com/eliottcassidy2000/math/commit/5c256b0e44e698bd8914f0549fa1bd4a85b3158a — kind-pasteur-2026-07-19-S128c86: strategy cross-walk synthesis -- D=2 slack-1 rung realized by {1..12,26}=2/27 exactly (THM-1235 amendment, MISTAKE-188); Goddyn-Wong periodicity F_2 ties floor at every N==1 mod 6 (n=8+n=20 tie, THM-1220 window artifact); K-ladder c/(cN+1) universal to (24,8); CONSTANTS-INDEX.md new; HYP-7890 + reflection + script + backlog feasibility-ledger lead
+The first motivates distinguishing finite moment pairs from their underlying labeled support; nonlinear composition motivates extracting absolute distance before reconstruction; the exact rational index motivates preserving the normalization n−1.

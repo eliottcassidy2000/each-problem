@@ -74,3 +74,48 @@ Taylor remainder times n is O((1+J_n)^2/n)=o(1); variations of T_n(z) w^2 are al
 Independent integer DP tested (1) on 320 seeded boards of orders 1..8 with arbitrary partitions into contiguous intervals and arbitrary frozen internal orientations (279 internal directed triangles across this sample), at z=-2,-1,0,1,2,3: 1,920 matches. DP uses transition weights 2/0 internally and 1±z externally, so no floating arithmetic. The contraction side computes N_S(j) by subset convolution and sums set partitions by taking the least unassigned vertex.
 
 The [March S116n33 heat producer](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/04-computation/heat_kernel_exact_s116n.py) explicitly fixes natural consecutive arcs; the [November full Eulerian baseline](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/05-knowledge/results/tilted_ensemble_local_limit_20261110/README.md) assigns noisy weights to all arcs. Formula (1) generalizes both at a different interface (consecutive intervals are essential). The [marked run-count resolvent](https://github.com/eliottcassidy2000/each-problem/commit/9b3c23295aca830ef0a36d398bfc870f76157f6c) provides the named run factorization. The unrelated [signed incidence free-bit source](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/05-knowledge/results/free_bits_signed_incidence_20261028/THEORY.md) is a guardrail against replacing joint information with independent marginals. The logarithm is in the square-zero named set algebra and not an asymptotic identification of graph dynamics with actual Collatz. Large modules can shift the pole altogether; for one frozen interval of size n the polynomial is constant. Nothing here solves Chan-Pak, Dirichlet GRH, or Gilbreath.
+
+## Stronger theorem: fifth-moment budget, with polynomially growing cubic mass
+
+The preceding theorem remains valid with the strictly more general condition
+
+    M5 = sum_i b_i^5/n^4 -> 0,
+
+in place of J_n=o(log n). Indeed J_n^2 <= n M5 by Cauchy-Schwarz (sum_i b_i=n), so J_n=o(sqrt(n)). For equal-size modules this permits b_i=o(n^(3/4)); for one sparse module it permits b_i=o(n^(4/5)). The proof uses a relative complex estimate, rather than the preceding absolute majorant.
+
+### Odd bundles and a relative gas estimate
+
+All even lambda vanish. Here is an elementary proof in the named square-zero algebra. For any pair-complementary internal arc weights a_uv+a_vu=1 (including deterministic tournaments), let P be the subset Hamilton-path sum. Its complementary-weight path sum is the same by reversing each path. The coefficient on a nonempty set of (1+P(x))(1+P(-x)) is zero: expand over permutations and a splitting position, with the first path using original weights and the second complementary weights, weighted by (-1)^(length of second). For each permutation, couple its consecutive edge weights with independent Bernoulli choices (or use the corresponding finite polynomial identity for complex weights). A fixed sequence of original/complement choices permits no split unless all original choices precede all complement choices; if so precisely two adjacent splits are possible, with opposite signs. Thus (1+P(x))(1+P(-x))=1. It follows that P(-x)=-P(x)/(1+P(x)), and since p+q=1 the ratio (1+pP)/(1+qP) is inverted under x->-x. Its logarithm is odd. In particular size >=5 is the first possible larger bundle.
+
+For a complex activity a_S on subsets S of size >=3, let Z_U be the sum over disjoint families of bundles contained in U, including the empty family. Write h_v=sum_{S containing v}|a_S|e^|S|, and assume max h_v<=1/4. Then
+
+    log Z_V = sum_S a_S + O(sum_v h_v^2).                                  (3)
+
+Here the log is the analytic branch along scaling activities from 0 to 1. Proof: recursively Z_U=Z_{U-v}+sum_{S containing v, S subset U} a_S Z_{U-S}. Induct on |U| to get |Z_U/Z_{U-v}-1|<=h_v, since by removing the other sites of S successively the quotient |Z_{U-S}/Z_{U-v}|<=exp(2 sum_{u in S-v}h_u)<=e^|S|. In particular all Z_U are nonzero, uniformly also during scaling a_S->t a_S for t in [0,1]. Differentiating log Z_V(t) gives sum_S a_S Z_{V-S}(t)/Z_V(t); the quotient differs from 1 by at most 2 exp(|S|) sum_{v in S} h_v (multiply the inverse ratios and use |log(1+u)|<=2|u|). Integrating the derivative error bounds it by 2 sum_v h_v^2. This proves (3) for complex signed activities without replacing the answer by an absolute upper bound.
+
+### Gamma mixture pays the exact factorial price
+
+Let
+
+    Z(g,w)=sum_{disjoint bundles S, |S|>=3} prod_S lambda(S;z)(w/g)^(|S|-1),
+    F_n(w)=sum_pi prod_S lambda(S;z) (n-d)!/n! w^d, d=n-|pi|.
+
+For G distributed Gamma(n+1,1), its inverse moments give E G^(-d)=(n-d)!/n! (d<=n-1). Thus F_n(w)=E Z(G,w) exactly. Uniformly on compact w,z and g>=n/2, the site load h_v for v in I_i is O(b_i^2/n^2) by the earlier factorial coefficient bound. In fact L/n=o(1), so the geometric sum of all larger sizes converges uniformly. All nontriple activities have total O(M5), by oddness. Equation (3) therefore gives
+
+    Z(g,w)=exp(T_n(z)w^2 (n/g)^2 + O(M5))
+
+uniformly for g>=n/2. Put A=T_n(z)w^2, |A|=O(J_n). For g>=n/2, |(n/g)^2-1|<=C |g-n|/n. Since J_n=o(sqrt(n)), the centered Gamma exponential moments at ±O(J_n/n) stay bounded (its mgf is (1-t)^(-n-1)), and Cauchy-Schwarz gives
+
+    E[|exp(A((n/G)^2-1))-1| 1[G>=n/2]] = O(J_n/sqrt(n))=o(1).
+
+After dividing by exp(A), the O(M5) logarithmic error is also o(1).
+
+For G<n/2 split into total deficits d<=n/4 and larger. The truncated inverse moment equals (n-d)!/n! times the left tail of Gamma(n-d+1,1); for d<=n/4 the tail is exp(-c n) by Chernoff. Sum absolute coefficients with the factor (e/n)^d to bound this part by exp(-c n+O(J_n)). For larger d, insert 2^d into the same absolute majorant; its total remains exp(O(J_n)) since L/n=o(1); hence the tail costs exp(-c' n+O(J_n)). Both are negligible relative to exp(A). We conclude
+
+    F_n(w)=exp(T_n(z)w^2)(1+o(1))
+
+uniformly on compact sets of w and z, with the error relative to the complex exponential itself.
+
+For the full heat two-pole formula, use (1) and the exact inverse-factorial F_n(w). Contributions from the next poles have exponentially small envelope for deficits <=n/4; above that cutoff the doubled-weight bound applies directly. Thus (2) holds with an error o(rho^(-n) |exp(T_n(z)w(z)^2)|), and at z=0 the relative mean error is o(1). The same centering proof goes through since J_n^2/n=o(1) and the phase derivative remains dominated by n. In particular the displayed first-return drift has absolute error O(1/n) throughout the fifth-moment regime. This proof also applies to arbitrary complementary internal weights with uniform compact coefficient bounds, using the actual triple weights in T_n instead of the deterministic cycle formula.
+
+The boundary M5 comparable to one requires explicit quintet and pair-overlap corrections; dropping them at that scale is unjustified. The Gamma integration then has a non-negligible saddle correction as well, because J_n/sqrt(n) need not tend to zero.

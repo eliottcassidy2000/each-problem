@@ -4,7 +4,7 @@ Source [mac-mini S131](https://github.com/eliottcassidy2000/math/commit/46262d88
 
 **Proved:** for any thirteen distinct positive integer speeds,
 
-    M(A) > 207/5000 = 0.0414.
+    M(A) > 829/20000 = 0.04145 (stronger final replay below).
 
 In particular this improves over the archived 1/27 certificate and the direct periodic union floor 1/26, without any speed-height, gcd, or residue hypothesis. It is below 1/24 and far below the target 1/14; no new state-of-the-art claim is made. The rational census below is a proof of an explicit bound independent of speed magnitudes.
 
@@ -122,7 +122,7 @@ Expected output:
 (526, 72649, 773, 55240, [], Fraction(1, 3350000))
 ```
 
-A separate run at the coarser double-star-only stage gives a certificate for 2/49 using beta=3/500, and the refined MST at h=413/10000 closes as well (359 ratios, 33,709 product groups, 309 residual groups, 15,405 recursive states). The selected h=207/5000 is the stronger completed result here. All arithmetic is exact; no unrestricted claim at 1/24. Higher-order intersections or additional physical restrictions are the next route to improve it.
+A separate run at the coarser double-star-only stage gives a certificate for 2/49 using beta=3/500, and the refined MST at h=413/10000 closes as well (359 ratios, 33,709 product groups, 309 residual groups, 15,405 recursive states). The h=207/5000 replay is the one with an explicitly checked minimum slack; the stronger run below closes at h=829/20000. All arithmetic is exact; no unrestricted claim at 1/24. Higher-order intersections or additional physical restrictions are the next route to improve it.
 
 ## Three historical lenses and scope
 
@@ -131,3 +131,7 @@ A separate run at the coarser double-star-only stage gives a certificate for 2/4
 - [Elliptic 27 Frobenius lift tower](https://github.com/eliottcassidy2000/math/blob/49f8d28d1b500bbc4fe5dd2dac21e3884706ce79/05-knowledge/results/littlewood_elliptic_27_frobenius_trace_and_pythagorean_moore_tower_20261212.md) uses one marked exponent through three lifts. The ratio group similarly keeps the common product; no absolute-shtuka or Collatz identification.
 - [AS-C10 coupled denominator rays](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/coupled-denominator-rays/archive-notes.md) warns that finite components are lost by a continuous phase-only read; the [projective coefficient budget](https://github.com/eliottcassidy2000/translations/blob/main/dirichlet-grh/projective-quadratic-read-cost.md) is a distinct sharp optimization preserving actual multiplicities.
 - [Peer junction-tree repeat price](https://github.com/eliottcassidy2000/each-problem/blob/d7495d7c7e982a6845cd603297478d4fc4c8da00/erdos-151/rank25-c3-junction-tree-repeat-price.md) similarly charges overlapping roles only once. Our tree bound reads pair intersections, so a triangle or overlapping-bag correction with an actual third-order certificate is a natural next rung. No claim of the unrestricted LRC, Erdős #151, or a newly kernel-checked Lean theorem follows.
+
+## Stronger final replay
+
+After the minimum-slack run, the same grouped maximum-spanning-tree certificate completes at h=829/20000 and beta=17/2500. The weak ratio bank has 1,270 entries, 416,793 products, 1,531 residual groups and 288,400 recursive states, with no unresolved subset. This is the stronger bound stated at the top. To replay with the instrumented source above use `ans=refine(F(829,20000),F(17,2500));assert ans[:5]==(1270,416793,1531,288400,[]);assert ans[5]>0`. This run used the same exact rational algorithm without the optional minimum-slack statistic. No extrapolation between rational thresholds.

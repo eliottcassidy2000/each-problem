@@ -4479,9 +4479,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ah",
       "path": "tournaments/metagraph/march22-s20ah-bidirected-metagraph-odd-cycle-obstruction.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ai",
+      "path": "tournaments/metagraph/march22-s20ai-weighted-quotient-laplacian.md"
     }
   ],
-  "next": "a9f1baf14b5fc50b6e887d583c28dc1a5f61510a",
+  "next": "e8d60926dd755fe8e607970074676896f64002d6",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4502,7 +4506,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ai",
+  "next_session_id": "kind-pasteur:2026-03-22:S20aj",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

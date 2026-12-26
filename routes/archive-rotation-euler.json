@@ -4051,9 +4051,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18e",
       "path": "tournaments/march21-s18e-modular-versus-fugacity.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18f",
+      "path": "chan-pak/march21-s18f-return-shell-finite-modulus-periodicity.md"
     }
   ],
-  "next": "6a3ef8b57ffbfeeb83187ad6cb46ec866d5957f0",
+  "next": "5ceb7ff8d2d9b44b9e7131cff88b3aa94fcbcc88",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4074,7 +4078,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18f",
+  "next_session_id": "kind-pasteur:2026-03-21:S18g",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

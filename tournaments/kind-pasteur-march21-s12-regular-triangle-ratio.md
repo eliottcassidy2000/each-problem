@@ -1,0 +1,7 @@
+# March 21 S12: the order-eleven triangle ratio is exact
+
+[Archive source](https://github.com/eliottcassidy2000/math/commit/c8882b3595da1e0857e9dc06bc9d5fee678b0ab6) notes that a regular tournament has transitive-triple fraction 2/3 exactly at order 11. Every transitive triple has a unique source, so its count is Σ_v binom(d⁺(v),2). When n is odd and the scores all equal (n−1)/2, division by binom(n,3) gives 3(n−3)/(4(n−2)). Equating with 2/3 gives n=11. Thus the claim follows from a score identity, not a learning experiment. The same identity shows regularity maximizes cyclic triples among odd-order tournaments: convexity minimizes the number of transitive triples exactly when all scores are equal.
+
+The ratio (n+1)/(n−1) in the archive is dim Sym/dim Skew. This includes the scalar line in Sym. If the scalar line is first removed, the ratio becomes (n+2)/n, since dim Sym₀=(n−1)(n+2)/2. Neither fixed dimension ratio is a prediction of the energy of a particular learned matrix. No external gauge claims or benchmark percentages are verified here.
+
+The [return-shell integrality obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798293643892639) illustrates the same distinction between a number echo and a mechanism: its modulus comes from a named integer recurrence, whereas the order-eleven ratio comes from the unique source of each triple. For Gilbreath an analogous source assignment would have to operate on actual consecutive-prime gap configurations; this proof does not supply one.

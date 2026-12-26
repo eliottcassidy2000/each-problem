@@ -3663,9 +3663,21 @@
     {
       "session": "opus:2026-03-16:S90ea",
       "path": "research-index/euler-s90dy-ea-provenance.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90eb",
+      "path": "research-index/euler-s90eb-ed-provenance.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ec",
+      "path": "research-index/euler-s90eb-ed-provenance.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90ed",
+      "path": "research-index/euler-s90eb-ed-provenance.md"
     }
   ],
-  "next": "a257763a97eea094c81680e039379ffbc7a950a1",
+  "next": "35abc80955cfd7ae41f5b200c352114bdc92afe7",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3686,7 +3698,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90eb",
+  "next_session_id": "opus:2026-03-16:S90ee",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -3799,9 +3799,13 @@
     {
       "session": "opus:2026-03-17:S91k",
       "path": "tournaments/euler-s91k-mergeable-pair-score-sufficiency.md"
+    },
+    {
+      "session": "opus:2026-03-17:S91l",
+      "path": "tournaments/euler-s91l-mathematical-oracle-domain-certificates.md"
     }
   ],
-  "next": "c5a9c529ab7a5fd3ba609aa4a683a253fe6abcd9",
+  "next": "9bdeada8a49c33df711bb829205111fc698ce4bf",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3822,7 +3826,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-17:S91l",
+  "next_session_id": "opus:2026-03-17:S91m",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

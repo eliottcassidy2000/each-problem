@@ -1,0 +1,7 @@
+# S152: perplexity is exponential, not a retained-quality fraction
+
+[S152](https://github.com/eliottcassidy2000/math/commit/8fcb078e08c20cd16bf82568744f166f18f34a2d) reports baseline PPL 4.37 and compressed PPL 7.50,7.63,7.83. If evaluated on a shared token stream, the added ideal log-loss in bits/token is log₂(PPL_compressed/PPL_baseline), approximately 0.779,0.804,0.841. Saying “58% quality” does not follow: the reciprocal PPL ratio is just the ratio of geometric-mean true-token probabilities. Averaging PPL across seeds before taking logs reports a different statistic from averaging each seed's log loss.
+
+A useful exact benchmark using both score records is the sequence mixture. If p gives the baseline predictive distribution and q the compressed one, mix the whole sequence with prior weights 1/2,1/2 and update them by Bayes after each observed token. Its ideal code length is −log₂((p(x)+q(x))/2) ≤ min(−log₂ p(x),−log₂ q(x))+1. This is one bit per full stream, not one bit per token; it is not free in compute or cache. For arbitrary marked slices with token fractions w_i, aggregate bit loss is Σw_iℓ_i and aggregate perplexity is ∏PPL_i^w_i. These formulas show exactly where seed, cohort and physical-window aggregation may hide the costs of a small slice. They do not predict trained architecture performance.
+
+As in Gilbreath, a useful scalar average is not a certificate for the worst named position. This cross-field statement does not imply a bound on prime gaps.

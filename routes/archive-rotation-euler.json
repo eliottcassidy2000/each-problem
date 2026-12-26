@@ -4023,9 +4023,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S17",
       "path": "collatz/march21-s17-finite-weighted-landing-ledger.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S17b",
+      "path": "tournaments/march21-s17b-polytope-and-landing-layer-cake.md"
     }
   ],
-  "next": "223a79e08677127a0e9d774a9fa4b520699a5a88",
+  "next": "7977e82ad6bb32e580ca647894ef9692d8a20af1",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4046,7 +4050,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S17b",
+  "next_session_id": "kind-pasteur:2026-03-21:S17c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

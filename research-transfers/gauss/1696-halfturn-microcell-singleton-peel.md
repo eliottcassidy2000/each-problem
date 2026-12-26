@@ -1,0 +1,24 @@
+# Transfer 1696 — A polynomial singleton-clause peel closes new half-turn microcell banks
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59927. The archive's n=14 half-turn cube motivates a fully named elimination rule that avoids exhaustive binary masks in certain larger banks. It strengthens the prior half-turn shell work only at orders where the new peel empties.
+
+Let n be even, write normalized v_1=0 and every v_i either 0 or n/2. Let S be the indices with v_i=n/2. Even s are scalar and always blocked. For odd s, a pattern b_i has old blocker set B={i:b_i∈{0,n−1}} and shifted blocker set A={i:b_i∈{n/2−1,n/2}}. The cell resolves iff B⊆S and A∩S=∅. Thus to avoid it S must obey the clause B⊄S or A∩S≠∅.
+
+Use only rows with |B|=1, say B={i}, which assert i∈S implies at least one A-index lies in S. Given U containing all possible S, if there is some row for i with A∩U=∅, remove i from U. Initialize U={2,...,n−1}. Every removal is forced in every normalized full blocker by induction. If U empties, the zero normalized vector is the unique full blocker of the entire half-turn bank. This is a monotone dual-Horn elimination and terminates in ≤n−2 rounds. If U is nonempty, it is the largest solution of the singleton-row implications within the initial universe: each retained i has a neighbor in every corresponding A, and excluded indices impose no requirement. It need not satisfy the omitted |B|≥2 clauses.
+
+## Exact expanded census
+Construct all n Farey-scaled copies as in transfer 1691, for even n=4..100. For each cell count old blockers and retain shifted mask only when there is exactly one. Iterate the simultaneous removal rule. The following bank has empty terminal universe (n,round count):
+[[6,3],[12,7],[22,9],[24,9],[44,11],[46,11],[48,11],[86,13],[88,13],[90,13],[92,13],[94,13],[96,13]]
+
+Full bank summary (n, number of peel rounds, remaining cardinality):
+[[4,0,2],[6,3,0],[8,1,5],[10,1,7],[12,7,0],[14,2,10],[16,2,12],[18,2,14],[20,4,14],[22,9,0],[24,9,0],[26,3,21],[28,3,23],[30,3,25],[32,3,27],[34,3,29],[36,5,29],[38,5,31],[40,5,33],[42,5,35],[44,11,0],[46,11,0],[48,11,0],[50,4,44],[52,4,46],[54,4,48],[56,4,50],[58,4,52],[60,4,54],[62,4,56],[64,4,58],[66,4,60],[68,6,60],[70,6,62],[72,6,64],[74,6,66],[76,6,68],[78,6,70],[80,6,72],[82,6,74],[84,6,76],[86,13,0],[88,13,0],[90,13,0],[92,13,0],[94,13,0],[96,13,0],[98,5,91],[100,5,93]]
+
+Thus n=86,88,90,92,94,96 are certified without a 2^84-or-larger enumeration. The n14 residual is nonempty (ten potential marked coordinates), so the new rule alone does not reproduce its full special cube proof. No all-even-order statement follows. The exact cell bank requires only O(n³) cells; scanning each takes O(n), and peeling takes at most n rounds. A small explicit certificate can record for each removed i its old-singleton row and the earlier exclusions of the shifted mask A. This preserves the named dependency graph.
+
+This is a classification in the abstract half-turn residue-pattern model; it neither proves the whole normalized alphabet theorem nor any unrestricted Lonely Runner case.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/5c2b55105dd29d6e58ac743b90437dd1d3c9356f — kind-pasteur-2026-07-03-S31: close-out -- density bridge (step 1) closed all arities <=12 (base_floor_of_cite/_gen/_list_of_cite, HYP-4048, kernel-pure, corpus 8634) + rational/irrational reflection + INDEX/SESSION-LOG + length_ge_of_safe_interval handoff (reduced to Norm length-extensionality)
+- https://github.com/eliottcassidy2000/math/commit/009e84522d0db7720cf91030e68f47f8fa2b9eb5 — mac-mini-2026-06-27-S73: the Joukowski/De Moivre bridge (HYP-3154) -- LRC Lee-Yang circle = tournament real-rooted class via w=z+R^2/z; ideal=7th cyclotomic (cap=2cos(2pi j/7) de Moivre angles), dip=off-7-fold deviation=Im(w)=real-rootedness defect; consec=max-coverage/min-off-circle (0/400); apex 7<9 in proved claw-free window; reframes dip>=0 as Lee-Yang stability (NOT a proof)
+- https://github.com/eliottcassidy2000/math/commit/f877a3842d2d5ae6a7d4209f86ce22f2a5060ed4 — death-star-2026-07-20-S76: structural thinking-ways atlas + 3 unifications (reify-everything / one nullcone across 4 threads / obstruction=symmetric-config); CONVERGENT with fleet binary-form burst (credits klein THM-1805/1810, boxeph THM-1800, mac-mini THM-1815, opus THM-1810); n=5 eigenvalue-degeneracy compute; HYP housekeeping ceded 8600/8605/8610 -> renumbered S75=8611, S76=8612; flagged within-fleet THM-1810 dup
+The density-bridge and spectral-circle lenses distinguish a positive finite cell certificate from a broad analytic inference. The structural atlas suggests reifying the obstruction as a dependency graph, here with exact old-singleton rows. The peer's physical endpoint peel is related in form but has a different set of vertices and constraints.

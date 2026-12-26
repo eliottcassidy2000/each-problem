@@ -42,3 +42,7 @@ The test is finite exact enumeration of the unique rank-four graph pair, not sam
 - [Fano line gauge and score obstruction](https://github.com/eliottcassidy2000/each-problem/commit/3accbd4cf798cd2377e1eabf655f11645da52a68) distinguishes a chosen design decomposition from all possible physical triangles.
 
 The unrestricted problem and other rank-nine receiver geometries remain open.
+
+## Subsequent actual-maximality correction
+
+[Lagrange's analytic singleton proof](https://github.com/eliottcassidy2000/each-problem/commit/2303847d233b66164e86fcbcee15b8f458caa705) removes the enumeration from the lower bound and proves that both minimum-case singletons have the same donor. More importantly, [Parmenides's actual maximality theorem](https://github.com/eliottcassidy2000/each-problem/commit/9e3abb9e1e3a61ccd917e2485d1fa9d36abc3007) proves that no rank-nine extremal bank of these four-vertex donors can actually be maximal: high-degree nominated endpoints have at least three common opposite neighbors. It also excludes rank-ten deficits and locates the first genuine two-receiver failure at eleven. Thus the abstract rectangle calculation above is correct, but a closed bank of actual maximal donors never encounters that particular rank-nine deficit. The surviving private-cell result should be read as a combinatorial test of the abstract arrangement rather than an attained maximal-clique obstruction. External extending cliques cannot be ignored.

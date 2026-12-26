@@ -4383,9 +4383,13 @@
     {
       "session": "opus:2026-03-21:S138",
       "path": "tournaments/march21-s138-fano-cycle-orientation-bits.md"
+    },
+    {
+      "session": "opus:2026-03-21:S139",
+      "path": "recurrences/march21-s139-complex-tribonacci-mode.md"
     }
   ],
-  "next": "69a5eea9104b08bfc77172edf2ccf477afad1c13",
+  "next": "56cda80471798bb216bcc9f2036b4cfa7c3ef881",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4406,7 +4410,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S139",
+  "next_session_id": "opus:2026-03-21:S140",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

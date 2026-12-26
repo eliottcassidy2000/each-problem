@@ -797,3 +797,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 390/5415 · index5035 · 2026-11-04 main S190 (pinned 7aa86d85) · b849e17b1fd6b59c6657802e8677012575607b60 · all-port planar parity rank ((2+sqrt2)^k+(2-sqrt2)^k-2*2^k)/4 via crossing smoothing and CKN rank; sparse physical pivot probes, 203455 pair checks. Slack1798328508.881639. Next index5036 S191.
 
 - 391/5415 · index5036 · 2026-11-04 main S191 (pinned 7aa86d85) · 315b9ade8fd3304bd87a753297e5482f4e52a31b · fixed-H eventual class polynomial from ordered strong-core lists, degree Omega(h) when prime factors attained, labeled aut-weighted law and simplex neutral gaps; complete small census through6. Slack1798328674.351759. Next index5037 S192.
+
+- 392/5415 · index5037 · 2026-11-05 main S192 (pinned 7aa86d85) · 5c4304655cd57840461ae339cbeedb74fc738da0 · positive independent Bernoulli block carrier at OCF activity2, maximal runs exactly cycle intervals, marked occupation, run variance and homogeneous CLT, 15171 controls. Slack1798328831.845279. Next index5038 S193.

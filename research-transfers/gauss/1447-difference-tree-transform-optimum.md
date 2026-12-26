@@ -1,0 +1,18 @@
+# Transfer 1447 — Difference-tree transform optimum and strict non-star example
+Source: https://github.com/eliottcassidy2000/math/commit/ed8f98bd4787dacab43135288144a6ce8f265f50
+
+The source selects one of three root-star color transforms per image. There is an exact extension for arbitrary channels when the coding objective is sum of marginal conditional entropies rather than actual bytes.
+
+**Theorem.** Let X_1,...,X_k take values in Z/q and C be any common, already-known causal context. A rooted spanning tree transforms the vector to the root value X_r and the edge differences X_child−X_parent. It is invertible for any q (traverse the tree from the root). If independent conditional marginal coding is used, its ideal expected length is
+H(X_r|C)+sum_{ij in T} H(X_i−X_j|C).
+The weights are symmetric because negation is bijective. The optimal root is a minimum-entropy channel, and the optimal tree is a minimum spanning tree with these difference weights, independent of root choice. For a forest with arbitrary number of roots, adjoin a virtual node 0 with X_0=0 and find one MST using weights H(X_i|C) on 0i; deleting virtual node recovers all components. The objective follows by additivity of independent marginal log-loss. Invertibility preserves H(X_1,...,X_k|C), so the remaining redundancy is exactly conditional total correlation of the transformed coordinates. There is no general byte or universal optimum over nonlinear transforms. If each coordinate has its own differing context or actual coder, the additive edge objective must be recomputed.
+
+**Strict non-star witness.** Let k=4, q=2, X_1 uniform, X_(i+1)=X_i XOR E_i for independent Bernoulli(1/4) errors. Every channel uniform, and a distance-d difference is Bernoulli((1−(1/2)^d)/2). The named edge weights grow strictly with distance, and the path of consecutive channels is the unique MST. Cost 1+3h₂(1/4)=3.433834373..., exactly joint entropy. Best star has cost 1+2h₂(1/4)+h₂(3/8)=3.576990252..., strict gap .143155878 bits/vector. Direct enumeration of 16 weighted inputs yields difference probabilities d=1,2,3 of 1/4,3/8,7/16. This extends to every k≥4 with positive gap for all 0<p<1/2 (for k=3 every spanning tree is a star). No improvement claim for Kodak RGB beyond the source's own reported experiment.
+
+The named tree can be shared or sent; there are k^(k−2) labeled trees and k root labels, so k≥2 costs at most ceil((k−1)log2 k) bits by enumerating root and Prüfer word. For N repeated vectors the asymptotic gap in the example exceeds this fixed sidecar. Context and entropy-model learning costs are separate.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/60498f8e01937042f084066dcf8db0985716167c — opus-2026-06-01-S551: LRC@14 sieve has no finite completeness threshold; witness denominator unbounded (HYP-2052)
+- https://github.com/eliottcassidy2000/math/commit/7fef3a488819ca95a1321086c4d7e01adf7d4231 — opus-2026-07-20-S413: THM-1570 -- one-sided conjecture proved by Rabinowitsch saturation over all of C (span {-1,0,+1}, deg<=1); Laplace/GMC(1) layer settled for all degrees via phase stabilisation (verified to 8 digits incl. complex e^i); GMC(2) gap now stratified
+- https://github.com/eliottcassidy2000/math/commit/01368629c3b79d1730f5a1ec5d010dcd28ae3e2e — opus-2026-03-21-S108: session close — exact three-factor OCR formula
+The unbounded LRC witness denominator warns against finite transform menus when channel count grows. The one-sided saturation result and exact three-factor OCR formula both illuminate separation of a complete named factorization from its scalar evaluation. Hadamard's completed shifted product and Ramanujan's exact block quotient also retain shared coordinates before counting.

@@ -701,3 +701,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 342/5415 · index 4987 · 2026-11-02 main S142 (pinned 7aa86d85) · 925fad077484f1dd9bf107cc396a145436d3d255 · first symmetric 5p count p=3079, all-order reduction to two interacting 5-orbits, 1440 dual DP. Slack 1798245471.201719. Direct Gilbreath bilateral 00 all dyadic exclusion via Boolean downset classification and five local mod15 patterns 8e70715939ede72e3d78f9a5f0f20a9cf82cf14a Slack 1798245632.287819.
 
 - 343/5415 · index 4988 · 2026-11-03 main S143 (pinned 7aa86d85, both packets) · 4d353ec2a1f6747d430fea70ad067783e02e2215 · exact F5 nine-trace extension magic iff degrees1,3 (odd mod625 signed equations and even 5-adic mean lift). Slack1798245836.439279. Direct Gilbreath mod15 B7 sharp periodic lift and B3..6 finite cutoff aec4eb44c744b58da57400effc756cfb63f37655 Slack1798245991.031549.
+
+- 344/5415 · index 4989 · 2026-11-03 main S144 (pinned 7aa86d85) · c22f4dd54fe30520730af3985b2943c1692d6967 · exact Alpoge quotient-zero scheme, embedded point preimages 3^j by good reduction and Hensel, squarezero nilradical length(3^m−1)/2. Slack1798246151.933389.

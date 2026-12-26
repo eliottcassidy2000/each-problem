@@ -3531,9 +3531,17 @@
     {
       "session": "opus:2026-03-16:S90cl",
       "path": "moore-graphs/euler-s90cl-petersen-matching-dual.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cm",
+      "path": "gilbreath/euler-s90cm-s90cn-dyadic-shell-endpoints-and-interior-obstruction.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cn",
+      "path": "gilbreath/euler-s90cm-s90cn-dyadic-shell-endpoints-and-interior-obstruction.md"
     }
   ],
-  "next": "f33e977d18e252bfa3310e82eec501a3124f2e01",
+  "next": "0fc0da3b79d9436bfd55938aac3b6de011848c4f",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3554,7 +3562,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90cm",
+  "next_session_id": "opus:2026-03-16:S90co",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **120/5413**. Next **922**, raw923, opus:2026-03-22:S192, source 738d456140271628e9b95e05ff0d09a6d4c65432 (pinned manifest line 925).
+Completed **121/5413**. Next **923**, raw924, opus:2026-03-22:S193, source 7a58866fadb077b928a06bc95aaf8625ebe3953e (pinned manifest line 926).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -256,3 +256,5 @@ Completed **120/5413**. Next **922**, raw923, opus:2026-03-22:S192, source 738d4
 |119|920|[S190](https://github.com/eliottcassidy2000/math/commit/c321c3a0f91ddd1035a5ba7365f25f420004faee)|[Sharp first physical edge deficit, twin transpositions and corrected Wallis heuristic](https://github.com/eliottcassidy2000/each-problem/commit/b24b6e0cb08c79c117677f7d7c32a6b18361ee0d)|
 
 |120|921|[S191](https://github.com/eliottcassidy2000/math/commit/2c2e4917d0f26d05404960fe766560bafb23385f)|[Exact ordinary score two-step return memory via cut compositions](https://github.com/eliottcassidy2000/each-problem/commit/3bbed82c33ef162d2b4efcb3e10726eabbde686a)|
+
+|121|922|[S192](https://github.com/eliottcassidy2000/math/commit/738d456140271628e9b95e05ff0d09a6d4c65432)|[Exact paired score-sensitive alignment and uniform diameter bound](https://github.com/eliottcassidy2000/each-problem/commit/7d042d1e3c3b78445f81a08dcb038d3e0796d0f8)|

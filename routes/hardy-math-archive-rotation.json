@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 265,
+  "next_index": 266,
   "completed": [
     {
       "index": 5227,
@@ -2715,6 +2715,12 @@
       "id": "kind-pasteur:2026-03-14:S96",
       "commit": "610f73a840c40fc2213be5e4673591a5c3379129",
       "path": "research/tournaments/hardy-archive-0451-eulerian-cyclotomic-pole-and-marked-norm.md"
+    },
+    {
+      "index": 265,
+      "id": "kind-pasteur:2026-03-14:S97",
+      "commit": "99f9495c64d7662f42ae22f8f2d96a435c07e5e4",
+      "path": "research/tournaments/hardy-archive-0452-fano-cyclic-orientation-orbits.md"
     }
   ],
   "initial_manifest": {

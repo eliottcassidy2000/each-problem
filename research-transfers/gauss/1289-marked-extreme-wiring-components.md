@@ -1,0 +1,32 @@
+# Transfer 1289 — exact connected component classification of marked extreme-score wiring
+
+Source [Opus S200](https://github.com/eliottcassidy2000/math/commit/4a2f81d60a79bbd234e85e848f2dfb07f0dacf80) reports overlapping source/sink fibers of the isomorphism-class graph. Its full Q_(2n−3) wiring does *not* preserve the requirement that the named source/sink are actually extreme; the induced unmarked fiber can also use other marks. We keep the two named vertices throughout and classify the exact feasible wiring subgraph.
+
+Let the fixed inner tournament B have m vertices and degrees d_i. Added vertices x,y are required to have maximal and minimal outdegrees respectively (ties allowed). Define a_i=1[x→i], b_i=1[i→y], t=1[x→y], A=sum a_i,B'=sum b_i. Their scores are S=A+t, R=m−B'+1−t; inner scores are d_i+1−a_i+b_i. A chart is feasible iff every inner score lies in [R,S] and R<=S. A marked boundary edge changes one bit; no interior edge moves.
+
+## All-order component classification
+Every feasible chart is either isolated or in the single component containing all-one wiring. The isolated charts are exactly:
+- regular extensions with t=1;
+- a possible unique nonregular exceptional chart defined below.
+
+Proof: if t=0, setting t=1 raises S and lowers R and changes no inner degree, so always feasible. With t=1, denote alpha=#a_i=0, beta=#b_i=0. Then S=m−alpha+1,R=beta. Call a move forward if it sets a zero bit to one. An a_i flip is feasible iff inner score>R, and a b_i flip iff inner score<S. This follows directly from its simultaneous score change: a flip raises S and lowers that inner score by one, a b flip lowers R and raises that inner score by one. At S=R every boundary move is invalid (including t back to zero), hence regular t=1 is isolated.
+
+At S>R, a nonterminal chart with no forward move must have each missing-a vertex at R and each missing-b vertex at S; the two sets are disjoint. Neither can be empty, since missing a with beta=0 would force d_i+2=0, and missing b with alpha=0 would force d_i=m+1. Such a state is isolated: any backward a move lowers S while at least one old top vertex stays at S or is raised; any backward b move raises R while at least one bottom vertex stays at R or is lowered; changing t back to zero violates both extreme conditions. Every other feasible chart admits a forward walk increasing the bit sum at each step. It cannot enter an isolated state along an edge, so ends at all ones. This proves the classification.
+
+In a nonregular isolated chart, the missing-a set has internal degrees beta−2 and missing-b set has internal degrees m−alpha+1. All other vertices (a=b=1) must have beta−1<=d_i<=m−alpha. Thus beta=d_min+2, alpha=m+1−d_max; isolated chart exists iff multiplicities of d_min,d_max are respectively alpha,beta, the two extrema are distinct, sets disjoint, and alpha+beta<=m. These conditions construct the unique chart (S>R follows from S−R=m−alpha−beta+1). Every other degree then automatically lies in the required interval. The two internal degree sums imply beta−2 >= (alpha−1)/2 and alpha−2 >=(beta−1)/2, hence alpha+beta>=6. The first nonregular isolated chart is therefore m=6, n=8: inner B is ordered join of two directed triangles, high triangle→low triangle; a is zero on low triangle, b zero on high triangle. The named scores of x,y are 4,3. In lex pair-bit convention (bit 1 forward), inner mask20513 and boundary mask4600 are an exact example. The marked feasible graph has 192 charts, components [191,1]. At every larger m include an arbitrary middle tournament between high and low triples with high→middle→low, setting a=b=1 on middle. The same isolated construction works, with no claim of isolation after forgetting the marks.
+
+For odd m the regular t=1 isolated charts exist only if d_i∈{q−2,q−1,q}, q=(m+1)/2. Equal numbers c of low and high follow by the degree sum. Low vertices force (a,b)=(0,1), high force (1,0), and middle require a=b. Exactly binom(m−2c,q−1−c) choices meet S=R=q. Even m admits no regular extension because n is even.
+
+## Exact count in a marked quotient
+For each fixed t,S,R, and permutation pi in Aut(B), let l range over its vertex cycles, d_l their common inner degree. The number of fixed feasible wirings is the coefficient of X^(S−t)Y^(m+1−t−R) in
+prod_l sum_{a,b∈{0,1}, R<=d_l+1−a+b<=S} X^(l a)Y^(l b).
+Sum over admissible S,R,t and average over Aut(B). This is an exact marked fiber Burnside, not an unmarked source/sink class overlap count.
+
+Replay for small m:
+function wiring(m,t){let deg=Array(m).fill(0),k=0;for(let i=0;i<m;i++)for(let j=i+1;j<m;j++){if((t>>k++)&1)deg[i]++;else deg[j]++}let lim=1<<(2*m+1),valid=new Uint8Array(lim),isolated=0,reg=0,total=0,comps=[];for(let w=0;w<lim;w++){let h=w>>(2*m),a=w&((1<<m)-1),b=(w>>m)&((1<<m)-1),pc=x=>x.toString(2).replace(/0/g,'').length,S=pc(a)+h,R=m-pc(b)+1-h;let ok=true;for(let i=0;i<m;i++){let d=deg[i]+1-((a>>i)&1)+((b>>i)&1);if(d<S?d<R:d>S){ok=false;break}}if(ok&&S>=R){valid[w]=1;total++;if(S===R&&h===1)reg++}}let seen=new Uint8Array(lim);for(let w=0;w<lim;w++)if(valid[w]&&!seen[w]){let q=[w];seen[w]=1;for(let h=0;h<q.length;h++)for(let j=0;j<2*m+1;j++){let v=q[h]^(1<<j);if(valid[v]&&!seen[v]){seen[v]=1;q.push(v)}}comps.push(q.length);if(q.length===1)isolated++}return {m,t,deg,total,reg,isolated,comps:comps.sort((a,b)=>b-a)}}
+All 2+8+64+1024 inner masks at m=2..5 have exactly one nonisolated component plus the predicted regular isolated states; the all-order proof explains that census. The marked chart isolates are a concrete obstruction to equating the full wiring cube with the extremal-score constrained graph, closely paralleling [Ramanujan's one-seam port criterion](https://github.com/eliottcassidy2000/each-problem/commit/36bb46848466f52f854f00a9263419441424512c), where a local allowed move graph differs from unrestricted interleaving.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9f3af426129b8b8277ccdc70b33653c56e95c0fd — mac-mini-2026-07-13-S79: session log -- residue diagnosed as middle-order-dominated resummation; constructive arc closed at its honest boundary (= LRC14)
+- https://github.com/eliottcassidy2000/math/commit/1e345e50fe1f8735f1700d7fcf044eb11c3a4e63 — oracle-2026-05-30-S7: ExamplesExtended + H = 27 phase transition + Pascal row sum
+- https://github.com/eliottcassidy2000/math/commit/f87458af6eb52145970dd49ec9382618dae3e78c — opus-2026-03-16-S90bd: dimension ladder — two perpendicular ladders (Bott d->2d, Mersenne k->2^k-1), the (d,k) grid

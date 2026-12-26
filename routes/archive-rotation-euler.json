@@ -3903,9 +3903,13 @@
     {
       "session": "opus:2026-03-20:S92j",
       "path": "tournaments/s92j-paley-occurrence-and-support-polynomials.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92k",
+      "path": "tournaments/s92k-paley-spectrum-and-literal-pairing.md"
     }
   ],
-  "next": "884df373076afad8977d902e5b966fa86cdf7700",
+  "next": "a1be8b68eeffd3cb42426e698eb180575cfc1836",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3926,7 +3930,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92k",
+  "next_session_id": "opus:2026-03-20:S92l",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

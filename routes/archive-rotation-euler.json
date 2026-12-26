@@ -3911,9 +3911,13 @@
     {
       "session": "opus:2026-03-20:S92l",
       "path": "hamilton-paths/s92l-walsh-orthogonality-not-three-wise-independence.md"
+    },
+    {
+      "session": "opus:2026-03-20:S92m",
+      "path": "tournaments/s92m-cayley-torsion-and-projection-memory.md"
     }
   ],
-  "next": "198c46274a5e29c487ed14f95ea9618e5fea6798",
+  "next": "86978ccc91adf3b9af4c517eb80cac31eac76d91",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3934,7 +3938,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-20:S92m",
+  "next_session_id": "opus:2026-03-20:S92n",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

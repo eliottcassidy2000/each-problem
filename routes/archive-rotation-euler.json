@@ -3527,9 +3527,13 @@
     {
       "session": "opus:2026-03-16:S90ck",
       "path": "chan-pak/euler-s90ck-fano-cyclic-orientation-orbits.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90cl",
+      "path": "moore-graphs/euler-s90cl-petersen-matching-dual.md"
     }
   ],
-  "next": "fb733f8a9895165481b3f06dc2cf14ea24f2e0cb",
+  "next": "f33e977d18e252bfa3310e82eec501a3124f2e01",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3550,7 +3554,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90cl",
+  "next_session_id": "opus:2026-03-16:S90cm",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

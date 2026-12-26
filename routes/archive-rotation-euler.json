@@ -3567,9 +3567,13 @@
     {
       "session": "opus:2026-03-16:S90cx",
       "path": "collatz/euler-s90cx-exact-rapidity-drift-audit.md"
+    },
+    {
+      "session": "opus:2026-03-16:S90da",
+      "path": "tournament-tiling/frozen-legal-distance-via-strong-cards.md"
     }
   ],
-  "next": "c6f262541fa6ccfe8df811c1056952b32fc6bd76",
+  "next": "408456383a7a2afdbae658678ad00ea044aa4a23",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3590,7 +3594,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-16:S90da",
+  "next_session_id": "opus:2026-03-16:S90db",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

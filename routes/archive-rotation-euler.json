@@ -4071,9 +4071,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S18j",
       "path": "tournaments/march21-s18j-coxeter-scope-and-spectral-probe.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S18k",
+      "path": "collatz/march21-s18k-equal-slope-physical-witness.md"
     }
   ],
-  "next": "d3966cd723e5c8262c3d9fec14fa2f84ab2ebdea",
+  "next": "3a2fd3eca02d9f9f0faf1844e373166e929af28e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4094,7 +4098,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S18k",
+  "next_session_id": "kind-pasteur:2026-03-21:S18l",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

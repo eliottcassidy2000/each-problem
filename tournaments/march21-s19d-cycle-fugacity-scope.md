@@ -1,0 +1,5 @@
+# S19d: the ring graph's two fugacities
+
+The [archived S19d chemistry analogy](https://github.com/eliottcassidy2000/math/commit/0183b42b580802668582366e5e5d30eb692955df) uses I(C_6,1)=18=h(E7). There is a precise common polynomial behind the q=1 and q=2 evaluations. For a cycle C_m, m>=3, its independence polynomial is tr(T(q)^m), where T=[[1,q],[1,0]]. The trace scans periodic 0/1 states, forbids adjacent ones, and contributes q once per occupied vertex. The characteristic equation is x²=x+q. At q=1 this gives the Lucas number L_m; at q=2 the eigenvalues are 2 and -1, giving 2^m+(-1)^m. Thus C4 gives 7 and 17, while C6 gives 18 and 65. The value 18 reflects the Lucas recurrence, not a proven Coxeter correspondence.
+
+For a tournament, the odd-cycle conflict graph uses one named directed odd cycle (length >=3) per vertex and adjacency for physical intersection. Its evaluation at 2 counts directed Hamilton paths, but the above closed form applies only if its actual conflict graph is a cycle. No assertion is made that a ring graph is such a conflict graph, nor that the index alone predicts a chemical property.

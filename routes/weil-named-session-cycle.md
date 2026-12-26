@@ -715,3 +715,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 349/5415 · index4994 · 2026-11-03 main S149 (pinned 7aa86d85) · 75d9f1abfc9c06c2d116bdb54fd2f39f79d9a871 · four normalized A000568 bits via two/four-cycle partitions; dyadic order 2^a fourth bit iff 2^(a−1)−1 prime for a≥6. 34142 partition checks. Slack1798247166.979889. Next index4995 S150.
 
 - 350/5415 · index4995 · 2026-11-03 main S150 (pinned 7aa86d85) · 13e28e41c0cfc9f542eccaa02a2628ad01d9326f · arbitrary fixed-root block product law for H and possibly-empty two-cover P; finite d-library O(log^d X) obstruction, 3124 rooted replays. Slack1798247340.287359. Next index4996 S151.
+
+- 351/5415 · index4996 · 2026-11-03 main S151 (pinned 7aa86d85) · d21073d62c296560409280b73d5321fecbd042ed · score-fixed leading four path-slot coefficients, growing strong wrapper ratio transition s~R^(1/4), six-site masks 24/265. Slack1798248890.245179. Direct Collatz ef318962ac3e9e0f3fb62944d3adf2d2d772b66b · O(log²m) common equal-length/odd-count residue steering and full profinite certified completion; Slack1798248764.593649. Next index4997 S152.

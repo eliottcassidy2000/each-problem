@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **122/5413**. Next **924**, raw925, opus:2026-03-22:S194, source 3d4e89d4582dec2fad50078a2d93c661b280cced (pinned manifest line 927).
+Completed **123/5413**. Next **925**, raw926, opus:2026-03-22:S195, source a3dc8c8102b004776e1a8ed54d3b0b3aa187567a (pinned manifest line 928).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -260,3 +260,5 @@ Completed **122/5413**. Next **924**, raw925, opus:2026-03-22:S194, source 3d4e8
 |121|922|[S192](https://github.com/eliottcassidy2000/math/commit/738d456140271628e9b95e05ff0d09a6d4c65432)|[Exact paired score-sensitive alignment and uniform diameter bound](https://github.com/eliottcassidy2000/each-problem/commit/7d042d1e3c3b78445f81a08dcb038d3e0796d0f8)|
 
 |122|923|[S193](https://github.com/eliottcassidy2000/math/commit/7a58866fadb077b928a06bc95aaf8625ebe3953e)|[Exact two-scale marked edge-orbit Burnside deficit](https://github.com/eliottcassidy2000/each-problem/commit/666132d87e8c931f018ff49bf32b193d150efb4b)|
+
+|123|924|[S194](https://github.com/eliottcassidy2000/math/commit/3d4e89d4582dec2fad50078a2d93c661b280cced)|[Full seven-vertex Hamilton-height global basin and barrier deck](https://github.com/eliottcassidy2000/each-problem/commit/b43488ea6867034f344c761853ce438fdd257d83)|

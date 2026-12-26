@@ -1,0 +1,15 @@
+# Transfer 1675 — exact quarter-parity fourth moment and cyclic near-regular pair bank
+Source: https://github.com/eliottcassidy2000/math/commit/862294e6bde01627af77977544c33824b06f1a19
+For a regular tournament on n=2m+1, S is the skew sign adjacency (zero diagonal, S_ij=1 if i→j). Let c_ij count common out-neighbors of distinct i,j. Regularity implies their common in-neighbor count is also c_ij (compare the two total scores among the other vertices). For i≠j, (S²)_ij=n−2−4c_ij. Summing row entries of S² gives off-diagonal mean1, hence c mean (n−3)/4=(m−1)/2 even within each row.
+## Exact trace law
+tr(S^4)=n²(n−1)+16Σ_{i≠j}(c_ij−(n−3)/4)².
+Proof: S² symmetric with diagonal −(n−1), so the trace is the sum of squares of all entries. The offdiagonal entries are 1−4 times centered c, whose linear sum is zero. This supplies the formula.
+For n≡3 mod4 the lower trace value n²(n−1) is achieved exactly by doubly regular tournaments. For n≡1 mod4 the half-integer mean costs at least n(n−1)/4 in squared c deviations, giving tr(S⁴)≥n(n−1)(n+4). Equality iff every c is one of the two adjacent integers. In that equality case each row has exactly (n−1)/2 high pairs and the centered symmetric defect S²−(J−nI) is a zero-row-sum matrix of offdiagonal ±2, commuting with S. The ordinary high-pair graph is therefore regular, a literal endpoint register that scalar spectral moments alone discard.
+## Finite cyclic census (n≡1 mod4)
+Choose one of ±j for each j=1..(n−1)/2 as connection set A. For each d≠0, compute c_d=|A∩(A+d)|. Record E=Σ_{d≠0}(2c_d−(m−1))²; ideal E=n−1. Exhaustive exact subset enumeration yields:
+n=5:4 (4 minimizers); 9:8 (6); 13:12 (4); 17:32 (16); 21:36 (24); 25:40 (20); 29:28 (4); 33:96 (20).
+Thus equality is achieved cyclically at 5,9,13,29 in this range, fails cyclically at17,21,25,33, and the dip at29 warns against monotone extrapolation. The exact count is of connection masks, not isomorphism classes. No assertion of nonexistence among noncirculant boards at failed orders. This is a named pair moment refinement of the archived regular/parity law, not a proof about Hamilton maximizers.
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/40a0bc9f93cf8e050d069744433507c40bb1459d — opus-2026-03-16-S90ec: three-filtration of eigenspaces — SPLIT=8=phi(D)=Bott, INERT=25=5^2, RAMIFIED=21=C(7,2), total=56=T(6)
+- https://github.com/eliottcassidy2000/math/commit/85dc39e0cfc0c46989e13af3186f3dd6e8b130b5 — opus-2026-06-01-S523: regular polygon theorem + twin-Goldbach bridge
+- https://github.com/eliottcassidy2000/math/commit/6df2932276224742d033e2986f91d9d168128028 — opus-2026-07-16-S322: close-out -- THM-883 (Verblunsky wall coordinates: exact harmonic countdown, half-turn sign law, criticality flow, species discrimination) + HYP-6985 + session log

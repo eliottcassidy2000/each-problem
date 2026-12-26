@@ -4139,9 +4139,13 @@
     {
       "session": "kind-pasteur:2026-03-21:S19",
       "path": "tournaments/march21-s19-arc-marginals-and-disjointness.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-21:S19b",
+      "path": "tournaments/march21-s19b-row-softmax-gauge.md"
     }
   ],
-  "next": "bf723425d646c4f8767e577fd2844a6e2e959350",
+  "next": "fd3ef948907e377d80dbd57652a2a0626c0a3b87",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4162,7 +4166,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-21:S19b",
+  "next_session_id": "kind-pasteur:2026-03-21:S19c",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

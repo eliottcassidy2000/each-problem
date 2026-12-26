@@ -4467,9 +4467,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ae",
       "path": "tournaments/metagraph/march22-s20ae-equivariant-parity-section.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20af",
+      "path": "tournaments/metagraph/march22-s20af-score-residual-cut-counterexample.md"
     }
   ],
-  "next": "671735fadaa7b3cb4d7394c72a1bf2b8ef25b124",
+  "next": "85b92d377e47a21f082c4ab2da93035c4a1f285e",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4490,7 +4494,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20af",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ag",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

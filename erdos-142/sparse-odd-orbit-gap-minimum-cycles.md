@@ -1,0 +1,13 @@
+# Sparse connected blocker graphs still nearly attain the odd-orbit tariff
+
+The [rectangle density obstruction](https://github.com/eliottcassidy2000/math/commit/df79dc2b4c0198b356296047d1e57bbc8cbfa41e) prevents the earlier saturated witness from fitting in a small label bank. It does not force a small rounding gap. For every odd lane orbit length \(r\ge3\), there are actual connected 3-AP-free blocker boards with exactly \(k\) old sites per lane (arbitrarily large even multiples of \(r+2\)), maximum blocker degree three, only \(O(rk)\) distinct labels, and
+\[
+\tau-\tau^*=\frac{r}{r+2}\frac{k}{2}.
+\]
+The ratio to the one-fiber charge \(k/2\) tends to one as \(r\) grows. Ambient width can be large; no near-extremizer assertion follows.
+
+**Shortest odd cycle.** Traverse any odd graph cycle, recording \(+1\) for an edge advancing its lane and \(-1\) for the reverse. The sum must be a nonzero odd multiple of \(r\). A cycle shorter than \(r\) is impossible; at \(r\) every step advances or every step retreats, which would strictly increase or decrease physical site order around a cycle. Thus the shortest possible odd cycle has length \(r+2\).
+
+**Connected construction.** In one gadget put sites in order of positions \(0,1,\ldots,r+1\), with lane \(c+i\bmod r\) at position \(i\). Use successive edges and the edge from first to last; all are allowed physical edges, and the undirected graph is \(C_{r+2}\). Concatenate gadgets globally, increasing the starting lane \(c\) by two modulo \(r\) each time. Bridge the last vertex of each gadget to the first of the next: the bridge advances its lane, so it is also allowed. Each complete run of \(r\) gadgets visits all starting lanes, because \(r\) is odd. Every lane then occurs \(r+2\) times.
+
+With \(g\) gadgets, the all-half cost is \((r+2)g/2\) and optimal by summing the cycle edge inequalities. The cover cost is \((r+3)g/2\): every contained cycle requires \((r+3)/2\), and in each gadget the alternate vertices from its \(r\) interior positions form an independent set of size \((r+1)/2\) avoiding both bridge endpoints. Thus the bridge adds no integral tax. Take \(g\) any even multiple of \(r\), giving \(k=g(r+2)/r\) and the stated gap. The [generic arithmetic realization](https://github.com/eliottcassidy2000/math/commit/20de36ce453ddded1bf6c4ad0ad1add8f983d937) applies to this ordered graph and gives one distinct new label per edge. For arbitrary growing rectangles with both sides growing the edge density tends to zero by degree three. This separates removal of near-saturated rectangles from finding a cheap integral repair on actual near-maximal sets. Both signed means remain open.

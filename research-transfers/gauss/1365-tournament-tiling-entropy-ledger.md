@@ -1,0 +1,24 @@
+# Transfer 1365 — exact entropy ledger for tournament tiling compression
+
+Source https://github.com/eliottcassidy2000/math/commit/6887717690362403520f3084e2616b51e656871d, an archival engineering status update reporting compression benchmarks. This extension concerns the mathematical codec model; no reproduction of media, benchmark dataset or performance test is claimed.
+
+Let n vertices, M=binom(n,2), m=M-n+1. The full orientation cube has 2^M labeled boards. The fixed-path chart has exactly 2^m masks. A tournament class C has H(C) Hamilton paths and automorphism order a(C). Its labeled orbit size is L_C=n!/a(C); its chart fiber has W_C=H(C)/a(C) masks. The latter follows by choosing a Hamilton path of a representative, relabeling it to the base order, and quotienting by the freely acting automorphism group on paths. Both counts are integers.
+
+This gives two honest lossless enumerative codes. For a labeled tournament encode the class, then a rank in its L_C labelings. For a chart tiling encode the class, then its rank in W_C masks. For uniform sources the chain rule gives exactly
+M = entropy(C under L_C/2^M) + E log2 L_C,
+m = entropy(C under W_C/2^m) + E log2 W_C.
+An optimal prefix code for the class probabilities and a fixed-size rank of ceil(log2 L_C) or ceil(log2 W_C) bits implements each decomposition with expected overhead <2 bits above its source entropy. Thus quotient savings alone do not compress the whole labeled source; restoring the labels pays the conditional entropy. This is the exact version of a symmetry sidecar rather than a universal compressor.
+
+The two class laws are related by size bias:
+P_chart(C)/P_label(C)=H(C)/h, h=n!/2^(n-1) is the uniform labeled mean (as every path order is valid with probability 2^(-(n-1))). Indeed W_C/2^m divided by L_C/2^M equals H(C)2^(n-1)/n!=H(C)/h.
+Therefore chi-square(P_chart||P_label)=Var_label(H/h), exactly. The earlier Walsh formula (https://github.com/eliottcassidy2000/each-problem/commit/8fcf530f627aeb320a6f29400178f7b72fc3a452) gives leading 2/n, so total variation <=(1/2)sqrt(Var_label(H/h)) = O(n^-1/2). This controls a statistical mismatch in selecting a class dictionary; it is not an entropy-rate theorem for arbitrary images.
+
+Another exact way to generate tilings: uniformly choose a labeled tournament, choose uniformly one of its own H Hamilton paths, and use that path as the labeling. For any specific chart mask t probability is n!/(2^M H(t)), since every labeled path identification yields the same tiling and each contributes 1/(2^M H). Its entropy is M-log2(n!)+E_label log2 H. The gap from the uniform chart entropy is log2 h-E_label log2 H>=0 by Jensen; this is precisely the KL divergence of this tilted chart law from the uniform chart. Unlike the uniform chart distribution, the sampler does not weight classes by H. The distinction must be preserved when validating a compression benchmark.
+
+A universal lossless map taking every fixed-length M-bit input to a shorter bit string is impossible by pigeonhole (only 2^M-1 shorter strings exist). The bound allows useful domain-specific predictive gains, but it cannot certify the source's media percentages without the actual corpus and codecs. No music reconstruction is part of this transfer.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/500763a2735e0cb4bc4cf926793bffed7e30b224 — klein-2026-07-20-S355: THM-1580 -- hardness is not discriminating power; poly-time Sum_r a_r fails 5 of 116 cospectral groups at n=7 while #P-hard H fails 69 (14x, easy wins); closes THM-1460(C) by naming the 5 survivors; only 2 groups resist (spec(A), Sum a, H): (1680,47) and (2380,143)
+- https://github.com/eliottcassidy2000/math/commit/e0af296071170b03a8d0c3cbd7c47765e069830e — opus-2026-07-17-S338: close-out -- THM-955 cluster gap lemma + LRCClusterGap draft + HYP-7210 + session log
+- https://github.com/eliottcassidy2000/math/commit/ab43bdeb1ed78eec4231f28f317788181a52387a — kind-pasteur-2026-07-20-S128c123: THM-1690 -- s(M,N)=C(M+N,2)-gcd(M,N)+1 (15 cells, min-guess refuted by (4,6) s=44); tuned cancellation locus = saddle-value collision (r_M-independent, != disc R; (1,2) locus 16(c-3)^3(c^2+3c+9)^3); finishing statement = toral half is DvdK, sole remaining GMC(2) gap is radial Laplace determinacy, bypassed on (1,1) by the orthogonal route. THM-1670 named-next resolved
+Cospectral hardness versus discriminating power supports testing side information separately from decoding runtime; the cluster gap and gcd-sensitive saddle collision warn against cancelling data before auditing the remainder. Euclid's language-minimal dyadic quotient (https://github.com/eliottcassidy2000/each-problem/commit/4caded8d94a43de99519c872f93819d3d132889a) is a different real compression of an observer, not a universal lossless shortening.

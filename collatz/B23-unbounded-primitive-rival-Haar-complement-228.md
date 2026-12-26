@@ -1,4 +1,4 @@
-# A fixed positive Haar complement above 22.8% for the entire B23 endpoint certificate
+# A fixed positive Haar complement above 23.2% for the entire B23 endpoint certificate
 
 This independently strengthens the seminar's 1.66% and 16.5% first-passage tail bounds, using [Ramanujan's primitive floor jump](https://github.com/eliottcassidy2000/math/commit/deaa43d18c56f1ed81dea168f2df9724d97fca6d), [Parmenides' head-lane collision](https://github.com/eliottcassidy2000/each-problem/commit/209800cec6473b9a3f90fb0b2068c238eb6242c2), and the [paired suffix compiler](https://github.com/eliottcassidy2000/each-problem/commit/e5b9a5b5e39ef85cabe17f096a3baa8be4e353d0). The result is an infinite blind spot of a particular strict-slope certificate, **not** an ordinary-integer counterexample or convergence theorem.
 
@@ -24,21 +24,21 @@ N_d ≤ binom(15+floor((8+d)/2),15).
 ```
 In the backwards carry recursion start with maximum possible odd position B+d−1. At each step let g_i be the number of skipped positions before selecting the next odd site. Its parity is forced by the current carry and maximum position. Write g_i=2t_i+ε_i, with ε_i∈{0,1} determined by prior choices. The vector of t_i uniquely determines all selected positions; Σg_i≤B+d−a. Hence Σt_i≤floor((B+d−a)/2), giving the weak-composition bound. This does not require carry injectivity or independence.
 
-## 3. Exact 200-depth tail bound without head-word enumeration
+## 3. Exact 400-depth tail bound without head-word enumeration
 
-For each debt d maintain dp_j(s): number of cost sequences of j inverse odds with cumulative cost s, still above the barrier d+s≥floor(jα)+1 at every positive rung. Start dp_0(0)=1. Before applying the barrier at j, the number at cost s is Σ_(u<s)dp_(j−1)(u). Terms with d+s≤floor(jα) are first crossings; add their count C_(j,d), drop them from dp. Others survive. This exact cumulative-sum recurrence never enumerates any words; truncate s at floor(200α)−d and d at floor(200α)−200, because all earlier first crossings lie inside those limits.
+For each debt d maintain dp_j(s): number of cost sequences of j inverse odds with cumulative cost s, still above the barrier d+s≥floor(jα)+1 at every positive rung. Start dp_0(0)=1. Before applying the barrier at j, the number at cost s is Σ_(u<s)dp_(j−1)(u). Terms with d+s≤floor(jα) are first crossings; add their count C_(j,d), drop them from dp. Others survive. This exact cumulative-sum recurrence never enumerates any words; truncate s at floor(400α)−d and d at floor(400α)−200, because all earlier first crossings lie inside those limits.
 
-Let U_d equal the measured N_d for d≤22 and the polynomial envelope otherwise. Then the mass of the h=13..200 union is at most Σ_h Σ_d U_d C_(h,d)/3^h. BigInt arithmetic gives the exact rational
+Let U_d equal the measured N_d for d≤22 and the polynomial envelope otherwise. Then the mass of the h=13..400 union is at most Σ_h Σ_d U_d C_(h,d)/3^h. BigInt arithmetic gives the exact rational
 ```
-37993828303415082446775129880046675610162010032558405704596842921650579819294629290185861787336
+10091710303366195046385425929296689252582037468470156635427334896713612845424554907869557384729301993275167624863585805247527899497412733857107575503595513944115223520224623240410957624370680
 /
-265613988875874769338781322035779626829233452653394495974574961739092490901302182994384699044001
+70550791086553325712464271575934796216507949612787315762871223209262085551582934156579298529447134158154952334825355911866929793071824566694145084454535257027960285323760313192443283334088001
 ```
 which is below 0.143042. No assumed head or suffix injectivity enters.
 
-## 4. All depths beyond 200
+## 4. All depths beyond 400
 
-Write E=floor(hα). For h≥201 the head count is at most binom(E−d−1,h−1) ≤ binom(E,h)(2/5)^d (if E−d<h the count is zero). Indeed successive decrements of the first argument have ratio (E−h−j)/(E−1−j)≤(E−h)/(E−1)≤2/5 using E<8h/5 and h≥10.
+Write E=floor(hα). For h≥401 the head count is at most binom(E−d−1,h−1) ≤ binom(E,h)(2/5)^d (if E−d<h the count is zero). Indeed successive decrements of the first argument have ratio (E−h−j)/(E−1−j)≤(E−h)/(E−1)≤2/5 using E<8h/5 and h≥10.
 
 The exact first 23 suffix counts and the parity envelope prove K=Σ_d U_d(2/5)^d<5. Sum explicitly through d=80; thereafter consecutive weighted envelope terms have ratio at most 3/5 because their binomial argument changes by at most one, and the ratio of consecutive binomials is (n+1)/(n+1−15). The tail after 80 is at most 3/2 times the term at 80. The aggregate certified bound is 4.754745 (rounded up).
 
@@ -46,15 +46,15 @@ Use α<127/80 (2^127>3^80). The binomial entropy inequality gives
 ```
 binom(E,h)/3^h ≤ [127^127/(80^80·47^47·3^80)]^(h/80) < (19/20)^h,
 ```
-where the last rational-power comparison is verified with integers. Thus the infinite tail h>200 is below 5 Σ_(h=201)^∞ (19/20)^h = 100(19/20)^201 ≈0.003330004.
+where the last rational-power comparison is verified with integers. Thus the infinite tail h>400 is below 5 Σ_(h=401)^∞ (19/20)^h = 100(19/20)^401 <0.00000012.
 
 Combining the exact union, the medium-depth union bound, and the infinite geometric remainder proves
 ```
 P(no strict-slope smaller rival at any depth) ≥
-1 − 331985/531441 − medium_tail − 100(19/20)^201
-> 57/250 = 22.8%.
+1 − 331985/531441 − medium_tail − 100(19/20)^401
+> 29/125 = 23.2%.
 ```
-The lower bound is approximately 22.8940%. This is strict rational certification, not an optimization tolerance.
+The lower bound is approximately 23.2269%. This is strict rational certification, not an optimization tolerance.
 
 Every earlier endpoint of this forward prefix needs no separate union: a rival joining earlier can be followed along the remaining original physical word, leaving its inverse slope ratio unchanged. Equal leading slopes require the same time and odd count, and N_0=1 leaves no distinct equal-slope endpoint word at B=23. For strict slopes the comparison is asymptotic on each cylinder; finite small-n intercept effects are separate. Positive Haar measure in Z_3 does not give any particular positive integer, and additional forward endpoints lie outside this theorem.
 
@@ -118,15 +118,15 @@ const w="11110110110010110101101";
 const guard=checkGuard();if(guard.bad.length||guard.checks!==5203)throw Error("guard");
 const u=cover(w,12);if(u.num!=="331985"||u.den!=="531441")throw Error("finite union");
 const ns=Array.from({length:23},(_,d)=>suffixes(w,d).length);
-const z=tail(200,12,ns),P=z.den,T=z.sum;
+const z=tail(400,12,ns),P=z.den,T=z.sum;
 let S=0n;for(let d=0;d<=80;d++){let N=d<ns.length?BigInt(ns[d]):bin(15+Math.floor((8+d)/2),15);S+=N*2n**BigInt(d)*5n**BigInt(80-d)}
 const kNum=2n*S+3n*bin(59,15)*2n**80n,kDen=2n*5n**80n;
 if(kNum>=5n*kDen)throw Error("K");
 if(2n**127n<=3n**80n||127n**127n*20n**80n>=19n**80n*80n**80n*47n**47n*3n**80n)throw Error("entropy");
-const a=331985n,b=531441n,gTail=100n*19n**201n,j=20n**201n;
+const a=331985n,b=531441n,gTail=100n*19n**401n,j=20n**401n;
 const remain=b*P*j-a*P*j-b*T*j-b*P*gTail;
-if(remain*250n<=57n*b*P*j)throw Error("complement");
-console.log(ns,u.num,u.den,String(T),String(P),Number(remain)/Number(b*P*j));
+if(remain*125n<=29n*b*P*j)throw Error("complement");
+console.log(ns,u.num,u.den,String(T),String(P),Number(remain*1000000000n/(b*P*j))/1e9);
 ```
 
 Three distinct archive lenses: [negative-shadow 8/9/10-digit minimax rates](https://github.com/eliottcassidy2000/math/blob/b4719678c5f122e17989418789fba27de935d527/research/collatz-negative-shadow-sharp-eight-nine-ten-digit-rates.md) distinguish adversarial reveal from fixed integer; [deep ternary atom truncation](https://github.com/eliottcassidy2000/math/blob/b4719678c5f122e17989418789fba27de935d527/research/collatz-ternary-atom-certified-fifteen-digit-bound.md) keeps rigorous uniform tail error instead of sampling; [144/1440 paired backward collar](https://github.com/eliottcassidy2000/math/blob/b4719678c5f122e17989418789fba27de935d527/research/collatz-144-1440-0110-paired-backward-sharp-height-collar.md) separates first-hit precision and physical heights. All three preserve the relevant marked register rather than erasing it.

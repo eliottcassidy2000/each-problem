@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 279,
+  "next_index": 280,
   "completed": [
     {
       "index": 5227,
@@ -2799,6 +2799,12 @@
       "id": "kind-pasteur:2026-03-14:S105h",
       "commit": "adfc4baa08260a764fa14b22b25e40df3e75e92a",
       "path": "research/hardy-s105h-poisson-component-defect.md"
+    },
+    {
+      "index": 279,
+      "id": "kind-pasteur:2026-03-14:S105j",
+      "commit": "c9f5db89fb36ce3edc5b9b624547f9d95e3875e3",
+      "path": "research/hardy-s105j-graded-deletion-interpolation.md"
     }
   ],
   "initial_manifest": {

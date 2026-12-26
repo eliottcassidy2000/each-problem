@@ -1,0 +1,21 @@
+# Exact robust cap-four wall and a two-class nonmixing obstruction
+
+Take a finite integer tape
+    (1,b_1,a_1,b_2,a_2,...,b_N,a_N)
+with a_i in {0,2,4}. The wall is the leading entry of each successive absolute-difference row. The **even-depth wall is identically 1 for every filling** if and only if the first nonzero a_i is 2, or there is no nonzero. This holds for either of two filling classes:
+1. the b_i are arbitrary even integers (no common size bound);
+2. the b_i are arbitrary integers in [0,4] (no parity requirement).
+
+If the first nonzero a_j is 4, then the earliest achievable failure is exactly fine depth 2j in either class. Zero filling witnesses it; at each two-step advance the unselected rail remains zero and the selected rail takes simple absolute differences. Before j the selected input prefix is all zero away from the leading 1, so emissions there are zero under any filling. The wall stays 1 by contraction and parity.
+
+If the first nonzero is a_j=2, the interior neighbor seen by the wall when updating to fine depth 2j is at most 2, by one-rail contraction on its selected input (which ends at 2 and otherwise is zero). This also covers all earlier steps. At all later even wall steps the interior neighbor is even by coarse XOR: its original selected input consisted of even a_i. It cannot be 4. In class 1, all inputs in its cone are even, so divide by 2 and use the [even-ceiling one-rail saturation lemma](https://github.com/eliottcassidy2000/each-problem/commit/2a5f3a92a2a7961a945099459bd0dce25fc023d9): the midpoint 1 forbids a normalized apex 2. In class 2, the actual interior cone is bounded in [0,4] and contains the original midpoint 2; the [ordinary extreme-only lemma](https://github.com/eliottcassidy2000/each-problem/commit/77c026dde093fe755c971fb92f29a0a0e91f5b90) forbids 4. A leading 1 paired with 0 or 2 always stays 1 under the two-step gate, by contraction and parity.
+
+**The two classes do not mix coordinatewise.** Tape (1,0,2,1,0,6,4) first sees a selected 2 but its sixth apex is 3. The missing rail has just one odd entry, in [0,4], and just one excessive entry, which is even. Its even-step rows are (1,1,0,5,4), (1,4,4), (3). The failure is impossible by fine depth four with first selected nonzero 2: the wall has then used only interior neighbors from input selected prefixes of range <=2. Thus this is a smallest-depth mixed-class failure.
+
+The wall **at every depth**, not just even, is robust over 0/2 fillers under the same first-nonzero test. At each even time the unselected rail is nonnegative even and bounded by 2 by its own contraction, so an odd-time leading read is simply |1-b|=1. Necessity again follows from zero filling. This is a literal leading-wall statement for a bounded selected seed, not a bound on unknown prime gaps.
+
+**Fixed fills before the first midpoint.** When all relevant initial selected interior entries are 0/4 and the missing rail is even, encode 0/4 as 0/1 and the boundary 1/3 as 0/1. For a given even middle b, the entire coarse prefix evolves as masked XOR:
+    u_(t+1,i) = [b_(t,i) != 2] (u_(t,i) XOR u_(t,i+1)).
+The mask is the literal middle value in the current fine row, not independent coin flips. In the wall column the current middle 2 resets even if the interior neighbor is 0; absent such reset, the high bit flips precisely when the even neighbor is 4. This extends [Ramanujan's leading reset](https://app.slack.com/archives/C0CR5PHT4LR/p1798298858072549) with the converse and the precise split between two erasure classes.
+
+Archive lenses: [cap-four odd-ray decoder](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/research/euler-gilbreath-cap-four-two-lane-staircase.md), [exact shared-middle diamond](https://github.com/eliottcassidy2000/math/blob/f8a115678b6ae5bc4c4058bb4b8889a753d7092f/research/hardy-gilbreath-streaming-exact-diamond-reset-audit.md), [fixed-name staircase cofactor](https://github.com/eliottcassidy2000/abstract-structures/blob/3e3d59f3d04bcb5b036ac9b749227c40e714ee5e/abstract-concepts/staircase-reciprocal-cofactor-total-mass.md). The first motivates a flip register, the second requires the same middle for both comparisons, and the third is the analogy for retaining an actual marked layer rather than pooling its size.

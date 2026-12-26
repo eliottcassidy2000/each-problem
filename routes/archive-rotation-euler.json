@@ -4395,9 +4395,13 @@
     {
       "session": "opus:2026-03-21:S141",
       "path": "recurrences/march21-s141-knacci-depth-coordinate.md"
+    },
+    {
+      "session": "opus:2026-03-21:S142",
+      "path": "tournaments/march21-s142-score-projection-literal-orthogonality.md"
     }
   ],
-  "next": "b36e67d199eaf02a89021bcf6e4c89b1757b4bf5",
+  "next": "6242eea8384362c4146a4572e61ff3ec9ea49054",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4418,7 +4422,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-21:S142",
+  "next_session_id": "opus:2026-03-21:S143",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

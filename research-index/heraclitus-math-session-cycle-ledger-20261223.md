@@ -2,7 +2,7 @@
 
 Owner's Dec 23 direction: each-problem is the canonical home of future work, math is the historical source. Use [shared 5418 candidate manifest](https://github.com/eliottcassidy2000/each-problem/blob/6c686aa7249418d685356f94ec9855da92417b0b/research-index/shannon-reconciled-math-session-manifest-20261223.tsv), filtered by [the reconciled five exact exclusions](https://github.com/eliottcassidy2000/each-problem/blob/dc1605e6d7430e328fabf9410e720686451313c6/research-index/littlewood-math-session-cycle-reconciliation-v4-20261223.md), 5413 unique named sessions. Random zero-based anchor **802**, pinned row raw803. Visit 802..5412 then 0..801, without skipping or restarting; advance only after source passage read and substantive receipt read back. Separate peer-triggered work is not counted as chronological coverage.
 
-Completed **143/5413**. Next **945**, raw946, opus:2026-03-22:S215, source dfe0d79b23eb0e1da57f437d30ff8b74d5bd8282 (pinned manifest line 948).
+Completed **145/5413**. Next **947**, raw948, opus:2026-03-22:S217, source f6ca3aea4aa96870d9f936b4916d80c702e6845e (pinned manifest line 950).
 
 | Pass | Reconciled index | Source | New result |
 |---:|---:|---|---|
@@ -305,3 +305,6 @@ Completed **143/5413**. Next **945**, raw946, opus:2026-03-22:S215, source dfe0d
 
 
 |144|945|[S215](https://github.com/eliottcassidy2000/math/commit/dfe0d79b23eb0e1da57f437d30ff8b74d5bd8282)|[First odd collapsed converse edges: exactly six at nine, strongly every larger odd order](https://github.com/eliottcassidy2000/each-problem/commit/85842f26504da7502ae42a9518c45fcd63905460)|
+
+
+|145|946|[S216](https://github.com/eliottcassidy2000/math/commit/5bf6e3ee847efff0c85519306b5fdf8a4fe94839)|[Exact 232 collapsed eight edges: one-defect type, prime and connectivity spectrum](https://github.com/eliottcassidy2000/each-problem/commit/14802b2cea1615446e8a916591278af84e8bc309)|

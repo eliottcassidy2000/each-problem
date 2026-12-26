@@ -123,3 +123,5 @@ Initial pinned revision a9d52cd52f439085d5bcb306a8c318cd258878e9. Direct listing
 - 2026-12-26 16:46 UTC: pinned map.md L496–545 examined for source organization and evidence/assumption taxonomy only; no operational analysis, cryptographic optimization, linked-file credit or mathematical transfer. Next map.md L546.
 
 - 2026-12-26 17:17 UTC: pinned `notes/000001-threshold-ml-dsa/map.md` L546–575 actual read; source organization only: closes comparative status section, provides categorized related-work bibliography and opens the separate modified-verifier inventory. No technical mechanism, operational guidance, implementation or security-specific transfer developed. Next L576.
+
+- 2026-12-26 17:47 UTC: pinned `notes/000001-threshold-ml-dsa/map.md` L576–605 read for organization only, continues separate modified-verifier inventory and transitions from one category to another; published, preview, and proposed rows remain distinct. No technical transfer, operational security analysis, implementation, or linked-file coverage. Next line606.

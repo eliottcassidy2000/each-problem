@@ -1,0 +1,18 @@
+# Transfer 1542 — Sharp elementary real-rootedness boundary at n=9
+
+Source: https://github.com/eliottcassidy2000/math/commit/63e2f815b803d74aef1c807a120308cffc4b0030 (Opus April5 S24) asks whether odd-cycle packing polynomial P_T(z)=I(Omega,z) remains real-rooted beyond n8. The first failure is n9. This is the small-instance version of the archived later return-triangle family already studied in Gauss transfers319–320.
+
+For n≤8 all packs have at most two cycles. Put a=alpha1 and b=alpha2. Consider graph on the a directed odd cycles, adjacency meaning vertex-disjoint. It has no triangle because three disjoint cycles need9 vertices, so Mantel's theorem gives b≤a²/4. Hence 1+a z+b z² has nonnegative discriminant and all existing roots real negative (constant/linear cases included). Equality discriminant zero requires b=a²/4, i.e. disjointness graph complete balanced bipartite by equality in Mantel, when b>0. This provides a direct elementary proof of the claimed n≤8 result, without importing the full claw-free independence theorem.
+
+For n9 take three consecutive directed C3s in an ordered join and reverse one edge between extremal blocks, 0→8 changed to 8→0. Outneighbor bitmasks, bit index=vertex: [250,508,505,464,480,456,128,256,65].
+All directed cycles either internal C3 or use the return edge. Exact replay enumerate each simple directed odd cycle rooted at its minimum vertex; starting from root, DFS unused vertices greater than root, record each closing odd prefix once. Keep cycle occurrences distinct even if supports coincide. Then enumerate unordered disjoint packs by increasing cycle index and disjoint support masks. Counts by length {"3":8,"5":20,"7":18,"9":3}, polynomial [1,49,7,1]:
+    P(z)=1+49z+7z²+z³.
+If all roots were real negative, Newton's normalized log-concavity for a cubic would require (7/3)^2≥(49/3)·1, false. Thus a complex conjugate root pair exists. P(2)=135 as independently obtained from the ordered-join return-edge count. This demonstrates the exact first order for nonreal roots, not just that claw-free is sufficient below9. Note that ordinary (un-normalized) log-concavity at this particular coefficient is equality 7²=49; the stronger normalized criterion is decisive here. Higher order return-edge examples fail even ordinary log-concavity (prior transfer319). No conclusion on all strong tournaments at n9.
+
+As a sharp comparison, three disjoint C3s without the return edge have P=(1+z)^3 with all roots -1. One arc reversal merges the SCCs and changes root geometry completely while preserving the degree3 packing capacity. This is a genuine nonlocal change in the OCF spectrum, not a claim about zero behavior of a physical partition function.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/33bde01e2c7ac542899957e4ded83701687a19bb — kind-pasteur-2026-05-29-S5: reset session state
+- https://github.com/eliottcassidy2000/math/commit/9d892df22c92745fd696fd185218686a96843811 — mac-mini-2026-07-06-S8: close-out -- breadth-first synthesis (project = one object 14=2*7; moment=structure not crux; Mirsky-Newman circle lemma = cleanest obligation); HYP-4322
+- https://github.com/eliottcassidy2000/math/commit/350ff7176f2540a3e32a96ab0b017f36296c16cf — mac-mini-2026-06-21-S7 (THREAD 2): OBSTRUCTION -- genuine-wide slack floor p0<Q(k-1) FALSE at k=12 (E*=(0,2,4,6,8,9,10,11,12,14,16,18), p0=238949/388080>Q(11), genuine-wide, <cap); doublet not max (HYP-2797 false k=12); holds k=10,11 (exhaustive)
+The administrative reset, Mirsky-Newman circle obstruction and wide slack counterexample draw the same distinction: a sufficient local obstruction may fail at a precise larger dimension; here the witness and the elementary lower-order proof meet exactly.

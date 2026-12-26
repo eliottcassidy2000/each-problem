@@ -1,0 +1,18 @@
+# Transfer 1450 — Sharp propagation cone of modular MED residuals
+Source: https://github.com/eliottcassidy2000/math/commit/fc55246ae675f6bc9a57e645b73039b304767b1a
+
+The C codec uses causal MED, lossless mod256 plane reconstruction and G-RG-BG. This proves exact reversible operation in the absence of corruption, but not bounded propagation. A sharp mathematical result follows independently of zlib details.
+
+**Theorem.** On an H×W causal raster MED plane with fixed zero boundary, changing a single decoded residual byte at row i,column j can change only the southeast rectangle [i,H−1]×[j,W−1]. Every site in this rectangle can change simultaneously. This is independent of bit depth q≥2. MED=min(max(a+b−c,min(a,b)),max(a,b)), with a,b,c the ordinary decoded residues in [0,q−1]; output=(residual+MED) mod q.
+
+Proof: forward induction excludes all sites outside the rectangle since each uses only left, above, above-left sites and its own residual. Sharp example: true plane identically zero; change one residual from zero to e∈{1,...,q−1}. By induction the first affected site is e. Along top and left edges of the rectangle the previous affected neighbor is e and the others zero; MED returns e. Interior has three e's, also returns e. Outside remains zero. Thus exact area (H−i)(W−j) corruptions, and all with the same residue offset. For the G plane with R−G and B−G both zero, inverse modular color recombination transmits that offset to all three channels, attaining 3(H−i)(W−j) changed channel samples. In the difference planes it changes just the corresponding channel. This is a model of a decoded residual substitution, not an assertion that a particular damaged compressed stream is accepted by zlib.
+
+A reset architecture with disjoint independent rectangular tiles confines damage to the corresponding southeast cone inside one tile. With K nonempty tiles, maximum single-byte change count is exactly 3 times maximum tile area (for errors in green plane); in particular ≥3 ceil(HW/K), with equality for equal-area tilings meeting that bound. The bound is not a statement about entropy or throughput cost of the resets. A one-byte modular sum of residuals detects every single residual-byte substitution with no other error; 256 different substitutions at a fixed location imply at least 8 check bits for a deterministic checker that detects all pairs of resulting words. It does not correct errors or detect all multiple substitutions.
+
+Replay: H,W=1..8, all i,j, e=1,127,128,255. 5,184 impulse cases; all arrays exactly match rectangle. Pseudocode: in raster order compute left/above/diag from reconstructed array and use impulse residual only at (i,j); compare to e*(r>=i && c>=j). The archive's benchmark does not measure corruption or reset costs; this gives an explicit stress-test target for any proposed streaming version.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/72a1b97e3d9c9694710f0dcdcfab4105da4f4454 — kind-pasteur-2026-03-14-S93: session close — rational archaeology, CF of 0.27, Fibonacci ratios, 7 ideas
+- https://github.com/eliottcassidy2000/math/commit/5a56516faeecab854bd09a72119b279c77ba1a10 — kind-pasteur-2026-03-14-S63: session close — modular towers, Eisenstein, forbidden H
+- https://github.com/eliottcassidy2000/math/commit/6c155a1c2c66323e3deda21bfb74ccf712589c12 — mac-mini-2026-07-05-S56: HYP-4122 CONFIRMED + session log (validity audit complete)
+Rational archaeology and Eisenstein modular towers keep an exact boundary rather than interpreting wrapping as an exact inverse. The audit-complete theme stresses testing the actual propagation law. The recent direct-mate/closure Cayley comparison similarly separates local allowed moves from the global set of reachable sites.

@@ -103,10 +103,18 @@ let ts=[[63]],counts=[];
 for(let k=2;k<=9;k++){
 let map=new Map,perms=k>=7?null:[...permutations([],Array.from({length:k},(_,i)=>i))];for(let s of ts)for(let x of six){if(!s.every(y=>[4,5].includes(pc(x&y))))continue;let t=[...s,x];if(t.some(a=>t.filter(b=>pc(a&b)===5).length>1))continue;let c=new Uint8Array(1<<k);for(let i=0;i<12;i++)c[t.reduce((z,v,j)=>z|((v>>i&1)<<j),0)]++;let key=String.fromCharCode(...c);if(!map.has(key))map.set(key,{s:t,c})}
 let raw=map.size;if(perms){let uniq=new Map;for(let {s,c} of map.values()){let best=null;for(let p of perms){let a=new Uint8Array(1<<k);for(let i=0;i<a.length;i++)if(c[i])a[p.reduce((z,v,j)=>z|((i>>v&1)<<j),0)]=c[i];let key=String.fromCharCode(...a);if(best===null||key<best)best=key}if(!uniq.has(best))uniq.set(best,s)}ts=[...uniq.values()]}else ts=[...map.values()].map(t=>t.s);counts.push([k,raw,ts.length]);console.log({k,raw,rep:ts.length});}
-};return ts;};
+return ts;};
 const physical9=(ts)=>{function setup(){
  const pc=x=>{let n=0;while(x){x&=x-1;n++}return n}; const cuts=Array.from({length:2048},(_,i)=>(i<<1)|1).filter(x=>pc(x)===6),cutIx=new Map(cuts.map((x,i)=>[x,i]));const cb=x=>1n<<BigInt(cutIx.get(x&1?x:4095^x));let E=[];for(let i=0;i<12;i++)for(let j=i+1;j<12;j++){let z=0n;for(let k=0;k<cuts.length;k++)if(((cuts[k]>>i)^(cuts[k]>>j))%2===0)z|=1n<<BigInt(k);E.push({s:1<<i|1<<j,m:1n<<BigInt(E.length),z})}let bank=[[],[],[]],M=new Map();for(let i=0;i<66;i++)for(let j=i+1;j<66;j++)for(let k=j+1;k<66;k++){let s=E[i].s|E[j].s|E[k].s,n=pc(s);if(n<4)continue;let x={s,m:E[i].m|E[j].m|E[k].m,z:E[i].z&E[j].z&E[k].z};bank[n-4].push(x);if(n===6){if(!M.has(s))M.set(s,[]);M.get(s).push(x)}}return {cuts,cutIx,cb,bank,M}}
 let {cb,M,bank,cuts}=setup(),nodes=Array(10).fill(0),full=0,fullTypes=new Map,residual={possible:0,maxTrees:0,maxDoubles:0,full:0},done=0,fullmask=(1n<<462n)-1n;function pc(x){let n=0;while(x){x&=x-1n;n++}return n}
 for(let S of ts){let named=S.reduce((a,x)=>a|cb(x),0n);function rec(i,used,covered){nodes[i]++;if(i===9){full++;let key=S.join(',');fullTypes.set(key,(fullTypes.get(key)||0)+1);let r0=bank[0].filter(t=>!(t.m&used)&&!(t.z&covered&~named));let rem=fullmask^covered,max0=Math.max(0,...r0.map(t=>pc(t.z&rem)));residual.maxTrees=Math.max(residual.maxTrees,r0.length);if(3*max0>=pc(rem)&&r0.length>=3){residual.possible++;for(let i=0;i<r0.length;i++)for(let j=i+1;j<r0.length;j++){let a=r0[i],b=r0[j];if(a.m&b.m||a.z&b.z&~named)continue;for(let k=j+1;k<r0.length;k++){let c=r0[k];if(c.m&(a.m|b.m)||c.z&(a.z|b.z)&~named)continue;if((a.z|b.z|c.z|covered)===fullmask)residual.full++}}}return}for(let x of M.get(S[i]))if(!(x.m&used)&&!(x.z&covered&~named))rec(i+1,used|x.m,covered|x.z)}rec(0,0n,0n);if(++done%10000===0)console.log({done,nodes,full,types:fullTypes.size,residual})}return {nodes,full,types:[...fullTypes],residual}};
 console.log(physical9(close9degree1()));
 ```
+
+## Additional max-degree-two nine-name closure under strict localization
+
+Extending the close literal census to max folded degree<=2 gives raw/canonical counts 2,2;14,8;81,24;298,56;572,105;805,805;6434,6434;50794,50794. The exact physical eight-coordinate-prefix recursion at nine names has depth0..9 counts
+  50794,761910,5480832,5565484,339168,0,0,0,0,0.
+Thus no bank reaches five names, and strict localization at nine names of maximum folded degree<=2 is entirely closed (far cases already excluded with no degree cap). This does not exclude general weak-price/overprice nine-name charts of degree1 or2.
+
+Replay extension, in the second code block replace the near-degree guard in close9degree1 from >1 to >2 and run physical9 on the resulting list. All physical recursion and residual rules unchanged.

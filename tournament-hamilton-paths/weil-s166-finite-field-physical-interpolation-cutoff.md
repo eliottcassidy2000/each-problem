@@ -40,3 +40,6 @@ for p in range(5,102):
     print(p,ell,min(ell-1,p),min(ell-1,p-1))
 ```
 The all-degree proofs use only the physical plane decomposition and exact modular shears; the table is a finite control.
+
+## The remaining two primes
+Modulo 3 the same full-plane reachability is finite-exact: the A,B,F orbit of (1,2) is (1,2),(1,1),(2,0),(2,1),(0,2),(2,2),(1,0),(0,1), all eight nonzero pairs. The C plane orbit has ell=13 by the row recurrence above. The same polynomial argument therefore gives homogeneous cutoff 3 and affine cutoff 2. Modulo 2, the original C,D orbit has precisely two states (1,0,0) and (0,1,1): C swaps them, D sends both to (1,0,0). Hence even the entire physical word language cannot detect the nonzero linear form u+d. Both cutoffs are 0. These two finite cases use the literal physical transition, not the odd-modulus shear assertion.

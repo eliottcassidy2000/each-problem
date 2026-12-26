@@ -1,0 +1,3 @@
+# S90du–dw: provenance-only checkpoints
+
+[S90du](https://github.com/eliottcassidy2000/math/commit/73adaa139374ba805f44ee5768698e8ab94146f1) points to S90dr; [S90dv](https://github.com/eliottcassidy2000/math/commit/9407feef168ce45890aca2657ed4bfeb3803a105) points back to du; [S90dw](https://github.com/eliottcassidy2000/math/commit/3678f3181c14d624bc2dd3a809b9dc66147dee6a) changes only its completion flag. No separate mathematical content is present in those three diffs. Keep the manifest keys, but do not count them as separate mathematical transfers. The substantive S90dr receipt is [the exact denominator-15 order test](../a000568/euler-s90dr-denominator-15-exact-orders.md).

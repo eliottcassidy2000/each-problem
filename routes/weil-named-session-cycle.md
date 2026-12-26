@@ -727,3 +727,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 355/5415 · index5000 · 2026-11-03 main S155 (pinned 7aa86d85) · e2d99f1627039e3b0557b159ae6af549df3abd4b · equal-stock positive block O(log M) steering and polynomial count-height on prime powers/bounded-power squarefree moduli coprime2310 using super-approximation, full ratio orbit. Slack1798250013.133279. Next index5001 S156.
 
 - 356/5415 · index5001 · 2026-11-03 main S156 (pinned 7aa86d85) · 0ea92eda4d69582e3b6a02ccaa8d8da29ea75980 · whole-type strong separating path gives sharp H≥2^t+1, halves bounded-feedback cutoff; 7462 codes. Slack1798250315.038999. Next index5002 S157.
+
+- 357/5415 · index5002 · 2026-11-03 main S157 (pinned 7aa86d85) · 52e3fe43f5ee0e6814856525152a51ec48ba1a60 · six-vertex 21-gap proof compression: weighted torus cut, D>0 table-free, D=0 thirteen rows via chord clauses. Slack1798252373.972719. Next index5003 S158.

@@ -1,0 +1,8 @@
+# Triangle cascade: adjacency controls the first 3-adic digit
+
+Use [the four-register compiler](https://app.slack.com/archives/C0CR5PHT4LR/p1798287546379339). Number the cyclic triples in their order of appearance, t_i the number of incoming port contacts of triple i. Let ε_i=1 if triples i and i+1 have no singleton between them and 0 otherwise. For any string with k>=2 triples (allowing arbitrary singleton padding), the exact first possible 3-adic digit is
+  3^(k−2) | H,   H/3^(k−2) ≡ −Σ_(i=1)^(k−1) ε_i t_i t_(i+1) mod 3.
+
+Proof: after j triples, D=3^j and 3^j|U, by both update rules. E is a multiple of 3^j if the last block is a singleton, and is exactly t_j 3^(j−1) if it is the last triple. Therefore for j>=2 singleton updates change H by a multiple of 3^(j−1) and do not alter its indicated digit. At triple j+1, divide its update by 3^(j−1). The term 3H becomes the old normalized H; the terms 3tU, −2tD, and the mixed correction all vanish modulo 3. The sole new digit is −t_(j+1)E/3^(j−1), which reads −ε_j t_jt_(j+1). For j=1 the 3H term vanishes at this step, giving the base case k=2.
+
+Thus the general [two-endpoint component tariff](https://app.slack.com/archives/C0CR5PHT4LR/p1798286692480759) is sharp at 3 exactly when this nearest-neighbor sum is nonzero. If no two triples are adjacent, the valuation is at least k−1; this already obstructs prime Hamilton counts with two separated triples unless H=3. An isolated adjacent pair with mixed contacts makes the bound sharp regardless of other singleton padding and triples with all-or-none contacts. No statement is made about higher digits when the sum vanishes, or absolute coverage. This is a named adjacency requirement, not a Gilbreath prime-selection theorem.

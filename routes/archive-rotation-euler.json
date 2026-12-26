@@ -3823,9 +3823,13 @@
     {
       "session": "opus:2026-03-19:S92b",
       "path": "tournaments/euler-s92b-degree-cancellation-cycle-observer.md"
+    },
+    {
+      "session": "opus:2026-03-19:S92c",
+      "path": "directed-cycle-detection/s92c-five-site-stream-state-collision.md"
     }
   ],
-  "next": "5da38a56943d80d1c857ea32cfd8a884c6ab2b36",
+  "next": "f29141b29690b2eb098f20e5f377c8311fd1268d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -3846,7 +3850,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "opus:2026-03-19:S92c",
+  "next_session_id": "opus:2026-03-19:S92d",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

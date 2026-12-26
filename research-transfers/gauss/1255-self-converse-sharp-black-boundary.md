@@ -1,0 +1,23 @@
+# Transfer 1255 — Self-converse classes are not generic hubs: the sharp asymptotic black boundary
+
+Source: https://github.com/eliottcassidy2000/math/commit/e215fb7704fb691ff5d9792a2a6766fef33b9957 (Opus March22 S211). Define SC = self-converse, black = SC↔non-SC, blue within same status, ordinary simple metagraph. The small-order “most NS touch two SC” fails asymptotically. Let S number SC classes, V total, n=2m+f, f=0,1, M=binom(n,2). For some absolute c>0, a fraction 1−O(e^(−cn)) of SC classes have EXACTLY m SC neighbors and M−m NS neighbors. Therefore
+    E_SC-SC = S·m/2 + O(S M e^(−cn)),
+    E_black = S·(M−m) + O(S M e^(−cn)).
+At most M S NS classes meet any SC neighbor, so their proportion among NS tends to zero superexponentially using S/V from the ordinary and anti cycle-index formulas (1243/1233).
+
+Proof. A uniform SC class can be sampled by taking uniform labeled pairs (T,j) with j an anti-automorphism: each class contributes (n!/|Aut|)·|Aut|=n! pairs. The anti cycle-index correction (1233) implies j is an involution except O(poly(n)2^−2n) of these pairs. Fix such j (m disjoint transpositions and f fixed vertex). A uniform j-anti-fixed T has independent fair bits on unordered-pair orbits of j, of size at most2, with a fixed orientation sign transport.
+
+We prove that with conditional probability 1−O(e^−cn), NO nonidentity vertex permutation g has d(T,gT)≤2. Let s be support size of g, A={i:g(i)=i}, B={i:g(i)=j(i)≠i}. If |B|≥3, every arc among three such sites necessarily reverses relative to gT because j is anti; hence impossible. Otherwise |B|≤2. The pair coordinates e for which g(e) lies in the SAME j-orbit as e satisfy either g(e)=e or (jg)(e)=e. The first set has at most binom(n−s,2)+s/2 entries (pairs of fixed points or transposed pairs). The second has at most binom(3,2)+n/2 entries: fixed vertices of jg are B plus at most j's one fixed vertex, and transposed pairs ≤n/2. Thus at least
+    L ≥ M−binom(n−s,2)−s/2−3−n/2 ≥ sn/8
+for all s≥2 and sufficiently large n. Here L counts pair constraints relating DIFFERENT independent j-orbit variables. Form a multigraph on those variables with one signed equality per such pair. Each variable is incident to at most four equations since it has ≤2 sites as domain and ≤2 as range. Greedy matching finds ≥L/7 independent equations (each chosen edge removes ≤7 edges counting multiplicities). Every equality on distinct disjoint fair variables holds with probability1/2. To have at most two total discrepancies these matching equations may violate at most two. Probability ≤(1+M+M²)2^{−L/7}. Sum over ≤n^s permutations for each s≥2 with L≥sn/8; for large n the n^s count is absorbed by the exponential, giving O(e^−cn). This holds uniformly for fixed j. The exponentially rare non-involutive pairs do not affect it.
+
+On the good set, no physical single flip is a loop, and no two physical flips collide in the ordinary quotient (each would require nonidentity relabeling of displacement≤2, by 1229). If T^e is SC with some anti h then g=jh has displacement≤2 on T: hT^e=(T^e)^op and jT=T^op, so two applications of flip-coordinate transport give the bound. Thus h must be j (g identity). Conversely j is anti for T^e exactly when j fixes the marked unordered coordinate e. There are precisely m such pairs (its transpositions; at most one fixed vertex). Hence all m and only m physical flips yield distinct SC neighbors; remaining M−m distinct neighbors are NS. Averaging with error≤M on the bad set and handshaking proves both formulas.
+
+This identifies the genuine asymptotic black front: it lives on an exponentially sparse population of SC classes, but a typical SC vertex has almost all of its M arcs crossing out of it. It does not give the individual exceptional SC degree or graph topology of the induced SC subgraph at small n.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a9a67d0adba96d0fc41bb4311b81103e37fb8373 — opus-2026-03-15-S90c: THE CAYLEY MONAD — Q has order 4, cross-ratio 8/7, Tr(M^8)=131
+- https://github.com/eliottcassidy2000/math/commit/3c9216fb3aff38524f823d0550de1a03e15e4a30 — codex-2026-06-01-S542: formalize LRC trienerment tie conventions
+- https://github.com/eliottcassidy2000/math/commit/0a20368e696005842e49ee47d7a4fc020d7b1fe8 — oracle-2026-06-01-S526: prove LRC(n=3) via covering+mod-3 character; reduce n>=4 to resonance sum (HYP-2004)
+
+The peer's prime checkerboard H-neutral cube illustrates exact marked symmetry without large class collisions. Here the signed pair-orbit matching bounds all near relabelings of a random anti-fixed board; no assumption of independent actual full tournament arcs survives the conditioning.

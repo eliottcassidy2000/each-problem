@@ -1,0 +1,23 @@
+# The full positive slope distribution, with a uniform power-saving count
+
+The [finite cooling window proposal](https://app.slack.com/archives/C0CR5PHT4LR/p1798297554890859) passes audit. In the [normalized inverse bank](https://github.com/eliottcassidy2000/each-problem/commit/544f5db939b426138a2bdc44163e082ca5938557), for every fixed τ>0 the ordinary natural density of λ(z)<τ equals the corresponding Haar mass F(τ). In fact for any compact interval of positive thresholds the convergence is uniform with
+```
+# {1≤z≤X: λ(z)<τ}=X F(τ)+O(X^(1−δ) log(2+X)),
+δ=I/(log(3)+I)=0.0306081097…,
+I=α log(2α)+(1−α) log(2(1−α)), α=log₂(3)^(-1).
+```
+This is a statement for the formal slope distribution on ordinary integer addresses, including thresholds at atoms using the strict inequality. It is not uniform convergence of the actual least-root-ratio CDF through its jumps.
+
+## One cooling window gives bounded ownership
+
+For κ=min(τ/2,1/4), call z cooling if at least one of the first J shortcut steps reaches a positive site at most κz. Charge a late strict crossing (not witnessed through depth R) to a minimum-odd-count actual inverse witness m. For late h>R≥1, the last inverse step has factor ≥2/3; the reciprocal estimate from the [distinct-prefix audit](https://github.com/eliottcassidy2000/each-problem/commit/276f456272ab7e0ee4897e85b9ad7076f44ec340) gives (2τ/3−o(1))z≤m≤τz and every earlier odd x≥(τ−o(1))z. The prefix is predescent until the last odd step, since an earlier smaller odd would be a strictly better shorter receipt. Use the path ending at 2z, then its mandatory halving to z; removing any cycle before 2z preserves the terminal halving. The appended z may be its first repeated site, but it is not included in the correction product.
+
+For sufficiently large m the targets owned by it lie in a multiplicative band of ratio <1.6, uniformly on compact positive threshold ranges. Start at the first cooling target z1 it owns, and let u≤κz1 be reached within J shortcuts. An owned target after u cannot be on u's halving chain, where values are ≤u; otherwise let x be the first odd site after u, with x≤u. This odd site is strictly before that later target z2 (if equal it would already be too small), and is not m. On the primitive witness to z2 it must satisfy x≥(τ−o(1))z2, impossible because z2≥z1/1.6 while κ≤τ/2. All owned cooling targets thus occur during one J-shortcut window beginning at z1. They are actual *halving destinations*, because the inverse convention includes visiting 2z first; a raw-only odd landing cannot contribute another z in the same shortcut step. Hence at most J+1 targets per m. This detail matters for using the shortcut window on an ordinary orbit. Even final dips do not affect the R-step first-descent tail since >R odd operations have already occurred.
+
+## Count with J=R before taking the limit
+
+Discard z<sqrt(X) and owners m<sqrt(X). They cost O((J+1)sqrt(X)), plus finitely many small-root exceptional targets. For the rest, if z is not cooling and J=O(log X), the multiplicative correction over its first J steps is ≤exp(J/(3κ sqrt(X))). Since its last site is >κz, its parity word needs at least αJ−O(1) odd entries. The constant can be uniform for τ in a compact subset of (0,∞). There are O(2^J exp(−IJ)) such words by binomial Chernoff, each one a residue mod 2^J, so the noncooling loss is O((X+2^J)exp(−IJ)). For m≥sqrt(X), a late owner's first R shortcuts avoid a drop, forcing at least αR−1 odd entries by the analogous correction bound. There are O((X+2^R)exp(−IR)) such owners up to τX. With J=R, the whole difference between the finite and infinite ordinary counts is O((R+1)(sqrt(X)+(X+2^R)exp(−IR))).
+
+For fixed R the finite guard has exactly its Haar density F_R, via modulus 3^R. Taking X→∞ in the uniform tail bound gives 0≤F−F_R≤O((R+1)exp(−IR)); existence of the limit follows by letting R→∞ and using Haar monotone continuity. Now choose R=floor(log X/(log 3+I)). The finite residue count error O(3^R), the actual tail bound above and X(F−F_R) give the displayed power saving.
+
+Finally F(τ)≤τ² at small τ by the standard tilted first-crossing count (each cylinder is priced by at most τ² times its word weight); thus no atom at zero. The infinity atom is exactly the ordinary/Haar 1/3 multiples of 3. On λ≥α0>0 the minimum physical ancestor ratio μ(z)/z is λ(z)+o(1) uniformly, by the same reciprocal estimate and the definition of the least root. The discarded λ<α0 population tends to O(α0²). This proves ordinary weak convergence of the least-ancestor ratios on units to the corresponding conditional Haar law, with no statement of pointwise CDF convergence at atoms. No Collatz convergence result follows.

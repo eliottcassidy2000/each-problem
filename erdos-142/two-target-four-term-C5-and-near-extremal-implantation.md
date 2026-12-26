@@ -37,7 +37,7 @@ def solve(eq):
     return r if r.denominator==1 and r>=1 else None
 AP=[];blocks=[]
 for a,b,c,d in permutations(range(10),4):
-    z=solve([(U[a][j]-2*U[b][j]+U[c][j],U[b][j]-2*U[c][j]+U[d][j]) for j in []]) if False else solve([(U[a][0]-2*U[b][0]+U[c][0],U[a][1]-2*U[b][1]+U[c][1]),(U[b][0]-2*U[c][0]+U[d][0],U[b][1]-2*U[c][1]+U[d][1])])
+    z=solve([(U[a][0]-2*U[b][0]+U[c][0],U[a][1]-2*U[b][1]+U[c][1]),(U[b][0]-2*U[c][0]+U[d][0],U[b][1]-2*U[c][1]+U[d][1])])
     if z=='all' or z is not None and sum(U[b][i]*[z,1][i] for i in (0,1))>sum(U[a][i]*[z,1][i] for i in (0,1)): AP.append((a,b,c,d,z))
 for s in (0,1):
     for a,b,c in permutations(range(10),3):

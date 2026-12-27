@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **323 = kind-pasteur:2026-03-14:S111d**, completed **725/5432**.
+The audit recovery is complete. Current next index **326 = opus:2026-03-14:S71e**, completed **728/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1134,3 +1134,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 723 | 320 | kind-pasteur:2026-03-14:S111 | [Exact global maximum of the old Hamilton-energy formula error](../tournaments/nemenyi-grand-deficit-global-maximum-20261227.md) — 48d13473c8240f8953bd6308ea38bbd8bcb8f9c7 |
 | 724 | 321 | kind-pasteur:2026-03-14:S111b | [Exact eventual dyadic periods and a unique 2-adic root](../tournaments/nemenyi-succession-dyadic-clock-20261227.md) — 7b2990e6cab891864551bbbc1828e73670c38e83 |
 | 725 | 322 | kind-pasteur:2026-03-14:S111c | [All odd-prime-power least eventual succession periods](../tournaments/nemenyi-succession-odd-prime-period-clock-20261227.md) — 42455333c8452ae4e9b0588ccbb88a1766a70b87 |
+| 726 | 323 | kind-pasteur:2026-03-14:S111d | [True cubic collision scale of the corrected energy numerator](../tournaments/nemenyi-signed-block-cubic-collision-scale-20261227.md) — a0439184bfb7f743f406f12de6391149f738445d |
+| 727 | 324 | opus:2026-03-14:S68 | [Exact one-apex Pfaffian deformation bound and equality](../tournaments/nemenyi-one-apex-pfaffian-deformation-bound-20261227.md) — 3a90470c89ea9c3592cb5b513796fafc24a41f39 |
+| 728 | 325 | opus:2026-03-14:S71d | [Strong tournaments with positive I(-1) exist at every large even order](../tournaments/nemenyi-strong-negative-fugacity-sign-alternation-20261227.md) — 1ba4d1ffd35d91487b2e32d2b5057344dc397063 |

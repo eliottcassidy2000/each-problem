@@ -1,0 +1,175 @@
+Run 1: ./r584multi 7 1 460 (completed prefix of interrupted run)
+K 7 v 5 shapes 6939 nodes 4728421 leaves 14 ap 11 slow 3 ties 0 low 0
+K 7 v 10 shapes 42079 nodes 26549094 leaves 85 ap 55 slow 30 ties 0 low 0
+low q=183 w=182
+K 7 v 15 shapes 53339 nodes 32915526 leaves 182 ap 118 slow 64 ties 0 low 1
+K 7 v 20 shapes 67827 nodes 45244487 leaves 338 ap 254 slow 84 ties 0 low 1
+K 7 v 25 shapes 72367 nodes 49033303 leaves 476 ap 391 slow 85 ties 0 low 1
+low q=365 w=364
+K 7 v 30 shapes 76239 nodes 51229800 leaves 677 ap 584 slow 93 ties 0 low 2
+K 7 v 35 shapes 78699 nodes 51232482 leaves 851 ap 758 slow 93 ties 0 low 2
+K 7 v 40 shapes 81995 nodes 51236072 leaves 1103 ap 1010 slow 93 ties 0 low 2
+low q=547 w=546
+K 7 v 45 shapes 85167 nodes 51239070 leaves 1320 ap 1227 slow 93 ties 0 low 3
+K 7 v 50 shapes 89027 nodes 51243240 leaves 1636 ap 1542 slow 94 ties 0 low 3
+K 7 v 55 shapes 93395 nodes 51247903 leaves 1947 ap 1853 slow 94 ties 0 low 3
+low q=729 w=728
+K 7 v 60 shapes 98103 nodes 51252380 leaves 2328 ap 2234 slow 94 ties 0 low 4
+K 7 v 65 shapes 102503 nodes 51257077 leaves 2608 ap 2514 slow 94 ties 0 low 4
+low q=911 w=910
+K 7 v 70 shapes 108727 nodes 51263784 leaves 3120 ap 3026 slow 94 ties 0 low 5
+K 7 v 75 shapes 114031 nodes 51268947 leaves 3494 ap 3400 slow 94 ties 0 low 5
+K 7 v 80 shapes 120295 nodes 51275686 leaves 3996 ap 3901 slow 95 ties 0 low 5
+low q=1093 w=1092
+K 7 v 85 shapes 126871 nodes 51281748 leaves 4448 ap 4351 slow 97 ties 0 low 6
+K 7 v 90 shapes 134419 nodes 51289902 leaves 5098 ap 5001 slow 97 ties 0 low 6
+K 7 v 95 shapes 141007 nodes 51296922 leaves 5553 ap 5455 slow 98 ties 0 low 6
+low q=1275 w=1274
+K 7 v 100 shapes 149699 nodes 51305234 leaves 6248 ap 6150 slow 98 ties 0 low 7
+K 7 v 105 shapes 157235 nodes 51313272 leaves 6788 ap 6690 slow 98 ties 0 low 7
+K 7 v 110 shapes 166011 nodes 51322722 leaves 7488 ap 7390 slow 98 ties 0 low 7
+low q=1457 w=1456
+K 7 v 115 shapes 175055 nodes 51331734 leaves 8143 ap 8045 slow 98 ties 0 low 8
+K 7 v 120 shapes 184703 nodes 51342091 leaves 8909 ap 8811 slow 98 ties 0 low 8
+K 7 v 125 shapes 193883 nodes 51351873 leaves 9571 ap 9473 slow 98 ties 0 low 8
+low q=1639 w=1638
+K 7 v 130 shapes 204807 nodes 51362206 leaves 10420 ap 10320 slow 100 ties 0 low 9
+K 7 v 135 shapes 214223 nodes 51372200 leaves 11045 ap 10945 slow 100 ties 0 low 9
+low q=1821 w=1820
+K 7 v 140 shapes 225743 nodes 51384625 leaves 12036 ap 11936 slow 100 ties 0 low 10
+K 7 v 145 shapes 237459 nodes 51395575 leaves 12867 ap 12767 slow 100 ties 0 low 10
+K 7 v 150 shapes 249335 nodes 51408343 leaves 13829 ap 13729 slow 100 ties 0 low 10
+low q=2003 w=2002
+K 7 v 155 shapes 260667 nodes 51419237 leaves 14621 ap 14520 slow 101 ties 0 low 11
+K 7 v 160 shapes 274939 nodes 51434638 leaves 15816 ap 15714 slow 102 ties 0 low 11
+K 7 v 165 shapes 286347 nodes 51446781 leaves 16588 ap 16486 slow 102 ties 0 low 11
+low q=2185 w=2184
+K 7 v 170 shapes 299499 nodes 51459079 leaves 17673 ap 17571 slow 102 ties 0 low 12
+K 7 v 175 shapes 313971 nodes 51474552 leaves 18736 ap 18634 slow 102 ties 0 low 12
+K 7 v 180 shapes 328775 nodes 51490448 leaves 19934 ap 19832 slow 102 ties 0 low 12
+low q=2367 w=2366
+K 7 v 185 shapes 341959 nodes 51502936 leaves 20878 ap 20776 slow 102 ties 0 low 13
+K 7 v 190 shapes 358175 nodes 51520354 leaves 22123 ap 22021 slow 102 ties 0 low 13
+K 7 v 195 shapes 372055 nodes 51535159 leaves 23130 ap 23027 slow 103 ties 0 low 13
+low q=2549 w=2548
+K 7 v 200 shapes 388519 nodes 51551458 leaves 24487 ap 24384 slow 103 ties 0 low 14
+K 7 v 205 shapes 404507 nodes 51568513 leaves 25539 ap 25436 slow 103 ties 0 low 14
+low q=2731 w=2730
+K 7 v 210 shapes 422087 nodes 51587440 leaves 27044 ap 26941 slow 103 ties 0 low 15
+K 7 v 215 shapes 437015 nodes 51600977 leaves 28073 ap 27966 slow 107 ties 0 low 15
+K 7 v 220 shapes 456279 nodes 51621679 leaves 29589 ap 29482 slow 107 ties 0 low 15
+low q=2913 w=2912
+K 7 v 225 shapes 472243 nodes 51636527 leaves 30727 ap 30620 slow 107 ties 0 low 16
+K 7 v 230 shapes 491735 nodes 51657549 leaves 32408 ap 32301 slow 107 ties 0 low 16
+K 7 v 235 shapes 510231 nodes 51677223 leaves 33636 ap 33528 slow 108 ties 0 low 16
+low q=3095 w=3094
+K 7 v 240 shapes 529647 nodes 51696414 leaves 35263 ap 35154 slow 109 ties 0 low 17
+K 7 v 245 shapes 547531 nodes 51715460 leaves 36584 ap 36474 slow 110 ties 0 low 17
+K 7 v 250 shapes 568979 nodes 51738478 leaves 38236 ap 38125 slow 111 ties 0 low 17
+low q=3277 w=3276
+K 7 v 255 shapes 587211 nodes 51755726 leaves 39523 ap 39412 slow 111 ties 0 low 18
+K 7 v 260 shapes 607947 nodes 51777988 leaves 41188 ap 41075 slow 113 ties 0 low 18
+K 7 v 265 shapes 630187 nodes 51801760 leaves 42831 ap 42718 slow 113 ties 0 low 18
+low q=3459 w=3458
+K 7 v 270 shapes 651895 nodes 51822227 leaves 44633 ap 44519 slow 114 ties 0 low 19
+K 7 v 275 shapes 671359 nodes 51842866 leaves 45906 ap 45792 slow 114 ties 0 low 19
+low q=3641 w=3640
+K 7 v 280 shapes 695935 nodes 51869322 leaves 47937 ap 47814 slow 123 ties 0 low 20
+K 7 v 285 shapes 716055 nodes 51888732 leaves 49365 ap 49240 slow 125 ties 0 low 20
+K 7 v 290 shapes 739831 nodes 51914293 leaves 51291 ap 51165 slow 126 ties 0 low 20
+low q=3823 w=3822
+K 7 v 295 shapes 763707 nodes 51936494 leaves 52985 ap 52859 slow 126 ties 0 low 21
+K 7 v 300 shapes 788831 nodes 51963579 leaves 55146 ap 55020 slow 126 ties 0 low 21
+K 7 v 305 shapes 809775 nodes 51985829 leaves 56555 ap 56428 slow 127 ties 0 low 21
+low q=4005 w=4004
+K 7 v 310 shapes 836639 nodes 52011350 leaves 58695 ap 58564 slow 131 ties 0 low 22
+K 7 v 315 shapes 859855 nodes 52036143 leaves 60427 ap 60296 slow 131 ties 0 low 22
+K 7 v 320 shapes 885255 nodes 52063391 leaves 62452 ap 62321 slow 131 ties 0 low 22
+low q=4187 w=4186
+K 7 v 325 shapes 911323 nodes 52089318 leaves 64285 ap 64153 slow 132 ties 0 low 23
+K 7 v 330 shapes 937987 nodes 52117989 leaves 66416 ap 66284 slow 132 ties 0 low 23
+K 7 v 335 shapes 962523 nodes 52144150 leaves 68239 ap 68102 slow 137 ties 0 low 23
+low q=4369 w=4368
+K 7 v 340 shapes 992003 nodes 52172080 leaves 70586 ap 70447 slow 139 ties 0 low 24
+K 7 v 345 shapes 1016923 nodes 52198567 leaves 72252 ap 72112 slow 140 ties 0 low 24
+low q=4551 w=4550
+K 7 v 350 shapes 1045523 nodes 52229414 leaves 74685 ap 74544 slow 141 ties 0 low 25
+K 7 v 355 shapes 1074239 nodes 52256144 leaves 76696 ap 76550 slow 146 ties 0 low 25
+K 7 v 360 shapes 1102759 nodes 52286804 leaves 79020 ap 78872 slow 148 ties 0 low 25
+low q=4733 w=4732
+K 7 v 365 shapes 1129579 nodes 52312672 leaves 80922 ap 80773 slow 149 ties 0 low 26
+K 7 v 370 shapes 1162163 nodes 52347647 leaves 83571 ap 83422 slow 149 ties 0 low 26
+K 7 v 375 shapes 1188507 nodes 52375644 leaves 85328 ap 85178 slow 150 ties 0 low 26
+low q=4915 w=4914
+K 7 v 380 shapes 1219483 nodes 52405176 leaves 87939 ap 87787 slow 152 ties 0 low 27
+K 7 v 385 shapes 1251979 nodes 52439913 leaves 90351 ap 90196 slow 155 ties 0 low 27
+K 7 v 390 shapes 1282923 nodes 52473181 leaves 92875 ap 92719 slow 156 ties 0 low 27
+low q=5097 w=5096
+K 7 v 395 shapes 1311299 nodes 52499943 leaves 94882 ap 94725 slow 157 ties 0 low 28
+K 7 v 400 shapes 1345315 nodes 52536418 leaves 97469 ap 97312 slow 157 ties 0 low 28
+K 7 v 405 shapes 1374839 nodes 52567934 leaves 99653 ap 99495 slow 158 ties 0 low 28
+low q=5279 w=5278
+K 7 v 410 shapes 1409319 nodes 52602027 leaves 102536 ap 102378 slow 158 ties 0 low 29
+K 7 v 415 shapes 1441455 nodes 52636249 leaves 104657 ap 104497 slow 160 ties 0 low 29
+low q=5461 w=5460
+K 7 v 420 shapes 1476963 nodes 52674543 leaves 107707 ap 107547 slow 160 ties 0 low 30
+K 7 v 425 shapes 1506475 nodes 52701739 leaves 109793 ap 109627 slow 166 ties 0 low 30
+K 7 v 430 shapes 1544399 nodes 52742436 leaves 112762 ap 112593 slow 169 ties 0 low 30
+low q=5643 w=5642
+K 7 v 435 shapes 1574783 nodes 52769956 leaves 114837 ap 114664 slow 173 ties 0 low 31
+K 7 v 440 shapes 1611679 nodes 52809678 leaves 117999 ap 117826 slow 173 ties 0 low 31
+K 7 v 445 shapes 1646351 nodes 52846644 leaves 120317 ap 120143 slow 174 ties 0 low 31
+low q=5825 w=5824
+K 7 v 450 shapes 1684179 nodes 52884077 leaves 123480 ap 123305 slow 175 ties 0 low 32
+K 7 v 455 shapes 1717567 nodes 52919719 leaves 125979 ap 125801 slow 178 ties 0 low 32
+K 7 v 460 shapes 1756995 nodes 52962045 leaves 129013 ap 128825 slow 188 ties 0 low 32
+Run 2: ./r584multi 7 461 640
+low q=6007 w=6006
+K 7 v 465 shapes 34016 nodes 32186 leaves 2411 ap 2404 slow 7 ties 0 low 1
+K 7 v 470 shapes 72080 nodes 73227 leaves 5516 ap 5507 slow 9 ties 0 low 1
+K 7 v 475 shapes 110812 nodes 114564 leaves 8342 ap 8330 slow 12 ties 0 low 1
+low q=6189 w=6188
+K 7 v 480 shapes 149776 nodes 151148 leaves 11552 ap 11538 slow 14 ties 0 low 2
+K 7 v 485 shapes 183432 nodes 186881 leaves 13769 ap 13755 slow 14 ties 0 low 2
+low q=6371 w=6370
+K 7 v 490 shapes 226288 nodes 232996 leaves 17317 ap 17300 slow 17 ties 0 low 3
+K 7 v 495 shapes 262648 nodes 268266 leaves 19907 ap 19888 slow 19 ties 0 low 3
+K 7 v 500 shapes 302800 nodes 311448 leaves 23126 ap 23106 slow 20 ties 0 low 3
+low q=6553 w=6552
+K 7 v 505 shapes 344136 nodes 349990 leaves 26032 ap 26010 slow 22 ties 0 low 4
+K 7 v 510 shapes 386224 nodes 395319 leaves 29637 ap 29615 slow 22 ties 0 low 4
+K 7 v 515 shapes 422016 nodes 433377 leaves 32080 ap 32056 slow 24 ties 0 low 4
+low q=6735 w=6734
+K 7 v 520 shapes 468600 nodes 477668 leaves 35796 ap 35769 slow 27 ties 0 low 5
+K 7 v 525 shapes 506448 nodes 518058 leaves 38588 ap 38561 slow 27 ties 0 low 5
+K 7 v 530 shapes 549360 nodes 564198 leaves 42054 ap 42027 slow 27 ties 0 low 5
+low q=6917 w=6916
+K 7 v 535 shapes 593112 nodes 608079 leaves 45217 ap 45184 slow 33 ties 0 low 6
+K 7 v 540 shapes 635820 nodes 653875 leaves 48607 ap 48573 slow 34 ties 0 low 6
+K 7 v 545 shapes 675116 nodes 695770 leaves 51469 ap 51434 slow 35 ties 0 low 6
+low q=7099 w=7098
+K 7 v 550 shapes 723232 nodes 741363 leaves 55281 ap 55244 slow 37 ties 0 low 7
+K 7 v 555 shapes 762712 nodes 783316 leaves 57974 ap 57934 slow 40 ties 0 low 7
+low q=7281 w=7280
+K 7 v 560 shapes 809808 nodes 834114 leaves 62063 ap 62018 slow 45 ties 0 low 8
+K 7 v 565 shapes 856508 nodes 877683 leaves 65339 ap 65289 slow 50 ties 0 low 8
+K 7 v 570 shapes 902096 nodes 926721 leaves 69027 ap 68971 slow 56 ties 0 low 8
+low q=7463 w=7462
+K 7 v 575 shapes 942928 nodes 965897 leaves 71891 ap 71832 slow 59 ties 0 low 9
+K 7 v 580 shapes 995072 nodes 1022020 leaves 76245 ap 76184 slow 61 ties 0 low 9
+K 7 v 585 shapes 1036020 nodes 1065504 leaves 78932 ap 78871 slow 61 ties 0 low 9
+low q=7645 w=7644
+K 7 v 590 shapes 1083228 nodes 1109657 leaves 82822 ap 82758 slow 64 ties 0 low 10
+K 7 v 595 shapes 1132616 nodes 1162482 leaves 86486 ap 86421 slow 65 ties 0 low 10
+K 7 v 600 shapes 1181064 nodes 1214707 leaves 90446 ap 90379 slow 67 ties 0 low 10
+low q=7827 w=7826
+K 7 v 605 shapes 1225140 nodes 1256235 leaves 93583 ap 93512 slow 71 ties 0 low 11
+K 7 v 610 shapes 1276336 nodes 1311189 leaves 97484 ap 97411 slow 73 ties 0 low 11
+K 7 v 615 shapes 1322160 nodes 1360147 leaves 100874 ap 100796 slow 78 ties 0 low 11
+low q=8009 w=8008
+K 7 v 620 shapes 1374360 nodes 1411752 leaves 105242 ap 105161 slow 81 ties 0 low 12
+K 7 v 625 shapes 1422748 nodes 1463361 leaves 108514 ap 108429 slow 85 ties 0 low 12
+low q=8191 w=8190
+K 7 v 630 shapes 1475592 nodes 1520329 leaves 113055 ap 112969 slow 86 ties 0 low 13
+K 7 v 635 shapes 1520876 nodes 1561567 leaves 116183 ap 116084 slow 99 ties 0 low 13
+K 7 v 640 shapes 1577044 nodes 1621927 leaves 120629 ap 120520 slow 109 ties 0 low 13

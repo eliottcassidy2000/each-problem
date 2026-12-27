@@ -1,0 +1,9 @@
+# Five periods cover the two-boundary support on the odd Mersenne pulse family
+
+For odd p>=3 let m=2^p-1, M=3m. For source bits x_j at consecutive indices j=0,...,5p-1 write A=sum x_j 2^j and R=sum x_j 2^(-j) modulo M. Every pair with A=R modulo 3 is obtained. This concerns the two linear boundary registers, not the quadratic apex count. Fixed exterior bits only translate the answer set by a compatible pair.
+
+Modulo m the weights repeat every p positions. Group sources in the same class i modulo p and let d_i count them. Encode the target A mod m by p binary digits a_i. With cyclic b_i in {0,1}, set d_i=1+a_i+2b_i-b_(i-1), so 0<=d_i<=4. In the forward read, the constant sums to m=0 and the two cyclic contributions of b cancel. In the reverse read the constant is zero and the cyclic b contribution is (3/2) sum_i b_i 2^(-i). Since p is odd, m=1 mod 3 and this multiplier is a unit modulo m. Reversed weights are just a permutation of the binary weights modulo m, so choose b to meet the reverse target exactly. This already proves four-period coverage modulo m.
+
+To lift to M use five copies of each i. For 1<=d_i<=4, the number of chosen bits among the two odd-period copies can take two adjacent values: the feasible interval is [max(0,d_i-3),min(2,d_i)]. The copies have alternating sign modulo 3 because p is odd; changing that number by one changes the common A,R residue by a nonzero unit. There are at least two positive d_i (zeros cannot be cyclically adjacent, since d_i=0 forces b_(i-1)=1,b_i=0). Thus the sum of two two-point choices covers all three residues. CRT gives the assertion.
+
+With only two periods there are at most 3^p digit vectors modulo m, less than the m^2 required pairs. Whether three or four periods suffice modulo 3m is not determined. This proof does not remove the quadratic budget for inverse-polynomial Fourier mixing: it goes directly to support.

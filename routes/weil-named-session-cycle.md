@@ -925,3 +925,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 454/5415 · index5099 · main S242 · 595e7dbc7875c0a53dc6181f25eecdb744b22db1 · normalized proper-graft cofactor21 iff Q=20H and transitive penultimate source; minimum strong gadget (29,580), actual strong graft609, 33867 small boards and independent permutation checks. Slack1798342286.503509. Next index5100 main S243.
 
 - 455/5415 · index5100 · main S243 · ec951931fa7fe842c03b0ce376a1e66df5917503 · compact strong induced gap pairs joint macroscopic uniform ratio and fixed odd modulus residue law, exact one-apex identity, 262143 recurrence and 131072 shell controls. Slack1798342407.149179. Next index5101 main S244.
+
+- 456/5415 · index5101 · main S244 · 2716b832c3c90b371771526ac47cb5c83b2f1be7 · equality maximal minimal-outdegree core suffix-owner peeling, 37150525440 labelled maximal k3 cores at order10, 2424832 canonical owner-ordered candidates and 2432 independent deletion controls. Slack1798342633.383919. Next index5102 main S245.

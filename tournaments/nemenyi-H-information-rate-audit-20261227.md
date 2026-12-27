@@ -1,0 +1,40 @@
+# Hamilton information rate: finite census and asymptotic separation
+
+Archive transfer 650, kind-pasteur:2026-03-14:S79: [source](https://github.com/eliottcassidy2000/math/commit/c6cd7a20784600770d69ceaf1b3b750076ce883f). S79 compared mutual information from scalar H, unordered scores and isomorphism class, suggested the apparent .27 relative rate persists, and connected it to Fourier energy. The finite signal is genuine but the proposed constant cannot persist.
+
+Let T be uniformly distributed among 2^m labeled tournaments, m=binom(n,2); denote Shannon entropy in bits by S. Every deterministic statistic X has I(T;X)=S(X). Since 1≤H≤n! and H is odd, S(H)≤log2(n!+1)−1=O(n log n), so S(H)/m→0. Sorted scores are a multiset of n values in [0,n−1], so S(score)≤log2 binom(2n−1,n)=O(n). In particular S(H,score)/m→0, not the isomorphism entropy rate.
+
+For the isomorphism class C, the labeled orbit has cardinality n!/|Aut(T)|; the conditional uniformity of T inside it gives exactly
+
+S(C)=m−log2(n!)+E log2|Aut(T)|.
+
+The correction is o(1). Here is a direct bound: an automorphism has only odd cycles; a nonidentity one moving s vertices has s≥3. No unordered edge touching its support is fixed; those edge orbits all have odd size ≥3. Hence relative to unrestricted independent orientations, the probability it is an automorphism is at most 2^{−(2/3)(s(n−s)+binom(s,2))}≤2^{−s(n−1)/3}. There are at most n^s permutations with support s. Union bound gives P(|Aut(T)|>1)≤Σ_{s≥3}(n2^{−(n−1)/3})^s=exp(−Ω(n)). Multiply by log2 n! to control the expectation. Thus S(C)/m→1 and S(C|H,score)=m−O(n log n).
+
+Exact oriented-mass census, obtained by assigning each class its correct weight n!/|Aut|:
+n | S(H) | S(score) | S(H,score) | S(C)
+3 | .811278 | .811278 | .811278 | .811278
+4 | 1.561278 | 1.811278 | 1.811278 | 1.811278
+5 | 2.681040 | 2.764644 | 3.160805 | 3.395180
+6 | 4.050183 | 3.717659 | 4.998178 | 5.675597
+7 | 5.953826 | 4.654062 | 7.473179 | 8.769784
+8 | 8.110945 | 5.567305 | 10.618320 | 12.725769
+
+The first joint collision is n=5: row masks [16,1,3,7,14] and [16,1,19,7,10], H=9 and sorted scores (1,1,2,3,3), nonisomorphic. The whole joint statistic has only 2413 values among the 6880 isotypes at n=8. H still retains more bits than sorted scores in this finite range. This is not an asymptotic dominance theorem.
+
+The archived universal Var/Mean²=1/3 is also false beyond the early rungs. The [uniform Hamilton Walsh-tail theorem](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38) gives relative variance ~2/n, so normalized nonconstant Fourier energy is ~2/n, not 1/4. Its Gaussian limit and leading score-square projection imply S(H) and I(H;score) both diverge: partition the standard normal into any fixed number of equal-probability quantile intervals. The rescaled H and its score projection agree in probability to o(1) by the tail bound, so these quantile labels agree with probability→1 and have entropy tending to log2(number of intervals). Data processing and the elementary finite-alphabet error bound give the stated divergence. This is qualitative, not an asymptotic entropy equivalent or a fixed ratio between information and Fourier energy. Related peer [causal shadow rank](https://github.com/eliottcassidy2000/each-problem/commit/b01ffd65bf5c0cf024c96435e51927bc47d7c02a) likewise distinguishes exact observation from an approximation on an ensemble.
+
+## Exact combined replay for transfers 648–650
+
+```js
+function countH(R){let n=R.length,N=1<<n,D=Array.from({length:N},()=>new Int32Array(n));for(let i=0;i<n;i++)D[1<<i][i]=1;for(let b=1;b<N;b++)for(let i=0;i<n;i++)if(D[b][i])for(let j=0;j<n;j++)if(!(b>>j&1)&&(R[i]>>j&1))D[b|1<<j][j]+=D[b][i];return D[N-1].reduce((a,b)=>a+b,0)}function strong(R){let n=R.length;for(let r=0;r<n;r++){let v=1<<r,last=0;while(last!==v){last=v;for(let i=0;i<n;i++)if(v>>i&1)v|=R[i]}if(v!==(1<<n)-1)return false}return true}function can(R){let n=R.length,d=R.map(x=>x.toString(2).replaceAll("0","").length),slots=d.slice().sort((a,b)=>a-b),min=Infinity;function rec(v,mask,z){let k=v.length;if(k===n){min=Math.min(min,z);return}for(let i=0;i<n;i++)if(!(mask>>i&1)&&d[i]===slots[k]){let x=z;for(let j of v)x=x*2+(R[j]>>i&1);rec([...v,i],mask|1<<i,x)}}rec([],0,0);return min}
+function fact(n){let f=1;for(let i=2;i<=n;i++)f*=i;return f}
+function pop(x){let a=0;while(x){x&=x-1;a++}return a}
+function classes(nmax){let C=[[0]],out=[];for(let n=2;n<=nmax;n++){let Q=new Map();for(let R of C)for(let b=0;b<2**(n-1);b++){let s=[...R,0];for(let i=0;i<n-1;i++)if(b>>i&1)s[i]|=1<<(n-1);else s[n-1]|=1<<i;let k=can(s);if(!Q.has(k))Q.set(k,s)}C=[...Q.values()];out.push(C)}return out}
+function slots(R,anti){let n=R.length,d=R.map(pop),P=Array(n).fill(-1),out=[];function go(v,U){if(v===n){out.push(P.slice());return}for(let j=0;j<n;j++)if(!(U>>j&1)&&d[j]===(anti?n-1-d[v]:d[v])){let ok=true;for(let i=0;i<v;i++)if((R[i]>>v&1)!==((R[P[i]]>>j&1)^(anti?1:0))){ok=false;break}if(ok){P[v]=j;go(v+1,U|1<<j)}}}go(0,0);return out}
+function gsCount(R,t){let n=R.length,m=n>>1,ct=0;function rec(v,U){if(v.length===m){let j=v[m-1],ok=n%2?!!(R[j]>>t.findIndex((x,i)=>i===x)&1):!!(R[j]>>t[j]&1);ct+=+ok;return}for(let i=0;i<n;i++)if(!(U>>i&1)&&t[i]!==i&&(!v.length||R[v[v.length-1]]>>i&1))rec(v.concat(i),U|1<<i|1<<t[i])}rec([],0);return ct}
+function E(map,N){let h=0;for(let x of map.values()){let p=x/N;if(p)h-=p*Math.log2(p)}return h}
+function hist(){let out=[];for(let C of classes(8)){let n=C[0].length,m=n*(n-1)/2,N=2**m,A=new Map(),B=new Map(),D=new Map(),I=new Map(),seen=new Map(),coll=null,sc=0,gs=0,check=0;for(let R of C){let aut=slots(R,false),anti=slots(R,true),iv=anti.filter(t=>t.every((x,i)=>t[x]===i)),H=countH(R),scores=R.map(pop).sort((a,b)=>a-b).join(','),weight=fact(n)/aut.length,k=H+'|'+scores;for(let [map,key]of [[A,H],[B,scores],[D,k],[I,can(R)]])map.set(key,(map.get(key)||0)+weight);if(seen.has(k)&&!coll)coll=[seen.get(k),R,H,scores];else seen.set(k,R);if(anti.length){sc++;if(!iv.length)throw Error('inv');let t=iv[0],cent=aut.filter(a=>a.every((x,i)=>a[t[i]]===t[x])).length,cs=gsCount(R,t);let val=cs/cent;if(!Number.isInteger(val)||val%2!==1||iv.length*cent!==aut.length)throw Error(JSON.stringify({n,R,cs,cent,iv:iv.length,aut:aut.length}));gs+=val;check++}}let f=Math.floor((n-1)/2),q=(n-1)*(n-2)/2,exp=2**((q+f)/2);if(gs!==exp)throw Error([n,gs,exp]);out.push({n,classes:C.length,sc,gs,entropy:[E(A,N),E(B,N),E(D,N),E(I,N)],jointDistinct:D.size,collision:coll,check})}return out}
+function complement(){let out=[];for(let n=3;n<=12;n++){let edges=[],R=i=>n-1-i,seen=new Set(),orbits=[];for(let i=0;i<n;i++)for(let j=i+2;j<n;j++){let key=i*n+j,r=R(j)*n+R(i);if(seen.has(key))continue;seen.add(key);seen.add(r);orbits.push(key===r?[[i,j]]:[[i,j],[R(j),R(i)]])}let hist=new Map(),total=1<<Math.min(orbits.length,17),checks=0;for(let b=0;b<total;b++){let bits=orbits.length<=17?b:((b*2654435761)>>>0);let A=Array(n).fill(0),B=Array(n).fill(0);for(let i=1;i<n;i++){A[i]|=1<<(i-1);B[i]|=1<<(i-1)}orbits.forEach((p,k)=>{for(let [i,j]of p)if(bits>>k&1){A[i]|=1<<j;B[j]|=1<<i}else{A[j]|=1<<i;B[i]|=1<<j}});let t=R=>n*(n-1)*(n-2)/6-R.map(pop).reduce((s,d)=>s+d*(d-1)/2,0);let delta=t(B)-t(A);if(delta!==n-2-2*pop(A[0]))throw Error('delta');hist.set(delta,(hist.get(delta)||0)+1);checks++}out.push({n,orbitCount:orbits.length,checks,hist:n<=9?[...hist.entries()].sort((a,b)=>a[0]-b[0]):[]})}return out}
+function loops(){let out=[];for(let n=3;n<=8;n++){let orb=[],seen=new Set(),r=i=>n-1-i;for(let i=0;i<n;i++)for(let j=i+2;j<n;j++){let a=i*n+j,b=r(j)*n+r(i);if(seen.has(a))continue;seen.add(a);seen.add(b);orb.push(a===b?[[i,j]]:[[i,j],[r(j),r(i)]])}let count=0,zero=0,witness=null;for(let x=0;x<1<<orb.length;x++){let A=Array(n).fill(0),B=Array(n).fill(0);for(let i=1;i<n;i++){A[i]|=1<<(i-1);B[i]|=1<<(i-1)}orb.forEach((p,k)=>{for(let[i,j]of p)if(x>>k&1){A[i]|=1<<j;B[j]|=1<<i}else{A[j]|=1<<i;B[i]|=1<<j}});if(n-2!==2*pop(A[0]))continue;zero++;if(can(A)===can(B))count++;else if(!witness)witness={x,A,B,H:[countH(A),countH(B)]}}out.push({n,zero,count,witness})}return out}
+console.log(hist(),complement(),loops());
+```

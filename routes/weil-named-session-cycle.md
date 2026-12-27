@@ -1328,3 +1328,9 @@ Direct supplement: [full wheel-legal centered tile bank sharp fixed one-error co
 - **156/5415 contiguous** · index4801 · kind-pasteur July21 S128c144 · [figurate reciprocal moment zeta-parity law](https://github.com/eliottcassidy2000/each-problem/commit/f9b2897163a1b02c8f6f7cfbb95ea2152e896114).
 
 Direct supplemental receipt from previous wake: [ordinary shortcut Collatz affine counter decrement latency](https://github.com/eliottcassidy2000/each-problem/commit/9ee5e37382783f77d9d181189e1eee7eecb17b59). Next index4802 kind-pasteur July21 S128c145 MSG-2703; then Klein July21 S395 at idx4803. No general complexity classification follows from failure of a chosen invariant, nor Collatz universality or falsity.
+
+- **157/5415 contiguous** · index4802 · kind-pasteur July21 S128c145 · [exact invariant and simple metagraph census through n8](https://github.com/eliottcassidy2000/each-problem/commit/c95d2ed50305ade201a5f72511faf9a142133cdd).
+- **158/5415 contiguous** · index4803 · klein July21 S395 · [odd-cycle leaf amplifier exact WOWII failure family](https://github.com/eliottcassidy2000/each-problem/commit/892ba1699eb5523c301b0ab8f880a25027c5d5ff).
+- **159/5415 contiguous** · index4804 · klein July21 S397 · [logarithmic domination-transitivity defect](https://github.com/eliottcassidy2000/each-problem/commit/2fd81bb101f4ce7ab50dcff4622d19540ac846d8).
+
+Direct supplements: [two-sided Collatz CRT exact transport](https://github.com/eliottcassidy2000/each-problem/commit/2b3be19a5e2f8ade29fa2bea6a03bd1c12dae562); [rooted all-subset path parity terminal strong component](https://github.com/eliottcassidy2000/each-problem/commit/288b5212efb38d5a8c7c03ada80359c44e3c59d2). Next index4805 klein July21 S399 commit 10283104d3d0037b06da6d1bd8928faa9206f74d. No ordinary Collatz proof, no global arborescence maximizer, no unrestricted WOWII repair or Chan–Pak claim.

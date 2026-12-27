@@ -1,0 +1,6 @@
+#include <bits/stdc++.h>
+using namespace std;using ull=unsigned long long;using ll=long long;
+int dist(ll x,int q){int r=x%q;return min(r,q-r);}bool good(int j,int u,int q){return 13*dist(ll(j)*u,q)>q;}
+int main(int argc,char**argv){int lo=atoi(argv[1]),hi=atoi(argv[2]);ll checks=0,exc=0;int last=0;for(int v=lo;v<=hi;v++){int q=13*v+1,h=q/2,nw=(h+63)/64;vector<int>J;for(int j=1;j<=h;j++){bool z=true;for(int k=1;k<=10;k++)if(!good(j,k,q)){z=false;break;}if(z)J.push_back(j);}vector<vector<ull>>B;vector<int>C;for(int j:J){vector<ull> x(nw);int c=0;for(int w=1;w<=h;w++)if(!good(j,w,q)){x[(w-1)/64]|=1ULL<<((w-1)%64);c++;}B.push_back(move(x));C.push_back(c);}vector<int>P(J.size());iota(P.begin(),P.end(),0);sort(P.begin(),P.end(),[&](int i,int j){return C[i]<C[j];});int e=0;for(int u=1;u<=h;u++){vector<ull> x(nw,~0ULL);if(h%64)x.back()=(1ULL<<(h%64))-1;bool alive=true;for(int t:P){if(!good(J[t],u,q))continue;ull bits=0;for(int k=0;k<nw;k++){x[k]&=B[t][k];bits|=x[k];}if(!bits){alive=false;break;}}checks++;if(!alive)continue;for(int k=0;k<nw;k++)while(x[k]){int w=64*k+__builtin_ctzll(x[k])+1;x[k]&=x[k]-1;if(w<u)continue;if(u==11&&w==12)continue;e++;exc++;last=q;if(v>=20)cout<<"extra q="<<q<<" u="<<u<<" w="<<w<<endl;}}
+ if(v%50==0||v==hi)cout<<"v "<<v<<" uchecks "<<checks<<" extras "<<exc<<" last "<<last<<endl;
+}}

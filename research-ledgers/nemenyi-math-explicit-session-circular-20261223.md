@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **125 = opus:2026-03-07:S45**, completed **527/5432**.
+The audit recovery is complete. Current next index **128 = opus:2026-03-07:S46c**, completed **530/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -936,3 +936,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 525 | 122 | opus:2026-03-07:S43 | [All-order deletion bottleneck classification and maximal chains](../tournaments/nemenyi-no-good-deletion-bottleneck-exact-20261227.md) — e70511628b57d6da5dc51062a762efe4a9c2a769 |
 | 526 | 123 | opus:2026-03-07:S43b | [All-order odd Taylor-coefficient recurrence from palindrome](../tournaments/nemenyi-palindromic-D-binomial-recurrence-20261227.md) — ffc87303a14d7b48507a3de7dd022fce68bc327e |
 | 527 | 124 | opus:2026-03-07:S44 | [Sharp universal congruence moduli for Taylor degrees two through five](../tournaments/nemenyi-D2-D5-sharp-universal-moduli-20261227.md) — 521481a9e3144719961f3a697d73c3979cc5c6a5 |
+| 528 | 125 | opus:2026-03-07:S45 | [S45: exact SCC criterion for odd-cycle packing matroid](../tournaments/nemenyi-odd-cycle-packing-matroid-scc-20261227.md) — a090a7c39c156499f08d69c999d806f921e2b0d1 |
+| 529 | 126 | opus:2026-03-07:S46 | [S46: recover the skew and bordered spectra from adjacency](../tournaments/nemenyi-skew-bordered-spectrum-inversion-20261227.md) — c5d711dc693180f8d5393becf363f5d9ebc50fb3 |
+| 530 | 127 | opus:2026-03-07:S46b | [S46b: signed forward polynomial exact Pfaffian multiplicity](../tournaments/nemenyi-signed-forward-leading-pfaffian-20261227.md) — 3d7a2191315965da3e64cafdf26b65c7eaa80b84 |

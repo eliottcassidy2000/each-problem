@@ -44,3 +44,5 @@ One canonical directory per target. Use the per-problem README for status, bound
 - [π: eventual 6/7 decimal tail exclusion](../pi-digits/README.md)
 
 - [Bernoulli-denominator dynamics / eventual 1806 attraction](../bernoulli-denominator-dynamics/README.md)
+
+- [Exponential-factorial equations / power-of-two rigidity](../exponential-factorial-equations/README.md)

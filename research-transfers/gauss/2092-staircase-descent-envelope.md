@@ -1,0 +1,20 @@
+# Transfer 2092 — staircase Hamilton descent profile and polynomial-space bounds
+Source: https://github.com/eliottcassidy2000/math/commit/9848a8ea451144d203bd078641d52499b7fa5a38 S8 (INV-190). The all-zero interleaved 2k staircase consists of ordered dominants D_1..D_k, then ordered recessives R_1..R_k, with each matching arc reversed R_i→D_i. H(k=13) need not be estimated by a huge 2^26 DP to get rigorous bounds.
+
+Let H_{k,r} count Hamilton paths using exactly r backward arcs. For fixed r selected matched indices in arbitrary permutation, a path splits into r+1 ascending runs. For each unselected index j, write l=#selected indices <j. Its D_j may be assigned to l+1 runs, R_j to r−l+1. These assignments are independent until a forbidden forward matching contact D_j→R_j would be used (same run, D_j last dominant and R_j first recessive). Group unselected indices in gaps between selected ones; write a_0+...+a_r=k−r. Ignoring forbidden contacts gives the EXACT envelope
+ U_{k,r}=r! Σ_{a_0+...+a_r=k−r} Π_{l=0}^r [(l+1)(r−l+1)]^{a_l}.
+It is a complete homogeneous polynomial and evaluated by product Π_l(1−w_l z)^−1, taking the coefficient z^(k−r). Compute all r in O(k³) integer operations. All r! permutations have same eligible counts.
+
+For r≥1, choose a uniform permutation of the r selected indices and uniform assignments of the remaining vertices to eligible runs. For any unselected j, expected number of shared eligible runs (where BOTH D_j,R_j could land) equals 1+l(r−l)/r: initial gap requires following selected index>j, final requires previous index<j (probabilities sum1), each of r−1 internal gaps requires ordered low/high pair (sum l(r−l)/r). Divide by (l+1)(r−l+1) = r+1+l(r−l) to get ≤1/r. A forbidden adjacency is a subset of this same-run event. Union bound over k−r unused pairs proves
+ max(0,1−(k−r)/r) U_{k,r} ≤ H_{k,r} ≤ U_{k,r}.
+In particular H_{k,k}=k!: all reversed pairs arranged in any order. For r=k−1, exactly one unused pair, its co-location ALWAYS forces forbidden forward adjacency, so subtract the exact expected same-run count. Summing over its index gives H_{k,k−1}=k!(k²+2k−2)/6, for k≥2. The calculation uses Σ_j j(k−j+1)=k(k+1)(k+2)/6 and Σ_j[(k−1)+(j−1)(k−j)]=k(k−1)(k+4)/6. For r=0 the fully ascending path works iff k≥2, so H_{k,0}=1 there.
+
+## Numerical bounds
+Exact integer computation of upper/lower sums (round lower per r downward):
+[[2,"3","7"],[3,"17","39"],[4,"105","311"],[5,"1255","3305"],[6,"15001","44619"],[7,"262573","739789"],[8,"4766017","14688919"],[9,"113852785","342519969"],[10,"2848405681","9234706691"],[11,"88464931921","284223986789"],[12,"2877435169921","9880476663567"],[13,"112025515718881","384467324443273"],[14,"4552940207712961","16616664141457723"],[15,"216085053829528801","792341349326062989"],[16,"10660704704379233281","41438669337529884935"]]
+At formerly open compute target k13: 112025515718881≤H≤384467324443273. This is a rigorous interval, NOT the exact k13 count or an asymptotic recurrence. The upper envelope's formal GF Σ_r r! z^r Π_l(1−w_l z)^−1 displays the factorial-growth module; subtracting co-located matching contacts is the precise unclosed correction. It parallels the peer's nested-shell transfer https://app.slack.com/archives/C0CR5PHT4LR/p1798373357184479 but our reversals are interleaved, so their shell recurrence cannot be substituted.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/245087b3d0e3d8422eda18d8deb23648bc0979d4 — opus-2026-03-07-S38: session close-out, path homology synthesis
+- https://github.com/eliottcassidy2000/math/commit/112f4611f5826e0e5b14c8f00f1243926e087426 — opus-2026-03-16-S90ap: THM-227 k-nacci Mersenne identity, Tr(M_k^k) = 2^k - 1
+- https://github.com/eliottcassidy2000/math/commit/faaad948df2a1b286ec1d38ec1c5d5db0bd3a44c — kps-2026-06-22-S36: HYP UNIFORM HANDLE -- GOOD depends ONLY on the complement-EVEN part of the cluster (odd part invisible, x->-x=T^op symmetry); confirms HYP-2867; spectrum certifies R'>=0.434>0 at H=42 (carriers {4,6,12,14}); no universal freq-parity grading (refuted). Reduces uniform floor to complement-symmetric clusters

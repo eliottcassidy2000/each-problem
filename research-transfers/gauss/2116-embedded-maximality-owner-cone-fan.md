@@ -1,0 +1,18 @@
+# Transfer 2116 — embedded maximality as an exact union-of-cones local test
+
+Source: https://github.com/eliottcassidy2000/math/commit/0e6a386093222d26e135396d00565c542d42e2c6 (S667 embedded maximality). Extend the owner-pair proof of 2115 to arbitrary positive real speeds on a fixed compact time interval. Assume the unperturbed global maximum m is strictly between 0 and 1/2 and attained only at interior times. There are finitely many maxima: each distance-to-integer function consists of finitely many line segments of nonzero slope and their minimum is piecewise linear with no constant positive-length segment.
+
+At each maximizing time t_r, let P_r be the active ascending runners and Q_r the active descending ones. Both are nonempty, since otherwise moving slightly in the common increasing direction raises the minimum. Near each t_r, every inactive runner stays above the active minimum, and every active runner retains its affine branch (m neither 0 nor 1/2). A compactness gap excludes all other neighborhoods for sufficiently small perturbations h. In that neighborhood write the active ascending distance v_i t−a_i and descending b_j−v_j t. Maximizing the lower envelope gives exactly
+
+m_r(h)=min_{i in P_r,j in Q_r} (v_i b_j−v_j a_i)/(v_i+v_j),
+
+where v=s+h and s is the original speed vector. Indeed obtaining a level y is equivalent to max_i (a_i+y)/v_i <= min_j (b_j−y)/v_j, i.e. all the pair inequalities. At the optimizing level the intersection remains in the neighborhood by continuity. Subtracting m turns each term into t_r(s_j h_i−s_i h_j)/(s_i+s_j+h_i+h_j), since a_i=s_i t_r−m, b_j=s_j t_r+m.
+
+Thus the full perturbed maximum is max_r m_r(h). For positive maximizing times the local sublevel M(s+h)<=m is *exactly*, within a small ball, the intersection over r of unions over named owner pairs of halfspaces s_j h_i−s_i h_j<=0. The strict sublevel uses <; a maximizing time zero cannot occur for m>0. On a positive time interval this is a finite polyhedral fan in normalized perturbation coordinates h_i/s_i. Its cells depend only on the ordering of those coordinates, not on their values. Simultaneous equalities are genuinely flat, not a first-order approximation. A direction improves strictly iff some r has every normalized ascending coordinate larger than every descending one. This reduces local improvement to a named comparison problem. For intervals including negative times the halfspaces instead retain sign(t_r); the same exact equations apply.
+
+For positive times, no improving direction exists within a permitted linear subspace iff each maximizing owner-pair bank covers that subspace with its nonpositive halfspaces. With unrestricted perturbations a single interior maximum always admits an improving direction (choose ascending ratios 1 and descending 0). At AP the reflected banks reproduce exactly the three equality constraints in 2115. This is local real-speed geometry, not a global integer LRC proof; a finite carry step may leave the neighborhood.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/0680e33792bb8aebad6cc09681719243a97139e0 — opus-2026-04-02-S15: HEIC fix, all formats always compute, toBlob timeout
+- https://github.com/eliottcassidy2000/math/commit/d7d26636047dc717ceb51455abd1e1dfcf8da381 — opus-2026-06-01-S533: n=6 three-channel parity law — apex is the gatekeeper
+- https://github.com/eliottcassidy2000/math/commit/087fc2fe985f7649f257d4dc90757a6396d5beed — opus-2026-07-07-S134: checkpoint - reserve HYP-4782 (avoidance-kernel unification + finite-test-point reduction for inf E[maxgap]>1/7); deep-synthesis session start

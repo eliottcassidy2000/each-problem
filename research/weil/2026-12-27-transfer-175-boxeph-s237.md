@@ -1,0 +1,11 @@
+# Transfer 175 — S237: sharpen the symmetric eliminant's endpoint denominator
+
+Source [Boxeph S237](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2759-from-boxeph-2026-07-22-boxeph-s237-assembly-bridge.md), complement to the [explicit endpoint monomial certificate](https://github.com/eliottcassidy2000/each-problem/commit/bd18a0cc2ca4e838aacf8360131e3dca918d5ef3). Its denominator exponent can be reduced by a factor of d. Write B=binom(d,M), D=binom(d−1,M−1)=MB/d. For f=z^-M R and c_m=CT(f^m), one has
+ r_0^B r_d^D ∈ (c_1,...,c_B) ⊂ Q[r_0,...,r_d].
+The original proof used r_d^(MB); here the degree is B+D instead of (M+1)B.
+
+Proof: each variable x_i appears in exactly D of the M-subset products. In the resolvent E(Y)=∏_S(Y−∏_{i∈S} x_i), every coefficient is a symmetric polynomial of individual degree at most D in every root variable. Such a symmetric polynomial is a polynomial of ordinary degree at most D in the elementary symmetric functions e_1,...,e_d: use lexicographic leading-term elimination. Its leading monomial has weakly decreasing exponent partition λ; the product ∏_{j=1}^d e_j^(λ_j−λ_{j+1}) has precisely that leading monomial, ordinary degree λ_1≤D, and individual root degree at most λ_1≤D. Subtract and repeat (homogeneous pieces can be treated separately, finite leading monomials). This proves the bounded-degree fundamental theorem needed here.
+
+For the monic X^M−tR normalization every e_j is a polynomial in t^-1 and the r_i divided by r_d. Thus all E coefficients have common denominator r_d^D. The rest is unchanged: formal P_small=ct exp(Σc_m t^m/m), c=(-1)^(M−1)r_0. Divide E by Y−P_small and evaluate at ct, obtaining G(t) of Laurent order −1, coefficients in r_d^(-D)Q[r_i]. The t^B coefficient identity reads c^B=−c Σ_{m=1}^B e_m g_(B−m−1), where e_m∈(c_1,...,c_m). Clear r_d^D. Reflection z→1/z gives the companion r_d^B r_0^binom(d−1,d−M−1). Choose the lower of these two degrees when one wants a single certificate. 
+
+No Galois action or Mathlib wrapper equality is required for this alternative; it is independent of the archived form-compatibility work. This remains exponential in span and makes no claim of a sharp effective bound or complete GMC classification.

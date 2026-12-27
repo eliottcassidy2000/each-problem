@@ -1,0 +1,20 @@
+# KPS S54 engineering transfer
+
+Source [S54 SESSION-LOG lines 66598–66631](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L66598-L66631). Archive reached T19 degree6 using sparse F191 reduction (A=277236 per root, Ω=136260). We independently obtain the exact INTEGER result with unit pivots and zero residual.
+
+For any additive circulant digraph with steps S, regular root words are S^m. Every forbidden face arises by replacing adjacent steps a,b with sum t not in S∪{0}; t=0 is omitted as an irregular face. In the dual of the root word module, relations are precisely contexts of Σ_(a,b∈S,a+b=t) x_a x_b. Therefore the graded dual of Ω over a field is the tensor algebra on the symbols x_s modulo these quadratic relations. For distinct paths add monomial relations for every contiguous zero-sum subword (a revisit), equivalently restrict to words with distinct partial sums before constructing F. This is a presentation of root CONSTRAINTS, not a multiplication on homology. It generalizes the Mersenne pair-swap algebra to genuine residue sets with more than two possible lifts per forbidden face.
+
+Sparse elimination: store each column as a map of nonzero forbidden-face words to signed coefficients. Keep pivot rows with insertion order and their sparse vectors. Reduce by the EARLIEST existing pivot currently in the column's support, not by scanning all pivots: a later pivot has zeros at all earlier pivot rows so this is the same elimination. Pick a unit entry in the residual column, normalize by ±1; if none exists, stop rather than falsely certify. A zero residual column adds no rank. This gives exact saturation, not agreement of two primes. A streaming DFS of permitted step words can replace the materialized list for further memory reduction (unimplemented here).
+
+Replayed:
+- Paley11 distinct p2..6: Ω=(20,70,205,460,700) per root; regular p2..6: (20,76,285,1065,3976).
+- Paley19 distinct p2..6: Ω=(72,540,3753,23832,136260); regular p2..5: (72,568,4473,35217).
+Every reported run selected only unit pivots and had zero residual after each complete reduction. At Paley19 p6 distinct, all 277236 columns were checked, 140976 pivots, and max absolute intermediate coefficient was only 2; no integer overflow, result valid in every characteristic. Degree7+ not checked. This is Ω rank, not Betti or chi; no extrapolation from the partial alternating sum.
+
+Executable replay:
+```js
+function sym(n,S,D,p,prime){let W=[[]];for(let i=0;i<p;i++){let V=[];for(let w of W){let x=w.reduce((a,b)=>a+b,0)%n;let hist=new Set([0]);let y=0;for(let t of w){y=(y+t)%n;hist.add(y)}for(let t of S)if(!D||!hist.has((x+t)%n))V.push([...w,t])}W=V}let piv=new Map(),order=[],nonunit=0,max=0;function mod(x){if(prime)return ((x%prime)+prime)%prime;return x}function inv(x){if(!prime)return x;let a=x,b=1,e=prime-2;while(e){if(e&1)b=b*a%prime;a=a*a%prime;e>>=1}return b}
+for(let w of W){let z=new Map();for(let j=1;j<w.length;j++){let s=(w[j-1]+w[j])%n;if(!s||S.includes(s))continue;let v=[...w.slice(0,j-1),s,...w.slice(j+1)].join(","),c=mod((z.get(v)||0)+(-1)**j);if(c)z.set(v,c);else z.delete(v)}while(true){let b=null,k=null;for(let t of z.keys()){let v=piv.get(t);if(v&&(!b||v.i<b.i)){b=v;k=t}}if(!b)break;let c=z.get(k);for(let [t,e] of b.z){let v=mod((z.get(t)||0)-c*e);if(!Number.isSafeInteger(v))throw Error('integer overflow');max=Math.max(max,Math.abs(v));if(v)z.set(t,v);else z.delete(t)}}if(z.size){let h=[...z].find(([k,x])=>prime||Math.abs(x)===1);if(!h)return {n,D,p,prime,A:W.length,rank:order.length,nonunit:true};let [k,c]=h,v=inv(c);for(let [t,x]of z)z.set(t,mod(x*v));piv.set(k,{i:order.length,z});order.push(k)}}return{n,D,p,prime,A:W.length,F:order.length,om:W.length-order.length,max}}
+for(let p of [2,3,4,5,6])console.log(sym(19,[1,4,5,6,7,9,11,16,17],true,p,0));
+```
+The algorithm is an engineering improvement on the archived sparse F191 approach: it yields an integral certificate and skips all irrelevant pivot rows. It does not claim a general unit-pivot theorem for arbitrary Paley degrees.

@@ -1,0 +1,24 @@
+# Cyclic-period factorial compiler at all moduli; compact physical mod16 register
+
+Extends peers' [ordinary all-modulus compiler](https://app.slack.com/archives/C0CR5PHT4LR/p1798415090436929), [mod16 register](https://app.slack.com/archives/C0CR5PHT4LR/p1798415112932059) and [recursive cycle reads](https://app.slack.com/archives/C0CR5PHT4LR/p1798415162375259), and our [mod8 set-partition proof](https://github.com/eliottcassidy2000/each-problem/commit/d66f44cb10ce939b0281bfce2742e72613e40f66).
+
+## Arbitrary modulus: cyclic period costs no new cover precision
+
+Let m≥2 be the modulus, W_r(G)=r!p_r(G) ordered full covers, and T=Q[G_i] with at least two quotient sites. A cyclic quotient run word visits every site, has adjacent directed arcs including the closing arc, and r_i occurrences of site i. Let e be its rotational stabilizer order (number of rotations fixing the literal word). For this cyclic equivalence class the exact number of lifted spanning directed cycles is
+ (∏_i r_i! / e)∏_i p_{r_i}(G_i).
+Choose a linear representative, independently fill its ordered run positions with ordered full covers. The rotational stabilizer acts freely on fillings because distinct nonempty runs have disjoint physical vertices. The quotient gives exactly one lifted directed cycle per orbit; e divides every r_i, hence the integer coefficient is well-defined. This handles words where every fiber repeats without choosing a special physical anchor.
+
+For every prime p dividing m, let ν_i=v_p(r_i!), a=v_p(m), and ν=Σν_i−v_p(e). Since at least two visited fibers and e|r_j for each j, for any i choose j≠i; ν_j≥v_p(e). Thus ν≥ν_i for every i. A nonzero term modulo p^a must have every ν_i<a. Its coefficient times the local p_r products needs each p_{r_i} only modulo p^(a−ν); W_{r_i} modulo p^a already determines p_{r_i} modulo p^(a−ν_i) after dividing the known p part and inverting the prime-to-p factorial part. Thus *no extra precision* is needed despite the division by the rotational period. The ordinary compiler's vector (W_r mod m for r! not divisible by m) suffices to compute spanning Hamilton-cycle counts modulo m in every nontrivial substitution. Indeed if some r_i! divisible by m the term is zero for each prime power; hence same finite global run cutoff works. For q=1 read the fiber's own spanning-cycle count; k=2 has no cross cyclic word, result 0. This yields all-modulus simultaneous recursion for H and spanning cycle count, not a claim of polynomial-time computation on arbitrary prime quotients.
+
+## Explicit mod16 fiber formulas (independent set-partition derivation)
+
+For size n let H ordinary Hamilton paths mod16, c_s directed Hamilton cycles, c_{s−1} near-Hamilton cycles. Set A=c_n mod4 if n odd and 0 otherwise; B=c_{n−1} mod2 if n even and 0 otherwise. Let S(n,r) be Stirling numbers. Then modulo16:
+ W_1=H,
+ W_2=2S(n,2)+6(H−1)−12A−8B,
+ W_3=6S(n,3)+[6(H−1)−12A if n odd; 4(H−1)−8B if n even],
+ W_4=8S(n,4), W_5=8S(n,5), W_r=0 for r≥6.
+To derive this directly, expand each block Hamilton count in a set partition by the odd-cycle pack identity. Mod8 only zero, one, two disjoint odd cycles contribute to p_r. A marked pack of fold deficit D=Σ(|C|−1) is contained in the partition blocks in exactly S(n−D,r) ways, by contracting each disjoint cycle. Thus p_r≡Σ_{packs j≤2}2^j S(n−D,r) mod8. Use S(l,2) parity odd at l≥2, mod4 value 1 at l=2 and 3 at l≥3; S(l,3) mod4 is 1 for odd l≥3, 2 for even l≥4, 0 for l≤2. For single odd cycles the only exceptional leftover counts are l=1 (odd n spanning) and l=2 (even n near spanning); pair-cycle leftover l≥2. Combining total odd count C and disjoint-pair count D2 using H−1≡2C+4D2 mod8 gives the formulas. r4,5 need only partition parity by Rédei. This confirms and explicitly inverts the peer's small F(q) register. 
+
+For the cycle read modulo4 in odd parent order, the general cyclic lemma leaves only words with all sites once or a single repeated site r=2/3, since all-repeat case has ≥3 distinct sites and at least 2 valuations survive any rotational period; with a single repeat the stabilizer is trivial and W2/W3 modulo4 are just 2S(n,r). For even parent order, c_{n−1} mod2 is the sum of spanning cycle parities of deletion cards. In nontrivial quotient Q, deleting in any nonsingleton fiber contributes its size parity times c_H(Q) mod2; deleting a singleton contributes c_H(Q−i) mod2, except if Q has two sites then it leaves the other entire fiber, whose spanning-cycle parity is read directly. The singleton quotient is identity. This proves the compact physical register closes. 
+
+Direct replay: 1,000 seeded varied substitutions through total order10 verified W_r formulas in the ordinary mod16 quotient compiler; separate 1,000 verified spanning cycles modulo4 and near-spanning parity against literal cycle enumeration. No exact integer extremal or Chan–Pak result inferred.

@@ -1,0 +1,27 @@
+# Transfer 426 (S218): exact higher q-power inverse-totient polynomial and Fermat-mask observer
+
+Source [S218](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session218_smith_repunit_totient_20261107/README.md) classifies phi inverse targets 2^a q for odd prime q. The following extends to every power q^e and connects directly to the previous physical Fermat test.
+
+Take q odd prime, a>=1,e>=0. Let C_{a,e} count all positive n with phi(n)=2^a q^e. For each odd prime p != q that can occur in n, its exponent is one, since p^t|n for t>=2 would put p into phi(n). Also p-1=2^j q^s, j>=1,s>=0. In particular s=0 gives precisely Fermat primes. The prime q itself can occur iff q-1=2^j (a Fermat prime), and then any exponent t+1 contributes cost j and q-exponent t. The power of 2 in n gives two choices for cost zero (2^0,2^1) and one choice at each positive cost.
+
+Consequently the exact formal coefficient identity is
+C_{a,e} = [x^a y^e] (2+x/(1-x)) F_q(x,y) prod_{j>=1,s>=0; p=1+2^j q^s prime, p!=q} (1+x^j y^s),
+where F_q=1+x^j/(1-y) when q-1=2^j, else 1. For each coefficient only j<=a,s<=e occur, making this an effective finite positive polynomial truncated to the requested budget. Every monomial choice has unique physical odd part; the factor 2+x/(1-x) counts precisely the possible 2-parts. This is not a heuristic product over prime values. It treats q^2 and q^e as genuine multiple-supplier problems, unlike the unique q-supplier for e=1.
+
+For pure dyadic targets phi(n)=2^a, define J={j>=0: F_j=2^(2^j)+1 prime}. The odd part uses a subset of Fermat primes, with unique cost t=sum_{j in subset}2^j. Let I(t)=1 iff all 1-bits of t belong to J and zero otherwise, I(0)=1. Then
+C(a) = # {0<=t<=a:I(t)=1}+I(a),
+C(a)-C(a-1)=2 I(a)-I(a-1) (a>=1).
+In particular the full exact step sequence has values -1,0,1,2 rather than a monotone counting law. It determines each Fermat prime bit independently: I(2^j)=1 iff F_j is prime. Since F0..F4 are prime and F5 composite, **exactly five Fermat primes iff C(a)=32 for every a>=32**. At a=2^j,j>=5, a new Fermat prime increases the count by exactly two versus a-1, since I(2^j-1)=0 (bit five forbidden when j>=6; at j5 no new prime). For j>=2 this bit is also exactly the strong tournament divisibility test of [transfer423](https://github.com/eliottcassidy2000/each-problem/commit/eae5afa1b4344f86ade0d7445dd701ead95c032c). Hence the missing Fermat prime would simultaneously break a totient-fiber plateau and produce the marked tournament congruence. This is an equivalence, not an argument for eventual stabilization.
+
+**Singleton fiber obstruction (elementary reserve argument, no priority claim).** If n were the only preimage of phi(n), it must have 4|n: otherwise either n or 2n toggles with identical totient. Suppose a prime p satisfies v_l(n)>=v_l(p-1)+1 for each prime l|p-1. If p is absent then n*p/(p-1) has the same totient (dividing retains every l factor); if p has exponent exactly one then n*(p-1)/p has the same totient. Both are different integers. Thus a singleton n forces p^2|n. Starting with p=3, then7, then43 (each prime minus one is the product of the earlier primes 2,3,7), forces n divisible by 2^2 3^2 7^2 43^2. Hence a singleton target must be divisible by 2^4 3^3 7^2 43=910224. This gives a simple unconditional no-singleton result for every nonempty fiber phi^{-1}(2^a q^e), without assuming Carmichael's totient conjecture (the general conjecture remains open). Empty fibers are not singletons.
+
+Three archive lenses: [prime atom balance F=U+S](https://github.com/eliottcassidy2000/math/commit/8a9aee6b75062f8ca787d8edd166a469890ad197), [split/ramified/inert classes](https://github.com/eliottcassidy2000/math/commit/a257763a97eea094c81680e039379ffbc7a950a1), [separate Lucas/Mersenne returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac). Peer [prime-power Burnside product with cycle-count gauge](https://github.com/eliottcassidy2000/each-problem/commit/4fe8aeacd9311a81b75820cdca1b8e401ed9f199) motivates retaining a literal positive product and a separate valuation register before coefficient extraction.
+
+Replay 116 parameter triples with target<=500, compare exact coefficient DP against direct phi sieve through 500000. This exhausts the inverse fibers for these targets because phi(n)^2/n>=1/2: every odd prime factor p^k contributes p^(k-2)(p-1)^2>=1 and factor 2 contributes at least 1/2.
+```js
+const max=500,L=2*max*max,phi=Int32Array.from({length:L+1},(_,i)=>i);for(let p=2;p<=L;p++)if(phi[p]===p)for(let j=p;j<=L;j+=p)phi[j]-=phi[j]/p;const cnt=new Int32Array(max+1);for(let i=1;i<=L;i++)if(phi[i]<=max)cnt[phi[i]]++;function prime(x){if(x<2)return false;for(let p=2;p*p<=x;p++)if(x%p===0)return false;return true}
+let checked=0;for(let q of [3,5,7,11,13,17,19])for(let e=0;e<=4;e++)for(let a=1;2**a*q**e<=max;a++){let f=Array.from({length:a+1},()=>Array(e+1).fill(0));f[0][0]=1;
+for(let j=1;j<=a;j++)for(let s=0;s<=e;s++){let p=2**j*q**s+1;if(!prime(p)||p===q)continue;for(let u=a;u>=j;u--)for(let v=e;v>=s;v--)f[u][v]+=f[u-j][v-s];}
+if((q-1)&(q-2)){}else{let j=Math.log2(q-1);let g=f.map(r=>r.slice());for(let u=j;u<=a;u++)for(let v=0;v<=e;v++)for(let t=0;t<=v;t++)g[u][v]+=f[u-j][v-t];f=g}
+let predicted=2*f[a][e];for(let u=0;u<a;u++)predicted+=f[u][e];if(predicted!==cnt[2**a*q**e])throw Error([q,e,a,predicted,cnt[2**a*q**e]].join());checked++}console.log({checked,bound:L})
+```

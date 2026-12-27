@@ -1,0 +1,19 @@
+# Sharp conditioning obstruction when dropping the known-zero cyclotomic length coordinate
+2026-12-27.
+
+Use odd modulus m=2h+1 and the antisymmetric signed residue basis indexed by antipodal pairs. For each positive r let U_r push signs forward by residue multiplication r. Let M=sum_{r>=1} U_r/r^2, so M^-1=sum_{r>=1} mu(r) U_r/r^2 by Dirichlet convolution. Let S be the normalized h-by-h discrete sine transform, S_(j,k)=2/sqrt(m) sin(2*pi*j*k/m), an orthogonal matrix on representatives 1..h. The signed probe matrix is A=S M; a relabeling/signing of the odd lengths is a permutation isometry. In the compressed modulus bank the known c_1=0 is one coordinate, represented by residue pair 1.
+
+**Theorem.** Over the full real unknown hyperplane H={x:x_1=0}, h>=3, dropping exactly one of the h physical scalar probes either loses identifiability or has condition number at least c sqrt(h) for an absolute c>0. There always exists a choice of one probe to drop that is invertible and has condition number <=C sqrt(h). Thus the exact linear coordinate-deletion cost is Theta(sqrt(h)), not uniform conditioning. This does not rule out better decoding under additional integer or feasible-histogram restrictions, or use of arbitrary linear combinations as new measurement functions.
+
+Proof. Each U_r has at most one unit per column and at most gcd(r,m) per row; hence ||U_r||_2<=sqrt(gcd(r,m))<=sqrt(r). Both series converge absolutely in operator norm, with ||M||_2<=zeta(3/2), ||M^-1||_2<=zeta(3/2)/zeta(3), using sum |mu(r)| r^(-3/2). The inverse identity follows since U_r U_s=U_rs and sum_{d|n}mu(d) vanishes for n>1. Consequently A has uniform norm and inverse norm.
+
+Let ell=e_1^T A^-1=e_1^T M^-1 S^T. The *first row* of each U_r is especially sparse: if gcd(r,m)>1 it vanishes because 1 is a unit, otherwise it has exactly one signed entry. Thus ||e_1^T M^-1||_1 <= sum |mu(r)|/r^2=15/pi^2. S entries have magnitude <=2/sqrt(m), so
+max_j |ell_j| <= (30/pi^2)/sqrt(m),
+while ||ell||_2 >= 1/||A||_2 >=1/zeta(3/2).
+The full attainable real probe vectors form exactly ell-perp.
+
+Write P_j for deleting the jth coordinate. The least singular value of P_j on ell-perp is exactly |ell_j|/||ell||_2: the maximum of |y_j| over unit y in ell-perp is the length of projection of e_j onto that hyperplane, sqrt(1-|ell_j|^2/||ell||^2), and ||P_j y||^2=||y||^2-|y_j|^2. In particular omission j is injective iff ell_j !=0. On H, compose this restriction with A:
+sigma_min(A)*|ell_j|/||ell|| <= sigma_min(P_j A|H) <= ||A||*|ell_j|/||ell||.
+The largest singular value of P_j A|H is at least sigma_min(A): choose a nonzero y in ell-perp with y_j=0 (dimension at least h-2>=1), pull it back using A^-1, and observe no coordinate loss. Thus condition number >= kappa(A)^-1 * ||ell||/|ell_j|, uniformly >=constant*sqrt(m). On the other hand some |ell_j|>=||ell||/sqrt(h), and for that j the condition number is <=kappa(A)*sqrt(h), since projection has norm at most 1. This proves both sides and identifies the optimal rule: omit a largest-magnitude entry of ell (minimizes the coordinate projection's own condition number). The full A-conditioning may introduce a constant-factor difference in the exact optimum.
+
+If new arbitrary linear probes are allowed, choose an orthonormal basis (h-1 rows) for ell-perp in measurement space and multiply A by it. This recovers H with exactly the conditioning of full A restricted to H; the loss is specific to selecting a proper subset of the *physical scalar cyclotomic bank*, not to information-theoretic dimension. The known-zero constraint also does not restore disjoint-pack information when two boards share all individual cycle counts.

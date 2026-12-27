@@ -1,0 +1,16 @@
+# Transfer 2220 — raw triangular-tower crossover is an integral genus-one problem
+
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55373 (monad-explorer S712). For additive stage m, common sum A=m(m+1)(2m+1)/2. Square-shell raw sums B_L=n(n+1)(4n+3)/2 and B_R=n(n+1)(4n+1)/2. The observed crossover 90 is at m=4,n=3 on the L branch. The task of global uniqueness has a precise genus-one reduction rather than a generic Pell equation.
+
+Put x=2m+1,y=2n+1. Then the two raw-sum equalities are exactly
+x³-x=(y²-1)(2y+e), e=+1 for L and -1 for R.
+Both are one curve: (x,y)->(-x,-y) interchanges e. We need odd integer points with x,y>=3 on either signed branch. The displayed equation is an integral affine plane cubic, nonsingular also at infinity. Homogenize as X³-XZ²-2Y³-eY²Z+2YZ²+eZ³=0. At infinity Z=0 we have X³=2Y³ with X,Y both nonzero, so partial X is nonzero. Affine singularity would require x²=1/3 and 3y²+e y-1=0. The first implies x³-x=-2x/3 is irrational in Q(sqrt3); the second places (y²-1)(2y+e) in Q(sqrt13). Their intersection is Q, contradiction (the algebraic roots reside in these distinct quadratic fields). This verifies smoothness over C, not merely over R. A smooth plane cubic has genus one, and (1,1) is rational, so the problem can be converted to integral point enumeration on an elliptic curve. Siegel's theorem implies finitely many integral crossover pairs on both branches. It does not identify them; a rigorous integral-point computation or descent remains necessary.
+
+The reduction also gives an exact cubic-root search: for fixed n the function A(m) increases strictly, so binary search is sufficient, with m~2^(1/3)n. A useful congruence follows mod 3: x³-x=0 and 2y+e=0 iff y=e mod3; the y²-1 factor vanishes for y=±1. Thus y cannot be divisible by3, equivalently n cannot be 1 mod3 (for either branch). The interval overlap Pell families are structurally different: they come from equality of endpoints of quadratic expressions, while the raw sum has cubic degree and has finite integral points. No claim of uniqueness from the bounded observations.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/46262d88476b048acbb98877cd8c43a1cb1e67db — mac-mini-2026-07-17-S131: close-out -- UnitBudget.lean BUILDS (periodic sharpening: 2*lam per modulus on [0,1], unconditional peel); Ledger extended with exists_lonely_sharp + 13 s
+- https://github.com/eliottcassidy2000/math/commit/ac30d52e95351cc76432d0ac3c96c22961151597 — klein-2026-07-20-S335: THM-1410 -- half fold permutes / quarter fold translates freely (quarter costs exactly one holonomy bit; defect = floor((n-3)^2/4) carried by the mid-path-in
+- https://github.com/eliottcassidy2000/math/commit/ec786885d91e991277aad7652e85535ea596825c — mac-mini-2026-07-03-S31: THM-612 tight-locus tower (Lemma A binding-pair divisibility; Lemma B local-max transfer; Lemma C shift obstruction proves 1-tightener confinement; conject
+
+Independent exact two-pointer replay through n=2,000,000, comparing doubled sums (BigInt), yields [["3","4","3","90"]] only. Replay: iterate n increasing, e in [1,3]; increment m until m(m+1)(2m+1)>=n(n+1)(4n+e); report equality. B_R(n)<B_L(n)<B_R(n+1), so the pointer never needs to retreat. This finite check is not the required integral-point proof.

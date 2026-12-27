@@ -955,3 +955,4 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 469/5415 · index5114 · main S257 · 33f6ebc80d74ea8627388f9259fef94cdd7f8d20 · all-even-seam matching kernel negative eigenvalue −2^(r−2)(r−2)! multiplicity at least r(2r−3), physical induced square-sum matching bank, independent 904284 ordered pair checks. Slack1798345857.104189. Next index5115 main S258.
 
 - 470/5415 · index5115 · main S258 · 22dec7ff776bfadd33a5ddc0e5b651e30d7ccfb7 · exact +4 single birth classification only 1→5 or 5→9, full proof via one/two forward crossing arcs and length-four budget, 33866 base controls. Slack1798346012.639219. Next index5116 main S259.
+- 471/5415 · index5116 · main S259 · c24af81fa3b7c88b0df3b69e4b997224a7bce47b · finite strict sum-product transport giant deficiency bounded by high isolated primes + twice twin count + square/smooth exceptions, actual connected quarter and factor lanes. Slack1798346411.972999. Next index5117 main S260.

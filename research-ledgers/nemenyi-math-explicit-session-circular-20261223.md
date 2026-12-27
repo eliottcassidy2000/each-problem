@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **104 = opus:2026-03-07:S34**, completed **506/5432**.
+The audit recovery is complete. Current next index **107 = opus:2026-03-07:S35c4**, completed **509/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -915,3 +915,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 504 | 101 | opus:2026-03-07:S31 | [Exact Sturm interlacing of the universal master polynomials](../tournaments/nemenyi-opus-march7-s31-master-polynomial-sturm-interlacing-20261227.md) — 1704af3c122fe9bbbd0a7d2c1fc1be1214a78b64 |
 | 505 | 102 | opus:2026-03-07:S32 | [Exact all-order Worpitzky inverse and near-Hamilton coefficient hierarchy](../tournaments/nemenyi-opus-march7-s32-worpitzky-marked-cycle-histogram-20261227.md) — 4d2234a3598cefdb772310c7fd3451864847f93d |
 | 506 | 103 | opus:2026-03-07:S33 | [Exact integral rank of the two-variable deformed Eulerian observer](../tournaments/nemenyi-opus-march7-s33-joint-defect-packing-rank-integral-20261227.md) — 8c87d0a28ae3c024dceb74f4d551aeafa0a5f5d2 |
+| 507 | 104 | opus:2026-03-07:S34 | [Typed cycle bridge determines the deformed observer and all marked deletion differences](../tournaments/nemenyi-opus-march7-s34-typed-bridge-and-multi-root-deletion-20261227.md) — eca8efdde05025def1e77671f1d5bc1a7a49fc70 |
+| 508 | 105 | opus:2026-03-07:S35 | [Full marked position character decomposition in both parity orders](../tournaments/nemenyi-opus-march7-s35-full-position-character-even-odd-orders-20261227.md) — ed872daddb83468b16878537d83057c2076781d4 |
+| 509 | 106 | opus:2026-03-07:S35c | [Complete all-component Walsh factorization via collapsed odd-cycle packs](../tournaments/nemenyi-opus-march7-s35c-walsh-ocf-all-component-proof-20261227.md) — e88011e2ca59ffa89010b74c39004c1a4773e0b8 |

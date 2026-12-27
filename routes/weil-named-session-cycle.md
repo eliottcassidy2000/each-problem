@@ -841,3 +841,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 412/5415 · index5057 · main S208 (native tree physics) · 010ddeead5db963878be2a307c2ae47481322bfc · weighted tree exchange detailed balance, exact expected edge stretch/congestion reciprocity, expected quadratic-energy domination on unit graphs, complete-graph sqrt(n) obstruction, 4294 checks. Slack1798332341.320659. Next index5058 main S209.
 
 - 413/5415 · index5058 · main S209 (leaf orientation fibre) · d75bc4e1a552545cc83a12e91bfa6eb20c4f54ff · sharp one-error unrestricted-port shortened Hamming query count; localized probes 3s fixed/2s+1 feedback, >=6s physical nonuniform incidences, 135128 checks. Slack1798332516.826239. Next index5059 main S210.
+
+- 414/5415 · index5059 · main S210 (projective cycle carrier) · 1949ef006679e11138acf22de58f61cd47fa6e5c · integral signed-cover link splitting, projective odd-character even-pack links/odd sign system, 2-torsion restriction with torsion-free links incl forest conflicts, 4448 checks. Slack1798332617.298839. Next index5060 main S211.

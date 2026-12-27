@@ -1,0 +1,20 @@
+# Transfer 2015 — complete one-hole classification through N=300 at arbitrary height
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68975 (S612). The mult-of-hole upper-half formula was proved in transfer 2013; Euler independently supplied the nonmultiple branch (M=1/j, exactly unit j-clocks) from the same chamber. We now close ALL lower-half replacements through order 300, without a speed cap.
+
+Let N>=3, 1<=j<= (N-1)/2, P=[1,N-1] without j. For j>=2 use the exact positive-side chambers from transfer 1997:
+I_r=(a/j+1/(2Nj), a/j+(N-j)/(Njr)),
+r=N-j,...,N-1, gcd(r,j)=1, a r≡-1 mod j. These and their reflections are the entire strictly safe set of P. At j=1 the chamber is (1/(2N),1/N). A new speed w>=N eliminates every strict witness exactly iff each w I_r fits in one closed tooth [z−1/N,z+1/N]. Equivalently compare both endpoints to the single tooth whose center is nearest the left endpoint. Thus any such w must obey
+w≤min_r floor(4 j r/(2(N-j)-r))
+for j>=2; for j=1, w≤4. This finite height bound depends on the hole but applies at arbitrary insertion height. The denominator is positive because 2(N-j)>N-1≥r.
+
+Exact arithmetic scan N=3..300, j lower half, w=N..bound visits 1160811 triples, max bound 603. The only non-strict triples are [{"N":3,"tested":2,"max":4,"hits":[[1,4]]},{"N":5,"tested":4,"max":8,"hits":[[2,7]]},{"N":6,"tested":8,"max":13,"hits":[[2,9]]}]. The N3 board [2,4] is a dilated AP; the primitive N5 [1,3,4,7] and N6 [1,3,4,5,9] are the two historical reflection examples, and all three attain the floor at t=1/N (w not multiple N). Every other lower-half single substitution is strict for these N at every height. Together with 2013 and the nonmultiple proof this completely classifies all single swaps in this order range (including exact upper-half maxima).
+
+Exact replay:
+for j>=2 enumerate r as above and compute a by inverse; endpoints (2Na+1)/(2Nj) and (Nar+N-j)/(Njr). For each w, set z=floor((2w*left_num+left_den)/(2*left_den)); check Nw*left_num >=left_den*(Nz−1) and Nw*right_num<=right_den*(Nz+1). Every chamber must pass or a strict witness survives. All integer products in this scan are below 2^53. For j=1 use the explicit special chamber. This does not give a uniform symbolic classification for all orders above 300 or arbitrary two holes; the underlying value control for nonmultiple upper holes follows because approaching owner r strictly drops off the center a/j. 
+Riemann's all-height AP exterior classification motivates keeping the actual phase endpoints rather than extrapolating an arbitrary max speed.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/fe2d5a1e10e1477c42a925c27dc4434698038f2b — kind-pasteur-2026-06-15-S7: THM-516 Burnside core-kernel φ-reframe (GCD/Euler-φ theta quadratic form e(μ)=C(t,2)+½Σφ(d)M_d², divisor-profile recurrence, enumerator family) + THM-517 OCF Mayer cluster expansion (excluded-volume −|E(Ω)|, c_k vs graphical-b_k correction, 7=unique excluded cluster / 21=multiplicative, LRC conditional twin HYP-2544, E₇ Fano cousin HYP-2546 + HYP-2530 retraction). Renumbered off collisions with codex-S12 (THM-514/OPEN-Q-103) and mac-mini-S4 (THM-515/HYP-2540-2542). Reflections + HYP-2538/2539/2544/2545/2546 + OPEN-Q-105 + T825 + workflow scripts
+- https://github.com/eliottcassidy2000/math/commit/95b2007f4d7a0e034b75ab19088978ace67a897b — klein-2026-06-29-S20: HYP-3607 -- chip the gap: THM-580 CS bound closes deeper levels j>=1 (CS floor 0.65-0.87), open part localizes to level 0 (top core CV~1.4 blows up) = existence question rho_0>0; union bound m(lonely P)>=1-|P|/7 bounds small descended sets; least-eigenvalue cert is the top tool; converged with mac-mini-S37 (3604<->3606 cross-linked)
+- https://github.com/eliottcassidy2000/math/commit/f44ff2822e018727179ccc1b0f6d8a5da6a94bac — kps-2026-06-27-S31ag: CLOSE -- paper bridge (HYP-3087), THM-574/576 (cap side SOLVED=pairwise C(14-j,2)/C(14,2)), HYP-3089/3090/3093, crux=coverage extremality (order-3, reflection-Perron, apex-7 universal); SESSION-LOG + comprehensive state doc

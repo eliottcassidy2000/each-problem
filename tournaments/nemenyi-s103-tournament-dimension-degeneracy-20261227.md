@@ -1,0 +1,13 @@
+# S103 — severe degeneracy of the proposed tournament dimension
+
+Source: [S103 GUTT and proposed TournDim](https://github.com/eliottcassidy2000/math/commit/8bd0ed74190b93538276d8e0093b16c0a77207a6). Let D(T)=log H(T)/log n! for n>=2. This is an interesting scalar normalization, not the literature's tournament dimension, nor a universal measure of preference uncertainty or a cryptographic consensus promise.
+
+Theorem: EVERY alpha in [0,1] is the limit of D along strongly connected tournaments of diameter at most 3. More strongly the construction uses a fixed two-singleton cyclic collar and one variable block. In particular even the extremes 0 and 1 say nothing about diameter or strong connectivity.
+
+Proof: for n=m+2, let A be the ordinal join of a tournament B on b=floor(alpha*m) vertices with a transitive chain of c=m−b. (For b=0 use empty B and H(B)=1.) Choose B with H(B)>=b!/2^(b−1) by averaging uniform labelled boards; H(B)<=b! trivially. Then H(A)=H(B). Form T by A->x->y->A with two singleton vertices. From every point of A to another, the path via x,y has length 3; all other pairs are reachable in <=3, so T is strong. Its Hamilton count is exactly 3H(A)+P_2(A), where P_2 counts ordered covers by two nonempty directed paths: any path either has one A run (three placements of singleton pair), or A->x->y->A with two runs. The upper bound P_2(A)<=(b+1)b! 2^c follows by choosing a permutation and cut in B (allow empty part), then assigning each chain site to one of the two runs, whose within-chain order is unique. Conversely H(T)>=H(B). Hence
+ log b!−O(b) <= log H(T) <= log b!+O(n+log n).
+Stirling gives log b!/log n! -> alpha, with the endpoint b=0 immediate. Thus the full interval of possible limit dimensions persists on the same strong diameter constraint. No appeal to an asymptotic Hamilton extremal theorem is needed.
+
+For alpha=0 the explicit transitive A has H(T)=2^m+1 (the ordered two-run count is 2^m−2), a previously proved Fermat rail. For alpha=1 choose B from average Hamilton counts; D→1 even though relative H/mean need not be uniquely determined. More generally ordinal sums of fixed strongly connected blocks create D→0, and forward-polynomial collisions from S99 show that high-precision evaluations are not a unique history either.
+
+What this means for the archived GUTT applications: the normalized scalar cannot identify consensus, cycle placement, or strong connectivity, and the prior synchronous majority counterexamples reject the suggested O(1) consensus claim. A named SCC/score/triangle observation is structurally stronger. The entropy and spectral-rank themes in the repo remain useful, but this metric is explicitly degenerate as a geometry detector.

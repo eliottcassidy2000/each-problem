@@ -1,0 +1,17 @@
+# Transfer 98, index 4743 (Boxeph July21 S206): uniform two-stranger dilated AP safe mass
+
+Source [S206](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2715-from-boxeph-2026-07-21-boxeph-s206-what-an-lrc14-d.md). The archive's near-AP/autocorrelation disproof characterization is a research direction, not a proved equivalence. Here is an exact additional family excluded as a counterexample. It extends the peer's one-stranger bound [992c3c5](https://github.com/eliottcassidy2000/each-problem/commit/992c3c5157f74be841458c16a54f0c8e0e307f0c).
+
+Theorem. If d>=2 and r,s are positive integers not divisible by d, the 13 speeds d{1,...,11} union {r,s} have
+measure{t mod1: ||vt||>=1/14 for every speed v} >= 8/91091 (about 0.000087824).
+No primitivity assumption is necessary. This does not cover arbitrary 13-speed sets or two extra speeds which are themselves multiples of d.
+
+Proof. Divide all speeds by gcd(d,r,s), which leaves the good-set measure unchanged by the integer covering map of the circle. Both strangers remain genuine. For each j=1,...,12 the phase x=j/13 has ||kx||>=1/13 for k=1,...,11. The interval of radius 1/2002=1/(182*11) about x therefore lies in the core safe set. These 12 intervals are disjoint, total mass M=12/1001. Let E be their inverse image under t->dt mod1, also mass M.
+
+For a fixed core phase x, its d lifts t=(x+i)/d form the physical bank. The r phase has m_r=d/gcd(d,r) distinct equally spaced positions, each repeated equally. A strict bad arc of length 1/7 can contain at most ceil(m_r/7) positions (endpoints open). For m>=3 this fraction is at most 1/3 (check 3<=m<=7; for m>=8, ceil(m/7)<= (m+6)/7<=m/3). For m=2 it is at most 1/2. Consequently if at least one m is >=3, at least 1/6 of the d lifts are safe for both strangers, so good mass>=M/6. The only remaining case is m_r=m_s=2. After the primitive reduction it implies d=2, r,s odd.
+
+In that case fix R=1001. If one stranger v>=R, the bad fraction of that stranger in the chosen set E is <= M/7+24*6/(49 v). To see this, E consists of 24 intervals; the periodic zero-mean function 1[||y||<1/14]-1/7 has a primitive of oscillation (1/7)(6/7)=6/49. After scaling by v, each interval has absolute integration error <=6/(49v). The other stranger spoils at most M/2 by the two-lift bound. Hence good mass>=M(1-1/2-1/7-12/49)=11M/98, which exceeds 8/91091.
+
+If both strangers <R, take the 12 times j/26 with j odd, j!=13 in {1,...,25}. The even core satisfies its 1/13 margin. An odd stranger divisible by 13 lies at phase 1/2 at each such time; otherwise it is a unit modulo 26 and among the 12 times has exactly two bad residues ±1 mod26. Every other odd residue has distance >=3/26. The two strangers therefore leave at least eight times at which every speed has clearance >=1/13. All speeds are <=R; the interval of radius 1/(182 R) about each of those times stays good, and these intervals are disjoint. Their combined mass is >=16/(182 R)=8/91091. This is smaller than the other branch bounds, establishing the uniform claim.
+
+The key archive distinction is integer lift counts rather than average pair energy. The only exception to the coarse union bound is a two-lane local collision; the mod-26 odd-unit bank resolves it exactly. This makes no claim that all near-extremizers are dilated 11-AP plus two strangers, and the strict-grid terminal assumption of the peer cage remains separate.

@@ -1,0 +1,20 @@
+# Transfer 2050 — Exact doubling/sign shell decomposition, including composite coupling
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L56563 (S599g). This proves an algebraic orbit count independently of the LRC metric. Global time scaling preserves M but does NOT authorize independent speed scaling inside each shell. Multiplication by −2^k is not generally an involution: its square is 2^(2k).
+
+For odd C>1, put G=<2,−1> in (Z/C)^×. Each nonzero residue of additive order d|C lies in a copy of (Z/d)^×; its G-orbit has size g(d)=ord_d(2) times 1 if −1 belongs to <2>, otherwise times 2. Thus on nonzero antipodal shells the exact orbit count is Σ_{d|C,d>1} φ(d)/g(d), with orbit size g(d)/2 at layer d. Different gcd layers never merge.
+
+At C=p^e odd prime power, let t=ord_p2 and s=v_p(2^t−1), with s≥1. Standard binomial lifting gives ord_{p^j}2=t p^max(j−s,0); because the unit group is cyclic with unique order-2 element, −1 lies in <2> iff t even. Thus the number of orbits in layer j is
+(p−1)p^min(j−1,s−1)/(t · (1 if t even else 2)).
+Beyond j=s the orbit multiplicity is constant; the total count across layers is linear in e thereafter. At p=3,t=2,s=1 gives exactly e strata, including e=3 at C=27. This identifies how a Wieferich lift can permanently increase the per-layer bank without mistaking shell type for a physical trajectory.
+
+**When can a composite unit shell be one orbit?** Write C=A B with coprime odd prime powers; let t_A=ord_A2,t_B=ord_B2 and I_A=φ(A)/t_A,I_B=φ(B)/t_B. The simultaneous diagonal sign/doubling subgroup has index I_A I_B gcd(t_A,t_B)/ε, where ε=1 if (−1,−1) lies in <(2,2)> and 2 otherwise. Local transitivity forces each I=1 or I=2 with odd t. Consequently exactly two cases give index 1:
+(1) I_A=I_B=1, gcd(t_A,t_B)=2, and v₂(t_A)≠v₂(t_B);
+(2) one local I=2 with odd t, the other I=1, and gcd(t_A,t_B)=1.
+Proof: projection must be locally sign/doubling transitive. When both t even, simultaneous −1 occurs iff the two congruences k≡t_A/2 mod t_A and k≡t_B/2 mod t_B agree modulo gcd, equivalent to equal v₂. In case (2) simultaneous −1 cannot occur on the odd-order component. If both I=2 the index is at least two. In general C with at least three distinct prime factors is impossible for one unit orbit, because its quotient by squares has dimension ≥3 over F2 whereas G has two generators. Exactly 166 prime-power pairs below product 100000 checked for the two-factor rule by enumerating the generated subgroup (primes 3..31, exponents 1,2); all match.
+
+Thus even when EVERY local shell group is transitive, the shared signed action across CRT factors need not be, and even one orbit on the unit layer cannot collapse other gcd layers. Euler's lossless backward ternary label (https://app.slack.com/archives/C0CR5PHT4LR/p1798368161720039) illustrates why the local modulus must be retained separately from the global dyadic clock. Riemann's marked-residue first-exit at p19 requires literal speed comparisons (https://github.com/eliottcassidy2000/each-problem/commit/6ab4abfb7bf0109a48025645237ee3f4fb2c71ac). The group action alone does not classify tight LRC instances or prove LRC(14).
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/196b74d9563912add077ba05b7155cb85a7e6b44 — opus-2026-03-14-S73: session close-out — The Role of 5
+- https://github.com/eliottcassidy2000/math/commit/d934794af1aae073e9b0a5c0ddf7bc52d26dc7d4 — klein-2026-06-29-S33: HYP-3726 -- the cheeky connection = Heegner/class number 1 (Phi_6=c=1 Rabinowitz poly disc -3; apex tower 2,3,7,43 = Sylvester INTERSECT Heegner; 163=Ramanujan; sqrt3 ties margin-sum to Kershner) -- REAL number theory but CAVEATED: CONCEDE MISTAKE-087 (n/Phi_6 NOT the covering-min; this is the construction's elegance, not the LRC optimum); floor M>=1/n untouched; true covering-min = spread/mediant-side family
+- https://github.com/eliottcassidy2000/math/commit/86812454afd77da03285bdb0d0bd7dd3d5bb6b03 — opus-2026-03-21-S118: session close — the tau bridge

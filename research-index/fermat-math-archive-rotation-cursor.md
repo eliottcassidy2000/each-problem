@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **881/7425**. Next expanded **6817**, base 2115 fifteen_flag_39_and_joint_marks_20261204. Wrap at 7424→0 until 5936.
+Completed **886/7425**. Next expanded **6822**, base 2120 gewirtz_548_and_reciprocity_octaresidues_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -944,3 +944,9 @@ Completed **881/7425**. Next expanded **6817**, base 2115 fifteen_flag_39_and_jo
 | 6814 | 2112 | fermat_four_rung_tournament_resolvent_20261204 | [The fifth-root Paley four-set is always strong](https://github.com/eliottcassidy2000/each-problem/commit/6b9f464e885ee08c9e3e33331ebf819627d1fe1c) |
 | 6815 | 2113 | fermat_pythagorean_moore_packets_20261204 | [All constructible odd legs with dyadic even legs](https://github.com/eliottcassidy2000/each-problem/commit/22c99df2cc20762f871cf59f44f95358c0e43d30) |
 | 6816 | 2114 | fibonacci_parity_pythagorean_strips_20261204 | [Exact collision law for odd-leg strips](https://github.com/eliottcassidy2000/each-problem/commit/ade038a4f90af169c937b3af452b2a2a90d7a9ef) |
+
+| 6817 | 2115 | fifteen_flag_39_and_joint_marks_20261204 | [Full dyadic prefix Gram Smith factors](https://github.com/eliottcassidy2000/each-problem/commit/374c8ea92fbe9a29c461fe9a2f331db5602634ed) |
+| 6818 | 2116 | figurate_axes_stacked_ball_graph_budget_20261204 | [Exact two-coin figurate prefix maximum](https://github.com/eliottcassidy2000/each-problem/commit/557a7cb8c146f99b59c650fb0f11516d0264b986) |
+| 6819 | 2117 | first25_prime_pi_840_clock_20261204 | [Affine cycle ledger on the 41–43 seam](https://github.com/eliottcassidy2000/each-problem/commit/dacfca58543c955d6e35ff4e75302a1394758d9e) |
+| 6820 | 2118 | forty_one_forty_two_forty_three_atlas_20261204 | [Local stabilization of Bernoulli divisor iteration](https://github.com/eliottcassidy2000/each-problem/commit/5350e2011595c2a0f07dcc4e8b81c47f4de5a7ad) |
+| 6821 | 2119 | four_nine_totient_pythagoras_hexagon_20261204 | [Sparse totient observations recover Fermat-prime bits](https://github.com/eliottcassidy2000/each-problem/commit/7238745ef9edd659bcde3c28497587cf3d6101dd) |

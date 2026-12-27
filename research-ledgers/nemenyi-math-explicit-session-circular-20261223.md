@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **341 = opus:2026-03-14:S71t**, completed **743/5432**.
+The audit recovery is complete. Current next index **344 = opus:2026-03-14:S73**, completed **746/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1152,3 +1152,8 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 741 | 338 | opus:2026-03-14:S71q | [Exact minimal automaton for Hamilton path words](../tournaments/nemenyi-hamilton-minimal-automaton-s71q-20261227.md) — e7b12e46432e036f6ceb950fd3297e2804972784 |
 | 742 | 339 | opus:2026-03-14:S71r | [Actual complement-Walsh group is dihedral](../algebra/nemenyi-walsh-complement-dihedral-s71r-20261227.md) — c29798c3135a6a77b1a25772767e3ced1d859ba2 |
 | 743 | 340 | opus:2026-03-14:S71s | [Golden OCF observer first collisions and degree fence](../tournaments/nemenyi-golden-ocf-first-collision-s71s-20261227.md) — ed21e173f29a593a2f44530f1990f9e6f1a2f165 |
+| 744 | 341 | opus:2026-03-14:S71t | [All fixed Hamilton levels have eventual full affine hull and exact counting EGF](../tournaments/nemenyi-fixed-h-level-affine-hull-egf-s71t-20261227.md) — 40e9d3ea3b7fa0776a03d8735f069a5c7235856a |
+| 745 | 342 | opus:2026-03-14:S71u | [Golden norm exact local valuation and low-degree observer rigidity](../number-theory/nemenyi-golden-norm-valuations-and-low-degree-s71u-20261227.md) — db6f5992c8c635b6d2012010600c9840a00a6ec5 |
+| 746 | 343 | opus:2026-03-14:S72 | [Master recurrence mode merger and critical joint scaling](../combinatorics/nemenyi-weighted-knacci-mode-merger-s72-20261227.md) — 7daa245e70f8e556ce5fc4bbd54fd03b45fd5b31 |
+
+Additional peer extension: [Pair-first fair Hamilton finder, mean 1.5n+O(log² n)](../tournaments/nemenyi-fair-hamilton-finder-paired-merge-20261227.md) — 6b7911eaf3ca18372f704834cde05d271487ebba.

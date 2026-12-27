@@ -1,0 +1,21 @@
+# Uniform finite-seed count for the funded tight dyadic forward code
+2026-12-27.
+
+In the normalized tight-return register Z=(x+28)/18, a consecutive interior funded label j>=9 has domain Z=2^(3j+3)w, w odd and w≡5 mod8, and map F_j(Z)=3^(2j+1)w+1. It sends its domain bijectively to 8Z_2. Put y=Z/8 and d_j=3j+3>=30. In the relative y register, the label cylinder is y≡5*2^(d_j-3) mod2^d_j, and forward map on that cylinder is an integer affine function of its free lift with odd slope 3^(2j+1). A word of r labels therefore has one cylinder mod2^D with D=sum d_j and relative Haar mass 2^-D; its terminal normalized y is affine in the free lift, bijective on Z_2. The single-step total surviving relative mass is
+mu=sum_{j>=9}2^(-d_j)=8/(7*2^30).
+
+We move from the independent address model to an actual finite positive-integer count of this forward register.
+
+**Theorem.** Let A_r(N) be the number of integers 1<=y<=N in the initial residue y≡2 mod3 (equivalently Z≡1 mod3) for which r successive interior funded labels j>=9 are defined. Uniformly for all r>=0 and N>=2,
+A_r(N) = (N/3) mu^r + O(N^eta),
+where sigma>1 solves sum_{j>=9}sigma^(-d_j)=sigma^-30/(1-sigma^-3)=1, and eta=log_2(sigma)=0.08667177848...
+In particular A_r(N) ≤C N^eta once r>=log_2(N)/(log_2(1/mu)), and the exact Haar main term is asymptotic for r <= [(1-eta)/log_2(1/mu)-epsilon] log_2 N. This is a physical finite *arithmetic code* count, conditional on using these named tight returns; it does not assert that any surviving infinite chain exists or that the general future parity cap is satisfied.
+
+Proof. Let L=ceil(log_2 N). Split all length-r words into those with cumulative cost D<L, and those first reaching cost L at some label.
+For short words, CRT with y≡2 mod3 gives exactly one class mod3*2^D; its number of positive representatives <=N is N/(3*2^D)+O(1). Word cylinders are disjoint. The number of short words across ALL lengths is O(sigma^L): weight each cost d_j with probability sigma^-d_j; the exact-cost word count at cost t is <=sigma^t because an iid renewal with these positive costs can hit t at most once. Sum over t<L as a geometric series. Hence total short-word counting error O(sigma^L).
+
+For every long word take its unique parent prefix of cost D<L immediately before reaching the budget. There are O(sigma^L) such possible prefixes. Within that prefix cylinder y=a+2^D k, the current normalized register is y_cur=b+3^A k for an integer b and A the total ternary odd cost. Any next label d>=L-D requires y_cur divisible by 2^(d-3), hence by 2^max(0,L-D-3), without needing to enumerate the unbounded overshoot. Odd slope in k means this union is contained in a SINGLE input cylinder modulo 2^(D+max(0,L-D-3)) >=2^(L-3). Each such containing cylinder has O(1) positive representatives <=N (at most 9), and relative Haar mass O(2^-L). Summing over parents bounds BOTH actual long-word count by O(sigma^L) and N times total long-word Haar mass by O(sigma^L), even without the mod3 condition. This proves the uniform equality with the full word mass mu^r. Since sigma^L<=sigma N^eta, the claimed form follows. No assumption of probabilistic sampling of an actual escaping orbit was used.
+
+**Physical endpoint coupling.** A fixed word with total dyadic cost D and ternary odd cost A exactly gives y_in=a+2^D k, y_out=b+3^A k. Initial y≡2 mod3 fixes k modulo3; hence physical endpoint pairs lie in one integral one-dimensional lattice with spacings 3*2^D on the initial coordinate and 3^(A+1) on the terminal coordinate. For any finite pair of initial/terminal intervals their count is exactly the count of k in the intersection of the two corresponding integer intervals and that single residue class mod3. In particular matching separately sampled dyadic and ternary labels in an independent address product is NOT the density on the physical endpoint graph; this graph retains the affine lift correlation. The finite-input theorem uses the forward cylinders with their exact CRT lifts, not an independence assumption at the endpoint.
+
+The remaining error exponent eta comes from the stopping-prefix combinatorics, not from a heuristic rarity calculation. Setting r arbitrarily large gives an upper bound O(N^eta) on the number of seeds <=N that could continue indefinitely in this all-funded interior code, but this still need not be zero.

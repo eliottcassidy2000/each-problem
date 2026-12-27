@@ -80,7 +80,7 @@ for(let n=3;n<=75;n+=2){
 
 ## 3. Honest finite Hamilton-gap audit
 
-Chan–Pak's [Conjecture 5.22 in Computational Complexity of Counting Coincidences](https://www.math.ucla.edu/~pak/papers/DominoPermanent16.pdf) proposes that all positive odd heights except 7,21 occur; finite coverage is not a proof. The archived S92n artificially inserts unavailable heights at n=7. The actual [complete seven-site census](https://github.com/eliottcassidy2000/each-problem/commit/1220160686bb5150bb053ca32175b8e262f3ddfe) gives 77 heights up to 189, with gaps
+Chan–Pak's [Conjecture 6.2 in Computational Complexity of Counting Coincidences](https://www.math.ucla.edu/~pak/papers/DominoPermanent16.pdf) proposes that all positive odd heights except 7,21 occur; finite coverage is not a proof. The cited paper reports a much larger earlier finite range, so the certificate here is an archive-specific exact-order audit, not a new coverage record. The archived S92n artificially inserts unavailable heights at n=7. The actual [complete seven-site census](https://github.com/eliottcassidy2000/each-problem/commit/1220160686bb5150bb053ca32175b8e262f3ddfe) gives 77 heights up to 189, with gaps
     7,21,63,107,119,149,161,163,165,167,169,173,177,179,181,183,185,187.
 In particular *49 is realized on seven vertices by a strong board*, rows [114,8,3,5,14,30,62], with P=1+24x. This is a literal counterexample to the proposed inert-factor sieve. The source's suggested ramified/inert 3-versus-5 contrast also fails in the real seventh cyclotomic field: both 3 and 5 have order three modulo ±1, and only seven ramifies.
 

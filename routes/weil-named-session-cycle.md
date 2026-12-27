@@ -951,3 +951,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 467/5415 · index5112 · main S255 · 3bb3a2b9b53105a74a7b6b927e89d6e09834887a · fixed odd-modulus bank accepts arbitrarily near-critical cap2 positive rational pseudo-cycles with denominator >=sqrt(D), exact swap numerator difference coprime with D, 2632/6439 digit controls. Slack1798345588.646049 (direct Collatz thread). Next index5113 main S256.
 
 - 468/5415 · index5113 · main S256 · fae24d59547f5d5dd7f32a9e3e41a93f62e9c554 · optimal entire bounded cyclic probe row lattice, integral transitive basis, exact Smith factors 1,8,r!((r−1)!)² for r≥3, modular kernel formula; exact elimination through c10. Slack1798345724.711189. Next index5114 main S257.
+
+- 469/5415 · index5114 · main S257 · 33f6ebc80d74ea8627388f9259fef94cdd7f8d20 · all-even-seam matching kernel negative eigenvalue −2^(r−2)(r−2)! multiplicity at least r(2r−3), physical induced square-sum matching bank, independent 904284 ordered pair checks. Slack1798345857.104189. Next index5115 main S258.

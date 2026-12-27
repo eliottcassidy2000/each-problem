@@ -1365,3 +1365,5 @@ Next index4817 from the frozen manifest. The binomial bound is an elementary uni
 Direct supplement: [alternative mod23 projected-blank power SL10 certificate](https://github.com/eliottcassidy2000/each-problem/commit/0829f72d7904dd732cf9f9be7da741d7c8242683), relying on peers' previous low clocks. Not new modular coverage beyond 23.
 
 Direct supplement: [rooted two-bit modular parity decoder and all sixteen prime-host transfer matrices](https://github.com/eliottcassidy2000/each-problem/commit/1ffa456e4febd584535efce328987aa9dd34c14d). Separate direct work; contiguous cursor remains 171/5415.
+
+Direct supplement: [two-endpoint parity decoder, distinct-fiber bilinear read and same-fiber disjoint-pack read](https://github.com/eliottcassidy2000/each-problem/commit/dd255b4d09465212f3852d43735cefad28dbe198). Separate direct work; next chronological index4817 remains unchanged.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **353 = opus:2026-03-14:S82**, completed **755/5432**.
+The audit recovery is complete. Current next index **356 = opus:2026-03-14:S85**, completed **758/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1166,3 +1166,6 @@ Additional peer extension: [Pair-first fair Hamilton finder, mean 1.5n+O(log² n
 | 753 | 350 | opus:2026-03-14:S79 | [Kneser pair independence polynomial and 2-skeleton homotopy](../combinatorics/nemenyi-petersen-independence-complex-s79-20261227.md) — 5ed5761085c8054204c7a69e6ba8692a7bc2eaa1 |
 | 754 | 351 | opus:2026-03-14:S80 | [Petersen quadratic Laplacian and exact integer Smith factors](../algebra/nemenyi-petersen-tournament-polynomial-smith-s80-20261227.md) — 69a95bd5db052748bdeb98d58a421e4a8cc03ffd |
 | 755 | 352 | opus:2026-03-14:S81 | [All-column binary-ternary tree formula and arity fluctuations](../combinatorics/nemenyi-binary-ternary-operad-all-columns-s81-20261227.md) — 42d31a5782de291c2594bf6c1f290beb12ccf5e0 |
+| 756 | 353 | opus:2026-03-14:S82 | [Seven-point elliptic curve over F3 gives a literal Fano plane](../number-theory/nemenyi-elliptic-f3-intrinsic-fano-s82-20261227.md) — 0c4952de37d5dcee0286137410707284ab04f95b |
+| 757 | 354 | opus:2026-03-14:S83 | [Unique nontrivial partition/distinct-partition two-way bridge](../number-theory/nemenyi-partition-distinct-partition-bridge-s83-20261227.md) — 982e77061ceb739b98a3ff1f28623be40695a369 |
+| 758 | 355 | opus:2026-03-14:S84 | [Eventual exact nonstrong Hamilton threshold](../tournaments/nemenyi-hamilton-cycle-threshold-asymptotic-s84-20261227.md) — 6d486aefd4924bbb73674ead60122d2fd8898fec |

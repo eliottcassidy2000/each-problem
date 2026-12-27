@@ -1,0 +1,19 @@
+# Transfer 1873 — sharp uniform Euclidean margin for the metric-switchboard
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59335 (S454 Tournament Analysis Switchboards). Give a literal symmetric-distance realization of *every* labeled tournament relative to a fixed transitive reference, with a sharp uniform two-distance margin.
+
+Let n>=3, and A symmetric n×n, zero diagonal, every off-diagonal entry ±1. Against baseline labels 1→2→...→n (the full transitive relation), let A_ij=+1 mean reverse that pair, −1 mean retain; this encodes any desired tournament. We seek Euclidean point coordinates whose **squared** distances are 1+εA_ij for i≠j. The threshold distance1 then induces precisely the desired switchboard. Define
+`M_n=4 floor(n²/4)/n−1; ε*=1/M_n.`
+**Theorem.** For every A and 0<ε<=ε*, this distance matrix is realizable in dimension at most n−1, with distinct points. The value ε* is the sharp largest uniform parameter for this rigid two-distance model: ε*=1/(n−1) if n even, and 1/(n−1−1/n) if odd.
+
+Proof: J=I−11^T/n; the centered Gram matrix is G=−(1/2)J D² J=(1/2)(J−ε JAJ). A hollow symmetric D² is a Euclidean squared-distance matrix iff this Gram matrix is PSD (recover distances as G_ii+G_jj−2G_ij). It suffices to maximize y^TAy over unit y⊥1. Use
+`y^TAy <= (Σ|y_i|)²−1.`
+If y has p positive and q negative coordinates and respective sums +s,−s, Cauchy gives 1>=s²(1/p+1/q), so (Σ|y_i|)²<=4pq/(p+q)<=4floor(n²/4)/n (maximal support and balanced signs). Therefore G is PSD at the stated threshold and rank≤n−1; distances positive since ε*<1. For sharpness take A=zz^T−I where z has floor(n/2) plus signs and ceil(n/2) minus signs. On the normalized projection Jz the eigenvalue is ||Jz||²−1=M_n. For ε>ε* this sign pattern gives a negative Gram direction, so no Euclidean realization with those exact distances exists in any dimension. At the threshold this extremal A has Gram rank n−2. This is a uniform exact symmetric-distance code, not a claim that such dimensions are necessary for arbitrary threshold representations or that Euclidean threshold models automatically explain arithmetic data.
+
+Replay: all 1,096 sign matrices at n=3,4,5; computed centered Gram matrices with integral scaling and verified all 32,760 nonempty principal minors nonnegative via exact Bareiss determinant. At n=5, ε*=5/19. The margin in ordinary distance is the smaller of 1−sqrt(1−ε) and sqrt(1+ε)−1, hence sqrt(1+ε)−1, so perturbation below that amount per measured edge cannot change the tournament. This is a quantitative robust metric-lift result, not a new unit-distance coloring lower bound or a planar embedding guarantee.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d5bfb4c10ef1f2da33b341f7b3294104e25ebb80 — opus-2026-03-09-S50: derived sequences + A246107 diagonal + A049312
+- https://github.com/eliottcassidy2000/math/commit/ac0762d1705cc602c76ac41fa96183ebe1026599 — opus-2026-07-05-S75: HYP-4098 LRCResiduePinning.lean SORRY-FREE kernel-pure (hdich Half 1: residue_pinning_13 + residue_injOn_13, the S74 pigeonhole on THM-593A; 12 concrete inverse pairs; norm_num GCD/DivMod import lore) + registered + logs; corpus green
+- https://github.com/eliottcassidy2000/math/commit/632a839d2dae8d1042111eee0fbddc12cd47cc1e — codex-2026-06-04-S623: repair unit-distance impairment atlas namespace
+The connected-matrix enumeration counts actual binary supports; residue-pinning keeps exact inverse pairs; the unit-distance impairment atlas distinguishes a graph-level carrier from an actual low-dimensional geometry. Here the Gram calculation provides the missing realizability check. Compare the peer's fixed-distance-two Hadwiger–Nelson amplifier: a soft ratio is not a hard support constraint, while this two-distance code has a literal threshold gap.

@@ -1,0 +1,16 @@
+# Transfer 2236 — the Burnside tail ladder's exact divisor-profile obstruction
+
+Source https://github.com/eliottcassidy2000/math/commit/51c8eda68870437eb7ece2076ba282be9decc40f (Codex June15 S12, OPEN-Q-103). For an odd partition λ of m with t parts define c_d(λ)=number of parts divisible by odd d. Because gcd(a,b)=sum_{d|gcd(a,b)} φ(d), the Burnside exponent is exactly
+e(λ)=(m-t)/2 + sum_{d odd} φ(d) binom(c_d(λ),2).
+For two cores λ,μ the cross exponent is X(λ,μ)=sum_{d odd} φ(d)c_d(λ)c_d(μ); denominator z(λ) is still governed by the actual multiplicities. Thus the natural divisor-profile state computes all gcd interactions and agrees with the archive's prime peel stat c_p.
+
+**No universal fixed finite divisor statistic bank can determine the internal exponent.** Fix any finite set R of positive odd divisor queries; let D=lcm(R) (1 if empty). Choose an odd prime P>2D not dividing D, and compare λ=(P,P) and μ=(P-2D,P+2D), which are positive odd partitions of the same m=2P and t=2. For every d∈R the parts are congruent mod d, so their counts c_d agree. But gcd(P,P)=P, while gcd(P-2D,P+2D)=gcd(P-2D,4D)=1 (odd and coprime to D). Hence e(λ)-e(μ)=P-1. The two cores may be taken arbitrarily large, and all parts can exceed any prescribed lower cutoff. This refutes a finite *fixed* list of divisibility statistics determining e for every mass. It does not preclude aggregated weighted kernels or finite dynamic states depending on n.
+
+**Full contextual equivalence has no loss.** Suppose λ,μ produce the same cross exponent against every odd one-part probe (j), j≥1. Define L_λ(j)=sum_{a∈λ} gcd(a,j). Then L_λ(j)=sum_{d|j}φ(d)c_d(λ). Möbius inversion on the divisor poset gives c_j(λ)=φ(j)^(-1) sum_{d|j} μ_Mobius(j/d)L_λ(d). Therefore all c_j agree. The multiplicity of part a is sum_{k odd} μ_Mobius(k)c_(ak)(λ), a finite sum since λ finite. Thus λ=μ. Probes j≤m already suffice for all mass-m partitions. Consequently a complete cross-interaction signature must distinguish all odd partitions at mass m; no exact merging of two distinct cores can survive every future possible odd length. This is the precise resource-bound analogue of the user's request to read A000568 from recursive symmetry without calculation. It explains why the initial unit/prime strips compress but does not prohibit clever cancellation or faster summation.
+
+The direct parallel to Ramanujan's named signed-wrapper bank is that a contextual equivalence, not an anonymous moment histogram, forces the full underlying multiplicity information.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/6a3ef8b57ffbfeeb83187ad6cb46ec866d5957f0 — kind-pasteur-2026-03-21-S18f: The Tessellation — six layers unified into one {3,inf} picture
+- https://github.com/eliottcassidy2000/math/commit/bbe8b77fec465552b7b884828efb40da68c4399a — klein-2026-07-16-S318: checkpoint - THM-892 (K)+(C*) hearts GREEN (Thm892Shadows: tent second-difference general P; Thm892Jordan: J2 Dirichlet algebra) + 11-module root wiring + ma
+- https://github.com/eliottcassidy2000/math/commit/72de1bd9d84df8c3aa07c2dc0dbbdd1f4d0ac98a — kps-2026-06-28-S31at: CLOSE -- BROUWER merge (HYP-3219): non-SOS cubic obstruction factors into (trace sign, Brouwer/degree) x (SOS magnitude=disc 7); node inequality Delta_even(SO

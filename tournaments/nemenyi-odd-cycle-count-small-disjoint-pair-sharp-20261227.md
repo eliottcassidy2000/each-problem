@@ -1,0 +1,13 @@
+# Sharp disjoint-pair bounds at eight and ten odd cycles
+
+Source [Opus S40](https://github.com/eliottcassidy2000/math/commit/ab63289a5d32ecfafe8dc95c79e5f62548c4e473). Let A count all simple odd cycles and i2 count unordered vertex-disjoint pairs. The archived small-order jump patterns are not global distributions.
+
+For A=8 the minimum i2 is 0, i2=1 is impossible, and the maximum is 28. For A=10 the minimum is exactly 2, and the maximum is 45. The minima are attained already at order six. To prove the maximum in each case, the upper bound is binom(A,2), attained by an ordinal sum of A cyclic triples; every odd cycle is one of these triples. For A=8, take a transitive 6-tournament with the end-to-end arc reversed. All cycles use that arc; exactly 2^3=8 cycles have odd length, so no pair is disjoint. If i2=1 there is no disjoint triple, and H=1+2*8+4=21, impossible by the [global SCC gap proof](https://github.com/eliottcassidy2000/each-problem/commit/27f931aa13120894c9d0f965349a9963334ab67d).
+
+For A=10, i2=0 would likewise imply H=21. If i2=1 then H=25. By Busch's strong minimum (cited in the linked gap proof), every nontrivial strong component contributing to H=25 has at most seven vertices. The nontrivial factors of 25 are either 25 alone or 5 and 5. A component with H=5 has precisely two odd cycles, since the OCF coefficients are nonnegative and a disjoint pair requires at least two cycles and contributes another 4. Thus two such factors have A=4, not 10. For the single H=25 factor, the following exhaustive pinned Hamilton-backbone replay through size seven excludes A=10,i2=1. Every isomorphism class has a directed Hamilton path (Rédei); pin it as 0→1→...→n-1, then enumerate all orientations of the other binom(n-1,2) arcs. Count odd directed cyclic words modulo rotation by requiring the minimum vertex first; enumerate disjoint pairs of triangles (through order seven they are the only possible pair types). Counts of pinned masks:
+n=3,4,5: no A=8 or A=10.
+n=6: (A,i2)=(8,0):17; (10,2):29.
+n=7: (8,0):34; (10,2):116.
+Thus A=10,i2=1 is impossible at *all* orders. For attainment, n6 pinned mask 4 has (10,2), where bit slots run over lexicographic (a,b), b>=a+2 and bit1 means a→b (all backbone arcs fixed). Its H=29. This is an exact extremal pair-floor, not a claim that all integer values between the extrema are attained.
+
+The strict scope of the early jumps matters: e.g. ordinal sums of two one-return order-five tournaments have A=8,i2=16; sums of one-return order-six and order-four tournaments have A=10,i2=16. More generally arbitrarily many physically disjoint triangles change the entire packing register. The peer's fixed rational evaluation collisions likewise distinguish an actual family from a small-order histogram.

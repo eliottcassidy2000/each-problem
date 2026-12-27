@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **398 = opus:2026-03-15:S71v**, completed **800/5432**.
+The audit recovery is complete. Current next index **401 = opus:2026-03-15:S71y**, completed **803/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1230,3 +1230,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 798 | 395 | kind-pasteur:2026-03-15:S116i3 | [Cayley helix: exact marked fourfold cover](../algebra/nemenyi-cayley-helix-marked-fourfold-cover-20261227.md) — a693b27c30ffd2daf1dbb9575a9c3c0b301edaf6 |
 | 799 | 396 | kind-pasteur:2026-03-15:S116i4 | [Cayley sphere: quarter-turn in every dimension](../geometry/nemenyi-cayley-sphere-rotation-fixed-locus-20261227.md) — dc69e6c38d5e028444872a0cfb08214abef38c4b |
 | 800 | 397 | kind-pasteur:2026-03-15:S116i5 | [Cayley prime register: exact square-image deficit](../number-theory/nemenyi-cayley-prime-square-image-20261227.md) — 50f9eb98884a816d1baa3a8c12091a0266c85e4c |
+| 801 | 398 | opus:2026-03-15:S71v | [Exact connected components of H=3 fiber](../tournaments/nemenyi-hamilton-three-fiber-components-20261227.md) — 6f4b80889d0e14d8ccdeb36e192cf779aa10ced6 |
+| 802 | 399 | opus:2026-03-15:S71w | [Shifted doubly regular adjacency Smith law](../tournaments/nemenyi-drt-shifted-adjacency-smith-20261227.md) — 52e29e0eb732e6821cd7f9a056fd05fc1431844f |
+| 803 | 400 | opus:2026-03-15:S71x | [Named Hamilton deck: exact cycle extraction](../tournaments/nemenyi-named-hamilton-deck-squarefree-log-20261227.md) — f323c2583030239cbe856668a618437ca57948a4 |

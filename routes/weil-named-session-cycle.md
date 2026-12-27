@@ -1271,3 +1271,10 @@ Direct supplements: [fixed-k Cayley packet greedy eventual sharpness, non-greedy
 - **131/5415 contiguous** · index4776 · death-star July21 S85 (qualified archive bridge) · [same named QR cutoff realizes both geometric extremes; finite residue-bank lift obstruction](https://github.com/eliottcassidy2000/each-problem/commit/c5e0e088a8573e3bcdeb371936472fc8b391f51d).
 
 **Next index4777**, read frozen manifest, no reordering. The geometric lift obstruction uses CRT with a fresh coprime modulus, not a counterexample to LRC itself.
+
+- **132/5415 contiguous** · index4777 · death-star July21 S86 · [subgaussian polynomial pushforward rigidity and strong log-concave analytic-null counterexample](https://github.com/eliottcassidy2000/each-problem/commit/e6bd7def0571b3bf36a6ad9bf8fca62af10b8cc0).
+- **133/5415 contiguous** · index4778 · death-star July21 S87 · [radial channel positivity and exact two-rung constant-ratio test](https://github.com/eliottcassidy2000/each-problem/commit/2b2b435f73c553714d4984e049e49544f9235624).
+
+Direct supplements: [binary mod-five all-sector classification](https://github.com/eliottcassidy2000/each-problem/commit/6ff2ae844e815fe686c8991c1b409f42399fd5da), [radius-two weighted mod15 exact exceptional sectors](https://github.com/eliottcassidy2000/each-problem/commit/2de90399afa58abf92d4b5d0ce4272d4145e2a15). Narrow necessary wheel tests, not actual-prime abundance or full Gilbreath.
+
+**Next index4779**, read frozen manifest. Cross-index: Laplacian perturbation, tail exponent, radial return channels and integer-rational Perron certificate. No unrestricted GMC2/NC2 result.

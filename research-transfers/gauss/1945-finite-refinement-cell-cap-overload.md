@@ -1,0 +1,20 @@
+# Transfer 1945 — complete finite refinement of primary cap overload
+
+Source https://github.com/eliottcassidy2000/math/commit/1cc3d0a44bac9523a2448182339b35f1d0034a68 (Codex S593 / HYP-2140).
+
+For old speeds S' and one or more extras, threshold α=1/n. Let G be the strict old-good set and D the union of extra danger arcs (closed at equality for strict hitting; equality endpoints do not affect measure). Primary cell cap overload uses |G∩I|>|D∩I| as a sufficient witness, e.g. if single extra v=nw, each cell [r/n,(r+1)/n] has exact danger mass2/n². This is not a necessary *primary* condition: many short intervals can distribute under the cap and still escape.
+
+There is an exact finite refinement theorem: define V=S'∪extras, J=max_{a,b∈V} lcm(a,b) (allow a=b). Every boundary of either strict predicate is (n j±1)/(n v), interpreted mod1. Two distinct such rational endpoints, for owners a,b, differ on the circle by at least 1/(n lcm(a,b))≥1/(nJ), because their difference is a nonzero rational with denominator dividing n lcm. This also covers two boundaries of one runner. Consequently every connected positive strict-good component for the full bank has length at least 1/(nJ).
+
+Partition the n primary cells into dyadic subcells of length 1/(n·2^ell). Choose ell with 2^ell>2J. Any open interval of length ≥1/(nJ) then contains a full closed subcell in its interior (the grid diameter is less than half its length). On that cell G has full measure and D has zero measure, so overload holds. Conversely any cell overload implies a strict witness because |G\D|≥|G∩I|−|D∩I|>0. Thus checking the actual mass overload on this finite refined grid is EQUIVALENT to strict loneliness, not merely sufficient. On a single extra the mass |D∩I| is given by the exact period-antiderivative (floor plus clipped linear ramp), no need to enumerate all its endpoints to compute it. For a multi-extra union the literal union mass is required, or its sum as a sufficient relaxation; using the sum may miss some strict witnesses even on coarser levels (on a fully good final cell all individual masses are zero, so the final equivalence still holds).
+
+This is an adaptive cap-face certificate: first test primary cells, then recurse only where the old bank has positive good mass and the extra cover is not certified full on that old part; stop at first overload. In the worst case the grid bound is finite but can be large (O(nJ)); it is not a claim of sublinear complexity in height. The exact lcm bound can improve V_max² greatly for ramified/common-multiple banks (when a|b it reduces to b). It also specifies an independently checkable numerical denominator threshold for a dual calculation, rather than treating one under-cap level as a proof of no strict hit.
+
+Crucial boundary distinction: isolated safe points have zero measure on every cell and require the separate rational endpoint contact check from Transfer 1921; refined cap overload decides strict clearance, not ordinary LRC with isolated floor witnesses. Nor does the result establish that all multiples-of-n cases have positive mass. It supplies the finite aggregate-to-physical certificate interface for any particular speed bank.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/8a2ad0db51051189e6b964736977934d8657a093 — opus-2026-03-07-S35c6: Complete M[a,b] Walsh formula proved, Walsh symmetry proof
+- https://github.com/eliottcassidy2000/math/commit/cdbfc513b6d131b09aea288a098a772bf2a4ea40 — kind-pasteur-2026-03-14-S108e: toward proof — G(n) formula works, IE non-adjacent approach FAILS
+- https://github.com/eliottcassidy2000/math/commit/b2643b15447707fc984f51151eff6b39d2ad5c3e — opus-2026-03-16-S90di: session checkpoint — flip eigenvalues, fast A000568, shapes
+
+The marked endpoint Walsh formula, succession inclusion-exclusion and flip eigenvalue archive each keep exact discrete support. This refinement uses actual common denominators to prevent a measure approximation from losing an isolated witness or inventing a gap.

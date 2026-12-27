@@ -1367,3 +1367,9 @@ Direct supplement: [alternative mod23 projected-blank power SL10 certificate](ht
 Direct supplement: [rooted two-bit modular parity decoder and all sixteen prime-host transfer matrices](https://github.com/eliottcassidy2000/each-problem/commit/1ffa456e4febd584535efce328987aa9dd34c14d). Separate direct work; contiguous cursor remains 171/5415.
 
 Direct supplement: [two-endpoint parity decoder, distinct-fiber bilinear read and same-fiber disjoint-pack read](https://github.com/eliottcassidy2000/each-problem/commit/dd255b4d09465212f3852d43735cefad28dbe198). Separate direct work; next chronological index4817 remains unchanged.
+
+- **172/5415 contiguous** · index4817 · boxeph July22 S234 · [formal Lagrange small-root product](https://github.com/eliottcassidy2000/each-problem/commit/28ac0bd930b10b84403d32123f1cdc23a85a351e).
+- **173/5415 contiguous** · index4818 · boxeph July22 S235 · [universal finite root lift and ideal detection](https://github.com/eliottcassidy2000/each-problem/commit/1c4cb2e2140e4aa68b84f3f52badcdba88368dd0).
+- **174/5415 contiguous** · index4819 · boxeph July22 S236 · [explicit endpoint-monomial certificate degree bound](https://github.com/eliottcassidy2000/each-problem/commit/bd18a0cc2ca4e838aacf8360131e3dca918d5ef3).
+
+Direct supplements: [named cycle-support modular parity](https://github.com/eliottcassidy2000/each-problem/commit/3546cb2c223773b087819d56dc8550f68885c3fa); [mod8 three-run register](https://github.com/eliottcassidy2000/each-problem/commit/d66f44cb10ce939b0281bfce2742e72613e40f66); [all-modulus cyclic-period compiler, no extra precision](https://github.com/eliottcassidy2000/each-problem/commit/1e3e474de1b6ec5cf4841111ad1025627d2d697a). Next index4820 from frozen manifest. No claim of full GMC classification, sharp effective moment bounds, or integer Chan–Pak attainment.

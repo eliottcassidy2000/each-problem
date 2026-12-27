@@ -1162,3 +1162,11 @@ The prior 570 receipts are retained and published, but **they do not certify 570
 Direct supplemental proofs this wake: [strict Barba on all nontrivial rank-one cuts](https://github.com/eliottcassidy2000/each-problem/commit/98aa0bdd0a6eb38c3647ab0e4fd890bce71bb251), [Collatz parity-factor complexity / uniform discrepancy physical-state obstruction](https://github.com/eliottcassidy2000/each-problem/commit/6818e05652388794b46677d211ef41e7b35f69af). Neither proves the unrestricted problem.
 
 **Next exact record: index4737, Boxeph July21 S199**, from the pinned chronological tail. Earlier valid off-order receipts preserved and to be matched by exact stable ID, no new anchor.
+
+- **92/5415 contiguous** · index4737 · Boxeph July21 S199 · [exact SCC cyclicity cutoff and modal shell; modular-prime obstruction at hot center](https://github.com/eliottcassidy2000/each-problem/commit/0adb19a174433e606873b61a8c81a1d65363b032).
+- **93/5415 contiguous** · index4738 · Boxeph July21 S200 · [Hamilton size-biased triangle mean/variance and exact regression](https://github.com/eliottcassidy2000/each-problem/commit/68986b099dfd5a7a843b7c17748ba9653d72d1fc), and independently credits July21 source proof of basic reducible cyclic maximum.
+- **94/5415 contiguous** · index4739 · Boxeph July21 S201 · [symmetric-top Gaussian saddle phase bank and explicit cubic cancellation with nonzero next term](https://github.com/eliottcassidy2000/each-problem/commit/e844357998a5517b4153eff137f8605f2de94041), credits Wilson July26 GMC(2) face-isolation preprint; no claim of new GMC classification.
+
+Direct supplemental proofs: [rank-two triple Barba exact two-border formula and imbalanced sector](https://github.com/eliottcassidy2000/each-problem/commit/e2c6f7787c963360c29f1543e850b1b88a263452); [strong quintic compiler](https://github.com/eliottcassidy2000/each-problem/commit/32840b00006c3569c45cfc049ca3d8232639cb77); [all fixed cycle lengths strong exact-count compiler and optimal leading constant with power-saving error](https://github.com/eliottcassidy2000/each-problem/commit/6269d462e8d8331c7065aae726a9c8858c783fb7).
+
+**Next index4740**, exact stable ID and path from pinned tail, no S-number guessing. Prior supplemental receipts preserved.

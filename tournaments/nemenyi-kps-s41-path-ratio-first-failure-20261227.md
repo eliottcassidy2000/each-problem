@@ -1,0 +1,11 @@
+# Allowed distinct-vertex path counts: exact grading and minimal flip-ratio failure
+
+[S41 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/04-computation/beta2_delta_ratio_general.py) tests the identity delta |A_3|=(n-3) delta |A_2| and asks whether higher-dimensional ratios exist.
+
+For p>=0, let a_p count allowed paths with p edges and distinct vertices. Every such word is one Hamilton path of its (p+1)-site support. By odd-cycle packing, for named packs P of disjoint odd cycles with total occupied size s(P) and cycle number q(P),
+a_p(T)=sum_P 2^q binom(n-s(P),p+1-s(P)).
+Empty pack contributes binom(n,p+1). This is exact by exchanging summation over supports and packs. In particular a2=binom(n,3)+2c3 and a3=binom(n,4)+2(n-3)c3, proving the flip ratio for p=3 all n. At p=4, a4=binom(n,5)+2binom(n-3,2)c3+2c5. At p=5 the new 4d33 appears. Every first failure of a higher ratio has a concrete pack-support source, rather than a universal p-dependent rescaling.
+
+Minimal p=4 failure already at order five: two labeled outmask rows (bit j=arc to j) [24,1,3,6,14] and [24,9,3,4,14] differ only by arc 1–3. Their path counts by p=0..4 are (5,10,18,21,11) and (5,10,18,21,13). Thus delta a2=delta a3=0 but delta a4=2. Exhaustive five-site bitmask scan (1024 boards) finds this explicit witness; no smaller board has an allowed distinct-vertex p4 path. The issue is the c5 contribution, not a numerical misfit.
+
+Adding t singleton sites in a transitive ordinal tail multiplies support generating polynomial sum_p a_p y^(p+1), including constant 1 for the empty support, by (1+y)^t. Therefore the same two founders have delta a_p=2 binom(t,p-4) for every p>=4. This realizes the ratio failure at every larger order and every p=4..n-1, while retaining delta a2=0. It follows directly from unique path concatenation across ordered components, or from the pack-support formula. This pertains to allowed chain count A_p, not Omega_p dimension or homology, and must not be imported as an H2 vanishing proof. The [support-grade cumulant inverse](https://github.com/eliottcassidy2000/each-problem/commit/f1ec758e8fc4b4c58f08c482de6b72f45f888889) is the companion distinction between support and deficit.

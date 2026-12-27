@@ -1334,3 +1334,9 @@ Direct supplemental receipt from previous wake: [ordinary shortcut Collatz affin
 - **159/5415 contiguous** · index4804 · klein July21 S397 · [logarithmic domination-transitivity defect](https://github.com/eliottcassidy2000/each-problem/commit/2fd81bb101f4ce7ab50dcff4622d19540ac846d8).
 
 Direct supplements: [two-sided Collatz CRT exact transport](https://github.com/eliottcassidy2000/each-problem/commit/2b3be19a5e2f8ade29fa2bea6a03bd1c12dae562); [rooted all-subset path parity terminal strong component](https://github.com/eliottcassidy2000/each-problem/commit/288b5212efb38d5a8c7c03ada80359c44e3c59d2). Next index4805 klein July21 S399 commit 10283104d3d0037b06da6d1bd8928faa9206f74d. No ordinary Collatz proof, no global arborescence maximizer, no unrestricted WOWII repair or Chan–Pak claim.
+
+- **160/5415 contiguous** · index4805 · klein July21 S399 · [same-Pfaffian different skew Smith profiles at n10](https://github.com/eliottcassidy2000/each-problem/commit/b97ec802b7fde925d5343141364991cab0257ef3).
+- **161/5415 contiguous** · index4806 · klein July21 S400 · [closed determinant bound and all-odd-packing bonus](https://github.com/eliottcassidy2000/each-problem/commit/cbf0aec20de548cc9c17e4414f974e44efaa5371).
+- **162/5415 contiguous** · index4807 · mac-mini July21 S159 · [Hamilton mod-four deletion binomial transform and all-odd-order obstruction](https://github.com/eliottcassidy2000/each-problem/commit/5c740217c2d6daca498ea68db754509b83d447cb).
+
+Next index4808 from frozen manifest. Cross-index: boundary-line Smith gluing, positive packing-margin induction, mod-four odd-cycle deletion hierarchy. The later global H≥disc result is already established in the source archive; no priority claim or unrestricted Chan–Pak result.

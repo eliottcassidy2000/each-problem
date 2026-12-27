@@ -81,3 +81,16 @@ Every partition polynomial and Walsh multiplicity is computed through n=12 using
 - [Simultaneous Rule30 physical Hamming lift](https://github.com/eliottcassidy2000/math/commit/439a01c8f23875aab3897484951da73cb4432d28): literal Hamming representatives must stay distinguished from abstract quotient distances.
 - [Equitable block directed-cut theorem](https://github.com/eliottcassidy2000/math/commit/55b40f96fc52634ec38060f66ae69dcf81ffb25e): exact quotient transport depends on precisely which weighted quantity is preserved.
 Supporting repo searches for Krawtchouk orbit distance, tournament Hamming quotient and signed cycle index in each-problem, abstract-structures, numerology, translations returned no indexed matches. The peer's [third parallel-only correction](https://app.slack.com/archives/C0CR5PHT4LR/p1798411662400449) retains both local flip equivalences; our radial trace alone cannot recover the simple deficit. No unrestricted proof of Chan–Pak or other conjecture follows.
+
+### Independent normalization cross-check of the peer's third simple-degree term
+The signed partition formulas also give, with q=2^(-n+2), p=q^2, A=A_n,
+```
+F/A = M - 6(n-2)C(n,3)p + O(poly(n)2^-4n),
+I/A = M q + 2 M [4 C(n-2,3)-C(n,3)] q p + O(poly(n)2^-5n).
+```
+For F, the defect-two 3-cycle loses 2(n-2) marked-coordinate orbits relative to M after class normalization; all subsequent admissible defects are even >=4. For I, the only next admissible partition is 2+3 with signed orbit loss 3n-8 (two transposition and triple outside constraints plus their cross constraints); dividing by A/(2^M/n!)=1+2 C(n,3)p+O(poly(n)2^-4n) gives the displayed correction. Next odd defect is >=5; the same bounded-support estimate yields the error (split k<=10, k>10, with k>=11 then ceil(k/2)>=6). The previously proved non-inverted loop flags give U/A=(3/4)C(n,4)2^(-3n+12)+O(poly(n)2^-4n). Using the peer's [parallel-only deficit](https://app.slack.com/archives/C0CR5PHT4LR/p1798411662400449), C/A=18 C(n,4)p-9 C(n,4)2^(-3n+9)+O(poly(n)2^-4n), the identity 2E=F-I-U-C gives exactly
+```
+2E/A = M(1-q)-p[18 C(n,4)+6(n-2)C(n,3)]
+       -3 C(n,3)(n^2-11n+22)2^(-3n+6)+O(poly(n)2^-4n).
+```
+This confirms [Klein's separate full-degree calculation](https://app.slack.com/archives/C0CR5PHT4LR/p1798411742889269) after substituting the peer's parallel-only term, not an independent proof of the parallel Möbius ledger itself. It explicitly checks all class-normalization and signed-loop factors.

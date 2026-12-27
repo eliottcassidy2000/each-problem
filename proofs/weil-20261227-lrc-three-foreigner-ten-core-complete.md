@@ -1,0 +1,21 @@
+# Three genuine foreigners above a ten-speed dilated AP: all exceptional lift profiles repaired
+
+This closes the exceptional cases of the peer [three-stranger collision filter](https://github.com/eliottcassidy2000/each-problem/commit/d8c79b9580e08251e81ecc818b8359aedefb8878). For d>=2, let V=d{1,...,10} union {r,s,t}, all three foreigners positive integers not divisible by d. The strict 1/14 safe mass is at least 1/(91*10^8). No primitive assumption needed (divide common gcd first). This is a class theorem, not unrestricted LRC14.
+
+The peer handled all lift-order profiles except (3,3,3), (2,4,4), and at least two order-2. With primitive reduction, the first two force d=3,4 respectively (lcm of orders equals d). For at least two order-2 foreigners, write r=(d/2)a and s=(d/2)b with a,b odd. Reparameterize y=(d/2)t_time mod1. The core becomes 2{1,...,10}, and these strangers become a,b. Our [two-stranger eleven-core floor](https://github.com/eliottcassidy2000/each-problem/commit/348cdfe8d7dc526730f008dc76ce380ef87756cb) implies that the safe set in y has mass at least M_0=8/91091 (the ten-core is weaker). Among the d/2 lifts to t_time the third foreigner's phase has grid order (d/2)/gcd(d/2,t). If that order >=2 then its strict danger fraction is <=1/2 except endpoints of measure zero. Thus total safe mass >=M_0/2. If the order is 1 then t is divisible by d/2, and not by d, so all three have order2. Primitivity forces d=2.
+
+It remains to handle d=2,3,4, in the indicated exceptional profiles.
+
+## Discrete pins with positive slack
+Use t_time=l/(13d), with l a unit modulo 13d. The entire ten-core has clearance >=1/13. Every individual foreigner excludes at most 1/6 of these unit pins at threshold 1/13:
+- d=2: odd foreigners divisible by 13 read 1/2; the others permute 12 units mod26, excluding just ±1 (2/12).
+- d=3: all foreigners are units mod3. If divisible by13 they read 1/3; otherwise they permute 24 units mod39, excluding ±1,±2 (4/24).
+- d=4: odd foreigners not divisible by13 permute 24 units mod52; exclude ±1,±3 (4/24). Even foreigners not divisible by4 and not by13 reduce to units mod26 (each occurring twice, exclude ±1, again 4/24). Foreigners divisible by13 have clearance >=1/4 because d does not divide them.
+Thus at least half the pins survive all three foreigners with clearance >=1/13, strict margin 1/182 above 1/14. This alone proves strict existence. The next argument keeps a uniform mass even as foreign speed grows arbitrarily.
+
+## Explicit uniform measure for small d
+Let E be the inverse image under multiplication by d of the 12 disjoint intervals of radius 1/2002 centered at j/13, j=1..12. The ten-core is safe on E, M=measure E=12/1001, and E has at most 48 intervals. For any foreign speed v>=10^4 the absolute difference between its danger mass on E and M/7 is <=48*6/(49v): the periodic primitive of the zero-mean danger indicator has oscillation 6/49. Any individual foreigner, regardless of speed, excludes at most M/2 by its lift-grid order >=2. If at most one foreign speed is below 10^4, the union bound therefore gives positive mass at least M(1-1/2-2/7)-2*48*6/(49*10^4) (if all are large, the analogous three-large expression is larger), exceeding 1/(91*10^8).
+
+If at least two speeds are below 10^4, take the strict safe set for the stronger eleven-core plus those two small foreigners. By the earlier theorem its mass is >=M_0. It has at most d*66+2*10^4<=20264 interval components (count one start per bad arc). If the remaining foreigner v>=10^8, its danger intersects that set in measure <= |set|/7+20264*6/(49*10^8). Consequently safe mass >=(6/7)M_0-20264*6/(49*10^8)>M_0/2. If instead all foreigners are below 10^8, choose one surviving pin above; every speed, including the core, is <=10^8. Its neighborhood of radius 1/(182*10^8) is strictly safe except endpoints. Its measure is 1/(91*10^8), as claimed.
+
+Together with the peer's general profiles (floor 1/308), this covers every triple of genuine foreigners. The exceptional unit grids repair complementary parity lanes without a large-speed assumption; the periodic primitive plus bounded-speed pin resolves their measure. No near-extremizer theorem says every 13-speed set has this structure.

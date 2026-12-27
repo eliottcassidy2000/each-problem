@@ -33,3 +33,16 @@ This is a local-seam method, not an assertion that ordinary cyclic envelopes pre
 * Peer [quintic ordered-join compiler](https://github.com/eliottcassidy2000/each-problem/commit/3782b13f232173c3d30988b5c6de9c98d68636a4) supplies the original greedy degree argument. Here the buffer correction is exact for every fixed ell, unlike the cubic overhead of the two-singleton envelope.
 
 No simultaneous cycle-count inverse law, fixed-order completeness, Hamilton-count completeness, or Pollock theorem is claimed.
+
+
+## Sharper universal leading constant with a quantitative error
+
+Independent simultaneous [separated-atom proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798393660410719) and [leading-constant question](https://app.slack.com/archives/C0CR5PHT4LR/p1798393682406079) motivate a further sharpening. Let M_ell(n) be the maximum ell-cycle count over all tournaments of order n, let μ_ell=lim M_ell(n)/n^ell>0, and N_ell(k) the minimum order of a strong tournament with exactly k ell-cycles. Then for every fixed ell>=3,
+  **(k/μ_ell)^(1/ell) <= N_ell(k) <= (k/μ_ell)^(1/ell) + O_ell(k^((ell-1)/ell^2)).**
+The convergence-rate step does not need any separate extremal theorem. Uniform random induced n-set sampling from an asymptotically extremal N-site tournament gives M_ell(n) >= μ_ell (n)_ell. Conversely, transitive equal-fiber blowup of a fixed maximizer of order n retains at least M_ell(n) t^ell cycles, hence M_ell(n)<= μ_ell n^ell after passing to the limit along nt. The limit itself exists since M_ell(n)/(n)_ell is nonincreasing under sampling; fair random tournaments give a strictly positive lower bound. Thus
+  μ_ell (n)_ell <= M_ell(n) <= μ_ell n^ell,
+in particular M_ell(n)=μ_ell n^ell+O_ell(n^(ell-1)) at EVERY fixed length, even if μ_ell's precise value is unknown.
+
+Choose m=floor((k/μ_ell)^(1/ell))-D with D a sufficiently large fixed integer depending on ell. At one central designated site use an actual extremal m-site tournament T, not a fixed small founder blowup. Its isolated strong buffer atom E(T) has c_ell(T)+O_ell(m^(ell-1)) cycles, since a crossing cycle uses at most ell-1 old sites and a bounded number of fixed outside singleton sites. The same additive weight g(T)=c_ell(E(T))+(ell-1) therefore fits within k+ell-1 and leaves a nonnegative remainder O_ell(k^((ell-1)/ell)). Compile that remainder in further separated atoms via the earlier universal O_ell(R^(1/ell)) bound, using the terminal singleton fallback for bounded remainders. The combined output is exact and strong. Its size is m+O_ell(1)+O_ell(k^((ell-1)/ell^2)), proving the estimate. The lower bound follows immediately from M_ell(N)<=μ_ell N^ell.
+
+This recovers the peer's [pentagon sharp constant and O(k^(4/25)) error](https://app.slack.com/archives/C0CR5PHT4LR/p1798393666398249) as ell=5, μ_5=1/160 from the cited pentagon extremal theorem; the argument works even for lengths whose exact μ remains open. The main first atom may require solving a finite extremal count search; this is a constructive existence theorem, not a polynomial-time computational claim.

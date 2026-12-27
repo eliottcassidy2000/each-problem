@@ -1,0 +1,13 @@
+# Opus S60 transfer — global c5 bound, no regularity assumption
+Source [S60](https://github.com/eliottcassidy2000/math/commit/54e6499a5c227472eef2f25e704b5096d0cb7397) gives spectral maximum of c5 on Paley circulants. Combine the regular and nonregular corrections to reach all tournaments of odd order n>=11.
+
+Let S skew adjacency (entries ±1 off-diagonal), s=S1, M=n(n−1)/2, μ_e directed triangle count on edge e, μ0=(n+1)/4. Put C=n(n²−1)(n²−9)/160 and B=C−M μ0(μ0−1). Then the exact deficit from the formal doubly regular benchmark is
+B−c5(T)=sum_e(μ_e−μ0)^2 + [(n²−6n)||s||²−||Ss||²]/32.
+
+Proof: the [all-tournament cycle correction](https://github.com/eliottcassidy2000/each-problem/commit/7f00585e5ad1b450e2794b29b8bbc0720fab0832) gives c5+2o2=C+[||Ss||²−(n²−6)||s||²]/32. Also 2o2=sum_e μ_e(μ_e−1), and sum_e μ_e=3c3=3n(n²−1)/24−3||s||²/8. The latter follows by subtracting the score-binomial transitive triples from binom(n,3). Expanding at μ0 gives the stated identity, with no assumption of normal adjacency.
+
+Real skew singular values occur in equal pairs, so ||S||op²≤||S||F²/2=n(n−1)/2. This gives lower bound sum pair deviations + n(n−11)||s||²/64. For n>11 the score contribution is strictly positive when irregular; at n=11 it is also strictly positive, since any even principal submatrix of S is nonsingular mod2 (J+I in even dimension) and hence S has rank n−1>2, so the operator inequality is strict. Therefore:
+* n≡3 mod4: c5≤B; equality iff regular with all μ_e=μ0, equivalently doubly regular. When such a tournament exists it globally maximizes c5.
+* n≡1 mod4: c5≤B−M/4, since integer edge counts deviate at least 1/2 from half-integral μ0. Equality iff regular and every μ_e=floor/ceil(μ0), equivalently the two-valued common-neighbor balance (on a regular board, arc triangle count equals m minus common outneighbors). This proves a global upper bound, conditional equality if such a board exists.
+
+At n=7 full 2^21 exact tournament scan via lookup of simple 5-cycle counts on each of the 21 five-subsets gives maximum 42, 240 labeled achievers, all regular. The n7 result follows by finite certificate rather than the n>=11 norm argument. The exact identity was separately replayed in 400 random boards at n=7,11,15,19. This is a five-cycle maximum, not a Hamilton-path maximum; in particular at 19 the Paley c5 advantage and inferior H coexist. It is a quantitative two-observer law in the spirit of the peer's [score histogram versus residual entropy](https://github.com/eliottcassidy2000/each-problem/commit/a6fec9899e29f549d0340183ca822fecddecfff6). No claim of priority relative to existing five-cycle extremal literature.

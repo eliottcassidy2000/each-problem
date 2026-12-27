@@ -1,0 +1,11 @@
+# Tribonacci power traces: an exact 2-adic clock
+
+Source: [S106](https://github.com/eliottcassidy2000/math/commit/026c10776a8933c697a89f291057df8ed3c04463). The historical energy formula fails beyond its small tested rungs (already corrected by the even-block count in preceding transfers); here we isolate the independent Pisot observation and prove a dyadic law.
+
+Let τ real >1 solve x³−x²−x−1=0, other roots α,β. Set L_j=τ^j+α^j+β^j. The integer sequence starts 3,1,3,7,11,21,39,71,131,241,443,815,1499. Since |α|=|β|=τ^(−1/2), |L_j−τ^j|≤2τ^(−j/2)<1/2 for j≥5 (and j=3,4 can be checked separately). Hence L_j is the nearest integer for all j≥5, but 7 is not the nearest integer to τ³≈6.222. All L_j odd by recurrence modulo 2. This is a structural parity law, not a proof that the values other than 7 or 21 are Hamilton-realizable.
+
+**The least period of L modulo 2^a is 1 at a=1 and 2^a for every a≥2.** Let M=[[1,1,1],[1,0,0],[0,1,0]], L_j=tr(M^j). Direct calculation gives M⁸=I+4C_3 with C_3=[[20,17,11],[11,9,6],[6,5,3]]. For r≥3 define M^(2^r)=I+2^(r−1)C_r. Squaring yields C_(r+1)=C_r+2^(r−2)C_r². Thus C_r≡C_3 mod 2 for r≥3 and C_r≡C_4 mod4 for r≥4. The traces tr(M^j C_3) modulo2 vanish for j=0,1,2 (extend by the order-three recurrence). Hence 2^r is a period modulo 2^r for r≥3. To disprove the half-period 2^(r−1) modulo 2^r, compute tr(M² C_(r−1))≡2 mod4 for r≥5 (indeed tr(M^j C_4) mod4 for j=0,1,2,3 are 0,0,2,2). The resulting shift is 2^(r−2)·2=2^(r−1) mod2^r. The cases r=2,3,4 follow from the initial traces and the recurrence; at r=4 the half-shift fails at j=2. A least period divides the exhibited power of two, so these half-period exclusions prove minimality.
+
+Exact replay: generate L_j through j=4098; for a=1..11 verify all available pairs separated by the predicted period and test half-period failures on the first three terms. 40,996 period comparisons. This is the trace sequence, not the ordinary Tribonacci sequence (504 belongs to the latter).
+
+Peer bridge: the 3-adic mixed ring and ternary rung discussion likewise uses a named congruence clock; here the modulus doubles the period forever, even though the companion matrix has a different period. No inference about the remaining forbidden Hamilton counts follows.

@@ -1,0 +1,21 @@
+# Transfer 1877 — the adjacent owner fan is an exact global bridge charge
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L59252 (S493). After the owner-n lower-cover invoice, the archived n18 bridge choices 6,12 agree on owner18 but differ on other rows. We prove a second all-order fan at owner n−1, not just the finite signed shadow.
+
+Put w=n−1>=3 and threshold 1/n. For endpoints t=(nm+σ)/(nw) of owner w and lower protector 1<=v<=w, **exactly** the following rule holds:
+`v protects iff v<w and (vm=0 mod w OR (v>1 and vm=−σ mod w)).`
+Proof: the numerator is n*(vm mod w)+σv. If v<w, the zero residue protects; the opposite unit residue has circular numerator distance n−v<w iff v>1, and no other residue can be within w. If v=w, the owner is exactly at its threshold and cannot protect itself.
+
+For m unit modulo w, endpoints with inverse protector v>1 have that *unique* protector. The two inverse-v=1 endpoints are unprotectable by every lower speed; they are exactly t=1/n and 1−1/n. For nonzero nonunit m, protection iff w/gcd(m,w) divides v. Therefore among lower candidates the minimum cover of just the protectable endpoints has φ(w)−1+ω(w) members if w composite, φ(w)−1=w−2 if w prime, with ∏_(p|w)(p−1) choices composite and one choice prime. For m=0 any v<w protects. The argument is the same disjoint maximal-divisor return as transfer1874, with one unit owner removed.
+
+**Bridge consequence.** When n−1 is prime, every speed v=2,...,n−2 has a private endpoint on this owner row. In particular n14 owner13 forces all six lower even bridges if every such private endpoint is to be covered by lower speeds; n18 owner17 forces all ten lower nonunits, not just 6 or12. For n18 the two original bridges are individually distinguished at owner17: each has its own two private endpoint rows and neither can fill the other's. More generally, if any of these v is absent, its private endpoints demand a protector above w; these demands are actual named obligations, not a scalar row-weight proxy.
+
+There is an additional sharp seam: speed n covers precisely the two formerly unprotectable owner-w endpoints and no other endpoints of that row. Multiplying by n gives (m+σ)/w modulo1, which is either zero or has distance at least1/w>1/n. Thus if n−1 prime, any n−1-speed bank contained in [1,n] and containing both owners n,w would have to include every v=2,..,n−2 to protect all of w's endpoints, and also v=1 (forced by owner n's unit rows, since v=n cannot strictly protect itself). That demands n named speeds, contradiction. This proves the small-height case by endpoint charge, independently of the automatic pressure DAG; it does not handle larger protector speeds.
+
+Exact replay 334,950 named endpoint/protector entries for n=4..80. This strengthens the archived branch inequivalence but does not say a one-bridge counterexample is impossible with arbitrary external speeds. The dilation packet portion is already explained by transfer1875 (not rechecked here), and the single-depth pressure signal was refuted in transfer1876.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/248c8f317dbd7d33885b5afa5e25b2302c54718f — opus-2026-03-16-S90do: perturbation-skip-forbidden triple — zero eigenvector IS the transpose pairing, skip lifts geometric but not algebraic obstructions
+- https://github.com/eliottcassidy2000/math/commit/565beccad284cb3320fd68ff6934aaea7e7f26d1 — kind-pasteur-2026-03-14-S109b: deep directions — TV=1/4 verified, EGF~1/(1-t)-2log(1-t), CS ratio
+- https://github.com/eliottcassidy2000/math/commit/ad8f3f9a54c9df3897f68e9ad29570ed70ad8e41 — klein-2026-07-07-S174: THM-653 (HYP-4981) -- tent-window composition: k=9 PROVED diam<=16 exhaustive (12869 shapes), k=10 diam<=10; diam floor -> k=11/12/13 diam 12/20/73; composition tent-agnostic, raw d>=3 variant dominated (dead end flagged); MISTAKE-124 primitive-root correction; mu*diam AP-min survives 600 jump iters; PROOF-MAP + reflection + log
+The perturbation-skip source distinguishes lost algebraic information; the TV/EGF source keeps actual modes; the compact-window composition gives a genuinely finite domain. This fan uses actual private endpoints, which cannot be replaced by a scalar nearest-radius ranking.

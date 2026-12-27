@@ -1,0 +1,11 @@
+# Transfer 820 — The spectral line claim fails exactly
+
+Source [S90j](https://github.com/eliottcassidy2000/math/commit/1b6235c6afb329b1bdfe0c34e4f4e1fbea2d6848) asserts zeros of the three-eigenvalue tribonacci spectral zeta lie on Re(s)=0. This is false even for real s, with the natural principal logs of τ>1 and complex pair α,ᾱ=τ^−1/2 e^(±iθ). The entire exponential polynomial is
+Z(s)=τ^−s+2τ^(s/2) cos(θs).
+For real s, the zero equation is cos(θs)=−(1/2)e^(−a s), a=(3/2)logτ>0. At every sufficiently large odd integer multiple of π/θ, cos is −1 and hence Z<0; at neighboring even multiples cos is +1 and hence Z>0. The intermediate value theorem alone supplies infinitely many strictly positive real zeros, contradicting the archived spectral RH analogue.
+
+More precisely write x_k=(k+1/2)π/θ. For every sufficiently large k there is exactly one positive real zero s_k close to x_k and
+s_k=x_k+(-1)^k e^(−a x_k)/(2θ)+O(e^(−2a x_k)).
+Proof: take fixed disjoint neighborhoods |s−x_k|<π/(6θ). The derivative of cos θs there is of magnitude≥√3 θ/2 with constant sign, and the derivative of the decaying exponential is negligible, so at most one zero and opposite signs at the neighborhood boundaries give one. Outside them the cosine magnitude is≥1/2, excluding any later zero. Taylor around x_k gives the displacement (the derivative at x_k is −θ(-1)^k). Thus the number of positive real zeros ≤R is θR/π+O(1); their offsets decay exponentially, not all on the imaginary line. At negative real s less than −log2/a the zero equation is also impossible. Nothing here asserts a full complex-zero census or a relationship to the actual Riemann hypothesis.
+
+The archived Pauli identification needs a distinct correction. The projective Cayley quarter-turn lifts to R=exp(iπσ_Y/4) in SU(2), with R⁴=−I and R⁸=I. Negation is represented in SU(2) by S=iσ_Z, with S²=−I=R⁴ and SRS⁻¹=R⁻¹. The generated binary dihedral group has order 16, with quotient by {±I} the geometric D₄ of order 8. The Pauli matrices themselves give half-turns projectively; their projective group is the Klein four, not D₄. The set {±I,±σ_X,±σ_Y,±σ_Z} is not closed under multiplication. These are real mathematical symmetries of the sphere, not a claim that the classical tournament comparison is a quantum measurement. No audio or protected music is reproduced here.

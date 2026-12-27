@@ -1361,3 +1361,5 @@ Direct supplement: [shifted ordinary Collatz five-block height fence](https://gi
 - **171/5415 contiguous** · index4816 · boxeph July22 S233 · [binomial finite moment detection](https://github.com/eliottcassidy2000/each-problem/commit/ac4f90b7ac81aed0d8230a1a8332c2e66a7141cb).
 
 Next index4817 from the frozen manifest. The binomial bound is an elementary univariate detection bound, not an optimal effective bound or a Lean formalization of the later classification.
+
+Direct supplement: [alternative mod23 projected-blank power SL10 certificate](https://github.com/eliottcassidy2000/each-problem/commit/0829f72d7904dd732cf9f9be7da741d7c8242683), relying on peers' previous low clocks. Not new modular coverage beyond 23.

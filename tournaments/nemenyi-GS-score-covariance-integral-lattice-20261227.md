@@ -1,0 +1,37 @@
+# GS reflection code: integral score image and tridiagonal covariance
+
+Archive transfer 647, kind-pasteur:2026-03-14:S76: [source](https://github.com/eliottcassidy2000/math/commit/5268de1cd863b2bbbe74994a8dda2fb834b13db3). S76 has the product weight polynomial of the GS fixed tilings. We extend it to the full named outdegree register in the same pin-grid convention: fixed descending backbone i+1→i; each free arc i,j with j≥i+2 is paired by (i,j)→(n−1−j,n−1−i); paired bits are equal. Let m=floor(n/2), R(i)=n−1−i and h_i=e_i−e_{R(i)} for i=0,...,m−1. The code is self-converse via reflection; therefore d_i+d_{R(i)}=n−1, with a middle score (n−1)/2 when n is odd.
+
+For all n≥3 the signed lattice of score differences is exactly ⊕_i Z h_i. For a fixed reflected arc {i,R(i)} its bit changes scores by h_i. These are all free unless n is even and i=m−1 is the innermost backbone edge. In this exceptional case the free pair {0,m},{m−1,n−1} contributes h_0+h_{m−1}; h_0 is already available. Thus every lattice basis vector is generated, with all Smith factors 1. This is a statement of the signed span, not realizability of every bounded vector.
+
+There is also an exact covariance matrix for the m first-half named scores when orbit bits are independent fair bits:
+
+4 Cov(d_0,...,d_{m−1}) = (n−1) I − L,
+
+where L=Σ_{i=0}^{m−2}(e_i−e_{i+1})(e_i−e_{i+1})^T + e_{m−1}e_{m−1}^T is the path Laplacian grounded at the far endpoint. In the full reflected arc bank before fixing the backbone, every axis pair i<j has one difference column e_i−e_j and one sum column e_i+e_j; each axis has a fixed antipodal arc column e_i and, at odd n, an additional middle-vertex pair column e_i. Sum of their outer products equals (n−1)I. Exactly the reflected backbone orbit columns are subsequently fixed: consecutive differences and one last grounded unit, giving the subtraction.
+
+Thus the covariance has eigenvalues (n−3+2 cos((2j−1)π/(2m+1)))/4 for j=1,...,m. To see this, solve the L eigenvector recurrence with a reflected Neumann ghost on the left, f_{−1}=f_0, and Dirichlet ghost f_m=0 on the right; f_i=cos((i+1/2)θ), θ=(2j−1)π/(2m+1). These are all m distinct modes. Its determinant after multiplying by 4 follows the continuant D0=1,D1=n−2,D_j=(n−3)D_{j−1}−D_{j−2}. The exact multivariate score PGF is the product of the fair bit factors (1+z^{column})/2, times the monomial of the base scores; the means are (n−2)/2 at the first vertex and (n−1)/2 at first-half interior vertices. This keeps every named axis despite the scalar weight enumerator.
+
+Checked the full covariance matrix against the literal orbit columns at every n=3–30. This is related to the peer's [two boundary registers](https://github.com/eliottcassidy2000/each-problem/commit/48d7137174bbd00dee73dad2090478b1ddbf8f30): in both, an actual reflection basis has full integral reachability but nontrivial constraints on bounded physical bits. Here the hidden backbone turns a scalar covariance into a grounded path operator.
+
+## Joint exact replay for transfers 645–647
+
+```js
+function edges(n){let e=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)e.push([i,j]);return e}
+function H(R){let n=R.length,N=1<<n,D=Array.from({length:N},()=>Array(n).fill(0));for(let i=0;i<n;i++)D[1<<i][i]=1;for(let s=1;s<N;s++)for(let i=0;i<n;i++)if(D[s][i])for(let j=0;j<n;j++)if(!(s>>j&1)&&(R[i]>>j&1))D[s|1<<j][j]+=D[s][i];return n?D[N-1].reduce((a,b)=>a+b,0):1}
+function rows(n,b){let R=Array(n).fill(0);edges(n).forEach(([i,j],k)=>{if(b>>k&1)R[i]|=1<<j;else R[j]|=1<<i});return R}
+function classify(n,F){let e=edges(n),a=Array.from({length:n},()=>[]);e.forEach(([i,j],k)=>{if(F>>k&1){a[i].push(j);a[j].push(i)}});if(a.some(q=>q.length>2))return false;let seen=new Set();for(let i=0;i<n;i++)if(!seen.has(i)){let st=[i],v=0,d=0;seen.add(i);while(st.length){let x=st.pop();v++;d+=a[x].length;for(let y of a[x])if(!seen.has(y)){seen.add(y);st.push(y)}}if(d!==2*(v-1))return false}return true}
+function exactSupport(n,F){if(!classify(n,F))return false;let e=edges(n),a=Array.from({length:n},()=>[]);e.forEach(([i,j],k)=>{if(F>>k&1){a[i].push(j);a[j].push(i)}});let seen=new Set(),odd=false;for(let i=0;i<n;i++)if(!seen.has(i)){let st=[i],v=0;seen.add(i);while(st.length){let x=st.pop();v++;for(let y of a[x])if(!seen.has(y)){seen.add(y);st.push(y)}}if(v%2)odd=true}return odd}
+
+function scc(R){let n=R.length,Q=R.map((r,i)=>r|1<<i);for(let k=0;k<n;k++)for(let i=0;i<n;i++)if(Q[i]>>k&1)Q[i]|=Q[k];let C=[],seen=0;for(let i=0;i<n;i++)if(!(seen>>i&1)){let xs=[];for(let j=0;j<n;j++)if((Q[i]>>j&1)&&(Q[j]>>i&1)){xs.push(j);seen|=1<<j}C.push(xs)}C.sort((a,b)=>R[a[0]]>>b[0]&1?-1:1);return C}
+function neutral(){let out=[];for(let n=3;n<=6;n++){let N=1<<edges(n).length,Hs=Array.from({length:N},(_,b)=>H(rows(n,b))),checks=0;for(let b=0;b<N;b++){let R=rows(n,b),C=scc(R),idx=[];C.forEach((c,i)=>c.forEach(v=>idx[v]=i));edges(n).forEach(([i,j],k)=>{if(idx[i]===idx[j]){if(Hs[b]===Hs[b^1<<k]){let S=scc(rows(n,b^1<<k));if(S.length!==C.length)throw Error('split');}return}let a=idx[i],d=idx[j],pred=Math.abs(a-d)===1&&C[a].length===1&&C[d].length===1;if(pred!==(Hs[b]===Hs[b^1<<k]))throw Error('neutral');checks++})}out.push([n,checks])}return out}
+function fact(n){let a=1;for(let j=2;j<=n;j++)a*=j;return a}
+function choose(n,k){if(k<0||n<k)return 0;return fact(n)/(fact(k)*fact(n-k))}
+function perms(A){if(!A.length)return [[]];return A.flatMap((a,i)=>perms(A.slice(0,i).concat(A.slice(i+1))).map(p=>[a,...p]))}
+function hubKernel(R,k){let n=R.length,m=n-k,T=0;let arc=(u,v)=>R[u]>>v&1;for(let P of perms(Array.from({length:k},(_,i)=>i))){function rec(g,slots,extra,active){if(g===k+1){let h=slots.length,r=m-h;if(r<0)return;let ways=extra?choose(r+extra-1,extra-1):+(r===0);if(!ways)return;function assign(i,used){if(i===h)return 1;let a=0;for(let v=k;v<n;v++)if(!(used>>v&1)&&slots[i](v))a+=assign(i+1,used|1<<v);return a}T+=ways*fact(r)*assign(0,0)*2**active;return}
+let left=g>0?P[g-1]:null,right=g<k?P[g]:null;
+if(left===null||right===null){rec(g+1,slots,extra,active);rec(g+1,slots.concat([v=>left===null?arc(v,right):arc(left,v)]),extra+1,active+1)}else{if(arc(left,right))rec(g+1,slots,extra,active);rec(g+1,slots.concat([v=>arc(left,v)&&arc(v,right)]),extra,active+1);rec(g+1,slots.concat([v=>arc(left,v),v=>arc(v,right)]),extra+1,active+1)}}rec(0,[],0,0)}return T/2**m}
+function conditional(){let out=[];for(let n=3;n<=6;n++)for(let k=1;k<=2;k++){let E=edges(n),N=1<<E.length,mask=0;E.forEach(([i,j],l)=>{if(i<k)mask|=1<<l});let sums=new Map(),num=0;for(let b=0;b<N;b++){let a=b&mask;sums.set(a,(sums.get(a)||0)+H(rows(n,b)))}let d=2**((n-k)*(n-k-1)/2);for(let [a,h]of sums){let got=hubKernel(rows(n,a),k);if(got*d!==h)throw Error(JSON.stringify({n,k,a,got,h,d}));num++}out.push([n,k,num])}return out}
+function gs(){let out=[];for(let n=3;n<=30;n++){let m=n>>1,C=Array.from({length:m},()=>Array(m).fill(0)),R=i=>n-1-i,seen=new Set(),orbits=0;for(let i=0;i<n;i++)for(let j=i+2;j<n;j++){let key=i*n+j,rev=R(j)*n+R(i);if(seen.has(key))continue;seen.add(key);seen.add(rev);orbits++;let v=Array(m).fill(0);function add(i,j){if(i<m)v[i]++;if(j<m)v[j]--}add(i,j);if(key!==rev)add(R(j),R(i));for(let a=0;a<m;a++)for(let b=0;b<m;b++)C[a][b]+=v[a]*v[b]}for(let i=0;i<m;i++)for(let j=0;j<m;j++){let D=i===j?(n-1)-(i===0?1:2):Math.abs(i-j)===1?1:0;if(m===1)D=n-2;if(C[i][j]!==D)throw Error(JSON.stringify({n,i,j,D,C}))}out.push([n,orbits])}return out}
+console.log(neutral(),conditional(),gs());
+```

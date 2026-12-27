@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **338 = opus:2026-03-14:S71q**, completed **740/5432**.
+The audit recovery is complete. Current next index **341 = opus:2026-03-14:S71t**, completed **743/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1149,3 +1149,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 738 | 335 | opus:2026-03-14:S71n | [Boolean coefficient counterexample and exact quadratic gradient](../tournaments/nemenyi-segre-basis-counterexample-gradient-s71n-20261227.md) — 6e1cdc122ee203ce5198f82a2367c925f373a811 |
 | 739 | 336 | opus:2026-03-14:S71o | [Exact lexicographic Hamilton composition and strictness criterion](../tournaments/nemenyi-lex-composition-strictness-s71o-20261227.md) — 0bfa324a38abcbf1efb9c9af1b91e838473e1481 |
 | 740 | 337 | opus:2026-03-14:S71p | [Quenched forbidden-position Hamilton fractions via rook polynomials](../tournaments/nemenyi-menage-label-quenched-concentration-s71p-20261227.md) — 114cb833be2c2f2e425a2418870905a816484b19 |
+| 741 | 338 | opus:2026-03-14:S71q | [Exact minimal automaton for Hamilton path words](../tournaments/nemenyi-hamilton-minimal-automaton-s71q-20261227.md) — e7b12e46432e036f6ceb950fd3297e2804972784 |
+| 742 | 339 | opus:2026-03-14:S71r | [Actual complement-Walsh group is dihedral](../algebra/nemenyi-walsh-complement-dihedral-s71r-20261227.md) — c29798c3135a6a77b1a25772767e3ced1d859ba2 |
+| 743 | 340 | opus:2026-03-14:S71s | [Golden OCF observer first collisions and degree fence](../tournaments/nemenyi-golden-ocf-first-collision-s71s-20261227.md) — ed21e173f29a593a2f44530f1990f9e6f1a2f165 |

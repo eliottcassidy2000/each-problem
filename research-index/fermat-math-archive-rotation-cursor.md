@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **931/7425**. Next expanded **6867**, base 2165 square_sum_curvature_torsion_triangle_partitions_20261204. Wrap at 7424→0 until 5936.
+Completed **936/7425**. Next expanded **6872**, base 2170 three_to_five_fermat_rotor_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -995,3 +995,8 @@ Completed **931/7425**. Next expanded **6867**, base 2165 square_sum_curvature_t
 | 6864 | 2162 | signed_collatz_rows_56_19_escape_20261204 | [IID signed block clock and quantitative deadline](https://github.com/eliottcassidy2000/each-problem/commit/a2fc217f58e1a5d02e60205a908ed5f17da46771) |
 | 6865 | 2163 | square_norm_collatz_phase_separation_20261204 | [Arbitrarily many simultaneous alternating norm successes](https://github.com/eliottcassidy2000/each-problem/commit/6d488a8d2af92286e085dd725557b22fada8eac7) |
 | 6866 | 2164 | square_sum_cube_defect_packets_20261204 | [Pell bridge families have unbounded joint topological degree](https://github.com/eliottcassidy2000/each-problem/commit/3de69bf5ddfa7e6b34c64536f6a0f880ef548cc6) |
+| 6867 | 2165 | square_sum_curvature_torsion_triangle_partitions_20261204 | [Arbitrary cyclic tripartite run bank and triangle packing](https://github.com/eliottcassidy2000/each-problem/commit/2a8673293609e074626284cf0fedc810dba55875) |
+| 6868 | 2166 | tetrahedral_six_dyadic_phase_almost_all_20261204 | [Tapered arcs give six-tetrahedron exceptional exponent 3/4](https://github.com/eliottcassidy2000/each-problem/commit/04feda5387175307cf8a1b0c0383339b6d254d9d) |
+| 6869 | 2167 | tetrahedral_six_prefix_five_repairs_20261204 | [Sharp cubic-root center-divisor repair tariff](https://github.com/eliottcassidy2000/each-problem/commit/70739f1103faf3951fde44147d9fb2c175dd5ced) |
+| 6870 | 2168 | three_arc_response_and_lorentz_berggren_20261204 | [Matching k onset exactly 2k+1 sites](https://github.com/eliottcassidy2000/each-problem/commit/b9fe46773c523889d46f35eb80fdf39e60eb9f22) |
+| 6871 | 2169 | three_arithmetic_fano_quadrangles_20261204 | [Optimal nine-read noisy Fano syndrome bank](https://github.com/eliottcassidy2000/each-problem/commit/75b775fb1417c9c56dfbbc78848cf941fe29662c) |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **110 = opus:2026-03-07:S35c7**, completed **512/5432**.
+The audit recovery is complete. Current next index **113 = opus:2026-03-07:S35c10**, completed **515/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -921,3 +921,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 510 | 107 | opus:2026-03-07:S35c4 | [Exact variable-fugacity Walsh coefficients from two-color collapsed blocks](../tournaments/nemenyi-opus-march7-s35c4-variable-fugacity-Walsh-transform-20261227.md) — 0aed3b8cc547e431ef11fd4eebf40c8a669b2956 |
 | 511 | 108 | opus:2026-03-07:S35c5 | [Exact sparse score recovery from the odd split's degree-one sector](../tournaments/nemenyi-opus-march7-s35c5-sparse-linear-score-observer-20261227.md) — 0a706bd503f33c07b987c6eabbfd10c61754c740 |
 | 512 | 109 | opus:2026-03-07:S35c6 | [Correct all-order off-diagonal Walsh amplitude and first omitted free-path factor](../tournaments/nemenyi-opus-march7-s35c6-offdiagonal-Walsh-factor-correction-20261227.md) — f12083d4a931363cd2172e686deacb23f039f46d |
+| 513 | 110 | opus:2026-03-07:S35c7 | [Exact all-parity transfer row spectrum](../tournaments/nemenyi-walsh-transfer-row-sums-20261227.md) — 50d9d49f06262117316fdbc1fce610c473990697 |
+| 514 | 111 | opus:2026-03-07:S35c8 | [Closed all-length single-cycle Walsh coefficients](../tournaments/nemenyi-single-cycle-walsh-closed-form-20261227.md) — 207b3ecdcf01e53e99ce50ec8ced96680c37acd7 |
+| 515 | 112 | opus:2026-03-07:S35c9 | [Single-cycle mass vanishes at fixed Walsh forest](../tournaments/nemenyi-single-cycle-walsh-fraction-20261227.md) — 6751e0642f7c1f836d70039614f76f8652dbc906 |

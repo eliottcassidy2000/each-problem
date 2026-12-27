@@ -1,0 +1,12 @@
+# Exact correction to the archived anti-succession inclusion-exclusion
+
+Source: [S108e](https://github.com/eliottcassidy2000/math/commit/cdbfc513b6d131b09aea288a098a772bf2a4ea40). Its nonadjacent-only inclusion-exclusion failed because selected backward edges may be adjacent. A different compression works, with a named perimeter count.
+
+On the reference path of n vertices let A be any subset of the n−1 edges forced backward; a=|A|. Let t be the number of reference edges outside A and not immediately adjacent to any member of A. Then for every q,
+Σ_{π realizing every forced backward edge} q^{S(π)}
+= Σ_{j=0}^t binom(t,j)(q−1)^j(n−a−j)!.
+Indeed expand q^{S} into selected forward constraints. A forward selected edge cannot coincide with or touch a forced backward edge, because the resulting required adjacencies would demand two incoming or two outgoing neighbors at one vertex. All other forward selections are compatible, including adjacent forward edges. Every surviving run of selected edges is a monotone interval block, so exactly (n−a−j)! permutations realize the constraints. Thus the missing register is t, not the number of isolated backward edges. The unweighted count is (n−a)!.
+
+For 1≤a<n−1, the sharp range of t is max(0,n−1−3a)≤t≤n−2−a. The upper bound follows from at least one adjacent unselected edge and is attained by a single end run. The lower follows from at most three closed-neighborhood positions per forced edge, attained by spacing every third edge until covering the path and adding more forced edges if needed. This is a capacity result for the reference line, not a statement about the positions inside the unknown permutation.
+
+Therefore the actual compatible polynomial is Σ_{A} (−1)^a Σ_j binom(t(A),j)(q−1)^j(n−a−j)!, including all A. One may enumerate the pair (a,t) using a three-bit sliding-window transfer: scan the binary reference-edge marks padded by zeros at both ends, count ones and every center whose entire three-bit window is zero. It reduces the exponential inclusion-exclusion bank to polynomially many states. Replay for every forced A at n=2,...,7 (126 exact checks) against direct enumeration with q=2. The same closed-neighborhood predicate is the physical distinction in the old proposal's failure.

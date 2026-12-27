@@ -56,7 +56,7 @@ where M=binom(n,2). This lower bound is superexponential in n (log_2 width >= M-
 
 ## The H=37 plateau is NOT a nondecreasing trap
 
-All vertices at n6 and n7 are reachable from H=1 by strict paths, and the transitive class is the unique strict source. At n6 there are three strict sinks: two global-max classes H=45 and mask 144 at H=37. But in the equal-H component of size five containing 144 (seven neutral edges), a single neutral step to mask148 permits a direct strict ascent to 1332 (H45). No height loss is required. Thus the source's “trapped at H37” means strictly uphill, not even weakly uphill.
+All vertices at n6 and n7 are reachable from H=1 by strict paths, and the transitive class is the unique strict source. At n6 there are three strict sinks: two global-max classes H=45 and mask 144 at H=37. But in the equal-H component of size five containing 144 (six neutral edges, not the seven claimed in the source), a single neutral step to mask148 permits a direct strict ascent to 1332 (H45). No height loss is required. Thus the source's “trapped at H37” means strictly uphill, not even weakly uphill.
 
 At n7 there are eight strict sinks including the global maximizer 85298 (H189). Three lower sinks also escape with neutral moves, whereas four have an isolated level component and a genuine bottleneck. Define saddle(i) as the maximum over all simple paths to a global maximizer of the minimum H along the path; required height sacrifice is H(i)-saddle(i). Compute by superlevel-set connectivity (maximin Dijkstra). The four genuine lower sinks have exact saddles:
 

@@ -1,0 +1,17 @@
+# Short reflection pulses isolate the nonunit frequency in finite unit Hermite banks
+
+At an odd prime p, consider simultaneous finite normalized one-apex jets D(t)=P_T(t)/t^n-1 at t=t_0+epsilon, t_0=1,...,(p-1)/2, over A=(Z/p^a)[epsilon]/epsilon^b, a,b>=1. Here D(t)=t^-2[S_w(1+1/t)+S_w(1-1/t)]. The role of the following gadget is a short **local anchor pulse** in the first bin, not a complete replacement of the full unit-Hermite commutator transfer.
+
+Let I=(p,epsilon), nilpotency index at most m=a+b-1 (I^m=0). For any unit z in A, z^(p-1)-1 belongs to I. Inductively z^((p-1)p^(s-1))-1 belongs to I^s, because the p-th power of 1+x with x∈I^s differs from 1 by an element of I^(s+1). Fix an odd k>=3 and s=ceil(m/k). Let d_i=D 2^i where D is a multiple of (p-1)p^(s-1) and D>=m, for i=0,...,k-1. Their superincreasing reflection gadget has length 1+D(2^k-1); write ΔP=Π(1-z^d_i). Then
+* for every unit z: ΔP∈I^(ks)=0;
+* for every nonunit z∈I: z^d_i=0, so ΔP=1.
+
+For a reflection toggle, exact ΔS=ΔP(z)[(1-z)^-1−R_X(z)−Z_Y(z)]. At every selected finite frequency z=1±1/t, the denominator 1-z is a unit. Thus the change on **every unit frequency is exactly zero**, in arbitrary exterior. In representative bin t_0=1 there is one nonunit frequency z=1−1/t=epsilon/(1+epsilon); at all other bins both frequencies are units. This isolates the special first bin even for formal (not only evaluated) Hermite jets.
+
+Use a prefix of m zeros and a suffix of m ones for the gadget. For the nonunit frequency, these guards make R_X,Z_Y zero regardless of exterior. The resulting toggle contributes t^-2/(1-z) to D of the first bin, zero elsewhere. To create a monomial pulse, put a single 1 in the prefix guard at reversed offset j<m, thereby changing R_X from 0 to z^j. Use two disjoint guarded gadgets, one with the all-zero guard and one with the marked guard, toggling in opposite directions. Unit frequencies are unchanged; nonunit interactions across guards vanish because z^m=0. The net local change is t^-2 z^j, or its negative. For t_0=1, z=epsilon/(1+epsilon) has a unit linear coefficient, so {z^j:0<=j<b} is an actual Taylor basis for A. This yields all local monomial types with equal source lengths and positive words, without an inverse-period pad for unit-frequency cancellation. Appending a fixed initial 1 and final 0 makes the boards strong without altering these differences.
+
+Choose k odd near sqrt(m log(p)/log(2)); s=ceil(m/k). Then the word cost for one monomial switch is
+O(m + (m+(p-1)p^(s-1))*2^k) = exp(O_p(sqrt(m))).
+For fixed p and b=O(a), this is subexponential in the prime-power depth a, versus a full exponent pad on all unit frequencies. This is a per-basis-pulse improvement only: multiplying pulses by arbitrary coefficients modulo p^a still costs repetitions, and transferring them from the first bin to other unit residue classes is not bounded by this argument. There is no claim of subexponential arbitrary full-Hermite compilation.
+
+Archive lenses: [Prouhet mark products](https://github.com/eliottcassidy2000/math/commit/f4e9ef1f3890bfb38acb2e52f7bd906ff9838e0c), [separate zero-mode register](https://github.com/eliottcassidy2000/math/commit/ef15f82a6575f8c2ad51d8022699ca2365f4b06c), and [sharp infinity jet compiler](https://github.com/eliottcassidy2000/each-problem/commit/2fa4a83221f784e99cb26264ec167abc6290d199). The same physical reflected gadget preserves every unit frequency while modifying the nilpotent frequency, a different use of the exact pair shadow than fixing Taylor coefficients at infinity.

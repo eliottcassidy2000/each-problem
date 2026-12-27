@@ -14,7 +14,7 @@ The S198 C2 matrices N,M and C3 matrices A,B,C,T,J0,J1,J2,J3 are positive. Let w
 
     P_form >= 2 w w^T.
 
-This is an exact small comparison: replace w by its coordinatewise rational upper bound (5,3,8,6)/3; then all integer inequalities 9(P_form)_ij>=2 b_i b_j hold. For the seven distinct matrices up to transpose the minimum slack is 4, from the (e,e) entry of N. The two allowed singleton readout rows (21,16,36,33) and (12,9,15,15) likewise dominate 5 w entrywise (check after multiplying by3). Thus no sampled numerical or formal cone approximation is needed; bounds apply to every nonnegative source vector, and the geometric increase only to physical reachable ones.
+This is an exact small comparison: replace w by its coordinatewise rational upper bound (5,3,8,6)/3; then all integer inequalities 9(P_form)_ij>=2 b_i b_j hold. For the seven distinct matrices up to transpose the minimum slack is 4, from the (a,a) entry of N. The two allowed singleton readout rows (21,16,36,33) and (12,9,15,15) likewise dominate 5 w entrywise (check after multiplying by3). Thus no sampled numerical or formal cone approximation is needed; bounds apply to every nonnegative source vector, and the geometric increase only to physical reachable ones.
 
 For every realized nontrivial pair target F from these two families,
 

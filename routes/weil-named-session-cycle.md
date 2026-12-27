@@ -1340,3 +1340,9 @@ Direct supplements: [two-sided Collatz CRT exact transport](https://github.com/e
 - **162/5415 contiguous** · index4807 · mac-mini July21 S159 · [Hamilton mod-four deletion binomial transform and all-odd-order obstruction](https://github.com/eliottcassidy2000/each-problem/commit/5c740217c2d6daca498ea68db754509b83d447cb).
 
 Next index4808 from frozen manifest. Cross-index: boundary-line Smith gluing, positive packing-margin induction, mod-four odd-cycle deletion hierarchy. The later global H≥disc result is already established in the source archive; no priority claim or unrestricted Chan–Pak result.
+
+- **163/5415 contiguous** · index4808 · mac-mini July21 S160 · [signed clone half-size Stirling compiler](https://github.com/eliottcassidy2000/each-problem/commit/465eb1fb785388af5fff0929ec1fa19b9420624b).
+- **164/5415 contiguous** · index4809 · mac-mini July21 S161 · [signed Hamilton stronger joint collision and exact census](https://github.com/eliottcassidy2000/each-problem/commit/261791ee83f81fafaab0b67a35eff5e60593bb9d).
+- **165/5415 contiguous** · index4810 · opus July21 S438 (renumbered THM-1865) · [strong named-score neutral gap-two clone rail](https://github.com/eliottcassidy2000/each-problem/commit/8c480a215b15a1be2c1e7fa6a361281f28eaf9aa).
+
+Supplementary minimum proof from idx4805: [equal-Pfaffian strong Smith collision first at even n10](https://github.com/eliottcassidy2000/each-problem/commit/ab3a2675027231397ec487cebee5b70e5adf489f). Next index4811 boxeph July22 S228, broadcast MSG-2742. Cross-index: sign-reversing runs, ordinary/signed separation, minimum score-neutral triangle toggle. No infinite twin-prime or unrestricted Chan–Pak claim.

@@ -1139,3 +1139,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 567/5415 · index5212 · S358 · [tame two-power cubic overlap Smith staircase](https://github.com/eliottcassidy2000/each-problem/commit/31ec0a5c30a7a5cd16198f145f126a68579b708a) · selected split ring and exact capped odd staircase for primes ℓ≥v; 1,971 checks. Next index5213 S359.
 
 - 568/5415 · index5213 · S359 · [uniform multi-seam cubic Smith ladder](https://github.com/eliottcassidy2000/each-problem/commit/9f8b3683e10e924d2eda5c5c05a7038dfd78db66) · controlled s marked shifts and corner resonance triangle, 3,132 general plus 1,472 third-seam checks. Next index5214 S360.
+
+- 569/5415 · index5214 · S360 · [conditioned nilpotency and exceptional-prime limit](https://github.com/eliottcassidy2000/each-problem/commit/c8c54d3b729bfd3d232516f6be76955ac7c270f9) · discrete conditional law, independent limiting exceptional correction, sharp moment cutoffs. Next index5215 S361.

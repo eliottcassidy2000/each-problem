@@ -1278,3 +1278,12 @@ Direct supplements: [fixed-k Cayley packet greedy eventual sharpness, non-greedy
 Direct supplements: [binary mod-five all-sector classification](https://github.com/eliottcassidy2000/each-problem/commit/6ff2ae844e815fe686c8991c1b409f42399fd5da), [radius-two weighted mod15 exact exceptional sectors](https://github.com/eliottcassidy2000/each-problem/commit/2de90399afa58abf92d4b5d0ce4272d4145e2a15). Narrow necessary wheel tests, not actual-prime abundance or full Gilbreath.
 
 **Next index4779**, read frozen manifest. Cross-index: Laplacian perturbation, tail exponent, radial return channels and integer-rational Perron certificate. No unrestricted GMC2/NC2 result.
+
+- **134/5415 contiguous** · index4779 · death-star July21 S88 · [central resonant channel Gaussian saddle and top-weight obstruction](https://github.com/eliottcassidy2000/each-problem/commit/24029ed947680318bbf836bf7746495b74518e70).
+- **135/5415 contiguous** · index4780 · death-star July21 S89 · [literal versus confluent factorial rank and physical moment bank](https://github.com/eliottcassidy2000/each-problem/commit/56aa26efe74d0ff4fdfc2176453bf16e146ae2d6).
+- **136/5415 contiguous** · index4781 · death-star July21 S90 · [shifted-arcsine law and exact free cumulants](https://github.com/eliottcassidy2000/each-problem/commit/7d15980a13917a8826e61baec1c85f706d190049).
+- **137/5415 contiguous** · index4782 · death-star July21 S91 · [lowest-face prime detection density and corrected current classification](https://github.com/eliottcassidy2000/each-problem/commit/1154d21e34ba9fa2254dde882cde05de60ad32a3). Historical open status superseded by THM-2022/2170 and Wilson arXiv:2607.23887; prior notes amended.
+
+Direct supplements: [cross-time equality subtorus ceiling](https://github.com/eliottcassidy2000/each-problem/commit/2a687dd5cee1376efa2f35550e65aabd859c3270), [actual prime binary saturation mod-three address exclusion](https://github.com/eliottcassidy2000/each-problem/commit/8cbd11da8ff48c0ba2da529d16b5d499bf2ea3b9), [marked grid Smith image](https://github.com/eliottcassidy2000/each-problem/commit/a770637413ecbfcedaf2914df745a0a77097b685).
+
+**Next index4783**, read frozen manifest. Cross-index: central channel saddle, confluent derivative observer vs radial Gram, shifted arcsine free convolution, lowest face prime amplification, Lucas active binary positions, Smith grid-image. No new unrestricted target claimed.

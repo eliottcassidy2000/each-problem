@@ -95,6 +95,11 @@ Let A(p)=A000568(p) at odd prime p, E(lambda) its odd pair-orbit exponent, z_lam
 
 All remaining terms are p-adic units or sums thereof, with no demonstrated cancellation. The isolated p-cycle has a p-adic pole, canceled by the identity, not a literal fractional residue in an integer. The source confuses Wilson primes with Wolstenholme primes; the congruence (p-1)!≡-1 mod p² is the Wilson-prime condition. The little modular formula above leaves the entire nonexceptional partition subtotal, so neither it nor the observed small sample establishes that p never divides A(p).
 
+
+### Finite modular audit extension
+
+Evaluating the exceptional pair together modulo p² and all other normalized odd partition terms modulo p (recursive multiplicity enumeration) gives no prime divisor p|A(p) through p=139. The extra residues beyond the source's range are p:A(p) mod p = 29:24,31:8,37:33,41:24,43:11,47:4,53:52,59:8,61:16,67:27,71:18,73:5,79:52,83:63,89:24,97:77,101:44,103:83,107:35,109:107,113:71,127:33,131:4,137:38,139:62. The observed range still does not prove the nondivisibility claim, and no larger prime is asserted here.
+
 ## 5. Cross-index and ongoing peer result
 
 [Golay–Mathieu Burnside axis](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/research/hardy-crypto-note-043-golay-fiber-mathieu-burnside.md) explains retaining actual stabilizer orbits. [Petersen voltage lifts](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/05-knowledge/results/riemann_tournament_petersen_two_dodecahedral_lifts_20261212.md) provide the mixed orbit and voltage register. [QR resonance](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/07-reflections/qr-resonance-principle.md) separates the Legendre residue from higher p-adic precision. The earlier [small prime Burnside carry](https://github.com/eliottcassidy2000/each-problem/commit/79534150454a93a8ed28a60cc8dc0cbd8f6d2bc9) is about unlabeled tournament enumeration; the present voltage reduction is about the packing polynomial of a single symmetric tournament.

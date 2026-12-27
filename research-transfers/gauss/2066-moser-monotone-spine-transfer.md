@@ -1,0 +1,23 @@
+# Transfer 2066 — exact transfer for monotone Moser slab spines
+Source: https://github.com/eliottcassidy2000/math/commit/ce8880f63b9f23f2c578979b2871ce20b62bc493 S628, THM-408. Source coordinate word and cap: https://github.com/eliottcassidy2000/math/blob/ce8880f63b9f23f2c578979b2871ce20b62bc493/04-computation/unit_distance_spine_ladder_s628.py.
+
+The slab theorem exhibits one unit-spine. The new theorem counts ALL oriented spines that visit full layers in descending first-coordinate order, without revisiting a layer, then traverse the cap. Let A_ij count directed-in-order (i.e. ordered undirected) unit Hamilton paths in a single eight-point slab from i to j, in the archive layer_plus order. Let B_ij indicate the unit edge from upper layer i to lower layer j. Both are the same for the shifted minus slab. Exact matrices:
+A=[[0,6,4,6,4,6,4,4],[6,0,6,6,8,4,8,4],[4,6,0,6,4,4,4,6],[6,6,6,0,8,4,8,4],[4,8,4,8,0,6,6,6],[6,4,4,4,6,0,6,4],[4,8,4,8,6,6,0,6],[4,4,6,4,6,4,6,0]]
+B=[[1,0,0,0,0,0,0,0],[0,1,0,0,1,0,0,0],[0,0,1,0,0,0,0,0],[0,0,0,1,0,0,0,0],[0,0,0,1,1,0,0,0],[0,0,1,0,0,1,0,0],[0,1,0,0,0,0,1,0],[1,0,0,0,0,0,0,1]]
+Unit alphabet: ["-2,1,2,-1","-1,-1,1,1","-1,0,0,0","-1,1,0,0","-1,2,1,-2","0,-1,0,0","0,0,-1,0","0,0,-1,1","0,0,0,-1","0,0,0,1","0,0,1,-1","0,0,1,0","0,1,0,0","1,-2,-1,2","1,-1,0,0","1,0,0,0","1,1,-1,-1","2,-1,-2,1"]
+The cap is the first 6 or first 5 coordinates of the appropriate slab, at level 0. Define c_s by the total ordered cap Hamilton paths starting at s (zero at removed sites), and let F=AB. The exact number for m full slabs is 1^T F^m c. This follows by conditioning on both endpoints of each slab and summing over the cross edge to the next start. No path is counted twice, and every product term is a valid spanning unit path: layers are disjoint and traversal monotone. Additionally the reverse direction doubles the count for m≥1 (every such reverse has increasing layer index and cannot be in the descending class).
+
+Exact first ten descending counts, m=0..9:
+plus 22, 1518, 96348, 6124136, 389410256, 24759440032, 1574263167616, 100095285566208, 6364289414626560, 404656218885140480
+minus 8, 640, 40128, 2550608, 162211744, 10313388096, 655752086528, 41694214254592, 2651014511686656, 168557624728767488
+Thus the actual P_2^+ 22-site 60-edge carrier contains at least 192696 ordered unit spines, while P_2^- contains at least 80256. This is a lower bound for total spines, not an equality; nonmonotone paths can contribute.
+
+By Cayley–Hamilton both sequences obey the eight-term recurrence with characteristic polynomial coefficients 1, -32, -1580, -23984, -191072, -887360, -2380224, -3283200, -1748736 (descending powers). F^2 is strictly positive, so Perron–Frobenius gives one positive dominating eigenvalue and exponential asymptotics for both caps. It is about 63.6 (ratio estimate only); hence the favorable random gauge mass from transfer 2063 decays at least as slowly as 2*1^T F^m c/(8m+cap)! in the precise sense of this lower bound. The count retains entrance and exit names instead of merely asking whether a layer is traceable.
+
+## Replay recipe
+Enumerate ordered 8-site paths beginning at each site by DFS with used-bit mask; increment A at the final site. Form B from differences in the listed unit alphabet; form c by the same loop on the cap. Multiply F exactly; Faddeev–LeVerrier gives the displayed characteristic polynomial. All integers above were evaluated with BigInt. No general planar extremal traceability claim or 61-edge claim.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/805d99e7e3654376b7ebcf48143ee020a6e1bb2a — kps-2026-07-09-S108: ran equidistribution on smooth surrogate W -- R_grid=E_grid[W]-E_x[W] ~ 1/V^1.95 (dissoc)/1.65 (7-struct) ~ 1/V^2, vs sharp rho_K-rho* ~ 1/V^1.14/1.30 ~ 1/V. Smooth W equidistributes an ORDER faster (pinch=jump for sharp O(1/V), corner for C^0 W O(1/V^2)) = S107 desingularization, resolves MISTAKE-130 in practice. E_grid[W]>0 always (=E_x[W]~0.13=density floor) => good-period existence certified cleanly. A-priori |R_grid|<=TV*pi^2/(3V^2)=O(spread^2/V^2) => E_grid[W]>0 for V>~2.8spread + finite check. Complements klein-S205 drift-embed (V>1.41spread). script + reflection extended + session log
+- https://github.com/eliottcassidy2000/math/commit/31b731b57e0956b5ce3693a7d7b9f284ad6f4760 — boxeph-2026-07-17-S66: close-out -- LEM-038 s=3 cross-spectrum (pure sine section: imaginary/quadruple/phase-free laws; baseline collapse; variance verdict) + HYP-7206/7207
+- https://github.com/eliottcassidy2000/math/commit/a394a6ae91bb15c032a1ce1556ee11f56df2f0a1 — kind-pasteur-2026-06-10-S2: checkpoint - claim HYP-2378..2382, THM-466/467, odd-functions x OCF session namespace

@@ -1,0 +1,15 @@
+# Run-length proof of the repeated one-apex obstruction
+
+Source: [kind-pasteur S107i](https://github.com/eliottcassidy2000/math/commit/979796f53b525b519f48c37f4ad8d62414ddfabb), which separates growing and decaying conjugate modes in the tribonacci trace. An analogous separation in a real Hamilton construction yields an unavoidable linear mode instead of a decaying conjugate. This independently extends the peer [periodic apex bound](https://app.slack.com/archives/C0CR5PHT4LR/p1798391116841479) and [sharp balanced tile result](https://app.slack.com/archives/C0CR5PHT4LR/p1798391192406989) by a different, run-local derivation.
+
+A spine is transitive in increasing order, b_i=1 iff site i beats the apex. For a finite word b, its Hamilton count equals
+H=1+sum_{j<i, b_j=0,b_i=1}2^(i−j−1)+# adjacent 01.
+Indeed the weighted inversion comes from the last pre-apex and first post-apex site; intervening sites may be assigned to the increasing runs. If the two contact sites are adjacent, the additional boundary choice supplies the extra adjacent term. Equivalently scan x_{i+1}=2x_i+(1−b_i), x_0=0, accumulating b_i x_i and adjacent 01. Verified by actual subset/end-path DP on all 1,022 words of lengths 1–9.
+
+For a nonconstant tile w of length p repeated t times, p fixed, this affine state has a unique periodic particular solution x_i* = −sum_{k≥0}(1−b_{i+k})2^(−k−1), periodic suffixes understood. The homogeneous state is pure 2^(pt), so the accumulated count has form A·2^(pt)+B·t+C. Arbitrary fixed prefix and suffix only change A,C: the prefix changes the homogeneous solution, the suffix is a fixed affine evaluation. Let T be the number of cyclic one-runs, lengths r_j, and zero-run lengths q_j. The linear coefficient is
+B=T−sum_{i:b_i=1}sum_{k≥0}(1−b_{i+k})2^(−k−1).
+A site d steps from its next zero has sum at most 2^(−d), strictly less in a nonconstant periodic tile. Summing over each one-run gives B>sum_j 2^(−r_j). Reversal and complement preserve the inversion distances and boundary count, so also B>sum_j 2^(−q_j). This is a stronger shape-specific bound than a mere nonzero Jordan coefficient. For T≥2 Jensen gives B>T·2^(−p/(2T))≥2·2^(−p/4). For T=1 with r+q=p, direct geometric summation yields
+B=(2^r+2^q−2)/(2^p−1).
+Its minimum is attained exactly at balanced r,q. For p≥4 the T≥2 bound strictly exceeds the balanced two-run value (which is less than 2·2^(−floor(p/2))); for p=2,3 no T≥2 is possible. Thus the exact global minimum is (2^floor(p/2)+2^ceil(p/2)−2)/(2^p−1), attained only by the balanced two-run tiles up to rotation and exchange.
+
+Integer replay: over all nonconstant words of lengths 2–12, check B via three counts at t=1,2,3, compare three different fixed prefix/suffix contexts (24,498 checks) and verify the sharp numerator sequence 2, 4, 6, 10, 14, 22, 30, 46, 62, 94, 126. The periodic solution explains why a boundary cannot cancel the linear term. This rules out a pure Mersenne rail m(2^(pt+c)±1) with fixed nonconstant periodic tile and fixed boundaries; constant tiles, varying boundaries, multiple apices and arbitrary tournaments are not covered.

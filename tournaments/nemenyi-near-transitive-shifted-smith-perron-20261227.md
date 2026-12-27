@@ -1,0 +1,13 @@
+# Transfer 812 — Shifted near-transitive adjacency and corrected Perron growth
+
+Source [S90b](https://github.com/eliottcassidy2000/math/commit/dc318274e8a5c263daf5a09b47364407144b79fa). Its characteristic polynomial of the n-site near-transitive board A is P_n(λ)=λ^(n−2)(λ²+1)−(1+λ)^(n−2). This follows from determinant expansion: every nontrivial directed cycle uses the reversed edge, and each nonempty interior subset gives exactly one cycle. Hence det(λI−A)=λ^n−Σ_{j=1}^{n−2}binom(n−2,j)λ^(n−2−j).
+
+## New integral shift law
+For every integer c, coker(cI−A) is cyclic of order |P_n(c)| (infinite cyclic if P_n(c)=0). Indeed if p|c, determinant mod p is P_n(c)≡−1, so no nonunit elementary factors at p. Otherwise work over F_p with c invertible. In the homogeneous equations (cI−A)x=0 the last row forces x_0=c x_(n−1), and rows n−2 down to 1 uniquely express each x_i in terms of x_(n−1) using c x_i=Σ_{j>i}x_j. Only row 0 remains, so nullity≤1. Thus at every prime at most one nonunit elementary divisor exists; combined with determinant this gives Smith diag(1^(n−1),|P_n(c)|). If determinant zero, the rational nullity is one (c≠0), and the same mod-prime rank bound rules out any torsion factors, giving Z. Integer roots must divide the constant −1; P_n(−1)=2(−1)^(n−2) and P_n(1)=2−2^(n−2), so the only singular integer shift is n=3,c=1. The zero shift has determinant a unit. This is a sharp contrast to the DRT bulk of repeated cyclic lines.
+
+## Correct Perron scale
+The archive's n/3 suggestion is false asymptotically. Let m=n−2 and ρ the positive root of m log(1+1/ρ)=log(1+ρ²). The left side strictly decreases and right strictly increases, so the positive root is unique, and by Perron–Frobenius for this strong nonnegative matrix it is the spectral radius. It tends to infinity, and m/ρ∼2logρ, giving ρ∼ m/[2 W(m/2)] where W is the positive Lambert function, equivalently ρ∼ n/(2log n). More precisely let L solve 2L log L=m. At L the signed equation residual is −log L/L+O(log L/L²), and its derivative is −2(log L+1)/L+O(log L/L²). By monotonicity the root lies L+O(1) (evaluate at L±1 using the same expansion), and Taylor there gives
+ρ = L−log L/[2(log L+1)]+O(1/L).
+In particular L−ρ→1/2, and ρ/n→0. This both corrects the archived scaling and retains a nontrivial constant term.
+
+The user's current inflation constructions can have exponentially large Hamilton counts while adjacency spectral radius has this very different asymptotic scale. Here the top eigenvalue and integral shift cokernel are exact but do not characterize arbitrary tournament Hamilton paths.

@@ -28,7 +28,7 @@ Let a maximal run of t B blocks have b_- B's before it, b_+ after it, and remain
 
 integrality implies 8^t divides u+10 and v+10>=9^t. This is a literal congruence, not an estimate about the random order of grammar words.
 
-For all positive x, both A and C satisfy F(x)+10<=x+10, whereas B multiplies x+10 by 9/8. Therefore
+At every valid positive integer block input, A and C satisfy F(x)+10<=x+10: respectively x is 2 mod 4 (x>=2) or 12 mod 16 (x>=12). B multiplies x+10 by 9/8. Therefore
 
     8^t <= u+10 <= (K_h+10)(9/8)^b_-.
 

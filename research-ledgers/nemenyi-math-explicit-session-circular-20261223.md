@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **320 = kind-pasteur:2026-03-14:S111**, completed **722/5432**.
+The audit recovery is complete. Current next index **323 = kind-pasteur:2026-03-14:S111d**, completed **725/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1131,3 +1131,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 720 | 317 | kind-pasteur:2026-03-14:S110g | [Exact anti-diagonal gap distribution and covariance](../tournaments/nemenyi-permutation-gap-histogram-covariance-20261227.md) — 732db90c5eef6bb9e3714dba87abd2982e75135b |
 | 721 | 318 | kind-pasteur:2026-03-14:S110h | [Delannoy duality of spectator and half-degree energy](../tournaments/nemenyi-delannoy-dual-hamilton-energy-20261227.md) — cb2456115f515319c5e74063d89083286c195206 |
 | 722 | 319 | kind-pasteur:2026-03-14:S110i | [Poisson boundary for missing components near top Walsh level](../tournaments/nemenyi-near-top-component-defect-poisson-boundary-20261227.md) — b700004f85ef32b2dff61753ca9bcba920c50773 |
+| 723 | 320 | kind-pasteur:2026-03-14:S111 | [Exact global maximum of the old Hamilton-energy formula error](../tournaments/nemenyi-grand-deficit-global-maximum-20261227.md) — 48d13473c8240f8953bd6308ea38bbd8bcb8f9c7 |
+| 724 | 321 | kind-pasteur:2026-03-14:S111b | [Exact eventual dyadic periods and a unique 2-adic root](../tournaments/nemenyi-succession-dyadic-clock-20261227.md) — 7b2990e6cab891864551bbbc1828e73670c38e83 |
+| 725 | 322 | kind-pasteur:2026-03-14:S111c | [All odd-prime-power least eventual succession periods](../tournaments/nemenyi-succession-odd-prime-period-clock-20261227.md) — 42455333c8452ae4e9b0588ccbb88a1766a70b87 |

@@ -1,0 +1,15 @@
+# All-order cumulant jet and the universal coefficient
+
+[Source S46d](https://github.com/eliottcassidy2000/math/commit/166c1e3a5bb5aee0687908a3e84818f2026516e5) asks for a proof of coefficient 2/binom(n,2k) of the directed (2k+1)-cycle count in cumulant order 2k. This is true, with a full polynomial identity giving every lower correction.
+
+Let M_T(t)=E exp(t(fwd-(n-1)/2)) over all labeled permutations. Write M_h^0 for the corresponding transitive tournament on h vertices. For a disjoint named directed odd-cycle pack P define q=#cycles, d=sum_C(|C|-1), h=n-d; the empty pack has d=q=0. Then
+M_T(t)=sum_P 2^q (h!/n!) (2sinh(t/2))^d M_h^0(t).
+To prove: use the [squarefree path-cycle transform](https://github.com/eliottcassidy2000/each-problem/commit/beee05e302ef5b50ac3df7fdb930ba777ee247a9). In it L=sum x_v +2 sum_C x_support(C), and H_r=1+2tanh(L/2)/(1-2r tanh(L/2)). For a term in L^h a named packing plus uncovered singletons occurs h! 2^q times. Its coefficient in H_r is therefore 2^q times the transitive W_h(r). For actual centered weights e^(+/-t/2), take S=(A-A^T)/2, r=(1/2)coth(t/2), and multiply the h-site path coefficient by (2sinh(t/2))^(h-1); the n-site factor differs by (2sinh(t/2))^d. Divide by n! to obtain the identity, valid as an analytic germ.
+
+Put U(t)=2sinh(t/2)/t. The ordinary Eulerian generating identity yields M_h^0(t)=(2sinh(t/2))^(h+1)/h! sum_{j>=1} j^h exp(-jt), initially for real t>0. Since sum j^h e^(-jt)=(-d/dt)^h (1/(e^t-1))=h!/t^(h+1)+O(1), one has M_h^0=U^(h+1)+O(t^(h+1)). Therefore every pack contributes 2^q h!/n! t^d U^(n+1)+O(t^(n+1)), including h=1. Thus in rational formal jets through degree n:
+
+log M_T(t) = (n+1) log U(t) + log(1+sum_{d>0 even} B_d (n-d)!/n! t^d) mod t^(n+1),
+
+where B_d=sum over packs of deficit d of 2^q. Equivalently this gives every centered cumulant through order n by one ordinary logarithm. In particular the first occurrence of c_(2k+1) is in B_(2k) with weight 2; multiplying the Taylor coefficient by (2k)! proves the conjectured 2/binom(n,2k) for every n>=2k+1. Lower pack products do not involve this length. More explicitly, let b_d=B_d/(n)_d (falling factorial). Then kappa_2=(n+1)/12+2b_2, kappa_4=-(n+1)/120+24(b_4-b_2^2/2), kappa_6=(n+1)/252+720(b_6-b_2 b_4+b_2^3/3). Here b_2=2c3/(n)_2, b_4=(2c5+4d33)/(n)_4, b_6=(2c7+4d35+8d333)/(n)_6. The missing linear c3 term cancels exactly. The formula generalizes to all even orders <=n; it is not an assertion about cumulants beyond the finite jet. Odd centered cumulants vanish by reversal.
+
+One can invert the logarithm by exponentiation, recovering the weighted deficit polynomial from the cumulants. The transitive law is uniform-sum to this finite jet, not identical as a distribution (finite lattice versus continuous). Peer [SCC composition law](https://github.com/eliottcassidy2000/each-problem/commit/5b46bfedcd76fd179dc27ec28067827683df8629) has a similar partition factorization, but the falling-factorial normalization means the cumulant correction does not factor over SCCs without convolution.

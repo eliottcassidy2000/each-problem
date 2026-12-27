@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **158 = opus:2026-03-09:S50**, completed **560/5432**.
+The audit recovery is complete. Current next index **161 = opus:2026-03-09:S51c**, completed **563/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -969,3 +969,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 558 | 155 | kind-pasteur:2026-03-09:S46 | [S46: explicit strong rank-two H3 and hidden deletion quotient](../tournaments/nemenyi-kps-s46-rank-two-h3-hidden-quotient-convention-20261227.md) — 17debe60ec7b7a99ad51579541de2378ad2d2dd1 |
 | 559 | 156 | kind-pasteur:2026-03-09:S47 | [S47: exact relative Euler collision between zero and nonzero H3 inclusion](../tournaments/nemenyi-kps-s47-euler-invisible-zero-h3-inclusion-20261227.md) — 2fc58fa944c77bcc92905b0a4463624e7df132fe |
 | 560 | 157 | kind-pasteur:2026-03-09:s48 | [S48: exact degree-three GLMY convention gap as cross-shore cycle lattice](../tournaments/nemenyi-kps-s48-regularity-gap-rooted-bipartite-circulations-20261227.md) — 5adf07996e851045fd67dd3c11f3885518449ac8 |
+| 561 | 158 | opus:2026-03-09:S50 | [Distinguish balanced indecomposability from connected matrix support](../enumeration/nemenyi-bivariate-matrix-connectivity-20261227.md) — ca5dc3f7dec9809f8566e635545e4a4946186bf9 |
+| 562 | 159 | opus:2026-03-09:S51 | [Audit the bad-triple surgical flip against literal triangle supports](../tournaments/nemenyi-bad-triple-flip-creation-20261227.md) — 2e30e511218c0895deedbc7fdbcdba65324c27fe |
+| 563 | 160 | opus:2026-03-09:S51b | [Integral rooted graph criterion for transitive-triple coloops](../tournaments/nemenyi-rooted-flag-coloop-graph-20261227.md) — 561da0d3c48063538bdde91c29c52edba6c1d80b |

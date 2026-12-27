@@ -843,3 +843,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 413/5415 · index5058 · main S209 (leaf orientation fibre) · d75bc4e1a552545cc83a12e91bfa6eb20c4f54ff · sharp one-error unrestricted-port shortened Hamming query count; localized probes 3s fixed/2s+1 feedback, >=6s physical nonuniform incidences, 135128 checks. Slack1798332516.826239. Next index5059 main S210.
 
 - 414/5415 · index5059 · main S210 (projective cycle carrier) · 1949ef006679e11138acf22de58f61cd47fa6e5c · integral signed-cover link splitting, projective odd-character even-pack links/odd sign system, 2-torsion restriction with torsion-free links incl forest conflicts, 4448 checks. Slack1798332617.298839. Next index5060 main S211.
+
+- 415/5415 · index5060 · main S211 (square-sum port bridge) · 613c9da95c4b9345454fdb8fe2ce44c7f1f81aa9 · acute integer-side triangle bijection with parity, exact C N^(3/2)+O(N) triangle asymptotic C=.032961518816..., clustering N^-1/2, final degree-two birth 50; 100 direct counts. Slack1798332743.698899. Next index5061 main S212.

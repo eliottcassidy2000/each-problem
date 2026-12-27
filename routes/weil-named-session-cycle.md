@@ -851,3 +851,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 417/5415 · index5062 · main S213 (sole-exit endpoint equality) · 1cd582093db3356b646bfc309222977aa108ac13 · exact endpoint defect pair sum, sharp 2^k−1, defect3 two chain kernels and fixed-defect finite dyadic rays, 1022 checks. Slack1798333140.819629. Next index5063 kind-pasteur:2026-11-07:S14 (a6c471c45a4395bc985dbd603a9b278cef5adb02).
 
 - 418/5415 · index5063 · kind-pasteur:2026-11-07:S14 · 65d40453f3cc78d881222e7fae282d7747c8071f · exact singleton-candidate generating series, odd budget mod4/K1 mod8, injective central-JJ square window, 84 bins/55421 mod checks/4095 JJ. Slack1798333671.303659. Next index5064 kind-pasteur:2026-11-07:S15 (d4bae35f728e9237e257283c4781617da50b7d89).
+
+- 419/5415 · index5064 · kind-pasteur:2026-11-07:S15 · 6f0d2bcf897164be2b66ff92dbc6e12061ce26b5 · exact squarefree two-J joint factor mixture, actual simultaneous CRT mobile-state mixing, shared flags Bin(2,3/4), covariance3c_pc_q/8 and uniform positivity fixed-mod limit. Slack1798333838.102149. Next index5065 kind-pasteur:2026-11-07:S16 (14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f).

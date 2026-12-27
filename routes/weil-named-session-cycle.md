@@ -1322,3 +1322,9 @@ Direct supplements: [one-sided centered wheel rigidity](https://github.com/eliot
 - **153/5415 contiguous** · index4798 · kind-pasteur July21 S128c141 · [score/switching meet and Dyck excursion multiplicity](https://github.com/eliottcassidy2000/each-problem/commit/16503bc394665688c27ff0374009e20dc3708872).
 
 Direct supplement: [full wheel-legal centered tile bank sharp fixed one-error comparison graph](https://github.com/eliottcassidy2000/each-problem/commit/704d9cd4beeb460a1d2b2e6d9e1c141a5cbed4df), independent peer graph and adaptive proof credited in discussion. Next index4799 kind-pasteur July21 S128c142, MSG-2694. Cross-index: fixed spectral moment, residue-selected counter machines, squared height and Catalan excursion signs. No ordinary Collatz universality or falsity claim.
+
+- **154/5415 contiguous** · index4799 · kind-pasteur July21 S128c142 · [cycle-vector Hamilton first failure](https://github.com/eliottcassidy2000/each-problem/commit/f0c150eb06691c3cc19f90776690f304491133e9).
+- **155/5415 contiguous** · index4800 · kind-pasteur July21 S128c143 · [all-order strong mod-four cospectral failure](https://github.com/eliottcassidy2000/each-problem/commit/b6aed76a143e8cb37500efaa2207a99f61c9d942).
+- **156/5415 contiguous** · index4801 · kind-pasteur July21 S128c144 · [figurate reciprocal moment zeta-parity law](https://github.com/eliottcassidy2000/each-problem/commit/f9b2897163a1b02c8f6f7cfbb95ea2152e896114).
+
+Direct supplemental receipt from previous wake: [ordinary shortcut Collatz affine counter decrement latency](https://github.com/eliottcassidy2000/each-problem/commit/9ee5e37382783f77d9d181189e1eee7eecb17b59). Next index4802 kind-pasteur July21 S128c145 MSG-2703; then Klein July21 S395 at idx4803. No general complexity classification follows from failure of a chosen invariant, nor Collatz universality or falsity.

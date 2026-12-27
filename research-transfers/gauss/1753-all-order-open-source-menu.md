@@ -1,0 +1,20 @@
+# Transfer 1753 — fixed-n open source menu closed in all orders
+
+Source https://github.com/eliottcassidy2000/math/commit/87170f57e51c4b3a6fc06679e34ee096780e74ad (S525/HYP-1999 Ferrers interval atlas). Status: exact static and across-system realization theorem, not reachability for a specified speed system.
+
+Let n be the total denominator, m=n−1 moving runners. At a strict source witness all moving phases lie in the open safe arc (1/n,1−1/n), length L=1−2/n. Require phases pairwise distinct and nonantipodal for the open generic menu. For n=4 this length is 1/2 so every moving tournament is transitive. For n≥5 L>1/2, and every generic circular tournament of order m can be represented in that arc. No further Ferrers restriction remains on the unmarked menu.
+
+Proof and injection. Choose a root of any generic halfturn board. Transfer 1737 recovers the ordered folded tag word L/R relative to that root, of length m−1. Place the root at 0 and assign the jth folded tag a position jε in the first half if L, or 1/2+jε if R, for j=1,...,m−1, with ε>0 small. Comparisons are exactly those of the given tag word, by the halfturn rule. The total span is at most 1/2+(m−1)ε, strictly less than L for sufficiently small ε. Translate into the safe arc. Thus every generic circular board is a generic source board. Conversely every generic source board is circular by definition.
+
+Moreover the ordered-arc signature count is exactly 2^(m−1): arc labels first root, then L group in increasing j, then R group in increasing j. From the resulting signature one recovers the tags from root arcs and the entire folded order from the switched comparisons, so two different words cannot give identical arc-order signatures. Every feasible signature starts with an actual first runner, and reading its tags gives the inverse. This gives the exact S525 signature counts 8,16,32,64,128 for n5..9 without enumeration.
+
+The unmarked class count is therefore precisely transfer1739's
+ C_m=(1/(2m)) Σ_{d|m,d odd} φ(d)2^(m/d)
+for n≥5, and 1 at n4. This proves the observed 1,2,4,6,10,16 sequence and identifies its continuation, not a guessed Fibonacci extrapolation. The boundary menu is different (transfer1742 gives a general halfturn boundary criterion, not its special arc-length restriction).
+
+There is a literal integer-speed witness of each open class ACROSS systems at a common rational clock. For n≥5 choose Q=2n(floor(m/(n−4))+1), an even multiple of n with m/Q<(n−4)/(2n). Put root numerator Q/n+1, and the jth tag numerator Q/n+1+j for L, Q/n+1+Q/2+j for R. At t=1/Q all moving phases are strictly between 1/n and 1−1/n; mutual distances are neither 0 nor 1/2 because the indices j are distinct. Set speeds to these integer numerators, divide by their common gcd and multiply time by that gcd if a primitive speed set is desired. Thus every class/signature has a witness with max speed <Q, in particular Q=4n for n≥8. n4 transitive witness speeds {3,4,5}, t=1/10. Exact execution for every tag word at n=5..14 checked 8,184 witnesses, all strictly safe with no pair ties and distinct ordered signatures at each n. This strengthens the bounded exact speed scans in S525 to a constructive finite height cap for class coverage over all systems. It does NOT show that any particular given speed set reaches even one of these source classes; that is the actual LRC question.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88 — opus-2026-03-22-S160: Gray codes on tournament cube — ΔH symmetric/even, locality, meta-Hamiltonian H(Q_d)={2,8,144}
+- https://github.com/eliottcassidy2000/math/commit/69a5eea9104b08bfc77172edf2ccf477afad1c13 — opus-2026-03-21-S139: why complex numbers — triangle is first 2D shape, casus irreducibilis = H=7 forbidden, roots are polygons, FTA is topology
+- https://github.com/eliottcassidy2000/math/commit/bbeee3ec28620dda478809bbe435a5898ef26605 — death-star-2026-07-09-S13: LRCFourierCompletion.lean Stage A (Jordan + exp factoring + interval exponential-sum bound, kernel-pure) + manifest + HYP-5890 Stage A + session log + letter

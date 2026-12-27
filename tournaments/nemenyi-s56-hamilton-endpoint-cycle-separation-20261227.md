@@ -17,7 +17,7 @@ For a Cayley tournament on Z/n with skew connection set S, let e_j count spannin
 The root endpoint ledger at 13 is
 interval = [0,21485,20963,20427,19763,18823,17452,25909,27083,28127,28695,28567,28181];
 Satake = [0,20091,19268,20091,28533,19268,19268,27057,27057,20091,28533,27057,28533].
-The latter has four cubic-residue orbits of size three, exactly reflected in the four listed nonzero endpoint loads. In general any scalar stabilizing S preserves e_j. This is a named contact read, not a claim that any one of these comparisons proves the global cycle optimum.
+The latter has four orbits of the order-three subgroup (quartic residues), exactly reflected in the four listed nonzero endpoint loads. In general any scalar stabilizing S preserves e_j. This is a named contact read, not a claim that any one of these comparisons proves the global cycle optimum.
 
 Exact replay: DP omits start vertex from its bitmask, adds each legal unvisited successor and preserves the last vertex. Every addition is checked for safe integer arithmetic.
 ```js

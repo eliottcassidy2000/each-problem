@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **365 = kind-pasteur:2026-03-15:S116b**, completed **767/5432**.
+The audit recovery is complete. Current next index **368 = kind-pasteur:2026-03-15:S116c2**, completed **770/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1180,3 +1180,6 @@ Additional peer extension: [Exact S3 fixed-subtree surviving shape](../combinato
 | 765 | 362 | opus:2026-03-14:S89b | [Paley seven's two directed Fano planes form a torus](../tournaments/nemenyi-paley-seven-two-fano-torus-20261227.md) — 17f43dbeb7898aa87dbf29a990426102a09621a0 |
 | 766 | 363 | opus:2026-03-14:S89c | [Fixed banks of compatible Hamilton orderings have a Poisson obstruction](../tournaments/nemenyi-compatible-orderings-poisson-bank-20261227.md) — 2ce67df204381eaf111d0aea38cfdfb93f975309 |
 | 767 | 364 | kind-pasteur:2026-03-15:S112 | [Golden shadows split into exact odd Pell clocks](../numbers/nemenyi-golden-shadow-field-recurrence-20261227.md) — 81c25d329cbe53afed92ab2a948cb6276a14fa41 |
+| 768 | 365 | kind-pasteur:2026-03-15:S116b | [Safe primes fence the prime Cayley telescope](../numbers/nemenyi-prime-cayley-telescope-safe-prime-fence-20261227.md) — a3df894aa69baf75c61b5e433a0b90882e3ad40a |
+| 769 | 366 | kind-pasteur:2026-03-15:S116b2 | [Pronic Cayley decompositions have a sharp average and twin-prime port](../numbers/nemenyi-pronic-cayley-decomposition-average-twin-sandwich-20261227.md) — 99ea9c83dec6b2dab918ab33c95ec6aadb8594da |
+| 770 | 367 | kind-pasteur:2026-03-15:S116c | [Exact superparticular tests for inverse-square and Catalan clocks](../numbers/nemenyi-rydberg-catalan-superparticular-resonance-20261227.md) — be3871ea4c51a6a888523449f7abf27db15fb07d |

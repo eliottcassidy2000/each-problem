@@ -937,3 +937,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 460/5415 · index5105 · main S248 · 6b432694138eb2d90559621b41a62dec4bcd825f · arbitrary binary code physical observer exact pair threshold and span of low-weight dual complete read, greedy basis decoder, 464 dual spaces / 2359 exact comparisons. Slack1798343405.122439. Next index5106 main S249.
 
 - 461/5415 · index5106 · main S249 · 40bcf4ec2662a2e2be8d53a4ce798adc24b76157 · strict every-context one-apex adjacent exchange, unique fixed-content trimmed maxima/minima and sharp length fence, 65535 checks. Slack1798343583.044289. Next index5107 main S250.
+
+- 462/5415 · index5107 · main S250 · 87443b3a989f943e020d5e359f0fe9c536315b8e · exact average switch-boundary spectral energies by path forest component count, fixed-grade leading law and length-tail ratio, all 33866 labeled boards through n6. Slack1798344537.262269. Next index5108 main S251.

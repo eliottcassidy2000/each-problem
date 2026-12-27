@@ -1,0 +1,15 @@
+# Full Smith law: recurrence defects are successive suffix products
+
+Source: historical [death-star July21 S93](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/SESSION-LOG-HISTORICAL-THROUGH-2026-07-21.md#L275), index4784, concerns packaging the extracted three-term/Hermite recurrence. Following [S92 resultant/local defect](https://github.com/eliottcassidy2000/each-problem/commit/6a7b60b9fa5f29cc3722befc283502f19fafd106), the complete Smith law over a PID follows without further hypotheses. This is new elementary proof work, not a new verified Lean file or an upstream submission.
+
+Let R be a PID (allow any coefficients, including zero b_j). P0=1,P1=x-a0, P_(j+1)=(x-a_j)P_j-b_j P_(j-1). For n>=1,
+ R[x]/(P_n,P_(n-1)) ≅ ⊕_{j=1}^{n-1} R/(b_j b_(j+1)...b_(n-1)).
+A zero product denotes R itself, a unit denotes the zero module. Thus all Smith factors depend only on b, not on a; ordered from least divisibility to greatest, they are b_(n-1), b_(n-2)b_(n-1), ..., b_1...b_(n-1). This sharpens the single-defect law to arbitrary interacting bad indices.
+
+Proof by induction. The algebra A_n=R[x]/P_(n-1) is free of rank n-1. Let T_n be its square matrix of multiplication by P_(n-2). Its cokernel is exactly R[x]/(P_(n-1),P_(n-2)), which is the preceding recurrence quotient. By induction that quotient has the invariant factors b_(n-2),...,b_1...b_(n-2), in a list of length n-2 including units and any zeros. Therefore the Smith form of T_n is that very list padded with one unit, since T_n is square of size n-1 and the cokernel determines the nonunit/zero diagonal entries. In A_n the relation P_n=-b_(n-1)P_(n-2) holds. Consequently the desired quotient is coker(b_(n-1)T_n). If U T_n V is a Smith diagonal, U (b_(n-1)T_n) V is the same diagonal multiplied by b_(n-1). The entries are exactly the asserted suffix products; they still form a divisibility chain, including when the scalar is zero. Base n=1 is the zero quotient. This proves the claim.
+
+Over a DVR the invariant valuations are the suffix sums, with infinity for a zero product. Their total finite determinant valuation when all b nonzero is Σ j v(b_j), agreeing with the resultant. The number of Smith factors divisible by π is the last vanishing coefficient index, agreeing with the finite-field gcd. A lone b_h of valuation e gives h factors π^e, agreeing with S92. Thus the last-defect observer is one projection of a full two-dimensional Ferrers valuation staircase.
+
+For monic probabilists' Hermite, b_j=j over Z, the Smith factors are (n-1)!/(j-1)! for j=n-1,...,1. Example n=5 gives 4,12,24,24 with product 27648 (also 1^1 2^2 3^3 4^4=27648). A fixed prime's elementary divisor profile is simply Legendre valuations of these factorial ratios. This is a direct F=U+S/Ferrers analogy in integral Smith coordinates, independent of any positivity or spectral root distribution.
+
+The current full two-variable Gaussian classification is established by later THM-2022/Wilson as noted in S91. No claim that recurrence Smith factors determine general nonlinear moments or a shtuka comparison.

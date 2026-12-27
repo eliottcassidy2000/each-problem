@@ -1,0 +1,17 @@
+# The single one-hole improvement does not tensor over six-blocks
+
+For a balanced scalar root-slot ratio use the [one-hole formula and six-block bank](https://github.com/eliottcassidy2000/each-problem/commit/d1c0270495d696d458d684c7db68a8d78c63d98e). A complete 6×6 block improves by 1/20 when considered alone and punctured at its last row and smallest-indegree column. The same deletion costs rather than saves after it is installed in a sufficiently large union of blocks. The missing ingredient is the nonconstant shift of the normalized permanent-minor marginals.
+
+For a size-s complete block the matrix of minors divided by its permanent is constant 1/s. With one hole, every unaffected row and column still has marginal one, but the hole row and hole column both have marginal s/(s−1). Thus the total mass increases by 1/(s−1) as well. If local row and column weights have offsets A and B from their ambient ranks, one gets an additional weighted-minor difference
+\[
+ \frac{AB+A+B}{s-1}
+\]
+when the hole is placed at the two local smallest weights. In particular the 6×6 patch has net change \(-3/10+(AB+A+B)/5\) in the numerator per block, after the extra zero-crossing tariff and before division by r. The improvement 1/20 in the ratio holds at A=B=0. Independent row/column counting does not permit both offsets to be set to zero in all blocks.
+
+## Even global re-sorting cannot rescue these patches
+
+Consider r=6k≥12 with consecutive complete six-blocks, puncture any nonempty subset at their last row and local smallest-indegree column, and then optimize the whole inshore orientation, allowing it to reorder columns across blocks. For a block let A be the number of later rows and B the number of earlier rows, so A+B=r−6. A complete block has all weights A+3.5. A punctured block has five weights A+3.4 and one exceptional weight 1.2A+4.2. These follow directly from the exact normalized minors. Before global sorting put the exceptional weight first in its own block; this is the offset calculation above.
+
+Across different blocks, the only possible inversions come from a later exceptional weight passing earlier columns. Each earlier column weighs at least A+6+3.4. There are B of them. Sorting can therefore save at most \(B\max(0,(A+4)/5-6)\) from this exceptional column in the numerator. This charges each pair separately: in a linear rank objective each inversion contributes precisely the difference of the two weights, and only the listed pairs can invert. If this bound is zero the local net cost is at least \((A+B)/5-3/10>0\). Otherwise subtracting the allowance from the local net cost still leaves \(A/5+(27/5)B-3/10>0\). Sum over the punctured blocks. The fully reoptimized ratio is thus strictly higher than the complete six-block ratio for r≥12.
+
+This addresses the repeated same-hole proposal only. It does not exclude other small noncomplete components, mixtures of component sizes, or global near-optimal non-block boards. Three archive comparisons: [apex-prime marginal discrepancy](https://github.com/eliottcassidy2000/math/commit/d841ac646573a3642e03f652d1f6af741dd1dda6) separates fixed marginal mass from phase labels; [a prime-collar rank displacement](https://github.com/eliottcassidy2000/math/commit/07e815d9a1caa1c6aa0e90b731dc4445ea098358) charges the literal change of rank; [the simplex-volume normalization](https://github.com/eliottcassidy2000/math/commit/5eed83fa42eeb276591e7f26eb30c4f851d2aee1) is another case where a local constant does not transport to a larger ambient object unchanged.

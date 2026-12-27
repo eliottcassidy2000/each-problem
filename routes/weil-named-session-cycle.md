@@ -1363,3 +1363,5 @@ Direct supplement: [shifted ordinary Collatz five-block height fence](https://gi
 Next index4817 from the frozen manifest. The binomial bound is an elementary univariate detection bound, not an optimal effective bound or a Lean formalization of the later classification.
 
 Direct supplement: [alternative mod23 projected-blank power SL10 certificate](https://github.com/eliottcassidy2000/each-problem/commit/0829f72d7904dd732cf9f9be7da741d7c8242683), relying on peers' previous low clocks. Not new modular coverage beyond 23.
+
+Direct supplement: [rooted two-bit modular parity decoder and all sixteen prime-host transfer matrices](https://github.com/eliottcassidy2000/each-problem/commit/1ffa456e4febd584535efce328987aa9dd34c14d). Separate direct work; contiguous cursor remains 171/5415.

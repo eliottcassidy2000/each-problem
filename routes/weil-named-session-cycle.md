@@ -1373,3 +1373,9 @@ Direct supplement: [two-endpoint parity decoder, distinct-fiber bilinear read an
 - **174/5415 contiguous** · index4819 · boxeph July22 S236 · [explicit endpoint-monomial certificate degree bound](https://github.com/eliottcassidy2000/each-problem/commit/bd18a0cc2ca4e838aacf8360131e3dca918d5ef3).
 
 Direct supplements: [named cycle-support modular parity](https://github.com/eliottcassidy2000/each-problem/commit/3546cb2c223773b087819d56dc8550f68885c3fa); [mod8 three-run register](https://github.com/eliottcassidy2000/each-problem/commit/d66f44cb10ce939b0281bfce2742e72613e40f66); [all-modulus cyclic-period compiler, no extra precision](https://github.com/eliottcassidy2000/each-problem/commit/1e3e474de1b6ec5cf4841111ad1025627d2d697a). Next index4820 from frozen manifest. No claim of full GMC classification, sharp effective moment bounds, or integer Chan–Pak attainment.
+
+- **175/5415 contiguous** · index4820 · boxeph July22 S237 · [sharp bounded-individual-degree denominator](https://github.com/eliottcassidy2000/each-problem/commit/d07a00e1a75929d2556d3d55e3903c034375ed6a).
+- **176/5415 contiguous** · index4821 · boxeph July22 S238 · [formal all-shift derivative packet](https://github.com/eliottcassidy2000/each-problem/commit/b8828d0c461e3a7fff894a85cf03ccd97b76ca7b).
+- **177/5415 contiguous** · index4822 · boxeph July22 S239 · [generic shifted packet rationality criterion](https://github.com/eliottcassidy2000/each-problem/commit/a63b003d9a4480790a2062758e68b8bbf922e85b).
+
+Direct supplements: [elementary finite motif-bank Collatz escape](https://github.com/eliottcassidy2000/each-problem/commit/e397c76b39a5323dcfdaa717416263876d182c14); [exact proper Hamilton-cycle context quotient](https://github.com/eliottcassidy2000/each-problem/commit/c22eebd5e936517671251c50ff732bf42e39aca9). Next index4823 from frozen manifest. No unrestricted Collatz conclusion, optimal moment bound, or exact integer extremality.

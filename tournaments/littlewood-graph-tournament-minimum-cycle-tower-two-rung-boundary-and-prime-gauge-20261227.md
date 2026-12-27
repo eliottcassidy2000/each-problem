@@ -44,7 +44,7 @@ For k≥3, g_k(f) is strictly decreasing for all integer f≥k except the tie f=
 lim n·max_r(R_(n,r)/T_(n,r)−1)
  = (k+a)_k · 2^[(k−1)((k+1)/2−k−a)+ε/2].
 ```
-For k=3 this reproduces 3/2,3/2,15/16; for k=5 the five constants are 15/32,45/512,315/32768,315/262144,2835/33554432.
+For k=3 this reproduces 3/2,3/2,15/16; for k=5 the five constants are 15/32,45/256,315/8192,105/16384,945/1048576.
 
 **Exception at actual graph minimum k=2.** Now g_2(f)=f(f−1)2^(2−f)/2, with maximum 3/2 at f=3 and f=4, versus 1 at f=2. For odd n the unique eventual worst truncation depth is floor(n/2)−1 (f=3); for even n it is **floor(n/2)−2 (f=4)**, not the one-below-saturation rung. On either parity shore the sharp n-scaled limit is 3. Thus the graph tower is two-periodic in activation but its worst *relative* tail switches depth while the leading amplitude stays the same. This is a genuine exception to naïvely extending the odd tower.
 

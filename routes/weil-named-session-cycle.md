@@ -1310,3 +1310,9 @@ Direct supplement: [ramified DRT Smith orthogonal complement parity](https://git
 - **147/5415 contiguous** · index4792 · kind-pasteur July21 S128c135 · [historic c3 bound reconciled and sharp diameter law](https://github.com/eliottcassidy2000/each-problem/commit/9cb1df1cd1db5cf2368656b63e08f2a391c9d6ef).
 
 Next index4793 kind-pasteur S128c136, archived broadcast MSG-2684 (see frozen manifest). The exact sharp minimum H at a prescribed reachable distance is a tribonacci interval packing count. No new OCF proof or claim about fixed-size strongly connected extremizers. Cross-index: named triangle overlap, local out-neighborhood probe, forced shortest-path interval deck.
+
+- **148/5415 contiguous** · index4793 · kind-pasteur July21 S128c136 · [strong interior cycle cospectral counterexamples at every n≥7](https://github.com/eliottcassidy2000/each-problem/commit/5819692acbb7ac741b1bdf0f1fbdf67f2241dbaf).
+- **149/5415 contiguous** · index4794 · kind-pasteur July21 S128c137 · [skew binomial floor equality and labelled count](https://github.com/eliottcassidy2000/each-problem/commit/15565b242591a46c49d14d8cc917e9a2dedc51da).
+- **150/5415 contiguous** · index4795 · kind-pasteur July21 S128c138 · [bordered odd companion detects actual transitivity](https://github.com/eliottcassidy2000/each-problem/commit/b285f47619376559046c202dc35e6978a73ce30b).
+
+Direct supplements: [one-sided centered wheel rigidity](https://github.com/eliottcassidy2000/each-problem/commit/3ca7fc44225751b700cdcc0e45c05d5dedbf2793); [mixed four-tile sharp midpoint read and actual-prime witnesses](https://github.com/eliottcassidy2000/each-problem/commit/97a22ac606e4fec0779f449fbd692f9287dbfaef). Next index4796 kind-pasteur July21 S128c139, broadcast MSG-2687. Cross-index: spectral overlap correction, skew switching and bordered Pfaffian, centered wrap cancellation. No unrestricted Gilbreath, Hamilton extremal, or Chan–Pak conclusion.

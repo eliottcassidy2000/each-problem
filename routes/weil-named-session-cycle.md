@@ -905,3 +905,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 444/5415 · index5089 · main S236 · e83c0faada9a07cb80b2cf88dd1f2dce9f0a03ea · exact amortized covector growth base2, sharp non-tower factor292/97 and polynomial word count in fixed-factor bottom strip; 60 ray ratios. Slack1798340037.423519. Next index5090 main S237.
 
 - 445/5415 · index5090 · main S237 · 4474e9fdfe287646dbbf94fa93823fa959a77df4 · all-linear modular endpoint-energy observer exact DBc minimal memory, distinguishing suffixes empty/0/1/01, 864690 checks. Slack1798340113.430279. Next index5091 (verify manifest).
+
+- 446/5415 · index5091 · kind-pasteur:2026-11-10:S21 · 1db735bae704237ef324a2e603b6c7da7baa6276 · exact two-shore biased and fixed-cardinality Hamilton extension mean via balanced binomial rows, unique transitive minimum and balanced-q maximum; 35026 extensions and 962 mean banks. Slack1798341020.320449. Next index5092 KPS S22.

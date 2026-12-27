@@ -1,0 +1,14 @@
+# Maximal succession-block compression
+
+Source: [S108g](https://github.com/eliottcassidy2000/math/commit/d03644f1e4e94a74e8519c738df178b439fe4667). Its maximal ascending consecutive run enumeration stopped at n=5. A composition of n into m blocks in reference-label order fixes their exact consecutive intervals. The maximality condition forbids any block i immediately followed by i+1. A descending original adjacency can occur between consecutive blocks only if both are singletons, then in the order i+1,i.
+
+Define E as the m−1 reference block edges whose endpoints are both singleton blocks. The admissible block permutations are exactly those without any forward block adjacency and without backward adjacency on E. Thus only the singleton mask matters, not the positive sizes of nonsingleton blocks.
+
+For A⊆E let a=|A| and c(A) be its closed-neighborhood size in the reference block edge path; t=m−1−c(A). By the prior [forced anti-succession register](https://github.com/eliottcassidy2000/each-problem/commit/d6f0fec703fc4ef7abc075acd92d489f7169bedf), with q=0 the exact count is
+Σ_{A⊆E} (−1)^a Σ_{j=0}^t (−1)^j binom(t,j)(m−a−j)!.
+
+Even the singleton mask compresses further: each maximal singleton run of size L≥2 yields L−1 eligible edges; distinct eligible runs are separated by at least two ineligible edges. Their closed neighborhoods of selected edges therefore do not overlap. Only whether a run touches an endpoint and its L matter. For each eligible run form its polynomial Σ_A x^|A| y^c(A) with its endpoint flags, including the immediate ineligible neighboring edges, if present. Multiply these polynomials then apply the displayed evaluation. Consequently permuting interior singleton runs among the nonsingleton spacers preserves the maximal-block count. This is a factorization of the constraint register, not of the final factorial evaluation.
+
+A separate exact coverage consequence: EVERY reference composition of n≥4 is realized by an anti-succession-free permutation with precisely those maximal ascending blocks. For m≥4 use block order 2,4,6,...,1,3,5,..., which avoids both directions of adjacency. For m=3, because n≥4 at least one block is nonsingleton; a reverse adjacent pair involving it is allowed, and one of 132 or 213 avoids the forbidden forward contacts. For m=2 the reverse order works unless both singleton, excluded by n≥4. For m=1 there is nothing to prove. Thus all 2^(n−1) compositions occur, not merely every number of successions.
+
+Exact brute-force replay for all 255 reference compositions through n=8. Nonempty counts by n: [[1,1],[2,1],[3,3],[4,8],[5,16],[6,32],[7,64],[8,128]]. No claim that composition types have equal numbers of realizations.

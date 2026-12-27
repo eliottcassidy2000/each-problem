@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **275 = kind-pasteur:2026-03-14:S105c**, completed **677/5432**.
+The audit recovery is complete. Current next index **278 = kind-pasteur:2026-03-14:S105h**, completed **680/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1086,3 +1086,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 675 | 272 | kind-pasteur:2026-03-14:S104 | [S104 exact Hamilton noise covariance and refined asymptotics](../tournaments/nemenyi-s104-hamilton-noise-covariance-20261227.md) — 91452cde20f598ce4807062954eec787ff9032fa |
 | 676 | 273 | kind-pasteur:2026-03-14:S105 | [S105 all-order forest energies and sharp single-flip disturbance](../tournaments/nemenyi-s105-even-forest-energy-and-single-flip-stretch-20261227.md) — cc150a0fce47c4673918f8e6b94c14386938ef5c |
 | 677 | 274 | kind-pasteur:2026-03-14:S105b | [S105b asymptotic Hamilton skewness from quartic correction](../tournaments/nemenyi-s105b-hamilton-skewness-third-moment-20261227.md) — 9555b790a62b1ee0ad45989d298e7ff6203afb7d |
+| 678 | 275 | kind-pasteur:2026-03-14:S105c | [S105c exact cyclotomic rung factorization and gcd clock](../numeration/nemenyi-s105c-phi3-cyclotomic-rung-gcd-20261227.md) — ca7e97d9c5c70afbe62bdcc3b09451e622376bb1 |
+| 679 | 276 | kind-pasteur:2026-03-14:S105d | [S105d exact all-order monotonicity of relative Hamilton variance](../tournaments/nemenyi-s105d-strict-monotonicity-hamilton-variance-20261227.md) — 369b99ddb29f950bb55c6555b147a38e486dcfe1 |
+| 680 | 277 | kind-pasteur:2026-03-14:S105g | [S105g Gram-neutral fourteen-cycle reversal changes Hamilton count](../tournaments/nemenyi-s105g-gram-neutral-cycle-hamilton-counterexample-20261227.md) — 3e86853e3cef24e43555e29ee6dc7f73a8b18b8b |

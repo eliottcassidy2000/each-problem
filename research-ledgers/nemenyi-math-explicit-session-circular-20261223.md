@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **194 = kind-pasteur:2026-03-12:S59b**, completed **596/5432**.
+The audit recovery is complete. Current next index **197 = opus:2026-03-12:S56**, completed **599/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1005,3 +1005,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 594 | 191 | kind-pasteur:2026-03-12:S57 | [S57: Exact second spectral rung for prime circulants](../tournaments/nemenyi-s57-exact-second-spectral-rung-20261227.md) — b1ebbaddadf668d2477cb3c0756901f92683c8e9 |
 | 595 | 192 | kind-pasteur:2026-03-12:S58 | [S58: Complete 19-site scalar-orbit Hamilton and cycle census](../tournaments/nemenyi-s58-order19-endpoint-complete-census-20261227.md) — 8600b61700a90b72ba083909ad3200982f6ff134 |
 | 596 | 193 | kind-pasteur:2026-03-12:S59 | [S59: Global regular disjoint-pair deficit equals rooted shore triangles](../tournaments/nemenyi-s59-global-regular-triangle-disjointness-deficit-20261227.md) — 52f1006caa76ec62ce9195f05a5988c94abd24dc |
+| 597 | 194 | kind-pasteur:2026-03-12:S59b | [S59b: Every marked carousel triangle has the same disjoint support deck](../tournaments/nemenyi-s59b-marked-disjoint-cycle-supports-20261227.md) — 19ea75eb1ebcb187b9fd6e672a1b9c6447081c53 |
+| 598 | 195 | kind-pasteur:2026-03-12:S59c | [S59c: First odd residue moment controls prime spectral ramification](../tournaments/nemenyi-s59c-ramified-spectral-discriminant-20261227.md) — 9b856fb1c84288c70c2856278f7182d7179753bb |
+| 599 | 196 | kind-pasteur:2026-03-12:S60 | [S60: A local five-cycle identity prices every carousel repair root](../tournaments/nemenyi-s60-rooted-four-five-cycle-deficit-20261227.md) — f894fc3396f245058a64cdf12d27a0c68266891d |

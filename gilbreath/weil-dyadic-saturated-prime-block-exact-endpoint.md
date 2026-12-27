@@ -1,0 +1,13 @@
+# Dyadic saturated binary prime blocks have an exact endpoint fence
+
+Follow-up to [actual-prime binary saturation mod-three exclusion](https://github.com/eliottcassidy2000/each-problem/commit/8cbd11da8ff48c0ba2da529d16b5d499bf2ea3b9) and [all-sector mod-five tape entropy](https://github.com/eliottcassidy2000/each-problem/commit/6ff2ae844e815fe686c8991c1b409f42399fd5da). This is a genuine literal prime-endpoint restriction, not a symbolic occurrence count.
+
+Suppose an actual block p_0,...,p_t, t=2^k with k>=2, of primes >5 has gaps in the two literal even values a,b, a<b, and is exactly range-saturated (the apex after t-1 absolute differences is b-a). Suppose b≡-a≠0 mod5. Then necessarily
+      p_t-p_0 = t(a+b)/2 ± (b-a).
+In particular the multiplicities of a,b are t/2+1 and t/2-1 in one of the two orders. This applies even if the original prime block is very large and does not rely on any distribution of prime gaps.
+
+Proof: write ε_j=+1 for step a, −1 for step b and s_j=Σ_{i≤j} ε_i, s_0=0. Mod5, p_j≡p_0+a s_j. The forbidden residue p_j=0 mod5 cuts the integer s-line into open runs of four consecutive integers. Since steps ±1 cannot cross a forbidden integer, the actual imbalance s_j remains in the single run containing 0, so |s_t|<=3. (This is stronger than just an allowed endpoint congruence.) The absolute-difference triangle on binary gaps reduces after the first step to the XOR triangle scaled by b-a. Since t-1=2^k−1 all binomial coefficients are odd, saturation says the number of b steps is odd. Therefore s_t=t−2#b≡2 mod4. With |s_t|<=3 this gives exactly s_t=±2. Substitute into the literal sum of gaps, t(a+b)/2+s_t(a-b)/2. The two signs are a necessary finite address set, not a claim both signs occur for actual primes.
+
+More generally, for any odd prime q such that all block primes exceed q and b≡−a≠0 modq, the same continuous ±1 walk argument gives |s_t|<=q−2. At t divisible by four and all-active Lucas depth (t=2^k), saturation implies s_t≡2 mod4. This gives at most 2 floor(q/4) possible literal total spans, with actual starting residue potentially pruning one side. For q=3 there is no admissible s_t, reproducing an exact saturation exclusion. When several such q apply their forbidden integers combine into a single intersection interval containing 0; the allowable s_t values are those in that interval congruent to 2 mod4. This is a shared physical walk, not independent modular entropy factors.
+
+The hypothesis of literal binary saturation is restrictive. In particular no claim is made that a dangerous original leading-one Gilbreath window has this form. The result sharpens a concrete conditional actual-prime wall by retaining the total span, which the previous folded entropy bound forgot.

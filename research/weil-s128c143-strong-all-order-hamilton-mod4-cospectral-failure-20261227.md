@@ -1,0 +1,17 @@
+# Transfer 155 — spectral depth exactly one bit at every strong order ≥7
+
+Frozen source index 4800, kind-pasteur July21 S128c143 broadcast MSG-2698, THM-1980. Historical census showed mod-four spectral failure at order7 but no strong all-order propagation. Here is a positive certificate, plus a complexity correction.
+
+**Order 7:** lexicographic upper-triangle masks 540704 and 131088 give strong tournaments whose integer adjacency traces through n are both (0,0,18,32,40,132,343), but H=31,41 (different mod4). Their simple cycle vectors are respectively (6,8,8,4,1), (6,8,8,6,2). The actual Hamilton-cycle counts 1,2 establish strong connectivity. Newton identities certify cospectrality. **Order 8:** extend the first founder by one apex with incoming-bitmask 72 from original labels 0..6 (bit i means i→apex), the second by incoming mask 2. Both strong; trace vectors (0,0,33,76,145,501,1547,4020) agree, H=131,253 differ mod4. Computation uses exact matrix powers and direct ordered distinct-vertex path/cycle recursion.
+
+**All strong orders ≥9.** Given a founder tournament T with n vertices, attach a singleton x and transitive r-block L, r≥1, with T→x→L→T. This makes a strong tournament E_r(T) even if T is not strong. The characteristic polynomial depends only on the characteristic polynomial of T. Indeed for A the founder adjacency and f(z)=det(zI−A), g(z)=1^T(zI−A)^(-1)1, the tournament identity A+A^T=J−I and determinant lemma give
+f(−z−1)=(-1)^n f(z)(1+g(z)).
+Thus f determines g as a rational function. The block determinant for the two attached parts uses A only through det(zI−A) and the rank-one coronal g, since every attachment uses all-one external contact. Therefore cospectral founders yield cospectral envelopes.
+
+Modulo four, the established odd-cycle packing formula reduces to H≡1+2 Σ_{k odd≥3} c_k (mod4). Every newly created simple cycle uses x, a nonempty directed path in L, and a nonempty directed path in T. It cannot use x twice, and after leaving T it traverses L before returning to T, so this decomposition is unique. A j-site path in the transitive block contributes binom(r,j). The parity of the total number of k-site directed paths in T is binom(n,k) mod2 by Rédei on each named k-card. Hence the parity of newly created odd cycles is a function of n,r alone:
+Σ_{j,k≥1; j+k even} binom(r,j)binom(n,k) mod2.
+It is the same for any two founders of order n. The H-mod4 gap of the strong order7 pair is consequently preserved by every envelope r≥1, which attains all orders n+r+1≥9.
+
+Together with order7 and 8 this proves that, even restricted to strong tournaments at every order ≥7, no spectral function determines H mod4. Rédei ensures mod2 is always one, so spectral depth is exactly one bit. No claim that higher bits are #P-hard follows from failure of a particular invariant: that language in THM-1980 was too strong. Complexity of evaluating H mod4 by other algorithms is a different question. The same distinction applies to the archive's claim about all polynomial-time invariants.
+
+**Reproduce:** the mask convention is the same as in the preceding cycle-vector receipt. Traces integer powers; paths recurse on unused out-neighbors with all starts; cycles choose smallest site as root. For envelope characteristic identity, the determinant lemma on the rank-one off-diagonal blocks is exact over Q(z), then polynomial equality extends to every z. No numerical eigenvalue matching needed.

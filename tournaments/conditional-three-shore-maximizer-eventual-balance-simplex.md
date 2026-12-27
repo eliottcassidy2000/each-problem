@@ -35,7 +35,7 @@ Thus exact maximizers use only O_a(1) unbalanced columns, and their row sums sta
 
 For a=3 write z_ij=sum_l s_il s_jl, rho_ij=z_ij/b, and h=#columns of all equal signs. In the maximizing regime just proved, all x_i and h are O(1), and
 ```
-sum_i y_i²=b+8h,
+sum_j y_j²=b+8h,
 z_12+z_13+z_23=-b+4h.
 ```
 
@@ -72,6 +72,56 @@ The maximum itself is
 ```
 max F = 1+5/b - [58/3 + 3*(b mod2)]/b² + O(b^-3).
 ```
-The coefficient is 19+1/3=58/3. The approximate simplex correlations and exact eventual balance are proved for actual maximizing matrices, not just iid typical boards. The remaining problem is whether the complementary balanced column type counts must be as equal as possible at every finite b (or for sufficiently large b), since an O(sqrt(b)) residual window is not exact equality of counts.
+The coefficient is 19+1/3=58/3. The approximate simplex correlations and exact eventual balance are proved for actual maximizing matrices, not just iid typical boards. The exact eventual rounding within this balanced slice is proved in the next section; the small-b cases outside the asymptotic rigidity threshold remain separate.
 
 The [finite-shore conditional limit](https://github.com/eliottcassidy2000/each-problem/commit/6d3b62cc11d2fd9885cf412cec8e594ea267bf82) governs typical random cross signs, whereas the result here is an extremal deterministic cross-matrix calculation with random interiors. No deterministic Hamilton maximum or Chan–Pak theorem follows.
+
+## Exact rounding of the balanced three-row slice, including odd b
+
+For every b>=5 at which the preceding balance conditions hold, one can optimize the remaining slice exactly. Let v_i be the column with -1 in minority row i and +1 in the two other rows. Let n_i be the total count of columns ±v_i, d_i the count of v_i minus -v_i. Then b=sum n_i, T=sum of triple sign products=-sum d_i, x_i=sum d_j-2d_i and z_ij=2n_k-b for the third k. Write e2=n1*n2+n1*n3+n2*n3 and e3=n1*n2*n3.
+
+For even b the row sums are zero, hence d_i=0 and every n_i is even. For odd b each x_i=±1. Up to global reversal and row permutations there are two cases:
+- Case A: x=(1,1,1), so all d_i=1 and all n_i odd.
+- Case B: x=(1,1,-1), so d=(0,0,1); n_1,n_2 even, n_3 odd.
+
+Let N4 and N6 denote the degree-four and degree-six numerators with denominators (n)_4 and (n)_6 respectively, n=b+3. The exact formulas on these slices are
+```
+even:
+ N4=3b²-8b+8e2
+ N6=3b³-12b²+12b+(-8b+16)e2+16e3.
+odd case A:
+ N4=3b²-14b+51+8e2
+ N6=3b³-11b²+21b-13+(-8b+8)e2+16e3.
+odd case B:
+ N4=N4_A-32-8n3
+ N6=N6_A-16(n3-1)(n3-2).
+```
+The N4 formula follows by retaining the exact terms of the degree-four motif calculation above. In detail, for rows i,j the contribution is x_i²x_j²-(b-2)(x_i²+x_j²)-2z_ij x_i x_j+b²-2b; the mixed wedge with separate third row i gives 2(x_i²-b+2)z_jk-4x_i T; and a three-row length-four path with middle j contributes 2(z_ij z_jk-z_ik). Sum all three possibilities in each family.
+
+For N6, all three A rows have degree two and the endpoints of every path are on B. To evaluate the distinct B-position signs, for masks L=(l_1,...,l_d) of A incidences define
+```
+S(L)=sum_{set partitions pi of [d]} product_{J in pi} [(-1)^(|J|-1)(|J|-1)! M_(xor_{j in J} l_j)],
+M_0=b, M_(one bit)=x_i, M_(two bits)=z_ij, M_7=T.
+```
+This is ordinary inclusion-exclusion on equal B labels. Then N6 is exactly
+```
+-2 sum_{j middle, i<k other rows} S([i, i|j, j|k, k])
+-2 sum_{i<j, k remaining} S([i, i|j, j, k, k])
+- S([1,1,2,2,4,4]),
+```
+using row bit masks 1,2,4 in the first two terms. These are one 6-edge path, a 4-edge path plus a wedge, and three wedges; factors account for path reversals and the separate wedge endpoint swaps. Expanding the finite partition formulas with the stated x,d,n gives the displayed polynomials. This is a direct finite symbolic expansion with no fit to a census.
+
+For fixed b all slices have the same degree-two numerator within their parity. Maximizing F is therefore equivalent to maximizing
+```
+G=(b-1)(b-2)N4+N6.
+```
+For even b the coefficient of e2 in G is 8(b-2)^2, and for odd case A it is 8(b-1)(b-3); e3 has coefficient 16 in both. They are strictly positive. Transferring two units from a largest n_i to a smallest n_j when their difference is >=4 strictly increases e2 and weakly increases e3 (it increases their product by 2(n_i-n_j-2)). Thus each of the even and A slices is maximized exactly when its n_i differ by at most two, with the necessary common parity.
+
+Case B is strictly dominated by case A at every b>=5 within these slices. Given B counts n1,n2 even and n3 odd>=1, make all odd by transferring one from the larger of n1,n2 to the smaller. If these even counts are distinct, both e2 and e3 increase. If equal and positive, e2 decreases by one and e3 by n3; the loss in the symmetric A objective is only 8(b-1)(b-3)+16n3, strictly below the B-specific penalty (b-1)(b-2)(32+8n3)+16(n3-1)(n3-2). If both even counts are zero, move two units from n3=b to create n1=n2=1, increasing both quantities. Hence a feasible all-odd A board always has strictly greater F than the original B board.
+
+**Exact eventual maximum classification.** Once the earlier asymptotic balance theorem applies, every maximizer is precisely one of the following, up to row permutation, column permutation and simultaneous sign reversal:
+- even b: n_i even, differ by <=2, and counts of each antipodal column pair equal (d_i=0);
+- odd b: n_i odd, differ by <=2, and the three antipodal pair differences all equal +1 (or all -1 by reversal).
+These conditions are both necessary and sufficient among the actual eventual global maximizers, as the restricted slice contains every global maximizer for sufficiently large b. They also exactly optimize the balanced slice for every b>=5. No threshold for the initial balance rigidity is claimed, so this does not yet classify every smaller unrestricted b.
+
+In particular the odd rounding is not merely n_i approximately b/3: all three row sums must have the same sign, and the minority-type counts are rounded in the odd congruence classes.

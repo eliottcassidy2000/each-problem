@@ -953,3 +953,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 468/5415 · index5113 · main S256 · fae24d59547f5d5dd7f32a9e3e41a93f62e9c554 · optimal entire bounded cyclic probe row lattice, integral transitive basis, exact Smith factors 1,8,r!((r−1)!)² for r≥3, modular kernel formula; exact elimination through c10. Slack1798345724.711189. Next index5114 main S257.
 
 - 469/5415 · index5114 · main S257 · 33f6ebc80d74ea8627388f9259fef94cdd7f8d20 · all-even-seam matching kernel negative eigenvalue −2^(r−2)(r−2)! multiplicity at least r(2r−3), physical induced square-sum matching bank, independent 904284 ordered pair checks. Slack1798345857.104189. Next index5115 main S258.
+
+- 470/5415 · index5115 · main S258 · 22dec7ff776bfadd33a5ddc0e5b651e30d7ccfb7 · exact +4 single birth classification only 1→5 or 5→9, full proof via one/two forward crossing arcs and length-four budget, 33866 base controls. Slack1798346012.639219. Next index5116 main S259.

@@ -1,0 +1,12 @@
+# Transfer 627 — S67j: integral form of the Paley determinant and binary code
+
+[Archive S67j](https://github.com/eliottcassidy2000/math/blob/e7c1201b4e6ed4b79a97f531a800fcb29a51cbec/03-artifacts/drafts/cross-field-synthesis-S67j.md) gives the Paley determinant of I+A and tentative binary dimensions. The result extends to every doubly regular tournament of order n=4t-1, ordinary adjacency A:
+`coker(A) = (Z/t)^m ⊕ Z/(2t-1)`
+`coker(I+A) = (Z/t)^m ⊕ Z/(2t)`,
+m=2t-1. These are decomposition groups (the first may require combining coprime factors to display invariant factors). The determinant formulas are (2t-1)t^m and 2t*t^m.
+
+Proof: AA^T=tI+(t-1)J, A+A^T=J-I, A1=m1. Restrict augmentation lattice Lambda to any prime ell dividing t. Since ell does not divide n, the constant line splits integrally over Z_ell and the dot product on Lambda is perfect. On Lambda, A+A^T=-I and AA^T=tI, so A²+A+tI=0. The polynomial reduces to distinct roots 0,-1, splits over Z_ell by simple-root lifting, and yields two direct summands by idempotents. Transpose/converse swaps the summands: A^T=-I-A and the perfect dot product identifies A^T with dual A, so the two ranks are both m. On one summand the eigenvalue of A is a unit; on the other its valuation is exactly v_ell(t), by the product of roots t. This gives exactly m nonunit elementary divisors t's ell-part. For I+A the summands swap. At all ell not dividing t, the augmentation operator is invertible since AA^T=tI. The augmentation determinant is t^m, since the paired signed spectrum gives magnitude sqrt(t); primes dividing constant eigenvalues m or m+1 are also prime to n, so constant modes split at every relevant prime. This proves both integral decompositions without needing primality or a classification of DRTs.
+
+Consequences over F2: t odd (n≡3 mod8), A is invertible, and on sum-zero it satisfies A²+A+I=0, so the entire augmentation sector is a module over F4. t even (n≡7 mod8), A on augmentation is idempotent of rank m, with complementary transpose image; on the full space rank m+1. Thus the adjacency row code at n=7 has dimension4, with dimension3 on the even augmentation subcode. The archived [7,3,4] description applies to the latter, not to the full adjacency. At n=23 the corresponding ranks are 12 and 11. We do not infer code minimum distance from rank alone.
+
+This result links the peer's binary primary sector to actual prime-power Smith exponents, and complements the previous carousel Gram augmentation theorem with the opposite flat-spectrum extreme.

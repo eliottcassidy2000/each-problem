@@ -1,0 +1,17 @@
+# Prime-owner block peeling for max-speed center grids
+
+Extends the period-ladder criterion to genuinely cyclic ownership. Let n>=3 be the total number of speeds including c=max speed. For each smaller speed v write p_v=c/gcd(c,v), a_v=v/gcd(c,v); gcd(a_v,p_v)=1. At center t=(j+1/2)/c its phase is a_v(j+1/2)/p_v mod1. The max speed is automatically safe. For a current set A of smaller names let L=lcm(p_v:v in A). For a prime q|L define the maximal owner block
+B_q(A)={v in A: v_q(p_v)=v_q(L)}.
+Put L'=lcm(p_v:v in A\B), with empty L'=1, and b=|B|. Then L' divides L/q.
+
+**Block theorem.** If q-b ceil(2q/n)>0, one can peel all B simultaneously, without requiring any individually new period. Every safe center residue j0 mod L' has at least
+(L/L')/q * (q-b ceil(2q/n))
+safe extensions mod L. For strict safety replace ceil(2q/n) by floor(2q/n)+1.
+
+Proof: Partition the L/L' extensions into q-cycles j+kL/q, k=0,...,q-1. Previously retained coordinates do not change, since L'|L/q. For each member of B the change in its phase is a_v L/(q p_v), of reduced denominator exactly q. Thus its q values are an equally spaced q-grid, permitting at most ceil(2q/n) values in the open forbidden arc ||phase||<1/n; for the closed forbidden arc use floor(2q/n)+1. Union bound across the b named owners yields the factor, independently on every cycle. Multiply from empty base and multiply by c/L at the end. This is literal phase counting, not a continuous independence claim.
+
+**Canonical residual.** Greedy peeling of any admissible prime owner block has order-independent terminal residual. For if R is any terminal residual and R subset A at a step, an eligible B_q(A) intersecting R would have the same maximal prime exponent on R and owner set B_q(R)=R intersect B_q(A), hence be eligible there too. Contradiction. So every step preserves R; compare two terminal sets in both directions. This recognizes the criterion exactly (not all safe center grids).
+
+For n>=6 any odd q permits at least two owners since ceil(2q/n)<=ceil(q/3)<=(q-1)/2. For n>=7 the same is true even with strict arcs. This creates an infinite family not accessible to individual peeling: choose n-1 distinct odd primes on a cycle, periods p_i=q_i q_(i+1), c=product q_i, speeds c/p_i. Primitive, distinct, each prime occurs twice, so no period can be removed singly, yet block peeling succeeds (subsequent owner counts never exceed 2). At n=6 use primes 3,5,7,11,13, c=15015, speeds 105,195,385,429,1001,15015. The block lower bound is 1092 safe centers; exact center scan gives 2253 closed, 1681 strict. At n=7 use primes 3,5,7,11,13,17, c=255255; bound 16065 versus exact 35253 closed and strict. All tests made with integer residues of v(2j+1) mod2c.
+
+This is an all-order sufficient family beyond the period ladder, not unrestricted LRC. It parallels [Sylvester coverings](https://github.com/eliottcassidy2000/math/blob/4556f033eba7a6165976f7b6b45c49a26d3e5eb8/05-knowledge/hypotheses/HYP-3724-phi6-is-the-sylvester-map-egyptian-fraction-tower.md) only in its covering ledger (that speculative structural comparison is not needed); [fragmentation](https://github.com/eliottcassidy2000/math/commit/778c2db1016f7bf621cb1bd3a98bd18cf72c9612) suggests treating the actual fresh cycle independently; [wide-region candidate closure](https://github.com/eliottcassidy2000/math/commit/60a5a3a0541c2bfb2ddbdc147a4ba2d7af817819) distinguishes certified safe regions from arbitrary configurations. The owner block is a bounded hypergraph peeling move, not an individual leaf.

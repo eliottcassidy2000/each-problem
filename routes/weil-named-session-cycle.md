@@ -883,3 +883,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 433/5415 · index5078 · main S225 · c4474f8424c854d341ef0065d93cf056ed2356e5 · limiting two-J hidden CRT branch MAP remains A at every modulus, exact majority failure threshold odd primorial through79, 21 exact prime-product comparisons. Slack1798337671.443979. Next index5079 main S226.
 
 - 434/5415 · index5079 · main S226 · ea690d9eb08bb918502cf0cf31b8139e0660040b · actual strong one-layer observer collision every order>=6 incl scores, depth2 separation4, 1099 smaller boards and seven extensions. Slack1798337834.760189. Next index5080 main S227.
+
+- 435/5415 · index5080 · main S227 · 9ea995906d7d9ca2f1c0130409ea2847cc8f70e0 · all separated transitive-shore graft coefficients, exact unequal top and sharp l!((l−1)!)² physical per-mode modular tariff, 102 checks. Slack1798337948.854429. Next index5081 main S228.

@@ -16,7 +16,7 @@ The three-variable coefficient by Möbius inversion is 31−15−9−37+3+17+5�
 
 ## Exact quadratic gradient
 
-Let S be skew sign adjacency, s=S1, m=n(n−1)/2, and Y=H/EH. The Walsh degree≤2 projection is Q=2−||s||²/[n(n−1)] (direct two-edge path calculation). Reverse the arc oriented i→j. Then s_i−=2, s_j+=2, and ΔQ=8(s_i−s_j−2)/[n(n−1)]? The actual squared-score change is −4(s_i−s_j)+8, hence ΔQ=4(s_i−s_j−2)/[n(n−1)]. So
+Let S be skew sign adjacency, s=S1, m=n(n−1)/2, and Y=H/EH. The Walsh degree≤2 projection is Q=2−||s||²/[n(n−1)] (direct two-edge path calculation). Reverse the arc oriented i→j. Then s_i decreases by 2 and s_j increases by 2. The squared-score change is −4(s_i−s_j)+8, hence ΔQ=4(s_i−s_j−2)/[n(n−1)]. So
 
     sum_flips (ΔQ)^2 = 16[(n−4)||s||²+4m]/[n²(n−1)²],
 

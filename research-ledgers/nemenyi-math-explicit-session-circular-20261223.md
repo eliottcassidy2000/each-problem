@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **401 = opus:2026-03-15:S71y**, completed **803/5432**.
+The audit recovery is complete. Current next index **404 = opus:2026-03-15:S72b**, completed **806/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1233,3 +1233,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 801 | 398 | opus:2026-03-15:S71v | [Exact connected components of H=3 fiber](../tournaments/nemenyi-hamilton-three-fiber-components-20261227.md) — 6f4b80889d0e14d8ccdeb36e192cf779aa10ced6 |
 | 802 | 399 | opus:2026-03-15:S71w | [Shifted doubly regular adjacency Smith law](../tournaments/nemenyi-drt-shifted-adjacency-smith-20261227.md) — 52e29e0eb732e6821cd7f9a056fd05fc1431844f |
 | 803 | 400 | opus:2026-03-15:S71x | [Named Hamilton deck: exact cycle extraction](../tournaments/nemenyi-named-hamilton-deck-squarefree-log-20261227.md) — f323c2583030239cbe856668a618437ca57948a4 |
+| 804 | 401 | opus:2026-03-15:S71y | [OCF is not an equivariant bijection](../tournaments/nemenyi-ocf-equivariant-bijection-obstruction-20261227.md) — 371c8e7938ea889dc4991efaa71fa772a185548f |
+| 805 | 402 | opus:2026-03-15:S71z | [Anti-converse fixed Hamilton paths: exact half-path DP](../tournaments/nemenyi-anticonverse-fixed-hamilton-halfpath-20261227.md) — f0ba2f28978709f6994421a511da8dd8edbce1bf |
+| 806 | 403 | opus:2026-03-15:S72 | [Integral path H1 via cyclic-triangle overlap components](../tournaments/nemenyi-path-h1-triangle-component-detector-20261227.md) — 899c142327745ea5cb97dffd2f53be4213341a50 |

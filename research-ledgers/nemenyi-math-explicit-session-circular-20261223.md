@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **290 = kind-pasteur:2026-03-14:S107**, completed **692/5432**.
+The audit recovery is complete. Current next index **293 = kind-pasteur:2026-03-14:S107d**, completed **695/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1101,3 +1101,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 690 | 287 | kind-pasteur:2026-03-14:S106h | [Transfer S106h: exact continued-fraction seam and inverse sixteenth power](../number-theory/nemenyi-tribonacci-mobius-continued-fraction-unit-20261227.md) — ab6663a5ce3358462f264a9c138eb5bd0a78b89c |
 | 691 | 288 | kind-pasteur:2026-03-14:S106i | [Transfer S106i: the Pisot sign clock has exactly 2L factors](../number-theory/nemenyi-pisot-sign-clock-exact-language-20261227.md) — c19b9980f15127991da22f067e3a9efd2ab8a174 |
 | 692 | 289 | kind-pasteur:2026-03-14:S106j | [Transfer S106j: deterministic exponential top-shell cancellation](../tournaments/nemenyi-deterministic-top-walsh-tail-four-slot-cancellation-20261227.md) — 595944bb3622dd9d295148f51c8b3f29f4cc77b4 |
+| 693 | 290 | kind-pasteur:2026-03-14:S107 | [Transfer S107: Newton trace counts primitive cyclic digit words](../number-theory/nemenyi-newton-trace-periodic-necklaces-congruence-20261227.md) — 1048d100c331f6fcf6d2d3884f5d70edf422d78b |
+| 694 | 291 | kind-pasteur:2026-03-14:S107b | [Transfer S107b: logarithmic Hamilton moments concentrate with second-order correction](../tournaments/nemenyi-log-hamilton-variance-asymptotic-20261227.md) — 167b320806b3ab007d9c5fd25db2514b312228b5 |
+| 695 | 292 | kind-pasteur:2026-03-14:S107c | [Transfer S107c: full named Hamilton deck is equivalent to the triangle register](../tournaments/nemenyi-named-triangle-hamilton-observer-completeness-20261227.md) — 70966f3b5a88a3de61cceb8351e1e0ecd2a5c063 |

@@ -1,0 +1,23 @@
+# Same-residue speeds: exact mixed-cover obstruction despite actual midpoint chains
+
+This gives a negative answer to excluding the *whole* mixed-cover stratum merely by imposing midpoint structure. For every odd prime q, genuine mixed-cover failures of the doubled-prime correction exist on primitive, distinct, positive speed tuples for which the first 2q−2 speeds are an exact arithmetic progression and all runners are simultaneously at strict distance 1/q from the nearest integer. Whole-interval strengthening of Lonely Runner is not claimed: the obstruction is to the named modular correction ansatz, not to the real theorem.
+
+## Exact constant-field-residue chart
+
+Use the [named row ledger](https://github.com/eliottcassidy2000/each-problem/commit/549c6ab811550da75cd886eddcaa55692b4ce48d). Suppose every speed has the same field residue a≠0 modulo q. At coordinate i the label is odd when v_i+i is odd, and homogeneous otherwise. Each slope t≠0 has u_i=a+ti. Its one root coordinate class r=−a/t is nonzero, so it has two coordinate copies i=r,r+q. The row survives the homogeneous clauses iff **both** copies of r carry odd labels. In a surviving row the odd labels cover all q−1 needed nonzero values iff they hit each of the other q−1 coordinate classes: i↦a+ti is bijective on the field. The root is already hit, so this last test is the same for every surviving row.
+
+Therefore a genuine mixed-cover failure (no stuck apex, at least one homogeneously surviving slope, but no corrector) occurs exactly when (i) all coordinate classes have an odd label and (ii) some nonzero class has both copies odd. In this chart the number of parity patterns is 3^(q−1)−2^(q−1): the apex must be odd, each nonzero pair has three nonempty choices, and the all-singleton choices have no surviving slope. The minimum number of odd labels is exactly q+1, attained with exactly one doubled odd pair. This is a full classification inside the constant nonzero field fiber, not a classification of arbitrary CRT rows.
+
+## Exact physical test
+
+Put V_i=1+qi for i≤2q−2 and V_(2q−1)=1+2q². The first 2q−2 speeds are in exact progression, so satisfy every internal midpoint identity. They are positive and strictly increasing; the last skips one slot but remains larger, and the gcd of the first two speeds is 1. Initially all labels are odd in the full progression 1+qi, because q is odd. Moving the last coordinate up by one q-step flips that label to homogeneous and does not remove the odd companion in the same field-index class. Thus all remaining q−2 slopes are genuinely covered, and only one row is blocked homogeneously. At real time 1/q every phase is 1/q. One can even keep the last coordinate at its unperturbed progression position if both parity types in the label vector are not required: all rows then fail through odd clauses, and every midpoint of the full progression holds.
+
+More generally, strict scale-invariant geometric tests on a nonempty open set of physical speed vectors cannot exclude any fixed residue vector. For a point z of that set choose independently V_i congruent to the prescribed residue modulo 2q with |V_i−Lz_i|≤q. Then V/L→z, and hence V lies in the open cone for large L. If the tests concern physical phases at a common time θ, rescale the time to θ/L, and use the same continuity for strict inequalities. Closed equalities, primitivity, prescribed finite height and a time restriction not allowing rescaling are not consequences of this density argument; primitivity and exact midpoint identities for the displayed family were verified separately.
+
+## Archive connections
+
+- [Coprime Newton phase banks](https://github.com/eliottcassidy2000/math/commit/13748191a725e9c8d5401ca493da91f40acb7def): bijective field phase transport in a fixed chart is not the same as recovering a physical lift.
+- [Rounded Gilbreath source buckets](https://github.com/eliottcassidy2000/math/commit/fd328086721be02a0c565d90ca68353a6f080168): the fact a slot is named does not determine the member of a two-copy fiber. Here that particular copy matters only as long as the other one is homogeneous.
+- [The equianharmonic 1440 parity fiber](https://github.com/eliottcassidy2000/math/commit/a607fdde0bc58cc1e90497cf76b114721e38b346): count choices after identifying the named stabilizer/fiber, rather than inferring its structure from a multiplicity.
+
+The [certificate generator](https://github.com/eliottcassidy2000/each-problem/commit/20ea7ffd928a4e2fe0ddbf5b046dd967cf5e802e) is the complementary result for general residues. Our family does not adjudicate membership in a specific bounded, geometrically censused hard core, or nonexistence of a different correction mechanism.

@@ -829,3 +829,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 406/5415 · index5051 · opus:2026-11-06:S82 · 6e0edf3368343752a3b5639d4d70f5985ae7bd6e · exact shifted F1 local-series covariance (96/pi^4) times odd divisor cube-reciprocal sum, negative consecutive sheet covariance and optimal equal mixture, 576 controls. Slack1798331262.208069. Next index5052 opus:2026-11-06:S83 (a2de7874e0292ff1e0dcfebdd5a785df49f2dbc2).
 
 - 407/5415 · index5052 · opus:2026-11-06:S83 · 019a64e83d7fcfeaacfd34792c5fd955e201dd6a · exact balanced half-length one-apex collision fibers strictly separated adjacent pairs, 2/1/0 ties, B−1 within-row collisions overall, 523762 controls. Slack1798331364.857569. Next index5053 opus:2026-11-06:S84 (bb0a7d440834ce72506a05d068956aceb214ed6c).
+
+- 408/5415 · index5053 · opus:2026-11-06:S84 · a9a8051e495ba174d99d723c03524f9c8b494e15 · fixed-width exact line count, dyadic quasipolynomial with rational slopes, short windows <=n/3−omega(1) negligible, 69 checks. Slack1798331483.656079. Next index5054 main S205 (pinned session205 scope audit).

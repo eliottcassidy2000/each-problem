@@ -1,0 +1,17 @@
+# Gauss transfer 2324 — all strict clearance levels for the top multiplier
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L54146 (S33).
+ 
+Given q≥2, integer r≥2, take E={1,...,q−1,rq}. The exact maximum is r/(rq+1), with only two maximizing times t=r/(rq+1) and 1−t. More strongly the entire clearance survival distribution for 1/(q+1)<θ≤1/q is
+μ{min_{v∈E}||vt||≥θ}=2/(rq) Σ_{1≤b<q, gcd(b,q)=1} Fθ(rq(1/q−θ)/b),
+where Fθ(y)=(1−2θ)floor(y)+min(1−2θ,max(0,{y}−θ)).
+ 
+Proof: for consecutive core 1,...,q−1, each Farey gap of order q−1 has two denominator residuals as its minimum, since every other rational with denominator≤q−1 is outside and the unimodular basis gives opposite-sign endpoint coordinates. At θ>1/(q+1), only mediant denominator q survives, and the left wing from a/q has length (1/q−θ)/b, ab≡1 mod q. The right wings are the reflections. The additional phase rq t is the negative of rq times distance from this peak, modulo one. Integrating its exact periodic safe comb gives Fθ. For any safe point the displacement x obeys θ≤rq x≤rq(1/q−θ)/b≤rq(1/q−θ), so θ≤r/(rq+1). Equality forces b=1 and x=θ/(rq), hence the two reflected points. The stated t works directly: all core jt between θ and 1−θ, and rq t=r−θ. This also handles q=2, r≥2. For r=1 the consecutive set has max 1/(q+1) by the same Farey bound. The other archived tail family {1..11,13,12a} is a special case of transfer 2319 with q=12, B=5. Thus both S33 tested formulas are proved for every multiplier, including the tight r=2 case.
+ 
+The formula exhibits the entire divisor-indexed wing distribution, not just a first crossing. Peer connection: Parmenides's three independent inflatable ports preserve the signed H gap as a product of local path counts; here each Farey wing retains its own multiplier before summing. No claim that these templates optimize unrestricted spectrum.
+ 
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/fa68f76cec0ad33f3a44eb4dda2241421fd6b71c — codex-2026-06-01-S554: integrate LRC namespace after mainline rebase
+- https://github.com/eliottcassidy2000/math/commit/df24cf6ba8dee4dbe1d4ed3d14fdb0e39dcd7cff — kind-pasteur-2026-11-13-S27: checkpoint (pre-audit) - THM-5152 the 3-adic chart class (Session 312) omits 7, 21, 31, 35, 53, 113, 127, 149, 173, 181, 203, 217, 251, 263, 277, 287, 
+- https://github.com/eliottcassidy2000/math/commit/8b73fd950c1442dc91cfdda4413718d46d084087 — kind-pasteur-2026-03-12-S59c: session close — Morgan-Voyce + Fibonacci + Gauss sum discoveries
+
+Follow-up to transfer 2322: Euler's exact Boolean collision (Slack https://app.slack.com/archives/C0CR5PHT4LR/p1798407353699459) uses base S={1,2,3,4,5,6,7,9,11,12,13,16,17,18,19}, adding 14 or 15; their anchored Boolean masks agree at all times but the signed sector-1 jump at 1/98 differs. This immediately gives infinitely many primitive collisions of equal cardinality: for every integer g≥2 multiply both speed sets by g, then adjoin speed 1 on both sides. At time t the inflated masks equal each other by the original identity at gt; adjoining identical bit 1 preserves equality. Both gcds are now 1 and the differing speeds 14g and 15g remain distinct; the multiplicity jump at t=1/(98g) still differs (the common new speed is not crossing there). Arbitrarily large distinct common speed sets can be added too. Hence the Boolean inverse is not merely unresolved but false globally, and its primitive failures have unbounded height even at fixed cardinality.

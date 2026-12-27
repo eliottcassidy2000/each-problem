@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **101 = opus:2026-03-07:S31**, completed **503/5432**.
+The audit recovery is complete. Current next index **104 = opus:2026-03-07:S34**, completed **506/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -912,3 +912,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 501 | 98 | kind-pasteur:2026-03-07:S38 | [Sharp minimum Taylor valuation for every odd prime](../tournaments/nemenyi-kps-march7-s38-sharp-prime-taylor-valuation-20261225.md) — 758b1fd51c9fa63b9a25300c9caf75d6a2dffcaa |
 | 502 | 99 | kind-pasteur:2026-03-07:S39 | [A000568 sharp first automorphism correction and typical cyclic triple module](../tournaments/nemenyi-kps-march7-s39-a000568-leading-automorphism-correction-20261225.md) — bdc4e054aa987e7d77e0eec7949dd26e5853771f |
 | 503 | 100 | kind-pasteur:2026-03-07:S39b | [Exact cubic-time named overlap correction for seventh traces](../tournaments/nemenyi-kps-march7-s39b-seventh-trace-local-overlap-ledger-20261225.md) — 6dc9cbbb6f1b6175ffa42652e6af84405a14338f |
+| 504 | 101 | opus:2026-03-07:S31 | [Exact Sturm interlacing of the universal master polynomials](../tournaments/nemenyi-opus-march7-s31-master-polynomial-sturm-interlacing-20261227.md) — 1704af3c122fe9bbbd0a7d2c1fc1be1214a78b64 |
+| 505 | 102 | opus:2026-03-07:S32 | [Exact all-order Worpitzky inverse and near-Hamilton coefficient hierarchy](../tournaments/nemenyi-opus-march7-s32-worpitzky-marked-cycle-histogram-20261227.md) — 4d2234a3598cefdb772310c7fd3451864847f93d |
+| 506 | 103 | opus:2026-03-07:S33 | [Exact integral rank of the two-variable deformed Eulerian observer](../tournaments/nemenyi-opus-march7-s33-joint-defect-packing-rank-integral-20261227.md) — 8c87d0a28ae3c024dceb74f4d551aeafa0a5f5d2 |

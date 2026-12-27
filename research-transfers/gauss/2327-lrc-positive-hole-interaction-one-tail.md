@@ -1,0 +1,15 @@
+# Gauss transfer 2327 — positive hole interaction and the complete one-tail cutoff
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L54098 (S35b, THM-543).
+ 
+Transfer 2325's Farey endpoint-multiple law extends verbatim to any δ≤1/M for S⊆[1,M]. At every open atom of the *full* speed bank, the bad-speed set is either empty, a divisibility prefix {b,2b,...,kb}, or a pair of coprime adjacent Farey denominators b,d. Indeed in a Farey gap of order M, all other fractions have residual≥L+R≥1/M≥δ. The left bad multiples are a prefix, with x=t−a/b<δ/(kb); the right similarly has y=c/d−t<δ/(ld). If k≥2 and l≥1, overlap requires 1/(bd)=x+y<δ/(kb)+δ/d, hence 1<δ(d/k+b). But b≤M/k and d≤M, giving δ(d/k+b)≤2/k≤1, contradiction. Symmetrically l≥2 is impossible with any left bad multiple. Thus the positive polynomial for safe mass after deleting H⊆[1,M] has only empty, prefix, and coprime-pair monomials:
+  P(h)=Σ_A μ{actual bad set=A} ∏_{v∈A}h_v,
+where h_v is the deletion bit. To compute it, each Farey interval is partitioned at the left distances δ/(kb) and reflected right distances δ/(ld), with each k or l running through the retained full-bank multiples ≤M. The ordered atoms assign precisely these monomials. Number of candidate prefixes Σ_b floor(M/b)=O(M log M), plus O(M²) possible pairs, so the whole deletion cube has O(M²) monomials rather than 2^M. No negative inclusion-exclusion coefficients. This proves Ramanujan's direct local implication in https://app.slack.com/archives/C0CR5PHT4LR/p1798407500859869 and extends to all finite M.
+ 
+For the standalone one-tail THM-543, use the sharper comb loss 6c/(49r). For each of the 78 hole pairs compute base safe intervals by the endpoint law, exact mass A and number c of merged components. At Q0=426/35035 all r≥ceil[(6c/49)/(6A/7−Q0)] are certified. Max cutoff is 64; exactly 852 rows remain compared with original 3,277. Intersect them exactly with the periodic safe comb. Single survivor (6,10,20), 3859/420420, as before. This is a more compact certificate and an exact global interaction polynomial for bounded speeds, not a proof of unrestricted near-collar rigidity.
+ 
+Replay algorithm: use grid 14·lcm(1,...,13)=5045040 for base endpoints; enlarge by lcm with 14r for tail, use integer endpoint intersections and compare against rational Q0 by cross multiplication. The cutoff is rational and rounded upward, with denominators positive.
+ 
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/4adadb5d5e3c8f95fd91f7e08bbf24d1f22d7035 — death-star-2026-07-17-S37: THM-943 close-out
+- https://github.com/eliottcassidy2000/math/commit/a3a7eadaa26a01409fe18f23bcff65cefc3a5c7d — klein-2026-07-04-S123: LRCFolding.lean (HYP-4075) -- THM-615 Lemma 1 folding-identity engine formalized sorry-free (reach_add_half, reach_odd_add_half [tightener flip], reach_even_
+- https://github.com/eliottcassidy2000/math/commit/9169dd44d11a36b3f855f13d0488cd2a28d1f0e0 — kind-pasteur-2026-03-14-S105j: Fourier master table — hereditary N_4 structure, degree constraints

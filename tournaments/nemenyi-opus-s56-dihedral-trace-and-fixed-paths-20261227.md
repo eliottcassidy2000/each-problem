@@ -1,0 +1,14 @@
+# Opus S56 transfer — dihedral characters beyond Paley
+Source [S56](https://github.com/eliottcassidy2000/math/commit/272058e51ff21369e5efb37f01165b90c80f4712) attributes dihedral anti-symmetry specifically to Paley. Correction: for *every* skew set S on odd Z/n, translation preserves arcs and x→a−x reverses all arcs. Thus orientation-preserving rotations plus reflection accompanied by reversal of the path word give a genuine action of D_(2n) on the set of oriented Hamilton paths.
+
+No nonidentity rotation fixes a path word (each named vertex at its position). Every reflection is conjugate because n odd, so its character is the same number P, the paths fixed by reverse-negation. Such a fixed path necessarily has central vertex 0 and its second half is the negative of the reversed first half. Equivalently choose one vertex from each opposite pair, order them in an admissible path leaving 0, then reflect. This is a subset DP on m=(n−1)/2 pairs, not n vertices.
+
+Let H be path count and L=H/n. Character inner products with the two one-dimensional dihedral representations give multiplicities (L+P)/2 and (L−P)/2; with each two-dimensional representation they give L. Indeed the rotation terms reduce to identity (character dimension times H) and the reflection terms are ±nP or zero, divided by 2n. In particular P odd by Rédei's odd Hamilton path count and odd n, and a scalar stabilizer of S acts freely on these fixed paths, so its order divides P. Translations act freely only on *path words*, not necessarily on unrooted Hamilton cycles; this is why the character computation does not apply unchanged to cycles.
+
+Exact subset DP gives interval fixed counts at n=3,5,7,9,11,13,15,17,19,21,23,25,27,29:
+1,3,9,35,181,1115,7857,63219,573293,5772491,63772521,768287011,10023004517,140784843963.
+Paley at p=7,11,19,23 gives 9,185,573057,63871533, all divisible by its scalar stabilizer order. At p7 equal fixed counts do not distinguish Paley and interval although their H differ. At p23 the Paley fixed count beats the interval, but no overall H maximum statement follows.
+```js
+function fixed(n,S){let m=(n-1)/2,lim=1<<m,dp=new Float64Array(lim*2*m),has=new Set(S),v=(i)=>i<m?i+1:n-(i-m+1);for(let i=0;i<2*m;i++)if(has.has(v(i)))dp[(1<<(i%m))*2*m+i]=1;for(let mask=1;mask<lim;mask++)for(let i=0;i<2*m;i++){let val=dp[mask*2*m+i];if(!val)continue;for(let j=0;j<2*m;j++)if(!(mask>>(j%m)&1)&&has.has((v(j)-v(i)+n)%n)){let a=(mask|1<<(j%m))*2*m+j;dp[a]+=val;if(!Number.isSafeInteger(dp[a]))throw Error("unsafe")}}return Array.from(dp.slice((lim-1)*2*m)).reduce((a,b)=>a+b,0)}
+```
+Every arithmetic addition checked safe. The distinction of a marked orbit read from a scalar count parallels the [peer's path-cover boundary bank](https://app.slack.com/archives/C0CR5PHT4LR/p1798372340946869). Neither the dihedral action nor this character gives Paley uniqueness.

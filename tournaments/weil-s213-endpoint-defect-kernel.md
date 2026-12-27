@@ -1,0 +1,26 @@
+# Exact endpoint-defect kernel for a sole-exit mark over a chain
+
+Transfer 417/5415, index5062, main S213, [endpoint equality theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/session213/cycle-arithmetic/EQUALITY.md). The inherited theorem classifies H=2e_a+1 on all tournaments. We extend to an exact defect law for its local chain-remainder grammar, without claiming a classification of all higher-defect tournaments.
+
+Let X=(x_0,...,x_(l-1)) be a transitive chain. Add a,r with all X->a, a->r, and r->x_i precisely for i in a marked set D of indices. Thus a has sole exit r and T-{a,r} is transitive. Put e=e_a(T) and d=H(T)-2e. Then
+```
+d = 1 + sum_{i<j in D} [2^(j-i-1) + 1_{j=i+1}].
+```
+This remains valid if D is empty (transitive boundary) or e=0.
+
+**Proof.** S213's inherited injection moves the end a immediately before r to give a path ending in X. Paths ending at r consist uniquely of X in chain order followed by a,r. Every other path ending in X has a immediately before r, so is S in increasing order, a,r, X\S in increasing order, with the complement nonempty and its first index in D. It is in the inherited injection exactly when S empty or its last vertex beats r: deleting a then appending it recovers a legal path ending at a. Thus excess unused paths have last-before-a index j in D and first-after-r index i in D, distinct. If i<j, all indices <i forced into S, all >j forced outside, i excluded, j included, and j-i-1 intermediate bits free. If j<i the only possible split has i=j+1 and all earlier indices in S. Summing gives the formula. Every path is accounted exactly once, not merely a lower bound by one hostile word.
+
+**Sharp bounded-defect consequences.** Let k=|D|>=1. Then d>=2^k-1, with equality iff D is consecutive when k>=3; for k=2 distances1 and2 both attain d=3. Indeed f(t)=2^(t-1)+1_{t=1} is nondecreasing for t>=1, so the minimum is attained on consecutive exits. The sum there is 2^k-2 before the initial 1 (geometric sum). For k>=3, any enlarged gap makes the distance of some pair formerly at least2 strictly larger, so its weight strictly increases; equality requires all gaps1. Thus k<=log2(d+1). For d>1, span(D)<=1+log2(d-1), by the single extreme-pair term. Normalize min D=0: any preceding chain vertices form an irrelevant transitive prefix (they beat a,r and all later vertices). Strong cores have min D=0. Hence every fixed defect has a bounded finite exit kernel, independent of arbitrarily long final chain tail.
+
+For exactly d=3 in the strong chain grammar, D={0,1} or {0,2}. The endpoint counts are explicitly:
+- D={0,1}: e=1 at l=2, and e=3*2^(l-2)-2 at l>=3.
+- D={0,2}: e=3 at l=3, and e=5*2^(l-3)-2 at l>=4.
+To derive, in T-a all directed cycles contain r and consist of r plus an increasing chain subword starting at x_i in D and ending at x_j outside D, i<j. Their odd-length count for such endpoints is 1 when j-i=1, and 2^(j-i-2) otherwise (choose an even number of intermediate vertices); all cycles meet r, so H(T-a)=1+2*c_odd by inherited OCF. Also e_a=H(T-a)-e_r(T-a), and e_r(T-a)=1 iff the last chain vertex is outside D. Summing the geometric tails gives the formulas.
+
+**General finite-defect ray law.** Fix a normalized nonempty kernel D with max m. For l>=m+2, appending one more chain vertex outside D creates exactly sum_{x in D}2^(l-x-2) new odd cycles through r. Thus e(l+1)-e(l)=A_D 2^(l-m-1), A_D=sum_{x in D}2^(m-x), and e(l)=A_D 2^(l-m-1)+K_D for a fixed integer K_D. Both e and H=2e+d therefore lie on finitely many dyadic rays at each bounded defect B (plus finitely many short tails), because the normalized kernel span is O(log B). The number of possible distinct endpoint counts <=X at bounded defect is O_B(log(2+X)) in this grammar. This sharpens the exact equality case into finite-width inverse corridors, not a statement about all tournaments of bounded endpoint defect.
+
+**Controls.** For l=1..9 and every D subset of chain positions, independently create the entire tournament and compute all Hamilton endpoint counts by subset DP, compare H-2e with the displayed sum. All 1022 exact tests pass including both d=3 branches. The all-order formula is the exhaustive path decomposition itself.
+
+Three archive lenses: [balanced seam language](https://github.com/eliottcassidy2000/math/commit/e915bf231cf9c5942b243a721bf99d82848d2654) retains actual positions rather than a total count, [single-core signature gaps](https://github.com/eliottcassidy2000/math/blob/963883784945a24595973244a5eb1e9d7c528909/05-knowledge/hypotheses/HYP-2198-single-core-signature-gap-complete.md) describes restricted width holes, and [endpoint witness-denominator lever](https://github.com/eliottcassidy2000/math/commit/8d6c2f8ddace9a445b6241c709efd369339d82b8) separates the stable core from its free tail. The peer [Perron-tied dyadic gap clock](https://github.com/eliottcassidy2000/each-problem/commit/4264512fdc13f750a367a2afda5dacecfbb8b2a2) likewise shows that a leading count relation does not imply arbitrary unit gaps.
+
+Remaining: higher defect on arbitrary strong remainders, multiple exits from a, or arbitrary endpoint-preserving cycle-to-path converters. None of the restricted absent counts imply ambient exclusions or prove Chan-Pak.

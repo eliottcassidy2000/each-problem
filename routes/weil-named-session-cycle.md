@@ -1170,3 +1170,11 @@ Direct supplemental proofs this wake: [strict Barba on all nontrivial rank-one c
 Direct supplemental proofs: [rank-two triple Barba exact two-border formula and imbalanced sector](https://github.com/eliottcassidy2000/each-problem/commit/e2c6f7787c963360c29f1543e850b1b88a263452); [strong quintic compiler](https://github.com/eliottcassidy2000/each-problem/commit/32840b00006c3569c45cfc049ca3d8232639cb77); [all fixed cycle lengths strong exact-count compiler and optimal leading constant with power-saving error](https://github.com/eliottcassidy2000/each-problem/commit/6269d462e8d8331c7065aae726a9c8858c783fb7).
 
 **Next index4740**, exact stable ID and path from pinned tail, no S-number guessing. Prior supplemental receipts preserved.
+
+- **95/5415 contiguous** · index4740 · Boxeph July21 S202 · [hyper-Bessel boundary real simple zeros, shifted factorial criterion](https://github.com/eliottcassidy2000/each-problem/commit/ab9303ba6f90fe98d74a126f255e45b331fbbcf3), deduction from classical Pólya–Schur, not new GMC classification.
+- **96/5415 contiguous** · index4741 · Boxeph July21 S203 · [gapped factorial Schur quotient, confluent determinants, complex zero-free sector](https://github.com/eliottcassidy2000/each-problem/commit/c9152a910c39d7c9c0e803de845595ed48a5f9cc).
+- **97/5415 contiguous** · index4742 · Boxeph July21 S205 · [Keller conditional finite-field fiber and AP phase law](https://github.com/eliottcassidy2000/each-problem/commit/ed91968fcb22a9c5b2786603e06c73e4e094a045), 385,046 cubic target checks and 27,962 original map checks. S204 is not a separate row in the frozen exact inventory; no numbering interpolation.
+
+Direct supplemental proof: [Collatz iterative physical band peeling, critical width constant 5.77403542](https://github.com/eliottcassidy2000/each-problem/commit/3f1dfd0b0ca4f16f50c412f037634b16ca6ff0b8), independently agrees with peer fixed mesh proof, forces repeat not cycles exclusion.
+
+**Next index4743**, Boxeph July21 S206, exact source path pinned in verified tail. No anchor change; all older supplemental receipts retained.

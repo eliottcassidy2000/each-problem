@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **257 = kind-pasteur:2026-03-14:S89**, completed **659/5432**.
+The audit recovery is complete. Current next index **260 = kind-pasteur:2026-03-14:S92**, completed **662/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1068,3 +1068,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 657 | 254 | kind-pasteur:2026-03-14:S86 | [S86 negafibonacci parity and fixed-ratio grounded continuants](../tournaments/nemenyi-s86-grounded-ratio-polynomial-census-20261227.md) — bb67c8af1a762518d0c48d2fe9ed69d2d660d8c0 |
 | 658 | 255 | kind-pasteur:2026-03-14:S87 | [S87 exact three-strand Pascal joint p-adic support](../numeration/nemenyi-s87-pascal-three-strand-joint-carry-law-20261227.md) — ac31775a9bfee682bf2334b8375f4bc1a524c3e2 |
 | 659 | 256 | kind-pasteur:2026-03-14:S88 | [S88 correct Pascal-Fibonacci synchronization and exact last crossing](../numeration/nemenyi-s88-pascal-fibonacci-aperiodicity-20261227.md) — 63678702df80d4d325b4daa320b52e6774d7d3c0 |
+| 660 | 257 | kind-pasteur:2026-03-14:S89 | [S89 1729 as a marked Paley Hamilton count and sequence crossings](../tournaments/nemenyi-s89-paley-taxicab-marked-orbits-20261227.md) — c2e6ba50cb07064d82aabc2365f156f534f98fd8 |
+| 661 | 258 | kind-pasteur:2026-03-14:S90 | [S90 exact gcd clock of vertex-plus-triangle and triangular sequences](../numeration/nemenyi-s90-cubic-triangular-gcd-and-fibonacci-20261227.md) — 295847f7140e5f996414bfe7f82e075729df6d83 |
+| 662 | 259 | kind-pasteur:2026-03-14:S91 | [S91 explicit all-Mersenne and Fermat count families with optimal apex size](../tournaments/nemenyi-s91-all-mersenne-and-fermat-apex-20261227.md) — a8b368acc5b68a8a7f2fd89cce20deeb1f59164e |

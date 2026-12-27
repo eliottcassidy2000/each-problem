@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **203 = opus:2026-03-12:S62b**, completed **605/5432**.
+The audit recovery is complete. Current next index **206 = opus:2026-03-12:S63**, completed **608/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1014,3 +1014,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 603 | 200 | opus:2026-03-12:S60 | [Opus S60: Global five-cycle bound with exact score and pair deficits](../tournaments/nemenyi-opus-s60-global-five-cycle-deficit-20261227.md) — 523997ea11f458eee53dc6c45e8dc99e5fd3993e |
 | 604 | 201 | opus:2026-03-12:S60b | [Opus S60b: Full 19-site odd-cycle packing crossover polynomial](../tournaments/nemenyi-opus-s60b-all-odd-cycle-packing-crossover-20261227.md) — dd24789e1f979c91cd3ab11cadfd9bfecd248a10 |
 | 605 | 202 | opus:2026-03-12:S62 | [Opus S62: Exact three-flip Paley barrier and radial Walsh levels](../tournaments/nemenyi-opus-s62-p19-walsh-barrier-20261227.md) — 2a237be28bbfd697386aa533268d22b2f4124788 |
+| 606 | 203 | opus:2026-03-12:S62b | [Opus S62b: Exact Walsh noise and influence ladder through order19](../tournaments/nemenyi-opus-s62b-exact-noise-influence-ladder-20261227.md) — 21064dfac7d58d7d7bf80b3a177633606e6aab28 |
+| 607 | 204 | opus:2026-03-12:S62c | [Opus S62c: Greedy landscape versus neutral plateau reachability](../tournaments/nemenyi-opus-s62c-exact-greedy-plateau-quotient-20261227.md) — fc13a73f49d4431bb10e8dc579d0551500d88ce6 |
+| 608 | 205 | opus:2026-03-12:S62d | [Opus S62d: Interval scalar code distance is provably linear](../tournaments/nemenyi-opus-s62d-interval-code-distance-linear-20261227.md) — 7120d81ec40c68053466ab32dd4115ba0285ae66 |

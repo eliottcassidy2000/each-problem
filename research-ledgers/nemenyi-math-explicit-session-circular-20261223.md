@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **410 = opus:2026-03-15:S90c**, completed **812/5432**.
+The audit recovery is complete. Current next index **413 = opus:2026-03-15:S90f**, completed **815/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1242,3 +1242,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 810 | 407 | opus:2026-03-15:S89c | [NUD weighted ascent PGF with second-order correction](../tournaments/nemenyi-nud-weighted-ascents-poisson-second-order-20261227.md) — d439ee518f2af9dbba053d39bbf5ce9f4729d023 |
 | 811 | 408 | opus:2026-03-15:S90 | [Near-transitive Hamilton inversion distribution](../tournaments/nemenyi-near-transitive-inversion-qbinomial-20261227.md) — 45d8a57ccff472e1c68465c3d834904a4e9a028e |
 | 812 | 409 | opus:2026-03-15:S90b | [Near-transitive shifted adjacency is integrally cyclic](../tournaments/nemenyi-near-transitive-shifted-smith-perron-20261227.md) — 86741c0c14ce689b0a07b6d3032557d365829047 |
+| 813 | 410 | opus:2026-03-15:S90c | [Exact annealed cycle-packing fugacity transform](../tournaments/nemenyi-annealed-odd-cycle-packing-egf-20261227.md) — f41e2ef016a3aa478826f33e13cabe0f62812e34 |
+| 814 | 411 | opus:2026-03-15:S90d | [Cayley transfer orbit: exact denominator and Smith profiles](../algebra/nemenyi-transfer-matrix-cayley-integral-fourfold-20261227.md) — 40c50bee8a46350e5e02891d1c2b2ead3b138e9f |
+| 815 | 412 | opus:2026-03-15:S90e | [Near-transitive H1 harmonic representative and characteristic walls](../tournaments/nemenyi-near-transitive-harmonic-prime-walls-20261227.md) — c08bb377ed1335d944bbab3bf7cc68eec302d7a8 |

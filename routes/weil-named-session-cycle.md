@@ -1141,3 +1141,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 568/5415 · index5213 · S359 · [uniform multi-seam cubic Smith ladder](https://github.com/eliottcassidy2000/each-problem/commit/9f8b3683e10e924d2eda5c5c05a7038dfd78db66) · controlled s marked shifts and corner resonance triangle, 3,132 general plus 1,472 third-seam checks. Next index5214 S360.
 
 - 569/5415 · index5214 · S360 · [conditioned nilpotency and exceptional-prime limit](https://github.com/eliottcassidy2000/each-problem/commit/c8c54d3b729bfd3d232516f6be76955ac7c270f9) · discrete conditional law, independent limiting exceptional correction, sharp moment cutoffs. Next index5215 S361.
+
+- 570/5415 · index5215 · S361 · [successive nonscalar palette Smith layers](https://github.com/eliottcassidy2000/each-problem/commit/ffb5634cb155a9ceade5bfb19d7769b908240837) · ordinary integral chains through w<p² and identity square-zero layers through 2p−2; 328 checks. Next index5216 S362.

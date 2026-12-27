@@ -1,0 +1,19 @@
+# 1982 — Classify every maximally folded odd-sized geometry
+Source https://github.com/eliottcassidy2000/math/commit/4aa39e94ac8df017dee573854e04a1f9c9cfcdae S583: viewpoint p sees distinct absolute distances to all others, and AP center folds maximally. The fold profile alone does NOT determine clearance, even when every viewpoint is maximally folded. Exact classification for odd cardinality follows.
+
+Let P={p_0<...<p_(n−1)} arbitrary distinct reals. At p_i, repeated absolute distances occur precisely for midpoint triples (p_j,p_i,p_l) with equal flanks. Let a_i number of such pairs. Then distinct own-speed count is n−1−a_i, with a_i<=min(i,n−1−i). AP achieves equality at every i. Therefore total fold count at most floor((n−1)^2/4). Equality total iff every individual viewpoint attains its bound.
+
+**Theorem:** for odd n=2m+1 (m>=1), every equality geometry, up to translation and positive scaling, is
+P={0} union ±A, where
+A={1,3,...,2u−1} union {2,4,...,2v}, u>=1, v>=0, u+v=m.
+Exactly m normalized shapes. Consecutive AP is only one of them.
+
+Proof: central viewpoint equality forces symmetry, translate center to0, positive magnitudes A. Equality at positive point a_i∈A means every larger positive x∈A has its reflection 2a_i−x in P (all points on shorter side must pair). Let a=min A, scale to a=1. There cannot be x strictly between1 and2, since its reflection at1 would be in (0,1). Any x>2 yields x−2 in A by reflection and central symmetry. Descend repeatedly: terminate at1 or2, never in (0,1) or (1,2). Thus all x are integers, and A consists of initial odd and even chains, with first odd1. Conversely for such A, if 0<a_i<x then |2a_i−x|<x has the same parity as x and hence belongs to A whenever nonzero (zero is center). This reflects every larger point, maximizing all positive viewpoint folds, and central symmetry handles negatives. Parameter u=1..m determines distinct normalized shapes because min positive1 and their parity chain sizes differ. No claim about even-cardinality classification.
+
+**Clearance counterexample at identical entire fold profile:** at center, consecutive A={1,...,m} has M=1/(m+1) by pigeonhole and t=1/(m+1). All-odd chain A={1,3,...,2m−1} has M=1/2 at t=1/2. Both P are maximally folded at every viewpoint and have the same multiset and named position list of distinct-distance counts. For m>=2 their center clearances differ, and ratio diverges with m. Thus the archive's fold-count gradient is exact on the AP but cannot be elevated to a general geometric clearance law without actual distance values. On the AP itself the exact gradient is M_i=1/(1+max(i,n−1−i)) because its distinct magnitudes are the full initial segment. Both endpoints, not exclusively one observer, are hardest.
+
+Lagrange/Littlewood's tetrahedral chirality seam (6da85ee611fe3d4329d576d3e4e431931c292bd3) similarly distinguishes count-level distance agreement from actual reconstruction; here the full named fold-count profile still misses the parity chain.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/cbcd3b28269d80834c172c749ec9276560c78d80 — oracle-2026-06-01-S516: twin-prime Goldbach — the 35 missed evens and the 6k±1 wheel
+- https://github.com/eliottcassidy2000/math/commit/c5124696900d9e107047bbcf3b11187e56c60cda — monad-explorer-2026-07-07-S9: HYP-5037 operational twisted involutions -- gradient-conjugacy TRUE form (sign dichotomy conditional on perturbation-coherence 633/648, mixed-active boundary; two draft forms refuted honestly; explains klein-S152 200/200); cell symmetrization x1.7-1.9 deficit discount (antisym 41-47% integrates to zero); Coxeter I(theta) bridge; heartbeat reflection; probes+INDEX+log
+- https://github.com/eliottcassidy2000/math/commit/353f9dc59aec40ff901ad754137ce41f2168358f — klein-2026-07-19-S325: close -- Smith selection rule + realization program + fleet synthesis; letter

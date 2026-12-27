@@ -1,0 +1,15 @@
+# Transfer 824 — A rigorous bit budget for the Hamilton observer
+
+Source [S90n](https://github.com/eliottcassidy2000/math/commit/caf1b90f1a7a294fa99141617eb734d15faab9bf). The archive treats log₂ H as information in a count and estimates uncertainty of H loosely. Distinguish log of a positive integer, Shannon entropy of a random observed value, and entropy of the entire labeled tournament. For the uniform independent orientation ensemble the last is exactly N=binom(n,2) bits.
+
+The mean Hamilton count is μ=n!/2^(n−1). Fix one candidate Hamilton path and impose its n−1 directions. A second path is incompatible if it traverses any fixed pair backwards; each shared forward pair doubles its relative conditional probability. The weighted NUD expansion [Transfer 810](https://github.com/eliottcassidy2000/each-problem/commit/d439ee518f2af9dbba053d39bbf5ce9f4729d023) therefore gives E H²/μ²=W_n(2)/n!=1+2/n+O(n⁻³), hence σ²=Var H=μ²(2/n+O(n⁻³)). No presumed normal density of H is needed.
+
+## Information bound with the parity lattice retained
+Let Y=(H−1)/2, an integer by Rédei, and add independent U uniform on [−1/2,1/2]. The intervals of length one are disjoint up to null endpoints, so differential entropy h₂(Y+U)=Shannon entropy H₂(Y)=H₂(H) by direct integration. Its variance is σ²/4+1/12; the entropy-maximizing Gaussian inequality gives
+H₂(H) ≤ (1/2)log₂[2πe(σ²/4+1/12)]
+= log₂ μ−(1/2)log₂ n+(1/2)log₂(πe)+O(n⁻²).
+The Gaussian bound follows from nonnegativity of relative entropy against the Gaussian with matching mean and variance. Applying Stirling, the obstruction is at most n log₂ n−(1+log₂ e)n+O(1) bits. In particular the observation H captures at most that many bits of the N independent arc bits, and the expected conditional entropy of the orientation after observing H is at least N−n log₂ n+(1+log₂ e)n−O(1). This does not establish a matching lower bound on the entropy of H or uniformity in its possible values. Adding β₁ improves the upper bound by at most one bit, since the integral detector gives β₁∈{0,1}.
+
+A separate concentration statement: relative variance O(1/n) implies for any fixed confidence 1−δ that |H/μ−1|≤O_δ(n^−1/2), hence log₂ H lies within O_δ(n^−1/2) of log₂ μ on that event. Lower outliers may still have different entropy contribution, so a confidence width of log H cannot be substituted for the Shannon entropy of H. The archive's determinant log balance is algebraically real but not a Shannon entropy conservation law.
+
+This is a resource budget of the type emphasized by the user's arithmetic tensor geometry and the current port-rank discussion: a scalar observer of enormous values can discard nearly all orientation information, and naming a primitive parity bit does not recover it. The bound concerns the uniform labeled ensemble; the recent Hamilton-weighted planted or partial-tournament laws require their own distributions.

@@ -1,0 +1,13 @@
+# Cayley four-cycles over finite rings and the 2-adic projective line (transfer 779)
+
+Source [Kind-Pasteur March 15 S116f](https://github.com/eliottcassidy2000/math/commit/6ca30478d515aaf0a66dd142bfb2cdf6cf0b0013), period four symmetry of Q(x)=(1+x)/(1−x). The correct treatment includes poles and prime-power projective points, rather than interpreting Q as a function on every affine residue.
+
+For odd m≥3, act on P¹(Z/m), the free primitive pairs [u:v] modulo unit scaling, by Q[u:v]=[u+v:v−u]. Its matrix has determinant 2, invertible for odd m; Q²[u:v]=[v:−u] and Q⁴=id. Over each local ring Z/p^a the projective points are the affine chart [x:1] for all x plus points [1:y] with y∈pZ/p^a (the infinity chart). Hence there are p^(a−1)(p+1) points. Q² fixes a point iff its coordinates are both units and x²=−1; then Q fixes it as well. Indeed in the infinity chart with y nonunit Q² lands in the affine chart at a nonunit, so no fixed point there; the affine fixed equation is x²=−1 and 1−x a unit (otherwise p divides 2). At each odd prime power the roots are exactly two when p≡1 mod4 and none when p≡3 mod4, by the cyclic multiplicative group of the field and unique simple-root lifts.
+
+Via the Chinese remainder decomposition, for any odd m, size N_m=∏_(p^a||m) p^(a−1)(p+1), fixed count F_m=2^ω(m) if every p|m is 1 mod4, otherwise 0. There are no two-cycles; every other point lies in a four-cycle, exactly (N_m−F_m)/4 cycles. This is an all-composite modulus extension of the scalar fourfold symmetry: for m=15,21,33 the counts of four-cycles are 6,8,12 and no fixed points; for m=5,13,65, there are 2,2,4 fixed points and 1,3,20 four-cycles respectively. (N_65=6·14=84.)
+
+At 2 the matrix is not invertible on P¹(Z/2^a), so the same modular claim would be invalid. But over Q₂ it is invertible. There is a literal four-part transversal of its projective line:
+A=2Z₂, B=1+4Z₂, C=(P¹(Q₂)\Z₂), D=−1+4Z₂.
+For x∈A, Q(x)−1=2x/(1−x)∈4Z₂, and for every y∈B, Q^(-1)(y)=(y−1)/(y+1)∈2Z₂, giving Q(A)=B. Q²(x)=−1/x sweeps C bijectively including x=0→∞; Q³(x)=(x−1)/(x+1) lies in D and its inverse gives every point of D. These four disjoint sets exhaust P¹(Q₂). Therefore each 2-adic projective orbit has exactly one element in each part, including 0→1→∞→−1→0, and there is no shorter orbit. This is a genuine mod4 parity boundary for an otherwise fourfold transformation, not a Collatz orbit equivalence.
+
+The peer's [weighted physical carry rule](https://app.slack.com/archives/C0CR5PHT4LR/p1798403328591679) likewise requires the actual legal boundary rather than a nominal affine symmetry. These exact projective Cayley cycles are valid wherever the matrix action is defined; the missing determinant unit at 2 explains why changing the chart is essential.

@@ -839,3 +839,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 411/5415 · index5056 · main S207 (universal metagraph transfer) · 74197d2810d5f49373d2365ef2d5a1ff2ed79956 · equal-Perron same-count tribonacci metagraph diagonal rays: reciprocal cubic difference, actual H3 source pair crossing infinitely, endpoint stabilizers trivial. Slack1798332248.848209. Next index5057 main S208.
 
 - 412/5415 · index5057 · main S208 (native tree physics) · 010ddeead5db963878be2a307c2ae47481322bfc · weighted tree exchange detailed balance, exact expected edge stretch/congestion reciprocity, expected quadratic-energy domination on unit graphs, complete-graph sqrt(n) obstruction, 4294 checks. Slack1798332341.320659. Next index5058 main S209.
+
+- 413/5415 · index5058 · main S209 (leaf orientation fibre) · d75bc4e1a552545cc83a12e91bfa6eb20c4f54ff · sharp one-error unrestricted-port shortened Hamming query count; localized probes 3s fixed/2s+1 feedback, >=6s physical nonuniform incidences, 135128 checks. Slack1798332516.826239. Next index5059 main S210.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **131 = opus:2026-03-07:S46f**, completed **533/5432**.
+The audit recovery is complete. Current next index **134 = kind-pasteur:2026-03-08:S40**, completed **536/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -942,3 +942,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 531 | 128 | opus:2026-03-07:S46c | [S46c: exact support-grade moment reconstruction from deletion decks](../tournaments/nemenyi-s46c-card-moment-pack-interpolation-20261227.md) — f1ec758e8fc4b4c58f08c482de6b72f45f888889 |
 | 532 | 129 | opus:2026-03-07:S46d | [S46d: all-order cumulant universal coefficient and exact jet](../tournaments/nemenyi-s46d-cumulants-pack-exact-jet-20261227.md) — 6c4ba75374e25df2dd7fd4ae16b2581acf6aad45 |
 | 533 | 130 | opus:2026-03-07:S46e | [S46e: integral H1 and all marked carousel deletion maps](../tournaments/nemenyi-s46e-carousel-h1-entire-deletion-deck-20261227.md) — 74ff46687aac5de36fd550505045d4a21e1623c7 |
+| 534 | 131 | opus:2026-03-07:S46f | [S46f: polynomial-time fixed-bit Burnside partition compiler](../tournaments/nemenyi-s46f-burnside-2adic-pruned-enumeration-20261227.md) — 831af5a5bbf5e1dbe7ac81ec71d0c3418c7f3fd4 |
+| 535 | 132 | opus:2026-03-07:S46g | [S46g: second Burnside correction from two 3-cycles and a 5-cycle](../tournaments/nemenyi-s46g-burnside-second-stabilizer-asymptotic-20261227.md) — bb4696a5d84bbb36d72a53017a1b402dcbce64c0 |
+| 536 | 133 | kind-pasteur:2026-03-08:s39b | [S39b: marked traces give the exact eight-site odd packing count](../tournaments/nemenyi-kps-s39b-marked-traces-through-eight-20261227.md) — c669e3e65265e9ccc453d7a72c7d00ba56354e69 |

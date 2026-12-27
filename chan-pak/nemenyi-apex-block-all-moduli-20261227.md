@@ -1,0 +1,25 @@
+# Transfer 634 — S64: all-modulus universality by separated apex blocks
+
+[Archived S64](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151) tested that no modular obstruction explains missing Hamilton counts. The following explicitly proves modular universality at **every modulus**, using actual strongly connected boards rather than admissible polynomial coefficients.
+
+Take a transitive chain of J sites indexed 0,..,J-1, with a new apex r. Mark source positions S where r points to the chain, all others point into r. Every odd directed cycle contains r (hence no disjoint pair). A cycle uses first chain site i in S and last j not in S, i<j. The intervening chosen sites must have even cardinality. Thus its total count is
+`c(S)=sum_(i<j,i in S,j notin S) w(j-i), w(1)=1, w(d)=2^(d-2) for d>=2,`
+and the odd-cycle packing identity gives H=1+2c(S). If there is a trailing unused site, equivalently c(S)=sum_(i in S)2^(J-i-2)-sum_(i<j in S)w(j-i). We enforce a long trailing zero guard so all exponents are nonnegative.
+
+Given a modulus L for c, write L=2^s M with M odd, let p be the multiplicative order of 2 modulo M (p=1 if M=1). Construct two equal-length blocks U,V of length J divisible by p. Put M source pairs in each, with the first coordinate of every pair at phase 0 modulo p and the second at phase 1; all pairs separated by at least s+3. In U the first pair is adjacent; in V move its second member a positive multiple of p to the right, far enough that its separation is >=s+2, without changing relative order or interfering with another pair. Keep all other pairs identical and reserve a trailing guard of >=s+2 zeros in both. The first pair begins at position 0.
+
+Modulo M, both weighted source sums sum 2^i and sum 2^-i vanish: each is M repetitions of the same two phases. Weighted sink sum also vanishes since J is a multiple of p and sum over all positions=2^J-1. For concatenated such blocks every cross-block contribution to c is zero modulo M by separating the two powers 2^(j-i-2). It is zero modulo 2^s by the trailing guard. Thus c is additive modulo L across any number of these actual physical blocks.
+
+Within blocks, moving the second source of the first adjacent pair changes no phase or relative ordering. Modulo M, the only change in the subtraction formula is the affected pair weight from 1 to 1/2; hence c(V)-c(U)=1/2 modulo M. Modulo 2^s, all long pair interactions and tail powers vanish; the same modification removes a subtraction of 1, giving c(V)-c(U)=1. So delta is a unit modulo L.
+
+Concatenate exactly L-1 blocks, with j blocks V and the rest U. Then their c values run through a complete residue system modulo L as j=0,...,L-1. The tournament is strong because its apex reaches the first chain site and is reached from the last, and every chain site is on the resulting directed spanning cycle. All cycles share the apex, so no hidden higher pack correction. For arbitrary modulus q of H, use L=q/gcd(q,2); every residue of the form 1+2c is attained. This proves the absence of any congruence obstruction other than parity, NOT that each exact odd integer is attained. Size is polynomial in L using p<=M and the explicit spacings, and enormous compared with the target modulus.
+
+Exact modular checks for all L=2,...,150 (149 checks), with representative data:
+```json
+[{"L":2,"J":18,"a":1,"b":0,"delta":1},{"L":3,"J":40,"a":0,"b":2,"delta":2},{"L":4,"J":22,"a":3,"b":0,"delta":1},{"L":5,"J":64,"a":0,"b":3,"delta":3},{"L":6,"J":48,"a":3,"b":2,"delta":5},{"L":7,"J":90,"a":0,"b":4,"delta":4},{"L":8,"J":26,"a":7,"b":0,"delta":1},{"L":9,"J":168,"a":0,"b":5,"delta":5},{"L":10,"J":88,"a":5,"b":8,"delta":3},{"L":12,"J":60,"a":9,"b":2,"delta":5},{"L":16,"J":30,"a":15,"b":0,"delta":1},{"L":21,"J":384,"a":0,"b":11,"delta":11},{"L":63,"J":1140,"a":0,"b":32,"delta":32},{"L":72,"J":228,"a":63,"b":32,"delta":41},{"L":99,"J":8940,"a":0,"b":50,"delta":50},{"L":150,"J":4520,"a":75,"b":38,"delta":113}]
+```
+Replay for explicit block sizes:
+```js
+function universal(L){let v=L,s=0;while(v%2===0){s++;v/=2}let M=v,p=1;if(M>1){let x=2%M;while(x!==1){x=2*x%M;p++}}let D=p*Math.ceil((s+3)/p),step=2*D+p*Math.ceil((s+4)/p),J=p*Math.ceil((M*step+s+4)/p),A=[],B=[];for(let j=0;j<M;j++){let z=j*step;A.push(z,z+1);B.push(z,z+1+(j===0?D:0))}let mod=x=>((x%BigInt(L))+BigInt(L))%BigInt(L);function pow(k){let a=2n,b=1n;while(k){if(k%2)b=mod(b*a);a=mod(a*a);k=Math.floor(k/2)}return b}function c(S){let t=0n;for(let i of S)t=mod(t+pow(J-i-2));for(let k=0;k<S.length;k++)for(let j=k+1;j<S.length;j++){let d=S[j]-S[k];t=mod(t-(d===1?1n:pow(d-2)))}return t}let a=Number(c(A)),b=Number(c(B)),delta=Number(mod(BigInt(b-a)));return{L,M,s,p,D,step,J,A,B,a,b,delta}}
+```
+This is the arithmetic complement to the current palindromic collar: independent modular block choices retain physical additivity **modulo L** by vanishing weighted boundary sums. Exact integer cross terms have not been canceled; replacing congruences by equalities is the unresolved absolute-capacity problem.

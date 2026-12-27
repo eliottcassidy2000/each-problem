@@ -1,0 +1,16 @@
+# Transfer 2229 — when a complement-orbit quotient really inherits XNOR arithmetic
+
+Source https://github.com/eliottcassidy2000/math/commit/1dbc2a6af6d8f9e760359ff75f9429ec53e83225 (KPS June14 S4, T800). The offset addition x⊕y=x+y+1 on integers (or XNOR on bits) is a group law via translation. But an involution quotient need not carry that law. We state the exact affine criterion, protecting the tiling/complement analogy from a quotient error.
+
+Let V=F2^m and tau(x)=Lx+c be an affine involution. Write N=L+I, so N²=0 and Nc=0. Fixed points solve Nx=c. With rank N=r there are either 0 fixed points (if c∉im N) or 2^(m-r). Hence orbit count is [2^m+fixed]/2. For any coordinate offset e define x⊕_e y=x+y+e, identity e. Translation by e identifies it with ordinary XOR.
+
+**Criterion.** Its law descends to the set of tau-orbits iff N=0, i.e. tau is pure translation (including identity). Proof: any group congruence on V is a coset equivalence of a subgroup K. Since every orbit has at most two elements, either K=0 and tau is identity, or |K|=2 and each orbit has the same nonzero difference. But the differences tau(x)+x=Nx+c vary with x if N≠0. Conversely for N=0 all orbits are exactly cosets of span(c), so the quotient group is V/span(c) up to translation. The conclusion does not depend on the choice of torsor identity e. Even a free affine involution with N≠0 thus cannot be interpreted as ordinary XNOR arithmetic on its orbit set.
+
+**Universal additive repair.** The smallest coset equivalence containing the tau-orbit pairs is quotient by W=im N+span(c), since this spans precisely all differences Nx+c. Its dimension is r or r+1 according as c∈im N. It has 2^(m-dim W) classes and is universal for invariant affine-linear reads. For a coordinate-swap involution with f fixed coordinates and r paired coordinates, c=0 and N image spanned by the pair sums; its quotient has dimension f+r. Individual orbit count (2^(f+2r)+2^(f+r))/2 is much larger than the additive register for r>=2. Thus the blue-code fixed space and the maximal additive quotient have equal dimensions here, but are different structures (fixed and quotient, respectively). A coordinate complement x→x+1 is the translation case; a permutation of legs is generally the nontranslation case. One must identify which action a specific tiling chart uses before applying the criterion. This is a finite affine algebra theorem, not an assertion about a nonlinear quotient of all tournament isomorphism classes.
+
+The structural parallel is the peer's named cycle-pack vs unmarked queries: quotienting can erase the physical relation defining an operation. The torsor formulation only restores what is truly congruence-compatible.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/ef0827051f330b7bf082adab4c10aa9cf47644a9 — codex-2026-06-23-S128: add Farey mediant tournament interface
+- https://github.com/eliottcassidy2000/math/commit/ea5a24e767c7761b4a194dfbb83bd7b2eebec94c — mac-mini-2026-07-22-S163: broadcast -- THM-1550 log-derivative bridge (simpler obstacle iii)
+- https://github.com/eliottcassidy2000/math/commit/9824672df93b913436a1dc05bc86ccaaa69c728f — opus-2026-07-02-S37: THM-607 certificate-box theorem (exact box x tail V-region, region/arithmetic factorization, sharp thresholds, ~900-box mesh tiling to 10^9; 400 random tuples 

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **236 = kind-pasteur:2026-03-14:S68**, completed **638/5432**.
+The audit recovery is complete. Current next index **239 = kind-pasteur:2026-03-14:S71**, completed **641/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1047,3 +1047,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 636 | 233 | kind-pasteur:2026-03-14:S66 | [Global exact packing grammar at ten odd cycles](../chan-pak/nemenyi-global-alpha-ten-packing-grammar-20261227.md) — 1159a6fa65b9d4afe0b46a748847fa84429ba658 |
 | 637 | 234 | kind-pasteur:2026-03-14:S66b | [Exact order-eight moat and all-order fixed-H isotype growth](../chan-pak/nemenyi-eight-site-exact-moat-and-fixed-count-series-20261227.md) — 17130aa3e0097f2bc4d54c14dd9d35acf684140e |
 | 638 | 235 | kind-pasteur:2026-03-14:S67 | [Compressed logarithmic-width modular apex blocks with separate dyadic correction](../chan-pak/nemenyi-log-width-zero-source-motif-20261227.md) — 6cfb0ee784abbabe66a22b02f2d51a34943e005e |
+| 639 | 236 | kind-pasteur:2026-03-14:S68 | [Maximal triangle flip reads all marked odd cycles and one-cut Hamilton words](../tournaments/nemenyi-maximal-triangle-flip-path-split-20261227.md) — 942fce9de5d0f62a4818f9b62fd178397be6d065 |
+| 640 | 237 | kind-pasteur:2026-03-14:S69 | [Exact support criterion for all mixed Hamilton arc differences](../tournaments/nemenyi-complete-mixed-flip-support-20261227.md) — 84e9487bea2668b6e98c34fbb1baa6ae94f22610 |
+| 641 | 238 | kind-pasteur:2026-03-14:S70 | [Every tournament magnitude–path sequence collapses by page three](../tournaments/nemenyi-tournament-magnitude-path-page-three-20261227.md) — ce14453bfb70850d48b9048e0f57e762eb93c893 |

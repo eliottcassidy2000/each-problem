@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **188 = kind-pasteur:2026-03-12:S56**, completed **590/5432**.
+The audit recovery is complete. Current next index **191 = kind-pasteur:2026-03-12:S57**, completed **593/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -999,3 +999,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 588 | 185 | kind-pasteur:2026-03-10:S54 | [Exact integer sparse Paley19 degree-six rank and root-step quadratic presentation](../tournaments/nemenyi-t19-sparse-unit-root-rank-20261227.md) — 7530e516211ecee7d12cccc104933f3c432243c9 |
 | 589 | 186 | opus:2026-03-10:S59 | [A 13-term regular H3 generator and 19-term relative filling](../tournaments/nemenyi-explicit-regular-h3-relative-filling-20261227.md) — ce3ee9cc3a43de3c2a9d81e5c8e71c3fa9e934ec |
 | 590 | 187 | kind-pasteur:2026-03-12:S55 | [Satake cyclotomic NDR tournament loses to interval at order thirteen](../tournaments/nemenyi-satake-cyclotomic-hamilton-counterexample-20261227.md) — fc2d0fc00c11966bd970aade067fbc9c484a578d |
+| 591 | 188 | kind-pasteur:2026-03-12:S56 | [S56: Hamilton endpoint ledger separates path and cycle extrema](../tournaments/nemenyi-s56-hamilton-endpoint-cycle-separation-20261227.md) — 91551ce065755566574786fa300cd620fbe30c26 |
+| 592 | 189 | kind-pasteur:2026-03-12:S56b | [S56b: One cyclotomic spectral value determines the multiplier class](../tournaments/nemenyi-s56b-prime-spectrum-stabilizer-ladder-20261227.md) — be3f0980a550124a134bb7601239292062266c6f |
+| 593 | 190 | kind-pasteur:2026-03-12:S56c | [S56c: Exact Paley–interval energy and five-cycle gap](../tournaments/nemenyi-s56c-energy-five-cycle-law-20261227.md) — f77fab271f3eded636d568c03227d309d87f6381 |

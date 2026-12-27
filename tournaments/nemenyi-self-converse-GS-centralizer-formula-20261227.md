@@ -1,0 +1,15 @@
+# Self-converse GS classification and centralizer formula
+
+Archive transfer 649, kind-pasteur:2026-03-14:S78: [source](https://github.com/eliottcassidy2000/math/commit/6452ad8b92171158d8a769947d59168aabb8f42a). S78 observed GS>0 iff self-converse and sought the anti-automorphism ratio. S78's n!/tiling-count calculation is not the automorphism order: tiling counts already impose a named Hamilton backbone. The following is the all-order exact formula.
+
+Let G=Aut(T). Every automorphism has odd order: any even-order element has an involutory power swapping a pair of vertices, incompatible with their directed arc. By Cauchy's theorem |G| is odd. If T is self-converse, its anti-automorphisms form a nonempty coset. Any anti-automorphism a has a²∈G of odd order r, and a^r is an anti-involution τ. Any two such involutions τ,σ are conjugate by G: g=στ∈G has odd order, τgτ=g^−1, and choose 2j≡1 mod ord(g) to get g^j τ g^−j=σ. An anti-involution fixes at most one vertex (two fixed vertices would contradict reversal of their arc), so its fixed-point count is n mod 2.
+
+Define P(τ) to be the number of directed Hamilton words v_1,...,v_n satisfying τ(v_i)=v_{n+1−i}. Such words always exist. For odd order choose the member of each swapped pair beating the fixed middle vertex c. Choose any directed Hamilton word on these representatives (Rédei existence), then c, then the reversed τ-image: both middle arcs and all mirrored arcs are directed correctly. For even order choose from every swapped pair the member beating its mate, order them along any Hamilton path, and follow by their reversed mates; the middle arc is correct. More generally P(τ) counts all pair-transversal directed half-words whose last vertex beats c (odd) or its own mate (even); no need to restrict earlier vertices to the chosen side. A mask over pairs and terminal choice gives exact subset DP.
+
+Every GS tiling is a labeling of T along a Hamilton word symmetric under some anti-involution; the word determines that anti-involution uniquely. The total number of pairs (anti-involution, symmetric path) is (|G|/|C_G(τ)|)P(τ). The automorphism action on Hamilton words is free (fixing a complete word fixes every vertex). Therefore the exact class count is
+
+GS(T)=P(τ)/|C_G(τ)|.
+
+For a non-self-converse class it is zero. Moreover P(τ) is odd: the involution of all Hamilton words P↦τ(reverse P) has P(τ) fixed words, and the total H is odd by Rédei. The centralizer order is odd, hence each self-converse class has an odd positive count of GS tilings. This establishes the archival proposed iff and ratio at all orders without assuming that every anti-automorphism is an involution.
+
+Replayed exact isomorphism enumeration through n=8; self-converse counts at n=2,...,8 are 1,2,2,8,12,88,176; summed GS counts are 1,2,4,16,64,512,4096, matching the orbit product. For every self-converse founder the anti-involution count times its centralizer size equals |Aut| and the P/centralizer quotient is odd. This provides a per-class witness and ties back to the peer's exact mirrored SCC-fiber count: symmetric words preserve the named middle, not just the class size. Replay in transfer 650.

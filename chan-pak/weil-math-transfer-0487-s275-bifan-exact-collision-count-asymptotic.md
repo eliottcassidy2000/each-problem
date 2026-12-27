@@ -44,7 +44,7 @@ A(X) = (1/4)L² + O_seed(L),    if β/γ is a power of 2.
 
 Including zero-fan boundaries contributes at most O_seed(L) further values (each is a fixed affine function of a dyadic power, possibly constant, by the archived laws), so does not change the constants. A finite union of seed families still has O((log X)^2) support, even if it has a complete residue atlas.
 
-Examples: the singleton and directed-triangle packets both have β=γ, so the second coefficient applies, because exchanging the two fan lengths preserves their scalar count. In an asymmetric seed with a non-dyadic ratio of receiving charges, the first applies; this is an exact physical observability difference with equal order budgets.
+Examples: the singleton and directed-triangle packets both have β=γ, so the second coefficient applies, because exchanging the two fan lengths preserves their scalar count. For an explicit first-coefficient seed take rooted four-site outgoing masks (2,0,3,7), root0, with packet (q,β,γ,δ)=(8,−5,−7,7), computed by the pinned rooted subset formulas. Thus β/γ=5/7 is not dyadic. In general the first applies to a non-dyadic ratio of receiving charges; this is an exact physical observability difference with equal order budgets.
 
 These are leading constants for this specific two-dimensional construction and precision of its scalar observer, not a lower bound on arbitrary target witnesses. The archived factor decoder remains the exact membership test at finite X.
 

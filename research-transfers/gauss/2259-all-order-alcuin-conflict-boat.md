@@ -1,0 +1,20 @@
+# Transfer 2259 — Alcuin boat-tax conjecture for every tournament conflict graph
+
+Source: https://github.com/eliottcassidy2000/math/commit/a6236d9a7d3af31d233d166cf2a429c09f708859 (KPS S1, HYP-2550). Classical input: Csorba–Hurkens–Woeginger, Theorem 3.1 and Lemma 4.3, https://pure.tue.nl/ws/files/3011558/Metis238927.pdf . In particular two distinct maximum stable sets imply a small boat; if some vertex outside maximum stable set X has at most two neighbors in X, the small-boat certificate takes Y1=Y2={that vertex}, X3=its neighbors in X, X1=X−X3 and X2=empty. This is directly permitted by Theorem 3.1 (the two Y sets may coincide).
+
+## Theorem (closes HYP-2550)
+For any nonempty conflict graph Ω(T) of all directed odd cycles, Alcuin(Ω)=τ(Ω)+1 precisely when Ω is edgeless, and Alcuin(Ω)=τ(Ω) otherwise.
+
+Proof. Pick a maximum disjoint triangle packing X, also a maximum stable set of Ω because any odd cycle contains a triangle. If an extra directed triangle meets at most two members, the small-boat certificate above applies. If no such triangle exists, each packed triangle is a homogeneous module relative to every outside vertex: a vertex nonuniform to it forms a mixed directed triangle with two of its vertices, meeting at most two packed triangles in total. Also two packed triangles must be uniformly oriented to one another: each vertex of either has uniform orientation relative to the other triangle; a nonuniform orientation across the two blocks would contradict uniformity on one of them (all entries of the 3×3 cross matrix are constant along both rows and columns).
+
+Contract these triangle blocks, leaving all unmatched vertices singleton. A cyclic triple in the quotient would necessarily consist of three packed triangle blocks: any singleton among its three blocks makes a new directed triangle meeting at most two members of X. If such a triple exists, replace its three old triangles with three disjoint transversal triangles using one vertex from each block per triangle. They coexist with the rest of X and form a distinct maximum stable set, also proving small-boat by Lemma 4.3. If the quotient is transitive, all directed cycles are internal to the blocks, so Ω is edgeless. This exhausts all cases.
+
+For edgeless nonempty Ω, τ=0 but carrying at least one item requires a seat, proving the extra unit. For Ω empty there are no items and capacity conventions differ; it is excluded from the iff. Combined with accepted OCF ideal-gas equality, for Ω nonempty the archive's three equivalent statements now hold at all orders, not merely n≤6.
+
+This proof is constructive from a maximum triangle packing and named quotient, not an efficient algorithm for finding a maximum packing. It also generalizes the certificate viewpoint: a complete multipartite counterexample to small boats cannot occur as a full odd-cycle conflict graph unless edgeless. Selected triangle intersection graphs can still have large-boat obstructions, as those selections need not include the closure triangles created by the quotient.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/93f2e066028c2975c918a67c570ffa0d6c91cb93 — opus-2026-07-11-S234: LRC(14) hard core = DIVISOR-COMPLETE (=THM-366, re-derived+cited) = S232 multiplicand-maximal AND mult-of-14 = the detuned AP; 13-slot tension explains why ne
+- https://github.com/eliottcassidy2000/math/commit/b19230bb50617a6fd0c948505e100546ead9a846 — opus-2026-03-14-S71u: beyond ouroboros — 4th Galois duality, PG(3,F_2) ≅ A_8, cube closes
+- https://github.com/eliottcassidy2000/math/commit/83bac831b138c007bca47154d80fb9e314093145 — opus-2026-10-14-S33: close-out letter - THM-4644 (assembly: Akin 2018 + Alspach/Burnside + Wieferich order dichotomy), HYP-9273 (A) aliquot square avoidance, (B) Paley orbit counts
+Divisor completeness suggests saturating the available triangle bank; the PG(3,2) cube distinguishes genuine local modules from arbitrary color classes; the rigid circulant prime criterion cautions that a symmetry label alone cannot replace the quotient tournament.

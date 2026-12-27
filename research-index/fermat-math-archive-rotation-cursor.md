@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **936/7425**. Next expanded **6872**, base 2170 three_to_five_fermat_rotor_20261204. Wrap at 7424→0 until 5936.
+Completed **941/7425**. Next expanded **6877**, base 2175 whole_collatz_basin_words_compact_clocks_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1000,3 +1000,8 @@ Completed **936/7425**. Next expanded **6872**, base 2170 three_to_five_fermat_r
 | 6869 | 2167 | tetrahedral_six_prefix_five_repairs_20261204 | [Sharp cubic-root center-divisor repair tariff](https://github.com/eliottcassidy2000/each-problem/commit/70739f1103faf3951fde44147d9fb2c175dd5ced) |
 | 6870 | 2168 | three_arc_response_and_lorentz_berggren_20261204 | [Matching k onset exactly 2k+1 sites](https://github.com/eliottcassidy2000/each-problem/commit/b9fe46773c523889d46f35eb80fdf39e60eb9f22) |
 | 6871 | 2169 | three_arithmetic_fano_quadrangles_20261204 | [Optimal nine-read noisy Fano syndrome bank](https://github.com/eliottcassidy2000/each-problem/commit/75b775fb1417c9c56dfbbc78848cf941fe29662c) |
+| 6872 | 2170 | three_to_five_fermat_rotor_20261204 | [Exact growing 7-adic Fermat rotor clock](https://github.com/eliottcassidy2000/each-problem/commit/75593bea5b7107c67ea6996e808fc1efa9346de7) |
+| 6873 | 2171 | tournament_split_catalog_clan_readouts_20261204 | [Burnside for independent hidden module reversals](https://github.com/eliottcassidy2000/each-problem/commit/b15c8abe189ef78f1595c9d92377bbdc5d3d1046) |
+| 6874 | 2172 | triangular_tiling_amgm_umbral_scc_20261204 | [Strong threshold on ordinary and reflected spine measures](https://github.com/eliottcassidy2000/each-problem/commit/535bb2678d60469dce76e809e28a0c320e8426a3) |
+| 6875 | 2173 | twelve_divisor_records_and_tiling_reflection_20261204 | [No fixed odd-anchor rail remains divisor champion](https://github.com/eliottcassidy2000/each-problem/commit/5bd41f1583f0e0314e892ec8112fa6c78fb0ea15) |
+| 6876 | 2174 | twenty_aliquot_mod9_clock_and_tilings_20261204 | [Eulerian excess-two cores and finite p²q gate](https://github.com/eliottcassidy2000/each-problem/commit/77a884fe063b6acba95d56c130f7376a50cc2493) |

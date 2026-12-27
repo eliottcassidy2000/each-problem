@@ -1,0 +1,19 @@
+# Direct modular matching entropy loss for lane lifts
+
+Let M odd, k>=2, S subset [0,M), s=|S|, and R=r_3(kM), the maximum size of an AP-free subset of the physical interval [0,kM). Let a=r_3(k), a maximal AP-free lane set A subset {0,...,k-1}. A lift chooses one of k sites x+iM for each x in S. Denote the proportion of AP-free lifts by p.
+
+**Theorem.** Set d=max(0,s-floor(R/a)). Then
+p <= (1-floor(k²/2)/k³)^(ceil(d/3)).
+For k=3 this is (23/27)^(ceil((s-floor(R/2))_+/3)). No near-maximum hypothesis, nor hybrid or entropy inequality, is needed.
+
+Proof: Form the modular 3-AP hypergraph on named residues S, using each distinct triple {x,y,z} for which x+z=2y mod M with some named middle. If T subset S is independent in this hypergraph, the product T+A M is AP-free: a physical AP projects either to a distinct modular AP, impossible, or to a single residue (because M is odd, coincidence of any two projected points forces all three to coincide). In the latter case the lane positions form an AP in A, also impossible. Hence |T|a<=R. Any maximal matching of t modular triples leaves an independent complement of size s-3t, giving t>=ceil(d/3).
+
+For each matched triple choose one middle y. Write x+z-2y=bM where b is exactly -1,0,1 from the representatives in [0,M). A uniform independent lane assignment creates an actual physical AP whenever i+j-2h=-b. The number of triples of lane indices i,j,h in [0,k) satisfying this is k²/2 for all three targets at even k; at odd k it is (k²+1)/2 for 0 and (k²-1)/2 for ±1. Indeed for a given h count ordered endpoint pairs of sum 2h-b, using the triangular sequence 1,2,...,k,...,2,1; the parity subsequences give the stated sums. So the bad probability is >=floor(k²/2)/k³. The matched residue triples are disjoint, making these actual AP events independent under the full uniform cube. Multiplying their avoidance bounds proves the theorem.
+
+For s>=12R/13, k=3, we have d>=11s/24, t>=11s/72 and p <= (23/27)^(11s/72). This is stronger than the [correlated hybrid bound](https://github.com/eliottcassidy2000/each-problem/commit/b14f3051d67d0b016373fe31ac8245a705534100) in that regime: it charges actual modular triples directly, each with at least four forbidden ternary patterns, rather than extracting one physical AP from two lifts. It bounds an arbitrary correlated valid family, since it bounds the whole cube's feasible fraction. It also recovers the [independent two-choice cap](https://github.com/eliottcassidy2000/each-problem/commit/74d8d38f4ef9e333177e539ba742169292abfc61) in a stronger directed sense: the residue matching need not be extracted from chosen two-site lists.
+
+## Exact finite check
+For k=2..32, exhaust the three lane coordinates (278783 triple checks); counts for k=2..8 are respectively (2,2,2), (4,5,4), (8,8,8), (12,13,12), (18,18,18), (24,25,24), (32,32,32).
+For a support that has one valid lift, a loss of exponential EXTENSION density alone cannot imply a size penalty at a single fixed seam: the theorem is a count bound, not a statement about nonexistence. The remaining requirement is a lower bound on the multiplicity of lifts inherited from actual maximizing parents, or additional constraints that force zero rather than merely sparse lift banks.
+
+Archive links: [adaptive phase entropy](https://github.com/eliottcassidy2000/math/commit/75a89647f85171dc05e565d73a74481624465c6c) prices the conditional observer, [insertion response](https://github.com/eliottcassidy2000/math/commit/dfb2ab4239782ecd1c8d80b7b45dfd3a65110238) keeps physical witnesses, and [Bernoulli ladder](https://github.com/eliottcassidy2000/math/commit/c7a017927701f3ce74d778c6450ca3ab5e603483) suggests exact product costs. The structural step is to use the maximal modular independent set as a literal Cartesian product, then charge disjoint modular constraints rather than correlated hybrid events. No assertion about the signed mean or Erdős 142 asymptotic.

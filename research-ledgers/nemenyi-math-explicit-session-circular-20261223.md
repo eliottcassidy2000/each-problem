@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **209 = opus:2026-03-12:S66**, completed **611/5432**.
+The audit recovery is complete. Current next index **212 = opus:2026-03-12:S67c**, completed **614/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1020,3 +1020,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 609 | 206 | opus:2026-03-12:S63 | [Opus S63: Negacyclic quadratic character and the correct chirality split](../tournaments/nemenyi-opus-s63-negacyclic-walsh-character-20261227.md) — 935850314229708bc05e683c2e85e747c4289a5e |
 | 610 | 207 | opus:2026-03-12:S64 | [Opus S64: Exact marked four/five-cycle kernels and first six-cycle correction](../tournaments/nemenyi-opus-s64-marked-cycle-walk-correction-20261227.md) — c7f184dc999486b9347216b1ab6362155fa325d9 |
 | 611 | 208 | opus:2026-03-12:S65 | [Opus S65: Walsh crossover signs and nonmonotone cycle ratios](../tournaments/nemenyi-opus-s65-walsh-cycle-ratio-counteraudit-20261227.md) — fa0b9a6ada920543422c54659075a0573c5e55a8 |
+| 612 | 209 | opus:2026-03-12:S66 | [Exact spectral moment asymptotics and radial transport](../tournaments/nemenyi-interval-spectral-moment-tail-20261227.md) — d7e5cee3f1ac883500b7e958db0d8f83d4c50713 |
+| 613 | 210 | opus:2026-03-12:S67 | [All-degree interval regular path homology by the line cover](../tournaments/nemenyi-interval-regular-path-cover-20261227.md) — 65814ea2716363f2ff59cb145cc748a2efd04e56 |
+| 614 | 211 | opus:2026-03-12:S67b | [Pointwise quartic surplus at order nineteen](../tournaments/nemenyi-degree-four-pointwise-margin-20261227.md) — 4a55a5a3adf29228ade717f7dcf338d5b44c5d7a |

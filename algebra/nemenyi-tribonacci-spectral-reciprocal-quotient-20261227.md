@@ -1,0 +1,10 @@
+# Transfer 817 — Golden branch values and a literal reciprocal quotient
+
+Source [S90g](https://github.com/eliottcassidy2000/math/commit/7acb473cbe8baa84ccf2e1f9317c61a77660b9c8). The cubic transfer characteristic equation is λ³−λ²−tλ−t=0. Its normalization t=f(λ)=λ²(λ−1)/(λ+1) supplies an exact rational map P¹→P¹ of degree three. Its finite critical points are λ=0 and φ−1,−φ, since f′=2λ(λ²+λ−1)/(λ+1)². At infinity the local degree is 2. The corresponding branch values are 0,−φ^−5,φ^5,∞. In particular the two golden branch values are (11±5√5)/2, with product −1. The sign of the real discriminant 4t(t²−11t−1) is negative for t<−φ^−5 and 0<t<φ^5, positive on −φ^−5<t<0 and t>φ^5. This corrects the archived negative-interval sign statement; t=0 is a double root 0 and simple root 1, not a triple root.
+
+## New commuting quotient
+Direct substitution gives f(−1/λ)=−1/f(λ). Thus the negative reciprocal maps the actual spectral curve between t and −1/t, not merely the abstract discriminant pair. Define invariant quotient coordinates s=λ−1/λ and u=t−1/t. Then
+u=s²−2s+4−4/s.
+Proof: writing r=(λ−1)/(λ+1), t=λ²r, we have r+r^−1=2(λ+λ^−1)/s, r−r^−1=−4/s, and (λ+λ^−1)²=s²+4. Substitution gives the displayed expression. This rational quotient has degree three. Its derivative is 2(s+1)(s²−2s+2)/s², with finite critical points −1,1+i,1−i and critical values 11,2i,−2i. Infinity has local degree 2. The two golden λ values merge to s=−1, and their two branch parameters merge to u=11. The other two critical values arise from the quotient's fixed complex points. Thus the 11 is an exact branch value in the dualized curve, not a chance numerical identification with Paley11.
+
+For t≠0 the root multiset of M(−1/t) is the negative reciprocal of that of M(t), with multiplicities: p_(−1/t)(−1/λ)=p_t(λ)/(tλ³), by direct expansion. Equivalently track the exact t=f(λ) identity. This is the literal spectral duality of the transfer, distinct from physical Wick rotation, and it gives a finite algebraic reason for the four branch marks.

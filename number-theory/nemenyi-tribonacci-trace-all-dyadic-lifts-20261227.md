@@ -1,0 +1,10 @@
+# Transfer 822 — The exact dyadic period does not stop at eight
+
+Source [S90l](https://github.com/eliottcassidy2000/math/commit/ec73d3ff5fa0332072506a165fa0375d50ddf097). For M=[[1,2,0],[0,0,1],[1,1,0]] and T_n=tr M^n, trace mod8 has period8. The exact least periods modulo 2^k are 1 for k=1 and 2^k for k≥2; thus the trace congruence is not a stabilized Bott period. More strongly, for k≥4,
+T_(n+2^k)−T_n ≡ 2^k * 1[n≡2 or 3 mod4] (mod 2^(k+1)).
+This is an actual marked two-strand lift.
+
+Proof. Direct integer multiplication gives M^4−I divisible by 2, M^8−I divisible by 4, and D_4=(M^16−I)/8 modulo4 equal to [[2,2,0],[0,1,1],[1,1,1]]. Inductively define D_k=(M^(2^k)−I)/2^(k−1) for k≥4. Squaring gives D_(k+1)=D_k+2^(k−2)D_k², hence D_k≡D_4 mod4 forever. Since M^8≡I mod4, the needed tr(M^n D_4) mod4 repeats through the table n=0..7: 0,0,2,2,0,0,2,2. Multiplying by 2^(k−1) yields the displayed lift. In particular 2^k is a period modulo 2^k, but not modulo 2^(k+1). The initial trace triples (3,1,3) and deterministic invertible tribonacci recurrence mod2,4,8,16 give periods 1,4,8,16 directly. A least period divides any period, so absence of the half-period proves minimality for higher k. The computation is finite, not an observed extrapolation; direct recurrence replay through k=12 agrees.
+
+## Haar-isometric active strands
+For r∈{2,3,6,7,10,11,14,15}, integers n≡r mod16 lie on an active strand. If two such integers differ by 2^k times an odd integer (k≥4), telescope that many steps in the displayed lift: every intermediate n has same mod4, so v₂(T_n−T_m)=v₂(n−m). The sequence map therefore extends continuously to the residue ball r+16Z₂ and is an isometry *onto* T_r+16Z₂: on each finer residue level it is injective between equally sized finite sets, and compatible residue lifts give surjectivity. The same argument for n≡0,1 mod4 instead gives a strict contraction by at least one extra 2-adic bit, not a universal isometry. The fourfold hidden register matters after the mod-eight observation. No identification with topological Bott periodicity is established.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **152 = kind-pasteur:2026-03-09:s43f**, completed **554/5432**.
+The audit recovery is complete. Current next index **155 = kind-pasteur:2026-03-09:S46**, completed **557/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -963,3 +963,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 552 | 149 | opus:2026-03-08:S49c | [S49c: exact physical Walsh support size, not orbit-type compression](../tournaments/nemenyi-opus-s49c-walsh-physical-support-count-audit-20261227.md) — 8984f2621f9dcc7273f47f78eebed1b3c601aca3 |
 | 553 | 150 | opus:2026-03-08:S50 | [S50: four marked deletions span every integral 1-boundary](../tournaments/nemenyi-opus-s50-four-card-integral-boundary-span-20261227.md) — 46c0eb575db1abba8c07f261153641200820dd01 |
 | 554 | 151 | opus:2026-03-08:S51 | [S51: fixed-alphabet matrix orbit enumeration second stabilizer correction](../number-theory/nemenyi-opus-s51-kary-matrix-burnside-second-order-20261227.md) — 7358e86cb95e36ef57e6282b7f875a1d17e8de28 |
+| 555 | 152 | kind-pasteur:2026-03-09:s43f | [S43f: nonstrong H3 classification and exact labeled census formula](../tournaments/nemenyi-kps-s43f-nonstrong-h3-exact-component-enumeration-20261227.md) — 9b9db0ccf9f4418f3c9bc5ec9bf857ccddb0b3d7 |
+| 556 | 153 | kind-pasteur:2026-03-09:S44 | [S44: exact allowed-path alternating sum via perfect odd-cycle covers](../tournaments/nemenyi-kps-s44-allowed-euler-perfect-pack-identity-20261227.md) — 15e97b73778968ce59a137e26bca5b173b026c7d |
+| 557 | 154 | kind-pasteur:2026-03-09:S45 | [S45: exact H3 persistence polynomial and unbounded odd rank join family](../tournaments/nemenyi-kps-s45-ordinal-h3-relative-card-polynomial-20261227.md) — 99b831556f4140e35d7aef8c0bfbc2b61f92e885 |

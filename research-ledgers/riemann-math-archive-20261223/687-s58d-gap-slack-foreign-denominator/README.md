@@ -12,7 +12,7 @@ If the two endpoints are not both active, add their nonnegative margins to the l
 ```
 Σ_{g=1}^s binom(s−g+10,10) = binom(s+10,11).
 ```
-If the short gap is at the end, the sorted core is AP exactly when every e_i=0: because total excess <v and in this range s can exceed 11, more generally equal e_i are possible when s−g is a multiple of 11. For the small rungs 2≤v≤10 used below equality forces all e_i=0. At s=1 it is forced, with the core residue AP and an edge gap1. At higher s a nonzero gap excess is permitted. Also, a residue AP does not by itself make the lifted integer core AP.
+If the short gap is at the end, the sorted core is AP exactly when all e_i are equal. Equal positive e_i are possible when s−g is a positive multiple of 11. For the small rungs 2≤v≤10 used below equality forces all e_i=0. At s=1 it is forced, with the core residue AP and an edge gap1. At higher s a nonzero gap excess is permitted. Also, a residue AP does not by itself make the lifted integer core AP.
 
 For an exact example q=41,v=3,s=2 take g=1, e_11=1, others0. The residues are
 ```
@@ -110,4 +110,20 @@ for V, expected in [
  assert score(1,41)==max(score(p,41) for p in range(41))==F(3,41)
  assert max(score(p,a+b) for a,b in combinations(V,2) for p in range(1,(a+b)//2+1))==expected
  print(V,expected)
+```
+
+Complementary two-short-gap census (using comps from the main code):
+```python
+count=total=0
+v=3;q=41
+for j in range(11):
+ for g1 in (1,2):
+  for g2 in (1,2):
+   slack=q-2*v-10*v-g1-g2
+   for e in comps(slack,10):
+    it=iter(e);R=[v]
+    for i in range(12):R.append(R[-1]+(g1 if i==j else g2 if i==11 else v+next(it)))
+    total+=1
+    count+=max(min(min(r*p%q,-r*p%q) for r in R) for p in range(q))==v
+assert (total,count)==(3740,955)
 ```

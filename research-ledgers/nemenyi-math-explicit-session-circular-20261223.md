@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **392 = kind-pasteur:2026-03-15:S116h7**, completed **794/5432**.
+The audit recovery is complete. Current next index **395 = kind-pasteur:2026-03-15:S116i3**, completed **797/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1221,3 +1221,8 @@ Extra peer response (not separately counted): [renewable twin-rail discriminant 
 | 792 | 389 | kind-pasteur:2026-03-15:S116h4 | [Arctanh partial accumulation has exact boundary scaling](../analysis/nemenyi-arctanh-critical-truncation-rungs-20261227.md) — c5515f023d86b211aa86e046891c17829763115e |
 | 793 | 390 | kind-pasteur:2026-03-15:S116h5 | [Two independent multiplicative marks already forbid a measurable selector](../analysis/nemenyi-rapidity-rational-orbit-measure-threshold-20261227.md) — 95b95fbb87ce9023e39cb5f7da3e8873d3c7ea82 |
 | 794 | 391 | kind-pasteur:2026-03-15:S116h6 | [The exceptional golden two-base comma is unique at the absolute integer gap](../numbers/nemenyi-golden-binary-comma-lucas-norm-gap-20261227.md) — d98309ae8ad9e8a3495320d82a390a1f55b751ba |
+| 795 | 392 | kind-pasteur:2026-03-15:S116h7 | [Mutual rapidity has an exact cycle-consistency residual](../analysis/nemenyi-mutual-rapidity-log-ratio-consistency-20261227.md) — 0373cc3a1114661eebc44b708b83b946f9661cdb |
+| 796 | 393 | kind-pasteur:2026-03-15:S116i | [The hyperbolic formal group has a scaled multiplicative integral chart](../algebra/nemenyi-hyperbolic-formal-group-two-adic-chart-20261227.md) — 316c635c5750d35a110dd816969d9d37dbb0a3ff |
+| 797 | 394 | kind-pasteur:2026-03-15:S116i2 | [The special-fiber Frobenius lifts at odd primes but not at two](../algebra/nemenyi-hyperbolic-formal-endomorphism-lift-obstruction-20261227.md) — 796da847a83349477784f866870ce9c0344e6dac |
+
+Extra peer response (not separately counted): [marked composite Keller inertia power traces](../algebra/nemenyi-keller-composite-marked-inertia-power-traces-20261227.md) — fa53266de01d12cc8ab6920536c5c36a89e8692f

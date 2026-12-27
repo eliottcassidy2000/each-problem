@@ -1,0 +1,13 @@
+# Transfer 2087 — rigorous counting of ALL canonical single-core witnesses
+Source: https://github.com/eliottcassidy2000/math/commit/c692d1b6397cc2f3fd8c48c7e3f858d30a4defa7 monad S3, HYP-2199. The finite data suggest about half of integers are missing, but do not establish the claimed asymptotic density exactly 1/2. We prove an actual uniform lower density of gaps, via the two-end product law of transfer 2086 (https://github.com/eliottcassidy2000/each-problem/commit/8576a085820cbca31cce1e9699b84914de29421d).
+
+Let W(R) count ALL canonical nonzero words (begin1,end0, arbitrary length) with r(s)≤R, counted with word multiplicity. Then
+ W(R)=2 log(2) R+O(sqrt(R)).
+Proof: write R=θ2^k, 1≤θ<2. The previous extremal maximum is <2^(L−1), so every length L≤k+1 qualifies (2^k−1 words). The extreme pair alone rules out L≥k+4. At L=k+2 the cutoff on R_L=r/2^(L−3) is 2θ, and at L=k+3 it is θ. From the uniform Kolmogorov error O(2^−L/2+L²2^−L), these layers contribute 2^k F(2θ)+2^(k+1) F(θ)+O(2^(k/2)). For product of independent uniforms [1,2], F(t)=t log t−t+1 on [1,2] and t(1+log(4/t))−3 on [2,4]. Therefore 1+F(2θ)+2F(θ)=2θ log2 exactly. All errors uniform in θ including endpoints.
+
+Reverse-complement maps a canonical word to another canonical word of the same signature (each inversion maps to an inversion with same gap). Its only fixed words have even length and are determined by their first half, so among these lengths O(sqrt R) fixed words. The number of DISTINCT achieved r≤R is consequently ≤W(R)/2+O(sqrt R) = (log2) R+O(sqrt R). Thus the gap set has LOWER asymptotic density at least 1−log2≈0.3068528, not just infinite. It is a rigorous gap-density theorem; it does not claim equality 1/2 or identify collisions beyond reverse complement. To prove density1/2, one would need quantify the additional same-signature fibers after the involution. The exact counting asymptotic for witnesses separates the finite S3 census from its conjectural distinct density. This cannot transfer to all tournaments.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/d6ae84dfa3e047297a6b69acf7ccadecce7efb88 — kind-pasteur-2026-03-25-S18: WL-guided codec — cheap fingerprint for method selection
+- https://github.com/eliottcassidy2000/math/commit/c940db05a44f878337083945e0a9433b6a21fcf5 — opus-2026-11-06-S82 addendum: HYP-9478 P5-P7 CONFIRMED - every odd N <= 2^35 except 7, 21 is a Hamiltonian path count, already by the fixed order-<=7 bank (F2 alone)
+- https://github.com/eliottcassidy2000/math/commit/edc2bf3b89ea8217546158e7c4d7b1e57747f4e1 — kind-pasteur-2026-03-22-S20bx: correction factor -- epsilon->0, formula 95%+ at n>=6

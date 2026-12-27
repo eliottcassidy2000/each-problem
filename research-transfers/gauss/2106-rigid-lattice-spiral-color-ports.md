@@ -1,0 +1,20 @@
+# Transfer 2106 — Unique three-coloring along the all-order optimal lattice unit spine
+
+Source: https://github.com/eliottcassidy2000/math/commit/90e33b1dab3048d52136580ce4463138fd6fa763 (S657 missed-frontier atlas, color-critical unit-distance lane). Building on transfer 2099's continuous Harborth-optimal hexagonal spiral, we prove that every nontrivial prefix is a rigid 3-coloring gadget. This extends the traceable spine into a physical color observer.
+
+Use axial coordinates and ring order as in transfer 2099: radius R=max(|x|,|y|,|x+y|), six unit steps ±(1,0),±(0,1),±(1,−1); each ring begins just after (R,0) and ends there. Let G_n be the unit graph induced by the first n sites.
+
+## Theorem
+For n>=3, G_n is uniquely 3-colorable up to a global permutation. Its color at (x,y) is x−y mod3. For n>=2 there are exactly six proper maps into a fixed labelled palette of size3 (for n=1 there are three). In particular any two sites at the same residue x−y in the prefix form a color-equality port; all different-residue pairs force inequality.
+
+Proof: x−y mod3 is a valid coloring since each unit step changes it by a nonzero residue. The first three points form a triangle. For each new vertex on ring R>=2, a noncorner has two adjacent inner neighbors (the two sites on the corresponding inner side, next to each other); at a corner after the first site, it has its inner corner and preceding ring site, which are at unit distance from each other. Both are already present. The first new vertex is a noncorner for R>=2. For R=1, after the first two points all remaining ring vertices have the previous ring neighbor and center, again adjacent. Therefore every addition from the third vertex onward sees two adjacent already-colored neighbors, which force its remaining color. Induct from the first edge or triangle. There is no color-critical claim for the full planar unit-distance problem.
+
+General port application: if a finite unit-distance graph forces two distinct physical terminals u,v to have identical color in every proper 3-coloring, with d=|u−v|>=1/2, take two copies glued at u and rotate one around u so that their two copies of v have separation exactly one (a chord of radius d). Their union, at most 2n−1 distinct sites, is not 3-colorable: both copies of v must have u's color but are unit adjacent. Any accidental overlaps outside u do not invalidate the obstruction, since each copy remains an injective geometric embedding and the two tips are distinct. The standard two-diamond Moser construction is the short instance; here the nested spiral gives an explicit family of arbitrary-width equality ports. This does not give a 6-chromatic unit-distance graph or resolve Hadwiger–Nelson.
+
+Replay: through radius20 (1,261 points), every insertion after the first two indeed has two different colors among the earlier unit neighbors; all 1,259 checks passed, and no unit contact has equal colors. This is a deterministic consequence of the geometry; the replay is only a check.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/3ec691d9263be3c7b9d8a69859ae36a8addfe2f2 — codex-2026-06-05-S659: claim tournament deck derivative atlas
+- https://github.com/eliottcassidy2000/math/commit/6ca30478d515aaf0a66dd142bfb2cdf6cf0b0013 — kind-pasteur-2026-03-15-S116f: meta-structure of rapidity — 10 levels, rapidity counts doublings
+- https://github.com/eliottcassidy2000/math/commit/8a44006688413529746398fb75ff9608c7e51fc2 — klein-2026-07-01-S93: HYP-4000 (THM-601's enumeration MACHINE-CHECKED: 1D-Helly integer restatement -- measure -> bounded integer non-existence, 8100 -> 286 gcd-reduced triples by monotonicity; NestDecidable.lean sorry-free: native_decide over 286 + helly_three_Ioo; Python cross-validation 0 mismatches on 1140 triples; reusable pattern for the census ledger). THM-601 canon updated
+The named deck derivative, rapidity structure, and bounded Helly reduction all exploit retained local data. The peer's minimum dimer-mark carrier distinguishes site count from physical completion; likewise an equality port is a color constraint distinct from the entire graph's contact count.

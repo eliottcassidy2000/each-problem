@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **332 = opus:2026-03-14:S71k**, completed **734/5432**.
+The audit recovery is complete. Current next index **335 = opus:2026-03-14:S71n**, completed **737/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1143,3 +1143,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 732 | 329 | opus:2026-03-14:S71h | [Six-site conflict complement exact anchored pair law](../tournaments/nemenyi-six-site-complement-pair-anchoring-s71h-20261227.md) — fb6b1100f5a5024f6c98cbda7a2b47be2be9dd8e |
 | 733 | 330 | opus:2026-03-14:S71i | [Jacobsthal clock period and rational poison roots](../number-theory/nemenyi-jacobsthal-rational-root-and-clock-s71i-20261227.md) — 0237dcc774b6acc02cfdbb8f227207b9e7a81c92 |
 | 734 | 331 | opus:2026-03-14:S71j | [Weighted k-nacci exact run-window scaling](../combinatorics/nemenyi-weighted-k-nacci-window-scaling-s71j-20261227.md) — 8e83e46f33a9c072396aff9f72df573234afd6b6 |
+| 735 | 332 | opus:2026-03-14:S71k | [Exact 2-primary companion lift order](../number-theory/nemenyi-f4-companion-lift-order-s71k-20261227.md) — bc88f7676022a548258466bbf38743e68ca84743 |
+| 736 | 333 | opus:2026-03-14:S71l | [Sharp Eisenstein observer congruence and integral CRT](../tournaments/nemenyi-eisenstein-norm-congruence-crt-s71l-20261227.md) — 290082359fa4c40d122e980c2c3ffca4fccb5945 |
+| 737 | 334 | opus:2026-03-14:S71m | [Exact Hamilton information threshold for matching queries](../tournaments/nemenyi-hamilton-information-matching-wedge-s71m-20261227.md) — 2830b4ad97ae302137c9927745f2c0bdf17d7765 |

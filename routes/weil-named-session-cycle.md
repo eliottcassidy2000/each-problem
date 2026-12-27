@@ -859,3 +859,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 421/5415 · index5066 · opus:2026-11-07:S85 (tournament sites) · 112e738936583e56858f847fba5e4ba91239fc56 · sharp relative-colour torsor unknown-support noisy pair-probe tariff via cut codes and Harary connectivity, 240512 cuts. Slack1798334568.948979. Next index5067 main S214.
 
 - 422/5415 · index5067 · main S214 · cc3c3480dc624efeb49ea26104242828c7391590 · exact equal-H deletion cube, Möbius positivity, sharp arithmetic essential core capacity for H=3^a5^b; 33866 cards and coefficients. Slack1798334726.428509. Next index5068 main S215.
+
+- 423/5415 · index5068 · main S215 · eae5afa1b4344f86ade0d7445dd701ead95c032c · physical strong tournament Fermat primality congruence at order 2F_j via four-site H=5 Q2=32 cap gate, prime ladder coprime factors and 100/11 parity of Fermat index. Slack1798334972.215779. Next index5069 main S216.

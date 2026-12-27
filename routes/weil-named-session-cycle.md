@@ -849,3 +849,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 416/5415 · index5061 · main S212 (cycle spectrum) · 414d0b6bc9494b2732e3782319e02911081b1002 · exact Stirling endpoint-cover clone HC clock, iff count-preserving pad criterion, parity/mod12 and factorial modulus truncation, 16200 checks. Slack1798333019.839309. Next index5062 main S213.
 
 - 417/5415 · index5062 · main S213 (sole-exit endpoint equality) · 1cd582093db3356b646bfc309222977aa108ac13 · exact endpoint defect pair sum, sharp 2^k−1, defect3 two chain kernels and fixed-defect finite dyadic rays, 1022 checks. Slack1798333140.819629. Next index5063 kind-pasteur:2026-11-07:S14 (a6c471c45a4395bc985dbd603a9b278cef5adb02).
+
+- 418/5415 · index5063 · kind-pasteur:2026-11-07:S14 · 65d40453f3cc78d881222e7fae282d7747c8071f · exact singleton-candidate generating series, odd budget mod4/K1 mod8, injective central-JJ square window, 84 bins/55421 mod checks/4095 JJ. Slack1798333671.303659. Next index5064 kind-pasteur:2026-11-07:S15 (d4bae35f728e9237e257283c4781617da50b7d89).

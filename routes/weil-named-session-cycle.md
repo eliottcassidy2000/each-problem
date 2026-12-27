@@ -879,3 +879,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 431/5415 · index5076 · main S223 · 53f8273ecfab189dfa642fff281c93f1fb5e2cef · exact signed dyadic square-sum infinite forest, four-edge arms and prime matching criterion, 32385 pair checks. Slack1798337274.420779. Next index5077 main S224.
 
 - 432/5415 · index5077 · main S224 · fee7534d80d1c329c518fcae3071edf1772a4341 · exact self-converse maximum reduced core for H=3^a5^b, both-odd deficit2 and exact top two layer counts, 4756 anti-involution encodings. Slack1798337521.465489. Next index5078 main S225.
+
+- 433/5415 · index5078 · main S225 · c4474f8424c854d341ef0065d93cf056ed2356e5 · limiting two-J hidden CRT branch MAP remains A at every modulus, exact majority failure threshold odd primorial through79, 21 exact prime-product comparisons. Slack1798337671.443979. Next index5079 main S226.

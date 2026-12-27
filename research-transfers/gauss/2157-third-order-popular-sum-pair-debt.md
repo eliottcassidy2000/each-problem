@@ -1,0 +1,14 @@
+# Transfer 2157 — the third-order popular-sum register and its sharp missing-pair debt
+
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55545 (S704). The degree-two matching cap is exact. Quantify the first higher-order escape without confusing a cyclic sum with a Euclidean norm.
+
+For A⊂Z/C of N distinct residues and s a named sum, let r₃(s) count unordered distinct triples with sum s. Write R=1_A*1_A*1_A and B(s)=Σ_{a∈A}1_A(s−2a), Z(s)=#{a∈A:3a=s}. Inclusion-exclusion on the three equal-coordinate conditions gives
+6r₃(s)=R(s)−3 B(s)+2 Z(s).
+Each unordered pair occurs in at most one such triple (its third residue is forced), so 3r₃≤binom(N,2). More precisely, the uncovered pair graph L on A has degree at a equal to N−1−2 d_a where d_a counts triples containing a. Thus each vertex degree is congruent N−1 mod 2. When N is even L has at least N/2 edges, giving r₃≤floor(N(N−2)/6). When N odd and L empty, the pair rule gives a Steiner triple system with an additional arithmetic restriction. For each a, b↦s−a−b is a fixed-point-free involution of A\{a}; summing its values shows (N−1)(s−a)=2(ΣA−a), hence (N−3)(a−b)=0 for every a,b. Therefore N≤gcd(N−3,C) unless N=3 (the same gcd statement still holds). In the AP modulus C=2N+1, gcd(N−3,C)=gcd(N−3,7)≤7, so complete pair coverage for odd N>3 can never occur: N=5 or 7 also fail the gcd test. Hence at least one pair is missing, and as all degrees are even, any nonempty L contains a cycle and at least three edges; r₃≤floor((binom(N,2)−3)/3) for odd N>3. These are necessary combinatorial/arithmetic fences, not a proof of the maximum for each N.
+
+The quadratic growth really does occur: for any odd h, take A an entire subgroup H of order h (or translate it). At s∈H, R=h², B=h and Z is 0 or gcd(3,h) according to solvability. Thus r₃(s)=(h²−3h+2Z)/6, within O(h) of the general quadratic cap. Even in the half-system modulus C=2N+1, take A=[1,N]. For N large and t=floor(N/6), choose x∈[1,t], y∈[t+1,2t] and z=6t+1−x−y∈[3t+1,5t], within [1,N]. These t² triples are distinct, have the same sum, and roles are disjoint. Thus the triple multiplicity already grows quadratically in the actual AP carrier, while the pair cap is linear. This is a named 3-uniform incidence hypergraph, not an LRC escape condition.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d3fbc4af0cbf94e76812bd15f06c401478403b7a — kind-pasteur-2026-03-21-S19i: 10 = Petersen unit of polynomial information, new info at n=6 = second parameter
+- https://github.com/eliottcassidy2000/math/commit/01fac563e006f7f99782b77fa3e14151d5e8b8cf — codex-2026-06-01-S501: formalize double round robin doubling
+- https://github.com/eliottcassidy2000/math/commit/5c274c44e8db140570cc42a80e88bd012b0482f7 — opus-2026-03-14-S88: session close — 13 hypotheses, Baer-Fibonacci-quasicrystal unification

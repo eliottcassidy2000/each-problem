@@ -1,0 +1,19 @@
+# S105g — named Gram neutrality is not Hamilton neutrality
+
+Source: [S105g Fourier support](https://github.com/eliottcassidy2000/math/commit/66df849d3b95ef5a2374d06224950b43f4ca8bbb). Nonzero even-forest Walsh coefficients are not uniform once multiple nontrivial components appear; the previous exact formula keeps that path count. The peer [half-step phase classification](https://github.com/eliottcassidy2000/each-problem/commit/d7e9cc28f57d4baa0f9f447f5025b6bb4b4d924d) asks whether reversing just one eligible even cycle preserves H. It does NOT.
+
+Explicit strong 16-site counterexample, cycle 0→1→⋯→13→0 reversed and no other changes:
+ A=[51110,45236,56984,33491,64097,35660,59783,44336,58910,46274,55418,37643,57833,35885,10922,16384]
+ B=[59300,45233,56978,33479,64073,35612,59687,44144,58526,45506,53882,34571,51689,39980,10922,16384]
+using outgoing-neighbor bitmasks. Both directed boards are strong, and direct integer products SS^t are identical in all named entries; named scores agree because reversal of a directed cycle preserves score. Exactly 14 arcs differ. Subset DP gives H(A)=448974379, H(B)=449071287, difference 96908. Outside vertices 14 and 15 have parity-constant contacts as required; their outgoing masks remain 10922 and 16384. This is a literal single-cycle counterexample, not merely the prior cospectral-triangle example.
+
+A seeded sample on cycles of length 6,10,14 with small exterior found this at check 218. In addition all 320 eligible named m=14 completions with zero or one exterior vertex tie (64+256 cases). This DOES NOT claim minimal order among all admissible carriers: smaller cycle lengths with more exterior vertices were only partially sampled. The witness can be enlarged to every order >=16 by adjoining universal sinks; those enlargements preserve H and named Gram equality because the new all-ones column annihilates the difference Q (zero row sums), but they are not strong. Strong enlargements and minimum obstruction size are separate questions.
+
+Exact replay for the 16-site witness and the bounded sample:
+```js
+function make(m,q,z){let n=m+q,A=Array(n).fill(0),B=Array(n).fill(0),c=Array(m).fill(0);for(let d=2;d<=m/2;d++){c[d]=(z&1)?1:-1;z>>=1;c[m-d]=-((-1)**d)*c[d]}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let s,t;if(j<m){let d=j-i;if(d===1){s=1;t=-1}else if(d===m-1){s=-1;t=1}else s=t=(-1)**i*c[d]}else{s=t=0}if(j<m){if(s===1)A[i]|=1<<j;else A[j]|=1<<i;if(t===1)B[i]|=1<<j;else B[j]|=1<<i}}for(let j=m;j<n;j++){let a=z&1;z>>=1;let b=z&1;z>>=1;for(let i=0;i<m;i++){let s=i%2?b:a;for(let R of [A,B])if(s)R[i]|=1<<j;else R[j]|=1<<i}for(let i=m;i<j;i++){let s=z&1;z>>=1;for(let R of[A,B])if(s)R[i]|=1<<j;else R[j]|=1<<i}}return[A,B]}function H(A){let n=A.length,N=1<<n,D=new Float64Array(N*n);for(let i=0;i<n;i++)D[(1<<i)*n+i]=1;for(let s=1;s<N;s++)for(let i=0;i<n;i++){let x=D[s*n+i];if(x){let q=A[i]&~s;while(q){let b=q&-q;q-=b;D[(s|b)*n+31-Math.clz32(b)]+=x}}}return D.slice((N-1)*n).reduce((a,b)=>a+b,0)}function run(){let seed=1234567,c=0;for(let [m,q,r]of [[6,4,100],[10,3,80],[14,0,32],[14,2,30],[14,3,10]])for(let i=0;i<r;i++){seed=(Math.imul(seed,1664525)+1013904223)>>>0;let [a,b]=make(m,q,seed),h=H(a),g=H(b);c++;if(h!==g)return{m,q,a,b,h,g,c}}return{c}}
+function gram(A){let S=A.map((x,i)=>A.map((_,j)=>i===j?0:(x>>j&1)?1:-1));return S.map(r=>S.map(t=>r.reduce((x,v,i)=>x+v*t[i],0)))}
+let r=run();console.log(r,JSON.stringify(gram(r.a))===JSON.stringify(gram(r.b)));
+let c=0;for(let q=0;q<=1;q++)for(let z=0;z<2**(6+2*q+q*(q-1)/2);z++){let [a,b]=make(14,q,z);if(H(a)!==H(b))throw Error("unexpected");c++}console.log(c);
+```
+The Fourier connection is the distinction between different products of named arcs and a quadratic Gram observer: even an identical matrix S² and exact score vector do not retain all even-path contractions.

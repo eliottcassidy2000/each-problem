@@ -40,7 +40,7 @@ The substitution X=u/t² exposes the branch singularity. With B=5, the transform
 
 ## 3. Positive nonlinear sector
 
-For illustration, F=Y−t^5−t²xY² has a unique t-adic root R with zero constant term, by contraction. At B=5, x=u/t², Y=t^(−5)S: the primitive transformed relation is t^5 S−t^15−uS²=0, which has a multiple transformed root at (0,0); this example may not be certified by the simple-branch test. Instead a clear *simple* nonlinear carrier is F=Y²−Y+t⁵(1+t²x). Its branch R with R(0,x)=0 is t-adically unique. At B=0 the transform G=S²−S+t⁵(1+u) has simple root s0=0. The certificate gives w≤0 for every row. For B=5 this is stronger than needed. The actual source closure task could therefore be met by an algebraic carrier plus a verified regular branch, not necessarily a rational expression.
+A concrete simple nonlinear carrier is F=Y²−Y+t⁵(1+t²x). Its branch R with R(0,x)=0 is t-adically unique. At B=0 the transform G=S²−S+t⁵(1+u) has simple root s0=0. The certificate gives w≤0 for every row. For B=5 this is stronger than needed. The actual source closure task could therefore be met by an algebraic carrier plus a verified regular branch, not necessarily a rational expression.
 
 ## Links and boundary
 

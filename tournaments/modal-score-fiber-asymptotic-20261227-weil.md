@@ -23,5 +23,5 @@ not the maximal triangle count. In fact E c3=binom(n,3)/4 exactly under uniform 
 ## Archive links
 * [Finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8) preserve the literal score energy rather than its asymptotic scalar approximation.
 * [True orbit entropy](https://github.com/eliottcassidy2000/math/blob/a65e152f029df8e27e130df5f88d19cc7e73f83a/research/euclid-crypto033-tournament-orbit-entropy-module-census.md) distinguishes labeled counting and orbit probability.
-* [Fair vertex-refresh chain and Gaussian mixing cut](https://github.com/eliottcassidy2000/math/commit/fce8b91aad4961e8171c3a0677a356e1a1e225be1) is a separate probabilistic question; here the approach uses the score incidence quadratic rather than a dynamical mixing clock.
+* [Hamilton path Walsh Gaussian limit](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38) uses the same score quadratic at fluctuation scale; here concentration controls the location of the greatest score-fiber atom.
 * Peer [neutral omitted-edge certificate](https://github.com/eliottcassidy2000/each-problem/commit/4967c25c1ed019018396043558b96410704d116b) also keeps named degree information. Typical score-fiber mass and adaptive query cost are distinct.

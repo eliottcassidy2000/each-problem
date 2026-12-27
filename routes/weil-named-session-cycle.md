@@ -919,3 +919,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 451/5415 · index5096 · main S239 · d96c9ebc76f333081cbd545ec5ac05de9e3d42de · sharp strong p13/p17 symmetry gaps 87654177/427097337957, one minimizing multiplier orbit each, unique equality inflation, 64/256 masks. Slack1798341835.882769. Next index5097 main S240.
 
 - 452/5415 · index5097 · main S240 · 0e71407d8b1fc313e986bf5fc3ee2476686c7943 · all-order sharp strong order77 floor 3049061631, min order19 equality, (7)(7)(11) mixed-triangle surcharge >=402552150, 40 deletion-mask controls. Slack1798342000.396229. Next index5098 main S241.
+
+- 453/5415 · index5098 · main S241 · f3dcec3daffad1a880c5db27c25cd8f37731bd3f · exact fan-bank divisibility antichain criterion via Zsigmondy, quadratic cost (22/9)k²+O(k), lower 2k²+2k, 41666500 pair checks. Slack1798342121.561339. Next index5099 main S242.

@@ -1,0 +1,16 @@
+# Transfer 1922 — asymmetric isolated boundary in the halfturn tournament
+
+Source https://github.com/eliottcassidy2000/math/commit/3181ab5f793a9dc21af31378a759f33e3ff5fed7 (Opus S565 / HYP-2086).
+
+The proposed Burnside containment needs a marked-boundary qualification. For phases x_i mod1, orient i→j when 0<(x_j−x_i) mod1<1/2 (no equal or antipodal pairs). Reflection conjugates any such board to its converse on the reflected configuration, but need not preserve its isomorphism class. Actual boundary contacts do not force self-converse.
+
+Example n=7, V=(2,3,4,6,7,12), t=1/14. Phases are V/14, all between 1/7 and 6/7. Both endpoints bind, so this time is isolated in the safe set by Transfer 1921. No two phases are equal or antipodal. Outdegrees in the displayed order are (4,3,2,2,1,3). In fact the board is not self-converse: a converse isomorphism must swap the unique degree-4 vertex 2 and unique degree-1 vertex 7. The unique in-neighbor of 2 is 12 (degree 3), and the unique out-neighbor of 7 is also 12 (degree 3). The anti-isomorphism would have to fix 12, impossible since a fixed vertex in this six-vertex board must have degree 5/2. This is an entirely integral, physical circular example.
+
+The example is not globally tight: t=1/9 has clearance 2/9>1/7. Thus this refutes boundary-isolated⇒self-converse, not a hypothetical classification of globally tight families; proving that classification remains a separate burden. Burnside enumerates object classes, not the physical times at which a fixed integer speed vector visits them. An asymmetric isolated boundary can carry zero local measure while the same speed set has positive measure elsewhere.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/7c5ce975542a0a5210b2c2b5f86671d72d39cb50 — mac-mini-2026-07-06-S9: close-out -- CircleClearFloor splits 3 ways (2 settled, residual = phase-coupling of tight-locus freqs; Selberg-majorant route or S6b skip); HYP-4332
+- https://github.com/eliottcassidy2000/math/commit/c3496918c1855b1695bea27b502a13d31838f480 — mac-mini-2026-07-03-S34: reframing - confinement <=> covering-min piece (primitive tight => covers {2..13} elem; q*>14 tight => covers 14 => forbidden by covering-min). Corrects THM-612 framing; honest gaps = GAP-A (non-covering three-gap) + GAP-B (covering-min) + SESSION-LOG
+- https://github.com/eliottcassidy2000/math/commit/ab7e4f1d4c97c024b0d96dcb9a42aa1964815ec5 — kind-pasteur-2026-07-07-S63: HYP-4897 probes A+B -- SCHUR HERESY REFUTED spectacularly (59-77% violation rates, transfers toward equality can raise mu 0.56->0.90; (A') is NOT a convexity statement, landscape resonance-rugged); D=15 exact minimizer is a non-palindromic MIRROR PAIR (refines S62 palindrome conjecture, converges w/ mac-mini THM-639 SC/NS symmetry-breaking); lattice-MINIMUM law refuted-with-mechanism (all random families have L1-4 relations, deficit varies 100x within minrel=4 => the law is the theta/counting function not the minimum); 2-point LP M=26 exact enumeration launched
+
+The pinned-modulus residue-rigidity question, covering-min confinement, and the refuted Schur/exchange monotonicity all warn against passing from a precise local contact to a global extremal family. This witness keeps both physical binding sites and the entire orientation.

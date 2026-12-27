@@ -1,0 +1,17 @@
+# Transfer 2242 — sharp radius classes of the OCF Mayer series
+
+Source https://github.com/eliottcassidy2000/math/commit/fe2d5a1e10e1477c42a925c27dc4434698038f2b (KPS June15 S7, OPEN-Q-100(a')). The formal OCF log independence polynomial cannot safely be evaluated at fugacity2 without continuation. The exact question whether every nonempty conflict graph has radius <1/2 has a simple qualification: an overlap component of size two gives equality, not strictness.
+
+For any finite graph G let τ(G) be its smallest positive real zero of I_G(-t), with τ(empty)=infinity. Prove by induction that τ is finite for nonempty G and monotone under induced deletion, and that τ(G)<τ(G-v) for every vertex v of connected G with ≥2 vertices. Base singleton τ=1. Disjoint union polynomial factors, so its τ is minimum of component τs. For connected G and chosen v, every component of G-v has a neighbor of v. By the smaller-graph strict induction, deleting at least one vertex in each component strictly increases its τ (possibly infinity on empty). Further induced deletions cannot decrease τ by the induction monotonicity. Thus τ(G-N[v])>τ(G-v). At t=τ(G-v), I_(G-v)(-t)=0 and I_(G-N[v])(-t)>0 (positive before its first zero). The recurrence I_G(-t)=I_(G-v)(-t)−t I_(G-N[v])(-t) gives a negative value there. Since I_G(0)=1, a positive real root lies strictly earlier. Repeating for every v proves strict connected deletion and general monotonicity via components.
+
+The log series radius is at most τ(G), since any zero of I gives a logarithmic singularity; we need not assume the nearest root real to obtain the following sharp classification.
+- If G has no edge, I=(1+x)^N, radius1 (infinite for empty).
+- If G has at least one edge but every component is a singleton or K2, I=(1+x)^a(1+2x)^b, radius exactly1/2.
+- If a component has ≥3 vertices, it contains induced P3 or K3. Their first negative-root magnitudes are (3−sqrt5)/2 and 1/3 respectively. Thus radius<= (3−sqrt5)/2 <1/2 by induced monotonicity, with still stronger strict cut when the containing component is larger.
+
+For the tournament conflict graph Ω, the four-site strong tournament (transitive with its endpoint edge reversed) has precisely two overlapping directed triangles, no other odd cycles. Hence Ω=K2 and radius exactly1/2 despite overlap. Ordered spectator padding preserves this example at all larger orders. Conversely any odd-cycle intersection component containing >=3 cycles forces the uniform strict bound above. This resolves the archive's radius question exactly (including the equality exception), without extrapolating finite Mayer coefficients to the physical x=2. It also explains why the two-temperature free interval models can enjoy different zero-free behavior from actual tournament packs.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/738d456140271628e9b95e05ff0d09a6d4c65432 — opus-2026-03-22-S192: G_7 and G_8 analytical profiles — complete table to n=13, E(8)~89k predicted
+- https://github.com/eliottcassidy2000/math/commit/fcd67a9215a0b35d71dbc63182835bf3aa77bec7 — kind-pasteur-2026-07-18-S128c83: close-out — THM-1211 slack simplex (f1+f2+f3+f4=1/7 identically => B is six 3-SIMPLICES, exactly 1/6 of death-star's box, |B|=(1/7)^3=1/343 exactly
+- https://github.com/eliottcassidy2000/math/commit/015a11d7243863eb482628c21c15136a00dc56c6 — kind-pasteur-2026-03-16-S116j: getting to know each number

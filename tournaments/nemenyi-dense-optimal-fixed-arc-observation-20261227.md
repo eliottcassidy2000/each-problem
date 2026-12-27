@@ -1,0 +1,11 @@
+# Dense fixed-query frontier
+
+Source: [S110d](https://github.com/eliottcassidy2000/math/commit/f8ec56e47d3d92487ce20832788d592d2fc5132e). The archive separates one contiguous four-edge path from two disjoint wedges. Its exact Walsh support formula yields an all-density asymptotic query optimization, extending the [small fixed-star theorem](https://github.com/eliottcassidy2000/each-problem/commit/786b84b5eb9630bcc7e460d483e5d87241e54b32).
+
+Let M=binom(n,2) and observe a fixed graph E of q edges in a fair independent orientation. For normalized H the explained variance is the sum of nonzero Walsh squared coefficients supported in E. Its degree-two piece is 4Σ_v binom(d_E(v),2)/(n)_2². All higher levels together are O(n⁻²) uniformly in E, using the exact energy law and its factorial-dominated tail. Total variance is 2/n+O(n⁻³). Hence the optimal explained fraction for q/M→γ∈[0,1] has the same limit as the optimal normalized wedge count Σ binom(d,2)/(n binom(n−1,2)).
+
+Use the original [Ahlswede–Katona graph extremal theorem (1978)](https://www.math.uni-bielefeld.de/ahlswede/homepage/public/31.pdf), which proves that the adjacent-edge-pair maximum at fixed n,q is attained either by the quasi-complete graph (clique plus a partial vertex) or its quasi-star alternative (complement of quasi-complete with M−q edges). In the limit the clique occupies fraction √γ, giving wedge fraction γ^(3/2); the alternative has universal-shore fraction 1−√(1−γ), the remaining vertices have relative degree 1−√(1−γ), yielding 2γ−1+(1−γ)^(3/2). Therefore the sharp limiting optimal explained fraction is
+max{γ^(3/2),2γ−1+(1−γ)^(3/2)}.
+For γ≤1/2 the latter is larger, for γ≥1/2 the former. Indeed their difference is antisymmetric about 1/2, and γ^(3/2)−(1−γ)^(3/2)−2γ+1 is strictly convex on (0,1/2) with zeros at both ends. The leading optimum switches at exactly 1/2. It is a limit for nonadaptive fixed observation sets, not a theorem that a finite optimum of the full energy is always one of those two shapes.
+
+This uses the classical graph theorem only for the wedge extremum; the new transfer is the exact limiting Hamilton information frontier and uniform Walsh tail that permits it. At sparse q≤n−1 the prior charge proof is stronger because it gives the entire finite objective, not just its leading term.

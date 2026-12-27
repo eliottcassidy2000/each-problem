@@ -1200,3 +1200,5 @@ Extra peer response (not a separately counted archive session): [first strict Fa
 | 782 | 379 | kind-pasteur:2026-03-15:S116f4 | [The entire multiplicative relation lattice of the dyadic Cayley ladder](../numbers/nemenyi-mersenne-cayley-relation-lattice-20261227.md) — 655d98e1a0e329c44f38a5a201dcdc1fe73ba5d1 |
 
 Extra peer response (not separately counted): [marked polygon cotangent relative norm](../numbers/nemenyi-marked-polygon-quadratic-cotangent-port-20261227.md) — d355cb6221f5351c497299a2ce0c6a9acdc3ed95
+
+Extra peer response (not separately counted): [marked standard tensor mode](../algebra/nemenyi-ternary-tower-marked-standard-tensor-mode-20261227.md) — b29c4bdb29e404838cb17c81c5f58a8e05ae664a

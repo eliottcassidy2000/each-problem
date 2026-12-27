@@ -1,0 +1,21 @@
+# Erdős #142: a fixed carry bank at every scale and a unit carry after changing the modulus
+
+Let A be any maximum 3-AP-free subset of [0,N), R=r₃(N), H=⌊N^(1/4)⌋, and δ=r₃(H)/H. Scan the H odd moduli M ending at the largest odd M with 3M≤N. Uniformly over A, on all but O(√δ) of the *fraction* of the scanned moduli there are at least (1/48−o(1))R **disjoint physical triples** (a,b,c) with one common signed equation a+c−2b=tM, where t∈{−4,−3,−2,−1,1,2,3,4}. The middle entry is the named midpoint *in the residue progression*, not necessarily the middle physical site. All used sites are distinct modulo M.
+
+The four-label two-lane argument works under a narrow-shell relative density estimate. This three-lane argument replaces that estimate by an exact endpoint packing at every scale. The earlier [all-scale growing-label result](https://github.com/eliottcassidy2000/each-problem/commit/65752e7c3700379cdaf064891a0d8f8c252d0502) did not give a fixed palette.
+
+**Proof.** For every M with 3M≤N, take a maximum 3-AP-free A₀⊂[0,M) and form A₀∪(2M+A₀). A progression mixing the two lanes has lane contribution of magnitude at least 2M and within-lane digit contribution of magnitude at most 2(M−1). It cannot be an integer progression. Thus r₃(M)≤R/2. The unused terminal interval costs O(H) sites, which is o(R) by the elementary ternary-digit lower bound for r₃.
+
+To clean up the remaining set modulo M, charge one deletion per colliding pair. For any fixed lower site a and difference multiplier s∈{1,2}, the marked scan indices j for which a+sMⱼ∈A form a 3-AP-free subset of [H], since Mⱼ is affine in j. Sum over a,s: the mean cleanup cost is at most 2δR. Markov bounds the exceptional fraction by 2√δ at cleanup budget √δR. Pair counting bounds the cost of any minimum cleanup.
+
+On the distinct residues of the surviving sites, take a maximal matching of ordinary three-term progressions. Its unmatched residues are 3-AP-free in [0,M), so it has at least (R/2−√δR−O(H))/3 triples. In each triple the residue contribution is zero; the physical equation has t=i+k−2j for lanes i,j,k in {0,1,2}. Since A is 3-AP-free, t is nonzero, and since the three digits are distinct, there are eight possible signed labels. Pigeonhole proves the claim.
+
+**Rebasing to unit carry.** Given a chosen label t, set L=|t|M. The same named triples have a+c−2b=sign(t)L, and none collide after folding modulo L because M divides L. The four image bands, one per |t|, are disjoint for sufficiently large N since H=o(N); thus the good seams give (1−o(1))H distinct moduli in those four thin bands. At least (1/8−o(1))H selections can even use the same pair of sign and image band. If an *odd* modulus is required, instead take L equal to M times the odd part of |t|, leaving the fixed signed bank ±{1,2,4}; this is not an odd-unit theorem. Literal integer rebasing and within-triple residue injectivity were checked on all 26,884 nonzero lane patterns over ordinary triples for M≤25.
+
+This is unit carry only at an adaptively selected modulus, not a predetermined sign, modulus, or lane pattern. A matching also does not imply an entropy or extension penalty for an entire extremizer; neither signed mean nor the fixed-length asymptotic follows.
+
+## Archive connections
+- [Exact Gilbreath spacer cost](https://github.com/eliottcassidy2000/math/commit/cd9c44ddb22d88ffe3d2a989d7ba385b73161a1a): leave one empty lane, of width exactly M, to certify the no-carry comparison without assuming relative stability.
+- [Hexagon parity erasure](https://github.com/eliottcassidy2000/math/commit/8e74392f1f613c8605c28793c7c2a268bfabf710): the canceled datum and the surviving named direction are distinct. Here restricting to odd rebases cannot erase a dyadic factor.
+- [Named waggly flip families](https://github.com/eliottcassidy2000/math/commit/288ca03e395fb3c9924ca09badd877bddc7d6bfa): the finite move family is not its quotient count; retain t on each edge before normalizing the modulus.
+- [Carry atlas](https://github.com/eliottcassidy2000/abstract-structures/commit/d6effd0ec45a4c1ba85f68b8e548091255bd7a6c): its mixed-direction example distinguishes one-parameter compression from a common section; here a modulus chosen after t is explicitly not one fixed modulus for all labels.

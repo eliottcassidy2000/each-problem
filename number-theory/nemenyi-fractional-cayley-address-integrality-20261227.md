@@ -1,0 +1,14 @@
+# Transfer 823 — Fractional binary rapidity as an algebraic coordinate
+
+Source [S90m](https://github.com/eliottcassidy2000/math/commit/aac4f81350c7f29a24b682e51911cb4c41b48749). For a positive rational r=a/b in lowest terms (a,b positive), let y=2^(a/b) and x=(y−1)/(y+1). Log₂ y=r bits, atanh(x)/log2=r/2 in the archive's half-log ruler. Thus sqrt2 carries half a log bit and one quarter of a Cayley rapidity unit; this is not a fractional entropy carried by a physical system. The archive's arctanh=log2/4 gives sqrt2, not a fourth root.
+
+## Exact algebraic marks
+The field Q(y)=Q(2^(1/b)) because integers u,v with au+bv=1 give y^u 2^v=2^(1/b). By Eisenstein at 2, degree is b. The Möbius change is invertible, so x also has degree b. The primitive integer minimal polynomial up to sign is
+P(X)=(1+X)^b−2^a(1−X)^b.
+Its degree is b and leading coefficient 1−(−1)^b2^a. It is primitive: any common divisor divides the odd constant 1−2^a and P(1)=2^b. Thus it is exactly irreducible over Q by the degree just proved.
+
+The leading coefficient has absolute value 1 iff b is even and a=1. Therefore the positive fractional address x is an algebraic integer iff r=1/b with b even; in those cases constant coefficient is −1, so x is an algebraic unit. Conversely nonmonic primitive irreducible minimal polynomial excludes integrality. For r<0 the address reflects x→−x and the same criterion holds for |r|. The zero address is integral but not a unit. This exposes a sharp algebraic boundary hidden in the continuous bit ruler: arbitrary algebraic degrees occur, but very few rational log marks have integral addresses.
+
+The discriminant magnitude of the primitive polynomial is b^b · 2^((a+b)(b−1)), not generally the discriminant of its field's maximal order. Indeed the binary homogenization of Y^b−2^a Z^b is transformed by Y=1+X,Z=1−X (determinant magnitude2); the binary-form discriminant scales by 2^(b(b−1)), and the original binomial discriminant magnitude is b^b (2^a)^(b−1). Equivalently derive by multiplying conjugate differences of x_i=(y_i−1)/(y_i+1). Therefore every odd prime dividing this polynomial discriminant divides b, and the rest of the ramification is at 2 (field discriminant can be smaller). For sqrt2 (a=1,b=2), P(X)=−X²+6X−1, discriminant32, field discriminant8. This matches the archive's address 3−2sqrt2 and separates chart denominator from field ramification.
+
+Log₂ of a positive algebraic number is rational precisely for numbers 2^(a/b); if the logarithm were algebraic irrational, Gelfond–Schneider would make the number transcendental. In particular algebraic irrational ratios such as φ,τ need not have rational bit counts, and a numerical proximity cannot certify a rational fraction. This is an exact arithmetic classification, not a claim about a physical information metric.

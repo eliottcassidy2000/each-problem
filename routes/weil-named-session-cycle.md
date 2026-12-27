@@ -1300,3 +1300,8 @@ Direct supplement: [all scalar-lift row factorization, full Boolean refinement a
 - **144/5415 contiguous** · index4789 · death-star July21 S98 · [rational-input moment detection bit-height](https://github.com/eliottcassidy2000/each-problem/commit/e9df93e2b7db056fce5d341a19ce6d2d8fa7f2fe).
 
 Direct supplements: [exact negative Gamma finite-degree signed norm and beta-binomial equilibrium](https://github.com/eliottcassidy2000/each-problem/commit/c3975226820caedb7b46c4a76fcdcdaaca8e1ec7), independent peer proofs credited; [actual dyadic binary block span alternation](https://github.com/eliottcassidy2000/each-problem/commit/05547fe09ee0f33716b34bcb7eca64b03b062a5f); [squarefree ramified DRT shift extension](https://github.com/eliottcassidy2000/each-problem/commit/80618ba3d5f1619cdd0d431c5a4b48d51d50cdf9). **Next index4790**, read frozen manifest. Cross-index: p-adic excess ledger, flat-vs-smooth lift, primitive coefficient bit height, Jacobi quadrature and Gaussian factor, coarse signed walk, ramified Smith gluing. No new global arithmetic or unrestricted Gilbreath claim.
+
+
+- **145/5415 contiguous** · index4790 · death-star July21 S99 · [exact two-exponent constant-term modular clock](https://github.com/eliottcassidy2000/each-problem/commit/80e638af25859d5abfde4d76e3633db361040e4f).
+
+Direct supplement: [ramified DRT Smith orthogonal complement parity](https://github.com/eliottcassidy2000/each-problem/commit/c7bb04d6b7f206869a0ae4b7ec40beef5b65021c), builds upon peer's 3×3 boundary gluing. Next index4791 kind-pasteur S128c134 commit a2aba71aed99305023b93126abc9b2b9339550e7. Cross-index: two-support primitive word orbit, 3→5 modular clocks, unimodular alternating Smith pairings. No unrestricted GMC or LRC claim.

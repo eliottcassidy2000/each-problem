@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **886/7425**. Next expanded **6822**, base 2120 gewirtz_548_and_reciprocity_octaresidues_20261204. Wrap at 7424→0 until 5936.
+Completed **891/7425**. Next expanded **6827**, base 2125 grh_spectral_inertia_recovery_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -950,3 +950,8 @@ Completed **886/7425**. Next expanded **6822**, base 2120 gewirtz_548_and_recipr
 | 6819 | 2117 | first25_prime_pi_840_clock_20261204 | [Affine cycle ledger on the 41–43 seam](https://github.com/eliottcassidy2000/each-problem/commit/dacfca58543c955d6e35ff4e75302a1394758d9e) |
 | 6820 | 2118 | forty_one_forty_two_forty_three_atlas_20261204 | [Local stabilization of Bernoulli divisor iteration](https://github.com/eliottcassidy2000/each-problem/commit/5350e2011595c2a0f07dcc4e8b81c47f4de5a7ad) |
 | 6821 | 2119 | four_nine_totient_pythagoras_hexagon_20261204 | [Sparse totient observations recover Fermat-prime bits](https://github.com/eliottcassidy2000/each-problem/commit/7238745ef9edd659bcde3c28497587cf3d6101dd) |
+| 6822 | 2120 | gewirtz_548_and_reciprocity_octaresidues_20261204 | [Octahedral two-slot local coverage](https://github.com/eliottcassidy2000/each-problem/commit/3dcd4f636131589093159138f328972cde77d11c) |
+| 6823 | 2121 | golden_105_210_pell_packing_20261204 | [Golden invariant index multiplicity](https://github.com/eliottcassidy2000/each-problem/commit/3ecdeb377fc8f44fe6e8e9fd82b176da40bfdc14) |
+| 6824 | 2122 | golden_quintic_calegari_artin_neighbors_20261204 | [Two Frobenius traces recover full quintic factor type](https://github.com/eliottcassidy2000/each-problem/commit/d9a018ef63b83df1cd5b1e5b9d95d0104ee04e70) |
+| 6825 | 2123 | golden_quintic_five_norm_record_20261204 | [Golden quintic next exact norm record](https://github.com/eliottcassidy2000/each-problem/commit/ae40c8b2574add7eb1a53dc2ca2d90ba07a2f23b) |
+| 6826 | 2124 | grh_cyclic_tournament_covariance_20261204 | [Quadratic-error cyclic covariance compiler](https://github.com/eliottcassidy2000/each-problem/commit/b7e3e4f34598a13d584aa49b0a2372cb3bbd18a5) |

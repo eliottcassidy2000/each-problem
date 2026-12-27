@@ -897,3 +897,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 440/5415 · index5085 · main S232 · b7cffb6bc741262d4cc7cb6bebe40e4a4dc33a64 · full fixed colored-packing Burnside character via weighted orbit-length Hamilton quotients, prime cyclic H/p+p−1 and arbitrary cyclic length strata, 33 literal checks. Slack1798338960.513519. Next index5086 main S233.
 
 - 441/5415 · index5086 · main S233 · 734fb5c4417454414dd79e48c1a9b4e60d2c51ef · exact two-ended binary selector, three start choices and complementary palindrome endpoint balance parity, 524284 endpoint fibers. Slack1798339287.667289. Next index5087 main S234.
+
+- 442/5415 · index5087 · main S234 · 82f231c6a1e79714f67fdcad519fd95f9e8af067 · odd-H reversing involution forces exact positional pair type; twisted Burnside loop fibers, 35-core census and rational self-converse H7/H21 series. Slack1798339859.401029. Next index5088 main S235.

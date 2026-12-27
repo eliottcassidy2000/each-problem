@@ -1,0 +1,11 @@
+# Circular successor overlap and the path-to-cycle energy ratio
+
+Source: [S108i](https://github.com/eliottcassidy2000/math/commit/9dba7d377faf4f1e70b7fe1ce29e985933136aa6). The all-q path recurrence is now known; an exact circular variant preserves the boundary that the path omits.
+
+Fix an oriented reference cycle of n≥3 named sites, and choose another uniformly among (n−1)! cyclic orders with orientation retained. S,O count forward/backward common cyclic adjacencies. Write A=u−1,B=v−1, w_l=A^l+B^l, g(x)=x(1+Σ_{l≥1}w_l x^l). Then
+(n−1)! E[u^S v^O] = w_n + Σ_{m=1}^n (n/m)(m−1)! [x^n]g(x)^m.
+For a proper chosen subset of cyclic edges there are m=n−r unselected edges. Distinguished one of these cuts: n choices of its position, compositions of n into m block sizes, weighted by their selected-run orientations. Divide by m to forget the mark. Each collapsed configuration admits (m−1)! oriented cycle orders. The fully selected cycle allows exactly two orientations, so contributes the separate w_n (not a factorial block). This includes m=1, where the uniquely ordered full path closes into one cycle.
+
+At u=1+t,v=1−t the Walsh-energy coefficients for the random Hamilton-cycle count follow. Let s=n−2k≥1 and A(s,k)=[z^k]((1+z)/(1−z))^s. For r=2k selected edges the circle coefficient is n(s−1)! A(s,k)/[s(n−1)!]. The corresponding Hamilton-path coefficient is s! A(s,k)/n!, so their exact ratio is **n²/s²**. At the full-cycle degree n there is an additional 2/(n−1)! only for n even; odd levels vanish. Thus path and cycle have the same even-run coefficient bank but a different boundary tariff. Near the top degree this ratio can grow quadratically, so a deterministic path tail argument cannot be transferred by identifying only the shared blocks.
+
+For compatibility u=2,v=0, the exact unnormalized cyclic totals through n=8 are [[3,"8","2"],[4,"16","6"],[5,"54","24"],[6,"218","120"],[7,"1154","720"],[8,"7394","5040"]] (n,count,(n−1)!). Verified all cyclic permutations through n=8 at five (u,v) choices, 30 checks. The variance of the normalized Hamilton-cycle count starts 2/n+8/n²+O(n⁻³): k=1 gives 2n/[(n−1)(n−2)], k=2 contributes 2/n²+O(n⁻³), and higher terms are O(n⁻³) from the factorial-composition domination (split r≤n/2 and r>n/2; latter factorially small). This is an ensemble variance, not an individual Hamilton-cycle extremum.

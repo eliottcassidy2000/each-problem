@@ -1,0 +1,15 @@
+# Mod-five entropy of an actual two-gap tape: all sectors
+
+Following [central-binomial near-saturation](https://github.com/eliottcassidy2000/each-problem/commit/1a9e546bc0018683d1f76c310e9724e3dd05147e) and a peer's observation that distinct nonzero folded classes force switches on literal two-gap tapes, retain the actual prime residues as the controlling four-state path. For raw even prime gaps the deficit E is an even integer, so a confinement radius below two is in fact an exact saturation case. We work with any literal two-gap tape, whether obtained from saturation or otherwise.
+
+Fix distinct positive even gaps a,b and a starting prime >5. Every prefix sum added to the starting prime must avoid zero mod5. Write u=a mod5,v=b mod5. Let N_t count the accepted length-t words, summing over all four possible start residues. This counts a superset of actual prime words, not their frequency. The complete classification is:
+
+- u=v=0: N_t=4*2^t.
+- u=v nonzero: N_t=0 for t>=4.
+- exactly one zero: after multiplying by a unit and ordering 1,2,3,4 in the nonzero-step direction, allowed transitions are a self-loop and next site unless exiting. Matrix I+J where J is nilpotent shift of order 4, so N_t=sum_{j=0}^3 (4-j) binom(t,j), polynomial.
+- v=-u nonzero: the allowed graph is the four-vertex path, both directions permitted. Its spectral radius is 2cos(pi/5)=(1+sqrt5)/2; N_t is Theta(phi^t). This gives a strict upper entropy bound even when the folded class is CONSTANT.
+- distinct nonzero residues not opposites: after multiplying both by a unit and interchanging the two gaps, the set is {1,2}. The allowed rows are 1->{2,3}, 2->{3,4}, 3->{4}, 4->{1}. Characteristic polynomial λ^4-2λ-1 (two directed 3-cycles and one directed 4-cycle); positive Perron root λ≈1.39534 is strictly below phi (polynomial strictly increases for λ>=1 and is positive at phi). The graph is strongly connected and aperiodic, so N_t=Theta(λ^t). The non-opposite classes are distinct folded classes. This accounts for the forced switches more tightly by tracking valid residues rather than only counting switches.
+
+For completeness any nonzero distinct nonopposite pair is equivalent to {1,2}: ratios 2 and 3=2^-1 give that class; the remaining ratio 4 is the opposite case. If there is one zero then at most three nonzero steps can occur, regardless of positions; this proves the binomial formula directly. The path and directed graph counts are finite-dimensional Perron–Frobenius, with fixed positive constants (all start residues summed). The only sector with full log2 entropy is the double-zero pair. Thus the folded class can miss a strong constraint, but the four actual nonzero prime residue states detect it.
+
+This controls counts of admissible gap tapes for fixed literal a,b, not the presence of actual consecutive-prime blocks or the unscaled magnitude distribution. For confinement radius two or more, each extreme may carry additional literal gaps: construct a weighted version with multiplicity per residue rather than substitute the binary formula directly. No unrestricted Gilbreath result.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **266 = kind-pasteur:2026-03-14:S98**, completed **668/5432**.
+The audit recovery is complete. Current next index **269 = kind-pasteur:2026-03-14:S101**, completed **671/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1077,3 +1077,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 666 | 263 | kind-pasteur:2026-03-14:S95 | [S95 regular odd-cycle Catalan limit and independent odd Mersenne rail](../tournaments/nemenyi-s95-regular-cycle-leibniz-and-odd-mersenne-rail-20261227.md) — f55183a8fe1a276675bbb602ed57c44c08829e8c |
 | 667 | 264 | kind-pasteur:2026-03-14:S96 | [S96 exact root-of-unity minimum valuations and eighth-root rigidity](../tournaments/nemenyi-s96-root-prime-power-exact-valuations-20261227.md) — 20e86b9bf751fdbc4e5b0ee037c551d37a27fa3e |
 | 668 | 265 | kind-pasteur:2026-03-14:S97 | [S97 Fano directed triangle realizations and six-cycle repair detector](../tournaments/nemenyi-s97-fano-drt-norm-repair-20261227.md) — 6d8d2a4b38df73a66b5b1c6f083f3983b5c9e674 |
+| 669 | 266 | kind-pasteur:2026-03-14:S98 | [S98 projective plane regular orientation and exact noncollinear triangle law](../tournaments/nemenyi-s98-projective-plane-line-orientation-20261227.md) — 971bfbbb12c594ed7e2d27991208da92f9b85c7a |
+| 670 | 267 | kind-pasteur:2026-03-14:S99 | [S99 full forward polynomial versus cycle packing and exponential hash aliases](../tournaments/nemenyi-s99-forward-polynomial-hash-collision-lattice-20261227.md) — 35731e76162d5e6830c38ce9a8f36e27c0b6c900 |
+| 671 | 268 | kind-pasteur:2026-03-14:S100 | [S100 Baer line extensions and exact one-error Fano feedback](../tournaments/nemenyi-s100-baer-partition-and-adaptive-fano-lie-budget-20261227.md) — a54f7ce64638063bc09f5fd3e1fd7db138369dc5 |

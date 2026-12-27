@@ -1,0 +1,18 @@
+# Transfer 1768 — exact upper-obligation matching law up to height 2n−2
+
+Source https://github.com/eliottcassidy2000/math/commit/fa44a9dd3082317cd9d9de048dfc96670c111762 (S547/THM-390 AP cover core). Status: exact bounded-height divisor-cover theorem, not LRC for arbitrary heights.
+
+Let U={ceil(n/2),...,n−1}, n≥3. Covering all open denominator obligations q=2,...,n−1 is equivalent to covering only U: every lower q has a multiple in U as in THM-390. Let V be any set of positive speeds max V≤2n−2. An individual speed covers at most two distinct obligations in U. If it covers two, they must be 2a,3a and the speed is 6a. Proof: the possible quotients v/u for u∈U lie in {1,2,3}. Quotient1 is incompatible with another quotient because then v<n and v/2<n/2. Thus a double carrier has integer quotients2,3, giving precisely the displayed pair. Conversely every 6a≤2n−2 with 2a,3a∈U covers that pair. There is no triple carrier.
+
+Build graph D on U with edge {2a,3a} iff 6a∈V and both endpoints are in U. It is a union of paths and isolated vertices: each vertex has at most one possible 3/2-successor and one 2/3-predecessor, and any directed successor strictly increases; an undirected cycle would require a repeated multiply-by-3/2 iteration returning to its start. If V covers all U, its exact minimum open-obligation subcover size is
+  |U|−ν(D)=floor(n/2)−Σ_components floor(|component|/2).
+For upper bound, choose the distinct carriers of a maximum matching; each unmatched obligation can be covered with one more available carrier. For lower bound, in any subcover assign each obligation to one selected carrier that covers it. Each carrier is assigned at most two obligations. Those assigned two define pairwise disjoint edges, hence at most ν(D). Thus at least |U|−ν(D) selected carriers are needed. This avoids an assumption that each obligation must have a singleton carrier; it works for arbitrary V that covers U in this height band.
+
+When H<6 ceil(n/4), no double carrier is possible, so every covering V in that band has min cover size exactly floor(n/2). If ceil(n/4)≤floor((n−1)/3), the first possible double carrier is 6 ceil(n/4). At n14 that is24 (pair8,12); n18 it is30 (pair10,15). This gives an all-system proof of the bounded n14≤16 / n18≤20 cover-size observation in S546, and explicitly explains where it can fail at higher height. No assumption of primitivity is needed.
+
+Exact controls for n4..10 and all (n−1)-element subsets of [1,2n−2]: 66,188 total configurations, 21,551 covering U; each direct subset-cover DP minimum agrees with the path-matching formula. Global minimum among covering sets in these banks is respectively1,2,3,2,3,4,4. These are obligation-cover counts, not observer margin values. The next regime H≥2n allows quotient4 and additional pair/triple channels, so path matching is no longer a complete model.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/4c6d06001f8d5212412c1a8b172ede2a284bbadb — klein-2026-06-30-S38: HYP-3734 -- Farey-neighbor question PROVED to a reduction (a_1=n-1 proved via THM-523 floor + construction<ceiling; Farey-nbr <=> binding D≡1 mod(n-1), verified n=7..14); small-depth spread family = up-set [k_min,inf), k_min=2,2,4,4,3; obstruction = rung-k radius floor(kD/(k(n-1)+1)) per modulus, radius-0 layer = THM-523 resonances, radius-1 band over-constrains as n grows
+- https://github.com/eliottcassidy2000/math/commit/0e64888570b0421dcec5614925b5e88cc4bf46fc — kind-pasteur-2026-03-22-S20ax: factorial web -- f(n)=(1/2)_k/k!, pi from fibers
+- https://github.com/eliottcassidy2000/math/commit/cf5cd65962458ad1840225483b2dcbd4b29dba96 — codex-2026-06-21-S75: add one-far endpoint period certificate

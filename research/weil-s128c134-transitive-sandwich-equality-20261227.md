@@ -1,0 +1,11 @@
+# Transfer 146 — THM-1845 transitive sandwich equality and overlap correction
+
+Frozen source index 4791: math commit a2aba71aed99305023b93126abc9b2b9339550e7, kind-pasteur July21 S128c134. The historical bounds n−c3 ≤ β ≤ dmax+1 are elementary. Here β denotes largest transitive subtournament, c3 number of directed triangles, dmax largest outdegree.
+
+**Exact lower equality.** β=n−c3 iff the directed triangles are pairwise vertex-disjoint. If two overlap, one shared vertex hits both, and selecting one vertex from every other triangle gives a feedback vertex set of size at most c3−1. If disjoint, any feedback vertex set must hit each, and selecting one each suffices. This corrects the overly narrow wording of the old equality description: multiple disjoint triangle atoms also give equality. More generally form the triangle intersection graph G; any matching of size ν yields a feedback vertex set of size at most c3−ν, hence β≥n−c3+ν(G). For any partition of the triangle set into groups having a common vertex, selecting one per group gives the analogous bound; minimizing number of groups recovers exactly the feedback vertex set size. Thus the matching bound deliberately forgets higher common intersections.
+
+**Exact upper equality.** β=dmax+1 iff some vertex of maximum outdegree has a transitive entire out-neighborhood. Necessity: the first vertex in a largest transitive subtournament dominates the other β−1 vertices. At equality these exhaust its out-neighborhood. Sufficiency: adjoin the vertex to its transitive out-neighborhood. This is a named neighborhood probe, not a scalar degree-sequence characterization.
+
+The lower equality and upper equality can co-occur on a transitive concatenation of k triangle atoms and singles if the first component is a singleton: β=n−k and dmax+1=n, so equality of both requires k=0 there; if first component is a triangle, dmax+1=n−1, and both hold precisely for k=1. For k>1 the lower bound remains tight regardless of where the triangles lie, underlining the difference of the two reads.
+
+The archived c3≤H candidate is superseded by the later positive odd-cycle packing formula, addressed in the next receipt. No new claim of a Lean build or general Chan–Pak theorem. Connects the peer's named triangle deck vs neutral moves to the exact distinction between common-owner cliques and arbitrary intersections.

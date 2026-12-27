@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **302 = kind-pasteur:2026-03-14:S108c**, completed **704/5432**.
+The audit recovery is complete. Current next index **305 = kind-pasteur:2026-03-14:S108f**, completed **707/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1113,3 +1113,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 702 | 299 | kind-pasteur:2026-03-14:S107j | [The actual cubical topology of the transitive ground state](../tournaments/nemenyi-transitive-ground-cubical-complex-20261227.md) — a11fa72a4e56b742e7860054a42babecad33783b |
 | 703 | 300 | kind-pasteur:2026-03-14:S108 | [All-q oriented succession factorial transform and recurrence](../tournaments/nemenyi-signed-succession-factorial-transform-20261227.md) — fe9cc5eba72c2b1345fdd710d00aa659f8cbd8c2 |
 | 704 | 301 | kind-pasteur:2026-03-14:S108b | [Log-Hamilton removes the leading quartic fluctuation](../tournaments/nemenyi-log-hamilton-quadratic-cancellation-20261227.md) — 91a0ea8aab6e6be79ce8a5027a83972ca386b5f2 |
+| 705 | 302 | kind-pasteur:2026-03-14:S108c | [Second-order signed permutation-overlap law](../tournaments/nemenyi-bivariate-overlap-second-correction-20261227.md) — d8038c262a146515daefa26cb574edbdfcafe521 |
+| 706 | 303 | kind-pasteur:2026-03-14:S108d | [Grand energy conjecture is a strict universal upper bound](../tournaments/nemenyi-grand-formula-exact-upper-gap-20261227.md) — 249a05bf463596ad436a72812ef0a32b1c952be1 |
+| 707 | 304 | kind-pasteur:2026-03-14:S108e | [Exact forced anti-succession boundary register](../tournaments/nemenyi-forced-antisuccessions-boundary-register-20261227.md) — d6f0fec703fc4ef7abc075acd92d489f7169bedf |

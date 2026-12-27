@@ -1,0 +1,18 @@
+# S55: exact integral deletion failure in the actual regular complex
+
+Source [S55](https://github.com/eliottcassidy2000/math/commit/12d9bf2b24295e7ddfcef15a0abcc64c92476de9). The archival b3=b4=1 distinct-path exceptions contain both live and dead deletion maps. The companion S54 board [162,204,105,241,103,194,129,20] gives a stronger *regular* counterexample, where H4 of both parent/card vanishes.
+
+Delete vertex 7. Child row masks [34,76,105,113,103,66,1]. Exact raw signed unit-rank table through p5:
+regular parent A=(28,88,278,890,2839), F=(0,27,185,786,2748), U=(7,48,225,838,2800).
+regular child A=(21,51,123,301,735), F=(0,16,87,277,723), U=(6,31,107,292,732).
+Each image saturated by unit pivots; H1=H2=H4=0 and H3=Z on both sides. Parent B3 rank52. Adding the entire child Z3 lattice (rank16) leaves combined rank52 with unit pivots: hence child cycles lie IN the parent B3 integrally. The H3 map is zero over Z and every field. This rebuts the idea that vanishing H4 at both boards guarantees injectivity. LES now gives H3(T,A)=Z and H4(T,A)=Z (the latter from the kernel inclusion, despite both absolute H4 being zero).
+
+In the distinct convention this same parent has H3=Z and H4=Z; child H3=Z and H4=0. Parent B3 rank48, adding child cycles rank15 still rank48, so H3 map zero integrally there too. Relative H3=Z, H4=Z² by LES. All three other nonzero H3 cards (v=0,5,6) have primitive inclusion rank1 in both conventions (combined ranks49 or53 with unit pivots). Other cards have H3=0 over GF2. This is a single board with two behaviors despite equal source/target ranks. No blanket claim about higher regular homology.
+
+## Exact inclusion replay
+Construct parent admissible boundaries by eliminating forbidden face rows while carrying allowed face columns, and child cycles by eliminating the entire boundary while carrying path coordinates, then stack. Unit elimination yields generating kernels over Z and saturated final spans.
+```js
+function incZ(R,D,p,v){let V=Array.from({length:R.length},(_,i)=>i),C=V.filter(i=>i!==v);function paths(V,k){let L=V.map(i=>[i]);for(let j=0;j<k;j++){let next=[];for(let q of L)for(let i of V)if((R[q[q.length-1]]>>i&1)&&(!D||!q.includes(i)))next.push([...q,i]);L=next}return L}let P=paths(V,p),idx=new Set(P.map(q=>q.join(",")));function plus(M,k,d){let n=(M.get(k)||0)+d;n?M.set(k,n):M.delete(k)}function cols(L,split){let F=[],A=[];for(let q of L){let f=new Map(),a=new Map();for(let j=0;j<q.length;j++){let z=q.filter((_,i)=>i!==j);if(z.some((x,i)=>i&&z[i-1]===x))continue;let k=z.join(",");plus(split&&idx.has(k)?a:f,k,(-1)**j)}F.push(f);A.push(a)}return [F,A]}function elim(F,A){let piv=[],ker=[];for(let j=0;j<F.length;j++){let x=F[j],y=A[j]||new Map();for(let [k,z,w]of piv){let c=x.get(k)||0;if(c){for(let [i,a]of z)plus(x,i,-c*a);for(let [i,a]of w)plus(y,i,-c*a)}}if(!x.size){if(y.size)ker.push(y);continue}let hit=[...x].find(([k,a])=>Math.abs(a)===1);if(!hit)throw Error("nonunit pivot");let [k,a]=hit;if(a===-1){for(let [i,b]of x)x.set(i,-b);for(let [i,b]of y)y.set(i,-b)}piv.push([k,x,y])}return{rank:piv.length,ker}}let [f,a]=cols(paths(V,p+1),true),bp=elim(f,a).ker,cp=paths(C,p),[g]=cols(cp,false),zc=elim(g,cp.map(q=>new Map([[q.join(","),1]]))).ker;let B=elim(bp.map(m=>new Map(m)),[]).rank,stack=elim([...bp,...zc].map(m=>new Map(m)),[]).rank;return{B,stack,inclusionRank:stack-B,cycles:zc.length,parentBoundaries:bp.length}}
+for(let d of [true,false])for(let v of [0,5,6,7])console.log(d,v,incZ([162,204,105,241,103,194,129,20],d,3,v));
+```
+The raw rank function is in the S54 companion. The peer's named score-null Walsh witnesses also distinguish an actual inclusion/observer from the dimension of its ambient spaces.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **182 = kind-pasteur:2026-03-10:S51**, completed **584/5432**.
+The audit recovery is complete. Current next index **185 = kind-pasteur:2026-03-10:S54**, completed **587/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -993,3 +993,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 582 | 179 | opus:2026-03-09:S57 | [Equal outdegree and isomorphic rooted shores do not determine H3 inclusion](../tournaments/nemenyi-h3-inclusion-same-shore-isomorphism-20261227.md) — ee9a92ae840d5daab95c2a6970cd4eee6d154d96 |
 | 583 | 180 | opus:2026-03-09:S58 | [Ghost-cycle equivalence does not imply H3 inclusion injectivity](../tournaments/nemenyi-ghost-projection-not-deletion-injectivity-20261227.md) — bf893f2996a43ad20746ce7698e8d66ef74b702a |
 | 584 | 181 | kind-pasteur:2026-03-10:S50 | [Exact zero-sum-free rotation test and nonpalindromic distinct path ranks](../tournaments/nemenyi-mersenne-zero-sum-rotation-test-20261227.md) — 5065f6bc95525b50e8b877c71f09d59e105ea7f2 |
+| 585 | 182 | kind-pasteur:2026-03-10:S51 | [Claw-free odd-cycle conflict graphs classified by triangle packings](../tournaments/nemenyi-odd-cycle-conflict-claw-classification-20261227.md) — 2e46b59fa8c5e267159fb3f95094eb8b1a8eb117 |
+| 586 | 183 | kind-pasteur:2026-03-10:S52 | [Free rooted constraints versus character-dependent differential ranks](../tournaments/nemenyi-cayley-root-symbol-boundary-rank-20261227.md) — fabb122c7f57c166f7a45f83e9edb4fab1754702 |
+| 587 | 184 | kind-pasteur:2026-03-10:S53 | [Two-prime agreement is not rank certification; exact modular certificate bounds](../tournaments/nemenyi-modular-rank-certification-two-prime-counterexample-20261227.md) — 8f91840b2361c7f62b31f1fe84f5d63953c900ef |

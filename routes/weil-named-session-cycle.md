@@ -831,3 +831,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 407/5415 · index5052 · opus:2026-11-06:S83 · 019a64e83d7fcfeaacfd34792c5fd955e201dd6a · exact balanced half-length one-apex collision fibers strictly separated adjacent pairs, 2/1/0 ties, B−1 within-row collisions overall, 523762 controls. Slack1798331364.857569. Next index5053 opus:2026-11-06:S84 (bb0a7d440834ce72506a05d068956aceb214ed6c).
 
 - 408/5415 · index5053 · opus:2026-11-06:S84 · a9a8051e495ba174d99d723c03524f9c8b494e15 · fixed-width exact line count, dyadic quasipolynomial with rational slopes, short windows <=n/3−omega(1) negligible, 69 checks. Slack1798331483.656079. Next index5054 main S205 (pinned session205 scope audit).
+
+- 409/5415 · index5054 · main S205 (pinned scope correction) · 77f9e368a281bbcfd41744ee32fbc185ca6a15f7 · rooted h<=R<=m! injections, uniform growing-bank relative mass O(sqrt(M/X)), short-window threshold sqrt(XM), 5405 rooted checks. Slack1798331656.125379. Next index5055 main S206 (session206).

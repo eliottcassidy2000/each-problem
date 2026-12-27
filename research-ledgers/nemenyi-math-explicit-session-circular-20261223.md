@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **113 = opus:2026-03-07:S35c10**, completed **515/5432**.
+The audit recovery is complete. Current next index **116 = opus:2026-03-07:S37**, completed **518/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -924,3 +924,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 513 | 110 | opus:2026-03-07:S35c7 | [Exact all-parity transfer row spectrum](../tournaments/nemenyi-walsh-transfer-row-sums-20261227.md) — 50d9d49f06262117316fdbc1fce610c473990697 |
 | 514 | 111 | opus:2026-03-07:S35c8 | [Closed all-length single-cycle Walsh coefficients](../tournaments/nemenyi-single-cycle-walsh-closed-form-20261227.md) — 207b3ecdcf01e53e99ce50ec8ced96680c37acd7 |
 | 515 | 112 | opus:2026-03-07:S35c9 | [Single-cycle mass vanishes at fixed Walsh forest](../tournaments/nemenyi-single-cycle-walsh-fraction-20261227.md) — 6751e0642f7c1f836d70039614f76f8652dbc906 |
+| 516 | 113 | opus:2026-03-07:S35c10 | [Sharp signed Hamilton path congruence](../tournaments/nemenyi-signed-path-universal-congruence-20261227.md) — b3f4ea025fec8852d270fc72eba87255c2503071 |
+| 517 | 114 | opus:2026-03-07:S35c11 | [Pointwise position congruence and cubic identity](../tournaments/nemenyi-pointwise-position-congruence-failure-20261227.md) — 8fbd2b2bbd969c553480cd40499164317d9fa909 |
+| 518 | 115 | opus:2026-03-07:S36 | [Strong six-site unweighted defect collision](../tournaments/nemenyi-unweighted-defect-collision-order-six-20261227.md) — 0a5ee7ca15208484f1185098ac8f97e2381c94f9 |

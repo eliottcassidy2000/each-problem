@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **311 = kind-pasteur:2026-03-14:S110**, completed **713/5432**.
+The audit recovery is complete. Current next index **314 = kind-pasteur:2026-03-14:S110d**, completed **716/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1122,3 +1122,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 711 | 308 | kind-pasteur:2026-03-14:S109 | [Global TV ceiling and asymptotically optimal score observer](../tournaments/nemenyi-hamilton-planting-tv-global-ceiling-20261227.md) — 29d8f77af951d8b9ffa86c41acf7fa39f193f2e0 |
 | 712 | 309 | kind-pasteur:2026-03-14:S109b | [All-order variance asymptotics and polylogarithmic singular terms](../tournaments/nemenyi-hamilton-variance-polylog-singular-expansion-20261227.md) — b72e8f94514d6d7c3db06cbc58e7ffc233a68bbc |
 | 713 | 310 | kind-pasteur:2026-03-14:S109c | [Second-order Rényi, KL and Hellinger distances of Hamilton planting](../tournaments/nemenyi-hamilton-planting-renyi-second-order-20261227.md) — 9c000e64a90d4fb32d33e43f1c7599cde2ccb057 |
+| 714 | 311 | kind-pasteur:2026-03-14:S110 | [Exact Rényi law of named Walsh coefficient weights](../tournaments/nemenyi-walsh-magnitude-renyi-macroscopic-level-20261227.md) — 9b9111c702c6d6133eaea4b2f5faada1abffdda7 |
+| 715 | 312 | kind-pasteur:2026-03-14:S110b | [Exact best nonadaptive Hamilton variance read up to n−1 arcs](../tournaments/nemenyi-optimal-nonadaptive-hamilton-query-star-20261227.md) — 786b84b5eb9630bcc7e460d483e5d87241e54b32 |
+| 716 | 313 | kind-pasteur:2026-03-14:S110c | [Switch-orbit quadratic energy and DRT equality](../tournaments/nemenyi-switching-orbit-quadratic-score-variance-minimum-20261227.md) — b91e34450b3da4a16f8f14cabfad27acd3401323 |

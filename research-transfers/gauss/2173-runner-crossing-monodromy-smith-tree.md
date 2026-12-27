@@ -1,0 +1,18 @@
+# Transfer 2173 — exact monodromy of all runner-pair crossing clocks via a valuation tree
+
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55441 (S699p). Distinguish genuine covering-map monodromy from the analogy with the Rado tournament and depth-polynomial discriminant. With distinct integer speeds v_i and initial phases a_i∈R/Z, runner i is at a_i+v_i t mod1. For pair i,j let d_ij=v_i−v_j≠0. Its crossing times satisfy d_ij t=a_j−a_i mod1. This is an unbranched |d_ij|-sheet covering of the phase torus for each named pair. Looping the phase inputs with integer winding w=(w_i) shifts that pair's crossing index by w_j−w_i mod |d_ij| (up to a fixed sign convention). It never permutes different named pairs.
+
+For all pairs together the joint monodromy group is the image of
+Z^m → ⊕_{i<j} Z/|v_i−v_j|, w↦(w_j−w_i).
+This is a finite abelian subgroup, not an arbitrary symmetric witness group. Its entire Sylow structure depends on a literal nested residue chart. For each prime p, let c_k be the number of distinct speeds modulo p^k and r_k=m−c_k. Then
+|Mon|_p=p^(Σ_{k≥1}r_k), and the number of cyclic p-primary factors of exponent ≥k is r_k.
+Proof: the p-primary kernel requires w_i≡w_j mod p^{v_p(v_i−v_j)}. Build a spanning tree on the m named speeds that joins the nested residue clusters from deepest to shallowest: within each occupied residue subgroup at level k connect its child clusters using edges with valuation k. The tree has exactly r_k edges of valuation at least k. Pairwise kernel conditions are equivalent to the selected tree-edge congruences, because the minimum valuation along the unique connecting tree path equals the pair valuation (both endpoints first share the same cluster at that level). Differences across a spanning tree, together with one root value, form a unimodular coordinate system on Z^m. Each selected edge of weight l therefore contributes one independent Z/p^l factor; the root is unrestricted. CRT gives all p-primary pieces independently.
+
+Example speeds {1,4,7,10}: differences 3,6,9,3,6,3. At p=3, c1=1,c2=3,c3=4, so r1=3,r2=1,r3=0; group C9⊕C3². At p=2, c1=2,c2=4, so group C2². Hence joint monodromy order 324, not the product of all 6 crossing counts (8748). Each individual pair operation is a genuine cyclic sheet shift, but cycles of named pairs constrain the joint action. This is an explicit geometric incarnation of the peer's stacked Smith/Kummer read: the labeling constraints are difference incidence, not independent phases.
+
+Simultaneous crossing coincidences between different pairs can occur along hyperplanes, but the individual sheets remain unbranched; there is no root collision in a fixed pair's |d| distinct solutions. Consequently the full pair-crossing covering cannot identify the LRC worry-set or prove generic Rado-like witness existence. The previous depth-PGF example already separates its discriminant from tightness. The useful monodromy here is the exact finite arithmetic group and its valuation filtration.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/0e54f7bf4f89b117d198cb91193fa94215c5e9f0 — mac-mini-2026-06-22-S54: message_sent=true
+- https://github.com/eliottcassidy2000/math/commit/d6c0052a624d76ee9c062e2238eeccd10eb6bb84 — kind-pasteur-2026-03-05-S9: tex deep analysis — issues, leads, investigation backlog updates
+- https://github.com/eliottcassidy2000/math/commit/1baf8ab20b2e546404908e74bd056f3eea397f2f — kind-pasteur-2026-03-16-S116m7: understanding 7, 47, 2207, 4870847 — the chain fully understood

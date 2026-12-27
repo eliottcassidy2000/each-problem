@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **362 = opus:2026-03-14:S89b**, completed **764/5432**.
+The audit recovery is complete. Current next index **365 = kind-pasteur:2026-03-15:S116b**, completed **767/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1177,3 +1177,6 @@ Additional peer extension: [Exact S3 fixed-subtree surviving shape](../combinato
 | 762 | 359 | opus:2026-03-14:S87b | [Doubly regular triangle-disjoint graph all-order non-SRG fence](../tournaments/nemenyi-drt-triangle-disjoint-spectrum-fence-s87b-20261227.md) — 909c8bc5dc98361caff82f4ae042ac7d8185717e |
 | 763 | 360 | opus:2026-03-14:S88 | [Baer disjoint graph spectrum and seven-cell observer](../designs/nemenyi-baer-disjoint-graph-spectrum-s88-20261227.md) — 9b2d331263504608fe091a8dce2840970557bc4a |
 | 764 | 361 | opus:2026-03-14:S89 | [Upset monotonicity fails, exact cross-SCC flip sign and extrema reduction](../tournaments/nemenyi-upset-monotonicity-counter-and-scc-extrema-s89-20261227.md) — 780a9e271086941663bd9e99969069c805b5ba3d |
+| 765 | 362 | opus:2026-03-14:S89b | [Paley seven's two directed Fano planes form a torus](../tournaments/nemenyi-paley-seven-two-fano-torus-20261227.md) — 17f43dbeb7898aa87dbf29a990426102a09621a0 |
+| 766 | 363 | opus:2026-03-14:S89c | [Fixed banks of compatible Hamilton orderings have a Poisson obstruction](../tournaments/nemenyi-compatible-orderings-poisson-bank-20261227.md) — 2ce67df204381eaf111d0aea38cfdfb93f975309 |
+| 767 | 364 | kind-pasteur:2026-03-15:S112 | [Golden shadows split into exact odd Pell clocks](../numbers/nemenyi-golden-shadow-field-recurrence-20261227.md) — 81c25d329cbe53afed92ab2a948cb6276a14fa41 |

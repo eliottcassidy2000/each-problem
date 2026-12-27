@@ -1,0 +1,11 @@
+# Allowed-path Euler alternating sum: the full identity
+
+[March 9 S44 session log](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md) reports chi_A=sum_p(-1)^p |A_p| always odd and 1 at order4. In the globally distinct-vertex convention this has a closed perfect-packing read, not a topological invariant.
+
+Let A_p count allowed directed paths with p edges and distinct sites. Let P(y)=1+sum_{p>=0}|A_p| y^(p+1). The [support-grade path identity](https://github.com/eliottcassidy2000/each-problem/commit/6b858dbae27bd2c157c91d80167bc65f8a76d52d) gives P(y)=sum_{disjoint named odd-cycle packs C}2^q y^s (1+y)^(n-s), where q number of cycles, s total occupied sites. Evaluate at y=-1. All packs with any uncovered site vanish. Thus for nonempty T:
+chi_A(T)=1-P(-1)=1-(-1)^n sum_{perfect odd-cycle packs}2^q.
+In particular chi_A is odd; for positive even n it is <=1 and congruent 1 mod4 (perfect covering uses even q>=2); for odd n it is >=1 and congruent 1+2c_n mod4, where c_n is number of full directed n-cycles. At n=4 no perfect pack exists, giving 1 as observed. At n6 an ordinal pair of directed triangles gives chi_A=-3, and at n3 the directed triangle gives chi_A=3. A transitive tournament has no perfect pack and chi_A=1 by the elementary binomial alternating sum.
+
+More generally derivatives at -1 give the near-perfect support grades: the coefficient of z^j in P(-1+z) equals sum over packs with n-s<=j of 2^q (-1)^(n-j) binom(s,j-(n-s)), using binomial zero outside range. Equivalently for each pack expand (-1+z)^s z^(n-s). The diagonal at j=n-s recovers that support grade after subtracting all tighter covers. Thus a local Taylor observer at -1 counts the weighted incidence layers starting from perfect packing. This parallels the [finite cumulant packing jet](https://github.com/eliottcassidy2000/each-problem/commit/6c4ba75374e25df2dd7fd4ae16b2581acf6aad45), but the grading is uncovered support rather than cycle deficit.
+
+This is not chi(Omega), since the raw allowed paths are not a chain complex under simply projecting forbidden faces; genuine Euler characteristic must subtract each forbidden-matrix rank with its own sign. It does not establish H2=0 or odd Betti booleanity. The statement is finite only for the globally distinct-vertex convention.

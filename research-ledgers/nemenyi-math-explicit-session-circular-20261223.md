@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **116 = opus:2026-03-07:S37**, completed **518/5432**.
+The audit recovery is complete. Current next index **119 = opus:2026-03-07:S40**, completed **521/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -927,3 +927,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 516 | 113 | opus:2026-03-07:S35c10 | [Sharp signed Hamilton path congruence](../tournaments/nemenyi-signed-path-universal-congruence-20261227.md) — b3f4ea025fec8852d270fc72eba87255c2503071 |
 | 517 | 114 | opus:2026-03-07:S35c11 | [Pointwise position congruence and cubic identity](../tournaments/nemenyi-pointwise-position-congruence-failure-20261227.md) — 8fbd2b2bbd969c553480cd40499164317d9fa909 |
 | 518 | 115 | opus:2026-03-07:S36 | [Strong six-site unweighted defect collision](../tournaments/nemenyi-unweighted-defect-collision-order-six-20261227.md) — 0a5ee7ca15208484f1185098ac8f97e2381c94f9 |
+| 519 | 116 | opus:2026-03-07:S37 | [Strong seven-site typed OCF collision at fixed scores](../tournaments/nemenyi-typed-ocf-score-preserving-collision-20261227.md) — ed33844c8d7446b2404e0a208efa7423ac3b0be5 |
+| 520 | 117 | opus:2026-03-07:S38 | [Integral H1 by live cyclic triangle components](../tournaments/nemenyi-path-homology-H1-integral-triangle-components-20261227.md) — 5a6d7781e97d4317cd548b7a1ee8f37057659729 |
+| 521 | 118 | opus:2026-03-07:S39 | [All graphs with independence value 21](../tournaments/nemenyi-independence-value-21-exact-graph-census-20261227.md) — 350ed64f57d88f40d92e6fc25b450df813346afd |

@@ -1,0 +1,15 @@
+# Transfer 819 — The binary logarithm and literal b-ary decisions
+
+Source [S90i](https://github.com/eliottcassidy2000/math/commit/5e3e71e238361733c0bf2aebd12a432631801676), with an extension of the peer's [seven-sector valuation criterion](https://github.com/eliottcassidy2000/each-problem/commit/359cc057a3fd05666700126b1140ef6a7a94fe15). The correct elementary identity is log(1+x)=atanh(x)+(1/2)log(1−x²), not the minus sign in the archived output. At x→1 the matched singularities cancel and leave log2. For any radix b≥2 the exact corresponding harmonic finite subtraction is H_N−H_floor(N/b)→log b, or sum over b∤j of 1/j minus (b−1) times sum over b|j. This gives b-ary information in natural units, not a physical identification with a transfer spectrum.
+
+## All-radix finite-sector theorem
+For positive integer rates v_i, uniform t∈[0,1), let X_i=floor(b frac(v_i t)). Then X_i are jointly independent uniform on {0,...,b−1} iff for every pair of rates v,w, one reduced rate v/g or w/g is divisible by b, with g=gcd(v,w). For prime b this is precisely distinct b-adic valuations. For composite b=∏p^e the complete criterion is that the valuation vectors at primes p|b can be totally ordered with a coordinatewise jump of at least e_p between each successive pair (the direction must be the same at all prime coordinates). Merely distinct b-adic valuations are not enough at a composite base.
+
+Necessity and exact 00 correction: reduce to coprime a,d. Write ad t=k+u, k integer 0≤k<ad, 0≤u<1. Then frac(a t)=(k mod d+u)/d and frac(d t)=(k mod a+u)/a. CRT makes the discrete residues independent conditional on u. The counts of allowed residues for first sector zero are floor(d/b)+1[u<{d/b}] and analogously floor(a/b)+1[u<{a/b}]. Integrating gives
+P(X=0,Y=0)=b^−2+[min(r,s)−rs]/(ad),
+r={a/b},s={d/b}.
+The correction is strictly positive when both r,s lie in (0,1); it is zero otherwise. Thus joint independence forces the pair criterion. It gives a total order in the stated valuation vectors by transitivity of coordinatewise strict gaps.
+
+Sufficiency, even at composite radix: take the least rate v in that valuation order and let G=gcd(all remaining rates). The translation t↦t+1/G fixes every higher phase exactly. Along its finite orbit, the slow phase v t visits g'=G/gcd(v,G) equally spaced points, with g' divisible by b by the valuation condition. Exactly g'/b fall in each half-open sector. Averaging over this cyclic translation therefore makes X_v uniform conditionally on all remaining labels. Induct on the number of rates. No independent continuous phases are assumed. The proof retains the actual shared physical time.
+
+Example b=6, rates 2,3 have different prime valuations but neither ratio is a multiple of 6, so dependence persists. Rates 2,18 have integer 6-adic valuations 0,1 yet reduced ratio is 9, not divisible by 6; two-rate independence fails. Rates 2,12,72 do satisfy the full criterion and give three independent six-sector labels. This is an exact extension of the prime-sector theorem, connects the archive's information quantum to a literal decision bank, and does not settle unrestricted LRC.

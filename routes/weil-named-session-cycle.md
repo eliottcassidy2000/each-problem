@@ -1355,3 +1355,9 @@ Supplementary minimum proof from idx4805: [equal-Pfaffian strong Smith collision
 - **168/5415 contiguous** · index4813 · boxeph July22 S230 · [finite unique-channel front end and nonvacuous face guard](https://github.com/eliottcassidy2000/each-problem/commit/3596bb9a7abad607d21786e9046fbdeebc879ef4).
 
 Direct supplement: [shifted ordinary Collatz five-block height fence](https://github.com/eliottcassidy2000/each-problem/commit/986ea624a46b8fdb478402275c3fc0b6ed8a329b). Next index4814 from frozen manifest. No general complex constant-term classification, NC2 Lean repair, or Collatz proof claimed.
+
+- **169/5415 contiguous** · index4814 · boxeph July22 S231 · [symmetric four-charge all-range moment certificate](https://github.com/eliottcassidy2000/each-problem/commit/647575f19ed473f9b8f71bc4577d108e6c084b7a).
+- **170/5415 contiguous** · index4815 · boxeph July22 S232 · [subset-product monic resolvent](https://github.com/eliottcassidy2000/each-problem/commit/2693b4b5d14f76ff1f93dfe7f0d4483468cd89e6).
+- **171/5415 contiguous** · index4816 · boxeph July22 S233 · [binomial finite moment detection](https://github.com/eliottcassidy2000/each-problem/commit/ac4f90b7ac81aed0d8230a1a8332c2e66a7141cb).
+
+Next index4817 from the frozen manifest. The binomial bound is an elementary univariate detection bound, not an optimal effective bound or a Lean formalization of the later classification.

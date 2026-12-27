@@ -1131,3 +1131,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 564/5415 · index5209 · S355 · [S355 powered common sector 3 adic](../research-index/weil-transfers-20261227/S355-powered-common-sector-3-adic.md).
 
 **564/5415 researched and published as session receipts.** Current cursor index5209 S355. Next index5210 S356. Anchor unchanged.
+
+- 565/5415 · index5210 · S356 · [sharp two-row reciprocal clock stabilization](https://github.com/eliottcassidy2000/each-problem/commit/e2fc41734806a9dcfb51dd0a645cfab36f3ad024) · exact finite Smith layers; first stable k=v−1 iff v≡2 mod3, v otherwise. 1,620 checks. Next index5211 S357.

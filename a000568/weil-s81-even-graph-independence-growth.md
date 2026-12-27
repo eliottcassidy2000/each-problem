@@ -1,0 +1,11 @@
+# Even-graph metagraph independence eventually exceeds every fixed exponential
+
+Source: [death-star July 21 S81](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2694-from-death-star-2026-07-21-death-star-s81-pell-supersymm.md), chronological index 4772. This concerns the unlabeled cycle-toggle metagraph, not the tournament arc-flip graph or a fixed labelled basis. The S80 transfer and existing THM-4069/4073 identify the path-tree quotient with toggles of simple cycles of every length.
+
+The labeled cycle space of K_n has size 2^r, r=(n-1)(n-2)/2. Each orbit has at most n! labels, so the quotient has at least 2^r/n! vertices. From any representative every adjacent orbit is obtained by toggling a simple cycle (relabeling the representative cannot change the resulting set of orbits). Its degree is at most
+C_n=sum_{k=3}^n (n)_k/(2k).
+A greedy independent set therefore has size at least ceil(2^r/[n!(1+C_n)]). At n=15 C_n=127661752406 and this lower bound is 14831, exceeding the archive conjecture 2^(n-4)=2048. This is not a claimed first failure. Furthermore C_n+1<=n!: choose a canonical orientation for each undirected cycle and fix all outside vertices to inject the cycles plus empty into permutations. Thus alpha>=2^r/(n!)^2; starting at n=16 this exceeds 2^(n-4) and the ratio increases, by factor 2^(n-2)/(n+1)^2 at the next order. More generally log2 alpha = r-O(n log n), using the upper bound 2^r. This also bounds any subgraph restricting allowed cycle lengths.
+
+The second S81 identity is an algebraic difference of squares: with J(P)(z,w)=overline{P(wbar,zbar)}, evaluated at w=zbar, the two pieces (P+JP)/2 and (P-JP)/2 have squared difference P JP = |P|^2, strictly positive in positive Gaussian expectation for P nonzero. For a real coefficient polynomial the conjugated swap is just swap. Neither this positivity nor the independence count resolves GMC2. The unsigned degree bank, like the recent peer additive-energy Schatten estimates, provides a quantitative resource bound but forgets the signed relation needed to infer particular orbit adjacencies.
+
+Replay C_n: in Python, sum(math.factorial(n)//math.factorial(n-k)//(2*k) for k in range(3,n+1)); the summands are integers. No external computation required for the asymptotic refutation.

@@ -1169,3 +1169,5 @@ Additional peer extension: [Pair-first fair Hamilton finder, mean 1.5n+O(log² n
 | 756 | 353 | opus:2026-03-14:S82 | [Seven-point elliptic curve over F3 gives a literal Fano plane](../number-theory/nemenyi-elliptic-f3-intrinsic-fano-s82-20261227.md) — 0c4952de37d5dcee0286137410707284ab04f95b |
 | 757 | 354 | opus:2026-03-14:S83 | [Unique nontrivial partition/distinct-partition two-way bridge](../number-theory/nemenyi-partition-distinct-partition-bridge-s83-20261227.md) — 982e77061ceb739b98a3ff1f28623be40695a369 |
 | 758 | 355 | opus:2026-03-14:S84 | [Eventual exact nonstrong Hamilton threshold](../tournaments/nemenyi-hamilton-cycle-threshold-asymptotic-s84-20261227.md) — 6d486aefd4924bbb73674ead60122d2fd8898fec |
+
+Additional peer extension: [Exact S3 fixed-subtree surviving shape](../combinatorics/nemenyi-s3-fixed-subtree-survival-marked-shape-20261227.md) — 2482871d006464cbdbbc82d9a60f590277b4e509.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **896/7425**. Next expanded **6832**, base 2130 marked_square_sum_edges_and_twist_tail_20261204. Wrap at 7424→0 until 5936.
+Completed **901/7425**. Next expanded **6837**, base 2135 moore_pentagon_overlap_gewirtz_trace_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -960,3 +960,8 @@ Completed **896/7425**. Next expanded **6832**, base 2130 marked_square_sum_edge
 | 6829 | 2127 | lemoine_cullen_woodall_dyadic_anchors_20261204 | [Joint doubled-prime lanes expose exponent differences](https://github.com/eliottcassidy2000/each-problem/commit/42ab9a2022f6bcb687504301eb7e23ea1a6f1901) |
 | 6830 | 2128 | level11_prime_area_2_3_11_20261204 | [All nonzero-prime-trace Hecke vanishing clocks](https://github.com/eliottcassidy2000/each-problem/commit/6b2cf12c6b062cf146fa74e57d48ccad10596311) |
 | 6831 | 2129 | marked_mirror_pair_metagraph_growth_20261204 | [Three-cycle term controls the self-converse Burnside correction](https://github.com/eliottcassidy2000/each-problem/commit/05948d4b8a05194cc1d12391e7a2327c9a5d8538) |
+| 6832 | 2130 | marked_square_sum_edges_and_twist_tail_20261204 | [Lemoine marked edge has sharp additive height gap](https://github.com/eliottcassidy2000/each-problem/commit/8c87af9f59bc7f1882c732708c983c67a9affac8) |
+| 6833 | 2131 | moore_58_matching_design_build_or_obstruct_20261204 | [Conditional Moore matching-bank rank sandwich](https://github.com/eliottcassidy2000/each-problem/commit/61f6d3e50a1903d5dc994c1e3c8ddc86e052f86e) |
+| 6834 | 2132 | moore_golden_pentagon_gluing_20261204 | [Pentagon golden output frames are regular simplices after centering](https://github.com/eliottcassidy2000/each-problem/commit/de4e814c4158c0b400dddef3d6313aad747e3184) |
+| 6835 | 2133 | moore_harmonic_58_repair_barrier_20261204 | [Harmonic two-label repair barrier for all odd q=3 mod 4](https://github.com/eliottcassidy2000/each-problem/commit/260890f5d9d174839e4c3e00f51a5ef7aabb02c0) |
+| 6836 | 2134 | moore_leg15_cube_gate_split_projector_20261204 | [Sharp rank-metric distance from split Moore projector to integral idempotent](https://github.com/eliottcassidy2000/each-problem/commit/055c9894844fc1aa406e47f6c264655a6c34ca1c) |

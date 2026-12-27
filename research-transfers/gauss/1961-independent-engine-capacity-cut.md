@@ -1,0 +1,17 @@
+# 1961 — Independent multi-engine certificates: exact robust scheduling capacity
+Source https://github.com/eliottcassidy2000/math/commit/ea0b24b7cf8229aa52dc5a1bdf917e22fa484cd2 Mac-mini S1 is infrastructure-only, not a mathematical theorem. It distinguishes engine availability from readiness and reports typed worker capabilities. No change to live infrastructure is made. New abstract mathematical extension follows.
+
+Let E be a finite engine type set and workers W; C(w) subset E is the ready capability set of worker w. We want m independent proof packets, each requiring one result from every engine, with all engines for an individual packet on distinct workers. Each worker may perform at most one result per engine during this batch. Exact feasibility is
+m|S| <= sum_w min(m, |C(w) intersect S|) for every S subset E.
+  
+Proof: construct source→engine edges capacity m, engine→worker edges capacity 1 when ready, worker→sink capacity m. A cut with S engines on source side minimizes each worker's contribution by choosing min(m, degree into S); max-flow/min-cut gives the inequality. Integral flow selects distinct worker slots per engine. The bipartite graph of selected edges has maximum degree m, every engine degree exactly m. Proper m-edge coloring (König's line-coloring theorem, obtainable by regular bipartite completion and successive perfect matchings) assigns the m packet labels. No packet uses a worker twice and each engine appears in each packet. Conversely any valid assignment gives such a flow.
+
+**Robustness:** if up to f whole workers may fail before assigning packets and adaptive reassignment is allowed, replace the sum by the sum minus its f largest terms (pad zeros if f>|W|). Necessity follows by deleting those workers for a violated S; sufficiency follows because any f deletions remove at most that sum, simultaneously for every S. In two-engine case m>=2, the cut for both is just |A|+|B|>=2m, implied by individual cuts, so m packets are possible iff |A|,|B|>=m. At m=1 need union>=2 as well. If each worker instead has a single total slot across the batch, replace min(m,.) by min(1,.), giving |A|,|B|>=m and |A union B|>=2m. This precisely separates physical independence within each packet from independent total workers across the entire workload. A scheduler that counts engine flags without deciding the slot convention can overpromise. This is a capacity theorem, not an actual cluster availability or verification result.
+
+Example m=2, two workers both capable of two engines. Both engine results for every packet can be on different workers by the crossed schedule. The total-slot convention instead requires four workers. With f=1, no two-packet solution; three doubly capable workers handle any one outage.
+ 
+The same incidence-capacity distinction appears in Hadamard's equal-overlap witness: individual margins are not a complete account of joint support. Here max-flow makes the missing subset inequalities explicit.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/220176ad6ea0fb170f10f14169c85549363b947a — kind-pasteur-2026-03-14-S111d: *** CORRECTED FORMULA FOUND — EXACT n=3-9 ***
+- https://github.com/eliottcassidy2000/math/commit/211d3de6e4b7c7205dd53ddce41929ac600ba114 — kps-2026-06-22-S31: witness_pos_from_wide_bound (floor reduces to hp0cap) + session log
+- https://github.com/eliottcassidy2000/math/commit/93a71001e162c44732584fbee3a89fcc33f93994 — opus-2026-03-23-S240: quotientope + clique homology session close

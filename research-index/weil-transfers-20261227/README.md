@@ -1,0 +1,127 @@
+# Weil transfers 496–564 — research receipts and proof notes
+
+Historical source pinned to [math revision](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470). Original S124 anchor retained. The reconciled cycle uses its established chronological ordering, with S300, S301 and S308 absent from this segment. These are exact research results where explicitly proved and bounded or conditional investigations elsewhere; they are not claims that the open problems have been solved.
+
+## Chronological session receipts
+
+- 496/5415 · index5141 · S284 · [Exact joint batch shattering and chain fracture law](../../tournaments/batch-shattering-and-chain-fracture-s284.md); [Balanced-shore extension of S284](../../research-index/weil-transfers-20261227/S284-balanced-shores.md).
+- 497/5415 · index5142 · S285 · [S285 — exact Smith invariants of reciprocal-dyadic compatibility curvature](../../research-index/weil-transfers-20261227/S285-smith.md).
+- 498/5415 · index5143 · S286 · [S286 interval-translation phase breaker: exact integral gap content](../../research-index/weil-transfers-20261227/S286-homometric-content.md).
+- 499/5415 · index5144 · S287 · [S287 transfer 499: sharp joint additive saturation of correlated 2/13-adic tournament resets](../../research-index/weil-transfers-20261227/S287-joint-reset-basis.md).
+- 500/5415 · index5145 · S288 · [S288 transfer 500: physical Farey partner graph, finite bounded-H sector and height escape](../../research-index/weil-transfers-20261227/S288-farey-partner-height.md).
+- 501/5415 · index5146 · S289 · [S289 transfer 501 — effective common-base synchronization compiler](../../research-index/weil-transfers-20261227/S289-common-base-offsets.md).
+- 502/5415 · index5147 · S290 · [S290 transfer 502 — exact all-affine one-port exclusion at core <=8](../../research-index/weil-transfers-20261227/S290-birth-four-8-core.md).
+- 503/5415 · index5148 · S291 · [S291 transfer 503 — exact modular observability and error budgets for the paired-port bank](../../research-index/weil-transfers-20261227/S291-paired-port-code.md).
+- 504/5415 · index5149 · S292 · [S292 transfer 504 — exact random port-fibre law, stochastic domination and Poisson limit](../../research-index/weil-transfers-20261227/S292-colored-fibre-poisson.md).
+- 505/5415 · index5150 · S293 · [S293 transfer 505 — min-plus arithmetic of context ideals and new primes under ordinal joining](../../research-index/weil-transfers-20261227/S293-context-ideal-minplus.md).
+- 506/5415 · index5151 · S294 · [S294 transfer 506: exact fourth and fifth odd-prime context tests](../../research-index/weil-transfers-20261227/S294-context-four-five-jet.md).
+- 507/5415 · index5152 · S295 · [S295 transfer 507: all-depth weighted parity context quotient and sharp entropy](../../research-index/weil-transfers-20261227/S295-parity-context-smith-entropy.md).
+- 508/5415 · index5153 · S296 · [S296 transfer 508: exact error/erasure distance of marked internal deletion cards](../../research-index/weil-transfers-20261227/S296-frame-card-error-distance.md).
+- 509/5415 · index5154 · S297 · [S297 transfer 509: prime-wheel hidden endpoint Smith layers by nonunit target budget](../../research-index/weil-transfers-20261227/S297-wheel-unit-moment-smith.md).
+- 510/5415 · index5155 · S298 · [S298 transfer 510: all-height neutral preparation for 12 two-width families](../../research-index/weil-transfers-20261227/S298-two-width-all-height-preparation.md).
+- 511/5415 · index5156 · S299 · [S299 transfer 511: exact highest rooted return coefficient on a transitive saturated shore](../../research-index/weil-transfers-20261227/S299-top-return-slot-ferrers.md).
+- 512/5415 · index5157 · S302 · [S302 transfer 512: strong exact x13 / x15 from a new two-run interface](../../research-index/weil-transfers-20261227/S302-two-run-thirteen-fifteen.md).
+- 513/5415 · index5158 · S303 · [S303 session receipt](../../research-index/weil-transfers-20261227/S303-session-receipt.md).
+- 514/5415 · index5159 · S304 · [S304 session receipt](../../research-index/weil-transfers-20261227/S304-session-receipt.md).
+- 515/5415 · index5160 · S305 · [S305 cap3 54 step cylinder](../../research-index/weil-transfers-20261227/S305-cap3-54-step-cylinder.md).
+- 516/5415 · index5161 · S306 · [S306 safe credit strip entropy](../../research-index/weil-transfers-20261227/S306-safe-credit-strip-entropy.md).
+- 517/5415 · index5162 · S307 · [S307 general stabilizer fold](../../research-index/weil-transfers-20261227/S307-general-stabilizer-fold.md).
+- 518/5415 · index5163 · S309 · [S309 prime adic clock higher rung](../../research-index/weil-transfers-20261227/S309-prime-adic-clock-higher-rung.md).
+- 519/5415 · index5164 · S310 · [S310 physical composite wheel](../../research-index/weil-transfers-20261227/S310-physical-composite-wheel.md).
+- 520/5415 · index5165 · S311 · [S311 fixed mark Gaussian](../../research-index/weil-transfers-20261227/S311-fixed-mark-Gaussian.md).
+- 521/5415 · index5166 · S312 · [S312 Paley7 minimal obstruction](../../research-index/weil-transfers-20261227/S312-Paley7-minimal-obstruction.md).
+- 522/5415 · index5167 · S313 · [S313 full 19adic twofront selector](../../research-index/weil-transfers-20261227/S313-full-19adic-twofront-selector.md).
+- 523/5415 · index5168 · S314 · [S314 blue flux Gaussians](../../research-index/weil-transfers-20261227/S314-blue-flux-Gaussians.md).
+- 524/5415 · index5169 · S315 · [S315 reflection overlay](../../research-index/weil-transfers-20261227/S315-reflection-overlay.md).
+- 525/5415 · index5170 · S316 · [S316 forbidden odd seam](../../research-index/weil-transfers-20261227/S316-forbidden-odd-seam.md).
+- 526/5415 · index5171 · S317 · [S317 radical inverse prefix density](../../research-index/weil-transfers-20261227/S317-radical-inverse-prefix-density.md).
+- 527/5415 · index5172 · S318 · [S318 frozen end CRT](../../research-index/weil-transfers-20261227/S318-frozen-end-CRT.md).
+- 528/5415 · index5173 · S319 · [S319 chain boundary extremes](../../research-index/weil-transfers-20261227/S319-chain-boundary-extremes.md).
+- 529/5415 · index5174 · S320 · [S320 rule30 all pair sign decay](../../research-index/weil-transfers-20261227/S320-rule30-all-pair-sign-decay.md).
+- 530/5415 · index5175 · S321 · [S321 substitution descent primary](../../research-index/weil-transfers-20261227/S321-substitution-descent-primary.md).
+- 531/5415 · index5176 · S322 · [S322 prime83 first spanning path](../../research-index/weil-transfers-20261227/S322-prime83-first-spanning-path.md).
+- 532/5415 · index5177 · S323 · [S323 guard prime width](../../research-index/weil-transfers-20261227/S323-guard-prime-width.md).
+- 533/5415 · index5178 · S324 · [S324 unit end two three split](../../research-index/weil-transfers-20261227/S324-unit-end-two-three-split.md).
+- 534/5415 · index5179 · S325 · [S325 99 bank multiplicative growth](../../research-index/weil-transfers-20261227/S325-99-bank-multiplicative-growth.md).
+- 535/5415 · index5180 · S326 · [S326 slack twelve order break](../../research-index/weil-transfers-20261227/S326-slack-twelve-order-break.md).
+- 536/5415 · index5181 · S327 · [S327 (chronology index 5181): physical source-height cost and dyadic gap spectrum](../../research-index/weil-transfers-20261227/S327-source-height-dyadic-gaps.md).
+- 537/5415 · index5182 · S328 · [S328 (chronology 5182, transfer 537/5415): one repeated seam length is a complete clock observer](../../research-index/weil-transfers-20261227/S328-fixed-seam-four-clock-observability.md).
+- 538/5415 · index5183 · S329 · [S329 index 5183, transfer 538/5415: explicit 6/7 exponent for two-port Fermat prime targets](../../research-index/weil-transfers-20261227/S329-fermat-return-six-sevenths.md).
+- 539/5415 · index5184 · S330 · [S330 (index 5184, transfer 539/5415): modular observation-depth factorial filtration](../../research-index/weil-transfers-20261227/S330-modular-observer-factorial-filtration.md).
+- 540/5415 · index5185 · S331 · [S331 index 5185, transfer 540/5415: exact Smith form of every uniform module observer](../../research-index/weil-transfers-20261227/S331-uniform-observer-smith.md).
+- 541/5415 · index5186 · S332 · [S332 index 5186, transfer 541/5415: the hidden diamond history has adjoint reversal and a complete three-read clock](../../research-index/weil-transfers-20261227/S332-diamond-adjoint-three-read.md).
+- 542/5415 · index5187 · S333 · [S333 index 5187, transfer 542/5415: precise exponential entropy of smooth antichains](../../research-index/weil-transfers-20261227/S333-smooth-antichain-entropy.md).
+- 543/5415 · index5188 · S334 · [S334 index 5188, transfer 543/5415: robust approximate positional Zeckendorf barrier](../../research-index/weil-transfers-20261227/S334-robust-zeckendorf-rectangle-barrier.md).
+- 544/5415 · index5189 · S335 · [S335 index 5189 transfer544/5415: eligibility tomography, reset versus cumulative probe](../../research-index/weil-transfers-20261227/S335-eligibility-group-probe-complexity.md).
+- 545/5415 · index5190 · S336 · [S336 index5190 transfer545/5415: all-residue cubic domination upper and new exact orders](../../research-index/weil-transfers-20261227/S336-domination-all-residue-seams.md).
+- 546/5415 · index5191 · S337 · [S337 index5191, transfer546/5415: near triple depth threshold using optimal cut and separate-coordinate entropy](../../research-index/weil-transfers-20261227/S337-depth-cutoff-entropy.md).
+- 547/5415 · index5192 · S338 · [S338 index5192 transfer547/5415: entire minimum-triangle terrace misses almost all prime and 7p targets](../../research-index/weil-transfers-20261227/S338-terrace-prime-lane-sparsity.md).
+- 548/5415 · index5193 · S339 · [S339 transfer 548/5415: hybrid controlled/passive sample cost](../../research-index/weil-transfers-20261227/S339-rule30-hybrid-reset-budget.md).
+- 549/5415 · index5194 · S340 · [S340 transfer549/5415: scalar shared seed port gives a third readout scale](../../research-index/weil-transfers-20261227/S340-shared-seed-radix-noise-budget.md).
+- 550/5415 · index5195 · S341 · [S341 transfer550/5415: all Fermat rungs, composite included](../../research-index/weil-transfers-20261227/S341-fermat-all-rung-mixed-frobenius.md).
+- 551/5415 · index5196 · S342 · [S342 transfer551/5415: dense CRT AP-count alias subexponential density](../../research-index/weil-transfers-20261227/S342-dense-elliptic-pants-behrend-buffer.md).
+- 552/5415 · index5197 · S343 · [S343 transfer552/5415: exact mixed-clock budget](../../research-index/weil-transfers-20261227/S343-mixed-frobenius-adaptive-prefix-budget.md).
+- 553/5415 · index5198 · S344 · [S344 transfer553/5415: one translation repairs higher rank scalar twist](../../research-index/weil-transfers-20261227/S344-scalar-twist-one-translation.md).
+- 554/5415 · index5199 · S345 · [S345 transfer554/5415: passive random marks exact law](../../research-index/weil-transfers-20261227/S345-passive-oriented-mark-birthday.md).
+- 555/5415 · index5200 · S346 · [S346 transfer555/5415: tame nonlinear unit cokernel splits](../../research-index/weil-transfers-20261227/S346-tame-cyclotomic-principal-unit-cokernel.md).
+- 556/5415 · index5201 · S347 · [S347 transfer556/5415: dependent relative Kummer scalar banks](../../research-index/weil-transfers-20261227/S347-stacked-kummer-relative-smith.md).
+- 557/5415 · index5202 · S348 · [S348 transfer557/5415: sparse clock stable norm groups](../../research-index/weil-transfers-20261227/S348-sparse-clock-stable-rank.md).
+- 558/5415 · index5203 · S349 · [S349 transfer558/5415: canonical transient scalar split](../../research-index/weil-transfers-20261227/S349-canonical-whole-norm-tower-split.md).
+- 559/5415 · index5204 · S350 · [S350 transfer559/5415: finite dyadic sign-dependent group](../../research-index/weil-transfers-20261227/S350-dyadic-depth-two-sign-smith.md).
+- 560/5415 · index5205 · S351 · [S351 transfer560/5415: singular dyadic norm kernels](../../research-index/weil-transfers-20261227/S351-singular-sign-norm-kernels.md).
+- 561/5415 · index5206 · S352 · [S352 second order shared prime cutoff](../../research-index/weil-transfers-20261227/S352-second-order-shared-prime-cutoff.md).
+- 562/5415 · index5207 · S353 · [S353 asymmetric poisson staircase](../../research-index/weil-transfers-20261227/S353-asymmetric-poisson-staircase.md).
+- 563/5415 · index5208 · S354 · [S354 mesoscopic support gap crossover](../../research-index/weil-transfers-20261227/S354-mesoscopic-support-gap-crossover.md).
+- 564/5415 · index5209 · S355 · [S355 powered common sector 3 adic](../../research-index/weil-transfers-20261227/S355-powered-common-sector-3-adic.md).
+
+## Supplementary mathematical results
+
+- [Stable nonchain cap-2 words: physical same-site CRT density](../../collatz/weil-collatz-stable-two-sided-crt.md)
+- [Exceptional 111 occurrence density drift bound](../../collatz/weil-collatz-exceptional-111-density.md)
+- [Periodic nonzero-drift cold-prime wheel finite classifier and explicit turn floor](../../gilbreath/weil-gilbreath-periodic-wheel-cutoff.md)
+- [H1 all-prefix occupation bound from the exact D3 potential](../../collatz/weil-collatz-h1-occupation-atom.md)
+- [Actual prime tuple upgrade of the cold-word affine weight (not adjacency)](../../gilbreath/weil-gilbreath-cold-word-gtz.md)
+- [Collatz low-complexity growth obstruction and q-ary impossible highways](../../collatz/weil-collatz-q-ary-low-complexity.md)
+- [Additional binary uniform substitution sieve, through q=24](../../collatz/weil-collatz-binary-morphism-prefix-sieve.md)
+- [All-order characteristic-two tournament flip half-rank — three-sector wreath proof](../../research-index/weil-transfers-20261227/binary-flip-all-order-wreath.md)
+- [Second 2-primary Smith layer: divided flip square](../../research-index/weil-transfers-20261227/binary-flip-second-smith-layer.md)
+- [All fixed Smith valuation layers for the weighted tournament flip Laplacian](../../research-index/weil-transfers-20261227/binary-flip-all-fixed-smith-layers.md)
+- [Elementary D-finite audit of the Collatz Mahler binary morphic ray](../../collatz/weil-collatz-elementary-dfinite-mahler-ray.md)
+- [Larger-alphabet scalar-affine pulse closure (balanced blocks)](../../collatz/weil-collatz-larger-affine-pulse-blocks.md)
+- [One-apex nonunit context: a linear boundary obstruction](../../research-index/weil-transfers-20261227/one-apex-nonunit-boundary-entropy.md)
+- [Gilbreath: exact all-depth mod-three relaxed residue language](../../gilbreath/weil-gilbreath-mod3-all-depth-residue-run.md)
+- [Gap-four equal-clock returns: cofinite fresh joins and two-track Cantor target](../../collatz/weil-collatz-gap4-cofinite-join-two-track-cantor.md)
+- [High-state automatic tape: exact Fourier–Mahler multiplicative relation lattice](../../collatz/weil-collatz-automatic-ternary-character-products.md)
+- [Gilbreath unsigned residue cellular automaton: exact mod5 nonzero erosion](../../gilbreath/weil-gilbreath-mod5-unsigned-erosion.md)
+- [quenched cycle cumulant wedge bank](../../research-index/weil-transfers-20261227/quenched-cycle-cumulant-wedge-bank.md)
+- [gilbreath depth3 integrated sign walk](../../gilbreath/weil-gilbreath-depth3-integrated-sign-walk.md)
+- [six rail 84 unique and complexity](../../research-index/weil-transfers-20261227/six-rail-84-unique-and-complexity.md)
+- [gilbreath all depth nonzero entropy](../../gilbreath/weil-gilbreath-all-depth-nonzero-entropy.md)
+- [six rail rational Mahler exclusion](../../research-index/weil-transfers-20261227/six-rail-rational-Mahler-exclusion.md)
+- [gilbreath periodic prime anchor](../../gilbreath/weil-gilbreath-periodic-prime-anchor.md)
+- [six rail mixed radix alias](../../research-index/weil-transfers-20261227/six-rail-mixed-radix-alias.md)
+- [rule30 overlap extinction](../../research-index/weil-transfers-20261227/rule30-overlap-extinction.md)
+- [collatz triple density record growth](../../collatz/weil-collatz-triple-density-record-growth.md)
+- [collatz record log factor two observable](../../collatz/weil-collatz-record-log-factor-two-observable.md)
+- [collatz high shell exact gap](../../collatz/weil-collatz-high-shell-exact-gap.md)
+- [union closed weighted guard cost](../../research-index/weil-transfers-20261227/union-closed-weighted-guard-cost.md)
+- [kneser second star threshold](../../research-index/weil-transfers-20261227/kneser-second-star-threshold.md)
+- [kneser third star threshold](../../research-index/weil-transfers-20261227/kneser-third-star-threshold.md)
+- [six rail minimum rational alias](../../research-index/weil-transfers-20261227/six-rail-minimum-rational-alias.md)
+- [six rail positive rational first alias](../../research-index/weil-transfers-20261227/six-rail-positive-rational-first-alias.md)
+- [Palindromic collar: bounded difference spectrum stabilizes effectively (2026-12-27)](../../research-index/weil-transfers-20261227/palindromic-collar-stability.md)
+- [Ordinary Collatz terminating seed in every compatible finite modular and parity cylinder (2026-12-27)](../../collatz/weil-collatz-all-modulus-terminating-compiler.md)
+- [Exact 10/01 geometric carry cover at q=4^k±3^k (2026-12-27)](../../collatz/weil-collatz-geometric-bank-exact-twisted-cutoff.md)
+- [Carry-bank likelihood profile: exact finite-moment zero cuts (2026-12-27)](../../collatz/weil-collatz-carry-likelihood-exact-zero-cut.md)
+- [Universal binary curl-precision spectrum and exact linear rooted deck threshold](../../research-index/weil-transfers-20261227/weighted-curl-binary-linear-grounded-depth.md)
+- [Literal Collatz factor complexity / growth obstruction (2026-12-27)](../../collatz/weil-collatz-factor-complexity-growth.md)
+- [Accelerated valuation complexity (direct Slack1798384365.028799)](../../collatz/weil-collatz-valuation-factor-density.md)
+- [Exact nonadaptive noisy Fano repair exponent](../../research-index/weil-transfers-20261227/fano-noisy-norm-fixed-exponent.md)
+- [Literal all-time Collatz orbit occupancy critical entropy](../../collatz/weil-collatz-orbit-occupancy-critical-entropy.md)
+- [Exact odd-primary forward polynomial lattice](../../research-index/weil-transfers-20261227/forward-poly-odd-primary-walsh-smith.md)
+- [Strong one-port Mersenne m=7 bounded exclusion](../../research-index/weil-transfers-20261227/m7-one-port-census.md)
+- [Finite injective Collatz history occupancy and computation space](../../collatz/weil-collatz-finite-history-compiler-space-bound.md)
+- [Exact second moment inverse for H=9 two C3 SCC stratum](../../research-index/weil-transfers-20261227/two-triangle-gradient-second-moment-inverse.md)
+- [collatz ballot address collision 22](../../collatz/weil-collatz-ballot-address-collision-22.md)
+- [collatz five merge gate composition](../../collatz/weil-collatz-five-merge-gate-composition.md)
+- [collatz renewable gap4 primitive census minimum](../../collatz/weil-collatz-renewable-gap4-primitive-census-minimum.md)

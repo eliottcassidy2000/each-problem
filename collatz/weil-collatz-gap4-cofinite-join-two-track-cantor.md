@@ -1,0 +1,19 @@
+# Gap-four equal-clock returns: cofinite fresh joins and two-track Cantor target
+Independent enumeration simultaneously with Ramanujan's minimal prelude discovery Slack1798367980.277689 (gap4 L11,h7, gap8 L19,h12). Hadamard actual first gap4 join L34,h22 Slack1798367866.750489: lower seed x=7435082747+2^34t, mate x+4, exit 13581056558+3^22t. Euler first gap8 join L67,h43 Slack1798367916.418089.
+New independent checked return blocks for d=4 at L=11,14, and EVERY L=22..32. Table rows (L, lower x0, lower y0,h), meaning x0+2^L t and x0+4+2^L t map to y0+3^h t and y0+4+3^h t; all prefix slopes strictly >1 on each track and both stay above own input:
+11,539,577,7
+14,9371,11260,9
+22,1835035,2092582,14
+23,7069851,12093148,15
+24,3186427,8175694,16
+25,20906011,26820163,16
+26,8970395,17262082,17
+27,71606011,206691304,18
+28,64946203,93733858,18
+29,239657115,518829067,19
+30,939524123,1016978815,19
+31,1088356379,1767121282,20
+32,1904795803,4639112605,21.
+Found by exact integer tree: at depth L with residue x and y,z, odd counters h,g, lift initial x by bit b·2^L resulting y+b·3^h,z+b·3^g, apply shortcut to both, prune if either 3^count<2^(L+1). Bounds all integers exact through L32 (3^32<2^53). No return before L11. Independent BigInt replay of 26 paths above. Other length14 etc. With L22..32 and 11, every integer ≥22 is sum of these lengths (choose residue in 22..32 then add11). Because gap preserved, append any finite list of blocks before L34 join: choose upper/lower root class uniquely by invertibility odd multiplier at each successive 2-adic lift; take sufficiently large nonnegative parameter. No equal-time earlier collision since each block exits gap4, final fresh join; unequal-time slopes 3^a/2^j are distinct, so for fixed list at most finitely many bad progression parameters, discard. **Every L≥56** is a genuine fresh no-drop equal-clock first-join length for gap4. d8 L19 witness x280679→284510,h12 and L22 x796903→908750,h14 also checked by search; need independent BigInt replay if publishing cofinite gap8 (19,22 coprime gives all join lengths ≥445). d16/32 have L19 returns, no final join here. Specific L45 example x=20937400611355+2^45t, mate +4, first prefix exits at22358444891131+2187*2^34t which matches terminal join cylinder.
+**Two-track aperiodic highway target:** first two d4 return blocks have distinct initial residues modulo2048, branch A x=539 mod2048 gives (2187x+2903)/2048, branch B x=9371 mod16384 gives (19683x+34447)/16384. They are bona fide ordinary Collatz blocks simultaneously on x,x+4 if x in that cylinder. Every finite A/B word has one literal 2-adic cylinder by triangular invertibility. Inverse maps on Z_2 contract by 2^(−11) and 2^(−14), have disjoint images. Thus any infinite word defines a unique 2-adic seed; conversely the invariant Cantor set gives all infinite reusable trajectories in this two-block subsystem. A positive integer point would make BOTH ordinary Collatz trajectories diverge to infinity (strict real expansion and all intermediate states above own checkpoint); eventually periodic block sequences have negative rational seed (affine composition fixed point negative, inverse of negative real is negative), so would need aperiodic positive point. No such point found, no universality claim. Exhaustive x≤10,000,000 restricted to starting cylinders: 5493 seeds, 5490 execute exactly1 gate, 3 exactly2, no ≥3; first max seed422427. This is actual deterministic bound for finite range; no inference to whole infinite Cantor set.
+Archive lenses 6a6a3c57e108d9d7f69457c19577e2d28da5fcb7 earlier 37-step equal-slope ray; 58f17d1ebf33a512a482770eb4e3d6d8a5a2b0e3 balanced endpoint-locked gap shocks; 2f92921f85a96fc73df267d5cb0318de925e2617 decimal-cube basin common return word. Proposed each-problem/collatz/gap-four-cofinite-first-joins-and-two-track-cantor-target.md. Git currently blocked; no write attempted.

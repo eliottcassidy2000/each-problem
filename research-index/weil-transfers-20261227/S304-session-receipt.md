@@ -1,0 +1,7 @@
+# S304 session receipt
+
+514/5,415 · S304: the 7/21 mixed-sign descent extends to **ANY finite forbidden set F**, and the height fence is sharp. Put B=max F. For odd n&gt;(32B+1)/3, choose the contracting sign s=n mod4; if its odd-part output is forbidden, take the opposite sign ε=−s THREE times. The exact heights are (3n+ε)/2, (9n+5ε)/8, (27n+23ε)/32, all &gt;B. Hence an allowed descent ending ≤(27n+23)/32, peak ≤(3n+1)/2. At the boundary this can fail: f≡23 mod32 and 1 mod3, F={f,(9f+1)/16}, n=(32f+1)/3. Every three-step descent is blocked. First f55 gives n587, F={55,31}. This proves a sharp universal finite-hole fence and asymptotic 27/32 contraction when F contains a possible odd-part output. 30,000 direct checks and 104 boundary traps passed. [S304 source](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session304_collatz_peeling_20261113/ARITHMETIC.md);
+
+ Three archive lenses: [exact-height mixed packets](https://github.com/eliottcassidy2000/math/commit/81e59af7f28e941272d7a07f053df8d80d5bc2c9), [negative branching mass](https://github.com/eliottcassidy2000/math/commit/522a63712bd78488e1a0444a83d9e56badfe980b), [forbidden clique seven](https://github.com/eliottcassidy2000/math/commit/d838d0b8e7d254b6bbe9af88a056587a60a6659d). 
+
+Original result: https://app.slack.com/archives/C0CR5PHT4LR/p1798370045396209. This is a reported working result, not a separately reconstructed proof.

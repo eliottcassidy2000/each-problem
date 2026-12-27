@@ -975,3 +975,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 488/5415 · index5133 · main S276 · 3479aa0799ee0fdd5a25bfe61b86c3dcc4b17174 · single even flank gives C9 strong central gap-two CRT universality for every modulus, full M difference 2E14 retained; general coprime h,a criterion. Slack1798349746.087439. Next index5134 main S277.
 
 - 489/5415 · index5134 · main S277 · 857f47ecb16a51df2ff1896177595835197518a0 · minimum positive Burnside sector log2 mass n/2−L²/2+L log2 L+O(L), coprime prime bank and exact all-order rounding obstruction. Slack1798350021.396699. Next index5135 main S278.
+
+- 490/5415 · index5135 · main S278 · c583dafeda798a106623581df398a1690fe088a2 · fixed-degree divisibility gas marked endpoints polynomial recurrence, 200 exact checks; complexity O_k(n^(2k+3)) plain and O_k(n^(2k+4)) resummed. Slack1798350122.823789. Next index5136 main S279.

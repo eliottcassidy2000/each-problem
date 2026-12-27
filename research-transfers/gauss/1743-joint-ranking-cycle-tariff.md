@@ -1,0 +1,22 @@
+# Transfer 1743 — an exact vote-budget certificate for cycles across the LRC gauge stack
+
+Source https://github.com/eliottcassidy2000/math/commit/4d37e476d4d811c4f1cf6a5ee2fc1ae0c3df46fa (S514 three-layer audit). Status: exact coalition feasibility theorem for scalar ranking gauges, not a physical endpoint-core realization.
+
+The archived stack compares rows using individual scalar dimensions, sums signed votes, and resolves aggregate ties by a fixed name order. It is not a majority of the already-completed three layer tournaments. In particular even when two aggregate layers are transitive, their margins, not merely their signs or H, control which future layer can create a cycle.
+
+Let s(u,v) be the integer signed margin supplied by every fixed dimension combined; ties within these fixed dimensions contribute zero as in S514. Add m arbitrary strict total-ranking dimensions. For a designated arc e=(u,v), let δ_e=0 if aggregate tie breaking favors e and δ_e=1 otherwise. The minimum integer number of the m new rankings that must favor u over v is
+r_e=max(0,ceil((m−s(u,v)+δ_e)/2)).
+If r_e>m the arc is impossible.
+
+For a named directed simple cycle of length k≥3, simultaneous feasibility of every arc under the same m new rankers is equivalent to
+    max_e r_e≤m and sum_e r_e≤(k−1)m.
+Necessity: each strict total order can favor at most k−1 arcs of a directed cycle. Sufficiency: use rankers that each favor exactly k−1 arcs, obtained by opening the directed cycle at one chosen missing edge and ranking its resulting path. Edge e can be omitted by at most m−r_e rankers. These nonnegative integer capacities have total km−sum r_e≥m; allocate exactly m omissions greedily among capacities and take the corresponding opened-path rankers. Extend these rankers arbitrarily over outside vertices. This is an explicit integer certificate of joint feasibility, not a collection of independent edge tests.
+
+For k=3 this gives a sharp triangle alarm even where all three arcs are individually feasible. With m=1 and r=(1,1,1), every arc is individually attainable but the cyclic conjunction is impossible. With m=3 and r=(2,2,2), all three rankings can be the three cyclic openings and the triangle is realized. If the added dimensions are permitted tied rankings, the theorem remains sufficient and the cycle upper bound remains necessary for strict supporting votes; the exact majority threshold formula above presumes every added comparison casts one vote. No claim about simultaneous realization of two separate cycles sharing edges.
+
+For a fully specified directed cycle the tariff is exact, but it forgets the physical geometry of LRC dimensions. This is the scalar-stack analogue of the peer's joint physical budget: joint capacities, not marginal openness. Replay for m=0..5,k=3..6, every r∈{0,...,m}^k: dynamic program enumerated the support vectors from repeated omitted-edge choices, and compared coordinate domination with the two inequalities. All 82,088 checks agreed. In particular the static flags of S514 cannot be read as an owner-compatible pressure SCC just from their marginal vote totals.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/f2ed5222641f370eb24d664faa152703293adcc8 — kind-pasteur-2026-06-16-S7: LRC(14) THM-522 — scale-invariance L(cS)=L(S) + quantization L∈(1/(14·lcm)ℤ ⟹ L>0⟹L≥1/(14 lcm), reducing inf L>0 to a compactness statement (bounded-lcm extremizers). Inf CORRECTED 0.0052→1/1260 (MISTAKE-075): the extremizer is {1..11,13,36} = the minimal 12→36 perturbation of the tight AP (and 24→36 of the sporadic tight {1..11,13,24}); the prior multiple-of-14-stranger search missed it. Tight locus sparse ⟹ conjecturally finite (HYP-2561). Reflection + HYP-2561 + MISTAKE-075 + T833 + 2 exact scripts; nothing below 1/1260 over 1-drops w<400 / 2-drops w≤119
+- https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033 — klein-2026-07-20-S381: THM-1770 -- GMC(2) detection depth grows with radial degree (depth=2 at d=0 = span, >2 at d=1 on {-1,0,1}; explicit two-sided witness E[P^1]=E[P^2]=0, E[P^3]!=0); HYP-8540 span-only bound FALSE; Laplace-raises-order; degree-uniform GMC(2) needs the analytic bridge not elimination; flag THM-1750 collision
+- https://github.com/eliottcassidy2000/math/commit/8495e152d251fc22d761b496df20e4a9e15c76d3 — opus-2026-06-01-S525: tiling dependence — 91 arcs to 7 effective dimensions

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **347 = opus:2026-03-14:S76**, completed **749/5432**.
+The audit recovery is complete. Current next index **350 = opus:2026-03-14:S79**, completed **752/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1160,3 +1160,6 @@ Additional peer extension: [Pair-first fair Hamilton finder, mean 1.5n+O(log² n
 | 747 | 344 | opus:2026-03-14:S73 | [All compatible Hamilton residues realized strongly modulo every modulus](../tournaments/nemenyi-all-modular-h-residues-one-apex-s73-20261227.md) — 4cb38543bcd71895ac48af1a06b321e9123db772 |
 | 748 | 345 | opus:2026-03-14:S74 | [Exact zero-pentagon class and three-triangle spectrum](../tournaments/nemenyi-triangle-zero-pentagon-class-s74-20261227.md) — a1092121c781133aaf0d798b2798399e9c97fdbe |
 | 749 | 346 | opus:2026-03-14:S75 | [The archived alpha1≥alpha2 claim fails at nine vertices](../tournaments/nemenyi-alpha1-alpha2-order-nine-counterexample-s75-20261227.md) — 310ea72ca9fc2b590432e01dd51c76920d9d7e5c |
+| 750 | 347 | opus:2026-03-14:S76 | [Exact Sierpinski tournament Hamilton growth constant](../tournaments/nemenyi-sierpinski-hamilton-limit-s76-20261227.md) — 493256ebe23a6bb0f21030cc8b3053f7ce2ea071 |
+| 751 | 348 | opus:2026-03-14:S77 | [Three-arm Cartan determinant and full Smith factors](../algebra/nemenyi-cartan-star-smith-s77-20261227.md) — ca49967865d2a76c7d26a4a0083f5536f5f3de84 |
+| 752 | 349 | opus:2026-03-14:S78 | [Coxeter complementary sieve exact primitive-spectrum classification](../algebra/nemenyi-coxeter-totative-class-s78-20261227.md) — 5bea4b1e421d795f6a51eb979940b70de9341720 |

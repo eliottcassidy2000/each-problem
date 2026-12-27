@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **326 = opus:2026-03-14:S71e**, completed **728/5432**.
+The audit recovery is complete. Current next index **329 = opus:2026-03-14:S71h**, completed **731/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1137,3 +1137,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 726 | 323 | kind-pasteur:2026-03-14:S111d | [True cubic collision scale of the corrected energy numerator](../tournaments/nemenyi-signed-block-cubic-collision-scale-20261227.md) — a0439184bfb7f743f406f12de6391149f738445d |
 | 727 | 324 | opus:2026-03-14:S68 | [Exact one-apex Pfaffian deformation bound and equality](../tournaments/nemenyi-one-apex-pfaffian-deformation-bound-20261227.md) — 3a90470c89ea9c3592cb5b513796fafc24a41f39 |
 | 728 | 325 | opus:2026-03-14:S71d | [Strong tournaments with positive I(-1) exist at every large even order](../tournaments/nemenyi-strong-negative-fugacity-sign-alternation-20261227.md) — 1ba4d1ffd35d91487b2e32d2b5057344dc397063 |
+| 729 | 326 | opus:2026-03-14:S71e | [Uniform odd-cycle support bound and the three-cycle gap](../tournaments/nemenyi-odd-cycle-support-bound-s71e-20261227.md) — f0c857b0b3af8c36f162c40c853315f23a48b1d4 |
+| 730 | 327 | opus:2026-03-14:S71f | [A finite-order certificate for H never 7 or 21](../tournaments/nemenyi-h21-finite-order-certificate-s71f-20261227.md) — 42edd378a967817c564861a3b5851d7af9bfedaa |
+| 731 | 328 | opus:2026-03-14:S71g | [Odd-cycle conflict components and a clique order fence](../tournaments/nemenyi-conflict-clique-order-fence-s71g-20261227.md) — ba8d53e8184a52961a7b2d5fa65bba25a112ea8e |

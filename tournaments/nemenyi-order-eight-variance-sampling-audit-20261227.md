@@ -9,7 +9,7 @@ Thus E H=315; E H²=1958985/16; E H³=3405345615/64; E H⁴=25443894708225/1024.
 For g(a,b)=b/a²−1, its derivative at the actual moments is (−2b/a³,1/a²). The two-dimensional iid CLT and delta method give asymptotic variance of sqrt(M)(g(sample means)−131/560) equal to
 (−2b/a³)² Var(H)+2(−2b/a³)(1/a²)Cov(H,H²)+(1/a²)²Var(H²)
 = 607225253/5334336000.
-At M=50,000 the asymptotic standard error is .0015088627. The reported value lies 2.183 such errors above the true value. The two competing formula predictions differ by only 1/5040, about .132 standard errors. Even a sample of roughly 11.1 million is needed for that separation to be one standard error (not a guaranteed decision). The finite census rather than this normal approximation distinguishes the formulas.
+At M=50,000 the asymptotic standard error is .0015088627. The reported value lies 2.183 such errors above the true value. The two competing formula predictions differ by only 1/5040, about .132 standard errors. Even a sample of roughly 2.9 million is needed for that separation to be one standard error (not a guaranteed decision). The finite census rather than this normal approximation distinguishes the formulas.
 
 Reproduction: generate all unlabeled tournaments recursively by appending each possible contact vector and deduplicating under vertex permutations; for each representative count permutations preserving all adjacency entries (one may prune by outdegree). For each singleton v initialize f({v},v)=1; extend by f(S∪{w},w)+=f(S,v) when v→w, w∉S; sum f(V,v). Accumulate the integer moments with the orbit weights. No model of independence between edges of different H paths is used.
 

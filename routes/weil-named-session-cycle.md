@@ -857,3 +857,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 420/5415 · index5065 · kind-pasteur:2026-11-07:S16 · 5d83facdcb22fb9161296841fd7c78effaf07300 · centered self-converse parity exact quotient endpoint read with zero affine constant, precise pair/triple visibility and all-card monochromatic module obstruction, 14165 boards/66585 checks. Slack1798334072.708699. Next index5066 opus:2026-11-07:S85 (2a3f0dae2cc7cb851786a5d7f357d3eb7f1cdc66).
 
 - 421/5415 · index5066 · opus:2026-11-07:S85 (tournament sites) · 112e738936583e56858f847fba5e4ba91239fc56 · sharp relative-colour torsor unknown-support noisy pair-probe tariff via cut codes and Harary connectivity, 240512 cuts. Slack1798334568.948979. Next index5067 main S214.
+
+- 422/5415 · index5067 · main S214 · cc3c3480dc624efeb49ea26104242828c7391590 · exact equal-H deletion cube, Möbius positivity, sharp arithmetic essential core capacity for H=3^a5^b; 33866 cards and coefficients. Slack1798334726.428509. Next index5068 main S215.

@@ -10774,10 +10774,25 @@
       "id": "monad-explorer:2026-06-06:S3",
       "index": 1838,
       "commit": "bd623d6dd51ac32462db4da71057754cd343dd3e"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:S700",
+      "index": 1839,
+      "commit": "6608e8a2863e75f50083dd6110b1c1fc9b563ae2"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:S701",
+      "index": 1840,
+      "commit": "6884ea5e9df5c997fb5e554b5ec11098fbaeb9be"
+    },
+    {
+      "id": "monad-explorer:2026-06-06:S702",
+      "index": 1841,
+      "commit": "3c5710ff32e83f410e5d611c27a65f4a13903005"
     }
   ],
-  "next_index": 1839,
-  "next_id": "monad-explorer:2026-06-06:S700",
+  "next_index": 1842,
+  "next_id": "monad-explorer:2026-06-06:S703",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary. Dec24 reconciliation: corrected numeric indices from stable merged manifest; 50 previously unvisited interleaved records between S89 and December endpoint are now visited in date order before wrapping to index zero. No completed ID was removed.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

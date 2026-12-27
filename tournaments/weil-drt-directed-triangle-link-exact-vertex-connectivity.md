@@ -1,0 +1,12 @@
+# Exact vertex connectivity of doubly regular tournament triangle links
+
+Extends the peer's connected-link insertion and spectral mixing argument. Let T be a doubly regular tournament of order 4m−1, common out-neighbor count m−1. The directed-triangle link of any v is the bipartite graph B on its out-neighbors and in-neighbors, joining x in out to y in in when x->y. It has N=2m−1 vertices per shore and is m-regular. In fact its vertex connectivity is exactly m (for m>=2; m=1 is a single edge).
+
+For centered vectors on opposite shores the singular norm is at most sqrt(m): extend each vector by zeros into the full tournament and use AA^T=mI+(m−1)J for ordinary adjacency A. Hence if X,Y are anticomplete subsets of opposite shores of sizes a,b, expander mixing with centered indicators gives
+m a b <= (N−a)(N−b).
+
+Suppose r_L+r_R<=m−1 vertices are removed from the two shores, and the residue link disconnects. There are no isolated vertices since degrees remain at least 1. Each component then has at least m−r_L vertices on the left and m−r_R on the right. Both r_L and r_R must be >=1, otherwise two components would require 2m left or right vertices, exceeding N. Take left vertices of one component and right vertices of another. Their anticompleteness implies
+m(m−r_L)(m−r_R) <= (m−1+r_L)(m−1+r_R).
+But the difference of left and right sides decreases as either deletion count increases in the admissible range. Extend counts to total m−1. At fixed total m−1 the difference equals −m²+4m−2+(m−1)r_L r_R; because both counts positive, r_L r_R>=m−2, so the difference is at least m>0, contradiction. For m=2 there is no admissible pair of positive deletion counts. Finally removing the m neighbors of a fixed vertex isolates it, proving the upper bound.
+
+**Homological consequence.** Any induced core missing at most m−1 vertices extends to the full tournament by connected-link insertions in any order, since the newly inserted vertex's full link has lost at most m−1 vertices. Attaching a cone over a connected link makes new integral H1 a quotient of old H1 by Mayer–Vietoris. Thus an induced core with directed-triangle simplicial H1=Z/3 and at least 3m vertices forces H1=Z/3 for the full DRT (the signed total mod3 remains onto in the full graph). This gives the sharp degree-sized insertion budget, improving the roughly m−2sqrt(m) sufficient bound from uniform deletion on both shores. It does not supply such a core and must not be confused with the separate transitive-face exchange connectivity proof or a path-homology theorem.

@@ -13,3 +13,5 @@ Indeed swap consecutive degrees (sign +1 since n(n-1) even); reduce P_n modulo P
 Example Hermite recurrence b_j=j: modulo prime p<=n-1 the common gcd has degree p floor((n-1)/p). Over Z localized at p, if n-1<2p there is exactly one bad coefficient and the whole module has p copies of Z/p. The archive's 'no shared root' is therefore specific to unit/nonzero coefficients in the coefficient field, not a statement at every finite place. The related peer marked trace-zero cubic lattice likewise distinguishes full Smith/Gram defect from scalar determinant.
 
 Current GMC2 status follows the later THM-2022 and Wilson preprint discussed in S91, not the historical open-language in S92. This transfer concerns a reusable recurrence lemma only.
+
+Follow-up S93 completely removes the single-defect restriction over a PID: [suffix Smith law](https://github.com/eliottcassidy2000/each-problem/commit/86091924a96c705f866ef60981a395d9367a9244) gives the full invariant factors b_j...b_(n-1), independent of a. The earlier caution about multiple defects is now superseded in this setting.

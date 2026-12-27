@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **212 = opus:2026-03-12:S67c**, completed **614/5432**.
+The audit recovery is complete. Current next index **215 = opus:2026-03-12:S68**, completed **617/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1023,3 +1023,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 612 | 209 | opus:2026-03-12:S66 | [Exact spectral moment asymptotics and radial transport](../tournaments/nemenyi-interval-spectral-moment-tail-20261227.md) — d7e5cee3f1ac883500b7e958db0d8f83d4c50713 |
 | 613 | 210 | opus:2026-03-12:S67 | [All-degree interval regular path homology by the line cover](../tournaments/nemenyi-interval-regular-path-cover-20261227.md) — 65814ea2716363f2ff59cb145cc748a2efd04e56 |
 | 614 | 211 | opus:2026-03-12:S67b | [Pointwise quartic surplus at order nineteen](../tournaments/nemenyi-degree-four-pointwise-margin-20261227.md) — 4a55a5a3adf29228ade717f7dcf338d5b44c5d7a |
+| 615 | 212 | opus:2026-03-12:S67c | [Carousel uniquely minimizes every nontrivial spectral elementary symmetric coefficient](../tournaments/nemenyi-carousel-coefficientwise-minimum-20261227.md) — 19565d7242a7646502c71ba32c6527445b9823c5 |
+| 616 | 213 | opus:2026-03-12:S67d | [Quadratic period factors of Fibonacci spectral product](../tournaments/nemenyi-fibonacci-quadratic-period-factorization-20261227.md) — a7bab94bad973b57eb23b68c22030ac51ecd1397 |
+| 617 | 214 | opus:2026-03-12:S67e | [Correct asymptotic Hamilton amplification and mean circulant ratio](../tournaments/nemenyi-hamilton-amplification-normalization-20261227.md) — 1d2e2ec9bc48d725170ed3a4fc4f2e5b131acfca |

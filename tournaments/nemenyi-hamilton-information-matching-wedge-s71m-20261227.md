@@ -1,0 +1,17 @@
+# Exact Hamilton information threshold for matching queries
+
+Source [S71m](https://github.com/eliottcassidy2000/math/commit/d4479d9691330c4482efb5084547480e2efcc706). The archived statistical independence of single arcs and disjoint pairs extends to all matching banks, and the first adjacent query has an exact conditional criterion. Uniform labeled tournament, H Hamilton path count, Z=H/(n!/2^(n−1)).
+
+For any fixed queried edge set E, its entire orientation vector is independent of H **iff E is a matching**. If a matching, endpoint swaps of its separate edges send any specified orientation to any other while preserving H and uniform measure. Conversely if E contains a wedge e,f, the Fourier coefficient of Z at exactly those two edges is nonzero. In the along-path convention e={a,b}, f={b,c}, write x_ab and x_bc as ±1 indicating orientation. Direct expansion of the Hamilton permutation indicator yields coefficient 2/(n(n−1)): exactly 2(n−2)! permutations contain the two-edge path consecutively (either traversal), their paired signs agree. Thus conditional expectation given all queried signs cannot be constant if this coefficient is nonzero. This proves the iff for the full distribution, not just correlation.
+
+## First extra edge after a matching
+
+Fix old matching orientations, and query a new edge e. If it touches no old edge, swapping its endpoints proves complete silence. If it touches exactly one, its wedge coefficient gives two conditional mean values separated by 4/(n(n−1)) in Z.
+
+If e joins endpoints of different old edges, say matching edges ab,cd and e=bc, the only contributing nonempty Walsh supports after conditioning are ab+bc and bc+cd. To see this, the query graph is a single path on 4 vertices plus isolated edges. For a Hamilton permutation to contain a selected edge subset it must contain the path blocks consecutively. Any odd-length block cancels under its reversal, holding the other blocks and their order fixed. Consequently
+
+    E[Z | matching signs, x_bc] = 1 + 2 x_bc (x_ab+x_cd)/(n(n−1)).
+
+Here signs x_ab,x_cd are along a-b-c-d. If the two touched endpoints are both sources or both sinks of their respective old arcs, x_ab+x_cd=0. In that case exchange the two old edges while exchanging their chosen endpoints b,c; this preserves all old orientations and reverses the new edge, so the *whole conditional law* of H is silent, not just its mean. Otherwise x_ab=x_cd and the two conditional means differ by 8/(n(n−1)), so the new bit carries nonzero information. In an all-silent adaptive strategy, any matching queries up to this stage remain independent of H, including choices of labels based only on past matching bits. No claim that every subsequent query after the silent bridge has this same formula.
+
+The archived normalized entropy H(H)/binom(n,2)≈0.27 cannot stay positive asymptotically. Since H takes at most n! integer values, Shannon entropy in bits ≤ log2(n!) = O(n log n), so entropy per arc →0. This upper bound alone does not prove an anti-concentration estimate. Compare the peer's [additive staircase entropy](https://github.com/eliottcassidy2000/each-problem/commit/8fa5f4fb66b71801a07ce01078cc1ed26309a11a): that exact carry law is for a specific proxy, while this exact silence test uses the literal Hamilton distribution.

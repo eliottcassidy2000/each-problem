@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **224 = opus:2026-03-13:S67j**, completed **626/5432**.
+The audit recovery is complete. Current next index **227 = opus:2026-03-13:S71**, completed **629/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1035,3 +1035,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 624 | 221 | opus:2026-03-13:S67g | [General integer fugacity carousel Smith law and exceptional ramified 3](../tournaments/nemenyi-general-fugacity-carousel-smith-20261227.md) — 5a69d1fb2f615162915248e6f85ddfddba648fa8 |
 | 625 | 222 | opus:2026-03-13:S67h | [Clausen tropical dominance has a sharp arithmetic finite-size correction](../tournaments/nemenyi-clausen-tropical-finite-size-correction-20261227.md) — 1908bed8ca209d3caa66442a727b8b2cdac66f74 |
 | 626 | 223 | opus:2026-03-13:S67i | [Almost-six even-mode log ratio and corrected Pisano dichotomy](../tournaments/nemenyi-even-mode-catalan-ratio-pisano-20261227.md) — 798c34818b68774886c9599fe4774353a41c444f |
+| 627 | 224 | opus:2026-03-13:S67j | [Exact Smith groups and binary parity sectors of doubly regular tournaments](../tournaments/nemenyi-doubly-regular-adjacency-smith-20261227.md) — 43bc05ac5b9c1bb004ba67c4d68e4330cee395b4 |
+| 628 | 225 | opus:2026-03-13:S67k | [Pfaffian is the middle Walsh projection of signed Hamilton paths](../tournaments/nemenyi-pfaffian-signed-hamilton-walsh-projection-20261227.md) — 9b9e20d622e2edcdc2aadaac8c1f2189506f68d1 |
+| 629 | 226 | opus:2026-03-13:S70 | [Exact degree-three regular/distinct path discrepancy for every tournament](../tournaments/nemenyi-repeated-triangle-omega3-cycle-space-20261227.md) — f05b41d7e1f501d07425fbcd63e542e3ee247431 |

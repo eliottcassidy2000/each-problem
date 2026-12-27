@@ -54,3 +54,21 @@ Relative to the leading mean qR³/N, this is O(q eta/h)=o(1), a weaker requireme
 ## Limits
 
 The exact local lift penalty for each surviving residue triple is a further combinatorial constraint. This theorem counts surviving named midpoint events; it does not estimate an optimal fractional packing, the entropy of their joint allowed assignments, or force any particular loss at a prescribed seam. A dense overlapping family of clauses may have a very different packing tariff from the raw count. The [four-point energy control](https://github.com/eliottcassidy2000/each-problem/commit/45e1e9309e97848b67a90f92b9def7099472dcf5) and the named single-lift clauses supply separate ingredients, and the issue of actual near-extremizer recombination remains open.
+
+## Named vertex profile of the seam-averaged carry hypergraph
+
+The same counting actually gives the average incident midpoint-event degree at a named x in the parent A. Write u=x/N. Count roles separately before cleanup, interpreting degree as zero when x is outside the trimmed card. For x eligible at every seam, the mean endpoint-role degree is
+```
+(q-1/2) R²/N + O(q(qh+epsilon/h) R²/N + repeated-residue corrections),
+```
+while the mean midpoint-role degree is
+```
+(q/2-min(u,1-u)) R²/N + O(q(qh+epsilon/h) R²/N + repeated-residue corrections).
+```
+To see the main terms, fix u. In each role the remaining free normalized coordinate ranges over [0,1], and for each value exactly q integers k (except measure-zero boundaries) place the third coordinate in [0,1] at the terminal scale. For fixed endpoint x, the k=0 eligible midpoint interval has length 1/2 independently of u. For fixed midpoint y=x, the k=0 eligible endpoint interval has length 2min(u,1-u); divide the ordered endpoint count by two in this role. Subtract these lengths from q. The discrepancy and moving-boundary strip arguments are one-dimensional here, using fixed x and a single free A-coordinate before the clipped progression for the third one.
+
+The parent points too close to the upper trim boundary are at most O((qh+epsilon)R). Repeated physical/residue events have negligible *total* mean incidence as in the theorem; their individual profiles need not be uniformly small. Cleanup also loses negligible total mean incidence, since every removed carry event has exactly three distinct vertices. Thus for all but o(R) named parent points (discarding a vanishing-mean-error exceptional set by Markov) the cleaned mean incident degree is
+```
+(3q/2 - 1/2 - min(x/N,1-x/N) + o(q)) R²/N.
+```
+The integral over the uniform position x/N has min term mean 1/4, recovering three times the total midpoint-event count. This prices named incidence in the **averaged multiseam hypergraph**, not the maximum degree at any single seam. A collective fractional packing across seams can use these uniform mean budgets; it cannot by itself give a linear fractional matching in one actual seam, since large per-seam degrees can rotate among vertices. A second-moment or concentration estimate remains the missing step for that implication.

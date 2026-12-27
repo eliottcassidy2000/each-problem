@@ -23,7 +23,7 @@ For (u,v)=(7,21), a≡1 mod3 and mod5, hence a≡1 mod15. The divisor condition 
 ```
 a³−7 divides 21(a²−3).
 ```
-For |a|≥22, |a³−7|≥|a|³−7>21|a|²+63≥|21(a²−3)|>0, impossible. Within |a|≤21 the only candidates are −14,1,16. The first and third fail divisibility (remainders −1449 and 1224 respectively under signed truncating remainder); a=1 gives d=2, b=−1, c=1. The degenerate branch a³=7 is not integral. Therefore **X³−X²−X−1 is the unique monic integral cubic with p3=7 and p5=21**. This is stronger than uniqueness within the k-nacci family. Any integer matrix of size at most three with these two traces must in fact have size exactly three and this characteristic polynomial (pad smaller matrices with zero eigenvalues, which would make c=0).
+For |a|≥22, |a³−7|≥|a|³−7>21|a|²+63≥|21(a²−3)|>0, impossible. Within |a|≤21 the only candidates are −14,1,16. The first and third fail divisibility (remainders 1302 and 1224 respectively modulo the absolute divisor); a=1 gives d=2, b=−1, c=1. The degenerate branch a³=7 is not integral. Therefore **X³−X²−X−1 is the unique monic integral cubic with p3=7 and p5=21**. This is stronger than uniqueness within the k-nacci family. Any integer matrix of size at most three with these two traces must in fact have size exactly three and this characteristic polynomial (pad smaller matrices with zero eigenvalues, which would make c=0).
 
 ## 2. Single-read ambiguity grows like B log B
 

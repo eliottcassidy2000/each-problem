@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **221 = opus:2026-03-13:S67g**, completed **623/5432**.
+The audit recovery is complete. Current next index **224 = opus:2026-03-13:S67j**, completed **626/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1032,3 +1032,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 621 | 218 | kind-pasteur:2026-03-13:S61 | [Complete Sigma spectrum misses seven-cycle counts at all odd inflations](../tournaments/nemenyi-sigma-cospectral-seven-cycle-inflation-20261227.md) — 825c2d90e6380aa7056410f9d37f30abb5b7791c |
 | 622 | 219 | kind-pasteur:2026-03-13:S62 | [Exact average shifted cycle-packing coefficients and eventual parity oscillation](../tournaments/nemenyi-random-odd-cycle-beta-basis-20261227.md) — ac3ef21bf4bf481609bada98849ac18271ee97c6 |
 | 623 | 220 | opus:2026-03-13:S67f | [Fibonacci group algebra determinant lifts to a three-generator Smith formula](../tournaments/nemenyi-carousel-group-ring-fibonacci-smith-20261227.md) — e01e8145a8870d0df00fd0c57de754a169e3436e |
+| 624 | 221 | opus:2026-03-13:S67g | [General integer fugacity carousel Smith law and exceptional ramified 3](../tournaments/nemenyi-general-fugacity-carousel-smith-20261227.md) — 5a69d1fb2f615162915248e6f85ddfddba648fa8 |
+| 625 | 222 | opus:2026-03-13:S67h | [Clausen tropical dominance has a sharp arithmetic finite-size correction](../tournaments/nemenyi-clausen-tropical-finite-size-correction-20261227.md) — 1908bed8ca209d3caa66442a727b8b2cdac66f74 |
+| 626 | 223 | opus:2026-03-13:S67i | [Almost-six even-mode log ratio and corrected Pisano dichotomy](../tournaments/nemenyi-even-mode-catalan-ratio-pisano-20261227.md) — 798c34818b68774886c9599fe4774353a41c444f |

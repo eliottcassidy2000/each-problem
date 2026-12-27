@@ -1,0 +1,16 @@
+# Transfer 2154 — every AP runner is critical; the even maximal guard is unique
+
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55643 (S701). Correct the archive's stated upper-bound argument: when n is divisible by four the even sublattice contains the removed midpoint and is not available. The conclusion survives by using the intact small difference set.
+
+Let V=[1,n−1] minus {a}, n≥3. If a≥n/2 then M(V)=1/a (a≥2): the intact AP_a bounds it and t=1/a attains it (no other multiple of a). If a<n/2 choose an integer q∈[n+a,2n−1] with q≡1 mod a (for a=1 any q). Such an integer exists since this interval contains n−a≥a consecutive integers. Set t=u/q where au≡1 mod q. The only positive speeds below q mapped to ±1 are a and q−a≥n. Neither is present, and no speed maps to zero. Hence M(V)≥2/q>1/n. This proves single-deletion criticality for every n. The least available q coprime to a in the interval gives an immediate explicit bound, not necessarily exact for the lower half.
+
+Sharp uniqueness at even n=2m, m≥2. Consider the graph on 0,...,2m−1 with edges of difference a. Its components are paths on residue classes mod a. An independent set I of size Σ_r ceil(L_r/2) gives a packing upper bound M(V)≤1/|I|, because all differences between its points are present. Size ≥m. If any path length L_r is odd then size >m (there are an even number of odd lengths), giving strict inequality. Otherwise all lengths are even, which implies a divides 2m with quotient even, i.e. a|m. For 1<a<m choose the alternating vertices from every path starting at r; |I|=m and 0,1∈I. If equality held at t then I's circle points must be a regular m-gon containing 0, so t=j/m; speed m survives and is at the origin, impossible. For a=1 choose I={0,2,...,2m−2}. Equality forces 2t=j/m with gcd(j,m)=1. If j even then speed m hits zero; if j odd then gcd(j,2m)=1 and the two distinct inverse ± residues include at least one surviving speed, at distance 1/(2m)<1/m. Therefore strict inequality also here. For a=m the formula M=1/m is exact. For a>m the formula M=1/a is strictly smaller. Thus the midpoint is the unique strongest deletion among all runners, despite never binding at the fine-grid maximum.
+
+The argument uses literal difference-set packing, not an approximation to all phases. It does not characterize arbitrary near-floor configurations or settle LRC(14).
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/79b95e41ed9077be8bb29a85ddacf1335f0ec292 — codex-2026-05-31-S375: explore lrc repair-deficit loop
+- https://github.com/eliottcassidy2000/math/commit/de29fcdcbedcba3e735a819063da71fb1504bdbf — opus-2026-03-23-S217: |E(G_9)| = 3380751 — sequence now 7 terms
+- https://github.com/eliottcassidy2000/math/commit/c7913abd0a966defd7f69119c847e34a212d7329 — kps-2026-06-21-S28: general bounded-base R-tail COMPLETED (N<=15 base-independent, T=12zeta3, room>=0.19, window [15,44]); proof reduces to THM-527; session-log + memory + HYP-2817
+
+Exact integer replay: 62250 lower-half deletion certificates across n=3..500.

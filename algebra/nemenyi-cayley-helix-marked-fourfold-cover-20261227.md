@@ -1,0 +1,11 @@
+# Transfer 798 — Cayley helix and its actual deck group
+
+Source: [S116i3](https://github.com/eliottcassidy2000/math/commit/98aa8244a8125ad387ede932859964bd81c94bef). The archived identity for x>1 is valid on one boundary branch: arctanh x = arctanh(1/x)+iπ/2 modulo iπ. Its other boundary sign differs by iπ. The period of tanh is iπ; the doubled rapidity has period 2πi. The golden value is (3/2)log φ+iπ/2 since (φ+1)/(φ−1)=φ³. But the period-four rational map Q(z)=(1+z)/(1−z) is not a translation in arctanh(z): Q sends −1 to 0 and 0 to 1, so it does not even preserve the twice-punctured sphere.
+
+## Exact replacement
+Set w=(z−i)/(z+i). Direct substitution gives w(Qz)=i w(z). The two fixed points z=±i correspond to 0 and ∞; the four real marks {0,1,∞,−1} map to fourth roots of unity. On X=P¹ minus these six marks, w identifies X with C* minus μ₄. Its free C₄ quotient is Y=P¹ minus {0,1,∞}, with coordinate v=w⁴. A positive loop about v=0 cycles the four sheets by one step; one about v=1 fixes each sheet (four separate simple punctures); the infinity loop gives the inverse. This follows by choosing a branch of log v along each loop and taking a fourth root.
+
+There is now an honest lifted helix: T=C minus (πi/2)Z, w=exp t, v=exp(4t). Q lifts to t↦t+πi/2, whose fourth power is the deck shift 2πi. The quotient of T by this shift is X; by the quarter shift it is Y. T is not the universal cover: each deleted point has nonzero winding for a small circle. In particular no analytic cover removes the marked singular fibers. The unmarked C* does have C as universal cover, but that drops the four real marks. This is precisely the distinction between a cyclic register and a marked punctured register.
+
+## Connection
+The named-cycle/monitor principle in the archived tournament transport work distinguishes a root-moving shift from its scalar trace. The same phenomenon here is concrete: v records only the orbit; a lift needs a fourth-root label, and a closed loop can change that label. No claim about solving all equations or a physical helix is inferred.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **866/7425**. Next expanded **6802**, base 2100 distinct_prime_ferrers_mod23_monster_20261204. Wrap at 7424→0 until 5936.
+Completed **871/7425**. Next expanded **6807**, base 2105 f64_56_63_64_paley_and_fibonacci_fano_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -926,3 +926,9 @@ Completed **866/7425**. Next expanded **6802**, base 2100 distinct_prime_ferrers
 | 6799 | 2097 | collatz_report_run_six_branch_fan_20261204 | [Every finite continuation after the six-way Collatz fan occurs on terminating lifts](https://github.com/eliottcassidy2000/each-problem/commit/e185f5373a042e8e032d83a338acf651c208113d) |
 | 6800 | 2098 | consecutive_pythagorean_leg_square_splice_20261204 | [An infinite nonconsecutive-factor Fibonacci integral-transfer rail](https://github.com/eliottcassidy2000/each-problem/commit/849b8d1fa491c884b806da611cfd4fb659f25c01) |
 | 6801 | 2099 | decimal_cube_divisor_alphabet_collatz_independence_20261204 | [Complete modular quotient and joint-clock theorem for digit-power sums in every base](https://github.com/eliottcassidy2000/each-problem/commit/37091c0a426f42b4e256207a67008ec7dd67d078) |
+
+| 6802 | 2100 | distinct_prime_ferrers_mod23_monster_20261204 | [Triple hole intersections](https://github.com/eliottcassidy2000/each-problem/commit/94c03b5b2c3eb61a6dda846ceb3c662742c0ea81) |
+| 6803 | 2101 | doubling_unimodular_fibonacci_phase_20261204 | [Signed odd-multiplier descent density](https://github.com/eliottcassidy2000/each-problem/commit/760f920ae22405567c3f6b989355ee604df63b67) |
+| 6804 | 2102 | eight_fifteen_sixteen_seventeen_historical_atlas_20261204 | [All scaled opposite-rail hits on an initial odd ascent](https://github.com/eliottcassidy2000/each-problem/commit/ff357be703b1e2d8966fe871cbc595d64669c0f4) |
+| 6805 | 2103 | eight_tilings_collatz_moore_planar_grammar_20261204 | [Five-state Hamilton-height parity observer](https://github.com/eliottcassidy2000/each-problem/commit/afc843455610ddd2cad549df36c61211eeb5a6fe) |
+| 6806 | 2104 | euler_three_triangle_channels_20261204 | [Two all-triangle hypotenuse fibers](https://github.com/eliottcassidy2000/each-problem/commit/1d97291c769bb1b38dd4795c322885e0c9e6dd01) |

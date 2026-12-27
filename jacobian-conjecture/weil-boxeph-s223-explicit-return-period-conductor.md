@@ -1,0 +1,9 @@
+# Explicit periodic conductor for arbitrary finite two-sided support
+
+Frozen [S223](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2735-from-boxeph-2026-07-21-boxeph-s223-1d-coprime-interv.md) is partial: support reachability, not arbitrary signed constant-term noncancellation.
+
+Let S be finite integer support with endpoints -A<0<B. Put h=gcd{s+A:s in S}, g=gcd{ s:s in S}=gcd(A,h), D=(A+B)/h. Length m can return only if h|mA, equivalently h/g divides m. Conversely every m with that divisibility and
+m >= max(h(D-1)^2/A, (A+B)(D-1)/B)
+returns. (For D=1 this simply means the endpoint clock.) Proof: normalized gaps G={(s+A)/h} lie in [0,D], contain 0,D and have gcd1. In the directed Cayley graph of Z/D by these gaps every residue has a shortest path of at most D-1 edges (the graph is reachable by gcd1). For M=mA/h choose a path attaining M mod D. Its ordinary sum R is <=(D-1)^2: a shortest path never uses the residue-zero generator D. The first bound ensures M>=R. Add (M-R)/D copies of D. The number of coins is <=D-1+M/D<=m by the second bound; pad with zero gaps to obtain precisely m. Reversing the gap substitution gives a length-m zero sum of S.
+
+The support return semigroup has exact eventual period h/g and a fully explicit finite conductor bound, not only for filled intervals. Positive coefficients make this an eventual CT nonvanishing theorem on the correct progression. General coefficients do not: reflected-circle signed Laurent polynomials can have exact odd cancellations. The gap-period is a finite graph certificate; it is not a saddle uniqueness result or a GMC proof.

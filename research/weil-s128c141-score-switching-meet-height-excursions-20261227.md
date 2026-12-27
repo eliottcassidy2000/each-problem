@@ -15,3 +15,14 @@ At even n, signs are constant between visits to zero. Every excursion between co
 In particular the maximum named score fiber inside this fixed switching class is exactly 2^(n/2−1) for even n, achieved by the absolute walk 0,2,0,2,...,0 and alternating named scores −1,+1. At odd n the maximum is 1. This result concerns one switching class and not the global maximum across arbitrary skew spectra; re-labeling or sorting the scores would change the question.
 
 The squared-height register is a literal discrete reflection analogue of the earlier half-dictionary and paired-branch ambiguity. A score-preserving change lives on a true zero-height seam, not just an arbitrary global cut. The archival broad implication “P iff stabilizer positive dimensional” is not established and is not used.
+
+
+## Exact number and multiplicity distribution of score fibers
+
+At even n=2m, the absolute height divided by 2 is a nonnegative unit-step walk with identical endpoints and minimum zero. Every such walk realizes a score vector by independently signing its excursions (initial and final connected as above). Conversely from the differences of its squared heights the score vector determines the walk. A balanced word of m up and m down steps has a unique vertical translation with minimum zero; its endpoints agree. Thus there are exactly binom(2m,m) distinct named score vectors in the transitive switching class. At odd order there are 2^(n−1), as proved above.
+
+Let z be the number of zero visits excluding the repeated terminal vertex. The exact number of distinct score vectors with fiber size 2^(z−1) is
+N_z = (2m)/(2m−z) * binom(2m−z,m), 1≤z≤m.
+To prove, count balanced step words with one of their z cyclic minimum positions marked. Rotate at the marked position to get a Dyck path of length 2m with z primitive excursions. Conversely each such Dyck word yields 2m choices of the old root, counted as word-plus-mark even under periodicity. The number of Dyck words with z excursions is [x^(m−z)]C(x)^z = z/(2m−z) binom(2m−z,m) by the ordinary Catalan generating function C=1+xC² (Lagrange inversion). Divide the pair count by z. This gives the full multiplicity distribution and identity Σ_z N_z 2^(z−1)=2^(2m−1).
+
+Exact exhaustive signs up to n=12 confirm every fiber multiplicity. At even n=2,4,6,8,10,12 the distinct vector counts are 2,6,20,70,252,924 and maximum fiber sizes 1,2,4,8,16,32; odd orders 1,2^(n−1) as above. This is the requested discrete reflection/parenthesis interpretation of the meet: the information loss is literally one independent sign per zero-return excursion, modulo simultaneous converse of the signs.

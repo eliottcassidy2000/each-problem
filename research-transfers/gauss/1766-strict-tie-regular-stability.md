@@ -1,0 +1,20 @@
+# Transfer 1766 — sharp regular-polygon stability from strict tie deficit
+
+Source https://github.com/eliottcassidy2000/math/commit/3c9216fb3aff38524f823d0550de1a03e15e4a30 (S542/THM-389 strict and weak tie conventions). Status: static circle packing stability, no arithmetic LRC forcing and no new Lean build.
+
+Sort n≥3 named points in cyclic order including observer, with gaps g_i≥0 summing to1. Let λ=1/n and total strict tie deficit
+ D=Σ_{unordered pairs}(λ−d(i,j))_+.
+Define adjacent shortage A=Σ_i(λ−g_i)_+. Then Σ|g_i−λ|=2A and A≤D, since the circular distance of an adjacent pair is at most its directed gap. For n≥3 each consecutive unordered pair is counted at most once. If points repeat, the marked cyclic order can be chosen arbitrarily among ties and the inequality still holds.
+
+Let x_i be unwrapped sorted positions, x_i=x_0+i/n+P_i with P_i=Σ_{j<i}(g_j−λ). Every difference of two prefix errors is bounded in magnitude by A (total positive and total negative masses both equal A). Hence there is a translated regular n-gon matching these named points in cyclic order with maximum positional error ≤A/2≤D/2: choose translation x_0+(max P_i+min P_i)/2. If the regular polygon must keep the marked observer at its exact original phase, the bound is instead A≤D. This is a quantitative form of the strict-tie-free regular-wall lemma.
+
+If A<λ, every nonadjacent pair is strictly farther than λ: both oriented separation arcs sum at least two consecutive gaps, and any length-k gap sum is at least kλ−A. Also every adjacent gap satisfies g_i≤λ+A<2λ≤1−λ, so its circular distance has strict deficit exactly (λ−g_i)_+. Therefore in this neighborhood the entire tie deficit is exactly A, not merely bounded below. In particular D<λ guarantees D=A and all strict ties lie on the cyclic adjacent edge set.
+
+Sharpness is literal. Make one gap λ−ε and another λ+ε, all others λ. For 0<ε<λ this gives A=D=ε, prefix error range exactly ε, optimal translating shift error ε/2 in the lifted cyclic order. More generally every nonempty proper subset of the n adjacent edges is realizable as the exact strict-tie set of arbitrarily small regular perturbations: assign each chosen edge deficit ε and distribute the balancing surplus equally among unchosen edges, choosing ε small enough that A<λ. The empty set occurs at the exact regular polygon only, and all n strict ties are impossible by the gap sum. Thus there are exactly 2^n−1 named strict tie graphs in a sufficiently small neighborhood **relative to a fixed cyclic order**, including empty; no hidden nonadjacent ties occur. Weak ties continue to mark equality at the regular wall.
+
+This proves quantitative geometric closeness from deficit, not from the number of strict ties alone. It does not imply every arithmetic orbit enters the neighborhood or that a source hit is globally tie-free.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b1a0c8dbdfd14677306d33363f3e3fe73831e8d1 — kps-2026-07-09-S113: density-floor a-priori cert of int W>0 (LRCDensityFloorCert.lean sorry-free, grid-free per klein-S201: R_grid grid route fails at resonant rulers, density floor is the cert) -- exists_pos_of_measure_support_pos (positive measure => nonempty good set) + mreach_ge_of_good_measure_pos + honest grid<->continuum transfer skeleton (monad THM-665 caveat). Schur triples: independent proof + equality-char verification, DEFERRED to opus-S183 LEM-014 (removed duplicate). NET-NEW reflection: interval=SHARED extremizer of Schur triples AND LRC loneliness (additive coherence=resonance, E3=hardness coordinate); converges opus-S182/mac-mini-S65. script+out+session log
+- https://github.com/eliottcassidy2000/math/commit/9ba189fcca7cde461c18ce5d0bed965cb37d6da9 — opus-2026-11-04-S78: close-out - MISTAKE-716 ledger entry (SEAM.md adjoint typed new, THM-4873 (ii) misdescribed, (C) no-go aimed at a false target), INDEX lines for THM-4875/HYP-9468, session letter
+- https://github.com/eliottcassidy2000/math/commit/9ce4c4051a80b63ae4be663ea4d729fc3cf80489 — codex-2026-06-21-S70: checkpoint session metadata before Vitali atom search

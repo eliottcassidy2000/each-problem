@@ -1,0 +1,11 @@
+# A000568 second stabilizer correction
+
+[Opus S46g](https://github.com/eliottcassidy2000/math/commit/bf4d1dce180100bbb9c8c53cdc55f579f968a12e) extended full-digit enumeration to order 150. Complementing that computation, this is the next asymptotic after the [first 3-cycle correction](https://github.com/eliottcassidy2000/each-problem/commit/bdc4e054aa987e7d77e0eec7949dd26e5853771f).
+
+With N=binom(n,2), write a(n)n!/2^N=1+sum_nonidentity odd-cycle permutations sigma 2^(-D(sigma)), D=N-number of pair orbits. Then
+a(n)n!/2^N = 1 + 2 binom(n,3) 2^(-2n+4) + 40 binom(n,6) 2^(-4n+14) + 24 binom(n,5) 2^(-4n+12) + o(n^5 2^(-4n)).
+The two second-scale terms are two disjoint 3-cycles and a single 5-cycle respectively.
+
+Proof: a 3-cycle has 2(n-3) defect against fixed points and 2 internal defect. Two 3-cycles have 4(n-6) against fixed points, 4 inside the two cycles, and 9-3=6 between them. There are binom(n,6)*10*2^2 permutations of this type. The 5-cycle has 4(n-5) against fixed points and 10-2=8 internal; there are 24 binom(n,5) choices. No other nonidentity odd-cycle type moves fewer than 7 vertices. For s moved vertices, every odd orbit of moved unordered pairs has length>=3 (no 2-cycle or fixed moved pair), so internal defect >= (2/3)binom(s,2). The number r of moved cycles is <=s/3, giving cross defect (n-s)(s-r)>=(2/3)s(n-s). Hence D>=s(2n-s-1)/3. For 7<=s<=n/4 this is >=s(7n/4-1)/3; at most n^s permutations contribute at a given s. The resulting geometric bound is O(n^7 2^(-49n/12+7/3)), which is o(n^5 2^(-4n)). For s>n/4 the defect is Omega(n²), and even summing n! possibilities remains negligible. QED.
+
+Thus the two-triple term dominates the single-five term by the factor (40/24)*((n-5)/6)*4=10(n-5)/9. The next asymptotic repair is not just a larger primitive cycle: disconnected stabilizer structure wins linearly in n. This is a counting result for Burnside mass, NOT the claim that an individual tournament with those automorphisms has automorphism group C3 x C3 or C5; multiple group elements can occur in the same tournament. See [odd-cycle packing interaction](https://github.com/eliottcassidy2000/each-problem/commit/6c4ba75374e25df2dd7fd4ae16b2581acf6aad45) for a different exact graded law where disconnected blocks also occur before larger connected invariants alone suffice.

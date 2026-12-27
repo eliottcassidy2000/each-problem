@@ -1379,3 +1379,9 @@ Direct supplements: [named cycle-support modular parity](https://github.com/elio
 - **177/5415 contiguous** · index4822 · boxeph July22 S239 · [generic shifted packet rationality criterion](https://github.com/eliottcassidy2000/each-problem/commit/a63b003d9a4480790a2062758e68b8bbf922e85b).
 
 Direct supplements: [elementary finite motif-bank Collatz escape](https://github.com/eliottcassidy2000/each-problem/commit/e397c76b39a5323dcfdaa717416263876d182c14); [exact proper Hamilton-cycle context quotient](https://github.com/eliottcassidy2000/each-problem/commit/c22eebd5e936517671251c50ff732bf42e39aca9). Next index4823 from frozen manifest. No unrestricted Collatz conclusion, optimal moment bound, or exact integer extremality.
+
+- **178/5415 contiguous** · index4823 · boxeph July22 S240 · [characteristic-p carry automaton and specialization replay](https://github.com/eliottcassidy2000/each-problem/commit/04f0a6cf0a16f42f7b7419f4a770a4c4a4bdb982).
+- **179/5415 contiguous** · index4824 · boxeph July22 S242 · [semilinear finite characteristic-p decision bound](https://github.com/eliottcassidy2000/each-problem/commit/d467664e31240fb5442ca84a544eea0be196ae5e).
+- **180/5415 contiguous** · index4825 · boxeph July22 S243 · [exact generic support obstruction in characteristic p](https://github.com/eliottcassidy2000/each-problem/commit/c4e1370f14322b77655d0cd8ad9ecf6e1b966a4d).
+
+Direct supplement: [exact three-charge equal-period moment ideal](https://github.com/eliottcassidy2000/each-problem/commit/abbe2954faa5481707b5d404a831367cc0b43167). Next index4826 from frozen manifest; S241 is absent from this exact stable-ID sequence, not silently skipped. No claim of new GMC classification or unrestricted Collatz proof.

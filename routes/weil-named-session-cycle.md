@@ -915,3 +915,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 449/5415 · index5094 · opus:2026-11-10:S91 · fa2f05123d977f45e06f49ea8974827a16896526 · exact conductor-resolved bilinear joint law for arbitrary modulus and singular rectangular Smith images, projected discrepancy bound, 21186 checks. Slack1798341568.111829. Next index5095 main S238, verify manifest.
 
 - 450/5415 · index5095 · main S238 · 751d4c6424d9585bb6b3df60285a6cc3012540f6 · all-physical-seed positive binary clock decoder, h first coordinate exact reversed pair-energy law, Fibonacci orbit growth exponent log2 phi; 26622 checks. Slack1798341661.733359. Next index5096 main S239.
+
+- 451/5415 · index5096 · main S239 · d96c9ebc76f333081cbd545ec5ac05de9e3d42de · sharp strong p13/p17 symmetry gaps 87654177/427097337957, one minimizing multiplier orbit each, unique equality inflation, 64/256 masks. Slack1798341835.882769. Next index5097 main S240.

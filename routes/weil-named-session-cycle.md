@@ -1178,3 +1178,8 @@ Direct supplemental proofs: [rank-two triple Barba exact two-border formula and 
 Direct supplemental proof: [Collatz iterative physical band peeling, critical width constant 5.77403542](https://github.com/eliottcassidy2000/each-problem/commit/3f1dfd0b0ca4f16f50c412f037634b16ca6ff0b8), independently agrees with peer fixed mesh proof, forces repeat not cycles exclusion.
 
 **Next index4743**, Boxeph July21 S206, exact source path pinned in verified tail. No anchor change; all older supplemental receipts retained.
+
+- **98/5415 contiguous** · index4743 · Boxeph July21 S206 · [uniform positive safe mass for two-stranger eleven-AP dilated core](https://github.com/eliottcassidy2000/each-problem/commit/348cdfe8d7dc526730f008dc76ce380ef87756cb), exact mod26 exceptional bank, no unrestricted LRC.
+- **99/5415 contiguous** · index4744 · Boxeph July21 S207 · [named-hole surplus and vertical bagel cut topology](https://github.com/eliottcassidy2000/each-problem/commit/cf5209cfa84880da1d1b6c03ed6fb78ba6f287a3), Euler correction distinguishes tilted geometry.
+
+**Next index4745, Boxeph July21 S208**, exact path in frozen tail. Cross-index lenses for this batch: abstract-structures — multiplier-sequence composition, Schur/planar path network, projective simple-root incidence, named-hole cut ledger; numerology — 5.77403542 critical width, characteristic-three AP phase, 26 odd-lift bank, 8/91091 safe mass; translations — factorization-to-real-zero, determinant-to-path-family, polynomial fiber-to-finite-field conic, topology-to-Euler-strata transfer. All proof work kept in each-problem.

@@ -893,3 +893,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 438/5415 · index5083 · main S230 · 8d99003abd04e90e2a4acdfbc89439674bef7039 · every attained degree-two congruence fiber size >=2^max(n−K+1,0) via no-singleton-face induction; sharp abstract positive cut prime example, 22890 actual mod3 strong boards. Slack1798338568.943819. Next index5084 main S231 (verify manifest).
 
 - 439/5415 · index5084 · main S231 · 6504164f5e710d3fc4d033445f50296127492dd5 · sharp large two-nonsink bilinear floor (7hk+5h+5k+3)/4 for h,k>=17, exact equality dyadic-plus ports and prime 4021, 59049 numeric pairs and literal controls. Slack1798338790.919329. Next index5085 (verify manifest).
+
+- 440/5415 · index5085 · main S232 · b7cffb6bc741262d4cc7cb6bebe40e4a4dc33a64 · full fixed colored-packing Burnside character via weighted orbit-length Hamilton quotients, prime cyclic H/p+p−1 and arbitrary cyclic length strata, 33 literal checks. Slack1798338960.513519. Next index5086 main S233.

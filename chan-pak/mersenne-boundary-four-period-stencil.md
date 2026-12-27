@@ -1,0 +1,7 @@
+# A four-site stencil removes the fifth period for odd p >= 5
+
+In the [five-period two-boundary construction](https://github.com/eliottcassidy2000/each-problem/commit/48d7137174bbd00dee73dad2090478b1ddbf8f30), use only four copies with two of each parity. The digit d=0 or 4 supplies no mod-three flexibility, d=1 or 3 supplies two adjacent options for the odd-copy count, and d=2 supplies three. Total flexibility is sum min(d_i,4-d_i); at least two is sufficient.
+
+If the digits d_i=1+a_i+2b_i-b_(i-1) have less than two total flexibility, the odd cyclic binary b-word has exactly one equal adjacent pair. Its location j has d_j=1 or 3 and all other digits are 0 or 4. For d_j=1 the four-site pattern at j-2,j-1,j,j+1 is (4,0,1,4); for d_j=3 it is its complement in 4. The signed stencil (-2,3,3,-2) is the coefficient list of -(x+1)(2x^2-5x+2), so preserves both reads modulo 2^p-1 even across the cyclic seam. On (4,0,1,4) it gives (2,3,4,2); on the complement apply the opposite sign. The sites are distinct for p>=5, all repaired digits are legal, and the repaired word has enough parity freedom for mod 3. Thus four periods suffice at M=3(2^p-1) for all odd p>=5. Three periods are not ruled out generally.
+
+For p=3 the four-period bank has 141 of the 147 compatible pairs, by enumeration of the 5^3 digit vectors and the consecutive feasible odd-copy counts; five periods suffice. Finite replay of the stencil on all possible binary a,b words for p=5,7,9 found no failure, including every formerly deficient word (10,14,18 respectively).

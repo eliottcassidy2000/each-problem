@@ -36,5 +36,5 @@ This reproduces S200 through seven and extends the check one order. No extension
 ## Archive connections
 * [Finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8) keep the score quadratic.
 * [Spectator averaging](https://github.com/eliottcassidy2000/math/commit/dad92633c6bc1be6e2501a5c9802a6ad3dbc7ea0) distinguishes an ordinary average from its tilted measure.
-* [Signed supports](https://github.com/eliottcassidy2000/math/commit/48f57bb1b777d9e4eb1c89b945516a4b91f8102a) is not needed; the prior [even-block Walsh correction](https://github.com/eliottcassidy2000/each-problem/commit/e2a35156cef9d1cd823630400b7846fb579c3626) is the exact support input for the regression.
+* The prior [even-block Walsh correction](https://github.com/eliottcassidy2000/each-problem/commit/e2a35156cef9d1cd823630400b7846fb579c3626) is the exact support input for the regression.
 * The peer's [Hamilton-size-biased information law](https://github.com/eliottcassidy2000/each-problem/commit/9c000e64a90d4fb32d33e43f1c7599cde2ccb057) treats information content rather than just the means of this scalar observer.

@@ -1,0 +1,79 @@
+n=12 H=36
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,
+q 12 H 36 nodes 2134 dead 6 pack 1325 leaves 3 valid 1 short 0
+n=12 H=64
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,
+q 12 H 64 nodes 346118 dead 55 pack 269546 leaves 5 valid 1 short 0
+n=12 H=80
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,
+q 12 H 80 nodes 4455670 dead 499 pack 3678502 leaves 6 valid 1 short 0
+n=3 H=64
+4 64 1697 3393 1881 611
+TIGHT_OR_LOW 1,2,3,
+q 3 H 64 nodes 5260 dead 4866 pack 83 leaves 21 valid 1 short 0
+n=4 H=64
+5 64 1647 3293 1876 619
+TIGHT_OR_LOW 1,2,3,4,
+TIGHT_OR_LOW 1,3,4,7,
+q 4 H 64 nodes 24533 dead 21793 pack 958 leaves 25 valid 2 short 0
+n=5 H=64
+6 64 1908 3815 1979 617
+TIGHT_OR_LOW 1,2,3,4,5,
+TIGHT_OR_LOW 1,3,4,5,9,
+q 5 H 64 nodes 62717 dead 50006 pack 7202 leaves 19 valid 2 short 0
+n=6 H=64
+7 64 1765 3529 1920 616
+TIGHT_OR_LOW 1,2,3,4,5,6,
+q 6 H 64 nodes 124862 dead 74199 pack 37821 leaves 10 valid 1 short 0
+n=7 H=64
+8 64 1882 3763 1968 613
+TIGHT_OR_LOW 1,2,3,4,5,6,7,
+TIGHT_OR_LOW 1,2,3,4,5,7,12,
+TIGHT_OR_LOW 1,4,5,6,7,11,13,
+q 7 H 64 nodes 174200 dead 43021 pack 109720 leaves 18 valid 3 short 0
+n=8 H=64
+9 64 1874 3747 1964 616
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,
+q 8 H 64 nodes 249549 dead 16659 pack 197474 leaves 8 valid 1 short 0
+n=9 H=64
+10 64 1957 3913 1994 612
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,
+q 9 H 64 nodes 311863 dead 4282 pack 256691 leaves 7 valid 1 short 0
+n=10 H=64
+11 64 1867 3733 1945 611
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,
+q 10 H 64 nodes 455891 dead 1110 pack 372899 leaves 6 valid 1 short 0
+n=11 H=64
+12 64 1981 3961 1993 600
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,
+q 11 H 64 nodes 347240 dead 90 pack 278535 leaves 5 valid 1 short 0
+n=13 H=44
+14 44 950 1899 921 270
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,13,24,
+q 13 H 44 nodes 5927 dead 15 pack 3878 leaves 4 valid 2 short 0
+n=14 H=47
+15 47 1078 2155 1046 310
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,
+q 14 H 47 nodes 8773 dead 12 pack 5662 leaves 3 valid 1 short 0
+n=15 H=50
+16 50 1218 2435 1172 343
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,
+q 15 H 50 nodes 12996 dead 12 pack 8231 leaves 3 valid 1 short 0
+n=16 H=53
+17 53 1340 2679 1305 390
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,
+q 16 H 53 nodes 23086 dead 9 pack 14582 leaves 3 valid 1 short 0
+n=17 H=56
+18 56 1549 3097 1466 432
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,
+q 17 H 56 nodes 24166 dead 9 pack 15125 leaves 3 valid 1 short 0
+n=18 H=59
+19 59 1670 3339 1605 486
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,
+q 18 H 59 nodes 45250 dead 12 pack 28140 leaves 3 valid 1 short 0
+n=19 H=62
+20 62 1895 3789 1790 530
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,
+TIGHT_OR_LOW 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,19,36,
+q 19 H 62 nodes 52239 dead 12 pack 31952 leaves 4 valid 2 short 0

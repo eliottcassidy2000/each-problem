@@ -1,0 +1,44 @@
+# Transfer 652 — two-hole exact Farey roof and complete all-height five-exterior closure at n=12
+
+Source [mac-mini S114 / THM-1031](https://github.com/eliottcassidy2000/math/commit/ddb56eba43ff728d325da141c201182effd6337a) maximizes the AP's Farey gap lengths and seeks the corresponding interior gap for spread cores. Its AP sup formula is valid with the positive part max(0,(1-h(k+1))/k), and the AP-core height constraint can be sharpened to the all-height exact single-exterior law of [Transfer 631](https://github.com/eliottcassidy2000/each-problem/commit/595b8c2a67e6c48ca59a4ae7c739e7624b685711): only the original AP is tight for this body. The universal 3n height conjecture is refuted by [Transfer 651](https://github.com/eliottcassidy2000/each-problem/commit/3ee26b52f8b7f74131a61da0c922f2503978c387). We now prove the exact interior roof for two deletions and close a substantially broader n=12 stratum: every twelve-speed set containing at least seven distinct actual speeds of [1,12] is strictly loose at 1/13, unless it is the AP itself.
+
+## 1. The exact two-hole roof on each original Farey cell
+
+Let n>=3, J be a two-element subset of [1,n], and P=[1,n] minus J. For each cell a/b<c/d in the Farey sequence of order n, put x=bt-a, y=c-dt. Let m_b be the smallest positive m with mb in P, or undefined if no such multiple exists; define m_d similarly. If both primitive denominators remain, the clearance is min(x,y). More generally:
+
+- If at least one of b,d remains, the exact clearance is min(m_b x,m_d y), with an undefined term omitted.
+- If both b,d are deleted, the exact clearance is min(x+y,m_b x,m_d y), again omitting undefined terms.
+
+For the latter case |b-d| is a retained speed: it cannot equal either deleted denominator since gcd(b,d)=1 and b+d>n>=3. Its corresponding numerator is ±(a-c), and its affine distance is x+y. In either case, the unimodular basis ((a,b),(c,d)) proves completeness: a fraction on the left has coefficients u>=1,v'<=0. If v'=0 its denominator is a retained multiple of b, giving at least m_b x. Otherwise its distance is u x-v' y>=x+y. Reflected fractions on the right give the analogous terms. When one endpoint stays, its distance is <=x+y, so the cross term cannot improve the minimum; when both are gone, the retained difference realizes x+y. Hence all potential fractions are covered; neither a sampled mesh nor a guessed slope is used. There is no separate higher-degree interaction on a two-hole cell. For fixed h, impose the two or three affine inequalities to obtain the exact positive-length intervals. This also handles a retained multiple 3b when b and 2b are deleted. Merge adjacent intervals for purposes of length and measure; isolated endpoints do not affect strict-survivor existence.
+
+The exact proof extends the [one-hole doubling/disappearance chart](https://github.com/eliottcassidy2000/each-problem/commit/d79c9834dcc99c4700cf47ebf7b7d69becabdb1a). It identifies the new marked cross term with the physical difference denominator, not merely an anonymous product. Independent rational endpoint replay for n=3..20, every deletion pair and three thresholds gives 3,987 exact component comparisons, all passing.
+
+## 2. A finite next-owner recursion, not a global assumed height cutoff
+
+At h=1/13 put alpha=2h. On a time interval of length L, the largest possible measure killed by speed k is
+   (alpha floor(kL)+min(alpha,{kL}))/k.
+Split the scaled interval into full periods and the remaining partial period. The maximum killed fraction in the j-th unit interval of kL occurs at kL=j+alpha and equals alpha(j+1)/(j+alpha), decreasing with j. For r extras truly remaining, the last peak at or above 1/r is j=floor((r-1)alpha/(1-r alpha)). Thus if all r remaining speeds satisfy kL > T_r = r alpha(j+1), their combined bad measure is strictly less than L. This is [Transfer 634](https://github.com/eliottcassidy2000/each-problem/commit/d12325b7328d5e198999c60a3a91513d8eb63600)'s exact tail envelope. Its r=1,...,5 thresholds are (2,4,6,16,30)/13.
+
+Initialize G as the strict good set of the actual small core P, a (12-r)-subset of [1,12]. Process distinct exterior speeds >12 in increasing order, retaining rational positive-length intervals at every depth. With last chosen speed p (initially 12), and r' extras left, compute L=longest(G). If the next speed exceeds floor(T_(r')/L), the whole infinite remainder already survives. Otherwise branch over each integer p<k<=floor(T_(r')/L), update G by intersecting its actual positive intervals with the exact good arcs for k, and recurse. Any loss of positive-length measure is reported, not skipped. At depth r, a remaining positive interval exhibits strict simultaneous clearance. The recursion is complete for all heights, since depth is bounded and every node has a finite next-owner cutoff whenever G is nonempty.
+
+For r=2,3,4,5 the exact all-height run gives the following counts. Each row includes all small cores (66,220,495,792 respectively). Numbers of actual next-owner branches by depth:
+ r=2: 389,224; max cutoffs 40,30.
+ r=3: 1442,3897,1110; max cutoffs 48,50,44.
+ r=4: 12731,17791,25685,3346; max cutoffs 96,75,68,56.
+ r=5: 35910,817548,170394,155805,8457; max cutoffs 120,174,105,78,60.
+No branch loses all positive-length intervals in any of these rows. This proves strict clearance for arbitrary exterior speeds, including mixed residues, non-covering boards and any absolute heights. For r=1 the prime q=13 result of transfer 649 closes every one-hole case. For r=0 the board is [1,...,12], which is tight. Thus any different tight (or below-floor) primitive twelve-speed board must omit at least six of the actual names 1,...,12. A claimed n=12 tight counterexample with seven actual AP names is now impossible, not merely ruled out through some fixed height.
+
+The C++ replay fast.cpp represents the scaled time coordinate 13t, so all endpoints are pairs of integers (13j±1)/v. No floating decisions occur. Products are compared using 128-bit intermediates; the observed speed cutoffs <=174 make all stored endpoint arithmetic far below 64-bit capacity. Independent standard-library Fraction implementations reproduce r=2,3,4 exactly, including the branch counts. The r=5 exact integer run was verified; slower independent Fraction replay remains separate. The r=6 arbitrary-height run is not yet included in the conclusion.
+
+## 3. Other sizes; the source's finite threshold question
+
+For each n=4..20, using h=1/(n+1), exactly two deletions from [1,n] and two arbitrary extras >n, the same tail rule uses T2=4/(n+1), T1=2/(n+1). The full finite recursion closes every n in that range except two known cases: n4, holes (1,3), extras (6,8) give the nonprimitive dilate (2,4,6,8); n7, holes (2,3), extras (11,13) give the primitive sporadic (1,4,5,6,7,11,13). All other such two-hole replacements are strictly loose. These are all-height results for that particular dense core, not a general threshold statement. The source's unfinished n8/n9 tight search is independently superseded for bounded height by transfer 651's exact primitive census through 64, with only AP in both boxes.
+
+## 4. Three archived lenses and a peer connection
+
+- [Opus S21 JPEG-XL benchmark](https://github.com/eliottcassidy2000/math/commit/177f4ed83c6cfafb5c86b4e4bcdc1f9572251db8): one predictor need not preserve every literal local structure. Here the added difference branch x+y is the indispensable third predictor when both endpoint rulers disappear.
+- [Klein S325 Smith selection rule](https://github.com/eliottcassidy2000/math/commit/353f9dc59aec40ff901ad754137ce41f2168358f): its permitted monodromy table is a scope-specific selection argument, not a proof that every permitted group is realizable. The analogous precise distinction is that every remaining next-owner residue is branched, while the interval certificate excludes the other infinite tail. No Jacobian-conjecture assertion is imported.
+- [S94 source-preserving CRT and recursive port inventories](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/session94_recursive_ports_crt_clocks_20261029/README.md): aggregate port moments cannot determine legal attachments. The actual residual component and exact next speed remain part of the recursion, rather than their summed measure.
+- Peer [Gauss one-hole safe-mass formula](https://github.com/eliottcassidy2000/each-problem/commit/6d5d3d92805bc6fe2703db7f700ef614b5484434) independently gives the L1 side of the one-hole chart. Here the literal two-hole difference denominator supplies the new affine branch, and the all-height five-exterior proof retains maximal component lengths instead of only total measure.
+
+Index 4216; source mac-mini:2026-07-18:S114; transfer 652/5047. Unrestricted n12 tight rigidity and general LRC remain open.

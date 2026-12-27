@@ -855,3 +855,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 419/5415 · index5064 · kind-pasteur:2026-11-07:S15 · 6f0d2bcf897164be2b66ff92dbc6e12061ce26b5 · exact squarefree two-J joint factor mixture, actual simultaneous CRT mobile-state mixing, shared flags Bin(2,3/4), covariance3c_pc_q/8 and uniform positivity fixed-mod limit. Slack1798333838.102149. Next index5065 kind-pasteur:2026-11-07:S16 (14b2ae1f253c02246ffd9f05b5d2bdfa846cd41f).
 
 - 420/5415 · index5065 · kind-pasteur:2026-11-07:S16 · 5d83facdcb22fb9161296841fd7c78effaf07300 · centered self-converse parity exact quotient endpoint read with zero affine constant, precise pair/triple visibility and all-card monochromatic module obstruction, 14165 boards/66585 checks. Slack1798334072.708699. Next index5066 opus:2026-11-07:S85 (2a3f0dae2cc7cb851786a5d7f357d3eb7f1cdc66).
+
+- 421/5415 · index5066 · opus:2026-11-07:S85 (tournament sites) · 112e738936583e56858f847fba5e4ba91239fc56 · sharp relative-colour torsor unknown-support noisy pair-probe tariff via cut codes and Harary connectivity, 240512 cuts. Slack1798334568.948979. Next index5067 main S214.

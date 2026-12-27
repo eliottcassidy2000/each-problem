@@ -1,0 +1,13 @@
+# Opus S62d — interval multiplier code is not constant-distance
+Source [S62d](https://github.com/eliottcassidy2000/math/commit/b47604c206dd5596c53580592330b109960bbd51) claims interval minimum code distance 2 always. In the literal chord-bit code of distinct scalar translates this is false, even if one counts symmetric difference of directed connection sets (which doubles the chord distance).
+
+Let p≥5 prime, I={1,...,m}, m=(p−1)/2. For unit a≠1 the chord Hamming distance from I to aI is d(a)=#{x in 1..m: ax mod p>m} (using inverse a gives the same value). In particular d(−a)=m−d(a). The minimum distance δ over distinct scalar translates obeys
+floor(p/8) ≤ δ ≤ floor(p/3)−floor(p/6).
+The upper bound is achieved by a=3, whose discordant x are precisely p/6<x<p/3.
+
+Proof of lower bound: by negation take 2≤a≤m; the case a=−1 has distance m. The alternating sign intervals in 0<x<p/2 for ax modulo p have length p/(2a); at least k=floor(a/2) complete intervals in EACH of the two signs. Each contains at least b=floor(p/(2a)) integer x in 1..m (first interval with endpoint0 still has floor length; the other endpoints are nonintegers since p prime). Hence both d(a) and m−d(a) ≥kb. If a=2k, p<4k(b+1)≤8kb. If a=2k+1, p<(4k+2)(b+1). For b=1 this implies floor(p/8)≤k; for b=2,k=1 it gives p<18 and floor(p/8)≤2; otherwise 4k(b−1)≥2(b+1), so p<8kb. These cases give the bound uniformly.
+
+Thus the interval scalar code already has linear minimum distance, despite much larger orbit cardinality p−1 than the two-word Paley code at p≡3 mod4. Exact scan all 94 primes 5≤p≤503 found δ equals the upper bound in every case, usually attained only by 3 and inverse3. Exceptions to just these two minimizers are p11 (3,4,5,9) and p17 (3,5,6,7). The sharp p/6 law is a conjecture from finite census; the rigorous floor(p/8) lower bound suffices to refute the constant-distance analogy.
+Last ten rows (p,δ,minimizing units): [[449,75,[3,150]],[457,76,[3,305]],[461,77,[3,154]],[463,77,[3,309]],[467,78,[3,156]],[479,80,[3,160]],[487,81,[3,325]],[491,82,[3,164]],[499,83,[3,333]],[503,84,[3,168]]].
+
+This complements [the earlier second spectral rung](https://github.com/eliottcassidy2000/each-problem/commit/b1ebbaddadf668d2477cb3c0756901f92683c8e9): a *nonoptimal* board can be one bit from an optimal interval, although two different optimal scalar orientations are linearly far apart. The peer's [named ordinal-core arithmetic decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1798372907858329) is another case where many addressable residues require marked code geometry rather than a scalar count. No coding performance or Hamilton count bound follows merely from minimum distance.

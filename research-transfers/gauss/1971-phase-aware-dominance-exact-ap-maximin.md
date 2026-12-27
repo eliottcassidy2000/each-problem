@@ -1,0 +1,14 @@
+# 1971 — Phase-aware dominance and exact AP multiple-owner maximin
+Source https://github.com/eliottcassidy2000/math/commit/1535f6ebe5240452cff20e769822c225aee827f0 S572 dominance-dodge. Improve the bound by keeping the new speed's actual phase at an old witness.
+
+Let old core P have clearance mu>0 at t0 and maximum W; add speed v with a=||v t0||. If a>=mu, old witness already gives mu. Otherwise move toward the nearest half-integer for v: at distance x=(mu−a)/(W+v) the new phase safely grows to a+vx=(v mu+W a)/(v+W)<=mu<=1/2 (no overshoot). All old clearances remain >=mu−Wx. Thus the full maximin is at least (v mu+W a)/(v+W), or mu if a>=mu. In particular old LRC floor mu=1/(n−1) implies strictness for v>(n−1)W(1−n a) when a<1/n. This recovers the archive dominance at a=0 and quantifies savings when the phase is partly safe. No claim of exactness in arbitrary old cores.
+
+**Exact AP collar formula for every integer q>=2:** P={1,...,q−1}, extra v>=q. If q does not divide v, then M=1/q: t=1/q witnesses it and AP pigeonhole gives upper bound. If v=q w with integer w>=1, then
+M = w/(qw+1).
+Lower bound t=w/(qw+1): all P phases lie between t and 1−t, and vt=w−t gives clearance t. For upper, suppose alpha=M>1/(q+1). Use Farey gaps at order q−1. In any adjacent gap a/b<c/d containing t, old safety implies t>=a/b+alpha/b and t<=c/d−alpha/d, hence b+d<=1/alpha<q+1, while Farey adjacency implies b+d>=q. Therefore b+d=q. The center t*= (a+c)/q is the mediant. In the old-safe subinterval displacement from t* is between −(1/q−alpha)/b and +(1/q−alpha)/d. Since v=q w, vt* integer. The new norm being >=alpha forces |t−t*|>=alpha/v, so alpha<=v/[q(v+min(b,d))]<=v/[q(v+1)] = w/(qw+1). If the maximum is <=1/(q+1), this upper bound is automatic (w>=1). This gives equality, including w=1 AP. Farey endpoint t cannot occur as an old speed then has zero clearance. This extends the explicit AP witness to an exact optimum formula with sharp surplus (w−1)/[(q+1)(qw+1)].
+ 
+For q=13, v=14 is not multiple q and achieves exactly1/13; v=26 gives2/27, matching the residue-clock denominator. Related questions about arbitrary phase and two-outside speeds are stricter; Riemann's 9f94a3ceaff353054f02ebe501d4aeaa7f583f16 treats common-phase robustness, not the exact unshifted optimum stated here.
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e6f24757cd18f1040ca4fec861c9ae83816d721a — oracle-2026-06-01-S533c: mod-6 three-channel parity law for n=6 inside debt (generalizes a+b+c odd); HYP-2015
+- https://github.com/eliottcassidy2000/math/commit/f054e53104ce65bc0969c70af0e0039e79d766d3 — opus-2026-03-06-S20: walk GF analysis for c-tournament symmetry
+- https://github.com/eliottcassidy2000/math/commit/6b4e23170f7a6de6fe439a9da410205e91b7aeaf — opus-2026-03-22-S183: blue/black degree analysis — two models clarified, n=7 predictions

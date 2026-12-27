@@ -1,0 +1,13 @@
+# Transfer 149 — cotangent transitive skew spectrum is the coefficientwise floor
+
+Source frozen index 4794, kind-pasteur July21 S128c137 broadcast MSG-2685, THM-1875. The transitive skew adjacency S has char polynomial E_n(x)=((x+1)^n+(x−1)^n)/2 and cotangent imaginary eigenvalues. The following is an equality classification and exact size of the spectral floor; the local Pfaffian identities were also developed in the later archive (e.g. SKEW-TOPOLOGY-CUBIC at revision 541c0273fe9ec84cadd36f89228c03c63312cfe3).
+
+For every tournament skew matrix S, coefficient [x^(n−2k)]det(xI−S) is a sum of squared Pfaffians over all 2k-site principal subsets. Each Pfaffian is an odd integer: its expansion has (2k−1)!! odd terms, each ±1. Hence every coefficient is at least binom(n,2k), the transitive coefficient. For the transitive matrix all sorted principal Pfaffians equal 1, by the alternating row expansion. This proves the floor at every order.
+
+Equality at every coefficient, or merely at x^(n−4) when n≥4, holds exactly on the switching class of transitive tournaments. Pick a root vertex and switch signs by diagonal conjugation so it beats everyone. This preserves all squared principal Pfaffians. A four-set containing the root has squared Pfaffian 9 exactly when the other three form a directed triangle, and 1 otherwise; check the three signed terms. Equality forces the rest to be triangle-free and hence transitive. Conversely switching and relabeling preserve the entire skew spectrum. For n≤3 all tournaments are switching-equivalent to transitive, so equality is automatic.
+
+**Exact labelled count:** (n−1)! 2^(n−1). There are n! transitive labeled orders and 2^(n−1) switching subsets modulo global complement. Given a transitive order, its switched orientation remains transitive iff membership along that order has at most one change: any alternating triple of bits ABA would become a directed triangle, and any single-cut switch just swaps the two contiguous blocks. There are n such switching classes including the empty cut. Thus every element of the equality class has exactly n representations in the order/switch count, yielding the claimed cardinality. For n=1 the formula also gives 1.
+
+In particular the cotangent spectrum identifies a specific switching class, not a unique tournament isomorphism class; exact fair-labelled probability is (n−1)! 2^(n−1−binom(n,2)). This recovers all orders without consulting a census or treating eigenvalues as orientation data. The next transfer explains how a bordered odd companion reads the missing actual triangle polarity.
+
+No new OEIS identification or all-order extremal H claim. Credit earlier archive local Pfaffian counts; this receipt combines their equality and enumerative consequence.

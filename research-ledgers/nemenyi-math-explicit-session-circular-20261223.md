@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **227 = opus:2026-03-13:S71**, completed **629/5432**.
+The audit recovery is complete. Current next index **230 = kind-pasteur:2026-03-14:S63**, completed **632/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1038,3 +1038,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 627 | 224 | opus:2026-03-13:S67j | [Exact Smith groups and binary parity sectors of doubly regular tournaments](../tournaments/nemenyi-doubly-regular-adjacency-smith-20261227.md) — 43bc05ac5b9c1bb004ba67c4d68e4330cee395b4 |
 | 628 | 225 | opus:2026-03-13:S67k | [Pfaffian is the middle Walsh projection of signed Hamilton paths](../tournaments/nemenyi-pfaffian-signed-hamilton-walsh-projection-20261227.md) — 9b9e20d622e2edcdc2aadaac8c1f2189506f68d1 |
 | 629 | 226 | opus:2026-03-13:S70 | [Exact degree-three regular/distinct path discrepancy for every tournament](../tournaments/nemenyi-repeated-triangle-omega3-cycle-space-20261227.md) — f05b41d7e1f501d07425fbcd63e542e3ee247431 |
+| 630 | 227 | opus:2026-03-13:S71 | [Top two distinct path chain groups reduce to square Hamilton paths and a bipartite graph](../tournaments/nemenyi-top-two-distinct-path-chain-units-20261227.md) — b9eca61b27909522debb5021fd7adfd12bd7d498 |
+| 631 | 228 | opus:2026-03-13:S71b | [The middle regular seven-site tournament has a primitive regular H3 class invisible in the distinct complex](../tournaments/nemenyi-order-seven-repeat-sector-h3-primitive-20261227.md) — 5b9b274cae27fcb8c770f9fb847a2ff56153df20 |
+| 632 | 229 | opus:2026-03-13:S71c | [Two fugacity evaluations first fail at nine vertices](../tournaments/nemenyi-two-fugacity-collision-nine-site-20261227.md) — 2717712bb7402a74859fc76429d3cb789d199a3f |

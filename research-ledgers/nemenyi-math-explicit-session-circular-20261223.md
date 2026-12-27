@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **404 = opus:2026-03-15:S72b**, completed **806/5432**.
+The audit recovery is complete. Current next index **407 = opus:2026-03-15:S89c**, completed **809/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1236,3 +1236,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 804 | 401 | opus:2026-03-15:S71y | [OCF is not an equivariant bijection](../tournaments/nemenyi-ocf-equivariant-bijection-obstruction-20261227.md) — 371c8e7938ea889dc4991efaa71fa772a185548f |
 | 805 | 402 | opus:2026-03-15:S71z | [Anti-converse fixed Hamilton paths: exact half-path DP](../tournaments/nemenyi-anticonverse-fixed-hamilton-halfpath-20261227.md) — f0ba2f28978709f6994421a511da8dd8edbce1bf |
 | 806 | 403 | opus:2026-03-15:S72 | [Integral path H1 via cyclic-triangle overlap components](../tournaments/nemenyi-path-h1-triangle-component-detector-20261227.md) — 899c142327745ea5cb97dffd2f53be4213341a50 |
+| 807 | 404 | opus:2026-03-15:S72b | [Integral H1 deletion maps are nonzero when both survive](../tournaments/nemenyi-path-h1-single-deletion-clean-component-20261227.md) — 47a6de7477bd573c60919e3cf3be4fd78239ca86 |
+| 808 | 405 | opus:2026-03-15:S72c | [Forbidden cancellation chains split as unit chain pairs](../tournaments/nemenyi-cancellation-chain-integral-morse-pairs-20261227.md) — 083c5252f61c319f6b7f9941632e4d6777518f4f |
+| 809 | 406 | opus:2026-03-15:S72d | [Recovered eight-site mixed Betti witness](../tournaments/nemenyi-betti-concentration-mask-179416388-exact-20261227.md) — 5532e76d1f791b81103fec2b2c85260f5c7ebc36 |

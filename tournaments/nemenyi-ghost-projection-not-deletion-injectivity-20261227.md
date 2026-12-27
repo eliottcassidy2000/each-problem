@@ -1,0 +1,17 @@
+# S58: projection quotient and deletion map are different even with codimension one
+
+Source [S58](https://github.com/eliottcassidy2000/math/commit/a738ca1d696da2bc8bd27d575454a6bd577b93b9). Its ghost/codimension equivalence is correct linear algebra, but the subsequent implication to i_* is not.
+
+For Z=ker ∂_3, B=im ∂_4 ⊂Z, let π delete all coordinates of allowed 3-paths touching v. Over any field, exact sequence
+0→(Z∩kerπ)/(B∩kerπ)→Z/B→πZ/πB→0.
+Indeed an element z+B is in the last kernel iff πz=πb for b∈B, then z−b∈kerπ. Thus β3 = ghost gap + dimπZ−dimπB. This proof also gives exact sequence of abelian groups integrally.
+
+**Counterexample to the inference, even in actual regular chains.** Parent masks [162,204,105,241,103,194,129,20], omit v7. From [S55 integral map certificate](https://github.com/eliottcassidy2000/each-problem/commit/b917c5082d8bfda34ddc7d1c56b7799a058c011f) both H3=Z, child→parent zero, but projected ranks (B,Z,πB,πZ)=(52,53,46,47) with all unit pivots. Therefore codim=1, ghost gap=0, exactly the desired HYP-408/Ghost condition, yet inclusion zero. Distinct ranks (48,49,44,45) same conclusion. For the good (nonzero-image) v6, regular (52,53,52,53) and distinct (48,49,48,49), also codim1 and ghost0.
+
+In fact projection on classes is an isomorphism in these four cases, integrally: original and projected cycle/boundary spans saturated by unit-pivot replay, free quotients rank1, ghost kernel a subgroup of Z of rank0 hence zero. Surjectivity formal. But the target πZ/πB is NOT child H3. The child cycles can already be parent boundaries and hence π-images of parent boundaries. Projection does not commute with boundary when deleting a vertex inside a path. The exact missing object is the relation of actual child B,Z to projected B,Z, not the quotient dimension alone. No universal ghost hypothesis is asserted.
+
+Executable replay (ranks of actual projected raw coordinates, NOT inferred from Betti):
+```js
+function incZ(R,D,p,v){let V=Array.from({length:R.length},(_,i)=>i),C=V.filter(i=>i!==v);function paths(V,k){let L=V.map(i=>[i]);for(let j=0;j<k;j++){let next=[];for(let q of L)for(let i of V)if((R[q[q.length-1]]>>i&1)&&(!D||!q.includes(i)))next.push([...q,i]);L=next}return L}let P=paths(V,p),idx=new Set(P.map(q=>q.join(",")));function plus(M,k,d){let n=(M.get(k)||0)+d;n?M.set(k,n):M.delete(k)}function cols(L,split){let F=[],A=[];for(let q of L){let f=new Map(),a=new Map();for(let j=0;j<q.length;j++){let z=q.filter((_,i)=>i!==j);if(z.some((x,i)=>i&&z[i-1]===x))continue;let k=z.join(",");plus(split&&idx.has(k)?a:f,k,(-1)**j)}F.push(f);A.push(a)}return [F,A]}function elim(F,A){let piv=[],ker=[];for(let j=0;j<F.length;j++){let x=F[j],y=A[j]||new Map();for(let [k,z,w]of piv){let c=x.get(k)||0;if(c){for(let [i,a]of z)plus(x,i,-c*a);for(let [i,a]of w)plus(y,i,-c*a)}}if(!x.size){if(y.size)ker.push(y);continue}let hit=[...x].find(([k,a])=>Math.abs(a)===1);if(!hit)throw Error("nonunit pivot");let [k,a]=hit;if(a===-1){for(let [i,b]of x)x.set(i,-b);for(let [i,b]of y)y.set(i,-b)}piv.push([k,x,y])}return{rank:piv.length,ker}}let [f,a]=cols(paths(V,p+1),true),bp=elim(f,a).ker,[g]=cols(P,false),zc=elim(g,P.map(q=>new Map([[q.join(","),1]]))).ker;let rank=L=>elim(L.map(m=>new Map(m)),[]).rank;let old=L=>L.map(m=>new Map([...m].filter(([k])=>!k.split(',').includes(String(v)))));let B=rank(bp),Z=rank(zc),Bo=rank(old(bp)),Zo=rank(old(zc));return {B,Z,Bo,Zo,ghost:Z-B-Zo+Bo,codim:Zo-Bo}}
+for(let d of [true,false])for(let v of [6,7])console.log(d,v,incZ([162,204,105,241,103,194,129,20],d,3,v));
+```

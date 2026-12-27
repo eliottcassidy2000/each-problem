@@ -1,0 +1,13 @@
+# The archived alpha1≥alpha2 claim fails at nine vertices
+
+Source [S75](https://github.com/eliottcassidy2000/math/commit/348f3a60164c4cec98c2bbe6fac4cff525b6ec05). Here alpha_j counts size-j disjoint directed odd-cycle packs (independence coefficients of the full conflict graph). The archived Cauchy-Schwarz proof through n≤9 cannot hold.
+
+Take a strong regular five-vertex cyclic interval tournament A (i points to i+1,i+2 mod5). It has 5 directed triangles and 2 directed 5-cycles, hence 7 odd cycles and P_A=1+7x. Take the unique strong four-vertex tournament B with 2 triangles, P_B=1+2x. Form the ordinal join A→B (all cross edges forward). The odd packs split by SCC, so
+
+    P_{A→B}=(1+7x)(1+2x)=1+9x+14x².
+
+Thus alpha_2=14>9=alpha_1 at n=9, H=75. Direct counts of A are from the five-site strong census (c3,c5)=(5,2); the explicit regular orientation supplies a literal witness. The inequality is false in general even on disjoint unions of C3's: m of them give alpha1=m, alpha2=binom(m,2), ratio unbounded as m grows. Ordinal spectator padding gives a counterexample at every n≥9.
+
+For n≤7 the inequality nevertheless has a simple exact proof: a disjoint pair can only involve triangles, and the complement of one triangle has at most four vertices, containing at most two directed triangles. Thus each triangle has at most two disjoint partners and twice alpha2≤2c3≤2alpha1. A 100,000-board random exact cycle-pack test at n8 found no violation (largest ratio1, realized by two four-site SCCs); this is **not** an exhaustive n8 certificate, so no claim of first order is made here. The archive's claimed proof through nine is refuted, and the proposed universal proof target should be retired.
+
+More generally, if odd cycle supports of length l are marked, then their disjoint-neighbor count is exactly c_odd(T[V−support]); summing this over all odd cycles gives 2 alpha2. Higher binomial pack counts similarly require the actual complement of the marked packing. In particular a scalar incidence estimate cannot replace this named complement. This connects directly to the peer's [marked spectral port](https://github.com/eliottcassidy2000/each-problem/commit/c2605be7201722f6596fe60ad099841e513d4603), which keeps the rooted path-complement partition function. The earlier [ideal/interacting tier](https://github.com/eliottcassidy2000/each-problem/commit/5996016a882e130311c50412920d5ff30506c2b5) is a valid different inequality: it uses maximum pack size, not a comparison of the first two coefficients.

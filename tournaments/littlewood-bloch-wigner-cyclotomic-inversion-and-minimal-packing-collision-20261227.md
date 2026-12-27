@@ -66,7 +66,7 @@ T7=[68,1,2,7,15,31,62],   (c3,c5,c7)=(5,7,1), I=1+13X
 U7=[32,9,3,5,15,30,63],   (c3,c5,c7)=(5,6,0), I=1+11X+X²
 Both H=27 and BW/D(ω)=−6.
 ```
-This particular pair need not be strong. It is also minimal in order for single ω plus H: for n≤6 the single-cycle register is −c5, disjoint double-triangle count is zero if c5>0? No such implication is needed: when a double packing exists at n=6, it consists of two complementary triples. An exhaustive check of all 32768 labeled n=6 tournaments found no collision in (H,BW) splitting I; similarly 1024 n=5 and lower orders follow from degree≤1. The minimality claim for n=6 thus uses a finite exact census, while n≤8 for full histogram is by degree alone.
+This particular pair need not be strong. It is also minimal in order for single ω plus H: for n≤6 the single regulator reads −c5; at n=6 a double packing, if present, consists of two complementary triples. An exhaustive check of all 32768 labeled n=6 tournaments found no collision in (H,BW) splitting I; similarly 1024 n=5 and lower orders follow from degree≤1. The minimality claim for n=6 thus uses a finite exact census, while n≤8 for full histogram is by degree alone.
 
 There is a correct polynomial-level analytic read, if desired: replace d_j by α_j of the **actual pack collection degree**, not by individual-cycle lengths, and choose m>2 floor(n/3). The same sine/Möbius inverse recovers all nonconstant coefficients α_j; α₀=1 known. This is exactly equivalent to polynomial equality, by direct construction. It does not show that equality of polynomials is a geometric/topological scissors-congruence relation.
 

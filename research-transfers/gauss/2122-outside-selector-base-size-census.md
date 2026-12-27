@@ -1,0 +1,18 @@
+# Transfer 2122 — invariant outside-selector tax is exactly permutation-group base size
+
+Source: https://github.com/eliottcassidy2000/math/commit/e076fa13b1644afdb7da390a1784de21a715de5d (S673b Borel anti-diagonal selector toy). For finite group G acting faithfully on finite set U, an equivariant selection f(A)∈U\A for every proper subset A exists iff each setwise stabilizer G_A fixes some point outside A. Necessity follows from equivariance; sufficiency by picking one witness for each orbit representative of proper subsets and transporting it (well-defined because the witness is stabilizer-fixed).
+
+Let B be a set of named anchors, and replace G by its pointwise stabilizer H=G_(B). The universal condition holds iff H is trivial: if H is nontrivial, choose any nontrivial H-orbit O and put A=U\O; H fixes A setwise but no point outside it. Conversely if H is trivial, every outside point is fixed. Hence the minimum number of anchors is exactly the permutation-group base size, not an independent numerical invariant. For nonfaithful actions replace triviality by triviality of the induced action. This proves the all-order versions of the archived path-reflection (1), cyclic (1), dihedral (2 for n>=3), and symmetric (n−1) taxes.
+
+Exact unanchored census on the n-cycle: a nonidentity rotation has no fixed point. Therefore a proper subset is selectable for the cyclic group iff its indicator word is aperiodic, giving C(n)=sum_{d|n} mu(d) 2^{n/d} for n>1 by divisor Möbius inversion (the empty and full words are periodic).
+
+For the dihedral group at odd n>=3, an aperiodic subset has stabilizer either trivial or a single reflection, since two different reflections generate a nonidentity rotation. A reflection has exactly one fixed vertex. It causes failure exactly when that unique fixed point belongs to A. Fix one reflection with fixed point 0. The number of primitive reflection-symmetric words with bit 0=1 is R(n)=sum_{d|n} mu(d) 2^{(n/d−1)/2}: a period dividing n/d descends to that odd quotient, where one fixed bit is prescribed and the other bits form (n/d−1)/2 free pairs. Primitive words from different reflections are disjoint. Consequently the exact selectable count is C(n)−n R(n). At n=3,5,7 this gives 3,15,77. In particular selectable proportion among all 2^n words is 1−n·2^{−(n+1)/2}+O(n tau(n) 2^{-2n/3}) along odd n, since every proper divisor of an odd n is at most n/3. This holds notwithstanding the base-size tax of two for the worst subset. Typical symmetry breaking and worst-case address requirements differ exponentially.
+
+No Borel infinite-action theorem follows from this finite orbit calculation. It is instead a precise finite model of the archive's anti-selector obstruction and a quotient analogue of the peer reflection split.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5e0031fe91bfeb335b274b6d93ff6887e46edb26 — klein-2026-07-20-S367: THM-1665 -- large branch carries the flat term (Im E_r[D^-1/2] for real t); Newton-polygon split B vs (A+1)/2 IS real-branch/complex-branch = boxeph Case I/I
+- https://github.com/eliottcassidy2000/math/commit/697ec267e600a3b1e27011e2f5e6067b2ee31ef8 — opus-2026-03-21-S146: quaternion attention — working implementation, 75% savings verified, Hamilton coupling makes attention more transitive, PyTorch sketch
+- https://github.com/eliottcassidy2000/math/commit/c1e2ba433718c69f44d8b9aa54aa3839f26d1bb6 — opus-2026-03-15-S90p: GOLDEN SHADOW EXTENDED — CF, Pell, n-tribonacci family
+
+Independent bit-word enumeration (n, cyclic selectable, dihedral selectable): [[3,6,3],[5,30,15],[7,126,77],[9,504,378],[11,2046,1705],[13,8190,7371]].

@@ -913,3 +913,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 448/5415 · index5093 · opus:2026-11-10:S90 · 2f327e52ad12ad502b2420adb0ff8fcfdd964141 · active zero-interaction graph disjoint cliques; exact all-face Möbius law I4+Z2−(-1)^|S| on parallel switches, cubic triangle read; 32767 subset checks. Slack1798341371.353709. Next index5094 opus S91, verify manifest.
 
 - 449/5415 · index5094 · opus:2026-11-10:S91 · fa2f05123d977f45e06f49ea8974827a16896526 · exact conductor-resolved bilinear joint law for arbitrary modulus and singular rectangular Smith images, projected discrepancy bound, 21186 checks. Slack1798341568.111829. Next index5095 main S238, verify manifest.
+
+- 450/5415 · index5095 · main S238 · 751d4c6424d9585bb6b3df60285a6cc3012540f6 · all-physical-seed positive binary clock decoder, h first coordinate exact reversed pair-energy law, Fibonacci orbit growth exponent log2 phi; 26622 checks. Slack1798341661.733359. Next index5096 main S239.

@@ -845,3 +845,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 414/5415 · index5059 · main S210 (projective cycle carrier) · 1949ef006679e11138acf22de58f61cd47fa6e5c · integral signed-cover link splitting, projective odd-character even-pack links/odd sign system, 2-torsion restriction with torsion-free links incl forest conflicts, 4448 checks. Slack1798332617.298839. Next index5060 main S211.
 
 - 415/5415 · index5060 · main S211 (square-sum port bridge) · 613c9da95c4b9345454fdb8fe2ce44c7f1f81aa9 · acute integer-side triangle bijection with parity, exact C N^(3/2)+O(N) triangle asymptotic C=.032961518816..., clustering N^-1/2, final degree-two birth 50; 100 direct counts. Slack1798332743.698899. Next index5061 main S212.
+
+- 416/5415 · index5061 · main S212 (cycle spectrum) · 414d0b6bc9494b2732e3782319e02911081b1002 · exact Stirling endpoint-cover clone HC clock, iff count-preserving pad criterion, parity/mod12 and factorial modulus truncation, 16200 checks. Slack1798333019.839309. Next index5062 main S213.

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **871/7425**. Next expanded **6807**, base 2105 f64_56_63_64_paley_and_fibonacci_fano_20261204. Wrap at 7424→0 until 5936.
+Completed **876/7425**. Next expanded **6812**, base 2110 fano_quadrangle_defect_collatz_holonomy_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -932,3 +932,9 @@ Completed **871/7425**. Next expanded **6807**, base 2105 f64_56_63_64_paley_and
 | 6804 | 2102 | eight_fifteen_sixteen_seventeen_historical_atlas_20261204 | [All scaled opposite-rail hits on an initial odd ascent](https://github.com/eliottcassidy2000/each-problem/commit/ff357be703b1e2d8966fe871cbc595d64669c0f4) |
 | 6805 | 2103 | eight_tilings_collatz_moore_planar_grammar_20261204 | [Five-state Hamilton-height parity observer](https://github.com/eliottcassidy2000/each-problem/commit/afc843455610ddd2cad549df36c61211eeb5a6fe) |
 | 6806 | 2104 | euler_three_triangle_channels_20261204 | [Two all-triangle hypotenuse fibers](https://github.com/eliottcassidy2000/each-problem/commit/1d97291c769bb1b38dd4795c322885e0c9e6dd01) |
+
+| 6807 | 2105 | f64_56_63_64_paley_and_fibonacci_fano_20261204 | [The cubic character tournament cutoff is exactly F64](https://github.com/eliottcassidy2000/each-problem/commit/c078feeefc2d65e3e8aa3ecb3a18226570314215) |
+| 6808 | 2106 | fano_board_45bit_bott_moore_slots_20261204 | [Rank of all matched rectangles in a direction subspace](https://github.com/eliottcassidy2000/each-problem/commit/98632c8a3e88cc10aaddc4c886b6cb8e48bd8e44) |
+| 6809 | 2107 | fano_external_euclid_chanpak_20261204 | [Prime-times-seven Hamilton witnesses with a literal cyclic module](https://github.com/eliottcassidy2000/each-problem/commit/ddf0cd75b8111c14d9abc7214274ae9f5123511a) |
+| 6810 | 2108 | fano_fifth_interaction_matrix_triangle_20261204 | [Exact conditional fifth-probe penalty](https://github.com/eliottcassidy2000/each-problem/commit/362b171ca8f1c3aee70aa301953214a0ddbd35b2) |
+| 6811 | 2109 | fano_paley_pencil_rectangles_20261204 | [Exact signed rectangle incremental capacity](https://github.com/eliottcassidy2000/each-problem/commit/3c7e030fe3493fd4074f947ad6368a1fdab91a66) |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **389 = kind-pasteur:2026-03-15:S116h4**, completed **791/5432**.
+The audit recovery is complete. Current next index **392 = kind-pasteur:2026-03-15:S116h7**, completed **794/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1217,3 +1217,7 @@ Extra peer response (not separately counted): [unique palindromic third Farey re
 | 791 | 388 | kind-pasteur:2026-03-15:S116h3 | [Leading-one powers of two have two exact nested mechanical clocks](../numbers/nemenyi-leading-one-powers-two-exact-mechanical-clock-20261227.md) — 59226059d640c9c7c00334005e6d1260b5208b30 |
 
 Extra peer response (not separately counted): [renewable twin-rail discriminant character bank](../tournaments/nemenyi-renewable-twin-rail-discriminant-character-bank-20261227.md) — ba3584435e81c561c12453b6414bfc8a244238f8
+
+| 792 | 389 | kind-pasteur:2026-03-15:S116h4 | [Arctanh partial accumulation has exact boundary scaling](../analysis/nemenyi-arctanh-critical-truncation-rungs-20261227.md) — c5515f023d86b211aa86e046891c17829763115e |
+| 793 | 390 | kind-pasteur:2026-03-15:S116h5 | [Two independent multiplicative marks already forbid a measurable selector](../analysis/nemenyi-rapidity-rational-orbit-measure-threshold-20261227.md) — 95b95fbb87ce9023e39cb5f7da3e8873d3c7ea82 |
+| 794 | 391 | kind-pasteur:2026-03-15:S116h6 | [The exceptional golden two-base comma is unique at the absolute integer gap](../numbers/nemenyi-golden-binary-comma-lucas-norm-gap-20261227.md) — d98309ae8ad9e8a3495320d82a390a1f55b751ba |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **269 = kind-pasteur:2026-03-14:S101**, completed **671/5432**.
+The audit recovery is complete. Current next index **272 = kind-pasteur:2026-03-14:S104**, completed **674/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1080,3 +1080,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 669 | 266 | kind-pasteur:2026-03-14:S98 | [S98 projective plane regular orientation and exact noncollinear triangle law](../tournaments/nemenyi-s98-projective-plane-line-orientation-20261227.md) — 971bfbbb12c594ed7e2d27991208da92f9b85c7a |
 | 670 | 267 | kind-pasteur:2026-03-14:S99 | [S99 full forward polynomial versus cycle packing and exponential hash aliases](../tournaments/nemenyi-s99-forward-polynomial-hash-collision-lattice-20261227.md) — 35731e76162d5e6830c38ce9a8f36e27c0b6c900 |
 | 671 | 268 | kind-pasteur:2026-03-14:S100 | [S100 Baer line extensions and exact one-error Fano feedback](../tournaments/nemenyi-s100-baer-partition-and-adaptive-fano-lie-budget-20261227.md) — a54f7ce64638063bc09f5fd3e1fd7db138369dc5 |
+| 672 | 269 | kind-pasteur:2026-03-14:S101 | [S101 exact Golay trio glue, not a direct sum of Hamming codes](../coding/nemenyi-s101-golay-trio-hamming-glue-20261227.md) — cfc391da13fd7e2234022a91169238904b627e96 |
+| 673 | 270 | kind-pasteur:2026-03-14:S102 | [S102 Fano round-robin schedule and exact home-away tradeoff](../tournaments/nemenyi-s102-fano-round-robin-home-away-breaks-20261227.md) — ec2a6fd3a28111a82ac1329760b0d6e867a3c0ba |
+| 674 | 271 | kind-pasteur:2026-03-14:S103 | [S103 every normalized Hamilton entropy limit on strong diameter-three tournaments](../tournaments/nemenyi-s103-tournament-dimension-degeneracy-20261227.md) — 32bd1afaa9f9648db3ee0e7d5addaef9cf4d19ec |

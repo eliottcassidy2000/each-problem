@@ -1346,3 +1346,12 @@ Next index4808 from frozen manifest. Cross-index: boundary-line Smith gluing, po
 - **165/5415 contiguous** · index4810 · opus July21 S438 (renumbered THM-1865) · [strong named-score neutral gap-two clone rail](https://github.com/eliottcassidy2000/each-problem/commit/8c480a215b15a1be2c1e7fa6a361281f28eaf9aa).
 
 Supplementary minimum proof from idx4805: [equal-Pfaffian strong Smith collision first at even n10](https://github.com/eliottcassidy2000/each-problem/commit/ab3a2675027231397ec487cebee5b70e5adf489f). Next index4811 boxeph July22 S228, broadcast MSG-2742. Cross-index: sign-reversing runs, ordinary/signed separation, minimum score-neutral triangle toggle. No infinite twin-prime or unrestricted Chan–Pak claim.
+
+
+- **166/5415 contiguous** · index4811 · boxeph July22 S228 · [phase-gauged constant-term lower bound](https://github.com/eliottcassidy2000/each-problem/commit/367a010285601089b4fd45557d8d29ba172d4354).
+
+- **167/5415 contiguous** · index4812 · boxeph July22 S229 · [three-charge unique-channel rectangle](https://github.com/eliottcassidy2000/each-problem/commit/62dc632e7ec83a902b87528d087693f36f399530).
+
+- **168/5415 contiguous** · index4813 · boxeph July22 S230 · [finite unique-channel front end and nonvacuous face guard](https://github.com/eliottcassidy2000/each-problem/commit/3596bb9a7abad607d21786e9046fbdeebc879ef4).
+
+Direct supplement: [shifted ordinary Collatz five-block height fence](https://github.com/eliottcassidy2000/each-problem/commit/986ea624a46b8fdb478402275c3fc0b6ed8a329b). Next index4814 from frozen manifest. No general complex constant-term classification, NC2 Lean repair, or Collatz proof claimed.

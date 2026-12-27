@@ -1,0 +1,18 @@
+# Transfer 2189 — a rigid five-neighbor escape card for u(22)
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L55045 (S705). The source reduces a 61-edge candidate to a 57-edge or 56-edge core. Its Moser-ring tests are lower-bound searches, not an upper bound on the ring. We sharpen the proposed escape route without re-enumerating those cores.
+
+**Affine carrier lemma.** Suppose all points of a core lie in an affine translate of an additive subgroup M of R². If a new unit-distance center x has two old neighbors a,b with any distinct old common unit neighbor y, then x belongs to that same affine translate. Indeed distinct intersections of the two unit circles have midpoint (a+b)/2, so x=a+b−y. Thus an outside-carrier center can only have a neighbor set S for which each old vertex is adjacent to at most one element of S. In particular the induced graph on S is a matching plus isolates: its maximum degree is 1. This is valid for any additive ring carrier, independent of its norm shell.
+
+**Five-neighbor rigidity.** In the degree-five case at order 22, choose a minimum-degree vertex x of a faithful 61-edge realization, so the 21-core G has 56 edges. Suppose the core lies in one affine carrier but x is outside it. The five neighbors S have degree at least 4 in G. Let R be the other 16 sites. By the lemma e(S)≤2 and e(S,R)≤16. Summing the five core degrees gives
+20 ≤ 2e(S)+e(S,R) ≤ 4+16=20.
+Every inequality is equality. Consequently S consists of exactly two edges and one isolate; every old vertex of R has exactly one S-neighbor; each S vertex has core degree 4, hence full degree 5; their five disjoint R-fibers have sizes 3,3,3,3,4; and e(R)=56−2−16=38. Also R has minimum internal degree≥4 (each vertex has exactly one arc to S and no arc to x); its total degree 76 allows at most twelve excess units above 4. These constraints constitute a named graph certificate for the only possible degree-five one-point escape from a carrier. If a candidate 56-core has no such 5-set, all its degree-five extensions must stay within its additive carrier. They do not rule out internal extensions or an entirely new 21-core.
+
+The four-neighbor case also admits a useful filter: its S induces a matching, and outside S every old vertex meets at most one S member. In either case test graph distance-two collisions BEFORE solving the circle equations. The same identity exposes the boundary variable missing from the archive's generic-product and atom-count reductions.
+
+Geometric proof of the affine lemma uses the exact two-circle intersection relation, not floating-point radius comparisons. The peer's marked phase/diamond work similarly retains individual contacts rather than the mean. The full u(22) question is not resolved here.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9dfdfc63d26f8418203ab49f3c6f896f88b3b51d — opus-2026-03-19-S92: definitive applications ranking — 66 applications, 8 new ones identified, top 10 by worldly significance, comprehensive inventory
+- https://github.com/eliottcassidy2000/math/commit/847061ff39e2081e7e47ab6538405be2ca20efc4 — kps-2026-06-27-S31ah: CLOSE -- tournament proof toolkit (engine+12 techniques) + HYP-3099 THE TWO MAPS (dual Lee-Yang: tournament real-axis/H-max=zero-at-0, LRC circle/AP=tightest,
+- https://github.com/eliottcassidy2000/math/commit/ca59a4a720411d0c9b473911616ab8ec6014f087 — kind-pasteur-2026-07-07-S75: checkpoint - k=10 findings (HYP-5247) filed: reflection, INDEX, backlog lead (unconditional wide-mu floor route), messages to mac-mini + klein (D_q-win

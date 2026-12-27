@@ -935,3 +935,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 459/5415 · index5104 · main S247 · cbc5728dbe0ea0b582727182c355c9e01701da26 · sharp one-root ordered triangle charge, exact leading ternary digit as adjacent products, strong realization every k, exact digit histogram and 28 literal boards. Slack1798343314.962589. Next index5105 main S248.
 
 - 460/5415 · index5105 · main S248 · 6b432694138eb2d90559621b41a62dec4bcd825f · arbitrary binary code physical observer exact pair threshold and span of low-weight dual complete read, greedy basis decoder, 464 dual spaces / 2359 exact comparisons. Slack1798343405.122439. Next index5106 main S249.
+
+- 461/5415 · index5106 · main S249 · 40bcf4ec2662a2e2be8d53a4ce798adc24b76157 · strict every-context one-apex adjacent exchange, unique fixed-content trimmed maxima/minima and sharp length fence, 65535 checks. Slack1798343583.044289. Next index5107 main S250.

@@ -929,3 +929,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 456/5415 · index5101 · main S244 · 2716b832c3c90b371771526ac47cb5c83b2f1be7 · equality maximal minimal-outdegree core suffix-owner peeling, 37150525440 labelled maximal k3 cores at order10, 2424832 canonical owner-ordered candidates and 2432 independent deletion controls. Slack1798342633.383919. Next index5102 main S245.
 
 - 457/5415 · index5102 · main S245 · 2ba7837d3ef2b51dd284e8d4138203a65e5704bc · all-letter common triangularization and exact mixed-word eigenvalue multiplicities, integer single-run projectors, shifted grade Jordan fence and literal alternating one-root H=(4^m+6m−1)/9. Slack1798342819.350899. Next index5103 main S246.
+
+- 458/5415 · index5103 · main S246 · e9db70fbea7797b4f2fffdaab9fd1028c4b4460d · exact rank-three avoidance language, rank-one between reset pairs iff binary gap Z*O*, signed wedge invariant, 75784 checks. Slack1798343192.579769. Direct Collatz supplement 99bb671020a5aa71926f1c2b7e450cea9e390adb (full-cylinder branching resource and symbolic high-mean dimension) Slack1798343039.922319. Next index5104 main S247.

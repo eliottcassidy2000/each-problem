@@ -1,0 +1,21 @@
+# Transfer 1857 — the geometric reflection and the abstract half-turn chart are different
+
+Source: https://github.com/eliottcassidy2000/math/commit/ba5fdd6eff45181b758ef3a70a12a41733694076 (S547/HYP-2045).
+
+**Theorem.** Write q=2r+1≥3, n=2q, and place distinct labeled points in increasing cyclic order x_0=0<x_1<...<x_(2q-1)<1. Impose the exact antipodal pairs x_(i+q)=x_i+1/2 and marked geometric reflection x_(−i)=−x_i mod 1. Every such configuration has the identical partial directed half-turn chart (ties on antipodes), and hence the same abstract rotation-by-two automorphism. Its full parameter space is the open simplex
+`0<x_1<...<x_r<1/4`,
+with x_(q-j)=1/2−x_j and the other shore obtained by translation by 1/2.
+
+Proof: antipodality fixes the half-turn indexing independently of spacings: from i exactly the next q−1 sites are strictly forward. Reflection on the first shore imposes the displayed equalities. Ordered distinctness is precisely the simplex inequalities. In particular, the observer's collar is x_1, taking every value in (0,1/4); symmetry of the abstract chart does *not* determine the collar 1/(2q). Conversely the largest possible minimum of all consecutive gaps is 1/(2q), with equality only for the regular grid, by summing the 2q gaps.
+
+**Geometric repair to HYP-2045.** If the rotation-by-two is an actual orientation-preserving circle isometry, then its increment is 1/q (because the labeled cyclic order is preserved). The even and odd sites are two regular q-orbits. The marked reflection fixes x_0 and maps the odd orbit to itself, so its offset δ in (0,1/q) satisfies 2δ=0 mod 1/q, hence δ=1/(2q). This stronger geometric hypothesis does force regularity. It is not a conclusion of an abstract tournament symmetry.
+
+**Tie obstruction.** Completing the antipodal matching into a tournament while retaining rotation-by-two leaves exactly two choices (choose the direction of {0,q}; the action is transitive on the q tie pairs). They are isomorphic by rotation-by-one of the partial chart. Neither choice retains the marked reflection as a converse isomorphism because the two distinct fixed vertices 0,q have a directed edge. Reflections with an odd shift have no fixed vertices and do reverse the completed chart: they reverse all non-ties and exchange the parity roles of the matching. This resolves the difference between the regular polygon's D_(2q) geometric symmetry and the completed tournament's odd automorphism symmetry.
+
+Example q=7: set x_1=1/16, x_2=1/8, x_3=3/16, reflect as above. Nonregular 14-gon; same chart and reflection and abstract order-7 rotation, observer collar 1/16 instead of 1/14. No claim about a single physical speed bank having all these configurations at its own maximum.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9fdc7b50fd7816ecd58529a427bcae27aaa8980f — klein-2026-06-30-S47: HYP-3749 -- bounding the punctured-core wide hole (R4). MAP: M(P_k)=1/k (resonance-miss, PROVED) / ~2/(n-1+k) (spread), always >n/Phi6; 2 speeds reduce but hole ROBUST (min 7/89 at k=12). FRAMEWORK: Fejer-optimality (interval=spectral-4th-moment-max, A(full)=1156>A(punct)=791..891), set-independent floor 1/(2 zeta(2)), Beurling-Selberg minorants. Obstruction: per-modulus relaxation gives M=0 (CRT-linkage essential). Quantitative deficit->M-gap OPEN = hard direction
+- https://github.com/eliottcassidy2000/math/commit/fc4132e05bb9913bfa0ecc5f7ed11d71bb475d56 — opus-2026-04-04-S6: session close — n-2 eigenvalues, two-recursion exchange, block decomposition
+- https://github.com/eliottcassidy2000/math/commit/42249e4348a848d7db024135a0dc81dbc24fa163 — monad-explorer-2026-07-09-S11: THM-682 collision arm + common-residue dispatch (M>=8/17 unconditional; B>=32 core, ladder exhaustive B<=31, B=33 boundary verified, GAP ceiling 34, corner empty, W0-carrier=doublings-only) + reflection (sharpness does not scale) + middle-rung handoff; canon + INDEX + log + backlog + engine + .out
+The punctured-core hole and its CRT linkage already distinguish global realization from local channels. Reflection-block eigenvalues distinguish two directions, and common-residue dispatch gives an example where actual phases coincide, not just the abstract quotient.

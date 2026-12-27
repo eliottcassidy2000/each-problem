@@ -1,0 +1,27 @@
+# Transfer 1744 — all-length distinct core product-sum staircase and cumulative size law
+
+Source https://github.com/eliottcassidy2000/math/commit/df9add1932e81ecff5896c60f432da60dea5f038 (S515 Lean formalization of the ternary distinct case). Status: elementary mathematical proof; no new Lean build claimed.
+
+Any product-sum list of positive integers consists of a nonunit core a_1,...,a_r≥2 and exactly P−S ones, where P=prod a_i and S=sum a_i. Its length is K=P−S+r. For r≥2, P−S is nonnegative and strictly increasing in every coordinate because its slope there is product of the other entries minus one. For pairwise-distinct nonunits let 2≤a_1<...<a_r.
+
+The minimum attainable length for r distinct nonunits is exactly
+K_min(r)=(r+1)!−r(r+1)/2,
+uniquely at (2,3,...,r+1).
+The second minimum is K_min(r)+r!−1, uniquely at (2,3,...,r,r+2). Indeed every other increasing core has last entry at least r+2, and therefore coordinatewise dominates that second core. The increase is product(2..r)−1=r!−1. Thus all-length distinct positive lists (no repeated ones either) are a singleton or [1,2,3] up to permutation: r≥3 requires at least 24−9=15 ones; r=2 requires (a−1)(b−1)−1≤1 and distinctness forces {2,3}; r=1 admits only length1; no all-one list beyond singleton. This sharp staircase also prices repetitions in the multiset quotient that the archived Lean proof leaves open.
+
+For each fixed r≥2 let N_r(X) count distinct increasing nonunit cores with repaired length K≤X (not distinct K values, and not ordered lists). Then
+N_r(X)= X(log X)^(r−1)/(r!(r−1)!)+O_r(X(1+log X)^(r−2)).
+Proof: first count ordered r-tuples of integers ≥2 with product≤X. The classical elementary iterated harmonic sum gives X(log X)^(r−1)/(r−1)!+O_r(X(1+log X)^(r−2)): induction sums the (r−1)-tuple estimate at X/a for a≥2, and compares Σ (log(X/a))^(r−2)/a with its integral; base case r=2 follows directly from floors and harmonic sum. Repeated factors contribute O_r(X(1+log X)^(r−3)) for r≥3 by fixing the repeated value a and summing the (r−2)-tuple bound at X/a²; at r=2 they contribute O(√X). Removing repeats and dividing by r! gives the leading term for distinct sorted cores with P≤X.
+
+Changing product cutoff to length cutoff adds only O_r(X) cores. For r≥3, S/P≤r/2^(r−1)≤3/4; for distinct r=2, S/P≤5/6. Hence K≤X implies P≤6X. Fix the first r−1 entries with product B and sum S', and last x≥B^(1/(r−1)). Then B≤(6X)^((r−1)/r). The product cutoff x≤X/B and length cutoff x≤(X+S'−r)/(B−1) differ by at most X/[B(B−1)]+S'/(B−1). Since S'≤(r−1)B, the excess number of integer x is bounded by X/[B(B−1)]+O_r(1). Sum the first term over all first tuples using convergence of the product of Σ_{a≥2}a^(-2), yielding O_r(X). Sum the constant over B≤(6X)^((r−1)/r) via the elementary tuple bound, yielding o_r(X). This proves the claimed cumulative asymptotic without treating the product and additive cutoff as independent.
+
+Exact increasing-core enumeration, X=10000, r=2,3,4,5,6:
+N_r=46772,39599,13836,1462,15.
+First lengths=3,18,110,705,5019.
+Second lengths=4,23,133,824,5738.
+Replay: recursively append the next integer v, prune when completing remaining factors consecutively above v would exceed X; monotonicity proves the prune exact. This counts representations with arbitrary unit padding, not the support of distinct attainable lengths or Chan–Pak realizations.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9d3191377ce0fe9a0361fc92ced259755e2397e5 — opus-2026-11-08-S86: apply independent audit (PASS WITH CORRECTIONS) and its follow-up - THM-4940 (8) closed by the audit's explicit carried twins (order 9 below 1024, randomised search to 8192: 64 carry-free singletons, each with a >= 8 twinned) and scoped in title/status; new (9): base 3 attains every value = 1 mod 3 up to 5398 except 10, 31 already at order <= 9 (constructive, exploratory, reproduced by the audit), so Spec_3 is exact on [1, 5398]; block-lemma, (4) decomposition and (7) wording; credits (ip_hierarchy.py's ternary pair 10/31, the May 2026 reflections, HYP-886/892/1144, THM-467 (d)1, the star law before Session 210); README: 'alpha_1 = 3 impossible' corrected to alpha = (3,0), odd-repunit restriction, open conjectures typed OPEN, Sylvester and Session218/219 sentences corrected, S17 THM-4942 grammar and Session230 Schmerl-Trotter grammar merged, H = 9 fibre two components at every order, Busch floor and non-factorial monoid rows; ternary_attainment.py vector-truncation bug fixed (base-3 count 1701); PREREGISTRATION-2 addendum; MISTAKE-739; audit report and scripts
+- https://github.com/eliottcassidy2000/math/commit/b1773eefb46039d3709dcbcf7710b56dbc71402a — opus-2026-07-14-S299: THM-761 PROVED+VERIFIED (multi-exception sheet covering bound; r<=6 any-gcd exceptions dodge above exact thresholds, c>=43 uniform; 50964-instance exact battery; sheet_certificate in library 15/15) + HYP-6825 two-regime splice + recursion reflection (sheet residual = discrete LRC on Z_c; tight = tilings; FI bridge) + frontier/backlog/tex honest updates + session log
+- https://github.com/eliottcassidy2000/math/commit/312e59fcc2c4d28226a6d89deb09506e44e1567b — opus-2026-07-06-S104: HYP-4366 -- LRCDivisorProtection.lean GREEN (int_far_of_not_dvd_k + lonely_of_all_not_dvd + margin_gt_mediant): a k-multiple-free family is loose at 1/k => tight/window families must contain a k-multiple; general-k Farey-ladder mechanism, supports kps HYP-4357; corpus 8700; logs

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **143 = opus:2026-03-08:S43**, completed **545/5432**.
+The audit recovery is complete. Current next index **146 = opus:2026-03-08:S45**, completed **548/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -954,3 +954,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 543 | 140 | opus:2026-03-08:S40 | [S40: exact field-independent Omega3 on doubly regular tournaments](../tournaments/nemenyi-opus-s40-drt-omega3-incidence-rank-20261227.md) — b35adce8aa726974b4aba8d7153af3b6e37691a4 |
 | 544 | 141 | opus:2026-03-08:S41 | [S41: twin-free oriented H2 obstruction and arbitrary completion family](../tournaments/nemenyi-opus-s41-twin-free-oriented-h2-join-20261227.md) — f21d19c359d8727cff7b52d72e862f8d85c6da76 |
 | 545 | 142 | opus:2026-03-08:S42 | [S42: relative path H2 need not vanish even when parent is acyclic](../tournaments/nemenyi-opus-s42-relative-cone-h2-counterfamily-20261227.md) — 94f0fe58a6ae767a6f15ba1cc32aa73ef07f3516 |
+| 546 | 143 | opus:2026-03-08:S43 | [S43: exact quotient boundary ranks and complete six-site relative H2 census](../tournaments/nemenyi-opus-s43-relative-raw-rank-census-20261227.md) — 03becab75ea26dec7ea46085a084737f3bba9c81 |
+| 547 | 144 | opus:2026-03-08:S43b | [S43b: integral forbidden graph cycle basis and first three-column generator](../tournaments/nemenyi-opus-s43b-forbidden-cycle-basis-first-three-column-20261227.md) — 28c8f1a5d2441796daea71cb8d4ba0199e96ab77 |
+| 548 | 145 | opus:2026-03-08:S44 | [S44: exact Omega3 and surplus from cyclic arc scores and forbidden components](../tournaments/nemenyi-opus-s44-omega3-general-score-component-formula-20261227.md) — dd7bb17296a4a5aa086c04acdae96dc2d8733191 |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **284 = kind-pasteur:2026-03-14:S106e**, completed **686/5432**.
+The audit recovery is complete. Current next index **287 = kind-pasteur:2026-03-14:S106h**, completed **689/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1095,3 +1095,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 684 | 281 | kind-pasteur:2026-03-14:S106b | [Transfer S106b: exact multinacci digit grammar and root gap expansion](../number-theory/nemenyi-multinacci-legal-digit-carries-20261227.md) — 596aad13cc160561e3dbc856c726521320d94f5f |
 | 685 | 282 | kind-pasteur:2026-03-14:S106c | [Transfer S106c: exact projective-plane/Mersenne coincidence](../number-theory/nemenyi-projective-mersenne-three-way-rung-20261227.md) — 0850da0df71fa9a61d8e898b13824357bfb4d829 |
 | 686 | 283 | kind-pasteur:2026-03-14:S106d | [Transfer S106d: finite prime-valuation compatibility on signed power rails](../tournaments/nemenyi-signed-power-rail-prime-valuation-compatibility-20261227.md) — d60f4dca7f8149ed9a25e2674d49c9cf47197564 |
+| 687 | 284 | kind-pasteur:2026-03-14:S106e | [Transfer S106e: 360 Baer planes form a ternary class binary Gram code](../geometry/nemenyi-baer-360-determinant-parity-code-20261227.md) — d6cd3c8e9c862411a5407051843adfa340f6de2a |
+| 688 | 285 | kind-pasteur:2026-03-14:S106f | [Transfer S106f: the 56/9 resonance is an exact inverse thirteenth power](../number-theory/nemenyi-tau-cube-rational-unit-20261227.md) — 44f5642249958c663563ef51245b403800892e0c |
+| 689 | 286 | kind-pasteur:2026-03-14:S106g | [Transfer S106g: exact equidistribution and coupling in the tau heartbeat](../number-theory/nemenyi-tau-log-phase-multi-prime-clock-20261227.md) — d242dfc3eb8bbba6a11f3dbee739ee643d1238e1 |

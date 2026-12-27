@@ -1,0 +1,14 @@
+# Transfer 805 — A real fixed-point theorem for tournament paths
+
+Source [S71z](https://github.com/eliottcassidy2000/math/commit/e086b99cee9cfe39c8fb49ce6520c41c8cb10274). The archive associates the OCF evaluation with Lawvere's theorem. It supplies no exponential-object surjection, and scalar evaluation is not the claimed diagonal theorem. In contrast the following path involution really forces fixed points.
+
+Let σ be an anti-automorphism of tournament T, so x→y iff σ(y)→σ(x). The operation on Hamilton paths is Rσ(v₁,...,v_n)=(σ(v_n),...,σ(v₁)). If a path is fixed then σ² fixes every vertex, hence σ is an involution. Such an involution has at most one fixed vertex: two fixed vertices would force their joining arc to point in both directions. Therefore on n=2m or 2m+1 vertices its vertex pairs are m transpositions and, in the odd case, one fixed vertex o. Since H is odd, Rσ has an odd number of fixed paths whenever σ is involutive.
+
+## Exact reduction
+Choose one representative x_i of each transposition pair in some order. A fixed path is uniquely
+x₁,...,x_m,[o],σ(x_m),...,σ(x₁).
+The first half must be a directed path; all mirrored arcs then follow from anti-automorphism. The sole additional seam is x_m→σ(x_m) in even order, or x_m→o in odd order. Set D(S,x) to count first halves on exactly the used pair set S ending at representative x, with D({pair(x)},x)=1 and D(S,x)=Σ_{y from pairs in S except pair(x), y→x}D(S\{pair(x)},y). Sum over full S with the seam condition. Complexity O(m²2^m) arithmetic operations and O(m2^m) cells, rather than a full n-vertex DP. The resulting count is always odd, not determined by n.
+
+Uniform random σ-anti-invariant boards (choose one fair independent orientation per orbit of unordered pairs under σ, respecting reversal) have expected fixed-path count exactly m!. There are m!2^m candidate halves. Their m required arcs (m−1 internal plus one seam, for m≥1) lie in distinct independent unordered-pair orbits: mirror images of internal arcs live in the other half, and the seam has its own orbit. Thus each candidate succeeds with probability 2^−m. For n=1 the unique path G=1 agrees with 0!=1. This does not imply all boards have m! fixed paths.
+
+Exact DP for Paley primes with reflection σ(x)=−x gives p:fixed H = 3:1, 7:9, 11:185, 19:573057, 23:63871533. The fixed 7-board count is 9, not the full Hamilton count. The physical reflection and central seam are the marks that survive quotienting. Self-converse tournaments exist at every n (transitive order reversal is one); the archive's blanket n≡2,3 prohibition confuses other symmetry constraints. No fixed-point claim about Collatz or general halting follows.

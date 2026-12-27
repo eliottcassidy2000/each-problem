@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **305 = kind-pasteur:2026-03-14:S108f**, completed **707/5432**.
+The audit recovery is complete. Current next index **308 = kind-pasteur:2026-03-14:S109**, completed **710/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1116,3 +1116,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 705 | 302 | kind-pasteur:2026-03-14:S108c | [Second-order signed permutation-overlap law](../tournaments/nemenyi-bivariate-overlap-second-correction-20261227.md) — d8038c262a146515daefa26cb574edbdfcafe521 |
 | 706 | 303 | kind-pasteur:2026-03-14:S108d | [Grand energy conjecture is a strict universal upper bound](../tournaments/nemenyi-grand-formula-exact-upper-gap-20261227.md) — 249a05bf463596ad436a72812ef0a32b1c952be1 |
 | 707 | 304 | kind-pasteur:2026-03-14:S108e | [Exact forced anti-succession boundary register](../tournaments/nemenyi-forced-antisuccessions-boundary-register-20261227.md) — d6f0fec703fc4ef7abc075acd92d489f7169bedf |
+| 708 | 305 | kind-pasteur:2026-03-14:S108f | [Exact alternating sign interaction across an absent overlap gap](../tournaments/nemenyi-overlap-sign-gap-interaction-20261227.md) — f5e453f2fa7812477a92246db096e30eae294d25 |
+| 709 | 306 | kind-pasteur:2026-03-14:S108g | [Maximal ascending block types and singleton-run compression](../tournaments/nemenyi-maximal-succession-block-compression-20261227.md) — 2ddbac5cdcebaaca7135f8c25fabfa47acea856a |
+| 710 | 307 | kind-pasteur:2026-03-14:S108i | [Cyclic succession transform and exact path-to-cycle energy ratio](../tournaments/nemenyi-cyclic-succession-energy-transform-20261227.md) — cabb48d6ce9624bad3c231f78cb9ee2f36833a6e |

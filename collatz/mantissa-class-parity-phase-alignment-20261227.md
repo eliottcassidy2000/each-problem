@@ -1,0 +1,16 @@
+# Mantissa-class phase alignment for Mersenne-style parity compilers
+2026-12-27.
+
+For each fixed positive odd m consider positive seeds 2^t m-1, t>=1. After t accelerated odd steps (3n+1)/2 and one halving, the state is z_m(t)=(3^t m-1)/2. Here an accelerated step means the standard shortcut T(x)=(3x+1)/2 for odd x and x/2 for even x. The t initial shortcut odd steps are exact by induction.
+
+Let L>=1. The map t mod 2^L -> z_m(t) mod 2^(L+1) is injective, since ord(3 mod 2^(L+2))=2^L, and its image consists exactly of residues whose mod4 value lies in {(m-1)/2,(3m-1)/2} mod4. This is {0,1} for m≡1,3 mod8 and {2,3} for m≡5,7 mod8.
+
+The finite shortcut parity map on 2^h residues is a bijection: each new parity bit determines the next input bit because a specified prefix acts with odd numerator slope after division by its power of 2. The second parity bit of a state z is 0 for z≡0,1 mod4 and 1 for z≡2,3 mod4. Consequently for any fixed odd m the full (L+1)-bit parity trace of z_m(t) is exactly uniform over the bank with second bit b(m)=[m mod8∈{5,7}], the remaining L bits perfectly free. This proves exact finite compiler coverage, not arbitrary infinite trace realizability.
+
+**Alignment theorem.** For two mantissas m,m', all trace banks at every L coincide if and only if their b values coincide. In that case there exists a unique 2-adic exponent shift delta(m,m') such that 3^delta=m'/m in the procyclic subgroup H=1+8Z_2 union 3+8Z_2. More explicitly choose e∈{0,1} with m'/m≡3^e mod8, and solve 9^r=(m'/m)/3^e, delta=e+2r. Existence/uniqueness follows from the LTE isometry (9^r-1)/8. Then z_m(t+delta)≡z_m'(t) modulo 2^(L+1) whenever the integer exponents satisfy t'≡t+delta mod 2^L, and the corresponding entire named parity traces agree. For differing b no exponent pair can have the same entire trace of length>=2. Additive phase identity delta(m,m'')=delta(m,m')+delta(m',m'') follows from uniqueness. Thus the only freely distinguishable normalized mantissa feature from a complete exponent bank is the quotient of Z_2^× by H, a single bit. Distinct m in the same class are not equal physical seeds and need not have identical heights or ternary endpoint residues.
+
+At any fixed trace, the two matched *literal* z values differ by a multiple of 2^(L+1), and after h<=L+1 steps the terminal difference is exactly 3^a(z-z')/2^h, where a is the common number of odd branch applications. This retains the marked integer displacement rather than treating the common unmarked program as physical equality.
+
+Density consequence: the number of odd states among the L+1 prefix is b(m)+Bin(L,1/2) exactly. For m fixed, t in [2^L,2^(L+1)), all L+1 shortcut states in the prefix are >=(3^t m-1)/2^(L+2), because every step is at least halving. Thus the full compiled program is realized on states exponentially larger than their original seed, but the literal seed size is double-exponential in the prescribed program length.
+
+The shift action is a translation of exponent *residues*, not of a positive-integer interval with the same physical t. The result is an exact arithmetic phase coupling between the Mersenne precision census and normalized smooth mantissas. It supplies no new eventual descent assertion.

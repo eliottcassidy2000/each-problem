@@ -1,0 +1,15 @@
+# Transfer 821 — Equidecomposability obstruction at a literal flip
+
+Source [S90k](https://github.com/eliottcassidy2000/math/commit/30c931d145aa0ecf08d9707aba388349da24f89a). The proposed analogy with Dehn invariant relies on equality of (H,β₁). Distinguish equality of invariant values from an actual neutral arc-flip path. The archive's n=5 triangle-only polynomial assertion already fails: masks 40 and 76 (lex upper-triangle bits 1:i→j) have H=15, β₁=1, but (c₃,c₅)=(4,3),(5,2). The full odd-cycle polynomial is the same 1+7x, as it must be for n≤5.
+
+## New exact strong single-flip counterexample
+At n=6, take masks 148 and 1172, differing in the single arc {2,4}. Outgoing bitmasks [40,17,3,6,13,30] and [40,17,19,6,9,30]. Both are strong tournaments. Directed cycle enumeration gives:
+- First: c₃=7, c₅=9, d₃₃=1 (unordered disjoint directed triangle pairs): I(x)=1+16x+x².
+- Second: c₃=7, c₅=7, d₃₃=2: I(x)=1+14x+2x².
+Both have H=I(2)=37 and integral H₁=0 (triangle-component detector from Transfer 806). Thus even a single allowed (H,β₁)-neutral flip preserving c₃ can change the full polynomial, by x(x−2). This directly disproves the claim that I is constant on such a connected neutral-flip component. It is minimal in order for the full polynomial, since at n≤5 no two disjoint cycles fit and I is linear determined by H. At n=6 an equality of H imposes only Δα₁=−2Δα₂, exactly this gap.
+
+These two parents also show their packing polynomials are not complete invariants of the proposed scissors relation in the other direction: one cannot require invariant values of I along every legitimate (H,β₁)-neutral move. Conversely equal I does not determine the actual components or the tournament (previous named-deck analysis already established this). There is no operation-independent tournament equidecomposability theorem until a move set is fixed.
+
+Exact enumeration n=5 (1024 boards) and n=6 (32768 boards) yields 8 and 24 (H,β₁) value classes with the corrected H and integral detector. At n=6 there are exactly 22,320 strong boards and 18 (H,β₁) classes on them. Across all six-site labeled boards there are 4,320 undirected single-arc contacts preserving H and β₁ yet changing α₂. Enumerate all directed triangles, all 5-subset rooted cycle permutations, disjoint triangle pairs, then join triangle components with their uniform-vertex marks. Check each of 15 named flips only once. The displayed strong contact occurs in this bank. Padding both boards by forward singleton components preserves H, β₁=0 and I difference, so such neutral contacts exist in every order≥6 (padding is not strong).
+
+This is precisely a physical gap-zero analogue of the peers' multiport gap-two contacts, where the scalar survives yet higher run/cycle terms change. It gives a concrete test of the named independence encoder rather than a metaphorical Dehn invariant.

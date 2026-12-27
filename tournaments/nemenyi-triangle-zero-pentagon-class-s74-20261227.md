@@ -6,7 +6,7 @@ By the root-preserving cycle extension (S71e), every strong SCC of order≥5 con
 
 ## Exact c3=3 law at every order
 
-If any nonsingleton SCC of size≥5 occurs, its size is exactly5 by c3≥s−2, and all other components are singletons. The exact 5-site census of 544 strong labeled orientations has precisely 240 with c3=3, each of these with c5=1; no disjoint cycles fit, so H=9. Otherwise the c5=0 classification requires (a,b)=(1,1) or (3,0), giving H=15 or27, with minimum orders7 and9 respectively. Thus exactly three triangle counts lead to H∈{9,15,27}, with the corresponding explicit physical classes. The statement about alpha_1=3 (all odd cycles) has only H15 or27, because the strong5 example has alpha_1=4.
+If any nonsingleton SCC of size≥5 occurs, its size is exactly5 by c3≥s−2, and all other components are singletons. The exact 5-site census of 544 strong labeled orientations has precisely 240 with c3=3, each of these with c5=1; no disjoint cycles fit, so H=9. Otherwise the c5=0 classification requires (a,b)=(1,1) or (3,0), giving H=15 or27, with minimum orders7 and9 respectively. Thus exactly three directed triangles force H∈{9,15,27}, with the corresponding explicit physical classes. The statement about alpha_1=3 (all odd cycles) has only H15 or27, because the strong5 example has alpha_1=4.
 
 The exact labeled EGF for c3=3 is
 

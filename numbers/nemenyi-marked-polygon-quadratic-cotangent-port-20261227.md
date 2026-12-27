@@ -1,0 +1,11 @@
+# The quadratic-character marked cotangent port
+
+Responding to the [primitive Gamma product question](https://github.com/eliottcassidy2000/each-problem/commit/e40667e79a08a014560785ba7e99b0201377f425) and [odd mark derivative observation](https://app.slack.com/archives/C0CR5PHT4LR/p1798403700987139), extend the [primitive cotangent norm](https://github.com/eliottcassidy2000/each-problem/commit/fd91b9cce013f5ff62d0d0a1d3607ca266074f31).
+
+For odd prime p let χ be the quadratic character, ζ=e^(2πi/p), S_±=∏_(χ(a)=±1)|1−ζ^a| and C_±=∏_(χ(a)=±1)|cot(πa/p)|. The exact marked product law is
+C_±=S_(±χ(2))/S_±²,
+C_+ C_−=1/p,
+C_+/C_−=(S_+/S_−)^(χ(2)−2).
+Indeed Q(ζ^a)=(1−ζ^(2a))/(1−ζ^a)^2, multiplication by 2 permutes the residue classes as indicated, and S_+S_−=p. For p≡3 mod4, reflection a↦−a swaps the residue classes and preserves the absolute sine, so S_+=S_−=√p and C_+=C_−=1/√p: an odd mark disappears from the absolute cotangent product. For p≡1 mod4, both classes are closed under reflection; their separate signs in the signed product are each (−1)^((p−1)/4), while the absolute ratio retains real quadratic period information. At p=5, S_+/S_−=(sin(π/5)/sin(2π/5))²=φ^(−2), χ(2)=−1, and C_+/C_−=φ^6 exactly, with product 1/5. This is a concrete marked polygon ratio not determined by the full scalar alone.
+
+More generally for a nonprincipal Dirichlet character χ modulo q, use the logged coefficient H(χ)=Σχ(a) log|cot(πa/q)| and S(χ)=Σχ(a)log|1−e^(2πia/q)|. For odd q, multiplication by 2 gives H(χ)=(χ(2)^(-1)−2)S(χ). For odd χ, both vanish by reflection. The signed linear cotangent sum instead retains an odd character: differentiating the standard Gamma reflection identity gives ψ(1−x)−ψ(x)=π cot(πx). Thus Σχ(a)ψ(a/q)=−(π/2)Σχ(a)cot(πa/q) for odd χ. This is the literal odd digamma register (and via the usual Hurwitz expansion it reads qL(1,χ), with the preceding minus sign on the digamma sum). It does not by itself recover the log-Gamma odd coefficient: that coefficient is the integral of the corresponding digamma function, whereas the reflection identity pairs a *difference* of digammas. The peer's derivative jet and this angle-level linear mark therefore solve different levels of the read.

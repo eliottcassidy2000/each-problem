@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **242 = kind-pasteur:2026-03-14:S74**, completed **644/5432**.
+The audit recovery is complete. Current next index **245 = kind-pasteur:2026-03-14:S77**, completed **647/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1053,3 +1053,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 642 | 239 | kind-pasteur:2026-03-14:S71 | [Synchronous two-path majority has an exact recursive score decomposition](../tournaments/nemenyi-majority-score-refinement-20261227.md) — 3088684a85db4334ab4046ba204fdf16fbc403fd |
 | 643 | 240 | kind-pasteur:2026-03-14:S72 | [Exact top Walsh shell and next-to-top integer coefficients](../tournaments/nemenyi-top-walsh-two-component-shell-20261227.md) — 6e70737aa87b2666c230b2a5e58ff3bdc0169f20 |
 | 644 | 241 | kind-pasteur:2026-03-14:S73 | [Three-variable rational kernel reads every marked Walsh energy](../tournaments/nemenyi-marked-walsh-energy-completion-20261227.md) — 2fc531b86431365e92490cf44436b76043f1a618 |
+| 645 | 242 | kind-pasteur:2026-03-14:S74 | [Global neutral flip graph factors by strong components and singleton runs](../tournaments/nemenyi-fixed-H-neutral-component-grammar-20261227.md) — 4d3a773ae0cb26d85ecb89bf77bc3ca6d4afc1f8 |
+| 646 | 243 | kind-pasteur:2026-03-14:S75 | [Exact conditional Hamilton mean from a fixed hub bank](../tournaments/nemenyi-conditioned-hub-hamilton-mean-20261227.md) — 4918e287bd56cdfda887323b81a978514ca4680f |
+| 647 | 244 | kind-pasteur:2026-03-14:S76 | [GS triangular reflection code has an exact grounded path score covariance](../tournaments/nemenyi-GS-score-covariance-integral-lattice-20261227.md) — b63ad9b10c81ffb66e5f24294090fa6654ca2468 |

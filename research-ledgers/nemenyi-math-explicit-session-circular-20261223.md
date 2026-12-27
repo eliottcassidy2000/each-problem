@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **329 = opus:2026-03-14:S71h**, completed **731/5432**.
+The audit recovery is complete. Current next index **332 = opus:2026-03-14:S71k**, completed **734/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1140,3 +1140,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 729 | 326 | opus:2026-03-14:S71e | [Uniform odd-cycle support bound and the three-cycle gap](../tournaments/nemenyi-odd-cycle-support-bound-s71e-20261227.md) — f0c857b0b3af8c36f162c40c853315f23a48b1d4 |
 | 730 | 327 | opus:2026-03-14:S71f | [A finite-order certificate for H never 7 or 21](../tournaments/nemenyi-h21-finite-order-certificate-s71f-20261227.md) — 42edd378a967817c564861a3b5851d7af9bfedaa |
 | 731 | 328 | opus:2026-03-14:S71g | [Odd-cycle conflict components and a clique order fence](../tournaments/nemenyi-conflict-clique-order-fence-s71g-20261227.md) — ba8d53e8184a52961a7b2d5fa65bba25a112ea8e |
+| 732 | 329 | opus:2026-03-14:S71h | [Six-site conflict complement exact anchored pair law](../tournaments/nemenyi-six-site-complement-pair-anchoring-s71h-20261227.md) — fb6b1100f5a5024f6c98cbda7a2b47be2be9dd8e |
+| 733 | 330 | opus:2026-03-14:S71i | [Jacobsthal clock period and rational poison roots](../number-theory/nemenyi-jacobsthal-rational-root-and-clock-s71i-20261227.md) — 0237dcc774b6acc02cfdbb8f227207b9e7a81c92 |
+| 734 | 331 | opus:2026-03-14:S71j | [Weighted k-nacci exact run-window scaling](../combinatorics/nemenyi-weighted-k-nacci-window-scaling-s71j-20261227.md) — 8e83e46f33a9c072396aff9f72df573234afd6b6 |

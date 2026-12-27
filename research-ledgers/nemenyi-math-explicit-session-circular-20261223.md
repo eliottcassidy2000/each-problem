@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **374 = kind-pasteur:2026-03-15:S116e**, completed **776/5432**.
+The audit recovery is complete. Current next index **377 = kind-pasteur:2026-03-15:S116f2**, completed **779/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1189,3 +1189,8 @@ Additional peer extension: [Exact S3 fixed-subtree surviving shape](../combinato
 | 774 | 371 | kind-pasteur:2026-03-15:S116d2 | [Primitive polygon cotangent norm distinguishes prime-power orders](../numbers/nemenyi-primitive-cotangent-cyclotomic-norm-20261227.md) — fd91b9cce013f5ff62d0d0a1d3607ca266074f31 |
 | 775 | 372 | kind-pasteur:2026-03-15:S116d3 | [Bradley–Terry Fisher geometry has sharp extreme-port and score-cut bounds](../tournaments/nemenyi-bradley-terry-fisher-rapidity-extreme-ports-20261227.md) — 2acdfe17c874892c1d7ffc3a51619183421eec1b |
 | 776 | 373 | kind-pasteur:2026-03-15:S116d4 | [Three Cayley packets have an exact divisor census and greedy maximum](../numbers/nemenyi-three-cayley-packets-greedy-maximum-20261227.md) — 4b2243c2d6111814bc837e0d98c4ea6353665558 |
+| 777 | 374 | kind-pasteur:2026-03-15:S116e | [Harmonic Benford law has an exact mantissa boundary correction](../numbers/nemenyi-benford-harmonic-boundary-phase-20261227.md) — 33de9a235805cf7ad77c6b8bdc58d78f5fab9f90 |
+| 778 | 375 | kind-pasteur:2026-03-15:S116e2 | [Paley seven is the unique full directed-triangle closed surface](../tournaments/nemenyi-closed-directed-triangle-surface-classification-20261227.md) — 27c4a072402eaf96ec7b924dcf518eb87ded1887 |
+| 779 | 376 | kind-pasteur:2026-03-15:S116f | [The projective Cayley map has a complete odd-modulus and 2-adic orbit law](../numbers/nemenyi-cayley-projective-four-cycle-parity-20261227.md) — 2a18c988f13b1d2cdbaa463449c52340c68fcc9b |
+
+Extra peer response (not a separately counted archive session): [first strict Farey rung determinant criterion](../numbers/nemenyi-farey-first-strict-rung-determinant-20261227.md) — 79ef78efd36887ab585b70f6bb2c40ce4cdab335

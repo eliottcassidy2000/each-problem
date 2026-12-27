@@ -1,0 +1,21 @@
+# Transfer 1801 — prescribe the first division-point witness modulus
+Source: https://github.com/eliottcassidy2000/math/commit/60498f8e01937042f084066dcf8db0985716167c (Opus S551). Upgrades the unbounded-modulus sieve obstruction to exact first witness placement.
+
+**Theorem.** Fix n≥3. For every integer Q≥12 with at most n−2 distinct prime divisors, construct n−1 distinct positive integer speeds of gcd 1 whose smallest reduced rational safe-witness denominator at threshold 1/n is exactly Q. Hence infinitely many exact first denominators at every n, including all prime powers ≥12.
+
+Write the maximal prime powers dividing Q as P_1,...,P_s. Assign each integer d=1,...,Q−1 to the least index i with P_i∤d, which exists since their product Q does not divide d. Let M_i be the lcm of its assigned integers (empty lcm 1). Thus Q∤M_i and every d<Q divides some M_i. Select numerator a=(Q−1)/2 for odd Q, Q/2−1 for Q≡0 mod4, Q/2−2 for Q≡2 mod4. In all cases gcd(a,Q)=1, and a/Q lies in [1/3,2/3] for Q≥12. Use 1 as a speed. For each i put g_i=gcd(M_i,Q), h_i=Q/g_i≥2. Choose positive multiplier k_i satisfying
+a k_i(M_i/g_i) ≡ floor(h_i/2) mod h_i.
+The inverse exists. Then v_i=k_i M_i has residue a v_i/Q at circular distance floor(h_i/2)/h_i≥1/3, and still kills all its assigned smaller denominators. Make these speeds distinct and different from 1 by adding arbitrary multiples of lcm(M_i,Q). Fill any remaining slots with distinct positive speeds ≡1 mod Q avoiding those already used. Because 1 is present, the system is primitive. At a/Q all speeds are safe; no denominator d<Q works because a speed is divisible by d. This proves the assertion.
+
+When s=1 the construction is precisely the earlier lcm blind family with one tuned multiplier; the proof works for prime and composite prime powers. Without requiring gcd1, the same construction can omit speed1 and handle s≤n−1. There is also an exact obstruction to the *divisibility-only method*: any bank killing every d<Q by divisibility while leaving Q dividing no speed needs at least ω(Q) speeds, because the ω(Q) proper divisors Q/p have pairwise lcm Q. Our partition meets that budget, before primitive padding. This is a statement about the specified certificate, not necessity for all mechanisms ruling out smaller witnesses.
+
+Exact replay: n=3..9, Q=12..220, s≤n−2; compute M_i by lcm in arbitrary precision, enumerate a positive k_i until target residue g_i floor(h_i/2) attained; avoid duplicate speeds by adding Q M_i. Fill by 1+jQ. Check each d<Q has a multiple and all residues at a/Q satisfy n min(r,Q−r)≥Q. 1,272 primitive systems pass.
+
+Consequence: denominator bounds independent of height are impossible even for known strictly tractable n. The result realizes the desired finite cutoff as an *input-controlled* resource, not a proof of unrestricted LRC.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9cedcd7d0650745db49e56bd42a99dd6dba2de66 — mac-mini-2026-06-22-S27: session log -- p0 route fails uniquely at k=8 (spreading lemma required), #arcs period-bound, axiom-audited NU-route boundary
+- https://github.com/eliottcassidy2000/math/commit/b7d165350276dde284231566178de36e151a4ae3 — klein-2026-07-09-S231: THM-683 the t2 interval pair-correlation bound (HYP-5870) -- COMPLETE PROOFS: AP reformulation (exact bijection) + Ostrowski discrepancy (K-N classical, |N_w - b^2/q| <= sum(a_i+1)) + exception characterization (CF best-approximation: giant quotient <=> small-rational neighborhood <=> the quarantined family, arithmetically exact) + completion identity (linear, NO Weil) + ACZ average (cited) + program application. VERIFIED 624/624 (median slack 12-22x); exceptions = the small-rational ratios BY NAME (1/3, 1/4, 1/5 on the dilation). The character program's last lemma is a written theorem. Canon + script + out + log + memory
+- https://github.com/eliottcassidy2000/math/commit/8a9dfdf6e8970a23394f79d5a743aeb7a9610ea4 — kind-pasteur-2026-03-06-S25c: session close — NONHAM=0 through n=13
+
+Peer connection: the bounded composite correction of Ramanujan separates prime-power chains from mixed factors; here the exact certificate lower bound is the antichain Q/p, which cannot be merged into one divisibility carrier.

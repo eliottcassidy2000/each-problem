@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **146 = opus:2026-03-08:S45**, completed **548/5432**.
+The audit recovery is complete. Current next index **149 = opus:2026-03-08:S49c**, completed **551/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -957,3 +957,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 546 | 143 | opus:2026-03-08:S43 | [S43: exact quotient boundary ranks and complete six-site relative H2 census](../tournaments/nemenyi-opus-s43-relative-raw-rank-census-20261227.md) — 03becab75ea26dec7ea46085a084737f3bba9c81 |
 | 547 | 144 | opus:2026-03-08:S43b | [S43b: integral forbidden graph cycle basis and first three-column generator](../tournaments/nemenyi-opus-s43b-forbidden-cycle-basis-first-three-column-20261227.md) — 28c8f1a5d2441796daea71cb8d4ba0199e96ab77 |
 | 548 | 145 | opus:2026-03-08:S44 | [S44: exact Omega3 and surplus from cyclic arc scores and forbidden components](../tournaments/nemenyi-opus-s44-omega3-general-score-component-formula-20261227.md) — dd7bb17296a4a5aa086c04acdae96dc2d8733191 |
+| 549 | 146 | opus:2026-03-08:S45 | [S45: minimal non-twin missing-arc H2 and both completions](../tournaments/nemenyi-opus-s45-one-missing-arc-nontwin-h2-census-20261227.md) — 0e111792a2d810d8be2bf7d4bcd65ecd09c2b1a9 |
+| 550 | 147 | opus:2026-03-08:S48 | [S48: even-graph Burnside parity rank and second stabilizer asymptotic](../number-theory/nemenyi-opus-s48-even-graph-burnside-second-correction-20261227.md) — e89c271c46abdf49723a96963cdb5cda4c7e1a17 |
+| 551 | 148 | opus:2026-03-08:S49 | [S49: three H1-gaining deletions persist at every order by two spectator fibers](../tournaments/nemenyi-opus-s49-three-bad-deletion-sharp-family-20261227.md) — ec93c21c85a23919cf243b0425b38169905d17a2 |

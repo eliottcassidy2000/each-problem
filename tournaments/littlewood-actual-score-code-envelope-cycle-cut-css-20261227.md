@@ -67,7 +67,7 @@ Each triangle-boundary incidence column in the dual has exactly two ones, so the
 ```
 Every triangle meets that edge set evenly, and it is not a vertex cut. Therefore d_X=6, d_Z=3, giving asymmetric CSS parameters [[21,2,3]] with check-specific distances (6,3). This is a real torus/Fano bridge behind the former metaphor, but its logical operators are cycles and cocycles modulo boundaries, not Hamilton paths.
 
-An exact orbit-weighted census of all 526 unlabeled tournaments through seven sites gives, at seven:
+An exact orbit-weighted census of all 530 unlabeled tournaments through seven sites gives, at seven:
 - 240 Paley labeled boards have (k,d_X)=(2,6);
 - 720 interval-carousel regular boards have (k,d_X)=(1,7);
 - other types include (2,2),(2,3),(2,4),(2,5),(3,2),(3,3) and many d_X=1 cases.

@@ -28,6 +28,16 @@ Each b_i→a_i is its physical reversed arc. Every remaining join is increasing 
 
 For fixed k the additive logarithmic losses 2k log(k+1) and log(e k!) are constants independent of n, proving the sharp limiting entropy. For growing k=o(n), the lower bound also gives log H/n≥(1−2k/n) log(k+1) on the same strong construction.
 
+## Sharp leading prefactor (fixed k)
+
+In fact
+M_k(n)=k! (k+1)^(n−2k)+O_k(k^n)
+as n→infinity, for each fixed k≥1.
+
+The upper bound above already bounds paths using at most k−1 reversed arcs by O_k(k^n). Consider paths using all k. If the reversed arcs share an endpoint, either two have the same source or target (impossible for a path using both), or a vertex is both a head and a tail of reversed arcs. Then those two descending steps must be consecutive, and the ascending run between them is a singleton. For each possible ordered backward-edge list, at least one slot is unavailable to free vertices, so the same run assignment count is ≤k^n rather than (k+1)^n. If the reversals are disjoint, their 2k endpoints have forced run assignments for a given ordered backward-edge list (source at the end of the preceding run, target at the start of the next). Only n−2k free vertices remain, yielding at most k!(k+1)^(n−2k) paths using all k reversals.
+
+In the separated matching construction above, EVERY permutation of the k reversed arcs gives valid paths by putting interior vertices in its k+1 runs. Empty intermediate bins are legal since consecutive reversed edges have different labels. Each path using all k is obtained uniquely this way, giving exactly k!(k+1)^(n−2k) such paths. The smaller-backward-count contribution is O_k(k^n) in every graph. This proves the claimed sharp prefactor, also in the strong-only maximum. For k=1 it recovers the familiar 2^(n−2)+O(1) scale. Independent subset endpoint checks on this matching construction for k=1,2,3 and 2k+1≤n≤10 include H=257,1777,4001 respectively at n=10.
+
 ## Arbitrary entropy with bounded absolute edit budget
 
 For any desired λ≥0, choose fixed integer k≥1 with log(k+1)≥λ (λ=0 can use a transitive tournament). On s_n=floor(λ n/log(k+1)) sites use the strong reversed-matching construction and ordinally append n−s_n singletons. If λ>0 then s_n→infinity; the finite prefix with too few sites can be defined arbitrarily. The inherited ordinal product law gives H of the whole graph equal to H of its strong core. The theorem squeezes log H/n→λ, while the graph differs from transitive by at most k arcs for EVERY n. This is a major strengthening of the original O_λ(n) edit budget, including arbitrarily large prescribed finite entropy.

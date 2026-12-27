@@ -1,6 +1,6 @@
 # Which named edges are uniform in locally transitive tournaments?
 
-Let (G) be a fixed simple graph on a subset of the named vertices. Under the uniform labeled locally transitive tournament law, the orientations of (E(G)) are jointly independent and fair **if and only if (G) has no even cycle**. Equivalently, every nontrivial block of (G) is a bridge or an odd cycle.
+Let $G$ be a fixed simple graph on a subset of the named vertices. Under the uniform labeled locally transitive tournament law, the orientations of $E(G)$ are jointly independent and fair **if and only if (G) has no even cycle**. Equivalently, every nontrivial block of (G) is a bridge or an odd cycle.
 
 ## Odd cactus suffices
 
@@ -12,10 +12,10 @@ For the graph characterization, a 2-connected block containing a cycle and large
 
 ## Every even cycle distinguishes
 
-Let (K(x,y)=mathrm{sgn}(y-x)) be the kernel of a real Hilbert–Schmidt operator on (L^2[0,1]). For a fixed cyclic traversal of (2r) vertices, vertex switching leaves its sign product unchanged. Under the latent order the expectation is the integral of the product of (2r) kernels around the cycle. Splitting at antipodal traversal sites makes this
-[
-iint K^r(x,y)K^r(y,x),dx,dy=(-1)^rlVert K^rVert_{mathrm{HS}}^2.
-]
-It is nonzero because (K) is nonzero and skew-adjoint, hence normal; a nonzero normal operator is not nilpotent. Independent fair edges would have zero cycle-product expectation.
+Let $K(x,y)=\operatorname{sgn}(y-x)$ be the kernel of a real Hilbert–Schmidt operator on $L^2[0,1]$. For a fixed cyclic traversal of $2r$ vertices, vertex switching leaves its sign product unchanged. Under the latent order the expectation is the integral of the product of $2r$ kernels around the cycle. Splitting at antipodal traversal sites gives
+$$
+\iint K^r(x,y)K^r(y,x)\,dx\,dy=(-1)^r\lVert K^r\rVert_{\mathrm{HS}}^2.
+$$
+It is nonzero because $K$ is nonzero and skew-adjoint, hence normal; a nonzero normal operator is not nilpotent. Independent fair edges would have zero cycle-product expectation.
 
-For a 4-cycle, (K^2(x,y)=2|x-y|-1), so the expectation is (+1/3). A specified directed 4-cycle asks for positive product, available on (2/3) of the latent orders; its switch-conditioned probability there is (1/8). Thus the exact probability is (1/12), versus (1/16) without the locally transitive restriction. Direct permutations give counts 16 positive and 8 negative at length four, balanced four sign pairs (30 each) on two triangles sharing a vertex, and 312 positive versus 408 negative at length six.
+For a 4-cycle, $K^2(x,y)=2|x-y|-1$, so the expectation is $+1/3$. A specified directed 4-cycle asks for positive product, available on $2/3$ of the latent orders; its switch-conditioned probability there is $1/8$. Thus the exact probability is $1/12$, versus $1/16$ without the locally transitive restriction. Direct permutations give counts 16 positive and 8 negative at length four, balanced four sign pairs (30 each) on two triangles sharing a vertex, and 312 positive versus 408 negative at length six.

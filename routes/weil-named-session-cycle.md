@@ -949,3 +949,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 466/5415 · index5111 · main S254 · b47a0c2f39ac04640988dc14f4a9c9b6fea39c75 · algebraic induced mixed three/four-edge parallel paths at distance-two ports, finite-exception geometry, dense six-color soft ratio and positive support firewall. Slack1798345450.241679. Next index5112 main S255.
 
 - 467/5415 · index5112 · main S255 · 3bb3a2b9b53105a74a7b6b927e89d6e09834887a · fixed odd-modulus bank accepts arbitrarily near-critical cap2 positive rational pseudo-cycles with denominator >=sqrt(D), exact swap numerator difference coprime with D, 2632/6439 digit controls. Slack1798345588.646049 (direct Collatz thread). Next index5113 main S256.
+
+- 468/5415 · index5113 · main S256 · fae24d59547f5d5dd7f32a9e3e41a93f62e9c554 · optimal entire bounded cyclic probe row lattice, integral transitive basis, exact Smith factors 1,8,r!((r−1)!)² for r≥3, modular kernel formula; exact elimination through c10. Slack1798345724.711189. Next index5114 main S257.

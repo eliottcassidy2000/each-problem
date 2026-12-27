@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **179 = opus:2026-03-09:S57**, completed **581/5432**.
+The audit recovery is complete. Current next index **182 = kind-pasteur:2026-03-10:S51**, completed **584/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -990,3 +990,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 579 | 176 | opus:2026-03-09:S54 | [Consecutive seesaw fails integrally and supports arbitrarily long Betti runs](../tournaments/nemenyi-consecutive-seesaw-unbounded-runs-20261227.md) — 7d2da98090ef579b5ed7c45ff6c246d9819207e1 |
 | 580 | 177 | opus:2026-03-09:S55 | [Regular H3 can have a zero single-deletion map despite equal free ranks and zero H4](../tournaments/nemenyi-regular-h3-zero-deletion-map-20261227.md) — b917c5082d8bfda34ddc7d1c56b7799a058c011f |
 | 581 | 178 | opus:2026-03-09:S56 | [Exact pin-grid prism fixed counts and rotation-reflection correction](../tournaments/nemenyi-pin-grid-prism-burnside-correction-20261227.md) — d43a05525c3aa0132885c144695053a25434791e |
+| 582 | 179 | opus:2026-03-09:S57 | [Equal outdegree and isomorphic rooted shores do not determine H3 inclusion](../tournaments/nemenyi-h3-inclusion-same-shore-isomorphism-20261227.md) — ee9a92ae840d5daab95c2a6970cd4eee6d154d96 |
+| 583 | 180 | opus:2026-03-09:S58 | [Ghost-cycle equivalence does not imply H3 inclusion injectivity](../tournaments/nemenyi-ghost-projection-not-deletion-injectivity-20261227.md) — bf893f2996a43ad20746ce7698e8d66ef74b702a |
+| 584 | 181 | kind-pasteur:2026-03-10:S50 | [Exact zero-sum-free rotation test and nonpalindromic distinct path ranks](../tournaments/nemenyi-mersenne-zero-sum-rotation-test-20261227.md) — 5065f6bc95525b50e8b877c71f09d59e105ea7f2 |

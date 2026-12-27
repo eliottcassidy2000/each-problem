@@ -1,0 +1,20 @@
+# Transfer 1741 — operation-weighted deficit covariance and exact difference histogram
+
+Source https://github.com/eliottcassidy2000/math/commit/f71a582df6dd84303a7e764f97c33662663498a8 (S511 weighted danger fibers); status: exact analytic and rational identity for literal integer speeds over a full time period, not a guarantee of a safe time.
+
+For 0<λ≤1/2 define D(t)=(λ−||t||)_+. Every S511 pair-weighted scalar signal has form F(t)=sum_{d>0} w_d D(dt), where w_d is the sum of physical operation weights over named pairs with difference d (for a single runner restrict to its incident pairs). This includes the additive, multiplicative, dyadic, and product-sum weights. The mean of D is λ². Its Fourier coefficients are c_k=(sin(πkλ)/(πk))² for nonzero k and c_0=λ², by convolution of two length-λ centered interval indicators on the circle.
+
+For d,e positive, let a=d/g,b=e/g,g=gcd(d,e). Matching frequencies gives
+Cov(D(dt),D(et))=2 sum_{l≥1} c_(al)c_(bl).
+For the periodic Bernoulli polynomial B_4(x)={x}²({x}−1)²−1/30, expanding the sines and the standard absolutely convergent cosine series gives the exact value
+[-2B_4(0)+2B_4(aλ)+2B_4(bλ)−B_4((a−b)λ)−B_4((a+b)λ)]/(12a²b²).
+In particular it is nonnegative, and at λ=1/n vanishes iff n divides a or b. If neither is divisible by n, the l=1 summand is strictly positive; if one is divisible, all summands vanish. This describes the exact arithmetic orthogonality graph of the weighted danger fibers. The full covariance of any two operation projections is the bilinear form in their difference histograms with this kernel.
+
+Even stronger, the centered signals D(dt)−λ² for any finite set of distinct positive d are linearly independent in L². In a putative dependence take the least surviving d: its Fourier coefficient at frequency d is w_d c_1, since larger frequencies cannot divide d, and lower coefficients have vanished. Contradiction. Consequently the finite covariance matrix is positive definite, and any two operation-weighted total signals coincide iff they have precisely the same aggregate difference weights. A recursive inverse reads Fourier modes at the named differences in increasing order, subtracts contributions from proper divisors, divides by c_1. This recovers a genuine time-information register, but cannot distinguish individual pairs sharing one difference. Centering is harmless. Ordinal rank and tie rate alone do not recover this scalar function.
+
+Exact rational replay for λ=1/n, n=3..12, 1≤d≤e≤12: choose Q=n lcm(d,e); on the integer cut list Q(nj+k)/(nv), v=d,e and k=0,1,n−1,n, each scaled deficit is linear. For interval length L (integer grid), endpoint scaled values f,F and h,H, the product integral numerator is L(2fh+fH+Fh+2FH) over denominator 6Q³. Subtract 1/n⁴, compare to displayed Bernoulli expression by integer cross multiplication. 780 exact checks agreed. At n7 the pairs (1,1),(1,2),(1,3),(1,7),(1,11) yield respectively 11/7203,23/28812,29/64827,0,29/871563. This is a full-period second-moment read, not a pointwise LRC proof.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/49f5c9c47f7c5538167d443f3c98e9d593c9fe03 — mac-mini-2026-07-07-S54: close-out -- exact W_q window formula (AP exact every q, W_1 = 1/7; edge-drift structure) + course-correction to kps-S72 (attribution saturation at high mu; AP does not minimize true windows; robust target = window-sum lower bound, structured side now finite arithmetic); HYP-5147
+- https://github.com/eliottcassidy2000/math/commit/899f283d2c6ea8288279cd979d7cd6c244fa28e7 — opus-2026-07-16-S332: close-out -- THM-928 (cascade proved + T2 second proof + first accessible-scale level-5 certificate) + HYP-7135 resolved + MISTAKE-151 outcome + session log
+- https://github.com/eliottcassidy2000/math/commit/fb497bced0ae752ad7a7ae8aeffc8f2bc961e24a — mac-mini-2026-07-04-S40: covering-min = 2-point Chebyshev equioscillation at rational t* (short CF); max-min non-convex, greedy no shortcut (naive AAA-greedy 148/250) => only dual certificate closes it. arXiv:1612.00337 AAA inspiration. HYP-4081 + reflection + SESSION-LOG

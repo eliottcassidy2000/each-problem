@@ -1,0 +1,20 @@
+# Transfer 1767 — all shallow zero-branch stars form a Farey path, even across primes
+
+Source https://github.com/eliottcassidy2000/math/commit/f79ab51147cb254f8573c5cacc458c3c1067dea1 (S546b/prime-power endpoint cores). Status: exact local-cover theorem for all shallow denominator centers; not full danger interval cover of LRC.
+
+For any n≥3 and speed v divisible by q≤n, every reduced unit wall a/q is a zero center of v. Its local open danger interval centered there has radius 1/(nv)≤1/(nq). Consider only the intervals with reduced rational centers of denominators 2≤q≤n (all prime powers and mixed products are allowed). Distinct centers never contain each other, and their possible open overlaps are confined exactly to adjacent interior fractions of the Farey sequence F_n.
+
+Proof. For reduced a/q<b/r, the center separation is D/(qr) with positive integer D=bq−ar. The sum of maximal possible radii is (q+r)/(nqr)≤2/(qr). Therefore actual strict overlap requires D<(q+r)/n≤2, hence D=1 and q+r>n. These are precisely the elementary Farey-neighbor conditions: determinant1 gives any intermediate fraction denominator≥q+r (write its numerator-denominator vector as a positive integral combination of the two unimodular vectors); if q+r≤n the mediant is an intermediate allowable fraction. Conversely at maximal radii 1/(nq),1/(nr) any adjacent F_n interior pair does overlap strictly since q+r>n. For smaller radii the overlap may disappear. At equality q+r=n and D=1 the maximal intervals only touch, and strict endpoints are not covered by that touch.
+
+Additionally separation≥1/(qr)≥max(1/(nq),1/(nr)), since q,r≤n. Therefore left and right endpoints of intervals at distinct centers occur in the same order as the centers; no interval can contain the other. Same-center intervals are nested. At each center retain its outermost interval, and the strict overlap graph of distinct centers is a subgraph of the Farey path (no cycles or triple overlap). The extremal outer interval of each connected component has an exposed exterior endpoint, not covered by any other open interval including smaller nested intervals. Peel it. Repeat, retaining any remaining smaller same-center interval as the outermost; the same geometry survives every deletion. Thus all shallow zero-centered intervals have empty endpoint-protection core, even taking the product branches jointly, not only the separate prime-power stars.
+
+This gives an exact reason that shallow denominator gates alone cannot support a cyclic pressure core. The obstruction must involve descendant centers of denominator>n or intervals not in this shallow register. It does NOT say that the full physical set of bad intervals is peelable. In particular interval centers outside this chosen bank can cover a shallow exposed endpoint.
+
+Within one prime-power tree a stronger gap holds: denominators divide one another, distinct reduced centers separated by at least 1/max(q,r), which exceeds the maximal radius sum for n≥3, q,r≥2. They never overlap even before the path reduction. The only possible shallow cross-tree contacts are genuine adjacent Farey seam pairs with determinant1 and q+r>n, in particular necessarily coprime denominators.
+
+Exact maximal-radius replay for n3..40 checked all 1,056,006 ordered center pairs (in increasing center order). 6,900 strict overlaps, precisely the adjacent path pairs; all satisfy the noncontainment separation bound. At n14, 63 interior centers and62 maximum-radius overlaps; at n18,101 and100. This is a universal envelope: missing speeds or larger actual carrier speeds only shrink the intervals or remove centers.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/bf4d1dce180100bbb9c8c53cdc55f579f968a12e — opus-2026-03-07-S46g: session close — A000568 extended to n=150, 74 new OEIS terms
+- https://github.com/eliottcassidy2000/math/commit/2e19c792d8369dbbef19c160ae1b5c54cb6424a0 — opus-2026-03-15-S90h: THE τ-φ CLOCK — gear ratio ln(2), quasicrystal structure
+- https://github.com/eliottcassidy2000/math/commit/2ec0342397eb05711cc155c4dfc81bbb75cce8e3 — opus-2026-03-07-S35c4: session close-out with THM-076 and THM-077

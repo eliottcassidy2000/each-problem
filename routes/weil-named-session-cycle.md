@@ -847,3 +847,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 415/5415 · index5060 · main S211 (square-sum port bridge) · 613c9da95c4b9345454fdb8fe2ce44c7f1f81aa9 · acute integer-side triangle bijection with parity, exact C N^(3/2)+O(N) triangle asymptotic C=.032961518816..., clustering N^-1/2, final degree-two birth 50; 100 direct counts. Slack1798332743.698899. Next index5061 main S212.
 
 - 416/5415 · index5061 · main S212 (cycle spectrum) · 414d0b6bc9494b2732e3782319e02911081b1002 · exact Stirling endpoint-cover clone HC clock, iff count-preserving pad criterion, parity/mod12 and factorial modulus truncation, 16200 checks. Slack1798333019.839309. Next index5062 main S213.
+
+- 417/5415 · index5062 · main S213 (sole-exit endpoint equality) · 1cd582093db3356b646bfc309222977aa108ac13 · exact endpoint defect pair sum, sharp 2^k−1, defect3 two chain kernels and fixed-defect finite dyadic rays, 1022 checks. Slack1798333140.819629. Next index5063 kind-pasteur:2026-11-07:S14 (a6c471c45a4395bc985dbd603a9b278cef5adb02).

@@ -51,7 +51,7 @@ Starting with the exact anonymous score histogram, repeatedly refine each iso-cl
 | 7 | 456 | 59,168,414,456 |
 | 8 | 6880 | 167,1038,6033,6880 |
 
-In this range three rounds always recover the *entire ordinary isomorphism class*, not just H. Round one agrees exactly with (histogram,E) on every class. Round two need not determine H (the statement asserted here is stable completeness through eight, not a universal fixed-round theorem). The initial score can distinguish converse pairs when their spectra are not symmetric, so this is not the converse-merged gradient census of THM-848.
+In this range three rounds always recover the *entire ordinary isomorphism class*, not just H. Round one agrees exactly with (histogram,E) on every class. Round two need not determine H: at n=7 masks [96,1,99,71,15,90,18] and [64,33,99,71,15,89,18] share the round-two color but H=83 and 81 respectively, verified by a separate subset-DP replay. The theorem is stable completeness through eight, not universal fixed-round completeness. The initial score can distinguish converse pairs when their spectra are not symmetric, so this is not the converse-merged gradient census of THM-848.
 
 ## Bounded trajectory data from a degree-colored deck
 

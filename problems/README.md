@@ -42,3 +42,5 @@ One canonical directory per target. Use the per-problem README for status, bound
 - [MRB constant arithmetic and comparison geometry](../mrb/README.md)
 
 - [π: eventual 6/7 decimal tail exclusion](../pi-digits/README.md)
+
+- [Bernoulli-denominator dynamics / eventual 1806 attraction](../bernoulli-denominator-dynamics/README.md)

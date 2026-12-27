@@ -1133,3 +1133,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 **564/5415 researched and published as session receipts.** Current cursor index5209 S355. Next index5210 S356. Anchor unchanged.
 
 - 565/5415 · index5210 · S356 · [sharp two-row reciprocal clock stabilization](https://github.com/eliottcassidy2000/each-problem/commit/e2fc41734806a9dcfb51dd0a645cfab36f3ad024) · exact finite Smith layers; first stable k=v−1 iff v≡2 mod3, v otherwise. 1,620 checks. Next index5211 S357.
+
+- 566/5415 · index5211 · S357 · [all one-row unequal cubic overlap powers](https://github.com/eliottcassidy2000/each-problem/commit/135bcc6bb02dca539e326a01cd7ec4a2eb6b213e) · additive gcd(N',D^(v−1)), selected split germ z²=βz, Hensel coupling; 14,310 local checks. Next index5212 S358.

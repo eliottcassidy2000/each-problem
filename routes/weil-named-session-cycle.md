@@ -871,3 +871,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 427/5415 · index5072 · main S219 · 71f2497efb28ddba15cc821187e9eb5be8168eb4 · all-base mixed repunit/plus signed normal form, exact dyadic chain fiber h+1, plus-only binary exception P3=P1², 19380 bounded products. Slack1798335817.161119. Next index5073 main S220.
 
 - 428/5415 · index5073 · main S220 · 9b9fdcbce3a741b8fc4e21c5eddc88b7154ef165 · context-free literal witness selector barrier via two-period positive drift, grammar SCC spine bounded runs/polylog outputs, 3844 checks. Slack1798335945.229799. Next index5074 main S221.
+
+- 429/5415 · index5074 · main S221 · ed0b6435fdc316c05ccac601de23cde344ee00d9 · uniform joint law of actual single-arc gap-pair counts mod every fixed odd q, finite permutation group mixing and independent macroscopic reversal, 191616 transitions. Slack1798336064.864769. Next index5075 main S222.

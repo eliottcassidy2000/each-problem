@@ -4,7 +4,7 @@ Source: [kind-pasteur S107i](https://github.com/eliottcassidy2000/math/commit/97
 
 A spine is transitive in increasing order, b_i=1 iff site i beats the apex. For a finite word b, its Hamilton count equals
 H=1+sum_{j<i, b_j=0,b_i=1}2^(i−j−1)+# adjacent 01.
-Indeed the weighted inversion comes from the last pre-apex and first post-apex site; intervening sites may be assigned to the increasing runs. If the two contact sites are adjacent, the additional boundary choice supplies the extra adjacent term. Equivalently scan x_{i+1}=2x_i+(1−b_i), x_0=0, accumulating b_i x_i and adjacent 01. Verified by actual subset/end-path DP on all 1,022 words of lengths 1–9.
+Indeed if the last pre-apex site i is later than the first post-apex site j, intervening sites may be assigned to either increasing run. The opposite order i<j is possible only for adjacent 10 contacts. A path starting at the apex is possible iff the word begins 0, and a path ending at the apex iff it ends 1. Together #10+[begins 0]+[ends 1]=1+#01. Equivalently scan x_{i+1}=2x_i+(1−b_i), x_0=0, accumulating b_i x_i and adjacent 01. Verified by actual subset/end-path DP on all 1,022 words of lengths 1–9.
 
 For a nonconstant tile w of length p repeated t times, p fixed, this affine state has a unique periodic particular solution x_i* = −sum_{k≥0}(1−b_{i+k})2^(−k−1), periodic suffixes understood. The homogeneous state is pure 2^(pt), so the accumulated count has form A·2^(pt)+B·t+C. Arbitrary fixed prefix and suffix only change A,C: the prefix changes the homogeneous solution, the suffix is a fixed affine evaluation. Let T be the number of cyclic one-runs, lengths r_j, and zero-run lengths q_j. The linear coefficient is
 B=T−sum_{i:b_i=1}sum_{k≥0}(1−b_{i+k})2^(−k−1).

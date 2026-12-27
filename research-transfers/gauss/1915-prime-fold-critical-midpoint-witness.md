@@ -1,0 +1,20 @@
+# Transfer 1915 — exact critical cardinality for a prime-fold midpoint witness
+
+Source: [Opus S558](https://github.com/eliottcassidy2000/math/commit/5f071a8b0c5e113570c2122c4bde94a93c14c26c), methodology map and prime versus 2q divide. Retain the archived finite-case input that the lower-runner bound is available when used, rather than asserting a new unbounded theorem. The central question is odd/even or more general prime-lift coupling at n=2p.
+
+**Theorem.** Let p≥3 be an odd prime, total runners n=2p, and split a speed bank of 2p−1 moving names into p-multiples p w_i and nonmultiples v_j. For any folded x with all ||w_i x||≥1/(2p), the p lifts t=(x+a)/p, a∈F_p, preserve all p-multiple conditions. Each nonmultiple v_j excludes at most one lift. If there are exactly p nonmultiples, the lifts are all excluded iff:
+1. no v_j x lies in Z+1/2; and
+2. the labels −round(v_j x) v_j^(-1) mod p form a permutation of F_p.
+
+Therefore any folded-safe point that is a midpoint of any one of these p nonmultiples yields a witness. On each folded-safe interval without such a midpoint the obstruction labels are constant; a single representative then decides the entire open interval. The permutation condition also implies Σ round(v_j x) v_j^(-1)≡0 mod p (and the usual power sums). In the p-nonmultiple case, this reduces the remaining root-of-unity lift obstruction to a literal finite nearest-integer word.
+
+Proof: ||v_j t||<1/(2p) iff |v_j x+v_j a−kp|<1/2 for some integer k. Strict inequality permits exactly one nearest integer r=round(v_j x) unless the phase is at a midpoint, when no lift is excluded. Since v_j invertible mod p, the forbidden label is unique and as displayed. If there are p names, all p labels must be present and different, with no missing label from a midpoint. This gives the iff, including endpoints. If there are fewer than p nonmultiples, any folded-safe x already yields a witness by pigeonhole. If p+u nonmultiples, at least u+1 simultaneous midpoint losses suffice (regardless of other labels); repeated labels can give additional slack.
+
+**An explicit scale corollary.** In the exactly p-nonmultiple case, the p-multiple bank has p−1 folded speeds. Suppose it admits x_0 with clearance≥1/p (e.g. by an available LRC(p) input). With W=max w_i, the interval [x_0−1/(2pW), x_0+1/(2pW)] remains folded-safe by the Lipschitz distance inequality. If any nonmultiple v≥pW, its midpoint spacing 1/v is at most that interval's length 1/(pW), so a midpoint lies inside the closed interval (equality permitted). The theorem yields an actual lonely time for the full 2p-runner bank. In original speeds pW is the largest p-multiple, so a maximum speed on the nonmultiple shore is sufficient in this critical-cardinality situation. No independence or asymptotic phase estimate is used. For p=7 this gives a direct branch of n=14 using the established smaller-size input.
+
+This is complementary to the [two-color parity fold](https://github.com/eliottcassidy2000/each-problem/commit/56f26ab11f0d422620f19b0e7f6d7df68328b10a) and to the exact lifted blocker labels in the peer's CRT steering. A cousin of the named-time hit constraint appears in the actual Collatz word interval: the nearest-integer label must be preserved globally, not averaged over the two shores. The unhit permutation cells in the prime fold remain a real residual, especially if the largest multiple is faster than every nonmultiple or there are more nonmultiples. This is a partial LRC branch, not a general 2p polynomial method or n=14 solution.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/aef7d8714390088e3cdee60d4bee57832fe8e1e0 — kind-pasteur-2026-03-12-S60: session close — THM-155 proved + hypotheses updated
+- https://github.com/eliottcassidy2000/math/commit/4bca50a91195da1cb7d7fff6c949cc130233aa0d — claude-opus-2026-06-22-S2: deliver session close letter
+- https://github.com/eliottcassidy2000/math/commit/e675c85374c374da136e85a1a2919fceb0652404 — codex-2026-05-31-S397: bridge egyptian fractions to n16 lrc q

@@ -1,0 +1,14 @@
+# Transfer 807 — A clean-component deletion theorem
+
+Source [S72b](https://github.com/eliottcassidy2000/math/commit/655eb710d8869e07aa8cb89aaf8c775b0ecc67c7). Extends [Transfer 806](https://github.com/eliottcassidy2000/each-problem/commit/899c142327745ea5cb97dffd2f53be4213341a50), which identified H₁ over Z with clean components of the cyclic-triangle arc-overlap graph (no uniform outside vertex), at most one such component. Every clean component has a triangle through every vertex, explaining the archive's global-support observation without statistical Walsh thresholds.
+
+For an induced card S⊂T with H₁(T)=Z, the inclusion H₁(S)→H₁(T) is onto iff some parent clean triangle survives in S. Indeed that triangle's overlap component in S stays clean, so it generates H₁(S)=Z and maps to the parent generator. If none remains, every child triangle maps to zero. In particular inclusion never has a nontrivial finite index.
+
+## New single-deletion strengthening
+If H₁(T)=H₁(T−v)=Z then inclusion is an isomorphism. Suppose otherwise. The parent clean component C has every triangle through v. Write O=N⁺(v), I=N⁻(v); triangles through v correspond exactly to edges a→b, a∈O,b∈I of the bipartite link. C is one connected nonempty edge component of this link, with vertex shores O_C,I_C. For any a∈O_C choose b∈I_C linked to a. Any c∈O outside O_C satisfies b→c, else c joins C. Since v→c and b→c, cleanliness of v,a,b forces c→a. Thus all O\O_C beat every O_C. Also a→d for d∈I implies d∈I_C, and the arc a→d lies in C, so no triangle of T−v can use that arc (by the assumption that all C triangles use v).
+
+Now any cyclic triangle of T−v meeting O_C must lie entirely in O_C. For an O-only triangle a∈O_C and outsiders, the uniform dominance O\O_C→O_C prevents mixing. For a mixed triangle containing a, if its outgoing arc goes to I it would use a forbidden C arc. Otherwise it must be a→c→d→a with c∈O, d∈I. Since c→d cannot belong to C, c is outside O_C, which forces c→a, contradiction. The case of two I vertices necessarily uses an outgoing arc from a to I. Hence every overlap component meeting O_C is confined there. A child clean component must contain a triangle through a∈O_C and through b∈I_C, impossible.
+
+Thus a single deleted vertex cannot make the two nonzero integral H₁ groups fail to map isomorphically. This is different from the H₃ examples. For arbitrary multiple deletions the direct surviving-triangle criterion remains necessary, not merely equality of Betti numbers.
+
+Exact n=4,5,6 replay among boards with parent H₁=Z gives number of single-deletion maps with child H₁=Z and zero, respectively: 48/48, 1080/440, 23040/5760 (first entry all isomorphisms, second entry child zero). No both-nonzero zero map. The proof generalizes beyond the finite bank.

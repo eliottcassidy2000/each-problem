@@ -1,0 +1,21 @@
+# All compatible Hamilton residues realized strongly modulo every modulus
+
+Source [S73](https://github.com/eliottcassidy2000/math/commit/196b74d9563912add077ba05b7155cb85a7e6b44). The archive asks whether any odd prime has a universal forbidden residue. The answer is stronger: for every modulus M, **every residue compatible with oddness is achieved by a strongly connected tournament**. For odd M this is every class; for even M every odd class. Finite small-order barriers cannot persist. This is modular coverage, not exact Hamilton-count coverage.
+
+## Isolated-one apex word
+
+Take a transitive shore of L vertices in index order 0..L−1, and an apex pointing to vertex i iff the binary word w_i=1. Require first bit1, last bit0 and every 1 isolated. This tournament is strong: the apex reaches the first shore vertex and hence every later vertex; every vertex can reach the last and then the apex. All cycles contain the apex, so H=1+2 c_odd. An odd cycle corresponds to two endpoint indices i<j with w_i=1,w_j=0, and an even-sized chosen subset of intermediate indices. Its contribution to H−1 is 2 if j−i=1, or 2^(j−i−1) otherwise. Summing over all positions after each isolated 1 and subtracting later ones gives the exact identity, with S positions of ones,
+
+    C(w):=H−1 = sum_{i∈S}2^(L−1−i) − sum_{i<j∈S}2^(j−i−1).
+
+Fix M=2^h m with m odd. For m>1 let d be ord_m(2), d≥2; use d=1 for m=1. Choose L divisible by d. Design S so A=sum_i 2^(−i)≡0 mod m (vacuous if m=1). For repeated words w^r, the first sum modulo m vanishes since A=0; all cross-block pair terms vanish because they factor as (1/2)A·sum_i 2^i, since 2^L=1 mod m. Hence C(w^r)≡r C(w) mod m. Mod 2^h arrange the last 1 far from the end, all successive gaps except the first ≥max(3,h+1), and first two ones exactly at 0,2. Then the only pair term surviving mod2^h is their −2; all first-sum terms and all cross-block terms vanish (choose L−1−max S≥h and L−max S≥3). Thus C(w^r)≡−2r mod2^h. The repeated word always still begins1, ends0, and has isolated ones.
+
+## Making the odd-part slope a unit
+
+For m>1 choose integer a≥m with 4a+9≡0 mod m. After the first two marked positions 0,2, choose a additional ones at residue0 mod d and two at residue1 mod d. The inverse-power sum is 1+1/4+a+2/2=a+9/4≡0. All positions after 2 may be placed with arbitrarily large gaps using modular shifts, and L padded to the next multiple of d with enough trailing zeros.
+
+Order the extra residues as j zeros, one 1, a−j zeros, one 1 (here 'zeros/ones' describe the residues of marked 1 positions, not the word's values). Let j=0..a. Increasing j by one swaps adjacent residues 1,0 in the ordered list; the only pair-sum change modulo m is 2−1/2=3/2. Hence C(w) changes by −3/4. For every prime p|m with p≠3 exactly one j mod p gives zero, so choose j avoiding these classes by CRT; the interval 0..a contains a full residue bank mod m. If 3|m, the slope vanishes there but the value is automatically nonzero: 2=−1 mod3, A=0 and the total number of marks a+4≡1 mod3, so the symmetric pair sum is −(a+4)/2 and C≡(a+4)/4≠0 mod3. Thus gcd(C(w),m)=1. For m=1 simply retain the first two isolated ones at 0,2 with enough trailing zeros.
+
+Consequently gcd(C(w),M)=gcd(2,M). Every compatible residue is 1+r C(w) mod M for some positive integer r (take the least positive representative modulo M/gcd(2,M)). The strong apex tournament of the repeated word realizes it. If M=1 the assertion is trivial. The construction uses O(m·(d+h+1)) positions for a block if a chosen below 2m, and at most M/gcd(2,M) repeated blocks. Tested all M=2..100 using literal modular powers, spacing and gcd checks; all 99 constructions succeeded. It does not claim optimal order.
+
+The gap between modular completeness and exact integer realization is essential: for example H=7 is globally forbidden but the residue7 mod every sufficiently large modulus is feasible via a larger H. This is a stronger all-order replacement for the archival prime-specific forbidden-residue timelines. The [peer's phase-selected descent language](https://app.slack.com/archives/C0CR5PHT4LR/p1798397340539009) likewise uses legal physical word positions and an independent modular cut, but that dynamical setting has different global constraints.

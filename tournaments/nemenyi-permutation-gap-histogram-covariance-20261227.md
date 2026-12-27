@@ -1,0 +1,15 @@
+# The triangular grid gap histogram, exactly
+
+Source: [S110g](https://github.com/eliottcassidy2000/math/commit/54f9ed0597b40be88a8393452c94eeee89c3fa9c). The archived gap census of small paths becomes an all-order anti-diagonal observer. For a uniform random permutation let J_e indicate its path uses undirected edge e. Then E J_e=2/n, E J_e J_f=2/(n(n−1)) for adjacent distinct edges, and 4/(n(n−1)) for disjoint ones, by collapsing path blocks.
+
+For arbitrary symmetric edge weights a_e define L=Σ a_e J_e, W=Σ a_e, R_i=Σ_j a_ij, Q=Σ a_e². The exact variance is
+Var L=2Q/n−2Σ_i R_i²/[n(n−1)]+4W²/[n²(n−1)].
+This follows by splitting edge pairs into adjacent and disjoint, using Σ_adj a_e a_f=(ΣR_i²−2Q)/2. Polarization gives the entire covariance bilinear form. The weight space splits orthogonally into constants, additive vertex weights a_ij=u_i+u_j with Σu_i=0, and the zero-row-sum edge space. On these the covariance form has eigenvalues 0, 2/[n(n−1)], 2/n respectively (for n≥3; zero subspaces ignored). The small eigenvalue reflects only the two missing path endpoints.
+
+Let G_d count path steps of absolute label gap d, 1≤d<n. Then E G_d=2(n−d)/n and
+Cov(G_d,G_e)=2(n−d)1[d=e]/n−4[n−max(d,e)+max(0,n−d−e)]/[n(n−1)]+4(n−d)(n−e)/[n²(n−1)].
+Indeed each row's d-degree is 1[i≥d]+1[i≤n−1−d]; the cross-row product sums to 2(n−max(d,e))+2 max(0,n−d−e). In particular the total absolute gap length has mean (n²−1)/3 and variance (n+1)(n−2)(4n−7)/90 (substitute a_ij=|i−j| and sum polynomial rows). Verified all gap covariance pairs on every permutation through n=9; total-length variances 3:0.22222222, 4:1.00000000, 5:2.60000000, 6:5.28888889, 7:9.33333333, 8:15.00000000, 9:22.55555556.
+
+There is also an exact finite PGF for a single gap d: its reference graph is a disjoint union of residue-class paths (steps +d). For each reference path scan its edges with a two-state absent/present run register; a selected edge gets y and each newly opened run contributes factor 2. Multiply across residue-class paths to obtain P_d(y)=Σ_S 2^{c(S)}y^{|S|}. Then E t^{G_d}=Σ_r [y^r]P_d(y)(t−1)^r/(n)_r. Here orientations of all selected paths are allowed, unlike the signed even-only Hamilton-Walsh forest.
+
+For any fixed number of distinct gap choices d_i(n) with d_i/n→δ_i, their gap counts converge jointly to independent Poisson(2(1−δ_i)). Mixed factorial moments: choose the prescribed labelled edges, with matching selections giving the leading product of edge counts and 2^r/(n)_r. The union of a fixed number of gap graphs has bounded degree, so any colliding choices number O(n^(r−1)); their probabilities are O(n^−r) (zero if not a linear forest). The Poisson law is moment-determinate, and convergence of every fixed moment with tightness suffices. This justifies independence in a sparse fixed-dimensional observer, not across the entire gap histogram or at a fixed deterministic tournament.

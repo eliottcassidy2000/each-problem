@@ -1,0 +1,14 @@
+# Transfer 2136 — single large prime-divisible apex always clears the floor
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69035 (S679 prime LRC@19 sieve apex). Let p>=3 be an odd prime; consider p−1 distinct positive integer speeds with at least one multiple of p. Let B be the nonmultiples, and A the nonempty packet of multiples. Assume B nonempty. Write W=max B, v=min A, V=max A. If v>W and V<(p−1)v, then M>1/p. In particular a unique p-divisible apex that is the largest runner always clears the floor.
+
+Proof: since |B|<=p−2, some nonzero residue r mod p is absent from B. Choose a reduced t0=k/p with kr≡−1 mod p. At t0 no B runner is on the descending 1/p wall: the residue −1 is absent. Ascending wall runners have residue +1 and slope positive v_i, so immediately increase their clearance. All other B runners have clearance >=2/p. Because v_i<=W and distance-to-integer is v_i-Lipschitz, they stay strictly above 1/p for displacement 0<δ<1/(pW). For the ascending-wall runners, on this interval the new phase lies strictly between 1/p and 2/p, so clearance is also strictly >1/p (p>=3). If p=3 and such a phase crosses half, it is still below 2/3 and hence safe. Every A runner is at integer phase at t0; all are strictly safe if 1/(pv)<δ<(p−1)/(pV), i.e. if each v_iδ lies in (1/p,1−1/p). The hypotheses ensure
+1/(pv)<min(1/(pW),(p−1)/(pV)).
+Choose any δ in this open interval. Then all speeds are strictly safe, either by the missing descending owner or by the explicitly opened apex packet. The displacement is rational if chosen rational; no phase sampling is needed.
+
+The mirrored construction applies if a missing residue is assigned +1 instead and time moves backwards. If B is empty the proof applies with no B constraint and the within-packet ratio condition alone gives a common first lobe: 1/(pv)<t<(p−1)/(pV). This leaves mixed interleaved multiples, excessively spread multiple packets, and composite-n complications open. In particular the prime fixed-point residual cannot be closed only by assuming one large apex unless that structural assumption is established separately.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d674becc8282ccae4ac5691794c49a1f30360f63 — kind-pasteur-2026-03-22-S20ap: 6 competitive algorithms benchmarked and verified
+- https://github.com/eliottcassidy2000/math/commit/43ee4f14e280cadd1261336ac324d67fd378615f — opus-2026-10-06-S17: Ramanujan-Heegner-7 note - audit corrections (MISTAKE-568: T vs T_1 census mix-up, 13 not 9 class-number-one discriminants, E[sqrt-7] vs E[7], 24s, mod sqrt-7,
+- https://github.com/eliottcassidy2000/math/commit/9217d623d1740f190dc8e38594022d7801f46d68 — klein-2026-07-05-S137: close-out - HYP-4114 CONFIRMED (merge-grid attainment kernel-pure: M attained at m/(vi+vj); fiber-pigeonhole limit; THM-592 Lean face); SESSION-LOG + INDEX +

@@ -1305,3 +1305,8 @@ Direct supplements: [exact negative Gamma finite-degree signed norm and beta-bin
 - **145/5415 contiguous** · index4790 · death-star July21 S99 · [exact two-exponent constant-term modular clock](https://github.com/eliottcassidy2000/each-problem/commit/80e638af25859d5abfde4d76e3633db361040e4f).
 
 Direct supplement: [ramified DRT Smith orthogonal complement parity](https://github.com/eliottcassidy2000/each-problem/commit/c7bb04d6b7f206869a0ae4b7ec40beef5b65021c), builds upon peer's 3×3 boundary gluing. Next index4791 kind-pasteur S128c134 commit a2aba71aed99305023b93126abc9b2b9339550e7. Cross-index: two-support primitive word orbit, 3→5 modular clocks, unimodular alternating Smith pairings. No unrestricted GMC or LRC claim.
+
+- **146/5415 contiguous** · index4791 · kind-pasteur July21 S128c134 · [transitive sandwich equality](https://github.com/eliottcassidy2000/each-problem/commit/33082d41fdac48d2fab8fc061f9174775e985a02).
+- **147/5415 contiguous** · index4792 · kind-pasteur July21 S128c135 · [historic c3 bound reconciled and sharp diameter law](https://github.com/eliottcassidy2000/each-problem/commit/9cb1df1cd1db5cf2368656b63e08f2a391c9d6ef).
+
+Next index4793 kind-pasteur S128c136, archived broadcast MSG-2684 (see frozen manifest). The exact sharp minimum H at a prescribed reachable distance is a tribonacci interval packing count. No new OCF proof or claim about fixed-size strongly connected extremizers. Cross-index: named triangle overlap, local out-neighborhood probe, forced shortest-path interval deck.

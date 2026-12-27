@@ -1,0 +1,11 @@
+# The optimal small fixed arc bank is a star
+
+Source: [S110b](https://github.com/eliottcassidy2000/math/commit/04fd3a640f2d33167df266d6856caa875916fa45). Correct support signs give an exact query optimization rather than only the quartic total. For a uniformly random labelled tournament, choose a fixed edge set E of q≤n−1 observations. The variance explained by conditioning normalized H on those edges is exactly the sum of squared Walsh coefficients with nonempty supports contained in E, because all unobserved independent signs average out.
+
+Let L be the number of unordered disjoint pairs of queried edges. At degree two the explained variance equals 4[binom(q,2)−L]/(n)_2², since precisely adjacent pairs survive. Every nonzero support of degree 2j≥4 contains at least one disjoint pair, and its squared coefficient is ≤4^j/(n)_(2j)². Charge any such support to all disjoint pairs it contains (overcounting only increases the bound). Its total higher-degree energy is at most
+L·4/(n)_2² Σ_{even l≥2,l≤q−2} 2^l binom(q−2,l)/(n−2)_l².
+As q−2≤n−3, each term is ≤2^l/[l!(l+1)!]. The first l=2 term is 1/3 and the successive ratio is at most 1/60, so the entire sum is ≤20/59<1. Thus any L>0 suffers a strict loss relative to the star bank, despite possible higher-degree components. A star has L=0 and no higher supports. Pairwise intersecting distinct edges form a star, or the three edges of a triangle when q=3. These are all optima (for q=0,1 the trivial ties).
+
+The exact best explained variance in the normalized Hamilton count is therefore 4 binom(q,2)/(n)_2² for all fixed q≤n−1. In particular q=n−1 captures only a fraction 1/n of the total *leading degree-two* energy: direct division gives [4 binom(q,2)/(n(n−1))²]/[2(n−2)/(n(n−1))] = q(q−1)/[n(n−1)(n−2)], which at q=n−1 is 1/n. Thus a fixed star of linear size reads only 1/n of leading variance, not nearly all information.
+
+This complements the peer's [adaptive score certificate result](https://github.com/eliottcassidy2000/each-problem/commit/4967c25c1ed019018396043558b96410704d116b): exact certificate complexity, adaptive nonlinear reads, and this fixed-query mean-square optimization are separate problems. The proof does not assert adaptive optimality.

@@ -1,0 +1,19 @@
+# Transfer 1868 — the almost-lonely moment gives two physical path components
+
+Source: https://github.com/eliottcassidy2000/math/commit/a8562d3b78f290de931577c5974dd07aac20b163 (S553o/HYP-2058). The source is the fixed-observer first moment. Here simultaneously mark all observed names and retain the close graph.
+
+Let n>=3 distinct integer speeds v0,...,v_(n−1) have diameter D>0. At time t let G(t) join pairs whose circular distance is strictly less than 1/n. **There is a set of times of measure at least (n−2)/(nD) on which G(t) has at least two components that are paths (singletons allowed). In particular either a lonely vertex exists, or at least four distinct vertices have exactly one close neighbor at each such time.** The lonely vertex can be a different named observer at different times. This does not prove any prescribed runner has a lonely time.
+
+Proof. Let e(t)=|E(G(t))|. Each nonzero integer speed difference has close-window measure 2/n, so ∫e=n−1. In the two-sided open interval ||t||<1/(nD) all pairs are close: e=binom(n,2). Put P=measure{e<=n−2}. Off this set e>=n−1. Since the complete-graph interval is disjoint from it, nonnegativity gives
+`n−1 >= (n−1)(1−P)+(binom(n,2)−n+1)*2/(nD)`,
+hence P>=(n−2)/(nD). On this set, e−n<=−2. Every connected graph component contributes e_i−n_i>=−1, with equality iff it is a tree, and every non-tree contributes >=0. Consequently at least two tree components occur. In the close graph, a vertex cannot have three mutually nonadjacent neighbors: unwrap their displacements in (−1/n,1/n); the two consecutive differences would both be >=1/n, requiring span >=2/n, impossible. (Circular distance <= ordinary difference.) Hence G is claw-free. A tree component of a claw-free graph has degree <=2, so is a path. A singleton is a lonely root; otherwise two path components possess four distinct endpoints of degree one. The argument uses no special property of tournaments beyond the shared close-pair register.
+
+This is a quantitative, multi-root extension complementary to transfer1862's static close-pair bound. Under the stronger hypothetical that no runner is ever lonely, every one of these times has at least four distinct almost-lonely roots. For one prescribed root the original first moment alone still does not give a zero. No global LRC claim.
+
+Replay: all 210 pinned distinct banks {0}+subset(1..8) for n=3..6, and exact midpoint checks in 536,358 wall-grid cells. Verified both component conclusion and measure bound by integer arithmetic.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/f52e8646a93abdba36e7f8760e26157f4d67040e — opus-2026-07-11-S231: follow the redirect -- bounded-modulus clean-ruler lemma is adversarially robust + DIAMETER-FREE (clean q<=~60, 0 fails to Vmax 56000, stable across ceilings); composites ESSENTIAL (prime window defeatable: heavy-at-all-6 with longest-AP=2); LEM-010 bounds Vmax<=3^12 => finite check. Honest proof limit: [shallow anti-concentration]+[live bounded-denom loneliness], LRC-adjacent, now disentangled from diameter. Reflection addendum + HYP-6015 addendum + adversarial script/out
+- https://github.com/eliottcassidy2000/math/commit/dcee64b69dbd12501f8bd7f1d55e21b016a0ed85 — opus-2026-03-24-S294: session close — wiggly profiles, equivariant crystal structure
+- https://github.com/eliottcassidy2000/math/commit/81f9d14c7ee79472cddcf10466c4bc6130b5a38f — opus-2026-03-22-S184: spectral structure + edge count chase — 10 findings, keystone gap identified
+The clean-ruler source retains actual names, wiggly profiles show equivariance under changing the marked root, and the edge-count chase warns a scalar edge total is not enough to recover component type. Here the graph's extra geometric constraint (no claw) supplies precisely what the scalar misses.

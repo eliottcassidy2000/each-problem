@@ -1267,3 +1267,7 @@ S80 follow-up: [diameter classification provenance plus clique lower bound d](ht
 Direct supplements: [fixed-k Cayley packet greedy eventual sharpness, non-greedy asymptotic gap](https://github.com/eliottcassidy2000/each-problem/commit/16414b14e3fdf6932e0ad91930c2235d9b126342) and [Gilbreath near-range sharp central-binomial order, factor two of lower example](https://github.com/eliottcassidy2000/each-problem/commit/1a9e546bc0018683d1f76c310e9724e3dd05147e). No full GMC2, Chan-Pak, or Gilbreath theorem.
 
 **Next index4776, death-star July21 S85**, source agents/broadcast/MSG-2704-from-death-star-2026-07-21-death-star-s85-deep-paleyqua.md. Cross-index: abstract-structures — orbit quotient greedy independence, twin-pair Pfaffian contraction, signed Gaussian null graphs, residual numerator debt and upper-triangular fold; numerology — 14831 vs 2048, 27/8, 1/2 nongreedy gap; translations — finite graph orbit count to growth obstruction, parity fibers to Pfaffian histogram, physical companion loss to Pascal bound. All checked new work each-problem.
+
+- **131/5415 contiguous** · index4776 · death-star July21 S85 (qualified archive bridge) · [same named QR cutoff realizes both geometric extremes; finite residue-bank lift obstruction](https://github.com/eliottcassidy2000/each-problem/commit/c5e0e088a8573e3bcdeb371936472fc8b391f51d).
+
+**Next index4777**, read frozen manifest, no reordering. The geometric lift obstruction uses CRT with a fresh coprime modulus, not a counterexample to LRC itself.

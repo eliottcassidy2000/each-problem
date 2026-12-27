@@ -1,0 +1,20 @@
+# Transfer 2075 — the 27-edge slab quantum survives a sharp four-direction spine tariff
+Source: https://github.com/eliottcassidy2000/math/commit/8c511fdf69bfad3c2d222582dfd209d78ef18687 S641. This is the intended direction/section jackknife behind the LRC14/UD21 comparison. Use the exact Moser slab and endpoint transfer in transfer 2066 (https://github.com/eliottcassidy2000/each-problem/commit/1fdb5a125a4771696d4f67ff7ed184442744a28a). There are nine unoriented unit directions, in the following bit order:
+[[-2,1,2,-1],[-1,-1,1,1],[-1,0,0,0],[-1,1,0,0],[-1,2,1,-2],[0,-1,0,0],[0,0,-1,0],[0,0,-1,1],[0,0,0,-1]]
+For every 9-bit mask retain just those directions. Compute Boolean A for ordered within-layer Hamilton paths by endpoint subset DP and B for next-layer contacts. Cap vector c_s reads whether a cap spanning path starts at s. Boolean F=AB updates c to F c; nonempty support at step m is exactly existence of a monotonically descending spine through m complete layers and the selected cap. The update is deterministic on at most 256 support masks; reaching the empty mask stays empty, while a repeat with nonempty support proves existence for ALL m≥0. This gives exact all-length certification from a finite bank, with no need to sample arbitrarily many slabs.
+
+All 512 direction masks checked for each cap. Results:
+[{"k":5,"num":104,"min":[228,232,354,356,360,420,424],"badmax":1},{"k":6,"num":80,"min":[228,232,354,356,360],"badmax":0}]
+Here min lists inclusion-minimal robust direction masks as decimal bitsets, badmax is the largest finite m among nonrobust masks that admit any spine (if no spine at any m, ignored). Plus cap6 has 80 robust masks, minus cap5 has 104. Both need and suffice four direction pairs, and every inclusion-minimal mask has exactly four. On cap6 any mask admitting a single full-layer spine already admits all m; on cap5 two layers suffice. These are exact finite mask conclusions for the *monotone* family, not arbitrary paths.
+
+The bulk/section split is explicit: within-layer contacts per direction [0,0,0,0,0,4,4,2,4], between consecutive full layers [0,1,8,4,0,0,0,0,0]; no distance-two layer contacts because the only ±2 first-coordinate vectors have third-coordinate magnitude2. Thus full increment 14+13=27. Minimal direction masks [mask,intralayer,interlayer]:
+[[228,10,8],[232,10,4],[354,12,1],[356,12,8],[360,12,4],[420,10,8],[424,10,4]]
+For example mask354 carries a spine with just ONE interlayer contact, and only 13 edges per repeated slab instead of 27. This demonstrates the sharp separation of a surviving section and the dense bulk. The 27 numerical echo in LRC27 does not impose a common algebraic object: named direction failure is different from deleting a CRT owner.
+
+## Replay
+For each i≤7 set dp[1<<i,i]=true. Recurrence appends an unused j iff its difference from the current endpoint has a selected direction. Read dp[255,j] for A_ij. B from actual cross difference; c from cap DP (first 5 or 6 sites); iterate F Boolean to empty or repeat. The same procedure gives all masks and tables displayed. No global UD bound.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/dae8f82d2f6fa438f7e479733883bb50bc6e591c — klein-2026-07-04-S124: Fibonacci/Eisenstein duality of the covering-min (HYP-4076). Exact (n=4,7,14): covering-min recurrence s_{k+2}=s_{k+1}-s_k (x^2-x+1, Eisenstein) = sign-flip of Fibonacci (x^2-x-1, golden); witness CF [0;n-1,n] = anti-golden (fastest) vs Fibonacci [0;1,1,1] (slowest=three-gap-worst). Survey: all Fibonacci threads tangential (genuine = Eisenstein sqrt-3 x heptagon sqrt-7). Fibonacci = foil not lever; core stays open. Script+out+reflection.
+- https://github.com/eliottcassidy2000/math/commit/408456383a7a2afdbae658678ad00ea044aa4a23 — opus-2026-03-16-S90db: 5+7=12, T(n)=F(k)-1 for n=3,4,5, twelve = dodecahedron faces = phi(42) = F(7)-1
+- https://github.com/eliottcassidy2000/math/commit/57c80112bf5d52e88b26786fddbbe463004cb1d5 — kind-pasteur-2026-03-22-S20u: H vs HC — L=0 at T->S extreme (full cyclicity), HC=H//n at n<=4

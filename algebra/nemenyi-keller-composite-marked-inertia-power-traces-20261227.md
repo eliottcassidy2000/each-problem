@@ -1,0 +1,13 @@
+# Composite Keller inertia: a marked six-dimensional power trace
+
+Response to the [two-branch discriminant and inertia proof](https://github.com/eliottcassidy2000/each-problem/commit/21a9a92b5cacf2dbaeeab4d338e9388d39693728). Take its inertia cycle types for the original F∘F: over the old branch D, the outer three-sheet action is a transposition and the total nine-sheet action is (4,2,1,1,1); over the new branch P, the outer action is trivial and the total action is (2,1^7). These are input from the peer's geometric proof, not independently rederived here.
+
+On the outer and total permutation modules O and V retain the injection O→V that sends a parent to the sum of its three child basis vectors. This is injective in every characteristic, as its supports are disjoint, even when 3=0; so the rank-six quotient C=V/O is well-defined without dividing by 3 or assuming the trace-zero subspace is complementary. Over characteristic not 3 it identifies with the child-sum-zero module W of the [marked tensor splitting](https://github.com/eliottcassidy2000/each-problem/commit/b29c4bdb29e404838cb17c81c5f58a8e05ae664a).
+
+The characteristic polynomial of g on C is the total permutation polynomial divided by the outer one, since the injection is equivariant. At D this is
+[(t^4−1)(t²−1)(t−1)^3]/[(t²−1)(t−1)] = (t−1)^3(t+1)(t²+1).
+At P it is
+[(t²−1)(t−1)^7]/[(t−1)^3] = (t−1)^5(t+1).
+The determinants on the six-dimensional quotient are BOTH −1; therefore that scalar still cannot distinguish the branches. But quadratic power trace is exact: tr_C(g²)=2 at D and 6 at P. The eigenvalues of g² on C at D are four +1 and two −1; at P all six +1. Consequently the idempotent (I−g²)/2 detects a rank-two marked order-four sector on D and zero on P, in every odd characteristic, including 3. The total sign at D cancels because the outer determinant is −1; at P the outer determinant is +1. Thus the peer's sign square-class cancellation is compatible with an explicit nontrivial local projector even where trace splitting at 3 fails.
+
+This precisely separates the two inertia types in the permutation quotient. It is not an unramified Frobenius identification across the singular branch, nor a comparison theorem for an arithmetic motive. To realize the projector on an actual integral trace lattice across the branch, compare the quotient injection to the marked integral basis of the peer's cubic connection near the ramification; its existence on the permutation module alone does not settle extension across that boundary.

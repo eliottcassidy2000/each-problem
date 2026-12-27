@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **248 = kind-pasteur:2026-03-14:S80**, completed **650/5432**.
+The audit recovery is complete. Current next index **251 = kind-pasteur:2026-03-14:S83**, completed **653/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1059,3 +1059,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 648 | 245 | kind-pasteur:2026-03-14:S77 | [Exact binomial triangle charge of every GS complement line](../tournaments/nemenyi-GS-complement-triangle-charge-20261227.md) — 09f9f4476a76366dcf6e93bc5356134912adb1c3 |
 | 649 | 246 | kind-pasteur:2026-03-14:S78 | [Every self-converse tournament has an odd GS count, with exact centralizer formula](../tournaments/nemenyi-self-converse-GS-centralizer-formula-20261227.md) — 146b00a64a6f48ce300f716666dfa36beb92ae01 |
 | 650 | 247 | kind-pasteur:2026-03-14:S79 | [Hamilton and score compression rates vanish relative to orientation information](../tournaments/nemenyi-H-information-rate-audit-20261227.md) — 53153768b2f7958ebe7eecd5114a1daf0dfb34bb |
+| 651 | 248 | kind-pasteur:2026-03-14:S80 | [Exact random-label variance of the forward Hamilton polynomial](../tournaments/nemenyi-forward-polynomial-label-variance-20261227.md) — 54cc34f0db94a9e82e0dd05c6b577c5c84888328 |
+| 652 | 249 | kind-pasteur:2026-03-14:S81 | [Exact substitution operad and sharp multiplicativity criterion for Hamilton paths](../tournaments/nemenyi-substitution-run-operad-20261227.md) — 326bee4781c329ef6fea9352843d56ba50166339 |
+| 653 | 250 | kind-pasteur:2026-03-14:S82 | [Three-cycle inflation run law and exact transitive-fiber asymptotic](../tournaments/nemenyi-C3-transitive-inflation-asymptotic-20261227.md) — 4018bd58d6955a5248ba34ee487ead42a7a8d89a |

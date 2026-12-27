@@ -1,0 +1,14 @@
+# Transfer 2132 — exact primitive owner-pair wall-address bank
+
+Source: https://github.com/eliottcassidy2000/math/commit/2518c8c3daf8715903ba6820490f98fac12f76ad (S709 signed LRC open core). Take positive integer speeds and floor 1/n, n>=3. For two named owners a,b write g=gcd(a,b), x=a/g, y=b/g. An opposite signed double contact means a·t ≡+1/n mod 1 and b·t ≡−1/n mod 1, or the opposite. Such a contact exists iff n divides x+y. Indeed writing u=gt, adding the two congruences gives (x+y)u∈Z, and multiplying the first congruence by y and the second by x gives (x+y)/n∈Z. Conversely if n|x+y, then gcd(x,n)=1 and u=k/n with k the inverse of x modulo n gives the two congruences. Uniqueness modulo 1 for u follows because differences between two solutions are killed by both x and y and gcd(x,y)=1. The reversed signs give k→−k, distinct since n>=3.
+
+Consequently every such pair has exactly 2g candidate times in [0,1), explicitly
+t=(±k+nℓ)/(ng) modulo 1, ℓ=0,...,g−1.
+The primitive normalized sum condition is strictly stronger than testing n|a+b when a,b share prime factors with n. Any maximum equal to 1/n has an ascending and descending owner, since the lower envelope of finitely many nonzero slopes cannot attain an interior maximum otherwise; all its peak times are therefore in this bank. If no owner pair qualifies, M cannot equal 1/n (it may be below or above; no strict lower bound follows). At a candidate, all other runners must still be tested for clearance.
+
+If some speed is divisible by n, all n-grid times are unsafe. For a qualifying pair, its bank contains exactly two distinct n-grid points iff gcd(g,n)=1: solving k+nℓ≡0 mod g is possible iff gcd(g,n)|k, and gcd(k,n)=1. Thus there are at most 2g−2[gcd(g,n)=1] off-grid candidates from that pair. Reduced denominator always has n as a divisor, because at ≡±1/n. This gives an exact finite bank for full-height equality, not a fixed-denominator universal witness set for strictness. It retains precisely the shared gcd and inverse-address information discarded by the mod-(2n−1) shell.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/802cc927ce372004ad1a9c87342289fa1ae91f4d — mac-mini-2026-07-07-S56: close-out -- exact conditional-tent c-table (k=9/10 fail only at d in {1,2}, Koksma tails confirmed, composite-14 coprime signature; d>=3 tent + ledger rep
+- https://github.com/eliottcassidy2000/math/commit/fe9d3f1ab8ee9fd05434b5562591ee031c74b868 — opus-2026-03-16-S90dg: transition eigenvalues are EXACT RATIONALS with denominator n — mixing time = n/2, eigenvalues = couplings
+- https://github.com/eliottcassidy2000/math/commit/e80544592713c8beb736a2a7a1e59076104dc89c — kps-2026-07-07-S61: HYP-4867 (renumbered from 4857, ceded to mac-mini-S42) -- Part A factored (proven arc bound, V0abs<=1106, 8/8 witnesses) + spread residual stratified (GAP-grid 

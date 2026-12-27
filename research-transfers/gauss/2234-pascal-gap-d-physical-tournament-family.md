@@ -1,0 +1,18 @@
+# Transfer 2234 — physical gap-d Pascal tournament family
+
+Source https://github.com/eliottcassidy2000/math/commit/369f18ab81c70a03660130593c6c432d2a08562e (mac-mini June14 S1, OPEN-Q-098). The d-step Pascal/Fibonacci recurrence has a literal tournament isomorphism family for every d>=3, with a named local flip graph. This does not require the circular-family conjecture at d=2.
+
+Let B_d be the transitive d-tournament with only its first-to-last edge reversed. It is strongly connected: the return edge closes the increasing spanning path. By the archived one-return formula H(B_d)=1+2^(d-2). For n sites form ordered joins of factors each either singleton or B_d. Strong component condensation recovers the exact word, so distinct compositions of n into 1 and d yield nonisomorphic tournaments. A word with k d-blocks has H=(1+2^(d-2))^k and there are binom(n-(d-1)k,k) such words. Thus the bivariate generating function is
+sum_{n,k} count(n,k) z^n y^k = 1/(1-z-y z^d).
+In particular the unlabeled counts obey a_n=a_(n-1)+a_(n-d), with a_0=1. This is the archive's Pascal slope with the index shifted by the choice of zero stage.
+
+Equivalently place length-d disjoint intervals on a named path of n vertices, reverse each interval's endpoint arc. Any single allowed interval insertion/deletion toggles one literal edge, and all words form an induced subgraph of the flip class metagraph. To see inducedness, internal flips in B_d cannot create a second d-SCC inside its d vertices; if the class changes to another member it either preserves the B_d component (then the word unchanged) or replaces it entirely by d singletons. Cross-component flips that truly merge any nontrivial old B_d component produce a component of greater than d vertices, forbidden. A cross flip among singleton components produces one contiguous cyclic component with size equal to its interval length, so the only allowed new word adds a d-block at a previously free interval. A flip of adjacent singleton components leaves class unchanged. This establishes the exact hard-interval-packing graph, not merely its counts. d=2 has no strong two-site block, so its Fibonacci analogue must use another carrier.
+
+The plastic-number coincidence has exact factorization 1-z-z^5=(1-z+z²)(1-z²-z³). Consequently a_5(n) is the convolution of the Padovan composition count (parts2,3) with a period-six signed sequence 1,1,0,-1,-1,0,... (coefficients of 1/(1-z+z²)); this explains the shared dominant reciprocal root and the bounded cyclotomic correction to the asymptotic. It is not a bijection of positive combinatorial families.
+
+The Hadamard/Lagrange strong two-apex wrapper now embeds this entire induced hard-interval graph in the strong metagraph at order n+2, preserving flip rates per labeled board (see https://app.slack.com/archives/C0CR5PHT4LR/p1798395142188689). This is a natural extension of our induced Boolean slots, with sliding intervals instead of pre-partitioned slots.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/05978ad5160d9c2d9057e886f0b548b58de27a7e — kind-pasteur-2026-03-22-S20aa: meta-tournament -- tournaments all the way down
+- https://github.com/eliottcassidy2000/math/commit/24edd910d9614fe3faa1244a5b0ff5eaaadb0936 — opus-2026-07-20-S417: close-out -- owner's {w=0} fiber formula proved in full generality + sheet decomposition (tame sheet = plane automorphism; exotic sheet laws B = 4y+6/x, A = v
+- https://github.com/eliottcassidy2000/math/commit/2ee50b619f25294b2978d223ada8dd777d3268a7 — opus-2026-07-06-S100: HYP-4306 -- the gap is the FIRST RUNG OF A FAREY LADDER (2/25 = mediant(1/13,1/12); 2nd-best M = mediant 2/(2k+1) at every k, verified 3-7; extremal {1..k-1,2

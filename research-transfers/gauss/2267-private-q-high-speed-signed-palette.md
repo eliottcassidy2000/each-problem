@@ -1,0 +1,19 @@
+# Transfer 2267 — Private divisor debt forces *signed* high-speed completeness
+
+Source: https://github.com/eliottcassidy2000/math/commit/67d53a3048f694df480a2b240c837758b62a944e (HYP-2579, private-obligation residual classifier).
+Let S=A∪{w}, w=max S, threshold 1/N. Suppose q≤N is a private divisor of w: q|w and no speed in A is divisible by q. For u∈(Z/q)^× test
+ t=u/q ± 1/(Nw).
+These are two exact parked-runner boundary points since wu/q is integer.
+
+## Theorem
+For q≤N/2, both points are safe for all S. For N/2<q≤N, put H_q={v∈A: v/w> N/q−1}, the high-speed competitors. If H_q fails to represent every **oriented** unit class in (Z/q)^×, at least one of the displayed points is safe. Thus any counterexample defeating this two-sided private-q certificate must have all φ(q) unit residues represented by high-speed runners (not just φ(q)/2 up to sign). At N=14, a private q=13 forces all twelve old runners to exceed w/13 and form a complete unit residue system mod 13; any missing class or smaller speed closes that private obligation. For q=11 at least ten high speeds must be present. This improves the raw private-q classification into a test of both physical height and actual residue membership.
+
+Proof: at u/q, every v∈A is at distance ≥1/q from an integer since u is a unit and q∤v. Moving by ±1/(Nw) changes its phase by at most v/(Nw)≤1/N. Any residue at cyclic distance≥2/q is safe on both sides, because 2/q−1/N≥1/N. If the residue is +1/q, the positive displacement points away from the nearest integer, and the negative displacement is unsafe only if v/w>N/q−1. More exactly the shift cannot cross the opposite danger boundary: for q≥N/2>2 (N=14), 1/q+1/N≤2/q≤1−1/N; the negative direction only threatens 0. For the residue −1/q reverse roles. For q≤N/2 simply invoke the initial Lipschitz bound. In the remaining range N≥5, the oriented-unit criterion follows by selecting u so the missing class maps to −1 or +1. The above claims are intended for N≥5; N=14 is the target. If q=N, v/w>N/q−1=0 for every old runner, so the high bank is simply the nonmultiple unit palette; this extends the known q=14 refinement.
+
+Consequences: if w is uniquely responsible for a maximal covering modulus q in {8,9,10,11,12,13,14}, a failed private-obligation test now needs the complete high-speed palette; otherwise a literal rational certificate is found without optimizing M. For q=8,9,10,12 the required counts are 4,6,4,4, respectively. For q=13 the 12 runners have no slack at all in this residue test. This does not imply that the residual broad q-covering family has private debt, or solve the subcase with all palette classes represented. It is a weak-bound certificate; if all core inequalities and parked distance can be perturbed strictly in the same direction then strict safety, but that extra check is separate.
+
+## Three archive lenses
+- https://github.com/eliottcassidy2000/math/commit/233d7536cf851b9db7a59da677fd118968f96237 — opus-2026-03-24-S297: session close — waggly hierarchy, complement not subset at n≥6
+- https://github.com/eliottcassidy2000/math/commit/1baf8ab20b2e546404908e74bd056f3eea397f2f — kind-pasteur-2026-03-16-S116m7: understanding 7, 47, 2207, 4870847 — the chain fully understood
+- https://github.com/eliottcassidy2000/math/commit/68d4086cb9d725e72f8efbfbe2b4eb88024a9902 — kind-pasteur-2026-07-02-S5: HYP-3962 module-0 merge repair (canonical RatIntervals = Norm engine + comb/density + compat shim; root dedupe; lake green) + shape-space study reflecti
+The waggly hierarchy keeps named contacts, the Lucas chain shows that the same integer appearance is not the same local residue, and the rational interval module keeps boundary checks exact. The previous reciprocal-prime sieve used signed pairs; a displaced private modulus reads both oriented sides.

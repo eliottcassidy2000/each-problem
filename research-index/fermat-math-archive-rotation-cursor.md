@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **891/7425**. Next expanded **6827**, base 2125 grh_spectral_inertia_recovery_20261204. Wrap at 7424→0 until 5936.
+Completed **896/7425**. Next expanded **6832**, base 2130 marked_square_sum_edges_and_twist_tail_20261204. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -955,3 +955,8 @@ Completed **891/7425**. Next expanded **6827**, base 2125 grh_spectral_inertia_r
 | 6824 | 2122 | golden_quintic_calegari_artin_neighbors_20261204 | [Two Frobenius traces recover full quintic factor type](https://github.com/eliottcassidy2000/each-problem/commit/d9a018ef63b83df1cd5b1e5b9d95d0104ee04e70) |
 | 6825 | 2123 | golden_quintic_five_norm_record_20261204 | [Golden quintic next exact norm record](https://github.com/eliottcassidy2000/each-problem/commit/ae40c8b2574add7eb1a53dc2ca2d90ba07a2f23b) |
 | 6826 | 2124 | grh_cyclic_tournament_covariance_20261204 | [Quadratic-error cyclic covariance compiler](https://github.com/eliottcassidy2000/each-problem/commit/b7e3e4f34598a13d584aa49b0a2372cb3bbd18a5) |
+| 6827 | 2125 | grh_spectral_inertia_recovery_20261204 | [Hankel compound exponents recover spectral growth without phases](https://github.com/eliottcassidy2000/each-problem/commit/2c6cdf27406bf4f8a38ee3ec8a53a77ee93e99f1) |
+| 6828 | 2126 | leg7_micro_boundary_gaussian_divisors_20261204 | [Prime-square hypotenuses force prime Pell index](https://github.com/eliottcassidy2000/each-problem/commit/e3da4632cc08d163573a2b119242909944f9e7b7) |
+| 6829 | 2127 | lemoine_cullen_woodall_dyadic_anchors_20261204 | [Joint doubled-prime lanes expose exponent differences](https://github.com/eliottcassidy2000/each-problem/commit/42ab9a2022f6bcb687504301eb7e23ea1a6f1901) |
+| 6830 | 2128 | level11_prime_area_2_3_11_20261204 | [All nonzero-prime-trace Hecke vanishing clocks](https://github.com/eliottcassidy2000/each-problem/commit/6b2cf12c6b062cf146fa74e57d48ccad10596311) |
+| 6831 | 2129 | marked_mirror_pair_metagraph_growth_20261204 | [Three-cycle term controls the self-converse Burnside correction](https://github.com/eliottcassidy2000/each-problem/commit/05948d4b8a05194cc1d12391e7a2327c9a5d8538) |

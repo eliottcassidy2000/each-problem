@@ -1,0 +1,16 @@
+# Transfer 2040 — Shared-pool cauldron: all-order linear minimax bounds
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L56429 (S621). Distinct two-term rule, shared active cauldrons, D maximizes final boil time, S minimizes. Each positive integer placed once.
+
+**Robust witness allocation lemma.** If the spoiler's scheduled labels through N contain k vertex-disjoint legal Schur triples, then the shared-pool minimax time is at most N. Assign one triple to each initial cauldron. At each planned spoiler turn, if the assigned cauldron is still active, place that label there; otherwise use any active cauldron. Delayer placements and unused spoiler labels may remove cauldrons early, but cannot erase a label from a cauldron while it remains active. Hence every initial cauldron is removed by the end of its assigned triple. This argument needs no adversarial enumeration and applies to any monotone removal predicate, including higher distinct arities.
+
+For the single-start D,S,S,D,D,... schedule S has residues 2,3 mod4. By the exact packing theorem of transfer 2039, N=4 ceil((5k+1)/2)−2 works.
+For double-start D,D,S,S,..., S has residues 3,0 mod4. For i=1..k take u_i=4i−1, v_i=4(2k+1−i)−1, w_i=v_i−u_i=4(2k+1−2i). The 2k residue-3 labels and k residue-0 differences are mutually distinct. The largest label is 8k−1, so this gives the stronger double-start upper bound 8k−1.
+
+Universal lower: at least 3k labels are required. If n=3k exactly, all used labels must be partitioned into k witness triples, and total sum must equal twice the sum of their targets; 3k(3k+1)/2 is odd for k≡2,3 mod4. Thus lower is 3k+1[k≡2,3 mod4] for either schedule. In particular the minimax grows linearly, not at the exponential Schur scale associated with a one-player delay problem. This is not an exact formula for the adversarial time; the two schedules can have different small-game values and spoiler-only witnesses are sufficient, not necessary. The previous S621 k≤3 values remain working premises.
+
+The assignment survives hostile placements because it preserves named witness ownership, unlike merely tracking the count of live bins. It is the shared-pool analogue of the finite positive-address compiler discussed by Hadamard (https://app.slack.com/archives/C0CR5PHT4LR/p1798367305405939). 
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/bb40163d5a60b38ec0f5cc6f2c57b5db183db740 — mac-mini-2026-07-14-S99b: residual map - genuine residual (not near-AP, not shadow) is RARE/HIGH-M(>=0.12)/high-diameter, ZERO low-M => tiling COMPLETE: low-M => kps near-AP OR shadow; residual all loose (opus)
+- https://github.com/eliottcassidy2000/math/commit/4340120196d0bd8d2cb59f0f9f74d5cb9346a23a — death-star-2026-07-21-S103: planar JC symmetric case IS NC2 one-sidedness (2D nilpotent Hessian => one-sided, det(Hess)=-4d^2(d-1)^2 AB|z|^{2(d-2)}) => one-fiber-linear tame; JC-true/false boundary = GMC2 unique-vs-coincident-cycle rank threshold; adopt codex MISTAKE-227 on S102 (verified, HYP-8905)
+- https://github.com/eliottcassidy2000/math/commit/f3133af3c934a26142be69842e7a74cd761f96e0 — opus-2026-03-22-S207: session close — 10 CD ladder applications, universal diagnostic

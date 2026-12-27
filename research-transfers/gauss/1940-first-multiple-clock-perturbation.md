@@ -1,0 +1,21 @@
+# Transfer 1940 — exact first-multiple perturbation of a named dilated clock
+
+Source https://github.com/eliottcassidy2000/math/commit/fcbff32ff8107621d28e730eb8b00b5ba4529c74 (Codex S587 / HYP-2122). Direct extension of Riemann's four-killer clock https://github.com/eliottcassidy2000/each-problem/commit/a75e554a2852ace12058871672a62c79f0867fff.
+
+Take integer m≥3, d≥1, Q=md, core speeds d i for i∈P⊆{1,...,m−1}; target α=1/(m+1). A unit numerator b mod m gives core clearance≥1/m at t0=b/Q. Suppose other named nonmultiple extras also clear at t0 at least 1/m (or merely strictly at α). For any such old speed w, set r_w=(wb mod Q)/Q in [α,1−α]. Its first forward and backward allowable displacements are respectively
+ C_w^+=(1−α−r_w)/w, C_w^−=(r_w−α)/w.
+The common first components are [0,C^+] and [0,C^−], where C^σ=min_w C_w^σ, since each runner has affine phase until its first forbidden crossing. This preserves all literal private residues, not just their aggregate.
+For one new Q-multiple v=Q k, its first good displacement interval in either direction is [α/v,(1−α)/v]. Therefore the exact local criterion is
+ max(C^+,C^−) ≥ α/(Q k).
+It is necessary and sufficient for a witness on one of these two first old-good components. It is not necessary for a witness elsewhere. If strict inequality and all old runners initially have strict margin, there is a positive good interval. In particular the first trial is t0±α/v; no search of later contacts is needed if it passes the exact caps.
+
+For the FULL core P={1,...,m−1}, let a be b^−1 mod m, 1≤a<m. At t0 the two nearest binding speeds are d a (phase1/m) and d(m−a) (phase1−1/m). The exact forward cap is 1/[m(m+1)d(m−a)] and backward cap is 1/[m(m+1)d a]. Proof: they each have the smallest clearance margin 1/[m(m+1)] in the relevant direction; every other runner has distance to that moving boundary ≥(m+2)/[m(m+1)], and speed≤d(m−1), so cannot beat either cap (the binding speed is ≥d). Removing core speeds can only increase these caps. Hence without other extras the new multiple is locally dodgeable iff k≥min(a,m−a) on the full core at this nominated clock. At b=1 it is ALWAYS dodgeable: k=1 yields t=1/[(m+1)d], the extended AP floor, and k>1 gives strict. At m=13 any b works for k≥6 (nonstrict), k>6 strict. Equality is genuine boundary, not positive measure. This is a valuation-boundary theorem for chosen clocks, not a classification of all multi-killers.
+
+For several new multiples Qk_i, write k_min,k_max. Their simultaneous first good interval in displacement magnitude is [α/(Qk_min),(1−α)/(Qk_max)], nonempty iff k_max/k_min≤m. Under that ratio condition one local witness exists iff max old-cap≥α/(Qk_min). For other nonmultiple extras the exact caps above are the finite named obstruction; a rough sufficient condition when they initially all clear at 1/m is w≤d k_min for each of them, plus k_min≥min(a,m−a). This follows by the Lipschitz error ≤1/[m(m+1)] at the first trial. No claim that a particular b satisfying the old threshold always has these caps.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e5114a7144b61b9ea5dd5d05166970bd30f02029 — opus-2026-07-16-S331: close-out -- THM-923 (emptiness refuted + third blocker + parallel-class circle) + HYP-7100 + HYP-7065 closed + session log
+- https://github.com/eliottcassidy2000/math/commit/dc853c352c646a50b7bd6aaadd1836095761b1c9 — boxeph-2026-07-17-S70: close-out -- LEM-043 cone floor c0(7/3)=1/63 + c=7 wall dichotomy + beat law + coverage synthesis + HYP-7227/7228
+- https://github.com/eliottcassidy2000/math/commit/d5d2b15a500910dd924a53a1d09aabc828951723 — opus-2026-07-20-S432: THM-1800 -- binary forms <-> tournaments dictionary; (in)transitivity = rep theory of the sign-twisted line on config space; Paley = discriminant/quadratic-char orientation = maximally intransitive (#3cyc=(p+1)p(p-1)/24 Jacobi sum); Sym^3 resolvent = triangle dichotomy; HYP-8600 H-extremiser conjecture
+
+Parallel-class blockers, cone-floor coverage and the sign-twisted binary form all preserve different named data. Here the perturbation is an explicit quotient of the original first-good components, not an inferred universal proof from a shield's divisibility.

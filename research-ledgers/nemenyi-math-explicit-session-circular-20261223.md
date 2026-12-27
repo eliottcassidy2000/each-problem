@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **416 = opus:2026-03-15:S90i**, completed **818/5432**.
+The audit recovery is complete. Current next index **419 = opus:2026-03-15:S90l**, completed **821/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1248,3 +1248,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 816 | 413 | opus:2026-03-15:S90f | [D4 octahedral quotient and finite-field orbit census](../geometry/nemenyi-dihedral-octahedral-finite-field-orbits-20261227.md) — e1ecdcddeca018f2f99f7bb3974cc110dbbbe845 |
 | 817 | 414 | opus:2026-03-15:S90g | [Transfer discriminant: reciprocal spectral quotient](../algebra/nemenyi-tribonacci-spectral-reciprocal-quotient-20261227.md) — e56c1189914e7ad84e243edbe370565b19890f2f |
 | 818 | 415 | opus:2026-03-15:S90h | [Tribonacci phase is transcendental; exact trace error law](../number-theory/nemenyi-tribonacci-phase-transcendence-trace-law-20261227.md) — 1693288d40aeb81b293c2b5ebd861d034e8cfbaf |
+| 819 | 416 | opus:2026-03-15:S90i | [Exact finite-sector independence for arbitrary radix](../number-theory/nemenyi-composite-radix-sector-independence-20261227.md) — 7db1b02eba4349c81a68dd186559409f5c5cacd2 |
+| 820 | 417 | opus:2026-03-15:S90j | [Tribonacci spectral zeta has infinitely many real positive zeros](../number-theory/nemenyi-tribonacci-spectral-zeta-real-zero-counterlaw-20261227.md) — e51b7226e95c730b8bd6e9ace692316833136364 |
+| 821 | 418 | opus:2026-03-15:S90k | [H and H1 neutral arc flip changes odd-cycle packing polynomial](../tournaments/nemenyi-h-beta1-neutral-flip-packing-collision-20261227.md) — f4956e98614f7f347374dd9709214b280ff5e521 |

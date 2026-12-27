@@ -1,0 +1,17 @@
+# Transfer 2105 — Exact finite-deck blindness to an exponential Hamilton gap
+
+Source: https://github.com/eliottcassidy2000/math/commit/750edd9dccb7c6cd61a8e5d95a4706c751ee6afc (S656). The Continuum Hypothesis is an independence statement about models of ZFC. The archived methodological analogy is that a scalar count forgets structure. Here we give a sharp finite information-budget theorem, not any logical implication concerning CH.
+
+Let A_n be the transitive tournament with linear order 1,...,n, n>=3. Let B_n reverse only the long edge 1→n. Both have the same size, but B_n is strong and A_n is not. Their Hamilton path counts are respectively 1 and 1+2^{n−2}. For every 3<=r<=n, the total variation distance between the distributions of the induced unlabelled r-cards of uniform r-subsets is exactly
+r(r−1)/(n(n−1)).
+For r=1,2 the distributions coincide exactly.
+
+Proof. B_n has directed spanning cycle 1→2→...→n→1. The only decreasing edge in the original order is n→1. Every Hamilton path either avoids it (then it is the unique increasing order) or uses it. In the latter case choose an arbitrary subset of the n−2 intermediate vertices to go before n in increasing order, put 1 immediately after n, and place the remaining intermediates increasingly. Each of the 2^{n−2} choices is legal and all paths using the reversal occur uniquely. For the card statistic, A_n has only the transitive r-type. In B_n, a subset not containing both endpoints also induces a transitive tournament. If it contains both and r>=3, a directed triangle includes any intermediate vertex, so the card is nontransitive. The probability is binom(n−2,r−2)/binom(n,r), proving the exact TV formula.
+
+Thus even decks of growing sizes r=o(n) become asymptotically indistinguishable in total variation, despite exponential H ratio and opposite strength. For independent uniformly sampled r-cards the probability of never detecting the difference after q draws is exactly (1−r(r−1)/(n(n−1)))^q. Constant-power discrimination of this explicit pair using this observer requires and suffices q of order n²/r². This is a strict limitation on random subcard observations, not on full exact decks. It complements the earlier lexicographic square deck inverse (which retains exact integer counts). No comparison with arbitrary first-order sentences or ZFC independence follows.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/d8dd32d9eb7764f8206ade456175d1b72f1cf5f1 — mac-mini-2026-07-08-S59 cont.: shared 𝒲̂-decay PROVED (LEM-011, indep cross-val of klein) + j*=O(k) AP case proved + honest LRC(14) audit + FIRST Lean node (good_period_j1_wraparound) sorry-free; session log
+- https://github.com/eliottcassidy2000/math/commit/750edd9dccb7c6cd61a8e5d95a4706c751ee6afc — codex-2026-06-05-S656: add CH carrier atlas
+- https://github.com/eliottcassidy2000/math/commit/11f2dd247d88f6cf32811868cdae25e16e9c97ff — kind-pasteur-2026-03-12-S57: session close — THM-136 proved + Ising decomposition
+The shared decay estimate and Ising decomposition distinguish an entropy budget from a global predicate. S656 itself cautions against independence analogies that overstate finite evidence. Hardy's rail completions share a literal marked recurrence while radically differing in Hamilton growth; this simple long-edge example supplies an exact growing-card detection cost rather than only the marked recurrence collision.

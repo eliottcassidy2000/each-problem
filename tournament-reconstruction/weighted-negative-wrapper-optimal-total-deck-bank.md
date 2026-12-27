@@ -1,0 +1,31 @@
+# Signed pack reconstruction: aggregate optimum and a raw query obstruction
+
+The two query models are different. A weighted signed deck value combines many induced Hamilton counts. An individual named triple read gives just 1 (transitive) or 3 (cyclic). We count physical weighted wrapper outputs in the first model, and physical triples in the second; we do not equate their prices.
+
+## Rank-optimal bank of weighted wrapper outputs
+
+Given F, let D be an order-n formal difference between pack polynomials. The two facts that F is the specialization x=2z and that the empty pack is fixed give D=x(x−2z)E, with weighted degree at most n−6 in E (wt(x)=3, wt(z)=1) and simultaneous sign parity n. As in the [integral trace calculation](https://github.com/eliottcassidy2000/each-problem/commit/fa40c8cf02fc862ea87b375c8b8e01c85791cf07), each completely determined added pair of lines x−2z=±a removes a factor of weight six. For s≥0, use the established weighted signed-deck wrapper on the line x−2z=−2(s+1), starting at z=s. Its exterior recurrence has nonzero lower steps; the upper state at z=s+1 is known from x=0. Thus the first b weighted scalar outputs give the b initial line evaluations at s,s−1,…,s−b+1 by a triangular system. This is the weighted observer, not the ordinary I(−2). We independently checked the stated exterior coefficient's resultant −10,379,084,774 and its integer nonvanishing test at z=1,…,256; the exterior path identity itself is the input to this note.
+
+After k completed lines, set m=n−6−6k. Restrict the remaining quotient to a fresh line and divide out all previously known factors on its nodes. These factors are nonzero there: x=2z−2(s+1)≤−2, x−2z is nonzero, and the already tested offsets have distinct absolute values. The trace again has degree at most m and missing degree m−1, by using u=x−2z as in the integral trace note. Take one read if m=0; otherwise m reads suffice unless their node sum m(2s+1−m)/2 vanishes.
+
+Write n=6L+r, 0≤r<6. At step k=0,…,L−1, use s=k unless n=8k+7, in which case use the unused s=L. There is at most one such replacement; the replacement has a nonzero node sum. This gives the exact total
+
+    B(n)=3L(L−1)+rL+1_[L≥1 and r=0].
+
+After the final line the remaining weighted budget is negative. The formula also gives zero for n<6. To check the lower bound in the **formal** model, count the admissible monomials x^i z^j of E: 3i+j≤n−6 and i+j≡n (mod 2). Its rank is B(n): passing to a line of nonzero offset has rank max(m,1), with kernel the factor u²−a², so the ranks telescope. Each scalar linear read has rank at most one. Fewer than B(n) such reads cannot distinguish the whole unbounded integer coefficient lattice, even if the choice of linear functional depends on preceding answers (follow the zero branch). Thus this schedule is rank-optimal. It does not prove a matching lower bound on realizable tournaments, and it does not count raw Hamilton queries needed to produce one weighted read.
+
+## Raw triangle lower bound even with full scalar-polynomial side information
+
+Take the [eight-site joint twins](https://github.com/eliottcassidy2000/each-problem/commit/a98b8b9beab45568fdbe0632dbc3c41a0d42b04b) with equal F and I but unequal K. The first mask is [76,209,18,214,33,15,180,53], the second [226,172,209,69,203,92,130,40]. Relabel the second so slot i carries old label p_i where p=[3,4,2,6,7,5,0,1]. Each named cyclic triple bank has size 17; their intersection is 14, so the union has only 20 triples. This can be checked directly by a cycle test on all 56 triples; the relabeling was found by enumeration of S_8.
+
+Hide the eight slots in a uniformly random labeled injection into [n], and add the other n−8 vertices in a transitive ordinal join before the hidden block. This gives two types of input with exactly the same F and I (extra q factors for F and no new cycles). The only triple queries capable of leaving the all-1 transcript are among the union of the twenty named cyclic triples, carried by the shared injection.
+
+For an adaptive deterministic algorithm, follow its all-1 transcript and fix its q queried triples on this branch. Each hits that random union with probability 20/binom(n,3), regardless of which triple was chosen. By the union bound and the fact that the first non-1 answer must be on this branch, for q<binom(n,3)/20 there is a shared placement where both tournaments follow the same branch to the same output despite different K. The worst-case query budget is therefore at least ceil(binom(n,3)/20), even with both full F and full I given. For randomized algorithms with worst-case error ε<1/2, couple the equally likely twin types using the same placement and same algorithm randomness. Condition on randomness to bound the all-1 branch's probability of a hit; on no hit each answer algorithm outputs can be right on at most one of the two twins. The resulting lower bound is (1−2ε)binom(n,3)/20 for a worst-case query cap.
+
+This is compatible with a cubic upper bound from named cyclic triple data, and shows that the polynomial side information does not lower its order of growth in the unrestricted tournament class. It does not establish this lower bound for the class restricted to strong tournaments or queries on arbitrary larger induced subboards.
+
+## Archive comparisons
+
+- [Cluster-GCD ladder](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L27303-L27315) budgets only the surviving complement at each rung; here a read line reduces the weight budget before the next line is bought.
+- [Finite-Vmax correction](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50664-L50676) identifies the precise term omitted by a sufficient quotient; the sum-zero node bank here is a distinct correction to a dimension-only test.
+- [Cocycle restriction and redundant equations](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L67239-L67251) separates a true rank constraint from repeated equations. This is why rank counts aggregate reads but does not price primitive named queries.

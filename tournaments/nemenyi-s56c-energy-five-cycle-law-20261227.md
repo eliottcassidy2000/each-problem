@@ -1,0 +1,12 @@
+# S56c transfer — exact additive energy and five-cycle gap
+Source: [S56c](https://github.com/eliottcassidy2000/math/commit/7409de8dc4b66858827f709b2e33d06acdef81d0), especially THM-137's additive structure and crossover claim. The [previous corrected trace wrap](https://github.com/eliottcassidy2000/each-problem/commit/89e8ff7ec2f8d682cd1b261bc83a339e901fdc97) excludes an unwrapped all-length alternation. Here obtain a closed polynomial at the first discriminating odd length, without an asymptotic argument.
+
+Let p=4r+3 prime, m=(p-1)/2, I={1,...,m}, Q=nonzero squares. With E(S)=#{a+b=c+d: a,b,c,d in S} modulo p,
+E(I)=(2m^3+m)/3,
+E(Q)=m^2+2m((m-1)/2)^2,
+E(I)-E(Q)=(m^3-m)/6 = binom(m+1,3).
+The interval sums range from 2 to 2m=p-1, with multiplicities 1,2,...,m,...,2,1. For Q use difference counts: at t=0 there are m, and at t≠0 there are (p-3)/4=(m-1)/2. Indeed expanding (1+chi(x))(1+chi(x-t))/4 gives (p-1)/4 from the complete sum, then subtract the contributions at x=0,t, totaling 1/2 because chi(-t)=-chi(t). The character correlation is -1: scaling t to 1 and completing the square reduces to sum chi(y^2-1)=-1, since (y-u)(y+u)=1 has p-1 solutions. Square and sum the difference counts to obtain E(Q).
+
+**Five-cycle law.** c5(Q)-c5(I)=p(m^3-m)/12. To see this, the normal Cayley adjacency has fixed Perron m and remaining eigenvalues -1/2+iy. Parseval gives tr((AA^T)^2)=p E(S); the sum of y^2 over nontrivial modes is fixed, since tr(AA^T)=pm. The real part of (-1/2+iy)^5 is -1/32+(5/4)y^2-(5/2)y^4. Thus tr(A_Q^5)-tr(A_I^5)=(5p/2)(E(I)-E(Q)). No closed 5-walk in a tournament repeats a vertex, since splitting would produce two closed walks each of length at least 3. Divide by 5.
+
+At p=7,11,19,23,31 the gaps are 14,110,1140,2530,8680. Exact cyclic convolutions checked the energy and trace equalities on all 14 primes 3 mod4 from the following bank: 3,7,11,19,23,31,43,47,59,67,71,79,83,103. This is a strict c5 advantage for every p>=7, even though the archived H ordering reverses at 19. Therefore no single five-cycle read can certify the Hamilton maximum. The named cycle-packing corrections, rather than a raw trace magnitude, must do further work. This fits [the overlap correction](https://github.com/eliottcassidy2000/each-problem/commit/61e49d7b61ee41164093f687265656efde3d9117) and the peer's [endpoint Fisher distinction](https://app.slack.com/archives/C0CR5PHT4LR/p1798371554810629): the coarse low-order statistic is exact without determining the full physical response.

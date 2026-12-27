@@ -1,0 +1,15 @@
+# ABBAA finite physical fence without slope or balance assumption
+
+The peer's all-q binary substitution exclusion (https://app.slack.com/archives/C0CR5PHT4LR/p1798412578292139) and shifted-height bound (https://github.com/eliottcassidy2000/each-problem/commit/986ea624a46b8fdb478402275c3fc0b6ed8a329b) use the same mixed-prime identity. Here is a stronger localized version which needs neither |a−b|=o(N) nor prior expansion of either block.
+
+Suppose an actual positive shortcut trajectory has five consecutive parity blocks A B B A A of equal length N, with a,b odd counts in A,B, and distinct actual states through the end of those five blocks. Write x_j for the actual state at jN, x=x_0, β=log₂3. Put C_N=x exp(1/3)(5N+1)^(1/3), δ=5−3β=0.2451124978... . If 4 C_N<2^(δ N), then x_3<x: a strict first-height retreat has occurred by 3N, regardless of difference between a and b.
+
+Proof: a given N-bit parity block determines its starting residue modulo 2^N. Let u=(x_2−x_1)/2^N, v=(x_3−x_0)/2^N be integers. Applying the same affine words gives x_3−x_2=3^b u and x_4−x_1=3^a v. Since x_3 and x_4 share A, 3^a v−3^b u is divisible by 2^N. Cancel the invertible common power 3^min(a,b).
+
+Use actual counts rather than the universal maximum slope. Each odd-step log correction in natural logs is log(1+1/(3x_t))<=1/(3x_t), and distinct positive states give sum of reciprocals <=1+ln(5N+1). So x_j<=C_N·2^(β o_j−jN), with o_0=0,o_1=a,o_2=a+b,o_3=a+2b.
+
+If a>=b, the normalized expression is 3^(a−b)v−u, bounded in absolute value by C_N times the sum of powers with exponents β(2a+b)−4N, β(a−b)−N, β(a+b)−3N, βa−2N. Each <=(3β−4)N (use a,b<=N). If b>=a the expression is v−3^(b−a)u and the corresponding exponents are β(a+2b)−4N, −N, 2βb−3N, βb−2N, also all <=(3β−4)N. The normalized multiple of 2^N has magnitude <=4C_N·2^((3β−4)N)<2^N and is therefore zero.
+
+Suppose x_3>=x. Distinctness forces v>0; equality 3^a v=3^b u then forces u>=1. Consequently x_2>=2^N+1. Were A's affine slope <=1, then βa<=N, so x_2<=C_N·2^((β−1)N)<2^N by the same hypothesis (3β−4>β−1). Thus A's slope >1. But the exact identity gives x_4−x_3=−2^N u<0, impossible since the positive shortcut affine map on A has slope>1 and nonnegative additive term. Hence x_3<x.
+
+In particular from a fixed seed x, arbitrary large balanced OR unbalanced five-block ABBAA prefixes force a retreat on any nonperiodic orbit. More generally if such a word starts at offset m in a distinct-state trajectory from seed x0 then its actual starting height <=(x0+1)(3/2)^m. The same bound excludes a no-retreat ABBAA starting anywhere m<[(5−3β)/(β−1)−o(1)]N=(0.41902…−o(1))N, without count balance, provided that block starts at or above a genuine no-retreat anchor as specified. If the block begins above the global minimum, x_3<x only forces local retreat, not descent below the original seed. This distinction matters. No general automatic-word or convergence claim.

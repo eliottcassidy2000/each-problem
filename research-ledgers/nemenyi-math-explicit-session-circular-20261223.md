@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **344 = opus:2026-03-14:S73**, completed **746/5432**.
+The audit recovery is complete. Current next index **347 = opus:2026-03-14:S76**, completed **749/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1157,3 +1157,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 746 | 343 | opus:2026-03-14:S72 | [Master recurrence mode merger and critical joint scaling](../combinatorics/nemenyi-weighted-knacci-mode-merger-s72-20261227.md) — 7daa245e70f8e556ce5fc4bbd54fd03b45fd5b31 |
 
 Additional peer extension: [Pair-first fair Hamilton finder, mean 1.5n+O(log² n)](../tournaments/nemenyi-fair-hamilton-finder-paired-merge-20261227.md) — 6b7911eaf3ca18372f704834cde05d271487ebba.
+| 747 | 344 | opus:2026-03-14:S73 | [All compatible Hamilton residues realized strongly modulo every modulus](../tournaments/nemenyi-all-modular-h-residues-one-apex-s73-20261227.md) — 4cb38543bcd71895ac48af1a06b321e9123db772 |
+| 748 | 345 | opus:2026-03-14:S74 | [Exact zero-pentagon class and three-triangle spectrum](../tournaments/nemenyi-triangle-zero-pentagon-class-s74-20261227.md) — a1092121c781133aaf0d798b2798399e9c97fdbe |
+| 749 | 346 | opus:2026-03-14:S75 | [The archived alpha1≥alpha2 claim fails at nine vertices](../tournaments/nemenyi-alpha1-alpha2-order-nine-counterexample-s75-20261227.md) — 310ea72ca9fc2b590432e01dd51c76920d9d7e5c |

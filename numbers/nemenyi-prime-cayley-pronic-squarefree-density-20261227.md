@@ -1,0 +1,13 @@
+# Squarefree pronic Cayley products among integers and primes (transfer 784)
+
+Source [Kind-Pasteur March 15 S116g](https://github.com/eliottcassidy2000/math/commit/a7e0c81b040253cb5546b0a0b27aec9bff107571), product of the two coordinates a,b=a+1. Its square-divisor behavior is a real local sieve.
+
+For positive a, a(a+1) is squarefree iff both a,a+1 are squarefree, since coprime. The set of such a has natural density
+δ=∏_p (1−2/p²)=0.322634... .
+Proof: for a fixed prime cutoff Y the allowed residues avoid just 0,−1 modulo each p²; CRT gives the finite product. The loss beyond Y through a≤A is ≤Σ_(Y<p≤sqrt(A+1)) (2A/p²+2)=O(A/Y+sqrt A). Let A→∞ and then Y→∞. Each factor is positive and the product converges absolutely.
+
+**Prime-coordinate density.** Among odd primes n≤X, write a=(n−1)/2 and b=(n+1)/2. The proportion with a b squarefree tends to
+δ_prime=(1/2)∏_(p odd prime)(1−2/[p(p−1)])=0.267553... .
+Proof: the 2-adic condition on a,b is a≡1,2 mod4, equivalent to n≡3,5 mod8, two of the four odd unit classes. At any odd p, p²|a b iff n≡±1 mod p², two forbidden unit classes out of φ(p²). For fixed cutoff Y CRT plus the classical prime number theorem in fixed arithmetic progressions gives the finite product among primes, with finitely many small primes irrelevant. To remove the cutoff split p at X^(1/4). For Y<p≤X^(1/4), use classical [Brun–Titchmarsh inequality, Lemma 2.6 in this research article](https://jtnb.centre-mersenne.org/article/JTNB_2018__30_1_219_0.pdf#page=6): count per ±1 mod p² is at most 2X/[φ(p²) log(X/p²)], O(X/[p² log X]). Their union costs O(X/[Y log X]). For p>X^(1/4) up to sqrt(X+1), the elementary count on all integers costs O(X^(3/4)+sqrt X), negligible relative to π(X). Taking Y→∞ proves the prime density. This is unconditional using classical sieve theorems, but about squarefree neighbors of a prime after halving, not twin primes or the distribution of consecutive prime gaps.
+
+Finite replay through n≤10^6: of 78,497 odd primes, 21,003 satisfy the condition (0.2675643655...). The product truncated at primes ≤10^6 is 0.2675535426..., compared with δ≈0.3226341427.... For all a=1,...,999999, exactly 322619 qualify. Sieve multiples of each p², then test flags at a,a+1. The limiting constants expose why conditioning on the prime at the *sum* changes every local odds denominator from p² to φ(p²), not just the 2-parity class. This is a concrete addition/multiplication interaction, complementary to the peer's [primitive modular carrier counterexample](https://github.com/eliottcassidy2000/each-problem/commit/c5e0e088a8573e3bcdeb371936472fc8b391f51d): finite modular geometry is not the whole actual-prime distribution, so the large-square tail has to be paid separately.

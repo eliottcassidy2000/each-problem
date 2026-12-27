@@ -1,0 +1,24 @@
+# Transfer 1902 — bicolored even-fold cover chains have a sharp compositional budget
+
+Source: [Codex S564](https://github.com/eliottcassidy2000/math/commit/58fb049da14cb1a3cc54f432df7fd4f21b0ecef1), even-fold cover gaps and no-return route. The archived greedy cover should be applied to literal interval marks. With two lifts, there is an exact bound on the cost of composing the two separate chains.
+
+Fix a closed connected component J of the scaled even-safe set. From the [two-color fold](https://github.com/eliottcassidy2000/each-problem/commit/56f26ab11f0d422620f19b0e7f6d7df68328b10a), each color b has a family of open bad intervals U_b, one for each odd-runner event of that parity. Both physical lifts are killed throughout J iff each family separately covers J, equivalently its cross-family intersections cover J. For a covering family let k_b be the minimum number of its intervals covering J. Let k_* be the minimum number of cross-family intersection intervals covering J.
+
+**Theorem.**
+```
+max(k_0,k_1) ≤ k_* ≤ k_0+k_1−1.
+```
+Both bounds are sharp for finite open interval families on a closed segment, and the upper is obtained with no return to a named interval pair.
+
+Proof: a cover using k_* intersections projects to a cover in each color, proving the lower bound. A finite open interval cover of J has a minimum chain ordered by strictly increasing right endpoints. The usual farthest-right greedy rule is optimal: among intervals containing the left endpoint choose one reaching farthest; from then on extend by an interval containing the current right endpoint and reaching farther, unless that endpoint is beyond the right endpoint of J. Any cover must contain such an extension until the right endpoint is strictly covered; replacing its first extension by the farthest-reaching one cannot reduce its reach. Induction gives the minimum chain. Consecutive intervals overlap in an open segment. Choose internal switch times within those overlaps in increasing order (if needed advance just before the earlier right endpoint); each chain then selects one active interval along J, with k_b−1 switch times. Merge the two switch lists. On every piece the selected pair of intervals covers the closed piece, so their intersections give a cover by at most 1+(k_0−1)+(k_1−1) pieces. Strict switching points are in both adjacent intervals, preventing a boundary loss. Neither component's chain decreases in rank, so the pair of indices never returns.
+
+Sharpness of the upper: prescribe k_0−1 and k_1−1 distinct internal switching locations on J and choose each color's successive intervals to extend slightly beyond its own segment endpoints, with overlap widths less than half the smallest separation between any two switch locations. On an interior point of each piece of the merged subdivision exactly one interval per color is active. Those k_0+k_1−1 ordered pairs are distinct and mandatory; the upper bound is attained. For the lower, identical chains of size k attain k; one color containing J in a single interval also gives k_*=k_other. For an isolated J, k_*=1 if and only if both colors cover its point.
+
+An actual arithmetic chain may **return to a runner name** even while its event-pair indices strictly advance: distinct intervals of the same runner are not the same vertex of this chart. Consequently no-return at literal event level is a property of all greedy chains, not a certificate that the arithmetic bank is AP-like. The problem is proving that one prescribed pair of parity-colored families fails to cover some actual component, rather than proving monotonicity of a greedily constructed chain. This matches the [literal endpoint winding cycle](https://github.com/eliottcassidy2000/each-problem/commit/9c74c6f8e73066f3ae9a52f10b397c355cf9df8f) distinction between a projected owner cycle and a physically composable chain.
+
+Scope: exact composition and sharp abstract cost, not a claimed arithmetic extremizer or a general LRC proof. Measure saturation alone still cannot decide the isolated-wall cases.
+
+Three archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5dfd09646d248b7d7ee18d7e0ddd9b4cce0cac39 — kind-pasteur-2026-07-18-S128c78: THM-1150 maximiser reduced to one Diophantine standoff (B = six boxes at permutations of (1/4,1/2,3/4), rho=0.0412; centre-hitting iff d proportional, PROVED; smallest non-proportional standoff 0.04583) + tube framing refuted + HYP-7600 + session log
+- https://github.com/eliottcassidy2000/math/commit/5461dff3a1f67fc54304023086a03a9300f88465 — kps-2026-06-22-S42: document magnitude-aware tournaments and apex-twin separation (commit 3118472b)
+- https://github.com/eliottcassidy2000/math/commit/3a1bd8bbbc7ee06dcf32259d100ee00eda2049fe — opus-2026-06-03-S596: Collatz = LRC residual's two-block question (2^E-3^k <-> S595 rank-1 two-block); shared Baker/linear-forms + Vitali wall (HYP-2143)

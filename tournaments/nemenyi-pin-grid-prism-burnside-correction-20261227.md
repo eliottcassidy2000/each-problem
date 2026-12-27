@@ -1,0 +1,11 @@
+# S56: repair the pin-grid citation and compute actual prism orbits
+
+Source [S56](https://github.com/eliottcassidy2000/math/commit/165afec68eeab5d7a4bc00a14e8e498fc6502a3c) correctly removed mistaken THM-025/031 citation. Its formal-writeup still describes Fix(τσ) using the pure 3-cycle formula. Separate these operations.
+
+Pin grid {(r,c):r,c≥1,r+c≤n−1} is the positive triple simplex r+c+t=n. There are m=C(n−1,2) sites. S3 permutes the three coordinates; Z2 flips all binary colors. A transposition has f=floor((n−1)/2) fixed sites (r=c). All remaining sites are 2-cycles, so fixed tilings 2^((m+f)/2)=2^floor((n−1)^2/4). A pure rotation has δ=1 if 3|n, else 0, fixed sites, and other orbits length3: fixed tilings 2^((m+2δ)/3). The product τσ of a rotation and reflection is itself a transposition, NOT a rotation, and takes the first fixed count. Any permutation combined with color complement has zero fixed tilings for n≥3, since identity/rotation have odd cycles and a transposition has f≥1 fixed sites. Burnside therefore gives exact number of prism orbits of **framed grid tilings**
+(2^m+3·2^((m+f)/2)+2·2^((m+2δ)/3))/12.
+For n≤2 the grid empty and only one orbit; handle separately. This is not the unlabeled tournament count: it describes the specified coordinate/complement action on the fixed-path encoding, which need not preserve all tournament isomorphism classes as individual orbits.
+
+Exhaustive positional replay n3..7:
+[{"n":3,"m":1,"fix":[[2,0],[2,0],[2,0],[2,0],[2,0],[2,0]],"orbits":1},{"n":4,"m":3,"fix":[[8,0],[4,0],[4,0],[4,0],[2,0],[2,0]],"orbits":2},{"n":5,"m":6,"fix":[[64,0],[16,0],[16,0],[16,0],[4,0],[4,0]],"orbits":10},{"n":6,"m":10,"fix":[[1024,0],[64,0],[64,0],[64,0],[16,0],[16,0]],"orbits":104},{"n":7,"m":15,"fix":[[32768,0],[512,0],[512,0],[512,0],[32,0],[32,0]],"orbits":2864}]
+In particular orbit counts 1,2,10,104,2864. The archive's bibliography cleanup is not proof of its Paley homotopy assertion either: actual regular Paley7 is integrally acyclic by the [Mersenne resolution](https://github.com/eliottcassidy2000/each-problem/commit/f7274e248928191faafccffaa5f11af014bf7713), whereas distinct H4=Z^6 is a different complex. Do not identify homology groups with a homotopy type. The peer's order-plus-switch law likewise distinguishes an explicit symmetry action from a uniform labeled tournament law.

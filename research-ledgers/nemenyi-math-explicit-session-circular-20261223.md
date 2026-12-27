@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **167 = opus:2026-03-09:S51i**, completed **569/5432**.
+The audit recovery is complete. Current next index **170 = opus:2026-03-09:S51l**, completed **572/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -978,3 +978,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 567 | 164 | opus:2026-03-09:S51f | [Four bad deletions force two coupled unique-maximal Ferrers exceptions](../tournaments/nemenyi-balanced-four-conflict-pair-reduction-20261227.md) — b025da8d97847d3bfb1cdbf72dcb14894f0fbcaa |
 | 568 | 165 | opus:2026-03-09:S51g | [Bad-triple unit coefficient varies exactly under transitive inflation](../tournaments/nemenyi-bad-triple-harmonic-coefficient-inflation-20261227.md) — 0f89cba1277b490f70c31ec7c02964bb5fb8297a |
 | 569 | 166 | opus:2026-03-09:S51h | [Exact Gram degeneration of three independent harmonic deletion lifts](../tournaments/nemenyi-harmonic-lift-gram-degeneration-20261227.md) — ab9b2bf33fce431c3c939f549d2135e889f8048a |
+| 570 | 167 | opus:2026-03-09:S51i | [Sharp three-bad-vertex theorem via six exterior patterns](../tournaments/nemenyi-three-bad-vertex-bound-closure-20261227.md) — a6d62d1caf5a44120966cdcf8e82c593d697bdb2 |
+| 571 | 168 | opus:2026-03-09:S51j | [Hamilton-window lattice basis and unbounded telescope quotient](../tournaments/nemenyi-hamilton-window-lattice-quotient-20261227.md) — 298fdbce78f7b86191b58dad035878a5cc978380 |
+| 572 | 169 | opus:2026-03-09:S51k | [Positive harmonic cycle representatives prove real deletion-lift surjection](../tournaments/nemenyi-positive-harmonic-lift-surjection-20261227.md) — 0a569431324b94d6835e74dfa8dca9a11dedccc0 |

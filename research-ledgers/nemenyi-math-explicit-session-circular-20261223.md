@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **128 = opus:2026-03-07:S46c**, completed **530/5432**.
+The audit recovery is complete. Current next index **131 = opus:2026-03-07:S46f**, completed **533/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -939,3 +939,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 528 | 125 | opus:2026-03-07:S45 | [S45: exact SCC criterion for odd-cycle packing matroid](../tournaments/nemenyi-odd-cycle-packing-matroid-scc-20261227.md) — a090a7c39c156499f08d69c999d806f921e2b0d1 |
 | 529 | 126 | opus:2026-03-07:S46 | [S46: recover the skew and bordered spectra from adjacency](../tournaments/nemenyi-skew-bordered-spectrum-inversion-20261227.md) — c5d711dc693180f8d5393becf363f5d9ebc50fb3 |
 | 530 | 127 | opus:2026-03-07:S46b | [S46b: signed forward polynomial exact Pfaffian multiplicity](../tournaments/nemenyi-signed-forward-leading-pfaffian-20261227.md) — 3d7a2191315965da3e64cafdf26b65c7eaa80b84 |
+| 531 | 128 | opus:2026-03-07:S46c | [S46c: exact support-grade moment reconstruction from deletion decks](../tournaments/nemenyi-s46c-card-moment-pack-interpolation-20261227.md) — f1ec758e8fc4b4c58f08c482de6b72f45f888889 |
+| 532 | 129 | opus:2026-03-07:S46d | [S46d: all-order cumulant universal coefficient and exact jet](../tournaments/nemenyi-s46d-cumulants-pack-exact-jet-20261227.md) — 6c4ba75374e25df2dd7fd4ae16b2581acf6aad45 |
+| 533 | 130 | opus:2026-03-07:S46e | [S46e: integral H1 and all marked carousel deletion maps](../tournaments/nemenyi-s46e-carousel-h1-entire-deletion-deck-20261227.md) — 74ff46687aac5de36fd550505045d4a21e1623c7 |

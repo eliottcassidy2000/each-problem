@@ -8,7 +8,7 @@ R_z f(y)=sum_{e>=1 legal} z^(e-1) f((2^e y-1)/3).
 ```
 Assume 0<z<z_*<1 and sup_{r,y} R_(z_*)^r 1(y)=C<infty. This applies in the interior of every certified frozen interval. No pointwise positive continuous eigenfunction is assumed.
 
-Let `S` be the finite-word forward-affine orbit of -1: all unit y from which some finite legal inverse word reaches -1. This is countable and dense in the units. Denote by h(y) the sum of z^(total surplus) over first-hit words from y to -1, with h(-1)=1 (empty word). The full negative integer inverse tree of the other branches from -1 is disjoint from S, because a negative integer of magnitude >1 cannot hit -1 in one inverse step, nor at any later step.
+Let `S` be the finite-word forward-affine orbit of -1: all unit y from which some finite legal inverse word reaches -1. This is countable and dense in the units. It contains no positive integer: the first nondefault forward affine map from -1 gives a nonintegral dyadic rational with odd numerator, and every later forward affine map preserves odd numerator while strictly increasing its denominator exponent. Initial e=1 maps fix -1. Denote by h(y) the sum of z^(total surplus) over first-hit words from y to -1, with h(-1)=1 (empty word). The full negative integer inverse tree of the other branches from -1 is disjoint from S, because a negative integer of magnitude >1 cannot hit -1 in one inverse step, nor at any later step.
 
 ## Uniform tail and finite-defect compactness
 

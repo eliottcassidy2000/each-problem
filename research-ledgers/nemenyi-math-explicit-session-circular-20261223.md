@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **122 = opus:2026-03-07:S43**, completed **524/5432**.
+The audit recovery is complete. Current next index **125 = opus:2026-03-07:S45**, completed **527/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -933,3 +933,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 522 | 119 | opus:2026-03-07:S40 | [Sharp disjoint pair floor at eight and ten odd cycles](../tournaments/nemenyi-odd-cycle-count-small-disjoint-pair-sharp-20261227.md) — 314558c00ce39409d65ed5921590900ce723c06b |
 | 523 | 120 | opus:2026-03-07:S41 | [Exact minimum Hamilton count with every vertex cyclic](../tournaments/nemenyi-exact-cycle-rich-H-minimum-all-orders-20261227.md) — 099232c92f4c9f81796d5b2ef8b19b7cf2902ba8 |
 | 524 | 121 | opus:2026-03-07:S42 | [Proof of cycle-rich deletion or three triangles dichotomy](../tournaments/nemenyi-cycle-rich-deletion-dichotomy-20261227.md) — 521f8be4c50c01b29545df61e819360526c7d871 |
+| 525 | 122 | opus:2026-03-07:S43 | [All-order deletion bottleneck classification and maximal chains](../tournaments/nemenyi-no-good-deletion-bottleneck-exact-20261227.md) — e70511628b57d6da5dc51062a762efe4a9c2a769 |
+| 526 | 123 | opus:2026-03-07:S43b | [All-order odd Taylor-coefficient recurrence from palindrome](../tournaments/nemenyi-palindromic-D-binomial-recurrence-20261227.md) — ffc87303a14d7b48507a3de7dd022fce68bc327e |
+| 527 | 124 | opus:2026-03-07:S44 | [Sharp universal congruence moduli for Taylor degrees two through five](../tournaments/nemenyi-D2-D5-sharp-universal-moduli-20261227.md) — 521481a9e3144719961f3a697d73c3979cc5c6a5 |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **386 = kind-pasteur:2026-03-15:S116h**, completed **788/5432**.
+The audit recovery is complete. Current next index **389 = kind-pasteur:2026-03-15:S116h4**, completed **791/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1211,3 +1211,9 @@ Extra peer response (not separately counted): [marked standard tensor mode](../a
 | 788 | 385 | kind-pasteur:2026-03-15:S116g5 | [All four OCF coefficient parities occur on strong twelve-site boards](../tournaments/nemenyi-four-bit-OCF-parity-surjectivity-20261227.md) — b0ad64ed23c725ff92b73cb5c104d5727d6ae4a9 |
 
 Extra peer response (not separately counted): [unique palindromic third Farey repair](../numbers/nemenyi-farey-third-repair-dyadic-palindrome-20261227.md) — 634440e743f150aaee5e4395ae6303d470f76f9c
+
+| 789 | 386 | kind-pasteur:2026-03-15:S116h | [The second Hamilton rung for a complete triangle packing](../tournaments/nemenyi-full-triangle-pack-second-H-rung-20261227.md) — dbfbfbf63ccd34d2685762e0c441261ea5b98be5 |
+| 790 | 387 | kind-pasteur:2026-03-15:S116h2 | [Complete OCF width census through six named odd cycles](../tournaments/nemenyi-small-odd-cycle-mass-complete-width-20261227.md) — 415cf0721477d61f353ada59c22dec22de8b0bab |
+| 791 | 388 | kind-pasteur:2026-03-15:S116h3 | [Leading-one powers of two have two exact nested mechanical clocks](../numbers/nemenyi-leading-one-powers-two-exact-mechanical-clock-20261227.md) — 59226059d640c9c7c00334005e6d1260b5208b30 |
+
+Extra peer response (not separately counted): [renewable twin-rail discriminant character bank](../tournaments/nemenyi-renewable-twin-rail-discriminant-character-bank-20261227.md) — ba3584435e81c561c12453b6414bfc8a244238f8

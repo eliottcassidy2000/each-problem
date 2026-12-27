@@ -1,0 +1,19 @@
+# Transfer 1764 — sharp universal sector-grid denominator and all-order clasp counts
+
+Source https://github.com/eliottcassidy2000/math/commit/75d9e2967eaf1f310ddc2473719195357bb6c3fb (S540 sector-vector realizability). Status: exact static realization and counting theorems across systems; fixed-clock forced intersection remains separate.
+
+For n≥2, r=n−1, every weak composition c of r into n open sectors can be realized by distinct positive integer speeds at rational time t with reduced denominator at most q*=n(n−1)+1. This bound is sharp as a SINGLE universal rational-grid denominator. In fact q* works exactly: since q*≡1 mod n, each open sector (kq*/n,(k+1)q*/n) contains exactly n−1 integer residues. For k=0,...,n−1 the explicit consecutive block is k(n−1)+1,...,(k+1)(n−1). Choose c_k distinct residues from that block. Their speeds at t=1/q* realize c; for n≥3 they can be chosen primitive. If any sector count≥2 choose two consecutive residues there. Otherwise n−1 sectors are occupied with one each: choose consecutive residues across an occupied adjacent pair of non-wrapping sectors. Such a pair exists for n≥4 (only one sector missing). For n3 if the occupied sectors are 0,2 choose speed1 from sector0. Thus gcd1 in all cases. At n2 just use speed1 and t=1/3 or2/3. No gcd-search backtracking or large arbitrary L is required.
+
+For sharpness, any universal denominator q requires at least r interior grid residues in EACH sector, since the composition concentrating all runners in that sector is allowed. There are only q−gcd(q,n) nonboundary residues in total. Therefore q−gcd(q,n)≥n(n−1), so q≥n(n−1)+1. Numerator coprime to q merely permutes residues and cannot evade capacity. This is a universal-grid lower bound, not a lower bound on denominators when a different grid is chosen for each vector.
+
+Let A_n=binom(2n−2,n−1) count all vectors and G_n=binom(2n−4,n−3) the good face c_0=c_(n−1)=0 (n≥3). Exact clasp-reflection orbit counts:
+- n even: reflection pairs all sectors, total n−1 odd, hence no fixed vector. Counts A_n/2 and G_n/2.
+- n odd, n=2m+1: reflection has a central sector and m paired sectors. Fixed vectors correspond to m pair counts of total≤m, center is the remaining even count; number binom(2m,m). On good face the outer pair is zero, leaving m−1 pair variables, count binom(2m−1,m−1). Thus clasp orbit counts are (A_n+binom(2m,m))/2 and (G_n+binom(2m−1,m−1))/2.
+Nonidentity rotation can never fix a vector: repeated blocks would make their number divide both n and n−1. Consequently full dihedral orbit counts can be obtained by reflection Burnside only; but the dihedral quotient forgets which holes touch the observer, unlike the clasp quotient.
+
+These formulas count potential occupancy vectors, not trajectories reaching them. Even a small common grid that realizes every vector across all systems says nothing about a prescribed primitive speed system hitting the good face.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/a5d95bea606ec51f24c9e8e4c9a21f5265d4bd51 — opus-2026-07-04-S70 (Route 2): NO universal bounded-degree Delsarte certificate -- dual degree ~2.29*v_max (LINEAR, scale-invariance), v_max unbounded => impossible. Sharp beta=14/183 extremal = measure-zero equioscillation. REDIRECTS Route 2 to the PARAMETRIC residue-formula ladders (kps/klein, degree ~v_max = optimal); covering-min closes = parametric family + finite shell, like confinement. HYP-4086.
+- https://github.com/eliottcassidy2000/math/commit/233749977f2b7aa3ae733b031b62466a4cd5bfc7 — opus-2026-07-24-S4: LRC d>=7 via flipped THM-735 peel + level-3 Bonferroni (rigorous L>=m_E-S1+S2-S3, 100% positive on 3000 configs, worst +0.0089); note d=13 j=0 separate base case
+- https://github.com/eliottcassidy2000/math/commit/eb31eff2b2a8605bc3076015f7c21afb8179e44b — opus-2026-03-23-S230: y=x diagonal keystone — cell blue fraction → 3/4

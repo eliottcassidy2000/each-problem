@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **137 = kind-pasteur:2026-03-08:S43**, completed **539/5432**.
+The audit recovery is complete. Current next index **140 = opus:2026-03-08:S40**, completed **542/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -948,3 +948,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 537 | 134 | kind-pasteur:2026-03-08:S40 | [S40: exact Pfaffian factorization by odd module slots](../tournaments/nemenyi-kps-s40-pfaffian-substitution-parity-20261227.md) — fe481dc0c23236c5af78340627bbf6538ba57f23 |
 | 538 | 135 | kind-pasteur:2026-03-08:S41 | [S41: exact arc-flip path-count grading and first ratio failure](../tournaments/nemenyi-kps-s41-path-ratio-first-failure-20261227.md) — 6b858dbae27bd2c157c91d80167bc65f8a76d52d |
 | 539 | 136 | kind-pasteur:2026-03-08:s42 | [S42: exact rectangle cone and a seven-site obstruction to symmetric cone](../tournaments/nemenyi-kps-s42-double-cone-rectangle-and-hexagon-obstruction-20261227.md) — 225102ae4d44c5455f60b7935763c0c5f039c764 |
+| 540 | 137 | kind-pasteur:2026-03-08:S43 | [S43: ordinal join H2 vanishing with correct relative exact sequence](../tournaments/nemenyi-kps-s43-ordinal-join-h2-zero-and-les-audit-20261227.md) — 1a96242167912fc3d19dd00fc40ca03db4163276 |
+| 541 | 138 | kind-pasteur:2026-03-08:S43f | [S43f: cyclic quotient with arbitrary fibers has circle homology in regular GLMY](../tournaments/nemenyi-kps-s43f-regular-path-cycle-substitution-homology-20261227.md) — 78c81bb095436d47b3bf4fa6664550318b4e3671 |
+| 542 | 139 | opus:2026-03-08:S39 | [Opus S39: integral root blocks force Euler and character congruences](../tournaments/nemenyi-opus-s39-free-rotation-euler-representation-20261227.md) — e962ccdd9866527934a104d6a7072163f2e48583 |

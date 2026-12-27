@@ -875,3 +875,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 429/5415 · index5074 · main S221 · ed0b6435fdc316c05ccac601de23cde344ee00d9 · uniform joint law of actual single-arc gap-pair counts mod every fixed odd q, finite permutation group mixing and independent macroscopic reversal, 191616 transitions. Slack1798336064.864769. Next index5075 main S222.
 
 - 430/5415 · index5075 · main S222 · cb523f7f14c24fcfbee8c128d644c9fff7d32afe · all-order common-cut strict diagonal anchoring, matching lower certificate and exact fan difference, named monotone embedding iff common cut, 630 cut +106 fan checks. Slack1798336174.849019. Next index5076 main S223.
+
+- 431/5415 · index5076 · main S223 · 53f8273ecfab189dfa642fff281c93f1fb5e2cef · exact signed dyadic square-sum infinite forest, four-edge arms and prime matching criterion, 32385 pair checks. Slack1798337274.420779. Next index5077 main S224.

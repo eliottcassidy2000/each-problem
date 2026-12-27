@@ -110,3 +110,14 @@ console.log(checks);
 ```
 
 This theorem computes mod-two Betti numbers of the given named carrier, not a general integral torsion decomposition or cup-product-ring presentation. The homogeneous chain change should not be assumed to preserve a particular cellular cup product. The obstruction at the bad prime is handled by explicit substitution and link incidence maps, not by odd/even averaging.
+
+## Integral reconstruction on torsion-free-link carriers
+
+If every K-link has torsion-free integral homology, the integral link splitting for X in the odd-character note implies H_i(X;Z) is torsion-free, and double-cover transfer forces every quotient torsion class to have order at most two. Thus the present exact mod2 pivots and the previous rational even-link formula now recover the **entire integral homology group** of Q in this restricted case.
+
+Write r_i=dim_Q H_i(Q;Q), b_i=dim_F2 H_i(Q;F2), and t_i for the number of Z/2 summands in H_i(Q;Z), with t_-1=0. The universal coefficient theorem gives b_i=r_i+t_i+t_(i-1), so
+```
+t_i=b_i-r_i-t_(i-1)
+H_i(Q;Z) = Z^r_i direct sum (Z/2)^t_i.
+```
+This applies in particular to the forest conflict graphs covered by the earlier link-torsion-free proof. Without the link hypothesis mod2 and rational Betti numbers alone do not distinguish Z/2 from higher two-primary torsion or detect odd torsion; the claim is restricted accordingly.

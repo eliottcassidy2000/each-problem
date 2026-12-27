@@ -865,3 +865,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 424/5415 · index5069 · main S216 · 71f33869e2ef2ee7576516950424729b524d00fd · eleven-context fixed-center bank 36*32^m+d*5^j exact dyadic-ternary CRT 43/54 coverage, all units and fractions of two nonunit layers, 70434 offsets. Slack1798335105.547009. Next index5070 main S217.
 
 - 425/5415 · index5070 · main S217 · d91b76fe597a1891698edd2360b28e03566957b2 · exact reversal defect mean n/8+2^(-n-2), Walsh variance7n/192+O(1), atypical recipe target count o(X), 65534 words. Slack1798335209.116189. Next index5071 main S218.
+
+- 426/5415 · index5071 · main S218 · 84d47e6c030fe5cf389e0ec7d0e2ddc9e5c20dc1 · exact higher q-power totient preimage polynomial, Fermat-mask count plateau iff exactly5, elementary reserve singleton target divisor910224, 116 exhaustive fibers. Slack1798335534.494009. Next index5072 main S219.

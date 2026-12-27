@@ -977,3 +977,5 @@ October23 S32 complete (4860), [irrational-rotation degree-count asymptotic](htt
 - 489/5415 · index5134 · main S277 · 857f47ecb16a51df2ff1896177595835197518a0 · minimum positive Burnside sector log2 mass n/2−L²/2+L log2 L+O(L), coprime prime bank and exact all-order rounding obstruction. Slack1798350021.396699. Next index5135 main S278.
 
 - 490/5415 · index5135 · main S278 · c583dafeda798a106623581df398a1690fe088a2 · fixed-degree divisibility gas marked endpoints polynomial recurrence, 200 exact checks; complexity O_k(n^(2k+3)) plain and O_k(n^(2k+4)) resummed. Slack1798350122.823789. Next index5136 main S279.
+
+- 491/5415 · index5136 · main S279 · f670efef59479ef9cd021326010e3a452b270cd3 · ground-state degree-four cutoff 4m+s(m), period210 for m>=29; 53 charts, 3465 residues, 6989 small visits. S279 independently already has marked-graph theorem (490 a replay). Slack1798350322.677729. Next index5137 main S280.

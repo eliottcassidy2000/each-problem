@@ -1,0 +1,25 @@
+# Sharp factorial divisor for arbitrary marked source grafts
+2026-12-27.
+
+Let A be any tournament with a partition into nonempty R,C, not necessarily transitive internally or oriented uniformly across the partition. Let B be any nonempty tournament. Form the graft by putting every cross arc B->R and C->B. A full directed Hamilton path has l>=1 maximal nonempty B runs. Define F_B(l) to be the number of ordered spanning covers of B by l nonempty directed paths. Define G_A(l) as the number of ways to partition A into the alternating A-run slots, where the l-1 internal slots are nonempty paths starting in R and ending in C, an optional initial slot ends in C, and an optional terminal slot starts in R. A slot's vertices and directed path order are retained. Then the contribution of exactly l B runs is G_A(l) F_B(l); internal and optional slots concatenate uniquely because cross arcs have the specified uniform directions.
+
+**Theorem (arbitrary source).** For every A,B and l, the l-run contribution is divisible by
+l! (l-1)!.
+This is the exact greatest universal divisor, even restricting to strong grafts. The square on (l-1)! from the separated transitive case is NOT universal under arbitrary cross orientations.
+
+Proof. The symmetric group on the l named B-run slots freely permutes the ordered paths of any B cover, so l!|F_B(l). Independently the l-1 internal A slots carry paths with the same endpoint types R->C; permuting those whole paths preserves validity and is a free action (nonempty disjoint vertex sets). For any fixed choices of optional initial/final slots, (l-1)! divides their internal run count, hence divides G_A(l). This uses no internal transitivity or order of edges within R,C.
+
+For sharpness at l>=2 take |R|=|C|=l-1 and |B|=l. Choose the cross arcs R->C to be exactly a single perfect matching; orient every other cross arc C->R and orient internal shores arbitrarily. Every internal A path consumes at least two vertices, one from each shore, so all A vertices are used by the l-1 internal slots. No initial or terminal optional A slots appear. Each internal path is precisely one directed matching edge. The unique matching admits (l-1)! orders. Each B run is a singleton with l! orders, for contribution exactly l!(l-1)!. The graft is strong: B reaches all R, each R reaches its matched C, and C reaches B. For l=1 the divisor is 1, achieved in the strong transitive-three-cycle graft of one R,one C,one B vertex? That particular graft has three Hamilton paths (all with one B run), not 1, but the universal gcd is 1, since sources with one R and one C give contribution3, while one R and two C with transitive separated order give contribution5 for singleton B. Thus gcd(3,5)=1. Both examples are strong.
+
+**Exact top formula with arbitrary bipartite contact.** When |R|=|C|=l-1, the above counting argument gives
+G_A(l)=(l-1)! perm(M),
+M_ij=1 iff R_i->C_j.
+No within-shore orientation affects this top coefficient. Uniform R->C gives perm(M)=(l-1)! and recovers the earlier squared-factorial top mode; matching-only gives perm(M)=1. Thus the lost factorial is precisely a perfect-matching permanent, not a generic failure of nontransitive local path counting.
+
+**Separated but nontransitive shore refinement.** If all R->C arcs are present, while R and C themselves are arbitrary tournaments, every internal A path consists of one R-directed run then one C-directed run, because it cannot return from C to R inside A. Let F_R(k),F_C(k) count ordered nonempty path covers, with F(0)=1 for empty shore and 0 otherwise. For fixed optional initial/final flags i,j in {0,1}, the counting coefficient is
+[F_R(l-1+j)+i F_R(l+j)] [F_C(l-1+i)+j F_C(l+i)].
+Here each mandatory shore-slot takes a path, and the additional optional shore-slot is either empty or occupied. Sum over i,j. Each bracket's terms have path counts >=l-1 and hence factorial divisor (l-1)!, so the stronger l!((l-1)!)^2 survives with completely arbitrary WITHIN-shore orientations. Transitivity only made F_R(k)=k! Stirling(|R|,k) explicit; the factorial tariff is really from independent ordering of the shore runs.
+
+Similarly for the cyclic three-shore construction A->B->C->A with arbitrary internal tournaments, a fixed run-profile with positive run counts a,b,c contributes product a! b! c! times its fixed number of admissible color orders (3 if all equal, otherwise 1 for the usual consecutive cyclic profile). This is sharp per profile by taking shore sizes equal to the respective run counts, hence every run singleton; their internal tournaments can be nontransitive. One must distinguish this per-profile divisor from the gcd of a sum of different profiles.
+
+Modulo p^q the arbitrary marked graft discards every l mode with v_p(l!)+v_p((l-1)!)>=q uniformly; the separated orientation permits the stronger coefficient 2 on the second valuation. Neither is a modular occupancy claim or a full Chan–Pak compiler.

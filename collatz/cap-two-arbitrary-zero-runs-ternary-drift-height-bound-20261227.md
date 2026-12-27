@@ -1,0 +1,28 @@
+# Ternary drift/height bound for odd-run cap two, with arbitrary zero runs
+2026-12-27.
+
+Assume a nonrepeating positive shortcut Collatz tail in which every complete odd run has length r_i in {1,2}. Do NOT assume a coast-free tail: the preceding zero-run z_i can be any positive integer. We prove a stronger conditional height tariff than the unrestricted entropy estimate while weakening the assumption of the previous three-letter coast-free theorem.
+
+Let M(T) be the running record over T shortcut steps in this tail. For any fixed theta>0 define
+A=(3/2)^theta/(2^theta-1), B=(9/4)^theta/(2^theta-1),
+rho=(A+sqrt(A^2+4B))/2.
+For theta=87/20=4.35, rho=1.48381294606...>1 and gamma=ln3/ln rho=2.78400982986....
+
+**Theorem.** Under the stated cap, M(T)>=c T^gamma (log T)^(gamma/2) for all sufficiently large T, with a positive constant. No coast constraint, independence assumption, or existence of such a nonrepeating tail is asserted.
+
+Proof.
+1. Mark complete block boundaries just after odd steps, x_i even and x_i≡2 mod3, y_i=x_i+1. A block with z>=1 zeros then r=1 or2 ones acts by
+y'=3^r(y+2^z-1)/2^(z+r),
+with logarithmic affine slope lambda(z,r)=r ln(3/2)-z ln2. On 3Z_3 its image is a cylinder of depth r+1 (all denominators are 3-adic units). Composition along a word of total odd cost R maps 3Z_3 into a single cylinder of depth R+1. Unlike the coast-free three-letter alphabet these images need NOT be disjoint across named words; we use only an upper bound summing their counts. For any word of odd cost R>=k=floor(log_3(M+1)), its cylinder contains at most a constant number of positive representatives y<=M+1. Since the actual physical boundaries are distinct, at most that many have that particular named past.
+
+2. Let J be the number of complete blocks in a considered record prefix. Exact log telescoping gives sum_{i<=J} lambda_i>=-O(log(J+2)): the positive correction for a block is ln(1+(2^z-1)/y)<1/u, where u=x/2^z is its actual first odd state, and all those u are distinct positive integers. Thus their reciprocal sum is bounded by a harmonic sum. The initial log y contributes a fixed constant. Each lambda_i has bounded positive part (r<=2), so sum|lambda_i|=O(J+log J) and total zero count sum z_i=O(J+log J). On a polynomial-height subsequence M(T)<=T^D with any fixed D, each z_i<=log_2 M=O(log T), and completed J is Omega(T): the incomplete terminal run adds at most O(log M+1) steps and the completed blocks have total length O(J+log J). Superpolynomial heights automatically satisfy the target bound, so it suffices to prove it in this regime.
+
+3. Set k=floor(log_3(M+1)). For each boundary j whose past reaches odd cost k, stop backwards at the first word with cumulative odd cost >=k, so R=k or k+1. Let d_j be its total real drift (sum lambda). Weight boundary j by r_j in {1,2}, its incoming odd count. In the weighted sum of d_j, each interior earlier block i is charged k+O(1): it belongs precisely to the endpoints for which later accumulated odd cost q_j-q_i<k, where q_j=sum_{h<=j}r_h; the sum of endpoint weights in this interval is k+O(1). Initial and final incomplete margins affect O(k) blocks with individual |lambda|=O(log M), hence cost O(k^2 log M). Using sum|lambda|=O(J) and sum lambda>=-O(log J) gives sum_j r_j d_j >=-O(J+k log J+k^2 log M) >=-C J. There are J-O(k) endpoints, so for a fixed sufficiently large constant C0 the total positive-part charge sum_j r_j(d_j+C0)_+ is >=c J.
+
+4. Count possible named stopped words by tilted weight exp(theta d). For odd cost R, summing over z>=1 within each block gives A for r=1 and B for r=2, precisely the constants stated above. The exact-cost partition function satisfies W_R=A W_(R-1)+B W_(R-2), W_0=1,W_negative=0, so W_R=O(rho^R). At fixed cost R, d=R ln(3/2)-Z ln2 where Z is total zero count, an integer. Under tilted weighting and conditional on the odd-cost sequence of m blocks, the zero counts are independent geometric variables on 1,2,... with parameter 1-2^(-theta). Since r<=2, m>=R/2. Their total has maximum point probability O_theta(1/sqrt(R)): write each z-1=2U+E, where E is a Bernoulli with probability q/(1+q), q=2^-theta, independent of U (direct factorization of geometric mass); conditional on all U the E sum is a binomial with m trials, whose point masses are O_theta(m^-1/2). Thus the total tilted weight at each single drift lattice point is <=C rho^R/sqrt(R). Multiplying back by exp(-theta d) and summing (d+C0)_+ over d>=-C0 gives <=C' rho^R/sqrt(R), since these lattice points have spacing ln2 and the positive exponential tail is summable uniformly in its phase. The same estimate holds summed over R=k,k+1.
+
+5. Each named word can supply only O(1) actual charged boundaries by step 1, and r_j<=2. By the charge lower bound in step 3,
+J<=C rho^k/sqrt(k).
+Since k<=log_3(M+1), and k is Omega(log J) (J distinct states), rearrange to M+1>=c J^gamma (log J)^(gamma/2), and hence the same with T by step 2. For a completely uniform all-T statement, simply split at M(T)>T^D with D>gamma (automatic) versus the polynomial regime just proved.
+
+The only ternary property used here is depth of each named affine prefix, not disjointness. This is why the coast-free condition may be dropped at the cost of the slightly weaker exponent 2.7840 versus the approximately 2.8399 three-letter coast-free bank. Establishing that actual ordinary trajectories eventually satisfy the cap, in particular excluding arbitrarily long odd runs on hypothetical escaping tails, remains a separate unsolved problem.

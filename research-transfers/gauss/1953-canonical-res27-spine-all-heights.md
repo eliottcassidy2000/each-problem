@@ -1,0 +1,122 @@
+# Transfer 1953 — canonical n14 nine-unit spine: ALL HEIGHTS
+
+Source https://github.com/eliottcassidy2000/math/commit/2898fd35689124e156ad8795512310d1f248ed31 (Codex S609 / HYP-2165). Earlier bounded slack scans through 81 are extended to unbounded slack heights for the fixed canonical spine.
+
+Theorem (exact finite certificate with analytic unbounded tail). Let U={1,2,4,5,7,8,10,11,13}. For ANY four distinct positive multiples of 3 appended to U, the resulting primitive 13-speed bank has clearance at least 1/14. The only tight cases in this family are AP {1,...,13} and V*={1,...,11,13,24}. All other choices give strict clearance, without any height bound. This does not replace arbitrary unit-shell representatives.
+
+Fold y=3t mod1. Let G be the image under folding of the closed U-good time set. Then the four appended speeds 3w_i are good iff ||w_i y||≥1/14, and a point in G supplies a physical lift satisfying U. Exact interval sweep over the signed U endpoints and fold clipping gives G as the following merged rational intervals, including isolated points:
+[["0/1","1/14"],["3/14","3/14"],["17/70","25/98"],["31/98","5/14"],["73/154","81/154"],["9/14","67/98"],["73/98","53/70"],["11/14","11/14"],["13/14","1/1"]]
+Each endpoint is retained because the target is closed; no reliance on a sampling grid. The projection of a finite closed union is closed. A positive-length good subset of the projected set implies positive physical safe measure: the folding map has three affine inverse branches and the original safe set is a finite union of intervals/points.
+
+Tail lemma. β=1/7 is the danger fraction. If an available good set has a circular interval of length ℓ>0 and r distinct positive remaining speeds are all ≥T, their total bad measure on the interval is at most rβℓ+β(1−β) sum_{j=0}^{r−1}1/(T+j). This follows by writing each periodic danger indicator as its mean plus an antiderivative of range β(1−β)/w. If r≥2 and ℓ > β(1−β)/(1−rβ) sum 1/(T+j), strict extension is guaranteed. For r=1 use sharper ℓ>β/T: a connected interval longer than the largest individual cap cannot be contained in it. These also imply strict witness since boundary equalities are finite. For every node with positive interval and r≤4, the tail threshold T exists.
+
+Exact recursion: sort w1<...<w4. At state (G,J), J the prefix of selected normalized speeds, compute ℓ=largest circular component of G (merge the first and last intervals across zero), r=4−|J|. Find the least T≥last(J)+1 satisfying the above strict inequality. All remaining choices with next speed≥T are now certified strict; enumerate only the finite integers last+1,...,T−1 and intersect G with closed stripe intervals [(14j+1)/(14w),(14j+13)/(14w)] for j=0,...,w−1. At final depth classify positive intervals vs isolated points vs empty. All fractions use exact integer comparison and gcd normalization.
+
+Full executed tree: numbers of nodes at depths 0,...,4 = 1, 6, 45, 46, 46; largest enumerated normalized speed by depth = 6, 14, 23, 23; 46 leaves, 98 internal tail certificates; 0 empty leaves. Exactly two zero-measure closed leaves [[[1,2,3,4],[["1/14","1/14"],["3/14","3/14"],["5/14","5/14"],["9/14","9/14"],["11/14","11/14"],["13/14","13/14"]]],[[1,2,3,8],[["1/14","1/14"],["3/14","3/14"],["5/14","5/14"],["9/14","9/14"],["11/14","11/14"],["13/14","13/14"]]]]. They correspond to appended speeds (3,6,9,12) and (3,6,9,24). Every internal node has positive interval. The two isolated normalized sets lift to actual U-safe times by the definition of G, so both are genuine tight; all omitted tails were proved strict, not extrapolated. The entire infinite branch is exhausted by this recursion.
+
+Replay ledger of all nonterminal nodes (prefix, exact largest interval ℓ, threshold T, exact upper tariff at T; every tariff <ℓ):
+[[],"1/7",7,"1207/8820"]
+[[1],"4/77",12,"253/5096"]
+[[1,2],"2/49",8,"17/420"]
+[[1,2,3],"3/245",12,"1/84"]
+[[1,2,4],"2/49",5,"1/35"]
+[[1,2,5],"2/49",6,"1/42"]
+[[1,2,6],"3/245",12,"1/84"]
+[[1,2,7],"2/49",8,"1/56"]
+[[1,3],"4/77",7,"9/196"]
+[[1,3,4],"5/616",18,"1/126"]
+[[1,3,5],"4/77",6,"1/42"]
+[[1,3,6],"13/924",11,"1/77"]
+[[1,4],"2/49",8,"17/420"]
+[[1,4,5],"2/49",6,"1/42"]
+[[1,4,6],"1/84",13,"1/91"]
+[[1,4,7],"2/49",8,"1/56"]
+[[1,5],"4/77",7,"9/196"]
+[[1,5,6],"13/924",11,"1/77"]
+[[1,6],"13/924",24,"7/500"]
+[[1,6,7],"13/924",11,"1/77"]
+[[1,6,8],"13/924",11,"1/77"]
+[[1,6,9],"13/924",11,"1/77"]
+[[1,6,10],"13/924",11,"1/77"]
+[[1,6,11],"13/924",12,"1/84"]
+[[1,6,12],"13/924",13,"1/91"]
+[[1,6,13],"13/924",14,"1/98"]
+[[1,6,14],"13/924",15,"1/105"]
+[[1,6,15],"13/924",16,"1/112"]
+[[1,6,16],"13/924",17,"1/119"]
+[[1,6,17],"19/1428",18,"1/126"]
+[[1,6,18],"13/924",19,"1/133"]
+[[1,6,19],"3/245",20,"1/140"]
+[[1,6,20],"13/924",21,"1/147"]
+[[1,6,21],"3/245",22,"1/154"]
+[[1,6,22],"13/924",23,"1/161"]
+[[1,6,23],"3/245",24,"1/168"]
+[[1,7],"4/77",8,"17/420"]
+[[1,8],"2/49",9,"19/525"]
+[[1,9],"4/77",10,"9/275"]
+[[1,10],"2/49",11,"23/770"]
+[[1,11],"4/77",12,"5/182"]
+[[2],"2/49",15,"767/19040"]
+[[2,3],"1/28",10,"9/275"]
+[[2,3,4],"1/28",5,"1/35"]
+[[2,3,5],"1/28",6,"1/42"]
+[[2,3,6],"1/28",7,"1/49"]
+[[2,3,7],"1/28",8,"1/56"]
+[[2,3,8],"1/28",9,"1/63"]
+[[2,3,9],"1/28",10,"1/70"]
+[[2,4],"2/49",8,"17/420"]
+[[2,4,5],"2/49",6,"1/42"]
+[[2,4,6],"1/28",7,"1/49"]
+[[2,4,7],"2/49",8,"1/56"]
+[[2,5],"2/49",8,"17/420"]
+[[2,5,6],"1/28",7,"1/49"]
+[[2,5,7],"2/49",8,"1/56"]
+[[2,6],"1/28",10,"9/275"]
+[[2,6,7],"1/28",8,"1/56"]
+[[2,6,8],"1/28",9,"1/63"]
+[[2,6,9],"1/28",10,"1/70"]
+[[2,7],"2/49",8,"17/420"]
+[[2,8],"2/49",9,"19/525"]
+[[2,9],"1/28",10,"9/275"]
+[[2,10],"2/49",11,"23/770"]
+[[2,11],"2/49",12,"5/182"]
+[[2,12],"1/28",13,"81/3185"]
+[[2,13],"2/49",14,"29/1225"]
+[[2,14],"1/28",15,"31/1400"]
+[[3],"4/77",12,"253/5096"]
+[[3,4],"1/21",7,"9/196"]
+[[3,4,5],"1/21",6,"1/42"]
+[[3,4,6],"1/21",7,"1/49"]
+[[3,5],"4/77",7,"9/196"]
+[[3,5,6],"1/21",7,"1/49"]
+[[3,6],"1/21",7,"9/196"]
+[[3,7],"4/77",8,"17/420"]
+[[3,8],"1/21",9,"19/525"]
+[[3,9],"4/77",10,"9/275"]
+[[3,10],"1/21",11,"23/770"]
+[[3,11],"4/77",12,"5/182"]
+[[4],"3/56",12,"253/5096"]
+[[4,5],"3/56",6,"13/245"]
+[[4,6],"3/56",7,"9/196"]
+[[4,7],"3/56",8,"17/420"]
+[[4,8],"3/56",9,"19/525"]
+[[4,9],"3/56",10,"9/275"]
+[[4,10],"3/56",11,"23/770"]
+[[4,11],"3/56",12,"5/182"]
+[[5],"2/35",11,"431/8008"]
+[[5,6],"2/35",7,"9/196"]
+[[5,7],"2/35",8,"17/420"]
+[[5,8],"2/35",9,"19/525"]
+[[5,9],"2/35",10,"9/275"]
+[[5,10],"2/35",11,"23/770"]
+[[6],"5/84",10,"181/3080"]
+[[6,7],"5/84",8,"17/420"]
+[[6,8],"5/84",9,"19/525"]
+[[6,9],"5/84",10,"9/275"]
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/60df94cd4130c6106a2b8072ff4113ece75669da — opus-2026-04-05-S29: session close — spectral gap theorem, phase diagram, universal formulas
+- https://github.com/eliottcassidy2000/math/commit/fe62f3b64f480a5943ae0cd39ea996aa01dfccee — codex-2026-06-01-S516: prove LRC source-gap criterion
+- https://github.com/eliottcassidy2000/math/commit/923e3a2b463cdacd5db70c1cde83e8ca2d5141f5 — mac-mini-2026-06-17-S2: LRC regions/sections reframe -> THM-524 binding-pair reduction (PROVED sawtooth-envelope lemma): the lonely gap is a pairwise SWITCH, 13 runners -> ~78 pair-crossings (polynomial); regions=on-grid q-witness (SDR strictly stronger, blind off-grid); complement=reversal exact tournament bridge, overtaking tournament trivial (Redei link dead); covering hard core M=7m/(84m+5). HYP-2571, T839, reflection
+
+The phase-diagram/majority tension, source-gap criterion and binding-pair reduction motivate isolating the literal physical carrier first. Here nine fixed names make the infinity of slack heights collapse to a 98-node tail tree, rather than assuming that the quotient residue fixes all lifted witnesses.

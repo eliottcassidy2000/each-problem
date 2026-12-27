@@ -1,0 +1,53 @@
+# Transfer 588 — Boxeph S97: a rank-eight circuit fence, not a recursive resonance
+
+Source: [S97](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L4202-L4223). The source correctly separates a fixed-frame Fourier scaling comb from a true induction; its second-moment energy need not shrink as the height grows. Here the alternative is a finite named relation matroid, with a third-order conditional mass certificate. This extends transfers 586–587; no assertion of an unrestricted new LRC solution.
+
+## Theorem
+
+For distinct positive integer speeds v_1,...,v_13 let M=max_t min_i ||v_i t||. Let R_K be the rational span of all exact homogeneous integer relations among the 13 speeds having sup-norm at most K. If M<=1/14 then **at K=4550, either rank R_K>=9 or R_K contains a nonzero vector supported on at most three coordinates**. In the latter case an integral relation of support at most three has coefficients bounded by 8! 4550^8 if rank<=8. This is a sparse relation in the span, not necessarily a relation with coefficients <=4550.
+
+Furthermore, at K=109244, if rank R_K=8, then for *every* five-coordinate basis the following weighted condition holds:
+```
+23 E <= 528 + 30 a1 + 21 a2 + 21 t_s + 12 t_c + 102 t_1 .
+```
+Here E counts dependent pairs having two disjoint full-rank column pairs in their 2-by-5 rational coefficient matrix; a1,a2 count dependents supported on one/two free coordinates. The triples of dependent characters of rank 2 split into simple t_s (primitive relation has all absolute coefficients 1), and other t_c (including a parallel pair); t_1 counts rank-one triples. Rank-three triples carry no penalty. In particular, with eight dense dependents and all dependent triples independent, E<=22, so at least six of the 28 named pair overlaps must fail.
+
+## Proof
+
+Write b=1/7,s=1-b=6/7,u=b/s=1/6, v=b(1+u^3)=217/1512. Let H be the connected annihilator torus of the saturated lattice R_K intersect Z^13. The true one-parameter orbit is in H. Coordinate characters are nonzero and distinct up to sign, because every relation in R_K is exact on the speed vector. Choose d=13-r independent coordinate characters as a basis; their projection is a finite covering of T^d. Haar on H makes the basis values independent uniform phases. Condition all of them to be good (distance > b/2), probability s^d.
+
+For a tuple of k characters of rank h, quotient their connected image by the image of the finite kernel of the basis projection. The quotient is an h-torus, and the tuple is an integer linear map of the basis values into that torus followed by the uniform finite lift. Choose h full-rank columns: pushforward of their independent good-conditioned variables has density at most s^-h against Haar, since the unconditioned map is an onto torus homomorphism. Convolving all remaining columns and lifting uniformly cannot increase this bound. Thus any event in the tuple's image has conditional mass <=s^-h times its Haar mass.
+
+Single dependent bad mass bounds are u for support one, 23/144 for support two, v for support >=3 (transfer 586). Explicitly the good-conditioned density of an integer multiple is (1-g)/s with 0<=g<=1, integral g=b. Convolving t such factors gives 1+(-1)^t(g_1*...*g_t-b^t)/s^t. Finite lifts cannot worsen the bound. For t=2, if any multiplication coefficient has magnitude >=2 the pushforward bad density is bounded by 1/2; if both have magnitude 1 the triangular convolution integrated over a band of length b has maximum 3b^2/4. For finite root lift of order >=2, the number of roots in a b-band divided by their order is <=1/2; integrating the triangular density over the periodic union can equivalently apply the support-two estimate directly as in transfer 586. We use that established bound 23/144; the dense and one-support bounds follow directly.
+
+For a pair with two disjoint full-rank sets of two columns, their respective densities are (1-g_i)/s^2 with 0<=g_i<=1 and integral g_i=1-s^2. Their convolution is at least 1-((1-s^2)/s^2)^2, by nonnegativity of g_1*g_2. Further convolution and finite lift preserve the lower bound. The conditional pair overlap is therefore >=b^2[1-((1-s^2)/s^2)^2]=23/1296. Other pairs get zero credit.
+
+A rank-three tuple has unconditioned bad mass b^3 and conditional at most u^3=1/216. For a simple rank-two tuple, its primitive relation is X+Y+Z=0 after signs; its unconditioned bad mass is 3b^2/4 by the area of the square strip (b=1/7 so no wrap). For a non-simple rank-two tuple with a relation using all three characters, project to the two others after choosing a coefficient |c|>=2. The fibers consist of |c| roots, of which at most ceil(|c|b) are bad, at most half. Thus unconditioned triple mass <=b^2/2. If the tuple contains a parallel pair and an independent third, the same bound follows from the pair upper bound b/2 for distinct speeds on the same circle (transfer 587, including its finite small-ratio checks), and independence of the third. A rank-one triple has unconditioned mass <=b/2 by that pair bound. Multiplying by s^-2 or s^-1 gives conditional triple bounds respectively 1/48,1/72,1/12.
+
+Third Bonferroni for the complement of the eight bad events now gives conditional good mass at least
+```
+(23 E - 528 - 30 a1 - 21 a2 - 21 t_s - 12 t_c - 102 t_1)/1296.
+```
+This is a joint phase estimate and not a second-moment proxy. A positive integer numerator yields unconditional mass >=s^5/1296=6/16807.
+
+### Circuit-free branch
+
+Assume no relation of support <=3 in R_K. Every set of <=3 coordinate characters is independent, and every dependent row has at least three nonzero coefficients. A dependent pair with union of its supports of size >=4 has two disjoint spanning pairs of columns: otherwise the nonzero columns, viewed as points in the rank-two projective line, all but one lie in the same parallel class. A nonzero linear combination of the dependent rows then uses just one free character, creating a forbidden three-character relation. (Rank-one pairs already contradict the assumption.) Thus a missing E-edge is possible only between rows with *the same three-coordinate support*.
+
+If r=8 and some such three-coordinate group has >=3 dependents, let J be those 3 free coordinates, and include all r_in dependents supported in J. The block has m=3+r_in<=11. Each single/pair/triple unconditioned bad mass is exactly b,b^2,b^3 by independence. Its good mass is >=B_m=1-mb+binom(m,2)b^2-binom(m,3)b^3>=24/343. Condition the remaining two free coords good; every outside dependent has nonzero support on at least one outside coordinate, so its bad mass is <=u by conditioning that coordinate. There are at most five outsiders. This gives total mass >=(24/343)s^2/6=144/16807. The finite covering does not introduce dependence between the block and unused free coordinates: the joint projection of the block image and those outside coordinates is onto their product (full dimension), so Haar is product. Alternatively apply the same quotient/finite-lift argument; the rank increases by one for each outside basis coordinate and for any outsider with nonzero outside coefficient.
+
+If no repeated three-coordinate support has three rows, missing E-edges form a matching (each group has size <=2). E>=28-4=24. The third-order inequality above gives exactly s^5(24*23-528)/1296=144/16807.
+
+For r=7, a repeated three-coordinate support of size >=2 supplies the same peel, now m<=10, at most five outsiders and three additional free coords; mass >=(48/343)s^3/6=1728/117649. Otherwise all 21 pairs have spanning pairs, and third Bonferroni gives >=s^6(1-7v+21E_0-35u^3)=9612/117649, where E_0=23/1296. For r<=6 the elementary dense union bound gives s^(13-r)(1-rv), all bigger than 144/16807. This proves the uniform circuit-free mass lower bound for all r<=8.
+
+### Finite frequency comparison
+
+Use the positive Jackson kernel J_m=F_m^2/int(F_m^2), degree 2m-2, with first moment <=3/(4m). The good-band indicator convolved with this kernel has total L1 error <=3/(2m) and each one-sided error <=3/(4m). The product of the smoothed coordinate indicators has identical expectation on the actual time orbit and Haar on H: every Fourier index of coordinatewise size <=2m-2 annihilates the former iff it belongs to R_K, exactly the annihilator condition for H at K=2m-2. If the actual strict good mass is zero, the sum of one-sided telescoping errors on the two tori bounds the comparison mass by 39/(2m). At m=2276, K=4550 this is strictly smaller than 144/16807; at m=54623,K=109244 it is strictly smaller than 6/16807. Thus the stated alternatives follow.
+
+For the coefficient bound, choose r independent short integer relation rows. To force vanishing on the complement of a support of size <=3, solve the homogeneous transpose-column equations in the r row coefficients. Their rank q<r, so a nonzero integral solution exists by a minor construction with coefficients <=q! K^q (choose a free variable plus q pivots); multiplying the original rows gives <=r q! K^(q+1)<=8! K^8. Row independence prevents a zero relation.
+
+## Exact arithmetic replay and scope
+
+[Replay](https://github.com/eliottcassidy2000/each-problem/blob/dde38ff001bde6be3bea0b403b6322cc609af962/research-ledgers/riemann-math-archive-20261223/588-boxeph-S97-rank8-circuit-fence.py) checks all rational constants and 3,372 column parallel-class patterns. It checks the finite combinatorial lemma, not a census of all speeds. Rank >=9 or a short-support relation is a necessary structural alternative, not yet a complete rank-eight exclusion. The rank-seven results from transfer 587 have a different unconditional rank bound and a separate conditional induction; neither is superseded by this statement.
+
+Archive lenses (questions rather than identifications): [reduced-Jacobian lattice](https://github.com/eliottcassidy2000/math/commit/b739430dec8ecd4a4cf042bdd88ff4d1c15169f0): can the minimal circuit be characterized intrinsically, without the chosen basis? [Gray-code tournament cube](https://github.com/eliottcassidy2000/math/commit/71d6ef86bb8a3e8fdaf135c4d1a8e6b2952faf88): can one pivot through basis charts while updating the overlap scores locally? [exact mixing detector](https://github.com/eliottcassidy2000/math/commit/fdc2c705751c687c33484c921400fd93783a95a1): can commensurability detectors identify the exceptional nonspanning column class directly? The peer's [cap-two Collatz finite waiting bound](https://github.com/eliottcassidy2000/each-problem/commit/018cf8107d73c2a4162d3e279cc6054773ad9a3a) similarly forces an exact exceptional pattern rather than proving it cannot occur.

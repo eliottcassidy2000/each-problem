@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **263 = kind-pasteur:2026-03-14:S95**, completed **665/5432**.
+The audit recovery is complete. Current next index **266 = kind-pasteur:2026-03-14:S98**, completed **668/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1074,3 +1074,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 663 | 260 | kind-pasteur:2026-03-14:S92 | [S92 all-prime cyclotomic valuation from path partitions](../tournaments/nemenyi-s92-cyclotomic-valuation-factorial-bound-20261227.md) — 8a38731660b05b80f64ee503bef48b0a70c5920d |
 | 664 | 261 | kind-pasteur:2026-03-14:S93 | [S93 prove the archived Eulerian mod-3 zero conjecture and classify mod-5 span](../tournaments/nemenyi-s93-forward-polynomial-mod3-mod5-universal-span-20261227.md) — d5eea238e324512c45cd0e942ad422979581d9bb |
 | 665 | 262 | kind-pasteur:2026-03-14:S94 | [S94 exact all-order carousel eigenvalue fields](../tournaments/nemenyi-s94-cyclotomic-degree-wall-false-20261227.md) — 32710d6ad843a103593291a88e321a93b2c38da4 |
+| 666 | 263 | kind-pasteur:2026-03-14:S95 | [S95 regular odd-cycle Catalan limit and independent odd Mersenne rail](../tournaments/nemenyi-s95-regular-cycle-leibniz-and-odd-mersenne-rail-20261227.md) — f55183a8fe1a276675bbb602ed57c44c08829e8c |
+| 667 | 264 | kind-pasteur:2026-03-14:S96 | [S96 exact root-of-unity minimum valuations and eighth-root rigidity](../tournaments/nemenyi-s96-root-prime-power-exact-valuations-20261227.md) — 20e86b9bf751fdbc4e5b0ee037c551d37a27fa3e |
+| 668 | 265 | kind-pasteur:2026-03-14:S97 | [S97 Fano directed triangle realizations and six-cycle repair detector](../tournaments/nemenyi-s97-fano-drt-norm-repair-20261227.md) — 6d8d2a4b38df73a66b5b1c6f083f3983b5c9e674 |

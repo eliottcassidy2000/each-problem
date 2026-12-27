@@ -1,0 +1,18 @@
+# Transfer 2103 — Pair-apex carry constraints form a signed modular graph
+
+Source: https://github.com/eliottcassidy2000/math/commit/22c580d70f20a35514cd120b183f17fd00bc8d16 (S654). With v_i=r_i+27k_i the apex residue is v_i≡r_i−k_i mod14, and the parity is r_i+k_i. Set x_i=k_i−r_i in Z/14; thus parity(v_i)=x_i mod2.
+
+## Exact graph law
+Given a graph G on the runner names indicating *required* pair sums divisible by 14, assignments of modular carries satisfying every requirement are exactly solutions x_i+x_j=0 on its edges. Let b be its number of bipartite connected components (including isolated vertices), c its number of nonbipartite components. There are 14^b 2^c assignments before fixing parity. A prescribed parity pattern is feasible iff constant on each component, and then exactly 7^b assignments realize it. A pinned apex (v_i divisible by14) forces that component's entire x vector to zero, thus any component with a pinned apex and prescribed odd parity is impossible. Each unpinned bipartite component contributes factor7, each unpinned nonbipartite one contributes factor1 under feasible fixed parities.
+
+Proof: across an edge x_j=−x_i; follow paths from a root. In a bipartite component arbitrary x at root determines all by the two colors. An odd cycle forces x=−x, i.e. x=0 or7. Negation preserves parity mod14; for each fixed parity seven root labels are available in the bipartite case and one in the odd-cycle case. Pinned value zero propagates. The counts follow independently by components.
+
+If the graph must record *exactly* the divisible pairs (not just required edges), it is the disjoint union of two possible cliques (x=0 and7), six possible complete bipartite graphs (x=a and−a, a=1..6), and isolates. Each of the two parities has one self-negative clique and three complementary-pair components; a pair component with an empty shore contributes only isolates. This characterization is both necessary and sufficient for some modular assignment. Once labels are chosen, all compatible positive integer carry representatives exist by adding multiples of14; this does not ensure any floor witness. Note especially that three mutually divisible pair sums force the same x=0 or7 on those three, not three independent carry coordinates.
+
+Replay: enumerated all 14^4=38,416 assignments on four names, accumulated all required-edge masks and all parity patterns. Checked the exact formula for all 64 graphs and 16 parity vectors (1,024 cases). This is congruence structure only, not an LRC floor exclusion.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/486752bee3f21d545f90c9244ae590fd58f577c3 — mac-mini-2026-06-22-S40: message_sent=true
+- https://github.com/eliottcassidy2000/math/commit/447a22411e0a9e0f6c61bc97c9dd6968dfb83621 — mac-mini-2026-06-29-S6: THM-582/HYP-3536 palindromic Ham-path odd index + two-index synthesis (Redei=odd, lonely=even, half-tiling=quotient)
+- https://github.com/eliottcassidy2000/math/commit/f9e1be92c9bc3400c12be3bd0b0ffb7fc46bde50 — mac-mini-2026-06-21-S17: verify kps L7 closed form (HYP-2745) + sharpen L7 tail to exact (20/7)/p (5x tighter, window p<=14, HYP-2750); honest stratum-narrowing; deep-wall workflow launched
+The parity-palindromic index thread separates a fixed involution from arbitrary pair constraints; the L7 tail sharpens a scalar bound after a named atom; the archived session marker reminds that a commitment alone is not a proof. Hadamard's two-ended length guard similarly needs both signed endpoints to identify a lift. The graph here prices independent carry coordinates exactly, so it can replace raw carry enumeration before checking physical walls.

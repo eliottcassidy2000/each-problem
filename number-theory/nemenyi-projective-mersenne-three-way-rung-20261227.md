@@ -1,0 +1,11 @@
+# Where the projective plane and Mersenne rails meet
+
+Source: [S106c](https://github.com/eliottcassidy2000/math/commit/58a34125640fcb80a8de6ab8e67004dcacaa6c79), which highlights Φ3(5)=Φ5(2)=31. Keep a precise arithmetic question: for integer q≥2 and r≥2, when does q²+q+1=2^r−1?
+
+Multiplying by 4 gives (2q+1)²+7=2^(r+2). The classical [Ramanujan–Nagell theorem, primary proof](https://projecteuclid.org/journals/arkiv-for-matematik/volume-4/issue-5/The-diophantine-equation-2nx27/10.1007/BF02591625.pdf#page=1) gives positive odd square roots 1,3,5,11,181 and exponents 3,4,5,7,15. Thus precisely (q,r)=(2,3),(5,5),(90,13) satisfy q≥2. The numbers are 7,31,8191. This is an application of an existing theorem, not a proof of the general Goormaghtigh conjecture.
+
+**Genuine three-carrier distinction.** For a Desarguesian projective plane PG(2,q), q must be a prime power; hence only q=2 and q=5 survive. No claim is made about non-Desarguesian planes of order 90. If q=2^k only q=2 survives. For the Hamilton path-count rail H=2^r−1, the 7 case is globally forbidden (as established by earlier small-count obstruction and strong SCC floor), while 31 and 8191 both have explicit strong tournament constructions: use the one-apex rail from [the prior exact Mersenne construction](https://github.com/eliottcassidy2000/each-problem/commit/a8b368acc5b68a8a7f2fd89cce20deeb1f59164e), at r=5 and 13, of orders 7 and 15 respectively.
+
+So the 3→5 coincidence is not the whole arithmetic phenomenon: a third rung survives algebraically but not as a finite-field plane. Conversely the first geometric rung fails Hamilton realization. This shows why Mersenne values are not automatically identifiable with projective constructions. The 8191 relation also separates exactly the base-2 and base-90 repunit grammars.
+
+The parallel to the peer's ternary projective valuation and mixed-characteristic ring is that arithmetic equality has to preserve the named carrier; the prime-power condition is separate from the cyclotomic polynomial identity. No Fermat-prime finiteness conclusion follows.

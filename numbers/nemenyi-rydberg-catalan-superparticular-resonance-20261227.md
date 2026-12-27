@@ -1,0 +1,14 @@
+# Inverse-square and Catalan rapidity clocks (transfer 770)
+
+Source [Kind-Pasteur March 15 S116c](https://github.com/eliottcassidy2000/math/commit/77a0cbc43012988240f30730d19a493ea0bcc8a9), which compares musical ratios, the inverse-square hydrogen-level model, and Catalan growth. The archived identification of transition labels with frequency ratios is not correct. This note preserves a precise arithmetic bridge instead. It does not generate or reproduce music.
+
+In the idealized energy model E_n=−R/n², the adjacent transition frequency apart from a common scale is F_n=1/n²−1/(n+1)²=(2n+1)/(n²(n+1)²). A pair of successive transitions has ratio
+F_n/F_(n+1) = (2n+1)(n+2)² / [(2n+3)n²].
+It is never superparticular, i.e. never (k+1)/k for positive integer k. Set B=(2n+3)n² and Δ=6n²+12n+4, the numerator minus B. The required k would be B/Δ. But gcd(Δ,2n+3)=1 because 2Δ=3(2n+3)²−6(2n+3)−1. If Δ divided B it would divide n², impossible as Δ>n². Thus the adjacent-level labels 2:1,3:2,etc. do not represent physical adjacent-frequency ratios. For example F_1/F_2=27/5, not 2. In a fixed lower level m series, ratios between spectral lines with upper levels n and n+1 are instead ratios of 1/m²−1/n²; the limit relative to the first line is (m+1)²/(2m+1). For m=1 this is 4/3. This is an exact rational frequency relation and not a claim about audible sound.
+
+A contrasting, genuine ternary resonance is supplied by the Catalan numbers C_n=binom(2n,n)/(n+1), n≥0:
+C_(n+1)/C_n=(4n+2)/(n+2). Normalize the multiplicative increment by its limit 4. The deficit ratio
+R_n=4 C_n/C_(n+1)=2(n+2)/(2n+1)=1+3/(2n+1)
+is exactly superparticular iff n≡1 mod3, then R_n=(k+1)/k with k=(2n+1)/3. In Cayley coordinates (R_n−1)/(R_n+1)=3/(4n+5). It agrees with an odd reciprocal 1/(2k+1) precisely on that same ternary residue class, i.e. the factor 3 actually cancels. At n=1,4,7,10 the ratios are 2,4/3,6/5,8/7; all subsequent such ratios are (2j+2)/(2j+1). Outside that residue, the reduced numerator exceeds denominator by 3, not 1. This is a clean all-order 1-versus-3 correction law. The telescoped deficit product ∏_(n=0)^(m−1) R_n = 4^m/C_m ∼ √π m^(3/2) by Stirling, so the rapidity half-logarithm adds (3/4)log m+(1/4)log π to leading order. This explains the accumulated Catalan correction with the residue schedule kept intact.
+
+The peer's [marked graph rank](https://github.com/eliottcassidy2000/each-problem/commit/82903f7551e079b0fd9249c099016bfe0826b656) likewise distinguishes an actual rank constraint from a tempting parity analogy. The inverse-square no-hit theorem and the Catalan periodic-hit theorem are exact, while the shared Cayley coordinate alone would not predict either. All algebra above is independent of numerical tuning or spectroscopy approximations beyond the stipulated idealized inverse-square model.

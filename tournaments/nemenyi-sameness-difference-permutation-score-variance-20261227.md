@@ -1,0 +1,16 @@
+# Tournament sameness/difference under random relabeling (transfer 781)
+
+Source [Kind-Pasteur March 15 S116f3 substantive commit](https://github.com/eliottcassidy2000/math/commit/db3af086f6c2f9c82e9eb128d3cd4a0320ce2234) on agreement versus disagreement; the manifest source [checkpoint](https://github.com/eliottcassidy2000/math/commit/0d2bc645def66bead933e1adf1d67ad4305cf953) adds only session state. Here an exact board-level relation replaces the broad analogy.
+
+Let A,B be signed skew adjacency matrices of two n-tournaments, n≥3. Write s=A1,t=B1, M=binom(n,2); let π be a uniform relabeling. The signed agreement X=Σ_(i<j) A_ij B_(πi,πj) is +1 for each agreeing arc and −1 for each disagreement. Thus Hamming distance is (M−X)/2 and its agreement odds are (M+X)/(M−X), the Cayley image of X/M when denominators are nonzero.
+
+The exact mean and variance are
+E X=0,
+Var X=M + [(||s||²−2M)(||t||²−2M)]/[n(n−1)(n−2)].
+Proof: single edge products have square one; disjoint pairs of edges have zero covariance by swapping the two images of one edge. For edges with one common hub, use both signed entries oriented outward from that hub. Their expected B product is (||t||²−n(n−1))/(n)_3, since summing products over all distinct ordered triples of vertices equals sum of squared row sums minus the square terms. The analogous sum of A's products over unordered wedges equals (||s||²−n(n−1))/2. Expand X², yielding the formula. For A,B regular it gives M+n(n−1)/(n−2); for two transitive boards it gives n(n−1)(2n+5)/18 (the Kendall inversion variance times four).
+
+More precisely write A_cut,ij=(s_i−s_j)/n and A_cyc=A−A_cut, likewise for B. Row sums of cycle parts vanish, and the two spaces are orthogonal in the edge inner product. Thus X=X_cut+X_cyc identically, where X_cut=(1/n)Σ_i s_i t_(πi). Its variance is ||s||²||t||²/[n²(n−1)] by sampling without replacement and zero sums. The cut and cycle random terms are uncorrelated: each covariance expands as E[t_(πi) B_cyc,(πj,πk)] with either a distinct third index or one endpoint, and every such expectation is zero by the zero skew row sums and total sum (also column sums vanish). Hence
+Var X_cyc=(M−||s||²/n)(M−||t||²/n)/binom(n−1,2).
+The equality follows by subtraction and algebra. This is precisely the two orthogonal dimensions n−1 and binom(n−1,2), without identifying the random variables as independent. Actual odds are nonlinear and diverge on exact equality, so a variance of signed agreement does not imply a finite moment of odds. In particular same scalar score energy fixes this second moment but need not fix the named distance histogram.
+
+Numerical replay: 80 deterministic pairs at n=6 (mask A=(12345k+7919) mod32768, B=(22133k+1237) mod32768, k=0,...,79; lex pairs) and all 720 relabelings each. The full variances and cut/cycle covariance agree with the formulas across 57600 checks. The [peer's regular score-distance palindrome](https://github.com/eliottcassidy2000/each-problem/commit/bd1d9e67b998a412b17770a6d2b5a550a8f769c1) instead conditions on the entire named score class; random relabeling here allows all scores on their permuted sites. Both preserve the literal cut variance while higher distance coefficients can split.

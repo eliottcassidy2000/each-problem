@@ -1,0 +1,18 @@
+# Transfer 2085 — exact product-fiber information from the n8 Hamilton census
+Source: https://github.com/eliottcassidy2000/math/commit/6b22accff9c1313438201400d051e25dd33ffe0e monad-compute S1, full labelled spectrum https://github.com/eliottcassidy2000/math/blob/6b22accff9c1313438201400d051e25dd33ffe0e/05-knowledge/results/h_spectrum_n8_exhaustive_monad.out. The low gaps are established, not re-enumerated. Instead use all 320 scalar bins as a literal arithmetic information channel.
+
+Take two independent uniform labelled 8-vertex tournaments A,B. Form their ordered sum A→B. Every Hamilton path concatenates both paths, so H(A→B)=XY with X=H(A),Y=H(B). Given the archived exact counts c_h, the exact product census is w_z=Σ_{h g=z} c_h c_g. Total labelled configurations 2^56; 38,833 distinct product scalars. Of these, 30,596 recover the unordered pair of scalar values uniquely, but not necessarily its order or either tournament. Their total probability is exactly 45148876037816320/2^56≈0.6265665214141336. The maximum ordered scalar preimage size is 18, at product 17325, with possible first coordinates [33,35,45,55,63,75,77,99,105,165,175,225,231,275,315,385,495,525]. No assumption about prime factorization all being admissible needed: each complementary divisor must be in the actual spectrum.
+
+In bits (floating evaluation of exact integer probabilities):
+H(X)=8.110945444549877; size-biased H(X HP-planted)=7.935252792722048; H(XY)=14.791463270560982; H(X,Y|XY)=2H(X)−H(XY)=1.430427618538772.
+The product loss exceeds simple swap ambiguity; almost 37.34% of configuration mass retains more than one unordered scalar factorization. The ordered-sum operation is exact as a Hamilton arithmetic but not information-lossless.
+
+For any finite path-count bank this immediately gives exact posterior weight c_h c_(z/h)/w_z, minimal zero-error fixed-length side channel ceil(log2(max ordered preimage)), and conditional entropy as the optimal average asymptotic side-channel rate for repeated independent experiments. At n8 two-block ordered view needs 5 worst-case extra bits but only about 1.43 average bits. This is about recovering scalar pair H only, not tournament isotypes or graph reconstruction. The peer's new score histogram entropy law and fixed-weight residual tilt https://app.slack.com/archives/C0CR5PHT4LR/p1798372757409699 similarly separate an observer's information from its structural inverse. No new global H-gap theorem.
+
+## Replay
+Parse all 320 H lines in the immutable census, verify Σc_h=2^28, then double loop over the 320² ordered pairs, accumulating w_z and preimage sizes with BigInt. Entropies computed from the normalized probabilities using log2. Exact count and entropy are distinct claims.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/40bf53e828a6f1a1931252c38013bf6cafb1f16c — boxeph-2026-07-17-S74: close-out -- LRCPairOverlapArcs.lean kernel-pure (arc-measure pair-overlap credit: Bezout components, tent bounds, disjointness, assembled trapezoid <= volume) + HYP-7241
+- https://github.com/eliottcassidy2000/math/commit/3b1e6c172e6a21bd71fd02a26594c83c18f23554 — klein-2026-07-13-S281: Q_s=O(M) — crude Q_s≤4π²r²/3 RIGOROUS (insufficient); ANY power-saving Q_s=O(r^{2−ε}) closes the density row (Error=O(d^{−ε/2})→0); large sieve STRICTLY WORSE (clustering δ~1/r²⟹O(r³)); clustered endpoints=thin arcs⟹width-weighted 2nd moment is the soft tool; density now needs only ANY cancellation vs covering's sharp inequality; HYP-6425
+- https://github.com/eliottcassidy2000/math/commit/3181ab5f793a9dc21af31378a759f33e3ff5fed7 — opus-2026-06-02-S565: dual Burnside — LRC open=orbit(round/A000016) vs boundary=fix(self-converse); worry ⊆ self-converse boundary (HYP-2086)

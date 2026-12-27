@@ -1,0 +1,12 @@
+# Joint square-root-layer marked process
+
+Extends the [geometric ternary count](https://github.com/eliottcassidy2000/each-problem/commit/4be64bcd187b8dc413576dcf3bad15f54862dbca). In the conditioned S3 wreath reduced-tree model, attach to every ternary branching vertex at generation k the real mark (m-k)/sqrt(m), its scaled remaining depth.
+
+**Joint law.** On (0,infinity), the point process of these marks converges in distribution (vaguely on compact subsets) to a Cox process: choose W exponential with mean 1, and conditional on W take a Poisson process of intensity W * 2/(3c³) dc. This retains the common random intensity across different remaining-depth windows. It does not claim that finite-field iterations have this joint law with growing m.
+
+Proof: for disjoint fixed bounded intervals I_l=[a_l,b_l) with 0<a_l<b_l, assign weight t_l∈[0,1] to every ternary vertex marked in I_l. All other marks have weight 1. The same reduced-tree recursion y_(j+1)=p1(j)y_j+p2(j)y_j²+t_j p3(j)y_j³ holds, with t_j=t_l when (j+1)/sqrt(m) lies in I_l and 1 otherwise. Start y_r=1 below the least weighted remaining layer r~(min a_l)sqrt(m). Put z_j=1/y_j−1. Uniformly in the weights, the previous calculation yields
+z_(j+1)=[1+1/j+O(log j/j²)]z_j+(1−t_j)2/(3j²)[1+O(log j/j)].
+All coefficients multiplying z compare with telescoping 1+1/j within relative O(log r/r). Therefore
+z_m -> sum_l (1−t_l) lambda_l,
+lambda_l = integral_(a_l)^(b_l) 2/(3c³) dc = (1/3)(a_l^(-2)−b_l^(-2)).
+The joint PGF limit is 1/[1+sum_l lambda_l(1−t_l)], exactly integral_0^infinity exp(−w) exp(−w sum_l lambda_l(1−t_l))dw. This gives the finite-dimensional count law, including correlation Cov(N_i,N_j)=lambda_i lambda_j in the limiting model for disjoint intervals. Tightness on any compact bounded away from zero follows from the conditional first moment bound, since exact mean count in an interval is the sum of s_j³/(6s_m) over the corresponding j. To obtain vague convergence of the counting measures, approximate nonnegative compactly supported continuous test functions by interval-step functions; tight total count on their supports controls the approximation, and the interval joint PGFs converge to those of the Cox process. The independent Poisson components only emerge after conditioning on the single exponential intensity. This is the genuine joint marked-port law the scalar geometric distribution does not itself imply.

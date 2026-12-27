@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **230 = kind-pasteur:2026-03-14:S63**, completed **632/5432**.
+The audit recovery is complete. Current next index **233 = kind-pasteur:2026-03-14:S66**, completed **635/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1041,3 +1041,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 630 | 227 | opus:2026-03-13:S71 | [Top two distinct path chain groups reduce to square Hamilton paths and a bipartite graph](../tournaments/nemenyi-top-two-distinct-path-chain-units-20261227.md) — b9eca61b27909522debb5021fd7adfd12bd7d498 |
 | 631 | 228 | opus:2026-03-13:S71b | [The middle regular seven-site tournament has a primitive regular H3 class invisible in the distinct complex](../tournaments/nemenyi-order-seven-repeat-sector-h3-primitive-20261227.md) — 5b9b274cae27fcb8c770f9fb847a2ff56153df20 |
 | 632 | 229 | opus:2026-03-13:S71c | [Two fugacity evaluations first fail at nine vertices](../tournaments/nemenyi-two-fugacity-collision-nine-site-20261227.md) — 2717712bb7402a74859fc76429d3cb789d199a3f |
+| 633 | 230 | kind-pasteur:2026-03-14:S63 | [Hamilton count and Eisenstein norm recover the quadratic packing polynomial through eight sites](../tournaments/nemenyi-eisenstein-norm-two-observer-20261227.md) — fe73f784e502940075ec3e53dcc147191a2fdba7 |
+| 634 | 231 | kind-pasteur:2026-03-14:S64 | [Strong apex tournaments realize every parity-permitted residue modulo every modulus](../chan-pak/nemenyi-apex-block-all-moduli-20261227.md) — 268b03eeed883748cdea779c7987af88f0e8a688 |
+| 635 | 232 | kind-pasteur:2026-03-14:S65 | [Global exclusion of 7 and 21 from the strong-component floor; absolute saturation remains open](../chan-pak/nemenyi-forbidden-7-21-finite-scc-audit-20261227.md) — 18106d2864c33aa93e07709a13267a65f4a9ff8d |

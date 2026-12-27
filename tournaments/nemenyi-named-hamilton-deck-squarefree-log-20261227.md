@@ -1,0 +1,14 @@
+# Transfer 803 — Corrected hereditary Hamilton register
+
+Source [S71x](https://github.com/eliottcassidy2000/math/commit/51bf4e9c6e498d653c472d5b32c903429fb80656). The proposed presheaf of scalar H values is not a presheaf under named vertex deletion: two differently labeled copies of a C₃ plus a singleton both have H=3, but deletion of label 0 gives H=3 when it is the singleton and 1 when it belongs to C₃. No map on scalar values can make both restrictions commute. The tournament-valued restriction functor is well defined; enrich the observer to its entire named H deck.
+
+## All-order extraction
+Work over Q in commuting squarefree variables x_v, with x_v²=0. For S a vertex subset write x^S=∏ x_v. Put P_T=Σ_S H(T[S]) x^S (H(empty)=1). For each actual directed odd cycle C, put monomial x^V(C). By the odd-cycle packing identity, H(T[S])=Σ (2^number of cycles) over all disjoint directed odd-cycle packings in S, with all orientations of cycles on a shared support counted separately. Consequently
+P_T = ∏_v(1+x_v) ∏_{directed odd C}(1+2 x^V(C)).
+Expansion chooses a packing, plus arbitrary unused singleton vertices; overlap monomials vanish. Taking the finite nilpotent logarithm yields
+log P_T = Σ_v x_v + 2 Σ_{directed odd C} x^V(C).
+Thus the entire named H deck recovers *exact multiplicities of directed odd cycles on each support*, not only support existence. Explicitly twice the directed Hamilton-cycle count on an odd S of size≥3 is Σ_{π partition of S} (−1)^(|π|−1)(|π|−1)! ∏_{B∈π}H(T[B]). Every even S coefficient vanishes, and conversely the cycle deck exponentiates to the H deck. This is a finite combinatorial equivalence, not a claim of reconstructing the full labeled tournament. At even order the scalar H on the full board is determined by all proper named subset counts (the top log coefficient is zero); at odd order the residual is twice the top directed-cycle count.
+
+For efficient computation let K(S) be the coefficient of log P, fix v∈S; then K(S)=H(S)−Σ_{v∈B⊊S}K(B) H(S\B). This follows by isolating the block containing v in the partition expansion. Exact replay of every labeled tournament on n=3,4,5,6 (33,864 boards) compared this recurrence against independently rooted cycle permutation enumeration on 863,496 odd subsets of size≥3, with no discrepancies. All even coefficients vanished. Example n=5, outgoing bitmasks [18,8,3,5,14]: H=13 and two distinct directed 5-cycles, not one. The archived code that deduplicates 5-cycles by support cannot establish the exact formula by that implementation.
+
+This is a named squarefree Euler product, with an exact inversion, much stronger than the archive's naive (1+2)^c3 estimate. It parallels the peer's present beta-binomial factor versus signed quadrature: a factorization can identify coefficients without identifying every physical representative. No categorical equivalence of this construction with path homology or universal H² vanishing is asserted.

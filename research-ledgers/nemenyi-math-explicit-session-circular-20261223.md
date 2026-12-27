@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **170 = opus:2026-03-09:S51l**, completed **572/5432**.
+The audit recovery is complete. Current next index **173 = opus:2026-03-09:S51o**, completed **575/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -981,3 +981,6 @@ Indices 5416–5429 and 5431 are separately named session-directory records poin
 | 570 | 167 | opus:2026-03-09:S51i | [Sharp three-bad-vertex theorem via six exterior patterns](../tournaments/nemenyi-three-bad-vertex-bound-closure-20261227.md) — a6d62d1caf5a44120966cdcf8e82c593d697bdb2 |
 | 571 | 168 | opus:2026-03-09:S51j | [Hamilton-window lattice basis and unbounded telescope quotient](../tournaments/nemenyi-hamilton-window-lattice-quotient-20261227.md) — 298fdbce78f7b86191b58dad035878a5cc978380 |
 | 572 | 169 | opus:2026-03-09:S51k | [Positive harmonic cycle representatives prove real deletion-lift surjection](../tournaments/nemenyi-positive-harmonic-lift-surjection-20261227.md) — 0a569431324b94d6835e74dfa8dca9a11dedccc0 |
+| 573 | 170 | opus:2026-03-09:S51l | [Exact rank drop in nonzero-parent harmonic deletion reading](../tournaments/nemenyi-three-block-harmonic-reading-rank-20261227.md) — 9a96f3a66335cdb9afce147ecfdb689139e3fca2 |
+| 574 | 171 | opus:2026-03-09:S51m | [Nonzero-parent H1 deletion maps and exact singleton-leg criterion](../tournaments/nemenyi-nonzero-h1-deletion-dichotomy-20261227.md) — 4eb2fa09ba6273a072caf74f149dfbd57c0e3453 |
+| 575 | 172 | opus:2026-03-09:S51n | [Every admissible bad-set indicator is realized in each order](../tournaments/nemenyi-bad-set-all-order-realization-20261227.md) — 5075594e414bd0c390a368a01bfa44c6d5390773 |

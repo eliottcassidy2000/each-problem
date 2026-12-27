@@ -1,0 +1,19 @@
+# Polynomial composite-wheel bound for a residue-preserving mixed apex cut
+2026-12-27.
+
+For a strong tournament T on n old vertices, the Hamilton count after inserting an apex with outgoing set S is h+F(S), where h=H(T) and F is an integer multilinear quadratic Boolean polynomial with F(empty)=0. The question is a nonempty proper S with F(S)=0 mod M, for arbitrary fixed odd M. The argument works for any integer M>=2 and arbitrary quadratic cut weights, not just their special signs.
+
+**Theorem.** Define
+B(M)=sum_{i=0}^{M-1} (floor(i(M-1)log_2 M)+1)
+<= M + M(M-1)^2 log_2 M/2.
+If n>B(M), there is a mixed cut satisfying F(S)=0 mod M and 1<=|S|<=B(M). In particular every sufficiently large strong seed can be extended one vertex at a time preserving its exact Hamilton residue modulo M. This is a uniform O(M^3 log M) order threshold, polynomial in M itself regardless of its number of prime factors. No Ramsey or nested prime-power exponent is needed.
+
+Use the classical van Emde Boas–Kruyswijk zero-sum bound, stated as Theorem 2.4 in Alon–Caro, On three zero-sum Ramsey-type problems (primary text https://web.math.princeton.edu/~nalon/PDFS/zero.pdf): a sequence of more than d(M-1)log_2 M vectors in (Z/M)^d has a nonempty zero-sum subsequence. We give the direct adaptation to the quadratic apex.
+
+Write F(S)=sum_{i in S}u_i+sum_{i<j in S}v_ij and, for disjoint subsets, K(S,T)=sum_{i in S,j in T}v_ij (symmetric coefficients). Reserve one vertex outside the construction to ensure properness. Construct M pairwise disjoint nonempty blocks B_1,...,B_M in the remaining pool, pairwise cross-neutral: K(B_i,B_j)=0 mod M whenever i!=j. First take one vertex. Given i prior blocks, assign each unused vertex x the vector (K({x},B_1),...,K({x},B_i)) in (Z/M)^i. Among at most floor(i(M-1)log_2 M)+1 such vertices the cited zero-sum theorem selects a nonempty subset B_(i+1) whose interactions with every earlier block vanish. The sum of the allowed block sizes is B(M), so the process always fits. Crucially there is NO condition on F(B_i) individually, unlike a prime-by-prime neutral construction. The cross-neutral property implies F(union_{i in I} B_i)=sum_{i in I}F(B_i) mod M for every I. Among the M values F(B_i), consider the M+1 partial sums including zero. Two coincide mod M, giving a nonempty consecutive subcollection of the B_i whose union S has F(S)=0. That union is proper by the reserved vertex.
+
+Since a mixed apex has at least one old in- and outneighbor, joining it to a strong old tournament preserves strongness. The construction works whether h is a unit or nonunit at M, and its residue is exactly preserved, not merely nonzero. For actual apex F, also F(V)=0 (apex source). Applying the same theorem to complement variables gives a preserving cut whose complement has size<=B(M), hence both low-score and high-score apex insertions are possible beyond the same threshold.
+
+**Multiple reads.** If one instead preserves a fixed vector of d quadratic readouts modulo M, construct K pairwise cross-neutral blocks using vectors in (Z/M)^(di). Take K=floor(d(M-1)log_2 M)+1, so their K internal readout vectors have a nonempty zero-sum subcollection by the same theorem. Total size threshold is at most K+d(M-1)log_2 M*K(K-1)/2 = O(d^3 M^3 (log M)^3). This is an exact simultaneous residue-preserving cut, not a claim of an efficient algorithm at enormous n.
+
+Examples for M=3*5*7=105, scalar bound B<=105+105*104^2 log_2(105)/2 ~3.8 million, large but polynomial and entirely independent of a Ramsey tower. Prime-power-specific Boolean Chevalley-Warning bounds are much smaller and should be preferred in that case. The argument is a direct application of the classical additive zero-sum vector bound and quadratic cross separation; it proves an all-order modular lifting rule, not prime asymptotics, absolute Chan–Pak coverage, or a uniform threshold independent of M.

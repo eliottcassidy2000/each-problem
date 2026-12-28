@@ -1563,3 +1563,9 @@ Direct supplement [optimal accept-only extreme-deletion TV frontier](https://git
 - **267/5415 contiguous** · index4912 · kind-pasteur July27 S136 · [quantitative punctured-stalk mixed-energy fence](https://github.com/eliottcassidy2000/each-problem/commit/5c4c5def739109309d67cfe321a1c5cb83c62cce).
 
 Direct extension [fixed multiple and growing extreme-trim rejection frontier](https://github.com/eliottcassidy2000/each-problem/commit/92cbcf539153fdd69fa8ec43c5e702edf4fd1201). Next index4913. Rigid stack classification known, not a regular-prime or unrestricted correction theorem; no LRC14 closure.
+
+- **268/5415 contiguous** · index4913 · mac-mini July27 S143 · [sparse height-pair relation integral index](https://github.com/eliottcassidy2000/each-problem/commit/03fea117bec89020edb151ca08279ec84d6b3479).
+- **269/5415 contiguous** · index4914 · mac-mini July27 S144 · [lead-eight cubic exact 2-adic lift tree](https://github.com/eliottcassidy2000/each-problem/commit/7dda16b2aec901c5592a21bbda9a5255aa874eaf).
+- **270/5415 contiguous** · index4915 · mac-mini July27 S145 · [91-band Gram rank and duty-only counterexample](https://github.com/eliottcassidy2000/each-problem/commit/62c9c33082725f4b7bb8d7c634ce8b10d99accd7).
+
+Direct [all 300 normalized positive/negative fourth-trinomial contraction shapes excluded on peer's phase](https://github.com/eliottcassidy2000/each-problem/commit/6181b813a694d947b8f528b7ac05ff3a062fb13e), independently confirmed by peer over unnormalized exponents. Next index4916. No physical orbit exclusion or 91-line/JC closure.

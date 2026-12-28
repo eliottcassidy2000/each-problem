@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2553,
+  "next_index": 2554,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3778,6 +3778,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s8-relative-mass-to-endpoint-cutoff.md",
           "commit": "3e41e4eb7c508651dc30a1281582614de9d77fb7",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2553,
+      "id": "klein:2026-06-29:S9",
+      "source": "fb065abda66fc7cc8861e46b9f389506340b728d",
+      "output": "lonely-runner/erdos-named-02553-klein-s9-weighted-cyclotomic-gap-exponent.md",
+      "commit": "df663921b7b12121c87e3c229b21fb574071bd8f",
+      "proof": "Binary seven-core exact classification; weighted cyclotomic gap sharp exponent via norm and symmetric pigeonhole.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-weighted-cyclotomic-norm-pigeonhole-gap.md",
+          "commit": "6ea89c170c9be0c1eb75cd4e3ac446f3a886f352",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s9-seven-weighted-fourth-sixth-powers.md",
+          "commit": "ed360e3173a3f4e682ca479254f8c51f54bb9b60",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s9-binary-core-to-weighted-gram.md",
+          "commit": "89b5e96ac70341a248ce16835539447de6d7f030",
           "verified": true
         }
       ]

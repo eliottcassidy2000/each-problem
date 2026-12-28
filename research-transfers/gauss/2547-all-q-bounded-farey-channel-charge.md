@@ -1,0 +1,10 @@
+# Transfer 2547 — all-q positive bounded Farey ledger
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49888 (S89). At S=2q-1, q>=3, |P|<=q-2, P subset {1,...,2q-1}, the bounded dense relaxed witness residual is positive **for every q**, not just the archived finite census.
+
+By 2546 separation, the q-1 denominator channels b=1,...,q-1 are disjoint and each has residual R_b=2 phi(b) max(0,(q-b)/(bqS)-1/(2q p_b)), where p_b is the least selected multiple of b or infinity. This includes the origin (noncentral holes disjoint).
+
+A speed p=m b kills channel b only if 2m(q-b)<=S; since mb<=S we obtain mq<=3S/2=3q-3/2, so m<=2. If m=2 then b>q/2, hence p>q and p cannot itself be a proper denominator. Thus every selected speed kills at most ONE whole channel: for p<q only b=p, for p>=q only b=p/2, when these are legal. Origin is killed only by p=1. Since there are q-1 channels and at most q-2 speeds, some channel survives. The ability to kill many partial masses does not invalidate this count.
+
+If p_b absent a survivor contributes >=2/[qS(q-1)]. Otherwise R_b=phi(b)[2p_b(q-b)-bS]/(bqS p_b) >=1/[q(q-1)S²] when positive, by integer numerator. Hence rho>=1/[q(q-1)(2q-1)^2] for the entire bounded-span family S<=2q-1, since smaller spans increase neighborhoods. The lower bound is conservative; exact q7 scout gives 2/273. No wide-span or general native-time implication. Replay: 9,996 individual-speed killing-channel checks for q=3..100; none kills more than one.
+
+Archive lenses: [Triple-overlap moment LP](https://github.com/eliottcassidy2000/math/commit/1a58f9415cddf05a34379f0fd98beafdf36f4104); [Edge orbit decomposition](https://github.com/eliottcassidy2000/math/commit/cf8d7b3a2d1d85b9a4c0b57861fd5e77ba3d650f); [Cartan determinant keys](https://github.com/eliottcassidy2000/math/commit/348f3a60164c4cec98c2bbe6fac4cff525b6ec05). Peer Euler's cut ledger prices local contributions separately; here each speed kills at most one denominator channel.

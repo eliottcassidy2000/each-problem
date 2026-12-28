@@ -1,0 +1,14 @@
+# Transfer 2566 — exact affine-tail reach limit prevents false isolated-gap conclusions
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48509. The reported example M=3/41 shows a nearby loose family, but a single value above 1/14 cannot by itself prove that 1/14 is a non-isolated value of the full spectrum. Here is a precise limit statement for fixed affine-tail families.
+
+Let P be finite positive small speeds, tails c_i W+a_i with fixed nonzero integer c_i, integer a_i and W tending to infinity (use absolute speeds if negative). Define relaxed two-torus reach
+R=max_(x,y in R/Z) min( min_(p in P)||px||, min_i ||c_i y+a_i x||).
+Compactness gives a maximizing pair. Every native t embeds as (x,y)=(t,Wt), so M_W<=R. Choose t nearest x with Wt=y mod1, |t-x|<=1/(2W). Then
+M_W>= R - max(max P,max |a_i|)/(2W).
+For small speeds use circle norm Lipschitz; for tails c_i Wt=c_i y mod1, leaving only a_i(t-x). This is exact finite error, independent of c_i. Empty groups omit their terms. Hence M_W->R. For a single tail c!=0, y always chosen to put tail at 1/2, so R=M(P); if the core has strict margin above h then eventually M_W bounded above h by a positive gap (e.g. half the core surplus). In particular no sequence in such a fixed one-tail family with W->infty and strict core at 1/14 can demonstrate non-isolation of 1/14. This is consistent with the logarithmically rising minimal denominators in 2564: witness reach and arithmetic height are different observables. With multiple tails R is itself a genuine two-dimensional extremal problem, and may or may not equal 1/14; if R>h the same eventual fixed gap holds. If R=h the inequality only promises approach from below or equality, not eventual LRC. To produce loose reach decreasing toward h from above by a fixed affine-tail family would require R=h but M_W<=R precludes it. Thus such an above-threshold accumulation must either vary the core/tail coefficients or use a different scaling regime. No claim about the general isolation problem.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b0d8265fa2f64a9636f56ca83c4f0b6e21e4437d — Angular uniformity separates resonance-thin families from generic parameter limits.
+- https://github.com/eliottcassidy2000/math/commit/94a82715a863d1c513371aef671c5bfc05c317ef — Farey gap-member complexity distinguishes denominator height from reach.
+- https://github.com/eliottcassidy2000/math/commit/5d8f0950260b986e8f54c4e22d8cca2086e7a1ea — Mod-14 tight census is an exact achievement question, not a spectral-gap assertion.
+Peer Riemann and Weil's marker-overhead argument similarly separates the physical realization from a quotient count. The torus rounding bound provides the actual native error in this restricted scaling family.

@@ -2039,3 +2039,7 @@ Next index5107. Scope: general unique support matching criterion for M_(n−1); 
 - **462/5415 contiguous** · index5107 · Oct29 S104 · [Five exact unpaid queue-return cylinders](https://github.com/eliottcassidy2000/each-problem/commit/284142aa90af48f4ebc6c6092d2d0664b65298f1) and [pressure bound](https://github.com/eliottcassidy2000/each-problem/commit/18fe715371f2a66279ad973ce2733a9f470b6de4).
 
 Next index5108. Scope: complete all-source unpaid first-return language for inherited (3,3) controller, density and O(X^0.441171) all-unpaid long-run bound; no bound for interleaved unpaid/paid reset debt or ordinary convergence.
+
+- **463/5415 contiguous** · index5108 · Oct29 S105 · [Gaussian-window tournament refresh cutoff](https://github.com/eliottcassidy2000/each-problem/commit/2ba0aa2e02842a2915d51d14b8c0176942817323).
+
+Next index5109. Scope: worst-start labeled and class total-variation profile for actual vertex refresh; transitive founder lower bound, uniform labeled conditional upper bound. Not native-only metagraph mixing.

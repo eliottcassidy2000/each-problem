@@ -1,0 +1,11 @@
+# Centered hexagonal prime-repeat rail: exact max gcd by gap
+
+Transfer 853/5432, index450, [S116m2](https://github.com/eliottcassidy2000/math/commit/638e739da39e09e073084efb221553b2c329d343). Normalize the radius by H_r=3r(r+1)+1, r≥0 (H_1=7). It is the Eisenstein norm of (2r+1)+rω, with coprime integer coordinates; every rational prime divisor is 1 mod3, since no inert prime can divide a primitive norm and 3 never divides H_r. (The norm is 7 and the absolute value √7, not the reverse.)
+
+For any fixed positive h define h_sp as the product of prime powers of h with primes 1 mod3, and odd(z)=z/2^v₂(z). Then the exact maximum over nonnegative integer radii is
+
+    max_r gcd(H_r,H_(r+h)) = h_sp · odd(3h²+1).
+
+Proof: H_(r+h)−H_r=3h(2r+h+1). Every common prime p is odd and ≡1 mod3. If p|h then p∤(2r+h+1), since 4H_r=3(2r+1)²+1. Its contribution is therefore bounded by p^v_p(h), and attained by requiring r be a root mod that prime power. Such roots exist and lift uniquely for p≡1 mod3 because (-3/p)=1 and derivatives at roots are nonzero. If p∤h and p^a is common, then 2r+h+1≡0 mod p^a and 4H_r≡3h²+1 modulo p^a. Thus its contribution is bounded by p^v_p(3h²+1). All odd primes of this integer are 1 mod3 (quadratic reciprocity, since -3 is square mod p); they are coprime to h. Conversely for every odd prime power of 3h²+1 choose r≡−(h+1)/2 modulo that power. Both H_r and H_(r+h) are then divisible by it. The CRT combines these independent targets and the h_sp root choices into one progression, proving equality and infinitely many attaining radii.
+
+For h=1,...,10 the maxima are 1,13,7,49,19,109,259,193,61,301. Verified exact maxima for h≤70 by checking a full residue system modulo the predicted bound until a witness appears, checking divisibility throughout. In particular every adjacent pair is coprime, but exact repeated prime at gap4 can be 7². This is a complete centered-hexagon gap-factor selection theorem, analogous to the peer's Fermat–Collatz repeat-prime rail (where candidate factors can fail their actual phase). Here the CRT gives actual simultaneous attainment. It is not a theorem about consecutive primes or Collatz trajectories.

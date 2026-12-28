@@ -1032,6 +1032,19 @@
         "odd A000568 Burnside sector next-bit law",
         "singleton profile and nonunit interaction"
       ]
+    },
+    {
+      "chunk": 65,
+      "lines": [
+        26001,
+        26400
+      ],
+      "proof": "5fa3c6c8366726af70024922ce222a73dfddd513",
+      "topics": [
+        "fourth-power arithmetic recoding",
+        "odd-prime fiber classification",
+        "physical three-clock recovery and mod 5 obstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

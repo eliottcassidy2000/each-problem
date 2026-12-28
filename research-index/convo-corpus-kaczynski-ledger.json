@@ -386,6 +386,19 @@
         "near-power Fermat certificates",
         "dyadic valuation obstruction"
       ]
+    },
+    {
+      "chunk": 109,
+      "lines": [
+        43601,
+        44000
+      ],
+      "proof": "6eaed5d912a2a5b7dc62ac5b15e0bbaa4e4ca2c0",
+      "topics": [
+        "Pollock two-term local universality",
+        "exact cubic value set",
+        "marked zero-height obstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

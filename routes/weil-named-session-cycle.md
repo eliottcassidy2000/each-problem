@@ -1959,3 +1959,9 @@ Next index5086. Scope: source-preserving golden additive ideals and full arity g
 - **441/5415 contiguous** · index5086 · Oct27 S76 · [Sharp noisy named guard tariff](https://github.com/eliottcassidy2000/each-problem/commit/03228b244e3eecdf4dae107bf5f778a608aa115c).
 
 Next index5087. Scope: exact-statistics binary extra reads; no finite-shot tomography or MUB exclusion. The [first-hit polylogarithmic clock audit](https://github.com/eliottcassidy2000/each-problem/commit/a6d648c42df152ec2c7250366b7d092523a10c65) is a peer extension, weaker than Shaik's Oct2026 result, not a chronological transfer.
+
+
+- **442/5415 contiguous** · index5087 · Oct27 S77 · [Sharp path-cover context separation](https://github.com/eliottcassidy2000/each-problem/commit/c7c5299231dc57bd675246984940f855347b7493).
+- **443/5415 contiguous** · index5088 · Oct27 S78 · [First four-slot fourth-power collision](https://github.com/eliottcassidy2000/each-problem/commit/9934b57679d08134166a6d5af607d39a0f024810).
+
+Next index5089. Scope: single marked module Hamilton observation; four nonnegative fourth powers through 624. Neither absolute shtuka nor Pollock or Chan–Pak closure asserted.

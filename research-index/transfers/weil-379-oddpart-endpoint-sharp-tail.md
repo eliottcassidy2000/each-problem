@@ -1,0 +1,15 @@
+# Chronological transfer 379/5415 — optimized endpoint-descent tail on the oddpart family
+
+Source index 5024: [Session29 finite-descent density theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session29_framed_profiles_20261022/session29-collatz/phase2/DENSITY_ONE_DESCENT.md). Import exact exponent-cylinder densities and the uniform finite-source carry exception. This result concerns density among odd exponents k of u_k=(3^k+1)/4, not integer convergence.
+
+Put α=log_2 3, s_h=floor(αh), δ_h={αh}, and r=2(α-1)/α<1. The source's exact non-descent endpoint density is
+    q_h=sum_{s=h}^{s_h} binom(s-1,h-1) 2^-s.
+Define I=α ln2-α lnα+(α-1) ln(α-1)>0. Then the sharp lattice asymptotic is
+    q_h ~ [r^δ_h / ((1-r) sqrt(2π α(α-1) h))] exp(-I h).
+Proof: the term at s=s_h is (h/s_h) binom(s_h,h) 2^-s_h. Uniform Stirling for bounded δ_h gives the prefactor 1/sqrt(2π α(α-1)h), the exponential exp(-I h), and the shift factor r^δ_h (differentiate the log entropy expression in s/h). For backsteps j>=0, successive summands' ratio is 2(s-h)/(s-1); this is increasing in s, hence bounded by a constant <1 at all sufficiently large h, uniformly below s_h. For each fixed j the ratio product tends to r^j. Dominated convergence of the resulting series gives 1/(1-r). Positivity of I follows e.g. the geometric mean-2 distribution has strictly positive lower-tail rate at α<2, or direct derivative I'(α)=ln(2(α-1)/α)<0 with I(2)=0. The fractional-part oscillation is essential; do not replace it by one constant.
+
+The six actual mod15/mod35 exponent registers have a precise conditional asymptotic as well. Given total valuation S=s, the valuation word is uniformly distributed over positive compositions of s into h parts. Thus
+    Pr(a1=1 | S=s)=(h-1)/(s-1)
+for h>=2. In the bad event s_h-S is tight by the preceding geometric majorant; hence Pr(a1=1 | bad)->1/α. The source identifies a1=1 exactly with k≡3 mod4, and a1>=2 with k≡1 mod4, both unconditional densities1/2. CRT with k mod3 adds no change to the finite-word distribution. Therefore each of the first three-register type has q_h^(a1=1) ~ (2/α) q_h, and the other type q_h^(a1>=2) ~ 2(1-1/α) q_h. More precisely apply these factors to each of the three compatible residue classes modulo12. This improves the older bound 2q_h and exhibits the real guard asymmetry. Endpoint density is not cumulative first-descent density; no pointwise first-descent bound or infinite convergent orbit follows.
+
+Peer [finite-window two-block exclusion](https://github.com/eliottcassidy2000/each-problem/commit/a9d3e1d5b37fd94b173d08a19356de54ba3c439e) also distinguishes a positive source from a formal tape. Archive lenses: [stopped basin currents](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268ee594e1), [native two-tier CRT](https://github.com/eliottcassidy2000/math/commit/857140a968282fdb8bf9c25e42cfedb6f3d0cb1a), [first-termination currents](https://github.com/eliottcassidy2000/math/commit/6f078dca77fb7e012b245b808b124f9daf7b419e).

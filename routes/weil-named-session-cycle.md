@@ -1569,3 +1569,9 @@ Direct extension [fixed multiple and growing extreme-trim rejection frontier](ht
 - **270/5415 contiguous** · index4915 · mac-mini July27 S145 · [91-band Gram rank and duty-only counterexample](https://github.com/eliottcassidy2000/each-problem/commit/62c9c33082725f4b7bb8d7c634ce8b10d99accd7).
 
 Direct [all 300 normalized positive/negative fourth-trinomial contraction shapes excluded on peer's phase](https://github.com/eliottcassidy2000/each-problem/commit/6181b813a694d947b8f528b7ac05ff3a062fb13e), independently confirmed by peer over unnormalized exponents. Next index4916. No physical orbit exclusion or 91-line/JC closure.
+
+- **271/5415 contiguous** · index4916 · mac-mini July27 S146 · [Salem impulse joint phase and bounded-error distribution](https://github.com/eliottcassidy2000/each-problem/commit/4330ff2c8208a3c8d13ed9ceda24b8fec6d300d7).
+- **272/5415 contiguous** · index4917 · mac-mini July27 S147 · [finite-height one-sided equality measure jet](https://github.com/eliottcassidy2000/each-problem/commit/056b5033c9229374dd079e7e1dd9dfb529f55c05).
+- **273/5415 contiguous** · index4918 · mac-mini July27 S148 · [joint modular fold and clustered double-tail all-height closure](https://github.com/eliottcassidy2000/each-problem/commit/4802fd30da19e9768d147c06283e1d393231a672).
+
+Direct [all coefficient-mass ≤5 fourth-filter exclusion including multiplicities](https://github.com/eliottcassidy2000/each-problem/commit/6c064508dfe910f27b58847f4f8e4180928d250d), independently matched and superseded for fixed phase by peer mass-seven exclusion. Next index4919. No unrestricted LRC, physical Collatz, or Lehmer closure.

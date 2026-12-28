@@ -1399,3 +1399,9 @@ Direct supplement: [exact half-open signed stationary grid cover and 55-grid fre
 - **186/5415 contiguous** · index4831 · death-star July22 S109 · [linear-y Hamiltonian cokernel ideal](https://github.com/eliottcassidy2000/each-problem/commit/709afce006e0a69f9e7f8eb18e5f45daad729593).
 
 Direct supplement: [Euclidean floor-moment compiler, old-base atlas reused across every gap](https://github.com/eliottcassidy2000/each-problem/commit/d3bb5a25623d764ac4b8f7008217a3c191e4fd3e). Next index4832 from frozen manifest. Restricted JC and grid theorems only; no unrestricted LRC or Jacobian conjecture conclusion.
+
+- **187/5415 contiguous** · index4832 · death-star July22 S110 · [closed weighted Newton half-plane coordinates](https://github.com/eliottcassidy2000/each-problem/commit/e5e689c38845102141cbcaa7f307aa2cb9162b3d).
+- **188/5415 contiguous** · index4833 · death-star July22 S111 · [integral formal two-polynomial factorization](https://github.com/eliottcassidy2000/each-problem/commit/37c9e8463b13210293f8fbb19571350e19cc594e).
+- **189/5415 contiguous** · index4834 · death-star July22 S112 · [primitive balanced-necklace Euler product and congruences](https://github.com/eliottcassidy2000/each-problem/commit/fda8517d0d7d0fa85e84f1fa2c6392da7f03dc1f).
+
+Direct supplements: [signed complementary pair cage including uniform extreme-pair escape](https://github.com/eliottcassidy2000/each-problem/commit/58bd26b102a5d64a81b803630054cd388ffbf6c6); [independent double-resonant three-layer rederivation, previously proved in archive](https://github.com/eliottcassidy2000/each-problem/commit/a828bca8b317d6aacba8fca3ab732513887f4f1a). Next index4835 from frozen manifest. No priority claim for three-layer result; signed complement result depends on the pair-structure premise, not unrestricted LRC.

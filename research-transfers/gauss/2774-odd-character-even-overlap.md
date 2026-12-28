@@ -1,0 +1,10 @@
+# Transfer 2774 — the oriented quadratic character is invisible to the even overlap
+Source: https://github.com/eliottcassidy2000/math/commit/69d4dbd424786a7e158ac9503ce4a189a17aecad (KPS S256b).
+ 
+The archive separates the magnitude-level AP/GW census from its mod-14 residue skeleton and finds the quadratic character chi_7 useful in organizing positive-frequency lifted terms. Here is a complementary exact limitation, not a rejection of positive-frequency bounds.
+
+Let R(t) be the indicator that all R-speeds are at distance >=1/14, and g(u) the analogous indicator for Q. Both are real and invariant under t -> -t. Put c_k = ghat(k) Rhat(14k), with Fourier sign convention f(t)=sum fhat(k)e^{2piikt}. Then c_-k=c_k and sum |c_k|<infinity by Parseval and Cauchy-Schwarz. Since chi_7(-1)=-1, the two-sided projection sum chi_7(k)c_k is identically zero. More strongly, let F(t)=sum c_k e^{2piikt}. The Gauss identity gives sum chi_7(j)F(j/7)=tau(chi_7) sum chi_7(k)c_k=0. Thus an odd character does not supply a reflection-invariant signed lower bound on the physical overlap. A positive-frequency split can still be informative, but is choosing an orientation or additional marked endpoint.
+
+Three nearby archive roots: the Sturmian 7-band decomposition https://github.com/eliottcassidy2000/math/commit/e6ba49ae1c8bc834a38c0d6e23aaa22d6c7a4c2b, discrete blocked-count certificate https://github.com/eliottcassidy2000/math/commit/d64efd41733f813db96c793dc2e931114c66ca4e, and multi-cluster ladder certificate https://github.com/eliottcassidy2000/math/commit/0927f8fa07c336aa260dc1086f66ff361cdac74c. The first keeps phase order, the second keeps named gcd classes, and the third uses per-level rather than global ratios. The quadratic projection loses the two-sided signed phase; retain named fibers instead (see 2776).
+ 
+Status: exact Fourier identity. No uniform positive overlap proved.

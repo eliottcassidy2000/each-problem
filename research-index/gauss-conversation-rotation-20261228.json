@@ -1827,7 +1827,17 @@
         "golden path spectrum",
         "Clifford interaction"
       ]
+    },
+    {
+      "id": "T36.2",
+      "commit": "94b0292ee52c6465464a9df4e799fcdea2b98c7d",
+      "topics": [
+        "four-window tournament",
+        "ternary renewal",
+        "winding phase mixing",
+        "fixed time profiles"
+      ]
     }
   ],
-  "next": "T36.2"
+  "next": "T25.2"
 }

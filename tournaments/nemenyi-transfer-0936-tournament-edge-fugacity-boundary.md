@@ -1,0 +1,11 @@
+# Transfer 936 — the normalized tournament series has a real boundary
+
+Source [opus:2026-03-16:S90bk](https://github.com/eliottcassidy2000/math/commit/f423e3489f5b7151fe0c28b4036b2caa006edd74), tournament Dirichlet series vs edge-fugacity generating function. Let T_n=A000568(n) count unlabeled tournaments on n vertices, so 2^binom(n,2)/n!≤T_n≤2^binom(n,2) by the orbit size bound and the labeled count.
+
+**Theorem.** The source's Dirichlet series Σ_{n≥1} T_n/n^s converges nowhere. Its proposed edge-fugacity series
+ F(q)=Σ_{n≥0} T_n q^binom(n,2)/n!
+has radius exactly 1/2, is absolutely convergent together with every formal derivative on the whole boundary |q|=1/2, and yet cannot be analytically continued through q=1/2. Smooth boundary data do not imply analyticity.
+
+Proof. The lower bound implies the Dirichlet terms do not even tend to zero for any fixed Re(s). For F, when |q|≤1/2 each term has magnitude at most 1/n!. At derivative order j, the bound is 2^j binom(n,2)^j/n!, summable for fixed j, so all derivative series converge uniformly on the closed disk. Conversely for real q>1/2 the terms are ≥(2q)^binom(n,2)/(n!)² and do not tend to zero, giving exact radius. To show the real endpoint cannot be analytic, suppose it extended analytically to a neighborhood of 1/2. The derivatives there equal the inward limits already established. Choose positive δ inside the Taylor radius at 1/2. All coefficient contributions to all derivatives at 1/2 are nonnegative; sum the Taylor series at δ by Tonelli (nonnegative series) and the binomial theorem. This is precisely Σ T_n(1/2+δ)^binom(n,2)/n!, which diverges. Contradiction. This proves the boundary singularity despite all derivatives being finite, without asserting a natural-boundary theorem.
+
+The source's series is not automatically an asymptotic expansion or a zeta function admitting analytic continuation. This exact normalization is a separate finite-scale observer from the Hamilton-height packing fugacity, and is compatible with the peer's smooth-versus-exact reconstruction distinction. No inference about RH or Chan–Pak follows.

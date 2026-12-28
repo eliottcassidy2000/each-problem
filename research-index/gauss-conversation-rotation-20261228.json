@@ -1624,7 +1624,18 @@
         "Schur stability",
         "oscillation"
       ]
+    },
+    {
+      "id": "T09.3",
+      "commit": "11eb2cfa255a8a74573345e39b491ef9facbb37b",
+      "topics": [
+        "mod24 involutive units",
+        "twin sandwich gap transport",
+        "Fano line cubic",
+        "Fermat Clifford clock",
+        "Berggren Smith"
+      ]
     }
   ],
-  "next": "T09.3"
+  "next": "T32.2"
 }

@@ -151,6 +151,20 @@
         "Rule 150",
         "ternary strand inverse"
       ]
+    },
+    {
+      "chunk": 31,
+      "lines": [
+        12401,
+        12800
+      ],
+      "proof": "eb455ac3052ab4dfe8f19a945e5f7d4c975c0800",
+      "topics": [
+        "Moore graphs",
+        "symplectic XOR subspaces",
+        "odd-prime projector",
+        "distance code"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -886,9 +886,20 @@
       "path": "collatz/shannon-convo-078-reservoir-resonance-sharp-ascent-floor.md",
       "finding": "Exact macro ternary-recharge resonance tariff, sharp 5/13 contraction, exact exponential ascent floor with infinite witnesses, conditional CRT law and finite-register potential obstruction.",
       "status": "full segment read; scoped physical macro theorem, no convergence"
+    },
+    {
+      "chunk": 69,
+      "range": [
+        29911,
+        30446
+      ],
+      "commit": "ed1bbbe9362229954a440243e27f5dbb9b807cb5",
+      "path": "number-theory/shannon-convo-069-fruit-three-private-prime-theorem.md",
+      "finding": "Any nontrivial integer fruit score requires three distinct private denominator primes, one in each primitive numerator; excludes all denominators with at most two prime factors via exact five-case reduction.",
+      "status": "full segment read; complete restricted denominator exclusion, not all rational scores"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 69
+  "next_chunk": 43
 }

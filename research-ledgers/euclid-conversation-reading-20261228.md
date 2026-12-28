@@ -71,6 +71,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 34/127: chunk101, lines38295–38719. Read in full. [Named partial Fourier echo on rooted forests](https://github.com/eliottcassidy2000/each-problem/commit/46020a2e9e42ba8cf1ddff5e1aee30d6015c4df6). Exact arbitrary-edge Gauss radical formula, odd-q connected complement measures local pinned Laplacian kernel. Root-path Gram reduces forest torsion. Ten pentagon charts: six repaired, three distance-two, one distance-three; at q4 distance-two echoes vanish, original ratio2, at q3 original ratio9. 3,792 cases,353,886 exact potential pairs. Finite quantum model, no empirical or Chan–Pak proof. Next chunk86.
 
+- 35/127: chunk86, lines32623–33067. Read in full. [Complete low-excess curvature spectrum](https://github.com/eliottcassidy2000/each-problem/commit/0bdfa4849303ef0572f8ff116f3e7494ea19083e): five exact energies at r>=8, including the disconnected seam and triangle fan collision, with named counts. No general Collatz or Hamilton proof.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

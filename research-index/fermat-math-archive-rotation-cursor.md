@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1031/7425**. Next expanded **6967**, base 2265 tournament_fractal_xor_atoms_20261205. Wrap at 7424→0 until 5936.
+Completed **1036/7425**. Next expanded **6972**, base 2270 twin_sandwich_arithmetic_geometric_lift_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1106,3 +1106,9 @@ Completed **1031/7425**. Next expanded **6967**, base 2265 tournament_fractal_xo
 | 6964 | 2262 | tiling_boundary_resolution_and_reverse_digit_archive_20261205 | [Arc limits have a genuine annular obstruction](https://github.com/eliottcassidy2000/each-problem/commit/2be6d3bd66235fcb92c2ce0e9add5a991c4af0f6) |
 | 6965 | 2263 | totient_catalan_fermat_square_moore13_20261205 | [Moore 57: three further modular Jordan controls](https://github.com/eliottcassidy2000/each-problem/commit/7e92f93353930c19ec05991534047ecc6d9397f6) |
 | 6966 | 2264 | tournament_fifteen_boundary_20261205 | [Parity-preserving 23-to-25 padding has a paid perfect matching](https://github.com/eliottcassidy2000/each-problem/commit/4bfc658777dd7dd7381f0e360d6d53a5bbe4a40f) |
+
+| 6967 | 2265 | tournament_fractal_xor_atoms_20261205 | [Second nonzero weight of the full triangle XOR code](https://github.com/eliottcassidy2000/each-problem/commit/971f43af456c372d5707e784364fc1727170728f) |
+| 6968 | 2266 | transitive_blue_exit_nonbacktracking_forks_20261205 | [Collision-free nonbacktracking returns have a Poisson fixed-point law](https://github.com/eliottcassidy2000/each-problem/commit/a42f6cd7cd3dbceb3016bf14236cf7daecf957a1) |
+| 6969 | 2267 | twelve_120_decimal_fibonacci_packets_20261205 | [Alternating digit powers have an exact base-plus-one modulus](https://github.com/eliottcassidy2000/each-problem/commit/5aec114862de908bc691e492851336ef55a2d447) |
+| 6970 | 2268 | twin_centers_gap_wheel_and_square_relay_20261205 | [Exact finite wheel bound for repeated twin-center gap](https://github.com/eliottcassidy2000/each-problem/commit/b68cc17d34e82ca66b7993c001c8260b7c050250) |
+| 6971 | 2269 | twin_gap_five_slot_paley_golden_closure_20261205 | [Full marked Paley-to-circulant edit spectrum](https://github.com/eliottcassidy2000/each-problem/commit/3cc573b5ff6d7bd8bc631d6056c27a5e6324d0a7) |

@@ -919,9 +919,20 @@
       "path": "convo/shannon-c057-one-flip-three-box-apex-compiler.md",
       "finding": "Exact all-width marked one-flip Chan-Pak compiler from three-box paths; gives every 2^r+1 at r>=5 on r+1 vertices, including any future Fermat primes.",
       "status": "proved construction; unrestricted coverage open"
+    },
+    {
+      "chunk": 53,
+      "range": [
+        22141,
+        22540
+      ],
+      "commit": "f29c0116ad6726ad10b90f80163c185f66b6b20e",
+      "path": "tournament/shannon-convo-053-six-binary-digits-and-odd-cycle-layer-threshold.md",
+      "finding": "Exact normalized A000568 modulo 64; each odd Burnside cycle layer has sharp all-order 2-adic threshold with unique lowest phase type.",
+      "status": "full segment read; exact low-bit formula and proof"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 53
+  "next_chunk": 11
 }

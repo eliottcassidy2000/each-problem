@@ -897,9 +897,20 @@
       "path": "number-theory/shannon-convo-069-fruit-three-private-prime-theorem.md",
       "finding": "Any nontrivial integer fruit score requires three distinct private denominator primes, one in each primitive numerator; excludes all denominators with at most two prime factors via exact five-case reduction.",
       "status": "full segment read; complete restricted denominator exclusion, not all rational scores"
+    },
+    {
+      "chunk": 43,
+      "range": [
+        17389,
+        17906
+      ],
+      "commit": "073434160acd95e1651e212239b6d3a4087930e0",
+      "path": "number-theory/shannon-convo-043-rational-three-cycle-secant-and-two-prime-height.md",
+      "finding": "Exact rational quadratic 3-cycle secant conic bijection; complete support-two denominator classification by Fermat/Mersenne primes plus t=1,8; primitive square-sum CRT path criterion.",
+      "status": "full segment read; complete restricted classification and explicit Fermat equivalence, no prime exclusion"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 43
+  "next_chunk": 57
 }

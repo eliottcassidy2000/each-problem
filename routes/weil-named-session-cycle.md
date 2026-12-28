@@ -1483,3 +1483,9 @@ Direct supplement [two-apex ordered-cover weighted circulation and independent f
 - **228/5415 contiguous** · index4873 · Klein July23 S413 · [exact squared-distance Chebyshev covariance](https://github.com/eliottcassidy2000/each-problem/commit/4b0ff37f06681eae5cfbfa8267fdde1f25e6f60c).
 
 Direct supplement [six-runner safe mass improved to 82/385 via two graph layers](https://github.com/eliottcassidy2000/each-problem/commit/c1a022454e39a07c678797c454bba5db0e53335d). Next index4874. No unrestricted LRC or source identification.
+
+- **229/5415 contiguous** · index4874 · Klein July23 S414 · [log/pi class audit](https://github.com/eliottcassidy2000/each-problem/commit/92662575c09ca0519ec176ebc92cd9448478d408).
+- **230/5415 contiguous** · index4875 · Klein July23 S415 · [sharp interval-band overlap and peeling](https://github.com/eliottcassidy2000/each-problem/commit/ed657a74c1d6fd6027ce54522e0bbfa78324e1e9).
+- **231/5415 contiguous** · index4876 · Klein July23 S415b · [all-height defect-two, three and four exclusion at 3/41](https://github.com/eliottcassidy2000/each-problem/commit/9d6b8a194ebb286a47ff7d3d9a0b505d1700bc4c).
+
+Next index4877. Exact peeling of the specified near-AP family; no unrestricted LRC result. Defects five and greater remain to be tackled.

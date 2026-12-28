@@ -1617,3 +1617,9 @@ Direct [lattice phase first-hit correction](https://github.com/eliottcassidy2000
 - **294/5415 contiguous** · index4939 · Opus Sep27 S17 · [Chowla dyadic reflection and cycle valuation obstruction](https://github.com/eliottcassidy2000/each-problem/commit/5790ea924c4b411bec9e1cba476412dc23a2fa89).
 
 Direct [span-six terminal-specific minimum deck through depth25](https://github.com/eliottcassidy2000/each-problem/commit/64368084f924eb5990fef99198dfcacf0e1e391d); 74 physical replays. Next index4940. No infinite positive Collatz address, Chowla termination, or aliquot convergence theorem.
+
+- **295/5415 contiguous** · index4940 · Opus Sep27 S18 · [finite-depth marked visit CRT uniformity fence](https://github.com/eliottcassidy2000/each-problem/commit/63cd0ae017d908dada4b7f2f80ebdfb431543f1b).
+- **296/5415 contiguous** · index4941 · Opus Sep29 S19 · [seed-one harmonic first-hit Cesàro necessary condition](https://github.com/eliottcassidy2000/each-problem/commit/a5c41992d7b3ccf45c14a1001d9d45f980385b1f).
+- **297/5415 contiguous** · index4942 · Opus Sep29 S20 · [one-step Fourier energy and dyadic solenoid law](https://github.com/eliottcassidy2000/each-problem/commit/22100faa659931772a5377645c632321aa159c89).
+
+Direct [joint bounded-shadow growth and address pressure curve](https://github.com/eliottcassidy2000/each-problem/commit/2ab24b21dade80c1465318964b61cc6b3b416d92) extends peer full reset grammar. Next index4943. No unrestricted Fourier mixing bound, log-time density proof, or physical positive integer address.

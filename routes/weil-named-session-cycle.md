@@ -1675,3 +1675,10 @@ Next index4964. Scope: one CM curve, odd affine-group family, unconditional marg
 - **321/5415 contiguous** · index4966 · Opus Oct8 S22 · [Logarithmic digit certificate for base-p offset accessibility](https://github.com/eliottcassidy2000/each-problem/commit/7282ce288a74dd393f1c4191c4ec1854a2863eb0).
 
 Next index4967. Scope: weighted pair kernel, finite fan no-meeting window and deterministic p-adic accessibility only; no universal integer convergence.
+
+
+- **322/5415 contiguous** · index4967 · Opus Oct12 S23 · [Exact extremal Bellman completions on true draws](https://github.com/eliottcassidy2000/each-problem/commit/415613fc547bb25f052b13e16dd15328f64c2dfe).
+- **323/5415 contiguous** · index4968 · Opus Oct12 S24 · [Six-color upper certificate for the q=13 unit circle graph](https://github.com/eliottcassidy2000/each-problem/commit/993f59b6e47ee6f2da9edb093b88eecf98d9bd2e).
+- **324/5415 contiguous** · index4969 · Opus Oct13 S25 · [Coalescence forces residue neutrality but permits a global bias](https://github.com/eliottcassidy2000/each-problem/commit/7350cfca810097859176fbc4f4d9f752a38c34a4).
+
+Next index4970. Scope: finite game closure, exact q13 six-color upper bound, residue neutrality for coalescence invariant; no five-color impossibility or stopping-time mean limit.

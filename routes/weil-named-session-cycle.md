@@ -1611,3 +1611,9 @@ Direct peer supplement [antipair multiswap monotonicity](https://github.com/elio
 - **291/5415 contiguous** · index4936 · Opus Sep27 S14 · [bounded-shadow countable full-branch Cantor carrier](https://github.com/eliottcassidy2000/each-problem/commit/66b4944a6cf5455a72c35f03940054543c18816d).
 
 Direct [lattice phase first-hit correction](https://github.com/eliottcassidy2000/each-problem/commit/e5ade536e7caf459451eeeeb6f4b10f55a7bf591) extends peer log-free error in the ideal constant-threshold model; no physical first-order coefficient claim. Next index4937. No positive integer realization of infinite shadow code, no shell revisit theorem for real orbits.
+
+- **292/5415 contiguous** · index4937 · Opus Sep27 S15 · [critical tilted spine renewal and survival constant](https://github.com/eliottcassidy2000/each-problem/commit/2e56dccd309493bc4cf04a4216d2f1b9d896bf8b).
+- **293/5415 contiguous** · index4938 · Opus Sep27 S16 · [all fixed-class aliquot driver loss constants](https://github.com/eliottcassidy2000/each-problem/commit/35781edae367b0f20fab6accc16ad519d4dfabbc).
+- **294/5415 contiguous** · index4939 · Opus Sep27 S17 · [Chowla dyadic reflection and cycle valuation obstruction](https://github.com/eliottcassidy2000/each-problem/commit/5790ea924c4b411bec9e1cba476412dc23a2fa89).
+
+Direct [span-six terminal-specific minimum deck through depth25](https://github.com/eliottcassidy2000/each-problem/commit/64368084f924eb5990fef99198dfcacf0e1e391d); 74 physical replays. Next index4940. No infinite positive Collatz address, Chowla termination, or aliquot convergence theorem.

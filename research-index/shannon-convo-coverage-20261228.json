@@ -952,9 +952,20 @@
       "path": "convo/shannon-c107-three-route-fixed-time-holonomy-mixing.md",
       "finding": "Exact fixed-time affine holonomy constraint, all states attained, uniform diffusive phase mixing bounds and lower scale obstruction.",
       "status": "full segment read; exact stochastic counting theorem"
+    },
+    {
+      "chunk": 94,
+      "range": [
+        40813,
+        41184
+      ],
+      "commit": "731046d0793fe1a75cbdd21a2d046ff6fae77453",
+      "path": "tournament/shannon-convo-094-sevenfold-dyadic-tail-bank.md",
+      "finding": "Complete singleton-beat pointed core order-eight compiler: 36 signed dyadic sevenfold rays, 27 normalized odd-coefficient rays; pure 7(2^e±1) absent in scoped architecture.",
+      "status": "full segment read; explicit strong Chan-Pak construction families and complete bounded-core exclusion"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 94
+  "next_chunk": 42
 }

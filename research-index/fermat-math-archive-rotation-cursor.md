@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1036/7425**. Next expanded **6972**, base 2270 twin_sandwich_arithmetic_geometric_lift_20261205. Wrap at 7424→0 until 5936.
+Completed **1041/7425**. Next expanded **6977**, base 2275 zeta7_dyadic_2_4_8_selector_cutoff_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1112,3 +1112,9 @@ Completed **1036/7425**. Next expanded **6972**, base 2270 twin_sandwich_arithme
 | 6969 | 2267 | twelve_120_decimal_fibonacci_packets_20261205 | [Alternating digit powers have an exact base-plus-one modulus](https://github.com/eliottcassidy2000/each-problem/commit/5aec114862de908bc691e492851336ef55a2d447) |
 | 6970 | 2268 | twin_centers_gap_wheel_and_square_relay_20261205 | [Exact finite wheel bound for repeated twin-center gap](https://github.com/eliottcassidy2000/each-problem/commit/b68cc17d34e82ca66b7993c001c8260b7c050250) |
 | 6971 | 2269 | twin_gap_five_slot_paley_golden_closure_20261205 | [Full marked Paley-to-circulant edit spectrum](https://github.com/eliottcassidy2000/each-problem/commit/3cc573b5ff6d7bd8bc631d6056c27a5e6324d0a7) |
+
+| 6972 | 2270 | twin_sandwich_arithmetic_geometric_lift_20261205 | [Exact fourth prime-factor rung of the dyadic square lift](https://github.com/eliottcassidy2000/each-problem/commit/a5fc74de2ede049dde5277e95b32a669464d6855) |
+| 6973 | 2271 | umbral_poisson_gaussian_mirror_prime_sandwich_20261205 | [Sharp alphabet-degree Mahler lower bound for biased phase means](https://github.com/eliottcassidy2000/each-problem/commit/c0d05130bf085180e1948cec743169afe5e9d4a4) |
+| 6974 | 2272 | unit_distance_rank8_tournament_defects_20261205 | [When the geometric skew-sign rank reaches its exact upper bound](https://github.com/eliottcassidy2000/each-problem/commit/e9502fa17f5d7c873fa08be7f9a3b846199a4052) |
+| 6975 | 2273 | z2_ordinal_signed_interfaces_20261205 | [Variable inner rank resets have an exact ordinal sum](https://github.com/eliottcassidy2000/each-problem/commit/2943bdd2fc906c22c0bb49e4ac9239af575e3b16) |
+| 6976 | 2274 | zero_sign_skeleton_quadratic_dyadic_gate_20261205 | [Every integer quadratic gate has two attracting dyadic phases](https://github.com/eliottcassidy2000/each-problem/commit/04a3ab4137c776032db0e73cddb0296ecf664210) |

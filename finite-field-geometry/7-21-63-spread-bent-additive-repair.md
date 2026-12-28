@@ -1,0 +1,16 @@
+# The 7→21→63 field ladder has an exact binary additive repair
+
+In F_{q²}, q=2^r, the q+1 one-dimensional F_q subspaces form a spread of q+1 binary r-flats. For a set S of d selected spread lines, let D be the union of their nonzero elements, |D|=d(q-1). For any target x≠0, the number of ordered representations x=y+z with y,z∈D is exactly
+q-2+(d-1)(d-2), if the line of x is selected;
+d(d-1), otherwise.
+At x=0 the count is d(q-1).
+
+Proof. Same-line summands reach a nonzero x precisely on its selected line, with q-2 possibilities. Two distinct lines span the entire F_q plane, so every pair of such lines gives one ordered decomposition, but a summand is zero iff x belongs to either line. This proves the formula. Equivalently, every nontrivial additive character χ(x)=(-1)^Tr(a x) vanishes identically in exponent on exactly one spread line, by nondegeneracy of the F_q trace pairing and the relative trace to F_q. Its unnormalized Fourier coefficient on D is q-d if that line is selected and -d otherwise. Each line accounts for q-1 nontrivial characters.
+
+At q=8, choose the three lines F_8, ωF_8, ω²F_8, ω∈F_4^* of order three. Because their intersections are zero, D=F_4^*F_8^* has 21 elements. The signed additive spectrum is +5 (21 chars) and -3 (42 chars); ordered nonzero target counts are 8 versus6, not uniform. For q=8,d=1 the Fourier spectrum has a unit-normalized mode, exactly the F8 subspace obstruction. For q=8,d=9 the full F64^* has Fourier coefficient -1 for every nontrivial char and every nonzero x has 62 representations.
+
+The *exact next additive repair* is d=4, not d=9: select any one of the six remaining spread lines. The resulting 28-set has each nonzero target exactly 12 representations and all 63 nontrivial Fourier magnitudes equal 4. In general for any even q, d=q/2 gives a Hadamard difference set with k=q(q-1)/2, lambda=q(q-2)/4, and a bent Boolean indicator (its ±1 Fourier magnitudes are q, including the trivial coefficient). Conversely for 1<=d<q+1, constant nonzero representation counts require q-2d=0. Thus the repair is minimal and unique in its SIZE within the spread grammar.
+
+All six d=4 completions necessarily break the order-three multiplication symmetry of the 21-set: F_4^* acts freely on the nine F8-lines, since a stabilizer of any such line would lie in F4^*∩F8^*={1}; hence every invariant line-set has size divisible by3. They form two C3 orbits of three completions. This is a precise 21→28 repair obstruction under cyclic symmetry, while 21→63 preserves it. It does not prove anything about the missing Hamilton counts 7 or21; the operation is additive convolution in a specified finite field, not tournament substitution.
+
+The same Fourier formula gives the exact additive-walk distribution after L steps from 0: P_L(x)=q^-2[1+( (q-d)/(d(q-1)))^L Σ_selected chars χ(x)+((-1)/(q-1))^L Σ_other chars χ(x)]. This keeps the named 21-element subgroup rather than treating it as a random subset. Exact raw representation counts require only the two line types and work at every field rung.

@@ -1,0 +1,7 @@
+# Transfer 2723 — Sharp finite biquadratic moment envelope
+Source [S70](https://github.com/eliottcassidy2000/math/commit/d7a9b3f53d112734c2dca2e5dc777a00faea47d0), HYP-3132.
+The archived dual g(t)=(t-1)(t-2)(t-4)(t-5)=(u^2-1)(u^2-4), u=t-3, has exact finite-moment optimization on 0<=t<=6. Let V=u^2 in {0,1,4,9}, s=E V. Then
+ E g = E V^2 -5s+4.
+ The sharp maximum is 4+4s, using V^2<=9V, attained by support {0,9} in V.
+ The sharp minimum is 4-5s+ (a+b)s-ab on a<=s<=b for adjacent a,b in {0,1,4,9}. Indeed (V-a)(V-b)>=0 on the discrete grid, with equality exactly at a,b; a convex mixture realizes each s. Thus minima are 4-4s on [0,1], 0 on [1,4], 8s-32 on [4,9]. This holds even with E u=0 by symmetrizing signs. For q_t=P(T=t), g/4 is 10 at 0,6, 1 at 3, 0 elsewhere. Hence the exact allowed bimodality interval at fixed variance s (center 3) is [max(1-s,0,2s-8),1+s]. At the consecutive eight-sector source counts (962,718,500,312,238,150,60)/2940, s=(9*(962+60)+4*(718+150)+500+238)/2940=13408/2940. The universal interval is wide. No reflection argument alone can close the physical dip; it needs a bound on the actual fourth moment at that second moment.
+Related: the previous fixed-cardinality octahedral trade and peer's order-10 pack-root witness both show the danger of treating a scalar or positivity constraint as a physical model. This is an exact relaxed LP, not LRC14.

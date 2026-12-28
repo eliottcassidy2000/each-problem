@@ -929,6 +929,21 @@
         "one-apex recurrence and two-apex common-height register",
         "uniform log-two density obstruction for one-apex word orbits"
       ]
+    },
+    {
+      "chunk": 3,
+      "lines": [
+        1201,
+        1600
+      ],
+      "proof": "b0a5e67076ebe985ec8913066f67b7c5a6974706",
+      "topics": [
+        "octagonal chord ratio and silver ratio",
+        "exterior algebra three-step nilpotence",
+        "spinorial eightfold and projected fourfold recurrence",
+        "Bott periodicity versus eta nilpotence",
+        "exact cyclic rainbow window ranks and sharp seam"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

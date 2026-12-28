@@ -1717,3 +1717,10 @@ Next index4982. Scope: balanced pairs for nontrivial symmetry and cyclic join, s
 - **339/5415 contiguous** · index4984 · Opus Oct17 S40 · [Paley adjacent-block fence](https://github.com/eliottcassidy2000/each-problem/commit/f8b8de41af13f4fd2890be86c175c0aac1182c71).
 
 Next index4985. Scope: stronger list-extension lower bound, reflection residue of four-bar counts, exact adjacent-block local obstruction; no unrestricted coloring or Paley ranking answer.
+
+
+- **340/5415 contiguous** · index4985 · Opus Oct17 S41 · [Normalized ROOT energy variance identity](https://github.com/eliottcassidy2000/each-problem/commit/281a6a1865f4db26aa3f6bb20c285e86c150d0bd).
+- **341/5415 contiguous** · index4986 · Opus Oct17 S42 · [Period-12 stopped-frontier increment saving](https://github.com/eliottcassidy2000/each-problem/commit/457d5e197a152c5363de97c17e78dc66f0a00101).
+- **342/5415 contiguous** · index4987 · Kind-pasteur Oct18 S1 · [Derived fat-point H2 exact first weight](https://github.com/eliottcassidy2000/each-problem/commit/0b70d484c243e744165ebc09109ea9026e763d72).
+
+Next index4988. Scope: normalized versus raw energy, physical first-hit speed envelope, all-N>=3 Koszul H2 onset; no uniform raw energy or classical freeness assertion.

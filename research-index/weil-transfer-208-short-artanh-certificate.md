@@ -1,0 +1,6 @@
+# Short rational certificate for the archived artanh surplus (transfer208)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470, index4853, kind-pasteur July23 S129. Historical provenance speculation is not promoted to a theorem. The numerical certificate itself can be compressed exactly.
+
+A=1285/896, B=8847357/2974400, w=2457/6592. Let u=(x-1)/(x+1), 0<u<1. Define L_j=2 sum_(i=0)^(j-1) u^(2i+1)/(2i+1), U_j=L_j+2u^(2j+1)/[(2j+1)(1-u²)]. By positive Taylor expansion L_j<log x<U_j. Already j=2 for both A and B gives w L_2(B)-U_2(A)>1/25 and w U_2(B)-L_2(A)<1/20. In decimals the interval is about (0.0402254,0.0462898); those approximations are illustrative, the comparisons are integer cross-multiplications. The high precision older 51-digit audit is unnecessary for this one threshold. Here u_A=389/2181, u_B=5872957/11821757, so the bound is a short rational certificate with no external constant.
+
+It also excludes interpreting this numerical surplus alone as a 1/14 clearance: even its rigorous upper bound is below 1/20<1/14. Any inference to the larger target must visibly include an additional bridge. This is a numerical inequality, not a uniform runner argument or source identification.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 4,
+  "next_chunk": 5,
   "completed": [
     {
       "chunk": 66,
@@ -314,6 +314,15 @@
       ],
       "commit": "d304a8a55c724f8ab7091467ac3344a34af44cf0",
       "topic": "sharp two-defect cyclic exterior seam, exact Jordan ranks and 24-state lift"
+    },
+    {
+      "chunk": 4,
+      "lines": [
+        1501,
+        2000
+      ],
+      "commit": "1de5810c09d7ae9e88e8679453d692ab1a4c7779",
+      "topic": "sharp split reciprocal seam, finite threshold quotients, minimal profinite compactification and Collatz boundary"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

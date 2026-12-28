@@ -1,0 +1,8 @@
+# Exact orbit layers for the Eisenstein rotation and Singer marked subset
+Source: https://github.com/eliottcassidy2000/math/commit/92ee992443a158d75f91ac901c44a73b418203b0 (Klein S24).
+
+For n>=3 set D=n²−n+1, q=n−1, on Z/D multiplication by n has exact order six because n²=n−1 and n³=−1, and n, n² are neither 1 nor −1 modulo D. Fixed-set sizes for powers j=0..5 are (D,1,g,1,g,1), where g=gcd(n−2,3): gcd(n−1,D)=1, n²−1=n−2, D≡3 mod n−2, and D odd. Consequently the complete cyclic orbit histogram is one fixed origin, (g−1)/2 two-element orbits, and (D−g)/6 six-element orbits; no three-element orbits. Burnside orbit count (D+3+2g)/6.
+
+For a translation-normalized perfect difference set of size n invariant under q=n², its fixed subgroup of size g meets the set in exactly n mod3 fixed points: if n≠2 mod3, g=1 and membership is determined by the residue; when n=2 mod3, g=3 and exactly two of the three fixed points belong to the set. This sharpens the 3-fold rotation claim by identifying its fixed-point seam. The assumption of a chosen q-invariant translate is explicit.
+
+No perfect difference set with k>=3 can be invariant under ANY central reflection x→b−x in an odd cyclic group. For distinct x,y in the set, the pair (b−y,b−x) has the same directed difference x−y. Uniqueness forces x=b−y, for every distinct pair, impossible for three points. Thus even up to translation, sixfold invariance is forbidden, not merely absent in sampled Singer sets. The lattice rotation and the physical difference set have fundamentally different marked symmetry; continuous hexagonal covering optimality cannot be transferred merely by symmetry. No LRC proof.

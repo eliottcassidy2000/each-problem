@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 74,
+  "next_chunk": 75,
   "completed": [
     {
       "chunk": 66,
@@ -80,6 +80,15 @@
       ],
       "commit": "ad83f57f795f9675e1122b61520a7635e52425a0",
       "topic": "exact Berggren signed doubling macros and no persistent physical binary branching"
+    },
+    {
+      "chunk": 74,
+      "lines": [
+        36501,
+        37000
+      ],
+      "commit": "bbb555b7e6bab801b964dad225331e97cb3b905a",
+      "topic": "binary quadratic critical-period Frobenius factor law and exact dyadic cube boundary"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

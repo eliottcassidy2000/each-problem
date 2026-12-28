@@ -1797,7 +1797,17 @@
         "strict convex dispersion",
         "Chan-Pak"
       ]
+    },
+    {
+      "id": "T35.2",
+      "commit": "bb991368de0617d791fb5163664d3af6378b7c9c",
+      "topics": [
+        "relative phase torus",
+        "switching class circular order",
+        "fixed polarity cyclicity",
+        "centered score walk"
+      ]
     }
   ],
-  "next": "T35.2"
+  "next": "T08.1"
 }

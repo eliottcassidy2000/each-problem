@@ -3183,10 +3183,18 @@
       "output": "chan-pak/shannon-transfer-397-s28-bounded-H-all-order-core-census.md",
       "commit": "d96030e6e62ffff787c48927895119ef4142a136",
       "proof": "Strong deletion heredity and Hamilton insertion injection; complete all-order H≤127 census of 713 strong classes, 908 ordered SCC cores, exact singleton insertion generating function."
+    },
+    {
+      "index": 90,
+      "raw_index": 91,
+      "id": "kind-pasteur:2026-03-07:S29",
+      "output": "chan-pak/shannon-transfer-398-s29-typed-master-weighted-square-smith.md",
+      "commit": "db41a5b645dd455ab68c19f04d0adc847dbfbbbb",
+      "proof": "Exact typed rank 1+floor((n²+3)/12), distinct partitions nullity, full rectangular weighted-square Vandermonde Smith algorithm and closed initial unit-only valuations; source tangent sign correction."
     }
   ],
-  "next_index": 90,
-  "next_id": "kind-pasteur:2026-03-07:S29",
+  "next_index": 91,
+  "next_id": "kind-pasteur:2026-03-07:S30",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3215,6 +3223,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 91,
+  "raw_next_index": 92,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

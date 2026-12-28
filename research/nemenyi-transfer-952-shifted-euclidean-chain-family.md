@@ -1,0 +1,9 @@
+# Shifted product family: Sylvester and Perrin-like chains
+
+[Source S90ca](https://github.com/eliottcassidy2000/math/commit/dfbaf36f0b1e1432eb29c05ff59d51fc8154bd14), five purported chains. There is a whole integral family f_a(x)=x²+ax−a, a∈Z, characterized among monic quadratics by the identity f_a(x)+a=x(x+a). Choose x_0>max(1,1−a), gcd(x_0,a)=1; then the orbit is positive and strictly increasing since f_a(x)−x=(x−1)(x+a)>0.
+
+**Theorem.** For every n, x_n+a=(x_0+a)∏_{i<n}x_i; all x_i are pairwise coprime. Indeed every prime dividing x_i sends the next state to −a, a fixed point mod p. Since gcd(x_{i+1},a)=gcd(x_i²,a)=1, that prime is not a divisor of a, so never recurs. This includes a=−1 Sylvester, a=1 Perrin-like, and gives unbounded many fresh prime factors for every a with appropriate seed, independently of whether whole terms are prime.
+
+Every prime p dividing any term after the initial one satisfies (a(a+4)/p)∈{0,1} for odd p: previous state solves x²+ax−a=0 and (2x+a)²=a²+4a mod p. For a=−1 this is the Eisenstein split class 1 mod3 except the ramified 3; for a=1 it is the golden split class ±1 mod5 except 5. In the latter chain starting at 3, the mod5 orbit is 3→1→1; thus no ramified 5 ever occurs; all later terms are 1 mod5 and have an even number (multiplicity) of prime factors 4 mod5. They are also odd. Both families have exact cumulative factor histories but the local prime channel changes with the discriminant.
+
+This is the general literal Euclidean product mechanism behind 42+1=43 and the longer 3→11→131 chain. A composite intermediate term does not break the infinite fresh-factor theorem; a primality assertion remains separate. No exhaustive five-chain classification follows.

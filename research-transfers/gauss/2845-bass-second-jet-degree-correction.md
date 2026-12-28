@@ -1,0 +1,6 @@
+# Transfer 2845: second Bass jet and integral cut-cycle caveat
+Source https://github.com/eliottcassidy2000/math/commit/f9d3b386daaa9aaa047ff06ab2f6e60a4521417b (Klein S34).
+For connected graph n vertices m edges, cycle rank r=m-n+1≥2, put B(u)=I-u A+u²(D-I). At u=1, B=L. If tau is the spanning tree number, e=1/sqrt(n) * 1, pseudoinverse L+, T=L+D-2I, U=D-I, w=(I-ee^T)Te, then
+det B(1+eps)= n tau [a eps + (b-w^T L+ w + a tr(L+T)) eps²]+O(eps³),
+a=2(r-1)/n, b=(2m-n)/n.
+Proof: split e and its orthogonal complement. The lower block is L restricted to e⊥ plus eps T plus eps² U. Its determinant at 0 is n tau by the matrix-tree theorem; first derivative relative is tr(L+T). Its Schur complement is a eps+(b-w^T L+ w)eps²+O(eps³). Multiplication proves identity. In particular the first jet is 2(r-1)tau, but the second adds the degree-current energy w^T L+w=(d-mean d)^T L+ (d-mean d)/n and the diagonal weighted Green trace; a scalar cycle rank and tree count need not capture these. The Bass factor (1-u²)^(r-1) gives scalar zeta factorization, NOT a direct integral decomposition; for K_n the cut and cycle spaces over F2 intersect in dimension n-1 at even n, zero at odd n, from the reduced Laplacian L=nI-J with kernel dimension n-1 (even) or 1 (odd), modulo constants. This is exactly the hidden seam missed by the proposed literal split. No new Ihara-RH proof.

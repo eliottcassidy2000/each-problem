@@ -676,6 +676,19 @@
         "canonical module recovery",
         "unlabeled stabilizer and converse recursion"
       ]
+    },
+    {
+      "chunk": 75,
+      "lines": [
+        30001,
+        30400
+      ],
+      "proof": "d4a28385c1987d848e1b13653f95dee0e03cc443",
+      "topics": [
+        "MRB cosine-cosh matching",
+        "Lagrange inversion",
+        "sharp analytic radius and entire filter"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

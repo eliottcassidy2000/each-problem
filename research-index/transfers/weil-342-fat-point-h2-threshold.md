@@ -1,0 +1,12 @@
+# Transfer 342 — exact first Koszul H₂ weight of the derived fat-point arc space
+
+Source [Kind-pasteur Oct18 S1](https://github.com/eliottcassidy2000/math/commit/392599aca4f58d26deef0d23b1f54cdb1ee073af), index 4987, section 1.3 of singular_support_arc_spaces_classical_freeness_20261018. The observed H₂ onset 4N+7 for N=3,4,5 is an all-N theorem for N≥3.
+
+Over Q write X(t)=Σ x_i t^i, f_i=[t^i]X(t)^N, wt x_i=2+i. Koszul generators e_i have wt 2N+i and d e_i=f_i. The differential derivation ∂x_i=(i+1)x_(i+1), ∂e_i=(i+1)e_(i+1) commutes with d (indeed ∂ f_i=(i+1)f_(i+1)). The identity X F'=N X' F gives α=x0 e1−N x1 e0, a degree-one cycle. Its derivative β=(1−N)x1 e1+2x0 e2−2N x2 e0 is also a cycle. α∧β is nonzero (e1∧e2 coefficient 2x0²) at weight 4N+7. All Koszul boundaries in degree two have polynomial-coefficient ordinary degree ≥N, so for N≥3 this degree-two-coefficient cycle is nonboundary.
+
+Lower bound: at weight ≤4N+6, an e_i∧e_j term has polynomial coefficient of degree at most 2 (i<j forces i+j≥1). Separate coefficient degrees since all f_i have degree N.
+- Degree 0: for fixed total weight each row of d sees at most one monomial f_i times a scalar, so there is no kernel.
+- Degree 2: fixed residual jet sum i+j+k+l≤2. Only e0e1 x0², e0e1 x0x1 and e0e2 x0² are possible across weights. At each weight the unique incident e1/e2 row kills its coefficient.
+- Degree 1: residual index r=i+j+k≤4. For r≤2 all possible edges have vertex 0 and distinct other endpoints, so leaf rows kill them. For r=3 the possible terms are e0e1 x2, e0e2 x1, e0e3 x0, e1e2 x0. Row e3 kills e0e3. Row e1 reads x2 f0 and x0 f2, independent since f2 has the nonzero x0^(N−2)x1² term for N≥2. Then row e2 kills the survivor. For r=4 terms are e0e1 x3,e0e2 x2,e0e3 x1,e0e4 x0,e1e2 x1,e1e3 x0. Row e4 kills e0e4. Row e2 reads x2 f0 and x1 f1, independent; row e1 then reads x3 f0 and x0 f3, independent since f3 contains a nonzero x0^(N−2)x1x2 term. Remaining e0e3 dies in row e3. Thus every case has zero kernel.
+
+It follows H₂ first appears exactly at weight 4N+7 for N≥3, with an explicit cycle. At N=2 the upper-bound nonboundary argument fails because coefficient degree equals N; the source's reported weight 17 remains a separate case. No deduction of a quantum vertex-algebra transfer map or general classical freeness. Connection to marked path-homology: an explicit cycle must be kept distinct from its image in the quotient; the coefficient grading here proves nonboundary directly.

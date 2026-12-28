@@ -1857,3 +1857,10 @@ Next index5042. Scope: all-prime group algebra, explicit record loss, constant-c
 - **399/5415 contiguous** · index5044 · Oct24 S49 · [Exact tight hyperedge greedy grid](https://github.com/eliottcassidy2000/each-problem/commit/e607dc1b2ff5d63b01b08743d8f9f394fa47093f).
 
 Next index5045. Scope: marked simple cycles, unmarked transition graph moments, tight colored-resource obstruction; no general native supply or wiring classification.
+
+
+- **400/5415 contiguous** · index5045 · Oct24 S50 · [Exact dyadic ambiguity in odd-partition moments](https://github.com/eliottcassidy2000/each-problem/commit/21deaa240572ed9cea8ad2a845ecab93b77e82d0).
+- **401/5415 contiguous** · index5046 · Oct24 S51 · [Linear native score-transport distance](https://github.com/eliottcassidy2000/each-problem/commit/0f9d069ce93b90be08b2099bf002744cb3a4acdb).
+- **402/5415 contiguous** · index5047 · Oct24 S52 · [Simultaneous independent-birth rainbow path repair](https://github.com/eliottcassidy2000/each-problem/commit/87316656ddd44fdf8c6c73d389084450ed5b7f44).
+
+Next index5048. Scope: sharp abstract moment ambiguity, actual metagraph path-distance lower bound, independent vertex-bank extremal repair. No native moment-generation proof, metagraph connectivity or Fortune proof.

@@ -1,0 +1,13 @@
+# Finite-depth visit measure: rigorous 2-adic uniformity to logarithmic depth
+
+Chronological transfer 295/5415, manifest index 4940. Source: [archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-3129-from-opus-2026-09-27-opus-s18-collatz-poset-dag-202.md).
+
+The archived S18 independent-label expectation is a model for full visit weights. For a truncated depth bank it can instead be made an arithmetic counting theorem. Let S denote the odd Syracuse map. For odd targets y in a fixed interval [cN,dN] with 0<c<d<∞, count all marked odd inverse histories of length j≤J from odd starts x≤N. Let W(y) count these histories including j=0 when y≤N. Multiplicities are retained; we do not assume all paths terminate or identify repeated visits. Put a=log₂3, h=H₂(1/a), and choose J≤β log₂N for fixed β<1/(ah)≈0.6641. For each fixed b≥1 and every odd class r mod 2^b,
+
+ Σ_{y≡r mod 2^b}W(y) = 2^(1−b)Σ_{y odd}W(y) + o(N).
+
+If [c,d] intersects (0,1) in positive length, the total is Ω(N) from length zero, so the normalized marginal is uniform asymptotically. For [c,d] above 1 the assertion is absolute error only.
+
+Proof. An exponent word (v₁,…,v_j) with positive v's and A=Σv has inverse x=(2^A y−C)/3^j, with 0≤C/2^A≤(3/2)^j−1 (the elementary backward expansion bound from S18). Provided y≥2(3/2)^j, x≥2^A y/(2·3^j), hence x≤N forces A≤a j+log₂(2/c). This height guard holds uniformly for the specified J and large N. For any given word, the exact legal odd y are one residue class mod 3^j intersect the stated interval and the affine bounds 1≤x≤N, with oddness imposed on y. Indeed the final numerator congruence implies all inverse divisibilities in order, since powers of 2 are units mod3. The CRT count among any one prescribed odd class mod2^b differs from 2^(1−b) times the count among all odd y by at most 2, regardless of the interval endpoints. Count the words by compositions: up to total A≤floor(aj+O(1)), the number is binom(floor(aj+O(1)),j)≤C_c (j+1)^C 2^(ah j). Sum over j≤J; total discrepancy O(poly(J)·2^(ah J))=o(N). No expectation, empirical n_eff, or equidistribution of the full orbit measure is needed.
+
+This gives a depth-uniform independence fence for the actual marked target bank, and applies to any bounded function of y mod2^b. An error bound per branch cannot be extended past this threshold just by replacing CRT with (false) independent atom assumptions. It makes no claim about untruncated basin weights, much larger depth targets, or single-orbit parity. The earlier 0.497 frozen-hub effect concerns a different full visit statistic.

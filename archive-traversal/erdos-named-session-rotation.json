@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2567,
-  "next_id": "klein:2026-06-29:S23",
+  "next_index": 2568,
+  "next_id": "klein:2026-06-29:S24",
   "completed": [
     {
       "index": 2283,
@@ -4170,6 +4170,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s22-unit-norm-to-gap-counterfamily.md",
           "commit": "6057ac59f3b26ba5bc73dbf4bfa7be76a73b7930",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2567,
+      "id": "klein:2026-06-29:S23",
+      "source": "615e60b9417c216dd2adfe599c6bc4ffd6d3793a",
+      "output": "lonely-runner/erdos-named-02567-klein-s23-singer-affine-orbit-continuous-obstruction.md",
+      "commit": "e8f1d77577da472832f5c4c1b1b8698cf85f58af",
+      "proof": "Exact 7320 Singer affine orbit continuous safety range 24/169–46/167; same entire grid deck under lifts tending to half; 560 grid-zero presentations.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/hidden-mixed-direction/erdos-singer-design-to-continuous-height.md",
+          "commit": "0374d475e934a5f43db3ccbdd03d81598e57e93a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "183/erdos-klein-s23-singer-affine-orbit.md",
+          "commit": "f9b85433058ec171a64bdb1d7606703a7cb5db2c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s23-singer-covering-to-runner-bound.md",
+          "commit": "71f48bf6adc8e98bdef44554995c6e9ebaf2c14d",
           "verified": true
         }
       ]

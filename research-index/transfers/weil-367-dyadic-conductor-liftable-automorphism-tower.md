@@ -1,0 +1,13 @@
+# Chronological transfer 367/5415 — liftable symmetries of the dyadic conductor tower
+
+Source index 5012: [Session20 conductor flags](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/tournament_quotients_conductor_flags_20261021). Inherit actual conductor groups and canonical residue generators G_a=C_(2^(a-2))×C2 for a>=2, with reduction from a+1 by reducing the first cyclic coordinate and keeping the second. The eight-to-sixteen shore-swap obstruction is inherited, not newly asserted.
+
+Put k=a-2 and write x,y for the two standard generators. For k>=2 every automorphism is exactly of the form
+    x -> u x+b y,    y -> ε 2^(k-1)x+y,
+where u odd mod2^k and b,ε in {0,1}. Indeed the order-two image of y has first coordinate divisible by 2^(k-1); invertibility is equivalent to invertibility mod2, so the second coordinate of y must be 1 and u odd. The normal form accounts for every automorphism, 2^(k+1) in total.
+
+An automorphism on G_a lifts to an automorphism of G_(a+1) compatible with the canonical extension iff ε=0, i.e. it fixes y. Necessity: order-two elements upstairs project into precisely <y>. Sufficiency: lift u to any odd residue mod2^(k+1), keep b, and send y to y. Each liftable automorphism has four first lifts: two odd lifts of u, and two choices of the upstairs ε. Exactly two of those can lift again; persistent towers have ε=0 at every later step. Hence precisely half the automorphisms on each G_a, a>=4, are liftable to arbitrary height, while the transverse half fail at the immediately next conductor.
+
+At a=3 (conductor eight, G_3=C2²) the group has six automorphisms. Exactly the two fixing the persistent line <y> elementwise lift, and each has four first lifts. This identifies the inherited forbidden shore exchange with the precise persistent line condition. The inverse limit of the actual dyadic groups is Z2×C2 and the compatible automorphism towers are exactly (u,b) with u∈Z2^×, b∈F2, acting x->ux+by, y->y. This is a profinite inverse-limit statement, not arbitrary iteration of Aut, and not a halting reduction.
+
+Peer [cyclic barycentric mirror hostile](https://github.com/eliottcassidy2000/each-problem/commit/f70fb91b96d7bb619b5957453c154678e6dff79f) illustrates why exact action, not score symmetry, is needed. Archive lenses: [split/ramified/inert classes](https://github.com/eliottcassidy2000/math/commit/a257763a97eea094c81680e039379ffbc7a950a1), [binary cut/cycle chart](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [two root system registers](https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa).

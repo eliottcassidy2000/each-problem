@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2555,
+  "next_index": 2556,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3834,6 +3834,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s10-cusp-width-to-normalized-character.md",
           "commit": "7a066d4a85dc3dc4c95b0eb12c26fc2494c9f6f8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2555,
+      "id": "klein:2026-06-29:S11",
+      "source": "5f4ae0a6fb11be12bec50635ff547bc3159ec1ee",
+      "output": "lonely-runner/erdos-named-02555-klein-s11-binary-gap-antipodal-product.md",
+      "commit": "f11eff4b94cd8ffc4daa5cc4b3302baa51df5329",
+      "proof": "Last doublet prime 7 over all primes; superpolynomial binary gap construction with named factor alignment; exact noncollision replay through prime1009.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-binary-antipodal-factor-aligned-gap.md",
+          "commit": "9547fda8e1ace0f1ca2376f6488a96983d37ab83",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s11-last-doublet-prime.md",
+          "commit": "9d6fc9ab1b231e082ec5db5d6286334f8ed415de",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s11-binary-set-to-cycle-gram-product.md",
+          "commit": "512132921a4ed724997930815f95d956f2e9d200",
           "verified": true
         }
       ]

@@ -18,7 +18,7 @@ The z³ terms in F_1 cancel. In the z-quadratic shape F=Az²+Bz+C,
     B=(y+(3p²−g)/2,0,1).
 Consequently
     w=A×B=(1,−p(x),−y−(3p(x)²−g(x))/2).
-The affine plane observer (w_2,w_3) has generic degree deg p when p is nonconstant (over C, or in characteristic not dividing the inseparable polynomial derivative), and
+The affine plane observer (w_2,w_3) has generic field degree deg p when p is nonconstant; its generic geometric fiber has deg p distinct points if p' is not identically zero. In inseparable characteristic the field degree counts multiplicity. Moreover
     det[w_x,w_y,w]=p'(x).
 For a specified observer target (s,t), the actual observer fiber is precisely
     p(x)=−s,  y=−t−(3p(x)²−g(x))/2.

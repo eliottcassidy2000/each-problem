@@ -3143,10 +3143,18 @@
       "output": "tournaments/shannon-transfer-392-s29-tangent-penalty-parity-cost.md",
       "commit": "4a90149a72688a2c0d66f31b23b25ade5cb811d8",
       "proof": "All-order tangent EGF and exact n9 omitted triangle penalty term; exponential sample cost for parity-only observation of fixed padded founders."
+    },
+    {
+      "index": 85,
+      "raw_index": 86,
+      "id": "opus:2026-03-06:S30",
+      "output": "tournaments/shannon-transfer-393-s30-central-factorial-padding-clock.md",
+      "commit": "348658b12c7adc697ae713135c9b1d1a6092cf73",
+      "proof": "Physical source/sink differential operator proves central factorial recurrence, cyclic finite-field normalized jet, exact preperiod and period; 64 finite exact replays."
     }
   ],
-  "next_index": 85,
-  "next_id": "opus:2026-03-06:S30",
+  "next_index": 86,
+  "next_id": "kind-pasteur:2026-03-07:S26",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3175,6 +3183,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 86,
+  "raw_next_index": 87,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

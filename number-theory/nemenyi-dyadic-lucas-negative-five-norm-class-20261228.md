@@ -1,0 +1,9 @@
+# Dyadic Lucas chain: splitting versus integral norm realization
+
+Transfer 858/5432, index455, [S116m7](https://github.com/eliottcassidy2000/math/commit/1baf8ab20b2e546404908e74bd056f3eea397f2f); actual chain calculations in [S116m](https://github.com/eliottcassidy2000/math/commit/edfcad56b62b57691d62e931eae8f612866be5cd). The earlier chain observation separates Eisenstein split/inert factors, but that field is not the field of the golden root. A different precise relation uses Q(√−5).
+
+Let A_k=L_(2^k), k≥1. By [dyadic prime orientation](https://github.com/eliottcassidy2000/each-problem/commit/8cdfe0f8da61d85937c7394c8aad6fa514c2698b), p|A_k has (5/p)=+1 iff p≡1 mod 2^(k+2), and (5/p)=−1 iff p≡2^(k+1)−1 there. Hence (-1/p)=(5/p), so (-5/p)=+1. Every prime divisor splits in Q(√−5). Nevertheless NO A_k is an integer norm x²+5y²: A_k≡3 mod4, and more decisively A_1=3 mod5, A_k=2 mod5 for k≥2, whereas such a norm mod5 is a square (0,1,4). Yet twice every A_k is a primitive norm. Put r=2^(k−1); the exact identity
+
+    2A_k = L_r²+5F_r²
+
+follows from the Lucas discriminant identity. Since F_r odd (3∤r), L_r odd and gcd(L_r,F_r)=1 (use consecutive Fibonacci gcd), this norm representation is primitive. Equivalently the second positive binary form of discriminant −20 directly represents A_k via x=F_(r−1), y=F_r: 2x²+2xy+3y²=A_k. This follows by L_r=2F_(r−1)+F_r. Thus the minimum positive integer multiplier permitting a norm in the principal form is exactly 2 at every rung. In particular some split prime factor must fail principal norm representability, or their product would be a norm in the multiplicatively closed norm family. The local prime splitting test is therefore a strict under-reading of actual integral norm realization. This complements the peer's three quadratic-chart bank: covering all prime splitting classes does not cover all integers. No proof of Fermat prime finiteness or Chan–Pak follows.

@@ -1794,3 +1794,10 @@ Next index5015. Scope: dyadic compatible automorphism lift strata, sharp scalar 
 - **372/5415 contiguous** · index5017 · Oct21 S25 · [Spanning trees and exact binary rank in the metagraph double cover](https://github.com/eliottcassidy2000/each-problem/commit/617247bf18699c0a7685839426e1a80065d510c4).
 
 Next index5018. Scope: universal regular-flow first/second moment, typed Paley signed marker count, metagraph covering critical-group 2-rank; no full flux/move reconstruction, no general strong-graph classification. Direct peer extension (not source transfer): [single missing ellipsoid contact](https://github.com/eliottcassidy2000/each-problem/commit/e5958358d6330485814816c46321e246a17f8141).
+
+
+- **373/5415 contiguous** · index5018 · Opus Oct22 S53 · [Ramanujan shell congruence at the A24 Leech deep hole](https://github.com/eliottcassidy2000/each-problem/commit/4d9375adb1d11f793d494f4b0312d8cbd369e088).
+- **374/5415 contiguous** · index5019 · Opus Oct22 S54 · [Joint Hamilton fluctuation on overlapping random subboards](https://github.com/eliottcassidy2000/each-problem/commit/d12dd69e26e2259baede165ff72dcc96ca4dd7b6).
+- **375/5415 contiguous** · index5020 · Opus Oct22 S55 · [Exact modular cat-map fixed points and cycle spectrum](https://github.com/eliottcassidy2000/each-problem/commit/85b9013a079eb53c9cf6effe448fcc5d8b555b36).
+
+Next index5021. Scope: modular-theta consequence, overlapping random Hamilton CLT, exact modular cat-map cycle Smith spectrum; no new strict-Fricke classification, deterministic remainder, or general modular datum faithfulness claim.

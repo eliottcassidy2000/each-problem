@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 14,
+  "next_chunk": 15,
   "completed": [
     {
       "chunk": 66,
@@ -404,6 +404,15 @@
       ],
       "commit": "b434383a235f53fab9b249339dc1be6bdf6f7d66",
       "topic": "all-dimensional optimal projective Gassmann transport, binary Smith ladder, two commuting subgroup marks"
+    },
+    {
+      "chunk": 14,
+      "lines": [
+        6501,
+        7000
+      ],
+      "commit": "1a0eb9edc7ea3437bd2c31ff78108f6729ba0630",
+      "topic": "optimal repeated literal edge read budgets after cut deck for every error/erasure distance"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

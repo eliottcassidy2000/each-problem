@@ -1,0 +1,23 @@
+# Sharp balanced-cut syndrome rank in the permanent ledger (audit of ONE ~ Millennium, §6.2)
+
+Theorem 6.4 of the forwarded mathematical manuscript studies the row-copy permanent ledger of the all-ones r×r matrix. It gives a lower bound 2(√2−1)r−1 on midpoint binary syndrome cut rank for even r. This note strengthens the bound to **exactly r−1 as the minimum**, and classifies all equality cases. It is a scoped improvement to the manuscript's proved lower bound, not an assertion of P=NP or FP=#P.
+
+## Theorem
+Let the edges of K_{r,r} (r even, r≥2) be divided into equal red and blue halves. Let C_R,C_B be the binary incidence column spans. Then
+dim(C_R∩C_B) ≥ r−1.
+Equality for r≥4 occurs precisely when all rows, or all columns, are monochromatic, with half of the rows (or columns) each color. For r=2 every balanced split attains equality. Equivalently every ordering of the r² candidate triples has at least 2^(r−1) extendible syndromes at its midpoint, and this lower bound is sharp.
+
+Proof: identical-row copying does not change binary rank. On the 2r physical bipartite vertices let c_R,c_B count connected components including isolates. Since C_R+C_B is the complete bipartite incidence span of rank 2r−1, the desired rank is 2r+1−c_R−c_B.
+
+If one color is connected, say red, the rank equals rank(C_B). From the elementary component bound used in the manuscript, r²/2 ≤ (rank(C_B)+1)²/4 (sum of products of part sizes at most the square of half total component size; combine the component ranks by (a+1)²+(b+1)²≤(a+b+1)² for positive a,b). Thus rank(C_B)≥√2 r−1>r−1.
+
+Suppose both colors are disconnected. If one color, say red, has an isolated left vertex, then its blue star connects all right vertices into one blue component, to which every nonisolated left vertex belongs. Blue is disconnected only if it has a left isolate; that isolate's red star likewise connects all right vertices into a single red component. The red and blue left-isolate sets are disjoint. Hence c_R+c_B ≤2+r. Equality requires every left vertex isolated in one color, i.e. every row monochromatic. The same argument applies on the right. If neither color has isolates, each of its components meets both shores. Three or more red components force the blue graph to be connected: all edges between opposite-shore vertices in distinct red components are blue; any two vertices on the same shore share a blue neighbor in a third component, and opposite-shore vertices in the same component connect through two others. Therefore red has at most two components, and likewise blue, yielding c_R+c_B≤4. This is at most r+2 and strict for r≥4.
+
+The row split, with exactly r/2 rows red, reaches c_R+c_B=r+2. For r=2 all six balanced splits have rank one, including two alternating perfect matching splits. The parity coset of extendible states has cardinal 2^λ since the target is consistent (a diagonal matching gives an exact cover). This completes the proof.
+
+Exact replay by component counting: r=2 all 6 splits attain rank 1, two non-row/non-column. r=4 all 12,870 balanced splits: precisely 12 attain rank 3, all row/column partitions (2 binom(4,2)); no other minimum. For r even≥4 the count of minimizing labeled red masks is exactly 2 binom(r,r/2).
+
+## Scope audit
+§6.2's parsimonious reduction from 0–1 permanent to exact-cover count is valid. §6.6–E.6 correctly gives an exceptional separator conditional, not an unrestricted resolution: weighted matching after deleting a hitting set is a relaxation, branch search costs exponentially in the hitting-set size, and the manuscript itself gives cyclic instances with hitting-set size n/3. The full exact-count and decision implications in E.6 assume the missing polynomial-bit-time evaluator or universally logarithmic active separator. A native spectral gap or finite computational replay does not supply either. The sharper cut lower bound here makes the raw information barrier more precise; it does not apply to every possible compressed algorithm. A useful contrast is the symmetry quotient, which computes r! using r+1 states despite this raw cut obstruction.
+
+Connections: [named boundary bit budget](https://github.com/eliottcassidy2000/each-problem/commit/4068340e64e4f13ce22f5ba6169cf188ce9a57bc), [integer signed overlap and quotient modes](https://github.com/eliottcassidy2000/each-problem/commit/e6e7d96dfad122e0596015cc80d3e58fead9f83e), [exact switching compatibility](https://github.com/eliottcassidy2000/each-problem/commit/0996842007332c300b64905d04fae0a2b1311c6c). Only the mathematical derivation is deposited; the original forwarded manuscript is not reproduced.

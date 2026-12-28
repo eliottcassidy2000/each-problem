@@ -1,0 +1,8 @@
+# Modular logarithmic derivative invisible coefficient volume (transfer 198)
+Source: pinned math 7aa86d85a019c1b5744e217af7c38e608234b470, index4843, kind-pasteur July22 S128c150. Historical char-zero shared identity later completed. This extends the audit to a finite modular observer; no general positive-characteristic GMC assertion.
+
+Let A=Z/p^a Z, J_N=1+t A[t]/(t^(N+1)). The logarithmic derivative D(U)=t U'/U is a group homomorphism from J_N to the additive ideal tA[t]/(t^(N+1)). Since U is a unit, D(U)=0 iff tU'=0. For U=1+sum_(j=1)^N u_j t^j this is exactly j u_j=0 in A, so each u_j is a multiple of p^max(a-v_p(j),0). Thus kernel cardinality is
+p^(sum_(j=1)^N min(a,v_p(j))) = p^(sum_(r=1)^a floor(N/p^r)).
+The image cardinality is p^(aN - sum_(r=1)^a floor(N/p^r)), and each realized output has exactly the same kernel-size fiber, by the homomorphism property. The proof works equally for infinite formal units as a projective limit.
+
+In characteristic p this reduces to ordinary derivative blindness exactly to t^p series, not to the zero series. In mod p^a it is a graded staircase: coefficient j whose valuation is r<a carries r bits in base p of invisible information; if r>=a every coefficient value is hidden. In particular at N=p^a-1 there is no fully invisible coordinate, but a substantial total invisible volume. The all-charge Laurent factorization supplies precisely such origin units, so a truncated modular derivative proof must add marks or a lifting hypothesis. The result does not invalidate characteristic-zero integration, whose coefficients have no torsion. This is a finite obstruction, not a claim that every kernel output arises as an origin unit of a fixed finite-support f.

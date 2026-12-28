@@ -1,0 +1,15 @@
+# Transfer 2596 — The taut-owner skeleton gives a directional derivative, with a flat hidden transfer
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69971 (S146 boundary owner skeleton). Status: local real-speed perturbation theorem on the time window [0,1], not a theorem about rescaled arbitrary real runners or unrestricted integers.
+
+At an integer row V=(v_i) let M=max_[0,1] min_i||v_i t||, assume 0<M<1/2. Let t_j be the finitely many maximizing phases. At each peak define P_j={i:{v_i t_j}=M}, N_j={i:{v_i t_j}=1−M}. Both are nonempty because a lower envelope peak has opposite binding slopes. Perturb speeds to v_i+ε δ_i with fixed real δ and ε→0+. Then the one-sided derivative of the window maximum is
+max_j min_(a∈P_j,b∈N_j) t_j (v_b δ_a−v_a δ_b)/(v_a+v_b).
+Proof: choose disjoint peak neighborhoods with no binding tent cusp or nonbinding entry for sufficiently small ε and displacement. The complement has a fixed gap by compactness. The perturbation of every tent is uniformly O(ε) on [0,1], so maximizers stay within O(ε) of a peak (both unperturbed sides have strictly negative outward slopes). At t=t_j+ε u the binding first derivatives are v_a u+t_j δ_a and −v_b u−t_j δ_b; the error ε²uδ is uniform for bounded u. To make all these ≥s, one needs max_a (s−t_j δ_a)/v_a≤min_b(−s−t_j δ_b)/v_b. Rearranging all pairs gives exactly the stated upper bound on s, and the inequalities show it is attained. Taking the largest peak derivative proves the formula.
+
+Furthermore if a perturbation changes only speeds that are strictly nonbinding at every maximum, then the window maximum remains EXACTLY M for all sufficiently small ε in either direction: at the old maximizing phases all other tents retain strict margin, while the unchanged binding tents bound M from above in peak neighborhoods; outside, the compact gap remains. 
+
+For AP13 at h=M=1/14, the six maxima are the primitive j/14. Binding speeds are inverse residue pairs a+b=14 with gcd(a,14)=1. Therefore speed 12 is never binding at any of the six maxima, and the same is true of speed 24 for the GW row; both have gcd 2 with 14. Their exact finite-window peaks are locally flat in that coordinate. This rigorously explains why the archived common owner skeleton cannot distinguish the transfer, even under tiny perturbations. The large discrete 12→24 jump is not proved by this local argument; one must keep the absolute shell assignment and treat intermediate regions separately.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/0c97276f73690ce0661c8baa30eeb310c4c7e1cd — Star span versus Hamilton-only quotient: the named binding relations need not exhaust the full structure.
+- https://github.com/eliottcassidy2000/math/commit/0be63cfa6bd5b8628b9d816a9e2390bce6a2f2b0 — Reverse-Markov reduction: maximizing phases are different from averaged gap statistics.
+- https://github.com/eliottcassidy2000/math/commit/e1ce8dc4adb6e13f0d38145023791dd6ad9b92b8 — Stirling deficit: a correction may become visible only when a new term enters the active bank.

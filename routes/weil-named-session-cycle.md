@@ -1766,3 +1766,10 @@ Next index5003. Scope: marked cyclic stabilizer law and strict trijection cutoff
 - **360/5415 contiguous** · index5005 · Oct20 S17 prime shapes/surfaces · [Integral homology of glued finite-field surfaces](https://github.com/eliottcassidy2000/each-problem/commit/ebe56af650285271c8338c00d4b2519ef01fde8b).
 
 Next index5006. Scope: prime-order strong presentation bound, uniform paired-black leaf atom CLT, integral finite-field sheet homology; no complete composite three-view classification or path-homology equivalence.
+
+
+- **361/5415 contiguous** · index5006 · Opus Oct21 S49 · [Exact signed regular-palette recursions](https://github.com/eliottcassidy2000/each-problem/commit/81919ad249724b1f6d8c06d30352582c0f325695).
+- **362/5415 contiguous** · index5007 · Opus Oct21 S50 · [Second Hamilton-count floor inside Moon chains](https://github.com/eliottcassidy2000/each-problem/commit/6331287e44d1d0ae8748146ae89d054ae62d5a07).
+- **363/5415 contiguous** · index5008 · Opus Oct21 S51 · [Exact Mersenne classification inside interval chains](https://github.com/eliottcassidy2000/each-problem/commit/1800c3d24ff3b697276c61315a9c64f5cca097ac).
+
+Next index5009. Scope: exact signed regular-subset palette recursions, chain second-floor multiplicities, Mersenne chain characterization; no unrestricted second strong floor or Fermat-prime theorem.

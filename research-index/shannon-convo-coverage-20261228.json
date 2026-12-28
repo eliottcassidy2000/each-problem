@@ -710,9 +710,20 @@
       "path": "collatz/shannon-convo0-lag-antipolarity-descent.md",
       "finding": "Exact lag-shift kernel multiplicity, signed pair defect first-hit certificate, and all-lag antipolar final descent excluding nontrivial integral repeated antipolar tapes.",
       "status": "proved scoped; not universal convergence"
+    },
+    {
+      "chunk": 101,
+      "range": [
+        44228,
+        44634
+      ],
+      "commit": "9bafa3ef8337fe062721ee4f35332664c5d10fb2",
+      "path": "number-theory/shannon-convo101-balanced-digit-affine-clock.md",
+      "finding": "Exactly 2p² cyclic affine maps remain affine in balanced p-adic digit coordinates at every depth>=2; aliquot reflection modulus 2σ(a)-a gives exact nonunit prime labels.",
+      "status": "proved scoped; no global count coverage"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 101
+  "next_chunk": 12
 }

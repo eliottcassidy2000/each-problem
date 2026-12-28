@@ -87,6 +87,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 42/127: chunk21, lines6321–6689. Read in full. [Cycle-space adversarial comparison budget](https://github.com/eliottcassidy2000/each-problem/commit/8d21f21ef5c980ec00ae7f72d03d53f02939b5a8): exact all-budget weighted girth tariff given clean cut deck, 1,556,907 checks. No unrestricted arithmetic conjecture claim.
 
+- 43/127: chunk90, lines34175–34509. Read in full. [Four-point symmetry lifts](https://github.com/eliottcassidy2000/each-problem/commit/1afd30a7e6a305fc91375b24458e3348624fd58b): projective GL2(3) splits precisely over fixed-point subgroups; sharp four-state mark, Q8 kernel, mixed octagonal clock. No Moore or Fermat proof.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

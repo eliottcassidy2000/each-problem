@@ -743,9 +743,20 @@
       "path": "moore-graphs/shannon-convo-037-matching-constraint-erasure.md",
       "finding": "Matching residual commutes with exterior adjacency; all forest tests can be peeled with an isolated branch, and two-neighbor holonomy removes nontriangle cyclic cores occupying ≤28 branches at degree57; exact triangle/quadrangle defect energy.",
       "status": "proved verification sufficiency; no degree57 construction"
+    },
+    {
+      "chunk": 108,
+      "range": [
+        47262,
+        47543
+      ],
+      "commit": "3bb5cd3d102e257f52aa80130dc422180579343c",
+      "path": "dynamical-systems/shannon-convo-108-coordination-threshold.md",
+      "finding": "Explicit toy strategy game: no majority turnover from complementary payoff alone; exact k-way coordination threshold and finite-population feasibility gate plus entropy rate.",
+      "status": "proved under stated mathematical payoff model; no empirical claim"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 108
+  "next_chunk": 23
 }

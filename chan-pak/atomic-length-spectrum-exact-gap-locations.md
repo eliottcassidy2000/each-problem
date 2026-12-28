@@ -14,7 +14,7 @@ The last exceptional case has c=0, r0=1; admissibility ensures w0>=1. The maximu
 
 Proof: at fixed w, increase z=sum z_p as far as possible, subject to r=a-w-z not equaling 1. For r>=2, the integer counts s=x+y range over the full interval [ceil(r/3),floor(r/2)], because y=r-2s and x=3s-r. At r=0 use s=0. If largest z leaves r=1, reduce z by one if available, leaving r=2 with same ceil(r/3). If z=0 there is no valid factorization in that row. Except for this empty row, maximizing w minimizes length because it decreases b+c-w and cannot increase the smallest remaining r. If w=w0 leaves an empty row (a-w0=1 and c=0), use w0-1 instead, increasing L_min by precisely one relative to the nominal formula. The maximum follows similarly from minimizing w,z (with the sole a=1 exception), or by the existing canonical rewrite.
 
-## 2. Entire length set: at most two holes
+## 2. Entire length set: at most two non-unit gaps
 Take the integer interval [L_min,L_max] and remove exactly the interiors of the following gaps, when the condition holds. Endpoints listed are consecutive attainable lengths.
 - c=0, a>=2, r0=0: gap of size 3 between b-a and b-a+3.
 - c=0, a>=4, r0<=3: gap of size 2 between b-a+4 and b-a+6.
@@ -31,7 +31,7 @@ For r>=4 this is <=1, since ceil((r+1)/3)<=floor(r/2). At r=2 and c>=0 it is <=1
 ## 3. Equality and physical scope
 Extend the old elasticity theorem by classifying equality: the length ratio is 5/2 exactly at N=63^(2j), j>=1. The additive weight a/2+b+c takes value 1 on all ordinary primes and49, value 3/2 on343 and7p, and 5/2 on63. Equality requires a shortest factorization exclusively of63 and a longest made entirely of weight-one atoms. The latter is possible for powers of63 precisely when the 7-valuation is even.
 
-The theorem also applies with some 7p atoms disallowed (while keeping all ordinary primes and 49,63,343): replace c only inside the z budget by c_avail, the sum of valuations of p for which the paired atom 7p is actually available; keep b+c in every length endpoint. The gap classification uses c_avail for the cases and r0 as before. If some N has no allowed representation (e.g. a=1,c_avail=0,b<2), the length set is empty and no endpoint assertion applies. This variant gives the exact arithmetic length gaps of ordinal constructions using a verified catalogue of prime and 7p atoms. It is not a classification of physical SCC counts: a composite scalar may have a strongly connected realization without being an M-atom.
+The theorem also applies with some 7p atoms disallowed (while keeping all ordinary primes and 49,63,343): replace c only inside the z budget by c_avail, the sum of valuations of p for which the paired atom 7p is actually available; keep b+c in every length endpoint. The gap classification uses c_avail for the cases and r0 as before; at a=1 the maximum is b+c if c_avail>0 and b+c-1 otherwise (when feasible). If some N has no allowed representation (e.g. a=1,c_avail=0,b<2), the length set is empty and no endpoint assertion applies. This variant gives the exact arithmetic length gaps of ordinal constructions using a verified catalogue of prime and 7p atoms. It is not a classification of physical SCC counts: a composite scalar may have a strongly connected realization without being an M-atom.
 
 Exact exhaustive replay of all a,b,c in 0..29 (26,998 admissible triples) found no discrepancies in minimum, maximum or any gap endpoint, by literal enumeration of w,z,y. The proof above is independent of that finite check.
 

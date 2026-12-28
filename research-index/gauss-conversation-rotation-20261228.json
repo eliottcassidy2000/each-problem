@@ -1178,7 +1178,30 @@
         "tournament addresses",
         "ternary tree"
       ]
+    },
+    {
+      "id": "T09.5",
+      "commit": "2ff7588ec290106af3f08b7edd35fbd50aa3570d",
+      "topics": [
+        "binary Walsh grade dominance",
+        "Fano renewal",
+        "Lonely Runner phase",
+        "cyclic vs marked traversal",
+        "joint autocovariance",
+        "Mellin",
+        "Dirichlet and Ramanujan characters",
+        "Bruhat-Tits",
+        "Farey",
+        "Gaussian/Eisenstein",
+        "quaternions and octonions",
+        "Clifford spin",
+        "Smith Pfaffian exterior",
+        "dessins monodromy",
+        "Hodge information geometry",
+        "moving tetrahedral frames",
+        "observer-relative nilpotence"
+      ]
     }
   ],
-  "next": "T09.5"
+  "next": "T13.1"
 }

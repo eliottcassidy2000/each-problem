@@ -2057,3 +2057,8 @@ Next index5111. Scope: signed shortcut source CRT ensemble, total odd clock fixe
 - **466/5415 contiguous** · index5111 · Oct29 S90 · [Exact flat holonomy probability for ternary wreaths](https://github.com/eliottcassidy2000/each-problem/commit/871263f91d64fa2f5629c07052a984b7785bb8af).
 
 Next index5112. Scope: exact commuting-pair recursion in inverted twisted subsets, flat fraction exp(-Theta(number of vertices)), only natural pair-local transport in the iterated C3 family. Based transports can be flat, no general Chan–Pak or automorphism-loop theorem.
+
+
+- **467/5415 contiguous** · index5112 · Oct29 S91 · [Integral guarded boundary Smith and modular leakage ranks](https://github.com/eliottcassidy2000/each-problem/commit/f3de6d7027556493bf75a87bbacd6b4c62cad8ba).
+
+Next index5113. Scope: complete integer boundary cokernel for unit-weight independent-set guards on every graph; matching Gram full odd-primary and all-prime nullity, but higher 2-primary Smith powers open. 3,300 modular boundary checks and 20 matching Gram checks. [Sparse paid-splice entropy](https://github.com/eliottcassidy2000/each-problem/commit/7ec00d2eda596e2e16e3693ebb19de548be5421f) is a peer extension, not a second chronological transfer.

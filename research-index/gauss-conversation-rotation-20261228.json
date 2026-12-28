@@ -1201,7 +1201,25 @@
         "moving tetrahedral frames",
         "observer-relative nilpotence"
       ]
+    },
+    {
+      "id": "T13.1",
+      "commit": "874196b2baec457265b2b934265fd76f0353ca89",
+      "topics": [
+        "Petersen spanning trees",
+        "rail cuts and spoke codes",
+        "AGL1(5) equivariance",
+        "tournament corner deletion",
+        "fixed Hamilton spine",
+        "unlabeled encoding",
+        "ternary tree planar tiles",
+        "Moore transition",
+        "odd modular tables and Collatz wedge",
+        "24 and Rule90/Gilbreath",
+        "tetrahedral disjoint edges",
+        "microcosm macrocosm"
+      ]
     }
   ],
-  "next": "T13.1"
+  "next": "T12.3"
 }

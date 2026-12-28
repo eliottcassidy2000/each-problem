@@ -1471,3 +1471,9 @@ Direct supplement [weighted marginal coupling discrepancy](https://github.com/el
 - **222/5415 contiguous** · index4867 · Klein July23 S406 · [exact first Riesz resonance order](https://github.com/eliottcassidy2000/each-problem/commit/2c092cdd06ff020f56276fdbeea77c112c5525bc).
 
 Direct supplement [accelerated runner exact tie-gauge deficit law](https://github.com/eliottcassidy2000/each-problem/commit/fd86146780bca8545ad2387ac0526b1d3ed12ee4). Next index4868. No source identification, general clearance or unrestricted LRC claim.
+
+- **223/5415 contiguous** · index4868 · Klein July23 S407 · [quantitative SOS witness with strict margin](https://github.com/eliottcassidy2000/each-problem/commit/59b6fce2e0f2ae581e1ebf674c221f6bbf75e8d8).
+- **224/5415 contiguous** · index4869 · Klein July23 S408 · [rational gap transport to rapidity](https://github.com/eliottcassidy2000/each-problem/commit/b92d343ea2fadcd112e2eae3cc0bc9e5cdaabce7).
+- **225/5415 contiguous** · index4870 · Klein July23 S409 · [dilation invariance and bounded Riesz plateau loss](https://github.com/eliottcassidy2000/each-problem/commit/c2c5bbe0a221a7a40ed225a69adca8a99f0e401a).
+
+Direct supplement [two-apex ordered-cover weighted circulation and independent finite census](https://github.com/eliottcassidy2000/each-problem/commit/cf94fb2a837ecea4d44e538e358fd511e785ed49). Next index4871. No all-order scalar orientation reconstruction or unrestricted LRC claim.

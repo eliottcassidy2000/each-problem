@@ -1,0 +1,11 @@
+# Odd append clocks have an exact complete automorphism rung
+
+Chronological receipt 317/5415; manifest index 4962. [Source session](https://github.com/eliottcassidy2000/math/commit/37872ce68d96315c4a48458902d9b3c7115de86e).
+
+The archive identifies the append maps A(x)=2x+1 and R(x)=4x+1 modulo 7 with F_21, and more generally the subgroup of affine maps with slopes <2> modulo odd m. Here is a complete ordinary automorphism tower for this specific family, a useful controlled counterpoint to the open halting/tower idea.
+
+For odd m>1 put C=Z/m additively, H=<2> in U=(Z/m)^*, and G=C semidirect H. A^2 R^-1 is translation by 2, hence generates C; the append maps generate G. The commutator subgroup is precisely C: quotient H is abelian, and conjugation by 2 acts by 2, so [2,t] is translation by t. Thus C is characteristic.
+
+Any automorphism of G restricts on C to multiplication by a unit a. Faithful conjugation on C forces the automorphism induced on H to be identity, since the units on C commute. Write g=(0,2), generator of H. Its image is (b,2), where any b in C is allowed because (b,2)^d=(b(2^d-1),1)=(0,1) for d=ord_m(2). This is literally the action obtained by conjugating G by the affine map x->a x-b. Hence Aut(G) is the full holomorph K=C semidirect U. The affine conjugation is faithful as its centralizer on G is trivial (commuting with all translations forces itself a translation, commuting with multiplier 2 forces that translation zero).
+
+Now K' = C by the same argument. Every automorphism of K again restricts to a unit on C and acts trivially on U. On the multiplier section it has the form u->(f(u),u), where f(uv)=f(u)+u f(v). Since U is abelian, compare 2u=u2 to obtain f(u)=(u-1)f(2), using 2-1=1. Thus every such cocycle is principal; the automorphism is inner by an affine element. The center is trivial for the same centralizer argument. K is complete. Therefore G is already complete iff H=U; otherwise the first ordinary Aut rung is K and every subsequent rung stabilizes. In particular F_21 lifts from order 21 to order 42 and then stabilizes. No claim about arbitrary finite-group towers, nor a universality reduction. This rigorously extends the archive's seven/twenty-one append and modular table theme.

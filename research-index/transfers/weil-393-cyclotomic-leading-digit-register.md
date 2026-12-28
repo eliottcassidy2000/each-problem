@@ -1,0 +1,9 @@
+# Transfer 393/5415 — exact leading digit residue in the forward-step cyclotomic bound
+
+Source index5038: [S43 path-cover cyclotomic divisibility](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session43_observers_phase_guards_20261023/cyclotomic/NOTE.md). Let F_T(x)=Σ_m m! u_m(T)(x−1)^(n−m), with u_m unordered directed path covers. For prime p, ζ primitive pth root, π=ζ−1, digit sum s_p(m) and M=max_{1≤m≤n}s_p(m), set E=n−M. If m=Σ_i m_i p^i, the normalized leading residue is
+
+ F_T(ζ)/π^E ≡ Σ_{m:s_p(m)=M} u_m(T) ∏_i m_i!   (mod π).
+
+Proof: the m term valuation is n−s_p(m), hence only the maximal-digit-sum terms contribute. Write v=v_p(m!). From (1+π)^p=1 one has p/π^(p−1)≡−1 mod π (also p=2). The factorial integer unit satisfies m!/p^v≡(−1)^v∏m_i! mod p: break into full blocks of p, whose nonzero factors multiply to −1 by Wilson, and recurse on the multiples of p. Signs cancel on multiplying the two unit factors. This proves the exact formula including p=2.
+
+When E is even for odd p, the valuation equals the archived lower bound E iff this named cover-weight sum is nonzero. When E is odd, reflection forces it to vanish, explaining the mandatory first cancellation without claiming the next coefficient. At n=p^a−1 there is a unique maximizer m=n (all a digits p−1), and u_n=1, so every tournament has exactly valuation E=n−a(p−1), the normalized residue being (−1)^a for odd p. For p=2, the same formula gives 1 mod2, recovering the binary repunit boundary by pure digit units. The result is an all-prime sharpness family plus a small leading observer; it does not prove universal sharpness at all odd-prime orders, nor Hamilton-count extremality.

@@ -1,0 +1,24 @@
+# Fixed-even quiet-gap cutoff and an immortal nearest gap four
+
+Builds on the [exact three-even carry law](https://github.com/eliottcassidy2000/each-problem/commit/8d4f4bc182b2bed397764b4aed29ec3a3211e460), [the signed carry automaton](https://app.slack.com/archives/C0CR5PHT4LR/p1798488349050489) and the [negative-five no-rival rail](https://github.com/eliottcassidy2000/each-problem/commit/b03611a083115e3296ffbd587a1e0c75d44239b2). This is about equal-clock equal-odd-count joins, not ordinary convergence or unbounded finite gap.
+
+## Cutoff for all odd padding
+Fix a shortcut parity word with $E\ge1$ even steps and let $J$ be the number of odds preceding its last even step. Append any number of odd steps. Every equal-clock equal-odd-count rival has all its even steps at odd depth at most
+$$J+E(1+\lfloor\log_3(2^E-1)\rfloor).$$
+Consequently the set of integral rival displacements for this padded word stabilizes once its total odd count reaches this cutoff; it is exactly computable at the cutoff.
+
+For a word with even depths $a_1\le\cdots\le a_E$, the normalized carry is $1-2^E(2/3)^k+\sum_{j=1}^E 2^{j-1}(2/3)^{a_j}$. Hence for an equal-k pair subtract the two depth polynomials and a candidate displacement $d$ to obtain $F(z)$ with $F(2/3)=0$. Gauss's lemma gives $F=(3z-2)R$ with $R$ integral. If $c_i$ is the coefficient of the difference of the two depth polynomials, the quotient coefficients satisfy $r_0=(d-c_0)/2$ and $r_i=(3r_{i-1}-c_i)/2$ for $i>0$, ending at zero. Backward recursion gives $|r_i|\le A=2^E-1$, since $|c_i|\le A$ and the top quotient coefficient may be initialized to zero. A run of $g+1$ blank depths for $g=\lfloor\log_3 A\rfloor$ forces zero quotient on both sides: the ending carry on such a run is divisible by $3^{g+1}>A$. This splits the polynomial identity into lower and higher parts that each vanish at $2/3$. Above $J$, all nonzero coefficients have the same sign (they belong only to the rival). So there cannot be a nonempty tail beyond such a quiet gap. There are at most E occupied depths above J; allowing at most g blanks before each gives the cutoff. Formulae and positivity for physical representatives are as in the [three-even carry law](https://github.com/eliottcassidy2000/each-problem/commit/8d4f4bc182b2bed397764b4aed29ec3a3211e460).
+
+## Exact persistent example
+Take $E=7$ and reference depths $(6,7,8,9,9,12,12)$. The cutoff is 47. The *only* positive displacements at this cutoff (and hence at every padding length from 0 onward) are:
+- $d=4$, depths $(2,4,4,6,6,8,11)$;
+- $d=6$, depths $(1,3,4,4,5,8,11)$.
+
+Exact replay: form the reference coefficients $C_i=\sum_{j:a_j=i}2^{j-1}$. For each $d=1,\ldots,126$ and each position $i=0,\ldots,47$, a state $(t,r)$ stores how many rival even steps have been placed and the previous carry. For each $q=0,\ldots,7-t$ put $c_i=2^{t+q}-2^t-C_i$; update to $t+q$ and $(d-c_0)/2$ at $i=0$, or $(3r-c_i)/2$ later. Reject nonintegers and absolute values exceeding 127. Accept exactly $(7,0)$ after the last depth; retain the predecessor lists. This returns the two pairs above, also if stopped at depth 12. No larger displacement is possible even formally, since every normalized depth sum belongs to $(0,127]$.
+
+The unpadded reference word is 1111110101010011100, with positive seed class $257727\bmod 2^{19}$. Its rival at distance four first meets at the last step because the final parity bits differ. The literal seeds 257727 and 257723 both reach 261245 then. Every initial segment of the reference word has multiplier strictly greater than one (check $3^{a_j}>2^{a_j+j}$ at each even step), and odd padding preserves that inequality. Thus there are arbitrarily long entirely rising seed cylinders with nearest smaller synchronized rival exactly four. Each padded seed still projects to the stated unpadded class, so both physical smaller roots stay positive. This does not assert an unbounded finite nearest distance when E grows.
+
+Three historical tests:
+- [Paley layer compensation](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L61820-L61831) cautions that fixed leading layers need not settle the full value; here the zero carry proves the omitted tail is actually absent.
+- [Universal modulus exposure](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L33900-L33912) distinguishes a named physical hit from its whole allowable band; here the bound covers every rival position in the infinite padding bank.
+- [Taut bridge endpoints](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L70108-L70120) suggests separating a true zero boundary from a merely sparse strip. The quotient is exactly zero at the split, not just small.

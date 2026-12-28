@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 90,
+  "next_chunk": 91,
   "completed": [
     {
       "chunk": 66,
@@ -224,6 +224,15 @@
       ],
       "commit": "c7d27ddc4291f849885b947ea70364d609a3e819",
       "topic": "exact tetrahedral local pushforward densities at 2 and 3, all summand counts"
+    },
+    {
+      "chunk": 90,
+      "lines": [
+        44501,
+        45000
+      ],
+      "commit": "e87d9a5faac1ee0fa20110b01de1ea89cb4a341b",
+      "topic": "sharp switching winding collision costs with distinct runner speeds"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

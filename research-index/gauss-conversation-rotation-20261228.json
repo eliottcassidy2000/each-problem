@@ -1635,7 +1635,20 @@
         "Fermat Clifford clock",
         "Berggren Smith"
       ]
+    },
+    {
+      "id": "T32.2",
+      "commit": "24c1a7b157fccdeab0a8459ad8f434d40761dfbd",
+      "topics": [
+        "level11 real cyclotomic field",
+        "critical group cyclic filtration",
+        "Frobenius named action",
+        "Chan–Pak conditional lift",
+        "window gluing",
+        "square-sum rails",
+        "double-plus sheaf"
+      ]
     }
   ],
-  "next": "T32.2"
+  "next": "T11.2"
 }

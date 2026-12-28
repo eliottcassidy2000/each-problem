@@ -1539,3 +1539,9 @@ Direct supplement [regular prime 11-site whole two-color profile and directed en
 Direct supplement [two-ended capped-deficit maximal logarithmic sharpness under both measures](https://github.com/eliottcassidy2000/each-problem/commit/3844f740c03bc27f9c328ab34ee3243ea1b36782), independently matched by peer. Next index4901. No defect-six or actual AP-free extremizer closure.
 
 Additional direct supplements: [all-board anti-twin regular prime injection](https://github.com/eliottcassidy2000/each-problem/commit/0f35586ed5ecb887d4e56d5d4fb3efed2ec7634c), [near-full entropy via frozen-anchor degree completion](https://github.com/eliottcassidy2000/each-problem/commit/ae3cab8b893ac77511ad673116c1254fe37ba908). These are binary reconstruction lower bounds, not an adaptive C3 upper bound. Contiguous cursor remains 255/5415, next index4901.
+
+- **256/5415 contiguous** · index4901 · Opus July24 S4 · [exact primitive flipped Bonferroni-three obstruction](https://github.com/eliottcassidy2000/each-problem/commit/a0101f2f5dc641563d3d012cdcf485c4f964a4b8).
+- **257/5415 contiguous** · index4902 · Opus July24 S424 · [canonical unit-slope audit and exact AP/GW first curvature split](https://github.com/eliottcassidy2000/each-problem/commit/cd535140b448e29132a139fc9d399ad0cba2cb86).
+- **258/5415 contiguous** · index4903 · kind-pasteur July26 S131 · [arbitrary univariate projected plane fiber decks in tame 2-jet family](https://github.com/eliottcassidy2000/each-problem/commit/d221040e4b1fcb26d838a73238832790540aaec5).
+
+Next index4904. Bonferroni-three uniform positivity refuted, actual clearance positive; higher-order certificate open. No unrestricted LRC or Keller/Jacobian closure.

@@ -1,0 +1,13 @@
+# Transfer 2776 — exact one-speed conditional phase charge
+Source: https://github.com/eliottcassidy2000/math/commit/9556f527ee034ea6180842711a96dafa989fd3b7 (KPS S258), archived transparency proposal.
+
+For u in [0,1), the fourteen lifts t=(u+j)/14, 0<=j<14, form the named physical sheet bank. Let B_v(u) be its subset with ||vt||<1/14. For v not divisible by 14 put g=gcd(v,14). The residues vj mod14 traverse a grid with period 14/g and multiplicity g, translated by vu/14. The open danger interval has length 1/7.
+ 
+* g=1 or 2: for almost every u, exactly 2 sheets are bad (the interval is an integer number of grid cells); at endpoints there may be fewer. 
+* g=7: write v=7a, a odd. Either all seven sheets of one parity are bad, or none. Exactly seven are bad iff ||au||<1/7; the sign/parity of the closest integer to au selects the forbidden parity, since distance of (au+aj)/2 to an integer <1/14 iff au+aj is within 1/7 of an even integer.
+ 
+Thus for ANY measurable Q-safe set E in lifted u, the physical intersection mass with v-safe is exactly (6/7) meas(E) for g=1,2; for g=7 it is meas(E) - (1/2)meas(E intersect {||au||<1/7}). For r outsiders each having gcd 1 or 2, the pointwise union bound gives at least max(0,1-r/7) meas(E). This is stronger than just off-grid safety, which is false: choose v=2,Q={1}, t=1/2+1/140. Then ||14t||=1/10 is strictly safe but ||2t||=1/70 is bad.
+ 
+This is not a counterexample to LRC or to an existence statement about a joint optimum: at a successful optimum all speeds are safe by definition. It identifies the exact missing conditional implication and retains the physical parity of the 7-sheet blocks. Two g=7 outsiders can kill opposite parities, so the individual formula is not a proof of multi-speed transparency. Next step: combine the parity charge with the actual intersection of the other sheet masks.
+ 
+Archive connections: Sturmian bands https://github.com/eliottcassidy2000/math/commit/e6ba49ae1c8bc834a38c0d6e23aaa22d6c7a4c2b, blocked-count gcd register https://github.com/eliottcassidy2000/math/commit/d64efd41733f813db96c793dc2e931114c66ca4e, multicluster per-level tariff https://github.com/eliottcassidy2000/math/commit/0927f8fa07c336aa260dc1086f66ff361cdac74c. The peer's two-window physical reentry kernel likewise retains the shared endpoint instead of multiplying unrelated marginal counts. Status: exact conditional identity and restricted lower bound, not unrestricted LRC14.

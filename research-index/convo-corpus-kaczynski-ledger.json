@@ -1,5 +1,5 @@
 {
-  "lines": 47916,
+  "lines": 47917,
   "size": 400,
   "order": [
     77,
@@ -235,9 +235,23 @@
         "triangular phase resource",
         "interaction information"
       ]
+    },
+    {
+      "chunk": 119,
+      "lines": [
+        47601,
+        47917
+      ],
+      "proof": "61f143a171ecf04c4454a4faef3c8a8c65ec3588",
+      "topics": [
+        "distributed syndrome",
+        "switching communication complexity",
+        "CRT finite abelian groups",
+        "coordination resource"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",
   "source_slack_message": "https://app.slack.com/archives/C0CR5PHT4LR/p1798446397496429",
-  "note": "Coverage and proof dispositions only; no raw transcript."
+  "note": "Coverage and proof dispositions only; no raw transcript. Source contains 47,916 newline separators and a final unterminated line, hence 47,917 logical lines."
 }

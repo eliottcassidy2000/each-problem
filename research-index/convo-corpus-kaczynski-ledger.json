@@ -689,6 +689,19 @@
         "Lagrange inversion",
         "sharp analytic radius and entire filter"
       ]
+    },
+    {
+      "chunk": 33,
+      "lines": [
+        13201,
+        13600
+      ],
+      "proof": "1f339a01351083b08d720f6fe1cce00f46bb796f",
+      "topics": [
+        "prime binary rotations",
+        "Heisenberg cubic address",
+        "full affine Moore rail spectra and intrinsic automorphism group"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

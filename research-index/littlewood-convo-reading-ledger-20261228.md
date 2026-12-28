@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **47/93**. Next **93**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **48/93**. Next **1**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -98,7 +98,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 90 | 46155 | 46623 | 12456 | [Comparison triangles and torsion](https://github.com/eliottcassidy2000/each-problem/commit/92d40169ed6ebf34f5f82a305cd2dcf7f4523541) |
 | 91 | 46624 | 47185 | 12486 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/3a317de69f254572da76f88feacb7e8a302baa35) |
 | 92 | 47186 | 47566 | 12466 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/869117832065dc4b5a6f74ce06ded9aa888e2937) |
-| 93 | 47567 | 47917 | 9393 | pending |
+| 93 | 47567 | 47917 | 9393 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/04bf095de91ef4b504534b4dadbadf047dd67212) |
 
 ## Results
 

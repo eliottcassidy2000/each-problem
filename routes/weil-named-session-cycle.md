@@ -1519,3 +1519,9 @@ Next index4889. Exact critical density gives a qualitative first-stranger bound 
 - **246/5415 contiguous** · index4891 · Klein July24 S417 · [effective critical local escape via finite affine templates](https://github.com/eliottcassidy2000/each-problem/commit/624f12359face1ffcc153f0942bb93e46c5521ee).
 
 Direct supplements: [deterministic regular score-assisted critical law](https://github.com/eliottcassidy2000/each-problem/commit/79562fdeb0a11cab453556a491096582b1262c86), independently also derived by peers; [entire diamond-density stability majorant](https://github.com/eliottcassidy2000/each-problem/commit/815e5f153c12b11794b09e08917e59feaf837765). Next index4892. No unrestricted LRC or finite stochastic sparse-defect asymptotic.
+
+- **247/5415 contiguous** · index4892 · Klein July24 S418 · [ordered distinct-stranger harmonic cap](https://github.com/eliottcassidy2000/each-problem/commit/5817d62c3107b1a7969fa2414e0aacafd3b59577).
+- **248/5415 contiguous** · index4893 · Klein July24 S419 · [tight consecutive-core exact census through defect five](https://github.com/eliottcassidy2000/each-problem/commit/d86a7c03387117c3b8e710f3041435ae75ba7c6f).
+- **249/5415 contiguous** · index4894 · Klein July24 S420 · [exact signed-relation density coefficient](https://github.com/eliottcassidy2000/each-problem/commit/970d7e217778549c18dfe650119c1bf25db92d83).
+
+Direct supplements: [parity-monomial binary filter obstruction](https://github.com/eliottcassidy2000/each-problem/commit/92014d2807eae69bb4ce4535fc813adb911d39c9) and [universal two-iterate binary filter rigidity](https://github.com/eliottcassidy2000/each-problem/commit/f6c6fdaba1ef81225b9a5aef6501578bb894fa3d). Next index4895. Tight 1/14 defect five closed, not at 3/41; defect six and unrestricted LRC remain open. No infinite Collatz survivor excluded solely by the filter result.

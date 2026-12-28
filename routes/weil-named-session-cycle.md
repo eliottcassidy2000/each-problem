@@ -2011,3 +2011,7 @@ Next index5100. Scope: exact difference carrier and K-line-kernel exclusion for 
 - **455/5415 contiguous** · index5100 · Oct28 S87 · [Near-saturation exact binary-block compression](https://github.com/eliottcassidy2000/each-problem/commit/79377c2704447dc6c3ada064c7bac53b2ba1837f).
 
 Next index5101. Scope: exact linear read rank on sources with t active blocks for r=2t+1 or 2t+2, not general nonlinear compression or tournament class generation.
+
+- **456/5415 contiguous** · index5101 · Oct28 S88 · [Multifactor abundancy angle identifiability](https://github.com/eliottcassidy2000/each-problem/commit/2500edce2f0f70363156f9dab85b76fa99c61f4b).
+
+Next index5102. Scope: all named pair correlations on proper-corner-deleted product flags with at least three factors identify each local top probability; not integer divisor or perfect-number reconstruction.

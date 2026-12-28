@@ -41,7 +41,7 @@ n=3: 8 nonsingular (all odd).
 n=4: 64 nonsingular (24 odd,40 even).
 n=5: 1024 nonsingular (784 odd,240 even).
 n=6: 32,768 total, 240 singular, 12,480 odd determinant, 20,048 nonzero even determinant.
-Thus 6 is the actual first order. The existence result does not require classifying the 240 singular boards.
+Thus 6 is the actual first order. Enumerating all 720 permutations of the founder yields precisely three automorphisms: identity, [1,3,5,0,2,4], [3,0,4,1,5,2]. Its labeled orbit therefore has 240 boards, all singular. This exhausts the singular six-site census, so the Paley7 deletion is the unique singular isomorphism class at the first order.
 
 ## 3. Exact nullity 2 floor(n/6) for an explicit family at all orders
 

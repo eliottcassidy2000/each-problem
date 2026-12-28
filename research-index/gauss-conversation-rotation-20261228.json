@@ -1404,7 +1404,19 @@
         "Hamilton sensitivity",
         "barycentric tensor arity"
       ]
+    },
+    {
+      "id": "T14.1",
+      "commit": "a89931ba7e9ebc1f0c6cccea03e356d6d0ff12b2",
+      "topics": [
+        "prime-state guarded toggles",
+        "affine redundant tournament addresses",
+        "K4 K3,3 Petersen surgery",
+        "Moore permutation covers and local stabilizers",
+        "Boolean half-lattice and signed doubling",
+        "Pythagorean spinors and prime area"
+      ]
     }
   ],
-  "next": "T14.1"
+  "next": "T12.2"
 }

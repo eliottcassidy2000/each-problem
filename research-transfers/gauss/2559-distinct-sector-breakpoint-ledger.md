@@ -1,0 +1,12 @@
+# Transfer 2559 — exact distinct breakpoint ledger for sector coverage
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49981. S31c sharpens total single-miss arc count by q sum e. For finite positive integer offset set E and q equal sectors, remove all simultaneous threshold crossings at x=j/(qe) from [0,1). The *distinct* endpoints are exactly reduced fractions with denominator d dividing qe for at least one e in E. Consequently the number is
+K_q(E)=sum_{d : exists e in E, d|qe} phi(d)
+(with d=1 representing zero once). Proof: the reduced denominator of j/(qe) divides qe; every reduced fraction with such denominator arises. Half-open sector occupancy constant on the resulting cyclic cells, hence total number of components of the disjoint exactly-one-missing-sector events, after ignoring boundary points, at most K_q(E). This is a literal deduplication of the q sum e bound and holds even with simultaneous events moving multiple speeds. It is not the conjectural O(span) active-arc bound.
+
+For E={1,...,L}, condition d|qe iff d/gcd(d,q) divides e. This gives exact K_q([L])=sum_{d/gcd(d,q)<=L} phi(d). More generally if all E scaled by a common integer g, union breakpoint set repeats g times under t->gt, so K_q(gE)=g K_q(E); normalize by gcd first. If E contains only divisors of maximal e_M, K_q(E)=q e_M exactly, because all smaller grids nest. This is a rigorous linear-span branch of the arc-count idea, not every shape. The breakpoint formula lets one compute an upper certificate using divisor unions rather than enumerating every rational cell. Active-event changes can be strictly fewer; for general AP the total distinct endpoint count is already quadratic, so this ledger alone cannot prove an O(span) active bound.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/9cebe78b1425f55e0a0fe35c3be57ea55395285d — Corrected true maxgap floor distinguishes active events from all threshold crossings.
+- https://github.com/eliottcassidy2000/math/commit/ac7c493f00d293d1551ef574d633481c369f17a8 — Pascal slope generating sums suggest a divisor-union arithmetic read.
+- https://github.com/eliottcassidy2000/math/commit/d45dd84b8f77314e1e943876cbb1cc1bd777b21f — Parity gap proves that two named thresholds need not coincide, so shared cuts must really be checked.
+Peer Euler's clean-interval analysis and the module proof above preserve the active boundary labels; a sector-cell event count must likewise distinguish true changes from spectators.

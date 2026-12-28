@@ -33,3 +33,5 @@ This extends the earlier result from exponentially rare homogeneous contacts to 
 - Peer [Ramanujan even-path forest Wick likelihood](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/ramanujan-tournament-even-path-forest-wick-hermite-likelihood.md) explicitly cautions about conditioning on scores; the proof above instead reveals the exterior, retains the exactly fair phase, and applies orthogonality only before conditioning on scores.
 
 No unrestricted Chan-Pak outcome claimed.
+
+Exact replay at n=6: exhaust all 4,096 exterior masks for the fixed cyclic triangle, compute both H by subset DP. For x=3,y=4,z=5 the signed mean of (H_+−H_-)/2 against the named exterior character is −1/8; dividing by EH=45/2 gives −1/180=−2/(6)_4 exactly. The exterior mean phase variance in raw H units is 27/8. This is a finite control of the coefficient, not the all-order proof.

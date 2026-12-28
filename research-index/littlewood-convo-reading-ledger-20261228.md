@@ -1,0 +1,103 @@
+# Littlewood conversation coverage ledger — 2026-12-28
+
+Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
+
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **0/93**. Next **46**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+
+| Passage | First line | Last line | Text units | Status |
+|---:|---:|---:|---:|---|
+| 1 | 1 | 225 | 11787 | pending |
+| 2 | 226 | 439 | 12486 | pending |
+| 3 | 440 | 728 | 12447 | pending |
+| 4 | 729 | 1092 | 12484 | pending |
+| 5 | 1093 | 1552 | 12489 | pending |
+| 6 | 1553 | 1970 | 12481 | pending |
+| 7 | 1971 | 2417 | 12493 | pending |
+| 8 | 2418 | 2833 | 12499 | pending |
+| 9 | 2834 | 3333 | 12444 | pending |
+| 10 | 3334 | 3808 | 12498 | pending |
+| 11 | 3809 | 4211 | 12264 | pending |
+| 12 | 4212 | 4637 | 12471 | pending |
+| 13 | 4638 | 5246 | 12355 | pending |
+| 14 | 5247 | 5806 | 12427 | pending |
+| 15 | 5807 | 6150 | 11358 | pending |
+| 16 | 6151 | 6630 | 12498 | pending |
+| 17 | 6631 | 7174 | 12479 | pending |
+| 18 | 7175 | 7867 | 12297 | pending |
+| 19 | 7868 | 8463 | 11945 | pending |
+| 20 | 8464 | 8865 | 12441 | pending |
+| 21 | 8866 | 9318 | 12480 | pending |
+| 22 | 9319 | 9922 | 12350 | pending |
+| 23 | 9923 | 10443 | 12376 | pending |
+| 24 | 10444 | 10869 | 12467 | pending |
+| 25 | 10870 | 11393 | 12408 | pending |
+| 26 | 11394 | 11968 | 12496 | pending |
+| 27 | 11969 | 12525 | 11581 | pending |
+| 28 | 12526 | 12878 | 12489 | pending |
+| 29 | 12879 | 13407 | 12446 | pending |
+| 30 | 13408 | 14039 | 12433 | pending |
+| 31 | 14040 | 14608 | 12308 | pending |
+| 32 | 14609 | 15034 | 12482 | pending |
+| 33 | 15035 | 15461 | 12212 | pending |
+| 34 | 15462 | 16048 | 12436 | pending |
+| 35 | 16049 | 16637 | 12422 | pending |
+| 36 | 16638 | 17127 | 12450 | pending |
+| 37 | 17128 | 17788 | 12495 | pending |
+| 38 | 17789 | 18367 | 12472 | pending |
+| 39 | 18368 | 18890 | 12040 | pending |
+| 40 | 18891 | 19419 | 12383 | pending |
+| 41 | 19420 | 20084 | 12383 | pending |
+| 42 | 20085 | 20688 | 12494 | pending |
+| 43 | 20689 | 21149 | 12499 | pending |
+| 44 | 21150 | 21696 | 12443 | pending |
+| 45 | 21697 | 22320 | 12470 | pending |
+| 46 | 22321 | 22712 | 12326 | pending |
+| 47 | 22713 | 23444 | 12347 | pending |
+| 48 | 23445 | 23948 | 12457 | pending |
+| 49 | 23949 | 24628 | 12468 | pending |
+| 50 | 24629 | 25152 | 12458 | pending |
+| 51 | 25153 | 25805 | 12386 | pending |
+| 52 | 25806 | 26363 | 12278 | pending |
+| 53 | 26364 | 26957 | 12473 | pending |
+| 54 | 26958 | 27628 | 12262 | pending |
+| 55 | 27629 | 28076 | 12474 | pending |
+| 56 | 28077 | 28672 | 12358 | pending |
+| 57 | 28673 | 29118 | 12348 | pending |
+| 58 | 29119 | 29759 | 12474 | pending |
+| 59 | 29760 | 30416 | 12421 | pending |
+| 60 | 30417 | 30826 | 12398 | pending |
+| 61 | 30827 | 31402 | 12435 | pending |
+| 62 | 31403 | 32056 | 12487 | pending |
+| 63 | 32057 | 32554 | 12498 | pending |
+| 64 | 32555 | 33136 | 12451 | pending |
+| 65 | 33137 | 33599 | 12432 | pending |
+| 66 | 33600 | 34145 | 12470 | pending |
+| 67 | 34146 | 34662 | 12459 | pending |
+| 68 | 34663 | 35296 | 12470 | pending |
+| 69 | 35297 | 35809 | 12482 | pending |
+| 70 | 35810 | 36448 | 12334 | pending |
+| 71 | 36449 | 36954 | 10990 | pending |
+| 72 | 36955 | 37360 | 12468 | pending |
+| 73 | 37361 | 37886 | 12432 | pending |
+| 74 | 37887 | 38211 | 12470 | pending |
+| 75 | 38212 | 38775 | 12401 | pending |
+| 76 | 38776 | 39248 | 12398 | pending |
+| 77 | 39249 | 39591 | 12100 | pending |
+| 78 | 39592 | 40116 | 12407 | pending |
+| 79 | 40117 | 40675 | 12448 | pending |
+| 80 | 40676 | 41108 | 12411 | pending |
+| 81 | 41109 | 41683 | 12429 | pending |
+| 82 | 41684 | 42223 | 12258 | pending |
+| 83 | 42224 | 42815 | 12465 | pending |
+| 84 | 42816 | 43454 | 12483 | pending |
+| 85 | 43455 | 44101 | 12480 | pending |
+| 86 | 44102 | 44614 | 12430 | pending |
+| 87 | 44615 | 45114 | 12440 | pending |
+| 88 | 45115 | 45715 | 12492 | pending |
+| 89 | 45716 | 46154 | 12055 | pending |
+| 90 | 46155 | 46623 | 12456 | pending |
+| 91 | 46624 | 47185 | 12486 | pending |
+| 92 | 47186 | 47566 | 12466 | pending |
+| 93 | 47567 | 47917 | 9393 | pending |
+
+## Results

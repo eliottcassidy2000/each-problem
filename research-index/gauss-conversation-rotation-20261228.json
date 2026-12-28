@@ -1427,7 +1427,19 @@
         "diagonal information bound",
         "Petersen opposite-edge parity and Prüfer codes"
       ]
+    },
+    {
+      "id": "T23.2",
+      "commit": "951c8f4f61d3bcd639ffe837c0579ef5f85e64da",
+      "topics": [
+        "square tournament Burnside cycle orbits",
+        "Jacobi normalized bit",
+        "all-shell valuation",
+        "Poisson double-pointed real series",
+        "2-adic convergence",
+        "Bertrand Legendre staircase"
+      ]
     }
   ],
-  "next": "T23.2"
+  "next": "T07.1"
 }

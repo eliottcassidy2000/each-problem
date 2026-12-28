@@ -291,6 +291,20 @@
         "unbalanced support",
         "mod9 lift"
       ]
+    },
+    {
+      "chunk": 46,
+      "lines": [
+        18401,
+        18800
+      ],
+      "proof": "b858c97dbdb054c05c80a56ecb739cde2b7d9278",
+      "topics": [
+        "height89",
+        "Chan-Pak flip connectivity",
+        "labeled metagraph holonomy",
+        "height barrier"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

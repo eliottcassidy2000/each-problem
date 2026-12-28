@@ -263,6 +263,20 @@
         "Mersenne prime detector",
         "shifted totient"
       ]
+    },
+    {
+      "chunk": 51,
+      "lines": [
+        20401,
+        20800
+      ],
+      "proof": "b913ab92f3d23ac5322afcc4a02631ebfc8ace12",
+      "topics": [
+        "Gilbreath two-valued source",
+        "periodicity veto",
+        "sparse defect localization",
+        "prime wheel"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

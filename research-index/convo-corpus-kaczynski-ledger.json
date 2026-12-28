@@ -249,6 +249,20 @@
         "CRT finite abelian groups",
         "coordination resource"
       ]
+    },
+    {
+      "chunk": 45,
+      "lines": [
+        18001,
+        18400
+      ],
+      "proof": "a100d7c3c720844f17fa8a2776b31c57d01f43b0",
+      "topics": [
+        "A000568",
+        "Burnside mod16",
+        "Mersenne prime detector",
+        "shifted totient"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

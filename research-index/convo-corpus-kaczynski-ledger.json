@@ -773,6 +773,21 @@
         "polynomial inverse bases in every 2,3-smooth progression",
         "63 signed-square ladder"
       ]
+    },
+    {
+      "chunk": 34,
+      "lines": [
+        13601,
+        14000
+      ],
+      "proof": "0d81e360e9304cc8e90a94b8d42f7f34c5ba7567",
+      "topics": [
+        "affine rail mixed-difference transport",
+        "Moore plaquette binary projection",
+        "full odd/even tape dynamics",
+        "edge quadratic parity and Arf",
+        "7/21 Chan-Pak distinction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

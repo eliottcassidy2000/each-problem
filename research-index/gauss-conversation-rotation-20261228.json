@@ -1685,7 +1685,18 @@
         "prime gap modification",
         "ternary XOR"
       ]
+    },
+    {
+      "id": "T20.3",
+      "commit": "0697043cb28e926f60276567230901e46fdfbfed",
+      "topics": [
+        "Schanuel conditional exponential-polynomial independence",
+        "triangular AM-GM scale limit",
+        "reflected tilings",
+        "floor coordinates",
+        "Chan-Pak conditional route distinction"
+      ]
     }
   ],
-  "next": "T20.3"
+  "next": "T08.2"
 }

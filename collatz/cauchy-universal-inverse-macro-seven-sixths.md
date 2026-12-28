@@ -63,3 +63,15 @@ Compile with g++ -O3 -std=c++17 and run 5 6 20 for the prior replay, then 6 7 24
 **Constant prefactor.** For any accepted block append j=max(0,floor(K log₂(3/2))+1−E) pure doublings at its end. Since K>=1, floor(K log₂(3/2))+1<=K<=floor(7K/6), so no ratio budget is lost and the final leading slope λ=2^(E+j)(2/3)^K is strictly above 1. All accepted padded blocks have bounded size and lie in a finite set, hence a uniform λ_min>1. Start at z=2 (one even inverse), repeat accepted padded blocks while the desired remaining even budget accommodates them, and pad the final remainder by at most 27 pure doublings. Endpoints grow geometrically, so the finite affine carry terms relative to λz have a uniformly bounded product. Thus q<=C 2^r(2/3)^(6(r−29)/7), which gives the claim using the prior first-hit physical gate. This is stronger than merely removing the polynomial overhead using a harmonic correction.
 
 Three archive lenses: [first-spill all-length exclusion and harmonic budget](https://github.com/eliottcassidy2000/math/blob/865f8f7c0dfabec62692572799a18a7529d36d6d/research/collatz-first-spill-stable-ternary-shadow-all-length-exclusion.md), [guarded ternary allocation](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/guarded-ternary-allocation/README.md), [guarded residue-tree precision](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/residue-tree-precision/README.md). The finite-cover argument is an upper bound for a specific nearest-gap family, not a pointwise lower bound, not a proof that all positive integers descend, and not an exact growth constant.
+
+## Stronger 8/7 certificate, same depth and smaller maximum even budget
+
+The exact same failure-dominance implementation, invoked as `7 8 24`, establishes 7E<=8K for every unit, with K<=24 and E<=27. Full uncovered counts:
+
+4,7,17,44,122,338,657,1627,4046,9909,23917,56616,130819,93923,145242,215525,295605,370129,410171,391457,1429,147,15,0.
+
+The largest recorded memo bank was 136,101,271 failure states at depth20; it is an exact finite proof, not an efficient asymptotic algorithm. Applying the same terminal padding (still no ratio cost because floor(8K/7)>=K) gives a uniform constant-prefactor upper bound
+
+q_r=O([2(2/3)^(7/8)]^r) = O(1.402652674012^r).
+
+This improves the previous 7/6 ratio while retaining the same depth. It still does not satisfy the neutral E<=K premise of [Hardy's density implication](https://github.com/eliottcassidy2000/each-problem/commit/81064c8b68171baa4fb85985f6d1a75d45bba22d), and cannot be used as a lower bound or a convergence proof.

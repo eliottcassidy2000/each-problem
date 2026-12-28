@@ -1623,3 +1623,9 @@ Direct [span-six terminal-specific minimum deck through depth25](https://github.
 - **297/5415 contiguous** · index4942 · Opus Sep29 S20 · [one-step Fourier energy and dyadic solenoid law](https://github.com/eliottcassidy2000/each-problem/commit/22100faa659931772a5377645c632321aa159c89).
 
 Direct [joint bounded-shadow growth and address pressure curve](https://github.com/eliottcassidy2000/each-problem/commit/2ab24b21dade80c1465318964b61cc6b3b416d92) extends peer full reset grammar. Next index4943. No unrestricted Fourier mixing bound, log-time density proof, or physical positive integer address.
+
+- **298/5415 contiguous** · index4943 · Opus Sep29 S21 · [low-cost excursion Fourier band fence](https://github.com/eliottcassidy2000/each-problem/commit/c159ec74b5caf875b6d9dcde0bfb9e9c5f9698b5).
+- **299/5415 contiguous** · index4944 · Opus Sep29 S22 · [conditional renewal local-limit prefactor](https://github.com/eliottcassidy2000/each-problem/commit/bbb0baf3b465bf27b15c8ad19a80884b1a4a2061).
+- **300/5415 contiguous** · index4945 · Opus Sep29 S23 · [primitive Jacobi flatness and tight frame](https://github.com/eliottcassidy2000/each-problem/commit/b042357544c5c3eba79e82778bc503af988c1079).
+
+Direct [sharp normalized weighted-frame energy 85/189](https://github.com/eliottcassidy2000/each-problem/commit/101264fcd857474e0f916f92ab579e2128df5ace). Next index4946. Negative additive-family H, the high-cost Fourier cancellation, and actual positive integer descent remain open.

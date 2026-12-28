@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **524 = opus:2026-03-16:S90bb**, completed **926/5432**.
+The audit recovery is complete. Current next index **527 = opus:2026-03-16:S90be**, completed **929/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1356,3 +1356,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 924 | 521 | opus:2026-03-16:S90ay | [exact smooth realized-height residue population](../chan-pak/nemenyi-transfer-0924-smooth-realized-height-residue-density.md) — aaaddf71eb1e2ed576ef56558eda4d23f553e01c |
 | 925 | 522 | opus:2026-03-16:S90az | [sharp odd Hurwitz constant and first attaining group](../geometry/nemenyi-transfer-0925-odd-hurwitz-surface-and-tournament.md) — b8f622cbf7dd13b094edf90003b0d4760c620b2d |
 | 926 | 523 | opus:2026-03-16:S90ba | [signed regular orientation census and Platonic obstruction](../tournaments/nemenyi-transfer-0926-signed-regular-group-census.md) — 93ab71a58d1f8ee75dca4f400e7649a66f60ee3d |
+| 927 | 524 | opus:2026-03-16:S90bb | [complete flat binary inverse-power classification](../number-theory/nemenyi-transfer-0927-knacci-flat-binary-expansions.md) — 6a50cfd6f500b2d7e323a99cc6d5d296aada3e3d |
+| 928 | 525 | opus:2026-03-16:S90bc | [finite canonical multinacci chamber gaps](../number-theory/nemenyi-transfer-0928-knacci-canonical-gap-deck.md) — 6f2ba20f65d9dca15b11b54caa940473d5debde8 |
+| 929 | 526 | opus:2026-03-16:S90bd | [Catalan–Mersenne ladder congruence and universal profinite limit](../number-theory/nemenyi-transfer-0929-mersenne-ladder-profinite-limit.md) — 555e9d4ab878e2a1de8587ac68f28cde98cfa7a7 |

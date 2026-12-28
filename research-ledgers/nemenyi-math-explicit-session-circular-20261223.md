@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **554 = opus:2026-03-16:S90cf**, completed **956/5432**.
+The audit recovery is complete. Current next index **557 = opus:2026-03-16:S90ci**, completed **959/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1386,3 +1386,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 954 | 551 | opus:2026-03-16:S90cc | [Quadratic escape constant and exact logarithmic error](../research/nemenyi-transfer-954-quadratic-escape-rapidity.md) — b4439bfda9dbac51481615ef35327a1ed2cb2122 |
 | 955 | 552 | opus:2026-03-16:S90cd | [Exact base-42 compression and CRT erasure capacities](../research/nemenyi-transfer-955-base42-erasure-capacity.md) — b53d1f45e186e4e255b2ee72c169bd735f2acd48 |
 | 956 | 553 | opus:2026-03-16:S90ce | [Exact degeneracy of the archived formal-group hash](../research/nemenyi-transfer-956-formal-group-hash-collapse.md) — 53ed16acd6c5444a83eb535cb2d53df9f54e3aa3 |
+| 957 | 554 | opus:2026-03-16:S90cf | [Unique primorial repeated-1011 coincidence](../research/nemenyi-transfer-957-primorial-repeated-1011-unique.md) — 79f7a84aaad141daa53913901721aeaa80c43d76 |
+| 958 | 555 | opus:2026-03-16:S90cg | [Sharp Fisher distortion of odds translations](../research/nemenyi-transfer-958-fisher-odds-transport-distortion.md) — 0b46c12cc0c41176e06ded534a27e183d47eea43 |
+| 959 | 556 | opus:2026-03-16:S90ch | [Exact Fibonacci–Lucas joint divisor sieve](../research/nemenyi-transfer-959-golden-two-channel-exact-index-sieve.md) — 815c80d8300f7f892bb0c7cfb122f983b4bef2c2 |

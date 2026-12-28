@@ -1822,3 +1822,10 @@ Next index5027. Scope: sharp finite endpoint density tail, fair-random spectral 
 - **384/5415 contiguous** · index5029 · Oct23 S34 · [Triangle-associator span equals SCC kernel integrally](https://github.com/eliottcassidy2000/each-problem/commit/98a2db062c9c4c0aa380d25677cd8d3f883933e3).
 
 Next index5030. Scope: marked ensemble forest tilt, capped Hall observer, primitive associator basis; no Hamilton extremum, native credit inequality or Yang–Mills gap.
+
+
+- **385/5415 contiguous** · index5030 · Oct23 S35 · [Universal marked boundary spectral limit](https://github.com/eliottcassidy2000/each-problem/commit/f15e12f5f6e3f3de87f8cd2ba2fe09392ce2fbeb).
+- **386/5415 contiguous** · index5031 · Oct23 S36 · [Linear cyclic-triple hypergraphs classified](https://github.com/eliottcassidy2000/each-problem/commit/104df7e83484fba2fd70e5a7bbaa3fd8148161db).
+- **387/5415 contiguous** · index5032 · Oct23 S37 · [Exponential cycle-gas fugacity crossover](https://github.com/eliottcassidy2000/each-problem/commit/372ebce1a0769bef5d953acd08fe01c00e793649).
+
+Next index5033. Scope: fixed core marked spectral limit, linear curl recognition, one-back-arc gas crossover. Direct peer extension (not source transfer): [fixed-density Hamming bell asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/9baaed5c8c68b180f5d8589afd066264f9f7255a). No general metagraph, zeta or Hamilton extremal result.

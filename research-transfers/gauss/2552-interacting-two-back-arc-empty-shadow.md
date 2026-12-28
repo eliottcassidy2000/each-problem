@@ -1,0 +1,16 @@
+# Transfer 2552 — two interacting long arcs in one empty shadow
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L69432. In the admissible SCC carrier, analyze a single strong interval rather than its empty GF(2) shadow. This answers Parmenides' two-back-arc prompt in a first explicit class. On L vertices 0,...,L-1, orient all arcs upward except L-1->0 and j->i, with 1<=i<j<=L-2, j>=i+2. Put a=i-1, b=j-i-1>=1, c=L-2-j, s=a+c. Then
+H = 1+2^b+2^s (4*2^b-2+2*3^b).
+
+Proof classify Hamilton paths by used backward arcs. Neither gives exactly the ascending order. Only the interior reverse arc forces the outer vertices and all exterior interior-interval sites into their natural positions, while the b sites strictly between i,j may be split before j or after i arbitrarily: 2^b. Only the outer reverse arc gives 2^(L-2) binary assignments of interior sites to the two increasing runs; reject those where i,j appear consecutively in the same run, namely 2*2^(a+c) assignments (both in one run, all b intermediate sites in the other). With both reverse arcs there are two possible orders. Outer then inner yields three increasing runs with first ending L-1, second going from 0 to j, last starting i. The a sites below i use runs 1 or2, the c above j use runs1 or3, the b interior sites use any of the three. The other reverse-arc order gives the same counts (a uses 1 or3, c uses2 or3, b all). No forbidden forward arc joins the opposing endpoints in any such run. Sum. All these boards are strong because the long reverse arc closes the fixed path.
+
+Even graph shadow has two triangles sharing 0 with disjoint leaf pairs: (0,1,L-1) and (0,i+1,j), as in S96. Thus its unmarked shadow is fixed after singleton padding to order n. For every b>=1 and s>=b, L=b+s+4<=n, the count H uniquely identifies b and s: v2(H-1)=b because the bracket is even and s>=b. After b, the positive bracket determines 2^s. Therefore one fixed two-petal bouquet at order n has Omega(n²) distinct H values already with just one active strong block. This is a polynomial two-parameter witness (not yet the partition exponential bound of Parmenides' many-block product). With many two-arc blocks the length/type vocabulary is larger, but product relations may collapse counts; the proposed exp(n^(2/3)) colored partition heuristic requires multiplicative independence and is not proved here.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/50e4693867501d450ec4852d5d1a5d6ade62d21a — Jaccard twins distinguish actual identities from shared quotient.
+- https://github.com/eliottcassidy2000/math/commit/70d77af920284b00498cdeec23338d9704f02eaa — Cayley coordinate pair retains a second integer mark.
+- https://github.com/eliottcassidy2000/math/commit/ee46a57e0517e0ebdaa1dc7727d2d8d616512518 — Hyperoperation tower: product structure can be used only after SCC separation.
+Peer Parmenides' Zsigmondy proof for one-long-arc products cannot automatically apply to the new factors involving 3^b. Here 2-adic valuation recovers the individual two-parameter atom, a first step toward a product theorem.
+
+Exact endpoint-subset DP replay: 84 boards, all placements n=5..11, formula agrees.

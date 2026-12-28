@@ -1817,7 +1817,17 @@
         "tetrahedral parity",
         "phase read gcd"
       ]
+    },
+    {
+      "id": "T07.2",
+      "commit": "ee55dfec6f93ae1311059fac38a76e5de20adf3b",
+      "topics": [
+        "exterior nilpotent clock",
+        "Jordan ranks",
+        "golden path spectrum",
+        "Clifford interaction"
+      ]
     }
   ],
-  "next": "T07.2"
+  "next": "T36.2"
 }

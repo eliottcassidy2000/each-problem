@@ -137,6 +137,20 @@
         "quadratic characters",
         "tournament parity"
       ]
+    },
+    {
+      "chunk": 48,
+      "lines": [
+        19201,
+        19600
+      ],
+      "proof": "f4f3fdba9716153c702b9fcf6cecee180636d79d",
+      "topics": [
+        "Gilbreath",
+        "mod-3 admissibility",
+        "Rule 150",
+        "ternary strand inverse"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

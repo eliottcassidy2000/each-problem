@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2577,
-  "next_id": "klein:2026-06-29:S33",
+  "next_index": 2578,
+  "next_id": "klein:2026-06-29:S34",
   "completed": [
     {
       "index": 2283,
@@ -4450,6 +4450,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s32-single-skip-to-inverse-mark.md",
           "commit": "5f7b333bd5ebb34f3d95b97eda81fd9022941d67",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2577,
+      "id": "klein:2026-06-29:S33",
+      "source": "d934794af1aae073e9b0a5c0ddf7bc52d26dc7d4",
+      "output": "number-theory/erdos-named-02577-klein-s33-heegner-root-deck-smith-rigidity.md",
+      "commit": "b8f69477603661a95b155c53a821762d0c86cfc5",
+      "proof": "All-modulus quadratic root-mask phase retrieval up to translation, exact binary-primary convolution Smith ladder with even-factor rank deletion",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/marked-integral-lattice/erdos-s33-crt-root-mask-smith-tensor.md",
+          "commit": "4bcf16afeac8db2ca0ad9e5145b300be65931ec2",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "91/erdos-s33-phi6-ninety-one-integral-ladder.md",
+          "commit": "3bc2fd0ca469544ff2cb81934e960619d6435753",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "number-theory/erdos-s33-quadratic-root-mask-to-smith-and-deck.md",
+          "commit": "5252031d9e408a966d14d2981ee57ade69bc4bc9",
           "verified": true
         }
       ]

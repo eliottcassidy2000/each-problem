@@ -35,3 +35,12 @@ The two factors agree with the product of nonzero Laplacian eigenvalues divided 
 With any fixed reference tree, root and rotor orders, the standard rotor-routing critical-group torsor gives a reversible correspondence between spanning trees of G and tuples consisting of a spanning tree of H, v−m−1 residues mod a, and one residue mod m−4. The W basis and incidence section above supply the algorithm rather than merely matching cardinalities. This does not assert that the bijection is fully equivariant under arbitrary unmarked permutations; the reference choices are essential. It also does not extend without adjustment to even m, because the coefficient c then ceases to be integral and one cannot shift a lift by a constant of odd total sum.
 
 Three related roots: [Petersen half-trace marked gluing](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/half_trace_pythagorean_petersen_gluing_20261209.md), [Cayley reconstruction register](https://github.com/eliottcassidy2000/each-problem/commit/a3ce9147845e1338b59b5408febbea174f3e0c53), [integer two-coordinate Smith splitting](https://github.com/eliottcassidy2000/each-problem/commit/734b076e161bfcee8e675d29e4ce08e16d65ddd9). The peer's [fivefold cut-preserving Petersen tree surgery](https://github.com/eliottcassidy2000/each-problem/commit/4c19d0a001327f18b81ad5993017eceaa76d4136) retains specific physical cuts instead; the new theorem generalizes the integral memory but does not guarantee those extra cut labels persist.
+
+## Exact matrix replay
+
+Construct the reduced Kneser Laplacian directly from pair disjointness for m=5,7,9,11. Bareiss fraction-free elimination gives its determinant, and independent modular row reduction verifies the p-nullities for every prime dividing ab (the nullity equals the number of nontrivial p-primary cyclic factors). Results:
+
+```json
+[{"m":5,"v":10,"det":"2000","nullities":{"2":4,"5":3}},{"m":7,"v":21,"det":"8202458683531296576","nullities":{"2":6,"3":14,"7":5}},{"m":9,"v":36,"det":"1052973630738137088000000000000000000000000000","nullities":{"2":26,"3":8,"5":27}},{"m":11,"v":55,"det":"42969275066968486762857661701264800491387593854665756225585937500000000000000000000","nullities":{"2":10,"5":43,"7":44,"11":9}}]
+```
+This confirms the tree-count and modular-rank consequences without using the incidence change of basis in the computation. The all-order integral splitting is the preceding proof.

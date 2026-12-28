@@ -373,6 +373,19 @@
         "dyadic and pentadic joint image",
         "Fibonacci Lucas isometries"
       ]
+    },
+    {
+      "chunk": 90,
+      "lines": [
+        36001,
+        36400
+      ],
+      "proof": "080141b223d656cd678e9e31f1c72bf9c1822c6e",
+      "topics": [
+        "Euler 641",
+        "near-power Fermat certificates",
+        "dyadic valuation obstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

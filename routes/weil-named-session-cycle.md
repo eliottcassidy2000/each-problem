@@ -1465,3 +1465,9 @@ Next index4862. Exact restricted acceleration family, not classification of arbi
 - **219/5415 contiguous** · index4864 · Klein July23 S404 · [Riesz curvature fingerprint](https://github.com/eliottcassidy2000/each-problem/commit/7fb392f4218413713489d5b4512a490776ff419a).
 
 Direct supplement [weighted marginal coupling discrepancy](https://github.com/eliottcassidy2000/each-problem/commit/6c2fe643e9ceb4acd5270f4e4660119ebc4e65ac). Next index4865. No physical coupling realization or unrestricted LRC claim.
+
+- **220/5415 contiguous** · index4865 · Klein July23 S404b · [exact bounded Möbius depth test](https://github.com/eliottcassidy2000/each-problem/commit/79c08ee3f7e0f20efe6cdf3b16549ca4054ec6c9).
+- **221/5415 contiguous** · index4866 · Klein July23 S405 · [scale-invariant resonance curvature](https://github.com/eliottcassidy2000/each-problem/commit/f3833ae132d6459acfae1975401ba0b088eb242c).
+- **222/5415 contiguous** · index4867 · Klein July23 S406 · [exact first Riesz resonance order](https://github.com/eliottcassidy2000/each-problem/commit/2c092cdd06ff020f56276fdbeea77c112c5525bc).
+
+Direct supplement [accelerated runner exact tie-gauge deficit law](https://github.com/eliottcassidy2000/each-problem/commit/fd86146780bca8545ad2387ac0526b1d3ed12ee4). Next index4868. No source identification, general clearance or unrestricted LRC claim.

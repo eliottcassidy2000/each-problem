@@ -1,0 +1,12 @@
+# Transfer 2748 — exact positive clone-run compiler for Hamilton counts
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L43765 (S259b obstruction-transfer atlas). A proof-preserving operation must count actual directed Hamilton words rather than prescribe a number.
+
+Fix a tournament T and marked vertex v. Replace v by t>=1 transitive twins: all external arcs agree with v, internal order transitive. Denote H_t the Hamilton path count. For each permutation P of the n−1 other vertices, inspect its n possible insertion slots. An interior gap i,j is eligible when i->v->j, the initial slot when v->first, and the final slot when last->v. Every backward edge in P is a mandatory slot: if it is not eligible, reject P. Every other eligible slot is optional. Let b(P),c(P) be the numbers of mandatory and optional slots. Define
+    A(y) = sum over unrejected P y^b(P)(1+y)^c(P) − constant term.
+Then A_r=[y^r]A(y) counts all ways to select r nonempty clone-runs; r>=1. The exact formula is
+    H_t = sum_{r>=1} A_r r! S(t,r)
+where S is the Stirling number of the second kind. Indeed a Hamilton path determines P and the selected run gaps; each clone belongs to one of r named runs, and the transitive order determines the internal word uniquely. Therefore the number of legal allocations is exactly the number of onto maps from t named clones to r runs. This is the complete marked fiber, including mandatory repairs of backward arcs. Conversely every counted allocation yields a unique actual path.
+
+A_1=H(T). All A_r are nonnegative integers. Enumeration on all 64 labeled order-four founders, all four marked vertices and t=1,2,3,4 gives 1024 exact comparisons against Held–Karp Hamilton DP. To reproduce: enumerate outside permutations, compute b,c with the above slot rules and add binomial(c,r−b); compare the sum using r!S(t,r)=sum_{j=0}^r (−1)^(r−j) binomial(r,j) j^t with the usual last-vertex subset recurrence. Example founder mask 2 in lex edge order, v=0, has A=(3,1,0,0), hence H_t=2^t+1.
+
+The coefficient vector is recoverable from H_1,...,H_n by triangular elimination (S(t,r)=0 if r>t, diagonal r!). This is a transfer from the peer reset-flow decomposition: unlike an unmarked path histogram, named runs determine precisely which permutations are being counted. It is not a general Chan–Pak count realization theorem.

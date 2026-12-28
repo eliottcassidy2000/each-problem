@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 5,
+  "next_chunk": 6,
   "completed": [
     {
       "chunk": 66,
@@ -323,6 +323,15 @@
       ],
       "commit": "1de5810c09d7ae9e88e8679453d692ab1a4c7779",
       "topic": "sharp split reciprocal seam, finite threshold quotients, minimal profinite compactification and Collatz boundary"
+    },
+    {
+      "chunk": 5,
+      "lines": [
+        2001,
+        2500
+      ],
+      "commit": "b430a3562cab8087c75e11388c9de67fb625120d",
+      "topic": "mod-24 2/4/8 displacement tetrahedron and exact central spin-lift obstruction"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

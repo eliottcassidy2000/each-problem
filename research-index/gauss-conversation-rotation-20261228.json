@@ -1146,7 +1146,21 @@
         "aliquot connector 14/21/28",
         "sheafification analogy"
       ]
+    },
+    {
+      "id": "T37.2",
+      "commit": "f3f56ffa5cefd6ba12a9273bf5590cac989e6d55",
+      "topics": [
+        "fast cyclic and slow partial order clocks",
+        "inanimate vs relational constraint model",
+        "alternating polarity obstruction",
+        "minimal reachable bipartite double cover",
+        "eight-address versus rank-level hierarchy",
+        "affine coordination syndrome rank",
+        "physical root-gradient quantum code",
+        "induced distance-five square-sum realization"
+      ]
     }
   ],
-  "next": "T37.2"
+  "next": "T14.3"
 }

@@ -43,3 +43,7 @@ These are 75,898 raw words. The general identities are algebraic proofs, not ext
 - Peer [sparse intrinsic defect graph](https://github.com/eliottcassidy2000/each-problem/commit/2448a2dfc8bba41d78e95007817e76b4792525c0) is a complementary parameter. Our score width q stays constant even when the number of blocks grows and the named holonomy dimension is quadratic.
 
 Open next: can analogous voltage families with nonabelian block automorphism (first Paley 7) exhibit a higher minimal gluing read? Can Hamilton polynomials over the gauge variables give a Chan–Pak compiler beyond the 18-state finite construction? This is not a proof of Chan–Pak, Collatz, or unrestricted GI.
+
+### Chan–Pak boundary: marked deletion
+
+The global translation group acts freely on ordered Hamiltonian paths: no nonidentity translation can fix even the first vertex. Therefore q|H(T) on the entire voltage family. It cannot alone realize counts coprime to q, even though it separates many isomorphism classes. Deleting one named vertex breaks that obstruction. Independent subset-DP for q=r=3 gives the exact deletion-count triple for one vertex per score block: holonomy 0 gives (511,557,511), holonomy 1 gives (509,509,509), and holonomy 2 gives (533,533,533). Each is coprime to 3. These are finite concrete marks for the next Chan–Pak compiler, not a surjectivity theorem. The q free-orbit barrier and the deletion choices distinguish the construction from a uniform SCC product.

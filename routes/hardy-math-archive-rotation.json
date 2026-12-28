@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 329,
+  "next_index": 330,
   "completed": [
     {
       "index": 5227,
@@ -3099,6 +3099,12 @@
       "id": "opus:2026-03-14:S71g",
       "commit": "fc10415e96078727c6deb8ec14ddab458ca437ca",
       "path": "research/hardy-s71g-five-cycle-budget-tournament-generating-function.md"
+    },
+    {
+      "index": 329,
+      "id": "opus:2026-03-14:S71h",
+      "commit": "f99da1972443e9a447406fdd59c9d73c0a7eafbc",
+      "path": "research/hardy-s71h-overlapping-triangle-rotation-cycle-space.md"
     }
   ],
   "initial_manifest": {

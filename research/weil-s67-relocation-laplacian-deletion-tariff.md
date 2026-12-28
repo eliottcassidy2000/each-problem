@@ -1,0 +1,11 @@
+# Exact deletion tariff repairing the modular relocation Laplacian
+
+Source: [Session67 relocation incidence versus binary Laplacian](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session67_metagraph_enumeration_information_20261026/session67-root/COUNT_FREE_ENUMERATION.md).
+
+Let G be any finite undirected graph on n vertices with c components, B an oriented incidence matrix and L=BB^T over a field. Put delta=n−c−rank(L), the extra nullity beyond component constants. There is a subgraph obtained by deleting EXACTLY delta edges, changing no connected component, whose Laplacian has full component rank n−c. No fewer edge deletions can achieve this while retaining components. This repairs the finite-field observer without changing the counted quotient.
+
+Proof: rank(B)=n−c in every field. If delta>0 choose an existing edge column u of B outside im L; such a column exists since im L⊆im B. The edge cannot be a bridge: if it were a bridge, a vector constant one on one side of the edge-cut and zero on the other gives Lx=±u. Deleting the edge thus preserves all components and yields L'=L−uu^T. Because L is symmetric and u not in im L=(ker L)^perp, there is z in ker L with u^Tz!=0. If L'x=0, then Lx=u(u^Tx), which forces u^Tx=0 since u not in im L; conversely ker L ∩ u^perp is precisely ker L'. This cuts nullity by exactly 1. Repeat. The lower bound follows since each deletion changes rank by at most one.
+
+Equivalently delta is the dimension of the bicycle space im(B^T)∩ker(B): the map B^T from ker L has kernel ker B^T, the c-dimensional constants, and image exactly that intersection. The theorem says its dimension is a sharp legal edge deletion cost, not just a diagnosis.
+
+For Session67's K_(2,3) relocation component over F2, delta=2. Deleting a nonbridge chosen by the rule and then a second such edge yields a spanning tree (it began with six edges on five vertices). More generally the repaired component may retain many cycles, but its spanning-tree count is nonzero modulo p by the matrix-tree theorem. The proof applies to actual relocation edges and never identifies any different components. No small-time enumeration guarantee is asserted.

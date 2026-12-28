@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 80,
+  "next_chunk": 81,
   "completed": [
     {
       "chunk": 66,
@@ -134,6 +134,15 @@
       ],
       "commit": "0222751b5e2eb33b80300b0073990a019b76d7e5",
       "topic": "equivariant trace quotient, regular-group fixed characters and cyclic modular Jordan layers"
+    },
+    {
+      "chunk": 80,
+      "lines": [
+        39501,
+        40000
+      ],
+      "commit": "f1924172181f13c1147d37883fd649e9c39797e9",
+      "topic": "exact local information partition of full switching Bell basis and odd-order Hamilton cycle hypercube"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -941,9 +941,20 @@
       "path": "geometry/shannon-convo-011-berggren-modular-holonomy-and-fermat-components.md",
       "finding": "Berggren modular graph gcd components and exact 24/3 frame holonomy; future Fermat primality iff exactly two components, frame alone provably blind.",
       "status": "full segment read; exact structural theorem, Fermat prime exclusion open"
+    },
+    {
+      "chunk": 107,
+      "range": [
+        46831,
+        47261
+      ],
+      "commit": "a32ebf4b7c8bd967e0d1e41ad0af72b4b3f5d139",
+      "path": "convo/shannon-c107-three-route-fixed-time-holonomy-mixing.md",
+      "finding": "Exact fixed-time affine holonomy constraint, all states attained, uniform diffusive phase mixing bounds and lower scale obstruction.",
+      "status": "full segment read; exact stochastic counting theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 107
+  "next_chunk": 94
 }

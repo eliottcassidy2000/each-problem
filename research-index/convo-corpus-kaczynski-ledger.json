@@ -744,6 +744,20 @@
         "determinant contact algebra",
         "three-deletion affine symmetry"
       ]
+    },
+    {
+      "chunk": 37,
+      "lines": [
+        14801,
+        15200
+      ],
+      "proof": "e9e3af99c71a7ecf66383e014ef27dba36ea77b3",
+      "topics": [
+        "binary singleton and redundant chart",
+        "six-cap optimal conditional XOR",
+        "Petersen colored Bockstein",
+        "two missing permutation summands"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

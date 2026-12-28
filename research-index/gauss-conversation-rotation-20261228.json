@@ -1696,7 +1696,19 @@
         "floor coordinates",
         "Chan-Pak conditional route distinction"
       ]
+    },
+    {
+      "id": "T08.2",
+      "commit": "24a2a9a886658cff2e77f30cc8ee82c0548df2b3",
+      "topics": [
+        "mod24 unit cube",
+        "twin cousin gaps",
+        "chart tradeoff",
+        "tetrahedral group distinction",
+        "exterior nilpotence",
+        "prime log Euler product"
+      ]
     }
   ],
-  "next": "T08.2"
+  "next": "T11.6"
 }

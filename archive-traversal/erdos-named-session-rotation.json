@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2576,
-  "next_id": "klein:2026-06-29:S32",
+  "next_index": 2577,
+  "next_id": "klein:2026-06-29:S33",
   "completed": [
     {
       "index": 2283,
@@ -4422,6 +4422,34 @@
           "repo": "translations",
           "path": "number-theory/erdos-s31-sylvester-time-coordinate.md",
           "commit": "34e57cce270678427b32d3d3ca6499f72af4e9b7",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2576,
+      "id": "klein:2026-06-29:S32",
+      "source": "bfa0ce1c90195f7563df782015fbe726ad223af0",
+      "output": "lonely-runner/erdos-named-02576-klein-s32-single-skip-unit-and-upper-half-witness.md",
+      "commit": "1d1cf7a350def966ecaa8ac198a81e32177a5b4e",
+      "proof": "All unit and upper-half single-skip comparisons to greedy resolved except exact n=8,i=6; marked inverse duplicate-row guard, 4,184,391 velocity checks",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/coherence-vs-cost/erdos-s32-inverse-duplicate-row-guard.md",
+          "commit": "1106fbbd5c0753da05fa66f79613f5fbc7a5d4bd",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "8/erdos-s32-single-skip-eighth-rung.md",
+          "commit": "2e93c4d4f291d23b3a426bf2a2c4f4b77ffb3ece",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s32-single-skip-to-inverse-mark.md",
+          "commit": "5f7b333bd5ebb34f3d95b97eda81fd9022941d67",
           "verified": true
         }
       ]

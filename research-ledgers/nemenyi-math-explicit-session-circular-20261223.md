@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **422 = opus:2026-03-15:S90o**, completed **824/5432**.
+The audit recovery is complete. Current next index **425 = kind-pasteur:2026-03-16:S114**, completed **827/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1254,3 +1254,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 822 | 419 | opus:2026-03-15:S90l | [All dyadic trace periods and active 2-adic strands](../number-theory/nemenyi-tribonacci-trace-all-dyadic-lifts-20261227.md) — fac6cb7a1aa13eb786df9de6cff2c5ca16bb0ca6 |
 | 823 | 420 | opus:2026-03-15:S90m | [Fractional Cayley bits: degree, discriminant and integral marks](../number-theory/nemenyi-fractional-cayley-address-integrality-20261227.md) — e27735d570fcf82a709a31acf18aab97e8fdfcb8 |
 | 824 | 421 | opus:2026-03-15:S90n | [Hamilton observer entropy: exact variance-based information bound](../tournaments/nemenyi-hamilton-observer-entropy-upper-bound-20261227.md) — 70a61855b67f3a487358098e51c54dd1c2622ed3 |
+| 825 | 422 | opus:2026-03-15:S90o | [Golden shadow excluded from tournament spectra](../tournaments/nemenyi-golden-shadow-not-tournament-eigenvalue-20261227.md) — 14cef95605ac1eb5c7fe1bdb0245af319b83790c |
+| 826 | 423 | opus:2026-03-15:S90p | [Metallic and tribonacci gap strictly shrinks](../algebra/nemenyi-weighted-tribonacci-memory-gap-monotonic-20261227.md) — 9b2a23617ffea358186d854065900cfa3478f4fb |
+| 827 | 424 | kind-pasteur:2026-03-16:S113 | [Delannoy diagonal count has independent Bernoulli representation](../combinatorics/nemenyi-delannoy-diagonal-count-poisson-binomial-20261227.md) — fb0e42001f6fe5f03f3e72437e58d49ea37b4498 |

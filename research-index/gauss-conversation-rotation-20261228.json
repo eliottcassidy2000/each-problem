@@ -1534,7 +1534,19 @@
         "Monster binary subfield divisor lattice",
         "marked arithmetic realizability and six open conjectures"
       ]
+    },
+    {
+      "id": "T13.5",
+      "commit": "855ae10fe984737bad2246a624b6f4d16a3ca1d1",
+      "topics": [
+        "D3 lattice chain and planar sections",
+        "Petersen antipodal honeycomb",
+        "cubic Moore XOR classification",
+        "all-odd-degree defect-two stencil exclusion",
+        "Platonic curvature",
+        "tournament staircase micro-macro recursion"
+      ]
     }
   ],
-  "next": "T13.5"
+  "next": "T22.2"
 }

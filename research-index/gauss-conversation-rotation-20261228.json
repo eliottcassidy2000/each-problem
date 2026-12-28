@@ -1274,7 +1274,22 @@
         "63/64 and mediator20",
         "Schanuel and four exponentials"
       ]
+    },
+    {
+      "id": "T28.3",
+      "commit": "7cbdf2c4724ac43e4e1e811a3be057ea098f7dfb",
+      "topics": [
+        "signed Collatz",
+        "odd-cycle packing carry",
+        "Chan–Pak",
+        "Fermat cyclotomic towers",
+        "Zsigmondy",
+        "Catalan",
+        "Petersen Ferrers shears",
+        "Gaussian Eisenstein",
+        "arithmetic tensor geometry"
+      ]
     }
   ],
-  "next": "T28.3"
+  "next": "T10.1"
 }

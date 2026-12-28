@@ -1899,3 +1899,10 @@ Next index5060. Scope: smooth canonical character decomposition, graph-distance 
 - **417/5415 contiguous** · index5062 · opus Oct26 S57 · [Optimal partial modular sheet synchronization](https://github.com/eliottcassidy2000/each-problem/commit/ae7d0d2d96c8c673adbff5225a380c5b3b4b1bd3).
 
 Next index5063. Scope: exact invariant-complex torsion, Jacobi clock rigidity, and named modular agreement even without universal symmetry. No proof of Fermat-prime completeness or physical Collatz descent.
+
+
+- **418/5415 contiguous** · index5063 · opus Oct26 S58 · [Affine mirror-connected packets](https://github.com/eliottcassidy2000/each-problem/commit/c5d9d30b6bb76682586ce79a1d614787842cd317).
+- **419/5415 contiguous** · index5064 · opus Oct26 S59 · [Exact fixed-partition module repair tariff](https://github.com/eliottcassidy2000/each-problem/commit/edb4c879b7f93385cd945df5d3eaa3cf1fa018ff).
+- **420/5415 contiguous** · index5065 · opus Oct26 S60 · [Perfect-number single-prime row exponents](https://github.com/eliottcassidy2000/each-problem/commit/8a0d724c0393c24365d591e24cf24e6fcafa7b50).
+
+Next index5066. Scope: actual affine mirror cycle strata, literal module-partition repair, and a complete exponent reduction for one aliquot source shape; no general Fermat completeness, unlabelled metagraph rigidity or perfect-hermit classification.

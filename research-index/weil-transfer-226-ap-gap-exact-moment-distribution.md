@@ -1,0 +1,7 @@
+# Exact consecutive-speed clearance distribution (transfer226)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470 index4871 Klein July23 S411. The reported numerical Riesz ratio is not a universal constant; here is the exact unweighted reference distribution.
+
+For V={1,...,n}, order-n Farey neighbors a/u<b/v give clearance g(t)=min(ut-a,b-vt) by the exact basis argument of transfer215 (denominator sum>=n+1). On this interval g is a triangular tent of height1/(u+v), base length1/(uv); the fraction of that interval above rho is (1-rho(u+v))_+. Thus
+meas{g>rho}=sum_Farey_edges (1-rho(u+v))_+/(uv),
+integral g^k = (1/(k+1))sum_Farey_edges 1/[uv(u+v)^k], k>=0.
+Each ordered coprime denominator pair 1<=u,v<=n with u+v>n occurs exactly once, including endpoint denominators1; this is the usual adjacent-Farey construction by Bezout. These expressions are exact rationals at rational rho and integer k, no quadrature required. The maximum is1/(n+1), attained at all primitive (n+1)-phases by the separate spacing argument. This explicitly distinguishes the threshold alias 1/(2n-1) from 1/(n+1): for n=13 at rho1/25 the safe measure is computed by the same positive sum, while at rho1/14 it is zero. The equality floor and positive measure are distinct observations. No claim that arbitrary speed lists have the AP reference law.

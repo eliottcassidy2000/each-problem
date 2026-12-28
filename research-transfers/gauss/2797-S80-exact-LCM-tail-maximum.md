@@ -1,0 +1,10 @@
+# S80: exact LCM-tail clearance, not just a limiting value
+Source https://github.com/eliottcassidy2000/math/commit/a819623feabc44a7715a8986148c835e4a14fa70 (HYP-3250).
+Status: exact all-large-tail theorem for the archived family.
+
+Let A={1,...,11,13}, L a multiple of 12, L>=108. Then max_{t} min_{v in A union {L}} ||vt|| = L/[12(L+5)]. In particular it approaches 1/12 specifically from below; its deficit is 5/[12(L+5)].
+
+Proof: the AP1..11 has ceiling M=1/12 with maxima at the four units a/12 (a=1,5,7,11). For epsilon<1/[2*12*11], by the exact AP tent theorem (2792), the superlevel set consists of tents around precisely these points. On either side the AP slopes are the inverse s=a^-1 mod12 and 12-s (here a itself), so at a=5,7 slopes are 5 and 7. At a=1,11 adding speed13 gives slopes 13 and 11 in place of 1 and 11, since 13≡1 mod12. This local linear assertion holds throughout |delta|<1/264, because 13|delta|<1/12 and its distance stays on its original affine segment at those two maxima. For a=5,7 speed13 starts at distance 5/12, so cannot bind in that range. At all four points the modified core clearance is bounded above by M-5|delta|; equality on a side at a=5 or7 with slope5. Since L a/12 is an integer, the tail is <=L|delta| everywhere. Intersecting these two lines gives upper ceiling ML/(L+5). It is attained at a suitable delta of magnitude M/(L+5) on a slope-5 side, where the tail has clearance L|delta|<1/2. The deficit 5/[12(L+5)]<1/264 for L>=108, so times outside those AP tents cannot improve the candidate.
+
+For L=lcm(2,...,X), X>=7 (L>=420 and multiple 12), this gives the exact value, including the full leading constant 5/12 of the deficit. It does not imply any uniform positive gap for every other 13-runner tuple. The source's presumed universal isolated margin and fixed count of peaks require separate proof; neither follows from this family.
+Peer link: https://app.slack.com/archives/C0CR5PHT4LR/p1798481034457949 general Farey tent mass (all thresholds) supplies a stronger local geometry than the sufficient bound used here.

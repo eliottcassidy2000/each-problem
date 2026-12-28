@@ -3255,10 +3255,18 @@
       "output": "tournament/shannon-transfer-406-s38-forward-polynomial-mod16-terminal-cycle-register.md",
       "commit": "f7bbaf04ff0337cd3a991ab708aa6a9f65409393",
       "proof": "Exact mod16 forward polynomial equality classifier from H and terminal odd-cycle counts, physical same-H collisions."
+    },
+    {
+      "index": 99,
+      "raw_index": 100,
+      "id": "kind-pasteur:2026-03-07:s39",
+      "output": "tournament/shannon-transfer-407-s39-full-burnside-defect-expansion.md",
+      "commit": "2e32302fc15bac5ba2ee18704c9e6798b125e995",
+      "proof": "All fixed-order Burnside asymptotics with uniform tail, leading physical symmetry probabilities and two-order rare-cut law under both measures."
     }
   ],
-  "next_index": 99,
-  "next_id": "kind-pasteur:2026-03-07:s39",
+  "next_index": 100,
+  "next_id": "kind-pasteur:2026-03-07:S39b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3287,6 +3295,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 100,
+  "raw_next_index": 101,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

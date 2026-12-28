@@ -1,0 +1,12 @@
+# Transfer 2777 — exact two-lift parity-conflict law
+Source https://github.com/eliottcassidy2000/math/commit/a1e05de2fbce58bce74264a9ad3ccf6f21144dd3 (KPS S259), building on 2776's explicit 14-sheet bank. Let h=1/14. Every even speed tests u=2t, whereas odd speed v blocks one of t=u/2,(u+1)/2 precisely when ||vu||<2h; the nearest integer parity names the blocked lift.
+
+For two positive odd speeds a,b, put p=a/gcd(a,b), q=b/gcd(a,b). Both lifts are blocked somewhere by this pair iff p+q>7. Proof: with x=gcd(a,b)u mod1, need |px-i|<1/7 and |qx-j|<1/7 for opposite-parity integers i,j. Their intervals intersect iff |qi-pj|<(p+q)/7. The determinant qi-pj is odd (p,q odd), so magnitude >=1. Conversely Bezout gives qi-pj=1 with opposite parity; the intervals overlap for p+q>7, and reduction x mod1 preserves the relative parity. Endpoint equalities are safe by the non-strict clearance requirement.
+
+More generally the exact measure of x for which both lifts are blocked is
+2 sum_{k>=1 odd, 7k<p+q} min(2/(7 max(p,q)), (p+q-7k)/(7pq)).
+Each positive/negative determinant k gives one pair of centers modulo common integer translation; the overlap length is the smaller of the full short interval and the sum-of-radii minus distance. Different opposite-parity pairs overlap only in null boundaries (the nearest integer to px or qx is unique). For p+q=8 the value is 2/(7pq); (1,7) and (3,5) are the first two sharp collision types.
+
+For any bank of odd speeds, if every pair has p+q<=7, at most one lift is blocked at each u. This includes one odd speed, or two distinct odd speeds in ratio 3 or 5; three distinct odds cannot meet the pair criterion, since each ordered ratio is at least 3 and at most 5. At least half of any lifted even-safe measurable set remains physically safe. General threshold h<1/4 is p+q>1/(2h); replace 1/7 by 2h in the interval lengths.
+
+Archive connections: https://github.com/eliottcassidy2000/math/commit/cdf0033f4a2041a850ec1951b54fd8dab132da6e (rank of bad deletion records), https://github.com/eliottcassidy2000/math/commit/5c0950213cc47eb2920c9ce0219c975d557667ea (named fixed lonely sets), https://github.com/eliottcassidy2000/math/commit/3c8e0d41009c31b3b7427cee7835debb7d9e30d6 (bipartite parity skeleton). Pairwise flags here suffice because exactly two physical lifts exist; that is not the situation for 14 arbitrary sheets. No unrestricted LRC14 claim.

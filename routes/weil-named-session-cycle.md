@@ -2023,3 +2023,7 @@ Next index5103. Scope: fixed r≥1,s≥0 aggregate aligned-layer correction expa
 - **458/5415 contiguous** · index5103 · Oct29 S100 · [Dense certified unit-target basins in every finite prefix](https://github.com/eliottcassidy2000/each-problem/commit/496742ca6df8ae5a60f104eb1f0b50ca854f3b4d).
 
 Next index5104. Scope: explicit primitive-root progression for finite valuation prefixes and fixed positive unit target; eventual-periodicity clock criterion, not Collatz convergence or exclusion of other cycles.
+
+- **459/5415 contiguous** · index5104 · Oct29 S101 · [All-suffix denominator separation](https://github.com/eliottcassidy2000/each-problem/commit/c1ad94c3f73256cc099db89c4ab5ee003270d3c9).
+
+Next index5105. Scope: all-suffix denominator-only equivalence at fixed clocks is equality of marked carry; two-letter positive finite affine group realizes each prime-power center, verified 16,725 exact centers. Not a descent theorem for actual integer orbits.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 2,
+  "next_chunk": 3,
   "completed": [
     {
       "chunk": 66,
@@ -296,6 +296,15 @@
       ],
       "commit": "1052b1f68cfed558e35804eeaa8dc9899553e412",
       "topic": "signed two-axis matching clock, seam flux and marked step separation"
+    },
+    {
+      "chunk": 2,
+      "lines": [
+        501,
+        1000
+      ],
+      "commit": "8062f62c582e8b40c8f6c0df58306aa137821d21",
+      "topic": "coprime phase-clock additive observer sharp consecutive error-correcting budget"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

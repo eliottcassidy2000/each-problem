@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 11,
+  "next_chunk": 12,
   "completed": [
     {
       "chunk": 66,
@@ -377,6 +377,15 @@
       ],
       "commit": "01e66c218143882d254992822ce4e82283d4b7ed",
       "topic": "unmarked half-deck Wasserstein transport equivalent RH criterion, every fixed p>=1"
+    },
+    {
+      "chunk": 11,
+      "lines": [
+        5001,
+        5500
+      ],
+      "commit": "14e4a5d60461c7386c51499ee74e3a01ca52abe0",
+      "topic": "exact all-prime-power cubic two-tetrahedral sum fibers, split/anisotropic critical charts and valuation law"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

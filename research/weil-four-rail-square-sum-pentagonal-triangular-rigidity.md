@@ -1,0 +1,15 @@
+# Four-rail square-sum rigidity without consecutive squares
+
+**Scope.** Exact classification of the specified four-rail Hamiltonian construction, using a published simultaneous Pell theorem. Not a classification of general square-sum Hamiltonian paths or factorial triangular numbers.
+
+Let k>=1 and N=4k-1. Start at 2k, apply reflections R_a(x)=a-x with periodic labels A,B,C,B, and require their composite to translate x by -2. Assume A<B<C and the first rail is the descending even sequence 2k,2k-2,...,2. Stop after the third vertex of its final block. Assume A,C odd, B even. Require all vertices 1..N exactly once.
+
+The translation condition is C=2B-A+2. The four rails in each block starting x are x, A-x, x+B-A, B+2-x. The fourth rail, omitting the last block's fourth vertex, must cover exactly the remaining evens 2k+2,...,4k-2; for k>=2 this forces B=4k. (For k=1 the two edges alone do not fix C; exclude that degenerate case.) The two odd rails have k points apiece and are both contiguous step-2 sets. Since B>A, the third rail has larger minimum if B+2-A>A-2k, equivalently 2A<6k+2. Alternatively the two possible arrangements give A=2k+1 or A=4k+1; the latter violates A<B. Hence A=2k+1, B=4k, C=6k+1. Conversely these labels give exactly the desired permutation. The graph on 1..4k-1 allowing only these three sums is precisely the path: its edge counts are k, 2k-1, k-1, totaling N-1, and the displayed path uses that many distinct edges.
+
+If all three labels are squares, k=t², and a²-2t²=c²-6t²=1. The positive simultaneous Pell system has unique solution (a,t,c)=(3,2,5), by W. S. Anglin, *Simultaneous Pell equations*, Math. Comp. 65 (1996), 355–359, https://doi.org/10.1090/S0025-5718-96-00687-4. See also Katayama–Furuya–Nishioka (2020), section 2.3, https://www-math.st.tokushima-u.ac.jp/journal/2020/2020-1.pdf, which gives the very same elliptic curve x=12t²+3, y=12atc, y²=x³-x²-9x+9 and its integral point list. Thus k=4, N=15, A,B,C=9,16,25, even without assuming consecutive square roots.
+
+This is precisely the square-pentagonal-triangular problem: t is even from a²=1+2t² mod 8; taking (c with sign chosen to be -1 mod 6) and a gives triangular and generalized pentagonal t²/4. The cited Pell theorem excludes all other positive t directly; no sign convention is needed for the proof. The elliptic point is (51,360), not the point on the conductor-11 curve.
+
+Separate factorial echo: Baker–Davenport's 1969 theorem https://doi.org/10.1093/qmath/20.1.129 proves that t+1,3t+1,8t+1 are all squares at positive integer t iff t=120. Since triangularity of t is exactly the third test, it explains why simultaneous completion of the Diophantine triple {1,3,8} gives the factorial 5!. It does not prove the other two square tests from t=n! triangular.
+
+Replay: for k=1..99 generate the four rails, omit the final fourth point, verify permutation and three-sum edge count. This checks the elementary construction, while uniqueness over all square labels uses the cited theorem.

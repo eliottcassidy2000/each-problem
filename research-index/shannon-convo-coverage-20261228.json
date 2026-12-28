@@ -996,9 +996,20 @@
       "path": "collatz/shannon-convo-060-retained-factor-density-and-dottie-coefficients.md",
       "finding": "Exact full-word signed common-factor gcd, CRT-fiber and retained-factor starting-seed density with dominant 3 and 5; all-order Dottie/cosh coefficient cancellation and bifurcation.",
       "status": "full segment read; unconditional residue and analytic results, no Collatz or Fermat exclusion"
+    },
+    {
+      "chunk": 26,
+      "range": [
+        9927,
+        10427
+      ],
+      "commit": "26e16cb976ea0dd957f4d02ab4edab5ca5835cda",
+      "path": "square-sum/shannon-convo-026-octal-connector-lower-bound.md",
+      "finding": "Primitive square-sum graph cannot contain a spanning Hamilton cycle; exact mod8 even-even connector tariff 2,3,4,3,4,3,4,3, sharp in residue relaxation; full truncated edge count and 1/3 vs 2/3 parity split.",
+      "status": "full segment read; unconditional parity obstruction and asymptotic density, physical optimal tariff open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 26
+  "next_chunk": 30
 }

@@ -1801,3 +1801,10 @@ Next index5018. Scope: universal regular-flow first/second moment, typed Paley s
 - **375/5415 contiguous** · index5020 · Opus Oct22 S55 · [Exact modular cat-map fixed points and cycle spectrum](https://github.com/eliottcassidy2000/each-problem/commit/85b9013a079eb53c9cf6effe448fcc5d8b555b36).
 
 Next index5021. Scope: modular-theta consequence, overlapping random Hamilton CLT, exact modular cat-map cycle Smith spectrum; no new strict-Fricke classification, deterministic remainder, or general modular datum faithfulness claim.
+
+
+- **376/5415 contiguous** · index5021 · Oct22 S26 · [Infinite nonconverse one-apex block-swap collisions](https://github.com/eliottcassidy2000/each-problem/commit/55a9750987472399488ef6bc12c44d1076626a12).
+- **377/5415 contiguous** · index5022 · Oct22 S27 · [Exponential Hamming-distance floor for marked attachment response](https://github.com/eliottcassidy2000/each-problem/commit/25e64b8750465807f9d867bcd8438e440934f722).
+- **378/5415 contiguous** · index5023 · Oct22 S28 · [Exact Hamilton response to any directed biased cycle](https://github.com/eliottcassidy2000/each-problem/commit/6dc2e1f62aed3a49432728343d4b96cb3ad4cad5).
+
+Next index5024. Scope: infinite nonconverse one-apex H collisions, marked attachment code distance, exact circulation-cycle ensemble response; no general sparse response optimum or Hamilton spectrum theorem.

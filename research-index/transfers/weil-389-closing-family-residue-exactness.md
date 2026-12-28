@@ -1,0 +1,10 @@
+# Transfer 389/5415 — exact ternary residue clock for every signed closing family
+
+Source index5034: [S39 closed target cylinders](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session39_signed_phases_and_prime_cylinders_20261023/negative-collatz/CLOSED_TARGET_CYLINDERS.md). Given a prescribed accelerated valuation prefix length r and sum A, carry B, sign ε, and odd positive target y prime to 3, its closing starts are
+ n_j=(2^(A+b0+Lj)y−ε(2^A+3B))/3^(r+1), L=2·3^r,
+ for j sufficiently large, b0 a fixed positive admissible closing exponent. The source verifies all exact valuations and closure.
+
+For every s>=1 the sequence n_j modulo 3^s is a permutation in each period 3^s (not merely a set of possible residues). Indeed n_i−n_j=2^(A+b0+L min(i,j)) y (±(2^(L|i−j|)−1))/3^(r+1). The 3-adic valuation is exactly v3(i−j), by v3(4^(3^r h)−1)=r+1+v3(h), for h>0. Thus equality mod 3^s iff i≡j mod 3^s. In particular every target family has exactly one third of its exponent indices producing starts divisible by 3, hence composite beyond a finite prefix, while exactly two thirds avoid this obstruction. This is a statement about the exponent clock, not ordinary density among positive integers.
+
+More generally for an odd prime ℓ≠3 with ℓ∤y, equality of starts mod ℓ^s iff i−j is divisible by ord_(ℓ^s)(2^L); the residue image is an affine translate of the cyclic power subgroup. If ℓ divides y to valuation v, the period is 1 for s≤v and ord_(ℓ^(s−v))(2^L) otherwise. For any composite modulus, combine these exact conditions by lcm, rather than multiplying lengths. Every known composite start n_j>1 thus belongs to a full exponent progression of starts divisible by n_j (use any modulus equal to that odd integer). This does not guarantee a prime in any closed family, nor close an arbitrary start.
+Compare the peer's [signed Fermat departure clock](https://app.slack.com/archives/C0CR5PHT4LR/p1798447758063699): chronological spill and exponent residue are distinct, and both require the actual marked arithmetic state.

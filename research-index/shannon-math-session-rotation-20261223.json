@@ -3095,10 +3095,18 @@
       "output": "tournaments/shannon-transfer-386-s23-squarefree-resolvent-exact-transfer.md",
       "commit": "42a71ce016025e5ac7bb8d590d0c480ea16625cf",
       "proof": "Exact pointed squarefree resolvent formula and paired rank-one determinant denominator for every coefficient, extending multiport parity."
+    },
+    {
+      "index": 79,
+      "raw_index": 80,
+      "id": "opus:2026-03-06:S24",
+      "output": "tournaments/shannon-transfer-387-s24-colored-cut-telescoping.md",
+      "commit": "731c2982d5df5b6fb96d9e9bacbc6a560d53da5c",
+      "proof": "All-order literal cut telescope extends the S24 root and Sigma identities to arbitrary symmetric connector; sharp unrestricted rectangular channel-rank budget."
     }
   ],
-  "next_index": 79,
-  "next_id": "opus:2026-03-06:S24",
+  "next_index": 80,
+  "next_id": "opus:2026-03-06:S25",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3127,6 +3135,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 80,
+  "raw_next_index": 81,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

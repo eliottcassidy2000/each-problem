@@ -2052,3 +2052,8 @@ Next index5110. Scope: exact five-unpaid-return reverse forest on every positive
 - **465/5415 contiguous** · index5110 · Oct29 S107 · [Fixed-clock carry mixing via the two-step swap](https://github.com/eliottcassidy2000/each-problem/commit/6e3417fa11362694715fc6763c7622a4adf3bcdf).
 
 Next index5111. Scope: signed shortcut source CRT ensemble, total odd clock fixed at interior proportion, odd modulus coprime to 6, quantitative O(log² m) mixing of carry; no single-orbit distribution or convergence claim. 190,560 exact conditional count entries and 14,728 frequency/round entries replayed.
+
+
+- **466/5415 contiguous** · index5111 · Oct29 S90 · [Exact flat holonomy probability for ternary wreaths](https://github.com/eliottcassidy2000/each-problem/commit/871263f91d64fa2f5629c07052a984b7785bb8af).
+
+Next index5112. Scope: exact commuting-pair recursion in inverted twisted subsets, flat fraction exp(-Theta(number of vertices)), only natural pair-local transport in the iterated C3 family. Based transports can be flat, no general Chan–Pak or automorphism-loop theorem.

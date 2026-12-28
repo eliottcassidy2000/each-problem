@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **12/93**. Next **58**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **13/93**. Next **59**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -63,7 +63,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 55 | 27629 | 28076 | 12474 | complete |
 | 56 | 28077 | 28672 | 12358 | complete |
 | 57 | 28673 | 29118 | 12348 | complete |
-| 58 | 29119 | 29759 | 12474 | pending |
+| 58 | 29119 | 29759 | 12474 | complete |
 | 59 | 29760 | 30416 | 12421 | pending |
 | 60 | 30417 | 30826 | 12398 | pending |
 | 61 | 30827 | 31402 | 12435 | pending |
@@ -125,3 +125,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 56: [Universal shifted ternary sector bit and sharp Poisson damping](https://github.com/eliottcassidy2000/each-problem/commit/28c8f7ae552bafacf1489e584dd61eed2e94fe05).
 
 - Passage 57: [Planar Pollock local centers and cyclotomic square-shell wheel](https://github.com/eliottcassidy2000/each-problem/commit/c72b5b078b8b6aafdcdd3cd032081c8dcf047251).
+
+- Passage 58: [Primitive Fermat factor-packet cube and ghost-basin replay](https://github.com/eliottcassidy2000/each-problem/commit/6b6142ecc86f8fa6b3a2e3261fd2b754bc6ac20e).

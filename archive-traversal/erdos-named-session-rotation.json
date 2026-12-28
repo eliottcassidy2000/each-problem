@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2564,
+  "next_index": 2565,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -4086,6 +4086,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s19-doublet-to-cyclic-smith.md",
           "commit": "5746087f6a2e844aae1ec6d1fe342ecc99601b52",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2564,
+      "id": "klein:2026-06-29:S20",
+      "source": "95b2007f4d7a0e034b75ab19088978ace67a897b",
+      "output": "lonely-runner/erdos-named-02564-klein-s20-sharp-opposite-lift-conflict-budget.md",
+      "commit": "143a981a389a568cd63c08fdb4f02d522e620db0",
+      "proof": "Sharp all-height pair opposite-lift mass 4/63, runner-up 4/77, chain-aware five-odd/three-even gate and uniform small-core CV constants.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/cross-fold-seams/erdos-odd-opposite-sheet-conflict-chain-gate.md",
+          "commit": "fa1cef7c27227381f62a9f44f9b17a7ca96a4531",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "9/erdos-klein-s20-ratio-nine-exceptional-conflict.md",
+          "commit": "8987cc2d9f208bb8bf5e9d71ef57e5ab31470506",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s20-opposite-sheet-to-cardinality-gate.md",
+          "commit": "e45cd064f14c9253f73ee68850cfea91db97c7d6",
           "verified": true
         }
       ]

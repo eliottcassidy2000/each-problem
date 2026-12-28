@@ -1991,3 +1991,7 @@ Next index5095. Scope: any fixed mixed multiplier with r distinct primes, 2^r ex
 - **450/5415 contiguous** · index5095 · Oct28 S82 · [Square-sigma semiprime source sparsity by divisor hyperbola](https://github.com/eliottcassidy2000/each-problem/commit/771868d8fa0b5accada715542a94e991a7611f0c).
 
 Next index5096. Scope: all-height asymptotic for unfiltered squarefree-kernel triples and upper bound for actual square-sigma distinct semiprime sources, not matching prime lower bound.
+
+- **451/5415 contiguous** · index5096 · Oct28 S83 · [Effective fixed-excess classification at bounded divisor count](https://github.com/eliottcassidy2000/each-problem/commit/7cfd06da1eb66f6f62b105676b0a200363d09c3b).
+
+Next index5097. Scope: fixed nonnegative excess and bounded divisor count; finite exceptions plus the explicit unitary perfect-prefix prime family. Not unrestricted aliquot termination.

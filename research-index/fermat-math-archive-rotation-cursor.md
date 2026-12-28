@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **976/7425**. Next expanded **6912**, base 2210 four_sphere_gluing_counterexamples_20261205. Wrap at 7424→0 until 5936.
+Completed **981/7425**. Next expanded **6917**, base 2215 goldfeld_clutching_marked_bar_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1040,3 +1040,9 @@ Completed **976/7425**. Next expanded **6912**, base 2210 four_sphere_gluing_cou
 | 6909 | 2207 | filled_core_tournament_20261205 | [Filled-core incidence checksums](https://github.com/eliottcassidy2000/each-problem/commit/92872043a495142bf3579685a09e6b1875f7619b) |
 | 6910 | 2208 | four_holed_core_corner_20261205 | [Paired meridian slopes](https://github.com/eliottcassidy2000/each-problem/commit/4eba6adefbfa57b46b7e61d9ed810e981f89fef3) |
 | 6911 | 2209 | four_nine_twin_gate_and_chanpak_square_flanks_20261205 | [Pell square-flank density](https://github.com/eliottcassidy2000/each-problem/commit/14a79c080f60e7e7267d35cc6b00a0f5448b0081) |
+
+| 6912 | 2210 | four_sphere_gluing_counterexamples_20261205 | [Adaptive orientation bits](https://github.com/eliottcassidy2000/each-problem/commit/95609e171f846e87a125203023258397a653576e) |
+| 6913 | 2211 | four_sphere_j36_ramification_20261205 | [Named pair-observer genera](https://github.com/eliottcassidy2000/each-problem/commit/6e3de000e8783d6f898965bedb009b0d452a0fe7) |
+| 6914 | 2212 | four_sphere_marked_torus_extraction_20261205 | [Integral two-cap double control](https://github.com/eliottcassidy2000/each-problem/commit/f9bc68c362ab41a693ef0310939aed38c11d6bb0) |
+| 6915 | 2213 | four_vertex_signed_return_20261205 | [Even-loop basis plus odd bit](https://github.com/eliottcassidy2000/each-problem/commit/2246fcd4c2017c5752f99a165f07846b2f5b4f14) |
+| 6916 | 2214 | golden_29_105_210_euler_clock_20261205 | [Primitive dyadic refinement clock](https://github.com/eliottcassidy2000/each-problem/commit/74d010f6da90ec63f4069f583ed841cd77fbcc4f) |

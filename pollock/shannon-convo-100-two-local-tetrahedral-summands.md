@@ -37,7 +37,7 @@ M product_{p|M, p>=5} (2p+chi_p(-3))/(3p).
 
 The exact period of T_(x-1) modulo M on integer x is P=M gcd(M,6). To prove sufficiency expand f(x+P)-f(x)=P(3x^2+3Px+P^2-1): the extra factors at 2 and 3 are automatic when M is a unit there and supplied by P otherwise. Necessity: the second finite difference in x of [f(x+L)-f(x)]/6 is L, so any period L is divisible by M. If 2 or 3 divides M then f(L)/6 has valuation v_p(L)-1 because L^2-1 is a unit, forcing the extra factor. This gives the claimed minimal period. Applying CRT to the local lifts modulo p^(a+v_p(6)) and selecting x,y in 1..P realizes every target with nonnegative tetrahedral indices <=P-1, and the image count multiplies exactly. No fixed congruence obstruction to Pollock's five summands can exist even at two summands.
 
-28 exact prime-power checks (p=2 through31, p^a<=5000) agree:
+29 exact prime-power checks (p=2 through31, p^a<=5000) agree:
 | p | exponent | modulus | image size | two-value image |
 |---:|---:|---:|---:|---:|
 |2|1|2|2|2|

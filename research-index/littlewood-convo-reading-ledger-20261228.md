@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **27/93**. Next **73**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **28/93**. Next **74**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -78,7 +78,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 70 | 35810 | 36448 | 12334 | complete |
 | 71 | 36449 | 36954 | 10990 | complete |
 | 72 | 36955 | 37360 | 12468 | complete |
-| 73 | 37361 | 37886 | 12432 | pending |
+| 73 | 37361 | 37886 | 12432 | complete |
 | 74 | 37887 | 38211 | 12470 | pending |
 | 75 | 38212 | 38775 | 12401 | pending |
 | 76 | 38776 | 39248 | 12398 | pending |
@@ -155,3 +155,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 71: [Critical-period Frobenius and XOR factorization](https://github.com/eliottcassidy2000/each-problem/commit/cfb648a27641af99f2652d55487ecaad70c81439).
 
 - Passage 72: [All-degree integral relational obstruction](https://github.com/eliottcassidy2000/each-problem/commit/bcd63247654a99f04ce103a591d112f67d80ccff).
+
+- Passage 73: [Critical-group and tree address equivariance obstruction](https://github.com/eliottcassidy2000/each-problem/commit/fb280038a2bd7bc5e214c5443058f76f2e887a07).

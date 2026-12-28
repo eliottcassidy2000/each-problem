@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 69,
+  "next_chunk": 70,
   "completed": [
     {
       "chunk": 66,
@@ -35,6 +35,15 @@
       ],
       "commit": "a9fe93aa792d3b71d84afbf0e4d2c021de2e688a",
       "topic": "homogeneous module dichotomy excludes both signed dyadic Hamilton count children"
+    },
+    {
+      "chunk": 69,
+      "lines": [
+        34001,
+        34500
+      ],
+      "commit": "2d8ad99b58d10b88bce824caa82ce16b70a0694c",
+      "topic": "finite polynomial valuation banks cannot certify Collatz credit; congruence-local unboundedness"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

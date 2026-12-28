@@ -2047,3 +2047,8 @@ Next index5109. Scope: worst-start labeled and class total-variation profile for
 - **464/5415 contiguous** · index5109 · Oct29 S106 · [Sharp unrestricted reverse width eleven](https://github.com/eliottcassidy2000/each-problem/commit/1bb77a8335e4e9e3d4e54f1acef73aa9e76e9538) and [native-clock uniqueness](https://github.com/eliottcassidy2000/each-problem/commit/5e75335f9c9fbfc8ff1b168758a42fa8f653f2a0).
 
 Next index5110. Scope: exact five-unpaid-return reverse forest on every positive shifted endpoint, no 81 restriction; fixed endpoint and native clocks give one source/word. No forward escape or global reset payment.
+
+
+- **465/5415 contiguous** · index5110 · Oct29 S107 · [Fixed-clock carry mixing via the two-step swap](https://github.com/eliottcassidy2000/each-problem/commit/6e3417fa11362694715fc6763c7622a4adf3bcdf).
+
+Next index5111. Scope: signed shortcut source CRT ensemble, total odd clock fixed at interior proportion, odd modulus coprime to 6, quantitative O(log² m) mixing of carry; no single-orbit distribution or convergence claim. 190,560 exact conditional count entries and 14,728 frequency/round entries replayed.

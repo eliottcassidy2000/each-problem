@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2545,
-  "next_id": "klein:2026-06-29:S2",
+  "next_index": 2546,
+  "next_id": "klein:2026-06-29:S3",
   "completed": [
     {
       "index": 2283,
@@ -3554,6 +3554,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s1-metagraph-spectrum-to-even-support.md",
           "commit": "ff52a7307535c70d73f0d9ce034e2ca0769673b4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2545,
+      "id": "klein:2026-06-29:S2",
+      "source": "3b2b78491d5dc847bfe54edf8c688168da717c1b",
+      "output": "tournaments/erdos-named-02545-klein-s2-antipodal-quotient-homology.md",
+      "commit": "1562b6d99919d3117aac06035e37084acc9da9c2",
+      "proof": "Quotient-sphere rational homology and exact antipodal fixed dimension; 137 cycle-type checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s2-antipodal-fixed-strata.md",
+          "commit": "67f8d6fc6e1631b59fb389092419c72c390d4cb4",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s2-88-versus-zero-lefschetz.md",
+          "commit": "0e8a228ed5ed2917b56c219391362f0daefa17e1",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s2-walsh-level-to-quotient-topology.md",
+          "commit": "2371e51d39abb1a26e069a94c688b471fde35624",
           "verified": true
         }
       ]

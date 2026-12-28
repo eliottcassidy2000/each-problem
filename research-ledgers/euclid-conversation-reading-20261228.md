@@ -83,6 +83,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 40/127: chunk59, lines21319–21707. Read in full. [Shared tournament tiling triangle regression](https://github.com/eliottcassidy2000/each-problem/commit/cca3428de9def44d68a5f29e1612cb03c3e19310): exact relabeling slope 2/3, covariance, rank-two Hamilton tilt. No Chan–Pak proof.
 
+- 41/127: chunk12, lines3230–3592. Read in full. [Twin displacement CRT clock](https://github.com/eliottcassidy2000/each-problem/commit/fb3f5fca642bb0e2873ab0620ddf58bdd5c5c672): every even gap has exact two-step support, simultaneous 2/3 sign, and local mixing law. No prime occurrence proof.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

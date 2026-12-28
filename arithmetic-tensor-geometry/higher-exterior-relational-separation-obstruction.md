@@ -1,0 +1,15 @@
+# Universal relational simplex: all higher integral separation obstructions
+
+Let X have n>=2 elements, V=Z^X with standard orthonormal basis, w=sum e_x. Define ∂=contraction with the all-ones linear functional on exterior powers, δ=wedge by w. For 1<=k<=n let R_k=Λ^k V/(im δ_{k-1}+ker ∂_k). Then canonically, as an S_X-equivariant module,
+R_k ≅ Λ^(k-1)_{Z/n}( W_bar / <w_bar> ) ≅ (Z/n)^{binom(n-2,k-1)},
+where W_bar=ker(sum:(Z/n)^X→Z/n), and w_bar is the all-ones vector. The module description is canonical; the last coordinatewise isomorphism is not. The pairwise relation k=2 is the complete-graph critical group in the corpus, now one rung in an entire higher exterior ladder.
+
+Proof. Choose reference r in X and W=ker(sum:V→Z); let u_x=e_x-e_r for x!=r. Then V=Ze_r⊕W and w=n e_r+w0 with w0=sum u_x. The boundary ∂:Λ^k V→Λ^(k-1)W is onto, kernel Λ^k W, since ∂(e_r∧a)=a. On w∧a with a∈Λ^(k-1)W the image is n a; on w∧e_r∧b with b∈Λ^(k-2)W the image is -w0∧b. Therefore
+R_k ≅ Λ^(k-1)W/[nΛ^(k-1)W+w0∧Λ^(k-2)W].
+At k=1 the second term is zero. W/nW identifies with W_bar by surjectivity of the sum map, and w0 mod n equals the canonical w_bar; the quotient is the stated exterior power. w0 is primitive in W (its u_x coefficients are all one), so W_bar/<w_bar> is free of rank n-2 over Z/n. Equivariance follows from the intrinsic contraction map, and the construction of W_bar and w_bar independent of r.
+
+For the regular cyclic action of order n, the mod-p base module for p|n has an explicit general Jordan flag. Write n=p^a m with (p,m)=1 and extend scalars to an algebraic closure F_p. The permutation module is F_p[t]/(t^n-1). The augmentation kernel is (t-1), and quotient by the norm polynomial 1+t+...+t^(n-1) removes precisely the one-dimensional socle at eigenvalue1. Since t^n-1=(t^m-1)^(p^a), the resulting block at eigenvalue1 has length p^a-2, and each other mth root of unity has a single block of length p^a. Length zero means absence. Reduction modulo p of R_k is its (k-1)st exterior power. This does not assert exterior powers preserve Jordan blocks; the base flag is exact.
+
+For the prime-to-p component of the rotation, the algebraic multiplicities in exterior degree j are read by the character generating determinant. For the full rotation eigenvalues, the generating product is (1-(-z)^m)^(p^a)/(1+z)^2. More generally for powers g^l, count m'=m/gcd(m,l): product (1-(-z)^m')^(p^a gcd(m,l))/(1+z)^2. These product formulas track eigenvalues, not the modular unipotent block decomposition on exterior powers.
+
+Thus the scalar n generates a whole symmetric integral obstruction family with a canonical action; it does not establish equivalence of open conjectures or identify an absolute shtuka. The result builds on the corpus's critical-group construction and the previously transferred weighted-trace lattice module.

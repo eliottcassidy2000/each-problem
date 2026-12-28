@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 75,
+  "next_chunk": 76,
   "completed": [
     {
       "chunk": 66,
@@ -89,6 +89,15 @@
       ],
       "commit": "bbb555b7e6bab801b964dad225331e97cb3b905a",
       "topic": "binary quadratic critical-period Frobenius factor law and exact dyadic cube boundary"
+    },
+    {
+      "chunk": 75,
+      "lines": [
+        37001,
+        37500
+      ],
+      "commit": "1f09f9a34c72c1080fea939ccbdc49553399ab83",
+      "topic": "all-dimensional signed cocycle deletion-deck distance and marked root-bank tariff"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

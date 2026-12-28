@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1041/7425**. Next expanded **6977**, base 2275 zeta7_dyadic_2_4_8_selector_cutoff_20261205. Wrap at 7424→0 until 5936.
+Completed **1046/7425**. Next expanded **6982**, base 2280 zeta7_square_root_trig_30240_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1118,3 +1118,9 @@ Completed **1041/7425**. Next expanded **6977**, base 2275 zeta7_dyadic_2_4_8_se
 | 6974 | 2272 | unit_distance_rank8_tournament_defects_20261205 | [When the geometric skew-sign rank reaches its exact upper bound](https://github.com/eliottcassidy2000/each-problem/commit/e9502fa17f5d7c873fa08be7f9a3b846199a4052) |
 | 6975 | 2273 | z2_ordinal_signed_interfaces_20261205 | [Variable inner rank resets have an exact ordinal sum](https://github.com/eliottcassidy2000/each-problem/commit/2943bdd2fc906c22c0bb49e4ac9239af575e3b16) |
 | 6976 | 2274 | zero_sign_skeleton_quadratic_dyadic_gate_20261205 | [Every integer quadratic gate has two attracting dyadic phases](https://github.com/eliottcassidy2000/each-problem/commit/04a3ab4137c776032db0e73cddb0296ecf664210) |
+
+|S6977|base 2275|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/ba2b07a9d404e8599fe62706a5d7ea3391f79594)|
+|S6978|base 2276|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/40ed7798751cf0063d817aef92f12ad3c44a6507)|
+|S6979|base 2277|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/c36d6b99b548b7bdf7842a9d9f7c3452e01a26bc)|
+|S6980|base 2278|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/619de77d3806eddc22154af3c3c935ed1fe061f2)|
+|S6981|base 2279|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/7906823a41f6f130c67a93bbdf9f636050b6fe4e)|

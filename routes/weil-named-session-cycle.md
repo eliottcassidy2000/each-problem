@@ -2079,3 +2079,8 @@ S93 supplement: [Dyadic norm-one trace fibers, exact all-prime formula and worst
 - **470/5415 contiguous** · index5115 · Oct29 S94 · [Critical ternary valuation-tree unpaid density and physical short-clock pressure](https://github.com/eliottcassidy2000/each-problem/commit/7cc72e323e67a2ea7254655d547444e3cfd77ab9).
 
 Next index5116. Scope: exact q=.55816830885... fixed-reset-pattern natural densities, symbolic concatenation exponent log2(25/13), physical integer source power saving up to total valuation floor(log_3 X); no deterministic orbit convergence. Distinct from (3,3) queue-return comb. 4,394 exact coefficient terms and rational tail.
+
+
+- **471/5415 contiguous** · index5116 · Oct29 S95 · [Minimum positive averaging menu for zero-product divisor observability](https://github.com/eliottcassidy2000/each-problem/commit/0d5f0842f9b8ba9b64b89c357fc35421445de0c8).
+
+Next index5117. Scope: exact min max(1,#repeated primes) independent iid law menu for recovering arbitrary normalized gcd masses using all mixed continuation words; positive uniform-plus-bias attaining construction and 92 modular generation checks. No bound on shortest observation bank or factorization algorithm.

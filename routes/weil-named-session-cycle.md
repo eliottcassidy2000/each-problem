@@ -1975,3 +1975,7 @@ Next index5091. Scope: actual orbit weights of child blocks, not a scalar recurr
 - **446/5415 contiguous** · index5091 · kind-pasteur Oct28 S7 · [Fermat halving Möbius ladder neighborhoods](https://github.com/eliottcassidy2000/each-problem/commit/afc20218f335e84bf8f76f79f5b2acf803cf485a).
 
 Next index5092. Scope: exact local graph and triangle count for every modulus 2^M+1, prime or composite. No sixth Fermat-prime exclusion.
+
+- **447/5415 contiguous** · index5092 · opus Oct28 S67 · [Bernoulli-prime Borwein crossing density bounds](https://github.com/eliottcassidy2000/each-problem/commit/0c010df26e5f13f93a8f7e3863ef78c56c830c50).
+
+Next index5093. Scope: asymptotic lower and upper density bounds, not existence of density or all-n Comtet-type formula.

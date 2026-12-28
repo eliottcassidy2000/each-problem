@@ -1,0 +1,11 @@
+# Native floor residues can be canceled to second order with bounded sidecar
+
+Chronological receipt 336/5415; manifest index 4981. [Source session](https://github.com/eliottcassidy2000/math/commit/0015ac67b83b20112473b42bee3d5a2df5954831).
+
+S37 audits the exact identity H(N)=-[S(N)+3 S(floor(2N/3))+3 S(floor(N/3))] and the D-zero model, D(s)=1+2^-s+(3/2)^s/3. Its literal first-order floor residue is O_rho(N^(Re rho-1)), not zero. A local interpolation sidecar improves the modal bound by one full power without changing the physical H by more than a constant.
+
+Extend the cumulative signed count S from integers by linear interpolation I[S](x)=(1-{x})S(floor x)+{x}S(floor x+1). Since S has increments of absolute value at most one, |I[S](x)-S(floor x)|<=1. Define H_tilde(N)=-[S(N)+3 I[S](2N/3)+3 I[S](N/3)]. Then |H_tilde-H|<=6 exactly (indeed <=3 at the nonzero thirds, since the two fractional parts sum to one), and equality of the two clocks at N=0 mod3. This is not a change to the original H or a claim about its actual distribution.
+
+For a power x^rho with 0<=Re rho<=B, interpolation error on [a,a+1], a>=1, is at most (1/8) sup |rho(rho-1) x^(rho-2)|, by the Green kernel for linear interpolation (valid for complex functions componentwise or by its real nonnegative kernel). At N>=6 the two sampled intervals lie in [N/6,N], so the error is <=C_B |rho(rho-1)| N^(Re rho-2). For each zero D(rho)=0 the smooth three-power combination cancels, because 1+3(2/3)^rho+3(1/3)^rho=3(2/3)^rho D(rho). Thus for a finite modal packet S(n)=sum c_rho n^rho + E(n) with all selected roots in the strip, the native H satisfies the exact deterministic bound
+ |H(N)| <=3 + C_B sum |c_rho rho(rho-1)| N^(Re rho-2) + |E(N)| +3 I[|E|](2N/3)+3 I[|E|](N/3).
+For bounded strip and growing frequencies this removes a factor N from the floor error, at the cost of a second frequency moment rather than a first. A uniform pointwise or dyadic L² bound on E and an appropriately priced modal packet would therefore imply an energy bound; neither existence of the expansion nor summability of its tails is proved. This is a bounded correction using adjacent physical values, not the unsupported exact annihilation corrected by MISTAKE-620.

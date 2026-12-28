@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2572,
-  "next_id": "klein:2026-06-29:S28",
+  "next_index": 2573,
+  "next_id": "klein:2026-06-29:S29",
   "completed": [
     {
       "index": 2283,
@@ -4310,6 +4310,34 @@
           "repo": "translations",
           "path": "moore-graphs/erdos-s27-two-rail-lee-matching.md",
           "commit": "62c67daf3f8c08990ab351e88c40b4228493b4ca",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2572,
+      "id": "klein:2026-06-29:S28",
+      "source": "afa45e6a4ffb97ba61af68215dbe980ea21fde46",
+      "output": "lonely-runner/erdos-named-02572-klein-s28-exact-eisenstein-phase-distortion.md",
+      "commit": "452160aebd47d788c294b6fdfb43b37a7c85565d",
+      "proof": "Sharp cyclic-to-Eisenstein quotient metric distortion at all orders; exact two-lift formula and unique two-row representatives",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/cross-fold-seams/erdos-s28-eisenstein-quotient-metric-distortion.md",
+          "commit": "b9394576aaa9b2fad3e9e21ce84d1a34ae386019",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "183/erdos-s28-exact-distortion-68-root19.md",
+          "commit": "3f6ca3550e9677fa527eff935c1f685176482890",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s28-two-lift-eisenstein-distance.md",
+          "commit": "7f0f90fe33a7ce4f1fdbf13c28f8298827b46ffe",
           "verified": true
         }
       ]

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 12,
+  "next_chunk": 13,
   "completed": [
     {
       "chunk": 66,
@@ -386,6 +386,15 @@
       ],
       "commit": "14e4a5d60461c7386c51499ee74e3a01ca52abe0",
       "topic": "exact all-prime-power cubic two-tetrahedral sum fibers, split/anisotropic critical charts and valuation law"
+    },
+    {
+      "chunk": 12,
+      "lines": [
+        5501,
+        6000
+      ],
+      "commit": "9981b60e62119973ff76cfb7f402d102c84cb6d2",
+      "topic": "all-arity characteristic-two projective subset Moore cardinality obstruction"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

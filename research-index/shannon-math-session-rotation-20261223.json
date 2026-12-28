@@ -3063,10 +3063,18 @@
       "output": "chan-pak/shannon-transfer-382-claw-free-components-exact-cubic-threshold-20261228.md",
       "commit": "cfe1f3e2ab8e359fff428d9c043faae9e5ca6922",
       "proof": "Claw-free iff every SCC has triangle packing <=2; exact integer threshold for real roots in unique-triple single-clique architecture."
+    },
+    {
+      "index": 75,
+      "raw_index": 76,
+      "id": "opus:2026-03-06:S19b",
+      "output": "chan-pak/shannon-transfer-383-rooted-port-gram-and-sink-splitting-20261228.md",
+      "commit": "3385a718d19e0d1d040841fcf6e80fcc209af3a1",
+      "proof": "Full-support rooted alternating-convolution Gram, minimal homogeneous linear register and unimodular sink splitting; correction of cubic degree and Newton audit."
     }
   ],
-  "next_index": 75,
-  "next_id": "opus:2026-03-06:S19b",
+  "next_index": 76,
+  "next_id": "opus:2026-03-06:S20",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3095,6 +3103,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 76,
+  "raw_next_index": 77,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1850,3 +1850,10 @@ Next index5039. Scope: periodic Hamming distance, permutation Walsh gap, cycloto
 - **396/5415 contiguous** · index5041 · Oct24 S46 · [Logarithmic cyclic charge buffer](https://github.com/eliottcassidy2000/each-problem/commit/636a6e2ae4f3233645cd8fe6ca0ff50de7435b55).
 
 Next index5042. Scope: all-prime group algebra, explicit record loss, constant-charge cyclic compensation; no general native supply theorem. Independent [odd-power Spin partition reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/b23c4876a93ac543e2b5dfb9359b590b235f3b26) is not a source transfer.
+
+
+- **397/5415 contiguous** · index5042 · Oct24 S47 · [All-length simple-cycle suspension boundary bank](https://github.com/eliottcassidy2000/each-problem/commit/9572a4bc862a2fc5d76a0cf6f4f4490e62637f10).
+- **398/5415 contiguous** · index5043 · Oct24 S48 · [Free-host unmarked observer moment law](https://github.com/eliottcassidy2000/each-problem/commit/05f702f48eaf9e278ece439292d0d930eba2b2d6).
+- **399/5415 contiguous** · index5044 · Oct24 S49 · [Exact tight hyperedge greedy grid](https://github.com/eliottcassidy2000/each-problem/commit/e607dc1b2ff5d63b01b08743d8f9f394fa47093f).
+
+Next index5045. Scope: marked simple cycles, unmarked transition graph moments, tight colored-resource obstruction; no general native supply or wiring classification.

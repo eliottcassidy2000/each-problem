@@ -1927,3 +1927,10 @@ Next index5072. Scope: joint signed incidence on named generators, literal aliqu
 - **429/5415 contiguous** · index5074 · Oct26 S70 · [Sharp fixed connector querying budget](https://github.com/eliottcassidy2000/each-problem/commit/2e5f07de71241564584b3f079c1f042d604c4103).
 
 Next index5075. Scope: arbitrary labelled cyclic periods, prime affine group actions, and unrestricted distinct-endpoint matching queries. [Rational skew-frequency obstruction](https://github.com/eliottcassidy2000/each-problem/commit/2d34fa0044a21049132955bf636a68e9fe9ff83d) is a peer extension outside the tournament sign class, not another transfer.
+
+
+- **430/5415 contiguous** · index5075 · Oct26 S71 · [Full product fibre of perfect matching involutions](https://github.com/eliottcassidy2000/each-problem/commit/14db8af8612ab599c8f351e528818554f8b8ae32).
+- **431/5415 contiguous** · index5076 · Oct26 S72 · [Exact relative-phase code distance](https://github.com/eliottcassidy2000/each-problem/commit/339e00814951022469cf90072409d207b58733ec).
+- **432/5415 contiguous** · index5077 · kind-pasteur Oct27 S6 · [All odd-orbit polynomial factor recovery](https://github.com/eliottcassidy2000/each-problem/commit/e0e844464d781f7fc8da94118cf499c236bc0cca).
+
+Next index5078. S72 CA1/CA2 already contains the all-arity phase reconstruction of the preceding S68 transfer; its explicit Smith decomposition and S72 noisy extension are separated. Scope: combinatorial matching without boundary fixed sides; cyclic pair-read codes; exact characteristic-dependent polynomial reconstruction. [Independent six-gap Collatz pressure](https://github.com/eliottcassidy2000/each-problem/commit/0be424378049778594d03fbcd4054446140c39cb) gives 3.225 log₂M, subsequently exceeded by peer 3.394, not a new archive session or convergence claim.

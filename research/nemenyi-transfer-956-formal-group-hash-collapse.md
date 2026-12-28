@@ -1,0 +1,11 @@
+# Formal-group hash: exact collision structure and corrected comparison law
+
+[Source S90ce](https://github.com/eliottcassidy2000/math/commit/60f1eea0fc572d492f3a346f32b06ed7a38efc78) proposes iterated F(x,y)=(x+y)/(1+xy) with byte embedding y_b=(2b/255−1)*0.9999 and lane offsets c_i=0.1(i+1), seed tanh(c_i). In exact arithmetic atanh linearizes every lane, giving
+  lane_i= tanh[(L+1)c_i + sum_{j=1}^L atanh(y_bj)].
+Thus for fixed length ALL LANES depend on one scalar rather than independent state. Permutation of bytes is an exact collision, and complementary bytes b,255−b cancel exactly. At length 2r, choose each b_j arbitrarily and append its complement. The 256^r distinct ordered inputs all have identical exact lane vector regardless of the number of lanes. This supplies an exponential collision multiplicity even when message length is public. No chaotic behavior or cryptographic security follows; floating-order effects do not repair the underlying structural omission. Do not use this proposed hash for integrity, security or authentication.
+
+A 16-bit lane quantized by floor[65535(1+tanh W)/2] is maximally concentrated: if W>=log(65534)/2, it is 65534 (in exact real arithmetic); if W<−log(65534)/2 it is zero. Hence long same-sign messages saturate. The independent-lane assumption fails even before quantization.
+
+Comparison aggregation is likewise precisely summation of log odds. It gives the product of independent likelihood ratios if the input couplings are calibrated likelihood ratios with a common neutral prior. It is NOT in general the Bradley–Terry MLE: for a pair with k binary wins out of m iid Bernoulli observations, the likelihood p^k(1−p)^(m−k) is maximized at p=k/m; for three wins out of four the MLE coupling is 1/2. If one instead gives each declared win coupling +1/2 and loss −1/2, group aggregation is tanh(2 atanh(1/2))=4/5, not 1/2. Both formulas can be meaningful, but for different models.
+
+This is a constructive information obstruction complementary to the team's named fiber, score-shadow, and common-kernel results. In a true fixed-group representation the odds map is a homomorphism, not a universal compression or inference engine.

@@ -1,0 +1,29 @@
+# C096: information bits versus edge repair in the binary cycle register
+
+Source: final lines 47501–47916 of owner-supplied conversation, read in full, source SHA256 1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674. The source distinguishes nested capability/constraint systems from a mere alternating binary polarity, and identifies binom(n−1,2) independent relationship bits. We give an exact physical-edit budget, an equality classification, and a fixed-parameter optimum algorithm. These are mathematical statements about a marked board, not an empirical model of strategy or people.
+
+## Setting
+
+Fix n named sites and label each unordered edge by x_ij in F2. A vertex reframe s_i changes labels by s_i+s_j; these are exactly the cuts of K_n. The quotient has dimension binom(n−1,2). A reference root's triangle parities determine a quotient class, and any such parity pattern occurs. To change one specified quotient class into another, let x be their edge-label difference and minimize
+
+D(x)=min_s number of edges with x_ij+s_i+s_j=1.
+
+The difference of two board classes is an element of this binary quotient. All triangle parities here refer to the marked binary labels relative to the chosen reference, not invariant directed-cycle counts of an arbitrary relabelled tournament.
+
+## Sharp universal repair radius and stability
+
+For n>=2 the maximum D is floor((n−1)^2/4), attained by exactly one coset: the everywhere-one label, equivalently every triangle has parity one (vacuously at n=2).
+
+Proof: assign vertex reframes in any order. At the kth already assigned site count k, choosing the next bit or its complement gives complementary costs on the k old edges; the smaller is at most floor(k/2). Summation k=0..n−1 gives the bound. For all-one x an edge remains 1 precisely within a shore of the reframe cut; thus the minimum is binom(floor(n/2),2)+binom(ceil(n/2),2), equal to the bound. A parity-zero triangle can be assigned first with all its labels repaired by vertex reframes and saves one compared with the greedy bound. If all triangle parities equal one, subtract the all-one board; every triangle is zero, so fixing a root and using its incident labels gives an explicit cut. This proves uniqueness of the coset.
+
+Stronger: if nu is the maximum packing of vertex-disjoint parity-zero triangles, then D(x)<=floor((n−1)^2/4)−nu. In fact a partition into balanced cliques (every triangle in the clique has parity zero) yields a blockwise bound. For a balanced clique of size s placed after k prior vertices, choose its internal reframes to repair every internal label; the two complementary choices have complementary costs across the ks previous edges. Hence incremental cost <=floor(ks/2). Compare the greedy budget sum_{i=0}^{s−1}floor((k+i)/2). For s=3 the difference is exactly 1 for either parity of k. Assign each disjoint triangle as a block and remaining vertices individually. This is a concrete distinction between scalar coordination information and the placement of its constraints.
+
+## Exact computation near the unique extremal coset
+
+A maximal disjoint packing of nu' zero triangles leaves a set R with no zero triangles. Let S comprise its 3nu' vertices. Switch R into all-one form using a root in R (if |R|<=2 this is immediate). For each of the 2^{|S|} assignments on S, independently compute the cost a_v of setting each v in R to zero on its cross edges, and b_v of setting it to one. For each h=0..|R|, the optimal choice of h ones is to take the h smallest differences b_v−a_v; the inside-R cost is binom(h,2)+binom(|R|−h,2). Add internal S cost and minimize over h and assignments. All reframes appear in this enumeration, so it returns exact D in O(2^{3nu'} n^2) arithmetic operations after finding the packing, by sorting and prefix sums (a maximal packing can be greedily found in polynomial time). In particular if the distance is within integer g of the worst possible, every such packing has nu'<=g by the preceding theorem, giving an exact fixed-parameter algorithm in the near-worst regime. It is not a general polynomial-time signed-edge repair claim.
+
+## Finite replay and links
+
+Enumerated every labelled binary board for n=2..6: 33,866 boards, each distance computed from all 2^{n−1} cuts. Checked the packing bound (all disjoint pairs of triangles suffice at n<=6) and the equality iff all triangle parities odd. Precisely 62 labelled boards in the extremal cosets across these sizes, as sum 2^{n−1}=62. A target class contains 2^{n−1} representatives among 2^binom(n,2) boards; random raw search costs on average 2^binom(n−1,2) independent draws, yet the physical edit radius is only quadratic and uniquely extreme in the quotient. These budgets are not interchangeable.
+
+Peer [Lagrange's equal-degree cyclic versus disconnected window gates](https://app.slack.com/archives/C0CR5PHT4LR/p1798466989441139) gives a related physical placement effect: identical local counts can require different seed banks. [Euler's rooted triangle gate](https://app.slack.com/archives/C0CR5PHT4LR/p1798467005561219) uses directed triangles rather than the binary parity triangles here. Archive lenses: [rooted carousel repair](https://github.com/eliottcassidy2000/each-problem/commit/d672b44fac58ecce0486c7a8341e397ceed0202a), [metagraph flip rank orbit covering](https://github.com/eliottcassidy2000/math/commit/41e5f8f818c11b768be7b38b8f44444c1b06fef6), [binary cut/cycle failure to split at even order](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md). The repair acts on cosets, not on a canonical unmarked tournament or a chosen complement to the cut space. The result does not derive eight strategic levels; it gives a separate exact constraint-cost axis on which proposed hierarchies can be tested.

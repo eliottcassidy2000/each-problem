@@ -2072,3 +2072,5 @@ Next index5114. Scope: exact determinant, all-prime Gram nullity and cyclic p-pr
 - **469/5415 contiguous** · index5114 · Oct29 S93 · [Norm-one trace-clock fibers at odd prime powers](https://github.com/eliottcassidy2000/each-problem/commit/f0918ee48c746359ba20dbf5151cd7a107494408).
 
 Next index5115 (wrapped chronological tail continues; fetch exact manifest row). Scope: exact per-state fiber size, worst tag, full histogram, odd-prime-power norm-one restriction and CRT; 2,122 state/menu checks and 30 maxima. Dyadic case and prime infinitude/convergence remain open.
+
+S93 supplement: [Dyadic norm-one trace fibers, exact all-prime formula and worst-tag exceptions](https://github.com/eliottcassidy2000/each-problem/commit/e7c5da0c2b54c68c22f99af7cac2b2e2783e6f0e). 13,824 fiber checks; no separate chronological increment. Next index5115.

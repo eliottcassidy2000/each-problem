@@ -1,0 +1,18 @@
+# Prime-power determinant surfaces normalize into prime-field copies
+
+2026-12-28, S7033. Source: [Links and spikes](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos50_prime_link_fibres_20261207/LINKS-AND-SPIKES.md) and [Shell law](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/erdos50_prime_link_fibres_20261207/SHELL-LAW.md).
+
+Let q=p^f, p odd. Vertices are nonzero vectors of F_q² modulo sign; edges have det(u,v)=±1 and faces are {[u],[v],[u+v]} for det(u,v)=1, with sign representatives free. The link of [u] consists of [v+ju] for j in F_q, det(u,v)=1, with adjacency j↔j±1. Hence it is precisely q/p disjoint p-gons, not a q-gon if f>1.
+
+**Theorem.** Splitting each vertex into its link components normalizes the complex into C=q(q²−1)/(p(p²−1)) disjoint copies of the connected closed orientable prime-field surface. Each has V_p=(p²−1)/2 vertices, E_p=p(p²−1)/4 edges, F_p=p(p²−1)/6 faces and Euler characteristic chi_p=(p²−1)(6−p)/12.
+
+Proof: an edge has two faces, both in W=span_Fp(u,v), so moving across an edge preserves W. Conversely adjacent-face moves realize the shears u→u+v and v→v+u, along with their inverses: for example across [u],[u+v] the other face has third [2u+v]. These elementary matrices generate SL_2(F_p). All determinant-one bases of W thus lie in the same dual component. Planes W with such a basis are indexed by right cosets SL_2(F_q)/SL_2(F_p), giving C. The component links are single p-gons. Orient a face by the order making det(u,v)det(v,w)det(w,u)=+1; this sign is independent of representatives and reverses on opposite sides of an edge. Counts follow from degree p and two faces per edge.
+
+Scalar root a projects the link to step a² modulo sign. There are (q−1)/4 distinct projected link graphs if q≡1 mod 4, with union Paley; (q−1)/2 if q≡3 mod 4, with union complete. Each consists of q/p cycles. The latter case gives exactly one lift of every projected triple of lines because squaring is invertible in F_q^*/{±1}; in the former case exactly those triples with square determinant-product give two lifts. Solve the three pairwise product equations for lift scalars, as in the source.
+
+**Integral gluing homology.** Distinct normalized components intersect only at original vertices, not edges. Let V_q=(q²−1)/2. The incidence graph of the components and original vertices has C V_p edges and C+V_q vertices. It is connected: for independent u,w, the simultaneous equations det(u,x)=det(w,x)=1 have a unique nonzero solution, giving a two-edge path. For dependent u,w use an intermediate independent line. Attach one incidence interval from each component vertex to its original-vertex node. Shrinking each contractible incidence star recovers the original complex up to homotopy. Contracting the incidence spanning tree instead identifies component basepoints, so the homotopy type is the wedge of all normalized surfaces and C V_p−C−V_q+1 additional circles. Integral homology is torsion-free:
+- b0=1;
+- b2=C;
+- b1=C(2−chi_p)+C V_p−C−V_q+1.
+
+Exact finite checks: with q=p² and theta²=d nonsquare, enumerate all sign classes; for each determinant ±1 edge list its two triangles u±v; union these triangle pairs. At (p,q,d)=(3,9,2),(5,25,2),(7,49,3), respectively (V,E,F,C,F_p)=(40,180,120,30,4),(312,3900,2600,130,20),(1200,29400,19600,350,56). The extension yields many lower-field surfaces plus a gluing-cycle register, not one higher-field surface. This is independent of the source's conditional totient derivative shell bound. No general Erdős 50 or Moore-57 resolution.

@@ -1647,3 +1647,10 @@ Direct [equivariant marker-motion index tradeoff](https://github.com/eliottcassi
 - **309/5415 contiguous** · index4954 · Opus Oct5 S6 · [certified non-alias tail repairs refinement budget](https://github.com/eliottcassidy2000/each-problem/commit/996891445448caa441aa0fa75b9bf3e5fde0a5ee).
 
 Next index4955. Scope: finite moment/whole-tail read obstruction, not a lower bound on all positivity proofs; generic window orders, not infinite physical realizability.
+
+
+- **310/5415 contiguous** · index4955 · Opus Oct5 S7 · [Contracting rising shadows cannot repeat twice](https://github.com/eliottcassidy2000/each-problem/commit/9cd4819e1920a4515108711b1dc743ed629f0f49).
+- **311/5415 contiguous** · index4956 · Opus Oct5 S8 · [Paired carry improves the weak-reset clock](https://github.com/eliottcassidy2000/each-problem/commit/a1b6d0f9b23e16b0fb10c8a201c85a9f3f932825).
+- **312/5415 contiguous** · index4957 · Opus Oct5 S9 · [Exact logarithmic first-reset expense exponent](https://github.com/eliottcassidy2000/each-problem/commit/a065d6b1e6c0db35b728acfdf98325d8509aa6c2).
+
+Next index4958. Scope: repeated identical contracting words, admitted family deadlines and own-segment logarithmic expense tail; not full Collatz or inherited expense.

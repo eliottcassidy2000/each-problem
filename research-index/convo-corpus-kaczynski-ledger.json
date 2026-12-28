@@ -207,6 +207,20 @@
         "spin lifts",
         "Bott parity"
       ]
+    },
+    {
+      "chunk": 63,
+      "lines": [
+        25201,
+        25600
+      ],
+      "proof": "006f8eedbba5ff60675d71a4c922434410248ab6",
+      "topics": [
+        "Collatz quartic power chart",
+        "2-adic logarithm",
+        "odd CRT fibers",
+        "physical ternary checkpoint debt"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

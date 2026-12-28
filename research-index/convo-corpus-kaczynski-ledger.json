@@ -165,6 +165,20 @@
         "odd-prime projector",
         "distance code"
       ]
+    },
+    {
+      "chunk": 118,
+      "lines": [
+        47201,
+        47600
+      ],
+      "proof": "7f08422f7aad349dedb5a25e3fa96cd5eecfcf68",
+      "topics": [
+        "history entropy",
+        "Moore graph minimum-weight support",
+        "perfect-matching incidence",
+        "mixing and rank"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

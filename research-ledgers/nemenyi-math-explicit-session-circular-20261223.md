@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **455 = kind-pasteur:2026-03-16:S116m7**, completed **857/5432**.
+The audit recovery is complete. Current next index **458 = kind-pasteur:2026-03-16:S116m10**, completed **860/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1287,3 +1287,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 855 | 452 | kind-pasteur:2026-03-16:S116m4 | [Cyclotomic orbit has permanent prime ownership and a sharp finite admission bound](../number-theory/nemenyi-phi6-sylvester-prime-ownership-20261228.md) — 9d3985575d18d1acb34953226f05965b4db1ee36 |
 | 856 | 453 | kind-pasteur:2026-03-16:S116m5 | [Kaprekar fixed-point basin has exact first two shells in every base divisible by five](../number-theory/nemenyi-kaprekar-two-step-basin-exact-20261228.md) — ba2bbc4f93387095db0b8d67a48c2265488218c9 |
 | 857 | 454 | kind-pasteur:2026-03-16:S116m6 | [Sierpinski carry overlap has exact extremal shift and second-moment threshold](../cellular-automata/nemenyi-sierpinski-axis-overlap-fourth-moment-20261228.md) — 7853aea4af21ba1da4e013e395cfd8597039644d |
+| 858 | 455 | kind-pasteur:2026-03-16:S116m7 | [Dyadic Lucas rungs split in negative-five field but require norm multiplier two](../number-theory/nemenyi-dyadic-lucas-negative-five-norm-class-20261228.md) — a2d11cce40fd56fb61bb2c0646f4f7b87048fb3c |
+| 859 | 456 | kind-pasteur:2026-03-16:S116m8 | [Cayley doubling has an exact saturation inequality at binary precision](../number-theory/nemenyi-cayley-doubling-quantization-saturation-20261228.md) — 333ba114b6d39daf5ab998976c39fc2fdba4c2c5 |
+| 860 | 457 | kind-pasteur:2026-03-16:S116m9 | [Cayley changes the Farey subdivision exactly according to one parity bit](../number-theory/nemenyi-cayley-farey-parity-subdivision-20261228.md) — c68f275cd4530bf3fb7c9c8188555e3fe256910a |

@@ -399,6 +399,19 @@
         "exact cubic value set",
         "marked zero-height obstruction"
       ]
+    },
+    {
+      "chunk": 62,
+      "lines": [
+        24801,
+        25200
+      ],
+      "proof": "c797e2d11827f8d30454a5038710d15559668d61",
+      "topics": [
+        "signed Collatz rails",
+        "whole-address return",
+        "full ternary depth and excess halving"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

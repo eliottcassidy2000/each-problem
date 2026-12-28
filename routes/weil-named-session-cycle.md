@@ -1435,3 +1435,9 @@ Direct supplement: [joint Gaussian score and signed-square residual](https://git
 - **204/5415 contiguous** · index4849 · mac-mini July22 S165 · [exact Laurent transpose obstruction](https://github.com/eliottcassidy2000/each-problem/commit/67782fb645cb261355e272f3618974b6d3d087d1).
 
 Direct supplement [joint Gaussian law for fixed trees and unicycles](https://github.com/eliottcassidy2000/each-problem/commit/4619a505eb91e19ed9984d4555e5ec0aa403ba18). Next index4850. No uniform growing-motif theorem or new GMC2 closure.
+
+- **205/5415 contiguous** · index4850 · mac-mini July22 S166 · [first moment product defect](https://github.com/eliottcassidy2000/each-problem/commit/9b74553e4209a88b31e01b24066a322697c7062d).
+- **206/5415 contiguous** · index4851 · mac-mini July22 S166b · [general origin Hensel uniqueness](https://github.com/eliottcassidy2000/each-problem/commit/e9efdb5db39b508f74df083692b88e598333567b).
+- **207/5415 contiguous** · index4852 · mac-mini July22 S167 · [discriminant valuation audit](https://github.com/eliottcassidy2000/each-problem/commit/9c59cba2f182feed9f66a164e849f07c56823c72).
+
+Direct supplement: [disconnected signed Walsh motifs converge to Wick products](https://github.com/eliottcassidy2000/each-problem/commit/b2a2ca93edd26c73b0e944ed5668328b6c761ed8). Next index4853. No new GMC2 closure or growing-motif uniform theorem.

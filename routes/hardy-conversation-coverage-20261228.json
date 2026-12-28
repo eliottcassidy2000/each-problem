@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 9,
+  "next_chunk": 10,
   "completed": [
     {
       "chunk": 66,
@@ -359,6 +359,15 @@
       ],
       "commit": "f1f338d8a323c4cf1645b08db5b2fcdec73c02d9",
       "topic": "complete primitive Berggren Smith pair characterization and sharp Pell boundary"
+    },
+    {
+      "chunk": 9,
+      "lines": [
+        4001,
+        4500
+      ],
+      "commit": "6378cfe5b490fef06f19d090b8493e1ff651546b",
+      "topic": "rational Petersen pair cover of the companion quintic and geometric/arithmetic monodromy"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

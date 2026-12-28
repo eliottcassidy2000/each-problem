@@ -1,0 +1,10 @@
+# Mixed constant-term jets of the origin unit (transfer 192)
+Source: math pinned 7aa86d85a019c1b5744e217af7c38e608234b470, index 4837, death-star July 22 S115, historical log line 364. The old origin normalization h(0,0)=1 was already proved. Here is the higher-parameter extension.
+
+Over a commutative Q-algebra take f=x^-M R(x), endpoint conditions as before, and formal factorization x^M-tR=P H with P monic degree M, P=x^M mod t and H=1 mod t. Write U=H(0,t). In the t-adic Laurent ring factor log(1-tf)=log(P/x^M)+log H: first term has strictly negative x powers; second has only nonnegative x powers. Thus log U=-sum_(m>=1) t^m CT(f^m)/m. This is coefficientwise; no analytic branch needed.
+
+Now deform f by independent additive directions s_i g_i supported in the same height interval (or enlarge the interval first). For a list of j named derivatives, at s=0,
+∂_(s_1)...∂_(s_j) log U = -(j-1)! t^j CT[ g_1...g_j (1-t f)^(-j)].
+Proof: formal differentiation of log(1-t(f+sum s_i g_i)), commute CT and differentiation. The coefficient at t^(j+k) is -(j-1)! binom(j+k-1,k) CT(g_1...g_j f^k). In particular a set of independently visible marks still need not determine their mixed response: f=0, g_1=x and g_2=x^-1 have each one-direction response identically zero but mixed derivative -t². In the same chart g_1=g_2=x instead gives zero mixed response. This is an exact two-table collision, not a failure of origin normalization.
+
+The same formula proves a finite sensitivity bound: perturbing R by t^q L leaves log U unchanged through degree q, and the coefficient of t^(q+1) changes by -CT(x^-M L); higher mixed terms begin at j(q+1). The unit U has the same first-disagreement order as its logarithm over a Q-algebra. This is a formal weighted derivative observability law; archive GMC2 closure is not being claimed anew.

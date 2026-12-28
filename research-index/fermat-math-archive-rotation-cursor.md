@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1006/7425**. Next expanded **6942**, base 2240 pollock_additive_cyclotomic_golden_relays_20261205. Wrap at 7424→0 until 5936.
+Completed **1011/7425**. Next expanded **6947**, base 2245 prime_string_ferrers_amgm_reciprocity_boundary_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1076,3 +1076,9 @@ Completed **1006/7425**. Next expanded **6942**, base 2240 pollock_additive_cycl
 | 6939 | 2237 | odd_polygon_transport_20261205 | [All squaring polygon counts](https://github.com/eliottcassidy2000/each-problem/commit/e4fbe563c863f2596e1d6209ebbb08ef0734d2d8) |
 | 6940 | 2238 | platonic_f1_fermat_independent_edits_20261205 | [Local-ring support points and nilpotent gap](https://github.com/eliottcassidy2000/each-problem/commit/978dbd757ca62f69e934b9dee1bffb7e64a71514) |
 | 6941 | 2239 | pollock_28_39_zeta7_rational_tail_20261205 | [Closed Jacobi endpoint kernel for every integer zeta s](https://github.com/eliottcassidy2000/each-problem/commit/90ccf28c9dd71d3c8776db251e5f1745a16d8277) |
+
+| 6942 | 2240 | pollock_additive_cyclotomic_golden_relays_20261205 | [Exact offset-lane local gate and zero-density viable offsets](https://github.com/eliottcassidy2000/each-problem/commit/d5705296c6e43fda8ed943ce5e12b9a7242a961a) |
+| 6943 | 2241 | pollock_five_dyadic_power_saving_20261205 | [Phase-independent local singular series](https://github.com/eliottcassidy2000/each-problem/commit/97065d047ad0286eec20cb873c48950c847cddb9) |
+| 6944 | 2242 | polygonal_pascal_hexagon_clocks_20261205 | [Exact prime-power periods of polygonal Pascal sums](https://github.com/eliottcassidy2000/each-problem/commit/176784a92f7aa0ed1e3a35d291eb6b447ec44a46) |
+| 6945 | 2243 | prime19_record_phase_20261205 | [Monotonic prime-suspension odds](https://github.com/eliottcassidy2000/each-problem/commit/3dbf7faad546b0a4ec717891a867a5754182e265) |
+| 6946 | 2244 | prime_rescue_support_intervals_20261205 | [Quantitative prime-power support cutoff](https://github.com/eliottcassidy2000/each-problem/commit/0084a30870dd6d89875b33dc7ee60ac31a2ec16e) |

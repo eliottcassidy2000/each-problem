@@ -1,0 +1,10 @@
+# Finite lag mantissa discrepancy: truncate before Markov
+
+Use the established same-segment occupation bound N(X)≪X^α/√log(2X), α=H₂(1/log₂3)=0.949955527..., uniformly for nonrepeating positive shortcut orbit segments (and therefore also their odd subsequences, counting the full intervening nonrepeating segment). See [peer proof](https://github.com/eliottcassidy2000/each-problem/commit/0c83279ddff996be813a3cb69c8b1c44096e134d). Use odd accelerated sites u_0,...,u_{m-1}; their binary logarithms modulo 1 advance by θ=log₂3 plus nonnegative carry c_j=log₂(1+1/(3u_j))≪1/u_j. Let D_m be one-coordinate interval discrepancy from uniform measure. For a fixed number k of lags in [0,L], L<m/2, compare the empirical joint law over all m-L origins to the rotation-curve law of (x+lθ)_l with uniform x.
+
+Discard all origins whose length-L future interval includes a site u_j≤Y. There are at most L N(Y) such origins. Across the remaining origins, all log carry terms are on the high sites. Every physical high site belongs to at most L lag intervals, and dyadic summation gives ∑_{u_j>Y}c_j≪Y^{α-1}/√log(2Y). Therefore the mass of remaining origins whose accumulated lag error exceeds ε is ≪(L/m)Y^{α-1}/(ε√log(2Y)). For clean origins, the box test differs from the rotation test only if x is within ε of one of its at most 2k shifted coordinate endpoints. These intervals have total length O(k ε), and discrepancy cost O(k D_m + k L/m) after truncating the starting list. Consequently the box discrepancy is
+O_k(D_m + L/m + ε + (L/m)Y^α/√log(2Y) + (L/m)Y^{α-1}/(ε√log(2Y))).
+
+Put R=m/L≥2, Y=(R√log(2R))^{1/(1+α)} and ε=1/Y. The two occupancy terms are both O(1/Y) since Y^{1+α}=R√log(2R), and L/m is smaller. Thus
+box discrepancy ≪_k D_m + [L/(m√log(2m/L))]^{1/(1+α)}.
+The exponent 1/(1+α)=0.512832... improves the square-root lag error when m/L grows. No independence of physical parity, stationary measure, or divergence is assumed. The rotation curve is still one-dimensional and this result proves neither descent nor absence of nonterminal cycles.

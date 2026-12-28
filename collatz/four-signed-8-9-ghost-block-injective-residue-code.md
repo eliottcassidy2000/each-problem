@@ -32,3 +32,16 @@ The target of that progression is one odd residue class mod 2·9^k, because step
 A stronger variable-depth statement follows from the local inverse: when two valid histories of unequal length share an endpoint, the shorter history is precisely a terminal suffix of the longer one. The two marked sources already lie on the same backward chain. In particular no new coalescing rival with distinct incoming block label can originate entirely inside the restricted four-label system. To obtain an ordinary positive Collatz proof by smaller-seed joins, one must allow an actual outside block; the signed chart's exact injectivity is an obstruction to using this family alone.
 
 The four-ray display is not being identified with an actual complex Collatz extension. The binary/ternary clocks here are literal progressions, and the sign selector is allowed at block boundaries solely to enlarge the restricted graph; ordinary Collatz occupies only c=5,7. The result does not prove that every such integer eventually leaves the block family nor ordinary convergence.
+
+
+## Full mixed-sign two-step bank: six affine labels, eight named histories
+
+If the two odd steps may instead choose signs ε₁,ε₂ independently, the constant becomes c=3ε₁+2^a ε₂. The eight possible signed exponent blocks yield constants {−7,−5,−1,1,5,7}, with multiplicity two for each of ±1 and one for the other four. The extra labels have local charts:
+* c=−1, x=16t+1, z=18t+1. The two histories use (a,b;ε₁,ε₂)=(1,2;−,+) and (2,1;+,−).
+* c=1, x=16t+15, z=18t+17. The two histories use (1,2;+,−) and (2,1;−,+).
+
+For c=−1 the intermediates are (3x−1)/2 and (3x+1)/4; for c=1 they are (3x+1)/2 and (3x−1)/4. Direct substitution verifies exact valuations on the specified mod16 class, and shows both middle values differ (for c=−1 at x=1 they coincide, both equal 1, while signs/halving histories still differ). This is an exact diamond except for the coincident middle vertex at x=1. That is a collision of *histories*, not distinct block sources.
+
+The six constants are mutually distinct modulo 9 and modulo 8. Consequently the same local inverse and all-depth source/target residue proof applies with 6 in place of 4: 6^k distinct source classes and target classes, Haar densities (3/4)^k and (2/3)^k among odds. Each endpoint class corresponding to a label word c has precisely 2^{u(c)} named histories, where u counts ±1 labels. Summing over the 6^k words gives (4+2·2)^k=8^k histories. Exactly binom(k,j)2^j4^{k−j} endpoint classes have multiplicity 2^j. All ambiguity is local at the two unit labels; two distinct starting seeds still cannot share the same target at equal block depth, and variable-depth histories still must be nested after forgetting their local diamond choices.
+
+Only x=1,5,7 are fixed states in this enlarged positive block graph; for any eligible x>7 all block displacements are positive, and eligible smaller states are exactly those three fixed states. This gives a precise eight-history/six-state distinction: a two-choice signed carry can be invisible at the octal/ternary endpoint while being retained by named intermediate registers. The free choices of signs are hypothetical controls, not ordinary Collatz. Actual ordinary positive trajectories use exactly the +5 and +7 blocks, with no internal label ambiguity.

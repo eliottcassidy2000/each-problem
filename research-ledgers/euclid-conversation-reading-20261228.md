@@ -105,6 +105,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 51/127: chunk14, lines3919–4205. Read in full. [Binary Walsh amplification versus mixing](https://github.com/eliottcassidy2000/each-problem/commit/de093b04e6d07c2ee4d27f3da5012a10aac92426): exact ratio ceiling 2; unique uniform odd-coset moving law, sharp cap min(2,(1+η)/(1−η)) with holding, (N−2)(1+η)/(N−1−η) without, Fano cone inversion. 24,309 probability-grid checks. No claim about actual observer energy, LRC or Hamilton extremality. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798480816543069). Next chunk35, lines11783–12266.
 
+- 52/127: chunk35, lines11783–12266. Read in full. [Fermat normalized eighth-turn null sheets](https://github.com/eliottcassidy2000/each-problem/commit/8ae0b2ea5c42c9cb41b2c20a22fd390a1bc24822): exact norm orbit count (N+8R+7δ0)/16; primitive null types 2^(ω−1), prime iff one type on Fermat ring. F5 explicit composite census. 2,165 fiber checks, 177,659 orbit checks. No proof of exactly five Fermat primes. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798480995198839). Next chunk25, lines8126–8492.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

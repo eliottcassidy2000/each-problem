@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **19/93**. Next **65**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **20/93**. Next **66**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -70,7 +70,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 62 | 31403 | 32056 | 12487 | complete |
 | 63 | 32057 | 32554 | 12498 | complete |
 | 64 | 32555 | 33136 | 12451 | complete |
-| 65 | 33137 | 33599 | 12432 | pending |
+| 65 | 33137 | 33599 | 12432 | complete |
 | 66 | 33600 | 34145 | 12470 | pending |
 | 67 | 34146 | 34662 | 12459 | pending |
 | 68 | 34663 | 35296 | 12470 | pending |
@@ -139,3 +139,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 63: [Fano sign-exchange walk and marked Mersenne prefix bound](https://github.com/eliottcassidy2000/each-problem/commit/66d3317c00ec95bac7876770cb57b499ebd7b273).
 
 - Passage 64: [Exact dimension of truncated halving codes](https://github.com/eliottcassidy2000/each-problem/commit/0f47e1be57e7f6010913ed9c56532024ed5b6aa4).
+
+- Passage 65: [Composite curvature ambiguity and cubic robust edge bank](https://github.com/eliottcassidy2000/each-problem/commit/9062909d190168215c8d43cf50507402e7da2308).

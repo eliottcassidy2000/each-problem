@@ -1,0 +1,12 @@
+# Exact fixed-partition repair tariff after a tournament complement line
+
+Source: [Opus S59 module-shattering theorem](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/module_shattering_lines_carousel_finite_field_20261026.md).
+
+Let T have a fixed partition into modules B_i (singletons allowed). For Hamilton path P define K=T^op xor E(P), the archived complement line. Let r_ij count path edges crossing between B_i and B_j. Then the minimum number of arc flips from K to any tournament respecting this same labelled modular partition, with arbitrary internal tournaments and arbitrary quotient, is exactly
+sum_(i<j, |B_i||B_j|>1) r_ij.
+
+Proof: the cross block B_i x B_j of T has uniform orientation. Every path edge crossing it has that same direction. Therefore the marked crossing edges form a *matching* in the bipartite rectangle: no endpoint can have two marked arcs to the same opposite block, since incoming and outgoing would require opposite orientations within the uniform original rectangle. In K all entries are the reversed uniform orientation except the r_ij marked entries. Restoring uniformity costs exactly min(r_ij, |B_i||B_j|−r_ij). Since r_ij<=min(|B_i|,|B_j|), this minimum is r_ij whenever |B_i||B_j|>1, and zero for singleton pairs. The independently chosen cross rectangles can all be restored simultaneously by reversing the marked entries, without changing any internal arcs. Summing gives the exact optimum.
+
+The nearest labeled repairs are also counted: for every rectangle of sizes 1 and 2 with one marked edge, or sizes 2 and 2 with two marked edges, either uniform orientation is equally good. No other nonsingleton rectangle ties, because r_ij=|B_i||B_j|/2 and r_ij<=min sizes force both dimensions <=2. Singleton-pair arcs and within-block arcs must stay unchanged to minimize cost. So the nearest repair count is 2^b with b the number of tying rectangles. For a fixed quotient (not arbitrary) one instead pays the literal disagreement with that quotient.
+
+For one proper nontrivial module M plus singleton complement, the tariff is precisely the number of path crossings of the cut M|complement, and each distinct crossing outside vertex sees M nonuniformly. This sharpens module shattering into a path-run cost. It is not a statement about unlabeled module-freeness or the distance to every unmarked substitution family.

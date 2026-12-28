@@ -2007,3 +2007,7 @@ Next index5099. Scope: exact lower bound and equality characterization for disti
 - **454/5415 contiguous** · index5099 · Oct28 S86 · [Norm-circle Sidon difference and probe obstruction](https://github.com/eliottcassidy2000/each-problem/commit/684c392bf25d2e3a240f59b87093e85180a3048d).
 
 Next index5100. Scope: exact difference carrier and K-line-kernel exclusion for every binary degree m≥3; no unrestricted optimal probe classification.
+
+- **455/5415 contiguous** · index5100 · Oct28 S87 · [Near-saturation exact binary-block compression](https://github.com/eliottcassidy2000/each-problem/commit/79377c2704447dc6c3ada064c7bac53b2ba1837f).
+
+Next index5101. Scope: exact linear read rank on sources with t active blocks for r=2t+1 or 2t+2, not general nonlinear compression or tournament class generation.

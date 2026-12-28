@@ -13264,10 +13264,25 @@
       "id": "codex:2026-06-26:S203",
       "index": 2336,
       "commit": "3a46f964f7e2e7d91cc73101d74380231f2da295"
+    },
+    {
+      "id": "codex:2026-06-26:S204",
+      "index": 2337,
+      "commit": "b954dcf1721a220cfe5679a9e52afb5ee82584b2"
+    },
+    {
+      "id": "codex:2026-06-26:S205",
+      "index": 2338,
+      "commit": "7bd269c77a4c9f95faea9961265d928aa20842b1"
+    },
+    {
+      "id": "codex:2026-06-26:S206",
+      "index": 2339,
+      "commit": "cc2cbd32d9e6b02ac699ded07499ace5f7628f22"
     }
   ],
-  "next_index": 2337,
-  "next_id": "codex:2026-06-26:S204",
+  "next_index": 2340,
+  "next_id": "codex:2026-06-26:S207",
   "notes": "Merged Riemann 4279, Weil 768 after excluding SYSTEM-only heading, Littlewood 3, Euclid 365. Possible historical aliases remain. Original random S89 anchor unchanged. Separate 23277 dated-source records remain complementary. Dec24 reconciliation: corrected numeric indices from stable merged manifest; 50 previously unvisited interleaved records between S89 and December endpoint are now visited in date order before wrapping to index zero. No completed ID was removed.",
   "initial_draw_index": 103,
   "initial_draw_count": 367,

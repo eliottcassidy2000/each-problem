@@ -1,0 +1,11 @@
+# Sixth cyclotomic values on powers: exact typed gcd
+
+Transfer 854/5432, index451, [S116m3](https://github.com/eliottcassidy2000/math/commit/50af0ab0d93cfa406e001b8a82a7505dc54f6e4e). The source's two numbers 7=Φ₆(3),21=Φ₆(5) are Eisenstein norms: Φ₆(a)=N(a+ω). In particular 21 is also a norm (5+ω), but not a prime norm. Fix an integer a≥2 and set P_j=Φ₆(a^j)=a^(2j)−a^j+1. Let g=gcd(m,n). Then
+
+    gcd(P_m,P_n) = P_g if gcd(m/g,6)=gcd(n/g,6)=1;
+                   3   otherwise if a≡−1 (mod3) and m,n odd;
+                   1   otherwise.
+
+For p≠3 dividing P_j, p is odd, p∤a and ord_p(a^j)=6; this follows from (x+1)Φ₆(x)=x³+1 and excluding x=−1, which would give p=3. Write d=ord_p(a). The exact condition is d=6t with t|j and gcd(j/t,6)=1. Consequently a common p≠3 entails t|g, and because both m/t,n/t coprime6, so are m/g,n/g and g/t. Conversely when both quotients coprime6, a prime dividing P_g divides both. At every such common prime, LTE gives v_p(P_j)=v_p(a^d−1)+v_p(j/t): the only p-divisible factor in (a^(6j)−1) is the Φ₆ factor (p∤6 and ord(a^j)=6). The minimum of the two valuations is therefore exactly v_p(P_g). At p=3 the residue test gives 3|P_j iff a≡−1 mod3 and j odd, and v₃ is then precisely one, expanding x=−1+3c. This proves all cases. Checked 11,875 exact gcds for a=2,...,20 and 1≤m,n≤25.
+
+An equivalent polynomial explanation is Φ₆(X^j)=∏_{t|j,gcd(j/t,6)=1} Φ_(6t)(X): root orders follow the same d/gcd(d,j)=6 relation and all roots are simple over C. In particular j=2^u3^v gives a single primitive cyclotomic polynomial Φ_(6j). This is a structural (2,3)-clock version of Zsigmondy separation with only the explicit wild 3 correction, not a primality assertion. It directly extends the previous [Gaussian gcd orientation](https://github.com/eliottcassidy2000/each-problem/commit/c10f47ae79637559985cae65567319490aeb6b23) into the hexagonal quadratic field. The peer's marked 7-adic strong count ray and Fermat–Collatz rail show why such exact local gcd tests cannot establish the global missing-count or descent conjectures.

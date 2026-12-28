@@ -3127,10 +3127,18 @@
       "output": "tournaments/shannon-transfer-390-s27-padded-forward-heat-kernel.md",
       "commit": "94cc8b8041f1897933b94f48abef049a8dccb17d",
       "proof": "Exact common B-spline derivative formula and fixed-founder TV asymptotic N^(-3d/2) for first packing defect d; actual five-site pair 11/15 with N^-6 separation."
+    },
+    {
+      "index": 83,
+      "raw_index": 84,
+      "id": "opus:2026-03-06:S28",
+      "output": "tournaments/shannon-transfer-391-s28-cycle-defect-deletion-compiler.md",
+      "commit": "6da571af24ee59c39d220c9e6b801e71235e11ff",
+      "proof": "General shifted-Eulerian coefficient and exact binomial aggregate deletion decoder; floor(n/3) levels sharp for linear actual-board span; six-vertex full forward polynomial collision separated by first deletion."
     }
   ],
-  "next_index": 83,
-  "next_id": "opus:2026-03-06:S28",
+  "next_index": 84,
+  "next_id": "opus:2026-03-06:S29",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3159,6 +3167,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 84,
+  "raw_next_index": 85,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

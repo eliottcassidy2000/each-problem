@@ -3079,10 +3079,18 @@
       "output": "tournaments/shannon-transfer-384-s20-skew-marked-pencil-equivalence.md",
       "commit": "05633abfdd8a09d79c91672ef8a71ad12c2e1f56",
       "proof": "One nonzero c-pencil spectrum determines every pencil spectrum and exact real orthogonal marked skew orbit; separates squarefree Hamilton path observables."
+    },
+    {
+      "index": 77,
+      "raw_index": 78,
+      "id": "opus:2026-03-06:S22",
+      "output": "tournaments/shannon-transfer-385-s22-multiport-skew-component-cancellation.md",
+      "commit": "d7723206c83d817fbaa2085623b553fc00a721a7",
+      "proof": "Exact coefficientwise skew path-component cancellation, general multiport balanced-parity theorem with rank-one symmetric vertex weights and endpoint compensation."
     }
   ],
-  "next_index": 77,
-  "next_id": "opus:2026-03-06:S22",
+  "next_index": 78,
+  "next_id": "opus:2026-03-06:S23",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3111,6 +3119,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 78,
+  "raw_next_index": 79,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

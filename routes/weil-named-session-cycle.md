@@ -1575,3 +1575,9 @@ Direct [all 300 normalized positive/negative fourth-trinomial contraction shapes
 - **273/5415 contiguous** · index4918 · mac-mini July27 S148 · [joint modular fold and clustered double-tail all-height closure](https://github.com/eliottcassidy2000/each-problem/commit/4802fd30da19e9768d147c06283e1d393231a672).
 
 Direct [all coefficient-mass ≤5 fourth-filter exclusion including multiplicities](https://github.com/eliottcassidy2000/each-problem/commit/6c064508dfe910f27b58847f4f8e4180928d250d), independently matched and superseded for fixed phase by peer mass-seven exclusion. Next index4919. No unrestricted LRC, physical Collatz, or Lehmer closure.
+
+- **274/5415 contiguous** · index4919 · Klein July28 S691 · [strict forest forcing score-two plateau](https://github.com/eliottcassidy2000/each-problem/commit/b50f7c03a518a68e9d2f4c401a61c54074d8914c).
+- **275/5415 contiguous** · index4920 · mac-mini July28 S171 · [solver-free degree-four Boolean sensitivity bound](https://github.com/eliottcassidy2000/each-problem/commit/f628e1c5b6e1c34a5ecfe2fbd7b58c3ac79b3d14).
+- **276/5415 contiguous** · index4921 · Klein July31 S428 · [finite two-point Newton-ratio obstruction](https://github.com/eliottcassidy2000/each-problem/commit/097c46b0cf415f3edf1366157399b423bd47461a).
+
+Next index4922. Strict forest game only; no external AK exponent proof. Degree-four upper bound independent of SAT, not proof of attainability; ratio obstruction does not refute log concavity or the constrained resultant box.

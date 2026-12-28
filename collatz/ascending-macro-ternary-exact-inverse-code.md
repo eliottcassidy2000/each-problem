@@ -1,0 +1,16 @@
+# Ascending 14-clock macro bank: ternary exact inverse code and noncollision
+
+Build on [the rising modular reset bank](https://github.com/eliottcassidy2000/each-problem/commit/d93c58993f6348ae2dce498014d686cb0619f228): W0=11011011010110, W1=11011011011010. Their affine maps are
+W0(x)=(19683 x+44143)/16384,
+W1(x)=(19683 x+41071)/16384.
+They have nine odd steps, common slope a=3^9/2^14 and intercept difference δ=3/16 (W0 minus W1). All prefixes are rising relative to the macro start and no 111 occurs.
+
+At every prime-to-six modulus, the endpoint bank saturates as previously proved. In contrast the actual integer targets of two distinct words of L macros can NEVER coincide, even when their positive seeds are different. More precisely, read macro labels in reverse chronological order and let j (zero-based) be the first differing label of two words w,w'. Then for arbitrary integer starting seeds x,x', their rational affine endpoints satisfy
+v3(W_w(x)-W_w'(x'))=1+9j.
+Indeed the intercept difference is δ sum_{i=0}^{L-1} (epsilon_i-epsilon_i') a^i, and the term at j has 3-adic valuation 1+9j, uniquely minimal. The slope contribution a^L(x-x') has valuation >=9L, strictly larger. This valuation calculation is exact on the physical positive integer cylinders as well.
+
+Consequences. A word determines one residue mod3^(9L) of its final target, independent of its seed; the 2^L distinct words yield distinct residues. Words agreeing in their last k labels have identical target residues mod3^(9k+1); a next label is read at precision 3^(9k+2). Thus the code is an ultrametric binary trie with valuation jumps of nine, not a uniformly spread ternary set.
+
+There is a direct O(L) arithmetic inverse decoder for a named target y. For the last macro W0 or W1, y modulo9 must be 4 or1, respectively, since 16384 y≡44143 or41071 mod3^9. Pick the only possible label (or reject), test exact divisibility of 16384y-b by19683, and replace y by that integer quotient. Repeat. At a finite depth, positivity and actual parity realization can be checked by replay of the decoded word: the integer quotient alone does not authorize an unguarded path. Conversely each physical word gives a single output residue mod3^(9L), on an infinite increasing progression: the parity cylinder is x=x0+2^(14L)t, and output is y=y0+3^(9L)t. Along fixed word distinct seeds give distinct targets.
+
+Combining with arbitrary fixed m coprime6 by CRT, the 3-adic codeword and chosen initial mod-m mark identify the corresponding endpoint mod m, although the marginal over macro labels may already look uniform. The physical no-111 ascent can therefore have maximal fixed odd-modulus endpoint diversity while remaining entirely separated in a growing ternary register. This is a sharp obstruction to inferring actual equal-clock joins from finite modular saturation. It only excludes joins within this restricted two-macro bank and same macro depth; it does not exclude smaller seeds on other words, or imply a nonconvergent orbit.

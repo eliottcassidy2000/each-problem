@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 88,
+  "next_chunk": 89,
   "completed": [
     {
       "chunk": 66,
@@ -206,6 +206,15 @@
       ],
       "commit": "b784140f5641d5d203d72dc2eb7c925a23a64fc1",
       "topic": "integral rooted Moore pentagon basis, real incidence spectrum, exact compressed binary parity rank 1729 conditional at d57"
+    },
+    {
+      "chunk": 88,
+      "lines": [
+        43501,
+        44000
+      ],
+      "commit": "4cb1bfb61ac90d98140252ab3afe9290eb3c26bd",
+      "topic": "sharp Berggren outer-return Lipschitz factor by run counts, exact parabolic cylinder diameter"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

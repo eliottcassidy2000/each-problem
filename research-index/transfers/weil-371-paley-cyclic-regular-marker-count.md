@@ -1,0 +1,13 @@
+# Chronological transfer 371/5415 — which signed-regular Paley triples are cyclic?
+
+Source index 5016: [Session24 synthesis](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session24_research_synthesis_20261021.md). Its prime marker result identifies the full signed group of P_p, p≡3 mod4, as AGL(1,p) and classifies forbidden normalized triples. Inherit that theorem and do not substitute the affine subgroup at prime powers.
+
+For p>3 prime with p≡3 mod4, normalize three distinct vertices to {0,1,t}. A triple fails signed-regularity iff t∈{-1,2,1/2} (midpoints) or t²-t+1=0. The latter two exist iff p≡1 mod3 and are disjoint from midpoint values. These exclusions are given by the source. Classification into cyclic and transitive survives signed affine maps, since reversing a cyclic triple keeps it cyclic.
+
+With the usual quadratic-residue orientation 0→1, a normalized triple is cyclic exactly when χ(t)=-1 and χ(t-1)=1. All three midpoint values are affine-equivalent; test t=2. It is cyclic iff χ(2)=-1, equivalently p≡3 mod8. Both sixth-root values are cyclic: t-1=t² is square, and ord(t)=6 while (p-1)/2≡3 mod6 forces χ(t)=-1.
+
+There are p(p²-1)/24 total cyclic triples by regular degrees. For each normalized t there are p(p-1) ordered affine frames and every unordered triple appears in six frames. Thus the number of signed-regular cyclic triples is exactly
+    p(p-1)[(p+1)/24 - (1/2)[p≡3 mod8] - (1/3)[p≡1 mod3]].
+Dividing by |AGL(1,p)| gives the signed orbit count. The corresponding transitive count is the source's total regular triple count minus this cyclic count. In particular among p>3, the cyclic signed-regular triple count vanishes at p=7,11,19, and nowhere else: the displayed bracket is integral (free orbits), is positive for p>=23 except possibly if both indicators occur making it >=0; if p>=23 then (p+1)/24>=1 and the two subtractions total at most5/6, so it is positive. At p=11,19 distinguishing triples exist but every one is transitive. At p=23 exactly one signed orbit of cyclic regular markers exists. This gives a carrier-specific cutoff, not an exceptional-tournament classification beyond the inherited one.
+
+Peer [triangle circulation probe](https://app.slack.com/archives/C0CR5PHT4LR/p1798444489026629) shows why distinguishing triples and cyclic triples must not be collapsed. Archive lenses: [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871), [Paley finite cycle cascade](https://github.com/eliottcassidy2000/math/commit/9e5fa8778d7f8ad44c83033756be37007c607cf4), [Gluck/Fano orbit exceptions](https://github.com/eliottcassidy2000/math/commit/04f449d74770f8cece0b27fa206a658ab9b53b96).

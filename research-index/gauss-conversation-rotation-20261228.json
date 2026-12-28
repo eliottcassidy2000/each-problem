@@ -1522,7 +1522,19 @@
         "shared square-sum stars and Euler-product correlation",
         "Petersen tree bijection and equivariance"
       ]
+    },
+    {
+      "id": "T29.3",
+      "commit": "14dbd17e4d96c164a4105e54a08f0111642b0f69",
+      "topics": [
+        "quadratic signed three-cycle and mod-nine vortex",
+        "binary Mandelbrot critical polynomials",
+        "exact period versus field degree and trace",
+        "Zsigmondy exponent six",
+        "Monster binary subfield divisor lattice",
+        "marked arithmetic realizability and six open conjectures"
+      ]
     }
   ],
-  "next": "T29.3"
+  "next": "T13.5"
 }

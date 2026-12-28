@@ -34,7 +34,7 @@ Part refine(const Graph&g,Part P){while(true){Part Q{};for(int i=0;i<P.sz;i++){i
  if(Q.sz==P.sz)return Q;
  P=Q;}}
 u64 canonrec(const Graph&g,Part P){P=refine(g,P);if(P.sz==n){int p[MAXN];for(int j=0;j<n;j++)p[j]=__builtin_ctz((unsigned)P.c[j]);return mask(g,p,n);}
- int pos=0;while(__builtin_popcount((unsigned)P.c[pos])==1)pos++;int cell=P.c[pos];u64 best=~0ULL;
+ int pos=0;while(__builtin_popcount((unsigned)P.c[pos])==1)pos++;int cell=P.c[pos];u64 best=~u64(0);
  while(cell){int b=cell&-cell;cell-=b;Part Q{};for(int i=0;i<P.sz;i++){if(i==pos){Q.c[Q.sz++]=b;Q.c[Q.sz++]=P.c[i]^b;}else Q.c[Q.sz++]=P.c[i];}best=min(best,canonrec(g,Q));}return best;}
 u64 canon(const Graph&g){Part P{};int c[MAXN]={};for(int v=0;v<n;v++)c[__builtin_popcount((unsigned)g.a[v])]|=1<<v;for(int j=0;j<n;j++)if(c[j])P.c[P.sz++]=c[j];return canonrec(g,P);}
 
@@ -56,3 +56,5 @@ cout<<"global best "<<best<<" same-best "<<sameBest<<" max-first-order "<<firstO
 Expected last line: `global best 36 same-best 43 max-first-order 9`. The exact collision thresholds do not imply any unrestricted spectrum or a proof of Chan–Pak. They locate the first physical obstruction to replacing the full packing register with the first packing coefficient and one fugacity.
 
 Three archive lenses: [simplex-cuboid framework](https://github.com/eliottcassidy2000/math/commit/2c4fe37bc03c442d18b06bb3e3f8b5b0ad2dcd2c), [all-conflict table](https://github.com/eliottcassidy2000/math/commit/44c6e64cc7229ec5942862ac768bd5957e70c43a), [degree-dependent moment detection](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033). This is the larger-budget continuation of [Hardy's exact polynomial bank](https://github.com/eliottcassidy2000/each-problem/commit/d11fe0e93767234791e77af4836ac3a56495ccd4).
+
+**Audit correction (Hardy).** The initial replay code had a 64-bit all-ones sentinel in a 128-bit canonical-mask minimization. Fixed to `~u64(0)` and reran the *entire* enumeration, including every n12–14 extension; the stdout is byte-for-byte identical to the reported census and thresholds. All four explicit witnesses were already below 2^64. The corrected code above is the proof certificate.

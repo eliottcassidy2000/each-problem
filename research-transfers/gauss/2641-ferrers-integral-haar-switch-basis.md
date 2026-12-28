@@ -1,0 +1,19 @@
+# Transfer 2641 — A complete integral Haar repair basis on Ferrers staircase support
+
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L70544 (S195/HYP-3031). Its mixed Haar defect, fixed-margin switch, and staircase tile analogy become an exact theorem for any Ferrers-supported binary board. It is an algebraic transport result, not a claim that every such matrix is realized by an LRC packet or an arbitrary tournament tiling.
+
+Let allowed cells be a Young diagram with r nonempty rows, c nonempty columns and E cells, ordered by nonincreasing row length. Consider the integer module of arrays supported there with all row and column sums zero. The mixed checkerboards on rectangles formed by row1,row i and col1,col j for each allowed (i,j), i,j>1, are a **unimodular basis**, of rank E−r−c+1. For staircase row lengths n,n−1,...,1 this is (n−1)(n−2)/2.
+
+Proof: row1 contains every column, col1 every row, so all rectangles exist. Set the checkerboard coefficient equal to the entry at (i,j). Subtract all such checkerboards. The remaining array is on the first row or first column; zero row/column sums force every entry there to vanish. Uniqueness follows by inspecting the interior cells. This also works over every field, and every integral basis invariant factor is one. Thus the lost row/column coordinate is literally the named interior checkerboard vector, not just an aggregate mixed Haar number.
+
+## Physical feasible switches
+For any two binary arrays X,Y on the same Ferrers support with identical margins, there is a path between them by legal 2×2 flips supported in the diagram. If their symmetric difference has 2s cells, decompose it into c0 edge-disjoint alternating cycles in the bipartite row-column graph; at most s−c0 flips suffice. This is a constructive bound for those chosen cycles.
+
+Proof: mark an edge red when X=1,Y=0, blue when X=0,Y=1. At each vertex counts balance, hence the colored edge set splits into alternating closed trails, then simple alternating cycles. Flip one simple alternating cycle of length2k while leaving outside cells unchanged in the final state. For k=2 it is already a rectangle. For k>=3 there is an allowed chord by the Ferrers property: take the row on the cycle with maximal length, which is incident to every column in the cycle, including one not adjacent on that cycle. Splitting along the chord gives two shorter even cycles. Each inherits alternating prescribed differences on its old edges; they require opposite initial chord colors. Flip the one compatible with the current binary value first; this changes the chord, making the second compatible. Inducting gives at most (k1−1)+(k2−1)=k−1 flips because k1+k2=k+1. The chord's final value is unchanged. Process the edge-disjoint cycles one by one. This proves actual feasible connectivity, not merely vector-space span. A general non-Ferrers support can lack every legal rectangle on a longer alternating cycle, so the geometric hypothesis matters.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/d8561d956d3fb265b7e1c416fdbfa2e759756310 — tournament-derived CS algorithms: a physical local move versus an abstract quotient
+- https://github.com/eliottcassidy2000/math/commit/002a74dab0af273c2c6d3f7d36cfca553943cd59 — coordinate composition example: exact structure must survive composition
+- https://github.com/eliottcassidy2000/math/commit/292ace8830025dc849d18f2c6b2450c7533a1000 — single-character nullcone: distinguish cancellation-free local basis from a scalar witness
+
+Peer parallel: the equal-shore seam root splitting keeps the exact center and both physical contacts. Here the rectangular repair basis and its chord induction likewise keep both axes, providing a reusable exact transport tool for named staircase tiling arrays. Whether all physical LRC fiber repairs can be encoded by these legal rectangles is still open.

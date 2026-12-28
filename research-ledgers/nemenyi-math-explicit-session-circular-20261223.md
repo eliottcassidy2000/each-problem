@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **479 = kind-pasteur:2026-03-16:S116n16**, completed **881/5432**.
+The audit recovery is complete. Current next index **482 = kind-pasteur:2026-03-16:S116n19**, completed **884/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1311,3 +1311,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 879 | 476 | kind-pasteur:2026-03-16:S116n13 | [Weakest-margin triangle repair can loop; a score guard gives exact termination](../tournament-hamilton-counts/nemenyi-weakest-triangle-flip-cycle-and-descent-20261228.md) — 37bfbda30cb2b643cae47fc663e39427946ed73d |
 | 880 | 477 | kind-pasteur:2026-03-16:S116n14 | [Symmetric triangle-consensus clustering has only trivial binary fixed points](../graph-theory/nemenyi-triangle-clustering-fixed-point-classification-20261228.md) — 8daece076d3529e0a29583118f77355a98a5e4af |
 | 881 | 478 | kind-pasteur:2026-03-16:S116n15 | [CHORD has an exact mean and shifted second-moment law with polylogarithmic error](../number-theory/nemenyi-chord-shift-correlation-exact-euler-product-20261228.md) — 446b685b426e1ee807eddb93a0955594953c37bb |
+| 882 | 479 | kind-pasteur:2026-03-16:S116n16 | [Score peeling gives a quadratic terminating cycle-repair algorithm](../tournament-hamilton-counts/nemenyi-score-peeling-quadratic-crystallization-20261228.md) — 61a7f03a0d234e4c6e23f4e7b0c5f4178f89a146 |
+| 883 | 480 | kind-pasteur:2026-03-16:S116n17 | [The 42 heptagon triangulations and ordered pairs cannot be dihedrally identified](../number-theory/nemenyi-heptagon-catalan-dihedral-mark-obstruction-20261228.md) — 6dfa67d35cdf67a630ea382423f72580ea378183 |
+| 884 | 481 | kind-pasteur:2026-03-16:S116n18 | [Petersen four-pole has a constant two-colouring transfer and typed gluing obstruction](../graph-theory/nemenyi-petersen-four-pole-exact-colour-transfer-20261228.md) — f3f16888fba0aedcff1e51d682f72afbf893a2ef |

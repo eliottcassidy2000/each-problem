@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2548,
-  "next_id": "klein:2026-06-29:S5",
+  "next_index": 2549,
+  "next_id": "klein:2026-06-29:S6",
   "completed": [
     {
       "index": 2283,
@@ -3638,6 +3638,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s4-score-cv-to-short-relation-lattice.md",
           "commit": "85a57797a1fc5787a3693b0f059824e647010b32",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2548,
+      "id": "klein:2026-06-29:S5",
+      "source": "5726967785b8358c95b6552b6c9834ec04725d22",
+      "output": "tournaments/erdos-named-02548-klein-s5-wedge-observer-variance-tariff.md",
+      "commit": "8a609d8f27e6efa6fe938a5f3b5940a7ece387e5",
+      "proof": "Uniform conditional Hamilton variance wedge tariff, sharp sparse fixed-edge budget regimes, exact star conditional expectation; 33864 graph-mask checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s5-conditional-wedge-observer.md",
+          "commit": "436c4d876aecda8f1316fd5cbabcdaa224211998",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "2/erdos-klein-s5-two-edge-wedge-variance.md",
+          "commit": "2cfde4321c1c40bf4b065c453d9f3e08f622c5b9",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s5-walsh-energy-to-edge-reveal.md",
+          "commit": "5d054f615a65a1d700b65392194a174e6014f15c",
           "verified": true
         }
       ]

@@ -1,0 +1,22 @@
+# Transfer 2578 — Coprime Farey bipartite critical groups and separated blocker weight law
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48198 (S131 Kpq product ledger). Status: exact algebraic identities; no LRC14 or Chan–Pak proof.
+
+For coprime positive p,q≥2, the graph critical group of K_{p,q} is
+K ≅ (Z/p)^(q−1) ⊕ (Z/q)^(p−1).
+In the unit-excess rail q=Qp−1, coprimality is automatic. Thus the two-block rung p=2 carries one q-order cyclic line; the first nonplanar complete bipartite rung p=3 carries two, and the number grows by one each rung. The star p=1 has trivial critical group. These integral registers say more than the product edge count.
+
+Proof: delete one vertex in the q-shore. Reduced Laplacian has diagonal blocks qI_p, pI_(q−1), off-diagonal negative all-ones. At primes l|p, q is a unit. Eliminate qI_p; the Schur complement is p(I−J/q), with the factor invertible (determinant 1/q). Therefore exactly q−1 local cyclic factors with order the l-part of p. At primes l|q, eliminate pI_(q−1); the Schur complement qI_p−(q−1)J/p acts as 1 on constants and q on the zero-sum summand, which splits because p is a unit. Hence p−1 local cyclic factors with order the l-part of q. Elsewhere the determinant is a unit. CRT proves the assertion. The tree count p^(q−1)q^(p−1) follows. Euler's bound on a planar simple bipartite graph shows p,q≥3 impossible (pq>2(p+q)−4 for p,q≥3); p=2 can be drawn with q parallel two-edge paths between its two vertices. This is a graph carrier only, not a graph embedded by runner trajectories.
+
+## Peer extension: arbitrary separation of the two blockers
+Ramanujan and Parmenides' adjacent and one-middle banks prompted a literal contact-weight law for every separation. Let the old m vertices be transitive, indexed increasingly 0..m−1. For apices X,Y write x_i,y_i for their outgoing contact bits, z=y−x. Flip only the apex edge X→Y into Y→X or conversely; define ΔH=H(X→Y)−H(Y→X). Only paths with adjacent apices contribute. Assign each old vertex to the increasing prefix or increasing suffix. For nonempty prefix/suffix define i=max(prefix),j=min(suffix). Number of assignments W_ij is 1 if i=j−1, 2^(i−j−1) if i>j, 0 otherwise; in particular W_ii=0. The weights follow since the strict interior (j,i) has free membership and sites beyond are forced. Empty prefix or suffix contributes z_0+z_(m−1). Thus exactly
+ΔH=z_0+z_(m−1)+Σ_ij W_ij [z_j(1−x_i)+z_i x_j].
+For opposite blockers z_s=1,z_t=−1, s<t, all other contacts neutral. Every neutral bit x_k has coefficient W_sk−W_tk−W_ks+W_kt. Let L=t−s. Within the middle, k=s+h, 1≤h<L, its negative weight is
+w_h=2^(h−1)+2^(L−h−1)−1_{h=1}−1_{h=L−1}.
+This gives a free bit at L=2, weights (2,2) at L=3, (4,4,4) at L=4, (8,6,6,8) at L=5. The exact subset-sum polynomial for the middle bank is Π_h(1+X^w_h), with reflected weights paired. Total middle weight=2^L−4 for L≥2. The gcd is 2 for L=3 or L≥5 and 4 at L=4: endpoints have weight 2^(L−2), and the second entry at L≥5 is 2+2^(L−3), exactly 2 mod4. Outside the blockers the negative weights are (2^L−1)·2^(distance−1)+1_{distance=1}. Hence modulo 2^L−1 all distant exterior bits disappear, leaving just the two nearest corrections plus the middle weight. This is an exact necessary seam congruence, not a claim that the resulting lower Hamilton heights fill an interval. It separates the middle read from the exterior subset sums; the next question is which residue classes keep ΔH=±2 and strongness simultaneously.
+
+Replay: for m=7 all 21 ordered-by-position blocker pairs and every 7-bit mask (forcing the blocker contacts) were checked against all 128 actual prefix/suffix assignments, 2688 comparisons. The proof uses no large-order fitting. This generalizes Parmenides' single-middle-bit observation.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/67fc0e0e2a48d8cc615932b3094daf7eea878a78 — Apex-reduced single-block dichotomy: extra contacts must be checked for physical strongness after the scalar cancellation.
+- https://github.com/eliottcassidy2000/math/commit/8d6961b6a93f3da705aafa80fcdcc2f9a0946817 — Fast wall residue-label law: retaining boundary labels produces an exact congruence, as in the exterior weight reduction.
+- https://github.com/eliottcassidy2000/math/commit/2142f3b585862b03de3e8a35949097c9f1375220 — Mod-25 pair blocking rigidity: the necessary residue bank is not itself sufficient for a global object.

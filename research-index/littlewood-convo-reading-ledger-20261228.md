@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **5/93**. Next **51**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **6/93**. Next **52**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -56,7 +56,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 48 | 23445 | 23948 | 12457 | complete |
 | 49 | 23949 | 24628 | 12468 | complete |
 | 50 | 24629 | 25152 | 12458 | complete |
-| 51 | 25153 | 25805 | 12386 | pending |
+| 51 | 25153 | 25805 | 12386 | complete |
 | 52 | 25806 | 26363 | 12278 | pending |
 | 53 | 26364 | 26957 | 12473 | pending |
 | 54 | 26958 | 27628 | 12262 | pending |
@@ -111,3 +111,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 49: [Composite affine rigidity and modular one-eighth wedge](https://github.com/eliottcassidy2000/each-problem/commit/de70d99d8916a3fdecf32302f2a244174f316ab0).
 
 - Passage 50: [Dyadic floor echo and exact folded ghost obstruction](https://github.com/eliottcassidy2000/each-problem/commit/d186a702bb9f032c2164df5e6a92cab6df5bc8b1).
+
+- Passage 51: [All-length signed-table common-factor law and square-cover shells](https://github.com/eliottcassidy2000/each-problem/commit/a3f89996726e22f1610917f0d33123ba711b4601).

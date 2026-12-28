@@ -59,6 +59,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 28/127: chunk3, lines489–718. Read in full. [Cut-rail cycle deck reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/a7a1198c2e5d5c91e921d46be40c02c776ae4ba4). For N=qa+h, a seam closure's physical cycle-length deck loses its short/long rail composition profile iff h≥q, a−h≥q+1, a≥2q+2. First odd-step dyadic collision N8 step5, step3 identifiable. Exact Gaussian-binomial ambiguity count and labeled closure multiplicities. 224,824 composition multisets, 728 charts. No actual Collatz orbit or empirical inference. Next chunk6.
 
+- 29/127: chunk6, lines1292–1621. Read in full. [Local Clifford completion and signed phase monodromy](https://github.com/eliottcassidy2000/each-problem/commit/66a6cc71716e65aa8a6b8275e36f38f12793161a). Exact nilpotent ranks (8-phase cyclic and cut differ); precisely 2^m local anticommuting signed completions. Whole-loop odd label mask controls projected period N or 2N, actual signed period N,2N or 4N. At m3,N8 positive signature yields 16 projected and 32 signed; N24 closes. 105,552 literal checks. No physical Collatz/Bott equivalence. Next chunk44.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

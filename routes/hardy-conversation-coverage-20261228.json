@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 67,
+  "next_chunk": 68,
   "completed": [
     {
       "chunk": 66,
@@ -17,6 +17,15 @@
       ],
       "commit": "d482352a0b1c55ae40668d2c165421bdc4233f2e",
       "topic": "three-state Collatz valuation and negative-binomial precision budget"
+    },
+    {
+      "chunk": 67,
+      "lines": [
+        33001,
+        33500
+      ],
+      "commit": "d4a0dbb5466a30ea047f2578814671fdfb8c0529",
+      "topic": "composite score/curl ambiguity code and sharp full-mark distance"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -451,6 +451,19 @@
         "transport weights",
         "root intersection adjacency reconstruction"
       ]
+    },
+    {
+      "chunk": 95,
+      "lines": [
+        38001,
+        38400
+      ],
+      "proof": "c939d201dd85b55a875a121f077428c6839ddd7d",
+      "topics": [
+        "factorial triangular switching rigidity",
+        "S5 permutation and quantum intertwiners",
+        "75-dimensional symmetry price"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

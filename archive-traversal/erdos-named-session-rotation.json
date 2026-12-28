@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2546,
-  "next_id": "klein:2026-06-29:S3",
+  "next_index": 2547,
+  "next_id": "klein:2026-06-29:S4",
   "completed": [
     {
       "index": 2283,
@@ -3582,6 +3582,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s2-walsh-level-to-quotient-topology.md",
           "commit": "2371e51d39abb1a26e069a94c688b471fde35624",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2546,
+      "id": "klein:2026-06-29:S3",
+      "source": "71d6bbae1951177f9c9ab9add02e3372f7debfdb",
+      "output": "tournaments/erdos-named-02546-klein-s3-neutral-flip-trace-two-sided-gap.md",
+      "commit": "a5dda241e5153b38ea2373cffa5c56e6f862186f",
+      "proof": "Exact matching lower edge, absolute gap, neutral-loop signed orbit trace with two asymptotic scales; n3..18 checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s3-neutral-orbit-sign.md",
+          "commit": "298bb140316bf53133c0596294ce3942e49e73c2",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "4/erdos-klein-s3-four-over-d-gap.md",
+          "commit": "262c122468c410bfe52b26eb9e96655624601962",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s3-neutral-flip-to-signed-cycle-index.md",
+          "commit": "95fdd84912101e186a8d97f71db0d8f52bde23f6",
           "verified": true
         }
       ]

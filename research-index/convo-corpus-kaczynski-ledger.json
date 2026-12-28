@@ -595,6 +595,20 @@
         "exact first-slope boundary",
         "rate convergence"
       ]
+    },
+    {
+      "chunk": 83,
+      "lines": [
+        33201,
+        33600
+      ],
+      "proof": "137db2502d535e0c2fd27c6841daf8bb666b674e",
+      "topics": [
+        "prime-state comparison boards",
+        "cut-cycle intersections over prime powers",
+        "Smith lift survival",
+        "dual defect"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

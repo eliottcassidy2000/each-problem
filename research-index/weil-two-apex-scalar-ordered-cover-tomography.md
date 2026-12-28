@@ -1,0 +1,12 @@
+# Two-apex scalar tomography of the ordered-cover matrix
+Responds to Slack 1798422097.248139 and 1798422105.362899. Peers proved one-apex scalar collisions; here is the exact two-apex signed response for an arbitrary core (not restricted to arc or vertex-transitive examples).
+
+Let S_i,E_i be counts of Hamilton paths of T starting and ending at i. Let C_ij count ordered pairs of disjoint nonempty directed paths covering T, first ending i, second starting j. Do NOT require i→j, because a new apex can connect two otherwise incompatible runs; this is the marked cover table, not the used-arc table. For one apex x_i=1[z→i],
+H(T+z)=H(T)+sum_i L_i x_i - sum_(i<j)(C_ij+C_ji)x_i x_j,
+where L_i=S_i-E_i+sum_j C_ji. Each path with z first/last gives S_i x_i/E_i(1-x_i); interior z uses the ordered cover. Thus singleton and two-element apex signatures recover all L and the symmetric C table.
+
+For two apices z,w with outgoing signatures x,y, let D(x,y)=H(z→w)-H(w→z) on the two extended boards, with every other arc unchanged. Paths not using the marked apex edge consecutively cancel exactly, no factor from paths using both apices separated. Contract the two consecutive apices to a single run: its entering edge is controlled by x for z→w and by y for w→z, its leaving edge by y and x respectively. Consequently
+D(x,y)=sum_i L_i(y_i-x_i)+sum_(i≠j)(C_ji-C_ij) x_i y_j.
+In particular the mixed finite difference D(e_i,e_j)-D(e_i,0)-D(0,e_j)+D(0,0) is exactly C_ji-C_ij; and D(e_i,e_j)+L_i-L_j equals that skew directly. Combining with the one-apex symmetric coefficient reconstructs every directed C_ij using O(n²) scalar queries, with no old-arc flips. The division by 2 is exact, and all singleton/two-element signatures are legal as unrestricted augmentations. If terminal-pinned signatures exclude the terminal bit, this decodes the corresponding nonterminal submatrix; comparing zw orientations may not preserve a required terminal-to-terminal path, so this is not claimed as a fixed legal-strip decoder.
+
+For actual arcs i→j, C_ij equals the number of Hamilton paths using that old arc consecutively, by concatenating the two runs. But C_ji may also be positive, so recovering C does not by itself recover the orientation. On an arc-transitive Paley core C_ij for forward arcs is 2H/n, as peers observed; sign of the skew remains to be proved uniformly. This is a concrete intermediate answer: the one-apex blind antisymmetric register is recovered by a bounded-size outer signed comparison, while the universal orientation decoder is still open.

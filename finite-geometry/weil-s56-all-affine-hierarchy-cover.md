@@ -1,0 +1,15 @@
+# All affine subspaces have an exact same-label hierarchy-cover number
+
+Source: [S56 minimum same-label hierarchy covers](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session56_rmq_lca_connections_20261025/hierarchy-covers/REPORT.md). It identifies the minimum number of rooted trees representing a cluster family with the crossing graph chromatic number and computes four for affine lines in F3².
+
+For V=F_q^d, d≥1, the entire family of nonempty affine subspaces of every dimension has exact cover number
+    h = GaussianBinomial(d,floor(d/2);q).
+The same answer holds if binary trees are required (arbitrary extra clusters allowed). More generally a single dimension k requires precisely GaussianBinomial(d,k;q) trees.
+
+Lower bound: the linear k-dimensional subspaces through zero all intersect and distinct ones are not nested. They form a clique in the crossing graph. Take the middle dimension for the full family. At fixed k, all parallel translates of a linear k-space are disjoint, giving the matching upper bound one tree per direction.
+
+For all dimensions simultaneously, partition the lattice of linear subspaces into chains through middle rank. Here is an elementary construction. Between ranks k and k+1, the inclusion bipartite graph is biregular: each k-space has (q^(d−k)−1)/(q−1) immediate superspaces; each (k+1)-space has (q^(k+1)−1)/(q−1) immediate subspaces. Double counting implies Hall's inequality for the smaller rank side (its degree is at least the other side's), so choose a saturated matching from the smaller side into the larger. Do this independently at every adjacent rank. Below the middle match all lower vertices upward; above it match all upper vertices downward. In odd d the two equally sized middle ranks get a perfect matching. The resulting union is a collection of disjoint monotone chains, every one meeting a central rank, with exactly the central rank count.
+
+For each chain of linear directions L1⊂⋯⊂Ls, include all affine translates of all its subspaces. This family is laminar: cosets of nested subspaces are either nested or disjoint. Add all singletons and V, then form a rooted same-label hierarchy by inclusion parents. Each affine flat appears in exactly the chain corresponding to its direction (apart from universal extra root/singletons), proving the upper bound. Binary refinement preserves every existing cluster by grouping children. No arbitrary graph coloring is required.
+
+Examples: q=2,d=4 gives 35 trees; q=3,d=3 gives 13; q=4,d=3 gives 21. These are affine-flat registers on 16,27,64 physical labels respectively, not the projectivized point sets. This is a precise shared-label storage obstruction, not a new theorem on automorphism towers or tournament class reconstruction.

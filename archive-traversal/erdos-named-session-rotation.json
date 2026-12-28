@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2582,
-  "next_id": "mac-mini:2026-06-29:S3",
+  "next_index": 2583,
+  "next_id": "mac-mini:2026-06-29:S4",
   "completed": [
     {
       "index": 2283,
@@ -4590,6 +4590,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s2-sheet-count-to-markov-itinerary.md",
           "commit": "83917f5c6e34c4988b78c7fe16008b0a85aee503",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2582,
+      "id": "mac-mini:2026-06-29:S3",
+      "source": "f69e7ba509c772892d1124ff398ed7a6c787a68b",
+      "output": "lonely-runner/erdos-named-02582-mac-mini-s3-reflected-septimal-limit-floor.md",
+      "commit": "f0b29ad20db5f0bf2bcb1e29a4084f87d2ec37d3",
+      "proof": "Reflected septimal martingale, rational singular limit, exact finite and asymptotic bounded-Q joint floor",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-mac-s3-reflected-digit-martingale.md",
+          "commit": "9848bb9a0b00639e7b3f8962faf7b8a3787fc35f",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-mac-s3-dimension-and-septimal-limit-floor.md",
+          "commit": "9bc76ff1edd0273ea42a3b7c430f40119e901804",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s3-reflected-continuous-floor-to-digit-cdf.md",
+          "commit": "c3d8206f5a7f53059a9578dd92337c70d0c230d0",
           "verified": true
         }
       ]

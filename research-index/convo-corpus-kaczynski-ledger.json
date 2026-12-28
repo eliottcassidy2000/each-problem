@@ -623,6 +623,20 @@
         "individual gap loci",
         "restricted atom coverage"
       ]
+    },
+    {
+      "chunk": 64,
+      "lines": [
+        25601,
+        26000
+      ],
+      "proof": "b0990768afe77fe2cc4610c25bb1b1cb7964b4f8",
+      "topics": [
+        "fruit reciprocal triangle",
+        "prime-power perimeter prohibition",
+        "two-active-parent structure",
+        "perimeter factorization"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -765,9 +765,20 @@
       "path": "graph-theory/shannon-convo-023-petersen-cayley-equivariance-defect.md",
       "finding": "Petersen vs K4×K5 tree S4-actions differ at every nonidentity permutation; exact maximal equivariant partial match1948/2000, unique minimum free mark24.",
       "status": "proved by exact finite orbit census and group-action fixed-point argument"
+    },
+    {
+      "chunk": 16,
+      "range": [
+        5549,
+        5997
+      ],
+      "commit": "170bff9b516f530aee2831ffb21897a92b7277c4",
+      "path": "graph-theory/shannon-convo-016-fano-minimal-equivariant-mark.md",
+      "finding": "Fano point/line actions rationally equal but different order-four Brauer quotient; unique minimal common mark of size8 repairs set and integral permutation module, no direct-sum repair.",
+      "status": "proved group-action and modular lower bound"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 16
+  "next_chunk": 89
 }

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **482 = kind-pasteur:2026-03-16:S116n19**, completed **884/5432**.
+The audit recovery is complete. Current next index **485 = kind-pasteur:2026-03-16:S116n22**, completed **887/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1314,3 +1314,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 882 | 479 | kind-pasteur:2026-03-16:S116n16 | [Score peeling gives a quadratic terminating cycle-repair algorithm](../tournament-hamilton-counts/nemenyi-score-peeling-quadratic-crystallization-20261228.md) — 61a7f03a0d234e4c6e23f4e7b0c5f4178f89a146 |
 | 883 | 480 | kind-pasteur:2026-03-16:S116n17 | [The 42 heptagon triangulations and ordered pairs cannot be dihedrally identified](../number-theory/nemenyi-heptagon-catalan-dihedral-mark-obstruction-20261228.md) — 6dfa67d35cdf67a630ea382423f72580ea378183 |
 | 884 | 481 | kind-pasteur:2026-03-16:S116n18 | [Petersen four-pole has a constant two-colouring transfer and typed gluing obstruction](../graph-theory/nemenyi-petersen-four-pole-exact-colour-transfer-20261228.md) — f3f16888fba0aedcff1e51d682f72afbf893a2ef |
+| 885 | 482 | kind-pasteur:2026-03-16:S116n19 | [The cubic Fano locus has four normal conditions, not five](../algebraic-geometry/nemenyi-cubic-fano-line-four-conditions-20261228.md) — e7acceea4fed0a9538a8eeb22fd629e2d756e82c |
+| 886 | 483 | kind-pasteur:2026-03-16:S116n20 | [Global Eisenstein norm and primitive multiplicity separate the two Fermat norm sheets](../number-theory/nemenyi-eisenstein-global-norm-and-primitive-fermat-obstruction-20261228.md) — 6431c1488706d53b06eced9b8efda99c4f1f5c61 |
+| 887 | 484 | kind-pasteur:2026-03-16:S116n21 | [Cubic 2-, 3-, and 4-flow obstructions are physically distinct](../graph-theory/nemenyi-cubic-flow-2-3-4-counts-20261228.md) — c39b3b4105834096655897795bacc9eb54e71d5c |

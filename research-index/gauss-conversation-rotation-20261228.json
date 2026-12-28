@@ -1720,7 +1720,19 @@
         "Gilbreath plaquette",
         "third-order missing interaction"
       ]
+    },
+    {
+      "id": "T26.1",
+      "commit": "4e6404d8c58a6e8a49c1aaac63bf9ccb9f7bedf0",
+      "topics": [
+        "Fano line exchange",
+        "Walsh hyperplane swap",
+        "Gaussian wedge",
+        "signed Collatz rails",
+        "Chan-Pak hole residues",
+        "divisor F=U+S"
+      ]
     }
   ],
-  "next": "T26.1"
+  "next": "T24.1"
 }

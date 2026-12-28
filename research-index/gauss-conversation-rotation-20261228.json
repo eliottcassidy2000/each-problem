@@ -1602,7 +1602,19 @@
         "Berggren slopes and elliptic family",
         "Pollock and Fermat geometric targets"
       ]
+    },
+    {
+      "id": "T15.1",
+      "commit": "8fe4e06129c1c2ca7b7403e32672868fefdbf5d1",
+      "topics": [
+        "Petersen binary critical factor",
+        "symplectic spread",
+        "tournament metagraph quotient",
+        "Fibonacci triangular counts",
+        "Moore55 spectral deformation",
+        "Chan–Pak"
+      ]
     }
   ],
-  "next": "T15.1"
+  "next": "T01.1"
 }

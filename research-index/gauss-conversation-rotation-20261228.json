@@ -1754,7 +1754,18 @@
         "Petersen spoke marked rigidity",
         "prime phase and Heisenberg registers"
       ]
+    },
+    {
+      "id": "T21.2",
+      "commit": "60746516ec91f7ee4da1b10f46a95eb7e11799c9",
+      "topics": [
+        "octal Legendre CRT rails",
+        "ghost reflection",
+        "Fermat common-factor transitions",
+        "fourth-power staircase smoothness",
+        "all-integer dyadic fruit classification"
+      ]
     }
   ],
-  "next": "T21.2"
+  "next": "T13.3"
 }

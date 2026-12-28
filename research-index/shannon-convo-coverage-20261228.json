@@ -853,9 +853,20 @@
       "path": "chan-pak/shannon-convo-073-complete-joint-apex-sensitivity-atlas.md",
       "finding": "Exact two-coordinate apex sensitivity atlas with binary inverse and one-bit fibers; all strong gap-two affected sums and exact 3s hidden Hamilton-center difference.",
       "status": "full segment read; proved marked physical sensitivity theorem, not unrestricted count coverage"
+    },
+    {
+      "chunk": 63,
+      "range": [
+        27081,
+        27644
+      ],
+      "commit": "16e12dac6ef2c1fabe123ebc79c18013f91ecb13",
+      "path": "number-theory/shannon-convo-063-complete-cubic-floor-square-norm-pell-fold.md",
+      "finding": "Complete square-norm count: one primitive hit exactly for split prime p≡±1 mod12; composite product formula via real-quadratic Pell fold, exact correction filter and F5 certificate.",
+      "status": "full segment read; elementary norm theorem proved, not all composite floor hits or Fermat cutoff"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 63
+  "next_chunk": 106
 }

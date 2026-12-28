@@ -1447,3 +1447,9 @@ Direct supplement: [disconnected signed Walsh motifs converge to Wick products](
 - **210/5415 contiguous** · index4855 · kind-pasteur July23 S131 · [explicit softmax runner error](https://github.com/eliottcassidy2000/each-problem/commit/37e87e10dbe258927aa4e4341dd8be66ebea94b0).
 
 Direct supplement [two simultaneous literal sign-bank covariance steering](https://github.com/eliottcassidy2000/each-problem/commit/d5ec8d5126447c4960db8a2a0840badda3a6a96b). Next index4856. No unrestricted LRC proof or classification of all pair sign laws.
+
+- **211/5415 contiguous** · index4856 · kind-pasteur July23 S132 · [explicit positive Jackson kernel](https://github.com/eliottcassidy2000/each-problem/commit/b1b7d6badd481353978936ef7a5442f5fa0b41d6).
+- **212/5415 contiguous** · index4857 · kind-pasteur July23 S133 · [finite-height gap separation](https://github.com/eliottcassidy2000/each-problem/commit/bd401ad377919af763507601197de04ef63d5fac).
+- **213/5415 contiguous** · index4858 · kind-pasteur July23 S134 · [Farey proof of Kravitz family, corrected buffer inference](https://github.com/eliottcassidy2000/each-problem/commit/42a1d729dbcb11f22fea5f489d93575bb043c737).
+
+Direct supplement [exchangeable literal sign-bank parity boundary](https://github.com/eliottcassidy2000/each-problem/commit/982d022d153127552829415b600c7abfeb0ef505). Next index4859. No unrestricted LRC proof or general covariance classification beyond the stated slice.

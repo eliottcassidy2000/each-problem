@@ -1732,7 +1732,18 @@
         "Chan-Pak hole residues",
         "divisor F=U+S"
       ]
+    },
+    {
+      "id": "T24.1",
+      "commit": "7f7fbced5892c7d74be045fa47c9da4c210d4207",
+      "topics": [
+        "Pollock planar norm reduction",
+        "dyadic tetrahedral correction",
+        "FCC BCC duality",
+        "Gaussian Fermat circle equivalence",
+        "Zsigmondy primitive divisor"
+      ]
     }
   ],
-  "next": "T24.1"
+  "next": "T14.5"
 }

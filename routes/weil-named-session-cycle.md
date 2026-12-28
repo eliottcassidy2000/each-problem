@@ -1724,3 +1724,10 @@ Next index4985. Scope: stronger list-extension lower bound, reflection residue o
 - **342/5415 contiguous** · index4987 · Kind-pasteur Oct18 S1 · [Derived fat-point H2 exact first weight](https://github.com/eliottcassidy2000/each-problem/commit/0b70d484c243e744165ebc09109ea9026e763d72).
 
 Next index4988. Scope: normalized versus raw energy, physical first-hit speed envelope, all-N>=3 Koszul H2 onset; no uniform raw energy or classical freeness assertion.
+
+
+- **343/5415 contiguous** · index4988 · Kind-pasteur Oct18 S2 · [Lucas-block exact local lift tariff](https://github.com/eliottcassidy2000/each-problem/commit/c1cc9cbb1991154c855ab9d8c0edf3459f460751).
+- **344/5415 contiguous** · index4989 · Opus Oct18 S43 · [Unmarked supercharge symmetry obstruction](https://github.com/eliottcassidy2000/each-problem/commit/843e12abe50a11255cc23bc4ed7e2853e0770b89).
+- **345/5415 contiguous** · index4990 · Opus Oct18 S44 · [Conic graph elliptic length-three count and diameter](https://github.com/eliottcassidy2000/each-problem/commit/819f55869caebc9e7b414d8b332c46a86a4fe0f5).
+
+Next index4991. Scope: local detector density, finite equivariant complex obstruction, conic diameter no Hamilton claim.

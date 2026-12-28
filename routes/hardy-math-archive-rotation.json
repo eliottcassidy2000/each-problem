@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 311,
+  "next_index": 312,
   "completed": [
     {
       "index": 5227,
@@ -2991,6 +2991,12 @@
       "id": "kind-pasteur:2026-03-14:S109c",
       "commit": "c19626833ad69d4d3530d7a2076d91d0cdf6e26f",
       "path": "research/hardy-s109c-exact-quarter-tv-cutoff.md"
+    },
+    {
+      "index": 311,
+      "id": "kind-pasteur:2026-03-14:S110",
+      "commit": "a96005ede7a7b06cfda457b17715adc190e6db4b",
+      "path": "research/hardy-s110-walsh-deletion-component-register.md"
     }
   ],
   "initial_manifest": {

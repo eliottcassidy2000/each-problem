@@ -3103,10 +3103,18 @@
       "output": "tournaments/shannon-transfer-387-s24-colored-cut-telescoping.md",
       "commit": "731c2982d5df5b6fb96d9e9bacbc6a560d53da5c",
       "proof": "All-order literal cut telescope extends the S24 root and Sigma identities to arbitrary symmetric connector; sharp unrestricted rectangular channel-rank budget."
+    },
+    {
+      "index": 80,
+      "raw_index": 81,
+      "id": "opus:2026-03-06:S25",
+      "output": "tournaments/shannon-transfer-388-s25-converse-orbit-transfer-spectrum.md",
+      "commit": "7f8dbc55b2d3f53c7a41087bf60812a2a1c444f7",
+      "proof": "Converse-pair antisymmetry gives exact orbit dimension, all-order scalar Abelian Cayley transfer, paired nonzero spectrum of odd self-converse off-diagonal transfer; finite regular order-seven checks."
     }
   ],
-  "next_index": 80,
-  "next_id": "opus:2026-03-06:S25",
+  "next_index": 81,
+  "next_id": "opus:2026-03-06:S26",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3135,6 +3143,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 81,
+  "raw_next_index": 82,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

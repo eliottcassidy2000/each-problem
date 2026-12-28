@@ -1614,7 +1614,17 @@
         "Moore55 spectral deformation",
         "Chan–Pak"
       ]
+    },
+    {
+      "id": "T01.1",
+      "commit": "73283b0f4af09a20bf209787101ee490c368d436",
+      "topics": [
+        "alternating orientations",
+        "delayed feedback",
+        "Schur stability",
+        "oscillation"
+      ]
     }
   ],
-  "next": "T01.1"
+  "next": "T09.3"
 }

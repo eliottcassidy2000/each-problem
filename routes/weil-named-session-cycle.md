@@ -1906,3 +1906,10 @@ Next index5063. Scope: exact invariant-complex torsion, Jacobi clock rigidity, a
 - **420/5415 contiguous** · index5065 · opus Oct26 S60 · [Perfect-number single-prime row exponents](https://github.com/eliottcassidy2000/each-problem/commit/8a0d724c0393c24365d591e24cf24e6fcafa7b50).
 
 Next index5066. Scope: actual affine mirror cycle strata, literal module-partition repair, and a complete exponent reduction for one aliquot source shape; no general Fermat completeness, unlabelled metagraph rigidity or perfect-hermit classification.
+
+
+- **421/5415 contiguous** · index5066 · opus Oct26 S61 · [Two-ray mixed-address asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/da0bc0664d32ad4beeba056cb2fd95949a96745c).
+- **422/5415 contiguous** · index5067 · opus Oct26 S62 · [Complete quadratic circulant-pattern classification](https://github.com/eliottcassidy2000/each-problem/commit/8a289a35ecc5a1b67600748b6fe7ff4c1476b909).
+- **423/5415 contiguous** · index5068 · Oct26 S64 · [Full arbitrary-node Vandermonde trie Smith profile](https://github.com/eliottcassidy2000/each-problem/commit/ee7e16315369ceac0bcc37f33ddaa457fd45cbf4).
+
+Next index5069. Scope: literal arithmetic address asymptotic, all unit-leading quadratic clocks including order 9, full polynomial evaluation lattice invariants. S61 also confirms the S60 row-source theorem was inherited, with a stronger all-exponent proof. Independent [Mersenne joins in every exponent progression](https://github.com/eliottcassidy2000/each-problem/commit/30f2ea973b521abdbc84d0b70687e5a4a6a6eab7) is a peer extension, not counted as an archive transfer.

@@ -776,9 +776,20 @@
       "path": "graph-theory/shannon-convo-016-fano-minimal-equivariant-mark.md",
       "finding": "Fano point/line actions rationally equal but different order-four Brauer quotient; unique minimal common mark of size8 repairs set and integral permutation module, no direct-sum repair.",
       "status": "proved group-action and modular lower bound"
+    },
+    {
+      "chunk": 89,
+      "range": [
+        38833,
+        39208
+      ],
+      "commit": "b6467c270cb7f34ee6f5632c15ea51b98015dd2f",
+      "path": "graph-theory/shannon-convo-089-pair-deletion-boundary-green-compiler.md",
+      "finding": "Exact marked Green matrix from single and pair deletions; path-to-star comparison reverses under named attachment.",
+      "status": "full segment read; proved finite positive graph specialization, not arithmetic cohomology"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 89
+  "next_chunk": 58
 }

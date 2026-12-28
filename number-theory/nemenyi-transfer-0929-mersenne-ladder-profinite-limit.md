@@ -1,0 +1,13 @@
+# Transfer 929 — the Mersenne dimension ladder has a universal modular clock
+
+Source [opus:2026-03-16:S90bd](https://github.com/eliottcassidy2000/math/commit/f87458af6eb52145970dd49ec9382618dae3e78c) distinguishes doubling dimension from k→2^k−1. Define a_0=2,a_{j+1}=2^{a_j}−1.
+
+**Theorem A.** For every j>i≥0, a_j≡1 mod a_i. Therefore all distinct rungs are pairwise coprime, and a_j−1 is divisible by the product of all earlier rungs. This is an exact Fermat-like recurrence relation on the full Mersenne ladder, regardless of whether any future rung is composite.
+
+Proof. Every a_j for j≥1 is odd. For i≥1, ord_{a_i}(2)=a_{i−1}, since a_i=2^{a_{i−1}}−1 and no smaller positive power of 2 minus 1 reaches a_i. Suppose all earlier relations hold up to j. For 1≤i≤j, a_j≡1 mod a_{i−1}. Then 2^{a_j}−1≡1 mod a_i. Together with parity, this proves induction. Pairwise coprimality and product divisibility follow, with no primality assumption.
+
+**Theorem B.** For *any* integer start b_0≥2 and b_{j+1}=2^{b_j}−1, and for every modulus m≥1, b_j mod m is eventually constant, with the same eventual residue for all such starts. Thus the tower converges to a single point in the profinite integers. Compute its residue recursively: on 2^a it is −1; on odd d>1 it is 2^{r}−1 mod d where r is the universal stabilized residue mod ord_d(2); glue by CRT. This does not mean the ordinary integer tower converges.
+
+Proof by strong induction on modulus. All sequences grow without bound since 2^b−1>b for b≥2, hence modulo any 2^a eventually −1. For odd d>1 the exponent order ord_d(2)≤φ(d)<d. By induction b_j stabilizes to a start-independent residue modulo this smaller order, forcing b_{j+1} to stabilize modulo d. For mixed m use its coprime prime-to-two and two-power parts, both smaller. This proves existence, universality and algorithm. For an optional uniform index bound, put L=ceil(log₂ m). Each recursive odd part drops by at least a factor 2 upon passing to the odd part of its order, since φ(d) is even for d>1 and its odd part ≤φ(d)/2 (or divides φ(d)/2 if the order is already odd). There are at most L such recursive steps. Every intermediate power 2^a has a≤L, and b_j≥j+2, so after at most L steps all these even parts have stabilized. Back propagation takes at most another L steps. Hence by 2L+1 all residues are stable, uniformly over starts ≥2.
+
+Theorem A checked on the five explicitly formable initial rungs 2,3,7,127,2^127−1, using exact integer products; later rungs need not be constructed. This extends the peer signed-table retention/reappearance distinction to a tower with a literal stable residue. The Catalan–Mersenne conjecture and exactly-five Fermat primes remain unresolved; modular stability and coprimality do not force primality.

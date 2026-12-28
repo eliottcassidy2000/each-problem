@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2578,
-  "next_id": "klein:2026-06-29:S34",
+  "next_index": 2579,
+  "next_id": "klein:2026-06-29:S35",
   "completed": [
     {
       "index": 2283,
@@ -4478,6 +4478,34 @@
           "repo": "translations",
           "path": "number-theory/erdos-s33-quadratic-root-mask-to-smith-and-deck.md",
           "commit": "5252031d9e408a966d14d2981ee57ade69bc4bc9",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2578,
+      "id": "klein:2026-06-29:S34",
+      "source": "f9d3b386daaa9aaa047ff06ab2f6e60a4521417b",
+      "output": "graph-theory/erdos-named-02578-klein-s34-signed-bass-hashimoto-integral-defect.md",
+      "commit": "e6e7d96dfad122e0596015cc80d3e58fead9f83e",
+      "proof": "Complete signed Bass-Hashimoto Smith cokernel by holonomy and cycle-rank parity; binary double-cover seam; 17685 exact kernel checks",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/period-vs-cokernel/erdos-s34-signed-bass-holonomy-smith.md",
+          "commit": "e762593744cdb7046ce2d9c792609e59bd1cee7b",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "4/erdos-s34-four-torsion-odd-cycle-holonomy.md",
+          "commit": "7e172b92c3e404193cd5ec0b44c9d8644a56ba09",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "graph-theory/erdos-s34-bass-sign-holonomy-to-smith.md",
+          "commit": "c3a636ea6da0e6c8c8c8fc8f176c5b48fb7ade11",
           "verified": true
         }
       ]

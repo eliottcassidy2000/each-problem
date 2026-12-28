@@ -1590,7 +1590,19 @@
         "conditional Chan-Pak count-axis",
         "absolute geometry flag comparison"
       ]
+    },
+    {
+      "id": "T24.4",
+      "commit": "7b1ced1fbd64e6a1765f8f4dda280a86c2fe0a92",
+      "topics": [
+        "quadratic-character cover criterion",
+        "three quadratic norm shells",
+        "joint odd-prime multiplicity support",
+        "Legendre and Andrica boundary",
+        "Berggren slopes and elliptic family",
+        "Pollock and Fermat geometric targets"
+      ]
     }
   ],
-  "next": "T24.4"
+  "next": "T15.1"
 }

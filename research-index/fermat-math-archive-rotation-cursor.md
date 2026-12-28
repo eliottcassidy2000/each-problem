@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1051/7425**. Next expanded **6987**, base 2285 fermat_ghost_meetings_moore57_20261206. Wrap at 7424→0 until 5936.
+Completed **1056/7425**. Next expanded **6992**, base 2290 log_kernel_midpoint_holonomy_20261206. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1130,3 +1130,9 @@ Completed **1051/7425**. Next expanded **6987**, base 2285 fermat_ghost_meetings
 |S6984|base 2282|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/83ef886bc152a092c832130e9a369c7de5e212b2)|
 |S6985|base 2283|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/d9e8925aba1ca5b8af5440b07b513b4e1b453122)|
 |S6986|base 2284|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/007826140d52a7013a311d16f5dfd46af8f90ca3)|
+
+|S6987|base 2285|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/35bf08f07a05dfcfe9e3ff7c89a28c193f3c0198)|
+|S6988|base 2286|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/d1ba38d2c3b05bf16c2532ae1fdf0e7f9153576d)|
+|S6989|base 2287|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/e34666c272ccaa1b443495bcc676e99dcc1fd181)|
+|S6990|base 2288|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/d8e792c892ea4a13f6380270d70d2337ddc4a000)|
+|S6991|base 2289|[transfer](https://github.com/eliottcassidy2000/each-problem/commit/70c76fc49a29fea14da70d0a5fc61d5fb8ef4fbf)|

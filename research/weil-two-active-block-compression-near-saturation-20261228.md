@@ -1,0 +1,12 @@
+# Two-bit block compression near saturation: sharp linear read budgets
+
+Extend [Session 87 block compression](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session87_four_vertices_enumeration_20261028/README.md). The source consists of vectors in (F_2^2)^r with at most t nonzero two-bit blocks; want a binary linear read map injective on the promised source. This is precisely kernel minimum block weight ≥2t+1, because any vector of block weight ≤2t is the sum of two vectors of weight≤t (split its support). Let K be the kernel, dimension k. The read rank is 2r−k.
+
+## Two exact near-saturation families
+For r=2t+1, each nonzero kernel word must occupy all blocks. Projection to any one block is injective, so k≤2. The repeated-block kernel {(x,...,x):x∈F_2²} attains k=2, giving exact minimum read rank 2r−2.
+
+For r=2t+2, every nonzero kernel word may vanish in at most one block. Hence projection to any pair of blocks is injective, k≤4. Consider the coordinate maps K→F_2². Their kernels have dimension at least k−2 and must pairwise intersect only in zero. For k=4, each contains at least three nonzero elements; the 15 nonzero kernel vectors permit r≤5. Conversely a full line spread of F_4² has five 2-dimensional binary subspaces meeting pairwise in zero. Use any r≤5 of these as coordinate kernels of surjections to F_2², embed K by the combined map, and achieve k=4 (r≥2 ensures injection). For k=3 the coordinate kernels contain at least one nonzero vector each, so r≤7. Conversely any r≤7 distinct one-dimensional subspaces in F_2³ are valid coordinate kernels, achieving k=3, with r≥2 as before. For r≥8 neither k=3 nor k=4 is possible, and the repeated-block kernel attains k=2. Consequently r=2t+2 has exact minimum read rank 2r−4 for r≤5, 2r−3 for 6≤r≤7, and 2r−2 for r≥8.
+
+In particular two-active-block sources require exactly 8 bits at r=5 and 9 at r=6. Their cardinalities 106 (=1+15+90) and 154 (=1+18+135) give only the smaller information lower bounds 7 and 8. The linear restriction really costs an extra bit, rather than a weak count estimate. The criterion does not constrain nonlinear encoders, whose optimal fixed-length bit count is the ceiling of log₂ of the source size.
+
+With arbitrary b-bit blocks, at r=2t+2 the same reasoning gives k≤2b and r(2^{k-b}−1)≤2^k−1 for k>b. The extreme k=2b is attained iff r≤2^b+1, via a spread in F_(2^b)^2. This is a restricted alphabet theorem, not a class-generation or prime-supply claim.

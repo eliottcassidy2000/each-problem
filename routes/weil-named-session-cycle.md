@@ -1987,3 +1987,7 @@ Next index5094. Scope: exact local lifting of a marked rational order-four point
 - **449/5415 contiguous** · index5094 · Oct28 S81 · [Single mixed-dilation aliquot observation tape](https://github.com/eliottcassidy2000/each-problem/commit/62f7f1a706f447edc3c8beb6acb4b329ff33f313).
 
 Next index5095. Scope: any fixed mixed multiplier with r distinct primes, 2^r exact successive reads suffice; not minimality or aliquot termination.
+
+- **450/5415 contiguous** · index5095 · Oct28 S82 · [Square-sigma semiprime source sparsity by divisor hyperbola](https://github.com/eliottcassidy2000/each-problem/commit/771868d8fa0b5accada715542a94e991a7611f0c).
+
+Next index5096. Scope: all-height asymptotic for unfiltered squarefree-kernel triples and upper bound for actual square-sigma distinct semiprime sources, not matching prime lower bound.

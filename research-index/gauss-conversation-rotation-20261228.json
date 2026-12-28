@@ -1776,7 +1776,18 @@
         "Rule90 plaquettes",
         "quaternion overlap and tetrahedral affine symmetry"
       ]
+    },
+    {
+      "id": "T25.1",
+      "commit": "647f67a7cdc3a46836f9cf6cc75c5cc9115ec102",
+      "topics": [
+        "32 exchange stabilizer boundary",
+        "Gaussian dihedral orbit decomposition",
+        "complementary Burnside parity prime-power test",
+        "weighted Legendre square-shell contamination",
+        "prime census"
+      ]
     }
   ],
-  "next": "T25.1"
+  "next": "T23.1"
 }

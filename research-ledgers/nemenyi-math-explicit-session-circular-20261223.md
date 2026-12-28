@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **464 = kind-pasteur:2026-03-16:S116n**, completed **866/5432**.
+The audit recovery is complete. Current next index **467 = kind-pasteur:2026-03-16:S116n4**, completed **869/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1296,3 +1296,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 864 | 461 | kind-pasteur:2026-03-16:S116m13 | [Hamilton-count membership has a finite strong-core certificate](../chan-pak/nemenyi-hamilton-membership-finite-strong-core-bound-20261228.md) — 0dc3126c15ddaa4f6ef88de29340272dbc9d6ebb |
 | 865 | 462 | kind-pasteur:2026-03-16:S116m14 | [Exact Mersenne and Fermat intersections of the cyclotomic map](../number-theory/nemenyi-sylvester-binary-intersections-nagell-20261228.md) — 5e360593385d25f2d33ba8ec5a1750d153559598 |
 | 866 | 463 | kind-pasteur:2026-03-16:S116m15 | [The 42 to 43 step has a sharp second four-reciprocal rung](../number-theory/nemenyi-four-reciprocal-hurwitz-two-rungs-20261228.md) — 588a55983bd7bd016cf20f35086e70d4706e4e62 |
+| 867 | 464 | kind-pasteur:2026-03-16:S116n | [Exact named triangle diagnostics force quadratic comparison cost](../tournament-hamilton-counts/nemenyi-full-cycle-diagnostic-query-lower-bound-20261228.md) — 7f71e6f0d18abc5c94143674bd8b41ac03d6fd96 |
+| 868 | 465 | kind-pasteur:2026-03-16:S116n2 | [No Fermat number beyond three divides the dyadic Lucas product](../number-theory/nemenyi-fermat-divisibility-dyadic-lucas-ladder-20261228.md) — c2568f202a90319696a4a0ba3d0fce8410e899d3 |
+| 869 | 466 | kind-pasteur:2026-03-16:S116n3 | [Every odd residue at every 42-smooth modulus is a Hamilton count](../chan-pak/nemenyi-42-smooth-modular-surjectivity-20261228.md) — 8dd8f372e1a05a61a4306b2fe1ec5c9ab687fbfc |

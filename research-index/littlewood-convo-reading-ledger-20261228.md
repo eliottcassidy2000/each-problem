@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **41/93**. Next **87**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **42/93**. Next **88**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -92,7 +92,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 84 | 42816 | 43454 | 12483 | [Two-root Moore pentagon transport](https://github.com/eliottcassidy2000/each-problem/commit/85e1c6c2c12a0cbb3b7e5a96ec9899205246252a) |
 | 85 | 43455 | 44101 | 12480 | [Rounded eighth-turn attractor](https://github.com/eliottcassidy2000/each-problem/commit/53d972909d33d9beb05e4e4012f510cd21f7cf39) |
 | 86 | 44102 | 44614 | 12430 | [Aliquot reflection and ternary clock](https://github.com/eliottcassidy2000/each-problem/commit/8e9dd62569b6a2b1b7404e59c737387a9d01f415) |
-| 87 | 44615 | 45114 | 12440 | pending |
+| 87 | 44615 | 45114 | 12440 | [Relative clock crossing tariff](https://github.com/eliottcassidy2000/each-problem/commit/d13cc4778bafcf123a978ee66a69b71dbd7057dd) |
 | 88 | 45115 | 45715 | 12492 | pending |
 | 89 | 45716 | 46154 | 12055 | pending |
 | 90 | 46155 | 46623 | 12456 | pending |

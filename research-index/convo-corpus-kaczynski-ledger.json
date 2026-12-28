@@ -542,6 +542,19 @@
         "star asymptotic Euler factors",
         "negative endpoint arithmetic covariance"
       ]
+    },
+    {
+      "chunk": 9,
+      "lines": [
+        3601,
+        4000
+      ],
+      "proof": "06f3737de0e31554bbd28a40182be84d43a4341c",
+      "topics": [
+        "telescoping reciprocal occupancy",
+        "density-prescribed entropy fibers",
+        "tail clock Tauberian equivalence"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

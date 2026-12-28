@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2551,
+  "next_index": 2552,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3722,6 +3722,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-paley-equilateral-faces-to-normalized-tori.md",
           "commit": "c1ebcd219110a31c9fb050cc0d933a833d134ad0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2551,
+      "id": "klein:2026-06-29:S7b",
+      "source": "c30444dae4b49344fdff210470a4a9fefbe1541c",
+      "output": "lonely-runner/erdos-named-02551-klein-s7b-cyclic-sheet-cross-spectrum.md",
+      "commit": "7b6411372f276ed6c06583af045f3d0ecac46e25",
+      "proof": "Exact cyclic sheet cross-kernel spectrum, determinant, full rank and uniform scale-sensitive bound; 7476 integer histogram bins.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-cyclic-sheet-cross-spectrum-transitivity.md",
+          "commit": "2e5cbee5359ee7803491f0b81701646df0b4d780",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-s7b-seven-sheet-negative-cross-modes.md",
+          "commit": "db034e65ceccdff1a83d450910acf7507635e9d5",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s7b-sheet-transition-to-marked-spectrum.md",
+          "commit": "88aba2a82897743b775d1952d0460f6c19307ad1",
           "verified": true
         }
       ]

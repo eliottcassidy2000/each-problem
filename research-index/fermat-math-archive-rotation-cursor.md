@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **996/7425**. Next expanded **6932**, base 2230 moore_56_consecutive_and_fixed_switches_20261205. Wrap at 7424→0 until 5936.
+Completed **1001/7425**. Next expanded **6937**, base 2235 mrb_zero_derivative_7_8_f1_clocks_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1064,3 +1064,9 @@ Completed **996/7425**. Next expanded **6932**, base 2230 moore_56_consecutive_a
 | 6929 | 2227 | monster_baby_2184_projective_subgroup_residual_20261205 | [PGL2(13) involution incidence](https://github.com/eliottcassidy2000/each-problem/commit/d561e940e6939a170d3a74bc7966d409d8284026) |
 | 6930 | 2228 | moore57_planar_unit_distance_excess_20261205 | [Excess-dependent edge failure](https://github.com/eliottcassidy2000/each-problem/commit/fb5da881504f4cf8d11c4174f5017ad1ac45b163) |
 | 6931 | 2229 | moore_1596_hexagon_duality_20261205 | [Rigid minimum three-rail sampler](https://github.com/eliottcassidy2000/each-problem/commit/b5137ae33f50c49b28dac80ca7f86675735b5031) |
+
+| 6932 | 2230 | moore_56_consecutive_and_fixed_switches_20261205 | [General packet trace denominator](https://github.com/eliottcassidy2000/each-problem/commit/d9f211dbb25f3979db748974be8979ffced376f7) |
+| 6933 | 2231 | moore_seven_eight_pisano_collatz_20261205 | [Three-prime scaled Moore clock](https://github.com/eliottcassidy2000/each-problem/commit/49920891131a4e09ddd24256bdddc79df431f7c7) |
+| 6934 | 2232 | mrb_7_8_bott_phase_ladder_20261205 | [Second-order real bending of MRB zeros](https://github.com/eliottcassidy2000/each-problem/commit/760c1de6dcff8e35f81bb5587ab7d5a9f1b426bd) |
+| 6935 | 2233 | mrb_linear_height_two_prime_clocks_20261205 | [Multi-clock phase variance](https://github.com/eliottcassidy2000/each-problem/commit/268a0996f677e4c190728d2853238288501a90e3) |
+| 6936 | 2234 | mrb_signed_gain_clock_and_positive_hankel_20261205 | [Power-relabeled endpoint Schur bound](https://github.com/eliottcassidy2000/each-problem/commit/60ff46142a494579946848df60b768aa84e6dde6) |

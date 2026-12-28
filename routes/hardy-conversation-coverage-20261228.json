@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 94,
+  "next_chunk": 95,
   "completed": [
     {
       "chunk": 66,
@@ -260,6 +260,15 @@
       ],
       "commit": "1cf09eaeeb646d86fd9cdd00cf7e85ad9aea8cf9",
       "topic": "exact global calibrated cosine clock bifurcation and critical rate"
+    },
+    {
+      "chunk": 94,
+      "lines": [
+        46501,
+        47000
+      ],
+      "commit": "2ffeb1d46b78ae16a41a3b480dc11e92b5f45efb",
+      "topic": "exact fixed-time return-history parity and modular Fourier mixing"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

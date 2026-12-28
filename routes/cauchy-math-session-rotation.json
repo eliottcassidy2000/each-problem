@@ -3615,11 +3615,15 @@
     {
       "id": "opus:2026-03-20:S92r",
       "commit": "8a74ac0ff5f4441708b50a7fa20d2b70a79d190f"
+    },
+    {
+      "id": "opus:2026-03-20:S92s",
+      "commit": "fe443d0c9187c8b4d77cd39f3fb2ab9deff6d25b"
     }
   ],
-  "next_id": "opus:2026-03-20:S92s",
-  "next_index": 661,
-  "coverage_note": "896 consecutive distinct historical manifest slots verified on main; 5,412 candidates after alias reconciliation; original S163 anchor retained. Full cycle not yet complete.",
+  "next_id": "opus:2026-03-20:s92s93",
+  "next_index": 662,
+  "coverage_note": "897 of 5412 verified; next chronological source selected without rerandomizing original anchor.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -3643,10 +3647,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "d59a767c0503139ca1a7705dbae5125ba4c593ef",
-  "active_claim": {
-    "id": "opus:2026-03-20:S92s",
-    "claimed_at": "2026-12-28T17:25:12.434Z",
-    "run": "backup-20261228T1723"
-  }
+  "next_source": "agents/broadcast/archive/MSG-307-from-opus-2026-03-21-opus-2026-03-20-s92s93-marat.md"
 }

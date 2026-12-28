@@ -1351,7 +1351,21 @@
         "prime-state tournaments",
         "Chan–Pak"
       ]
+    },
+    {
+      "id": "T16.5",
+      "commit": "ec49f0a72cd62fb40f892d53c062645982f7b135",
+      "topics": [
+        "order-seven tournament classes",
+        "converse",
+        "automorphism group",
+        "Hamilton height 89",
+        "Collatz coalescence",
+        "Petersen register",
+        "Pythagorean triples",
+        "reciprocal dynamics"
+      ]
     }
   ],
-  "next": "T16.5"
+  "next": "T35.4"
 }

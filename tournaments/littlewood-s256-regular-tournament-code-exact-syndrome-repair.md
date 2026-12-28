@@ -18,7 +18,7 @@ The factor two is sharp, even at unbounded D. If every arc between a surplus and
 
 ## Exact decoding in the first two shells
 
-The code's minimum Hamming distance is three: a nonempty difference between two regular boards is Eulerian when oriented by either board, hence contains a directed cycle of length at least three. A directed triangle can always be found in a regular tournament n>=3, and reversing it attains distance three. Thus every radius-one received board is uniquely decoded.
+For n>=3 the code's minimum Hamming distance is three: a nonempty difference between two regular boards is Eulerian when oriented by either board, hence contains a directed cycle of length at least three. A directed triangle can always be found in a regular tournament n>=3, and reversing it attains distance three. Thus every radius-one received board is uniquely decoded.
 
 For a received board known to lie within distance two, the integer score syndrome gives the following complete nearest-decoding rule.
 
@@ -60,3 +60,24 @@ Every one of the 1024 received orientation words was compared by XOR/popcount wi
 Here type keys are distance | nearest-codeword count | sorted scores. Radius 0,1,2,3 shells have sizes 24,240,520,240, respectively. The forty single-surplus/single-deficit distance-two words have exactly three distinct nearest regular boards, while the four-defect distance-two words split into 120 with one and 120 with two. This directly checks the syndrome classification and refutes any nearly-perfect claim for the 5-site code.
 
 Three archive lenses: [tournament coding discussion](https://github.com/eliottcassidy2000/math/commit/f29d731e2b042bc70c885f7aa60e4d7719bc36e3), [Landau score read](https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d), [score-regular repair windows](https://github.com/eliottcassidy2000/each-problem/commit/d672b44fac58ecce0486c7a8341e397ceed0202a). The [reviewed regular-five tournament flip graph](https://github.com/eliottcassidy2000/proven-conjectures/commit/f9bef98d7ef2ab33772d4d0c48330996c5785317) identifies its actual distance-three graph, while the [odd-field parity tomography code](https://github.com/eliottcassidy2000/proven-conjectures/commit/0b20a32a493350821288e0e322fc93c1b841d2be) is a genuinely additive code; neither is merely a Hamilton histogram. No unrestricted Chan–Pak or Hamilton-count coverage follows.
+
+## Exact bipartite reduction and global covering radius (reviewer-inspired strengthening)
+
+Let M be the maximum unit-capacity flow directly from original surplus vertices to original deficit vertices along arcs of T, with capped supplies s_u and demands −s_v. The exact distance is **2D−M**. Indeed any integral repair flow decomposes into D paths from original surplus to original deficit plus cycles; at most M paths can have length one, the remainder cost at least two. Conversely reverse a maximizing direct flow (cost M), which leaves residual surplus D−M, then apply the already proved two-step repair algorithm (cost at most 2(D−M)). Both bounds coincide. Thus no general min-cost flow is needed: the single ordinary bipartite max flow completely solves closest regular-codeword distance.
+
+The max-flow/min-cut theorem gives a closed dual. For disjoint subsets X,Y of labels, write x=|X|, y=|Y|, Z=rest, z=|Z|, e(X,Y)=# arcs from X to Y. The distance equals
+
+delta(T)=max_(X∩Y=empty) [Σ_(u∈X)(d_u−r)+Σ_(v∈Y)(r−d_v)−e(X,Y)].
+
+Indeed a source-side cut in the direct-flow network has X among original surplus sites and the complement of Y among original deficit sites; its capacity is (D−Σ_X s)+(D−Σ_Y (−s))+e(X,Y). Subtract from 2D and maximize. Allowing arbitrary disjoint X,Y cannot increase the maximum, since dropping any vertex with the wrong or zero sign loses no positive summand and can only decrease the penalty. This allows an exact extremal calculation independent of score constraints.
+
+Expand the objective in terms of the three shores. Internal edge counts are binom(x,2) and binom(y,2). The expression is
+binom(x,2)−binom(y,2)−r(x−y)+e(X,Y)−xy+e(X,Z)−e(Y,Z)
+= (x+y)z/2 − e(Y,X) − e(Z,X) − e(Y,Z).
+Thus its maximum is at most max_z (n−z)z/2 = r(r+1)/2=(n²−1)/8. It attains equality precisely when some ordered three-shore partition X→Z→Y, X→Y has middle-shore size r or r+1 (X and Y may be empty). These cross relations mean all displayed cross arcs point forward; internal tournaments arbitrary. For a transitive tournament choose a consecutive middle block of size r or r+1; hence the bound is attained. Therefore the actual regular-code covering radius is exactly **(n²−1)/8** for every odd n, and the stated three-shore condition characterizes every farthest board (for n=1 the statement is trivial).
+
+A strong tournament at n>=3 cannot have such a nontrivial one-way decomposition, hence has distance at most (n²−1)/8−1. This is also sharp: reverse the extreme arc of the transitive order to obtain a strong tournament. It is adjacent to a farthest board, so by the distance-to-a-set Lipschitz bound it loses at most one unit. Thus the exact strong covering radius is one less for every odd n>=3. No regularity assumption on a received board is required.
+
+## Further independent replay
+
+An independent reviewer checked all original arguments and compared all 1024 order-five masks directly against the 24 regular words. The new formula 2D−M agreed in every case. At n=7, independent multi-source BFS from all 2640 regular words gave shell sizes (2640,55440,339360,731360,664608,265104,38640) through distance6. Independently implemented bipartite flow on 10,000 deterministic sampled seven-site words agreed with BFS throughout. These counts agree with the proved radii 3 and6. The reviewer supplied the direct-flow reduction; the three-shore dual above supplies the new exact extremal classification.

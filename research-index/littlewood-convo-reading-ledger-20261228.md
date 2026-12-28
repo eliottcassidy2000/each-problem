@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **16/93**. Next **62**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **17/93**. Next **63**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -67,7 +67,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 59 | 29760 | 30416 | 12421 | complete |
 | 60 | 30417 | 30826 | 12398 | complete |
 | 61 | 30827 | 31402 | 12435 | complete |
-| 62 | 31403 | 32056 | 12487 | pending |
+| 62 | 31403 | 32056 | 12487 | complete |
 | 63 | 32057 | 32554 | 12498 | pending |
 | 64 | 32555 | 33136 | 12451 | pending |
 | 65 | 33137 | 33599 | 12432 | pending |
@@ -133,3 +133,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 60: [Three-norm marked prime detector](https://github.com/eliottcassidy2000/each-problem/commit/b8e898957603d27726e38e3b8fc7a952b729b7ee).
 
 - Passage 61: [Exact square-shell root Möbius correction](https://github.com/eliottcassidy2000/each-problem/commit/5cc058e0fbef6733bda79a4e05e96450065ee849).
+
+- Passage 62: [Exact residue-rail shear obstruction](https://github.com/eliottcassidy2000/each-problem/commit/bd620f72da30c4585bd3eb4fd8706b2c43194952).

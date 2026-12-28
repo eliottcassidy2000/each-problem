@@ -1,0 +1,13 @@
+# S255: the exact all-height AP equioscillation measure and near-maxima slopes
+
+Source [S255 q-uniform Chebyshev frame](https://github.com/eliottcassidy2000/math/commit/88bc7eb9163ed0289bdfb7c54114aea9cf15c13c). The archival equioscillation for AP={1,...,n-1} occurs at the units modulo n; equating the unit count to a Chebyshev dimension is a proposed analogy, not a global extremality theorem. Extend the exact AP case as follows.
+
+Let n>=3, f(t)=min_{1<=i<n} ||it||. For any 0<=delta<=1/n, the whole survival measure is
+ μ(delta)=sum_{1<=b,d<=n-1, gcd(b,d)=1, b+d>=n} [1-delta(b+d)]_+/(bd).
+In particular it is piecewise linear with all possible breakpoints the reciprocal sums b+d (between n and 2n-3). For 1/(n+1)<=delta<=1/n the exact formula specializes to
+ (1-n delta)*(2/n)*sum_{1<=b<n,gcd(b,n)=1}1/b.
+Proof: consecutive fractions a/b<c/d of Farey order n-1 satisfy bc-ad=1 and b+d>=n. A forbidden interval around a reduced denominator e has radius delta/e and cannot reach any distinct Farey fraction because their spacing is at least1/[e(n-1)]>delta/e. So only endpoints bind in each gap, giving interval [a/b+delta/b,c/d-delta/d], width formula above. Each ordered coprime denominator pair with sum>=n occurs exactly once. At delta>1/n success is impossible, since the n points 0,t,...,(n-1)t have gap<=1/n; at equality all gaps must equal1/n and t is a/n with gcd(a,n)=1. The live gaps at delta just below1/n are paired around these unit maxima.
+
+At t0=a/n, let r be the representative a^-1 mod n in [1,n-1]. Exactly the speeds r,n-r bind. Near t0 from below the active slope is +r and from above it is -(n-r) (reverse signs if a is replaced by -a). These slopes follow because r t0 is 1/n and (n-r)t0 is -1/n mod1. All other speeds are strictly farther at t0; local validity follows by continuity. The full Farey survival chart proves exactly how far each corresponding lobe extends with threshold delta. The near-max mass depends on the **harmonic sum of unit denominators**, not just their count phi(n)/2. This is a stronger marked equioscillation observable. No tight-locus classification for arbitrary speed sets is inferred.
+
+Archive lenses: [rooted sink name](https://github.com/eliottcassidy2000/math/commit/fe5380382835b84ee257137c04a433257be3f8d1), [enumeration versus maximum](https://github.com/eliottcassidy2000/math/commit/955f0f4d7c1b39162f87f848e79435865dfcd339), [two-run reflection correction](https://github.com/eliottcassidy2000/math/commit/f6faac4cd478e8f49b884b74abbf693d7756209c). Previous [canonical sheet law](https://github.com/eliottcassidy2000/each-problem/commit/32a8a5cffbb4c818076383ec108ea7dfa68256cf) uses AP n-2 and a different projection; this one retains the entire threshold function for n-1.

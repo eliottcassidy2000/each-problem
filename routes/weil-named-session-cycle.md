@@ -1864,3 +1864,10 @@ Next index5045. Scope: marked simple cycles, unmarked transition graph moments, 
 - **402/5415 contiguous** · index5047 · Oct24 S52 · [Simultaneous independent-birth rainbow path repair](https://github.com/eliottcassidy2000/each-problem/commit/87316656ddd44fdf8c6c73d389084450ed5b7f44).
 
 Next index5048. Scope: sharp abstract moment ambiguity, actual metagraph path-distance lower bound, independent vertex-bank extremal repair. No native moment-generation proof, metagraph connectivity or Fortune proof.
+
+
+- **403/5415 contiguous** · index5048 · Oct24 S53 · [Cooper digit vanishing along multiplicatively independent exponential rays](https://github.com/eliottcassidy2000/each-problem/commit/ee35eb086a5f7c9ac59e8dbda20aefc61deb80f1).
+- **404/5415 contiguous** · index5049 · kind-pasteur Oct25 S4 · [Exact Antihydra Haar stopping-length law](https://github.com/eliottcassidy2000/each-problem/commit/cb6d7ff789cf8b639f89d05365aa1fa5d448911a).
+- **405/5415 contiguous** · index5050 · opus Oct25 S56 · [Unipotent macro-orbit finite guard criterion](https://github.com/eliottcassidy2000/each-problem/commit/e4f8f571d1a07a15510233719a91b01497271d16).
+
+Next index5051. Scope: exponential-ray density from inherited digit theorem, Haar halt-length distribution not fixed-seed halt, polynomial-ray guards not actual undecided BB6 blank-tape proof. Independent peer extension [single cyclic nilpotent rung optimum](https://github.com/eliottcassidy2000/each-problem/commit/e38f6e771f740a4cf223afe464e005b7c8d4e72a) excluded from source count.

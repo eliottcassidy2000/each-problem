@@ -1,0 +1,11 @@
+# Nested affine gates: exact rank and physical read budgets
+
+Let x in F_2^m be a physical binary register and let A_i x=b_i be compatible nested linear constraints: the row spaces R_i form a flag R_0⊆...⊆R_s, the right-hand sides agree on the smaller row spaces, and d_i=dim R_i. This is an abstract coordination model, not a psychological or empirical assertion.
+
+Conditioned on satisfying stage i, a uniform register passes stage i+1 with probability 2^{-(d_{i+1}-d_i)}. The proof is rank-nullity: the new independent linear forms restrict surjectively on ker A_i. Thus an exact abstract parity-query membership certificate for the next stage has worst-case cost Δd=d_{i+1}-d_i, even adaptively: on an accepting input the queries must span the missing row space modulo R_i, otherwise an undetected kernel vector violates a new equation. A complementary basis attains the bound. The product of stage probabilities is 2^{-(d_s-d_0)}, not a product of absolute codimensions.
+
+Physical reads are different. Without prior constraints, coordinate-query membership in Ax=b, assumed consistent, needs exactly the number of nonzero columns of A in the worst case. An accepting transcript that omits a nonzero column also accepts its single-bit flip, a contradiction. Reading all nonzero columns suffices. For the complete-graph binary edge register, impose all triangle parity equations x_ij+x_jk+x_ki=0. The zero-curvature space consists of cut gauges x_ij=u_i+u_j; a fixed root proves this and gives rank binom(n-1,2). Every edge belongs to some constrained triangle for n≥3, hence every one of binom(n,2) physical edges must be read on an accepting input. On n=4, 3 parity bits versus 6 reads; n=5, 6 versus 10.
+
+This separates the capacity of a quotient observer from the physical cost of certifying a higher-stage gate. For coordinate queries conditioned on previous equations, the precise minimum is the least size |S| such that R_{i+1}⊆R_i+span{e_j:j∈S}; the same accepting-transcript argument proves necessity, and querying S proves sufficiency. This is a quotient-coordinate covering problem, not generally the rank increment.
+
+No theorem here implies a real hierarchy of cognition, social behavior, or resolution of an open mathematical conjecture. It gives an exact finite model for nested coordination and a distinction between logical and physical resource budgets.

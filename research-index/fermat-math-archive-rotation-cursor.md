@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1021/7425**. Next expanded **6957**, base 2255 signed_golden_frieze_cover_20261205. Wrap at 7424→0 until 5936.
+Completed **1026/7425**. Next expanded **6962**, base 2260 tetrahedral_pachner_hopf_gauge_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1094,3 +1094,9 @@ Completed **1021/7425**. Next expanded **6957**, base 2255 signed_golden_frieze_
 | 6954 | 2252 | seam_3plus1_collatz_temperature_20261205 | [Divisor-temperature second moment](https://github.com/eliottcassidy2000/each-problem/commit/753a6f3cace276cd651297050fde5f9e3236fd4c) |
 | 6955 | 2253 | seven_twentyone_twin_square_ogg_ladder_20261205 | [Secondary prime-selector rail and gap](https://github.com/eliottcassidy2000/each-problem/commit/c2e70d51a0b9fb00f5ff3b65a40da1060a24a401) |
 | 6956 | 2254 | signed_ap_collatz_11_pollock_pell_relays_20261205 | [Good-prime deep tube law](https://github.com/eliottcassidy2000/each-problem/commit/5945b7c4c6addd08ec29ad406d1f83ffc61b5727) |
+
+| 6957 | 2255 | signed_golden_frieze_cover_20261205 | [Golden-chart overlap hypercube](https://github.com/eliottcassidy2000/each-problem/commit/35f99377c62c9e1d3b277c598c3bd0216c3caace) |
+| 6958 | 2256 | simplex_tournament_mod18_20261205 | [Prime-power block cutoff](https://github.com/eliottcassidy2000/each-problem/commit/1a4cc408d665df9658d19294f73280a2a54ae384) |
+| 6959 | 2257 | smooth4_poincare_pachner_tournament_20261205 | [Size-sensitive unguarded cone certificate](https://github.com/eliottcassidy2000/each-problem/commit/719bfd0b7ec51a9be071aea1e8223a5744976451) |
+| 6960 | 2258 | spanning_switch_second_moment_geometry_20261205 | [Minimum cyclic packet bank](https://github.com/eliottcassidy2000/each-problem/commit/36d1917ee6fbe321c47beea722d4f4051febbaee) |
+| 6961 | 2259 | square_sum_moore_chanpak_dyadic_detours_20261205 | [Full divisor fold menu](https://github.com/eliottcassidy2000/each-problem/commit/f0dc0ab93c4e00535229b9ba4ee28c612a6c5384) |

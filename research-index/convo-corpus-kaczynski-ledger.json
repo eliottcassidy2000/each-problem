@@ -1139,6 +1139,20 @@
         "composite subgroup seam chains",
         "circulant non-affine automorphisms"
       ]
+    },
+    {
+      "chunk": 8,
+      "lines": [
+        3201,
+        3600
+      ],
+      "proof": "7f1d89103461ea6310540668084a9c892c22f7bd",
+      "topics": [
+        "mod-24 Fano line",
+        "cyclic Clifford observer",
+        "Berggren Smith quotient",
+        "twisted Petersen torsor"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

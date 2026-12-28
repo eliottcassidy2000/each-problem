@@ -1,0 +1,9 @@
+# Small and large root power moment packets (transfer 202)
+Source pinned math 7aa86d85a019c1b5744e217af7c38e608234b470, index4847, mac-mini July22 S163 commit ea5a24e767c7761b4a194dfbb83bd7b2eebec94c. Historical scalar logarithmic derivative was later proved. Extend it to every named charge.
+
+Take f=x^-M R with nonzero endpoints and degree d=M+N, factor 1-tf=P̃H over the t-adic ring with P̃=x^-M P. In a Puiseux splitting field in characteristic zero (or formal symmetric functions), write P̃=prod_(small)(1-alpha/x), H=H(0) prod_(large)(1-x/beta). Project log(1-tf) to negative and positive x powers separately. For l>=1 this gives exact series:
+sum_small alpha^l = l sum_(m>=1) t^m [x^-l]f^m/m,
+sum_large beta^-l = l sum_(m>=1) t^m [x^l]f^m/m.
+Differentiating gives t∂t of each marked power sum = l sum_(m>=1) t^m corresponding charge coefficient, free of denominators m. Both packets are integral symmetric power sums over integral base coefficient rings; the log formula may be checked universally over Q coefficients before descending. They lie in t^ceil(l/M) and t^ceil(l/N) respectively. At l=Mk the leading coefficient of the small packet is M R(0)^k, at l=Nk for inverse-large it is N lc(R)^k. For other indices cancellations are possible, and one cannot infer exact valuations just from individual root valuations.
+
+The first M negative and first N positive reads reconstruct P̃ and H/H(0) over Q by Newton identities. The charge-zero read reconstructs H(0); thus the entire factorization is recovered by a finite signed charge bank of power-series observables, not merely the product. In characteristic dividing these Newton denominators this specific inverse reconstruction is not asserted. No new historical GMC2 closure.

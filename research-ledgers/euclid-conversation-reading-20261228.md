@@ -27,6 +27,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 12/127: chunk16, lines4478–4874. Read in full. [All-prime affine subset zeta tower and oriented correction](https://github.com/eliottcassidy2000/each-problem/commit/7c155d47dc1e3a5ea6eea76c75f0b0636cb828df). Centering gives exact multiplier stabilizer census, every subset orbit has an explicit field zeta factor, oriented exterior sign changes only quotient field factors. Incidence shell difference recovers Petersen W4+quadratic character. 7,474 checks. Conditional on specified Galois group; no RH/Artin conjecture resolution. Next chunk50, lines17577–18005.
 
+- 13/127: chunk50, lines17577–18005. Read in full. [Triality-involution compatibility threshold](https://github.com/eliottcassidy2000/each-problem/commit/1ef48b77d9e8229501db35d2efba237e339b210d). Arbitrary-color minimum and exact three-color simultaneous optimum iff F≥s+o, so in F4^n dimensions n≥3 the obstruction disappears for all multiplicities. Petersen (7,4,4) full frontier (3,4),(4,2),(6,0) with 48,24,36 labeled attainments. 451,355 checks. Not a Moore nonexistence proof. Next chunk36, lines12267–12606.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

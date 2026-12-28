@@ -1,0 +1,15 @@
+# Eight-clock closure and an exact opposition representation
+
+This is a formal model of cyclic order and perpendicular phase marks; no empirical development or Bott-theoretic claim is made.
+
+## A finite three-lag chain does not automatically wrap
+On sites 0,...,n−1 with even n≥4, retain the literal directed arcs i→i+3 for i+3<n. They form three directed paths indexed by i mod3, including singleton paths if necessary. Require any added arc to connect path tails to path heads, preserve even/odd alternation, and make a single directed cycle. Such a completion exists iff 3 does not divide n, and if it exists it is unique.
+
+Proof: for n=6k+2 the three paths have lengths in vertices 2k+1,2k+1,2k, with endpoint parities respectively (even,even), (odd,odd), (even,odd). The first must go to the second, the second must go to the third to avoid prematurely closing the cycle, and the third returns to the first. For n=6k+4 the parity pairs are (even,odd), (odd,odd), (even,even). The order is the even-start odd-end path, then the even/even path, then the odd/odd path, then back. If n=6k every path has even length: the odd-start even-end path can only connect to itself, so no single cycle. In both successful cases the modular +3 wrap actually realizes the required completion, proving uniqueness. At n=8 the five given arcs are not themselves a cycle, but an alternating connected completion forces exactly 5→0,6→1,7→2. This inference requires the connection and alternation assumptions.
+
+## Minimal real linear carrier for conjugacy of T and T³
+Let T be a real linear operator of order 8, and ask for an involution J with J T J= T³. If T is faithful (order exactly 8), the complex spectrum must contain a primitive eighth root ζ^k with k odd. Real conjugation also forces ζ^(-k). The conjugacy requirement forces ζ^(3k) and ζ^(-3k), all four distinct. Thus real dimension is at least four. It is attained by two orthogonal real planes with rotations π/4 and 3π/4, and J swapping the two planes: cubing them exchanges the two rotations because 9π/4≡π/4. This is a precise reason the abstract eight-clock can need more than one faithful plane when the opposition map is itself a linear operation.
+
+Suppose in addition a surjective equivariant real-linear observer onto the two-dimensional visible quarter-turn plane is required, i.e. π T=R_(π/2) π. Then eigenvalues i and −i must also appear (they occur on the quotient), distinct from the four primitive eighth roots. The minimum dimension is six. It is attained by appending the π/2 rotation plane and letting J act as a reflection there, since cubing π/2 gives its inverse. In contrast a single faithful complex phase z can project nonlinearly by z↦z² to the visible quarter-turn. The dimension fence concerns *linear* transport and a declared visible quotient, not angular diagrams alone.
+
+No conclusion about actual ordinal growth follows from these finite-order operators, and neither construction identifies them with the real or complex Bott periodicity theorem.

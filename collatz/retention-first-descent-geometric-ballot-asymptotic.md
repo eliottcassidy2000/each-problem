@@ -14,7 +14,7 @@ Proof. Let X_i=c−B_i, and p_n=P(sum X_i>0). The number c is irrational (otherw
 P(sum B_i=m)=binom(n+m−1,m)(3/4)^n 4^(−m).
 At m=floor(c n), Stirling's estimate with bounded rounding error gives Theta(n^(−1/2) r^n), where r=(3/2)R. The probability tail up to m is within constant factors of that last term: successive backward ratios are 4m/(n+m−1) bounded away from 1 for large n because c<1/3. Thus p_n=Theta(n^(−1/2) r^n). The strict inequality r<1 follows either by strict large deviations below the geometric mean 1/3 or by maximizing the explicit exponent at c=1/3.
 
-Use the classical Sparre Andersen generating-function identity for the positive survival probabilities (see, for example, the displayed survival generating series in [Godrèche and Luck's moving-boundary work](https://arxiv.org/pdf/cond-mat/9905252)):
+Use the classical Sparre Andersen generating-function identity for the positive survival probabilities (see, for example, the displayed survival generating series in [Bauer, Godrèche and Luck's moving-boundary work](https://arxiv.org/pdf/cond-mat/9905252)):
 Σ_(n≥0) q_n z^n = exp(Σ_(n≥1) p_n z^n/n).
 Rescale z by 1/r. The positive exponent coefficients a_n=p_n/(n r^n) have two-sided bounds by constant multiples of b_n=n^(−3/2). They are summable. Also the convolution b*b is bounded pointwise by C b, e.g. split its sum at n/2 and use C=2^(5/2)Σ_j j^(−3/2). By induction b^{*k}≤C^(k−1)b. Expand the exponential: its nth coefficient is at least a_n and at most a constant times b_n, since the k-fold convolution bounds sum with weights 1/k!. Therefore q_n=Theta(n^(−3/2)r^n), proving the claimed initial-seed density.
 

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **473 = kind-pasteur:2026-03-16:S116n10**, completed **875/5432**.
+The audit recovery is complete. Current next index **476 = kind-pasteur:2026-03-16:S116n13**, completed **878/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1305,3 +1305,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 873 | 470 | kind-pasteur:2026-03-16:S116n7 | [Cayley quarter-turn has exact CRT fixed-point law and no two-cycles](../number-theory/nemenyi-cayley-period-four-prime-power-projective-20261228.md) — fade1635067718f298f08c4e7f72e5bf665f8b80 |
 | 874 | 471 | kind-pasteur:2026-03-16:S116n8 | [Hamilton chambers have an exact square and hexagon compatibility law](../tournament-hamilton-counts/nemenyi-permutohedron-hamilton-face-local-law-20261228.md) — 78068da00e585ea91ef2e6bdddcf4dbe61922f10 |
 | 875 | 472 | kind-pasteur:2026-03-16:S116n9 | [Seven is excluded by strong score majorization, not simplex topology](../chan-pak/nemenyi-seven-exclusion-score-majorization-20261228.md) — b4c0efaa33fc70da667527f7cf69217348926f7e |
+| 876 | 473 | kind-pasteur:2026-03-16:S116n10 | [Twenty-one exclusion and sharp logarithmic reduced-witness bound](../chan-pak/nemenyi-twenty-one-exclusion-logarithmic-witness-bound-20261228.md) — 4971e1d03c04244348acda0304d149b2782ed73a |
+| 877 | 474 | kind-pasteur:2026-03-16:S116n11 | [Eisenstein norm has an exact prime-power fiber census in every splitting type](../number-theory/nemenyi-eisenstein-norm-three-type-fiber-law-20261228.md) — 4c89c62f64e74eee43b3e9fb50d0581b96a29ed4 |
+| 878 | 475 | kind-pasteur:2026-03-16:S116n12 | [Sylvester parabolic dynamics has exact prime-power periods at all depths](../number-theory/nemenyi-sylvester-parabolic-prime-power-period-20261228.md) — db9e94a591f6bb296bd90fe4095f4b7a48585744 |

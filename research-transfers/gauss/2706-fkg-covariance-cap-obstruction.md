@@ -1,0 +1,13 @@
+# S31ai: increasing covariance need not increase the all-covered mass even in a fully associated model
+
+Source [S31ai HYP-3160](https://github.com/eliottcassidy2000/math/commit/13adfaa5b2a2accd3f619c358dbebc523de5e0b9), which identifies covariance-max as a finite physical signal and proposes ferromagnetic extremality. We prove an explicit obstruction to inferring the desired coverage cap from pairwise covariance even with full FKG lattice positivity.
+
+Let P be a random variable in [0,1], symmetric under P->1-P. Given P, let six bits be iid Bernoulli(P), so each individual mean is 1/2 and each cross covariance is Var(P). Every such law is associated: conditional product measures are associated, and conditional expectations of increasing functions are increasing in P. It also satisfies the FKG lattice condition when weights are positive: configuration weights w_k=E[P^k(1-P)^(6-k)] are log-convex in k by Cauchy-Schwarz; for any two configurations |intersection|+|union| equals the sum of their sizes, so log convexity gives the required multiplicative inequality. Positive mass at interior P ensures the weights are positive.
+
+Model A: P=0,1 each with probability 1/10, P=1/2 with probability 4/5. Model B: P=1/4,3/4 each with probability1/2. Both are reflection symmetric FKG laws. The pair covariance increases strictly from 1/20 to 1/16. Yet the all-zero probability decreases from 1/10+(4/5)/64=9/80 to [(3/4)^6+(1/4)^6]/2=365/4096. All-one probabilities equal all-zero by symmetry. Thus even raising every pair correlation while keeping individual means and full lattice association does not force greater bimodal mass.
+
+For this actual mixture family with Y=P-1/2, q0=1/64+(15/16)E[Y²]+(15/4)E[Y⁴]+E[Y⁶]. The covariance signal controls only the first term after the constant. In fact for fixed v=E[Y²], let U=Y² in [0,1/4]. The function 1/64+(15/16)U+(15/4)U²+U³ is convex, so
+ 1/64+15v/16+15v²/4+v³ <= q0 <= 1/64+31v/16.
+Both bounds sharp via constant U=v or U in {0,1/4} with the prescribed mean. This derives an exact two-moment envelope, and illustrates the necessity of a stronger physical coupling theorem beyond pairwise ferromagnetism. Falsifying a generic inference does not falsify a finite runner-cluster observation.
+
+Three archive lenses: [S31ah root locus](https://github.com/eliottcassidy2000/math/commit/847061ff39e2081e7e47ab6538405be2ca20efc4), [S31aj covariance census](https://github.com/eliottcassidy2000/math/commit/4082f275f605e7d33245353e86d444fea83cc2bd), [Cayley odd coordinate](https://github.com/eliottcassidy2000/math/commit/a7e0c81b040253cb5546b0a0b27aec9bff107571), where complement and midpoint must be distinguished. No LRC cap proof.

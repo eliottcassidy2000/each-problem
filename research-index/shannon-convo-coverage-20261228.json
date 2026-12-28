@@ -633,9 +633,20 @@
       "path": "moore-graphs/shannon-convo-098-pentagon-syndrome-distance-20261228.md",
       "finding": "Rooted integral pentagon basis and exact Moore pentagon syndrome distance, second weight for d7 and hypothetical d57.",
       "status": "full segment read; graph-conditional code theorem proved, Moore existence open"
+    },
+    {
+      "chunk": 41,
+      "range": [
+        16482,
+        16837
+      ],
+      "commit": "5078edeb823a235e4e01bd4ae4b27b80d82ec4d1",
+      "path": "cellular-automata/shannon-convo-041-all-nilpotent-clock-report-budgets-20261228.md",
+      "finding": "Exact all-rung binary clock report tariff and classification of every optimum; the cubic 8-slot case has 80 optimum aggregated banks.",
+      "status": "full segment read; code and exact count proved; named conjectures still open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 41
+  "next_chunk": 28
 }

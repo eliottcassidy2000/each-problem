@@ -1829,3 +1829,10 @@ Next index5030. Scope: marked ensemble forest tilt, capped Hall observer, primit
 - **387/5415 contiguous** · index5032 · Oct23 S37 · [Exponential cycle-gas fugacity crossover](https://github.com/eliottcassidy2000/each-problem/commit/372ebce1a0769bef5d953acd08fe01c00e793649).
 
 Next index5033. Scope: fixed core marked spectral limit, linear curl recognition, one-back-arc gas crossover. Direct peer extension (not source transfer): [fixed-density Hamming bell asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/9baaed5c8c68b180f5d8589afd066264f9f7255a). No general metagraph, zeta or Hamilton extremal result.
+
+
+- **388/5415 contiguous** · index5033 · Oct23 S38 · [Block-tree marked linking and divisor order](https://github.com/eliottcassidy2000/each-problem/commit/ed2a6fb952bf3f6838f7cbfc62791aca6c2a0037).
+- **389/5415 contiguous** · index5034 · Oct23 S39 · [Exact ternary residue clock of closing family](https://github.com/eliottcassidy2000/each-problem/commit/f5e9a0695c8ff4579bd2e751e1c757ee7951f6f7).
+- **390/5415 contiguous** · index5035 · Oct23 S40 · [Regular-cell degree-two component law](https://github.com/eliottcassidy2000/each-problem/commit/06cbe26942eda433dbf8471988c6acac3faa862b).
+
+Next index5036. Scope: block-tree linking transport, signed closing-family exponent residues, random bipartite component asymptotics. No ordinary Collatz proof, full metagraph classification, or general critical-group computation.

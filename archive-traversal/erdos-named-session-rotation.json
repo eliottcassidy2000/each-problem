@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2559,
+  "next_index": 2560,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3946,6 +3946,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s14-safe-mask-zeta-census.md",
           "commit": "7669b8ac23b8aee775f43586947d52f422dd1ca6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2559,
+      "id": "klein:2026-06-29:S15",
+      "source": "29a8874cd2af256d44bcaad014f6e5ac50af1cb0",
+      "output": "lonely-runner/erdos-named-02559-klein-s15-prime-power-zero-mode-tree.md",
+      "commit": "b60bbee16bb9ff461f833899b65d3026c45b0703",
+      "proof": "All prime-power zero-frequency masks by exact residue-tree transfer; sharp fixed-prime asymptotic, 49-site exact count.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-prime-power-zero-frequency-tree.md",
+          "commit": "dedc03b4883a3b76331e45009ae85748cd0abfd7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "49/erdos-klein-s15-prime-power-zero-boundary.md",
+          "commit": "1a17647372616c06b106962098b8ab2de50943d1",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s15-cyclotomic-zero-to-child-counts.md",
+          "commit": "d3a60c4d533362f391c2df056e701f9be4a6bf79",
           "verified": true
         }
       ]

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 77,
+  "next_chunk": 78,
   "completed": [
     {
       "chunk": 66,
@@ -107,6 +107,15 @@
       ],
       "commit": "5a07379a0be843abe51c126f318c8fd2c46363c6",
       "topic": "Cayley two-root relative switching transport and exact Hamilton address cut boundary"
+    },
+    {
+      "chunk": 77,
+      "lines": [
+        38001,
+        38500
+      ],
+      "commit": "99d23d7dac7a4db6af7f85dcff8c3e7861c6bf64",
+      "topic": "quantum logical root-difference code, exact erasure criterion and mutual information law"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -2067,3 +2067,8 @@ Next index5113. Scope: complete integer boundary cokernel for unit-weight indepe
 - **468/5415 contiguous** · index5113 · Oct29 S92 · [Single signed cube twist determinant and every modular nullity](https://github.com/eliottcassidy2000/each-problem/commit/0aef48a9ebb5cc2bd8afca3f57faad9dc3c581da).
 
 Next index5114. Scope: exact determinant, all-prime Gram nullity and cyclic p-primary factors for p>d, arbitrary hypergraph signed boundary cokernel, one full-support edge twist. 60 modular checks; higher small-prime Gram Smith factors and general multi-twist spectrum open.
+
+
+- **469/5415 contiguous** · index5114 · Oct29 S93 · [Norm-one trace-clock fibers at odd prime powers](https://github.com/eliottcassidy2000/each-problem/commit/f0918ee48c746359ba20dbf5151cd7a107494408).
+
+Next index5115 (wrapped chronological tail continues; fetch exact manifest row). Scope: exact per-state fiber size, worst tag, full histogram, odd-prime-power norm-one restriction and CRT; 2,122 state/menu checks and 30 maxima. Dyadic case and prime infinitude/convergence remain open.

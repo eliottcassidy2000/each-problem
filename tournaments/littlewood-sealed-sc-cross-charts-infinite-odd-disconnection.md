@@ -18,7 +18,7 @@ In terms of d,
 R >= [d(2n−d−2)−3(n−1)]/8 >= dn/20 for n>=20, d>=3.
 For d>=6, use d<=n and 3n<=dn/2, obtaining R>=dn/16−d/4>=dn/20. For d=3,4,5 substitute the indicated finite values directly (the inequality follows from (8d−15)n>=5d(d+2)−15).
 
-For a specified sigma, the event that at most one of its eligible relations fails has probability at most (m+1)2^(−R): alter the right-hand side in zero or one place; a consistent resulting rank-R affine system has probability 2^(−R), and an inconsistent one contributes zero. These eligible constraints depend only on the fixed cross bits, not on any intra-pair choice. Failure of sealing is exactly membership in the union of such bad events (or is bounded by this union if redundant equations are included).
+For a specified sigma, the event that at most one of its eligible relations fails has probability at most (m+1)2^(−R): alter the right-hand side in zero or one place; a consistent resulting rank-R affine system has probability 2^(−R), and an inconsistent one contributes zero. These eligible constraints depend only on the fixed cross bits, not on any intra-pair choice. Failure of sealing is contained in the union of such bad events; excluded constraints can supply further obstructions.
 
 ## Uniform bound and infinite disconnection
 
@@ -37,3 +37,15 @@ Every sealed chart gives a connected component because the r-dimensional intra-p
 This bound is exponential in n², while retaining precisely the ordinary unmarked SC adjacency. It does not assert every sealed component has all 2^r distinct classes, or give an exact count of components across all finite n. The explicit nine-site certificate remains a much smaller witness.
 
 Archive roots: [odd SC backbone prediction](https://github.com/eliottcassidy2000/math/commit/f29d731e2b042bc70c885f7aa60e4d7719bc36e3), [native blue-line degree increment](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/metagraph_native_blue_line_degree_increment_20261210.md), [pair-marked decoding](https://github.com/eliottcassidy2000/math/commit/75a89647f85171dc05e565d73a74481624465c6c). The independently audited [physical query certificate bound](https://github.com/eliottcassidy2000/proven-conjectures/commit/09ced822d1f22ae32b4238d22fe135d0bf6e86f2) likewise distinguishes actual named edge constraints from an unmarked scalar. The present result disproves an archival connectivity conjecture in an infinite range, but neither proves nor disproves Chan–Pak, Gilbreath or any broader open problem.
+
+## Sharpening the explicit cutoff to 101
+
+Keep the stronger exponent R_n(d)=[d(2n−d−2)−3(n−1)]/8 before simplifying to dn/20. For each fixed d>=3, the term n^(d+2)·2^(−R_n(d)) is decreasing for n>=101, as its logarithmic derivative is (d+2)/n−(2d−3)log(2)/8<0 (already log(2)>1/2 suffices). This bounds the sum over d=3..101 at every n>=101 by the sum with n=101, further rounded upwards by taking floor of each R. Exactly verify this bound <1/6 by integer arithmetic:
+```python
+N=101
+rs=[(d*(2*N-d-2)-3*(N-1))//8 for d in range(3,N+1)]
+M=max(rs)
+num=sum(N**(d+2)*2**(M-r) for d,r in zip(range(3,N+1),rs))
+assert M==1212 and 6*num<2**M
+``
+The tail d>=102 only occurs when n>=d>=102. There R_n(d)>=[d(n−2)−3(n−1)]/8>=dn/9. For n>=101, n<=2^(n/12), by the derivative of log n/n and exact check at101 (101<128<2^(101/12)). Hence n^(d+2)2^(−R_n(d))<=2^(−n(d−6)/36)<=2^(−d(d−6)/36). Summing d>=102 is less than 2^−271, because the first exponent is272 and successive exponents increase by more than one. Therefore the unsealed fraction is <1/6+2^−271<1/4 for every n>=101, proving disconnection at every odd n>=101. Orders 11 through 99 remain separate finite questions; the old n9 explicit witness still applies.

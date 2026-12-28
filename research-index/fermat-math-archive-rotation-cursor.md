@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1026/7425**. Next expanded **6962**, base 2260 tetrahedral_pachner_hopf_gauge_20261205. Wrap at 7424→0 until 5936.
+Completed **1031/7425**. Next expanded **6967**, base 2265 tournament_fractal_xor_atoms_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1100,3 +1100,9 @@ Completed **1026/7425**. Next expanded **6962**, base 2260 tetrahedral_pachner_h
 | 6959 | 2257 | smooth4_poincare_pachner_tournament_20261205 | [Size-sensitive unguarded cone certificate](https://github.com/eliottcassidy2000/each-problem/commit/719bfd0b7ec51a9be071aea1e8223a5744976451) |
 | 6960 | 2258 | spanning_switch_second_moment_geometry_20261205 | [Minimum cyclic packet bank](https://github.com/eliottcassidy2000/each-problem/commit/36d1917ee6fbe321c47beea722d4f4051febbaee) |
 | 6961 | 2259 | square_sum_moore_chanpak_dyadic_detours_20261205 | [Full divisor fold menu](https://github.com/eliottcassidy2000/each-problem/commit/f0dc0ab93c4e00535229b9ba4ee28c612a6c5384) |
+
+| 6962 | 2260 | tetrahedral_pachner_hopf_gauge_20261205 | [Seven traces recover the rooted SU(2) port orbit](https://github.com/eliottcassidy2000/each-problem/commit/cc8ac07d1ef97abe2b72d2aeba9b21f1784c2c7f) |
+| 6963 | 2261 | tiling_angular_julia_and_half_lattice_20261205 | [Exact finite-denominator residence for the doubling shadow](https://github.com/eliottcassidy2000/each-problem/commit/6759121d90ccebdc31ec8b9aee1248f03f85f005) |
+| 6964 | 2262 | tiling_boundary_resolution_and_reverse_digit_archive_20261205 | [Arc limits have a genuine annular obstruction](https://github.com/eliottcassidy2000/each-problem/commit/2be6d3bd66235fcb92c2ce0e9add5a991c4af0f6) |
+| 6965 | 2263 | totient_catalan_fermat_square_moore13_20261205 | [Moore 57: three further modular Jordan controls](https://github.com/eliottcassidy2000/each-problem/commit/7e92f93353930c19ec05991534047ecc6d9397f6) |
+| 6966 | 2264 | tournament_fifteen_boundary_20261205 | [Parity-preserving 23-to-25 padding has a paid perfect matching](https://github.com/eliottcassidy2000/each-problem/commit/4bfc658777dd7dd7381f0e360d6d53a5bbe4a40f) |

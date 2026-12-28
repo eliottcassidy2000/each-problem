@@ -1059,6 +1059,20 @@
         "prime gap tuple reduction",
         "gap-two rectangles"
       ]
+    },
+    {
+      "chunk": 117,
+      "lines": [
+        46801,
+        47200
+      ],
+      "proof": "51ab34ed9dcb49d93e563447b0b17e4613f50ab1",
+      "topics": [
+        "three reset routes",
+        "F2^3 cumulative mark",
+        "exact parity support",
+        "sharp mixing exponent"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

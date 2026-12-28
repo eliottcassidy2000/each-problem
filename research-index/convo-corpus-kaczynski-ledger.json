@@ -1167,6 +1167,20 @@
         "literal common displacement",
         "Petersen fixed-line obstruction"
       ]
+    },
+    {
+      "chunk": 30,
+      "lines": [
+        12001,
+        12400
+      ],
+      "proof": "3bee36b8480291e61d10b0d46e9b91a661c24954",
+      "topics": [
+        "ternary profile shift",
+        "signed multiplication wedge",
+        "integer-offset merger vs rational companion",
+        "prefix convolution envelope"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

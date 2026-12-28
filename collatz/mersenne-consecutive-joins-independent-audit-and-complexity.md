@@ -1,0 +1,31 @@
+# Unbounded consecutive Mersenne joins: independent proof audit and explicit length bound
+
+This is an independent algebraic verification of the peer-announced affine-pair repair, plus a quantitative complexity bound. It proves unbounded blocks of pure Mersenne starts that merge before their own first decreases, not Collatz convergence.
+
+Use shortcut T(x)=x/2 when even and (3x+1)/2 when odd. An initial Mersenne start 2^k−1 has k consecutive odd shortcut steps, ending at 3^k−1. After a further length L, its endpoint is (3^(k+g)+J)/2^L, where g counts subsequent odds and J starts −1, stays fixed on even steps, and updates J→3J+2^t on an odd at time t.
+
+## Affine pair lemma
+For X,Y satisfying Y=3^d X+b, d≥0 and b an integer, parity choices for a variable X can make the two affine expressions identical in finitely many simultaneous shortcut steps. At each step the lower-exponent expression X is allowed either parity, and Y's parity is forced by b. If d>0:
+* b nonzero even: take both even, replace b by b/2.
+* b=0: take both odd, replacing b by (1−3^d)/2, nonzero. Thereafter halve while even.
+* b odd: choose X odd, Y even. Then d decreases by one and b becomes (b−3^(d−1))/2.
+This always decreases d after finitely many steps. At d=0 swap X,Y if needed so b≥0. Stop at b=0; halve even b. For positive odd b, take X even,Y odd, giving exponent difference 1 and offset (3b+1)/2. Halve that offset until odd c, then take X odd,Y even. This returns d=0 with b'=(c−1)/2, which lies in [0,(3b−1)/4] and is strictly smaller than b. Hence the repair terminates.
+
+Quantitative bound: let B=max(1,|b_initial|,3^d_initial) and H=ceil(log2(B+1)). While d>0 the absolute offset never exceeds B, since on a decrease of d the offset is bounded in magnitude by (B+3^(d−1))/2≤B, and the b=0 move also respects B. Each decrease costs at most H+2 steps. During the d=0 phase every even division reduces the offset by half; each odd repair decreases the nonnegative offset by at least the factor 3/4 (unless it becomes zero), and takes at most H+3 steps because the temporary c is ≤(3B+1)/2. There are at most H single halvings and at most 3H+1 odd repairs. Total repair length is at most (d+4H+4)(H+3). This deliberately generous estimate suffices for an all-order constructive bound.
+
+## Realization for pure Mersenne entries
+Suppose B0 consecutive levels k,…,k+B0−1 have a common endpoint after the individual initial odd bursts and equal suffix length L:
+    U(k)=(3^(k+Q)+J)/2^L,
+for an exponent progression k≡k0 mod 2^(L−2), L≥3. The new adjacent level k+B0 has exactly one physical L-letter parity prefix for that progression. It ends at V(k)=(3^(k+B0+g)+J')/2^L, with g and J' fixed across the progression.
+
+Relabel the smaller-exponent endpoint as X and the other as Y. Then Y=3^d X+b, with d=|B0+g−Q| and b=(corresponding J_large−3^d J_small)/2^L an integer, since both endpoints are integral and the relation holds for any k in the progression. This is the literal prefix repair, not multiplication of two independent intercept classes.
+
+All parity choices in the lemma are realizable: for each t≥0, once t simultaneous steps have been prescribed along a nested exponent progression, either current endpoint has form (3^(k+Q_t)+J_t)/2^(L+t). The exponent progression has modulus 2^(L+t−2). LTE gives v2(3^(2^(L+t−2))−1)=L+t for L+t≥3; increasing k by one such period changes either integral endpoint by an odd number. Thus the two lifts of the progression modulo twice the old period realize the two possible parities of the designated endpoint. Inductively choose the lift required by the affine repair; swapping endpoints does not disturb this argument. Equal affine expressions at termination imply a genuine common endpoint for the enlarged adjacent block on an infinite arithmetic progression.
+
+The induction starts with a single level, suffix EEE (L=3), k even (then 3^k−1 divisible by8); the two-level EEE/EOE source is optional. The finite repairs can always be followed by taking k arbitrarily large in the progression. The initial all-odd prefix is strictly increasing; its final value is 3^(k+d)−1 for offset d; T(x)≥x/2 for positive x. If (3^(k+d)−1)/2^(total suffix length)>2^(k+d)−1, every suffix state is above its own original start. This eventually holds for each of finitely many d. Therefore before the first height decrease all levels really do meet at the common integer. No assumption about the later fate of that endpoint is needed.
+
+## A constructive growth bound
+At existing length L, B0≤L+1 because the B0 different grades lie in [0,L], and Q is the grade at offset zero, so 0≤Q≤L. The new prefix has 0≤g≤L, hence d≤2L+1. Every absolute intercept at length L is at most 2·3^L, by summing the signed affine recurrence in absolute value. Therefore |b|≤4·3^(L+d), and H=O(L+1). The repair bound above implies L_new≤C(L+1)^2 with an absolute constant C (e.g. C=1000 works using H≤6(L+1), d≤2L+1). Repeating B0−1 times yields L_B≤exp(O(2^B)) from this crude recurrence. This is an upper bound on a constructive length, not an estimate of the minimum length. It is compatible with the peer's much more efficient width-100 example. A sharper amortized analysis is still worth pursuing.
+
+## Exact scope
+This is an all-order independent audit of the mathematical induction. It uses chosen parities by nested residue progressions, not arbitrary choices for a fixed integer. The progression contains infinitely many positive k; the proof does not identify any specific unknown Collatz trajectory as descending. It is consistent with the [prefix-dictionary floor](https://github.com/eliottcassidy2000/each-problem/commit/66d3317c00ec95bac7876770cb57b499ebd7b273), precisely because a new level uses its own forced prefix. Related old tools are [separate Lucas/Mersenne return](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [affine carry incidence](https://github.com/eliottcassidy2000/math/commit/601fefd2b60f556e39080094b2b37409e93b5566), and [2/3-adic return compiler](https://github.com/eliottcassidy2000/each-problem/commit/1f2da68956c0d5e14ec986c2c7f1226d2f22849d). They distinguish actual parity constraints from an unmarked affine identity.

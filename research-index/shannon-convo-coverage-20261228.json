@@ -809,9 +809,20 @@
       "path": "algebra/shannon-convo-103-divided-power-jordan-and-finite-time-observer.md",
       "finding": "Exact minimal p-power divided-power algebra generators, equal all-dimension additive/unipotent Jordan decks, and sharp finite-time error-correcting read bank.",
       "status": "full segment read; proved algebraic state/observer model, not Gilbreath or Chan–Pak"
+    },
+    {
+      "chunk": 62,
+      "range": [
+        26514,
+        27080
+      ],
+      "commit": "4ae3e3c895678c7b7f685373aee5b6c8dd6da578",
+      "path": "algebra/shannon-convo-062-affine-reversible-horizon-memory-tariff.md",
+      "finding": "Exact L(d−r) affine simulator memory and nonlinear constant-map memory contrast; finite horizon rank/tiling model.",
+      "status": "full segment read; exact finite-state theorem, not Collatz/Fermat proof"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 62
+  "next_chunk": 25
 }

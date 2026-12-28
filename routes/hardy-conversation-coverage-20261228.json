@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 71,
+  "next_chunk": 72,
   "completed": [
     {
       "chunk": 66,
@@ -53,6 +53,15 @@
       ],
       "commit": "2803ddfc922ae131645e958410f01b989c974c9a",
       "topic": "cyclotomic companion optimal one-apex length, three-mark rigidity, first companion 13 obstruction"
+    },
+    {
+      "chunk": 71,
+      "lines": [
+        35001,
+        35500
+      ],
+      "commit": "87ff493367c772af6efffd6410a79c6bc5cdf802",
+      "topic": "ternary Moore shear code weight 78 bound and named group-divisible boundary design"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

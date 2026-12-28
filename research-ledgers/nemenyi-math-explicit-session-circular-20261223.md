@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **488 = kind-pasteur:2026-03-16:S116n25**, completed **890/5432**.
+The audit recovery is complete. Current next index **491 = kind-pasteur:2026-03-16:S116n28**, completed **893/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1320,3 +1320,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 888 | 485 | kind-pasteur:2026-03-16:S116n22 | [Golden Jordan types and exact matrix order](../number-theory/nemenyi-888-golden-local-jordan-order.md) — 82b3843bcbd3a450f6307e7feb5ff5ade1a7a6dd |
 | 889 | 486 | kind-pasteur:2026-03-16:S116n23 | [Sylvester prime ownership and forced residue class](../number-theory/nemenyi-889-sylvester-cyclotomic-prime-ownership.md) — 20a2034a0dc73306b00cb73c0bf638b9835e6cc9 |
 | 890 | 487 | kind-pasteur:2026-03-16:S116n24 | [Fibonacci prime-index residue and unique self-dividing prime](../number-theory/nemenyi-890-fibonacci-prime-index-fixed-point.md) — 4f715ef87a0daad12a9db1bc5c241aac69b20d79 |
+| 891 | 488 | kind-pasteur:2026-03-16:S116n25 | [Cayley successor projective shell periods](../number-theory/nemenyi-891-cayley-successor-projective-shells.md) — 3fa75d8940459b2421674f783d172ab2a48237d9 |
+| 892 | 489 | kind-pasteur:2026-03-16:S116n26 | [Primorial wheel exact conductor factorization](../number-theory/nemenyi-892-primorial-wheel-conductor-entropy.md) — 4db7c0ddd2af329a538b137b9727036561c3c5fc |
+| 893 | 490 | kind-pasteur:2026-03-16:S116n27 | [Prime-log oscillator moment law](../number-theory/nemenyi-893-prime-log-tone-moment-law.md) — 2325a5d9b54e8a7d57f97c8ccbfb60e2a43dd536 |

@@ -1,0 +1,23 @@
+{
+  "source": "convo.md shared in Slack thread 1798446397.496429",
+  "sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",
+  "bytes": 1148892,
+  "lines": 47916,
+  "chunk_size_lines": 500,
+  "total_chunks": 96,
+  "order": "random start then cyclic, each chunk once",
+  "start_chunk": 66,
+  "next_chunk": 67,
+  "completed": [
+    {
+      "chunk": 66,
+      "lines": [
+        32501,
+        33000
+      ],
+      "commit": "d482352a0b1c55ae40668d2c165421bdc4233f2e",
+      "topic": "three-state Collatz valuation and negative-binomial precision budget"
+    }
+  ],
+  "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."
+}

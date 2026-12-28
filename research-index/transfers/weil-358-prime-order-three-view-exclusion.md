@@ -1,0 +1,12 @@
+# Chronological transfer 358/5415 — prime-order strong presentation cutoff
+
+Source index 5003: [Opus Oct20 S48](https://github.com/eliottcassidy2000/math/commit/5ce22d4ecb752c1a38df8bc739aa7751932755fd). Inherits THM-4741 and its correction of the pendant law, not the earlier incorrect census inference. The all-order question HYP-9352 asks whether every strong tournament of order >=6 has tc=H/|Aut|>3.
+
+## Prime-order subfamily (proved)
+Let p>=11 be prime, T strong. For any Hamiltonian cycle C the source's rotation inequality gives tc >= p/|Z_C|, where Z_C is the stabilizer of its cyclic order (subgroup of C_p). If tc>=p we are done. Otherwise |Z_C|=p, so Aut(T) is transitive on p vertices. Apply Burnside's prime-degree theorem in its affine formulation ([Müller, short proof](https://arxiv.org/abs/math/0310200)): either 2-transitive, impossible on a tournament, or conjugate to a subgroup of AGL(1,p). Any tournament automorphism has odd order, since an involution would exchange a pair and reverse its arc. Thus |Aut(T)| <= p(p-1)/2.
+
+The [Busch strong path bound](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v13i1n3) gives H>=5^((p-1)/3). Consequently tc >= 2*5^((p-1)/3)/(p(p-1)) whenever tc<p. At p=11 this bound is greater than 3 and the bound is increasing thereafter (log derivative log(5)/3 -1/p-1/(p-1)>0). More uniformly tc>=min(p,2*5^((p-1)/3)/(p(p-1))). Since tc is odd, tc>=5. At p=7 the source's complete census gives tc>=9. The only prime strong orders below 7 are C3 and order 5, the known T5 exception. Hence strong tc=3 cannot occur at any prime p>=7. This is a deduction from the cited theorems, not a new minimum-path theorem.
+
+More generally n/|Z_C| is divisible by the full 2-part of n for every cycle; tc<=3 forces v2(n)<=1. If n is a pure power of 2 >=4 then tc>=n. The composite odd and twice-odd branches remain.
+
+The matched physical-mark distinction in [near-anti witnesses](https://github.com/eliottcassidy2000/each-problem/commit/74514174a6e311cfeff2a08c67deff7273f93260) motivates keeping the cyclic stabilizer instead of inferring transitivity from an abstract group size. Three archive threads: [directed cycle sigma pairing](https://github.com/eliottcassidy2000/math/commit/f29d7762646a196bb1b969ed1a20039971ecebe3), [finite orbit exception](https://github.com/eliottcassidy2000/math/commit/04f449d74770f8cece0b27fa206a658ab9b53b96), [orbit type and free action](https://github.com/eliottcassidy2000/math/commit/21a5c18c96e62b94a63816b4373a79c19db48418).

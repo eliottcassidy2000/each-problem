@@ -1,0 +1,6 @@
+# Transfer 2852: exact near-top mass of the dense core, every modulus
+Source https://github.com/eliottcassidy2000/math/commit/6b5f63554eadfba9055d1fef159078c4ef2c69fc (Klein S8).
+For S={1,...,q−1}, q>=3, min clearance h(t)=min ||st||. On a consecutive Farey interval a/b<c/d of order q−1, the clearance is min(bt−a,c−dt) (unimodular basis proof: any smaller denominator rational is outside the chamber, and its signed coordinate coefficients give a distance at least the smaller of the two endpoint terms). Max in this interval=1/(b+d). Since b+d>=q, only the intervals with b+d=q can contribute at threshold 1/(q+1)<h<=1/q.
+These intervals correspond bijectively to reduced a'/q; their two endpoint denominators b,d=q−b satisfy b a'≡1 mod q, so b ranges over the units. Each contributes width (1/q−h)(1/b+1/d). Consequently exact near-top good mass is
+m_h=2(1/q−h) sum_{1<=b<q,gcd(b,q)=1}1/b.
+At h=1/q the surviving points are precisely the units a'/q, measure zero. At q=14 the coefficient is 2(1+1/3+1/5+1/9+1/11+1/13); each individual branch has a different width. This is an actual angular distribution, not inference from a symmetric count or a universal correlation floor. No proof of a lower bound for arbitrary 13-speed sets.

@@ -490,6 +490,19 @@
         "digit connectivity entropy",
         "sharp odd and dyadic Smith distinction"
       ]
+    },
+    {
+      "chunk": 17,
+      "lines": [
+        6801,
+        7200
+      ],
+      "proof": "eacf8f2f2c4dc91f994cac082446ee6416b54dfa",
+      "topics": [
+        "two-dimensional rectangle gauges",
+        "optimal 13 universal error bank",
+        "product cut code distances"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

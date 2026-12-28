@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 304,
+  "next_index": 305,
   "completed": [
     {
       "index": 5227,
@@ -2949,6 +2949,12 @@
       "id": "kind-pasteur:2026-03-14:S108d",
       "commit": "21f52ebba26341a05c9c71e2ad5fb7e368e31fdc",
       "path": "research/hardy-s108d-delannoy-duality-grand-formula-bias.md"
+    },
+    {
+      "index": 304,
+      "id": "kind-pasteur:2026-03-14:S108e",
+      "commit": "05ac8465f2668d4a5e49dd147cf7a62a9abd2d4c",
+      "path": "research/hardy-s108e-forbidden-neighbor-inclusion-exclusion.md"
     }
   ],
   "initial_manifest": {

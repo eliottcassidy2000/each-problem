@@ -1,0 +1,8 @@
+# Replace quasicrystal language by a literal shifted correlation
+Source: https://github.com/eliottcassidy2000/math/commit/33be08c15c095050cba1b5268bd27216b8b8928e (S116k3).
+
+For fixed integer r≥1, define C(g)=∏_{odd p|g}(1+1/(p−2)). Then uniformly as X→∞ with r fixed,
+(1/X)Σ_{g≤X} C(g)C(g+r) = ∏_{p>2}[1+2/(p(p−2))+1[p|r]/(p(p−2)^2)] + O_r(log²(2X)/X).
+Proof: expand both as divisor sums over squarefree odd d,e with a(d)=∏1/(p−2). The congruences d|g,e|g+r are compatible iff gcd(d,e)|r, and then count X/lcm(d,e)+O(1). The total floor error is O(log² X) since Σ_{d≤X}a(d)=O(log X) (expand a(d)=(1/d)∏(1+2/(p−2)) over squarefree factors; Σ_e ∏2/(p−2)/e converges). The omitted main-term tails are O_r(log X) after multiplying by X, using 1/lcm(d,e)=gcd(d,e)/(de)≤r/(de) on compatible terms and dyadic summation. The infinite main sum factors primewise with the displayed terms. For r=0 one instead obtains the exact second-moment Euler product by the single-variable expansion C(g)^2; its local factor is the displayed one with all primes dividing r.
+
+For any finite prime bank the same formula is exact when averaging over its full CRT period. Relative to the square of the mean, primes not dividing r contribute a factor below 1 (denominator includes 1/[p²(p−2)²] omitted by disjointness), while primes dividing r contribute above 1. Thus the literal chord function has an all-order multiplicative autocorrelation register; at r a power of two the limiting covariance is strictly negative. These are correlations across natural-number gap LABELS, not autocorrelations of actual successive prime gaps or a proof of quasicrystalline order.

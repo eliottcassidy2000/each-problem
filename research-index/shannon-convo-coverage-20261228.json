@@ -567,9 +567,20 @@
       "path": "collatz/shannon-convo-077-ternary-shear-dimension-20261228.md",
       "finding": "Exact minimal vector dimension for a primitive multiplicative clock, and exact affine dimension for simultaneous carry.",
       "status": "full segment read and theorem proved; Collatz remains open"
+    },
+    {
+      "chunk": 8,
+      "range": [
+        2362,
+        2636
+      ],
+      "commit": "f5071f5d3464b23ca677b26a0dc7e476d5cc3837",
+      "path": "chan-pak/shannon-convo-008-pfaffian-gap-register-20261228.md",
+      "finding": "Exactly two extra central-scale readings recover all gaps from consecutive Pfaffian windows; exact candidate interval product.",
+      "status": "full segment read and theorem proved; Chan–Pak remains open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 8
+  "next_chunk": 51
 }

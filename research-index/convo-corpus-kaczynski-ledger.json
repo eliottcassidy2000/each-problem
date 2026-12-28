@@ -1020,6 +1020,18 @@
         "missing eleven clock in ramified cubic sieve",
         "all-order nested 23-adic divisibility progression"
       ]
+    },
+    {
+      "chunk": 70,
+      "lines": [
+        28001,
+        28400
+      ],
+      "proof": "f0236b0625ac0558a6a6039f51b5b2b691178383",
+      "topics": [
+        "odd A000568 Burnside sector next-bit law",
+        "singleton profile and nonunit interaction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

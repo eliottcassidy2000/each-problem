@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 96,
+  "next_chunk": 1,
   "completed": [
     {
       "chunk": 66,
@@ -278,6 +278,15 @@
       ],
       "commit": "eeaafef0a6090173ae83612c947058509c866779",
       "topic": "finite nonabelian clock obstruction and exact S3 total variation"
+    },
+    {
+      "chunk": 96,
+      "lines": [
+        47501,
+        47916
+      ],
+      "commit": "b1ff0e499b9ae176180ffdc1d838e955dd43a4eb",
+      "topic": "sharp binary cycle-coordinate edit radius, balanced triangle packing and exact near-extremal algorithm"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

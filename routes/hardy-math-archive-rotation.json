@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 325,
+  "next_index": 326,
   "completed": [
     {
       "index": 5227,
@@ -3075,6 +3075,12 @@
       "id": "opus:2026-03-14:S68",
       "commit": "69fa8d924388ebb3da809dc92e576e3515b29afa",
       "path": "research/hardy-s68-pfaffian-induced-deck-lifting.md"
+    },
+    {
+      "index": 325,
+      "id": "opus:2026-03-14:S71d",
+      "commit": "a61e9e10a2b0db7e113f3a46cb27498a11ffff7b",
+      "path": "research/hardy-s71d-complementary-triangle-gap-and-three-register.md"
     }
   ],
   "initial_manifest": {

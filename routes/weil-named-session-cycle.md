@@ -1738,3 +1738,10 @@ Next index4991. Scope: local detector density, finite equivariant complex obstru
 - **348/5415 contiguous** · index4993 · Opus Oct19 S45 · [Complete-bipartite cyclic witness formula](https://github.com/eliottcassidy2000/each-problem/commit/6c37d2ac79752214ebf20513929a85e0f61de288).
 
 Next index4994. Scope: finite entry deadline, mixed-characteristic clock counterexample, restricted witness subfamily; no global Gilbreath or odd-symmetry positivity theorem.
+
+
+- **349/5415 contiguous** · index4994 · Oct19 S7 rational quadratic denominators · [Exact period-specific two-edge table](https://github.com/eliottcassidy2000/each-problem/commit/e4a6f2f19db5e09f964ee3353a90fc4a3bfd8b61).
+- **350/5415 contiguous** · index4995 · Oct20 dated coloring clock · [Linear observer rank distribution](https://github.com/eliottcassidy2000/each-problem/commit/548fe0170fe8aacbacbca85d7b2506992b9a3814).
+- **351/5415 contiguous** · index4996 · Oct20 dated geometric arithmetic · [Observable product arity equals code radius](https://github.com/eliottcassidy2000/each-problem/commit/d6e43adb09e3ab076dd7d5fbae0ff8021fad10ca).
+
+Next index4997. Scope: exact primitive-word local signatures, fixed-degree primary observer recovery, joint-law product radius; no rational-cycle exclusion for unbounded denominators or Collatz completeness claim.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 317,
+  "next_index": 318,
   "completed": [
     {
       "index": 5227,
@@ -3027,6 +3027,12 @@
       "id": "kind-pasteur:2026-03-14:S110f",
       "commit": "dae7669ef7dcc6ccc18f91ef5d5b9e96bb1fbdae",
       "path": "research/hardy-s110f-poisson-amplified-walsh-energy.md"
+    },
+    {
+      "index": 317,
+      "id": "kind-pasteur:2026-03-14:S110g",
+      "commit": "27ea75891c955a1c6c20851ca850d58c46a70e5c",
+      "path": "research/hardy-s110g-pinned-chart-tribonacci-antipode.md"
     }
   ],
   "initial_manifest": {

@@ -44,7 +44,7 @@ For e=0 let chi=(5/p). The number of norm-one states is (p−chi)p^(k−1); each
 
 ## 4. Independent exact checks
 
-Enumerated every norm-one point modulo p^k<=250, p in {3,5,7,11}; for every h=e..k grouped by (t mod p^k, v mod p^(k−h)). Compared actual fiber sizes for 2,122 state/menu entries, plus 28 maxima. This includes hypothetical h values even when no special stride is chosen; the proof applies to any such observed precision.
+Enumerated every norm-one point modulo p^k<=250, p in {3,5,7,11}; for every h=e..k grouped by (t mod p^k, v mod p^(k−h)). Compared actual fiber sizes for 2,122 state/menu entries, plus 30 maxima. This includes hypothetical h values even when no special stride is chosen; the proof applies to any such observed precision.
 
 For example p=3,k=4,h=2 gives 108 source states, 68 history classes, and maximal fiber 9. At p=5,k=3,h=1 there are 250 states, 50 history classes, max 5; h=2 gives 42 classes, max 25.
 

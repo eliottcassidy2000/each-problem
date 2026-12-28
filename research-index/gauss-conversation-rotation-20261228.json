@@ -1450,7 +1450,19 @@
         "cyclic exterior nilpotent schedule",
         "SO3 equivariant rotation"
       ]
+    },
+    {
+      "id": "T09.4",
+      "commit": "592ca5762e66e72085fabac8ff1d13a22f30928d",
+      "topics": [
+        "Fermat Berggren Smith factors",
+        "tetrahedral frame holonomy",
+        "X3 A4 binary tetrahedral 24-cell",
+        "Egyptian fraction support-Dirichlet profile",
+        "finite-difference prefix decoding",
+        "cyclic versus linear Hamilton compiler"
+      ]
     }
   ],
-  "next": "T09.4"
+  "next": "T13.4"
 }

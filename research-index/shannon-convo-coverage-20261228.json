@@ -820,9 +820,20 @@
       "path": "algebra/shannon-convo-062-affine-reversible-horizon-memory-tariff.md",
       "finding": "Exact L(d−r) affine simulator memory and nonlinear constant-map memory contrast; finite horizon rank/tiling model.",
       "status": "full segment read; exact finite-state theorem, not Collatz/Fermat proof"
+    },
+    {
+      "chunk": 25,
+      "range": [
+        9407,
+        9926
+      ],
+      "commit": "42c1898ec3e2c667c1e2839b113c275d8203a152",
+      "path": "collatz/shannon-convo-025-finite-prime-alphabet-escape-20261228.md",
+      "finding": "Explicit height-to-radical bound at every odd Collatz transition; uniform finite-alphabet escape or cycle theorem and effective search for each specified support.",
+      "status": "full segment read; deduction from pinned cyclic-height theorem, not unrestricted Collatz"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 25
+  "next_chunk": 44
 }

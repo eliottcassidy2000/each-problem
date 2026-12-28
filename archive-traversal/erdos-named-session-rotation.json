@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2583,
-  "next_id": "mac-mini:2026-06-29:S4",
+  "next_index": 2584,
+  "next_id": "mac-mini:2026-06-29:S5",
   "completed": [
     {
       "index": 2283,
@@ -4618,6 +4618,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s3-reflected-continuous-floor-to-digit-cdf.md",
           "commit": "c3d8206f5a7f53059a9578dd92337c70d0c230d0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2583,
+      "id": "mac-mini:2026-06-29:S4",
+      "source": "66c9e21c09050c608929d23b2bd96c76585e9bbf",
+      "output": "lonely-runner/erdos-named-02583-mac-mini-s4-sharp-dyadic-gap-sheet-capacity.md",
+      "commit": "185fcb6a8b74382332db788bb4a22e127a3c9c9c",
+      "proof": "Sharp dyadic valuation-gap physical sheet capacity and rational attaining witnesses; positive measured subclass",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-mac-s4-gap-sheet-capacity.md",
+          "commit": "3e62c72cf033d2b251426ef4479a93819caf5c53",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "32/erdos-mac-s4-six-odd-two-surviving-lifts.md",
+          "commit": "6b33abd9c8db4a039aca500412e8e6bd0b6b2dbe",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s4-valuation-gaps-to-grid-capacity.md",
+          "commit": "02a7d08b87507edecc3929f5a0de37d12314863e",
           "verified": true
         }
       ]

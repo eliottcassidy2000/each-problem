@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 315,
+  "next_index": 316,
   "completed": [
     {
       "index": 5227,
@@ -3015,6 +3015,12 @@
       "id": "kind-pasteur:2026-03-14:S110d",
       "commit": "078e05f43070dadca79f357d6e1267e5456c04e1",
       "path": "research/hardy-s110d-delannoy-bernoulli-walsh-energy.md"
+    },
+    {
+      "index": 315,
+      "id": "kind-pasteur:2026-03-14:S110e",
+      "commit": "aa9a4b84b09628ede273a2c448a26d4454b62b81",
+      "path": "research/hardy-s110e-valley-word-walsh-loss.md"
     }
   ],
   "initial_manifest": {

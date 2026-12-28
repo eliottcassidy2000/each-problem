@@ -1477,3 +1477,9 @@ Direct supplement [accelerated runner exact tie-gauge deficit law](https://githu
 - **225/5415 contiguous** · index4870 · Klein July23 S409 · [dilation invariance and bounded Riesz plateau loss](https://github.com/eliottcassidy2000/each-problem/commit/c2c5bbe0a221a7a40ed225a69adca8a99f0e401a).
 
 Direct supplement [two-apex ordered-cover weighted circulation and independent finite census](https://github.com/eliottcassidy2000/each-problem/commit/cf94fb2a837ecea4d44e538e358fd511e785ed49). Next index4871. No all-order scalar orientation reconstruction or unrestricted LRC claim.
+
+- **226/5415 contiguous** · index4871 · Klein July23 S411 · [exact AP clearance moment distribution](https://github.com/eliottcassidy2000/each-problem/commit/9d231fe4009f1579cdc18df633db8fc895c4024c).
+- **227/5415 contiguous** · index4872 · Klein July23 S412 · [exact AP Fourier/Riesz integral](https://github.com/eliottcassidy2000/each-problem/commit/489a6376d0ed196dfd88fe11b81151167b1bfbe8).
+- **228/5415 contiguous** · index4873 · Klein July23 S413 · [exact squared-distance Chebyshev covariance](https://github.com/eliottcassidy2000/each-problem/commit/4b0ff37f06681eae5cfbfa8267fdde1f25e6f60c).
+
+Direct supplement [six-runner safe mass improved to 82/385 via two graph layers](https://github.com/eliottcassidy2000/each-problem/commit/c1a022454e39a07c678797c454bba5db0e53335d). Next index4874. No unrestricted LRC or source identification.

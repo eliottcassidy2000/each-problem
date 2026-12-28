@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **461 = kind-pasteur:2026-03-16:S116m13**, completed **863/5432**.
+The audit recovery is complete. Current next index **464 = kind-pasteur:2026-03-16:S116n**, completed **866/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1293,3 +1293,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 861 | 458 | kind-pasteur:2026-03-16:S116m10 | [Paley path orbits do not preserve the Eisenstein split-prime rule](../tournament-hamilton-counts/nemenyi-paley-orbit-eisenstein-obstruction-20261228.md) — 0d4209eff1579c0d81c7d27707cd3f63d9afddae |
 | 862 | 459 | kind-pasteur:2026-03-16:S116m11 | [Triangle count is the exact second Walsh eigenprojection of Hamilton paths](../tournament-hamilton-counts/nemenyi-triangle-walsh-eigenprojection-20261228.md) — aabc4e32d579e1fd60c14f7d2fa70baa4f394608 |
 | 863 | 460 | kind-pasteur:2026-03-16:S116m12 | [Every finite-residue proper Cayley height fails on both Collatz rails](../collatz/nemenyi-finite-residue-proper-cayley-descent-obstruction-20261228.md) — 1174d07a1e052b2856a7abb321f1768d2a35c834 |
+| 864 | 461 | kind-pasteur:2026-03-16:S116m13 | [Hamilton-count membership has a finite strong-core certificate](../chan-pak/nemenyi-hamilton-membership-finite-strong-core-bound-20261228.md) — 0dc3126c15ddaa4f6ef88de29340272dbc9d6ebb |
+| 865 | 462 | kind-pasteur:2026-03-16:S116m14 | [Exact Mersenne and Fermat intersections of the cyclotomic map](../number-theory/nemenyi-sylvester-binary-intersections-nagell-20261228.md) — 5e360593385d25f2d33ba8ec5a1750d153559598 |
+| 866 | 463 | kind-pasteur:2026-03-16:S116m15 | [The 42 to 43 step has a sharp second four-reciprocal rung](../number-theory/nemenyi-four-reciprocal-hurwitz-two-rungs-20261228.md) — 588a55983bd7bd016cf20f35086e70d4706e4e62 |

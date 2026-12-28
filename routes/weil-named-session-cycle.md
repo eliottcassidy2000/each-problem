@@ -1459,3 +1459,9 @@ Direct supplement [exchangeable literal sign-bank parity boundary](https://githu
 - **216/5415 contiguous** · index4861 · kind-pasteur July23 S137 · [all-factor acceleration tightness and maximizer proof](https://github.com/eliottcassidy2000/each-problem/commit/41315a919eab798eef1f73a39209e96b99d618fd).
 
 Next index4862. Exact restricted acceleration family, not classification of arbitrary tight instances or general LRC.
+
+- **217/5415 contiguous** · index4862 · Klein July23 S402 · [rational rapidity prime rank](https://github.com/eliottcassidy2000/each-problem/commit/456c3e282e62c389e31766ecebacbb3070ef0966).
+- **218/5415 contiguous** · index4863 · Klein July23 S403 · [tent/log Fourier overlap](https://github.com/eliottcassidy2000/each-problem/commit/aa7dca30027dfba431f4f3d37de095b11f9d434b).
+- **219/5415 contiguous** · index4864 · Klein July23 S404 · [Riesz curvature fingerprint](https://github.com/eliottcassidy2000/each-problem/commit/7fb392f4218413713489d5b4512a490776ff419a).
+
+Direct supplement [weighted marginal coupling discrepancy](https://github.com/eliottcassidy2000/each-problem/commit/6c2fe643e9ceb4acd5270f4e4660119ebc4e65ac). Next index4865. No physical coupling realization or unrestricted LRC claim.

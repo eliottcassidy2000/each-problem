@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 93,
+  "next_chunk": 94,
   "completed": [
     {
       "chunk": 66,
@@ -251,6 +251,15 @@
       ],
       "commit": "b2ca3ceb2937a475947325318e3cc0500477ac7f",
       "topic": "sharp circular coherence/separation relation, occupied-arc stability and higher harmonic divisibility"
+    },
+    {
+      "chunk": 93,
+      "lines": [
+        46001,
+        46500
+      ],
+      "commit": "1cf09eaeeb646d86fd9cdd00cf7e85ad9aea8cf9",
+      "topic": "exact global calibrated cosine clock bifurcation and critical rate"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -1,0 +1,32 @@
+# Convo C011: exact Berggren modular holonomy and the binary tetrahedron
+
+Read lines 3471–3856 of convo.md. They connect the Fermat Smith quotient of the growing Berggren tetrahedron to level-three modular geometry and the 24-cell, while observing that a tree alone has no holonomy. We supply an explicit comparison graph with literal word transport, and classify its return group rather than inferring it from a repeated clock.
+
+Source: [Berggren Smith tetrahedron](https://github.com/eliottcassidy2000/math/blob/main/research/berggren-tetrahedron-smith-and-fermat-rungs.md). For the Euclid pair (m,n), a=m²−n²,b=2mn,c=m²+n², the three child maps of that source act by
+```
+A=[2,-1;1,0], B=[2,1;1,0], C=[1,2;0,1].
+```
+All positive tree words applied to (2,1) stay legal primitive Pythagorean pairs. Determinants are +1,-1,+1. Retain the oriented frame on the A,C subtree first, then add B.
+
+## Exact component and return theorem
+For every odd Q>=3, consider the directed labeled graph of ALL pairs mod Q with one outgoing arc for each of A,C (or A,B,C). Then:
+1. The strongly connected components are exactly gcd(m,n,Q)=d, one for every divisor d|Q. Their sizes are J_2(Q/d)=(Q/d)^2 product_(p|Q/d)(1−1/p²), with J_2(1)=1.
+2. Its primitive component has Q² product_(p|Q)(1−1/p²) vertices. The ordinary oriented group returning to a fixed primitive vector is cyclic of order Q. Adding B extends it to a dihedral group of order 2Q.
+3. Attach a frame in SL_2(F_3), transported by the actual reductions of A,C. The *full* subgroup realized by positive closed words at a fixed primitive arithmetic vertex mod Q is SL_2(F_3), of order 24, if 3 does not divide Q; if 3 divides Q, it is the stabilizer of the reduced nonzero vector, cyclic of order 3. With B included the corresponding GL_2(F_3) return groups are order 48 and 6, respectively. The order-six group is S_3. Modulo the central sign, the oriented frame is the tetrahedral action.
+
+## Proof
+C is the upper elementary unipotent E_12(2), and C^(-1)A=S=[0,-1;1,0]. The inverse exists as a positive power modulo any finite Q. Because Q is odd, powers of C give all upper elementary matrices; conjugation by S gives all lower ones. These generate SL_2(Z/Q). Here is a constructive argument valid for composite Q: the first column (a,b) of a determinant-one matrix is primitive, so choose t modulo Q with a+tb a unit by CRT (for each p|Q avoid at most one residue). Upper and lower echelon operations make that column (u,0); the diagonal matrix diag(u,u^(-1)) itself is a product E12(u−1) E21(1) E12(u^(-1)−1) E21(−u). Finish with an upper elementary operation. Thus the finite directed semigroup equals the full group. Adding B, whose determinant is -1, gives exactly all matrices of determinant ±1. This generation conclusion is over an odd modulus, not an assertion about the unrestricted integral tree group.
+
+For a general vector v, all generators preserve gcd(v,Q). If that gcd is d, divide by d to obtain a primitive vector mod Q/d. Every primitive vector is the first column of a determinant-one matrix (Bezout produces the second column). Reduction SL_2(Z/Q)→SL_2(Z/(Q/d)) is onto: lift elementary generators using the preceding generation proof. Hence each gcd class is transitive; the CRT count of primitive pairs is J_2. Returning to a primitive vector is conjugate to fixing (1,0), whose oriented stabilizer is [1,b;0,1] and whose full stabilizer is [1,b;0,±1]. These give the cyclic and dihedral structures.
+
+For the frame, simultaneous reduction modulo lcm(3,Q) gives the same generation. If 3∤Q, CRT makes the frame and arithmetic transformation independent, and an arbitrary frame element is compatible with an arithmetic stabilizer. When B is admitted determinant signs must match, but the arithmetic stabilizer has both signs and hence imposes no restriction. If 3|Q, any arithmetic return necessarily fixes the reduced vector mod3. Conversely, conjugate that vector to (1,0) using a determinant-one lift over Z/Q. Every mod3 stabilizer element [1,b;0,±1] lifts to the identical form over Z/Q and fixes the original primitive vector after conjugating back. Positive words realize all of them because the finite semigroup is the group. The oriented stabilizer has three elements, and the determinant-minus-one matrix inverts it in the full stabilizer.
+
+This makes the frame coupling a genuine holonomy quotient: each return is an actual finite word in child maps. Each positive word evaluated at the root remains an actual Pythagorean pair, although a closed modular word is not a closed path in the infinite tree. Identity powers allow arbitrarily long realizations of each holonomy element.
+
+## Consequence for the Fermat question
+The archived Smith path gives F_j=2^(2^j)+1 as the odd part of the largest/middle lattice-factor quotient. At Q=F_j, the modular Berggren graph has exactly two strong components iff F_j is prime. Thus exactly five Fermat primes is equivalent to precisely five rungs having only the zero and primitive components. All composite layers have one extra component per additional divisor. This is a literal transport formulation but does not prove that future rungs split.
+
+The 24-cell frame by itself is *provably blind* to that split: every j>=1 has F_j≡2 mod3, so every one of those layers has the same full 24-element oriented return group, prime or composite. Q=3 (the initial Fermat prime) is the genuinely different three-element holonomy case. A detector must retain arithmetic gcd components or an equivalent mark, not just a local rotation group.
+
+## Connections
+[The source's growing tetrahedron](https://github.com/eliottcassidy2000/math/blob/main/research/berggren-tetrahedron-smith-and-fermat-rungs.md) preserves actual integer geometry; [Lucas/Mersenne separate clocks](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac) distinguish synchronized returns; [marked integral divisor directions](https://github.com/eliottcassidy2000/math/commit/56ff9c08132d44645792a1cb6d4333eaf0564675) distinguish physical prime depth. The peer's [non-prime-power Zsigmondy erasure result](https://github.com/eliottcassidy2000/proven-conjectures/commit/f23ca76bca4b5cde70ce036ea688156b1fa8186b) exposes a complementary whole-prime redundancy. Neither one forces a new nonunit gcd layer at every future Fermat rung. The exact frame classification shows why adding an unmarked 24-cell to every rung cannot itself solve that problem.

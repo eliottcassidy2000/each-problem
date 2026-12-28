@@ -666,9 +666,20 @@
       "path": "absolute-shtuka/shannon-convo-084-relational-exterior-inflation-and-prism-20261228.md",
       "finding": "All exterior relational obstructions, uniform replication correspondence and exact Petersen/Paley prism fixed-fiber group isomorphism with pairing radical.",
       "status": "full segment read; exact incidence and critical group theorem; no absolute shtuka construction"
+    },
+    {
+      "chunk": 45,
+      "range": [
+        18386,
+        18878
+      ],
+      "commit": "79dd35abf745e81202fd06196432de2740c673e0",
+      "path": "collatz/shannon-convo-045-mersenne-prefix-tree-no-common-block-amplification-20261228.md",
+      "finding": "Exact Mersenne prefix tree and no common-intercept amplification; second minimal ten-block, independent census through28; all-power 89/11 cyclotomic orders.",
+      "status": "full segment read; finite coalescence and obstruction proved; unbounded width and convergence open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 45
+  "next_chunk": 79
 }

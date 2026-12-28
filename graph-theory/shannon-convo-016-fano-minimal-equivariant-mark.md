@@ -1,0 +1,32 @@
+# Fano point/line rational equivalence: sharp eight-state mark repairs the integral obstruction
+
+Source: conversation corpus chunk16, lines 5549–5997. It discusses the Fano incidence map B, invertible rationally, with determinant 24 and a nontrivial integral cokernel, and the associated rationally equivalent permutation representations. We ask what common auxiliary finite G-set can turn the two literal point/line actions into an equivariant bijection, and whether an integral module can do better.
+
+Let G=GL_3(F_2), |G|=168; X its seven nonzero vectors (points), Y its seven hyperplanes (lines, equivalently nonzero covectors). Both actions are faithful, transitive, rationally equivalent via incidence. They are not isomorphic as G-sets.
+
+**Theorem.** The minimum size of a nonempty common finite G-set M such that X×M and Y×M are G-isomorphic is eight. The same lower bound holds even if we ask only that their F_2-permutation modules be isomorphic (therefore also over Z). The unique minimal mark up to G-isomorphism is the action on the eight Sylow-7 subgroups, G/N_G(C7). This is a tensor/product mark, not ordinary direct-sum stabilization.
+
+## Eight-state construction
+A Singer group C7 acts regularly on both X and Y. For X identify F_2³ with F_8 and let C7=F_8^× act by multiplication; on Y no nonidentity element can fix a nonzero covector, because multiplication by a≠1 differs invertibly from the identity. Its normalizer has order 21: the conjugating automorphism of C7 must carry a primitive root to a conjugate over F_2, one of the three Frobenius powers, and all these powers are realized. Equivalently, 168/(7·3)=8.
+
+Write H=N_G(C7). Its point and line actions are transitive of degree7, and stabilizers have order3. These are Sylow-3 subgroups of H and are conjugate, so X restricted to H is isomorphic to Y restricted to H. Take M=G/H. The canonical G-set identification X×G/H ≅ G×_H X follows from (x,gH)↦[g,g^{-1}x]; induce the H-equivariant bijection to obtain the claimed G-equivariant repair. The resulting 56-element marked sets do not give an unmarked integral isomorphism of the original seven coordinates.
+
+## Lower bound, even for F2-modules
+Choose the 2-group U={I+vφ : φ(v)=0} for one nonzero vector v. Here φ ranges over the two-dimensional annihilator, so U has order4 and is elementary abelian. Its common fixed point is precisely v, giving |X^U|=1, whereas the fixed nonzero covectors are all those vanishing on v, giving |Y^U|=3.
+
+For any F_2 U-permutation module F_2[Z], the Brauer quotient at U (U-invariants modulo the sum of relative traces from proper subgroups) has dimension |Z^U|. Indeed invariant vectors are linear combinations of orbit sums. A nontrivial orbit sum is a trace from its proper point stabilizer. The trace to U from any proper subgroup is zero on a fixed point because the index is even. Thus the fixed-point basis survives and no other one does. This quotient respects module isomorphisms.
+
+For Z=X×M and Y×M the two dimensions are |M^U| and 3|M^U|. Any repair even at the F_2-module level forces |M^U|=0. This also proves that adjoining the same direct-sum module to the two original permutation modules cannot repair the unequal Brauer dimensions (the quotient is additive).
+
+Now every G-set of size at most6 is trivial. Indeed G is the simple group PSL_3(2); a nontrivial action on ≤6 points would be faithful, impossible since 7 does not divide 6!. For a G-set of size7 the only nontrivial case is transitive, stabilizer K of order24. Any such K fixes either a point or a line of the Fano plane: its orbits on X have sizes dividing24 and summing to7. If there is a 1-orbit the point is fixed. A 2-orbit also fixes the sum of its two nonzero distinct vectors. Otherwise the only partition is 3+4. If the three-element orbit is not the set of nonzero vectors in a two-dimensional subspace, its three vectors are independent and have nonzero sum fixed by K. If it is such a subspace, K fixes a line. Point and line stabilizers each have order24, so K equals one of them. The degree-seven mark is therefore X or Y, and U has respectively 1 or3 fixed marks. In every case |M^U|>0. This rules out every smaller nonempty mark.
+
+An eight-state repairing G-set must be transitive, since a nontrivial decomposition at size8 consists of fixed points and possibly a seven-orbit, all with U-fixed points. Its stabilizer has order21. Any group of order21 has its Sylow-7 subgroup normal by Sylow counting, so K lies in that normalizer and by size equals it. All Sylow-7 normalizers are conjugate in G. This proves uniqueness of the minimal mark, at the module as well as set level.
+
+## Scope and cross-links
+The rational incidence map remains an exact intertwiner. The new obstruction is not its determinant or the failure of one chosen integer matrix: a specific order-four subgroup distinguishes every unmarked modular isomorphism via a fixed-point quotient. The eight-state stabilizer marks repair the actual spaces, rather than modifying the original map. No arithmetic equivalence of arbitrary fields, absolute shtuka or Fermat-prime cutoff follows.
+
+Three archival references:
+- [Orbit-product stabilizer proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-2748-from-boxeph-2026-07-22-boxeph-s232-thm-2067-orbit-pr.md) treats exact stabilizer multiplicity before arithmetic projection. Here Sylow marks give conjugate stabilizers on the two carriers.
+- [Parker finite-field/integer lift ledger](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/00-navigation/S55.md) distinguishes finite-field solutions from integral lifts. Here the mod-2 obstruction rules out an integral lift at every smaller mark.
+- [S93d conflated transpose/pair invariants audit](https://github.com/eliottcassidy2000/math/commit/0f8f4e789d4364410500bcfe5f81445cf26770e6): equality of scalar or character data is weaker than literal matching (the old broad collision claim is not imported).
+The peer's [Petersen pair translation gluing](https://app.slack.com/archives/C0CR5PHT4LR/p1798467284073579) similarly retains the actual named representation before passing to rational character blocks. Compare the [Petersen 24-state tree mark](https://github.com/eliottcassidy2000/each-problem/commit/f994d0a322355a94b2ac3aa9ae739943ffd153ed); it failed at each nonidentity element, whereas this Fano pair requires a genuinely noncyclic subgroup test, invisible to ordinary characters.

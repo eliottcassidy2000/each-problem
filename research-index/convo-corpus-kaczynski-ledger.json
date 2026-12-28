@@ -555,6 +555,19 @@
         "density-prescribed entropy fibers",
         "tail clock Tauberian equivalence"
       ]
+    },
+    {
+      "chunk": 93,
+      "lines": [
+        37201,
+        37600
+      ],
+      "proof": "2e98e018c1664721e7b9fc525e1e76966b525b65",
+      "topics": [
+        "rooted-tree switching Fourier transform",
+        "Prüfer degree star reconstruction",
+        "signed simple path pair coefficient"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

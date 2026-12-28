@@ -305,6 +305,20 @@
         "labeled metagraph holonomy",
         "height barrier"
       ]
+    },
+    {
+      "chunk": 71,
+      "lines": [
+        28401,
+        28800
+      ],
+      "proof": "311325695411ed6a5540f377020940e22c51374b",
+      "topics": [
+        "odd Burnside sectors",
+        "coprime triple correction",
+        "factorial Poisson weights",
+        "next two bits"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

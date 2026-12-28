@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **986/7425**. Next expanded **6922**, base 2220 matrix_tiling_trijection_five_states_20261205. Wrap at 7424→0 until 5936.
+Completed **991/7425**. Next expanded **6927**, base 2225 metagraph_unit_distance_lift_and_compression_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1052,3 +1052,9 @@ Completed **986/7425**. Next expanded **6922**, base 2220 matrix_tiling_trijecti
 | 6919 | 2217 | level11_trefoil_spanning_switch_metagraph_20261205 | [Level-11 stationary covariance](https://github.com/eliottcassidy2000/each-problem/commit/ca52dae85222be7ca5a2b0ae8d0f8349d1e27f7e) |
 | 6920 | 2218 | magic_square_odd_ranks_and_pinned_29_seam_20261205 | [Split-prime pinned-square bound](https://github.com/eliottcassidy2000/each-problem/commit/cd14b6f828532bd5f00a273691bbfe40fc434bf6) |
 | 6921 | 2219 | marked_bars_45_67_20261205 | [Cyclic cable boundary indices](https://github.com/eliottcassidy2000/each-problem/commit/dcacf8226b358e357a65f58b83d6961a0fd87875) |
+
+| 6922 | 2220 | matrix_tiling_trijection_five_states_20261205 | [Convex defect balancing](https://github.com/eliottcassidy2000/each-problem/commit/7ccab85decd3a5615c300fafe423d4075f6a24e3) |
+| 6923 | 2221 | metagraph_blue_black_left_bend_20261205 | [Balanced ternary entropy](https://github.com/eliottcassidy2000/each-problem/commit/8cfeb8518457bc17fcc728d629aef5f6d132526e) |
+| 6924 | 2222 | metagraph_blue_triangles_frobenius_20261205 | [Twisted Frobenius and Berggren](https://github.com/eliottcassidy2000/each-problem/commit/cbe29e1b5b16ff36e32f3bf6ba1e347a3a6218c5) |
+| 6925 | 2223 | metagraph_open_closed_tournament_sections_20261205 | [Single-back-arc color polynomial](https://github.com/eliottcassidy2000/each-problem/commit/3647ce63ee04b85f6c3ed6957c9202cbf9da1f9b) |
+| 6926 | 2224 | metagraph_three_color_common_heights_20261205 | [Pure-blue fixed-height class series](https://github.com/eliottcassidy2000/each-problem/commit/ef558518d6be3b229aa353b813fa8cce9b23fc48) |

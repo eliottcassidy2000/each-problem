@@ -850,6 +850,23 @@
         "simultaneous Pell uniqueness without consecutive assumption",
         "level-11 quintic Galois pairing"
       ]
+    },
+    {
+      "chunk": 114,
+      "lines": [
+        45601,
+        46000
+      ],
+      "proof": "9917480851c48c4c6262d500caa989472d7856cb",
+      "topics": [
+        "barycentric contraction and relational spread",
+        "72-phase CRT synchronization",
+        "four signed Collatz ghost copies",
+        "winding lift",
+        "mixed-product cocycle and Mac Lane associativity",
+        "switching classes and cycle lattice",
+        "exact four-label signed block injection"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

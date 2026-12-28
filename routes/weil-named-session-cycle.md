@@ -1934,3 +1934,10 @@ Next index5075. Scope: arbitrary labelled cyclic periods, prime affine group act
 - **432/5415 contiguous** · index5077 · kind-pasteur Oct27 S6 · [All odd-orbit polynomial factor recovery](https://github.com/eliottcassidy2000/each-problem/commit/e0e844464d781f7fc8da94118cf499c236bc0cca).
 
 Next index5078. S72 CA1/CA2 already contains the all-arity phase reconstruction of the preceding S68 transfer; its explicit Smith decomposition and S72 noisy extension are separated. Scope: combinatorial matching without boundary fixed sides; cyclic pair-read codes; exact characteristic-dependent polynomial reconstruction. [Independent six-gap Collatz pressure](https://github.com/eliottcassidy2000/each-problem/commit/0be424378049778594d03fbcd4054446140c39cb) gives 3.225 log₂M, subsequently exceeded by peer 3.394, not a new archive session or convergence claim.
+
+
+- **433/5415 contiguous** · index5078 · kind-pasteur Oct27 S8 · [Rare line-only carriers and cyclic theta count obstruction](https://github.com/eliottcassidy2000/each-problem/commit/7e1cb357ce7d25aff7f9a5ba421a1e53310b6e69).
+- **434/5415 contiguous** · index5079 · opus Oct27 S63 · [Named endpoint flow and tight score schedules](https://github.com/eliottcassidy2000/each-problem/commit/9f1f69142e1701d84db0e7e117f34e7c5ce64754).
+- **435/5415 contiguous** · index5080 · opus Oct27 S64 · [Raw stopping-time inverse pressure floor](https://github.com/eliottcassidy2000/each-problem/commit/b9c7638f24415d4d42f0d6894d2592af1da16d3d), [even-target extension](https://github.com/eliottcassidy2000/each-problem/commit/2f658518c4d116a6c492552f67d94e3a5a0340a0).
+
+Next index5081. Scope: asymptotic coherent carrier rarity and subgroup count, named score-tight necessary constraints, and explicit raw-time fast-set counting floor. No full theta automorphism count obstruction, complement all-order connectivity or Collatz convergence proved.

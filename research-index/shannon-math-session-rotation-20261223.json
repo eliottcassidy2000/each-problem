@@ -3175,10 +3175,18 @@
       "output": "chan-pak/shannon-transfer-396-s27b-phase-observer-square-root-threshold.md",
       "commit": "94da331008ac00078fb3cf11ae5dc79a5a6f98d8",
       "proof": "Explicit six-site founders reverse signed-fourth-phase vs Hamilton count at every odd padded order; square-root growing phase alphabet has exact wrapped Gaussian Hellinger constant and polynomial sample cost."
+    },
+    {
+      "index": 89,
+      "raw_index": 90,
+      "id": "kind-pasteur:2026-03-07:S28",
+      "output": "chan-pak/shannon-transfer-397-s28-bounded-H-all-order-core-census.md",
+      "commit": "d96030e6e62ffff787c48927895119ef4142a136",
+      "proof": "Strong deletion heredity and Hamilton insertion injection; complete all-order H≤127 census of 713 strong classes, 908 ordered SCC cores, exact singleton insertion generating function."
     }
   ],
-  "next_index": 89,
-  "next_id": "kind-pasteur:2026-03-07:S28",
+  "next_index": 90,
+  "next_id": "kind-pasteur:2026-03-07:S29",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3207,6 +3215,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 90,
+  "raw_next_index": 91,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

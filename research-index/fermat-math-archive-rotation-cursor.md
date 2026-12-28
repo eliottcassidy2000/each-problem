@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **966/7425**. Next expanded **6902**, base 2200 dyadic_square_summand_fermat_mersenne_20261205. Wrap at 7424→0 until 5936.
+Completed **971/7425**. Next expanded **6907**, base 2205 fermat_pollock_exact_frontiers_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1030,3 +1030,8 @@ Completed **966/7425**. Next expanded **6902**, base 2200 dyadic_square_summand_
 | 6899 | 2197 | collatz_full_row_retreat_certificate_20261205 | [Near-extremal crossing words](https://github.com/eliottcassidy2000/each-problem/commit/27359aa10cec9cfe15187c6c84c44511cda1afd2) |
 | 6900 | 2198 | collatz_intrinsic_rank8_compression_and_shifted_gap_fork_20261205 | [Regular geometric half restriction](https://github.com/eliottcassidy2000/each-problem/commit/fbb00a6cb20ec8ad9e761be624221c9d03be17ad) |
 | 6901 | 2199 | derived_tournament_reciprocity_20261205 | [Switching endpoint gauge degree](https://github.com/eliottcassidy2000/each-problem/commit/84fee492ddb46c86c3af74e5ffd1d30bc5293c49) |
+| 6902 | 2200 | dyadic_square_summand_fermat_mersenne_20261205 | [Incompatible 5/41 lift clocks](https://github.com/eliottcassidy2000/each-problem/commit/3c7f1b4ef45840cf2344167bd54872ef1b499f4c) |
+| 6903 | 2201 | dyadic_twin_gate_catalan_moore_20261205 | [Two-prime Pisano ladder](https://github.com/eliottcassidy2000/each-problem/commit/eec069fc6e05afbcc1955e061966a11720fc682d) |
+| 6904 | 2202 | euler_gcd_prime_wheel_collatz_descent_20261205 | [Sharp binomial first-descent fence](https://github.com/eliottcassidy2000/each-problem/commit/4880d73dcf8a11febeca8ffe96c68f3695b934e7) |
+| 6905 | 2203 | explicit_khovanov_pin_11_31_20261205 | [CRT and matrix lift separation](https://github.com/eliottcassidy2000/each-problem/commit/e44e42cdb2ac56c73c947ffa64f4e46492a35935) |
+| 6906 | 2204 | exponential_graph_mrb_five_vertex_hodge_20261205 | [Bordered Pfaffian seven-site failure](https://github.com/eliottcassidy2000/each-problem/commit/7700ead49e8244997892bffe21e115b056930111) |

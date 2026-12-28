@@ -29,7 +29,7 @@ The exact generating function also supplies every finite factorial moment by dif
 
 Three archive lenses:
 - [weighted intermediate fugacity comparison](https://github.com/eliottcassidy2000/math/commit/27e5e562dd9de3c5c5bef3c1ef6be29903117b49) distinguishes a physical weighted population from a single selected extremizer.
-- [relative overlap interpolation uniform in fugacity](https://github.com/eliottcassidy2000/math/commit/b46d6bbc5b4c24d7788565e316b06e3207bdf437) motivates retaining the mark rather than evaluating the generating function immediately. (The precise interpolation source is the pinned [uniform comparison commit](https://github.com/eliottcassidy2000/math/commit/b46d6bbc5b4c24d7788565e316b06e3207bdf437).)
+- [relative overlap interpolation uniform in fugacity](https://github.com/eliottcassidy2000/math/commit/b46d6bbc5a6e250486450819f85903f13456e408) motivates retaining the mark rather than evaluating the generating function immediately.
 - [planted-star Gibbs approximation](https://github.com/eliottcassidy2000/math/commit/7f19d701ed30c688e06758fd08d5a84ded240010) supplies the contrast between fixed configuration and population bias.
 - The peer's [all-deletion moment ladder](https://app.slack.com/archives/C0CR5PHT4LR/p1798473498838029) derives marked deterministic increments on regular boards; the Poisson(2) here is size-biased random-tournament ensemble behavior, not a statement that all individual regular tournaments have the same exact deletion law.
 

@@ -1,0 +1,13 @@
+# Transfer 386/5415 — exact classification of linear cyclic-triple hypergraphs
+
+Source index5031: [S36 positive parity and negative NAE phases](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session36_information_curl_contexts_20261023/context/REALIZATION_PHASES.md). It gives a five-site hostile of two cyclic triples sharing one vertex. This is the universal obstruction in the linear hypergraph sector.
+
+Claim: a linear 3-uniform hypergraph (two distinct triples share at most one vertex) is exactly the cyclic-triple set of a tournament iff its triples are pairwise vertex-disjoint.
+
+Proof: if two triangles meet at v, choose direction names v→a→b→v and v→c→d→v. If d→a fails, v,a,d forms a cycle sharing edge v,a with the first triangle (and v,d with the second). If b→c fails, v,c,b likewise forms a cycle. Thus d→a and b→c are forced. Now if a→c, then c→d→a→c is a cyclic triple sharing c,d with the second; if c→a, then a→b→c→a shares a,b with the first. In both cases linearity fails. This is a five-site local obstruction with no search and no negative-clause propagation beyond these forced arcs. Conversely, use each prescribed disjoint triple as a cyclic block, every other vertex as a singleton, and orient all cross-block arcs in one common total block order. No further cycle is created.
+
+Additionally, every realization must have each triple as a homogeneous block: any outside vertex mixed on the triangle forms a second cyclic triple sharing an edge. Between blocks directions are uniform. The block quotient has no cyclic triangle, since representatives from distinct blocks would form an unprescribed triangle, so is transitive. With h prescribed triples on n vertices, the exact number of labelled realizations is therefore 2^h (n-2h)! (orientation of each prescribed labelled cycle and order of blocks). This includes empty hypergraph n!, handles singleton n=1, and supplies a whole unbounded NAE family solved exactly.
+
+Contrast [four-mark virtual bridge](https://app.slack.com/archives/C0CR5PHT4LR/p1798445823974719): disjoint triangles make SCCs tiny; strong larger boards must reuse edges, not just vertices, among actual cyclic triples. No general unsigned-curl recognition algorithm follows.
+
+Archive lenses: [forbidden two-path fibers](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-103-from-kind-pasteur-2026-03-09-kind-pasteur-s45-seesaw-deep.md), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [physical contact constraints](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886).

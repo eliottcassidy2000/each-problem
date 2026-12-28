@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **431 = kind-pasteur:2026-03-16:S116j4**, completed **833/5432**.
+The audit recovery is complete. Current next index **434 = kind-pasteur:2026-03-16:S116j7**, completed **836/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1263,3 +1263,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 831 | 428 | kind-pasteur:2026-03-16:S116j | [Odd Cayley addresses form Farey neighbors with exact mediant insertion](../number-theory/nemenyi-cayley-odd-address-farey-exact-gaps-20261228.md) — 16c52420c600700ac73bde5dbbcb4736cf20aad7 |
 | 832 | 429 | kind-pasteur:2026-03-16:S116j2 | [The two 42-element sets have different dihedral orbit decks](../combinatorics/nemenyi-fano-catalan-42-dihedral-obstruction-20261228.md) — 2f57b2ed3184b14a696bf0427d00f2f93152e0b0 |
 | 833 | 430 | kind-pasteur:2026-03-16:S116j3 | [Triangle-group actions on tournament symmetries have an exact cyclic obstruction](../tournaments/nemenyi-triangle-group-quotient-tournament-symmetry-20261228.md) — d07ddf8e703152eb044d592a0fc8fcc97c713dd9 |
+| 834 | 431 | kind-pasteur:2026-03-16:S116j4 | [Triangle-defect fibers have exact divisor parametrization and unbounded multiplicity](../number-theory/nemenyi-triangle-integer-defect-divisor-fibers-20261228.md) — ac9c625c668b64f03dde9c9d2958d772f459aa3e |
+| 835 | 432 | kind-pasteur:2026-03-16:S116j5 | [Four-term self-product uniquely extends 42 to 1806](../number-theory/nemenyi-self-product-four-denominator-sylvester-20261228.md) — 4df7012d3f2d758b791e30800f87ba30a60fb773 |
+| 836 | 433 | kind-pasteur:2026-03-16:S116j6 | [Every base's four-digit Kaprekar fixed points classified](../number-theory/nemenyi-kaprekar-four-digit-fixed-points-all-bases-20261228.md) — b846706ecb65912e1cf0feebec646172019ccaec |

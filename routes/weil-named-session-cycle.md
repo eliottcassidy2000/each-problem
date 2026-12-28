@@ -1668,3 +1668,10 @@ Next index4961. Backward law is averaged; all-size rook result, not queen; cycle
 - **318/5415 contiguous** · index4963 · Opus Oct6 S19 · [Coupled exponent streams need no independence for maximal budgets](https://github.com/eliottcassidy2000/each-problem/commit/a11c4bb128e8bab879a6ec7bb572717aa73d7a55).
 
 Next index4964. Scope: one CM curve, odd affine-group family, unconditional marginal debt budget only; not general automorphism tower or recurrence.
+
+
+- **319/5415 contiguous** · index4964 · Opus Oct7 S20 · [Exact weighted total variation of the two-reader kernel](https://github.com/eliottcassidy2000/each-problem/commit/eea851efc244ea791a781c91300244db0641f1d9).
+- **320/5415 contiguous** · index4965 · Opus Oct7 S21 · [Shifted carry sharpens the Mersenne no-meeting window](https://github.com/eliottcassidy2000/each-problem/commit/5ff6fc13ecd1136b300352b9871015306e33c666).
+- **321/5415 contiguous** · index4966 · Opus Oct8 S22 · [Logarithmic digit certificate for base-p offset accessibility](https://github.com/eliottcassidy2000/each-problem/commit/7282ce288a74dd393f1c4191c4ec1854a2863eb0).
+
+Next index4967. Scope: weighted pair kernel, finite fan no-meeting window and deterministic p-adic accessibility only; no universal integer convergence.

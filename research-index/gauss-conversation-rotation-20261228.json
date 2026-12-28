@@ -1067,7 +1067,21 @@
         "Gaussian norm annuli",
         "constructability, Moore, Pollock and Fermat targets"
       ]
+    },
+    {
+      "id": "T10.2",
+      "commit": "affd5578b1848b5baf4caf5480a6f766f13b9705",
+      "topics": [
+        "odd pentagonal functions",
+        "AGL/A5 golden pair representations",
+        "Euler factors and exterior algebra",
+        "Dedekind zeta and GRH transfer",
+        "signed tournament Mertens tape",
+        "dyadic relative interval energy",
+        "Egyptian-fraction loop",
+        "Fermat/Pollock/Moore/Collatz/120-degree golden geometry targets"
+      ]
     }
   ],
-  "next": "T10.2"
+  "next": "T09.2"
 }

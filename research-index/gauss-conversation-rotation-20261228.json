@@ -1660,7 +1660,20 @@
         "Sierpinski tensor",
         "rainbow plaquette Hadamard deficit"
       ]
+    },
+    {
+      "id": "T31.3",
+      "commit": "582ef549df9007f90c235d9adf86e8c8df9f1c95",
+      "topics": [
+        "elliptic trace-kernel",
+        "graph Laplacian coefficients",
+        "Tor and tensor obstruction",
+        "conditional Sha realization",
+        "triangular factorial",
+        "GHZ parity",
+        "Zeckendorf marks"
+      ]
     }
   ],
-  "next": "T31.3"
+  "next": "T17.1"
 }

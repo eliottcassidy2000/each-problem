@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2565,
+  "next_index": 2566,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -4114,6 +4114,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s20-opposite-sheet-to-cardinality-gate.md",
           "commit": "e45cd064f14c9253f73ee68850cfea91db97c7d6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2565,
+      "id": "klein:2026-06-29:S21",
+      "source": "df81cb08aadcd4088b45eb83a4c4a2ef6d4184be",
+      "output": "lonely-runner/erdos-named-02565-klein-s21-galois-variance-deficit-and-p13-maximum.md",
+      "commit": "5370535755f366a9ff0606a1d80a0e2387ca439c",
+      "proof": "All-prime integer autocorrelation/Galois degree variance deficit; exact maximal gap 3 at prime thirteen and 104 extremizers.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/hidden-mixed-direction/erdos-galois-variance-deficit.md",
+          "commit": "5eeac989711779ad1fb8b081efb0b75f109ce4c8",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "13/erdos-klein-s21-singer-core-maximal-gap.md",
+          "commit": "66ab6ad71c18cb13e87ad9a8e9b3c573ecc7c950",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s21-difference-count-variance-to-gap.md",
+          "commit": "c5f335eced8caf4cd58293d4cd586be98ba66e1a",
           "verified": true
         }
       ]

@@ -1847,7 +1847,17 @@
         "octal simultaneous seam",
         "finite divisor selector"
       ]
+    },
+    {
+      "id": "T31.4",
+      "commit": "e560c5ac59544eb2ab6b9174cf3e171dfba79308",
+      "topics": [
+        "relational cut state",
+        "classical interaction information",
+        "quantum entropy",
+        "subspace distributivity"
+      ]
     }
   ],
-  "next": "T31.4"
+  "next": "T11.5"
 }

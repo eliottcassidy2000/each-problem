@@ -14,4 +14,4 @@ Authenticated designated research-source message received 2026-12-28. Text body 
 | F008 | 1921–2160 | [111896,127035) |
 | F009 | 2161–2312 | [127035,136035) |
 
-Completed **0/10**. Next F000. Intake and manifest only; research receipt follows when a full slice has been read and investigated. Prioritize exact local-to-global constructions and explicitly dependency-labeled implications; original conversation and archive laps continue.
+Completed **1/10**. Next F001. F000 read in full, with [sharp harmonic-switching decoder](https://github.com/eliottcassidy2000/each-problem/commit/39c697afba4a7bb0c4f3dcad609a4fe16b30e337) and [problem inventory](https://github.com/eliottcassidy2000/each-problem/commit/d0809a4da81f6b6a8b9f5598d85e4f79e99e072d). Prioritize exact local-to-global constructions and explicitly dependency-labeled implications; original conversation and archive laps continue.

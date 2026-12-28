@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2562,
+  "next_index": 2563,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -4030,6 +4030,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s17-residue-skeleton-to-marked-lift.md",
           "commit": "a8a908d9827e70f28de623155a8fd73bbdcf66bb",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2562,
+      "id": "klein:2026-06-29:S18",
+      "source": "fc6a0511e28578e5dfe0ffa85bada253b8aafca4",
+      "output": "lonely-runner/erdos-named-02562-klein-s18-depth-invariance-and-deep-counterexample.md",
+      "commit": "5ad14cab3db4e760230d44cf326d7222194502e6",
+      "proof": "Exact active-level translation; positive 13-speed deep ratio 17815/77824 and zero 14-speed deep ratio refute numerical depth floor; prefix interval replay.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-depth-translation-of-active-decorrelations.md",
+          "commit": "519b26fa38bcaaeae2e10449e757db6f1f2a05e1",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "13/erdos-klein-s18-deep-ratio-at-thirteen-speeds.md",
+          "commit": "e582848421082d77139559dbe8c6d07a12a25366",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s18-scaling-to-active-level.md",
+          "commit": "e2611b3288439b8a0615f016b9a6992a1ce982f3",
           "verified": true
         }
       ]

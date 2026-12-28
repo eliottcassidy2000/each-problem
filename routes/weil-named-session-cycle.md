@@ -1593,3 +1593,9 @@ Next index4925. Endpoint nonattainment is not a strict infimum gap; termination 
 - **282/5415 contiguous** · index4927 · Opus Sep25 S5 · [finite parity-controlled sign-clock occupation and reciprocal bound](https://github.com/eliottcassidy2000/each-problem/commit/f2d4970c4f80a15842460c1c13a2856aed50f45c).
 
 Next index4928. THM-4476 already settles fixed-shift reciprocal summability; extension requires named finite controller and nonrepeating augmented states. No JC2, general S6, or Collatz closure.
+
+- **283/5415 contiguous** · index4928 · Opus Sep26 S10 · [Sierpinski DRT tower converse obstruction](https://github.com/eliottcassidy2000/each-problem/commit/9a33588d6b259dfdb8a9f363b9834a138559eec8).
+- **284/5415 contiguous** · index4929 · Opus Sep26 S11 · [uniform Gilbreath finite-chain clearing-time tail](https://github.com/eliottcassidy2000/each-problem/commit/79302539f68041edadad4e91049bafd8f66fbfbc).
+- **285/5415 contiguous** · index4930 · Opus Sep26 S12 · [negaFibonacci exact Beatty intervals and joint digit law](https://github.com/eliottcassidy2000/each-problem/commit/386ac1748e3d5a24312c66858633e40a859b6332).
+
+Next index4931. Oct/THM-4557 resolves older automorphism conjecture separately; no Gilbreath prime input or Fermat-prime count theorem.

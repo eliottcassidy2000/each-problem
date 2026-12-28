@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 95,
+  "next_chunk": 96,
   "completed": [
     {
       "chunk": 66,
@@ -269,6 +269,15 @@
       ],
       "commit": "2ffeb1d46b78ae16a41a3b480dc11e92b5f45efb",
       "topic": "exact fixed-time return-history parity and modular Fourier mixing"
+    },
+    {
+      "chunk": 95,
+      "lines": [
+        47001,
+        47500
+      ],
+      "commit": "eeaafef0a6090173ae83612c947058509c866779",
+      "topic": "finite nonabelian clock obstruction and exact S3 total variation"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

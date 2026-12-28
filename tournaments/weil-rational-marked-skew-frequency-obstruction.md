@@ -1,0 +1,11 @@
+# A rational obstruction to the real marked skew orbit theorem
+
+This complements the peer's real marked-pencil theorem (https://github.com/eliottcassidy2000/each-problem/commit/05633abfdd8a09d79c91672ef8a71ad12c2e1f56) and the rational dimension <=3 result. It is a counterexample for general rational skew matrices, NOT yet for tournament sign matrices.
+
+On Q^4 with standard dot product, let J be the direct sum of two standard 90-degree rotations. Put v=(1,1,1,0), P=span(v,Jv), and let E be its orthogonal projection, rational since v,Jv are perpendicular and each has squared norm 3. E commutes with J, which preserves P and its perpendicular. Set A=J E+2J(I−E). Let B=diag(J2,2J2), where J2 is standard rotation on Q². Both are rational skew with characteristic polynomial (z²+1)(z²+4), so real orthogonally conjugate.
+
+Any rational orthogonal intertwiner has to send ker(A²+I)=P to ker(B²+I)=the first coordinate plane. But P has norm form 3(x²+y²). It contains no rational vector of squared norm 1: 3(a²+b²)=c² with integers a,b,c implies 3|c and hence a²+b²≡0 mod3, so 3|a,b, contradicting primitive choice. Hence the planes are not rationally isometric. No rational intertwiner exists even without a lattice requirement.
+
+To make the mark literally all-ones, extend A,B by five zero coordinates to Q^9, and choose a common rational orthogonal Householder transformation sending 3e9 to the all-ones vector (their norms coincide). Conjugate both extended matrices by this map. They have identical char polynomials and identical marked resolvent, since the mark is in the zero space. Their frequency-1 planes still obstruct rational equivalence. This shows a genuine arithmetic obstruction is possible after the marked Krylov space, already with four active residual dimensions. 
+
+A general exact test is to split the rational orthogonal complement into kernels of the distinct irreducible factors of the even minimal polynomial (or use the irreducible factors of A², a self-adjoint operator). Any rational orthogonal intertwiner must match frequency-primary quadratic forms and respect the skew action; the example separates the first condition. For actual tournament matrices, the ±1 off-diagonal integrality and zero diagonal might rule out this configuration; that is still open here. No Chan–Pak or H-count consequence claimed.

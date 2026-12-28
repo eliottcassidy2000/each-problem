@@ -1765,7 +1765,18 @@
         "fourth-power staircase smoothness",
         "all-integer dyadic fruit classification"
       ]
+    },
+    {
+      "id": "T13.3",
+      "commit": "eafe9ee87c6bda4b5da13fff03d66e6287ad1208",
+      "topics": [
+        "overlapping spine recursion",
+        "prime-square matchings",
+        "affine line parity decomposition",
+        "Rule90 plaquettes",
+        "quaternion overlap and tetrahedral affine symmetry"
+      ]
     }
   ],
-  "next": "T13.3"
+  "next": "T25.1"
 }

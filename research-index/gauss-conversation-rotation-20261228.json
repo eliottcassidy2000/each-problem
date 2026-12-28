@@ -1511,7 +1511,18 @@
         "Bott torsion versus periodicity",
         "weighted residue mutual information"
       ]
+    },
+    {
+      "id": "T12.4",
+      "commit": "ee5e65db478703e38e358752910704740539868e",
+      "topics": [
+        "odd modular wedge and signed Collatz",
+        "Fermat factor order and offset sieve",
+        "primitive square-sum layer matching",
+        "shared square-sum stars and Euler-product correlation",
+        "Petersen tree bijection and equivariance"
+      ]
     }
   ],
-  "next": "T12.4"
+  "next": "T29.3"
 }

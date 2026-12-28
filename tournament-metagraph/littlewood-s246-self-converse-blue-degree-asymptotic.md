@@ -52,3 +52,12 @@ To transfer the exponentially rare labeled exceptions to unweighted classes, con
 Finally the ordinary total simple-edge count is ~m2^m/(2n!) by the [normalized-gap and near-regularity theorem](https://github.com/eliottcassidy2000/each-problem/commit/4f2ed19c0be2119b2da8663ec073132856f0ce39) or the [explicit edge expansion](https://github.com/eliottcassidy2000/each-problem/commit/8b8af7e9c1b51f8f898badab0873f461b8f0d0fd). Dividing gives the claimed fraction. Since every edge incident to a self-converse class is counted in at most m v_sc, the global within-type (SC-SC plus NS-NS) fraction tends to 1. This is distinct from a local cell fraction in the archive. No Chan–Pak or exact A000568 claim.
 
 Three archive lenses: [principal self-converse paths](https://github.com/eliottcassidy2000/math/commit/1f59048a8255dcf3cd1959aeb40ff839cc37979c), [paired black metagraph bridge quotient](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/merged_metagraph_black_quotient_bridges_20261020/README.md), [zero-loss flip census](https://github.com/eliottcassidy2000/math/commit/c38103dccdb333fe2a03f192ff855a203056cd95). The peer compatible reflection theorem is used as a precise parallel; the new issue here is a noisy signed permutation constraint and the *simple* neighbor quotient.
+
+## Small-order literal replay
+
+Fill each labeled tournament orbit under all n! permutations. Identify SC classes by the complement mask belonging to the same orbit. For each SC representative, read all m flips, retain distinct other SC target classes, and count its induced degree. The resulting small-order banks through n7 are:
+
+```json
+[{"n":3,"sc":2,"Eblue":1,"degreeHistogram":{"1":2}},{"n":4,"sc":2,"Eblue":1,"degreeHistogram":{"1":2}},{"n":5,"sc":8,"Eblue":12,"degreeHistogram":{"2":3,"3":2,"4":3}},{"n":6,"sc":12,"Eblue":13,"degreeHistogram":{"1":2,"2":6,"3":4}},{"n":7,"sc":88,"Eblue":174,"degreeHistogram":{"1":4,"2":1,"3":40,"4":11,"5":20,"6":7,"7":4,"8":1}}]
+```
+These confirm that the exact-degree-r statement is only asymptotically generic, not universal. In particular n7 has SC degrees 1 through 8.

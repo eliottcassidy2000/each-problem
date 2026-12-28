@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **440 = kind-pasteur:2026-03-16:S116k5**, completed **842/5432**.
+The audit recovery is complete. Current next index **443 = kind-pasteur:2026-03-16:S116l2**, completed **845/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1272,3 +1272,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 840 | 437 | kind-pasteur:2026-03-16:S116k2 | [Prime-gap chord Dirichlet series has a nonvanishing Euler correction](../number-theory/nemenyi-chord-dirichlet-series-zero-free-factor-20261228.md) — ebafaf24023ad63fb002f63b181f196ed95a48cb |
 | 841 | 438 | kind-pasteur:2026-03-16:S116k3 | [Shifted chord autocorrelation has exact local interaction and error](../number-theory/nemenyi-chord-shift-correlation-exact-crt-20261228.md) — c8d7b408c1b9cf224e7fef80b535ad74e3d27a0b |
 | 842 | 439 | kind-pasteur:2026-03-16:S116k4 | [Kneser fractional-coloring scalar hides a sharp optimal-face transition](../graph-theory/nemenyi-kneser-optimal-fractional-coloring-sharp-mark-20261228.md) — a215784fc07eccde3797538723b72d70186f0d7d |
+| 843 | 440 | kind-pasteur:2026-03-16:S116k5 | [Cubic two- and three-edge sums have exact coloring multiplication](../graph-theory/nemenyi-cubic-two-three-seam-coloring-product-20261228.md) — e9988f62c09d36a979106ba2efc99c158a38c792 |
+| 844 | 441 | kind-pasteur:2026-03-16:S116k6 | [The first five prime Cayley numerators match Fibonacci only at those indices](../number-theory/nemenyi-first-prime-fibonacci-boundary-global-20261228.md) — a457c27688fe327033567deb5f05564000a1faf9 |
+| 845 | 442 | kind-pasteur:2026-03-16:S116l | [Every dyadic Lucas rung introduces distinct prime entry ranks](../number-theory/nemenyi-dyadic-lucas-entry-chain-prime-support-20261228.md) — 7710d2c7e30ccdff677186c10002d18c49c22920 |

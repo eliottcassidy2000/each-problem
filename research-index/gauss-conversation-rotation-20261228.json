@@ -1439,7 +1439,18 @@
         "2-adic convergence",
         "Bertrand Legendre staircase"
       ]
+    },
+    {
+      "id": "T07.1",
+      "commit": "14acf9a1627b353ca93dec732d6cc94667cfe1d3",
+      "topics": [
+        "four quadrant formal states",
+        "phase commutator",
+        "silver-ratio polar chord",
+        "cyclic exterior nilpotent schedule",
+        "SO3 equivariant rotation"
+      ]
     }
   ],
-  "next": "T07.1"
+  "next": "T09.4"
 }

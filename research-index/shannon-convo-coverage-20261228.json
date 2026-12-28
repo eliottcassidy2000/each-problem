@@ -622,9 +622,20 @@
       "path": "number-theory/shannon-convo-054-prime-quartet-stationary-switch-parity-20261228.md",
       "finding": "Complete odd-gap divisor classification, even-gap shifted rectangles and exact local obstruction, conditional infinitude via Dickson.",
       "status": "full segment read, elementary classification proved; infinitude conditional"
+    },
+    {
+      "chunk": 98,
+      "range": [
+        42580,
+        43150
+      ],
+      "commit": "746ba374739fddda23753c8a5e9a3fcd1bd8cec4",
+      "path": "moore-graphs/shannon-convo-098-pentagon-syndrome-distance-20261228.md",
+      "finding": "Rooted integral pentagon basis and exact Moore pentagon syndrome distance, second weight for d7 and hypothetical d57.",
+      "status": "full segment read; graph-conditional code theorem proved, Moore existence open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 98
+  "next_chunk": 41
 }

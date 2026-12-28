@@ -16,7 +16,7 @@ Write E for the number of residual edges, W for the number of vertices of degree
 
     |F| + E − W + Q.
 
-Indeed the cover contributions per path of one, two, three edges are 1,1,2. If d is odd each tail can use at most one label (only one midpoint is integral), so Q=0 and a single old head per nontrivial component suffices. A three-edge component is possible for even d: n=14, A={0,2,13,14}, B={24,26}; the residual path is 13–2–14–0 (or its reversal).
+Indeed the cover contributions per path of one, two, three edges are 1,1,2. If d is odd each tail can use at most one label (only one midpoint is integral), so Q=0 and a single old head per nontrivial component suffices. A three-edge component is possible for even d: n=14, A={0,2,13,14}, B={24,26}; the residual path is 0–13–2–14 (or its reversal).
 
 Under independent old-vertex deletion with probability p, the insertion success probability is exactly p^|F| times the product of the one-, two-, and three-edge factors 2p−p², p+(1−p)p², and 3p²−2p³ (condition on deleting F, then require a cover on each separate path).
 

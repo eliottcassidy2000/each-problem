@@ -1,0 +1,16 @@
+# Transfer 345 — marked elliptic curve counts length-three paths in conic graphs
+
+Source [Opus Oct18 S44](https://github.com/eliottcassidy2000/math/commit/777a38d857c631087c6b58ee80ee9dd69f550696), index 4990, pythagorean_form_conic_graphs_rp_margin_20261018. The named conic graphs and valencies are classical (Coxeter 1983); here is a scoped all-prime diameter consequence, with no novelty claim beyond the archive.
+
+Let Q=x²+y²−z², B its bilinear form, χ the Legendre symbol, ε=+1 exterior or −1 interior. Take distinct nonadjacent vertices P,T in the same-type orthogonality graph over Fp. On projective line P⊥, define f(X)=Q(X), g(X)=B(X,T)²−Q(X)Q(T). Because T not on P⊥, the linear projective map X↦Y=B_matrix^-1(X×T) is an isomorphism P⊥→T⊥; Q(Y)=g(X) as det B_matrix=−1. Thus both binary forms f,g nondegenerate. A three-walk P→X→Y→T exists exactly when χ(f)=χ(g)=ε. In particular all admissible X produce distinct length-three simple paths (no repeat edges possible when P,T are distinct nonadjacent).
+
+For a nondegenerate binary quadratic h, Σ_{P¹(Fp)}χ(h)=0. Use indicator (1+εχh−[h=0])/2. This gives
+
+  4 (A³)_{P,T} = p+1+Σ χ(fg)−C_f−C_g+C_fg,
+  C_f=Σ_{f=0}(1+εχg), C_g=Σ_{g=0}(1+εχf), C_fg=#common rational roots.
+
+Interior case: no roots of either form, so 4A³=#E(Fp), where E is the smooth double cover y²=fg. For generic exterior pair f,g have disjoint roots, and each has two rational roots. At f=0, g=B(X,T)²; at g=0, f= B(X,T)²/Q(T); hence all non-common root correction terms are 2. Thus 4A³=#E(Fp)−8. The double cover is smooth genus one unless there is a common root (it has a rational point here as an exterior branch point; in interior case Hasse-Weil works for a smooth genus-one curve without choosing an origin). If f,g share a root, it is the unique projective intersection P⊥∩T⊥, and is rational; the interior case cannot have one. They cannot share a second root since B(X,T)=0 is linear and not identically zero on P⊥. Exterior shared root gives C_f=C_g=3,C_fg=1; after removing the square linear factor the remaining binary quadratic is nondegenerate, so Σχ(fg) is +1 or −1 (remove its value at the common root). Hence 4A³=p−4±1.
+
+Hasse–Weil lower bound p+1−2√p shows that for p≥17 every distinct nonadjacent same-type pair has a length-three path, since the exterior correction 8 is smaller than this lower bound. Shared-root case also positive. Both graphs have diameter at most3, and strictly greater than2 by the degree-d Moore bound 1+d² versus order p(p±1)/2 and valencies (p∓1)/2 (exterior degree (p−1)/2, interior (p+1)/2). Thus diameter exactly3 for all p≥17. Interior alone works already p≥7 by the zero correction and same Moore bound.
+
+Exact replay 3,176 named pairs (one reference vertex of each type, p=3..31), 2,880 smooth and 296 shared-root, by literal path counts and the character formula. BFS at p=3,5,7,11,13,17,19,23,29,31 confirms: exterior components size2/3 at p3/5, diameter4 at p7/11/13, 3 thereafter; interior diameter1 at3,2 at5,3 thereafter. Orthogonal isometries act transitively within each type by scaling and Witt extension. This does not prove Hamiltonicity or the degree57 Moore conjecture. The new path count is a marked elliptic register, linking the circle's four-bar count and the CM detector without asserting that either solves those global problems.

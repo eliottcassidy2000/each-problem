@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **512 = opus:2026-03-16:S90ap**, completed **914/5432**.
+The audit recovery is complete. Current next index **515 = opus:2026-03-16:S90as**, completed **917/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1344,3 +1344,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 912 | 509 | opus:2026-03-16:S90al | [Exact prime image of degree-two independence polynomial](../number-theory/nemenyi-912-path-cycle-independence-prime-image.md) — df817aada06861470043b48a395605c4c317978d |
 | 913 | 510 | opus:2026-03-16:S90am | [Exact all-valuation dyadic cubic trace periods](../number-theory/nemenyi-913-cubic-transfer-all-dyadic-trace-clock.md) — cab5d69dc32c7eaa0b0429b79951c77265e6fbf9 |
 | 914 | 511 | opus:2026-03-16:S90an | [Complete projective tanh-doubling basin and periods](../number-theory/nemenyi-914-tanh-doubling-projective-basin-census.md) — 4f57f946db54b7e99fe9b4c051c08e038b823e6e |
+| 915 | 512 | opus:2026-03-16:S90ap | [k-nacci marked necklaces and exact binary matrix clock](../number-theory/nemenyi-transfer-0915-knacci-necklace-parity.md) — 167cbbe9660042045439b69114b61429b286e939 |
+| 916 | 513 | opus:2026-03-16:S90aq | [exact Perron power floor and signed Mersenne residual](../number-theory/nemenyi-transfer-0916-knacci-perron-floor.md) — 31fae7b557981d10bc01341f1d43b3b76e962c4c |
+| 917 | 514 | opus:2026-03-16:S90ar | [all-order deficit and quantitative run-poisson threshold](../number-theory/nemenyi-transfer-0917-knacci-poisson-window.md) — 2be385a5c28dc23b5740bd6a245476c5e5c943cf |

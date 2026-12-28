@@ -721,9 +721,20 @@
       "path": "number-theory/shannon-convo101-balanced-digit-affine-clock.md",
       "finding": "Exactly 2p² cyclic affine maps remain affine in balanced p-adic digit coordinates at every depth>=2; aliquot reflection modulus 2σ(a)-a gives exact nonunit prime labels.",
       "status": "proved scoped; no global count coverage"
+    },
+    {
+      "chunk": 12,
+      "range": [
+        3857,
+        4199
+      ],
+      "commit": "7cea7a33eb3cf6ee826b10c00c31eab289f0a9b9",
+      "path": "collatz/shannon-convo12-binary-window-walsh-dynamics.md",
+      "finding": "Exact direct-sum nilpotent chains and symmetrized Walsh spectra for sliding parity windows; exchangeable three-cube cubic relaxation dominance has closed spectral-cone classification.",
+      "status": "proved scoped; not a survivor-conditioned Collatz model"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 12
+  "next_chunk": 37
 }

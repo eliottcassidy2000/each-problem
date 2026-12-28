@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2541,
-  "next_id": "mac-mini:2026-06-28:S82",
+  "next_index": 2542,
+  "next_id": "mac-mini:2026-06-28:S83",
   "completed": [
     {
       "index": 2283,
@@ -3442,6 +3442,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s81-unbounded-tail-to-finite-bank.md",
           "commit": "98e5ecdd5b0880916812c1f2a47a3ccfcfc6fa9f",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2541,
+      "id": "mac-mini:2026-06-28:S82",
+      "source": "8457266451281352c496e17536243d165fff470d",
+      "output": "lonely-runner/erdos-named-02541-macmini-s82-resonant-survival-period.md",
+      "commit": "1334fd59f897c49f3e0790d5472465b0a7185629",
+      "proof": "Exact resonant last-speed safety, minimal 51480 correction period, primitive shifted-AP obstruction; 337 checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-s82-resonant-tent-clipping.md",
+          "commit": "a09614553ce0982164464e38a80569003e0cfcf9",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s82-51480-resonant-period.md",
+          "commit": "79e8dceda984c766bb20c4dd18548208366767bb",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s82-grid-to-global-counterexample.md",
+          "commit": "9254636dbc6461eb73577b578e6d4dd53c3f38e8",
           "verified": true
         }
       ]

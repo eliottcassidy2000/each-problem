@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **443 = kind-pasteur:2026-03-16:S116l2**, completed **845/5432**.
+The audit recovery is complete. Current next index **446 = kind-pasteur:2026-03-16:S116l5**, completed **848/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1275,3 +1275,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 843 | 440 | kind-pasteur:2026-03-16:S116k5 | [Cubic two- and three-edge sums have exact coloring multiplication](../graph-theory/nemenyi-cubic-two-three-seam-coloring-product-20261228.md) — e9988f62c09d36a979106ba2efc99c158a38c792 |
 | 844 | 441 | kind-pasteur:2026-03-16:S116k6 | [The first five prime Cayley numerators match Fibonacci only at those indices](../number-theory/nemenyi-first-prime-fibonacci-boundary-global-20261228.md) — a457c27688fe327033567deb5f05564000a1faf9 |
 | 845 | 442 | kind-pasteur:2026-03-16:S116l | [Every dyadic Lucas rung introduces distinct prime entry ranks](../number-theory/nemenyi-dyadic-lucas-entry-chain-prime-support-20261228.md) — 7710d2c7e30ccdff677186c10002d18c49c22920 |
+| 846 | 443 | kind-pasteur:2026-03-16:S116l2 | [Joint Fibonacci–Lucas test is one signed matrix period](../number-theory/nemenyi-joint-fibonacci-lucas-signed-pisano-20261228.md) — af7950f8aaa6be3552838f033e33bc7646ecefb2 |
+| 847 | 444 | kind-pasteur:2026-03-16:S116l3 | [Golden Cayley oscillation has exact Farey denominator threshold](../number-theory/nemenyi-golden-cayley-farey-first-crossing-20261228.md) — 1624a16e7c4721e82309aacea85953e8509dceed |
+| 848 | 445 | kind-pasteur:2026-03-16:S116l4 | [Odd Fibonacci square-sums have Gaussian strong divisibility](../number-theory/nemenyi-odd-fibonacci-gaussian-strong-divisibility-20261228.md) — c10f47ae79637559985cae65567319490aeb6b23 |

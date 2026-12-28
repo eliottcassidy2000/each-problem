@@ -115,6 +115,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 56/127: chunk62, lines22511–22892. Read in full. [Compensated prime quartet switches](https://github.com/eliottcassidy2000/each-problem/commit/fbd1377f72d5ff6145638145c7bc3d73ba7e5f0b): rs=h(a+1), odd h forces a=2 and finite divisor bank; odd prime h>3 unique candidate, all even h admissible four-linear-form chart and conditional infinitude under Dickson. 1,591 checks. No Dickson or Chan–Pak proof. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798481781482899). Next chunk30, lines9940–10388.
 
+- 57/127: chunk30, lines9940–10388. Read in full. [Primitive square-layer path Euler product](https://github.com/eliottcassidy2000/each-problem/commit/697e1b0fca947951997ded4089bfa179d30e4022): named endpoint-residue union, all odd prime factors explicit for arithmetic root progressions, exact dyadic four-layer blockade; arbitrary fixed even-step ladders positive density. 3,120 exact local and 144,144 physical path checks. No Hamiltonicity or Collatz descent. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798484228359049). Next chunk98, lines37359–37702.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

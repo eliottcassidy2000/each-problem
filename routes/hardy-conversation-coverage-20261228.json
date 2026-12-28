@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 81,
+  "next_chunk": 82,
   "completed": [
     {
       "chunk": 66,
@@ -143,6 +143,15 @@
       ],
       "commit": "f1924172181f13c1147d37883fd649e9c39797e9",
       "topic": "exact local information partition of full switching Bell basis and odd-order Hamilton cycle hypercube"
+    },
+    {
+      "chunk": 81,
+      "lines": [
+        40001,
+        40500
+      ],
+      "commit": "7f4fe5faee8e08a957dceda0d22e04467af0f73b",
+      "topic": "exact complement-line window descent, reflection completion count and universal two-plus factorization"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

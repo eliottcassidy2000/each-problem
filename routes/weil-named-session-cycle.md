@@ -1780,3 +1780,10 @@ Next index5009. Scope: exact signed regular-subset palette recursions, chain sec
 - **366/5415 contiguous** · index5011 · Oct21 S19 area-clock certificates · [Exact John ellipsoid for two reciprocal-speed classes](https://github.com/eliottcassidy2000/each-problem/commit/f929945cecff9f9718962072edab990e88b6e451).
 
 Next index5012. Scope: named score-slice forest census, logarithmic native phase-error compression, two-reciprocal-class exact ellipsoid; no deep-hole theta identity, annulus/Collatz proof or unrestricted LRC. Direct peer extension (not a source transfer): [balanced all-subsets apex response](https://github.com/eliottcassidy2000/each-problem/commit/333cf99f72c0b756015ec5f4ff8f636957a66110).
+
+
+- **367/5415 contiguous** · index5012 · Oct21 S20 conductor flags · [Exact liftable automorphism strata of dyadic conductor tower](https://github.com/eliottcassidy2000/each-problem/commit/7864cd6b51e0ec0b087ac24024404067f70fbc1b).
+- **368/5415 contiguous** · index5013 · Oct21 S21 recovery · [Sharp optimized native moment gate](https://github.com/eliottcassidy2000/each-problem/commit/80fe65b50bddf895f2aeddbd19d609c5f235c854).
+- **369/5415 contiguous** · index5014 · Oct21 S22 tail synthesis · [Fixed odd-degree rigid-slot distribution](https://github.com/eliottcassidy2000/each-problem/commit/76638522683296bc79bbba24479faf8c9b53e221).
+
+Next index5015. Scope: dyadic compatible automorphism lift strata, sharp scalar Gram moment gate, fixed-degree rigid-gap limiting distribution; no halting or uniform Collatz coverage, no unknown deficit-six coefficient determination.

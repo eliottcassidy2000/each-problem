@@ -14,7 +14,7 @@ If a geometric mediator on this family is also a literal aliquot mediator, then 
     w_j=2m, every prime divisor of m is ≥37,
     m has at least two distinct prime divisors.
 
-In particular the first possible further j is 29, and b≥w_29⁴>9·10^82. This is a necessary bound, not existence at j=29 or a global exclusion.
+In particular the first possible further j is 29, and b≥w_29⁴>9·10^86. This is a necessary bound, not existence at j=29 or a global exclusion.
 
 Proof. Write w_j=2^a m with m odd, a≥1 (all w_j even). The aliquot condition is
 

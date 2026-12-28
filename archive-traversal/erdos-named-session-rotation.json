@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2554,
+  "next_index": 2555,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3806,6 +3806,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s9-binary-core-to-weighted-gram.md",
           "commit": "89b5e96ac70341a248ce16835539447de6d7f030",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2554,
+      "id": "klein:2026-06-29:S10",
+      "source": "97efbd9d93a09eb5c173203bb1d0cc0b118840c5",
+      "output": "lonely-runner/erdos-named-02554-klein-s10-cusp-character-obstruction-audit.md",
+      "commit": "7ff2c42918aca5047d272f42a06cd3beb1337bc0",
+      "proof": "Correct cusp labels; exact AL eigencharacters, equal normalized cusp mass and zero invariant M2 subspace; weights and proposed modular map scoped.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-level14-cusp-character-and-measure-audit.md",
+          "commit": "2f18f09107adff9059fa66875f9b8ed3c1ef3c83",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-klein-s10-width-two-cusp-sign.md",
+          "commit": "1f05c75570344dec61eb9003ce4685b34bdd6666",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s10-cusp-width-to-normalized-character.md",
+          "commit": "7a066d4a85dc3dc4c95b0eb12c26fc2494c9f6f8",
           "verified": true
         }
       ]

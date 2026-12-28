@@ -1,0 +1,10 @@
+# Transfer 2548 — prime AP plus tail, exact modular certificate count
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49851 (S90). Extend mod-13 proof to any odd prime p>=3. Reduce gcd of t,V in {t,2t,...,(p-1)t,V}. On grid a/(pt), p not dividing a, AP minimum exactly 1/p; tail safe at same threshold iff aV mod pt lies in [t,(p-1)t]. Count modulo pt:
+
+If p does not divide V, multiplication by V permutes residues and preserves nondivisibility by p. Count (p-2)t+1 - (floor((p-1)t/p)-ceil(t/p)+1), positive since middle interval contains consecutive integers and p>=3.
+
+If p divides V and t>1, multiplication by V maps to p*j and has p lifts per j, exactly one divisible by p (gcd(t,p)=1). Count (p-1)(floor((p-1)t/p)-ceil(t/p)+1), positive since floor(t/2)/t>=1/3. Both cases give reach>=1/p, stronger than 1/(p+1).
+
+If t=1 and V=pm, count zero; at x=m/(pm+1) the AP and tail are safe at m/(pm+1), equality at 1/(p+1) only when m=1. Exact tail maximum is previously established in transfer 2515. Scale times back by original gcd. This is a complete native certificate bank, no growth assumption; nothing here claims general composite p or two tails. Replay 18,288 coprime reduced rows, prime p<=29, t<=15, V<=2pt, exact direct counts all agree.
+
+Archive lenses: [Exact rotation identity](https://github.com/eliottcassidy2000/math/commit/86cf614ba865c4b928c08c840559bf2f90390fe5); [Rapidity coordinate](https://github.com/eliottcassidy2000/math/commit/e42af4005fbb58add8b2bc4e0f9649350f5c87c4); [NUD-Poisson connection](https://github.com/eliottcassidy2000/math/commit/8cc63f72a76c0033acf507f8ab1edde7cbac1fd4). Peer Parmenides' spectral cut census distinguishes individual matching registers from joint matching; two tails require common numerators, not just two nonempty banks.

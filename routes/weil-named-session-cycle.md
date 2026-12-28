@@ -2027,3 +2027,7 @@ Next index5104. Scope: explicit primitive-root progression for finite valuation 
 - **459/5415 contiguous** · index5104 · Oct29 S101 · [All-suffix denominator separation](https://github.com/eliottcassidy2000/each-problem/commit/c1ad94c3f73256cc099db89c4ab5ee003270d3c9).
 
 Next index5105. Scope: all-suffix denominator-only equivalence at fixed clocks is equality of marked carry; two-letter positive finite affine group realizes each prime-power center, verified 16,725 exact centers. Not a descent theorem for actual integer orbits.
+
+- **460/5415 contiguous** · index5105 · Oct29 S102 · [Minimal fixed-menu Pfaffian response](https://github.com/eliottcassidy2000/each-problem/commit/0481be1e4f7fafc36ff6eaaf8b2f59d9d4a74dfc).
+
+Next index5106. Scope: even pair and odd residual wedge characterize equality on all sign port attachments; explicit odd gauge. Not Hamilton-count or tournament-isomorphism classification.

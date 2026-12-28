@@ -1018,9 +1018,20 @@
       "path": "tournament/shannon-convo-030-module-cover-congruence-and-ternary-profile.md",
       "finding": "Full ordered path-cover recursion proves W-equivalence congruence under arbitrary tournament substitution; strong equal-W nonconverse c5-different witnesses at every n>=6; exact 3^t binomial ternary profile history budget.",
       "status": "full segment read; unconditional structural theorems, not unrestricted coverage"
+    },
+    {
+      "chunk": 27,
+      "range": [
+        10428,
+        10730
+      ],
+      "commit": "ae6781daa04eb0c43761d44692e22e3674320af5",
+      "path": "petersen-spanning-trees/shannon-convo-027-cycle-space-cut-coupling-paley-multispoke.md",
+      "finding": "Nested exterior volume proves cut-preserving Hall matching without enumeration; extends Petersen's 25k census to prime Paley complementary rails with c=(p−1)/4 parallel spokes and c τ² k support count. Fixed-chart lower bound via spanning-DAG embedding.",
+      "status": "full segment read; unconditional count and matching existence, local deterministic surgery still open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 27
+  "next_chunk": 59
 }

@@ -1837,7 +1837,17 @@
         "winding phase mixing",
         "fixed time profiles"
       ]
+    },
+    {
+      "id": "T25.2",
+      "commit": "91022a9c93fb6a038358405d8d11264e17ca276b",
+      "topics": [
+        "prime-power square ladder",
+        "dyadic endpoints",
+        "octal simultaneous seam",
+        "finite divisor selector"
+      ]
     }
   ],
-  "next": "T25.2"
+  "next": "T31.4"
 }

@@ -1052,7 +1052,22 @@
         "Moore spectral degree obstruction",
         "triangle/tetrahedral numbers and hyperbolic/polygon arithmetic"
       ]
+    },
+    {
+      "id": "T24.3",
+      "commit": "0316e01e269c943e34c312aeec85a4da9ef8ab35",
+      "topics": [
+        "dyadic fruit score",
+        "ABC common factor gluing",
+        "triangle inequality and nontriangle finite exclusions",
+        "MRB eta derivatives",
+        "cos/cosh Lagrange inversion",
+        "Legendre gnomon",
+        "CRT factor stripes and Bonferroni",
+        "Gaussian norm annuli",
+        "constructability, Moore, Pollock and Fermat targets"
+      ]
     }
   ],
-  "next": "T24.3"
+  "next": "T10.2"
 }

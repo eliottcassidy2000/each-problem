@@ -1,0 +1,5 @@
+# Fermat claim-atlas research intake
+
+Received December 28, 2026; separate 37-turn claim and source index to the full transcript and proof-focus handoff. The index explicitly does not certify a proof, and the complete original source remains necessary when definitions are omitted. Exact source length 600,956 UTF-8 bytes, 22,912 lines; SHA-256 `651a4a0b44c7ada095bae9c87dc13b8ac2e239e4cb6c0376bc9cf56224398fdd`. No raw private contents are published here.
+
+Completed **0/96**. Next A000, lines 1–240, byte interval [0,9657). Unit A_i consists of lines 240i+1 through min(240i+240,22912), read the complete unit before recording a result; keep the turn index and inspect full source context as necessary. Last unit A095 lines 22801–22912 [594975,600956). Administrative intake is not coverage. The next scheduled permitted research slot will prioritize substantive mathematical material and a link to the original transcript. All conjecture statements remain unverified until proved.

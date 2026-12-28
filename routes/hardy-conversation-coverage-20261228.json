@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 7,
+  "next_chunk": 8,
   "completed": [
     {
       "chunk": 66,
@@ -341,6 +341,15 @@
       ],
       "commit": "699db7966c3a43a4451204b477a7312e509ce126",
       "topic": "mixed binary quotient-card exact distance, sharp power-of-two truncation, equal spin augmentation profiles"
+    },
+    {
+      "chunk": 7,
+      "lines": [
+        3001,
+        3500
+      ],
+      "commit": "54b55e70a221174c379bc28d386a55e58e099d4e",
+      "topic": "anchored S-unit clock: bounded gaps finite and zero density of fixed prime bank on nonrepeating Collatz orbits"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

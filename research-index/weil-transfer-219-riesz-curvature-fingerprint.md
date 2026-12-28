@@ -1,0 +1,9 @@
+# Exact second and fourth Riesz curvature fingerprint (transfer219)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470 index4864 Klein July23 S404 commitf4baaa356e77708ab1fea9e718bc0e568248a266. The numerator2457=3 sum_(v=1)^13 v² is correct; the optimizer/source interpretation is uncertain.
+
+For R(t)=prod_(v in V)(1+a_v cos(2pi v t)), 0<=a_v<1, define p_v=a_v/(1+a_v). Expand log R(t) around the centered maximum t=0. From cos z=1-z²/2+z⁴/24+..., log(1+a cos z)-log(1+a)=-(p/2)z²+(p-3p²)z⁴/24+O(z⁶). Hence
+(log R)''(0)=-(2pi)² sum p_v v²,
+(log R)''''(0)=(2pi)^4 sum (p_v-3p_v²) v⁴.
+Odd derivatives vanish exactly. For equal amplitude a, the second derivative is indeed a scalar times sum v². But knowing that fingerprint alone neither determines a nor identifies the source: many different unequal amplitudes or other configurations give the same weighted moment. The fourth derivative supplies a second independent read, except at p=1/3 where its coefficient vanishes. Thus a=1/2 gives an exact quartic cancellation, leaving sixth order as the first curvature correction (direct expansion coefficient p/720 etc). This differs from the archived a=0.6 rapidity log2, where p=3/8 and the quartic coefficient is negative.
+
+When exactly thirteen distinct positive integer speeds are given, sum v² is minimized uniquely at 1,...,13, equal819. Thus unweighted second moment819 does determine that configuration under this explicit cardinality premise; it does not determine an arbitrary weighted bank or establish the provenance of rational weight2457/6592. This separates the true numerical echo from an unsupported semantic identification. No uniform LRC result.

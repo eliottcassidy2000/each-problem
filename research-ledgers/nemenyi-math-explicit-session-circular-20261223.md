@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **551 = opus:2026-03-16:S90cc**, completed **953/5432**.
+The audit recovery is complete. Current next index **554 = opus:2026-03-16:S90cf**, completed **956/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1383,3 +1383,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 951 | 548 | opus:2026-03-16:S90bz | [Quadratic conjugacy and silver prime-factor clocks](../research/nemenyi-transfer-951-metallic-prime-clock-conjugacy.md) — 4dda95e246788418a12321839ded2fcf57f38d95 |
 | 952 | 549 | opus:2026-03-16:S90ca | [Complete shifted product family of Euclidean prime chains](../research/nemenyi-transfer-952-shifted-euclidean-chain-family.md) — e599e28697398a0c6bb50e829e1bee822d7a6620 |
 | 953 | 550 | opus:2026-03-16:S90cb | [Exact multi-step Chebyshev compression fibers](../research/nemenyi-transfer-953-quadratic-fiber-entropy.md) — 6471c26f1f282013256e86d5273af330378097ea |
+| 954 | 551 | opus:2026-03-16:S90cc | [Quadratic escape constant and exact logarithmic error](../research/nemenyi-transfer-954-quadratic-escape-rapidity.md) — b4439bfda9dbac51481615ef35327a1ed2cb2122 |
+| 955 | 552 | opus:2026-03-16:S90cd | [Exact base-42 compression and CRT erasure capacities](../research/nemenyi-transfer-955-base42-erasure-capacity.md) — b53d1f45e186e4e255b2ee72c169bd735f2acd48 |
+| 956 | 553 | opus:2026-03-16:S90ce | [Exact degeneracy of the archived formal-group hash](../research/nemenyi-transfer-956-formal-group-hash-collapse.md) — 53ed16acd6c5444a83eb535cb2d53df9f54e3aa3 |

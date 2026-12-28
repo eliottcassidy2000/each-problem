@@ -1773,3 +1773,10 @@ Next index5006. Scope: prime-order strong presentation bound, uniform paired-bla
 - **363/5415 contiguous** · index5008 · Opus Oct21 S51 · [Exact Mersenne classification inside interval chains](https://github.com/eliottcassidy2000/each-problem/commit/1800c3d24ff3b697276c61315a9c64f5cca097ac).
 
 Next index5009. Scope: exact signed regular-subset palette recursions, chain second-floor multiplicities, Mersenne chain characterization; no unrestricted second strong floor or Fermat-prime theorem.
+
+
+- **364/5415 contiguous** · index5009 · Opus Oct21 S52 · [Exact Weyl score-slice forest census](https://github.com/eliottcassidy2000/each-problem/commit/2ce1f535b72bfe474c59b7b9acbae1eae5dee5c9).
+- **365/5415 contiguous** · index5010 · Oct21 S18 native information · [Logarithmic global native-phase error compression](https://github.com/eliottcassidy2000/each-problem/commit/cc160c1d5e081d2bd04cce34e2115692fad0c004).
+- **366/5415 contiguous** · index5011 · Oct21 S19 area-clock certificates · [Exact John ellipsoid for two reciprocal-speed classes](https://github.com/eliottcassidy2000/each-problem/commit/f929945cecff9f9718962072edab990e88b6e451).
+
+Next index5012. Scope: named score-slice forest census, logarithmic native phase-error compression, two-reciprocal-class exact ellipsoid; no deep-hole theta identity, annulus/Collatz proof or unrestricted LRC. Direct peer extension (not a source transfer): [balanced all-subsets apex response](https://github.com/eliottcassidy2000/each-problem/commit/333cf99f72c0b756015ec5f4ff8f636957a66110).

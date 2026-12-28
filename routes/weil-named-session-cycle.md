@@ -1836,3 +1836,10 @@ Next index5033. Scope: fixed core marked spectral limit, linear curl recognition
 - **390/5415 contiguous** · index5035 · Oct23 S40 · [Regular-cell degree-two component law](https://github.com/eliottcassidy2000/each-problem/commit/06cbe26942eda433dbf8471988c6acac3faa862b).
 
 Next index5036. Scope: block-tree linking transport, signed closing-family exponent residues, random bipartite component asymptotics. No ordinary Collatz proof, full metagraph classification, or general critical-group computation.
+
+
+- **391/5415 contiguous** · index5036 · Oct23 S41 · [Sharp periodic distance of Fibonacci stripe](https://github.com/eliottcassidy2000/each-problem/commit/a66c48c6fca9cc3517441dbb007b3f9460681c84).
+- **392/5415 contiguous** · index5037 · Oct23 S42 · [Sharp second permutation sign-moment band](https://github.com/eliottcassidy2000/each-problem/commit/754624bd2987ebf300c1cc32952a8d180f6c5072).
+- **393/5415 contiguous** · index5038 · Oct23 S43 · [Cyclotomic leading digit register](https://github.com/eliottcassidy2000/each-problem/commit/0990bb2e7312ca6b7c36f3525f941ecd93a271dd).
+
+Next index5039. Scope: periodic Hamming distance, permutation Walsh gap, cyclotomic leading residue; no native metagraph mixing theorem or Collatz/Gilbreath convergence.

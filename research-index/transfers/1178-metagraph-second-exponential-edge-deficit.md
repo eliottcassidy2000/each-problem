@@ -138,7 +138,7 @@ Enumerate isomorphism classes by explicitly assigning all permutation images of 
   }
 ]
 ```
-There are 279 checked clean classes, no failure. The enumeration tests the local classification; it is not used to infer the asymptotic law.
+There are 278 checked clean classes, no failure. The enumeration tests the local classification; it is not used to infer the asymptotic law.
 
 ## Archive connections
 

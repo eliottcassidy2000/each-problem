@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 86,
+  "next_chunk": 87,
   "completed": [
     {
       "chunk": 66,
@@ -188,6 +188,15 @@
       ],
       "commit": "bf7f91b3518c7d25e1d351d3c280020d0f0f18c1",
       "topic": "sharp omitted-HCN superior-envelope regret and finite two-prime phase tie packets"
+    },
+    {
+      "chunk": 86,
+      "lines": [
+        42501,
+        43000
+      ],
+      "commit": "148a22a90b10d5ab00cc4023e0804d3639edf5d8",
+      "topic": "exact primitive square-sum graph distance three for all dyadic Fermat bridges, first rung distance four"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2568,
-  "next_id": "klein:2026-06-29:S24",
+  "next_index": 2569,
+  "next_id": "klein:2026-06-29:S25",
   "completed": [
     {
       "index": 2283,
@@ -4198,6 +4198,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s23-singer-covering-to-runner-bound.md",
           "commit": "71f48bf6adc8e98bdef44554995c6e9ebaf2c14d",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2568,
+      "id": "klein:2026-06-29:S24",
+      "source": "92ee992443a158d75f91ac901c44a73b418203b0",
+      "output": "lonely-runner/erdos-named-02568-klein-s24-minimal-dihedral-hexagonal-lift.md",
+      "commit": "c6e7cbdf840ffcea47dd08ad678d156f1a43b6e0",
+      "proof": "Minimal reflection-compatible Eisenstein quotient v²/g, Smith v/g,v; Singer inversion impossible for all k≥3, Frobenius fixed count exact.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/cross-fold-seams/erdos-hexagonal-reflection-minimal-cover.md",
+          "commit": "ef7b27b0b71a8060fe0844cd8044dc40e6adeb6f",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "183/erdos-klein-s24-hexagonal-mirror-cover-11163.md",
+          "commit": "7f5cc54e6d12c43ba80b1cb721faa8b55261858c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s24-rotation-to-dihedral-quotient.md",
+          "commit": "1267d30f8997380b0e22ef1cdaffd5c4c6a40299",
           "verified": true
         }
       ]

@@ -864,9 +864,20 @@
       "path": "number-theory/shannon-convo-063-complete-cubic-floor-square-norm-pell-fold.md",
       "finding": "Complete square-norm count: one primitive hit exactly for split prime p≡±1 mod12; composite product formula via real-quadratic Pell fold, exact correction filter and F5 certificate.",
       "status": "full segment read; elementary norm theorem proved, not all composite floor hits or Fermat cutoff"
+    },
+    {
+      "chunk": 106,
+      "range": [
+        46320,
+        46830
+      ],
+      "commit": "9e65771cf35047c57fb233799f447464a9011299",
+      "path": "tournament/shannon-convo-106-reset-current-parity-fiber.md",
+      "finding": "Exact ordered path-current fiber multinomial product; hypergeometric parity transport, step-two interval of possible odd return counts, first collision on five vertices.",
+      "status": "full segment read; exact DAG current-conditioned theorem, not Collatz/Chan–Pak coverage"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 106
+  "next_chunk": 78
 }

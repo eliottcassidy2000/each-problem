@@ -347,6 +347,19 @@
         "time evaluation Smith law",
         "optimal clock allocation"
       ]
+    },
+    {
+      "chunk": 47,
+      "lines": [
+        18801,
+        19200
+      ],
+      "proof": "c5b54b451af1c251c59e61297ace56c76b9b3f72",
+      "topics": [
+        "Rule 90 dyadic time code",
+        "divided-power error correction",
+        "physical integer-time residue bank"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

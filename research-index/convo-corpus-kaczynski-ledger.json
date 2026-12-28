@@ -1005,6 +1005,21 @@
         "signed quadratic triple and Zsigmondy 63",
         "critical parameter trace shadow and exact Frobenius factor inventory"
       ]
+    },
+    {
+      "chunk": 52,
+      "lines": [
+        20801,
+        21200
+      ],
+      "proof": "d53dd7fb67e847eafdaac7259e7904319c294796",
+      "topics": [
+        "three modular polynomial evaluations and CRT tensor",
+        "ternary multiplicities and additive cyclotomic phase",
+        "dyadic-decimal ternary refinement and -23 discriminant",
+        "missing eleven clock in ramified cubic sieve",
+        "all-order nested 23-adic divisibility progression"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

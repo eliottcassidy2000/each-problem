@@ -1682,3 +1682,10 @@ Next index4967. Scope: weighted pair kernel, finite fan no-meeting window and de
 - **324/5415 contiguous** · index4969 · Opus Oct13 S25 · [Coalescence forces residue neutrality but permits a global bias](https://github.com/eliottcassidy2000/each-problem/commit/7350cfca810097859176fbc4f4d9f752a38c34a4).
 
 Next index4970. Scope: finite game closure, exact q13 six-color upper bound, residue neutrality for coalescence invariant; no five-color impossibility or stopping-time mean limit.
+
+
+- **325/5415 contiguous** · index4970 · Opus Oct13 S26 · [Every step-count character has arbitrarily slow scalar modes](https://github.com/eliottcassidy2000/each-problem/commit/f8ea7798c8c9a7b0a68efb5b530655d308fb4de3).
+- **326/5415 contiguous** · index4971 · Opus Oct13 S27 · [Conway's dyadic increment words have exactly uniform adjacent pairs](https://github.com/eliottcassidy2000/each-problem/commit/81ead239e89657f692a1725114d3d855e6973db1).
+- **327/5415 contiguous** · index4972 · Opus Oct13 S28 · [Correct normalization and sufficient dyadic energy hypothesis](https://github.com/eliottcassidy2000/each-problem/commit/1495542bf9d96d50b77a1cce93dfd21ab351f443).
+
+Next index4973. Scope: model resonance availability, exact Conway increment pairs, and repaired conditional energy; no actual amplitude or global convergence.

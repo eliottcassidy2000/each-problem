@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2566,
-  "next_id": "klein:2026-06-29:S7",
+  "next_index": 2567,
+  "next_id": "klein:2026-06-29:S23",
   "completed": [
     {
       "index": 2283,
@@ -4142,6 +4142,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s21-difference-count-variance-to-gap.md",
           "commit": "c5f335eced8caf4cd58293d4cd586be98ba66e1a",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2566,
+      "id": "klein:2026-06-29:S22",
+      "source": "4037304e1682f53eb70b439714dfe3322b074eca",
+      "output": "lonely-runner/erdos-named-02566-klein-s22-unit-flatness-gap-scale.md",
+      "commit": "ae2485059605f903225977e5b0bfe8110dbd3bbd",
+      "proof": "Sharp fixed-cardinality norm flatness minimum; equal-flatness ternary digit carriers have gap p^(-2r) versus interval p^-2, and prime Cayley odd-girth only size.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/hidden-mixed-direction/erdos-cyclotomic-unit-flatness-gap-scale.md",
+          "commit": "cf00a993532af90012c10117e43366321d37e6ab",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "4/erdos-klein-s22-four-site-squared-difference-separation.md",
+          "commit": "045b28bf8a56eb9c1783ab17631a09af936d1dde",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s22-unit-norm-to-gap-counterfamily.md",
+          "commit": "6057ac59f3b26ba5bc73dbf4bfa7be76a73b7930",
           "verified": true
         }
       ]

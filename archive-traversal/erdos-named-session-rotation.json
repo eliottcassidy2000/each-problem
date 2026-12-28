@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2571,
-  "next_id": "klein:2026-06-29:S27",
+  "next_index": 2572,
+  "next_id": "klein:2026-06-29:S28",
   "completed": [
     {
       "index": 2283,
@@ -4282,6 +4282,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s26-ap-cusp-two-resonant-clock.md",
           "commit": "09efb6d31cd2f20ab3c92405058baed765f9a383",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2571,
+      "id": "klein:2026-06-29:S27",
+      "source": "1ad66d3662d542cf186220f3eb5be5fdbad944e9",
+      "output": "moore-graphs/erdos-named-02571-klein-s27-two-spoke-maximin-lee-rigidity.md",
+      "commit": "fdb1b9e280217023f6a38cb766329d13889752b8",
+      "proof": "All extremal two-spoke maximin permutations at centered-square orders classified via balanced Lee tiling propagation",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-s27-balanced-lee-contact-rigidity.md",
+          "commit": "01fd909e43c5c3d57e5a0d6d84867cd9147d7d79",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "5/erdos-s27-centered-square-petersen-maximin.md",
+          "commit": "fea7d863d6507ea5d8818bd59a1434c784b0b84e",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "moore-graphs/erdos-s27-two-rail-lee-matching.md",
+          "commit": "62c67daf3f8c08990ab351e88c40b4228493b4ca",
           "verified": true
         }
       ]

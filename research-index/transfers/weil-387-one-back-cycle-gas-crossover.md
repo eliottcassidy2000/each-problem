@@ -1,0 +1,15 @@
+# Transfer 387/5415 — cycle-gas exponential fugacity crossover
+
+Source index5032: [S37 one-back-arc family](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session37_statistics_parity_cuts_20261023/root/ONE_BACK_ARC_CYCLE_GAS.md), and [inheritance audit](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session37_inheritance_audit_20261023/REPORT.md) (functional recovery through eight, not affine recovery; nine-site collision). No extrapolation of that census. Extend the proved gas formula
+ I_m(z)=(1+z)^m+z/2[9(z+10)^(m-2)-(z-2)^(m-2)].
+There is a phase crossover on the scale 10^(-(m-2)), distinct from the real-root failure at fixed m>=3.
+
+1. For fixed positive fugacity z, normalized coefficient weights a_k z^k/I_m(z) approach the law of 1+Bin(m-2,z/(z+10)) in total variation exponentially. Indeed the positive channel B=(9/2)z(z+10)^(m-2) generates exactly that law; the coefficient L1 norm of the remaining terms, after evaluating absolute coefficients at z, is at most (1+z)^m+(z/2)(z+2)^(m-2). Dividing by B gives O_z(ρ^m), ρ=max((1+z)/(10+z),(z+2)/(10+z))<1. Normalization costs the same order by the triangle inequality. Therefore the mean and variance are those of that shifted binomial up to exponentially small error times m², including ordinary Gaussian limit. This is component occupation, not vertex exclusion.
+
+2. Put z=λ/10^(m-2). Uniformly on compact complex λ sets,
+ I_m(λ/10^(m-2))→1+(9/2)λ.
+Indeed m|z|→0, (1+z)^m→1, (1+z/10)^(m-2)→1, and |z(z−2)^(m-2)|→0 exponentially. At λ>0 positive, the gas occupation distribution tends to Bernoulli(9λ/(2+9λ)): probability of empty packing is 1/I_m, the linear coefficient times z tends to 9λ/2, and all higher terms contribute o(1).
+
+3. By uniform convergence and Rouché on any circle of fixed radius R>2/9 in λ-space, the rescaled polynomial has exactly one zero there for large m. It is real (otherwise its conjugate would be a second root) and negative, with λ→−2/9. Thus the nearest complex zero is asymptotic to −2/[9·10^(m-2)], despite the nonreal roots elsewhere guaranteed by the archive. This is a precise small-fugacity onset rather than a claim of a physical phase transition for all tournaments.
+
+Archive lenses: [lattice-gas overlap dictionary](https://github.com/eliottcassidy2000/math/commit/bb4b25f1b9791286371cd99b376a3d9aa934f5de), [first-return isolation](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md), [finite value gaps](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). Peer [degree-pair deck collisions](https://github.com/eliottcassidy2000/each-problem/commit/205ce1256c25a68db14e0629bba4fd7ea3129c50) illustrate why this specific gas law is not recoverable merely from a fixed local histogram.

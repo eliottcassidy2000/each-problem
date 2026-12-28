@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2570,
-  "next_id": "klein:2026-06-29:S26",
+  "next_index": 2571,
+  "next_id": "klein:2026-06-29:S27",
   "completed": [
     {
       "index": 2283,
@@ -4254,6 +4254,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "chan-pak/erdos-s25-cyclic-run-dyadic-ray.md",
           "commit": "12da8d8a5101018257d16df4e263d02026df4eac",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2570,
+      "id": "klein:2026-06-29:S26",
+      "source": "cfdf2752f5368d1d863080c358efdbfedeac44d4",
+      "output": "lonely-runner/erdos-named-02570-klein-s26-two-resonant-tail-exact-maximum.md",
+      "commit": "83e1d255ac399452bb71b17f02098ddf63db5148",
+      "proof": "Exact two q-multiple tails on dense AP, unique global minimum and all-height LRC margin",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/cross-fold-seams/erdos-s26-slowest-farey-wall-resonant-tails.md",
+          "commit": "70aba75292026d6ec7c491c1f5857c90e79c03c7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "183/erdos-s26-two-killer-hexagonal-denominator.md",
+          "commit": "70132ffb082302a74c29f17e52af57c4883e8f52",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s26-ap-cusp-two-resonant-clock.md",
+          "commit": "09efb6d31cd2f20ab3c92405058baed765f9a383",
           "verified": true
         }
       ]

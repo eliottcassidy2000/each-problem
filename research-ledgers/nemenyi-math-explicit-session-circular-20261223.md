@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **476 = kind-pasteur:2026-03-16:S116n13**, completed **878/5432**.
+The audit recovery is complete. Current next index **479 = kind-pasteur:2026-03-16:S116n16**, completed **881/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1308,3 +1308,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 876 | 473 | kind-pasteur:2026-03-16:S116n10 | [Twenty-one exclusion and sharp logarithmic reduced-witness bound](../chan-pak/nemenyi-twenty-one-exclusion-logarithmic-witness-bound-20261228.md) — 4971e1d03c04244348acda0304d149b2782ed73a |
 | 877 | 474 | kind-pasteur:2026-03-16:S116n11 | [Eisenstein norm has an exact prime-power fiber census in every splitting type](../number-theory/nemenyi-eisenstein-norm-three-type-fiber-law-20261228.md) — 4c89c62f64e74eee43b3e9fb50d0581b96a29ed4 |
 | 878 | 475 | kind-pasteur:2026-03-16:S116n12 | [Sylvester parabolic dynamics has exact prime-power periods at all depths](../number-theory/nemenyi-sylvester-parabolic-prime-power-period-20261228.md) — db9e94a591f6bb296bd90fe4095f4b7a48585744 |
+| 879 | 476 | kind-pasteur:2026-03-16:S116n13 | [Weakest-margin triangle repair can loop; a score guard gives exact termination](../tournament-hamilton-counts/nemenyi-weakest-triangle-flip-cycle-and-descent-20261228.md) — 37bfbda30cb2b643cae47fc663e39427946ed73d |
+| 880 | 477 | kind-pasteur:2026-03-16:S116n14 | [Symmetric triangle-consensus clustering has only trivial binary fixed points](../graph-theory/nemenyi-triangle-clustering-fixed-point-classification-20261228.md) — 8daece076d3529e0a29583118f77355a98a5e4af |
+| 881 | 478 | kind-pasteur:2026-03-16:S116n15 | [CHORD has an exact mean and shifted second-moment law with polylogarithmic error](../number-theory/nemenyi-chord-shift-correlation-exact-euler-product-20261228.md) — 446b685b426e1ee807eddb93a0955594953c37bb |

@@ -589,9 +589,20 @@
       "path": "dynamics/shannon-convo-051-three-cycle-affine-branch-memory-20261228.md",
       "finding": "Exact binary affine dimension for a three-cycle's full q-branch depth-h inverse history; signed and unsigned rational quadratic carrier dimensions 4 and 3.",
       "status": "full segment read and theorem proved; global Collatz and Chan–Pak open"
+    },
+    {
+      "chunk": 49,
+      "range": [
+        20335,
+        20764
+      ],
+      "commit": "5e1d19f4a3c9ecffcba57ff7a32a0e4c0ad3cfec",
+      "path": "combinatorics/shannon-convo-049-binary-ternary-ogg-defect-frontier-20261228.md",
+      "finding": "All-width Pareto frontier and exact multiplicities for three color counts 3a_i+1; symbolic proof and 49-profile replay.",
+      "status": "full segment read, finite-family theorem proved; arithmetic conjectures remain open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 49
+  "next_chunk": 52
 }

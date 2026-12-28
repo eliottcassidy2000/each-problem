@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **23/93**. Next **69**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **24/93**. Next **70**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -74,7 +74,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 66 | 33600 | 34145 | 12470 | complete |
 | 67 | 34146 | 34662 | 12459 | complete |
 | 68 | 34663 | 35296 | 12470 | complete |
-| 69 | 35297 | 35809 | 12482 | pending |
+| 69 | 35297 | 35809 | 12482 | complete |
 | 70 | 35810 | 36448 | 12334 | pending |
 | 71 | 36449 | 36954 | 10990 | pending |
 | 72 | 36955 | 37360 | 12468 | pending |
@@ -147,3 +147,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 67: [Sharp two-edge limit in cyclotomic primitive height chart](https://github.com/eliottcassidy2000/each-problem/commit/ccd8902f96afcb3afad4d0b688e328c6d5c880fb).
 
 - Passage 68: [Ternary Moore shear count and conditional Smith gluing](https://github.com/eliottcassidy2000/each-problem/commit/6ca2c982e1817f29a0ccdc65488625a65e48c5b4).
+
+- Passage 69: [Rooted Moore translation-template pair-failure budget](https://github.com/eliottcassidy2000/each-problem/commit/60356acc6784a2b145eff611374f9f0f270b20d6).

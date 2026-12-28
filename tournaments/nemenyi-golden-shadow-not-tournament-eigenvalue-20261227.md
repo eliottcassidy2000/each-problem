@@ -1,0 +1,6 @@
+## Golden shadow: an arithmetic obstruction
+Source: https://github.com/eliottcassidy2000/math/commit/11fb0a68acd502aa8038eaeedf61e06007204e81 (S90o).
+
+For integer n≥1 let g=(n−2+√(n²+4))/2. Its monic minimal polynomial is X²−(n−2)X−n: n²+4 is not a square (n=1 separately, n≥2 between n² and (n+1)²). Its conjugate is strictly below −1. But a tournament adjacency A satisfies A+Aᵀ=J−I. For any complex eigenvector v, Re λ=(|1ᵀv|²/||v||²−1)/2≥−1/2. An integer adjacency matrix containing g necessarily contains its conjugate, contradiction. This excludes g from *all* tournament spectra, not just a particular size. In particular g(4)=1+√5, not φ².
+
+Sharp alternate carrier for n≥2: take n vertices with every reciprocal arc except a directed n-cycle, and adjoin a hub with arcs in both directions to every vertex. This strong loopless simple digraph (allowing reciprocal arcs) has equitable quotient [[n−2,1],[n,0]], and Perron root g. The positive lift of the quotient Perron vector proves the assertion. No such digraph of order ≤n can have g because its maximum row sum is ≤n−1<g. Thus the minimum order is n+1. The obstruction is lost exactly when the symmetric part is no longer the complete-graph matrix. This is a spectral realization result, not a Hamilton count identity.

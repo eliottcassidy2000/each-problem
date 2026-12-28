@@ -87,3 +87,17 @@ The literal class-and-arc-orbit replay through n7 gives:
 Algorithm: enumerate every orientation once by orbit fill under all permutations; retain its automorphism group and representatives of its arc orbits. Compute each reversal target class, omit self-targets and sum multiplicities minus one. The archived n5 count 6 agrees. The asymptotic constant is proved by the two local configurations plus the negligible longer permutation class, not by fitting this small bank.
 
 Three archive bridges: [first-return isolation](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [complement-support overlap](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0). The peer's [exact cyclic rainbow defect](https://github.com/eliottcassidy2000/each-problem/commit/dbddf4856f4de3e98e0f834768dd430b7e9aa685) keeps physical repairs rather than counting only holonomy, analogous to removing duplicate witnesses here.
+
+## Corollary: sharp three-scale expansion of the ordinary simple metagraph edge count
+
+Let E_n denote the number of simple edges, T_n the number of directed one-arc-marked tournament classes, and SL_n the number of directed marked self-flip classes. The endpoint-toggle involution pairs the two orientations of every nonloop edge orbit; the physical loop term cancels from the directed count. Consequently E_n=(T_n−SL_n)/2−P_n exactly.
+
+For m=binom(n,2), Burnside on T_n gives the identity contribution m·2^m/n!, and the next term comes from a single 3-cycle with binom(n−3,2) fixed pairs and probability 2^(−2n+4) of fixing the orientation. No other nonidentity permutation moving ≤4 vertices can stabilize a tournament. The long-support bound already proved makes all further contributions o(n⁴·2^(m−2n)/n!). Thus
+
+`T_n = (2^m/n!)[m+2 binom(n,3)binom(n−3,2)·2^(−2n+4)+o(n⁴·2^(−2n))].`
+
+By the [exact loop-shell estimate](https://github.com/eliottcassidy2000/each-problem/commit/1c3501e40044ff66cfd2c0d0bbb8ee78e3493ad9), SL_n=R_(n−1)+O(R_(n−3)). The rooted identity term is R_(n−1)=(2^m/n!)n(n−1)2^(−n+1)(1+O(poly(n)4^(−n))); all the remaining loop terms are o(n⁴·2^(m−2n)/n!). Combining these with the new true parallel-excess theorem yields the explicit expansion
+
+`E_n = (2^m/n!)[m/2 − 2m·2^(−n) + (16binom(n,3)binom(n−3,2)−144binom(n,4))·2^(−2n) + o(n⁴·2^(−2n))].`
+
+The first exponential correction is the twin-loop deficit. At the next exponential scale, the automorphism correction (degree five in n) precedes the parallel-cross deficit (degree four in n). This replaces the archived factorial extrapolation by an asymptotic with explicit physical coefficients. The simple-edge exact recurrence is still unknown.

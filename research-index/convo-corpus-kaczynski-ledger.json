@@ -193,6 +193,20 @@
         "critical group",
         "Fano and divisor marks"
       ]
+    },
+    {
+      "chunk": 6,
+      "lines": [
+        2401,
+        2800
+      ],
+      "proof": "0f1680da152b251b2a6dad1219bc727bfe277e4a",
+      "topics": [
+        "opposition matching frames",
+        "orientation-preserving permutations",
+        "spin lifts",
+        "Bott parity"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

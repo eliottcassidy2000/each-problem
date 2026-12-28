@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 83,
+  "next_chunk": 84,
   "completed": [
     {
       "chunk": 66,
@@ -161,6 +161,15 @@
       ],
       "commit": "f336d31230111e0ad6fb9334ca8d784f8437ace7",
       "topic": "factorial-triangular dyadic address obstruction, ten-million residue certificate and fixed-offset CRT barrier"
+    },
+    {
+      "chunk": 83,
+      "lines": [
+        41001,
+        41500
+      ],
+      "commit": "76625e64b316333c03423c13271737096b708b5a",
+      "topic": "matching-sign arbitrary measurement graph dimension and all optimal one-erasure banks"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

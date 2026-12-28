@@ -1971,3 +1971,7 @@ Next index5089. Scope: single marked module Hamilton observation; four nonnegati
 - **445/5415 contiguous** · index5090 · Oct27 S80 · [Decorated modular orbit-gcd and exponent recursion](https://github.com/eliottcassidy2000/each-problem/commit/aad0ecfeb47b010f9de313f7e054882fb2d58b10).
 
 Next index5091. Scope: actual orbit weights of child blocks, not a scalar recurrence. Canonical decorated module partitions required.
+
+- **446/5415 contiguous** · index5091 · kind-pasteur Oct28 S7 · [Fermat halving Möbius ladder neighborhoods](https://github.com/eliottcassidy2000/each-problem/commit/afc20218f335e84bf8f76f79f5b2acf803cf485a).
+
+Next index5092. Scope: exact local graph and triangle count for every modulus 2^M+1, prime or composite. No sixth Fermat-prime exclusion.

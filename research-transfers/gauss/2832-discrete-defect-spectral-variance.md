@@ -1,0 +1,8 @@
+# Exact transfer from integer pair-incidence defect to spectral variance
+Source: https://github.com/eliottcassidy2000/math/commit/4037304e1682f53eb70b439714dfe3322b074eca (Klein S22, independent apex gradings).
+
+For O subset Z/p, |O|=k, define the pair counts a(d)=|O∩(O+d)|, lambda_j=|Ohat(j)|², p odd. Put m=(p−1)/2, L=k(k−1)/2, alpha=L/m, mu=k−alpha. Parseval gives the exact identity
+  sum_{j=1}^{p−1}(lambda_j−mu)² = p sum_{d≠0}(a(d)−alpha)².
+Indeed subtract the ideal flat autocorrelation with a(0)=k and all nonzero a(d)=alpha; its Fourier transform is k² at zero and mu elsewhere, matching the observed zero mode. This is a named squared-error law, not a correlation estimate.
+
+The m unoriented pair counts are integers of sum L. Write L=mq+r, 0<=r<m. Their minimum squared deviation from alpha over ALL integer assignments is r(m−r)/m, attained precisely with r entries q+1 and m−r entries q; smoothing any pair differing by >=2 strictly reduces squared error. Therefore spectral variance sum is >=2p r(m−r)/m. If r=0 but the support is not a difference set, the minimum integer excess is at least 2 on the m entries (a nonzero integer zero-sum vector has at least one + and one −), hence spectral variance >=4p. The bound is sharp as an integer register estimate; actual existence of a geometrically realizable nearly flat support is separate. Dividing by p−1 and using variance <=(max−min)²/4 gives a universal forced spectral spread. Together with transfer 2831 this rigorously separates the integer flatness test, the discrete defect magnitude, and the actual least eigenvalue in the atlas. Neither alone controls the physical two-sheet mass.

@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2552,
+  "next_index": 2553,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3750,6 +3750,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s7b-sheet-transition-to-marked-spectrum.md",
           "commit": "88aba2a82897743b775d1952d0460f6c19307ad1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2552,
+      "id": "klein:2026-06-29:S8",
+      "source": "6b5f63554eadfba9055d1fef159078c4ef2c69fc",
+      "output": "lonely-runner/erdos-named-02552-klein-s8-dense-two-guard-floor-counterexample.md",
+      "commit": "87c5107bd78e24ac57406e442e357291f6a11c04",
+      "proof": "Counterexample to proposed universal zeta floor; exact min dense R and two unrestricted positive distinct Q speeds via endpoint discrepancy, 144 rational checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-dense-two-guard-endpoint-finitization.md",
+          "commit": "aebdbc5ddf661cdb4821f78610ab41a581e9cfb7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-klein-s8-zeta-floor-countercontrol.md",
+          "commit": "4c01203dc2d586977422d474f3431ecb3792b674",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s8-relative-mass-to-endpoint-cutoff.md",
+          "commit": "3e41e4eb7c508651dc30a1281582614de9d77fb7",
           "verified": true
         }
       ]

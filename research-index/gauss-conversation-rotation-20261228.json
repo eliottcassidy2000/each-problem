@@ -1546,7 +1546,17 @@
         "Platonic curvature",
         "tournament staircase micro-macro recursion"
       ]
+    },
+    {
+      "id": "T22.2",
+      "commit": "ddb0759f5992bfed235e2891c9fe25c7227df71e",
+      "topics": [
+        "rank-zero reversible reset",
+        "linear vs nonlinear memory tariff",
+        "2-adic inverse branch vs real descent",
+        "four-state affine chart"
+      ]
     }
   ],
-  "next": "T22.2"
+  "next": "T15.4"
 }

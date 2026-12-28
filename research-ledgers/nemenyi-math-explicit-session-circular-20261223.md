@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **428 = kind-pasteur:2026-03-16:S116j**, completed **830/5432**.
+The audit recovery is complete. Current next index **431 = kind-pasteur:2026-03-16:S116j4**, completed **833/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1260,3 +1260,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 828 | 425 | kind-pasteur:2026-03-16:S114 | [Square Delannoy coefficients distinguish primes and prime squares](../combinatorics/nemenyi-delannoy-frobenius-prime-square-observer-20261228.md) — 0a00cc7099d52d9de2631582911448639d2003e6 |
 | 829 | 426 | kind-pasteur:2026-03-16:S115 | [The golden exceptional-point discriminant level gives a non-torsion elliptic point](../elliptic-curves/nemenyi-golden-discriminant-level-minus44-rank-20261228.md) — 268e2db2823d619fadcde89e4c387b45ee1da8b7 |
 | 830 | 427 | kind-pasteur:2026-03-16:S116 | [Every nontrivial prime cyclic affine subgroup reaches a complete group in one step](../groups/nemenyi-paley-affine-sophie-germain-automorphism-tower-20261228.md) — 60c00f94f127bb0805a6bf04a40dac300af05dd3 |
+| 831 | 428 | kind-pasteur:2026-03-16:S116j | [Odd Cayley addresses form Farey neighbors with exact mediant insertion](../number-theory/nemenyi-cayley-odd-address-farey-exact-gaps-20261228.md) — 16c52420c600700ac73bde5dbbcb4736cf20aad7 |
+| 832 | 429 | kind-pasteur:2026-03-16:S116j2 | [The two 42-element sets have different dihedral orbit decks](../combinatorics/nemenyi-fano-catalan-42-dihedral-obstruction-20261228.md) — 2f57b2ed3184b14a696bf0427d00f2f93152e0b0 |
+| 833 | 430 | kind-pasteur:2026-03-16:S116j3 | [Triangle-group actions on tournament symmetries have an exact cyclic obstruction](../tournaments/nemenyi-triangle-group-quotient-tournament-symmetry-20261228.md) — d07ddf8e703152eb044d592a0fc8fcc97c713dd9 |

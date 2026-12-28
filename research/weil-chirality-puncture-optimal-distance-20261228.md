@@ -1,0 +1,13 @@
+# Chirality-only error correction: sharp read bound and equality classification
+
+Extend the finite access theorem of [Session 85](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session85_arithmetic_codes_free_bits_20261028/README.md). On nonzero projective coordinates a in F_2^r, an affine register is c(a)=S+a·v, S in F_2, v in F_2^r. We recover only S, not v. Let B be a fixed set of distinct observed nonzero points (no repetition). Define d(B)=min_{w∈F_2^r} |{a∈B:a·w=0}|. This is exactly the minimum Hamming distance between the two chirality classes, since their difference is 1+a·w. Hence correction of e arbitrary errors and s erasures is possible iff d(B)≥2e+s+1. Necessity follows by erasing up to s differing coordinates and splitting remaining differences between the two words. Sufficiency follows because any common received word would require distance≤2e+s.
+
+For target distance d≥1 any such bank needs |B|≥2d+1. Indeed over nonzero w the mean zero count is |B|(2^{r-1}-1)/(2^r-1)<|B|/2. Equality |B|=2d+1 is feasible **if and only if** B consists of all nonzero points of a linear subspace of dimension t≥2, with d=2^{t-1}-1.
+
+Proof of rigidity: put T=B∪{0}, and f=1_T. The unnormalized binary Fourier coefficients are fhat(w)=1+2|B∩w^perp|-|B|≥0 for every w. Normalize Fourier inversion at zero: the numbers fhat(w)/2^r are nonnegative and sum to f(0)=1. If f(x)=1, every character with positive weight equals +1 at x; conversely that condition implies f(x)=1. Therefore T is exactly the intersection of the kernels of the supported characters, a linear subspace. Conversely for a dimension-t subspace every w either vanishes identically or has exactly 2^{t-1} zeros in the subspace, including zero. This proves the characterization.
+
+At d=1, the optimal three-site reads are exactly projective lines. One error (d=3) requires at least seven distinct reads and equality occurs exactly on a Fano subplane; two errors (d=5) require strictly more than eleven because 5 is not of the form 2^{t-1}-1. More generally d=2^j-1 uses exactly 2^{j+1}-1 measurements whenever r≥j+1. This is chirality-only, not full register decoding.
+
+For clean reading, a set fails iff it lies in an affine hyperplane w·a=1, since failure means d(B)=0. Thus precisely all sets of at least 2^{r-1}+1 points are guaranteed sufficient regardless of positions, whereas a carefully chosen three-point line suffices. This explains why guaranteed recovery differs from an optimized named bank.
+
+The general r register is an abstract binary code. The archive constructs actual prime banks in ranks 3 and 4; this argument assumes no general prime supply, and proves no Fermat or tournament extremal conjecture.

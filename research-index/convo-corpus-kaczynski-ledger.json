@@ -867,6 +867,23 @@
         "switching classes and cycle lattice",
         "exact four-label signed block injection"
       ]
+    },
+    {
+      "chunk": 61,
+      "lines": [
+        24401,
+        24800
+      ],
+      "proof": "a3976070baa283f2174a41134e709c82244ee935",
+      "topics": [
+        "Heronian consecutive Pell triangles",
+        "Catalan normalized floor sequence",
+        "Fermat-derived Moore cyclotomic expression",
+        "one-flip dyadic height",
+        "floor-corrected Chan-Pak pair-cover projections",
+        "AM-GM and Schanuel",
+        "mod32 packing bit"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

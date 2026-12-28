@@ -3015,10 +3015,18 @@
       "output": "tournaments/shannon-transfer-376-transitive-shifted-smith-linking-20261225.md",
       "commit": "9bff0fbbf581346dc2c5a7af94b868f03c7134b9",
       "proof": "Verified existing proof of transitive shifted Smith forms and factor-two discriminant linking seam (source f3cc268ebce2628ed6cba0acc04be4c050c3be26)."
+    },
+    {
+      "index": 69,
+      "raw_index": 70,
+      "id": "opus:2026-03-06:S12",
+      "output": "tournaments/shannon-transfer-377-paley-packing-stabilizer-ledger-20261228.md",
+      "commit": "61443dc0b7e28ae4303ecabe7d57704025f914ed",
+      "proof": "Paley cycle-profile divisor, fixed maximal-triangle packet weight formula, exact p11 decomposition 550+605; p19 stabilizer census."
     }
   ],
-  "next_index": 69,
-  "next_id": "opus:2026-03-06:S12",
+  "next_index": 70,
+  "next_id": "opus:2026-03-06:S15",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3047,6 +3055,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 70,
+  "raw_next_index": 71,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

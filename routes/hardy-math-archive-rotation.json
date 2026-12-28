@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 331,
+  "next_index": 332,
   "completed": [
     {
       "index": 5227,
@@ -3111,6 +3111,12 @@
       "id": "opus:2026-03-14:S71i",
       "commit": "cbc7b6470d697514ef80a8ed50f1380bb41325ed",
       "path": "research/hardy-s71i-jacobsthal-baer-prime-power-clock.md"
+    },
+    {
+      "index": 331,
+      "id": "opus:2026-03-14:S71j",
+      "commit": "bec909fbc81edbbc188a619de37009efa00c1354",
+      "path": "research/hardy-s71j-sylvester-simplex-corner-dual-affine-matroid.md"
     }
   ],
   "initial_manifest": {

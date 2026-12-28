@@ -1,0 +1,8 @@
+# Exact squared-distance covariance by parity (transfer228)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470 index4873 Klein July23 S413. Its Chebyshev interpretation is a hypothesis; here is an exact second-moment computation for the relevant physical energy.
+
+On the period-one circle, ||x||²=1/12+sum_(k>=1)(-1)^k cos(2pi kx)/(pi²k²), by integrating x² on [-1/2,1/2]. For integer positive speeds u,v, divide by g=gcd(u,v) to U=u/g,V=v/g. Orthogonality forces matched indices Vh,Uh, so
+Cov(||ut||²,||vt||²)=1/(2pi⁴ U² V²) sum_(h>=1)(-1)^((U+V)h)/h⁴.
+Using zeta(4)=pi⁴/90 and alternating factor -7/8, covariance is 1/(180 U² V²) if U,V both odd and -7/(1440 U² V²) if opposite parity. At u=v this gives variance1/180, agreeing with direct integration. Thus E=sum ||vt||² has mean n/12 and variance n/180 plus twice the sum of these explicit covariances. All quantities are rational and invariant under common integer dilation of speeds.
+
+This demonstrates a true Chebyshev-ready second moment in the runner setting, depending on pair gcd and parity rather than the raw frequency curvature sum v². Positivity of energy E at a point does not imply every tent is large; a Chebyshev argument for E needs a separate implication to the minimum-clearance event. Therefore 1/25 looking like 1/5² remains only a possible threshold interpretation, not a derived proof or identification of the archived fragment.

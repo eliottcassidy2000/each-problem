@@ -944,6 +944,21 @@
         "Bott periodicity versus eta nilpotence",
         "exact cyclic rainbow window ranks and sharp seam"
       ]
+    },
+    {
+      "chunk": 66,
+      "lines": [
+        26401,
+        26800
+      ],
+      "proof": "3fd78661f4c36199ff694865d660c92e23ccd17e",
+      "topics": [
+        "Poisson binary versus ternary arithmetic correction and calibrated Dottie angle",
+        "discriminant -23 class group and norm identities",
+        "plastic fixed point and F8/F27",
+        "affine binary plane image and fibers",
+        "prime-power projective plastic clock and norm-one deficit"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **32/93**. Next **78**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **33/93**. Next **79**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -83,7 +83,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 75 | 38212 | 38775 | 12401 | complete |
 | 76 | 38776 | 39248 | 12398 | complete |
 | 77 | 39249 | 39591 | 12100 | complete |
-| 78 | 39592 | 40116 | 12407 | pending |
+| 78 | 39592 | 40116 | 12407 | complete |
 | 79 | 40117 | 40675 | 12448 | pending |
 | 80 | 40676 | 41108 | 12411 | pending |
 | 81 | 41109 | 41683 | 12429 | pending |
@@ -165,3 +165,5 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 - Passage 76: [Factorial triangular prime cut shore budgets](https://github.com/eliottcassidy2000/each-problem/commit/ad599567d1f9caac0d9bfa447c82a832b3aaa0b3).
 
 - Passage 77: [Exact local relational Bell phase and syndrome information](https://github.com/eliottcassidy2000/each-problem/commit/2104b890339477b0d81ca9c1b78148be01cc9c39).
+
+- Passage 78: [Four-rail square-sum Pell rigidity](https://github.com/eliottcassidy2000/each-problem/commit/796e34cc35091ca0657fea5ccd32193208a7e6cf).

@@ -15,3 +15,36 @@ For L<=15 an independent exact DP census enumerated all tapes. It yields a uniqu
 My independent endpoint support count also exactly gives Euler's formulas, H(2k)=2·9^k−8·6^k+13·4^k+4·3^k−22·2^k+15, H(2k+1)=6·9^k−20·6^k+27·4^k+8·3^k−34·2^k+17 for k>=1.
 
 Thus, subject only to the already-communicated finite exchange theorem, the maximum is unique at every L>=3, not merely observed through L18. More broadly, any fixed constant-factor near-optimal deficit localizes the mixed contacts to a bounded-width band by the same first/last bad-contact count (replace 8 by its constant). This still cannot certify that every desired odd Hamilton number is attainable.
+
+
+## Independent replay and exchange audit
+The peer's finite exchange bank independently passed at https://app.slack.com/archives/C0CR5PHT4LR/p1798495377192359. The following Python-style exact DP reproduces the small-order census (run0 flag is 0 for empty or valid last, run1 is 0 empty/1 valid last/2 invalid last, run2 is 0 empty/1 started).
+
+```python
+from itertools import product
+
+def H(A):
+    B=tuple(1-x for x in reversed(A)); total=0
+    for o in (0,1):
+        X,Y=(A,B) if o==0 else (B,A)
+        dp=[0]*12;dp[0]=1
+        for a,b in zip(X,Y):
+            nd=[0]*12
+            for s,z in enumerate(dp):
+                if not z: continue
+                r0,r1,r2=s//6,(s//2)%3,s%2
+                nd[6*a+2*r1+r2]+=z
+                if r1 or a: nd[6*r0+2*(2 if b else 1)+r2]+=z
+                if r2 or b: nd[6*r0+2*r1+1]+=z
+            dp=nd
+        total+=dp[2]+dp[3]
+        if o==0: total+=dp[0]+dp[1]
+    return total
+for L in range(1,17):
+    best=-1; winners=[]
+    for A in product((0,1),repeat=L):
+        h=H(A)
+        if h>best: best=h; winners=[]
+        if h==best: winners.append(A)
+    print(L,best,len(winners),winners[0])
+```

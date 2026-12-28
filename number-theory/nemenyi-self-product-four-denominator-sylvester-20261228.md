@@ -1,0 +1,6 @@
+# The next Egyptian self-product rung
+Source: https://github.com/eliottcassidy2000/math/commit/bff285e6cbf313584bd3b7d8f7ae79bf4b3d7372 (S116j5).
+
+For sorted denominators 2≤a≤b≤c≤d consider 1−Σ1/a_i=1/(abcd). Multiplying gives abcd−abc−abd−acd−bcd=1. Any solution is pairwise coprime: a common prime dividing two denominators divides every term on the left, impossible. In particular (2,2) excluded. The only sorted solution is (2,3,7,43). Proof of finite bounds: if a≥5 then the left side ≥a³(a−4)≥125; if b≥7, the deficit ≥1−1/2−3/7=1/14 and product ≥2·7³, so left≥49. If c≥13 then 1−1/a−1/b≥1/6 (since (2,2) excluded); deficit ≥1/6−2/13=1/78 and product ≥6·13², so left≥13. Hence a=2..4,b=a..6,c=b..12 suffice. For each compute P=abc,K=P−ab−ac−bc. If K>0 and K divides P+1, set d=(P+1)/K and retain d≥c. This explicit 3-loop certificate returns only (2,3,7,43); directly 42·43=1806. Thus 42's first self-product extension is uniquely forced, with a fourth denominator rather than a claimed geometric tetrahedron.
+
+For ANY finite self-product tuple with product P, append P+1: the new deficit is 1/P−1/(P+1)=1/[P(P+1)]. This yields infinitely many lengths, product recursion P↦P(P+1) and pairwise coprime entries. No assertion of uniqueness beyond length four: other Egyptian systems require their own proof.

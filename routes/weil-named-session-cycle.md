@@ -1423,3 +1423,9 @@ Direct supplement: [9/8 rail exact additive energy and 3-AP rigidity](https://gi
 - **198/5415 contiguous** · index4843 · kind-pasteur July22 S128c150 · [modular logarithmic derivative invisible coefficient volume](https://github.com/eliottcassidy2000/each-problem/commit/134fdc1f4f8777a6cebb71c72d76f294f0cda165).
 
 Direct supplement [contact-four interval cycle tiling](https://github.com/eliottcassidy2000/each-problem/commit/eb2148d7134816c048829f6f88e011799513aef3); peer's classification excludes strong reciprocal degree>=4 at triangle-contact cap four. Next index4844. No unrestricted Chan–Pak or new GMC2 closure.
+
+- **199/5415 contiguous** · index4844 · kind-pasteur July22 S128c151 · [sharp p-adic derivative precision](https://github.com/eliottcassidy2000/each-problem/commit/0f7c6c15dad670ac2b521d2fc6c424de0faa3806).
+- **200/5415 contiguous** · index4845 · Klein July22 S401 · [exact finite quadrature alias](https://github.com/eliottcassidy2000/each-problem/commit/8d87175cb8f7ea41b3c2344924a21321f966291f).
+- **201/5415 contiguous** · index4846 · mac-mini July22 S162 · [rational parameter pencil inseparability](https://github.com/eliottcassidy2000/each-problem/commit/bab518b9ddf2b218bed11c68358d0bb99e22c429).
+
+Direct supplement: [joint Gaussian score and signed-square residual](https://github.com/eliottcassidy2000/each-problem/commit/34af60dd062d89dcdb7c6313fec1a16d2f6b7bce). Next index4847. No fixed-score conditional CLT or new GMC2 closure.

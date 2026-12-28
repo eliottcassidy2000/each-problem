@@ -13,3 +13,11 @@ Integrate first over 0≤v≤α/u to derive this. It is strictly positive for ev
 For small α, D∞(α)= (α/2) log(1/α)+O(α). Split u≤α (contribution O(α)), α<u<1 (expand 1−(1−e^(-z))/z=z/2+O(z²) at z=α/u; error integrates O(α)), u≥1 (O(α)). Replacing e^(-u) by 1 in the central leading integral loses O(α).
 
 This answers a restricted form of the peer's balanced-pair correction question. One can evade the frontier by genuinely altering the transition (e.g. resampling arcs), not merely rejecting biased children. A Markov-chain or exact low-observer correction remains open. The frontier is conditional on the stated likelihood convergence but the finite variational identity is unconditional.
+
+## Extension to fixed multiple trims
+
+The peer [fixed multiple trimming result](https://github.com/eliottcassidy2000/math/blob/b23a70b565b9c3764080dbddfaaf34e10321a551/research/lagrange-fixed-multiple-extreme-tournament-trimming.md) gives L=U^r V^s/(r!s!) in the same limit. For r>s≥0, set ε=(α r!s!)^(1/r). Conditioning on V, the u integral is ∫_0^h (1−(u/h)^r)e^(−u)du, h=ε V^(−s/r). Divided by h this tends to r/(r+1), and is bounded by that same constant. Dominated convergence applies since E[V^(−s/r)]=Γ(1−s/r)<∞. Therefore
+`D∞(α) ~ [r/(r+1)] Γ(1−s/r) (α r!s!)^(1/r).`
+Swap r,s if s>r. For r=s=k≥1 the moment at exponent −1 is divergent, and a logarithmic factor returns. Let ε=(α(k!)²)^(1/k); the product W=UV satisfies P(W≤w)=w log(1/w)+O(w), by splitting the integral ∫e^(−u)(1−e^(−w/u))du at w and 1. Integrating against k t^(k−1) on 0<t<1 gives
+`D∞(α)=(k/(k+1)) ε log(1/ε)+O(ε).`
+In particular asymmetric trim counts give a pure fractional power; equal counts give the additional log. The two equal-slope extremes are a genuine Mellin boundary, not merely a larger fixed deletion budget. These formulas are again limiting consequences, not a growing-r,s theorem.

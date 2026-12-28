@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2569,
-  "next_id": "klein:2026-06-29:S25",
+  "next_index": 2570,
+  "next_id": "klein:2026-06-29:S26",
   "completed": [
     {
       "index": 2283,
@@ -4226,6 +4226,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s24-rotation-to-dihedral-quotient.md",
           "commit": "1267d30f8997380b0e22ef1cdaffd5c4c6a40299",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2569,
+      "id": "klein:2026-06-29:S25",
+      "source": "3de2d987a1977a862a403b9a1b102c1dbee3acd3",
+      "output": "chan-pak/erdos-named-02569-klein-s25-cyclic-shore-three-shells-and-sevenfold-obstruction.md",
+      "commit": "c6be97e9ee9e6eef8b063260711cf043822d4ae5",
+      "proof": "Three exact low Hamilton-path shells of cyclic three-module tournaments and all-size pure sevenfold uniform-tail obstruction",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-s25-ballot-versus-cyclic-run.md",
+          "commit": "d7f84b992e85277abf4b211a0b889133a2694ef7",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "4/erdos-s25-cyclic-shell-gap.md",
+          "commit": "e818361e1639ca879c296fd61f7061ced216f7e2",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "chan-pak/erdos-s25-cyclic-run-dyadic-ray.md",
+          "commit": "12da8d8a5101018257d16df4e263d02026df4eac",
           "verified": true
         }
       ]

@@ -1379,7 +1379,20 @@
         "mark recovery",
         "information time"
       ]
+    },
+    {
+      "id": "T36.1",
+      "commit": "55aca79eb6fa18649f05f238e0e60790917d1471",
+      "topics": [
+        "intuition insight and flow",
+        "four tournament",
+        "one-return chain",
+        "coherence triangles",
+        "temporal winding",
+        "nonabelian gauge",
+        "Hamilton path count"
+      ]
     }
   ],
-  "next": "T36.1"
+  "next": "T25.3"
 }

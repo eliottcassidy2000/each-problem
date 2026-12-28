@@ -1673,7 +1673,19 @@
         "GHZ parity",
         "Zeckendorf marks"
       ]
+    },
+    {
+      "id": "T17.1",
+      "commit": "94a624a6e87cebe954fe8e768320fd2237b157d0",
+      "topics": [
+        "odd/even tournament towers",
+        "Rule90/150 generalized nilpotence",
+        "optimal consecutive reads",
+        "Gilbreath parity",
+        "prime gap modification",
+        "ternary XOR"
+      ]
     }
   ],
-  "next": "T17.1"
+  "next": "T20.3"
 }

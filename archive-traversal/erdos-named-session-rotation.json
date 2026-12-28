@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2580,
-  "next_id": "mac-mini:2026-06-29:S1",
+  "next_index": 2581,
+  "next_id": "mac-mini:2026-06-29:S2",
   "completed": [
     {
       "index": 2283,
@@ -4534,6 +4534,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s35-odd-combs-to-dyadic-sheet-forest.md",
           "commit": "1beb9057aaf4a1c04c32b8060242111defadf0aa",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2580,
+      "id": "mac-mini:2026-06-29:S1",
+      "source": "a4be5298c6b8671b729f6b85b9d7a8d7ece11f52",
+      "output": "lonely-runner/erdos-named-02580-mac-mini-s1-exact-doublet-bernoulli-tail-and-global-peaks.md",
+      "commit": "9be89693999d8f32dbfd5c6a025b08cc3b66dae2",
+      "proof": "Exact Bernoulli endpoint periodic coefficient formula for arbitrary fixed far clusters, sharp d2 sup and complete all-height p0 maxima for K=8..12 adjacent doublet",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/coherence-vs-cost/erdos-mac-s1-affine-boundary-bernoulli-bank.md",
+          "commit": "82be5d375a2e8dc00dd816a8df70a5448134f562",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "21/erdos-mac-s1-doublet-max-at-twenty-one.md",
+          "commit": "fbd40ba4c21ae87f808695b27e57cdb55a72069c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s1-doublet-to-periodic-quadratic-test.md",
+          "commit": "8c47f84f51108ececff170fe7c9f7069b049bc7e",
           "verified": true
         }
       ]

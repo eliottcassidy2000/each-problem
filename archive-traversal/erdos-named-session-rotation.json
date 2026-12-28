@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2544,
-  "next_id": "klein:2026-06-29:S1",
+  "next_index": 2545,
+  "next_id": "klein:2026-06-29:S2",
   "completed": [
     {
       "index": 2283,
@@ -3526,6 +3526,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s85-unit-skeleton-to-height-fiber.md",
           "commit": "4516d7f72f9ad8f3888af9044d5f75baf4c87561",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2544,
+      "id": "klein:2026-06-29:S1",
+      "source": "79de929efcb424ddfaf68ba0f93bf429d5f4add6",
+      "output": "tournaments/erdos-named-02544-klein-s1-signed-walsh-stability.md",
+      "commit": "458ae48b3ed5184cebc8b6a82291ffc5af5d3a22",
+      "proof": "Signed Walsh spectrum, exact floor(3k/2) stabilization, last and penultimate core counts; direct 5912-permutation replay.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s1-signed-walsh-frontier.md",
+          "commit": "8af9fd57dafde20faefe4834da9e578117fd64d3",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "3/erdos-klein-s1-two-edge-three-vertex-frontier.md",
+          "commit": "4bc09aeab97754812da0760f0f9c1f1fc173b05e",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s1-metagraph-spectrum-to-even-support.md",
+          "commit": "ff52a7307535c70d73f0d9ce034e2ca0769673b4",
           "verified": true
         }
       ]

@@ -1,0 +1,19 @@
+# Transfer 266 — an exact finite-state extreme-trimming codec on rigid tournaments
+
+Source [kind-pasteur July 27 S135](https://github.com/eliottcassidy2000/math/commit/bc7f7cbcc9bbf75754ea65eae621fde0548ba7bc), chronological index4911. The through-62 rigidity frontier was superseded by the [October proof](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-2453-palindromic-narayana-law-for-the-rigid-stratum.md). We use the current theorem that every rigid tournament is a stack of singleton and directed C3 components. This is not the self-converse restricted family.
+
+Fix n and choose uniformly among labeled rigid tournaments. The ordered strong-component word w of total size n has weight 3^{-#C3(w)} / Z_n, since the class has n!/3^{#C3(w)} labelings. Write Z_0=1, Z_j=0 for j<0 and Z_j=Z_(j−1)+(1/3)Z_(j−3).
+
+**Exact deletion law.** Every greatest-outdegree vertex is in the first strong component, every least-outdegree vertex in the last. The score ranges of successive components are disjoint, since all cross arcs point forward. Removing one vertex of a C3 leaves a transitive pair of singletons. Therefore trimming the top and bottom scores, sequentially or in a batch, has the same *component word* as peeling r sites from the beginning and s from the end; tie-breaking might affect individual labels but not the word.
+
+For the child of length m=n−r−s≥4, let A(w) be the mark "first component is singleton" and B(w) "first two components are singletons". Define
+`F_r(w)=Z_r+(1/3)Z_(r−1) B(w)+(1/3)Z_(r−2) A(w).`
+The likelihood ratio against uniform labeled rigid child, after relabeling survivors exchangeably, is exactly
+`L(w)=(Z_m/Z_n) F_r(w) F_s(reverse(w)).`
+Proof: the deleted prefix consists of a complete word of total size r (weight Z_r), or of a complete word of size r−1 and one removed vertex of a C3 (leaves two initial singletons), or of a complete word of size r−2 and two removed vertices of a C3 (leaves one singleton). These exhaust all parent words with this child, multiplying its weight by the indicated factor. The corresponding suffix completions are disjoint because m≥4. Summing weighted parent words gives the formula. Uniform tie-breaking and uniform relabeling preserve exchangeability, so there is no additional label-dependent likelihood.
+
+In particular for r=s=1, F_1=1+B/3: only two Boolean reads, one at each end, suffice for exact likelihood correction. The formula applies even for growing r,s and bounded child m≥4. More broadly the four marks A,B at both ends suffice for arbitrary trims, with at most nine joint states. The exact rejection acceptance rate using the smallest likelihood as envelope is min L=(Z_m/Z_n)Z_r Z_s whenever m admits a child with neither boundary singleton. Without that condition this is still a valid lower bound for achievable acceptance. Since Z_j is comparable to λ^j for all j≥0, λ^3=λ²+1/3, the bound is an absolute positive constant independent of n,r,s. The comparability follows from the recurrence by induction on positive initial values, dividing by λ^j; the recurrence becomes a convex combination.
+
+This sharply contrasts the peer's product-exponential bias on unrestricted uniform tournaments, for which no fixed nonzero accept-only correction rate works. The extra ingredient here is the exact canonical component grammar, not a claim that arbitrary tournament extrema admit a four-bit correction. The peer's two-newcomer reader distinguishes order of identical modules, whereas the rigid trimming law only needs the two physical boundaries.
+
+The two-sided likelihood identity is also checked by summing it against the child law: prefix/suffix marked masses are Z_(m−1), Z_(m−2), and for disjoint marks of lengths i,j their joint mass is Z_(m−i−j), with 0≤i,j≤2. This yields exactly Z_n by the component completion identity, with no random-graph approximation.

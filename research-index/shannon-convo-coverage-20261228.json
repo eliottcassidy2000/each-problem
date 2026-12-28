@@ -1040,9 +1040,20 @@
       "path": "square-sum-graphs/shannon-convo-059-every-large-order-local-two-edge-surgery.md",
       "finding": "General arithmetic-progression square-shell surgery and Omega(sqrt(n)) parity-marked actual local templates for every n>=10^6, exact coorientation condition for cycle extension; 159159 templates replayed.",
       "status": "full segment read; unconditional local templates, Hamilton incidence remains open"
+    },
+    {
+      "chunk": 61,
+      "range": [
+        26145,
+        26513
+      ],
+      "commit": "2ecb2788a49d7a28075e071b8273e23612d8fe02",
+      "path": "legendre/shannon-convo-061-square-shell-goldbach-contamination-identity.md",
+      "finding": "Exact square-shell sieve contamination equals near-central Goldbach prime pairs when cutoff n-h, h<=floor(sqrt(2n+3)-1); arbitrary weighted decomposition, multi-center parabolic strip generalization, 7940 exact checks.",
+      "status": "full segment read; exact Legendre comparison, positivity open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 61
+  "next_chunk": 15
 }

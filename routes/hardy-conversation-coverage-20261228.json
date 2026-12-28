@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 78,
+  "next_chunk": 79,
   "completed": [
     {
       "chunk": 66,
@@ -116,6 +116,15 @@
       ],
       "commit": "99d23d7dac7a4db6af7f85dcff8c3e7861c6bf64",
       "topic": "quantum logical root-difference code, exact erasure criterion and mutual information law"
+    },
+    {
+      "chunk": 78,
+      "lines": [
+        38501,
+        39000
+      ],
+      "commit": "af426536e1b9ce4c642ff116d2ec4c626d481bd9",
+      "topic": "exact marked-root Smith transport common quotient, nonsplitting and projection scaling tariff"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

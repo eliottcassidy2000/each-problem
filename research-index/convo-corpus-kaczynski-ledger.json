@@ -959,6 +959,21 @@
         "affine binary plane image and fibers",
         "prime-power projective plastic clock and norm-one deficit"
       ]
+    },
+    {
+      "chunk": 57,
+      "lines": [
+        22801,
+        23200
+      ],
+      "proof": "b5f45df61f64c685ce4c232265674697bfdeb0b3",
+      "topics": [
+        "Fibonacci unit sum/product switches",
+        "reciprocal critical pair and ledger 2,3,6,18,36",
+        "prime log rank and Schanuel coordinates",
+        "Moore simplex expansion and odd cycles",
+        "cubic height barrier for bounded switch budgets"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

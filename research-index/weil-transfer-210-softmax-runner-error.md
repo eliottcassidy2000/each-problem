@@ -1,0 +1,9 @@
+# Explicit free-energy to clearance comparison (transfer210)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470, index4855, kind-pasteur July23 S131. The old snippet was a log-rate bound, not itself a full LRC proof. Here is an exact bridge whenever the free energy has the specified physical meaning.
+
+For integer speeds v_i, define g(t)=min_i ||v_i t|| on the unit circle, H=max_i|v_i|>0, mu=max_t g(t). This continuous function is H-Lipschitz. Put F_beta=(1/beta)log integral_0^1 exp(beta g(t))dt, beta>0. Immediately F_beta<=mu. Conversely around a maximizer t0, g(t)>=mu-H dist(t,t0); integrating that entire lower cone gives
+integral exp(beta g)>=exp(beta mu)*2(1-exp(-beta H/2))/(beta H).
+Thus 0<=mu-F_beta<=[log(beta H/[2(1-exp(-beta H/2))])]/beta.
+This is a universal quantitative soft-max error, with exact height dependence; no statistical assumptions on speeds. If F_beta>rho that is a valid unconditional clearance certificate. A bound on a different log-functional, or even an approximation to F_beta whose error crosses rho, is not. If a source claims a uniform surplus over rho for unbounded H, the comparison must explicitly retain or remove this height dependence.
+
+Discrete quadrature at L equally spaced times also admits a deterministic comparison: couple each t to its nearest sample (distance<=1/(2L)); exp(beta g(t)) lies between exp(±beta H/(2L)) times the sampled value. Hence |F_beta-F_beta,grid|<=H/(2L), independent of beta. Combining these bounds gives a fully explicit verification window, but neither supplies the uniform lower free-energy estimate needed for a full LRC proof.

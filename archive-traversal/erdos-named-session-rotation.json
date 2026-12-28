@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2542,
-  "next_id": "mac-mini:2026-06-28:S83",
+  "next_index": 2543,
+  "next_id": "mac-mini:2026-06-28:s85",
   "completed": [
     {
       "index": 2283,
@@ -3470,6 +3470,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s82-grid-to-global-counterexample.md",
           "commit": "9254636dbc6461eb73577b578e6d4dd53c3f38e8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2542,
+      "id": "mac-mini:2026-06-28:S83",
+      "source": "0b46ffc39f098eaf9009e3b1f2182a97fb6941b5",
+      "output": "lonely-runner/erdos-named-02542-macmini-s83-unit-jet-rigidity-obstruction.md",
+      "commit": "9953efccb25857077352677d1f81c3043b9b8635",
+      "proof": "All-even-n identical unit germs with exact near-half global optimum; 505956 candidate checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/marked-path-jet-comparison/erdos-s83-identical-unit-germs.md",
+          "commit": "5a18cb11a3b86bf8146bb130bd3e243a5d9171a3",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s83-six-jet-identical-unit-peaks.md",
+          "commit": "a288780d2646cefd894e78b2bb3c85f9bc2de74f",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s83-galois-label-to-physical-height.md",
+          "commit": "3aef23212e443f1195b9631185d60374ee4590c1",
           "verified": true
         }
       ]

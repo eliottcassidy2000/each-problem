@@ -788,6 +788,21 @@
         "edge quadratic parity and Arf",
         "7/21 Chan-Pak distinction"
       ]
+    },
+    {
+      "chunk": 73,
+      "lines": [
+        29201,
+        29600
+      ],
+      "proof": "9f895f8117990b31eefdb78780b14c5e98cee5e0",
+      "topics": [
+        "FCC D3* quotient",
+        "Fermat Gaussian circle",
+        "binary-to-ternary ghost Collatz exchange",
+        "transcendental cooled common parity tape",
+        "exact second negative valuation clock"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

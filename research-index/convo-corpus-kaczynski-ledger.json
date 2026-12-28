@@ -412,6 +412,19 @@
         "whole-address return",
         "full ternary depth and excess halving"
       ]
+    },
+    {
+      "chunk": 40,
+      "lines": [
+        16001,
+        16400
+      ],
+      "proof": "0b4d06c830765e1581ad1da8b8ffd280048bb759",
+      "topics": [
+        "Heisenberg carrier 125",
+        "marked 16-state commutator geometry",
+        "regular four-clock obstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

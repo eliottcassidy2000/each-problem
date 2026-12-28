@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **991/7425**. Next expanded **6927**, base 2225 metagraph_unit_distance_lift_and_compression_20261205. Wrap at 7424→0 until 5936.
+Completed **996/7425**. Next expanded **6932**, base 2230 moore_56_consecutive_and_fixed_switches_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1058,3 +1058,9 @@ Completed **991/7425**. Next expanded **6927**, base 2225 metagraph_unit_distanc
 | 6924 | 2222 | metagraph_blue_triangles_frobenius_20261205 | [Twisted Frobenius and Berggren](https://github.com/eliottcassidy2000/each-problem/commit/cbe29e1b5b16ff36e32f3bf6ba1e347a3a6218c5) |
 | 6925 | 2223 | metagraph_open_closed_tournament_sections_20261205 | [Single-back-arc color polynomial](https://github.com/eliottcassidy2000/each-problem/commit/3647ce63ee04b85f6c3ed6957c9202cbf9da1f9b) |
 | 6926 | 2224 | metagraph_three_color_common_heights_20261205 | [Pure-blue fixed-height class series](https://github.com/eliottcassidy2000/each-problem/commit/ef558518d6be3b229aa353b813fa8cce9b23fc48) |
+
+| 6927 | 2225 | metagraph_unit_distance_lift_and_compression_20261205 | [Rank-sensitive clique distortion](https://github.com/eliottcassidy2000/each-problem/commit/de18f4e25414b8f7a1280d10f0c4a16c09c3c96c) |
+| 6928 | 2226 | micro_macro_descent_atlas_20261205 | [Cyclic reduced gate normalization](https://github.com/eliottcassidy2000/each-problem/commit/1331b7ffffc94058863c1cc00d737827d632ae0f) |
+| 6929 | 2227 | monster_baby_2184_projective_subgroup_residual_20261205 | [PGL2(13) involution incidence](https://github.com/eliottcassidy2000/each-problem/commit/d561e940e6939a170d3a74bc7966d409d8284026) |
+| 6930 | 2228 | moore57_planar_unit_distance_excess_20261205 | [Excess-dependent edge failure](https://github.com/eliottcassidy2000/each-problem/commit/fb5da881504f4cf8d11c4174f5017ad1ac45b163) |
+| 6931 | 2229 | moore_1596_hexagon_duality_20261205 | [Rigid minimum three-rail sampler](https://github.com/eliottcassidy2000/each-problem/commit/b5137ae33f50c49b28dac80ca7f86675735b5031) |

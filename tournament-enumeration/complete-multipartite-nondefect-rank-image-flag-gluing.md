@@ -36,3 +36,18 @@ The product is justified by independent choices of internal alternating blocks. 
 Example K_{2,2}: each internal alternating two-site block is either zero (rank0, flag1) or fully nondefective (rank2, flag0). The four choices yield ranks 2,2,2,4. For all-zero internal blocks each flag is1, so rank=2 floor(l/2), exactly the balanced-clique extreme regardless of individual sizes. This makes visible the extra global parity line left by the active contact directions, even with heterogeneous internal block ranks.
 
 No Hamilton realization or Pollock implication claimed. This gives a closed complete-multipartite carrier formula complementary to the subspace Möbius path/cycle formulas.
+
+
+## General skeleton: exact weighted induced-rank polynomial
+
+The same argument works for ANY simple graph G on the l named shores: prescribe every cross pair nondefective if ij∈E(G), every cross pair defective if ij∉E(G). Then the off-diagonal block is g_ij u_i u_j^T with g_ij the adjacency bit of G. In the inactive-block shear add x_i only to external basis vectors in shores adjacent to i. Every affected correction is still zero because u_i^T x_i=0 and x_i^T A_i x_i=0. In active shores split the radical contact lines as before. Their residual matrix is exactly Adj(G[C]), where C={i:ε_i=1}. Consequently
+
+**rank S = Σ_i r_i + rank_F2 Adj(G[C]).**
+
+Thus any uniform-contact skeleton, not just the complete multipartite case, admits an exact rank partition function. Let L_ε(n_i;z)=Σ_even_r A_ε(n_i,r) z^r. Then
+
+Z_G(z)=Σ_(C⊆V(G)) z^(rank Adj(G[C])) ∏_(i∈C)L_1(n_i;z) ∏_(i∉C)L_0(n_i;z).
+
+This is the ordinary induced-subgraph rank enumerator with site-dependent weights (equivalently a weighted interlace-polynomial evaluation). It is an exact two-state elimination of every entire internal shore, retaining just its local rank and the actual all-ones image flag. An arbitrary hierarchical uniform-contact construction may therefore be reduced at successive scales without making an unjustified scalar-rank approximation: the contact image flag is part of the required state.
+
+A particularly sharp check is a skeleton path whose active set C splits into contiguous runs of lengths L_j: rank Adj(G[C])=Σ_j (L_j−[L_j odd]), by the path recurrence. For a complete skeleton this collapses to |C|−[|C| odd]. The path versus complete skeleton thus retains different named active-site geometry despite identical shore data.

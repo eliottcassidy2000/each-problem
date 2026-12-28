@@ -1289,7 +1289,21 @@
         "Gaussian Eisenstein",
         "arithmetic tensor geometry"
       ]
+    },
+    {
+      "id": "T10.1",
+      "commit": "00138e0fd6a4a5c447fbad093e047064df9de60f",
+      "topics": [
+        "binary tetrahedral and icosahedral groups",
+        "Petersen pair graph",
+        "golden quintic",
+        "Belyi monodromy",
+        "Artin conductor",
+        "discriminants",
+        "RH",
+        "Fermat Pollock Moore"
+      ]
     }
   ],
-  "next": "T10.1"
+  "next": "T13.2"
 }

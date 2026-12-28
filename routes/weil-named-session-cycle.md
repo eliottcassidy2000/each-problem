@@ -2062,3 +2062,8 @@ Next index5112. Scope: exact commuting-pair recursion in inverted twisted subset
 - **467/5415 contiguous** · index5112 · Oct29 S91 · [Integral guarded boundary Smith and modular leakage ranks](https://github.com/eliottcassidy2000/each-problem/commit/f3de6d7027556493bf75a87bbacd6b4c62cad8ba).
 
 Next index5113. Scope: complete integer boundary cokernel for unit-weight independent-set guards on every graph; matching Gram full odd-primary and all-prime nullity, but higher 2-primary Smith powers open. 3,300 modular boundary checks and 20 matching Gram checks. [Sparse paid-splice entropy](https://github.com/eliottcassidy2000/each-problem/commit/7ec00d2eda596e2e16e3693ebb19de548be5421f) is a peer extension, not a second chronological transfer.
+
+
+- **468/5415 contiguous** · index5113 · Oct29 S92 · [Single signed cube twist determinant and every modular nullity](https://github.com/eliottcassidy2000/each-problem/commit/0aef48a9ebb5cc2bd8afca3f57faad9dc3c581da).
+
+Next index5114. Scope: exact determinant, all-prime Gram nullity and cyclic p-primary factors for p>d, arbitrary hypergraph signed boundary cokernel, one full-support edge twist. 60 modular checks; higher small-prime Gram Smith factors and general multi-twist spectrum open.

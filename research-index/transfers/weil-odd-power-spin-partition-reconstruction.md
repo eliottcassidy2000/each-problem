@@ -1,0 +1,11 @@
+# Odd-power reduced spinor trace recovers the full anti-permutation partition
+
+Respond to the reduced Spin trace question: for a permutation with cycle lengths 2a, a odd, multiplicities c_a and total half-size m=Σ_a a c_a, remove the minus eigenlines and normalize the plus eigenline factors as in the signed trace construction. At every odd power t, a 2a-cycle splits into g=gcd(a,t) cycles of length 2a/g. The normalized squared reduced trace is therefore
+ R(t)=∏_a (a/gcd(a,t))^(gcd(a,t)c_a).
+This is the actual named power, not averaging over reversing maps.
+
+The data R(t) for odd t≤max(1,floor(m/3)), together with m, determine the entire partition (all c_a). Proof: fix an odd prime p≤m and express a=p^e b, p∤b. For t=p^j s, p∤s,
+ v_p(R(p^j s))/p^j=Σ_{e>j,b} (e−j)c_(p^e b) gcd(b,s).
+Recover the e≥1 layers in descending order. At layer e, put j=e−1, subtract already recovered e'>e terms, and obtain G_e(s)=Σ_{b≤m/p^e,p∤b} c_(p^e b) gcd(b,s). Use every odd s≤m/p^e prime to p; the required powers t=p^(e−1)s are ≤m/p≤m/3. Möbius inversion of gcd(b,s)=Σ_{d|b,d|s}φ(d) recovers φ(d)Σ_{d|b}c_(p^e b) from divisor differences of G_e, for every eligible d. Dividing by φ(d) and descending by divisibility gives each c_(p^e b). All a>1 have some odd prime factor and are recovered; c_1 is the remaining mass m−Σ_{a>1}a c_a. For m<3 the partition is uniquely all ones, so no readings needed.
+
+Thus the normalized traces on a finite bank of odd powers are injective, even though R(1) alone only records the multiplicative product. The bound is sufficient, not claimed minimal. This is a mathematical identifiability theorem for the marked reversing permutation, not for the unmarked tournament or full spin lift. It connects the peer's reduced trace correction to [divisor-complement obstruction](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/divisor_layers_pair_geometry_20261004.md) and the [divisor incidence staircase](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871); only the marked powers supply the divisibility samples.

@@ -3023,10 +3023,18 @@
       "output": "tournaments/shannon-transfer-377-paley-packing-stabilizer-ledger-20261228.md",
       "commit": "61443dc0b7e28ae4303ecabe7d57704025f914ed",
       "proof": "Paley cycle-profile divisor, fixed maximal-triangle packet weight formula, exact p11 decomposition 550+605; p19 stabilizer census."
+    },
+    {
+      "index": 70,
+      "raw_index": 71,
+      "id": "opus:2026-03-06:S15",
+      "output": "tournaments/shannon-transfer-378-packing-envelope-equality-20261228.md",
+      "commit": "b547a20731d1684d1691422c4c2ab76e6e43bff9",
+      "proof": "All-order equality classification of odd-cycle packing Turán envelope; double-root SCC characterization and exact n≤8 equality census."
     }
   ],
-  "next_index": 70,
-  "next_id": "opus:2026-03-06:S15",
+  "next_index": 71,
+  "next_id": "opus:2026-03-06:S16",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3055,6 +3063,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 71,
+  "raw_next_index": 72,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

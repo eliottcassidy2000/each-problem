@@ -1,0 +1,10 @@
+# Transfer 2752 — the ear PGF map has an exact inverse feasibility test
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L43497, S262b one-runner ear payload.
+
+Take a probability law q_t=P(N=t), t=0,...,m. A new ear can lower the count by exactly one on a marked subevent of each positive count cell; let A_t be that cell's mass, 0<=A_t<=q_t, A_0=A_{m+1}=0. Its new law is q'_t=q_t−A_t+A_{t+1}. Conversely for given q and q', the ONLY candidate ear payload is
+    A_{t+1}=sum_{i=0}^t (q'_i−q_i).
+Thus an abstract one-step ear exists iff all these cumulative differences lie in [0,q_{t+1}] for t=0,...,m, with q_{m+1}=0. Necessity is telescoping; sufficiency follows by moving exactly the prescribed mass down one count from each cell. In measure spaces with nonatomic cells this is an actual event construction; for an LRC phase arc it need not be realizable by a single speed.
+
+The exact transport cost in Wasserstein-1 on integers is sum_{t>=1} A_t = E N−E N', since the constructed monotone coupling realizes that lower bound from means. Total variation is (1/2)sum_t|A_{t+1}−A_t|, which may be much smaller than shifted mass. E.g. uniform q_t, A_t constant for all interior positive t yields only boundary differences, so the scalar TV misses the repeated downward transfers.
+
+Let A(z)=sum A_t z^t and G(z)=sum q_t z^t. Mark a probabilistic ear activation lambda∈[0,1]; G_lambda=G+lambda(1−z)A(z)/z is the exact polynomial path (A_0=0). At a simple nonzero root alpha of G, derivative of its root branch at lambda=0 is (alpha−1)A(alpha)/[alpha G'(alpha)]. A root alpha!=0 persists for every lambda iff A(alpha)=0 (alpha=1 cannot be a PGF root). A root-zero-free boundary curve stays zero-free under the ear when |(1−z)A(z)/z|<|G(z)| there, by Rouche; handling z=0 by the polynomial extension. This supplies the source's ear/root-motion sidecar with exact feasibility and motion tests, but does not prove the physical LRC ear has a given payload or any extremal PGF property.

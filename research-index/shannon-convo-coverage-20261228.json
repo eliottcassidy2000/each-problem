@@ -985,9 +985,20 @@
       "path": "pollock/shannon-convo-100-two-local-tetrahedral-summands.md",
       "finding": "Exact local tetrahedral summand rank two (one at p=2,3), exact one-value cubic image (2p+chi(-3))/3, CRT image/period and global two-summand exponent 2/3 in every residue.",
       "status": "full segment read; unconditional local theorem plus global density-zero contrast; Pollock five-summand conjecture open"
+    },
+    {
+      "chunk": 60,
+      "range": [
+        25564,
+        26144
+      ],
+      "commit": "c74d128588e1aaac3f2fa64ef2cc03b52b03e67c",
+      "path": "collatz/shannon-convo-060-retained-factor-density-and-dottie-coefficients.md",
+      "finding": "Exact full-word signed common-factor gcd, CRT-fiber and retained-factor starting-seed density with dominant 3 and 5; all-order Dottie/cosh coefficient cancellation and bifurcation.",
+      "status": "full segment read; unconditional residue and analytic results, no Collatz or Fermat exclusion"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 60
+  "next_chunk": 26
 }

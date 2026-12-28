@@ -38,3 +38,11 @@ For any fixed t≥1, t-error correction is nevertheless possible with D systemat
 The underlying quadratic reciprocity tournament uses primes 3 mod4. Once its binary cut deck is fixed, the exact reconstruction reduces to the cycle-space variables even without the values of primes themselves. The construction is valid for every labeled tournament, hence does not assume any special arithmetic distribution. It recovers the entire named comparison tensor from finite noisy reads, not the prime factorization of a Fermat number or Gilbreath's deep absolute-difference row.
 
 Archive lenses: [ternary Ferrers reciprocity chart](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/ferrers_reciprocity_aliquot_decimal_shtuka_20261209/README.md), [Zeckendorf–Ferrers marked norm fiber](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/zeckendorf_ferrers_three_carries_and_golden_norm_fibers_20261208.md), [independent CRT pairs](https://github.com/eliottcassidy2000/math/commit/ee2db660a0572426787cd9e4f82c640869a2784b), [literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871). The [primitive signed comparison graph](https://github.com/eliottcassidy2000/each-problem/commit/cca87d6d3c06603b0ebd5adddd3611815e74fb00) similarly retains named contact constraints, while this extension explicitly prices a noisy observation budget.
+
+## Exact field checks
+
+Construct F_(2^k) with binary reduction polynomials encoded by 3,7,11,19,37,67 for k=1..6 respectively. Choose the above vertical basis and one trace-opposite lift of each first-coordinate basis element. Convert each pair sum into basis coordinates and test nonzero, nonunit and pairwise unique. Results:
+
+```json
+[{"k":1,"q":2,"verified":1,"expected":1},{"k":2,"q":4,"verified":6,"expected":6},{"k":3,"q":8,"verified":28,"expected":28},{"k":4,"q":16,"verified":120,"expected":120},{"k":5,"q":32,"verified":496,"expected":496},{"k":6,"q":64,"verified":2016,"expected":2016}]
+```

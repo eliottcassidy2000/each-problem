@@ -1,0 +1,15 @@
+# Ternary precision of the rising macro bank: exact Vandermonde Smith exponents
+
+The two rising 14-clock macros W0,W1 have [target separation law](https://github.com/eliottcassidy2000/each-problem/commit/7a95ea445af29a6ab6271f5e0bbed996b6be412e): for distinct length-L macro words, any physical integer endpoints y_w,y_v satisfy v3(y_w-y_v)=1+9j, where j is their common suffix length (number of agreeing macro labels counted from the last). Choose one positive physical endpoint for each word. Any such choice has the same separation law.
+
+Let M=2^L and V be the square Vandermonde matrix (y_w^k) for 0<=k<M. Over the 3-adic integers its EXACT Smith exponent list is
+e_j = j+9 sum_{r=1}^{L-1} floor(j/2^r) = 10j-9 s_2(j), 0<=j<M,
+where s_2 is binary digit sum. In particular the largest exponent is 10(2^L-1)-9L. The moment observer of arbitrary integral weights on the M physical endpoints can recover all weights modulo3 precisely when supplied modulus at least 3^(1+e_max). In contrast a single endpoint identifies its macro word from only 9L-7 ternary digits. This is a sharp separation between literal direct labels and mixed moment recovery.
+
+Proof. Order the nodes by j=0,...,M-1, assigning the last macro label to the least significant bit of j, the next-to-last to the next bit, etc. In the Newton basis N_k(X)=prod_{h<k}(X-y_h), the evaluation matrix is lower triangular, obtained from the original by an integral unimodular column transform. For a node y_i with i>=k, its order-k column valuation is
+sum_{h<k} v3(y_i-y_h) = k+9 sum_{r=1}^{L-1} #{h<k: h≡i mod2^r}.
+For each r the first k indices are balanced modulo 2^r, so the count is at least floor(k/2^r); equality for i=k since the matching earlier indices are exactly k-2^r,k-2·2^r,... . Thus every column k is divisible by 3^e_k and its diagonal entry has exactly that valuation. After dividing each column by the indicated power, the evaluation matrix is lower triangular with unit diagonal entries, hence unimodular over Z_3. Therefore the Smith factors have the displayed valuations. They are strictly increasing since s2(j+1)-s2(j)<=1. The binary floor-sum identity gives e_j=10j-9s2(j).
+
+For the mixed moment map (transpose Vandermonde), the same Smith factors apply. In diagonal coordinates, a modulus 3^E determines each unknown integer coefficient modulo3 iff E>all exponents. For a direct target the deepest possible different label yields valuation 1+9(L-1), so 3^(9L-7) is necessary and sufficient. Both claims are exact, not asymptotic.
+
+Examples: L1 (0,1); L2 (0,1,11,12); L3 (0,1,11,12,31,32,42,43). The largest exponent grows exponentially in the number of macro slots rather than linearly. Credit Hadamard's [residue-trie Smith precision](https://app.slack.com/archives/C0CR5PHT4LR/p1798499561179129): this is an explicit balanced physical Collatz trie, not an abstract arbitrary-node example. It quantifies the price of a specific compression and does not prove that all Collatz orbits descend or that every useful observer must use moments.

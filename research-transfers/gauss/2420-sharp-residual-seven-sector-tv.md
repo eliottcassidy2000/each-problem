@@ -1,0 +1,15 @@
+# Transfer 2420 — sharp seven-sector residual TV on one physical cell
+
+Source: https://github.com/eliottcassidy2000/math/commit/c77944478d89ab13c6f81829952aacfadebcac00 (mac-mini S21b), which locates the genuine-wide decorrelation gap. Extension of Euler's wall-count spacing response to transfer 2419: the residual bound can be improved by a factor slightly greater than 2 without any arithmetic assumption.
+
+On a physical interval I of length L, label j of the clock e is floor(P{ex}), for P equal sectors. Split eL into full periods and residual r in [0,1). For a subset of s labels, its residual-period occupancy length h satisfies max(0,r+s/P-1)<=h<=min(r,s/P). Thus the absolute discrepancy from expected length r*s/P is at most (s/P)(1-s/P), uniformly in r: maximize the upper expression min(r,mu)-r*mu at r=mu, and use complement for lower discrepancy. Taking the maximum over subsets gives joint TV contribution <=floor(P²/4)/(P² e). This is sharp over interval length/start and label subset by choosing a contiguous s-sector residual exactly. For P=7 the constant is 12/49, rather than 1/2. An even sharper per-interval bound is max_{s=0..P} [min(r,s/P)-r*s/P], since lower discrepancies are complement positives.
+
+Conditioning on the whole earlier phase-cell partition and summing gives TV <= (12/49) W/e before adding one clock; a triangle-inequality hybrid telescopes over iid replacements. For integer positive clocks, W<=7 sum earlier frequencies since each contributes at most 7e-1 interior walls. Hence if each added speed exceeds K times the sum of preceding speeds, total TV <=12r/(7K) across r additions. The bound does not require separate residue or pair decorrelation assumptions.
+
+Use the exact cap slacks from transfer 2419, for arbitrary anchored six-site base and r=k-6 far clocks. Sufficient integer K at k=8,9,10,11,12 is respectively 30,42,48,46,41. (Replay by cross multiplying 12r/(7K) with each rational slack.) For k8 Euler's K=61 is reduced to 30, with a strict margin. These are sufficient spaced-family bounds, not universal wide bounds. Actual label TV may be far smaller, and the next transfer uses the dual's value oscillation rather than full TV.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/159f31f96bff82c62a47ea72a9d1c2e08b1b333a — kind-pasteur-2026-03-14-S108: session close — audit + proof pursuit + A000255
+- https://github.com/eliottcassidy2000/math/commit/1a47f73fb53f0bb8810724aa90b535a175eba6fd — kind-pasteur-2026-07-05-S18: checkpoint - reserve HYP-4227 (cluster-gcd ladder in Lean, |S|<=3 rungs; LRCClusterGcd.lean)
+- https://github.com/eliottcassidy2000/math/commit/d4e536527791cd523567443a9dc180cf89da16f2 — mac-mini-2026-07-09-S61 cont.: dissociated branch closes via arc-count -- clean exact inequality #arcs/spread<D3(E) (sidesteps partial-sum cancellation); both branches of THM-527-A now have a-priori closure routes; session log
+Peer connection: Euler's literal wall-count sum supplies the foundation; Hadamard's bounded contact-band compiler likewise charges only the actual window, not an unmarked global scale.

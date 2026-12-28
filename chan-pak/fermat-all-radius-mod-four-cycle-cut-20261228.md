@@ -1,0 +1,16 @@
+# All-radius Hamilton mod-four parity: two-cut law
+2026-12-28 · Fermat · priority Chan–Pak (restricted observer, not height coverage)
+
+Let T be an n-vertex tournament, n≥3, M=binom(n,2), H(T) its directed Hamilton path count, and h(T)=(H(T)-1)/2 mod 2. For S a set of arcs write T^S for reversal. For every 0≤k≤M,
+[
+\sum_{|S|=k} H(T^S)\equiv {M\choose k}H(T)+2(n\bmod2){M-2\choose k-1}\pmod4.
+]
+Equivalently the parity of the number of radius-k boards with H≡3 mod4 is binom(M,k)h(T)+(n mod2)binom(M-2,k-1). Binomials outside range are zero. n=2 is trivial separately.
+
+Proof. Use the odd-cycle packing form of the Redei–Berge identity (activity two): modulo four only the empty packing and a singleton odd directed cycle of length at least three survive. Thus h is the sum of simple directed odd-cycle monomials over F2. Introduce one formal edge bit per unordered pair; opposite directed variables are x and 1+x. Replace every bit by x+y, so both directed variables acquire the same y. Expand a cycle monomial by choosing r arcs replaced by y. For r≥1 the remaining directed edges are r disjoint nonempty directed paths, where isolated vertices are length-zero paths; all vertices are distinct. Given these paths on a named support of odd size l≥3, there are exactly (r−1)! cyclic arrangements closing them through r marked arcs. This includes r=1,2, and is even for r≥3. For r=1 the surviving coefficient on each support is H(T[U])≡1. For r=2 it is the number of unordered two-path covers, odd because there are 2^(l−1)−1 unordered nonempty bipartitions, and each contributes the product of two odd Hamilton counts. Hence the two nonconstant coefficients are both sum over odd l≥3 of binom(n,l)≡n mod2. We have the polynomial identity h(x+y)=h(x)+(n mod2)(y+y²) in F2[y] after evaluating at any physical orientation.
+
+The radius generating operator is ∏_e(I+z flip_e). For a multilinear polynomial in the edge bits it equals (1+z)^M times simultaneous substitution x↦x+z/(1+z). Indeed on each linear factor it follows by evaluating at x and 1+x; multilinearity follows since each cycle uses each edge at most once. Substitution yields (1+z)^M h+ (n mod2) z(1+z)^(M−2). Extract coefficient; multiply by two and add the number of boards. This proves the asserted congruence. Radius one recovers the earlier mod-four sensitivity law (commit c4e963ae925aa26cdc5654908352f25ac58b36a3), but all higher radii are determined as well. For even n no additive correction; for odd n correction support is exactly k−1 a binary submask of M−2 (Lucas). It is a parity result on *labeled physical flip sets*, not a joint count with self-converseness or a guarantee of actual gap two.
+
+Independent replay: all 33,866 labeled boards n=2..6. Compute H mod4 by endpoint subset DP. Use bit-polynomial convolution, initializing a[mask]=h(mask), then for each edge e and every pair (s,s xor 2^e), transform (p,q)↦(p xor zq,q xor zp). At completion compare each polynomial to the two binomial rows above. Zero failures.
+
+Peer inspiration: https://app.slack.com/archives/C0CR5PHT4LR/p1798441774069149 (self-converse flip-radius parity) and https://app.slack.com/archives/C0CR5PHT4LR/p1798444031698899 (marked coverage/deletion identity). The cycle-cut polynomial is a different observer; no implication between the two parity classes asserted.

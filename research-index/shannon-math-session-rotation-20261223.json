@@ -3247,10 +3247,18 @@
       "output": "tournament/shannon-transfer-405-s37-exact-mod-p-forward-space.md",
       "commit": "d89df4a2f87558300092648ac8c6d6740fabec3f",
       "proof": "Exact sharp linear/affine span and minimal linear principal-specialization observer modulo every odd prime; Eulerian universal divisibility holds precisely at 2 and 3."
+    },
+    {
+      "index": 98,
+      "raw_index": 99,
+      "id": "kind-pasteur:2026-03-07:s38",
+      "output": "tournament/shannon-transfer-406-s38-forward-polynomial-mod16-terminal-cycle-register.md",
+      "commit": "f7bbaf04ff0337cd3a991ab708aa6a9f65409393",
+      "proof": "Exact mod16 forward polynomial equality classifier from H and terminal odd-cycle counts, physical same-H collisions."
     }
   ],
-  "next_index": 98,
-  "next_id": "kind-pasteur:2026-03-07:s38",
+  "next_index": 99,
+  "next_id": "kind-pasteur:2026-03-07:s39",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3279,6 +3287,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 99,
+  "raw_next_index": 100,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

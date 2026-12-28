@@ -831,9 +831,20 @@
       "path": "collatz/shannon-convo-025-finite-prime-alphabet-escape-20261228.md",
       "finding": "Explicit height-to-radical bound at every odd Collatz transition; uniform finite-alphabet escape or cycle theorem and effective search for each specified support.",
       "status": "full segment read; deduction from pinned cyclic-height theorem, not unrestricted Collatz"
+    },
+    {
+      "chunk": 44,
+      "range": [
+        17907,
+        18385
+      ],
+      "commit": "6f67ba3b93f848f44a378229066d22ca0c03c1ab",
+      "path": "tournament-enumeration/shannon-convo-044-odd-cycle-sector-arrival-and-triple-tape.md",
+      "finding": "Every odd Burnside sector has exact valuation and first two bits; third bit at k≡1 mod4; five-sector correction through bit eight reproduces shifted coprime triple tape.",
+      "status": "full segment read; proved sector identities, not unrestricted Chan–Pak or Collatz"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 44
+  "next_chunk": 73
 }

@@ -221,6 +221,20 @@
         "odd CRT fibers",
         "physical ternary checkpoint debt"
       ]
+    },
+    {
+      "chunk": 98,
+      "lines": [
+        39201,
+        39600
+      ],
+      "proof": "a248f24edf4bfc83f938ab6c8f0fc66fb761df04",
+      "topics": [
+        "switching Bell basis",
+        "edge-erasure registers",
+        "triangular phase resource",
+        "interaction information"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

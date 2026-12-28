@@ -1453,3 +1453,9 @@ Direct supplement [two simultaneous literal sign-bank covariance steering](https
 - **213/5415 contiguous** · index4858 · kind-pasteur July23 S134 · [Farey proof of Kravitz family, corrected buffer inference](https://github.com/eliottcassidy2000/each-problem/commit/42a1d729dbcb11f22fea5f489d93575bb043c737).
 
 Direct supplement [exchangeable literal sign-bank parity boundary](https://github.com/eliottcassidy2000/each-problem/commit/982d022d153127552829415b600c7abfeb0ef505). Next index4859. No unrestricted LRC proof or general covariance classification beyond the stated slice.
+
+- **214/5415 contiguous** · index4859 · kind-pasteur July23 S135 · [canonical tight phase witness](https://github.com/eliottcassidy2000/each-problem/commit/410ac214e4ab2d1ffa70a160307e4cecf1d546f8).
+- **215/5415 contiguous** · index4860 · kind-pasteur July23 S136 · [exact consecutive-base Farey collar](https://github.com/eliottcassidy2000/each-problem/commit/9621bb8254422a35b7a02c507d20ac9767f502fb).
+- **216/5415 contiguous** · index4861 · kind-pasteur July23 S137 · [all-factor acceleration tightness and maximizer proof](https://github.com/eliottcassidy2000/each-problem/commit/41315a919eab798eef1f73a39209e96b99d618fd).
+
+Next index4862. Exact restricted acceleration family, not classification of arbitrary tight instances or general LRC.

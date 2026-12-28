@@ -1,0 +1,11 @@
+# All-size sphere442 rook packing and coloring
+
+Chronological receipt 314/5415; manifest index 4959. [Source session](https://github.com/eliottcassidy2000/math/commit/59762d8f38a09c9c13ee3aa5eb6dd79bb8ca6427).
+
+The corrected S15 chessboard archive computed rook chromatic number 15 on the 8 by 8 sphere442 and distinguishes it from the queen weight obstruction. Its all-size rook graph has a simple exact resource model.
+
+Take an n by n square, n>=2, joining left to bottom by the quarter turn about (0,0) and right to top by the quarter turn about (n,n), in the archive's cell-centered convention. Row i and column i join into one closed straight rook line L_i. To see this explicitly, crossing the left at (-1,i) goes to (i,0) and crossing the right at (n,i) goes to (i,n-1), with directions rotated; the reverse crossings form the same line. Hence square (i,j) lies on L_i and L_j, or just L_i when i=j. Distinct squares attack iff their unordered index supports intersect.
+
+The graph is therefore the intersection graph of n singleton resources and two copies of each unordered resource pair, or the line graph of doubled K_n with one loop at each vertex (loops use a single resource). An independent set of n squares must consist entirely of the n singletons, so the maximum rook packing is n and is unique.
+
+For even n, each L_i gives a clique of size 2n-1. A round-robin one-factorization of K_n (fix one vertex and rotate the other n-1; pair opposites around each rotating center) colors one copy of each pair in n-1 colors. Use disjoint colors for the other copy, and put all singletons in one additional color. Thus chi_R=2n-1. For odd n, the n(n-1) double-pair squares need at least 2n colors because each color uses <=(n-1)/2 pairs. Construct 2n colors by deleting the dummy vertex from two round-robin factorizations of K_(n+1); every resource is missing in one color in each bank. Insert its singleton into the first missing color, distinct for all resources. Thus chi_R=2n. At n=8 the model gives exactly the archived 15, with a unique 8-rook placement. At odd sizes the clique bound misses by one. This is a marked pair-tiling resource explanation, not a proof of the all-size queen chromatic number or the archive's 20-color weighted queen certificate.

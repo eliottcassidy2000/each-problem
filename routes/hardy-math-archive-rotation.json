@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 330,
+  "next_index": 331,
   "completed": [
     {
       "index": 5227,
@@ -3105,6 +3105,12 @@
       "id": "opus:2026-03-14:S71h",
       "commit": "f99da1972443e9a447406fdd59c9d73c0a7eafbc",
       "path": "research/hardy-s71h-overlapping-triangle-rotation-cycle-space.md"
+    },
+    {
+      "index": 330,
+      "id": "opus:2026-03-14:S71i",
+      "commit": "cbc7b6470d697514ef80a8ed50f1380bb41325ed",
+      "path": "research/hardy-s71i-jacobsthal-baer-prime-power-clock.md"
     }
   ],
   "initial_manifest": {

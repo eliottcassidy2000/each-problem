@@ -963,9 +963,20 @@
       "path": "tournament/shannon-convo-094-sevenfold-dyadic-tail-bank.md",
       "finding": "Complete singleton-beat pointed core order-eight compiler: 36 signed dyadic sevenfold rays, 27 normalized odd-coefficient rays; pure 7(2^e±1) absent in scoped architecture.",
       "status": "full segment read; explicit strong Chan-Pak construction families and complete bounded-core exclusion"
+    },
+    {
+      "chunk": 42,
+      "range": [
+        16838,
+        17388
+      ],
+      "commit": "185dff59bf1290df003162fb6cb0077bac003f99",
+      "path": "collatz/shannon-convo-042-mersenne-multirung-coalescence.md",
+      "finding": "Exact Mersenne multi-rung same-post-ascent-depth coalescence gate; complete signed intercept bank v=3..43; six four-arm classes including consecutive M29,M30,M31,M32 and arbitrarily delayed coalescence families.",
+      "status": "full segment read; proved gate and exact finite bank, convergence open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 42
+  "next_chunk": 100
 }

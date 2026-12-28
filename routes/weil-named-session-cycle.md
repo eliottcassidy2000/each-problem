@@ -1689,3 +1689,10 @@ Next index4970. Scope: finite game closure, exact q13 six-color upper bound, res
 - **327/5415 contiguous** · index4972 · Opus Oct13 S28 · [Correct normalization and sufficient dyadic energy hypothesis](https://github.com/eliottcassidy2000/each-problem/commit/1495542bf9d96d50b77a1cce93dfd21ab351f443).
 
 Next index4973. Scope: model resonance availability, exact Conway increment pairs, and repaired conditional energy; no actual amplitude or global convergence.
+
+
+- **328/5415 contiguous** · index4973 · Opus Oct13 S29 · [Exact inner, unit and outer poles of rational transfer approximants](https://github.com/eliottcassidy2000/each-problem/commit/1b02d376dee7f75dfc8822bce2bbcf78764c55bf).
+- **329/5415 contiguous** · index4974 · Opus Oct13 S30 · [Prime Farey cusp quotient has an exact four-eigenvalue spectrum](https://github.com/eliottcassidy2000/each-problem/commit/b79fda6f4f35d039c8e2b5feb37200017f9e6e27).
+- **330/5415 contiguous** · index4975 · Opus Oct14 S31 · [Exact boundary-growth exponent for every twisted congruence class](https://github.com/eliottcassidy2000/each-problem/commit/c1e9425149e6b200f6cd907c434176b584159545).
+
+Next index4976. Scope: rational model poles, prime signed cusp spectrum, class-specific boundary growth; no physical Collatz, equidistribution, or new irrationality bound.

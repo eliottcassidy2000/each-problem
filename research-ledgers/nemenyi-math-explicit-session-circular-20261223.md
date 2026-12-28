@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **503 = opus:2026-03-16:S90af**, completed **905/5432**.
+The audit recovery is complete. Current next index **506 = opus:2026-03-16:S90ai**, completed **908/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1335,3 +1335,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 903 | 500 | opus:2026-03-16:S90ac | [Second physical symmetry probability layer](../tournaments/nemenyi-903-second-symmetry-probability-layer.md) — 2d68ded0631105b1909b27939e69d6e62ab43bb3 |
 | 904 | 501 | opus:2026-03-16:S90ad | [Multi-outcome odds and exact coarsening obstruction](../abstract-structures/nemenyi-904-multi-outcome-odds-coarsening.md) — 38c375f2ba4683588f937b355b783d4d0743bd5f |
 | 905 | 502 | opus:2026-03-16:S90ae | [Exact null Jordan seam and square-root splitting](../linear-algebra/nemenyi-905-transfer-zero-jordan-mark.md) — 11f059fe6bc5b626fc2054e51acec953243cb37c |
+| 906 | 503 | opus:2026-03-16:S90af | [Exact k-nacci partial-bit clock and unit obstruction](../number-theory/nemenyi-906-knacci-bit-clock-asymptotics.md) — db4bfd0314bc6100b067d105bf7187b6617bdad0 |
+| 907 | 504 | opus:2026-03-16:S90ag | [No bounded multiplicative H approximation from spectral and score registers](../tournaments/nemenyi-907-spectral-score-approximation-impossibility.md) — d2be87bb9b8deba75a6798ad8afdf64555f4a10f |
+| 908 | 505 | opus:2026-03-16:S90ah | [Natural-address Farey cactus and critical group](../number-theory/nemenyi-908-cayley-farey-cactus-critical-group.md) — 8626f976556f5057f4460b19673862e2b0363367 |

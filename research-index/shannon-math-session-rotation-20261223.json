@@ -3119,10 +3119,18 @@
       "output": "tournaments/shannon-transfer-389-s26-degree-two-positional-classification.md",
       "commit": "3eb024ade6dc60d8c8c52c0ce8c77a4dd4f0e134",
       "proof": "All-order S26 next-to-top coefficient formula, exact marked positional wedge coefficient and complete regular/regular-shore classification, finite checks."
+    },
+    {
+      "index": 82,
+      "raw_index": 83,
+      "id": "opus:2026-03-06:S27",
+      "output": "tournaments/shannon-transfer-390-s27-padded-forward-heat-kernel.md",
+      "commit": "94cc8b8041f1897933b94f48abef049a8dccb17d",
+      "proof": "Exact common B-spline derivative formula and fixed-founder TV asymptotic N^(-3d/2) for first packing defect d; actual five-site pair 11/15 with N^-6 separation."
     }
   ],
-  "next_index": 82,
-  "next_id": "opus:2026-03-06:S27",
+  "next_index": 83,
+  "next_id": "opus:2026-03-06:S28",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3151,6 +3159,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 83,
+  "raw_next_index": 84,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

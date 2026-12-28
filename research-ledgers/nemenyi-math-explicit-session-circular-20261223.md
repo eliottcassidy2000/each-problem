@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **539 = opus:2026-03-16:S90bq**, completed **941/5432**.
+The audit recovery is complete. Current next index **542 = opus:2026-03-16:S90bt**, completed **944/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1371,3 +1371,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 939 | 536 | opus:2026-03-16:S90bn | [exact cross-index Fibonacci-Lucas gcd and parity seam](../number-theory/nemenyi-transfer-0939-fibonacci-lucas-cross-gcd.md) — ee2c7f66b58c221c0ac0c000608c6b011d208552 |
 | 940 | 537 | opus:2026-03-16:S90bo | [all-prime-power Fibonacci-Lucas projective return clock](../number-theory/nemenyi-transfer-0940-golden-projective-primary-clock.md) — b72fc09311ab8b0e7ee11d51fcf40158875cbb99 |
 | 941 | 538 | opus:2026-03-16:S90bp | [strong Hamilton probes recover entire forward distribution](../chan-pak/nemenyi-transfer-0941-strong-wrapper-probe-tower.md) — cb7eeecf92fc996e1a964ada28c9601e89364577 |
+| 942 | 539 | opus:2026-03-16:S90bq | [Complete integral symmetric/antisymmetric balance chart](../research/nemenyi-transfer-942-pell-sa-complete.md) — 0a25a1b62b98750f6598b131ef389cecb74b8679 |
+| 943 | 540 | opus:2026-03-16:S90br | [Dyadic Lucas prime-cut clock and Fermat proper orbits](../research/nemenyi-transfer-943-lucas-dyadic-prime-cuts.md) — 1366269fa9720eacda86cbe577a0e833e042f349 |
+| 944 | 541 | opus:2026-03-16:S90bs | [Exact dihedral Cayley orbit deck](../research/nemenyi-transfer-944-dihedral-cayley-orbits.md) — abe62e219ea1ccf3167c0e5035959b1d08589cbc |

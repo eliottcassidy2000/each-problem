@@ -1,0 +1,14 @@
+# Exact odd-cycle packing coefficient machine: keep multiplicity, avoid the syntax-error and support-collapse traps
+
+Source S90aj https://github.com/eliottcassidy2000/math/commit/16c66594011ca06e4b59d3c11b9d93b116f8b1a7 has an executable syntax failure and deduplicates directed cycles by their vertex support. The latter changes the OCF even if the syntax is fixed. The regular 5-site carousel has 5 directed triangles and 2 directed Hamilton cycles, so H=15; collapsing the two spanning cycles gives 13. A cycle occurrence is a directed cyclic ordering modulo rotation, not merely a vertex subset.
+
+For any odd subset S of size≥3 let C(S) be the number of directed Hamilton cycles in T[S] modulo rotation, zero for other subsets. Compute it by rooting a path at the least labelled vertex in S and using exact subset-endpoint DP on all greater vertices, finally requiring last→root. For each possible root this computes all subsets containing it as least element. Summing costs over root sizes gives O(n²2^n) integer operations. The values are genuine multiplicities (C can exceed 1).
+
+Use subset convolution (f*g)(S)=Σ_{U⊆S}f(U)g(S\U). Define C^{*0}=δ_empty and C^{*j}=C^{*(j−1)}*C. Then the number of unordered disjoint odd-cycle packs of size j, whose union is S, is C^{*j}(S)/j!. Every ordered list of disjoint cycle occurrences is counted once and there are j! orders, so
+   α_j=Σ_S C^{*j}(S)/j!,
+   H=Σ_j 2^j α_j.
+The last equality is the established odd-cycle packing identity used in the archive; this is a correct algorithm for its coefficients, not a new proof of that identity. To compute H mod 2^b retain j<b, since higher terms are multiples of 2^b. One can compute exact integers to avoid division ambiguity, or keep enough extra 2-adic precision v₂(j!) prior to dividing and invert the odd part. This preserves carry: α_j is not a binary digit itself.
+
+For completeness the ranked fast subset convolution gives O(n²2^n) arithmetic operations per layer. For rank r take F_r(S)=Σ_{U⊆S, |U|=r}f(U), G similarly by Boolean zeta transform. For each k multiply and sum Σ_{r=0}^k F_rG_(k−r). Möbius-invert on subsets, then at S read k=|S|. Inversion forces union exactly S; the rank sum |U|+|V|=|S| forces disjointness. This proves the recurrence and complexity, without enumerating the exponentially many named cycles as separate graph vertices. Truncation to b layers costs O(b n²2^n) integer operations, full pack polynomial O(n³2^n). This is not faster than the direct H subset DP when only a single count is desired; its benefit is a correctly typed coefficient register, not a polynomial-time H algorithm.
+
+The physical odd-cycle conflict graph can be enormous even at fixed packing depth, so O(n^(3j)) cannot be justified by counting only triangles. This is exactly the named-support distinction behind the peer's four-triangle DRT collision and the archive's low-bit register.

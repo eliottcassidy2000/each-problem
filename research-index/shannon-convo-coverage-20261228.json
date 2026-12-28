@@ -908,9 +908,20 @@
       "path": "number-theory/shannon-convo-043-rational-three-cycle-secant-and-two-prime-height.md",
       "finding": "Exact rational quadratic 3-cycle secant conic bijection; complete support-two denominator classification by Fermat/Mersenne primes plus t=1,8; primitive square-sum CRT path criterion.",
       "status": "full segment read; complete restricted classification and explicit Fermat equivalence, no prime exclusion"
+    },
+    {
+      "chunk": 57,
+      "range": [
+        24046,
+        24615
+      ],
+      "commit": "2cf38a21c74d83a25c04c508a19cab8e22ee445b",
+      "path": "convo/shannon-c057-one-flip-three-box-apex-compiler.md",
+      "finding": "Exact all-width marked one-flip Chan-Pak compiler from three-box paths; gives every 2^r+1 at r>=5 on r+1 vertices, including any future Fermat primes.",
+      "status": "proved construction; unrestricted coverage open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 57
+  "next_chunk": 53
 }

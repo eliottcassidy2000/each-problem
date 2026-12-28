@@ -1941,3 +1941,10 @@ Next index5078. S72 CA1/CA2 already contains the all-arity phase reconstruction 
 - **435/5415 contiguous** · index5080 · opus Oct27 S64 · [Raw stopping-time inverse pressure floor](https://github.com/eliottcassidy2000/each-problem/commit/b9c7638f24415d4d42f0d6894d2592af1da16d3d), [even-target extension](https://github.com/eliottcassidy2000/each-problem/commit/2f658518c4d116a6c492552f67d94e3a5a0340a0).
 
 Next index5081. Scope: asymptotic coherent carrier rarity and subgroup count, named score-tight necessary constraints, and explicit raw-time fast-set counting floor. No full theta automorphism count obstruction, complement all-order connectivity or Collatz convergence proved.
+
+
+- **436/5415 contiguous** · index5081 · opus Oct27 S65 · [Exact induced-metric Syracuse singular spectrum and TV](https://github.com/eliottcassidy2000/each-problem/commit/e9009afa90cc66551a4289597ab51f3e947640e0).
+- **437/5415 contiguous** · index5082 · opus Oct27 S66 · [Complete Eisenstein dyadic fourth-power image](https://github.com/eliottcassidy2000/each-problem/commit/f6423ea635aa4be5936f98edd1d2105645dc5bef).
+- **438/5415 contiguous** · index5083 · Oct27 S73 · [All-arity modular marginal rank and weighted loss](https://github.com/eliottcassidy2000/each-problem/commit/4ac1d7a397c85bd43885fc5bedbdb1e4068a516c).
+
+Next index5084. Scope: induced uniform-input (not stationary) Syracuse metric; local quartic image (no Hasse theorem); marginal linear information (not ROOT forcing). 

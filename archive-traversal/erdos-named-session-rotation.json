@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2581,
-  "next_id": "mac-mini:2026-06-29:S2",
+  "next_index": 2582,
+  "next_id": "mac-mini:2026-06-29:S3",
   "completed": [
     {
       "index": 2283,
@@ -4562,6 +4562,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s1-doublet-to-periodic-quadratic-test.md",
           "commit": "8c47f84f51108ececff170fe7c9f7069b049bc7e",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2581,
+      "id": "mac-mini:2026-06-29:S2",
+      "source": "e65df3358ccdf7046eabc3b6bd7d9dc89b4051d7",
+      "output": "lonely-runner/erdos-named-02581-mac-mini-s2-primitive-septimal-sheet-cv-counterfamily.md",
+      "commit": "ebb88c9ee8e0165690c9bd0b3fb764369e58b79b",
+      "proof": "Exact primitive septimal CV counterfamily; named two-lane Markov histogram and aligned downstream covariance zero",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-mac-s2-septimal-parity-markov-independence.md",
+          "commit": "b16fb98ccf945c537b15b6b1c23b5d798615fd4f",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-mac-s2-septimal-sheet-counterexample.md",
+          "commit": "6993675e211ecfa21ac90e286a0885a88b2f8688",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s2-sheet-count-to-markov-itinerary.md",
+          "commit": "83917f5c6e34c4988b78c7fe16008b0a85aee503",
           "verified": true
         }
       ]

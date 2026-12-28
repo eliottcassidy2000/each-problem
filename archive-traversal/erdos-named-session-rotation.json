@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2547,
-  "next_id": "klein:2026-06-29:S4",
+  "next_index": 2548,
+  "next_id": "klein:2026-06-29:S5",
   "completed": [
     {
       "index": 2283,
@@ -3610,6 +3610,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s3-neutral-flip-to-signed-cycle-index.md",
           "commit": "95fdd84912101e186a8d97f71db0d8f52bde23f6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2547,
+      "id": "klein:2026-06-29:S4",
+      "source": "ad4f6d40b982969f10126b9fa563a0850c71b049",
+      "output": "lonely-runner/erdos-named-02547-klein-s4-cv-fixed-cardinality-one-cutoff.md",
+      "commit": "768e4155a7c4a6da8e8e8a8e4eb18ca1a9b75657",
+      "proof": "Fixed cardinality positive-mass CV bounded; unrestricted-cardinality divergence; new explicit single short-relation cutoff using lower-runner theorem; exact hostile row replay.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s4-normalized-fiber-positive-mass-gap.md",
+          "commit": "c1af74af7f5b120613ed9c098d78468c5fab8e2a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-klein-s4-fourteen-sheet-cv-gate.md",
+          "commit": "dfa5b1e06087217342a282ab4bc439b4b84d4463",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s4-score-cv-to-short-relation-lattice.md",
+          "commit": "85a57797a1fc5787a3693b0f059824e647010b32",
           "verified": true
         }
       ]

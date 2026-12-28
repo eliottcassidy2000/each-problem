@@ -1629,3 +1629,9 @@ Direct [joint bounded-shadow growth and address pressure curve](https://github.c
 - **300/5415 contiguous** · index4945 · Opus Sep29 S23 · [primitive Jacobi flatness and tight frame](https://github.com/eliottcassidy2000/each-problem/commit/b042357544c5c3eba79e82778bc503af988c1079).
 
 Direct [sharp normalized weighted-frame energy 85/189](https://github.com/eliottcassidy2000/each-problem/commit/101264fcd857474e0f916f92ab579e2128df5ace). Next index4946. Negative additive-family H, the high-cost Fourier cancellation, and actual positive integer descent remain open.
+
+- **301/5415 contiguous** · index4946 · Opus Sep30 S15 · [complete Fibonacci clock Smith structure](https://github.com/eliottcassidy2000/each-problem/commit/5f7d3d30196e3b0f505ed5dad1def83dbe0a2507).
+- **302/5415 contiguous** · index4947 · Opus Oct1 S15 · [quantitative joint 2–3-adic terminating lift budget](https://github.com/eliottcassidy2000/each-problem/commit/eb8726615834a0be675636a5010011dc112d9fa6).
+- **303/5415 contiguous** · index4948 · Opus Oct4 S1 · [exact primitive moment/conductor unmixing](https://github.com/eliottcassidy2000/each-problem/commit/7d0f8a0bd82b4da89113f8b97a5e808fefd6dd8f).
+
+Direct [strong cyclic-join cospectral equal-H opposite-sign family](https://github.com/eliottcassidy2000/each-problem/commit/3190f92bb0c9f74f342a075572f0f320292b4ec4). Next index4949. No bounded terminating lifts at all depths or general Hamilton count realization.

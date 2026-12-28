@@ -1,0 +1,29 @@
+# S107i transfer: tribonacci correction phases independent of every finite residue clock
+Pinned archive source [kind-pasteur S107i](https://github.com/eliottcassidy2000/math/commit/979796f53b525b519f48c37f4ad8d62414ddfabb), mathematical file [feel_newton.py](https://github.com/eliottcassidy2000/math/blob/979796f53b525b519f48c37f4ad8d62414ddfabb/04-computation/feel_newton.py), manifest index 298. It correctly identifies the Newton trace as closed walks, but the asserted exhaustion of the complex contribution at 21 is not literal and the source does not prove the two Chan–Pak exclusions from the recurrence. Here is an exact phase-independence theorem.
+
+Let τ be the real root of x³−x²−x−1 and σ,σ̄ the conjugate pair, θ=arg σ in (0,π). The roots satisfy |σ|²=1/τ, so τ>1 and σ contracts. Define S_k=τ^k+σ^k+σ̄^k and E_k=τ^(k/2)(S_k−τ^k)=2cos(kθ). The Newton recurrence S_0=3,S_1=1,S_2=3 and S_(k+3)=S_(k+2)+S_(k+1)+S_k has integer coefficients. The source's printed approximate argument increment is inconsistent with its own numeric table: θ/π≈0.69271665 (124.69 degrees), not 0.603.
+
+## Irrational rotation and exact limit
+θ/π is irrational. Otherwise σ/σ̄ would be a root of unity. The polynomial has no rational root, so is irreducible, and complex conjugation is a transposition in its transitive cubic Galois group; the group is S3. Some automorphism sends σ to τ while sending σ̄ to σ or σ̄. It would send the root of unity σ/σ̄ to a number of modulus τ/|σ|>1, impossible for a root of unity. Thus the rotation by θ mod 2π is irrational.
+
+For every progression k≡j mod P, kθ is equidistributed modulo 2π by the finite geometric-series proof of the Weyl criterion (all nonzero integral frequencies tend to zero). Hence along EVERY such progression the normalized residual E_k has arcsine distribution on [−2,2], with density 1/(π√(4−x²)). In particular the two correction signs have exactly equal asymptotic frequencies. The limiting sign change frequency between k and k+h is dist(hθ,2πZ)/π, where dist is in [0,π], since the two semicircle indicators have symmetric difference of that angular length times two. For h=1 the frequency is about 0.69271665. Neither sign ever disappears after any finite cutoff.
+
+## Independence from arbitrary fixed arithmetic precision
+For every modulus Q, the triple state of the Newton recurrence is invertible modulo Q (recover S_k from the next three), so the sequence is purely periodic. Any fixed finite bank of moduli, with their named time shifts or residue-derived features, is a deterministic function of k modulo some common period P. Its nonempty fibers are unions of progressions, and the preceding arcsine law holds conditionally on every such fiber. Therefore no predictor of correction sign based only on a fixed finite periodic trace residue register attains asymptotic accuracy greater than 1/2; all fixed modular classifiers are blind to this normalized correction. This does not claim blindness for growing precision or for the actual real value S_k−τ^k.
+
+Also S_k is the nearest integer to τ^k for k=2 and for all k>=4, but not k=0,1,3. For k>=5, |S_k−τ^k|<=2τ^(−k/2)<1/2 using τ>1.8. For k=0..4, the root bound 1.839<τ<1.840 suffices by direct powers. This precisely locates the rounding exception at 7, but the sign at 21 is one of infinitely many negative corrections.
+
+## Closed walks vs named primitive return addresses
+The companion graph with row matrix [[1,1,1],[1,0,0],[0,1,0]] has one loop (not a tournament). Every closed walk of positive length reaches state 0. Its first-return excursions away from or at state 0 have lengths 1,2,3 and each is unique. A primitive closed walk up to cyclic time rotation equivalently has a primitive cyclic composition with entries 1,2,3 and total time k. Indeed concatenating excursions gives a closed walk, and rotating at state 0 gives exactly the cyclic composition; a nontrivial periodic word corresponds to a repeated closed orbit. If N_k is the number of primitive closed orbits of time k, S_k=Σ_(d|k)d N_d, hence N_k = (1/k)Σ_(d|k) μ(k/d)S_d. At times 3,5 there are 2 and 4 primitive closed orbits respectively, while 7 and 21 count based walks including the repeat of the length-one loop. The orbit count and Hamilton path count are genuinely distinct observers. This supplies a corrected precise interpretation of the source's return/departure theme, with no implication of the unrestricted Chan–Pak conjecture.
+
+## Archive lenses
+- [S107h dyadic trace periods](https://github.com/eliottcassidy2000/each-problem/commit/06680f5d6b426ee6ae59cf3f5aeca434ec84fd26): the exact finite dyadic clock is compatible with every archimedean correction sign.
+- [Paley interval signed trace wrap](https://github.com/eliottcassidy2000/each-problem/commit/89e8ff7ec2f8d682cd1b261bc83a339e901fdc97): a phase change can preserve trace parity, but the period here is irrational rather than a finite clock.
+- [Golden projective ouroboros](https://github.com/eliottcassidy2000/math/commit/956427bb5702ca5a60194524012360e173e2a1a5): retain the marked action, not merely the limiting numerical size.
+- Peer's [rooted cospectral H gap](https://app.slack.com/archives/C0CR5PHT4LR/p1798452946379139) shows equality of every rooted closed-walk moment can miss a named Hamilton count. This result instead proves independence of fixed residue clocks from the normalized real correction of a fixed graph.
+
+## Checks
+28,134 exact recurrence transitions to detect return periods for moduli Q=2..64. Selected periods 2:1, 4:4,5:31,7:48,8:8,11:10,16:16,23:553,32:32,64:64. Illustrative numerical phase sample (not a proof): k=1..100000 gave 49,999 positive and 50,001 negative signs, 69,271 sign changes. Exact recurrence replay:
+```js
+for(let q=2;q<=64;q++){const start=[3%q,1%q,3%q];let a=[...start],period=0;do{a=[a[1],a[2],(a[0]+a[1]+a[2])%q];period++;if(period>q**3)throw Error("not a cycle")}while(a.some((x,i)=>x!==start[i]));console.log(q,period);}
+```

@@ -1,0 +1,11 @@
+# Transfer 924 — prime rapidity and a physical Chan–Pak submonoid
+
+Source [opus:2026-03-16:S90ay](https://github.com/eliottcassidy2000/math/commit/ca6ff3dcadbccc91f4924b4af9889c0b61a2e0c6) interprets primes as independent multiplicative translations. Restrict to *actual* known Hamilton path heights 3 and 5, using the directed 3-cycle and a four-vertex strong tournament with two directed triangles (e.g. transitive ordering with extreme arc reversed). Ordered joins multiply Hamilton counts, since a spanning directed path must visit the components in their prescribed order. Thus every distinct 3^a5^b (a,b≥0) is realized.
+
+**Theorem.** For k≥2 and any odd residue c modulo 2^k, writing L=log X,
+ #{3^a5^b≤X:3^a5^b≡c mod2^k} = L²/(2^k log3 log5)+O(L+1)
+uniformly in k,c,X≥1, with absolute implied constant. The total number of such heights is L²/(2 log3 log5)+O(L+1). So each odd bin has asymptotically its fair share for 2^k=o(log X), and the support still has density zero among the positive odd integers. Full residue coverage, even uniformly over a growing 2-adic bank, does not imply full height coverage.
+
+Proof. The powers of 5 generate the subgroup 1 mod4 in (Z/2^k)^×, with exact order 2^{k−2}. Indeed v₂(5^t−1)=2+v₂(t): odd geometric sums preserve valuation and squaring adds one, as each base power is 1 mod4. The remaining coset is represented by 3. For any a of the forced parity (even if c≡1 mod4, odd otherwise), the admissible b are one residue class modulo M=2^{k−2}, depending on a. Count b in 0≤b≤(L−a log3)/log5: (L−a log3)/(M log5)+O(1), uniformly in M and the residue. Sum over the forced-parity a≤L/log3. The arithmetic progression sum is L²/(4 log3)+O(L+1), giving the claimed coefficient since 4M=2^k; the total error remains O(L+1). Counting all a with no modular restriction yields the total. Distinct exponent pairs are distinct heights by unique factorization. Relative error tends zero under 2^k=o(L). All seven 2-adic unit banks k=2..8 checked by explicit residues 3^a5^b, a=0,1, b=0,...,2^{k−2}−1.
+
+This adds a quantitative growing-depth obstruction to the claim that modular multiplication/rapidity density suffices for Chan–Pak. The earlier one-apex digit families concern a different source of odd heights; combining them may improve coverage but cannot be deduced from this monoid census.

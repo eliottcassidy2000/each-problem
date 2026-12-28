@@ -2031,3 +2031,7 @@ Next index5105. Scope: all-suffix denominator-only equivalence at fixed clocks i
 - **460/5415 contiguous** · index5105 · Oct29 S102 · [Minimal fixed-menu Pfaffian response](https://github.com/eliottcassidy2000/each-problem/commit/0481be1e4f7fafc36ff6eaaf8b2f59d9d4a74dfc).
 
 Next index5106. Scope: even pair and odd residual wedge characterize equality on all sign port attachments; explicit odd gauge. Not Hamilton-count or tournament-isomorphism classification.
+
+- **461/5415 contiguous** · index5106 · Oct29 S103 · [One-hole path-cover holonomy](https://github.com/eliottcassidy2000/each-problem/commit/aa1fcff1cc59f8b19a7130f909c154eec0aeb63a).
+
+Next index5107. Scope: general unique support matching criterion for M_(n−1); single forbidden grammar occurrence gives Smith nullity (n−1)!/3, all remaining factors 1. Not all singular M_2 Smith forms.

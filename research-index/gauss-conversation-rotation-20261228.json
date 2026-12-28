@@ -1320,7 +1320,24 @@
         "Rule90",
         "Gilbreath"
       ]
+    },
+    {
+      "id": "T34.1",
+      "commit": "4d73252d002c6baf6d379bfba8e6906c51136b59",
+      "topics": [
+        "Zsigmondy",
+        "63/64 finite fields",
+        "proper subfields",
+        "Chan–Pak atoms",
+        "aliquot mediator",
+        "Pell",
+        "Fermat norm circles",
+        "constructible polygons",
+        "Schanuel",
+        "four exponentials",
+        "contraction"
+      ]
     }
   ],
-  "next": "T34.1"
+  "next": "T26.3"
 }

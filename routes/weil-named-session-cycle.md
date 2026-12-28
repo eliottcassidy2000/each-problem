@@ -1545,3 +1545,9 @@ Additional direct supplements: [all-board anti-twin regular prime injection](htt
 - **258/5415 contiguous** · index4903 · kind-pasteur July26 S131 · [arbitrary univariate projected plane fiber decks in tame 2-jet family](https://github.com/eliottcassidy2000/each-problem/commit/d221040e4b1fcb26d838a73238832790540aaec5).
 
 Next index4904. Bonferroni-three uniform positivity refuted, actual clearance positive; higher-order certificate open. No unrestricted LRC or Keller/Jacobian closure.
+
+- **259/5415 contiguous** · index4904 · kind-pasteur July26 S131b · [normalized prime harmonic unseen-factor variance](https://github.com/eliottcassidy2000/each-problem/commit/fbd4054cd159965dc4df8053de4d4c833b8b8379).
+- **260/5415 contiguous** · index4905 · kind-pasteur July26 S132 · [named two-deletion reconstruction and all ordered q-color decks](https://github.com/eliottcassidy2000/each-problem/commit/79155010aef61b880bafba93a09cdebcd21c2f1e).
+- **261/5415 contiguous** · index4906 · kind-pasteur July26 S133 · [Narayana Hamilton-deck multiplicities and peak](https://github.com/eliottcassidy2000/each-problem/commit/dc06abf0cac0e29043271dfa9783d59891e37751).
+
+Next index4907. October all-order classifications supersede the July finite frontiers. CRT local-product result is not a four-prime asymptotic; deck collision results are for the classified stack family, not prime founders.

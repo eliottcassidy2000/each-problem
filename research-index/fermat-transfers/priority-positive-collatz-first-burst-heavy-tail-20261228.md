@@ -1,0 +1,9 @@
+# Ordinary positive Collatz: actual first-burst multiplicative law and sharp tail
+
+Extend S6895 and contrast the peers' 9/8 fixed rail ratio constraints (https://app.slack.com/archives/C0CR5PHT4LR/p1798419511178099). For uniform odd x≤X, write x+1=2^s u, s≥1,u odd, and b=v2(3^s u−1)≥1. After the initial s odd accelerated steps y=(3^s u−1)/2^b. For each pair (s,b) the exact initial x addresses form one odd class modulo 2^(s+b+1): u is fixed modulo 2^(b+1), whereas v2(x+1)=s already determines u odd. In the limit s,b are independent geometric(1/2) on positive integers.
+
+Define R_X=y/(x+1). It converges in distribution to R=(3/2)^S 2^(−B), since the discrepancy at each fixed s,b is 1/[2^b(x+1)] and the two geometric tails are tight. For R0≥1, the strict tail of the limiting variable is
+T(R0)=Σ_{b≥1} 2^(−b−floor(log_(3/2)(2^b R0))).
+Indeed S>log_(3/2)(2^bR0), so its geometric tail is 2^(−floor(...)). Exactly T((3/2)R0)=T(R0)/2, hence T(R0)=R0^(−α) times a bounded positive log-periodic factor, α=log 2/log(3/2)=1.7095... . This is for the first completed burst, not a long-orbit return law. At atom thresholds, the use of strict > agrees with R_X being slightly below its limiting discrete value.
+
+For p≥0, E[R^p]=[(3/2)^p/(2−(3/2)^p)]/[2^(p+1)−1] for p<α; infinite for p≥α. In particular E[R]=1 exactly, but E[log R]=2log(3/4)<0 and R has infinite second moment. The same finite moment limits hold for actual uniform odd starting heights when p<α: the number with s≥k is O(X2^(−k)) for 2^k≤X+1, and zero beyond that, so the bounded geometric majorant times (3/2)^(pk) gives uniform integrability. For p≥α the truncated geometric sums imply diverging empirical moments. Thus mean neutrality and negative log drift coexist with a heavy tail and do not force deterministic ordinary Collatz descent or even independence at later bursts.

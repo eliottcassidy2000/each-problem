@@ -842,9 +842,20 @@
       "path": "tournament-enumeration/shannon-convo-044-odd-cycle-sector-arrival-and-triple-tape.md",
       "finding": "Every odd Burnside sector has exact valuation and first two bits; third bit at k≡1 mod4; five-sector correction through bit eight reproduces shifted coprime triple tape.",
       "status": "full segment read; proved sector identities, not unrestricted Chan–Pak or Collatz"
+    },
+    {
+      "chunk": 73,
+      "range": [
+        31803,
+        32312
+      ],
+      "commit": "775ef7ee2ec667a01e0e3d667a7cd7d12c87e194",
+      "path": "chan-pak/shannon-convo-073-complete-joint-apex-sensitivity-atlas.md",
+      "finding": "Exact two-coordinate apex sensitivity atlas with binary inverse and one-bit fibers; all strong gap-two affected sums and exact 3s hidden Hamilton-center difference.",
+      "status": "full segment read; proved marked physical sensitivity theorem, not unrestricted count coverage"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 73
+  "next_chunk": 63
 }

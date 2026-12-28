@@ -30,3 +30,11 @@ for n in [3,5]:
 ```
 
 Scope: stack family only. The reconstruction claim is about named Hamilton-card counts, not isomorphism types of full cards or arbitrary regular prime tournaments.
+
+## Peer extension: every ordered q-color path register loses the same information
+
+The peer's 03:37 UTC complementary-cut odd-linear theorem applies to every G_q, not only H. On any transitive stack, G_q factorizes too: on each component choose independent q labeled (possibly empty) paths covering its vertices, then concatenate corresponding colors in the component order. Conversely every global color path has this unique split. Reversing each local path bijects the G_q systems of a component and its converse.
+
+Hence **the full named G_q-subset deck for all positive q has exactly the same ambiguity as the H deck** in our pure-blue stack family. It cannot recover order or independent converse signs, even with every q. Conversely it includes q=1, so the marked pair rule already recovers all the needed internal information.
+
+For a singleton G_q=q; for C3, G_q=3 binom(q,1)+6 binom(q,2)+6 binom(q,3)=q³+2q. For regular C5, ordered nonempty covering path systems with k=1,2,3,4,5 parts have counts 15,90,210,240,120 (enumerate the 120 permutations and 16 cut masks, demanding every uncut edge be forward). Thus G_q(C5)=15 binom(q,1)+90 binom(q,2)+210 binom(q,3)+240 binom(q,4)+120 binom(q,5). These formulas reinforce the distinction between a full scalar path bank and the named inter-component transport. They do not apply to the peer's prime 19-site founders as a classification.

@@ -277,6 +277,20 @@
         "sparse defect localization",
         "prime wheel"
       ]
+    },
+    {
+      "chunk": 87,
+      "lines": [
+        34801,
+        35200
+      ],
+      "proof": "9d923d0506283eb94e4ce3e849922b50946f5c13",
+      "topics": [
+        "Moore ternary shear",
+        "weight78 image",
+        "unbalanced support",
+        "mod9 lift"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1076/7425**. Next expanded **7012**, base 2310 twenty_points_and_twenty_moves_20261206. Wrap at 7424→0 until 5936.
+Completed **1081/7425**. Next expanded **7017**, base 2315 aliquot20_degree_definability_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1164,3 +1164,9 @@ Completed **1076/7425**. Next expanded **7012**, base 2310 twenty_points_and_twe
 |S7009|2307|[Blue path conditional expectation and total](https://github.com/eliottcassidy2000/each-problem/commit/309422f6fe28c5311a545c76cde913de1d1f7a51)|
 |S7010|2308|[Exact triple-sum observer distance](https://github.com/eliottcassidy2000/each-problem/commit/f89ebc8afdf400d02d27cc4cbf74b9476d9fe899)|
 |S7011|2309|[General weighted rim braid inverse](https://github.com/eliottcassidy2000/each-problem/commit/fd7acf8b5028a8a62ac6fefa12c30d74594ca7b9)|
+
+|S7012|2310|[Signed ray and affine Frobenius returns](https://github.com/eliottcassidy2000/each-problem/commit/b921644e4bd1740981c81e1b9d09d0e877b0f6cc)|
+|S7013|2311|[Exact projective discrepancy depth](https://github.com/eliottcassidy2000/each-problem/commit/ad7dd59dc3f60309e2f41e6fb21809ecf2741302)|
+|S7014|2312|[All-mark trace rigidity](https://github.com/eliottcassidy2000/each-problem/commit/fd8852884177413b188a43e705963675b432b69e)|
+|S7015|2313|[Simultaneous anti-automorphism census](https://github.com/eliottcassidy2000/each-problem/commit/c7a2b38358ce99b1e4f613005109bab7c5d76d7c)|
+|S7016|2314|[Two five-site readers eliminate every odd resonance](https://github.com/eliottcassidy2000/each-problem/commit/a27a8013d810f5ef1b24abcdc65a9532f58ad0df)|

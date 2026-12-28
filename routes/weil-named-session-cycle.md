@@ -1710,3 +1710,10 @@ Next index4979. Scope: stationary ensemble support, labeled invariant circulants
 - **336/5415 contiguous** · index4981 · Opus Oct15 S37 · [Native floor residues can be canceled to second order with bounded sidecar](https://github.com/eliottcassidy2000/each-problem/commit/a37dbe950c90e3705f8389f43ac5ee3fa4c758ba).
 
 Next index4982. Scope: balanced pairs for nontrivial symmetry and cyclic join, second-order finite modal residue; no unrestricted balance or Collatz energy bound.
+
+
+- **337/5415 contiguous** · index4982 · Opus Oct16 S38 · [Tight exterior excluded for every even palette q≥6](https://github.com/eliottcassidy2000/each-problem/commit/0f616825e87fee420cce84c4a3d4afeb2bffe2f3).
+- **338/5415 contiguous** · index4983 · Opus Oct17 S39 · [Exact mod-12 four-bar reflection law](https://github.com/eliottcassidy2000/each-problem/commit/35e7dff62fa65be83938ba01f6fd2902ee3c8739).
+- **339/5415 contiguous** · index4984 · Opus Oct17 S40 · [Paley adjacent-block fence](https://github.com/eliottcassidy2000/each-problem/commit/f8b8de41af13f4fd2890be86c175c0aac1182c71).
+
+Next index4985. Scope: stronger list-extension lower bound, reflection residue of four-bar counts, exact adjacent-block local obstruction; no unrestricted coloring or Paley ranking answer.

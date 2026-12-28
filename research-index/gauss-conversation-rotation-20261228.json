@@ -1303,7 +1303,24 @@
         "RH",
         "Fermat Pollock Moore"
       ]
+    },
+    {
+      "id": "T13.2",
+      "commit": "a2fecba5f599347ac638a1a8822f17c4844b7924",
+      "topics": [
+        "canonical augmentation",
+        "binary affine redundancy",
+        "aliquot mixed difference",
+        "Paley complement rails",
+        "spoke-conditioned trees",
+        "prime square grids",
+        "Petersen",
+        "staircase doubling",
+        "Collatz wedge",
+        "Rule90",
+        "Gilbreath"
+      ]
     }
   ],
-  "next": "T13.2"
+  "next": "T34.1"
 }

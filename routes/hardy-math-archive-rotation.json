@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 326,
+  "next_index": 327,
   "completed": [
     {
       "index": 5227,
@@ -3081,6 +3081,12 @@
       "id": "opus:2026-03-14:S71d",
       "commit": "a61e9e10a2b0db7e113f3a46cb27498a11ffff7b",
       "path": "research/hardy-s71d-complementary-triangle-gap-and-three-register.md"
+    },
+    {
+      "index": 326,
+      "id": "opus:2026-03-14:S71e",
+      "commit": "d11fe0e93767234791e77af4836ac3a56495ccd4",
+      "path": "research/hardy-s71e-odd-cycle-budget-global-classification.md"
     }
   ],
   "initial_manifest": {

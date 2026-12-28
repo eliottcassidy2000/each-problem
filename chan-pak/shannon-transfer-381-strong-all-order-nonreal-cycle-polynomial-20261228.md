@@ -17,7 +17,7 @@ Both polynomials have nonreal roots for every integer c>=1, in particular for *e
 ## Triangle proof
 There is one v-triangle inside A, six from A to B (two possible starts, three endpoints), two from A to D, and c from C to D. Together with two old triangles this gives a1=c+11. A v-triangle avoiding A must use C,D (c choices); one avoiding B has 1+2+c choices. Thus a2=1+c+(3+c), a3=c. The cubic discriminant is
     1680-2628c-351c²-24c³ < 0.
-This even supplies an infinite family of nonreal cubics that eventually fail the second Newton inequality, with explicit sign at every c.
+The second Newton difference is (c−1)(c−16): it fails at c=2,...,15 and holds again for c>=16, though the roots remain nonreal. This is a sharp illustration of why the discriminant is stronger than Newton.
 
 ## Full odd-cycle proof
 Every cycle outside A,B contains v, so packs use at most one such new cycle. Let F be the number of odd cycles containing v and F_X denote those avoiding a named old block X.
@@ -33,6 +33,6 @@ As c>=1 this is half the value at 1, i.e. 61*2^(c-1). The empty selection never 
 The odd-cycle formula now gives actual H; the strong family by itself cannot settle the missing odd counts.
 
 ## Replay
-Construct the adjacency for c=1,...,7, enumerate every directed odd cycle with least vertex first, form disjoint mask packs or equivalently use vertex-subset dynamic programming. Compare H by Hamilton path subset DP. For c=1 the triangle and full polynomials reproduce exactly (1,12,6,1) and (1,94,10,1), even though the claimed rooted degree 11 in the archive is incorrect. The coefficient identities above establish all c.
+Construct the adjacency for c=1,...,7, enumerate every directed odd cycle with least vertex first, form disjoint mask packs or equivalently use vertex-subset dynamic programming. Compare H by Hamilton path subset DP. Exact replay passed for c=1,...,7: H=237,399,723,1371,2667,5259,10443. For c=1 the triangle and full polynomials reproduce exactly (1,12,6,1) and (1,94,10,1), even though the claimed rooted degree 11 in the archive is incorrect. The coefficient identities above establish all c.
 
 Related ideas: the [two-port apex operator](https://github.com/eliottcassidy2000/each-problem/commit/4e3a95334390d44bb1d2e6c870e605b9251b0a0b) preserves physical cycle-packing deficits; here a single old seam sustains a spectral root obstruction. The old [first-creator generation census](https://github.com/eliottcassidy2000/math/commit/8cfe19e5425dadca368164bb7cc311b6852f2e4d) similarly requires keeping literal ports. Neither a count identity nor a root location transfers without those ports.

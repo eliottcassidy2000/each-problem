@@ -1,0 +1,9 @@
+# Rotor orbit deck with a primitive isotropic mark
+
+Let odd m admit z⁴=−1 mod m, hence i=z² satisfies i²=−1 and r=z+z^-1 is a unit with r²=2. The quarter-turn and eighth-turn act on (a,b) via the standard rotations; reflection sends b to −b. They preserve a²+b² and primitivity gcd(a,b,m)=1.
+
+Restrict to primitive isotropic vectors a²+b²=0, and quotient by unit scalar multiplication. Via the invertible change (u,v)=(a+i b,a−i b), the norm condition is uv=0. At each prime-power factor p^e||m, primitivity forces one of u,v a unit, the other exactly zero. Therefore every primitive isotropic direction chooses one of the two lines independently at each prime-power factor, and every direction has φ(m) representatives. The count is exactly 2^ω(m) directions and 2^ω(m)φ(m) vectors. The eighth-turn multiplies u,v by units and fixes every direction; the reflection interchanges the choices simultaneously, so there are exactly 2^(ω(m)−1) projective dihedral orbits.
+
+For Fermat F_n with n>=2, z=2^(2^(n−2)) has fourth power −1 modulo F_n. A Fermat number is never a proper prime power: an even exponent would give a square strictly between consecutive squares at 2^(2^(n−1))²+1, whereas an odd exponent j>1 makes p^j−1=(p−1)(1+p+...+p^(j−1)) a power of two with an odd factor >1. Thus exactly one primitive isotropic direction orbit iff the Fermat number is prime. This is an exact refinement of the unmarked dihedral count, and is arithmetically equivalent to counting distinct prime factors, not a proof that a new direction exists at every later rung.
+
+The omitted nonprimitive vector sector also has an exact norm-zero census: over p^e, the number of pairs with uv=0 is p^(e−1)((e+1)p−e), by weighting each valuation of u (including u=0). CRT multiplies these local counts. Unlike the unmarked rotor orbit totals, the norm-zero and primitive-direction marks detect the factorization structure.

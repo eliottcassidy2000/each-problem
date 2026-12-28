@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2550,
+  "next_index": 2551,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3694,6 +3694,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s6-converse-trace-to-integral-lattice.md",
           "commit": "901c0377b14a8076afb1b95e9d50eecd9e75c09a",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2550,
+      "id": "klein:2026-06-29:S7",
+      "source": "c10ce99ee6ecd953ed1507f2c5f3979c72222cd4",
+      "output": "tournaments/erdos-named-02550-klein-s7-paley-equilateral-normalization.md",
+      "commit": "a3c925552c53c42b5ad800f4cda3ba20d704d7bf",
+      "proof": "General Paley equilateral normalization into tori, integral gluing homology and exact sign-choice STS count; twelve prime replays.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-paley-direction-normalization-and-incidence-homology.md",
+          "commit": "c3b38d256469765051cdde91cf193729f8dc0507",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "42/erdos-paley-19-normalized-gluing-rank.md",
+          "commit": "4941f4f3526a17d66a618b77e9f7a454cd8a5558",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-paley-equilateral-faces-to-normalized-tori.md",
+          "commit": "c1ebcd219110a31c9fb050cc0d933a833d134ad0",
           "verified": true
         }
       ]

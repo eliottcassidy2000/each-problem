@@ -1808,3 +1808,10 @@ Next index5021. Scope: modular-theta consequence, overlapping random Hamilton CL
 - **378/5415 contiguous** · index5023 · Oct22 S28 · [Exact Hamilton response to any directed biased cycle](https://github.com/eliottcassidy2000/each-problem/commit/6dc2e1f62aed3a49432728343d4b96cb3ad4cad5).
 
 Next index5024. Scope: infinite nonconverse one-apex H collisions, marked attachment code distance, exact circulation-cycle ensemble response; no general sparse response optimum or Hamilton spectrum theorem.
+
+
+- **379/5415 contiguous** · index5024 · Oct22 S29 · [Sharp lattice large-deviation tail for oddpart exponents](https://github.com/eliottcassidy2000/each-problem/commit/744263b6390a221989f55173a4bf295e5ea4b6e3).
+- **380/5415 contiguous** · index5025 · Oct22 S30 · [L2 spectral-normalizer control and random Hamilton ratio](https://github.com/eliottcassidy2000/each-problem/commit/3872c519c33b50ec128ce8bcbb714e5f366f2e26).
+- **381/5415 contiguous** · index5026 · Oct22 S31 · [Exact monotone likelihood ratio of planted Hamilton forest size](https://github.com/eliottcassidy2000/each-problem/commit/4c6a5ac55649fcf5c3c6b0f5fb9596254fdecf69).
+
+Next index5027. Scope: sharp finite endpoint density tail, fair-random spectral ratio, annealed forest-size likelihood ratio. No ordinary Collatz convergence, deterministic near-regular remainder, or MRB evaluation.

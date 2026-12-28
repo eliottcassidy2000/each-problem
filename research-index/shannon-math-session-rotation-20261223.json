@@ -3303,10 +3303,18 @@
       "output": "tournament/shannon-transfer-412-s34-typed-redei-deletion-bank.md",
       "commit": "bf2885e7a0abe04eed97306583096e4a53b13586",
       "proof": "Primitive typed cycle-packing span and exact null ranks; minimal aggregate deletion-size Pascal bank; complete descent-set inversion and odd-block read determinant."
+    },
+    {
+      "index": 105,
+      "raw_index": 106,
+      "id": "opus:2026-03-07:S35",
+      "output": "tournament/shannon-transfer-413-s35-multimark-walsh-position-law.md",
+      "commit": "c0b7f46aae9a6d2fdbf0170d54b68e43bba642ef",
+      "proof": "All-order position character formula for arbitrary marked subsets via signed multinomial; exact minimal odd-component revival marks and pair-block reconstruction; 102304 direct coefficient checks."
     }
   ],
-  "next_index": 105,
-  "next_id": "opus:2026-03-07:S35",
+  "next_index": 106,
+  "next_id": "opus:2026-03-07:S35c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3335,6 +3343,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 106,
+  "raw_next_index": 107,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

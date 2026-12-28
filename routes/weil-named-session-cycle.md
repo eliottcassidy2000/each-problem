@@ -1731,3 +1731,10 @@ Next index4988. Scope: normalized versus raw energy, physical first-hit speed en
 - **345/5415 contiguous** · index4990 · Opus Oct18 S44 · [Conic graph elliptic length-three count and diameter](https://github.com/eliottcassidy2000/each-problem/commit/819f55869caebc9e7b414d8b332c46a86a4fe0f5).
 
 Next index4991. Scope: local detector density, finite equivariant complex obstruction, conic diameter no Hamilton claim.
+
+
+- **346/5415 contiguous** · index4991 · Oct19 dated automata arithmetic geometry · [Height-three exact universal deadline through width ten](https://github.com/eliottcassidy2000/each-problem/commit/0110cabe522124973d2374e6050c93934df9789c).
+- **347/5415 contiguous** · index4992 · Oct19 dated Carmichael characters · [Nonmonomial axis-clock counterexample](https://github.com/eliottcassidy2000/each-problem/commit/44ab87e4335b11932aa2c4cd6f949c7bab892c03).
+- **348/5415 contiguous** · index4993 · Opus Oct19 S45 · [Complete-bipartite cyclic witness formula](https://github.com/eliottcassidy2000/each-problem/commit/6c37d2ac79752214ebf20513929a85e0f61de288).
+
+Next index4994. Scope: finite entry deadline, mixed-characteristic clock counterexample, restricted witness subfamily; no global Gilbreath or odd-symmetry positivity theorem.

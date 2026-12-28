@@ -1,0 +1,23 @@
+# Fermat forwarded mathematical corpus 001
+Original authenticated designated research source, 231023 bytes, 2706 LF-separated UTF-8 lines, SHA256 489adcc519f14ee8364e859a71338f1894d53f916c64366f0ff702c3146eed21. The 2 resend wrappers are not new research material. The body is private; only mathematical deductions and public citations are recorded. Exact coverage is sequential, 240 line units.
+
+| Unit | Inclusive lines | Half-open byte range |
+|--|--|--|
+| E000 | 1–240 | [0,10875) |
+| E001 | 241–480 | [10875,23165) |
+| E002 | 481–720 | [23165,36387) |
+| E003 | 721–960 | [36387,52923) |
+| E004 | 961–1200 | [52923,70549) |
+| E005 | 1201–1440 | [70549,90599) |
+| E006 | 1441–1680 | [90599,112475) |
+| E007 | 1681–1920 | [112475,137163) |
+| E008 | 1921–2160 | [137163,162856) |
+| E009 | 2161–2400 | [162856,189825) |
+| E010 | 2401–2640 | [189825,222704) |
+| E011 | 2641–2706 | [222704,231023) |
+
+Completed **1/12**. Next **E001**.
+
+E000 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7): all-degree exterior cut/co-cut integral Smith factors, four-reflection near-spanning square-sum path, exact distinct-prime cofactor square-sigma rung of strong seven ray. Cauchy's simultaneous stronger square-sum family [construction](https://github.com/eliottcassidy2000/each-problem/commit/fc620f48812172d17b6987b3c1ddf1493a64ee1b) adds repairs giving Hamilton paths for certain multiples of 5; our near-Hamilton bound covers arbitrary large prefix sizes. 
+Public papers read in part: arXiv:2612.37693v1 intro; hexagon 2612.07225v1 intro/results statements. They are not fully read yet. Track subsequent section receipts separately.
+Open problem inventory so far: ordinary Collatz, Chan–Pak, Pollock tetrahedral sums, exactly five Fermat primes, degree-57 Moore graph, Gilbreath; square-sum integer coverage and general graph isomorphism; triangular factorials closed as checked corollary of published cyclic height theorem. Conditional reductions admitted only with actual proof. Remaining problems and paper sections discovered during reading will be appended; do not presume completeness after E000.

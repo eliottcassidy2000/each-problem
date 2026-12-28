@@ -974,9 +974,20 @@
       "path": "collatz/shannon-convo-042-mersenne-multirung-coalescence.md",
       "finding": "Exact Mersenne multi-rung same-post-ascent-depth coalescence gate; complete signed intercept bank v=3..43; six four-arm classes including consecutive M29,M30,M31,M32 and arbitrarily delayed coalescence families.",
       "status": "full segment read; proved gate and exact finite bank, convergence open"
+    },
+    {
+      "chunk": 100,
+      "range": [
+        43684,
+        44227
+      ],
+      "commit": "b1276b8b0c4b8fd7686f50efd16a0e84e63bded3",
+      "path": "pollock/shannon-convo-100-two-local-tetrahedral-summands.md",
+      "finding": "Exact local tetrahedral summand rank two (one at p=2,3), exact one-value cubic image (2p+chi(-3))/3, CRT image/period and global two-summand exponent 2/3 in every residue.",
+      "status": "full segment read; unconditional local theorem plus global density-zero contrast; Pollock five-summand conjecture open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 100
+  "next_chunk": 60
 }

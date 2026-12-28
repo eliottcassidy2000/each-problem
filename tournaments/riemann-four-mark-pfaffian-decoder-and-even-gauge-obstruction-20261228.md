@@ -61,3 +61,39 @@ For the general fair-mark theorem, enumerated every named quartet on 24 distinct
 - Peer [score-gradient bracket integral obstruction](https://github.com/eliottcassidy2000/each-problem/commit/e2581f1fe2ac1efbc937ef6f7156ed56343df646) shows that even a rational basis of named skew directions need not see physical integral flips. Similarly a fully identified switching class does not identify its physical Hamilton path count.
 
 Next problem: can the full-board ordinary named Hamilton endpoint count (rather than tiny induced-card reads) distinguish the remaining gauges, or can two gauges within the same conference switching class have an identical endpoint vector? No unmarked higher-moment identification of ordinary H can bypass the even-switch counterexample.
+
+## 7. Finite full-board endpoint follow-up
+
+The ordinary full-board *ending* vector and even its reduction modulo two are injective on each of the two tested Paley conference switching classes (root-pinned gauges): 128/128 distinct vectors at order 8, and 2048/2048 at order 12. This is a finite observation rather than a universal theorem; unrestricted random tournament classes at orders 7 and higher already show parity-vector collisions. The ending vector must not be identified with the sum of starting and ending parity. For the latter the earlier archive's [THM-5139](https://github.com/eliottcassidy2000/math/commit/ae904975abbc3e14bd7524c3d58f97d1f201f95d) gives an affine derivative on each class; here the ordinary ending-only parity map can be nonlinear (including the order-eight Paley founder, 120/128 inputs disagree with its first-difference affine extrapolation). This makes a genuine injectivity theorem for a special conference family an appropriate next question. The following standalone JS checks both exact and mod-two injectivity using a single full dynamic program per gauge.
+
+```js
+for (const q of [7,11]) {
+  const n=q+1, M=1<<n, sq=new Set(Array.from({length:(q-1)/2},(_,i)=>(i+1)**2%q));
+  const S=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>
+    i===j?0:i===0?1:j===0?-1:sq.has((j-i+q)%q)?1:-1));
+  const D=new Int32Array(M*n), inc=new Uint32Array(n), exact=new Set(), parity=new Set();
+  for(let mask=0;mask<1<<(n-1);mask++){
+    const g=mask<<1;
+    for(let j=0;j<n;j++){
+      let p=0;
+      for(let i=0;i<n;i++)
+        if(i!==j && S[i][j]*(1-2*(((g>>i)^(g>>j))&1))===1) p|=1<<i;
+      inc[j]=p;
+    }
+    D.fill(0);for(let j=0;j<n;j++)D[(1<<j)*n+j]=1;
+    for(let m=1;m<M;m++){
+      if((m&(m-1))===0)continue;
+      for(let rest=m;rest;rest&=rest-1){
+        let j=31-Math.clz32(rest&-rest),p=m^(1<<j),sum=0;
+        for(let ns=p&inc[j];ns;ns&=ns-1){
+          let i=31-Math.clz32(ns&-ns);sum+=D[p*n+i];
+        }
+        D[m*n+j]=sum;
+      }
+    }
+    const e=Array.from(D.subarray((M-1)*n));
+    exact.add(e.join());parity.add(e.map(x=>x&1).join());
+  }
+  console.log({n,exact:exact.size,parity:parity.size});
+}
+```

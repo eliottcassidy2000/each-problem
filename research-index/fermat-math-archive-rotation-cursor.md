@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1091/7425**. Next expanded **7027**, base 2325 conway_refinement_chanpak_cut_poset_20261207. Wrap at 7424→0 until 5936.
+Completed **1096/7425**. Next expanded **7032**, base 2330 erdos50_farey_prime_budget_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1182,3 +1182,9 @@ Completed **1091/7425**. Next expanded **7027**, base 2325 conway_refinement_cha
 |S7024|2322|[All powers of seven component and mass law](https://github.com/eliottcassidy2000/each-problem/commit/c588278856aad76d6ce9367eea2b0256f10549db)|
 |S7025|2323|[Complementary apex cut and signed ledger](https://github.com/eliottcassidy2000/each-problem/commit/d7a22a46d8c16ebb45c45a005ae017c1359f1eba)|
 |S7026|2324|[Optimal rectangular line observer](https://github.com/eliottcassidy2000/each-problem/commit/f4f5e1ce3ad48de25975a529c200787899ef98eb)|
+
+|S7027|2325|[All one-apex re-encodings and arbitrary second-apex exclusion](https://github.com/eliottcassidy2000/each-problem/commit/abf2e2d09b82835418c836facb93f948297cd190)|
+|S7028|2326|[Sharp seven-square three-site overlap](https://github.com/eliottcassidy2000/each-problem/commit/a51c089f7234797d199403adf0e54818429d0517)|
+|S7029|2327|[Pfaffian ordinal strong-core reduction](https://github.com/eliottcassidy2000/each-problem/commit/b4984f4514f1d60e18f03725a41141914bcb6594)|
+|S7030|2328|[Complete simplex address isometry classification](https://github.com/eliottcassidy2000/each-problem/commit/2f69c83a1a81938b4d94b3580410b6b8eebc3ff5)|
+|S7031|2329|[Optimal Fibonacci return-code balance](https://github.com/eliottcassidy2000/each-problem/commit/948693233b2516a1465842a14905fbc3c79fa663)|

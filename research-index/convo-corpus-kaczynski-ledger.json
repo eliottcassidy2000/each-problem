@@ -1073,6 +1073,20 @@
         "exact parity support",
         "sharp mixing exponent"
       ]
+    },
+    {
+      "chunk": 105,
+      "lines": [
+        42001,
+        42400
+      ],
+      "proof": "c07111fd5c0c5c18b372e4a4f294165f46787b91",
+      "topics": [
+        "F64 subfield subgroup ladder",
+        "additive spread Fourier spectrum",
+        "28-set bent repair",
+        "cyclic symmetry obstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

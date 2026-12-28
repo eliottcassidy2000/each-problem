@@ -655,9 +655,20 @@
       "path": "petersen/shannon-convo-028-weighted-paley-prism-smith-20261228.md",
       "finding": "Weighted Paley prism group classification at all good primes and every prime-order rung; marked divisor detects extra bad-prime exponent.",
       "status": "full segment read; group theorem proved; bad-prime prime-power case remains"
+    },
+    {
+      "chunk": 84,
+      "range": [
+        36940,
+        37234
+      ],
+      "commit": "51d277a5ba5abee2f7579231ea3729cd2a387795",
+      "path": "absolute-shtuka/shannon-convo-084-relational-exterior-inflation-and-prism-20261228.md",
+      "finding": "All exterior relational obstructions, uniform replication correspondence and exact Petersen/Paley prism fixed-fiber group isomorphism with pairing radical.",
+      "status": "full segment read; exact incidence and critical group theorem; no absolute shtuka construction"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 84
+  "next_chunk": 45
 }

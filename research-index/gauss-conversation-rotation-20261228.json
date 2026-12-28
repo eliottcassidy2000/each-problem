@@ -1160,7 +1160,25 @@
         "physical root-gradient quantum code",
         "induced distance-five square-sum realization"
       ]
+    },
+    {
+      "id": "T14.3",
+      "commit": "260714d8e322fca20e812de07f6e40529a39ccd1",
+      "topics": [
+        "affine rail Moore graphs",
+        "Moore spectral restrictions",
+        "Heisenberg 27/125",
+        "prime-state toggles",
+        "binary plaquettes",
+        "Petersen Hoffman-Singleton",
+        "degree57",
+        "Chan-Pak",
+        "Zsigmondy and Fermat",
+        "7/21/63",
+        "tournament addresses",
+        "ternary tree"
+      ]
     }
   ],
-  "next": "T14.3"
+  "next": "T09.5"
 }

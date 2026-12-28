@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **961/7425**. Next expanded **6897**, base 2195 chord_pell_heegner_pi_divisor_records_20261205. Wrap at 7424→0 until 5936.
+Completed **966/7425**. Next expanded **6902**, base 2200 dyadic_square_summand_fermat_mersenne_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1025,3 +1025,8 @@ Completed **961/7425**. Next expanded **6897**, base 2195 chord_pell_heegner_pi_
 | 6894 | 2192 | chanpak_single_arc_offset_fork_20261205 | [Bounded suffix residue compiler](https://github.com/eliottcassidy2000/each-problem/commit/2e4414daaeaef3c985ada8960e3462454ec7ffb0) |
 | 6895 | 2193 | chanpak_two_independent_gaps_and_signed_burst_20261205 | [Joint signed burst law](https://github.com/eliottcassidy2000/each-problem/commit/8e7baf6ae207b215bd232c424c8ba9a2fe540be3) |
 | 6896 | 2194 | chess_transpose_39_right_triangle_20261205 | [All-order marked triangle scans](https://github.com/eliottcassidy2000/each-problem/commit/080789fbefc4d24ab36f267a1ad26519b6f78236) |
+| 6897 | 2195 | chord_pell_heegner_pi_divisor_records_20261205 | [Paired Pell gcd law](https://github.com/eliottcassidy2000/each-problem/commit/abdd8befd19b12d02b9ee33343b2e223deb52f56) |
+| 6898 | 2196 | collatz27_field_ring_folded_tournament_recursions_20261205 | [Joint affine observer rank](https://github.com/eliottcassidy2000/each-problem/commit/596e4fe6a3d2df6f33b5359631063860e37ea9c6) |
+| 6899 | 2197 | collatz_full_row_retreat_certificate_20261205 | [Near-extremal crossing words](https://github.com/eliottcassidy2000/each-problem/commit/27359aa10cec9cfe15187c6c84c44511cda1afd2) |
+| 6900 | 2198 | collatz_intrinsic_rank8_compression_and_shifted_gap_fork_20261205 | [Regular geometric half restriction](https://github.com/eliottcassidy2000/each-problem/commit/fbb00a6cb20ec8ad9e761be624221c9d03be17ad) |
+| 6901 | 2199 | derived_tournament_reciprocity_20261205 | [Switching endpoint gauge degree](https://github.com/eliottcassidy2000/each-problem/commit/84fee492ddb46c86c3af74e5ffd1d30bc5293c49) |

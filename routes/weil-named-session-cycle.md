@@ -2019,3 +2019,7 @@ Next index5102. Scope: all named pair correlations on proper-corner-deleted prod
 - **457/5415 contiguous** · index5102 · Oct28 S89 · [Two exact Burnside correction scales for aligned tournament layers](https://github.com/eliottcassidy2000/each-problem/commit/6d8fb9780b41fffabaf909ae02103400679b8953).
 
 Next index5103. Scope: fixed r≥1,s≥0 aggregate aligned-layer correction expansion with exponentially smaller remainder; not an individual stabilizer probability or class-generation theorem.
+
+- **458/5415 contiguous** · index5103 · Oct29 S100 · [Dense certified unit-target basins in every finite prefix](https://github.com/eliottcassidy2000/each-problem/commit/496742ca6df8ae5a60f104eb1f0b50ca854f3b4d).
+
+Next index5104. Scope: explicit primitive-root progression for finite valuation prefixes and fixed positive unit target; eventual-periodicity clock criterion, not Collatz convergence or exclusion of other cycles.

@@ -609,6 +609,20 @@
         "Smith lift survival",
         "dual defect"
       ]
+    },
+    {
+      "chunk": 102,
+      "lines": [
+        40801,
+        41200
+      ],
+      "proof": "9faa7b40bcbced4fa159247c6e73af8a8766d391",
+      "topics": [
+        "Chan–Pak admissible monoid",
+        "exact minimum factorization length",
+        "individual gap loci",
+        "restricted atom coverage"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

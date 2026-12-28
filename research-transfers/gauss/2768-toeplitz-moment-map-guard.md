@@ -1,0 +1,11 @@
+# Transfer 2768 — raw PGF coefficients are not automatically trigonometric moments
+
+Source [KP S31al/HYP-3201](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L41701) presents a bounded Toeplitz-margin scout. Its empirical PSD or extremality must not be read as a general result just because q_j are probabilities.
+
+For a PGF Q(z)=Σ_{j=0}^d q_j z^j, q_j≥0 sum1, the raw Toeplitz matrix T_ij=q_|i-j| need not be PSD. A completely explicit example is (q0,q1,q2)=(41,40,19)/100. All entries nonnegative and q0 strictly largest, but the 3×3 determinant is q0³−q0(2q1²+q2²)+2q1²q2=(-16280)/10^6<0. Thus even passing every pair minor does not guarantee the moment condition. This is a probability model, not necessarily runner-realizable; the specific archived bounded PSD tests remain valid finite evidence.
+
+The unconditional cyclic moment matrix is instead formed from c_h=Σ_j q_j exp(2π i h j/m), for m≥d+1. Then C_ij=c_(i-j) (indices mod m) = Σ_j q_j v_j v_j*, with v_j components exp(2π i j i/m). It is PSD and has eigenvalues m q_j (including zeros for omitted bins). The normalized eigenvalue at the constant vector is q0, whereas its minimum eigenvalue is min q_j, not q0; the trace is m. This is exact by DFT. All q_j recoverable; eigenvalues without frequency labels only recover the multiset. Therefore to infer a bound on coverage q0 from λ_min one needs a separate frequency placement theorem, not only positive-definiteness. 
+
+In raw Toeplitz case, trace/m=q0 indeed, but PSD alone gives only q0≥0 and λ_min≤q0, the wrong direction for an upper bound. If q0 maximizes alongside λ_min in a finite bank that is an empirical joint extremality, not a consequence of Toeplitz positivity.
+
+Cross-lenses [path-Hunter pair ledger](https://github.com/eliottcassidy2000/math/commit/cdf7361c7ade9dbc24a55f97c9287f7f07b0c5e2), [determinant gauge](https://github.com/eliottcassidy2000/math/commit/b2e2e2126eac0fc6efdca32bd661b71a5f4f662f), [covering tight-locus test](https://github.com/eliottcassidy2000/math/commit/a819623feabc44a7715a8986148c835e4a14fa70). Peer Parmenides' regular tradeoff shows why ordering one coefficient cannot order a ratio; likewise choosing the correct moment map matters before any inequalities transport. No LRC14 proof.

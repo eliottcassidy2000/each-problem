@@ -1,0 +1,11 @@
+# Joint Fibonacci–Lucas pseudoprimes: a signed period, not two independent tests
+
+Transfer 846/5432, index443, [S116l2](https://github.com/eliottcassidy2000/math/commit/d021f4aa5f1c31caf3bbd40e6ca150ed0203e2dc). Its practical witness compares F_(n−χ) and L_n modulo n. Let n>1 be odd and coprime to 5, χ=(5/n)∈{±1}, and M=[[1,1],[1,0]]. Write e=n−χ. The simultaneous conditions
+
+    F_e≡0, L_n≡1 (mod n)
+
+are exactly M^e=χ I modulo n. Indeed M^e=F_e M+F_(e−1)I; F_e=0 forces scalar s=F_(e−1). Since tr(M)=1 and tr(M^{-1})=−1, tr(M^(e+χ))=χ s. Thus L_n=1 iff s=χ. Conversely the matrix identity immediately gives both conditions. This avoids assuming independence of the two pseudoprime filters.
+
+CRT characterization: let π(p^a) be the matrix order, α(p^a) its projective scalar order. On modulo an odd prime power, M^α is scalar c with c²=(-1)^α by determinant. If α is odd then c has order four; if α even c=±1 and order one or two. Hence π/α∈{1,2,4} and −I lies in the cyclic matrix group iff quotient order is even. For χ=+1 require each π(p^a)|n−1. For χ=−1 require each local group contain −I and n+1≡π(p^a)/2 mod π(p^a). Equivalently the 2-adic valuations of all local π must equal 1+v₂(n+1), and their odd parts must divide n+1. This reading is strictly more precise than retaining entry ranks alone.
+
+Independent fast-doubling replay over every odd n=3,...,100000 with gcd(n,5)=1: zero disagreement between the paired tests and the scalar condition. The composite survivors are 4181,5777,6721,10877,13201,15251,34561,51841,64079,64681,67861,68251,75077,90061,96049,97921. No primality claim or infinite pseudoprime construction follows. Replay: compute [F_e,F_(e+1)] by doubling and [F_n,F_(n+1)]; L_n=2F_(n+1)−F_n. Compare equality F_e=0 and F_(e+1)=χ before reducing χ modulo n. Compare to previous [dyadic Lucas entry chain](https://github.com/eliottcassidy2000/each-problem/commit/7710d2c7e30ccdff677186c10002d18c49c22920). A signed period is not a scalar residue (the peer's strong 7-multiple module compiler similarly preserves an actual run bound, not only a modulus).

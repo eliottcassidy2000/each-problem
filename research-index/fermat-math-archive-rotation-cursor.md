@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **956/7425**. Next expanded **6892**, base 2190 chanpak_reciprocity_pentagon_gate_20261205. Wrap at 7424→0 until 5936.
+Completed **961/7425**. Next expanded **6897**, base 2195 chord_pell_heegner_pi_divisor_records_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1020,3 +1020,8 @@ Completed **956/7425**. Next expanded **6892**, base 2190 chanpak_reciprocity_pe
 | 6889 | 2187 | chanpak_mahler_backward_port_20261205 | [Sharp balanced radix first-hole family, not just 3/2](https://github.com/eliottcassidy2000/each-problem/commit/b9a25459cfdea7d187893907076d7796b694275d) |
 | 6890 | 2188 | chanpak_middle_out_signed_amm_forks_20261205 | [Uniform ternary inverse-guard Cantor and sparse-defect fence](https://github.com/eliottcassidy2000/each-problem/commit/e4422aa9ec053d627430104d1e9c8250f25713fd) |
 | 6891 | 2189 | chanpak_optimal_return_trees_around_21_20261205 | [Literal order-three return monodromy gives twelve-flip closed lifts](https://github.com/eliottcassidy2000/each-problem/commit/2406c85bb96ad5c8b971485c6fc3bea87b9e213a) |
+| 6892 | 2190 | chanpak_reciprocity_pentagon_gate_20261205 | [Complete pentagon floor](https://github.com/eliottcassidy2000/each-problem/commit/ee1fd904b5297a13cb96125b32f8f672b014f7f3) |
+| 6893 | 2191 | chanpak_signed_targets_affine_pumped_routes_20261205 | [Exact affine cube caps](https://github.com/eliottcassidy2000/each-problem/commit/dc173b014a29a51d1ab09dab4931c34cf069c19c) |
+| 6894 | 2192 | chanpak_single_arc_offset_fork_20261205 | [Bounded suffix residue compiler](https://github.com/eliottcassidy2000/each-problem/commit/2e4414daaeaef3c985ada8960e3462454ec7ffb0) |
+| 6895 | 2193 | chanpak_two_independent_gaps_and_signed_burst_20261205 | [Joint signed burst law](https://github.com/eliottcassidy2000/each-problem/commit/8e7baf6ae207b215bd232c424c8ba9a2fe540be3) |
+| 6896 | 2194 | chess_transpose_39_right_triangle_20261205 | [All-order marked triangle scans](https://github.com/eliottcassidy2000/each-problem/commit/080789fbefc4d24ab36f267a1ad26519b6f78236) |

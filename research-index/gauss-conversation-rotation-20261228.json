@@ -1097,7 +1097,24 @@
         "Möbius successor and multiplication",
         "observer-relative developmental analogy"
       ]
+    },
+    {
+      "id": "T16.4",
+      "commit": "97e163bc8526d6c30c303e5727ed5960e97d6324",
+      "topics": [
+        "height-89 tournament metagraph",
+        "converse pairs and Hamilton cycles",
+        "89/11 mod 6 and 36",
+        "Fibonacci/Pythagorean parameter bank",
+        "63 and 89 minimum tournament orders",
+        "first Collatz joins",
+        "signed octal tables",
+        "A000568 binary factors",
+        "marked Burnside minimum sector",
+        "Fermat-prime criterion limits",
+        "4q/q/4q and −29/16 themes"
+      ]
     }
   ],
-  "next": "T16.4"
+  "next": "T20.2"
 }

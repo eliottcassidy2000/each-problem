@@ -1051,9 +1051,20 @@
       "path": "legendre/shannon-convo-061-square-shell-goldbach-contamination-identity.md",
       "finding": "Exact square-shell sieve contamination equals near-central Goldbach prime pairs when cutoff n-h, h<=floor(sqrt(2n+3)-1); arbitrary weighted decomposition, multi-center parabolic strip generalization, 7940 exact checks.",
       "status": "full segment read; exact Legendre comparison, positivity open"
+    },
+    {
+      "chunk": 15,
+      "range": [
+        4973,
+        5548
+      ],
+      "commit": "68f512910a1eba9ba7947936e239e8c8757da357",
+      "path": "riemann-hypothesis/shannon-convo-015-sharp-square-root-relative-read-budget.md",
+      "finding": "RH equivalence via translation-invariant square-root checkpoint energy; optimal worst-case deterministic Lipschitz black-box exponent via adversarial tent walks; sharp general power tradeoff.",
+      "status": "full segment read; unconditional exact equivalence, RH positivity open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 15
+  "next_chunk": 66
 }

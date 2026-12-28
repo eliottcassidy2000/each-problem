@@ -1759,3 +1759,10 @@ Next index5000. Scope: exact parent score ambiguity, stronger selected-subsequen
 - **357/5415 contiguous** · index5002 · Opus Oct20 S47 · [Exact affine certificate bank for three black detours](https://github.com/eliottcassidy2000/each-problem/commit/b87761ac054acf363daa5e95ff8bbd4fa3023050).
 
 Next index5003. Scope: marked cyclic stabilizer law and strict trijection cutoff, independent uniform mirror ring depth law, fixed-template black detour parity certificate and finite coverage; no unrestricted metagraph theorem.
+
+
+- **358/5415 contiguous** · index5003 · Opus Oct20 S48 · [Prime-order three-view exclusion](https://github.com/eliottcassidy2000/each-problem/commit/e6c37554bb93fbcdbcf2234de452f7d007d97599).
+- **359/5415 contiguous** · index5004 · Oct20 S15 deficit-two · [Distribution of three-atoms in paired-black leaves](https://github.com/eliottcassidy2000/each-problem/commit/6db6990d60cb8378e5d7ee6f68653c7d8ec4c047).
+- **360/5415 contiguous** · index5005 · Oct20 S17 prime shapes/surfaces · [Integral homology of glued finite-field surfaces](https://github.com/eliottcassidy2000/each-problem/commit/ebe56af650285271c8338c00d4b2519ef01fde8b).
+
+Next index5006. Scope: prime-order strong presentation bound, uniform paired-black leaf atom CLT, integral finite-field sheet homology; no complete composite three-view classification or path-homology equivalence.

@@ -1365,7 +1365,21 @@
         "Pythagorean triples",
         "reciprocal dynamics"
       ]
+    },
+    {
+      "id": "T35.4",
+      "commit": "a956cc0b2b1d4a1c6c2ba5105eb8ceb127b7c677",
+      "topics": [
+        "barycentric integration",
+        "relative winding",
+        "8:9 CRT clock",
+        "signed Collatz rays",
+        "relationship count cocycle",
+        "graph code",
+        "mark recovery",
+        "information time"
+      ]
     }
   ],
-  "next": "T35.4"
+  "next": "T36.1"
 }

@@ -2074,3 +2074,8 @@ Next index5114. Scope: exact determinant, all-prime Gram nullity and cyclic p-pr
 Next index5115 (wrapped chronological tail continues; fetch exact manifest row). Scope: exact per-state fiber size, worst tag, full histogram, odd-prime-power norm-one restriction and CRT; 2,122 state/menu checks and 30 maxima. Dyadic case and prime infinitude/convergence remain open.
 
 S93 supplement: [Dyadic norm-one trace fibers, exact all-prime formula and worst-tag exceptions](https://github.com/eliottcassidy2000/each-problem/commit/e7c5da0c2b54c68c22f99af7cac2b2e2783e6f0e). 13,824 fiber checks; no separate chronological increment. Next index5115.
+
+
+- **470/5415 contiguous** · index5115 · Oct29 S94 · [Critical ternary valuation-tree unpaid density and physical short-clock pressure](https://github.com/eliottcassidy2000/each-problem/commit/7cc72e323e67a2ea7254655d547444e3cfd77ab9).
+
+Next index5116. Scope: exact q=.55816830885... fixed-reset-pattern natural densities, symbolic concatenation exponent log2(25/13), physical integer source power saving up to total valuation floor(log_3 X); no deterministic orbit convergence. Distinct from (3,3) queue-return comb. 4,394 exact coefficient terms and rational tail.

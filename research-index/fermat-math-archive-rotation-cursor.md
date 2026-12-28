@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1066/7425**. Next expanded **7002**, base 2300 phase_stream_completion_upper_envelope_20261206. Wrap at 7424→0 until 5936.
+Completed **1071/7425**. Next expanded **7007**, base 2305 smith_magic_two_sheet_20261206. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1148,3 +1148,13 @@ Completed **1066/7425**. Next expanded **7002**, base 2300 phase_stream_completi
 |S6999|[Scoped transfer](https://github.com/eliottcassidy2000/each-problem/commit/c1aa7a6cb9b853f54cba041ed9f3b88079e2c9d0)|
 |S7000|[Scoped transfer](https://github.com/eliottcassidy2000/each-problem/commit/b8c0df0f01abce2e3d83a7fb134b05a4232f155e)|
 |S7001|[Scoped transfer](https://github.com/eliottcassidy2000/each-problem/commit/7c7f14db4a23ab6ef473de0d0bc039454806fb94)|
+
+|S7002|[Block-conditioned Collatz budget extremizers](https://github.com/eliottcassidy2000/each-problem/commit/3946496a4f74ce50fceb8672dcd4ae0b1a65c43f)|
+
+|S7003|[Prime-cycle overlap beyond A5](https://github.com/eliottcassidy2000/each-problem/commit/49fed2bc90b30e823add704c9971625da9deb5d1)|
+
+|S7004|[Linear digit sums also need b+1 states](https://github.com/eliottcassidy2000/each-problem/commit/4f8b687873e86f525bd379eacff704e5d3727a66)|
+
+|S7005|[Integral three-switch ledger](https://github.com/eliottcassidy2000/each-problem/commit/7e3c546a1a01e2aff0c59b8a8063bf3e4ef0a522)|
+
+|S7006|[Converse-merged odd-wall necklace census](https://github.com/eliottcassidy2000/each-problem/commit/c92624d32c4d32bd233b762ecf57ba683efbe871)|

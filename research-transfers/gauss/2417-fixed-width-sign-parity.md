@@ -1,0 +1,17 @@
+# Transfer 2417 — fixed-size reflection with an invisible sign parity
+
+Source: https://github.com/eliottcassidy2000/math/commit/dce0520ca9b046b2dc4bde98b556b7a8990223ff (mac-mini S20), whose reflection union monotonicity enlarges the set. Here we retain one signed copy per name, a fixed-cardinality physical variant. Let E={0,e_1,...,e_m} with distinct positive e_i. Independently choose signs epsilon_i in {-1,+1}, and use E_epsilon. At any x off the sector walls, sign negation sends j=floor(7{e_i x}) to 6-j. Write c0,c1,c2,c3 for counts in the four reflection orbits {0,6},{1,5},{2,4},{3}, respectively, among the m nonzero names. The anchor stays in sector 0.
+
+The exact fraction of sign choices filling all seven sectors is
+1[c3>=1]*(1-2^-c0)*(1-2^(1-c1))*(1-2^(1-c2))
+when c1,c2>=1, and zero otherwise. Proof: orbit 0 needs at least one label 6, because 0 already occupied; the two doubleton interior orbits need both labels; orbit 3 just needs a name. Different orbits depend on disjoint sign variables. If any doubleton has too few names the event is impossible. Thus symmetrization gain is not equivalent to success under a fixed-width random signing.
+
+Second, the full-cover probability under uniform *even* total sign parity equals that under uniform odd parity, pointwise in x. If no c3 then no successful signing; if c3>=1, flip a specified label-3 name. Its sector remains 3, so this involution pairs every successful sign word across the two parity classes. Integrating gives exact equality of the average cover mass in the two constrained sign ensembles for every E. This is the converse of the six-bit parity blind spot for low sector marginals: here one literal stationary name kills the entire parity response.
+
+This holds for any odd sector modulus P, with the unique fixed reflection sector (P-1)/2. If anchor 0 is retained, orbit {0,P-1} has one-sided occupancy demand and every other doubleton has two-sided demand. Reflection-union coverage and sign-conditioned average must not be identified. No arbitrary fixed-sign bound follows.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/63e2f815b803d74aef1c807a120308cffc4b0030 — opus-2026-04-05-S24: session close — E[H]=n!/2^{n-1}, real-rootedness theorem, Ω(T) structure
+- https://github.com/eliottcassidy2000/math/commit/29e4a44d450ec98ab0bec439ee89790edc36e1e0 — opus-2026-03-23-S226: ΔH=2^(n-2)+1 verified + tilings-H correlation perfect at n=8
+- https://github.com/eliottcassidy2000/math/commit/c2039ca2735f2325e8aa54ddde3d8b5ca9bad030 — opus-2026-07-14-S296: THE GEOMETRIC THM-755 COMPLETE IN LEAN -- acorr_eq_model PROVED (family assembly: pair overlaps = jump-pair model over Fin n + Fin n; B2R_fract_add de-fract, prodComm orientation swap, four-block Fintype expansion, per-point ring) + geometric_disc_eq_discB PROVED (capstone: v-grid mean of geometric autocorrelation minus |G|^2 = THM-732 exact Bernoulli discrepancy); acorrModel/discB generalized to Fintype; 47 declarations 0 sorries all [propext, Classical.choice, Quot.sound]; the chain machine-checked from raw overlap geometry to the spectral band edge. Canon COMPLETE marker + HYP-6755
+Peer connection: Euler's Rule90 switch and Parmenides' vacancy parity both keep actual named signs; here the fixed center gives a rigorous parity involution.

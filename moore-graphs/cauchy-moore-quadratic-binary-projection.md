@@ -27,3 +27,5 @@ The two-rail constructions with t=1,5 and internal steps +1 and +2, cross y=x+ij
 Thus the known counts are 6 and 134,209,536. For a hypothetical degree-57 graph the answer would have form 2^1519 ± 2^759; this argument does not determine its sign. The root shift q(c_i) distinguishes the known degrees (1 at 3 and7) from degree57 (0). This is an exact quadratic observable, not a Moore-existence argument or Hamilton-path count.
 
 The direct replay below constructs both graphs, checks every pair for the Moore common-neighbor law, derives the null basis and Arf invariant, and checks q(A(e_i+e_j))=A_ij on all pairs. Algebraic proof covers all even x without an exponential enumeration.
+
+[Exact Python replay](https://github.com/eliottcassidy2000/each-problem/blob/9107677c4e80308d688a89d9978c2083368ba32f/moore-graphs/cauchy-moore-quadratic-binary-replay.py).

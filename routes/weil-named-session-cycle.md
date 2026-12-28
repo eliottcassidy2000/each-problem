@@ -1654,3 +1654,10 @@ Next index4955. Scope: finite moment/whole-tail read obstruction, not a lower bo
 - **312/5415 contiguous** · index4957 · Opus Oct5 S9 · [Exact logarithmic first-reset expense exponent](https://github.com/eliottcassidy2000/each-problem/commit/a065d6b1e6c0db35b728acfdf98325d8509aa6c2).
 
 Next index4958. Scope: repeated identical contracting words, admitted family deadlines and own-segment logarithmic expense tail; not full Collatz or inherited expense.
+
+
+- **313/5415 contiguous** · index4958 · Opus Oct6 S14 · [Exact root-mixture law for the backward tree](https://github.com/eliottcassidy2000/each-problem/commit/1e81d30f0bb6acc8fec5195a12331269aac189ed).
+- **314/5415 contiguous** · index4959 · Opus Oct6 S15 · [All-size sphere442 rook packing and coloring](https://github.com/eliottcassidy2000/each-problem/commit/36f36240c58f9ab8fe31d72c067ee209d5054226).
+- **315/5415 contiguous** · index4960 · Opus Oct6 S16 · [Exact semiconvergent cycle exclusion with paired carry](https://github.com/eliottcassidy2000/each-problem/commit/e9bed49f0cab3c6db8ddf286e04d69681ec1adde).
+
+Next index4961. Backward law is averaged; all-size rook result, not queen; cycle exclusion for one named type above cutoff, not global.

@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **39/93**. Next **85**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **40/93**. Next **86**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -90,7 +90,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 82 | 41684 | 42223 | 12258 | [Exact common discriminant and pairing](https://github.com/eliottcassidy2000/each-problem/commit/e8e7d772dc76a11740eacf9a8c28b7961a2c3418) |
 | 83 | 42224 | 42815 | 12465 | [Literal Pell-aliquot mediator sieve](https://github.com/eliottcassidy2000/each-problem/commit/bf14050d4debf4fa09a545c7f80a8c6600b347b1) |
 | 84 | 42816 | 43454 | 12483 | [Two-root Moore pentagon transport](https://github.com/eliottcassidy2000/each-problem/commit/85e1c6c2c12a0cbb3b7e5a96ec9899205246252a) |
-| 85 | 43455 | 44101 | 12480 | pending |
+| 85 | 43455 | 44101 | 12480 | [Rounded eighth-turn attractor](https://github.com/eliottcassidy2000/each-problem/commit/53d972909d33d9beb05e4e4012f510cd21f7cf39) |
 | 86 | 44102 | 44614 | 12430 | pending |
 | 87 | 44615 | 45114 | 12440 | pending |
 | 88 | 45115 | 45715 | 12492 | pending |

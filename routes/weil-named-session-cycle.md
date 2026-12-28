@@ -2035,3 +2035,7 @@ Next index5106. Scope: even pair and odd residual wedge characterize equality on
 - **461/5415 contiguous** · index5106 · Oct29 S103 · [One-hole path-cover holonomy](https://github.com/eliottcassidy2000/each-problem/commit/aa1fcff1cc59f8b19a7130f909c154eec0aeb63a).
 
 Next index5107. Scope: general unique support matching criterion for M_(n−1); single forbidden grammar occurrence gives Smith nullity (n−1)!/3, all remaining factors 1. Not all singular M_2 Smith forms.
+
+- **462/5415 contiguous** · index5107 · Oct29 S104 · [Five exact unpaid queue-return cylinders](https://github.com/eliottcassidy2000/each-problem/commit/284142aa90af48f4ebc6c6092d2d0664b65298f1) and [pressure bound](https://github.com/eliottcassidy2000/each-problem/commit/18fe715371f2a66279ad973ce2733a9f470b6de4).
+
+Next index5108. Scope: complete all-source unpaid first-return language for inherited (3,3) controller, density and O(X^0.441171) all-unpaid long-run bound; no bound for interleaved unpaid/paid reset debt or ordinary convergence.

@@ -914,6 +914,21 @@
         "fixed Hamilton spine triangular metagraph tilings",
         "all-rank symplectic Möbius enumeration"
       ]
+    },
+    {
+      "chunk": 54,
+      "lines": [
+        21601,
+        22000
+      ],
+      "proof": "a1237f47b60e90552a6047c1b29a3fdf33204817",
+      "topics": [
+        "ternary scalar rotation with redirected zero",
+        "reverse ternary histories and Collatz",
+        "Chan–Pak ternary children and seed interval",
+        "one-apex recurrence and two-apex common-height register",
+        "uniform log-two density obstruction for one-apex word orbits"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

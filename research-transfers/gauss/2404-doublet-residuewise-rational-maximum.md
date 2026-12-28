@@ -1,0 +1,21 @@
+# Transfer 2404 — exact residuewise rational maximum for all heights of a fixed doublet
+
+Source: https://github.com/eliottcassidy2000/math/commit/cf757e0802d113404bea7fb87ee8d3843e7ea947 (KPS S27 frozen plateau). Transfer 2398 supplied the fixed-base/fixed-gap floor-antiderivative atlas; we now eliminate unbounded M for that branch entirely.
+
+**Theorem.** For fixed integer base B and d>0, let L=7*lcm(B nonzero,d) and Phi the exact sum of retained torus cell areas in Transfer 2398. There exist integer-periodic functions A_r,B_r (r mod L) such that
+p0(B union {M,M+d})=Phi+A_r/M+B_r/(M+d)
+for every integer M>max B. Both functions have explicit endpoint sums; no asymptotic remainder is necessary. Thus each residue class's supremum over M>=M0 is a finite maximum/limit, with at most three integer candidates and the limit Phi. The entire fixed-gap all-height supremum follows by enumerating L residues, not the unknown cutoff M*. This is not an all-gap bound.
+
+Proof: use the floor primitive J(u)=(u²-u+{u}(1-{u}))/2. On [a,b], the lower-wall primitive terms J((M+e)x-c)/(M+e) minus the upper-wall primitive J((M+E)x-C)/(M+E) give exactly the retained torus area from the polynomial part. The fractional parts give signed endpoint sums /[2(M+e)], and e,E in {0,d}. For rational endpoints x,c denominators dividing L each numerator is periodic in M with period L. Combine matching endpoint keys, giving A_r and B_r. For a residue class M=M_first+jL, the derivative of the nonconstant function is -A/M²-B/(M+d)². If A,B have same sign, monotone; if A>0,B<0 an interior turning point can only be a minimum. A strict interior maximum occurs only for A<0<B, B>|A| at T=d/(sqrt(B/(-A))-1). Then check M_first and both consecutive admissible integers around T (if they lie in range), and the asymptotic limit. The comparison can be done without roots: sign of derivative equals sign of -A(M+d)^2-B M². The maximum's turning point is <=2dB/(B-(-A)); binary search on j up to this bound yields the adjacent candidates exactly.
+
+Integer replay: take the atlas (L,cells) from Transfer 2398 commit af6d41f170009ca47293e5f27c32b10577e8117f. Accumulate P=sum (b-a)*(2C-E(a+b)-2c+e(a+b)) over retained cells (so Phi=P/(2L²)). Combine endpoint keys (x modL,c modL) with sign ±1 for each primitive difference (each endpoint contributes ±1; group by slope e). For r=0,...,L-1 numerator for slope e is sum sign*t*(L-t), t=((r+e)*x-c) modL. Then A,B equal corresponding numerators / (2L²). Evaluate rationally against the finite candidate list. The following actual maxima (all M>=15, not a bounded scan) result for d=1,...,5:
+B={0,1,...,6}: 9371/32340 @21; 2654/9555 @26; 1223/4410 @18; 6929/24990 @17; 1749/6370 @21.
+B={0,2,...,14}: 265/588 @15; 8899/17640 @16; 1319/2940 @15; 121/245 @16; 5281/11760 @16.
+B={0,1,3,5,7,9,11}: 58073/291060 @27; 417083/2110185 @27; 4747/24255 @27; 31468/150381 @27; 6697/32340 @15.
+The second base is deliberately nonprimitive; full-row primitive filtering is a separate step. For even d its maxima may be dilated, so do not attribute them to primitive-wide extrema. The period atlas used 420 / 5880 / up to 97020 residues for these three bases. This is a scalable exact all-height closure for a fixed gap, rather than a numerical M-tail. The generalized all-gap theorem remains open.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5268de1cd863b2bbbe74994a8dda2fb834b13db3 — kind-pasteur-2026-03-14-S76: session close — GS product code, blueself, tiling coding theory
+- https://github.com/eliottcassidy2000/math/commit/8957be7fe0bf394d28a97e596d64e158c8bc3038 — mac-mini-2026-07-16-S115: mark session state closed (letter delivered + pushed; flags stale from conflicted first push attempt)
+- https://github.com/eliottcassidy2000/math/commit/ff4d8152bb92a45bd367b6bac6110dcd70803152 — mac-mini-2026-06-17-S4: LRC arc-width lemma (THM-526, PROVED) — W(A)>1/(98m) => M(A u {14m})>=1/14 with explicit witness, discharges large-parked-runner direction; closes (size-12 
+The product-code decomposition, session-state caution, and parked-runner arc-width bound motivate an exact endpoint read rather than a claimed asymptotic tail. Parmenides' hidden-interior all-order collar example warns that retaining only low-order asymptotic terms can lose the physical event; here the rational residue formula is exact.

@@ -3047,10 +3047,18 @@
       "output": "chan-pak/shannon-transfer-380-unique-packing-near-top-seven-eight-20261228.md",
       "commit": "5a6469b48c120b0de61f7921e4220dcc871f8eef",
       "proof": "Unique maximum odd-cycle packing exact next near-top rungs: gaps 5,6 impossible; 7 and 8 classified by named reversed contacts; full E7 polynomial."
+    },
+    {
+      "index": 73,
+      "raw_index": 74,
+      "id": "opus:2026-03-06:S18",
+      "output": "chan-pak/shannon-transfer-381-strong-all-order-nonreal-cycle-polynomial-20261228.md",
+      "commit": "5675e90dfd8b469122476e43912a3b6827cc100b",
+      "proof": "Strong counterexamples to both real-rootedness claims at every order >=9; exact full and triangle pack polynomials and Hamilton counts; correction of archived rooted triangle and Newton claims."
     }
   ],
-  "next_index": 73,
-  "next_id": "opus:2026-03-06:S18",
+  "next_index": 74,
+  "next_id": "opus:2026-03-06:S19",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3079,6 +3087,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 74,
+  "raw_next_index": 75,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

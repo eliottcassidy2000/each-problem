@@ -113,6 +113,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 55/127: chunk18, lines5349–5738. Read in full. [Degree-eleven joint splitting root observer](https://github.com/eliottcassidy2000/each-problem/commit/5d597ee67f982af93ebf4fc53e37205c88d1c041): simple-root counts 11,5,7,9 encode all four joint Fermat factor types by CRT; degree optimal in disjoint linear/quadratic formal histogram class. Prime root count9, composite≥35, F5 attains35. 31,505 checks. No efficient root-count algorithm or new Fermat exclusion. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798481576844599). Next chunk62, lines22511–22892.
 
+- 56/127: chunk62, lines22511–22892. Read in full. [Compensated prime quartet switches](https://github.com/eliottcassidy2000/each-problem/commit/fbd1377f72d5ff6145638145c7bc3d73ba7e5f0b): rs=h(a+1), odd h forces a=2 and finite divisor bank; odd prime h>3 unique candidate, all even h admissible four-linear-form chart and conditional infinitude under Dickson. 1,591 checks. No Dickson or Chan–Pak proof. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798481781482899). Next chunk30, lines9940–10388.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

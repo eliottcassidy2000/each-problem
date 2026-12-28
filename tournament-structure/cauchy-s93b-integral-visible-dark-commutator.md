@@ -8,7 +8,7 @@ Let n≥3, u=(1,…,1)^T, and W the integral skew matrices. Write x∧y=xy^T−y
 ```
 L/K ≅ (Z/n)^{(n−2)(n−3)/2}.
 ```
-In particular every dark direction is generated rationally by pure visible commutators, yet the integral defect is nontrivial from n=4. The primitive commuting case at n=3 and the first defects Z/4, (Z/5)^3 are exact. This distinguishes real closure from integral generation, and a linear identification from a Lie identification.
+In particular every dark direction is generated rationally by pure visible commutators, yet the integral defect is nontrivial from n=4. The saturated commutator case at n=3 and the first defects Z/4, (Z/5)^3 are exact. This distinguishes real closure from integral generation, and a linear identification from a Lie identification.
 
 ## Proof
 

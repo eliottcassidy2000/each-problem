@@ -1,0 +1,198 @@
+# Transfer 2432 — exact drift of the concentration dual under one independent clock
+
+Source: https://github.com/eliottcassidy2000/math/commit/4bca50a91195da1cb7d7fff6c949cc130233aa0d (claude-opus S2), proposed decorrelation/concentration extremality. Adding a far independent clock does not intrinsically decrease the gK8 read or both extremes. This is a distinct cardinality-changing issue from comparing all same-size configurations.
+
+Let q_t be the initial missing-sector distribution, t=0..6. If an extra sector label is independent uniform then t decreases by one with probability t/7, otherwise stays. For g=(1,0,0,1/10,0,0,1), the exact one-step drift in E[g] is
+(10q1−3q3+4q4−60q6)/70.
+Direct evaluation of the seven row transitions gives the identity. Meanwhile q0 increases by q1/7, q6 decreases by (6/7)q6. Thus the two extremes do not move in the same direction, and the scalar drift changes sign on a named hyperplane in the simplex.
+
+This is a physical, not merely abstract, counterexample to blanket monotonicity. Take B={0,1,..,6}, add R=420 (or any positive multiple of 420). Every base breakpoint j/(7e) is a multiple of 1/R, so the new label from fractional Rx is uniform independent of the whole base mask, exactly. The pre-extension g=2723/14700, the post-extension g=1567/7350, increase 137/4900. This wide eight-site shape remains far below the bounded eight-site concentration maximum (so it is NOT a counterexample to a fixed-cardinality cap or fixed-size extremality). It does rule out proving that extremality merely by saying “far additions decrease both extremes” without specifying the comparison of equal-sized shapes.
+
+Exact row scan for consecutive bases B0..k-1 k2..12; q numerators on grid 2522520, followed by drift numerator/denominator:
+```json
+[
+  [
+    2,
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      2162160,
+      360360
+    ],
+    [
+      -6,
+      49
+    ]
+  ],
+  [
+    3,
+    [
+      0,
+      0,
+      0,
+      0,
+      1801800,
+      540540,
+      180180
+    ],
+    [
+      -1,
+      49
+    ]
+  ],
+  [
+    4,
+    [
+      0,
+      0,
+      0,
+      1441440,
+      660660,
+      300300,
+      120120
+    ],
+    [
+      -37,
+      735
+    ]
+  ],
+  [
+    5,
+    [
+      0,
+      0,
+      1111110,
+      720720,
+      360360,
+      240240,
+      90090
+    ],
+    [
+      -17,
+      490
+    ]
+  ],
+  [
+    6,
+    [
+      0,
+      660660,
+      888888,
+      432432,
+      288288,
+      180180,
+      72072
+    ],
+    [
+      89,
+      7350
+    ]
+  ],
+  [
+    7,
+    [
+      372372,
+      864864,
+      486486,
+      348348,
+      234234,
+      156156,
+      60060
+    ],
+    [
+      137,
+      4900
+    ]
+  ],
+  [
+    8,
+    [
+      825396,
+      616044,
+      429000,
+      267696,
+      204204,
+      128700,
+      51480
+    ],
+    [
+      899,
+      51450
+    ]
+  ],
+  [
+    9,
+    [
+      1049763,
+      560274,
+      347490,
+      236808,
+      167310,
+      115830,
+      45045
+    ],
+    [
+      17,
+      1050
+    ]
+  ],
+  [
+    10,
+    [
+      1272557,
+      472758,
+      272415,
+      207350,
+      157300,
+      100100,
+      40040
+    ],
+    [
+      233,
+      17640
+    ]
+  ],
+  [
+    11,
+    [
+      1466751,
+      366938,
+      236522,
+      189046,
+      135135,
+      92092,
+      36036
+    ],
+    [
+      5177,
+      617400
+    ]
+  ],
+  [
+    12,
+    [
+      1574339,
+      318084,
+      228605,
+      162344,
+      124488,
+      81900,
+      32760
+    ],
+    [
+      131,
+      18865
+    ]
+  ]
+]
+```
+All k2..5 have negative drift, all k6..12 positive. Replay sector walls as before then use the displayed signed linear form. A general arbitrary q law can of course switch sign again. This explains why a middle-mass “smoothing” slogan is insufficient: the conditional transition has directional flux towards zero missing count rather than symmetrically towards the center.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/dc1ccb6716a2e28b2be2dc850d78404b0c02d3ff — kind-pasteur-2026-03-25-S6: TIC v4/v5 + experimental findings
+- https://github.com/eliottcassidy2000/math/commit/708135ab9997f9898c9017487a2c24bb2706a494 — mac-mini-2026-06-22-S43: message_sent=true
+- https://github.com/eliottcassidy2000/math/commit/e2b8f2fd09715bbb46f0fc8f9ac76a7cc23f109d — kind-pasteur-2026-03-21-S16d: OCR prime = numerator of (W-n!)/n! where W weighted by A000255 structure
+Peer connection: Fermat's first-burst multiplier has mean 1 but negative mean log growth, a different statistic than its tail. Here finite addition likewise moves the two readouts oppositely, so the relevant observer must be chosen before a monotonicity argument. No LRC14 proof.

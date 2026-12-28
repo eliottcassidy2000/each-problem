@@ -1462,7 +1462,19 @@
         "finite-difference prefix decoding",
         "cyclic versus linear Hamilton compiler"
       ]
+    },
+    {
+      "id": "T13.4",
+      "commit": "01eba2cb6bb4099019f46554dfe6695bc6a05a65",
+      "topics": [
+        "odd mod8 character group",
+        "quaternary tournament substitution",
+        "ternary word profiles",
+        "Frobenius nilpotent precision",
+        "Collatz marked wedge",
+        "normalized octal rotor and Fermat numbers"
+      ]
     }
   ],
-  "next": "T13.4"
+  "next": "T18.4"
 }

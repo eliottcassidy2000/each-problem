@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1001/7425**. Next expanded **6937**, base 2235 mrb_zero_derivative_7_8_f1_clocks_20261205. Wrap at 7424→0 until 5936.
+Completed **1006/7425**. Next expanded **6942**, base 2240 pollock_additive_cyclotomic_golden_relays_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1070,3 +1070,9 @@ Completed **1001/7425**. Next expanded **6937**, base 2235 mrb_zero_derivative_7
 | 6934 | 2232 | mrb_7_8_bott_phase_ladder_20261205 | [Second-order real bending of MRB zeros](https://github.com/eliottcassidy2000/each-problem/commit/760c1de6dcff8e35f81bb5587ab7d5a9f1b426bd) |
 | 6935 | 2233 | mrb_linear_height_two_prime_clocks_20261205 | [Multi-clock phase variance](https://github.com/eliottcassidy2000/each-problem/commit/268a0996f677e4c190728d2853238288501a90e3) |
 | 6936 | 2234 | mrb_signed_gain_clock_and_positive_hankel_20261205 | [Power-relabeled endpoint Schur bound](https://github.com/eliottcassidy2000/each-problem/commit/60ff46142a494579946848df60b768aa84e6dde6) |
+
+| 6937 | 2235 | mrb_zero_derivative_7_8_f1_clocks_20261205 | [Root-removed endpoint mass constants](https://github.com/eliottcassidy2000/each-problem/commit/231ac648e619b197e17a389402f0bb17a49136df) |
+| 6938 | 2236 | octavian_odd_zeta_2311_wheel_20261205 | [Growing wheel determinant threshold](https://github.com/eliottcassidy2000/each-problem/commit/df7e08a2ca7bed2694d0c713b8948106899e9c39) |
+| 6939 | 2237 | odd_polygon_transport_20261205 | [All squaring polygon counts](https://github.com/eliottcassidy2000/each-problem/commit/e4fbe563c863f2596e1d6209ebbb08ef0734d2d8) |
+| 6940 | 2238 | platonic_f1_fermat_independent_edits_20261205 | [Local-ring support points and nilpotent gap](https://github.com/eliottcassidy2000/each-problem/commit/978dbd757ca62f69e934b9dee1bffb7e64a71514) |
+| 6941 | 2239 | pollock_28_39_zeta7_rational_tail_20261205 | [Closed Jacobi endpoint kernel for every integer zeta s](https://github.com/eliottcassidy2000/each-problem/commit/90ccf28c9dd71d3c8776db251e5f1745a16d8277) |

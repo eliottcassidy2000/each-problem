@@ -1,0 +1,11 @@
+# Transfer 915 — k-nacci marked necklaces and the binary matrix clock
+
+Source: [opus:2026-03-16:S90ap](https://github.com/eliottcassidy2000/math/commit/112f4611f5826e0e5b14c8f00f1243926e087426), THM-227. Let M_k be the companion of f_k(x)=x^k-x^{k-1}-...-1, k≥2, and T_k(n)=tr(M_k^n).
+
+**Theorem.** T_k(n), for n≥1, counts indexed circular binary words with at least one 1 and no cyclic run of k zeros (a word is periodically extended). The number of primitive rotation classes is (1/n) Σ_{d|n} μ(n/d)T_k(d). Over F₂ the companion has exact matrix order k+1, and T_k(n) is odd except when k is even and k+1 divides n. For even k the trace parity has exact period k+1; for odd k it has period 1, although the full matrix still has period k+1.
+
+Proof: use the automaton with states 0,...,k-1 recording the number of preceding zeros. Reading 1 resets to 0 from every state; reading 0 increments unless at k-1. Its adjacency is the companion (in column convention, or transpose in row convention). A closed length-n walk reads a word. A word containing 1 uniquely fixes all states by the last 1, and a word with no 1 cannot close because zeros strictly increase the state. Thus the word count is exact, including n<k. Periodic words of least period d dividing n correspond to primitive indexed words of length d, giving divisor inversion, then divide by d for their rotation classes.
+
+In F₂, f_k=1+x+...+x^k, and (x-1)f_k=x^{k+1}-1. Thus M_k^{k+1}=I. No smaller positive r<k can be a matrix period because the minimal polynomial of a companion has degree k. At r=k, x^k-1 is not f_k, as x has nonzero coefficient for k≥2. Therefore order exactly k+1, even in the inseparable case. Newton's identities give trace 1 mod 2 for 1≤n≤k, and T_k(0)=k. Reduction of n modulo k+1 proves the parity rule. The observed scalar clock can forget the entire matrix period, e.g. k=3: constant odd trace versus a four-step matrix return.
+
+Verification: exact recurrence for 1,972 (k,n) cases, k=2..30 and 1≤n≤4(k+1); independent literal circular-word enumeration for k=2..8,n=1..15 (105 cases). The Mersenne diagonal is therefore a physical forbidden-run threshold, not itself a theorem that these integers are forbidden Hamilton counts. The distinction is analogous to the named orbit constraints in the semilinear orientation census (a06498bbf54e491ad4ba9328c7eba3d05213ef94).

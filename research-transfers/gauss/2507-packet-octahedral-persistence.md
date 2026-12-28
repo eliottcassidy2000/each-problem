@@ -1,0 +1,14 @@
+# Transfer 2507 — the signed packet graph has an octahedral persistence ladder
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49552 (codex S100), continued by the pinned packet kernel https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49503 and https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lrc14_repeated_packet_graph_codex_s101.py. Accept the finite weights as the archived source, and analyze their actual topology before scalar projection.
+
+On vertices {0,2,3,4,5,6} the zero lane a+b=2 mod7 is exactly perfect matching 02,36,45. Therefore the nonzero support is K_{2,2,2}, the octahedral graph: the excluded pairs are its three opposite axes. Its clique complex is the join of three 0-spheres, an integral 2-sphere. This is the exact local geometric analog of the user's degree-2 to degree-3 transition, not an absolute shtuka.
+
+The high (weight8) edges are 23,24,25,34,46,56. They form a pentagon 2-3-4-6-5-2 with chord 24, plus isolated 0. The triangle 234 fills precisely one of the two graph cycles; the remaining induced square 2-4-6-5-2 generates H1=Z. The other connected component is contractible. Low (weight1) edges are 03,04,05,06,26,35: a single connected graph with one triangle 035 and tree attachments, so its clique complex is contractible. There is **no induced odd hole** in either high or low subgraph; the high pentagon is chorded and the low graph has only a triangle. At high threshold the clique complex has reduced β0=1, β1=1; adjoining low edges kills both and creates β2=1; adjoining zero lane edges gives the full 5-simplex and kills β2. All statements integral: collapse the filled high triangle across edge23 to a tree twig plus the square, then collapse the twig; collapse the filled low triangle and remaining tree.
+
+The finite graph has no hidden odd-hole obstruction of the proposed kind. The useful replacement is an exact sphere arising when mixed high/low faces are joined. It places the zero lane in the actual three opposite pairs rather than treating the number 7 as a proof. This remains the support-six packet graph, not ordinary LRC runners.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/d6a68fb9deaaf38564231ae943c1c8f119a3f149 — consecutive eight-block floor: exact strata matter rather than treating a numerical echo as an implication
+- https://github.com/eliottcassidy2000/math/commit/0b5692a0f412a4f75e2951e6a131c4a757be5ff2 — feedback arc set / dual code: graph-vs-cycle-space information survives different quotients
+- https://github.com/eliottcassidy2000/math/commit/4d24c6de9ef581dca8d91055cc7471c294027720 — edge orbit accounting: keep named pair incidences rather than counts

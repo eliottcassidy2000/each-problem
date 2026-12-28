@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **506 = opus:2026-03-16:S90ai**, completed **908/5432**.
+The audit recovery is complete. Current next index **509 = opus:2026-03-16:S90al**, completed **911/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1338,3 +1338,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 906 | 503 | opus:2026-03-16:S90af | [Exact k-nacci partial-bit clock and unit obstruction](../number-theory/nemenyi-906-knacci-bit-clock-asymptotics.md) — db4bfd0314bc6100b067d105bf7187b6617bdad0 |
 | 907 | 504 | opus:2026-03-16:S90ag | [No bounded multiplicative H approximation from spectral and score registers](../tournaments/nemenyi-907-spectral-score-approximation-impossibility.md) — d2be87bb9b8deba75a6798ad8afdf64555f4a10f |
 | 908 | 505 | opus:2026-03-16:S90ah | [Natural-address Farey cactus and critical group](../number-theory/nemenyi-908-cayley-farey-cactus-critical-group.md) — 8626f976556f5057f4460b19673862e2b0363367 |
+| 909 | 506 | opus:2026-03-16:S90ai | [Exact simplicial-core early termination classification](../tournaments/nemenyi-909-simplicial-core-exact-classification.md) — eea88730431c04dbe7d0c32f212543432fdf75e4 |
+| 910 | 507 | opus:2026-03-16:S90aj | [Exact named odd-cycle packing polynomial compiler](../tournaments/nemenyi-910-named-cycle-pack-subset-convolution.md) — 0f156c4182e0f66a1a87ded7d91257bc7821aaae |
+| 911 | 508 | opus:2026-03-16:S90ak | [Complete small-H packing signatures through 23](../tournaments/nemenyi-911-ocf-small-height-complete-signatures.md) — f91475e12532fca83dd547086d9ab062624de4e7 |

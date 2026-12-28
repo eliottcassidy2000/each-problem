@@ -1587,3 +1587,9 @@ Next index4922. Strict forest game only; no external AK exponent proof. Degree-f
 - **279/5415 contiguous** · index4924 · Opus Aug1 S4 · [shifted-monomial exponential-integral transcendence via differential elimination](https://github.com/eliottcassidy2000/each-problem/commit/1370f026aeeae4d22a44b3acec25813f15bcb58c).
 
 Next index4925. Endpoint nonattainment is not a strict infimum gap; termination language complexity is not undecidability; shifted monomial result is not arbitrary polynomial or factorial conjecture closure.
+
+- **280/5415 contiguous** · index4925 · Aug3 dated divisor activation · [multi-root divergence annihilator and free/torsion splitting](https://github.com/eliottcassidy2000/each-problem/commit/a33d1699684c7f9891298d7ccda2bb6b49f001b1).
+- **281/5415 contiguous** · index4926 · octonion Aug24 S6 · [exact octonionic Nijenhuis norm and four-direction defect](https://github.com/eliottcassidy2000/each-problem/commit/6093005be14177e9fb1ef3748024d0360326611d).
+- **282/5415 contiguous** · index4927 · Opus Sep25 S5 · [finite parity-controlled sign-clock occupation and reciprocal bound](https://github.com/eliottcassidy2000/each-problem/commit/f2d4970c4f80a15842460c1c13a2856aed50f45c).
+
+Next index4928. THM-4476 already settles fixed-shift reciprocal summability; extension requires named finite controller and nonrepeating augmented states. No JC2, general S6, or Collatz closure.

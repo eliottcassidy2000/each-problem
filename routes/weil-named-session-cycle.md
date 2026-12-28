@@ -2003,3 +2003,7 @@ Next index5098. Scope: one terminal unbounded scalar read after a joint named pr
 - **453/5415 contiguous** · index5098 · Oct28 S85 · [Optimal chirality-only error-correcting bank](https://github.com/eliottcassidy2000/each-problem/commit/853270b42259da861a1f706f96f7b1514c04cc6b).
 
 Next index5099. Scope: exact lower bound and equality characterization for distinct binary projective reads; no general arithmetic prime bank supply or tournament conjecture.
+
+- **454/5415 contiguous** · index5099 · Oct28 S86 · [Norm-circle Sidon difference and probe obstruction](https://github.com/eliottcassidy2000/each-problem/commit/684c392bf25d2e3a240f59b87093e85180a3048d).
+
+Next index5100. Scope: exact difference carrier and K-line-kernel exclusion for every binary degree m≥3; no unrestricted optimal probe classification.

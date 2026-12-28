@@ -1999,3 +1999,7 @@ Next index5097. Scope: fixed nonnegative excess and bounded divisor count; finit
 - **452/5415 contiguous** · index5097 · Oct28 S84 · [Single joint promotion observer](https://github.com/eliottcassidy2000/each-problem/commit/eb9a7edea07c773769eda636e2f86ddf543f8ba6).
 
 Next index5098. Scope: one terminal unbounded scalar read after a joint named promotion, versus sharp r−1 one-prime read lower bound. No bit-compression or factoring claim.
+
+- **453/5415 contiguous** · index5098 · Oct28 S85 · [Optimal chirality-only error-correcting bank](https://github.com/eliottcassidy2000/each-problem/commit/853270b42259da861a1f706f96f7b1514c04cc6b).
+
+Next index5099. Scope: exact lower bound and equality characterization for distinct binary projective reads; no general arithmetic prime bank supply or tournament conjecture.

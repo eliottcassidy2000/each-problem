@@ -1661,3 +1661,10 @@ Next index4958. Scope: repeated identical contracting words, admitted family dea
 - **315/5415 contiguous** · index4960 · Opus Oct6 S16 · [Exact semiconvergent cycle exclusion with paired carry](https://github.com/eliottcassidy2000/each-problem/commit/e9bed49f0cab3c6db8ddf286e04d69681ec1adde).
 
 Next index4961. Backward law is averaged; all-size rook result, not queen; cycle exclusion for one named type above cutoff, not global.
+
+
+- **316/5415 contiguous** · index4961 · Opus Oct6 S17 · [All-height Heegner 7 ramified torsion clock](https://github.com/eliottcassidy2000/each-problem/commit/cb1d42b37a53df4260d4dfe51a74667772006a81).
+- **317/5415 contiguous** · index4962 · Opus Oct6 S18 · [Odd append clocks have an exact complete automorphism rung](https://github.com/eliottcassidy2000/each-problem/commit/28e6675ab4515a196bacdec90189d6143b3629ee).
+- **318/5415 contiguous** · index4963 · Opus Oct6 S19 · [Coupled exponent streams need no independence for maximal budgets](https://github.com/eliottcassidy2000/each-problem/commit/a11c4bb128e8bab879a6ec7bb572717aa73d7a55).
+
+Next index4964. Scope: one CM curve, odd affine-group family, unconditional marginal debt budget only; not general automorphism tower or recurrence.

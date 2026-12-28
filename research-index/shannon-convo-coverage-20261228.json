@@ -688,9 +688,20 @@
       "path": "chan-pak/shannon-convo79-cyclotomic-dyadic-towers-20261228.md",
       "finding": "Three-bit apex realizes 1+2^i−2^e for equal parity and gap ≥4; three new infinite cyclotomic towers with odd exponent roots 3,5,7 using exact base boards.",
       "status": "proved scoped family; not all counts"
+    },
+    {
+      "chunk": 40,
+      "range": [
+        15967,
+        16481
+      ],
+      "commit": "a576038122fb6b996fafd51797ffe2888ff5d6b2",
+      "path": "tournaments/shannon-convo40-petersen-critical-involution-modules.md",
+      "finding": "The Petersen binary primary module is natural SL2(F4), nonzero classes literally A5 involutions; the quinary module is the three-dimensional deleted permutation quotient, both with explicit named linking forms.",
+      "status": "proved scoped intrinsic action; not Monster realization"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 40
+  "next_chunk": 0
 }

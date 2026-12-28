@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **545 = opus:2026-03-16:S90bw**, completed **947/5432**.
+The audit recovery is complete. Current next index **548 = opus:2026-03-16:S90bz**, completed **950/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1377,3 +1377,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 945 | 542 | opus:2026-03-16:S90bt | [Marked binary covers of every dihedral group](../research/nemenyi-transfer-945-marked-dihedral-double-extensions.md) — 627c42878d584022a9402e2d23d1d6ce123278f4 |
 | 946 | 543 | opus:2026-03-16:S90bu | [Paley seven-site signed Hamilton orbit deck](../research/nemenyi-transfer-946-paley7-signed-hamilton-orbits.md) — cbb1f864621816252f98ebd5e31a24357f46c558 |
 | 947 | 544 | opus:2026-03-16:S90bv | [Prime curvature forces a genus congruence](../research/nemenyi-transfer-947-prime-curvature-map-genus.md) — 1a7d39cd2e4c5c499a2636f38984eb205bb1d203 |
+| 948 | 545 | opus:2026-03-16:S90bw | [Exact generalized Cayley-Farey divisor graph](../research/nemenyi-transfer-948-cayley-farey-divisor-graph.md) — eff1e115632d856ad05ff63abde3e039ccfe890f |
+| 949 | 546 | opus:2026-03-16:S90bx | [Platonic dual incidence Smith and spectral deck](../research/nemenyi-transfer-949-platonic-incidence-integral-deck.md) — 61c7fded4210d9daf8beb012a2e6866dc29c9065 |
+| 950 | 547 | opus:2026-03-16:S90by | [Complete finite prime Chebyshev clock](../research/nemenyi-transfer-950-chebyshev-finite-prime-orbit-deck.md) — 76d851c6e568987c7caed16a49476a7bfd09c2dc |

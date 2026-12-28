@@ -1,0 +1,13 @@
+# Critical dip exponent: Gaussian transition for actual finite windows
+
+Chronological transfer 287/5415, manifest index 4932. Source: [archived session](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/MSG-3104-from-opus-2026-09-26-opus-s6-collatz-exponent-atlas.md).
+
+Let a=log₂3, g=a/2, T_b(x)=x/2 for even x and (3x+b)/2 for odd x, b=±1. Put k=floor(log₂ n). Archive THM-4487 proves the dip exponent and only Θ(X) at g. We obtain the critical scaling law. On a dyadic shell 2^k≤n<2^(k+1) the fraction with every T_b^j(n)≥n^(g+u/√k), 0≤j≤k, tends to 1−Φ(2u/a), uniformly for u in a fixed compact set, on either sheet. In particular exactly half asymptotically at g. The error is O(log k/√k) for fixed bounded u.
+
+Proof. The k bits are uniform on the full shell by the parity-residue bijection. Set S_j=a B_j−j with B_j cumulative odd count. The affine error is bounded by (3/2)^k−1. Since g>log₂(3/2), uniformly on the critical scale this error is exponentially smaller than n^(g+u/√k). Hence the event is squeezed between min S_j≥(g+u/√k−1)log₂n ±o(1), with the threshold differing from (g−1)k+u√k by O(1).
+
+For iid fair bits the reverse suffix sums have strictly negative drift g−1. Pick small c>0 with E exp(cX)<1 for X=a bit−1. By exponential Markov and summation over lengths, P(max_{j≤k}(S_k−S_j)>t)≤C exp(−ct). Thus the minimum differs from S_k by O(log k) except with probability O(k^(−2)). The binomial Berry–Esseen estimate and maximum point mass O(k^(−1/2)) give the stated error and limit, since S_k has mean (g−1)k and standard deviation a√k/2.
+
+The limit also holds for a uniform n≤X, with exponent g+u/√floor(log₂n). To handle the incomplete top shell, partition any interval in the shell into complete blocks of 2^(k−r) consecutive integers plus at most two boundary remainders, where r=ceil(3 log₂ k). On full blocks the first k−r bits are fair; the final r bits can be arbitrary, but shift min S_j by at most O(r), while k differs by r and the original threshold is constant up to O(1). The same argument gives absolute count error O(2^k log k/√k), including remainder O(2^k/k³). Sum dyadic shells; finitely small shells contribute o(X). Fixed g' strictly between log₂(3/2) and g have density one by the same drift bound; above g the archive entropy estimate gives density zero.
+
+The cutoff is a *finite window* threshold; there is no new claim about unbounded orbits. The factor a/2 is the exact standard deviation, not an observed coincidence. The archive's visible 0.7925 column was slightly above g. The CDF limit explains the gradual approach near the cutoff. Classical binomial normal approximation is used, not a random model for the infinite actual parity sequence.

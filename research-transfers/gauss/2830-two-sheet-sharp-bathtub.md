@@ -1,0 +1,8 @@
+# A sharp two-sheet mass bound without Cauchy–Schwarz
+Source: https://github.com/eliottcassidy2000/math/commit/95b2007f4d7a0e034b75ab19088978ace67a897b (S20, HYP-3607).
+
+For threshold h and an odd-speed set O, put A=L_h(O), a=mu(A). On the half-turn quotient z=2t mod1, define N(z)=1_A(t)+1_A(t+1/2) in {0,1,2}. Let p_j be its Haar masses; a=(p1+2p2)/2. An even-speed set E=2P corresponds to a measurable subset B=L_h(P) in quotient, b=mu(B). Then m=L_h(O union E) mass is (1/2) integral_B N. The exact best universal lower bound from just p0,p1,p2,b is
+  m >= [ (b-p0)_+ + (b-p0-p1)_+ ]/2.
+Proof: N=1[N>=1]+1[N=2], each event intersects B by at least its mass plus b minus one. Equality achieved by first filling the zero layer, next the one layer, then the two layer (nonatomic Haar); thus no stronger bound can follow from these marginal masses for arbitrary measurable B. Physical B from integer speeds is an additional restriction.
+
+For one odd speed at h<=1/4 the two forbidden sheets are disjoint: p0=0, p1=4h, p2=1−4h. Consequently rho=m/(ab) >= max(1/2,1−2h/b)/(1−2h). For h=1/14 and any even-tail, this guarantees at least 7/12 whenever b>0. If the tail has l<=6 speeds then b>=1−l/7 by union bound, and for l<=4 sharpen to (7/6)(1−1/(7−l)); for l5,6 use 7/12. No hypothesis about actual height or correlation of tail beyond its cardinal is used. More generally, the exact data required to avoid zero mass at a level are b>p0; the apex Gram alone cannot imply this inequality, as transfer 2827 shows. This cleanly replaces a potentially negative CS bound by the optimal three-level scalar bound, and explains exactly which additional physical inequality a genuine LRC proof still needs.

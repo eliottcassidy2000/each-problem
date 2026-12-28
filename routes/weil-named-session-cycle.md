@@ -1745,3 +1745,10 @@ Next index4994. Scope: finite entry deadline, mixed-characteristic clock counter
 - **351/5415 contiguous** · index4996 · Oct20 dated geometric arithmetic · [Observable product arity equals code radius](https://github.com/eliottcassidy2000/each-problem/commit/d6e43adb09e3ab076dd7d5fbae0ff8021fad10ca).
 
 Next index4997. Scope: exact primitive-word local signatures, fixed-degree primary observer recovery, joint-law product radius; no rational-cycle exclusion for unbounded denominators or Collatz completeness claim.
+
+
+- **352/5415 contiguous** · index4997 · Oct20 dated merged metagraph constraints · [Pure-blue destination score collision](https://github.com/eliottcassidy2000/each-problem/commit/e82fc6f7a8f5aa50e7004e324e9e3a35d4fe9dff).
+- **353/5415 contiguous** · index4998 · Oct20 dated prime-power bijections · [Tripartite super-square-root Hall witness growth](https://github.com/eliottcassidy2000/each-problem/commit/8a1132e0c745bf762d5042ce24e6770df9ced32e).
+- **354/5415 contiguous** · index4999 · Oct20 dated tournament-even bijections · [Sign-aware multipartite and cluster color formulas](https://github.com/eliottcassidy2000/each-problem/commit/d44b74675645c32117a0588b46a350fa7d1a7742).
+
+Next index5000. Scope: exact parent score ambiguity, stronger selected-subsequence Hall lower exponent, rooted repair counts; no complete metagraph realization or natural unlabelled bijection.

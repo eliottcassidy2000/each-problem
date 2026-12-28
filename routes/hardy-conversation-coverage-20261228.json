@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 13,
+  "next_chunk": 14,
   "completed": [
     {
       "chunk": 66,
@@ -395,6 +395,15 @@
       ],
       "commit": "9981b60e62119973ff76cfb7f402d102c84cb6d2",
       "topic": "all-arity characteristic-two projective subset Moore cardinality obstruction"
+    },
+    {
+      "chunk": 13,
+      "lines": [
+        6001,
+        6500
+      ],
+      "commit": "b434383a235f53fab9b249339dc1be6bdf6f7d66",
+      "topic": "all-dimensional optimal projective Gassmann transport, binary Smith ladder, two commuting subgroup marks"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

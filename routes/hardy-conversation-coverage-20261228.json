@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 76,
+  "next_chunk": 77,
   "completed": [
     {
       "chunk": 66,
@@ -98,6 +98,15 @@
       ],
       "commit": "1f09f9a34c72c1080fea939ccbdc49553399ab83",
       "topic": "all-dimensional signed cocycle deletion-deck distance and marked root-bank tariff"
+    },
+    {
+      "chunk": 76,
+      "lines": [
+        37501,
+        38000
+      ],
+      "commit": "5a07379a0be843abe51c126f318c8fd2c46363c6",
+      "topic": "Cayley two-root relative switching transport and exact Hamilton address cut boundary"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

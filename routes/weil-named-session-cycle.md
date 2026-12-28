@@ -1387,3 +1387,9 @@ Direct supplements: [elementary finite motif-bank Collatz escape](https://github
 Direct supplement: [exact three-charge equal-period moment ideal](https://github.com/eliottcassidy2000/each-problem/commit/abbe2954faa5481707b5d404a831367cc0b43167). Next index4826 from frozen manifest; S241 is absent from this exact stable-ID sequence, not silently skipped. No claim of new GMC classification or unrestricted Collatz proof.
 
 Direct supplements: [characteristic-p root-product Frobenius defect](https://github.com/eliottcassidy2000/each-problem/commit/a9e9f649b891a8cf70d2d3fbc4245d090997a16d); [fixed-size central-factorial lattice and all-prime asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/a44d32e7cae4b0e5b0f6900d8644e11dd253f8c1). Contiguous cursor remains 180/5415; next index4826.
+
+- **181/5415 contiguous** · index4826 · death-star July22 S104 · [arithmetic face interior saturation](https://github.com/eliottcassidy2000/each-problem/commit/8b32ddedc3be7ca321e7f85c421b7cefe85fa628).
+- **182/5415 contiguous** · index4827 · death-star July22 S105 · [finite Pareto reference board and replay](https://github.com/eliottcassidy2000/each-problem/commit/eaf697c4e0ce442e4b8177e8464bc0aa5d3dcc70).
+- **183/5415 contiguous** · index4828 · death-star July22 S106 · [bounded off-face defect compiler](https://github.com/eliottcassidy2000/each-problem/commit/3b7de5d014917f7f8b2cdaca7922a882cb04164f).
+
+Direct supplement: [exact half-open signed stationary grid cover and 55-grid free/pinned census](https://github.com/eliottcassidy2000/each-problem/commit/0603b4fc9138db1f58e18f7f13bc2f48dc9c126e). Next index4829 from frozen manifest. No unrestricted LRC or general complex cancellation proof.

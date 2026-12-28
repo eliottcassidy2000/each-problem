@@ -51,3 +51,18 @@ Z_G(z)=Σ_(C⊆V(G)) z^(rank Adj(G[C])) ∏_(i∈C)L_1(n_i;z) ∏_(i∉C)L_0(n_i
 This is the ordinary induced-subgraph rank enumerator with site-dependent weights (equivalently a weighted interlace-polynomial evaluation). It is an exact two-state elimination of every entire internal shore, retaining just its local rank and the actual all-ones image flag. An arbitrary hierarchical uniform-contact construction may therefore be reduced at successive scales without making an unjustified scalar-rank approximation: the contact image flag is part of the required state.
 
 A particularly sharp check is a skeleton path whose active set C splits into contiguous runs of lengths L_j: rank Adj(G[C])=Σ_j (L_j−[L_j odd]), by the path recurrence. For a complete skeleton this collapses to |C|−[|C| odd]. The path versus complete skeleton thus retains different named active-site geometry despite identical shore data.
+
+
+## Exact inherited contact flag: the two-state reduction is compositional
+
+For the same block matrix S and global all-ones vector u, define ε(S)=1[u not in im S]. Then
+
+**ε(S)=1[1_C not in im Adj(G[C])].**
+
+Proof: maintain the contact functional u under the previous congruences. In an inactive-shore shear, each external basis vector gets a copy of x_i with u_i^T x_i=0, so its contact value does not change. The split inactive block's own contact vector lies in its image by definition. In an active shore, the radical vector z_i has contact value one, and all complementary basis vectors have contact value zero. The residual contact functional is therefore literally the vector 1_C on the surviving skeleton directions. Under congruence, membership of the transformed contact vector in the transformed image is equivalent to original membership. Hence the displayed flag equation.
+
+This proves hierarchical uniform-contact gluing needs ONLY the pair (rank, ε) of each child, with no other boundary data. The rank polynomial from the previous section can be made bivariate by multiplying each subset term by y^{1[1_C not in im Adj(G[C])]}, retaining the inherited flag for use at the next level.
+
+For a complete skeleton the inherited flag is c mod2. For a path skeleton the active induced graph is a union of paths. On an even-length run its adjacency is nonsingular; on an odd-length run L its kernel is spanned by the vector 1 on odd-numbered positions and 0 on even-numbered positions. Its inner product with 1 is (L+1)/2 mod2. Thus the parent flag is 1 precisely when SOME active run has L≡1 mod4. This is an exact mod-four memory on top of the mod-two rank: an active run of length 1 and one of length 3 both have one null direction, but only the former obstructs the all-ones external contact.
+
+The second flag is therefore indispensable for recursively gluing the first rank. This is a binary form result, not topological Bott periodicity itself.

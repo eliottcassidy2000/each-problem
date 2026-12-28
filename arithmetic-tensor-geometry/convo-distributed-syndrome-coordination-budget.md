@@ -1,6 +1,6 @@
 # Exact bottom-up coordination cost for a distributed switching or arithmetic syndrome
 
-Corpus C120, full final range 47601–47916 of convo.md (digest 1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674). The range distinguishes d independent arrangement bits from an exponential search; it also introduces coordinated activation and fast/slow strategy clocks. We make the information budget exact in a finite distributed model: the communication depends on the actual partition of the constraints, not only on total dimension. There is no assertion about a psychological hierarchy.
+Corpus C120, full final range 47601–47917 (the source has 47,916 newline separators, and its final line has no trailing newline) of convo.md (digest 1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674). The range distinguishes d independent arrangement bits from an exponential search; it also introduces coordinated activation and fast/slow strategy clocks. We make the information budget exact in a finite distributed model: the communication depends on the actual partition of the constraints, not only on total dimension. There is no assertion about a psychological hierarchy.
 
 ## General finite abelian syndrome
 

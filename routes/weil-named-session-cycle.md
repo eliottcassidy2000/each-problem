@@ -2043,3 +2043,7 @@ Next index5108. Scope: complete all-source unpaid first-return language for inhe
 - **463/5415 contiguous** · index5108 · Oct29 S105 · [Gaussian-window tournament refresh cutoff](https://github.com/eliottcassidy2000/each-problem/commit/2ba0aa2e02842a2915d51d14b8c0176942817323).
 
 Next index5109. Scope: worst-start labeled and class total-variation profile for actual vertex refresh; transitive founder lower bound, uniform labeled conditional upper bound. Not native-only metagraph mixing.
+
+- **464/5415 contiguous** · index5109 · Oct29 S106 · [Sharp unrestricted reverse width eleven](https://github.com/eliottcassidy2000/each-problem/commit/1bb77a8335e4e9e3d4e54f1acef73aa9e76e9538) and [native-clock uniqueness](https://github.com/eliottcassidy2000/each-problem/commit/5e75335f9c9fbfc8ff1b168758a42fa8f653f2a0).
+
+Next index5110. Scope: exact five-unpaid-return reverse forest on every positive shifted endpoint, no 81 restriction; fixed endpoint and native clocks give one source/word. No forward escape or global reset payment.

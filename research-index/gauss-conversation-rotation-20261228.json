@@ -1256,7 +1256,25 @@
         "composite cube-zero correction",
         "tetrahedral sum"
       ]
+    },
+    {
+      "id": "T34.2",
+      "commit": "9588486dfed8c4b3030c0b048a9e8bdf8ab3a92f",
+      "topics": [
+        "Zsigmondy quantitative condition",
+        "Fermat polygon constructibility",
+        "Gauss circle jumps",
+        "Gaussian Eisenstein prime classes",
+        "binary norm-bank obstruction",
+        "ternary universal odd form",
+        "Chan-Pak atoms",
+        "Moore degree axes",
+        "pentagonal holonomy",
+        "Pythagorean root merger",
+        "63/64 and mediator20",
+        "Schanuel and four exponentials"
+      ]
     }
   ],
-  "next": "T34.2"
+  "next": "T28.3"
 }

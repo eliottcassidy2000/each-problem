@@ -179,6 +179,20 @@
         "perfect-matching incidence",
         "mixing and rank"
       ]
+    },
+    {
+      "chunk": 18,
+      "lines": [
+        7201,
+        7600
+      ],
+      "proof": "11b22c2472e9bbb5699324302c3cfd36b16a23a8",
+      "topics": [
+        "Petersen tree factorization",
+        "S4 equivariance",
+        "critical group",
+        "Fano and divisor marks"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

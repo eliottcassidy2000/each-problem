@@ -663,6 +663,19 @@
         "equivariant integral index",
         "stacked Smith repair"
       ]
+    },
+    {
+      "chunk": 29,
+      "lines": [
+        11601,
+        12000
+      ],
+      "proof": "8549c41ed9f24652c25652896d74036a3531d7f2",
+      "topics": [
+        "four-state hierarchical tournaments",
+        "canonical module recovery",
+        "unlabeled stabilizer and converse recursion"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -1441,3 +1441,9 @@ Direct supplement [joint Gaussian law for fixed trees and unicycles](https://git
 - **207/5415 contiguous** · index4852 · mac-mini July22 S167 · [discriminant valuation audit](https://github.com/eliottcassidy2000/each-problem/commit/9c59cba2f182feed9f66a164e849f07c56823c72).
 
 Direct supplement: [disconnected signed Walsh motifs converge to Wick products](https://github.com/eliottcassidy2000/each-problem/commit/b2a2ca93edd26c73b0e944ed5668328b6c761ed8). Next index4853. No new GMC2 closure or growing-motif uniform theorem.
+
+- **208/5415 contiguous** · index4853 · kind-pasteur July23 S129 · [short rational artanh surplus certificate](https://github.com/eliottcassidy2000/each-problem/commit/820d63d92e2cdb940a5433da5e28288744eb9442).
+- **209/5415 contiguous** · index4854 · kind-pasteur July23 S130 · [safe shifted-log measure certificate](https://github.com/eliottcassidy2000/each-problem/commit/94798bc6b099d05462eeae633eeaf7a145e37b59).
+- **210/5415 contiguous** · index4855 · kind-pasteur July23 S131 · [explicit softmax runner error](https://github.com/eliottcassidy2000/each-problem/commit/37e87e10dbe258927aa4e4341dd8be66ebea94b0).
+
+Direct supplement [two simultaneous literal sign-bank covariance steering](https://github.com/eliottcassidy2000/each-problem/commit/d5ec8d5126447c4960db8a2a0840badda3a6a96b). Next index4856. No unrestricted LRC proof or classification of all pair sign laws.

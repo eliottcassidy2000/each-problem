@@ -1,0 +1,17 @@
+# Transfer 2533 — low relation-depth sets have an exact sparse leading count
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50931 (S80). The archived depth-two obstruction census was bounded; this is an exact height-asymptotic theorem for the low-peel carrier, not an assertion that high-depth rows satisfy the conjectured cap.
+
+Fix k,d,L positive integers with d≥1, k−2d≥2 and m=k−d≥2. Count anchored k-element integer sets E⊂[0,X] containing 0 whose deletion of at most d sites leaves an m-element subset B with affine-normalized span≤L. More deletions are allowed if the retained subset is larger: the statement is equivalently existence of an m-element core (remove extra sites, normalization cannot increase span). Let ℐ be all m-element normalized core shapes C⊂[0,L], min0,gcd1, D_C=max C. Every core is uniquely a+gC with a≥0,g≥1 and a+g D_C≤X.
+
+For a core containing0 (a=0), the number of pairs (core,E) per shape is floor(X/D_C)·C(X−m+1,d), asymptotic X^(d+1)/(d!D_C). For a core not containing0 (a≥1), there are X²/(2D_C)+O(X) translates/dilations, and E has 0 plus d−1 remaining free extra sites, giving X^(d+1)/(2(d−1)!D_C)+O(X^d). Thus total leading coefficient is
+K=(1/d!+1/[2(d−1)!])Σ_{C∈ℐ}1/D_C.
+
+Overcount from multiple possible cores is O(X^d): two cores share at least k−2d≥2 sites. Given two distinct common physical sites plus their positions in the second normalized shape, the second affine grid is uniquely determined, so each first core has only O_{k,L}(1) candidate second grids. A genuinely different second core must include at least one extra point of E. If it includes a nonzero extra, that point lies in one of finitely many positions determined by the first core, removing one free choice. If its only extra is the anchored point0, the first core omits0 and the second contains it; compatibility of the two shared sites with their fixed normalized positions forces a to be a fixed rational multiple of g. That removes one of the two free core parameters. Hence the same leading count holds for distinct E.
+
+Primitivity costs exactly 1/ζ(d+1) in the leading constant: affine-normalized core span and anchoring are invariant under positive dilation, so Möbius inversion over gcd gives N_prim(X)=K X^(d+1)/ζ(d+1)+O(X^d log X) for d≥1. For k12,d2,L14, D=9..14, every m10 shape is primitive since a nontrivial gcd would give at most8 points. Sum 1/D over shapes equals Σ_{D=9}^{14} C(D−1,8)/D=26821147/180180; factor (1/2!+1/2)=1. Thus primitive depth≤2 anchored 12-sets have asymptotic (26821147/[180180 ζ(3)]) X³, relative to all anchored 12-sets of order X^11. They have density zero with a sharp count, yet density zero alone cannot certify an extremal LRC inequality. The result parallels the peer's fixed-H cap polynomial count: finite normalized core plus spectator choices, with distinct carriers rather than duplicated descriptions.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/b499bdc3bebc850e32323c852388060536585e97 — regular base path: structural restrictions change order counting
+- https://github.com/eliottcassidy2000/math/commit/f5ea6d198eb904a842eaeceb80b94d3b30341423 — mixed-frame trace: a shared core imposes constraints invisible to global averages
+- https://github.com/eliottcassidy2000/math/commit/5da38a56943d80d1c857ea32cfd8a884c6ab2b36 — streaming cycle sieve: retain the small witness before pooling the larger ambient set

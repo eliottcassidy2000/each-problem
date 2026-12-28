@@ -516,6 +516,19 @@
         "minimal integral index",
         "ramified rank via Lucas monomials"
       ]
+    },
+    {
+      "chunk": 42,
+      "lines": [
+        16801,
+        17200
+      ],
+      "proof": "9fe82f5e0633f3f8305896a9ad30a86e46a6a0be",
+      "topics": [
+        "consecutive Mersenne no-drop mergers",
+        "affine suffix intercept",
+        "shortest four-grade word"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

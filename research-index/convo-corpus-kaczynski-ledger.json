@@ -716,6 +716,20 @@
         "tetrahedral parity",
         "three-missing rail cyclotomic gates"
       ]
+    },
+    {
+      "chunk": 112,
+      "lines": [
+        44801,
+        45200
+      ],
+      "proof": "ba85c1cef498326ee904effb92361f4d27618528",
+      "topics": [
+        "relative phase winding lattice",
+        "binary perspective switches",
+        "marked collision lattice",
+        "three-missing rail finite prime cutoff and third gate"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

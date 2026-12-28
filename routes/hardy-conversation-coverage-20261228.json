@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 85,
+  "next_chunk": 86,
   "completed": [
     {
       "chunk": 66,
@@ -179,6 +179,15 @@
       ],
       "commit": "d2494bc577d24a6e03b64e7cda29740e26159fdb",
       "topic": "tree Perron root walk and exact physically repaired square-sum forest optimal contraction bank"
+    },
+    {
+      "chunk": 85,
+      "lines": [
+        42001,
+        42500
+      ],
+      "commit": "bf7f91b3518c7d25e1d351d3c280020d0f0f18c1",
+      "topic": "sharp omitted-HCN superior-envelope regret and finite two-prime phase tie packets"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

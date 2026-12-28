@@ -1411,3 +1411,9 @@ Direct supplements: [signed complementary pair cage including uniform extreme-pa
 - **192/5415 contiguous** · index4837 · death-star July22 S115 · [mixed constant-term jets](https://github.com/eliottcassidy2000/each-problem/commit/087748944e183f44c8704611dee4cc6fecb64996).
 
 Next index4838 from frozen manifest. Historical GMC2 closure not claimed anew.
+
+- **193/5415 contiguous** · index4838 · death-star July22 S116 · [all-charge logarithm projection](https://github.com/eliottcassidy2000/each-problem/commit/7723839f0d13fb85349d512622a24f2b26187fa2).
+- **194/5415 contiguous** · index4839 · kind-pasteur July22 S128c146 · [three-term exact resultant and nonconsecutive test](https://github.com/eliottcassidy2000/each-problem/commit/76e5ca5bff6146b57e12a43582beaba112f3892e).
+- **195/5415 contiguous** · index4840 · kind-pasteur July22 S128c147 · [valued initial-face CT separation](https://github.com/eliottcassidy2000/each-problem/commit/2ec1372bce3ccae3590d8873ba188973e4b06975).
+
+Direct supplement: [9/8 rail exact additive energy and 3-AP rigidity](https://github.com/eliottcassidy2000/each-problem/commit/70f9da0bfe7837e4dbcde3b32daa6bbdb90452f9). Next index4841 from frozen manifest. No ordinary Collatz conclusion.

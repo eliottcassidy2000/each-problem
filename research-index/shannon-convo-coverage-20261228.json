@@ -699,9 +699,20 @@
       "path": "tournaments/shannon-convo40-petersen-critical-involution-modules.md",
       "finding": "The Petersen binary primary module is natural SL2(F4), nonzero classes literally A5 involutions; the quinary module is the three-dimensional deleted permutation quotient, both with explicit named linking forms.",
       "status": "proved scoped intrinsic action; not Monster realization"
+    },
+    {
+      "chunk": 0,
+      "range": [
+        1,
+        203
+      ],
+      "commit": "9b820cba26b1e31ac2a6f1c73a342be1531d1fec",
+      "path": "collatz/shannon-convo0-lag-antipolarity-descent.md",
+      "finding": "Exact lag-shift kernel multiplicity, signed pair defect first-hit certificate, and all-lag antipolar final descent excluding nontrivial integral repeated antipolar tapes.",
+      "status": "proved scoped; not universal convergence"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 0
+  "next_chunk": 101
 }

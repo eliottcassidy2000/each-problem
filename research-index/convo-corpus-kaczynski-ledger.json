@@ -503,6 +503,19 @@
         "optimal 13 universal error bank",
         "product cut code distances"
       ]
+    },
+    {
+      "chunk": 15,
+      "lines": [
+        6001,
+        6400
+      ],
+      "proof": "87f64f08ffb20d14c6102be8372cc3266bcd9217",
+      "topics": [
+        "projective Gassmann equivalence",
+        "minimal integral index",
+        "ramified rank via Lucas monomials"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

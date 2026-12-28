@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 79,
+  "next_chunk": 80,
   "completed": [
     {
       "chunk": 66,
@@ -125,6 +125,15 @@
       ],
       "commit": "af426536e1b9ce4c642ff116d2ec4c626d481bd9",
       "topic": "exact marked-root Smith transport common quotient, nonsplitting and projection scaling tariff"
+    },
+    {
+      "chunk": 79,
+      "lines": [
+        39001,
+        39500
+      ],
+      "commit": "0222751b5e2eb33b80300b0073990a019b76d7e5",
+      "topic": "equivariant trace quotient, regular-group fixed characters and cyclic modular Jordan layers"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2558,
+  "next_index": 2559,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3918,6 +3918,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s13-blue-to-pair-subset-transfer.md",
           "commit": "57f5430f7eac88e5ac5d5959a92b74686404c354",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2558,
+      "id": "klein:2026-06-29:S14",
+      "source": "fc26a1788392aaa9aba97266186cd457b1794d6d",
+      "output": "lonely-runner/erdos-named-02558-klein-s14-exhaustive-two-bank-floor.md",
+      "commit": "6c23a2611420c02e0f75e3e2206cb25800963b81",
+      "proof": "Complete bounded two-bank floor across 9,657,674 exact comparisons; source prefix floor verified on 8,177; first cardinality failure of 3/pi² at 11.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/fixed-fiber-ledger/erdos-two-bank-superset-floor.md",
+          "commit": "89d09e2362cde48833c17e279af1a0008058aaf4",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-klein-s14-bounded-two-bank-closure.md",
+          "commit": "c5503da0ea8a497916ecd66f668141096cd776ab",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s14-safe-mask-zeta-census.md",
+          "commit": "7669b8ac23b8aee775f43586947d52f422dd1ca6",
           "verified": true
         }
       ]

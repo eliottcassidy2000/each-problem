@@ -529,6 +529,19 @@
         "affine suffix intercept",
         "shortest four-grade word"
       ]
+    },
+    {
+      "chunk": 25,
+      "lines": [
+        10001,
+        10400
+      ],
+      "proof": "ae2f6f24d505cdf67ce610f238cfa297d682a8d2",
+      "topics": [
+        "primitive square-sum graph",
+        "star asymptotic Euler factors",
+        "negative endpoint arithmetic covariance"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

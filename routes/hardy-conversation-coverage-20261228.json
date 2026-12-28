@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 89,
+  "next_chunk": 90,
   "completed": [
     {
       "chunk": 66,
@@ -215,6 +215,15 @@
       ],
       "commit": "4cb1bfb61ac90d98140252ab3afe9290eb3c26bd",
       "topic": "sharp Berggren outer-return Lipschitz factor by run counts, exact parabolic cylinder diameter"
+    },
+    {
+      "chunk": 89,
+      "lines": [
+        44001,
+        44500
+      ],
+      "commit": "c7d27ddc4291f849885b947ea70364d609a3e819",
+      "topic": "exact tetrahedral local pushforward densities at 2 and 3, all summand counts"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

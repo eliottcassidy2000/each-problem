@@ -1,0 +1,19 @@
+# Transfer 938 — the actual Platonic orientation symmetry census
+
+Source [opus:2026-03-16:S90bm](https://github.com/eliottcassidy2000/math/commit/0a6ab552daf14e951717794c33a498f2b9d55ebd) likens the five Platonic solids to tournaments. Instead orient only the physical edges, marking all vertices. The full rotation group has order 12 (tetrahedron), 24 (cube/octahedron) or60 (dodecahedron/icosahedron). 
+
+**Theorem.** The maximum rotation-group stabilizer size of an edge orientation, and the exact number of named orientations attaining it, are:
+ tetrahedron: 3, 16;
+ cube or octahedron: 12, 2 each;
+ dodecahedron or icosahedron: 5, 384 each.
+Thus the all-pairs tetrahedron is only one of five physical edge-orientation problems, with a different literal symmetry profile from the others.
+
+Proof. A subgroup K of the rotation group preserves some edge orientation iff no element of K exchanges the endpoints of any edge. Necessity is immediate. Sufficiency: choose one orientation in each K-orbit of undirected edges and transport by K; absence of an endpoint swap makes this well-defined. The full rotation groups are edge-transitive and have order exactly twice the edge count, so each edge stabilizer has order2, whose nonidentity element is the half-turn about the corresponding opposite-edge axis, exchanging endpoints. An admissible K therefore acts freely on undirected edges and has exactly 2^{|E|/|K|} invariant named orientations.
+
+For the tetrahedron, each rotation involution is an edge-axis half-turn, and every odd-order subgroup of A4 has order≤3. There are four C3 subgroups (the four vertex axes). Each fixes 2^{6/3}=4 orientations; two different C3 subgroups cannot fix the same orientation since their generated subgroup would have order larger than3. Hence 16.
+
+For cube/octahedron, their common rotation group is S4 on the four body diagonals of the cube. The edge-axis rotations are the six transpositions in this action, while the three face-axis half-turns are double transpositions. This can be checked on the cube's ±1 coordinate vertices: an edge-axis 180-degree rotation swaps two coordinates and negates the third, fixes two body-diagonal axes and exchanges the other two; a coordinate-axis half-turn swaps two pairs of diagonals. Duality preserves the edge axes for the octahedron. Thus A4 avoids all forbidden transpositions and preserves orientations. No subgroup of order>12 is proper in S4 (Lagrange); full S4 fails. The subgroup of index two is uniquely A4 (the sign kernel); it fixes 2^{12/12}=2 orientations. 
+
+For dodecahedron/icosahedron the rotational group is A5 and all involutions are edge-axis half-turns (one conjugacy class of size15). An admissible subgroup therefore has odd order by Cauchy. Its order divides60, so the only possibility larger than5 would be15. But an order15 subgroup would have a normal C5 Sylow subgroup, and a Sylow C3 acts trivially on it since Aut(C5) has order4; hence it contains an element of order15. Such an element does not exist in A5's permutation cycle types. Thus the maximum is5, with six C5 subgroups (24 5-cycles divided by four nonidentity generators). Each fixes 2^{30/5}=64 orientations; no orientation can belong to two distinct C5 fixed sets, by maximality. Total384 each.
+
+This holds for rotation groups and labeled physical edge orientations only, not arbitrary graph automorphisms, signed actions, or orientations of every pair in the non-tetrahedral cases. In the tetrahedron the result agrees with the familiar 3-cycle plus singleton tournament structures. No connection to a proof of five Fermat primes is implied.

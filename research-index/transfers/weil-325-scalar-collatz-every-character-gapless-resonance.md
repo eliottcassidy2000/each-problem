@@ -1,0 +1,9 @@
+# Every step-count character has arbitrarily slow scalar modes
+
+Chronological receipt 325/5415; manifest index 4970. [Source session](https://github.com/eliottcassidy2000/math/commit/2e6d7c5940e4a31e67ed87e3cc25db6c5ddd5b32).
+
+The audited S26 scalar transfer model has near-resonance equation e^(-w)+exp(2 pi i epsilon)e^((theta-1)w)=2, where theta=log2(3), epsilon=(Q theta-P)/m, Q=alpha mod m, P=-beta mod m. The continued root has negative real part of order epsilon² for small nonzero epsilon. This does not assert actual integer amplitudes. Here is an all-character quantitative construction of arbitrarily slow scalar modes.
+
+Let (q_j,p_j),(q_(j-1),p_(j-1)) be adjacent continued-fraction convergent vectors for theta, with determinant ±1. Reduce modulo m: they remain a basis. Choose coefficients u_j in [m,2m-1] and v_j in [0,m-1] so that their linear combination (Q_j,P_j) is (alpha,-beta) mod m. Then m q_j <= Q_j <3m q_j (for j sufficiently large) and |Q_j theta-P_j| <= (2m-1)/q_(j+1)+(m-1)/q_j <3m/q_j. Hence epsilon tends to zero and is O_m(1/Q_j). In fact no condition of primitive pair is needed in the scalar equation. The Q_j are unbounded and an increasing subsequence supplies distinct nominal frequencies Q_j/m.
+
+By the implicit function theorem at epsilon=0, derivative theta-2 is nonzero, and the real part of the analytic branch is -(4 pi²/(2-theta)^3)epsilon²+O(epsilon^4), because conjugation sends epsilon to -epsilon and the real part is even. Thus the real damping is nonzero but O_m(Q_j^-2), and the lifetimes in octave scale are at least of order Q_j². There is no uniform negative-real-part gap in the scalar model for ANY character, even the three nontrivial parities. This resolves an arithmetic availability question, not whether the actual mean function has the model's slow modes, whether amplitudes vanish, or the open 3-adic closure.

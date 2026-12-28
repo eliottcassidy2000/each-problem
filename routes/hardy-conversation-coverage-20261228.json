@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 84,
+  "next_chunk": 85,
   "completed": [
     {
       "chunk": 66,
@@ -170,6 +170,15 @@
       ],
       "commit": "76625e64b316333c03423c13271737096b708b5a",
       "topic": "matching-sign arbitrary measurement graph dimension and all optimal one-erasure banks"
+    },
+    {
+      "chunk": 84,
+      "lines": [
+        41501,
+        42000
+      ],
+      "commit": "d2494bc577d24a6e03b64e7cda29740e26159fdb",
+      "topic": "tree Perron root walk and exact physically repaired square-sum forest optimal contraction bank"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

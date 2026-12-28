@@ -1114,7 +1114,22 @@
         "Fermat-prime criterion limits",
         "4q/q/4q and −29/16 themes"
       ]
+    },
+    {
+      "id": "T20.2",
+      "commit": "6b2a9b7a9ef2efe57430e3bf660165c9496f5f99",
+      "topics": [
+        "floor defect 15/17",
+        "Moore spectral parameter",
+        "constructible polygon gaps",
+        "Fermat-prime chain",
+        "AM/GM triangular numbers",
+        "Heron Pell consecutive triangles",
+        "Catalan 8/9/23",
+        "one-apex triangle seam flip",
+        "conditional Chan-Pak floor projection"
+      ]
     }
   ],
-  "next": "T20.2"
+  "next": "T32.1"
 }

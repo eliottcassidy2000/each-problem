@@ -1,0 +1,15 @@
+# Transfer 2685 — exact global carrier cover and weighted alternative
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L44962; [literal 22-carrier table](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/04-computation/lrc14_cross_carrier_pullback_resonance_codex_s238.py).
+
+The 23-axis global cover of nine obligations has exactly eight minimum-cardinality portfolios, each cost 23. The minimum cost is also 23 but has twelve optimizers, of which four use ten carriers. This sharpens the original scout that stopped at the first cardinality rung.
+
+Analytic reduction: five axes have unique carriers, forcing Möbius squarefree report, rectangle/hourglass flow, median route-center control, Fejér interval backend, exact Farey kpq scale. Their total cost is 11. Once these are kept the remaining axes are topology, barcode_stalk, period_deck, haar_zeta, automaton_partial_cube, crt_padic, state_lift, hodge_cycle.
+
+The automaton axis forces one of automatic partial cube and hyperbolic power guard (cost 2); the state_lift+hodge_cycle pair forces one of Hodge lift and K33 incidence (cost 3). Neither choice covers the other remaining axes. The six-to-four residual cover then has two cases:
+- Fusion selected: it covers topology, barcode, Haar, CRT at cost4. Period needs Ramanujan deck or CRT tree, cost3. This is two carriers, cost7, four/two choices combined with the two previous binary choices: 8 total.
+- Fusion absent: topology+barcode require safe stalk (cost2), Haar requires Haar zeta square (cost2), CRT+period best supplied jointly by CRT residual tree (cost3). This is three carriers cost7, unique at that cost. Any separation of topology/barcode or CRT/period costs more. Hence four more optimal-cost portfolios, total 12.
+
+Thus nine carriers are necessary, while the fusion switchboard is necessary at the cardinal minimum but not at the cost minimum. The five uniquely supplied axes also mean no subset, even all22, survives arbitrary one-carrier erasure in the stated coverage model: five missing axes need actual independent new supply before redundancy is possible.
+Exact replay enumerated all 2^22 masks using bitset unions of the archived axes, comparing weight and cardinality; eight cardinal minima and twelve weighted minima. This is an optimization on named payload declarations, not proof that the declarations are valid theorem carriers.
+
+Archive lenses https://github.com/eliottcassidy2000/math/commit/b4eb3b6a1f7624dcb180a370ff184b624ecc52c8 exact set-cover ILP; https://github.com/eliottcassidy2000/math/commit/a48a6fae837ce1dda6d0e02b95da1d362126cc8f counterexample-finder package; https://github.com/eliottcassidy2000/math/commit/07b0bf8cf09ecb9904e36be22c9b0953d2524486 resonance decomposition. Peer [exact Hamilton communication](https://app.slack.com/archives/C0CR5PHT4LR/p1798449056887469) similarly distinguishes physical resources versus a raw count; the present model has a literal forced-coverage certificate.

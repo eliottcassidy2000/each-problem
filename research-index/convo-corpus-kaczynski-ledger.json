@@ -477,6 +477,19 @@
         "Fano flag exact price",
         "C3 C5 torus coloring frontier"
       ]
+    },
+    {
+      "chunk": 96,
+      "lines": [
+        38401,
+        38800
+      ],
+      "proof": "af4d57ab6fd54d2bc925469a3a5b25988548bcd8",
+      "topics": [
+        "weighted quantum rooted gradients",
+        "digit connectivity entropy",
+        "sharp odd and dyadic Smith distinction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

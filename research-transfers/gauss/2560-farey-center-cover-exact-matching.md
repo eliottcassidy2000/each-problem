@@ -1,0 +1,15 @@
+# Transfer 2560 — sharp exact Farey-center obstruction by a matching
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49926. S32 observes exact Farey centers can all be killed by a small composite P; e.g. q7 P={5,12}. We classify the smallest P subset {1,...,2q-1} hitting every proper denominator b=2,...,q-1 (kill means b|p). No bound on wide offset spread is needed for this finite obstruction. Put L={ceil(q/2),...,q-1}, cardinality floor(q/2). Every smaller b>=2 divides some member of L: largest multiple <q exceeds q-1-b>=q/2-1 so is >=ceil(q/2). Thus covering L suffices. Conversely can only cover L by selected multiples.
+
+Each p<=2q-1 covers at most two elements of L because multipliers are 1,2,3. If multiplier1 occurs p<q, multiplier2 would give p/2<q/2, impossible. The only double coverage is b=2a and c=3a by p=6a<=2q-1. Such pairs are disjoint: lower members 2a<=2(q-1)/3, upper members 3a>=3ceil(q/4)>=3q/4. Hence the possible double-coverage graph is itself a matching. Its size
+M=max(0,floor((2q-1)/6)-ceil(q/4)+1).
+Minimum selected speeds is |L|-M. Achieve by selecting p=6a for each pair, and each remaining isolated b itself. Lower bound: each selected speed covers at most one connected component of the matching, and all components must be covered. This is exact for every q>=3: q7 min2, selects12 and5; q5 L={3,4}, min2; no need for greedy set cover.
+
+For |P|<|L|-M, some b has no multiple in P, so every reduced a/b lies in G_P strictly: ||pa/b||>=1/b>1/(2q). Also at most b<q cluster phases occur there so GOOD holds strictly. Continuity gives an explicit positive witness neighborhood via 2546/2556; this is valid for arbitrarily large cluster spread but its radius may shrink. In fact any such b contributes a guaranteed interval radius min((1/b-1/q)/S, min_{p in P}(1/b-1/(2q))/p) about a/b; if P empty take second min infinite. For |P| at or above threshold, exact-center method may fail, not the conjecture. This derives the precise all-q obstruction to a finite Farey exact-center proof in the original small-speed cutoff. No claim uniform positive floor in the unbounded shape limit or full LRC14.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/04c3f085591d54c6fc6cb6ebd8751024757b02df — Primitive finite-certificate failures distinguish a detector from a conjecture.
+- https://github.com/eliottcassidy2000/math/commit/b09f238553f6f0ab5a8fbea5fd468241cb67fb19 — Bounded and single-swap census separates finite success from unbounded residual.
+- https://github.com/eliottcassidy2000/math/commit/2c6481bfaf98d9e65b29c193fcf1aac320d9ec97 — Ostrowski covering ladder highlights the arithmetic denominator rather than the raw speed.
+Peer Hadamard's endpoint interval compiler uses a disjoint collection of exact marks, and here the large-denominator pair graph is literally a matching, making a global minimum cover elementary.
+Exact minimum-cover replay for 14 q values (3..16): dynamic programming over all proper-denominator masks gives the same closed formula.

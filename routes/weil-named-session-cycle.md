@@ -1393,3 +1393,9 @@ Direct supplements: [characteristic-p root-product Frobenius defect](https://git
 - **183/5415 contiguous** · index4828 · death-star July22 S106 · [bounded off-face defect compiler](https://github.com/eliottcassidy2000/each-problem/commit/3b7de5d014917f7f8b2cdaca7922a882cb04164f).
 
 Direct supplement: [exact half-open signed stationary grid cover and 55-grid free/pinned census](https://github.com/eliottcassidy2000/each-problem/commit/0603b4fc9138db1f58e18f7f13bc2f48dc9c126e). Next index4829 from frozen manifest. No unrestricted LRC or general complex cancellation proof.
+
+- **184/5415 contiguous** · index4829 · death-star July22 S107 · [planar two-degree Keller shear rigidity](https://github.com/eliottcassidy2000/each-problem/commit/e33e8176c0675e10015e2bf9c9a3bac0b6f84ff1).
+- **185/5415 contiguous** · index4830 · death-star July22 S108 · [exact rectangular grid and primitive direction cutoff](https://github.com/eliottcassidy2000/each-problem/commit/9c1a5fd91799cfa3304421da2373a13dee35579c).
+- **186/5415 contiguous** · index4831 · death-star July22 S109 · [linear-y Hamiltonian cokernel ideal](https://github.com/eliottcassidy2000/each-problem/commit/709afce006e0a69f9e7f8eb18e5f45daad729593).
+
+Direct supplement: [Euclidean floor-moment compiler, old-base atlas reused across every gap](https://github.com/eliottcassidy2000/each-problem/commit/d3bb5a25623d764ac4b8f7008217a3c191e4fd3e). Next index4832 from frozen manifest. Restricted JC and grid theorems only; no unrestricted LRC or Jacobian conjecture conclusion.

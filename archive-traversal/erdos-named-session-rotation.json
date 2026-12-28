@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2575,
-  "next_id": "klein:2026-06-29:S31",
+  "next_index": 2576,
+  "next_id": "klein:2026-06-29:S32",
   "completed": [
     {
       "index": 2283,
@@ -4394,6 +4394,34 @@
           "repo": "translations",
           "path": "pollock/erdos-s30-fixed-prime-pell-decision.md",
           "commit": "d547360864f37ce1b76ccc2a09f816a4e663be39",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2575,
+      "id": "klein:2026-06-29:S31",
+      "source": "f37752205e21c1c6a7af16f9719aca1b7b7adc09",
+      "output": "number-theory/erdos-named-02575-klein-s31-sylvester-captured-prime-odometer.md",
+      "commit": "35b6efac6abc639f28d3f353fe160b4022fc6319",
+      "proof": "Complete captured-prime Sylvester odometer valuation, compatible prime-power time inverse and CRT synchronization; Riemann-8K bridge lemma source",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/ramified-frobenius/erdos-s31-captured-prime-parabolic-odometer.md",
+          "commit": "b057b38a6f4d3ba18bb5a1382075d7a78892f8d1",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "1807/erdos-s31-captured-prime-sylvester-clock.md",
+          "commit": "4c6ebf4471408ed2b939262534934d25c8e6d0df",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "number-theory/erdos-s31-sylvester-time-coordinate.md",
+          "commit": "34e57cce270678427b32d3d3ca6499f72af4e9b7",
           "verified": true
         }
       ]

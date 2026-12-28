@@ -1965,3 +1965,9 @@ Next index5087. Scope: exact-statistics binary extra reads; no finite-shot tomog
 - **443/5415 contiguous** · index5088 · Oct27 S78 · [First four-slot fourth-power collision](https://github.com/eliottcassidy2000/each-problem/commit/9934b57679d08134166a6d5af607d39a0f024810).
 
 Next index5089. Scope: single marked module Hamilton observation; four nonnegative fourth powers through 624. Neither absolute shtuka nor Pollock or Chan–Pak closure asserted.
+
+
+- **444/5415 contiguous** · index5089 · Oct27 S79 · [Root-switch Smith and prime-power homology](https://github.com/eliottcassidy2000/each-problem/commit/9f88d5df270a65b75887595e9c715f6e344eefc7).
+- **445/5415 contiguous** · index5090 · Oct27 S80 · [Decorated modular orbit-gcd and exponent recursion](https://github.com/eliottcassidy2000/each-problem/commit/aad0ecfeb47b010f9de313f7e054882fb2d58b10).
+
+Next index5091. Scope: actual orbit weights of child blocks, not a scalar recurrence. Canonical decorated module partitions required.

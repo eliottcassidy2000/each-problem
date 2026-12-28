@@ -1417,3 +1417,9 @@ Next index4838 from frozen manifest. Historical GMC2 closure not claimed anew.
 - **195/5415 contiguous** · index4840 · kind-pasteur July22 S128c147 · [valued initial-face CT separation](https://github.com/eliottcassidy2000/each-problem/commit/2ec1372bce3ccae3590d8873ba188973e4b06975).
 
 Direct supplement: [9/8 rail exact additive energy and 3-AP rigidity](https://github.com/eliottcassidy2000/each-problem/commit/70f9da0bfe7837e4dbcde3b32daa6bbdb90452f9). Next index4841 from frozen manifest. No ordinary Collatz conclusion.
+
+- **196/5415 contiguous** · index4841 · kind-pasteur July22 S128c148 · [cyclic orbit additive rank in every characteristic](https://github.com/eliottcassidy2000/each-problem/commit/2703fc422a789e8204f311dff3b0de4baf2a74eb).
+- **197/5415 contiguous** · index4842 · kind-pasteur July22 S128c149 · [additive residue and projective product](https://github.com/eliottcassidy2000/each-problem/commit/3139ae92e57c440c2b0f8150c210ba26f925d7e6).
+- **198/5415 contiguous** · index4843 · kind-pasteur July22 S128c150 · [modular logarithmic derivative invisible coefficient volume](https://github.com/eliottcassidy2000/each-problem/commit/134fdc1f4f8777a6cebb71c72d76f294f0cda165).
+
+Direct supplement [contact-four interval cycle tiling](https://github.com/eliottcassidy2000/each-problem/commit/eb2148d7134816c048829f6f88e011799513aef3); peer's classification excludes strong reciprocal degree>=4 at triangle-contact cap four. Next index4844. No unrestricted Chan–Pak or new GMC2 closure.

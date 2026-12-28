@@ -3311,10 +3311,18 @@
       "output": "tournament/shannon-transfer-413-s35-multimark-walsh-position-law.md",
       "commit": "c0b7f46aae9a6d2fdbf0170d54b68e43bba642ef",
       "proof": "All-order position character formula for arbitrary marked subsets via signed multinomial; exact minimal odd-component revival marks and pair-block reconstruction; 102304 direct coefficient checks."
+    },
+    {
+      "index": 106,
+      "raw_index": 107,
+      "id": "opus:2026-03-07:S35c",
+      "output": "tournament-hamilton-paths/shannon-transfer-414-walsh-coverings-rational-strong-collisions.md",
+      "commit": "99ac74768cbeb820da319fd89c98d339d816119f",
+      "proof": "All-fugacity exponential Walsh covering formula including arbitrary component count; strong triangle-packing rational collisions with arbitrary derivative multiplicity via multiplicative founders and exact differential wrapper."
     }
   ],
-  "next_index": 106,
-  "next_id": "opus:2026-03-07:S35c",
+  "next_index": 107,
+  "next_id": "opus:2026-03-07:S35c4",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3343,6 +3351,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 107,
+  "raw_next_index": 108,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

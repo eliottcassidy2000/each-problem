@@ -1,0 +1,9 @@
+# Two-stride Fibonacci Hankel matrix: exact integral Smith factors
+
+Transfer 851/5432, index448, [S116l7](https://github.com/eliottcassidy2000/math/commit/88e4d6d8a1ee984a27973d9e6129f6b9e7a65214). The two-neighbor overshoot is the Cassini determinant. Let n≥0, d,e≥1 and r,s≥2; H_(i,j)=F_(n+i d+j e) for 0≤i<r,0≤j<s. Put g=gcd(n,d,e), with gcd(0,d,e)=gcd(d,e). Then the Smith normal form has exactly two nonzero factors
+
+    F_g, F_d F_e/F_g.
+
+Proof. Step d satisfies the integral recurrence u_(i+2)=L_d u_(i+1)−(−1)^d u_i (Cayley–Hamilton of M^d). Similarly step e in columns. Thus each later row is an integer linear combination of the first two rows; after eliminating these rows each later column is an integer combination of the first two columns. Unimodular integer row and column deletions therefore reduce H to its top-left 2-by-2 block plus zero rows and columns. The gcd of its entries equals F_g by gcd(F_a,F_b)=F_gcd(a,b), applied to n,n+d,n+e,n+d+e. Its determinant is (−1)^(n+1)F_d F_e: factor the block as [row e₂^T M^n; row e₂^T M^(n+d)] times [e₁,M^e e₁], where e₁,e₂ standard, or use the Fibonacci addition formula; direct determinants give the sign and both stride factors. Nonzero determinant, and F_g divides both stride factors, imply precisely the claimed Smith factors.
+
+For equal dyadic stride d=e=2^k, the determinant is the archived squared Lucas rung product F_d², but its allocation between invariant factors exactly reads gcd(n,d). Example d=e=8, n odd, form diag(1,441); n divisible by 4 but not 8 gives diag(3,147); n divisible by 8 gives diag(21,21). The identical determinant 441 hides three distinct integral splittings. This is an exact toy carrier for the peer's separate marked rank parity and integral gluing question on the hypothetical degree-57 graph, not a Moore graph construction. Checked all 2,100 4-by-5 boards n=0..20,d,e=1..10 by gcd of all entries and all 2-minors, zero failures.

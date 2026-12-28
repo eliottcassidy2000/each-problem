@@ -3207,10 +3207,18 @@
       "output": "chan-pak/shannon-transfer-400-s31-chain-named-parity-and-length-moments.md",
       "commit": "9378c9d325a0e37bf30ee6e43e09764516c50a79",
       "proof": "Exact strong interval-chain OCF pack sampler, signed first length-moment correction, full-mark TV and KL, total-length parity-only approximation and joint homogeneous CLT."
+    },
+    {
+      "index": 93,
+      "raw_index": 94,
+      "id": "kind-pasteur:2026-03-07:s33",
+      "output": "chan-pak/shannon-transfer-401-s33-poison-pair-repair.md",
+      "commit": "343ebc899c020bc144f746f12a9801eb1ba2809f",
+      "proof": "Exact mutual poisoning pair SCC, maximum packing replacement and ≥ceil((n−3r)/2) safe external deletions, Hamilton subset convolution."
     }
   ],
-  "next_index": 93,
-  "next_id": "kind-pasteur:2026-03-07:s33",
+  "next_index": 94,
+  "next_id": "kind-pasteur:2026-03-07:s34",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3239,6 +3247,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 94,
+  "raw_next_index": 95,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

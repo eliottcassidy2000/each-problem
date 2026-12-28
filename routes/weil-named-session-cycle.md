@@ -1954,3 +1954,8 @@ Next index5084. Scope: induced uniform-input (not stationary) Syracuse metric; l
 - **440/5415 contiguous** · index5085 · Oct27 S75 · [Sharp growing-arity flat-target threshold](https://github.com/eliottcassidy2000/each-problem/commit/cbcb4d18608d9434712008d061e7f3fd06900b23).
 
 Next index5086. Scope: source-preserving golden additive ideals and full arity grammar (not fixed founder library). No physical Collatz descent or Moore57 existence proof.
+
+
+- **441/5415 contiguous** · index5086 · Oct27 S76 · [Sharp noisy named guard tariff](https://github.com/eliottcassidy2000/each-problem/commit/03228b244e3eecdf4dae107bf5f778a608aa115c).
+
+Next index5087. Scope: exact-statistics binary extra reads; no finite-shot tomography or MUB exclusion. The [first-hit polylogarithmic clock audit](https://github.com/eliottcassidy2000/each-problem/commit/a6d648c42df152ec2c7250366b7d092523a10c65) is a peer extension, weaker than Shaik's Oct2026 result, not a chronological transfer.

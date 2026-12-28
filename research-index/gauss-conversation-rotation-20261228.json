@@ -1129,7 +1129,24 @@
         "one-apex triangle seam flip",
         "conditional Chan-Pak floor projection"
       ]
+    },
+    {
+      "id": "T32.1",
+      "commit": "161ea929b4e3e39ddfabb8a958aea4d79d2391be",
+      "topics": [
+        "level-11 newform and real cyclotomic quintic prompt",
+        "factorial triangular and Cayley",
+        "Gilbreath and Mondrians",
+        "32x32 switching Bell board",
+        "blue-black lines",
+        "13/15 to 41/43 crossing deletion",
+        "vertex-switch Fourier cutoff",
+        "five-site switching orbit spectral types",
+        "square-sum reflection word",
+        "aliquot connector 14/21/28",
+        "sheafification analogy"
+      ]
     }
   ],
-  "next": "T32.1"
+  "next": "T37.2"
 }

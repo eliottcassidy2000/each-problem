@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 328,
+  "next_index": 329,
   "completed": [
     {
       "index": 5227,
@@ -3093,6 +3093,12 @@
       "id": "opus:2026-03-14:S71f",
       "commit": "97c84db4597fe0e142aacc4f2a1a48eb46b00dff",
       "path": "research/hardy-s71f-upset-tournament-three-state-packing-transfer.md"
+    },
+    {
+      "index": 328,
+      "id": "opus:2026-03-14:S71g",
+      "commit": "fc10415e96078727c6deb8ec14ddab458ca437ca",
+      "path": "research/hardy-s71g-five-cycle-budget-tournament-generating-function.md"
     }
   ],
   "initial_manifest": {

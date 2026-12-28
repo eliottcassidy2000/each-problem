@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 91,
+  "next_chunk": 92,
   "completed": [
     {
       "chunk": 66,
@@ -233,6 +233,15 @@
       ],
       "commit": "e87d9a5faac1ee0fa20110b01de1ea89cb4a341b",
       "topic": "sharp switching winding collision costs with distinct runner speeds"
+    },
+    {
+      "chunk": 91,
+      "lines": [
+        45001,
+        45500
+      ],
+      "commit": "8cfeb7785c108e305718e8d4afa6145559295fa6",
+      "topic": "exact base-p divided-power generator budget, integral one-step conjugacy and nilpotent Jordan recurrence"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

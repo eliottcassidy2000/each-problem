@@ -637,6 +637,19 @@
         "two-active-parent structure",
         "perimeter factorization"
       ]
+    },
+    {
+      "chunk": 86,
+      "lines": [
+        34401,
+        34800
+      ],
+      "proof": "ce745860a7800b60710c7ac6e8d061b445fe7f11",
+      "topics": [
+        "cyclotomic companion",
+        "one-apex width and bit budgets",
+        "Gaussian-Eisenstein root register"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

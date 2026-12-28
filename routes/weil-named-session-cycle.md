@@ -1892,3 +1892,10 @@ Next index5057. Scope: exact cross-label path covers, finite-field covariance us
 - **414/5415 contiguous** · index5059 · Oct25 S62 · [Centered exponential clone cancellation jet](https://github.com/eliottcassidy2000/each-problem/commit/2223e8dad1ab8268ff24dcb8aeac1112b5747a7c).
 
 Next index5060. Scope: smooth canonical character decomposition, graph-distance lattice powers only, exact odd-action analytic jets. No singular magic resolution, plane coloring improvement, or Hamilton-count realization.
+
+
+- **415/5415 contiguous** · index5060 · Oct25 S63 · [Prime-cycle invariant Koszul torsion](https://github.com/eliottcassidy2000/each-problem/commit/85bcf52d0f174916ad5f2fd1eaac935f0370530b).
+- **416/5415 contiguous** · index5061 · kind-pasteur Oct26 S5 · [Unique possible cross-tower landing index](https://github.com/eliottcassidy2000/each-problem/commit/6bff1e508725dd92feeaf11d516d92860b76d1b9).
+- **417/5415 contiguous** · index5062 · opus Oct26 S57 · [Optimal partial modular sheet synchronization](https://github.com/eliottcassidy2000/each-problem/commit/ae7d0d2d96c8c673adbff5225a380c5b3b4b1bd3).
+
+Next index5063. Scope: exact invariant-complex torsion, Jacobi clock rigidity, and named modular agreement even without universal symmetry. No proof of Fermat-prime completeness or physical Collatz descent.

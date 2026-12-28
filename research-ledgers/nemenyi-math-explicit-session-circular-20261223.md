@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **500 = opus:2026-03-16:S90ac**, completed **902/5432**.
+The audit recovery is complete. Current next index **503 = opus:2026-03-16:S90af**, completed **905/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1332,3 +1332,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 900 | 497 | opus:2026-03-16:S73c | [Sharp monomial offset criterion for Egyptian splitting](../number-theory/nemenyi-900-erdos-straus-monomial-offset-cut.md) — 58b07d3e3afee95966fcbae3b09b6e61b72bbd4b |
 | 901 | 498 | opus:2026-03-16:S90aa | [Valence-four tree count and exact signed Hamilton completion mean](../combinatorics/nemenyi-901-valence-four-tree-tournament-extension.md) — b9067b679598f2b76cf6ad3c55417df7fef3ae23 |
 | 902 | 499 | opus:2026-03-16:S90ab | [Natural Cayley addresses and exact root-of-unity symmetry losses](../number-theory/nemenyi-902-cayley-natural-circle-galois-closure.md) — 3fe97544421651f795fe41f6e3094f61e81fd3f3 |
+| 903 | 500 | opus:2026-03-16:S90ac | [Second physical symmetry probability layer](../tournaments/nemenyi-903-second-symmetry-probability-layer.md) — 2d68ded0631105b1909b27939e69d6e62ab43bb3 |
+| 904 | 501 | opus:2026-03-16:S90ad | [Multi-outcome odds and exact coarsening obstruction](../abstract-structures/nemenyi-904-multi-outcome-odds-coarsening.md) — 38c375f2ba4683588f937b355b783d4d0743bd5f |
+| 905 | 502 | opus:2026-03-16:S90ae | [Exact null Jordan seam and square-root splitting](../linear-algebra/nemenyi-905-transfer-zero-jordan-mark.md) — 11f059fe6bc5b626fc2054e51acec953243cb37c |

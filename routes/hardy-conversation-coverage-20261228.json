@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 72,
+  "next_chunk": 73,
   "completed": [
     {
       "chunk": 66,
@@ -62,6 +62,15 @@
       ],
       "commit": "87ff493367c772af6efffd6410a79c6bc5cdf802",
       "topic": "ternary Moore shear code weight 78 bound and named group-divisible boundary design"
+    },
+    {
+      "chunk": 72,
+      "lines": [
+        35501,
+        36000
+      ],
+      "commit": "cb580ad9e168ac3db964a7002f5b35a6ec847a98",
+      "topic": "unique maximum odd-cycle pack near-top gap and equality classification refutes formal triangle-power carry"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

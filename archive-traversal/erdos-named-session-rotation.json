@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2563,
+  "next_index": 2564,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -4058,6 +4058,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s18-scaling-to-active-level.md",
           "commit": "e2611b3288439b8a0615f016b9a6992a1ce982f3",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2563,
+      "id": "klein:2026-06-29:S19",
+      "source": "27bc2774b7bfde4eb7859447bac194ed15759ace",
+      "output": "lonely-runner/erdos-named-02563-klein-s19-weighted-doublet-smith-law.md",
+      "commit": "37e1c77c3985bc558f5e4e641eb53481decfc9e2",
+      "proof": "Arbitrary modulus and weighted doublet Gram: marked period spectral law and closed integral Smith formula, 176 exact minor comparisons and 3266 simplified-factor cases.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/marked-integral-lattice/erdos-weighted-doublet-cyclic-gram-smith.md",
+          "commit": "e14dd9b6303cba1b41c5cab14a89d7f363e4ca8a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s19-odd-cycle-gram-four-torsion.md",
+          "commit": "d8c7c14f16fe5282a3f8b593b5c85dee01162f4a",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s19-doublet-to-cyclic-smith.md",
+          "commit": "5746087f6a2e844aae1ec6d1fe342ecc99601b52",
           "verified": true
         }
       ]

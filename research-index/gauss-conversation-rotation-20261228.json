@@ -1787,7 +1787,17 @@
         "weighted Legendre square-shell contamination",
         "prime census"
       ]
+    },
+    {
+      "id": "T23.1",
+      "commit": "af05e6e2e9fc12ee0cb45ca8c8abb92bf7a9f32e",
+      "topics": [
+        "Hamilton defect interpolation",
+        "exact second moment",
+        "strict convex dispersion",
+        "Chan-Pak"
+      ]
     }
   ],
-  "next": "T23.1"
+  "next": "T35.2"
 }

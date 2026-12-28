@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 8,
+  "next_chunk": 9,
   "completed": [
     {
       "chunk": 66,
@@ -350,6 +350,15 @@
       ],
       "commit": "54b55e70a221174c379bc28d386a55e58e099d4e",
       "topic": "anchored S-unit clock: bounded gaps finite and zero density of fixed prime bank on nonrepeating Collatz orbits"
+    },
+    {
+      "chunk": 8,
+      "lines": [
+        3501,
+        4000
+      ],
+      "commit": "f1f338d8a323c4cf1645b08db5b2fcdec73c02d9",
+      "topic": "complete primitive Berggren Smith pair characterization and sharp Pell boundary"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

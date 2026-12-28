@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 92,
+  "next_chunk": 93,
   "completed": [
     {
       "chunk": 66,
@@ -242,6 +242,15 @@
       ],
       "commit": "8cfeb7785c108e305718e8d4afa6145559295fa6",
       "topic": "exact base-p divided-power generator budget, integral one-step conjugacy and nilpotent Jordan recurrence"
+    },
+    {
+      "chunk": 92,
+      "lines": [
+        45501,
+        46000
+      ],
+      "commit": "b2ca3ceb2937a475947325318e3cc0500477ac7f",
+      "topic": "sharp circular coherence/separation relation, occupied-arc stability and higher harmonic divisibility"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

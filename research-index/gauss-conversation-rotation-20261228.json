@@ -1743,7 +1743,18 @@
         "Gaussian Fermat circle equivalence",
         "Zsigmondy primitive divisor"
       ]
+    },
+    {
+      "id": "T14.5",
+      "commit": "a1eefc08e0d53efb3756f13f22363edd19641f52",
+      "topics": [
+        "source/sink mixed difference",
+        "odd cycle Burnside",
+        "curvature budget",
+        "Petersen spoke marked rigidity",
+        "prime phase and Heisenberg registers"
+      ]
     }
   ],
-  "next": "T14.5"
+  "next": "T21.2"
 }

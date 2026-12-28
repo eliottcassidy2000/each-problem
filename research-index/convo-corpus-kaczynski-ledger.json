@@ -803,6 +803,22 @@
         "transcendental cooled common parity tape",
         "exact second negative valuation clock"
       ]
+    },
+    {
+      "chunk": 50,
+      "lines": [
+        20001,
+        20400
+      ],
+      "proof": "6c01cf9be60e0595207959241ebd0d3bb52795bd",
+      "topics": [
+        "square-sum ternary path compiler",
+        "normalized A000568 odd/even bits",
+        "prime-power tape",
+        "Rule 90 finite stencil separation",
+        "CRT isolated impulse witnesses",
+        "Petersen F4 ordered histories"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

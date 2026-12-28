@@ -1567,7 +1567,19 @@
         "zero-sum orbit color partition theorem",
         "Fano flag"
       ]
+    },
+    {
+      "id": "T33.3",
+      "commit": "8d5a8599404f07b9a850da728734f214485c7cb2",
+      "topics": [
+        "triangular factorial complete alternate deduction",
+        "rooted forest covariance transport",
+        "square-sum mediator",
+        "Dynkin discriminants and Banach contraction",
+        "superior highly composite records",
+        "native odd Collatz radical obstruction"
+      ]
     }
   ],
-  "next": "T33.3"
+  "next": "T30.3"
 }

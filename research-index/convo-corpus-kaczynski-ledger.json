@@ -581,6 +581,20 @@
         "critical group",
         "named primary linking pairing"
       ]
+    },
+    {
+      "chunk": 82,
+      "lines": [
+        32801,
+        33200
+      ],
+      "proof": "4c5acaa3be21b48ea6b909b30a0a542e60bd3b94",
+      "topics": [
+        "Collatz",
+        "capped valuations",
+        "exact first-slope boundary",
+        "rate convergence"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

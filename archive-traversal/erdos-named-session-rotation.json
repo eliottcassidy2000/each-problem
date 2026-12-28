@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2561,
+  "next_index": 2562,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -4002,6 +4002,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s16-measure-gap-to-rational-relation-tree.md",
           "commit": "b23a8dce4bf33dd8cb8f1d2c1b0ed39940135ad0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2561,
+      "id": "klein:2026-06-29:S17",
+      "source": "d6432d087b1efcdd2f064a985c8152d0e8f56cb7",
+      "output": "lonely-runner/erdos-named-02561-klein-s17-residue-skeleton-two-lift-counterexample.md",
+      "commit": "256cbe228d41f5b72a0e9aae826759178c698c76",
+      "proof": "Full multi-level skeleton exact budget, unbounded valuation gaps, same residue skeleton with infinitely distinct rational two-lift ratios and exact conflict probability.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-two-adic-skeleton-vs-physical-lift.md",
+          "commit": "befd6bafd7d2f0c4e0af8ff4e7c28e4868cd148f",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s17-same-skeleton-two-lift-conflict.md",
+          "commit": "fa487893a35f919df5e476a8d9007939c5c7d55c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s17-residue-skeleton-to-marked-lift.md",
+          "commit": "a8a908d9827e70f28de623155a8fd73bbdcf66bb",
           "verified": true
         }
       ]

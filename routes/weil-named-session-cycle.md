@@ -1531,3 +1531,9 @@ Direct supplements: [parity-monomial binary filter obstruction](https://github.c
 - **252/5415 contiguous** · index4897 · Klein July24 S423 · [normalized reciprocal collision and diametral triple recovery](https://github.com/eliottcassidy2000/each-problem/commit/ccffe75bcc8db99967d4710883ebb9ba5d90fba4).
 
 Direct supplement [regular prime 11-site whole two-color profile and directed endpoint distinction under converse](https://github.com/eliottcassidy2000/each-problem/commit/58e79b07ee99511d6f1200d8fc3787607b0cdfa2); consistent with peer exhaustive modulo-converse uniqueness through 11. Next index4898. Stronger 3/41 defect five now closed; defect six and unrestricted LRC remain open.
+
+- **253/5415 contiguous** · index4898 · Klein July24 S424 · [forced witness branch correction and generalized rational phase test](https://github.com/eliottcassidy2000/each-problem/commit/6a31d8d2f194539dfbc88072818f7813d927bc0f).
+- **254/5415 contiguous** · index4899 · Klein July24 S424b · [exact conditional CRT screen and partial-core budget](https://github.com/eliottcassidy2000/each-problem/commit/9551e6952280ec638a8fc9ec1f7906c68673d60f).
+- **255/5415 contiguous** · index4900 · Opus July24 S171 · [signed endpoint residue cover theorem and all 13 cores](https://github.com/eliottcassidy2000/each-problem/commit/7dd06c983acaa404a7173e5f579c698aca3f452d).
+
+Direct supplement [two-ended capped-deficit maximal logarithmic sharpness under both measures](https://github.com/eliottcassidy2000/each-problem/commit/3844f740c03bc27f9c328ab34ee3243ea1b36782), independently matched by peer. Next index4901. No defect-six or actual AP-free extremizer closure.

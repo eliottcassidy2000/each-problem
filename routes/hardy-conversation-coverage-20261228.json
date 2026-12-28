@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 68,
+  "next_chunk": 69,
   "completed": [
     {
       "chunk": 66,
@@ -26,6 +26,15 @@
       ],
       "commit": "d4a0dbb5466a30ea047f2578814671fdfb8c0529",
       "topic": "composite score/curl ambiguity code and sharp full-mark distance"
+    },
+    {
+      "chunk": 68,
+      "lines": [
+        33501,
+        34000
+      ],
+      "commit": "a9fe93aa792d3b71d84afbf0e4d2c021de2e688a",
+      "topic": "homogeneous module dichotomy excludes both signed dyadic Hamilton count children"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

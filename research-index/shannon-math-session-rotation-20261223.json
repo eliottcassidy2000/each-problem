@@ -3343,10 +3343,18 @@
       "output": "tournament/shannon-transfer-417-diagonal-transfer-parity-and-regular-kernel.md",
       "commit": "0b294d934c0cd363f1af5cc1e22c2e851e7ac86d",
       "proof": "All-order diagonal position Walsh spectrum and trace parity, entire symmetric transfer span codimension one; exact 2640 labeled regular seven-site census, 960 zero off-diagonal arrays only two circulants."
+    },
+    {
+      "index": 110,
+      "raw_index": 111,
+      "id": "opus:2026-03-07:S35c7",
+      "output": "tournament/shannon-transfer-418-ordered-transfer-join-singular-families.md",
+      "commit": "a5b4c6a609afa3851dd7f24b55ef3e0499f1784b",
+      "proof": "Exact block-tridiagonal ordered-join transfer; archived invertibility disproved at first order6 unique Paley7 deletion, all n>=6 explicit nullity 2floor(n/6); SC and ordered-join chirality correction."
     }
   ],
-  "next_index": 110,
-  "next_id": "opus:2026-03-07:S35c7",
+  "next_index": 111,
+  "next_id": "opus:2026-03-07:S35c8",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3375,6 +3383,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 111,
+  "raw_next_index": 112,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

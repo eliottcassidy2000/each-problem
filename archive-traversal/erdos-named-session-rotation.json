@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2579,
-  "next_id": "klein:2026-06-29:S35",
+  "next_index": 2580,
+  "next_id": "mac-mini:2026-06-29:S1",
   "completed": [
     {
       "index": 2283,
@@ -4506,6 +4506,34 @@
           "repo": "translations",
           "path": "graph-theory/erdos-s34-bass-sign-holonomy-to-smith.md",
           "commit": "c3a636ea6da0e6c8c8c8fc8f176c5b48fb7ade11",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2579,
+      "id": "klein:2026-06-29:S35",
+      "source": "1238fc0c10c7a6b1f57a0539099227713ca98e20",
+      "output": "lonely-runner/erdos-named-02579-klein-s35-sharp-opposite-sheet-pair-fence.md",
+      "commit": "c857fa2320517682adabe0ea1c2c7f154a3b0200",
+      "proof": "Exact opposite-sheet overlap and sharp pair maximum for every integer radius; second peak + ratio-9 forest at 1/14, six-odd-speed failure fence",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-s35-opposite-sheet-pair-peak-forest.md",
+          "commit": "c3a2cc0d8a1e3c9ac793eef2e20aa1b95ff016c7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s35-fourteen-opposite-sheet-peak-forest.md",
+          "commit": "7fbd35e885289a6cc34a801e194926dd9c489a26",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s35-odd-combs-to-dyadic-sheet-forest.md",
+          "commit": "1beb9057aaf4a1c04c32b8060242111defadf0aa",
           "verified": true
         }
       ]

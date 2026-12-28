@@ -1,0 +1,14 @@
+# Conditional transcendental registers from Schanuel
+
+Assume the classical Schanuel conjecture, irrespective of the current verification status of any proposed proof. Let α_1,...,α_r be multiplicatively independent positive algebraic numbers, L_i=log α_i. The following is an exact deduction conditional on that assumption.
+
+First apply Schanuel to 1,iπ to get e,π algebraically independent (adjoining i changes no transcendence degree). Then apply it to 1,iπ,logπ,L_1,...,L_r. These arguments are Q-linearly independent: the imaginary coefficient must vanish, and exponentiation of any rational relation yields e^a π^b ∏α_i^c_i=1. Algebraic independence of e,π forces a=b=0, and multiplicative independence forces c_i=0. Their exponentials are e,−1,π,α_i. The resulting r+3 lower bound on transcendence degree is achieved exactly by e,π,logπ,L_i, hence these are algebraically independent.
+
+Now append π,e logπ and every distinct quadratic monomial L_i L_j for 1≤i≤j≤r to the argument list. Algebraic independence just established shows that no rational linear combination of the appended arguments and the old ones vanishes (the iπ argument is imaginary and all others real, and after it is removed the terms are distinct monomials in independent generators). All arguments lie in the old field up to algebraic extension. Schanuel's transcendence-degree bound therefore proves joint algebraic independence of
+    e, π, logπ, L_1,...,L_r,
+    e^π, π^e, exp(L_i L_j) (1≤i≤j≤r).
+For r=4 and primes 2,3,5,7, this gives 19 independent numbers rather than nine. Any finite bank of distinct higher-degree monomials in the independent variables can be appended by exactly the same proof, provided they do not duplicate the existing argument terms; arbitrary rational linear combinations must first be quotiented by their actual rational relation space.
+
+In particular the edge interaction labels E_ij=exp(L_i L_j) on the complete prime graph (including optional diagonals) are algebraically independent, conditionally. For integer exponent vectors v_j define marked ports R_j=∏ E_ij^(v_j)_(ij). Every polynomial relation over the algebraic numbers among these ports is generated, in the Laurent polynomial ring, by binomials R^a−R^b for exponent vectors a,b with V(a−b)=0. Proof: expand any relation as a sum of Laurent monomials in independent E_ij; grouping equal exponents forces each group coefficient sum to vanish, hence expresses the relation as linear combinations of the indicated binomials. The converse is immediate.
+
+This gives a precise conditional arithmetic tensor observer: the only relations are the marked integer-kernel relations, even after adding pairwise exponentiation interactions. It does not turn an algebraic independence statement into integer realizability, a Chan–Pak proof, or a claim that the Schanuel conjecture has independently been verified.

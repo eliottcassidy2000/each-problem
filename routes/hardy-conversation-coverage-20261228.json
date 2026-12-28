@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 73,
+  "next_chunk": 74,
   "completed": [
     {
       "chunk": 66,
@@ -71,6 +71,15 @@
       ],
       "commit": "cb580ad9e168ac3db964a7002f5b35a6ec847a98",
       "topic": "unique maximum odd-cycle pack near-top gap and equality classification refutes formal triangle-power carry"
+    },
+    {
+      "chunk": 73,
+      "lines": [
+        36001,
+        36500
+      ],
+      "commit": "ad83f57f795f9675e1122b61520a7635e52425a0",
+      "topic": "exact Berggren signed doubling macros and no persistent physical binary branching"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -644,9 +644,20 @@
       "path": "cellular-automata/shannon-convo-041-all-nilpotent-clock-report-budgets-20261228.md",
       "finding": "Exact all-rung binary clock report tariff and classification of every optimum; the cubic 8-slot case has 80 optimum aggregated banks.",
       "status": "full segment read; code and exact count proved; named conjectures still open"
+    },
+    {
+      "chunk": 28,
+      "range": [
+        10731,
+        11178
+      ],
+      "commit": "226cd739d141f05b1bdbf8159ba282bbd8268328",
+      "path": "petersen/shannon-convo-028-weighted-paley-prism-smith-20261228.md",
+      "finding": "Weighted Paley prism group classification at all good primes and every prime-order rung; marked divisor detects extra bad-prime exponent.",
+      "status": "full segment read; group theorem proved; bad-prime prime-power case remains"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 28
+  "next_chunk": 84
 }

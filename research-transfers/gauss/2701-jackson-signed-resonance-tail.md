@@ -1,0 +1,13 @@
+# S254: explicit signed resonance truncation via positive Jackson convolution
+
+Source [S254 three-engine synthesis](https://github.com/eliottcassidy2000/math/commit/76e98490bc4356041e661e706b5c7e61f56512ef): archived certificate >=0.642 is tested on a representative bank, not yet uniform. The aim here is a speed-independent finite signed approximation error improving the naive fixed absolute envelope. This is a Fourier truncation theorem, not a uniform floor theorem.
+
+Let phi(t)=indicator_{||t||>=1/14}, Fejer kernel F_B(t)=sin^2(pi B t)/(B sin^2(pi t)), B>=2. Let J_B=F_B^2/int F_B^2. It is a nonnegative probability kernel, degree 2(B-1). Its exact normalization is (2B²+1)/(3B), by Parseval on Fejer coefficients 1-|j|/B. On 0<|t|<=1/2, F_B<=min(B,1/(4B t²)), from |sin(pi t)|>=2|t|. Split at 1/(2B):
+ int ||t|| F_B² <= 2 B² int_0^(1/(2B)) t dt + 2/(16B²) int_(1/(2B))^infty t^(-3)dt =1/2.
+Hence int ||t|| J_B<=3/(4B). Translation of a single good interval has L1 difference at most 2||t||, so psi=phi*J_B satisfies 0<=psi<=1 and ||phi-psi||_1<=3/(2B). For any nonzero integer speed v, the same L1 bound applies to phi(vt),psi(vt). Products inherit the sum bound by telescoping since all factors lie in [0,1].
+
+For any partition of n integer speeds into R and W, put P_R=prod psi(vt), P_W similarly. Their integrals and joint integral are *finite signed exact Fourier sums*, with each coordinate frequency <=2(B-1). If true block indicators are U_R,U_W then
+ |Cov(U_R,U_W)-Cov(P_R,P_W)| <= 3n/B.
+This uses the summed L1 product error once for the joint and once for the product of marginals. In particular when there is no mixed nonzero resonance sum_{R}k_v v + sum_{W} k_v v=0 with nonzero partial sums and all |k_v|<=2(B-1), the polynomial blocks have exact covariance zero and original covariance magnitude <=3n/B. When mixed resonances do exist, retain and evaluate their signed finite sum and use the same error bound. Since J_B is not a pointwise minorant, one must subtract the error; one cannot declare all polynomial witness regions physically good. This is O(1/B) rather than a smoothing parameter requiring a separately controlled mass defect. For n=13 and B=80 the bound is still 0.4875, so this generic estimate alone cannot justify the archive's claimed universal 0.642 ratio.
+
+Archive links: [exact level7 lift](https://github.com/eliottcassidy2000/math/commit/bb66d715098ba9fb056163b01db0971022221cd8), [multi-far synthesis](https://github.com/eliottcassidy2000/math/commit/1ab7847ef4a2b9402cf7ce9bf14337571503ffb6), [co-offset certificate failure](https://github.com/eliottcassidy2000/math/commit/fcc2a9c40278a6ce6f2dec3fb682052646cab6fb). The finite mixed resonance counts still need a structured signed bound over the unresolved family.

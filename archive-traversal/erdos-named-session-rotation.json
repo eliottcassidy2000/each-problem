@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2549,
-  "next_id": "klein:2026-06-29:S6",
+  "next_index": 2550,
+  "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
       "index": 2283,
@@ -3666,6 +3666,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s5-walsh-energy-to-edge-reveal.md",
           "commit": "5d054f615a65a1d700b65392194a174e6014f15c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2549,
+      "id": "klein:2026-06-29:S6",
+      "source": "0003e9c11267c355b6e86ad34d517f3671caa0e1",
+      "output": "tournaments/erdos-named-02549-klein-s6-integral-converse-module.md",
+      "commit": "70ce5bb6dd0bfdbbc52b99463a817bac882f0e33",
+      "proof": "Integral graph involution module by equivariant forest reduction, exact saturation/coinvariant/norm defect, independently reproduced full 3..7 census.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "abstract-concepts/erdos-klein-s6-integral-involution-forest-split.md",
+          "commit": "5eb547c11f5cbdaeaf708c0ae90acc7054d49f53",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "7/erdos-klein-s6-seven-regular-converse-lines.md",
+          "commit": "11e165de6c068cbe136abeb163318236483d1944",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s6-converse-trace-to-integral-lattice.md",
+          "commit": "901c0377b14a8076afb1b95e9d50eecd9e75c09a",
           "verified": true
         }
       ]

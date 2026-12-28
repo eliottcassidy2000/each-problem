@@ -787,9 +787,20 @@
       "path": "graph-theory/shannon-convo-089-pair-deletion-boundary-green-compiler.md",
       "finding": "Exact marked Green matrix from single and pair deletions; path-to-star comparison reverses under named attachment.",
       "status": "full segment read; proved finite positive graph specialization, not arithmetic cohomology"
+    },
+    {
+      "chunk": 58,
+      "range": [
+        24616,
+        25047
+      ],
+      "commit": "04fbfbd68e7989c2d09fd55a436a961640df479c",
+      "path": "number-theory/shannon-convo-058-squarefree-floor-coordinate-prime-and-dyadic-gates.md",
+      "finding": "Exact CRT defect formula, squarefree prime-coordinate integrality, conditional affine prime family, dyadic semiprime/Fermat echo and valuation sieve.",
+      "status": "full segment read; exact scoped arithmetic and conditional Dickson family, not Fermat/Chan–Pak proof"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 58
+  "next_chunk": 103
 }

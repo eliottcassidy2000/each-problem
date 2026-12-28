@@ -1995,3 +1995,7 @@ Next index5096. Scope: all-height asymptotic for unfiltered squarefree-kernel tr
 - **451/5415 contiguous** · index5096 · Oct28 S83 · [Effective fixed-excess classification at bounded divisor count](https://github.com/eliottcassidy2000/each-problem/commit/7cfd06da1eb66f6f62b105676b0a200363d09c3b).
 
 Next index5097. Scope: fixed nonnegative excess and bounded divisor count; finite exceptions plus the explicit unitary perfect-prefix prime family. Not unrestricted aliquot termination.
+
+- **452/5415 contiguous** · index5097 · Oct28 S84 · [Single joint promotion observer](https://github.com/eliottcassidy2000/each-problem/commit/eb9a7edea07c773769eda636e2f86ddf543f8ba6).
+
+Next index5098. Scope: one terminal unbounded scalar read after a joint named promotion, versus sharp r−1 one-prime read lower bound. No bit-compression or factoring claim.

@@ -1,0 +1,26 @@
+# Corpus C009: explicit rational Petersen pair cover of the icosahedral quintic
+
+Source scope: read lines 4001–4500 of the pinned conversation corpus, including the order-3/order-5 Petersen action and the final companion polynomial. The source's solvable comparator is the archived [golden trace quintic](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/golden_quintic_recursive_colors_20261203/QUINTIC.md), with Galois group AGL_1(5), order 20. The following is an exact extension of the polynomial construction, not a claim that arithmetic Fermat-prime finiteness follows from five geometric labels.
+
+Put B(x)=−(16x^5−20x^4+40x^3)/27. Its branch values are 0,1,∞ with types (3,1,1), (2,2,1), (5). Indeed B'=−40x²(2x²−2x+3)/27, B−1=−(4x+3)(2x²−2x+3)²/27, and the degree-five pole is infinity. Thus geometric monodromy is a subgroup of A5 containing elements of orders 2,3,5, hence has order divisible by 30. Order 30 is impossible by simplicity of A5, so it is A5. Over Q(z) the arithmetic monodromy is S5: the discriminant of 16x^5−20x^4+40x^3+27z is 2^16·3^12·5^5 z²(z−1)², not a square. This is the precise arithmetic echo of the golden quadratic field: the sign subfield is Q(√5)(z), whereas geometric monodromy has no sign.
+
+**Theorem (pair cover).** For the ten unordered distinct pairs of roots of B(x)=z, the normalization of the pair cover is a rational curve over Q. With coordinate t its map to z is
+R(t)=125 t³(t−2)(t²+10t+40)³/[27(t²−20)^5].
+The two-subset cover is the exact degree-ten Petersen vertex carrier. Its branch cycle types are 1+3+3+3, 1+1+2+2+2+2, and 5+5, matching the rooted ternary branch, paired involution and double pentagon. It retains the actual pair label: disjointness of two pairs is Petersen adjacency; on any generic fiber this is a cubic correspondence rather than a choice of an arbitrary neighbor.
+
+**Proof.** For roots x≠y share a value, set s=x+y and p=xy. Divide B(x)−B(y) by x−y and express symmetrically:
+16p²+(−48s²+40s−40)p+16s⁴−20s³+40s²=0.
+Its p-discriminant is 320(s−1)²(4s²+5). Equivalently, on the normalized curve w²=20s²+25 and p=(6s²−5s+5+(s−1)w)/4. The conic has the rational point (0,5), so write w=5+ts. Then
+s=10t/(20−t²), w=5(20+t²)/(20−t²),
+p=5t²(t²+10t+40)/[2(t²−20)²].
+These formulas are invertible generically by t=(w−5)/s; the exceptional finite points are handled by normalization. Since x,y are the roots of X²−sX+p, reducing B(X) by this quadratic gives a constant precisely when the pair equation holds. Substitution gives R(t) above. The numerator and denominator are coprime of degree ten, so the map has degree ten. Geometric A5 is transitive on pairs, hence this is the full unordered-pair cover, not an isolated component.
+
+An independent factor check is
+R−1 = 2(t²+10t−20)²(t²+10t+30)(7t²+20t+60)²/[27(t²−20)^5].
+Its zeros and poles give the asserted branch cycle types directly, including the three triples over 0 and the four doubles over 1. The ramification contribution is 6+4+8=18, so Riemann–Hurwitz also gives genus zero.
+
+**Petersen edge carriers.** The geometric action on the 15 unordered disjoint pairs of two-subsets (Petersen edges) is transitive; its degree-15 cover has three 5-cycles at infinity, five 3-cycles at 0, and 3 fixed edges plus six 2-cycles at 1. For the involution (12)(34), the two invariant vertices {12},{34} are adjacent, and the four pairs picking one point from each swapped pair give two further invariant edges. This proves the count; the ramification sum is 12+10+6=28 and genus zero. On the 30 ordered oriented edges, the involution has only the two orientations of {12}−{34} fixed and 14 two-cycles; the 3- and 5-cycles act freely. Ramification sum 14+20+24=58 also gives genus zero. These genus assertions are over C; unlike the explicit pair rationalization, no rational coordinates for the edge covers are asserted here.
+
+**Replay.** Symbolic exact polynomial division, quadratic discriminant factorization, resultant discriminant calculation, and factorization of R−1 independently checked by SymPy. Explicit reproducible identities can be checked via sympy.factor, sympy.discriminant and sympy.rem using the displayed B, s, p, w and R. No claim of originality of the classical (2,3,5) icosahedral monodromy itself.
+
+Archive lenses: [golden Hecke color quintic](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/golden_quintic_recursive_colors_20261203/QUINTIC.md), [two-side integral phase labels](https://github.com/eliottcassidy2000/math/commit/21a5c18c96e62b94a63816b4373a79c19db48418), [degree-dependent moment detection](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033). The [outer permutation gadget](https://github.com/eliottcassidy2000/each-problem/commit/d96138bb59442e1ec15b72e0a3167e86fbc0201d) is another example where preserving the exact action matters more than a shared cardinality. The new cover supplies a real arithmetic structure on the Petersen labels, not a sixth-Fermat-prime exclusion or proof of RH.

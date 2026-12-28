@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **10/115**. Next **C074**. Continue C065…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **11/115**. Next **C075**. Continue C065…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -23,3 +23,5 @@
 |C072|[Prime gnomon Euler depth barrier and exact all-order MRB phase coefficients](https://github.com/eliottcassidy2000/each-problem/commit/8145845f6f91bcc812dd1e0531c0fd375b58a5dc)|
 
 |C073|[Gaussian factor ownership and exact minimum area valuation](https://github.com/eliottcassidy2000/each-problem/commit/ac784865fd091b7085b34b22067b1a4bb9e6d4bf)|
+
+|C074|[Uniform Gaussian annulus collision obstruction](https://github.com/eliottcassidy2000/each-problem/commit/f62ece5020829f94cd62162ba189426e3765f0ca)|

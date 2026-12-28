@@ -319,6 +319,20 @@
         "factorial Poisson weights",
         "next two bits"
       ]
+    },
+    {
+      "chunk": 10,
+      "lines": [
+        4001,
+        4400
+      ],
+      "proof": "8d47f321c12e36773daaeb5e7e796248066b08eb",
+      "topics": [
+        "Petersen golden trace metric",
+        "binary icosahedral cosets",
+        "tree determinant",
+        "equiangular pentagon frames"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

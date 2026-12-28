@@ -1501,3 +1501,9 @@ Next index4880. No identification of the external log source or unnormalized sim
 - **237/5415 contiguous** · index4882 · opus July23 S4b · [log-floor calibration and reduction guard](https://github.com/eliottcassidy2000/each-problem/commit/c40c1c157bf5ee63b14fdb4e46f3e3d1842dcc4e).
 
 Direct supplement [parity Farey cover closes all reduced step-two roofs](https://github.com/eliottcassidy2000/each-problem/commit/63ba889b3c0b310d40f1c24dc2f8ea9090cd4c51), together with [D5 closure](https://github.com/eliottcassidy2000/each-problem/commit/017364d42800ddd6577629c611ded18e5553c682) and peer theorem now proves every affine two-shore roof. Next index4883. No unrestricted LRC or reconstruction of unseen proof reduction.
+
+- **238/5415 contiguous** · index4883 · kind-pasteur July24 S138 · [defect-one tight census through K=100](https://github.com/eliottcassidy2000/each-problem/commit/e85981ca67920e5516695ed2b840f534c24bcbce).
+- **239/5415 contiguous** · index4884 · kind-pasteur July24 S139 · [separated-stranger counterexample](https://github.com/eliottcassidy2000/each-problem/commit/659028b61ef503fa24402ae6458d5df172b8a848).
+- **240/5415 contiguous** · index4885 · kind-pasteur July24 S140 · [sharp interval fattening tail and finiteness guard](https://github.com/eliottcassidy2000/each-problem/commit/f09b059b7effd58b745bebb7fc8364531512c283).
+
+Direct supplement [missing-12 exact joint two-tail cover and isolated endpoints](https://github.com/eliottcassidy2000/each-problem/commit/66d080a9942f5345e2031db94ebc80d213fb0ece). Next index4886. No unrestricted LRC or global scaled c_j bound.

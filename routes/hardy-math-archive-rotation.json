@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 316,
+  "next_index": 317,
   "completed": [
     {
       "index": 5227,
@@ -3021,6 +3021,12 @@
       "id": "kind-pasteur:2026-03-14:S110e",
       "commit": "aa9a4b84b09628ede273a2c448a26d4454b62b81",
       "path": "research/hardy-s110e-valley-word-walsh-loss.md"
+    },
+    {
+      "index": 316,
+      "id": "kind-pasteur:2026-03-14:S110f",
+      "commit": "dae7669ef7dcc6ccc18f91ef5d5b9e96bb1fbdae",
+      "path": "research/hardy-s110f-poisson-amplified-walsh-energy.md"
     }
   ],
   "initial_manifest": {

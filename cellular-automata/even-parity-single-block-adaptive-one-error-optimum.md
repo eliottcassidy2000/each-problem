@@ -17,4 +17,17 @@ From this point every exact continuation has worst-case at least s+1 further que
 
 In either case the original prefix plus continuation costs ≥ (b−1+r)+(s+1)≥2b−1. Queries of already resolved coordinates can only increase the cost. If an algorithm refuses any necessary query endlessly, it fails to terminate and cannot beat this bound.
 
-This is a single-block worst-case result, not the exact adaptive budget for multiple blocks with a shared one-error allowance. Its key difference from the weaker all-zero lower bound is retaining the one unspent error of the zero word until the final collision.
+The single-block argument extends to equally sized independent blocks, as follows.  Its key difference from the weaker all-zero lower bound is retaining the one unspent error of the zero word until the final collision.
+
+
+## Equal-sized blocks and one shared lie
+
+For a independent even-parity blocks each of size b≥2, with at least two physical copies per site, the exact worst-case adaptive recovery budget for ONE lie globally is **ab+b−1**, not a(2b−1).
+
+Upper bound: read every site once. If every block has even reported parity, there was no error. Otherwise precisely one block has odd reported parity and the shared lie has been spent there. Re-read b−1 of that block's coordinates; infer its last coordinate by parity. All other blocks are already correct.
+
+Lower bound: on the all-zero branch, a block first becomes fully certified (no alternate block word consistent with at most one lie) when either all b sites have been read, or b−1 distinct sites have each been read at least twice. This equivalence follows from the minimum nonzero even word of weight two: its query distance from zero is the sum of the query multiplicities of any selected two sites. Thus all a blocks must certify before the algorithm can terminate, and each certified block has cost at least b.
+
+Choose the LAST block B to become certified on the all-zero branch, and change precisely the answer at its certification query from zero to one. All other blocks have already been certified, which costs at least (a−1)b. Just before B certifies it has b−1 distinct sites read; otherwise two unread sites would still remain after any repeated-coordinate query, or one unread and a newly singly-read site after a first-time query, so it could not certify. Write r for its prior repeats and s for its singly-read sites, with s≥b−1−r. If certification was by reading the last unread site u, the new answer one leaves zero (lie at u) and all s alternatives with ones at i,u (lie at i), all with lie spent. The zero branch of additional singleton queries requires s further reads. If s=0, the previous state would already certify, contrary to first certification. The cost inside B is therefore at least b−1+r+1+s≥2b−1. If certification was by repeating a last singly-read site, necessarily s=1 and r≥b−2. The changed answer leaves two candidates with lie spent, so at least one additional query is necessary; block cost ≥b−1+r+1+1≥2b−1. Add the cost already spent on the other blocks to obtain ab+b−1.
+
+For the Rule 90 folded kernel with L=a b, d=L−a, where a is a power of two, this is L+L/a−1. The fixed-bank cost for one lie was 2L−a. Adaptivity saves (a−1)(b−1) exactly. If physical multiplicity is only one, one-error correction is impossible even with all sites (two codewords differ on two sites), so the same existence threshold of two copies holds.

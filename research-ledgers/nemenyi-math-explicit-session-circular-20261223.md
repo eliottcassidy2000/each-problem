@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **446 = kind-pasteur:2026-03-16:S116l5**, completed **848/5432**.
+The audit recovery is complete. Current next index **449 = kind-pasteur:2026-03-16:S116m**, completed **851/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1278,3 +1278,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 846 | 443 | kind-pasteur:2026-03-16:S116l2 | [Joint Fibonacci–Lucas test is one signed matrix period](../number-theory/nemenyi-joint-fibonacci-lucas-signed-pisano-20261228.md) — af7950f8aaa6be3552838f033e33bc7646ecefb2 |
 | 847 | 444 | kind-pasteur:2026-03-16:S116l3 | [Golden Cayley oscillation has exact Farey denominator threshold](../number-theory/nemenyi-golden-cayley-farey-first-crossing-20261228.md) — 1624a16e7c4721e82309aacea85953e8509dceed |
 | 848 | 445 | kind-pasteur:2026-03-16:S116l4 | [Odd Fibonacci square-sums have Gaussian strong divisibility](../number-theory/nemenyi-odd-fibonacci-gaussian-strong-divisibility-20261228.md) — c10f47ae79637559985cae65567319490aeb6b23 |
+| 849 | 446 | kind-pasteur:2026-03-16:S116l5 | [Each dyadic Lucas rung forces an inert prime of exact dyadic depth](../number-theory/nemenyi-dyadic-lucas-inert-prime-forced-20261228.md) — 8cdfe0f8da61d85937c7394c8aad6fa514c2698b |
+| 850 | 447 | kind-pasteur:2026-03-16:S116l6 | [Trace plus off-diagonal loses exactly one marked bit on the dyadic clock](../number-theory/nemenyi-fibonacci-lucas-two-adic-alias-20261228.md) — 1864c5ff3363620fcae1b8d3606de55d90b359af |
+| 851 | 448 | kind-pasteur:2026-03-16:S116l7 | [Rectangular Fibonacci stride Hankel matrices have exact two Smith factors](../number-theory/nemenyi-rectangular-fibonacci-hankel-smith-20261228.md) — c2f4a9d24ed1a15ac727eaed6ad1e53612bb3a2c |

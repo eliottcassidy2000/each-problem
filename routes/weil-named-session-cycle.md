@@ -2015,3 +2015,7 @@ Next index5101. Scope: exact linear read rank on sources with t active blocks fo
 - **456/5415 contiguous** · index5101 · Oct28 S88 · [Multifactor abundancy angle identifiability](https://github.com/eliottcassidy2000/each-problem/commit/2500edce2f0f70363156f9dab85b76fa99c61f4b).
 
 Next index5102. Scope: all named pair correlations on proper-corner-deleted product flags with at least three factors identify each local top probability; not integer divisor or perfect-number reconstruction.
+
+- **457/5415 contiguous** · index5102 · Oct28 S89 · [Two exact Burnside correction scales for aligned tournament layers](https://github.com/eliottcassidy2000/each-problem/commit/6d8fb9780b41fffabaf909ae02103400679b8953).
+
+Next index5103. Scope: fixed r≥1,s≥0 aggregate aligned-layer correction expansion with exponentially smaller remainder; not an individual stabilizer probability or class-generation theorem.

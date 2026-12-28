@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 299,
+  "next_index": 300,
   "completed": [
     {
       "index": 5227,
@@ -2919,6 +2919,12 @@
       "id": "kind-pasteur:2026-03-14:S107i",
       "commit": "093dcb3d813ddcc8e0c15d420dfe65ed3a6a8c9e",
       "path": "research/hardy-s107i-tribonacci-residue-phase-independence.md"
+    },
+    {
+      "index": 299,
+      "id": "kind-pasteur:2026-03-14:S107j",
+      "commit": "afd5c79ff285dc878e5776aa23c3d3d00344ea1b",
+      "path": "research/hardy-s107j-optimal-fixed-edge-information-bank.md"
     }
   ],
   "initial_manifest": {

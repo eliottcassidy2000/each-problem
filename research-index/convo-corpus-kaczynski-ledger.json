@@ -1113,6 +1113,19 @@
         "joint Hamilton Gaussian projection",
         "fork wedge covariance"
       ]
+    },
+    {
+      "chunk": 22,
+      "lines": [
+        8801,
+        9200
+      ],
+      "proof": "3fc803d111e14490dc14a7742ee7fe09670f40b6",
+      "topics": [
+        "Royle-even orientation character",
+        "top Walsh degree",
+        "converse-odd degree ceiling"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

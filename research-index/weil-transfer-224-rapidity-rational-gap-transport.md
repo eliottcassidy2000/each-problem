@@ -1,0 +1,8 @@
+# Rational clearance transport to rapidity (transfer224)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470 index4869 Klein July23 S408. Historical retraction of Baker-as-tightness method is justified: integer runner maximum is rational. Quantify the coordinate transformation.
+
+Let R(mu)=atanh(1-2mu)=0.5 log((1-mu)/mu) for 0<mu<=1/2. R'(mu)=-1/[2mu(1-mu)] exactly. For two clearances mu1<mu2 in [a,b] subset (0,1/2], mean value yields
+(mu2-mu1)/(2b(1-b)) <= R(mu1)-R(mu2) <= (mu2-mu1)/(2a(1-a)).
+Thus on any positive compact clearance window this is a bi-Lipschitz reparameterization. It preserves whether values accumulate, isolated points, and asymptotic order of differences. In particular any gap spectrum known to be isolated from above at 1/14 is isolated from below at 0.5 log13 in rapidity, and vice versa, without a transcendence theorem. If speeds bounded by H, a distinct gap from p/q costs at least1/(2qH), so rapidity in the window differs by at least1/(4qH b(1-b)). On full positive range the derivative magnitude is at least2, giving a simpler 1/(qH) floor.
+
+This bound does not imply a uniform separation as H grows. It shows precisely what can and cannot be gained from changing rational clearance into a logarithmic coordinate. The metric may make relative thresholds convenient; algebraic constraints still require separate proof. The old numerical equivalence of tight AP/GW rapidity stays correct, and the exact acceleration classification now extends it to the proved family.

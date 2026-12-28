@@ -1429,3 +1429,9 @@ Direct supplement [contact-four interval cycle tiling](https://github.com/eliott
 - **201/5415 contiguous** · index4846 · mac-mini July22 S162 · [rational parameter pencil inseparability](https://github.com/eliottcassidy2000/each-problem/commit/bab518b9ddf2b218bed11c68358d0bb99e22c429).
 
 Direct supplement: [joint Gaussian score and signed-square residual](https://github.com/eliottcassidy2000/each-problem/commit/34af60dd062d89dcdb7c6313fec1a16d2f6b7bce). Next index4847. No fixed-score conditional CLT or new GMC2 closure.
+
+- **202/5415 contiguous** · index4847 · mac-mini July22 S163 · [small and large root moment packets](https://github.com/eliottcassidy2000/each-problem/commit/b7f48436f8658c5286cdb7a1bbb0bb008fcca7db).
+- **203/5415 contiguous** · index4848 · mac-mini July22 S164 · [integral finite Weierstrass Newton doubling](https://github.com/eliottcassidy2000/each-problem/commit/5c4601cba88e8828e9eb797126fd166d985ff158).
+- **204/5415 contiguous** · index4849 · mac-mini July22 S165 · [exact Laurent transpose obstruction](https://github.com/eliottcassidy2000/each-problem/commit/67782fb645cb261355e272f3618974b6d3d087d1).
+
+Direct supplement [joint Gaussian law for fixed trees and unicycles](https://github.com/eliottcassidy2000/each-problem/commit/4619a505eb91e19ed9984d4555e5ec0aa403ba18). Next index4850. No uniform growing-motif theorem or new GMC2 closure.

@@ -1557,3 +1557,9 @@ Next index4907. October all-order classifications supersede the July finite fron
 - **264/5415 contiguous** · index4909 · kind-pasteur July26 S135 · [Keller composition monodromy and intermediate ring guard](https://github.com/eliottcassidy2000/each-problem/commit/8b47211de76b800354278d43c63139d8b00fe2b5).
 
 Direct supplement [optimal accept-only extreme-deletion TV frontier](https://github.com/eliottcassidy2000/each-problem/commit/3a6c4aaf41d839deba903136c4268bd636f62fbd), limiting law conditional on peer likelihood theorem. Next index4910. No JC closure or exact integer sibling overlap.
+
+- **265/5415 contiguous** · index4910 · kind-pasteur July26 S135b · [line-multigraph pairing 2-adic thresholds](https://github.com/eliottcassidy2000/each-problem/commit/b9d6aa43076954969fab8715d3aa4dec3667ae13).
+- **266/5415 contiguous** · index4911 · kind-pasteur July27 S135 · [exact rigid-stack extreme-trim likelihood](https://github.com/eliottcassidy2000/each-problem/commit/fa7fe65b04525d2ec6efba6972400f812333cfba).
+- **267/5415 contiguous** · index4912 · kind-pasteur July27 S136 · [quantitative punctured-stalk mixed-energy fence](https://github.com/eliottcassidy2000/each-problem/commit/5c4c5def739109309d67cfe321a1c5cb83c62cce).
+
+Direct extension [fixed multiple and growing extreme-trim rejection frontier](https://github.com/eliottcassidy2000/each-problem/commit/92cbcf539153fdd69fa8ec43c5e702edf4fd1201). Next index4913. Rigid stack classification known, not a regular-prime or unrestricted correction theorem; no LRC14 closure.

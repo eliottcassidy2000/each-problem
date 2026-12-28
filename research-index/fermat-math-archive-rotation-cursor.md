@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **946/7425**. Next expanded **6882**, base 2180 canonical_tournament_grammar_and_fermat_norm_levels_20261205. Wrap at 7424→0 until 5936.
+Completed **951/7425**. Next expanded **6887**, base 2185 chanpak_exact_three_run_offset_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1010,3 +1010,8 @@ Completed **946/7425**. Next expanded **6882**, base 2180 canonical_tournament_g
 | 6879 | 2177 | aliquot20_fermat_mersenne_sandwich_20261205 | [Universal Gaussian Fermat rotor with norm 41](https://github.com/eliottcassidy2000/each-problem/commit/6b879a539fe7d23e6590bec50a8c854f6afe6033) |
 | 6880 | 2178 | anchored_prime_patterns_2184_reversal_1089_20261205 | [Two-copy satellite graph enumeration](https://github.com/eliottcassidy2000/each-problem/commit/3cdbd9955897bf8259420306412e104e50440378) |
 | 6881 | 2179 | blue_black_euler_means_and_two_88s_20261205 | [Third ternary phase moment and the carry doorway](https://github.com/eliottcassidy2000/each-problem/commit/978687f7e34411b3821a3fb2d09e87078e63bf60) |
+| 6882 | 2180 | canonical_tournament_grammar_and_fermat_norm_levels_20261205 | [Exact descent-histogram context decoder](https://github.com/eliottcassidy2000/each-problem/commit/43053d5fb9389bd37d59f8defea437dc94adbedb) |
+| 6883 | 2181 | chair_marked_cusp_splice_20261205 | [Golden-exchange marked lattice intersection at every modulus](https://github.com/eliottcassidy2000/each-problem/commit/6fd99e20237d1d4366b0d0a0d192702876ac9bb2) |
+| 6884 | 2182 | chan_pak_neutral_activation_5040_20261205 | [Neutral activation all-order addition barrier and ternary lane](https://github.com/eliottcassidy2000/each-problem/commit/e63eee935d680a7fc01f8cfcef3120f411bcf622) |
+| 6885 | 2183 | chan_pak_two_height_coordinates_apex_switch_20261205 | [Sharp square-root count of one-apex switch heights](https://github.com/eliottcassidy2000/each-problem/commit/34216a0178257ccd930c2ee43bf4d580533eef93) |
+| 6886 | 2184 | chanpak_23_25_birth_band_obstruction_20261205 | [Floor-25 birth barrier through cap 41, sharp cap 43](https://github.com/eliottcassidy2000/each-problem/commit/a2dbf78e005afe6b143b51fc16ff82653e1be539) |

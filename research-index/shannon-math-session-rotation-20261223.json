@@ -3239,10 +3239,18 @@
       "output": "tournament/shannon-transfer-404-s36-binary-prime-power-cyclotomic-divisibility.md",
       "commit": "481987cd216b51e363c202cd130beb9947bfe59f",
       "proof": "Exact universal binary prime-power forward polynomial valuations; conductor four terminal-cycle mod-eight carry rule."
+    },
+    {
+      "index": 97,
+      "raw_index": 98,
+      "id": "kind-pasteur:2026-03-07:s37",
+      "output": "tournament/shannon-transfer-405-s37-exact-mod-p-forward-space.md",
+      "commit": "d89df4a2f87558300092648ac8c6d6740fabec3f",
+      "proof": "Exact sharp linear/affine span and minimal linear principal-specialization observer modulo every odd prime; Eulerian universal divisibility holds precisely at 2 and 3."
     }
   ],
-  "next_index": 97,
-  "next_id": "kind-pasteur:2026-03-07:s37",
+  "next_index": 98,
+  "next_id": "kind-pasteur:2026-03-07:s38",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3271,6 +3279,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 98,
+  "raw_next_index": 99,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

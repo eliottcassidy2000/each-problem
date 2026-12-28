@@ -1648,7 +1648,19 @@
         "square-sum rails",
         "double-plus sheaf"
       ]
+    },
+    {
+      "id": "T11.2",
+      "commit": "7ff86705e10aea3cd48da622e6fcb018e9fdd212",
+      "topics": [
+        "Cayley cut-deck reconstruction",
+        "Hilbert valuation sign",
+        "four-class toggle",
+        "Walsh modes",
+        "Sierpinski tensor",
+        "rainbow plaquette Hadamard deficit"
+      ]
     }
   ],
-  "next": "T11.2"
+  "next": "T31.3"
 }

@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 357,
-  "next_index": 69,
+  "completed": 358,
+  "next_index": 70,
   "completed_records": [
     {
       "index": 5125,
@@ -3256,6 +3256,15 @@
       "abstract": "b2dc99569d7937b171837ba6a3e644ff72ecbc3e",
       "numerology": "1579efb8d59f55d369ed169f4d1e4482881104d3",
       "translation": "50798ec1e7669bf73b9233ba89ca654480d1c084"
+    },
+    {
+      "index": 69,
+      "raw_index": 69,
+      "id": "opus:2026-03-06:S11b",
+      "proof": "bc3237bc71af4df09a142ffc03187b68b1795416",
+      "abstract": "c49cd4cac3ce280b24b720ac206301741dfe360a",
+      "numerology": "16ff4ab85ef3ffa02db3f02ddf856319a8ec8b9f",
+      "translation": "cfa9bf57c17fe0438a9b43e7fd798be57b75cb8b"
     }
   ],
   "initial_manifest_count": 378,
@@ -3274,6 +3283,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 69,
-  "next_id": "opus:2026-03-06:S11b"
+  "raw_next_index": 70,
+  "next_id": "opus:2026-03-06:S12"
 }

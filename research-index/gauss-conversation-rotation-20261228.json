@@ -1392,7 +1392,19 @@
         "nonabelian gauge",
         "Hamilton path count"
       ]
+    },
+    {
+      "id": "T25.3",
+      "commit": "63242d7169fefb186cb9a977aa2b11ece500b868",
+      "topics": [
+        "dyadic reciprocal reflection",
+        "ternary vortex group",
+        "Fermat order",
+        "golden quintic",
+        "Hamilton sensitivity",
+        "barycentric tensor arity"
+      ]
     }
   ],
-  "next": "T25.3"
+  "next": "T14.1"
 }

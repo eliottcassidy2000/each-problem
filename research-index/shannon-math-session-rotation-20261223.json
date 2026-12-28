@@ -3223,10 +3223,18 @@
       "output": "tournament/shannon-transfer-402-s34-reciprocal-ihara-spectrum-obstruction.md",
       "commit": "b0be25a9959c88b94bcad1cf3b8a9656ce4d1858",
       "proof": "True nonbacktracking weighted Bass determinant, exact reciprocal-weight spectral equivalence, marked multiarc deletion-contraction, permanent sign correction."
+    },
+    {
+      "index": 95,
+      "raw_index": 96,
+      "id": "kind-pasteur:2026-03-07:s35",
+      "output": "tournament/shannon-transfer-403-s35-sharp-odd-prime-cyclotomic-divisibility.md",
+      "commit": "17f410eaddfe9b472f7bc710ba4e2c05b6e3e100",
+      "proof": "Sharp odd-prime cyclotomic valuation for all orders, constructive one-return extremizer and leading digit factorial residue."
     }
   ],
-  "next_index": 95,
-  "next_id": "kind-pasteur:2026-03-07:s35",
+  "next_index": 96,
+  "next_id": "kind-pasteur:2026-03-07:s36",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3255,6 +3263,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 96,
+  "raw_next_index": 97,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

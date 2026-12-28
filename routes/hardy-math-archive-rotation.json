@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 306,
+  "next_index": 307,
   "completed": [
     {
       "index": 5227,
@@ -2961,6 +2961,12 @@
       "id": "kind-pasteur:2026-03-14:S108f",
       "commit": "01ea1ce19837b45ff9fca5eb4802f4229e237db5",
       "path": "research/hardy-s108f-signed-overlap-poisson-walsh-tilt.md"
+    },
+    {
+      "index": 306,
+      "id": "kind-pasteur:2026-03-14:S108g",
+      "commit": "3cd01a9b99ef13df04575447623a33c0775258eb",
+      "path": "research/hardy-s108g-maximal-interval-run-guard.md"
     }
   ],
   "initial_manifest": {

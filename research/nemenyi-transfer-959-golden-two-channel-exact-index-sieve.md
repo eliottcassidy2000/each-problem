@@ -1,0 +1,11 @@
+# Exact joint Fibonacci–Lucas sieve on the index, not integers
+
+[Source S90ch](https://github.com/eliottcassidy2000/math/commit/a515249796bbd68311101a24f14207627e448604) closes a long archive session with claims about complementary golden prime sieves and 79% coverage. The exact restriction follows from the duplication identity F_(2n)=F_n L_n.
+
+For any prime p let r_p be its Fibonacci rank of apparition (smallest positive index with p|F_r). The elementary strong divisibility of Fibonacci numbers and the recurrence imply p|F_m iff r_p|m: using gcd(F_m,F_r)=F_gcd(m,r), any such index must be divisible by r, and every multiple of r works. Therefore
+  p divides either F_n or L_n iff (r_p/gcd(r_p,2)) divides n.
+For p odd with p≠5 and r even, L_n's own support is precisely n≡r/2 mod r, since the rank tests F_(2n) but F_n is nonzero on that residue; if r odd none of the L_n are divisible by p, since simultaneous divisibility of F and L is impossible for odd p (L_n²−5F_n²=4(-1)^n). The p=5 case never divides L_n. At p=2 both F,L vanish at multiples of3; the combined identity works without exceptions.
+
+For finite prime bank S, let d_p=r_p/gcd(r_p,2). The exact viable index set is the complement of multiples of these d_p; period lcm(d_p), with density by inclusion-exclusion sum_{J⊂S}(-1)^|J| / lcm(d_j:j∈J). Divisor redundancies can be removed before summation. For bank (2,3,5,7,11), r=(3,4,5,8,10), d=(3,2,5,4,5); surviving n are exactly units mod30, density 4/15, NOT the ordinary prime-wheel density for 2310. Adding prime 13 (rank7) gives units mod210 and density 8/35. These reproduce by direct recurrence modulo the listed primes. The two channels do not provide independent prime witnesses: the literal duplication identity merges them into a sieve on the index.
+
+For the simultaneous-prime problem, if both F_n and L_n are prime with n≥5, n must itself be prime; F_n divisible by a smaller F_d for any proper divisor d≥3, and n=2^a≥8 also has proper divisor4. The only composite index exception is n=4 (F4=3,L4=7); the paired prime at n=5 is (5,11). None of this establishes infinitely many paired prime indices or a cutoff, nor does any finite index sieve imply ordinary prime distribution. This cleanly separates the archived golden clock from the unrelated Mertens or Brownian claims.

@@ -875,9 +875,20 @@
       "path": "tournament/shannon-convo-106-reset-current-parity-fiber.md",
       "finding": "Exact ordered path-current fiber multinomial product; hypergeometric parity transport, step-two interval of possible odd return counts, first collision on five vertices.",
       "status": "full segment read; exact DAG current-conditioned theorem, not Collatz/Chan–Pak coverage"
+    },
+    {
+      "chunk": 78,
+      "range": [
+        33985,
+        34431
+      ],
+      "commit": "39bd9f2a5945919f1616b2b655a5c27411f45ee8",
+      "path": "collatz/shannon-convo-078-reservoir-resonance-sharp-ascent-floor.md",
+      "finding": "Exact macro ternary-recharge resonance tariff, sharp 5/13 contraction, exact exponential ascent floor with infinite witnesses, conditional CRT law and finite-register potential obstruction.",
+      "status": "full segment read; scoped physical macro theorem, no convergence"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 78
+  "next_chunk": 69
 }

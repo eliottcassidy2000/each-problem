@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2573,
-  "next_id": "klein:2026-06-29:S29",
+  "next_index": 2574,
+  "next_id": "klein:2026-06-29:S30",
   "completed": [
     {
       "index": 2283,
@@ -4338,6 +4338,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s28-two-lift-eisenstein-distance.md",
           "commit": "7f0f90fe33a7ce4f1fdbf13c28f8298827b46ffe",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2573,
+      "id": "klein:2026-06-29:S29",
+      "source": "e987324cf3cfb18f57face30a0b38cf958a26c7d",
+      "output": "lonely-runner/erdos-named-02573-klein-s29-covering-tail-exact-live-mass.md",
+      "commit": "e381394b9cf1b748dc4cd526be12c2c8443aae59",
+      "proof": "Sharp all-height dense one-covering-tail physical safe-measure minimizer; arbitrarily delayed finite semiconvergent escape",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/cross-fold-seams/erdos-s29-covering-tail-cap-primitive.md",
+          "commit": "294a409ae9f01b21d3cbee228b6656d6fe84b839",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "183/erdos-s29-minimal-lcm-killer-mass.md",
+          "commit": "7d2d3ad32737d2593f04e8c8d4a189eaecd88542",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s29-farey-cusp-cap-and-delay.md",
+          "commit": "3d5b7a134103a2dc5cfecae0c2eb64c554074ab2",
           "verified": true
         }
       ]

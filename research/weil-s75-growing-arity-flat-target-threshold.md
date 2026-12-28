@@ -1,0 +1,11 @@
+# Sharp sublinear-arity threshold for flat tournament targets
+
+Source: [S75 spectral budget](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session75_overnight_black_root_spectral_20261027/session75-spectral/RESULT.md). Let P_n be a flat tournament, K(P_n)K(P_n)^T=nI-J. Write d_b(P_n) for minimum named arc edits to the full arity-at-most-b substitution grammar, which contains every quotient tournament of size <=b and transitive tournaments. No fixed finite founder bank is asserted here.
+
+Then for any sequences of such targets and b_n in [2,n], d_b(P_n)/binom(n,2) -> 1/2 iff b_n/n -> 0.
+
+Lower bound: the archived balanced-module recursion gives ||K(B)||_* <= C_b n log_2 n with C_b=2sqrt(b)/(b+1)/h_2(1/(b+1)). Using h_2(1/(b+1)) >= log_2(b+1)/(b+1), C_b <= 2sqrt(b)/log_2(b+1). Frobenius pairing against the flat target gives d_b/binom(n,2) >= 1/2 - C_b sqrt(n) log_2 n/(2(n-1)). If b<=sqrt(n), the correction is O(n^-1/4 log n). Otherwise log(b+1)>=0.5 log n, and correction is O(sqrt(b/n)). Both vanish for any b=o(n). The ordinary random-order transitive baseline gives <=1/2.
+
+Reverse direction: pick a literal b-vertex subset S and treat its exact induced tournament as one b-ary module; the remaining n-b vertices are singleton blocks. Order these n-b+1 blocks uniformly at random, with uniform directions between consecutive blocks according to that order. This is a binary ordered-join parse and exactly copies every arc inside S. Every other pair disagrees with probability 1/2, so some parse has at most (binom(n,2)-binom(b,2))/2 disagreements. If b/n stays >=c>0 on a subsequence, the normalized optimum there is <=(1-c^2)/2+o(1). This proves the converse.
+
+The threshold is sharp for the full arity grammar, not the size of a template catalogue, and not shared/identified physical vertices. The lower bound generalizes the fixed-arity archive to the entire sublinear regime. It also makes explicit why the numeral b cannot act as an unpriced hidden carrier: a linear-size quotient is enough to copy a positive fraction of all target contacts. No Moore57, Collatz or Hamilton extremal conclusion follows.

@@ -1,0 +1,8 @@
+# Transfer 2546 — sharp universal Farey-hole separation threshold
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49934 (S88). For q>=3, span S, Farey neighborhoods around reduced a/b, 1<=b<q have radius r_b=(q-b)/(bqS). Small speed p<=2q-1 has unsafe holes of radius 1/(2qp).
+
+For b>=2 not dividing p, every center-to-hole distance is >=1/(bp). Thus interiors disjoint if S>=2p(q-b)/(2q-b). The RHS maximized at b=2,p=2q-1 is 2q-3-1/(q-1). At b=2,p=2q-1 the distance 1/(2p) is attained by j=q-1. Therefore S>=2q-3 is the sharp integer uniform threshold for proper Farey centers/nondivisor holes.
+
+All distinct circular Farey neighborhoods have disjoint interiors for S>=q-1: for denominators b,c the center distance is >=1/(bc) and bc(r_b+r_c)=[q(b+c)-2bc]/(qS)<=1, since the bilinear numerator on [1,q-1]^2 is maximized at opposite corners and equals q²-2q+2. Equal denominators have spacing >=1/b and 2r_b<=1/b. Noncentral p-holes near origin require S>=2p(q-1)/(2q-1); the sharp uniform threshold is 2q-2, attained by p=2q-1. Thus origin and proper separation have distinct thresholds. These are conservative witness neighborhoods, not the entire gap event.
+
+Archive lenses: [Tournament proof catalog](https://github.com/eliottcassidy2000/math/commit/22e32dc5e5379b6507438486813a76bcdf22d235); [Fano obstacle and optimizer](https://github.com/eliottcassidy2000/math/commit/43a4a6c876e0687d570125c7302d87beda08dcdb); [Galois residue gates](https://github.com/eliottcassidy2000/math/commit/0b9d4423ea440ea876456f38afbb4662ccfe602d). Peer Euler's reciprocal-tail certificate likewise requires a literal uniform bound, not greedy extrapolation.

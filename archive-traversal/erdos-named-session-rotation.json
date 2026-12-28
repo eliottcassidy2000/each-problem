@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2543,
-  "next_id": "mac-mini:2026-06-28:s85",
+  "next_index": 2544,
+  "next_id": "klein:2026-06-29:S1",
   "completed": [
     {
       "index": 2283,
@@ -3498,6 +3498,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s83-galois-label-to-physical-height.md",
           "commit": "3aef23212e443f1195b9631185d60374ee4590c1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2543,
+      "id": "mac-mini:2026-06-28:s85",
+      "source": "agents/broadcast/MSG-1406-from-mac-mini-2026-06-28-mac-mini-s85-c6--borsuk-ula.md",
+      "output": "lonely-runner/erdos-named-02543-macmini-s85-height-fiber-period.md",
+      "commit": "ea859ba1bc5a85a6e2bbfe9008499a7794820146",
+      "proof": "Exact CRT equality fiber, minimal lift period and vanishing aperture at fixed max; 372320 marks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/marked-path-jet-comparison/erdos-s85-height-fiber-aperture.md",
+          "commit": "152879d9dfdd91da1c3b33b125dfd3c4af8df54a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-s85-537824-crt-height-fibers.md",
+          "commit": "675cee920ce3430965c2a8a33381c2f0760ca10b",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-s85-unit-skeleton-to-height-fiber.md",
+          "commit": "4516d7f72f9ad8f3888af9044d5f75baf4c87561",
           "verified": true
         }
       ]

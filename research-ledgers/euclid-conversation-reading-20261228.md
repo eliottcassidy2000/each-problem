@@ -29,6 +29,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 13/127: chunk50, lines17577–18005. Read in full. [Triality-involution compatibility threshold](https://github.com/eliottcassidy2000/each-problem/commit/1ef48b77d9e8229501db35d2efba237e339b210d). Arbitrary-color minimum and exact three-color simultaneous optimum iff F≥s+o, so in F4^n dimensions n≥3 the obstruction disappears for all multiplicities. Petersen (7,4,4) full frontier (3,4),(4,2),(6,0) with 48,24,36 labeled attainments. 451,355 checks. Not a Moore nonexistence proof. Next chunk36, lines12267–12606.
 
+- 14/127: chunk36, lines12267–12606. Read in full. [Cubic lattice section rigidity and cyclic projection gap](https://github.com/eliottcassidy2000/each-problem/commit/b84dd66cb9c4b14351ee1efcd56175cab69a3d4a). All primitive normal sections in D_n⊂Z^n⊂D_n* have exact parity indices I,J and cyclic section-dual gap IQ/J. In dimension three only coordinate normals yield square sections and body diagonal normals triangular sections, for each lattice. 10,380 checks. No Pollock/Moore existence proof. Next chunk96, lines36731–36976.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

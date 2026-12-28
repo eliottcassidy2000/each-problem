@@ -1,0 +1,13 @@
+# Transfer 348 — exact complete-bipartite witnesses for cyclic mixed-prime symmetry
+
+Source [Opus Oct19 S45, THM-4728](https://github.com/eliottcassidy2000/math/commit/6cdfcfdcf243923208302be9dd8731ef76cd9ca1), index4993. Use its sign-odd and N-even graph type definitions. For cyclic odd H on n labels with orbit multiplicities m_d by size, consider X=K_{r,r} ∪ I_(n−2r) with r odd. X is sign-odd: choose a reference orientation from shore A to B; all within-shore permutations and isolate permutations preserve it; the shore exchange reverses r² edges. H preserves each shore since its order is odd, so H-fixed realizations correspond to assigning whole H-orbits to each shore and isolates.
+
+Write a_d,b_d nonnegative integers with Σ d a_d=Σ d b_d=r and a_d+b_d≤m_d. Then X has an N-even H-fixed realization iff there exists such an unordered pair of profiles with a≠b. In fact the number m^ev_X of N-even fixed orbits equals the number of such unordered unequal pairs.
+
+Proof: all normalizer elements permute the H-orbits sizewise. Equal profiles permit a shore exchange in the centralizer by pairing equal-length cycles and conjugating their cyclic actions equivariantly. Unequal profiles forbid every normalizer shore exchange. The centralizer also permutes all orbits of equal size, so identical unordered profile pairs are equivalent; no normalizer map can relate differing unordered profiles. This includes the isolates, whose profile is determined by subtraction. Therefore the formula counts exactly the escaped marked copies, not merely witness existence.
+
+Specialize H=C15 type (3,5,1^k), n=8+k. There is one 3-orbit and one 5-orbit. Each unequal shore profile pair is one of {3,empty}, {5,empty}, {3+5,empty}, {3,5}, with the remaining sites fixed. Feasibility for occupied masses A,B requires r≥max(A,B), k≥2r−A−B. For r=3 existence iff k≥3; for odd r≥5 the pair {3,5} minimizes fixed-site cost and existence iff k≥2r−8. r=1 impossible. Thus the number of distinct graph witnesses in this subfamily is
+
+    W_bip(k) = [k≥3] + max(0, floor((k−2)/4)+1),
+
+where the max term is interpreted as 0 for k<2. The total m^ev over these witnesses is the sum of the four explicit feasibility indicators over odd r. For k=0..12, W_bip = 0,0,1,2,2,2,3,3,3,3,4,4,4; marked totals 0,0,1,2,2,3,4,5,5,6,8,9,9. Checked formula by 25 finite k cases. The n=10 K5,5 witness is exactly the first event; the n=11 two disjoint-join witnesses lie outside this restricted subfamily. This contributes to W+E_wit of the defect identity, but does not control tournament fusion E_T, other witness types, or sign-even excess. No global positivity proof.

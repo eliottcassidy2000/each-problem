@@ -1487,7 +1487,18 @@
         "shared odd-even tiling carrier",
         "norm-zero rotor refinement"
       ]
+    },
+    {
+      "id": "T10.3",
+      "commit": "9f267200ca40e60a3724295299e6f17fc635d187",
+      "topics": [
+        "RH inverse-zeta Plancherel energy",
+        "Pollock Eisenstein factor chart",
+        "prime-power singular cubic fibers",
+        "Fermat Gaussian/Eisenstein/golden mixed characters",
+        "PGL2 Fermat projective lines and Petersen Moore rigidity"
+      ]
     }
   ],
-  "next": "T10.3"
+  "next": "T06.1"
 }

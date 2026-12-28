@@ -1,0 +1,9 @@
+# S78: compactly supported Euler read detects isolated runner witnesses
+Source https://github.com/eliottcassidy2000/math/commit/3be806043bd1aa9ae7c0ab010f798ca88e16b6ad (HYP-3242).
+Status: exact topological identity, not a lower bound for clearance.
+
+Let U be union of the open danger arcs at threshold 0<h<1/2 on the circle, C the closed safe set. Split each runner's D_v into its v open arcs. The complement C is a compact finite union of intervals and isolated points (or empty). Since the circle has compactly supported Euler characteristic zero, chi(C)=-chi_c(U). Every intersection of a nonempty set of individual open arcs is a finite union of open intervals (each arc length<1), with chi_c=-number of components. Hence inclusion-exclusion with compactly supported Euler characteristic gives
+#components(C)=sum_{empty!=J}(-1)^{|J|+1} #components(intersection of individual arcs J).
+This integer is positive exactly when a witness exists, including isolated points. It differs from the measure-weighted alternating sum, which fails at isolated points. The whole-circle union is handled by chi_c(circle)=0, and C empty yields zero. Since danger arcs are nonempty, C cannot be the whole circle.
+
+A sweep gives an equivalent local certificate. At each endpoint record left-open cell covered?, endpoint covered?, right-open cell covered? (strict danger memberships). Every safe open-cell run begins at a safe endpoint with left covered; isolated safe points have both left and right covered. Thus chi(C) counts endpoints with left covered and endpoint safe. At a primitive AP equality time both neighboring cells are covered, so the marked point count is phi(q), not a zero measure. Intersections cannot be reduced just to nonempty nerve faces unless their component count is one. No equality here to a degree depending only on p: the physical endpoint marks are still the substantive burden.

@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **5/115**. Next **C069**. Continue C065…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **6/115**. Next **C070**. Continue C065…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -13,3 +13,5 @@
 |C067|[Exact Hamilton run-overlap expansion, lognormal defect clock and arbitrary defect rank](https://github.com/eliottcassidy2000/each-problem/commit/ea0c25c86a39f4814a90fd545e8dfedd2d0a7fa6)|
 
 |C068|[Next subdominant odd Burnside bit and exact paired wheel gate](https://github.com/eliottcassidy2000/each-problem/commit/288d77cfc68aab29d5dae9325f0111f4ccccca91)|
+
+|C069|[Marked sieve variance and exact local gate debt](https://github.com/eliottcassidy2000/each-problem/commit/fecc5ab4de86d27a3bfb4f6778bbc1eff8fe7244)|

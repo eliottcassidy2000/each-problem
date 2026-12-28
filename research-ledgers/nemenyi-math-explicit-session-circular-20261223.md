@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **470 = kind-pasteur:2026-03-16:S116n7**, completed **872/5432**.
+The audit recovery is complete. Current next index **473 = kind-pasteur:2026-03-16:S116n10**, completed **875/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1302,3 +1302,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 870 | 467 | kind-pasteur:2026-03-16:S116n4 | [Augmenting every 42-smooth residue by cyclic-triangle count still leaves full surjectivity](../chan-pak/nemenyi-curvature-augmented-modular-surjectivity-20261228.md) — 0ca6fba22771e2b7193f07ee75a6be958031a968 |
 | 871 | 468 | kind-pasteur:2026-03-16:S116n5 | [Odd carousel tournaments realize every prescribed odd automorphism order](../tournament-symmetry/nemenyi-odd-carousel-automorphism-eisenstein-types-20261228.md) — 7fe63e09e1e8f44a325f3dc0e6147e039b24c121 |
 | 872 | 469 | kind-pasteur:2026-03-16:S116n6 | [One return inside a poisoning-pair module yields exact binary carry valuations](../chan-pak/nemenyi-one-return-poisoning-pair-binary-carry-20261228.md) — cfc086233d2166b16868fa7186bf273a63156a4d |
+| 873 | 470 | kind-pasteur:2026-03-16:S116n7 | [Cayley quarter-turn has exact CRT fixed-point law and no two-cycles](../number-theory/nemenyi-cayley-period-four-prime-power-projective-20261228.md) — fade1635067718f298f08c4e7f72e5bf665f8b80 |
+| 874 | 471 | kind-pasteur:2026-03-16:S116n8 | [Hamilton chambers have an exact square and hexagon compatibility law](../tournament-hamilton-counts/nemenyi-permutohedron-hamilton-face-local-law-20261228.md) — 78068da00e585ea91ef2e6bdddcf4dbe61922f10 |
+| 875 | 472 | kind-pasteur:2026-03-16:S116n9 | [Seven is excluded by strong score majorization, not simplex topology](../chan-pak/nemenyi-seven-exclusion-score-majorization-20261228.md) — b4c0efaa33fc70da667527f7cf69217348926f7e |

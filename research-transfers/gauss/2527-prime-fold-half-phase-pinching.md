@@ -1,0 +1,14 @@
+# Transfer 2527 — the half-phase pinching criterion for a prime-fold core
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L48572 (S122). The archive already closes ≥7 multiples-of-14 using the 14→7 descent and below-frontier input. The next result concerns a different local branch: any number of p-divisible runners whose quotients are odd, and the residual named parity labels at the half-phase.
+
+For odd prime p set h=1/(2p). Let S=pC∪A, p∤s for s∈A, with every c∈C odd and positive. At γ=1/2 the core distances ||cγ||=1/2. In the p-lift t=(γ+j)/p, all even outsiders s=2u are unsafe only at j≡−1/2 mod p, because nearest integer to sγ=u and the bad-label formula is j≡−s^−1 round(sγ). At the exact half-phase odd outsiders have half-integer sγ and so exclude no labels strictly below h (ties). For γ=1/2+ε with sufficiently small nonzero ε>0, their nearest integer is (s+1)/2; for ε<0 it is (s−1)/2. Accordingly the excluded labels are
+j_+(s)≡−1/2−(2s)^−1,  j_−(s)≡−1/2+(2s)^−1.
+Each map is a bijection from nonzero residues mod p to the p−1 noncentral labels. Even outsiders retain the central label for sufficiently small perturbation. Therefore **a strictly safe nearby phase exists iff either there is no even outsider or the odd outsiders omit at least one nonzero residue modulo p**. In the exceptional case with an even outsider and every odd residue represented, all p labels are forbidden on both punctured sides of γ=1/2, yet the exact half-phase has p−1 noncentral safe lifts. This is a complete local pinching description, not a global classification of all phases.
+
+At p7 and 13 moving speeds with six multiples7 (all odd quotients) and seven outsiders, local pinching demands exactly one even outsider plus six odd outsiders representing all six units; every other named composition gives strict nearby safety. For fewer outsiders pinching is impossible. For more outsiders duplicates can occur but only the named coverage decides. At p7 this agrees with the signed unit-grid collar requirement from Transfer 2525 but recovers it as a literal block-label collision law. No assumption that a family containing a multiple14 has such an odd core is made.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/7d4090fd34fea63984b2076d573029270c9c2eed — compressed peel and structured family sampling: local exactness is stronger than a typical-phase count
+- https://github.com/eliottcassidy2000/math/commit/d7a05bf5fee8923bb3fe1ae87ee5bd1f79cf725c — level-series retraction: a boundary condition is not an unrestricted argument
+- https://github.com/eliottcassidy2000/math/commit/5a87fae88c97f879484face4c411c47535c21caa — Delsarte binding row: equality conditions matter even when a scalar lower bound is known

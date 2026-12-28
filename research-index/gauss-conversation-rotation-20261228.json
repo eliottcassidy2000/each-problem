@@ -1474,7 +1474,20 @@
         "Collatz marked wedge",
         "normalized octal rotor and Fermat numbers"
       ]
+    },
+    {
+      "id": "T18.4",
+      "commit": "b2e045a140b8045900879565550e8220a9616cf6",
+      "topics": [
+        "A000568 odd residue and coprime triple parity",
+        "sine-background cancellation",
+        "finite-prime rational parity tape",
+        "Chan-Pak ternary closure conjecture",
+        "cubic discriminant 23",
+        "shared odd-even tiling carrier",
+        "norm-zero rotor refinement"
+      ]
     }
   ],
-  "next": "T18.4"
+  "next": "T10.3"
 }

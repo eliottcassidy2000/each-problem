@@ -1,0 +1,10 @@
+# Discriminant valuation verifies both root packets (transfer207)
+Source pinned math7aa86d85a019c1b5744e217af7c38e608234b470, index4852, mac-mini July22 S167 commit e59890fa33b87c34aef186df4131f3cd9f58071e (historic independent closure audit). We add an external arithmetic consistency check, not claim a new Lean audit.
+
+Let Phi=x^M-tR(x), deg R=d=M+N, M,N>0, endpoints nonzero. Over characteristic zero with t-adic valuation, the two Newton slopes give M small roots of valuation 1/M and N large roots of valuation -1/N. Within the small packet the rescaled leading roots solve y^M=R(0), hence are distinct. Within the large packet the rescaled leading roots solve y^N=1/lc(R), also distinct. Thus every small-small difference has valuation 1/M, every large-large and mixed difference has valuation -1/N.
+
+For the monic polynomial Phi/lc(Phi), the discriminant valuation is
+2[C(M,2)/M-C(N,2)/N-MN/N] = -d.
+The original polynomial has lead coefficient -t lc(R), valuation1, so its discriminant has valuation (2d-2)-d=d-2 exactly. This is a useful one-number verification of both slopes plus all within-packet separations, stronger than product valuation alone. At d=2 it gives a unit discriminant; d>2 a vanishing discriminant at the degeneration with precise order.
+
+The same argument works over any field of characteristic not dividing M N, using separability of the leading binomials (and a valued splitting extension). If characteristic divides M or N it still gives a lower bound d-2 when separable Phi, because differences within that packet may cancel to higher valuation; exact equality then need not hold. For example char2, M=2,N=1,R=1+x³+x gives derivative -t(x²+1) and discriminant higher than d-2 (direct resultant gives valuation at least 2). No assertion of an all-characteristic equality or new GMC2 proof. The discriminant computation is a separate consistency certificate, not a replacement for formal hypothesis audit.

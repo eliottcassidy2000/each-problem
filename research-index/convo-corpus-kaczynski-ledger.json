@@ -990,6 +990,21 @@
         "factorial triangular prime-power cuts",
         "primitive weighted trace correction with rank and torsion"
       ]
+    },
+    {
+      "chunk": 91,
+      "lines": [
+        36401,
+        36800
+      ],
+      "proof": "f87d210352a5c6811216c04b7d79fe4f3d0b3bff",
+      "topics": [
+        "Chan–Pak component factorization and finite realizability decision",
+        "formal carry polynomial obstruction at heights 13 and 41",
+        "level 11 Hecke Gaussian rotation and Fibonacci mod 3",
+        "signed quadratic triple and Zsigmondy 63",
+        "critical parameter trace shadow and exact Frobenius factor inventory"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

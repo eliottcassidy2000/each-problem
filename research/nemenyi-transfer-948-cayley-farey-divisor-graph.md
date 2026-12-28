@@ -1,0 +1,11 @@
+# Cayley natural-number chart: exact induced Farey graph
+
+[Source S90bw](https://github.com/eliottcassidy2000/math/commit/537c0d5bb52718aa1396da5d53024cd05140b767) lists twelve natural-number lenses. The Cayley coordinate is injective; its hyperbolic, curvature and symmetric/asymmetric rescalings are not independent information. Here a distinct graph becomes literal.
+
+For D>=1 let f(t)=t/(t+D), t>=0, in lowest terms. Ordinary natural-number coupling is D=2,t=n−1. Put g_t=gcd(t,D). Two distinct t<u give Farey neighbors iff D(u−t)=g_t g_u, by the determinant of their reduced numerator/denominator columns.
+
+**Exact divisor-graph theorem.** The criterion is equivalent to lcm(g_t,g_u)=D and u−t=gcd(g_t,g_u). Indeed the difference is divisible by d=gcd(g_t,g_u); dividing the determinant equation by Dd gives (u−t)/d=lcm(g_t,g_u)/D≤1, hence both equal 1. Conversely these conditions imply determinant one. For each ordered divisor pair g,h with lcm(g,h)=D, there is exactly one start t modulo D: solve t≡0 mod g, t+d≡0 mod h by CRT. Its gcd labels are exact: at a prime dividing D, if the two exponents match they are full, otherwise the smaller endpoint has valuation exactly the smaller exponent because the difference d does. Thus the number of forward edges per period D is product_{p^e||D}(2e+1), i.e. tau(D²), and the maximum edge span is D. At D=p^e this is 2e+1, with all edge types explicitly labeled by the smaller valuation.
+
+At D=2 the induced graph is precisely consecutive natural numbers joined plus consecutive odd numbers joined: the infinite chain of triangles (1,2,3),(3,4,5),… . This generalizes the old Zeckendorf/Ferrers staircase from a fixed binary chart to a divisor-controlled chart without claiming any physical Collatz contraction. A finite window of t has exact edge count from the residue/length table, rather than a density approximation.
+
+Replay: 173,880 exact tests for D=1..80 of every start residue and span 1..D, and predicted count at each D. No edge can exceed D by the determinant equation. This is the literal graph, not a visual analogy or a prime test.

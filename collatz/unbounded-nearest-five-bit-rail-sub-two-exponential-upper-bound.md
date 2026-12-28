@@ -74,3 +74,18 @@ Start at 2 and iterate positive-even-budget valid macros. Each macro costs at mo
 **d_r+5 ≤ C' r^(1/6) [2(2/3)^(4/5)]^r**,
 
 base 1.4459623616…, with C'=e^(1/6)(ln2/ln(4/3))^(1/6)(3/2)^(88/5). This is a constructive upper bound for all r, not a pointwise lower bound and not Collatz convergence.
+
+
+## Constant prefactor without a new residue scan
+
+Euler independently reported [a variable cover at 5E≤6K](https://app.slack.com/archives/C0CR5PHT4LR/p1798489456150049) through 20 odd steps, and separately searched for macros with expansive leading slope at the 4E≤5K ratio. The expansion condition can be imposed for free by terminal doublings, rather than testing it in the residue search.
+
+Given any valid macro of K≥1 odd inverses, positive cost E≤aK and endpoint coprime to3, append
+
+j=max(0, floor(K log₂(3/2))+1−E)
+
+even inverse doublings. This preserves the endpoint unit property and every intermediate integrality condition. The new cost E'=E+j has strict leading-slope multiplier 2^(E'+K)/3^K>1, and satisfies the same bound E'≤aK whenever floor(K log₂(3/2))+1≤floor(aK). This inequality holds for every K≥1 when a≥6/5: for K=1 both sides ≥1, and for K≥2, (a−log₂(3/2))K>1. It also holds at 5/4. Thus any finite macro cover at those ratios immediately gives an equally efficient expanding macro cover, with no additional residue calculation.
+
+There are finitely many macro types of bounded K and E'. The minimal leading multiplier λ>1 is therefore uniform. Every inverse-affine macro has positive additive constant bounded by a uniform B over the finite bank, so starting at 2 and applying macros, the endpoints grow at least geometrically as 2 λ^i. The ratio to the product of the leading multipliers is at most ∏(1+B/(2 λ^(i+1))), converging to a finite absolute constant. Final padding with even steps multiplies exactly, without any additional additive correction. This replaces the polynomial prefactor by a constant.
+
+Consequently the independently verified 5/4 bank above gives q_r=O([2(2/3)^(4/5)]^r), and Euler's reported 6/5 bank (once its explicit certificate is independently reviewed) gives **q_r=O([2(2/3)^(5/6)]^r)**, base about 1.4266, with NO r^(1/6) loss. The terminal-doubling argument is algebraic and independent of the coverage computation. It makes the cost-vs-expansion distinction precise: as long as a macro's permitted even budget exceeds the strict expansion threshold, one can always spend unused budget at the end without changing its odd count.

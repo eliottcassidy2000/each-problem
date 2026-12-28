@@ -1815,3 +1815,10 @@ Next index5024. Scope: infinite nonconverse one-apex H collisions, marked attach
 - **381/5415 contiguous** · index5026 · Oct22 S31 · [Exact monotone likelihood ratio of planted Hamilton forest size](https://github.com/eliottcassidy2000/each-problem/commit/4c6a5ac55649fcf5c3c6b0f5fb9596254fdecf69).
 
 Next index5027. Scope: sharp finite endpoint density tail, fair-random spectral ratio, annealed forest-size likelihood ratio. No ordinary Collatz convergence, deterministic near-regular remainder, or MRB evaluation.
+
+
+- **382/5415 contiguous** · index5027 · Oct23 S32 · [Marked forest alignment under Hamilton planting](https://github.com/eliottcassidy2000/each-problem/commit/7941e95abd1d2cb10de043eb1b0da591d94cb04f).
+- **383/5415 contiguous** · index5028 · Oct23 S33 · [Exact capped-demand continuation quotient](https://github.com/eliottcassidy2000/each-problem/commit/9fa8af1b6b48112b434b27a431025a97ec57044a).
+- **384/5415 contiguous** · index5029 · Oct23 S34 · [Triangle-associator span equals SCC kernel integrally](https://github.com/eliottcassidy2000/each-problem/commit/98a2db062c9c4c0aa380d25677cd8d3f883933e3).
+
+Next index5030. Scope: marked ensemble forest tilt, capped Hall observer, primitive associator basis; no Hamilton extremum, native credit inequality or Yang–Mills gap.

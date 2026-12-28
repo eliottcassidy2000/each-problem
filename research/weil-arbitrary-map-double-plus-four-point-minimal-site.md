@@ -1,0 +1,13 @@
+# Every linear map is a two-plus factorization on a four-point site
+
+Let D:A→B be any homomorphism of modules over a commutative ring. Choose a direct sum B=B_U⊕B_V (including a zero summand). Put C=coker D and q:B→C.
+
+The site is the finite downset space on the diamond-shaped poset with two incomparable maxima u,v above both incomparable minima a,b. X=all points, U={u,a,b}, V={v,a,b}, W={a,b}. It has two more proper nonempty opens {a},{b}. Define the presheaf P by
+- P(X)=A, P(U)=B_U, P(V)=B_V, P(W)=C, P({a})=P({b})=P(empty)=0.
+- X→U,V restrictions are the components of D. U→W is q on the first summand, V→W is -q on the second. X→W is zero because qD=0, with all further maps zero.
+
+All maps commute. Covers of U or V must contain the whole chart, so plus leaves these modules alone, while P⁺(W)=0 from W={a}∪{b}. The cover X=U∪V is the minimal cover of X by maximal principal opens and has no proper refinement of either maximal chart. Its matching family condition is q(b_U+b_V)=0, so P⁺(X)=im D as an actual submodule of B. After plus, restrictions to W are zero; therefore P⁺⁺(X)=B freely. The canonical maps on global sections are exactly A→im D→B (coimage-image factorization). This works over every ring and retains torsion and all maps, not just dimensions. The construction is functorial for commutative squares respecting the chosen summands; take B_V=0 to realize arbitrary squares.
+
+Minimality among finite T0 spaces for presheaves of modules with P(empty)=0: each open has a canonical cover by the principal downsets at its maximal elements. Such charts have only trivial covers. In a poset of <=3 points, any pair of incomparable maxima has at most one common lower point, so all pairwise chart intersections are principal or empty. Plus sections on any open are therefore the compatible families of the unchanged principal-chart modules. That prescription already defines a sheaf: compatible local families over an open cover assemble uniquely to one family on all principal charts, with consistency checked on their unchanged pairwise intersections. Equivalently, the same argument gives P⁺=sheafification in any finite T0 space with every pairwise principal intersection principal or empty. Hence a genuine second-plus enlargement needs >=4 points, and the diamond exhibits it for every nonsurjective D. A noninjective D exhibits the simultaneous first-plus identification.
+
+This is a constructed finite-site realization, not a claim that physical graph repair equals sheafification intrinsically. For an incidence map with pinned roots, choose the summands as any partition of the edge readings. Kernel and cokernel become exactly the separate first and second obstructions.

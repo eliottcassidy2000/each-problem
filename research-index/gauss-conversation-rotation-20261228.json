@@ -1219,7 +1219,26 @@
         "tetrahedral disjoint edges",
         "microcosm macrocosm"
       ]
+    },
+    {
+      "id": "T12.3",
+      "commit": "7328bbf8ff1743fef29ef8d3225098d131cbfe73",
+      "topics": [
+        "Petersen rooted shell",
+        "divisor layers",
+        "ternary profiles",
+        "Berggren order",
+        "spherical/Pythagorean 3/4/5",
+        "Gaussian eighth-turn",
+        "C24 C120 integral rank",
+        "binary icosahedral",
+        "Fermat factors and quadratic characters",
+        "Gaussian orientation toggles",
+        "Zsigmondy",
+        "Collatz wedge",
+        "affine Mersenne synchronization audit"
+      ]
     }
   ],
-  "next": "T12.3"
+  "next": "T22.3"
 }

@@ -1948,3 +1948,9 @@ Next index5081. Scope: asymptotic coherent carrier rarity and subgroup count, na
 - **438/5415 contiguous** · index5083 · Oct27 S73 · [All-arity modular marginal rank and weighted loss](https://github.com/eliottcassidy2000/each-problem/commit/4ac1d7a397c85bd43885fc5bedbdb1e4068a516c).
 
 Next index5084. Scope: induced uniform-input (not stationary) Syracuse metric; local quartic image (no Hasse theorem); marginal linear information (not ROOT forcing). 
+
+
+- **439/5415 contiguous** · index5084 · Oct27 S74 · [Mixed-period golden lift intersection and product](https://github.com/eliottcassidy2000/each-problem/commit/de7200a018f4413ce88176efdb707ccd0e461fdc).
+- **440/5415 contiguous** · index5085 · Oct27 S75 · [Sharp growing-arity flat-target threshold](https://github.com/eliottcassidy2000/each-problem/commit/cbcb4d18608d9434712008d061e7f3fd06900b23).
+
+Next index5086. Scope: source-preserving golden additive ideals and full arity grammar (not fixed founder library). No physical Collatz descent or Moore57 existence proof.

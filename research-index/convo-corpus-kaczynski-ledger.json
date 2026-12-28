@@ -438,6 +438,19 @@
         "equivariant 16-state embedding",
         "C4 V4 bridges and D8 A4 obstructions"
       ]
+    },
+    {
+      "chunk": 107,
+      "lines": [
+        42801,
+        43200
+      ],
+      "proof": "d6edacff4d3ad5ca04186894b1d03692d63f7a46",
+      "topics": [
+        "Moore integral pentagon bases",
+        "transport weights",
+        "root intersection adjacency reconstruction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

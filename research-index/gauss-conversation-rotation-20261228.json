@@ -1579,7 +1579,18 @@
         "superior highly composite records",
         "native odd Collatz radical obstruction"
       ]
+    },
+    {
+      "id": "T30.3",
+      "commit": "6637c99bbc1acc34c4fee2e59244e029e5871b63",
+      "topics": [
+        "Fermat Collatz quadratic norm rail",
+        "first six prime return gaps",
+        "all fixed homogeneous growing-module obstruction",
+        "conditional Chan-Pak count-axis",
+        "absolute geometry flag comparison"
+      ]
     }
   ],
-  "next": "T30.3"
+  "next": "T24.4"
 }

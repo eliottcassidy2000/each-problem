@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 82,
+  "next_chunk": 83,
   "completed": [
     {
       "chunk": 66,
@@ -152,6 +152,15 @@
       ],
       "commit": "7f4fe5faee8e08a957dceda0d22e04467af0f73b",
       "topic": "exact complement-line window descent, reflection completion count and universal two-plus factorization"
+    },
+    {
+      "chunk": 82,
+      "lines": [
+        40501,
+        41000
+      ],
+      "commit": "f336d31230111e0ad6fb9334ca8d784f8437ace7",
+      "topic": "factorial-triangular dyadic address obstruction, ten-million residue certificate and fixed-offset CRT barrier"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

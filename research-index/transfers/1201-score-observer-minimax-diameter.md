@@ -18,7 +18,9 @@ Use predicted signs in expectation q_e=clip((Bᵗφ)_e,−1,1) at an optimal dua
 q·w≥σ·φ−Σ(|(Bᵗφ)_e|−1)_+=C,
 so expected loss (M−q·w)/2≤(M−C)/2.
 
-**Feasible prediction caveat:** the preceding clipped q need not itself satisfy Bq=σ. A possible route to a feasible predictor with the same guarantee is to maximize the minimum of x·w over x∈conv F. By the finite minimax theorem and symmetry of the dot product, this value is min_{y∈conv F} max_{x∈conv F} x·y. For each y∈conv F, choose x=y to obtain ||y||²; this alone does not imply C. Instead use the following stronger direct argument: for an integral optimum z, the optimal flow complementary slackness gives a dual potential with z_e≠0 only where the clipped q_e equals z_e, and z_e=0 only where |(Bᵗφ)_e|≤1. On the zero-edge Eulerian graph, q_e is then a gradient, so for its Eulerian orientation u, q·u=0. To see whether the feasible and unrestricted games agree in general, one still needs a feasible predictor satisfying x·w≥C for all w. This note therefore claims the minimax equality only for unrestricted randomized predictions. The diameter theorem and unrestricted error are exact; the feasible constraint is a separate open test here.
+## Feasible prediction is strictly harder
+
+The preceding clipped q need not itself satisfy Bq=σ. Indeed for the complete nearly regular tournament on n=2m (m≥2), the minimax loss with output constrained to a feasible orientation is (M−1)/2, rather than (M−m)/2. Average any mixed feasible prediction under permutations of the m high-score and m low-score vertices separately; the worst-case expected loss cannot increase. By symmetry expected internal signs vanish, and the cross sign from high to low is 1/m (the net divergence of each high vertex is 1). Every feasible actual orientation has total cross sign m, hence this averaged prediction has dot product 1 with every actual orientation. The averaged predictor exists by consistency of the fiber. This proves the exact constrained value as well. At n=4 it is 5/2 rather than 2. The unrestricted theorem is thus deliberately a prediction theorem, not a score-realization theorem.
 
 ## Consequences
 

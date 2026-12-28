@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **425 = kind-pasteur:2026-03-16:S114**, completed **827/5432**.
+The audit recovery is complete. Current next index **428 = kind-pasteur:2026-03-16:S116j**, completed **830/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1257,3 +1257,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 825 | 422 | opus:2026-03-15:S90o | [Golden shadow excluded from tournament spectra](../tournaments/nemenyi-golden-shadow-not-tournament-eigenvalue-20261227.md) — 14cef95605ac1eb5c7fe1bdb0245af319b83790c |
 | 826 | 423 | opus:2026-03-15:S90p | [Metallic and tribonacci gap strictly shrinks](../algebra/nemenyi-weighted-tribonacci-memory-gap-monotonic-20261227.md) — 9b2a23617ffea358186d854065900cfa3478f4fb |
 | 827 | 424 | kind-pasteur:2026-03-16:S113 | [Delannoy diagonal count has independent Bernoulli representation](../combinatorics/nemenyi-delannoy-diagonal-count-poisson-binomial-20261227.md) — fb0e42001f6fe5f03f3e72437e58d49ea37b4498 |
+| 828 | 425 | kind-pasteur:2026-03-16:S114 | [Square Delannoy coefficients distinguish primes and prime squares](../combinatorics/nemenyi-delannoy-frobenius-prime-square-observer-20261228.md) — 0a00cc7099d52d9de2631582911448639d2003e6 |
+| 829 | 426 | kind-pasteur:2026-03-16:S115 | [The golden exceptional-point discriminant level gives a non-torsion elliptic point](../elliptic-curves/nemenyi-golden-discriminant-level-minus44-rank-20261228.md) — 268e2db2823d619fadcde89e4c387b45ee1da8b7 |
+| 830 | 427 | kind-pasteur:2026-03-16:S116 | [Every nontrivial prime cyclic affine subgroup reaches a complete group in one step](../groups/nemenyi-paley-affine-sophie-germain-automorphism-tower-20261228.md) — 60c00f94f127bb0805a6bf04a40dac300af05dd3 |

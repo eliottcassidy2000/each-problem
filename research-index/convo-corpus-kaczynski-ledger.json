@@ -425,6 +425,19 @@
         "marked 16-state commutator geometry",
         "regular four-clock obstruction"
       ]
+    },
+    {
+      "chunk": 100,
+      "lines": [
+        40001,
+        40400
+      ],
+      "proof": "ec2cbb62fd784f5370136fe31ec18b369fb199e6",
+      "topics": [
+        "Cayley rooted trees 125",
+        "equivariant 16-state embedding",
+        "C4 V4 bridges and D8 A4 obstructions"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

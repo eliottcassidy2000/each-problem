@@ -702,6 +702,20 @@
         "Heisenberg cubic address",
         "full affine Moore rail spectra and intrinsic automorphism group"
       ]
+    },
+    {
+      "chunk": 4,
+      "lines": [
+        1601,
+        2000
+      ],
+      "proof": "28edd1dd330ad2ca762fece01dd04c2947c0c462",
+      "topics": [
+        "compressed primitive root clock",
+        "prime-sheet log cover",
+        "tetrahedral parity",
+        "three-missing rail cyclotomic gates"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

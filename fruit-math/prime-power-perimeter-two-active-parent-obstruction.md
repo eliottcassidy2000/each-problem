@@ -30,7 +30,7 @@ The reciprocal sides are tX,sY,stZ up to common scale. The perimeter and score i
  sX | Y+tZ,
  tY | X+sZ,
  Z | tX+sY.
-For example the first follows from L mod s (X unit) and integrality of L(tX+sY+stZ)/(stXYZ) mod X; the other two follow by symmetry. Conversely these three congruences give XYZ divisibility of that numerator; the remaining prime powers in L/(st) and a factor 2 must still be checked for integer score. This is a useful next arithmetic bank, not a classification of all score-four rational triples.
+For example the first follows from L mod s (X unit) and integrality of L(tX+sY+stZ)/(stXYZ) mod X; the other two follow by symmetry. Conversely, under the stipulated coprimalities, these three congruences imply both st|L and XYZ|(tX+sY+stZ). The sole remaining integrality condition is parity: (L/(st))((tX+sY+stZ)/(XYZ)) must be even, since this integer equals 2(N+3). Together with the reciprocal triangle this is an exact two-active-carrier arithmetic test. It is not a classification of all score-four rational triples.
 
 ## Connections
 - [Torus-square exchange](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/torus-square-exchange.md): the old dyadic proof is the s=2^k special case. Here the zero-active and one-active classification needs no dyadic parity and excludes all odd prime-power denominators.

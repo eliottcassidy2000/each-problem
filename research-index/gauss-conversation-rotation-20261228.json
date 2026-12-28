@@ -1081,7 +1081,23 @@
         "Egyptian-fraction loop",
         "Fermat/Pollock/Moore/Collatz/120-degree golden geometry targets"
       ]
+    },
+    {
+      "id": "T09.2",
+      "commit": "7d7d7e9c06f45b980bb19b69b3ddd83558bbac8d",
+      "topics": [
+        "mixed cyclotomic sheets",
+        "1,2,4,8 ladder",
+        "elementary abelian cube group algebra",
+        "hidden triple interaction",
+        "cyclic vs binary clock",
+        "Clifford reset",
+        "Zsigmondy prime-power return clocks",
+        "Egyptian reciprocal loop",
+        "Möbius successor and multiplication",
+        "observer-relative developmental analogy"
+      ]
     }
   ],
-  "next": "T09.2"
+  "next": "T16.4"
 }

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 10,
+  "next_chunk": 11,
   "completed": [
     {
       "chunk": 66,
@@ -368,6 +368,15 @@
       ],
       "commit": "6378cfe5b490fef06f19d090b8493e1ff651546b",
       "topic": "rational Petersen pair cover of the companion quintic and geometric/arithmetic monodromy"
+    },
+    {
+      "chunk": 10,
+      "lines": [
+        4501,
+        5000
+      ],
+      "commit": "01e66c218143882d254992822ce4e82283d4b7ed",
+      "topic": "unmarked half-deck Wasserstein transport equivalent RH criterion, every fixed p>=1"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

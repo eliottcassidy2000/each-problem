@@ -730,6 +730,20 @@
         "marked collision lattice",
         "three-missing rail finite prime cutoff and third gate"
       ]
+    },
+    {
+      "chunk": 38,
+      "lines": [
+        15201,
+        15600
+      ],
+      "proof": "ab5c0f55703e696891d87aca25ced902e691417c",
+      "topics": [
+        "Petersen binary critical register",
+        "F4 triality",
+        "determinant contact algebra",
+        "three-deletion affine symmetry"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

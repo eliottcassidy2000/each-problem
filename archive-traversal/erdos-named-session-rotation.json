@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2560,
+  "next_index": 2561,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3974,6 +3974,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-klein-s15-cyclotomic-zero-to-child-counts.md",
           "commit": "d3a60c4d533362f391c2df056e701f9be4a6bf79",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2560,
+      "id": "klein:2026-06-29:S16",
+      "source": "50e459de20cf37a448779f47507d716dd315fc29",
+      "output": "lonely-runner/erdos-named-02560-klein-s16-positive-measure-gap-and-finite-zero-loci.md",
+      "commit": "a7d88eb4f754144173e2948de5f966fbeac9cb91",
+      "proof": "Uniform positive mass gap at fixed cardinality; finite effective rational zero-direction subspace tree for strict threshold; distinguishes weak LRC and 3/pi².",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/compactness-vs-construction/erdos-fixed-cardinality-positive-mass-gap.md",
+          "commit": "ff85d287119ef30a686b2534235cdcfd526b0031",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "14/erdos-klein-s16-positive-mass-gap-fixed-speed-count.md",
+          "commit": "6425401a0c1b15ab90135fe4e613f0f9fd82c278",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-klein-s16-measure-gap-to-rational-relation-tree.md",
+          "commit": "b23a8dce4bf33dd8cb8f1d2c1b0ed39940135ad0",
           "verified": true
         }
       ]

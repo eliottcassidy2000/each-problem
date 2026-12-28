@@ -13,7 +13,7 @@ Exact ordered split counting at the apex yields
 ```
 H(x)=1+Σ_(i<j) x_i(1−x_j)[2^(j−i−1)+1[j=i+1]].
 ```
-For an interior apex, the last prefix site i and first suffix site j define two increasing old subpaths. If j>i then j=i+1, one cut; otherwise the j−i−1 exponent is interpreted with the earlier index first, giving 2^(distance−1) choices between the two physical endpoints. Including empty prefix and suffix gives x_1+1−x_m; the non-inversion adjacent cuts add the number of 01 ascents. Their sum is 1 plus the number of 10 descents, producing the displayed weights. Equivalently use the odd-cycle argument in the prior inversion theorem.
+For an interior apex, the last prefix site i and first suffix site j define two increasing old subpaths. If j>i then j=i+1, one cut; otherwise j<i, and the old sites strictly between j and i can be assigned to either subpath, giving 2^(i−j−1) choices. Including empty prefix and suffix gives x_1+1−x_m; the non-inversion adjacent cuts add the number of 01 ascents. Their sum is 1 plus the number of 10 descents, producing the displayed weights. Equivalently use the odd-cycle argument in the prior inversion theorem.
 
 Every nonmonotone word has some 1 before a 0. Flip its leftmost 1 to 0. No earlier ones exist, no new inversion is created, and at least one positive inversion disappears. So H strictly decreases.
 

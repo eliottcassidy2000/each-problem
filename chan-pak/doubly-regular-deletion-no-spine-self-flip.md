@@ -1,0 +1,17 @@
+# Regular completion of spine flips: doubly regular deletion obstruction
+
+For a tournament T on n vertices with a named Hamilton path from x to y, let T' reverse every non-path arc. Write centered scores s_i=2d^+(i)-(n-1). Then s'_x=2-s_x, s'_y=-2-s_y, s'_i=-s_i otherwise. The squared-score change is 8+4(s_y-s_x). Therefore score multiset equality forces s_x-s_y=2, equivalently d^+(x)=d^+(y)+1. Under exactly this condition the new endpoint scores exchange the negated old endpoint scores, so the entire flipped score multiset is the negation of the original. Thus:
+score preservation iff the old score multiset is symmetric and the path starts one score above its end.
+This is all-order and not a grid-symmetry assumption. In particular no odd regular tournament can be self-flip on a Hamilton path, independently of its automorphism group.
+
+For even n=2m and nearly regular scores m,m-1, there is a unique regular completion U on n+1 vertices: add root v sending arcs to all high-score vertices and receiving arcs from all low-score vertices. Exactly the score-compatible Hamilton paths of T close to directed Hamilton cycles of U through v. On such a path, the unique regular completion of T' is U' obtained by keeping that Hamilton cycle and reversing *every other* arc: interior scores switch shores while endpoint scores do not. Hence T' is isomorphic to T iff U' is isomorphic to U through an isomorphism fixing v.
+
+New obstruction. For any odd n>=5 directed Hamilton cycle C in a tournament U, let S be its skew adjacency, C also denote the skew matrix of the oriented cycle, and R=S-C. The flipped matrix is S'=C-R. The two Gram matrices can never agree on these same labels:
+S'^2-S²=-2(CR+RC).
+If zero, R anticommutes with C. Relabel cycle positions cyclically. C has complex Fourier eigenvectors v_j with eigenvalues 2i sin(2pi j/n) up to sign; these n eigenvalues are all distinct for odd n (the second sine equality would require two integer indices summing to n/2 modulo n). Anticommutation maps v_j to a multiple of v_-j. Since R is skew for the bilinear transpose pairing, v_j^T R v_j=0, and v_j^T v_-j≠0. Thus that multiple is zero for every j, including j=0. Hence R=0, impossible for n>=5.
+
+For a doubly regular tournament U, S S^T=nI-J; this same Gram is invariant under every permutation of vertices. Consequently no Hamilton-cycle off-cycle reversal of a doubly regular U stays doubly regular, let alone isomorphic to U. Combining with unique regular completion proves:
+**Deleting any vertex from any doubly regular tournament of odd order at least five gives a tournament with no self-flip Hamilton path.**
+No vertex-transitivity or Paley construction is needed.
+
+This gives a new structural distinction among the early [S7 SC+SF kernel](https://github.com/eliottcassidy2000/math/commit/4309986ad80b5899ad16e5d6516eeb70f3f075ec) and the near-regular H-max candidates. Literal Paley(7)-vertex deletion has H=45, 24 score-compatible paths, zero self-flip witnesses. Independent enumeration of all 32768 six-site labelled tournaments gives two H=45 classes using lexicographically minimum bitmask in pair order (0,1),(0,2),...: masks 408 and1332, both automorphism group size3, with respectively six and zero self-flip Hamilton paths on a fixed labeled representative. Thus one maximizer can be in the SC+SF kernel without the Paley deletion being in it. The automorphism count alone does not decide the distinction. This disproves neither extremality of the Paley deletion nor proves any general even-order maximizer theorem.

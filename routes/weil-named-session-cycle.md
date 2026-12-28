@@ -1537,3 +1537,5 @@ Direct supplement [regular prime 11-site whole two-color profile and directed en
 - **255/5415 contiguous** · index4900 · Opus July24 S171 · [signed endpoint residue cover theorem and all 13 cores](https://github.com/eliottcassidy2000/each-problem/commit/7dd06c983acaa404a7173e5f579c698aca3f452d).
 
 Direct supplement [two-ended capped-deficit maximal logarithmic sharpness under both measures](https://github.com/eliottcassidy2000/each-problem/commit/3844f740c03bc27f9c328ab34ee3243ea1b36782), independently matched by peer. Next index4901. No defect-six or actual AP-free extremizer closure.
+
+Additional direct supplements: [all-board anti-twin regular prime injection](https://github.com/eliottcassidy2000/each-problem/commit/0f35586ed5ecb887d4e56d5d4fb3efed2ec7634c), [near-full entropy via frozen-anchor degree completion](https://github.com/eliottcassidy2000/each-problem/commit/ae3cab8b893ac77511ad673116c1254fe37ba908). These are binary reconstruction lower bounds, not an adaptive C3 upper bound. Contiguous cursor remains 255/5415, next index4901.

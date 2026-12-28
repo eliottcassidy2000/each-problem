@@ -1,0 +1,17 @@
+# Transfer 2402 — exact affine relation-lattice and zonotope gap penalty
+
+Source: https://github.com/eliottcassidy2000/math/commit/cdf0033f4a2041a850ec1951b54fd8dab132da6e (KPS S25 matroid/zonotope lens). Let distinct integer offsets e_1<...<e_k, k>=3, g=gcd(e_{i+1}-e_i), and let K={z in Z^k: sum z_i=sum e_i z_i=0}. In its real span W define Z=projection of [0,1]^k onto W; normalize volume by the projected lattice pi_W(Z^k). 
+
+**Theorem.** covol(K)=sqrt(k sum e_i^2-(sum e_i)^2)/g. The normalized zonotope volume is V=sum_{i<j}(e_j-e_i)/g. If u_i=(e_{i+1}-e_i)/g-1>=0, then
+V=k(k^2-1)/6 + sum_{i=1}^{k-1} i(k-i)u_i.
+Consequently the only minimizers are arithmetic progressions up to translation and scaling; any non-AP loses at least k-1, and equality at first excess k-1 means exactly one extra unit in an endpoint gap. This is a discrete structural floor for the affine lattice/volume, explicitly NOT a theorem that AP maximizes sector cover (which in fact fails at k12 in the source).
+
+Proof: the primitive Pluecker coordinates of the rank-two rational plane spanned by (1,...,1),(e_1,...,e_k) are (e_j-e_i)/g: all its integer two-minors have gcd g. By the exterior-power lattice formula their Euclidean norm is the covolume of that primitive plane's integer lattice, equal to covol(K) by orthogonal complement duality in Z^k. Squaring the norm and expanding gives k sum e_i²-(sum e_i)² over g². The projected lattice pi_W(Z^k) is the dual lattice of K (any integral linear functional on the primitive sublattice extends to Z^k), hence its covolume is 1/covol(K). The zonotope volume is the sum of absolute (k-2)-minors of the projected coordinate generators, by decomposition into parallelotopes. These are complementary Pluecker coordinates of the orthogonal 2-plane divided by its Euclidean norm. Normalizing therefore gives sum positive primitive differences. Finally a gap e_(i+1)-e_i is crossed by exactly i(k-i) pairs; summing unit gaps gives k(k²-1)/6. Every nonzero u incurs at least k-1; the coefficient equals k-1 only at an endpoint (for k=3 both gaps are endpoints). 
+
+Example k=12: the archived exception {0,...,10,12} has normalized volume 286+11=297 vs286 for {0,...,11}, yet is larger in p0. Thus a minimum-volume preference alone cannot prove max-cover coherence. This gives an exact numerical stability cost even when the candidate functional is not monotone in it. The Euclidean determinant bound from Lagrange's round short-relation window (https://github.com/eliottcassidy2000/math/blob/5acedded3d86d032a6fd556417b1a71e82563247/research/round-sine-window-short-relation-radius.md) similarly charges actual lattice shape, not raw gap.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/5a0cb59c611a0d56ea340b4b5845bdb18961c69c — klein-2026-06-30-S54: HYP-3765 -- (n+q)-witness PROVED (q coprime to n, top half: pair {q,n} vacates +-1 mod n+q => M>=2/(n+q)>1/n; coprimality sharp, q=7|14 fails) + witness GLIDE
+- https://github.com/eliottcassidy2000/math/commit/dc55194fee6b218fd175c3396e753f60f62e8b1e — oracle-2026-05-10-S4: tiling model analysis — SC/NS parity theorem, Zeckendorf class distribution
+- https://github.com/eliottcassidy2000/math/commit/e7f877ca0b01804aa36a890f08193fa15508f7a7 — opus-2026-07-01-S26: the biquadratic bridge -- sqrt21 is the OPEN-Q-108 residual; OPEN-Q-108 odd index = R-ODD Borsuk-Ulam degree = i*sqrt7 heptagon (THM-582); two order-2 structur
+The coprimality witness, Zeckendorf tiling decomposition and biquadratic bridge suggest an affine gap ledger instead of a scalar cover proxy.

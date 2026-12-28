@@ -1,0 +1,25 @@
+# S83 transfer: all unit-grid germs can agree while the true maximum tends to 1/2
+
+Source [mac-mini S83 / HYP-3257](https://github.com/eliottcassidy2000/math/commit/0b46ffc39f098eaf9009e3b1f2182a97fb6941b5). The three antipodal unit pairs mod14 are indeed one orbit of C3. But multiplication by 3 on the residue labels is not a symmetry of the physical safety function for an arbitrary speed set. Even for sets with identical residues and identical local binding slopes at every unit time, the global optimum can be radically different. This strengthens [S82's shifted-AP obstruction](https://github.com/eliottcassidy2000/each-problem/commit/1334fd59f897c49f3e0790d5472465b0a7185629), which changed the slopes.
+
+**Theorem.** Let n≥4 be even, A=nm with m≥1, and define
+S = {odd s:1≤s<n} ∪ {A+s: 2≤s<n, s even}.
+S has n−1 distinct positive speeds, gcd1, and one representative of every nonzero residue mod n. The safety function F_S(t)=min_s ||st|| has:
+1. Exactly the same value and left/right germ as AP {1,...,n−1} at every t=a/n with gcd(a,n)=1.
+2. Global maximum exactly (A+2)/(2(A+n+1)) = 1/2−(n−1)/(2(A+n+1)), attained at only the two points 1/2±1/[2(A+n+1)].
+
+Proof of (1): at a/n, put b=a⁻¹ mod n in {1,...,n−1}. It and n−b are odd, hence are *unmoved*. The other speeds have distance at least 2/n. Both active constraints run with the identical slopes b and −(n−b) on a sufficiently small neighborhood; the minimum is literally equal to the AP tent there, not just a matching scalar value. More explicitly, if |h|<1/[n(A+n−2+n−1)], every other constraint stays above the binding pair, by the Lipschitz bound and the 1/n margin. Thus all infinitesimal Taylor data on each side are identical; this is stronger than sharing a C3 orbit or a full residue support.
+
+Proof of (2): write epsilon=(n−1)/(2(A+n+1))<1/4. At t=1/2+1/[2(A+n+1)], odd speeds have safety 1/2−s/[2(A+n+1)], while the shifted even speeds have phase (A+s)/[2(A+n+1)] strictly below 1/2. The minimum is shared by n−1 and A+2. Reflect for the second maximizer.
+
+Conversely if F_S(t)≥1/2−e with e≤epsilon, speed 1 forces t=1/2+u, |u|≤e<1/4. All odd-speed phases lie in a real interval of length 2e<1/2 centered at 1/2. Each consecutive pair of odd speeds differs by 2, so the signed phase increments are identically 2u: the unique representative in (−1/2,1/2) of 2t mod1. Starting at 1/2+u and proceeding along the odd progression shows (n−1)|u|≤e. The first shifted even speed A+2 must have distance ≥1/2−e; since its phase is (A+2)u mod1, we need (A+2)|u|≥1/2−e. Combining gives e≥epsilon. Equality forces |u|=1/[2(A+n+1)], as claimed.
+
+At n14, the family fixes speeds {1,3,5,7,9,11,13}, shifts all six even speeds by 14m, and has the same complete C3 unit slope ledger as AP. Its M=(14m+2)/(2(14m+15))→1/2. Neither local slope equivariance nor residue complementarity can force the correct global bound. The actual slopes of the three AP antipodal pairs are (1,13), (5,9), (3,11) in one orientation or the other; they are not equal under the abstract C3 permutation. A rational cap is automatically a field element but writing it as Tr(cap/3) provides no independent arithmetic restriction.
+
+**Replay:** n even 4..28, m=1..12. Enumerate each distinct denominator s+v with s,v∈S, including s=v, and each reduced a/d in (0,1/2]. Every global maximum of F_S occurs at one such opposing signed linear contact (including a single-speed apex). 156 boards, 258,643 exact evaluations; values and unique half-circle witness match theorem. A separate n14, m=1..60 replay adds 247,313 exact evaluations, all agreeing. No floating point comparisons.
+
+## Three old structural sources
+- [Frame-switch modular tiles](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/tournament_frame_switch_modular_tiles_20261130/README.md): a chart change preserves the labeled slots yet does not preserve the tournament class. Here a residue chart with all unit binders unchanged still loses the height.
+- [120 marked torsors](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/120_marked_torsors_golden_tower_20261204/README.md): equivariant bijections of 120 physical chambers do not preserve edit costs. This distinguishes genuine Galois action on the label set from preserving the metric safety function.
+- [Five-state matrix trijection](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/matrix_tiling_trijection_five_states_20261205/README.md): two triangular frames need a diagonal sidecar. Here the missing sidecar is the nonunit speed height, invisible to every unit germ.
+Peer [exact 2/3 triangle regression under tiling frame switch](https://github.com/eliottcassidy2000/each-problem/commit/cca3428de9def44d68a5f29e1612cb03c3e19310) gives a genuinely retained Walsh projection rather than complete preservation. Our example retains the entire local phase-germ projection yet loses global extremality. The global LRC proof remains open.

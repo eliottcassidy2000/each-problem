@@ -1,0 +1,12 @@
+# Quantitative prime-log tone moments, not an explicit formula
+
+Source S116n27 https://github.com/eliottcassidy2000/math/commit/04cd2156fc6d9748e69c529966b1e53471b13d35. The archive sonifies log p with amplitude 1/sqrt(p). Its complex analytic signal (after rescaling time) is Z_X(t)=Σ_{p≤X} p^(−1/2) exp(it log p). No music is reproduced or generated here. This is a finite Dirichlet polynomial, not the Riemann explicit formula.
+
+Put S=Σ_{p≤X}1/p, S2=Σ1/p². For every fixed positive integer r, unique factorization gives the exact infinite-time moment
+    M_r=lim_{T→∞}(1/T)∫_0^T |Z_X(t)|^(2r)dt
+       = Σ_{Σ a_p=r} (r!/∏a_p!)² ∏p^(−a_p).
+In particular M1=S and M2=2S²−S2. Writing a multinomial distribution with probabilities 1/(pS) shows M_r/(r!S^r)=E[1/∏a_p!]. It is at most 1 and at least 1−binom(r,2)S2/S² by the union bound on repeated sampled primes. The sixth moment is M3=6S³−9S S2+4Σ1/p³ (partition patterns 1+1+1,2+1,3). No distributional independence of actual primes is used.
+
+Uniform finite-time control: write Z^r=Σ_{m≤X^r} b_m m^{it}, b_m≥0. For unequal m,n, the exponential mean has absolute value ≤2/(T|log(m/n)|)≤2 X^r/(T|m−n|). The off-diagonal sum, using 2 b_m b_n≤b_m²+b_n², is bounded by 4 X^r H_floor(X^r)/T · Σ b_m². Therefore the relative error is O_r(X^r log X/T). Likewise unequal mixed powers Z^r conjugate(Z)^s have ZERO limiting mixed moment if r≠s, by unique factorization, and Cauchy/AM-GM gives a bound O(X^max(r,s)log X/T) times the sum of the two squared coefficient norms. For fixed r,s after normalization by S^((r+s)/2), the bound follows instead by applying the same convolution estimate to b and c divided by their respective l2 norms (row/column sums of 1/|m−n| bounded by 2H), so the bound is O_(r,s)(X^max(r,s)log X/T).
+
+As X→∞, S→∞ (Euler's elementary divergence of prime reciprocals) and S2 is bounded. If log X=o(log T), each normalized mixed moment tends to that of a circular standard complex Gaussian (E|G|²=1). Gaussian moment determinacy and tightness via the second moment give convergence in distribution for uniform t∈[0,T]. Thus phase cancellation in the archive's oscillator model has a precise probabilistic theorem. It is a random-time finite-tone statement, not a claim about zeta zeros, RH, or consecutive prime differences. Named overlaps matter exactly in the repeated-prime multinomial factor, paralleling the peer's Walsh occupancy correction.

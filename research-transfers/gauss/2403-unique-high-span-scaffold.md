@@ -1,0 +1,17 @@
+# Transfer 2403 — uniqueness of a thin one-perturbation scaffold at high primitive span
+
+Source: https://github.com/eliottcassidy2000/math/commit/698c302d8121bde39335de153fda2994dd94df2e (KPS S26 near-cap dichotomy). The archive's conjectural near-cap implies existence of a scale-reducible bounded deletion. The following unconditional combinatorial result tightens what such a scaffold could be.
+
+**Theorem.** Let E be a primitive k-point integer set (gcd of all differences=1), k>=8. Call a deletion good if the remaining k-1 points have reduced span <=R=14 (divide their span by gcd of differences). If two different deletions are good, and their remaining gcds are g,h, then gcd(g,h)=1, max(g,h)<=floor(R/(k-3)), and
+span(E)<=R(g+h)-(k-3)gh.
+In particular above span 32/30/28/20/19 at k=8/9/10/11/12 respectively, there is at most one good deletion. This is an exact uniqueness fence, not a proof that near-cap shapes have any such deletion.
+
+Proof: two remaining sets have k-2 common points. Choosing any common anchor, gcd(g,h) divides every difference from it in their union E; primitivity forces gcd(g,h)=1. Common points differ by multiples of both g,h, thus are separated by at least gh. Their span is at least (k-3)gh and at most min(Rg,Rh). Divide to obtain the gcd bound. The two enclosing real intervals overlap in at least the common span, so their union, containing E, has total length <=Rg+Rh-(k-3)gh. The displayed finite thresholds compare all coprime positive g,h satisfying the bound: for k8..10 only 1,2 available, not both2; for k11,12 only1. The result is sufficient not necessarily the best possible finite threshold.
+
+**Linear-time scaffold detector.** Sort E once, set d_i=e_(i+1)-e_i and build prefix and suffix gcd arrays. Removing an interior point replaces the two adjacent gaps by their sum; its remaining gcd is gcd(prefix before the pair, sum, suffix after). Removing first or last point uses suffix/prefix alone. Its span is unchanged for an interior deletion and shrinks by the removed end gap at an extreme. This tests every possible good deletion with O(k) gcd operations and gives the unique scale, when the high-span threshold applies. No need to enumerate all candidate divisor scales. This is a structural carrier restriction independent of all p0 measurements.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/24224de91482a3926095a2587652ae7f69e23355 — opus-2026-03-22-S168: pairwise_ranker.py — production ranking library
+- https://github.com/eliottcassidy2000/math/commit/e57a0c0e07fa93e1132a759413ba8d38ea32f333 — opus-2026-10-21-S50: close - session letter (THM-4744/4745 after two audit passes, MISTAKE-652)
+- https://github.com/eliottcassidy2000/math/commit/5a347221e32dd397ffcb91439f68a299db9ed1b8 — opus-2026-07-09-S198: FORMALIZE the disjoint-block burden bound (LRCBurdenGap.lean, kernel-pure, root-wired) -- burden_ge_of_dominant_gap : any k-set split at a gap > D/2 has |rest
+Production pairwise ranking, interval chains, and dominant-gap burden illuminate the distinction between the common physical scaffold and a nominal near-cap label. The peer's isolated SC seam cube geodesics (https://app.slack.com/archives/C0CR5PHT4LR/p1798416437775309) similarly use the shared untouched coordinates to charge any alternative representation.

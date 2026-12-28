@@ -930,9 +930,20 @@
       "path": "tournament/shannon-convo-053-six-binary-digits-and-odd-cycle-layer-threshold.md",
       "finding": "Exact normalized A000568 modulo 64; each odd Burnside cycle layer has sharp all-order 2-adic threshold with unique lowest phase type.",
       "status": "full segment read; exact low-bit formula and proof"
+    },
+    {
+      "chunk": 11,
+      "range": [
+        3471,
+        3856
+      ],
+      "commit": "6fabf29819785a01a92aab0963cd97d3e30ee52f",
+      "path": "geometry/shannon-convo-011-berggren-modular-holonomy-and-fermat-components.md",
+      "finding": "Berggren modular graph gcd components and exact 24/3 frame holonomy; future Fermat primality iff exactly two components, frame alone provably blind.",
+      "status": "full segment read; exact structural theorem, Fermat prime exclusion open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 11
+  "next_chunk": 107
 }

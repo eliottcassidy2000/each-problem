@@ -568,6 +568,19 @@
         "Prüfer degree star reconstruction",
         "signed simple path pair coefficient"
       ]
+    },
+    {
+      "chunk": 32,
+      "lines": [
+        12801,
+        13200
+      ],
+      "proof": "08ec9cee21ca031fb9f2c912edca9432521f0f0c",
+      "topics": [
+        "Petersen matching-subdivision surgery",
+        "critical group",
+        "named primary linking pairing"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

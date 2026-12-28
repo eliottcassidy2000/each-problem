@@ -1,0 +1,20 @@
+# Exact fixed physical pair-bank variance: star-to-matching transition
+
+Extend [C067](https://github.com/eliottcassidy2000/each-problem/commit/ea0c25c86a39f4814a90fd545e8dfedd2d0a7fa6) and the [pure tournament fixed-edge optimum](https://github.com/eliottcassidy2000/each-problem/commit/afd5c79ff285dc878e5776aa23c3d3d00344ea1b). In the independent opposite-pair model let θ∈[0,1] be defect probability, fair empty/reciprocal versus fair orientation otherwise. W=H/(n!/2^(n−1)). Reveal all bits at each unordered pair in a fixed bank E of k physical pairs. The optimal squared-error estimate is conditional expectation.
+
+## Exact variance
+For a nonempty linear forest F contained in E (its nontrivial connected components are vertex-disjoint simple paths), let their lengths be l_i, r=|F|. Then
+Var(E[W|E's observed bits]) = Σ_F (∏_i w_(l_i))/(n)_r²,   w_l=2[1+(2θ−1)^l].
+This follows by expanding every Hamilton order using 2A_uv=1+δ_e+s_uv. Unobserved edges have mean increment zero; different edge supports are orthogonal. A support can appear only if a linear forest. Contract the r chosen edges into blocks, giving (n−r)! orders per assignment of directions to the components. For a component the two directions supply the sum of products of δ±s, where s is oriented along its path. Its squared mean equals 2(1+(2θ−1)^l) since E(δ±s)²=1, E[(δ+s)(δ−s)]=2θ−1. Independence of components proves the formula. This is an exact finite polynomial, not just a quadratic approximation.
+
+## Sharp transition
+Set θ*=(√3−1)/2. If θ>θ* and k≤floor(n/2), matching banks are the unique optimizers up to relabeling (k=0,1 trivial). At θ=θ*, the optimal banks are exactly disjoint unions of single edges and two-edge paths, with any isolated vertices. Their optimum is the matching expression
+Σ_(r=1)^k binom(k,r)(4θ)^r/(n)_r².
+
+Proof: w1=4θ, w2=4(θ²+(1−θ)²). The inequality w2≤w1² holds exactly at or above θ*. For l≥3 the inequality w_l<w1^l is strict there. Indeed on [θ*,1/2] odd l has w_l≤2< (4θ*)³; even l≥4 has w_l≤4<(4θ*)⁴. On [1/2,1], w_l≤4≤(4θ)^l, strictly for l≥3. Bound each r-subset of E by w1^r/(n)_r² (nonlinear forests contribute zero). Matching attains every bound. If θ>θ* an adjacent pair of edges loses strictly at r2. At equality a triangle, degree≥3 or three-edge path loses at r3, proving the characterization. At k=2 the crossover is exact for all n≥4.
+
+For each fixed k, θ<θ*, and sufficiently large n, the optimum is instead the star (with the triangle tie at k=3). All intersecting edge pairs give w2 instead of w1². At fixed k the higher r terms are O_k(n⁻⁶), too small to cover even one lost wedge of order n⁻⁴. Explicit sufficient n≥2k and (n−k+1)² > 5^k/(w2−w1²): multiply the upper bound for all r≥3 terms by (n)_2², using w_l≤4^l and (n)_r/(n)_2≥(n−k+1)^(r−2). A graph in which all edges intersect is a star or triangle, proven by taking two edges sharing a vertex; an edge avoiding their common vertex must join their other endpoints, precluding any fourth edge. Star and triangle have no three-edge linear forest. For θ<θ* this argument only claims sufficiently large n at fixed k, except k=2 exact. The intermediate finite n transition is not classified.
+
+At θ* the variance value is unchanged by replacing disjoint pairs of edges by wedges; but the orientation register and the defect register still have different joint predictions. The exact optimizer transition is at (.366...), distinct from the stochastic crossover θ~1/n and from the conditional observation of one orientation bit alone (the pure tournament model).
+
+Exact finite replay: n=6, every bank of sizes 1,2,3, θ=0,1/4,1/2,3/4,1. Enumerate every selected subbank; form its actual path lengths or reject. Scale the variance by 8(n)_3² and evaluate using integer arithmetic. All 2,875 bank evaluations completed. At θ=0,1/4 the maximizing sizes2 and3 have 60 and80 banks respectively (stars plus triangles). At θ=1/2,3/4,1 the maximizing counts 45 and15 are exactly the matchings. A fixed bank observes both entries of each opposite pair; no claim about optimal adaptive queries or arbitrary exact Hamilton integer realization.

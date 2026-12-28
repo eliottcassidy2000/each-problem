@@ -3279,10 +3279,18 @@
       "output": "tournament/shannon-transfer-409-s31-tangent-hankel-and-collatz-affine-gauge.md",
       "commit": "c1b4802e458e08e444ba38f25886834d595ca851",
       "proof": "Exact zero-point tangent Hankel determinant reconstructs cycle-excess register in D reads; finite-block and finite-potential Collatz inverse controllers achieve pure exponential upper bound without polynomial affine correction."
+    },
+    {
+      "index": 102,
+      "raw_index": 103,
+      "id": "opus:2026-03-07:S32",
+      "output": "tournament/shannon-transfer-410-s32-stirling-smith-and-marked-apex.md",
+      "commit": "7829b1fbad2f5bc678e7e60af5752c47075312c9",
+      "proof": "All endpoint derivatives via ordered Stirling partitions, exact integral Smith factors of first D Taylor reads, full-W single-flip collision classification and independent sharp-budget witness check."
     }
   ],
-  "next_index": 102,
-  "next_id": "opus:2026-03-07:S32",
+  "next_index": 103,
+  "next_id": "opus:2026-03-07:S33",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3311,6 +3319,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 103,
+  "raw_next_index": 104,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

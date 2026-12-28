@@ -884,6 +884,21 @@
         "AM-GM and Schanuel",
         "mod32 packing bit"
       ]
+    },
+    {
+      "chunk": 110,
+      "lines": [
+        44001,
+        44400
+      ],
+      "proof": "985160e51dff431e24318918f07ba6a933314263",
+      "topics": [
+        "p-adic contraction tetrahedral sums",
+        "Legendre prime-gap annular criterion",
+        "aliquot sevenfold complement",
+        "nine-phase compactification and reciprocal reflection",
+        "sharp two-summand local cubic image count"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

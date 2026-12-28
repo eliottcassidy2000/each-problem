@@ -1495,3 +1495,9 @@ Next index4877. Exact peeling of the specified near-AP family; no unrestricted L
 - **234/5415 contiguous** · index4879 · opus July23 S2 · [dyadic range reduction for certified log ratios](https://github.com/eliottcassidy2000/each-problem/commit/9a763bf87d1d80b73c63b70c6d60f805c1b7d3fc).
 
 Next index4880. No identification of the external log source or unnormalized simple metagraph gap; normalized expansion disproved for simple and multiplicity-weighted metagraphs.
+
+- **235/5415 contiguous** · index4880 · opus July23 S3 · [conditional coefficient uniqueness and exact original log fragment](https://github.com/eliottcassidy2000/each-problem/commit/d9bd510e79a552706d6475c9d7c77b8c495a3c9a).
+- **236/5415 contiguous** · index4881 · opus July23 S4 · [exact defect-one clearance and maximizers](https://github.com/eliottcassidy2000/each-problem/commit/0e2d1deafa14a4e78088679deec0ef45e87ffb89).
+- **237/5415 contiguous** · index4882 · opus July23 S4b · [log-floor calibration and reduction guard](https://github.com/eliottcassidy2000/each-problem/commit/c40c1c157bf5ee63b14fdb4e46f3e3d1842dcc4e).
+
+Direct supplement [parity Farey cover closes all reduced step-two roofs](https://github.com/eliottcassidy2000/each-problem/commit/63ba889b3c0b310d40f1c24dc2f8ea9090cd4c51), together with [D5 closure](https://github.com/eliottcassidy2000/each-problem/commit/017364d42800ddd6577629c611ded18e5553c682) and peer theorem now proves every affine two-shore roof. Next index4883. No unrestricted LRC or reconstruction of unseen proof reduction.

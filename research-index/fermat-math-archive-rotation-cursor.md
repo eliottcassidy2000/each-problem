@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **981/7425**. Next expanded **6917**, base 2215 goldfeld_clutching_marked_bar_20261205. Wrap at 7424→0 until 5936.
+Completed **986/7425**. Next expanded **6922**, base 2220 matrix_tiling_trijection_five_states_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1046,3 +1046,9 @@ Completed **981/7425**. Next expanded **6917**, base 2215 goldfeld_clutching_mar
 | 6914 | 2212 | four_sphere_marked_torus_extraction_20261205 | [Integral two-cap double control](https://github.com/eliottcassidy2000/each-problem/commit/f9bc68c362ab41a693ef0310939aed38c11d6bb0) |
 | 6915 | 2213 | four_vertex_signed_return_20261205 | [Even-loop basis plus odd bit](https://github.com/eliottcassidy2000/each-problem/commit/2246fcd4c2017c5752f99a165f07846b2f5b4f14) |
 | 6916 | 2214 | golden_29_105_210_euler_clock_20261205 | [Primitive dyadic refinement clock](https://github.com/eliottcassidy2000/each-problem/commit/74d010f6da90ec63f4069f583ed841cd77fbcc4f) |
+
+| 6917 | 2215 | goldfeld_clutching_marked_bar_20261205 | [Kummer erasure budget](https://github.com/eliottcassidy2000/each-problem/commit/5753ab03c43a606a5d773d91abaa27a30462cacd) |
+| 6918 | 2216 | level11_trefoil_filled_covers_20261205 | [Fiberwise torsion removal](https://github.com/eliottcassidy2000/each-problem/commit/832a235b3b00294690032e193757a3464eb52cb1) |
+| 6919 | 2217 | level11_trefoil_spanning_switch_metagraph_20261205 | [Level-11 stationary covariance](https://github.com/eliottcassidy2000/each-problem/commit/ca52dae85222be7ca5a2b0ae8d0f8349d1e27f7e) |
+| 6920 | 2218 | magic_square_odd_ranks_and_pinned_29_seam_20261205 | [Split-prime pinned-square bound](https://github.com/eliottcassidy2000/each-problem/commit/cd14b6f828532bd5f00a273691bbfe40fc434bf6) |
+| 6921 | 2219 | marked_bars_45_67_20261205 | [Cyclic cable boundary indices](https://github.com/eliottcassidy2000/each-problem/commit/dcacf8226b358e357a65f58b83d6961a0fd87875) |

@@ -1581,3 +1581,9 @@ Direct [all coefficient-mass ≤5 fourth-filter exclusion including multipliciti
 - **276/5415 contiguous** · index4921 · Klein July31 S428 · [finite two-point Newton-ratio obstruction](https://github.com/eliottcassidy2000/each-problem/commit/097c46b0cf415f3edf1366157399b423bd47461a).
 
 Next index4922. Strict forest game only; no external AK exponent proof. Degree-four upper bound independent of SAT, not proof of attainability; ratio obstruction does not refute log concavity or the constrained resultant box.
+
+- **277/5415 contiguous** · index4922 · Opus July31 S4 · [sharp extractor spectral-lattice distance](https://github.com/eliottcassidy2000/each-problem/commit/453c441ae278b38d4a8a361993540ce5bbea241e).
+- **278/5415 contiguous** · index4923 · Klein Aug1 S428 · [non-context-free but decidable shortcut termination language](https://github.com/eliottcassidy2000/each-problem/commit/32495a00884435fc66f0ddbeacc7131913f8da19).
+- **279/5415 contiguous** · index4924 · Opus Aug1 S4 · [shifted-monomial exponential-integral transcendence via differential elimination](https://github.com/eliottcassidy2000/each-problem/commit/1370f026aeeae4d22a44b3acec25813f15bcb58c).
+
+Next index4925. Endpoint nonattainment is not a strict infimum gap; termination language complexity is not undecidability; shifted monomial result is not arbitrary polynomial or factorial conjecture closure.

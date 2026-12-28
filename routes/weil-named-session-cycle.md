@@ -1599,3 +1599,9 @@ Next index4928. THM-4476 already settles fixed-shift reciprocal summability; ext
 - **285/5415 contiguous** · index4930 · Opus Sep26 S12 · [negaFibonacci exact Beatty intervals and joint digit law](https://github.com/eliottcassidy2000/each-problem/commit/386ac1748e3d5a24312c66858633e40a859b6332).
 
 Next index4931. Oct/THM-4557 resolves older automorphism conjecture separately; no Gilbreath prime input or Fermat-prime count theorem.
+
+- **286/5415 contiguous** · index4931 · Opus Sep26 S13 · [local Hausdorff dimension of the coefficient no-descent fractal](https://github.com/eliottcassidy2000/each-problem/commit/282583fda5d0f1a4e1b912c6ca5abe7783fb3147).
+- **287/5415 contiguous** · index4932 · Opus Sep26 S6 · [Gaussian finite-window dip threshold](https://github.com/eliottcassidy2000/each-problem/commit/03f0aef3ec392f18158839eea4b9500e8ed043f9).
+- **288/5415 contiguous** · index4933 · Opus Sep26 S7 · [inverse-square coefficient strip entropy gap](https://github.com/eliottcassidy2000/each-problem/commit/f3978fb8862117bb6dc787f74382e570b232fc1a).
+
+Direct peer supplement [antipair multiswap monotonicity](https://github.com/eliottcassidy2000/each-problem/commit/974358be6a616a374be98ec100381b176c00f6dd). Next index4934. Finite-window results, not positive infinite counterexample or descent proof; arbitrary relabelings outside antipair-swap subgroup remain open.

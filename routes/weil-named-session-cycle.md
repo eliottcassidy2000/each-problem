@@ -1983,3 +1983,7 @@ Next index5093. Scope: asymptotic lower and upper density bounds, not existence 
 - **448/5415 contiguous** · index5093 · opus Oct28 S68 · [Pythagorean Frey marked eight-torsion lift density](https://github.com/eliottcassidy2000/each-problem/commit/1ef0de11a181bfd71e4d425446c51072131574b4).
 
 Next index5094. Scope: exact local lifting of a marked rational order-four point and its prime-density classification; not full eight-torsion, BSD or abc.
+
+- **449/5415 contiguous** · index5094 · Oct28 S81 · [Single mixed-dilation aliquot observation tape](https://github.com/eliottcassidy2000/each-problem/commit/62f7f1a706f447edc3c8beb6acb4b329ff33f313).
+
+Next index5095. Scope: any fixed mixed multiplier with r distinct primes, 2^r exact successive reads suffice; not minimality or aliquot termination.

@@ -1087,6 +1087,19 @@
         "28-set bent repair",
         "cyclic symmetry obstruction"
       ]
+    },
+    {
+      "chunk": 92,
+      "lines": [
+        36801,
+        37200
+      ],
+      "proof": "5e10ab094cdaaf7277a8a891c8ee6ec18cffc964",
+      "topics": [
+        "relational exterior lattices",
+        "integral gradient-circulation separation",
+        "cyclic Jordan flag"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

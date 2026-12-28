@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 6,
+  "next_chunk": 7,
   "completed": [
     {
       "chunk": 66,
@@ -332,6 +332,15 @@
       ],
       "commit": "b430a3562cab8087c75e11388c9de67fb625120d",
       "topic": "mod-24 2/4/8 displacement tetrahedron and exact central spin-lift obstruction"
+    },
+    {
+      "chunk": 6,
+      "lines": [
+        2501,
+        3000
+      ],
+      "commit": "699db7966c3a43a4451204b477a7312e509ce126",
+      "topic": "mixed binary quotient-card exact distance, sharp power-of-two truncation, equal spin augmentation profiles"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 1,
+  "next_chunk": 2,
   "completed": [
     {
       "chunk": 66,
@@ -287,6 +287,15 @@
       ],
       "commit": "b1ff0e499b9ae176180ffdc1d838e955dd43a4eb",
       "topic": "sharp binary cycle-coordinate edit radius, balanced triangle packing and exact near-extremal algorithm"
+    },
+    {
+      "chunk": 1,
+      "lines": [
+        1,
+        500
+      ],
+      "commit": "1052b1f68cfed558e35804eeaa8dc9899553e412",
+      "topic": "signed two-axis matching clock, seam flux and marked step separation"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

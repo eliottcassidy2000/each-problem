@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2585,
-  "next_id": "mac-mini:2026-06-29:S6",
+  "next_index": 2586,
+  "next_id": "mac-mini:2026-06-29:S7",
   "completed": [
     {
       "index": 2283,
@@ -4674,6 +4674,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s5-equality-gcd-fibers-to-near-top-density.md",
           "commit": "42a1d9cfd454be065a82ad3df9bcabc4083aaeee",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2585,
+      "id": "mac-mini:2026-06-29:S6",
+      "source": "447a22411e0a9e0f6c61bc97c9dd6968dfb83621",
+      "output": "chan-pak/erdos-named-02585-mac-mini-s6-palindromic-ownership-conflict-tariff.md",
+      "commit": "c1f1d205109fab0b082b464b58fcca907553c92b",
+      "proof": "Fixed ownership palindromic minimum and exact sharp marked conflict tariff, uniform zero-order fraction",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/ownership-tournament/erdos-mac-s6-conflict-tariff.md",
+          "commit": "b03f56ee4ce25079646ccd1f5d212631c9876d7e",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "8/erdos-mac-s6-first-ownership-conflict.md",
+          "commit": "90e3e4a9ed9eb3d5b079ad5a04eafd5eab3f980d",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s6-palindromic-path-to-ownership-count.md",
+          "commit": "600851d51f0e7954651e33e6c159ffb2152d3755",
           "verified": true
         }
       ]

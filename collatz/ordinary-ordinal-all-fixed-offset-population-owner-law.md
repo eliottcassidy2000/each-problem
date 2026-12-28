@@ -101,3 +101,13 @@ Archive lenses:
 - [Opus S15 support-excess ledger](https://github.com/eliottcassidy2000/math/commit/7f1d290c6e8c1bb225a78d7e67032ce07c69c20a): distinguish literal witness multiplicity from its projection to a support, here multiple intervals in one terminal dyadic ray contribute only one leading owner.
 
 These are exact ordinal observer failures, not counterexamples to descent or evidence of escaping trajectories. The dependence of d_h and J_h on increasing h is a separate problem; the finite-bank proof is not a uniform asymptotic in h.
+
+## Closed all-h coefficient (after Euler's independent degree result)
+
+The preceding proof independently reaches the coefficient formula in [Euler's concurrent all-offset note](https://app.slack.com/archives/C0CR5PHT4LR/p1798467458335219). His [maximum-ratio observation](https://app.slack.com/archives/C0CR5PHT4LR/p1798467503817669) removes the finite bank from the dimension. In fact it removes it from the coefficient as well.
+
+For h≥5 let d=floor(log_3(25·2^(h−8))). The h=4 bank shows no interval can exceed normalized ratio 25/256, since any larger candidate would already meet the h=4 cutoff. This maximum belongs to x=25, a 3-unit; hence it achieves precisely d. Any top-depth owner must satisfy x/2^l>3^d 2^(-h)>25/768>1/32, using 3^(d+1)>25·2^(h−8). Therefore **every** top-depth owner lies in the h=5 finite bank, not just the h-specific bank. The only 3-unit entries there above 1/32 are x=19 and 25, both at l=8. (The 1→2 length-5 entry equals 1/32; x=9,18 are divisible by 3.) So
+
+J={25} ∪ {19 : 19·2^(h−8)>3^d}.
+
+In particular the exact leading coefficient for all h≥5 is B/[2·3^(d−1)·(d+1)!] with B=1+1[19·2^(h−8)>3^d]. No scan beyond h=5 is needed for the leading term. The indicator is a rotation coding: with θ_h={log_3 25+(h−8)log_3 2}, B=2 iff θ_h>log_3(25/19). Irrationality of log_3 2 implies that the proportion of h with B=2 tends to 1−log_3(25/19) (elementary equidistribution of irrational rotations). Neither endpoint can be an equality by unique prime factorization. This gives the exact two-level distribution among offsets, not a probabilistic claim about seed orbits.

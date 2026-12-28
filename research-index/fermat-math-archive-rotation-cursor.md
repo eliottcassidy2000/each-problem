@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1011/7425**. Next expanded **6947**, base 2245 prime_string_ferrers_amgm_reciprocity_boundary_20261205. Wrap at 7424→0 until 5936.
+Completed **1016/7425**. Next expanded **6952**, base 2250 rational_three_cycle_mersenne_norm_involution_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1082,3 +1082,9 @@ Completed **1011/7425**. Next expanded **6947**, base 2245 prime_string_ferrers_
 | 6944 | 2242 | polygonal_pascal_hexagon_clocks_20261205 | [Exact prime-power periods of polygonal Pascal sums](https://github.com/eliottcassidy2000/each-problem/commit/176784a92f7aa0ed1e3a35d291eb6b447ec44a46) |
 | 6945 | 2243 | prime19_record_phase_20261205 | [Monotonic prime-suspension odds](https://github.com/eliottcassidy2000/each-problem/commit/3dbf7faad546b0a4ec717891a867a5754182e265) |
 | 6946 | 2244 | prime_rescue_support_intervals_20261205 | [Quantitative prime-power support cutoff](https://github.com/eliottcassidy2000/each-problem/commit/0084a30870dd6d89875b33dc7ee60ac31a2ec16e) |
+
+| 6947 | 2245 | prime_string_ferrers_amgm_reciprocity_boundary_20261205 | [Dyadic density of the exact AM–GM levels](https://github.com/eliottcassidy2000/each-problem/commit/7340dcd21cda0260178f4c4c76f34906dee3d55b) |
+| 6948 | 2246 | prime_suspension_infinitude_20261205 | [Quantitative convex-order temperature contact](https://github.com/eliottcassidy2000/each-problem/commit/60ad6735b54a3fa37b755573efbdc2306aaced65) |
+| 6949 | 2247 | primegame_k5_integral_flow_and_collatz_flat_edge_20261205 | [Unmarked integral divergence obstruction for K_n](https://github.com/eliottcassidy2000/each-problem/commit/71d9fea1d3578a7deeb5feb1d1b592c45581bcb0) |
+| 6950 | 2248 | quadratic_tournament_split_moment_windows_20261205 | [Exact leading coefficient for every layer-depth derivative](https://github.com/eliottcassidy2000/each-problem/commit/eede5d7d140943bc6b3496f40574181663cbec10) |
+| 6951 | 2249 | radix_carry_moments_and_tournament_orbit_dictionary_20261205 | [First-carry spectral gap and two-state moment recurrence](https://github.com/eliottcassidy2000/each-problem/commit/862b01c31a6385aa3dbbac8b2184705a28246135) |

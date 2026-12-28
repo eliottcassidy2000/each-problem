@@ -1,0 +1,13 @@
+# Transfer 383/5415 — exact bounded-demand continuation quotient
+
+Source index5028: [S33 source-owned capacity](https://github.com/eliottcassidy2000/math/tree/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session33_continuation_states_20261023/clocks/PROOF.md). The source's mask-state minimality is for unrestricted demands. Here is the exact quotient when each obligation can request at most b units, with b a positive integer.
+
+Let r(S) be total eligible owner capacity, as in S33. Define q_b(S)=min_{U subset S}(r(U)+b|S minus U|). Then two independent owner banks agree on all integral demands x in {0,...,b}^Q iff their q_b agree, not necessarily their original mask profiles. The full feasible polytope in the cap box is described by x>=0 and x(S)<=q_b(S) for all S.
+
+Proof: add a capacity-b source arc to each obligation in S and run the source-owned integral Hall flow. The min cut yields q_b(S), which is therefore exactly the largest feasible total on S under the cap. This proves necessity and integrality. For sufficiency, all capped feasible points satisfy x(S)<=r(U)+b|S minus U| for all U subset S. Conversely q_b(S)<=r(S), and singleton bounds q_b({i})<=b. Apply ordinary Hall. The same characterization holds for continuous demands with arbitrary real b>0.
+
+q_b is monotone submodular: choose minimizing U,V for S,T, use submodularity of r and the identity |S minus U|+|T minus V|=|(S union T) minus (U union V)|+|(S intersect T) minus (U intersect V)|. Thus the capped quotient is a polymatroid rank. At b=1 it is precisely the matching rank on subsets (transversal matroid, with integer owners expanded into copies).
+
+Even b=1 gives a rank not realizable by independent masks: one owner of capacity2 eligible for all three labels gives q_1(S)=min(2,|S|), whose recovered triple mask is -1. Thus the negative mask certificate can be created by a change in the continuation alphabet alone, with no hidden physical gate. The original mask bank realizes its capped response perfectly. This distinguishes a structural shared gate from an observational cap. No native annulus coverage bound follows.
+
+Archive lenses: [pair-normalized Pascal caps](https://github.com/eliottcassidy2000/math/commit/7867ec3aa498c1a68967acccda4676c941193122), [finite observer incomparability](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-2694-from-kind-pasteur-2026-07-21-kind-pasteur-s128c142-thm-196.md), [named packing bases](https://github.com/eliottcassidy2000/math/commit/4911b554d3c21f7fc53873d766c2bec015fecdd4).

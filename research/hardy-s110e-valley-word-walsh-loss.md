@@ -1,0 +1,21 @@
+# S110e: exact word obstruction and exponential loss in the archived Walsh energy formula
+
+Source [S110e](https://github.com/eliottcassidy2000/math/commit/08b04c0e32b924050c43dff24d8d49c8b3c6d665), commit and full diff (including proper_handle.py and its partial replay). The all-even block formula |N(S)|²=4^r((n−2k)!)² is correct; the extrapolation 2(n−2k)^k/(n)_(2k) is not. The source program itself stopped at an interpolated-string NameError after its degree-four check; this does not invalidate that check but is not a general replay.
+
+Put m=n−2k≥1, A(m,k)=∑_{r≥1}2^r C(m,r)C(k−1,r−1). As proved in [S110d transfer](https://github.com/eliottcassidy2000/each-problem/commit/078e05f43070dadca79f357d6e1267e5456c04e1), the true normalized degree energy is A(m,k)/(n)_(2k).
+
+**Theorem.** A(m,k)/2 is the number of length-k words on the ordered alphabet [m] whose distinct consecutive runs first decrease and then increase, with each letter occupying only one run. Consequently
+[
+\frac{A(m,k)}{2m^k}\le\left(\frac{2m^2+1}{3m^2}\right)^{\lfloor k/3\rfloor}.
+]
+Equality with the archived numerator 2m^k holds iff k≤2 or m=1. In particular for m≥2 the old numerator overestimates by at least (4/3)^{floor(k/3)}, a uniform exponential gap. The first valid degree where it fails is n=8,k=3 with A=12 rather than 16.
+
+**Proof.** For a choice of r distinct letters, pick each multiplicity positive summing to k, in C(k−1,r−1) ways. Put the smallest letter at the bottom of the valley, and place each other letter on the left or right, with its whole contiguous run. The left side must descend and the right side ascend. Each choice gives a distinct word and every allowed word arises, for exactly 2^{r−1} orders. This proves the count. The language is closed under contiguous substrings: truncating runs never causes a repeated separated letter or changes the valley shape. Thus membership forces membership of each disjoint consecutive triple; independent uniform letters in disjoint triples give the product upper bound. Direct evaluation A(m,3)/2=(2m³+m)/3, using the three possible run counts, yields the stated triple probability. For m≥2 it is at most 3/4. For k≤2 every word satisfies both requirements; for m=1 only the constant word exists. The strict case follows from the triple bound.
+
+A separate consequence: given a multiplicity vector (a_i) with r positive entries, the exact surviving permutation fraction is 2^{r−1}∏ a_i!/k!, so the lost budget includes both forbidden repeated runs and forbidden relative order. At fixed k and m→∞ the fraction tends to 2^{k−1}/k!, which counts valley permutations; at fixed m≥2 and k→∞ it tends to zero exponentially. The upper bound applies to the random squared spectrum, not to the signs at a deterministic tournament or the unproved t=1 remainder.
+
+## Exact test
+Enumerated every word on m=1..6 letters at lengths k=1..7, totaling 458,961 words and 42 grids. For each word collapse consecutive equal symbols, reject any later repeat, and reject a decrease after the first increase. Count agrees exactly with A(m,k)/2; the rational triple-block bound holds in every grid.
+
+## Bridges
+The [spine chord atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/atlas/hardy-cross-session-index.md) distinguishes carrying a named spine from forgetting it. Euclid's [literal voltage-cover semigroup](https://github.com/eliottcassidy2000/each-problem/commit/e1688119a5ac653ae7d7d7fc2a7a537d1a95bdd9) distinguishes a residue witness from an actual return; here the multiset of run labels does not determine admissible orders. [Fixed block/no-revisit comparison](https://github.com/eliottcassidy2000/math/commit/3564d8cbed535ffb1a7a803687bbd3256e3e17d9), [independence versus order](https://github.com/eliottcassidy2000/math/commit/a1726ae866e7a4cd0ab333cd6e79ba5476029d64), [chain-coarsened danger counts](https://github.com/eliottcassidy2000/math/commit/4d18ea83ad72484e7e4bcfef47fe3d9db7297cb4) are three archived scopes of the same distinction. No assertion of general Chan–Pak or Collatz follows.

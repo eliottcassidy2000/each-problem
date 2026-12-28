@@ -1507,3 +1507,9 @@ Direct supplement [parity Farey cover closes all reduced step-two roofs](https:/
 - **240/5415 contiguous** · index4885 · kind-pasteur July24 S140 · [sharp interval fattening tail and finiteness guard](https://github.com/eliottcassidy2000/each-problem/commit/f09b059b7effd58b745bebb7fc8364531512c283).
 
 Direct supplement [missing-12 exact joint two-tail cover and isolated endpoints](https://github.com/eliottcassidy2000/each-problem/commit/66d080a9942f5345e2031db94ebc80d213fb0ece). Next index4886. No unrestricted LRC or global scaled c_j bound.
+
+- **241/5415 contiguous** · index4886 · kind-pasteur July24 S140b · [exact finite-core defect caps at both thresholds](https://github.com/eliottcassidy2000/each-problem/commit/6ce5478e0fed6a6f262136691a8b65750e108b99).
+- **242/5415 contiguous** · index4887 · kind-pasteur July24 S141 · [critical-density local escape via torus limit](https://github.com/eliottcassidy2000/each-problem/commit/005364c78814d02d214a7aebb09c0a21130c36d1).
+- **243/5415 contiguous** · index4888 · kind-pasteur July24 S142 · [primitive supercritical local covering counterexample](https://github.com/eliottcassidy2000/each-problem/commit/d9f83d0cc03c1214aa3d05e9412d567ff1b31547).
+
+Next index4889. Exact critical density gives a qualitative first-stranger bound only; supercritical local covering counterexamples and no unrestricted LRC conclusion.

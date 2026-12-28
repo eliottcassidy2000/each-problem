@@ -3007,10 +3007,18 @@
       "output": "tournaments/shannon-transfer-375-outer-hook-positivity-20261225.md",
       "commit": "c2b9eeaaf336b45ea988994b4f55a95c061b796d",
       "proof": "Strict even outer hook j=0,2,4,6,8 and conjugates via packing capacity and replacement 577111ea7cd85f6c5201eb727ccdc75cd91761be; direct self-converse low-bit compiler 217b7545909810afd2ab55977bcf33c6a921317f."
+    },
+    {
+      "index": 68,
+      "raw_index": 69,
+      "id": "opus:2026-03-06:S11b",
+      "output": "tournaments/shannon-transfer-376-transitive-shifted-smith-linking-20261225.md",
+      "commit": "9bff0fbbf581346dc2c5a7af94b868f03c7134b9",
+      "proof": "Verified existing proof of transitive shifted Smith forms and factor-two discriminant linking seam (source f3cc268ebce2628ed6cba0acc04be4c050c3be26)."
     }
   ],
-  "next_index": 68,
-  "next_id": "opus:2026-03-06:S11b",
+  "next_index": 69,
+  "next_id": "opus:2026-03-06:S12",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3039,6 +3047,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 69,
+  "raw_next_index": 70,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

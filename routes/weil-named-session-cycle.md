@@ -1513,3 +1513,9 @@ Direct supplement [missing-12 exact joint two-tail cover and isolated endpoints]
 - **243/5415 contiguous** · index4888 · kind-pasteur July24 S142 · [primitive supercritical local covering counterexample](https://github.com/eliottcassidy2000/each-problem/commit/d9f83d0cc03c1214aa3d05e9412d567ff1b31547).
 
 Next index4889. Exact critical density gives a qualitative first-stranger bound only; supercritical local covering counterexamples and no unrestricted LRC conclusion.
+
+- **244/5415 contiguous** · index4889 · kind-pasteur July24 S143 · [two independent bounded relations necessary](https://github.com/eliottcassidy2000/each-problem/commit/191fa44b0d969296bd0bd323cd3f174636411c46).
+- **245/5415 contiguous** · index4890 · Klein July24 S416 · [explicit local near-relation bank and critical pair resonance](https://github.com/eliottcassidy2000/each-problem/commit/90bb1dfb12cf73dd67207e5e69283e359f61707c).
+- **246/5415 contiguous** · index4891 · Klein July24 S417 · [effective critical local escape via finite affine templates](https://github.com/eliottcassidy2000/each-problem/commit/624f12359face1ffcc153f0942bb93e46c5521ee).
+
+Direct supplements: [deterministic regular score-assisted critical law](https://github.com/eliottcassidy2000/each-problem/commit/79562fdeb0a11cab453556a491096582b1262c86), independently also derived by peers; [entire diamond-density stability majorant](https://github.com/eliottcassidy2000/each-problem/commit/815e5f153c12b11794b09e08917e59feaf837765). Next index4892. No unrestricted LRC or finite stochastic sparse-defect asymptotic.

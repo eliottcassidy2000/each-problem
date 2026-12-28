@@ -1,0 +1,18 @@
+# Transfer 2538 — exact finite-ruler interval lower bound, no max-gap amplitude tariff
+
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50675. S85b formalizes the inequality rho_K >= rho - O(#arcs/W) under an explicit error hypothesis. Here is a physical criterion depending on the lengths and slopes of the chosen strips, not their maximum gap. It is a refinement of transfer 2537, not a uniform proof of Part A.
+
+Split the strict witness event G_P^strict intersect {g>2h} into disjoint open intervals I_s=(a_s,b_s) on each of which we choose one legal pair of affine consecutive gap endpoints L_s,U_s. (Refine at all changes of cyclic order, small speed safety, and gap eligibility. No need for a pair to remain largest.) Finite endpoints omitted are null. Let ell_s=b_s-a_s, B=max E, and gamma_s=U_s(a_s)-L_s(a_s)-2h>=0, where endpoints are one-sided limits. The open image interval for native integer periods has length
+T_s = (W-e_i)ell_s + gamma_s
+where e_i is the left endpoint slope. It also equals (W-e_j)ell_s + gamma_s' using the right endpoint gap surplus.
+Thus if T_s>1 for any s, a strict native witness exists. More quantitatively, the number of pairs (strip s, integer period m) realizing a strict native witness is at least sum_s max(0,ceil(T_s)-1), and hence at least (W-B)rho - J + sum_s gamma_s, where J is the number of chosen strips and rho=sum ell_s. This is an incidence count, not a count of distinct periods across different strips. Proof: open interval length T contains at least ceil(T)-1 integers; sum. Strictness at the strip endpoints is essential. The singleton case has gap surplus 1-2h, e_i=0.
+
+In particular (W-B)rho>J suffices. This recovers the arc-count approach with the actual minimal high speed W-B, and it retains a positive gap credit. It can be better or worse than the difference tariff of transfer 2535 because J may grow as offset spread increases. The exact rational endpoint test in 2537 handles all remaining finite shapes.
+
+Additional interval optimization: one need not split a region when the selected gap remains legal but another becomes larger. In the finite endpoint arrangement, take all intervals over which each *named* gap stays legal with fixed affine lifts and small-speed safety. Selecting a covering chain with the fewest intervals per connected witness component is the greedy farthest-right endpoint algorithm. Its proof is the usual exchange: in any optimal first interval covering the left end, replace with the eligible one ending farthest right; the suffix is no harder. Ignore isolated cutpoints for mass accounting. This yields a simple way to pay fewer strips without asserting that maximal-gap switches are physically significant. Exact coverage selection may require splitting overlapping chosen intervals, which does not increase their count.
+
+## Archive lenses
+- https://github.com/eliottcassidy2000/math/commit/41ebd7e90bb5a625f0fad52af7c686ea7779b783 — Succession-free generating functions organize adjacent blocks without double charging.
+- https://github.com/eliottcassidy2000/math/commit/a29b29be0a3d4e015fe84345e89b4677785c30e6 — Chain-Bonferroni upgrade motivates exploiting shared intervals rather than treating each speed separately.
+- https://github.com/eliottcassidy2000/math/commit/35abc80955cfd7ae41f5b200c352114bdc92afe7 — Finite-dimensional cutoff is distinct from a uniform infinite conclusion.
+Peer Hadamard's noncrossing cycle-cover codec similarly uses ordered interval insertion to avoid paying for arbitrary overlap patterns. The present incidence count is only for fixed finite offsets.

@@ -1,0 +1,13 @@
+# Transfer 2550 — CRT factorization for sheet danger blocks
+Source: https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L49803. For the sheet model in 2549, group parked speeds into nonempty classes I_j with block quotients D_j=lcm(d_i:i in I_j). Suppose the D_j are pairwise coprime. Conditional on fixed safe base phase u, the sheet labels mod D_j are independent *exactly* by CRT: each tuple has b/prod D_j representatives. Inside block j, define its actual safe fraction f_j(u) by finite residue enumeration mod D_j. Then the whole safe-sheet fraction equals prod f_j(u). Consequently
+mu(safe all)=integral over G_E prod f_j(u) du
+and is >= mu(G_E) prod max(0,1-sum_{i in I_j} ceil(d_i/q)/d_i).
+Proof: danger membership depends only on n mod d_i at fixed u; CRT gives uniform independent block coordinates. Block union bound is 2549; integrate. If every individual d_i>1 and pairwise coprime, choose singleton blocks. All factors positive for q>=2, hence if G_E positive the native dilated family has positive safe mass for arbitrarily many independent parked clocks, even where global union bound fails. No independence of u asserted; inequality uses uniform pointwise factors.
+
+Canonical factorization: make a graph on indices i with edge whenever gcd(d_i,d_j)>1. Its connected components have pairwise coprime lcm, and give the finest coprime partition (any adjacent pair must belong to the same block). Quotient 1 is isolated but must be handled directly via its phase-dependent all-or-none gate; the conservative lower factor is zero. Thus the actual hard branch is within connected collision components, not raw count of parked runners. For each fixed u each block is an exact finite local sieve. This is a genuine CRT identity for exactly dilated bases, not perturbed families.
+
+Archive lenses:
+- https://github.com/eliottcassidy2000/math/commit/e4beee156b6fe89f0e0f4b98e30b9a55f68fa2ac — Walsh cycle formula keeps named supports before summing.
+- https://github.com/eliottcassidy2000/math/commit/a27a432cdbad4d60a4dfa924321beedc1f1db6d5 — Backward wedges characterize genuine compatibility.
+- https://github.com/eliottcassidy2000/math/commit/5451db802649ef674ce9c56ab99c27b344bb9fbf — Sparse Bezout branch separation identifies which residues share a constraint.
+Peer Parmenides' width-nine reverse bank preserves a carry above the shape quotient; here shared prime factors identify the cells that cannot be independently quotient-counted.

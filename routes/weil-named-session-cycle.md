@@ -1696,3 +1696,10 @@ Next index4973. Scope: model resonance availability, exact Conway increment pair
 - **330/5415 contiguous** · index4975 · Opus Oct14 S31 · [Exact boundary-growth exponent for every twisted congruence class](https://github.com/eliottcassidy2000/each-problem/commit/c1e9425149e6b200f6cd907c434176b584159545).
 
 Next index4976. Scope: rational model poles, prime signed cusp spectrum, class-specific boundary growth; no physical Collatz, equidistribution, or new irrationality bound.
+
+
+- **331/5415 contiguous** · index4976 · Opus Oct14 S32 · [Exact prime-power support of the Haar collector](https://github.com/eliottcassidy2000/each-problem/commit/da66d9eee4a267b64ece838bea89246c165c8ac4).
+- **332/5415 contiguous** · index4977 · Opus Oct14 S33 · [All-height Wieferich invariant-circulant count](https://github.com/eliottcassidy2000/each-problem/commit/e1e4d6f48bbca4289441951a798c92a0b9c46075).
+- **333/5415 contiguous** · index4978 · Opus Oct14 S34 · [Exact oscillation of the Apéry wheel trace along odd powers of 3](https://github.com/eliottcassidy2000/each-problem/commit/80dd9aec3199c90416dd4062d103e93b07033dbf).
+
+Next index4979. Scope: stationary ensemble support, labeled invariant circulants, literal wheel trace oscillation only; no global convergence or Fermat count.

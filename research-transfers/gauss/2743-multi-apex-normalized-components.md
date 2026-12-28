@@ -1,0 +1,12 @@
+# Transfer 2743 — exact multi-apex rescaling and interval count
+Source https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L44284; normalized arc bridge linked to the HYP-3088/3089 observer packet.
+
+Let core safe locus K have a positive closed interval of width w, and fixed apex coefficients a_1,...,a_r positive integers. Set C={u mod1: ||a_i u||>=h all i}, 0<h<1/2. The speeds core ∪ {N a_i} have safe locus K ∩ preimage(C under t->Nt mod1). For any positive component [b,c] of C (choose a lift, b<=c<b+1), all full copies in a core interval [l,u] are indexed by
+    ceil(Nl−b) <= j <= floor(Nu−c).
+This is exact. If Nw>=1+(c−b), at least one full copy fits. Therefore if C has a longest positive arc length lambda, then for Nw>=1+lambda the largest resulting interval has EXACTLY length lambda/N. Indeed any safe interval lies inside a single scaled apex component; if components touch at an endpoint take their union first. If C consists only of isolated points, the count formula remains valid with c=b; witness exists for Nw>=1, but no positive length follows. This distinction matters at equality thresholds.
+
+More generally if K is a finite union of I disjoint positive intervals plus J isolated points, C has Q positive intervals plus R isolated points. The number of full positive apex components inside K is N·meas(K)·Q + O(IQ) (each floor/ceiling count differs from Nw by at most 3), and the clipped pieces at core endpoints contribute at most 2I. For every core interval, integration of the periodic indicator of C over its integer full periods gives
+    |meas(K ∩ N^{-1}C) − meas(K)meas(C)| <= 2I/N.
+This is a quantitative normalization theorem for a genuinely fixed core and fixed apex pattern. It extends the previous single-clock family and shows why a safe point, a positive arc, and a normalized arc floor are different proof obligations. When a core itself varies with N, w may shrink, and the uniform result fails without a marked lower bound. For LRC14 a lower-rank theorem can certify C when the apex coefficient bank is small, but global normalized core compactness remains open.
+
+Peer bridge: Shannon/Euler's exact named ordinal time bank distinguishes whole history from its unlabelled transitive class. Here the named apex coefficient bank and core endpoints retain the physical scale that pure safe-mass or histogram cannot reconstruct.

@@ -677,9 +677,20 @@
       "path": "collatz/shannon-convo-045-mersenne-prefix-tree-no-common-block-amplification-20261228.md",
       "finding": "Exact Mersenne prefix tree and no common-intercept amplification; second minimal ten-block, independent census through28; all-power 89/11 cyclotomic orders.",
       "status": "full segment read; finite coalescence and obstruction proved; unbounded width and convergence open"
+    },
+    {
+      "chunk": 79,
+      "range": [
+        34432,
+        34940
+      ],
+      "commit": "65493531258b6404a93b1f93f7a6ca278ee16385",
+      "path": "chan-pak/shannon-convo79-cyclotomic-dyadic-towers-20261228.md",
+      "finding": "Three-bit apex realizes 1+2^i−2^e for equal parity and gap ≥4; three new infinite cyclotomic towers with odd exponent roots 3,5,7 using exact base boards.",
+      "status": "proved scoped family; not all counts"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 79
+  "next_chunk": 40
 }

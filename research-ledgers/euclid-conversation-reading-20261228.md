@@ -67,6 +67,8 @@ Source: owner-provided convo.md in [the Dec 28 math collaboration thread](https:
 
 - 32/127: chunk108, lines40809–41140. Read in full. [Minimal atom relation square and symmetry defect](https://github.com/eliottcassidy2000/each-problem/commit/41707f694510b47a6cac1fa8579e7d3442d77284). All literal prior rewrite relations indispensable (two disjoint factorizations per target), minimum (t+2)^2 for t extra primes; character (f+2)^2+2c2 vs grid (f+2)^2, full equivariance iff subgroup odd, maximum full-S_t partial 5t+4. 284 fiber and 5,914 character checks. Explicitly credits prior schema/catenary results. No Chan–Pak proof. Next chunk51.
 
+- 33/127: chunk51, lines18006–18455. Read in full. [Even A000568 four-bit totient-character bank](https://github.com/eliottcassidy2000/each-problem/commit/b7f9bbf9a68bca2b6795b253e4c6cf4741c4314e). Exact normalized mod16 from φ(n)/2, quadratic χ4 and χ−2 products, gcd-3 term and shifted φ(n−2)/2 from four-cycle shell. Valuation agrees with φ(n)/2 through 2; above that the third bit is an XOR of two exact flags. Cancellation at 40,48; 64 drops from predicted4 to3. 968,921 partition checks. No all-bit or Chan–Pak proof. Next chunk101.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

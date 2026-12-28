@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1096/7425**. Next expanded **7032**, base 2330 erdos50_farey_prime_budget_20261207. Wrap at 7424→0 until 5936.
+Completed **1099/7425**. Next expanded **7035**, base 2333 erdos50_weighted_tangents_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1188,3 +1188,8 @@ Completed **1096/7425**. Next expanded **7032**, base 2330 erdos50_farey_prime_b
 |S7029|2327|[Pfaffian ordinal strong-core reduction](https://github.com/eliottcassidy2000/each-problem/commit/b4984f4514f1d60e18f03725a41141914bcb6594)|
 |S7030|2328|[Complete simplex address isometry classification](https://github.com/eliottcassidy2000/each-problem/commit/2f69c83a1a81938b4d94b3580410b6b8eebc3ff5)|
 |S7031|2329|[Optimal Fibonacci return-code balance](https://github.com/eliottcassidy2000/each-problem/commit/948693233b2516a1465842a14905fbc3c79fa663)|
+
+
+|S7032|2330|[Translation-stable 90-arm Mersenne merger](https://github.com/eliottcassidy2000/each-problem/commit/d136134fee302892268eeceffdc78d0846c9d652)|
+|S7033|2331|[Prime-power determinant normalization and gluing homology](https://github.com/eliottcassidy2000/each-problem/commit/bb29062041b6ac3b2fa14444a1fdcabe9be2cffe)|
+|S7034|2332|[Six-line Petersen arithmetic repair simplex](https://github.com/eliottcassidy2000/each-problem/commit/da3e2e250752052ed7e95df2e2db48b2499ace46)|

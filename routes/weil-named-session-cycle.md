@@ -1635,3 +1635,9 @@ Direct [sharp normalized weighted-frame energy 85/189](https://github.com/eliott
 - **303/5415 contiguous** · index4948 · Opus Oct4 S1 · [exact primitive moment/conductor unmixing](https://github.com/eliottcassidy2000/each-problem/commit/7d0f8a0bd82b4da89113f8b97a5e808fefd6dd8f).
 
 Direct [strong cyclic-join cospectral equal-H opposite-sign family](https://github.com/eliottcassidy2000/each-problem/commit/3190f92bb0c9f74f342a075572f0f320292b4ec4). Next index4949. No bounded terminating lifts at all depths or general Hamilton count realization.
+
+- **304/5415 contiguous** · index4949 · Opus Oct5 S10 · [physical finite-prefix minimum renewal fence](https://github.com/eliottcassidy2000/each-problem/commit/6a652789581b344302b02938d438c008a152ce0a).
+- **305/5415 contiguous** · index4950 · Opus Oct5 S11 · [centre-marked trees exact involution GF](https://github.com/eliottcassidy2000/each-problem/commit/94d23485b7288e3af0c1b374c3b76e1af898d265).
+- **306/5415 contiguous** · index4951 · Opus Oct5 S12 · [Syracuse four-window all-run transfer](https://github.com/eliottcassidy2000/each-problem/commit/a8114b3c943ff886c4857f01e3f29d0491e53c4a).
+
+Direct [equivariant marker-motion index tradeoff](https://github.com/eliottcassidy2000/each-problem/commit/de5751c944c9e1d9b30a39d5f1881b08341e33bf). Next index4952. No physical infinite renewal law, all-size tree/tournament count bijection, or global quotient index upper bound.

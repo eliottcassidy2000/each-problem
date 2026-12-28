@@ -1416,7 +1416,18 @@
         "Boolean half-lattice and signed doubling",
         "Pythagorean spinors and prime area"
       ]
+    },
+    {
+      "id": "T12.2",
+      "commit": "1882a0672427bb5273a37d55df05615ae872ac31",
+      "topics": [
+        "Royle even-automorphism graph Walsh basis",
+        "integral Smith factors",
+        "eighth-turn tournament chirality",
+        "diagonal information bound",
+        "Petersen opposite-edge parity and Prüfer codes"
+      ]
     }
   ],
-  "next": "T12.2"
+  "next": "T23.2"
 }

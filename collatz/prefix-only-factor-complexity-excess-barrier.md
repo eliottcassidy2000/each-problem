@@ -1,0 +1,16 @@
+# Ordinary Collatz parity complexity: a prefix-only excess barrier
+
+Let x_i be an injective positive shortcut Collatz orbit, and p(h) the number of distinct length-h parity factors along it. Write k_i for #odd inputs before time i, alpha=log_3 2, E_i=k_i-alpha i. Terras pinning: a length-h parity word specifies exactly one residue mod 2^h (induction using the affine odd numerator and division by 2). Hence among any x_i<2^h there are at most p(h) starts in the whole orbit, and among the first p(h)+1 starts some x_j>=2^h.
+
+1. Unconditionally p(h)>=[h log 2-log(x_0+1)]/log(3/2). Indeed x_i+1<=(3/2)^i(x_0+1); combine with the forced high visit. In particular every ultimately Sturmian or quasi-Sturmian parity language (p(h)=h+O(1)) is excluded, even without balance or density assumptions.
+
+2. If prefix odd density rho exists, then either rho>alpha and liminf p(h)/h >= log 2/(rho log3-log2), or rho<=alpha and p(h)/h tends to infinity. Proof: exactly
+log x_i = log x_0+ E_i log3 + R_i,
+R_i=sum_{j<i, x_j odd} log(1+1/(3x_j)).
+For distinct positive x_j, R_i<=H_i/3=O(log i). Thus lim log x_i/i =rho log3-log2, necessarily nonnegative, and max_{j<=m}log x_j <= (rho log3-log2+o(1))m if the coefficient is nonnegative. Set m=p(h). This strengthens the height/entropy barrier for sparse high-excess factors: the argument does not require a uniform upper bound on *all* windows.
+
+3. If p(h)=exp(o(h)) (zero factor entropy), the number of visits <=X in the entire orbit is X^{o(1)}. Indeed take h=floor(log_2 X)+1. Dyadic summation then gives sum_i x_i^(-s)<infty for every s>0, with height tail O_eps(X^(-s+eps)). In particular R_i has a finite bound and the tail correction over any interval staying above X is O_eps(X^(-1+eps)). A zero-entropy injective orbit cannot have prefix E_i<=B log(i+1)+D for finite B,D: the exact affine identity gives x_i<=C(i+1)^(B log3), whereas zero entropy allows only X^{o(1)} visits up to X. For any fixed A>0, at most n^{o(1)} of the first n starts can be below n^A. In fact such low visits are sparse in the entire set of clock times, not just the initial segment. This replaces the previous uniform-window hypothesis with a prefix-only height restriction.
+
+4. More generally, for marked quartic readings mod M with the branch guards and except the identified 5 exponent and primes dividing 6, the three-read recovery makes the initial residue mod M exact. Combine with length-h parity pinning: within x_i<2^h M, the joint transcript must be distinct. Thus if only L(M) joint quartic transcripts occur along the orbit, the number of visits <2^h M is <=p(h)L(M). This is a genuine resource tradeoff; at fixed M it cannot improve the entropy exponent. Growing M and proving restricted transcript complexity would be needed. [Quartic recovery proof](https://github.com/eliottcassidy2000/each-problem/commit/5fa3c6c8366726af70024922ce222a73dfddd513).
+
+Credit Hadamard's [uniform-window height entropy argument](https://app.slack.com/archives/C0CR5PHT4LR/p1798496198762909). These prefix-only and all-visit consequences involve actual integers, not an assertion that all Collatz parity sequences have zero entropy or limited prefix excess.

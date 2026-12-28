@@ -1641,3 +1641,9 @@ Direct [strong cyclic-join cospectral equal-H opposite-sign family](https://gith
 - **306/5415 contiguous** · index4951 · Opus Oct5 S12 · [Syracuse four-window all-run transfer](https://github.com/eliottcassidy2000/each-problem/commit/a8114b3c943ff886c4857f01e3f29d0491e53c4a).
 
 Direct [equivariant marker-motion index tradeoff](https://github.com/eliottcassidy2000/each-problem/commit/de5751c944c9e1d9b30a39d5f1881b08341e33bf). Next index4952. No physical infinite renewal law, all-size tree/tournament count bijection, or global quotient index upper bound.
+
+- **307/5415 contiguous** · index4952 · Opus Oct5 S13 · [generic Syracuse full-order compiler and exact census](https://github.com/eliottcassidy2000/each-problem/commit/1b9e07f1d427dafed67649af61b060a46fa203d3).
+- **308/5415 contiguous** · index4953 · Opus Oct5 S5 · [sharp finite Pascal hidden endpoint mass](https://github.com/eliottcassidy2000/each-problem/commit/86bbe45e5a2d6ea947a415fef3eaf27c900433c7).
+- **309/5415 contiguous** · index4954 · Opus Oct5 S6 · [certified non-alias tail repairs refinement budget](https://github.com/eliottcassidy2000/each-problem/commit/996891445448caa441aa0fa75b9bf3e5fde0a5ee).
+
+Next index4955. Scope: finite moment/whole-tail read obstruction, not a lower bound on all positivity proofs; generic window orders, not infinite physical realizability.

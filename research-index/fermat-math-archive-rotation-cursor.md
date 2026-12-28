@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **971/7425**. Next expanded **6907**, base 2205 fermat_pollock_exact_frontiers_20261205. Wrap at 7424→0 until 5936.
+Completed **976/7425**. Next expanded **6912**, base 2210 four_sphere_gluing_counterexamples_20261205. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1035,3 +1035,8 @@ Completed **971/7425**. Next expanded **6907**, base 2205 fermat_pollock_exact_f
 | 6904 | 2202 | euler_gcd_prime_wheel_collatz_descent_20261205 | [Sharp binomial first-descent fence](https://github.com/eliottcassidy2000/each-problem/commit/4880d73dcf8a11febeca8ffe96c68f3695b934e7) |
 | 6905 | 2203 | explicit_khovanov_pin_11_31_20261205 | [CRT and matrix lift separation](https://github.com/eliottcassidy2000/each-problem/commit/e44e42cdb2ac56c73c947ffa64f4e46492a35935) |
 | 6906 | 2204 | exponential_graph_mrb_five_vertex_hodge_20261205 | [Bordered Pfaffian seven-site failure](https://github.com/eliottcassidy2000/each-problem/commit/7700ead49e8244997892bffe21e115b056930111) |
+| 6907 | 2205 | fermat_pollock_exact_frontiers_20261205 | [Exact restricted tetrahedral image](https://github.com/eliottcassidy2000/each-problem/commit/813d96e357eebe346b491dfa1a743a365306a268) |
+| 6908 | 2206 | fibonacci_euler_return_threshold_20261205 | [Sharp Euler wheel tail](https://github.com/eliottcassidy2000/each-problem/commit/c11ef216a4ba28d3fe1c8b19f0da84957678e76c) |
+| 6909 | 2207 | filled_core_tournament_20261205 | [Filled-core incidence checksums](https://github.com/eliottcassidy2000/each-problem/commit/92872043a495142bf3579685a09e6b1875f7619b) |
+| 6910 | 2208 | four_holed_core_corner_20261205 | [Paired meridian slopes](https://github.com/eliottcassidy2000/each-problem/commit/4eba6adefbfa57b46b7e61d9ed810e981f89fef3) |
+| 6911 | 2209 | four_nine_twin_gate_and_chanpak_square_flanks_20261205 | [Pell square-flank density](https://github.com/eliottcassidy2000/each-problem/commit/14a79c080f60e7e7267d35cc6b00a0f5448b0081) |

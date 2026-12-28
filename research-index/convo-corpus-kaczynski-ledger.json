@@ -758,6 +758,21 @@
         "Petersen colored Bockstein",
         "two missing permutation summands"
       ]
+    },
+    {
+      "chunk": 43,
+      "lines": [
+        17201,
+        17600
+      ],
+      "proof": "a5d098dc2f00c81583884b1787fd1f5c922a4069",
+      "topics": [
+        "Mersenne-entry delayed starts",
+        "27 parity and ternary cylinder universal basis",
+        "sharp all-unit mod-27 finalizer",
+        "polynomial inverse bases in every 2,3-smooth progression",
+        "63 signed-square ladder"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

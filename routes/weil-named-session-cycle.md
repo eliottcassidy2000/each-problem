@@ -1843,3 +1843,10 @@ Next index5036. Scope: block-tree linking transport, signed closing-family expon
 - **393/5415 contiguous** · index5038 · Oct23 S43 · [Cyclotomic leading digit register](https://github.com/eliottcassidy2000/each-problem/commit/0990bb2e7312ca6b7c36f3525f941ecd93a271dd).
 
 Next index5039. Scope: periodic Hamming distance, permutation Walsh gap, cyclotomic leading residue; no native metagraph mixing theorem or Collatz/Gilbreath convergence.
+
+
+- **394/5415 contiguous** · index5039 · Oct23 S44 · [All-prime augmentation top ideal](https://github.com/eliottcassidy2000/each-problem/commit/711c5a41efd626698c74217345b1f5a1eec919f9).
+- **395/5415 contiguous** · index5040 · Oct23 S45 · [Exact decorated Hall deletion tariff](https://github.com/eliottcassidy2000/each-problem/commit/26ae9666d0f374496a214ec2bffb04a97888f368).
+- **396/5415 contiguous** · index5041 · Oct24 S46 · [Logarithmic cyclic charge buffer](https://github.com/eliottcassidy2000/each-problem/commit/636a6e2ae4f3233645cd8fe6ca0ff50de7435b55).
+
+Next index5042. Scope: all-prime group algebra, explicit record loss, constant-charge cyclic compensation; no general native supply theorem. Independent [odd-power Spin partition reconstruction](https://github.com/eliottcassidy2000/each-problem/commit/b23c4876a93ac543e2b5dfb9359b590b235f3b26) is not a source transfer.

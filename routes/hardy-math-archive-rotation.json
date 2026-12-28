@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 302,
+  "next_index": 303,
   "completed": [
     {
       "index": 5227,
@@ -2937,6 +2937,12 @@
       "id": "kind-pasteur:2026-03-14:S108b",
       "commit": "47bcc28ddab31cd95d86c4e2d3e8d0e11fc5e574",
       "path": "research/hardy-s108b-log-hamilton-variance-second-order.md"
+    },
+    {
+      "index": 302,
+      "id": "kind-pasteur:2026-03-14:S108c",
+      "commit": "4406b155b19e1e14edcefc91ced9b000ba7fb1b2",
+      "path": "research/hardy-s108c-sign-character-overlap-pfaffian-sector.md"
     }
   ],
   "initial_manifest": {

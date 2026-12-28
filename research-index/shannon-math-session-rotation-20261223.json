@@ -3159,10 +3159,18 @@
       "output": "tournaments/shannon-transfer-394-s26-signed-hamilton-dyadic-gcd.md",
       "commit": "395d554313554cf65333c9650747b7a93937ad1e",
       "proof": "Self-contained tangent 2-adic valuation, universal Mersenne nonvanishing and next bit for other odd orders, exact signed sum gcd and affine-difference lattice via physical one-return basis."
+    },
+    {
+      "index": 87,
+      "raw_index": 88,
+      "id": "kind-pasteur:2026-03-07:S27",
+      "output": "chan-pak/shannon-transfer-395-s27-four-phase-and-root-of-unity-signed-compiler.md",
+      "commit": "62cd01536f09f6bd51da3cbc2fccebf86772070c",
+      "proof": "Exact tangent/secant phase EGF, universal even-order nonzero and odd two-bit cycle correction; all fixed residue-alphabet sampling asymptotic for padded founders."
     }
   ],
-  "next_index": 87,
-  "next_id": "kind-pasteur:2026-03-07:S27",
+  "next_index": 88,
+  "next_id": "kind-pasteur:2026-03-07:S27b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3191,6 +3199,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 88,
+  "raw_next_index": 89,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

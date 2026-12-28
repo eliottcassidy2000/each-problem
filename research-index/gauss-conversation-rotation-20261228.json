@@ -1807,7 +1807,17 @@
         "fixed polarity cyclicity",
         "centered score walk"
       ]
+    },
+    {
+      "id": "T08.1",
+      "commit": "bc74d64f2c323e3915aaf553cde0a477a16fb2aa",
+      "topics": [
+        "root of unity phase compression",
+        "prime box dimension",
+        "tetrahedral parity",
+        "phase read gcd"
+      ]
     }
   ],
-  "next": "T08.1"
+  "next": "T07.2"
 }

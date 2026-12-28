@@ -1703,3 +1703,10 @@ Next index4976. Scope: rational model poles, prime signed cusp spectrum, class-s
 - **333/5415 contiguous** · index4978 · Opus Oct14 S34 · [Exact oscillation of the Apéry wheel trace along odd powers of 3](https://github.com/eliottcassidy2000/each-problem/commit/80dd9aec3199c90416dd4062d103e93b07033dbf).
 
 Next index4979. Scope: stationary ensemble support, labeled invariant circulants, literal wheel trace oscillation only; no global convergence or Fermat count.
+
+
+- **334/5415 contiguous** · index4979 · Opus Oct14 S35 · [Balanced-pair abundance on every nontrivial automorphism orbit](https://github.com/eliottcassidy2000/each-problem/commit/747441c58612563284f25e30014a9bcc0b1df891).
+- **335/5415 contiguous** · index4980 · Opus Oct14 S36 · [Exact vertex-wise balance for two-singleton cyclic joins](https://github.com/eliottcassidy2000/each-problem/commit/54ac153ebb9ee341e2231b8a0f8e5f0804425cec).
+- **336/5415 contiguous** · index4981 · Opus Oct15 S37 · [Native floor residues can be canceled to second order with bounded sidecar](https://github.com/eliottcassidy2000/each-problem/commit/a37dbe950c90e3705f8389f43ac5ee3fa4c758ba).
+
+Next index4982. Scope: balanced pairs for nontrivial symmetry and cyclic join, second-order finite modal residue; no unrestricted balance or Collatz energy bound.

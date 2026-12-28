@@ -1007,9 +1007,20 @@
       "path": "square-sum/shannon-convo-026-octal-connector-lower-bound.md",
       "finding": "Primitive square-sum graph cannot contain a spanning Hamilton cycle; exact mod8 even-even connector tariff 2,3,4,3,4,3,4,3, sharp in residue relaxation; full truncated edge count and 1/3 vs 2/3 parity split.",
       "status": "full segment read; unconditional parity obstruction and asymptotic density, physical optimal tariff open"
+    },
+    {
+      "chunk": 30,
+      "range": [
+        11613,
+        12106
+      ],
+      "commit": "fd7ce6b614fe9477909c3576d4e8b0ee3a99fd42",
+      "path": "tournament/shannon-convo-030-module-cover-congruence-and-ternary-profile.md",
+      "finding": "Full ordered path-cover recursion proves W-equivalence congruence under arbitrary tournament substitution; strong equal-W nonconverse c5-different witnesses at every n>=6; exact 3^t binomial ternary profile history budget.",
+      "status": "full segment read; unconditional structural theorems, not unrestricted coverage"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 30
+  "next_chunk": 27
 }

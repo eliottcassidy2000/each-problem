@@ -1605,3 +1605,9 @@ Next index4931. Oct/THM-4557 resolves older automorphism conjecture separately; 
 - **288/5415 contiguous** · index4933 · Opus Sep26 S7 · [inverse-square coefficient strip entropy gap](https://github.com/eliottcassidy2000/each-problem/commit/f3978fb8862117bb6dc787f74382e570b232fc1a).
 
 Direct peer supplement [antipair multiswap monotonicity](https://github.com/eliottcassidy2000/each-problem/commit/974358be6a616a374be98ec100381b176c00f6dd). Next index4934. Finite-window results, not positive infinite counterexample or descent proof; arbitrary relabelings outside antipair-swap subgroup remain open.
+
+- **289/5415 contiguous** · index4934 · Opus Sep26 S8 · [marked mantissa lag and return law](https://github.com/eliottcassidy2000/each-problem/commit/20ab8b1d17667ca5795e37431ed78ca41cf80b21).
+- **290/5415 contiguous** · index4935 · Opus Sep26 S9 · [critical random-address local-time mean and upper tail](https://github.com/eliottcassidy2000/each-problem/commit/3e927d5a99530c3d106cefa5e8634460d30d514a).
+- **291/5415 contiguous** · index4936 · Opus Sep27 S14 · [bounded-shadow countable full-branch Cantor carrier](https://github.com/eliottcassidy2000/each-problem/commit/66b4944a6cf5455a72c35f03940054543c18816d).
+
+Direct [lattice phase first-hit correction](https://github.com/eliottcassidy2000/each-problem/commit/e5ade536e7caf459451eeeeb6f4b10f55a7bf591) extends peer log-free error in the ideal constant-threshold model; no physical first-order coefficient claim. Next index4937. No positive integer realization of infinite shadow code, no shell revisit theorem for real orbits.

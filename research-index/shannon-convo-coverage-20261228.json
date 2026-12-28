@@ -578,9 +578,20 @@
       "path": "chan-pak/shannon-convo-008-pfaffian-gap-register-20261228.md",
       "finding": "Exactly two extra central-scale readings recover all gaps from consecutive Pfaffian windows; exact candidate interval product.",
       "status": "full segment read and theorem proved; Chan–Pak remains open"
+    },
+    {
+      "chunk": 51,
+      "range": [
+        21190,
+        21676
+      ],
+      "commit": "e7e056b41851621046b81e6a8ba1fad1d1440ae8",
+      "path": "dynamics/shannon-convo-051-three-cycle-affine-branch-memory-20261228.md",
+      "finding": "Exact binary affine dimension for a three-cycle's full q-branch depth-h inverse history; signed and unsigned rational quadratic carrier dimensions 4 and 3.",
+      "status": "full segment read and theorem proved; global Collatz and Chan–Pak open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 51
+  "next_chunk": 49
 }

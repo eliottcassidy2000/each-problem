@@ -1525,3 +1525,9 @@ Direct supplements: [deterministic regular score-assisted critical law](https://
 - **249/5415 contiguous** · index4894 · Klein July24 S420 · [exact signed-relation density coefficient](https://github.com/eliottcassidy2000/each-problem/commit/970d7e217778549c18dfe650119c1bf25db92d83).
 
 Direct supplements: [parity-monomial binary filter obstruction](https://github.com/eliottcassidy2000/each-problem/commit/92014d2807eae69bb4ce4535fc813adb911d39c9) and [universal two-iterate binary filter rigidity](https://github.com/eliottcassidy2000/each-problem/commit/f6c6fdaba1ef81225b9a5aef6501578bb894fa3d). Next index4895. Tight 1/14 defect five closed, not at 3/41; defect six and unrestricted LRC remain open. No infinite Collatz survivor excluded solely by the filter result.
+
+- **250/5415 contiguous** · index4895 · Klein July24 S421 · [stronger near-tight 3/41 defect-five exclusion](https://github.com/eliottcassidy2000/each-problem/commit/f2ca77e5ab470178e9d128f0a54ec7066b54615d).
+- **251/5415 contiguous** · index4896 · Klein July24 S422 · [corrected long-arc clustering and terminal-stage bound](https://github.com/eliottcassidy2000/each-problem/commit/0e676c0d263671f6aec6b7d1cf5ba85e7d5f0a89).
+- **252/5415 contiguous** · index4897 · Klein July24 S423 · [normalized reciprocal collision and diametral triple recovery](https://github.com/eliottcassidy2000/each-problem/commit/ccffe75bcc8db99967d4710883ebb9ba5d90fba4).
+
+Direct supplement [regular prime 11-site whole two-color profile and directed endpoint distinction under converse](https://github.com/eliottcassidy2000/each-problem/commit/58e79b07ee99511d6f1200d8fc3787607b0cdfa2); consistent with peer exhaustive modulo-converse uniqueness through 11. Next index4898. Stronger 3/41 defect five now closed; defect six and unrestricted LRC remain open.

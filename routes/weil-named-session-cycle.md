@@ -1489,3 +1489,9 @@ Direct supplement [six-runner safe mass improved to 82/385 via two graph layers]
 - **231/5415 contiguous** · index4876 · Klein July23 S415b · [all-height defect-two, three and four exclusion at 3/41](https://github.com/eliottcassidy2000/each-problem/commit/9d6b8a194ebb286a47ff7d3d9a0b505d1700bc4c).
 
 Next index4877. Exact peeling of the specified near-AP family; no unrestricted LRC result. Defects five and greater remain to be tackled.
+
+- **232/5415 contiguous** · index4877 · mac-mini July23 S168 · [two-term exact log separation](https://github.com/eliottcassidy2000/each-problem/commit/5d54414c12161216bc3c876324aa6f41b50b8144).
+- **233/5415 contiguous** · index4878 · opus July23 S1 · [normalized metagraph nonexpansion](https://github.com/eliottcassidy2000/each-problem/commit/53211622868a5950676f911d1c513932afaa1a82).
+- **234/5415 contiguous** · index4879 · opus July23 S2 · [dyadic range reduction for certified log ratios](https://github.com/eliottcassidy2000/each-problem/commit/9a763bf87d1d80b73c63b70c6d60f805c1b7d3fc).
+
+Next index4880. No identification of the external log source or unnormalized simple metagraph gap; normalized expansion disproved for simple and multiplicity-weighted metagraphs.

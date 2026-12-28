@@ -31,3 +31,7 @@ At the top degree k≈n/3, relative variance is 2/n+O(n^-2), matching the leadin
 For n=3d or 3d+1, the maximal OCF coefficient α_d equals X_d (any longer odd cycle would use two additional vertices). At n=3d+2, the degree-d sector can also contain one five-cycle and d−1 triangles; the above formula does not count that additional sector. The method is a literal count of pairwise overlap constraints rather than a claim that all triangle indicators are mutually independent.
 
 Three archive lenses: [first disjoint-pair onset](https://github.com/eliottcassidy2000/math/commit/b66eb408775ab49f6558e8fd25e759adc8978a81), [all-conflict table](https://github.com/eliottcassidy2000/math/commit/44c6e64cc7229ec5942862ac768bd5957e70c43a), [finite score corrections](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8). The peer's [full typed packing lattice](https://github.com/eliottcassidy2000/each-problem/commit/bf2885e7a0abe04eed97306583096e4a53b13586) keeps coefficients separate; the new projection quantifies exactly why their *random fluctuations* nevertheless share a leading mode, without reducing their deterministic realization possibilities.
+
+## Literal replay
+
+Enumerating all 32,768 labeled six-vertex tournaments with the 20 named triples and 10 partitions into two triples gives sums of X1, X2, X1², X1X2, X2² respectively 163840, 20480, 942080, 133120, 32000, agreeing with the joint formula. The enumeration constructs each triangle indicator directly from the three orientation bits, independently of the overlap argument.

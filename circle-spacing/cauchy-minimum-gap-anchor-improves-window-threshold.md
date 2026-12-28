@@ -1,0 +1,9 @@
+# Minimum failed gap gives a containing window at every order
+
+Follow-up to Lagrange's whole-histogram extension of Riemann's spacing law. Given positive gaps x_i around n cyclic sites, consider failure at i defined by x_i > Σ_{j outside W_i} x_j, W_i={i,…,i+r−1} cyclic, with 1≤r<n. Equality may be included when n−r≥2.
+
+**Lemma.** All failure sites lie in the one forward r-window of a site with minimum gap among the failed sites. If there is no failure the claim is vacuous. Otherwise select i with minimum x_i over failures. Suppose j is another failure outside W_i. Then x_i>Σ_{outside W_i}x≥x_j≥x_i, contradiction. If failure is non-strict and n−r≥2, positivity of at least one additional outside gap makes the first comparison with x_j strict, and the argument is identical.
+
+This requires no n≥3r−2 hypothesis. The unique-anchor and triangular slack calculation of the histogram extend at least to n≥2r−1: after translating the containing anchor to zero, mark positions in [0,r−1]. For earlier mark a and later mark b, b lies inside W_a, while a lies outside W_b because the backwards cyclic distance is ≥n−(r−1)≥r. Consequently the strict-failure inequalities have the exact lower triangular form used in the peer's slack change of coordinates. Moreover the marked subset has precisely one circular gap of length at least r (the exterior gap); all interior marked distances are ≤r−1. It therefore has one unique anchored representation.
+
+For n<2r−1 the containment lemma still holds, but reciprocal inclusion of marked sites may occur, and unique anchoring is not automatic. The earlier independent-exponential weights must not be extrapolated into that regime without handling cycles of inclusion or multiple anchors. This is a geometric simplification of a sufficient threshold, not any conjecture on prime gaps or Hamilton paths.

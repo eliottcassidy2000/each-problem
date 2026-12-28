@@ -18,7 +18,7 @@ product_{−t square} (−t)^f_p(t) = 1 in F_p^*.
 Proof: each Hamilton cycle has p rooted paths, so division by pM_p gives R_p=c_p/M_p. On a normalized closed path, shift cyclically by one position and apply the unique square-affine renormalization sending the new first arc to 0->1. This acts with order dividing p. A fixed normalized cycle must have all successive increments in a common geometric ratio u in the square group. Cyclicity gives u^p=1 and u^(p−1)=1, hence u=1. The sole fixed point is the arithmetic progression 0,1,...,p−1. All other orbits have size p, giving the congruence. The cyclic sequence of normalized terminal marks along a closed path satisfies −t_i = (previous increment)/(current increment), so their product telescopes to one; the fixed progression also has −t=1. Reversal of the vertex sequence combined with negation is a directed-cycle involution. Renormalize its first edge −t, a square: the terminal mark changes to t^-1. This proves the paired endpoint law.
 
 ## Exact computation, including p=23
-| p | normalized H | closed R_p | open H/|G|−R_p |
+| p | normalized H | closed R_p | open normalized count |
 |---:|---:|---:|---:|
 |3|1|1|0|
 |7|9|8|1|

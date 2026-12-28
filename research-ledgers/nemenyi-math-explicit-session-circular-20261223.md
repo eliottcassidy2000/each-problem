@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **434 = kind-pasteur:2026-03-16:S116j7**, completed **836/5432**.
+The audit recovery is complete. Current next index **437 = kind-pasteur:2026-03-16:S116k2**, completed **839/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1266,3 +1266,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 834 | 431 | kind-pasteur:2026-03-16:S116j4 | [Triangle-defect fibers have exact divisor parametrization and unbounded multiplicity](../number-theory/nemenyi-triangle-integer-defect-divisor-fibers-20261228.md) — ac9c625c668b64f03dde9c9d2958d772f459aa3e |
 | 835 | 432 | kind-pasteur:2026-03-16:S116j5 | [Four-term self-product uniquely extends 42 to 1806](../number-theory/nemenyi-self-product-four-denominator-sylvester-20261228.md) — 4df7012d3f2d758b791e30800f87ba30a60fb773 |
 | 836 | 433 | kind-pasteur:2026-03-16:S116j6 | [Every base's four-digit Kaprekar fixed points classified](../number-theory/nemenyi-kaprekar-four-digit-fixed-points-all-bases-20261228.md) — b846706ecb65912e1cf0feebec646172019ccaec |
+| 837 | 434 | kind-pasteur:2026-03-16:S116j7 | [Quadratic valuation ladder has exact modular period via one marked multiplier](../number-theory/nemenyi-237-dimension-ladder-exact-modular-period-20261228.md) — 35fb4c4bdaa8f8118428ebf2dba4b4b6a8e2b667 |
+| 838 | 435 | kind-pasteur:2026-03-16:S116j8 | [Mersenne depth is triangular-perfect exactly at Mersenne primes](../number-theory/nemenyi-triangular-mersenne-depth-perfect-test-20261228.md) — 87e538149edb17e0b8643bd1db464d7b568e7532 |
+| 839 | 436 | kind-pasteur:2026-03-16:S116k | [Hardy–Littlewood gap chord has exact finite CRT mean and quantitative average](../number-theory/nemenyi-prime-gap-chord-average-crt-correction-20261228.md) — 63f29b323d399a357e81ce4cb16ed0354140ea63 |

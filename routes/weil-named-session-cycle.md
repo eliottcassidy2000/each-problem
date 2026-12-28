@@ -1979,3 +1979,7 @@ Next index5092. Scope: exact local graph and triangle count for every modulus 2^
 - **447/5415 contiguous** · index5092 · opus Oct28 S67 · [Bernoulli-prime Borwein crossing density bounds](https://github.com/eliottcassidy2000/each-problem/commit/0c010df26e5f13f93a8f7e3863ef78c56c830c50).
 
 Next index5093. Scope: asymptotic lower and upper density bounds, not existence of density or all-n Comtet-type formula.
+
+- **448/5415 contiguous** · index5093 · opus Oct28 S68 · [Pythagorean Frey marked eight-torsion lift density](https://github.com/eliottcassidy2000/each-problem/commit/1ef0de11a181bfd71e4d425446c51072131574b4).
+
+Next index5094. Scope: exact local lifting of a marked rational order-four point and its prime-density classification; not full eight-torsion, BSD or abc.

@@ -1126,6 +1126,19 @@
         "top Walsh degree",
         "converse-odd degree ceiling"
       ]
+    },
+    {
+      "chunk": 60,
+      "lines": [
+        24001,
+        24400
+      ],
+      "proof": "2abe9ac5af843a36667c6f747b5d7e057ea3d0c0",
+      "topics": [
+        "Fermat rigidity at prime orders",
+        "composite subgroup seam chains",
+        "circulant non-affine automorphisms"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -1405,3 +1405,9 @@ Direct supplement: [Euclidean floor-moment compiler, old-base atlas reused acros
 - **189/5415 contiguous** · index4834 · death-star July22 S112 · [primitive balanced-necklace Euler product and congruences](https://github.com/eliottcassidy2000/each-problem/commit/fda8517d0d7d0fa85e84f1fa2c6392da7f03dc1f).
 
 Direct supplements: [signed complementary pair cage including uniform extreme-pair escape](https://github.com/eliottcassidy2000/each-problem/commit/58bd26b102a5d64a81b803630054cd388ffbf6c6); [independent double-resonant three-layer rederivation, previously proved in archive](https://github.com/eliottcassidy2000/each-problem/commit/a828bca8b317d6aacba8fca3ab732513887f4f1a). Next index4835 from frozen manifest. No priority claim for three-layer result; signed complement result depends on the pair-structure premise, not unrestricted LRC.
+
+- **190/5415 contiguous** · index4835 · death-star July22 S113 · [marked Vieta orbit degree and valuation profile](https://github.com/eliottcassidy2000/each-problem/commit/29c0ec9022415e0710cca33096d114745ae06765).
+- **191/5415 contiguous** · index4836 · death-star July22 S114 · [bilateral Lagrange packets and reciprocal read](https://github.com/eliottcassidy2000/each-problem/commit/b4dfd7b1bb8fd02dbbe8b2191d48bdb7446e208b).
+- **192/5415 contiguous** · index4837 · death-star July22 S115 · [mixed constant-term jets](https://github.com/eliottcassidy2000/each-problem/commit/087748944e183f44c8704611dee4cc6fecb64996).
+
+Next index4838 from frozen manifest. Historical GMC2 closure not claimed anew.

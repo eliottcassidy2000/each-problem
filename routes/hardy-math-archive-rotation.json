@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 309,
+  "next_index": 310,
   "completed": [
     {
       "index": 5227,
@@ -2979,6 +2979,12 @@
       "id": "kind-pasteur:2026-03-14:S109",
       "commit": "bfdce6764573e55b6151b27ae65914756903fb53",
       "path": "research/hardy-s109-hamilton-planted-testing-threshold.md"
+    },
+    {
+      "index": 309,
+      "id": "kind-pasteur:2026-03-14:S109b",
+      "commit": "a7588c0b0f9c55abaf890a2487f81c51c3372684",
+      "path": "research/hardy-s109b-hamilton-second-moment-egf-singularity.md"
     }
   ],
   "initial_manifest": {

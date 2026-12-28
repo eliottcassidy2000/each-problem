@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **491 = kind-pasteur:2026-03-16:S116n28**, completed **893/5432**.
+The audit recovery is complete. Current next index **494 = kind-pasteur:2026-03-16:S116n31**, completed **896/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1323,3 +1323,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 891 | 488 | kind-pasteur:2026-03-16:S116n25 | [Cayley successor projective shell periods](../number-theory/nemenyi-891-cayley-successor-projective-shells.md) — 3fa75d8940459b2421674f783d172ab2a48237d9 |
 | 892 | 489 | kind-pasteur:2026-03-16:S116n26 | [Primorial wheel exact conductor factorization](../number-theory/nemenyi-892-primorial-wheel-conductor-entropy.md) — 4db7c0ddd2af329a538b137b9727036561c3c5fc |
 | 893 | 490 | kind-pasteur:2026-03-16:S116n27 | [Prime-log oscillator moment law](../number-theory/nemenyi-893-prime-log-tone-moment-law.md) — 2325a5d9b54e8a7d57f97c8ccbfb60e2a43dd536 |
+| 894 | 491 | kind-pasteur:2026-03-16:S116n28 | [Fixed-shape wheel adjacency and exact refinement](../number-theory/nemenyi-894-wheel-conditional-adjacency.md) — 35a550ad391798d05a736f25e12a83475e88cf32 |
+| 895 | 492 | kind-pasteur:2026-03-16:S116n29 | [Exact subdivision-clock overlap and precision threshold](../combinatorics/nemenyi-895-subdivision-clock-overlap.md) — f633e6e5651f522ae7a80f93cd8a66aa8e830ddd |
+| 896 | 493 | kind-pasteur:2026-03-16:S116n30 | [Gap deck and spectrum do not recover marked triple order](../combinatorics/nemenyi-896-homometric-gap-deck-third-order.md) — cb76e9403210abd3f4131d51e4712f5e3e8de6e7 |

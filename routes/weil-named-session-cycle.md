@@ -1551,3 +1551,9 @@ Next index4904. Bonferroni-three uniform positivity refuted, actual clearance po
 - **261/5415 contiguous** · index4906 · kind-pasteur July26 S133 · [Narayana Hamilton-deck multiplicities and peak](https://github.com/eliottcassidy2000/each-problem/commit/dc06abf0cac0e29043271dfa9783d59891e37751).
 
 Next index4907. October all-order classifications supersede the July finite frontiers. CRT local-product result is not a four-prime asymptotic; deck collision results are for the classified stack family, not prime founders.
+
+- **262/5415 contiguous** · index4907 · kind-pasteur July26 S134 · [pure-blue converse involution and square fibers](https://github.com/eliottcassidy2000/each-problem/commit/0e24e586b4c077e2f6f360576e553d19c7102c8f).
+- **263/5415 contiguous** · index4908 · kind-pasteur July26 S134b · [complete multipartite bicycle parity formula](https://github.com/eliottcassidy2000/each-problem/commit/3175d5c4a259c786ea0de7071f703af6e1a61de6).
+- **264/5415 contiguous** · index4909 · kind-pasteur July26 S135 · [Keller composition monodromy and intermediate ring guard](https://github.com/eliottcassidy2000/each-problem/commit/8b47211de76b800354278d43c63139d8b00fe2b5).
+
+Direct supplement [optimal accept-only extreme-deletion TV frontier](https://github.com/eliottcassidy2000/each-problem/commit/3a6c4aaf41d839deba903136c4268bd636f62fbd), limiting law conditional on peer likelihood theorem. Next index4910. No JC closure or exact integer sibling overlap.

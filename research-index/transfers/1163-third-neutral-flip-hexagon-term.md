@@ -1,0 +1,37 @@
+# Archive pass 1163 — the third exponential term of the stationary neutral physical flip
+
+Source [Opus S169](https://github.com/eliottcassidy2000/math/commit/33658dea508c2ab7a20c3866adc949089b7f05ce), index 899/raw 900, tabulates total self weight (labeled T,e where reversing e gives the same class). We do not make an OEIS novelty claim from a short sequence. [Previous S167 proof](https://github.com/eliottcassidy2000/each-problem/commit/3bac9840c09b03175d3c147f8a09a896affa1d9c) established the exact twin and four-cycle contributions and an error O(n^4 2^-5n). The third term has a literal minimal six-vertex module carrier, and its local multiplicity can be proved without a six-board census.
+
+Let p_n=Pr(T^e≅T) for a fixed physical unordered edge e of a fair labeled n-tournament. Then
+
+ p_n = 2^(-(n−2)) + 2 binom(n−2,2) 2^(-(3n−8))
+       + 96 binom(n−2,4) 2^(-(5n−15)) + O(n^7 2^(-7n)).
+
+The three displayed terms are exact probabilities of pairwise disjoint module events, not truncated inclusion–exclusion. Total labeled neutral weight is M·2^M p_n for M=binom(n,2).
+
+## 1. Pure six-cycle witnesses
+
+As in the earlier proof, any certificate π with πT=T^e has exactly one even vertex cycle, with e an opposite pair in that cycle; all other cycles are odd. If its even cycle has length 2 or 4, the odd cycle orders can be killed by a power retaining precisely the needed even action, so those cases are exactly the previously counted twin and quadrangle events. Consider a pure six-cycle permutation fixing all outside vertices. Its six sites necessarily form a module (outside contacts invariant under the entire cycle).
+
+Use cycle coordinates 0,1,...,5, e={0,3}, π=i→i+1. There are exactly three unordered-edge orbits internally: cyclic distance1, distance2, and antipodal distance3. For distances1 and2 the directional bits are constant α,β respectively: neither orbit sees a flipped edge. The antipodal-oriented bit f_i=A_(i,i+3) is constant γ for i=0,1,2 and 1−γ for i=3,4,5, because the sole undirected discrepancy at {0,3} gives precisely this seam. These three independent bits describe all eight solutions of πT=T^e.
+
+- If α≠β, endpoints 0 and3 have identical contacts to every other site, including outside the module. Thus e is a twin, already counted.
+- If α=β, sites 0 and3 differ in their contacts to EVERY intervening site 1,2,4,5: A_(0,1)=α, A_(3,1)=1−β, and likewise for the other three. So a module containing both endpoints must contain all six sites. In particular no two- or four-site witness module containing e can occur. These four local assignments are new.
+
+Furthermore, in the α=β family each vertex has exactly two wins among its four nonantipodal contacts. Therefore its score is either 3 or2, depending on the antipodal bit. The two equal-score shores are {0,1,2} and {3,4,5} (exchange which has score3 if γ changes). Each shore is transitive, in one direction if α=1 and in the reverse direction if α=0. Any automorphism of the internal tournament preserves these score shores and is identity on each. Thus the internal board is asymmetric; the witness permutation inside the six sites is unique. There are (6−2)!=24 cyclic permutations with the fixed two endpoints opposite (fix 0 first and 3 fourth in cyclic order). Hence there are precisely 24·4=96 distinct new local boards on any chosen six-set containing e.
+
+This also shows exact disjointness. Two distinct six-sets that certify such an event are modules; their intersection contains e and is a proper module inside one of them, which the α=β contact property forbids. Likewise intersection with a smaller witness module is forbidden. Hence multiply 96/2^15 by 2^(-5(n−6)) for the outside-uniform contacts, and by binom(n−2,4) for the support choice. No overlapping probabilities are hidden in the third term.
+
+## 2. Remainder
+
+All uncounted certificates either have an even cycle of length at least8 or have a length6 even cycle together with a nontrivial odd cycle. They move k>=8 vertices and fix the rest. Write c for the number of nontrivial vertex cycles. Between moved and fixed vertices the oriented assignment deficit (number of edge bits minus orbit count) is exactly (k−c)(n−k), because each fixed outside vertex sees each moving cycle with one free bit. At k=8 or9 the difference k−c is at least7; there are O(n^(k−2)) choices of witness with both fixed endpoints of e moving. Thus these contribute O(n^7 2^-7n). For k=10..19 the difference is at least8 (one even cycle length>=6, other cycles lengths>=3); their contribution is o(n^7 2^-7n).
+
+For k>=20, the number of moved unordered slots is at least k(n−(k+2)/2); every moved slot is in an orbit of length≥2, so the deficit is at least half this bound. For 20<=k<=n/2 the union bound with at most n^k permutations gives a geometric tail exponentially smaller than n^7 2^-7n (for sufficiently large n, k(3n/8−1/2)−k log₂ n ≥ k·0.36n). For k>n/2 the deficit is Ω(n²), dominating n^n. This establishes the asserted remainder without imposing disjointness on later carriers. Pure6+odd simultaneous certificates need not reduce to a pure6 permutation; they are correctly included in that bound.
+
+## 3. Exact local verification and small-order consequence
+
+Exhaustive six-site replay for fixed e={0,1}: 21 permutations with a length2 even cycle, 12 with length4, 24 pure length6. After deleting all length2 and4 compatible masks, 96 masks remain; each has no proper module containing e and has exactly one length6 certificate. All 24 length6 certificates contribute four of these masks. This independently matches the analytic α,β,γ classification. At n=6 the fixed-e number of silent masks is 2048+384+96=2528; at n=7 it is 65536+5120+960=71616, agreeing with the earlier replay. At n>=8 the terms are a lower bound before the remainder, not an exact finite count.
+
+A compact independent replay enumerates all permutations p with exactly one even cycle having e antipodal. For every orientation word x, transport bit (i,j) to (p(i),p(j)), XOR one iff p(i)>p(j) to restore increasing label convention. Compare with x XOR 1 (fixed e is lex bit0). For length6 masks remove all masks compatible with length2 or4. For each remaining board, check every proper subset containing 0,1 for the module condition and count its compatible length6 permutations. The expected histograms are {0 proper modules:96}, {1 compatible permutation:96}; no lower category overlaps.
+
+Three archive lenses: [modular fractal isomorphism](https://github.com/eliottcassidy2000/math/commit/c920871013f9077bd119dd35fd9a012c5d62739a) keeps the internal module even when the host grows; [involutive palette silent-transfer polynomial](https://github.com/eliottcassidy2000/math/commit/78aac53307cf76775afc2024d42abaf5722814a9) marks the signed orbit twist and distinguishes an actual edit from its witnesses; [Poisson windows of typical silent budgets](https://github.com/eliottcassidy2000/math/commit/d49b30c817e8f132962e0fb61c4d02da43cb028a) are a different (growing edit-size) asymptotic regime. Peer [prime regular collar](https://github.com/eliottcassidy2000/each-problem/commit/ae3cab8b893ac77511ad673116c1254fe37ba908) shows the complementary role of eliminating small module carriers. The present exact third term asks what happens when the minimal silent carrier grows from a pair to a quadrangle to a hexagon. Next: characterize the order-eight purely cyclic carrier and the competing 6+3 joint witness at scale 2^-7n. No assertion about general H-neutral but nonisomorphic flips.

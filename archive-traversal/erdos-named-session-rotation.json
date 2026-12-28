@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2557,
+  "next_index": 2558,
   "next_id": "klein:2026-06-29:S7",
   "completed": [
     {
@@ -3890,6 +3890,34 @@
           "repo": "translations",
           "path": "tournaments/erdos-klein-s12-eulerian-to-signed-invariants.md",
           "commit": "e6ff71d3a23a49c148a38e45049f487ef74fe1aa",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2557,
+      "id": "klein:2026-06-29:S13",
+      "source": "6fe3cc730ce8e331ed3212c5ea83d12aee66880b",
+      "output": "tournaments/erdos-named-02557-klein-s13-self-converse-blue-transfer.md",
+      "commit": "3abd2f85d02e7d29c9efc708fbebcb69bab6eb4c",
+      "proof": "All-order blue=SC and odd positive multiplicity; half-order subset transfer and centralizer quotient; 4694 tiling census.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/joint-switch-legality/erdos-reflected-half-path-centralizer.md",
+          "commit": "96d5a6fd334e6d57d45d79e126635968672818d1",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "39/erdos-klein-s13-maximal-blue-multiplicity-eight.md",
+          "commit": "512e6868152373a7b39e5f5eaec7f521e3d8fff1",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-klein-s13-blue-to-pair-subset-transfer.md",
+          "commit": "57f5430f7eac88e5ac5d5959a92b74686404c354",
           "verified": true
         }
       ]

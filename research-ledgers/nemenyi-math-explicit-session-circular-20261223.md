@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **533 = opus:2026-03-16:S90bk**, completed **935/5432**.
+The audit recovery is complete. Current next index **536 = opus:2026-03-16:S90bn**, completed **938/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1365,3 +1365,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 933 | 530 | opus:2026-03-16:S90bh | [exact mod-three sieve within binary weight layers](../number-theory/nemenyi-transfer-0933-binary-weight-mod3-census.md) — 58360254ea74a2f9a5158cc8d1fbf5819c1fdbf3 |
 | 934 | 531 | opus:2026-03-16:S90bi | [exact dyadic totient census equivalent to five Fermat primes](../number-theory/nemenyi-transfer-0934-dyadic-totient-fermat-equivalence.md) — 44508a40401fb4515be0a6e6f7887c871aecb8d1 |
 | 935 | 532 | opus:2026-03-16:S90bj | [sharp finite prime-box Möbius cancellation bound](../number-theory/nemenyi-transfer-0935-finite-mobius-box-sperner.md) — 3b441558312421e9ea19233af9837b129a3bf9b8 |
+| 936 | 533 | opus:2026-03-16:S90bk | [sharp smooth nonanalytic boundary of tournament edge fugacity](../tournaments/nemenyi-transfer-0936-tournament-edge-fugacity-boundary.md) — b7ac3eea8ff874c4b75565ae58f6037b1c64311a |
+| 937 | 534 | opus:2026-03-16:S90bl | [nondistributive Bernoulli denominator support lattice](../number-theory/nemenyi-transfer-0937-bernoulli-prime-support-lattice.md) — dbf801f85f8797bd2362a269bea3aa28933b2330 |
+| 938 | 535 | opus:2026-03-16:S90bm | [maximum rotational stabilizers of oriented Platonic edges](../geometry/nemenyi-transfer-0938-platonic-edge-orientation-stabilizer.md) — 63d0e1ab0d50984e210d4a740332ab179c51fb06 |

@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **44/93**. Next **90**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **45/93**. Next **91**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -95,7 +95,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 87 | 44615 | 45114 | 12440 | [Relative clock crossing tariff](https://github.com/eliottcassidy2000/each-problem/commit/d13cc4778bafcf123a978ee66a69b71dbd7057dd) |
 | 88 | 45115 | 45715 | 12492 | [Circle moment decoder and cubic fibers](https://github.com/eliottcassidy2000/each-problem/commit/2742792c0eb99b6764e295485d67025903dcd809) |
 | 89 | 45716 | 46154 | 12055 | [Cubic clock reversible memory](https://github.com/eliottcassidy2000/each-problem/commit/1ffaf31e583f46f24008578e0be65d3992aaa1c1) |
-| 90 | 46155 | 46623 | 12456 | pending |
+| 90 | 46155 | 46623 | 12456 | [Comparison triangles and torsion](https://github.com/eliottcassidy2000/each-problem/commit/92d40169ed6ebf34f5f82a305cd2dcf7f4523541) |
 | 91 | 46624 | 47185 | 12486 | pending |
 | 92 | 47186 | 47566 | 12466 | pending |
 | 93 | 47567 | 47917 | 9393 | pending |

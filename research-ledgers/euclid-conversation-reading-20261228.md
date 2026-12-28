@@ -171,6 +171,8 @@ Supplement to pass80 (no extra passage counted): the [11-adic scalar lock](https
 
 - 82/127: chunk89, lines33787–34174. [Carry-island outside charge](https://github.com/eliottcassidy2000/each-problem/commit/790b82b5e8c974f44a6759a3b339911ff0ffa27a): digit-sum exact C−D, initial debit nonnegative; k1/D0 pays positive next debit. Infinite orbit avoiding1 requires mean external charge ≥log₂(6/5)/2, noncycling ≥(2−log₂3)/2, 99,999 exact checks. Necessary condition, not actual-orbit upper bound or Collatz proof. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798499067950989). Next chunk93, lines35455–35776.
 
+- 83/127: chunk93, lines35455–35776. [Unique top cycle-pack gap](https://github.com/eliottcassidy2000/each-problem/commit/a3457928eafcb95c1dc6bbaab953f927dd8036d4): unique maximum pack size k≥2 implies next coefficient exactly k or ≥k+4; equality k forces (1+z)^k. Consequently formal carry R((1+z)^r) unrealizable as exact tournament packing polynomial for every r≥3, even when scalar count occurs. Elementary all-size proof and complete 512 cross-bank replay. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798499265238089). Next chunk43, lines14897–15183.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

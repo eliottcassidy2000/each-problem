@@ -600,9 +600,20 @@
       "path": "combinatorics/shannon-convo-049-binary-ternary-ogg-defect-frontier-20261228.md",
       "finding": "All-width Pareto frontier and exact multiplicities for three color counts 3a_i+1; symbolic proof and 49-profile replay.",
       "status": "full segment read, finite-family theorem proved; arithmetic conjectures remain open"
+    },
+    {
+      "chunk": 52,
+      "range": [
+        21677,
+        22140
+      ],
+      "commit": "eca6cf1bab84ae15d2862f8491a574983028a565",
+      "path": "chan-pak/shannon-convo-052-sparse-ternary-child-rail-asymptotic-20261228.md",
+      "finding": "Sharp asymptotic sqrt(3X/2)/6 for difference-four marked parent rail and explicit infinite family of paired children.",
+      "status": "full segment read; marked construction proved, universal closure open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 52
+  "next_chunk": 54
 }

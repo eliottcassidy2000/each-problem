@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 70,
+  "next_chunk": 71,
   "completed": [
     {
       "chunk": 66,
@@ -44,6 +44,15 @@
       ],
       "commit": "2d8ad99b58d10b88bce824caa82ce16b70a0694c",
       "topic": "finite polynomial valuation banks cannot certify Collatz credit; congruence-local unboundedness"
+    },
+    {
+      "chunk": 70,
+      "lines": [
+        34501,
+        35000
+      ],
+      "commit": "2803ddfc922ae131645e958410f01b989c974c9a",
+      "topic": "cyclotomic companion optimal one-apex length, three-mark rigidity, first companion 13 obstruction"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

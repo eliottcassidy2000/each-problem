@@ -1,0 +1,29 @@
+# Skew-component decomposition gives the all-order endpoint parity cancellation
+2026-12-28 · chronological transfer 337/5413 from [kind-pasteur S23](https://github.com/eliottcassidy2000/math/commit/9236511148700ffdce573cf834582300d8378735)
+
+The archived S23 observed that global even-cycle reversal does not directly act within the two fixed endpoint paths; at n=4 summing whole covers gave six-way cancellation rather than a pairing. The result was subsequently proved algebraically in [THM-030](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-030-transfer-matrix-symmetry.md). Our [rank-one multi-root identity](https://github.com/eliottcassidy2000/each-problem/commit/d9439bf726e858495cc0a9c4ec6110c4c5bed3be) is another proof. Here we fill the specific missing **combinatorial** mechanism with an exact coefficient formula for arbitrary numbers of roots, including balanced inward/outward parity. It is a coefficientwise expansion in formal independent skew variables, not a claim of a new Chan–Pak solution.
+
+## Statement and proof
+
+Let the weighted arcs t_ij=ρ+s_ij, with s_ij=-s_ji formal skew variables and t_ii=0. Choose h named roots, k inward and h−k outward. In the signed rooted-path-cover register, partition the remaining m vertices among the h paths, each rooted at its inward endpoint (the last vertex) or its outward endpoint (the first vertex), signing by (−1) per nonroot vertex on the inward paths. Expand every chosen arc factor into either ρ or its skew term s. Each resulting term has m arc factors.
+
+Fix the unordered set F of skew edges appearing in the monomial. Since each original object is a disjoint family of rooted paths, the undirected graph F must be a disjoint union of path components, allowing singleton vertices, and each root must be an endpoint of its own component, with no component containing two roots. Every other F is absent. Let q be the number of free (rootless) components. Because h components are rooted and each path component with t vertices contributes t−1 skew edges, exactly q arcs use ρ; therefore the corresponding monomial contains ρ^q.
+
+For a rooted component choose the reference orientation away from its named root. Its skew product contributes with exactly this sign for both a root marked outward and a root marked inward: the inward reversal contributes (−1)^(t−1), canceled by the signed occupancy of its t−1 interior vertices.
+
+For a free component of t≥2 vertices, both orientations are admissible at its position in a concatenated path, since every joining arc contributes the constant ρ independent of which labels are connected. Its orientation reversal multiplies its skew product by (−1)^(t−1); all other signs are unchanged. Hence if t is even, the coefficient is zero by this local sign-reversing involution. If t is odd, the two orientations have the same product, and give a factor 2 relative to one reference orientation. Singleton components give factor 1.
+
+It remains to place the q free components, all odd-sized, in ordered lists on the h roots. Each free component on an inward root contributes sign −; on an outward root contributes +. For any fixed occupancy vector (q_1,...,q_h) with sum q, exactly q! ordered assignments exist, because the components are physically distinct. The sum of signs over occupancy vectors is the coefficient
+[t^q] (1+t)^(−k)(1−t)^(−(h−k)).
+Thus the coefficient of the specified skew monomial times ρ^q equals its rooted and free reference sign, times
+2^b · q! · [t^q](1+t)^(−k)(1−t)^(−(h−k)),
+where b counts the nonsingleton free components. All identities hold over the integers with a choice of canonical orientation per free component; no square roots or denominators are needed.
+
+In particular, if h=2,k=1, the generating function is 1/(1−t²). Every odd ρ-power vanishes, and for even q the coefficient magnitude is exactly 2^b q!, unless an even free component or invalid root placement makes it zero. This gives the desired direct combinatorial proof of the old endpoint parity claim. More generally, at any balanced mark count h=2k the generating function is (1−t²)^(-k), so odd powers vanish and each valid even q has the exact additional weight binom(k+q/2−1,q/2).
+
+The coefficient depends only on k, not the names of inward roots, also independently reproving the multi-root exchange identity coefficientwise. This is stronger than noticing that global permutation cycles of even size cancel: rooted components are never reversed in isolation without their occupancy sign, and the remaining cancellation is among allocations of the constant-edge components. For two roots it can be made an involution by pairing composition sizes k and k+1 for k even when q odd while preserving one global order of the free components.
+
+## What this adds to S23
+A whole unsplit endpoint cover can contain both canceled and surviving skew monomials; this is why the historical six-way cancellation did not expose a simple pair of whole covers. Marking *which arcs used ρ* creates a literal forest carrier; the local even-component involution and the allocation sum then work on actual individual monomial terms. The earlier transfer is credited; the explicit coefficient magnitude and balanced multi-root count are the extension.
+
+Three historical lenses: [S23 two-path cover source](https://github.com/eliottcassidy2000/math/commit/9236511148700ffdce573cf834582300d8378735), [S25 endpoint parity](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-030-transfer-matrix-symmetry.md), and the [even-block Walsh correction](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38): the latter is a different ensemble, but both isolate path-component parity before aggregating the coefficient.

@@ -1337,7 +1337,21 @@
         "four exponentials",
         "contraction"
       ]
+    },
+    {
+      "id": "T26.3",
+      "commit": "e91627fb03a19c72eca7161dfa6153e4cf87db5f",
+      "topics": [
+        "signed Collatz rails",
+        "Fano-incidence geometry",
+        "hexagonal seven-coloring",
+        "Dickson polynomials",
+        "dihedral Galois and discriminant",
+        "arithmetic information conservation",
+        "prime-state tournaments",
+        "Chan–Pak"
+      ]
     }
   ],
-  "next": "T26.3"
+  "next": "T16.5"
 }

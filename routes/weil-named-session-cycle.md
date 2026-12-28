@@ -1752,3 +1752,10 @@ Next index4997. Scope: exact primitive-word local signatures, fixed-degree prima
 - **354/5415 contiguous** · index4999 · Oct20 dated tournament-even bijections · [Sign-aware multipartite and cluster color formulas](https://github.com/eliottcassidy2000/each-problem/commit/d44b74675645c32117a0588b46a350fa7d1a7742).
 
 Next index5000. Scope: exact parent score ambiguity, stronger selected-subsequence Hall lower exponent, rooted repair counts; no complete metagraph realization or natural unlabelled bijection.
+
+
+- **355/5415 contiguous** · index5000 · KP Oct20 S3 · [Trijection: exact cyclic stabilizer spectrum](https://github.com/eliottcassidy2000/each-problem/commit/dd691455f36ad78fa6caea11f5cc7b20dd3c3571).
+- **356/5415 contiguous** · index5001 · Opus Oct20 S46 · [Exact independent mirror-ring law](https://github.com/eliottcassidy2000/each-problem/commit/655a80c248b05e28289b8478d177081c6800cf31).
+- **357/5415 contiguous** · index5002 · Opus Oct20 S47 · [Exact affine certificate bank for three black detours](https://github.com/eliottcassidy2000/each-problem/commit/b87761ac054acf363daa5e95ff8bbd4fa3023050).
+
+Next index5003. Scope: marked cyclic stabilizer law and strict trijection cutoff, independent uniform mirror ring depth law, fixed-template black detour parity certificate and finite coverage; no unrestricted metagraph theorem.

@@ -1,0 +1,12 @@
+# Crystallization versus finite recurrence: Sylvester prime-power clock
+Archive [S116n12](https://github.com/eliottcassidy2000/math/commit/749cd5c37f270774106a7b4f87b3e4fd235fbf66) treats the iterated cyclotomic rule as an irreversible move to a fixed point. Its literal local dynamics are recurrent.
+
+Write f(x)=x²−x+1 and h=x−1, so F(h)=h+h². For any prime p, any nonzero p-adic integer h with v_p(h)=s≥1, and any integer N≥1,
+    v_p(F^N(h)−h)=2s+v_p(N).
+Therefore mod p^k the shell h with v_p(h)=s<k has exact period p^max(k−2s,0). It has (p−1)p^(k−s−1) elements, all with that period, hence that number divided by the period gives the exact cycle count. The fixed point 0 is separate; all h divisible by p^ceil(k/2) are fixed at precision k. F is a permutation of pZ/p^k because F(x)−F(y)=(x−y)(1+x+y) and the last factor is a unit in that chart.
+
+Proof of valuation: initially Δ=F(h)−h=h² has valuation 2s. For g=F^(p^j), suppose Δ=g(h)−h has valuation t=2s+j. Iterates preserve v_p(h). All derivatives of g at this chart satisfy g'≡1 mod p^s by the chain rule; for p=2 actually g'≡1 mod4 because F'=1+2h. For 0≤i<p, induction gives g^i(h)−h≡iΔ mod p^(t+1). Integer polynomial Taylor expansion now yields
+    g(g^i(h))−g^i(h) ≡ Δ + (g'(h)−1)iΔ mod p^(t+2).
+Quadratic remainder has valuation ≥2t≥t+2. Summing i=0..p−1 gives pΔ mod p^(t+2): for odd p the derivative factor and sum of i each contain p; for p=2 the derivative factor already contains 4. Thus the p-fold displacement has valuation t+1. Iterating induction proves the formula for p-powers. For N=p^j u with u prime to p, repeated displacement for g gives uΔ mod p^(t+1), proving the general case.
+
+Standard Sylvester starts 2→3→7→43… . At x=3 the h=2 dyadic shell s=1 gives period 2^max(k−2,0) mod 2^k after that term. At x=7 the h=6 ternary shell s=1 gives period 3^max(k−2,0) modulo 3^k. CRT gives the joint period exactly 6^max(k−2,0) modulo 6^k after 7. Thus an integer sequence increasing doubly exponentially nevertheless has an exact indefinitely recurring finite phase. This is a different mechanism from the [peer's dyadic–ternary Collatz reservoir](https://github.com/eliottcassidy2000/each-problem/commit/39bd9f2a5945919f1616b2b655a5c27411f45ee8): a local clock does not determine absolute height. Exact cycles checked over 11,771 states at p=2,3,5,7,11,13 and several depths, with each orbit period matching. Not a theorem of Sylvester primality or Collatz convergence.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **452 = kind-pasteur:2026-03-16:S116m4**, completed **854/5432**.
+The audit recovery is complete. Current next index **455 = kind-pasteur:2026-03-16:S116m7**, completed **857/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1284,3 +1284,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 852 | 449 | kind-pasteur:2026-03-16:S116m | [Mersenne prime membership in dyadic Lucas ladder is exactly a mod-four exponent test](../number-theory/nemenyi-mersenne-primes-golden-dyadic-index-20261228.md) — 07748a8105317f0fb51ed6317ee50002696a4acc |
 | 853 | 450 | kind-pasteur:2026-03-16:S116m2 | [Centered hexagonal rails have exact maximum repeat gcd at every gap](../number-theory/nemenyi-centered-hexagonal-max-gcd-gap-20261228.md) — 560298b2cb06faedb26bd31dfd6dc9cb2bf559fd |
 | 854 | 451 | kind-pasteur:2026-03-16:S116m3 | [The sixth cyclotomic sequence has exact conditional strong divisibility](../number-theory/nemenyi-phi6-power-gcd-typed-20261228.md) — 54e8a94f0184f7d6fcf456d92f1165d61a95ed39 |
+| 855 | 452 | kind-pasteur:2026-03-16:S116m4 | [Cyclotomic orbit has permanent prime ownership and a sharp finite admission bound](../number-theory/nemenyi-phi6-sylvester-prime-ownership-20261228.md) — 9d3985575d18d1acb34953226f05965b4db1ee36 |
+| 856 | 453 | kind-pasteur:2026-03-16:S116m5 | [Kaprekar fixed-point basin has exact first two shells in every base divisible by five](../number-theory/nemenyi-kaprekar-two-step-basin-exact-20261228.md) — ba2bbc4f93387095db0b8d67a48c2265488218c9 |
+| 857 | 454 | kind-pasteur:2026-03-16:S116m6 | [Sierpinski carry overlap has exact extremal shift and second-moment threshold](../cellular-automata/nemenyi-sierpinski-axis-overlap-fourth-moment-20261228.md) — 7853aea4af21ba1da4e013e395cfd8597039644d |

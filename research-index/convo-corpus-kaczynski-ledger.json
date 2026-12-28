@@ -464,6 +464,19 @@
         "S5 permutation and quantum intertwiners",
         "75-dimensional symmetry price"
       ]
+    },
+    {
+      "chunk": 41,
+      "lines": [
+        16401,
+        16800
+      ],
+      "proof": "931c96597db4c4adda721727e458026ba56096dd",
+      "topics": [
+        "Ogg Mazur joint triality quintic defect",
+        "Fano flag exact price",
+        "C3 C5 torus coloring frontier"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

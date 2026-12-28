@@ -1556,7 +1556,18 @@
         "2-adic inverse branch vs real descent",
         "four-state affine chart"
       ]
+    },
+    {
+      "id": "T15.4",
+      "commit": "73b85f339cee4befc0a29a9558e1d0e5304f31b2",
+      "topics": [
+        "Monster and Baby centralizer normalization",
+        "Moore divisor 15",
+        "Ogg/Mazur color symmetry defects",
+        "zero-sum orbit color partition theorem",
+        "Fano flag"
+      ]
     }
   ],
-  "next": "T15.4"
+  "next": "T33.3"
 }

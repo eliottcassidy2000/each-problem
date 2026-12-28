@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2574,
-  "next_id": "klein:2026-06-29:S30",
+  "next_index": 2575,
+  "next_id": "klein:2026-06-29:S31",
   "completed": [
     {
       "index": 2283,
@@ -4366,6 +4366,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-s29-farey-cusp-cap-and-delay.md",
           "commit": "3d5b7a134103a2dc5cfecae0c2eb64c554074ab2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2574,
+      "id": "klein:2026-06-29:S30",
+      "source": "17eca360f59d50a7f18e8e325db16a87a6f6bc91",
+      "output": "pollock/erdos-named-02574-klein-s30-tetrahedral-prime-power-pell-rank.md",
+      "commit": "7e87f7dad0c210e29ab5756a554d8d8b95cbaf40",
+      "proof": "Exact fixed-prime cubic-exponent Pell rank test; prime index and at-most-one exponent, complete bases 2 and 3",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-s30-prime-index-pell-rank.md",
+          "commit": "ff5b695c1a5195aa996f975ac3fb921c924dc075",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "11/erdos-s30-pell-rank-three.md",
+          "commit": "42dea27417f8fec7173183e1de03e40eddfd6922",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "pollock/erdos-s30-fixed-prime-pell-decision.md",
+          "commit": "d547360864f37ce1b76ccc2a09f816a4e663be39",
           "verified": true
         }
       ]

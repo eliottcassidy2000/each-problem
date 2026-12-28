@@ -1,0 +1,13 @@
+# Growing digit debt: exact entropy dimension and uniform interval count
+
+Source: [S54 finite-debt Jordan register](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/session54_reframed_numerology_20261025/fractal-budget-transfer/REPORT.md). The archive proves A(r,b)=2·3^(r−1) Σ_{j≤b} binom(r,j) for allowed exponent classes mod M_r=6·9^(r−1): digits 0,1,2 ordinary, 3,4,5 defective, 6,7,8 forbidden. Its fixed-b dimension is 1/2.
+
+Let 0≤β≤1 and permit b(r)=floor(βr). With h(x)=−x log x−(1−x)log(1−x), set β*=min(β,1/2). Then
+    lim log A(r,b(r))/(r log9) = D(β) = (log3+h(β*))/log9.
+This follows by the binomial coefficient entropy bounds, or Stirling plus monotonicity up to the middle term. For fixed 0<β<1/2, A(r,b(r))=Θ_β(3^r e^(r h(β))/sqrt(r)), since the ratio of consecutive lower-tail terms is bounded away from one; the floor only changes constant factors.
+
+For the completed two-sheet 3-adic exponent space, the subset where all digits are allowed and limsup defect frequency ≤β has Hausdorff dimension exactly D(β). Upper bound: for any ε>0 its sufficiently long prefixes satisfy the finite bound for β+ε, giving a countable union of cylinder covers with exponent D(β+ε). Let ε decrease to zero. Lower: choose independent digits with total probabilities 1−γ for {0,1,2}, γ for {3,4,5}, uniform within each group, for 0≤γ<β or γ=1/2 if β>1/2. At the first unit digit use only allowed unit choices. The strong law gives defect frequency γ and typical cylinder mass exp(−r(log3+h(γ))+o(r)); in the ultrametric cylinder space this gives lower dimension (log3+h(γ))/log9 by the mass-distribution principle. Take γ→β*. At β=0 use the ordinary-digit measure. The 3-adic log similarity from the original proof preserves the dimension.
+
+The uniform physical exponent bound also sharpens: choose r with M_r comparable to length K. Every interval of length K meets each residue at most constantly many times. For fixed 0<β<1/2 the number of positive integer exponents whose entire base-nine power word has no forbidden digits and whose first r low digits have ≤β r defects is O_β(K^D(β)/sqrt(log K)); for β≥1/2 it is O(K^(log6/log9)). The condition is on the stated low-digit budget at the chosen r, not merely an overall average on arbitrarily long complete words. For the stronger requirement that every low prefix meets the β-budget this applies directly. This exact dimension transition separates the fixed-debt logarithmic correction from a genuine increase in dimension, still strictly below one.
+
+Scope: abstract digit budgets, not a claim of additional Cooper congruences for growing modulus or that any specified positive integer realizes an infinite 3-adic exponent address.

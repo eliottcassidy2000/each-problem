@@ -1,0 +1,8 @@
+# Three-term recurrence resultant and nonconsecutive test (transfer 194)
+Source: pinned math 7aa86d85a019c1b5744e217af7c38e608234b470, index 4839, kind-pasteur July22 S128c146. Extends its unit-coefficient consecutive coprimality theorem.
+
+For p_0=1,p_1=x-a_0,p_(j+1)=(x-a_j)p_j-b_j p_(j-1), j>=1, over any commutative ring, all p_j are monic. Take Res(p_n,p_(n+1)) in the root-evaluation convention. In quotient by p_n, p_(n+1)=-b_n p_(n-1). The norm on the free degree-n algebra gives Res(p_n,p_(n+1))=(-b_n)^n Res(p_n,p_(n-1)); swapping the latter has sign (-1)^(n(n-1))=1. Induction yields (-1)^(n(n+1)/2) prod_(j=1)^n b_j^j. The identity is integral and universal, including zero divisors. Thus consecutive resultant is a unit precisely when every b_j with j<=n is a unit. Over a field it is nonzero exactly when those coefficients are nonzero. This quantifies the archived coprimality, rather than only assuming the b_j are units.
+
+For a nonconsecutive pair p_n,p_(n+r), r>=1, modulo p_n one has p_(n+r)=q_(r-1) p_(n+1) where q_0=1, q_1=x-a_(n+1), q_(k+1)=(x-a_(n+k+1))q_k-b_(n+k+1)q_(k-1). Taking norms gives
+Res(p_n,p_(n+r))=Res(p_n,p_(n+1)) Res(p_n,q_(r-1)).
+Thus without vanishing b, the only obstruction is a common root of the original prefix and the endpoint-deleted shifted recurrence. At r=2 this is exactly p_n(a_(n+1))=0 (up to a sign in the resultant), and no assumption of orthogonality removes it. For example a_j=0,b_j=1 gives p_1=x and p_3=x³-2x, a shared root. The named gap length is a distinct register. This is purely algebraic and not an assertion about an open GMC2 step.

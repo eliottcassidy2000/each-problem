@@ -333,6 +333,20 @@
         "tree determinant",
         "equiangular pentagon frames"
       ]
+    },
+    {
+      "chunk": 113,
+      "lines": [
+        45201,
+        45600
+      ],
+      "proof": "e8163000ac2d633d01931e2f7c0f63b1b409949d",
+      "topics": [
+        "commuting square-zero algebra",
+        "divided powers",
+        "time evaluation Smith law",
+        "optimal clock allocation"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

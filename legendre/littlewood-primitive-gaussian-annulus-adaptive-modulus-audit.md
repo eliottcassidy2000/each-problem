@@ -10,7 +10,7 @@ With this choice the second and third terms are O(n^(6/7)Q^(8/7)); the first is 
 
 `O(n^(−1/7) Q^(8/7))`
 
-for Q=2 times a squarefree odd modulus, uniformly in translated centers and enough to yield decay whenever Q≤n^(1/8−ε). The source Q≤n^(1/20) now gives O(n^(−3/35)), sharper than n^(−8/105). Normalization uses the separate Q=2 primitive wedge law, whose main mass is ≍n.
+for Q=2 times a squarefree odd modulus, for origin-centered primitive shells (using uniform translated-disk estimates within the residue-class calculation), sufficient for decay whenever Q≤n^(1/8−ε). The source Q≤n^(1/20) now gives O(n^(−3/35)), sharper than n^(−8/105). Normalization uses the separate Q=2 primitive wedge law, whose main mass is ≍n.
 
 **All fixed positive weighted moments.** Let V=Σv_m and sample a uniform primitive odd eighth-wedge occurrence in the shell. Then v=v_m=2^(ω(m)−1). For any fixed real a>0,
 `E[v^a] ≫_a (log log n)^(2^a−1).`

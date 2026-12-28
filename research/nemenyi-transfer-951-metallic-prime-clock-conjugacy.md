@@ -1,0 +1,9 @@
+# Quadratic conjugacy and silver prime-factor clocks
+
+[Source S90bz](https://github.com/eliottcassidy2000/math/commit/a8134d6a0be854633b23e4f8618a07168c4beb7c) asserts a three-chain taxonomy. Correct the coordinate issue: f(x)=ax²+bx+c, a≠0, is affinely conjugate via y=ax+b/2 to y²+C, C=ac+b/2−b²/4. Two centered monic quadratics are affinely conjugate iff their constants agree (compare leading and linear coefficients). Thus x²−2 and 2x²−1 ARE conjugate by y=2x; x²−c for different c are not. Integral prime orbits do not commute with this scaling. The five archived rules are not an exhaustive family.
+
+For metallic unit alpha=(h+sqrt(h²+4))/2 of norm −1, alpha²+alpha^(-2)=h²+2. The half-trace is (h²+2)/2, an integer iff h is even. If h=2r, the half-trace is 2r²+1, prime only if r=1 or 3|r (for r>1 not divisible by 3 the value is a larger multiple of 3).
+
+**Silver precise clock.** Let B_0=3, B_(j+1)=2B_j²−1. Then 2B_j=z^(2^j)+z^(-2^j) for z=3+2sqrt2, a unit of norm one. For odd prime p|B_j, z is defined over F_p when (2/p)=1 and over the norm-one group otherwise; z has exact order 2^(j+2), since z^(2^(j+1))=−1. Therefore p≡1 mod 2^(j+2) if split, p≡−1 mod 2^(j+2) if inert. In fact for j≥1, v2(B_j−1)=2j+2: at j=1, B_1=17; induct using B_(j+1)−1=2(B_j−1)(B_j+1) and B_j≡1 mod4. Hence for j≥1 the number of inert factors with multiplicity is even. This contrasts with the earlier golden dyadic Lucas ladder, which forces an odd number of inert factors. Pairwise coprimality also holds: zero maps to −1 then to 1, fixed. There is a fresh prime at every rung, but no assertion of primality of the entire rung or a finite cutoff.
+
+The conjugacy is a statement about the actual map, not a coincidence of plotted curves. No prime count conjecture follows.

@@ -16,8 +16,10 @@ Original authenticated designated research source, 231023 bytes, 2706 LF-separat
 | E010 | 2401–2640 | [189825,222704) |
 | E011 | 2641–2706 | [222704,231023) |
 
-Completed **1/12**. Next **E001**.
+Completed **2/12**. Next **E002**.
 
 E000 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7): all-degree exterior cut/co-cut integral Smith factors, four-reflection near-spanning square-sum path, exact distinct-prime cofactor square-sigma rung of strong seven ray. Cauchy's simultaneous stronger square-sum family [construction](https://github.com/eliottcassidy2000/each-problem/commit/fc620f48812172d17b6987b3c1ddf1493a64ee1b) adds repairs giving Hamilton paths for certain multiples of 5; our near-Hamilton bound covers arbitrary large prefix sizes. 
 Public papers read in part: arXiv:2612.37693v1 intro; hexagon 2612.07225v1 intro/results statements. They are not fully read yet. Track subsequent section receipts separately.
 Open problem inventory so far: ordinary Collatz, Chan–Pak, Pollock tetrahedral sums, exactly five Fermat primes, degree-57 Moore graph, Gilbreath; square-sum integer coverage and general graph isomorphism; triangular factorials closed as checked corollary of published cyclic height theorem. Conditional reductions admitted only with actual proof. Remaining problems and paper sections discovered during reading will be appended; do not presume completeness after E000.
+
+E001 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/e259dc31bd0871958e911f21fe927cb8e4902f1a): exact five-site pentagon/pentagram count matrix, minimal robust row reading, Singer–Frobenius flag orbits and 128-permutation flag census, equivalent actual mean-halving threshold, improved prime-power correction in Legendre shell. Legendre added as open target; reciprocal geometry all-private branch unresolved. No raw message replicated. Separate short A380592 email 002 completed in [mod-eight proof](https://github.com/eliottcassidy2000/each-problem/commit/346c91fcbebc7d3f20eb52845ced1532b8207cd9). Separate email 003 queued (confirmed not an exact duplicate); own receipt ledger.

@@ -1,0 +1,30 @@
+# Archive pass 1244: fixed-reversal score tokens and exact moment law
+
+Source [Opus S197](https://github.com/eliottcassidy2000/math/commit/76613231b66a6c262d7e6687ee683c6ac67b3c4d) analyzes the self-converse subgraph, including the conjectured coverage of every score sequence. This needs symmetric scores. The characterization of self-converse score sequences is classical: W. J. R. Eplett, [Self-Converse Tournaments (1979)](https://www.cambridge.org/core/journals/canadian-mathematical-bulletin/article/selfconverse-tournaments/ED7BC2A1F6FF2D7F31547D771CE69B80), with generalized version by [Thörnblad](https://arxiv.org/abs/1606.02081). Below is an elementary named-token realization of that theorem and an exact fixed-reversal coefficient and fluctuation law.
+
+## Token encoding
+Let n=2m+δ, δ=0 or 1. Choose a reversing involution τ pairing vertices i+,i−, i=1,…,m, and fixing the central vertex if δ=1. Let t_i be the signed score 2 outdegree(i+)−(n−1); i− has the opposite signed score. A central vertex has zero signed score. For each pair i<j, write x=s_(i+,j+), y=s_(i+,j−) with signs ±1. The other two interpair arcs are forced by τ. Their contributions to the two retained scores are (x+y,−x+y). Hence one unordered pair of paired sites supplies exactly one token ±2 to one of its two endpoints. Each paired site independently supplies one ±1 from its own antipodal comparison and, if δ=1, another ±1 from its central comparison.
+
+Thus the exact generating Laurent polynomial for the **named** half-scores over all labelled τ-reversed tournaments is
+    P_n(z)=Π_i(z_i+z_i^(−1))^(1+δ) · Π_{i<j}(z_i²+z_i^(−2)+z_j²+z_j^(−2)).
+The coefficient of z^t counts exactly the labelled orientations having t as their half-score vector. Setting all z_i=1 yields 2^(m²+δm), as expected. This does not count isomorphism classes without further stabilizer treatment.
+
+## Hall realization (a constructive form of Eplett's theorem)
+For any admissible symmetric tournament score vector choose i+ to have the nonnegative member of each signed score pair. Write t_i=2a_i+1 when δ=0 and t_i=2a_i when δ=1, with a_i≥0. The minimum required number of incident pair tokens assigned to site i is ℓ_i=a_i for δ=0 and ℓ_i=max(0,a_i−1) for δ=1. Indeed with c_i assigned unit tokens after dividing by 2, every signed sum in [−c_i,c_i] of proper parity is obtainable. In the even case the internal ±1 permits either a_i or a_i+1 as required signed token sum; in the odd case the two internal signs permit a_i−1,a_i,a_i+1. Thus a site is feasible exactly when c_i≥ℓ_i.
+
+Allocate each edge of K_m to one of its endpoints: the necessary and sufficient Hall condition for meeting lower quotas is that the sum of quotas over any k sites be at most the number of edges incident to those sites, k(2m−k−1)/2. Sufficiency follows by matching each of ℓ_i requested token slots to a distinct incident edge, then assigning unused edges arbitrarily. The top-k quota inequality suffices by sorting.
+
+For δ=0, the high scores are m+a_i, so the ordinary Landau upper-score inequality gives Σ_top k a_i≤k(2m−k−1)/2. For δ=1 the high scores are also m+a_i, and the upper inequality gives Σ_top k a_i≤k(2m−k+1)/2. Restrict to positive quotas, subtract k, and use the monotonicity of the incident-edge bound to include zero quotas. Thus any symmetric score vector satisfying ordinary tournament score inequalities admits a τ-reversed realization by this explicit token allocation. Conversely every τ-reversed realization has complementary score pairs, so no nonsymmetric score vector can occur. This recovers the classical characterization with a literal score bank and provides the coefficient count over one fixed reversing involution.
+
+The archived assertion of all score sequences at odd order is false already at n=5: for the ordinal join of a directed triangle and a transitive two-site block, the score vector is (0,1,3,3,3) or its converse, nonsymmetric. Symmetric score coverage does not imply Hamilton count coverage within that fiber.
+
+## Exact fixed-reversal score-energy law
+Under uniformly random independent τ-compatible arc orientations, the t_i have the same marginal distribution as the sum of n−1 independent fair signs, so E t_i²=n−1 and Var(t_i²)=2(n−1)(n−2). Each pair i≠j shares exactly one token choice (X,Y) with X²Y²=0, E X²=E Y²=2, E X=E Y=0 and E XY=0. All other incident variables are independent between the two sites and independent of the shared choice. Expanding the two squares gives Cov(t_i²,t_j²)=−4 exactly. Thus
+    E Σ t_i² = m(n−1),
+    Var(Σ t_i²)=2m(n−1)(n−2)−4m(m−1).
+The number c3 of directed triangles is n(n²−1)/24−(Σ t_i²)/4. The same variance times 1/16 is therefore the triangle-count fluctuation for the fixed involution labelled ensemble. This does not describe the uniformly sampled unlabeled self-converse class ensemble: multiple reversal witnesses and class sizes matter.
+
+## Exact replay
+Enumerated every orientation fixed by the standard reversal at n=3,…,8 and independently constructed the Laurent coefficient table; all named score multiplicities matched. The six labelled counts are 4,16,64,512,4096,65536; their numbers of distinct named half-scores are 3,12,21,136,251,2304. Sum-of-squares variance agrees exactly with 4,16,40,96,156,288. This is a finite replay of the formula, not a proof of unrestricted isomorphism counts.
+
+Three structural archive connections: [fixed-reversal centralizer quotient](https://github.com/eliottcassidy2000/math/blob/2481341ef6a3601c170b1ac02380b7c0d1c14ca4/research/lagrange-self-converse-twin-chain-cycle-index.md) removes duplicated labels; [SC backbone census](https://github.com/eliottcassidy2000/each-problem/commit/debba22808849a320d3e39cf6fdfadc6d890fc74) separates local backbone moves from its components; [fixed-score Hamilton amplification](https://github.com/eliottcassidy2000/each-problem/commit/c450bc1a1415b60739a5ff2b2ab47ce62246df54) shows why even exact score counts are not exact Hamilton observers. No connectivity or Chan–Pak theorem follows from the score realization.

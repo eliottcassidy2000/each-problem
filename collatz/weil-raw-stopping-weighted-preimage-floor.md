@@ -35,3 +35,5 @@ assert F(A*A,B*B)*F(1596273,1000000)<1
 ```
 The maximum certified ratio is 14999761/9396741 <1.596273. The logical step is strict subcritical *raw* weight, rather than shortcut endpoint pressure near 4/3. The new lower floor is a counting result, not any individual orbit's behavior.
 
+
+For a general even raw target, the reverse path may begin with one direct inverse odd without a preceding inverse doubling. There is at most one such initial choice in addition to the ordinary blocks, and it lands at an odd integer. This modifies only the target-dependent constant. At target 1 the extra case does not occur.

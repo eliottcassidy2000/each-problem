@@ -1787,3 +1787,10 @@ Next index5012. Scope: named score-slice forest census, logarithmic native phase
 - **369/5415 contiguous** · index5014 · Oct21 S22 tail synthesis · [Fixed odd-degree rigid-slot distribution](https://github.com/eliottcassidy2000/each-problem/commit/76638522683296bc79bbba24479faf8c9b53e221).
 
 Next index5015. Scope: dyadic compatible automorphism lift strata, sharp scalar Gram moment gate, fixed-degree rigid-gap limiting distribution; no halting or uniform Collatz coverage, no unknown deficit-six coefficient determination.
+
+
+- **370/5415 contiguous** · index5015 · Oct21 S23 · [Universal total-use variance of all regular bounded flows](https://github.com/eliottcassidy2000/each-problem/commit/80dfcfbfd2fe67582d23014e44e18253d8b28c7b).
+- **371/5415 contiguous** · index5016 · Oct21 S24 · [Cyclic versus transitive signed-regular Paley triple counts](https://github.com/eliottcassidy2000/each-problem/commit/e55a3e1e11f2ca4f6a25e85a740317486c18d393).
+- **372/5415 contiguous** · index5017 · Oct21 S25 · [Spanning trees and exact binary rank in the metagraph double cover](https://github.com/eliottcassidy2000/each-problem/commit/617247bf18699c0a7685839426e1a80065d510c4).
+
+Next index5018. Scope: universal regular-flow first/second moment, typed Paley signed marker count, metagraph covering critical-group 2-rank; no full flux/move reconstruction, no general strong-graph classification. Direct peer extension (not source transfer): [single missing ellipsoid contact](https://github.com/eliottcassidy2000/each-problem/commit/e5958358d6330485814816c46321e246a17f8141).

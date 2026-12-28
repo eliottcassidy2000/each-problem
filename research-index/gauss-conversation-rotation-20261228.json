@@ -1498,7 +1498,20 @@
         "Fermat Gaussian/Eisenstein/golden mixed characters",
         "PGL2 Fermat projective lines and Petersen Moore rigidity"
       ]
+    },
+    {
+      "id": "T06.1",
+      "commit": "52cff3522e0404993ab0e9efc0d13f8b1cdfbe70",
+      "topics": [
+        "cut circle and lag-three chains",
+        "twin-prime midpoint exceptions",
+        "Egyptian dyadic tails",
+        "Zipf and exponential time density",
+        "CRT 8-by-3 clock",
+        "Bott torsion versus periodicity",
+        "weighted residue mutual information"
+      ]
     }
   ],
-  "next": "T06.1"
+  "next": "T12.4"
 }

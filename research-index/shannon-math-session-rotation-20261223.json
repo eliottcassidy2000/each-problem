@@ -3111,10 +3111,18 @@
       "output": "tournaments/shannon-transfer-388-s25-converse-orbit-transfer-spectrum.md",
       "commit": "7f8dbc55b2d3f53c7a41087bf60812a2a1c444f7",
       "proof": "Converse-pair antisymmetry gives exact orbit dimension, all-order scalar Abelian Cayley transfer, paired nonzero spectrum of odd self-converse off-diagonal transfer; finite regular order-seven checks."
+    },
+    {
+      "index": 81,
+      "raw_index": 82,
+      "id": "opus:2026-03-06:S26",
+      "output": "tournaments/shannon-transfer-389-s26-degree-two-positional-classification.md",
+      "commit": "3eb024ade6dc60d8c8c52c0ce8c77a4dd4f0e134",
+      "proof": "All-order S26 next-to-top coefficient formula, exact marked positional wedge coefficient and complete regular/regular-shore classification, finite checks."
     }
   ],
-  "next_index": 81,
-  "next_id": "opus:2026-03-06:S26",
+  "next_index": 82,
+  "next_id": "opus:2026-03-06:S27",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3143,6 +3151,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 82,
+  "raw_next_index": 83,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

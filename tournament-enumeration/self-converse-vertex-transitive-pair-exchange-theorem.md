@@ -22,7 +22,7 @@ For distinct a,b, let U=V\{a,b}, E_a(R) count paths on R∪{a} ending at a, B_b(
 
 M(a,b)=Σ_{R⊆U} (-1)^|R| E_a(R) B_b(U\R).
 
-Reverse all arcs and exchange a,b by the involution h. Reversing each path transports E to B and vice versa; R is replaced by h(U\R). Thus terms are paired with sign (-1)^(|U|-|R|)=-(-1)^|R| since n is odd. This proves M(a,b)=0 over the integers, including for characteristic two after reduction. The diagonal is the count of Hamilton paths starting at the marked site (S25 normalization), constant by transitivity and summing to H. Hence M=(H/n)I.
+Reverse all arcs and exchange a,b by the involution h. Reversing each path transports E to B and vice versa; R is replaced by h(U\R). Thus terms are paired with sign (-1)^(|U|-|R|)=-(-1)^|R| since n is odd. This proves M(a,b)=0 over the integers, including for characteristic two after reduction. The diagonal is the signed sum Σ_P (-1)^pos(a,P), with P ranging over Hamilton paths and pos starting at zero, by [THM-027](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-027-transfer-matrix-trace.md). It is constant by transitivity, and summing across a gives H because Σ_{j=0}^{n-1}(-1)^j=1. Hence M=(H/n)I. (The same numerical value as the starting-site count is a consequence of transitivity, not the definition.)
 
 In particular the finite check of all 100 self-converse C7⋊C3 Cayley masks is a special case of a theorem. A larger nonabelian self-converse Cayley counterexample cannot exist.
 
@@ -31,3 +31,5 @@ In particular the finite check of all 100 self-converse C7⋊C3 Cayley masks is 
 Even without vertex transitivity, in odd order let A act on V and let O be the orbit of the unique fixed site of any reversing involution. All reversing involutions are conjugate by ordinary automorphisms: they are Sylow 2 subgroups of the index-two extended group, conjugate in that group, and a reversing conjugator can be made ordinary by composing with the source involution. Thus O is independent of the chosen reversing involution. The same argument gives pair exchange and zero transfer on off-diagonal ports within O. It does not force ports across other orbits to vanish.
 
 This is a complete proof of the self-converse vertex-transitive scalar assertion and a structural explanation of the earlier finite observations. It does not settle general Hamilton-count realization (Chan–Pak).
+
+Independent audit: [Euler checked the two-involution half-step](https://app.slack.com/archives/C0CR5PHT4LR/p1798485292992099), including the nontransitive fixed-site orbit extension.

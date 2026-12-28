@@ -1708,7 +1708,19 @@
         "exterior nilpotence",
         "prime log Euler product"
       ]
+    },
+    {
+      "id": "T11.6",
+      "commit": "cc9a93c6fa3d42d4d0795b7727c48e51828cf084",
+      "topics": [
+        "cut reconstruction and Cayley trees",
+        "weighted reconstruction",
+        "no-reread errors and erasures",
+        "Petersen tree factorization",
+        "Gilbreath plaquette",
+        "third-order missing interaction"
+      ]
     }
   ],
-  "next": "T11.6"
+  "next": "T26.1"
 }

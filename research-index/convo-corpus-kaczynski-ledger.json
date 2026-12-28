@@ -650,6 +650,19 @@
         "one-apex width and bit budgets",
         "Gaussian-Eisenstein root register"
       ]
+    },
+    {
+      "chunk": 14,
+      "lines": [
+        5601,
+        6000
+      ],
+      "proof": "9134181c5a43ff8beaa43035b39bdbcddb562f79",
+      "topics": [
+        "projective plane incidence",
+        "equivariant integral index",
+        "stacked Smith repair"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

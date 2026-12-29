@@ -1615,9 +1615,20 @@
       "path": "research/shannon/C095-minimum-pfaffian-switching-decoding-graphs-20261229.md",
       "finding": "Exact minimal named arc bank and classification for signed perfect-matching register; n−1 optimal.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 13,
+      "range": [
+        4200,
+        4530
+      ],
+      "commit": "5a60555f85eef4b3e39670f06f2ee40c8fe4e2f2",
+      "path": "research/shannon/C013-odd-degree-shabat-monodromy-20261229.md",
+      "finding": "Unique odd-degree companion polynomial passport; geometric monodromy A or S according to parity.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 13
+  "next_chunk": 109
 }

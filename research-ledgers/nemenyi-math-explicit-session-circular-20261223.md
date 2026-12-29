@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **662 = opus:2026-03-20:S92s**, completed **1064/5432**.
+The audit recovery is complete. Current next index **665 = opus:2026-03-20:S92u**, completed **1067/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1494,3 +1494,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1062 | 659 | opus:2026-03-20:S92p | [Exact first 7-divisible Hamilton-height census](../research-transfers/nemenyi-1062-seven-height-first-rung.md) — 7a7d1ceb4f43c551ac472ae5145b19cea09d689d |
 | 1063 | 660 | opus:2026-03-20:S92q | [All-order binary circular word model and unique 7/21 crossing](../research-transfers/nemenyi-1063-nacci-circular-binary-trace.md) — b40261705f1d5baa4329f416c5aa6e6d17233a0f |
 | 1064 | 661 | opus:2026-03-20:S92r | [Seven and twenty-one uniquely determine the integral tribonacci cubic](../research-transfers/nemenyi-1064-cubic-trace-rigidity.md) — dbfa71c6bdd482c0fa6acc46e41f5cb98fedaf00 |
+| 1065 | 662 | opus:2026-03-20:S92s | [Independent finite-core all-order exclusion of Hamilton heights 7 and 21](../research-transfers/nemenyi-1065-finite-all-order-forbidden21.md) — 2e51a7c3dc2adbf82a5a0e451051b0865f4ea8e2 |
+| 1066 | 663 | opus:2026-03-20:s92s93 | [Exact sign character of neutral metagraph monodromy](../research-transfers/nemenyi-1066-neutral-monodromy-sign.md) — f9ff6f323aea2f9227696864d1c507be231bef42 |
+| 1067 | 664 | opus:2026-03-20:S92t | [Multi-perspective deck recovers all Burnside support shells](../research-transfers/nemenyi-1067-multiroot-burnside-reconstruction.md) — 9f801521fbfd07abb589befac7326fbfaaa7c2cd |

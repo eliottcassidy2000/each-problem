@@ -1,0 +1,17 @@
+# Exact tournament statements for softmax attention, not a trained-model claim
+
+Archive [S18u](https://github.com/eliottcassidy2000/math/commit/64fe7cd3a86546146ddb2fc9ecb2f185273b976e) distinguishes Cartan/gauge facts from conjectured modular dynamics. Here are three literal mathematical bridges between an attention-shaped matrix and tournament orientation.
+
+Let M be any real n by n logits matrix, A row-softmax(M), and orient i->j iff A_ij>A_ji, assuming no ties.
+
+1. **Symmetric logits imply transitive strict comparisons.** Set Z_i=sum_j exp M_ij. Then log(A_ij/A_ji)=M_ij-M_ji+log Z_j-log Z_i. If M symmetric, comparison is precisely Z_i<Z_j; any strict orientation is transitive. Every transitive tournament is realizable with rank-one symmetric logits q q^T and distinct positive q_i: Z_i increases strictly with q_i. Thus tied query/key dot-product attention without a mask cannot produce directed comparison triangles merely by normalization. Directionality from unequal normalizers is possible but globally ordered.
+
+2. **Every tournament is realizable by skew logits.** Let S be its skew +/-1 sign matrix with zero diagonal, M=lambda S for lambda>0. For an arc i->j, exp(2lambda) Z_j/Z_i>1 because each Z lies strictly between n exp(-lambda) and n exp(lambda). Hence A_ij>A_ji exactly recovers every arc, for every positive lambda. This is a deterministic existence theorem, not low-rank or learning evidence.
+
+3. **Strictly oriented positive doubly stochastic matrices realize exactly strongly connected tournaments** (n>=2). The skew difference B=A-A^T has zero row sums. Summing over a source strong component would give a strictly positive flux if the component were proper, a contradiction. Conversely in a strongly connected tournament every directed edge belongs to a directed cycle; summing one such cycle circulation per edge produces an integer positive flow on every arc. Make it skew as C and use A=J/n+epsilon C with epsilon sufficiently small. It is positive, row/column stochastic, and has exactly the given comparison orientation.
+
+There is also an exact quantitative cycle-holonomy gauge. Put B_ij=M_ij-M_ji, b=B1. Let B_0,ij=B_ij-(b_i-b_j)/n; then B_0 has zero row sums and is the orthogonal projection (edge Euclidean metric) off gradients. For every oriented triple (i,j,k), the sum of the three log-odds is exactly B_ij+B_jk+B_ki, since normalizers telescope, and the same for B_0. Expanding the squares over all unordered triples gives
+[
+\sum_{i<j<k}(B_{ij}+B_{jk}+B_{ki})^2=n\sum_{i<j}(B_{0,ij})^2.
+]
+Indeed edge squares appear n-2 times and cross terms contribute 2 sum edge squares minus sum row sums squared. In particular if every comparison has |log(A_ij/A_ji)|>=eta>0, each cyclic triangle contributes at least 9eta². Hence ||B_0||_edge²>=9eta² c3/n. This separates true non-gradient cyclic signal from mere row-normalization bias, and is a testable statistic on model attention matrices without claiming any empirical result. The familiar QK^T gauge transformation leaves it exactly invariant. The [named cyclic-face integral detector](https://github.com/eliottcassidy2000/proven-conjectures/commit/4ea9020fd2d114c1151de43ee72a5d25f66f65ac) similarly distinguishes cycle information from an unmarked norm, but concerns a different complex.

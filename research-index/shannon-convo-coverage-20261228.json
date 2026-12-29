@@ -1483,9 +1483,20 @@
       "path": "petersen/shannon-convo-C038-quadratic-arf-petersen-edges.md",
       "finding": "S5-invariant symplectic quadratic torsor: 6 Sylow5 points and 10 Petersen vertices share 15 edge differences.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 83,
+      "range": [
+        36419,
+        36939
+      ],
+      "commit": "1e3264ede03aef697c540202b4d5adef27624145",
+      "path": "chan-pak/shannon-convo-C083-degree-gap-all-triangular-contractions.md",
+      "finding": "All formal triangle-ladder contractions blocked at m≥3 by the first three exact pack-degree height rungs.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 83
+  "next_chunk": 20
 }

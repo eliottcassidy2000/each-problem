@@ -30,3 +30,7 @@ For an actual golden family take M=3*7^e. At modulus 3 the first scalar return o
     P(1)=1/3,
     P(2)=alpha-1/6.
 In particular P(2)-alpha²=2alpha-7/6>0. This is a genuinely correlated named pair despite the uniform marginal. Error is O(1/7^e). No tail is counted at a nonpositive threshold or at the physical seam. The assertion concerns scalar-hit basins (each unit scalar orbit weighted once), not all possible residue orbits or the physical Collatz map.
+
+For completeness the fixed-factor argument gives the full bivariate tail-depth law for arbitrary a, not only the identical-depth or occupancy test. Define theta_1=alpha, theta_(2j)=theta_(2j+1)=alpha^(2j+1) for j>=1. For thresholds u=theta_d and v=theta_e, set
+  g_(u,v)(t)=sum_{l=0,1} [min(u,t+l)-max(0,t+l-v)]_+.
+This measures the exact interval overlap on the unit anti-diagonal of sum t. For a fixed mixed-sign a and growing b, the limiting probability (uniformly choose one of the two named members) that first tail reaches depth d and second reaches depth e is the unit-residue average of g_(u,v)(k/a), with the same discrepancy bound. Different depth conditions can be correlated even when occupancy or marginal depth frequencies agree. Lagrange independently derived the full joint law at a=3 ([parallel proof](https://github.com/eliottcassidy2000/each-problem/commit/e8584a18e6835b0e1302ff6f3eda54ddf9d305e9)). Integer replay of the occupancy criterion at e=1..6 gave counts (1,3,2), (9,14,19), (63,98,133), (443,686,929), (3102,4802,6502), (21711,33614,45517).

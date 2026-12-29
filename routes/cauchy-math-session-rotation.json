@@ -4868,10 +4868,14 @@
     {
       "id": "kind-pasteur:2026-03-23:s20du",
       "commit": "d5ac8bf7e4363abfb3ebe30abfef188f3d57cf52"
+    },
+    {
+      "id": "kind-pasteur:2026-03-23:s20dw",
+      "commit": "fb25acf0d0fe544e164f62ea6f75923b6b1bdc27"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-23:s20dw",
-  "next_index": 974,
+  "next_id": "kind-pasteur:2026-03-23:s20ec",
+  "next_index": 975,
   "coverage_note": "905 of 5412 verified; original S163 anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -4896,10 +4900,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-552-from-kind-pasteur-2026-03-23-kind-pasteur-s20dw-natural-nu.md",
-  "active_claim": {
-    "id": "kind-pasteur:2026-03-23:s20dw",
-    "claimed_at": "2026-12-29T11:11:36.411Z",
-    "run": "backup-0073"
-  }
+  "next_source": "agents/broadcast/archive/MSG-558-from-kind-pasteur-2026-03-23-kind-pasteur-s20ec-mesoscopic.md"
 }

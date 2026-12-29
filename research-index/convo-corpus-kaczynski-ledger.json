@@ -1181,6 +1181,21 @@
         "integer-offset merger vs rational companion",
         "prefix convolution envelope"
       ]
+    },
+    {
+      "chunk": 72,
+      "lines": [
+        28801,
+        29200
+      ],
+      "proof": "f0f077ec4a1664c749a025f63dda98118da1cfca",
+      "topics": [
+        "paired Legendre rank",
+        "marked opposite flanks",
+        "square-shell progression",
+        "primitive AP marked perturbation",
+        "rank vs higher moment observer"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

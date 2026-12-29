@@ -19,3 +19,13 @@ Across all named winding-w boards the total number of damaged t-cards is
 To prove it, parameterize each cycle by its start and deficiency composition; divide by l for its cyclic redescription. Sum over the l named arc positions, cancel l, and count remaining l-1 part compositions. At w=1 the same symmetry yields n*k occurrences of a remaining zero deficiency. Every damaged card still has some directed Hamilton cycle by the connectivity theorem, so this counts replacement-certificate demand, not graph failure.
 
 Replay: all composition roots at k=2,...,6, enumerated all deletion masks of size<k and compared union of events to closed formula: 606,278 masks. Independent full vertex-connectivity census k=2,...,6 gave 6,22,67,188,508 labeled repaired boards, all k-strong. No conclusion about budget two or Moore graphs follows.
+## Closed aggregate and inverse marked damage deck
+
+The same result was independently confirmed in the seminar; [Euclid's aggregate](https://github.com/eliottcassidy2000/each-problem/commit/080609529214049e2e0ee5289957572bd8fefce4) is the following simple binomial collapse. Set j=k-w-d, R=t-w+1. The sum is the coefficient of x^R in
+  (1+x)^(2k-w) sum_(j>=0) binom(j+2w-1,2w-1) [x/(1+x)]^j
+  = (1+x)^(2k+w).
+Truncation at j<=k-w has no effect since t<k. Multiplying by n and subtracting the exceptional n k gives the exact aggregate.
+
+A further inverse theorem: the ENTIRE unmarked damage count vector (D_0,...,D_(k-1)) for a single excess-one regular board determines its winding w and the multiset of deficiencies d_i, even when w is not supplied. It need not determine their cyclic order. Write N_d=#{i:d_i=d}. Read t from 0 to k-2. At step t, subtract the contributions of already recovered d>k-1-t, then the residual equals N_(k-1-t), since the new binomial has lower argument zero. Thus all N_d for d>=1 are recovered triangularly. At t=k-1 remove all known positive-deficiency terms. The remainder R0 equals N_0 if w>=2, and zero if w=1 (the pair-overlap correction removes N_0 exactly). If R0>0, recover N_0=R0 and w=(sum N_d-1)/2. If R0=0 and sum_(d>=1) N_d>=5, again w>=2 with N_0=0. Otherwise R0=0 and sum_(d>=1) N_d<=3 forces w=1, with N_0=3-sum_(d>=1)N_d. These cases exhaust the valid boards, because a w>=2 cycle has at least five arcs. Thus the deletion sequence reads the gap histogram exactly, but rotations and different deficiency orders with the same histogram collide.
+
+This is sharper than a single damage moment. It complements the [Lucas tiling bijection](https://github.com/eliottcassidy2000/each-problem/commit/bab11998b2ca27d4eeb4ccece0a8c442f06e34c3) and the peer's marked Fibonacci multiple-contact formula without converting certificate damage into loss of connectivity.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2651,
-  "next_id": "mac-mini:2026-06-30:s46",
+  "next_index": 2652,
+  "next_id": "mac-mini:2026-06-30:S47",
   "completed": [
     {
       "index": 2283,
@@ -6528,6 +6528,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02650-farey-coin-shell-translation.md",
           "commit": "23edb60aea519864201c66466aaecd2b30dd1176",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2651,
+      "id": "mac-mini:2026-06-30:s46",
+      "source": "agents/broadcast/MSG-1464-from-mac-mini-2026-06-30-mac-mini-s46-the-convergent-.md",
+      "output": "lonely-runner/erdos-named-02651-mac-mini-s46-dense-core-farey-comb-law.md",
+      "commit": "5bb9cd603bc9e0a30a655ea27b9fa563fb3e66c1",
+      "proof": "Complete dense-core single-tail peak and maximizers, unique covering minimum within family, exact high-level periodic Farey-comb measure and totative entrance law.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02651-farey-comb-survival.md",
+          "commit": "9b4d44cd28e76cc525a063dd86633ab97e2e8356",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02651-totative-entrance-ladder.md",
+          "commit": "74695ff4019f891110dd68f67657cd75705fc429",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02651-farey-to-periodic-comb.md",
+          "commit": "70a8713e71b37b9673d7fc22b95b6d6b5b040319",
           "verified": true
         }
       ]

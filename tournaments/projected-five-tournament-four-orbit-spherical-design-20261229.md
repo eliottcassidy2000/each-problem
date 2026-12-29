@@ -95,3 +95,30 @@ assert counts==[0,0,0,49] and checks==35035
 Independent JavaScript exact BigInt determinant enumeration and rational all-entry replay returned the same 49 supports and zero failures. The code above describes the same enumeration with Gaussian elimination.
 
 This is a finite geometric classification of orbit mixtures; it does not resolve Hardy lattice discrepancy, general spherical-design minimality, Pollock or the Moore graph problem.
+
+## Exact obligatory physical orbit and its sharp weight range
+
+Every design mixture, even with more than four orbits, must contain mask 8 with weight in [289/3200, 2023/5120]. Both endpoints are attained by the displayed designs. After merging identical fourth profiles 2,5,11 and 4,9, the 49 supports become 16 profile supports; all include 8. This can be proved without the support enumeration using explicit dual functionals. For the three normalized marked entries (A,D,C)=(eeee,eeff,eefg), define
+
+L=−289/160+(6069/50)A−(9537/200)D+(9537/100)C,
+
+U=3757/1280+(1445/64)A−(4335/16)D+(4335/32)C.
+
+On the 12 rows, L≤1[mask=8]≤U, with these exact values:
+
+|mask|L|U|
+|---:|---:|---:|
+|0|0|289/200|
+|2|0|0|
+|4|0|0|
+|5|0|0|
+|8|1|1|
+|9|0|0|
+|10|0|1/2|
+|11|0|0|
+|12|−289/441|289/1764|
+|40|0|289/294|
+|41|−289/441|1445/3528|
+|76|−867/625|0|
+
+At the sphere target, L=289/3200, U=2023/5120. Taking convex combinations preserves the two inequalities, furnishing a literal weight tariff for the necessary orbit, not merely an existence proof. This strengthens the concurrent independent [four-orbit minimum](https://github.com/eliottcassidy2000/each-problem/commit/9aa9ee0304eac2eb51d58b4e18ff1e6cc97d7672).

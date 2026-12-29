@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2614,
-  "next_id": "klein:2026-06-30:S36",
+  "next_index": 2615,
+  "next_id": "klein:2026-06-30:S37",
   "completed": [
     {
       "index": 2283,
@@ -5486,6 +5486,34 @@
           "repo": "translations",
           "path": "research/erdos-02613-sector-to-conditional-residue-max.md",
           "commit": "2ddb6e3ddb71de53f98d3bd8353cdb4687c8eb67",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2614,
+      "id": "klein:2026-06-30:S36",
+      "source": "78f137f3ffa698e7ff0da500f18bba561e67cfd9",
+      "output": "lonely-runner/erdos-named-02614-klein-s36-observer-quantifier-and-crt-separation.md",
+      "commit": "72de7113aa87cefc0ba0b5dc283a70a4213c3a66",
+      "proof": "Mutual polygon saturation iff complete normalized residues; strict rational gap; CRT separates every rooted witness from simultaneous witness and gives sharp instantaneous observer capacity.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-02614-observer-quantifier-crt.md",
+          "commit": "0e7389495ee178e233c6961ce6c8b5e2aac13d07",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02614-1-2-1-n-observer-seam.md",
+          "commit": "4fcd8293ba3e87751987558d879b457be566eb74",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02614-danger-circulant-marked-observers.md",
+          "commit": "66b73186812fffca3c751e0bfdaa457411a1a25f",
           "verified": true
         }
       ]

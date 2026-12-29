@@ -1395,9 +1395,20 @@
       "path": "constants/shannon-C105-cassidy-self-calibrated-transcendence.md",
       "finding": "Self-calibrated Cassidy constant is provably transcendental, all rational K except 6; independently audited and promoted to proven-conjectures/16e0f2c8d66b712c86e4f932e9e68075cd5608d1.",
       "status": "proved"
+    },
+    {
+      "chunk": 32,
+      "range": [
+        12537,
+        12869
+      ],
+      "commit": "ef0f107e9538ff076159f2de6ebb6c6586169ded",
+      "path": "tournaments/shannon-C032-prime-toggle-Boolean-degree.md",
+      "finding": "Exact 36-map Boolean-degree distribution, guarded prime-state order-p macro and isolated Fermat-prime lower bound.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 32
+  "next_chunk": 5
 }

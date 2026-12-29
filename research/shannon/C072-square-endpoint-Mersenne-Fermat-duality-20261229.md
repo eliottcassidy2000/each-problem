@@ -1,0 +1,20 @@
+# Corpus C072 lines 31252–31802: exact square rungs in dyadic and ternary height ladders
+
+Source transforms the two Chan–Pak holes 7,21 into cubes 1,8 via H=2n+5; the 32x32 pentagon/pentagram carrier; 7·3^k first realized at 63; unique square 7·3^k+1=64; and upper endpoints 3·2^k+1 squares only at 25,49. It pairs these endpoints with octal table sums 2^{k+3} and the reflected three-to-five Fermat clock. The general square condition has a precise Mersenne/Fermat distinction, not a finiteness result.
+
+## All fixed odd coefficients
+Let c>=1 be odd, k>=1. For k=1 the value c·2+1 is 3 mod4, impossible for a square. For k>=2, put x=(s−1)/2, y=(s+1)/2. They are coprime consecutive positive integers, one odd d and one even e. The equation s²=c2^k+1 is equivalent to
+ d|c, e=d±1>0 even, e/(c/d)=2^{k−2}.
+This is a finite divisor test, with e a positive even multiple of odd c/d. In particular k>=3 and k<=2+floor(log₂(c+1)). Conversely each passing divisor and neighboring even gives s=d+e and an exact square. There are at most two candidates per odd divisor. For c=1 this gives the one square 9 at k=3. For c=3 it gives 25 (k3) and 49 (k4); no additional rung. The lower endpoints c2^k−1 cannot be squares for k>=2, being 3 mod4; the k1 case is a separate elementary check.
+
+## Prime coefficient: precisely Mersenne and Fermat
+For c=p an odd prime the odd factor d is 1 or p. d=1 forces e=2 and cannot accommodate p. Thus
+ p2^k+1 is a square iff p±1=2^{k−2}.
+The p+1=2^j branch corresponds exactly to Mersenne primes, k=j+2, square (2p+1)²; the p−1=2^j branch corresponds to Fermat primes, same k=j+2, square (2p−1)². (Primality forces j prime on the Mersenne branch and j a power of two on the Fermat branch by factorization.) Both at p=3, k=3,4. Therefore with the source's octal address lift criterion k odd (sum 2^{k+3} square), every Mersenne-prime endpoint except its j=2 case p=3 synchronizes with the square table sum; every Fermat-prime endpoint except j=1,p=3 fails the synchronization. At p=3 one of the two rungs synchronizes, one does not. This is a clean exact parity discriminator between the two prime families. General c may have several divisors, but the test is finite.
+
+## Odd base
+For distinct odd primes p,q and k>=1, s²=p q^k+1 implies s even, gcd(s−1,s+1)=1. Neither factor can be 1 unless s=2 (impossible here), so the two factors must be p,q^k in some order. Equivalently p=q^k±2, with s=(p+q^k)/2. For fixed p,q there is at most one such k because p±2 differ by four, and powers of odd q are all divisible by q. In particular q=3,p=7 has precisely k=2; s=8. The corresponding lower endpoint p q^k−1 is never a square when q≡3 mod4, since −1 is not a quadratic residue mod q. This includes the 7·3^k rail for k>=1; k=0 checked directly. This explains the unique arithmetic hit at 63+1=64 without assuming all such heights attained.
+
+These square tests are arithmetic only: the source's physical construction provides the 3·2^k±1 pair after k>=2, and 7·3^k after the 63 seed. For general prime p the identities do not construct a tournament of height p2^k+1 or prove that the set of Fermat primes is finite. The octal pair sum criterion is the source's k-dependent table geometry, not an automatic lifting theorem for every p.
+
+Archive lenses: [figurate operations and Moore transition](https://github.com/eliottcassidy2000/math/blob/main/research/chan-pak-figurate-operations-and-moore-transition.md), [microcosm selector](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/microcosm_squaresum32_metagraph_selector_20261116/MICROCOSM.md), [Lucas/Mersenne doubling](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac). Peer [Mersenne rapidity relation](https://github.com/eliottcassidy2000/each-problem/commit/64b50c662bc9ec44b800937be5d003bc92c3565c) likewise identifies the rare exact relation before trying to read a continuum. Here the dyadic exponent controls the reflected parity, not the number of Fermat primes.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **677 = kind-pasteur:2026-03-21:S14**, completed **1079/5432**.
+The audit recovery is complete. Current next index **680 = kind-pasteur:2026-03-21:S16b**, completed **1082/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1509,3 +1509,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1077 | 674 | opus:2026-03-20:S93d | [k-nacci resultant seam](../number-theory/knacci-resultant-periodic-seam-20261229.md) — 8e5e9fd0206359e7f6cbb7c27824319ed3891c3b |
 | 1078 | 675 | kind-pasteur:2026-03-21:S12 | [exact Cartan energy with independent rows](../tournaments/attention-cartan-iid-row-exact-energy-20261229.md) — 6288171933873921c1d13a5cb541143e47616f66 |
 | 1079 | 676 | kind-pasteur:2026-03-21:S13 | [sharp commutant bound and switching equality](../tournaments/skew-commutant-maximality-switching-drt-20261229.md) — fb8c8fa49cbe111dec5581da5012eade1fe3e376 |
+| 1080 | 677 | kind-pasteur:2026-03-21:S14 | [sharp regular fourth-trace congruence fence](../tournaments/regular-fourth-trace-sharp-mod-four-20261229.md) — 8d194fcbe0518478b9156961bf66f51d46192ca9 |
+| 1081 | 678 | kind-pasteur:2026-03-21:S15 | [first converse-odd invariant is the score cubic](../tournaments/converse-odd-invariant-first-cubic-20261229.md) — eb6338dfc6bdb61fd83d0cb65b19339644a5bc1a |
+| 1082 | 679 | kind-pasteur:2026-03-21:S16 | [exact oriented permutation overlap and Poisson law](../tournaments/permutation-pair-oriented-overlap-poisson-20261229.md) — 696abe6239cda5aa0a761edb282cd1af6bbcfdce |

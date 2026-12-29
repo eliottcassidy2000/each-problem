@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2592,
-  "next_id": "mac-mini:2026-06-29:S13",
+  "next_index": 2593,
+  "next_id": "mac-mini:2026-06-29:S14",
   "completed": [
     {
       "index": 2283,
@@ -4870,6 +4870,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s12-oriented-type-parity-to-boolean-lattice.md",
           "commit": "bcb2098db0acd5aaaafbcfc755df16d6dd32a59c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2592,
+      "id": "mac-mini:2026-06-29:S13",
+      "source": "c186713256756618b15a689160c513ae3f948025",
+      "output": "chan-pak/erdos-named-02592-mac-mini-s13-rank-defect-squarefree-path-parity.md",
+      "commit": "a2f50193df56c379ed426d6a5cf6326ec693ed34",
+      "proof": "All-order squarefree parity defect determinant; rank-2r ports; one-defect induced parity deck and endpoint deck exactly inverse; algebraic classical Forcade proof",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/local-update-global-read/erdos-mac-s13-rank-defect-path-parity.md",
+          "commit": "10ea120327d79252ff2f99abd884954f7ee31f72",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "2/erdos-mac-s13-two-port-parity-zeta.md",
+          "commit": "b2c75daf3b9723bf0c55984256f735066ea0d9e9",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s13-path-parity-defect-port.md",
+          "commit": "d5b2c366371e7154d51cb9752e3662ab9129486f",
           "verified": true
         }
       ]

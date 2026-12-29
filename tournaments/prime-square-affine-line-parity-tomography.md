@@ -1,0 +1,13 @@
+# Prime-square plaquette register is exactly all matching-direction contrasts
+
+Corpus C029 (lines 11201–11600) treats the free chord staircase split into two overlapping smaller blocks and a p-square cross-bank, and the plaquette rank (p-1)^2. For odd prime p there is an exact stronger reconstruction using all affine matching directions.
+
+Let M:F_p² -> F2 be the binary square-bank array. For each of the p+1 parallel-line directions (vertical, and slopes a in F_p), read the parity L_a(s) of every affine line of that direction. For a nonzero slope its p lines are exactly p perfect matchings between the two shores. Let T=sum all entries. Then every direction profile sums to T, and the explicit formula
+```
+M(i,j) = T + sum_{directions a} L_a(line_a(i,j))
+```
+recovers every cell. Indeed the p+1 lines through a cell contain every other cell exactly once while counting that cell p+1 even times. Conversely the image consists of *all* profiles with equal total parity across the directions: the dimension of that constraint space is 1+(p+1)(p-1)=p², and injectivity proves equality.
+
+With row and column boundary parities zero, M is in a relational space of dimension (p-1)^2, a canonical complement to the row-plus-column kernel of the toroidal or nonwrapping plaquette operator (p odd). Each nonzero slope a gives an independent (p-1)-dimensional matching-parity profile of total zero. In particular all p-1 such profiles form an exact register of the entire plaquette quotient, not just a dimension coincidence. An explicit lift of a zero-total profile t for one slope is M(i,j)=t(j-ai). Each line of that slope contributes p t(s)=t(s), while every line of every other slope or vertical/horizontal intersects each such line exactly once, reading sum t=0. Thus other slope profiles and boundaries vanish. Sum these lifts to reconstruct the relational array. This is equivariant for translations, and global invertibility works also over any coefficient field of characteristic not p with scaling by p^-1.
+
+Error correction distinction: the complete parity line bank has distance exactly two. An odd-weight difference array changes at least one line in every direction (distance >=p+1), but the indicator of two parallel lines has even total and changes only their two line parities. Thus an extra absolute total parity bit cannot restore arbitrary one-error correction; the obstruction is in a single direction's zero-total profile. With row and column parities fixed, the same two-line difference can be chosen in any nonzero slope and still gives distance two. The affine lifts exhibit the exact hidden interaction across the staircase seam, and distinguish line registration from tournament isomorphism. No global Gilbreath or Hamilton-count claim.

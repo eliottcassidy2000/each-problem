@@ -1285,9 +1285,20 @@
       "path": "square-sum/shannon-c091-decreasing-four-rail-classification.md",
       "finding": "Complete decreasing four-rail square-sum classification, periodic A,B,C,B word only 15/16 using published simultaneous Pell solution; no unrestricted path claim.",
       "status": "proved using published Pell result"
+    },
+    {
+      "chunk": 70,
+      "range": [
+        30447,
+        30802
+      ],
+      "commit": "390625bbb2e8ff9794a0a882a29bacf5899d2929",
+      "path": "number-theory/shannon-c070-three-norm-prime-parity.md",
+      "finding": "Canonical Gaussian/elliptic/hyperbolic lattice wedges give exact prime-power parity and v2=omega-1 on covered norms; aggregate Legendre parity insufficient.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 70
+  "next_chunk": 50
 }

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **845 = kind-pasteur:2026-03-22:S20c**, completed **1247/5432**.
+The audit recovery is complete. Current next index **848 = kind-pasteur:2026-03-22:S20cc**, completed **1250/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1680,3 +1680,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1245 | 842 | kind-pasteur:2026-03-22:S20by | [The equal-H level graph contains induced hypercubes of symmetric classes](../tournament-structure/nemenyi-transfer-1245-s20by.md) — 7ad944f9ec229045b10a19411ee7d199c15401c3 |
 | 1246 | 843 | kind-pasteur:2026-03-22:S20by-final | [The reversible flip metagraph has an exact signed cycle-index spectrum](../tournament-structure/nemenyi-transfer-1246-s20by-final.md) — 51cfaf14c275a27db7bfc30655976916db51de4e |
 | 1247 | 844 | kind-pasteur:2026-03-22:S20bz | [Directed transition orbits exactly cancel the first twin correction](../tournament-structure/nemenyi-transfer-1247-s20bz.md) — 1019a25d15ec3710b26e0b65fc8efe0baae9c54e |
+| 1248 | 845 | kind-pasteur:2026-03-22:S20c | [Exact compression scale of the k-nacci thresholds](../special-functions/nemenyi-transfer-1248-s20c.md) — 7a2a3563386568fb9c386252feab9ea730bd1566 |
+| 1249 | 846 | kind-pasteur:2026-03-22:S20ca | [The continuous orientation cube and the graph quotient have different topology](../tournament-structure/nemenyi-transfer-1249-s20ca.md) — 341636b70b48d8c30ca370fcc28710a07632441a |
+| 1250 | 847 | kind-pasteur:2026-03-22:S20cb | [Converse merging retains exactly even Walsh grades](../tournament-structure/nemenyi-transfer-1250-s20cb.md) — 89a2a8939f4bb72191be416f6530410c2f1920d9 |

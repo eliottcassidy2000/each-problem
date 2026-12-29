@@ -15,3 +15,18 @@ Pair the first and third under inversion. Under λ, the sum becomes X_1²X_3+(U_
 This is the small checksum requested, independent of all in-coset placement. It depends only on the pair of counts modulo5, not their signs or ordering under quotient units. The full quotient-five-cycle category remains distinct. Evaluating at z=2 cannot split genuinely equal Hamilton counts unless one separately tracks categories (total P(2)=H).
 
 Independent exact replay at a=2 (M=5): enumerate all 2^10=1024 skew choices across coset pairs ±1,±2; D∩H's four choices do not affect the checksum. For each mask enumerate the four triple patterns, and classify the sum by zero or nonzero mod25. The two bins modulo5 are respectively n1²+n2² and its negative, with zero failures. Checksum frequencies for 0,1,2,3,4 are 404,40,100,400,80. All five residues occur. This validates the quotient-three-cycle category without scanning the 25-site packing polynomial.
+
+## Extension: the complete quotient-five-cycle sector closes too
+
+Write x=n1 mod5, y=n2 mod5, N=x²+y² and F=x⁴+y⁴+2xy(y²−x²−xy) in F5. The complete packing polynomial is
+
+P_D(z) ≡ (1+2z^(M/5))^5 + 5(z^M−z^(M/5)) [N(1+2z^(M/5))²+F] mod25.
+
+Proof. The five-cycles of the quotient on 5 named vertices, written starting at 0, have the following complete step multisets and multiplicities:
+11111,22222,33333,44444 each once; 11224,11233,13344,22344 each five times. This follows by enumerating the 24 permutations of 1,2,3,4; equivalently the four constant-step cycles are translation invariant and the other 20 split into four translation orbits.
+
+For the four constant-step cycles work in Z/25[G], and pair i and −i using inversion under λ. The pair contributes λ(X_i^5+(U_i−X_i)^5) ≡5 n_i^4 λ(U_0) mod25. Indeed top terms cancel; all terms with 2..4 full-coset factors have an extra multiple of5 from U_i U_j=M U_(i+j); the fifth full-coset term has M^4 and also vanishes. Summing i=1,2 gives 5(x⁴+y⁴)λ(U0).
+
+The four nonconstant patterns carry an overall factor5 so compute modulo5. Pair 11224 with its negative 13344 under inversion, and 11233 with its negative 22344. Each degree-five monomial cancels against its complement expansion except the terms with one U (all multiple-U terms vanish). Replacing X_i by its count n_i, the resulting coefficients of U0 are the sum of first partial derivatives of the monomial in its independent variables. At n1=x,n2=y,n3=−y,n4=−x the pattern11224 contributes −x²y²−2x³y and 11233 contributes 2xy³−x²y². Together with constant-step cycles this is F. Therefore the five-cycle sector is 5Fλ(U0), and λ(U0)≡z^M−z^(M/5). The bank with only quotient singleton cycles contributes A^5≡(1+2z^(M/5))^5 mod25 because the remaining order-stratum coefficients of A are multiples of5. Combine the preceding three-cycle formula and five-cycle sector.
+
+All 25 pairs (x,y) give exactly seven distinct (N,F): (0,0),(1,1),(4,1),(2,0),(0,1),(0,2),(3,0). Distinct pairs give distinct full polynomials mod25 since over F5 the polynomial (z^M−z^(M/5)) is nonzero and (1+2z^(M/5))² is nonconstant. Every pair occurs for every a>=2 by freely assigning each of the M antipodal choices in each of the two coset pairs (M>=5), so there are exactly SEVEN mod25 registers at every cyclic order 5^a,a>=2. Independent replay of all 1024 named coset assignments at order25 computed every five-step sum with its true multiplicity, yielding seven class sizes 4,40,80,100,200,200,400, no failures. The four D∩H choices multiply all counts by4. This classifies packing residues, not exact Hamilton heights or their distribution.

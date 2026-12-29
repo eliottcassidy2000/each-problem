@@ -1,0 +1,11 @@
+# Transfer 3052 — finite arithmetic endpoint certificate against local exact tiling
+
+Source [S96](https://github.com/eliottcassidy2000/math/commit/f961e4c12006b00228393a610da5ac8bee12717a). The open windowed Mirsky–Newman step needs a quantitative non-tiling certificate. Here is a partial one under an explicit sparse congruence condition.
+
+Let radius r=a/b∈(0,1/2) in lowest terms and distinct integer speeds bounded by V. For one selected speed v, choose its entering endpoints (j−r)/v. Such an endpoint can coincide with an exiting endpoint (l+r)/w of different speed w only if b| (v+w)/g with g=gcd(v,w), since wj−vl=r(v+w) must be a multiple of g. Conversely this condition is sufficient for some coincidence, with the coincident endpoints forming a grid of spacing 1/g. Let P_v={w≠v:b|(v+w)/gcd(v,w)}, G_v=Σ_{w∈P_v}gcd(v,w), k_v=|P_v|.
+
+In any real lifted interval I of length ℓ, trim both ends by h=1/(2bV²) (if ℓ<2h use zero bound). The number of entering endpoints of v in the trimmed interval unmatched by any exiting endpoint is at least
+N_v=max(0, v(ℓ−2h)−1 − Σ_{w∈P_v}(gcd(v,w)(ℓ−2h)+1)).
+This follows simply by grid counts and union bound; round up if the resulting lower bound is nonintegral. At each unmatched endpoint total congestion jumps positively (possibly other entering endpoints coincide but none exits). Any two distinct rational endpoints differ by ≥1/(bV²), so the disjoint h-neighborhoods of these marked endpoints have C−1 nonzero on at least one side, giving ∫_I |C−1| ≥ h N_v. Writing A_I=∫_I C, the uncovered length U_I satisfies exact identity 2U_I=∫_I|C−1|−(A_I−ℓ), and hence
+U_I ≥ max(0,(h N_v+ℓ−A_I)/2).
+In particular if v>G_v and ℓ>2h+(1+k_v)/(v−G_v), exact onefold tiling is impossible on I, and at local critical mass A_I=ℓ the same gives an explicit positive floor. No assumption of independent dangers. The result is strongest for a sparse opposite-endpoint divisibility star and deteriorates as V increases; it does not close the general compact-deep HYP-3835 step or the analytic hpartA sorry. It gives a literal window obstruction where global Fourier alone loses the boundary. The [peer's two-arm divisor law](https://github.com/eliottcassidy2000/each-problem/commit/b762ef6006083232b9672aabb172d7136f404fbc) likewise prices common grids explicitly.

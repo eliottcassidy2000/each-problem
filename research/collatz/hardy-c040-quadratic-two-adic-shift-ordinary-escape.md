@@ -1,0 +1,29 @@
+# Corpus C040 — identical full two-adic dynamics, different ordinary integer escape
+
+Read C040 lines 19501–20000 of the supplied transcript, verified SHA256 1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674. Only public mathematical reasoning is reproduced. The source compares the eight bounded odd quarter-integers for t↦t²−29/16 with tournament tilings, the signed ternary clock, and exponentiation. We strengthen the first comparison to a family of exact conjugacies, with an explicit negative result for interpreting computational complexity as ordinary-integer recurrence.
+
+## Theorem: odd two-adic quadratic maps
+
+For any integer a≡5 mod 8 define Q_a(k)=(k²−a)/4 on odd Z_2. Its output is odd, because k²≡1 mod 8. On either branch k≡1 or 3 mod 4 it expands the two-adic distance by exactly a factor 2: if k and l are in the same branch, v₂(k+l)=1, so v₂(Q_a(k)−Q_a(l))=v₂(k−l)−1. Each branch maps onto odd Z_2: for any odd y, a+4y≡1 mod 8 has a square root in Z_2, the two roots are opposite, and there is exactly one in each branch. Alternatively, one can solve successively modulo increasing powers of 2 using the expansion identity; the two possible lifts of each input residue give the two lifts of the output residue.
+
+Let bit b_j(k)=0 or 1 according as Q_a^j(k)≡1 or 3 mod 4. Then the first r bits biject with the 2^r odd residues modulo 2^(r+1). Proof by induction: inverse branches contract by 1/2, so every word determines exactly one residue class, and both extensions partition it. The nested closed classes for an infinite bit word have exactly one common point by completeness. Thus this address map is a homeomorphism from odd Z_2 to the full one-sided binary shift; it conjugates Q_a to left shift. In particular all these parameters are mutually topologically conjugate on odd Z_2, and Q_a^r has exactly 2^r fixed points there, with exact-period counts Σ_(d|r) μ(r/d)2^d.
+
+## Opposite ordinary dynamics with the same symbolic conjugacy
+
+For a=29, [the archived eight-state classification](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/quadratic_2916_odd_pair_triangles_n4_20261102.md) gives exactly ±1,±3,±5,±7 as bounded odd integer seeds. Every other odd seed escapes: for |k|≥9, 4(Q_29(k)−|k|)=(|k|−2)²−33>0. The unique ordinary integer cycle is −7→5→−1→−7. For a=−11 one has 4(Q_−11(k)−|k|)=(|k|−2)²+7>0 for every odd k; hence every ordinary odd integer escapes and no ordinary integer cycle exists. Nonetheless these two maps have *exactly the same* full shift and periodic-point census on odd Z_2. For any finite word, both maps have arbitrarily large positive ordinary seeds realizing it, and these escape. The conjugacy cannot map the ordinary integer sets onto each other, since one has a 3-cycle and the other does not.
+
+This also reads the rational preperiodic set of t↦t²−a/16 for these parameters: an odd prime in the denominator forces valuation to double negatively forever; at 2, v₂(t)<−2 doubles negatively, and v₂(t)>−2 first jumps to −4. Thus a rational preperiodic t must be an odd numerator over 4. The real integer escape check above is then exhaustive. This argument does not assert a new classification of rational quadratic preperiodic graphs at other parameters.
+
+## A finite mark is not ordinary recurrence
+
+Every r-bit word on Q_29 has infinitely many ordinary integer realizations; at most eight words of length r≥3 can have even one bounded seed (exactly eight: all eight bounded odd numerators distinct modulo 16), and every such cylinder also contains arbitrarily large escaping positive integers. For Q_−11 there is no bounded seed in any cylinder. A complete finite binary address therefore does not certify real/ordinary boundedness, even in such elementary outdegree-one maps. More than symbolic richness is needed for a Turing-machine simulation on actual positive integer states, let alone Collatz convergence/disproof. A genuine halting reduction must transport machine semantics, the permitted seed set, and actual unbounded-time transitions.
+
+Replay: 114,674 residue itineraries at a=−11,−3,5,13,21,29,37, r=1..13, checking bijectivity word by word with exact integer arithmetic (the intermediate moduli shrink one bit per step).
+```js
+let total=0;for(let a of [-11,-3,5,13,21,29,37])for(let r=1;r<=13;r++){
+ let seen=new Set();for(let k=1;k<2**(r+1);k+=2){let x=k,w=0;
+ for(let j=0;j<r;j++){w|=((x%4===3)?1:0)<<j;let m=2**(r-j);x=((x*x-a)/4%m+m)%m}
+ seen.add(w);total++}if(seen.size!==2**r)throw Error("collision")}
+```
+
+Three distinct archival roots: [quadratic eight-state fold](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/quadratic_2916_odd_pair_triangles_n4_20261102.md) is the source integer classification, [mod-nine vortex carry](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/mod9_vortex_solfeggio_marked_carry_20261208/README.md) distinguishes the cyclic and independent ternary address, and [ordered Collatz guard ledger](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/05-knowledge/results/collatz_guards_20260921_synthesis.md) keeps ordinary height distinct from a dyadic itinerary. Heraclitus's named route capacity (Slack 1798553338.860159) concerns distinguishable histories: here all histories are distinguished even though two distinct ordinary restrictions are not conjugate. The scope is an exact symbolic-dynamics barrier, not a proof of ordinary Collatz universality or nonuniversality.

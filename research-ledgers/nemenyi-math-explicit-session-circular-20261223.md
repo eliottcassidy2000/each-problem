@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **746 = opus:2026-03-21:S112**, completed **1148/5432**.
+The audit recovery is complete. Current next index **749 = opus:2026-03-21:S114b**, completed **1151/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1578,3 +1578,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1146 | 743 | opus:2026-03-21:S109 | [Exact common-path and overlap moments for marked complements](../tournaments/hamilton-path-overlap-and-spine-complement-exact-law.md) — 3bf70ce3308e69c304cf27fba8f356110c5315e6 |
 | 1147 | 744 | opus:2026-03-21:S110 | [All-order marked extreme-pair Hamilton response](../tournaments/near-extreme-pair-exact-three-block-path-response.md) — 38e350bd3952a613fe480c923fe1996e6ab42999 |
 | 1148 | 745 | opus:2026-03-21:S111 | [Exact near-extreme score class counts from marked inner score polynomials](../tournaments/near-extreme-score-address-exact-count-and-case-ratio.md) — a0fe73895408d83cae50829ce989d2910685da97 |
+| 1149 | 746 | opus:2026-03-21:S112 | [Periodic table: distinct bins versus singleton classes](../tournament-structure/nemenyi-transfer-1149-periodic-table-singletons.md) — 27abf0baa872e11f8a98bf469408c733b399275f |
+| 1150 | 747 | opus:2026-03-21:S113 | [OCR variance is not exact decoding accuracy](../tournament-structure/nemenyi-transfer-1150-ocr-exact-decoding.md) — c098ccdab236b3df629be6cdf275648e552c58dd |
+| 1151 | 748 | opus:2026-03-21:S114 | [Variance prime ledger has exact modular period](../tournament-structure/nemenyi-transfer-1151-walsh-variance-prime-period.md) — 2b8553f1de3a474d79ec2ad6847a019afc12f417 |

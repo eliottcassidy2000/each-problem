@@ -1210,6 +1210,19 @@
         "unique-top odd-cycle pack gap",
         "odd-cover probe decoder"
       ]
+    },
+    {
+      "chunk": 58,
+      "lines": [
+        23201,
+        23600
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/c5150a67a9474228e24360bbd2a0f0123282b78b",
+      "topics": [
+        "weighted Hamilton transfer",
+        "one-return odd-cycle packing",
+        "Fermat prime restriction"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

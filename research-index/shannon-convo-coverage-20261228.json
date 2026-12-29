@@ -1604,9 +1604,20 @@
       "path": "research/shannon/C031-general-XOR-stencil-symplectic-classification-20261229.md",
       "finding": "Complete all-labeled-graph XOR stencil classification and rank histograms via symplectic subspaces.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 95,
+      "range": [
+        41185,
+        41685
+      ],
+      "commit": "6987949bd7ccb336811ac377cd2292579cfe27bf",
+      "path": "research/shannon/C095-minimum-pfaffian-switching-decoding-graphs-20261229.md",
+      "finding": "Exact minimal named arc bank and classification for signed perfect-matching register; n−1 optimal.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 95
+  "next_chunk": 13
 }

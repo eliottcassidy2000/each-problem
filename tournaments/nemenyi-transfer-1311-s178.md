@@ -1,0 +1,7 @@
+# Universal ordered tournament complex contracts by a source
+
+Source: [S178](https://github.com/eliottcassidy2000/math/commit/0f700a8e2aefd4bf9444da70d3e55f953a43789c).
+
+Let X_d have one d-simplex for every tournament on the ordered set [0,d], with face maps deleting and renumbering vertices. This is an ordered semisimplicial object, not internal GLMY homology of a fixed tournament. Include C_{-1}=Z. Define h(T) by adjoining a source as first vertex (including the empty tournament). Then d_0 h=id, d_{i+1}h=h d_i, so ∂h+h∂=id in all degrees over Z. The extra initial face gives an actual contraction of the realization: on barycentric coordinates (t_0,...,t_d) send (s,T,t) to h(T) with weights (s,(1-s)t_0,...,(1-s)t_d). These glue under the faces and at s=1 give the unique vertex. Thus the entire ordered tournament complex is contractible, not just acyclic in the first two ranks. The archived beta_0=0 refers to reduced homology. For a fixed tournament its subset flag tournaplex is a simplex, also contractible, but for a different reason.
+
+The same contraction preserves every hereditary class closed under adjoining a source, including transitive tournaments and a bounded count of backwards arcs relative to the order. It does not descend automatically to unmarked isomorphism classes because a named deletion face is not well-defined there. It does not contract path homology of an individual strongly connected tournament. The geometric contraction supplies the missing structural step behind the observed boundary ranks.

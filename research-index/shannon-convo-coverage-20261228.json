@@ -1219,9 +1219,20 @@
       "path": "pollock/shannon-convo-067-planar-center-residue-image-and-budget.md",
       "finding": "Exact local cubic image product; planar chart requires growing center bank Ω(sqrt log X); lacunary center families density zero; 3D cubic term bypasses first residue obstruction",
       "status": "proved scoped results, no global Pollock theorem"
+    },
+    {
+      "chunk": 34,
+      "range": [
+        13310,
+        13790
+      ],
+      "commit": "8af575567de49e58128fe313335729b6f508ca2b",
+      "path": "moore-graphs/shannon-convo-034-full-affine-rail-automorphisms-spectrum.md",
+      "finding": "Full rail graph diameter, intrinsic partition, exact automorphism order and Fourier tree valuation v_p=6p−3 beyond Moore rungs",
+      "status": "proved scoped affine carrier theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 34
+  "next_chunk": 85
 }

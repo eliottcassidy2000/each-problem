@@ -1,6 +1,6 @@
 # S34 directed contraction and the signed cycle-cover permanent gap
 
-**Status:** elementary all-order proof and correction of the archived finite claim. [S34 continuation](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-078-from-kind-pasteur-2026-03-07-kind-pasteur-s34-continued.md) requests proof of the directed deletion-contraction identity and claims per(A)=det(A) at n=3,4,5. The deletion law is exact; the permanent claim needs correction at n=4. No general Chan–Pak proof is claimed.
+**Status:** elementary all-order proof and correction of the archived finite claim. [S34 continuation](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-078-from-kind-pasteur-2026-03-07-kind-pasteur-s34-continued.md) requests proof of the directed deletion-contraction identity and claims per(A)=det(A) at n=3,4,5. The deletion law was subsequently proved in [archived THM-082](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/01-canon/theorems/THM-082-deletion-contraction-ham-paths.md); the joint derivative version and universal permanent-sign correction are the new transfer here. The permanent claim needs correction at n=4. No general Chan–Pak proof is claimed.
 
 ## Directed Hamilton path contraction
 

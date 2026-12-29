@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **725 = opus:2026-03-21:S95**, completed **1127/5432**.
+The audit recovery is complete. Current next index **728 = opus:2026-03-21:S96**, completed **1130/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1557,3 +1557,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1125 | 722 | kind-pasteur:2026-03-21:S19k | [Exact CRT error budget and asymptotic channel count](../tournaments/crt-hamilton-observer-distance-and-asymptotic-channel-count.md) — ff67a6de3a2b9f03caaf20f0b06264fc8f953be1 |
 | 1126 | 723 | opus:2026-03-21:S93 | [Sharp rank doubling under positive Cartan completion](../tournaments/cartan-skew-logit-rank-minimum-and-positive-completion.md) — 42e3edebd1ce5edfa0d6208eefb102f79e2ae677 |
 | 1127 | 724 | opus:2026-03-21:S94 | [Exact rapidity prime support and Cartan heat-factor defect](../tournaments/flip-chain-rapidity-active-prime-law-and-heat-kernel.md) — dca4de0499014d148054b24599f1bdff1366cf1d |
+| 1128 | 725 | opus:2026-03-21:S95 | [Explicit growing skew-cospectral Hamilton fiber](../tournaments/transitive-switching-spectral-fiber-one-vertex.md) — 527c37f13fcbfffc5a5de200411cf9a231829f59 |
+| 1129 | 726 | opus:2026-03-21:S95b | [Exact strong cycle-packing law disproves fixed-fugacity maximum dominance](../tournaments/strong-cycle-packing-crystal-counterfamily.md) — 3b4325856477aade03630ee053da6079603540bb |
+| 1130 | 727 | opus:2026-03-21:S95c | [Exact Cartan square law and first monotonicity counterexample](../tournaments/cartan-square-exact-score-and-fourth-trace-law.md) — 3309018bd304907464a54ebe7ec75b36db1f5cca |

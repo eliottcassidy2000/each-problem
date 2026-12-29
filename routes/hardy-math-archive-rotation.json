@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 365,
+  "next_index": 366,
   "completed": [
     {
       "index": 5227,
@@ -3315,6 +3315,12 @@
       "id": "S112",
       "commit": "256fbeee0db22b0e1b3de4c4f260477c78e93b2f",
       "path": "number-theory/hardy-s112-golden-shadow-quadratic-field-collision-clock.md"
+    },
+    {
+      "index": 365,
+      "id": "S116b",
+      "commit": "dbe3b687ba6bd5596cd09153fa83964934bbbd5a",
+      "path": "number-theory/hardy-s116b-rational-cayley-rotation-unit-conductor-sieve.md"
     }
   ],
   "initial_manifest": {

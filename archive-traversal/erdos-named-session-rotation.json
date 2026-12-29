@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2589,
-  "next_id": "mac-mini:2026-06-29:S10",
+  "next_index": 2590,
+  "next_id": "mac-mini:2026-06-29:S11",
   "completed": [
     {
       "index": 2283,
@@ -4786,6 +4786,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s9-paley-path-symmetry-to-semilinear-divisibility.md",
           "commit": "4c887037cf17e6517aa13ae4b2d47d3e5f896a4f",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2589,
+      "id": "mac-mini:2026-06-29:S10",
+      "source": "16023e5b5a8f57b6dd9783f1df085ad5c5f9984f",
+      "output": "chan-pak/erdos-named-02589-mac-mini-s10-drt-divisibility-failure-root-orbit-ledger.md",
+      "commit": "fb1ff848c1484e32966a40b3e27a4de48ce2fa50",
+      "proof": "DRT order-divisibility counterexample and non-Paley superiority at 19 from archived witness; independently computed exact root orbit residue ledger",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-mac-s10-drt-root-orbit-residue-budget.md",
+          "commit": "2e2db234d650cb3c01f00dcaed93b8bf64cce463",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "19/erdos-mac-s10-drt-divisibility-defect.md",
+          "commit": "d2c6ee07bd2df9a045d825fc2df2761d8aa15a17",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s10-drt-spectral-twin-to-rooted-residue-ledger.md",
+          "commit": "94a394703d1380e54748c1f9609e1ddd44850da1",
           "verified": true
         }
       ]

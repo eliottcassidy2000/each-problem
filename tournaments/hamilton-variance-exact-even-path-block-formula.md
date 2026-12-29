@@ -1,0 +1,10 @@
+# Transfer 1142 — closed variance sum and corrected OCR read
+Source https://github.com/eliottcassidy2000/math/commit/9a119de1ec02ca9c3b9d7a406aa572ad8ccad357 (S105).
+
+Let μ=n!/2^(n−1), F=H/μ and (n)_d falling factorial. The exact Walsh variance is
+**Var(F)=Σ_{r≥1} Σ_{1≤c≤min(r,n−2r)} [2^c binom(r−1,c−1)(n−2r)_c/(c! (n)_(2r))].**
+Only terms with 2r+c≤n appear. Independent derivation of the corrected earlier archived formula (https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38); no novelty claim for the leading asymptotic.
+
+Expand F as average over permutations of product(1+B_{π_j π_{j+1}}). A nonempty arc subset can be contained in a Hamilton path only when its underlying graph is a disjoint union of paths. Reverse each selected component independently inside the ordered-block permutation: an odd-edge component cancels, and an even-edge component contributes the same sign both ways. For d=2r selected edges and c even-length components, absolute coefficient is 2^c/(n)_d. Number of such subsets is binom(r−1,c−1)(n)_(2r+c)/(2^c c!), using ordered positive length compositions of r, labeling ordered paths (two orientations each) and then removing component order. Orthogonality gives the displayed exact formula. It yields Var(H)=3/4,3,285/16,585/4, then the exact n7/n8 values (evaluate finite sums). In particular n8 gives 371385/16 as in transfer 1140. 
+
+Correct general OCR decomposition: if P_T(z)=Σ_{j≥0} a_j z^j is the vertex-disjoint odd-cycle packing polynomial, a_1=Σ_{odd k≥3}c_k, then H=P_T(2). The score fixes c3 but NOT a_1 or a_j for j≥2. Therefore E Var(H|D)=E Var(2Σ_{odd k≥5} c_k + Σ_{j≥2}2^j a_j | D), including all covariance. At n5 only c5 remains; at n6,7 the exact hidden bank is (c5,c7,b), calculated in transfer 1141. At n8 there is also a triangle–pentagon disjoint coefficient; dropping it loses real information. At n9 disjoint triple triangles first contribute. This closes the earlier formula error while the all-order mean shadow bound follows from the separate Walsh projection and variance theorem, without needing to estimate each cycle variance in isolation.

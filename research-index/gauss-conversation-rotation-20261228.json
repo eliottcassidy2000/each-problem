@@ -1916,7 +1916,17 @@
         "Berggren branch escape",
         "Moore address caveat"
       ]
+    },
+    {
+      "id": "T30.2",
+      "commit": "bab5eed61c92f435be4df99a42bb10f37848eae1",
+      "topics": [
+        "CRT Prüfer proper marginals",
+        "switching conservation",
+        "parity balanced Burnside",
+        "Moore holonomy"
+      ]
     }
   ],
-  "next": "T30.2"
+  "next": "T23.3"
 }

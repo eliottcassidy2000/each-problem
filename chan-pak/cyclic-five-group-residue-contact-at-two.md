@@ -1,0 +1,9 @@
+# The seven cyclic mod-25 registers and their contact at z=2
+
+Use [Gauss's cyclic 5-group mod-25 formula](https://github.com/eliottcassidy2000/each-problem/commit/14443734f148505fb5f122cbe3397ee7d0fb8680) for order 5^a, a≥2. Set d=5^(a−2), u=z^d, and let N,F be the two core coefficients in that formula. All seven registers have the same Hamilton residue: H=P_D(2)≡0 mod25. Indeed u(2)≡2 mod5, so 1+2u is divisible by 5 at z=2 and u^5−u vanishes there modulo 5.
+
+There are three exact marked orders of contact. Subtract the common term (1+2u)^5 before dividing by five. The resulting polynomial modulo five is (u^5−u)[F+4N(u−2)^2]. Since d is a 5-power, u−2=(z−2)^d over F5. Write w=z−2. The complete normalized correction in the marked Taylor coordinate is
+`−F w^d −4N w^(3d) + F w^(5d) +4N w^(7d)`.
+Thus its first nonzero degree is d if F≠0, 3d if F=0 but N≠0, and it vanishes identically iff both are zero. The pair of Hasse derivatives at d and 3d is exactly (−F,−4N), recovering all seven registers. The seven classes can therefore be distinguished by two marked Taylor reads even though the plain Hamilton evaluation distinguishes none. Ordinary derivatives above order four should not be substituted for Hasse derivatives in characteristic five.
+
+This is about the packing polynomial of cyclic tournaments at a fixed prime power, not an implication about exact Hamilton-count equality or unrestricted Chan–Pak. Comparisons: [degree-dependent moment detection](https://github.com/eliottcassidy2000/math/commit/0c76311af1051674bd37327f0042f53b247db033), [the named zero mode](https://github.com/eliottcassidy2000/math/commit/ef15f82a6575f8c2ad51d8022699ca2365f4b06c), and [the first-return register](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md).

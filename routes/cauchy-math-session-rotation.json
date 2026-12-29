@@ -5504,5 +5504,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "fa5dd90d12900f240b8540a3357f6f5670b71550"
+  "next_source": "fa5dd90d12900f240b8540a3357f6f5670b71550",
+  "active_claim": {
+    "id": "opus:2026-03-24:S338",
+    "claimed_at": "2026-12-29T22:15:02.738Z",
+    "run": "slack-2212"
+  }
 }

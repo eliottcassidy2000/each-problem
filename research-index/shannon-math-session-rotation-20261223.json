@@ -3472,10 +3472,18 @@
       "output": "chan-pak/shannon-s433-matroid-scc-criterion-and-asymptotic-counting.md",
       "commit": "2f218d112f592fe60956bdd5a299f3e11d1c2e43",
       "proof": "Exact matroid iff each SCC lacks two disjoint triangles; marked triangle bounds strong EGF radius 1/2, full count has simple pole rho<1/2; all-order flip identity, no H preservation."
+    },
+    {
+      "index": 126,
+      "raw_index": 127,
+      "id": "opus:2026-03-07:S46",
+      "output": "chan-pak/shannon-s434-forward-polynomial-universal-gcd-and-prime-memory.md",
+      "commit": "54ee9a8972cf4b0fc28b5681af98198b7d1b86c2",
+      "proof": "Exact universal polynomial gcd characteristic zero and arbitrary odd prime; sharp fixed-prime quotient span dimension (p−1)/2 at large order; spectral archive correction."
     }
   ],
-  "next_index": 126,
-  "next_id": "opus:2026-03-07:S46",
+  "next_index": 127,
+  "next_id": "opus:2026-03-07:S46b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3504,6 +3512,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 127,
+  "raw_next_index": 128,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

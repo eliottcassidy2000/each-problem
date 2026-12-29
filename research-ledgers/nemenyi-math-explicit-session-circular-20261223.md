@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **566 = opus:2026-03-16:S90cr**, completed **968/5432**.
+The audit recovery is complete. Current next index **569 = opus:2026-03-16:S90cx**, completed **971/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1398,3 +1398,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 966 | 563 | opus:2026-03-16:S90co | [Rounded golden telescope has exact Fibonacci orbits](../research/nemenyi-transfer-966-rounded-golden-orbit-partition.md) — 60ec2a98a6f0d63ef0f40d5fd5abc1e545dcc538 |
 | 967 | 564 | opus:2026-03-16:S90cp | [Exact Cayley composite-factory collision energy](../research/nemenyi-transfer-967-multiplicative-universe-collision-energy.md) — 116192a01347db78e4e1319c85d1abdbce6b3f96 |
 | 968 | 565 | opus:2026-03-16:S90cq | [Square-root telescope has exact doubling square returns](../research/nemenyi-transfer-968-square-root-telescope-exact-octaves.md) — 1d0269926beed34136dd01eec68aebf367a33c37 |
+| 969 | 566 | opus:2026-03-16:S90cr | [Nearest denominator has prime density one](../research/nemenyi-erdos-straus-nearest-denominator-density-one.md) — 633e729576e5f515488138caf3cf995b70925cd3 |
+| 970 | 567 | opus:2026-03-16:S90cs | [Primitive cuboid p-adic survival at 2, 3, 7](../research/nemenyi-perfect-cuboid-local-primitive-density.md) — f3c99d0c6fc313b584f4ff16cba2595ed16f65b4 |
+| 971 | 568 | opus:2026-03-16:S90cw | [Complete Vieta search and sharp largest denominator](../research/nemenyi-erdos-straus-complete-vieta-height.md) — 1b46a0e3b22cea2b3a35083b010a5d1d2e1914aa |

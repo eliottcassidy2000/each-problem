@@ -1,0 +1,15 @@
+# Exact cycle criterion for alternating quintuple orientations
+
+A permutation is admissible at arity r when there is an alternating sign assignment on ordered r-tuples of distinct vertices preserved by the permutation. Equivalently no power acts oddly on an invariant r-set: orient one representative of each orbit on r-sets, then transport. This extends the [ternary criterion](https://github.com/eliottcassidy2000/each-problem/commit/ed8e9a37a599ef85c472a3bc75572cf101592446).
+
+First remove the odd parts of all cycle lengths. Let M be the lcm of their odd parts. If a power of the original permutation acts oddly on an invariant r-set, raising that power to M retains the set and retains its sign, since M is odd. Conversely a failure for the Mth power is a failure for the original permutation. Each length 2^v u thus becomes u cycles of length 2^v. For each t≥0, a power with valuation t has on that block cycles of length 2^max(v−t,0), with the multiplicity determined by the total number of sites in bucket v. A k-set is an obstruction exactly when k can be filled by these cycles with an odd count of nonsingletons. This is an exact two-parity bounded subset-sum test, depending only on total sites at each valuation.
+
+At r=5 only the bad types 4+1 and 2+1+1+1 remain after removing odd parts. Therefore the **complete admissible list** is:
+
+1. All occupied valuations are equal.
+2. The occupied valuations are 0 and 1, with at most two sites in valuation 0.
+3. The occupied valuations are 1 and 2, and valuation 1 contains exactly two sites (one transposition).
+
+Indeed, if the occupied maximum is v≥2 and some bucket is at most v−2, t=v−2 exposes 4+1. Otherwise in the mixed case the buckets are v−1 and v. At t=v−1 the upper provides a transposition, so the lower must have fewer than three sites, but its cardinality is a positive multiple of 2^(v−1). This forces v=2 and exactly two lower sites. In that exceptional case t=0 leaves no fixed site, t=1 leaves exactly two, and t≥2 is trivial. For mixed maximum v=1, only t=0 can fail and it fails iff there are at least three fixed sites. With homogeneous buckets any t below the common valuation has no fixed sites, making an odd-sized invariant set impossible. A direct subset-sum replay agreed on all 43,808 cycle partitions of orders 5 through 32.
+
+Archive comparisons: [residual support after a marked lift](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L26448-L26456), [finite parity profile versus unbounded proof](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L51008-L51016), and [loss of a mixed mark under a valuation-only read](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L72143-L72151). Here valuation **with site multiplicity** is sufficient for this particular signed-orbit test, not for classifying switching tournaments.

@@ -1,0 +1,22 @@
+# Corpus C080 lines 34941–35481: actual mod-3 Moore shear, Smith strata and local branch bank
+
+Source derives diameter-two Moore degree q²+q+1, degrees 2,3,7,57; mod3 Petersen/degree57 shear; mod63 Fibonacci reversal 55 and dyadic reversal 8; signed progression {-1,5,-7}. We extend the marked Moore shear to an actual finite-field rank bound and an exact conditional 3-primary Smith profile. No existence result for degree57.
+
+## General local rank calculation for d≡0 mod3
+Let G be a diameter-two Moore graph of degree d≥3, so n=d²+1, girth5 and A²+A=(d−1)I+J. Over F3 put N=A−I. Then N²=J and N acts as −1 on the all-ones line, while its restriction to the (n−1)-dimensional sum-zero W is square-zero. Thus rk N=1+rk(N|W).
+
+Choose a root o. Its d neighbors form an independent first layer. Every remaining vertex has exactly one parent in that layer; each of the d second-layer branches has d−1 vertices, independent because of triangles. Each vertex has one edge back to its parent and d−1 edges to other branches; there cannot be two in another branch (4-cycle). Thus any two second-layer branches have a perfect matching, with no extra intra-branch edges. This is the physical cover structure, not a scalar spectral constraint.
+
+On root plus first layer, N is the invertible star matrix [[−1,1^T],[1,−I]]; its Schur complement at the root is −1 since d=0 mod3. The first-layer block of its inverse is −I−J. Now select any three second-layer branches. On each branch restrict to the sum-zero subspace of dimension d−2; since branch size d−1 is a unit mod3 these spaces split off the constant lines orthogonally. The three branch-to-first-layer contacts vanish on these zero-sum subspaces, so eliminating the star keeps their form unchanged. Choose coordinates to identify the A-B and A-C matchings with I. The remaining B-C matching is a permutation P with no fixed points (a fixed point creates a directed-free graph triangle among the three vertices). On the three sum-zero branches the matrix is
+ [−I, I, I; I, −I, P; I, P^T, −I].
+Eliminate the first −I block: the remaining matrix is [0,P+I;P^T+I,0]. The kernel of P+I consists of one alternating vector for each even cycle of P, all sum zero; write e(P) for their count. Hence the rank on this branch sector is exactly 3(d−2)−2e(P). The invertible root bank contributes d+1 independently. Since e(P)≤(d−1)/2,
+ rk N≥(d+1)+3(d−2)−(d−1)=3d−4,
+ rk(N|W)≥3d−5.
+At d=3 this gives ≥4, matching the Petersen's exact rank by square-zero on W of dimension9. For hypothetical d=57 it gives rank at least166. This is uniform across every chosen triple of branches; the best actual matching permutation may sharpen it. (The constants in the three branch sectors have zero Schur complement, but the lower bound does not require that fact.)
+
+## Conditional 3-adic Smith profile
+For degree57, the rational eigenvalues on W are 7 and −8, multiplicities 1729 and1520 respectively. On the integral 3-adic sum-zero lattice (n=3250 a unit), N=A−I has eigenvalues 6 and −9. Thus N(N+3I)=54I and v3 det N=1729+2·1520=4769. Every Smith exponent is 0..3, because 54 N^-1 is integral. The Smith exponents of N+3I are 3 minus those of N (reverse sorted), from the product 54I. Their ranks mod3 agree since N+3I≡N. Hence m0=m3=r, where r=rk(N|W mod3). Total dimension and determinant valuation then give
+ (m0,m1,m2,m3)=(r,1729−r,1520−r,r), 166<=r<=1520.
+This is a full profile conditional on one physical rank, and not an inference that all these ranks occur. It also precisely separates the single marked Petersen shear from a degree57 candidate.
+
+Archive lenses: [golden-norm Ferrers carries](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/zeckendorf_ferrers_three_carries_and_golden_norm_fibers_20261208.md), [Petersen Kneser–Cayley chart](https://github.com/eliottcassidy2000/math/commit/744cd2b3cb1065ce3ce29de674b9544f4bff9c17), [mod9 vortex signed carry](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/mod9_vortex_solfeggio_marked_carry_20261208/README.md). The [peer's critical-group fixed split](https://github.com/eliottcassidy2000/each-problem/commit/77ef7e2ba7fe99e7848988df825ac10cbc813588) identifies a different prime-primary constraint; [Petersen–Golay fault law](https://github.com/eliottcassidy2000/each-problem/commit/9cb05bf509030ab139b087a883e56dd3023c8dd9) similarly needs actual named supports. Next: can several triples of branches be combined without double-counting the first rank bank? No proof of Moore57, Pollock or Collatz follows.

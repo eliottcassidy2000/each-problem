@@ -1,0 +1,7 @@
+# Exact large-shift consecutive block maximum (mac-mini S43)
+
+Source https://github.com/eliottcassidy2000/math/commit/b1d3070ef0158b8a99bbc669a8172583bb938a85. For S=[m,m+L] with m,L positive integers, M>=m/(2m+L) at t=1/(2m+L), since phases run from h=m/(2m+L) to 1−h. In particular every shift m>=2 has M>=2/(L+4): for n−1 speeds take L=n−2, giving 2/(n+2)>1/n for n>2.
+
+When 2m>=L this lower bound is EXACT. Suppose all phases have clearance h'>m/(2m+L)>=1/4. By reflection restrict t<=1/2. The phases lie in one real interval of length 1−2h'<1/2. Consecutive phases differ by t or t−1, and the latter has magnitude>=1/2, impossible. Thus no wrap occurs across the L consecutive steps, so Lt<=1−2h'. The first phase is a residue of mt, and one has mt<=m(1−2h')/L<h' (the last inequality rearranges h'>m/(2m+L)). Since mt<h'<1/2, that phase cannot be safe, contradiction. Consequently the entire high-shift regime is exactly the simple rational ladder tending to 1/2, not merely a numerical tendency.
+
+This proves a broad nonextremal family at every height; small m also have the displayed sufficient lower bound. It supplies an exact physical renormalization step independent of projective-plane or modular genus. Compare actual all-level Farey sweep https://github.com/eliottcassidy2000/each-problem/commit/1206ac029d9fff0301fea6cfb23ba94a2b285963. Arbitrary spread banks and mixtures are not covered by the interval no-wrap argument.

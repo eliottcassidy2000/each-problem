@@ -1703,9 +1703,20 @@
       "path": "research/shannon/C099-ternary-tree-switch-bound-and-six-exponentials-20261229.md",
       "finding": "Exact Pell-type outer switch minimum, bounded-run scarcity, unconditional at-most-two Ramanujan ties.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 19,
+      "range": [
+        6670,
+        7107
+      ],
+      "commit": "37e46e31f5bc72ab862a5755b60c3126da804b4a",
+      "path": "research/shannon/C019-plaquette-topological-error-distance-20261229.md",
+      "finding": "Exact open/cylinder/torus 2→3→5 error distance, one-bit sidecar, partial trusted-read optimum.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 19
+  "next_chunk": 33
 }

@@ -1,0 +1,9 @@
+# Forced-pair price saturation for nine or more highs per 48
+
+The [eight-high replay](https://github.com/eliottcassidy2000/each-problem/commit/6b6218b198991a3b325ed14147396685cac5d08a) establishes its own bound; this note does not claim the next physical replay succeeded. It gives the correct conversion if nine or more are certified. Let t be a lower bound on the high fraction, let s=(1/3)2^(−10^−9), and G(t)=(5/8)(2^(t/2)−1)/ln 2. Ignoring additional marked strips, the [forced predecessor-pair bound](https://github.com/eliottcassidy2000/each-problem/commit/37d8e438573c20a1636019239ede74323b24d2c4) gives at least
+F(t)=G(min(t,t_*))+s·max(0,t−t_*)−10^−8,
+where t_*=2 log₂(16s/5)=0.18621880678… . Thus the next rung 9/48=0.1875 lies just above the change of regime. Do not simply extrapolate G(9/48).
+
+Proof: if p is the paired-endpoint fraction, the original lower bound is s(t−2p)_++G(2p)−10^−8. For p>=t/2 the second term increases and the first vanishes. For p<=t/2 the derivative is 2(G'(2p)−s). It changes sign exactly at 2p=t_* because G'(x)=(5/16)2^(x/2). Minimization gives the claimed formula. This is a relaxation; quotas on actual endpoint phases or locations can only improve it.
+
+With the same reciprocal and unpenalized-mean constants, the conditional cap at nine highs is μ<1.219794 M. For a short rational check choose the dual slope s: every single pays s, every pair pays at least 2s minus the nonnegative cheap-phase surplus, so one may use any rational lower approximation to G(t_*)−s t_* by evaluating the surplus integral on its explicit interval. Equivalently substitute ln2 brackets and monotone logarithm bounds for t_* in F. The formula similarly gives conditional caps 1.206975 M and 1.194156 M at ten and eleven highs respectively. No new descent seeds were tested.

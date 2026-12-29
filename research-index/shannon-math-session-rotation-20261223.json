@@ -3536,10 +3536,18 @@
       "output": "tournaments/shannon-S441-cubic-time-seven-eight-cycles.md",
       "commit": "5d41ae785a864f4b5f32140e26706f8224d18c13",
       "proof": "Exact cubic-time matrix-power counts of directed 7 and 8 cycles with marked overlap corrections; 1396 independent boards."
+    },
+    {
+      "index": 134,
+      "raw_index": 135,
+      "id": "kind-pasteur:2026-03-08:s40",
+      "output": "tournaments/shannon-S442-hereditary-topology-odd-counterexample-family.md",
+      "commit": "f7f14fd2c24599fc0a6be46fcac8bc8d1106d005",
+      "proof": "Integral robust odd-degree hereditary counterexample family and full deletion polynomial, complete unit-pivot base certificates."
     }
   ],
-  "next_index": 134,
-  "next_id": "kind-pasteur:2026-03-08:s40",
+  "next_index": 135,
+  "next_id": "kind-pasteur:2026-03-08:s41",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3568,6 +3576,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 135,
+  "raw_next_index": 136,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

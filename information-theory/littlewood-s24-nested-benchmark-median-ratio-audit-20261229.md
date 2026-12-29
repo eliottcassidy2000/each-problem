@@ -1,0 +1,19 @@
+# S24: nested sample consistency and recovery of an omitted ratio
+
+Sources: [S23](https://github.com/eliottcassidy2000/math/commit/bba3b4e582717d6d76768376fcddd87bcb56ddbb) (21 screenshots) and [S24](https://github.com/eliottcassidy2000/math/commit/de29034b0368d3120089b9e8d7f06d61293d91ca) (24). S24 reports 11 real + 10 synthetic + 3 web downloads; TIC/PNG wins 21/24, mean ratio .856; known losses 1.78,1.29 on two new web samples and 1.02 on one old real sample. S23 reported 20/21, mean .785. The following is conditional on identical old samples, codec parameters, ranking definitions, and unweighted mean of the same per-image ratios.
+
+## Missing observation and margin audit
+
+The unknown third new ratio r satisfies r=24*.856-21*.785-1.78-1.29=.989 if printed decimals are treated as exact. With nearest rounding to three decimals on each mean and two on the ratios, absolute error is at most (24+21)*.0005+2*.005=.0325. Thus r lies in [.9565,1.0215]. If the strict win counts are accurate, exactly one of the three new samples is a win, and the two explicitly losing samples leave r<1. Hence the conditional sharper interval [.9565,1). Endpoints may be open according to rounding convention. The original omitted ratio is not observed; this is a consistency constraint only.
+
+On nested samples, the difference of winner margin vectors must itself be feasible on the increment. Conversely if each disjoint block's margins satisfy the [strict reference winner law](https://github.com/eliottcassidy2000/each-problem/commit/e269d3b43bdaa5966020b2b5f41e4cd2be1f51be), concatenate their witness orders to attain the cumulative margins. For an arbitrary chain of nested samples this is necessary and sufficient: test each increment.
+
+Old global winners (TIC,WebP,JXL,PNG)=(1,15,5,0), new=(1,17,6,0). Old pairwise TIC wins against (PNG,WebP,JXL)=(20,0,1), new=(21,1,1). Keeping all global and other pairwise counts fixed, the old WebP-pair count has a *unique possible correction*: old TIC overall win forces old pair count >=1, while nesting and new count 1 force <=1. Replacing it by 1 makes both old and incremental strict margins feasible, with increment winner counts (0,2,1,0) and pairwise (1,0,0). This does not establish that this was the historical error; S23 may instead have ties or changed definitions. S24 also says at its end both competitors beat TIC on 100% of screenshots, in tension with the table's 1/24 TIC pairwise wins against each. The unique overall TIC win would account for both pair wins if strict.
+
+## General linear rounding fence
+
+For cumulative samples n and n+h with rounded means a,b and h-1 observed new values x_j, the last new value is (n+h)b-na-sum x_j, with interval radius (n+h)epsilon_b+n epsilon_a+sum_j epsilon_j. The width amplification is proportional to sample size even with a single missing observation. For several missing values, the same sum constraint intersects their feasible range (or win/loss sign cells); without additional named data, one cannot recover individual values.
+
+Three archive lenses: [signed polygonal drift](https://github.com/eliottcassidy2000/math/blob/97f7fb63b999a5cd5005699ff9879ece7eede39f/01-canon/theorems/THM-742-exact-fiber-second-order-drift-sharpening.md), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), [literal contact constraints](https://github.com/eliottcassidy2000/each-problem/commit/f69b29fd6c8748f921d237f79e42e3cbb289e886). The [score-shadow supplementary code](https://github.com/eliottcassidy2000/each-problem/commit/f221cd560aafcf8dba6e6f45498578277fb31024) similarly separates an approximate projected value from exact named restoration.
+
+No current codec recommendation, no image data redistribution, and no new empirical benchmark.

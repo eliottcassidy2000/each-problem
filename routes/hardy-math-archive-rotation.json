@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 353,
+  "next_index": 354,
   "completed": [
     {
       "index": 5227,
@@ -3243,6 +3243,12 @@
       "id": "S81",
       "commit": "8935fba9e24085ac6214b6b4967bc0f1bc897029",
       "path": "research-index/hardy-transfer-0539-S81-mixed-operad-petersen-dissections.md"
+    },
+    {
+      "index": 353,
+      "id": "S82",
+      "commit": "59b7228ebd7ccff76b754c2feb86d08d649d38b0",
+      "path": "graph-structures/hardy-transfer-0540-S82-cubic-surface-binary-clebsch-petersen.md"
     }
   ],
   "initial_manifest": {

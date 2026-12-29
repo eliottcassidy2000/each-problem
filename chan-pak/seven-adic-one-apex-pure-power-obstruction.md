@@ -1,0 +1,3 @@
+# No pure seven-power term on the one-apex seven-adic ladder
+
+The [explicit one-apex family](https://github.com/eliottcassidy2000/each-problem/commit/10e33379b36e568cbc5500b20706637eaaa162d3) realizes H_s=3(34·8^s−13), s>=0. Thus H_s is never a pure power of 7 because of the unavoidable factor 3. Even after removing that factor, 34·8^s−13 is never a power of 7. For s=0 it equals 21, not a pure power of 7. For s>=1 the expression is 3 modulo 8, whereas all powers of 7 are 1 or 7 modulo 8. This is a physical prime-factor obstruction for this ladder, not for two-apex constructions or the general Chan–Pak problem. In particular unbounded seven-adic valuation and genuine strong realizability do not by themselves construct a single pure seven-power output.

@@ -1907,7 +1907,16 @@
         "strong component decomposition",
         "Fano and Moore caveats"
       ]
+    },
+    {
+      "id": "T29.1",
+      "commit": "13fc012a1c1216d85b523aa2cfd13302ca406225",
+      "topics": [
+        "affine triple orbits",
+        "Berggren branch escape",
+        "Moore address caveat"
+      ]
     }
   ],
-  "next": "T29.1"
+  "next": "T30.2"
 }

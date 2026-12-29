@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 345,
+  "next_index": 346,
   "completed": [
     {
       "index": 5227,
@@ -3195,6 +3195,12 @@
       "id": "opus:2026-03-14:S73",
       "commit": "3ff341fc499297e3afef3536468776497e94a55b",
       "path": "recurrences/hardy-archive-00344-s73-lucas-jacobsthal-pell-bridge.md"
+    },
+    {
+      "index": 345,
+      "id": "opus:2026-03-14:S74",
+      "commit": "f5e52f58e0b129089412c9b83fa5c96fcfca327e",
+      "path": "tournaments/hardy-archive-00345-s74-minimum-triangle-backbone.md"
     }
   ],
   "initial_manifest": {

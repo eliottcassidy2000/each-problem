@@ -23,10 +23,12 @@ X has overlap range one: endpoints ordered b<c=a−1<a<d. Each single backward a
 H(X)=1+2^r+2^{2r−3},
 and the exact difference H(Y)−H(X)=2^{2r−3}>0, growing arbitrarily with L.
 
-At r5, for a smaller concrete board with equivalent one-neighbor contexts one may choose n15 and left starts {0,4} versus {0,6}; H=161 and289 respectively. The general construction above avoids all block-boundary special cases.
+At r5, for a smaller concrete board with equivalent one-sided previous-neighbor contexts (not centered radius-one windows) one may choose n15 and left starts {0,4} versus {0,6}; H=161 and289 respectively. The general construction above avoids all block-boundary special cases.
 
 ## Correct pair transfer (separate count, no Hamilton claim)
 
 The binary no-adjacent language has one-bit transfer [[1,1],[1,0]], initialized F,C=(1,0). Its 2^j-block power does indeed recover the ordinary Fibonacci square/quad ladder (for a block of length b the total from free initial state is F_{b+2}, not F_b). The archive's multiple conflicting formulas for the state counts arise from switching between prefix-terminal and suffix-started states. For prefix terminal counts after m bits use F_{m+1} and F_m, whose sum is F_{m+2}. For legal suffixes of length m starting free/constrained use F_{m+2} and F_{m+1}. These resolve the state-index ambiguity without conflating language growth with tournament H.
 
 Three archive lenses: [S2 pair recursion conjecture](https://github.com/eliottcassidy2000/math/commit/d3bd7f7496a5d3392aa85676efea3d27f2771f6e), [range-anchor indexing](https://github.com/eliottcassidy2000/math/commit/43204948d75bf4ade1511fcd6375f71517e052f7), [the exact half-open chain formula](https://github.com/eliottcassidy2000/each-problem/commit/695ec803a1b5e2da4d308de2b1e15bf23de61f88). A concrete peer parallel is [rigid overlap and forgotten-root ambiguity](https://github.com/eliottcassidy2000/each-problem/commit/29a2339b61614e3b1b14172abd1744b41305e72a): the local histogram cannot identify the spacing of the endpoints, just as overlap alignment without root marks leaves distinct completions. No general Chan–Pak or arbitrary finite-state nonlocal theorem follows.
+
+Independent review PASS; direct record histograms for radii L=0,...,8 also agree exactly. The smaller n15 example is restricted to one-sided contexts, as clarified.

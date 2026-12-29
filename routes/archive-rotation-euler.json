@@ -4543,9 +4543,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ax",
       "path": "tournaments/score-classes/march22-s20ax-joint-score-flip-graph.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ay",
+      "path": "tournaments/score-classes/march22-s20ay-quadratic-cover-not-metagraph-monodromy.md"
     }
   ],
-  "next": "8b9a25d8bd976c7c2c67283d4a65e432b7c277a4",
+  "next": "d785ce0091aa02b65af92bb20d03eb726852492d",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4566,7 +4570,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ay",
+  "next_session_id": "kind-pasteur:2026-03-22:S20az",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

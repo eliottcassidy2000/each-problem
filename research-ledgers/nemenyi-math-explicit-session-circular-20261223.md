@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **887 = opus:2026-03-22:S157**, completed **1289/5432**.
+The audit recovery is complete. Current next index **890 = opus:2026-03-22:S160**, completed **1292/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1722,3 +1722,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1287 | 884 | opus:2026-03-22:S154 | [OCR prime provenance at order six](../tournament-hamilton-paths/nemenyi-transfer-1287-s154.md) — 349a899282276cb10764016e789e69c242357a2a |
 | 1288 | 885 | opus:2026-03-22:S155 | [Order seven OCR replay and the variance-only prime 131](../tournament-hamilton-paths/nemenyi-transfer-1288-s155.md) — 8f25c0e57433aff467bb017baf51098da0518e83 |
 | 1289 | 886 | opus:2026-03-22:S156 | [Cycle-polynomial susceptibility fails monotonicity](../tournament-hamilton-paths/nemenyi-transfer-1289-s156.md) — 12e740744b3b68a1b2f70bf71cfd0927e8a1e8b5 |
+| 1290 | 887 | opus:2026-03-22:S157 | [Exact all-order affine score regression from the Walsh wedge](../tournament-hamilton-paths/nemenyi-transfer-1290-s157.md) — 38095a2d096aba6bf861205d92d4068a7a50e0a6 |
+| 1291 | 888 | opus:2026-03-22:S158 | [Named angle Gram reconstruction is robust up to converse](../tournament-metagraph/nemenyi-transfer-1291-s158.md) — 19a87006bcfe3c377a0e921df5db7c43f36b3562 |
+| 1292 | 889 | opus:2026-03-22:S159 | [The H=3 cubical sublevel kills transitive braid loops](../tournament-metagraph/nemenyi-transfer-1292-s159.md) — 396b883ca83adffd9233cdb5f14649317bc373cb |

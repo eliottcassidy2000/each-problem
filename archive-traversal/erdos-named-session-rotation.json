@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2619,
-  "next_id": "klein:2026-06-30:S41",
+  "next_index": 2620,
+  "next_id": "klein:2026-06-30:S42",
   "completed": [
     {
       "index": 2283,
@@ -5626,6 +5626,34 @@
           "repo": "translations",
           "path": "research/erdos-02618-dense-core-farey-window-intersection.md",
           "commit": "20f28cddc5ab54b721a5647f043928ed700e98af",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2619,
+      "id": "klein:2026-06-30:S41",
+      "source": "04d37793c3a4d4a43bf703ea1b1d6b4d55edea48",
+      "output": "lonely-runner/erdos-named-02619-klein-s41-crt-rung-inversion-24.md",
+      "commit": "8a62460d4b2897beae762ca1d4ec7e8b8d9652f4",
+      "proof": "CRT clean-rung inverse pairing, exact real binding denominator and overshoot; distinct physical outlier count and exponent-two unit-group divisor-24 cutoff.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02619-crt-rung-inversion.md",
+          "commit": "e496ee82c1aa115ad72337ea37edeca231b14ea4",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02619-divisors-of-24-square-rungs.md",
+          "commit": "ecfa96f545ccd91f9dbd6152edc21c891f560fe4",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02619-nominal-to-physical-rung-crt.md",
+          "commit": "250b60325dab321a66b8cac7f2d6ed1742655782",
           "verified": true
         }
       ]

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 342,
+  "next_index": 343,
   "completed": [
     {
       "index": 5227,
@@ -3177,6 +3177,12 @@
       "id": "opus:2026-03-14:S71t",
       "commit": "225a8234ccc13fc40304f788a92aeb6d395eb53d",
       "path": "tournaments/hardy-archive-00341-s71t-golden-invisible-triangle-toggle.md"
+    },
+    {
+      "index": 342,
+      "id": "opus:2026-03-14:S71u",
+      "commit": "46f294dbb259d37a51de86312b08facc83b7cc1b",
+      "path": "tournaments/hardy-archive-00342-s71u-fibonacci-antipodal-repair.md"
     }
   ],
   "initial_manifest": {

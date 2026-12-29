@@ -10,3 +10,12 @@ Tensor the three periodic minimal resolutions. In its variable of weight w, the 
 At j=15 this is (134,133,133,133,132,133,133,133,133,133,132,133,132), summing to 1727.
 
 If the mod-3 homology is concentrated in positive degree 14, H14 contains this syzygy equivariantly. Indeed the chain groups are projective over the full affine group: positive-degree ones are free by the endpoint theorem; degree zero is induced from the trivial representation of C13, of order prime to 3. This group algebra is self-injective. Split the exact upper tail and use stable uniqueness of a syzygy and Krull–Schmidt, as in the additive proof. The displayed C13-equivariant resolution is minimal over the affine algebra too: its projectives are induced from C13 and the maps have entries in the augmentation ideal of the normal 3-group, which is the radical because the quotient C13 is semisimple. Thus the character vector gives componentwise lower bounds, not just a scalar bound. It is conditional on concentration, not an actual computation of modular Betti numbers or of where torsion first occurs.
+
+## Ordered head and socle, not merely total multiplier weights
+
+The same minimal resolution answers the prime-power analogue of [Shannon's prime-order head and socle calculation](https://github.com/eliottcassidy2000/each-problem/commit/4df66db3b9469e21c42475c2decf9b244077e4e4). Write I for the additive augmentation ideal. The head S15/I S15 is the weight vector b15, since the degree-15 module is its minimal projective cover. The socle {v∈S15:Iv=0} is the full socle of the degree-14 projective: that socle is killed by each matrix entry of the degree-14 differential, which lies in I. Conversely any vector annihilated by I in the syzygy is annihilated by I in its ambient projective. In a regular additive summand the socle has the weight of x_1²x_2²x_3², namely 2(1+3+9)=0 mod 13, so the result is b14 without any twist.
+
+    Head:  (10,12,10,12,9,10,10,11,11,12,9,11,9), total 136.
+    Socle: (12,8,10,8,8,10,10,10,10,8,8,10,8), total 120.
+
+Thus if mod-3 positive homology concentrates at degree 14, its additive coinvariants exceed its additive invariants by exactly 16 in dimension. Any projective summands add equal head/socle weight vectors, so the signed weight difference also survives unchanged. This conditional invariant can be tested without computing the full 1727-dimensional submodule; no actual concentration or torsion computation is claimed.

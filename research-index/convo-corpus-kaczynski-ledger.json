@@ -1405,6 +1405,22 @@
         "Pythagorean 63/64 defect",
         "four exponentials rank-one argument"
       ]
+    },
+    {
+      "chunk": 76,
+      "lines": [
+        30401,
+        30800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/d4591653b64efac711fa6e2bb16112cdddb9490c",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/55eb12ca3e62e70def7332e1a9be4a94871d9ed2",
+      "topics": [
+        "Gauss/Dirichlet exact leading matched curvature Gram",
+        "Legendre prime shells and three norm charts",
+        "Berggren pythagorean ternary tree",
+        "Mersenne second Eulerian digit",
+        "square-sum self-pair split"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -1,0 +1,16 @@
+# The complete Smith group of the prime-square Petersen generalization
+
+The arithmetic notes lines 10851–11200 propose the two-layer Paley graph P_q (odd prime power q≡1 mod4), Paley graph and its complement on separate copies of F_q, with matching spokes. Set h=(q−1)/4. The user already has the tree cardinality q^(q−2)(h+1)^(q−1). There is a stronger exact integral theorem:
+
+**K(P_q) ≅ Z/(h+1) ⊕ (Z/[q(h+1)])^(q−2).**
+
+Proof. Write rail Laplacians A,B. They commute since A+B=qI−J, and AB=qhI−hJ, from the complementary conference eigenvalues (q±sqrt(q))/2 on the common zero-sum space. Equivalently this follows from the supplied A^++B^+=h^(-1)I there. The full integral Laplacian is
+L=[[A+I,−I],[−I,B+I]].
+The off-diagonal block −I is a unit matrix over Z. Swap block columns, eliminate the resulting integral unit pivot by row and column additions, leaving q unit Smith factors and the block (B+I)(A+I)−I=AB+A+B=(h+1)(qI−J). This is an integral equivalence, not just conjugate eigenvalues. The Smith form of complete graph K_q is (1,q,...,q,0) with q−2 occurrences of q; scaling every entry by h+1 scales each nonzero Smith factor. Taking the torsion of the cokernel gives the displayed group. Its order is the known spanning-tree count, and its exponent is q(h+1).
+
+At q=5 we obtain Z/2⊕(Z/10)^3, i.e. binary 2^4 times quinary 5^3, matching the Petersen calculation. At q=9 the group is Z/3⊕(Z/27)^7; **the 9^7 × 3^8 tree cardinality does not split as a product of the corresponding chip-firing groups**, since the actual exponent is 27, not 9. This is a genuine special three-adic seam in the first prime-square example. For q=p², p>3, gcd(q,h+1)=1 and CRT does split the group abstractly as (Z/q)^(q−2)⊕(Z/(h+1))^(q−1); at any power q=3^(2e) the overlap has exactly one extra 3-power, since h+1=(q+3)/4 has valuation 1 for e≥1. Thus K(P_q) has cyclic 3^1 and q−2 cyclic 3^(2e+1) factors on that shore, not a product with separate 3 and q factors. The unit elimination can also be carried out with finite valuations at every prime.
+
+## Multivariate spoke polynomial
+Using the assumed complementary inverse pair A^++B^+=I/h and the anchored selected-spoke determinant, the two disconnected rail tree counts after one compulsory spoke join are each q^((q−3)/2) h^((q−1)/2) (from the nonzero eigenvalue product divided by q). Their product is q^(q−3)h^(q−1). Contract r∈S and add the other k−1 selected spokes: the transfer-resistance Gram is (I+J)/h, determinant k/h^(k−1). Hence coefficient of the exact selected subset S is k q^(q−3)h^(q−k). The entire multiaffine polynomial is q^(q−3)Σ_i w_i Π_{j≠i}(h+w_j). This yields actual selected-spoke law: choose one compulsory spoke uniformly, independently include each of the others with probability 1/(h+1). It extends the q5 proof https://github.com/eliottcassidy2000/each-problem/commit/2e0d09c24d0d0a247e7e56c88e4998372826bf80 . Statistical fiber coordinates do not automatically split the integral critical group, as q9 makes concrete.
+
+This theorem is for the explicitly defined complementary-Paley graph, not a proof of odd-degree Moore graph existence or Hardy's conjecture.

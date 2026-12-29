@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2622,
-  "next_id": "klein:2026-06-30:S44",
+  "next_index": 2623,
+  "next_id": "klein:2026-06-30:S45",
   "completed": [
     {
       "index": 2283,
@@ -5710,6 +5710,34 @@
           "repo": "translations",
           "path": "research/erdos-02621-farey-grid-to-divisor-star.md",
           "commit": "dbd941449f737784685ae5715ab02137008da2d4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2622,
+      "id": "klein:2026-06-30:S44",
+      "source": "dc8340f33440b2c8dff53f2318e21d43b0ec0407",
+      "output": "lonely-runner/erdos-named-02622-klein-s44-infinite-nondense-equality-family.md",
+      "commit": "bacacf41133e4292381592675858ceb91b8d3179",
+      "proof": "Infinite nondense covering family n≡3 mod6, exact M=n/Φ6, two maximizing times via named inverse residue; corrected CRT capacity; 46,287 exact counts and 193 rational interval clips.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02622-named-inverse-residue-and-redundant-port.md",
+          "commit": "ee442c6430efa62b44e19485630a8d6f65fa2ac6",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02622-six-divisibility-inverse-port.md",
+          "commit": "1bfa3f8aa80ace5c68ad6d3c7725acc554302afb",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02622-radius-replacement-to-unit-inverse.md",
+          "commit": "4898fd8a47e4dcb529691215c04854d6aabac067",
           "verified": true
         }
       ]

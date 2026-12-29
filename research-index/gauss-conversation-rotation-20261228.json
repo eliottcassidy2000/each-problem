@@ -1877,7 +1877,17 @@
         "totient",
         "Moore quotient caveat"
       ]
+    },
+    {
+      "id": "T36.3",
+      "commit": "255ea5577b0a458a515a8841eb78b0c1e74c86b2",
+      "topics": [
+        "duration entropy",
+        "hidden route entropy",
+        "conditional information",
+        "renewal reward"
+      ]
     }
   ],
-  "next": "T36.3"
+  "next": "T17.4"
 }

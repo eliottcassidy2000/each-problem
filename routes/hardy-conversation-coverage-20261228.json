@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 41,
+  "next_chunk": 42,
   "completed": [
     {
       "chunk": 66,
@@ -647,6 +647,15 @@
       ],
       "commit": "39ae0ce73741f828473811f11feec2ad1c419eee",
       "topic": "full binary two-adic quadratic shift versus opposite ordinary integer escape"
+    },
+    {
+      "chunk": 41,
+      "lines": [
+        20001,
+        20500
+      ],
+      "commit": "b85f64952b41a7a856314c893b183223c41376e6",
+      "topic": "sharp fixed-triple threshold for simultaneous triality-involution repair and scaled Petersen frontier"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

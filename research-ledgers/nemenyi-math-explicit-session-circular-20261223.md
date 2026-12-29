@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **632 = opus:2026-03-19:S92a**, completed **1034/5432**.
+The audit recovery is complete. Current next index **635 = opus:2026-03-19:S92d**, completed **1037/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1464,3 +1464,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1032 | 629 | opus:2026-03-17:S91m | [Sharp quantization error and certified hot-token exit](../statistics/nemenyi-s91m-quantized-softmax-certified-hot-head-20261229.md) — 00db8129469e581e315d50020ae7f7205ea1b6c8 |
 | 1033 | 630 | opus:2026-03-17:S91n | [All-depth binary filter for A000568](../tournaments/nemenyi-s91n-a000568-low-bit-finite-partition-bank-20261229.md) — a15f9182fb703888d67cb4f4c959dea84ddc7efb |
 | 1034 | 631 | opus:2026-03-19:S92 | [A sharp circulation budget for the streaming cycle sieve](../graph-theory/nemenyi-s92-circulation-detector-sharp-flow-budget-20261229.md) — add66a88fbf764628d01c2fb191a5b7594386c9d |
+| 1035 | 632 | opus:2026-03-19:S92a | [Exact third normalized A000568 bit yields Cassidy's triple register](../tournaments/nemenyi-s92a-a000568-third-bit-cassidy-angle-20261229.md) — a1e2e413f74cb74340cceebb05d92c44c4d4c41f |
+| 1036 | 633 | opus:2026-03-19:S92b | [Five-site degree-marginal collision for cycle detection](../graph-theory/nemenyi-s92b-degree-marginal-minimal-cycle-collision-20261229.md) — d5b66e83bd87bc9255e566574cc80fa1f24bf80a |
+| 1037 | 634 | opus:2026-03-19:S92c | [Quadratic streaming memory bound for exact cycle detection](../graph-theory/nemenyi-s92c-streaming-cycle-space-lower-bound-20261229.md) — e7c3c8581c7e4b00ce255fe80b0d55d0e29fcd29 |

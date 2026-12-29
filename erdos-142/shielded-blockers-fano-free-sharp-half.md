@@ -1,0 +1,21 @@
+# Shielded literal blockers are Fano-free, but one half is sharp
+
+Follow-up to the [actual-maximum rainbow bound](https://github.com/eliottcassidy2000/each-problem/commit/3ff8a60e82b1f828a82bf57a95b80d96a16b20d7). The result here is about prescribed local boards, not their occurrence in actual maxima.
+
+Translate the center to zero. Let C be AP-free in [-L,L], and B be AP-free outside (-42L,42L), with L>0. Form the hypergraph of triples {x,u,v} with x in C, u,v in B forming a literal three-term AP. If the old-pair graph is bipartite, use its two shores for the two old parts. No truncated Fano plane occurs, even before making a bipartite cut.
+
+Indeed a truncated Fano plane would give an old four-cycle with successive labels x,y,x,y, x != y. A step at x maps z to x+r(z-x), with r in {-1,2,1/2}. Write the successive factors r1,r2,r3,r4. The resulting map, in the coordinate z-x, is multiplication by P=product ri followed by translation S(y-x), where S=r4 r3(1-r2)+(1-r4). Here |S|<=10. If P!=1, then |1-P|>=1/2 (P is a signed power of two). Closing the cycle would force |z-x|<=20|y-x|<=40L, whereas the shield gives |z-x|>=41L. If P=1, closure requires S=0, or r3(1-r2)=1-1/r4. The left possibilities, grouped by r2, are {-2,4,1}, {1,-2,-1/2}, {-1/2,1,1/4}. None is in the right set {2,1/2,-1}. Thus no such cycle closes.
+
+Nevertheless for any m>=1 and any shield width there is a board with |C|=2m, transversal number τ=2m and matching number ν=m. Choose C to be 2m distinct positive powers of three and pair them into x_i,y_i. For the ith pair choose independent large integer A_i, and place the four old sites
+```
+u=A_i, u'=A_i+2(x_i-y_i), v=2x_i-A_i, v'=2y_i-A_i.
+```
+The four cross-sign midpoints are x_i,y_i,2x_i-y_i,x_i respectively on uv,uv',u'v,u'v'. The third midpoint is not in C by AP-freeness. For large A_i these are all possible completions in C within this block. The result is a loose three-cycle: {x_i,u,v}, {y_i,u,v'}, {x_i,u',v'}. These three edges intersect pairwise, have no common vertex and are covered by the two candidate sites. Old positive and negative sites give the bipartition without deleting anything.
+
+To make the gadgets independent, exclude the finitely many affine equations in the A_i representing collisions, cross-gadget blockers or old-only APs. Cross-gadget blockers have a nonzero coefficient from an endpoint's independent parameter. For a triple spanning several gadgets at least one index occurs just once, likewise giving a nonzero coefficient. An intra-gadget old AP could hold identically only if its three slopes all agree (they are ±1), and each slope occurs only twice. Thus every exclusion is a proper affine hyperplane, and sufficiently large integers outside the finite union exist, e.g. by taking A_i=t^i and avoiding finitely many roots. Two new points cannot block against one old site in a shield of width >3L. Translation places the resulting finite construction in a positive interval if desired.
+
+Exact three-gadget example: C=(1,3,9,27,81,243), L=243, and the four-site gadgets are (10306,10302,-10304,-10300), (10307,10271,-10289,-10253), (10693,10369,-10531,-10207). Tested both AP-free sets and all three completion formulas for all old pairs; there are exactly nine edges.
+
+So even complete local candidate-cover saturation (τ=|C|), a clean bipartition, AP-freeness on both sides and Fano exclusion do not improve the coefficient 1/2. A better bound on actual extremizers needs additional information, such as an obstruction to packing many loose three-cycles after conditioning on actual maximality. Neither signed power mean follows.
+
+Archive links: [dissociated versus near-AP branch](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L21401-L21406), [multifar contraction](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L42900-L42905), [named cover witnesses](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L50410-L50415). Compare the peer's [physical exchange ladder](https://github.com/eliottcassidy2000/each-problem/commit/98d1a998cd5a01057982227ecd3e13d417083fab): a one-label path description does not rule out a multi-label loose cycle.

@@ -1119,9 +1119,20 @@
       "path": "fibonacci/shannon-convo-018-golden-dyadic-orbit-and-valuation-loss.md",
       "finding": "Complete primitive dyadic Fibonacci orbit classification by signed norm and one mod-4 bit; exact shared valuation loss min(j,k−j−2); 349488 checks.",
       "status": "proved finite orbit theorem, not dynamical convergence"
+    },
+    {
+      "chunk": 35,
+      "range": [
+        13791,
+        14340
+      ],
+      "commit": "2c6af3f2ce3d838ed5172fcd6a9f5b18535a12f6",
+      "path": "moore-graphs/shannon-convo-035-degree57-critical-smith-one-parameter.md",
+      "finding": "Conditional Moore57 critical Smith formula selects second Ducey alternative via 5-adic eigenlattice gluing and maximal cyclic boundary split; physical branch rank >=194; independent review requested.",
+      "status": "proved conditional derivation, pending independent review; existence open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 35
+  "next_chunk": 2
 }

@@ -1351,9 +1351,20 @@
       "path": "number-theory/shannon-C090-triangular-factorial-wilson-sieve-10million.md",
       "finding": "Exact Wilson-offset quadratic nonresidue certificate excludes all triangular factorials other than 1,6,120 for 1≤n≤10,000,000.",
       "status": "proved finite theorem; global problem open"
+    },
+    {
+      "chunk": 102,
+      "range": [
+        44635,
+        45076
+      ],
+      "commit": "13cb6af4c5e602dee84c249b3df5d29c76664196",
+      "path": "geometry/shannon-C102-farey-switching-chambers.md",
+      "finding": "Exact Farey chamber bijection with labeled cyclic switching classes, adjacent comparison read and full triangle-tear law.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 102
+  "next_chunk": 3
 }

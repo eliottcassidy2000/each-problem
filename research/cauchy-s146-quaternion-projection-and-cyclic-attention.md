@@ -22,9 +22,9 @@ Conjugation on Hom_R(V,W) descends from the quaternion unit group {±1,±i,±j,�
 
 ## Root connections and scope
 
-- [Octonion observer budget and named action](https://github.com/eliottcassidy2000/each-problem/commit/ac560a82c7dc0ac2a60ad97e640237f48328291b): use the same named symmetry when averaging; no analogous nonassociative module claim is made.
+- [Octonion observer budget and named action](https://github.com/eliottcassidy2000/each-problem/commit/f6d2e68c3dc836fb93aeac20d47ef46acd7239e4): use the same named symmetry when averaging; no analogous nonassociative module claim is made.
 - [Marked halves](https://github.com/eliottcassidy2000/abstract-structures/tree/main/concepts/marked-binary-matrix-halves): separate component-major packing from semantic Q/K/V split.
-- [Signed quaternion/observer archive](https://github.com/eliottcassidy2000/math/commit/63f7b9f03cc32885d49cfff0aed862e87d9ce611): a marked physical norm is different from a comparison sign.
+- [Radius versus marked pair distances](https://github.com/eliottcassidy2000/math/commit/63f7b9f03cc32885d49cfff0aed862e87d9ce611): a marked physical norm is different from a comparison sign.
 - Compare [peer's quotient flip eigenfunction](https://github.com/eliottcassidy2000/each-problem/commit/959c1e07e158fc99ab8dabfb6bc3b5a09b52f87f): a concrete surviving signed symmetry type rather than a generic parity category.
 
 Exact on the stated real/quaternion arrays and toy token configuration; no trained transformer performance prediction, no implication for nonassociative algebra, no claim about Chan–Pak.

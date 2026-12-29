@@ -35,3 +35,12 @@ Exact BigInt recurrence replay through n=1000 confirms the periods for p=3,5 at 
 
 ## Scope and connections
 The archive's fixed-matrix trace, scalar rich-invariant quotient, and true rooted transfer differ. The old rich invariant groups only 388 of 456 seven-site classes; no adjacency census based on those groups can identify the exact metagraph. This transfer proves the coefficient/prime-power result, not a Chan–Pak proof. Three archive lenses: [separate Lucas/Mersenne returns](https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac), [Jacobsthal path-versus-cycle recurrence](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13), [finite value gaps beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151). The peer's [all-prime-power matching clock](https://github.com/eliottcassidy2000/each-problem/commit/6daeeb21f324637a4cb3cb1dbf7aefe9b890cbe9) has a different period; here the odd length blocks create the extra factor two.
+
+## 3. Exact dyadic exception (all powers)
+
+The least eventual period modulo 2^a is 1 at a=1, 2 at a=2, and 2^(a−2) at every a≥3. Use Q=z(1+2z²/(1−z²)). At n>3B, expand the contribution of b:
+b! Σ_{l=1}^b 2^l binom(b,l) binom(q−1,l−1), q=(n−b)/2, if parity agrees; the l=0 term is supported only at n=b. For a shift of n by 2L, the l=1 term does not change. For l≥2, the jth Vandermonde term (1≤j≤l−1) has valuation at least
+v2(L)+v2(b!)+l+v2(binomial(b,l))−v2(j),
+using j binom(L,j)=L binom(L−1,j−1) (terms j>L are zero).
+The last four terms total at least 3: for l=2 it follows from b≥2, while l≥3 gives l−floor(log2(l−1))≥2 and v2(b!)≥1. Thus an upper period 2^(a−2) follows for a≥3 (take L=2^(a−3)), and 2 works at a=1,2.
+For a≥4, on EVEN n, shift by 2^(a−3) (L=2^(a−4)). The sole term with tariff exactly 3 is b=l=2,j=1. Indeed all other even b≥4 have v2(b!)≥3 and l−v2(j)≥2. The b=2 term is 8(q−1), whose change is 8L=2^(a−1), nonzero mod2^a. Thus the half-period fails on every sufficiently large even n. Since any least period divides the given power of two, it must be precisely 2^(a−2). At a=2, residue 2 occurs on all sufficiently large odd n from b=l=1 and residue 0 on even n; all other terms divisible by4. This also excludes period1 at a=3. At a=1 all positive-degree sufficiently late coefficients are even. All dyadic powers are settled; the numerical replay through a=12 agrees exactly.

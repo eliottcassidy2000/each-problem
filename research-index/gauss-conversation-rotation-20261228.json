@@ -2073,7 +2073,20 @@
         "cycle versus unbounded orbit",
         "Chan–Pak parent address"
       ]
+    },
+    {
+      "id": "T08.3",
+      "commit": "1206fc48aecb5ca38ee2bea9327da2599121026b",
+      "topics": [
+        "logarithmic winding",
+        "prime geometry",
+        "circle versus surface",
+        "robust prime clock reconstruction",
+        "bounded-height precision",
+        "three families as abstract channels",
+        "tetrahedron read price"
+      ]
     }
   ],
-  "next": "T08.3"
+  "next": "T13.6"
 }

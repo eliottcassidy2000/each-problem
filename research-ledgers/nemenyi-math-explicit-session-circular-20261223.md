@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **791 = kind-pasteur:2026-03-22:S20ab**, completed **1193/5432**.
+The audit recovery is complete. Current next index **794 = kind-pasteur:2026-03-22:S20ae**, completed **1196/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1623,3 +1623,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1191 | 788 | opus:2026-03-21:S153 | [Exact prime-power Smith tariff for geometric fugacity sampling](../tournament-structure/nemenyi-1191-fugacity-vandermonde-smith.md) — b7565c8d40154c83d9deb83e044936da47c1c113 |
 | 1192 | 789 | kind-pasteur:2026-03-22:S20 | [Tournament adjacency has fixed raw Cartan energies; centering exposes the score defect](../tournament-structure/nemenyi-1192-cartan-energy-score.md) — ed8fe43d8f6bb4ad81fd3e0123c685c52f2169a0 |
 | 1193 | 790 | kind-pasteur:2026-03-22:S20aa | [All Hamming-shell Hamilton sums are exactly the backward-adjacency polynomial](../tournament-structure/nemenyi-1193-hamming-shell-hamilton-read.md) — a2d64f6c283d50bc36caaed65c2bf257914e78de |
+| 1194 | 791 | kind-pasteur:2026-03-22:S20ab | [The exact Shannon label-versus-class crossover is between orders nine and ten](../tournament-structure/nemenyi-1194-unlabeling-entropy-crossover.md) — 3db7b39edd23b695bc86038f6be7cba85623628c |
+| 1195 | 792 | kind-pasteur:2026-03-22:S20ac | [Every tournament has a uniformly strong majority realization with at most twice as many voters](../tournament-structure/nemenyi-1195-majority-star-realization.md) — a5796826117c7dc14024a812905501175e16a6a6 |
+| 1196 | 793 | kind-pasteur:2026-03-22:S20ad | [Undirected Hamilton OCR tends to one already from edge count, despite nonvanishing relative variance](../tournament-structure/nemenyi-1196-graph-hamilton-edge-count-asymptotic.md) — d7373a54a1bde9b608f5d8a6555632f60f92cfa7 |

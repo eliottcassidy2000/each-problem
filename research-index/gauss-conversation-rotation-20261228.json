@@ -2305,7 +2305,18 @@
         "Zeckendorf",
         "synthetic arithmetic cohomology"
       ]
+    },
+    {
+      "id": "T11.3",
+      "commit": "578fa58f96c1e8e0788479113f95c7f36eb76974",
+      "topics": [
+        "Gilbreath XOR sign correction",
+        "cubic floor Ferrers reciprocity",
+        "Burnside frame involutions",
+        "F=U+S divisor Fano plane",
+        "Petersen rooted tree product S4 obstruction"
+      ]
     }
   ],
-  "next": "T11.3"
+  "next": "T27.2"
 }

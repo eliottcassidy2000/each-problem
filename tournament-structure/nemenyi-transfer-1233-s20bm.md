@@ -1,0 +1,7 @@
+# A local-degree law replaces effective-n round-robin quality
+
+Source [S20bm](https://github.com/eliottcassidy2000/math/commit/ebcf4a319bfd6455af6001f325c793055c83aa6e). A fixed undirected comparison graph G carries independent uniform orientations. An observed arc u→v is neutral under reversal for the multiset of outdegrees iff its endpoint scores differ by one (s_u=s_v+1). This is necessary and sufficient since only the two scores change by −1,+1.
+
+Condition on that arc. The remaining outgoing counts of u and v are independent Bin(d_u−1,1/2), Bin(d_v−1,1/2) even if they share neighbors, since the physical edge variables are distinct. The neutrality probability is therefore
+binom(d_u+d_v−2,d_u−1)/2^(d_u+d_v−2)
+by Vandermonde (equality of the two independent binomials). Averaging this value over all observed edges gives the exact expected neutral-edge fraction, depending on *joint endpoint degrees*, not only number of edges. For the complete graph it reduces to the archived central binomial law. For a graph with m edges on 2m sites, a matching gives neutrality 1 and a star plus isolated vertices gives 2^(1−m). They have identical effective-n and vastly different neutral fraction. This is a counterexample to the proposed universal scalar diagnostic. Degree counts measure local comparison opportunity, not real-rootedness or Hamiltonian count sufficiency. With edge-dependent independent orientation biases, the same proof gives a Poisson-binomial overlap, not the substitution of a fractional vertex count.

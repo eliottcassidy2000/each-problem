@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2693,
-  "next_id": "kind-pasteur:2026-07-01:S1",
+  "next_index": 2694,
+  "next_id": "kind-pasteur:2026-07-01:S2",
   "completed": [
     {
       "index": 2283,
@@ -7704,6 +7704,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02692-gap-packing-to-dedekind-diagonal.md",
           "commit": "29938ca852d0a40b534b9a2275e2eea8f4c427d7",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2693,
+      "id": "kind-pasteur:2026-07-01:S1",
+      "source": "75978475a1e27feecbbbfe5c69320ada92c3a08d",
+      "output": "lonely-runner/erdos-named-02693-kps-s1-three-gap-energy-one-hole-obstruction.md",
+      "commit": "6fe54b54d6665dc020516aecee8b5325dea8fce6",
+      "proof": "Exact three-gap nonorbit ray, constant energy and zero-window defect despite unequal maxima; one-hole energy law and all-even same-gap/full-autocorrelation-histogram affine collision; 1115 exact checks",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/observability/erdos-02693-one-hole-energy-histogram-obstruction.md",
+          "commit": "08e4249db389e5a8c34458c82575b04d4fdba763",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02693-three-gap-six-over-m-squared.md",
+          "commit": "f45551e72ba445c470d3ba4d57bb376ffbc5ee69",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02693-gap-count-to-named-autocorrelation.md",
+          "commit": "25bd7f695de7fe44ad8ac609fa7f698f130e0f2a",
           "verified": true
         }
       ]

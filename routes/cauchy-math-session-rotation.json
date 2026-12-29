@@ -5268,5 +5268,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "ce4bc445bf091913eb9c1f73918a34b34365313e"
+  "next_source": "ce4bc445bf091913eb9c1f73918a34b34365313e",
+  "active_claim": {
+    "id": "opus:2026-03-24:S282",
+    "claimed_at": "2026-12-29T17:59:00.767Z",
+    "run": "backup-1753"
+  }
 }

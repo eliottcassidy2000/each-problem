@@ -1648,9 +1648,20 @@
       "path": "research/shannon/C104-signed-collatz-first-equal-clock-20261229.md",
       "finding": "First physical same-seed signed Collatz equal clock at h5, exact eight cylinders and all-depth compiler.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 86,
+      "range": [
+        37637,
+        38096
+      ],
+      "commit": "d342111ec9c791d75190c6bcbd947a1b0a129f2b",
+      "path": "research/shannon/C086-fermat-collatz-prime-repeat-gate-20261229.md",
+      "finding": "Exact prime order gate across dyadic Fermat norm ladder; 11-term coprimality after stripping 5,13.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 86
+  "next_chunk": 71
 }

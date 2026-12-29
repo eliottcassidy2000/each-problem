@@ -1,0 +1,19 @@
+# Marked strong components determine the factorial Hamilton growth
+
+Fix a nonempty tournament Q. Inflate a specified set G of its vertices by labeled transitive blocks of sizes m_i; other quotient vertices have size one. Suppose all marked sizes are comparable to M, meaning cM<=m_i<=CM for fixed positive c,C. Let CYC be the vertices in nonsingleton strong components of the induced tournament Q[G]. Then
+```
+log H = (sum_{i in CYC} m_i) log M + O_Q,c,C(M).
+```
+In particular the first factorial-scale regime is already the directed triangle of three *growing* marks. Being cyclic in the full quotient but not among the growing marks is not enough; such a block has at most ordinary exponential contribution. The theorem is consistent with the [one-mark matching base](https://github.com/eliottcassidy2000/each-problem/commit/ef2d96b38d6ec6fbb89a381a2eda0429f2fb8a31) and the [any-mark sparsity obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798579713665959).
+
+Compress a Hamilton path to the word of its maximal block runs. Adjacent letters follow Q, and a letter used r_i times contributes exactly r_i! S(m_i,r_i) decorations, all recovered uniquely by specifying the nonempty sets assigned to its labeled runs. There are at most exponentially many quotient words since the alphabet is fixed and word length at most the total order. In each of the gaps between ordinary singleton letters, a word on G can visit an induced singleton strong component at most once: a return would place it on a nontrivial directed closed walk in Q[G]. Thus those singleton-mark terms have bounded r_i and contribute at most exp(O(M)). For other vertices use r_i!S(m_i,r_i)<=m_i^m_i. This is the upper bound.
+
+For the lower bound work first in the subboard of growing blocks. Each nonsingleton induced strong component admits a finite closed directed walk visiting all of its vertices (concatenate internal directed paths, then return to the start). Repeat its cyclic word floor(gamma M) times, for a sufficiently small fixed gamma>0. For every vertex in the component the required number r_i of runs is between two positive constants times M and at most m_i. For a singleton component take its single run. Concatenate these words in the forward order of the components, and insert the remaining ordinary sites by the elementary tournament path insertion lemma. Deleting all ordinary sites recovers the original physical path, so insertion does not lose counts. Since r!S(m,r)>=r!r^(m-r) (assign the first r labels bijectively, then assign the rest freely), each cyclic block contributes log count at least m_i log M-O(M). This proves the formula even for cyclic marks without any individual-gap independence assumption.
+
+There is also an exact formal generating transfer for all block sizes, not only comparable ones. Give each quotient letter i the weight d_i=e^(z_i)-1, let D=diag(d_i), and let A be Q's 0/1 adjacency matrix. The multivariate exponential generating series for Hamilton counts is
+```
+1 + 1^T D (I-A D)^(-1) 1.
+```
+The geometric expansion enumerates directed quotient words; coefficient of z^m times product(m_i!) makes exactly the ordered surjection decorations. Allowing size zero removes the corresponding letter; singleton marks are set by extracting their degree-one terms. The constant 1 counts the empty board. Direct physical subset DP on cyclic triples with equal block sizes 2,3,4 gives 45,2721,421425, respectively.
+
+No dense Chan–Pak conclusion follows. The asymptotic need not hold with the same leading expression for very unbalanced sizes; in that regime the repeat count is constrained by the small blocks on the same closed walks.

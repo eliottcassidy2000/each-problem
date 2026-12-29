@@ -1702,6 +1702,19 @@
         "rooted Petersen 3+4+3",
         "ternary composition profiles"
       ]
+    },
+    {
+      "chunk": 85,
+      "lines": "34001–34400",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/579bae85131969c1a63b879199bec2e1d1512c3e",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/13bc8ef3bbfffd1fcd1ce5ada0bd895f33e978c9",
+      "topics": [
+        "128/125 Collatz packet margin",
+        "digit-sum carries",
+        "dyadic ternary reservoir",
+        "Fano integral colors",
+        "modulus 63"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

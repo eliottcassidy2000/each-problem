@@ -1494,9 +1494,20 @@
       "path": "chan-pak/shannon-convo-C083-degree-gap-all-triangular-contractions.md",
       "finding": "All formal triangle-ladder contractions blocked at m≥3 by the first three exact pack-degree height rungs.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 20,
+      "range": [
+        7108,
+        7658
+      ],
+      "commit": "5ddd2ee1951a2cecdede0170536d7c3f45863f38",
+      "path": "number-theory/shannon-convo-C020-floor-rectangle-primality-defect.md",
+      "finding": "Composite Ferrers rectangle defect gives exact primality criterion and sharp prime-square equality.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 20
+  "next_chunk": 82
 }

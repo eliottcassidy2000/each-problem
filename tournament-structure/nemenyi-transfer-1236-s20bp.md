@@ -1,0 +1,7 @@
+# Exact signed Burnside law for arbitrary reversal palettes
+
+Source [S20bp](https://github.com/eliottcassidy2000/math/commit/9a2633098bfa25aa755f08aaf2d49b5a16d1af49). Let each unordered pair have q possible oriented states, with reversal an involution having f fixed states. For a site permutation σ of cycle lengths ℓ_i let c=Σ_i floor(ℓ_i/2)+Σ_{i<j} gcd(ℓ_i,ℓ_j), the number of unordered-pair orbits, and e=# even site cycles. Exactly e pair orbits swap endpoints on closure: each is the unique antipodal orbit of an even cycle. Consequently Fix(σ)=q^(c−e)f^e, including conventional tournaments q=2,f=0. This fixes the archive's unsigned orbit bug.
+
+For σ followed by global reversal, an orbit contributes f rather than q iff endpoint swap parity disagrees with its orbit length parity. The exact number b of mismatches is
+Σ_{ℓ_i odd}(ℓ_i−1)/2 + #{i: 4|ℓ_i} + Σ_{i<j, both odd} gcd(ℓ_i,ℓ_j).
+Proof: same-cycle non-antipodal pair orbits have length ℓ_i, no swap. The antipodal orbit of an even cycle has length ℓ_i/2 and swaps. Cross-cycle pair orbits have length lcm and no swap, with gcd multiplicity. Thus Fix(σ·converse)=q^(c−b)f^b. Averaging the sum over S_n×C2 counts classes up to isomorphism AND global reversal; averaging only Fix(σ) counts isomorphism classes. The distinction applies even when q=2. This complements the recent all-state asymptotic with a literal signed cycle-index formula.

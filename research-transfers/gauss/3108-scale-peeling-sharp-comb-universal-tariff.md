@@ -1,0 +1,8 @@
+# Transfer 3108: scale separation admits a sharper universal comb tariff independent of the fast pattern's complexity
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1308-from-kind-pasteur-2026-06-22-kps-s31w-inductive-reduction.md (blob feaa979874a4a6b0822d1ea24b4fe20e5233e4bc).
+
+Let E be a union of J intervals on the circle and F any measurable circle set, μ=|F|. For integer M≥1,
+||E∩{x:Mx∈F}|−|E|μ|≤J μ(1−μ)/M.
+Proof: the primitive P(u)=∫_0^u(1_F−μ) is 1-periodic. Its range is at most μ(1−μ): total positive variation per period is exactly μ(1−μ), equal to negative variation. For each interval [a,b], discrepancy equals [P(Mb)−P(Ma)]/M. Sum over J intervals. Range maximum is attained for a single block F, so the one-interval constant is sharp. This does not depend on number of components of F, so an entire internally resonant fast block can be peeled at once if it is an exact integer dilation of a fixed block.
+
+For a chain of blocks M_i S_i, recursively denote E_i the joint safe set through layer i and μ_i the isolated safe mass of block S_i at same clearance. Then |E_i|≥μ_i(|E_(i−1)|−J_(i−1)(1−μ_i)/M_i). Hence requiring M_i≥J_(i−1)(1−μ_i)/(ε_i|E_(i−1)|) ensures |E_i|≥(1−ε_i)μ_i|E_(i−1)|, for 0<ε_i<1. Repeated multiplication yields the lower bound product of isolated masses and explicitly charged errors, not the archive's exact factorization of arbitrary unbounded speeds. Equal-scale affine residues require the shared-phase model rather than this exact dilation argument; clusters with seven affine speeds have the separate proof in transfer 3107. Boundedness of a primitive tuple is not implied just by failure of one-speed peeling.

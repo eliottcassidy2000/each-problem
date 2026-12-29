@@ -1,0 +1,9 @@
+# Binary macro endpoint banks have exact additive energies
+
+For GE3 and GE11 in the shifted source coordinate z=x+1, respectively (P,Q)=(9,8),(2187,2048), with offsets e=(4,6),(2224,2352). The offsets differ by a unit modulo 3. Let A_k be the residue set modulo P^k of endpoints of all length-k binary histories. The [arbitrary-history decoder](https://github.com/eliottcassidy2000/each-problem/commit/bd84c4e9a266cff86a12cb91a2dbc36439c5783a) proves |A_k|=2^k.
+
+More generally, for fixed positive h<P, the h-fold sumset satisfies |h A_k|=(h+1)^k. Indeed multiply the endpoint formula by Q^k; the result is the sum of k terms P^j Q^(k-1-j) e_{s_j}, in reverse chronology. For h endpoints, at each position the offset sum depends only on the number t_j of ones, 0<=t_j<=h. Every vector of such counts is realizable independently across positions. Distinct vectors yield distinct residues: subtract and reduce modulo P; the unit (e_1-e_0)Q^(k-1) forces t_0=t'_0 since |t_0-t'_0|<=h<P. Divide by P and continue. This also proves that the representation multiplicity is exactly product_j binom(h,t_j). The h-fold additive energy, counting ordered h-tuples on each side of an equal-sum equation, is therefore binom(2h,h)^k.
+
+In particular the doubling count is exactly 3^k, and the ordinary additive energy 6^k, compared with 8^k for the trivial maximum |A_k|³. The normalized energy is (3/4)^k. The result is modulo P^k and relies on no randomness or approximate independence. For h>=P carry collisions become possible and the argument no longer applies. The two binary grammars were independently checked by direct pair enumeration through k=6.
+
+This is an exact arithmetic tensor law for the finite endpoint bank, not an assertion about sums of successive orbit elements (which are not independently selected). In particular it supplies no fixed-source escape from the sparse endpoint address set and no general Collatz proof.

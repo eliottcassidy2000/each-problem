@@ -1867,7 +1867,17 @@
         "character tensor",
         "modular rank"
       ]
+    },
+    {
+      "id": "T16.3",
+      "commit": "9b502647174cd19f090b4df50593cf73ef435f6b",
+      "topics": [
+        "Burnside second binary digit",
+        "odd cycle partitions",
+        "totient",
+        "Moore quotient caveat"
+      ]
     }
   ],
-  "next": "T16.3"
+  "next": "T36.3"
 }

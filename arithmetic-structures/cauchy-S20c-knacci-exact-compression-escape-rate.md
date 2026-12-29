@@ -16,7 +16,7 @@ The first terms are
 [
 \delta_k=y+\frac k2y^2+\frac{k(3k+1)}8y^3+O(k^3 y^4).
 ]
-Uniform remainder for k tending to infinity: for j>=2 coefficient <=[(e(k+1))/2]^(j-1) (using binom(L,j-1)<=(eL/(j-1))^(j-1), with L=(k+1)j−2; alternatively use binom((k+1)j,j)<= [e(k+1)]^j then divide by j and shrink one power using the binomial recurrence; either bound O((Ck)^(j−1)) suffices). Since Cky tends to zero, terms j>=4 form a geometrically bounded O(k³ y⁴) tail.
+Uniform remainder for k tending to infinity: for j>=2 coefficient <=[e(k+1)]^(j−1), using binom(L,j−1)<=(eL/(j−1))^(j−1), L=(k+1)j−2, L/(j−1)<=2(k+1), and the factor 2^(-(j−1))/j. Since Cky tends to zero, terms j>=4 form a geometrically bounded O(k³ y⁴) tail.
 
 Hence exact next-order compression:
 [

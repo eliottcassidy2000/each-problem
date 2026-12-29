@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **671 = opus:2026-03-20:S93a**, completed **1073/5432**.
+The audit recovery is complete. Current next index **674 = opus:2026-03-20:S93d**, completed **1076/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1503,3 +1503,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1071 | 668 | opus:2026-03-20:S92x | [Uniform two-adic cycle valuations for oriented triple hypergraphs](../research-transfers/nemenyi-1071-alternating-triple-2adic-filter.md) — ed8e9a37a599ef85c472a3bc75572cf101592446 |
 | 1072 | 669 | opus:2026-03-20:S92y | [Exact first three activated correction rungs at every depth](../research-transfers/nemenyi-1072-depth-shell-three-rungs.md) — 683fdd1ac7b90fcd5da37dfbd8247346654b0532 |
 | 1073 | 670 | opus:2026-03-20:S92z | [Uniform multi-root symmetry tax through the second exponential scale](../research-transfers/nemenyi-1073-growing-mark-symmetry-tax.md) — 891fdf5579c839a1bd2319d16d44bf17faf6b2f2 |
+| 1074 | 671 | opus:2026-03-20:S93a | [Strong two-power difference heights and all even Eisenstein rungs](../research-transfers/nemenyi-1074-strong-two-power-gap-family.md) — 689a013272b4bb9c721a54e003d93db34a200385 |
+| 1075 | 672 | opus:2026-03-20:S93b | [Sharp finite dark-state observability horizon](../research-transfers/nemenyi-1075-dark-state-observability.md) — 52622009c93204b064781ac54bba462bb1b103fa |
+| 1076 | 673 | opus:2026-03-20:S93c | [Sharp rank-majority cycle certificates and limits of confidence scores](../research-transfers/nemenyi-1076-majority-logit-cycle-margin.md) — 95aac13dc410d2932af3d08cdad52f8e5ffba2af |

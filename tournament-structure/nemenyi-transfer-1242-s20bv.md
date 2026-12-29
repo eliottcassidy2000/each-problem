@@ -1,0 +1,7 @@
+# Metagraph loops have an exact endpoint-exchange Burnside formula
+
+Source [S20bv](https://github.com/eliottcassidy2000/math/commit/5739227635e184a649b6168e5eb08ce55bb7ebd0). Let O_n be actual cube-edge orbit count and L_n the number of such orbits with both endpoints in the same tournament class. The latter is exactly
+L_n=(2/n!) Σ_{π exactly one 2-cycle, all remaining cycles odd} 2^(c(π)−1).
+Proof: the endpoint-exchanging stabilizer of an undirected cube edge is nonempty iff its endpoints represent the same class; then it is a coset of the endpoint-fixing stabilizer and has half its size. Summing counts of endpoint swaps over all permutations and all edges therefore gives n!/2 per loop orbit. By the signed edge-closure argument of transfer 1241, an endpoint-exchanging permutation has exactly one 2-cycle and all other cycles odd, and fixes 2^(c−1) such actual edges. This gives the factor two that would be lost by counting swaps as ordinary stabilizers.
+
+Writing M=binom(n,2) and E0=M 2^(M−1)/n!, the single-transposition term gives L_n/E0=2^(−n+3)+O(poly(n)·2^(−(5/2)n)). Indeed each transposition loses n−2 pair orbits; every other compatible permutation moves ≥5 sites, with deficit ≥t(2n−t−2)/4, and summing n^t as in transfer1241 gives a tail O(n^5 2^(−(5/2)n)) relative to E0 (the fixed additive exponent is absorbed). This is exact for actual edge loops, not the number of distinct classes with at least one loop.

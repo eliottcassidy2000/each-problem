@@ -1520,6 +1520,22 @@
         "boundary permutation and exact nilpotent ranks",
         "rank-one forced-root seam"
       ]
+    },
+    {
+      "chunk": 81,
+      "lines": [
+        32401,
+        32800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/dbed4ed4c1a0d34d47c0b8bbc968e42da54d5905",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/2ca5633882fd3e0ff40893219c5e8e1e8a7f6457",
+      "topics": [
+        "Fano line and nonlinear majority sign register",
+        "F=U+S exponent-vector address",
+        "odd multiplication wedge and signed Collatz rail fixed-point seam",
+        "ternary overlap and parity-corrected recursion",
+        "three-mark outer-six transport"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

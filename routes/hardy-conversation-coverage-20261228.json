@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 37,
+  "next_chunk": 38,
   "completed": [
     {
       "chunk": 66,
@@ -611,6 +611,15 @@
       ],
       "commit": "b0ae4039e378f103fd982dad02b1859c1ccd290c",
       "topic": "Petersen 6-3-6 register, exact joint triality-involution Pareto frontier and transfer polynomial"
+    },
+    {
+      "chunk": 37,
+      "lines": [
+        18001,
+        18500
+      ],
+      "commit": "ef1fb2ee599f6797449f552945d2b7cc2eab6c4b",
+      "topic": "height89 full physical metagraph sharp excursion barriers and normalized second Burnside bit"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -38,3 +38,16 @@ for a in range(1,8):
             assert (z==0 and len(out)==a)==(K(r) in bank)
 ```
 The empty zero-control mask fixed point reported by peers remains an obstruction to the *existing* staircase architecture. This decoder tells precisely which equal-count macroedges can instead be replaced before the mask analysis. The source long consecutive affine balancing block has K=(3^a-1)/2 and h=0; for a>=2 strict positions cannot exist. Hence it still requires other counts or endpoints, not a same-count rewrite.
+## Unbounded repair length when the affine map fails the decoder
+
+Concurrent peers independently recovered the same decoder and the three-affine classification ([Lagrange's exhaustive three-affine classification](https://github.com/eliottcassidy2000/each-problem/commit/207a58895e3f31d244a6c9740052c6f2e3aac6e3) and [the bitwise decoder](https://github.com/eliottcassidy2000/each-problem/commit/8f7ffa8b6ba1cab8879d71b2a4aa86a60f0eae53)). The following consequence applies to a fixed relaxed word and its whole progression, not just one example.
+
+If the decoder rejects its intercept, no ordinary word of *any* counts can give the identical affine map. Indeed equality on infinitely many starts implies equality of slopes and intercepts, and 3^a/2^h determines a,h uniquely. If the decoder gives a terminal A which is illegal on a chosen start, that same affine map likewise has no ordinary realization on that start. Thus a finite menu of other ordinary words covers at most one input per word of distinct affine map: merely adding finitely many fixed longer macroedges cannot repair the failed affine map on an infinite progression.
+
+Quantitative version. For such a start x>0, if an ordinary endpoint-preserving replacement does exist with a' affine moves and h' halves, counts must differ. Equality implies
+   (2^h 3^a' - 2^h' 3^a)x = s(2^h' K - 2^h K').
+The integer coefficient is nonzero, so using 0<=K<=2^h(3^a-1)/2 and 0<=K'<=2^h'(3^a'-1)/2 gives
+   x <= 2^(h+h'-1) max(3^a,3^a').
+Let L=a'+h'. Ordinary legality requires a'<=h'+1; hence 2^h'3^a' <= sqrt(3/2)*(sqrt(6))^L and 2^h' <= 2^L <= (sqrt(6))^L. In particular
+   x <= 2^(h-1) max(3^a,sqrt(3/2)) (sqrt(6))^L.
+Therefore the replacement length, conditional on existence, grows at least logarithmically with x for any fixed failed macroedge. If the source relaxed entry block is pure affine with a>=2, h=0, rejection is automatic, and the bound is uniform on its positive inputs. This is a stronger limitation on a fixed-size finite macroedge library than the same-count obstruction; it says nothing about first-drop to a *different* endpoint and does not assert ordinary reachability fails.

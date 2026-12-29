@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 28,
+  "next_chunk": 29,
   "completed": [
     {
       "chunk": 66,
@@ -530,6 +530,15 @@
       ],
       "commit": "18adb19676d6e88611fda26221197aca61cba264",
       "topic": "prime matching phase shores intrinsic gauge quotient, exact converse counts and triangle read code"
+    },
+    {
+      "chunk": 28,
+      "lines": [
+        13501,
+        14000
+      ],
+      "commit": "a08abd72c55d47006db3afa9ab4abea373b8950b",
+      "topic": "affine rail graph full spectrum, spanning tree norm, prime-primary valuation and diameter"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

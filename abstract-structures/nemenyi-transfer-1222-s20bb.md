@@ -1,0 +1,11 @@
+# General-alphabet neutral probability is CLT rather than reciprocal Gamma exponent
+
+Source S20bb: fe2b9b250bb45008c7d9d2570e4f202f08493d8d. Its proposal f_(1/b)(k)=(1/b)_k/k! for uniform b-ary comparisons is false. Fix b≥2, independent uniform outcomes r_ij∈{0,...,b−1}, reverse complementary r_ji=b−1−r_ij. Scores are sums. Perturb a pair by reversing its outcome r→b−1−r, conditioning on a nontrivial reversal if b is odd. The two named scores interchange, preserving the sorted multiset, iff the other win-point sums coincide. Thus exact probability is
+b^(−2k) [z^{k(b−1)}](1+z+...+z^{b−1})^{2k}, k=n−2.
+The two other-score sums are independent, and the difference of uniform outcomes is distributed as U+U'−(b−1).
+
+At fixed b and k→∞, the one-dimensional lattice local central limit theorem (or Fourier inversion and expansion near θ=0) gives
+√[3/(π k(b²−1))].
+Indeed the single difference has variance (b²−1)/6 and span one; its characteristic function is |(1/b)Σ_{r=0}^{b−1}e^{irθ}|², strictly below one outside zero mod2π, with quadratic expansion 1−(b²−1)θ²/12+O(θ⁴). Gaussian integration of its k-th power proves the formula. For a uniformly selected alternate outcome r'≠r instead, external score equality shifts to external-difference value b−1−r−r'. This offset is bounded for fixed b so averaging the same local limit retains the same leading exponent and constant. Neither model gives k^{1/b−1} for b>2. A soccer 3-1-0 scoring rule is another model with nonconstant pair-score sum, not this one.
+
+There is a genuine probabilistic meaning for the archive's formal f_a(k)=(a)_k/k!, 0<a<1: if X has Beta(a,1−a) distribution, then E X^k=B(a+k,1−a)/B(a,1−a)=f_a(k). Equivalently draw X once and conditionally flip Bernoulli(X) repeatedly, or use a Pólya urn with initial weights a,1−a. The probability of k consecutive successes is f_a(k), precisely an exchangeable, reinforced clock rather than a uniform finite alphabet. The recurrence f_a(k+1)/f_a(k)=(a+k)/(k+1) is its posterior success hazard. For a>1 the coefficients eventually exceed one, excluding this survival interpretation. This establishes an exact alternative model for the hypergeometric coefficients without assuming a universal alphabet law.

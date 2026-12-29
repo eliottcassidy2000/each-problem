@@ -77,3 +77,7 @@ if(String(physical)!=="2213,2221,2237,2239,2243,2251,2267,2269,2273,2281")throw 
 - [Polynomial-method CRT bridge](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L44284-L44293): the dyadic and seven-coordinate lifts are separate, here represented by the distinct periods modulo 30 and 210, and adjacency is a separate CRT requirement.
 
 The 27 class is a (3^3) numerical echo of the degree-2/ternary-tree programme, not a reduction to Moore graphs or Collatz. The actual arithmetic mechanism is the order of 2 modulo 105 and unit-graph acyclicity.
+
+## Unique extremal tape and Rule 90 seam
+
+The unique 27-gap word is a palindrome. On the half-gap tape, the seventh absolute-difference row is the binary word of length 20 supported at positions 7,8,11,12 (zero-based), with polynomial x^7(1+x)^5 over F₂. From this row onwards the absolute-difference operation equals XOR, so the seventeenth row is ten ones and the eighteenth is nine zeros. Indeed at each of the ten positions i=0,…,9 the tenth XOR difference reads the positions i,i+2,i+8,i+10 (Lucas's theorem for 10), an odd number of which belongs to {7,8,11,12}. The final interior apex is zero. This is a specific conditional consecutive-prime shape, not a leading-column constraint of Gilbreath. It shows exactly how the 27-symbol arithmetic wheel produces a finite Sierpiński/Rule-90 seam after seven nonlinear steps.

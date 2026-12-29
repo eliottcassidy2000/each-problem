@@ -1,0 +1,9 @@
+# Rotation classes and Gaussian length in the nonprime excess-two layer
+
+Use the [verified length census](https://app.slack.com/archives/C0CR5PHT4LR/p1798580067438799) and its [polynomial form](https://github.com/eliottcassidy2000/each-problem/commit/3b9aaf70932945c7b465fb2cc4030d568780802d). For n=2k+1, k>=9, put L=n-7 and P_0(z)=1, P_1(z)=z, P_L(z)=z P_(L-1)(z)+P_(L-2)(z).
+
+Every rotation orbit has size n. Indeed a rotation stabilizer acts on the set of modules, of size one or two, and being of odd order it fixes them individually. A consecutive triple has a unique first site in the chart, so a rotation fixing it is the identity. There are F_(n-6)-2 rotation classes, and their length polynomial is z^4(P_L(z)-1-z^2). Uniform sampling of labeled boards or rotation classes therefore gives the same law.
+
+As n tends to infinity through odd values, the reversed cycle length has mean L/sqrt(5)+O(1), variance 4L/(5sqrt(5))+O(1), and converges after centering and variance normalization to the standard Gaussian. Near z=1 the two recurrence roots are lambda_±(z)=(z±sqrt(z²+4))/2. The exact formula P_L(z)=(lambda_+^(L+1)-lambda_-^(L+1))/(lambda_+-lambda_-) gives a moment generating function at z=exp(s) equal to a nonzero analytic prefactor times (lambda_+(exp(s))/lambda_+(1))^L, with exponentially small relative error uniformly on a sufficiently small complex disk in s. The two subtractions only affect that exponentially small term. The first two derivatives of the log root at s=0 are 1/sqrt(5) and 4/(5sqrt(5)); Taylor expansion at imaginary arguments of order L^(-1/2) yields the claim.
+
+In particular a typical nonprime reversal touches a positive fraction of the board despite the fact that its sole module is local. These are rotation classes within the fixed chart, not abstract isomorphism classes.

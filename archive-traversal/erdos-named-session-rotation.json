@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2599,
-  "next_id": "mac-mini:2026-06-29:S20",
+  "next_index": 2600,
+  "next_id": "mac-mini:2026-06-29:S21",
   "completed": [
     {
       "index": 2283,
@@ -5066,6 +5066,34 @@
           "repo": "translations",
           "path": "tournament-metagraph/erdos-mac-s19-cycle-index-to-signed-binomial-derivative.md",
           "commit": "5d61eded4c9020eeadcf3f739a45d8e99af9ca36",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2599,
+      "id": "mac-mini:2026-06-29:S20",
+      "source": "203d2cfde3930d6db543c761fa8c04b105eece44",
+      "output": "tournament-metagraph/erdos-named-02599-mac-mini-s20-composite-circulant-fermat-mass.md",
+      "commit": "b3289bd5a7b914e9f3fdc807f13692dd4fc30029",
+      "proof": "Exact composite circulant multiplier mass; free action iff squarefree product of Fermat primes; sharp 2N/9 correction; projective congruence normalization and physical lift counterexample.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02599-composite-odd-orbit-strata.md",
+          "commit": "952bab40d99d71831cfa186763f80b58075390f5",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02599-31-fermat-levels.md",
+          "commit": "19007c6ba1b3cb416fac26b36713ec57e1feaabb",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02599-projective-versus-circulant-mass.md",
+          "commit": "aa3f058ee9cc90cc82127325b63e220ca2c722da",
           "verified": true
         }
       ]

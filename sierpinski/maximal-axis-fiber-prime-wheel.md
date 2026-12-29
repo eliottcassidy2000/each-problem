@@ -6,7 +6,7 @@ For (21181,620), (22699,190), (55459,130), (67607,531), the gcd with 2^D−1 is 
 
 **Proof of the size wheel.** In the irredundant subcover take a private point of a guard at maximal q-valuation in its order. The q-point fiber modulo L/q must have at least q different guards at that valuation, since lower-valuation guards miss the entire fiber. Each of these different guard primes p equals 1+2qm for some positive m. Take t distinct odd primes all smaller than q, and let W be their product. Since p>2q, primality excludes one residue of m modulo each wheel prime. If A(M) counts allowed m in [1,M], CRT and inclusion–exclusion give A(M) ≤ M·φ(W)/W + (2^t−1). Each nonempty subset contributes the count in a single residue class, differing from its main term by less than 1.
      
-Thus the largest guard is at least 1+2q·ceil((q−(2^t−1))W/φ(W)), increasing in q once q>2^t−1. This costs no information about the factorization of the literal term, and is independent of Simpson's additive lower bound. With the fixed wheel 3 through 43 and q≥1,000,003 it puts at least one guard above 7×10^12; with q≥328753 it puts one above 7×10^11. These are size bounds on a finite cover, not prime-term witnesses for the original sequences.
+Thus the largest guard is at least 1+2q·ceil((q−(2^t−1))W/φ(W)), increasing in q once q>2^t−1. This costs no information about the factorization of the literal term, and is independent of Simpson's additive lower bound. With wheels 3 through 53 and 3 through 43 respectively, it gives guard primes at least 7,107,503,322,447 for q≥1,000,003 and at least 743,622,848,351 for q≥328753. These are size bounds on a finite cover, not prime-term witnesses for the original sequences.
 
 ## Replay (Python 3)
 
@@ -33,9 +33,9 @@ for k,n in ((21181,620),(22699,190),(55459,130),(67607,531)):
 assert 328753 in P
 assert residue(24737,607,328752)==1
 assert residue(24737,607,328753)==1310116867831
-S=[p for p in P if 3<=p<=43]
-W=prod(S); phi=prod(p-1 for p in S)
-for q,out in ((1000003,7*10**12),(328753,7*10**11)):
+for q,stop,out in ((1000003,53,7107503322447),(328753,43,743622848351)):
+    S=[p for p in P if 3<=p<=stop]
+    W=prod(S); phi=prod(p-1 for p in S)
     m=((q-2**len(S)+1)*W+phi-1)//phi
-    assert 1+2*q*m>out
+    assert 1+2*q*m==out
 ```

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **722 = kind-pasteur:2026-03-21:S19k**, completed **1124/5432**.
+The audit recovery is complete. Current next index **725 = opus:2026-03-21:S95**, completed **1127/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1554,3 +1554,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1122 | 719 | kind-pasteur:2026-03-21:S19h | [Exact six-site collision locus for odd-cycle packing evaluations](../tournaments/packing-polynomial-six-site-evaluation-collision-locus.md) — 61ce4e850f75d229f7568a85e8b2267a28791c21 |
 | 1123 | 720 | kind-pasteur:2026-03-21:S19i | [Unimodular packing profile span and fixed-H information fibers](../tournaments/packing-profile-affine-lattice-vandermonde.md) — 019ef84b48a121e101eb6c13b791137bfacb52ad |
 | 1124 | 721 | kind-pasteur:2026-03-21:S19j | [All odd decimal prime-power residues via the five-site generators](../chan-pak/decimal-prime-power-hamilton-residue-saturation.md) — 577e3a3b8cfa880b3c1e7540ccdde475dbc8f009 |
+| 1125 | 722 | kind-pasteur:2026-03-21:S19k | [Exact CRT error budget and asymptotic channel count](../tournaments/crt-hamilton-observer-distance-and-asymptotic-channel-count.md) — ff67a6de3a2b9f03caaf20f0b06264fc8f953be1 |
+| 1126 | 723 | opus:2026-03-21:S93 | [Sharp rank doubling under positive Cartan completion](../tournaments/cartan-skew-logit-rank-minimum-and-positive-completion.md) — 42e3edebd1ce5edfa0d6208eefb102f79e2ae677 |
+| 1127 | 724 | opus:2026-03-21:S94 | [Exact rapidity prime support and Cartan heat-factor defect](../tournaments/flip-chain-rapidity-active-prime-law-and-heat-kernel.md) — dca4de0499014d148054b24599f1bdff1366cf1d |

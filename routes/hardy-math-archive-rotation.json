@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 395,
+  "next_index": 396,
   "completed": [
     {
       "index": 5227,
@@ -3496,6 +3496,12 @@
       "id": "kind-pasteur:2026-03-15:S116i2",
       "commit": "13d50e1919e41d349b7b1dffa14d6ab92addbb11",
       "path": "research/number-theory/hardy-transfer-581-cayley-minimal-invariant-dyadic-observer.md"
+    },
+    {
+      "index": 395,
+      "id": "S116i3",
+      "commit": "e377a3b58ea26d7a1c95adc6c0fde35f490db116",
+      "path": "arithmetic-geometry/hardy-math-lap-582-s116i3-two-log-cayley-cover.md"
     }
   ],
   "initial_manifest": {

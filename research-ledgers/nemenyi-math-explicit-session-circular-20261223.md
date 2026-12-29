@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **797 = kind-pasteur:2026-03-22:S20ah**, completed **1199/5432**.
+The audit recovery is complete. Current next index **800 = kind-pasteur:2026-03-22:S20ak**, completed **1202/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1629,3 +1629,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1197 | 794 | kind-pasteur:2026-03-22:S20ae | [Both binary score parity and switching-class registers have exactly zero Hamilton OCR](../tournament-structure/nemenyi-1197-cut-cycle-zero-ocr.md) — 0ebae1b979598e39274445a40b326b9beb7e2ccd |
 | 1198 | 795 | kind-pasteur:2026-03-22:S20af | [The five-site ambiguous score fiber needs exactly four named arc probes](../tournament-structure/nemenyi-1198-pos-five-optimal-probes.md) — 0a3b26c347f80c89e5d164e887d87ebe71b11209 |
 | 1199 | 796 | kind-pasteur:2026-03-22:S20ag | [Five-site deck recovers six-site Hamilton counts; c5 leaves an exact 31% score residual](../tournament-structure/nemenyi-1199-six-site-cycle-residual-deck.md) — 8ebd301f4b244c959001fb21d1e57c55ecd78090 |
+| 1200 | 797 | kind-pasteur:2026-03-22:S20ah | [Five-class metagraph independence polynomial has an exact nonreal-root certificate](../tournament-structure/nemenyi-1200-metagraph-five-exact-audit.md) — 006eebf7a86cc30da961f1de84db491c6104325d |
+| 1201 | 798 | kind-pasteur:2026-03-22:S20ai | [Strict Hamilton hill-climbing has a genuine 37 sink, while nondecreasing motion does not](../tournament-structure/nemenyi-1201-height37-plateau-audit.md) — 0eab7f6cbfc9f0ffaebc86c66f613f5b83cf525a |
+| 1202 | 799 | kind-pasteur:2026-03-22:S20aj | [Hamming quotient balls have binary entropy volume at every center](../tournament-structure/nemenyi-1202-metagraph-metric-entropy.md) — 6bdc3550af6ab9246a0afa78edfc32776616cddb |

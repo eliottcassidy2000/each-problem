@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **635 = opus:2026-03-19:S92d**, completed **1037/5432**.
+The audit recovery is complete. Current next index **638 = kind-pasteur:2026-03-20:S3**, completed **1040/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1467,3 +1467,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1035 | 632 | opus:2026-03-19:S92a | [Exact third normalized A000568 bit yields Cassidy's triple register](../tournaments/nemenyi-s92a-a000568-third-bit-cassidy-angle-20261229.md) — a1e2e413f74cb74340cceebb05d92c44c4d4c41f |
 | 1036 | 633 | opus:2026-03-19:S92b | [Five-site degree-marginal collision for cycle detection](../graph-theory/nemenyi-s92b-degree-marginal-minimal-cycle-collision-20261229.md) — d5b66e83bd87bc9255e566574cc80fa1f24bf80a |
 | 1037 | 634 | opus:2026-03-19:S92c | [Quadratic streaming memory bound for exact cycle detection](../graph-theory/nemenyi-s92c-streaming-cycle-space-lower-bound-20261229.md) — e7c3c8581c7e4b00ce255fe80b0d55d0e29fcd29 |
+| 1038 | 635 | opus:2026-03-19:S92d | [Cache break-even arithmetic and a universal online floor](../statistics/nemenyi-s92d-cache-break-even-and-adversarial-floor-20261229.md) — b3f2ebddbb680215760dabcb47a6434f894ca68c |
+| 1039 | 636 | kind-pasteur:2026-03-20:S1 | [Exact Paley half-interval class-number read and p=23 check](../number-theory/nemenyi-ptbw-paley-class-number-arc-moment-20261229.md) — 7b6e2fdf8b2f4b800abfc289c6e5b3939a11b313 |
+| 1040 | 637 | kind-pasteur:2026-03-20:S2 | [Exact highest Hamilton-Walsh energy by parity](../tournaments/nemenyi-s2-walsh-top-shell-energy-20261229.md) — a88e90cd5fa9d5740ef34cdb6f0ab6c289761112 |

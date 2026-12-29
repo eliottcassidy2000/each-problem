@@ -1,0 +1,28 @@
+# Gaussian spectral-energy dimension of the tournament flip metagraph
+
+Transfer 1090 from [S20cj](https://github.com/eliottcassidy2000/math/commit/f2de508ae66c009843a8041705ad0f0bb456a46a). The archive interprets its order-six 55/56 spectral dimension as nearly full rank; energy dimension is not rank, and it must order eigenvalues by absolute value rather than algebraic value. We obtain an all-order limit for the SIMPLE unweighted metagraph as well as the physical orbit quotient.
+
+Write N=binom(n,2), V=A000568(n), A for the simple unweighted loopless adjacency matrix of isomorphism classes. Then its empirical spectral measure for A/sqrt(N) converges to N(0,1), with second moments converging to 1. Moreover, if k_n is the least number of largest absolute eigenvalues whose squared sum reaches 90% of total squared eigenvalue energy,
+`
+k_n/V -> 2(1-Phi(a)) = 0.4446028...,
+2(a phi(a)+1-Phi(a))=0.9, a=0.7644438...
+`
+where phi,Phi are the standard normal density and CDF. Thus the fraction required is not asymptotically near one.
+
+## Physical quotient and signed Walsh traces
+The labeled flip cube Q_N has eigenspace of degree j spanned by the Walsh characters on j-edge supports, eigenvalue N-2j. Relabeling acts as a signed permutation on those characters. The invariant subspace consists of functions constant on isomorphism classes. Its operator is the physical orbit quotient P, with P_ij the number of labeled single flips from a fixed representative of class i landing in class j, including loops. It is self-adjoint under weights |class i| and similar to symmetric B. Thus eigenvalue multiplicity is
+`
+a_j=(1/n!) sum_sigma tr(sigma | Walsh_j).
+`
+For a permutation sigma with c(sigma) unordered-pair orbits, only unions of its pair orbits contribute to the trace; hence sum_j |tr(sigma | Walsh_j)| <= 2^c(sigma).
+
+For completeness E=sum_(sigma != id) 2^(c(sigma)-N)=exp(-Omega(n)). Indeed if sigma moves s sites and s<=n/2, pairs to fixed sites alone lose at least s(n-s)/2 >=sn/4 independent orbit bits, and there are at most n^s such permutations. For s>n/2, at most s/2 unordered pairs inside the moved sites are fixed, every other pair orbit has size at least two, giving loss at least s(s-2)/4, so even multiplying by n! is negligible. Summing the small-support geometric bound gives E exponentially small. Therefore the normalized multiplicities a_j/V differ in total variation by O(E) from Bin(N,1/2). The binomial CLT and its uniformly bounded standardized fourth moment yield the Gaussian spectral and second-moment limits for B; the O(E) error is negligible even with squared eigenvalues divided by N bounded by N.
+
+## Why forgetting physical multiplicities does not affect this limit
+Call a class bad if it has nontrivial automorphisms or some nonidentity relabeling of a representative within Hamming distance 2. The nonrigid class count is at most 2(V-2^N/n!) = O(E V), since every nonrigid class contributes at least 1/2 to that difference. The number of labeled boards with some nonidentity relabeling within 2 is at most (1+N+binom(N,2)) sum_(sigma != id) 2^c(sigma). Indeed for each sigma and at most two defective pair constraints we can specify the exceptional pairs, then propagate orientations along all pair orbits; at most one free bit per orbit, with inconsistent orbits discarded. Rigid bad classes have exactly n! representatives, hence their class fraction is O(N² E). For any two good classes the physical quotient has no loops, no multiple labeled flips leading to the same class, and equal class size n!, so B and A have identical entries there. To check the multiplicity assertion, if two distinct flips of T were isomorphic, the relabeling sends T to a board at distance at most two, impossible unless the permutation is identity, which cannot identify distinct flips. Hence B-A has rank <=2 times the number of bad classes.
+
+Both A and B have spectral norm <=N (A by maximum degree, B by similarity to the nonnegative row-sum-N operator P). The rank inequality for empirical Hermitian eigenvalue distributions bounds their CDF difference by O(N² E). Multiplying that error by O(N) still tends to zero; integration against the bounded-variation functions x² and x² 1_{|x|>=t} on [-sqrt(N),sqrt(N)] therefore transfers energy and its tail to A/sqrt(N). The limiting Gaussian has no atoms; its squared-energy tail is the strictly decreasing continuous function 2(t phi(t)+1-Phi(t)). Bracketing the 90%-energy threshold at a +/- delta and taking delta to zero yields the stated proportion. Ties at a finite threshold do not affect the limit.
+
+This is not a Hamilton path statistic and proves no Chan–Pak image statement. It also distinguishes *weighted physical* versus *simple* quotient spectra at finite n; their exact spectra are not generally equal. The [KG(n,2) Kempe carrier](https://github.com/eliottcassidy2000/each-problem/commit/6391b4853e38fa9d0f13a24a271c252e10805a10) gives the same simple quotient, so this limit transports there without asserting the physical Kempe mixing times are identical.
+
+Archive lenses: [cut/cycle charts](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [finite spectral-to-Omega chart](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df), [waggly saturation](https://github.com/eliottcassidy2000/math/blob/8ea052e9864f498d12a1e61ae0f2a8c52f67a4c/01-canon/theorems/THM-1390-waggly-filtration-is-a-map-graph-hierarchy.md). These separate actual orbit constraints from the aggregate spectral observer.

@@ -21,17 +21,16 @@ The second factor cannot vanish for m>=2 and integral k. For every k the maximiz
 
 ## A noninterval at the original diagonal, with the same true maximum and same Dedekind observer
 
-n=6, D=31, a=6. The following three five-speed sets have true global M=6/31, not just a witness on a truncated bank:
+n=6, D=31, a=6. The following two five-speed sets have true global M=6/31, not just a witness on a truncated bank:
 
     {1,2,3,4,30}
-    {1,3,4,7,30}
-    {1,7,8,9,30}.
+    {1,3,4,7,30}.
 
-The first is the ordered construction. Neither other set becomes a consecutive interval, even after any unit scaling and optional removal of -1 as in S7. All three attain at 6/31. Thus both nonintervals have the exact original diagonal margin 5/186=-12s(6,31)/36, because s(6,31)=-5/62.
+The first is the ordered construction. The other set does not become a consecutive interval, even after any unit scaling and optional removal of -1 as in S7. Both attain at 6/31. Thus the noninterval has the exact original diagonal margin 5/186=-12s(6,31)/36, because s(6,31)=-5/62.
 
-For a direct proof of the middle example, write h=6/31 and restrict t to [0,1/2] by reflection. The simultaneous constraints from speeds 1,3,4 give t in [6/31,25/124] or [37/93,14/31]. Speed 7 preserves the first interval and clips the second to [37/93,87/217]. On the second 30t is in [370/31,2610/217], at distance strictly below h from 12. On the first, 30t is in [180/31,750/124], at distance <=h from 6, equality only at the left endpoint. Hence M=h. The third example is certified by the exact finite rational test below.
+For a direct proof of the noninterval example, write h=6/31 and restrict t to [0,1/2] by reflection. The simultaneous constraints from speeds 1,3,4 give t in [6/31,25/124] or [37/93,14/31]. Speed 7 preserves the first interval and clips the second to [37/93,87/217]. On the second 30t is in [370/31,2610/217], at distance strictly below h from 12. On the first, 30t is in [180/31,750/124], at distance <=h from 6, equality only at the left endpoint. Hence M=h.
 
-There is also a complete bounded census: among all five-element subsets of {1,...,30} containing 1 and 30, and with clearance >=6/31 at t=6/31, exactly these three attain M=6/31. The other 813 exceed it. The remaining three speeds are selected from the 18 candidates {2,3,4,7,8,9,12,13,14,17,18,19,22,23,24,27,28,29}, so only C(18,3)=816 cases.
+There is also a complete bounded census: among all five-element subsets of {1,...,30} containing 1 and 30, and with clearance >=6/31 at t=6/31, exactly these two attain M=6/31. The other 814 exceed it. The remaining three speeds are selected from the 18 candidates {2,3,4,7,8,9,12,13,14,17,18,19,22,23,24,27,28,29}, so only C(18,3)=816 cases.
 
 Exact replay (no floating point). On every linear piece of the lower envelope of the triangular waves the slope is nonzero; a maximum occurs at an individual half-integer apex or at an intersection of two affine pieces. A reduced denominator divides 2v or |u±v|. This is a complete global candidate set.
 
@@ -46,7 +45,7 @@ def maximum(S):
     for u,v in combinations(S,2):
         Q.update([u+v,abs(u-v)])
     return max(F(clearance(S,a,q),q) for q in Q
-               for a in range(1,q//2+1) if gcd(a,q)==1)
+               for a in range(1,q//2+1))
 def interval(S,D):
     for c in range(1,D):
         if gcd(c,D)>1: continue
@@ -62,8 +61,7 @@ for trio in combinations(A,3):
     H=maximum(S)
     assert H>=F(6,31)
     if H==F(6,31): hits.append((S,interval(S,31)))
-assert hits==[([1,2,3,4,30],True),([1,3,4,7,30],False),
-              ([1,7,8,9,30],False)]
+assert hits==[([1,2,3,4,30],True),([1,3,4,7,30],False)]
 assert sum((2*j-31)*(2*(6*j%31)-31) for j in range(1,31))==-310
 ```
 
@@ -78,3 +76,5 @@ The E2/cusp split, projective-plane existence and (2,3,n) spine remain possible 
 Three archive lenses: [Ferrers ramp exact sawtooth correction](https://github.com/eliottcassidy2000/math/commit/17324bd5abc0489c107bd2555a67e877cbd5ddfe) separates B1 and B2 terms; [diamond quantizer interval rigidity](https://github.com/eliottcassidy2000/math/commit/6a55efaaf47ffdf4dee46c5afedaee5d6db20a7f) illustrates actual mass-weighted geometric equality conditions, which cannot be inferred from one numerical identity; [cheap-lift square residue decoder](https://github.com/eliottcassidy2000/math/commit/74e40bc2058621c792938da8cba095c6209d78f2) gives a contrasting regime of scalar injectivity and actual collisions. The [named endpoint class-charge theorem](https://github.com/eliottcassidy2000/each-problem/commit/3f256f6fa245193e17ade59accd1f44e7f373a5e) is the right kind of replacement: literal joint owners, not just a scalar Dedekind coincidence.
 
 Status: exact counterexamples to both implications of HYP-3775's specified normalized identity, ordered-ray classification and bounded complete census. No unconditional global covering-min or LRC result.
+
+**Census correction (independent peer check):** the original replay wrongly filtered out unreduced fractions while only listing unreduced pairwise denominators. At t=9/19, {1,7,8,9,30} clears 4/19 > 6/31, so it is not a match. Removing that filter gives exactly the two matches listed above; the analytic noninterval proof and the two-direction counterexample remain valid. Both bind only speeds 1 and 30 at t=6/31, so the binding-owner set alone does not distinguish them.

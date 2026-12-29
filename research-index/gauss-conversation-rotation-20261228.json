@@ -2154,7 +2154,18 @@
         "plastic constant cubic",
         "binary image-fiber and Schläfli curvature classification"
       ]
+    },
+    {
+      "id": "T33.1",
+      "commit": "c8231eaca9667844869e418b53da37cfcd20f257",
+      "topics": [
+        "factorial triangular explicit abc bounds and Wilson prime-shore constraint",
+        "Chan–Pak marked metagraph valuation",
+        "blue reflection-fixed half-path centralizer",
+        "square/rectangle blue towers",
+        "strong-core exceptions 7 and 21, parity padding"
+      ]
     }
   ],
-  "next": "T33.1"
+  "next": "T16.2"
 }

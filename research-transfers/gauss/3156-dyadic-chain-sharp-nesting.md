@@ -1,0 +1,11 @@
+# Sharp window propagation and a ratio-two chain
+
+Source: [kind-pasteur July 2 S19](https://github.com/eliottcassidy2000/math/commit/77d49b2c8fff5460f5ef49005038effa62aa4775). The archived engine uses ratio 3. We transfer it using exact contiguous interval lengths, not one full half-phase.
+
+For 0<h<1/2 let G=1-2h. Given an arbitrary closed interval of length L and a runner w>0, if wL>=2h the largest usable closed subinterval has length at least min(G/w,(L-2h/w)/2). Proof: if it contains a full safe interval we are done. Otherwise its only possible two partial safe components lie on opposite ends of a single open bad interval of length 2h/w. If it meets only one, its safe length is at least L-2h/w. A window centered on a bad gap shows sharpness until the cap G/w; for longer windows the cap is automatic. If wL<2h there need not be a safe point at all.
+
+For a chain w1,...,ws define R_{s+1}=0, R_i=2h/w_i+2R_{i+1} backwards. If R_{i+1}<=G/w_i at every step, any initial closed interval length >=R_1 contains a common safe point. This is an exact sufficient recursion, sharp as a modular arbitrary-phase nesting engine. It does not claim necessity for actual zero-phase runners.
+
+At h=1/14, k slow speeds bounded by B with clearance 1/(k+1), s=13-k, the usable window length is s/(7(k+1)B). If w_{i+1}>=2w_i, then R_i<= (s-i+1)/(7w_i); for i<s, R_{i+1}<= (s-i)/(14w_i)<=6/(7w_i), since s<=13. So w1>=(k+1)B suffices for every k=1,...,12. For k=0, no citation is required: use any interval long enough for the chain. This improves the archived ratio-3 condition for the separated stratum, not general LRC14. Equality at the boundaries is allowed.
+
+Exact replay: normalized phase units 1/56, lengths 2L for L=4,...,60, integer starts 0,...,55. Intersect [x,x+2L] with [56j+4,56j+52], j=-2,...,5. Minimum over x of maximum intersection length equals min(48,L-4) in all 57 tests. Also for k=1,...,12, enumerate w1=k+1 and later independent ratios 2 or 3. With D=product(w_i), compute U_i=sum_{j>=i} 2^(j-i) D/w_j. Verify (k+1)U_1<=sD, w_{i-1}U_i<=6D for i>1, across 4095 chains. All arithmetic integer.

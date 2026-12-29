@@ -1230,9 +1230,20 @@
       "path": "moore-graphs/shannon-convo-034-full-affine-rail-automorphisms-spectrum.md",
       "finding": "Full rail graph diameter, intrinsic partition, exact automorphism order and Fourier tree valuation v_p=6p−3 beyond Moore rungs",
       "status": "proved scoped affine carrier theorem"
+    },
+    {
+      "chunk": 85,
+      "range": [
+        37235,
+        37636
+      ],
+      "commit": "b454586fa54126b9216e66ea08815a942c8c3f35",
+      "path": "chan-pak/shannon-convo-085-switch-boundary-spectral-covariance.md",
+      "finding": "Exact endpoint-layer Fourier mass and Krawtchouk covariance at all switching distances, two-variable forward polynomial extension",
+      "status": "proved annealed observer law, no coverage theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 85
+  "next_chunk": 92
 }

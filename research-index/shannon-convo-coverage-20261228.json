@@ -1450,9 +1450,20 @@
       "path": "research-index/convo/shannon-C087-prime-switching-pair-free-lift.md",
       "finding": "All-prime free symmetry lift tariff n!/q precisely for odd prime power n=q^a with q≠p, otherwise n!; binary orbit dictionary.",
       "status": "proved all orders"
+    },
+    {
+      "chunk": 36,
+      "range": [
+        14341,
+        14755
+      ],
+      "commit": "c3fdd20e0ac56f365da00b85f8d46a6c5783d3fc",
+      "path": "tournament-enumeration/shannon-convo-C036-converse-burnside-square-register.md",
+      "finding": "Signed Burnside first asymptotic correction and squarefree Hamilton self-converse core.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 36
+  "next_chunk": 46
 }

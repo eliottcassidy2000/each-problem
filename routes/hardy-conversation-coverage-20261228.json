@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 36,
+  "next_chunk": 37,
   "completed": [
     {
       "chunk": 66,
@@ -602,6 +602,15 @@
       ],
       "commit": "db8411168e4d52f113c62a650bca91f26b2a12b3",
       "topic": "universal 27 cylinder sharp-word address-cost lower bound and exact finite trie cover thresholds"
+    },
+    {
+      "chunk": 36,
+      "lines": [
+        17501,
+        18000
+      ],
+      "commit": "b0ae4039e378f103fd982dad02b1859c1ccd290c",
+      "topic": "Petersen 6-3-6 register, exact joint triality-involution Pareto frontier and transfer polynomial"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

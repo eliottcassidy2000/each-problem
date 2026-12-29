@@ -2143,7 +2143,18 @@
         "Gilbreath parity",
         "circular variance"
       ]
+    },
+    {
+      "id": "T22.1",
+      "commit": "08a3e5817e486f476ec8987a013cfd5b2ec49f08",
+      "topics": [
+        "Cassidy angle fixed-point and Poisson calibration",
+        "discriminant −23 ideal class and cubic polynomial map",
+        "exact 23-content",
+        "plastic constant cubic",
+        "binary image-fiber and Schläfli curvature classification"
+      ]
     }
   ],
-  "next": "T22.1"
+  "next": "T33.1"
 }

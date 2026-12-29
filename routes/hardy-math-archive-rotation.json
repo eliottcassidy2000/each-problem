@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 340,
+  "next_index": 341,
   "completed": [
     {
       "index": 5227,
@@ -3165,6 +3165,12 @@
       "id": "opus:2026-03-14:S71r",
       "commit": "f853b3c2f17072a35b5ea0bc2b1b0e7c03c2c00e",
       "path": "tournaments/hardy-archive-00339-s71r-dihedral-walsh-converse-representation.md"
+    },
+    {
+      "index": 340,
+      "id": "opus:2026-03-14:S71s",
+      "commit": "dda1727ff87fdefe6f4d3de5070f9332391c52af",
+      "path": "tournaments/hardy-archive-00340-s71s-golden-observer-sharp-thresholds.md"
     }
   ],
   "initial_manifest": {

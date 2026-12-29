@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 344,
+  "next_index": 345,
   "completed": [
     {
       "index": 5227,
@@ -3189,6 +3189,12 @@
       "id": "opus:2026-03-14:S72",
       "commit": "581426648fc95e88e83d07415a84506c6c8c0408",
       "path": "recurrences/hardy-archive-00343-s72-weighted-nacci-collision-window.md"
+    },
+    {
+      "index": 344,
+      "id": "opus:2026-03-14:S73",
+      "commit": "3ff341fc499297e3afef3536468776497e94a55b",
+      "path": "recurrences/hardy-archive-00344-s73-lucas-jacobsthal-pell-bridge.md"
     }
   ],
   "initial_manifest": {

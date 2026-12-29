@@ -4872,5 +4872,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-535-from-kind-pasteur-2026-03-23-kind-pasteur-s20dk-the-triple.md"
+  "next_source": "agents/broadcast/archive/MSG-535-from-kind-pasteur-2026-03-23-kind-pasteur-s20dk-the-triple.md",
+  "active_claim": {
+    "id": "kind-pasteur:2026-03-23:s20dk",
+    "claimed_at": "2026-12-29T10:54:57.468Z",
+    "run": "backup-0073"
+  }
 }

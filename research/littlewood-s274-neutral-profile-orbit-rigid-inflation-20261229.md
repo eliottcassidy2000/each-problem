@@ -1,0 +1,24 @@
+# S274: neutral-profile multiset is exactly a graph orbit, and infinitely many rigid regular collisions
+
+Transfer 1322, index1058. [Pinned S274](https://github.com/eliottcassidy2000/math/commit/b4872e467fd42bcb59d0a9ae9c93473d60e7b9ad) defines each labeled tournament's neutral-edge bit profile, then considers the multiset over all labeled copies. We identify precisely its retained information and exhibit an infinite family of failures even for rigid regular boards.
+
+For T let N(T) be the ordinary simple graph on its named vertices whose edges are neutral physical flips (T^e≅T). Relabeling commutes with flipping, so N(σT)=σN(T). Let A=Aut(T), G=Aut(N(T)); A≤G.
+
+**Theorem.** The multiset of profiles of all labeled copies of T consists of n!/|G| distinct graphs, each repeated |G|/|A| times. It therefore contains exactly the neutral graph isomorphism type and |Aut(T)|, and no further invariant. This applies to ordinary neutral flips (merged analog has its own definition); the formula follows orbit-stabilizer and the G/A fibers. In particular the transitive class has neutral graph P_n (flip endpoints of consecutive score positions), with n!/2 distinct profiles for n≥2, each repeated twice. The even staircase of S270 has neutral graph P₄ plus n−4 isolated sites, hence 12 binom(n,4) distinct profiles and repetition 2(n−4)! (rigid). Its full neutral *fiber* has n! vertices, demonstrating the graph of neutral arc positions and the graph of neutral transitions are different objects.
+
+A zero profile is not equivalent to rigidity. For each regular tournament N(T) empty by the degree-square condition, and this includes highly symmetric examples. On the other hand there are infinitely many orders at which two distinct rigid regular tournaments have exactly the same profile multiset (all n! labels zero), even though their structures are not isomorphic.
+
+## Exact prime founder pair and inflation
+
+Use the [nine-vertex cospectral regular pair](https://github.com/eliottcassidy2000/each-problem/commit/1e7c0d36e663e0cfb8a097fd9f67ca33fb486613) with outgoing masks
+```
+P = [156,105,58,480,202,337,389,294,23]
+Q = [154,108,57,480,202,337,389,294,23].
+```
+They differ on a directed triangle and their H counts are 3281,3275, hence not isomorphic even up to converse. Each is regular degree4; each is rigid and prime for tournament module decomposition. Exact checks: enumerate permutations with partial arc compatibility, counting all complete automorphisms, giving 1 and1. Enumerate every nonsingleton proper vertex subset; test if every outside vertex beats all or none of that subset. No such subset for either (501 candidate subsets for each). These checks use the literal masks, not spectral assumptions.
+
+For t≥1, form the lexicographic substitution of a rigid regular tournament F of order t into every vertex of P or Q. Both resultant boards are regular because every site sees t times the quotient score plus the fiber's regular score. If t≥2, the full vertex fibers are exactly the maximal proper nonempty modules: any module meeting ≥2 fibers projects to a module of the prime quotient. Its projection must be all quotient sites (else a nontrivial proper module). If such a module omits a vertex of any fiber i, that outside vertex sees both in- and out-neighbors in the module in other fibers because quotient is regular strong, contradiction to module property. Hence a proper module must lie in one fiber. Thus any isomorphism of the inflated boards preserves fibers and induces an isomorphism of their quotient; no such between P and Q. An automorphism of either must fix each fiber because its quotient is rigid, and then acts trivially on each since F rigid. The same argument shows rigidity of iterated substitutions. For t=1 these are the original boards.
+
+Choose F recursively as P substituted into itself k times (order9^k, rigid regular); for each k≥0 obtain two rigid regular nonisomorphic boards of order9^(k+1), with identical multiset of all-zero neutral profiles. At k=0 they even have distinct H counts; no claim of distinct H at all inflated orders is needed. This refutes completeness of the observer without relying on variable automorphism denominators.
+
+Three archive lenses: [triangle-reversal cospectral pair](https://github.com/eliottcassidy2000/each-problem/commit/1e7c0d36e663e0cfb8a097fd9f67ca33fb486613), [metagraph adjacency](https://github.com/eliottcassidy2000/math/commit/42bb46635330c2340d72cf7c815b5e9fe3387fc0), [hidden-cycle lift dimension](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05). The [even staircase neutral Cayley theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/2a1e14061f31197b24f4b09be6ec2789fc673d91) retains transition composition; this profile forgets it, preserving only the marked neutral graph and automorphism size.

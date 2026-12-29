@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 27,
+  "next_chunk": 28,
   "completed": [
     {
       "chunk": 66,
@@ -521,6 +521,15 @@
       ],
       "commit": "274c434744f433642601a13612fc1113e513f005",
       "topic": "guarded prime toggle Boolean degree and exact conservative Fredkin circuit tariff"
+    },
+    {
+      "chunk": 27,
+      "lines": [
+        13001,
+        13500
+      ],
+      "commit": "18adb19676d6e88611fda26221197aca61cba264",
+      "topic": "prime matching phase shores intrinsic gauge quotient, exact converse counts and triangle read code"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

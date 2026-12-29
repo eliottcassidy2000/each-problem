@@ -2,7 +2,7 @@
 
 Use the [audited family](https://github.com/eliottcassidy2000/each-problem/commit/b748c3c47cb3d3cafcb38ecfe3160ad00d7aa44d), k>=2. Since X=x A, an input mapping to X=0 lies in x=0 or A=0; these two loci are disjoint because A=1 whenever x=0.
 
-On x=0, expand P and Q in u=xy,v=x²z. P_u(0,0)=1 (also forced by the normalized derivative), so Y=y. Q_v(0,0)=-k. Hence Z=-k z+B_k y², with B_k the coefficient of u² in Q. (Direct expansion gives B_k=k(k+2)(k+1)/2; the coefficient is not needed for uniqueness.) Thus the x=0 sheet maps isomorphically onto the entire X=0 output plane by a triangular polynomial map.
+On x=0, expand P and Q in u=xy,v=x²z. P_u(0,0)=-1, since (k-1)(k+1)-k²=-1; hence Y=-y. Q_v(0,0)=-k. Hence Z=-k z+B_k y², with B_k the coefficient of u² in Q. (Direct expansion gives B_k=k(2k²+3k+2)/2; the coefficient is not needed for uniqueness.) Thus the x=0 sheet maps isomorphically onto the entire X=0 output plane by a triangular polynomial map.
 
 On A=0, x!=0 and the formulas reduce to
     Y=(1+2r/(k-1))/x,

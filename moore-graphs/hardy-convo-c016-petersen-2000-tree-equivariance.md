@@ -61,3 +61,6 @@ Despite every nonidentity class differing, Burnside gives 2184/24=91 orbits on B
 * [Metagraph stabilizer weight gcd](https://github.com/eliottcassidy2000/proven-conjectures/commit/fbaf21444640c9e31c29e29910b2f844a41d18db): unmarked counts can match while stabilizer data differ.
 
 Next: find a correspondence preserving the common 5-primary structure via B, pricing the dyadic defect. Does not establish a new Moore graph or Chan–Pak. The other C016 lenses (84/89 Fibonacci and signed hinge) remain available for later synthesis.
+
+## Exact natural 5-primary transport (follow-up)
+The answer to the final question is positive. Let L5=5I−J5. Direct incidence multiplication gives BL=L5B (both equal 5B−2J5×10) and by transpose LB^T=B^T L5. Both incidence maps preserve the respective zero-sum lattices, as column/row sums are constant. Therefore B and B^T induce S5-equivariant homomorphisms on critical groups. On K(K5), BB^T=3I+J5 acts as multiplication by 3, an automorphism of its 5-primary group. Since K(P) and K(K5) have 5-primary groups of equal order 125, B restricts to a genuine equivariant isomorphism there, inverse 2B^T (3·2≡1 mod5). Its kernel is exactly the dyadic group (Z/2)^4. Thus the spectral factor admits a *natural integral odd-primary transport* even though neither the full group nor the full tree set splits equivariantly.

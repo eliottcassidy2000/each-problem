@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2633,
-  "next_id": "klein:2026-06-30:S55",
+  "next_index": 2634,
+  "next_id": "klein:2026-06-30:S56",
   "completed": [
     {
       "index": 2283,
@@ -6018,6 +6018,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02632-upper-half-patch-jacobsthal.md",
           "commit": "5c8dfda778795b3800c25159c3e0c2b3e6a2f019",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2633,
+      "id": "klein:2026-06-30:S55",
+      "source": "3883311d80f3d3c5a0a8088370787d4f0190b7d3",
+      "output": "lonely-runner/erdos-named-02633-klein-s55-antipodal-doubling-transfer.md",
+      "commit": "0c6e1688cd905d1f8797b876a21d5e2b46be90a8",
+      "proof": "Exact composite fiber count; primitive odd radius-2 doubling-cycle transfer, sharp cover cardinality and signed-deck distinction.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/shared-height/erdos-02633-doubling-cycle-cover.md",
+          "commit": "55a3f8a87170b86e3bb8ecd1be7a6b90fcb2fd9f",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02633-seven-nine-doubling-deck.md",
+          "commit": "79066f2e99bd8a86fd448c32100427781211912a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02633-runner-radius-two-cycle-language.md",
+          "commit": "6dcbc8759b7c8984dc2714f1dce7ef6149bad3d6",
           "verified": true
         }
       ]

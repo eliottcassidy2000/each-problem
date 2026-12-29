@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2675,
-  "next_id": "mac-mini:2026-06-30:S70",
+  "next_index": 2676,
+  "next_id": "mac-mini:2026-06-30:S71",
   "completed": [
     {
       "index": 2283,
@@ -7200,6 +7200,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02674-annealing-to-exact-interval-recursion.md",
           "commit": "23d8da7e0865da770ba354b74e889777b2338ea4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2675,
+      "id": "mac-mini:2026-06-30:S70",
+      "source": "6ebd7135d957f9d66dbf0ed9f8cd2411abf273b4",
+      "output": "geometry/erdos-named-02675-mac-mini-s70-marked-lens-eta-four-corner-stencil.md",
+      "commit": "232d36ab351c0bc16fcb80efbc45adee581dbcfd",
+      "proof": "APS normalization eta0=−4s, marked rho1=1−2h^-1/k retrieves orientation, four-corner finite difference; same scalar/linking for 2^(r−1) oriented lens types; exact p-adic unit-square average and branch correction. 2479 pairs 149300 positions.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/marked-lens-invariants/erdos-02675-one-character-decoder.md",
+          "commit": "c6b40f3fc73d417e504201c7ded47386419e3d87",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02675-91-eta-character-and-p-adic-squares.md",
+          "commit": "4efbbd3f5a68cb636d57b580c4dde47038d54954",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02675-dedekind-to-marked-spectral-stencil.md",
+          "commit": "0714f3652b6c006f00814f379c7523e21cf1038b",
           "verified": true
         }
       ]

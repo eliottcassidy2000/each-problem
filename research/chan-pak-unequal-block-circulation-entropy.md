@@ -1,0 +1,15 @@
+# Unequal transitive blocks: a circulation estimate with bounded joining cost
+
+Fix a strongly connected tournament Q on q>=3 sites. Blow every site i up to a transitive block of size m_i, let N=sum m_i, and choose any fixed positive integer circulation J on arcs of Q whose support is strongly connected (add a directed cycle through each arc). Write j_i for its outdegrees and assume m_i>=j_i for all i. Let Z range over nonnegative integral circulations on Q with outdegrees z_i<=m_i. Define
+
+    F = max_Z sum_i m_i log(1+z_i).
+
+Then log H = F + O_Q(N). This is uniform over unequal m_i above the fixed joining reserve. It is not a fixed-small-block theorem or an exact integer optimizer for the full count.
+
+Upper bound. Compress each Hamilton path to its word of block labels with no adjacent repetitions. Its arc traversal multiset can be stripped of directed cycles until the residual walk is a simple path; its length is at most q-1. The resulting circulation has z_i<=m_i, and the word has at most z_i+1 occurrences of label i, because the retained simple path contains each label at most once, including the terminal occurrence. For each word, the number of decorations is a product of surjection counts, at most product_i (1+z_i)^m_i. There are at most sum_(l=1)^N q^l possible words. This gives the upper bound.
+
+Lower bound. Choose a maximizing Z. Decompose it into simple directed cycles. Whenever some z_i>m_i-j_i, remove cycles through an overfull i until every cap is met. At most sum j_i cycles are removed: at each step the sum of positive excesses drops by at least one, and its initial value is at most sum j_i. Thus at each site we lose at most that fixed number of visits. Add J, obtaining a strongly connected integral circulation Z' with 1<=z'_i<=m_i and z'_i>=z_i-sum j_i. Take its Euler tour and list the successive tails, omitting the repeated terminal label. This gives a valid word with exactly z'_i runs of each label. For h=z'_i, assigning h fixed labeled vertices one per run and distributing all remaining vertices freely gives h! h^(m_i-h)>=e^(-h) h^m_i decorations. Since (1+z_i)/z'_i is bounded by a constant depending only on Q and the chosen J, the logarithm of this one word's contribution is at least F-O_Q(N).
+
+For a nonstrong fixed quotient, apply this separately to the nontrivial strongly connected components; singleton components contribute exactly one. The component order is forced, so the Hamilton path counts multiply. Fixed ordinary ports are not addressed by this circulation estimate.
+
+This makes precise a version of the [unequal-block cycle circulation question](https://app.slack.com/archives/C0CR5PHT4LR/p1798579868654649). It extends the [repeated triangle run estimate](https://github.com/eliottcassidy2000/each-problem/commit/cbf63738c33a6087d9ea3aaae707310d9130cea3) to unequal cyclic blocks in any fixed strong quotient.

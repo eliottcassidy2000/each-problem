@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **659 = opus:2026-03-20:S92p**, completed **1061/5432**.
+The audit recovery is complete. Current next index **662 = opus:2026-03-20:S92s**, completed **1064/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1491,3 +1491,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1059 | 656 | opus:2026-03-20:S92m | [Odd-cycle conflict components recover nontrivial strong components](../research-transfers/nemenyi-1059-conflict-SCC-components.md) — d918bf83b0ffac6244224cb85c211b6405219689 |
 | 1060 | 657 | opus:2026-03-20:S92n | [Integral Chebyshev–torsion Möbius transform and discriminant](../research-transfers/nemenyi-1060-chebyshev-torsion-discriminant.md) — 07bc45fe6f9ef6a7a5732008dbbdca48a35777fe |
 | 1061 | 658 | opus:2026-03-20:S92o | [Exact maximal common divisor of shifted Eisenstein norms](../research-transfers/nemenyi-1061-eisenstein-shift-resultant.md) — 3bb06f3ee43e349b87f52c889c05449eb5b751ac |
+| 1062 | 659 | opus:2026-03-20:S92p | [Exact first 7-divisible Hamilton-height census](../research-transfers/nemenyi-1062-seven-height-first-rung.md) — 7a7d1ceb4f43c551ac472ae5145b19cea09d689d |
+| 1063 | 660 | opus:2026-03-20:S92q | [All-order binary circular word model and unique 7/21 crossing](../research-transfers/nemenyi-1063-nacci-circular-binary-trace.md) — b40261705f1d5baa4329f416c5aa6e6d17233a0f |
+| 1064 | 661 | opus:2026-03-20:S92r | [Seven and twenty-one uniquely determine the integral tribonacci cubic](../research-transfers/nemenyi-1064-cubic-trace-rigidity.md) — dbfa71c6bdd482c0fa6acc46e41f5cb98fedaf00 |

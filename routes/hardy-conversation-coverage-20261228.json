@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 15,
+  "next_chunk": 16,
   "completed": [
     {
       "chunk": 66,
@@ -413,6 +413,15 @@
       ],
       "commit": "1a0eb9edc7ea3437bd2c31ff78108f6729ba0630",
       "topic": "optimal repeated literal edge read budgets after cut deck for every error/erasure distance"
+    },
+    {
+      "chunk": 15,
+      "lines": [
+        7001,
+        7500
+      ],
+      "commit": "cfa31de68fd2a4aeb25ffd9c9b853705f8763c33",
+      "topic": "physical divisor zero-board: weighted Smith spectrum, Möbius inverse, exact binary Jordan ladder"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

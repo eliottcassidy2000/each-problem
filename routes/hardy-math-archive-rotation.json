@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 368,
+  "next_index": 369,
   "completed": [
     {
       "index": 5227,
@@ -3333,6 +3333,12 @@
       "id": "S116c",
       "commit": "38bcd71eb67a50e5d1560a85e0a6fe9820e21738",
       "path": "number-theory/hardy-s116c-rapidity-endpoint-log-weight-transition.md"
+    },
+    {
+      "index": 368,
+      "id": "S116c2",
+      "commit": "10a6a66c5a2459ddd7ca7d9661d4252a6e5ef9fa",
+      "path": "abstract-structures/hardy-s116c2-coherent-rapidity-phase-aliasing.md"
     }
   ],
   "initial_manifest": {

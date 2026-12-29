@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **674 = opus:2026-03-20:S93d**, completed **1076/5432**.
+The audit recovery is complete. Current next index **677 = kind-pasteur:2026-03-21:S14**, completed **1079/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1506,3 +1506,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1074 | 671 | opus:2026-03-20:S93a | [Strong two-power difference heights and all even Eisenstein rungs](../research-transfers/nemenyi-1074-strong-two-power-gap-family.md) — 689a013272b4bb9c721a54e003d93db34a200385 |
 | 1075 | 672 | opus:2026-03-20:S93b | [Sharp finite dark-state observability horizon](../research-transfers/nemenyi-1075-dark-state-observability.md) — 52622009c93204b064781ac54bba462bb1b103fa |
 | 1076 | 673 | opus:2026-03-20:S93c | [Sharp rank-majority cycle certificates and limits of confidence scores](../research-transfers/nemenyi-1076-majority-logit-cycle-margin.md) — 95aac13dc410d2932af3d08cdad52f8e5ffba2af |
+| 1077 | 674 | opus:2026-03-20:S93d | [k-nacci resultant seam](../number-theory/knacci-resultant-periodic-seam-20261229.md) — 8e5e9fd0206359e7f6cbb7c27824319ed3891c3b |
+| 1078 | 675 | kind-pasteur:2026-03-21:S12 | [exact Cartan energy with independent rows](../tournaments/attention-cartan-iid-row-exact-energy-20261229.md) — 6288171933873921c1d13a5cb541143e47616f66 |
+| 1079 | 676 | kind-pasteur:2026-03-21:S13 | [sharp commutant bound and switching equality](../tournaments/skew-commutant-maximality-switching-drt-20261229.md) — fb8c8fa49cbe111dec5581da5012eade1fe3e376 |

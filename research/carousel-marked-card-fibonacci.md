@@ -1,0 +1,15 @@
+# Exact named deletion-card probabilities in the excess-one carousel layer
+
+Use the [monomer–domino chart](https://app.slack.com/archives/C0CR5PHT4LR/p1798578955179879), with coordinates x -> -2x mod n. A carousel edge becomes a clockwise jump (a,a+g) of odd length 1<=g<=n-2. This edge is flipped precisely if the sites a and a+g are consecutive monomers: both endpoints are monomers, and the interior arc is tiled by the forced pairs (a+1,a+2), (a+3,a+4), ..., (a+g-2,a+g-1).
+
+For any nonempty bank E of named carousel edges, form the union of its forced monomers and dominoes. First deduplicate identical forced tiles. If two distinct forced tiles overlap, no board flips all of E. Otherwise, delete all forced tiles from the cyclic site array, leaving unforced path lengths l_1,...,l_j. There are exactly product_i F_(l_i+1) labeled boards flipping every edge in E. This is because no tile can cross a forced site and each free path has the Fibonacci count. There is no need to subtract the one-monomer exceptions: E marks at least two distinct monomers, and their number is odd. The empty E has L_n-n boards.
+
+The winding-refined version replaces F_(l+1) by P_l(z), with P_0=1, P_1=z, P_l=z P_(l-1)+P_(l-2); multiply the product by z^m for the m distinct forced monomers. The coefficient of z^(2w+1) counts the winding-w boards. For the empty E use the full cyclic tiling polynomial minus n z.
+
+Fix any named deletion card, and let C list the original carousel edges with both endpoints surviving. The preceding counts C_E(z) give its exact induced-board law. For an exact flip pattern S subset C, its enumerating polynomial is sum_{S subset E subset C} (-1)^(|E|-|S|) C_E(z). Equivalently the joint probability generating polynomial, before normalization, is sum_{E subset C} C_E(z) product_{e in E}(t_e-1). This retains individual deletion labels; there is no rotation averaging. It does not establish the proposed minimum number of Hamilton cycles on a maximal-deletion damaged card.
+
+One edge check: at step k-d, the transformed gap is 1+2d and the free path has n-2d-2 sites, so its count is F_(n-2d-1) = F_(2(k-d)). Selection depends on the original step even after averaging uniform labeled repairs.
+
+Independent exhaustive check: for n=3,5,7,9,11,13 enumerate all monomer sets of size at least three whose cyclic gaps are odd. Compare the forced-tile formula with the direct count for every unordered pair of named edges, allowing equality. All 5,579 comparisons agree.
+
+Related lenses: [the two-sheet transition chart](https://github.com/eliottcassidy2000/each-problem/commit/dfd37bdc34a43868ce4824fb72bc3d565dfdc32f), [the marked determinant deck](https://github.com/eliottcassidy2000/each-problem/commit/87e1d76d63184ec569f3fb64df562c1f679b9151), and [Jacobsthal path versus cycle](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13).

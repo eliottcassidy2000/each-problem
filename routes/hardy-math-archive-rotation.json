@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 370,
+  "next_index": 371,
   "completed": [
     {
       "index": 5227,
@@ -3345,6 +3345,12 @@
       "id": "S116c3",
       "commit": "1e8873de85f08a22aed56f7327c4f1db54a4f59c",
       "path": "hardy-circles/hardy-s116c3-critical-window-rapidity-gas-and-sharp-residual.md"
+    },
+    {
+      "index": 370,
+      "id": "S116d",
+      "commit": "2760365d714ba79d28dc8daa9d026f05d147f908",
+      "path": "graph-theory/hardy-s116d-carbon-tree-line-graph-path-enumerator.md"
     }
   ],
   "initial_manifest": {

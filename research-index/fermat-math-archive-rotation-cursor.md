@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1113/7425**. Next expanded **7049**, base 2347 metagraph_window_memory_and_hidden_lines_20261207. Wrap at 7424→0 until 5936.
+Completed **1114/7425**. Next expanded **7050**, base 2348 moore57_primitive_holonomy_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1214,3 +1214,5 @@ Completed **1113/7425**. Next expanded **7049**, base 2347 metagraph_window_memo
 
 | 7047 | 2345 | metagraph_generating_functions_retained_memory_20261207 | [Exact three-window GCD defect and all-gap pair independence](https://github.com/eliottcassidy2000/each-problem/commit/583bdcd719ae4b78b41f2461fa6f98a1b8d92728) |
 | 7048 | 2346 | metagraph_score_rotor_mirror_20261207 | [Blue-loop quadratic rarity and centralizer census through 16](https://github.com/eliottcassidy2000/each-problem/commit/6f466e4d942cf1eccc43e238ddbcd0302ea827f5) |
+
+| 7049 | 2347 | metagraph_window_memory_and_hidden_lines_20261207 | [Noisy window reflection spectrum and Gaussian cutoff](https://github.com/eliottcassidy2000/each-problem/commit/80bf01ce71e5ead42fa1ccaaef2ce3e821099d7f) |

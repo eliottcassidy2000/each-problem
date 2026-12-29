@@ -1,0 +1,15 @@
+# A six-cycle realizes the sharp cost-two cut at every minimum order
+
+For every k>=4, use the carousel on n=2k+1 cyclic vertices, with arcs of forward length at most k. Reverse the directed hexagon
+
+    0 -> k -> k+2 -> 1 -> 3 -> k+3 -> 0.
+
+Its lengths are k, 2, k, 2, k, k-2. The sum is 2n, so its reversal increases distance from the transitive order by six minus twice two, or 2. All six vertices are distinct. The directed cycle switch preserves regularity and thus arc connectivity k.
+
+Delete the k-1 vertices outside the interval [1,k+2]. In the original card the only arc pointing backward in the ordinary linear order is (k+2)->1; every other difference is at most k. The switch changes this arc and the two internal arcs 1->3 and k->k+2; the other three switched arcs touch the deleted set. This gives the one-way cut {1,2,3} -> {4,...,k+2}. In the full tournament {1,2,3} is a directed-triangle module: 0 and k+3,...,2k all point into it, while it points to all of 4,...,k+2.
+
+There is no smaller cut. Indeed, after at most k-2 deletions every two-successor arc of the *cyclic survivor order* is present in the original carousel (distance at most k). If a cut has no arcs from one shore A to the other B in the switched card, its original A->B arcs must be on the switched six-cycle and hence form a matching. At each adjacent A/B seam in the survivor order, the preceding survivor therefore cannot be in A, since its two-successor arc shares the same B endpoint; likewise the following survivor cannot be in B. Both runs at every A/B seam are singleton runs. The whole survivor order therefore alternates, and there are more than three seams because at least k+3>=7 vertices survive. This is impossible in the matching carried by a six-cycle. Vertex connectivity is exactly k-1.
+
+Together with the [excess-one obstruction](https://github.com/eliottcassidy2000/each-problem/commit/213e8deab09b163079ca70fcb7c2ac48dbd7d6f3), this gives the first bad regular layer exactly at excess two, separately for every k>=4. For k<=3, the general regular lower bound ceil((2k+1)/3)=k excludes this kind of failure at *any* budget. Under the [two-sheet decoder](https://app.slack.com/archives/C0CR5PHT4LR/p1798579043508079), the switch here is on the single simple two-winding sheet, not a union of two one-winding cycles.
+
+Finite cross-check: enumerate length L=2w+c positive carousel-step lists summing to wn for c=1,2; stop when a vertex is repeated before closure. For c=2 include each simple cycle and all edge-disjoint unordered pairs of c=1 cycles. Keep the least bitmask over all cyclic rotations and test every (k-1)-deletion card by forward and reverse reachability. At k=4 there are 135 representatives, 37 from single cycles, with one disconnected representative. At k=5 there are 750, 170 from single cycles, with three disconnected representatives. All four have nontrivial modules, tested against all vertex subsets. This does not exclude prime examples at higher order.

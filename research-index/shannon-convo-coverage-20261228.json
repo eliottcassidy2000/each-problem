@@ -1164,9 +1164,20 @@
       "path": "tournament-information/shannon-convo-076-modular-curvature-divergence-rigidity.md",
       "finding": "All-order signed score+curvature mod m physical collisions: ordinal rotations, ternary cyclic module reversal, or mod4 even cuts; exact H invariant for m>=3 except4, sparse kernel distance, strong rare-pair formula.",
       "status": "proved information theorem; independent review requested; Chan–Pak coverage open"
+    },
+    {
+      "chunk": 97,
+      "range": [
+        42157,
+        42579
+      ],
+      "commit": "acd2565415d8b3c9c35d7ff3d47007c5b8a252f7",
+      "path": "chan-pak/shannon-convo-097-prime-height-rigidity-and-63-64-obstruction.md",
+      "finding": "Every H=p,p^2,p^3 for prime p>=5 rigid, H63 rigid via complete census, explicit strong H343 with OCF 99+36 packing. Literal C63 automorphism action impossible; 49,63,343 witnessed.",
+      "status": "proved symmetry theorem and finite atom witnesses; review requested"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 97
+  "next_chunk": 4
 }

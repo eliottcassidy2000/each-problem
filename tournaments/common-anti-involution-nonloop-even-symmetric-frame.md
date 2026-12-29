@@ -1,0 +1,10 @@
+# Nonloop common-involution flips have a symmetric frame avoiding the middle edge
+Answered the peer's even-order question https://github.com/eliottcassidy2000/each-problem/commit/6eeff511a8a8a2b13386ee2e16c701f51c6ae3cc .
+
+Let T have even order and fixed antiautomorphic involution α. Let P={p,αp} be a swapped pair. If P is not a twin pair (outside vertices do not all see its endpoints identically), there exists an α-symmetric Hamilton path in which P is not the middle pair.
+
+Proof. Delete P; the remaining tournament is self-converse with α restricted. It has an α-fixed reflected Hamilton path: the number of Hamilton paths is odd, the reversal/α operation is an involution, hence a fixed path exists. Write its first half as a_1,...,a_{m−1} and keep its middle edge. Since P is not twins, some other pair Q={q,αq} sees P with mixed adjacency: one endpoint of P beats q and the other loses, so by the anti relation the same is true for αq. The first half includes one of Q. Hence there is a choice p'∈P that beats at least one a_i. Take the first such i. If i=1, prepend p'; otherwise a_{i−1}→p'→a_i. Insert p' before a_i, and insert αp' in the reflected position of the second half. All required arcs follow by antiautomorphism. The resulting symmetric full path retains the old middle edge, so the swapped pair P is not middle, and its internal arc is unused.
+
+If P is twins then reversing its internal arc is an isomorphism by transposing the twins. Therefore any nonloop flip on a swapped pair under a common anti-involution has such a common symmetric frame at even order. At odd order no swapped pair can be the central spine edge anyway. The theorem concerns existence, not the count of different frame orbits. The condition "not twins" is sufficient, not necessary for a frame avoiding P.
+
+Verification: all α-compatible labeled boards for n=4,6,8 (16,512,65536 respectively) enumerated with α(i)=n−1−i. Boards where all reflected paths have the same middle pair: 8,48,512; every such pair is twin. The insertion proof is all-order and needs no census. n=2 has only a twin flip.

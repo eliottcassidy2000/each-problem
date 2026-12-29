@@ -1,0 +1,13 @@
+# Universal marked-root chart restriction for affine-space sources
+
+Let a family of binary degree-d forms have polynomial coefficients on an arbitrary affine parameter variety B. Let J be the incidence of a simple marked projective root, and suppose a connected component X of J is isomorphic to affine space. Let r:X->P¹ be its marked-root map. The derivative at the simple root is a nowhere-vanishing section of r*O(d-2), so this particular line bundle is trivial. This holds independently of linear or nonlinear coefficient constraints. On X=A^m the line r*O(1) is itself trivial by Pic(A^m)=0. Choose a trivialization and write the root map [U:V] for polynomial functions U,V on X with no common zero. They generate the unit ideal, so there are polynomial a,b with aU+bV=1.
+
+For the form F encoded by X, homogeneity and F(U,V)=0 give a literal factorization in O(X)[S,T]:
+
+    F(S,T) = (V S-U T) G(S,T),
+
+where G is homogeneous of degree d-1. To see that the coefficients of G are polynomial globally, cover by U!=0 and V!=0; local division by the corresponding unit leading coefficient gives a quotient on each chart and uniqueness makes them agree. Equivalently the unimodular row (U,V) extends to the invertible determinant-one matrix with other row (-b,a). Substituting its inverse linear coordinates reduces division to division by a coordinate monomial. The simple-root requirement says G(U,V) is a nowhere-zero polynomial, hence a nonzero constant. Its value is the derivative register in the chosen trivialization.
+
+This provides a necessary polynomial identity for *arbitrary* nonlinear families, and an explicit test that does not depend on a Picard computation on the original incidence. It does not imply r is constant: for example nonconstant polynomial maps to P¹ exist with coordinates (x,xy-1), which have no common zero. Nor does G(U,V) constant force F to have bounded degree or the parameter map to be invertible. Those would be unjustified extrapolations.
+
+Compare the [homogeneous anchor obstruction](https://github.com/eliottcassidy2000/proven-conjectures/commit/55f6b7d17c2ba85b06fd00be27cd61f3e3ec032c) and [inhomogeneous affine-block obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798583499989439). The remaining genuinely nonlinear search can be framed as a marked polynomial factorization with constant resultant at its linear factor. This is a necessary identity for affine-space sources, not an existence classification or a planar Jacobian proof.

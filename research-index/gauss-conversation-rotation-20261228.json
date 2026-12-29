@@ -2316,7 +2316,19 @@
         "F=U+S divisor Fano plane",
         "Petersen rooted tree product S4 obstruction"
       ]
+    },
+    {
+      "id": "T27.2",
+      "commit": "3ce328c6d13c095ddbdc11a75b54ad0eac39200c",
+      "topics": [
+        "bilayer Chan-Pak construction proposal and core oddness obstruction",
+        "signed Collatz digit sum and carry reservoir",
+        "128/125 contraction margin",
+        "Fano line complement",
+        "GL2(F3) double cover and sign section",
+        "63 CRT"
+      ]
     }
   ],
-  "next": "T27.2"
+  "next": "T27.1"
 }

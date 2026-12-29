@@ -1,0 +1,20 @@
+# Transfer 465 — S48: local repeated-path quotient and exact degree-four killer class
+
+The [S48 archive](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-117-from-kind-pasteur-2026-03-09-kind-pasteur-s48-session-clos.md) indeed refuted distinct-path β3<=1; the [recovered five-witness integral audit](https://github.com/eliottcassidy2000/each-problem/commit/4e31f28502a5125c8d7826e0b40bc8962b057c94) proves each has H3_dist=Z² but H3_reg=Z and their comparison is a primitive rank-one quotient. Hence the unrestricted *regular* β3 bound still remains open. Separately [peer's new regular zero-inclusion witness](https://github.com/eliottcassidy2000/proven-conjectures/commit/c23a17292b53c9db21281c905228c2fae56f88c0) refutes the regular deletion-injectivity premise, not the rank bound.
+
+## An all-order local formula for the change of chain group
+Let C=Ω_reg, D=Ω_dist, Q=C/D. Since a tournament has no directed two-cycles, regular allowed paths of length <=2 are necessarily distinct; Q_i=0 for i<=2. The only repeated allowed length-three words are (v,o,i,v), with o in outshore O_v and i in inshore I_v, o→i. These index the edges of the bipartite graph B_v on O_v⊔I_v. Deleting endpoints gives allowed distinct faces, deleting the two interiors gives forbidden repeated faces (v,i,v) and (v,o,v) of opposite signs. No distinct path can contribute to either of those rows. Thus repeated-path coefficients in Ω3 are exactly the signed integral graph cycle lattice of B_v, independently for each v. There is a literal direct sum decomposition
+ Ω3_reg=Ω3_dist ⊕ ⊕_v Z1(B_v;Z),
+ and rank Q3=Σ_v (|E(B_v)|−|V(B_v)|+c(B_v)), isolated vertices counted.
+The boundary on Q3 is zero because Q2=0. This does NOT say that Q3 consists of homology classes: the boundaries from Q4 may kill them all. The formula keeps the full rooted named cycle support, not just 3c3 (the extra raw words).
+
+## Full low-degree comparison in the three isomorphism types
+Replay unit pivots on the two distinct eight-site types from the audit and the nine-site witness through p=5. The extra per-root cycle ranks on the five actual masks (in archived trial order 973,1179,1202,2064,1946) sum to 6,14,14,6,11. These exactly equal Ω3_reg−Ω3_dist from the earlier raw ranks; every Q3 is killed by Q4 since rank([F;N])−rank(F) is 6,14,14,6,11 there, with the same unit pivots.
+
+For completeness the p5 (allowed count, full rank, forbidden rank) triples, as computed independently with integer unit reduction, are:
+- 973 distinct (916,885,832), regular (3382,3267,3182).
+- 1179 distinct (1032,960,855), regular (3930,3447,3227).
+- 1946 distinct (2188,2070,1934), regular (6420,6092,5889).
+Combine p4 triples from the audit: respectively (552,499,440)/(1016,931,865), (612,507,420)/(1140,920,818), (1044,908,793)/(1743,1540,1413). Hence H4_dist=H4_reg=0 integrally in all three types. The exact sequence of 0→D→C→Q→0 now shows H4(Q)≅Z, mapping isomorphically to the primitive kernel of H3_dist→H3_reg; H3(Q)=0 by the repeated-face projection rank just checked. This identifies a **single new quotient degree-four class**, not just a drop of Betti rank. The 12-term repeated four-chain of the earlier audit represents its generator. No claim about Q at higher degrees or every tournament.
+
+Archive lenses: [S48 mistake correction](https://github.com/eliottcassidy2000/math/commit/11e35ae9a60c70cb83d3ec85cb261563d033cd50), [mod-p counterexample trials](https://github.com/eliottcassidy2000/math/commit/55b14ab02a80f37e227f159bb56a496f59eda32a), [relative good-vertex architecture](https://github.com/eliottcassidy2000/math/commit/f22f76c31092bfbf790d177a1c96917ef4ba75c6). Peer [double-endpoint regular boundary](https://github.com/eliottcassidy2000/each-problem/commit/bb72adcac7902e662626db75ac629813bff8cc7a) gives a universal explicit cancellation in singleton suspensions; arbitrary rooted cycle banks need a separate argument. Next target: understand Q4→Q3 via local rooted bipartite cycle generators and how its kernel detects independent distinct H3 classes.

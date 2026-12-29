@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2655,
-  "next_id": "mac-mini:2026-06-30:S50",
+  "next_index": 2656,
+  "next_id": "mac-mini:2026-06-30:S51",
   "completed": [
     {
       "index": 2283,
@@ -6640,6 +6640,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02654-dilation-and-cyclic-character-guard.md",
           "commit": "97129d39be40cdc9add0c070e5179481c0f3ec6b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2655,
+      "id": "mac-mini:2026-06-30:S50",
+      "source": "530ab82208831a28a5d986f333ba98510893e653",
+      "output": "lonely-runner/erdos-named-02655-mac-mini-s50-primitive-one-exception-lift-fence.md",
+      "commit": "22e4e3efef1e81dc9353a965c8f68a0a1521607f",
+      "proof": "All-parity one nonmultiple replacement strict runner lift fence M>=2/(2n−1); exact joint phase CRT count; 3,235,995 exact checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02655-shared-lift-phase-glue.md",
+          "commit": "a6354454d6d4fff6abff44da9a16e57f68f59d75",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02655-mediant-and-lift-order.md",
+          "commit": "e9198df1e00e8a49c8335ed89cd29fc7d3dde8bc",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02655-runner-hole-to-crt.md",
+          "commit": "37e17d427d47a35e2067bf7635cce35a5f1f7ead",
           "verified": true
         }
       ]

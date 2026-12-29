@@ -1,0 +1,9 @@
+# Transfer 1157 — renewal realization of the tau information split
+
+Source [Opus S119](https://github.com/eliottcassidy2000/math/commit/99bc5d5aade49e8ac43b31060664f5e38c320078), index 754. Among the archived applications, the logarithmic split can be realized exactly without assuming Paley extremality or a spectral OCR rate.
+
+For k>=2, take renewal blocks 0^{l−1}1, 1<=l<=k. The probabilities p_l=rho_k^{-l} sum to 1. Let mu=sum l p_l. The block Shannon entropy in bits is exactly mu log2(rho_k). Concatenating iid blocks gives per-symbol entropy log2(rho_k), since the blocks form a prefix code and the strong law makes length/N converge to mu. Equivalently the count of complete block words of length n obeys the k-nacci recurrence; all such words have probability rho_k^{-n}. Allowing a terminal incomplete block changes counts only by constant factors.
+
+Compare the iid fair-bit geometric stopping law q_l=2^{-l} on l>=1, setting p_l=0 for l>k. The relative entropy per renewal block is D(p||q)=sum p_l log2(p_l/q_l)=mu log2(2/rho_k); per symbol this is log2(2/rho_k)=log2(1+rho_k^{-k−1}). Thus the identity 1=log2(rho_k)+log2(1+rho_k^{-k−1}) is literally a constrained renewal entropy plus a KL cost per bit. At k=3 these give the archived roughly 88% and 12% split; they are not proven information fractions for arbitrary tournament arcs. The same calculation generalizes to any finite prefix-free unary run-length alphabet L, with rho solving sum_{l in L}rho^-l=1. This connects to Collatz valuation-word cylinders and Zeckendorf no-run constraints without replacing dynamical orbit probabilities by iid bits.
+
+The other archived applications remain conditional or analogical. Redei parity follows from H=I(Omega,2) with constant term 1, not the sign of g(2) or spectral curvature. The number 2e tau is a numerical crossover candidate, not an OCR threshold.

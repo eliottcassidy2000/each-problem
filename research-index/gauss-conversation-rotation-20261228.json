@@ -1986,7 +1986,22 @@
         "Moore57",
         "Zsigmondy"
       ]
+    },
+    {
+      "id": "T19.2",
+      "commit": "d10c7d35b06f41fa6ad047f576ccfc80f01d8416",
+      "topics": [
+        "golden Collatz weighted inverse pressure",
+        "six unit residue potential",
+        "critical reciprocal ternary tree",
+        "simplex address count",
+        "Catalan 23 apex rigidity",
+        "Schanuel conditional",
+        "Moore polynomial expansion",
+        "odd floor law",
+        "quadratic period-three"
+      ]
     }
   ],
-  "next": "T19.2"
+  "next": "T14.2"
 }

@@ -3528,10 +3528,18 @@
       "output": "tournaments/shannon-S440-odd-burnside-five-bit-triple-seam.md",
       "commit": "73b09163b2c776e518517e63183932df8fa0b37a",
       "proof": "Odd A000568 five normalized low bits from at most three cycles; exact gcd-seam formula."
+    },
+    {
+      "index": 133,
+      "raw_index": 134,
+      "id": "kind-pasteur:2026-03-08:s39b",
+      "output": "tournaments/shannon-S441-cubic-time-seven-eight-cycles.md",
+      "commit": "5d41ae785a864f4b5f32140e26706f8224d18c13",
+      "proof": "Exact cubic-time matrix-power counts of directed 7 and 8 cycles with marked overlap corrections; 1396 independent boards."
     }
   ],
-  "next_index": 133,
-  "next_id": "kind-pasteur:2026-03-08:s39b",
+  "next_index": 134,
+  "next_id": "kind-pasteur:2026-03-08:s40",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3560,6 +3568,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 134,
+  "raw_next_index": 135,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

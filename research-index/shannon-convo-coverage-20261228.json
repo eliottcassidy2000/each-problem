@@ -1186,9 +1186,20 @@
       "path": "abstract-structures/shannon-convo-004-eight-state-nilpotent-clock-and-24-phase-obstruction.md",
       "finding": "Sharp 8-dimensional marked exterior triple, 11 minimal faithful permutation /24 transitive clock, metric 3-position preference iff b/a<2sqrt2/3 absent same-family guard.",
       "status": "proved algebraic and metric theorem; no developmental interpretation implied"
+    },
+    {
+      "chunk": 88,
+      "range": [
+        38347,
+        38832
+      ],
+      "commit": "5bceb892b1b0deec15ba486f1dfa89624295b24f",
+      "path": "arithmetic-tensor-geometry/shannon-convo-088-root-quantum-edge-entanglement-and-cross-smith.md",
+      "finding": "Exact rooted gradient-state entanglement across arbitrary edge partitions; cross-root Smith factors and efficient syndrome reconstruction",
+      "status": "proved scoped results"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 88
+  "next_chunk": 6
 }

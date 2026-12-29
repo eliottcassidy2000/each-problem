@@ -30,3 +30,14 @@ Type A has d choices of y with y→0, then d−1 choices of z, then d choices of
 There are d^4 allowed walks before forbidding repeats. A distance-three repeat can occur at either end; each costs d²(h+1), with intersection d(h+1). A distance-four repeat is disjoint from both and costs (A^4)00=2dh(h+1), using the two-step counts h and h+1 on forward and backward pairs and the zero diagonal (A is the ordinary adjacency matrix). No shorter repeats occur. Subtract the row rank from the surviving domain dimension to obtain the displayed formula.
 
 Three archive lenses: [literal boundary subspaces](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871) preserve the marked image, [theta-band separation](https://github.com/eliottcassidy2000/math/commit/97b5c20d5e07311b2e5c23fec42e5f249f325943) separates local from shared constraints, and [path-reversal degree drop](https://github.com/eliottcassidy2000/math/commit/5687d76c1c1fe69e7ba217917d737937df668203) supplies the reverse-root symmetry lens. For smaller primes the same incidence reduction applies if the requisite private pivots exist, but the all-prime rank assertion is not made here. The next chain's root-moving allowed differential still has to be analyzed separately.
+
+## Finite bridge: the formula holds from p=43
+
+The following checks only the exact local hypotheses, not numerical ranks. Multiplication by squares normalizes y→0 to y=−1 in type A and in the seam census, and 0→x to x=1 in type B. For every prime p≡3 mod 4 with 43≤p<191 all three counters are zero. There are 16 primes in this finite bridge. Combined with the character bound, the theorem therefore holds for all such primes p≥43. Smaller primes can lack a private middle pivot, so the bridge does not infer their ranks.
+
+```js
+const out=[];for(let p=7;p<191;p+=4){if(Array.from({length:Math.floor(Math.sqrt(p))-1},(_,i)=>i+2).some(i=>p%i===0))continue;const Q=new Set(Array.from({length:p-1},(_,i)=>(i+1)**2%p));const vs=[...Array(p).keys()];const f=(a,b)=>Q.has((b-a+p)%p);let na=0,nb=0,nc=0;const y=p-1,x=1;for(const z of vs)if(z&&f(y,z))for(const w of vs)if(w&&f(z,w)&&f(y,w)){if(!vs.some(x=>x!==w&&f(0,x)&&f(x,y)&&f(x,z)))na++;}
+for(const z of vs)if(z&&f(z,x))for(const w of vs)if(w&&f(z,w)&&f(x,w)){if(!vs.some(y=>f(0,y)&&f(x,y)&&f(y,z)&&f(y,w)))nb++;}
+for(const w of vs)if(f(w,y)){const X=vs.filter(x=>x!==w&&f(0,x)&&f(x,y)),Z=vs.filter(z=>z&&f(y,z)&&f(z,w));const seen=new Set([X[0]]);let old=-1;while(old!==seen.size){old=seen.size;for(const x of X)for(const z of Z)if(f(x,z)&&(seen.has(x)||seen.has(z))){seen.add(x);seen.add(z);}}if(seen.size!==X.length+Z.length)nc++;}out.push([p,na,nb,nc])}for(const [p,a,b,c] of out) if(p>=43&&(a||b||c)) throw Error([p,a,b,c]);
+console.log(out);
+```

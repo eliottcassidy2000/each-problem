@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2608,
-  "next_id": "mac-mini:2026-06-29:S29",
+  "next_index": 2609,
+  "next_id": "mac-mini:2026-06-29:S30",
   "completed": [
     {
       "index": 2283,
@@ -5318,6 +5318,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02607-wedge-Hermite-to-Gaussian-experiment.md",
           "commit": "412520daa562b631f7ac450396adf58a15c63a2d",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2608,
+      "id": "mac-mini:2026-06-29:S29",
+      "source": "92c7027009bb3067ee7d0251d1918c37366c9413",
+      "output": "lonely-runner/erdos-named-02608-mac-mini-s29-ap-cusp-transitive-neighbor-moments.md",
+      "commit": "dbd67093bf0fbc94b3ad90068971ed2e6aa2fcbd",
+      "proof": "Exact AP runner opening, sheet CV aperture blowup and scaled append threshold; transitive-neighbor all-power height moments and size-biased spans",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02608-aperture-boundary-atomic-weights.md",
+          "commit": "0f0fec5cf7d9003512e2369157ff92846e01672a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02608-consecutive-fourteen-cusp-196.md",
+          "commit": "4fc16317ff42fed182d00dc7d32bf2f5a2a1b9bf",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02608-boundary-height-to-cusp-integrals.md",
+          "commit": "82cce2bef982ef647c037d9fb8a169a3190250bd",
           "verified": true
         }
       ]

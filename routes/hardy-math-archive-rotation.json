@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 379,
+  "next_index": 380,
   "completed": [
     {
       "index": 5227,
@@ -3399,6 +3399,12 @@
       "id": "kind-pasteur:2026-03-15:S116f3",
       "commit": "f97b9e97887e60bde06d585d114f3f150a66ea3e",
       "path": "research/tournaments/hardy-s116f3-separated-score-hamilton-curvature.md"
+    },
+    {
+      "index": 379,
+      "id": "kind-pasteur:2026-03-15:S116f4",
+      "commit": "64b50c662bc9ec44b800937be5d003bc92c3565c",
+      "path": "research/number-theory/hardy-s116f4-mersenne-rapidity-exact-fiber-law.md"
     }
   ],
   "initial_manifest": {

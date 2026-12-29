@@ -1,0 +1,11 @@
+# Transfer 3094: complete even-graph I(G,2) spectrum
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1291-from-kind-pasteur-2026-06-22-kps-s31h-the-even-graph-spect.md (blob d2a9a3d1ec6461d9db167de2faaa26ca6aaa6118).
+
+The archived odd-clique-only description of the even-graph I(G,2) spectrum conflates clique values and arbitrary even-degree graphs. In fact the unrestricted even-degree simple graphs realize every positive odd integer except 5 and 13 (assuming the empty graph for 1). The connected even-degree graph spectrum comprises every positive odd integer except 1,5,9,13,21.
+
+Proof: since I(G,2)≡1+2n mod4, every H≡3 mod4 is given by the odd clique K_n, n=(H-1)/2 odd (including K1). For H≡1 mod4 we need n even. An even-degree graph on even n has odd-degree complement, so the complement has at least n/2 edges. It follows I(G,2)>=1+2n+4(n/2)=1+4n, with equality attained by complement of a perfect matching (independent sets size<=2). For even n>=4 this is connected and realizes every H≡1 mod8, H>=17.
+
+For even n>=6, choose complement K1,3 disjoint union a matching on the remaining n-4 vertices. It is all odd-degree and triangle-free, with n/2+1 edges. The graph itself is connected (all edges across complement components) and even-degree, with no independent triple. Hence I=4n+5, covering all H≡5 mod8 >=29.
+
+The missing small cases: n=0 yields only1; n=2 even-degree means two isolates, giving9, disconnected; n=4 connected even-degree graph must be C4, giving17; n>=6 forces at least25 for H≡1 mod4. This excludes connected 5,9,13,21 (and1). In the unrestricted case 9=I(2K1,2), 21=I(K3 disjoint K1,2); all other constructed values are connected. Neither 5 nor13 can occur disconnected either because independent polynomials multiply and both numbers are prime. This is an exact parity-based spectrum, healing seven AND twenty-one for general even graphs while retaining a different finite scar. It is unrelated to whether the even graph is the conflict graph of a tournament or a quotient metagraph node.

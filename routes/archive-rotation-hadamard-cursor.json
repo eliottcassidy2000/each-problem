@@ -5,8 +5,8 @@
   "scope": "Session-level records only: numbered guides, explicit numbered result packets and root session directories merged by ID; dated session packets; dated archive-log headings. Within day use numeric order then ID. Numbered guide dates inferred from nearest preceding numbered result packet only when date absent; chronology by session ID inside this lane. Standalone proof artifacts not separately counted unless explicitly session-level. Includes explicitly dated session syntheses in reflections; ordinary reflection files and unlabelled standalone notes remain supporting archive sources.",
   "total": 5413,
   "random_start": 5125,
-  "completed": 425,
-  "next_index": 137,
+  "completed": 428,
+  "next_index": 140,
   "completed_records": [
     {
       "index": 5125,
@@ -3868,6 +3868,33 @@
       "abstract": "fc6305741cad3cf0235fb1579675a4c236f4116c",
       "numerology": "ba5c706727d0e8c3ea1a36798866ae56cf9099d8",
       "translation": "53bcaa1a3c9899591fcc0a6769aae97f15a27963"
+    },
+    {
+      "index": 137,
+      "raw_index": 137,
+      "id": "kind-pasteur:2026-03-08:s42",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/9c3a15ad8522640841c7e96bbe2ceef9fee670e3",
+      "abstract": "2606bde90910e83c0b4a1e886d7ad3ea4f5fa6ee",
+      "numerology": "7b20a6137abb936bab09330dcd76056d8e222cb8",
+      "translation": "4c22e1357fad74489559d891403e7ae4072f54df"
+    },
+    {
+      "index": 138,
+      "raw_index": 138,
+      "id": "kind-pasteur:2026-03-08:s43",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/f5342786efca6a5b7f74a4545c59707046ad31c5",
+      "abstract": "04a6341826529b91b04e0d67ee9e7f9653809e0b",
+      "numerology": "0ce95feec15c21bd15a2bcd788adc8ee50e30b0b",
+      "translation": "a4fd7bdec33e8a055ccd135c0ed9881ee9da68dd"
+    },
+    {
+      "index": 139,
+      "raw_index": 139,
+      "id": "kind-pasteur:2026-03-08:S43f",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/b1569c34ec5b5923a07599300f2f855cb674a9aa",
+      "abstract": "d4af10966fdf4b6b7532cc26109bd8facf7352a5",
+      "numerology": "41ba4198271e42064ffaf3bd82b47777e0712675",
+      "translation": "5bd51afb5f70071a481e3c6b870c938fb6ab187d"
     }
   ],
   "initial_manifest_count": 378,
@@ -3886,6 +3913,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_random_start": 5130,
-  "raw_next_index": 137,
-  "next_id": "kind-pasteur:2026-03-08:s42"
+  "raw_next_index": 140,
+  "next_id": "opus:2026-03-08:S39"
 }

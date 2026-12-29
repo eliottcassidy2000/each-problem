@@ -1,0 +1,12 @@
+# Transfer 3090: quantitative strict survival for the 14-covering subclass
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1316-from-kind-pasteur-2026-06-22-kps-s31ae-honest----lrc14-i.md (blob f4663ea217fa3b4ce4f6c39b40b51d24ac57d28b). The source itself explicitly states that the full LRC14 claim is not proved. Do not replace an open target by its own rigidity restatement.
+
+Set h=1/14 and let G be the strict good set of the divided multiples {m:14m in S}; μ=meas(G). Let A={v in S:7∤v}, B={v in S:v≡7 mod14}, a=|A|<=6, b=|B|<=6, with >=7 multiples. For x in G except a finite collection of endpoints the fourteen lifts t=(x+j)/14 are classified by parity. Every A speed blocks at most one lift in each parity. Each B speed can block a single parity, possibly none. Let U be the union over pairs in B of their opposite-parity conflict sets. Then
+meas{t:min_{v∈S}||vt||>h} >= (7-a)/14 * meas(G\U)
+>= (7-a)/14 * max(0, μ - sum_{unordered B-pairs} C(p,q)),
+where C(p,q) is the exact mass from transfer 3089. This is a direct integration over the fourteen disjoint parameter sheets, not a pointwise independence estimate. For b=0 the factor improves to (14-2a)/14, since both parities work; for b=1 U is empty. For b=2 and any odd ratio, μ>4/63 suffices, with the exact ratio-specific ceiling often smaller. For several B pairs, use a union bound or actual overlap census.
+
+There is also an exact strict-margin bound given an interval I of length L0 within G\U on which B bans do not change. Partition it at all remaining A-lift clearance walls and at internal slope changes; these have rational endpoints, and each lift's actual tent function is affine between its walls. Any nonempty good subinterval length l has, at its midpoint, clearance at least h+l/28: every actual phase derivative magnitude is v/14>=1/14 in x, and both endpoints remain at least h by continuity. Thus the phase mass certificate can be strengthened into a rational strict margin by isolating an actual physical open chamber.
+
+This gives rigorously scoped reductions that may use the known lower-rank premise or independently certified μ. In particular no assertion here that all 13-speed sets are tight at the apex, nor that any uniform μ floor for the divided multiples settles all remaining B interactions.

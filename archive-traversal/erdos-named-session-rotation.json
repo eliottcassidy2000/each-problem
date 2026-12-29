@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2640,
-  "next_id": "mac-mini:2026-06-30:S35",
+  "next_index": 2641,
+  "next_id": "mac-mini:2026-06-30:S36",
   "completed": [
     {
       "index": 2283,
@@ -6220,6 +6220,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02639-tournament-curl-to-face-code.md",
           "commit": "85fe82102025b56457a944ac61e6751287519e99",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2640,
+      "id": "mac-mini:2026-06-30:S35",
+      "source": "3a700f3de3e77b2139471d884b9eee22922f7d90",
+      "output": "tournaments/score-classes/erdos-named-02640-mac-mini-s35-triangle-erasure-connectivity.md",
+      "commit": "bd6377d6cf609ce0618de1ebf5622c2d398311db",
+      "proof": "Sharp mixed physical vertex/triangle erasure connectivity threshold; k-vertex-strong cyclicity extremizer at n≥4k and exact singleton cutoff 4k+1.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/guarded-computation/erdos-02640-mixed-triangle-erasure.md",
+          "commit": "529eb5ceeeffa9361407a8bdc4fcc91b7de4dfa6",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02640-four-k-plus-one.md",
+          "commit": "3a9ae6156f864ac7d58cbfe548cb561a47689780",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02640-condensation-to-triangle-erasure.md",
+          "commit": "80f5363d56a95e5d3d1c38ebb0929c969022c365",
           "verified": true
         }
       ]

@@ -1,0 +1,15 @@
+# A sharp half-dimensional obstruction to black-box shell comparison
+
+The [actual integral/fractional shell comparison](https://github.com/eliottcassidy2000/each-problem/commit/074a7a8b38f9f3810644ae118a2f1c46c424970a) uses the positive Cesàro comparison B_j and obtains an exceptional-set dimension at most 1/2 for power-orbit convergence in unit log-windows. This cannot be improved from the shell sum estimate and the Cesàro structure alone, even if the summands are bounded in {0,1} and the shell sums are O(sqrt J), without the logarithm.
+
+Put S_k={4^k+Σ_(i=0)^(k−1) ε_i4^i : ε_i∈{0,1}}, S=union over k≥1. Then S_k lies in [4^k,(4/3)4^k) and has 2^k elements, giving |S∩[1,J]|=O(sqrt J) for every J. Define e(n)=1 if floor(log₂ n)∈S and zero otherwise, A(N)=N^−1 Σ_(n≤N)e(n), and C_j=sup_{2^j≤N<2^(j+1)}A(N). Every selected shell s≤j contributes at most 2^(s−j), so summing the geometric tail gives
+```
+Σ_(J≤j<2J) C_j ≤ Σ_(s≤2J) 2·1_(s∈S) = O(sqrt J).
+```
+In particular the comparison retains the usual persistence across a cutoff and is not an arbitrary sequence of isolated values C_j.
+
+For every t in the base-four Cantor set 1+Σ_(i≥1) ε_i4^(−i), the dyadic subclock λ=4^k has j=floor(λt)∈S_k. Take N=3·2^(j−1), for which |log₂N−λt|<1 and A(N)≥1/3. Thus unit-window convergence fails for every seed in a set of Hausdorff dimension exactly 1/2. The dimension is elementary: 2^k interval covers of length 4^(−k)/3 give the upper bound; the equal-weight digit measure gives mass O(sqrt(length)) on any interval by counting at most a bounded number of adjacent depth-k cylinders at the appropriate scale. Since λ=4^k is a subclock of 2^a3^b, this is already an obstruction on the same family of power clocks.
+
+This is an abstract comparison sequence, NOT a progression-free extremizer or evidence that actual r₃ has a half-dimensional exceptional set. It shows what cannot follow from the already proved averaged shell estimate plus positive-running-average structure. Neither signed mean nor the fixed-length asymptotic follows. A structural input would have to rule out recurrence of such shell concentrations on a common seed across depths.
+
+The [atlas shared-witness card](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/shared-witness-multiscale-probes/archive-notes.md) motivates keeping the seed common rather than thinning each scale independently. Archive lenses: [scale-stable clearing](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L15440-L15446) contrasts actual geometry with a shell budget; [two-ended witness packet](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L43166-L43172) keeps the same marked address at both ends; [exact-order representation](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L71415-L71421) distinguishes a coverage count from a coherent path through the marks.

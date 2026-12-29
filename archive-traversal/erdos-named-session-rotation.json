@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2670,
-  "next_id": "mac-mini:2026-06-30:S65",
+  "next_index": 2671,
+  "next_id": "mac-mini:2026-06-30:S66",
   "completed": [
     {
       "index": 2283,
@@ -7060,6 +7060,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02669-dedekind-triad-minimax.md",
           "commit": "0e9401eff868de2bb961a7ea83f741fdecebae80",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2670,
+      "id": "mac-mini:2026-06-30:S65",
+      "source": "0ff8cc2e092fad8aa11009db0707fed7619e29cc",
+      "output": "geometry/erdos-named-02670-mac-mini-s65-triangle-monodromy-genus-spectral-clock.md",
+      "commit": "6332d2a92cc125b0b49a023664d851fed4baf5bb",
+      "proof": "Actual (2,3,2p) modular passport and degree-three cover genus correction; real cyclotomic degree/norm and inverse path Gram; genus twins iff primes 4g+3,4g+5. 36630 exact permutation-image checks. No hardness inference.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02670-modular-passport-and-spectral-degree.md",
+          "commit": "ca98b9cef72f097e66f2138f6cdf04446a5293af",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02670-twin-prime-genus-fibers.md",
+          "commit": "68e87e3fe17324461c6ee6080b38b2c69212f9b6",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02670-modular-passport-and-spectral-degree.md",
+          "commit": "f796b68e549f379d24f563868734c1831b2f646d",
           "verified": true
         }
       ]

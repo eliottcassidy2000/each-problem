@@ -3440,10 +3440,18 @@
       "output": "chan-pak/shannon-s429-good-deletion-depth-and-matching-budget.md",
       "commit": "867b8da2fa27d38a6ddc50c67039fc35292a3253",
       "proof": "Good deletion terminal iff SCCs all triangles; maximal depth n-3k; exact attainable induced sizes; matching tau<=r sharp minimum g(n,r) through n=7r+1."
+    },
+    {
+      "index": 122,
+      "raw_index": 123,
+      "id": "opus:2026-03-07:S43",
+      "output": "chan-pak/shannon-s430-one-apex-dyadic-product-density-obstruction.md",
+      "commit": "f9a4212a8638600aad1962868f456de8d27f4453",
+      "proof": "Trimmed one-apex words modulo reverse-complement: exact asymptotic log(2) X+O(sqrt X) orbit count; at least 1-log(2) proportion of half-heights unavailable in this grammar."
     }
   ],
-  "next_index": 122,
-  "next_id": "opus:2026-03-07:S43",
+  "next_index": 123,
+  "next_id": "opus:2026-03-07:S43b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3472,6 +3480,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 123,
+  "raw_next_index": 124,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,13 @@
+# Exact adaptive edge-query complexity for tournament Hamilton path counts
+
+The [fixed-bank obstruction](https://github.com/eliottcassidy2000/each-problem/commit/987191fe7382d6461528c6d38ed8b19fc66a33b7) asks for the adaptive worst case. For every n≥3 it is exactly binom(n,2): one tournament is sensitive to a flip of each individual arc. This also applies to zero-error algorithms. The construction does not impose strong connectivity.
+
+Partition n into blocks of size three (directed triangles) and one, with no two singleton blocks consecutive. This is possible: for residues 0,1,2 mod 3 use respectively zero, one, or two singletons; in the last case put one at each end. Point every inter-block arc from earlier to later. Every Hamilton path of the original tournament travels through each block once, in order. A triangle has three Hamilton paths, one for each prescribed terminal vertex and one for each prescribed initial vertex.
+
+Flip an edge. If internal, it turns a directed triangle into a transitive one, lowering the path count by a factor of three. Otherwise write u→v for the original arc and I<J for its blocks. A lost path must use u→v. If I,J are not consecutive, none is lost. One new path traverses the blocks in the following order: all blocks preceding I, then I+1 through J (ending at v), then all of I (starting at u), then the blocks after J. This also constructs a new path if I,J are consecutive.
+
+For consecutive blocks, freeze the Hamilton paths on all other blocks. Exactly one original path per such background is lost: the path in I ending at u concatenated with the path in J beginning at v. At least one of I,J is a triangle. If I is a triangle, a second new path uses a directed path through I minus u, then all of J ending at v, then u. If I is a singleton, J is a triangle: take v, then u, then a directed path through J minus v. Both constructions use the reversed arc and differ from the all-of-J-then-all-of-I arrangement. Thus there are strictly more gains than losses, for any fixed choice of the outside paths. The other paths avoiding the flipped arc remain unchanged.
+
+If an algorithm on this board leaves even one arc unread, flipping just that arc preserves its entire query transcript and changes the correct output. Hence all arcs must be read. For a zero-error random algorithm the same conclusion holds almost surely (there are finitely many one-flip alternatives).
+
+The argument strengthens the nonadaptive theorem and differs from a transitive certificate: ordered blocks guarantee the outside count, while a triangle at a boundary supplies the second new itinerary. It does not address the strong-input or bounded-relative-error versions.

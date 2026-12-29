@@ -1,0 +1,5 @@
+# Multi-harmonic isolation gives a stronger local safe-mass floor
+Source [S90](https://github.com/eliottcassidy2000/math/commit/8f7b15fc25946eaac4763aa097eebd0940be0ee9). Let j speeds and arbitrary phases, D_w={||wt−φ_w||<r}, p=2r, C=Σ1_D. Fix v, normalized Fejér kernel K_M(t−t0) of degree M, and R≥1. Assume v>M and for every other w, |k|≤R, ℓ≠0, |ℓw−kv|>M. Only finitely many ℓ can violate the test. For any trig polynomial P of degree R with 0≤P≤1, Fourier orthogonality gives ∫K_M P(vt−φ_v)=∫P and ∫K_M P(vt−φ_v) C=(j−1)p∫P+∫P 1_{||x||<r}. All sidebands except exact v-multiples are eliminated, at every window center.
+Since 1_{C=0}≥1−C, weighted safe mass≥[1−(j−1)p]∫P−∫P 1_D. Take P=K_R*1_{||x||≥r}; integral 1−p, false-positive mass inside D≤∫||x||K_R(x)dx by one-sided interval overlap. With L=R+1, K_R(x)≤min(L,1/(4L||x||²)) gives exact bound
+∫K_M 1_{C=0}≥(1−(j−1)p)(1−p)−[1+2log L]/(4L).
+At jp=1 the floor tends to p(1−p), versus sin(πp)/(2π) from the single-harmonic absolute deviation. At p=1/7 it is6/49. This is shift-safe under multi-harmonic isolation, not a guarantee such an isolated bank exists in all clustered inputs.

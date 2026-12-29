@@ -2253,7 +2253,18 @@
         "Royle even graph Walsh basis",
         "rotor-routing marked torsors"
       ]
+    },
+    {
+      "id": "T26.2",
+      "commit": "2ce9df0c96c2d1ec32ea0418c8d6ed7a5bbacdd8",
+      "topics": [
+        "accelerated Collatz halving debt",
+        "real-dyadic-ternary Jacobian",
+        "prime-state tournament curvature",
+        "Eisenstein seven-coloring",
+        "prime-power Hodge defect"
+      ]
     }
   ],
-  "next": "T26.2"
+  "next": "T28.1"
 }

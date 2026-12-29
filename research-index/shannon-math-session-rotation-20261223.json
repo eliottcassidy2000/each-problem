@@ -3544,10 +3544,18 @@
       "output": "tournaments/shannon-S442-hereditary-topology-odd-counterexample-family.md",
       "commit": "f7f14fd2c24599fc0a6be46fcac8bc8d1106d005",
       "proof": "Integral robust odd-degree hereditary counterexample family and full deletion polynomial, complete unit-pivot base certificates."
+    },
+    {
+      "index": 135,
+      "raw_index": 136,
+      "id": "kind-pasteur:2026-03-08:s41",
+      "output": "tournaments/shannon-S443-allowed-path-ladder-lattice.md",
+      "commit": "0c2e5c1ed36053ba0c45a6570040bc7e7c2d2be2",
+      "proof": "All-order allowed-path binomial transform and exact integral lattice of single-flip differences."
     }
   ],
-  "next_index": 135,
-  "next_id": "kind-pasteur:2026-03-08:s41",
+  "next_index": 136,
+  "next_id": "kind-pasteur:2026-03-08:s42",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3576,6 +3584,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 136,
+  "raw_next_index": 137,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

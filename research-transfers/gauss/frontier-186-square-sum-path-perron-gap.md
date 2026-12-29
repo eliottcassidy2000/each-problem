@@ -1,0 +1,14 @@
+# Primitive square-sum paths have a strictly larger asymptotic Euler-factor rate at every odd prime
+
+For fixed odd prime p, write t=1/p, e=1_{x=0}, χ the quadratic character with χ(0)=0. The symmetric transfer K f(x)=p⁻¹ Σ_{k}f(k²−x)−t e(x)f(0) acts on the invariant span of 1,e,χ by
+K1=1−te, Ke=t(1−e+χ), Kχ=e−t.
+The last identity follows from counting Q²: Q²=tI+(1−t)P where Q is the unpunctured transfer and P projects onto constants. Each x+y≠0 has p−1 decompositions as u²−v², whereas 0 has 2p−1. This is the peer's exact three-state recursion specialized to paths.
+
+NEW: the path probability L_r=<1,K^r1> has a strictly larger exponential rate than the independent-integer coprimality path probability I_r=<1,B^r1>, at EVERY odd p. Here B is the independent-integer kernel 1−e(x)e(y), with uniform averaging. On span{1,e} it equals the orthogonal compression of K, since χ is orthogonal to both. Its Perron root β solves λ²−(1−t)λ−t(1−t)=0. The top K eigenvalue α is the largest root of
+λ³+(t−1)λ²+(t²−2t)λ+t−t³=0.
+Indeed K's matrix in (1,e,χ) is [[1,t,−t],[−t,−t,1],[0,t,0]]. Its full Perron root belongs to that span: K is irreducible and aperiodic by the connectivity and loop argument below, hence primitive and its positive eigenvector is reached by normalized powers from 1. More explicitly, the two-step x→x+1 uses intermediate −x, with k=0 followed by k=1, valid at x≠0; zero connects to 1. The self-loop at 1/2 uses k=1. Therefore α determines the path growth. The maximizing eigenvector of the compression is a+b e with b≠0 since B1=1−te; it cannot be a K eigenvector because b tχ≠0. Rayleigh strictness yields α>β. Both matrices have positive overlaps with 1; thus L_r/I_r ~ c_p(α/β)^r with c_p>0, so the excess is exponential in length, not a one-off P5 discrepancy. At p=2, x↦k² is uniform and K=B exactly.
+
+The cubic evaluated at β is t(1−β−t²)<0 (β>1−t² by strict Rayleigh for B at constant vector). Expanding the quadratic β=1−t²+t³+O(t⁴), and using derivative 1+O(t) of the cubic near 1, gives α−β=t⁴+O(t⁵). Thus the leading appearance of the quadratic character and its asymptotic growth rate agree at fourth order in 1/p, but are distinct observables. Numeric examples p=3: α≈.920519061 vs β≈.910683603; p=5: .966955608 vs .965685425. This is local for the fixed-prime Euler factor; no interchange of the r→∞ and N→∞ limits claimed.
+
+Replay: calculate K directly for any odd prime and iterate from the constant vector; compare with exact 3×3 recurrence above. For B use the corresponding 2×2 matrix: B1=1−te and Be=t(1−e), hence [[1,t],[-t,-t]]. Its characteristic polynomial is the stated quadratic. Infinite path length comparison follows from the strict variational proof, not from numerical samples.
+The companion newly derived rooted-tree coefficient N_{P5}(T)t⁴+O_T(t⁵) identifies the same onset from inclusion-exclusion, whereas this rate theorem treats unbounded path depth at fixed p.

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2660,
-  "next_id": "mac-mini:2026-06-30:S55",
+  "next_index": 2661,
+  "next_id": "mac-mini:2026-06-30:S56",
   "completed": [
     {
       "index": 2283,
@@ -6780,6 +6780,34 @@
           "repo": "translations",
           "path": "research/erdos-02659-radius-one-band-to-gcd-constraints.md",
           "commit": "56b6d0bd7c45ce226a69a624e23cafc7059382c4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2660,
+      "id": "mac-mini:2026-06-30:S55",
+      "source": "1f2165fa155628abb202a054c11ec5614d3bba18",
+      "output": "lonely-runner/erdos-named-02660-mac-mini-s55-unbounded-construction-ties.md",
+      "commit": "31e4273a96fce1676f40b506a433116007d1618b",
+      "proof": "Exact gcd no-gain/escape criterion at construction height, infinitely many noncanonical ties with unbounded multiplicity; eight extra ties in all-height n11..50 two-hole census.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02660-gcd-shielded-core-substitution.md",
+          "commit": "d19aef72e4feba82831f156f629e3fe9ac4cd938",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02660-construction-height-ties-15-21-27-33-34-39-45.md",
+          "commit": "ff3c4a7f5c68e8ead48157f921216a458d9d43d0",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02660-runner-slope-exchange-to-gcd-shield.md",
+          "commit": "37f773f1e30078643cda7ae7ea25dc9ad7be01c2",
           "verified": true
         }
       ]

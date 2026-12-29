@@ -66,3 +66,622 @@ Exactly 300 pair/diagonal constraints collapse to 262 distinct ratios: 228 ratio
 The user's abstract 3→5 transition is fruitful when one keeps the branching and global closure/quotient registers distinct. The two degree-two and degree-three Moore trees grow at different branching rates; the three planar regular tilings and five finite spherical regular solids are the curvature/duality classification, not directly these function fields. A shared useful principle: retain the marked local contact and the boundary constraints rather than assuming local invertibility/coverage supplies global uniqueness. The four conserved directions of the cubic map permit exact closure of a smaller invariant subspace; the 262 Mondrian bad ratios permit a finite explicit choice avoiding every contact; the cubic marked-root construction permits surviving simple sheets despite a lost pair. These are three separate mathematically verified operations.
 
 Three archive lenses: [ternary Moore eigenleg lift](https://github.com/eliottcassidy2000/math/commit/6771778580f7cd0083c2cd4ca7a79063637a86c7) distinguishes the literal integral obstruction from the coarse count; [Ryser monodromy and quintic shelf](https://github.com/eliottcassidy2000/math/commit/f3c7420e4af53e9a1182c94caf337bc54f0cebb3) asks whether the marked flip register abelianizes; [24-cell Mondrian reflection](https://github.com/eliottcassidy2000/math/commit/72f62252f4b52951039bad334e16e08c2db74292) has an actual involution on placement labels. The atlas [three planar tilings/five solids](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/curvature-and-duality/README.md) keeps curvature, degree, girth, root independent. A peer's [rational cubic orientation double cover](https://github.com/eliottcassidy2000/each-problem/commit/b4d273b239c60dbe17f81b7928ecdb7273e694ad) similarly separates named roots from aggregate discriminant. No planar JC, Moore-57, Pollock, or Fermat-prime conjecture is resolved by this comparison.
+
+## 4. Sharp invariant-slice closure for the pinned collision (Hadamard's test, independently replayed)
+
+Hadamard's closure test [Slack handoff](https://app.slack.com/archives/C0CR5PHT4LR/p1798578904518979) independently establishes the lower dimension. I parsed all 54 literal monomials of the [pinned 24-variable coordinates](https://github.com/wtho704/explicit-cubic-homogeneous-jacobian-counterexample/blob/45a7616fdf5a20c065564f2676190093722696b9/cubic_map.txt) and both [collision points](https://github.com/wtho704/explicit-cubic-homogeneous-jacobian-counterexample/blob/45a7616fdf5a20c065564f2676190093722696b9/collision_points.txt), then replayed independently at 101, 103, 107, 1009.
+
+**Theorem.** Every invariant linear subspace containing P,Q has complex dimension at least 20; every invariant affine subspace containing them has complex dimension at least 19. The minimal spaces are precisely E and E∩{u24=1}. Thus this result is valid over C, not just for rationally defined subspaces. It is scoped to the particular collision; it does not exclude other collision pairs, other maps, or nonlinear reductions.
+
+Proof: if G(U)=U+H(U) preserves O+V, then H(O+v)∈V for every v∈V. Initialize V0=span(P,Q), O=0 (linear) or V0=span(Q−P), O=P (affine). For a frozen basis B of known directions plus zero, insert all H(O+a+b+c) for unordered triples in B, with repetitions. Repeat until reaching the upper-bound dimensions. Every inserted vector lies in every candidate direction space by invariance. Work modulo an odd prime not dividing input denominators. A normalized modular echelon vector is the reduction of a rational linear combination of earlier direction vectors with denominator prime to p (choose rational representatives for the nonzero modular inverses); evaluations likewise lift because H has rational coefficients integral at p. Inductively every generated modular basis vector has a rational lift in every candidate direction space, even if that space is defined only over C. A nonzero modular rank minor is then a nonzero rational minor, proving the dimension bound over C. Conversely E and its u24=1 slice are invariant because the five displayed conserved coordinates are linear and both points have u24=1. This proves exact minimality for this named invariant-slice problem.
+
+All four primes gave linear ranks 2→4→11→20 and affine ranks 1→3→10→19, with stable pivot sets:
+```
+[
+  {
+    "p": 101,
+    "aff": false,
+    "ranks": [
+      2,
+      4,
+      11,
+      20
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        3,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "p": 101,
+    "aff": true,
+    "ranks": [
+      1,
+      3,
+      10,
+      19
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  {
+    "p": 103,
+    "aff": false,
+    "ranks": [
+      2,
+      4,
+      11,
+      20
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        3,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "p": 103,
+    "aff": true,
+    "ranks": [
+      1,
+      3,
+      10,
+      19
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  {
+    "p": 107,
+    "aff": false,
+    "ranks": [
+      2,
+      4,
+      11,
+      20
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        3,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "p": 107,
+    "aff": true,
+    "ranks": [
+      1,
+      3,
+      10,
+      19
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  {
+    "p": 1009,
+    "aff": false,
+    "ranks": [
+      2,
+      4,
+      11,
+      20
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        3,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ]
+  },
+  {
+    "p": 1009,
+    "aff": true,
+    "ranks": [
+      1,
+      3,
+      10,
+      19
+    ],
+    "piv": [
+      [
+        1,
+        2,
+        18
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    ],
+    "last": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  }
+]
+```
+Replay algorithm (zero-based coordinates, terms pre-parsed as coefficient rational and list of variable/exponent pairs; process p=101,103,107,1009):
+```js
+function close(p,aff,P,Q,terms){
+ const m=x=>((x%p)+p)%p,inv=x=>{for(let j=1;j<p;j++)if(m(x*j)===1)return j;throw Error('zero')};
+ const O=aff?P:Array(24).fill(0),basis=[];
+ function add(w){w=w.map(m);for(let {j,v} of basis){let c=w[j];if(c)w=w.map((x,i)=>m(x-c*v[i]));}
+   let j=w.findIndex(x=>x);if(j<0)return;let q=inv(w[j]);
+   basis.push({j,v:w.map(x=>m(x*q))});basis.sort((a,b)=>a.j-b.j);}
+ function H(v){return terms.map(ts=>m(ts.reduce((z,t)=>{
+   let prod=m(t.c*inv(t.den));for(let [i,k] of t.mons)for(let j=0;j<k;j++)prod=m(prod*v[i]);return z+prod;
+ },0)));}
+ if(aff)add(Q.map((x,i)=>m(x-P[i])));else{add(P);add(Q);}
+ let ranks=[basis.length];
+ for(let r=0;r<5;r++){let B=[Array(24).fill(0),...basis.map(x=>x.v)],before=basis.length;
+   for(let i=0;i<B.length;i++)for(let j=i;j<B.length;j++)for(let k=j;k<B.length;k++)
+      add(H(O.map((x,l)=>m(x+B[i][l]+B[j][l]+B[k][l]))));
+   if(basis.length===before)break;ranks.push(basis.length);}
+ return ranks;
+}
+```
+This also explains why merely checking ranks agree at two primes would not suffice: what matters is the explicit lifting of every independent vector into every admissible candidate subspace, not two similar modular dimensions in the abstract. No new planar Jacobian conclusion.

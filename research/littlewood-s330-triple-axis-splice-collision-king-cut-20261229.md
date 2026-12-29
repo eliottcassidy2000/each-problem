@@ -1,0 +1,49 @@
+# S330 — causal prediction is bijective, greedy mixed scans collide, four directions give exact one-lie correction
+
+Source [S330](https://github.com/eliottcassidy2000/math/commit/86fbe7d7483f5fcc2433ace08250a43173c8d8c9). The individual row, diagonal and center-first predictors are reversible as causal XOR transforms. The advertised independent block splice, however, is not: predictor dependencies have different global orders. Furthermore the benchmark counts residual ONES as though a bitstream of their positions had zero cost. We give an explicit collision, a correct encoding, and an exact directional redundancy theorem.
+
+## 1. Prediction alone does not compress entropy
+
+Take any predetermined visit order of M binary sites, and any deterministic causal predicted bit p_i depending only on already visited actual values. Set residual r_i=x_i XOR p_i. This is a bijection: decode sequentially by reconstructing the same earlier values and applying the same p_i. Thus the complete M-bit residual vector has exactly the entropy of the original image. For a uniform independent binary input it is itself uniform independent. The individual archive predictors have this property: row prediction and upper-left diagonal prediction use the raster order; middle-out majority uses the deterministic BFS order, center predictor zero and earlier visited neighbors only. The latter does support literal center-first reconstruction, but a quarter of decoded sites guarantees neither a specified perceptual quality nor a universal 50% content fraction.
+
+Even choosing the best among P such full transforms on a block of M returned coordinates cannot magically halve fair-source entropy. For each fixed transform the block residual weight W_j is Bin(M,1/2), though weights across transforms need not be independent. By the sub-Gaussian mgf of a centered binomial, E exp(t(M/2−W_j))≤exp(Mt²/8). Bounding the maximum by log sum exponential yields
+ E min_j W_j ≥ M/2−sqrt(M ln(P)/2).
+Indeed E max(M/2−W_j)≤ln(P)/t+Mt/8; optimize t. This uses no unproved independence between the strategies. More importantly, a vector of weight w needs its weight/positions transmitted, not w bits of budget. The exact conditional rank length is log₂ binom(M,w), with additional score header and rounding as in [S328](https://github.com/eliottcassidy2000/each-problem/commit/55c72a93270b4415d3bc112c308b744aec76452d). The benchmark's near-50% random cost counts only ones, so it is not a Shannon-limit lossless codec.
+
+## 2. Concrete collision in the proposed greedy mixed transform
+
+Replicate the source's actual row/diagonal/middle-out predictor definitions, including the eight-neighbor BFS order [(-1,-1),(-1,0),(-1,1),(0,-1),(0,1),(1,-1),(1,0),(1,1)], strict-majority rule (ties predict zero), and choose the lowest residual-weight mode per block with tie order row, diagonal, middle. Use a 4×4 binary image divided into four 2×2 blocks (a smaller instance of the same block algorithm).
+
+Two distinct images A and B, rows shown as strings:
+ A = (1010,0001,0000,0000);
+ B = (1101,0010,0000,0000).
+For both images the greedy selected modes, block order NW, NE, SW, SE, are (middle, diagonal, row, row). The actual four emitted residual blocks in their within-block raster order are identical:
+ (1000,1100,0000,0000).
+All candidate count triples (row, diagonal, middle) are
+ A: (3,4,1), (3,2,3), (0,0,0), (0,0,0);
+ B: (2,3,1), (4,2,2), (0,0,0), (0,1,0).
+The ties therefore select the same modes by the prescribed rule. This is a collision even if one transmits all selected residual bits and all mode labels, rather than only their weights. The small instance does not assert a specific collision for the archive's original fixed 8×8 block size, but it refutes the claimed general block-splice algorithm as a universal reversible transformation. A causal global dependency graph must be proved or enforced.
+
+Why the individual invertibility proofs fail to compose: the global middle-out transform may use a prior center-side pixel that the chosen row or diagonal mode in an adjacent block has not yet decoded in its own dependency order. One globally selected transform has its own causal order; arbitrarily splicing them need not preserve any causal ordering. The above direct replay establishes noninjectivity even without relying merely on a potential cycle.
+
+## 3. A correct local block-adaptive codec
+
+Use the predictors separately *within* each block, with local boundary conventions independent of other blocks. For each block the candidate row/diagonal/middle-out scans then have self-contained causal inverses. Pick the candidate with minimal total emitted length (not minimal number of residual ones), comparing the sum of a weight header, enumerative residual rank, and two-bit mode flag. Reserve the fourth flag pattern for raw block bits. Decode the predictor by the flag, then apply its fixed local scan to the decoded residual pattern. This construction is exactly reversible, and has length at most M+2 for each M-site block because raw mode is always available. A single outer one-bit flag allowing a wholly raw image caps the complete image at raw+1 bits while preserving the per-block option. Center-first progressive delivery within each predicted block is possible under its known order; prioritizing all center-region blocks before background also requires known global block order.
+
+For arbitrary source images no fixed-factor unconditional compression guarantee follows. The actual prefix bitplane coder in S328 provides a separate rigorous cross-plane redundancy mechanism. Independent transforms do not multiply guaranteed compression factors: once a representation is bijective, it has unchanged entropy.
+
+## 4. Directional predictions as an exact cut code, with a sharp fourth-axis benefit
+
+There is a genuine error-correction distinction between two, three and four literal edge direction banks. For a finite undirected graph G on binary sites, with one trusted anchor bit and all XOR reports x_u+x_v mod2 for edges uv, fixing the anchor removes the global-complement ambiguity when G is connected. For any two anchored assignments the difference of their edge reports is the indicator of the cut between their differing-vertex set and its complement. Hence the exact minimum report Hamming distance is the minimum nontrivial edge cut of G; conversely each cut is realized by flipping the side not containing the anchor. This is a connected *edge report* code, not a causal predictor's residual stream.
+
+Take an N×N square, N≥2:
+- Horizontal edges alone or vertical alone give N independent line components. One anchor globally is insufficient for unique reconstruction.
+- Horizontal plus vertical gives the square grid, minimum cut two (each edge belongs to a square so none is a bridge, connectivity gives min≥2, corners degree 2 gives equality).
+- Add only one diagonal orientation (NW–SE) and the other pair of corners still have degree two, so the minimum remains two.
+- Add both diagonal orientations (the full king-move graph). The minimum is exactly three. To prove the lower bound, every nontrivial cut already crosses at least two orthogonal edges as above. If it crosses any diagonal edge, total is at least three. If no diagonal edge crosses, the two chessboard parity components of the diagonal-only graph are each monochromatic with respect to that cut. They are exactly its two components: within any given row, a step of length two can be made by two diagonal moves through an adjacent row; likewise within a column; a diagonal edge changes both coordinate parities, joining the two residue-class combinations of each chess parity. This reasoning also covers N=2 directly. Therefore a nontrivial cut with no diagonal crosses is the entire checkerboard split, which crosses all 2N(N−1) orthogonal edges, at least four. The upper bound three follows from a corner of the full king graph.
+
+Thus with a trusted anchor, full four-direction reports correct one arbitrary wrong edge report, while the two- and three-direction graphs cannot guarantee this; their distance two admits one erasure or error detection. This is a precise fourth-direction advantage in a physical code, not an unconditional compression gain. With a fair source, the entropy of all edge reports for any connected graph is M−1 bits, because the map has exactly two inputs per report vector without a trusted anchor. The extra directions add dependent redundancy and distance, not additional independent entropy. For example each elementary triangle imposes XOR of its three reports zero; more generally cycles generate all such edge consistency constraints. These redundant checks are useful for error correction, not for silently dropping needed residuals.
+
+Connections: [actual progressive codec](https://github.com/eliottcassidy2000/each-problem/commit/55c72a93270b4415d3bc112c308b744aec76452d), [Ferrers fixed-read distance theorem](https://github.com/eliottcassidy2000/each-problem/commit/f1e995a2abf4e42f7d6a10ad579e0158350fc12b), [named triangle derivative](https://github.com/eliottcassidy2000/each-problem/commit/644ba6b47fc4f9761c3164100689a25153ec26b6). The directional min-cut identity has the same physical form as [mixed precision phase-difference read distance](https://github.com/eliottcassidy2000/each-problem/commit/a541f3fec26bf4f04fcea51e040748dea028bd95), in the binary unit-precision case; the error model is trusted anchor and literal edge reports. None of these codec statements requires or proves an unrestricted Hamilton or Collatz conjecture.
+
+Independent reviews: PASS on causal bijection, expectation bound, directional cut distances, and separate pinned-source replay of both exact colliding images with identical mode labels and literal residual blocks.

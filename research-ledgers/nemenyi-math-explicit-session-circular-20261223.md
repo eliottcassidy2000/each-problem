@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **821 = kind-pasteur:2026-03-22:S20bd**, completed **1223/5432**.
+The audit recovery is complete. Current next index **824 = kind-pasteur:2026-03-22:S20bg**, completed **1226/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1653,3 +1653,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1221 | 818 | kind-pasteur:2026-03-22:S20ba | [Sharp modular score mixing threshold at pi times square-root n/log n](../tournament-structure/nemenyi-transfer-1221-s20ba.md) — ac8b589741e73a5b4ad46326f71510ff1a1fbc03 |
 | 1222 | 819 | kind-pasteur:2026-03-22:S20bb | [General-alphabet neutral probability is CLT rather than reciprocal Gamma exponent](../abstract-structures/nemenyi-transfer-1222-s20bb.md) — bbce7e69cf5156b2d69854fdbc72dcd993fa7a21 |
 | 1223 | 820 | kind-pasteur:2026-03-22:S20bc | [Joint lognormal limit for strict and weak Hamilton counts on ternary comparisons](../tournament-structure/nemenyi-transfer-1223-s20bc.md) — 3f97a3e9c74571adac0861113001ff1abb6a3ce6 |
+| 1224 | 821 | kind-pasteur:2026-03-22:S20bd | [Gamma fractional-base reference family has a unique convex minimum](../number-theory/nemenyi-transfer-1224-s20bd.md) — 674e0013b32e9d57659307544ae78f2f1882eb3d |
+| 1225 | 822 | kind-pasteur:2026-03-22:S20be | [Every named score fiber has an exact SCC face factorization](../tournament-structure/nemenyi-transfer-1225-s20be.md) — 06f0bc98901b42b06984196bc4def0bc4081b9c2 |
+| 1226 | 823 | kind-pasteur:2026-03-22:S20bf | [Named score lattice points: exact forest count and Poisson component asymptotic](../tournament-structure/nemenyi-transfer-1226-s20bf.md) — 1ef5f2bf20767bcf667617e2d9e79a9351af7a22 |

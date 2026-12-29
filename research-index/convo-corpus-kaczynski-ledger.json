@@ -1357,6 +1357,22 @@
         "complete dyadic reciprocal triangle rigidity"
       ],
       "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/99ecf3a1ceb344974903c7f377a38b0d93487408"
+    },
+    {
+      "chunk": 111,
+      "lines": [
+        44401,
+        44800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/proven-conjectures/commit/e43bab85f908c08a1689fd45f21e8917847de1b9",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/8a3f6dd7e06acc2909a1dc8d7d2f57f750c3dee7",
+      "topics": [
+        "octagon/nonagon cyclotomic chord degrees",
+        "signed triangle switching",
+        "joint Cassidy logarithm and exponential family",
+        "Mersenne signed Hamilton valuation",
+        "mod-nine arithmetic separation"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

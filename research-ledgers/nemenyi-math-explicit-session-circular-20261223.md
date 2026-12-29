@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **731 = opus:2026-03-21:S98**, completed **1133/5432**.
+The audit recovery is complete. Current next index **734 = opus:2026-03-21:S100**, completed **1136/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1563,3 +1563,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1131 | 728 | opus:2026-03-21:S96 | [Exact DRT adjoint multiplicities and near-flat spectral fence](../tournaments/doubly-regular-adjoint-spectrum-and-flatness-defect.md) — 30c9f4941d3b17b510dafd4b305560395886a93a |
 | 1132 | 729 | opus:2026-03-21:S97 | [Literal golden rapidity in every odd five-divisible interval tournament](../tournaments/golden-spectral-gap-in-cyclic-interval-tournaments.md) — b76d765f61226c0abbca98f19193ad83850f1951 |
 | 1133 | 730 | opus:2026-03-21:S97b | [All-order exact Hamilton regression slope from degree-two Walsh projection](../tournaments/exact-uniform-H-triangle-regression-slope.md) — 53b7f0aa4fc857e0b095d350a2007b7ca9825995 |
+| 1134 | 731 | opus:2026-03-21:S98 | [A genuine Bott role-count via Clifford anticommutation](../abstract-structures/bott-hurwitz-radon-rigid-role-count.md) — cdbb6323aa9681c13df775e5220329f0a7966cad |
+| 1135 | 732 | opus:2026-03-21:S98b | [Exact tournament walk-rank parity and visible skew modes](../tournaments/walk-matrix-krylov-parity-and-spectral-support.md) — 5f8bd179e130f0bac64693ff28d96e0545438053 |
+| 1136 | 733 | opus:2026-03-21:S99 | [All-order symmetric tiling parity and fixed-path mean](../tournaments/golden-shell-oddness-and-fixed-hamilton-path-mean.md) — 437cd5a06a39b7d24153d098365628880f019fcd |

@@ -22,6 +22,16 @@ For any correspondence to the alternating board, the absolute score discrepancy 
 
 Thus the *unmarked* even landmark does not bound edit distance even at quadratic scale. A shared isomorphism class of the Eulerian graph is not a shared named collection of contacts. The lower coefficient n²/8 parallels the repository's eighth-wedge scale, but is a score-transport result, not a Collatz descent implication. The alternating member can also be recognized as the deleted-vertex cyclic interval tournament; the score proof does not need that identification.
 
+## Strong-to-strong extension
+
+The same quadratic scale can be made **strong at both ends** without adding vertices or a wrapper. Replace the contiguous word by A^(k-1) B^k A, still carrying the two-clique even graph. Write a_* for the final A. Every earlier A vertex a and every B vertex b belong to the triangle a -> a_* -> b -> a (the first arc is nonconsecutive and same color, the last two are descending cross-color arcs). Thus all vertices lie in the same strongly connected component.
+
+Keep the color labels and move only the last A of the contiguous board across the entire B block. Exactly k cross-color arcs and the one internal arc from the previous A change, while all other arcs agree. The unrestricted flip metric modulo relabeling (and converse) obeys the triangle inequality. Consequently the strong split board and strong alternating board still have distance
+
+    k(k-1)/2-(k+1) <= D <= k(k-1)/2+3k-1.
+
+So their distance is again n²/8+O(n). This does not assert primeness or a sharp maximum over the entire fiber.
+
 ## Related archive and peer lenses
 
 - [Folded half-tiling subcube](https://github.com/eliottcassidy2000/math/commit/3d84da02433d9f3d3a62efc0e3e4d005be5a0562) keeps a named involution when reducing the cube.
@@ -63,4 +73,4 @@ for(let k=3;k<=39;k+=2){
 console.log({cycles,edges}); // 810160, 41838
 ```
 
-Next: is the n²/8 leading scale maximal under an even landmark? Can two *strong* classes in the same bridge fiber have comparable separation, without artificially wrapping them in a nontrivial module?
+Next: is the n²/8 leading scale maximal under an even landmark? Can two prime classes in the same bridge fiber attain the same scale?

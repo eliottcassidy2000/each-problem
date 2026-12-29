@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **764 = opus:2026-03-21:S129**, completed **1166/5432**.
+The audit recovery is complete. Current next index **767 = opus:2026-03-21:S132**, completed **1169/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1596,3 +1596,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1164 | 761 | opus:2026-03-21:S126 | [DRT aliases survive all root cycle lengths through nine](../tournament-structure/nemenyi-transfer-1164-drt-first-deep-cycle-read.md) — 1c51ac9911e15086c1cbc611fa7df9cc2dbfa023 |
 | 1165 | 762 | opus:2026-03-21:S127 | [Triangle coverage equals neighborhood antichain](../tournament-structure/nemenyi-transfer-1165-triangle-covered-arcs.md) — 60930f92fd6aee3953e2dae48297a056a4e2947e |
 | 1166 | 763 | opus:2026-03-21:S128 | [Weighted complete-graph matchings have odd prime-power period](../tournament-structure/nemenyi-transfer-1166-weighted-matching-prime-power-clock.md) — 6daeeb21f324637a4cb3cb1dbf7aefe9b890cbe9 |
+| 1167 | 764 | opus:2026-03-21:S129 | [Exact variance captured by random physical arc measurements](../tournament-structure/nemenyi-transfer-1167-random-arc-measurement-energy.md) — 617689060cf489b8748f3a108c861f236a04a351 |
+| 1168 | 765 | opus:2026-03-21:S130 | [Exact and uniform approximate KV-cache lower bound](../arithmetic-tensor-geometry/nemenyi-transfer-1168-kv-cache-identifiability-bound.md) — 564bcd995d7fab2acc896751a3ee18e43ecb9b63 |
+| 1169 | 766 | opus:2026-03-21:S131 | [Forbidden curve persists across all positive fugacities except one](../tournament-structure/nemenyi-transfer-1169-fugacity-forbidden-curve.md) — b24fe4da66b217f1e2b1a0bf2bc2dfb7770facfc |

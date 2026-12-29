@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2636,
-  "next_id": "klein:2026-06-30:S58",
+  "next_index": 2637,
+  "next_id": "klein:2026-06-30:S59",
   "completed": [
     {
       "index": 2283,
@@ -6102,6 +6102,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02635-runner-euler-first-merger.md",
           "commit": "93d89b211ad834c41fc76c41669efafdcc8d822c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2636,
+      "id": "klein:2026-06-30:S58",
+      "source": "71cdef73700551ba8122594f686ffe342952f002",
+      "output": "lonely-runner/erdos-named-02636-klein-s58-dyadic-modular-monodromy.md",
+      "commit": "1cdd7c5354dbad766ae4d9a451f14062341f5774",
+      "proof": "All dyadic modular local monodromy, exact Riemann-Hurwitz branch law and sign-changing physical circle defect.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-02636-dyadic-modular-monodromy.md",
+          "commit": "466cf87927b741acfdc0ad259466bf5cef3dee96",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02636-four-six-eight-modular-ramification.md",
+          "commit": "75daa0287094d941dd8940f730638a98487a26e9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02636-modular-lift-vs-runner-peel.md",
+          "commit": "6d5467a53ef5b6ded1e6c9ad7f8b019aea233a5a",
           "verified": true
         }
       ]

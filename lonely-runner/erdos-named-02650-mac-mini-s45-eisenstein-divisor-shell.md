@@ -20,7 +20,7 @@ At h=n−1, only q+s=n−1 or n are possible. For q+s=n the right side is 1 and 
 
 G={a:H(a)>=n−1}={±(n−1)} ∪ {±nd: d|n, d<n}.
 
-The two parts are disjoint and all pairs distinct (the positive nd do not exceed D/2). Hence |G|=2 tau(n), and the exact second-shell count is 2(tau(n)−1). This is a literal divisor read through a geometric clearance window.
+The two parts are disjoint and all pairs distinct (distinct positive nd are below D, and a sum of two is divisible by n whereas D is not). Hence |G|=2 tau(n), and the exact second-shell count is 2(tau(n)−1). This is a literal divisor read through a geometric clearance window.
 
 ## Physical continuous optimum for the construction
 

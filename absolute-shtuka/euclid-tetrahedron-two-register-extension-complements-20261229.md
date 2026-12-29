@@ -1,0 +1,29 @@
+# Six tetrahedral edges: the two four-state registers are not an equivariant split
+
+Let E be the six edges of K4, V = {even subsets of E}/complement, with addition symmetric difference. V is F₂⁴, with the nondegenerate alternating pairing induced by intersection parity. The all-edge word is the radical of the even subspace, so the pairing is well defined. Partition E into the three opposite-edge matchings. For bits (a_i,b_i), define u_i=a_i+b_i and v_i=a_i. Then sum u_i=0 and v is read modulo simultaneous complement. This is a vector-space splitting, after choosing the first edge in each matching.
+
+**Theorem.** The S4 module V has an intrinsic two-dimensional Lagrangian K=ker(u). The exact sequence K→V→U does not split equivariantly. Among the 16 linear complements to K, the S4 orbit decomposition is **4+4+8**. The first two orbits are nonisotropic and are indexed by the four vertices and four faces of the tetrahedron, respectively. The eight isotropic complements are indexed by an omitted vertex and one of two cyclic orders of the other three. Their stabilizers are C3, so the smallest fully equivariant bank of Lagrangian splittings has eight splittings, whereas allowing nonisotropic splittings reduces the minimum to four.
+
+## Proof by actual edge labels
+
+Every nonzero class in V has a unique two-edge representative: sizes 2 and 4 are complementary, and size0/6 is zero. The three nonzero elements of K are precisely opposite-edge pairs. All other 12 classes are adjacent-edge pairs, each having a unique center vertex. A complement consists of zero and three adjacent-edge pairs with one in each nonzero matching-parity bin.
+
+A double transposition fixes the matchings but switches the two edges in exactly two of them (fixing each edge individually in the third). In the u,v chart it acts trivially on U and K separately, but sends v_i→v_i+u_i on the two switched matchings. These shears are nontrivial; at every nonzero u (weight two), the four double-transposition-group elements act regularly on its four-element fiber. Consequently *no* S4-invariant section can exist, even as a choice of one representative per U value, and certainly not a linear splitting.
+
+The set of linear complements has size 2^4=16, since any complement is the graph of a map U→K after one splitting is chosen. Consider the three two-edge words in a complement; their XOR is either empty or the full six-edge set.
+
+- If XOR empty, the three distinct two-subsets are edges of a triangle on three edge labels. Those three edge labels are pairwise incident in K4 because all words are adjacent pairs. Three pairwise incident edges form either a star or a triangle. There are four stars and four face triangles; each uses one edge from each opposite matching, so each really is a complement. Pairwise intersection parity is one, and they are not isotropic. S4 is transitive separately on stars and on faces, with stabilizer S3.
+- If XOR is all of E, the three two-subsets must be disjoint and use all six edges. Each pair has a center vertex, and centers cannot repeat (a repeat would require four incident edges at a vertex of degree3). Thus there are three center vertices and one omitted vertex t. The edge ti must be in the pair centered at i. The remaining three edges form the face on the centers, and assigning one to each center is precisely one of two cyclic orientations of that face. Conversely every such orientation forms a complement: the three parities sum to zero and are nonzero, hence distinct (two equal would force the third to vanish). There are 4·2=8; intersection parity is zero so these are exactly the Lagrangians. S4 acts transitively, and the stabilizer of an omitted vertex and oriented face is its C3 rotation.
+
+The sibling vector-space factors are therefore an extension, not two independent equivariant tetrahedra. Their scalar sizes 4×4=16 cannot by themselves supply a named symmetry-preserving Petersen/Prüfer bijection.
+
+## Matrix chart and replay
+
+Choose u=(u1,u2,u1+u2), v=(v1,v2,0). The pairing between (u,v),(u',v') is v·u'+u·v'+u1u2'+u2u1'. A complement v=Lu is isotropic iff L+Lᵀ=[[0,1],[1,0]], eight solutions. Exact enumeration of all 16 matrices against all 24 vertex permutations (384 complement/action checks) gives orbit sizes4,8,4 and respective stabilizer orders6,3,6, in agreement with the geometric argument. In the six-bit order (01,23,02,13,03,12) with binary integer min(x,63−x), the three orbit representatives are {0,10,23,29}, {0,9,20,29}, {0,6,27,29}; the middle is isotropic.
+
+## Archive bridges and next test
+
+- [Erdős's tetrahedral parity and Petersen subdivision dictionary](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/erdos-cubic-parity-three-five-and-square-sum-tetrahedron.md) gives the literal six-edge carrier.
+- [Petersen/dodecahedral torsion frames](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/petersen_dodecahedral_torsion_frames_20261213.md) keeps symmetry marks on the larger graph.
+- [Tetrahedral five-port Boolean completion](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/heraclitus_tetrahedral_petersen_five_port_boolean_completion_20261215.md) distinguishes local rank from jointly compatible port assignment.
+- [Peer's integral prime-order gluing decomposition](https://github.com/eliottcassidy2000/each-problem/commit/4868bb09f629a9b25a1907b228a620e16a320c37) keeps the integral fixed-locus extension rather than replacing it with separate scalar characters; here the obstruction is a concrete V4 shear in characteristic two. This is a finite symplectic module theorem, not an actual equivariant bijection of all Petersen spanning trees, a Moore57 construction, or Chan–Pak proof.

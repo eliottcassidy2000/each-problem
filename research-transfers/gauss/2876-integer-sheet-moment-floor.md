@@ -1,0 +1,9 @@
+# Integer sharpening of the sheet-count floor
+
+Source: https://github.com/eliottcassidy2000/math/commit/f69e7ba509c772892d1124ff398ed7a6c787a68b (S3, resonant energy). For any integer-valued N in [0,q], put μ=EN>0, ν=EN². Set k=floor(ν/μ), with k=q-1 if this floor is q. Then
+\[
+P(N>0)\ge ((2k+1)\mu-\nu)/(k(k+1)).
+\]
+This is sharp for the specified two moments. Indeed for j≥1, (j-k)(j-k-1)≥0, hence the quadratic ((2k+1)j-j²)/(k(k+1))≤1, and at j=0 it is zero. The distribution supported on {0,k,k+1} with masses p_k=((k+1)μ-ν)/k and p_{k+1}=(ν-kμ)/(k+1) attains the bound. These are nonnegative; their sum is ≤1 by the just-proved bound on the original N. At ν/μ=q the same formula gives only p_q=μ/q. The bound dominates continuous Cauchy–Schwarz μ²/ν; the difference is μ(ν/μ-k)(k+1-ν/μ)/(k(k+1)(ν/μ)), zero exactly at integer ν/μ. This gives a strict improvement without additional Fourier estimates.
+
+For q=14, take N_R(x) the number of safe sheets x+j/14. If the other safe event is constant along sheets and has mass m_Q, intersection follows whenever the displayed lower bound exceeds 1-m_Q. This is an exact alternative to CV, not a uniform LRC closure. If a speed has gcd(v,14)=1 or 2, then outside boundary endpoints it forbids exactly two sheets: the forbidden arc length 1/7 is respectively twice or once the spacing of its distinct sheet phases. In both cases the two named sheets have opposite parity (unit speed: inverse of an odd difference; gcd2: antipodal displacement seven). Thus for seven such speeds a complete cover is possible only if their seven opposite-parity pairs form a perfect matching between the two named shores. This provides a marked obstruction beyond the second moment. A speed of gcd7 instead forbids zero or seven sheets; that case cannot be silently treated as a paired row. No conclusion about unrestricted runner speeds.

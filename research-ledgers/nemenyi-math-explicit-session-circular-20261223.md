@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **920 = opus:2026-03-22:S190**, completed **1322/5432**.
+The audit recovery is complete. Current next index **923 = opus:2026-03-22:S193**, completed **1325/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1755,3 +1755,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1320 | 917 | opus:2026-03-22:S187 | [Almost every fixed-radius metagraph ball is a literal Hamming ball](../tournaments/nemenyi-transfer-1320-s187.md) — c733df3e124538fe4e5f2db9a5b93be04bf05b89 |
 | 1321 | 918 | opus:2026-03-22:S188 | [Metagraph diameter and radius are both asymptotic to half the cube dimension](../tournaments/nemenyi-transfer-1321-s188.md) — 7b821546eef7d2c32bb2a21940f687151c7f95e5 |
 | 1322 | 919 | opus:2026-03-22:S189 | [Converse merge has a superexponentially small exceptional seam](../tournaments/nemenyi-transfer-1322-s189.md) — d77afa7307a732981786954c4eb525c8e5a00cbe |
+| 1323 | 920 | opus:2026-03-22:S190 | [Three Burnside anti sector has an exact next-defect expansion](../tournaments/nemenyi-transfer-1323-s190.md) — 7a952d2816e270ceac183c51bf5ac9181f9ecffb |
+| 1324 | 921 | opus:2026-03-22:S191 | [Signed Walsh orbit criterion gives the initial exact spectral shells](../tournaments/nemenyi-transfer-1324-s191.md) — 388553446735d6a03340d1945a1bb836ab11717e |
+| 1325 | 922 | opus:2026-03-22:S192 | [Marked Burnside ratio has a computable exponential correction from three-cycles](../tournaments/nemenyi-transfer-1325-s192.md) — 00d139a27f650c9c1841878e34d5800e3af6b51f |

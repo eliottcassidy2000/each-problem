@@ -1926,7 +1926,17 @@
         "parity balanced Burnside",
         "Moore holonomy"
       ]
+    },
+    {
+      "id": "T23.3",
+      "commit": "daf8cec187c279e8b452513f8d2c24425d740ac9",
+      "topics": [
+        "Legendre square shell rank",
+        "binary ternary sieve",
+        "factorial sine correction",
+        "Burnside valuation"
+      ]
     }
   ],
-  "next": "T23.3"
+  "next": "T14.6"
 }

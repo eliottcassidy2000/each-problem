@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 409,
+  "next_index": 410,
   "completed": [
     {
       "index": 5227,
@@ -3591,6 +3591,13 @@
       "source_commit": "1850f26b570d7457dfabfaacc05bd1f6cae69039",
       "commit": "fde1be7b14116483f8161f96d1cf3009c7d0df7a",
       "path": "tournaments/hardy-s90-simplicial-card-two-scale-walsh-gaussian.md"
+    },
+    {
+      "index": 409,
+      "id": "opus:2026-03-15:S90b",
+      "source_commit": "dc318274e8a5c263daf5a09b47364407144b79fa",
+      "commit": "7af10172857545e20256aeb68264edfd8ba3501c",
+      "path": "tournaments/hardy-s90b-near-transitive-discriminant-jordan-clocks.md"
     }
   ],
   "initial_manifest": {

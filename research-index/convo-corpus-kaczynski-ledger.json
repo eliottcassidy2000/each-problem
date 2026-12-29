@@ -1262,6 +1262,19 @@
         "three-return residual square fence",
         "weighted neutral anchor ledger"
       ]
+    },
+    {
+      "chunk": 115,
+      "lines": [
+        46001,
+        46400
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/84005606a01bb7544b8e0c93a457de3382a03ff7",
+      "topics": [
+        "alternating path-cut binomial transform",
+        "rooted transfer identity",
+        "binary radical run and dyadic receipt"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -1,0 +1,11 @@
+# Ramification of the degree-three modular degeneracy via marked permutation cycles (Klein S58)
+
+Source https://github.com/eliottcassidy2000/math/commit/71cdef73700551ba8122594f686ffe342952f002. Compute the exact modular ramification separately from the circle's degree-two map. For odd prime p the forgetful map X0(2p)→X0(p) is degree 3; the fiber away from exceptional points is the three nonzero 2-torsion points, or P¹(F₂). Local branch indices equal monodromy cycle lengths on these three marks.
+
+There are two cusps at prime level p, of widths 1,p, both odd. Their parabolic generator reduces to a nonidentity unipotent mod2, a transposition on the three marks. Each cusp has a ramified lift of index2 and one unramified lift, total cusp contribution 2.
+
+Every order-two elliptic point has local action conjugate to the reduction of S=(0,-1;1,0); it too is a transposition, contributing 1. Every order-three elliptic point reduces to a 3-cycle, contributing 2. Therefore if e2,e3 are the elliptic point counts at X0(p),
+R=2+e2+2e3.
+This agrees with R=4−6g(p)+2g(2p), and gives exact R=(4,4,6,2,8) at p=3,5,7,11,13. In particular level14's six defects comprise two cusp transpositions plus TWO elliptic triples of contribution two; it is not six equivalent physical defects.
+
+Generalization to a distinct prime ℓ>3: P¹(Fℓ) has ℓ+1 marks. Each odd-level cusp width coprime to ℓ yields one fixed point and an ℓ-cycle, contribution ℓ−1. At elliptic order 2 the fixed point count is f2=1+χℓ(−1), other points paired; contribution (ℓ+1−f2)/2. At elliptic order3 the fixed count f3=1+χℓ(−3), other points in triples; contribution 2(ℓ+1−f3)/3. Total for prime level p≠ℓ is 2(ℓ−1)+e2(p)(ℓ+1−f2)/2+e3(p)·2(ℓ+1−f3)/3. This counts actual geometric monodromy rather than just numerical genus. It does not make the runner parity peel or the cusp form an equivalent obstruction; its degree and fixed-point data differ from the degree-two circle covering. Compare literal prime support observers https://github.com/eliottcassidy2000/each-problem/commit/a541f3fec26bf4f04fcea51e040748dea028bd95.

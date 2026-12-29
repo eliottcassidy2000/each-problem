@@ -1,0 +1,12 @@
+# The F4096 primitive-field register splits 4020 field generators from 1728 multiplicative generators
+
+Scope: user-supplied convo.md lines 16101–16450, Monster/Baby valuation normalization and divisor-12 binary tower. This note develops the actual field geometry of the six divisors, not a claim of a Monster subgroup or orbit action.
+
+The multiplicative group of F4096 has order 4095=3²·5·7·13, and the Frobenius map is multiplication by 2 on cyclic exponents. Decompose its cyclic group into C9×C5×C7×C13. The nonidentity periods in those slots are, respectively, 2 (order3) or 6 (order9), 4, 3, 12. A product state has period the lcm of those named individual periods. Thus exact subfield degree counts over F2 are given by Möbius inversion of 2^d at d|12:
+degree 1:2, degree 2:2, degree 3:6, degree 4:12, degree 6:54, degree 12:4020. The total is 4096; zero belongs to degree1.
+
+At degree six the F64* register C9×C7 contains exactly 42 states with a genuine new order-nine component (6 choices in C9, arbitrary 7 in C7), plus 12 states combining an old order-three component with a nontrivial order-seven component (2·6). In this sense the Zsigmondy exceptional index six leaves 54 exact field-degree-six points, despite no new prime, with two fundamentally different mechanisms: gained prime-power precision and lcm merger of old clocks.
+
+At degree twelve, every state with nontrivial C13 component has full period12: 12·315=3780 states. Of the residual states with trivial C13, period12 requires nontrivial C5 and either nontrivial C7 or an order-nine component. Their count is 4(63−3)=240: exclude precisely C3×{1} from C9×C7 (three states). Hence the field-generating register splits exactly 4020=3780+240 into true primitive-prime-13 and purely inherited clock states. Being a generator of the full multiplicative group is stronger: precisely φ(4095)=6·4·6·12=1728 states have all four primary components primitive. The 1728 echo is therefore a genuine cyclic multiplicative address cardinality, not the subfield generator count; remaining 2292 field generators have smaller multiplicative order. This distinction mirrors the 1,3,5,15 Petersen phase geometry where an available scalar phase and graph automorphism differ.
+
+The same six divisors of 12 permit the full 4095 product via cyclotomic factors 1,3,7,5,3,13; the six conductor labels and prime-support counts are not interchangeable observables. No proof of any global arithmetic conjecture follows.

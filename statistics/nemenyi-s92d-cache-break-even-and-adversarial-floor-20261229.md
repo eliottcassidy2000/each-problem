@@ -1,0 +1,11 @@
+# Cache reality check: price the actual avoided misses
+Source [opus:2026-03-19:S92d](https://github.com/eliottcassidy2000/math/commit/f29141b29690b2eb098f20e5f377c8311fd1268d). The archived benchmark commendably revises its early claims. Its table in fact shows small positive hit-rate changes over the ARC implementation, rather than worse hit rates in most cases; the major problem is overhead.
+
+For two eviction policies with measured processing cost C₀,C₁ and misses M₀,M₁ on the identical trace, assuming a uniform separate miss penalty ℓ, policy 1 wins in modeled wall-clock cost iff C₁−C₀ < ℓ(M₀−M₁). If positive saved misses, the crossover is exact. Applying the archive's rounded 50,000-access data:
+- Zipf 1.0: 65.6% vs 64.1%, 93ms vs20ms, saves ≈750 misses; threshold ≈97.3 microseconds per avoidable miss.
+- Zipf 0.7: 38.0% vs36.8%, 159ms vs28ms, ≈600 misses; threshold ≈218 microseconds.
+- Phase change: 40.1% vs39.7%, 156ms vs17ms, ≈200 misses; threshold ≈695 microseconds.
+- Adversarial: equal rounded hit rates, extra 68ms; no finite crossover from that table alone.
+These are model thresholds from archival rounded timings, not validated production performance. A fixed ordinary atanh weight adds a constant per event; tanh of aggregate saturates, not the log score itself.
+
+**Deterministic online floor (classical paging adversary).** Cache capacity k, universe k+1, request any item absent from the current deterministic cache. The online policy misses on every request. Partition this stream into maximal phases containing at most k distinct items. Every completed phase contains k distinct items, hence at least k requests. An offline cache knowing the phase sets can preload the first phase on demand in at most k misses, then move between successive k-subsets of a (k+1)-set by at most one miss per phase, preserving all common items. The last partial phase costs at most one additional miss. Thus on long finite traces OPT≤k+length/k+1, proving competitive ratio at least k; if requests stay inside a fixed partial phase the gap is even larger. No deterministic score rule, including a tournament-based one, can defeat this general adversary. This does not compare average stochastic performance or randomized competitive ratios.

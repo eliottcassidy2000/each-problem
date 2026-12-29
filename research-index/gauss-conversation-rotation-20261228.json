@@ -2228,7 +2228,19 @@
         "Stern–Brocot ratios",
         "primitive path recursion"
       ]
+    },
+    {
+      "id": "T17.2",
+      "commit": "a4939faa231dd7fcfbe7e73c55d7a9bee29a4d87",
+      "topics": [
+        "Gilbreath prime-gap perturbation",
+        "cyclic versus open differences",
+        "rational quadratic three-cycle",
+        "mod-nine vortex digit cubing",
+        "finite cyclic carry quotient",
+        "Chan–Pak 23 bracket"
+      ]
     }
   ],
-  "next": "T17.2"
+  "next": "T12.1"
 }

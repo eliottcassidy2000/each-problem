@@ -37,7 +37,7 @@ By the odd-cycle packing identity H=Z(2,1), the positive-u evaluation of the cro
 * s+t>0: H=3^d(1+2^(s+2t)).
 * s=t=0: H=3^(d−e)(2·3^e−1), i.e. 3^d, 5·3^(d−1), or 17·3^(d−2) respectively.
 
-Consequently beyond H=3, **every prime H in the whole one-return singleton/triangle family is a Fermat prime**: interior nonempty forces d=0, yielding 1+2^s, prime only if s is a power of two (factorization when s has an odd divisor >1); empty interior yields only 5 or 17. Conversely every Fermat prime is realized by two singleton endpoints and 2^j singleton interiors. This is a precise obstruction to using the one-return family for the Chan–Pak prime spectrum: even a hypothetical proof of exactly five Fermat primes would bound this family to six prime values including 3 (3 itself is already Fermat, so exactly five distinct prime values). No assertion that arbitrary single reversed joins of general blocks satisfy the restriction.
+Consequently beyond H=3, **every prime H in the whole one-return singleton/triangle family is a Fermat prime**: interior nonempty forces d=0, yielding 1+2^s, prime only if s is a power of two (factorization when s has an odd divisor >1); empty interior yields only 5 or 17. Conversely every Fermat prime is realized by two singleton endpoints and 2^j singleton interiors. This is a precise obstruction to using the one-return family for the Chan–Pak prime spectrum: even a hypothetical proof of exactly five Fermat primes would bound this family to exactly five distinct prime values. No assertion that arbitrary single reversed joins of general blocks satisfy the restriction.
 
 ## 3. Archive lenses and source boundaries
 

@@ -1461,9 +1461,20 @@
       "path": "tournament-enumeration/shannon-convo-C036-converse-burnside-square-register.md",
       "finding": "Signed Burnside first asymptotic correction and squarefree Hamilton self-converse core.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 46,
+      "range": [
+        18879,
+        19257
+      ],
+      "commit": "a886894e62fa25665edff97ba3d9aa8c7f89ad15",
+      "path": "cellular-automata/shannon-convo-C046-joint-rule90-rule150-lift.md",
+      "finding": "Exact Rule90/150 nilpotent and invertible clocks, lossless compatibility observer.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 46
+  "next_chunk": 38
 }

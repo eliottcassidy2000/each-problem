@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2606,
-  "next_id": "mac-mini:2026-06-29:S27",
+  "next_index": 2607,
+  "next_id": "mac-mini:2026-06-29:S28",
   "completed": [
     {
       "index": 2283,
@@ -5262,6 +5262,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02605-congruence-versus-physical-variance.md",
           "commit": "a6ed00ca689ce8fd78a7cd1fa80c211f62c1e359",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2606,
+      "id": "mac-mini:2026-06-29:S27",
+      "source": "a86b99f92383631a68ba378c4b4142ffcd143180",
+      "output": "tournament-metagraph/erdos-named-02606-mac-mini-s27-arc-flip-cutoff-and-apex-gap.md",
+      "commit": "0ebaf0b9a4c77e6e20e33c5bfbd4e99255d8491e",
+      "proof": "Sharp discrete arc-flip quotient TV cutoff (3/8)D log n, exact worst chi-square profile via wedge support, all 126 Z7 mask spectral classification",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02606-wedge-support-mixing-cutoff.md",
+          "commit": "c3e10b6e4acdc34155fedd09ad7c6ee007d2597d",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02606-three-eighth-cutoff-seven-apex.md",
+          "commit": "f2aafbfda7ec247481d7936eb487ecbeaddf94a0",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02606-signed-walsh-to-physical-mixing.md",
+          "commit": "ba9f8c3a5777164af84e7127051e6a7fecb62642",
           "verified": true
         }
       ]

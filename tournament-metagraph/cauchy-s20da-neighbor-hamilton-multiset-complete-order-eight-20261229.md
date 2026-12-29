@@ -1,4 +1,4 @@
-# Neighbor Hamilton multiset identifies every merged class through order eight (orders seven and eight checked)
+# Neighbor Hamilton multiset identifies every merged class at orders seven and eight
 
 Transfer 1194. [S20da](https://github.com/eliottcassidy2000/math/commit/e29c54bcdabbf666be84cb9466b2ebef3aef4309) constructs static node profiles and asks which ones separate merged classes. We extend its complete test to the order-eight graph and obtain a much smaller dynamic observer.
 

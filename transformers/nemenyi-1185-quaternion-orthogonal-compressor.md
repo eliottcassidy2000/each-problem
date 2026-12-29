@@ -1,0 +1,10 @@
+# Quaternion weight compression: exact best approximation and loss
+Source [Opus S147](https://github.com/eliottcassidy2000/math/commit/8fa31f36a6e3778842fab92452cccb1984853835). The archive's 53 tests address implementation; this proves the exact mathematical linear-layer restriction.
+
+Let M:R^(4r)→R^(4s), with domain/codomain identified with H^r,H^s. Let R_u be simultaneous right multiplication by unit quaternion u. The quaternion-linear maps (left-weight convention) are exactly the intertwiners M R_u^in=R_u^out M for u=i,j,k. The Q8 action on real matrices by M↦R_u^out M (R_u^in)^−1 is orthogonal for the Frobenius inner product (right multiplication is an isometry), and ±u act identically. Its Reynolds average is
+P(M)=(M−R_i^out M R_i^in−R_j^out M R_j^in−R_k^out M R_k^in)/4.
+Averaging a finite orthogonal group is the orthogonal projection onto its fixed space: P²=P=P^T. Thus P(M) is the unique Frobenius-nearest quaternion-linear map to M. The fixed space has real dimension 4rs (specify the images of r quaternion basis vectors), ambient 16rs.
+
+**Exact loss model.** For iid standard Gaussian real entries, ||P M||_F²∼χ²_(4rs), ||(I−P)M||_F²∼χ²_(12rs) independently, by orthogonal coordinates. The preserved energy fraction is Beta(2rs,6rs), mean1/4, variance (1/4)(3/4)/(8rs+1). Consequently typical unrestricted random weight matrices lose about three quarters of their energy under the optimal quaternion restriction. For isotropic input vector x of covariance I, mean squared output error equals the Frobenius residual. The compression is lossless iff the original M already belongs to the fixed space, a strict subspace.
+
+The sign-flip basis has a second interpretation: the four characters of Q8/{±1} give four orthogonal matrix sectors, each dimension4rs (multiplying a quaternion-linear map by the appropriate right imaginary operator changes the character). Their direct sum is all real-linear matrices. Keeping one sector is a precise symmetry prior, not a generic approximation guarantee. No trained benchmark follows from these dimension calculations.

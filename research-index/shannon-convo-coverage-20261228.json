@@ -1085,9 +1085,20 @@
       "path": "research/shannon-convo-096-ade-dual-discriminant-collision.md",
       "finding": "Sharp ADE dual-discriminant collision thresholds at h=12 and h=16, minimum common-rate sizes 35 and 33 respectively; exact finite groups match on 24-site primitive relation but 5-primary linking distinguishes.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 65,
+      "range": [
+        28008,
+        28489
+      ],
+      "commit": "1d3dc05a42be6d212c1f503fcdd70b7a9f2e59b8",
+      "path": "tournament/shannon-convo-065-defect-interpolation-lognormal-and-critical-window.md",
+      "finding": "Exact mixed orientation/defect Walsh variance; normalized Hamilton counts converge to lognormal exp(sqrt(2θ)G−θ) at fixed θ and critical Gaussian N(0,2+2λ) when nθ→λ.",
+      "status": "proved scoped limit theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 65
+  "next_chunk": 56
 }

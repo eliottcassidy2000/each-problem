@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2691,
-  "next_id": "opus:2026-06-30:S6",
+  "next_index": 2692,
+  "next_id": "opus:2026-06-30:S7",
   "completed": [
     {
       "index": 2283,
@@ -7648,6 +7648,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02690-observer-quadratic-to-pell.md",
           "commit": "a6d472fc5d28219e313998f85ae6a458b07a1dd6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2691,
+      "id": "opus:2026-06-30:S6",
+      "source": "3dd22a73f7959987472c672b31f0f4f2987b27aa",
+      "output": "lonely-runner/erdos-named-02691-opus-s6-eta-phase-collapse-and-shifted-dedekind-bank.md",
+      "commit": "57b1289c85dc1900863b0f42d78ad11ba6b81988",
+      "proof": "Exact canonical eta multiplier period 24 and shifted Bernoulli mixed safe-count expansion; verified four archived beater banks and construction",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/observability/erdos-02691-eta-finite-phase-versus-margin.md",
+          "commit": "f992655eebbf897d1756af54fa72edf341f74190",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02691-twentyfour-eta-twelve-eight-six.md",
+          "commit": "9214dfa18cbfddcd9015f513119190b3acb4f6c2",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02691-danger-to-shifted-bernoulli-sums.md",
+          "commit": "d12c1380b91445f998a57bcd50fc4904760bebc1",
           "verified": true
         }
       ]

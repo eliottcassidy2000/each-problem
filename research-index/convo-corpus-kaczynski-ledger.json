@@ -1612,6 +1612,21 @@
         "odd-base right-height refinement",
         "inverse halving pressure"
       ]
+    },
+    {
+      "chunk": 7,
+      "lines": [
+        2801,
+        3200
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/4cd666a936da734e13295409b7e3c9855dbdeac2",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/913c77032908a21115bbbef108c5a0e7a06c603d",
+      "topics": [
+        "cyclic and elementary abelian augmentation algebras",
+        "flat carry deformation and digit-sum cocycle",
+        "highest interaction socle",
+        "deformed Eulerian sign variation"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

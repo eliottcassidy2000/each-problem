@@ -1062,9 +1062,20 @@
       "path": "riemann-hypothesis/shannon-convo-015-sharp-square-root-relative-read-budget.md",
       "finding": "RH equivalence via translation-invariant square-root checkpoint energy; optimal worst-case deterministic Lipschitz black-box exponent via adversarial tent walks; sharp general power tradeoff.",
       "status": "full segment read; unconditional exact equivalence, RH positivity open"
+    },
+    {
+      "chunk": 66,
+      "range": [
+        28490,
+        28938
+      ],
+      "commit": "715c48d3c3f8bf53f130e9ffe843d6ccb02c4192",
+      "path": "research/shannon-convo-066-pronic-two-sided-composite-shell.md",
+      "finding": "Quartic pronic two-flank lift creates a composite midpoint interval of radius asymptotic to (log n)/4; mixed quadratic branch has sharp integer-valued polynomial degree four.",
+      "status": "proved scoped construction, Legendre open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 66
+  "next_chunk": 96
 }

@@ -2387,7 +2387,20 @@
         "odd pack color quotient",
         "integral Moore eigenspace gluing"
       ]
+    },
+    {
+      "id": "T30.1",
+      "commit": "b11be96e533d650333056ab98f0f3144f4cfb482",
+      "topics": [
+        "finite relational number object",
+        "exterior lattice",
+        "complete graph critical group",
+        "odd-even switching balance",
+        "marked observer",
+        "16 cuts at five sites",
+        "all-degree functorial gluing quotient"
+      ]
     }
   ],
-  "next": "T30.1"
+  "next": "T10.4"
 }

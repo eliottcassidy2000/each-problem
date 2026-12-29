@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2662,
-  "next_id": "mac-mini:2026-06-30:S57",
+  "next_index": 2663,
+  "next_id": "mac-mini:2026-06-30:S58",
   "completed": [
     {
       "index": 2283,
@@ -6836,6 +6836,34 @@
           "repo": "translations",
           "path": "research/erdos-02661-local-shields-to-prime-bank-capacity.md",
           "commit": "f406b07a2aef8425a81cf4b723abfffb60622127",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2662,
+      "id": "mac-mini:2026-06-30:S57",
+      "source": "b1b20f14bba13f3d3f6e4960e083eb8a5fc22429",
+      "output": "lonely-runner/erdos-named-02662-mac-mini-s57-exact-missing-one-crt-defect.md",
+      "commit": "2e182a8a4c87984cd37a03316ad5bb96c9ffa398",
+      "proof": "Exact unique missing-one peak 2(n−1)/(n(n−1)+2); signed residue loss formula for every w≥8n(n−1), corrects three CRT cases to 13/92; 3536 exact replays.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02662-two-sided-signed-peak-response.md",
+          "commit": "ad082a6450f75cf5cf028336564e586864d138c9",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02662-13-92-184-missing-one.md",
+          "commit": "d8dd1dcb9c89b78f1ddd70e7530ea49734f55ef6",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02662-constant-residue-to-binding-phase.md",
+          "commit": "8545be308447a041b667324fa1c6e3981ceb0e3b",
           "verified": true
         }
       ]

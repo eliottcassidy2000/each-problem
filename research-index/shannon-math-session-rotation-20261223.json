@@ -3464,10 +3464,18 @@
       "output": "chan-pak/shannon-s432-eulerian-packing-expansion-root-ideals.md",
       "commit": "95fc94da4961548b23b9a2370ec0d9a922fd144b",
       "proof": "Exact Eulerian expansion by odd-cycle packings and generated polynomial module; sharp i-evaluation modulus every n, omega n7 sharp 9, complement symmetry, line not ray."
+    },
+    {
+      "index": 125,
+      "raw_index": 126,
+      "id": "opus:2026-03-07:S45",
+      "output": "chan-pak/shannon-s433-matroid-scc-criterion-and-asymptotic-counting.md",
+      "commit": "2f218d112f592fe60956bdd5a299f3e11d1c2e43",
+      "proof": "Exact matroid iff each SCC lacks two disjoint triangles; marked triangle bounds strong EGF radius 1/2, full count has simple pole rho<1/2; all-order flip identity, no H preservation."
     }
   ],
-  "next_index": 125,
-  "next_id": "opus:2026-03-07:S45",
+  "next_index": 126,
+  "next_id": "opus:2026-03-07:S46",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3496,6 +3504,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 126,
+  "raw_next_index": 127,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

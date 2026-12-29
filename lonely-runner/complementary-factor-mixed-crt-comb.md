@@ -1,0 +1,13 @@
+# All-order CRT comb for complementary-factor speeds
+
+Extend the [two-far comb](https://github.com/eliottcassidy2000/each-problem/commit/88a916d4b1d39275ef5eead648cf26438469c821). Let u_1,...,u_r>=2 be pairwise coprime, U=product u_i, and use speeds dU/u_i for positive integer d. Over a common physical period, write dt=(j+s)/U with j uniform modulo U and s uniform on [0,1), independent. Given s, the i-th phase is (j mod u_i+s)/u_i. The addresses j mod u_i are mutually independent by CRT. For arc I_i of length a_i, the conditional probability is a_i+(1_{J_i}(s)-b_i)/u_i, where J_i is an arc of length b_i={u_i a_i}. Its position can be chosen freely by translating I_i.
+
+Writing X_i for the arc event, one obtains the exact centered mixed moment
+E product_i (X_i-a_i) = (product_i u_i)^(-1) integral_0^1 product_i (1_{J_i}-b_i) ds.
+In particular each coefficient of the ordinary joint box error is given by the same formula on a subset, multiplying by the a_i of the omitted coordinates. Pairwise covariance need not control the higher terms.
+
+For even r the sharp universal bound on the absolute centered moment is C_r/U, where
+C_r=max_{0<=b<=1} b(1-b)[b^(r-1)+(1-b)^(r-1)].
+Hölder bounds the integral by the product of the r-th absolute moment factors, each at most C_r^(1/r). Equality is obtained by choosing the residual arcs identical at an optimizing length b (take a_i=b/u_i), as the centered product is then a nonnegative even power. In degree four, substitution y=b(1-b) gives y(1-3y), maximized at y=1/6; the sharp constant is 1/12, not the balanced choice 1/16. In degree two the same argument recovers 1/4. For odd r the same expression gives an upper bound, not a sharpness claim.
+
+For a union C of ell physical intervals the period-average formula transports with absolute endpoint error at most 2ell/d for the integrated centered-product statistic, by removing at most two incomplete periods per interval and comparing to its full-period mean (alternatively use the signed primitive range; complete periods cancel). In detail, the centered product takes values in [-1,1]; its centered periodic primitive has range at most 1/d, since any forward arc or its complement of length at most half a period has integral bounded by 2 times its length. This proves the stated bound directly. Outside this complementary-factor speed family the CRT digits need not be independent, and this is not a uniform Lonely Runner bound.

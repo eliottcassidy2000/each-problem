@@ -1439,9 +1439,20 @@
       "path": "research-index/convo/shannon-C093-cayley-factorial-equivariance.md",
       "finding": "Cayley 120=120 marked S4 actions are inequivalent; exact maximum invariant matching 96.",
       "status": "proved finite structural obstruction"
+    },
+    {
+      "chunk": 87,
+      "range": [
+        38097,
+        38346
+      ],
+      "commit": "9e002181f229746eeceaf0eb2390ad7a431dc523",
+      "path": "research-index/convo/shannon-C087-prime-switching-pair-free-lift.md",
+      "finding": "All-prime free symmetry lift tariff n!/q precisely for odd prime power n=q^a with q≠p, otherwise n!; binary orbit dictionary.",
+      "status": "proved all orders"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 87
+  "next_chunk": 36
 }

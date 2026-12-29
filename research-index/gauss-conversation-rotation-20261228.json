@@ -2031,7 +2031,22 @@
         "mixed-precision Smith",
         "robust graph cuts"
       ]
+    },
+    {
+      "id": "T34.4",
+      "commit": "bd07dfa79fc10a3dd4559fa73818a1cddab73eb1",
+      "topics": [
+        "Pollock local order",
+        "cubic norm conic",
+        "p-adic contraction",
+        "Chan–Pak dyadic address forest",
+        "Collatz descent",
+        "63/64 finite fields",
+        "Legendre conditional",
+        "Pythagorean root merger",
+        "aliquot mediator"
+      ]
     }
   ],
-  "next": "T34.4"
+  "next": "T04.1"
 }

@@ -1,0 +1,15 @@
+# The spanning-tree independence ratio is not a graph-only invariant
+
+Archive [S19g](https://github.com/eliottcassidy2000/math/commit/6d528e234f9672b6471776d0f5c402d9fe868cb8) proposes kappa(G,z)=I(G,z)/I(T,z) for any spanning tree T of G as a conductivity threshold. Edge monotonicity is true; independence of T and proposed universal 3/4 threshold are false. Here are exact combinatorial extremal bounds.
+
+For z>0, let p=z/(1+z), and G connected with spanning tree T and excess k=|E(G)|-|V(G)|+1. Then
+[
+(1-p²)^k\le I(G,z)/I(T,z)\le1.
+]
+The upper bound is strict for k>0. To see the lower bound, add a missing edge uv to current graph F. Its partition ratio is 1-Pr_F(u,v both occupied) under the hard-core law. Condition on all other sites. Since uv was absent, the two endpoints are conditionally independent; each has conditional occupation probability either 0 (blocked by occupied neighbor) or p. Joint probability <=p². Multiplying over the k added edges proves the bound. Both limits are sharp for each fixed k>0.
+
+Lower-bound sequence: take a star T with L leaves and add k pairwise-disjoint leaf edges, L>=2k. Then I(T,z)=(1+z)^L+z and I(G,z)=(1+2z)^k(1+z)^(L-2k)+z. As L->infinity the ratio tends to [(1+2z)/(1+z)^2]^k=(1-p²)^k. Upper-bound sequence: take a fixed connected tree on h hub vertices, attach L private leaves to every hub, and add k distinct previously missing hub-hub edges (choose h sufficiently large). In the tree's hard-core law each hub's occupation probability is <=z/(1+z)^L, by conditioning on other hubs; this follows by comparing vacant hub with free attached leaves to occupied hub with all attached leaves forced vacant. Union bound over the new-edge endpoints makes the probability of violating any added edge tend to0. Hence ratio tends to1 at any fixed positive cycle rank. In particular arbitrarily many fixed cycles can coexist with ratio arbitrarily near1.
+
+Even the same four-site graph crosses the proposed 3/4 threshold by changing T. Take a triangle abc with pendant d at a. Its I(G,z)=1+4z+2z². Spanning tree obtained by removing bc is the four-star, I=(1+z)^3+z. Removing ac gives a four-path, I=1+4z+3z². At z=2 the ratios are 17/29<3/4 and 17/21>3/4 on the *same graph*. Thus the arbitrary spanning-tree denominator cannot be a graph-only material classifier. Also one cannot infer physical conductivity from these graph counts. The exact ratio is rather a hard-core free-energy cost of a named set of added contacts.
+
+The [literal contact incidence theorem](https://github.com/eliottcassidy2000/each-problem/commit/7654b2120640f257d2cdc23c76c243eac9f663b9) and the new [Ferrers maximum](https://github.com/eliottcassidy2000/each-problem/commit/f40aaf3818126bb3208e81e1ab0bfe4f7e2c00c2) provide parallel examples of keeping named contacts rather than relying on aggregate count. This result is valid for all finite graphs and positive fugacity; it does not require an empirical chemical model.

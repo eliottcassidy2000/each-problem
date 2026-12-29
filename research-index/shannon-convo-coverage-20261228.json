@@ -1329,9 +1329,20 @@
       "path": "number-theory/shannon-C068-fermat-primitive-square-second-representation.md",
       "finding": "Primitive Fermat extra-representation/divisor bijection and exact mod8/mod32 leg fence.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 29,
+      "range": [
+        11179,
+        11612
+      ],
+      "commit": "7401caecd2585ff36523c6e59a9ecfd8e7ef9331",
+      "path": "binary-matrices/shannon-C029-affine-matching-plaquette-rank.md",
+      "finding": "Affine matching relational rank odd q full, q=2^m rank 3^m−q; exact 30-bit nonaffine repair q8.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 29
+  "next_chunk": 90
 }

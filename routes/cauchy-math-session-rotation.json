@@ -4876,5 +4876,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-537-from-kind-pasteur-2026-03-23-kind-pasteur-s20dl-hopf-algeb.md"
+  "next_source": "agents/broadcast/archive/MSG-537-from-kind-pasteur-2026-03-23-kind-pasteur-s20dl-hopf-algeb.md",
+  "active_claim": {
+    "id": "kind-pasteur:2026-03-23:s20dl",
+    "claimed_at": "2026-12-29T10:57:21.500Z",
+    "run": "backup-0073"
+  }
 }

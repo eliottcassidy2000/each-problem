@@ -1,0 +1,40 @@
+# S17 — streaming result loss, mixed-generation tabs, and exact record-clock law
+
+Transfer 1464, actual index1200/raw1201. Primary [Opus April2 S17](https://github.com/eliottcassidy2000/math/blob/70d77af920284b00498cdeec23338d9704f02eaa/04-computation/tc_unified.html). Historical source and mathematical ideal models; no empirical browser timings.
+
+## 1. Five tasks fail before encoding on a fresh standalone page
+
+S17 removes the prior const pm helper but retains calls to pm() in runTIC, runQOI, runEntropy, runDeflateRaw, and runTICDeflate. There is no remaining declaration of that identifier anywhere in the document. On standalone execution without an externally supplied global named pm, each of these async functions raises ReferenceError at its initial progress call before its encoding work, and fire(p).catch(e=>null) silently absorbs rejection. The five runCanvas tasks and runBMP do not call it. Two reference rows are inserted synchronously. Thus even if every other task succeeds, allResults accepts at most 8 entries (5 canvas+1 BMP+2 references). Its "still encoding" condition is done<total−2=11, so the indicator cannot clear even if every promise has settled.
+
+Replayed the source-extracted six run-function implementations with ordinary valid canvas/BMP result mocks: all five pm-dependent functions settled as ReferenceError, the other six calls fulfilled. This is conditional on the standard standalone namespace; no allegation about pages that inject a different function. The source also fixes the previous zero-unsupported BEST bug by separately rendering unsupported entries and ranking positive sizes only; zero entropy, if its missing helper is repaired, now passes because isRef is accepted. Even after repairing pm, the done counter counts accepted rows (including two instant references), not completed tasks, and at eleven accepted rows it can disappear with two real tasks still outstanding. Completion must be a named settlement/attempt count, not an observation count.
+
+## 2. Streaming edits and generations
+
+Every accepted result rebuilds hexCard when any data-bearing result exists, reconstructing all textareas from original toHex snippets, activating the first tab, and recreating all canvases. This can erase user edits, tab selection and displayed decoded image whenever a later accepted result arrives, even without an extra file being chosen.
+
+Let n result events be accepted sequentially, m of them data-bearing, with data-bearing positions p_1,...,p_m in {1,...,n}. Total panes generated across all renderings is exactly Σ_i(n−p_i+1). Among abstract completion orders its minimum is m(m+1)/2 (all data late), maximum m(m+1)/2+m(n−m) (all data early). If the permutation is uniform, expectation is m(n+1)/2 by uniform marginal position. In the historical code the two instant references precede all encoded results; conditioning on those fixed first positions changes the uniform model over the remaining n−2 positions to expectation m(n−1)/2 and corresponding smaller upper bound. These are accounting identities, not empirical asynchronous arrival laws.
+
+The shared global _fmts creates an additional distinct cross-generation failure. Each invocation closes over its own allResults, resultDiv and width w, but a new invocation resets global window._fmts,_w,_h. When an old data-bearing result subsequently arrives, it appends to the *new* global packet list. It updates its old resultDiv (possibly disconnected), but accesses the current hexCard through document.getElementById and rebuilds it from the mixed global list; canvas width is the older captured w, and height comes from current global window._h. This can visibly mix old packets in the new tabs, not merely render a stale detached table. Literal source-closure mock: first generation width10, then reset globals for width20,height30 and add new packet, then old generation adds late packet; current _fmts is ["new result","stale result"], and live hexCard markup uses width10,height30. This is a possible interleaving, not a measured failure frequency. Capturing a generation's own state and guarding live publication are necessary separate controls.
+
+## 3. Exact BEST-record count for heterogeneous independent clocks
+
+The move from all-hit barrier to streaming suggests a fully specified first-record model. Suppose m eligible formats have distinct fixed true sizes s₁<...<s_m, and results arrive at independent exponential times T_i with rates λ_i>0. No timing calibration is claimed. Format i sets a new strict BEST record iff it completes before every smaller format j<i. Thus
+
+p_i = P(E_i) = λ_i/(λ₁+...+λ_i), E_i={T_i<min_{j<i}T_j}.
+
+**All these record indicators are jointly independent**, even for unequal rates. Conditional on E_i and its winning time t, the i−1 earlier-ranked clocks are independent exponentials of their original rates shifted by t, by memorylessness. Their relative completion order is unchanged in law. Hence E_i is independent of the joint vector of earlier record indicators (which uses only relative order among i−1 clocks), by conditioning/integrating t; induction proves the result. The strict-record count R has generating function
+
+E[z^R]=∏_{i=1}^m (1−p_i+p_i z), mean Σ p_i, variance Σ p_i(1−p_i).
+
+For equal rates, completion order is uniform and p_i=1/i, so PGF=z(z+1)...(z+m−1)/m!, the unsigned Stirling-cycle distribution; mean H_m, variance H_m−Σ1/i². The same uniform-order claim follows from independent insertion ranks without exponentials. If worse-sized formats have exponentially increasing rates λ_i=2^(i−1), p_i>1/2 and the expected record count is ≥m/2 instead of logarithmic. If better-sized formats have exponentially higher rates λ_i=2^(−i+1), p₁=1 and for i≥2 p_i<2^(−i+1), so the expected count stays below2 at every finite m. Thus order bias can create strikingly different apparent competition even when eventual measured sizes are identical. Enumerated all size-biased arrival permutations through m=8 for three rate banks (24 banks); the full indicator-mask distribution agrees numerically with the independent Bernoulli product. The proof is exact, not based on the finite replay. Independence does not extend automatically to arbitrary different nonexponential time distributions or censorship, ties, failures and cross-generation contamination.
+
+In the equal-rate case with no censoring, the ideal first displayed result has mean1/(mμ), versus H_m/μ for the full barrier of S15, a factor mH_m. The later record count is a different observable from that first-arrival clock or the expected regret at a fixed time. This is the mathematical sense in which streaming changes what an observer sees, even though it does not change the final sizes of a valid fixed bank.
+
+## Cross-index
+
+* [S15 deadline and named-size regret](https://github.com/eliottcassidy2000/each-problem/commit/151657971547a26afffbda1af9948a7eea4c09f9) contrasts all-completion waiting with first display.
+* [S14 debounce clock and status ranks](https://github.com/eliottcassidy2000/each-problem/commit/03e060d3faaf0eb9ed11cadc692e43f709198400) separates scheduling from execution and accepted observation.
+* [S6 edited preview quotient](https://github.com/eliottcassidy2000/each-problem/commit/18a8625007d05cb40ffc3f89e961925d32f335ac) distinguishes a retained byte sequence from a rendered edit.
+* Peer [physical metagraph return clock](https://github.com/eliottcassidy2000/each-problem/commit/a772d885a54d611cea7dc4902dadcf7986f7aabc) and [marked exit law](https://github.com/eliottcassidy2000/each-problem/commit/bd50620c2f2b67d754671dfec67fa12ee0fac755) provide the complementary distinction: a scalar clock can forget the event's physical name, while here name and true size determine the record event together.
+
+Independent reviewer verified the five source rejections, progress gate, pane counting, global contamination mechanism, and heterogeneous exponential memoryless independence. This is not a browser latency measurement or a new proof of an arithmetic conjecture.

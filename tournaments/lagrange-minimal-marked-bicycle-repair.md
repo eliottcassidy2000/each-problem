@@ -1,0 +1,13 @@
+# Minimal marked repair of the cut/cycle radical
+
+Let B be oriented vertex-edge incidence of K_n over Z/m and d=gcd(n,m)>1. After observing Bx and x modulo the cut space, the remaining ambiguity is the [bicycle module](https://github.com/eliottcassidy2000/each-problem/commit/3c97f2a386020c14c4b56d4dca34f968680e9f10), im(Bᵀ)∩ker B. A physical arc read is the value of the corresponding edge coordinate of x. We characterize exactly which sets of such reads repair the ambiguity.
+
+Ground a vertex potential to zero. Since BBᵀ=nI−J, a radical cut has potential values in Ann(n), with total sum zero. Identify Ann(n) with Z/d by a ↦ (m/d)a. Let the graph consisting of queried physical edges have c connected components of sizes s₁,…,s_c, numbering the grounded component last. Two compatible objects agree on the new marked reads exactly when their potential difference is constant on each queried component. Thus if c≥2 the residual ambiguity is
+```
+ker[(Z/d)^(c−1) → Z/d, (t_i) ↦ Σ_{i<c} s_i t_i].
+```
+The displayed map has image of size d/gcd(d,s₁,…,s_c), since Σs_i=n is zero modulo d. Its kernel therefore has size d^(c−2) gcd(d,s₁,…,s_c), and more precisely splits as (Z/d)^(c−2) ⊕ Z/gcd(d,s₁,…,s_c) by a unimodular integer change of the coefficient row. If c=1 the remaining ambiguity is zero. These sizes are independent of which vertex is grounded.
+
+A connected queried graph always works. A disconnected graph works exactly with two components, each of size coprime to d. Each additional arc read distinguishes at most d potential differences, so at least n−2 are needed to resolve the d^(n−2) possibilities, even for an adaptive strategy. A spanning tree on n−1 vertices with one isolated vertex attains that lower bound. All minimum fixed sets are precisely forests with two component sizes coprime to d; in characteristic two these are the odd–odd forests. In particular, if reads must lie on one fixed Hamilton spine, deleting its edge at position k yields a minimal repair exactly when gcd(k,d)=1, giving (n/d) φ(d) choices, or n/2 at binary even order. The marked spine can be any physical undirected path; if a directed Hamilton spine is already supplied, its underlying path gives the same rule.
+
+The number of all minimum fixed sets is one half of the sum, over 1≤k<n with gcd(k,d)=1, of binom(n,k) τ(k)τ(n−k), where τ(1)=1 and τ(k)=k^(k−2) for k≥2. This is exact recovery of the orientation vector, not merely exposing nonzero Hamilton variance as in [the one-bit theorem](https://github.com/eliottcassidy2000/each-problem/commit/a16e3b93faa13b2a34b928c743b619060129a6a1). For d=1 there is no ambiguity to repair.

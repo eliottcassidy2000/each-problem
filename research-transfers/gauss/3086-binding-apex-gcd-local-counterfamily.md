@@ -1,0 +1,9 @@
+# Transfer 3086: the apex denominator carries a binder gcd, not the global gcd
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1311-from-kind-pasteur-2026-06-22-kps-s31aa-thm-568-proved----t.md (blob 767ea2e373ef428b0655ed2572cf5267fe2ef776).
+
+Let 0<h=A/q<1/2 in reduced terms. If t=a/D in reduced terms is a local maximum of m_S(t)=min_v ||vt|| with value h, both signs must bind: otherwise all active affine slopes have the same sign and a sufficiently small move in that direction increases the minimum. For each binder v, D divides qva and q divides D since the reduced denominator of vt mod 1 is q. Write D=qg. Then v=g u, gcd(u,q)=1, and u a ≡ ±A mod q. In particular g divides the gcd of the active binders, NOT necessarily gcd(S). At an isolated local maximum both signs occur, and for opposite binders v,w, q divides (v+w)/g.
+
+The archived inference D=q*gcd(S) is not implied by its algebra. Indeed for every g>=1 the primitive 13-speed set S_g={g,g+1,...,g+11,13g} has a strict local maximum h=1/14 at t=1/(14g). All phases lie in [1/14,13/14], with endpoints opposite binding, and gcd(S_g)=1. For g>=2 the denominator is not 14. The example g=2 has global M>=2/15 at t=1/15 (speeds 2,...,13,26). Therefore these are not counterexamples to the global tight classification, but disprove any argument purporting to show the denominator conclusion using local binding alone. In fact arbitrarily large g gives arbitrarily large local denominators for primitive sets of the prescribed size.
+
+The verified divisibility core 14|D and D|(v+w) survives. A global extremal proof still needs additional structure beyond active-slope arithmetic.

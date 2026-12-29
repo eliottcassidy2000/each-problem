@@ -1,0 +1,9 @@
+# Random tournament: exact degree-three forbidden rank
+
+For uniform random tournaments T, the degree-three forbidden-boundary rank in the distinct-vertex convention is 4[binom(n,3)−c3(T)] except with probability at most n(n−1)(n−2)(7/8)^(n−3); here c3 counts directed triangle supports. Its variance is 3 binom(n,3)+o(1), and its ratio to n³ tends to 1/2 almost surely. The same leading rank holds in the regular convention.
+
+The only candidates for a forbidden row have exactly one wrong adjacency: (a,c,d) with c→a,c→d, or (a,b,d) with a→b,d→b. For the first, any fresh x with a→x, x→c, x→d gives the private column (a,x,c,d): its other shortcut is allowed. For the second, a fresh x with b→x, x→d, a→x gives the private column (a,b,x,d). Thus every candidate has a unit column with conditional probability at least 1−(7/8)^(n−3), because the tests of distinct fresh vertices are independent. A union bound gives simultaneous private columns over the integers and every field.
+
+There are four mixed-adjacency orders per transitive triple and none per cyclic triple. The cyclic-triple indicators are pairwise uncorrelated, even for two supports sharing an edge, since conditional on that edge both cyclic probabilities are 1/4. Their variance is therefore (3/16)binom(n,3); the exponentially exceptional probability changes polynomially bounded moments by exponentially small errors. Chebyshev and Borel–Cantelli give the almost-sure limit. In the regular convention the same private columns survive, and there are at most O(n²) extra forbidden rows involving a repeated label.
+
+This answers the degree-three case of the [fixed-degree random rank question](https://github.com/eliottcassidy2000/each-problem/commit/1a61d92b2b8a6088a01f3891eecb7c8540c330df). For higher degrees additional shortcuts can be forbidden independently of the inserted vertex; neither that rank law nor a Betti-number law follows.

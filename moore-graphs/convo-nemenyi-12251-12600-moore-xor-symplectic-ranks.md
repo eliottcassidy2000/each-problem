@@ -1,0 +1,24 @@
+# Moore XOR register: the 5,21,1729 ranks and their genuine symplectic quotients
+
+User-supplied convo.md lines 12251–12600 range from the Fermat rotor and the D3 lattice tower to cubic Moore XOR and the Platonic cutoff. The following is an exact conditional rank invariant for a Moore graph, not a numerical argument for existence or nonexistence.
+
+## Full classification of the cubic XOR rule
+Work over F2. For a simple connected cubic graph A, the condition A²x=Ax for every even-parity vector x is equivalent to A²+A=J. In fact the annihilator of the even subspace consists rowwise of constant vectors, and the diagonal of A²+A is 1. Consequently each nonadjacent pair has an odd number of common neighbors and adjacent pairs have an even number. At a vertex, the induced graph on its three neighbors has all degrees even. If it contains a triangle the entire connected graph is K4. Otherwise every neighborhood is edgeless, so the graph is triangle-free. If a nonadjacent pair has three common neighbors, the two are twins; any two of their three neighbors have the original pair in common and hence must have a common third neighbor. Their third neighbors therefore all coincide, giving the whole K3,3. In the absence of twins every nonadjacent pair has exactly one common neighbor, so the graph is cubic, diameter two and girth five with 1+3+6=10 vertices. Its six outer vertices have degree two within the boundary; triangles and squares exclude 3-cycles and force a single six-cycle. The three attachment pairs must be antipodal (distance one would make a triangle, distance two a square); hence this is the Petersen graph. This proves the stated 4,6,10 list, with no enumeration.
+
+## Odd-degree diameter-two Moore graphs
+Let k be odd, n=k²+1, and assume a Moore graph of diameter two and girth five. The integral adjacency obeys A²=(k−1)I−A+J, so in characteristic two A²=A+J and A³=A. The latter follows AJ=J. Put V=F2^n, E=1^perp (even parity), using the ordinary dot product. Then V=ker A ⊕ im A, an orthogonal decomposition since A is symmetric, and A restricted to im A is I+J (A² is the identity on its image). The kernel lies in E, hence has a nondegenerate alternating dot form. On W=im A∩E, A acts as identity and W has radical exactly span{1}: the image is nondegenerate and its orthogonal complement to 1 is W. Thus W/<1> is canonically symplectic, of dimension rank(A)−2. Also A(E)=W, of dimension rank(A)−1. No choice of coordinates or parity convention changes these ranks.
+
+The integral eigenvalues are k, r=(-1+sqrt(4k−3))/2, s=(-1−sqrt(4k−3))/2, using A² on 1^perp over R and trace zero. For k=3: (3,1,−2) with multiplicities (1,5,4); for k=7: (7,2,−3) with (1,28,21); for hypothetical k=57: (57,7,−8) with (1,1729,1520). Reduce the characteristic polynomial mod2. Since A³=A, the generalized nonzero eigenspace is precisely im A, so its dimension is the sum of the multiplicities of odd eigenvalues, irrespective of any Smith divisibility.
+
+| k | n | rank A | rank on E | symplectic quotient W/<1> | alternating kernel |
+|---|---|---|---|---|---|
+| 3 | 10 | 6 | 5 | 4 | 4 |
+| 7 | 50 | 22 | 21 | 20 | 28 |
+| 57 (conditional) | 3250 | 1730 | 1729 | 1728 | 1520 |
+
+Thus the old 3→5, exceptional 21, taxicab 1729 and j=1728 themes have an exact shared register: for a degree-57 Moore graph the even-parity adjacency image has dimension 1729 and its nondegenerate alternating quotient has dimension 1728. This does not identify the quotient with an elliptic curve, nor establish a Fermat cutoff. It specifies what an additional obstruction would have to distinguish: these symplectic dimensions are consistent, so dimension/parity alone does not rule it out.
+
+## Lattice tower and the missing carry
+For D3={integer triples with even sum}, let h=(1/2,1/2,1/2). In D3* / D3, h has exact order four since 2h=(1,1,1) has odd sum but 4h∈D3. The middle Z³/D3 is the order-two subgroup. Coordinate permutations fix h; changing a sign of one coordinate alters h by an odd-sum integer vector, thus sends h to −h. An even number of sign changes fixes it. The full signed permutation action on the quotient therefore factors through sign-change parity. This is a cyclic four-state gluing, not two independent XOR bits. The coordinate-plane and sum-zero sections of D3 yield the square and triangular/hexagonal lattices; that is a literal common geometric carrier but not a proof that its graph is Petersen. Distinguish the C4 lift's nonzero carry from the Q8 spin lift and the elementary Klein-four quotient.
+
+The normalized Fermat eighth turn persists at each prime factor of a composite Fermat number, by the same order-eight and square-root-of-two identities. It cannot establish that exactly five Fermat numbers are prime. All statements here are local structural classifications or conditional rank identities, not new claims on Pollock or degree-57 existence.

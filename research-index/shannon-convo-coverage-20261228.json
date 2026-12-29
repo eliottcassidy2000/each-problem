@@ -1296,9 +1296,20 @@
       "path": "number-theory/shannon-c070-three-norm-prime-parity.md",
       "finding": "Canonical Gaussian/elliptic/hyperbolic lattice wedges give exact prime-power parity and v2=omega-1 on covered norms; aggregate Legendre parity insufficient.",
       "status": "proved"
+    },
+    {
+      "chunk": 50,
+      "range": [
+        20765,
+        21189
+      ],
+      "commit": "544fc4eff82ad73bf9710c92636709855d3fbae5",
+      "path": "number-theory/shannon-C050-cubic-23-adic-invisible-refinement.md",
+      "finding": "23-adic invisible defect in ternary decimal cubic tower: unique nested address classes and exact least width multiplier.",
+      "status": "proved scoped arithmetic theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 50
+  "next_chunk": 14
 }

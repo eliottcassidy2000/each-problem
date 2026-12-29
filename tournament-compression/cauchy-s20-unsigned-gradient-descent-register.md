@@ -1,0 +1,22 @@
+# S20: the reported unsigned gradient is exactly a descent register
+
+[Source S20](https://github.com/eliottcassidy2000/math/commit/93588ec4df5c33cda0e4ba3fa02749b5689d92dc) reports image statistics using np.abs(np.diff(plane)) on uint8 planes. The preceding compression residuals explicitly convert to integers or floats where needed; this issue is specifically the image-statistics read, not the correct modulo-byte residual. The archived image output is not enough to recover its ordinary gradient.
+
+For a row x_0,...,x_L in {0,...,q-1}, let D be the number of strict descents, U the number of strict ascents and W=sum((x_{i+1}-x_i) mod q) with canonical residues. Exactly
+W=x_L-x_0+qD.
+For the reverse scan W_reverse=x_0-x_L+qU. Proof termwise: the canonical subtraction adds q exactly at descents; then telescope. Thus the source's reported mean unsigned gradient on a matrix is (sum of final-minus-initial row endpoints + q times number of horizontal descents)/(h(w-1)); vertically the same with columns. Taking abs on uint8 doesn't change the residue. Reversing both scans only recovers number of nonconstant edges, because W+W_reverse=q(D+U). It cannot recover their lengths.
+
+## Sharp counterexample, even if both endpoint and direction counts are supplied
+Take closed rows (0,1,0) and (0,q-1,0). Both directions report sum q, both have D=U=1 and endpoints 0; ordinary total variation is 2 versus 2(q-1). In any closed row with common D,U the total positive excursion equals total negative excursion S. Hence max(D,U)<=S<=(q-1)min(D,U), and the ratio between two possible nonzero ordinary variations is at most q-1. The alternating rows attain it for every q>=2. This is a sharp loss factor 255 at byte depth. Even fixing the pixel histogram does not rescue the observation: rows (0,1,q-1,q-2,0) and (0,q-1,1,q-2,0), q>=4, have identical histogram, endpoint and ascent/descent counts, with ordinary variations 2q-2 and 4q-8 respectively. At q=4 these tie; for q>=5 they separate. This also retains mean and variance, so adding those two statistics is not enough.
+
+For independent uniform pixels, E[wrapped difference]=(q-1)/2 whereas E[ordinary absolute difference]=(q^2-1)/(3q), the latter by summing 2d(q-d)/q^2. The expected ratio is 3q/(2(q+1)), approaching 3/2. This is a model comparison, not a correction factor for a specific photo. Exact ordinary variation is obtained by widening before diff; if only the literal per-edge canonical residue was retained, its sign bit suffices to correct each magnitude.
+
+## A prime-gap caution
+Gilbreath iteration on nonnegative integers requires ordinary absolute differences, not a canonical modular residue. The descent count and boundary endpoint determine the total wrapped first difference exactly, but not even the total true magnitude. Thus parity or a modular first-row read can only certify the integer staircase with additional physical order/magnitude information. The [radial band atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/radial-band-filter/README.md) separates a projected read from the missing marked frame. [Nemenyi's actual consecutive-prime interior seam](https://github.com/eliottcassidy2000/each-problem/commit/c06909249cc2fb79a0ee7ed7034cdac887dbd22f) is a concrete reminder that arithmetic admissibility still does not determine open difference apices.
+
+Archive lenses:
+- [S7 unlock table](https://github.com/eliottcassidy2000/math/commit/7265ce85662aa4a764da83f1d92fd964c872e193): a count of available heights does not recover the missing positions; similarly the wrapped total is a count of downward steps.
+- [S20p staircase interface](https://github.com/eliottcassidy2000/math/commit/d7ee095875dc7a316e9c82be19e0a99e9a1dd1fb): endpoints telescope while the internal interface still carries contacts; no reliance on its maximizer conjecture.
+- [S18b parabolic law](https://github.com/eliottcassidy2000/math/commit/fac7a27f960774638ee59bcfe4d011c4da2fafb6): exact expectation of a count from a uniform cut is distinct from a pointwise value, as in the independent-pixel expectation above.
+
+Scope: exact arithmetic observer obstruction and widening repair, not a new compression guarantee or proof of Gilbreath.

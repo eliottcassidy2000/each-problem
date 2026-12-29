@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2624,
-  "next_id": "klein:2026-06-30:S46",
+  "next_index": 2625,
+  "next_id": "klein:2026-06-30:S47",
   "completed": [
     {
       "index": 2283,
@@ -5766,6 +5766,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02623-strict-aperture-to-fast-phase.md",
           "commit": "ea3bb23c413a3b9ab2f09b95d14ecd25e44b196e",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2624,
+      "id": "klein:2026-06-30:S46",
+      "source": "af50d0502c128aae2e696144944bb53896960187",
+      "output": "lonely-runner/erdos-named-02624-klein-s46-arbitrarily-many-punctures.md",
+      "commit": "7fc2e329cbdfa4d12174e8fdf7da6fb758225c6c",
+      "proof": "Arbitrarily many simultaneous doubled punctures preserve exact dense-core clearance and maximizing pair via nested primorials and parity-protected inverse port.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02624-many-puncture-parity-guard.md",
+          "commit": "138924cd132e6e64b01b8e57608174959c162bb9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02624-nested-primorial-puncture-count.md",
+          "commit": "a4025837214bc34d8485853c4f6fe5a7c245223c",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02624-multiple-punctures-to-parity-protected-inverse.md",
+          "commit": "0a050a487c37eadda6bd93d058e89a16f7f9e3e4",
           "verified": true
         }
       ]

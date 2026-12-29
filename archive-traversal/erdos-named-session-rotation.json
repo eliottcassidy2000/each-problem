@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2623,
-  "next_id": "klein:2026-06-30:S45",
+  "next_index": 2624,
+  "next_id": "klein:2026-06-30:S46",
   "completed": [
     {
       "index": 2283,
@@ -5738,6 +5738,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02622-radius-replacement-to-unit-inverse.md",
           "commit": "4898fd8a47e4dcb529691215c04854d6aabac067",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2623,
+      "id": "klein:2026-06-30:S45",
+      "source": "82959ad00c5fdaa0c75c8309f6b72e246142a50c",
+      "output": "lonely-runner/erdos-named-02623-klein-s45-five-residue-strict-witness.md",
+      "commit": "0e66bc45eee34396cea5d6b4dfc9cb1f10ba2b1f",
+      "proof": "Complete six-residue classification for nondense covering family, explicit strict witness gap T/[4(h+1)] outside n≡3 mod6; 599581 checks.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02623-quantitative-inverse-witness.md",
+          "commit": "bc6808af996b7bc496d604a643d45fe3f7e8e661",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02623-five-residue-classes-strict-gap.md",
+          "commit": "d2974d8def008b7306adea168b3e109d4eab9a24",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02623-strict-aperture-to-fast-phase.md",
+          "commit": "ea3bb23c413a3b9ab2f09b95d14ecd25e44b196e",
           "verified": true
         }
       ]

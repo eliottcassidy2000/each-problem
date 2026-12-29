@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2689,
-  "next_id": "opus:2026-06-30:S4",
+  "next_index": 2690,
+  "next_id": "opus:2026-06-30:S5",
   "completed": [
     {
       "index": 2283,
@@ -7592,6 +7592,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02688-riesz-log-to-danger-boundary.md",
           "commit": "bad3d791fced9f3b51dc4f473406cdcf7c52e829",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2689,
+      "id": "opus:2026-06-30:S4",
+      "source": "1b14f2ac6bec40693b51d2244daad99c02313671",
+      "output": "lonely-runner/erdos-named-02689-opus-s4-rung-dedekind-and-missing-unit-margin.md",
+      "commit": "4c86ef84d02eb61358f7f895e8416542a39c1485",
+      "proof": "All-rung Dedekind sign law and Euclidean residual correction; physical missing-unit positive margin with 2400 sum and 235 marked cases",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/farey-geometry/erdos-02689-rational-residual-and-dedekind-tail.md",
+          "commit": "414792adbdfbf614555a5747da32a71cfed8eb3a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02689-minus-one-twelfth-rung-sign.md",
+          "commit": "6e41ce14159916d0894522924da4e2251f59e993",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02689-missing-unit-to-explicit-positive-margin.md",
+          "commit": "c955829f922e1265be68b9d7fefee3d2b17062cc",
           "verified": true
         }
       ]

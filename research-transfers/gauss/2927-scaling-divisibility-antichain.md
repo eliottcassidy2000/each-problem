@@ -1,0 +1,12 @@
+# S49: precise scaling lattice, not an all-height optimum
+Source https://github.com/eliottcassidy2000/math/commit/4f75802785a8edda442a52c928661392060061b2
+
+For an arbitrary nonempty finite positive integer bank A, say g is admissible if gA contains a multiple of every q=2,...,n. Put L=lcm(1,...,n). The admissible set is the upward divisibility closure of a finite antichain in the divisor lattice of L. Its minimum in the divisibility order need not exist.
+
+For each q form the antichain R_q of divisibility-minimal elements of {q/gcd(q,a):a∈A}. Then g is admissible iff for each q some r∈R_q divides g. Thus the minimal admissible scaling factors are the divisibility-minimal lcm(r_2,...,r_n) with r_q∈R_q. Proof: q|ga iff q/gcd(q,a)|g; intersect the resulting finite unions of principal upward ideals. All r_q divide L, so the reduction g→gcd(g,L) preserves admissibility.
+
+The gcd of every admissible factor has exact prime-power formula
+D=∏_(p<=n) p^max(0, floor(log_p n)−max_(a∈A) v_p(a)).
+Necessity follows from the prime-power row q=p^floor(log_p n). For each p independently, select for all q an a attaining max v_p(a); the resulting lcm has exactly that required p-valuation, because max_q v_p(q)=floor(log_p n). Therefore no larger p-valuation belongs to the gcd of all admissible factors. Mixed rows decide whether D itself works. Example n=6, A={1,2,3,4,5}: D=1, but the minimal admissible g are 2 and 3. More generally A=[1,n−1] has minimal scaling factors exactly the distinct primes dividing n, since every q<n already has a multiple and n|ga for some 1<=a<n iff gcd(n,g)>1.
+
+The primitive-normalized bank of a nonprimitive cover can itself be covering, so the archived inference that every such bank is noncovering is false. The conditional reduction of LRC to primitive covering banks survives: scaling does not change M, and any normalized noncover has a rational witness at omitted q≤n. It is not an unconditional lower bound on all covering banks. Compare the height cutoff https://github.com/eliottcassidy2000/each-problem/commit/1c4127c4bba7f88c591fef2d2397a11ba5b3b44e and the ternary orbit law https://github.com/eliottcassidy2000/each-problem/commit/0ddeedb71ae11ec8474bf2a4caa2526adfeac087.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 48,
+  "next_chunk": 49,
   "completed": [
     {
       "chunk": 66,
@@ -710,6 +710,15 @@
       ],
       "commit": "3360ded9bb3e57920846c6e05a68a536eb2b9521",
       "topic": "Exact additive cyclic torus address for the (2,b) apex odd cycles and affine symmetry obstruction"
+    },
+    {
+      "chunk": 48,
+      "lines": [
+        23501,
+        24000
+      ],
+      "commit": "414d5f25e79b6b42bc6d93f7bb3db16224ad9054",
+      "topic": "LCM-sharp odd-floor exponent error-and-erasure code and integral joint Klein-frame Smith gluing"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

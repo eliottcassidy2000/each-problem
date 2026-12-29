@@ -1,0 +1,22 @@
+# All but one arc can be pivotal under the strong-input promise
+
+Extend the two-anchor construction discussed after [the exact binary blindness result](https://github.com/eliottcassidy2000/each-problem/commit/a16e3b93faa13b2a34b928c743b619060129a6a1). Wrap an ordered core U of singleton and directed triangle components as x→U→y→x. Suppose the first and last core components are triangles, and no two singleton components are adjacent.
+
+All core arcs are pivotal on the strong-input promise. Every core flip preserves strength of the wrapper. The odd-cycle pack formula says H(wrapper)=H(U)+[X_U]P², where P is the multivariate squarefree pack polynomial with weight two per odd directed cycle and with uncovered labels freely available. More precisely take P=prod(1+X_i) prod_C(1+2X_{V(C)}), in the algebra X_i²=0. A pack using the wrapper uses one cycle y→x→(a path on a nonempty odd-cardinality subset S of U)→y, contributing 2 H(U[S])H(U−S). The even/odd subset totals agree, since P(X)P(−X)=1. Thus the displayed identity holds with the simple coefficient convention. Both terms are positive functionals of the original named packs (in the second, each c-cycle pack occupying v sites has weight 4^c 2^(|U|−v)). Reversing an internal triangle edge removes its cycle. Reversing a cross-component edge loses no old cycles and creates a directed triangle: use an intermediate component or an internal neighbor at one of the two adjacent endpoint components. The no-adjacent-singletons condition ensures such a neighbor. Hence all core flips change the count.
+
+## Price the two exterior banks
+
+Write U as components U_i. For a core point u in U_i, reverse x→u. An old odd cycle lost contains x,u,y and traverses an odd-cardinality set S⊆U beginning at u; a new one contains x,u but not y and traverses an even-cardinality S ending at u (its last arc is u→x). The remaining vertices contribute exactly H(U−S) in either case, since in the new cycle case y survives as a sink. Thus half the height change is
+```
+Σ_{S even, u∈S} E_u(U[S]) H(U−S)
+ − Σ_{S odd, u∈S} S_u(U[S]) H(U−S).
+```
+Here E and S count Hamilton paths ending or beginning at the indicated point. A set ending at u can only use components up to i; one beginning at u can only use components from i on. The split totals Σ H(B[R])H(B−R) for a singleton and triangle are 2 and 12, respectively, each even/odd balanced. Divide by H of the respective component to get ratios 2 and 4. The local parity totals on the component containing u, before division by its H, are identical for beginning and ending: (even,odd)=(0,1) for a singleton and (1,2) for a triangle. These follow by enumerating subsets of that component.
+
+For an interior u, both side runs are nonempty, so the sign of the change is exactly the sign of the prefix product of the ratios 2 and 4 minus their suffix product. On the first triangle the change is strictly negative (local even total 1 versus at least 3 times half the suffix ratio product); on the last triangle it is strictly positive (at least 3 times half the prefix product versus local odd total 2). By converse, the identical nonvanishing criterion applies to changing u→y. Both flips keep strength: the first or last triangle gives an alternate route to the exceptional point, and everywhere else the ordered core supplies the route.
+
+## A core at every sufficiently large order
+
+Write |U|=3k+s with s the unique one of 1,3,5 congruent to |U| mod 3. Put the s singletons in the first s internal gaps of the k triangles. At n=|U|+2≥46 one has k>(5s−1)/2. The total exponent of the product of ratios is 2k+s, odd. Therefore an interior triangle (exponent two) cannot have equal prefix and suffix exponents. A singleton could tie only if its prefix exponent were k+(s−1)/2, but every singleton prefix is at most 3s−1, strictly below it. Thus every arc except y→x is pivotal with both inputs strong. The exceptional flip destroys strength; the result does not say it can always be skipped on other strong inputs.
+
+A deterministic exact arc-query algorithm therefore needs at least binom(n,2)−1 queries in the worst case on strong inputs, for every n≥46. Cores consisting of an even number of triangles give the same bound at all orders n≡2 mod 6, n≥8. Independent subset recurrence examples at orders 8,12,14 have heights 153,3483,20817, respectively, with all non-bridge flips changing the count. This does not settle the last possible query or a constant-relative-error threshold for the exterior arcs.

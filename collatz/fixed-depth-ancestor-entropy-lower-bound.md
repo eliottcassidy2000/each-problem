@@ -1,0 +1,11 @@
+# A ternary-history entropy obstruction to low-height fixed-depth Collatz routing
+
+Follow-up to [the exact minimum exponent tariff](https://github.com/eliottcassidy2000/each-problem/commit/823a79857b5c00333446684595fab673b435117a). Use T(x)=(3x+1)/2^v2(3x+1) on positive odds. For m=3^e q odd, gcd(q,6)=1, prescribe one start class a mod m, and require an ancestor at exact depth R≥1 for every positive odd 3-unit target. Suppose all targets have witnesses whose R positive exponents total at most K. Then
+
+    binom(K,R) >= 2 q 3^(e+R-1).
+
+For a fixed exponent word, affine inversion reads x=(2^K' y−C)/3^R, with K' its actual total. The condition x≡a mod m is exactly 2^K' y≡3^R a+C (mod 3^R m). Since 2 is invertible modulo 3^R m, the word serves just one target residue modulo that modulus. There are 2q3^(e+R−1) unit residues to serve and binom(K,R) positive-exponent words of length R with sum ≤K. If the initial source is additionally required to be a 3-unit when e=0, a word serves at most two terminal residues mod 3^(R+1)q, which yields the same bound. No parity tape is assumed random.
+
+Let c*=1.64179412077… be the root c log2 c−(c−1)log2(c−1)=log2 3. The entropy bound binom(K,R)≤2^[R(c log2 c−(c−1)log2(c−1))] for c=K/R gives K/R>c* even at m=1. By Stirling, K≥c*R+(log2 R)/(2 log2(c*/(c*−1)))−O(1) as R→∞, uniformly over odd m, by comparison with the weakest count m=1. Combined with the sharp factor formula in the tariff note, this forces an asymptotic worst-target *height factor* at least (2^c*/3)^R≈1.04017886^R. This lower bound matters even if the start modulus contributes no size penalty at all. It does not give a similar bound with arbitrary depth, a varying start progression, or only density-one coverage; it does not imply an orbit diverges.
+
+Archive parallels: [the physical gap-race wall](https://github.com/eliottcassidy2000/math/blob/b432c9df5bfea9fa22b8f80a87c0b21303e083b4/05-knowledge/hypotheses/HYP-1995-lrc-exact-gap-race-wall-ledger.md), [finite values beyond residues](https://github.com/eliottcassidy2000/math/commit/0d181b43d51f4d5f9031045961a41beca6bf8151), and [witness-denominator leverage](https://github.com/eliottcassidy2000/math/commit/8d6c2f8ddace9a445b6241c709efd369339d82b8).

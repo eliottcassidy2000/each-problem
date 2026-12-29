@@ -3992,10 +3992,18 @@
       "output": "research/shannon/S498-exact-spectral-affine-obstruction-20261229.md",
       "commit": "93e33a87a0f092bafa974a26111c7119f335f546",
       "proof": "Exact rank and integer affine spectral countercertificates at 15,17,19; prime failure at17; quantitative uniform approximation lower bounds."
+    },
+    {
+      "index": 191,
+      "raw_index": 192,
+      "id": "kind-pasteur:2026-03-12:S57",
+      "output": "research/shannon/S499-paley-interval-exact-ising-packing-crossover-20261229.md",
+      "commit": "bba00532411b024803c35cb4a7940c6e7ceac55e",
+      "proof": "Exact p19 odd-cycle packing coefficient bank and unique crossover; corrects pair coefficient extrapolation."
     }
   ],
-  "next_index": 191,
-  "next_id": "kind-pasteur:2026-03-12:S57",
+  "next_index": 192,
+  "next_id": "kind-pasteur:2026-03-12:S58",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4024,6 +4032,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 192,
+  "raw_next_index": 193,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

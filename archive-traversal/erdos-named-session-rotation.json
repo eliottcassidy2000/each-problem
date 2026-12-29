@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2698,
-  "next_id": "kind-pasteur:2026-07-01:S6",
+  "next_index": 2699,
+  "next_id": "kind-pasteur:2026-07-01:S7",
   "completed": [
     {
       "index": 2283,
@@ -7844,6 +7844,34 @@
           "repo": "translations",
           "path": "research/erdos-02697-moment-minorant-signed-relation-gate.md",
           "commit": "14743b23bafebcc51b545d7abea9ba7f5bfd2a74",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2698,
+      "id": "kind-pasteur:2026-07-01:S6",
+      "source": "05d2defbbf5686db531e691257cecbe2764bc06f",
+      "output": "lonely-runner/erdos-02698-double-gap-sharp-measure-census-and-two-far-closure.md",
+      "commit": "9e79f76273056b4cc764875fe7dda5fe8f1e1005",
+      "proof": "Exact 4,457,400-core census through max25; all two far >=183; sharp 313/9702 on infinite family with >=9 of 13 small speeds and dilates; exact extrema and collar integral",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/weighted-cover/erdos-02698-zeta-endpoint-start-register.md",
+          "commit": "1accb095a951204c9cb4bc04a62b0f3ed16874fe",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02698-double-gap-313-over-9702.md",
+          "commit": "6e8366034a9012f1d1c56cae1d961d6fa5958a70",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02698-cutoff-recursive-extremal-census.md",
+          "commit": "bea27051be70a5775f98a76929a8cbf287975042",
           "verified": true
         }
       ]

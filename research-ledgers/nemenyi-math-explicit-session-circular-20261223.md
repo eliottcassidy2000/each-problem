@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **569 = opus:2026-03-16:S90cx**, completed **971/5432**.
+The audit recovery is complete. Current next index **572 = opus:2026-03-16:S90dc**, completed **974/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1401,3 +1401,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 969 | 566 | opus:2026-03-16:S90cr | [Nearest denominator has prime density one](../research/nemenyi-erdos-straus-nearest-denominator-density-one.md) — 633e729576e5f515488138caf3cf995b70925cd3 |
 | 970 | 567 | opus:2026-03-16:S90cs | [Primitive cuboid p-adic survival at 2, 3, 7](../research/nemenyi-perfect-cuboid-local-primitive-density.md) — f3c99d0c6fc313b584f4ff16cba2595ed16f65b4 |
 | 971 | 568 | opus:2026-03-16:S90cw | [Complete Vieta search and sharp largest denominator](../research/nemenyi-erdos-straus-complete-vieta-height.md) — 1b46a0e3b22cea2b3a35083b010a5d1d2e1914aa |
+| 972 | 569 | opus:2026-03-16:S90cx | [Squarefree twin middle: conditional exact density](../research/nemenyi-twin-middle-squarefree-singular-series.md) — 6866a95b1970b61ee1166a74e1c02ec64e3f8fee |
+| 973 | 570 | opus:2026-03-16:S90da | [Self-converse Burnside first noninvolution correction](../research/nemenyi-self-converse-six-cycle-asymptotic.md) — 670817ff32697ee0ed28c905fa88e3e840f38a7d |
+| 974 | 571 | opus:2026-03-16:S90db | [Three-dyadic totient inverse identifies Fermat and Pierpont stocks](../research/nemenyi-totient-three-dyadic-pierpont-fermat.md) — 43a4343e632a28ea7cd5c859d2b43755c865d945 |

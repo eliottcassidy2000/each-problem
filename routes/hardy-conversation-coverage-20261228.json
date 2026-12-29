@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 18,
+  "next_chunk": 19,
   "completed": [
     {
       "chunk": 66,
@@ -440,6 +440,15 @@
       ],
       "commit": "002e3d88ef757fc87730cfbcf03029ef671d8e57",
       "topic": "canonical AGL1(5) round-robin factorization of six-Sylow Petersen geometry, rotor distance-type syndromes"
+    },
+    {
+      "chunk": 18,
+      "lines": [
+        8501,
+        9000
+      ],
+      "commit": "dd849805e91c5137261657a744495f3868a12590",
+      "topic": "Kneser incidence quotient and kernel; exact equivariant split iff 4 does not divide n, otherwise forced dyadic gluing; known Smith classification recovered"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

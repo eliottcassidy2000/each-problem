@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2612,
-  "next_id": "mac-mini:2026-06-29:S33",
+  "next_index": 2613,
+  "next_id": "kind-pasteur:2026-06-30:S1",
   "completed": [
     {
       "index": 2283,
@@ -5430,6 +5430,34 @@
           "repo": "translations",
           "path": "research/erdos-02611-switching-parity-burnside-translation.md",
           "commit": "b6d8b6d98bf8f1ff2cf20c24a43e35beaf613a8b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2612,
+      "id": "mac-mini:2026-06-29:S33",
+      "source": "b9d29da1ba69a9e1a4cdd9a1b61674146c035ed6",
+      "output": "lonely-runner/erdos-named-02612-mac-mini-s33-signless-odd-cycle-tail-and-gram.md",
+      "commit": "689e141ae1f46e32c27733ff4e9c3961e9f13d1d",
+      "proof": "Sharp asymptotic signless-Laplacian least eigenvalue π²/(4n²) with odd-cycle and tree norm decomposition; cospectral vertex/edge Gram integral split at even order.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/erdos-02612-odd-cycle-tail-operator-norm.md",
+          "commit": "01346e95fe731a6913c09fff1ed9ca9f0fb41b71",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02612-odd-cycle-quarter-and-two-torsion.md",
+          "commit": "45aa79bbb8d2c4f9d250b2b571ef9f1ac4f7c06b",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02612-signless-cycle-to-path-tail-dictionary.md",
+          "commit": "4448673c8f19fb8dab914b30dc0da4b9e9d57e10",
           "verified": true
         }
       ]

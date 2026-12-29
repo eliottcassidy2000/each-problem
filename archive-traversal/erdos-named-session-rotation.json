@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2590,
-  "next_id": "mac-mini:2026-06-29:S11",
+  "next_index": 2591,
+  "next_id": "mac-mini:2026-06-29:S12",
   "completed": [
     {
       "index": 2283,
@@ -4814,6 +4814,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s10-drt-spectral-twin-to-rooted-residue-ledger.md",
           "commit": "94a394703d1380e54748c1f9609e1ddd44850da1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2590,
+      "id": "mac-mini:2026-06-29:S11",
+      "source": "baf5e539d779db716a894cf7dc6ec1557705ca90",
+      "output": "tournament-metagraph/erdos-named-02590-mac-mini-s11-last-stabilization-jump.md",
+      "commit": "a3c912361136ac53bcd9903ef7d248219c01f3b3",
+      "proof": "All-deficit last Walsh stabilization multiplicity by finite loss component catalogue; four piecewise linear formulas and exact signed Burnside replay",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/coherence-vs-cost/erdos-mac-s11-last-walsh-optimum-face.md",
+          "commit": "5b91fc64af46ff51f3059fe687a53b3b5c535be7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "20/erdos-mac-s11-last-jump-slope.md",
+          "commit": "e99db37fd04e0833a578f4dc9af6f5367b3387af",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournament-metagraph/erdos-mac-s11-stabilization-to-minimum-loss-multiplicity.md",
+          "commit": "2ec39f75f8d864a5287b1224d8998a31a9c1abe2",
           "verified": true
         }
       ]

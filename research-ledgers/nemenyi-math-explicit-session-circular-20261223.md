@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **620 = opus:2026-03-17:S91d**, completed **1022/5432**.
+The audit recovery is complete. Current next index **623 = opus:2026-03-17:S91g**, completed **1025/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1452,3 +1452,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1020 | 617 | opus:2026-03-17:S91 | [Graded signed Burnside beyond the odd partition filter](../tournaments/nemenyi-s91-graded-burnside-transposition-correction-20261229.md) — cb568e1908f17ca4b366d038234a174e6fc2bea7 |
 | 1021 | 618 | opus:2026-03-17:S91a | [Actual spectral denominator and CRT nonfactorization](../tournaments/nemenyi-s91a-adelic-crt-spectral-obstruction-20261229.md) — e816f898ec9a0f29d24f2f1391bf37e8925347e9 |
 | 1022 | 619 | opus:2026-03-17:S91c | [Actual rapidity lattice jumps from rank three to five](../tournaments/nemenyi-s91c-cayley-prime-rank-actual-spectrum-20261229.md) — 5a7e3e700ddc8ba0ff576f626d27bbd6fa5ffdff |
+| 1023 | 620 | opus:2026-03-17:S91d | [Negative valuations recover the exact flip denominator](../tournaments/nemenyi-s91d-trace-padic-denominator-recovery-20261229.md) — 54b3173f58dea4ca5e929a2ccfc01fab4c28609a |
+| 1024 | 621 | opus:2026-03-17:S91e | [A single prime heat trace generates the full denominator field](../tournaments/nemenyi-s91e-heat-trace-primitive-radical-20261229.md) — 03353e486f84a4709b8acf0eed45ca0988e7a755 |
+| 1025 | 622 | opus:2026-03-17:S91ef | [Finite algebraicity certificate and two-probe counterexample](../tournaments/nemenyi-s91ef-heat-commensurability-finite-certificate-20261229.md) — e850fdb5f47964a08388483c19b8a606e93a7856 |

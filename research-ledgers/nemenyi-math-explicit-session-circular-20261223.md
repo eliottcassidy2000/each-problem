@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **587 = opus:2026-03-16:S90du**, completed **989/5432**.
+The audit recovery is complete. Current next index **590 = opus:2026-03-16:S90dx**, completed **992/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1419,3 +1419,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 987 | 584 | opus:2026-03-16:S90dr | [Ramified denominator: independent prime-depth clocks](../research/nemenyi-ramified-spectrum-prime-depth-and-density.md) — a5370ac69309fc02e3e824e64a77df5c32e2ef8f |
 | 988 | 585 | opus:2026-03-16:S90ds | [Seven is the exact cubic bipartite girth-six boundary](../research/nemenyi-seven-fano-cubic-curvature-boundary.md) — fd141082c997c50ab9dc9e1e64aac19600748813 |
 | 989 | 586 | opus:2026-03-16:S90dt | [Signed edge-cycle Burnside and spectral multiplicity law](../research/nemenyi-signed-walsh-burnside-spectral-density.md) — 692437b9265ec568f3a0fd38a0244056f536c763 |
+| 990 | 587 | opus:2026-03-16:S90du | [Cayley rapidity and the exact octal local chart](../research/nemenyi-cayley-rapidity-octal-field-chart.md) — c136ccbdbde6476a05d808f4aa3d81fd54433866 |
+| 991 | 588 | opus:2026-03-16:S90dv | [Random-clock cutoff: exact early-mass law](../research/nemenyi-metagraph-random-clock-cutoff-mixture.md) — d48900c1da72bb015115a0c329ca7e0ca1c7f7ba |
+| 992 | 589 | opus:2026-03-16:S90dw | [Five-site Hamilton clock: two modes and the exact stationary mean](../research/nemenyi-five-site-hamilton-exact-two-mode-clock.md) — ec20490271a41a81d93c103e56b5220c0e27dcdb |

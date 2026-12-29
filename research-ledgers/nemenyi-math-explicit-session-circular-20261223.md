@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **740 = opus:2026-03-21:S106**, completed **1142/5432**.
+The audit recovery is complete. Current next index **743 = opus:2026-03-21:S109**, completed **1145/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1572,3 +1572,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1140 | 737 | opus:2026-03-21:S103 | [Exact order-eight score OCR by class-weighted replay](../tournaments/order-eight-exact-ocr-aut-weighted-census.md) — aa47fccdfa993a8bee1466334e0516f10b62067c |
 | 1141 | 738 | opus:2026-03-21:S104 | [Exact six- and seven-site hidden covariance bank](../tournaments/triangle-pentagon-pair-exact-conditional-covariance.md) — ffd67f1b743d5140b9c55a00da3b3b0133567e1f |
 | 1142 | 739 | opus:2026-03-21:S105 | [Exact even-block variance formula and all-order packing residual](../tournaments/hamilton-variance-exact-even-path-block-formula.md) — dc75cca49120b7e057f2cd81ff0a7f55dd137374 |
+| 1143 | 740 | opus:2026-03-21:S106 | [Exact signed overlap generating law and factorial transform](../tournaments/hamilton-overlap-bivariate-law-and-factorial-variance-transform.md) — 650377723e863095bf39df10da092f070f675cf1 |
+| 1144 | 741 | opus:2026-03-21:S107 | [Near-regular residual concentration tested at orders seven and eight](../tournaments/ocr-residual-score-symmetry-phase-census-7-8.md) — f33429723f0f4a935f31a428e984fb37c3e612b3 |
+| 1145 | 742 | opus:2026-03-21:S108 | [All-order zero-overlap and third-from-top formulas](../tournaments/overlap-pyramid-zero-and-near-top-coefficients.md) — e72ae0854e61d4b7b366fb05cbd02bb9f967619f |

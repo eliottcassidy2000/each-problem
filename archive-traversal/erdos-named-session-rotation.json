@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2684,
-  "next_id": "mac-mini:2026-06-30:S79",
+  "next_index": 2685,
+  "next_id": "mac-mini:2026-06-30:S80",
   "completed": [
     {
       "index": 2283,
@@ -7452,6 +7452,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02683-s78-current-lrc-frontier.md",
           "commit": "2629499fcb37d62b2c8d930ad8c5432468183cb8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2684,
+      "id": "mac-mini:2026-06-30:S79",
+      "source": "17edc7fc8bd3e0c14d8621d2cf88096eee216da7",
+      "output": "lonely-runner/erdos-named-02684-mac-mini-s79-clock-orbit-second-moment.md",
+      "commit": "9bb735fa11a2adcf1f529a1a854ab7b8f92b08d6",
+      "proof": "Gcd-stratified unit-clock covariance; generic prime failure O_k,h(log² p/p) via multiplicative Parseval and Gauss completion, exact falling-factorial second moments for distinct classes, four prime checks; not worst-case.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/unit-clock-orbits/erdos-02684-stratified-multiplicative-covariance.md",
+          "commit": "15e7fa14180037aa9b621180de3efca2c1874e54",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02684-mod183-15-to-2-clock-count.md",
+          "commit": "fc0d714bc68d3f9e899dda971670ad9b9b3ecdc6",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02684-s79-group-action-vs-coverage.md",
+          "commit": "a883052ed005f1c13601ad188de621984e0f3377",
           "verified": true
         }
       ]

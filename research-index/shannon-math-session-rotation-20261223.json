@@ -3872,10 +3872,18 @@
       "output": "research/shannon/S483-Paley-seven-clock-integral-tensor-module-20261229.md",
       "commit": "3db7ccdd29ad26e718846bafa2a25a2f6c5fe49f",
       "proof": "Exact Paley7 H4 cyclotomic module, characteristic-seven Jordan block and diagonal tensor coinvariant torsion."
+    },
+    {
+      "index": 176,
+      "raw_index": 177,
+      "id": "opus:2026-03-09:S54",
+      "output": "research/shannon/S484-consecutive-relative-shelves-invisible-deletion-20261229.md",
+      "commit": "6843b95fae3b0c873c3dc6f6ca1cf1cb214df70e",
+      "proof": "Full relative H3/H4 ranks on invisible deletion and exact all-degree tensor amplification."
     }
   ],
-  "next_index": 176,
-  "next_id": "opus:2026-03-09:S54",
+  "next_index": 177,
+  "next_id": "opus:2026-03-09:S55",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3904,6 +3912,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 177,
+  "raw_next_index": 178,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

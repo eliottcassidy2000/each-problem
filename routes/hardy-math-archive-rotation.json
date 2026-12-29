@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 373,
+  "next_index": 374,
   "completed": [
     {
       "index": 5227,
@@ -3363,6 +3363,12 @@
       "id": "S116d3",
       "commit": "1268d80e97f3b891de3b7591c3d3e23cb3fff087",
       "path": "tournaments/hardy-s116d3-bradley-terry-odd-cycle-cooling.md"
+    },
+    {
+      "index": 373,
+      "id": "S116d4",
+      "commit": "c6b7a69e85bd5ac2f6fed7bfac5df7954bacb9d7",
+      "path": "number-theory/hardy-s116d4-superparticular-minimax-and-integral-trees.md"
     }
   ],
   "initial_manifest": {

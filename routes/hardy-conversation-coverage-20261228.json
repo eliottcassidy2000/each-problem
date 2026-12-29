@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 30,
+  "next_chunk": 31,
   "completed": [
     {
       "chunk": 66,
@@ -548,6 +548,15 @@
       ],
       "commit": "93b3f71f10b01f1f90e9b35a226a023bd98464f8",
       "topic": "two-boundary mixed differences refined by converse and normalized forward polynomial"
+    },
+    {
+      "chunk": 30,
+      "lines": [
+        14501,
+        15000
+      ],
+      "commit": "42577b932565cbc74a51358515d2a1f40b42f45d",
+      "topic": "two-rail spoke-count rigidity at n=3,5, explicit Petersen conditional tree law and quantitative variance barrier"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

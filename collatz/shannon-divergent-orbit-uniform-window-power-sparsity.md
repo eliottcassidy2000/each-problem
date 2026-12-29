@@ -27,3 +27,22 @@ with 1/α=1.035856760... . This improves the previous 40/39 and 8/9 record-drift
 4. At height W, a relative log-height window of width δ≤1 has at most O((1+Wδ)^α) visits, as its literal interval length is at most eWδ. This directly prices the marked window question, even if the visits occur arbitrarily far apart.
 
 The exponent is optimized within this simple parity-word/height-layer argument. It is not claimed sharp for Collatz. No actual divergent orbit is constructed, no nontrivial cycles excluded, and no descent theorem follows from the necessary sparseness. The result is conditional only on nonrepetition; there is no assumed randomness of the trajectory.
+
+
+## Sharper uniform-window exponent using self-feeding contraction
+
+The [earlier critical-entropy archive](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/research/lagrange-collatz-critical-entropy-orbit-packing.md) and [peer replay](https://github.com/eliottcassidy2000/each-problem/commit/0c83279ddff996be813a3cb69c8b1c44096e134d) get the stronger centered count by injecting good sites into the same smaller orbit. The same recursion actually works **uniformly over translated intervals**, despite the different affine output offsets, provided the odd-count layers remain separate.
+
+Let F(H) be the supremum, over all nonrepeating shortcut orbit segments and all intervals of length H, of the visited-site count there. For a finite segment omit the last k sites before sending the rest to their kth successors (at most k omitted). The preceding proof works also for such segments, so F(H)=O((1+H)^α) is available. Set k=floor(log₂H), p=log₃2, θ=H₂(p)=0.949955527188..., and a0=floor(pk)−2. The exceptional words a>a0 have total count O(2^(θk)/√k) by Stirling and a geometric binomial-tail ratio (constant shift of the boundary changes only the constant). There are at most two starting sites per residue in the interval, giving O(H^θ/√log H) exceptions including terminal omissions.
+
+For each good odd-count layer a≤a0, the output lies in one translated interval of length H s_a + B, with s_a=3^a/2^k and B=(3/2)^k. Split this interval into two intervals of lengths H s_a and B. By injectivity, and because every successor stays inside the same segment, we obtain the uniform scalar recursion
+    F(H) ≤ Σ_(0≤a≤a0) F(H s_a) + (k+1)F(B) + O(H^θ/√log H).
+Use integer ceilings throughout if desired. Since s_(a0)≤1/9 and s_(a0−i)=s_(a0)3^(-i),
+    Σ_(a≤a0) s_a^θ ≤ 9^(-θ)/(1−3^(-θ)).
+Separate small arguments H s_a<√H; using the preceding α bound, their combined cost is O((k+1)H^(α/2)). Likewise (k+1)F(B)=O((k+1)H^(α log₂(3/2))), and both are o(H^θ/√log H). For large arguments ≥√H use strong induction on integer H with the proposed bound F(u)≤K u^θ/√log u (every such u≤H/9, up to one rounding). The inverse square-root log ratio is at most √2, and the contraction coefficient
+    √2·9^(-θ)/(1−3^(-θ)) < 0.28 < 1.
+Rounding introduces a factor 1+O(H^-1/2), still strictly less than 1 for large H. Choosing K to absorb the O(H^θ/√log H) cost and finitely many small H proves the stronger theorem
+    F(H)=O((1+H)^θ / √log(2+H)).
+This covers arbitrary finite nonrepeating segments and their infinite increasing limits, uniformly in both interval location and starting n. Ordinary-map segments are handled by the same S∪2S relation, with at most two extra boundary sites. The previous centered record-drift coefficient and log-log correction now coexist with a location-free window bound. For example, every interval of relative logarithmic width δ≤1 at height W sees at most O((1+Wδ)^θ / √log(2+Wδ)) distinct visits, independently of how long the trajectory spends elsewhere.
+
+This strengthens the *translated-window* version, not the already archived centered exponent. No descent or cycle-exclusion conclusion.

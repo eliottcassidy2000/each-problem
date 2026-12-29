@@ -1,0 +1,9 @@
+# The missing-root Verblunsky ladder extends to a missing coset
+
+Source [klein S70](https://github.com/eliottcassidy2000/math/commit/41c77d5b33225a5d19cc5bf98476de0fb3a17530). Let p>=2 be any integer, not necessarily prime, and take uniform measure on the p-th roots of unity excluding 1. For j<p, the moment is −1/(p−1) when j>0; the degree-d monomial Gram matrix is G_d=(pI−J)/(p−1). Its determinant is (p/(p−1))^d(1−d/p). For 1<=j<=p−1, the monic orthogonal polynomial is exactly
+    Phi_j(z)=z^j+(1/(p−j))(1+z+...+z^(j−1)).
+For each test monomial z^l, l<j, the inner product is −1/(p−1)+(1/(p−j))(p−j)/(p−1)=0. At j=p−1 it is the support polynomial. Hence alpha_(j−1)=−1/(p−j), and under rotation of the deleted root the coefficient rotates by the corresponding phase. This proves the archived Heptagon 1/6,...,1 law without numerical recursion.
+
+Now let r>=1 and take uniform measure on the rp-th roots excluding the r-th roots. Pushforward by z→z^r is exactly the above deleted-root law, and rotational symmetry under r-th roots makes moment degrees in different residue classes orthogonal. For degrees d=rj+s, 0<=s<r and d<=r(p−1), Phi_d(z)=z^s Phi_j(z^r). Indeed lower-degree monomials not in the residue class s vanish, and those in it reduce to the old orthogonality. Thus the new ladder has alpha_(rj−1)=−1/(p−j) for 1<=j<=p−1, ALL other coefficients zero up to termination. The atom count is r(p−1); the support polynomial is (z^(rp)−1)/(z^r−1). Removing a rotated coset only twists the coefficient phases. This is an exact sparse unit-circle lift, with an explicit delay between successive nonzero steps. It does not claim that all primitive cyclotomic measures have this shape or that an extremal speed set is forced to hit this support.
+
+Related [exact OCR denominators](https://github.com/eliottcassidy2000/math/commit/b1dda3c6395cc2e21897d607f4a66b5be471be05) -- arithmetic denominator profiles may hide a much sparser marked recurrence.

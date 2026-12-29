@@ -1373,6 +1373,22 @@
         "Mersenne signed Hamilton valuation",
         "mod-nine arithmetic separation"
       ]
+    },
+    {
+      "chunk": 80,
+      "lines": [
+        32001,
+        32400
+      ],
+      "proof": "https://github.com/eliottcassidy2000/proven-conjectures/commit/8329d0f8111cbfd75fff7492f631073f612e56d3",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/01c8d23be94524e0dc3eb0e4eff2e14d01bab513",
+      "topics": [
+        "Dickson inverse-pair trace and cyclic marks",
+        "same-radius opposite-curvature Cassidy tower",
+        "imaginary-half Hamilton support filtration",
+        "quarter-quarter-half covariance",
+        "Gaussian eighth-wedge sensitivity"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

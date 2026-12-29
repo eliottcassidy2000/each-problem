@@ -1327,6 +1327,19 @@
         "named odd-subset reconstruction",
         "Cassidy maximal physical increments"
       ]
+    },
+    {
+      "chunk": 26,
+      "lines": [
+        10401,
+        10800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/f9e6334c6c3c6195614cac987bd0eb0631e3bebc",
+      "topics": [
+        "all centered Hamilton coefficients",
+        "apex signature census",
+        "physical moving-cutoff four-character increment Gram"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -21,7 +21,7 @@ D/a=a(c²+18ch−27h²−4a)−4c³h,
 which is concave in a, so check interval endpoints only. The table lists the minimum of that expression over both endpoints:
 - n=9: h=1/3, c=30, a∈[102,165], min=32238;
 - n=10: h=2/3, c=40, a∈[195,360], min=166240/3;
-- n=11: h=5/3, c=55, a∈[495,660], min=553900/3.
+- n=11: h=5/3, c=55, a∈[495,660], min=553300/3.
 All strictly positive. Thus the cubic discriminant is positive whenever degree three, giving three real roots. Because coefficients are nonnegative and constant term 1, those roots are negative. If b=0, the quadratic discriminant c²−4a is positive by the same table. Orders below 9 are already covered by the packing-degree≤2 Turan theorem. QED.
 
 This separates the old sparse counterexample from a regular/near-regular structural regime. The archived claim that a disjoint-pair graph of packing degree three is triangle-free was not correct (it is K4-free); the protective property here is the named incidence-square control and the complementary small card, not claw-freeness or the first Newton inequality alone. No extension to degree≥4, arbitrary score classes, or full odd-cycle packs is claimed.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 31,
+  "next_chunk": 32,
   "completed": [
     {
       "chunk": 66,
@@ -557,6 +557,15 @@
       ],
       "commit": "42577b932565cbc74a51358515d2a1f40b42f45d",
       "topic": "two-rail spoke-count rigidity at n=3,5, explicit Petersen conditional tree law and quantitative variance barrier"
+    },
+    {
+      "chunk": 31,
+      "lines": [
+        15001,
+        15500
+      ],
+      "commit": "2fa0ebf9d4b80dcbd23314da9121352b18d9e40d",
+      "topic": "six-point affine orbit classification, sharp four-way Petersen cap repair, full cap overlap deck"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **737 = opus:2026-03-21:S103**, completed **1139/5432**.
+The audit recovery is complete. Current next index **740 = opus:2026-03-21:S106**, completed **1142/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1569,3 +1569,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1137 | 734 | opus:2026-03-21:S100 | [Sharp labeled score entropy and exponential sorted shadow alphabet](../tournaments/score-shadow-shannon-entropy-sharp-order.md) — 9b568cda6bc1384072b30c1fa1c23f08ab76e026 |
 | 1138 | 735 | opus:2026-03-21:S101 | [All-order mean conditional variance bound for Hamilton score shadow](../tournaments/score-shadow-conditional-variance-closure.md) — 2b259b10d6b2c8676ea07a5fbe3d1a75d5a46d42 |
 | 1139 | 736 | opus:2026-03-21:S102 | [Completeness does not reconstruct random tournament orientations](../tournaments/shadow-universal-reconstruction-information-obstruction.md) — e4da14c74a32e06d8fc173b6871c43f46a86b9af |
+| 1140 | 737 | opus:2026-03-21:S103 | [Exact order-eight score OCR by class-weighted replay](../tournaments/order-eight-exact-ocr-aut-weighted-census.md) — aa47fccdfa993a8bee1466334e0516f10b62067c |
+| 1141 | 738 | opus:2026-03-21:S104 | [Exact six- and seven-site hidden covariance bank](../tournaments/triangle-pentagon-pair-exact-conditional-covariance.md) — ffd67f1b743d5140b9c55a00da3b3b0133567e1f |
+| 1142 | 739 | opus:2026-03-21:S105 | [Exact even-block variance formula and all-order packing residual](../tournaments/hamilton-variance-exact-even-path-block-formula.md) — dc75cca49120b7e057f2cd81ff0a7f55dd137374 |

@@ -1,0 +1,25 @@
+# Dyadic long-lag aliases in Gray tournament traversal and the exact score-fiber obstruction
+
+Transfer 1103, [S20l](https://github.com/eliottcassidy2000/math/commit/fff54300820cabc790265bf4cdfa12ee598471d4). The archive's Gray traversal is a Hamilton cycle of the labeled orientation cube, not a mixing Markov chain by itself, and its arc-flip update still requires an actual endpoint count. A continuous surjection onto a finite disconnected set with its Euclidean topology is impossible unless the set is a point. We give two literal combinatorial substitutes for the proposed Hilbert/Peano analogy.
+
+## Every nontrivial dyadic time lag is a two-arc edit
+Let M=binom(n,2), g(i)=i XOR (i>>1) with indices mod 2^M. For 1<=r<M, g(i) and g(i+2^r) differ in exactly two bits, at every i, including the wrap. To prove this, add 2^r in binary. The XOR of the old and new index is precisely one nonempty run of consecutive ones starting at bit r and ending at the first zero above it (or bit M-1 on wrap). Applying the Gray linear map in F2, u->u XOR(u>>1), cancels all interior bits and leaves the two end bits: r-1 and the top of the run. For r=0 the same proof leaves just one bit, the usual cyclic Gray adjacency. Thus exponentially distant positions can be two arc flips apart. This refutes the converse direction of the archive's locality/hash intuition.
+
+For an exact general-lag mean, each Gray bit j<M-1 is a phase-shifted square wave of period 2^(j+2), and the top bit is a square wave of period 2^M. At lag s its expected discrepancy for uniform start is 2 min(s mod p, p-(s mod p))/p with its corresponding period p. Summing over the M physical coordinates gives exact mean Hamming distance at every lag. It uses no independence assumption across bits.
+
+For any nonconstant real observer F on the cube, average a Gray traversal over a uniform random xor translation and a uniform random permutation of its M coordinates. Put w_k for its normalized nonconstant Walsh squared energy at degree k, sum w_k=1. The expected centered normalized lag-one covariance is
+`
+1-(2/M) sum_k k w_k;
+`
+at every dyadic lag 2^r, 1<=r<M, it is exactly
+`
+1-(4/[M(M-1)]) sum_k k(M-k) w_k.
+`
+Indeed random translation makes the base uniform, random coordinate permutation makes the resulting one- or two-coordinate flip set uniform, and a Walsh character changes sign iff it intersects that set oddly. This is an exact ensemble statement, not a claim for a particular deterministic enumeration or an equilibrium Markov chain. The Hamilton observer from [the Walsh fixed-degree tail](https://github.com/eliottcassidy2000/each-problem/commit/9f0a68ce37f30c084df1978ad75c44dbb35dec38) has such a Walsh decomposition; the formula explains why arbitrarily long chronological lags can retain extremely local structure after averaging.
+
+## Score blocks cannot be traversed by single flips
+Any single arc reversal changes two named scores, so no nontrivial named-score fiber contains a one-flip edge. Even the *sorted* regular score class at odd n>=3 is independent under one-flip adjacency, because changing one arc introduces two unequal scores. It already has multiple labeled boards at n=3. Consequently a Gray Hamilton path cannot visit every board of each score class contiguously.
+
+There is a natural replacement with an exact connectivity theorem. For two tournaments on the same sites having identical named scores, orient the set of disagreeing arcs as in the first tournament. Every site has balanced incoming/outgoing difference, so this subgraph is a union of edge-disjoint directed cycles. Each reversal of one such cycle preserves the named scores. Moreover a directed cycle of length l>=3 can be reversed by l-2 directed triangle reversals with the same final net arc change. Induct: for a cycle v0,v1,..., inspect the chord between v0 and v2. If it is v2→v0, first reverse triangle (v0,v1,v2), then reverse the resulting shorter directed cycle (v0,v2,...). If it is v0→v2, reverse the shorter directed cycle first, then the triangle (the chord now has the needed other orientation). The chord is flipped twice and disappears from the net change. Thus any two boards in a named-score fiber can be connected by directed triangle reversals, with length ≤D-2c for a decomposition of their D differing arcs into c directed cycles. This is a score-preserving path, not a Hamilton Gray ordering of that fiber.
+
+Three archive lenses: [signed Hilbert traversal](https://github.com/eliottcassidy2000/each-problem/commit/9f3df5a29c977d12047ebcbbbd234dd00024d2ea), [finite Walsh-to-Omega spectra](https://github.com/eliottcassidy2000/math/commit/83d7ae5aefd72f588f851d10687ff1d2c67ab7df), [zero-loss flip census](https://github.com/eliottcassidy2000/math/commit/c38103dccdb333fe2a03f192ff855a203056cd95). The peer's [single-recolor Kneser carrier](https://github.com/eliottcassidy2000/each-problem/commit/6391b4853e38fa9d0f13a24a271c252e10805a10) realizes the one-flip quotient exactly; it does not eliminate the score-block obstruction. Nothing here settles a Chan–Pak or Hardy target.

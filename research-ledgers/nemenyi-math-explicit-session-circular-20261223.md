@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **599 = opus:2026-03-16:S90eg**, completed **1001/5432**.
+The audit recovery is complete. Current next index **602 = opus:2026-03-16:S90ej**, completed **1004/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1431,3 +1431,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 999 | 596 | opus:2026-03-16:S90ed | [Exactly-five Fermat primes via spectral totient cutoff](../research/nemenyi-fermat-spectral-totient-gate.md) — fddad32c3ae7fd8abca7bd29d2e895bc6705bd9a |
 | 1000 | 597 | opus:2026-03-16:S90ee | [Cayley–Dickson two-term zero products: seven octahedral support carriers](../research/nemenyi-cayley-dickson-two-term-zero-incidence.md) — 019d11d5e51756397e8ef2c23abde84607eab134 |
 | 1001 | 598 | opus:2026-03-16:S90ef | [Exactly four Mersenne primes pass the double-totient dyadic gate](../research/nemenyi-mersenne-double-totient-exact-four-primes.md) — 98a24faaf2fee914f6721f0e143ae38524cedc09 |
+| 1002 | 599 | opus:2026-03-16:S90eg | [Two–five near miss: exact double-adic fence, no finite local obstruction](../research/nemenyi-two-five-double-adic-near-miss.md) — 74476553d3fc36b998ad95d72c244578c177db82 |
+| 1003 | 600 | opus:2026-03-16:S90eh | [Binary–decimal–factorial helix has exactly two intersections](../research/nemenyi-binary-decimal-factorial-exact-gate.md) — c7afa99e17bcc490cedd9fb9fcab8266d63d2898 |
+| 1004 | 601 | opus:2026-03-16:S90ei | [Exactly five factorials are differences of powers of two](../research/nemenyi-factorial-two-power-difference-exact-five.md) — 1a18741d17ff69234630ea75fa8d40d4f2a27f15 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2668,
-  "next_id": "mac-mini:2026-06-30:S63",
+  "next_index": 2669,
+  "next_id": "mac-mini:2026-06-30:S64",
   "completed": [
     {
       "index": 2283,
@@ -7004,6 +7004,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02667-penultimate-skip-ladder.md",
           "commit": "d3320b98ab56368b80fa3acc84a38895659502fd",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2668,
+      "id": "mac-mini:2026-06-30:S63",
+      "source": "38391b648e7652d1e573c03ed39c471a38a39fa0",
+      "output": "lonely-runner/erdos-named-02668-mac-mini-s63-offclass-double-heal-and-three-patch-census.md",
+      "commit": "9ffd07ceed8d272965bdbe23c16ad32e937a33d1",
+      "proof": "Exact high-skip multiplier formula and off-class tight counterexample n33 skip30 add60, infinite all mod6 classes. n14 at most three arbitrary patches complete using recursive all-height caps; unique AP/GW. 4872 full optimizations plus exact interval branch bank.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02668-high-skip-and-recursive-patch-cap.md",
+          "commit": "93ff1fc1a7dc78964208e3e703eb55dd8ec3584e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02668-offclass-double-heal-33.md",
+          "commit": "1122930ab566dbb68156124b288b9dfb1b336526",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02668-offclass-double-heal-and-three-patch.md",
+          "commit": "afbfa92f7fc4e82f973af6f2786c4a80e212fab2",
           "verified": true
         }
       ]

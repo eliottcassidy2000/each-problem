@@ -1936,7 +1936,17 @@
         "factorial sine correction",
         "Burnside valuation"
       ]
+    },
+    {
+      "id": "T14.6",
+      "commit": "1aa90fc5917287b1dffadeb0f17c4dfb7bc4a5ba",
+      "topics": [
+        "Moore branch transport",
+        "prime-state toggle",
+        "abelian quotient obstruction",
+        "regular groups"
+      ]
     }
   ],
-  "next": "T14.6"
+  "next": "T35.1"
 }

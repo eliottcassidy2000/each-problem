@@ -1,0 +1,11 @@
+# Square-root telescope: exact square returns and prime candidate rails
+
+[Source S90cq](https://github.com/eliottcassidy2000/math/commit/8e1cf562ee7dc022c6e058da3f32d7ce0aeb2d06) defines T(n)=n+floor(sqrt(n)) and samples its prime levels. The actual return clock admits a closed elementary proof.
+
+Write n=m²+r with 0<=r<=2m. In this block T adds m. Any orbit enters the next block with remainder in [0,m−1] (the largest previous r=2m yields remainder m−1). If an entry remainder r is 1..m−1, two steps cross to block m+1 with entry remainder r−1. If r=0, three steps cross with remainder m−1. Thus every seed eventually reaches a square: after the first crossing, the positive remainder decreases by one per block until zero.
+
+**Exact square returns.** Starting at m², the next square is (2m)², exactly 2m+1 steps later. Indeed first traverse m²,m²+m,m²+2m; enter block b=m+1 with remainder m−1, and thereafter block b=m+j for 1<=j<=m−1 has precisely two values b²+2m−b and b²+2m, because its entry remainder is 2m−b. The next entry remainder is zero at b=2m. Iterating gives square roots m,2m,4m,... and the consecutive return lengths 2m+1,4m+1,... . This is an exact physical octave-growth clock, not a statistical interpretation of the finite prime sample.
+
+After the first doubling the root parameter m is even. Every b²+2m−b is even and composite, and b²+2m can be prime only for odd b. The three initial block values are composite for even m>=2. Consequently the asymptotic upper density of prime values along any such infinite orbit is at most 1/4, since only every other intermediate b supplies one candidate per two visited levels. If m is a power of two with 2m≡2 mod3, those odd b must additionally be divisible by3 (except the impossible tiny value 3), so that octave has at most 1/12 candidate fraction up to an endpoint O(1/m). The alternating mod3 branch remains a necessary filter; no claim that the candidate quadratics are often prime. Replay checked eventual square and exact next-square clock from seeds 1..1000.
+
+This supplies a complete deterministic return theorem for the specific sqrt telescope; it does not force ordinary Collatz to reach a square or establish a universal telescope taxonomy.

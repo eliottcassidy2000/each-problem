@@ -1,0 +1,7 @@
+# Short-window completion of the Gilbreath interval-read budget
+
+The [original theorem](https://github.com/eliottcassidy2000/each-problem/commit/8ceee1eea27224120ec75b1b4f759f224bf8257d) settles N >= M for testing D^r x = 0 via pair XOR, M the least power of two at least r. For 1 <= r < N < M put H=M/2, s=r-H, L=N-r. The exact adaptive and fixed budget is the size of the union of integer intervals [j,j+L-1] over binary submasks j of s. In increasing submask order, it is L plus the sum of the consecutive gaps clipped at L. For L=1 this is 2^popcount(s).
+
+Proof: D^r=(I+shift^H)D^s over F2. Its nonzero columns come in identical pairs at distance H: the two ranges are disjoint because L+s=N-H<H. The low endpoint set is precisely the displayed union, by the binomial coefficients mod 2. One read per pair computes the target. On the all-zero transcript no query component can contain exactly one nonzero column (its indicator would be a counterexample with the same transcript). A component with k>=2 nonzero columns uses at least k-1>=k/2 reads. Summing gives optimality. This closes all r,N and needs no independence assumptions about the rows, but still assumes arbitrary input bits for the lower bound.
+
+Four leftover cases through N=10 were checked by exhaustive partitions into zero-column-sum sets. At (r,N)=(6,7), only submasks 0 and 2 contribute, giving two reads rather than three if one kept the whole half-window.

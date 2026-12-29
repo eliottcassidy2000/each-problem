@@ -1538,9 +1538,20 @@
       "path": "research/shannon/C048-prime-power-tape-five-anchor-reconstruction-20261229.md",
       "finding": "t five-spaced anchors exactly reconstruct even tournament first-bit tape from tth XOR difference; lag collision distinction.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 7,
+      "range": [
+        1937,
+        2361
+      ],
+      "commit": "295100a5f40a1d52b7a8ea84c8ce87999df5c65f",
+      "path": "research/shannon/C007-gap-248-mod24-dihedral-cube-20261229.md",
+      "finding": "Mod24 physical gap 2/4/8 perfect matchings create regular D8 cube; exact parity-frame census.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 7
+  "next_chunk": 64
 }

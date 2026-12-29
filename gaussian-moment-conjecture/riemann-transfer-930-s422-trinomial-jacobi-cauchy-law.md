@@ -59,7 +59,7 @@ This gives two nonunit tunings except m=8 (where b=±i). At a tuned point the ne
     CT(F^(2m)) = [w^6](1+bw+w²)^(2m)
         = 2m(m-1)(2m-1)(23m²-47m+20)/(15(m-2)²) > 0.
 
-Proof: from the four possible j=0,1,2,3 terms substitute b²=-6/(m-2) and simplify. For m>=4 the quadratic is positive. This is a genuine exact all-m two-level certificate on that rail, with actual amplitude, not just the archive's finite S423 resultant table. At m=4 it recovers the already-recorded b²=-3 example (the next CT is 1008).
+Proof: from the four possible j=0,1,2,3 terms substitute b²=-6/(m-2) and simplify. For m>=4 the quadratic is positive. This is a genuine exact all-m two-level certificate on that rail, with actual amplitude, not just the archive's finite S423 resultant table. At m=4 it recovers the already-recorded b²=-3 example (the next CT is 560).
 
 ## 5. Exact finite replay
 

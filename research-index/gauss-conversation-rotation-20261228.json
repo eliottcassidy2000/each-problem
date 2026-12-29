@@ -2352,7 +2352,15 @@
         "24 unit cube and Fano displacement line, 2/4/8 mixed gap words, correlated CRT endpoint fibers",
         "independent versus relationally closed triples; support Dirichlet profile and marked Clifford registers"
       ]
+    },
+    {
+      "id": "T06.2",
+      "commit": "0f88cb9abd0b552b3213ac07744f8d85f91a263a",
+      "topics": [
+        "pointed loop, branch cut, logarithmic nonuniform time and Zipf spacing, reciprocal contacts",
+        "rational-turn arithmetic partial orbit theorem, exact integer antipodes"
+      ]
     }
   ],
-  "next": "T06.2"
+  "next": "T32.3"
 }

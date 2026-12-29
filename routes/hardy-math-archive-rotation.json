@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 375,
+  "next_index": 376,
   "completed": [
     {
       "index": 5227,
@@ -3375,6 +3375,12 @@
       "id": "kind-pasteur:2026-03-15:S116e",
       "commit": "62008583145603c195e80828131452715fc4f350",
       "path": "research/number-theory/hardy-s116e-golden-rapidity-exact-farey-fence.md"
+    },
+    {
+      "index": 375,
+      "id": "kind-pasteur:2026-03-15:S116e2",
+      "commit": "39cfb89115d6b0d96b443da5536e7a53dfec90de",
+      "path": "research/geometry/hardy-s116e2-curvature-polygon-deficit-threshold.md"
     }
   ],
   "initial_manifest": {

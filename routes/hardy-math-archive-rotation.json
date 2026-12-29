@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 374,
+  "next_index": 375,
   "completed": [
     {
       "index": 5227,
@@ -3369,6 +3369,12 @@
       "id": "S116d4",
       "commit": "c6b7a69e85bd5ac2f6fed7bfac5df7954bacb9d7",
       "path": "number-theory/hardy-s116d4-superparticular-minimax-and-integral-trees.md"
+    },
+    {
+      "index": 374,
+      "id": "kind-pasteur:2026-03-15:S116e",
+      "commit": "62008583145603c195e80828131452715fc4f350",
+      "path": "research/number-theory/hardy-s116e-golden-rapidity-exact-farey-fence.md"
     }
   ],
   "initial_manifest": {

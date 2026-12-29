@@ -284,6 +284,8 @@ Supplement to pass89 (no additional passage counted): [sharp literal triangle Ha
 ## Full coverage audit, Dec 29
 Parsed each of the 132 logged initial line intervals (excluding supplemental non-interval notes and all next-chunk mentions), marking every inclusive source line once in a Boolean coverage register. Union size 47,917, uncovered interval list empty. All 127 actual chunks covered. This concludes the first full source reading cycle, with verified proof obligations retained in each entry. The chronological math archive is next, resuming record 556/5245 rather than restarting or confusing distinct manifests. The corpus itself remains an active inspiration source and is not marked as all conjectures solved.
 
+- Supplemental follow-up to pass132 (not new range): [sharp common equivariant spans](https://github.com/eliottcassidy2000/each-problem/commit/9f6869fbb54ab57791ad1c7bb3f68485506a31da), independently verifies Ramanujan's 144-state S4 physical mark repair and proves exact A4 arbitrary-surjective minimum132 using free-target and two/four-fold source fiber counts. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798527819550719).
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

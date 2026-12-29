@@ -1,0 +1,23 @@
+# S51i: exact Hamiltonian triple quotient, and minimum cyclic-triangle cost of criticality
+
+This revisits the [archived attempted quotient](https://github.com/eliottcassidy2000/math/commit/0c97276f73690ce0661c8baa30eeb310c4c7e1cd) and answers [Shannon's high-redundancy critical-column question](https://github.com/eliottcassidy2000/each-problem/commit/87fb667c2e175eab226205739c9602193923710a). Work throughout in the common signed undirected edge basis and the integral TT presentation of H1, valid for either path convention.
+
+## 1. Exact Hamiltonian-path quotient
+For a Hamiltonian path (v1,...,vn), select every transitive triple (v_i,v_(i+1),v_(i+2)) along it. Let k be their number. The outer edge v_i v_(i+2) occurs in no other selected triple. The k columns therefore have a signed unit k-by-k minor; their span is primitive and rank k even over arbitrary fields. In B1(T), which is a free subgroup of the edge lattice containing them, the quotient by their integral span is free of rank rank(B1)−k. If H1(T)=0, this is
+    (n−1)(n−2)/2−k ≥ (n−2)(n−3)/2.
+Equality is attained by a transitive tournament. In particular for n≥6 it is never the alleged fixed dimension 3. Adding any one Euler-sum vector reduces rank by at most one, still unbounded. If one uses *all* star TT columns, then every TT belongs to the star of its source and the quotient is zero integrally by definition. But choosing one Hamiltonian path inside each out-neighborhood is not that bank: it selects at most Σ_v max(d⁺(v)−1,0) columns. On a strong board this is C(n,2)−n, one less than rank B1 when H1=0. Hence this particular sparse star bank cannot span B1 without additional generators. This corrects the archived conflation of full and HP-selected stars.
+
+## 2. The optimal strong critical family: cyclic count n−2
+The least number of directed triangles in a strong n-tournament is n−2. It follows from the standard strong-deletion theorem (a strong tournament on at least four vertices has a vertex whose deletion remains strong) by induction, because every vertex of a strong tournament lies in some directed triangle: if no directed triangle meets v, all its in-neighbors beat all its out-neighbors, so there is no path from its outshore to its inshore. The induction starts at the directed triangle; no classification is required here.
+
+For every n≥5, start with the reverse transitive board (j→i for i<j) and reverse exactly the two arcs 2→0 and (n−1)→0. Call it T_n. It is strong: every vertex other than 0 reaches 0 directly or via 1; 0 reaches n−1 which reaches every remaining vertex. Every directed triangle contains 0, because the other vertices are transitive. The triangle 0→2→1→0 is one; triangles 0→n−1→j→0 for 1≤j≤n−2,j≠2 are the others. Thus c3=n−2 exactly.
+
+H1(T_n)=0 by the grounded rooted presentation at 0. Its eligible coordinates are 2→1 and (n−1)→j for j∈{1,3,...,n−2}. The transitive triples (n−1,2,1) and (n−1,j,1) identify all these coordinates; (j,2,1), for any 3≤j≤n−2, grounds 2→1. No free component remains. This is integral.
+
+The transitive triple {0,2,n−1} is rank-critical. Flip 0→2 back to 2→0. The resulting board has only the exceptional arc 0→n−1, and H1=Z: rooted at 0, all (n−1)→j entries are identified by the transitive middle shore, with no ground. In the **common signed cycle basis**, the only old TT that ceases to be transitive in the flip is {0,2,n−1}; the triples j→0→2 for 3≤j≤n−2 stay transitive after reordering, and the old directed triangle {0,1,2} becomes transitive. Consequently all old TT boundaries except the stated column are killed by the nonzero H1 cocycle of the flipped board. In T_n the column must therefore be rank-critical; the quotient by all other columns is actually Z, since there was only one missing relation and the full quotient was zero.
+
+Thus the maximum possible redundancy among strong H1-zero tournaments with at least one critical TT is exactly
+    C(n−1,3)−(n−2),
+attained at every n≥5 (total TT count C(n,3)−c3 minus rank B1). This strictly improves the 3n−11 deficit when n>5 for the stated *at-least-one-critical* target. It does not preserve three bad vertices or three critical columns. Exhaustive n=5,6 triple-bad minima are 4 and 7 cyclic triangles respectively, matching 3n−11 there; the stronger triple-critical optimization remains separate.
+
+The strong-deletion theorem used only for the universal lower bound is the classical strongly connected vertex-deletion result for tournaments; the construction and rank certificate do not require it. This is a sharp structural extremum and exact quotient analysis, not a higher path homology vanishing claim.

@@ -1664,6 +1664,19 @@
         "exponent comparison scalar ordering",
         "prime-power power-sum image"
       ]
+    },
+    {
+      "chunk": 68,
+      "lines": "27201–27600",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/ad1b88f1260540c82ec2b793b559a02f48103046",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/d2e8065fba8233939232622500a6301fa486a4c1",
+      "topics": [
+        "Banach Collatz return",
+        "information cost",
+        "paired cubic floors",
+        "Eisenstein norm",
+        "real quadratic fundamental window"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

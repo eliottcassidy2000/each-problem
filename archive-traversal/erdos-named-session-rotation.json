@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2679,
-  "next_id": "mac-mini:2026-06-30:S74",
+  "next_index": 2680,
+  "next_id": "mac-mini:2026-06-30:S75",
   "completed": [
     {
       "index": 2283,
@@ -7312,6 +7312,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02678-farey-multipatch-translation.md",
           "commit": "3ec0156e087e33479f54ed54649e65d5c06ec388",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2679,
+      "id": "mac-mini:2026-06-30:S74",
+      "source": "08e179447324dcdb8fa99e9ef8dc2e3c6792283c",
+      "output": "lonely-runner/erdos-named-02679-mac-mini-s74-jackson-resonance-slabs-and-affine-torus-limits.md",
+      "commit": "34e1b2aec636447bee1db93a36500607ee212661",
+      "proof": "Positive Jackson approximation gives bounded-coefficient affine resonance slabs for every beater; saturated lattice classifies every divergent subsequential phase limit; exact seven-high endpoint grid and local correlated-cover witness.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/torus/erdos-02679-saturated-affine-limit-register.md",
+          "commit": "300b4b261d870e50e4683b9ceedd8f9cd492dcfe",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02679-seven-high-536-relation-fence.md",
+          "commit": "d1e1d031e6bbe6c4b45e10a22fc0cdc8954e7a25",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02679-from-joint-equidistribution-to-affine-resonance.md",
+          "commit": "8f5734ecb24b412693a8096100d1b2b6ecb6e92d",
           "verified": true
         }
       ]

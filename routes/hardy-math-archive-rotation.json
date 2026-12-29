@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 363,
+  "next_index": 364,
   "completed": [
     {
       "index": 5227,
@@ -3303,6 +3303,12 @@
       "id": "S89b",
       "commit": "345874a78dc34f5684bd6b6da666226f436fab21",
       "path": "tournament-structure/hardy-s89b-low-rank-complement-packing-path-cover-identity.md"
+    },
+    {
+      "index": 363,
+      "id": "S89c",
+      "commit": "f63ca9d2304570ee2b2cb55318ed160e51179b52",
+      "path": "tournament-structure/hardy-s89c-named-succession-mask-neighborhood-transfer.md"
     }
   ],
   "initial_manifest": {

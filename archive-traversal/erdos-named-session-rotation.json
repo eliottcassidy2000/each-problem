@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2658,
-  "next_id": "mac-mini:2026-06-30:S53",
+  "next_index": 2659,
+  "next_id": "mac-mini:2026-06-30:S54",
   "completed": [
     {
       "index": 2283,
@@ -6724,6 +6724,34 @@
           "repo": "translations",
           "path": "research/erdos-02657-runner-two-comb-to-integer-interval-certificate.md",
           "commit": "71176d42d6a4bd82627e50bc4950d41fc04143be",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2658,
+      "id": "mac-mini:2026-06-30:S53",
+      "source": "4cdd32b4631eee1be728b1f1839fe33fb781b403",
+      "output": "lonely-runner/erdos-named-02658-mac-mini-s53-finite-grid-prime-owner-lift-density.md",
+      "commit": "d9231dc91b838e8acdc3be88602e8115614f7872",
+      "proof": "Density-one CRT lift escape to retained-core ceiling, quantitative stretched-exponential bound; one owner passes all low and high-prime grids; exact 1365 marked checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-02658-finite-grid-density-one-lifts.md",
+          "commit": "9de987ee4546b8a68bb7abaabf1a39dba2240eb6",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02658-14-183-504-1009-grid-alias.md",
+          "commit": "27c9277972a053644a6b4ac1cdbe64281049aee3",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02658-runner-grid-to-crt-lift-distribution.md",
+          "commit": "d03bbc85312ff3bf7747d13f64a0a599463f3d7a",
           "verified": true
         }
       ]

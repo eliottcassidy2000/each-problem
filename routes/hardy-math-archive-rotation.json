@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 389,
+  "next_index": 390,
   "completed": [
     {
       "index": 5227,
@@ -3459,6 +3459,12 @@
       "id": "kind-pasteur:2026-03-15:S116h3",
       "commit": "f14aa876faa795f19acde8b36400aa53a8584bf1",
       "path": "research/dynamics/hardy-transfer-575-decimal-star-phase-read.md"
+    },
+    {
+      "index": 389,
+      "id": "kind-pasteur:2026-03-15:S116h4",
+      "commit": "2037b2671e205cd9cc689049bf7a25d3c2e3ef9e",
+      "path": "research/dynamics/hardy-transfer-576-rapidity-boundary-precision.md"
     }
   ],
   "initial_manifest": {

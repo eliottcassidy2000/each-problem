@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2700,
-  "next_id": "kind-pasteur:2026-07-01:S8",
+  "next_index": 2701,
+  "next_id": "kind-pasteur:2026-07-01:S9",
   "completed": [
     {
       "index": 2283,
@@ -7900,6 +7900,34 @@
           "repo": "translations",
           "path": "research/erdos-02699-full-versus-partial-collar-orbit.md",
           "commit": "3c690a961deb22d35cdeedb4a3ed1588dba23470",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2700,
+      "id": "kind-pasteur:2026-07-01:S8",
+      "source": "f416e05b7486a142641fe162ab3b0f927f843f60",
+      "output": "lonely-runner/erdos-02700-dedekind-trace-six-and-dilation-opuc-law.md",
+      "commit": "7b79dd39fead87ea678d722d01bf7fae055a607e",
+      "proof": "All odd-modulus Dedekind quantum classification via norm-Euclidean Z[sqrt2] trace-six conjugacy and Rademacher symbol, explicit count series; exact dilation denominator and OPUC transport",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02700-loop-lift-and-schur-register.md",
+          "commit": "939e7b740558315d9ac86df2fde3cc1a1c0fd536",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02700-dedekind-one-over-twice-modulus.md",
+          "commit": "874de06f4f934852ea9196a86fbe92bb69eac260",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02700-loop-map-dictionary-corrected.md",
+          "commit": "940dcba89ddb79016edb479a2db8b908542b0b9b",
           "verified": true
         }
       ]

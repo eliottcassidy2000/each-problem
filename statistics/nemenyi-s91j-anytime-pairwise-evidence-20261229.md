@@ -1,0 +1,10 @@
+# Streaming pairwise evidence: calibrated anytime certificate
+Source [opus:2026-03-17:S91j](https://github.com/eliottcassidy2000/math/commit/e6f4d4f61b66aa037ad8709a1335dca1877c58e2). Archive streaming comparator maps wins directly to near-certain probabilities using clipped arctanh. The displayed 100% predictions do not certify calibrated error, in particular when an adaptive experiment stops early.
+
+Consider two items and independent Bernoulli outcomes of A beating B with parameter θ, or the more general conditional null P(A wins | past, selected pair)≤1/2. For a fixed r∈(1/2,1), use
+```
+E_{w,l}(r)=(2r)^w [2(1−r)]^l.
+```
+The conditional expected multiplier under the null is ≤1. Thus E is a nonnegative supermartingale starting at 1, even if the pair is selected predictably and other pair observations leave E unchanged. Its additive log evidence is w log(2r)+l log(2(1−r)), not the empirical batch log odds. Ville's inequality gives P(ever E≥1/α)≤α (stop at first crossing, apply expectation to bounded stopping time, then monotone convergence). This gives a true O(1) count update and exact rational comparison when r and α are rational. A uniformly mixed r on [1/2,1] retains the same guarantee, yielding E=2^(w+l+1) ∫_(1/2)^1 r^w(1−r)^l dr, a rational value by binomial expansion. For a finite bank of m named pairs and two directional nulls one may allocate α/(2m) per test, so the union error is ≤α under adaptive selection and arbitrary stopping. No independence between the e-processes is needed, only each local conditional null.
+
+This is an exact probabilistic analogue of the formal-group trick: multiplication of honest evidence becomes addition, while the archived score is not automatically evidence. It also clarifies a P(A>B) versus frequentist error boundary. For example under r=3/4, 8 successive wins yield (3/2)^8≈25.63, crossing α=.05, whereas a single win yields only 1.5. The old 99.9% per-observation clipping would overstate evidence. The aim is not to benchmark or replace the user's live rankings; these are mathematical certificates under the specified comparison model.

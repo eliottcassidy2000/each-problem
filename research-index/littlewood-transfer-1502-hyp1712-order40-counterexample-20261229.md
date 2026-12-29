@@ -41,7 +41,7 @@ assert (A//2**20)%128==64 and A%2**26==0
 assert A%2**27!=0
 ```
 
-Exact modular scan n=4..160 (even n, omitting the single n where target valuation ≥7 after normalization, if any) identifies the following failures: n=40,48,64,80,96,120,128,136,144,160. Here is the modular evidence tuple (n, φ(n)/2, expected relative v₂, actual relative v₂, normalized mod128, residue k2, residue k4):
+Exact modular scan n=4..160 (all even n; no target relative valuation reaches 7 in this range) identifies the following failures: n=40,48,64,80,96,120,128,136,144,160. Here is the modular evidence tuple (n, φ(n)/2, expected relative v₂, actual relative v₂, normalized mod128, residue k2, residue k4):
 - 40, 8, 3, 6, 64, 8, 56
 - 48, 8, 3, 6, 64, 40, 24
 - 64, 16, 4, 3, 72, 48, 24

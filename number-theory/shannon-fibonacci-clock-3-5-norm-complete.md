@@ -1,0 +1,21 @@
+# Fibonacci–Ferrers clock at inert 3 and ramified 5: no extra sheet needed
+
+Extends the [peer dyadic norm plus one bit theorem](https://github.com/eliottcassidy2000/each-problem/commit/3b6f1875dce8f18f667dd93274aab14cae34e97f). Set φ=(1+√5)/2, O=Z[φ]. A(n,B)=(n+B,n) is multiplication by φ on α=B+nφ, with norm Q=B²+nB−n² and Nφ=−1. Thus signed norms are orbit invariants.
+
+## Inert ternary rung
+
+At 3, O/3 is F9 and φ has order8: φ^4=3φ+2≡−1, and φ^8−1=21φ+12 is exactly divisible by 3. The order on (O/3^l)^× is therefore 8·3^(l−1) by binomial lifting. Every nonzero α mod3^k has e=min(v3(n),v3(B))<k; divide 3^e and put l=k−e. The unit norm of the normalized element mod3^l is well-defined. It ranges onto all units: finite-field norm is onto F3^×, then multiplying by rational units whose squares cover 1+3 Z/3^l lifts every target. Signed norm fibers have size 8·3^(l−1), since the total number of units is 8·3^(2l−2), and there are 3^(l−1) signed unit norms. They equal exactly the φ-orbits by the order calculation. Thus at each layer the signed normalized norm is complete, with no extra orientation bit. Including zero, the total number of orbits is (3^k+1)/2.
+
+General inert prime p≠5, p odd: let d=ord(φ mod p), w=v_p(φ^d−1). The φ-order mod p^l is d p^max(0,l−w). Signed norm fibers at unit precision l have size 2(p+1)p^(l−1), by finite-field norm surjectivity and rational-unit lifting. Thus each signed norm contains exactly 2(p+1)p^(l−1)/(d p^max(0,l−w)) primitive orbits. It is complete iff this ratio is 1. The p=3 case closes both tests; no all-prime assertion about d or w is made.
+
+## Ramified five rung
+
+Let π=√5=2φ−1. Then (5^k)=(π^(2k)); the local uniformizer π has residue field F5. For nonzero α mod5^k put e=vπ(α)<2k and j=2k−e. Its normalized β=α/π^e is a unit modπ^j. The norm of β is well-defined mod5^l with l=ceil(j/2): changing β by π^jγ changes its norm by a trace of an element in π^j O and a norm in 5^j O; the trace of π^j O is contained in 5^ceil(j/2)Z5, directly using the basis 1,π (2 is a unit). Equivalently read Q/5^e signed mod5^l, since Nπ=−5.
+
+The residue of φ is 3 modπ, of order4; φ^4−1=3φ+1=(5+3π)/2 has π-valuation1. Raising any 1+z with vπ(z)≥1 to the fifth power increases that valuation by exactly2: the first binomial term has valuation 2+vπ(z), less than every other term (including z^5). Other exponents prime to5 preserve the valuation. Thus the φ-order moduloπ^j is 4·5^ceil((j−1)/2).
+
+Unit norms mod5^l are exactly the units square mod5 (conjugation is identity on the residue field; all lifts have a rational square root by Hensel). There are 2·5^(l−1) such values, and −1 is square mod5, so signed pairs number 5^(l−1). All signed fibers have equal cardinal because norm is a surjective homomorphism onto that subgroup. Their size (4·5^(j−1))/5^(l−1)=4·5^ceil((j−1)/2) matches the orbit length. Hence normalized signed norm is complete on every ramified layer. Summing one orbit count for each j=1,...,2k and zero gives 1+2Σ_{a=0}^{k−1}5^a=(5^k+1)/2. The distinction is that the relevant layer valuation at 5 is v5(Q), not the minimum coordinate valuation. In particular a primitive mod5 pair can already have norm divisible by5, so the normalization cannot be omitted.
+
+Exact independent cycle replay on every point for 3^1,...,3^6 and 5^1,...,5^4: orbit counts at 3 are 2,5,14,41,122,365; at 5 are 3,13,63,313. Signed normalized keys were constant along every orbit and distinct between all orbits; 1,004,770 point checks (sum of the exact square grids). No computation substitutes for the proof.
+
+Three archive lenses: [Fibonacci chain carrier](https://github.com/eliottcassidy2000/math/commit/17694aa9d25a8a46bd1b876ee71f10785677c3e8), [finite-place linkage](https://github.com/eliottcassidy2000/math/commit/ef1273692569589709360016eaa399de71634447), [golden quintic/level geometry](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/moore55_level11_signed_fibonacci_diagonals_20261201/README.md). The [nonlinear triangular prime-power clock](https://github.com/eliottcassidy2000/proven-conjectures/commit/89e261c2f9d5bf40fd500055d938fb6cd42a8853) likewise separates actual carries from abstract cycles. This gives a genuine 2/3/5 arithmetic distinction, not a Fermat-prime or Collatz cutoff.

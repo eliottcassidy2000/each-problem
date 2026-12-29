@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 362,
+  "next_index": 363,
   "completed": [
     {
       "index": 5227,
@@ -3297,6 +3297,12 @@
       "id": "S89",
       "commit": "928a32896bf2b1f09b67735658da46ac1fd6ada2",
       "path": "tournament-structure/hardy-s89-upset-monotonicity-counterexamples-and-conditional-mean.md"
+    },
+    {
+      "index": 362,
+      "id": "S89b",
+      "commit": "345874a78dc34f5684bd6b6da666226f436fab21",
+      "path": "tournament-structure/hardy-s89b-low-rank-complement-packing-path-cover-identity.md"
     }
   ],
   "initial_manifest": {

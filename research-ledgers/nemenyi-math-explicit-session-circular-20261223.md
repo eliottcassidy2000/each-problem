@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **584 = opus:2026-03-16:S90dr**, completed **986/5432**.
+The audit recovery is complete. Current next index **587 = opus:2026-03-16:S90du**, completed **989/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1416,3 +1416,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 984 | 581 | opus:2026-03-16:S90do | [All-order zero mode existence and converse parity](../research/nemenyi-metagraph-zero-modes-blue-parity.md) — 05df673a9c35cacade3c830e575d140d75289e2a |
 | 985 | 582 | opus:2026-03-16:S90dp | [Minimum quotient eigenvalue and exact PSD skip threshold](../research/nemenyi-metagraph-min-eigenvalue-optimal-skip.md) — 959c1e07e158fc99ab8dabfb6bc3b5a09b52f87f |
 | 986 | 583 | opus:2026-03-16:S90dq | [Pfaffian formula for the unique bottom mode](../research/nemenyi-metagraph-pfaffian-bottom-mode.md) — 96dedbfbf075e795cef270942edd905ccdad239a |
+| 987 | 584 | opus:2026-03-16:S90dr | [Ramified denominator: independent prime-depth clocks](../research/nemenyi-ramified-spectrum-prime-depth-and-density.md) — a5370ac69309fc02e3e824e64a77df5c32e2ef8f |
+| 988 | 585 | opus:2026-03-16:S90ds | [Seven is the exact cubic bipartite girth-six boundary](../research/nemenyi-seven-fano-cubic-curvature-boundary.md) — fd141082c997c50ab9dc9e1e64aac19600748813 |
+| 989 | 586 | opus:2026-03-16:S90dt | [Signed edge-cycle Burnside and spectral multiplicity law](../research/nemenyi-signed-walsh-burnside-spectral-density.md) — 692437b9265ec568f3a0fd38a0244056f536c763 |

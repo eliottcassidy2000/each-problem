@@ -1715,6 +1715,19 @@
         "Fano integral colors",
         "modulus 63"
       ]
+    },
+    {
+      "chunk": 28,
+      "lines": "11201–11600",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/a2257e9792a8bdd55be52af2f505f600c031852a",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/99ba4414ca5efcb9cb0a6c63015169866d111e18",
+      "topics": [
+        "Paley two-rail trees",
+        "free staircase doubling and gluing",
+        "prime square matching directions",
+        "binary plaquette tensor",
+        "Rule 90 mixed bit"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

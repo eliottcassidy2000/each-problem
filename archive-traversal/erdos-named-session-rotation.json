@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2649,
-  "next_id": "mac-mini:2026-06-30:S44",
+  "next_index": 2650,
+  "next_id": "mac-mini:2026-06-30:S45",
   "completed": [
     {
       "index": 2283,
@@ -6472,6 +6472,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02648-shifted-block-to-paired-residue-interval.md",
           "commit": "07e37b3d95c5c0843d854171cac51be0e4d25a0e",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2649,
+      "id": "mac-mini:2026-06-30:S44",
+      "source": "7b0681448610d6114104b05d4f5bc214405562b1",
+      "output": "lonely-runner/erdos-named-02649-mac-mini-s44-eisenstein-angular-shell.md",
+      "commit": "4e9a75984ac377f25103e7214fb58842e06c66b4",
+      "proof": "Exact Eisenstein graph diameter and first spectral shell, radial norm through quartic order and explicit sixth-order angular separation; distinct physical runner metric.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-02649-eisenstein-angular-seam.md",
+          "commit": "78afde5c74d046d5df238a124567facee184ec35",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02649-eisenstein-49-angular-shell.md",
+          "commit": "e8c010c8eb3b58ad36db2828cbd25fd44494814f",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02649-cyclic-to-triangular-metric-translation.md",
+          "commit": "ae71e6052577b89b267100ac6249f5c6cae32c91",
           "verified": true
         }
       ]

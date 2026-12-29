@@ -1,0 +1,3160 @@
+{
+  "source_commit": "7aa86d85a019c1b5744e217af7c38e608234b470",
+  "manifest_commit": "fe94170ba6766ff26a4589b182da4151391388d0",
+  "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
+  "total": 5413,
+  "start_index": 5227,
+  "next_index": 336,
+  "completed": [
+    {
+      "index": 5227,
+      "id": "S198",
+      "commit": "d2a013e330349b9b912d8b91248d0ad422c75f44",
+      "path": "tournaments/hardy-math-lap-001-s198-primitive-binary-child-branches.md",
+      "initial_index": 213
+    },
+    {
+      "index": 5228,
+      "id": "S199",
+      "commit": "0c3f37c0d1d69646b128730a426beddc261f14fc",
+      "path": "tournaments/hardy-math-lap-002-s199-digital-source-moment-corrections.md",
+      "initial_index": 214
+    },
+    {
+      "index": 5229,
+      "id": "S200",
+      "commit": "1f10c8f74559a7dd3081e82da660f16da1f1f798",
+      "path": "tournaments/hardy-math-lap-003-s200-punctured-dyadic-fibers.md",
+      "initial_index": 215
+    },
+    {
+      "index": 5230,
+      "id": "S201",
+      "commit": "3fe2586d6de64cfcb79bf86ebf816435225fef34",
+      "path": "tournaments/hardy-math-lap-004-s201-twelve-template-limit-distributions.md",
+      "initial_index": 216
+    },
+    {
+      "index": 5231,
+      "id": "S202",
+      "commit": "f5413db0cadd5872afc92e26bc679944597e6109",
+      "path": "tournaments/hardy-math-lap-005-s202-binary-descent-language.md"
+    },
+    {
+      "index": 5232,
+      "id": "S203",
+      "commit": "7442fb5ef1ff1e4c56e1536af4f828a62b30da87",
+      "path": "tournaments/hardy-math-lap-006-s203-growing-defect-budget.md"
+    },
+    {
+      "index": 5233,
+      "id": "S204",
+      "commit": "5c90a1e49fd732fa1b03406ad716309a9691af6c",
+      "path": "tournaments/hardy-math-lap-007-s204-exact-dyadic-band-product-law.md"
+    },
+    {
+      "index": 5234,
+      "id": "kind-pasteur:2026-11-06:S13",
+      "commit": "568ba58413767995fc3d031b31a40dfaeb4c00ae",
+      "path": "tournaments/hardy-math-lap-008-kind-pasteur-s13-mod3-run-spectral-law.md"
+    },
+    {
+      "index": 5235,
+      "id": "opus:2026-11-06:S82",
+      "commit": "1993e35fe448236cf3569bf7bc221d24e769040b",
+      "path": "tournaments/hardy-math-lap-009-opus-s82-weighted-ternary-local-factors.md"
+    },
+    {
+      "index": 5236,
+      "id": "opus:2026-11-06:S83",
+      "commit": "eea582f7945c23b54a84f571442f5f7d2f6fdb9e",
+      "path": "tournaments/hardy-math-lap-010-opus-s83-two-word-fourier-mixing.md"
+    },
+    {
+      "index": 5237,
+      "id": "opus:2026-11-06:S84",
+      "commit": "e770127e028dc0afb07b60d08c1a14cc27c64a16",
+      "path": "tournaments/hardy-math-lap-011-opus-s84-hexagon-defective-zone-threshold.md"
+    },
+    {
+      "index": 5238,
+      "id": "S205",
+      "commit": "13101ef6b8fb5edb410a98a07688628b498c137e",
+      "path": "tournaments/hardy-math-lap-012-s205-partial-converse-capacity-clock.md"
+    },
+    {
+      "index": 5239,
+      "id": "S206",
+      "commit": "27dd33a2344f34eebe3f98601809a4912d12fa3e",
+      "path": "tournaments/hardy-math-lap-013-s206-joint-crt-bank-obstruction.md"
+    },
+    {
+      "index": 5240,
+      "id": "S207",
+      "commit": "1f107cdbf6459edffc29b78220a733024355eaf3",
+      "path": "tournaments/hardy-math-lap-014-s207-tribonacci-diagonal-receiver.md"
+    },
+    {
+      "index": 5241,
+      "id": "S208",
+      "commit": "e4f34a3026008647ff957b47439dd1868d21f828",
+      "path": "tournaments/hardy-math-lap-015-s208-native-spanning-tree-gluing-law.md"
+    },
+    {
+      "index": 5242,
+      "id": "S209",
+      "commit": "6ca1a87cdcd3db19cca5f93aec8325e403ab29e4",
+      "path": "tournaments/hardy-math-lap-016-s209-affine-chirality-oracle.md"
+    },
+    {
+      "index": 5243,
+      "id": "S210",
+      "commit": "a679d5accb7b149a02b825040c97db20a588aa7f",
+      "path": "tournaments/hardy-math-lap-017-s210-gate-integral-smith-observability.md"
+    },
+    {
+      "index": 5244,
+      "id": "S211",
+      "commit": "168471014800dbf8e42220a57573cd10164fea88",
+      "path": "tournaments/hardy-math-lap-018-s211-affine-graph-fibonacci-cover-factorization.md"
+    },
+    {
+      "index": 5245,
+      "id": "S212",
+      "commit": "ed3fd3ef911a043fe44b4eb0d7f7b6327b5f0f28",
+      "path": "tournaments/hardy-math-lap-019-s212-sharp-feedback-two-cycle-ceiling.md"
+    },
+    {
+      "index": 5246,
+      "id": "S213",
+      "commit": "6e52fb8f26b9f472e5f1bf25f22378c6722fa692",
+      "path": "tournaments/hardy-math-lap-020-s213-bernoulli-convolution-comb-limit.md"
+    },
+    {
+      "index": 5247,
+      "id": "kind-pasteur:2026-11-07:S14",
+      "commit": "f181ffa87fa735a551ec1d16a0aa3c8042910457",
+      "path": "tournaments/hardy-math-lap-021-kind-pasteur-s14-square-chamber-parity.md"
+    },
+    {
+      "index": 5248,
+      "id": "kind-pasteur:2026-11-07:S15",
+      "commit": "358e6c6f1a85f1528ee6d6ca695edec2aeb66f9e",
+      "path": "tournaments/hardy-math-lap-022-kind-pasteur-s15-joint-crt-confinement.md"
+    },
+    {
+      "index": 5249,
+      "id": "kind-pasteur:2026-11-07:S16",
+      "commit": "3527e183a1610ff32bf5b530b68c4b363dae243f",
+      "path": "tournaments/hardy-math-lap-023-kind-pasteur-s16-even-converse-mod8-degree.md"
+    },
+    {
+      "index": 5250,
+      "id": "opus:2026-11-07:S85",
+      "commit": "e1866b14664724d80902406a8dfc356435aef978",
+      "path": "tournaments/hardy-math-lap-024-opus-s85-cover-nerve-colour-holonomy.md"
+    },
+    {
+      "index": 5251,
+      "id": "S214",
+      "commit": "17861aa3a8865e74735ce2ea41f8399720e762fa",
+      "path": "tournaments/hardy-math-lap-025-s214-exact-deletion-increments-10-through-24.md"
+    },
+    {
+      "index": 5252,
+      "id": "S215",
+      "commit": "f99b143162c6b03dcb813a09f3b6f742a5270a4e",
+      "path": "tournaments/hardy-math-lap-026-s215-cyclic-cap-smith-price.md"
+    },
+    {
+      "index": 5253,
+      "id": "S216",
+      "commit": "a81ab2899bf4e5cd8605c38874c87939a62ff032",
+      "path": "tournaments/hardy-math-lap-027-s216-weighted-matching-run-permanent.md"
+    },
+    {
+      "index": 5254,
+      "id": "S217",
+      "commit": "e8cb7e2b1e9c2a1e44f0089983c470f7091e5fec",
+      "path": "tournaments/hardy-math-lap-028-s217-sharp-run-defect-and-low-defect-sparsity.md"
+    },
+    {
+      "index": 5255,
+      "id": "S218",
+      "commit": "03c60bdada3cb1727626dd413ed07adfd8747e3b",
+      "path": "number-theory/hardy-math-lap-029-s218-totient-parity-fermat-decoder.md"
+    },
+    {
+      "index": 5256,
+      "id": "S219",
+      "commit": "39b9b90634017a69f5dea546e01a60aeb496ebd8",
+      "path": "tournaments/hardy-math-lap-030-s219-smooth-stratum-leading-coefficients.md"
+    },
+    {
+      "index": 5257,
+      "id": "S220",
+      "commit": "95f769b80357e4a0722a0fbe006f537956d4280e",
+      "path": "tournaments/hardy-math-lap-031-s220-ribbon-prime-period-and-263-lift.md"
+    },
+    {
+      "index": 5258,
+      "id": "S221",
+      "commit": "3d1fc84cac64531e2bccabce23667d10a607ab1e",
+      "path": "tournaments/hardy-math-lap-032-s221-rule184-ferrers-time-law.md"
+    },
+    {
+      "index": 5259,
+      "id": "S222",
+      "commit": "2ec091c68d8ddbd2e0791f23c9e3b3dd745d97f6",
+      "path": "tournaments/hardy-math-lap-033-s222-diagonal-cut-expansion.md"
+    },
+    {
+      "index": 5260,
+      "id": "S223",
+      "commit": "559561bda005bd150e068aedaf8243c404cc7654",
+      "path": "square-sum/hardy-math-lap-034-s223-signed-dyadic-spider.md"
+    },
+    {
+      "index": 5261,
+      "id": "S224",
+      "commit": "18fa3352288b111fafedfe27a56c78fc21faf0eb",
+      "path": "tournaments/hardy-math-lap-035-s224-midpoint-ghost-deck.md"
+    },
+    {
+      "index": 5262,
+      "id": "kind-pasteur:2026-11-08:S17",
+      "commit": "e148a811ccbae1e76ddd59a3e58d2639cf9b0183",
+      "path": "tournaments/hardy-math-lap-036-kind-s17-connectivity-floor-expansion.md"
+    },
+    {
+      "index": 5263,
+      "id": "opus:2026-11-08:S86",
+      "commit": "1f25dc9743968cf14ede0752d6940f1d475eb820",
+      "path": "tournaments/hardy-math-lap-037-opus-s86-ternary-5401-to-5500.md"
+    },
+    {
+      "index": 5264,
+      "id": "S225",
+      "commit": "a375a080a8b844368ac2e0051cc85e827dcd1f19",
+      "path": "tournaments/hardy-math-lap-038-s225-graft-physical-smith-clock.md"
+    },
+    {
+      "index": 5265,
+      "id": "S226",
+      "commit": "9539109c5d5a047968b02cc2a2d26673fa16156e",
+      "path": "tournaments/hardy-math-lap-039-s226-universal-integral-context-observer.md"
+    },
+    {
+      "index": 5266,
+      "id": "S227",
+      "commit": "ffcffa0edbc40f5ed5fa8083586d621e518ac0cf",
+      "path": "tournaments/hardy-math-lap-040-s227-physical-dyadic-ghosts.md"
+    },
+    {
+      "index": 5267,
+      "id": "S228",
+      "commit": "05992bd31a1ca09d0b4e1f4b9312cf6b1e33abdb",
+      "path": "tournaments/hardy-math-lap-041-s228-recursive-collar-integral-horizon.md"
+    },
+    {
+      "index": 5268,
+      "id": "kind-pasteur:2026-11-09:S18",
+      "commit": "edad6cba131590178c74c9fc71f19f634856fc32",
+      "path": "tournaments/hardy-math-lap-042-kps18-apex-response-smith.md"
+    },
+    {
+      "index": 5269,
+      "id": "kind-pasteur:2026-11-09:S19",
+      "commit": "839ee128153582ff1bfdb0ccede8db26c5eb0e08",
+      "path": "tournaments/hardy-math-lap-043-kps19-fixed-port-capacity.md"
+    },
+    {
+      "index": 5270,
+      "id": "kind-pasteur:2026-11-09:S20",
+      "commit": "440136dc893752444026c9915d705b1da6330a27",
+      "path": "tournaments/hardy-math-lap-044-kps20-post-bridge-response-density.md"
+    },
+    {
+      "index": 5271,
+      "id": "opus:2026-11-09:S87",
+      "commit": "8f2758e0d7ff8b5c7622618d8ee42e637aaeaf07",
+      "path": "tournaments/hardy-math-lap-045-opus87-tight-word-pair-spectrum.md"
+    },
+    {
+      "index": 5272,
+      "id": "opus:2026-11-09:S88",
+      "commit": "2710e040c61a740410aa2991b7de018fc37b7178",
+      "path": "tournaments/hardy-math-lap-046-opus88-palindromic-tight-pair-spectrum.md"
+    },
+    {
+      "index": 5273,
+      "id": "opus:2026-11-09:S89",
+      "commit": "333e01afe621f7c4b7ed5f8d45388c97c62873c9",
+      "path": "tournaments/hardy-math-lap-047-opus89-mixed-tile-fourier-spectrum.md"
+    },
+    {
+      "index": 5274,
+      "id": "S229",
+      "commit": "c586c8f3685157f42b4857a91e687b94e0ecbe25",
+      "path": "tournaments/hardy-math-lap-048-s229-heterogeneous-central-switch-frobenius.md"
+    },
+    {
+      "index": 5275,
+      "id": "S230",
+      "commit": "780d60d57ffa6a141839c3bf4c213d851d1d78ae",
+      "path": "tournaments/hardy-math-lap-049-s230-critical-W-prime-power-sieve.md"
+    },
+    {
+      "index": 5276,
+      "id": "S231",
+      "commit": "a7a889d249b333e93129169f57079595e8ce5e7d",
+      "path": "tournaments/hardy-math-lap-050-s231-context-placement-capacity.md"
+    },
+    {
+      "index": 5277,
+      "id": "S232",
+      "commit": "ba0a2469cfa71b23d41b7cf228c45a2ab2384d5b",
+      "path": "tournaments/hardy-math-lap-051-s232-semi-regular-packing-burnside.md"
+    },
+    {
+      "index": 5278,
+      "id": "S233",
+      "commit": "37bcc15d08445b1381c1ff0cdc5c087bf713b6be",
+      "path": "tournaments/hardy-math-lap-052-s233-efficient-weighted-loop-reversal.md"
+    },
+    {
+      "index": 5279,
+      "id": "S234",
+      "commit": "3cb8e4395642a373749182b632dba8182e0033f8",
+      "path": "digraphs/hardy-math-lap-053-s234-subdivision-fixed-strong-counts.md"
+    },
+    {
+      "index": 5280,
+      "id": "S235",
+      "commit": "37b4a79bf2eb52f0fe48d38def0f5737d848add2",
+      "path": "digraphs/hardy-math-lap-054-s235-complement-forest-newton-smith.md"
+    },
+    {
+      "index": 5281,
+      "id": "S236",
+      "commit": "ca39cec39cf52c9d0afa4857c726f1254558b6df",
+      "path": "tournaments/hardy-math-lap-055-s236-complete-tower-modular-dynamics.md"
+    },
+    {
+      "index": 5282,
+      "id": "S237",
+      "commit": "072febdc44feb70786c71487f770f71f7b41c37d",
+      "path": "tournaments/hardy-math-lap-056-s237-endpoint-full-joint-capacity.md"
+    },
+    {
+      "index": 5283,
+      "id": "kind-pasteur:2026-11-10:S21",
+      "commit": "2944834cc8aae9da882476a8a25f22be118803c0",
+      "path": "chan-pak/hardy-archive-5283-extension-mean-integral-tomography.md"
+    },
+    {
+      "index": 5284,
+      "id": "kind-pasteur:2026-11-10:S22",
+      "commit": "fd7a53df8f37c4813209ed22e7d7592836886384",
+      "path": "chan-pak/hardy-archive-5284-sign-flip-transport-smith.md"
+    },
+    {
+      "index": 5285,
+      "id": "opus:2026-11-10:S90",
+      "commit": "ed6506e99bcca3586283670676854d76c802a0b9",
+      "path": "chan-pak/hardy-archive-5285-parallel-switch-all-order-holonomy.md"
+    },
+    {
+      "index": 5286,
+      "id": "opus:2026-11-10:S91",
+      "commit": "00b44b78a12e280e522f600b3fca896f71d67832",
+      "path": "chan-pak/hardy-archive-5286-bilinear-mixture-sheet-alias.md"
+    },
+    {
+      "index": 5287,
+      "id": "S238",
+      "commit": "1379135089ee9dffe221eeff263d560985afc5fa",
+      "path": "chan-pak/hardy-archive-5287-equivariant-completion-triangle-law.md"
+    },
+    {
+      "index": 5288,
+      "id": "S239",
+      "commit": "207ed136172f8eb7992a1fdc2074f9efd41c0532",
+      "path": "tournament-reconstruction/hardy-archive-5288-a000568-six-odd-bits.md"
+    },
+    {
+      "index": 5289,
+      "id": "S240",
+      "commit": "4b1682f820ef740a8532e9dd4015676b02451f8e",
+      "path": "tournament-reconstruction/hardy-archive-5289-skew-row-matching-cycle-classification.md"
+    },
+    {
+      "index": 5290,
+      "id": "S241",
+      "commit": "401c46deb1863d9ec70b5d841b359999d2e7b8d2",
+      "path": "chan-pak/hardy-archive-5290-two-burst-prime-phase-covariance.md"
+    },
+    {
+      "index": 5291,
+      "id": "S242",
+      "commit": "9d17221e9fe135ce0f04e5c314aa7caab6731a73",
+      "path": "chan-pak/hardy-archive-5291-five-prime-bank-sharp-period.md"
+    },
+    {
+      "index": 5292,
+      "id": "S243",
+      "commit": "9c1728324d8ff041ed51d4ea97e5068cef6133a8",
+      "path": "chan-pak/hardy-archive-5292-compact-gap-population-height-law.md"
+    },
+    {
+      "index": 5293,
+      "id": "S244",
+      "commit": "e4183a123143259438f4e4ea371531bbcf6f075b",
+      "path": "chan-pak/hardy-archive-5293-sparse-scalar-countermodels-anchor-cost.md"
+    },
+    {
+      "index": 5294,
+      "id": "S245",
+      "commit": "d72c39d621748573ebc3f0931e9e72df2e5b58ad",
+      "path": "chan-pak/hardy-archive-5294-integral-run-clocks-entropy-threshold.md"
+    },
+    {
+      "index": 5295,
+      "id": "S246",
+      "commit": "7bf1072b25a8a7c264b99b91afed56a7a7ded65b",
+      "path": "chan-pak/hardy-archive-5295-new-rank-one-reset-families.md"
+    },
+    {
+      "index": 5296,
+      "id": "S247",
+      "commit": "cd19ac5bdccc42ec7172cf7e673d93b205f6cf06",
+      "path": "chan-pak/hardy-archive-5296-charge-slice-complete-smith-gauge.md"
+    },
+    {
+      "index": 5297,
+      "id": "S248",
+      "commit": "9d3642731da0eb4c4f8bcbd2db5a32db8a4e85c9",
+      "path": "tournament-reconstruction/hardy-archive-5297-ternary-observer-stabilizer-clt.md"
+    },
+    {
+      "index": 5298,
+      "id": "S249",
+      "commit": "e86c11f3de0ef3bea7c25c3373a0d20db3388f71",
+      "path": "chan-pak/hardy-archive-5298-mahler-ray-modular-blind-horizon.md"
+    },
+    {
+      "index": 5299,
+      "id": "S250",
+      "commit": "1ce73f7e673164df02fbd9eb1287235b01f6bb16",
+      "path": "tournament-reconstruction/hardy-archive-5299-quenched-switching-packet-clt.md"
+    },
+    {
+      "index": 5300,
+      "id": "kind-pasteur:2026-11-11:S23",
+      "commit": "6453c7fda17edffbd42205c7fe207682c5e13d71",
+      "path": "tournament-reconstruction/hardy-archive-5300-projective-pairing-parity-kernel-all-dimensions.md"
+    },
+    {
+      "index": 5301,
+      "id": "kind-pasteur:2026-11-11:S24",
+      "commit": "6f24c9f3304521731cc2d2aaa9fa89c0da7a1d9f",
+      "path": "jacobian-conjecture/hardy-archive-5301-punctured-gaussian-one-sided-charge.md"
+    },
+    {
+      "index": 5302,
+      "id": "kind-pasteur:2026-11-11:S25",
+      "commit": "be1b75332bc89c20ba1f00849615ffeb78caec67",
+      "path": "jacobian-conjecture/hardy-archive-5302-general-linear-in-y-stein-kernel.md"
+    },
+    {
+      "index": 5303,
+      "id": "opus:2026-11-11:S92",
+      "commit": "a35f39b0a5b3bba6a5b0e498e1ffeb7eb6270495",
+      "path": "chan-pak/hardy-archive-5303-jacobi-series-shift-covariance.md"
+    },
+    {
+      "index": 5304,
+      "id": "opus:2026-11-11:S93",
+      "commit": "f5ed02ace3a63bae184a156fd3bb17c8362c0989",
+      "path": "chan-pak/hardy-5304-cyclic-overlap-affine-rigidity.md"
+    },
+    {
+      "index": 5305,
+      "id": "opus:2026-11-11:S94",
+      "commit": "5ca5cd5c119cd4f6d0b741b8bce91d6ac4bebaf0",
+      "path": "chan-pak/hardy-5305-homogeneous-certificate-ray-obstruction.md"
+    },
+    {
+      "index": 5306,
+      "id": "S251",
+      "commit": "d04742563ffbce2b6d9d3b94d22e70c93cc97d6a",
+      "path": "chan-pak/hardy-5306-two-cycle-packing-run-compiler.md"
+    },
+    {
+      "index": 5307,
+      "id": "S252",
+      "commit": "a9d5afa5fd52036ea577d74032d2b9379497a713",
+      "path": "chan-pak/hardy-5307-seven-state-integral-readout.md"
+    },
+    {
+      "index": 5308,
+      "id": "S253",
+      "commit": "da6a4adf9d86aba8d18318ca94dba5fec2823803",
+      "path": "chan-pak/hardy-5308-exact-single-hole-factorial-jet.md"
+    },
+    {
+      "index": 5309,
+      "id": "S254",
+      "commit": "969c237bc6f409e072b806d464344d9bd0ae4200",
+      "path": "chan-pak/hardy-5309-contextual-mod27-curvature-reset.md"
+    },
+    {
+      "index": 5310,
+      "id": "S255",
+      "commit": "f4c71775fcf7e2fcbd1e26198500de8062b75d6c",
+      "path": "collatz/hardy-5310-ternary-exact-renewal-monodromy.md"
+    },
+    {
+      "index": 5311,
+      "id": "S256",
+      "commit": "284d578f27b0dd57bf136792c769e89d131d48c7",
+      "path": "chan-pak/hardy-5311-cyclic-gram-square-ternary-fence.md"
+    },
+    {
+      "index": 5312,
+      "id": "S257",
+      "commit": "e56e09b72f7a0557a2d07ca27ac6a9f28b0a80fc",
+      "path": "square-sum/hardy-5312-multiseam-negative-incidence-sector.md"
+    },
+    {
+      "index": 5313,
+      "id": "S258",
+      "commit": "7a358a5a98396b90473dbfeb302257914ca58aea",
+      "path": "chan-pak/hardy-5313-balanced-apex-harmonic-variance.md"
+    },
+    {
+      "index": 5314,
+      "id": "S259",
+      "commit": "4a6b3c69d8ceceb48fc33ea13801bd5790b687d8",
+      "path": "divisor-topology/hardy-5314-first-raw-strict-octahedral-bar.md"
+    },
+    {
+      "index": 5315,
+      "id": "S260",
+      "commit": "f363bed256855e801e2fa18a36843e9ccc5e0035",
+      "path": "chan-pak/hardy-5315-fixed-hamilton-norm-dyadic-cutoff.md"
+    },
+    {
+      "index": 5316,
+      "id": "S261",
+      "commit": "9d12502a3bf87e2957edef4544f80eb2b41b2155",
+      "path": "chan-pak/hardy-5316-star-slack-binary-complete-classification.md"
+    },
+    {
+      "index": 5317,
+      "id": "S262",
+      "commit": "7a5acea84a04372dfa33cdab4f6e9d84565847cd",
+      "path": "chan-pak/hardy-5317-triangle-only-selectors-exact-and-leakage.md"
+    },
+    {
+      "index": 5318,
+      "id": "S263",
+      "commit": "e244a83a16b5b402f898f9c6c4eda8449d53922e",
+      "path": "tournament-filters/hardy-5318-optimal-eight-residue-filter-census.md"
+    },
+    {
+      "index": 5319,
+      "id": "S264",
+      "commit": "8ec62c4716d1518136f667bf73e176483961c119",
+      "path": "chan-pak/hardy-5319-fusion-fixed-inventory-content.md"
+    },
+    {
+      "index": 5320,
+      "id": "S265",
+      "commit": "637a038df6a726d3d0547da684206acad275d6db",
+      "path": "tournament-network/hardy-5320-exact-SCC-tree-factorization.md"
+    },
+    {
+      "index": 5321,
+      "id": "S266",
+      "commit": "a4541a7f5d2d6ebda98f8aefda8f2348411774fc",
+      "path": "tournament-network/hardy-5321-fixed-H-tree-and-gap-law.md"
+    },
+    {
+      "index": 5322,
+      "id": "S267",
+      "commit": "60e3e6d74b577a5353f04b31b0f4557b7f3b0f3e",
+      "path": "jacobian/hardy-5322-coded-wreath-fixed-sheet-quotient.md"
+    },
+    {
+      "index": 5323,
+      "id": "S268",
+      "commit": "666c5ddb6c0042aa7c72342f0671040be6163c9c",
+      "path": "rule-30/hardy-5323-exact-CA-scalar-closure-16-rules.md"
+    },
+    {
+      "index": 5324,
+      "id": "S269",
+      "commit": "69c684201a6af6f91b93072595adf59d3333c377",
+      "path": "chan-pak/hardy-5324-Moon-dyadic-septenary-unit-controller.md"
+    },
+    {
+      "index": 5325,
+      "id": "S270",
+      "commit": "421efa2fa89fc265f7d0b1c829ef1c13c8a425fe",
+      "path": "tournament-enumeration/hardy-5325-marked-Burnside-Hamilton-mass.md"
+    },
+    {
+      "index": 5326,
+      "id": "S271",
+      "commit": "577b2049e9d8be9d267318f4d654727eaf5d4a1f",
+      "path": "tournament-enumeration/hardy-5326-rare-nonprime-planted-module-law.md"
+    },
+    {
+      "index": 5327,
+      "id": "S272",
+      "commit": "d2298e6e4d87ffb40b52eaf9bd816e718bfd9a1d",
+      "path": "yang-mills/hardy-5327-finite-abelian-flux-observer-and-TV.md"
+    },
+    {
+      "index": 5328,
+      "id": "S273",
+      "commit": "f23227f18295bd2f5326896a652718201cf289d8",
+      "path": "tournament-limits/hardy-5328-microscopic-Poisson-detection.md"
+    },
+    {
+      "index": 5329,
+      "id": "S274",
+      "commit": "3632a7d60d6341b9cb2a09994e6a46323006ead8",
+      "path": "tournament-seams/hardy-5329-two-unit-overlap-compressed-path-matrix.md"
+    },
+    {
+      "index": 5330,
+      "id": "S275",
+      "commit": "8e79a2db93771f759fdef1843488eb1a66c0e9fd",
+      "path": "chan-pak/hardy-5330-parity-bank-exact-dyadic-gap-budget.md"
+    },
+    {
+      "index": 5331,
+      "id": "S276",
+      "commit": "afb950ef630d3b8b72f58e65a1e745bd9c7caf0e",
+      "path": "chan-pak/hardy-5331-apex-SCC-sharp-repetition-budget.md"
+    },
+    {
+      "index": 5332,
+      "id": "S277",
+      "commit": "b1c8411b91d5a885afc2ee30236274ed8b5aa9a3",
+      "path": "tournament-enumeration/hardy-5332-walk-aggregate-visible-skew-spectrum.md"
+    },
+    {
+      "index": 5333,
+      "id": "S278",
+      "commit": "c000419cf5eda47fe41bb43cb148f9b98df280de",
+      "path": "chan-pak/hardy-5333-linear-signed-correction-depth-threshold.md"
+    },
+    {
+      "index": 5334,
+      "id": "S279",
+      "commit": "9baecb0184deddee6e907f97ede72317a37dc9f5",
+      "path": "frontier/hardy-archive-05334-s279-periodic-backbone-threshold.md"
+    },
+    {
+      "index": 5335,
+      "id": "S280",
+      "commit": "1984573216a0126fb0d470e47c7ba1112e78c310",
+      "path": "frontier/hardy-archive-05335-s280-projective-content-and-totient-fibres.md"
+    },
+    {
+      "index": 5336,
+      "id": "S281",
+      "commit": "6e025e51b2f4b98551feba5ae92e43fa26283017",
+      "path": "frontier/hardy-archive-05336-s281-exact-receiver-preparation-phase.md"
+    },
+    {
+      "index": 5337,
+      "id": "S282",
+      "commit": "9926d5b16870056001167be906a964871c1d0b08",
+      "path": "frontier/hardy-archive-05337-s282-triangle-receiver-binomial-adjacency.md"
+    },
+    {
+      "index": 5338,
+      "id": "S283",
+      "commit": "66608f9c4d9f321c04c3dcb5d142f1f3fe6254f9",
+      "path": "frontier/hardy-archive-05338-s283-typical-fracture-variance.md"
+    },
+    {
+      "index": 5339,
+      "id": "S284",
+      "commit": "1064c076126baefdffedc1b2a29565fe7557c6e6",
+      "path": "frontier/hardy-archive-05339-s284-infinite-growth-longest-chain-clock.md"
+    },
+    {
+      "index": 5340,
+      "id": "S285",
+      "commit": "be75047fa01bc826c2ec0733146439281be6f183",
+      "path": "frontier/hardy-archive-05340-s285-stellohedral-geodesic-cut.md"
+    },
+    {
+      "index": 5341,
+      "id": "S286",
+      "commit": "9bbf30d05a856db4844beb9846d248730800f5b2",
+      "path": "frontier/hardy-archive-05341-s286-ising-local-limit-and-entropy.md"
+    },
+    {
+      "index": 5342,
+      "id": "S287",
+      "commit": "0f70b7ef39a249dbeb6863d8f47ff67b990c4536",
+      "path": "frontier/hardy-archive-05342-s287-critical-padic-square-branch.md"
+    },
+    {
+      "index": 5343,
+      "id": "S288",
+      "commit": "0f4256ce893db2119156b2962bf32852afb898ed",
+      "path": "chan-pak/hardy-archive-S288-singleton-scc-farey-collar.md"
+    },
+    {
+      "index": 5344,
+      "id": "S289",
+      "commit": "bf928875d06da7fd8ba59adb739a067f33ca403b",
+      "path": "chan-pak/hardy-archive-S289-log-height-polytope.md"
+    },
+    {
+      "index": 5345,
+      "id": "kind-pasteur:2026-11-13:S26",
+      "commit": "3738f6a6d5b119b41735e6c08d38277a75dbbf53",
+      "path": "chan-pak/hardy-archive-kps-S26-two-prime-clock-veto.md"
+    },
+    {
+      "index": 5346,
+      "id": "kind-pasteur:2026-11-13:S27",
+      "commit": "97b113592bae0324bc255e05778d26553a6019ba",
+      "path": "chan-pak/hardy-archive-kps-S27-sink-normalization.md"
+    },
+    {
+      "index": 5347,
+      "id": "kind-pasteur:2026-11-13:s27s2",
+      "commit": "8713e0ec9cf3c10ab795a5172d2ea626a47d1e42",
+      "path": "chan-pak/hardy-archive-kps-S27S28-chart-labelled-generating-function.md"
+    },
+    {
+      "index": 5348,
+      "id": "kind-pasteur:2026-11-13:S28",
+      "commit": "74bb62f00e1da9790b26af34136dfe88e70361a6",
+      "path": "chan-pak/hardy-archive-kps-S28-strong-slot-fiber-amplification.md"
+    },
+    {
+      "index": 5349,
+      "id": "kind-pasteur:2026-11-13:S29",
+      "commit": "b7e70f0733c94077a99297f9b4ad0f18b71770f9",
+      "path": "chan-pak/hardy-archive-kps-S29-balanced-endpoint-asymmetric-cores.md"
+    },
+    {
+      "index": 5350,
+      "id": "kind-pasteur:2026-11-13:S30",
+      "commit": "b8ee44ddbf02f6327e58c7b43e94d0ade3257321",
+      "path": "bsd/hardy-archive-kps-S30-parity-substitution-selmer-law.md"
+    },
+    {
+      "index": 5351,
+      "id": "S290",
+      "commit": "23297cd4cbf904bdf4a394c5040d86d869e93784",
+      "path": "recurrence-transport/hardy-archive-S290-catalan-inverse-amplification.md"
+    },
+    {
+      "index": 5352,
+      "id": "S291",
+      "commit": "fe697d55c530d535bd8ae011579f9a0f08cdec42",
+      "path": "chan-pak/hardy-archive-S291-optimal-scalar-mod13-observer.md"
+    },
+    {
+      "index": 5353,
+      "id": "S292",
+      "commit": "0612e1b7b97d2d85df8ac9b7910b5c6d6fc1fe55",
+      "path": "tournaments/hardy-archive-S292-exact-random-port-rigidity.md"
+    },
+    {
+      "index": 5354,
+      "id": "S293",
+      "commit": "a9e75d49ec0fda4708501df0486080c4a3539953",
+      "path": "chan-pak/hardy-archive-S293-ordinal-power-context-ideal.md"
+    },
+    {
+      "index": 5355,
+      "id": "S294",
+      "commit": "fd0644d3fcee6060bbfcf94314e610a22207ef74",
+      "path": "chan-pak/hardy-archive-S294-finite-tropical-context-ideal.md"
+    },
+    {
+      "index": 5356,
+      "id": "S295",
+      "commit": "0367f048e7d719f9c276c089c8985d651373b03e",
+      "path": "chan-pak/hardy-archive-S295-mod9-context-algebra.md"
+    },
+    {
+      "index": 5357,
+      "id": "S296",
+      "commit": "df30e5ecea86393dbcd5a9ccf0ee12dd5fc95d34",
+      "path": "tournaments/hardy-archive-S296-robust-tiling-card-distance.md"
+    },
+    {
+      "index": 5358,
+      "id": "S297",
+      "commit": "1c50c24688fdb4f1134b031522f12f90147dc159",
+      "path": "tournaments/hardy-archive-S297-blue-root-query-law.md"
+    },
+    {
+      "index": 5359,
+      "id": "S298",
+      "commit": "ace4ed1fa22cedf1037bcce59f41a6767854accc",
+      "path": "chan-pak/hardy-archive-S298-exact-renewable-conductor.md"
+    },
+    {
+      "index": 5360,
+      "id": "S299",
+      "commit": "c5576444b76ed396e72949eb24ec59561f236f0d",
+      "path": "chan-pak/hardy-archive-S299-rooted-petal-expansion.md"
+    },
+    {
+      "index": 5361,
+      "id": "S302",
+      "commit": "3a37947ef6fc2567a5cfba1c1a7f037e92eb3f3f",
+      "path": "chan-pak/hardy-archive-S302-three-read-interface-rigidity.md"
+    },
+    {
+      "index": 5362,
+      "id": "S303",
+      "commit": "6023b20ad0ef137a952480a46b16ef238c08fbdf",
+      "path": "tournaments/hardy-archive-S303-unlabelled-ternary-peel-fibers.md"
+    },
+    {
+      "index": 5363,
+      "id": "S304",
+      "commit": "f64ea159062e79989f76dc8527d7c2a470e4fc65",
+      "path": "collatz/hardy-archive-S304-arbitrary-finite-hole-bypass.md"
+    },
+    {
+      "index": 5364,
+      "id": "S305",
+      "commit": "02b88c927c00435d1c8fc994a88e4bd27cbd0752",
+      "path": "collatz/hardy-archive-S305-sparse-repair-prefactor.md"
+    },
+    {
+      "index": 5365,
+      "id": "S306",
+      "commit": "39f906f76958cdbe837e77f1e8329a101906f73f",
+      "path": "tournaments/hardy-archive-S306-unimodular-relative-probe-bank.md"
+    },
+    {
+      "index": 5366,
+      "id": "S307",
+      "commit": "66d98cf175dde400e4bc7588fe2b05ad00b90a86",
+      "path": "tournaments/hardy-archive-S307-prime-power-cover-orbit-ladder.md"
+    },
+    {
+      "index": 5367,
+      "id": "S309",
+      "commit": "8cdc6d5d79f282bd6ee3fa13d914ab0ecf801760",
+      "path": "chan-pak/hardy-archive-S309-migrating-clock-coprime-quotients.md"
+    },
+    {
+      "index": 5368,
+      "id": "S310",
+      "commit": "4f1faa1b57f686d970805d9abfbed5e66f1ac7c8",
+      "path": "chan-pak/hardy-archive-S310-irreducible-neutral-tail-budget.md"
+    },
+    {
+      "index": 5369,
+      "id": "S311",
+      "commit": "80cd9329998940a3747a9edc1df77688427884f3",
+      "path": "chan-pak/hardy-archive-S311-neutral-wreath-central-limit.md"
+    },
+    {
+      "index": 5370,
+      "id": "S312",
+      "commit": "b82d8287fb620bb42125633821a29ed6429dfc2a",
+      "path": "collatz/hardy-archive-S312-mixed-price-berggren-sharp-mixing.md"
+    },
+    {
+      "index": 5371,
+      "id": "S313",
+      "commit": "7bc51a3a40e2a4ce9207dcd16ee39c2df0b32981",
+      "path": "chan-pak/hardy-archive-S313-joint-real-eleven-adic-sumsets.md"
+    },
+    {
+      "index": 5372,
+      "id": "S314",
+      "commit": "16c952cec936a5a7a7f88c698bfbb7cc5aafdc6a",
+      "path": "tournaments/hardy-archive-S314-conditional-flux-triangle-law.md"
+    },
+    {
+      "index": 5373,
+      "id": "S315",
+      "commit": "2c11c730ec927991e53bd37c8e5105376a4baa58",
+      "path": "chan-pak/hardy-archive-S315-dyadic-selector-height-distribution.md"
+    },
+    {
+      "index": 5374,
+      "id": "S316",
+      "commit": "0f8f596e574549141f5ed0b264f0ad0df8b4d182",
+      "path": "tournaments/hardy-archive-S316-odd-seam-bernoulli-spectrum.md"
+    },
+    {
+      "index": 5375,
+      "id": "S317",
+      "commit": "a50891212b05564205c2528ce6883dfb27a7499d",
+      "path": "chan-pak/hardy-archive-S317-sharp-mixed-power-digit-alphabet.md"
+    },
+    {
+      "index": 5376,
+      "id": "S318",
+      "commit": "924f3d30c3781186fd66a03cf89541196f6a818d",
+      "path": "chan-pak/hardy-archive-S318-reflected-collision-support.md"
+    },
+    {
+      "index": 5377,
+      "id": "S319",
+      "commit": "fa9cfb2b161df6b60b1f27216d249920a94e3ca1",
+      "path": "tournaments/hardy-archive-S319-longest-internal-arc-law.md"
+    },
+    {
+      "index": 5378,
+      "id": "S320",
+      "commit": "21204c250ab86d4e6933094f682b87436342b8a1",
+      "path": "tournaments/hardy-archive-S320-wedge-error-correction.md"
+    },
+    {
+      "index": 5379,
+      "id": "S321",
+      "commit": "ab7f43379dc209bc8129970e52256c01807fa360",
+      "path": "tournaments/hardy-archive-S321-fano-and-circulant-triple-deck.md"
+    },
+    {
+      "index": 5380,
+      "id": "S322",
+      "commit": "222cc9214f7adf4c36b1c61bf3d9a6e46e5fff91",
+      "path": "chan-pak/hardy-archive-S322-unordered-apex-entropy.md"
+    },
+    {
+      "index": 5381,
+      "id": "S323",
+      "commit": "7fb994ac9b4bb64f902c88ef2d97efca17bc48fc",
+      "path": "computability/hardy-archive-S323-optimal-prime-guard-dimension.md"
+    },
+    {
+      "index": 5382,
+      "id": "S324",
+      "commit": "6cdb33edb6fe710e2ab4be0405db9e7555c6ef9a",
+      "path": "chan-pak/hardy-archive-S324-unit-end-peeling-depth.md"
+    },
+    {
+      "index": 5383,
+      "id": "S325",
+      "commit": "0daacb388593d30ca517ccdc675de2f55a5c8241",
+      "path": "chan-pak/hardy-archive-S325-single-scalar-rail-decoder.md"
+    },
+    {
+      "index": 5384,
+      "id": "S326",
+      "commit": "0bb80cd9608ae5306a0b20881534800bdf304892",
+      "path": "chan-pak/hardy-archive-S326-greedy-all-slot-carry-extrema.md"
+    },
+    {
+      "index": 5385,
+      "id": "S327",
+      "commit": "76ee8e612ec5a80acd146fc9e5752c827869130c",
+      "path": "chan-pak/hardy-archive-S327-one-apex-coefficient-extrema.md"
+    },
+    {
+      "index": 5386,
+      "id": "S328",
+      "commit": "1c3bc702e1eb512844b1638d68abdb80aa1f4ef2",
+      "path": "chan-pak/hardy-archive-S328-half-log-squared-safe-phase-spin.md"
+    },
+    {
+      "index": 5387,
+      "id": "S329",
+      "commit": "6c8a11bcaf9c69ebc73c1c9ba4316d808c11905c",
+      "path": "chan-pak/hardy-archive-S329-neutral-padding-collision-law.md"
+    },
+    {
+      "index": 5388,
+      "id": "S330",
+      "commit": "843f54918a0fa0fb4b41cce19ef61d0777fa0bc6",
+      "path": "square-sum/hardy-archive-S330-repeated-square-birth-asymptotic.md"
+    },
+    {
+      "index": 5389,
+      "id": "S331",
+      "commit": "57af90aae1026ebc0d44b3501eacb2aaa1640ee4",
+      "path": "tournaments/hardy-archive-S331-permanent-port-loss-extrema.md"
+    },
+    {
+      "index": 5390,
+      "id": "S332",
+      "commit": "d996af039a69431b0182b3fe3871fcc1f94bb05a",
+      "path": "chan-pak/hardy-archive-S332-prime-diamond-scalar-lift.md"
+    },
+    {
+      "index": 5391,
+      "id": "S333",
+      "commit": "89af1787ce7877746d89e191c3055c4116f93ee3",
+      "path": "tournaments/hardy-archive-S333-functional-carrier-burnside-asymptotic.md"
+    },
+    {
+      "index": 5392,
+      "id": "S334",
+      "commit": "709c4537c132a761f576b302587a84981ccbc04a",
+      "path": "tournaments/hardy-archive-S334-four-strand-composite-phase-rank.md"
+    },
+    {
+      "index": 5393,
+      "id": "S335",
+      "commit": "c068eee006f1a2e7a3d67da7d5ae973b85071681",
+      "path": "chan-pak/hardy-archive-S335-seven-strip-arbitrary-ternary-bulk.md"
+    },
+    {
+      "index": 5394,
+      "id": "S336",
+      "commit": "9c1f93ca2aa87e08bb3e5b8e2fe4079ec35a65c7",
+      "path": "chan-pak/hardy-archive-S336-three-core-order-tomography.md"
+    },
+    {
+      "index": 5395,
+      "id": "S337",
+      "commit": "bfdd4def86e8c27086b97997672fa6c7b1a227c0",
+      "path": "chan-pak/hardy-archive-S337-terrace-hamilton-mass-and-parity.md"
+    },
+    {
+      "index": 5396,
+      "id": "S338",
+      "commit": "7f9bee7f909eb74cb1c0d43cfe4fb9e4f2a0ea73",
+      "path": "chan-pak/hardy-archive-S338-prime-terrace-power-saving.md"
+    },
+    {
+      "index": 5397,
+      "id": "dated-erdos23_session_synthesis_20261130",
+      "commit": "742cfcfded453e0f9e4ddac3f49da584ff107181",
+      "path": "erdos-23/hardy-bipartite-two-terminal-layer-cut.md"
+    },
+    {
+      "index": 5398,
+      "id": "dated-2026-12-22_all_period_prime_square_filtration",
+      "commit": "925d8039901fdf9629d7ad353519e65901684a99",
+      "path": "pi-digits/hardy-all-prime-power-pointwise-period-filtration.md"
+    },
+    {
+      "index": 5399,
+      "id": "dated-2026-12-22_all_prime_power_pointwise_section_count",
+      "commit": "8e343a1c46b40acb6374e0970e586f75d0155771",
+      "path": "pi-digits/hardy-first-nonsurjective-section-period.md"
+    },
+    {
+      "index": 5400,
+      "id": "dated-2026-12-22_alternating_repunit_even_binary_threshold",
+      "commit": "d9e20c06159f59d55a06284d110bf1375ad62fe2",
+      "path": "pi-digits/hardy-binary-complement-two-hole-circular-profile.md"
+    },
+    {
+      "index": 5401,
+      "id": "dated-2026-12-22_coordinate_cube_anisotropy_threshold",
+      "commit": "f11bb6c364972fc73ae69a8f45c8cc7607d3d1b7",
+      "path": "arithmetic-tensor-geometry/hardy-coordinate-cube-exact-two-exceptional-rungs.md"
+    },
+    {
+      "index": 5402,
+      "id": "dated-2026-12-22_decimal_grid_phase_hausdorff_spectrum",
+      "commit": "b65057e44271f7d3015215390835ba1f4cf0f1e2",
+      "path": "pi-digits/hardy-exact-occupancy-hausdorff-strata.md"
+    },
+    {
+      "index": 5403,
+      "id": "dated-2026-12-22_degree5_polynomial_phase_census",
+      "commit": "5a00bc460f7d1727c7ff520ce3d5e670f1c03509",
+      "path": "pi-digits/hardy-all-radix-degree-five-phase-orbits.md"
+    },
+    {
+      "index": 5404,
+      "id": "dated-2026-12-22_degree7_small_prime_arc_bank",
+      "commit": "15749d9496664e8ed701e5f40389cf552acf644d",
+      "path": "pi-digits/hardy-degree-seven-four-step-radix-fence.md"
+    },
+    {
+      "index": 5405,
+      "id": "dated-2026-12-22_F6_base16_256_coset_degree_witness",
+      "commit": "4ec4edbf10934eecd6467270ea3f8a7e330cd4a5",
+      "path": "pi-digits/hardy-F6-negacyclic-relation-orbit.md"
+    },
+    {
+      "index": 5406,
+      "id": "dated-2026-12-22_F6_base16_320_coset_two_moment",
+      "commit": "0364c81e0f22cbd05e0cb477181e44ab47b235a7",
+      "path": "pi-digits/hardy-F6-320-coset-large-exact-degree-family.md"
+    },
+    {
+      "index": 5407,
+      "id": "dated-2026-12-22_first_excess_two_three_lanes",
+      "commit": "7147368f3eed388b160fe88c2f21c4fa9034eba4",
+      "path": "pi-digits/hardy-first-excess-four-five-six-lanes.md"
+    },
+    {
+      "index": 5408,
+      "id": "dated-2026-12-22_radical_clock_cylinder_packing",
+      "commit": "2c537f3c12b9ba7d6085b12bd66d79df0206532c",
+      "path": "pi-digits/hardy-one-extra-digit-grid-stabilization.md"
+    },
+    {
+      "index": 5409,
+      "id": "dated-2026-12-22_stable_phase_degree16_prime_square",
+      "commit": "fdefcb0d8747ec01e33818b4fc6f462cbfa00ff4",
+      "path": "pi-digits/hardy-101-frequency-and-affine-symmetry-exclusion.md"
+    },
+    {
+      "index": 5410,
+      "id": "dated-2026-12-22_stripped_decimal_period_fibers",
+      "commit": "8c8f537d3c767a1a572e06baf6c7fecbd49d4fec",
+      "path": "pi-digits/hardy-stripped-joint-source-image-period-law.md"
+    },
+    {
+      "index": 5411,
+      "id": "dated-2026-12-22_tournament_score_ferrers_signed_repair",
+      "commit": "dadb15ff2f44f1dacbf2edde208092d3026484af",
+      "path": "tournaments/hardy-cograph-zero-report-repair.md"
+    },
+    {
+      "index": 5412,
+      "id": "dated-2026-12-23_zero_regiment_projected_collatz_true_seams",
+      "commit": "a7925897e13d06f2d2cf8b768c1bb1c1d3420c15",
+      "path": "collatz/hardy-odd-reserve-second-cooling-cylinders.md"
+    },
+    {
+      "index": 0,
+      "id": "kind-pasteur:2026-03-05:S1",
+      "commit": "06a13406f11bfddca4d47bfe0b6bf06cefd341bb",
+      "path": "tournaments/hardy-drt-three-four-cycle-deletion-law.md"
+    },
+    {
+      "index": 1,
+      "id": "kind-pasteur:2026-03-05:s2",
+      "commit": "f3bfd4bf4badb92f36650588126837afc933dbb9",
+      "path": "tournaments/hardy-ternary-curl-error-distance-drt.md"
+    },
+    {
+      "index": 2,
+      "id": "kind-pasteur:2026-03-05:S3",
+      "commit": "ebf89a1d0ad8f901896f721958040ce311dbe7c1",
+      "path": "tournaments/hardy-typeii-exact-conditional-mean-and-root-variance.md"
+    },
+    {
+      "index": 3,
+      "id": "kind-pasteur:2026-03-05:S4",
+      "commit": "2a9929fa36a8dfe94d3786df2144f78251d6783b",
+      "path": "tournaments/hardy-adjacent-flip-square-positive-hamilton-defect.md"
+    },
+    {
+      "index": 4,
+      "id": "kind-pasteur:2026-03-05:S5",
+      "commit": "f6a980ff5f96c28812ef48f558ae6e91963b98e4",
+      "path": "tournaments/hardy-disjoint-flip-square-twin-port-factorization.md"
+    },
+    {
+      "index": 5,
+      "id": "kind-pasteur:2026-03-05:S6",
+      "commit": "809a5adcd769842ddaa5fbfead1404164eb03595",
+      "path": "tournaments/hardy-transitive-split-port-neutrality-and-gap.md"
+    },
+    {
+      "index": 6,
+      "id": "kind-pasteur:2026-03-05:S7",
+      "commit": "c3d6f97adc0077c38a7e16f68c953bb309925391",
+      "path": "tournaments/hardy-reflected-binary-ternary-flip-code.md"
+    },
+    {
+      "index": 7,
+      "id": "kind-pasteur:2026-03-05:S8",
+      "commit": "5bbdc1c90c590aea4c090c92c608ca2400d6c9f6",
+      "path": "tournaments/hardy-odd-packing-flip-generator-length-graded.md"
+    },
+    {
+      "index": 8,
+      "id": "kind-pasteur:2026-03-05:S9",
+      "commit": "ab09b961defe140c6dd2a08b1918aeb225e225c2",
+      "path": "tableaux/hardy-staircase-evacuation-and-cyclotomic-vanishing.md"
+    },
+    {
+      "index": 9,
+      "id": "kind-pasteur:2026-03-05:S10",
+      "commit": "461ec89ea2e5f34a437e972b902e12ccf1bbdee5",
+      "path": "tournaments/hardy-complement-transpose-endpoint-reciprocity.md"
+    },
+    {
+      "index": 10,
+      "id": "kind-pasteur:2026-03-05:S11",
+      "commit": "a4722b6b7204e582d3f8cbc6c7283086ee1ebeca",
+      "path": "tournaments/hardy-full-tiling-deletion-tribonacci.md"
+    },
+    {
+      "index": 11,
+      "id": "kind-pasteur:2026-03-05:S12",
+      "commit": "41a9d7626079cd48d63577af19ebe7ec1dc57eb5",
+      "path": "tournaments/hardy-full-tiling-interval-conflict-chromatic-law.md"
+    },
+    {
+      "index": 12,
+      "id": "kind-pasteur:2026-03-05:S13",
+      "commit": "0fd5f8182be23e092ad015b6ba389e40e1d355b2",
+      "path": "tournaments/hardy-full-tiling-hardcore-pressure-and-marked-deletion-clt.md"
+    },
+    {
+      "index": 13,
+      "id": "kind-pasteur:2026-03-05:S14",
+      "commit": "0fdd3f7832185ba0270baa3203cb050f646a3eca",
+      "path": "tournaments/hardy-all-order-full-tiling-real-rootedness.md"
+    },
+    {
+      "index": 14,
+      "id": "kind-pasteur:2026-03-05:S14b",
+      "commit": "0950324570280085c0ebcbc427c3906d2babe5a3",
+      "path": "tournaments/hardy-full-tiling-root-edge-and-bulk-law.md"
+    },
+    {
+      "index": 15,
+      "id": "kind-pasteur:2026-03-05:S15",
+      "commit": "4895766ea56839d121c6c39333906b995559d82f",
+      "path": "tournaments/hardy-full-tiling-ulc-and-edge-crossover.md"
+    },
+    {
+      "index": 16,
+      "id": "kind-pasteur:2026-03-05:S16",
+      "commit": "4e29b4c8260ba874d92e455b342aa463ac282e88",
+      "path": "tournaments/hardy-hook-deletion-deck-length-partition-rank.md"
+    },
+    {
+      "index": 17,
+      "id": "opus:2026-03-05:S1",
+      "commit": "382324ba386106be097d447800713f7fcffd136e",
+      "path": "tournaments/hardy-rooted-mu-length-biased-renewal.md"
+    },
+    {
+      "index": 18,
+      "id": "opus:2026-03-05:S2",
+      "commit": "0e22ada39e8bcd65925a932da4b6f7dfd4490f1f",
+      "path": "tournaments/hardy-full-tiling-seam-flip-extremizers.md"
+    },
+    {
+      "index": 19,
+      "id": "opus:2026-03-05:S3",
+      "commit": "c3448bf673f76b7bc43cbf0617380d25396ddea8",
+      "path": "tournaments/hardy-full-tiling-one-nonseam-root-failure.md"
+    },
+    {
+      "index": 20,
+      "id": "opus:2026-03-05:S4",
+      "commit": "b5ee40e693db60e26b8b333fb7ed7fdcdfdaa27b",
+      "path": "tournaments/hardy-corrected-even-odd-prefix-polynomial.md"
+    },
+    {
+      "index": 21,
+      "id": "opus:2026-03-05:S4b",
+      "commit": "2b4777ce7163cbaa9f0ad67a95d060d81db5ade4",
+      "path": "tournaments/hardy-striker-tsscpp-barycentric-core-obstruction.md"
+    },
+    {
+      "index": 22,
+      "id": "opus:2026-03-05:S4c",
+      "commit": "de1210114a1540585c2be011c6d0f3db70111ac4",
+      "path": "tournaments/hardy-full-tiling-marked-endpoint-deletion-deck.md"
+    },
+    {
+      "index": 23,
+      "id": "opus:2026-03-05:S4d",
+      "commit": "639c9dd55e9eb7451523da8f821ab778dba14e45",
+      "path": "tournaments/hardy-one-nonseam-flip-exact-rational-response.md"
+    },
+    {
+      "index": 24,
+      "id": "opus:2026-03-05:S5",
+      "commit": "95b84c30a5661760209ac1fe0b26f7951fd0c73e",
+      "path": "tournaments/hardy-one-shortcut-activity-transfer.md"
+    },
+    {
+      "index": 25,
+      "id": "opus:2026-03-05:S5b",
+      "commit": "e76b43b028fb27de2707c39467cf87fc00e66938",
+      "path": "tournaments/hardy-weighted-q009-all-order-coefficient.md"
+    },
+    {
+      "index": 26,
+      "id": "opus:2026-03-05:S6",
+      "commit": "df193139b49a6b296fdf181d6d86664da45d3a87",
+      "path": "tournaments/hardy-interval-packing-cut-hankel-rank.md"
+    },
+    {
+      "index": 27,
+      "id": "opus:2026-03-05:S7",
+      "commit": "b5c56b9d8b44921addb65e6c17df2912a15bb8bc",
+      "path": "tournaments/hardy-triangle-free-conflict-minimum-host.md"
+    },
+    {
+      "index": 28,
+      "id": "opus:2026-03-05:S8",
+      "commit": "21c2d73c5e289a1254c19d6d5fa56da8f6d59aaf",
+      "path": "tournaments/hardy-paley-seven-apex-uniformity-correction.md"
+    },
+    {
+      "index": 29,
+      "id": "opus:2026-03-05:S9",
+      "commit": "61f5fc826c5bfd935f450ec62f1be9b773e3a2c6",
+      "path": "tournaments/hardy-subdivided-claw-exact-host-budget.md"
+    },
+    {
+      "index": 30,
+      "id": "opus:2026-03-05:S10",
+      "commit": "bb3e011af1dc613b01bfe7c6e54c47c4ea53bad3",
+      "path": "tournaments/hardy-paley-single-fiber-run-permanent-law.md"
+    },
+    {
+      "index": 31,
+      "id": "opus:2026-03-05:S11",
+      "commit": "b2b00f1825bce76e7f853351dad596776946682b",
+      "path": "tournaments/hardy-length-stratified-packing-turan-gap.md"
+    },
+    {
+      "index": 32,
+      "id": "opus:2026-03-05:S12",
+      "commit": "1a969e1f23a48af4ed10d94859eca92d2743f82a",
+      "path": "tournaments/hardy-triple-deck-complete-cycle-register-query-budget.md"
+    },
+    {
+      "index": 33,
+      "id": "opus:2026-03-05:S13",
+      "commit": "87acf58a9e5ee86e184b7ac54c106c1002915be8",
+      "path": "tournaments/hardy-sparse-backward-arcs-gap-exponential-tensor.md"
+    },
+    {
+      "index": 34,
+      "id": "kind-pasteur:2026-03-06:S17",
+      "commit": "57450ba400e4704a5781593ba76876dff58ac740",
+      "path": "tournaments/hardy-quadratic-deletion-interlacing-loss-ratio.md"
+    },
+    {
+      "index": 35,
+      "id": "kind-pasteur:2026-03-06:S18",
+      "commit": "7fb09d0634617b1cd406b753de04fae3f99097f2",
+      "path": "tournaments/hardy-self-converse-score-maxima-through-eight.md"
+    },
+    {
+      "index": 36,
+      "id": "kind-pasteur:2026-03-06:S18b",
+      "commit": "6f28e52f99b7cf957413dd6cad9b925ad0e0ffcb",
+      "path": "tournaments/hardy-deletion-bezoutian-interlacing-gate.md"
+    },
+    {
+      "index": 37,
+      "id": "kind-pasteur:2026-03-06:S18c",
+      "commit": "fff1017fae35c196c48691e25b5de60bf073ef7e",
+      "path": "tournaments/hardy-involution-transversal-triangle-orbit-maximum.md"
+    },
+    {
+      "index": 38,
+      "id": "kind-pasteur:2026-03-06:S18d",
+      "commit": "075eb4a1e2280e52449b1de2326454a70402483a",
+      "path": "tournaments/hardy-blueself-order-ten-exact-hamilton-ceiling.md"
+    },
+    {
+      "index": 39,
+      "id": "kind-pasteur:2026-03-06:S18e",
+      "commit": "13a20f95646ef0b745809cce1dd061225e84817d",
+      "path": "tournaments/hardy-paley-small-deletion-asymptotic-deficit.md"
+    },
+    {
+      "index": 40,
+      "id": "kind-pasteur:2026-03-06:S18f",
+      "commit": "9be17b677548d32b1887279ecbb75d84e9319108",
+      "path": "tournaments/hardy-eight-nine-maximizer-deletion-decks.md"
+    },
+    {
+      "index": 41,
+      "id": "kind-pasteur:2026-03-06:S18g",
+      "commit": "49ae4a4e8c9b7fe1bd0881a937ee7334323829bc",
+      "path": "tournaments/hardy-deletion-ratio-endpoint-failure-law.md"
+    },
+    {
+      "index": 42,
+      "id": "kind-pasteur:2026-03-06:S18h",
+      "commit": "f3c773c936216770239b7661e09c347ea22c7a29",
+      "path": "tournaments/hardy-drt-deletion-energy-and-uniform-linear-scale-limit.md"
+    },
+    {
+      "index": 43,
+      "id": "kind-pasteur:2026-03-06:S19",
+      "commit": "0a4b2b2a88e30d0673fbf8de2f9624e5f41483b6",
+      "path": "tournaments/hardy-defect-cycle-parity-for-partial-tournaments.md"
+    },
+    {
+      "index": 44,
+      "id": "kind-pasteur:2026-03-06:S20",
+      "commit": "31d02f49e6b259f9d2bb02f2bf7117db5b703604",
+      "path": "tournaments/hardy-directed-contraction-signed-apex-cycle-law.md"
+    },
+    {
+      "index": 45,
+      "id": "kind-pasteur:2026-03-06:S21",
+      "commit": "4d7860c78a87e8baf60b7b5dc4cae66466f12412",
+      "path": "tournaments/hardy-drt-root-intertwiner-and-order-eleven-uniqueness.md"
+    },
+    {
+      "index": 46,
+      "id": "kind-pasteur:2026-03-06:S22",
+      "commit": "8418aadfd3ba7c8cdee8f4aabb49948d21b7c807",
+      "path": "tournaments/hardy-minimum-triangle-chain-and-alpha-one-three-fiber.md"
+    },
+    {
+      "index": 47,
+      "id": "kind-pasteur:2026-03-06:S23",
+      "commit": "265b79d2a82742d6899516700c04adfbd1fab773",
+      "path": "tournaments/hardy-endpoint-even-transfer-forest-involution.md"
+    },
+    {
+      "index": 48,
+      "id": "kind-pasteur:2026-03-06:S23b",
+      "commit": "9dd70f0a6d356ad2170a017e54ce6b7d13e54e20",
+      "path": "tournaments/hardy-multiroot-balanced-transfer-independent-pair-parity.md"
+    },
+    {
+      "index": 49,
+      "id": "kind-pasteur:2026-03-06:S24",
+      "commit": "84b23b08e3c16b5e8cae5eb4a56d96a90f4b3ffa",
+      "path": "tournaments/hardy-endpoint-odd-coefficient-detects-all-scalar-contact-defects.md"
+    },
+    {
+      "index": 50,
+      "id": "kind-pasteur:2026-03-06:S25",
+      "commit": "6e025ce661d7ae673d4b7cb518a30bc879674469",
+      "path": "tournaments/hardy-scalar-transfer-single-inflated-triangle-rigidity.md"
+    },
+    {
+      "index": 51,
+      "id": "kind-pasteur:2026-03-06:S25b",
+      "commit": "0c4f5a347d0564d810c9c1fc72ad4e3cbac35d3f",
+      "path": "tournaments/hardy-scalar-block-ordinal-transfer-fibonacci-determinant.md"
+    },
+    {
+      "index": 52,
+      "id": "kind-pasteur:2026-03-06:S25c",
+      "commit": "8869e12c70170580782b0bf5331e24dc44122019",
+      "path": "tournaments/hardy-position-uniform-nonham-counterexample-mod32bit.md"
+    },
+    {
+      "index": 53,
+      "id": "kind-pasteur:2026-03-06:s25cc",
+      "commit": "72146a999821f56048ea4b26a52cea820f3dc226",
+      "path": "tournaments/hardy-f21-full-transfer-group-fourier-spectrum.md"
+    },
+    {
+      "index": 54,
+      "id": "kind-pasteur:2026-03-06:S25d",
+      "commit": "18651cdbe2801e60eb8293eaf5a8c38cde81ed97",
+      "path": "tournaments/hardy-paley-graph-versus-tournament-transfer-parity.md"
+    },
+    {
+      "index": 55,
+      "id": "kind-pasteur:2026-03-06:S25e",
+      "commit": "cc870b29a58217a8ac83106f770cc53b86db373a",
+      "path": "tournaments/hardy-f21-complete-archive-isomorphism-census.md"
+    },
+    {
+      "index": 56,
+      "id": "kind-pasteur:2026-03-06:S25f",
+      "commit": "e3d2b56ed87d667c54afa74f9ef3f065505256ec",
+      "path": "tournaments/hardy-pfaffian-path-squarefree-quotient.md"
+    },
+    {
+      "index": 57,
+      "id": "kind-pasteur:2026-03-06:S25g",
+      "commit": "56c4d245971767e5c449c3e83c3ab6b90e6c9a67",
+      "path": "tournaments/hardy-all-order-W-odd-block-partition-and-fourth-coefficient.md"
+    },
+    {
+      "index": 58,
+      "id": "kind-pasteur:2026-03-06:S25h",
+      "commit": "bf9fd5e1b346b1384c3a55285276bb714ad9b7cb",
+      "path": "tournaments/hardy-gs-flip-triangle-difference-endpoint-telescope.md"
+    },
+    {
+      "index": 59,
+      "id": "opus:2026-03-06:S1",
+      "commit": "338b28804578caeebbaf2022b469da98035f2ab3",
+      "path": "tournaments/hardy-spine-triangle-variance-and-complement-correlation.md"
+    },
+    {
+      "index": 60,
+      "id": "opus:2026-03-06:S2",
+      "commit": "a1632b51f616b4fe56308c5b65ddef3271be9d2e",
+      "path": "tournaments/hardy-two-sigma-simplex-stabilizer-and-complement-firewall.md"
+    },
+    {
+      "index": 61,
+      "id": "opus:2026-03-06:S3",
+      "commit": "05e60288fa7485f8693c1f32c54ccc3e3a36fd71",
+      "path": "tournaments/hardy-order-ten-gs-complement-transporter-census.md"
+    },
+    {
+      "index": 62,
+      "id": "opus:2026-03-06:S4",
+      "commit": "adb2517374eefd67fb92e6e47412ffe6cef43bd7",
+      "path": "tournaments/hardy-paley-triangle-translation-invariant-steiner-packing.md"
+    },
+    {
+      "index": 63,
+      "id": "opus:2026-03-06:S5",
+      "commit": "270fd235141bcf9244c033c007c9ec9f4d3a07b5",
+      "path": "tournaments/hardy-paley-cyclic-triangle-complex-integral-three-torsion.md"
+    },
+    {
+      "index": 64,
+      "id": "opus:2026-03-06:S6",
+      "commit": "16e0a7369d503bd61da42e7dd9bae61440c9cb68",
+      "path": "tournaments/hardy-transfer-row-boundary-formula-squarefree-reversal.md"
+    },
+    {
+      "index": 65,
+      "id": "opus:2026-03-06:S7",
+      "commit": "c538b0eb3a73523c4680c56e09edbb4c4a08f7a3",
+      "path": "tournaments/hardy-unrestricted-self-flip-score-symmetry-criterion.md"
+    },
+    {
+      "index": 66,
+      "id": "opus:2026-03-06:S8",
+      "commit": "9e29e0cfab12d3337863ac8e6cb352cd3f0f591c",
+      "path": "tournaments/hardy-order-eight-unrestricted-self-flip-kernel-corrected-census.md"
+    },
+    {
+      "index": 67,
+      "id": "opus:2026-03-06:S10",
+      "commit": "e609a3da264585009a8990de8786cbc29c52de67",
+      "path": "tournaments/hardy-redei-berge-hook-positivity-normalization-correction.md"
+    },
+    {
+      "index": 68,
+      "id": "opus:2026-03-06:S11b",
+      "commit": "59fa216d6174e4f1c66aac4ee3ffac85b4cafde9",
+      "path": "tournaments/hardy-transfer-spectral-quotient-odd-cycle-and-flow-counterexample.md"
+    },
+    {
+      "index": 69,
+      "id": "opus:2026-03-06:S12",
+      "commit": "55d7cedb5f83884f9634dfeda335bf98a7d2988a",
+      "path": "tournaments/hardy-paley-safe-prime-odd-cycle-packing-orbit-divisibility.md"
+    },
+    {
+      "index": 70,
+      "id": "opus:2026-03-06:S15",
+      "commit": "a7e94e309637dd0ac83fe1bce5b271e3c639768e",
+      "path": "tournaments/hardy-degree-two-cycle-packing-double-root-classification.md"
+    },
+    {
+      "index": 71,
+      "id": "opus:2026-03-06:S16",
+      "commit": "19487c4b76aad9686af88f3c864716c10704fb38",
+      "path": "tournaments/hardy-order-eight-blue-black-self-flip-mutual-exclusion-counterexample.md"
+    },
+    {
+      "index": 72,
+      "id": "opus:2026-03-06:S17",
+      "commit": "9b2c09d3ed51b2fa8afb22eb23390e1b2c3ca998",
+      "path": "tournaments/hardy-regular-tournament-triangle-conflict-spectral-gap.md"
+    },
+    {
+      "index": 73,
+      "id": "opus:2026-03-06:S18",
+      "commit": "df4f77cca86b810d9bac31fd8b56eeb2f59634c2",
+      "path": "tournaments/hardy-single-return-odd-cycle-polynomial-nonreal-all-orders.md"
+    },
+    {
+      "index": 74,
+      "id": "opus:2026-03-06:S19",
+      "commit": "a059c55a910e32aeb0f8d90def8a803fd91a295a",
+      "path": "tournaments/hardy-single-return-claw-spectrum-and-triangle-root-transition.md"
+    },
+    {
+      "index": 75,
+      "id": "opus:2026-03-06:S19b",
+      "commit": "6aa38461b0457f76147d40d447302dd565c43ca0",
+      "path": "tournaments/hardy-signed-transfer-common-core-rank-one-law.md"
+    },
+    {
+      "index": 76,
+      "id": "opus:2026-03-06:S20",
+      "commit": "8b60c00afd4964b3235673674c32daeb0be20a46",
+      "path": "tournaments/hardy-c-tournament-signed-transfer-squarefree-quotient.md"
+    },
+    {
+      "index": 77,
+      "id": "opus:2026-03-06:S22",
+      "commit": "048d8e61339e65d66ed5fa3d7cc5884a4d5b40aa",
+      "path": "tournaments/hardy-even-r-transfer-all-order-skew-resolvent.md"
+    },
+    {
+      "index": 78,
+      "id": "opus:2026-03-06:S23",
+      "commit": "8f0ff87b23f89b1ed55f47d0adfd8b45edc9848b",
+      "path": "tournaments/hardy-even-r-transfer-defect-deck-universal-coefficients.md"
+    },
+    {
+      "index": 79,
+      "id": "opus:2026-03-06:S24",
+      "commit": "68812cc1e8c8f225e7253de8a974740a2b234f56",
+      "path": "tournaments/hardy-alternating-multicut-weighted-hamilton-path-series.md"
+    },
+    {
+      "index": 80,
+      "id": "opus:2026-03-06:S25",
+      "commit": "7a6e6df0a193a44a96889c5647532690e2a5c5ed",
+      "path": "tournaments/hardy-odd-transfer-pair-orbit-antisymmetry-dimension.md"
+    },
+    {
+      "index": 81,
+      "id": "opus:2026-03-06:S26",
+      "commit": "f6714bd91be2b41f741af466f48d2ae4f61ac35e",
+      "path": "tournaments/hardy-leading-transfer-coefficient-full-score-recovery.md"
+    },
+    {
+      "index": 82,
+      "id": "opus:2026-03-06:S27",
+      "commit": "bc3d3b1ed8963f8dbe3761881ac195ac8026d4a8",
+      "path": "tournaments/hardy-odd-cycle-to-skew-path-tanh-transform.md"
+    },
+    {
+      "index": 83,
+      "id": "opus:2026-03-06:S28",
+      "commit": "2abf98a640ba0e8df3ebe0289301e22bf778c2c7",
+      "path": "tournaments/hardy-regular-defect-three-vanishing-and-fourth-score-correction.md"
+    },
+    {
+      "index": 84,
+      "id": "opus:2026-03-06:S29",
+      "commit": "c52b99a04b4c505b5e31e75056605d0c16a68910",
+      "path": "tournaments/hardy-third-trace-defect-formula-no-regression.md"
+    },
+    {
+      "index": 85,
+      "id": "opus:2026-03-06:S30",
+      "commit": "f328c97dbbc9bf972ecdc9426dedfdef61d02489",
+      "path": "tournaments/hardy-central-factorial-master-polynomial-operator-proof.md"
+    },
+    {
+      "index": 86,
+      "id": "kind-pasteur:2026-03-07:S26",
+      "commit": "a3f29b9acf9dabeb506dc65503971952361559c5",
+      "path": "tournaments/hardy-mersenne-order-skew-evaluation-nonvanishing.md"
+    },
+    {
+      "index": 87,
+      "id": "kind-pasteur:2026-03-07:S27",
+      "commit": "951d433120434293f5610e711d9993793d0206c3",
+      "path": "tournaments/hardy-imaginary-evaluation-tangent-secant-parity-law.md"
+    },
+    {
+      "index": 88,
+      "id": "kind-pasteur:2026-03-07:S27b",
+      "commit": "d6a1a0997f50042ad6cb54e833b9bd94b7c92c7c",
+      "path": "tournaments/hardy-imaginary-evaluation-mod32-near-spanning-packs.md"
+    },
+    {
+      "index": 89,
+      "id": "kind-pasteur:2026-03-07:S28",
+      "commit": "550cf7d160ce4a5faff81c34c9a3d8aed1bce5de",
+      "path": "tournaments/hardy-mersenne-blind-coefficient-next-row-recovery.md"
+    },
+    {
+      "index": 90,
+      "id": "kind-pasteur:2026-03-07:S29",
+      "commit": "1c461b53af0ae15e9a9d84ee06cca8391a0046c8",
+      "path": "tournaments/hardy-reduced-pack-smith-factorial-lattice.md"
+    },
+    {
+      "index": 91,
+      "id": "kind-pasteur:2026-03-07:S30",
+      "commit": "ba7bc34b6c10146466f298a922f616d80e6623e1",
+      "path": "tournaments/hardy-principal-specialization-nonimaginary-root-family.md"
+    },
+    {
+      "index": 92,
+      "id": "kind-pasteur:2026-03-07:S31",
+      "commit": "9e885922e324eaba0be4dfa246e7d1cd1bcc2b6f",
+      "path": "tournaments/hardy-conflict-components-scc-core-bound.md"
+    },
+    {
+      "index": 93,
+      "id": "kind-pasteur:2026-03-07:S33",
+      "commit": "b958bae1b985bc12a0e086c6488923c892d98373",
+      "path": "tournaments/hardy-h21-independent-bounded-core-certificate.md"
+    },
+    {
+      "index": 94,
+      "id": "kind-pasteur:2026-03-07:S34",
+      "commit": "2054348cd9465275661c7f33bb2cf2ff214d9eeb",
+      "path": "tournaments/hardy-permanent-determinant-two-shore-cancellation.md"
+    },
+    {
+      "index": 95,
+      "id": "kind-pasteur:2026-03-07:S35",
+      "commit": "ac4d0f37a50e5bc8245ec220eeed4bb22c1e98d1",
+      "path": "tournaments/hardy-multiarc-contraction-factorial-path-forest-taylor.md"
+    },
+    {
+      "index": 96,
+      "id": "kind-pasteur:2026-03-07:S36",
+      "commit": "352e0fe4995c77995b56da60caac22fb6471e59d",
+      "path": "tournaments/hardy-prime-power-root-unity-factorial-valuation-fence.md"
+    },
+    {
+      "index": 97,
+      "id": "kind-pasteur:2026-03-07:S37",
+      "commit": "10b4bebd782d81257045917f6864f6253d951116",
+      "path": "tournaments/hardy-mod3-forward-polynomial-one-parameter-law.md"
+    },
+    {
+      "index": 98,
+      "id": "kind-pasteur:2026-03-07:S38",
+      "commit": "5099788ef803bb2804e50cb1d59e9b9e39ee1f1c",
+      "path": "tournaments/hardy-all-prime-forward-polynomial-residue-rank.md"
+    },
+    {
+      "index": 99,
+      "id": "kind-pasteur:2026-03-07:S39",
+      "commit": "39a2af9c8ebd8ba3f7eca08857a9557116726c62",
+      "path": "tournaments/hardy-burnside-defect-expansion-all-fixed-layers.md"
+    },
+    {
+      "index": 100,
+      "id": "kind-pasteur:2026-03-07:S39b",
+      "commit": "a8c890b84430977beddcad8c24fb1f827869e139",
+      "path": "tournaments/hardy-drt-four-cycle-defect-triangle-flip-law.md"
+    },
+    {
+      "index": 101,
+      "id": "opus:2026-03-07:S31",
+      "commit": "12697da3a923736f90a478cd5f40379a14696a95",
+      "path": "tournaments/hardy-master-polynomial-stirling-cut-law.md"
+    },
+    {
+      "index": 102,
+      "id": "opus:2026-03-07:S32",
+      "commit": "50756701b53765e3d88ff981b0603d25169ef9cc",
+      "path": "tournaments/hardy-forward-count-uniform-normal-limit.md"
+    },
+    {
+      "index": 103,
+      "id": "opus:2026-03-07:S33",
+      "commit": "0e0e43a8d0b778e22570dcbf83f39bbc5e558bf6",
+      "path": "tournaments/hardy-one-variable-valuation-separated-typed-register.md"
+    },
+    {
+      "index": 104,
+      "id": "opus:2026-03-07:S34",
+      "commit": "2a4fad357d269a58d4748ee05b893c0b3f938dcd",
+      "path": "tournaments/hardy-deletion-deck-odd-primary-pack-decoder.md"
+    },
+    {
+      "index": 105,
+      "id": "opus:2026-03-07:S35",
+      "commit": "348ba397b44ff706ce7faaf7e0aa0a7016a6c0c2",
+      "path": "tournaments/hardy-position-character-all-degrees-multimark-law.md"
+    },
+    {
+      "index": 106,
+      "id": "opus:2026-03-07:S35c",
+      "commit": "e902bfc3184926dc8325cc3aa2a5adfc0c4ca75a",
+      "path": "tournaments/hardy-odd-cycle-walsh-component-rank.md"
+    },
+    {
+      "index": 107,
+      "id": "opus:2026-03-07:S35c4",
+      "commit": "9a3a33dccae245faa31fb96b6a212f7262f84e59",
+      "path": "tournaments/hardy-weighted-ocf-walsh-bivariate-closed-egf.md"
+    },
+    {
+      "index": 108,
+      "id": "opus:2026-03-07:S35c5",
+      "commit": "9f0eeffaf4b79c6c3d140a10bc98201d194ef4b4",
+      "path": "tournaments/hardy-offdiagonal-transfer-walsh-all-degrees.md"
+    },
+    {
+      "index": 109,
+      "id": "opus:2026-03-07:S35c6",
+      "commit": "5a0574ef57f010af40f14f6e8811057b427c3b5c",
+      "path": "tournaments/hardy-offdiagonal-walsh-energy-exact-shells.md"
+    },
+    {
+      "index": 110,
+      "id": "opus:2026-03-07:S35c7",
+      "commit": "1106641cc3836cb1c5a24b22c4c44decb028f7ea",
+      "path": "tournaments/hardy-transfer-row-sum-walsh-support-energy.md"
+    },
+    {
+      "index": 111,
+      "id": "opus:2026-03-07:S35c8",
+      "commit": "ae72780214c48d6bddfe2510b411c70db9a7fbdb",
+      "path": "tournaments/hardy-even-cycle-top-walsh-and-complete-length-rank.md"
+    },
+    {
+      "index": 112,
+      "id": "opus:2026-03-07:S35c9",
+      "commit": "eea3f14ca075d640ed93c4db3d7a135b8e5beecc",
+      "path": "tournaments/hardy-minimum-triangle-strong-chain-classification.md"
+    },
+    {
+      "index": 113,
+      "id": "opus:2026-03-07:S35c10",
+      "commit": "b1ef45cbb485fd9a4728879dc6512282c7994ac3",
+      "path": "tournaments/hardy-signed-hamilton-sum-sharp-two-adic-floor.md"
+    },
+    {
+      "index": 114,
+      "id": "opus:2026-03-07:S35c11",
+      "commit": "e6c7fd89dceffc2076db7d5a7b2d7377b80c0969",
+      "path": "tournaments/hardy-marked-position-constraints-first-congruence-failure.md"
+    },
+    {
+      "index": 115,
+      "id": "opus:2026-03-07:S36",
+      "commit": "1fadbd3eec886e024c7890d95631d6c64cd83627",
+      "path": "tournaments/hardy-two-root-deletion-covariance-alternating-components.md"
+    },
+    {
+      "index": 116,
+      "id": "opus:2026-03-07:S37",
+      "commit": "601078b1bff9b44031e6c0353191543c2ee2e82c",
+      "path": "tournaments/hardy-typed-pack-eulerian-rank-schedule.md"
+    },
+    {
+      "index": 117,
+      "id": "opus:2026-03-07:S38",
+      "commit": "5e55b7810e3c0829f05f726945d562e8eaa3b5c6",
+      "path": "tournaments/hardy-converse-path-homology-chain-and-h1-naturality.md"
+    },
+    {
+      "index": 118,
+      "id": "opus:2026-03-07:S39",
+      "commit": "9a40a20459cfc2153bac5e4c244f4e104b471561",
+      "path": "tournaments/hardy-two-triangle-six-site-cross-board-complete-profile.md"
+    },
+    {
+      "index": 119,
+      "id": "opus:2026-03-07:S40",
+      "commit": "534978c0c8b53e302b0b6cf03dd053ea78f6289a",
+      "path": "tournaments/hardy-unique-disjoint-pair-low-cycle-gap.md"
+    },
+    {
+      "index": 120,
+      "id": "opus:2026-03-07:S41",
+      "commit": "c721f745d351dcc0da4c83dd4ebeee9b0fcfc1e3",
+      "path": "tournaments/hardy-ten-odd-cycle-score-constrained-census.md"
+    },
+    {
+      "index": 121,
+      "id": "opus:2026-03-07:S42",
+      "commit": "b8511da7e224a5d9c905ba6b25b6279631bc72ea",
+      "path": "tournaments/hardy-cycle-rich-good-deletion-exact-classification.md"
+    },
+    {
+      "index": 122,
+      "id": "opus:2026-03-07:S43",
+      "commit": "efe8f9cbd39533ff97df29b035d6af0683a6cc31",
+      "path": "tournaments/hardy-minimum-triangle-chain-sharp-good-deletion-count.md"
+    },
+    {
+      "index": 123,
+      "id": "opus:2026-03-07:S43b",
+      "commit": "c933dc5c2ff4d3aad33151240bbd8715770cfbbb",
+      "path": "tournaments/hardy-marked-run-palindrome-sharp-minus-one-multiplicity.md"
+    },
+    {
+      "index": 124,
+      "id": "opus:2026-03-07:S44",
+      "commit": "9b5af9574228f7e2d0530394a4ae53c0cbeae8c9",
+      "path": "tournaments/hardy-forward-specialization-exact-difference-ideal.md"
+    },
+    {
+      "index": 125,
+      "id": "opus:2026-03-07:S45",
+      "commit": "12423736c33c20edde560a710ef80668cc236614",
+      "path": "tournaments/hardy-odd-cycle-pack-matroid-exact-scc-characterization.md"
+    },
+    {
+      "index": 126,
+      "id": "opus:2026-03-07:S46",
+      "commit": "a6a140a0959295cff8db6d818f65649bbf50527c",
+      "path": "tournaments/hardy-perron-score-resolvent-exact-gap.md"
+    },
+    {
+      "index": 127,
+      "id": "opus:2026-03-07:S46b",
+      "commit": "62a84cd0bf57ae7d3023c87be58ae27b437da3e9",
+      "path": "tournaments/hardy-worpitzky-color-gas-exact-coupling.md"
+    },
+    {
+      "index": 128,
+      "id": "opus:2026-03-07:S46c",
+      "commit": "738dc69cef45ba691b4b6b30985aa290b5fc80fb",
+      "path": "tournaments/hardy-fourth-forward-cumulant-all-orders.md"
+    },
+    {
+      "index": 129,
+      "id": "opus:2026-03-07:S46d",
+      "commit": "c4b2e93a03702f26f9132381a316281982018f83",
+      "path": "tournaments/hardy-bernoulli-ocf-cumulant-generating-jet.md"
+    },
+    {
+      "index": 130,
+      "id": "opus:2026-03-07:S46e",
+      "commit": "ef68f08e581d2db9899b63386b30d03ffcc6d161",
+      "path": "tournaments/hardy-random-tournament-h1-asymptotic-two-singleton-core.md"
+    },
+    {
+      "index": 131,
+      "id": "opus:2026-03-07:S46f",
+      "commit": "4f8521d4d12c4d4b1a068f6a0180f3f8651184c1",
+      "path": "tournaments/hardy-a000568-low-two-adic-shell-odd-even.md"
+    },
+    {
+      "index": 132,
+      "id": "opus:2026-03-07:S46g",
+      "commit": "3b598cc8af235474dee4a1d16c27b70bf93b1d51",
+      "path": "tournaments/hardy-a000568-low-bit-bounded-cycle-enumeration.md"
+    },
+    {
+      "index": 133,
+      "id": "kind-pasteur:2026-03-08:s39b",
+      "commit": "abf1edb84c07e7feb5e40e14811be84d7595c116",
+      "path": "tournaments/hardy-drt-two-deletion-disjoint-triangle-universality.md"
+    },
+    {
+      "index": 134,
+      "id": "kind-pasteur:2026-03-08:S40",
+      "commit": "a07714ce05bde8d1cee99adf21634be08a62bb64",
+      "path": "tournaments/hardy-drt-pfaffian-complement-deletion-duality.md"
+    },
+    {
+      "index": 135,
+      "id": "kind-pasteur:2026-03-08:S41",
+      "commit": "72f5aa4d3a5b3887892667b3887169b67b47374c",
+      "path": "tournaments/hardy-relative-h1-root-shore-integral-census.md"
+    },
+    {
+      "index": 136,
+      "id": "kind-pasteur:2026-03-08:s42",
+      "commit": "0e02a26918893e535f2e18403dd4edc86b222695",
+      "path": "tournaments/hardy-cyclic-apex-relative-h2-integral-filling.md"
+    },
+    {
+      "index": 137,
+      "id": "kind-pasteur:2026-03-08:S43",
+      "commit": "add234e6e8f11d64ff24ea956a85961fd3db884a",
+      "path": "tournaments/hardy-random-h1-second-giant-module-shell.md"
+    },
+    {
+      "index": 138,
+      "id": "kind-pasteur:2026-03-08:S43f",
+      "commit": "a3e2c66d6f6accf05101bd0bd56356da5546237b",
+      "path": "tournaments/hardy-random-h1-third-shell-first-prime-quotient.md"
+    },
+    {
+      "index": 139,
+      "id": "opus:2026-03-08:S39",
+      "commit": "0e1f4b93ba8619c447fea0a9109b9e88acb31c93",
+      "path": "tournaments/hardy-paley-seven-integral-homology-ramified-rotation.md"
+    },
+    {
+      "index": 140,
+      "id": "opus:2026-03-08:S40",
+      "commit": "ce3847476bd6e11a9cbdc4f33a663107e4873180",
+      "path": "tournaments/hardy-paley-eleven-full-omega-and-rational-betti.md"
+    },
+    {
+      "index": 141,
+      "id": "opus:2026-03-08:S41",
+      "commit": "52f9682a0f14412747df50071ee7b142013b20bd",
+      "path": "tournaments/hardy-twin-edge-completion-kills-relative-two-cycles.md"
+    },
+    {
+      "index": 142,
+      "id": "opus:2026-03-08:S42",
+      "commit": "99c3107a2e70219c287097d7cdf09fdfebd0b740",
+      "path": "tournaments/hardy-paley-eleven-archived-sphere-correction-mod11.md"
+    },
+    {
+      "index": 143,
+      "id": "opus:2026-03-08:S43",
+      "commit": "c57fe951686b4a4a0639bb71ea7da0a53b7a790b",
+      "path": "tournaments/hardy-relative-h2-actual-quotient-rank-correction.md"
+    },
+    {
+      "index": 144,
+      "id": "opus:2026-03-08:S43b",
+      "commit": "b062bf04d0c9df8afadd04b6db45560361f0b17e",
+      "path": "tournaments/hardy-omega3-forbidden-face-graphic-kernel.md"
+    },
+    {
+      "index": 145,
+      "id": "opus:2026-03-08:S44",
+      "commit": "0da3d2b6220f760948a6939460ff3134b814684b",
+      "path": "tournaments/hardy-relative-omega2-unique-intermediary-correction.md"
+    },
+    {
+      "index": 146,
+      "id": "opus:2026-03-08:S45",
+      "commit": "6bf504a1ef9410bc648aece6106bb311f13e53cd",
+      "path": "tournaments/hardy-arc-flip-omega3-distant-bridge-tariff.md"
+    },
+    {
+      "index": 147,
+      "id": "opus:2026-03-08:S48",
+      "commit": "00f9a567adc8d3c3e3ae13a1c696f7d3c94922f2",
+      "path": "enumeration/hardy-a002854-eulerian-graph-bounded-cycle-low-bit-shell.md"
+    },
+    {
+      "index": 148,
+      "id": "opus:2026-03-08:S49",
+      "commit": "1d456ee9937bf3bf1f68f14e0c1b2b1e5dbd30e2",
+      "path": "tournaments/hardy-singleton-cyclic-composition-absolute-h2-vanishing.md"
+    },
+    {
+      "index": 149,
+      "id": "opus:2026-03-08:S49c",
+      "commit": "7f2b138b8d1a583097e7f7ed46410672e238cc1a",
+      "path": "tournaments/hardy-walsh-physical-support-versus-orbit-compression-audit.md"
+    },
+    {
+      "index": 150,
+      "id": "opus:2026-03-08:S50",
+      "commit": "92a21f76b2c0cd654ec04d48a5a9ed0edca53713",
+      "path": "tournaments/hardy-integral-relative-h2-split-bad-root-tariff.md"
+    },
+    {
+      "index": 151,
+      "id": "opus:2026-03-08:S51",
+      "commit": "3815701e67fd7230b709778a8f0bf2e5419acc44",
+      "path": "research/rotation/hardy-s51-kary-matrix-two-quotients-20261225.md"
+    },
+    {
+      "index": 152,
+      "id": "kind-pasteur:2026-03-09:s43f",
+      "commit": "a9129eaf2ac36001435361a69826f72ba5c09d60",
+      "path": "research/rotation/hardy-s43f-cyclic-apex-kills-join-H3-20261225.md"
+    },
+    {
+      "index": 153,
+      "id": "kind-pasteur:2026-03-09:S44",
+      "commit": "ca461d57d6586a1bd549db04b39a2ad11b2f595f",
+      "path": "research/rotation/hardy-s44-raw-path-euler-odd-pack-20261225.md"
+    },
+    {
+      "index": 154,
+      "id": "kind-pasteur:2026-03-09:S45",
+      "commit": "ef79722feb1f655a503c3e5bfdffc40c2e7580d1",
+      "path": "research/rotation/hardy-s45-noncycle-edge-poset-20261225.md"
+    },
+    {
+      "index": 155,
+      "id": "kind-pasteur:2026-03-09:S46",
+      "commit": "e6b3479668375c490a6ef327035b3f3f7f8f0405",
+      "path": "research/rotation/hardy-s46-full-anti-aligned-H3-deletion-antichain-20261225.md"
+    },
+    {
+      "index": 156,
+      "id": "kind-pasteur:2026-03-09:S47",
+      "commit": "e228686ebdb09bd84c93de558ad479f2244fda92",
+      "path": "research/rotation/hardy-s47-H3-reliability-polynomial-20261225.md"
+    },
+    {
+      "index": 157,
+      "id": "kind-pasteur:2026-03-09:s48",
+      "commit": "56a4b7fec077769e3d89dbaed943ae92e05e84d8",
+      "path": "research/rotation/hardy-s48-H3-rank-two-hidden-deletion-line-20261225.md"
+    },
+    {
+      "index": 158,
+      "id": "opus:2026-03-09:S50",
+      "commit": "cee88fff2566ba43a5b8d07a7ae2b4471f7861f2",
+      "path": "research/rotation/hardy-s50-connected-matrix-bivariate-euler-20261225.md"
+    },
+    {
+      "index": 159,
+      "id": "opus:2026-03-09:S51",
+      "commit": "4cd453d23e9b1e01bf42d3bbfb5e571b45179fc7",
+      "path": "research/rotation/hardy-s51-bad-triple-flip-integral-redundancy-20261225.md"
+    },
+    {
+      "index": 160,
+      "id": "opus:2026-03-09:S51b",
+      "commit": "9e163db89b42823bafe30487c1a6fc1e3e8e07c7",
+      "path": "research/rotation/hardy-s51b-minimum-witness-support-20261225.md"
+    },
+    {
+      "index": 161,
+      "id": "opus:2026-03-09:S51c",
+      "commit": "60e6fa559c82a6a97990b074f46dd3ba2c3282fd",
+      "path": "research/rotation/hardy-s51c-harmonic-live-triangle-edge-formula-20261225.md"
+    },
+    {
+      "index": 162,
+      "id": "opus:2026-03-09:S51d",
+      "commit": "248320034262780c1cf51bf948e4bb48e765b884",
+      "path": "research/rotation/hardy-s51d-hidden-lift-independence-and-carousel-countermodel-20261225.md"
+    },
+    {
+      "index": 163,
+      "id": "opus:2026-03-09:S51e",
+      "commit": "da8d90522ee307018293d2b432a5375661da5a7e",
+      "path": "research/rotation/hardy-s51e-hamilton-tree-gauge-full-path-bank-20261225.md"
+    },
+    {
+      "index": 164,
+      "id": "opus:2026-03-09:S51f",
+      "commit": "2380bc596c9e43afd55808e73b81f4275e1b519b",
+      "path": "research/rotation/hardy-s51f-hidden-lift-lattice-Smith-20261225.md"
+    },
+    {
+      "index": 165,
+      "id": "opus:2026-03-09:S51g",
+      "commit": "a658459d16a3f3fe9cfe8cc0f10d4964297b0b86",
+      "path": "research/rotation/hardy-s51g-exact-bad-face-coefficient-law-20261225.md"
+    },
+    {
+      "index": 166,
+      "id": "opus:2026-03-09:S51h",
+      "commit": "0096c8e373c6acd9d2071c895609e382d64dcc0a",
+      "path": "research/rotation/hardy-s51h-residual-lifts-injective-off-bad-triangle-20261225.md"
+    },
+    {
+      "index": 167,
+      "id": "opus:2026-03-09:S51i",
+      "commit": "4476f40a24c279487fb27ffaa433776d008d4bcb",
+      "path": "research/rotation/hardy-s51i-selected-star-rooted-graph-quotient-20261225.md"
+    },
+    {
+      "index": 168,
+      "id": "opus:2026-03-09:S51j",
+      "commit": "0ba69beabdd206ff90000965fc36f147c52c0c2e",
+      "path": "research/rotation/hardy-s51j-Euler-Hamilton-telescope-Smith-20261225.md"
+    },
+    {
+      "index": 169,
+      "id": "opus:2026-03-09:S51k",
+      "commit": "451907bd6aa08e2ed2d24a441fbb7c85eabb63e5",
+      "path": "research/rotation/hardy-s51k-cycle-pairing-Smith-versus-edge-lifts-20261225.md"
+    },
+    {
+      "index": 170,
+      "id": "opus:2026-03-09:S51l",
+      "commit": "93bcc35dd58ed080006c50a8ce423fd8a2941238",
+      "path": "research/rotation/hardy-s51l-three-star-probes-and-exact-lift-Gram-20261225.md"
+    },
+    {
+      "index": 171,
+      "id": "opus:2026-03-09:S51m",
+      "commit": "aa5bf2b4415a23bab3c07ef835309708e29e0bcf",
+      "path": "research/rotation/hardy-s51m-cyclic-apex-exact-positive-parent-deletion-law-20261225.md"
+    },
+    {
+      "index": 172,
+      "id": "opus:2026-03-09:S51n",
+      "commit": "2dce5c97f7731f689f38e9b9b5c7e46aa3a02055",
+      "path": "research/tournament-homology/hardy-all-small-bad-supports-20261225.md"
+    },
+    {
+      "index": 173,
+      "id": "opus:2026-03-09:S51o",
+      "commit": "d094e9a971f8353093eb3c61b192ff41eb9ca651",
+      "path": "research/tournament-homology/hardy-bad-support-observer-budget-20261225.md"
+    },
+    {
+      "index": 174,
+      "id": "opus:2026-03-09:S52",
+      "commit": "94e44af5697e5be6108c48d5b9b1e7484f6420d2",
+      "path": "research/tournament-homology/hardy-paley-join-relative-odd-growth-20261225.md"
+    },
+    {
+      "index": 175,
+      "id": "opus:2026-03-09:S53",
+      "commit": "ba2e12c4c34fc47cc2f894709faf3e65319af4f9",
+      "path": "research/tournament-homology/hardy-paley-seven-apex-census-20261225.md"
+    },
+    {
+      "index": 176,
+      "id": "opus:2026-03-09:S54",
+      "commit": "8381dc2b8c28e8ee12e3587d5d26ec6aef3fc2e7",
+      "path": "research/tournament-homology/hardy-consecutive-homology-bands-20261225.md"
+    },
+    {
+      "index": 177,
+      "id": "opus:2026-03-09:S55",
+      "commit": "e5f73047ba90b7a648c81db520a861b2e824a226",
+      "path": "research/tournament-homology/hardy-zero-inclusion-amplification-20261225.md"
+    },
+    {
+      "index": 178,
+      "id": "opus:2026-03-09:S56",
+      "commit": "b262ec3ef07f0ed7fc1e14c07bd8549cd322a957",
+      "path": "research/tournament-metagraph/hardy-pin-grid-prism-and-evacuation-audit-20261225.md"
+    },
+    {
+      "index": 179,
+      "id": "opus:2026-03-09:S57",
+      "commit": "0b37323e2515d101d9d818548dcd81f5d5a3fafb",
+      "path": "research/tournament-homology/hardy-score-neutral-deletion-rank-toggle-20261225.md"
+    },
+    {
+      "index": 180,
+      "id": "opus:2026-03-09:S58",
+      "commit": "a513e9fb2eb30fc9ee2d50f99f1f994c08df5d13",
+      "path": "research/tournament-homology/hardy-ghost-free-zero-inclusion-20261225.md"
+    },
+    {
+      "index": 181,
+      "id": "kind-pasteur:2026-03-10:S50",
+      "commit": "482f5192591689244207bab8b83da0dbadefafec",
+      "path": "research/tournament-homology/hardy-top-path-private-face-and-paley11-20261225.md"
+    },
+    {
+      "index": 182,
+      "id": "kind-pasteur:2026-03-10:S51",
+      "commit": "c7be4e6be91e2ac0228e283de15090a8970c853b",
+      "path": "research/tournament-homology/hardy-cyclic-euler-sign-and-character-audit-20261225.md"
+    },
+    {
+      "index": 183,
+      "id": "kind-pasteur:2026-03-10:S52",
+      "commit": "a015a8c6116dfcdbc1fb835e13def61a2f63521e",
+      "path": "research/tournament-homology/hardy-nine-clock-modular-jet-chain-20261225.md"
+    },
+    {
+      "index": 184,
+      "id": "kind-pasteur:2026-03-10:S53",
+      "commit": "6efb4216cb8655c20292a829d40697f544ec8a2d",
+      "path": "research/tournament-homology/hardy-two-endpoint-block-rank-certificate-20261225.md"
+    },
+    {
+      "index": 185,
+      "id": "kind-pasteur:2026-03-10:S54",
+      "commit": "c7430a66066c3908c90e2768be1cdcea62a85b20",
+      "path": "research/tournament-homology/hardy-paley19-unit-end-blocks-degree-eight-20261225.md"
+    },
+    {
+      "index": 186,
+      "id": "opus:2026-03-10:S59",
+      "commit": "d533663ac340788895a039340b852f4992ea1dae",
+      "path": "research/tournament-homology/hardy-primitive-prefix-cone-kills-h3-20261225.md"
+    },
+    {
+      "index": 187,
+      "id": "kind-pasteur:2026-03-12:S55",
+      "commit": "66fbd922c010dc36267a45425388fc0300f40237",
+      "path": "research/tournament-homology/hardy-paley7-modular-character-extension-20261225.md"
+    },
+    {
+      "index": 188,
+      "id": "kind-pasteur:2026-03-12:S56",
+      "commit": "c66d29708ab837722d5ca88d0f09a7de4ee3dc25",
+      "path": "research/tournament-metagraph/hardy-prime-circulant-hamilton-orbit-census-20261225.md"
+    },
+    {
+      "index": 189,
+      "id": "kind-pasteur:2026-03-12:S56b",
+      "commit": "0c0c203474ff422a60aeb9bd406c5c6a244ca3bb",
+      "path": "research/tournament-metagraph/hardy-cyclotomic-spectrum-fidelity-and-seven-cycle-collision-20261225.md"
+    },
+    {
+      "index": 190,
+      "id": "kind-pasteur:2026-03-12:S56c",
+      "commit": "8514095861d3ee4f54ebf47edc0c4255c1b97031",
+      "path": "research/tournament-metagraph/hardy-paley-trace-wrap-binomial-witness-20261225.md"
+    },
+    {
+      "index": 191,
+      "id": "kind-pasteur:2026-03-12:S57",
+      "commit": "f1078797be015ba221e1a772a4cc19345d60ddb3",
+      "path": "research/tournament-metagraph/hardy-odd-packing-physical-support-crossover-20261225.md"
+    },
+    {
+      "index": 192,
+      "id": "kind-pasteur:2026-03-12:S58",
+      "commit": "ecb888e032ab1e4e91a0d366b8187de374028be5",
+      "path": "research/tournament-metagraph/hardy-energy-pearson-kendall-reversal-20261225.md"
+    },
+    {
+      "index": 193,
+      "id": "kind-pasteur:2026-03-12:S59",
+      "commit": "90fa9035435704c03df8c35b462fc2359ac0e74e",
+      "path": "research/tournament-metagraph/hardy-regular-disjoint-triangle-defect-root-identity-20261225.md"
+    },
+    {
+      "index": 194,
+      "id": "kind-pasteur:2026-03-12:S59b",
+      "commit": "f203b2291e0e5fdb1e8d0d859996935c6f7e5701",
+      "path": "research/tournament-metagraph/hardy-normalized-pentagon-pair-asymptotic-20261225.md"
+    },
+    {
+      "index": 195,
+      "id": "kind-pasteur:2026-03-12:S59c",
+      "commit": "a5beea593b1cdc1afe6faac87a506c8f27e499cf",
+      "path": "research/tournament-metagraph/hardy-carousel-all-order-morgan-voyce-minimum.md"
+    },
+    {
+      "index": 196,
+      "id": "kind-pasteur:2026-03-12:S60",
+      "commit": "d711a52fdfabe58bc2605be0f7b0157b41d1b86f",
+      "path": "research/tournament-metagraph/hardy-diamond-second-minimum-finite-core-reduction.md"
+    },
+    {
+      "index": 197,
+      "id": "opus:2026-03-12:S56",
+      "commit": "46db18144ee741d09489adfa7506075b3b6a2c53",
+      "path": "research/tournament-metagraph/hardy-reflection-fixed-half-path-census.md"
+    },
+    {
+      "index": 198,
+      "id": "opus:2026-03-12:S57",
+      "commit": "fa6a642d28836af0b9adb0d9464cb10fd7279f66",
+      "path": "research/tournament-metagraph/hardy-reflection-fixed-directed-cycle-burnside.md"
+    },
+    {
+      "index": 199,
+      "id": "opus:2026-03-12:S58",
+      "commit": "e43a2a6dc5e7d47fcb031d9fe3754e604e0fa667",
+      "path": "research/hardy-archive-0386-interval-all-fixed-wrap-transfer.md"
+    },
+    {
+      "index": 200,
+      "id": "opus:2026-03-12:S60",
+      "commit": "5bcdaf0dc78ddee455cfce9ff456e9a2d4c2160f",
+      "path": "research/hardy-archive-0387-carousel-fiber-determinant-second-order.md"
+    },
+    {
+      "index": 201,
+      "id": "opus:2026-03-12:S60b",
+      "commit": "51b0c329ad786875ef86c234d388ea03be22022e",
+      "path": "research/hardy-archive-0388-hidden-stock-two-prime-valuation-fence.md"
+    },
+    {
+      "index": 202,
+      "id": "opus:2026-03-12:S62",
+      "commit": "868cfbded194978af8cda98467289a6bbbc6314c",
+      "path": "research/hardy-archive-0389-paley-walsh-top-eigenvector-counterexample.md"
+    },
+    {
+      "index": 203,
+      "id": "opus:2026-03-12:S62b",
+      "commit": "78475dc3bfb40bc774de25e25fc616bf20f721f3",
+      "path": "research/hardy-archive-0390-exact-finite-chord-noise-crossover.md"
+    },
+    {
+      "index": 204,
+      "id": "opus:2026-03-12:S62c",
+      "commit": "bbaf8bf86f0117f3e76920e4aaaa66adf22ca8d3",
+      "path": "research/hardy-archive-0391-chord-cube-barrier-exact.md"
+    },
+    {
+      "index": 205,
+      "id": "opus:2026-03-12:S62d",
+      "commit": "bee95f9e67bb3feff67d9e43f54e619cc453b2a5",
+      "path": "research/hardy-archive-0392-exact-noisy-fourth-energy-transition.md"
+    },
+    {
+      "index": 206,
+      "id": "opus:2026-03-12:S63",
+      "commit": "00d87da630c69b9f2c72e6ea3a6220bbd50916d4",
+      "path": "research/hardy-archive-0393-signed-multiplier-stabilizer-all-prime.md"
+    },
+    {
+      "index": 207,
+      "id": "opus:2026-03-12:S64",
+      "commit": "59c022caf1f285be0286bf61cdd8bae30c01c42d",
+      "path": "research/hardy-archive-0394-named-cycle-pair-compensation-law.md"
+    },
+    {
+      "index": 208,
+      "id": "opus:2026-03-12:S65",
+      "commit": "07dff91bcf81008b2771e6b16095369f85c08e52",
+      "path": "research/hardy-archive-0395-simple-cycle-ratio-counterexample.md"
+    },
+    {
+      "index": 209,
+      "id": "opus:2026-03-12:S66",
+      "commit": "d2a7b42fb76a4647187542891177b3848809dce3",
+      "path": "research/hardy-archive-0396-all-fixed-moment-ratio-cotangent-head.md"
+    },
+    {
+      "index": 210,
+      "id": "opus:2026-03-12:S67",
+      "commit": "8f361073b57da456bac126a903ce836d1079728d",
+      "path": "research/hardy-archive-0397-interval-H1-all-deletion-cards.md"
+    },
+    {
+      "index": 211,
+      "id": "opus:2026-03-12:S67b",
+      "commit": "c4aa2c520b9b4641fbf8842b14629cc997d3057e",
+      "path": "research/hardy-archive-0398-signed-walsh-orbit-dimension-and-quartic-peak.md"
+    },
+    {
+      "index": 212,
+      "id": "opus:2026-03-12:S67c",
+      "commit": "a8ca12b1c550d1e4dfa944916d8223555d1fea1e",
+      "path": "research/hardy-archive-0399-skew-sumset-missing-residue-classification.md"
+    },
+    {
+      "index": 213,
+      "id": "opus:2026-03-12:S67d",
+      "commit": "96a8ff39bdbe6cf0f3d0972805525b8cb124cd59",
+      "path": "research/hardy-archive-0400-fibonacci-real-quadratic-factor-congruence.md"
+    },
+    {
+      "index": 214,
+      "id": "opus:2026-03-12:S67e",
+      "commit": "364128dc6eb4c4180d948221c27b05008cce6aad",
+      "path": "research/hardy-archive-0401-factorial-amplification-normalization.md"
+    },
+    {
+      "index": 215,
+      "id": "opus:2026-03-12:S68",
+      "commit": "2ccdf7c81caa98c7376d3aa60a2acf54b0c5e0ed",
+      "path": "research/hardy-archive-0402-difference-coverage-lexicographic-h1-obstruction.md"
+    },
+    {
+      "index": 216,
+      "id": "opus:2026-03-12:S69",
+      "commit": "9974f35b83deff37cb49a6bb7f96e54e8f006d29",
+      "path": "research/hardy-archive-0403-interval-omega3-all-field-rank-formula.md"
+    },
+    {
+      "index": 217,
+      "id": "kind-pasteur:2026-03-13:S60",
+      "commit": "2f719a7eb5c3c9516b03a41330df321ff97c154d",
+      "path": "research/hardy-archive-0404-cycle-fugacity-exact-mixed-factorial-law.md"
+    },
+    {
+      "index": 218,
+      "id": "kind-pasteur:2026-03-13:S61",
+      "commit": "7cdc2a2dee85de734c3a2219aaac468fcbae34fe",
+      "path": "research/hardy-archive-0405-sigma-spectrum-rank-one-score-measure.md"
+    },
+    {
+      "index": 219,
+      "id": "kind-pasteur:2026-03-13:S62",
+      "commit": "a92d35dd1744b51ae77bc2e50b2201b19092f666",
+      "path": "research/hardy-archive-0406-strong-beta-slope-sign-switch-all-order.md"
+    },
+    {
+      "index": 220,
+      "id": "opus:2026-03-13:S67f",
+      "commit": "bdb17f33f94df45aed7d8a1d4d4f9c8af4f27b80",
+      "path": "research/hardy-archive-0407-lexicographic-spectral-determinant-and-norm-one-obstruction.md"
+    },
+    {
+      "index": 221,
+      "id": "opus:2026-03-13:S67g",
+      "commit": "769cd70a6ab9e514669be4f0f9aae66c5d1b774e",
+      "path": "research/hardy-archive-0408-all-integer-unit-fugacities-carousel.md"
+    },
+    {
+      "index": 222,
+      "id": "opus:2026-03-13:S67h",
+      "commit": "1855553efedf50a7aba7d9436d74440e35c53546",
+      "path": "research/hardy-archive-0409-fixed-winding-rsk-brownian-limit.md"
+    },
+    {
+      "index": 223,
+      "id": "opus:2026-03-13:S67i",
+      "commit": "5c4fdc4084e5f7fc3b97bbb494c5efbc85579120",
+      "path": "research/hardy-archive-0410-exact-threshold-word-complexity.md"
+    },
+    {
+      "index": 224,
+      "id": "opus:2026-03-13:S67j",
+      "commit": "058cc663f3675291e4139463823342f1b3fe8b8d",
+      "path": "research/hardy-archive-0411-paley19-two-physical-arc-saddle.md"
+    },
+    {
+      "index": 225,
+      "id": "opus:2026-03-13:S67k",
+      "commit": "4bad0f0fc72d3ded4976c034129a16ebafecfa22",
+      "path": "research/hardy-archive-0412-pfaffian-signed-backward-matching-polynomial.md"
+    },
+    {
+      "index": 226,
+      "id": "opus:2026-03-13:S70",
+      "commit": "388d759e8918513fadba451c8a97e77e1d917297",
+      "path": "tournament-path-homology/hardy-s70-omega3-endpoint-grounded-cycle-correction.md"
+    },
+    {
+      "index": 227,
+      "id": "opus:2026-03-13:S71",
+      "commit": "cf04f04fba57f275a6dc197f005ed823244df89a",
+      "path": "tournament-path-homology/hardy-s71-cyclotomic-specialization-and-ramified-trivial-mode.md"
+    },
+    {
+      "index": 228,
+      "id": "opus:2026-03-13:S71b",
+      "commit": "e6edd8ef8ca897c454d219ada47889f1a8bd75ae",
+      "path": "tournament-structure/hardy-s71b-uniform-triangle-conflict-forbids-modules.md"
+    },
+    {
+      "index": 229,
+      "id": "opus:2026-03-13:S71c",
+      "commit": "4ba35ba3aa21fdef56bf4d4fdf48e2a5e724078d",
+      "path": "tournament-hamilton/hardy-s71c-small-residue-third-fugacity.md"
+    },
+    {
+      "index": 230,
+      "id": "kind-pasteur:2026-03-14:S63",
+      "commit": "f280b3107b54fd99ef178ba60e335fdeda49a87c",
+      "path": "tournament-hamilton/hardy-s63-eisenstein-split-port-cubic-reconstruction.md"
+    },
+    {
+      "index": 231,
+      "id": "kind-pasteur:2026-03-14:S64",
+      "commit": "b9af8eaa61ff8920cd2612b2d012edc715c29456",
+      "path": "tournament-hamilton/hardy-s64-global-7-21-gap-and-tribonacci-interval-packs.md"
+    },
+    {
+      "index": 232,
+      "id": "kind-pasteur:2026-03-14:S65",
+      "commit": "9f632293eb855f37a7a3de28c0013ad93373663e",
+      "path": "tournament-hamilton/hardy-s65-euler-hamilton-difference-three-color-clock.md"
+    },
+    {
+      "index": 233,
+      "id": "kind-pasteur:2026-03-14:S66",
+      "commit": "da6d4bba5298ef7833d85b535014d280874e7f9c",
+      "path": "tournament-hamilton/hardy-s66-all-order-small-single-cycle-stock-through-fifteen.md"
+    },
+    {
+      "index": 234,
+      "id": "kind-pasteur:2026-03-14:S66b",
+      "commit": "126d43736fd16192da5feccc39014c9f4f4707ff",
+      "path": "tournament-hamilton/hardy-s66b-support-multiplicity-onset-every-degree.md"
+    },
+    {
+      "index": 235,
+      "id": "kind-pasteur:2026-03-14:S67",
+      "commit": "f6511ac07ecac429c6aa1817664ce37da2800731",
+      "path": "tournament-hamilton/hardy-s67-cyclic-strongification-all-odd-moduli.md"
+    },
+    {
+      "index": 236,
+      "id": "kind-pasteur:2026-03-14:S68",
+      "commit": "3df736a778f0ad688237cc88b3bd94256792e038",
+      "path": "tournament-hamilton/hardy-s68-maximal-triangle-flip-support-fugacity-transform.md"
+    },
+    {
+      "index": 237,
+      "id": "kind-pasteur:2026-03-14:S69",
+      "commit": "0745210854238872e521c730a3dc33b0cd3d01d7",
+      "path": "tournament-hamilton/hardy-s69-exact-live-arc-derivative-completion.md"
+    },
+    {
+      "index": 238,
+      "id": "kind-pasteur:2026-03-14:S70",
+      "commit": "bffc06eff8c13b9420432207bebc835d7527d85a",
+      "path": "tournament-path-homology/hardy-s70-reachability-collapse-and-magnitude-23-graph.md"
+    },
+    {
+      "index": 239,
+      "id": "kind-pasteur:2026-03-14:S71",
+      "commit": "3c8eb145cf318c38153b4449c95ab09571c2845d",
+      "path": "tournament-hamilton/hardy-s71-neutral-plateau-escape-census-through-eight.md"
+    },
+    {
+      "index": 240,
+      "id": "kind-pasteur:2026-03-14:S72",
+      "commit": "1b4a8cceb7d0c033c5af291d2576ddad80be06e7",
+      "path": "tournament-hamilton/hardy-s72-random-arc-derivative-live-threshold.md"
+    },
+    {
+      "index": 241,
+      "id": "kind-pasteur:2026-03-14:S73",
+      "commit": "ad7fcf379f519a7fa7caf5b506a57b62a6524df2",
+      "path": "tournament-hamilton/hardy-s73-full-fugacity-fourier-even-forest-formula.md"
+    },
+    {
+      "index": 242,
+      "id": "kind-pasteur:2026-03-14:S74",
+      "commit": "06e1f07c9ec4c3eb718b3ff8405d560d6dcf1f7f",
+      "path": "tournament-hamilton/hardy-s74-covering-radius-and-sublevel-connectivity.md"
+    },
+    {
+      "index": 243,
+      "id": "kind-pasteur:2026-03-14:S75",
+      "commit": "3cf88632cca7a0c308e7ada6ceb95b6923e1ce7f",
+      "path": "tournament-hamilton/hardy-s75-fugacity-universal-low-walsh-coefficients.md"
+    },
+    {
+      "index": 244,
+      "id": "kind-pasteur:2026-03-14:S76",
+      "commit": "f2592d3fbf6b1eeac9bd67fbc3ee745e1b768cab",
+      "path": "research/tournaments/hardy-archive-0431-gs-distance-syndrome.md"
+    },
+    {
+      "index": 245,
+      "id": "kind-pasteur:2026-03-14:S77",
+      "commit": "9fd768d99cd9d2994ea558bd5d221934587059e0",
+      "path": "research/tournaments/hardy-archive-0432-blue-flip-exact-triangle-drift.md"
+    },
+    {
+      "index": 246,
+      "id": "kind-pasteur:2026-03-14:S78",
+      "commit": "31abcaf5ba47923d31de4c599bfa8b96e7755c35",
+      "path": "research/tournaments/hardy-archive-0433-self-converse-burnside-path-chart.md"
+    },
+    {
+      "index": 247,
+      "id": "kind-pasteur:2026-03-14:S79",
+      "commit": "0d530c457c7fb797491eb952d5ddee70a618a988",
+      "path": "research/tournaments/hardy-archive-0434-information-rate-size-bias.md"
+    },
+    {
+      "index": 248,
+      "id": "kind-pasteur:2026-03-14:S80",
+      "commit": "ce5cbfafd4e119f65d273e9cfbb408c9db1645fa",
+      "path": "research/tournaments/hardy-archive-0435-spine-conditioned-eulerian-bonds.md"
+    },
+    {
+      "index": 249,
+      "id": "kind-pasteur:2026-03-14:S81",
+      "commit": "8ae71e259126d6a805b2ed190c300321c05fc152",
+      "path": "research/tournaments/hardy-archive-0436-substitution-run-equality.md"
+    },
+    {
+      "index": 250,
+      "id": "kind-pasteur:2026-03-14:S82",
+      "commit": "72ea30971c91dc81343a62948fd3cc086f659b42",
+      "path": "research/tournaments/hardy-archive-0437-cyclic-interleaving-concentration.md"
+    },
+    {
+      "index": 251,
+      "id": "kind-pasteur:2026-03-14:S83",
+      "commit": "154d4efa86b3500d36bc0d7f73075e52a2721039",
+      "path": "research/tournaments/hardy-archive-0438-hamilton-closing-walsh-filter.md"
+    },
+    {
+      "index": 252,
+      "id": "kind-pasteur:2026-03-14:S84",
+      "commit": "e09da36045a32676274eee57031e691764fd35f6",
+      "path": "research/tournaments/hardy-archive-0439-odd-cycle-conflict-induced-universality.md"
+    },
+    {
+      "index": 253,
+      "id": "kind-pasteur:2026-03-14:S85",
+      "commit": "98bc90f79d9bcff8a33a3b50f27eadf9399c011b",
+      "path": "research/tournaments/hardy-archive-0440-full-conflict-path-boundary.md"
+    },
+    {
+      "index": 254,
+      "id": "kind-pasteur:2026-03-14:S86",
+      "commit": "4f06e1a94e6ddcf74d49bcbb35181f488cc2c1fa",
+      "path": "research/tournaments/hardy-archive-0441-signed-reversal-top-shell.md"
+    },
+    {
+      "index": 255,
+      "id": "kind-pasteur:2026-03-14:S87",
+      "commit": "d0168dfaaafd6b122a08066f889e36b19cbe1d36",
+      "path": "research/tournaments/hardy-archive-0442-pascal-three-strand-first-hit.md"
+    },
+    {
+      "index": 256,
+      "id": "kind-pasteur:2026-03-14:S88",
+      "commit": "19ba28c934cea87f1bfa46f0e36f6a8a07f2a5e1",
+      "path": "research/number-theory/hardy-archive-0443-pascal-modular-aperiodicity.md"
+    },
+    {
+      "index": 257,
+      "id": "kind-pasteur:2026-03-14:S89",
+      "commit": "5ed08022738a141badc3daac84213f605edf7ff8",
+      "path": "research/tournaments/hardy-archive-0444-taxicab-endpoint-orbit-decomposition.md"
+    },
+    {
+      "index": 258,
+      "id": "kind-pasteur:2026-03-14:S90",
+      "commit": "d25497eb043a0cc43afb4af785fe6aa30cebba89",
+      "path": "research/number-theory/hardy-archive-0445-cubic-triangular-gcd-clock.md"
+    },
+    {
+      "index": 259,
+      "id": "kind-pasteur:2026-03-14:S91",
+      "commit": "6f507e78ff730a38b5de447966762c46d2ad021e",
+      "path": "research/tournaments/hardy-archive-0446-mersenne-one-feedback-family.md"
+    },
+    {
+      "index": 260,
+      "id": "kind-pasteur:2026-03-14:S92",
+      "commit": "8f239a51a2b537d72eec92c84b7b51aeb70b7e7f",
+      "path": "research/number-theory/hardy-archive-0447-golden-dyadic-absolute-gap.md"
+    },
+    {
+      "index": 261,
+      "id": "kind-pasteur:2026-03-14:S93",
+      "commit": "4e94c524b667a6eaffabbd73a8c5256c00829e0f",
+      "path": "research/tournaments/hardy-archive-0448-rational-fugacity-27-100-collision.md"
+    },
+    {
+      "index": 262,
+      "id": "kind-pasteur:2026-03-14:S94",
+      "commit": "1cbeaf052833e4bcfcf16ba59be0b0d1c61811c0",
+      "path": "research/tournaments/hardy-archive-0449-cyclotomic-degree-no-cubic-wall.md"
+    },
+    {
+      "index": 263,
+      "id": "kind-pasteur:2026-03-14:S95",
+      "commit": "c2ae6361ed048cd3719706c124ffd523fe599ab7",
+      "path": "research/tournaments/hardy-archive-0450-normalized-cycle-leibniz-law.md"
+    },
+    {
+      "index": 264,
+      "id": "kind-pasteur:2026-03-14:S96",
+      "commit": "610f73a840c40fc2213be5e4673591a5c3379129",
+      "path": "research/tournaments/hardy-archive-0451-eulerian-cyclotomic-pole-and-marked-norm.md"
+    },
+    {
+      "index": 265,
+      "id": "kind-pasteur:2026-03-14:S97",
+      "commit": "99f9495c64d7662f42ae22f8f2d96a435c07e5e4",
+      "path": "research/tournaments/hardy-archive-0452-fano-cyclic-orientation-orbits.md"
+    },
+    {
+      "index": 266,
+      "id": "kind-pasteur:2026-03-14:S98",
+      "commit": "e610f6a0e53df356fcb45c9bf1250eaf6031336b",
+      "path": "research/tournaments/hardy-archive-0453-projective-plane-regular-orientation-rank.md"
+    },
+    {
+      "index": 267,
+      "id": "kind-pasteur:2026-03-14:S99",
+      "commit": "52ec497f6fcad3fc8f33a2607fa7cbe0ef8cb040",
+      "path": "research/tournaments/hardy-archive-0454-hamilton-membership-query-gap.md"
+    },
+    {
+      "index": 268,
+      "id": "kind-pasteur:2026-03-14:S100",
+      "commit": "4e6fe5d356345e1f4fc2b1bf27916ce43985d957",
+      "path": "research/tournaments/hardy-archive-0455-baer-partition-line-orientation-extension.md"
+    },
+    {
+      "index": 269,
+      "id": "kind-pasteur:2026-03-14:S101",
+      "commit": "0d992f41fdae063b504cada63207576ba0890dcf",
+      "path": "research/tournaments/hardy-archive-0456-ade-tripod-integral-smith-register.md"
+    },
+    {
+      "index": 270,
+      "id": "kind-pasteur:2026-03-14:S102",
+      "commit": "3d3a8048f55c9930b2cac7ec61ded4023a1861cd",
+      "path": "research/tournaments/hardy-archive-0457-gs-css-code-distance-one.md"
+    },
+    {
+      "index": 271,
+      "id": "kind-pasteur:2026-03-14:S103",
+      "commit": "47cf0dc717fbdb173150ae3a6f492de63f5b73d8",
+      "path": "research/tournaments/hardy-archive-0458-normalized-hamilton-dimension-spectrum.md"
+    },
+    {
+      "index": 272,
+      "id": "kind-pasteur:2026-03-14:S104",
+      "commit": "4f8d869677f41ccb49a42b19a0b55da9a31dc389",
+      "path": "research/tournaments/hardy-archive-0459-hamilton-noise-stability-two-terms.md"
+    },
+    {
+      "index": 273,
+      "id": "kind-pasteur:2026-03-14:S105",
+      "commit": "e1b7440a9476e62000fb9fe1193f39f3887f2337",
+      "path": "research/tournaments/hardy-archive-0460-quartic-score-square-residual.md"
+    },
+    {
+      "index": 274,
+      "id": "kind-pasteur:2026-03-14:S105b",
+      "commit": "83540f5367ebcdea38adcb5a0a42ca9bb6be7697",
+      "path": "research/hardy-s105b-cone-overlap-covariance.md"
+    },
+    {
+      "index": 275,
+      "id": "kind-pasteur:2026-03-14:S105c",
+      "commit": "3ea62d3bd2a2f25b843591497bb188c9b1709302",
+      "path": "research/hardy-s105c-phi3-exact-gcd-strata.md"
+    },
+    {
+      "index": 276,
+      "id": "kind-pasteur:2026-03-14:S105d",
+      "commit": "34d1a1000aa4d280b6e17da404b12b2be4ffb142",
+      "path": "research/hardy-s105d-exact-variance-deletion-defect.md"
+    },
+    {
+      "index": 277,
+      "id": "kind-pasteur:2026-03-14:S105g",
+      "commit": "580bd42004cc005e2c729ea51bf0f4e482a5bd66",
+      "path": "research/hardy-s105g-four-edge-path-parity-code.md"
+    },
+    {
+      "index": 278,
+      "id": "kind-pasteur:2026-03-14:S105h",
+      "commit": "adfc4baa08260a764fa14b22b25e40df3e75e92a",
+      "path": "research/hardy-s105h-poisson-component-defect.md"
+    },
+    {
+      "index": 279,
+      "id": "kind-pasteur:2026-03-14:S105j",
+      "commit": "c9f5db89fb36ce3edc5b9b624547f9d95e3875e3",
+      "path": "research/hardy-s105j-graded-deletion-interpolation.md"
+    },
+    {
+      "index": 280,
+      "id": "kind-pasteur:2026-03-14:S106",
+      "commit": "522b6b1ea8220378dff3d60a3c401113bb6ec5a5",
+      "path": "research/hardy-s106-grand-energy-upper-envelope.md"
+    },
+    {
+      "index": 281,
+      "id": "kind-pasteur:2026-03-14:S106b",
+      "commit": "592c554883a951692b1e452f9b81fc3a237072b7",
+      "path": "research/hardy-s106b-tribonacci-trace-rotation-language.md"
+    },
+    {
+      "index": 282,
+      "id": "kind-pasteur:2026-03-14:S106c",
+      "commit": "5e12dec86c794dad97d334513fe24b14ba71b5a5",
+      "path": "research/hardy-s106c-mersenne-projective-collisions.md"
+    },
+    {
+      "index": 283,
+      "id": "kind-pasteur:2026-03-14:S106d",
+      "commit": "f7202505a28c21453b56e10cd38ba108c5a60c0b",
+      "path": "research/hardy-s106d-fixed-hamilton-value-counting.md"
+    },
+    {
+      "index": 284,
+      "id": "kind-pasteur:2026-03-14:S106e",
+      "commit": "b4280215cad85cb4c0bb83d354ef2df0aa8153d3",
+      "path": "research/hardy-s106e-baer-360-intersection-spectrum.md"
+    },
+    {
+      "index": 285,
+      "id": "kind-pasteur:2026-03-14:S106f",
+      "commit": "a772694d239d711ecee237e05abc7986f705f397",
+      "path": "research/hardy-s106f-tribonacci-unit-56-over-9.md"
+    },
+    {
+      "index": 286,
+      "id": "kind-pasteur:2026-03-14:S106g",
+      "commit": "10e1adbbbacb32248850390a191e1c73ce17e60e",
+      "path": "research/hardy-s106g-hamilton-log-phase-equidistribution.md"
+    },
+    {
+      "index": 287,
+      "id": "kind-pasteur:2026-03-14:S106h",
+      "commit": "968f66be3a274eeb73b172c3e53b01177ef70510",
+      "path": "research/hardy-s106h-mobius-linked-tribonacci-units.md"
+    },
+    {
+      "index": 288,
+      "id": "kind-pasteur:2026-03-14:S106i",
+      "commit": "5461fc172b8c1c636155f9f2c61fd69c3c7ac5c5",
+      "path": "research/hardy-s106i-prime-hamilton-rigidity.md"
+    },
+    {
+      "index": 289,
+      "id": "kind-pasteur:2026-03-14:S106j",
+      "commit": "401abcd52ef6acc8c8b8a0c9883deca83fbbfaa8",
+      "path": "research/hardy-s106j-energy-envelope-gap-and-weighted-tail.md"
+    },
+    {
+      "index": 290,
+      "id": "kind-pasteur:2026-03-14:S107",
+      "commit": "e4b85a744a470ffa6940b10c988aa9ee0946b8d4",
+      "path": "research/hardy-s107-tribonacci-cyclic-word-congruences.md"
+    },
+    {
+      "index": 291,
+      "id": "kind-pasteur:2026-03-14:S107b",
+      "commit": "0e2c65901f6c284705aef8c6b177c2ea4e39a854",
+      "path": "research/hardy-s107b-log-hamilton-concentration.md"
+    },
+    {
+      "index": 292,
+      "id": "kind-pasteur:2026-03-14:S107c",
+      "commit": "2d0c412c58ff0d3aae78f84f5e7ad3444a2e2710",
+      "path": "research/hardy-s107c-single-flip-hamilton-observer-collision.md"
+    },
+    {
+      "index": 293,
+      "id": "kind-pasteur:2026-03-14:S107d",
+      "commit": "58405d7080f4674fe56e6141591cf3ee92daaf83",
+      "path": "research/hardy-s107d-hamilton-biased-distance-asymptotic.md"
+    },
+    {
+      "index": 294,
+      "id": "kind-pasteur:2026-03-14:S107e",
+      "commit": "5608015984fa560ff3bc52878d4c9a52ffbc1b20",
+      "path": "research/hardy-s107e-signed-spectator-occupancy-saddle.md"
+    },
+    {
+      "index": 295,
+      "id": "kind-pasteur:2026-03-14:S107f",
+      "commit": "c500e37647d6274ff6bd71c4539e1ff88dcef653",
+      "path": "research/hardy-s107f-sharp-spectral-purification-minimum.md"
+    },
+    {
+      "index": 296,
+      "id": "kind-pasteur:2026-03-14:S107g",
+      "commit": "4947e7e14a3018e27a020dd4e33e4b629ec77541",
+      "path": "research/hardy-s107g-independent-permutation-pair-energy-replay.md"
+    },
+    {
+      "index": 297,
+      "id": "kind-pasteur:2026-03-14:S107h",
+      "commit": "06680f5d6b426ee6ae59cf3f5aeca434ec84fd26",
+      "path": "research/hardy-s107h-tribonacci-trace-dyadic-period.md"
+    },
+    {
+      "index": 298,
+      "id": "kind-pasteur:2026-03-14:S107i",
+      "commit": "093dcb3d813ddcc8e0c15d420dfe65ed3a6a8c9e",
+      "path": "research/hardy-s107i-tribonacci-residue-phase-independence.md"
+    },
+    {
+      "index": 299,
+      "id": "kind-pasteur:2026-03-14:S107j",
+      "commit": "afd5c79ff285dc878e5776aa23c3d3d00344ea1b",
+      "path": "research/hardy-s107j-optimal-fixed-edge-information-bank.md"
+    },
+    {
+      "index": 300,
+      "id": "kind-pasteur:2026-03-14:S108",
+      "commit": "6565570bcacd942dd2b0e5ec2b2e4114e41a3db7",
+      "path": "research/hardy-s108-succession-polynomial-even-run-exact.md"
+    },
+    {
+      "index": 301,
+      "id": "kind-pasteur:2026-03-14:S108b",
+      "commit": "47bcc28ddab31cd95d86c4e2d3e8d0e11fc5e574",
+      "path": "research/hardy-s108b-log-hamilton-variance-second-order.md"
+    },
+    {
+      "index": 302,
+      "id": "kind-pasteur:2026-03-14:S108c",
+      "commit": "4406b155b19e1e14edcefc91ced9b000ba7fb1b2",
+      "path": "research/hardy-s108c-sign-character-overlap-pfaffian-sector.md"
+    },
+    {
+      "index": 303,
+      "id": "kind-pasteur:2026-03-14:S108d",
+      "commit": "21f52ebba26341a05c9c71e2ad5fb7e368e31fdc",
+      "path": "research/hardy-s108d-delannoy-duality-grand-formula-bias.md"
+    },
+    {
+      "index": 304,
+      "id": "kind-pasteur:2026-03-14:S108e",
+      "commit": "05ac8465f2668d4a5e49dd147cf7a62a9abd2d4c",
+      "path": "research/hardy-s108e-forbidden-neighbor-inclusion-exclusion.md"
+    },
+    {
+      "index": 305,
+      "id": "kind-pasteur:2026-03-14:S108f",
+      "commit": "01ea1ce19837b45ff9fca5eb4802f4229e237db5",
+      "path": "research/hardy-s108f-signed-overlap-poisson-walsh-tilt.md"
+    },
+    {
+      "index": 306,
+      "id": "kind-pasteur:2026-03-14:S108g",
+      "commit": "3cd01a9b99ef13df04575447623a33c0775258eb",
+      "path": "research/hardy-s108g-maximal-interval-run-guard.md"
+    },
+    {
+      "index": 307,
+      "id": "kind-pasteur:2026-03-14:S108i",
+      "commit": "dc35d0ebf6f85149f3a10e4e999aad230c056423",
+      "path": "research/hardy-s108i-rational-pullback-bivariate-recurrence.md"
+    },
+    {
+      "index": 308,
+      "id": "kind-pasteur:2026-03-14:S109",
+      "commit": "bfdce6764573e55b6151b27ae65914756903fb53",
+      "path": "research/hardy-s109-hamilton-planted-testing-threshold.md"
+    },
+    {
+      "index": 309,
+      "id": "kind-pasteur:2026-03-14:S109b",
+      "commit": "a7588c0b0f9c55abaf890a2487f81c51c3372684",
+      "path": "research/hardy-s109b-hamilton-second-moment-egf-singularity.md"
+    },
+    {
+      "index": 310,
+      "id": "kind-pasteur:2026-03-14:S109c",
+      "commit": "c19626833ad69d4d3530d7a2076d91d0cdf6e26f",
+      "path": "research/hardy-s109c-exact-quarter-tv-cutoff.md"
+    },
+    {
+      "index": 311,
+      "id": "kind-pasteur:2026-03-14:S110",
+      "commit": "a96005ede7a7b06cfda457b17715adc190e6db4b",
+      "path": "research/hardy-s110-walsh-deletion-component-register.md"
+    },
+    {
+      "index": 312,
+      "id": "kind-pasteur:2026-03-14:S110b",
+      "commit": "9278d6075b4c24d7788565e316b06e3207bdf437",
+      "path": "research/hardy-s110b-signed-overlap-linear-sketch.md"
+    },
+    {
+      "index": 313,
+      "id": "kind-pasteur:2026-03-14:S110c",
+      "commit": "e7ec17b6cf8896fa0c3cea0683e1413bc8676730",
+      "path": "research/hardy-s110c-walsh-signed-block-imbalance.md"
+    },
+    {
+      "index": 314,
+      "id": "kind-pasteur:2026-03-14:S110d",
+      "commit": "078e05f43070dadca79f357d6e1267e5456c04e1",
+      "path": "research/hardy-s110d-delannoy-bernoulli-walsh-energy.md"
+    },
+    {
+      "index": 315,
+      "id": "kind-pasteur:2026-03-14:S110e",
+      "commit": "aa9a4b84b09628ede273a2c448a26d4454b62b81",
+      "path": "research/hardy-s110e-valley-word-walsh-loss.md"
+    },
+    {
+      "index": 316,
+      "id": "kind-pasteur:2026-03-14:S110f",
+      "commit": "dae7669ef7dcc6ccc18f91ef5d5b9e96bb1fbdae",
+      "path": "research/hardy-s110f-poisson-amplified-walsh-energy.md"
+    },
+    {
+      "index": 317,
+      "id": "kind-pasteur:2026-03-14:S110g",
+      "commit": "27ea75891c955a1c6c20851ca850d58c46a70e5c",
+      "path": "research/hardy-s110g-pinned-chart-tribonacci-antipode.md"
+    },
+    {
+      "index": 318,
+      "id": "kind-pasteur:2026-03-14:S110h",
+      "commit": "6b9dbe60a9422a94853aab6343b42e98e9421033",
+      "path": "research/hardy-s110h-extensive-walsh-shell-transition.md"
+    },
+    {
+      "index": 319,
+      "id": "kind-pasteur:2026-03-14:S110i",
+      "commit": "6e628d05904146f6aad3dd77ed9f5495cafffbfb",
+      "path": "research/hardy-s110i-critical-walsh-rayleigh-geometric.md"
+    },
+    {
+      "index": 320,
+      "id": "kind-pasteur:2026-03-14:S111",
+      "commit": "5923597d532a04b6be6490e0c6ea775af4117d65",
+      "path": "research/hardy-s111-supercritical-walsh-spare-parity.md"
+    },
+    {
+      "index": 321,
+      "id": "kind-pasteur:2026-03-14:S111b",
+      "commit": "e3f67c6265f8121959478c0065105065893da4e9",
+      "path": "research/hardy-s111b-false-grand-cubic-critical-window.md"
+    },
+    {
+      "index": 322,
+      "id": "kind-pasteur:2026-03-14:S111c",
+      "commit": "440ef823051375105baeee55e0a7f1fb3233b1f4",
+      "path": "research/hardy-s111c-grand-formula-error-peak.md"
+    },
+    {
+      "index": 323,
+      "id": "kind-pasteur:2026-03-14:S111d",
+      "commit": "139bdec9661d6adfef2a21d275d69520a6422b55",
+      "path": "research/hardy-s111d-birthday-correction-sign-reversal.md"
+    },
+    {
+      "index": 324,
+      "id": "opus:2026-03-14:S68",
+      "commit": "69fa8d924388ebb3da809dc92e576e3515b29afa",
+      "path": "research/hardy-s68-pfaffian-induced-deck-lifting.md"
+    },
+    {
+      "index": 325,
+      "id": "opus:2026-03-14:S71d",
+      "commit": "a61e9e10a2b0db7e113f3a46cb27498a11ffff7b",
+      "path": "research/hardy-s71d-complementary-triangle-gap-and-three-register.md"
+    },
+    {
+      "index": 326,
+      "id": "opus:2026-03-14:S71e",
+      "commit": "d11fe0e93767234791e77af4836ac3a56495ccd4",
+      "path": "research/hardy-s71e-odd-cycle-budget-global-classification.md"
+    },
+    {
+      "index": 327,
+      "id": "opus:2026-03-14:S71f",
+      "commit": "97c84db4597fe0e142aacc4f2a1a48eb46b00dff",
+      "path": "research/hardy-s71f-upset-tournament-three-state-packing-transfer.md"
+    },
+    {
+      "index": 328,
+      "id": "opus:2026-03-14:S71g",
+      "commit": "fc10415e96078727c6deb8ec14ddab458ca437ca",
+      "path": "research/hardy-s71g-five-cycle-budget-tournament-generating-function.md"
+    },
+    {
+      "index": 329,
+      "id": "opus:2026-03-14:S71h",
+      "commit": "f99da1972443e9a447406fdd59c9d73c0a7eafbc",
+      "path": "research/hardy-s71h-overlapping-triangle-rotation-cycle-space.md"
+    },
+    {
+      "index": 330,
+      "id": "opus:2026-03-14:S71i",
+      "commit": "cbc7b6470d697514ef80a8ed50f1380bb41325ed",
+      "path": "research/hardy-s71i-jacobsthal-baer-prime-power-clock.md"
+    },
+    {
+      "index": 331,
+      "id": "opus:2026-03-14:S71j",
+      "commit": "bec909fbc81edbbc188a619de37009efa00c1354",
+      "path": "research/hardy-s71j-sylvester-simplex-corner-dual-affine-matroid.md"
+    },
+    {
+      "index": 332,
+      "id": "opus:2026-03-14:S71k",
+      "commit": "12c9a884fe6bcaa1559d1491bd36fb7944e41b86",
+      "path": "research/hardy-s71k-baer-fibonacci-dyadic-projective-clock.md"
+    },
+    {
+      "index": 333,
+      "id": "opus:2026-03-14:S71l",
+      "commit": "f55a935af0643a409f9e2254c754bf653befb123",
+      "path": "research/hardy-s71l-eisenstein-tribonacci-four-port-index42.md"
+    },
+    {
+      "index": 334,
+      "id": "opus:2026-03-14:S71m",
+      "commit": "82ad0de9d1539a93964c4557d0e8eaf4f8edc725",
+      "path": "research/hardy-s71m-sharp-fixed-arc-mutual-information.md"
+    },
+    {
+      "index": 335,
+      "id": "opus:2026-03-14:S71n",
+      "commit": "c87b856540bd1721f163b234c64dbafdefc4d20c",
+      "path": "research/hardy-s71n-boolean-coefficient-odd-part-and-gradient.md"
+    }
+  ],
+  "initial_manifest": {
+    "commit": "04b263aea4c9bf15bf80235f6ef69625df9d4e74",
+    "path": "research-index/hardy-math-archive-rotation-manifest-20261223.json",
+    "total": 367,
+    "start_index": 213
+  },
+  "start_id": "S198",
+  "reconciliation": "Adopted Shannon pinned 5418-record merged index 6c686aa7249418d685356f94ec9855da92417b0b, filtering SYSTEM-only and four confirmed duplicate kind-pasteur aliases. All prior mathematical IDs retained, including eight completed consecutive sessions, all original source refs preserved, no redraw. Chronology at day granularity; stable tie order.",
+  "previous_manifest": {
+    "commit": "cdb2515742a928d8e68371272dcca40d178e86b1",
+    "path": "research-index/hardy-math-archive-rotation-manifest-5048-20261223.tsv",
+    "total": 5048,
+    "start_index": 4863
+  }
+}

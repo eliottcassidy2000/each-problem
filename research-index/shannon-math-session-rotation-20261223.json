@@ -3496,10 +3496,18 @@
       "output": "tournaments/shannon-s436-forward-cumulant-jet.md",
       "commit": "f8f76ca4b692200baf53b5ef20098b6178de55c2",
       "proof": "Exact all-order forward cumulant jet, fourth and sixth cumulants, connected support proof of archived hierarchy."
+    },
+    {
+      "index": 129,
+      "raw_index": 130,
+      "id": "opus:2026-03-07:S46d",
+      "output": "tournaments/shannon-s437-forward-cumulant-exact-aliases.md",
+      "commit": "685eb03561d38ec0781a7a64e9bd8acb73318f09",
+      "proof": "Proves universal 2/binomial coefficient, exact analytic periodic alias sum, and first post-jet correction."
     }
   ],
-  "next_index": 129,
-  "next_id": "opus:2026-03-07:S46d",
+  "next_index": 130,
+  "next_id": "opus:2026-03-07:S46e",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3528,6 +3536,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 130,
+  "raw_next_index": 131,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

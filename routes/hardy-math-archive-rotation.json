@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 401,
+  "next_index": 402,
   "completed": [
     {
       "index": 5227,
@@ -3535,6 +3535,13 @@
       "source_commit": "51bf4e9c6e498d653c472d5b32c903429fb80656",
       "commit": "ce0b9d83f51200e7bb76273cc6bbca51e9b5d146",
       "path": "tournaments/hardy-hamilton-triple-quotient-rooted-star-local-gluing.md"
+    },
+    {
+      "index": 401,
+      "id": "opus:2026-03-15:S71y",
+      "source_commit": "7f63d9e7c41ab2b396708649d203331983e22073",
+      "commit": "8124bee8cf74998ffad441011a4ae696678591e7",
+      "path": "tournaments/hardy-four-direction-staircase-minimal-ghost-and-path-probes.md"
     }
   ],
   "initial_manifest": {

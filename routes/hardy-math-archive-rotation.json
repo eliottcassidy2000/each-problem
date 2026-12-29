@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 351,
+  "next_index": 352,
   "completed": [
     {
       "index": 5227,
@@ -3231,6 +3231,12 @@
       "id": "S79",
       "commit": "6dd8d7e55272223bc9c464345654cf168e31e8bc",
       "path": "tournaments/hardy-transfer-0537-S79-kneser-optimal-coloring-tournament-quotient.md"
+    },
+    {
+      "index": 351,
+      "id": "S80",
+      "commit": "c24823a898745b35ca2be6c34dde7136ff148191",
+      "path": "tournaments/hardy-transfer-0538-S80-kneser-polynomial-smith-split.md"
     }
   ],
   "initial_manifest": {

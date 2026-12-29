@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2648,
-  "next_id": "mac-mini:2026-06-30:S43",
+  "next_index": 2649,
+  "next_id": "mac-mini:2026-06-30:S44",
   "completed": [
     {
       "index": 2283,
@@ -6444,6 +6444,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02647-skip-to-scaled-phase-window.md",
           "commit": "8d70fc7cce40d11339b3ced9a3686330b8c31095",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2648,
+      "id": "mac-mini:2026-06-30:S43",
+      "source": "b1d3070ef0158b8a99bbc669a8172583bb938a85",
+      "output": "lonely-runner/erdos-named-02648-mac-mini-s43-shifted-block-exact-phase-law.md",
+      "commit": "f8340121b44d33bae703af11ecd2a5f95c4a2020",
+      "proof": "Exact all-height shifted contiguous block maximum, unique marked peak for m≥2 and explicit upper-tail mass staircase; arbitrary spread primitive covering counterfamily attains 1/(n−1).",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/radial-band-filter/erdos-02648-shifted-block-marked-tail.md",
+          "commit": "116dc9c3eb8324c58f789fe6c8a85ef7eec6378e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02648-shifted-block-2m-plus-d.md",
+          "commit": "9da8ab94635b78288eb2277b796344b854a67c22",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02648-shifted-block-to-paired-residue-interval.md",
+          "commit": "07e37b3d95c5c0843d854171cac51be0e4d25a0e",
           "verified": true
         }
       ]

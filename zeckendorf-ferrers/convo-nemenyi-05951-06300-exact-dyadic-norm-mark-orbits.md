@@ -1,0 +1,15 @@
+# Exact all-dyadic orbit register for the golden shift
+
+The user-supplied corpus at lines 5951–6300 relates the Fibonacci shift A(x,y)=(x+y,x) to the three binary characters X,Y,XY, which cycle among the nonzero binary states. Extend the literal signed golden norm chart to every modulus 2^k.
+
+Let Q(x,y)=x²-xy-y²; Q(A(x,y))=-Q(x,y). A primitive dyadic vector means at least one coordinate odd (equivalently Q odd).
+
+**Theorem.** On primitive vectors mod 2^k, k>=2, every orbit of A has period 3·2^(k-1). It is classified exactly by the unordered pair {Q,-Q} mod 2^k together with one mod-four bit defined as follows. Apply the unique A^j, j in {0,1,2}, sending the parity to (1,0). Then mark b=(x+y mod4) in {1,3}. Every possible pair of an odd norm-sign class and a mark occurs exactly once as an orbit. At k=1 there is just one primitive orbit.
+
+Proof of period. A³=I+2A and A⁶=I+4(2A+I), both displayed deviation matrices invertible mod2. Squaring I+2^t B with t>=2 gives I+2^(t+1)(B+2^(t-1) B²), again with invertible displayed B. Multiplication by an odd power preserves that first valuation and invertibility by the binomial expansion. Hence for any nonzero integer s, A^(3s)-I is 2^(1+v2(s)) times an integral matrix invertible mod2; negative s follows by invertibility of A. A^m cannot fix primitive parity unless 3|m. Thus the smallest positive fixing exponent mod 2^k is 3·2^(k-1), simultaneously for all primitive vectors.
+
+The mark is invariant: the parity alignment is unique mod3, and whenever its exponent wraps around, one applies A³ to a vector with x odd,y even. The new sum is 5x+3y≡x+y mod4 since 4x+2y≡0. Q changes sign every shift. There are 3·2^(2k-2) primitive vectors and hence 2^(k-1) distinct orbits. The odd norm-sign classes number 2^(k-2), and each has two possible marks. Both marks occur at each odd norm value: mod4, for Q=1 use (1,0),(3,0), and for Q=3 use (3,2),(1,2); their marks are respectively 1 and 3. At later dyadic stages, a chosen vector can be lifted to either next norm digit by toggling y by 2^k, since derivative -x-2y is odd. This preserves the mark, proving existence for every norm and mark. Counting proves uniqueness of each orbit. The singular vector strata follow by extracting the highest common power of two, applying the theorem to the reduced primitive vector. Zero is fixed.
+
+This is an exact statement of what the three XOR signs discard: at the first lifted rung there is a new persistent mark, and at subsequent rungs the unordered signed norm plus that one mod4 bit is already complete. It is not enough to read only the norm or only the parity tetrahedron. For Fermat primality, the three quadratic character signs can similarly be a joint product without a single primitive factor, but the current orbit theorem concerns only the Fibonacci matrix, not the factorization of Fermat numbers.
+
+The arithmetic mechanism is reminiscent of the actual dyadic order of 2 at Fermat divisors: in both cases the first marked valuation controls lift depth, rather than numerical geometry implying a primality cutoff.

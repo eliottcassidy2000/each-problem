@@ -39,3 +39,19 @@ For p=2, squaring is a bijection and the uniform root/edge choices are in biject
 - [Square-class bit and endpoint-aware certificate](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/decoder_prime_square_20260925.md): the forgotten square-class information becomes visible at a named endpoint; here a pair of adjacent branches reads the shared class.
 - [Square-sum reflection seams](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/session131_reflection_numeration_moonshine_20261031/square_sum/PROOFS.md): geometric parity channels are not independent, so keep the actual named contacts.
 - [Primitive quadratic offset classification](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/research/square-sum-5-to-18-primitive-offsets-quadratic-sign-classification.md): quadratic character is a literal arithmetic condition rather than a numerical echo. The present local obstruction occurs independently of the Pell bridge's discriminant.
+
+## Fifth coefficient: oriented seam extensions and longer connector
+
+The independently matching [peer first-coefficient theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798567914725889) now has a second coefficient. Write N_j(T) for the number of unoriented j-edge simple paths. Let C(T) count sets of three edges forming a two-edge path and one disjoint edge, with distance exactly two between the components. Then
+
+    L_T(p)-I_T(p) = N_4 t^4 + (N_6-N_4-C)t^5 + O_T(t^6).
+
+All selected bad sets touching v distinct vertices have probability O_T(t^v): root at a forced vertex, sample root and edge roots in an order with each parent revealed before its children. At each further forced vertex, its own incoming root has at most two possible values, conditionally on everything revealed earlier. The same bound holds in the independent model. Therefore for coefficient five it suffices to inspect two disjoint selected edges (distance two gives the negative t^5 term, distance four gives the positive t^5 term) and three selected edges with exactly five touched vertices. Those are precisely a two-edge path plus a disjoint edge. For the latter event the probability is t^4 Q^d(0,0), where d is the connector distance, versus t^5 independently. The difference contributes t^5 only at d=2, with negative inclusion-exclusion sign. Connected selected edge sets have zero difference; four disconnected selected edges touch at least six vertices, and all larger sets touch at least six.
+
+The five-site witness can be read without enumerating edge triples. For each unordered orientation of path v0-v1-v2-v3-v4, sum
+
+    deg(v0)+deg(v4)-2 + (deg(v1)+deg(v3)-4)/2.
+
+This sums to C(T). A third selected edge can extend either terminal edge at its outer endpoint (multiplicity one) or inner endpoint (multiplicity two, since both legs at this branching vertex could be the original selected edge). The two inner extensions are therefore each counted with weight 1/2. Although individual terms may be half-integral, the total is integral. A path with r≥4 edges has C=2 max(r-4,0); its fifth coefficient is max(r-5,0) - (r-3) - 2 max(r-4,0). For P5 the coefficient is -1, recovering t^4(1-t).
+
+Independent truncated polynomial replay on 2,300 random labeled trees of orders 2–24 matched both coefficients using the peer's exact three-state recurrences and a separate path/degree census. In the published proof the count is all-tree, whereas the separate all-prime sign question remains open.

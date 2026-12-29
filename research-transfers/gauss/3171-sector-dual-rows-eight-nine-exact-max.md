@@ -1,0 +1,10 @@
+# Row8 and row9 exact maxima via a common-cell OR bank
+
+Source [S101](https://github.com/eliottcassidy2000/math/commit/a202b6d4ffdc231a41d57da777443cc0996c3ef1) proposes replacing roughly two billion rational operations by sector-union closed forms or caching. Use the single-cell histogram from transfer 3170, exact on 560 common cells at D=5045040. With fixed cell rows for each e, enumerate a shape by OR-ing the next positive e row into the current prefix mask (one byte per cell).
+
+Row8: all 11440 shapes (0 plus seven from 1..16), dual4 maximum 2633/7350, attained exactly by {0,1,...,7} and its doubled shape {0,2,...,14}. Next distinct value gap 811/14700. The first extremizer has histogram (1650792,1232088,858000,535392,408408,257400,102960) in D units. Integer dilation preserves the complete histogram by Haar measure invariance, explaining the second shape without making a uniqueness inference from dilation alone.
+
+Row9: all 6435 shapes (0 plus eight from1..15), dual3 maximum 26083/52920, unique on {0,1,...,8}; next gap 887/158760. Histogram (2099526,1120548,694980,473616,334620,231660,90090).
+Both improve the archived caps 2243/5880 and 1979/4004. The original source's all-six Lean build was later reported completed (S101b); this is a separate exact integer census and sharper numerical result, not a new Lean compilation.
+
+For replay build xs=sorted union of {jD/(7e):0<=j<=7e,1<=e<=16}; for each shape loop adjacent endpoints a,b; OR the six-bit masks for e using (7*e*(a+b)//(2D)) mod7, ignoring 0 sector. Compute M=6-bitcount(mask). Use numerator arrays from 3170. Total weights integer, so exact max and second distinct max via comparisons of numerator alone. Independent JS prefix OR recursion reproduced every value. No unresolved-shape coverage outside specified k/spread is asserted.

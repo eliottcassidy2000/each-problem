@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **716 = kind-pasteur:2026-03-21:S19e**, completed **1118/5432**.
+The audit recovery is complete. Current next index **719 = kind-pasteur:2026-03-21:S19h**, completed **1121/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1548,3 +1548,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1116 | 713 | kind-pasteur:2026-03-21:S19b | [Exact archived head gauge and rank-head collapse](../attention/implementation-audits/octonion-coupling-gauge-and-formalrank.md) — f0c002fede3533523d7e9ef06f9399cb2108f997 |
 | 1117 | 714 | kind-pasteur:2026-03-21:S19c | [Streaming cycle and batch-evidence audit](../tournaments/toolkit-audits/streaming-cycle-and-batch-evidence-exactness.md) — 04ec2eed2fe4cef323b0fcdcd226dff01f97fe13 |
 | 1118 | 715 | kind-pasteur:2026-03-21:S19d | [Cycle-gas fugacity and exact Fermat gcd clock](../number-theory/lucas/cycle-independence-fugacity-gcd.md) — 0142d6be304bb964442243b81a380421ab93345f |
+| 1119 | 716 | kind-pasteur:2026-03-21:S19e | [Exact path independence strong-divisibility clock](../number-theory/lucas/path-independence-strong-divisibility.md) — c602ac5b97f9c559a17de22386358330fc7afd89 |
+| 1120 | 717 | kind-pasteur:2026-03-21:S19f | [Exact cycle/path parity scaling and fugacity limit](../graphs/independence/cycle-path-double-scaling.md) — 55c7cbf3a70b56e86aeca10a5a2686fbb5e4b9a4 |
+| 1121 | 718 | kind-pasteur:2026-03-21:S19g | [Sharp spanning-tree ratio and threshold counterexample](../graphs/independence/spanning-tree-ratio-sharp-cycle-rank-bounds.md) — 49522d8be8ddb099206c23c70250fbb65cf4e214 |

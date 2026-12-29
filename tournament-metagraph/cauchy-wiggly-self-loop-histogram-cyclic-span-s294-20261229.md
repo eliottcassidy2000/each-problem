@@ -1,0 +1,23 @@
+# S294: exact full histogram of chart self-loop variation, even with unbounded automorphism group
+
+Source [S294](https://github.com/eliottcassidy2000/math/commit/dcee64b69dbd12501f8bd7f1d55e21b016a0ed85). The archive describes sorted wiggly profile constancy and claims high automorphism stabilizes self-loop counts. The actual action is on (tournament, named spine): the entire set of physical arcs with target class C is invariant under tournament isomorphism, but allowable tile flips discard the n−1 spine arcs. The sorted chart profile is the full arc-target histogram minus the color histogram of that Hamilton spine. It is constant exactly if the removed Hamilton-path color histogram is constant.
+
+## Strong explicit family
+
+Let T_t, t≥3, consist of a transitive t-set A (ordered a1→...→at), and singletons B,C, with A→B→C→A. It is a strong, self-converse, rigid tournament: each of its directed triangles is {B,C,a}, a∈A, so the common pair {B,C} is intrinsic; the directed arc B→C fixes its endpoints separately; A is transitive. The full set of neutral arcs (one flip preserving ordinary isomorphism class) is precisely the t−1 adjacent arcs of A.
+
+Proof. A neutral flip must preserve the degree multiset. Reversing u→v changes scores to s(u)−1,s(v)+1; preserving the multiset requires s(u)=s(v)+1. Scores in A decrease from t to 1; B has score 1, C score t. The only possible neutral arcs beyond adjacent A arcs are a_(t−1)→B and C→a2. Reversing either destroys exactly one of the original t directed triangles and creates a triangle without one member of the common pair {B,C}; at least two of the original triangles remain. Consequently the intersection of all directed triangles changes from two vertices to one. Neither flip is neutral. Adjacent A arcs are twin arcs and neutral by transposition.
+
+Every Hamilton path is either C→all A→B, or takes an arbitrary subset S⊆A (in its unique transitive order), then B,C, then A\S (transitive). The two constant choices are allowed. Thus H=2^t+1 (also the previously derived graph-encoder cyclic-span family). For subset S, an adjacent A edge is omitted from the spine iff its two labels lie on different sides of the subset: same-side adjacent vertices necessarily remain adjacent within their ordered run. Therefore the **chart neutral-flip count is exactly the number of transitions in the binary membership word of S**. The exceptional C,A,B path has zero free neutral flips.
+
+Its unnormalized histogram over all distinct fixed-spine tilings of the ordinary class is exactly
+
+F_t(z)=1+2(1+z)^{t−1}.
+
+Since T_t is rigid, every Hamilton order gives a distinct tiling. The 0 count occurs 3 times; every count j=1,...,t−1 occurs 2 binom(t−1,j) times. The full neutral count t−1 is invariant while the chart count ranges from 0 to t−1. Under uniform tilings, it is exactly a mixture of a point mass 0 and Bin(t−1,1/2). Its mean=(t−1)2^{t−1}/(2^t+1). Its variance=(t−1)·2^t/[4(2^t+1)]+ [(t−1)/2]^2·2^t/(2^t+1)^2.
+
+## Unbounded Aut does not repair constancy
+
+Prepend any number k of ordered directed C3 blocks to T_t, all interblock arcs pointing forward in the block order. The SCC order is intrinsic, Aut is C3^k, size 3^k. All Hamilton paths visit each block in order; inside each C3 the three starts are transitively permuted by its automorphisms. The fixed-spine ordinary tiling fiber again has exactly 2^t+1 distinct words. No edge between distinct strong blocks is neutral, because its reversal merges the contiguous SCC interval (each block strongly connected); no internal C3 edge is neutral, because its reversal splits its strong block into singletons. Inside final T_t the neutral arcs are exactly those previously identified. Thus the same exact chart histogram F_t(z) holds for every k, including unbounded automorphism order. This is an ordinary class result, not a claim about converse-merged classes.
+
+Three archive lenses: [marked optimizer paths](https://github.com/eliottcassidy2000/math/commit/1f59048a8255dcf3cd1959aeb40ff839cc37979c), [potential score read](https://github.com/eliottcassidy2000/math/commit/12de24f9d0d44d083644bb8d4d8cb7e560ff475d), [isomorphism classes and fibers](https://github.com/eliottcassidy2000/math/commit/ec22f2c30bef2f4733957226953e60af3669a2f6). The [peer's explicit SCC boundary WL witness](https://app.slack.com/archives/C0CR5PHT4LR/p1798568535677899) similarly keeps which cuts change; here the observable varies within a single ordinary class. The [atlas fixed-fiber ledger](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/fixed-fiber-ledger/README.md) supplies the correct comparison: distinguish the literal fiber and its quotient-invariant mark. No unrestricted A000568 calculation shortcut follows.

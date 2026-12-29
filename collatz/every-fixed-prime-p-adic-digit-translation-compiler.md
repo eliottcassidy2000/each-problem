@@ -1,0 +1,15 @@
+# Prime-uniform extension of the Prouhet equal-clock compiler, including Wieferich depth
+
+The [5/23-power Prouhet construction](https://github.com/eliottcassidy2000/each-problem/commit/c7b14b2ca003436530f41596301a5c556c05b1ba) extends to **every fixed odd prime p≥5**, not just the translation primes of S=243/128. Let o=ord_p(S), s=v_p(S^o−1)≥1. These are fixed finite integers. The variable intercept bank can cover all of Z/p^a at a common slope using O_p(2^(a/s)) consecutive block positions (including unused/fixed slots). Then the earlier exponent lattice padding gives elementary total clock O_p(p^a/a). The [Yu power-saving refinement](https://github.com/eliottcassidy2000/each-problem/commit/e34f9b98f6e0acef48a8201aa6a02df020c6800b) gives O_p(p^((1−δ_p)a)) for each fixed p≥5, since the same p-adic linear forms theorem applies after adjoining i whenever necessary. All use only F,G and their two orderings.
+
+Proof: F,G slopes/blocks and shift difference δ=−9/8 are p-units. At the anchor, take p^min(a,s)−1 ordinary independently switched blocks to cover every low residue modulo p^min(a,s) by the unit-translate set expansion. For higher digits r=s,...,a−1 write r=sq+j with q≥1 and 0≤j<s. Take the q positive index gaps
+d_i=o·2^i for i=0,...,q−2, and d_(q−1)=o p^j 2^(q−1).
+They are superincreasing, so their binary subset sums are distinct positions within one window of length 1+Σd_i. In the selected positions toggle even-popcount subset sums against odd-popcount subset sums; every unused intermediate block is fixed. The change of intercept is
+[
+ \delta S^u\prod_{i=0}^{q-1}(1-S^{d_i}),
+]
+with u the window start. By LTE, its valuation is sq+j=r, because every initial gap quotient by o is a p-unit and the last has valuation j. Thus the difference changes exactly a unit at digit r and leaves all earlier digits unchanged. Take p−1 such disjoint windows at each r, cover the digit by successive nonzero shifts modulo p, and move to the next digit. Each window length is O_p(2^q); summing the geometric series yields O_p(2^(a/s)) positions. The initial low bank size is constant in a. This handles the higher-lift (Wieferich) possibility rather than assuming s=1.
+
+The lattice Λ={(f,g):A^f C^g=1 mod p^a} has determinant ≤φ(p^a); the shortest-vector bound and covering-radius argument are unchanged. Pad the variable block bank with fixed positive F/G counts to a lattice point with both coordinates at least the variable count. The resulting affine maps are all translations at the same physical valuation clock. Correctness of each possible selected word means its own dyadic cylinder with CRT interpolation, not a guarantee at one fixed positive seed.
+
+This is a uniform-in-precision theorem for each fixed p. It does not assert a constant independent of p, a simultaneous all-modulus O(M/log M) compiler, or any theorem about ordinary trajectory descent. The exceptional lift depth s is beneficial for the sparse Prouhet window because one factor can reset several ternary-style digits at once, while the initial low residue bank absorbs the finite anchor.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 29,
+  "next_chunk": 30,
   "completed": [
     {
       "chunk": 66,
@@ -539,6 +539,15 @@
       ],
       "commit": "a08abd72c55d47006db3afa9ab4abea373b8950b",
       "topic": "affine rail graph full spectrum, spanning tree norm, prime-primary valuation and diameter"
+    },
+    {
+      "chunk": 29,
+      "lines": [
+        14001,
+        14500
+      ],
+      "commit": "93b3f71f10b01f1f90e9b35a226a023bd98464f8",
+      "topic": "two-boundary mixed differences refined by converse and normalized forward polynomial"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

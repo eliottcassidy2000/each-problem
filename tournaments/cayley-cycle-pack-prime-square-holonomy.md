@@ -1,0 +1,21 @@
+# First prime-power correction to abelian Cayley odd-cycle packing
+
+Let G be a finite abelian p-group for p odd and D a forward difference set, as in the [universal mod-p law](https://github.com/eliottcassidy2000/proven-conjectures/commit/4f4e210347691c90c81d26fcc199f87c48d8e523). The coefficient of z^j in I counts packs with j directed simple odd cycles. For H<=G let I_H count actual packs fixed by translation by H. If there are s index-p subgroups, then
+```
+I = sum_{[G:H]=p} I_H - (s-1) I_G  (mod p²).
+```
+Indeed each orbit of size at least p² contributes zero. Each such pack with orbit size p is counted just once by the subgroup sum, and a globally fixed pack is counted s times. The classification below makes each of the subgroup terms a literal weighted packing on only p quotient labels.
+
+**Quotient rule.** Choose disjoint directed simple cycles of odd length l on G/H, including loops. For an ordered representative (x_0,...,x_(l-1)) of a quotient cycle, choose independently a named step d_i in D lifting x_(i+1)-x_i. Set sigma=sum_i d_i in H and o=ord(sigma), using ord(0)=1. This quotient cycle has weight z^(|H|/o); for loops use only a nonzero step d in H. Sum over choices for each quotient cycle modulo cyclic rotation (or fix one distinguished starting quotient label per cycle). Multiply weights of the selected quotient cycles and add over all quotient packs. The result is I_H, *over the integers*.
+
+To see the bijection, take one actual cycle C in an H-orbit of cycles in a fixed pack. Its stabilizer K acts by rotations and freely on its vertices, hence is cyclic. Two vertices of C in the same H-coset are translates by h in H; their two cycles then intersect, so h belongs to K. Consequently C/K visits distinct quotient labels. The successor map commutes with translations by K, so its ordered step list repeats after one quotient traversal. Starting at a named vertex, one traversal moves it by sigma; this generates K and the actual cycle length is l ord(sigma). Since |H| is odd, the parity condition is exactly l odd. Conversely, freely translating the lifted step list around the cosets produces disjoint components, with |H|/o cycles; changing the lift of the starting point does not change the orbit. Different cycle orbits have disjoint quotient supports, since a common H-coset would put them in the same H-orbit. Thus the stabilizer and the fugacity are both retained.
+
+## The correction is not universal even on C9
+
+With H=3C9, only I_H is needed mod 9. Each quotient loop has one possible named step of order 3 and weight z. The two oriented quotient 3-cycles select three steps all in the same nonzero residue class mod 3. If w is their total number of assignments and h the number whose sums are zero mod 9, then
+```
+I_H = (1+z)^3 + (w-h)z + h z³.
+```
+For D={1,2,3,4}, (w,h)=(9,3), giving 1+3z²+4z³ mod 9; for D={1,3,4,7}, (w,h)=(27,9), giving 1+3z+3z²+z³. An independent unrestricted labeled cycle DP gives full coefficient lists (1,837,354,22) and (1,885,273,37). Checking all sixteen possible forward difference sets gives the first residue polynomial twelve times and the second four times. The difference is a literal quotient carry (the order of the total step), not a different cyclic group or a different count of order-p steps.
+
+Three archive lenses: [positive measure versus actual witness](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L18074-L18080) distinguishes when a scalar suffices from a need for a real carrier; [decoy source and residue tooth](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L46557-L46563) keeps the quotient label and its physical lift together; [old-cycle boundary audit](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L66847-L66853) is a caution against confusing a projected cycle with a proven lift. The [even-tournament stride enumerator](https://github.com/eliottcassidy2000/each-problem/commit/97a18a62ed1adbfd1221fbe95fec8d711fa97db1) similarly weights a literal wrap rather than using the unmarked cycle count alone. No unrestricted Hamilton spectrum consequence is claimed.

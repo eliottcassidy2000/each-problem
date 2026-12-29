@@ -1,0 +1,16 @@
+# Cyclotomic digit-sum divisibility of tournament ascents
+
+Source: [S35](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-081-from-kind-pasteur-2026-03-07-kind-pasteur-s35-deletion-con.md). The previously open mod-9 statement was already proved in [THM-085](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/01-canon/theorems/THM-085-f-omega-mod9-universal.md). The following all-prime and exact valuation statements extend that argument.
+
+For an n-tournament define F_T(x)=sum over permutations of x raised to the number of forward consecutive edges. Let p be an odd prime, zeta a primitive pth root, pi=1-zeta, and s_p(j) the digit sum in base p. Let M=max_{1<=j<=n}s_p(j). Then
+```
+v_pi(F_T(zeta)) >= n-M,
+v_pi(F_T(zeta)) is even (unless F_T(zeta)=0).
+```
+In particular for p=3, F_T(zeta) is a unit times an integer divisible by 3^ceil((n-M)/2). At **n=p^k-1**, valuation is exactly n-k(p-1), independent of T, and F_T(zeta)/n! is congruent to 1 modulo pi in the local ring. At p=3, n=8 every tournament has valuation exactly four, so 27 is NOT universally forced at order eight.
+
+Proof: expand every consecutive-edge factor as 1+(x-1) times the indicator of a forward edge. A selected set of n-j arcs must be a disjoint union of directed paths covering all n vertices with singleton paths allowed. The permutations containing those arcs consecutively are exactly the j! permutations of the j blocks. Thus
+F_T(x)=sum_{j=1}^n A_j j! (x-1)^(n-j), where A_j counts unordered directed path covers with j paths, and A_n=1.
+Legendre's formula gives v_pi(j!)=(p-1)v_p(j!)=j-s_p(j); the individual term has valuation at least n-s_p(j). Reversing a permutation gives F_T(zeta)=zeta^(n-1) conjugate(F_T(zeta)). If F_T is nonzero and pi^v times a local unit, conjugation induces identity on the residue field and conjugate(pi)/pi=-zeta^-1, so reducing the divided equality gives 1=(-1)^v in F_p. At n=p^k-1 the unique maximum digit sum is at j=n: the term n! is alone at minimal valuation. This proves exactness and the congruence. For p=3, 2 is invertible mod3, so multiplying F by a suitable power of zeta makes it real, hence a rational integer. Since v_pi(3)=2 the stated divisibility follows. At n=6 M=3 and parity gives four; at n=7 M=3; at n>=8 n-M>=4 (digit sum increases by at most one per increment, and at n=8 M=4). At n=8 p=3,k=2 exact four. More generally the prime-power-minus-one rungs force exactly the ordinary factorial valuation, not merely a lower estimate.
+
+The path-cover block expansion is a deletion-contraction-compatible exact integer register; it requires no uniformity on arc orientations and no assumptions about a conjecture. It does not prove Chan–Pak Hamilton-count surjectivity. Compare the [ternary pole tower](https://github.com/eliottcassidy2000/math/blob/ad1a1c123151c859661ce74c129a3d1297832558/05-knowledge/results/nim39_fraction_dynamics_20261210/TERNARY-POLE-RETURN.md): there the full p-part of the factorial measures automorphism capacity; here it measures a cyclotomic valuation with a uniquely minimal block term. The digit bound is an arithmetic constraint, not an orbit-count identity.

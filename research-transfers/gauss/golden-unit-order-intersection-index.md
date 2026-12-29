@@ -1,0 +1,10 @@
+# Unit-generated closure of quadratic order intersections
+
+Extends Hardy's https://github.com/eliottcassidy2000/each-problem/commit/256fbeee0db22b0e1b3de4c4f260477c78e93b2f and Lagrange's https://github.com/eliottcassidy2000/each-problem/commit/f3cef1f82ff70e247c72b059820b92d0b3829fec, together with Heraclitus's conductor clock. Let η>1 fundamental norm−1 unit, f_1=conductor of Z[η], U_j=(η^j−(−η^−1)^j)/(η+η^−1). At odd indices k,l let g=gcd(k,l), L=lcm(k,l), so f_j=f_1 U_j. The actual generated order of both is O_(f_g); their intersection is O_(f_1 U_k U_l/U_g), not generally a unit-generated order on the same odd clock. The least norm−1 unit in their intersection is η^L, since belonging to each unit-generated order is equivalent to the index being divisible by k and l. In particular the unit-generated suborder of their intersection has conductor f_L.
+
+The finite additive index (intersection : Z[η^L]) is exactly
+C(k,l)=U_L U_g/(U_k U_l)
+=η^[g(a−1)(b−1)] · (1+η^(−2L))(1+η^(−2g))/[(1+η^(−2k))(1+η^(−2l))],
+where a=k/g,b=l/g. This follows immediately from the odd-index Binet formula and strong divisibility. If one index divides the other, C=1 exactly; otherwise a,b are distinct coprime odds≥3 and the exponent is ≥8g (minimum at 3,5). The last factor stays between (1+η^-2)^(-2) and (1+η^-2)^2, uniformly in indices. Hence closure costs log C = g(a−1)(b−1) log η+O_η(1), an exponential square-interface penalty, not a mere equality of fields.
+
+A sharper positivity check: for a,b≥3, η^-2g≥? We have (1+η^-2k)(1+η^-2l)≤(1+η^-6g)^2 and η≥φ (minimal fundamental norm−1 unit with positive integral trace), so writing x=η^-2g≤φ^-2<1/2, (1+x³)^2≤1+x since 2x²+x⁵≤1 for x≤1/2. Thus numerator≥1+x≥denominator, and C≥η^[g(a−1)(b−1)] strictly. In the golden case k=3,l=5, conductors2,5 intersect at10 while η^15 generates conductor610; index61, close to φ^8. The point is the exact joint operation missing in a field-only observer. This is an elementary quadratic-order deduction, not a Lucas-prime or automorphism tower theorem.

@@ -3840,10 +3840,18 @@
       "output": "research/shannon/S479-carousel-two-killer-deletion-histogram-20261229.md",
       "commit": "21b71214872689734585023c4d92cfd3784acb27",
       "proof": "Exact 0,1,2-killer histogram of all strong induced carousel cards; TT integral inclusion."
+    },
+    {
+      "index": 172,
+      "raw_index": 173,
+      "id": "opus:2026-03-09:S51n",
+      "output": "research/shannon/S480-integral-all-small-bad-indicator-realizability-20261229.md",
+      "commit": "e702fd565e465be900b96a20fbb0a5fe0b37b0b9",
+      "proof": "Four strong founders plus transitive inflation realize every <=3 marked bad set for n>=6 integrally."
     }
   ],
-  "next_index": 172,
-  "next_id": "opus:2026-03-09:S51n",
+  "next_index": 173,
+  "next_id": "opus:2026-03-09:S51o",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3872,6 +3880,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 173,
+  "raw_next_index": 174,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

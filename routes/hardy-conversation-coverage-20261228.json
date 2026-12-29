@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 17,
+  "next_chunk": 18,
   "completed": [
     {
       "chunk": 66,
@@ -431,6 +431,15 @@
       ],
       "commit": "d4876fb174f4f430b466049b3ca508aab5aed9fd",
       "topic": "Petersen 2000-tree product fails S4-equivariance and integral critical group split, equal 91 unmarked orbits"
+    },
+    {
+      "chunk": 17,
+      "lines": [
+        8001,
+        8500
+      ],
+      "commit": "002e3d88ef757fc87730cfbcf03029ef671d8e57",
+      "topic": "canonical AGL1(5) round-robin factorization of six-Sylow Petersen geometry, rotor distance-type syndromes"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -1,0 +1,17 @@
+# S472: a local contact criterion for joint harmonic-lift independence
+
+Source [S51f](https://github.com/eliottcassidy2000/math/commit/f46f2bc678c8df8c78ee258a1c65eb70e86a4e1a) observed that harmonic deletion lifts vanish in C1/B1 for a parent with H1=0. This is automatic: a harmonic cocycle on a card, viewed under the Euclidean edge pairing, is a cycle, and zero-extension keeps its divergence zero. If H1(parent)=0 then all such cycles lie in B1. The relevant ambient space is the actual cycle space.
+
+A local TT contact criterion gives sufficient joint independence for three deleted cards. Work with antisymmetric functions z_v on ordered edges, zero whenever an endpoint is v. Harmonicity means zero divergence and zero triangle sum on every transitive triple not containing v. No parent H1 assumption is needed for this sufficient version. It does not prove the global bound of three bad vertices.
+
+**Theorem.** If every outside pair x,y has at least two of its three marked triples axy,bxy,cxy transitive, then the three zero-extended harmonic spaces are jointly independent.
+
+Suppose z_a+z_b+z_c=0. For a transitive axy, apply the TT boundary to the relation: z_b,z_c annihilate it since neither deletion mark occurs in the triangle. Hence z_a(x,y)=0. At least two such TTs force two of the three functions zero on xy, and the relation forces the third too. Thus all are supported on edges involving another mark. On an edge between two marks only the third function can be nonzero, so the relation forces all those coefficients zero. For outside x, zero divergence at x and the relation on each mark-x edge imply a common scalar f_x with
+ z_a(b,x)=f_x, z_a(c,x)=−f_x,
+ z_b(c,x)=f_x, z_b(a,x)=−f_x,
+ z_c(a,x)=f_x, z_c(b,x)=−f_x.
+Divergence at b gives Σ_x f_x=0. If f is nonzero over R, select x,y with f_x nonzero and f_y≠f_x. For distinct marks u,v, z_v on edges u-x and u-y differs by ±(f_x−f_y), while z_v(x,y)=0. Thus every triple uxy for u=a,b,c must be cyclic to avoid violating the TT equation on a card deleting a different mark. This contradicts the stated outside-pair contact hypothesis. Therefore f=0 and the relation is trivial.
+
+Even without the hypothesis, the exact general relation constraints are useful: each outside pair whose marked triple is TT forces that specific marked lift's value to zero, and at most one cyclic marked triple means all three lift values vanish on that pair. A dependence therefore has nonzero outside-edge support only where at least TWO marked triples are cyclic. This is a named physical obstruction, not a quotient dimension argument. Pairwise independence when parent H1=0 is unconditional: a vector belonging to two of these harmonic spaces annihilates TT triples not using both marks; it also annihilates those using both since its incident edges vanish. Hence it is parent harmonic and must be zero.
+
+Three archive lenses: [hidden cycle lift](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05), [Rédei telescoping](https://github.com/eliottcassidy2000/math/commit/43e4ca54032283f98fd55a9fe700c9dea7312b9e), [relative acyclicity](https://github.com/eliottcassidy2000/math/commit/de30198be2b3ac17ceece4bfbeb184b717db6753). The sufficient outside-contact version is explicitly distinct from a universal three-line independence theorem and the previous [vertex-link port](https://github.com/eliottcassidy2000/each-problem/commit/c5330968981c2cd5bbf2b9c9d36546f77ab4f4a9).

@@ -2190,7 +2190,19 @@
         "signed-square hinge and mod12/24 units",
         "mod9 cubic projection"
       ]
+    },
+    {
+      "id": "T33.2",
+      "commit": "dfd3da2b0dba719130401d0f559e1cfbddcbd9c5",
+      "topics": [
+        "Chan–Pak multiplicative atoms",
+        "Mac Lane pentagon and switching",
+        "root gluing A-type discriminants",
+        "Moore 57 marking",
+        "square-sum forest repair",
+        "matching polynomial and root averages"
+      ]
     }
   ],
-  "next": "T33.2"
+  "next": "T18.2"
 }

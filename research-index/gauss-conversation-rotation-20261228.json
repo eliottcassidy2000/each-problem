@@ -2118,7 +2118,20 @@
         "level-11 missing sieve direction",
         "Euler powers and golden ratio"
       ]
+    },
+    {
+      "id": "T16.1",
+      "commit": "b4ebd8693194a9b4b9722c31921d06747aa6a9ab",
+      "topics": [
+        "signed octal rails",
+        "four-class converse plane",
+        "Mersenne coalescence",
+        "27 entry and 3-adic mark",
+        "dyadic first-descent cylinder",
+        "exact ascent density exponent",
+        "conditional prefix laws"
+      ]
     }
   ],
-  "next": "T16.1"
+  "next": "T35.3"
 }

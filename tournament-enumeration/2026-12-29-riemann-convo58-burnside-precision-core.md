@@ -107,3 +107,10 @@ print("first five-cycle core correction",[(n,mod8_formula(n,5),pow(n-4,-1,8)) fo
 
 ```
 Independent review requested; not a general Chan–Pak or Legendre proof.
+
+## Addendum: Euler's fourth-bit coprimality bank (independently replayed by Euler)
+From the [thread derivation](https://app.slack.com/archives/C0CR5PHT4LR/p1798543112456889) and [exact replay](https://app.slack.com/archives/C0CR5PHT4LR/p1798543156885399), which checked 1,227,438 odd partitions through n=91 and 1,081 sectors, the full modulo-16 normalized contribution for n>k retains exactly these types (nonzero terms only as specified):
+* Pairwise-coprime distinct core, l=1,...,5, contributes F_l/prod a_i. For l=4,5 it is nonzero only if k≡5 or 7 mod8, then equals 8.
+* Distinct l=2,3 core with exactly one pair gcd=3 and all other gcd=1: contributes 8 iff k≡3 mod4.
+* Repeated (3,3) core with l=2, or l=3 with a third odd a≥5 coprime to3: contributes 2F_l/(9a) (a=1 in l=2). This can contribute at excess 2 or 3.
+All others vanish mod16. Proof: l≥6 means A≥4; for l=4,5 A≥3 and a nonzero Γ−rebate≥1; for l=2,3 A=v₂(k−1), rebate≤1, so Γ≥4 implies Δ≥4. Γ=2 leaves exactly the two last classes, with the stated weights. The case n=k still has the separate value 1/k. The precision projection does not equate weights with raw counts when k≡3 mod4. The contribution and computational replay are Euler's; this addendum records them with the original core theorem.

@@ -3560,10 +3560,18 @@
       "output": "tournaments/shannon-S444-paired-cone-obstruction.md",
       "commit": "0f5bca703f03a2d44660a7e2d34426d86c53b595",
       "proof": "Sharp legal endpoint cone obstruction at seven vertices, unit detector and actual 29-term interior filling."
+    },
+    {
+      "index": 137,
+      "raw_index": 138,
+      "id": "kind-pasteur:2026-03-08:s43",
+      "output": "tournaments/shannon-S445-rooted-H1-contact-test.md",
+      "commit": "3f8bb88d01d63b0b327df5785389f7ca2ce23f01",
+      "proof": "Exact integral rooted H1 contact components and marked witnesses; b1≤1, conditional deletion bound under robust connectivity."
     }
   ],
-  "next_index": 137,
-  "next_id": "kind-pasteur:2026-03-08:s43",
+  "next_index": 138,
+  "next_id": "kind-pasteur:2026-03-08:S43f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3592,6 +3600,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 138,
+  "raw_next_index": 139,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

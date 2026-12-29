@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 391,
+  "next_index": 392,
   "completed": [
     {
       "index": 5227,
@@ -3471,6 +3471,12 @@
       "id": "kind-pasteur:2026-03-15:S116h5",
       "commit": "c5be319984e10e89b0dc2dab752b338637910e09",
       "path": "research/dynamics/hardy-transfer-577-finite-prime-box-packing.md"
+    },
+    {
+      "index": 391,
+      "id": "S116h6",
+      "commit": "204779437620ef674df58b803de52931e17321b8",
+      "path": "arithmetic-tensor-geometry/hardy-math-lap-578-s116h6-commas-gcd-smith.md"
     }
   ],
   "initial_manifest": {

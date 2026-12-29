@@ -4,7 +4,7 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2596,
+  "next_index": 2597,
   "next_id": "mac-mini:2026-06-29:S17",
   "completed": [
     {
@@ -4982,6 +4982,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s16-AP-clearance-to-Farey-tents.md",
           "commit": "110bc2916b67f7ba2d223b82ae5638f8627a1602",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2596,
+      "id": "mac-mini:2026-06-29:S17",
+      "source": "abe75417c85f503fb5bbcb0ddc6f5031d86e5c74",
+      "output": "lonely-runner/erdos-named-02596-mac-mini-s17-macroscopic-farey-deletion-dilogarithm.md",
+      "commit": "3c5ba9a2152ac868a87f8969fc02d1782f30e0cb",
+      "proof": "Exact macroscopic Farey deletion law through half order, Basel reservoir minus dilogarithmic loss; Bernoulli interpolation with concentration and 8100 independent interval checks",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/local-update-global-read/erdos-mac-s17-dilogarithmic-terminal-reservoir.md",
+          "commit": "767fc8763b60712ce445e41150ec818bbe4bd4b1",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "2/erdos-mac-s17-half-prefix-dilogarithm.md",
+          "commit": "8abb067c0093abe0aa761ea156671b8232d7e8d6",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s17-Euler-density-to-physical-terminal-reservoir.md",
+          "commit": "35c509e781f25dfbf3fad4a3a9d6094ac9e649a9",
           "verified": true
         }
       ]

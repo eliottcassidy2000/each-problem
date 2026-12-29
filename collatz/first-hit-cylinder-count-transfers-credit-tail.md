@@ -1,0 +1,17 @@
+# Transfer the early Collatz credit tail by counting first-hit cylinders
+
+Use the [Bellman credit of Gauss](https://github.com/eliottcassidy2000/each-problem/commit/a52c87afa930b887e3cf22108fd1feb7d6bdd511), with odd accelerated exponents k_i=v_2(3u_i+1), scores S_j=7j-4 sum_{i<=j}k_i, and first passage τ_b to score at least b. The [physical arithmetic-cylinder lower bound](https://github.com/eliottcassidy2000/each-problem/commit/db2feb8a106241e3954f530bcca21cda31fade94) shows that any pointwise logarithmic credit would need slope at least three. The following measures early hitting at much smaller thresholds; it is not a pointwise upper bound.
+
+For b tending to infinity with b<=0.479 log_2 X, sample positive odd u<=X in any fixed odd-modulus residue class. Then
+```
+P_X(τ_b<=ceil(4b/3)) = (1+o(1)) P_Haar(τ_b<infinity).
+```
+Here the right event is for independent geometric exponents, not an actual infinite trajectory in the sample. A first-hit count rather than the full residue bank enables this relative estimate.
+
+Every first-hit word at depth j has total exponent K<=floor((7j-b)/4), and occupies one residue modulo 2^(K+1). The first-hit cylinders are disjoint, even across depths. In the fixed odd-modulus class, counting each cylinder by CRT has normalized error O(1/X) with a constant depending only on the modulus. The number of possible words at depth j is at most binom(floor((7j-b)/4),j), by summing the numbers of positive compositions over K (zero if the upper argument is too small). With p=16/25, each binomial is at most p^(-j)(1-p)^(-(3j-b)/4), since its binomial probability is at most 1. Summing the geometric bound up to ceil(4b/3) gives O(2^(c b)) with c=-(4/3)log_2(16/25)-(3/4)log_2(9/25)<1.965. Thus the absolute transfer error is O(2^(c b)/X).
+
+As in Gauss's note, write y=exp(θ)>1 for the positive-drift Cramér tilt, so y^7-2y^4+1=0. Under that tilt k is geometric with continuation parameter (1/2)y^(-4), hence the mean score per step is 7-4/(1-(1/2)y^(-4))>3/4. A Chernoff bound under the tilted law gives P_θ(τ_b>ceil(4b/3))<=P_θ(S_ceil(4b/3)<b)<=exp(-c_0 b) for an absolute c_0>0. At a finite first passage the overshoot is at most 2; the change of measure on each first-hit word is y^(-S_τ). Therefore infinite Haar passage probability lies between y^(-b-2) and y^(-b), and omitting its late hits costs only O(y^(-b) exp(-c_0 b)). The finite-sample transfer error is o(y^(-b)) because log_2 y<0.12 and 0.479*(1.965+0.12)<1.
+
+Numeric inequalities can be checked entirely by integer powers: y is between 108628/100000 and 108629/100000 by polynomial signs; 18*108628^4>25*100000^4 certifies the drift, 108629^25<8*100000^25 certifies log_2 y<0.12, and 25^1250<16^800*9^450*2^1179 certifies c<1.965. All five comparisons were checked exactly.
+
+Three historical analogues: [the right clock restores lost measure](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L11171-L11178), [threefold versus sixfold Singer orbits](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L35036-L35043) separate admissible representatives from the full bank, and [actual decorrelated residual profiles](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L52891-L52898) motivates charging only feasible marked contexts. No Collatz convergence or late physical hitting bound follows.

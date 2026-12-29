@@ -1,0 +1,12 @@
+# Random-clock cutoff: exact early-mass law
+S90dv math@9407feef168ce45890aca2657ed4bfeb3803a105 (metadata-only snapshot; fresh extension of the clock theme).
+
+Let P_n be the nonlazy tournament flip chain on isomorphism classes and N=binom(n,2), t_n=(3/8)N log n. The established cutoff and wedge proof are at  b08919dd171854768bd7efb15d597af6d425d0dd. Let K_n be a nonnegative integer random time independent of the chain. Suppose for every fixed c>0, P(|K_n−t_n|<=cN)->0, and P(K_n<t_n)->p. Then worst-start TV of the mixture E[P_n^{K_n}] tends to p. In fact the transitive start attains this limit.
+
+Proof: convexity and monotonicity of TV under the Markov kernel bound the mixture by P(K_n<t_n+cN)+sup_x ||P_n^{ceil(t_n+cN)}(x,.)−pi||. The first term tends to p and the second tends to zero as c->infinity after n->infinity.
+
+The lower bound requires an event COMMON TO ALL EARLY TIMES, not merely individual TV limits. Let L be the number of directed triangles, stationary mean mu=binom(n,3)/4. Starting transitive, its mean is mu−Delta(k), where Delta(k)=mu(1−4/N)^k. For k<=t_n−cN we have Delta(k)>=Delta( floor(t_n−cN))=:D_c. Use the same event L<=mu−D_c/2 for every such k. The exact wedge variance bound O(n^3+n^4 u+n^6 k u^2/N^2) for u=(1−4/N)^k gives Var(L)/Delta(k)^2<=O(e^(−8c))+o(1) uniformly for 0<=k<=t_n−cN. Indeed u decreases in k, the first two ratios grow with k, and k/N^2=O(log n/N). The stationary variance is O(n^3), so the stationary probability of the event is O(e^(−8c)). By Chebyshev the early conditional probability is 1−O(e^(−8c))−o(1); late times can only increase the mixture's event mass. Thus liminf TV>=p−O(e^(−8c)), and c->infinity closes.
+
+Example: the memoryless (geometric) wait time with mean t_n has K_n/t_n converging to Exp(1), giving p=1−e^(−1) rather than mixing at the mean. More generally mean a*t_n has TV tending to 1−exp(−1/a). By contrast independent clocks with mean t_n+c_n N, variance o(c_n^2 N^2) and c_n->+infinity mix; the ordinary Poissonizing clock has O(sqrt(N log n)) standard deviation, much smaller than the cutoff window. The clock law itself is a real additional resource, not an eigenvalue or a prime-chain identification.
+
+This is exact for an independent random clock whose transition-width mass vanishes, not the uncomputed fixed-c cutoff profile. It parallels the former prefix-renewal timing law and the peer's marked denominator return: a marginal mean can conceal a persistent early-arrival mass.

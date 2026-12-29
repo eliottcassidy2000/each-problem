@@ -1,0 +1,21 @@
+# S273b: the fixed-Hamiltonian chart is a dual cycle register, not the cycle lattice itself
+
+Transfer 1321, index 1057. [Pinned S273b](https://github.com/eliottcassidy2000/math/commit/4ffc7c04b1bb6503caaf8c5a9869b12c6a92567c) correctly fixes the terminology of a free-tile flip, but identifies base-path arcs with cut space and raw chord coordinates with cycle space. These are not literally those subspaces. Here is the exact transport, including its physical cost.
+
+Let E=F₂^{E(K_n)}, ∂:E→F₂^n the endpoint incidence, Z=ker∂ the binary cycle space, B=im∂^T the cut space. Fix the spanning path P=1−2−...−n. Let T0 be the edge coordinate subspace on P and C0 that on non-path chords.
+```
+E=T0⊕Z,     E=C0⊕B.
+```
+Proof: ∂ restricted to T0 is an isomorphism onto the even-coordinate-sum lattice (solve uniquely along the path). Therefore every vector has a unique tree component removing its boundary. On cuts, restriction to the path is an isomorphism: given desired changes on all path edges, choose vertex potentials successively along the path, unique up to constant. Thus every edge vector differs from a unique chord-supported vector by a cut. In particular the fixed-path tournament orientation chart is a complete set of representatives of vertex-switching equivalence, for all n, not only odd n. Each free coordinate is one physical tile flip, and each tile is indeed a perfect matching of the free cube.
+
+For each chord f=(i,j), i<j,j−i≥2, its fundamental cycle γ_f=f+path(i,j) is a basis element of Z. The quotient E/B and Z pair perfectly by the edge dot product; a chord-only vector x and γ_f pair to x_f. This is independent of the odd/even orthogonality issue, because B=Z^⊥. Thus the chart is an exact **dual cycle register**. The raw single chord f is not a cycle: it changes the endpoint boundary. The corresponding fundamental-cycle update changes d+1 physical edges, d=j−i.
+
+## Exact transport tariff
+
+For x∈C0 define its path correction p(x) uniquely by ∂p(x)=∂x. Then γ(x)=x+p(x)∈Z is the cycle lift; the two supports are disjoint, so physical Hamming cost is |x|+|p(x)|. If z=∂x, the tree edge (k,k+1) belongs to p(x) iff Σ_{i≤k} z_i=1, by summing boundary over the prefix. This is the exact prefix-parity scar written on the fixed spine.
+
+For n≥4 the graph of all nonconsecutive chords is connected: vertex1 joins 3,...,n, and vertex2 joins4, so all vertices lie in one component. Hence ∂ restricted to C0 surjects onto even coordinate sum (the incidence image of a connected graph). Since ∂ on T0 is bijective onto this image, p:C0→T0 is surjective. For uniform x each of the 2^(n−1) possible scars has exactly 2^[binom(n−1,2)−(n−1)] preimages. In particular |p(x)|∼Bin(n−1,1/2), and the expected extra physical cost of using the literal cycle lift rather than one free-word edit is (n−1)/2. For n=3 there is only chord13, whose scar is both path edges or neither; the surjectivity failure is exact.
+
+This distinction matters for the archive's geometric terminology: a tile is one chord coordinate, not a physical fundamental-cycle reversal. A cycle-space interpretation requires the explicit lift and pays a path correction. Conversely the fixed-Hamiltonian-path orientation slice represents switching classes via tree gauge, not ordinary isomorphism classes. All of these identifications exist at every order. The orthogonal decomposition E=B⊕Z can fail in even n; the two chosen coordinate complements above remain valid regardless.
+
+Three roots: [binary cut-cycle chart](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md), [rooted boundary localization](https://github.com/eliottcassidy2000/math/commit/dbaa4af3c8b823cda9ec7ab194d9b4a28e6374f8), [exterior-power ladder](https://github.com/eliottcassidy2000/math/commit/91a7b804c5b215f83884921d024b1a82e0b2c342). The [all-degree integral Hodge seam](https://github.com/eliottcassidy2000/proven-conjectures/commit/3533f1a092405cf2541fb65b1ac67f4b81ec2b97) distinguishes canonical orthogonal lattice decompositions from these tree-dependent chosen splittings. The [S273 observation frame theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/d6987b7be64d32b5e21e454a83a8e418aa5fbcbe) similarly distinguishes raw physical flips and Hamilton-marked sampling.

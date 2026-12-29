@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2620,
-  "next_id": "klein:2026-06-30:S42",
+  "next_index": 2621,
+  "next_id": "klein:2026-06-30:S43",
   "completed": [
     {
       "index": 2283,
@@ -5654,6 +5654,34 @@
           "repo": "translations",
           "path": "research/erdos-02619-nominal-to-physical-rung-crt.md",
           "commit": "250b60325dab321a66b8cac7f2d6ed1742655782",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2620,
+      "id": "klein:2026-06-30:S42",
+      "source": "64a7b56e8420186da42ddc754d385e9015e8c640",
+      "output": "lonely-runner/erdos-named-02620-klein-s42-last-hole-all-height-reduction.md",
+      "commit": "60f397eedb9d8a96517780483d212ef24be2bab1",
+      "proof": "All-height last-core-hole reduction to x=O(n²),y=O(n³); exact all-height branch closure n5–30 except unique n8 pair (7,24), M=4/29.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/guarded-computation/erdos-02620-last-hole-height-finitization.md",
+          "commit": "5eb1f9de02b3bd28a90d62e63720f0b647691be7",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02620-last-hole-8-14-boundary.md",
+          "commit": "923ed7a7d3967cdd69b54074a659029fed094095",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02620-clearance-aperture-to-exact-finite-mask.md",
+          "commit": "98e34d2d4c2e7d09326964c006757ad4a9172fc0",
           "verified": true
         }
       ]

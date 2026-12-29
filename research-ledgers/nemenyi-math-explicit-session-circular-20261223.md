@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **905 = opus:2026-03-22:S175**, completed **1307/5432**.
+The audit recovery is complete. Current next index **908 = opus:2026-03-22:S178**, completed **1310/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1740,3 +1740,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1305 | 902 | opus:2026-03-22:S172 | [Exact scalar rate-distortion at order five](../tournament-hamilton-paths/nemenyi-transfer-1305-s172.md) — fcca5f01170242ea242437a7ca078ef86106712c |
 | 1306 | 903 | opus:2026-03-22:S173 | [Falling-factorial truncation counts colors, not packing cardinality](../tournament-hamilton-paths/nemenyi-transfer-1306-s173.md) — 747a9300ade3406d49d283b452c59d6e12cad2d4 |
 | 1307 | 904 | opus:2026-03-22:S174 | [A finite zero-free angular wedge and extensive noncritical susceptibility](../tournament-hamilton-paths/nemenyi-transfer-1307-s174.md) — 78e3075c020d6034f0369e7cc5b3efa341ec08e2 |
+| 1308 | 905 | opus:2026-03-22:S175 | [Joint two-edge score-neutrality and corrected relaxation constant](../tournament-metagraph/nemenyi-transfer-1308-s175.md) — f27fff0142513240a7becd06334c5d9083016a89 |
+| 1309 | 906 | opus:2026-03-22:S176 | [Exact Pfaffian digital register of the skew sign matrix](../tournament-metagraph/nemenyi-transfer-1309-s176.md) — 7c4e9d6d73bc7d24a801c162fad6726562bb1b48 |
+| 1310 | 907 | opus:2026-03-22:S177 | [Exact denominator of generalized fractional-binomial coefficients](../number-theory/nemenyi-transfer-1310-s177.md) — 25623faa3be319d5da58a0bd8196d975f438047a |

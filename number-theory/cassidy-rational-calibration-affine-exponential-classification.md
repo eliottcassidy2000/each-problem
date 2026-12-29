@@ -1,6 +1,6 @@
 # Exact addition and exponentiation rule for the rational Cassidy calibration
 
-This concerns the rational half-angle calibration C=atan(1147/1366)/228, not the literal tournament unit built from the archive's rho. Put z=(1366+1147i)/(1366-1147i), so L1=456iC is a logarithm of z and L2=iπ is a logarithm of -1. The number z is not a root of unity: the roots of unity in Q(i) are ±1, ±i, and its positive rational slope is neither zero nor one. Thus L1,L2 are rationally independent (exponentiate any integral combination) and hence algebraically linearly independent by [Baker II](https://doi.org/10.1112/S0025579300004020); see also [the primary continuation](https://doi.org/10.1112/S0025579300003843).
+This concerns the rational half-angle calibration C=atan(1147/1366)/228, not the literal tournament unit built from the archive's rho. Put z=(1366+1147i)/(1366-1147i), so L1=456iC is a logarithm of z and L2=iπ is a logarithm of -1. The number z is not a root of unity: the roots of unity in Q(i) are ±1, ±i, and its positive rational slope is neither zero nor one. Thus L1,L2 are rationally independent (exponentiate any integral combination) and hence algebraically linearly independent by [Baker II](https://doi.org/10.1112/S0025579300008068); see also [the primary continuation](https://doi.org/10.1112/S0025579300003843).
 
 For algebraic coefficients a,b,c (possibly complex), write Y=aC+bπ+c. Then:
 

@@ -1,0 +1,7 @@
+# Marked module count for the excess-two hexagon layer
+
+For k>=5 and a prescribed triple M={x,x+1,x+2} in C_(2k+1), exactly binom(k-2,2) single-hexagon excess-two reversals make M a module. Thus the number of (board, proper nonsingleton module) incidences is (2k+1) binom(k-2,2); this does not count nonprime boards without multiplicity.
+
+Translate to x=0, put p=k+1 and q=k+2. The [dense disjoint module decoder](https://github.com/eliottcassidy2000/each-problem/commit/48e53c3e4c63163c6c571c54a634ad5bde459487) gives exactly two possible forced paths: p,0,2,q (middle untouched), or p,0,1,2,q. The second spends charge 2n-2 (lengths k,1,1,k); both remaining steps must be k, but their intervening vertex from q is 1, already used.
+
+For the first path the remaining three lengths a,b,c from q to p sum to 2k by winding two. The first new vertex q+a avoids the forced sites and untouched 1 exactly when a<=k-2, and lies in [k+3,2k]. The second new vertex p-c similarly requires c<=k-2 and lies in [3,k]. They do not meet. The remaining constraint 1<=b<=k is a+c>=k (the other inequality is automatic). Thus k-a,k-c>=2 with sum <=k, giving binom(k-2,2) ordered choices. Each gives a distinct reversal board with the required module. This complements the [excess-one primeness theorem](https://app.slack.com/archives/C0CR5PHT4LR/p1798579953463369); it does not classify longer winding-two cycles or overlapping reversals.

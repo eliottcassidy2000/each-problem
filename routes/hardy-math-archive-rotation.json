@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 397,
+  "next_index": 398,
   "completed": [
     {
       "index": 5227,
@@ -3508,6 +3508,12 @@
       "id": "S116i4",
       "path": "tournaments/hardy-math-lap-583-s116i4-fano-norm-code.md",
       "commit": "0db5580ce367b1b7318b00f42637f0bc907f3349"
+    },
+    {
+      "index": 397,
+      "id": "S116i5",
+      "path": "arithmetic-geometry/hardy-math-lap-584-s116i5-cayley-two-input-precision-prime-square-gap.md",
+      "commit": "c4d4c018cb068504a1fc7d45db5fbfb9c9cf75ae"
     }
   ],
   "initial_manifest": {

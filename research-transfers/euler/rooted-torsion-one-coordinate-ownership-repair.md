@@ -1,0 +1,7 @@
+# One marked torsion coordinate restores the ownership read
+
+Let A=Z/m, H=A[n] (order g=gcd(n,m)), L=nI−J on the nonroot coordinates of the pinned complete graph, and K=ker L. Replace the [torsion-only state](https://github.com/eliottcassidy2000/each-problem/commit/dbb5d92a1bf3bfbdece00a6860ee2b2df8ebbc62) by the uniform difference state on U=K⊕H e_a for any nonroot a. Since L(t e_a)=−t·1 for t∈H, the sum is direct and in fact U=L^−1(H·1), independent of a. The common output Lx recovers the added label; its zero sector is the original K.
+
+For an edge set F with a rooted component containing some nonroot site, potentials invisible on F vanish on rooted components and have values x_i on rootless components, say of sizes s_i. At that zero nonroot site the Laplacian value is −Σs_i x_i. Subtract from the other equations to see that membership in U is equivalent to n x_i=0 individually: if they all lie in H, their weighted sum is automatically in H. Thus the invisible kernel has order g^u for u rootless components, independently of their sizes. For connected F-complement its invisible kernel is zero, so the Schmidt rank is |K|g/g^u by the cited coset decomposition.
+
+For the 15-site repair this gives entropy gap log₂ g at both 3 and 5, despite the zero sector itself seeing no gap. Only one cyclic label of order g was added, not a duplicate graph. This restores the ownership count in n-torsion units; it is not a restoration of the full log₂m gap at precisions with g<m or at primes not dividing n.

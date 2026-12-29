@@ -4,7 +4,7 @@ On the ordinary two five-rail model give the pentagonal step-1 rail positive int
  a=b and 5a²+4w² is a square
  characterize integral spectrum, since the square root has the parity of a.
 
-All positive rational ratios w/a satisfying the square condition are parametrized by u>sqrt(5) rational, w/a=(u-5/u)/4, sqrt(5a²+4w²)/a=(u+5/u)/2. Clear denominators to obtain integer weights. The ordinary Petersen a=w=1 is u=5; other explicit solutions include a=3,w=2 (root 7) and a=5,w=11 (root 23). The latter two follow directly by the square test.
+All positive rational ratios w/a satisfying the square condition are parametrized by u>sqrt(5) rational, w/a=(u-5/u)/4, sqrt(5a²+4w²)/a=(u+5/u)/2. Clear denominators to obtain integer weights. The ordinary Petersen a=w=1 is u=5; other explicit solutions include a=3,w=1 (root 7) and a=3,w=11 (root 23). The latter two follow directly by the square test.
 
 For primitive gcd(a,w)=1, the integral parameterization has two families, from factoring (x+2w)(x-2w)=5a²:
 * a=uv with u,v positive odd, gcd(u,v)=1, 5∤v, w=|5u²-v²|/4.

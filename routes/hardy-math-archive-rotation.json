@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 376,
+  "next_index": 377,
   "completed": [
     {
       "index": 5227,
@@ -3381,6 +3381,12 @@
       "id": "kind-pasteur:2026-03-15:S116e2",
       "commit": "39cfb89115d6b0d96b443da5536e7a53dfec90de",
       "path": "research/geometry/hardy-s116e2-curvature-polygon-deficit-threshold.md"
+    },
+    {
+      "index": 376,
+      "id": "kind-pasteur:2026-03-15:S116f",
+      "commit": "7df7890529cf1f088c7fd49a4bff2537a90786cc",
+      "path": "research/number-theory/hardy-s116f-cayley-rotation-local-orbit-and-dyadic-seam.md"
     }
   ],
   "initial_manifest": {

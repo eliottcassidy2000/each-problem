@@ -1,0 +1,28 @@
+# Transfer 580 · the formal Cayley group loses every nonlinear Frobenius lift at the second rung
+
+Source session kind-pasteur S116i (2026-03-15), [pinned formal-group calculation](https://github.com/eliottcassidy2000/math/commit/2f699e6aa4edad06df3a8ecc2302dc5b737a7dc6). The rational Cayley isomorphism and [p]-series are sound; several interpretation claims need correction. This note determines actual endomorphism and automorphism reduction maps of the small integral formal-group charts, not an ordinary finite-group automorphism tower.
+
+## Audit and integral model
+F_h(x,y)=(x+y)/(1+xy) maps by u=x/(1−x) to F_2(u,v)=u+v+2uv. Indeed 1+2u=(1+x)/(1−x)=Q(x), and Q(F_h)=Q(x)Q(y). The identity is integral (or follows over Q and then coefficientwise). The ordinary multiplicative formal group F_1 always has height one, including p=2 where [2](u)=u². F_h has height infinity at p=2 because [2](x)=0 mod 2; hence the two are NOT isomorphic there. For odd p, 2u is an invertible coordinate and the multiplicative height-one identification is correct. F_h is odd under simultaneous negation, not separately odd; its expansion is supported only on |i−j|=1, with signs alternating by smaller exponent. Neither an odd logarithm nor infinite height is unique to this formal group, and height infinity is not a proof of Rédei's Hamilton parity theorem. The unique root of X²−X−1 mod5 is 3; Q at 1/3=2 mod5 gives 2 mod5, consistent with the residue of 7 but not distinguishing 7 from all other equal residues. φ is algebraic, not a third transcendental.
+
+## Full integral additive straightening at the bad prime
+More generally take λ in pZ_p; F_λ(u,v)=u+v+λuv. For λ≠0 the normalized logarithm and exponential are
+    L_λ(u)=Σ_(n≥1) (−1)^(n−1) λ^(n−1)u^n/n,
+    E_λ(w)=Σ_(n≥1) λ^(n−1)w^n/n!.
+For λ=0 use identities. Both have integral p-adic coefficients because v_p(n),v_p(n!)≤n−1, and inverse identities hold over Q_p hence integrally. Thus every F_λ with p|λ is isomorphic to the ADDITIVE formal group over Z_p, at every finite coefficient rung too. For the original F_h at p=2 this coordinate is L(x)=atanh x. In characteristic two its reduction is x/(1+x²); equivalently in u=x/(1−x), L_2(u)=u+u² and E_2(w)=Σ_(j≥0) w^(2^j), because v_2(2^(n−1)/n!)=s_2(n)−1. This is a literal recursive dyadic register, not an analogy with the generic prime-height classification.
+
+## Exact endomorphisms at every rung
+Let A_k=Z/p^k, k≥1. A formal endomorphism of the additive group is f(z)=Σ_(n≥1)c_n z^n such that f(x+y)=f(x)+f(y) as formal series. Comparing monomials independently requires binom(n,i)c_n=0 in A_k for every 0<i<n. If n is not a p-power, (1+x)^n mod p has at least one nonzero internal coefficient (expand by base-p digits), so c_n=0. If n=p^j, j≥1, all internal coefficients vanish mod p but binom(p^j,p^(j−1)) has valuation exactly one: factor p^j/p^(j−1) times binom(p^j−1,p^(j−1)−1), a p-unit by the digit expansion. Thus
+    f(z)=a z + p^(k−1) Σ_(j≥1) b_j z^(p^j),
+    a∈A_k, b_j∈F_p arbitrary.
+This describes every endomorphism of F_λ after conjugating by L_λ,E_λ. The automorphisms are precisely those with a∈A_k^×. For degree-D jets (formal identities modulo terms of total degree>D), count p^(k+floor(log_p D)) endomorphisms and p^(k−1)(p−1) p^floor(log_p D) automorphisms, and every jet extends. These assertions concern formal coefficients; polynomial functions on the finite ring can have additional collisions.
+
+Under reduction A_(k+1)→A_k, every higher-power coefficient disappears. Therefore the image consists exactly of scalar maps in the additive coordinate. Every nonlinear special-fiber additive endomorphism, including Frobenius x↦x^p, fails to lift even to p². At every later rung the nonlinear p-power terms exist anew in the final digit, but none survive reduction from the next rung. The compatible inverse limit is just Z_p acting by scalar multiplication in L_λ; the automorphism subgroup is Z_p^×. In the original dyadic hyperbolic chart, this means that among all special-fiber power series only zero and identity are reductions of next-rung endomorphisms. A finite-level formal Frobenius cannot be treated as a compatible p-adic computation.
+
+Independent exact replay of the binomial valuation criterion for p=2,3,5,7,11,13,17, k=1,...,5 and n=2,...,256: 8,925 rows, every minimum truncated valuation as predicted. All group and reduction assertions follow algebraically, not just from this finite bank.
+
+## Connections
+- The [archived Cayley calculation](https://github.com/eliottcassidy2000/math/commit/2f699e6aa4edad06df3a8ecc2302dc5b737a7dc6) supplies the three coordinate laws, but loses the integral bad-prime distinction.
+- [Pascal boundary leaf-section](https://github.com/eliottcassidy2000/math/commit/e13c4223c944e5a7c8c9e542522393d0ea2d20d9) distinguishes actual carry constraints from counter-only flows. Here the internal binomial coefficient has precisely one unit of p-adic cost at a power index.
+- [The half-characteristic polynomial law](https://github.com/eliottcassidy2000/math/commit/6ac1e7b6523714434e3665b0301f80580f79d087) separates reduction to a small algebraic chart from actual marked Jordan structure, just as the special-fiber endomorphism ring need not lift.
+The recent [grafted-cycle parity bank](https://github.com/eliottcassidy2000/each-problem/commit/a81b24200166cd7d3b78106e77a9016ac84c5b93) likewise recovers a finite formal register without asserting that it persists at all scales. A next question is whether a named nondivisible Smith norm line can be represented by the last-digit ideal of an actual finite group tower, rather than only by a formal-group coefficient model. No general Collatz convergence, group-tower halting equivalence, or Hardy discrepancy result follows.

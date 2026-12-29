@@ -1571,9 +1571,20 @@
       "path": "research/shannon/C072-square-endpoint-Mersenne-Fermat-duality-20261229.md",
       "finding": "Exact square endpoint divisor test; Mersenne/Fermat parity synchronization, odd-base prime pair test.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 24,
+      "range": [
+        8983,
+        9406
+      ],
+      "commit": "222c7928c9b3fd06770156edf2efb3dd7ce3904f",
+      "path": "research/shannon/C024-converse-equivariant-Walsh-matching-coupling-20261229.md",
+      "finding": "Converse-paired Walsh matching with canonical orthostochastic marginals and exact block rounding.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 24
+  "next_chunk": 80
 }

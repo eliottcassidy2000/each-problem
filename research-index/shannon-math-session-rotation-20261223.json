@@ -3672,10 +3672,18 @@
       "output": "tournament-path-homology/shannon-s458-star-elimination-dependence.md",
       "commit": "4a7d3a1830e221e000ff04707b71d7e49a6b7aba",
       "proof": "Explicit strong seven-site star-row dependence over F2; corrected universal rank-drop formula."
+    },
+    {
+      "index": 151,
+      "raw_index": 152,
+      "id": "opus:2026-03-08:S51",
+      "output": "matrix-enumeration/shannon-s459-kary-burnside-support-audit.md",
+      "commit": "8545b297d89ca9548a5d593de93ba1ad319c4b33",
+      "proof": "Matrix Burnside rare-support asymptotic and rigorous high-precision normalization interval checks."
     }
   ],
-  "next_index": 151,
-  "next_id": "opus:2026-03-08:S51",
+  "next_index": 152,
+  "next_id": "kind-pasteur:2026-03-09:s43f",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3704,6 +3712,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 152,
+  "raw_next_index": 153,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

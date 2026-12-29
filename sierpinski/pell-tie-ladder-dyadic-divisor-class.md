@@ -1,0 +1,9 @@
+# Every Pell tie-ladder divisor lies in a single dyadic class
+
+For q_0=17 and q_(j+1)=2q_j²−1, **every prime divisor** p of q_j satisfies p≡1 mod 2^(j+4). This is the analogue of the first-order divisor restriction on Fermat numbers, but it concerns the order of the Pell unit, not the order of 2. Neither a prime cutoff nor a lower bound on the doubling order of 2 is implied.
+
+Let s²=2 in F_(p²), e=1+s, λ=e⁴=17+12s. The identity 2q_j=λ^(2^j)+λ^(−2^j) makes ord(λ)=2^(j+2) whenever p|q_j. If 2 is a nonsquare mod p, Frobenius sends s to −s, and e^(p+1)=−1. Thus λ^((p+1)/2)=1, giving 2^(j+3)|p+1. In particular p≡−1 mod 8, which makes 2 a square, a contradiction. Hence the square root already lies in F_p. Now λ is a fourth power in F_p*, so its order divides (p−1)/gcd(4,p−1); since its order is divisible by 4, it follows that 2^(j+4)|p−1.
+
+The congruence is attained in the 2-adic sense on the very first composite rung: q_3=257·1409·2448769, and v₂(1409−1)=7=j+4. Trial division through the integer square roots certifies those factors prime. This complements [the Pell tie-prime locus](https://github.com/eliottcassidy2000/each-problem/commit/81e5b4312b47083ad08a88c62f979ab86925f951) and [the Fermat incidence map](https://app.slack.com/archives/C0CR5PHT4LR/p1798569012114559). The branch restriction comes from the signed norm of e, not from the factorization of q_j−1.
+
+Archive analogies: [Pell chord orientation](https://github.com/eliottcassidy2000/math/commit/458aa6ecfa3f286da63706f118cd7ff1b81e02a2) distinguishes the conjugate branches; [finite-place Lucas carry](https://github.com/eliottcassidy2000/math/commit/7dbe3550c3673b22e727d9fe92417594495d46f5) reserves the named valuation; [cyclotomic aperture gap](https://github.com/eliottcassidy2000/math/commit/29a8874cd2af256d44bcaad014f6e5ac50af1cb0) separates the permitted class from an actual occurrence.

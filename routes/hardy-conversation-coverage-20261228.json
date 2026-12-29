@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 35,
+  "next_chunk": 36,
   "completed": [
     {
       "chunk": 66,
@@ -593,6 +593,15 @@
       ],
       "commit": "6aaefcccd13034c2b6727043a8dac82e36fde73f",
       "topic": "triality repair minimum stabilizers and sharp Hamming distance to the Fano-flag carrier"
+    },
+    {
+      "chunk": 35,
+      "lines": [
+        17001,
+        17500
+      ],
+      "commit": "db8411168e4d52f113c62a650bca91f26b2a12b3",
+      "topic": "universal 27 cylinder sharp-word address-cost lower bound and exact finite trie cover thresholds"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

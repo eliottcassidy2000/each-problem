@@ -1,0 +1,29 @@
+# S17: the oracle's actual regret has a precise loss model and a switching price
+
+Source [kind-pasteur S17](https://github.com/eliottcassidy2000/math/commit/45c906494153c34e440aae67b91118469fb9d949) uses eight causal point predictors, exponential weights updated by normalized squared error, the rounded weighted-average point prediction, and a general-purpose compressor on residuals. It advertises O(log K) regret in bits and automatic convergence to the best expert for each region. Those are distinct mathematical claims. The following gives the exact scoped guarantees and obstruction.
+
+## The unrounded normalized squared-loss bound
+
+Normalize outcomes y_t and expert point predictions x_{it} into [0,1]. With prior uniform among K experts, weights w_{it} proportional to exp(-eta times the expert's previous cumulative squared loss), and unrounded prediction x_t=sum_i w_{it}x_{it}, define l(y,x)=(y-x)^2. If 0<eta<=1/2, then exp(-eta(y-x)^2) is concave in x on [0,1]: its second derivative is exp(-eta(y-x)^2)*(4eta^2(y-x)^2-2eta)<=0. Jensen gives exp(-eta l(y,x_t))>=sum_i w_it exp(-eta l(y,x_it)). Multiplying the successive normalizing factors telescopes and proves
+```
+sum_t l(y_t,x_t) <= min_i sum_t l(y_t,x_it) + (ln K)/eta.
+```
+No stochastic independence or fixed expert predictors is assumed; they may be arbitrary shared causal functions of the realized prefix. This is a squared error bound in normalized loss units/nats divided by eta, **not a bound in compressed bits**. The source's update matches this loss but its learning-rate bank also includes eta=1. For eta>1/2, concavity of the point-average exponential-loss inequality fails in a neighborhood of the opposite endpoint (e.g. y=0,x near 1), so this proof cannot be applied at that rate. This is not an assertion that every sequence fails for eta=1.
+
+The source rounds to a byte before emitting the residual. Let x'_t be the normalized rounded value. Then |x'_t-x_t|<=1/510 and hence l(y_t,x'_t)-l(y_t,x_t)<=1/255+1/(4*255^2). One may add this times T to the unrounded regret guarantee; a bounded loss correction is not a guarantee of constant compressed-bit regret. Matching weight arithmetic, rounding, ties and the globally selected rate are part of the exact inverse contract.
+
+## A literal switching failure, despite constant regret against a fixed expert
+
+Consider the generic expert setting with two constant predictors 0 and 1. For T steps choose outcome 0, then T steps outcome 1. A benchmark allowed one switch has zero loss. At the start of the second half the weight of expert 1 is proportional to exp(-eta*T). After j<T/2 observations of outcome 1, its normalized weight is <=exp(-eta*T/2), because its cumulative loss is T and expert 0's is j. For the first floor(T/2) post-switch steps, the mixture consequently incurs at least (1-exp(-eta*T/2))^2 loss per step. Regret against the switching benchmark is therefore Omega(T), in exact contrast to the fixed-expert bound. This counterexample is to the generic advertised expert-advice guarantee; it does not assert that these two constant experts are literally the source's eight pixel-neighbor predictors.
+
+## A causal repair with explicit switch budget
+
+Use a prior over expert paths i_1,...,i_T: initially uniform, then retain previous expert with probability 1-alpha, or switch uniformly to one of the K-1 other experts with probability alpha. Apply the same exponential weights to all paths; a forward dynamic program simulates it without listing them. For the prediction weighted by path posterior and eta<=1/2, the identical telescoping proof gives a bound versus every expert path, with complexity penalty -ln(path prior)/eta. If that path has m switches among T-1 transitions, the penalty is exactly
+```
+[ln K + m ln(K-1) - m ln alpha -(T-1-m)ln(1-alpha)]/eta.
+```
+For 0<m<T-1, optimal supplied alpha=m/(T-1) turns the last two terms into (T-1)*binary_entropy_nats(m/(T-1)). Boundary cases alpha=0 or1 encode respectively no switches or a switch at every transition. Unknown m or alpha needs an actual prior mixture or a named parameter; it is not free. This quantifies the price of tracking regions instead of merely hoping a static expert posterior forgets its past.
+
+For genuine bit coding define normalized expert conditional distributions P_i(y|prefix) on the byte alphabet. A Bayesian mixture with posterior based on these *probabilities* has the exact log-loss bound -log2 P_mix(sequence)<=min_i[-log2 P_i(sequence)]+log2 K. The switching prior gives the identical path-cost penalty now with base-2 logarithms and no squared-loss eta divisor. But the source is not that coder: it averages point predictions, encodes a modular residual sequence by zlib/Brotli, and reports spectral flatness. The source's compiled bytes cannot be inferred from the log-loss identity. This is a principled possible redesign, with a correctly specified probability model and matched arithmetic/range coder.
+
+Archive lenses: [S144 harmonic transformer softmax partition](https://github.com/eliottcassidy2000/math/commit/a884984a162df3bf63a2608fc0311d7629f8689f) is exactly the normalized exponential potential; [S25h bipartite parity skeleton](https://github.com/eliottcassidy2000/math/commit/ff54f4c4b00e08b4fd8278e93da7856e2453987d) distinguishes an allowed sequential transition register from a static class; [S49 single-patch tuning](https://github.com/eliottcassidy2000/math/commit/b5653ad8b4985378bd9a350d05d2a5a3899ef9ad) suggests pricing actual changes rather than nominal modes. Compare [S14's total-correlation routing budget](https://github.com/eliottcassidy2000/each-problem/commit/e898a684a4b0fc7dae098fca87f27166343354f9) and the [coherence vs cost card](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/coherence-vs-cost/README.md). This is a specified online-loss theorem, not an empirical compression dominance or a Collatz/proof claim.

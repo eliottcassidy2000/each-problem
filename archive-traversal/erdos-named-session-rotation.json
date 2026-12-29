@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2625,
-  "next_id": "klein:2026-06-30:S47",
+  "next_index": 2626,
+  "next_id": "klein:2026-06-30:S48",
   "completed": [
     {
       "index": 2283,
@@ -5794,6 +5794,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02624-multiple-punctures-to-parity-protected-inverse.md",
           "commit": "0a050a487c37eadda6bd93d058e89a16f7f9e3e4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2625,
+      "id": "klein:2026-06-30:S47",
+      "source": "9fdc7b50fd7816ecd58529a427bcae27aaa8980f",
+      "output": "lonely-runner/erdos-named-02625-klein-s47-punctured-ap-exact-jacobsthal-law.md",
+      "commit": "7b33dd6c5f19173adad1a1324e13decf46c91a54",
+      "proof": "Exact punctured AP maximum 2/first unit D≥m+k+1 if 2k≤m else 1/k; full Fourier magnitude collision under reflection; 10,497,591 checks.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02625-short-gap-chain-jacobsthal-successor.md",
+          "commit": "11f14a5cb97308c92bd76f5d264cde1c1155ed97",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02625-jacobsthal-punctured-ap-denominator.md",
+          "commit": "3b91f15836dee895f0fb752ffa7e50413950351b",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02625-punctured-ap-to-circular-gap-chains.md",
+          "commit": "14f58e0606dc4f1753100cb442dba7c7e7fa6c91",
           "verified": true
         }
       ]

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **605 = opus:2026-03-16:S90s**, completed **1007/5432**.
+The audit recovery is complete. Current next index **608 = opus:2026-03-16:S90v**, completed **1010/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1437,3 +1437,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1005 | 602 | opus:2026-03-16:S90ej | [Factorial prime-square chains via unitary-divisor matching](../research/nemenyi-factorial-prime-square-chain-unitary-compiler.md) — adef6b55583291bc41998c26292d12cc64d41da4 |
 | 1006 | 603 | opus:2026-03-16:S90q | [Tournament integral H1: rooted union certificate and no hidden torsion](../research/nemenyi-tournament-integral-h1-root-union-certificate.md) — 359d08081acad4743d3722171012678663091ad3 |
 | 1007 | 604 | opus:2026-03-16:S90r | [Exact simplicial ranking classification: transitive or one extreme flip](../research/nemenyi-simplicial-ranking-exact-two-families.md) — bda6cd6161641ae3b2ecfbe94f6921f696dc703f |
+| 1008 | 605 | opus:2026-03-16:S90s | [Tribonacci stable filter: exact peak, algebraic pole ratio, inverse](../research/nemenyi-tribonacci-stable-filter-exact-peak-phase.md) — facc189ada37b216a8735e09f59027cb8125fadc |
+| 1009 | 606 | opus:2026-03-16:S90t | [Finite Tribonacci zeta has positive-real zeros; exact inverse trace law](../research/nemenyi-nacci-spectral-zeta-real-zeros-and-inverse-traces.md) — 0b4e619691ef9477ae3eda6101d23582efc3c0fc |
+| 1010 | 607 | opus:2026-03-16:S90u | [All-nacci discriminant formula and exact parity valuation](../research/nemenyi-nacci-discriminant-exact-dyadic-parity-law.md) — 5a83387436ada29d4f323c7826a19adbb321d987 |

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **794 = kind-pasteur:2026-03-22:S20ae**, completed **1196/5432**.
+The audit recovery is complete. Current next index **797 = kind-pasteur:2026-03-22:S20ah**, completed **1199/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1626,3 +1626,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1194 | 791 | kind-pasteur:2026-03-22:S20ab | [The exact Shannon label-versus-class crossover is between orders nine and ten](../tournament-structure/nemenyi-1194-unlabeling-entropy-crossover.md) — 3db7b39edd23b695bc86038f6be7cba85623628c |
 | 1195 | 792 | kind-pasteur:2026-03-22:S20ac | [Every tournament has a uniformly strong majority realization with at most twice as many voters](../tournament-structure/nemenyi-1195-majority-star-realization.md) — a5796826117c7dc14024a812905501175e16a6a6 |
 | 1196 | 793 | kind-pasteur:2026-03-22:S20ad | [Undirected Hamilton OCR tends to one already from edge count, despite nonvanishing relative variance](../tournament-structure/nemenyi-1196-graph-hamilton-edge-count-asymptotic.md) — d7373a54a1bde9b608f5d8a6555632f60f92cfa7 |
+| 1197 | 794 | kind-pasteur:2026-03-22:S20ae | [Both binary score parity and switching-class registers have exactly zero Hamilton OCR](../tournament-structure/nemenyi-1197-cut-cycle-zero-ocr.md) — 0ebae1b979598e39274445a40b326b9beb7e2ccd |
+| 1198 | 795 | kind-pasteur:2026-03-22:S20af | [The five-site ambiguous score fiber needs exactly four named arc probes](../tournament-structure/nemenyi-1198-pos-five-optimal-probes.md) — 0a3b26c347f80c89e5d164e887d87ebe71b11209 |
+| 1199 | 796 | kind-pasteur:2026-03-22:S20ag | [Five-site deck recovers six-site Hamilton counts; c5 leaves an exact 31% score residual](../tournament-structure/nemenyi-1199-six-site-cycle-residual-deck.md) — 8ebd301f4b244c959001fb21d1e57c55ecd78090 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2688,
-  "next_id": "opus:2026-06-30:S3",
+  "next_index": 2689,
+  "next_id": "opus:2026-06-30:S4",
   "completed": [
     {
       "index": 2283,
@@ -7564,6 +7564,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02687-finite-bank-to-physical-first-witness.md",
           "commit": "e634a22e8dec51cec40071fac47b8484b7c7a7e5",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2688,
+      "id": "opus:2026-06-30:S3",
+      "source": "da70b892d0a5606149fc0019e0462938d262ca09",
+      "output": "lonely-runner/erdos-named-02688-opus-s3-deleted-corner-spectral-floor-and-homometric-barrier.md",
+      "commit": "c15bed3cdebf929838d50b02eff34b20047b810c",
+      "proof": "Exact deleted-corner circle zeros and even-spacing min amplitude asymptotic 2pi^2/(D+1)^2; anchored homometric power spectrum with opposite danger coverage at height 1/5; 930 rational phase checks",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/observability/erdos-02688-homometric-danger-barrier.md",
+          "commit": "0047f14662c852d63eb9568b6577f1eb5b161bc9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02688-deleted-corner-fourth-power-floor.md",
+          "commit": "1de45fe970a1f9090434b79182bfbfe77dd9a6d5",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02688-riesz-log-to-danger-boundary.md",
+          "commit": "bad3d791fced9f3b51dc4f473406cdcf7c52e829",
           "verified": true
         }
       ]

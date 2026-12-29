@@ -1196,6 +1196,20 @@
         "primitive AP marked perturbation",
         "rank vs higher moment observer"
       ]
+    },
+    {
+      "chunk": 88,
+      "lines": [
+        35201,
+        35600
+      ],
+      "proof": "28a359fcd902b97c18ccd5f97deba4f4a7b983e8",
+      "topics": [
+        "Fibonacci shear and marked carries",
+        "signed Collatz polynomial contraction",
+        "unique-top odd-cycle pack gap",
+        "odd-cover probe decoder"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

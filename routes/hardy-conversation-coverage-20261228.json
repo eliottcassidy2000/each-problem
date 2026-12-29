@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 23,
+  "next_chunk": 24,
   "completed": [
     {
       "chunk": 66,
@@ -485,6 +485,15 @@
       ],
       "commit": "b7ef607e40978687fbd502285ab540970c0b1e1a",
       "topic": "exact complementary rail spoke law iff two-spoke count constant, Paley Poisson limit"
+    },
+    {
+      "chunk": 23,
+      "lines": [
+        11001,
+        11500
+      ],
+      "commit": "051af6aea05cd38d72c89e93cffd18e0ecea2155",
+      "topic": "sharp noisy periodic plaquette and translation matching code"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

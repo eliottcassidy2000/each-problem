@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **782 = opus:2026-03-21:S147**, completed **1184/5432**.
+The audit recovery is complete. Current next index **785 = opus:2026-03-21:S150**, completed **1187/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1614,3 +1614,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1182 | 779 | opus:2026-03-21:S144 | [Exact dot-product dimension and a binary-attention information-loss theorem](../transformers/nemenyi-1182-softmax-log-rank.md) — dfc8a33d4f88191292c857c605ebcdaf20711a7b |
 | 1183 | 780 | opus:2026-03-21:S145 | [Sparse signed contact partition has a complete cycle-holonomy register](../statistical-mechanics/nemenyi-1183-signed-contact-holonomy.md) — 2bf0011579a93454209320ad2df601c88f0bb3f9 |
 | 1184 | 781 | opus:2026-03-21:S146 | [Quaternion coupling imposes no tournament transitivity restriction](../transformers/nemenyi-1184-quaternion-attention-cycles.md) — bdc86e999c10a198855fce015732c95f5b5ee28e |
+| 1185 | 782 | opus:2026-03-21:S147 | [Nearest quaternion-linear layer is a Reynolds projection with exact random-energy law](../transformers/nemenyi-1185-quaternion-orthogonal-compressor.md) — b01b3b552d450bf564af84249739024f697fa40e |
+| 1186 | 783 | opus:2026-03-21:S148 | [Quaternion parameters and KV state have different exact dimension budgets](../transformers/nemenyi-1186-kv-joint-rank.md) — eac11c7aa8aefe6c6e73030f07d91f6143d88b72 |
+| 1187 | 784 | opus:2026-03-21:S149 | [Sharp softmax perturbation bound plus exact shadow-cache output error decomposition](../transformers/nemenyi-1187-shadow-softmax-stability.md) — 66a3613749b0a058876ff943efbdac50761a9382 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2694,
-  "next_id": "kind-pasteur:2026-07-01:S2",
+  "next_index": 2695,
+  "next_id": "kind-pasteur:2026-07-01:S3",
   "completed": [
     {
       "index": 2283,
@@ -7732,6 +7732,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02693-gap-count-to-named-autocorrelation.md",
           "commit": "25bd7f695de7fe44ad8ac609fa7f698f130e0f2a",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2694,
+      "id": "kind-pasteur:2026-07-01:S2",
+      "source": "c45698ac1456d567fbca0642c72583678bb5baf9",
+      "output": "lonely-runner/erdos-named-02694-kps-s2-prime-anchor-and-exact-fat-hole-cutoff.md",
+      "commit": "e033e3a37dd402e872149a3dcf7bc08752d31782",
+      "proof": "Unconditional prime-anchor closure for all cores without a multiple of q=n−1 prime; exact strict tooth bank and 20,164-anchor conditional cutoff 2224; source worst sampled core certified for every added speed",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/observability/erdos-02694-prime-anchor-high-low-cover.md",
+          "commit": "511fef381afac9c4326d41789772bd9482741590",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02694-thirteen-fourteen-two-thousand-two-hundred-twenty-four.md",
+          "commit": "f5eee543bdb74b837277dff29b020a9b97c5df5b",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02694-closed-interval-to-integer-danger-tooth.md",
+          "commit": "346972e80ab75ce38f028dd38ca2a023b2691329",
           "verified": true
         }
       ]

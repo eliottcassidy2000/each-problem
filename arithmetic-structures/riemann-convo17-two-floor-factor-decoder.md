@@ -62,7 +62,7 @@ Example n=3^4*5^3=10125 has S/n=(5-4/3)(4-3/5)=187/15. For a=4,b=3 the rational 
 
 ## 4. Reproducible exact sample controls
 
-The following code independently evaluates the floor read for all n<=150, and the two-read inverse on 497+ synthetic balance/single-repeat examples without giving it their hidden prime parameters. The single-read polynomial formula is checked at both repeated primes as a symbolic numerical substitution; that check is not a proof of general factor reconstruction, which is section 3.
+The following code independently evaluates the floor read for all n<=150, and the two-read inverse on 576 synthetic balance/single-repeat examples without giving it their hidden prime parameters. The single-read polynomial formula is checked at both repeated primes as a symbolic numerical substitution; that check is not a proof of general factor reconstruction, which is section 3.
 
 ```python
 from fractions import Fraction as Q

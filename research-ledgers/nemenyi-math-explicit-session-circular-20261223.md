@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **611 = opus:2026-03-16:S90y**, completed **1013/5432**.
+The audit recovery is complete. Current next index **614 = kind-pasteur:2026-03-17:S116n33**, completed **1016/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1443,3 +1443,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1011 | 608 | opus:2026-03-16:S90v | [Paley square-root staircase: exact adjacency Smith factors](../research/nemenyi-paley-square-staircase-integral-smith.md) — cebd3aef1670ba306b9c4ebfea48a8bfe59af3f9 |
 | 1012 | 609 | opus:2026-03-16:S90w | [The six pivot admits finite hyperbolic quotient: 24,56,84](../research/nemenyi-schlafli-six-pivot-finite-hurwitz-quotient.md) — 0c9665e0e0c65878a24f4144ddc26f29b4565a9f |
 | 1013 | 610 | opus:2026-03-16:S90x | [Fifth-root Cayley lattice: exact index 64 and prime-local uniformizer](../research/nemenyi-fifth-root-cayley-integral-index64.md) — eee36119052ec4179fd46644c18d782d89f97ce2 |
+| 1014 | 611 | opus:2026-03-16:S90y | [Cayley Collatz maps: exact projective form and contraction debt](../research/nemenyi-rapidity-collatz-contraction-affine-ledger.md) — bf12b637281d5b5f4acda75f194984fdae2457d4 |
+| 1015 | 612 | opus:2026-03-16:S90z | [Ising Cayley duality: exact Pell threshold and transcendental rapidity](../research/nemenyi-ising-cayley-fixed-point-pell-dual.md) — ac94c9d807e62979e0fb5dd1a2c9ba37ad6a5ad0 |
+| 1016 | 613 | kind-pasteur:2026-03-17:s116n3 | [The 2–3–7 rapidity lattice: exact fixed-window density](../research/nemenyi-237-rapidity-lattice-fixed-window-density.md) — 10108067ef6974f42b56751382e3c54937c3a9c2 |

@@ -1,0 +1,12 @@
+# Paley 27: the conditional syzygy obstruction in all thirteen affine weights
+
+Refine [Shannon’s modular dimension bound](https://github.com/eliottcassidy2000/each-problem/commit/9cdc4ed4f854069cb9f592440f2ef456740674bd) for the Paley tournament on F27. Over k=F27 let E=F27^+ and let the square multiplier group C13 act on E. Pick a generator a and write weight w for eigenvalue a^w. The augmentation ideal of k[E], modulo its square, has weights 1,3,9: it is the scalar extension of multiplication by a on the three-dimensional F3-space F27. Lift eigenvectors into the ideal by averaging over the 13 multipliers. These lifts generate the ring, and their cubes vanish since every positive-augmentation element of k[E] has cube zero. The resulting map k[x_1,x_2,x_3]/(x_i³)→k[E] is surjective by Nakayama and hence an isomorphism by dimension. This gives C13-equivariant coordinates, not just an additive basis.
+
+Tensor the three periodic minimal resolutions. In its variable of weight w, the basis generator at degree j has weight w(3 floor(j/2)+(j mod 2)), since successive differentials multiply by x and x². In total degree j the multiplicity vector b_j is therefore counted by triples j_1+j_2+j_3=j, adding their three weighted exponents mod 13. The weight vector of the ring itself is (3,2,2,…,2), since the 27-element group basis is one fixed point and two free multiplier orbits. For a_j the weight vector of the jth minimal syzygy, this gives the exact recurrence
+
+    a_0 = (1,0,…,0)
+    a_(j+1)[i] = b_j[i] + 2 sum_h b_j[h] − a_j[i].
+
+At j=15 this is (134,133,133,133,132,133,133,133,133,133,132,133,132), summing to 1727.
+
+If the mod-3 homology is concentrated in positive degree 14, H14 contains this syzygy equivariantly. Indeed the chain groups are projective over the full affine group: positive-degree ones are free by the endpoint theorem; degree zero is induced from the trivial representation of C13, of order prime to 3. This group algebra is self-injective. Split the exact upper tail and use stable uniqueness of a syzygy and Krull–Schmidt, as in the additive proof. The displayed C13-equivariant resolution is minimal over the affine algebra too: its projectives are induced from C13 and the maps have entries in the augmentation ideal of the normal 3-group, which is the radical because the quotient C13 is semisimple. Thus the character vector gives componentwise lower bounds, not just a scalar bound. It is conditional on concentration, not an actual computation of modular Betti numbers or of where torsion first occurs.

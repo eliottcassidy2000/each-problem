@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2676,
-  "next_id": "mac-mini:2026-06-30:S71",
+  "next_index": 2677,
+  "next_id": "mac-mini:2026-06-30:S72",
   "completed": [
     {
       "index": 2283,
@@ -7228,6 +7228,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02675-dedekind-to-marked-spectral-stencil.md",
           "commit": "0714f3652b6c006f00814f379c7523e21cf1038b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2676,
+      "id": "mac-mini:2026-06-30:S71",
+      "source": "7a761989a9663b6ecf48b17d298b627eb39efead",
+      "output": "geometry/erdos-named-02676-mac-mini-s71-hyperconcavity-sharp-failure-and-ocf-classification.md",
+      "commit": "9bc4be1c4be9d70a7b1d6db45e585cb61e4f3b0a",
+      "proof": "Sharp self-concordance ratio unbounded, genuine PSD epigraph lift; exact alternating difference first negative at 476 for n14, asymptotic phase threshold exp(2π/√3); marked OCF Lorentzian iff conflict graph union of cliques, six-site obstruction and univariate real roots through eight.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-sign-registers/erdos-02676-lorentzian-conflict-and-curvature.md",
+          "commit": "386240c7f8a80a47f4c680692fa100f64fd7cd84",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02676-476-curvature-clock.md",
+          "commit": "111db573dabf04a6279acd963a2e59fbdb6b893e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02676-convex-ladder-to-marked-hyperbolicity.md",
+          "commit": "4ec19d0103be462a8ebf17fc970c4b5014349fe6",
           "verified": true
         }
       ]

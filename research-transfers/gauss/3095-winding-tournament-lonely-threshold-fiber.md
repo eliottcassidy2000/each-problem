@@ -1,0 +1,9 @@
+# Transfer 3095: the exact winding tournament does not determine loneliness
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1293-from-kind-pasteur-2026-06-22-kps-s31i-lrc14-is-the-parit.md (blob d88fbfe8b30fb3787054b96188c93ae965406832).
+
+The archive's numerical 7/14 connection cannot be a literal equivalence between the ordinary unweighted winding tournament and loneliness. Use the usual winding graph on phase positions {v x}, with arc i->j iff the forward circular distance from i to j is strictly less than 1/2 (ties omitted), and include root speed 0. Take the 14 marked speeds E={0,2,3,4,5,6,7,8,9,10,11,12,13,15}, exactly one representative of each residue mod14. Let x_±=1/28 ± 1/10000.
+
+For every distinct speed pair the signed difference d has |d|<=15 and is not a multiple of14. At x=1/28 its phase lies away from all half-integer walls by at least 1/28. The perturbation changes it by <=15/10000<1/28. Therefore the entire labeled winding tournament stays EXACTLY the same across x_- and x_+, including all triangle counts, H, named scores, and even its whole isomorphism class. Yet at x_- the speed 2 violates the desired clearance 1/14, and at x_+ every nonzero speed clears it strictly: speed2 crosses the threshold and all others have ample margin. These are actual phases on a single fixed integer speed bank, not independently chosen point configurations.
+
+Thus a geometric 1/7 local sink might encode the required marks by definition, but it cannot be inferred from the unweighted tournament or any of its statistics. The physical distance to the root has to be retained alongside its direction. This does not refute correlations such as the archive's sampled mean cyclicity ratio; it refutes the inference from correlation to equivalence or proof. Neither lonely runner nor the uniqueness of the forbidden prime Hamilton value follows.

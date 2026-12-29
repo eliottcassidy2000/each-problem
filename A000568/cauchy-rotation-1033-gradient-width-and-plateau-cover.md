@@ -20,7 +20,7 @@ Encode a tournament mask by lexicographically ordered unordered pairs i<j, bit o
 
 Orient all non-neutral edges from lower to higher H, giving a DAG. Its transitive closure is the strict reachability poset, computed in descending H order by taking union of successor closures. Form a bipartite graph with a left and a right copy of each vertex, joining x_L to y_R precisely when x<y in the reachability poset. A matching of size k gives a disjoint chain cover of size |V|−k (successor map of matching edges yields chains, with no cycle). Conversely an antichain of a given size lower bounds every chain cover. Find a maximum matching by augmentations, and its dual antichain as the set of vertices reachable on the left but not the right by alternating paths from unmatched left sites. Below we retain the actual chain-cover and antichain masks as certificates; their sizes agree and pairwise incomparability is checked against the actual transitive closure.
 
-For the weak version, first union every equal-H adjacency (an undirected edge can be traversed either way), label each component by its least representative mask, and run the same DAG construction. Attaining a path in the contracted DAG implies existence of a weakly increasing walk in the original graph, since each plateau is connected. The longest strict-edge count is therefore meaningful, but the number of possible walks is infinite if a nontrivial plateau is visited along a route. The reported weak width counts plateau nodes, not individual classes endowed with a preorder.
+For the weak version, first union every equal-H adjacency (an undirected edge can be traversed either way), label each component by the representative chosen by union-find, and run the same DAG construction. Attaining a path in the contracted DAG implies existence of a weakly increasing walk in the original graph, since each plateau is connected. The longest strict-edge count is therefore meaningful, but the number of possible walks is infinite if a nontrivial plateau is visited along a route. The reported weak width counts plateau nodes, not individual classes endowed with a preorder.
 
 Finally for labeled lift counts use per-board multiplicity q_{ij}, not symmetric weight W_{ij}=|orbit_i|q_{ij}. A strict class route i_0,…,i_k lifts to exactly ∏ q_{i_t i_{t+1}} arc sequences from any specified initial labeled board: the available multiplicities depend on current class only. Dynamic programming increases H and sums these products. This counts physical histories, not distinct endpoint words.
 
@@ -113,7 +113,7 @@ Finally for labeled lift counts use per-board multiplicity q_{ij}, not symmetric
   }
 ]
 
-The following masks give maximum antichains with indicated heights, and matching-induced chain covers; each successive link in a cover is a strict reachability relation (not necessarily a single edge). For plateau certificates masks identify the minimum representative of the plateau.
+The following masks give maximum antichains with indicated heights, and matching-induced chain covers; each successive link in a cover is a strict reachability relation (not necessarily a single edge). For plateau certificates masks identify the union-find representative of the plateau.
 
 [
   {

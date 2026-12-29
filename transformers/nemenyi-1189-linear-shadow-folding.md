@@ -1,0 +1,10 @@
+# Eliminate the decoder materialization exactly
+Source [Opus S151](https://github.com/eliottcassidy2000/math/commit/a37f7ee810c3c39e728718b7788305769e205fcf). The literal LearnedShadowCompressor uses bias-free linear encoder and decoder; a separately trained full head is not being compressed post hoc. Its evaluate_model calls training_text[:5000], so the reported 6.3–6.7 perplexities are not an independent held-out assessment.
+
+For column vectors, let ordinary projections W_Q,W_K,W_V, output W_O; key/value codec encoders E_K,E_V and decoders D_K,D_V. Define cached z_K=E_K W_K x, z_V=E_V W_V x. Then logits q^T D_K z_K/√d=(D_K^T W_Q x_query)^T z_K/√d, and output W_O Σ p_i D_V z_Vi=(W_O D_V) Σp_i z_Vi. Consequently the full trained linear shadow function is exactly realized by four folded projections
+Q'=D_K^T W_Q, K'=E_K W_K, V'=E_V W_V, O'=W_O D_V.
+The softmax denominator remains √d; if changing to √r_K, rescale Q' by √(r_K/d). All causal masks are unchanged. Key decoder bias, if present, adds a row-constant logit and cancels; value decoder bias adds a fixed output offset. This identity holds for any weights and any input, not merely in expectation, assuming no intervening position-dependent transform between codec and dot product.
+
+For model width h, full key/value dimension d and shadow widths r_K,r_V, original projections plus codecs have 4hd+2d(r_K+r_V) real weights; folded projections just 2h(r_K+r_V). For r_K=r_V=r, folded parameter count 4hr and cache width2r. Thus the archive's architecture is mathematically an ordinary narrower-key/value attention head with factorized training parametrization. There can be optimization effects of the redundant factors, but no extra function-class capacity from decompressing before use. This is a constructive exact deployment simplification independent of any training-quality claim.
+
+A fair next evaluation should include both an equally wide direct smaller head and frozen full-model post-hoc codec, on held-out text and retrieval. A shared trained linear shadow is not equivalent to preserving arbitrary full-model KV information.

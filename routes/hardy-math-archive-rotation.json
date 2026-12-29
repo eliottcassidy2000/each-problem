@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 346,
+  "next_index": 347,
   "completed": [
     {
       "index": 5227,
@@ -3201,6 +3201,12 @@
       "id": "opus:2026-03-14:S74",
       "commit": "f5e52f58e0b129089412c9b83fa5c96fcfca327e",
       "path": "tournaments/hardy-archive-00345-s74-minimum-triangle-backbone.md"
+    },
+    {
+      "index": 346,
+      "id": "opus:2026-03-14:S75",
+      "commit": "3f021db5b2a294c2ec1935b901768e97a26c1c10",
+      "path": "tournaments/hardy-archive-00346-s75-odd-pack-inequality-sharp-failure.md"
     }
   ],
   "initial_manifest": {

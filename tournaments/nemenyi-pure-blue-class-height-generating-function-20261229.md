@@ -1,0 +1,11 @@
+# Pure-blue tournament census and exact Hamilton-height generating function
+
+Using the all-order pure-blue SCC classification independently established in https://github.com/eliottcassidy2000/each-problem/commit/f8f26f314f2f145ffdfb9a2290ad43c3bce5545e (building on its odd two-swap theorem and the component factorization), each pure-blue class is uniquely an ordered palindrome of singletons and directed triangles, optionally with a regular five-tournament in the middle. Because SCC order is unique, no extra quotient of the half-word is permitted.
+
+Include the empty tournament for generating-function convenience. Let x mark vertices, y count triangle SCCs and z count regular-five SCCs. The joint ordinary generating function is
+B(x,y,z)=(1+x+x^3 y+x^5 z)/(1−x^2−x^6 y^2).
+Proof: the first half-word is an arbitrary sequence of one-site and three-site strong components. Each mirrored pair contributes x² or x⁶y². The middle is empty, singleton, triangle, or regular five, giving the numerator. Thus the number of classes on n vertices is the x^n coefficient of (1+x+x³+x⁵)/(1−x²−x⁶). With a_r counting compositions of r into 1 and 3, a_0=1,a_r=0 for r<0 and a_r=a_{r−1}+a_{r−3}, the pure-blue count is a_r at n=2r and a_r+a_{r−1}+a_{r−2} at n=2r+1. This recovers 2,1,3,2,4 at n=3..7 exactly.
+
+Hamilton paths concatenate over strong components. A triangle has H=3, the center five-board H=15, so attainable heights for pure-blue classes are 9^j with empty or singleton middle, 3·9^j with middle triangle, and 15·9^j with middle five. At fixed n and chosen center size c, put r=(n−c)/2. If r≥3j there are precisely binom(r−2j,j) classes of that height: choose the j triangle pairs in the half-word of length r−2j. Otherwise zero. For c=0 or 1 the respective vertex parity fixes which center applies. The height families are distinct by 3/5-adic valuation. This is a literal all-order Hamilton spectrum of the pure-blue subset, not the unrestricted Chan–Pak spectrum.
+
+This deduction is independent enumerative work from the proved SCC classification; no use of the incorrect historical blue chart or full metagraph edge extrapolations.

@@ -2328,7 +2328,15 @@
         "GL2(F3) double cover and sign section",
         "63 CRT"
       ]
+    },
+    {
+      "id": "T27.1",
+      "commit": "29afbeb7512f5053d9f974b4c4cdb76e62db83ba",
+      "topics": [
+        "Fano difference set, signed Collatz conjugacy, Catalan unit denominator, Banach binary descent",
+        "Chan–Pak minimal multiplicative atoms and dyadic gate reduction"
+      ]
     }
   ],
-  "next": "T27.1"
+  "next": "T09.1"
 }

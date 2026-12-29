@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **755 = opus:2026-03-21:S120**, completed **1157/5432**.
+The audit recovery is complete. Current next index **758 = opus:2026-03-21:S123**, completed **1160/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1587,3 +1587,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1155 | 752 | opus:2026-03-21:S117 | [Exact k-nacci defect expansion](../arithmetic-tensor-geometry/nemenyi-transfer-1155-knacci-defect-series.md) — bf770191faddb5df044a57ff824e722339e15c52 |
 | 1156 | 753 | opus:2026-03-21:S118 | [Integer reciprocal curvature gap around Cassidy epsilon](../arithmetic-tensor-geometry/nemenyi-transfer-1156-curvature-discrete-gap.md) — 9f19f4d7faa4b6c4db8a062ecd9938a7d1ad6dc0 |
 | 1157 | 754 | opus:2026-03-21:S119 | [Tau information split has a literal renewal meaning](../tournament-structure/nemenyi-transfer-1157-tau-renewal-entropy.md) — 5719269dc1cf3964d9189a1446b5706c5b2b1208 |
+| 1158 | 755 | opus:2026-03-21:S120 | [Exact Stirling and absolute k-nacci crossovers](../tournament-structure/nemenyi-transfer-1158-absolute-knacci-crossovers.md) — 4c69991fb753440984c29702dcc822109595c2b7 |
+| 1159 | 756 | opus:2026-03-21:S121 | [Petersen commuting carriers and exact Lie generation](../tournament-structure/nemenyi-transfer-1159-petersen-lie-generation.md) — cd0b9b72fbe676fe236cb8b5b52d8fec902df714 |
+| 1160 | 757 | opus:2026-03-21:S122 | [Named commutator energy reconstructs arc supports](../tournament-structure/nemenyi-transfer-1160-commutator-energy-reconstruction.md) — b730756f01ecdfa417e7ffa78f503080069bf90f |

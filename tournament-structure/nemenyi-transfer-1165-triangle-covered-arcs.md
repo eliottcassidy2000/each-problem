@@ -1,0 +1,9 @@
+# Transfer 1165 — triangle-cover syndrome
+
+Source [Opus S127](https://github.com/eliottcassidy2000/math/commit/50c720b717e155818ce68f79afd292eb4ec68167), index 762. The archive's n=5 assertion that min c3=1 occurs only for regular tournaments is false, although the H=15 observation is correct.
+
+**Every arc lies in a directed triangle iff the n out-neighborhood subsets are an antichain under inclusion.** For arc i→j, a directed triangle exists exactly when some k is beaten by j and beats i; equivalently N+(j) is not a subset of N+(i). Conversely if distinct neighborhoods are comparable, say N+(j) subset N+(i), then the arc cannot be j→i (because that places i in N+(j) but not N+(i)). Thus i→j and that arc has no directed triangle. Distinct neighborhoods cannot be equal because the pair orientation distinguishes them. All regular tournaments satisfy the antichain condition but it is strictly weaker.
+
+Complete labeled enumeration on five vertices (1024 masks) gives 64 triangle-covered boards, 24 with score (2,2,2,2,2) and 40 with (1,2,2,2,3), all H=15. The latter are C3(C3,1,1), i.e. wrap the directed triangle A by A→x→y→A. The two orbits have stabilizers of sizes5 and3, respectively. More generally cyclic substitution into C3 preserves the property if each non-singleton constituent has every arc triangle-covered: all cross arcs lie on a triangle using one site from each block; internal arcs inherit their triangles. Repeating the one-block wrap constructs irregular triangle-covered strong boards at every odd n>=5. At n=7 the nested C3 wrapper has score (1,2,3,3,3,4,5), H=123, min c3=1; the regular carousel has H=175, min c3=1. Thus the n=5 logical-height discriminant does not extrapolate, even within strong boards.
+
+This is an exact relational antichain invariant, not a stabilizer-code distance or quantum syndrome theorem. It offers a sharper statement of the combinatorial geometry retained by the smallest arc cycle count.

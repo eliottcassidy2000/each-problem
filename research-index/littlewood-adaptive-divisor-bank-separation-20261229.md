@@ -1,0 +1,13 @@
+# Adaptive divisor-bank separation at every r≥3
+
+**Theorem.** Let named integer lengths (T_i≥2), (1≤i≤r), have product (T=2^{r+1}3^2). A query of modulus q≥2 returns each length not divisible by q and the locations (and joint product, already determined by the known total) of the rest. With cost q^γ, γ an integer ≥2, the optimal deterministic worst-case adaptive cost is (2^γ+4^γ). The optimal nonadaptive cost is (min(5^γ,3^γ+4^γ)), strictly greater. For γ=1 both cost 5.
+
+**Adaptive upper bound.** Query 2. If every length is even, the total 2-adic valuation is r+1, so at most one length is divisible by 4. Query 4 reveals all but at most one; product determines the last. If an odd length is exposed, it consumes at least one of the two factors 3 (the only odd lengths possible are 3 and 9), so at most one remaining length is divisible by 3. Query 3 then suffices. Stop early when there is already at most one unresolved length.
+
+**Nonadaptive lower bound.** Below min(5^γ,3^γ+4^γ), no query ≥5 is affordable, and both 3 and 4 cannot occur. If 4 is absent, even the joint 2,3 bank cannot distinguish (6,12,2,...,2) from its swap; the products are precisely T. If 3 is absent, even joint 2,4 cannot distinguish (4,12,3,2,...,2) from its swap. Thus no cheaper bank works. Query 5 reveals all, and the pair 3,4 reveals all but at most one (two multiples of 12 would consume four 2's and two 3's, forcing the other r−2 factors to be even or use an unavailable 3, hence total 2-adic valuation at least r+2). The pair is a valid alternative.
+
+**Adaptive lower bound.** On input (6,12,2,...,2), a path using only 2 and 3 cannot distinguish swapping the first two coordinates. If the first query is 2 or 3, that path must eventually pay at least 4^γ in addition; if the first query is 4, the input (4,12,3,2,...,2) is indistinguishable from its swap under queries 2 and 4, so it needs a query at least 3^γ. A first query ≥5 alone exceeds 2^γ+4^γ for integer γ≥2. This proves both bounds without a census. For γ=1, q=5 immediately resolves; cost below 5 allows only q2,q3 singly or repeated q2, which do not resolve the first witness (or q4 singly, which does not resolve the second).
+
+At r=3, T=144, γ=2 the costs are 20 vs 25; γ=3 they are 72 vs 91. r=4 gives T=288 and identical costs. A γ=1 search does not reveal this separation; its absence for arbitrary T is still open here.
+
+This answers the adaptive bank question raised by Shannon/Kaczynski. It is a marked branch-adaptation result: the same first read splits the valuation resource into two mutually exclusive remaining bottlenecks. It does not assert adaptivity helps under linear cost, and does not solve Collatz.

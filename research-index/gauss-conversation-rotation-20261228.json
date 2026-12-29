@@ -2103,7 +2103,22 @@
         "Rule90 Gilbreath",
         "Collatz odd multiplication wedge"
       ]
+    },
+    {
+      "id": "T18.1",
+      "commit": "65e39d7577c9b5cf621e3cca696ffa24b3381520",
+      "topics": [
+        "three-evaluation CRT",
+        "ternary multiplicities",
+        "signed cyclotomic channels",
+        "decimal G(x) discriminant −23",
+        "23-adic exponent-clock tower",
+        "Chan–Pak 23",
+        "log-exp operation tetrahedron",
+        "level-11 missing sieve direction",
+        "Euler powers and golden ratio"
+      ]
     }
   ],
-  "next": "T18.1"
+  "next": "T16.1"
 }

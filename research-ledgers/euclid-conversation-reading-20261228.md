@@ -203,6 +203,10 @@ Supplement to pass89 (no additional passage counted): [sharp literal triangle Ha
 
 - Supplemental owner-requested [Cassidy curvature and Hardy-scale faceting](https://github.com/eliottcassidy2000/each-problem/commit/517eacc251936e781ca3db9fbeab5cc74555defc): three transcendental fixed-point calibrations, curvature differences at fourth power, square/hexagonal disk and divisor hyperbola polygon replacement Oε(X^(1/4+ε)) on dyadic ladder. No Hardy proof or transcendence of literal Poisson turn; not a new corpus passage. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798506411345139).
 
+- 97/127: chunk68, lines25079–25508. [Four quartic addresses](https://github.com/eliottcassidy2000/each-problem/commit/1dc65eb10aac58a945d0a7998ffbcaf84647839a): F(x+s) for s=0,1,3,4 injective modulo every m, with prime-local optimal counts 2,3,4. Root collision is AP and valuation lifting handles prime powers; 11,324 residue controls. No ordinary integer descent. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798506604599249). Next chunk69.
+
+- Supplemental [Cyclotomic phase-bank minimum](https://github.com/eliottcassidy2000/each-problem/commit/f8c84e89c0b7a0514e4eeef24c872ec971566df5): signed exact minimum 109/(8π²) U²+O(Ulog U), first positive gap U=5 at 44→46. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798506514981509). Not a corpus passage or pointwise Hardy result.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

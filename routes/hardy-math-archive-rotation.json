@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 396,
+  "next_index": 397,
   "completed": [
     {
       "index": 5227,
@@ -3502,6 +3502,12 @@
       "id": "S116i3",
       "commit": "e377a3b58ea26d7a1c95adc6c0fde35f490db116",
       "path": "arithmetic-geometry/hardy-math-lap-582-s116i3-two-log-cayley-cover.md"
+    },
+    {
+      "index": 396,
+      "id": "S116i4",
+      "path": "tournaments/hardy-math-lap-583-s116i4-fano-norm-code.md",
+      "commit": "0db5580ce367b1b7318b00f42637f0bc907f3349"
     }
   ],
   "initial_manifest": {

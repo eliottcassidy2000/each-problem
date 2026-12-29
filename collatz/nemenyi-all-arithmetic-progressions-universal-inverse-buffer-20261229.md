@@ -1,0 +1,21 @@
+# Every arithmetic progression is a universal Collatz convergence subproblem
+
+This extends the prior dyadic–ternary residue-class theorem (https://github.com/eliottcassidy2000/each-problem/commit/95994814622cdc28eeb24732400a1e369621e828). No convergence proof is claimed.
+
+**Theorem.** For any modulus M≥1 and residue r, convergence of every positive integer n≡r (mod M) to 1 is equivalent to the Collatz conjecture.
+
+Write M=2^k·3^ell·q with gcd(q,6)=1. As in the prior proof, extend the forced k-bit shortcut parity prefix by specifying the next bit to be odd. Along the resulting progression the output after k shortcut steps runs through all sufficiently large odd integers x≡z mod 3^(a+ell)q, where a is the number of odd steps in the fixed prefix: the affine slope maps increments 2^(k+1)·3^ell q to increments 2·3^(a+ell)q. It is enough to prove the inverse saturation lemma below (take L=max(1,a+ell), extend z to any class mod 3^L).
+
+**Inverse saturation lemma.** Given an odd positive y coprime to 3, any residue z mod 3^L q, L≥1, is met by an arbitrarily large odd positive ancestor of y under a finite sequence of inverse accelerated Collatz steps x_i=(2^{h_i}x_{i−1}−1)/3 with h_i≥1 and x_0=y.
+
+Proof. For q=1 use the primitive root 2 mod 3^(L+1) directly. Otherwise put D=ord_q(2), s=v_3(D). Fix h_2=...=h_{s+1}=1 (empty list if s=0). We will choose the remaining tariffs h_{s+2},...,h_R from {1,2}, and solve h_1 last. For an arbitrary planned tail of length R−1≥s, compute the required x_1 congruence modulo 3^(L+R−1) by the reverse affine recursion x_{i−1}=(3x_i+1)2^(−h_i), starting with x_R≡z mod3^L. The residue of x_1 mod3^s depends ONLY on the first s fixed tail tariffs, irrespective of the continuation or terminal residue, because each reverse affine map multiplies sensitivity to its input by 3. Thus the congruence
+2^{h_1} y ≡ 1+3x_1 (mod 3^(L+R))
+determines h_1 mod 2·3^(L+R−1), and its reduction mod 2·3^s is already fixed before choosing the rest of the tail. Here the primitive-root property of 2 follows from ord_3(2)=2 and LTE applied to 4^j−1.
+
+Choose an exponent residue e mod D compatible with this fixed reduction mod gcd(D,2·3^s). On Z/q, set the initial state x_1=(2^e y−1)/3. Apply the s fixed tariff-1 maps. The two allowed continuation permutations g_1(u)=(2u−1)/3, g_2(u)=(4u−1)/3 generate a transitive finite permutation group: g_1∘g_2 and g_2∘g_1 differ by translation 2/9, a unit mod q; inverses are positive powers since permutations have finite order. Hence choose a finite positive word of tariffs 1,2 taking that state to z mod q. This determines R and the entire tail, without changing the already fixed reduction of the required h_1 residue. CRT therefore solves h_1≡e mod D and the required congruence mod 2·3^(L+R−1), since gcd(D,2·3^(L+R−1))=gcd(D,2·3^s).
+
+Increase h_1 by arbitrary multiples of lcm(D,2·3^(L+R−1)). The first inverse value is an arbitrarily large positive odd integer, and the reverse-recursion congruence ensures that applying the entire chosen tail produces integers, with x_R≡z mod3^L. Induction: x_1 differs from the prescribed residue by a multiple of 3^(L+R−1); each successive exact division reduces the available 3-adic precision by one. Every intermediate is odd (odd numerator divided by 3), positive for large h_1, and has a true odd forward step to its predecessor, since 3x_i+1=2^{h_i}x_{i−1} with x_{i−1} odd. The q-register is exactly the selected permutation word. This proves inverse saturation.
+
+Finally every positive integer reaches an odd 3-unit after stripping powers of two, followed by one accelerated odd step if its odd part is divisible by 3. If the given progression converges, lift the arbitrarily large ancestor supplied by the lemma through the fixed shortcut prefix, and its true forward trajectory contains y. This forces y to reach 1. The reverse implication is immediate.
+
+**Scope.** This universal equivalence concerns one complete infinite progression, not finite coverage or almost-everywhere convergence. It works even for q with a positive 3-adic valuation of ord_q(2); exactly s preliminary reverse steps buffer the shared CRT digits. Thus the Fermat-prime modulus subfamily is no longer exceptional for this reduction. It does not prove there are five Fermat primes, nor Collatz itself.

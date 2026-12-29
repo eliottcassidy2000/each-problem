@@ -1,0 +1,9 @@
+# Transfer 1156 — literal reciprocal curvature gaps
+
+Source [Opus S118](https://github.com/eliottcassidy2000/math/commit/86812454afd77da03285bdb0d0bd7dd3d5bb6b03), index 753. For g_k(x)=x^k−sum_{j=0}^{k−1}x^j and k>=3, g_k(rho_j)=(1−rho_j^{k−j})/(rho_j−1) for j>=2. In particular g_k(rho_{k−1})=−1, g_k(rho_k)=0, g_k(2)=1. On [rho_{k−1},2] the polynomial is strictly increasing: g_k=xg_{k−1}−1 and g_{k−1}=x^{k−1}(1−sum_{j=1}^{k−1}x^−j) has positive derivative wherever nonnegative. Thus the three displayed integer levels are exactly the only integer levels in that interval. This is a polynomial bridge, not a curvature tensor.
+
+For a literal integer reciprocal triangle defect D=1−1/a−1/b−1/c>0 with 2<=a<=b<=c, the minimum is 1/42 attained at (2,3,7): if a>=3, the best positive case is (3,3,4), deficit 1/12; if a=2,b=3 then c>=7; if a=2,b=4 then c>=5; if b>=5 then deficit>=1/10. Hence the proposed Cassidy epsilon .00306086045 is strictly below *every* positive integral triangle deficit.
+
+For four reciprocal terms, there is an exact gap around epsilon: **no positive D of four sorted integer denominators >=2 lies strictly between 1/336 and 1/312.** Both endpoints occur, (2,3,7,48) and (2,3,8,26).
+
+Reproducible finite proof: restrict D<=1/294, i.e. sum>=293/294. First denominator a<=4. At partial sum S with k denominators remaining, next denominator b<=floor(k/(293/294−S)); all partial sums <1, and every proper three-term sum <1 is <=41/42 by the triangle argument, so denominator bound remains finite. Enumerate the sorted denominator bank exactly using rational comparisons. The complete list is (2,3,7,d) d=43..49; (2,3,8,d) d=25,26; (2,3,9,19); (2,4,5,21). Comparing rational deficits gives adjacent values 1/336 and 1/312 around epsilon. No actual Hardy circle-error statement follows; this is an obstruction to a proposed exact finite angle-sum carrier, with a fourth coordinate first enabling the numerical scale.

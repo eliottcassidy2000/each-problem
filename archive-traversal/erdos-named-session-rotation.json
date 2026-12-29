@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2644,
-  "next_id": "mac-mini:2026-06-30:S39",
+  "next_index": 2645,
+  "next_id": "mac-mini:2026-06-30:S40",
   "completed": [
     {
       "index": 2283,
@@ -6332,6 +6332,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02643-AP-lonely-to-farey-clearance.md",
           "commit": "77d351ee8df3207ecb34206e9af5922bad8c8ff4",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2644,
+      "id": "mac-mini:2026-06-30:S39",
+      "source": "0ec8336ca1c82e3cb1918f3945360782c64f7a46",
+      "output": "tournaments/score-classes/erdos-named-02644-mac-mini-s39-nonneutral-backbone-disconnection.md",
+      "commit": "54ef5d51188fd3e7b379d520e737d5d3c376422e",
+      "proof": "Nonneutral self-converse backbone first disconnected at odd order seven, components 8,16,64; 18 nonneutral edges not common-frame; strong core cutoff yields all-order 7,21 exclusion.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/local-update-global-read/erdos-02644-nonneutral-backbone.md",
+          "commit": "09026df1c746af7f7f79e4d8a4120893a8d3ad31",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02644-seven-twentyone-cube.md",
+          "commit": "94fd311926b56dcd0e753b28c84f9928b7ef9fb8",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02644-strong-core-cutoff-and-frame-quotient.md",
+          "commit": "e2372fa7f68f88b93e5f03359d34ac2f07c16677",
           "verified": true
         }
       ]

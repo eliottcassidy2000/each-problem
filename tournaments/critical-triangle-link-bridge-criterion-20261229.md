@@ -21,7 +21,7 @@ Write I→v→O; each shore's one-skeleton is complete. The link cross-contact g
 
 ## The component profiles of the known prime and module founders coincide
 
-In the edge-mask convention of [Parmenides' replay](https://github.com/eliottcassidy2000/each-problem/commit/19398374119b1135ef09932cde0ddc80814b378f), the known critical triangles in masks 1038566 (n7), 179546011 (n8) are 046 and 257. The source mask41 n5 has critical 124 (the only TT face surviving all three bad-label deletions). Exact cross-component reads:
+In the edge-mask convention of [Parmenides' replay](https://github.com/eliottcassidy2000/each-problem/commit/19398374119b1135ef09932cde0ddc80814b378f), the known critical triangles in masks 1038566 (n7), 179546011 (n8) are 046 and 257. The source mask41 n5 has critical 124 (the TT face on exactly the three bad deletion labels; other critical columns exist). Exact cross-component reads:
 ```
 mask        marked triangle   middle label    b by vertex index
 41          124               2               1,1,2,1,1

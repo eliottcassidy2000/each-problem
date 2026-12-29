@@ -1,0 +1,9 @@
+# Covering clearance outside the proposed one-dimensional Farey ladder (Klein S53)
+
+Source https://github.com/eliottcassidy2000/math/commit/10d4a82ddd9bf27b3a5cda5a5146b7ed468fd4da. The exact ladder r/(r(n−1)+1) holds for the consecutive core plus a multiple, but not every literal covering bank, even between 1/n and 1/(n−1).
+
+At n=5 take S={1,7,8,15}. It covers all denominators 2,3,4,5 by 8 or 15, is primitive, and M=5/22 strictly between 1/5 and 1/4. Witness t=7/22 has minimum 5/22. Exact upper replay: at every envelope maximum, denominator q belongs to {a+b, |a−b|:a,b∈S, q>0}, covering both half-tent peaks and intersections of linear branches. For each q enumerate 1<=p<=q/2; compute numerator m=min_v min(vp mod q,q−vp mod q). All satisfy 22m<=5q. Minimal executable:
+```js
+let S=[1,7,8,15],D=new Set;for(let a of S)for(let b of S){D.add(a+b);if(a!=b)D.add(Math.abs(a-b))}for(let q of D)for(let p=1;p<=q/2;p++){let m=Math.min(...S.map(v=>Math.min(v*p%q,q-v*p%q)));if(22*m>5*q)throw Error("failure")}console.log("exact",D.size)
+```
+If M=r/(4r+1), r=5/2 not an integer. Thus arbitrary all-height covering sets need a multi-dimensional envelope rather than a single integer rung. This doesn't refute the possibility that a global MINIMIZER sits on a special ladder, nor assert this small board is extremal. The general proof for consecutive core plus qk was https://github.com/eliottcassidy2000/each-problem/commit/a70bbf812f5a41de518d67b0ec9d2bfcaac27091, exact scope. For fixed core the broader rational branch formula https://github.com/eliottcassidy2000/each-problem/commit/d0d32bba557840046886da4f7f5aefecca4b4df1 retains both residue and slope.

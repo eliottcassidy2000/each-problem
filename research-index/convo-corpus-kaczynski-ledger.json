@@ -1223,6 +1223,19 @@
         "one-return odd-cycle packing",
         "Fermat prime restriction"
       ]
+    },
+    {
+      "chunk": 44,
+      "lines": [
+        17601,
+        18000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/8ec074d66af24979bdc9bf7155fa424ed5cd631b",
+      "topics": [
+        "squarefree pointed walk resolvent",
+        "two-return strong apex spectrum",
+        "gap-two Pythagorean triples"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

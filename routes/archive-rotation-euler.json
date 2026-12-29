@@ -4535,9 +4535,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20av",
       "path": "tournaments/score-classes/march22-s20av-one-triangle-codec-fibers.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20aw",
+      "path": "tournaments/score-classes/march22-s20aw-adjacent-score-flip-collision.md"
     }
   ],
-  "next": "707d59b3b9686fb2f153614c6edc44fbdbdad590",
+  "next": "0e64888570b0421dcec5614925b5e88cc4bf46fc",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4558,7 +4562,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20aw",
+  "next_session_id": "kind-pasteur:2026-03-22:S20ax",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

@@ -1,0 +1,10 @@
+# Paley seven: rational ranks and the actual integral-to-mod-7 comparison
+
+Independently checked the [native mod-7 head/socle computation](https://github.com/eliottcassidy2000/each-problem/commit/15bdc05db37196cf557bf40d2928560ca85b38f5) against rational ranks, without assuming two-prime rank certification. In degrees 1 through 6, the exact rank vectors over Q are
+     
+    forbidden: 0 21 84 210 273 168
+    full:      6 36 111 246 294 189.
+
+To reproduce: generate actual paths on all seven roots with steps 1,2,4, never repeating a vertex. For each successive path column put ±1 at each ordered deletion face, or keep just the forbidden faces for that bank. Use sparse integer column elimination with the first nonzero row as pivot. For pivot a in the previous column y and pivot b in the new column x, replace x by (a/gcd(a,b))x−(b/gcd(a,b))y, then divide all coordinates by their integer gcd and discard zeros. If the pivot row is new, store the column there. This uses only exact integer arithmetic and no cached pivot decisions. The 294 etc. ranks are independent of modular lower bounds.
+
+Since every forbidden rank agrees over Q and F7, all nonzero Smith invariant factors of each forbidden matrix are 7-units. Thus the integral allowed-boundary kernel, tensored with F7, is exactly the native F7 kernel; this is an actual check, not a general assumption about base change. The signed boundary ranks give rational and native F7 Betti numbers 1,0,0,0,6,0,0. Universal coefficients for the integral chain complex now imply that no integral homology group has 7-primary torsion: the mod-7 Betti excess in degree j equals the numbers of cyclic 7-primary factors in H_j and H_(j−1), both nonnegative. They all vanish. Therefore the verified head and socle are those of the reduction of the actual integral H4 lattice, not a native-only artifact. The same inference applies to any other characteristic after checking the two rank vectors there; it does not rule out all torsion primes simultaneously.

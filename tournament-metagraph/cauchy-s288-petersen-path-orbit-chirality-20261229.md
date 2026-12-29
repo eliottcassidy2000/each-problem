@@ -1,0 +1,326 @@
+# S288: the Petersen Hamilton-path encoder gives a distinct converse pair
+
+Source [S288](https://github.com/eliottcassidy2000/math/commit/69d94e337b2bae01205780cf181379353ec14129) observed 240 directed Hamilton paths, H=6961, and palindromic scores, but concluded a unique tournament. The exact correction is two ordinary isomorphism classes, one single converse-merged class.
+
+For an undirected graph G with a directed Hamilton-path order p, define a tournament on the ordered positions by orienting the pair forward exactly when the original vertices are graph neighbors, otherwise backward. This convention makes the path itself forward. For two orders, the literal orientation strings are equal iff the positionwise vertex bijection is an automorphism of G: every pair orientation determines its graph adjacency under the prescribed order. Thus the literal strings correspond bijectively to Aut(G)-orbits of directed Hamilton paths. The action is free (a fixed complete path order fixes every vertex). A reversed path produces the converse tournament after reversing position labels. This does not by itself imply that the resulting ordinary classes are distinct, since an isomorphism of the produced tournaments need not preserve the marked order.
+
+For Petersen G=KG(5,2), enumerate the ten 2-subsets lexicographically, graph adjacency iff disjoint. Recursive path growth gives exactly 240 complete directed paths. The path strings form exactly two sets of 120, exchanged by path reversal. Exact representatives and tournament score data:
+[
+  {
+    "s": "100100100100000011001000100010100001001100101",
+    "p": [
+      0,
+      7,
+      3,
+      4,
+      9,
+      1,
+      5,
+      8,
+      2,
+      6
+    ],
+    "count": 120,
+    "H": 6961,
+    "d": [
+      3,
+      2,
+      3,
+      4,
+      3,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "tri": 28
+  },
+  {
+    "s": "100100010100010001000001100100100001001100101",
+    "p": [
+      0,
+      7,
+      3,
+      4,
+      9,
+      1,
+      6,
+      2,
+      8,
+      5
+    ],
+    "count": 120,
+    "H": 6961,
+    "d": [
+      3,
+      2,
+      3,
+      4,
+      3,
+      6,
+      5,
+      6,
+      7,
+      6
+    ],
+    "tri": 28
+  }
+]
+Here the bit string records graph edges in lexicographic positions i<j; one means the forward tournament arc. The corresponding ordinary tournament arrays are:
+[
+  [
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  ],
+  [
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  ]
+]
+
+Both have the same H=6961, 28 directed triangles, and degrees (2,3,3,3,4,5,6,6,6,7) after sorting. But the unique score-2 vertex in the first has out-neighbor score multiset {3,6}, while in the second it has {3,5}. Thus the two tournaments are not isomorphic, without relying on brute-force isomorphism. Reversal of the ordered position labels is a converse isomorphism between them. Degree-compatible exhaustive bijections confirm both automorphism groups are trivial, and neither tournament is self-converse:
+{"aut0":[[0,1,2,3,4,5,6,7,8,9]],"aut1":[[0,1,2,3,4,5,6,7,8,9]],"iso":[],"anti":[],"otherAnti":[[9,8,7,6,5,4,3,2,1,0]]}
+In particular palindromic scores and scalar Hamilton count do not force self-converseness. Aut(Petersen) acts freely on the 240 directed path orders, with two literal orbits; its 120 undirected orders form exactly one free orbit. The path labels are therefore essential: the encoder gives one converse pair but no canonical unique ordinary tournament.
+
+Replay algorithm: generate all simple directed Hamilton orders by checking adjacency of successive vertices, convert each to the Boolean upper-triangle graph-contact string, group equal strings, compute H via subset DP dp[S,v]=Σ_{u∈S\v} dp[S\v,u] A_uv. Check the marked unique score-2 vertex and enumerate score-preserving bijections for the optional automorphism certificate. Exact mean for the uniform ten-site tournament is 10!/2^9=7087.5, so H/mean ≈0.982; this numerical closeness is not quasirandomness or a general spectral claim.
+
+Three archive lenses: [Petersen support-preserving reductions](https://github.com/eliottcassidy2000/math/commit/bccc56795ee4e11d0d82f55185abbd57de97f367), [marked graph/tournament parity shell](https://github.com/eliottcassidy2000/math/commit/2eea7a69eea598e1ccb72e48cbaa9208ed4d3172), and [one-tiling cross-table](https://github.com/eliottcassidy2000/math/commit/8f122748cb203865e346f5ee74b810b95718a885). The [peer regular converse recursion](https://github.com/eliottcassidy2000/each-problem/commit/1b48bfbf90671f8cfa98c025e6a023a093ab8a8b) makes the same distinction between a score restriction and actual symmetry. The [previous Petersen edit-distance result](https://github.com/eliottcassidy2000/each-problem/commit/73b8593d72fd040581095bbf27cb93309d6afb4e) is another native graph versus tournament-carrier comparison, not the same object.
+
+There is no inference from the order-ten graph construction to a degree-57 Moore obstruction, the Fermat-prime count, or any of the ambient conjectures.

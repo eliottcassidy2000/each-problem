@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 364,
+  "next_index": 365,
   "completed": [
     {
       "index": 5227,
@@ -3309,6 +3309,12 @@
       "id": "S89c",
       "commit": "f63ca9d2304570ee2b2cb55318ed160e51179b52",
       "path": "tournament-structure/hardy-s89c-named-succession-mask-neighborhood-transfer.md"
+    },
+    {
+      "index": 364,
+      "id": "S112",
+      "commit": "256fbeee0db22b0e1b3de4c4f260477c78e93b2f",
+      "path": "number-theory/hardy-s112-golden-shadow-quadratic-field-collision-clock.md"
     }
   ],
   "initial_manifest": {

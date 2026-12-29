@@ -1,0 +1,11 @@
+# Exact parallel meta-evaluation audit
+Source [kind-pasteur S20ah](https://github.com/eliottcassidy2000/math/commit/c87b27936c80a97af3caff0c3bc9cb40a2cb5fbe). Reconstructed all 1024 labeled order5 boards under vertex permutations, retained minimal lexicographic masks, added simple adjacency iff one physical arc flip connects distinct classes. This is the unmerged class graph (not the converse-merged quotient).
+
+Canonical representative masks (bit1 smaller→larger, lex pair order): [0,2,4,5,8,9,10,11,12,40,41,76].
+Hamilton heights: [1,3,5,3,9,5,9,3,11,15,13,15].
+Adjacency lists indexed in the displayed order: [[1,2,4,3,5,7],[0,2,6],[3,0,8,10,1,6,4],[2,0,5,9],[5,6,8,0,9,2],[4,7,0,6,10,8,3],[7,4,1,5,10,8,2],[6,5,0],[5,4,2,10,11,6],[10,3,4],[9,6,2,8,5,11],[10,8]].
+Independent subset enumeration gives I(z)=1+12z+36z²+38z³+16z⁴+2z⁵, total30 edges, independence5, I(2)=793. Hamilton path subset DP on the undirected graph (both orientations counted) gives10964; rooted cycle DP gives232 oriented Hamilton cycles modulo rotation; hence 2784 closable and8180 nonclosable paths. Grounded Kirchhoff determinant by Bareiss gives2347680 spanning trees. Six radius-two vertices have indices2,4,5,6,8,10. These verify the source's parallel numbers in its stated convention.
+
+**Exact nonreal-root certificate (not a numerical root plot).** If I were real-rooted, all roots would be negative because its coefficients are positive. Write I(z)=∏_{i=1}^5(1+α_i z), with α_i real. Newton sums p_j=Σ α_i^j computed from coefficients are
+(p0,…,p8)=(5,12,72,546,4352,35122,284412,2305336,18691296).
+The 5×5 Hankel matrix [p_(i+j)] for 0≤i,j≤4 would be a Gram matrix of real column vectors (α_l^i), hence positive semidefinite. Its exact integer determinant is −2010928 (Bareiss or expansion), contradiction. Thus a genuine complex pair exists. Leading 2×2,3×3,4×4 minors are positive (216,19692,521792), so the lower moment tests miss the obstruction. This is more specific than “has a claw”: the presence of an induced claw does not by itself prove nonreal independence roots. No all-order theorem about either metagraph or tournament conflict graph follows.

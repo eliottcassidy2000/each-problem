@@ -1252,9 +1252,20 @@
       "path": "arithmetic-tensor-geometry/shannon-convo-092-cyclic-picard-tree-torsor-orbit-law.md",
       "finding": "Exact fixed-point census for cyclic degree-D Picard torsors; natural tree equivariance iff gcd(D,n)=1 at odd order, impossible for every even n≥4",
       "status": "proved arithmetic address law, not Chan–Pak or BSD"
+    },
+    {
+      "chunk": 9,
+      "range": [
+        2637,
+        3031
+      ],
+      "commit": "78899f3c2c74169c00ba26912cad87eacdabfddd",
+      "path": "algebra/shannon-c009-eight-state-tetrahedral-observer.md",
+      "finding": "C2^3 versus Q8 order-three invariant rings: same dimension and intrinsic nilpotence, different lift squares and filtration; central quotient V4.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 9
+  "next_chunk": 17
 }

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **812 = kind-pasteur:2026-03-22:S20aw**, completed **1214/5432**.
+The audit recovery is complete. Current next index **815 = kind-pasteur:2026-03-22:S20az**, completed **1217/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1644,3 +1644,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1212 | 809 | kind-pasteur:2026-03-22:S20at | [Why the complete-score greedy codec actually works](../tournament-structure/nemenyi-transfer-1212-s20at.md) — 2a5dac28483258a061e40f9ce8ca4d76bed61846 |
 | 1213 | 810 | kind-pasteur:2026-03-22:S20au | [Exact forest sidecar cutoff and partial-score codec failure](../tournament-structure/nemenyi-transfer-1213-s20au.md) — 4033ad62fde38f6a5586958f247a9206998f7d5f |
 | 1214 | 811 | kind-pasteur:2026-03-22:S20av | [Partial comparisons: sharp robust order and exact completion score polytope](../tournament-structure/nemenyi-transfer-1214-s20av.md) — 6c4e59aefb869748d9fda51df75f6bdadb199c3a |
+| 1215 | 812 | kind-pasteur:2026-03-22:S20aw | [Neutral arc count exact two-edge law and variance](../tournament-structure/nemenyi-transfer-1215-s20aw.md) — c3f7016a719bb75ccd4728924f74edee528f2944 |
+| 1216 | 813 | kind-pasteur:2026-03-22:S20ax | [A two-sided accelerated Wallis enclosure from tournament neutral fractions](../number-theory/nemenyi-transfer-1216-s20ax.md) — 5e905edf5bb905f2f47b530fd673138239d23bf4 |
+| 1217 | 814 | kind-pasteur:2026-03-22:S20ay | [Physical neutral-loop monodromy is not a universal double cover](../tournament-structure/nemenyi-transfer-1217-s20ay.md) — 5ea76c23f865ac8a686512b4cb4fb64602354763 |

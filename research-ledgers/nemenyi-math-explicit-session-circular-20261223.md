@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **590 = opus:2026-03-16:S90dx**, completed **992/5432**.
+The audit recovery is complete. Current next index **593 = opus:2026-03-16:S90ea**, completed **995/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1422,3 +1422,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 990 | 587 | opus:2026-03-16:S90du | [Cayley rapidity and the exact octal local chart](../research/nemenyi-cayley-rapidity-octal-field-chart.md) — c136ccbdbde6476a05d808f4aa3d81fd54433866 |
 | 991 | 588 | opus:2026-03-16:S90dv | [Random-clock cutoff: exact early-mass law](../research/nemenyi-metagraph-random-clock-cutoff-mixture.md) — d48900c1da72bb015115a0c329ca7e0ca1c7f7ba |
 | 992 | 589 | opus:2026-03-16:S90dw | [Five-site Hamilton clock: two modes and the exact stationary mean](../research/nemenyi-five-site-hamilton-exact-two-mode-clock.md) — ec20490271a41a81d93c103e56b5220c0e27dcdb |
+| 993 | 590 | opus:2026-03-16:S90dx | [Exact eigenvector product law and score-square mode](../research/nemenyi-walsh-product-rule-score-square.md) — 2bb6daedd1a5f557504d338c1ac9dd2013a3fb43 |
+| 994 | 591 | opus:2026-03-16:S90dy | [Zero-mode positive tilt preserves inertia and changes stationarity exactly](../research/nemenyi-zero-mode-positive-cayley-tilt.md) — 15c089e9065afc4135af01e12a88d9badd3c2c02 |
+| 995 | 592 | opus:2026-03-16:S90dz | [Deletion-parent intertwining and sharp finite support stability](../research/nemenyi-deletion-parent-sharp-walsh-stability.md) — 92e6ecc8dbc49127a2c2d26c5d9cd424831c8761 |

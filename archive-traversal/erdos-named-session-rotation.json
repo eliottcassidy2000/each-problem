@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2680,
-  "next_id": "mac-mini:2026-06-30:S75",
+  "next_index": 2681,
+  "next_id": "mac-mini:2026-06-30:S76",
   "completed": [
     {
       "index": 2283,
@@ -7340,6 +7340,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02679-from-joint-equidistribution-to-affine-resonance.md",
           "commit": "8f5734ecb24b412693a8096100d1b2b6ecb6e92d",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2680,
+      "id": "mac-mini:2026-06-30:S75",
+      "source": "b6e6a1e1f65b323fa0141d86af4305278a6f1633",
+      "output": "lonely-runner/erdos-named-02680-mac-mini-s75-seven-patch-spanning-tree-fence.md",
+      "commit": "253a9e2d721792a613792307f28635a5a5061c04",
+      "proof": "Exact pair overlap minimum 7/549 at ratio 1:12; seven high patches cannot cover a fixed core if the gcd>=G graph is connected and G>180J/ell, by a named spanning tree; corrected multisped tariff.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/forest-overlap/erdos-02680-gcd-tree-certificate.md",
+          "commit": "eb05b0bfb16b8b446f2778d2754979517a5c2f40",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02680-seven-patch-183-boundary.md",
+          "commit": "405b2cd8c1e957b6007b1a02739a2080aba06bee",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02680-s75-fourier-to-forest-register.md",
+          "commit": "c0668a562369bf9f62d45503f845388e665fd37c",
           "verified": true
         }
       ]

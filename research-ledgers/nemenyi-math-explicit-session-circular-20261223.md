@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **578 = opus:2026-03-16:S90di**, completed **980/5432**.
+The audit recovery is complete. Current next index **581 = opus:2026-03-16:S90do**, completed **983/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1410,3 +1410,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 978 | 575 | opus:2026-03-16:S90df | [Neutral flip asymptotic: twin and four-cycle sectors](../research/nemenyi-neutral-flip-twin-four-cycle-asymptotic.md) — 921d65317578d816c09e9e97e40fde6499d7a65b |
 | 979 | 576 | opus:2026-03-16:S90dg | [Sharp continuous-time metagraph mixing cutoff](../research/nemenyi-metagraph-continuous-time-quarter-wedge-cutoff.md) — 05a4682c6524fa2e97d2e4e1dbf0217f9a145efd |
 | 980 | 577 | opus:2026-03-16:S90dh | [Unsigned and tournament Burnside counts separate at two explicit sectors](../research/nemenyi-graph-versus-tournament-burnside-two-corrections.md) — 3538bf4ccd7ce3d426143334cfb0558e049efb1b |
+| 981 | 578 | opus:2026-03-16:S90di | [Tournament Burnside first three nonidentity terms](../research/nemenyi-tournament-burnside-three-five-cycle-expansion.md) — 1f57cfa532f7c3068ad359b2f113e1e38e5331c9 |
+| 982 | 579 | opus:2026-03-16:S90dj-dm | [Exact denominator of quotient flip eigenvalues](../research/nemenyi-metagraph-eigenvalue-denominator-exact.md) — b20f11e80a846143d66865e12242d6786755b434 |
+| 983 | 580 | opus:2026-03-16:S90dn | [Nonlazy quotient mixing cutoff via signed top-shell control](../research/nemenyi-nonlazy-tournament-metagraph-cutoff.md) — b08919dd171854768bd7efb15d597af6d425d0dd |

@@ -1549,9 +1549,20 @@
       "path": "research/shannon/C007-gap-248-mod24-dihedral-cube-20261229.md",
       "finding": "Mod24 physical gap 2/4/8 perfect matchings create regular D8 cube; exact parity-frame census.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 64,
+      "range": [
+        27645,
+        28007
+      ],
+      "commit": "22ec2957ed028256c7c4e5662fccf73b494ee33f",
+      "path": "research/shannon/C064-binary-defect-rank-sharp-matching-triangle-20261229.md",
+      "finding": "Exact rank identity for arbitrary binary defect graph, sharp sparse nullity and classification (matching/one triangle).",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 64
+  "next_chunk": 72
 }

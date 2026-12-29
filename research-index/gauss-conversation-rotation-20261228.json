@@ -2059,7 +2059,21 @@
         "8 versus 12 geometry",
         "nonpsychological model"
       ]
+    },
+    {
+      "id": "T34.3",
+      "commit": "bd149f5ef0fdde53adf4f8d3d2665ee9ef74dc27",
+      "topics": [
+        "Schanuel implies four exponentials",
+        "Ramanujan critical ties",
+        "one-eighth wedge",
+        "bounded-error lattice microcosm",
+        "Berggren parabolic cylinder",
+        "Collatz valuation threshold",
+        "cycle versus unbounded orbit",
+        "Chan–Pak parent address"
+      ]
     }
   ],
-  "next": "T34.3"
+  "next": "T08.3"
 }

@@ -1,0 +1,7 @@
+# Regular disjoint-triangle packing differs from the doubly regular value by an exact edge variance
+
+Source https://github.com/eliottcassidy2000/math/commit/b17e63404c8e4f0901e136dac4dcebfaa7e56ca4 (S209). Let T be regular on n=2m+1 sites and c_3 count its directed triangles. Every vertex belongs to t=m(m+1)/2 cyclic triples: its out-neighbor shore has m vertices; their summed outdegree m² minus internal arcs m(m−1)/2 counts arcs to the in-neighbor shore exactly. Thus c_3=nt/3. For each directed edge e let t_e count cyclic triangles containing it. Sum t_e=3c_3=nt; mean edge load μ=t/m=(m+1)/2=(n+1)/4.
+
+Let d_2 count unordered disjoint triangle pairs; o_j intersecting pairs meeting in j vertices (j=1,2). Then o_1+2o_2=n binom(t,2), o_2=Σ_e binom(t_e,2), and d_2=binom(c_3,2)−o_1−o_2. Combining,
+d_2 = binom(c_3,2)−n binom(t,2) + binom(n,2) μ(μ−1)/2 + (1/2)Σ_e(t_e−μ)².
+This is exact at every odd order. Consequently, whenever a doubly regular tournament exists (and μ is integral), it MINIMIZES the number of disjoint directed triangle pairs among regular tournaments, with equality iff all arc triangle loads equal μ. For regular tournaments with n≡1 mod4, μ half-integral and the same formula gives a lower bound by adding binom(n,2)/8, attained only if loads differ by at most one. The formula explains why uniform triangle balance is not the correct monotone for the positive pair-packing term in Hamilton counts; longer cycles and higher packs remain separate. It is not a statement of Hamilton extremality or Schur-concavity.

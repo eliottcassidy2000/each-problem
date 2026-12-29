@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 386,
+  "next_index": 387,
   "completed": [
     {
       "index": 5227,
@@ -3441,6 +3441,12 @@
       "id": "kind-pasteur:2026-03-15:S116g5",
       "commit": "0d0d585a73468fc3cdfb9eafee25d3fd324d021a",
       "path": "research/tournaments/hardy-s116g5-sharp-dyadic-vacancy-cone-floor.md"
+    },
+    {
+      "index": 386,
+      "id": "kind-pasteur:2026-03-15:S116h",
+      "commit": "e08e486d27f4445982c1ec5c6c76b221695b6382",
+      "path": "research/tournaments/hardy-s116h-five-cycle-rigidity-minimum-width.md"
     }
   ],
   "initial_manifest": {

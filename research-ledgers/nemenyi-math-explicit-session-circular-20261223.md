@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **953 = kind-pasteur:2026-03-23:S20cu**, completed **1355/5432**.
+The audit recovery is complete. Current next index **956 = kind-pasteur:2026-03-23:S20cx**, completed **1358/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1788,3 +1788,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1353 | 950 | kind-pasteur:2026-03-23:S20cr | [Blue-black staircase isotropy fails on both labeled flips and merged edges at size five](../tournaments/nemenyi-transfer-1353-s20cr.md) — b71c23c56096de6149383f0882f85da7e983d91b |
 | 1354 | 951 | kind-pasteur:2026-03-23:S20cs | [The proposed even principal-path EGF counts colored ordered partitions and has an exact growth law](../enumerative-combinatorics/nemenyi-transfer-1354-s20cs.md) — 369a2b381cd2f8d0bb377661c91636fb363ddc31 |
 | 1355 | 952 | kind-pasteur:2026-03-23:S20ct | [Two staircase transpositions generate a full S3 action and exact orbit census](../tournaments/nemenyi-transfer-1355-s20ct.md) — dca1b375eb78655c12d3a63419871101f243273a |
+| 1356 | 953 | kind-pasteur:2026-03-23:S20cu | [Every nonloop metagraph edge already lifts to a single fixed-Hamilton-path chart](../tournaments/nemenyi-transfer-1356-s20cu.md) — a3fba71c373731f34ff0f0a57b65e5bae8fdb6d8 |
+| 1357 | 954 | kind-pasteur:2026-03-23:S20cv | [Fixed Hamilton chart mean and apex response follow an exact even-run expansion](../tournaments/nemenyi-transfer-1357-s20cv.md) — d89efcffbf9215ccd4e0cbc46c0ca6f6933156d6 |
+| 1358 | 955 | kind-pasteur:2026-03-23:S20cw | [Recursive staircase overlap is a genuine product before quotient, and black interior edges persist forever](../tournaments/nemenyi-transfer-1358-s20cw.md) — 76d90225f863e921de171af95948880ea1e14978 |

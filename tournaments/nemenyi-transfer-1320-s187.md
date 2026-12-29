@@ -1,0 +1,9 @@
+# Almost every fixed-radius metagraph ball is a literal Hamming ball
+
+Source: [S187](https://github.com/eliottcassidy2000/math/commit/9d3b95a4f04ff384e030926877fa1314b01b5a53).
+
+Fix radius r≥1 and n→∞. The map from the labeled Hamming ball B(T,r) to unmarked classes surjects onto the quotient ball: lift a shortest sequence of arc flips by relabeling its intermediate boards. If no nonidentity permutation π has d(T,πT)≤2r, then the map is injective. Conversely for a transposition in that range the two Hamming balls intersect, yielding X and its distinct transposed partner inside B(T,r); a transposition fixes no tournament. For a swap of u,v, d(T,πT)=1+2J, where J is the number of differing contacts to other vertices; J~Bin(n−2,1/2). Its near-twin probability is 2^{−(n−2)}Σ_{j=0}^{r−1}binom(n−2,j).
+
+Any two distinct swaps in this range have composition moving 3 or 4 vertices and within 4r mismatches of T by the triangle inequality. General support≥3 near-permutation probability is O_r(n^{8r+4}2^{−2n}) by the signed orbit-loss argument of the previous transfer, now allowing at most 4r discrepancy bits. More precisely it bounds the sum over all such permutations, and inclusion-exclusion over pairs of swaps only costs another polynomial n^4. Burnside transfers this estimate to uniform classes since nonidentity automorphisms already belong to the support≥3 exceptional set. Thus probability the r-ball fails to inject is exactly
+ m·2^{−(n−2)}Σ_{j=0}^{r−1}binom(n−2,j)+O_r(n^{8r+8}2^{−2n}).
+Outside this event its number of vertices is Σ_{j=0}^r binom(m,j). For induced adjacency, exclude permutations within 2r+1 mismatches; the same reasoning gives leading near-twin sum through j=r. This refines the old edge approximation from a scalar to a marked local geometry. The metagraph is locally hypercube-like, not globally complete.

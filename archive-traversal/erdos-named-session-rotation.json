@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2682,
-  "next_id": "mac-mini:2026-06-30:S77",
+  "next_index": 2683,
+  "next_id": "mac-mini:2026-06-30:S78",
   "completed": [
     {
       "index": 2283,
@@ -7396,6 +7396,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02681-s76-flat-limit-not-finite-atom.md",
           "commit": "4496224710e699ebbc11d2e6e422933ac92abc56",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2682,
+      "id": "mac-mini:2026-06-30:S77",
+      "source": "233aacb6bbacb8330c31fb15e946526bc17368db",
+      "output": "lonely-runner/erdos-named-02682-mac-mini-s77-primitive-depth-replication.md",
+      "commit": "0ecf9d60cbaf40224c7bc30eeb3d20de5a4bebf8",
+      "proof": "Primitive prime replication: fixed H with every optimal denominator multiplied by P and b_P=P-2ceil(PH)+1 lifts per atom. Covering d-speed family P..(d−1)P,d(d+1) has M=1/d and arbitrarily deep optimum; 20,334 exact lifts. Marked band forcing only local.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/phase-replication/erdos-02682-primitive-depth-lift.md",
+          "commit": "0c34b9bfc82bd866b454bed9a9d03cd6f86f2197",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02682-13-14-182-depth-family.md",
+          "commit": "16f171d963296749a1d32a3d5bef8901b232c179",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02682-s77-marked-band-and-depth-counterfamily.md",
+          "commit": "cbb26d48342b218c61bd25c28f77a694728715f2",
           "verified": true
         }
       ]

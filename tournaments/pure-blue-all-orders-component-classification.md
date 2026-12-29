@@ -1,0 +1,19 @@
+# Complete classification of literal pure-blue tournament charts
+
+A Hamilton path is blue if reversal of its ordered vertex list is an anti-automorphism. The empty tournament is harmless if admitted. A nonempty tournament is pure-blue precisely when its ordered strong components are **a palindrome of singletons and directed triangles, with the option of one regular five-tournament at the center**.
+
+## Even-order strong exclusion
+
+Assume the strong tournament is pure-blue and take a directed Hamilton cycle. Two consecutive path reversals multiply to rotation by two, an automorphism. If n is divisible by four, this automorphism has even order, impossible: an even-order permutation has a nontrivial involutory power, and any involution exchanges some two vertices and reverses their arc.
+
+For n=2m with m odd, this rotation has shores A_i and B_i, i modulo m. Each internal shore is circulant, with the same outstep set S in both: one cycle path's reversal sends A_i to B_{m-1-i} and reverses arcs. Let C be the cross outstep set, A_i→B_{i+u} iff u∈C. Both C and its complement are nonempty by the original cycle. The two shores have distinct degrees, (m−1)/2+|C| and (m−1)/2+m−|C|, because m is odd. Every anti-automorphism therefore interchanges the shores. In particular every directed Hamilton cycle must alternate: a same-shore arc could be cut to give a Hamilton path whose endpoints are in the same shore, contradicting blueness.
+
+For each d=+1,−1, choose u∈C with u−d∉C (otherwise C is invariant under addition of a generator). There is an alternating directed Hamilton cycle with coordinates A_(rd), B_(rd+u) in that order for r=0,…,m−1. Swap A_0 and B_(jd+u) at nonadjacent positions, 1≤j≤m−2. The four new edges are internal to the shores, with steps (j+1)d and −jd, each twice. If both steps belong to S, the switched cycle is directed and nonalternating, impossible. Hence the normalized S/d is downward closed by one on 1,…,m−1: if j+1∈S/d then j∈S/d. As its size is (m−1)/2, it must be the initial interval of that length. Imposing this for +1 and −1 is contradictory for m≥3. Order two is not strongly connected.
+
+## Strong paired components and the whole tournament
+
+The [odd classification](https://github.com/eliottcassidy2000/each-problem/commit/86dc49675d8919d978fc77fb308376df6c9821c2) says a nontrivial odd strong pure-blue tournament is the directed triangle or the regular five-tournament. The argument has a useful separate corollary: if a strong tournament has only one Hamilton-path chart (H=|Aut|), then it is a singleton or directed triangle. Indeed, on each Hamilton cycle every cut gives a path in the same automorphism orbit, so one-step cycle rotation is an automorphism. This forces n odd. The odd two-swap classification uses only this rotation property and thus applies here unchanged. The regular five-tournament has 15 paths by the explicit order-five list in that proof. It has only five automorphisms: translations act transitively; the stabilizer of a vertex embeds in Sym(2)×Sym(2) on its in/out neighbors and so must be trivial (no even-order tournament automorphisms). It therefore has three, not one, charts.
+
+A tournament's Hamilton paths concatenate Hamilton paths of its strong components in their canonical order. For a palindrome of paired converse components, reversal of a path is an anti-automorphism iff the two chart words of each paired component are converse reversals, and the middle chart (if present) is blue. The choices in the components are independent. Consequently every full path is blue iff every paired component has just one chart and matches its converse partner, and the middle component is pure-blue. By the two strong classifications this gives exactly the stated component sequence. It also directly proves sufficiency.
+
+Scope: all finite tournaments, literal path-chart reflection, no claim about individual edge-color counts or the Chan–Pak spectrum.

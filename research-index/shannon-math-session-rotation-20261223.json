@@ -4016,10 +4016,18 @@
       "output": "research/shannon/S501-carousel-triangle-packing-deficit-and-flip-energy-20261229.md",
       "commit": "7254d4e3fc1083c8453a9d6700caf50e5d65e4f6",
       "proof": "Exact all-regular disjoint triangle packing deficit, single-carousel-flip energy, convex incidence extremality and edit stability."
+    },
+    {
+      "index": 194,
+      "raw_index": 195,
+      "id": "kind-pasteur:2026-03-12:S59b",
+      "output": "research/shannon/S502-carousel-two-three-disjoint-support-generating-laws-20261229.md",
+      "commit": "9ec033bafffc40a9ac50a7fab243b3f92f87e8a1",
+      "proof": "Exact bivariate/trivariate bad support polynomials and all-size disjoint cyclic support counts; 283 literal subset checks."
     }
   ],
-  "next_index": 194,
-  "next_id": "kind-pasteur:2026-03-12:S59b",
+  "next_index": 195,
+  "next_id": "kind-pasteur:2026-03-12:S59c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -4048,6 +4056,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 195,
+  "raw_next_index": 196,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

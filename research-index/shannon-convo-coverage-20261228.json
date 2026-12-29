@@ -1505,9 +1505,20 @@
       "path": "number-theory/shannon-convo-C020-floor-rectangle-primality-defect.md",
       "finding": "Composite Ferrers rectangle defect gives exact primality criterion and sharp prime-square equality.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 82,
+      "range": [
+        35888,
+        36418
+      ],
+      "commit": "202339fcec964e487529967c70b6c6398055a9f8",
+      "path": "fermat-primes/shannon-convo-C082-euler-two-power-certificate-rigidity.md",
+      "finding": "Exact Euler two-power Fermat certificate classification; no higher power-of-two degree repair.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 82
+  "next_chunk": 55
 }

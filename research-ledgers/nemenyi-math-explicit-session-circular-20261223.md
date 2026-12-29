@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **869 = kind-pasteur:2026-03-22:S20m**, completed **1271/5432**.
+The audit recovery is complete. Current next index **872 = kind-pasteur:2026-03-22:S20p**, completed **1274/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1704,3 +1704,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1269 | 866 | kind-pasteur:2026-03-22:S20j | [Exact directed-cycle packing polynomial recurrence](../tournament-hamilton-paths/nemenyi-transfer-1269-s20j.md) — d308aac82e0f455f344cce70e1d44327d4b4b7ea |
 | 1270 | 867 | kind-pasteur:2026-03-22:S20k | [Corrected Coxeter angle counts and the exact score-energy identity](../tournament-score-geometry/nemenyi-transfer-1270-s20k.md) — 02ae0e1b903ed2f7cc2ce56eb4f885f2b26caac1 |
 | 1271 | 868 | kind-pasteur:2026-03-22:S20l | [Full cube flip census validates five-site missing delta and identifies six-site gaps](../tournament-metagraph/nemenyi-transfer-1271-s20l.md) — d563df8782200885a7ac36773f416ca67a913c2d |
+| 1272 | 869 | kind-pasteur:2026-03-22:S20m | [Exact score variance attribution versus scalar angle attribution](../tournament-hamilton-paths/nemenyi-transfer-1272-s20m.md) — 35e5bb1f004ee9d6aabb341cde0a4cace9d51d1d |
+| 1273 | 870 | kind-pasteur:2026-03-22:S20n | [Reversed almost-source/sink pair requires the two-color pack observer](../tournament-hamilton-paths/nemenyi-transfer-1273-s20n.md) — 4080c4a4a10afa520ae5774e734f42356a6d59c0 |
+| 1274 | 871 | kind-pasteur:2026-03-22:S20o | [Almost-source/sink fibers classified by the two marked inner defects](../tournament-score-geometry/nemenyi-transfer-1274-s20o.md) — e092aa7f41743b3bbeab49c66adc2ddc57eda992 |

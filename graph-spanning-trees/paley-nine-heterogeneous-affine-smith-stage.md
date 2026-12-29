@@ -1,0 +1,21 @@
+# The first heterogeneous 3-adic Smith stage is an affine moment matrix
+
+Use the nine-site rook rail and its complement, with each spoke weight w_xy a positive multiple of 3. Let d_xy=w_xy/3 mod 3 and m_xy=(1,x,y)^T on F₃². In the critical group there are nine nonunit 3-primary stages, and exactly
+
+    4 + rank₃( Σ_(x,y) d_xy m_xy m_xy^T )
+
+of those have exponent one. The other stages have exponent at least two. This answers the first genuinely heterogeneous low-valuation stage left by the [uniform theorem](https://github.com/eliottcassidy2000/each-problem/commit/4d49343ebb933e1dbf12e477920e5fe615787c12), not their full Smith list. Modulo-nine common weights give the uniform answer four; three noncollinear changed sites with equal nonzero increment in w/3 give seven. Dependence on locations is unavoidable.
+
+## First divided form
+
+For any integral symmetric matrix L, the bilinear form u^T L v/3 mod 3 on ker(L mod 3) is well-defined with any integral lifts. The rank of this form is exactly the number of Smith exponents one: split the mod-three unit block by congruence, divide the remaining block by three and take its rank. Equivalently it is the induced linear map from the mod-three kernel into the mod-three cokernel.
+
+For the rook rail, A=6I−J₃⊗I−I⊗J₃. Its kernel K mod 3 consists of 3×3 arrays with all row sums equal to t and all column sums equal to −t. It has dimension five, and all its arrays have total sum zero. The complementary rail has the same kernel: if N=J₃⊗I+I⊗J₃ mod 3 then B=N−N²/2, and I−N/2 is a unit since N³=0. Since A+B=9I−J₉, pairing their first divided forms on K gives zero (each lift has total sum divisible by three). Denote the two forms by Q and −Q.
+
+The radical of Q is exactly the affine functions spanned by 1,x,y. Indeed A sends each coordinate function to three times that coordinate minus three times the all-ones vector; the row or column sum conditions annihilate it after division. Constants lie in the radical as well. To see rank at least two, take the row-major vectors (1,2,0,2,1,0,0,0,0) and (0,2,2,1,0,0,1,0,0); their Q Gram is diag(2,1) over F₃. Thus Q has rank two and the displayed affine radical is exact.
+
+The two-rail matrix has kernel K⊕K mod 3 (rank eight on eighteen sites, with one free Smith stage). Its first divided form is Q(u,u')−Q(v,v')+D(u−v,u'−v'), where D is diagonal weight d_xy restricted to K. Set t=u−v, leaving the second variable v. The matrix becomes [[Q+D,Q],[Q,0]]. Choosing a complement to rad(Q), the nondegenerate cross block contributes rank four regardless of D; the upper-left residual on rad(Q) is exactly D restricted to that radical. For instance the inverse of the nondegenerate paired block has zero top-left block, so eliminating it makes no correction to the residual. In affine coordinates that residual is the claimed 3×3 moment matrix.
+
+All six functions 1,x,y,x²,xy,y² are linearly independent on the 3×3 grid (successive degree≤2 interpolations). Therefore each symmetric 3×3 matrix is realized by exactly 27 of the 3^9 digit patterns. Exact scan of the 729 matrices gives rank counts 1,26,234,468 for ranks 0,1,2,3; independent modular Smith elimination on 250 positive heterogeneous fixtures agrees with the formula.
+
+Archive lenses: [Habiro first Bockstein](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/habiro_binary_rank_two_integral_bockstein_all_degrees_20261210.md) keeps the lift lost by a mod-p test; [affine moment types](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/04-computation/affine_symmetric_lp_kpswf6.py) suggests the affine basis instead of an unordered weight histogram; [ternary root extensions](https://github.com/eliottcassidy2000/math/blob/dad137c0f78f87a4d10e7d975c0a1f4cf2d0231c/05-knowledge/results/overnight_research_20261029/ternary_root_extensions.py) retain the restricted radical before computing marked Smith stages. Compare the atlas's [marked integral lattice](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/marked-integral-lattice/README.md). The next stage needs the next divided form on the actual residual radical, not just the scalar sum controlling tree cardinality.

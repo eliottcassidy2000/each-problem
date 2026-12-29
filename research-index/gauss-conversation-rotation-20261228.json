@@ -1897,7 +1897,17 @@
         "prime admissibility",
         "robust residue coverage"
       ]
+    },
+    {
+      "id": "T14.4",
+      "commit": "56dbd7d0f6eea37e2e596e50230a0b9c021d837a",
+      "topics": [
+        "boundary mixed difference",
+        "dyadic Burnside",
+        "strong component decomposition",
+        "Fano and Moore caveats"
+      ]
     }
   ],
-  "next": "T14.4"
+  "next": "T29.1"
 }

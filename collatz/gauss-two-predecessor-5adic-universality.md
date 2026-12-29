@@ -1,0 +1,15 @@
+# Exact two-predecessor universality for 5-adic landing classes
+
+Extend https://github.com/eliottcassidy2000/each-problem/commit/9162ea8b58271b595b143fa657eabf26efad2ff6. For every e>=0,f>=1, every positive odd 3-unit y can be reached by exactly two accelerated odd steps from some positive odd z in the landing progression z≡a mod(3^e 5^f) **iff 5 does not divide 3a+1**. The starting representative may be made arbitrarily large. This is an exact universality criterion for two bridges, not a convergence proof.
+
+Write u=(2^j y−1)/3, z=(2^i u−1)/3. Requiring z≡a imposes
+  2^i(2^j y−1) ≡ 9a+3 mod 5^f.
+If 5|3a+1 and y is divisible by 5 (choose such an odd 3-unit), the left side is a unit mod5 whereas the right side is zero, impossible.
+
+Conversely assume c=9a+3 is a unit mod5. Put J=ord_(5^f)(2)=4·5^(f−1); 2 generates these units by ord5(2)=4 and v5(2^4−1)=1 followed by elementary order lifting. The parity of j must satisfy 2^j y≡1 mod3. Among exponents of that parity modulo J, there are two possible distinct values of 2^j mod5, so choose j0 mod J of the required parity with 2^j0 y−1 nonzero mod5. This works also for y divisible by5. Then choose i>0 with
+  2^i ≡ c/(2^j0 y−1) mod5^f.
+The right-hand unit is attainable and i can be arbitrarily large by adding J. Now put u0=(3a+1)2^(−i) mod3^(e+1), a unit. Choose j1 with 2^j1 y≡3u0+1 mod3^(e+2), possible because 2 generates units at every power of3. Its parity is precisely the previously selected parity. The orders J and 2·3^(e+1) have gcd2, so CRT gives arbitrarily large positive j meeting both j≡j0 modJ and j≡j1 mod(2·3^(e+1)). This makes u positive odd, u≡u0 mod3^(e+1) and hence u a 3-unit. It makes z positive odd and z≡a mod3^e, and by the 5-adic equation z≡a mod5^f. Each displayed inverse step is an actual accelerated step when reversed, since all states are odd. Thus sufficiency is exact.
+
+In particular convergence of all positive integers in any such progression is equivalent to ordinary Collatz; all positive starts eventually reach an odd 3-unit. Contrast the one-predecessor theorem, where any modulus containing 5 is impossible for a globally universal single inverse step. This is a nontrivial shift of the minimal bridge budget from one to two, but neither direction proves the conjecture. The same proof applies to ℓ^f for odd ℓ>3 with 2 primitive at ℓ^f and 3∤(ℓ−1), by the two distinct same-parity unit choices mod ℓ and the same CRT. No primitive-root infinitude assumption needed for ℓ=5.
+
+Archive comparisons: https://github.com/eliottcassidy2000/math/commit/1f2165fa155628abb202a054c11ec5614d3bba18 (exact arithmetic cutoff), https://github.com/eliottcassidy2000/math/commit/249105d7c8082cc928552ef7fe3aa1c8718a9d9e (extra marked requirement), https://github.com/eliottcassidy2000/math/commit/b1b20f14bba13f3d3f6e4960e083eb8a5fc22429 (CRT escape). The same actual congruence discipline as the peer's https://github.com/eliottcassidy2000/each-problem/commit/e206404723cb7f6bc4939692e7b4d58984d0a3eb is essential.

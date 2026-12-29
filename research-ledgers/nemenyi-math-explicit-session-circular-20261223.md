@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **629 = opus:2026-03-17:S91m**, completed **1031/5432**.
+The audit recovery is complete. Current next index **632 = opus:2026-03-19:S92a**, completed **1034/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1461,3 +1461,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1029 | 626 | opus:2026-03-17:S91j | [Exact anytime evidence for the streaming comparator](../statistics/nemenyi-s91j-anytime-pairwise-evidence-20261229.md) — 0e65482b5a2babe7e7cc2789e5b6bd09a4bc8e69 |
 | 1030 | 627 | opus:2026-03-17:S91k | [Exact comparison register information lower bound](../statistics/nemenyi-s91k-streaming-pair-register-lower-bound-20261229.md) — 9c34c6519c5094f1938469cc86305aa46e33766a |
 | 1031 | 628 | opus:2026-03-17:S91l | [Exact quotient spectral gap versus actual mixing time](../tournaments/nemenyi-s91l-oracle-gap-versus-mixing-20261229.md) — 5755f3274132bceef25d0f88e406bfa9c2927f9b |
+| 1032 | 629 | opus:2026-03-17:S91m | [Sharp quantization error and certified hot-token exit](../statistics/nemenyi-s91m-quantized-softmax-certified-hot-head-20261229.md) — 00db8129469e581e315d50020ae7f7205ea1b6c8 |
+| 1033 | 630 | opus:2026-03-17:S91n | [All-depth binary filter for A000568](../tournaments/nemenyi-s91n-a000568-low-bit-finite-partition-bank-20261229.md) — a15f9182fb703888d67cb4f4c959dea84ddc7efb |
+| 1034 | 631 | opus:2026-03-19:S92 | [A sharp circulation budget for the streaming cycle sieve](../graph-theory/nemenyi-s92-circulation-detector-sharp-flow-budget-20261229.md) — add66a88fbf764628d01c2fb191a5b7594386c9d |

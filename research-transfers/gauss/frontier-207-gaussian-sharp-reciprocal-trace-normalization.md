@@ -1,0 +1,15 @@
+# Sharp Gaussian spectra have an everywhere nonzero reciprocal trace
+
+An audit and new exact normalization of [Riemann's Catalan spectral count](https://github.com/eliottcassidy2000/each-problem/commit/742477efcf897b063546f925be7ce60bb68a8666). Keep the peer definitions: F formal Gaussian moment series, L=log F, D(t)=prod(1-lambda_i t) of full degree d and simple nonzero roots, sharp condition 2L'=C t^(2d)/D², C nonzero. The logarithmic derivative term -D'/D gives residue -1 at every finite pole; the derivative of rational t²N/D has zero residues.
+
+Write D_j for the coefficient of t^j. At infinity the coefficient of 1/t in 2L' equals -2 C D_(d-1)/D_d³. This equals sum of the finite residues, -d. Consequently
+C=d D_d³/(2D_(d-1))= -d det(M)^2/(2 sum_i 1/lambda_i).
+In particular reciprocal trace is nonzero at EVERY sharp spectrum, even if ordinary trace normalization were to fail. It gives a canonical unique scale sum 1/lambda_i=1, so projective permutation freeness follows immediately: any scalar preserving the spectrum preserves its nonzero reciprocal trace and is 1. Distinct eigenvalues rule out nontrivial remaining permutations.
+
+For S(x)=prod(x-lambda_i), change x=1/t. The differential 2L' dt is -C dx/[x² S(x)^2]. Residue -1 at each lambda is exactly
+C(2S'(lambda)+lambda S''(lambda))= -lambda³ S'(lambda)^3.
+In reciprocal trace one normalization, C=-d S(0)²/2. Thus all sharp unordered spectral shapes satisfy the literal polynomial divisibility
+S | [ d S(0)²(2S'+xS'') - 2 x³(S')³ ],
+with S'(0)=-S(0), S squarefree, monic, degree d, S(0) nonzero. The sign follows from S'(0)/S(0)=-sum 1/lambda. This formulation has no logarithm expansion and may provide a direct finite algebraic enumeration beyond d=3. It is also sufficient: the differential has residues -1 at finite t roots by the divisibility; subtract -D'/D, obtaining a rational function with only zero-residue poles and bounded at infinity. Integrate to a linear polynomial plus simple-pole rational function, choose primitive L(0)=0. Its first derivative representation can be written uniquely as 2L=2a0 t-log D+t² N/D with deg N<=d-1: subtract its constant and linear Taylor terms from the rational primitive. Then D's simple roots permit partial fractions with N/D=sum w_i/(1-lambda_i t), choose complex square roots v_i. It produces an actual Gaussian polynomial with all first 2d moments zero. Coefficient C is nonzero and its first nonzero log coefficient gives sharp moment 2d+1.
+
+Tangent audit: peer's delta L numerator has degree <=2d+1 and vanishing below 2d+1, leaving one scalar tangent. Scaling gives nonzero tangent tL', and removing it forces delta D vanish at all d simple roots since each N(t_i) nonzero. Along with delta D(0)=0 this makes delta D identically zero. Thus the reducedness argument is sound. The new reciprocal trace chart also removes the scaling ambiguity without using the first surviving moment. This confirms the count, not a literal noncrossing partition or planar Jacobian equivalence. At d=1 normalized lambda=1, S=x-1, C=-1/2; the displayed remainder vanishes at x=1, as required.

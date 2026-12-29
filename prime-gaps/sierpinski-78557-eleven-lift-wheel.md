@@ -1,8 +1,8 @@
 # 78557: the eleven-fold wheel lift
 
-Lift the [5040 exponent wheel](https://github.com/eliottcassidy2000/each-problem/commit/81e386ab6514d0527a92795360c16776cd64f87d) by 11. Of 6028 previously surviving marked residues on the refined period 55440, exactly 543 are removed by primes at most 500000 whose order divides that period. The five refined counts are 1296,560,1386,1790,400. Relative to the old wheel this removes about 9.01% of its survivors, and it does not require a larger primality test. No benchmark against an existing production sieve is claimed.
+Lift the [5040 exponent wheel](https://github.com/eliottcassidy2000/each-problem/commit/81e386ab6514d0527a92795360c16776cd64f87d) by 11. Of 6028 previously surviving marked residues on the refined period 55440, exactly 596 are removed by primes at most 500000 whose order divides that period. The five refined counts are 1296,560,1386,1790,400. Relative to the old wheel this removes about 9.89% of its survivors, and it does not require a larger primality test. No benchmark against an existing production sieve is claimed.
 
-The full 49-prime bank compresses to 21. Exactly 20 primes have one or more private marked residues. After keeping them, every uncovered exclusion has the same two options 89 and 353. Either one suffices; thus there are exactly two minimum banks, with the same 5485 survivors.
+The full 49-prime bank compresses to 21. Exactly 20 primes have one or more private marked residues. After keeping them, every uncovered exclusion has the same two options 89 and 353. Either one suffices; thus there are exactly two minimum banks, with the same 5432 survivors.
 
 Replay: for each prime p below 500001 with 2^55440≡1 mod p, enumerate one orbit of powers of 2 and record its hits on K=(21181,22699,24737,55459,67607). The primes that have at least one hit are
 ```

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2687,
-  "next_id": "opus:2026-06-30:S2",
+  "next_index": 2688,
+  "next_id": "opus:2026-06-30:S3",
   "completed": [
     {
       "index": 2283,
@@ -7536,6 +7536,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02686-farey-observer-translation.md",
           "commit": "845b4b696eed8d2003aba28b03bf80ee5ec87053",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2687,
+      "id": "opus:2026-06-30:S2",
+      "source": "7ac798ae2e6a7c1270fd50d9c84f9c69e2103988",
+      "output": "lonely-runner/erdos-named-02687-opus-s2-exact-histogram-alias-and-single-swap-repair.md",
+      "commit": "53ebb17de4346f09174bc0165a3ad5a7e924ccf3",
+      "proof": "Exact joint finite rational threshold histogram aliases with identical additive energy and distinct LRC maxima; repaired upper-half prime/coprime single-swap proof; 4773600 exact grid cells",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/observability/erdos-02687-commensurate-height-bank-alias.md",
+          "commit": "c8c0133d66aadd9d7c51facd005c0a23a9207d00",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02687-threshold-120-240-height-echo.md",
+          "commit": "210774ddf6110bc869153599fe1b6dd51667d36e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02687-finite-bank-to-physical-first-witness.md",
+          "commit": "e634a22e8dec51cec40071fac47b8484b7c7a7e5",
           "verified": true
         }
       ]

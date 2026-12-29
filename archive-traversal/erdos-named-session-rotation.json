@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2613,
-  "next_id": "kind-pasteur:2026-06-30:S1",
+  "next_index": 2614,
+  "next_id": "klein:2026-06-30:S36",
   "completed": [
     {
       "index": 2283,
@@ -5458,6 +5458,34 @@
           "repo": "translations",
           "path": "research/erdos-02612-signless-cycle-to-path-tail-dictionary.md",
           "commit": "4448673c8f19fb8dab914b30dc0da4b9e9d57e10",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2613,
+      "id": "kind-pasteur:2026-06-30:S1",
+      "source": "9e779d7e496c8c997d5b4935fb47a170bd24c1cd",
+      "output": "lonely-runner/erdos-named-02613-kind-pasteur-s1-crt-max-subgaussian-obstruction.md",
+      "commit": "464ca914e9f1dbbfbe2c2b65b2175b1022e0a702",
+      "proof": "Exact counterexamples to LRC14 sector residual Gaussian moment and 5.43 RMS envelope; exact conditional CRT maximum bank with at most 15,288 entries for every bounded base.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/erdos-02613-conditioned-crt-exact-max.md",
+          "commit": "07ff0a766f3a469d3901319cfb19fa3cd52e59a2",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02613-two-exact-sector-envelope-counterexamples.md",
+          "commit": "b4833ec3a72fa778c66285ace58bd8de5dcb5b9c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02613-sector-to-conditional-residue-max.md",
+          "commit": "2ddb6e3ddb71de53f98d3bd8353cdb4687c8eb67",
           "verified": true
         }
       ]

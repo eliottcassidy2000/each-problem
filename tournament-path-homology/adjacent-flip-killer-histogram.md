@@ -1,0 +1,9 @@
+# Exact killer histogram after an adjacent carousel flip
+
+Combine the [carousel killer histogram](https://github.com/eliottcassidy2000/each-problem/commit/21b71214872689734585023c4d92cfd3784acb27) with the [adjacent flip support law](https://github.com/eliottcassidy2000/each-problem/commit/78eaa9eccac9b2ceae27b066f459ff85f0cff09d). In R_(2m+1) reverse 0→1. Its new TT-positive k-cards (k>=4) are precisely the old strong cards not containing τ={0,1,m+1}. On those retained cards every deletion still avoids τ, so the number and positions of killers are unchanged from the old board. Hence an exact histogram reduces to counting the removed cards containing τ by their old killer multiplicity.
+
+The three marked sites split the circle into one fixed unit gap and two length-m arcs. The optional sites subdivide each m-arc. Any pair of neighboring gaps inside either m-arc sums to at most m. The only candidate killers are 0,1,m+1. At 0 the adjacent pair exceeds m iff the preceding length-m arc is unsplit; at 1 iff the succeeding length-m arc is unsplit. If one is unsplit, m+1 is also a killer. For k>=4 both cannot be unsplit. Thus removed cards with two killers number R2=2 C(m−1,k−3).
+
+If both m-arcs are split, the only candidate killer is m+1. Write a,b for its two adjacent gaps; then 1<=a,b<=m−1. It kills when s=a+b>=m+1. For a fixed s there are 2m−1−s choices of (a,b). Fixing the nearest optional site on each side leaves 2m−2−s possible extra sites beyond them. Thus
+R1=Σ_(s=m+1)^(2m−2) (2m−1−s) C(2m−2−s,k−5),
+with C(A,B)=0 for B<0 or B>A. The rest number R0=C(2m−2,k−3)−R1−R2. Subtract Rj from the corresponding unflipped strong-card count to obtain the desired histogram. The formula agrees with direct marked-card enumeration at every k>=4 for m=2 through 7. The bounded overlap conclusion is retained: at most two killers, adjacent in circular order. No claim for nonadjacent flips or higher homology.

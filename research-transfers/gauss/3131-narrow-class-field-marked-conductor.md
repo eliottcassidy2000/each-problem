@@ -1,0 +1,11 @@
+# Transfer 3131 — exact narrow-class field and a restriction on the cup-product interpretation
+
+Source: [opus S27](https://github.com/eliottcassidy2000/math/commit/df6d630050bc590b57ca486aecc80780363bfc2d), HYP-3819. The source proposes identifying a covering-min certificate with a narrow ideal-class residual. Its arithmetic anchor can be made exact without asserting the proposed covering implication.
+
+Let K=Q(sqrt(21)). Minkowski's real quadratic bound sqrt(21)/2<3 says each ideal class has an integral ideal of norm 1 or 2. The prime 2 is inert (21=5 mod8), so no norm-2 ideal exists. Thus h(K)=1. A norm-minus-one unit would give a^2-21b^2=-4 with a,b integers of the same parity; mod3 this requires a^2=2, impossible. Hence the narrow/wide kernel is exactly C2 and h+(K)=2.
+
+Let L=Q(sqrt(-3),sqrt(-7)). The three quadratic subfield discriminants are -3,-7,21. The biquadratic conductor-discriminant identity gives disc(L)=441=disc(K)^2, so the relative discriminant of L/K is the unit ideal. L is totally imaginary, K totally real, hence the nontrivial quadratic extension is unramified at every finite prime but ramifies at both real places. Class field theory therefore identifies L with the narrow Hilbert class field, using h+=2. This is a *literal* arithmetic realization of the two-valued sign obstruction. For an unramified rational prime p not dividing 21 split in K, the Frobenius in L/K is trivial iff (-3/p)=(-7/p)=+1, and nontrivial iff both are -1. The mixed signs give inert p in K, whose degree-two Frobenius becomes trivial in L/K. The named prime and residue degree matter.
+
+The field is not itself a covering certificate. In particular no homomorphism from this narrow class group to a purported topological obstruction has been constructed. The numerical label 21 and the Chan–Pak exception are not implications. The class-field interpretation improves the exact input needed to test any such map.
+
+Bridge: the prior Gauss quadratic projector on the two conductors retains both characters, while the formal class-field map only retains their common sign on a split prime. They are different registers.

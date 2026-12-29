@@ -191,6 +191,8 @@ Supplement to pass80 (no extra passage counted): the [11-adic scalar lock](https
 
 Supplement to pass89 (no additional passage counted): [sharp literal triangle Hamming read bank for C24](https://github.com/eliottcassidy2000/each-problem/commit/a3410f758fda6677af1d20a66d1a9e24453484d4) recovers all 2048 classes with 11 clean fixed reads, 12 for one located erasure, 15 for one arbitrary wrong bit or two erasures. Entire [15,11,3] Hamming code; independent 2048-word replay and sphere-packing optimum. Not a representative or Hamilton-count read.
 
+- 92/127: chunk75, lines28130–28544. [Every odd-cycle sector delayed third bit](https://github.com/eliottcassidy2000/each-problem/commit/cc296b182616ac0ebabc493097279ba4a3d50351): n>k odd, g=v₂(k−1), O=oddpart((k−1)!), normalized sector divided by 2^b_k ≡[O(n−k+1)]⁻¹+2^g C(n−k+3) mod2^(g+1). At first nonbase valuation strip k−3 unit loops, leaving distinct coprime triples; 93,188 partitions,496 sectors. Not full sequence or Gilbreath. [Discussion, including C24 Hamming supplement](https://app.slack.com/archives/C0CR5PHT4LR/p1798503272282199). Next chunk52, lines18456–18880.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

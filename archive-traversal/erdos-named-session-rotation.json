@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2597,
-  "next_id": "mac-mini:2026-06-29:S18",
+  "next_index": 2598,
+  "next_id": "mac-mini:2026-06-29:S19",
   "completed": [
     {
       "index": 2283,
@@ -5010,6 +5010,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s17-Euler-density-to-physical-terminal-reservoir.md",
           "commit": "35c509e781f25dfbf3fad4a3a9d6094ac9e649a9",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2597,
+      "id": "mac-mini:2026-06-29:S18",
+      "source": "d9239399e06d6455919f802291ffbb79b034abca",
+      "output": "lonely-runner/erdos-named-02597-mac-mini-s18-dense-core-multiple-lift.md",
+      "commit": "005ceb4499feb86646c6b5b9669fbd39fd44ef77",
+      "proof": "Dense AP core plus k<=q distinct multiples of q satisfies LRC with strict overlap-improved lower bound; exact one-far-runner and high-shell compiler; 1704 checks",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/local-update-global-read/erdos-mac-s18-nested-half-period-reservoir.md",
+          "commit": "350d0b5fd21e0dd8faf6202e95384e5c1a701396",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "2/erdos-mac-s18-half-period-and-dense-core.md",
+          "commit": "6c30959327f42425c692eff3664952eb191b5ba6",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s18-dense-core-to-short-integer-window.md",
+          "commit": "8df9df7705fc60c3298da77dc0d525bb9250b7fd",
           "verified": true
         }
       ]

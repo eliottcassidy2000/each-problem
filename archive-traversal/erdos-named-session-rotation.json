@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2602,
-  "next_id": "mac-mini:2026-06-29:S23",
+  "next_index": 2603,
+  "next_id": "mac-mini:2026-06-29:S24",
   "completed": [
     {
       "index": 2283,
@@ -5150,6 +5150,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02601-odd-composition-to-hamming-sphere.md",
           "commit": "affb4c30cc8dce39e97203e39638bf6e43c30f58",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2602,
+      "id": "mac-mini:2026-06-29:S23",
+      "source": "23f528d6de3e3ff0308597fda0eb7a8090063eab",
+      "output": "tournament-metagraph/erdos-named-02602-mac-mini-s23-lefschetz-fixed-graph.md",
+      "commit": "044bff97846358f4189ca5f29445afa3f38b71ea",
+      "proof": "Graph Lefschetz parity law and physical runner Euler counterexample.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02602-subdivided-converse-lefschetz.md",
+          "commit": "d3662dac10a49ed10d0e1a4f6d7c4941c3d95954",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02602-five-seven-graph-index.md",
+          "commit": "835291f0a68d0e591947cf8dc98f2d05978bfdeb",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02602-counting-versus-topological-index.md",
+          "commit": "d6bda47bdaa097cc4f5f25a4ebc23a1efcd7a4f0",
           "verified": true
         }
       ]

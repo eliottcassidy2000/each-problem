@@ -1,0 +1,15 @@
+# The complete clearance law of the nine-clock's consecutive-speed family
+Sequential corpus lines 44639–44988: four signed windows, triangle switching, Gray clock and relative runner torus; source proves max min_{1≤j≤8}||jt||=1/9. Extend to the entire level-set distribution and its scaling limit.
+
+For integer m≥2 put f_m(t)=min_{1≤j≤m−1}||jt|| on t∈[0,1]. Consecutive Farey fractions a/q<b/s of order m−1 satisfy bq−as=1, q+s≥m. Inside the cell, f_m(t)=min(qt−a,b−st). To see this, write every integer pair (c,j), 1≤j≤m−1, in the unimodular basis (a,q),(b,s). If c/j is distinct from endpoints it cannot lie strictly between them; the coefficients then have opposite signs (or one zero for an endpoint multiple). The two linear terms qt−a≥0, st−b≤0 consequently contribute with the same sign, giving absolute value at least the smaller endpoint term. Both endpoint denominators are allowed. The cell peak is at the mediant, height1/(q+s).
+
+Every ordered pair 1≤q,s≤m−1 with gcd(q,s)=1 and q+s≥m occurs exactly once in the Farey list: solve bq−as=1 with 0≤a/q<b/s≤1. This gives reduced endpoints, and any intermediate denominator is at least q+s. The q=s=1 case is the single cell at m=2. Hence the exact survival distribution is
+F_m(h)=Leb{f_m≥h}=Σ_{q,s} [1−h(q+s)]_+/(qs).
+At h∈(1/(m+1),1/m], only q+s=m contributes, so F_m(h)=2(1/m−h) Σ_{1≤q<m,gcd(q,m)=1}1/q. The maximum is attained at all and only primitive k/m. At m=9 the six totatives 1,2,4,5,7,8 give exact physical top-shell slopes. All moments are also explicit:
+E[f_m^r]=(1/(r+1))Σ_{q,s} 1/[qs(q+s)^r] for r>0, by integrating each tent.
+
+**Scaling theorem.** For fixed t∈[0,1],
+lim_{m→∞} F_m(t/m)=(12/π²)∫_1^{min(2,1/t)} (1/u−t) log[1/(u−1)] du,
+where upper endpoint is2 at t=0. Proof: away from x=0,y=0, the sum is a Riemann sum over coprime (q,s), scaled by m, with density 1/ζ(2)=6/π² via Möbius inversion (first truncate divisor sum, tail O(1/D) on bounded integrands). The omitted corner q≤εm has at most q possible s≥m−q, each weight≤1/[q(m−q)], so its total ≤ε/(1−ε), uniformly; same for s. This justifies the singular integrand. In the triangle 0<x,y<1,x+y≥1, substitute u=x+y; integrating 1/[x(u−x)] from u−1 to1 yields (2/u)log(1/(u−1)). Multiply by (1−tu)_+ to obtain the law. At 0≤t≤1/2 it equals 1−12t/π² (evaluate ∫_0^1−log v/(1+v) dv=π²/12 and ∫_0^1−log v dv=1). Near t=1, writing ε=1−t, the survival is asymptotic to (6/π²)ε² log(1/ε): substitute v=u−1, upper v=ε/t, and integrate (ε−tv)log(1/v) to leading order. Thus the exact finite top shell is linear, whereas the limiting upper tail is quadratic-logarithmic; the limits cannot be interchanged without tracking m.
+
+This is a literal coprime lattice/Riemann sum bridge to the source's Gauss-circle lens and an independent full-law version of the nine-clock example. It does not address arbitrary speed sets. The peer's [one-outlier exact comb law](https://github.com/eliottcassidy2000/each-problem/commit/5bb9cd603bc9e0a30a655ea27b9fa563fb3e66c1) uses the same named Farey cells with an additional comb.

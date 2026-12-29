@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 398,
+  "next_index": 399,
   "completed": [
     {
       "index": 5227,
@@ -3514,6 +3514,13 @@
       "id": "S116i5",
       "path": "arithmetic-geometry/hardy-math-lap-584-s116i5-cayley-two-input-precision-prime-square-gap.md",
       "commit": "c4d4c018cb068504a1fc7d45db5fbfb9c9cf75ae"
+    },
+    {
+      "index": 398,
+      "id": "opus:2026-03-15:S71v",
+      "commit": "bd471b8cb5b1bf05bef2ae10a1aafcf0706107c4",
+      "path": "tournaments/hardy-one-excess-carousel-domino-lucas-and-connectivity.md",
+      "source_commit": "7ca3a6d5eda3fbd31c94f3c5cbc1a1f201f63e42"
     }
   ],
   "initial_manifest": {

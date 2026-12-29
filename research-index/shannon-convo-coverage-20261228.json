@@ -1406,9 +1406,20 @@
       "path": "tournaments/shannon-C032-prime-toggle-Boolean-degree.md",
       "finding": "Exact 36-map Boolean-degree distribution, guarded prime-state order-p macro and isolated Fermat-prime lower bound.",
       "status": "proved"
+    },
+    {
+      "chunk": 5,
+      "range": [
+        1178,
+        1597
+      ],
+      "commit": "7b41dea529099c2f2f52d91badfaa626104c6331",
+      "path": "algebra/shannon-C005-exterior-clock-renewal-defect.md",
+      "finding": "Exact exterior rank/Jordan profile; cubic creator windows on dyadic circle have minimum two failures and minimal three-sheet renewal.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 5
+  "next_chunk": 75
 }

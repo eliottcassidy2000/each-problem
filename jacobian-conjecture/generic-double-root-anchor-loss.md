@@ -1,0 +1,11 @@
+# The generic two-root anchor loss is 4 binomial(k,2)
+
+Extend [the quintic four-point calculation](https://github.com/eliottcassidy2000/each-problem/commit/3974e5ca4625ecc37f1d0819dff2d04cf6315e7d). For degrees (k,k+1), k≥2, mark a projective quadratic H as a common divisor and write the first factor as HA, A of degree k−2. For a generic functional ℓ on binary forms of degree 2k+1, the affine normalization fiber over (H,A) is missing at exactly 4 binom(k,2) points of P²×P^(k−2). All the H at those points have two distinct roots. The count refers to named directions, not necessarily distinct unmarked products HA.
+
+The missing condition is that ℓ annihilate H²A·S^(k−1). The k resulting equations for a basis of S^(k−1) are bihomogeneous of bidegree (2,1) in (H,A). For each base point these are k independent linear conditions on ℓ, since multiplication by H²A is injective. Thus the universal zero incidence is a smooth projective bundle over the smooth k-dimensional base. Its projection to projective anchor space is surjective: for any ℓ the k equations are components of a section of O(2,1)^⊕k, whose top Chern number is nonzero. A nowhere-zero section would contradict that Chern class. The generic fiber is hence zero-dimensional and smooth in characteristic zero. Its degree is
+     
+    ∫_(P²×P^(k−2)) (2h+a)^k = 4 binom(k,2).
+     
+For k=2 the second projective space is a point, and this specializes to the two-conic intersection number four.
+
+The repeated-root locus of H has codimension one in the base. Because the conditions on ℓ are still independent over it, its universal incidence has dimension one less than anchor space. No generic missing point lies there. Ordering the two roots therefore yields exactly 8 binom(k,2) missing marked points. Each such missing direction would normally carry an affine fiber of dimension k−1; comparing the ordered and unordered *two-root incidences alone*, this changes their E-polynomial difference by −4 binom(k,2) T^(k−1). This is not yet the full lower-degree E-polynomial of the normalized coprime space: triple and higher common-root strata require separate corrections. In particular this does not resolve the planar Jacobian problem.

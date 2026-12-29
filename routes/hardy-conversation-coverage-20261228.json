@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 39,
+  "next_chunk": 40,
   "completed": [
     {
       "chunk": 66,
@@ -629,6 +629,15 @@
       ],
       "commit": "9b6eda9a40abc2e0f5d837eeaeb598dff01a9c95",
       "topic": "joint 89/11 cyclotomic index-two rail and exact dyadic Pythagorean reflected endpoint exception"
+    },
+    {
+      "chunk": 39,
+      "lines": [
+        19001,
+        19500
+      ],
+      "commit": "7c74192080196a932831da4530de735230ea769b",
+      "topic": "mixed-time Rule 90/150 ranks, dyadic periodicity and exact joint observer allocation"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -22,7 +22,7 @@ The exact census generates all isomorphism classes by vertex extension: starting
 |7|456|1568|2|0|1|8|
 |8|6880|36836|22|40|1|12|
 
-Every weak local minimum through eight is transitive, even though the proposed proof via upset monotonicity fails. No all-order local-minimum theorem is proved here. Strict local minima are empty for n≥2 (a transitive board has adjacent flips to another transitive board, and there are no other weak minima in the checked range). At seven the true weak maxima have eight classes and at eight twelve; this is a different statistic from the archive's sampled attraction frequencies.
+Every weak local minimum through eight is transitive, even though the proposed proof via upset monotonicity fails. No all-order local-minimum theorem is proved here. Strict local minima are empty for 2≤n≤8 (a transitive board has adjacent flips to another transitive board, and there are no other weak minima in the checked range). At seven the true weak maxima have eight classes and at eight twelve; this is a different statistic from the archive's sampled attraction frequencies.
 
 ### Exact path derivative without re-running the flipped board
 

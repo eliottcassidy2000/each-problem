@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **893 = opus:2026-03-22:S163**, completed **1295/5432**.
+The audit recovery is complete. Current next index **896 = opus:2026-03-22:S166**, completed **1298/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1728,3 +1728,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1293 | 890 | opus:2026-03-22:S160 | [Gray path variation depends on the path, with exact ensemble expectation](../tournament-metagraph/nemenyi-transfer-1293-s160.md) — f70a97413782e02b2dc3071573db017b5971a124 |
 | 1294 | 891 | opus:2026-03-22:S161 | [Order-five greedy ascent has an exact three-step maximum](../tournament-hamilton-paths/nemenyi-transfer-1294-s161.md) — 3a41e66abeb40d7f96621b8b81583f93755c66dc |
 | 1295 | 892 | opus:2026-03-22:S162 | [Exact flip information after the named score trace](../tournament-metagraph/nemenyi-transfer-1295-s162.md) — 7bc04e8e59c89d500bc4629fec7e2090e5a8e491 |
+| 1296 | 893 | opus:2026-03-22:S163 | [The score-sort compressor loses half the arcs asymptotically](../tournament-metagraph/nemenyi-transfer-1296-s163.md) — 9b5f1c84faf283233cac49ed6b9ab0950154a645 |
+| 1297 | 894 | opus:2026-03-22:S164 | [Exact reflection-shell polynomial of the binary staircase](../tournament-metagraph/nemenyi-transfer-1297-s164.md) — 112047fd378e6fe0bd7834f8dbf5ebffef5a7c7a |
+| 1298 | 895 | opus:2026-03-22:S165 | [Odd-order blue skeleton is bipartite by fixed-triangle parity](../tournament-metagraph/nemenyi-transfer-1298-s165.md) — 29ea278a976fba641601031cc512eb84bd2c110b |

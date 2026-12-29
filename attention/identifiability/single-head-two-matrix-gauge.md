@@ -1,0 +1,11 @@
+# Four projections do not imply a quaternion: the exact two-matrix quotient
+
+Archive [S18v](https://github.com/eliottcassidy2000/math/commit/c7e364cb79a1fcebbc81d13380ce8ac696a11ad4) proposes a quaternion identification based on four projections. A literal quotient is stronger and testable.
+
+For input X with d columns and n>=2 rows, a bias-free unmasked single head is F(X)=softmax_row(X A X^T) X B where A=W_Q W_K^T/sqrt(r), B=W_V W_O. Assume all real X are allowed. Then the function identifies B exactly, and if B!=0 it identifies A exactly. If B=0 the function is identically zero for every A.
+
+Proof: set every token equal to x; every attention output is xB, revealing B. Next choose first token x and all remaining tokens y=x-v. Its output is yB+lambda vB, where lambda=1/(1+(n-1)exp(-x A v^T)). If vB!=0, the output determines lambda and hence x A v^T. Vary x and v on the open dense set where vB!=0. Bilinearity forces A uniquely. For finite exact probing, first use d coordinate rows to recover B, then choose d independent vectors v_j outside ker B and d coordinate x_i: d² such probes recover A in the known v-basis. No training claim, no empirical accuracy assumption.
+
+At full rank r of A and rank s of B (head query and value widths respectively), factorizations into d-by-r and r-by-d full-rank factors form one GL(r) orbit, since the left factor's column space equals im A and changing its basis uniquely changes the right factor inversely. Similarly GL(s) for B. The exact generic identifiable dimension is (2dr-r²)+(2ds-s²), not 16 merely because there are four matrices. The rank-variety dimension follows from the surjective factorization chart modulo the free gauge of dimension r² or s². In the square full-rank case it is 2d² instead of raw 4d².
+
+This gives a rigorous two-matrix observer in place of the four-projection coincidence. The parameters are not canonically quaternion components, and the quotient does not imply a specific architecture's performance. The preceding [softmax cycle holonomy](https://github.com/eliottcassidy2000/each-problem/commit/9771dd3ab415f957b2e757e0e3eeaacc1fe328f0) depends only on the identifiable logit matrix A and is automatically gauge invariant.

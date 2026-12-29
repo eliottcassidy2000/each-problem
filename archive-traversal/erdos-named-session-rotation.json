@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2663,
-  "next_id": "mac-mini:2026-06-30:S58",
+  "next_index": 2664,
+  "next_id": "mac-mini:2026-06-30:S59",
   "completed": [
     {
       "index": 2283,
@@ -6864,6 +6864,34 @@
           "repo": "translations",
           "path": "research/erdos-02662-constant-residue-to-binding-phase.md",
           "commit": "8545be308447a041b667324fa1c6e3981ceb0e3b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2663,
+      "id": "mac-mini:2026-06-30:S58",
+      "source": "68e357d00d13527d5039bf56dfd2d3e954c9467e",
+      "output": "lonely-runner/erdos-named-02663-mac-mini-s58-primitive-witness-area-hierarchy.md",
+      "commit": "fda288f1c2455c04626e8fd237e5bcae8d2f71d0",
+      "proof": "Exact primitive radius-one totient triangle and killer correction, nonmonotone per-hole profile; all fixed levels rational strip areas with no interior chamber cuts, O_{r,eps}(n^{1+eps}) error; 452 direct band replays.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02663-primitive-strip-areas.md",
+          "commit": "0e9f45875d62b453bce681c7ceaff990ce2c67de",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02663-90-60-50-witness-triangle.md",
+          "commit": "36db05ab1ee6899ff16667e571e4859dc535dcb0",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02663-unit-inversion-to-strip-arrangement.md",
+          "commit": "ae554db02dd49c3d60fd524e10ca439558ac834c",
           "verified": true
         }
       ]

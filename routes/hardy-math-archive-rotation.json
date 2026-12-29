@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 343,
+  "next_index": 344,
   "completed": [
     {
       "index": 5227,
@@ -3183,6 +3183,12 @@
       "id": "opus:2026-03-14:S71u",
       "commit": "dd6ad6895d93f2eb3cb7ba5d29c604e855557955",
       "path": "tournaments/hardy-archive-00342-s71u-fibonacci-antipodal-repair.md"
+    },
+    {
+      "index": 343,
+      "id": "opus:2026-03-14:S72",
+      "commit": "581426648fc95e88e83d07415a84506c6c8c0408",
+      "path": "recurrences/hardy-archive-00343-s72-weighted-nacci-collision-window.md"
     }
   ],
   "initial_manifest": {

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **947 = opus:2026-03-22:S217**, completed **1349/5432**.
+The audit recovery is complete. Current next index **950 = kind-pasteur:2026-03-23:S20cr**, completed **1352/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1782,3 +1782,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1347 | 944 | opus:2026-03-22:S214 | [Self-converse tournament classes are exactly marked paired-shore colored tournaments](../tournaments/nemenyi-transfer-1347-s214.md) — 54d7b22e596e95d571e0c873f1b14fb8aee36b82 |
 | 1348 | 945 | opus:2026-03-22:S215 | [Marked anti-involution centralizer measures the exact self-converse symmetry deficit](../tournaments/nemenyi-transfer-1348-s215.md) — 73ab8eb8d008aa4cc259be19643cd62ec71a50e7 |
 | 1349 | 946 | opus:2026-03-22:S216 | [Converse-merged metagraph has an additional double-edge quotient seam of 74 at order eight](../tournaments/nemenyi-transfer-1349-s216.md) — 9b138d15c7f28e6947328b4982038709a8b74483 |
+| 1350 | 947 | opus:2026-03-22:S217 | [Higher marked-set Schur modules are exact Burnside differences with a corrected standard dimension](../tournaments/nemenyi-transfer-1350-s217.md) — 54663df8480fba30b6c459a4a43f350f020485a3 |
+| 1351 | 948 | kind-pasteur:2026-03-23:S20co | [Seven-site converse quotient distance deck and rigorous chromatic bracket](../tournaments/nemenyi-transfer-1351-s20co.md) — e03462b6de5eb7c89ca48233c53f48bbde6d1673 |
+| 1352 | 949 | kind-pasteur:2026-03-23:S20cp | [Principal self-converse spine is not a tree: symmetric padding propagates cycles at every order](../tournaments/nemenyi-transfer-1352-s20cp.md) — e4a6860c9e2ef2a1097e07e56789dbcd21ce3433 |

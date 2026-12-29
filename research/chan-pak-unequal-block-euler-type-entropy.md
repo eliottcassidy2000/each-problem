@@ -1,0 +1,14 @@
+# Unequal block Hamilton counts from Euler flow types
+
+Fix a tournament Q with q sites and nonempty transitive block sizes m_i; put N=sum m_i. A flow type consists of a start s, end t, and nonnegative integer multiplicities a_ij on quotient arcs. Put d_i=sum_j a_ij and h_i=d_i+[i=t]. Require 1<=h_i<=m_i and outdegree minus indegree equal to [i=s]-[i=t]. Require that the positive arcs admit a spanning in-arborescence directed toward t. The one-vertex case uses the empty tree. These conditions ensure an Euler trail from s to t, including the closed-trail case s=t.
+
+Write U(m,h)=h! S(m,h) for the number of surjections, with S the Stirling numbers. Define the type score
+    E(a,s,t) = sum_i [log U(m_i,h_i) + log((h_i-1)!)]
+                         - sum_(i,j) log(a_ij!).
+Then
+    log H = max feasible types E(a,s,t) + O_q(log(2+N)).
+The estimate is uniform in the sizes, including blocks of size one; the only assumption is that the quotient and its number of sites are fixed. It retains the genuine occupancy term U rather than treating each run as automatically filled.
+
+Proof. Compress a Hamilton path to its word of quotient labels and record its transition multiplicities and endpoints. Conversely, any such label word decorates to exactly product_i U(m_i,h_i) Hamilton paths because each assigned run is sorted in its transitive block. To count label words of a fixed type, distinguish all parallel arc copies. The last outgoing edges at all vertices other than t form an in-arborescence toward t. Conversely, choose this tree, put each tree edge last in its outgoing list, and freely order all remaining outgoing arc lists. Starting at s and following the lists gives a full Euler trail: the balance prevents a premature stop anywhere except t; if it stopped at t with edges unused, following last exits on the tree from an unused vertex toward t would force unused edges at t as well. Thus there are tau_t(a) * product_i (d_i-1+[i=t])! labeled Euler trails, where tau_t is the number of directed spanning trees toward t counting parallel choices. Divide by product a_ij! to forget labels on the copies (every word has exactly that many labelings). This proves the exact contribution tau_t(a) exp(E). Here tau_t is between 1 and max(1,N)^(q-1), and there are at most q²(N+1)^binom(q,2) types. Taking logs of their sum gives the stated error.
+
+This answers the [finite flow maximization question](https://app.slack.com/archives/C0CR5PHT4LR/p1798580058483479) to logarithmic accuracy at the discrete optimization level. For an explicit continuous linear-rate formula one still needs a uniform asymptotic analysis of the maximizing types and their surjection factors. The [cyclic triangle coupon-collector law](https://github.com/eliottcassidy2000/each-problem/commit/4e4609fe8846c26855a0ed4f12d7630578f5bf03) illustrates why replacing surjections by ordinary powers can erase a real transition.

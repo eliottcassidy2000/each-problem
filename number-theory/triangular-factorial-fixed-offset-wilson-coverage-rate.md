@@ -1,0 +1,13 @@
+# A fixed Wilson-offset bank covers asymptotically zero proportion
+
+The [finite Wilson sieve](https://github.com/eliottcassidy2000/each-problem/commit/51b926759f14a95781e5d10017ec5236c67f15dd) tests an odd prime p=n+d. Put f=(d−1)! and D_d=f(f+8(−1)^d). For a fixed finite set of positive offsets S, let r=|S minus {2}|. The number of n≤X with a nonsquare discriminant residue at one of these prime offsets is
+```
+(r/2 + o(1)) X/log X.
+```
+Offset 2 is identically blind for odd p>n. All other fixed offsets exclude asymptotically exactly half the eligible primes, but no finite bank can give an all-height proof by itself.
+
+Indeed Wilson gives n!≡(−1)^d/f mod p. As p=n+d>d−1, f is invertible, and the quadratic character of 8n!+1 equals the character of D_d. For d=1,2,3, D_d is −7,9,−12. For d≥4 it is (f+4(−1)^d)²−16, strictly between consecutive squares: f+4(−1)^d≥10, so the drop to the previous square is greater than 16. Thus only D_2 is square, and every other offset uses a nonprincipal quadratic character of fixed conductor. The [prime number theorem in arithmetic progressions](https://w3.impa.br/~goncalves/NotesDavenport.pdf#page=39) gives (1/2+o(1))X/log X for its negative value (discard the finitely many primes dividing D_d). Distinct offsets intersect on a pair of primes at a fixed nonzero difference; that is O_S(X/log²X) by the [Selberg upper-bound sieve](https://www.math.tau.ac.il/~rudnick/courses/sieves2015/selberg%20sieve%20twin%20primes.pdf#page=2), applied with 2 replaced by the fixed difference (only primes dividing the difference change the local obstruction factor). For odd differences the intersection outside p=2 is empty. The union asymptotic follows from the first two Bonferroni terms. For d=1 the exclusion is particularly simple: p mod 7 in {3,5,6}, by quadratic reciprocity for discriminant −7.
+
+Two unconditional scope checks are useful. For an offset window H=o(log X), count occurrences of primes with n≤X and p=n+d for d≤H: there are at most H·π(X+H)=o(X). This obstruction does not assume fixed D_d. More explicitly n=k!+1 has no prime p=n+d with 1≤d≤k−1, since d+1 is a proper divisor. This forces unbounded witness depth for any height-uniform prime-offset plan, without making a claim about the discriminant at those n. Finally 8n!+1 is already a square in Z_p for every prime p≤n: at odd p use its simple root 1 modulo p, and at p=2 use that it is 1 modulo 8. No test supported only on those prime powers can refute it.
+
+The fixed-bank failure and the finite sieve both leave the global triangular-factorial classification open as far as this particular method goes. Neither says anything about an independent height inequality.

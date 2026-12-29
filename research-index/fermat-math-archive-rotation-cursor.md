@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1123/7425**. Next expanded **7059**, base 2357 pollock_erdos50_20261207. Wrap at 7424→0 until 5936.
+Completed **1124/7425**. Next expanded **7060**, base 2358 prime_cycle_surfaces_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1233,3 +1233,5 @@ Completed **1123/7425**. Next expanded **7059**, base 2357 pollock_erdos50_20261
 
 | 7057 | 2355 | paley_golay_moore_apery_k3_20261207 | [Golay sextet fault register and three joint probabilities](https://github.com/eliottcassidy2000/each-problem/commit/d40637a4b2977d20464cfa61f664dead9d592cc6) |
 | 7058 | 2356 | pisano_all_bases_least_return_20261207 | [Balanced inverse Lucas rungs and projective period histogram](https://github.com/eliottcassidy2000/each-problem/commit/ae47b87327b3296b68fbc5114937d48ea7c3aaab) |
+
+| 7059 | 2357 | pollock_erdos50_20261207 | [Ramified Pell sign and mod-108 selector](https://github.com/eliottcassidy2000/each-problem/commit/059b1d9d087c9df6a43d470dafa845ecdc52369d) |

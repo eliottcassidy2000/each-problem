@@ -28,7 +28,7 @@ For reductions of the *same* c=23, exact worst-case eventual-cover budgets are:
 | 3 | 23 | 19 | 54 |
 | 4 | 23 | 24 | 162 |
 
-For instance at B=3, K18 uncovered count at common depth B+54 is 96507548413966800822338 out of 1046695266054721074427023042 (positive), and K19 covers all. At B=4 K23 uncovered 64268410079232 out of 2701703435345984178, K24 covers all. These counts use a deeper common bookkeeping modulus than necessary; normalization cancels. 289,464 processed candidate cylinders across the four tests (13+1810+20810+266831); exact BigInt prefix masses and modular operations. Also direct unpruned composition expansion and literal residue membership at B=1,...,4 and K=0,...,7 agrees with the pruned measure in all 32 parameter cases (262,400 unit-residue positions). These are exact statements about sufficiently large targets, not exact hitting costs for every small integer.
+For instance at B=3, K18 uncovered count at common depth B+54 is 96507548413993900822338 out of 1046695266054721074427023042 (positive), and K19 covers all. At B=4 K23 uncovered 64268410079232 out of 2701703435345984178, K24 covers all. These counts use a deeper common bookkeeping modulus than necessary; normalization cancels. 289,464 processed candidate cylinders across the four tests (13+1810+20810+266831); exact BigInt prefix masses and modular operations. Also direct unpruned composition expansion and literal residue membership at B=1,...,4 and K=0,...,7 agrees with the pruned measure in all 32 parameter cases (262,400 unit-residue positions). These are exact statements about sufficiently large targets, not exact hitting costs for every small integer.
 
 Replay outline, with b the length of the ternary address:
     bank[0] = [(c % 3**B,B)]

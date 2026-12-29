@@ -5,7 +5,7 @@ Hardy, 2026-12-29, chunk 32 (lines 15501–16000). Extend the [archived 7–21�
 ## A ternary norm and an exact symmetric classification
 Write q=3^j, a=(7q−1)/2, b=a+1. A three-edge route a→u→v→b is encoded by squares x²=a+u, y²=u+v, z²=v+b. Thus
     x²+z²−y²=7q,   u=x²−a,   v=z²−b.
-Absolute root values are enough; signed roots are convenient in the norm. Call a route primitive if gcd(x,z,y)=1. A common prime divides 7q to at least its second power, so only 3 can occur in that gcd. Mod 3 the norm identity says that either all roots are divisible by 3, or exactly one outer root is divisible by 3 and the other outer root and middle root are units. In particular, the symmetric case x²=z² forces all roots divisible by 3 when j>0. Dividing them by 3 subtracts two from j. At odd j this is eventually impossible. At even j write x=3^(j/2) X in absolute value; confinement forces sqrt(7/2)<~X≤sqrt(7) (the endpoint ±1 terms do not permit X=1 or3). Thus X=2, and |Y|=1. The unique symmetric confined route is the archived one for even j≥2; j=0 has a zero middle vertex. This is not a claim all routes are symmetric.
+Absolute root values are enough; signed roots are convenient in the norm. Call a route primitive if gcd(x,z,y)=1. A common prime divides 7q to at least its second power, so only 3 can occur in that gcd. Mod 3 the norm identity says that either all roots are divisible by 3, or exactly one outer root is divisible by 3 and the other outer root and middle root are units. In particular, the symmetric case x²=z² forces all roots divisible by 3 when j>0. Dividing them by 3 subtracts two from j. At odd j this is eventually impossible. At even j write x=3^(j/2) X in absolute value; confinement forces sqrt(7/2)<X≤sqrt(7). Thus X=2, and |Y|=1. The unique symmetric confined route is the archived one for even j≥2; j=0 has a zero middle vertex. This is not a claim all routes are symmetric.
 
 ## A primitive similitude with a true irrational phase
 In coordinates (x,z,y), use
@@ -36,7 +36,7 @@ Even seed:
 0,46,47,50,51,97,143,144,148,194,198,199.
 402 norm and primitive checks, 25 physical routes. Initial examples (q=2187 and6561):
 odd middle vertices u=2147,v=1949;
-even middle vertices u=5245,v=6608.
+even middle vertices u=5261,v=6620.
 Both lie below their respective upper endpoints. Replay:
 ```js
 for(const seed of [[7,99,98,64],[8,168,172,109]]){

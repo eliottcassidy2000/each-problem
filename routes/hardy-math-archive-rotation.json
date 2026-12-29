@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 385,
+  "next_index": 386,
   "completed": [
     {
       "index": 5227,
@@ -3435,6 +3435,12 @@
       "id": "kind-pasteur:2026-03-15:S116g4",
       "commit": "6f1a7d1c2cd29dda756b9acc47138f180ce0b328",
       "path": "research/tournaments/hardy-s116g4-ranking-adjacent-gap-fiber-law.md"
+    },
+    {
+      "index": 385,
+      "id": "kind-pasteur:2026-03-15:S116g5",
+      "commit": "0d0d585a73468fc3cdfb9eafee25d3fd324d021a",
+      "path": "research/tournaments/hardy-s116g5-sharp-dyadic-vacancy-cone-floor.md"
     }
   ],
   "initial_manifest": {

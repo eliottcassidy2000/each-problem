@@ -2240,7 +2240,20 @@
         "finite cyclic carry quotient",
         "Chan–Pak 23 bracket"
       ]
+    },
+    {
+      "id": "T12.1",
+      "commit": "16f0e7bda5e18d3d5d9f9deeab15270731ece540",
+      "topics": [
+        "Petersen spanning trees 2000",
+        "critical-group binary/quinary section",
+        "tetrahedral cycle quotient",
+        "six pentagon complement pairs",
+        "exceptional S5 in S6",
+        "Royle even graph Walsh basis",
+        "rotor-routing marked torsors"
+      ]
     }
   ],
-  "next": "T12.1"
+  "next": "T26.2"
 }

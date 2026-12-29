@@ -1,0 +1,4 @@
+# Exact centered two-comb variance
+Source [S4](https://github.com/eliottcassidy2000/math/commit/3eceda8b403e651136da71ed5b2aa7b8c74fb4cd). Let p=1/7,s=1−p, D_i danger indicators, f_i=p−D_i, g=f_1f_2, c=E[D_1D_2]−p² known from the exact pair law. On a core L of mass m put e_i=∫_L f_i. Since f_i²=p²+(1−2p)D_i, E g=c and Var(g)=(ps)²+(1−2p)²c−c². Centering g and 1_L then gives
+ ∫_L(s+f_1)(s+f_2)≥s²m+s(e_1+e_2)+mc−sqrt(m(1−m)Var(g)).
+At c=0,e_i=0 the criterion is m>1/37 instead of 1/36. For N core intervals |e_i|≤Nps/W_i by the periodic discrepancy lemma. But elementary marginal union gives a stronger lower bound for two runners: (1−2p)m+e_1+e_2, independent of joint decorrelation; sharp among abstract conditional laws by using disjoint danger pieces if their masses permit. This is a signed correction estimate retaining both linear terms, not a universal core bound; coprime speeds are not necessarily independent.

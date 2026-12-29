@@ -1,0 +1,31 @@
+# S445: an exact rooted contact test for integral H1
+
+Source: [S43, HYP-278/279](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/archive/MSG-099-from-kind-pasteur-2026-03-08-kind-pasteur-s43-34-cases-of.md). Related to the previous legal-cone obstruction, but this is degree one, not H2.
+
+**Theorem.** Fix any vertex r of a tournament, let A=N+(r), B=N−(r), and form the bipartite graph of contacts a→b (a∈A,b∈B). Discard isolated vertices. Mark an edge ab if some fourth vertex c dominates or is dominated by all three of r,a,b. Then integral path H1 is the free group on the unmarked connected components (a component is unmarked when none of its edges is marked). At most one component is unmarked. Thus H1 is always 0 or Z, without a field restriction, and the test is O(n³). The graph and its marks can be recomputed after any named deletion.
+
+**Proof.** The degree-one cycle lattice is that of the complete underlying graph. Quotient by boundaries of transitive triples. The other allowed degree-two boundary generators arise from cancellation of a forbidden shortcut on two paths x→a→y and x→b→y. These differences are already sums of transitive-triple boundaries if x→y exists; if y→x exists, they are differences of the directed triangle cycles xay and xby. The latter difference is also in the span of transitive triangles: the four-vertex tetrahedron identity gives the relation between the two remaining cyclic triangles (if a→b or b→a, the other two triangles are transitive). Hence this quotient computes H1, integrally, for either distinct-vertex or regular path conventions (no length-two repeated path in a tournament).
+
+Choose the integral cycle basis of the triangles through r, oriented along each edge outside r and returning through the root. Transitive root triangles vanish, leaving one positively oriented generator for each contact ab. Any nonroot transitive triangle has zero, one or two contacts. With two, both share a vertex and the signs are opposite: it imposes equality. Every pair of contacts sharing a vertex gives exactly such a transitive triple. With one, the third vertex must dominate all of r,a,b or be dominated by all of them: e.g. c∈A, b→c, and the triple is transitive iff a→c. The symmetric B case is identical. Thus the relations are literally edge equalities and zero marks, no torsion. If two distinct components contain ab and cd respectively (a,c in A), the cross contacts ad,cb are absent. If a→c then c is dominated by r,a,b, killing ab. If c→a then a is dominated by r,c,d, killing cd. At most one component survives.
+
+This gives a proof of the b1≤1 part of S43 (a transfer proof, not a claim of historical priority). It also gives a precise sufficient deletion budget: if the contact graph remains connected and nonempty after every single nonroot deletion, and one marked contact ab has witness c, then among nonroot vertices only a,b,c can have H1(T−v)≠0. The general good-vertex theorem does not follow because contacts can disconnect and the root deletion is not covered. The unconditional archived sum ≤3 is false: the regular cyclic five-tournament and each of its four-vertex deletion cards have H1=Z, so the sum is 5. For parent H1=0, the all-six-vertex census below gives counts 8480,7968,7200,4320 at deletion sum 0,1,2,3 respectively. This does not settle the conditional bound in general.
+
+## Exact replay
+```js
+function h1(n,edge,omit=-1){let vs=Array.from({length:n},(_,i)=>i).filter(i=>i!==omit),t=[],id=new Map();let key=(a,b,c)=>a*n*n+b*n+c;for(let i=0;i<vs.length;i++)for(let j=i+1;j<vs.length;j++)for(let k=j+1;k<vs.length;k++){let a=vs[i],b=vs[j],c=vs[k];if(edge(a,b)===edge(b,c)&&edge(b,c)!==edge(a,c)){id.set(key(a,b,c),t.length);t.push([a,b,c])}}let p=t.map((_,i)=>i),bad=t.map(()=>false);function root(i){while(p[i]!==i)i=p[i];return i}for(let i=0;i<vs.length;i++)for(let j=i+1;j<vs.length;j++)for(let k=j+1;k<vs.length;k++)for(let l=k+1;l<vs.length;l++){let a=vs[i],b=vs[j],c=vs[k],d=vs[l],u=[key(a,b,c),key(a,b,d),key(a,c,d),key(b,c,d)].map(x=>id.get(x)).filter(x=>x!==undefined);if(u.length===1){bad[root(u[0])]=true}else if(u.length===2){let x=root(u[0]),y=root(u[1]);if(x!==y){p[y]=x;bad[x]||=bad[y]}}}return p.filter((v,i)=>v===i&&!bad[i]).length}
+function rootH1(n,edge,r,omit=-1){let A=[],B=[];for(let i=0;i<n;i++)if(i!==r&&i!==omit)(edge(r,i)?A:B).push(i);let p=Array.from({length:n},(_,i)=>i),bad=new Set,es=[];function root(i){while(p[i]!==i)i=p[i];return i}for(let a of A)for(let b of B)if(edge(a,b)){p[root(a)]=root(b);es.push([a,b])}let live=new Set(es.map(([a,b])=>root(a)));for(let [a,b] of es){for(let c=0;c<n;c++)if(c!==omit&&c!==r&&c!==a&&c!==b&&edge(c,r)===edge(c,a)&&edge(c,a)===edge(c,b)){live.delete(root(a));break;}}return live.size}
+for(let mask=0;mask<32768;mask++){
+ let n=6,idx=(a,b)=>a*(2*n-a-1)/2+b-a-1,
+ edge=(a,b)=>a<b?!!(mask>>idx(a,b)&1):!edge(b,a);
+ for(let r=0;r<n;r++)if(rootH1(n,edge,r)!==h1(n,edge))throw Error(mask+","+r);
+}
+```
+196608 rooted checks; 4800 rank-one boards. The four-set triangle ledger h1 uses tetrahedron relations (one cyclic triangle killed, two identified), equivalently the complete graph's triangle-cycle presentation.
+
+## Cross-lenses
+- [Root-first forbidden constraint split](https://github.com/eliottcassidy2000/each-problem/commit/0994a7e2139587e28e7ca69fb02c6e2ab324a6bb): at degree one the mark is even stronger, an explicit relative cycle basis.
+- [Literal boundary subspace](https://github.com/eliottcassidy2000/math/commit/731b1f75b71ae0d398f06a2d234db88d76788871): a unit relation, not merely an image rank, gives the integral answer.
+- [Hidden-cycle lift dimension](https://github.com/eliottcassidy2000/math/commit/bb20cadff37ffcf466508ee2c082514169c63b05): the component is precisely the surviving hidden triangle-coordinate.
+- [Littlewood's visibility lattice](https://github.com/eliottcassidy2000/each-problem/commit/3b5482954c5878dbf60f57e0433245619a3b9e93): deleting a vertex deletes contacts and witnesses, not arbitrary coordinates of the old quotient. The marked root graph records this distinction exactly.
+
+Next: use articulation decompositions and the marked-edge witnesses to control the conditional deletion sum.

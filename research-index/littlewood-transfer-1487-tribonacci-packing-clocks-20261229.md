@@ -1,0 +1,30 @@
+# Transfer 1487: Tribonacci tournament packing law, fluctuations, prime-power periods
+
+Source [Opus Apr 4 S13](https://github.com/eliottcassidy2000/math/commit/f2fd43400cbb2619ecdfca8966311cb8593142ef). The all-backward nonframe board is the unit-gap minimum-triangle chain (up to converse). Every directed cycle is a consecutive interval with the ascending adjacent chain and one backward closing arc, by the unique cut-crossing argument in [the breakpoint theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/a760f408f448a0a4a6df5a8a4042d1b49311812a); odd cycles have odd length≥3. A packing is uniquely an ordered tiling of n sites by singleton monomers and odd interval tiles of lengths 3,5,7,... . Give each odd tile fugacity x. The entire odd-cycle packing polynomial has GF
+Σ_{n≥0} Z_n(x) z^n = (1−z²)/(1−z−z²+(1−x)z³).
+Thus Z_0=Z_1=Z_2=1 and Z_n=Z_(n−1)+Z_(n−2)+(x−1)Z_(n−3) for n≥3. For k≥1,
+[x^k]Z_n(x)=Σ_{j=0}^{floor((n−3k)/2)} binom(k+j−1,j) binom(n−2k−2j,k).
+Indeed k odd tiles have total length3k+2j; distribute the j extra pairs among k tiles and then place the k tiles among n−3k−2j monomers. The constant coefficient is1. At x=2 this proves the full Hamilton tribonacci sequence H_n, not only a prefix (H_0=H_1=H_2=1, then 3,5,9,17,31,57,...). The sum-of-tilings W scaling is already corrected in [transfer1482](https://github.com/eliottcassidy2000/proven-conjectures/commit/15e24828f30828bc59de812cf8ee8130c195e9ac); no OEIS submission here.
+
+## Fugacity-dependent limit law
+For every real x>0, put probability proportional to x^k on each actual odd-cycle packing with k tiles, and let K_n be its tile count. Let r∈(0,1) be the unique solution
+r + x r³/(1−r²)=1.
+The weighted tile-length GF f(z)=z+xz³/(1−z²) is increasing at r; by triangle inequality, equality in |f(z)|≤f(r)=1 for a pole |z|=r with f(z)=1 would require all tile terms including the monomer term to have argument0, hence z=r. The pole is simple and isolated. Rational partial fractions (or residue on a slightly larger circle, continuously in a neighborhood of x) give
+Z_n(x e^t)= C(x e^t) r(x e^t)^(−n)(1+O(η^n)),
+uniform over sufficiently small complex t, with η<1 and C=1/(r f'(r)) nonzero analytic. Consequently the log MGF is n log(r(x)/r(xe^t)) + analytic O(1). Differentiation at t=0 gives mean nμ+O(1), variance nσ²+O(1), and Taylor expansion at t=it′/sqrt(n) yields the Gaussian characteristic function for (K_n−nμ)/sqrt(nσ²). Thus a CLT holds at every x>0.
+
+The rate functions are explicit:
+μ=(1−r²)/(3+r), σ²=r(1−r²)(r²+6r+1)/(3+r)^3.
+Derive μ=−x r'/r by implicit differentiation (equivalently a monomer has probability r and the odd tile mass is 1−r with mean length 3+2r²/(1−r²)); σ²=x·dμ/dx=−μ r dμ/dr. At Hamilton fugacity2, r=.543689012692..., μ=.198776544712..., σ²=.039224124328... . This probability is on weighted interval packings, not uniformly sampled Hamilton paths unless an explicit bijection of the 2^k decorations is retained.
+
+## Exact tribonacci clock at 2,3,11
+For state v=(H_2,H_1,H_0)=(1,1,1)ᵀ the companion matrix is A=[[1,1,1],[1,0,0],[0,1,0]], determinant1. The three consecutive states (v,Av,A²v) have determinant4. Thus over every odd prime power v is cyclic: equality of a returned state implies A^L fixes all three, hence A^L=I. The sequence's least period equals the matrix order. The characteristic polynomial t³−t²−t−1 has discriminant −44, so the ramified odd prime11 deserves a separate clock. Direct exact powering:
+- A^13=I mod3 and A^13=4I mod9; A≠I mod3, so ord_3=13.
+- A^110=I mod11; A^55 first row(1,5,10), A^22 first row(4,3,6), A^10 first row(10,10,6), none identity mod11. Thus ord_11=110. A^110 first row(100,110,66) mod121, so not identity mod121.
+For an odd p, if M=I+p^h B with some p-unit entry in B, then M^p=I+p^(h+1)B mod p^(h+2) (binomial expansion, p odd). Thus h rises exactly one per lifting, and multiplication by a p-unit does not raise it. With h=1 in the above certificates, the exact least periods are
+13·3^(a−1) mod3^a, and 110·11^(a−1) mod11^a.
+More generally at odd primes the mod-p matrix order L and valuation of A^L−I determine the power-lifting clock exactly by this argument. At unramified p, L can be computed from roots in the split finite fields; no assertion that every prime has h=1.
+
+For p=2, v is not cyclic, so matrix order is not the sequence period. Direct A^4 v−v=(16,8,4)ᵀ has minimum valuation2, and A^4≡I mod2. Write A^4=I+2B. Mod2 B=[[1,1,0],[0,1,1],[1,1,0]]. After dividing the difference by4, leading vector(0,0,1) is taken by I+B to (0,1,1), so A^8 v−v has valuation exactly3. Also A^8≡I mod4; each further squaring multiplies the state difference by I+A^(2^j), which is 2I mod4, raising valuation exactly1. Hence period mod2^a is 2^a for a≥2 (at mod4 the smaller shifts1,2 fail since the sequence begins1,1,1,3; for a≥3 the proved half-period difference has valuation a−1). Mod2 it is1 because every H_n is odd. Independent exact recurrence replay through a=14 agrees. These are pure periods from n0, not eventual clocks. Contrast [weighted succession W](https://github.com/eliottcassidy2000/proven-conjectures/commit/15e24828f30828bc59de812cf8ee8130c195e9ac), whose periods are eventually 2p^a at odd primes and smaller dyadic ones.
+
+Three archive connections: [Lucas transfer resonance](https://github.com/eliottcassidy2000/math/commit/1e9ddd9d69d408570f70cb350a41615e231bf5f3), [Jacobsthal path/cycle recurrence](https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13), [parity-split resonance](https://github.com/eliottcassidy2000/math/blob/1b10419581589c2b2b4ab81a743302a7d2143979/agents/broadcast/MSG-2227-from-klein-2026-07-14-klein-s298-pushed-thm-744-pas.md). The peer [Tribonacci complement-line proof](https://github.com/eliottcassidy2000/each-problem/commit/abaaa9d30c67b91245cff0cbbba2ee23e5ac4a66) already establishes the x=2 GF; the new information is variable fugacity, exact coefficient, fluctuation and prime-power clocks. No Hardy or Fermat prime cutoff claim.

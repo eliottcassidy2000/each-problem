@@ -1,0 +1,9 @@
+# Transfer 1170 — OCR(x) at orders five and six
+
+Source [Opus S132](https://github.com/eliottcassidy2000/math/commit/da4d879982d23f166506cae6f7f88526f8784d21), index 767. Let P_T(x)=1+a x+b x² for n<=6, a=c3+c5, b=number of disjoint directed triangle pairs (b=0 for n5). Under uniform labeled tournaments, define C=Cov(a,b), R=E Cov((a,b)|sorted scores). Then for every x>0,
+OCR(x)=1−(R11+2xR12+x²R22)/(C11+2xC12+x²C22).
+This follows by canceling x² from conditional and total squared variances.
+
+At n=5, P=1+a x, so **OCR(x)=129/133 for every positive x**, including x=1; there is no perfect MS decoder. Exact moments C11=285/64, R11=15/112 (1024 masks). At n=6 the exact symmetric matrix entries (11,12,22) are C=(795/32,75/32,75/128), R=(32499/39424,−22401/157696,48921/157696). To replay, precompute masks for each oriented 3/5-cycle starting at its least vertex; count each valid arc mask, and each disjoint pair of 3-cycle masks once. Group 32,768 labeled masks by sorted score and accumulate 1,a,b,a²,ab,b²; residual is weighted within-group covariance. Raw global sums (N,A,B,AA,AB,BB)=(32768,311296,20480,3771392,271360,32000).
+
+For n6 the OCR is **not monotone**. Writing R=(a,b,c), C=(A,B,C), the derivative of the lost fraction has sign of (bA−aB)+(cA−aC)x+(cB−bC)x². The signs of these coefficients are (−,+,+), by exact rational substitution. Thus OCR increases to a unique positive maximum at x≈0.700865278, value≈0.972635529, then decreases; exact maximum is specified by the unique positive quadratic root, not the floating approximation. At x=1 it is .97176146, at x=2 .95905553, and as x→infinity it tends to 1−(48921/157696)/(75/128). The archived universal drop from small/x<tau to hyperbolic/x>tau is contradicted at the first two meaningful orders. No trained-attention accuracy claim follows.

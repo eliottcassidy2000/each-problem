@@ -4828,5 +4828,10 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "4897d9ec01377c39b5e9a18db5de312a366641a2"
+  "next_source": "4897d9ec01377c39b5e9a18db5de312a366641a2",
+  "active_claim": {
+    "id": "kind-pasteur:2026-03-23:S20cz",
+    "claimed_at": "2026-12-29T10:18:37.410Z",
+    "run": "event-0D0SD7HLNS"
+  }
 }

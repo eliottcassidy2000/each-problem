@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **968 = kind-pasteur:2026-03-23:S20dj**, completed **1370/5432**.
+The audit recovery is complete. Current next index **971 = kind-pasteur:2026-03-23:s20dm**, completed **1373/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1803,3 +1803,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1368 | 965 | kind-pasteur:2026-03-23:S20dg | [Exact flip-dart Burnside law replaces the factorial self-loop correction](../tournaments/nemenyi-transfer-1368-s20dg.md) — 3df97c66834b17693d5e8b154e57e2b7b7f18b3b |
 | 1369 | 966 | kind-pasteur:2026-03-23:S20dh | [The proposed hypotenuse factorial law fails at seven sites](../tournaments/nemenyi-transfer-1369-s20dh.md) — 6172fc44a026e73dd2028d2ce65983b6ad4abefd |
 | 1370 | 967 | kind-pasteur:2026-03-23:S20di | [Loop and parallel excess split exactly, with asymptotic twin fraction](../tournaments/nemenyi-transfer-1370-s20di.md) — 789b2ae426aaefbfd5695223d6d63ce02d4caba2 |
+| 1371 | 968 | kind-pasteur:2026-03-23:S20dj | [Complex-neutral flip darts are exponentially rarer than twin darts](../tournaments/nemenyi-transfer-1371-s20dj.md) — c192abc347073178da5c28fdeb48955367838a7e |
+| 1372 | 969 | kind-pasteur:2026-03-23:s20dk | [Signed Walsh motif census explains the missing irreducible sectors](../tournaments/nemenyi-transfer-1372-s20dk.md) — 4bcff47f3312a786416b93b712b5a1525005e5a0 |
+| 1373 | 970 | kind-pasteur:2026-03-23:s20dl | [Rédei–Berge principal specialization is real-rooted exactly for transitive tournaments](../tournaments/nemenyi-transfer-1373-s20dl.md) — 360afb4a5024f7db00f7fe26f25a2b134acd4a13 |

@@ -4852,10 +4852,14 @@
     {
       "id": "kind-pasteur:2026-03-23:s20dl",
       "commit": "47fa4648ef973e7f47735f92f445dad55e0e0ef7"
+    },
+    {
+      "id": "kind-pasteur:2026-03-23:s20dm",
+      "commit": "a8e7dd19ce1414503b5df1c4d8eb6484b160384d"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-23:s20dm",
-  "next_index": 970,
+  "next_id": "kind-pasteur:2026-03-23:s20do",
+  "next_index": 971,
   "coverage_note": "905 of 5412 verified; original S163 anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -4880,10 +4884,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "agents/broadcast/archive/MSG-540-from-kind-pasteur-2026-03-23-kind-pasteur-s20dm-burnside-t.md",
-  "active_claim": {
-    "id": "kind-pasteur:2026-03-23:s20dm",
-    "claimed_at": "2026-12-29T11:00:02.572Z",
-    "run": "backup-0073"
-  }
+  "next_source": "agents/broadcast/archive/MSG-543-from-kind-pasteur-2026-03-23-kind-pasteur-s20do-theorem-.md"
 }

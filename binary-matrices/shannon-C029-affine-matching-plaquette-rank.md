@@ -23,3 +23,12 @@ Exact independent binary elimination on field sizes 2,4,8,16,32,64 gives:
     32,211,961
     64,665,3969.
 This is an exact observer obstruction for the user's binary-square tournament gluing, not a failure of the full plaquette bank or a bound on tournament Hamilton paths. It links line geometry, Rule-90/Frobenius digit splitting, and the 3^m versus 4^m count without conflating arithmetic and orientation.
+
+
+## Sharp non-affine repair with only two- and three-cycles
+
+The missing dimensions can be filled with exactly (q−1)^2−rank extra binary reads, each a difference between matching XOR for the identity permutation and one permutation supported on at most three indices. Fix index 0. Let E_{ij}=(e_0+e_i)(e_0+e_j)^T for i,j≠0, a standard basis of row/column-even matrices. The transposition (0 i) minus the identity matching is E_ii. For i≠j, the directed 3-cycle (0 i j) minus the identity is E_ii+E_jj+E_ij. Thus these (q−1)^2 candidate differences themselves form a basis of all relational observations. Greedily adjoining independent ones to the affine bank achieves the lower bound exactly.
+
+For F8 represented by polynomial bits modulo x³+x+1 (indices 0,...,7), start with the 19-dimensional affine bank. Test (i,j) lexicographically in 1,...,7, using transposition if i=j and the 3-cycle otherwise. The following exactly 30 new reads form a minimal complement:
+[[1,1],[1,2],[1,3],[1,4],[1,5],[1,6],[1,7],[2,1],[2,2],[2,3],[2,4],[2,5],[2,6],[3,1],[3,2],[3,3],[3,4],[3,5],[3,6],[4,1],[4,2],[4,3],[4,4],[4,5],[4,6],[5,1],[5,2],[5,4],[5,5],[6,2]].
+Direct binary elimination gives final rank49. All 30 are matching differences against a single common reference; no arbitrary plaquette reads need be supplied. This is an explicit repair, not a claim that the new bank has the full affine symmetry.

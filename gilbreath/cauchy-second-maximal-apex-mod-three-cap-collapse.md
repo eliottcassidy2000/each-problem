@@ -1,0 +1,25 @@
+# The second-highest prime-gap apex collapses the cap when M=1 mod 3
+
+New generalization of the archived [sharp cap-four rule](https://github.com/eliottcassidy2000/math/commit/05335188ee8b986567dc838901bd0a711d070f06), with the [all-prime single-short wheel classifier](https://github.com/eliottcassidy2000/each-problem/commit/481096ee1d14052b53e20a11cf919bd34bfa4038). The cap-four result is prior work; the following gives an arbitrary-cap all-depth statement.
+
+Let g_0,...,g_t be the half-gaps of t+2 consecutive primes greater than 3. Assume 1<=g_i<=M, M>=4, M congruent to 1 modulo 3, and t>=2. Denote adjacent absolute differences by D. Then
+
+**Theorem.** D^t(g)_0<=M-2. Equality holds if and only if
+g=(M-1)^a 1 (M-1)^b, with a+b=t and a&b=0 (bitwise AND).
+In particular if any raw gap actually equals the imposed cap M, then the stronger bound D^t(g)_0<=M-3 holds at **every** t>=2.
+
+Proof: the extreme pair 1,M cannot be adjacent: both physical steps 2 and 2M have residue 2 mod 3, and two consecutive such steps force one of the three prime sites to be zero. Therefore every first difference is <=M-2. If the final apex equals M-2, the first row must consist entirely of 0 and M-2, with at least one M-2. This is the usual backward maximal-cone test: a maximal output has endpoints 0 and cap, and each adjacent 0 or cap in the next row propagates the same two-color constraint to the entire previous row. Induct back to the first row.
+
+A gap pair differing by M-2 must be {1,M-1} or {2,M}. A first-row entry of zero or M-2 propagates the selected pair to every raw gap, since within [1,M] neither member can step by M-2 to a third member. In the second alphabet {2,M}, the nonzero ordinary steps have opposite residues mod 3, hence must alternate to keep every prime site nonzero. Then Dg is constant M-2 and D^2g=0, impossible. In the first alphabet, M-1 is divisible by 3; a 1 step moves the residue from 2 to 1, and a second would hit zero, so 1 occurs at most once. A positive apex requires one 1 and one long gap. The entire difference dynamics on this alphabet, after the first difference, is XOR times M-2. The lone short site at a contributes binom(t,a) mod 2, which by Lucas is odd exactly when a&b=0. Conversely the displayed word gives that apex. This proves the theorem without a finite census or any conjectural prime distribution.
+
+## Exact transfer of all-prime depth bounds
+The surviving extremal word is precisely the previous maximal word for cap L=M-1, so all wheel restrictions and the conditional Dickson realization apply with L in place of M. In particular, for p_0>10, if 5 does not divide M-1, equality is impossible at t>=4; if M≡2 mod5 it is impossible at t>=3. For larger wheels let ell be the least prime>=5 missing from L. Then a,b<=ell-2 for p_0>2ell, and the XOR condition gives t<=2^ceil(log2(ell-1))-1. The exact finite residue test is in the linked previous proof. Thus a one-unit improvement of the apex bound at the M=1 mod3 rung extends uniformly in height and depth.
+
+At M=4 this reproduces the prior depth-four binary result (the possible cap-3 word fails the 5 wheel beyond depth 3); it is not presented as new. For M=7 it gives the sharp held-cap bound 5 and excludes 5 at t>=3 on the 5 wheel (L=6). Actual cap-6 equality depth two is witnessed by 197,199,211,223 (half-gaps 1,6,6). With actual cap M=7, the bound is 4 independently of the 5 wheel.
+
+## Independent replay
+The prior central-binomial stability theorem reduces depth four candidates with deficit 1 from the translated cap M-1 to two bands of width 4. As a separate check, I enumerated all such five-entry words for representative M=4,7,...,52. After the mod-3 test all 17 cases yield exactly two words, (1,M-1,M-1,M-1,M-1) and its reverse. The elementary first-row proof above supersedes the need for that finite verification and applies to all t>=2.
+
+Three archive lenses: [apex partition zero](https://github.com/eliottcassidy2000/math/commit/d1afdbb42dc0c618127c271757176741c3bbb013) separates configuration-blind extremal failure from actual local constraints; [two-scale certificate](https://github.com/eliottcassidy2000/math/commit/899f283d2c6ea8288279cd979d7cd6c244fa28e7) motivates lowering the cap before attempting a deeper bound; [zero-branch star peel](https://github.com/eliottcassidy2000/math/commit/2264cf3469c23d0c575cb97057b967361a2e1c59) suggests treating the forbidden branch as a physical exclusion. [Nemenyi's prime-admissible nonunit interior apex](https://github.com/eliottcassidy2000/each-problem/commit/c06909249cc2fb79a0ee7ed7034cdac887dbd22f) shows why a generic interior cap cannot substitute for actual prime adjacency. The [guarded computation atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/concepts/guarded-computation/README.md) supplies the marked Pascal cone and guard distinction.
+
+Scope: genuine arithmetic restriction for actual consecutive primes, but a top-two-height result only when M≡1 mod3. It does not bound nonextremal apices or prove the leading-one Gilbreath wall.

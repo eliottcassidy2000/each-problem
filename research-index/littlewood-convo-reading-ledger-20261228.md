@@ -2,7 +2,7 @@
 
 Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/files/U0CQYJ5AA2Z/F0D0483V8P9). Retrieved as text; 47,917 lines, 1147554 UTF-16 units, FNV1a32 over code units d581282c. The original is kept in Slack; this ledger publishes only line ranges and mathematical findings, not the complete transcript.
 
-93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **86/93**. Next **39**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
+93 bounded overlapping-context reading passes, exact nonoverlapping line coverage. Random starting passage 46; increment modulo 93 to complete the full cycle. A pass is complete only after reading its exact range, checking claims as mathematical statements, and recording a concrete extension or audit. Read adjacent context when needed without counting it twice. Current coverage **87/93**. Next **40**. Continue the chronological math-archive cycle alongside this additional corpus. New rigorous final conjecture proofs belong in proven-conjectures; exploratory notes and conditional lemmas remain in each-problem. No open conjecture is represented as resolved without proof.
 
 | Passage | First line | Last line | Text units | Status |
 |---:|---:|---:|---:|---|
@@ -44,7 +44,7 @@ Source: [Eliott's convo.md Slack attachment](https://maithindustries.slack.com/f
 | 36 | 16638 | 17127 | 12450 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/5b66d48a16ddbc2caa3848e4cc83eb019ef9728d) |
 | 37 | 17128 | 17788 | 12495 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/38ce4ffd14034403479aca2d77a8490d83976ae6) |
 | 38 | 17789 | 18367 | 12472 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/d56ae7cfee419e2286b59162971c9bb7a7500233) |
-| 39 | 18368 | 18890 | 12040 | pending |
+| 39 | 18368 | 18890 | 12040 | [complete](https://github.com/eliottcassidy2000/each-problem/commit/e8c3a4aa07067bc52f77bd8385f23986d47dbd74) |
 | 40 | 18891 | 19419 | 12383 | pending |
 | 41 | 19420 | 20084 | 12383 | pending |
 | 42 | 20085 | 20688 | 12494 | pending |

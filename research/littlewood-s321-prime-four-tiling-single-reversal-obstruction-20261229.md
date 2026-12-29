@@ -1,0 +1,45 @@
+# S321 — four interpretations collapse to two parity toggles; one reversal removes every module
+
+Source [S321](https://github.com/eliottcassidy2000/math/commit/9015f553386dbbf3402952f012ffad0d5087acd4). The source considered four choices of whether to include the marked Hamilton path and which direction of each free tile represents an undirected edge. Its equality of PV on complementary graphs holds at odd order only. We give the exact four-way syndrome and a high-connectivity prime tournament obstruction after a *single directed triangle reversal*.
+
+## 1. Four interpretations and two masks
+
+Fix directed Hamilton order P=(v_0,...,v_{n−1}). Let F be the set of backward free edges and P the consecutive-edge set. With Q=K_n−P the four graphs are A=K_n−F, B=F, C=P∪F, D=Q−F. Indeed B=complement(A), D=complement(C), and both complementary pairs partition K_n (not just Q). Let p denote the degree-parity vector of A. By [S319](https://github.com/eliottcassidy2000/each-problem/commit/8421d5edd1d67533e7dffaa541893b940d076984), p_i=d_T^+(v_i)+i mod2. Let e denote the indicator of the two endpoints, and J be the all-ones vector. Then the vectors in A,B,C,D order are
+ p, p+(n−1)J, p+(n−1)J+e, p+e.
+This follows because graph complement toggles every degree by n−1, while toggling path edges changes only endpoint parities. For odd n there are exactly two parity choices and for even n four (n≥4).
+
+Writing u for the number of odd entries of p on the interior and v for the number among endpoints, the minimum PV is exactly
+ odd n: u+min(v,2−v);
+ even n: min(u,n−2−u)+min(v,2−v).
+For even n the independent global and endpoint toggles are equivalent to independent interior and endpoint toggles. This is stronger than a general four-way enumeration and makes the failure of the proposed duality explicit: a mixed interior cannot be repaired by endpoint changes, and a mixed endpoint pair is unrecoverable under all four schemes. For n≥4 the conditional parity vector p for a random uniform labeled tournament given this directed path is uniform over the even-weight subspace. Therefore exact fixed-mark coverage (some interpretation Eulerian) is 2^(−n+2) for odd n, 2^(−n+3) for even n. This measures a fixed marked path, not the union over all paths or classes.
+
+## 2. Prime high-connectivity obstruction by a sparse reversal
+
+The [S320 cyclic module construction](https://github.com/eliottcassidy2000/each-problem/commit/e32f16f16195ace251a4872b2342c5b854856637) gives balanced score parity and large mismatch counts but has three modules. We remove every nontrivial module with a single local triangle reversal, retaining all named scores and the run bound.
+
+Let L≥3 odd. Let A,B be cyclic interval tournaments of order L=2m+1 (regular and prime). To see primeness, any module containing two vertices a,b with clockwise distance d≤m contains every intermediate vertex, since each is beaten by a and beats b. So it contains a consecutive pair. For a,a+1, the vertex a+m+1 distinguishes them and is forced into the module. The pair a+1,a+m+1 (at distance m) forces all remaining vertices: its distinguishing sites are its clockwise intermediate sites and the opposite arc of m vertices outside the pair. More explicitly those sites are a+2,...,a+m and a+m+2,...,a+2m+1=a, with arithmetic modulo 2m+1. This covers the whole circle together with the pair.
+
+Let X be a prime tournament of even order q=2r, with r even and r odd outdegree vertices; this can be chosen for every sufficiently large r. Proof of existence: in a uniform labeled tournament the parity vector is uniform on the correct sum hyperplane, by the connected incidence matrix. Balanced has probability binom(q,q/2)/2^(q−1)≥2/(q+1), since the central binomial coefficient is maximal. For a fixed k-site proper nontrivial module, all exterior vertices' arcs to it must be constant, with probability 2^{−(k−1)(q−k)}. Union bounding k=2,...,q−1 gives O(q²2^−q): the extreme k=2 and k=q−1 terms have exponent q−2, while 3≤k≤q−2 have exponent≥2(q−3), and the sum of binomial coefficients is ≤2^q. Thus the nonprime probability is smaller than the balanced probability for all large even q. There exists a prime balanced X; no random score-preserving internal alteration of A or B is required.
+
+Join A→B→X→A, mark one a,b,x in the respective shores and reverse only the directed triangle abx. This keeps every named outdegree exactly the same (each marked vertex exchanges one win and one loss). Scores on A and B have opposite fixed parities, since the first gains L and the second 2r external wins; X's scores are raised by L, so its parity balance also remains. Total N=2L+2r is perfectly score-parity balanced.
+
+**Primeness after the reversal.** The intersection of a module M with any shore is itself a module of that shore (test external vertices within the shore), so when the intersection has at least two members it is the complete shore by internal primeness. If M is contained in one shore and is nonsingleton, it must therefore be that entire shore, but the marked vertex in an adjacent shore distinguishes its marked and unmarked sites, contrary to being a module. If M meets two shores, every unmarked vertex of the third shore sees the two chosen vertices in opposite directions (its arcs were not reversed), so all those unmarked vertices must belong to M. Each shore has at least three vertices, so this includes at least two sites and forces the entire third shore. Repeating with the other pairs forces all three shores into the module. No proper nonsingleton module remains.
+
+**Connectivity.** Delete fewer than min(L,2r)−1 vertices. Every shore has at least two survivors, including an unmarked vertex. The unmarked survivors form a directed cycle of complete cross-joins and hence are all strongly connected. Every surviving marked vertex has an incoming arc from an unmarked vertex in its preceding shore and an outgoing arc to one in the next shore. Thus the resulting board remains strongly connected; vertex connectivity is at least min(L,2r)−1.
+
+**Mismatches.** Delete the 2r port vertices from any directed Hamilton path, retaining the cut positions. There are at most 2r+1 remaining segments in A∪B. Prior to reversal every segment had type A*B*. Now only one named B→A arc exists; at most one segment uses it, and splitting there increases the number of segments by at most one. There are at most 2(2r+2) constant-parity runs among the 2L shore vertices, so mismatch count against either alternating phase is at least L−2r−2. Toggling the two global endpoints can remove at most two additional mismatches. Every one of four interpretations therefore has PV≥L−2r−4, across ALL Hamilton paths. Taking r→∞ and r=o(L) produces prime, arbitrarily highly connected balanced tournaments where even the most favorable interpretation has mismatch fraction at least 1/2−o(1). In particular an absolute small dual-tiling obstruction budget is impossible.
+
+## 3. Optional exact two-port dual comparison
+
+For the original unflipped r=1 S320 construction (whose X port is transitive), the same word-compression proof reduces all four PV options to short words at L'=3,5. Signed correlation S and its endpoint contribution E are preserved when shortening a constant-letter run by two, keeping first/last letters. Since N is even, the largest correlation available over four schemes is max(|S|,|S−2E|). Enumeration of the same legal words as S320 (with endpoint marks retained) yields:
+- L'=3, p_A=0: maximum 8; histogram {"0":16,"4":38,"8":1}.
+- L'=3, p_A=1: maximum 4; histogram {"0":22,"4":33}.
+- L'=5, p_A=0: maximum 8; histogram {"0":104,"4":199,"8":6}.
+- L'=5, p_A=1: maximum 8; histogram {"0":114,"4":193,"8":2}.
+The census is reproducible by the recursion in S320: add the signed match contribution at positions 0 and 2L+1 to E, and at a completed word increment the bin max(abs(S),abs(S−2E)) instead of S. Here the actual parameters for L=3 are p_A=0 and p_B=1.
+
+For L≥5 either complementary parity has maximal correlation 8; insert pairs to extend witnesses from L'=5. For L=3 the actual A parity is even and maximum is also 8. Thus minimum over the four interpretations for this unflipped r=1 family is L−3, including the exceptional L=3 case where dual coverage is achieved. The single-reversal prime construction instead uses the conservative all-path lower bound above.
+
+The [Royle sign character](https://github.com/eliottcassidy2000/each-problem/commit/062820fc4ff6f4752ae2da0db246cbdeead35240) remains distinct from Eulerian parity; the [marked adjacent-twin symmetry](https://github.com/eliottcassidy2000/each-problem/commit/24a8f452b2ca2926c860bb7628a398c00749f565) illustrates why destroying modules and preserving score parity are independent demands. No general Chan–Pak or natural-bijection result is inferred.
+
+Independent review: PASS on exact syndrome, prime balanced X existence, single-reversal primeness, strong connectivity, and uniform four-interpretation mismatch bound.

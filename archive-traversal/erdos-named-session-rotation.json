@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2617,
-  "next_id": "klein:2026-06-30:S39",
+  "next_index": 2618,
+  "next_id": "klein:2026-06-30:S40",
   "completed": [
     {
       "index": 2283,
@@ -5570,6 +5570,34 @@
           "repo": "translations",
           "path": "research/erdos-02616-radius-two-farey-gate.md",
           "commit": "7450429a1f3d1fb54251eeae3b94e20968216d60",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2617,
+      "id": "klein:2026-06-30:S39",
+      "source": "ffdba01e2f7d5ef246ad00c9e171d6a09650c0a3",
+      "output": "lonely-runner/erdos-named-02617-klein-s39-three-factor-prime-band-prefix.md",
+      "commit": "d963f05e3bd609884813cc7ce628d5c9606b57c3",
+      "proof": "Three-factor prime-band product, quadratic-height forced prefix and weighted cover bound for sparse missing core sites.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/sparse-exception-charging/erdos-02617-three-factor-prime-cover.md",
+          "commit": "d8bd0823cad70925e6224ef9a81dacee410c9cfc",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02617-three-factors-forced-prefix.md",
+          "commit": "6b418f571cb6b962dcd5ba3107e0517ecc99265b",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02617-radius-one-band-divisor-certificate.md",
+          "commit": "348cb13e2cfcf630abcd95c0b4aa34c5a5e9287c",
           "verified": true
         }
       ]

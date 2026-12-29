@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2677,
-  "next_id": "mac-mini:2026-06-30:S72",
+  "next_index": 2678,
+  "next_id": "mac-mini:2026-06-30:S73",
   "completed": [
     {
       "index": 2283,
@@ -7256,6 +7256,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02676-convex-ladder-to-marked-hyperbolicity.md",
           "commit": "4ec19d0103be462a8ebf17fc970c4b5014349fe6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2677,
+      "id": "mac-mini:2026-06-30:S72",
+      "source": "fa887b14119e9bc855e7da2b9d1a53f2e630d4bd",
+      "output": "lonely-runner/erdos-named-02677-mac-mini-s72-fractional-danger-cut-obstruction.md",
+      "commit": "131ec7e3302b592784fb8b5f1c90968d8acb21a2",
+      "proof": "All n≥3 exact ≥n strict danger sites through n(n−1) via AP equality pigeonhole; fractional vector x1=0,xn=2/n,others1/n meets every phase and divisibility cut at n3..24. At14 exact max14/195 below14/183; complete linear certificate impossible, integer problem remains.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02677-fractional-cover-seam.md",
+          "commit": "7869c363fb81c2d4a983024b46ae306a811c0544",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02677-183-195-fractional-gap.md",
+          "commit": "88bc6eb0b1b0eca55089c4e3fe98428943f25cf0",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02677-lazy-cut-to-integer-certificate.md",
+          "commit": "711a8677016d609945fb0c36b828a7c4e6ab156c",
           "verified": true
         }
       ]

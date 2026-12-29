@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2628,
-  "next_id": "klein:2026-06-30:S50",
+  "next_index": 2629,
+  "next_id": "klein:2026-06-30:S51",
   "completed": [
     {
       "index": 2283,
@@ -5878,6 +5878,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02627-patch-plateau-translation.md",
           "commit": "1a70afaa883f71ff11795e1792b8f11f5584f26b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2628,
+      "id": "klein:2026-06-30:S50",
+      "source": "026d2d9df32057b2523b2666f375a02ad1306613",
+      "output": "lonely-runner/erdos-named-02628-klein-s50-four-patch-all-height.md",
+      "commit": "1b9202d19d29b914c3a1007beb1fe303c9e7f131",
+      "proof": "Recursive residual aperture budget proves order-14 all-height tight classification for up to four AP replacements",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02628-residual-aperture-budget.md",
+          "commit": "26a6796353d78956e5b720ca9095d28976a7946c",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02628-four-patch-height-budget.md",
+          "commit": "5a2c9b8dd3f65a581354cbbe0bcb765992983d87",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02628-interval-cover-recursion.md",
+          "commit": "1cf52a017d720046dff368570fab40888fc24ff8",
           "verified": true
         }
       ]

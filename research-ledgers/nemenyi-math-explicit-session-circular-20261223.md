@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **878 = kind-pasteur:2026-03-22:S20v**, completed **1280/5432**.
+The audit recovery is complete. Current next index **881 = kind-pasteur:2026-03-22:S20y**, completed **1283/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1713,3 +1713,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1278 | 875 | kind-pasteur:2026-03-22:S20s | [Multi-apex response degree bound from broken-path covers](../tournament-tilings/nemenyi-transfer-1278-s20s.md) — 7104576f21a26167b91e8851940e0a56214cdaf7 |
 | 1279 | 876 | kind-pasteur:2026-03-22:S20t | [The dyadic cap multiplier fails already at the next regular rung](../tournament-hamilton-paths/nemenyi-transfer-1279-s20t.md) — 190e5799253c8effe9c6b867126048dc5df9c34b |
 | 1280 | 877 | kind-pasteur:2026-03-22:S20u | [Exact cyclic cap Hamilton-cycle count and the noncloseable-path defect](../tournament-hamilton-paths/nemenyi-transfer-1280-s20u.md) — 216f9f00909767c05e9074254a37378c10bbb228 |
+| 1281 | 878 | kind-pasteur:2026-03-22:S20v | [Complete seven-site cyclicity census has no fully closeable board](../tournament-hamilton-paths/nemenyi-transfer-1281-s20v.md) — c3574604342aec800f587450c5c0dd9413ef7f4b |
+| 1282 | 879 | kind-pasteur:2026-03-22:S20w | [Exact mean Hamilton/tree covariance via a tridiagonal continuant](../tournament-arborescences/nemenyi-transfer-1282-s20w.md) — 9c34167e32a656a485367576813d5ff4e56c0f0c |
+| 1283 | 880 | kind-pasteur:2026-03-22:S20x | [Exact order-seven plateau maxima distinguish weak peaks from traps](../tournament-metagraph/nemenyi-transfer-1283-s20x.md) — c12b34e892d206c443fca665da2b77d345332393 |

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 357,
+  "next_index": 358,
   "completed": [
     {
       "index": 5227,
@@ -3267,6 +3267,12 @@
       "id": "S85",
       "commit": "2fa85a55e7adeb8e0121286eebe4224cec428d4d",
       "path": "tournament-reconstruction/hardy-s85-permanent-determinant-sharp-gap.md"
+    },
+    {
+      "index": 357,
+      "id": "S86",
+      "commit": "727804f981d3d16ee908917d98bb46ef2bd18c72",
+      "path": "arithmetic-structures/hardy-s86-oblong-prime-power-clock-trace-loss.md"
     }
   ],
   "initial_manifest": {

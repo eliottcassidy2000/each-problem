@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 359,
+  "next_index": 360,
   "completed": [
     {
       "index": 5227,
@@ -3279,6 +3279,12 @@
       "id": "S87",
       "commit": "df60a761bf6a800622d71505faa8cc2c79db4e75",
       "path": "tournament-structure/hardy-s87-matching-design-seven-site-packing-cutoff.md"
+    },
+    {
+      "index": 359,
+      "id": "S87b",
+      "commit": "472f8dfd3c9c60f247600ed2182f6cf4c70fb2a1",
+      "path": "tournament-structure/hardy-s87b-doubly-regular-conflict-inertia-link-gap.md"
     }
   ],
   "initial_manifest": {

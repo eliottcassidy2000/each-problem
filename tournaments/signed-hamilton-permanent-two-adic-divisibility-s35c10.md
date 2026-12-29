@@ -1,6 +1,6 @@
 # Signed Hamilton path permanent: exact Mersenne-order valuation
 
-Transfer of [S35c10](https://github.com/eliottcassidy2000/math/commit/43fc93060744978157a8066ca83067f6897a416) (the archival commit is 43fc93060744978157d636d0fddb2dc17af5e6e1; see pinned source below). Define S(T)=sum over all permutations pi of product of signed arc entries B[pi_i,pi_(i+1)], B=1 for a directed arc and -1 otherwise. The archive asks for all-order divisibility.
+Transfer of [S35c10](https://github.com/eliottcassidy2000/math/commit/43fc93060744978157d656d0fddb2dc17af5e6e1). Define S(T)=sum over all permutations pi of product of signed arc entries B[pi_i,pi_(i+1)], B=1 for a directed arc and -1 otherwise. The archive asks for all-order divisibility.
 
 Expand B=1-2 1_[negative arc]. Each selected set of d negative directed arcs can occur in a vertex order iff it forms a collection of vertex-disjoint oriented paths, necessarily acyclic. Contract these paths into blocks; their fixed traversal order and the remaining vertices give exactly (n-d)! permutations. For P_d the count of these negative-arc path collections (including empty P_0=1),
 ```
@@ -16,4 +16,4 @@ Further, at n=2^a+1, a>=3, the unique j of maximal popcount a is j=2^a-1 (d=2); 
 
 This supplies an elementary digit-based divisibility certificate, not a characterization of every remaining zero or a Hamilton extremum.
 
-Pinned S35c10 source: https://github.com/eliottcassidy2000/math/commit/43fc93060744978157d636d0fddb2dc17af5e6e1 .
+Pinned S35c10 source: https://github.com/eliottcassidy2000/math/commit/43fc93060744978157d656d0fddb2dc17af5e6e1 .

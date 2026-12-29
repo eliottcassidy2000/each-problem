@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 354,
+  "next_index": 355,
   "completed": [
     {
       "index": 5227,
@@ -3249,6 +3249,12 @@
       "id": "S82",
       "commit": "59b7228ebd7ccff76b754c2feb86d08d649d38b0",
       "path": "graph-structures/hardy-transfer-0540-S82-cubic-surface-binary-clebsch-petersen.md"
+    },
+    {
+      "index": 354,
+      "id": "S83",
+      "commit": "d8f20dacdda5145eadfb5463f37c54ef21935f10",
+      "path": "arithmetic-structures/hardy-transfer-0541-S83-partition-return-and-parity-hankel.md"
     }
   ],
   "initial_manifest": {

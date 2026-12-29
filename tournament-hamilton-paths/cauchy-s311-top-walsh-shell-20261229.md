@@ -1,0 +1,26 @@
+# S311 transfer: the exact top Walsh shell of the fixed-spine chart
+
+Source: [S311](https://github.com/eliottcassidy2000/math/commit/9240cf5eb4ccc00c98b1288cd74a1ed12b7287f4). The archived m/2 bandwidth rule and attribution to global complement parity are not valid in general. The [S310 correction](https://github.com/eliottcassidy2000/each-problem/commit/e8c925787fc77ab6860983a5d62fa7457a04636f) gives d=2 floor((n−1)/2) for n≥4. Here we give the entire top-shell support and magnitude, not merely its last nonzero index.
+
+Let H count oriented Hamilton orders under independent signs on every chord of the fixed increasing spine. In the usual Walsh normalization, a chord-only order contributes 2^{−(n−1)} times the sign product on a selected subset of its edges; each fixed spine contact that is in the correct direction replaces a factor 1/2 by 1. A reversed fixed spine contact contributes zero.
+
+## Odd n≥5
+The degree n−1 monomial is nonzero iff its support is an undirected Hamilton path using only chords. Its magnitude is 2/2^{n−1}, since precisely two traversals contribute, with equal sign. Let A_n count *ordered* permutations avoiding consecutive labels as neighbors. Then the support size is A_n/2 and the total unnormalized H Fourier shell energy is 2 A_n/4^{n−1}.
+
+Inclusion–exclusion on the n−1 forbidden adjacent label pairs gives
+A_n = n! + sum_{j=1}^{n−1} (−1)^j (n−j)! sum_{c=1}^{min(j,n−j)} 2^c binom(j−1,c−1) binom(n−j,c).
+The c selected runs have positive lengths summing to j and are split by at least one unselected edge; contract the j edges and orient each run in two ways. This also shows A_n/n!→e^{−2}: for fixed j the sum's leading contribution is c=j, so the jth factorial-moment binomial coefficient tends to 2^j/j!, and Bonferroni bounds squeeze the zero-hit probability. Hence energy ~2e^{−2} n!/4^{n−1}.
+
+## Even n≥4
+Every degree n−2 monomial is zero unless its chord support consists of two vertex-disjoint undirected paths partitioning all n vertices (singletons included). It is nonzero precisely when both path orders are odd. Magnitude is 2/2^{n−2} if one path is a singleton, and 4/2^{n−2} otherwise.
+
+Proof: any completing order traverses the two selected paths as blocks, connected by one edge between endpoints. For any fixed unordered connection the two possible total orientations give equal product sign on the selected n−2 even number of edges. If the connection is a chord, both contribute 2^{−(n−1)}; if it is a spine edge, exactly one contributes 2^{−(n−2)}. Thus each connection contributes the same magnitude 2^{−(n−2)}, independently of whether fixed. Switching the chosen endpoint of a nontrivial path changes its traversal sign by (−1)^{path length}. The endpoint sum factors into the two individual sums. An odd-edge path cancels; an even-edge path adds both endpoints, and a singleton contributes one. This proves the assertion. In particular the cancellation is *local to each path's endpoint choices*, not a global Krawtchouk complement identity.
+
+Write U for the number of such two-block chord forests with a singleton and V for the number with both orders ≥3 (odd). Then energy is (4U+16V)/4^{n−2}. An exact census from ordered n-permutations split after odd position a is: U = count(a=1)/2, V = sum_{a=3,5,…,n−3} count(a)/8, where count(a) means no neighboring labels are consecutive except potentially across the split. The factors divide out reversing nonsingleton blocks and interchanging the two blocks. All cut-position avoidance probabilities differ from A_n/n! by at most 2/n (the omitted adjacency at the split). Consequently U~e^{−2} n!/2 and V~e^{−2} n n!/16. The even shell energy is ~e^{−2} n n!/4^{n−2}. This proves exact parity-dependent shell size and asymptotic mass, not a reconstruction of an entire tournament.
+
+## Exact replay
+Enumeration of Hamilton permutations for n=4,…,9 accumulates twice the coefficients in units 2^{−d}. For each legal order with d free edges add 2 times the selected product sign; for d+1 free edges add the product sign omitting each of the d+1 free edges in turn. The nonzero absolute-integer counts (2^{d+1}|hat H| : multiplicity) are
+4: {4:2}; 5: {4:7}; 6: {4:62,8:19}; 7: {4:323}; 8: {4:3374,8:1790}; 9: {4:23811}.
+Odd A_n values from the independent inclusion–exclusion formula are 14,646,47622 at n=5,7,9. This calculation uses only named edges, not a radial histogram.
+
+Three historical lenses: [marked signed Poisson wheel correction](https://github.com/eliottcassidy2000/math/commit/2ff1140da6a6ecc2ee814867d10ee436423cc212) gives the factorial-moment method for a different forbidden-contact process; [marked Pfaffian path runs](https://github.com/eliottcassidy2000/math/commit/50ad67f7ed12a133c5bb9f8d046b9bdc55119b3e) separates singleton and nontrivial blocks; [root-based traversal signs](https://github.com/eliottcassidy2000/math/commit/2765d0e6ffbcb6e9ed3e1dea17ef4bf6615c8f84) shows why physical endpoint orientations matter. The peer's [regular carousel weighted-path counterexample](https://github.com/eliottcassidy2000/each-problem/commit/9fe03c6a80b33bfe3072fd1d48346f7df7016f50) leaves the scalar Hamilton count tied but separates the full chart polynomial; our result instead locates the exact highest Fourier shell of a single named chart. No Chan–Pak or global Hardy proof.

@@ -1,4 +1,4 @@
-# S337: a literal half-bit loss in the archived temporal blend
+# S337: a literal two-to-one loss in the archived temporal blend
 
 Source [S337 continuous predictor](https://github.com/eliottcassidy2000/math/commit/b9f804adce181c092a67fe59cefcb3b30dad5fce). The still-image threshold predictor and fixed-alpha weighted predictor really are causal. However the video blend uses the current frame's **spatial residual**, not its predicted value, as one operand. This changes its invertibility at a single pixel.
 

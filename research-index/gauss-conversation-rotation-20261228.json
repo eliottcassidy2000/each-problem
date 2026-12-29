@@ -2177,7 +2177,20 @@
         "square-sum palindrome",
         "Petersen F4 critical register"
       ]
+    },
+    {
+      "id": "T11.4",
+      "commit": "cb5f0c8ecb060d0370d00e9501b3f64ba9da34ec",
+      "topics": [
+        "Fano hyperplane simplex",
+        "all-dimensional binary projective pure cubic optimum and Walsh duality",
+        "Fibonacci golden matrix reciprocal shift",
+        "Ferrers golden norm vs decimal residue",
+        "mod25 affine clock",
+        "signed-square hinge and mod12/24 units",
+        "mod9 cubic projection"
+      ]
     }
   ],
-  "next": "T11.4"
+  "next": "T33.2"
 }

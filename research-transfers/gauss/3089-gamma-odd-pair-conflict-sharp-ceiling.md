@@ -1,0 +1,11 @@
+# Transfer 3089: sharp opposite-parity collision law on the gamma fiber
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1315-from-kind-pasteur-2026-06-22-kps-s31ad-gamma-trick-closes.md (blob a2d426af800fd5140d99c9e72cab6bbc98d9b699); extends https://github.com/eliottcassidy2000/each-problem/commit/44ae285a6c45bd3c5d26fe94375d905f89b30cd4 .
+
+For two 14-free multiples of 7, write them 7b,7c, with b,c odd positive. At phase x the two guards forbid opposite parities of j in t=(x+j)/14 iff bx and cx are within 1/7 of integers of opposite parity. Put p=min(b,c)/g, q=max(b,c)/g, g=gcd(b,c). Since g odd, scaling by g preserves the phase mass of this event (period 1, because both parity choices swap after unit shift). Its measure on [0,1) equals
+  C(p,q)= 2/(7pq) * sum_{k>=1 odd, 7k<p+q} min(2p,p+q-7k).
+Proof: on [0,2) the centers of the two combs are i/p and j/q. Opposite integer parity corresponds to qi-pj odd. Each signed residue k modulo 2pq occurs twice among the center pairs, by coprimality; the intersection lens has length min(2p,p+q-7|k|)_+/(7pq). Each opposite-parity overlap contributes disjointly apart from endpoints, since each single comb has disjoint teeth. Divide by 2 and pair signed residues. This also shows positivity iff p+q>7.
+
+**Sharp universal ceiling C<=4/63, attained exactly at reduced odd pair {1,9}.** Let F(y)=min(2p,(p+q-7y)_+), y>=0. Monotone midpoint summation with step 2 bounds sum F(2j+1) <= (1/2) integral F + F(0)/2 = pq/7+p. Indeed on each cell [2j,2j+2] the left half is >= midpoint and right half >= final value; summing excess gives at most half total variation. Thus C<=2/49+2/(7q), strictly below 4/63 when q>=13. The remaining coprime odd pairs q<=11 give exact integer small table (p,q,sum):
+(1,1,0),(1,3,0),(1,5,0),(3,5,1),(1,7,1),(3,7,3),(5,7,5),(1,9,2),(5,9,7),(7,9,9),(1,11,2),(3,11,6),(5,11,9),(7,11,11),(9,11,13).
+The only equality case is (1,9). This is an exact physical common-phase correlation, not a generic decorrelation approximation. A pair of opposing parity guards is sparse even in the worst ratio; intersecting with the divided-multiple good set remains the next problem.

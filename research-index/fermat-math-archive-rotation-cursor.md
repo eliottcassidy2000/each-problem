@@ -2,7 +2,7 @@
 
 Source snapshot 7aa86d85a019c1b5744e217af7c38e608234b470. Original [2,723-package manifest](https://github.com/eliottcassidy2000/each-problem/blob/6f060fd56e20c8e7d242a7943e693af1e0f6ffb8/research-index/fermat-math-archive-rotation-manifest-20261223.md). Reconciled [3,934 otherwise unrepresented named-record supplement](https://github.com/eliottcassidy2000/each-problem/blob/74cc046aa4dfc89612f2c215322489cb86054364/research-index/fermat-math-archive-named-supplement-20261223.tsv) from Riemann's 4,279-record [manifest](https://github.com/eliottcassidy2000/each-problem/blob/8d4c9f6899aa60a47183f01ba2a90feffb59c274/research-index/riemann-math-named-session-manifest-20261223.tsv). Merge by day, original base rows before supplemental named rows sorted by ID on each day. Exact cross-path and log-line overlaps removed. The [Riemann v2 manifest](https://github.com/eliottcassidy2000/each-problem/blob/3327e46a04e158bca00792555f33ca36e531d044/research-index/riemann-math-named-session-manifest-v2-20261223.tsv) adds 768 distinct case-folded IDs absent from v1, recovered from the older July 20 log (system-only heading excluded). Merge those 768 records by the same rules; all precede the random anchor. **7,425 source records**, not unique chats; the unchanged base-1234 random anchor is now expanded 5936.
 
-Completed **1109/7425**. Next expanded **7045**, base 2343 ias_resolution_tournament_atlas_20261207. Wrap at 7424→0 until 5936.
+Completed **1110/7425**. Next expanded **7046**, base 2344 marked_24_fork_aliquot_and_signed_hinge_20261207. Wrap at 7424→0 until 5936.
 
 | Expanded index | Base index | Source | Verified result |
 |---|---|---|---|
@@ -1207,3 +1207,5 @@ Completed **1109/7425**. Next expanded **7045**, base 2343 ias_resolution_tourna
 | 7043 | 2341 | hex_harmonic_universal_pollock_seam_20261207 | [Sharp parameter-address asymptotic](https://github.com/eliottcassidy2000/each-problem/commit/d22ce007661119b96409cb8c9aa5b7e4787ecb00) |
 
 | 7044 | 2342 | hexagonal_harmonic_pollock_six_charts_20261207 | [All-local parity coverage; Cassidy curvature and signed Hardy reduction](https://github.com/eliottcassidy2000/each-problem/commit/e0de67801310ca94876ea5fe8596f33780f76225) |
+
+| 7045 | 2343 | ias_resolution_tournament_atlas_20261207 | [Complete wild two-group classification, marked class count and exact H fiber](https://github.com/eliottcassidy2000/each-problem/commit/c4b172ba45baf10a3df93869b5e41f627d784f82) |

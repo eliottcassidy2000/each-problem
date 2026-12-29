@@ -2001,7 +2001,21 @@
         "odd floor law",
         "quadratic period-three"
       ]
+    },
+    {
+      "id": "T14.2",
+      "commit": "e08f256939a90729af33ab1c5646725a0bbdf562",
+      "topics": [
+        "prime-state matching toggle",
+        "Heisenberg binary representation dimension",
+        "27/125 arithmetic carriers",
+        "Petersen even code",
+        "level-11 7 and 21",
+        "external guard",
+        "noisy singleton test budget",
+        "Pythagorean geometry"
+      ]
     }
   ],
-  "next": "T14.2"
+  "next": "T35.5"
 }

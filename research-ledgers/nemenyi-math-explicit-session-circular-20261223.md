@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **650 = opus:2026-03-20:S92g**, completed **1052/5432**.
+The audit recovery is complete. Current next index **653 = opus:2026-03-20:S92j**, completed **1055/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1482,3 +1482,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1050 | 647 | kind-pasteur:2026-03-20:S12 | [Complete factorial landscape for eleven exponent rails](../research-transfers/nemenyi-1050-factorial-landscape-finite-fence.md) — e9871a38ca82bf961b37aa940153235e1525bd12 |
 | 1051 | 648 | opus:2026-03-20:S92e | [Prime Bloch–Wigner regulator recovers every skew difference bit](../research-transfers/nemenyi-1051-dilogarithm-prime-regulator.md) — 82d0cfa39008e9ba3d28400b7f928297472c40e7 |
 | 1052 | 649 | opus:2026-03-20:S92f | [Unbounded Hamilton fibres with distinct Eisenstein norms](../research-transfers/nemenyi-1052-hamilton-fiber-eisenstein-norm.md) — 2eefc58682e7b837e88f264f9b3a26688e1ef3f5 |
+| 1053 | 650 | opus:2026-03-20:S92g | [Exact Eisenstein information loss and joint reading threshold](../research-transfers/nemenyi-1053-eisenstein-information-loss.md) — 1f3b3da3582e245165b7dc0d03d2e3ac50f63e93 |
+| 1054 | 651 | opus:2026-03-20:S92h | [Directed score-triangle flow resolves every six-site converse pair](../research-transfers/nemenyi-1054-oriented-score-flow-census.md) — 43c3252e7348ec4d2535c523bb886fc75b59045c |
+| 1055 | 652 | opus:2026-03-20:S92i | [Strong nonconverse collisions for every bounded induced deck](../research-transfers/nemenyi-1055-strong-deck-chirality.md) — 47f062146663775759df929db8278e965d1741ed |

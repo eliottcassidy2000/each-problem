@@ -1,0 +1,15 @@
+# The Lucas chemical-graph index has a literal exponential prime clock
+
+Archive [S19d](https://github.com/eliottcassidy2000/math/commit/0183b42b580802668582366e5e5d30eb692955df) connects independence-polynomial evaluations at 1 and 2. This is exact for graph polynomials but does not transfer chemical stability or aromaticity into a tournament theorem.
+
+For the simple cycle C_n, n>=3, weighted independent sets are binary cyclic words without adjacent ones, with weight z per one. The transfer matrix [[1,z],[1,0]] has eigenvalues lambda_±=(1±sqrt(1+4z))/2. Its trace of n-th power is exactly I(C_n,z)=lambda_+^n+lambda_-^n, by selecting successive compatible letters around the ring. This is the Lucas-type recurrence. At z=1 it is the Lucas number L_n; at z=2 it is 2^n+(-1)^n. In particular C6 gives 65 (not an assertion that C6 is a tournament's entire conflict graph), C4 gives17 at fugacity2 and7 at fugacity1. At fugacity -1 the trace is 2cos(n*pi/3), always nonzero for integer n.
+
+More generally for every integer k>=2 choose z=k(k-1), so lambda_+=k, lambda_-=-(k-1). Define U_n=k^n+(-(k-1))^n for n>=1 (n>=3 coincides with ordinary cycle graph polynomial). These are odd, and both bases are coprime. For positive m,n with g=gcd(m,n),
+[
+\gcd(U_m,U_n)=\begin{cases}U_g,&m/g,n/g\text{ both odd},\\1,&\text{otherwise}.\end{cases}
+]
+Indeed any common prime divisor power d is coprime to k(k-1), so the unit ratio r=k/(-(k-1)) mod d satisfies r^m=r^n=-1. If one quotient is even and the other odd, exponentiation to lcm(m,n) yields -1=1 mod d, forcing d=1 since numbers odd. If both are odd, Bezout coefficients for m/g,n/g have odd sum, giving r^g=-1, so d divides U_g. The reverse divisibility follows from odd-power factorization. This is an exact gcd result over all prime powers, no prime-distribution assumptions.
+
+For even n, primality of U_n requires n a power of 2: an odd divisor of n greater than1 gives a nontrivial sum-of-odd-powers factorization, and the smaller U is >1. At n=2^r (r>=1) every prime divisor p has ord_p(k/(k-1))=2^{r+1}, hence p=1 mod 2^{r+1}; the dyadic sequence is pairwise coprime. At k=2 this is precisely the Fermat family except F0, while odd n gives the Mersenne family. The telescoping identity (2k-1) product_{j=0}^{r} U_{2^j}=k^{2^{r+1}}-(k-1)^{2^{r+1}} makes the two rails exact.
+
+This supplies a genuine additive/exponential bridge among the two independence evaluations, Lucas transfer and Fermat/Mersenne order clocks. It does not imply exactly five Fermat primes: all later composite numbers could still carry primitive divisors of the indicated orders. The root arithmetic is independent of molecular physical properties. The archive's matching index also has a universal graph identity, matching enumerator of G equals independence polynomial of line graph L(G) at the same z, no bipartite hypothesis needed.

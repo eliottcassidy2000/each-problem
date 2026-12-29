@@ -1,0 +1,7 @@
+# Three Burnside anti sector has an exact next-defect expansion
+
+Source: [S190](https://github.com/eliottcassidy2000/math/commit/c321c3a0f91ddd1035a5ba7365f25f420004faee).
+
+For n=2m+δ (δ=0 or1) anti-fixing vertex cycle types are (2r_i), r_i odd and Σr_i=m, plus δ singleton. The anti orbit number is o=m+2Σ_{i<j}gcd(r_i,r_j)+δl, where l is the number of nonsingleton cycles. The leading partition uses r_i=1 throughout, giving weight W=2^{m²+δm}/(2^m m!). Write (m)_j for falling factorial. One block of size r=3 has relative weight R_6=(4/3)(m)_3 2^{−4m+6−2δ}; one r=5 has R_10=(16/5)(m)_5 2^{−8m+20−4δ}; two r=3 have R_66=(8/9)(m)_6 2^{−8m+24−4δ}. These are the only cases with cycle-count loss k=m−l=2 or4. Directly compare the o sum and centralizer denominator with all pairs. Thus
+ SC_n/W=1+R_6+R_10+R_66+O(m^9 2^{−12m}).
+For justification of the tail, if s atoms lie in nontrivial bundles, then s≤3k/2 and cross pairs alone lose at least 2k(m−s) bits. Also using gcd(r_i,r_j)≤(r_i+r_j)/2 gives total loss ≥mk. Relative centralizer weights are at most (2m)^s and the number of partitions with given k is at most 2^{O(k)} (partition the s≤1.5k atoms). At k=6 the loss ≥12m−108 and s≤9; 8≤k≤m/12 the loss ≥(7/4)mk, and k>m/12 is quadratically suppressed. This proves the error. The anti-marked dart count weights each term by number m2 of physical two-cycles: W times [m+(m−3)R_6+(m−5)R_10+(m−6)R_66+O(m^{10}2^{−12m})]. This yields the next correction to the ratio T_anti/SC, not a new graph edge formula.

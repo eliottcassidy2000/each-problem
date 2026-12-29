@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2603,
-  "next_id": "mac-mini:2026-06-29:S24",
+  "next_index": 2604,
+  "next_id": "mac-mini:2026-06-29:S25",
   "completed": [
     {
       "index": 2283,
@@ -5178,6 +5178,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02602-counting-versus-topological-index.md",
           "commit": "d6bda47bdaa097cc4f5f25a4ebc23a1efcd7a4f0",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2603,
+      "id": "mac-mini:2026-06-29:S24",
+      "source": "608ce5eae55951e92f081d4a0f51f7a4344e1334",
+      "output": "lonely-runner/erdos-named-02603-mac-mini-s24-full-rank-gram-counterexample.md",
+      "commit": "6c246fbe566f9c76aa1bc43a5873d172d0a17f3f",
+      "proof": "Universal centered Fourier rank, constant complete physical Gram with differing triple clearance mass, marked Lefschetz anti-type polynomial",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02603-marked-gram-triple-obstruction.md",
+          "commit": "de8b929e8b67a64fa3bc5aebbf8ee3afae15639a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02603-runner-six-residue-mass.md",
+          "commit": "62e7a2b9da24872678438f840b16a30b5d19ee0a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02603-relation-rank-versus-column.md",
+          "commit": "e03b2a7d1902d3c940672f490ae87949d6454fb1",
           "verified": true
         }
       ]

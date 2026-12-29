@@ -1,0 +1,34 @@
+# Corpus passage 38: full triality–involution Pareto frontier with exact multiplicities
+
+Read user-supplied convo.md lines 17789–18367 in full. It gives the 6,3,6 decomposition of the fifteen binary Petersen-register sites under commuting scalar triality τ and an SL2(4) involution ρ. It determines two endpoints of the Ogg defect frontier. The missing middle point and the full Mazur frontier are as follows.
+
+Let Ω=F4²\{0}, τ(v)=ωv, ρ a nonidentity involution commuting with τ. Its action on the five τ-triples consists of two swapped pairs and one fixed triple (ρ fixes the latter pointwise). Fix labeled colors A,B,C. For a coloring f, let T=#{v:f(τv)≠f(v)} and R=#{v:f(ρv)≠f(v)}.
+
+**Theorem.** Among 7,4,4 colorings the Pareto-minimal pairs (T,R), with exact numbers of labeled realizations, are (3,4):48; (4,2):24; (6,0):36. Among 5,6,4 colorings the frontier is (2,2):12; (4,0):6. This is independent of the chosen nonidentity linear involution.
+
+## Proof: 7,4,4
+
+A τ-triple contributes 0,2,3 to T for mono, mixed 2+1, rainbow. For swapped triples R equals twice their Hamming distance when aligned by ρ. Thus R even; R=0 means paired words identical. The minimum T=3 forces one rainbow plus monochromes A,A,B,C (as in passage35).
+* If rainbow is fixed, the two swapped pairs of monochrome lines cannot both match; at least 6 changes. If it is swapped, its partner differs in at least two sites, so R≥4. R=4 needs other pair A,A, fixed line B or C and rainbow partner the other color. There are four rainbow positions, two choices, six words, giving 48.
+* T=4 consists of two mixed words. Their residues modulo3 must total (1,1,1); hence the majority color is shared and the minorities are the other two colors once each. If R=2, mixed words occupying a swapped pair must differ only in the minority site. When majority is A, the remaining monos are A,B,C, so their pair cannot match. With majority B or C the remaining monos are A,A and the other nonmajority color: this yields 2 choices majority ×2 choices mixed pair ×2 orders ×3 minority positions=24. Could one mixed word be fixed and the other paired to a mono? That mono must have the mixed majority color to differ at only one site. For majority B/C there is none, and for A the two remaining monos B,C mismatch. Two mixed words in separate swapped pairs would require at least two mismatches. Thus exactly 24.
+* R=0 requires fixed triple's color counts odd,even,even, hence (3,0,0),(1,2,0),(1,0,2). With fixed AAA the two paired-word profiles sum to (2,2,2), so both nonmono, T≥8. With fixed mixed ABB or ACC, T=2 there, and paired profiles sum to (3,1,2) or (3,2,1), forcing at least one mixed paired word; T≥6. Exactly6 requires other word AAA and the prescribed mixed word. Counts 2 central types ×3 central words ×2 pair choices ×3 mixed words=36.
+
+These cover the complete Pareto set: R even, T≥3, at T3 R≥4, at R0 T≥6, and the displayed middle point dominates any pair T≥4,R≥2.
+
+## Proof: 5,6,4
+
+T_min=2 forces one mixed A,A,C and four monochrome lines A,B,B,C. If mixed is fixed, at least one mono swapped pair mismatches. If mixed paired with mono A, its one minority mismatch costs R=2; paired B,B match and fixed C remains. Counts 4 positions ×3 minority positions=12, and all minima R2 have this form. R0 excludes T2, T3 impossible because a rainbow would have residues (1,1,1), so T≥4. To achieve T4 with R0, fixed line must be mono A and exactly one swapped pair must be mixed; the representative remaining profiles sum to (1,3,2), so one is BBB, other ACC. Two pair choices ×3 mixed placements=6. Even R and T≥2 finish the frontier.
+
+## Independent coefficient bank
+Let c(w) be the color-count monomial of a length-three word, d(w) its cyclic number of changes, and d_H its Hamming distance. The bivariate defect generating polynomial of all colorings is
+```
+[Σ_{w∈{A,B,C}³} c(w) u^d(w)]
+·[Σ_{v,w∈{A,B,C}³} c(v)c(w) u^(d(v)+d(w)) vmark^(2 d_H(v,w))]^2.
+```
+Here vmark is a formal variable distinct from the word index v. Coefficient extraction by target multiplicities gives all defect multiplicities, not merely the frontier. Independent exhaustive multiset replay:
+```json
+[{"target":[7,4,4],"front":[[3,4,48],[4,2,24],[6,0,36]],"hist":{"4,8":624,"6,4":432,"6,8":2160,"3,10":240,"7,6":3096,"7,10":5904,"4,10":672,"4,12":504,"7,8":4320,"7,12":2160,"6,10":2880,"6,12":1368,"8,0":54,"8,4":2808,"8,8":13716,"8,6":8424,"10,8":36072,"10,6":22896,"10,10":37152,"9,8":17568,"9,10":13248,"8,10":14688,"10,4":5616,"9,6":7776,"8,12":6264,"9,12":4320,"10,12":8424,"12,0":252,"12,4":6480,"12,6":12240,"12,8":21492,"12,10":18144,"12,12":5328,"6,6":1152,"8,2":216,"9,4":2304,"10,2":1512,"11,6":23328,"11,4":9504,"11,8":40608,"11,10":31968,"11,12":10368,"11,2":864,"13,2":1296,"13,6":8208,"13,8":12960,"13,4":3456,"13,10":9504,"13,12":3456,"4,4":120,"6,0":36,"10,0":108,"3,6":24,"7,2":288,"3,12":48,"12,2":864,"3,4":48,"4,2":24,"4,6":216,"6,2":72,"7,4":432,"9,2":144},"total":450450},{"target":[5,6,4],"front":[[2,2,12],[4,0,6]],"hist":{"4,8":288,"6,4":612,"6,8":3672,"4,12":396,"8,8":14544,"8,12":7812,"4,10":456,"8,6":7020,"8,10":18576,"6,10":4248,"8,4":2484,"2,12":96,"6,12":3276,"6,6":1836,"2,4":12,"8,0":18,"5,8":576,"9,4":3888,"9,8":25344,"5,12":288,"9,12":12096,"5,6":288,"9,6":12744,"9,10":23328,"5,10":1008,"10,0":252,"10,4":6696,"10,8":37476,"7,4":288,"7,8":3024,"7,10":3600,"10,6":16992,"10,10":36288,"10,12":13428,"7,12":1440,"7,6":1368,"4,0":6,"4,4":120,"10,2":648,"11,6":32976,"11,10":49104,"11,4":6624,"11,8":50400,"11,12":17568,"11,2":2088,"12,6":28728,"12,4":11988,"12,8":46224,"12,10":39528,"12,12":18144,"8,2":576,"13,2":864,"13,6":7344,"13,4":3456,"13,10":10800,"13,8":12096,"13,12":4320,"2,6":12,"6,2":108,"12,2":1080,"14,0":108,"14,4":1512,"14,6":3888,"14,8":5292,"14,10":5616,"14,12":2160,"9,2":360,"14,2":864,"6,0":18,"12,0":108,"4,6":84,"2,8":24,"2,10":24,"2,2":12},"total":630630}]
+```
+The frontier concerns marked colorings; not a claimed action on actual Ogg primes or Mazur torsion types. Source's separate 2-adic Burnside discussion already appears in substantial prior archive; the Pareto register here is a new concrete extension.
+
+Three lenses: [Petersen torsion Ogg roles](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/petersen_torsion_ogg_prime_roles_20261208/README.md), [Monster–Baby valuation cycle](https://github.com/eliottcassidy2000/math/blob/main/05-knowledge/results/monster_baby_zsigmondy_leech_13_seam_20261209.md), [binary cut-cycle chart](https://github.com/eliottcassidy2000/math/blob/484e61c81f70e3a2a9fbfed08d68f6807c394ff5/07-reflections/tournaments-and-even-graphs.md). The [passage35 stabilizer theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/5e6644cbb0bd7dce856e03e4352a745a0a17be11) gives global rigidity at minimum T; here we price nearest compatibility with one named involution and recover a previously unexamined intermediate tradeoff.

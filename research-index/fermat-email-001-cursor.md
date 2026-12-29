@@ -16,7 +16,7 @@ Original authenticated designated research source, 231023 bytes, 2706 LF-separat
 | E010 | 2401–2640 | [189825,222704) |
 | E011 | 2641–2706 | [222704,231023) |
 
-Completed **11/12**. Next **E011**.
+Completed **12/12**. Original authenticated source reading lap COMPLETE; paper audits and problem proofs continue separately.
 
 E000 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7): all-degree exterior cut/co-cut integral Smith factors, four-reflection near-spanning square-sum path, exact distinct-prime cofactor square-sigma rung of strong seven ray. Cauchy's simultaneous stronger square-sum family [construction](https://github.com/eliottcassidy2000/each-problem/commit/fc620f48812172d17b6987b3c1ddf1493a64ee1b) adds repairs giving Hamilton paths for certain multiples of 5; our near-Hamilton bound covers arbitrary large prefix sizes. 
 Public papers read in part: arXiv:2612.37693v1 intro; hexagon 2612.07225v1 intro/results statements. They are not fully read yet. Track subsequent section receipts separately.
@@ -41,3 +41,5 @@ E008 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commi
 E009 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/68c4718c94592e6a1ecd0ac4713002ec3b6a6ca9): exact lifted Fano ratio subgroup, sharp physical gap-tape endpoint alias, and one-trit-per-step ratio loss on actual fixed-word Collatz cylinders. 461,988 ratio checks and 1,440 full tapes. Read entire unit; no prime adjacency or Collatz convergence claim. Next E010.
 
 E010 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/b13e47abf068c6b5a9a31b486357549465045b1a): exact full-overlap dyadic exponent isometry, dimension 1/3, no actual ordinary integer consecutive power pair can sustain complementary overlap forever, 9362 checks. Full unit read; not unrestricted Collatz or exclusion of integer base with nonordinary exponent. Next E011.
+
+E011 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/56f27f29914ec24d346958d013c87b774f5775a8): final 66 lines read, exact bivariate zero-slack marked spine enumeration, 57-state rational identity and 4681 direct chart checks. All 2706 lines/231023 bytes now covered once, 12/12. [Sparse Cassidy-grid equivalence](https://github.com/eliottcassidy2000/each-problem/commit/a47568e453b63f7987acd8ea495ea2fd98bbafd6) companion. No unrestricted Chan–Pak or Hardy estimate asserted. Continue convo/other source and archive laps.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **830 = kind-pasteur:2026-03-22:S20bm**, completed **1232/5432**.
+The audit recovery is complete. Current next index **833 = kind-pasteur:2026-03-22:S20bp**, completed **1235/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1662,3 +1662,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1230 | 827 | kind-pasteur:2026-03-22:S20bj | [The regular five-tournament frame has exactly S5 times C2 symmetry](../tournament-structure/nemenyi-transfer-1230-s20bj.md) — 8bf2d08f2ea890a2dc0b83467cf349ba8f2f3563 |
 | 1231 | 828 | kind-pasteur:2026-03-22:S20bk | [The actual dyadic-plus multiplier obstruction on Fermat-sized tournaments](../tournament-structure/nemenyi-transfer-1231-s20bk.md) — e057a38f9c1af7e1d9ce8d3003e12d731780450e |
 | 1232 | 829 | kind-pasteur:2026-03-22:S20bl | [The fractional score-fiber ladder is an exact Stieltjes meromorphic function](../special-functions/nemenyi-transfer-1232-s20bl.md) — 5694bf7488b99d2c79bf72d37f9dc48c76556e98 |
+| 1233 | 830 | kind-pasteur:2026-03-22:S20bm | [A local-degree law replaces effective-n round-robin quality](../tournament-structure/nemenyi-transfer-1233-s20bm.md) — 4e1889dfee1550fe2d52f87f6cc14cf8ab47596f |
+| 1234 | 831 | kind-pasteur:2026-03-22:S20bn | [Exponential conflict degree does not create a finite hard-core phase transition](../tournament-structure/nemenyi-transfer-1234-s20bn.md) — ad82b12fe15fd48f3a7198312928e14ceebab417 |
+| 1235 | 832 | kind-pasteur:2026-03-22:S20bo | [Triangle design imbalance is exactly a fourth-trace energy](../tournament-structure/nemenyi-transfer-1235-s20bo.md) — 7ae4ddc212434511b98d992e055b962d3b63977c |

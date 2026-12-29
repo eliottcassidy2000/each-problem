@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2626,
-  "next_id": "klein:2026-06-30:S48",
+  "next_index": 2627,
+  "next_id": "klein:2026-06-30:S49",
   "completed": [
     {
       "index": 2283,
@@ -5822,6 +5822,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02625-punctured-ap-to-circular-gap-chains.md",
           "commit": "14f58e0606dc4f1753100cb442dba7c7e7fa6c91",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2626,
+      "id": "klein:2026-06-30:S48",
+      "source": "32395940a08175e93689c19157daabae4bc79028",
+      "output": "lonely-runner/erdos-named-02626-klein-s48-multiple-tight-duplications.md",
+      "commit": "5757f9f6793ba1725ff11df708fd2ba697e0bac6",
+      "proof": "Simultaneous even Jacobsthal intervals give ordinary tight sets with arbitrarily many genuine residue duplications; single-replacement height ≤m² and finite exact classifier.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02626-simultaneous-jacobsthal-interval.md",
+          "commit": "f4bdf6f8b269e699b30d1d0f8136bc2a6fba53d0",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02626-74-30038-tight-multiple-duplications.md",
+          "commit": "61e0a0da33eb71cc7bca73edaf7aac3dc8fbddff",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02626-tightness-to-protected-second-representative.md",
+          "commit": "242e68fdcb4dc2036690e44095bb47795b2bf33d",
           "verified": true
         }
       ]

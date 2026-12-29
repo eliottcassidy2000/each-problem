@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 16,
+  "next_chunk": 17,
   "completed": [
     {
       "chunk": 66,
@@ -422,6 +422,15 @@
       ],
       "commit": "cfa31de68fd2a4aeb25ffd9c9b853705f8763c33",
       "topic": "physical divisor zero-board: weighted Smith spectrum, Möbius inverse, exact binary Jordan ladder"
+    },
+    {
+      "chunk": 16,
+      "lines": [
+        7501,
+        8000
+      ],
+      "commit": "d4876fb174f4f430b466049b3ca508aab5aed9fd",
+      "topic": "Petersen 2000-tree product fails S4-equivariance and integral critical group split, equal 91 unmarked orbits"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

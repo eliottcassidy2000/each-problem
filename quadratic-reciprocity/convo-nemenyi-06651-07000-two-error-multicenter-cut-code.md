@@ -1,0 +1,25 @@
+# Correcting two physical Ferrers comparison errors: fixed-root obstruction and a logarithmic multi-center construction
+
+The preceding one-error theorem uses one central root and cuts on all remaining vertices. The corpus at lines 6651–7000 relates its binary closure to the three Walsh characters, Sierpinski transform and the plaquette kernel. Two errors require genuinely different information.
+
+## Fixed-root obstruction
+
+With trusted binary cut deck, raw data are the K=binom(n-1,2) non-root comparisons, with omitted root comparisons fixed by vertex parities. If every extra ternary query puts precisely the same root in the center and assigns all other sites to its left/right shores, its additional bit is the cut parity of the non-root discrepancy graph. Consequently a directed-reference discrepancy on the three edges of any non-root triangle is zero on EVERY such extra query, since each cut meets the triangle in zero or two edges. The systematic code therefore has distance at most three, even with infinitely many of these check bits. Thus this bank cannot correct two errors, for n>=4. The one-error pair-address construction is at its genuine distance ceiling.
+
+## Multiple movable centers restore arbitrary small-support detection
+
+Let N=n-1>=9, keep the trusted cut deck and raw data as above. In each extra query always put the root in the center, and independently put each of the N other sites in one of three equally likely states L,C,R. Read the left-to-right parity, subtracting known reference orientation to get exactly the parity of the raw discrepancy graph between L and R.
+
+For every nonempty graph D on these N sites, the probability a query detects it is at least 4/27. Proof: first choose active sites with probability 2/3, then on the active set choose L or R uniformly independently. Fix a nonisolated vertex u of D, of degree d>=1. Conditional on u active, its degree in the active induced graph is odd with probability [1-(-1/3)^d]/2>=4/9 by the binomial parity identity. Thus the active induced graph is not even with probability >=8/27. Conditional on that graph, the L/R cut parity is a nonzero binary linear function of the row labels (the coefficient is the degree parity vector), so it equals one with probability 1/2. This gives the lower bound without assuming any particular D shape.
+
+Exclude queries with empty shores (all zero), identify L/R exchange (same linear support) and exclude every one-edge query (would repeat a raw bit). Every surviving complete bipartite support is a distinct physical query. Conditioning on nonempty shores cannot decrease detection. Removing the single-edge queries loses at most a fraction K/[N(2^(N-2)-1)]<1/27 for N>=9: the denominator counts only cuts with exactly one other center and nonempty shores. Therefore the probability of detection on the remaining bank is >=1/9.
+
+## Existence of a fixed two-error code with logarithmic overhead
+
+Sample r=ceil(192 log2 N) DISTINCT queries uniformly without replacement from that bank. There are at least N(2^(N-2)-1) eligible queries with exactly one extra center (each has >=2 crossing arcs), exceeding r for N>=9. For a given nonzero raw discrepancy with <=4 edges, the probability of at most four detected check bits is at most binom(r,4)(8/9)^(r-4), by specifying four possible detection positions and bounding the probability that the other r-4 draws are all failures. Sampling without replacement only decreases that latter probability.
+
+There are at most 4N^8 nonzero discrepancies of support <=4. Thus the probability of any bad discrepancy is at most 4N^8 r^4 exp(-(r-4)/9)<1 for N>=9. Indeed r<=278 ln N, r-4>=275 ln N, and the logarithm of the bound is at most ln4+4ln278+12ln N-(275/9)ln N<0. An actual bank exists, and deterministic exhaustive search over this finite family with the finite support<=4 test finds one. This is existence with a finite algorithm, not a near-optimal efficient explicit decoder.
+
+For that bank, any nonzero raw difference of weight <=4 has check weight >=5, and every larger raw difference already has weight >=5. The full systematic binary code has distance >=5 and uniquely corrects two errors anywhere in raw or check readings. The trusted deck reconstructs root edges afterward. Its overhead r is logarithmic; no reading is repeated, no arbitrary abstract linear oracle is used, and no preexisting score parity is counted as noisy. Minimum two-error sphere bound is still only a lower bound. The sharper four-character construction question is how to achieve that lower scale with explicit small constants.
+
+The triangle that is invisible in the one-center chart becomes visible only when additional named sites may occupy the central state. This is an exact "three to five" error-distance transition, not a Collatz or Gilbreath proof.

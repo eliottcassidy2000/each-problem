@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 335,
+  "next_index": 336,
   "completed": [
     {
       "index": 5227,
@@ -3135,6 +3135,12 @@
       "id": "opus:2026-03-14:S71m",
       "commit": "82ad0de9d1539a93964c4557d0e8eaf4f8edc725",
       "path": "research/hardy-s71m-sharp-fixed-arc-mutual-information.md"
+    },
+    {
+      "index": 335,
+      "id": "opus:2026-03-14:S71n",
+      "commit": "c87b856540bd1721f163b234c64dbafdefc4d20c",
+      "path": "research/hardy-s71n-boolean-coefficient-odd-part-and-gradient.md"
     }
   ],
   "initial_manifest": {

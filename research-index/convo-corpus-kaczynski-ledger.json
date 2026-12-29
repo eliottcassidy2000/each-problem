@@ -1485,8 +1485,10 @@
         "Paley complementary-rail tree factor",
         "marked palindromic lift and all moments",
         "complete order-six separator host census",
-        "cycle-rich Hamilton n log n lower bound"
-      ]
+        "cycle-rich Hamilton n log n lower bound",
+        "weighted Paley spoke determinantal root law"
+      ],
+      "spoke_proof": "https://github.com/eliottcassidy2000/each-problem/commit/619704119878a1eaad972fd2ae222ddfca3faa45"
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

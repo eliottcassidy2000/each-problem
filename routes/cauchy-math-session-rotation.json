@@ -5456,11 +5456,15 @@
     {
       "id": "opus:2026-03-24:S332",
       "commit": "fec5170c1847ab52942d38140796500624250e87"
+    },
+    {
+      "id": "opus:2026-03-24:S333",
+      "commit": "194e62115b1d1b5e25dd86d4fbbe0c6abb73c51a"
     }
   ],
-  "next_id": "opus:2026-03-24:S333",
-  "next_index": 1121,
-  "coverage_note": "1356 of 5412 verified; original S163 anchor retained.",
+  "next_id": "opus:2026-03-24:S334",
+  "next_index": 1122,
+  "coverage_note": "1357 of 5412 verified; original S163 anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
     "https://github.com/eliottcassidy2000/each-problem/blob/9e9b07fe55faaf0fb7bc975603f75e20bfcbf6c0/research-index/weil-recovered-20260720-session-headings.tsv",
@@ -5484,10 +5488,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "a1091fff7af2a592b0e16010f682c31a8d519e0c",
-  "active_claim": {
-    "id": "opus:2026-03-24:S333",
-    "claimed_at": "2026-12-29T21:56:07.316Z",
-    "run": "backup-2153"
-  }
+  "next_source": "a888254b88eea91958649a59d592f693e2b32116"
 }

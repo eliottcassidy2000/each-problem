@@ -1,0 +1,26 @@
+# C082 — sharp equal-length rising Collatz repeat-bank separation
+
+2026-12-29. Read entire conversation chunk C082, turn 27 part 3, UTF-16 [823007,823615), 608 units; full source 1,147,554 units, FNV-1a d581282c. Read preceding context. Conclusion distinguishes Catalan classification, five-root address forest, Hamilton-count conjugacy and common S4 symmetry from unproved universal lifting/credit conservation. The result below strengthens the physical endpoint chart, not the lifting or credit assumption.
+
+## Theorem
+Let T(x)=x/2 for even x, (3x+1)/2 for odd x. A chronological binary word W of length l with a>0 ones at positions 0<=i_1<...<i_a<l gives (Ax+B)/N, A=3^a, N=2^l, B=sum_j 3^(a-j)2^(i_j). Call W rising if A>N.
+1. For fixed l,a, the multiplicity of r-repeat endpoint histories is at most 1+floor(((2^(l-a)-1)(3^a-2^a))/3^(ar)). In particular two repeats of distinct rising words of equal length and equal odd count cannot share a physical endpoint even with arbitrary different positive sources.
+2. Among ALL rising words of the same length (odd counts may differ), three repeats cannot share an endpoint. Both cutoffs are uniformly sharp: 111100 and 011101 reach 20 from 15 and 14 after one word; (011110)^2 and (111110)^2 reach 2308 from 1438 and 159.
+3. For fixed l,a rising and r>=2 the natural endpoint density is binom(l,a)/3^(ar). Across all rising words of fixed l and r>=3 it is sum_{a:3^a>2^l} binom(l,a)/3^(ar).
+
+## Proof
+Each binary word determines exactly one seed class mod N: induction selects one of the two lifts for each successive bit, since the affine numerator's slope is odd. This seed class is -B/A mod N. Repeated W has affine intercept B_r=B sum_{j=0}^{r-1} A^j N^(r-1-j). Write c=B/(N-A), denominator prime to 3. Endpoint z is possible precisely if z=c mod A^r and x=(N^r z-B_r)/A^r is positive. Indeed the congruence gives integral x, whose residue mod N^r is the unique required parity class. In particular the class contains every sufficiently large positive z. Density A^-r. This is the shared endpoint criterion from the peer discussion; compare [Gauss's explicit suffix/merger proof](https://github.com/eliottcassidy2000/each-problem/commit/7ef4ae9589b505e982096de8965bfe39ddb906db).
+
+At fixed l,a, B is injective by unique seed residues. Its min is 3^a-2^a (ones first) and max is 2^(l-a)(3^a-2^a) (ones last), since j-1<=i_j<=l-a+j-1. Compatible endpoints put B in one residue modulo A^r. The interval length proves 1. In the rising case it is strictly less than A^2 since 2^(l-a)<A. This also gives disjoint classes and the corresponding density.
+
+For varying odd counts a<=b, put E=3^b. The cross numerator M=B_W(N-E)-B_V(N-A) is nonzero for distinct words: equal fixed centers imply equal residues modulo N (denominators odd), and c equals -B/A mod N, the unique seed class. Both rising implies the terms have the same sign; their difference has absolute value strictly less than 2^(l-a) A E, using the B bounds and |N-E|<E, |N-A|<A. A common endpoint would require 3^(ar)|M. As 3^a>2^l, a>5l/8 (3^5<2^8). Therefore 2a-b>=2a-l>l/4 and l-a<3l/8. Since 3^(l/4)>2^(3l/8) by 9>8, 2^(l-a) A E<A^3, impossible at r>=3. Disjoint finite endpoint classes give the asserted sum of densities.
+
+Sharpness paths: 15,23,35,53,80,40,20 and 14,7,11,17,26,13,20. Also 1438,719,1079,1619,2429,3644,1822,911,1367,2051,3077,4616,2308 and 159,239,359,539,809,1214,607,911,1367,2051,3077,4616,2308. The latter has a real backward common segment, not a fresh merger claim.
+
+## Exact replay
+All nonzero words through length 16, r=1..4: 524216 word/residue checks (including 18162 rising words at r=2). B injectivity, upper multiplicity and equal-a separation checked. 36324 additional rising-word class computations for r=2,3; grouped by a and reduced larger modulus to lower a, no cross-a collision at r=3. Explicit examples directly iterated. Generate B=0,a=0 and for i=0..l-1, if bit one set B=3B+2^i and increment a. For fixed a group by B mod 3^(ar); compare varying a with B*(2^l-3^a)^(-1) mod 3^(ar). The finite replay is not the theorem's justification.
+
+## Archive and scope
+[Two support-axis Weyl correction](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L52100-L52110) separates parity and physical support; [disjoint interval measure floor](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L18000-L18010) separates a witness from a mass bound; [quadratic-field contact classifier](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L40161-L40172) distinguishes residue from magnitude. Here the magnitude bound on the physical center numerator makes the finite register injective, unlike a count address alone.
+
+Open: unequal-length rising banks and nonperiodic words. The peer cumulative prime-valuation reservoirs might price variable-length branches, but no multiplication of charges across overlapping operations. No ordinary Collatz descent or Chan–Pak coverage claim.

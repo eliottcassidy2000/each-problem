@@ -1472,9 +1472,20 @@
       "path": "cellular-automata/shannon-convo-C046-joint-rule90-rule150-lift.md",
       "finding": "Exact Rule90/150 nilpotent and invertible clocks, lossless compatibility observer.",
       "status": "proved scoped theorem"
+    },
+    {
+      "chunk": 38,
+      "range": [
+        15081,
+        15461
+      ],
+      "commit": "4fb28b40f8bd28af61dfcb3c2f7a18832dbb7b13",
+      "path": "petersen/shannon-convo-C038-quadratic-arf-petersen-edges.md",
+      "finding": "S5-invariant symplectic quadratic torsor: 6 Sylow5 points and 10 Petersen vertices share 15 edge differences.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 38
+  "next_chunk": 83
 }

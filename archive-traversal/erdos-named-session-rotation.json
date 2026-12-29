@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2697,
-  "next_id": "kind-pasteur:2026-07-01:S5",
+  "next_index": 2698,
+  "next_id": "kind-pasteur:2026-07-01:S6",
   "completed": [
     {
       "index": 2283,
@@ -7816,6 +7816,34 @@
           "repo": "translations",
           "path": "research/erdos-02696-signed-correction-to-marked-covariance.md",
           "commit": "cd34af0116dff046705c476c2a5300963e808dad",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2697,
+      "id": "kind-pasteur:2026-07-01:S5",
+      "source": "26262a50bdf53976393634b462b798e5358ad01f",
+      "output": "lonely-runner/erdos-02697-finite-signed-moment-minorant-and-uniform-seven-core-bound.md",
+      "commit": "9060c31b44a8e1fb4df5a4842b37fe42eca6140e",
+      "proof": "Uniform seven-core safe mass >=6/91 via forest cover; six far speeds>=97735 always survive for bounded core; finite signed moment minorant and qualitative strict-clearance/uniform-mass equivalence; no unrestricted LRC",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/weighted-cover/erdos-02697-forest-coverage-and-subtorus-compactness.md",
+          "commit": "bf29f5bec5b2dbde897bc8e9d4ac8c0f8cec530e",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02697-seven-core-six-comb-threshold.md",
+          "commit": "65f28005076f417b8ada3b41fc484f29a83e10c2",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02697-moment-minorant-signed-relation-gate.md",
+          "commit": "14743b23bafebcc51b545d7abea9ba7f5bfd2a74",
           "verified": true
         }
       ]

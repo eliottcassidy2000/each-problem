@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 38,
+  "next_chunk": 39,
   "completed": [
     {
       "chunk": 66,
@@ -620,6 +620,15 @@
       ],
       "commit": "ef1fb2ee599f6797449f552945d2b7cc2eab6c4b",
       "topic": "height89 full physical metagraph sharp excursion barriers and normalized second Burnside bit"
+    },
+    {
+      "chunk": 38,
+      "lines": [
+        18501,
+        19000
+      ],
+      "commit": "9b6eda9a40abc2e0f5d837eeaeb598dff01a9c95",
+      "topic": "joint 89/11 cyclotomic index-two rail and exact dyadic Pythagorean reflected endpoint exception"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

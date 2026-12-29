@@ -1,0 +1,21 @@
+# Keller zero-shore fiber deck and its exact Paley chart
+
+S129 source [referee](https://github.com/eliottcassidy2000/math/blob/67ff64a63a572560cbd96f339efeb787c995a7d1/04-computation/jacobian_counterexample_referee_macmini_S129.py) and [reflection](https://github.com/eliottcassidy2000/math/blob/9f47c22e6239a00a2ac85bed1f7f532dc0f331ae/07-reflections/jacobian-dixmier-fall-and-the-repo-the-involutive-anatomy-the-sigma-symbol-map-and-floor-rigidity-macmini-S129.md) read in full. The archive proved the three-point fiber and fixed-axis involution. Current primary attribution and verification: [Isabelle/HOL AFP](https://devel.isa-afp.org/entries/Jacobian_Counterexample.html) credits Levent Alpöge, Akhil Mathew and Claude Fable; [Tao's geometric digestion](https://terrytao.wordpress.com/2026/07/21/a-digestion-of-the-jacobian-conjecture-counterexample/) explains generic three-sheet structure. This is an extension to the zero-shore arithmetic incidence chart, not a priority claim or a disproof of JC(2) or Dixmier A_1.
+
+Over any field of characteristic not 2, let
+F1=(1+xy)^3 z+y²(1+xy)(4+3xy),
+F2=y+3x(1+xy)^2 z+3xy²(4+3xy),
+F3=2x-3x²y-x³z.
+
+The entire fiber over (u,v,0) is the base point (0,v,u-4v²) plus exactly the points
+(x,v/4-3/(2x),13/(2x²)-3v/(4x))
+for every x satisfying (v²-16u)x²=4.
+Proof: at x=0 the base point is forced. Otherwise put t=xy. Then x²z=2-3t and direct substitution reduces x F2=6+4t, x² F1=(1+t)(2+t). Substitute t=(xv-6)/4; the quadratic follows, and all steps are reversible including in characteristic 3. Thus over C every target in this plane away from v²=16u has three preimages, on that parabola only one. Over R the pair exists iff v²-16u>0. The two nonbase branches over C have monodromy transposition when v²-16u winds once around zero; x=±2/sqrt(v²-16u) escapes to infinity as the parabola is approached, not finite ramification. This is the actual missing-sheet boundary, rather than only the fixed-axis parity law.
+
+Over F_q, q odd, with chi the quadratic character (chi(0)=0), each target has multiplicity 1+2·1[chi(v²-16u)=1]. Exactly q(q-1)/2 targets have three preimages and q(q+1)/2 one. Set a=v², b=16u. Upon merging v,-v the row labels S are zero plus nonzero squares; |S|=(q+1)/2. The additional-pair read M_ab=1[chi(a-b)=1] has columns b in F_q. For q=3 mod4, restricting b to S yields exactly induced Paley tournament (orientation a-b). Zero is a sink and the nonzero shore is a regular tournament of order (q-1)/2 and outdegree (q-3)/4 by multiplication transitivity. At q=1 mod4 the matrix is symmetric, not a tournament.
+
+At q=3 mod4, MM^T=(q+1)/4 I+(q-3)/4 J. Each row has (q-1)/2 ones. For distinct a,c, sum_b chi(a-b)chi(c-b)=-1 by completing the square/counting nonzero factor products. Expanding indicators (1+chi(z)-1[z=0])/2, the two zero-coordinate correction terms sum to 2 because chi(a-c)=-chi(c-a). Hence distinct rows have (q-3)/4 shared ones. Literal fiber-count matrix B=J+2M has BB^T=(q+1)I+(4q-5)J. Both full row rank over R. Also M has full row rank in characteristic p dividing q since Gram eigenvalues (q+1)/4 and (q²-1)/8 are units mod p. For B its Gram constant eigenvalue is (q+1)+(4q-5)(q+1)/2, not a unit in characteristic 3 (no rank claim there). This is a marked rectangular deck, not an H-invariant or isomorphism criterion.
+
+Exact replay across all fourteen odd primes 3..47: 385,046 brute input triples evaluated, retained F3=0, compared all 10,462 target fiber sizes; 1,616 row-Gram entries and all square-shore degrees at p=3 mod4. Row counts 2,4,6,10,12,16,22,24; p47 yields 24 by the exact formula, not evidence for a link to spherical designs.
+
+Historical lenses: [difference-set coverage vs homology](https://github.com/eliottcassidy2000/math/commit/0cbd63cc42568f602239e53931dad4f7b87d43be), [projective erasure height](https://github.com/eliottcassidy2000/math/commit/5315568b3f6d9b73e7c2738e0a060aed12c16b01), [skew-residue chart correction](https://github.com/eliottcassidy2000/math/commit/6de2886923304c550f9da612ae34d883b1d1b5aa). Fermat's [Gewirtz cross-bank 5/9 law](https://github.com/eliottcassidy2000/each-problem/commit/3b190106273745d74d33dca9a39b836b68eb1bfa) also distinguishes actual named incidence from equality of Gram matrices; here the rows are literal fibers. No new general conjecture resolution.

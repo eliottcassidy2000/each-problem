@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 21,
+  "next_chunk": 22,
   "completed": [
     {
       "chunk": 66,
@@ -467,6 +467,15 @@
       ],
       "commit": "4e3853113a8197639286e76d2d63116e0ca79aa1",
       "topic": "Gaussian coincidence-lattice toggle index, exact order-120 rank10 versus primitive phase rank32"
+    },
+    {
+      "chunk": 21,
+      "lines": [
+        10001,
+        10500
+      ],
+      "commit": "e1b83884595b6ef976193b76247316f0db4adf6f",
+      "topic": "Primitive square-sum bipartition and exact N=2 mod4 Hamilton obstruction; truncation density and marked even cycle CRT lifts"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

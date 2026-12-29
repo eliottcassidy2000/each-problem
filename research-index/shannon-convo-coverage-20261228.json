@@ -1197,9 +1197,20 @@
       "path": "arithmetic-tensor-geometry/shannon-convo-088-root-quantum-edge-entanglement-and-cross-smith.md",
       "finding": "Exact rooted gradient-state entanglement across arbitrary edge partitions; cross-root Smith factors and efficient syndrome reconstruction",
       "status": "proved scoped results"
+    },
+    {
+      "chunk": 6,
+      "range": [
+        1598,
+        1936
+      ],
+      "commit": "4766dfbdf46b3562481ae5bea7c1925ede64775d",
+      "path": "collatz/shannon-convo-006-reciprocal-loop-sharp-holder-and-singular-fiber.md",
+      "finding": "Exact reciprocal-loop Hölder modulus (all fixed iterates), full 2-adic boundary, and infinite accelerated singular fiber obstructing finite-sheet compactification",
+      "status": "proved scoped dynamical results, not global convergence"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 6
+  "next_chunk": 67
 }

@@ -1,0 +1,9 @@
+# Quantitative signless-Laplacian fence from named paths to an odd cycle (mac-mini S37)
+
+Source https://github.com/eliottcassidy2000/math/commit/6d860f66aecf99b8310321b7773c4c5a8c6c470e. For a connected graph G containing a specified odd cycle C of length g, let d_v be distance of vertex v to C. Then for Q=D+A (signless Laplacian),
+
+λ_min(Q) >= 1/[Σ_v d_v + ng/4].
+
+Indeed write E=Σ_edges (x_i+x_j)^2. For each v choose shortest path of length d to a cycle vertex w. The odd cycle has alternating sum of its edge values equal to 2x_w. Along the path alternating telescoping writes x_v as ±x_w plus a signed sum of d edge values. The path and cycle edge sets are disjoint, so Cauchy–Schwarz gives |x_v|²≤(d+g/4)E. Sum over vertices and apply Rayleigh quotient. If no odd cycle, alternating ±1 on a bipartition gives zero; thus the existence criterion is exact, but quantitative minimum depends on marked distances. For a single g-cycle the exact eigenvalue 4sin²(π/2g) is stronger than this 4/g² bound. Adding arbitrarily long tree tails forces the smallest eigenvalue toward zero: take alternating coordinates with magnitudes increasing linearly on a path of L new vertices from zero at attachment, zero elsewhere; E=L, squared norm Σ_{j<=L}j², Rayleigh O(L^-2). This separates non-bipartiteness from a uniform quantitative floor.
+
+For a cyclic doublet O={a,b} mod arbitrary odd N, the Gram consists of gcd(N,b−a) disjoint cycles of length N/gcd(N,b−a); exact gap is 4sin²(π/(2·length)) (including length at least3 for distinct labels). In even N a doublet can still be nonsingular if that order is odd; parity of the ambient modulus alone does not decide. These are literal graph certificates; a runner cover still requires a separate link from physical danger to the graph energy.

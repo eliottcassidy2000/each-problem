@@ -1736,9 +1736,20 @@
       "path": "research/shannon/C081-moore-regular-group-and-abelian-quotient-obstruction-20261229.md",
       "finding": "All regular group order-56 and abelian quotient matching models excluded; not general Moore existence.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 22,
+      "range": [
+        8306,
+        8636
+      ],
+      "commit": "8f60acc01c088baa5994d44dfa7bf43465066142",
+      "path": "research/shannon/C022-weighted-cut-reconstruction-girth-code-20261229.md",
+      "finding": "Weighted cut-bank exact girth distance; spanning tree/matching/full bank budgets; sparse 3log n observer.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 22
+  "next_chunk": 10
 }

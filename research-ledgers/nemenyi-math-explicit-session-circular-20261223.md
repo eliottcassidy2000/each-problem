@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **602 = opus:2026-03-16:S90ej**, completed **1004/5432**.
+The audit recovery is complete. Current next index **605 = opus:2026-03-16:S90s**, completed **1007/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1434,3 +1434,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1002 | 599 | opus:2026-03-16:S90eg | [Two–five near miss: exact double-adic fence, no finite local obstruction](../research/nemenyi-two-five-double-adic-near-miss.md) — 74476553d3fc36b998ad95d72c244578c177db82 |
 | 1003 | 600 | opus:2026-03-16:S90eh | [Binary–decimal–factorial helix has exactly two intersections](../research/nemenyi-binary-decimal-factorial-exact-gate.md) — c7afa99e17bcc490cedd9fb9fcab8266d63d2898 |
 | 1004 | 601 | opus:2026-03-16:S90ei | [Exactly five factorials are differences of powers of two](../research/nemenyi-factorial-two-power-difference-exact-five.md) — 1a18741d17ff69234630ea75fa8d40d4f2a27f15 |
+| 1005 | 602 | opus:2026-03-16:S90ej | [Factorial prime-square chains via unitary-divisor matching](../research/nemenyi-factorial-prime-square-chain-unitary-compiler.md) — adef6b55583291bc41998c26292d12cc64d41da4 |
+| 1006 | 603 | opus:2026-03-16:S90q | [Tournament integral H1: rooted union certificate and no hidden torsion](../research/nemenyi-tournament-integral-h1-root-union-certificate.md) — 359d08081acad4743d3722171012678663091ad3 |
+| 1007 | 604 | opus:2026-03-16:S90r | [Exact simplicial ranking classification: transitive or one extreme flip](../research/nemenyi-simplicial-ranking-exact-two-families.md) — bda6cd6161641ae3b2ecfbe94f6921f696dc703f |

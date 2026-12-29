@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2611,
-  "next_id": "mac-mini:2026-06-29:S32",
+  "next_index": 2612,
+  "next_id": "mac-mini:2026-06-29:S33",
   "completed": [
     {
       "index": 2283,
@@ -5402,6 +5402,34 @@
           "repo": "translations",
           "path": "research/erdos-02610-cycle-gram-to-divisor-smith.md",
           "commit": "28b385d4c42c71b07a614bd86c67a530c1eeaa17",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2611,
+      "id": "mac-mini:2026-06-29:S32",
+      "source": "fe8b06d77c7f880b8fd2e8668698ba92d7c772cc",
+      "output": "tournament-metagraph/erdos-named-02611-mac-mini-s32-parity-normalized-burnside.md",
+      "commit": "3736e5d8e2b9a52a8e52ef265262875bdba57482",
+      "proof": "Odd-order parity-normalized switch quotient; all-order fixed even graph boundary rank and exact third-scale Eulerian versus switching-class Burnside ratio.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/erdos-02611-parity-normalized-switching-orbits.md",
+          "commit": "d69da4744c49e96144860676ad7296a8eaeca2bc",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02611-parity-switching-burnside-scales.md",
+          "commit": "98f20acacc1d29d8c75698e53fd0b41227820868",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02611-switching-parity-burnside-translation.md",
+          "commit": "b6d8b6d98bf8f1ff2cf20c24a43e35beaf613a8b",
           "verified": true
         }
       ]

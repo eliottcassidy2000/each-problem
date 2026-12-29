@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2669,
-  "next_id": "mac-mini:2026-06-30:S64",
+  "next_index": 2670,
+  "next_id": "mac-mini:2026-06-30:S65",
   "completed": [
     {
       "index": 2283,
@@ -7032,6 +7032,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02668-offclass-double-heal-and-three-patch.md",
           "commit": "afbfa92f7fc4e82f973af6f2786c4a80e212fab2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2669,
+      "id": "mac-mini:2026-06-30:S64",
+      "source": "81cfdd3a0a40cf6f7c77043672c88d658a07c965",
+      "output": "lonely-runner/erdos-named-02669-mac-mini-s64-dedekind-triad-minimax.md",
+      "commit": "e8c65a4249c2786a9c8ca25d16b3876ca847205f",
+      "proof": "Exact three-sawtooth Dedekind sum minimax; equality iff h²-h+1 congruence, CRT root classification; simultaneous scalar zero iff square-root -1 mod lcm, refutes unconditional CRT anomaly persistence. 14732 exact pairs.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02669-dedekind-triad-minimax.md",
+          "commit": "5bd5836579afa83f8a5c34ec9bfa89b906548660",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02669-square-hexagonal-dedekind-rungs.md",
+          "commit": "a2baa130543efda952540cfa5de4f94bd98133d5",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02669-dedekind-triad-minimax.md",
+          "commit": "0e9401eff868de2bb961a7ea83f741fdecebae80",
           "verified": true
         }
       ]

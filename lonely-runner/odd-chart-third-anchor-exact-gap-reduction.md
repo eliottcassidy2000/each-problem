@@ -11,6 +11,19 @@ Proof: the top three anchors of any chart give a three-mark subset on which thei
 
 If all three gaps are odd, at each anchor the pair has opposite parity, and the three raw sums of its speeds sum to 3p. So the minimum reduced D is at most p. Otherwise rotate the gaps to (O,E,F) with O odd and E,F even. The anchor preceding O is a half-anchor. The next anchor reads E,E+F. If v₂(E)≥v₂(F), these have distinct 2-valuations (equality makes the valuation of the sum larger), so its D≤(2E+F)/2<p. If v₂(E)<v₂(F), both these anchors are half-anchors. The remaining pair F,F+O has exactly the stated D.
 
-To ensure the discarded cases cannot maximize: for p≡3 mod4 use (1,2,p−3), with D=2p−5>p. For p≡1 mod4, p≠2 mod3, use (3,2,p−5), with D=2p−7>p. For p≡1 mod4, p≡2 mod3, p starts at 17. If p≡5 mod8 use (1,4,p−5), with D=2p−9>p; otherwise try (7,2,p−9). That triple has D=2p−11>p unless p≡2 mod7. In that last case use (11,2,p−13) if p≠2 mod11, and otherwise use (3, 2+4j, p−5−4j) with j=1: its F=p−9 is not divisible by 3 because p≡2 mod3. The latter actually works throughout this p≡2 mod3 class, with D=2p−15>p for p≥17, so the intermediate trials are optional.
+To ensure the discarded cases cannot maximize: for p≡3 mod4 use (1,2,p−3), with D=2p−5>p. For p≡1 mod4, p≠2 mod3, use (3,2,p−5), with D=2p−7>p. For p≡1 mod4, p≡2 mod3, p starts at 17. Use (3,6,p−9), of D=2p−15>p: p−9 is divisible by four and not divisible by 3.
 
 Finally 2F+O=2p−2E−O. Since v₂(E)<v₂(F), F is a multiple of four. For p≡1 mod4 the smallest possible 2E+O is 7, uniquely E=2,O=3; for p≡3 mod4 the minimum is 5, uniquely E=2,O=1. The coprimality check proves the equality conditions. No unrestricted Lonely Runner lower bound follows.
+
+## Closed formula for all odd p≥9
+
+Write D_p=2p−L. The preceding witnesses force D_p>p, so gcd(F,O)=1 at an optimum: a nonunit gcd would be at least 3, giving D_p<2p/3. Inspect the odd penalties L=2E+O in order. The exact result is:
+
+- p≡3 mod4: L=5.
+- p≡1 mod4 and p≠2 mod3: L=7.
+- p≡5 mod24: L=9, witnessed by (O,E,F)=(1,4,p−5).
+- p≡17 mod24 and p≠2 mod7: L=11, witnessed by (7,2,p−9).
+- p≡17 mod24, p≡2 mod7, p≠4 mod5: L=13, witnessed by (5,4,p−9).
+- p≡17 mod24, p≡2 mod7, p≡4 mod5: L=15, witnessed by (3,6,p−9).
+
+For the last three cases, L=9 is impossible: (E,O)=(2,5) leaves F≡2 mod4, and (4,1) leaves F≡4 mod8. At L=11 only (2,7) is dyadically possible, and at L=13 only (2,9) and (4,5) are possible. The former fails gcd since p−11 is divisible by 3. The latter fails gcd exactly when p≡4 mod5. At L=15 the displayed fallback works; no uniqueness claim is needed. Thus the exact deficit is a short list of residue checks, including composite charts, not an enumeration bound. Direct enumeration through odd 63 was performed before the formula. The two smaller orders have D_5=3 and D_7=9 by the triple check.

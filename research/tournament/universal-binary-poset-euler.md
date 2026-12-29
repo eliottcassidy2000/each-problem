@@ -2,7 +2,7 @@
 
 Extend [the fixed-size transitive clique construction](https://github.com/eliottcassidy2000/each-problem/commit/1eee8ed42687556de8e39ca88ea79acb7a03add5). For every n there is a fixed partial tournament, whose arcs include all comparabilities of one poset and no other arcs, met by every n-vertex tournament up to relabeling, with
 
-    f(n) ≥ [(n+1) floor(log₂(n+1)) − 2^(floor(log₂(n+1))+1) + 2]/2
+    f(n) ≥ Σ_(j=1)^n (popcount(j)−1)
          = (n/2) log₂ n − O(n).
 
 The height is at most floor(log₂ n)+1 for n≥1. The global counting ceiling log₂(n!) is unchanged.
@@ -11,7 +11,7 @@ The height is at most floor(log₂ n)+1 for n≥1. The global counting ceiling l
 
 Define P₀ empty. For n≥1 take left and right recursively on a=floor((n−1)/2) and b=ceil((n−1)/2) vertices. Adjoin a root with an arc to every left vertex and none to the right. Put no arcs between the two children. These arcs form a strict transitive relation: a chain leaving the root stays within the left child, where the root's transitive consequences were already included. Every tournament contains a relabeled copy: choose any vertex with at least (n−1)/2 outneighbors, pick exactly a of them for the fixed left side, and recurse on the remaining b vertices on the right. This covers the entire spanning chart. No induced-copy condition on unconstrained arcs is needed.
 
-Let g count these comparabilities. Then g(n)=a+g(a)+g(b). When a≠b, one child is one vertex larger, and this is exactly the binary search tree of n sorted ranks split at a median (choose the lower median). The sum of sizes of left subtrees equals the sum of the number of left turns on these n ranks. An exact solution, including the even case, is easier through Δg(n)=g(n)−g(n−1). For n=2k, g(2k)−g(2k−1)=g(k)−g(k−1); for n=2k+1, g(2k+1)−g(2k)=1+g(k)−g(k−1), for k≥1. Since Δg(1)=0, Δg(n)=popcount(n)−1. The exact sum g(n)=Σ_{j=1}^n(popcount(j)−1) also gives g(2^r−1)=(r−2)2^(r−1)+1. In the displayed lower bound above, a simpler universal estimate follows by splitting into full binary levels: at each depth, the sum of a over that level is at least (n+1)/2−2^k (for k with n≥2^k−1), because floor((m−1)/2)≥(m−2)/2, there are at most 2^k nonempty subproblems, and their sizes sum to at least n−(2^k−1). Sum k=0,…,floor(log₂(n+1))−1. Exact g(n) is often larger.
+Let g count these comparabilities. Then g(n)=a+g(a)+g(b). When a≠b, one child is one vertex larger, and this is exactly the binary search tree of n sorted ranks split at a median (choose the lower median). The sum of sizes of left subtrees equals the sum of the number of left turns on these n ranks. An exact solution, including the even case, is easier through Δg(n)=g(n)−g(n−1). For n=2k, g(2k)−g(2k−1)=g(k)−g(k−1); for n=2k+1, g(2k+1)−g(2k)=1+g(k)−g(k−1), for k≥1. Since Δg(1)=0, Δg(n)=popcount(n)−1. The exact sum g(n)=Σ_{j=1}^n(popcount(j)−1) also gives g(2^r−1)=(r−2)2^(r−1)+1. To see the stated asymptotic, write r=floor(log₂(n+1)) and count low-bit ones on 0,…,n. For i<r the count differs from (n+1)/2 by at most 2^i. Their total error is O(2^r)=O(n); the possible top bit contributes at most n. Subtract n.
 
 ## Clique-only version without the log-log loss
 

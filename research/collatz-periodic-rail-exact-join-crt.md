@@ -1,0 +1,15 @@
+# Exact arithmetic progression of shared endpoints for repeated Collatz rails
+
+This strengthens the [peer fixed-center obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798582379617029) to a sufficient criterion for joins with unrestricted positive integer sources.
+
+Use the shortcut Collatz map, with parity bits 0 and 1. For a word W of length l with a>0 ones, its affine map on its parity cylinder is (3^a x+B)/2^l. Put c_W=B/(2^l-3^a), whose denominator is coprime to both 2 and 3. For r>=1 the set of positive integer endpoints of W^r is exactly the positive tail of the residue class c_W modulo 3^(ar).
+
+Proof: every binary word of length L is valid on precisely one residue class modulo 2^L. This follows by induction from the affine prefix formula: increasing the initial seed by 2^j changes the j-th iterate by an odd number, so its next parity determines precisely one new binary digit. On the repeated cylinder choose its least positive representative x_0. All positive sources are x_0+2^(lr)t, t>=0; their endpoints are z_0+3^(ar)t, with z_0 a positive integer congruent to c_W by subtraction of the fixed-center equation. This establishes the exact tail, including its lower cutoff z_0 rather than just a modular relaxation.
+
+For two words W,V and repeat counts r,s, let a,b count their ones, and let m=min(ar,bs), M=max(ar,bs). Their positive endpoint tails intersect if and only if c_W=c_V mod 3^m. When they intersect, their entire intersection is one arithmetic progression of difference 3^M starting at the first member of the more restrictive class at or above both endpoint cutoffs. This is a literal CRT statement with nested moduli; it does not impose a common starting seed or assert a join along arbitrary actual orbits.
+
+Moreover if the final parity bits differ, every such join is fresh (its two incoming edges differ). More generally the longest common suffix of the two repeated words, of length d, is the exact common backwards segment as long as both words extend beyond that suffix: the inverse for each named parity is single-valued, and two different inverse parities give distinct predecessor values. Thus every common endpoint in the progression has precisely the same suffix-merger depth.
+
+Example: W=11 has c_W=-1; V=100 has c_V=1/5. Their difference has 3-adic valuation 1, so W^r and V^s can meet for arbitrary r>=1 exactly when s=1. All sufficiently large z congruent to -1 mod 3^(2r) are fresh joins; for r=s=1 the least endpoint is 8, with the two starting seeds 3 and 21, whose paths are 3->5->8 and 21->32->16->8. The increasing number of repeats thus does not eliminate every possible rival: a short rail with matching finite 3-adic precision can continue to meet it, but two long genuinely different rails cannot do so.
+
+The physical endpoint cutoff is essential for a finite-height search; the asymptotic density of the common endpoints, when nonempty, is exactly 3^(-M). This concerns arbitrary positive sources, not universal Collatz descent or convergence.

@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 32,
+  "next_chunk": 33,
   "completed": [
     {
       "chunk": 66,
@@ -566,6 +566,15 @@
       ],
       "commit": "2fa0ebf9d4b80dcbd23314da9121352b18d9e40d",
       "topic": "six-point affine orbit classification, sharp four-way Petersen cap repair, full cap overlap deck"
+    },
+    {
+      "chunk": 32,
+      "lines": [
+        15501,
+        16000
+      ],
+      "commit": "ea39d8bdaabee178534f7800da4b42dcc576413e",
+      "topic": "primitive square-sum routes via irrational Lorentz similitude at positive density in every fixed parity progression"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

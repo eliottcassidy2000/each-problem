@@ -1659,9 +1659,20 @@
       "path": "research/shannon/C086-fermat-collatz-prime-repeat-gate-20261229.md",
       "finding": "Exact prime order gate across dyadic Fermat norm ladder; 11-term coprimality after stripping 5,13.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 71,
+      "range": [
+        30803,
+        31251
+      ],
+      "commit": "e7b48ccdfcc37b85d64f65153312aca706acaba8",
+      "path": "research/shannon/C071-gaussian-collision-bonferroni-obstruction-20261229.md",
+      "finding": "Every fixed odd Gaussian collision truncation fails on infinitely many square shells, even with inert-prime term.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 71
+  "next_chunk": 21
 }

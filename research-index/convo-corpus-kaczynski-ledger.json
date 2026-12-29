@@ -1689,6 +1689,19 @@
         "Mertens interval energy",
         "compactified weighted Plancherel"
       ]
+    },
+    {
+      "chunk": 23,
+      "lines": "9201–9600",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/f56478b44827d04b2e8f8c218bd70a1d4592a6c8",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/6a3f304ae0f4bbf9f774a318d6fe0f58e79c8187",
+      "topics": [
+        "moving diagonal tilings",
+        "six tetrahedral edge bits",
+        "matching parity and relative orientation",
+        "rooted Petersen 3+4+3",
+        "ternary composition profiles"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

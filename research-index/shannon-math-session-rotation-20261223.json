@@ -3399,10 +3399,18 @@
       "output": "tournament/shannon-s424-two-packing-marginals-kernel-and-physical-minimum.md",
       "commit": "e29b24d6af1103b7752e4318eff4e34db26d2709",
       "proof": "Integral two-marginal Ferrers kernel, first physical primitive collision n=8 with equal scores and H=531"
+    },
+    {
+      "index": 117,
+      "raw_index": 118,
+      "id": "opus:2026-03-07:S38",
+      "output": "tournament-path-homology/shannon-s425-root-bipartite-first-homology-and-fundamental-group.md",
+      "commit": "cdbfa976724c6d7cce1a01467ec2b54b26f5685e",
+      "proof": "Complete root bipartite presentation: transitive complex pi1 and integral path H1 trivial or Z; natural reversal; 33867 checks"
     }
   ],
-  "next_index": 117,
-  "next_id": "opus:2026-03-07:S38",
+  "next_index": 118,
+  "next_id": "opus:2026-03-07:S39",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3431,6 +3439,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 118,
+  "raw_next_index": 119,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

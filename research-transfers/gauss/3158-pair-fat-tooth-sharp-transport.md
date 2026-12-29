@@ -1,0 +1,9 @@
+# Pair windows with exact periodic discrepancy
+
+Source: [S20](https://github.com/eliottcassidy2000/math/commit/4e00ece6c24e15b6ed6e9ce352e33976ea90f0c8) obtains a common subwindow of length 1/(14w') for w<=w'<3w using quarter candidates and entrance wL>=13/7. Here is a resonance-free replacement (written proof, not Lean build).
+
+For a runner w the forbidden phase for an entire forward run of length eps is an open arc of length p=2h+w eps when p<1, because each original bad interval is extended left by eps. In an arbitrary phase interval length x, the maximum covered length is floor(x)p+min({x},p). Proof: split into full periods then the residual; the residual can hit at most its own length and at most p, and either maximum is attained by a suitable translation. In time units this is bounded by p L+p(1-p)/w since min(r,p)-rp maximizes at r=p. Starting phase interval length is L-eps.
+
+Set h=1/14 and eps=1/(14w'), where w' >= w. Both p_i <=3/14, hence their total <=3/7 and sum of discrepancy constants <=(33/196)(1/w+1/w')<=33/(98w). If w(L-eps)>33/56, the sum of clipped forbidden lengths is strictly less than L-eps and a valid run exists. Since we may take w eps<=1/14, wL>37/56 suffices for ANY ratio w'/w>=1. This improves the archived 13/7 entry threshold for its output run, not a sharp optimum for actual zero phases. One may use the exact floor formula for a still better discrete certificate. No claim of all-family LRC.
+
+Replay: for denominator 28, p=1..27 grid units and L=0..84, maximize overlap with intervals [28j,28j+p] over all integer starts x=0..27; equals floor(L/28)p+min(L mod28,p) in 2295 exact checks.

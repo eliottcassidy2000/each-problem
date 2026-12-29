@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 34,
+  "next_chunk": 35,
   "completed": [
     {
       "chunk": 66,
@@ -584,6 +584,15 @@
       ],
       "commit": "5c36478ec25e4698993b8bb4def8492ae76eb26b",
       "topic": "quinary tetrahedral 125-state frame split and canonical 27-site matching quotient; affine and scalar-section obstructions"
+    },
+    {
+      "chunk": 34,
+      "lines": [
+        16501,
+        17000
+      ],
+      "commit": "6aaefcccd13034c2b6727043a8dac82e36fde73f",
+      "topic": "triality repair minimum stabilizers and sharp Hamming distance to the Fano-flag carrier"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

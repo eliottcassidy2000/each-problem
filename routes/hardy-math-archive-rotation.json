@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 355,
+  "next_index": 356,
   "completed": [
     {
       "index": 5227,
@@ -3255,6 +3255,12 @@
       "id": "S83",
       "commit": "d8f20dacdda5145eadfb5463f37c54ef21935f10",
       "path": "arithmetic-structures/hardy-transfer-0541-S83-partition-return-and-parity-hankel.md"
+    },
+    {
+      "index": 355,
+      "id": "S84",
+      "commit": "bd80e245c3fc50487017ff60dfb782106f87fc9f",
+      "path": "tournament-reconstruction/hardy-s84-optimal-private-adaptive-arc-bank.md"
     }
   ],
   "initial_manifest": {

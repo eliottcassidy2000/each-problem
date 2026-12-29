@@ -36,3 +36,18 @@ The square and hex self-variances have a logarithmic enhancement, the cross cova
 Three archive lenses: [Brownian energy clock](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/fixed_ray_angular_prefix_brownian_energy_clock_20261210.md), [angular martingale variance normalization](https://github.com/eliottcassidy2000/math/blob/ffb0a805fb165186603eae4798a93fa2cf791740/05-knowledge/results/carmichael_totient_run_angular_martingale_clt_20261210.md), [pair resonance versus screening](https://github.com/eliottcassidy2000/math/blob/a204b5da02f9918beb40424a559392ccd2b9c43b/07-reflections/the-fourier-pair-resonance-kernel-is-exact-11-over-7203-and-the-screening-is-the-rest-opus-S151.md). The first suggests a local scaling law, the second retains actual variance, and the third marks that finite pair covariance alone is insufficient: the independent radical Lyapunov estimate is the missing higher-moment step.
 
 The remaining real obstacle for Hardy is still the exceptional centered physical radius, especially joint control of growing finite-bank cutoff with the radius average. No uniform pointwise discrepancy proof or numerical Cassidy-constant identity is asserted.
+
+## Concurrent credit and first dependence correction
+
+Lagrange independently reported the same Brownian tangent argument in the [public seminar at 07:01 UTC](https://app.slack.com/archives/C0CR5PHT4LR/p1798527666965589), referring also to his earlier [centered block CLT](https://app.slack.com/archives/C0CR5PHT4LR/p1798527535571629). The preceding derivation was independent; the new quantitative supplement is the first nonvanishing dependence correction.
+
+Normalize the two one-step increments instead by their *actual* standard deviations σ_s(v),σ_h(v). Call them W_s,W_h and let κ=C/[4√3√(C₄ C₃)] be Cauchy's exact correlation constant. For fixed real t,s,
+E exp(i(t W_s+s W_h))
+= exp(−(t²+s²)/2) [1−κts/log(1/v)+o(1/log(1/v))].
+
+Indeed put U_d equal to the clock contribution to t W_s+s W_h. The demonstrated fourth-moment bound and total variance O(1) give by Cauchy–Schwarz
+Σ_d E|U_d|³ ≤ (Σ_d E U_d²)^(1/2)(Σ_d E U_d⁴)^(1/2)
+= O_ε(v^(1/2−4ε)/log(1/v)).
+For small v every individual second moment is small. Taylor expansion of each characteristic factor and the logarithm of the independent product therefore give log E exp(iΣ U_d)=−(Σ E U_d²)/2+O(Σ E|U_d|³+Σ(E U_d²)²). The latter square sum is bounded by the fourth-moment sum. For fixed ε<1/8 the error is polynomially smaller than 1/log(1/v). Insert the exact normalized covariance Corr(W_s,W_h)~κ/log(1/v). Exponentiating proves the formula. The same estimate shows that each individual characteristic function differs from the standard Gaussian characteristic function by O_ε(v^(1/2−4ε)/log(1/v)), for fixed arguments and actual variance normalization. Equivalently the ordinary scalar Berry–Esseen independent-array bound gives this order for any fixed nondegenerate linear combination standardized by its actual variance.
+
+This last formula keeps the log-scale shared-frequency dependence that the independent Brownian tangent forgets: its leading effect is Gaussian covariance, not a surviving higher cumulant. Again it is strictly inside the limiting random-phase model.

@@ -2214,7 +2214,21 @@
         "rational three-cycle and ternary histories",
         "Chan–Pak ternary route"
       ]
+    },
+    {
+      "id": "T15.3",
+      "commit": "5ce27e6301276ed361f9dcb177158816cd425b51",
+      "topics": [
+        "7·3^j square-sum ladder",
+        "triangular even perfect numbers",
+        "Fermat doubling exponents",
+        "Paley Gaussian shores",
+        "prime-cubic carriers",
+        "Mazur torsion",
+        "Stern–Brocot ratios",
+        "primitive path recursion"
+      ]
     }
   ],
-  "next": "T15.3"
+  "next": "T17.2"
 }

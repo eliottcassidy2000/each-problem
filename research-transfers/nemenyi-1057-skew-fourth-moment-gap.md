@@ -1,0 +1,9 @@
+# Transfer 1057 — the exact Gauss-sum analog and its parity floor
+Source: [S92k](https://github.com/eliottcassidy2000/math/commit/884df373076afad8977d902e5b966fa86cdf7700).
+The archived numerical print discarded the imaginary part of the Paley eigenvalues. Instead let f:F_p→{0,±1} be zero at 0 and odd with sign values elsewhere. Put S_{ab}=f(b−a); eigenvalues are additive Fourier coefficients f̂(k), purely imaginary. Let C(t)=Σ_x f(x)f(x−t). C(0)=p−1, Σ_t C(t)=0, C(t)=C(−t).
+
+**Theorem.** tr(S⁴)=p²(p−1)+pΣ_{t≠0}(C(t)+1)². If p≡3 mod4, either all nontrivial |f̂(k)|²=p or tr(S⁴)≥p²(p−1)+64p. If p≡1 mod4 then tr(S⁴)≥p²(p−1)+4p(p−1), equality iff each offzero C(t) belongs to {−3,1}. Thus at p≡3 mod4 the flat Gauss-sum spectral spectrum is an isolated integral fourth-moment stratum; at p≡1 mod4 it is impossible.
+
+Proof: S is real skew, f̂(0)=0, and Parseval applied to C gives Σ_k |f̂(k)|⁴=pΣ_t C(t)². Substitute the zero-sum identity to obtain the displayed equation. For t≠0 exclude x=0,t. The involution x↦t−x pairs equal product terms, except the midpoint t/2 whose product is −1. There are (p−3)/2 pairs. Therefore C(t)≡−1+(p−3)=p−4 (mod4). When p≡3, each C(t)+1 is divisible by 4, even under t↦−t, and the offzero deviations sum to zero. Any nonzero deviation forces at least one positive pair and one negative pair, giving square sum≥4·16. Zero deviations give C=(p at zero minus all-ones), additive Fourier transform p on nonzero frequencies, proving exact equivalence. For p≡1 each deviation is 2 mod4, so contributes ≥4, with the equality criterion.
+
+At p≡3 the Paley Legendre sign realizes the zero-deviation case by the quadratic Gauss sum. This is an exact signed finite-field energy theorem, not a bound on prime exponential sums or Lindelöf. It complements the peer's prime-power Gram sector test by pricing the physical nonzero residual instead of simply declaring spectral nonflatness.

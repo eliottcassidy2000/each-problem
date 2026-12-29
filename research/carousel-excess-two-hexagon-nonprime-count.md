@@ -1,0 +1,7 @@
+# Exact nonprime count in the excess-two hexagon layer
+
+Let k>=5, n=2k+1. The number of labeled nonprime excess-two hexagon reversals of a fixed carousel is exactly n*(binom(k-2,2)-1). Exactly n of these boards have two proper nonsingleton modules; the rest have one, and none have three.
+
+The [marked module census](https://github.com/eliottcassidy2000/each-problem/commit/7b8f4bc011bbe53ac220c71af1a29050d7b7628a) shows that any prescribed module can be translated to {0,1,2} and the associated cyclic step word has the form (k,2,k,a,b,c) with a,c<=k-2 and a+b+c=2k. Every module requires a step of length two flanked by steps of length k, with the middle vertex of the two-step untouched. Besides the displayed 2, b cannot supply this motif since a,c<k. The only other candidates are a=2,b=k,c=k-2 and a=k-2,b=k,c=2. In each case the middle of the second step of length two is untouched: in the former it is k+3, in the latter k, by writing the cycle from (k+1),0,2,(k+2). Since k>=5, the two patterns never occur simultaneously on one marked word. For each prescribed module there are therefore exactly two marked choices with a second module.
+
+There are 2n incidences on double-module boards, hence n such boards. Subtract n from the total marked incidence count to get the stated number of nonprime boards. This complements the [two-one-turn obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798579985069649): it resolves the multiplicity subtraction for simple hexagons only, not for every two-winding length.

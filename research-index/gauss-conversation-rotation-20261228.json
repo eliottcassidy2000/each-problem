@@ -2264,7 +2264,20 @@
         "Eisenstein seven-coloring",
         "prime-power Hodge defect"
       ]
+    },
+    {
+      "id": "T28.1",
+      "commit": "1bdfeda316b53529b8ae8989378729bea4863344",
+      "topics": [
+        "Moore–Fermat–Zeckendorf norm bridge",
+        "cyclotomic tower",
+        "Zsigmondy 63 exception",
+        "Chan–Pak hole forest",
+        "consecutive Pythagorean triangles",
+        "half integer norm coordinates",
+        "conjugate Collatz"
+      ]
     }
   ],
-  "next": "T28.1"
+  "next": "T15.2"
 }

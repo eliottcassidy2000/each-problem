@@ -1,0 +1,11 @@
+# General sum-phase gap deficit and sharp short-sweep cluster bound
+
+Source [S24](https://github.com/eliottcassidy2000/math/commit/f5df87454ac1aa2382d9c0bc7c45f3b3270b62f6) separates clustered-huge, spread and small near-equal regimes. Its clustered route cites a sum combination to rule out exact packing. This note sharpens the pure geometry and the sweep.
+
+Let c>=2 phases include 0; sort representatives 0=x_0<=...<=x_(c-1)<1, including multiplicities. Put circular gaps g_j=x_(j+1)-x_j (last to 1). Let e=max g_j-1/c, S=sum (g_j-1/c)_+, and theta=||sum x_i-(c-1)/2||. The exact identity sum x_i-(c-1)/2=sum_{j=0}^{c-1}(c-1-j)(g_j-1/c) implies theta<=(c-1)S since the positive and negative gap masses both equal S. Also, writing δ_j=g_j-1/c and sum δ=0, all δ_j<=e. Weight j ranges 0,...,c-1: upper and lower extrema of the weighted sum are bounded by e*c(c-1)/2 (subtract the smallest or largest weight so all coefficients have common sign). Therefore
+e >= 2 theta/[c(c-1)].
+It is sharp locally: take all but the last gap 1/c+e, last 1/c-(c-1)e, with e small enough to keep it positive and sum defect <1/2. The midpoint of a largest gap gives clearance >=1/(2c)+theta/[c(c-1)] in the frozen fast phase.
+
+Now c speed cluster w+u_i with u_0=0, 0<=u_i<=D, and slow speeds <=B. At t0 suppose slow clearance >=h+mu, sum-offset phase distance from (c-1)/2 >=theta>0, h=1/(2c). Choose t at distance <=1/(2w) from t0 to align wt with midpoint of the frozen largest gap. The slow drifts are <=B/(2w); relative fast drifts <=D/(2w). Hence w>=max(B/(2mu), c(c-1)D/(2theta)) guarantees simultaneous clearance h. This improves the two-base-period sweep by using the centered half-period target.
+
+Specifically c=7 with 6 slow runners, cite the lower-rank clearance 1/8 for those six plus the nonzero sum of offsets. Then theta>=1/8 (the required baseline is 3), mu>=1/8-1/14=3/56. Sufficient w>=max(28B/3,168D). Allow duplicate sum speed: the citation may simply be applied to the distinct set of at most seven speeds. The published lower-rank theorem is a hypothesis in this derivation; the result is not a general LRC14 proof. The even-c analogue requires distance from a half-integer, not from an integer; ordinary citation alone need not certify it.

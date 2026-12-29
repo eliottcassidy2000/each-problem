@@ -1627,6 +1627,19 @@
         "highest interaction socle",
         "deformed Eulerian sign variation"
       ]
+    },
+    {
+      "chunk": 13,
+      "lines": "5201–5600",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/277787ee890f1e1f657e5127d53476dd08f407aa",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/880caebf96d47608c0298e998bc72a99845d4e86",
+      "topics": [
+        "Mertens weighted Plancherel",
+        "Eisenstein norm factor of two tetrahedral summands",
+        "Fermat Gaussian versus Eisenstein norm",
+        "joint character factor blindness",
+        "projective line geometry"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

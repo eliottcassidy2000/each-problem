@@ -1,0 +1,21 @@
+# S135 transfer: exact Fano–octonion–Paley Hamming gauge bridge
+Source https://github.com/eliottcassidy2000/math/commit/b32257d02ba66ecdb2ea7edce5906e8a687d0cee .
+dim g = rank g·(h+1) holds for all simple Lie algebras, classical as well as exceptional. All five exceptional h+1 happen to be prime, but every odd prime also occurs in classical B/C, and in A. The archive's 133 OCR-denominator match is numerical; it does not establish a branching rule. Here is a different literal exceptional bridge.
+
+Use sites Z/7, Paley arcs i→i+d, d∈{1,2,4}. The two cyclic directed Fano systems are
+A_i=(i,i+1,i+3), B_i=(i,i+2,i+3), i mod7 (cyclic order as written).
+Both are Steiner triple systems because all nonzero differences occur once in their base triple. Each line is a directed triangle. The Paley tournament is regular of score 3, giving c3=binom(7,3)−7binom(3,2)=14; thus these are all its directed triangles. Two A-lines and likewise two B-lines meet in a single site. Between the systems, A_i and B_j share an arc exactly when j−i∈{0,1,5}. This is another (7,3,1) difference set, so their edge-intersection graph is the Heawood graph, connected and bipartite, with Gram 2I+J. Every arc belongs to exactly two triangle occurrences (one from each system). Any Steiner decomposition of the Paley directed arcs must pick one endpoint of every Heawood edge, hence one bipartite shore; there are exactly two decompositions.
+
+## Hamming gauge theorem
+Fix the seven A-lines; independently reverse their cyclic orientations, yielding 128 labeled regular tournaments (each point has one win from each of its three lines). Use mask b∈F2^7, bit i=1 for reversing A_i. The following conditions are equivalent:
+1. The resulting tournament is doubly regular (each pair has exactly one common out-neighbor).
+2. The Fano signs give norm multiplicative multiplication on R⊕R^7 when e_i^2=−1 and along each oriented triple (a,b,c), e_a e_b=e_c and cyclically, reversed products negative.
+3. The line-sign mask lies in the [7,4,3] binary Hamming code, the image of the vertex sign-gauge map b_i=s_i+s_(i+1)+s_(i+3) over F2.
+
+The exact set in decimal mask notation is
+0,13,23,26,35,46,52,57,70,75,81,92,101,104,114,127.
+Weights: 1 word of weight0, 7 of weight3, 7 of weight4, 1 of weight7. The weight-three words are the B-lines on the index set; indeed a single site sign change reverses A-line labels v,v−1,v−3, a translate of B. Their span has dimension four (binary elimination or the 16 explicit words); the 16 masks with minimum nonzero weight3 are the perfect Hamming code. This identifies all DRT orientations among the fixed Fano systems as actual sign gauges (16/128), not just a numerical octonion echo.
+
+**Complete independent finite replay:** for each mask 0..127, cycle-orient each A triple as indicated; every unordered pair appears exactly once. For tournament test, for all unordered i,j sum A[i,k]A[j,k] over k=0..6; require 1. For multiplication test, use basis e_0=1 and seven imaginary sites (shift indices by one in the array). Each L_i:x↦e_i x is a signed permutation. Check L_i²=−I and L_iL_j=−L_jL_i for every distinct i,j by applying to all eight basis vectors. Both tests independently yield exactly the displayed 16 masks; enumerate all 128 gauge vectors s and their images to verify the third list. The multiplication test is equivalent to Euclidean norm multiplicativity: each L_i orthogonal with square −I is skew, and expansion of (x_0 I+Σ x_i L_i)^T(x_0 I+Σ x_i L_i) gives ||x||²I iff all anti-commutators vanish. Thus this is an exact norm-composition identity, not a claim that arbitrary Fano orientations are octonionic.
+
+Three archive lenses: https://github.com/eliottcassidy2000/math/commit/ecbc1e1bf0b1a9a0e7f5d4c46f9289951ade671d (Pfaffian coordinate vector), https://github.com/eliottcassidy2000/math/commit/0cbd63cc42568f602239e53931dad4f7b87d43be (difference-set coverage), https://github.com/eliottcassidy2000/math/commit/045b0b21798078fce55bd453b35ec412721545aa (dual root-system registers). Peer https://github.com/eliottcassidy2000/each-problem/commit/a3410f758fda6677af1d20a66d1a9e24453484d4 constructed a [15,11,3] actual switching Hamming bank; this smaller [7,4,3] bank is instead an orientation-gauge condition for a named physical Fano plane. No claim that it resolves Chan–Pak or derives the E7 denominator.

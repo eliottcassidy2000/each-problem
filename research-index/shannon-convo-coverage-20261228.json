@@ -1373,9 +1373,20 @@
       "path": "geometry/shannon-C003-antipodal-clock-orthogonality-budget.md",
       "finding": "Antipodal orthogonal clock: exact distance-comparison bank and sharp rank tolerance; 8-stage models force 4D under 3-step orthogonality.",
       "status": "proved"
+    },
+    {
+      "chunk": 1,
+      "range": [
+        204,
+        381
+      ],
+      "commit": "ae536ff93c2870b2944886c698d422521b1faea1",
+      "path": "tournaments/shannon-C001-antipodal-Clifford-two-diagonal-clock.md",
+      "finding": "Signed shift and independent polarity operator realize Cl(1,2); two physical diagonal signs give all order-four tournament classes and a one-bit skew-spectrum ambiguity.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 1
+  "next_chunk": 105
 }

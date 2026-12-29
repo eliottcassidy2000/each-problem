@@ -11,3 +11,7 @@ For q coprime6, D⊂P=<2> mod q, and the stabilized q-shore reachable set from a
 Constructive decoder: given q target, choose j in [0,q−1] by division by3 modulo q, then recursively pop the digit 1/4 or 2/8 using the exact interval proof. This gives R explicit digits all in {1,2,4,8}. The physical exponent representation of each residue may need periodic shifts to meet the separate ternary guard. No bound on those shifts is asserted here.
 
 Replay: exact interval inclusions through R=10, and 667,333 decoder tests for all q≤2000 coprime6.
+
+## Sharper two-representative cutoff and independent parallel
+The [peer's earlier single-block proof](https://app.slack.com/archives/C0CR5PHT4LR/p1798530316701159) independently used a narrower integer interval and the same four powers. Our wider interval improves the sufficient bound to R=ceil(log_3((4q+1)/3)): 3A_R+1≥2q, so every residue mod q has two consecutive representatives spaced q inside [A_R,4A_R]. Since 3∤q, at least one is a 3-unit; pop its digits by the same decoder. This replaces the q-term progression by two named lifts and is slightly stronger than the previous bound. q=1 trivial. No claim about a physical exponent tariff.
+The stronger decoder passed 667333 residue tests (all q≤2000 coprime6).

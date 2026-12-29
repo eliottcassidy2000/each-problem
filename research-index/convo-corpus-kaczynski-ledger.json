@@ -1793,6 +1793,21 @@
         "singular Collatz compactification",
         "exact finite-window shadowing"
       ]
+    },
+    {
+      "chunk": 104,
+      "lines": [
+        41601,
+        42000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/fdc03b3e59c82d6f46f07c2602841531189e4c55",
+      "topics": [
+        "square-sum fixed-label forest repair",
+        "universal induced two-subdivision",
+        "relative incidence Smith invariance",
+        "root ownership",
+        "Cartan contraction distinctions"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

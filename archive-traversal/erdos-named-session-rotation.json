@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2667,
-  "next_id": "mac-mini:2026-06-30:S62",
+  "next_index": 2668,
+  "next_id": "mac-mini:2026-06-30:S63",
   "completed": [
     {
       "index": 2283,
@@ -6976,6 +6976,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02666-prime-band-gate-entropy.md",
           "commit": "8f244804c120c97ec2a0c572e90b8462a0e9ccfe",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2667,
+      "id": "mac-mini:2026-06-30:S62",
+      "source": "226372b784c4ff8a9807142835ea036ed7ae36ba",
+      "output": "lonely-runner/erdos-named-02667-mac-mini-s62-exact-goddyn-wong-multiplier-ladder.md",
+      "commit": "7404ce22b792479924fe866c508dd7c5f0c51786",
+      "proof": "Exact penultimate-skip all-height ladder M=max(1/(k+2),b/(bk+j(k))) or 1/k for nonmultiples, j least unit >=2. Tight iff primorial divides k; optimal covering patch and sole n8 exception. 570 full exact optimizations.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02667-penultimate-skip-ladder.md",
+          "commit": "212dbe2fe53a02c1733b86360dbcaf66c75a0700",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02667-goddyn-wong-primorial-ladder.md",
+          "commit": "a082f9702a50898032b17bd24c5dd18ff269b305",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02667-penultimate-skip-ladder.md",
+          "commit": "d3320b98ab56368b80fa3acc84a38895659502fd",
           "verified": true
         }
       ]

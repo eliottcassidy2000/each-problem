@@ -2015,7 +2015,23 @@
         "noisy singleton test budget",
         "Pythagorean geometry"
       ]
+    },
+    {
+      "id": "T35.5",
+      "commit": "a541f3fec26bf4f04fcea51e040748dea028bd95",
+      "topics": [
+        "relational circle quotient",
+        "winding lattice",
+        "entropy of forgetting",
+        "Zeckendorf multiplicities",
+        "Gilbreath Rule90",
+        "Fano perspectives",
+        "root-star fusion",
+        "Dottie calibration",
+        "mixed-precision Smith",
+        "robust graph cuts"
+      ]
     }
   ],
-  "next": "T35.5"
+  "next": "T34.4"
 }

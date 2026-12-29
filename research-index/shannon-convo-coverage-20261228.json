@@ -1362,9 +1362,20 @@
       "path": "geometry/shannon-C102-farey-switching-chambers.md",
       "finding": "Exact Farey chamber bijection with labeled cyclic switching classes, adjacent comparison read and full triangle-tear law.",
       "status": "proved"
+    },
+    {
+      "chunk": 3,
+      "range": [
+        625,
+        929
+      ],
+      "commit": "2f886e30d13a93127ba4a1e65c36b630378d9c85",
+      "path": "geometry/shannon-C003-antipodal-clock-orthogonality-budget.md",
+      "finding": "Antipodal orthogonal clock: exact distance-comparison bank and sharp rank tolerance; 8-stage models force 4D under 3-step orthogonality.",
+      "status": "proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 3
+  "next_chunk": 1
 }

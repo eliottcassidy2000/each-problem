@@ -1,0 +1,17 @@
+# The uniform AP Farey cusp starts above the triple-log scale
+
+Let Λ_N(r) be the measure of phases t mod 1 with ||vt||≥r for all v=1,…,N. For κ=o(N) with κ/log log log N→∞, uniformly along such sequences,
+[
+Λ_N(1/(N+κ)) sim (6/π²)(κ/N)²log(N/κ).
+]
+This growth scale is sharp in order: for each fixed L>0 there are sequences with κ/log log log N→L whose ratio to the displayed main term has limsup at most exp(−1/(2L))<1. This is for consecutive speeds only.
+
+Use the [microscopic exact Farey layer](https://github.com/eliottcassidy2000/each-problem/commit/b6931f80ab8959cf751876209e94134611aec34a) of Euler, based on [Gauss's AP profile](https://github.com/eliottcassidy2000/each-problem/commit/b3d7de196ec3d8f727f451b2704506ac51d8ac43). Its denominators may be replaced by N² with relative error O(κ/N), since all summands are positive. Write w_j=(κ−j)_+ and f_j=φ(N+j)/(N+j). The Möbius expansion of the inner coprime harmonic band gives f_j log(N/j)+O((log log N)²), uniformly in j≤κ. For a modulus M, the error up to any endpoint Y≤M is bounded by the sum over squarefree d|M of (1+log d)/d; this follows by replacing each harmonic sum through floor(Y/d) by log(Y/d)+O(1) and bounding the terms d>Y by log d. The product of (1+1/p) is O(loglog M) and the remaining factor 1+Σ_(p|M)log p/(p+1) is O(loglog M), by splitting at log M and using Mertens' estimates below it and Σ_(p|M)log p≤log M above it. Also Σ w_j log(κ/j)=O(κ²). Thus for κ≤√N the cusp ratio differs by o(1) from the ratio of the weighted totient mean (2/κ²)Σ w_j f_j to 1/ζ(2).
+
+**Uniform mean.** Truncate each product at primes p≤κ. Expand the finite product as a divisor sum. For each squarefree d of that prime support, the sum of w_j on any single residue mod d differs from (1/d)Σ w_j by O(κ), by monotonicity. The normalized discrepancy is O(log(2κ)/κ), by multiplying the factors (1+1/p). The main product is ∏_(p≤κ)(1−1/p²). A larger prime p>κ belongs to at most one N+j, so the difference from the full products in the normalized mean is at most O(1/κ) times Σ_(p>κ,p|P)1/p, P=∏_(1≤j<κ)(N+j). Put B=(κ log(2N))². Primes up to B contribute O(1+loglog B) by Mertens; those above B contribute at most log P/(B log B). For κ≤log N this costs O((1+logloglog N)/κ); for κ>log N it costs O(loglog N/κ). Therefore the mean is uniform as claimed.
+
+For √N<κ=o(N), reverse the j,q summations in the exact layer. The q<κ bank is O(κ²), since only j≤q occur. For q≥κ all j<κ are allowed. Its inner sum of w_j over gcd(q,N+j)=1 is (φ(q)/q)Σ w_j+O(κτ(q)) by residue discrepancy. The harmonic sum of the errors is O(κ log² N), using the divisor convolution. Finally Σ_(κ≤q≤N) φ(q)/q²=(1/ζ(2))log(N/κ)+O(log κ/κ), by Möbius inversion and partial summation. This covers the rest of κ=o(N).
+
+**Sharpness.** Fix L>0 and take κ=k integral, tending to infinity. Let Y=exp(exp(k/L)). Among primes k<p≤Y the reciprocal sum is k/L−o(k), and each prime contributes at most 1/k. Greedily allocate disjoint finite banks to indices j=1,…,k, each with total reciprocal mass at least 1/(2L) and overshoot at most 1/k. Set N≡−j modulo each prime in bank j. Their product is ≤exp(Y log Y), so choose a CRT representative N in [exp(Y²),2exp(Y²)]. Then logloglog N=k/L+O(1). Every f_j is at most exp(−1/(2L)) times its product truncated at p≤k. The truncated weighted mean is 1/ζ(2)+o(1) uniformly in N by the earlier divisor expansion, even for these specially chosen N. The harmonic reduction for κ≤√N now gives the stated deficit.
+
+No conclusion for general Lonely Runner or for pointwise circle/divisor discrepancy.

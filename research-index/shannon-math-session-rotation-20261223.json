@@ -3808,10 +3808,18 @@
       "output": "research/shannon/S475-round-tournament-sparse-star-bank-20261229.md",
       "commit": "157771996f1d94fb29c162f416c9b1dfcd43b33a",
       "proof": "Integral round-tournament sparse star basis and one circular line."
+    },
+    {
+      "index": 168,
+      "raw_index": 169,
+      "id": "opus:2026-03-09:S51j",
+      "output": "research/shannon/S476-euler-hamilton-quotient-torsion-20261229.md",
+      "commit": "502fca9c49a5e59bd7c4757a3de56c2767dbd47e",
+      "proof": "Exact all-order ordinal telescope quotient, n5 torsion Z/3 and quadratic free rank thereafter."
     }
   ],
-  "next_index": 168,
-  "next_id": "opus:2026-03-09:S51j",
+  "next_index": 169,
+  "next_id": "opus:2026-03-09:S51k",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3840,6 +3848,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 169,
+  "raw_next_index": 170,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

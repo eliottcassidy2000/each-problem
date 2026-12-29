@@ -1,0 +1,11 @@
+# Signed raw-moment differences have exactly twice the absolute gcd
+
+Historical transfer opus S46e ([source](https://github.com/eliottcassidy2000/math/commit/472a3d41570bc6079c1cd7b13bc35f96602eec11)), specifically its universal mod-2 moment collapse (the later unsigned mod-6 assertion needs the corrected cutoff). Let M_j(T)=sum_perm sgn(perm) fwd(perm)^j on labelled n-site tournaments, n>=2. Let G be the absolute signed gcd over all T and j>=1, and D the gcd over all T,U and j>=1 of M_j(T)-M_j(U). Then **D=2G**. This resolves the signed *difference* modulus separately from the [unsigned absolute/difference results](https://github.com/eliottcassidy2000/each-problem/commit/a9b9f095c66259b4972588f9bb14dbf3a9788bbb).
+
+Proof. Switch via the integral two-way Stirling transforms to factorial moments A_t(T)=t! [z^t]F_T^-(1+z). By the [signed factorial-Stirling law](https://github.com/eliottcassidy2000/each-problem/commit/5a7a89e67e3a5fe521af943d9a992013d87424b2), with r=ceil(n/2), A_(n-b)(T)=(n-b)! b! c_b(T), c_b=0 for b>r, and c_b(T) mod 2 = S(r,b) independently of T. Write g=v2(G)=v2(n!)-max(0,floor(log2 n)-v2(n+1)) by the [all-prime signed gcd theorem](https://github.com/eliottcassidy2000/each-problem/commit/3b987832427b97d59a7dcf52aaed61c089702c47). For each b the factor (n-b)!b! is divisible by 2^g, since its valuation is v2(n!)-v2(binomial(n,b)) and Kummer bounds the borrow count by the displayed maximum. Hence all same-order differences have the extra 2. At odd primes they are automatically divisible by G. Conversely relabel by any transposition: M_j(T')=-M_j(T). Thus D divides every 2M_j(T), so D divides 2G. Equality.
+
+This also gives an explicit universal signed residue vector modulo 2G: all odd-prime parts vanish; at 2, for t=n-b, A_t(T)/2^g mod 2 equals S(r,b) mod 2 exactly when v2((n-b)!b!)=g, and zero otherwise. The raw moments are its Stirling transform. The valuation gain is not a new absolute gcd and does not prove Chan-Pak.
+
+Direct replay all boards through n=5 and 180 sampled each at n=6,7 (1458 boards total): (G,D) for n=2..7 = (1,2),(2,4),(2,4),(12,24),(12,24),(48,96). The proof supplies all sizes.
+
+The S46e source also lists speculative GLMY torsion and random homology directions; those are independent of this signed lattice extension, not asserted resolved here.

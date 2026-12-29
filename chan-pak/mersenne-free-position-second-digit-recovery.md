@@ -9,7 +9,7 @@ where A_m is the Eulerian polynomial, d=n−1 and f is even in the odd-order mod
  c_2=A_2-(d-f) A_1+binom(d-f,2).
 The first digit vanishes at d=2^m−2, exactly the archived Mersenne condition n=2^m−1. Here d−f=A_1. Substituting gives a remarkably short exact formula:
  c_2=3^m−2^(m−1)−2^(2m−1).
-This is strictly negative for every m>=2 (m=2 gives −1; for m>=3, (4/3)^m>2). Thus the first-degree invisibility never extends to the next edge-distribution coefficient at any nontrivial Mersenne order. For f=2,4,6 the values are respectively −9,−285,−6073. The exact coefficient at f=4 follows from 3^5−2^4−2^9=243−16−512=−285.
+This is strictly negative for every m>=2 (m=2 gives −1; for m>=3, (4/3)^m>2). Thus the first-degree invisibility never extends to the next edge-distribution coefficient at any nontrivial Mersenne order. For f=2,4,6 the values are respectively −9,−285,−6069. The exact coefficient at f=4 follows from 3^5−2^4−2^9=243−16−512=−285.
 
 There is an intrinsic explanation. All roots of the Eulerian polynomial are real negative (classical Eulerian real-rootedness, or prove by interlacing the standard recurrence). Hence the product (1−t)^(d−f) A_m(t) factors into real linear factors 1+lambda_i t. At c1=0, sum lambda_i=0, so c2=−sum lambda_i²/2<0 as soon as any factor is nonconstant. The explicit formula above proves the same conclusion without needing that real-rootedness theorem.
 

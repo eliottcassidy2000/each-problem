@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 348,
+  "next_index": 349,
   "completed": [
     {
       "index": 5227,
@@ -3213,6 +3213,12 @@
       "id": "opus:2026-03-14:S76",
       "commit": "e1f5e2177556c5e4370ab7373ac223a097bf0d3d",
       "path": "tournaments/hardy-archive-00347-s76-sierpinski-path-cover-determinant.md"
+    },
+    {
+      "index": 348,
+      "id": "S77",
+      "commit": "402cbe09feb69604f1448c2c90067f50edfb1605",
+      "path": "research-index/hardy-transfer-0535-S77-star-cartan-curvature-wall.md"
     }
   ],
   "initial_manifest": {

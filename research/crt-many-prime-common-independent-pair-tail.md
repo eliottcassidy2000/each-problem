@@ -1,0 +1,17 @@
+# Many-prime independent-pair failure: exact asymptotic and the 31 tie
+
+Extend the [two-prime common-basis prefactor](https://github.com/eliottcassidy2000/each-problem/commit/c69334abf54746ee0d48a695ad76515a2991390d) to any fixed number t>=2 of prime slots when seeking a shared independent pair. Sample h independent uniform row tuples from the product of F_(p_i)^(r_i), with r_i>=2, conditioned on every local matrix having full column rank. Put L_i=(p_i^r_i-1)/(p_i-1), L=min_i L_i, m=number of slots attaining L, A=product_i(1-p_i^(-r_i)). Then
+
+    Pr(no common independent pair) ~ m L [1-A(1-1/L)]^h.
+
+For rank two in every slot, this is exactly common-basis failure. For higher unequal ranks it is only pair failure. It does not describe tournament-Laplacian socles.
+
+Proof: rows with a zero component can be included in any failing support because no such row participates in a common independent pair. Conditional on all components nonzero, projective labels are independent uniform on the box of sizes L_i. Two usable rows form an independent pair in all slots iff they differ in every coordinate. Thus a failing support lies in an independent set of the tensor product of complete graphs K_(L_i).
+
+Normalize its adjacency to be stochastic. Its spectrum consists of products of local eigenvalues, 1 on each constant factor and -1/(L_i-1) on each mean-zero factor. The least eigenvalue is -1/(L-1); since all L_i>=3, its eigenspace consists precisely of sums of mean-zero functions on individual minimum coordinates. For an independent set of uniform density alpha, its centered indicator has squared L² norm alpha(1-alpha), and its adjacency quadratic form is -alpha². Comparing with the least eigenvalue gives alpha<=1/L. Equality requires membership in that eigenspace. A binary-valued sum of separate coordinate functions has at most one varying summand (two varying summands yield at least three values by taking their extrema). Thus all maximum independent sets are exactly the mL single-coordinate slices fixing one label in one minimum slot.
+
+Adjoin all zero-containing tuples to each slice. Every maximum failing support then has probability mass lambda=1-A+A/L. Distinct maxima overlap in strictly less mass, and all other failing supports have strictly smaller mass. Finitely many choices for fixed parameters allow the union bound and two-term Bonferroni to give the prefactor mL and an exponentially smaller error. Each maximum projects onto all of every local vector space, because any local row can be combined with a zero in a different slot. Conditional on all samples in a maximum, full local rank thus fails with exponentially small probability by a finite hyperplane union bound. The unconditional full-rank probability tends to 1. Hence conditioning preserves the leading rate and prefactor.
+
+Examples: ranks two at primes 2,3,5 have L_i=3,4,6, and the asymptotic is 3*(43/75)^h. For (p,r)=(2,5),(5,3), L_1=L_2=31 because sigma(16)=sigma(25)=31. Here lambda=7/100 and there are 62 maximizing obstructions, giving 62*(7/100)^h. Both sets of 31 contribute; their intersection masses are strictly smaller. This is a literal projective-label consequence of that divisor-sum identity, not a classification of all such repunit coincidences.
+
+The [deterministic common-mark approximation](https://github.com/eliottcassidy2000/each-problem/commit/a3630dd8357811efa466cc13e636e6cac2dff2cf) remains a different problem; random pair failure neither solves arbitrary many-matroid optimization nor implies higher-rank common-basis asymptotics.

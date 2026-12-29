@@ -1,0 +1,9 @@
+# The spectral/pointwise gap has an exact bandwidth price
+
+Source: [klein S63](https://github.com/eliottcassidy2000/math/commit/5f0ffd29a11afeb46c9e1bc36ac8e5b506c488b7). Its fixed-at-zero Fejer test is not a bound on all positive trigonometric kernels. The next S64 correctly distinguished a dual certificate from an average. Here is a quantitative intermediate result.
+
+For a finite speed bank S with V=max S, put G(t)=min_{v in S}||vt|| and M=max G. It is V-Lipschitz on R/Z. Write F_H(t)=(sin(pi Ht)/sin(pi t))^2/H, H>=2, and J_H=F_H^2/int F_H^2. Then J_H>=0, integral 1, degree 2H-2; for t in [-1/2,1/2], F_H<=min(H,1/(4Ht^2)), by the bound sin(pi |t|)>=2|t| and the finite geometric sum. Also int F_H^2=1+2 sum_{j=1}^{H-1}(1-j/H)^2=(2H^2+1)/(3H). Splitting the moment at |t|=1/H gives int |t|F_H^2<=1+1/16. Hence int ||t||J_H<=2/H. Translation preserves both positivity and degree.
+
+At a maximizing point t*, (G*J_H)(t*)>=M-2V/H, and every convolution value <=M. In fact sup_t |G*J_H-G|<=2V/H. Thus translated positive spectral averaging recovers the actual maximum uniformly to accuracy epsilon using degree O(V/epsilon); no blanket spectral blindness holds. An origin-only average can miss a remote peak and is a different observer. This theorem does not supply a speed-independent bandwidth or an algorithmic proof of an unknown global bound on M; it explains exactly one obstruction to using a fixed Fejer bank.
+
+The archived [coprime-core mollification](https://github.com/eliottcassidy2000/math/commit/99155b43fcba39d2f86dbfcd95676b069f4973cd) has a parallel issue: the approximation scale must account for physical boundary variation.

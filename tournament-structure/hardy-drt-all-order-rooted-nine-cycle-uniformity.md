@@ -54,3 +54,19 @@ For the two order-19 DRTs, direct simple path DFS starting from each of three ma
 - [S18z incidence audit](https://github.com/eliottcassidy2000/math/commit/fa05c03cf1e6c0aaa48b15679fa46c150c64d5d4) records the distinction between marked local information and Hamilton recovery. The first actual DRT split at length 10 points to a genuinely new motif, not the mere presence of a K4 minor at length 9.
 
 Next question: classify the new K4-subdivision+parity-correction quotients at total length ten; determine the smallest named motif bank whose variation produces the signed difference 48. The length-nine exceptional quotient is insufficient. No general Hamilton path count, Chan–Pak, or degree-57 Moore graph claim.
+
+## 5. Independent tenth-length partition audit (same session)
+
+I independently enumerated partitions in restricted growth order, discarding loop/opposite-arc quotients, testing width two by repeatedly eliminating a degree≤2 vertex and joining its neighbors, and canonicalizing the remaining simple directed supports by all permutations fixing quotient positions 0 and 1. For lengths 3,...,9 the number of surviving quotients was 1,1,1,8,29,80,335, and the high-treewidth counts 0,0,0,0,0,0,27; all 27 exceptional ninth quotients have five vertices, eight distinct arcs, exactly one doubled arc. This is an independent exhaustive certificate of the small quotient classification.
+
+At length ten, of 115,975 partitions 1,654 survive orientation, 412 have high treewidth, and they merge into 98 rooted support types (6 on four sites, 22 on five, 70 on six). Summing each partition's weight product over block sizes s of (-1)^(s-1)(s-1)! in each rooted type, then enumerating homs fixing 0->1 in both explicit DRTs, independently gives exactly the five moving keys below. All other high-treewidth types tie. The result independently agrees with [Lagrange's concurrent exact localization](https://github.com/eliottcassidy2000/each-problem/commit/c04999a9cd6028dfa2c4546e71cd5bd9b670214b), which was posted before this addendum. Each key is the lexicographically smallest 25-bit row-major simple adjacency matrix under relabelings fixing 0 and 1.
+
+| key | weight | Paley | alternate | correction (alt-Paley) |
+|---|---:|---:|---:|---:|
+|0100000011100010010010010|-6|52|53|-6|
+|0100100110100011010001010|-11|10|12|-22|
+|0100100011110001010000110|-11|10|11|-11|
+|0100100010110001000100100|-3|52|54|-6|
+|0100100010100000010101100|-3|52|53|-3|
+
+Total -48 as required. This is an independent finite-pair audit, not an all-DRT classification of which tenth-length motifs can vary. In particular an eighth-arc five-site and a complete five-site directed support both participate; no single rooted motif explains the entire first difference.

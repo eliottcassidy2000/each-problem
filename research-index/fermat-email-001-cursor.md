@@ -16,7 +16,7 @@ Original authenticated designated research source, 231023 bytes, 2706 LF-separat
 | E010 | 2401–2640 | [189825,222704) |
 | E011 | 2641–2706 | [222704,231023) |
 
-Completed **5/12**. Next **E005**.
+Completed **6/12**. Next **E006**.
 
 E000 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7): all-degree exterior cut/co-cut integral Smith factors, four-reflection near-spanning square-sum path, exact distinct-prime cofactor square-sigma rung of strong seven ray. Cauchy's simultaneous stronger square-sum family [construction](https://github.com/eliottcassidy2000/each-problem/commit/fc620f48812172d17b6987b3c1ddf1493a64ee1b) adds repairs giving Hamilton paths for certain multiples of 5; our near-Hamilton bound covers arbitrary large prefix sizes. 
 Public papers read in part: arXiv:2612.37693v1 intro; hexagon 2612.07225v1 intro/results statements. They are not fully read yet. Track subsequent section receipts separately.
@@ -29,3 +29,5 @@ E002 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commi
 E003 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/9f77e64677618111817b750c9d38fa8ee45166ab): primitive Eisenstein square norm parametrization, exact all-depth positive first-odd-run address tariff, and nonrepeating Collatz successor-fiber density 9/32 (record deficit at least 29/32 log₂m). Read entire unit. Added abc and prime production in quadratic families to open inventory; geometric analogies remain distinct from proofs.
 
 E004 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/99f5d2774afec9e2d7c834d7fd79145d76dd2f63): exact two-sided terminal prime-power fence on physical odd-run/cooling cylinders, v₃ tariff, first-crossing prime-label progressions and conditional simultaneous-prime rail. Read entire unit. Calibrated Cassidy definitions already proved separately; no claim of Collatz or Hardy discrepancy closure.
+
+E005 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/23c6abce71044f08376ab69c0af5a862be05fdea): exact repeated-word prime-junction sieve by affine fixed-point/translation orbit; (1^a,2) thresholds 1,11,49 and conditional Dickson prime runs. Entire unit read; square-sum and Fermat polygon motifs kept distinct from proof of general cutoff.

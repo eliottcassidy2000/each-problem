@@ -1,0 +1,14 @@
+# Transfer 1065 — physical closure of the H=21 obstruction
+Source: [S92s](https://github.com/eliottcassidy2000/math/commit/d59a767c0503139ca1a7705dbae5125ba4c593ef). The archived enumeration of formal independence coefficients does not prove 21 unattainable. Here is an independent all-order certificate of the known exclusions 7,21, using exact small orders and a strong-subtournament argument. No new priority claim.
+
+Lemma 1: Hamilton-path count is nondecreasing under vertex insertion. For every directed Hamilton path of a subtournament, insert a new vertex just before the first vertex it beats, or after the last if it beats none. The preceding vertex, if any, beats the new one. This produces a path on the larger tournament; restriction recovers the original path, proving injectivity.
+
+Lemma 2: A strong tournament containing a directed cycle of length j<n contains a cycle of length j+1. If some outside vertex sees the cycle in both directions, insert it across an appropriate consecutive arc. Otherwise every outside vertex either dominates or is dominated by the cycle. Strong connectivity forces both sides and a return arc from the dominated side to the dominating side. Replace one cycle vertex by the two endpoints of that arc, using the directed path on the remaining j−1 cyclic vertices. The resulting cycle has length j+1. Every strong tournament of size≥3 contains a directed triangle (acyclic tournaments are transitive), hence contains a strong induced subtournament of every size 3,...,n.
+
+Exact orbit-marked Hamilton DP through seven vertices as in transfer 1062 (commit 7a7d1ceb4f43c551ac472ae5145b19cea09d689d) gives:
+- n=1,...,6: no H=7 or21 (the class counts 1,1,2,4,12,56).
+- n=7: 456 classes, 353 strong; the minimum H among strong classes is 25, attained on exactly one class, rows [76,1,2,6,15,31,62].
+
+Reproduce the added test from the transfer-1062 code: for each founder A, compute the reachability closure from each r by repeatedly OR-ing the out-neighbor bit masks of vertices already in the closure until stable. A is strong iff all seven closures equal 127. Record min(h) over strong founders and count its attainments. For n≤6 add assert h not in (7,21). Independent exact JS replay marked the complete seven-site orbit bank, producing 353,25,1. The strength criterion and Hamilton DP involve no floating approximations. 
+
+By Lemmas 1–2, every strong tournament of order≥7 has H≥25. For a nonstrong tournament, directed Hamilton paths must exhaust its canonically ordered strong components in order, so H is their product. Positive integer factors of 7 or21 would require one factor 7 or21 (using divisors 1,3,7,21). All such strong values have just been excluded. This closes the all-order exclusion, not the claim that all other odd heights are attainable. It uses actual tournaments rather than support-deduplicated cycles and is an audit of known results, not a resolution of the unrestricted Chan–Pak conjecture.

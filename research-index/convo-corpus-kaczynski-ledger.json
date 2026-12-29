@@ -1752,6 +1752,19 @@
         "odd tournament residue sine cancellation",
         "Cassidy rho residual bits"
       ]
+    },
+    {
+      "chunk": 67,
+      "lines": "26801–27200",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/fcb288ed0b19d8b8faae38ef01b1d4b6c17e7c01",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/136b6e6d7836701a16fe29953b350832c8c2dd17",
+      "topics": [
+        "binary rank/fiber tilings",
+        "doubled Collatz three-cycle",
+        "twin sandwich fourth vertex",
+        "asymmetric numeral systems",
+        "reversible encoding"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

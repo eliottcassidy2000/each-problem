@@ -1,0 +1,10 @@
+# Transfer 1172 — complete inverse of the middle unsigned incidence
+
+Source [Opus S134](https://github.com/eliottcassidy2000/math/commit/134a55c4e68a61da8346a41cc1ede465bec17700), index 769. For n=2r+1, unsigned inclusion of r-subsets into (r+1)-subsets becomes the Kneser adjacency K=K(n,r) after complementing columns. Its inverse is explicitly
+(K^-1)_{S,T}=(-1)^{|S∩T|}/[(r+1)binom(r,|S∩T|)].
+
+Proof: fix S,T and j=r−|S∩T|. The r-subsets disjoint from S are obtained by omitting one of the r+1 complement elements. Of the omissions, j are in T and r+1−j outside T, so for ansatz f(h) the product entry is j f(j−1)+(r+1−j)f(j). This is zero for j>0 and 1 for j=0 by the displayed factorial ratio; hence the inverse identity over Q.
+
+**The finite integral cokernel exponent is exactly lcm(1,2,...,r+1).** It is the least integer clearing all entries of K^-1, so lcm_j (r+1) binom(r,j). For a prime p and N=r+1 let L=floor(log_p N), a=v_p(N). Kummer's carry formula gives v_p(C(N−1,j))<=L−a: the bottom a digits of N−1 are p−1 and admit no incoming carry, and no carry exceeds the top digit. Equality if j=p^L−1, since N−p^L starts its first nonzero digit at a when a<L, and addition with the all-(p−1) lower L digits carries through to digit L. If a=L the bound zero is automatic. Thus maximum valuation of N C(N−1,j) is L, proving the exponent.
+
+At r=2 (n5), exponent6 and determinant magnitude48; hence the cokernel is (Z/2)^3⊕Z/6. The determinant can also be obtained from the Kneser eigenvalues 3,−2,1 of multiplicities 1,4,5 (constant, centered vertex indicators, orthogonal complement). Thus square unsigned incidence is invertible over Q, not a bijection on integral edge/triangle labels. At r=3 exponent12, at r=4 exponent60; this clean arithmetic cutoff is an actual middle-simplex lattice issue, independent of OCR variance. Signed simplicial boundary has a different rank and is not this unsigned matrix.

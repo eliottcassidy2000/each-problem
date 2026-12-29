@@ -1,0 +1,19 @@
+# Unequal probe lengths do not remove the sevenfold mixed-register obstruction
+
+Use the [verified strong sevenfold wrapper](https://github.com/eliottcassidy2000/each-problem/commit/78f28e04d7b892999af2b8a3952340856ac7f17b), with F(w)=2A S(w)+D H(w), A,D nonzero. Here S is half the literal ordered two-path-cover count, including empty slots. We use the [corrected physical recurrence](https://github.com/eliottcassidy2000/each-problem/commit/bac7b673eecd71365d93e5bd971db8ac3145f8f0): appending 0 doubles S and leaves H, whereas appending 1 adds Z+O to 2S (and adds X plus the possible final-zero flag to H). The zero bit means apex-to-spine.
+
+**Classification.** Given any two finite suffix probes P,Q of lengths p≤q, even unequal, take the only (up to scaling) two-reading combination that cancels incoming S, namely F(wQ)−2^(q−p)F(wP). Its incoming O coefficient vanishes iff its incoming Z coefficient vanishes, iff Q=P0^(q−p). In that case the exact entire two-probe difference is
+```
+ F(wP0^(q−p)) − 2^(q−p)F(wP) = (1−2^(q−p)) D H(wP).
+```
+So unequal lengths allow a literal H read, but do not produce a pure Z read by killing O. For equal lengths the simultaneous cancellation requires identical probes. This is a statement about the formal physical registers and constant linear decoding of two suffix probes with a fixed founder, not a limitation on nonlinear decoding or changing the underlying construction.
+
+**Proof.** The normalized incoming O and Z coefficients in S(wP)/2^p are respectively
+```
+ν(P)=Σ_(j=1)^p P_j 2^(−j),    ζ(P)=Σ_(j=1)^p P_j 3^(j−1)2^(−j).
+```
+Indeed O is preserved through all future steps except for constants from appended zeros, Z is multiplied by 3 at every append (again up to constants), and a 1 adds both to S. Comparing at the common length q by padding P with trailing zeros, the binary weights in ν are injective. The weights in ζ are injective too: at the largest differing index, the integer coefficients after multiplying by 2^q have uniquely lowest 2-adic valuation. Thus either equality forces equality of the padded words. The resulting H read is immediate from the physical zero update. Both comparisons separate the low-price observer from the target H or Z; they do not imply that parity or residue equality suffices for exact counts.
+
+For an independent tiny physical check, enumerate all ordered permutations and all cuts into two paths. The literal (H,C₂) values for 01,010,011 are (3,12),(3,24),(5,32); the append-0/append-1 difference is 8A+2D, not 8A. Separately, the eight- and fourteen-bit residue censuses of the isolated Z+O register are compatible with the correction: 102 and 4,088 distinct residues in the worst block phases, respectively, but neither census removes the independent X term of the physical two equal-length counts. The supported unconditional output-stock bound remains the [hybrid quarter-power bound](https://github.com/eliottcassidy2000/each-problem/commit/bac7b673eecd71365d93e5bd971db8ac3145f8f0); no prime infinitude follows.
+
+Archive lenses: [triple/quad overlap budget](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L23073-L23081) illustrates that dropping one nuisance register changes the bound; [route-purity ledger](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L45294-L45302) keeps the observed memory and actual arithmetic separate; [signed position read](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L68813-L68821) contrasts a marked auxiliary scalar with H itself. The [equal-length O obstruction](https://app.slack.com/archives/C0CR5PHT4LR/p1798502823411769) is the fixed-length half of this argument.

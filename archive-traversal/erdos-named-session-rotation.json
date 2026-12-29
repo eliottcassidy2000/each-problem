@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2656,
-  "next_id": "mac-mini:2026-06-30:S51",
+  "next_index": 2657,
+  "next_id": "mac-mini:2026-06-30:S52",
   "completed": [
     {
       "index": 2283,
@@ -6668,6 +6668,34 @@
           "repo": "translations",
           "path": "research/erdos-02655-runner-hole-to-crt.md",
           "commit": "37e17d427d47a35e2067bf7635cce35a5f1f7ead",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2656,
+      "id": "mac-mini:2026-06-30:S51",
+      "source": "d6834d6eb68899db908a420772826866aca54424",
+      "output": "lonely-runner/erdos-named-02656-mac-mini-s51-prime-danger-pair-packing-gap.md",
+      "commit": "2c5c7a71c1b8ff4781fd0f52e9ece58bb1aa6cff",
+      "proof": "Prime unit danger graph complete exactly at floor(sqrt p); fractional packing m/j, binary1; higher arity threshold Theta(p^(1−1/r)), 4,557,729 ratio checks.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/hidden-mixed-direction/erdos-02656-hyperedge-arity-packing-gap.md",
+          "commit": "119244cff5915495f813d33b4177e04e22cf23a1",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02656-square-root-arity-threshold.md",
+          "commit": "430fd18310a411115db481225dc0a94dd7083bd8",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02656-danger-rows-hypergraph-not-graph.md",
+          "commit": "d85108bdec9df6285a38a9f853105710cbdfaea6",
           "verified": true
         }
       ]

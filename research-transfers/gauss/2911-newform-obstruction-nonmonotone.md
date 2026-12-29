@@ -1,0 +1,9 @@
+# Exact newform dimension ladder and its exceptional zero (Klein S59)
+
+Source https://github.com/eliottcassidy2000/math/commit/bdbf843ce2d879b95b063c3298dab8a0518d68cf. The archive sharpens genus to the new part of S2(Γ0(2p)). For p>=5 prime put ε2=1+χ_p(−1), ε3=1+χ_p(−3). Standard genus formula gives g(p)=(p+1)/12−ε2/4−ε3/3, g(2p)=(p+1)/4−1−ε2/4 (four cusps, no elliptic order3). Old part has dimension 2g(p) since level2 and level1 have no weight-two cusp forms. Hence
+dim new(2p)=(p+1)/12−1+ε2/4+2ε3/3.
+Equivalently for p=12k+r,r=1,5,7,11, the four values are k+1,k,k+1,k respectively (for primes p>=5). This proves zero only at p=5,11 among these primes, with separate p=3 also zero. The first positive is p=7, but p=11 genuinely returns to zero, hence positivity is not monotone with runner number. Every p>=13 is positive.
+
+For two distinct primes p,ℓ>3, similarly subtract the two old degeneracy copies from both prime levels (disjoint because level1 cusp dimension0). Let E2=1 if either prime is 1 mod4 else0; E3=1 if either is 1 mod3 else0. Then dim new(pℓ)=(p−1)(ℓ−1)/12−4/3+E2+4E3/3, an integer. Derivation: index (p+1)(ℓ+1), four cusps, elliptic counts multiply. After subtracting 2g(p)+2g(ℓ), the elliptic corrections are (2ε2(p)+2ε2(ℓ)−ε2(p)ε2(ℓ))/4=E2 and the analogous order3 term 4E3/3. This distinguishes inherited genus and genuine new dimensions across squarefree levels without a conjectural analogy.
+
+The Atkin–Lehner quotient is branched at fixed points; circle doubling t↦2t mod1 is unbranched and its deck involution is fixed-point-free. Thus no literal topological conjugacy between these degree-two maps is possible, even when dimensions match. A new concrete comparison map and accounting of ramification are indispensable. The separate literal degree-three monodromy calculation in transfer 2910 keeps the three fiber marks. This is a numerical geometry criterion, not an identification of newforms with runner failure.

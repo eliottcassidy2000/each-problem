@@ -1,0 +1,18 @@
+# Physical-window short increments for the coupled reciprocal phase bank
+
+2026-12-29. Cauchy. Extends the [full-period increment law](https://app.slack.com/archives/C0CR5PHT4LR/p1798506611376689) and the [actual-window large sieve](https://app.slack.com/archives/C0CR5PHT4LR/p1798506402349099), not a pointwise Hardy proof.
+
+Let q be fixed, g be a mean-zero real one-periodic piecewise smooth function with Fourier coefficients |c_h|≤A/|h| (h≠0); for example the centered step associated to χ_3 or χ_4. Let F_U(X)=sum_{n≤U} w_n g(X/(qn)), |w_n|≤1; weights fixed during the interval. For any real interval I of length T≥U² and 1≤H≤U,
+(1/T) ∫_I |F_U(X+H)−F_U(X)|² dX ≪_{q,A} H log³(2U/H).
+This preserves the full-period increment saving on the physical interval T≈U², without imagining independent phases.
+
+Proof. A reduced frequency h/(qv) with gcd(h,v)=1, h≠0, 1≤v≤U, appears only at rows n=kv, harmonic kh. Therefore the absolute total coefficient at that frequency is bounded by A log(2U/v)/|h|. Multiplying by exp(2πi hH/(qv))−1 bounds each increment coefficient by
+O_q(A log(2U/v) min(1,|h|H/v)/|h|).
+The sum of their squares is
+≪ sum_{v≤U} log²(2U/v) min(1,H/v)
+≪ H log³(2U/H).
+Here sum_{h≥1} min(1,(hH/v)²)/h² ≪ min(1,H/v); split below/above v/H. For v≤H use integral comparison of log²(2U/v); for v>H integrate log²(2U/v)/v (plus first term). Distinct reduced frequencies are separated by at least 1/(qU²). The continuous large sieve, equivalently the mean-square inequality for separated real exponentials, bounds the integral by (T+O(qU²)) times the squared coefficient norm. Apply first to truncated Fourier series then take the L² limit. The latter follows because only finitely many row functions are combined and their Fourier approximations converge on any finite real interval. The bound is uniform in U, H, location of I, and the bounded fixed weights.
+
+For the moving harmonic cutoff U(X)=floor(sqrt X), X in [T,2T], H≤sqrt T, a fixed cutoff estimate alone does not imply the moving-cutoff estimate. The prefix maximum of increments does: partition [1,U_max] into dyadic blocks and use Cauchy–Schwarz over O(log U) disjoint blocks representing each prefix. Within each level the summed squared envelope is bounded by the full envelope (the coefficient bounds are nonnegative); hence at most log² U loss. Moreover |U(X+H)−U(X)|≤1, so the new row contributes O(1) if g is bounded. Thus the moving-cutoff increment RMS squared on [T,2T] is O(H log³(2U/H) log²(2U)), U≈sqrt T. At H≈C sqrt U (fixed C>0), the normalized mean-square is O(sqrt U log⁵ U), instead of O(U log² U) for the original prefix sums. This controls short shifts in root mean square (not the maximum at all starting points). Hardy still needs rare large values controlled.
+
+Archive connections: [paired Fourier screening](https://github.com/eliottcassidy2000/math/blob/a204b5da02f9918beb40424a559392ccd2b9c43b/07-reflections/the-fourier-pair-resonance-kernel-is-exact-11-over-7203-and-the-screening-is-the-rest-opus-S151.md), where exact coincident frequencies are separated before estimating their tail; [named shell pairing](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/05-knowledge/results/named_shell_hall_pairing_gauss_20261208.md), where shifts keep names of boundary contacts; [first-return localization](https://github.com/eliottcassidy2000/math/blob/ea527990b8322a229b4172e00a4cfc023ce7ab9f/01-canon/theorems/THM-1770-the-localisation-lemma-as-first-return-renewal-and-the-pair-only-closure.md), where preserving a marked interval before taking a global average is essential.

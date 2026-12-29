@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **839 = kind-pasteur:2026-03-22:S20bv**, completed **1241/5432**.
+The audit recovery is complete. Current next index **842 = kind-pasteur:2026-03-22:S20by**, completed **1244/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1671,3 +1671,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1239 | 836 | kind-pasteur:2026-03-22:S20bs | [The one-return Hamilton tilings carry a Gaussian-binomial inversion law](../tournament-structure/nemenyi-transfer-1239-s20bs.md) — b338e04636c1e3f89ee44413bebae475bc4c8dc8 |
 | 1240 | 837 | kind-pasteur:2026-03-22:S20bt | [A marked partial path has an exact signed fixed-tiling count](../tournament-structure/nemenyi-transfer-1240-s20bt.md) — 7da02eecccb167be9f33994d62cadd73d4fad72b |
 | 1241 | 838 | kind-pasteur:2026-03-22:S20bu | [Exact flip-edge orbit count and sharp asymptotic for simple metagraph edges](../tournament-structure/nemenyi-transfer-1241-s20bu.md) — 47838063496e2d4df644c93e44cbe537b15f64f8 |
+| 1242 | 839 | kind-pasteur:2026-03-22:S20bv | [Metagraph loops have an exact endpoint-exchange Burnside formula](../tournament-structure/nemenyi-transfer-1242-s20bv.md) — 8adde3596e5d1022030d3a21387ff6cbc891ad72 |
+| 1243 | 840 | kind-pasteur:2026-03-22:S20bw | [Score-neutral and isomorphism-neutral arc flips are exponentially separated](../tournament-structure/nemenyi-transfer-1243-s20bw.md) — 3caab92aede90ab75bb8f53baffed33157c35062 |
+| 1244 | 841 | kind-pasteur:2026-03-22:S20bx | [The first simple-metagraph edge correction comes from twins, not score neutrality](../tournament-structure/nemenyi-transfer-1244-s20bx.md) — 516c3fb32c8470710f945019eaadcc7c9de062d8 |

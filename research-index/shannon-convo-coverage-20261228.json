@@ -1175,9 +1175,20 @@
       "path": "chan-pak/shannon-convo-097-prime-height-rigidity-and-63-64-obstruction.md",
       "finding": "Every H=p,p^2,p^3 for prime p>=5 rigid, H63 rigid via complete census, explicit strong H343 with OCF 99+36 packing. Literal C63 automorphism action impossible; 49,63,343 witnessed.",
       "status": "proved symmetry theorem and finite atom witnesses; review requested"
+    },
+    {
+      "chunk": 4,
+      "range": [
+        930,
+        1177
+      ],
+      "commit": "a08e82baf7a8a619a3083825832d47e102ec1a8e",
+      "path": "abstract-structures/shannon-convo-004-eight-state-nilpotent-clock-and-24-phase-obstruction.md",
+      "finding": "Sharp 8-dimensional marked exterior triple, 11 minimal faithful permutation /24 transitive clock, metric 3-position preference iff b/a<2sqrt2/3 absent same-family guard.",
+      "status": "proved algebraic and metric theorem; no developmental interpretation implied"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 4
+  "next_chunk": 88
 }

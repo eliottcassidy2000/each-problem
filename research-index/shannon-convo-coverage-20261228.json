@@ -1061,7 +1061,8 @@
       "commit": "68f512910a1eba9ba7947936e239e8c8757da357",
       "path": "riemann-hypothesis/shannon-convo-015-sharp-square-root-relative-read-budget.md",
       "finding": "RH equivalence via translation-invariant square-root checkpoint energy; optimal worst-case deterministic Lipschitz black-box exponent via adversarial tent walks; sharp general power tradeoff.",
-      "status": "full segment read; unconditional exact equivalence, RH positivity open"
+      "status": "full segment read; unconditional exact equivalence, RH positivity open",
+      "reviewed_proven_conjectures": "ba133d4e87ec06cceed61bda9d83aa813b3e3145"
     },
     {
       "chunk": 66,
@@ -1073,9 +1074,20 @@
       "path": "research/shannon-convo-066-pronic-two-sided-composite-shell.md",
       "finding": "Quartic pronic two-flank lift creates a composite midpoint interval of radius asymptotic to (log n)/4; mixed quadratic branch has sharp integer-valued polynomial degree four.",
       "status": "proved scoped construction, Legendre open"
+    },
+    {
+      "chunk": 96,
+      "range": [
+        41686,
+        42156
+      ],
+      "commit": "2facb3eb1031536a8a44b2fa1661bebb3f3a7830",
+      "path": "research/shannon-convo-096-ade-dual-discriminant-collision.md",
+      "finding": "Sharp ADE dual-discriminant collision thresholds at h=12 and h=16, minimum common-rate sizes 35 and 33 respectively; exact finite groups match on 24-site primitive relation but 5-primary linking distinguishes.",
+      "status": "proved scoped theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 96
+  "next_chunk": 65
 }

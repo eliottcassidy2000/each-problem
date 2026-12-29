@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2631,
-  "next_id": "klein:2026-06-30:S53",
+  "next_index": 2632,
+  "next_id": "klein:2026-06-30:S54",
   "completed": [
     {
       "index": 2283,
@@ -5962,6 +5962,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02630-signed-window-covering-cut.md",
           "commit": "486f1ac6ece6c39d8d9830d4556d70e2f08955af",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2631,
+      "id": "klein:2026-06-30:S53",
+      "source": "10d4a82ddd9bf27b3a5cda5a5146b7ed468fd4da",
+      "output": "lonely-runner/erdos-named-02631-klein-s53-dilated-two-outlier-exact.md",
+      "commit": "003a80a03ff341d8950ccdc67eb2e81e05fc8ef3",
+      "proof": "Exact clearance of primitive scaled AP core with two arbitrary outliers, exclusion below covering threshold for all n>=11",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-02631-dilation-fiber-cover.md",
+          "commit": "b881f1e0cabcec04f85b1e7b32f835f2b29cb24a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02631-two-outlier-9-boundary.md",
+          "commit": "1d9386dd232299668563c4d77d4c2fd91d46fa2a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02631-dilated-core-fiber-equivalence.md",
+          "commit": "0f501af64ce9db54a68482ad86d48bfe5fcce0e3",
           "verified": true
         }
       ]

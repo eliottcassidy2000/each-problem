@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2661,
-  "next_id": "mac-mini:2026-06-30:S56",
+  "next_index": 2662,
+  "next_id": "mac-mini:2026-06-30:S57",
   "completed": [
     {
       "index": 2283,
@@ -6808,6 +6808,34 @@
           "repo": "translations",
           "path": "research/erdos-02660-runner-slope-exchange-to-gcd-shield.md",
           "commit": "37f773f1e30078643cda7ae7ea25dc9ad7be01c2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2661,
+      "id": "mac-mini:2026-06-30:S56",
+      "source": "249105d7c8082cc928552ef7fe3aa1c8718a9d9e",
+      "output": "lonely-runner/erdos-named-02661-mac-mini-s56-shielded-choice-logarithmic-capacity.md",
+      "commit": "480b8085fba1650e1b80f83b733ec646fe3f3537",
+      "proof": "Independent gcd-shielded substitution menu product O(log n), sharp order; simultaneous arbitrary multipliers preserved by odd inverse probes, rank <=(1+o(1)) log2 log n.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02661-disjoint-prime-menu-capacity.md",
+          "commit": "a53ff066d15b38bd0603ad7d4660152eedd38789",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02661-75-285-23175-shielded-menus.md",
+          "commit": "9e7e314c45e7a7f50614fc3b723e401e29a01c5f",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02661-local-shields-to-prime-bank-capacity.md",
+          "commit": "f406b07a2aef8425a81cf4b723abfffb60622127",
           "verified": true
         }
       ]

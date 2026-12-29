@@ -1489,6 +1489,22 @@
         "weighted Paley spoke determinantal root law"
       ],
       "spoke_proof": "https://github.com/eliottcassidy2000/each-problem/commit/619704119878a1eaad972fd2ae222ddfca3faa45"
+    },
+    {
+      "chunk": 35,
+      "lines": [
+        14001,
+        14400
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/07fa5ab97330c1ceb431c81b37a3795a640c1e01",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/41b70024000134433c5dee4b894343f8e9bd245d",
+      "topics": [
+        "two-rail inverse Laplacian correction and robustness",
+        "Paley 7 Fano cycles and 189 count",
+        "7–21–63 Zsigmondy hidden precision",
+        "Hamilton directed mixed contraction",
+        "permanent determinant parity"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

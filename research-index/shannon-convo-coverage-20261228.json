@@ -1747,9 +1747,20 @@
       "path": "research/shannon/C022-weighted-cut-reconstruction-girth-code-20261229.md",
       "finding": "Weighted cut-bank exact girth distance; spanning tree/matching/full bank budgets; sparse 3log n observer.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 10,
+      "range": [
+        3032,
+        3470
+      ],
+      "commit": "a1bc05219ee793ee92efade17dd63d94c206e27a",
+      "path": "research/shannon/C010-prime-248-gap-run-sharp-cutoff-20261229.md",
+      "finding": "Sharp seven-gap maximum for {2,4,8} prime runs, actual witness and full wheel classification.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 10
+  "next_chunk": 47
 }

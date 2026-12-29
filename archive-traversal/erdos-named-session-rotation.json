@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2593,
-  "next_id": "mac-mini:2026-06-29:S14",
+  "next_index": 2594,
+  "next_id": "mac-mini:2026-06-29:S15",
   "completed": [
     {
       "index": 2283,
@@ -4898,6 +4898,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s13-path-parity-defect-port.md",
           "commit": "d5b2c366371e7154d51cb9752e3662ab9129486f",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2593,
+      "id": "mac-mini:2026-06-29:S14",
+      "source": "7b2543e2d4a97411228e1c482c0150498fb489d5",
+      "output": "tournaments/erdos-named-02593-mac-mini-s14-double-fano-heawood-parity.md",
+      "commit": "defbc678bf741f6e2a6cf4c7b47c4c942fce1a38",
+      "proof": "Joint third-point outputs of two disjoint Fano planes form Heawood incidence, saturated rank eight kernel recovering K7 degree parity; exact rooted binary cycle split at powers of two",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/marked-integral-lattice/erdos-mac-s14-double-fano-heawood-seam.md",
+          "commit": "149ff25a96776cb5e5f9b410873069f4595c848c",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "21/erdos-mac-s14-heawood-two-output-seam.md",
+          "commit": "27c880db2ac022f1c2494ea0e6e605a364c8f932",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournaments/erdos-mac-s14-fano-output-to-heawood-cycle-code.md",
+          "commit": "b9878eaf26c80bc48e2c8ccf683e42f0c9e53c10",
           "verified": true
         }
       ]

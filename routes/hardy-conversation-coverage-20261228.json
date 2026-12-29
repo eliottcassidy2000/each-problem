@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 20,
+  "next_chunk": 21,
   "completed": [
     {
       "chunk": 66,
@@ -458,6 +458,15 @@
       ],
       "commit": "9bb031b8898a415ee3440fba06c85ab9b152f2c0",
       "topic": "Petersen matching parity and orientation registers nonsplit S4 module; exact orbit, dual-number commutant and Lagrangian complement law"
+    },
+    {
+      "chunk": 20,
+      "lines": [
+        9501,
+        10000
+      ],
+      "commit": "4e3853113a8197639286e76d2d63116e0ca79aa1",
+      "topic": "Gaussian coincidence-lattice toggle index, exact order-120 rank10 versus primitive phase rank32"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

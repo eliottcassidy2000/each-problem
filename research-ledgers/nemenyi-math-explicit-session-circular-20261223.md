@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **617 = opus:2026-03-17:S91**, completed **1019/5432**.
+The audit recovery is complete. Current next index **620 = opus:2026-03-17:S91d**, completed **1022/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1449,3 +1449,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1017 | 614 | kind-pasteur:2026-03-17:S116n33 | [Exactly two finite Euler stocks reproduce a negative odd Riemann zeta value](../research/nemenyi-finite-euler-shadow-negative-odd-exact-classification.md) — b84321a195145ebe640bc2096d77185f545ad61d |
 | 1018 | 615 | opus:2026-03-17:S74 | [Exact k-nacci trace-to-sequence ratio, approaching two](../research/nemenyi-nacci-trace-to-sequence-exact-limit.md) — b9fe443efc61c8fe538435e1ca42c09dd9a4f9b5 |
 | 1019 | 616 | opus:2026-03-17:S74b | [Triangle proxy versus Hamilton count: exact all-order equality scope](../research/nemenyi-ocf-triangle-proxy-exact-scope.md) — faed7e32b596485b499ceccd31d72d1fb4110dbf |
+| 1020 | 617 | opus:2026-03-17:S91 | [Graded signed Burnside beyond the odd partition filter](../tournaments/nemenyi-s91-graded-burnside-transposition-correction-20261229.md) — cb568e1908f17ca4b366d038234a174e6fc2bea7 |
+| 1021 | 618 | opus:2026-03-17:S91a | [Actual spectral denominator and CRT nonfactorization](../tournaments/nemenyi-s91a-adelic-crt-spectral-obstruction-20261229.md) — e816f898ec9a0f29d24f2f1391bf37e8925347e9 |
+| 1022 | 619 | opus:2026-03-17:S91c | [Actual rapidity lattice jumps from rank three to five](../tournaments/nemenyi-s91c-cayley-prime-rank-actual-spectrum-20261229.md) — 5a7e3e700ddc8ba0ff576f626d27bbd6fa5ffdff |

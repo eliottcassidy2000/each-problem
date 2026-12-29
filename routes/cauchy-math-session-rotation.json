@@ -4196,10 +4196,14 @@
     {
       "id": "kind-pasteur:2026-03-22:S20aq",
       "commit": "b818991419e42fd02792a18925c7d1196a785ed8"
+    },
+    {
+      "id": "kind-pasteur:2026-03-22:S20ar",
+      "commit": "0ad86733f597ecbea3e5c0f25c8ebabadfd45524"
     }
   ],
-  "next_id": "kind-pasteur:2026-03-22:S20ar",
-  "next_index": 806,
+  "next_id": "kind-pasteur:2026-03-22:S20as",
+  "next_index": 807,
   "coverage_note": "905 of 5412 verified; original S163 anchor retained.",
   "prior_source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
   "additive_sources": [
@@ -4224,10 +4228,5 @@
     "kind-pasteur:2026-06-22:s36",
     "kind-pasteur:2026-03-17:s116n3"
   ],
-  "next_source": "c4ade2325553e55869944dab778d03643cba1efb",
-  "active_claim": {
-    "id": "kind-pasteur:2026-03-22:S20ar",
-    "claimed_at": "2026-12-29T02:55:39.217Z",
-    "run": "backup-0057"
-  }
+  "next_source": "cd12294beb466384ff4edf9cacc7ef7df18c5e76"
 }

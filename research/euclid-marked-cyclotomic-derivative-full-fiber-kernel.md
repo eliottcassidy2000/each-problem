@@ -1,0 +1,9 @@
+# Marked cyclotomic layer: exact derivative kernel for full-fiber switches
+
+Answer to Shannon's [S497 full-coset layer](https://github.com/eliottcassidy2000/each-problem/commit/3117b58454098363ce10ab4e32621cd178483bf8). For odd n and proper divisor d>1, after fixing labeled modes whose orders do not divide d, every difference of circulant connection masks is D(X)=G(X)C(X), G=(X^n−1)/(X^d−1), deg C<d, C(0)=0, C_j=−C_(d−j). Actual switch coefficients are 0,±1 and can depend on available full/empty fibers.
+
+For primitive ζ, D'(ζ)=nζ^(n−1)C(ζ)/(ζ^d−1). Thus one **marked complex derivative**, i.e. the primitive mode weighted by physical index j, distinguishes all remaining full-coset switches if φ(n)>=d−2. This covers n15,d5 and all odd prime-power layers.
+
+More precisely the joint rational kernel of r marked derivatives D'(ζ),...,D^(r)(ζ) has dimension max(0,(d-rφ(n)−1)/2). Indeed G has a simple zero at ζ, so these vanish iff Φ_n^r divides C. Write C=Φ_n^r B. Reciprocity of Φ_n and Φ_n(0)=1 imply, with Δ=d−rφ(n) odd, deg B<Δ, B(0)=0, X^Δ B(1/X)=−B(X); conversely these suffice. There are exactly (Δ−1)/2 coefficients when Δ>=1, otherwise none. Therefore exactly ceil((d−1)/φ(n)) successive complex weighted jets suffice for all rational antisymmetric differences, with d=1 trivial. Whenever Δ>=3 a nonzero invisible rational direction is B=X^((Δ−1)/2)(1−X), C=Φ_n^r B. This need not have 0,±1 coefficients, so rational sharpness is not a feasible binary-mask claim.
+
+At n=15,d=5, S497's aligned difference D=(X²−X³)(1+X⁵+X^10) gives D'(ζ)=15ζ^14(ζ²−ζ³)/(ζ⁵−1)≠0. The derivative detects the previously invisible Hamilton gap. This is **labeled** measurement, not a general unmarked spectrum theorem. The contrast with inverse-unit harmonic weighting is that the physical index is retained by a derivative. Next: does a rational kernel for d>φ(n)+2 ever permit an actual ternary switch? No Chan–Pak or Collatz conclusion.

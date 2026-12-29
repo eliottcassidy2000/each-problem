@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2618,
-  "next_id": "klein:2026-06-30:S40",
+  "next_index": 2619,
+  "next_id": "klein:2026-06-30:S41",
   "completed": [
     {
       "index": 2283,
@@ -5598,6 +5598,34 @@
           "repo": "translations",
           "path": "research/erdos-02617-radius-one-band-divisor-certificate.md",
           "commit": "348cb13e2cfcf630abcd95c0b4aa34c5a5e9287c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2618,
+      "id": "klein:2026-06-30:S40",
+      "source": "795fd851da08acb156b2f442b07cd959f4a930e5",
+      "output": "lonely-runner/erdos-named-02618-klein-s40-dense-core-all-height-binding-aperture.md",
+      "commit": "6a334aa8674f5fd7746a679fb783f18653d3b929",
+      "proof": "Complete dense-core all-height M formula, exact unique maximizing pair for multiple W>b and full Farey aperture above 1/(b+1).",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02618-farey-core-outlier-aperture.md",
+          "commit": "af704539861559eab24fbc17e4e06a9b9fbd0ba6",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02618-phi6-two-maximizers.md",
+          "commit": "b8d9783133fd2cc990ba0f2167747048a33e9fa2",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02618-dense-core-farey-window-intersection.md",
+          "commit": "20f28cddc5ab54b721a5647f043928ed700e98af",
           "verified": true
         }
       ]

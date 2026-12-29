@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **896 = opus:2026-03-22:S166**, completed **1298/5432**.
+The audit recovery is complete. Current next index **899 = opus:2026-03-22:S169**, completed **1301/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1731,3 +1731,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1296 | 893 | opus:2026-03-22:S163 | [The score-sort compressor loses half the arcs asymptotically](../tournament-metagraph/nemenyi-transfer-1296-s163.md) — 9b5f1c84faf283233cac49ed6b9ab0950154a645 |
 | 1297 | 894 | opus:2026-03-22:S164 | [Exact reflection-shell polynomial of the binary staircase](../tournament-metagraph/nemenyi-transfer-1297-s164.md) — 112047fd378e6fe0bd7834f8dbf5ebffef5a7c7a |
 | 1298 | 895 | opus:2026-03-22:S165 | [Odd-order blue skeleton is bipartite by fixed-triangle parity](../tournament-metagraph/nemenyi-transfer-1298-s165.md) — 29ea278a976fba641601031cc512eb84bd2c110b |
+| 1299 | 896 | opus:2026-03-22:S166 | [Neutral marked flip orbit fixed points are exactly twins](../tournament-metagraph/nemenyi-transfer-1299-s166.md) — 923cba4d8a9c0506e700a696a626d8248c8f1bf4 |
+| 1300 | 897 | opus:2026-03-22:S167 | [Exact quotient relaxation gap and a quadratic mixing obstruction](../tournament-metagraph/nemenyi-transfer-1300-s167.md) — 69a66b92da604e8aaafa1fed8aeb9b0715186dbf |
+| 1301 | 898 | opus:2026-03-22:S168 | [Exact reversal radius for a Copeland winner](../tournament-metagraph/nemenyi-transfer-1301-s168.md) — e4aaddc7ae8d81918090a8c54c3bcdfc166f0c79 |

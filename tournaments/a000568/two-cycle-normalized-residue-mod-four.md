@@ -1,0 +1,10 @@
+# The even two-cycle sector modulo four after normalization
+
+Let n=2m, and E_2(n) be the two-cycle sector in [the even A000568 formula](https://github.com/eliottcassidy2000/each-problem/commit/0fe6b3a04611991d354b2968aec41c42742eeb69). Then
+`E_2(n)/(2^(m−1) phi(n)) = (3+2m²) product_(p odd|n)(p+2) + 2[3 exactly divides n] (mod 4)`.
+
+In the source's odd-pair average U(m), expand the reciprocal product at each k=0,...,m−1 as -sum_(r,s≥0)(−2)^r 2^s k^r(m−k)^s. Degrees 0 and 1 average to −3. Degree 2 averages to −4 times the average of 3k²−3mk+m², namely −2m²−2. At degree 3 the only averaging denominator with valuation 2 comes from the falling cubic; the sum of leading cubic coefficients is 32, so this term vanishes modulo 4 too. All remaining degrees d≥4 vanish mod 4 by the coefficientwise lower bound d−floor(log₂(d+1)). Hence U(m)≡3+2m² coefficientwise.
+
+The primitive term divided by phi(n) replaces each coefficient u_i m^i by that coefficient times product_(p odd|n) (1−p^(−3−i))/(1−p^(−1)). For i=0 each ratio is p+2 mod 4; for i=2 it is odd. The primitive term is therefore congruent to (3+2m²) product_(p odd|n)(p+2). For odd gcd stratum d>1, the valuation after normalization is d−1 minus the sum of v₂(p−1) over fully removed odd prime powers p^a. This is ≥2 for d≥5: a single p≥5 contributes at most p−3, a lone p=3 contributes 1, and for at least two primes the sum of p−2 is at most their product minus 3. At d=3 the valuation is 1 exactly when 3∥n, and otherwise 2. This gives the solitary extra bit. Verified by direct modular summation for all 500 even n≤1000. Higher-cycle collisions in the total are not determined.
+
+Three parallels: [marked Burnside corrections](https://github.com/eliottcassidy2000/math/commit/dfb505cabe765938246a666a5ac93adfbb976183), [signed clock blocks](https://github.com/eliottcassidy2000/math/blob/e4f525b06f56a2c90d7f681918ace1e81e349663/05-knowledge/results/hardy_signed_100_frobenius_clocks_all_23_89_digits_20261212.md), and [the separate zero-mode register](https://github.com/eliottcassidy2000/math/commit/ef15f82a6575f8c2ad51d8022699ca2365f4b06c).

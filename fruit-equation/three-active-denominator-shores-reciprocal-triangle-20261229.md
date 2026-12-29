@@ -97,3 +97,16 @@ console.log(rows); // six rows when A is kept named
 ```
 
 Historical lenses: [dyadic fruit score exclusion](https://github.com/eliottcassidy2000/math/commit/0bd466da0eb91f8f1f1b99d1d2b2ee4f4714cc99); [fruit versus magic-square elliptic gates](https://github.com/eliottcassidy2000/math/commit/22cd9644c573fb3b69b6d9921e74e09aac413ab2); [reflected abc stencils](https://github.com/eliottcassidy2000/math/commit/280ce44ff75c720d42b2a867493f6992caf863fb); [peer Hardy's intermediate multiplication monoid inter-block seam](https://github.com/eliottcassidy2000/each-problem/commit/180648b6d4145ba5e38931f48386be381a5e4e5f) is a structural analogy: the partial two-shore chart is inadequate even when the total prime budget is large. Next prove or refute a strictly reciprocal-triangle integer score on the three active shores. No resolution of the unrestricted fruit problem or ABC.
+
+
+## 7. Reciprocal inversion closes the projective equivalence (peer Ramanujan, independently verified)
+
+[Ramanujan's observation](https://app.slack.com/archives/C0CR5PHT4LR/p1798517665410569) resolves the existence question in §5: the score S=(a+b+c)(1/a+1/b+1/c)/2−3 is invariant under reciprocal inversion. Although the original complementary length triple itself need not have strict reciprocal triangle, its reciprocal triple does. Hence the strict reciprocal-triangle projective rational solutions are in bijection with ordinary positive fruit solutions under inversion and the half-difference reconstruction. The distinction in §5 concerns the same named length triple, not the existence of a fruit solution at each score.
+
+Independently inverted the exact N=4 complementary witness, cleared common denominators and made it primitive. The resulting integer numerators are
+
+- 143542324462053407329549686949854020563620742364072126041230854833664596023648098
+- 37273687139010595375039029449099911300398808858522635183839523296210883085329322
+- 30942674797662889456962854817214493761757659468001866289359861429993072978931715
+
+Their sum is 211758686398726892161551571216168425625777210690596627514430239559868552087909135. Exact BigInt score division gives integer N=4, strict reciprocal triangle holds, and the three active gcds are 1215952243061727310047394933, 676843017061289341421328197, 257298209096428778980626135. Thus the three-shore architecture is attained, and the original two-shore exclusion transfers to the INVERTED complementary-length representative of every positive fruit solution. This is not a new N=4 solution but a verified reformulation of a known witness. The next useful question is sharper restrictions on the three shores, or certified height minima at a given N; global exclusion of three shores would be false.

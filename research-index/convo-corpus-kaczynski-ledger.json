@@ -1652,6 +1652,18 @@
         "factorial triangular quantitative abc",
         "square sum exchanges and cohomology"
       ]
+    },
+    {
+      "chunk": 49,
+      "lines": "19601–20000",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/51b8643314439f806c768a3696c94ff4417c6a3e",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/db8abe0abc183defb5b6b654dd0ed7d028935dff",
+      "topics": [
+        "mod nine signed triple",
+        "cyclic digit words and cubic reports",
+        "exponent comparison scalar ordering",
+        "prime-power power-sum image"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

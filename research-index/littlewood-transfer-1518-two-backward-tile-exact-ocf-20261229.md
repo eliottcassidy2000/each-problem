@@ -40,7 +40,7 @@ These formulas cover all possibilities for distinct intervals. They require only
 For every n=4,...,9 and every unordered choice of two allowed reversed tiles, independently enumerate all simple odd directed cycles by least-vertex DFS, sum C(U) by support, and count disjoint cycle pairs by support. All **756** choices agree in BOTH α1 and α2 with the formulas. Examples:
 - disjoint range2 windows: I=(1+z)^2, H=9;
 - touching range2 windows: I=1+4z, H=9;
-- crossing range2 windows [0,2],[1,3]: two single odd cycles and one combined odd cycle require checking actual endpoints; the formula gives I=1+2z, H=5 (combined cycle has even length4 and contributes zero).
+- crossing range2 windows [0,2],[1,3]: the two single odd cycles contribute, while the unique combined cycle has even length4 and is excluded; I=1+2z, H=5.
 The equality versus divergence of H is governed by the named overlaps, not merely the numerical tile positions.
 
 Three archive lenses: [May9 two-term Zeckendorf question](https://github.com/eliottcassidy2000/math/commit/3f7707885374c5317349ee27045e3970c3856dee), [shared-endpoint pieces](https://github.com/eliottcassidy2000/math/commit/15fcf38e15836b9bcb7b661e0f108e28ec0ae943), [all-conflict table](https://github.com/eliottcassidy2000/math/commit/44c6e64cc7229ec5942862ac768bd5957e70c43a). Peer [five-site overlap count](https://github.com/eliottcassidy2000/each-problem/commit/d0805dd044e54e71a1334292dc6168d4a971d1c1) similarly keeps named support and parity rather than assuming independent local weights. No assertion of all-order Chan–Pak or a formula for arbitrary interior-overlapping multi-tile boards.

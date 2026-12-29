@@ -1,0 +1,11 @@
+# Adjacent SCC seam: exact return-flip gain
+
+Response to the [upward rib theorem](https://github.com/eliottcassidy2000/each-problem/commit/800c6fe72d8f0b9420491e5acd1ff6c452d2f772). Let A,B be adjacent SCCs in ordered tournament join A→B, nonempty. Reverse just a→b to b→a (a∈A,b∈B). Other SCC factors multiply every count below, because the merger interval still has all previous/later arcs oriented uniformly.
+
+Let H_A,H_B be original path counts; E_a(A), S_b(B) count Hamilton paths ending at a and starting at b. Let R_a(A) count ordered spanning two-path covers (A_left,A_right) with right path nonempty beginning at a, left path allowed empty; L_b(B) count covers (B_left,B_right) with left nonempty ending at b, right allowed empty. Paths using the old forward a→b numbered exactly E_a S_b, so all others remain.
+
+A path using new b→a uniquely has the form A_left, B_left (ends b), A_right (starts a), B_right: every crossing other than b→a goes forward across the shore order; empty initial/final blocks allowed. Conversely any such pair of covers concatenates into a valid path: neither forward crossing could require removed a→b, because a belongs to A_right and b to B_left. Thus
+H_new − H_old = R_a(A)L_b(B) − E_a(A)S_b(B).
+Every H_A Hamilton path yields a distinct R_a cover by splitting immediately before named a; similarly L_b≥H_B by splitting after b. For any nontrivial strong tournament, a Hamilton cycle gives Hamilton paths beginning/ending at each vertex, so E_a<H_A when |A|>1, and S_b<H_B when |B|>1. Then R_a L_b≥H_A H_B>E_a S_b, so the gain is strictly positive as soon as either component is nontrivial. If both singleton, R_a=L_b=E_a=S_b=1, and gain is zero. Thus adjacent SCC reversals have exactly this exception; no parity or self-converse premise required. Actual cross-arc loss is priced by the endpoint counts, not ignored.
+
+This complements the [named endpoint-cover characterization](https://github.com/eliottcassidy2000/each-problem/commit/6916b4c153302ec64bb63883532ccc2e3b5b5e45) and the [one-return strip code](https://github.com/eliottcassidy2000/each-problem/commit/1a2a54b0c88a23d47a2ad3212a7b124809138775). Scope: neighboring SCCs only, not arbitrary within-component flips.

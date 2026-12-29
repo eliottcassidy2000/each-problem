@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2647,
-  "next_id": "mac-mini:2026-06-30:S42",
+  "next_index": 2648,
+  "next_id": "mac-mini:2026-06-30:S43",
   "completed": [
     {
       "index": 2283,
@@ -6416,6 +6416,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02646-digit-address-variance-to-fourier-gap.md",
           "commit": "5bb5f99c216322a9a6230ec376887c5bb70396db",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2647,
+      "id": "mac-mini:2026-06-30:S42",
+      "source": "7a2f3d43ff0ddf86b826b75b47710d9fe3269a92",
+      "output": "lonely-runner/erdos-named-02647-mac-mini-s42-lower-nonunit-skip-all-heights.md",
+      "commit": "3b814da7b5baa05d8099119f177f83b15f1b360c",
+      "proof": "Every lower-half nonunit skip at every LCM multiple beats greedy except (4,2,1),(6,2,3); completes minimal-LCM skip comparison with prior upper-half/unit branches; 109750 exact interval checks.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/residue-tree-precision/erdos-02647-physical-inverse-row-interval.md",
+          "commit": "211a6de032efaf4a9baf6d15b5314572d14c94b8",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02647-single-skip-exceptions.md",
+          "commit": "ce47def676397c47aae99c6373e27ba1d0fa885e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02647-skip-to-scaled-phase-window.md",
+          "commit": "8d70fc7cce40d11339b3ced9a3686330b8c31095",
           "verified": true
         }
       ]

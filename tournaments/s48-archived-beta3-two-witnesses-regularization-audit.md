@@ -45,3 +45,14 @@ for(let [trial,A,bits] of [...A8,A9]){
 }
 ```
 The recovered four masks match the archived scores and trial positions. All five matrices can further be checked in every characteristic by the same signed unit pivots.
+
+## Additional independent regular-convention finite sample
+A deterministic sample of 12,000 eight-site tournaments (MT19937 seed 440386, lexicographic Bernoulli arc order) using the actual regular-path boundary over F2 gave β3 histogram {0:9938, 1:2062}; no β3≥2. This is not an exhaustive census and does not prove the bound. In particular it is a different question from the archived distinct-path sample.
+```js
+function MT(seed){let a=new Uint32Array(624);a[0]=seed>>>0;for(let i=1;i<624;i++)a[i]=(Math.imul(1812433253,(a[i-1]^(a[i-1]>>>30)))+i)>>>0;let j=624;function next(){if(j>=624){for(let i=0;i<624;i++){let y=(a[i]&0x80000000)|(a[(i+1)%624]&0x7fffffff);a[i]=(a[(i+397)%624]^(y>>>1)^((y&1)?0x9908b0df:0))>>>0}j=0}let y=a[j++];y^=y>>>11;y^=(y<<7)&0x9d2c5680;y^=(y<<15)&0xefc60000;y^=y>>>18;return y>>>0}return()=>((next()>>>5)*67108864+(next()>>>6))/9007199254740992}
+function beta(A,distinct){let n=A.length,adj=A.map(r=>Array.from({length:n},(_,i)=>i).filter(i=>r>>i&1));function run(k){let B=new Map,F=new Map,R=new Map,ps=0;function ins(x,B){while(x){let q=x&-x,v=B.get(q);if(v===undefined){B.set(q,x);return}x^=v}}function rec(p,mask){if(p.length===k+1){ps++;let x=0n,y=0n;for(let i=0;i<p.length;i++){let f=p.filter((_,j)=>i!==j);if(f.some((v,j)=>j&&v===f[j-1]))continue;let q=f.reduce((a,v)=>16*a+v,1),r=R.get(q);if(r===undefined){r=1n<<BigInt(R.size);R.set(q,r)}x^=r;if(f.some((v,j)=>j&&!(A[f[j-1]]>>v&1)))y^=r}ins(x,B);if(k===4)ins(y,F);return}for(let v of adj[p.at(-1)])if(!distinct||!(mask>>v&1))rec([...p,v],mask|1<<v)}for(let i=0;i<n;i++)rec([i],1<<i);return[ps,B.size,F.size]}let a=run(3),b=run(4);return a[0]-a[1]-b[1]+b[2]}
+let rng=MT(440386),dist={};for(let k=0;k<12000;k++){
+ let A=Array(8).fill(0);for(let i=0;i<8;i++)for(let j=i+1;j<8;j++)if(rng()<.5)A[i]|=1<<j;else A[j]|=1<<i;
+ let b=beta(A,false);dist[b]=(dist[b]||0)+1;
+}if(dist[0]!==9938||dist[1]!==2062)throw Error("sampling replay");
+```

@@ -1,48 +1,51 @@
 # Five-step affine reductions and a rational pressure improvement
 
-Use the maximal-endpoint pressure https://github.com/eliottcassidy2000/each-problem/commit/bc9c85534e0a536843dec04065f0fa8c55980854 and Shannon's universal-overlap language https://github.com/eliottcassidy2000/each-problem/commit/3ff25d69d407dff922635d0c722445fab9863321. Also retain the three Riemann four-step bans (Slack 1798524846.683949).
+Use the maximal-endpoint pressure https://github.com/eliottcassidy2000/each-problem/commit/bc9c85534e0a536843dec04065f0fa8c55980854 and Shannon's universal-overlap language https://github.com/eliottcassidy2000/each-problem/commit/3ff25d69d407dff922635d0c722445fab9863321. Retain the five corrected forward four-step bans (Slack 1798524884.481939), which supersede an earlier forward-order interpretation.
 
 Two further legal reductions, with arbitrary positive a,d and simultaneous sign reversal:
 ```
 (a,1,1,2,d; +--+-) -> (a,2,1,1,d; ++---)
 (a,2,1,1,d; +-++-) -> (a,1,1,2,d; +++--)
 ```
-Affine numerator constants are respectively 81−49·2^a and 81+17·2^a on both sides; total K=a+d+4, signs at the two ends preserved, switches 3→1. Direct expansion of the five-stage expression proves equality, and the total congruence makes all intermediate states integral and odd (by the next parity condition), all outputs units and positive on legal positive input. These patterns are admitted by the earlier language: neither contains any previous forbidden relative-letter string (including the three extra four-stage rules).
+Affine numerator constants are respectively 81−49·2^a and 81+17·2^a on both sides; total K=a+d+4, signs at the two ends preserved, switches 3→1. Direct expansion of the five-stage expression proves equality, and the total congruence makes all intermediate states integral and odd (by the next parity condition), all outputs units and positive on legal positive input. These patterns are admitted by the earlier language: neither contains any previous forbidden relative-letter string (including the corrected four-stage rules).
 
-Use relative alphabet N1,...,N5 and S1,...,S5 for stays and switches, with 5 denoting all gaps >=5. Let S denote any switch, S>=2 all except S1. The complete forbidden pattern bank here is
+Use relative alphabet N1,...,N6 and S1,...,S6 for stays and switches, with 6 denoting gaps >=6. Let S denote any switch, N any stay, S>=2 all except S1. The complete forbidden pattern bank here is
 ```
 S3 S
 S2 S S
 S1 (S>=2) S
-N2 S2 S
-N4 S1 S
+S1 N5 S
 S3 N3 S
+S5 N2 S
+S2 S2 N
+S1 S4 N
 S1 N1 S2 S
 S2 S1 N1 S
 ```
-Make the prefix automaton storing the longest current suffix that is a proper prefix of a banned string. Reject if appending a letter completes ANY banned suffix. It has 21 reachable states with order and exact transition lists below. Every maximum-weight endpoint history at positive tilt avoids this bank. Per prior proof, Hölder over at most 3^r targets and at most two valid lifts per history bounds P(t)<=(1−1/θ)log3+logρ(M)/θ. Weight per relative letter = q^k u^[switch], q=2^−θ,u=e^−θt; k5 weight summed over the geometric tail. Here is the complete automaton in compact data form:
+Make the prefix automaton storing the longest current suffix that is a proper prefix of a banned string. Reject if appending a letter completes ANY banned suffix. It has 22 reachable states with order and exact transition lists below, including two dead states (no accepted outgoing transitions). Every maximum-weight endpoint history at positive tilt avoids this bank. Per prior proof, Hölder over at most 3^r targets and at most two valid lifts per history bounds P(t)<=(1−1/θ)log3+logρ(M)/θ. Weight per relative letter = q^k u^[switch], q=2^−θ,u=e^−θt; k6 weight summed over the geometric tail. Here is the complete automaton in compact data form:
 ```json
 {
   "states": [
     "",
-    "N2",
-    "N4",
     "S1",
     "S2",
     "S3",
-    "N2,S2",
-    "N4,S1",
+    "S5",
     "S1,N1",
+    "S1,N5",
     "S1,S2",
     "S1,S3",
     "S1,S4",
     "S1,S5",
+    "S1,S6",
     "S2,S1",
     "S2,S2",
     "S2,S3",
     "S2,S4",
     "S2,S5",
+    "S2,S6",
     "S3,N3",
+    "S5,N2",
     "S1,N1,S2",
     "S2,S1,N1"
   ],
@@ -54,7 +57,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -62,23 +65,27 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
         0
       ],
       [
+        "N6",
+        0
+      ],
+      [
         "S1",
-        3
+        1
       ],
       [
         "S2",
-        4
+        2
       ],
       [
         "S3",
-        5
+        3
       ],
       [
         "S4",
@@ -86,17 +93,21 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "S5",
+        4
+      ],
+      [
+        "S6",
         0
       ]
     ],
     [
       [
         "N1",
-        0
+        5
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -104,115 +115,39 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
-      ],
-      [
-        "N5",
         0
       ],
       [
-        "S1",
-        3
-      ],
-      [
-        "S2",
+        "N5",
         6
       ],
       [
-        "S3",
-        5
-      ],
-      [
-        "S4",
-        0
-      ],
-      [
-        "S5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
-        0
-      ],
-      [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
+        "N6",
         0
       ],
       [
         "S1",
+        1
+      ],
+      [
+        "S2",
         7
       ],
       [
-        "S2",
-        4
-      ],
-      [
         "S3",
-        5
-      ],
-      [
-        "S4",
-        0
-      ],
-      [
-        "S5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
         8
       ],
       [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
-        0
-      ],
-      [
-        "S1",
-        3
-      ],
-      [
-        "S2",
+        "S4",
         9
       ],
       [
-        "S3",
+        "S5",
         10
       ],
       [
-        "S4",
+        "S6",
         11
-      ],
-      [
-        "S5",
-        12
       ]
     ],
     [
@@ -222,7 +157,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -230,30 +165,38 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
         0
       ],
       [
+        "N6",
+        0
+      ],
+      [
         "S1",
-        13
+        12
       ],
       [
         "S2",
-        14
+        13
       ],
       [
         "S3",
-        15
+        14
       ],
       [
         "S4",
-        16
+        15
       ],
       [
         "S5",
+        16
+      ],
+      [
+        "S6",
         17
       ]
     ],
@@ -264,7 +207,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -272,10 +215,14 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -286,7 +233,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        19
       ],
       [
         "N3",
@@ -294,67 +241,27 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
         0
-      ]
-    ],
-    [
-      [
-        "N1",
-        8
       ],
       [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
-        0
-      ],
-      [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
+        "N6",
         0
       ],
       [
         "S1",
-        3
+        1
       ],
       [
         "S2",
-        19
+        2
       ],
       [
         "S3",
-        5
+        3
       ],
       [
         "S4",
@@ -362,6 +269,10 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "S5",
+        4
+      ],
+      [
+        "S6",
         0
       ]
     ],
@@ -372,7 +283,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -380,120 +291,38 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
         0
-      ]
-    ],
-    [
+      ],
       [
-        "N1",
+        "N6",
         0
       ],
       [
-        "N2",
+        "S1",
         1
       ],
       [
-        "N3",
-        18
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
-        0
-      ],
-      [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
-        0
-      ],
-      [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
+        "S2",
         20
       ],
       [
-        "N2",
-        1
+        "S3",
+        3
       ],
       [
-        "N3",
+        "S4",
         0
       ],
       [
-        "N4",
-        2
+        "S5",
+        4
       ],
       [
-        "N5",
-        0
-      ]
-    ],
-    [
-      [
-        "N1",
-        0
-      ],
-      [
-        "N2",
-        1
-      ],
-      [
-        "N3",
-        0
-      ],
-      [
-        "N4",
-        2
-      ],
-      [
-        "N5",
+        "S6",
         0
       ]
     ],
@@ -504,7 +333,59 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
       ],
       [
         "N3",
@@ -512,10 +393,41 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        19
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -526,7 +438,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -534,10 +446,67 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        21
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        6
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        18
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -548,7 +517,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -556,10 +525,14 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -570,7 +543,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        19
       ],
       [
         "N3",
@@ -578,10 +551,14 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -592,7 +569,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -600,10 +577,14 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ],
@@ -614,7 +595,7 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N2",
-        1
+        0
       ],
       [
         "N3",
@@ -622,22 +603,104 @@ Make the prefix automaton storing the longest current suffix that is a proper pr
       ],
       [
         "N4",
-        2
+        0
       ],
       [
         "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
+        0
+      ]
+    ],
+    [
+      [
+        "N1",
+        0
+      ],
+      [
+        "N2",
+        0
+      ],
+      [
+        "N3",
+        0
+      ],
+      [
+        "N4",
+        0
+      ],
+      [
+        "N5",
+        0
+      ],
+      [
+        "N6",
         0
       ]
     ]
   ]
 }
 ```
-Rational certificate at θ=36/25, t=16/5: let B=10^9, A=368567305, C=9971743, q<A/B and u<C/B. Upper q certificate A^25·2^36>B^25. Upper u: (C/B) Σ_{j=0}^{40}(576/125)^j/j!>1. Take positive v in the state order above, scaled by 10^12:
+Rational certificate at θ=36/25, t=16/5: let B=10^9, A=368567305, C=9971743, q<A/B and u<C/B. Upper q certificate A^25·2^36>B^25. Upper u: (C/B) Σ_{j=0}^{40}(576/125)^j/j!>1. Take positive v in the state order above, scaled by 10^12 (dead states receive 1):
 ```
-1000000000000, 999977626497, 999938674536, 999958762364, 999873064785, 989298426594, 990136158024, 990122169913, 999977626497, 990136158024, 989298426594, 990136158024, 990136158024, 983969197118, 990136158024, 989298426594, 990136158024, 990136158024, 990136158024, 990136158024, 990136158024
+1000000000000, 999544497593, 997605094214, 989307146829, 997728909920, 999982856303, 990144196379, 990144196379, 989307146829, 1, 987873106299, 990144196379, 983868548764, 1, 989307146829, 990144196379, 987873106299, 990144196379, 990144196379, 990144196379, 990144196379, 990144196379
 ```
-Using q=A/B,u=C/B, every row satisfies Mv < (589510735/B)v, verified as follows in exact integers. D=B^5(B−A). For a letter k≤4 and δ=1[switch], use numerator A^k B^(5−k−δ)(B−A) C^δ over D; for k=5 use A^5 B^(1−δ) C^δ over D. Multiply each integer row sum by B and compare strictly below 589510735 D v_i. All 21 inequalities passed.
+Using q=A/B,u=C/B, every row satisfies Mv < (589510162/B)v, verified as follows in exact integers. D=B^6(B−A). For a letter k≤5 and δ=1[switch], use numerator A^k B^(6−k−δ)(B−A) C^δ over D; for k=6 use A^6 B^(1−δ) C^δ over D. Multiply each integer row sum by B and compare strictly below 589510162 D v_i. All 22 inequalities passed.
 
-With α=978145/10^8 = .00978145, set z=(576/5)α. The exponential upper bound E=Σ_{j=0}^{30} z^j/j! +(z^31/31!)/(1−z/32) gives exactly 3^11·589510735^25 E < B^25, checked by integer rational arithmetic. Thus P(16/5)+(16/5)α<0 and α*>.00978145. This strictly improves the four-state certified .0097796. The finite endpoint pressure model is still not the ordinary Collatz convergence statement. No claim this bank exhausts all possible reductions.
+With α=978166/10^8 = .00978166, set z=(576/5)α. The exponential upper bound E=Σ_{j=0}^{30} z^j/j! +(z^31/31!)/(1−z/32) gives exactly 3^11·589510162^25 E < B^25, checked by integer rational arithmetic. Thus P(16/5)+(16/5)α<0 and α*>.00978166. This strictly improves the four-state and corrected forward-pattern certificates, but is superseded as a global numerical lower bound by the peer's 8-step canonical quotient (https://github.com/eliottcassidy2000/each-problem/commit/e206404723cb7f6bc4939692e7b4d58984d0a3eb). The point here is the compact local-language extension and two new five-step rules. The finite endpoint pressure model is still not the ordinary Collatz convergence statement. No claim this bank exhausts all possible reductions.
 
 Archive comparisons: https://github.com/eliottcassidy2000/math/commit/f885be23e3208889225750f5f63a07d563517f76 (local skein); https://github.com/eliottcassidy2000/math/commit/657c77846415430de603e501a042642a7e9a09c2 (boundary sign transfer); https://github.com/eliottcassidy2000/math/commit/4d18ea83ad72484e7e4bcfef47fe3d9db7297cb4 (canonical history aggregation).

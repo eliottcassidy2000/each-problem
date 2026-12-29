@@ -33,8 +33,8 @@ Let L_r=log2 a_r. From the class recurrence,
  L_r=4L_(r−1)+log2(8/3)+log2(1+1/(2a_(r−1)^2)).
 Therefore L_r/4^r increases to the convergent explicit series
  Σ_(i≥1) 4^(−i)[log2(8/3)+log2(1+1/(2a_(i−1)^2))]
- = 0.620687249555... .
-The last displayed approximation follows evaluating the first eight terms with a geometric tail bound below 0.000008, or summing the constant log term exactly and bounding the remaining correction by its double-exponential decrease; the latter certifies the displayed digits. The marked rate 2(4^r−1)/(3·4^r) tends to 2/3, so the entropy loss per physical leaf is about 0.0459794171 bits. This is the exact scoped hierarchy discussed in the source, emphatically not all tournaments or an algorithm for unrestricted A000568.
+ = 0.6206944468079697... .
+The finite depth-eight normalized value is 0.6206872495550642. Summing the constant log term exactly as log2(8/3)/3, and evaluating the first eight correction terms, yields the displayed limiting approximation; the omitted corrections are double-exponentially small. The marked rate 2(4^r−1)/(3·4^r) tends to 2/3, so the entropy loss per physical leaf is about 0.04597221986 bits. This is the exact scoped hierarchy discussed in the source, emphatically not all tournaments or an algorithm for unrestricted A000568.
 
 ## Independent finite replay
 

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2671,
-  "next_id": "mac-mini:2026-06-30:S66",
+  "next_index": 2672,
+  "next_id": "mac-mini:2026-06-30:S67",
   "completed": [
     {
       "index": 2283,
@@ -7088,6 +7088,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02670-modular-passport-and-spectral-degree.md",
           "commit": "f796b68e549f379d24f563868734c1831b2f646d",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2671,
+      "id": "mac-mini:2026-06-30:S66",
+      "source": "8c85fbb5ab16a90872e2fb9cb498fa6a8af92ec4",
+      "output": "geometry/erdos-named-02671-mac-mini-s66-primitive-root-lattice-rank-and-cover-radius.md",
+      "commit": "bc54d5002bade3775abde4a9b7cfb0c1b3b1c7d2",
+      "proof": "Primitive-power touchpoint lattice saturated, exact rank at every n; trace Gram tensor and prime covering radius squared (p²−1)/12; 179 modular rank and 16289 Fourier checks; no general LRC proof",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/primitive-root-lattices/erdos-02671-integral-versus-metric-rank.md",
+          "commit": "a14a46be794ac12131e37a2c9266ad06fb4d350d",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02671-seven-four-and-one-twelfth.md",
+          "commit": "bfd70267bb9a4bf70a73e2907fbcedda7796568c",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02671-touchpoints-to-root-lattice.md",
+          "commit": "731c232eb4daca1f3c97f50f60cf525f1a8dee4b",
           "verified": true
         }
       ]

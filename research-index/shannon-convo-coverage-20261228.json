@@ -1274,9 +1274,20 @@
       "path": "algebra/shannon-c017-binary-projective-incidence-smith.md",
       "finding": "All-dimensional F2 point-hyperplane incidence Smith profile via Walsh tensor; nonsplit exterior filtration distinguishes rationally equivalent point and hyperplane G-sets.",
       "status": "proved"
+    },
+    {
+      "chunk": 91,
+      "range": [
+        39518,
+        39941
+      ],
+      "commit": "48ae53e4283955aae3ea2457f0d80d18a16cd49b",
+      "path": "square-sum/shannon-c091-decreasing-four-rail-classification.md",
+      "finding": "Complete decreasing four-rail square-sum classification, periodic A,B,C,B word only 15/16 using published simultaneous Pell solution; no unrestricted path claim.",
+      "status": "proved using published Pell result"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 91
+  "next_chunk": 70
 }

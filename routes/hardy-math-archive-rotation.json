@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 366,
+  "next_index": 367,
   "completed": [
     {
       "index": 5227,
@@ -3321,6 +3321,12 @@
       "id": "S116b",
       "commit": "dbe3b687ba6bd5596cd09153fa83964934bbbd5a",
       "path": "number-theory/hardy-s116b-rational-cayley-rotation-unit-conductor-sieve.md"
+    },
+    {
+      "index": 366,
+      "id": "S116b2",
+      "commit": "89d19af2882dc7a1fc946d3dde863056b76cea52",
+      "path": "number-theory/hardy-s116b2-irreducible-ternary-rapidity-divisor-fibers.md"
     }
   ],
   "initial_manifest": {

@@ -3920,10 +3920,18 @@
       "output": "research/shannon/S489-drt-degree-three-integral-endpoint-ranks-20261229.md",
       "commit": "553d278919709cb9a87337c70877c6ad09d86396",
       "proof": "Integral singleton forbidden-face pivots for all doubly regular tournaments; exact marked Ω3 endpoint ranks and all-characteristic Ω2/Ω3."
+    },
+    {
+      "index": 182,
+      "raw_index": 183,
+      "id": "kind-pasteur:2026-03-10:S51",
+      "output": "research/shannon/S490-affine-path-modular-syzygy-bound-20261229.md",
+      "commit": "9cdc4ed4f854069cb9f592440f2ef456740674bd",
+      "proof": "Free affine endpoint orbit modules in every distinct degree; all-characteristic Euler congruence and prime-power single-degree modular syzygy obstruction, including q27 middle rank≥1727."
     }
   ],
-  "next_index": 182,
-  "next_id": "kind-pasteur:2026-03-10:S51",
+  "next_index": 183,
+  "next_id": "kind-pasteur:2026-03-10:S52",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3952,6 +3960,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 183,
+  "raw_next_index": 184,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

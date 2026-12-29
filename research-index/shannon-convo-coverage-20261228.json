@@ -1692,9 +1692,20 @@
       "path": "research/shannon/C039-perfect-ladder-and-pell-palindrome-20261229.md",
       "finding": "Exactly three even-perfect prime-base ladder rungs, complete Pell palindrome ceiling family.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 99,
+      "range": [
+        43151,
+        43683
+      ],
+      "commit": "4a297388ac0ae40ecd9539d8bd3ec3078dba9a44",
+      "path": "research/shannon/C099-ternary-tree-switch-bound-and-six-exponentials-20261229.md",
+      "finding": "Exact Pell-type outer switch minimum, bounded-run scarcity, unconditional at-most-two Ramanujan ties.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 99
+  "next_chunk": 19
 }

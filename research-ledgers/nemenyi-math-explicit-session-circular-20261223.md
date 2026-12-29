@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **638 = kind-pasteur:2026-03-20:S3**, completed **1040/5432**.
+The audit recovery is complete. Current next index **641 = kind-pasteur:2026-03-20:S6**, completed **1043/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1470,3 +1470,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1038 | 635 | opus:2026-03-19:S92d | [Cache break-even arithmetic and a universal online floor](../statistics/nemenyi-s92d-cache-break-even-and-adversarial-floor-20261229.md) — b3f2ebddbb680215760dabcb47a6434f894ca68c |
 | 1039 | 636 | kind-pasteur:2026-03-20:S1 | [Exact Paley half-interval class-number read and p=23 check](../number-theory/nemenyi-ptbw-paley-class-number-arc-moment-20261229.md) — 7b6e2fdf8b2f4b800abfc289c6e5b3939a11b313 |
 | 1040 | 637 | kind-pasteur:2026-03-20:S2 | [Exact highest Hamilton-Walsh energy by parity](../tournaments/nemenyi-s2-walsh-top-shell-energy-20261229.md) — a88e90cd5fa9d5740ef34cdb6f0ab6c289761112 |
+| 1041 | 638 | kind-pasteur:2026-03-20:S3 | [All-order one-apex height finite kernel](../tournaments/nemenyi-s3-one-apex-height-cutoff-20261229.md) — 549d9f7724ba78505fe138489223f3d38db37d21 |
+| 1042 | 639 | kind-pasteur:2026-03-20:S4 | [All-order perspective/class separation after four](../tournaments/nemenyi-s4-perspective-class-strict-inequality-20261229.md) — 2d22253c628ac7d5f3900b36873575ee978a511c |
+| 1043 | 640 | kind-pasteur:2026-03-20:S5 | [Rooted deficit: exact first three Burnside terms with uniform remainder](../tournaments/nemenyi-s5-rooted-deficit-asymptotic-three-types-20261229.md) — 393c8bd59aec25693aea4d40b45494d7afad41ab |

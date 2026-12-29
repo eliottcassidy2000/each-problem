@@ -7,3 +7,6 @@ For nonempty J⊆[n], put g_J=gcd(v_j:j∈J), and c_d=#{i:d|v_i}. Then the gcd b
 Σ_i v_i ≤ B − (2^n−1−n) − Σ_{p,j≥1} φ(p^j)(2^{b_{pj}}−1−b_{pj}), B=binom(n+1,2)^{n−1}.
 
 The omitted composite d terms are nonnegative. Moreover ∏_i v_i≥∏_{p,j}p^{b_{pj}}. Thus AM-GM gives the simultaneous contradiction criterion n (∏p^{b_{pj}})^{1/n} + (2^n−1−n) + Σ φ(p^j)(2^{b_{pj}}−1−b_{pj}) > B. This is an exact arithmetic preprocessing rule for a prime-filter certificate; it increases the additive tariff if the same prime divides several runners. No inferred multiplicities from unverified prime filters. If the convention includes an empty gcd term, dropping it only weakens the necessary bound. At n=13 B=91^12. No unrestricted LRC proof.
+
+## Source update
+The current primary preprint https://arxiv.org/abs/2604.23906 (v3, 2026-11-28) reports a computer-assisted proof for k=10,11,12 positive/nonzero-speed formulation, i.e. through thirteen runners. This supplies the preceding-rung result as a published preprint claim; no independent audit of its computation is claimed here. The archive's July frontier warning is superseded by that source.

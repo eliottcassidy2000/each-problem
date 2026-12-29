@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **854 = kind-pasteur:2026-03-22:S20ci**, completed **1256/5432**.
+The audit recovery is complete. Current next index **857 = kind-pasteur:2026-03-22:S20cl**, completed **1259/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1689,3 +1689,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1254 | 851 | kind-pasteur:2026-03-22:S20cf | [Exact quotient distance and the marked converse seam](../tournament-metagraph/nemenyi-transfer-1254-s20cf.md) — 22880be9a0791b5791d365ee53d5be9eac507c95 |
 | 1255 | 852 | kind-pasteur:2026-03-22:S20cg | [Near-antiautomorphism mismatch polynomial](../tournament-metagraph/nemenyi-transfer-1255-s20cg.md) — db019f5a1eab30e7aaa04c3f7b4b6144ccd13bf9 |
 | 1256 | 853 | kind-pasteur:2026-03-22:S20ch | [The universal middle-binomial level-width extrapolation fails](../tournament-metagraph/nemenyi-transfer-1256-s20ch.md) — 71dcdbe2d025e5947b8f9c2ebdfb5b3c4e5324df |
+| 1257 | 854 | kind-pasteur:2026-03-22:S20ci | [Converse color census and the exact weighting distinction](../tournament-metagraph/nemenyi-transfer-1257-s20ci.md) — 747a493eb18b29ef27313a53654c54524099ac20 |
+| 1258 | 855 | kind-pasteur:2026-03-22:S20cj | [Order-seven converse classifier loses separation](../tournament-metagraph/nemenyi-transfer-1258-s20cj.md) — 57cdf33f9bbbaea1a381991be34819e78a4fbf01 |
+| 1259 | 856 | kind-pasteur:2026-03-22:S20ck | [All outstanding order-seven scorecard entries closed by exact orbit replay](../tournament-metagraph/nemenyi-transfer-1259-s20ck.md) — 7b5cd2efaf2a9f4c91c71f64a9b26f425938611e |

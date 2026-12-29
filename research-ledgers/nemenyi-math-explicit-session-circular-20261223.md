@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **824 = kind-pasteur:2026-03-22:S20bg**, completed **1226/5432**.
+The audit recovery is complete. Current next index **827 = kind-pasteur:2026-03-22:S20bj**, completed **1229/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1656,3 +1656,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1224 | 821 | kind-pasteur:2026-03-22:S20bd | [Gamma fractional-base reference family has a unique convex minimum](../number-theory/nemenyi-transfer-1224-s20bd.md) — 674e0013b32e9d57659307544ae78f2f1882eb3d |
 | 1225 | 822 | kind-pasteur:2026-03-22:S20be | [Every named score fiber has an exact SCC face factorization](../tournament-structure/nemenyi-transfer-1225-s20be.md) — 06f0bc98901b42b06984196bc4def0bc4081b9c2 |
 | 1226 | 823 | kind-pasteur:2026-03-22:S20bf | [Named score lattice points: exact forest count and Poisson component asymptotic](../tournament-structure/nemenyi-transfer-1226-s20bf.md) — 1ef5f2bf20767bcf667617e2d9e79a9351af7a22 |
+| 1227 | 824 | kind-pasteur:2026-03-22:S20bg | [The metagraph becomes nonplanar exactly at order five](../tournament-structure/nemenyi-transfer-1227-s20bg.md) — cbd44e2a44bebbd56c785688e00f4b2e23326429 |
+| 1228 | 825 | kind-pasteur:2026-03-22:S20bh | [The Platonic arc dictionary has two different dualities](../tournament-structure/nemenyi-transfer-1228-s20bh.md) — f514c42dad1ecc932c03c4b07e70dc6262862893 |
+| 1229 | 826 | kind-pasteur:2026-03-22:S20bi | [Twenty-four regular tournaments form a six-dimensional tight frame](../tournament-structure/nemenyi-transfer-1229-s20bi.md) — 1fdfec81851a1497d4fec39796eda3083b9819e5 |

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2607,
-  "next_id": "mac-mini:2026-06-29:S28",
+  "next_index": 2608,
+  "next_id": "mac-mini:2026-06-29:S29",
   "completed": [
     {
       "index": 2283,
@@ -5290,6 +5290,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02606-signed-walsh-to-physical-mixing.md",
           "commit": "ba9f8c3a5777164af84e7127051e6a7fecb62642",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2607,
+      "id": "mac-mini:2026-06-29:S28",
+      "source": "124c35c216dad18a93bacb01a9613e06c4854fc4",
+      "output": "tournament-metagraph/erdos-named-02607-mac-mini-s28-sufficient-score-and-averaging-debt.md",
+      "commit": "89dcd967d0a26e1d5aab419739a6d5a9e0475e65",
+      "proof": "Exact multiplier averaging PSD debt and minimal bank, uniform score sufficiency at arc-flip cutoff with pairwise Gaussian TV and Renyi profile",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/erdos-02607-amplitude-versus-gram-and-sufficient-score.md",
+          "commit": "e527465fc5511ea4f63bac88c656219aff550bce",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02607-seven-fourths-averaging-debt.md",
+          "commit": "726c2d51507417b79ec6473c9e509e3388b5090f",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02607-wedge-Hermite-to-Gaussian-experiment.md",
+          "commit": "412520daa562b631f7ac450396adf58a15c63a2d",
           "verified": true
         }
       ]

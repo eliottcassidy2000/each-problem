@@ -1560,9 +1560,20 @@
       "path": "research/shannon/C064-binary-defect-rank-sharp-matching-triangle-20261229.md",
       "finding": "Exact rank identity for arbitrary binary defect graph, sharp sparse nullity and classification (matching/one triangle).",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 72,
+      "range": [
+        31252,
+        31802
+      ],
+      "commit": "413b3fcfc31ffec97dff3d88af3c976c17bcb012",
+      "path": "research/shannon/C072-square-endpoint-Mersenne-Fermat-duality-20261229.md",
+      "finding": "Exact square endpoint divisor test; Mersenne/Fermat parity synchronization, odd-base prime pair test.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 72
+  "next_chunk": 24
 }

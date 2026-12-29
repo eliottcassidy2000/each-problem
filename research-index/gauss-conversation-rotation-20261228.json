@@ -2336,7 +2336,15 @@
         "Fano difference set, signed Collatz conjugacy, Catalan unit denominator, Banach binary descent",
         "Chan–Pak minimal multiplicative atoms and dyadic gate reduction"
       ]
+    },
+    {
+      "id": "T09.1",
+      "commit": "6a264cbcb1d7df3a2b34eac9953603dd72b4d22a",
+      "topics": [
+        "Klein-four tetrahedral characters, Pfaffian cancellation, opposite-pair obstruction, moving matching frames",
+        "binary tetrahedral spin lift and generalized alternating-cycle law"
+      ]
     }
   ],
-  "next": "T09.1"
+  "next": "T09.6"
 }

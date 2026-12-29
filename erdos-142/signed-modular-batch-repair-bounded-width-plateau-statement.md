@@ -1,0 +1,3 @@
+# Correct sign of the optimality allowance
+
+The [signed modular repair proof](https://github.com/eliottcassidy2000/each-problem/commit/0997dfc1e5a9e75fe6b0241dd8ebad83f3e19490) has an erroneous sign in its last informal sentence only. If deleting the forced points and an optimal cover costs C old sites, the candidate has size |A|+|B|−C. At an old maximum and with Δ=r₃(new interval)−r₃(old interval), it follows that **|B|≤C+Δ**. At a plateau Δ=0. The quotient, width, replay and algorithm are unchanged.

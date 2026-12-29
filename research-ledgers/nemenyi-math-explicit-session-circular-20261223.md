@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **941 = opus:2026-03-22:S211**, completed **1343/5432**.
+The audit recovery is complete. Current next index **944 = opus:2026-03-22:S214**, completed **1346/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1776,3 +1776,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1341 | 938 | opus:2026-03-22:S208 | [Complete affine-plane nine orientation census rules out STS optimality even after optimizing signs](../tournaments/nemenyi-transfer-1341-s208.md) — 43946bd29bcebcf47f19f8051fb0d156dc146b0b |
 | 1342 | 939 | opus:2026-03-22:S209 | [Regular disjoint-triangle packing differs from the doubly regular value by an exact edge variance](../tournaments/nemenyi-transfer-1342-s209.md) — 8787487b961674af84c8397f24500745b7da7eb3 |
 | 1343 | 940 | opus:2026-03-22:S210 | [The actual five-site metagraph automorphism group is just converse](../tournaments/nemenyi-transfer-1343-s210.md) — 171d082936acdd60ad901831865ab4df32d1d075 |
+| 1344 | 941 | opus:2026-03-22:S211 | [Every non-self-converse class has an even number of self-converse-producing arcs](../tournaments/nemenyi-transfer-1344-s211.md) — f270e49d09549c02c8e3fc8f8a8d07c583938ba1 |
+| 1345 | 942 | opus:2026-03-22:S212 | [Full marked-subset Burnside polynomial counts toggle pairs, not just single flip darts](../tournaments/nemenyi-transfer-1345-s212.md) — f7891cfc4507ed4dcbcdd1854b4013daded58a2e |
+| 1346 | 943 | opus:2026-03-22:S213 | [The eight-site simple metagraph has exactly 91,161 edges via vertex augmentation](../tournaments/nemenyi-transfer-1346-s213.md) — 099255acee1b15b72fadefcf1ccd7b92db14418f |

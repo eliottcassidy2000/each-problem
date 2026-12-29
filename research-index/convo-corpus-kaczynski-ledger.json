@@ -1236,6 +1236,19 @@
         "two-return strong apex spectrum",
         "gap-two Pythagorean triples"
       ]
+    },
+    {
+      "chunk": 79,
+      "lines": [
+        31601,
+        32000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/581a29ce9d77bb059384409d4267dee99c797666",
+      "topics": [
+        "three-return square-neighbor diagonal",
+        "primitive gap-two triples",
+        "even-r-powers factorial characteristic cutoff"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

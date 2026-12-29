@@ -1677,6 +1677,18 @@
         "Eisenstein norm",
         "real quadratic fundamental window"
       ]
+    },
+    {
+      "chunk": 12,
+      "lines": "4801–5200",
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/6cc127e016e7b1f7fa2ced3da9a55b7220064806",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/84cb3aefa077caf3d808525e29f34a9e8e11ef1f",
+      "topics": [
+        "golden affine root action",
+        "Petersen pair Artin module",
+        "Mertens interval energy",
+        "compactified weighted Plancherel"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

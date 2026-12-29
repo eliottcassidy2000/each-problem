@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2616,
-  "next_id": "klein:2026-06-30:S38",
+  "next_index": 2617,
+  "next_id": "klein:2026-06-30:S39",
   "completed": [
     {
       "index": 2283,
@@ -5542,6 +5542,34 @@
           "repo": "translations",
           "path": "research/erdos-02615-lrc-set-cover-and-two-lifts.md",
           "commit": "f315afdd4ad826826de6ab891c195e616f63fb09",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2616,
+      "id": "klein:2026-06-30:S38",
+      "source": "4c6d06001f8d5212412c1a8b172ede2a284bbadb",
+      "output": "lonely-runner/erdos-named-02616-klein-s38-radius-two-cycle-cover-three-lift.md",
+      "commit": "0a80c0d3c2a039927b18061f6fd3b8e65ae5c13f",
+      "proof": "Exact radius-two edge cover, three-lift odd-b monodromy budget including gcd3 surcharge, correction of Farey residue equivalence and all finite-modulus tests obstruction.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/guarded-ternary-allocation/erdos-02616-multiplier-cycle-edge-cover.md",
+          "commit": "45963aeafc9299316920f2c0f2c893a5cc5d5b8a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02616-3-lift-2-clock.md",
+          "commit": "86c6f5b44e25b261c8beae9b9dd2a78419a98a26",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02616-radius-two-farey-gate.md",
+          "commit": "7450429a1f3d1fb54251eeae3b94e20968216d60",
           "verified": true
         }
       ]

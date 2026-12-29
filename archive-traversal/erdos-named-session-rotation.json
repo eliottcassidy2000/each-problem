@@ -7685,25 +7685,25 @@
       "id": "opus:2026-06-30:S7",
       "source": "5a28f294ecaab8cb6a6e553e57d080285dfab3b0",
       "output": "lonely-runner/erdos-named-02692-opus-s7-dedekind-interval-criterion-counterexamples.md",
-      "commit": "ae58019fd71c1ee61edc517f75622950fc9a4cf8",
-      "proof": "Ordered-ray Dedekind numerical identity iff k=n; two noninterval same-margin counterexamples at 6/31, exact 816-case census and odd cotangent cancellation",
+      "commit": "d8b2d0b668ec881e14c03b4a14340c7604a2285a",
+      "proof": "Ordered-ray numerical identity iff k=n; corrected unreduced-denominator 816-case census has exactly two matches, one noninterval with same binding owners; analytic proof unchanged",
       "support": [
         {
           "repo": "eliottcassidy2000/abstract-structures",
           "path": "concepts/observability/erdos-02692-diagonal-identity-versus-interval-shape.md",
-          "commit": "33d395b3ba2bbdaec930ed851da76cd9a040cdf4",
+          "commit": "56c0726a9669e677de5fa00c3b056db14d8bf9aa",
           "verified": true
         },
         {
           "repo": "eliottcassidy2000/numerology",
           "path": "research/erdos-02692-thirtyone-six-five-and-twelve.md",
-          "commit": "6c2e512c6919ee71207bb0698aa6c6a1edc99818",
+          "commit": "09681cbf1c3ee53564421a0f86ad29cc7848f7a3",
           "verified": true
         },
         {
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02692-gap-packing-to-dedekind-diagonal.md",
-          "commit": "e988594d9dab12b47080c40cb91470ae416f6617",
+          "commit": "29938ca852d0a40b534b9a2275e2eea8f4c427d7",
           "verified": true
         }
       ]

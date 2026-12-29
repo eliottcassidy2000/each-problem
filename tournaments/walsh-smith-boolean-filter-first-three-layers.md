@@ -1,0 +1,21 @@
+# Boolean degree gives the first Walsh–Smith layers at every tournament order
+
+This answers the filtered-basis question raised by the [signed orbit Walsh transport](https://github.com/eliottcassidy2000/each-problem/commit/5bd971de8a7e826fb257e0f5ecb42950d5327fd1). At every n≥4 the multiplicities of exponents 0,1,2,3 are respectively **1,0,1,2**. The cutoff filtration can be computed at any exponent with subset-incidence counts on tournament classes, without computing the full signed graph-orbit matrix. No claim that Boolean degree by itself determines every layer, or that this is an unlabelled set bijection.
+
+Let y_e=(1−x_e)/2 be the Boolean variable for an arc in natural label order. Let V be integer functions on the labeled orientation cube, with unique multilinear coordinates in y_S=∏_(e∈S)y_e. The integral Walsh lattice W is ⊕_S 2^|S| Z y_S: expand products of (1−2y_e) in one direction and products of 1−x_e in the other. The invariant sublattice W^G has the signed graph-orbit basis and V^G has the tournament-class delta basis. The inclusion is exactly the Walsh matrix in the cited note.
+
+For k≥0 let F_k be the reduction modulo 2 of the invariant integer functions f with 2^k f∈W. Then dim F_k is the number of Smith exponents ≤k. Necessarily F_k consists of invariant Boolean polynomials of degree at most k. The *exact*, rather than just necessary, congruence test is this: choose a value z_T mod 2^(1+max(M−k,0)) for each tournament class, M=binom(n,2). For each edge subset S impose
+[
+Σ_{U⊆S} (−1)^{|S|−|U|} z_{[T_U]} ≡0 pmod {2^{max(|S|−k,0)}},
+]
+where T_U is the naturally ordered tournament with exactly U reversed. Return the space of parities of all feasible z_T. Möbius inversion on the orientation cube gives these coefficients. Any solution has an integer lift by choosing the value on each class, so this is not a mod-2 invariant-lifting assumption. This may still require exponentially many subsets; it avoids the signed orbit matrix, not enumeration in general.
+
+## The low layers are exact by a single adjacent transposition
+
+On relabeling by an adjacent transposition, only y_e on the swapped pair e is complemented. Thus the highest-degree coefficients of an invariant Boolean polynomial are constant on ordinary edge-subset isomorphism classes. If K does not contain e and is fixed by that transposition, invariance of the coefficient of y_K forces the coefficient of y_(K∪{e}) to be zero. In particular a top graph with adjacent twins is forbidden: label the twins consecutively and remove their joining edge to get a fixed K. All graphs with an isolated edge component and all complete triangles are excluded at their top degree.
+
+Degree one admits no top coefficient. At degree two only the wedge survives (the other graph is a disjoint pair). Its representative in F₂ is the number of cyclic directed triangles: each undirected triangle supports two orientations; in the sum of their indicators the cubic terms cancel. The integer polynomial has degree at most two, and modulo two has coefficient one on each wedge since it uniquely determines its three labels.
+
+At degree three the only eligible top graphs are the three-edge star and the three-edge path: a triangle and both disconnected possibilities are killed by the adjacent-twin test. Count named out-stars to get an integer polynomial of degree three, with top star coefficient one modulo two. For the path, use the number of directed 4-cycles, summing both orientations on every undirected 4-cycle. Each two-orientation indicator has degree-four coefficient ±2, so multiplying it by 2³ lands in W. Modulo two its top degree is three, with coefficient one on each 3-edge path because that path has exactly one closure to an undirected 4-cycle. (Indicators count each unoriented cycle once per supported orientation, not once per starting vertex.) These two independent top graphs prove exact dimensions 1,1,2,4 at k=0,1,2,3, respectively.
+
+The directed 4-cycle is a warning about using only rational invariant degree: a Boolean degree-three leading term can require a nonzero even degree-four lift. At every k the adjacent-twin rule bounds new exponents by the number of k-edge graph classes without adjacent twins, but it need not give equality. The congruence test is what remains exact at higher layers.

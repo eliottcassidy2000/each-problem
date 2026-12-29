@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2639,
-  "next_id": "mac-mini:2026-06-30:S34",
+  "next_index": 2640,
+  "next_id": "mac-mini:2026-06-30:S35",
   "completed": [
     {
       "index": 2283,
@@ -6192,6 +6192,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02638-runner-strict-grid-cover-certificate.md",
           "commit": "827fe665da3e3b95a168d743a1e4c4062604e873",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2639,
+      "id": "mac-mini:2026-06-30:S34",
+      "source": "44a79e9b9ef6d4b62e2f9747ea85660e43835b36",
+      "output": "tournaments/score-classes/erdos-named-02639-mac-mini-s34-ternary-curl-erasure-distance.md",
+      "commit": "b047cf6d9a3f26c38370c8bfd286496556f92769",
+      "proof": "Exact ternary triangular-coboundary code, first two weights, sharp error/erasure budget, and H1 criterion for the entire induced Hamilton deck.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/marked-integral-lattice/erdos-02639-ternary-face-code.md",
+          "commit": "2b51773b0eeef6d0e8f10197b221d7884bfb7634",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02639-edge-star-distance-two-rungs.md",
+          "commit": "16f010e3fe8754b1a309360e6d9f643b0c670f6e",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02639-tournament-curl-to-face-code.md",
+          "commit": "85fe82102025b56457a944ac61e6751287519e99",
           "verified": true
         }
       ]

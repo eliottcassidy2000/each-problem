@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **857 = kind-pasteur:2026-03-22:S20cl**, completed **1259/5432**.
+The audit recovery is complete. Current next index **860 = kind-pasteur:2026-03-22:S20d**, completed **1262/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1692,3 +1692,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1257 | 854 | kind-pasteur:2026-03-22:S20ci | [Converse color census and the exact weighting distinction](../tournament-metagraph/nemenyi-transfer-1257-s20ci.md) — 747a493eb18b29ef27313a53654c54524099ac20 |
 | 1258 | 855 | kind-pasteur:2026-03-22:S20cj | [Order-seven converse classifier loses separation](../tournament-metagraph/nemenyi-transfer-1258-s20cj.md) — 57cdf33f9bbbaea1a381991be34819e78a4fbf01 |
 | 1259 | 856 | kind-pasteur:2026-03-22:S20ck | [All outstanding order-seven scorecard entries closed by exact orbit replay](../tournament-metagraph/nemenyi-transfer-1259-s20ck.md) — 7b5cd2efaf2a9f4c91c71f64a9b26f425938611e |
+| 1260 | 857 | kind-pasteur:2026-03-22:S20cl | [Source-sink padding is an isometric section of the flip quotient](../tournament-metagraph/nemenyi-transfer-1260-s20cl.md) — 5d2e6f568c90180985f0888a9dd9766740242fd6 |
+| 1261 | 858 | kind-pasteur:2026-03-22:S20cm | [Exact telescoping link of Wallis fiber fractions to staircase strip ratios](../tournament-metagraph/nemenyi-transfer-1261-s20cm.md) — c2649b6e89f8e51cac8c9b970d73523cd6a3e9e8 |
+| 1262 | 859 | kind-pasteur:2026-03-22:S20cn | [Exact marked twin transition counts without confusing loop exchange](../tournament-metagraph/nemenyi-transfer-1262-s20cn.md) — f3fe8674d91ce729330b19a2b1bc2f9561b4b3bc |

@@ -1887,7 +1887,17 @@
         "conditional information",
         "renewal reward"
       ]
+    },
+    {
+      "id": "T17.4",
+      "commit": "034a86165e5ed250bdc0283544d417c9004c7f70",
+      "topics": [
+        "Gilbreath periodic wall",
+        "marked endpoint",
+        "prime admissibility",
+        "robust residue coverage"
+      ]
     }
   ],
-  "next": "T17.4"
+  "next": "T14.4"
 }

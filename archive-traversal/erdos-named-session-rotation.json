@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2653,
-  "next_id": "mac-mini:2026-06-30:S48",
+  "next_index": 2654,
+  "next_id": "mac-mini:2026-06-30:S49",
   "completed": [
     {
       "index": 2283,
@@ -6584,6 +6584,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02652-physical-phase-to-hitting-set.md",
           "commit": "288749cf9fc9dd488e5dd743c817190e1ad27f61",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2653,
+      "id": "mac-mini:2026-06-30:S48",
+      "source": "a80d125b1b59969d27d4d421452f1baab82128e6",
+      "output": "lonely-runner/erdos-named-02653-mac-mini-s48-reciprocal-arc-record-and-safe-volume-tail.md",
+      "commit": "826b6509aae73f78bb16c2c06e016e2f73e5cc18",
+      "proof": "Exact marked reciprocal-arc record count and last-event law, actual dense-core safe-volume tail 12/pi² log N/N, rational height-cap isolation.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02653-record-versus-volume-tail.md",
+          "commit": "ad63e15d13b1a5b0d1df0d84c4335d9d7b8d0747",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02653-hexagonal-margin-last-record.md",
+          "commit": "a3b02d435bc19f80c79aca65ed66f6df6c5db2e1",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02653-margin-to-record-and-farey-volume.md",
+          "commit": "949d534e29b76a802618fec33052234b15955509",
           "verified": true
         }
       ]

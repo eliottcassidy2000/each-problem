@@ -3912,10 +3912,18 @@
       "output": "research/shannon/S488-ghost-insertion-kernel-endpoint-fill-20261229.md",
       "commit": "86221c4c556cc4cc686f31454210c4e4cf5e438d",
       "proof": "Exact four-pattern insertion kernel; degree-one pure ghost absence and all-degree endpoint-only fill in regular or named-spare distinct convention."
+    },
+    {
+      "index": 181,
+      "raw_index": 182,
+      "id": "kind-pasteur:2026-03-10:S50",
+      "output": "research/shannon/S489-drt-degree-three-integral-endpoint-ranks-20261229.md",
+      "commit": "553d278919709cb9a87337c70877c6ad09d86396",
+      "proof": "Integral singleton forbidden-face pivots for all doubly regular tournaments; exact marked Ω3 endpoint ranks and all-characteristic Ω2/Ω3."
     }
   ],
-  "next_index": 181,
-  "next_id": "kind-pasteur:2026-03-10:S50",
+  "next_index": 182,
+  "next_id": "kind-pasteur:2026-03-10:S51",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3944,6 +3952,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 182,
+  "raw_next_index": 183,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

@@ -1,0 +1,15 @@
+# Transfer 3137 — explicit small-deficit law near seven-arc tilings
+
+Source [opus S33](https://github.com/eliottcassidy2000/math/commit/f07aae8d882158a36398a09149317d5cb4bb0008) HYP-3902. The source has bounded difference-core census and a limiting rearrangement floor, not an unrestricted result. Combine the preceding [explicit O(1/N) cluster freeze](https://github.com/eliottcassidy2000/each-problem/commit/00647d6d2476c154a87ca6b2f88d67601753a4f8) with a uniform near-zero analysis.
+
+Let d_0=0<...<d_6=Delta be primitive, gcd=1. For fixed t let g_i be the seven cyclic gaps between centers d_i t mod1, counting coincident sites as zero gaps. F(t), the measure remaining after seven danger intervals of length1/7 are laid down, equals sum_i (g_i-1/7)_+. If F(t)<=epsilon, the positive and negative deviations of gaps both sum <=epsilon. Anchoring the first center at zero, every center differs from its corresponding ordered grid point j/7 by at most epsilon: the difference is a partial sum of gap deviations. In particular each d_i t is within epsilon of (1/7)Z.
+
+Choose integral Bezout coefficients b_i with sum b_i d_i=1 and put B=sum |b_i|. Then dist(t,(1/7)Z)<=B epsilon. If
+    epsilon < 1/[7(1+Delta B)],
+the corresponding grid phase t0=k/7 has all seven centers distinct. Otherwise two centers coincide there, and at t their circular distance is <=Delta B epsilon <1/7-epsilon, contradicting the lower bound on every observed gap. Thus if the offsets are not a complete residue system mod7 the entire density has F>=1/[7(1+Delta B)] (take the limit of the strict argument). This is an explicit height-dependent positive floor, not just compactness.
+
+If the offsets are complete residues, the only zeros are t0=k/7 for k=1,...,6. In the same neighborhood bound no center changes order (differences move by less than1/7), so each gap deviation is exactly (d_next-d_current)(t-t0), with cyclic order at k/7. Put V_k=half the cyclic total variation of that permutation of the offsets. It is at least Delta and positive. Then F(t)=V_k |t-t0| locally. For the stated epsilon threshold, every sublevel point is in one of these six neighborhoods, and conversely the six intervals of radius epsilon/V_k lie in the order-stable neighborhoods (B>=1). Therefore the exact small-sublevel measure is
+    meas{F<=epsilon}=2 epsilon sum_{k=1}^6 1/V_k.
+Intervals are disjoint because B epsilon<1/(7 Delta) and Delta>=6. For m small enough that the corresponding sublevel lies in this regime, the worst-position integral over sets U of measure m is exactly m²/[4 sum_k 1/V_k], by integrating the linear inverse distribution or the layer cake.
+
+For AP offsets 0,...,6 the six V values are (6,12,10,10,12,6), so sublevel measure=(7/5) epsilon for epsilon<1/49 and the exact small-m rearrangement floor is 5m²/14 for m<1/35. The AP canary now keeps all six orientations rather than assuming equal slopes. To use this for the archived m>=3/7 target one still needs the other height levels and large-range bounds. No full tower or LRC closure is claimed.

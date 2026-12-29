@@ -1,0 +1,11 @@
+# Cyclic-cover homology of the transitive-simplex complex
+
+Take the [root presentation theorem](https://github.com/eliottcassidy2000/each-problem/commit/cdbfa976724c6d7cce1a01467ec2b54b26f5685e) and [Euler's wedge 2-skeleton reduction](https://app.slack.com/archives/C0CR5PHT4LR/p1798513621386199) as inputs. In the case pi_1(X)=Z for the transitive-simplex complex X, let Y be its universal cover, t the deck generator, and Lambda=Z[t,t^-1]. The degree-two attaching module after the wedge reduction is H2(Y)=coker of the lifted 3-cell boundary on the free Lambda 2-sphere register. Higher cells do not alter this quotient.
+
+For the m-sheet cyclic cover X_m, the cellular chain complex is C(Y)/(t^m-1)C(Y). This follows by identifying cells along orbits of the subgroup mZ. Multiplication by t^m-1 is injective on each free Lambda chain group. The resulting short exact sequence of chain complexes yields, for every degree j,
+ 0 -> H_j(Y)/(t^m-1) H_j(Y) -> H_j(X_m) -> ker(t^m-1 : H_(j-1)(Y) -> H_(j-1)(Y)) -> 0.
+In particular H1(Y)=0, so H2(X_m) is exactly H2(Y)/(t^m-1)H2(Y). In degree three the previously missing invariant part of H2(Y) may contribute even if the only scalar check was at m=1. No splitting over Z is asserted.
+
+Over Q, Lambda_Q is a PID. If H2(Y;Q) has free rank r and torsion invariant factors f_i(t), then
+ dim_Q H2(X_m;Q)=m r+sum_i deg gcd(f_i(t),t^m-1).
+Thus growing cyclic covers read exactly the roots of unity in the attaching-module invariant factors, weighted by multiplicity of *distinct* roots within each gcd (since t^m-1 is separable). They cannot detect noncyclotomic factors, nor higher powers beyond first-order roots. This gives a concrete target for the proposed marked transitive-four-card transport: compute the lifted matrix and test against these cyclic-cover ranks, not merely t=1. For example the abstract modules Lambda_Q/(t+1) and Lambda_Q/(t-2) both vanish at m=1, but the former contributes one dimension at every even m and the latter never contributes. Even the full cyclic deck cannot distinguish the abstract torsion null module from Lambda_Q/(t-2). This is a homological specialization statement under the stated pi_1 hypothesis, not a claim that either abstract module is realized by a tournament, nor an identification with higher path homology.

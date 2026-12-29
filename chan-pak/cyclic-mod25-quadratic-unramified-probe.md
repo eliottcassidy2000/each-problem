@@ -1,0 +1,9 @@
+# Seven cyclic mod25 registers: one quadratic field probe suffices
+
+Extend [Gauss's complete packing formula](https://github.com/eliottcassidy2000/each-problem/commit/14443734f148505fb5f122cbe3397ee7d0fb8680) and [Euler's two Hasse marked derivatives](https://github.com/eliottcassidy2000/each-problem/commit/4e3034f944a4d91811ea9532ae2201b34e7b15d5). Put d=5^(a-2), u=z^d. In the mod25 polynomial, after subtracting (1+2u)^5 and dividing by 5 the correction over F5 is
+(u^5-u)[N(1+2u)^2+F].
+The seven (N,F) pairs are (0,0),(1,1),(4,1),(2,0),(0,1),(0,2),(3,0).
+
+Every integer evaluation of this correction is zero, because u^5=u mod5. Yet a *single* evaluation in the unramified quadratic ring (Z/25)[alpha]/(alpha^2-2) suffices to recover all seven original residues. Take z=alpha, reduce the normalized correction to F25. Divide by the known nonzero u^5-u. Since d is a power of 5, u is alpha or -alpha mod5, and (1+2u)^2=4+4u has nonzero u-coordinate. The two F5-coordinates of the resulting single F25 value therefore recover N and F.
+
+More generally exactly 16 of the 25 possible reduction points z in F25 separate all seven; five base-field points distinguish none, and four nonbase points distinguish five classes. Frobenius powering permutes all points and preserves trace, so classify u. For u not in F5, u^5-u nonzero. The coefficient (1+2u)^2 lies in F5 iff its conjugate 1+2u^5 is the negative of 1+2u (the equal case would imply u in F5), equivalent to Tr(u)=-1. Of the 5 points with this trace, one is in F5; the other four have u=2+b alpha for b=1,...,4. Then (1+2u)^2=3b^2 is 2 or3; the seven (N,F) pairs project to exactly five residues of h N+F for h=2 or3. On the other 16 points the coefficient leaves F5, so the map on F5^2 is injective. Direct exact enumeration of all 25 points confirms the split 5/4/16. This is a smallest extension-degree one-probe classifier, not an integral Hamilton evaluation or proof of Chan-Pak.

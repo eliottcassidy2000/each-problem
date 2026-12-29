@@ -1,0 +1,16 @@
+# Exact primitive-triple cylinder widths and the parabolic limit
+Sequential reading receipt: convo.md lines 43589–43938 (Pythagorean ternary maps, conditional Collatz Banach stop, five-root Chan–Pak forest, beginning p-adic Pollock). Extend the slope geometry, without transferring a real contraction directly to integer Collatz.
+
+Let L(t)=t/(1+2t), M(t)=1/(2+t), R(t)=1/(2−t) on (0,1). Their images partition the interval except the endpoints 1/3 and 1/2. For a word w write F_w as the composed integral unimodular fractional-linear map, in the order that appending a letter refines the interval F_w((0,1)). Endpoint fractions at t=0 and t=1 are reduced; their denominators p,q are positive. The determinant gives interval width exactly 1/(pq). The image of 1/2 has denominator p+q; that of 1/3 has denominator 2p+q. Consequently appending letters updates ordered denominator pairs by
+L: (p,2p+q), M:(p+q,2p+q), R:(p+q,q).
+This remains true when orientation is reversed, because the denominators are ordered by parameter rather than increasing image coordinate.
+
+**Theorem (sharp worst depth).** At depth k every cylinder has width at most 1/(k+1), with equality only R^k for k≥1. Initially p=q=1. Each refinement increases p+q by at least 1, so p+q≥k+2 and pq≥p+q−1≥k+1. Equality requires an endpoint denominator 1 throughout and sum increase exactly1 at each step, possible only R^k. Hence no single strict exponential contraction is valid across all words even though the maximum diameter tends to zero.
+
+The exact conditional Lebesgue masses of runs are
+|I_{wL^r}|/|I_w|=q/(q+2rp), and |I_{wR^r}|/|I_w|=p/(p+rq).
+They follow immediately by iterating the two parabolic updates. In particular from the root, R-run tail 1/(r+1) and L-run tail 1/(2r+1) have divergent harmonic sums, so the mean initial run lengths (counting 0 if the itinerary starts elsewhere) are infinite. No independence or stochastic assumption is used. The middle branch ratio is pq/[(p+q)(2p+q)], and the three immediate ratios sum to 1. Thus the exact conditional return law is denominator-dependent, not iid.
+
+**Two-sided excursion budget.** Each pair of consecutive unequal outer letters multiplies the product pq by at least 3: LR sends (p,q) to (3p+q,2p+q) with product ratio 6p/q+5+q/p≥5+2√6; RL sends it to (p+q,2p+3q) with ratio 2p/q+5+3q/p≥5+2√6. Each M multiplies product by (p+q)(2p+q)/(pq)=2p/q+3+q/p≥3+2√2. Therefore any word containing b disjoint switch-pairs or M letters has cylinder width ≤(3+2√2)^(-b). This is distinct from the uniform derivative estimates in the source, and prices actual interval mass, including every parabolic excursion.
+
+A deterministic Collatz descent proof needs arithmetic control replacing the merely real itinerary mass. The comparison shows precisely why no fixed window is forced by the geometry: arbitrarily long R^r cylinders have positive mass, not just exceptional endpoints. The source's conditional valuation clock and Chan–Pak physical lift still require their own arithmetic proofs. This result does establish a sharp all-depth contraction statement for the actual primitive-triple carrier.

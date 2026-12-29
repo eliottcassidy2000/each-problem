@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **683 = kind-pasteur:2026-03-21:S17**, completed **1085/5432**.
+The audit recovery is complete. Current next index **686 = kind-pasteur:2026-03-21:S18**, completed **1088/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1515,3 +1515,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1083 | 680 | kind-pasteur:2026-03-21:S16b | [global exact OCR minimum](../tournaments/ocr-global-minimum-seven-eight-20261229.md) — 3b8cd3567bb2cd0aa64126d5ba4ea2d7401851c4 |
 | 1084 | 681 | kind-pasteur:2026-03-21:S16c | [short exact variance recurrence and eventual rise](../tournaments/ocr-factorial-composition-recurrence-20261229.md) — 7a08de5fe40e5889abe2ed6b38822802862eb3b3 |
 | 1085 | 682 | kind-pasteur:2026-03-21:S16d | [weighted factorial prime clock and denominator counterexample](../number-theory/ocr-weighted-factorial-modular-clock-20261229.md) — 915c9e059eca5e550deb349688ff734415251497 |
+| 1086 | 683 | kind-pasteur:2026-03-21:S17 | [oriented overlap first-order correction](../tournaments/oriented-overlap-first-order-poisson-20261229.md) — 956dfe79c4c5849ed3cfd1615b3157fc7f2e4c5e |
+| 1087 | 684 | kind-pasteur:2026-03-21:S17b | [score slice holes and exact multiplicative lift](../tournaments/score-slice-product-prime-gap-20261229.md) — 2aca00985d15d164b8418705367f8ab8a99978c4 |
+| 1088 | 685 | kind-pasteur:2026-03-21:S17c | [fixed-weight single-apex extrema and second rung](../chan-pak/single-apex-fixed-weight-extrema-20261229.md) — 2574a5a1c7e0742f00b763b67893e70eb558c9b4 |

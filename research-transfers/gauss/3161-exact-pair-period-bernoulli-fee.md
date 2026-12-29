@@ -1,0 +1,9 @@
+# Pair-overlap mean and interval remainder with the S23 ledger
+
+Source [S23](https://github.com/eliottcassidy2000/math/commit/d4242626f73033e512490a23c88f1ed305432dc6) formalizes the interval-Hunter ledger; it correctly warns of windows missing all pair events. Its proposed exact aggregate 1/49 needs a gcd-sensitive qualification.
+
+For a,b positive integers, write a=gp,b=gq with gcd(p,q)=1. For 0<h<1/2, on the circle let f(x)=1[||x||<h]. The exact full-period pair mean is
+M=4h² + (B₂({(p-q)h})-B₂({(p+q)h}))/(pq),
+where B₂(x)=x²-x+1/6. Indeed Fourier coefficients are 2h at zero and sin(2πnh)/(πn) otherwise. On integrating f(pt)f(qt), frequency equality forces n=qk,m=-pk; the absolutely convergent product gives the displayed mean by 2sin A sin B=cos(A-B)-cos(A+B) and the Bernoulli Fourier series. Thus |M-4h²|<=1/(4pq). For h=1/14,p=1,q=2 the mean is 1/14, not 1/49. The exact corrections can be negative, zero, or positive. For an arbitrary interval of length L, the overlap is periodic with period 1/g, and a lower bound is floor(gL) M/g. More precise bounds use one partial period and its own circular gap geometry. No general O(1/a) fee holds for coprime near-equal speeds.
+
+At h=1/14, the exact single-tooth fee in the previous transfer 3159 is <=6/(49w). For a seven-block, one clean pair overlap exceeding (6/49) sum_i 1/w_i already forces positive surviving mass. It is sufficient that floor(gL) M/g exceeds that fee; this closes sufficiently many complete pair periods, not the short near-resonant window. Integer time translates do not change any integer speed phase (cf. the correction in S24); translated phase choices must genuinely alter the window, not just add an integer. This is an explicit pair-period correction and conditional Hunter certificate, not an LRC14 result.

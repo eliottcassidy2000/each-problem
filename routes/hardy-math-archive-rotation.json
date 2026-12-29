@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 349,
+  "next_index": 350,
   "completed": [
     {
       "index": 5227,
@@ -3219,6 +3219,12 @@
       "id": "S77",
       "commit": "402cbe09feb69604f1448c2c90067f50edfb1605",
       "path": "research-index/hardy-transfer-0535-S77-star-cartan-curvature-wall.md"
+    },
+    {
+      "index": 349,
+      "id": "S78",
+      "commit": "fca3457d117dfcebb4de17ba026f04eb420f0377",
+      "path": "research-index/hardy-transfer-0536-S78-integral-coxeter-sieve.md"
     }
   ],
   "initial_manifest": {

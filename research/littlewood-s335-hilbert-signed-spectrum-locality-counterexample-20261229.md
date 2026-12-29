@@ -1,0 +1,40 @@
+# S335 — exact Hilbert step spectrum and a smooth-gradient counterexample to locality-only compression
+
+Source [S335](https://github.com/eliottcassidy2000/math/commit/8ac9544910d514197ab2e9536d0ad568f2d6287f), image_hypotheses_s335.py and its output. The source tests multiple scan orders and predictors. The exact scan order determines a named transition law; geometric locality and a small residual alphabet frequency are different metrics. We prove this distinction in both directions.
+
+## 1. Exact signed Hilbert step counts
+
+Use precisely the conventional binary Hilbert d2xy traversal implemented in the source on an N×N grid, N=2^k≥2, starting (0,0) and ending (N−1,0). Consecutive sites differ by one horizontal or vertical unit step. Write H,V for total horizontal and vertical counts. The recursion consists of four half-size copies in quadrant order: two with coordinates exchanged (and possibly reversed) and two without; the three inter-quadrant unit bridges are one horizontal and two vertical. Therefore
+ H_N=2H_(N/2)+2V_(N/2)+1=N²/2−1,
+ V_N=2H_(N/2)+2V_(N/2)+2=N²/2,
+using H_1=V_1=0. The unsigned sums give N²−1 as required. Endpoint displacement gives H_+−H_−=N−1 and V_+−V_−=0, so the full signed spectrum is
+ H_+=N²/4+N/2−1, H_−=N²/4−N/2, V_+=V_−=N²/4.
+The sums and orientations were replayed directly with the source d2xy routine at N=2,4,8,16,32.
+
+For a named affine modular sample field f(x,y)=a x+b y on the grid (modulo modulus Q, e.g. 256), the Hilbert first-difference payload has exactly the four possible signed increments +a,−a,+b,−b with those multiplicities, combining counts whenever residues coincide. By contrast ordinary row raster has N(N−1) increments a and N−1 wrap increments b−(N−1)a. The source's serpentine/zigzag scan for even N has N(N−1)/2 increments of each +a,−a and N−1 increments b between rows. All formulas exclude the initial sample (which is transmitted separately). These are exact literal statistics, not asymptotics of an external compressor.
+
+## 2. A smooth field where locality worsens the marginal residual entropy
+
+Take a=b=1, Q=256, and powers-of-two N. The two Hilbert residues ±1 have respective multiplicities N²/2+N/2−1 and N²/2−N/2, so the empirical Shannon entropy per transition approaches one bit. Raster instead has overwhelmingly residual +1 and only N−1 residuals (2−N) mod256, distinct for every power-of-two N≥2. The latter fraction is 1/(N+1), giving binary entropy h₂(1/(N+1))=O(log N/N) per transition, tending to zero. At the same time average Manhattan step length is smaller for Hilbert: total path length N²−1 instead of raster's 2N(N−1). Thus excellent geometric locality can produce a much worse empirical marginal residual entropy on a literal affine field. Neither quantity alone determines dictionary-compressed packet size, and the entire field is an extremely simple parametric family in either order. This disproves a universal locality-improves-entropy assertion, not the empirical usefulness of Hilbert traversal on other inputs.
+
+## 3. Where Hilbert genuinely helps: dyadic cut boundaries
+
+For a binary step image that is 1 on the right half (x≥N/2), the Hilbert recursion crosses that vertical boundary exactly once between its second and third quadrants. Raster crosses it once within every row and again at every row wrap, for 2N−1 nonzero differences; serpentine crosses it N times and never at a row wrap. For the horizontal half (y≥N/2), Hilbert crosses twice, whereas raster and serpentine cross once. These are exact transition counts excluding the initial sample, and make the choice of named geometric orientation decisive.
+
+More generally partition the N×N grid into q×q aligned dyadic blocks of side N/q, with q itself a power of two dividing N. Any image constant on each such block has a Hilbert scan with at most q²−1 nonzero first differences: recursion visits each block as one consecutive interval, in the coarse Hilbert order. This bound is attained by assigning checkerboard values on the coarse block grid, because consecutive coarse blocks are neighbors. For that same pattern raster crosses q−1 vertical block boundaries in each fine row, so already N(q−1) nonzero within-row differences, before row-wrap transitions. Thus Hilbert offers an actual sparse-transition advantage by a factor of order N/q for dyadic block textures, not simply a blanket compression guarantee. On a half-plane horizontal step it is not even the best of these simple scans.
+
+A lossless codec can select among these reversible fixed permutations, given the dimensions and an exact mode label, delta transform, and explicit residual encoding. The [S333 selector regret theorem](https://github.com/eliottcassidy2000/each-problem/commit/9e4ef8cc43768c4cdd81bd0f8c6b45d603c4c807) gives the correct additive selection budget for known common-domain codebooks, rather than promising universal strict improvement.
+
+## 4. Audit of the benchmark conclusions
+
+The archived output itself gives Hilbert wins only 3/7 versus raster delta. For gradient, raster+delta=168 bytes and Hilbert+delta=150 (10.7%, not45% versus raster); 45.5% is the reduction versus undifferenced raw zlib at275 bytes. On the circle raster+delta=755 and Hilbert+delta=2139, so Hilbert is far worse, while zigzag+delta=750 is the best of the tested scans and improves versus raw zlib1898 by60.5%. The final combined table assigns the circle win to zigzag, not Hilbert. Source summary conflates those comparisons. Edges are a strong Hilbert win (226→118 versus raster delta). These are source measurements, not repeated current compression benchmarks.
+
+Gray-XOR planes lose all seven printed tests, but their source representation appends one byte for each binary plane bit (rather than packing eight independent plane bits per byte), so it expands the transformed input eightfold before zlib. The exact combined operator was shown in [S332](https://github.com/eliottcassidy2000/each-problem/commit/42cc81a1a21e79b1324384a1da05d94d36d9fd4d); a comparable byte-coder can preserve packed bytes or transmit each bitplane's true enumerative payload. Spatial smoothness does not force Gray inter-plane residual bits to be sparse; the negative result is a scoped implementation benchmark, not a theorem about every Gray-based code. The source's final prose also erroneously calls Gray-XOR strongest for gradients despite its own printed numbers.
+
+Row sorting is a reversible transform only with the original permutation or an equivalent rank among compatible reorderings. For a known row histogram n_a, the sharp number of possible original rows is N!/product_a n_a!, not automatically N! when ties occur. Its optimal conditional fixed-width rank cost is the ceiling of the logarithm of that count, exactly the histogram ranking identity from [S328](https://github.com/eliottcassidy2000/each-problem/commit/55c72a93270b4415d3bc112c308b744aec76452d). This repairs needless extra permutation cost when values repeat, but cannot remove the actual ordering entropy for free.
+
+Finally several of the ten hypotheses were not tested (quadtree, frequency sorting, block tournaments, variance-adaptive or fractal strategies). Untested is not failed or established. The combined experiment takes the best observed payload size without emitting a universal mode packet; the additive selector metadata is necessary.
+
+Connections: [S334 modular finite-difference clock](https://github.com/eliottcassidy2000/each-problem/commit/bd2ed5ea6670cba392ed4a7eba1e39603c948e2d), [S331 literal square radial boundary](https://github.com/eliottcassidy2000/each-problem/commit/c4479a5208170969faee03b97bbb5c99f5339c17), [S329 directional Ferrers reads](https://github.com/eliottcassidy2000/each-problem/commit/f1e995a2abf4e42f7d6a10ad579e0158350fc12b). This is a named scan-spectrum and cut-crossing theorem, not a new Hardy bound, universal compressor, or Hamilton conjecture proof.
+
+Independent review: PASS on exact signed move counts, affine residue distribution, locality counterexample, and dyadic cut/transition laws.

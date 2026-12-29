@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2646,
-  "next_id": "mac-mini:2026-06-30:S41",
+  "next_index": 2647,
+  "next_id": "mac-mini:2026-06-30:S42",
   "completed": [
     {
       "index": 2283,
@@ -6388,6 +6388,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02645-height-to-rational-generating-function.md",
           "commit": "20f53cb218de570f53654610e99eab817522f2f1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2646,
+      "id": "mac-mini:2026-06-30:S41",
+      "source": "d008f053584c0a17401cc16b88f71ded9e40d8bd",
+      "output": "lonely-runner/erdos-named-02646-mac-mini-s41-mixed-radix-product-gap-sharp.md",
+      "commit": "03026ace650bcd6adb87874aef4f5691c32d9cf2",
+      "proof": "All mixed-radix collision-free progression-product masks satisfy sharp leading log squared lower bound and binary-factor rigidity via LCM-scaled digit variance; Smith unit norm persists.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/marked-integral-lattice/erdos-02646-mixed-radix-variance-fence.md",
+          "commit": "cd328346d35c8414c7307259f2f1fa2dbc74fbc1",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02646-binary-sharp-mixed-radix-gap.md",
+          "commit": "c9ef205bd1ac82abfada467ed6258c4bad4189e1",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02646-digit-address-variance-to-fourier-gap.md",
+          "commit": "5bb5f99c216322a9a6230ec376887c5bb70396db",
           "verified": true
         }
       ]

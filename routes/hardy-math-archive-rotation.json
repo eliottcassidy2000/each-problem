@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 393,
+  "next_index": 394,
   "completed": [
     {
       "index": 5227,
@@ -3483,6 +3483,13 @@
       "id": "S116h7",
       "commit": "f4abaa48fe0288cf2929f2e0f7f5a30f4e680cb3",
       "path": "arithmetic-tensor-geometry/hardy-math-lap-579-s116h7-reciprocal-cycle-norm-defect.md"
+    },
+    {
+      "index": 393,
+      "id": "kind-pasteur:2026-03-15:S116i",
+      "commit": "051eeeac52f0b818a83885293f25e1c335fd0bce",
+      "publication_commit": "871b24a53561f9fe3645780dd00b1cc43301731d",
+      "path": "research/group-theory/hardy-transfer-580-cayley-formal-group-lift-obstruction.md"
     }
   ],
   "initial_manifest": {

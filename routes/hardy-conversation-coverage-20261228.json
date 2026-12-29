@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 44,
+  "next_chunk": 45,
   "completed": [
     {
       "chunk": 66,
@@ -674,6 +674,15 @@
       ],
       "commit": "1766f2e9a7ffa1cc79ad4fd62b9b17f3fc1bf884",
       "topic": "paired tournament joint score Ferrers margins, primitive hidden lattice, optimal coordinate banks and binary switch connectivity"
+    },
+    {
+      "chunk": 44,
+      "lines": [
+        21501,
+        22000
+      ],
+      "commit": "90bef96eb7898a45480120da3d2182bc57f7945a",
+      "topic": "Chan–Pak ternary difference-four branch exact sqrt-height density via 36-state carry automaton"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

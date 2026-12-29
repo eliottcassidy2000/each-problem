@@ -220,6 +220,6 @@ for(let n=3;n<=10;n++){let m=Math.floor(n/2),e=n%2,kept=0,tests=0,hist={},masks=
 }
 let all=new Set(allHeight);for(let d of [1,3,5,9,11,13])for(let h of allHeight)if(d*d*h<=cap)all.add(d*d*h);
 let strongMissing=[],missing=[];for(let h=3;h<=cap;h+=2){if(!allHeight.has(h))strongMissing.push(h);if(!all.has(h))missing.push(h)}
-console.log({old8:old8.length,strongMissing,missing});store("sc213auditresult",{out,old8:old8.length,strongMissing,missing});
+console.log({old8:old8.length,strongMissing,missing});
 
 ```

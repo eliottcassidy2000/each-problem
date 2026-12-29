@@ -1970,7 +1970,23 @@
         "polygonal simplex Moore",
         "Schanuel conditional scope"
       ]
+    },
+    {
+      "id": "T29.2",
+      "commit": "0cfc5eb23aceba732395e72604cb610b85308715",
+      "topics": [
+        "Euler quartic Fermat factor ansatz",
+        "power identity cutoff",
+        "Chan–Pak pack polynomial carry",
+        "SCC height budget",
+        "Gilbreath Lucas XOR Fibonacci",
+        "level 11 Frobenius Gaussian clock",
+        "Ye–Zhang factorization",
+        "Eisenstein Gaussian norms",
+        "Moore57",
+        "Zsigmondy"
+      ]
     }
   ],
-  "next": "T29.2"
+  "next": "T19.2"
 }

@@ -1,0 +1,28 @@
+# S20cc: actual two-vertex descent is a convex embedding and a multivalued projection
+
+Source [S20cc complement merge and proposed descent](https://github.com/eliottcassidy2000/math/commit/5a198167823769c873d27c3e2614a80a13e42f43), transfer 1083. Small complement-merged graphs K2 and K3 are undirected graphs, not canonical tournaments or proof of Cayley–Dickson descent. The merged vertex count does not scale as n−2. Here is the genuine metric relationship at n and n−2.
+
+For tournament classes, the simple flip graph distance equals minimum labeled arc Hamming distance after arbitrary relabeling: any actual flip sequence projects; conversely every quotient walk can be lifted stepwise, relabeling the next edge witness to the current board. For converse-merged classes the distance further minimizes over comparing to the converse. All these are honest shortest-path metrics.
+
+Let B(T)=s→T→t, with s→t, adding one true universal source and one true universal sink. Both are unique on the padded board. B commutes with converse up to swapping s,t and gives an **isometric, strongly geodesically convex induced embedding** of the simple metagraph at n−2 into n, both before and after converse merging.
+
+Proof of isometry. In an optimal labeled comparison of padded U,V, their actual sources must match. If U has source x but V has source y!=x in the alignment, transpose x,y in V. For each other vertex k, the disagreement on xk is removed because both sources beat k. The disagreement on yk changes by at most the amount removed on xk: if the previous V xk was already forward, V yk stays forward; otherwise a possible increase is at most one. Additionally xy changes from disagreement to agreement. The total distance drops by at least one, contradicting optimality. The dual argument aligns sinks without disturbing the matched sources. Once aligned, padding contributes zero mismatches, leaving the literal optimal distance of the cores. This proves isometry and induced adjacency. For strong geodesic convexity, lift an arbitrary shortest quotient path between padded endpoints. Its length equals minimum endpoint Hamming distance, hence a lifted path has no redundant flip (Hamming distance between its endpoint labels must equal the length). Those labels align the canonical padding by the strict exchange argument. The padded incident arcs agree at both endpoints and therefore are never flipped along the lifted shortest path. Every intermediate vertex remains in the padded image. Converse merging works identically since the complement of a padded board is another padded board. Iterating gives the exact embedding at each number of source/sink pairs and the corresponding deletion inverse on its image.
+
+## Exact nearest-padded distance from arbitrary class
+
+For arbitrary T on n>=3, let d^+(v) be its outdegree. Distance to the source/sink padded subgraph equals
+[
+\min_{x\ne y}\{n-1-d^+(x)+d^+(y)-\mathbf 1[y\to x]\}.
+]
+Choose which vertices will be source x and sink y. Every inconsistent incident arc must flip, and the shared inconsistent xy (if y→x) has been counted twice, giving the subtraction. All other arcs can remain unchanged and the resulting middle board is T\{x,y}. Thus the bound is attainable for every pair, and any closest padded board must arise by a minimizing pair and no unrelated flips. This gives an exact local concrete repair budget and complete nearest-padded image set, not a universal canonical map.
+
+In particular the convex image is NOT gated, because there can be distinct closest classes. At n=5 use mask4 (bit1 for edge i→j, i<j, pairs lexicographic zero-based), with named scores [1,1,2,2,4]. Exactly the pairs (4,0) and (4,1) minimize the formula, both cost1; their core Hamilton counts are 1 and3. These produce distinct padded classes even after quotienting converse, so no unique nearest projection exists. Direct literal enumeration of the twenty ordered pairs verifies this witness. Also no equivariant selection of two vertices for deletion exists on all tournaments: at order3 or any odd vertex-transitive circulant of order>=3, an invariant proper two-element subset cannot exist. This does not preclude a deletion rule defined on the padded image by its unique extrema.
+
+## Crosswalk
+
+- [Rooted size change](https://github.com/eliottcassidy2000/math/commit/a1e827f618dd6850052af16d097fe3044eed9bb3) separates vertex-rooted types from unmarked cards.
+- [Source padding](https://github.com/eliottcassidy2000/math/commit/f222bb745fc93a3a421032c3a88b43aeed984e76) and [articulation/clean-cut repair](https://github.com/eliottcassidy2000/each-problem/commit/1aee3db69d7d9545fd9e517c4fd898cba948c351) preserve an actual separated boundary. The strict exchange above is the two-extrema analogue with a graph-geodesic conclusion.
+- [Marked path and endpoint jet](https://github.com/eliottcassidy2000/math/commit/95b55e703be284d4a61b3fc91268dd6b68e594e1) retains attachment endpoints; the minimizer needs both named endpoints, not H alone.
+- Peer [Littlewood's physical switch/run studies](https://github.com/eliottcassidy2000/each-problem/commit/05df69d8e979e3c5fe764030b629e64100621719) make a similar distinction between changing a route while retaining parity marks and actually changing the geometry. The [S20cb complement edge theorem](https://github.com/eliottcassidy2000/each-problem/commit/2f32cafe5a57441c04dc8593fa6e9170599eb15a) prices the independent quotient, not vertex deletion.
+
+Thus a genuine two-size recursion exists as an isometric induced subgraph with explicit inverse there. It neither identifies the entire merged quotient with a smaller tournament nor proves Chan–Pak or another open conjecture.

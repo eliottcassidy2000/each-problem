@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2610,
-  "next_id": "mac-mini:2026-06-29:S31",
+  "next_index": 2611,
+  "next_id": "mac-mini:2026-06-29:S32",
   "completed": [
     {
       "index": 2283,
@@ -5374,6 +5374,34 @@
           "repo": "translations",
           "path": "research/erdos-02609-root-gap-to-midpoint-dictionary.md",
           "commit": "f1bdfcbe6bfa6dd5729e27382a46ae6891a998f1",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2610,
+      "id": "mac-mini:2026-06-29:S31",
+      "source": "d1bb904a0dd85fb18d5b920c64e1a39714b83331",
+      "output": "lonely-runner/erdos-named-02610-mac-mini-s31-cycle-product-smith-collision.md",
+      "commit": "05dcc9197bb14fae633d746f4c1e138942844968",
+      "proof": "Exact all-odd-order cycle product and Gram 2-primary Smith law; named sector Möbius decoder, first order-63 two-shift gcd-bank collision and seventh trace separation.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/erdos-02610-marked-cyclotomic-smith-sectors.md",
+          "commit": "a5d17765af33368fc9eb3f6ba181f643832032c9",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02610-sixty-three-seventh-trace.md",
+          "commit": "1d2ca1336cc490afc3df91e96dbea4e1eaa2e73c",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02610-cycle-gram-to-divisor-smith.md",
+          "commit": "28b385d4c42c71b07a614bd86c67a530c1eeaa17",
           "verified": true
         }
       ]

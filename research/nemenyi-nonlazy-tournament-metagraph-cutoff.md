@@ -1,0 +1,14 @@
+# Nonlazy quotient cutoff, despite labeled parity periodicity
+
+Archive close-out S90dn https://github.com/eliottcassidy2000/math/commit/f5851d2bc471b82de1e151c61d5e4853ac591930. Extend the continuous-time [cutoff theorem](https://github.com/eliottcassidy2000/each-problem/commit/05a4682c6524fa2e97d2e4e1dbf0217f9a145efd) to the literal discrete chain, one uniformly random arc reversed per step. It has worst-start TV cutoff at (3/8)N log n and O(N) window. The labeled chain is periodic, so projecting it before comparing to equilibrium is essential.
+
+As before use the uniform relabel mixture from a fixed signed board x. Its initial Walsh coefficients are a_A=Eπ χ_A(πx), indexed by edges A. The chain at steps t multiplies a_A by (1−2|A|/N)^t. For low degrees k≤N/2, the squared multipliers are ≤e^(−4tk/N). Write q=e^(−4t/N). Then the low-degree contribution to chi-square is at most Eπ∏_e(1+q x_e(πx)_e)−1 ≤ exp(2n³ q²)−1 by the permutation bounded-difference proof.
+
+**High degrees are controlled separately.** For B complement of A, |B|=j<N/2, the coefficient of A equals a fixed sign χ_E(x) times b_B=Eπ sign(π)χ_B(πx). This is because the orientation product on all edges changes by sign(π). If B leaves two vertices isolated, their interchange flips sign(π) while preserving χ_B, so b_B=0. In particular all degrees j<ceil((n−1)/2) vanish. Moreover for 0<r<1,
+Σ_B r^|B| b_B² = Eπ sign(π)∏_e(1+r x_e(πx)_e)
+≤ Eπ∏_e(1+r x_e(πx)_e)≤exp(2n³r²).
+The equality follows by using two independent permutations and their relative permutation. Each product is positive, so dropping sign gives the inequality. For t=(3/8)N log n+cN and n large, q~n^−3/2 e^−4c. Apply this bound at r=2q. The high-degree chi-square contribution is ≤2^−ceil((n−1)/2) exp(8n³q²), tending to zero for each fixed c. Thus the continuous-time upper estimate survives unchanged asymptotically.
+
+Lower bound from transitive start, again count directed triangles. Its degree-two centered wedge polynomial has mean displacement Δ=binom(n,3)(1−4/N)^t/4. The variance has three classes: same monomial O(n³); pairs sharing one edge O(n⁴) times O((1−4/N)^t); disjoint pairs O(n⁶) times |(1−8/N)^t−(1−4/N)^(2t)|. For large n the last difference is ≤ t(16/N²)(1−4/N)^(2t−2), by telescoping powers. Hence the disjoint contribution divided by Δ² is O(t/N²)=o(1) throughout the window t=O(N log n). At t=t_n−cN, the other two contributions relative to Δ² are O(e^−8c)+o_n(1). Chebyshev gives the same matching lower limit. This proves the literal discrete cutoff, with integer rounding of t harmless.
+
+This is precisely the complement signed Walsh register the old eigenvalue census did not control. It relates the peer's neutral-bank blind-radius result to a different issue: top eigenmodes are suppressed by unlabeled permutation symmetry, not absent merely because a few local flips are neutral. No exact window-profile claim or Hamilton-value spectrum conclusion.

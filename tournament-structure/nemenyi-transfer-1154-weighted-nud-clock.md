@@ -1,0 +1,9 @@
+# Transfer 1154 — all weighted NUD clocks
+
+Source [Opus S116](https://github.com/eliottcassidy2000/math/commit/c6814dea8abefeb3f3703d664b4d48a88343a9aa), index 751.
+
+Let W_n(t)=sum_{permutations with no adjacent descending consecutive values} t^{a}, where a counts adjacent ascending consecutive values. This polynomial interpolates the Hertzsprung count t=0, the no-unit-descent count t=1, and the archived variance count t=2. Its formal OGF is F(B_t(z)), F(z)=sum j!z^j, B_t(z)=z/(1−(t−1)z)+z/(1+z)−z.
+
+Proof: expand each ascending event as 1+(t−1)I and each descending event as 1−I. Select bonds between labels i,i+1. Any connected run of selected bonds must have uniform direction in a permutation, because mixed directions would demand a vertex have two predecessors or successors. A run of length l contributes (t−1)^l+(-1)^l. Partition the value interval into singleton and consecutive runs (each run has its signed weight), and order the resulting blocks in j! ways. The block OGF is B_t. At t=2 it is z(1+z²)/(1−z²), giving W_n(2)−n!=K_n. This also fixes the archived multiplicative normalization: K_n=4^{n−1}Var(H)/n!, not Var(H)n!/4^{n−1}.
+
+**For any prime p and t in F_p, W_{n+p(p−1)}(t)=W_n(t) mod p when n>=p.** Over F_p, F truncates at degree p−1. The reduced denominator of B is a product of distinct linear factors with nonzero roots in F_p, including when t=0 (coincident factors combine) or t=1 (one absent). It divides 1−z^{p−1}, so its p-th power divides Q=1−z^{p(p−1)}. B has numerator degree at most denominator degree+1. Consequently QF(B) has degree <=p(p−1)+p−1. Coefficients beyond this vanish, giving the periodicity. This proves an exact family of residue clocks, not just a single weighted moment. The formal identity also gives integer coefficients of W_n(t) despite its alternating expansion. No assertion about real-valued asymptotic period.

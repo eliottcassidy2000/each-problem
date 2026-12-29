@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **656 = opus:2026-03-20:S92m**, completed **1058/5432**.
+The audit recovery is complete. Current next index **659 = opus:2026-03-20:S92p**, completed **1061/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1488,3 +1488,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1056 | 653 | opus:2026-03-20:S92j | [Exact fifth and seventh Paley cycle counts and named overlap law](../research-transfers/nemenyi-1056-paley-seven-cycle-law.md) — cab70f4bdde294f374791c4326194e7439f9111c |
 | 1057 | 654 | opus:2026-03-20:S92k | [Integral fourth spectral moment gap for skew circulants](../research-transfers/nemenyi-1057-skew-fourth-moment-gap.md) — 3164b67b8c30ad87f0d412dcf560cc4d03ff4a03 |
 | 1058 | 655 | opus:2026-03-20:S92l | [Prime-order tournament residues via Wilson and Fermat quotients](../research-transfers/nemenyi-1058-burnside-wilson-fermat-quotient.md) — 2e6e881190c14c88e774d390b751c8d0bf46bfbb |
+| 1059 | 656 | opus:2026-03-20:S92m | [Odd-cycle conflict components recover nontrivial strong components](../research-transfers/nemenyi-1059-conflict-SCC-components.md) — d918bf83b0ffac6244224cb85c211b6405219689 |
+| 1060 | 657 | opus:2026-03-20:S92n | [Integral Chebyshev–torsion Möbius transform and discriminant](../research-transfers/nemenyi-1060-chebyshev-torsion-discriminant.md) — 07bc45fe6f9ef6a7a5732008dbbdca48a35777fe |
+| 1061 | 658 | opus:2026-03-20:S92o | [Exact maximal common divisor of shifted Eisenstein norms](../research-transfers/nemenyi-1061-eisenstein-shift-resultant.md) — 3bb06f3ee43e349b87f52c889c05449eb5b751ac |

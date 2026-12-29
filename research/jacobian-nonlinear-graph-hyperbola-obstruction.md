@@ -1,0 +1,9 @@
+# Nonlinear graph slices cannot descend through the first two Alpöge outputs
+
+The affine-plane obstructions in https://github.com/eliottcassidy2000/each-problem/commit/435e5b043b47f21b05f47d9dd2b97424a77ebd3e leave nonlinear slices. This note excludes an entire nonlinear class for one fixed projection (not all projections).
+
+Write the Alpöge map as (P,Q,R), with t=1+xy, B=t² z+y²(1+3t), P=tB and Q=y+3xB. The source map and its three-dimensional scope are independently formalized at https://devel.isa-afp.org/entries/Jacobian_Counterexample.html. Let z=f(x,y) be an arbitrary polynomial graph over the x,y-plane and project to (P,Q). Then, on the whole hyperbola t=0, its planar Jacobian is exactly 2/x³, independent of f. Consequently it is neither constant nor a Keller counterexample. Postcomposing (P,Q) by any invertible affine transformation merely multiplies the determinant by a nonzero scalar, and reparametrizing the entire graph by a polynomial automorphism has the same constant-factor effect. The same local obstruction applies to rational f regular at the generic point of the hyperbola.
+
+Proof: use coordinates (t,x) with y=(t-1)/x. On t=0, B=x^(-2), P=0 and Q=2/x. Consequently P_t=x^(-2), P_x=0 (derivative holding t constant), and Q_x=-2/x². Thus det d(P,Q)/d(t,x)=-2/x^4. Since det d(t,x)/d(x,y)=-x, the planar determinant restricted to t=0 is 2/x³. Only regularity was needed so that t² f vanishes on the hyperbola. A pole can invalidate the calculation, but is not a polynomial graph. The original 3D map remains locally invertible there: the obstruction belongs to the chosen projection and slice, not to the original determinant.
+
+The known rational two-point collision lies on a different t-fiber; an argument checking only slices containing those points would not detect this obstruction. This is not a solution of the planar Jacobian problem and does not exclude nonlinear graphs aimed at other output projections.

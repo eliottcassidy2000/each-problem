@@ -1,0 +1,8 @@
+# Transfer 3105: the sector-cover Newton expansion has a missing-count-dependent exact Bonferroni sign
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1305-from-kind-pasteur-2026-06-22-kps-s31t-the-3-set-venn-bonfe.md (blob f15c62d4f051e78c2b4e073a60963f34940a3029).
+
+At a fixed slow phase let m≥1 sectors be missing from the core. Let c_j≥0 be counts of far labels falling into each missing sector. Labels landing in already-hit sectors play no role. For each selected subset S of far labels, define f(S)=1 if S fills all missing sectors. Its subset Möbius coefficient is zero unless S hits every missing sector and contains no outside labels; in the latter case it is (−1)^(|S|−m). Proof by factoring the product of the m nonempty-selection indicators. Therefore the packet generating polynomial is F(z)=∏_{j=1}^m [1−(1−z)^{c_j}], with coefficient T_r(x)=[z^r]F. If some c_j=0 all coefficients vanish; otherwise F(1)=1.
+
+Exact remainder: write F(z)=z^m Σ_{0≤k_j<c_j}(1−z)^(Σ k_j). For R≥m, put L=R−m. The degree-R partial sum evaluated at1 equals
+1 + (−1)^L Σ_{k: K=Σ k_j>L} binom(K−1,L).
+This is the elementary truncated alternating binomial identity, applied on each k tuple (the K=0 term is1). In particular it is an UPPER bound exactly for even R−m, LOWER for odd R−m (ties if sum zero). The third-order bank is upper on m=1,3, lower on m=2, and completely blind when m≥4. For example m=2 and c_1=c_2=2 gives T2=4,T3=−4, T4=1, so the proposed third-order upper is 0 despite complete coverage. This is a pointwise correction, stronger than the archive's numerical slack observation. Integrating without recording m is not valid; conditional on each missing-count band the exact sign holds. It does not certify the proposed cap.

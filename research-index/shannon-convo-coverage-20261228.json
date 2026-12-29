@@ -1681,9 +1681,20 @@
       "path": "research/shannon/C021-golden-ferrers-lucas-dilation-cutoff-20261229.md",
       "finding": "Exact Lucas cutoff for golden Ferrers scale and parity-dependent three-step transport.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 39,
+      "range": [
+        15462,
+        15966
+      ],
+      "commit": "43b875c7e5561432ffe479e0b7624ced534bd3ea",
+      "path": "research/shannon/C039-perfect-ladder-and-pell-palindrome-20261229.md",
+      "finding": "Exactly three even-perfect prime-base ladder rungs, complete Pell palindrome ceiling family.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 39
+  "next_chunk": 99
 }

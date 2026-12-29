@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 45,
+  "next_chunk": 46,
   "completed": [
     {
       "chunk": 66,
@@ -683,6 +683,15 @@
       ],
       "commit": "90bef96eb7898a45480120da3d2182bc57f7945a",
       "topic": "Chan–Pak ternary difference-four branch exact sqrt-height density via 36-state carry automaton"
+    },
+    {
+      "chunk": 45,
+      "lines": [
+        22001,
+        22500
+      ],
+      "commit": "102f5f7887ac25e0f1adbd87be64a982c7403579",
+      "topic": "factorial-weighted residual observer exact prefix separation, alphabet threshold and zero-dimensional metric entropy"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

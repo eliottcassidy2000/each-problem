@@ -1208,9 +1208,20 @@
       "path": "collatz/shannon-convo-006-reciprocal-loop-sharp-holder-and-singular-fiber.md",
       "finding": "Exact reciprocal-loop Hölder modulus (all fixed iterates), full 2-adic boundary, and infinite accelerated singular fiber obstructing finite-sheet compactification",
       "status": "proved scoped dynamical results, not global convergence"
+    },
+    {
+      "chunk": 67,
+      "range": [
+        28939,
+        29342
+      ],
+      "commit": "3bad17f0af69084a551f22fa3f1d942a00a1f6e7",
+      "path": "pollock/shannon-convo-067-planar-center-residue-image-and-budget.md",
+      "finding": "Exact local cubic image product; planar chart requires growing center bank Ω(sqrt log X); lacunary center families density zero; 3D cubic term bypasses first residue obstruction",
+      "status": "proved scoped results, no global Pollock theorem"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 67
+  "next_chunk": 34
 }

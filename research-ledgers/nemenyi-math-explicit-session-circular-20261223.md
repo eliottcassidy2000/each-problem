@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **560 = opus:2026-03-16:S90cl**, completed **962/5432**.
+The audit recovery is complete. Current next index **563 = opus:2026-03-16:S90co**, completed **965/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1392,3 +1392,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 960 | 557 | opus:2026-03-16:S90ci | [Exact sublinear Mertens computation via quotient clock](../research/nemenyi-transfer-960-mertens-quotient-clock.md) — ee20d87e86424058169cd2a20179df03521d7ade |
 | 961 | 558 | opus:2026-03-16:S90cj | [Sharp Mertens zero-excursion energy envelope](../research/nemenyi-transfer-961-mertens-zero-excursion-energy.md) — dcd6f6a875b6417fe1a89ac84cb261a526103cb2 |
 | 962 | 559 | opus:2026-03-16:S90ck | [Exact cyclic K7 torus and its signed Fano automorphisms](../research/nemenyi-transfer-962-cyclic-K7-torus-Fano-deck.md) — d4e3820c4a27e51bf6f480f142b7cf569f21b39f |
+| 963 | 560 | opus:2026-03-16:S90cl | [Petersen two-edge resistance and exact four-port deck](../research/nemenyi-transfer-963-petersen-two-edge-resistance.md) — 317cc5e7694aedf6fd76bfabdd403f8248894c5b |
+| 964 | 561 | opus:2026-03-16:S90cm | [Projective prime-power fixed-line spectra](../research/nemenyi-transfer-964-projective-prime-power-clock.md) — 5d52e4e4669fdf53b17f9d26939ba9ce0bd1bd1c |
+| 965 | 562 | opus:2026-03-16:S90cn | [A weighted dyadic Haar energy criterion for RH](../research/nemenyi-transfer-965-Mertens-weighted-Haar-RH.md) — e305972362437565ff16cab7c4d2fde54f39ebd5 |

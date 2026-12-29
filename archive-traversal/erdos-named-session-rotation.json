@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2587,
-  "next_id": "mac-mini:2026-06-29:S8",
+  "next_index": 2588,
+  "next_id": "mac-mini:2026-06-29:S9",
   "completed": [
     {
       "index": 2283,
@@ -4730,6 +4730,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s7-claim-a-to-weighted-interval-coverage.md",
           "commit": "a2d21505f72519bf704f01fb4620d7572719fd46",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2587,
+      "id": "mac-mini:2026-06-29:S8",
+      "source": "94b22200c81435f4bbb729d8b58e314df6508feb",
+      "output": "chan-pak/erdos-named-02587-mac-mini-s8-palindromic-second-moment-domino-runs.md",
+      "commit": "0e97fa9c29edb16e1ed38cf2a445102152f834bd",
+      "proof": "Exact palindromic Hamilton half-system second moment via adjacent shared-edge domino runs; relative variance 1/(2m)+O(m^-2)",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/ownership-tournament/erdos-mac-s8-palindrome-overlap-domino-runs.md",
+          "commit": "4efd96c2550dbbff48e79bfd7c19b78e6fa4532a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "651/erdos-mac-s8-palindrome-second-moment.md",
+          "commit": "ddd5f89e84820bc40b6bd9ce07562e553deb6066",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s8-half-path-pair-to-domino-partition-function.md",
+          "commit": "7ab8431040f95c68bb0c4fdf28bfd7375aeae3df",
           "verified": true
         }
       ]

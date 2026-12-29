@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2595,
-  "next_id": "mac-mini:2026-06-29:S16",
+  "next_index": 2596,
+  "next_id": "mac-mini:2026-06-29:S17",
   "completed": [
     {
       "index": 2283,
@@ -4954,6 +4954,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s15-single-replacement-to-two-line-spectrum.md",
           "commit": "0c405b367ddfadacdc11e67bb907d80994ab6d8f",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2595,
+      "id": "mac-mini:2026-06-29:S16",
+      "source": "b5c6d08d42f24bfdf117d78bf7d1e3538b0f7753",
+      "output": "lonely-runner/erdos-named-02595-mac-mini-s16-farey-clearance-critical-window.md",
+      "commit": "387c781c7d8ba32fc6c53750c4cce8c7c649a966",
+      "proof": "Exact AP Farey clearance distribution; continuous normalized law and uniform growing near-critical K-window asymptotic with logarithmic cusp; corrected subtorus density",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/local-update-global-read/erdos-mac-s16-farey-critical-clearance-distribution.md",
+          "commit": "8b16e5278a6d0d3e7fd0838b180029c8a8045055",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "3/erdos-mac-s16-three-halves-critical-window-constant.md",
+          "commit": "a652cebb0179055cd7654f96332d278c1a47556b",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "lonely-runner/erdos-mac-s16-AP-clearance-to-Farey-tents.md",
+          "commit": "110bc2916b67f7ba2d223b82ae5638f8627a1602",
           "verified": true
         }
       ]

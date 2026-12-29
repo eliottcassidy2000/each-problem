@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2642,
-  "next_id": "mac-mini:2026-06-30:S37",
+  "next_index": 2643,
+  "next_id": "mac-mini:2026-06-30:S38",
   "completed": [
     {
       "index": 2283,
@@ -6276,6 +6276,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02641-dyadic-residue-chain-to-cyclotomic-product.md",
           "commit": "4edfac1f645788e3a7e2f308f16007187eb0f098",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2642,
+      "id": "mac-mini:2026-06-30:S37",
+      "source": "6d860f66aecf99b8310321b7773c4c5a8c6c470e",
+      "output": "lonely-runner/erdos-named-02642-mac-mini-s37-four-root-gap-and-unit-collapse.md",
+      "commit": "56aec8af3f54336c87a80455491ec7084223ca82",
+      "proof": "Exact minimum and equality for four distinct odd-circle roots; superpolynomial explicit prime-mask small Fourier gap with unit augmentation determinant.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02642-unit-mask-small-singular-mode.md",
+          "commit": "f7641106d9a61251707f2525ef1a20aff1c70384",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02642-four-site-odd-circle-gap.md",
+          "commit": "044c071ee0c3a84d85f4c05f3a63f5e39a50fbf0",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02642-odd-cycle-gap-to-mask-products.md",
+          "commit": "7befe54ec2f5938aa86952818c2a90c7d3dcf377",
           "verified": true
         }
       ]

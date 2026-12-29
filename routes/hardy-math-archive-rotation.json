@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 332,
+  "next_index": 333,
   "completed": [
     {
       "index": 5227,
@@ -3117,6 +3117,12 @@
       "id": "opus:2026-03-14:S71j",
       "commit": "bec909fbc81edbbc188a619de37009efa00c1354",
       "path": "research/hardy-s71j-sylvester-simplex-corner-dual-affine-matroid.md"
+    },
+    {
+      "index": 332,
+      "id": "opus:2026-03-14:S71k",
+      "commit": "12c9a884fe6bcaa1559d1491bd36fb7944e41b86",
+      "path": "research/hardy-s71k-baer-fibonacci-dyadic-projective-clock.md"
     }
   ],
   "initial_manifest": {

@@ -14,3 +14,16 @@ A useful bound when q is prime: if h has order ℓ≤q−1, the first ℓ blocks
 
 Independent exact control: exhaustive reachable sets for all q≤1001 coprime6, recording the first saturating depth.
 There were 333 moduli; the largest first-saturation block count was 31, at q=145, 725. Such finite checks do not establish a sublinear worst-case bound.
+
+
+## Prime q: sublinear q-only exponent tariff using all equal-clock words
+
+For prime q≥5, choose r≥1 with (4/3)6^r<q (for the few small primes use the two-choice construction). Fix K=2r. All positive compositions k_1+...+k_r=K yield maps
+    x -> (3^r x+C)/2^K, C=sum_{i=0}^{r-1}3^(r-1-i)2^(k_1+...+k_i).
+There are b=binom(2r−1,r−1) distinct integers C: v2(C−3^(r−1))=k_1 when r≥2, and dividing and subtracting the next 3-power recursively recovers all but the final k_r, fixed by K. Also C≤3^(r−1)+2^(K−r+1)(3^(r−1)−2^(r−1)) < (4/3)6^r. Thus all b survive distinctly modulo q. The block has common slope, so after t blocks its additive correction support is a sum of t scaled translates of this same bank. Cauchy–Davenport gives at least min(q,1+t(b−1)) elements. Indeed for A,B with a+b−2<q, if their sumset had size a+b−2 or less, multiply linear factors (X+Y−c) over a containing set of that size. The coefficient of X^(a−1)Y^(b−1) is a nonzero binomial mod q, contradicting vanishing on A×B by Lagrange interpolation; larger sizes reduce by taking subsets. So t=ceil((q−1)/(b−1)) suffices for r≥2. 
+
+As q grows, take r=(log q)/(log 6)+O(1). Stirling's estimate gives b=Θ(4^r/√r), and the q-only halving cost 2rt is
+    O(q^(1−log_6 4) (log q)^(3/2)),
+where 1−log_6 4 = 0.226294... . (Small r<2 uses the initial construction.) This is a substantially sublinear prime-shore schedule independent of ord_q(2), not an exponent bound for full physical inverse lifts. The new equal-clock words require literal positive compositions, and every one has exactly the same slope and cost. Unlike a pure multiplicative digit bank, no clock-wrap penalty occurs. To extend beyond prime q, need a composite sumset/quotient bound; to make this physical, need a ternary guard on the prescribed terminal integer.
+
+Exact composition enumeration r=2..8 (r, number, max C): [[2,3,11],[3,10,89],[4,35,635],[5,126,4241],[6,462,27251],[7,1716,170969],[8,6435,1056395]].

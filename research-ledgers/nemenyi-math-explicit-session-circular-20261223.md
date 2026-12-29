@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **623 = opus:2026-03-17:S91g**, completed **1025/5432**.
+The audit recovery is complete. Current next index **626 = opus:2026-03-17:S91j**, completed **1028/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1455,3 +1455,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1023 | 620 | opus:2026-03-17:S91d | [Negative valuations recover the exact flip denominator](../tournaments/nemenyi-s91d-trace-padic-denominator-recovery-20261229.md) — 54b3173f58dea4ca5e929a2ccfc01fab4c28609a |
 | 1024 | 621 | opus:2026-03-17:S91e | [A single prime heat trace generates the full denominator field](../tournaments/nemenyi-s91e-heat-trace-primitive-radical-20261229.md) — 03353e486f84a4709b8acf0eed45ca0988e7a755 |
 | 1025 | 622 | opus:2026-03-17:S91ef | [Finite algebraicity certificate and two-probe counterexample](../tournaments/nemenyi-s91ef-heat-commensurability-finite-certificate-20261229.md) — e850fdb5f47964a08388483c19b8a606e93a7856 |
+| 1026 | 623 | opus:2026-03-17:S91g | [Exact prime-power torsion slopes, including the dyadic failure](../number-theory/nemenyi-s91g-formal-group-torsion-newton-slopes-20261229.md) — 43f5f1c5cc000cccc0d07d024c5bbeeba4a90c10 |
+| 1027 | 624 | opus:2026-03-17:S91h | [The exact additive ranker is a Laplacian estimator, not Bradley–Terry](../tournaments/nemenyi-s91h-formalrank-exact-least-squares-and-batch-obstruction-20261229.md) — 4a02702949de9de9f4b6f1d494b68921072e14c0 |
+| 1028 | 625 | opus:2026-03-17:S91i | [The 29 trick gives exact spectral recovery, not three independent hashes](../tournaments/nemenyi-s91i-denominator-prime-classification-20261229.md) — 45a160472c74519620662eccf6c0ba087bdd66e1 |

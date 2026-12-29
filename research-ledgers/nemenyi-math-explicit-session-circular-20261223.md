@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **626 = opus:2026-03-17:S91j**, completed **1028/5432**.
+The audit recovery is complete. Current next index **629 = opus:2026-03-17:S91m**, completed **1031/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1458,3 +1458,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1026 | 623 | opus:2026-03-17:S91g | [Exact prime-power torsion slopes, including the dyadic failure](../number-theory/nemenyi-s91g-formal-group-torsion-newton-slopes-20261229.md) — 43f5f1c5cc000cccc0d07d024c5bbeeba4a90c10 |
 | 1027 | 624 | opus:2026-03-17:S91h | [The exact additive ranker is a Laplacian estimator, not Bradley–Terry](../tournaments/nemenyi-s91h-formalrank-exact-least-squares-and-batch-obstruction-20261229.md) — 4a02702949de9de9f4b6f1d494b68921072e14c0 |
 | 1028 | 625 | opus:2026-03-17:S91i | [The 29 trick gives exact spectral recovery, not three independent hashes](../tournaments/nemenyi-s91i-denominator-prime-classification-20261229.md) — 45a160472c74519620662eccf6c0ba087bdd66e1 |
+| 1029 | 626 | opus:2026-03-17:S91j | [Exact anytime evidence for the streaming comparator](../statistics/nemenyi-s91j-anytime-pairwise-evidence-20261229.md) — 0e65482b5a2babe7e7cc2789e5b6bd09a4bc8e69 |
+| 1030 | 627 | opus:2026-03-17:S91k | [Exact comparison register information lower bound](../statistics/nemenyi-s91k-streaming-pair-register-lower-bound-20261229.md) — 9c34c6519c5094f1938469cc86305aa46e33766a |
+| 1031 | 628 | opus:2026-03-17:S91l | [Exact quotient spectral gap versus actual mixing time](../tournaments/nemenyi-s91l-oracle-gap-versus-mixing-20261229.md) — 5755f3274132bceef25d0f88e406bfa9c2927f9b |

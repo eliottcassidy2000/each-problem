@@ -1,0 +1,19 @@
+# S20cq: exact selector overhead for adaptive tournament codecs
+
+Transfer 1323, index1059. [Pinned S20cq](https://github.com/eliottcassidy2000/math/commit/6887717690362403520f3084e2616b51e656871d) records empirical multi-backend lossless image/video/audio codec wins. The commit contains a sprint summary, not sufficient inputs to independently reproduce its performance numbers. Here is a mathematical bound on adaptive code selection, which distinguishes causal compression from a post-hoc best-backend scoreboard. No audio is generated or reconstructed.
+
+Let a finite (or countable) source alphabet Ω be encoded by K valid prefix-free binary codecs of lengths ℓ_i(x). Assume every source object is available in each codec (or use +∞ for unsupported objects). Let ℓ_*(x)=min_iℓ_i(x) and S=Σ_{x∈Ω}2^{-ℓ_*(x)}; assume S>0. Since max_i a_ix≤Σ_i a_ix, Kraft implies S≤K.
+
+**Theorem.** The least nonnegative integer c for which a new prefix-free code can guarantee ℓ_new(x)≤ℓ_*(x)+c for every x is
+```
+c=max(0,ceil(log₂ S)).
+```
+Indeed any such code must have Kraft sum at least 2^(−c)S, so ≤1 forces the bound. Conversely the lengths ℓ_*+c satisfy Kraft exactly or with slack; Kraft–McMillan supplies a prefix-free code with those lengths. Thus actual overlap of preferred code lengths governs the necessary worst-case additive selector cost; a naïve codec index of ceil(log₂ K) bits is sufficient but may be suboptimal. The theorem is about existence and may not yield an efficient decoder retaining given backend formats.
+
+For exact prefix codes with disjoint preferred mass S close to K, no universal "free selector" claim is possible. With all backends identical, S≤1 and c=0. More generally a mixture weight p_i>0 summing1 gives probability mass q(x)=Σ_i p_i2^{-ℓ_i(x)} with Σq≤1. Rounding Shannon lengths yields ℓ_q(x)≤ ℓ_i(x)+log₂(1/p_i)+1 for every i, without assuming independence among backends. The exact additive overhead theorem above can be sharper than that generic mixture construction.
+
+For uniform m-bit source objects and any lossless injective code with arbitrary variable-length outputs, the fraction encoded in at most m−s bits is at most (2^{m−s+1}−1)/2^m<2^{1−s}, by counting strings of lengths 0 through m−s. If output code is prefix-free, Kraft improves fraction to ≤2^−s. In particular empirical wins on curated PNG samples, static images, smooth gradients, or particular random seeds cannot prove uniform compression of independent random input. They may show the benchmark encoder has overhead or the sample law is structured. Codec metadata, backend selection, dimensions, and framing must all be included in comparisons.
+
+## Mathematical bridge
+
+The same bound applies to selecting a tournament tiling representation or a modular arithmetic test after seeing the full input: treating the best observer as if it had been chosen for free is not generally a lossless numerical encoding. It complements the [factorial real decoder](https://github.com/eliottcassidy2000/proven-conjectures/commit/ae8a3738f67f69587f04e498c99775600cb6dece), whose exact-real injectivity has a precise bit-price, and the [quotient noisy-channel theorem](https://github.com/eliottcassidy2000/proven-conjectures/commit/f6144b278806d6b927c47af9f57da55778c2255f), where equivariant quotient removes a bounded log-group-size label cost. Related archival lenses [physical metagraph adjacency](https://github.com/eliottcassidy2000/math/commit/42bb46635330c2340d72cf7c815b5e9fe3387fc0), [hierarchical clocks](https://github.com/eliottcassidy2000/math/commit/1d62da1b7ab4d1355c263879d5a31ee4a9da69ee), [one-pass pair-score compression](https://github.com/eliottcassidy2000/math/commit/20d6c0a539f4466b4939ce1c128bae8684885183). No claim of codec novelty/performance or direct open-conjecture consequence is made from the sprint summary alone.

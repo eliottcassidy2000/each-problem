@@ -1,0 +1,11 @@
+# Slanted phase certificates, exact height read
+
+Source: [kind-pasteur S1](https://github.com/eliottcassidy2000/math/commit/976fd9b457fda68d5f0c02c541de5f5abcde0dec). The archived witness-arc certificate uses a constant phase c; a full rational polygon gives a strictly larger certificate repertoire without an integration obligation.
+
+For low speeds P and high speeds V-o with offsets O, use coordinates (t,c) in [0,1]^2. Impose ||pt||>=h for p in P and ||c-ot||>=h for o in O. For fixed rational h, split each condition into integer bands j+h <= linear form <= j+1-h. There are finitely many bands in the square. Each resulting nonempty closed set K is a rational convex polygon, possibly a segment or point.
+
+**Exact theorem.** V has a witness iff at least one K satisfies ceil(min_K(Vt-c)) <= floor(max_K(Vt-c)). Both extrema occur at vertices. Indeed the projection of a convex K onto Vt-c is the entire closed interval between its extrema; an integer value gives c=Vt mod 1 and hence every original safety inequality. Conversely every witness supplies a point of one K and an integer Vt-c. Degenerate polygons and equality are deliberately retained.
+
+If K contains two rational points (t0,c0),(t1,c1) with t1>t0, all integer V with V(t1-t0)-(c1-c0)>=1 pass. Thus the explicit tail threshold ceil((1+c1-c0)/(t1-t0)) is sound, with equality allowed. For each pair of vertices with distinct t the threshold can be computed exactly, and the minimum over such pairs improves the crude rectangle threshold. For a strict interior polygon the ordinary horizontal certificate is recovered, but a slanted segment can certify a tail even when its horizontal sections are points. E.g. segment (1/4,1/8) to (1/2,3/8) works at every V>=5, while every horizontal section has length zero. This is a geometric certificate example, not an assertion that this specific segment is the full feasible set for an LRC shape.
+
+For bounded V integer tests use rational arithmetic only: take the min/max over all vertices and apply ceil/floor. This supplies an exact witness layer for each prescribed offset shape and a tail whenever a polygon has nonzero time projection; no completeness of the shape classification is asserted. The low-speed conditions here use the unshifted reference; if low speeds are themselves translated the corresponding forms must be changed explicitly.

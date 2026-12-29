@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **644 = kind-pasteur:2026-03-20:S9**, completed **1046/5432**.
+The audit recovery is complete. Current next index **647 = kind-pasteur:2026-03-20:S12**, completed **1049/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1476,3 +1476,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1044 | 641 | kind-pasteur:2026-03-20:S6 | [Central-binomial rooted deficit never returns](../tournaments/nemenyi-s6-perspective-central-binomial-no-return-20261229.md) — ce93cbc9f195daa7df47b7d86ca796076811e7fb |
 | 1045 | 642 | kind-pasteur:2026-03-20:S7 | [Exact leading loss at every rooted depth cutoff](../tournaments/nemenyi-s7-depth-tower-first-omitted-asymptotic-20261229.md) — f7d73b021d43fdd28d409a827ae805f35c50d2b5 |
 | 1046 | 643 | kind-pasteur:2026-03-20:S8 | [Every odd prime realizes a literal rooted symmetry tower](../tournaments/nemenyi-s8-realizing-arbitrary-prime-depth-towers-20261229.md) — 7fe00e517891040e189d291dceb74ccde2045f7b |
+| 1047 | 644 | kind-pasteur:2026-03-20:S9 | [Unique von Staudt fixed point and local attraction](../research-transfers/nemenyi-1047-bernoulli-closure.md) — 96aacad1e49f8a75bf5c405888dd7a991bd5407c |
+| 1048 | 645 | kind-pasteur:2026-03-20:S10 | [Second symmetry scale of graph versus tournament classes](../research-transfers/nemenyi-1048-graph-tournament-orbit-gap.md) — ca9509d9be6e241728842f49a2585288bf074997 |
+| 1049 | 646 | kind-pasteur:2026-03-20:S11 | [Complete power/cubic/factorial crossing classification](../research-transfers/nemenyi-1049-power-factorial-crossing.md) — c4a01f3b8f23857770dfbd4987ec6e3e767d93b5 |

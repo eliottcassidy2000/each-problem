@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 22,
+  "next_chunk": 23,
   "completed": [
     {
       "chunk": 66,
@@ -476,6 +476,15 @@
       ],
       "commit": "e1b83884595b6ef976193b76247316f0db4adf6f",
       "topic": "Primitive square-sum bipartition and exact N=2 mod4 Hamilton obstruction; truncation density and marked even cycle CRT lifts"
+    },
+    {
+      "chunk": 22,
+      "lines": [
+        10501,
+        11000
+      ],
+      "commit": "b7ef607e40978687fbd502285ab540970c0b1e1a",
+      "topic": "exact complementary rail spoke law iff two-spoke count constant, Paley Poisson limit"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **596 = opus:2026-03-16:S90ed**, completed **998/5432**.
+The audit recovery is complete. Current next index **599 = opus:2026-03-16:S90eg**, completed **1001/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1428,3 +1428,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 996 | 593 | opus:2026-03-16:S90ea | [Exact circular Rule 90 nilpotent and periodic telescope](../research/nemenyi-rule90-circular-telescope-periods.md) — 05e9a7d114bef2375daf95f0cd415eef5235646b |
 | 997 | 594 | opus:2026-03-16:S90eb | [Projective golden clock: exact local height law](../research/nemenyi-fibonacci-projective-ramification-depth.md) — 7ca13f55fc8c0afd5d4a997a64ea21a899a0fab0 |
 | 998 | 595 | opus:2026-03-16:S90ec | [Spectral residue equidistribution and the critical scale](../research/nemenyi-spectral-arithmetic-residue-scale-transition.md) — 4ca2d838f3d90752ebceee1b13e2e8f1d5fa37fc |
+| 999 | 596 | opus:2026-03-16:S90ed | [Exactly-five Fermat primes via spectral totient cutoff](../research/nemenyi-fermat-spectral-totient-gate.md) — fddad32c3ae7fd8abca7bd29d2e895bc6705bd9a |
+| 1000 | 597 | opus:2026-03-16:S90ee | [Cayley–Dickson two-term zero products: seven octahedral support carriers](../research/nemenyi-cayley-dickson-two-term-zero-incidence.md) — 019d11d5e51756397e8ef2c23abde84607eab134 |
+| 1001 | 598 | opus:2026-03-16:S90ef | [Exactly four Mersenne primes pass the double-totient dyadic gate](../research/nemenyi-mersenne-double-totient-exact-four-primes.md) — 98a24faaf2fee914f6721f0e143ae38524cedc09 |

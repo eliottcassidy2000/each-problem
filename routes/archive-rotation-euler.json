@@ -4519,9 +4519,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20ar",
       "path": "tournaments/score-classes/march22-s20ar-score-entropy.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20as",
+      "path": "tournaments/score-classes/march22-s20as-exponential-decoder-obstruction.md"
     }
   ],
-  "next": "cd12294beb466384ff4edf9cacc7ef7df18c5e76",
+  "next": "99d6b8d69201b3b8b9250665d423cf4c9a1fb462",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4542,7 +4546,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20as",
+  "next_session_id": "kind-pasteur:2026-03-22:S20at",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

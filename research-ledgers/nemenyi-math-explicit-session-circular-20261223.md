@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **956 = kind-pasteur:2026-03-23:S20cx**, completed **1358/5432**.
+The audit recovery is complete. Current next index **959 = kind-pasteur:2026-03-23:S20da**, completed **1361/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1791,3 +1791,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1356 | 953 | kind-pasteur:2026-03-23:S20cu | [Every nonloop metagraph edge already lifts to a single fixed-Hamilton-path chart](../tournaments/nemenyi-transfer-1356-s20cu.md) — a3fba71c373731f34ff0f0a57b65e5bae8fdb6d8 |
 | 1357 | 954 | kind-pasteur:2026-03-23:S20cv | [Fixed Hamilton chart mean and apex response follow an exact even-run expansion](../tournaments/nemenyi-transfer-1357-s20cv.md) — d89efcffbf9215ccd4e0cbc46c0ca6f6933156d6 |
 | 1358 | 955 | kind-pasteur:2026-03-23:S20cw | [Recursive staircase overlap is a genuine product before quotient, and black interior edges persist forever](../tournaments/nemenyi-transfer-1358-s20cw.md) — 76d90225f863e921de171af95948880ea1e14978 |
+| 1359 | 956 | kind-pasteur:2026-03-23:S20cx | [Distance to the self-converse shore is asymptotically one quarter of the arc cube](../tournaments/nemenyi-transfer-1359-s20cx.md) — 602001d4e4b91d8a44853b11d10cd8407cb2d915 |
+| 1360 | 957 | kind-pasteur:2026-03-23:S20cy | [One-arc isotropy does not extend to named multi-arc score neutrality](../tournaments/nemenyi-transfer-1360-s20cy.md) — 3f66f38b29eaf40fc1e152cb35097647e0a228da |
+| 1361 | 958 | kind-pasteur:2026-03-23:S20cz | [Converse merging preserves score-neutral edges but not their local degree](../tournaments/nemenyi-transfer-1361-s20cz.md) — e3a2b5f555f6dbb7351b1749700421acb0f7073c |

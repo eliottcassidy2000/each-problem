@@ -1249,6 +1249,19 @@
         "primitive gap-two triples",
         "even-r-powers factorial characteristic cutoff"
       ]
+    },
+    {
+      "chunk": 24,
+      "lines": [
+        9601,
+        10000
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/95b8b0deddb4c22da0797d514b06817ce3ad66f5",
+      "topics": [
+        "Catalan dyadic block carry",
+        "three-return residual square fence",
+        "weighted neutral anchor ledger"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

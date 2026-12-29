@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2645,
-  "next_id": "mac-mini:2026-06-30:S40",
+  "next_index": 2646,
+  "next_id": "mac-mini:2026-06-30:S41",
   "completed": [
     {
       "index": 2283,
@@ -6360,6 +6360,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02644-strong-core-cutoff-and-frame-quotient.md",
           "commit": "e2372fa7f68f88b93e5f03359d34ac2f07c16677",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2645,
+      "id": "mac-mini:2026-06-30:S40",
+      "source": "1a800b82136e429c116fd05d96347c1eddf92c5e",
+      "output": "tournaments/score-classes/erdos-named-02645-mac-mini-s40-fixed-height-complete-fibers.md",
+      "commit": "8b4c3304c6025950618bf94b4598d6edc8a3318b",
+      "proof": "Exact strong isomorphism-class fiber table for every H<75; Busch cutoff plus ordered SCC generating function gives all-order class counts, e.g. H=63 exactly 2(n−7) classes for n≥8.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/fixed-fiber-ledger/erdos-02645-fixed-height-scc-series.md",
+          "commit": "c65ba33895106f2aa44f919d5093e475988a3aa9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02645-35-39-63-size-fibers.md",
+          "commit": "a320909db9088ff8162b79343f13f497ed69ebe2",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02645-height-to-rational-generating-function.md",
+          "commit": "20f53cb218de570f53654610e99eab817522f2f1",
           "verified": true
         }
       ]

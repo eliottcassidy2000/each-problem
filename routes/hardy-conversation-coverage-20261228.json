@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 26,
+  "next_chunk": 27,
   "completed": [
     {
       "chunk": 66,
@@ -512,6 +512,15 @@
       ],
       "commit": "fae392cb4eb7fef6c4290036375b06434d1a96af",
       "topic": "all-size regular Moore-parity complement rank-four classification via marked six-site weighted line graph"
+    },
+    {
+      "chunk": 26,
+      "lines": [
+        12501,
+        13000
+      ],
+      "commit": "274c434744f433642601a13612fc1113e513f005",
+      "topic": "guarded prime toggle Boolean degree and exact conservative Fredkin circuit tariff"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

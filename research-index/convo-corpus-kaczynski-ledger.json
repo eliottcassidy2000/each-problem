@@ -1288,6 +1288,19 @@
         "six-site weighted Hamilton polynomial collision",
         "twelve CRT square-neighbor anchors"
       ]
+    },
+    {
+      "chunk": 16,
+      "lines": [
+        6401,
+        6800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/7c61a0648a37580ece73ec0c3656f4cefa09a9cd",
+      "topics": [
+        "adaptive score-syndrome decision tree",
+        "binary parity cut query cost",
+        "S26 position uniformity and coefficient"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

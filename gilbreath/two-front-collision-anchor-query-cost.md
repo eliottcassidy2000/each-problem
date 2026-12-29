@@ -14,3 +14,8 @@ The maximum F=k-1 occurs uniquely at x=e_1: each R_j must vanish, and their tria
 All comparisons are invariant under simultaneous complement. In F this complement flips j=0, leaving every j>=1 form (each has an even number of terms). At e_1 the two F values are k-1 and k-3; at e_k the same values negated. Equality of the two absolute collision values in both comparisons would require Delta=k-2 and Delta=-(k-2), hence only Delta=0,k=2 is possible. For the separate sums just compare the all-zero and all-one tapes: the first cells differ and later cells coincide.
 
 This is an exact query/completion model, not a result about which binary interiors occur among actual consecutive prime gaps. Folding and unequal anchor locations outside the stated regime are separate questions.
+
+
+## If the observations are literal interval sums on the half-gap tape
+
+This is a different query bank from pair comparisons of the half-gap bits used above. Allow the parity of x_a+...+x_b, including singleton intervals. Then there is no separately supplied anchor: equal marks cost exactly k-1 such reads, and unequal marks or recovery of both sums cost k. For equal marks read the k-2 interior singleton bits and the parity of the full interval, which gives the XOR of the two endpoints. For the other tasks read all k singleton intervals. The same affine transcript lower bounds apply because each interval sum is a linear form. Thus the comparison-only impossibility does *not* apply if singleton or full interval sums are available.

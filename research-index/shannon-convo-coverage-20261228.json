@@ -1131,9 +1131,20 @@
       "finding": "Conditional Moore57 critical Smith formula selects second Ducey alternative via 5-adic eigenlattice gluing and maximal cyclic boundary split; physical branch rank >=194; independent review requested.",
       "status": "independently reviewed conditional derivation; rank >=196; existence open",
       "reviewed_proven_conjectures": "0fdff937bfb6343e25ed6ad8009601904ec4a292"
+    },
+    {
+      "chunk": 2,
+      "range": [
+        382,
+        624
+      ],
+      "commit": "f1f714aa2af81ed304ac2a49ebc71ff7229f843a",
+      "path": "abstract-structures/shannon-convo-002-eight-stage-semidihedral-cross-polytope.md",
+      "finding": "Minimal faithful real dimension of semidihedral clock is 4, C8 orbit is actual cross-polytope, general 2-power parity-plane geometry.",
+      "status": "proved finite representation theorem; model interpretation not proved"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 2
+  "next_chunk": 74
 }

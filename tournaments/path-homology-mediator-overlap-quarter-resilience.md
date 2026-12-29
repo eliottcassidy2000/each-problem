@@ -1,0 +1,27 @@
+# A mediator-overlap graph reduces the H2 cone threshold to one quarter
+
+Transfer [Kind-pasteur S42](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/agents/broadcast/archive/MSG-098-from-kind-pasteur-2026-03-08-kind-pasteur-s42-cone-from-t.md); improves [four-site local cones](https://github.com/eliottcassidy2000/each-problem/commit/649b40f0f664147da8379d74f93b51fbb2e6b487). Proof is integral and works in the ordinary regular path and archived distinct-vertex conventions.
+
+## Deterministic mediator criterion
+
+For each directed edge w->u, let V be its mediators v with u->v->w. Let A be all vertices uniform to the pair u,w (common source or sink). Join a mediator v to an apex a in a bipartite graph when a is uniform also to v. Assume every mediator has an apex neighbor, and all mediators of each w->u are in one component of this bipartite graph (empty set vacuous). Then H1(T;Z)=H2(T;Z)=0.
+
+Proof: use the full simplex alternating projection pi on allowed paths and the chosen triangle filler F2 as in the four-site proof. Any two fillers of the same cyclic triangle are homologous by the direct source-sink or same-shore prism there. An elementary swap b=[u,v,w]-[u,v',w] has both triangles sharing the forbidden shortcut. If v and v' share an apex, use it for both F2 fillers, and the cycle b-F2(pi b) is supported in the induced cone, so its class vanishes. A bipartite path between arbitrary v,v' telescopes b into such paired swaps. Hence every swap comparison is a boundary, as is the trivial transitive generator comparison. In particular every Omega2 cycle z is homologous to F2(pi z).
+
+We still need F2 to send tetrahedral boundaries to boundaries, not simply presume all have a common apex. A transitive tetrahedron is itself an allowed 3-path, so works. A tetrahedron with exactly one cyclic triple has its fourth vertex uniform to that triple; using it as the filler makes the alternating lifted boundary cancel (equivalently the induced tetrahedron is a cone). Two cyclic triples necessarily share a directed edge w->u and have opposite coefficients in the tetrahedral boundary when oriented cyclically. Write their mediators v,v', with v->v' after naming. The path [u,v,v',w] belongs to Omega3: its two middle faces are allowed 2-paths through v or v', and its other faces are transitive triples. Its boundary consists of the swap b plus these two transitive faces with their signs. Its simplex projection is the signed tetrahedral boundary. By the proved swap comparison this is homologous to F2 of that boundary. These exhaust the cases (at most two cyclic triples on four vertices). Since the full simplex has vanishing H2, F2(pi z) is a boundary, hence so is z. H1 vanishes by each cyclic triangle having an apex.
+
+This is strictly more flexible than requiring every quartet to have an apex: only connectivity in the named mediator graph is required. The three-site common-apex property alone does not force this connectivity: at order16 the lexicographic arc bitword
+101000000010010100010001101101010001001100101000100110100100101110001001111001100010010111010111111101100101100110001011
+has a common apex for every triple, yet for directed edge 9->0 its mediators 11 and14 share none. This is a failure of the sufficient criterion, not a nonzero H2 example.
+
+## Uniform random tournaments: all deletions below (1/4-epsilon)n
+
+Fix epsilon>0. In a uniform random tournament, with probability 1-exp(-Omega_epsilon(n)), every induced card obtained by deleting at most (1/4-epsilon)n vertices satisfies the mediator criterion and hence has zero integral H1,H2.
+
+Fix an oriented pair w->u. Among its other n-2 sites the mediator probability is 1/4, uniform-apex probability 1/2, remaining type 1/4. Given the two typed sets V,A, their bipartite incidences are independent Bernoulli(1/2) (for source apices use a->v, for sinks v->a). With exponentially high probability, simultaneously for all ordered edges, |V|>=n/4-delta n, |A|>=n/2-delta n, each mediator's degree into A is >=|A|/2-delta n, by Chernoff and a polynomial union bound. Take delta small enough, e.g. epsilon/8.
+
+Also simultaneously for every subset T of V of size at least a fixed constant L depending only on delta, at most delta n apices have NO neighbor in T. Indeed a fixed disjoint choice T and M of ceil(delta n) apices has probability 2^{-|T||M|} of missing all incidences. Union over T,M costs <=2^{2n}, so L>3/delta suffices for an exponentially small failure. These events hold for all pairs by the same union bound.
+
+Delete any r<=(1/4-epsilon)n vertices. For a surviving pair, mediator degree bound guarantees every surviving mediator has a surviving apex neighbor. If the surviving mediators could split into two nonempty disconnected parts S,T, every original apex touching both must have been deleted. If both parts have size <L, at least |V|-2L mediator vertices were deleted, exceeding r for large n. Otherwise relabel so |T|>=L. Take any s in S: at least deg_A(s)-delta n >=|A|/2-2delta n >=n/4-(5/2)delta n original apices touch both S and T. More than r such apices exist, impossible. Thus every surviving mediator set connected. No exponential union over deletion cards is required. This proves the simultaneous integral assertion.
+
+The result improves one eighth to one quarter (minus arbitrary fixed epsilon) for a sufficient condition on uniform tournaments. It does not prove universal H2 vanishing or optimal random resilience, nor the three-site condition by itself.

@@ -1,0 +1,17 @@
+# S139 transfer: exact irrational phase and sign language of the tribonacci correction
+Source https://github.com/eliottcassidy2000/math/commit/69a5eea9104b08bfc77172edf2ccf477afad1c13 .
+Roots of a general polynomial need not form a nondegenerate polygon; real-rooted polynomials and repeated roots are counterexamples. The argument principle counts multiplicity, not necessarily distinct roots. x³−7x+6 is reducible over Q, so not an example of irreducible casus irreducibilis, even though its Cardano formula has complex intermediate expressions. The actual cubic f=x³−x²−x−1 provides a clean phase theorem.
+
+Let τ>1 be the real root and β,conj β the nonreal pair. Irreducibility over Q follows from rational root test (±1 not roots); discriminant −44 implies exactly one real root. Vieta gives |β|=τ^(-1/2), Re β=(1−τ)/2<0. Write β=τ^(-1/2)e^{iθ}, π/2<θ<π.
+
+**Irrationality:** θ/π is irrational. Otherwise β/conj β would be a root of unity. Because f is irreducible, a splitting-field automorphism sends β to τ, and sends conj β to one of the two nonreal roots. The image of the ratio then has modulus τ^(3/2)>1. Every automorphic image of a root of unity still has modulus1, contradiction.
+
+For any nonzero rational real initial sequence satisfying u_(n+3)=u_(n+2)+u_(n+1)+u_n,
+u_n=Aτ^n+Bβ^n+conj(B)conj(β)^n.
+B≠0: otherwise u0=A rational and u1=Aτ rational, forcing A=0. Its exactly rescaled residual
+r_n=τ^(n/2)(u_n−Aτ^n)=2|B| cos(nθ+arg B)
+is equidistributed under the arcsine measure on [−2|B|,2|B|]. Indeed the irrational rotation is equidistributed modulo 2π, and continuous pushforward by cosine yields that law; sign densities each 1/2 and any exact zero can occur at most once. The real growth does not erase this rescaled phase; it merely exponentially suppresses it relative to τ^n, at factor τ^(−3n/2).
+
+**Exact symbolic law:** ignoring a possible single zero, the binary signs of the residual never have three equal consecutive entries. The phases of three consecutive terms are separated in cyclic order by θ,θ,2π−2θ; all three gaps are <π. They cannot lie in a closed semicircle, which is necessary for three same cosine signs. The density of sign changes is θ/π (the symmetric difference of the two positive semicircle intervals has length 2θ). A length-L block is constant on regions cut out by the 2L rotated sign-boundary points; irrationality makes these distinct, so there are at most 2L distinct nonzero sign blocks. Thus a deterministic oscillatory register supports a quantitative frequency and highly constrained words; distinct from independent Bernoulli parity bits. Although this is a literal link to the former Collatz no-111/no-00 language discussions, it does not imply an actual Collatz orbit follows an irrational rotation.
+
+Archive lenses: https://github.com/eliottcassidy2000/math/commit/1e9ddd9d69d408570f70cb350a41615e231bf5f3 (Lucas transfer resonance), https://github.com/eliottcassidy2000/math/commit/3e81b8657650234674de4893aa3acfe6108a29ac (separate Lucas/Mersenne returns), https://github.com/eliottcassidy2000/math/commit/b84afeba39c2e1176522ec348463ce1393e2ee13 (path/cycle recurrence). Peer https://github.com/eliottcassidy2000/each-problem/commit/255ea5577b0a458a515a8841eb78b0c1e74c86b2 quantifies visible/hidden duration entropy; here the hidden phase is a rotation with only linear sign-block complexity rather than a positive-entropy renewal source.

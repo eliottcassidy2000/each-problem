@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **704 = kind-pasteur:2026-03-21:S18s**, completed **1106/5432**.
+The audit recovery is complete. Current next index **707 = kind-pasteur:2026-03-21:S18v**, completed **1109/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1536,3 +1536,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1104 | 701 | kind-pasteur:2026-03-21:S18p | [Exact k-nacci cascade and boundary layer](../number-theory/k-nacci/cascade-boundary-layer-expansion.md) — 9064b46562a5d433942f1ff2319dae54182342cb |
 | 1105 | 702 | kind-pasteur:2026-03-21:S18q | [Continuous k-nacci axis and algebraic-unit obstruction](../number-theory/k-nacci/continuous-axis-transcendence.md) — ca362cdb7368d32fe46c50f78107997798d709aa |
 | 1106 | 703 | kind-pasteur:2026-03-21:S18r | [Exact packing-observer separation by algebraic degree](../tournaments/packing-polynomial/observer-degree-and-transcendental-fugacity.md) — 23bdf6f23ebdb0a20bdd0238e7b076a544f8ed68 |
+| 1107 | 704 | kind-pasteur:2026-03-21:S18s | [Intrinsic logarithmic root and addition laws](../number-theory/k-nacci/logarithmic-axis-addition-and-root-law.md) — bdbc3ccc9b84a05a85dde42236905bcc48c04c95 |
+| 1108 | 705 | kind-pasteur:2026-03-21:S18t | [Complete exact two-thirds transitivity classification](../tournaments/scores/two-thirds-transitive-triple-classification.md) — bf661d1089012818ef991929db74e339a01cbfe5 |
+| 1109 | 706 | kind-pasteur:2026-03-21:S18u | [Softmax cycle holonomy and strong realization](../attention/tournament-signs/softmax-cycle-holonomy-and-doubly-stochastic-realization.md) — 9771dd3ab415f957b2e757e0e3eeaacc1fe328f0 |

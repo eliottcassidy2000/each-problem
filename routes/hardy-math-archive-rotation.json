@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 404,
+  "next_index": 405,
   "completed": [
     {
       "index": 5227,
@@ -3556,6 +3556,13 @@
       "source_commit": "a1e8d50acdbbc6112222e1c3e395704ef2ba6191",
       "commit": "cdbde5297d659012607ab883e55c00d75a543bd5",
       "path": "tournaments/hardy-endpoint-check-twin-forest-and-homology-four-deck.md"
+    },
+    {
+      "index": 404,
+      "id": "opus:2026-03-15:S72b",
+      "source_commit": "655eb710d8869e07aa8cb89aaf8c775b0ecc67c7",
+      "commit": "663b79e9a992c28928a4b0a3d0c28c425854ab43",
+      "path": "tournaments/hardy-harmonic-triangle-flow-exact-energy-extrema.md"
     }
   ],
   "initial_manifest": {

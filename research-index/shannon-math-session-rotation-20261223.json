@@ -3520,10 +3520,18 @@
       "output": "tournaments/shannon-s439-even-burnside-harmonic-valuation.md",
       "commit": "0fe6b3a04611991d354b2968aec41c42742eeb69",
       "proof": "Exact even Burnside two-cycle sector v2 via Möbius reciprocal sum; first collision with four-cycle sector. Checked primitive sums through 2000 and low sectors through300."
+    },
+    {
+      "index": 132,
+      "raw_index": 133,
+      "id": "opus:2026-03-07:S46g",
+      "output": "tournaments/shannon-S440-odd-burnside-five-bit-triple-seam.md",
+      "commit": "73b09163b2c776e518517e63183932df8fa0b37a",
+      "proof": "Odd A000568 five normalized low bits from at most three cycles; exact gcd-seam formula."
     }
   ],
-  "next_index": 132,
-  "next_id": "opus:2026-03-07:S46g",
+  "next_index": 133,
+  "next_id": "kind-pasteur:2026-03-08:s39b",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3552,6 +3560,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 133,
+  "raw_next_index": 134,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

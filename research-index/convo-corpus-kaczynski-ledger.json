@@ -1275,6 +1275,19 @@
         "rooted transfer identity",
         "binary radical run and dyadic receipt"
       ]
+    },
+    {
+      "chunk": 78,
+      "lines": [
+        31201,
+        31600
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/60a7ee1957d9c4002402191a2c63ac78575cf5fb",
+      "topics": [
+        "terminal-residue occupation compression",
+        "six-site weighted Hamilton polynomial collision",
+        "twelve CRT square-neighbor anchors"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

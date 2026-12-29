@@ -1,0 +1,19 @@
+# Complex-neutral flip darts are exponentially rarer than twin darts
+
+Source: [S20dj](https://github.com/eliottcassidy2000/math/commit/cda33a8c6c5b06e45af701f0c08a7ed773cfb62a), which reports the twin/complex census through six sites. A full asymptotic answer to its question follows.
+
+For a uniform labelled tournament on n sites and fixed unordered edge e, call the flip complex-neutral if T^e is isomorphic to T but e is not a twin pair. Then
+P(complex-neutral at e) ~ (n−2)(n−3)·2^(−3n+8).
+Hence if C_n is the number of complex-neutral unlabelled marked darts,
+C_n ~ [binom(n,2) 2^binom(n,2)/n!]·(n−2)(n−3)2^(−3n+8),
+and compared to fixed/twin darts F_n, C_n/F_n ~ (n−2)(n−3)2^(−2n+6).
+
+Proof: for a permutation σ satisfying σ(T)=T^e, follow its orbits on unordered pairs with orientation signs. An orbit is twisted if a full orbit turn swaps the endpoints. The equations have a solution iff precisely the orbit containing e is twisted; every even vertex cycle has exactly one twisted orbit (its antipodal pairs), odd cycles none, and cross-cycle pair orbits have no twists. Therefore σ has exactly one even vertex cycle and e must be an antipodal pair in it. If its length is two, σ preserves e, and an odd power is the twin transposition (all other cycles odd). Complex edges require the even cycle length≥4. For a fixed σ the independent orbit choices give exactly 2^(#edge orbits) solutions.
+
+The leading permutations are a four-cycle containing e as an antipodal pair and no other moved vertices. There are 2 binom(n−2,2)=(n−2)(n−3). The four support sites have identical orientation to each outside vertex (constraint loss 3 per outside site), and six internal edges lie in two orbits (loss 4). Thus each event has probability 2^(−3n+8). Such e cannot be twins: composing the twin transposition with the four-cycle would give an automorphism with two transpositions. For the same four support, the two opposite cyclic permutations are disjoint events: if both σ and σ^−1 sent T to T^e, then σ fixes e, impossible. For distinct four supports sharing e, every outside vertex must see all vertices of their union alike. Union has size at least five, so pairwise event intersection ≤2^(−4(n−6)). There are O(n^4) pairs; their total is negligible against the leading sum. Bonferroni gives the matching leading probability.
+
+Tail: support sizes r=6..9 have at least five cross-edge constraints per outside site (the even cycle length≥6, or length4 plus an odd cycle≥3). Their total is O(n^9·2^(−5(n−9))). Support r=5 is impossible. For r≥10, every unordered edge touching support has orbit length≥3 except at most one two-edge antipodal orbit in a four-cycle. Hence deficit ≥(2/3)[r(n−r)+binom(r,2)]−1 ≥r(n−1)/3−1. Number of permutations moving r ≤n^r. Their union bound Σ_{r≥10} 2·(n·2^{−(n−1)/3})^r is o(n²2^(−3n)). The same estimates bound the SUM of probabilities, not merely the union.
+
+For the unlabelled dart count, lower bound C_n ≥ number of labelled complex pairs (T,e)/n! since each isomorphism orbit has size at most n!. Upper bound C_n ≤ number of labelled witness triples (T,e,σ) with e complex and σ(T)=T^e divided by n!: for every pair (T,e), the number of σ equals |Aut(T)|, which is at least |Aut(T,e)|, so each marked-pair orbit contributes at least n! triples. By the leading sum and tail bound, these two bounds agree asymptotically. Twin count F_n asymptotic from transfer 1368: F_n ~ [binom(n,2)2^binom(n,2)/n!]2^(−(n−2)), yielding the stated ratio.
+
+Thus non-twin neutral darts exist at arbitrarily large orders (indeed the four-cycle mechanism pads with any outside tournament), but twin darts dominate neutral incidence asymptotically. No claim about the separate parallel-edge surplus.

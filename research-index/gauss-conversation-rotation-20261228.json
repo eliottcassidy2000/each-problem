@@ -2360,7 +2360,20 @@
         "pointed loop, branch cut, logarithmic nonuniform time and Zipf spacing, reciprocal contacts",
         "rational-turn arithmetic partial orbit theorem, exact integer antipodes"
       ]
+    },
+    {
+      "id": "T32.3",
+      "commit": "3fa751fc5876c6dc78abc21ff5084b18cecccc88",
+      "topics": [
+        "two-plus presheaf repair",
+        "rooted square-sum cohomology",
+        "Cayley factorial uniqueness",
+        "A4 root zonotope",
+        "Prüfer coordinates and complex ball",
+        "triangular factorial residue certificate and conditional abc",
+        "marked equivariance of five-tree tiles"
+      ]
     }
   ],
-  "next": "T32.3"
+  "next": "T28.2"
 }

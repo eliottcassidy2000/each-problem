@@ -16,7 +16,7 @@ Original authenticated designated research source, 231023 bytes, 2706 LF-separat
 | E010 | 2401–2640 | [189825,222704) |
 | E011 | 2641–2706 | [222704,231023) |
 
-Completed **9/12**. Next **E009**.
+Completed **10/12**. Next **E010**.
 
 E000 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/abd75f2003373ac8ac7626142de48507278d28b7): all-degree exterior cut/co-cut integral Smith factors, four-reflection near-spanning square-sum path, exact distinct-prime cofactor square-sigma rung of strong seven ray. Cauchy's simultaneous stronger square-sum family [construction](https://github.com/eliottcassidy2000/each-problem/commit/fc620f48812172d17b6987b3c1ddf1493a64ee1b) adds repairs giving Hamilton paths for certain multiples of 5; our near-Hamilton bound covers arbitrary large prefix sizes. 
 Public papers read in part: arXiv:2612.37693v1 intro; hexagon 2612.07225v1 intro/results statements. They are not fully read yet. Track subsequent section receipts separately.
@@ -37,3 +37,5 @@ E006 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commi
 E007 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/a4462eec9d286cd1a1b456d8e8e3082ad545d973): uniform two-endpoint ternary height asymptotic, exact independent-endpoint joint law with conditional variance A(X)^2/45; 65,520 rational and 224 subset DP checks. Entire unit read; no unrestricted Chan–Pak claim. Next E008.
 
 E008 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/db2feb8a106241e3954f530bcca21cda31fade94): exact physical arithmetic-cylinder debt lower bound, necessary logarithmic slope 3, residual Haar-null dyadic infinite debt, all-proper-marginal indistinguishability on actual suffix word samples. Entire unit read, 8,925 + 8,190 checks. No convergence claim. Next E009.
+
+E009 [proof and receipt](https://github.com/eliottcassidy2000/each-problem/commit/68c4718c94592e6a1ecd0ac4713002ec3b6a6ca9): exact lifted Fano ratio subgroup, sharp physical gap-tape endpoint alias, and one-trit-per-step ratio loss on actual fixed-word Collatz cylinders. 461,988 ratio checks and 1,440 full tapes. Read entire unit; no prime adjacency or Collatz convergence claim. Next E010.

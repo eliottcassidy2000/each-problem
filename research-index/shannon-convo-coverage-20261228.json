@@ -1758,9 +1758,20 @@
       "path": "research/shannon/C010-prime-248-gap-run-sharp-cutoff-20261229.md",
       "finding": "Sharp seven-gap maximum for {2,4,8} prime runs, actual witness and full wheel classification.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 47,
+      "range": [
+        19258,
+        19845
+      ],
+      "commit": "7e83634f40316d902ff5af3e839dbeb4e735fdf8",
+      "path": "research/shannon/C047-prime-Gilbreath-fixed-prefix-apex-family-20261229.md",
+      "finding": "Full prime admissibility class, actual local apex26, conditional unbounded local apex via CRT adjacency guards.",
+      "status": "proved scoped; unbounded actual prime family conditional on Dickson"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 47
+  "next_chunk": null
 }

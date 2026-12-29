@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2588,
-  "next_id": "mac-mini:2026-06-29:S9",
+  "next_index": 2589,
+  "next_id": "mac-mini:2026-06-29:S10",
   "completed": [
     {
       "index": 2283,
@@ -4758,6 +4758,34 @@
           "repo": "translations",
           "path": "chan-pak/erdos-mac-s8-half-path-pair-to-domino-partition-function.md",
           "commit": "7ab8431040f95c68bb0c4fdf28bfd7375aeae3df",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2588,
+      "id": "mac-mini:2026-06-29:S9",
+      "source": "6d6758e585f5ce4bf29d43f573c9bb401d70364c",
+      "output": "chan-pak/erdos-named-02588-mac-mini-s9-semilinear-paley-and-prime-square-counterexample.md",
+      "commit": "dc38238d10f4c2c6510e2f0e7efe7b1699fab728",
+      "proof": "Semilinear Paley path divisibility and centralizer quotient, q27 exact half count, first prime cyclic valuation-two witness p13",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/ownership-tournament/erdos-mac-s9-centralizer-normalized-achiral-quotient.md",
+          "commit": "020c63fc3df0f8a3e5970852897237ab7abd4b8a",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "13/erdos-mac-s9-first-cyclic-prime-square-hamilton-excess.md",
+          "commit": "61120d7ee809b6ccc8a01bd129665c1f0348f582",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "chan-pak/erdos-mac-s9-paley-path-symmetry-to-semilinear-divisibility.md",
+          "commit": "4c887037cf17e6517aa13ae4b2d47d3e5f896a4f",
           "verified": true
         }
       ]

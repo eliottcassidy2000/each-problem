@@ -3480,10 +3480,18 @@
       "output": "chan-pak/shannon-s434-forward-polynomial-universal-gcd-and-prime-memory.md",
       "commit": "54ee9a8972cf4b0fc28b5681af98198b7d1b86c2",
       "proof": "Exact universal polynomial gcd characteristic zero and arbitrary odd prime; sharp fixed-prime quotient span dimension (p−1)/2 at large order; spectral archive correction."
+    },
+    {
+      "index": 127,
+      "raw_index": 128,
+      "id": "opus:2026-03-07:S46b",
+      "output": "chan-pak/shannon-s435-signed-forward-pfaffian-and-worpitzky-support.md",
+      "commit": "f98c6ba789c03535aca9a708810c96e5ca73a13c",
+      "proof": "Exact signed forest expansion, Pfaffian leading coefficient, sharp gcd and universal root multiplicity floor(n/2), all-depth unsigned Worpitzky support coefficients."
     }
   ],
-  "next_index": 127,
-  "next_id": "opus:2026-03-07:S46b",
+  "next_index": 128,
+  "next_id": "opus:2026-03-07:S46c",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3512,6 +3520,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 128,
+  "raw_next_index": 129,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

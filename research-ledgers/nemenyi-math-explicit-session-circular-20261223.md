@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **860 = kind-pasteur:2026-03-22:S20d**, completed **1262/5432**.
+The audit recovery is complete. Current next index **863 = kind-pasteur:2026-03-22:S20g**, completed **1265/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1695,3 +1695,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1260 | 857 | kind-pasteur:2026-03-22:S20cl | [Source-sink padding is an isometric section of the flip quotient](../tournament-metagraph/nemenyi-transfer-1260-s20cl.md) — 5d2e6f568c90180985f0888a9dd9766740242fd6 |
 | 1261 | 858 | kind-pasteur:2026-03-22:S20cm | [Exact telescoping link of Wallis fiber fractions to staircase strip ratios](../tournament-metagraph/nemenyi-transfer-1261-s20cm.md) — c2649b6e89f8e51cac8c9b970d73523cd6a3e9e8 |
 | 1262 | 859 | kind-pasteur:2026-03-22:S20cn | [Exact marked twin transition counts without confusing loop exchange](../tournament-metagraph/nemenyi-transfer-1262-s20cn.md) — f3fe8674d91ce729330b19a2b1bc2f9561b4b3bc |
+| 1263 | 860 | kind-pasteur:2026-03-22:S20d | [Exact hexagon crossover is not 120 degrees](../independence-polynomials/nemenyi-transfer-1263-s20d.md) — dd0b97ffa4bc7d1712250f16ce95190c19516702 |
+| 1264 | 861 | kind-pasteur:2026-03-22:S20e | [Root-distance sign correction and exact two-fugacity response bounds](../independence-polynomials/nemenyi-transfer-1264-s20e.md) — a1fa6d2b6dce78cce10dbd7f470dd243ee1ebbff |
+| 1265 | 862 | kind-pasteur:2026-03-22:S20f | [Exact score-only ambiguity and named odd-cycle correction through six sites](../tournament-hamilton-paths/nemenyi-transfer-1265-s20f.md) — 00d6fa3aa96c26e8a404133390b2ae614c36d9ac |

@@ -1,0 +1,21 @@
+# The first vertex/arc separation after the Ferrers optimum
+
+Let (n=2k+1), with transitive reference (i\to j) for (i<j). Its optimal regular repair is the carousel, with arcs of clockwise length at most (k). The optimum is (B=k(k+1)/2). The first excess over (B) at which regularity can fail to imply (k)-vertex-connectivity, uniformly in (k), is **two**. A nine-vertex witness suffices. This concerns total distance from the transitive reference, not a single extra flip of the carousel.
+
+## Independent excess-one proof: charge two within-shore edges
+
+The symmetric difference between regular boards is an Eulerian subgraph of the carousel. On a directed cycle of length (L) and winding (w), the change of cost is (L-2w\ge1) by (w(2k+1)\le kL). Thus an excess-one difference is one cycle, (L=2w+1), and its total deficiency (sum of (k) minus step length) is (k-w<k).
+
+Suppose a card with (s<k) deleted vertices has no arcs from nonempty (A) to (B) after the switch. Regularity excludes singleton sides. Every original (A\to B) arc lies on the switched cycle, so these arcs form a matching. In the clockwise survivor order let (t) be the number of adjacent (A\to B) seams. Their step lengths sum to at most (s+t); their total deficiency is at least (tk-s-t\ge(t-1)k+1-t). For (t\ge3) this exceeds (k-w) (the trivial (k=1) case has no cut). For (t=2), this forces (w=1), but two disjoint seams cannot belong to a triangle. Thus the shores are each a single run.
+
+Write (x,u,v,y) for the four surrounding survivors, with (u\in A,v\in B). The two-step arcs (x\to v,u\to y) must be absent in the carousel by the matching constraint. Each of their two-step lengths is at least (k+1), so each contains all (k-1) deletions in its interior. Their intersection consists of the deleted sites strictly between (u,v). Consequently (s=k-1), and after rotating (u=0,v=k) the deleted set is (1,\ldots,k-1). If (b=|B|), the survivors are (B=[k,k+b-1]) and (A=[k+b,2k]\cup\{0\}). The cycle successor of (k) must stay in (B): clockwise arcs from (k) to the deleted sites do not exist, and flipping an original (B\to A) arc would recreate the forbidden direction. Similarly the cycle predecessor of (0) must belong to (A): no deleted site can point to (0). These two distinct within-shore edges have lengths at most (b-1) and (|A|-1), totaling at most (k). Their deficiency alone is at least (k), a contradiction.
+
+Independent exhaustive positive-winding-composition and deletion check through (k=7) found no failure. Compare the [marked deletion register](https://github.com/eliottcassidy2000/each-problem/commit/118dc2519402b53881a0a157c2f87dd1d46bc0a9), which identifies broken canonical cycles, not actual disconnected cards.
+
+## Excess two separates the filters
+
+Take three consecutive directed triangles, with cross arcs (A\to B\to C\to A). One internal reversal in each triangle and nine (C\to A) arcs give cost 12, whereas (B=10). This is regular, with semidegree four, but deleting one whole triangle disconnects it. Two or fewer deletions cannot empty any shore: the surviving directed three-shore cycle provides directed paths between every ordered pair, including pairs inside a shore. Thus its vertex connectivity is exactly three.
+
+More generally use three consecutive carousels of odd order (g), with the same cyclic cross arcs. The resulting regular board has (n=3g), vertex connectivity (g), and cost (g^2+3(g^2-1)/8), exceeding the optimum by ((g^2-1)/4). In any regular tournament of order (n=2k+1), if (s) deletions produce a cut (A\to B), the original degree sums give (k\le (|A|-1)/2+s) for indegrees of (A), and the same inequality for outdegrees of (B). Adding gives (3s\ge n). Thus this family attains the universal lower bound (\lceil n/3\rceil). Arc connectivity remains (k), since regularity gives exactly (|S|(n-|S|)/2\ge k) arcs out of any nonempty proper (S).
+
+Historical comparisons: Berggren branch addresses depend on a named projection, the GOOD-set gap proof spends total circular length once, and the tile-diagonal ledger separates shared edge sets from shared scalar reads. None gives a Moore graph, a planar Jacobian counterexample, or a classification of the entire excess-two layer.

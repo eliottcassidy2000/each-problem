@@ -3456,10 +3456,18 @@
       "output": "chan-pak/shannon-s431-exact-forward-position-congruence-ideals.md",
       "commit": "68beb7cbcfeaa43682b5059a88b6ce7622b981c7",
       "proof": "Exact cycle-packing coefficient gcd for every fixed run shape; aggregate ideal 2 b! gcd Stirling(n-2h,b); archived pointwise universality fails first at n=6, aggregate even k iff popcount(b)<=2."
+    },
+    {
+      "index": 124,
+      "raw_index": 125,
+      "id": "opus:2026-03-07:S44",
+      "output": "chan-pak/shannon-s432-eulerian-packing-expansion-root-ideals.md",
+      "commit": "95fc94da4961548b23b9a2370ec0d9a922fd144b",
+      "proof": "Exact Eulerian expansion by odd-cycle packings and generated polynomial module; sharp i-evaluation modulus every n, omega n7 sharp 9, complement symmetry, line not ray."
     }
   ],
-  "next_index": 124,
-  "next_id": "opus:2026-03-07:S44",
+  "next_index": 125,
+  "next_id": "opus:2026-03-07:S45",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3488,6 +3496,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 125,
+  "raw_next_index": 126,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

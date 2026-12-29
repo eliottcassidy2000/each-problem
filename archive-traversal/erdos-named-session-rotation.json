@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2650,
-  "next_id": "mac-mini:2026-06-30:S45",
+  "next_index": 2651,
+  "next_id": "mac-mini:2026-06-30:s46",
   "completed": [
     {
       "index": 2283,
@@ -6500,6 +6500,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02649-cyclic-to-triangular-metric-translation.md",
           "commit": "ae71e6052577b89b267100ac6249f5c6cae32c91",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2650,
+      "id": "mac-mini:2026-06-30:S45",
+      "source": "b2849466d4a750a087ce49b87868e6166cce14b4",
+      "output": "lonely-runner/erdos-named-02650-mac-mini-s45-eisenstein-divisor-shell.md",
+      "commit": "eeaf49164f71df948321c4e8a4e3725274a11c34",
+      "proof": "All-order marked Farey grid coin equation, exact divisor shell, continuous maximum of the construction, sharp 1/3 and 2/3 symmetry leakage (no global LRC proof).",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/curvature-and-duality/erdos-02650-marked-sixfold-witness-leakage.md",
+          "commit": "1aa3b922d34cbf52d2c80f971e81e6cf3ea66740",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02650-phi6-divisor-clearance-shell.md",
+          "commit": "e53d2b146b4c738d50e74faf4e1a9a6bc21f9947",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02650-farey-coin-shell-translation.md",
+          "commit": "23edb60aea519864201c66466aaecd2b30dd1176",
           "verified": true
         }
       ]

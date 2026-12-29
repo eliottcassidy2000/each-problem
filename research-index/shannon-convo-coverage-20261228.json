@@ -1142,9 +1142,20 @@
       "path": "abstract-structures/shannon-convo-002-eight-stage-semidihedral-cross-polytope.md",
       "finding": "Minimal faithful real dimension of semidihedral clock is 4, C8 orbit is actual cross-polytope, general 2-power parity-plane geometry.",
       "status": "proved finite representation theorem; model interpretation not proved"
+    },
+    {
+      "chunk": 74,
+      "range": [
+        32313,
+        32692
+      ],
+      "commit": "4456c39ba9e0333cbfcece0f3bc34dc4237d98d4",
+      "path": "collatz/shannon-convo-074-signed-wedge-intervention-budget.md",
+      "finding": "Exact minimax sign-departure budget, stochastic greedy dominance and binomial PGF; endpoint descent threshold floor(r log2(3/2))+1; 7/4 mean requires ceil(3r/4) departures uniformly.",
+      "status": "proved controlled relaxation; fixed plus rail remains open"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 74
+  "next_chunk": 76
 }

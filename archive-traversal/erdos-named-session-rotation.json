@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2681,
-  "next_id": "mac-mini:2026-06-30:S76",
+  "next_index": 2682,
+  "next_id": "mac-mini:2026-06-30:S77",
   "completed": [
     {
       "index": 2283,
@@ -7368,6 +7368,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02680-s75-fourier-to-forest-register.md",
           "commit": "c0668a562369bf9f62d45503f845388e665fd37c",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2681,
+      "id": "mac-mini:2026-06-30:S76",
+      "source": "2d77da93d1257e0448659f426701dc046a18c77e",
+      "output": "lonely-runner/erdos-named-02681-mac-mini-s76-height-jump-spectrum-and-weighted-extrema.md",
+      "commit": "3b65b04cc1b9a8e3aa1f6d4acd543742a4331941",
+      "proof": "Exact signed critical-height exponential sum, finite Hankel decoder, renormalized phase weights and signed first derivative. Founder top-mass slope 183/91 to deficit 7/16836, AP 23324/6435 to 1/210; 40,552 exact knot candidates.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-spectra/erdos-02681-signed-critical-height-decoder.md",
+          "commit": "64c7390f062234e63d5cc48dbbe3b2c53d0929d4",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02681-two-and-six-extremal-weights.md",
+          "commit": "cd3c095d7dc6e53c4f5f910d59d991c7eeef6f13",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02681-s76-flat-limit-not-finite-atom.md",
+          "commit": "4496224710e699ebbc11d2e6e422933ac92abc56",
           "verified": true
         }
       ]

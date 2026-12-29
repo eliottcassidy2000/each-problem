@@ -1,0 +1,7 @@
+# Covering arithmetic progressions: exact primitive direction rule
+
+Source [S16](https://github.com/eliottcassidy2000/math/commit/f5132f431ee11ef1ad0933f2cc72f211eed82a09) removes an unnecessary bound for covering consecutive blocks. More generally a length ell arithmetic progression a,a+d,...,a+(ell-1)d, d>0, meets multiples of q iff g=gcd(d,q) divides a and the least nonnegative solution j of (d/g)j=-a/g mod q/g is <ell. This is an iff, including negative a and the q/g=1 case (j=0).
+
+For primitive progression gcd(a,d)=1 (ell>=2), covering every q=2..Q requires gcd(d,lcm(2,...,Q))=1; if ell>=Q this condition is sufficient. At ell=Q-1, all q<Q are then automatic, while q=Q is covered except exactly when a+(Q-1)d≡0 mod Q (the unique missing index). In particular thirteen distinct consecutive or common-difference speeds cover moduli 2..14 precisely when d is coprime to 30030 and a+13d is nonzero mod14, under primitivity. The least positive d other than1 that survives the direction condition is17. The modulus here is the squarefree radical of lcm(2,...,14), not its full prime-power value; use gcd only.
+
+The fraction of starting residue classes modulo14 that survives is 13/14 for every admissible d. If primitivity of a,d is also demanded, reduced classes a mod d combine independently with a mod14 since gcd(d,14)=1, giving density (13/14)*phi(d)/d among a. This exact CRT count separates direction admissibility from actual lonely witnesses; covering does not imply a tight or failing bank.

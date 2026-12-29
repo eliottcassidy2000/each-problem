@@ -36,7 +36,7 @@ An actual Weyl coordinate T has some polynomial differential partner S with [T,S
 
 When B=0, T=A(z). If a partner S has order m, the D^(m−1) coefficient is −m A' q_m. A nonconstant A and nonzero q_m force m=1 and then A' a nonzero constant. Thus A=az+c with a nonzero; its mates generate as well. Constant A has no partner.
 
-In particular, exact null first-order Weyl coordinates are ONLY nonzero scalar multiples of D or z. Those, and only those in this restricted coordinate class, have vanishing pure powers; both satisfy all eventual sandwiches. This removes the Fock obstruction when one actual generator image has order at most one, and proves surjectivity on that stratum directly. It is not a proof of DC1 for arbitrary order, and does not use an unproved general Gaussian-to-Weyl implication. The string equation context is discussed in [Makar-Limanov and Mironov, arXiv:1503.00485](https://arxiv.org/abs/1503.00485); no novelty claim for the classical first-order generation argument.
+In particular, exact null first-order Weyl coordinates are ONLY nonzero scalar multiples of D or z. Those, and only those in this restricted coordinate class, have vanishing pure powers; both satisfy all eventual sandwiches. This removes the Fock obstruction when one actual generator image has order at most one, and proves surjectivity on that stratum directly. It is not a proof of DC1 for arbitrary order, and does not use an unproved general Gaussian-to-Weyl implication. The string equation context is discussed in [Mironov and Zheglov, arXiv:1503.00485](https://arxiv.org/abs/1503.00485); no novelty claim for the classical first-order generation argument.
 
 ## 4. A leading-root obstruction in every differential order
 

@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **19/115**. Next **C083**. Continue C083…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **20/115**. Next **C084**. Continue C084…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -41,3 +41,5 @@
 |C081|[Induced-batch 47→93 obstruction and two-valuation credit impossibility](https://github.com/eliottcassidy2000/each-problem/commit/451e42e58a9e7d82aeedc839367d2619f7cae7eb)|
 
 |C082|[Sharp two- and three-repeat rising endpoint bank separation](https://github.com/eliottcassidy2000/each-problem/commit/50d77244fb4c37d4427469650a6d67029164e89f)|
+
+|C083|[Cyclotomic gcd lattice and second explicit Hamilton-height tower](https://github.com/eliottcassidy2000/each-problem/commit/a4c3b5956d8712017a7a5f0332ea3a7b69c3caaa)|

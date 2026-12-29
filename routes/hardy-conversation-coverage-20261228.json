@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 19,
+  "next_chunk": 20,
   "completed": [
     {
       "chunk": 66,
@@ -449,6 +449,15 @@
       ],
       "commit": "dd849805e91c5137261657a744495f3868a12590",
       "topic": "Kneser incidence quotient and kernel; exact equivariant split iff 4 does not divide n, otherwise forced dyadic gluing; known Smith classification recovered"
+    },
+    {
+      "chunk": 19,
+      "lines": [
+        9001,
+        9500
+      ],
+      "commit": "9bb031b8898a415ee3440fba06c85ab9b152f2c0",
+      "topic": "Petersen matching parity and orientation registers nonsplit S4 module; exact orbit, dual-number commutant and Lagrangian complement law"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

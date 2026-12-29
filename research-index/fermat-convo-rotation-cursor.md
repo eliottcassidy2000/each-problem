@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **12/115**. Next **C076**. Continue C065…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **13/115**. Next **C077**. Continue C077…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -27,3 +27,5 @@
 |C074|[Uniform Gaussian annulus collision obstruction](https://github.com/eliottcassidy2000/each-problem/commit/f62ece5020829f94cd62162ba189426e3765f0ca)|
 
 |C075|[Prime affine-converse Burnside and relative rail-phase fibers](https://github.com/eliottcassidy2000/each-problem/commit/2c032432211adc5aa4ee0b1ab377c716c978541a)|
+
+|C076|[Golden affine two-block and strong three-block half-converse obstructions](https://github.com/eliottcassidy2000/each-problem/commit/1d01676722d970577919eda372202007e02d23d3)|

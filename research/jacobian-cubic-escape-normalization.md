@@ -1,0 +1,13 @@
+# Normalization of the three-dimensional cubic escape divisor
+
+Use the [projective sheet decoder](https://github.com/eliottcassidy2000/each-problem/commit/103de10365ee778fa8d6e89a506c662cd4aa56ab) for the inhomogeneous map in the [pinned source](https://github.com/wtho704/explicit-cubic-homogeneous-jacobian-counterexample/blob/45a7616fdf5a20c065564f2676190093722696b9/derivation.md). Its binary cubic is c U³-2 U²V+b UV²-2a V³. The nonproper output divisor is its discriminant D, and the physical fiber consists precisely of simple projective roots. This is not the planar Jacobian conjecture.
+
+Every repeated root lies in the affine u-chart V!=0: if c=0 the root at infinity is simple, because the next coefficient is -2. A repeated root r is unique set-theoretically (a cubic cannot have two distinct double roots). Solving P(r)=P'(r)=0 gives
+
+    b=4r-3cr², a=r²-cr³.
+
+Thus the map (r,c) -> (r²-cr³,4r-3cr²,c) is the normalization of D. Indeed the repeated-root incidence is closed in D x P¹, proper over D and has singleton geometric fibers, hence finite. It lies entirely in the affine chart above and is isomorphic to affine 2-space by the explicit coordinates (r,c). It is birational (generically the double root is the gcd of P and P'), and its source is normal. The morphism is bijective on complex points, but need not be a local analytic isomorphism.
+
+The triple-root locus is precisely cr=2/3, hence (a,b,c)=(r²/3,2r,2/(3r)), r!=0. It is isomorphic to the punctured affine line. The map's derivative in r vanishes precisely there: its first two entries are r(2-3cr), 2(2-3cr). Away from this locus the divisor is smooth. To see the singularity exactly near a triple root, use c!=0 and remove the quadratic term by translating u to u+2/(3c); divide by c. The remaining coefficients p,q of the depressed cubic u³+p u+q are independent affine-linear coordinates in (b,a) for fixed c, with invertible Jacobian. Its discriminant is -4p³-27q², the ordinary cusp times the nonzero c-direction. At c=0, the full discriminant 4b²-4cb³-64a+72cab-108c²a² has partial derivative -64 in a and is smooth there as well.
+
+Consequently the only two exceptional fiber sizes are one on D away from its cusp and zero at the triple-root locus; outside D there are three simple projective roots and three physical inverse points. In particular c=0 alone is not an escape divisor. On its intersection with D a genuine double root disappears, but the root at infinity survives as the x=0 physical sheet. This is a concrete plane normalization of a discriminant *inside three-dimensional target space*, not a two-dimensional Keller counterexample or reduction of the planar conjecture.

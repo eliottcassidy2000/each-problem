@@ -1,0 +1,11 @@
+# Transfer 3091: the far miss-set tariff depends exactly on the sector order
+
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/mac-mini/inbox/MSG-257-from-kind-pasteur-2026-06-22-kps-s31d-lean-for-your-apex-7.md (blob 4ea768ae63f3f60207117428ae9289840b4a499a) (structural monotonicity for J(A,E) and the missing quantitative factor).
+
+General q equal sectors; A a chosen mask of k sectors. Let U_A be their union. If a fixed integer core misses every A sector on a union J of intervals, after adding speed v the exact miss mass is
+J'= integral_J [1-1_U_A({vx})] dx.
+So J'-(1-k/q)*meas(J)=-(1/v) sum_{[a,b] components of J} [F_A(vb)-F_A(va)], where F_A is the periodic primitive of 1_U_A-k/q. For a fixed integer core all J endpoints are on denominator Q=q*lcm(core), hence v times the error is a rational periodic function mod Q. It has either sign, as the positive one-far occupancy residual showed; monotonicity J'<=J alone is not signed decorrelation.
+
+The exact oscillation of F_A is R(A)/q², where R is the maximum minus minimum of all prefix sums of the cyclic word w_j=q*1[j∈A]-k (including prefix 0). This follows because F is linear on sectors, with increment w_j/q². Hence the error absolute value is <=N_J R(A)/(q² v), for N_J interval components (merge adjacent intervals first). The sharp envelope over all masks of size k is k(q-k), realized by consecutive selected sectors, and bounded by total positive mass for every mask. More surprisingly the minimum oscillation numerator is q-gcd(q,k) for 0<k<q: prefix values modulo q equal -jk and therefore include q/gcd(q,k) distinct residues at spacing gcd(q,k); any integer interval containing representatives has span at least q-gcd(q,k). A mechanical balanced mask with bits floor((j+1)k/q)-floor(jk/q) produces prefixes q floor(jk/q)-jk, spanning exactly that interval. Empty and full masks have zero oscillation.
+
+For q=7, every nonempty proper mask has minimum 6, while the maximal values are 6,10,12,12,10,6 for k=1..6. A Fourier or factorial-moment bound that forgets sector order must pay the larger ceiling. Ordered exact mask tariffs can use the smaller per-mask number without guessing a sign. This quantifies a structural piece of the earlier miss-monotonicity Lean lemma; no claim to have closed all multi-far decorrelation.

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **770 = opus:2026-03-21:S135**, completed **1172/5432**.
+The audit recovery is complete. Current next index **773 = opus:2026-03-21:S138**, completed **1175/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1602,3 +1602,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1170 | 767 | opus:2026-03-21:S132 | [Exact OCR landscape refutes monotonic curvature rule](../tournament-structure/nemenyi-transfer-1170-exact-fugacity-ocr-landscape.md) — 9ded9235bc585f853d211bd53d2d1e7aad5cb66d |
 | 1171 | 768 | opus:2026-03-21:S133 | [Exact integral denominators of score projection](../tournament-structure/nemenyi-transfer-1171-score-projection-integral-denominator.md) — 49400aaeb6d13bc7eabf24fbfe5c7c05dbfcb5ff |
 | 1172 | 769 | opus:2026-03-21:S134 | [Self-dual simplex incidence has exact inverse and torsion exponent](../arithmetic-tensor-geometry/nemenyi-transfer-1172-self-dual-incidence-inverse-exponent.md) — 77855acf76b51bccc9f845d33034f4c11d4b0dd1 |
+| 1173 | 770 | opus:2026-03-21:S135 | [Paley seven has exactly two Fano decompositions and a Heawood conflict chart](../tournament-structure/nemenyi-1173-paley7-two-fano-systems.md) — 9684384acf2e1e35b09414ca45d11f8cf898a537 |
+| 1174 | 771 | opus:2026-03-21:S136 | [Tournament winner associator has exact triangle-weight Laplacian](../tournament-structure/nemenyi-1174-associator-laplacian.md) — c195f63c8d0e363f55b13c66d15ed984e15ac252 |
+| 1175 | 772 | opus:2026-03-21:S137 | [Regular lambda fibers are skew square-root fibers with a simple-mode bound](../tournament-structure/nemenyi-1175-lambda-square-root-fibers.md) — fdb447b51d896ad5e3e861aab05bdd63f31cfb81 |

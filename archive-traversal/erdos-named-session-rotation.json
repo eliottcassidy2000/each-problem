@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2629,
-  "next_id": "klein:2026-06-30:S51",
+  "next_index": 2630,
+  "next_id": "klein:2026-06-30:S52",
   "completed": [
     {
       "index": 2283,
@@ -5906,6 +5906,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02628-interval-cover-recursion.md",
           "commit": "1cf52a017d720046dff368570fab40888fc24ff8",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2629,
+      "id": "klein:2026-06-30:S51",
+      "source": "0a776c7670f632bfc1032e8e0da08cd6deff4a17",
+      "output": "lonely-runner/erdos-named-02629-klein-s51-antipodal-gap-invisibility.md",
+      "commit": "6a85316ae724ebbfe5ac4168713e9a2d8d4d17ab",
+      "proof": "Exact prime antipodal selector lift with arbitrary gap lengths, primitive near-half continuum peak despite any finite off-multiple grid bank",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-02629-antipodal-selector-grid-loss.md",
+          "commit": "a4b8b8fe7c812bca87846b12bea92ac4a76698c7",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02629-23-1009-gap-shadow.md",
+          "commit": "98b705ad28ec1c7690f67914653875be28501ed2",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02629-grid-vs-continuum-selector.md",
+          "commit": "1f2b7d56812618995243c7f1eb20ff10e42b69c4",
           "verified": true
         }
       ]

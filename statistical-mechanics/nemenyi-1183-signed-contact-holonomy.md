@@ -1,0 +1,10 @@
+# A precise sparse contact versus tournament partition bridge
+Source [Opus S145](https://github.com/eliottcassidy2000/math/commit/281009c2da4eeb85b42b6af028d4c0c4df0a9973). Real protein contact maps are not tournaments. For the binary zero-field Ising model on an arbitrary finite undirected contact graph G, signs do admit a complete structural register.
+
+Write edge coupling J_e=σ_e a_e with a_e>0 and σ_e=±1. For spins x_v=±1, expand exp(J_e x_u x_v)=cosh(a_e)[1+σ_e tanh(a_e)x_u x_v]. Summing over spins annihilates every monomial with an odd vertex degree, so
+Z=2^n ∏cosh(a_e) Σ_{F⊆E:∂F=0} (∏_{e∈F}σ_e) ∏_{e∈F}tanh(a_e).
+Thus the normalized partition is a weighted character of the full binary cycle space, not the independence polynomial of directed tournament cycles.
+
+For fixed magnitudes, changing signs by a vertex gauge σ_uv→s_uσ_uv s_v preserves Z by reindexing spins. Conversely equality of cycle signs implies gauge equivalence: set s by transporting sign differences along any spanning forest, and use each fundamental cycle to verify every chord. There are 2^{|E|−n+c} gauge classes, and exactly |E|−n+c independent named cycle tests. More strongly *symbolic* normalized partition equality as a polynomial in independent t_e implies equal signs on every even subgraph and hence gauge equivalence, by coefficient comparison. This classification does not assert that one numerical partition value is injective.
+
+**Triangle-free obstruction.** On a ring of length ℓ≥4 with equal magnitude a, the two gauge classes give normalized Z=1±tanh(a)^ℓ. All triangle reads are identical (none), yet their ratio is (1+tanh(a)^ℓ)/(1−tanh(a)^ℓ), unbounded as a→∞. For fixed a it tends to1 exponentially in ℓ. This is the exact sparse analogue of local sign-blindness and shows why a triangle-only threshold cannot determine the full contact partition even mathematically. The physical temperature and graph sparsity matter independently. No inference about protein folding rates, AlphaFold accuracy or a trained model is made.

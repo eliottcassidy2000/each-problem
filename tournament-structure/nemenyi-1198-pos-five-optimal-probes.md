@@ -1,0 +1,12 @@
+# Exact smallest ambiguous score class reconstruction budget
+Source [kind-pasteur S20af](https://github.com/eliottcassidy2000/math/commit/671735fadaa7b3cb4d7394c72a1bf2b8ef25b124). For n5, H=1+2(c3+c5), c3 determined by scores. The ambiguous multiset (1,2,2,2,3) admits a complete direct classification on named sites.
+
+Call degree1 vertex l, degree3 vertex h, middle triple M. If l→h then every middle beats l and loses to h; middle is cyclic, two orientations, c5=3,H=15. Otherwise h→l; l beats exactly one middle a, and exactly one middle b beats h. If a=b, all middles have one external win, so middle must be cyclic; 3×2=6 boards, c5=1,H=11. If a≠b, a needs two internal wins, b zero, and third one: the middle order is uniquely a→c→b. Six boards, c5=2,H=13. These counts follow by enumerating directed cycles starting at l (one rotation representative); c3=4 throughout. Across all 20 choices of named low/high, counts are 40,120,120 respectively.
+
+**Exact probe budget with scores already known.** Nonadaptive: four individual arc reads are necessary and sufficient; the unique minimum bank is {lh} plus the three middle edges. This checks the three cases directly. Adaptive: worst-case four and optimal uniform expected cost three, despite just three possible H values. For upper bound, probe l→each middle in turn until its unique win is found, or all three are losses (then H=15). If the win is at a, probe a→h: if yes H=11, if no H=13. Worst4, total42 reads over the fourteen equiprobable boards. Finite exact lower-bound replay below tests every possible read, not just this strategy.
+
+Use vertices l=0,h=4, ordered pair bits (01,02,03,04,12,13,14,23,24,34) with bit1 meaning smaller→larger. Literal masks and H are
+15:40,152;
+11:97,209,290,402,548,660;
+13:68,194,276,305,674,689.
+For any mask bank R, partition these fourteen rows by bitwise AND R. Enumerating R=0..1023 and rejecting a cell containing different H gives no success at size≤3 and only R=184 (bits3,4,5,7) at size4. Adaptive recursion, for a nonempty subset S of rows, starts d(S)=c(S)=0 if H constant. Otherwise d(S)=1+min_e max(d(S0),d(S1)), c(S)=|S|+min_e(c(S0)+c(S1)), over splitting edges. The full bank returns d=4,c=42. This is a complete finite certificate and the two outputs were evaluated by exact subset recursion. The mean is 42/14=3, separate from worst budget. It demonstrates why the small numerical OCR residual may still need several actual arc reads; no general model performance inference.

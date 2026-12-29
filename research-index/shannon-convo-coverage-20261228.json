@@ -1725,9 +1725,20 @@
       "path": "research/shannon/C033-cyclic-matching-double-coset-converse-20261229.md",
       "finding": "Burnside enumeration of cyclic-shore matching classes, self-converse and merged counts.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 81,
+      "range": [
+        35482,
+        35887
+      ],
+      "commit": "36e1680ad189d955e2a256c5746a63e9019ea9ed",
+      "path": "research/shannon/C081-moore-regular-group-and-abelian-quotient-obstruction-20261229.md",
+      "finding": "All regular group order-56 and abelian quotient matching models excluded; not general Moore existence.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 81
+  "next_chunk": 22
 }

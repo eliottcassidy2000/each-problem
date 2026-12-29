@@ -3888,10 +3888,18 @@
       "output": "research/shannon/S485-all-budget-homology-shelf-cost-20261229.md",
       "commit": "28d172156f63f9af34ea1a9948074147bf425b10",
       "proof": "Full integral 255-card deck, arbitrary-budget product enumerator and sharp first cost for every lower homology shelf."
+    },
+    {
+      "index": 178,
+      "raw_index": 179,
+      "id": "opus:2026-03-09:S56",
+      "output": "research/shannon/S486-staircase-full-cyclotomic-valuation-20261229.md",
+      "commit": "6a26061dec5df33ce3b42f7b17371e81be53ee9b",
+      "proof": "All-order evacuation zero and exact cyclotomic valuation of staircase major-index polynomial, 1353200 literal hook checks."
     }
   ],
-  "next_index": 178,
-  "next_id": "opus:2026-03-09:S56",
+  "next_index": 179,
+  "next_id": "opus:2026-03-09:S57",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3920,6 +3928,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 179,
+  "raw_next_index": 180,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

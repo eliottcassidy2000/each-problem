@@ -3688,10 +3688,18 @@
       "output": "research/shannon/S460-bad-triple-integral-gluing-audit-20261229.md",
       "commit": "b1ccd0723a921e7ed91ab45897f5a72ca40097a3",
       "proof": "Independent all-order audit: bad-triple integral gluing, bound three, extreme flip creates H1=Z; no H2/H3 claim."
+    },
+    {
+      "index": 153,
+      "raw_index": 154,
+      "id": "kind-pasteur:2026-03-09:s44",
+      "output": "research/shannon/S461-simplex-filling-ratio-random-tournament-20261229.md",
+      "commit": "1a61d92b2b8a6088a01f3891eecb7c8540c330df",
+      "proof": "Fixed-degree random Ω filling limit, exact leading A_p variance; S51 promotion and relative H2 separate."
     }
   ],
-  "next_index": 153,
-  "next_id": "kind-pasteur:2026-03-09:s44",
+  "next_index": 154,
+  "next_id": "kind-pasteur:2026-03-09:s45",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3720,6 +3728,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 154,
+  "raw_next_index": 155,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

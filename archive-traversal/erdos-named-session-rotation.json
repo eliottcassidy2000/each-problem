@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2609,
-  "next_id": "mac-mini:2026-06-29:S30",
+  "next_index": 2610,
+  "next_id": "mac-mini:2026-06-29:S31",
   "completed": [
     {
       "index": 2283,
@@ -5346,6 +5346,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02608-boundary-height-to-cusp-integrals.md",
           "commit": "82cce2bef982ef647c037d9fb8a169a3190250bd",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2609,
+      "id": "mac-mini:2026-06-29:S30",
+      "source": "679136cf8bdbf8f5dcd7bf4abdab3fb4d1d2f5d2",
+      "output": "lonely-runner/erdos-named-02609-mac-mini-s30-three-four-root-minimum.md",
+      "commit": "c138e1a80b1915d64dbb784497f08af67dbf4754",
+      "proof": "Exact all-odd-modulus triple and quadruple primitive root minima, affine extremizer decoder, sharp doublet threshold at 9, tournament H=3 SCC classification.",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/erdos-02609-paired-antipodal-gap-minimum.md",
+          "commit": "ce0b36e5a1fdb2451d78c3053592c21243713956",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02609-three-four-root-threshold.md",
+          "commit": "01de77a1f5637a80a91ec583357b9c9cbf7ef059",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02609-root-gap-to-midpoint-dictionary.md",
+          "commit": "f1bdfcbe6bfa6dd5729e27382a46ae6891a998f1",
           "verified": true
         }
       ]

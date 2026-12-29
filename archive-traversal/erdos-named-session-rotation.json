@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2683,
-  "next_id": "mac-mini:2026-06-30:S78",
+  "next_index": 2684,
+  "next_id": "mac-mini:2026-06-30:S79",
   "completed": [
     {
       "index": 2283,
@@ -7424,6 +7424,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02682-s77-marked-band-and-depth-counterfamily.md",
           "commit": "cbb26d48342b218c61bd25c28f77a694728715f2",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2683,
+      "id": "mac-mini:2026-06-30:S78",
+      "source": "f022f6161930453f8497834b45a75c4176582992",
+      "output": "lonely-runner/erdos-named-02683-mac-mini-s78-frontier-and-composite-shift-gates.md",
+      "commit": "6a6aed17053a3d834dc71b4b98c902b26b48321e",
+      "proof": "Updated primary-source literature to claimed 14/15 total runners, 16/conditional17 reported but not audited. Composite-order shift tariff exact ceil(2ell/(k+1))/ell; 4901 additional gcd profiles across 823814 in k15..17, moduli12,16,30. Conditional lower-case criterion only.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/cyclic-shift-gates/erdos-02683-order-weighted-exception-cover.md",
+          "commit": "e6e7b4c3ccec28972ea19533dfd96956d4f90079",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02683-12-16-30-profile-census.md",
+          "commit": "832cd871705c0bbcda5b15311c121191e5638bc1",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02683-s78-current-lrc-frontier.md",
+          "commit": "2629499fcb37d62b2c8d930ad8c5432468183cb8",
           "verified": true
         }
       ]

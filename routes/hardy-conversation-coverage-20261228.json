@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 25,
+  "next_chunk": 26,
   "completed": [
     {
       "chunk": 66,
@@ -503,6 +503,15 @@
       ],
       "commit": "0feb3b02f0629ccc29bb675ee436c1a46b684b91",
       "topic": "unique equal-size module partition, quaternary hierarchical class and converse recursion"
+    },
+    {
+      "chunk": 25,
+      "lines": [
+        12001,
+        12500
+      ],
+      "commit": "fae392cb4eb7fef6c4290036375b06434d1a96af",
+      "topic": "all-size regular Moore-parity complement rank-four classification via marked six-site weighted line graph"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

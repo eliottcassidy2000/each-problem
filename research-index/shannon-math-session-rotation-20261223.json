@@ -3824,10 +3824,18 @@
       "output": "research/shannon/S477-deletion-cycle-fusion-frame-20261229.md",
       "commit": "85554151f9cc5ab701673672278f0180af0a8822",
       "proof": "Tight full card-cycle projection frame, exact pair Gram and harmonic-read criterion."
+    },
+    {
+      "index": 170,
+      "raw_index": 171,
+      "id": "opus:2026-03-09:S51l",
+      "output": "research/shannon/S478-carousel-all-card-H1-profile-20261229.md",
+      "commit": "165fd599d9a68ac0db4d008f339e839783ad02e5",
+      "proof": "Exact carousel TT H1 deletion profile and primitive inclusion."
     }
   ],
-  "next_index": 170,
-  "next_id": "opus:2026-03-09:S51l",
+  "next_index": 171,
+  "next_id": "opus:2026-03-09:S51m",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3856,6 +3864,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 171,
+  "raw_next_index": 172,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

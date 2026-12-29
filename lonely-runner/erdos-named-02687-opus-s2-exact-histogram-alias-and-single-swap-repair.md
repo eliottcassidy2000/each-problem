@@ -18,7 +18,7 @@ is strictly increasing with j. In fact for w>2(m−1), pair sums of B, w+B, and 
 
 Example bank H={1/5,1/4,1/3}, B={1,2}, w=120,240: the entire three-height count distribution matches, as does additive energy 15, but M=40/121 and 80/241. Both are above their 1/4 target, so this is not a tight-versus-nontight collision at the critical height. When the full histogram at that target includes zero mass, it does distinguish actual tightness from a strict excess; recovering the excess magnitude is a different task.
 
-Exact finite replay: choose H as above, m=2,...,8, L=lcm(m,20? use the precise factors 5v,4v,3v for v<m), compare j=1,2,3 on the joint midpoint grid of denominator lcm(v den(h):v∈S,h∈H), skipping grids above 2,000,000 and w above 200,000. 4,773,600 grid cells compared using integer residue distances and reduced rational histogram masses. All tested families tied exactly. The theorem applies without these finite bounds.
+Exact finite replay: choose H as above, m=2,...,8, L=lcm(m, {5v,4v,3v : 1≤v<m}), compare j=1,2,3 on the joint midpoint grid of denominator lcm(v den(h):v∈S,h∈H), skipping grids above 2,000,000 and w above 200,000. 4,773,600 grid cells compared using integer residue distances and reduced rational histogram masses. All tested families tied exactly. The theorem applies without these finite bounds.
 
 ## Repair of the source's large-prime single swap
 

@@ -1637,9 +1637,20 @@
       "path": "research/shannon/C109-noisy-perspective-coordination-budget-20261229.md",
       "finding": "Exact static and adaptive noisy physical coordination budgets, attaining one-lie sphere bound.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 104,
+      "range": [
+        45572,
+        46033
+      ],
+      "commit": "6f066eec3ba03d80887fda859b57449c8f38c24e",
+      "path": "research/shannon/C104-signed-collatz-first-equal-clock-20261229.md",
+      "finding": "First physical same-seed signed Collatz equal clock at h5, exact eight cylinders and all-depth compiler.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 104
+  "next_chunk": 86
 }

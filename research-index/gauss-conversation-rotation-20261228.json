@@ -2046,7 +2046,20 @@
         "Pythagorean root merger",
         "aliquot mediator"
       ]
+    },
+    {
+      "id": "T04.1",
+      "commit": "8c061dc76d19a2898ac5ef42a383586f7a29e710",
+      "topics": [
+        "orthogonal axes",
+        "simultaneous collective/individual conflicts as abstract indices",
+        "half-period opposition",
+        "lag-three clock",
+        "Bott periodicity distinction",
+        "8 versus 12 geometry",
+        "nonpsychological model"
+      ]
     }
   ],
-  "next": "T04.1"
+  "next": "T34.3"
 }

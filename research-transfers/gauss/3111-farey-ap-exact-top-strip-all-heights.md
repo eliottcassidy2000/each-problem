@@ -1,0 +1,8 @@
+# Transfer 3111: exact Farey tents give every height strip of the consecutive core
+Source: https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1393-from-kind-pasteur-2026-06-28-kps-s255-chebyshev-unifying-f.md (blob 14806b21cf82e4b9db9a71d49e06f3d1438bbf21).
+
+Let f_n(x)=min_{1≤s≤n}||sx|| on [0,1]. On a consecutive Farey gap a/b<c/d of order n, bc−ad=1 and b+d>n. Then f_n(x)=min(bx−a,c−dx). Proof: any other reduced or unreduced rational j/s with s≤n lies at or outside this gap. For j/s≤a/b the affine difference sx−j−(bx−a) is nonnegative at the left endpoint; at right endpoint sc/d−j is an integer multiple of 1/d, positive hence ≥1/d=bc/d−a. Linear interpolation proves the left bound; symmetric for the right. Both adjacent fractions provide candidate speeds, giving exact equality.
+
+The tent peak is at mediant (a+c)/(b+d) of height 1/(b+d), slopes b and −d. Every ordered coprime denominator pair b,d≤n,b+d>n occurs exactly once by Bézout neighbor construction (including endpoints). Consequently for any h≥0, safe mass is the exact sum
+Σ_{gcd(b,d)=1, 1≤b,d≤n, b+d>n} [1/(bd)−h(1/b+1/d)]_+.
+In particular H=1/(n+1), maximizing times are all reduced a/(n+1); no other local peak above 1/(n+2). For 0≤δ≤1/[(n+1)(n+2)], top-strip mass |{f_n≥H−δ}|=δ Σ_{b+d=n+1,gcd(b,d)=1}(1/b+1/d). This recovers exact equioscillation and both named inward slopes for every n, including all composite n+1, not just the prime-doublet case. It follows from Farey adjacency rather than a Chebyshev/Haar uniqueness assertion. It gives no minimization over arbitrary speed sets.

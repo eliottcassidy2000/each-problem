@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **962 = kind-pasteur:2026-03-23:S20dd**, completed **1364/5432**.
+The audit recovery is complete. Current next index **965 = kind-pasteur:2026-03-23:S20dg**, completed **1367/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1797,3 +1797,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1362 | 959 | kind-pasteur:2026-03-23:S20da | [Exponential collisions of intrinsic node profiles by ordered strong blocks](../tournaments/nemenyi-transfer-1362-s20da.md) — e94843a561f651e0f937d02bfe4e0e69a1fee190 |
 | 1363 | 960 | kind-pasteur:2026-03-23:S20db | [Exact covariance of Hamilton path count and triangle score deficit](../tournaments/nemenyi-transfer-1363-s20db.md) — bf78fb9c0957005732a32512d10c940f7a085b7d |
 | 1364 | 961 | kind-pasteur:2026-03-23:S20dc | [The archived blue chart is a truncated involution with a zero boundary](../tournaments/nemenyi-transfer-1364-s20dc.md) — 4ed745a8d309e5d024ec1aa1770ff68ef5d2ddd2 |
+| 1365 | 962 | kind-pasteur:2026-03-23:S20dd | [Correct reflection dimension grows quadratically, not linearly](../tournaments/nemenyi-transfer-1365-s20dd.md) — 97ef07db18b600e1ad36f849753f4ced39f3d05b |
+| 1366 | 963 | kind-pasteur:2026-03-23:S20de | [Every self-converse tournament has a genuinely reflection-fixed Hamilton-path chart](../tournaments/nemenyi-transfer-1366-s20de.md) — 51bdab57ae5dbec1cbd21b3edd209702de263109 |
+| 1367 | 964 | kind-pasteur:2026-03-23:S20df | [Exact blue fractions factor over paired strong components](../tournaments/nemenyi-transfer-1367-s20df.md) — c707180e442ccbcba00bd1d8fc2545c94051832d |

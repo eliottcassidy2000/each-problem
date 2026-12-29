@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 338,
+  "next_index": 339,
   "completed": [
     {
       "index": 5227,
@@ -3153,6 +3153,12 @@
       "id": "opus:2026-03-14:S71p",
       "commit": "01d6c8cfdb498b1185c3a31d3e930b71f4d4e448",
       "path": "tournaments/hardy-archive-00337-s71p-clifford-grading-parity-obstruction.md"
+    },
+    {
+      "index": 338,
+      "id": "opus:2026-03-14:S71q",
+      "commit": "bb3c72ba57dc1154042f55247badcb0a7d09a46c",
+      "path": "tournaments/hardy-archive-00338-s71q-hereditary-hamilton-defect-tariff.md"
     }
   ],
   "initial_manifest": {

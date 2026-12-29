@@ -3512,10 +3512,18 @@
       "output": "tournaments/shannon-s438-all-order-moment-divisibility.md",
       "commit": "a9b9f095c66259b4972588f9bb14dbf3a9788bbb",
       "proof": "Exact common divisor of all positive raw forward moments via Stirling lattice; closed odd-prime exponent and sharp prime cutoff."
+    },
+    {
+      "index": 131,
+      "raw_index": 132,
+      "id": "opus:2026-03-07:S46f",
+      "output": "tournaments/shannon-s439-even-burnside-harmonic-valuation.md",
+      "commit": "0fe6b3a04611991d354b2968aec41c42742eeb69",
+      "proof": "Exact even Burnside two-cycle sector v2 via Möbius reciprocal sum; first collision with four-cycle sector. Checked primitive sums through 2000 and low sectors through300."
     }
   ],
-  "next_index": 131,
-  "next_id": "opus:2026-03-07:S46f",
+  "next_index": 132,
+  "next_id": "opus:2026-03-07:S46g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3544,6 +3552,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 132,
+  "raw_next_index": 133,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

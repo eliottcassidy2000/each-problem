@@ -1,0 +1,11 @@
+# Rapidity is a coordinate, not a convergence proof
+
+Source [S90y](https://github.com/eliottcassidy2000/math/commit/2be513d3d3b3aab90b85c76af0f7b88f3f681872) proposes a special-relativity dictionary. The one-dimensional correspondence is exact: Q(x)=(1+x)/(1−x)=exp(2 arctanh x), and Q(x⊕y)=Q(x)Q(y) for x⊕y=(x+y)/(1+xy). But a generic determinant-one matrix is not a Lorentz boost (it must also preserve the specified quadratic form); there is no physical argument for H=7 or 21 from velocity.
+
+Let x(n)=(n−1)/(n+1), n>0. The affine update n↦an+b conjugates to
+x↦[(a+b−1)+(a−b+1)x]/[(a+b+1)+(a−b−1)x].
+For the shortcut Collatz map E(n)=n/2, O(n)=(3n+1)/2 (chosen by the literal parity), this simplifies to E:x↦(3x−1)/(3−x) and O:x↦(2x+1)/3. Both fix the boundary x=1; the even map is a pure rapidity translation, the odd map is not. On w=ln(n)/2, derivative of any positive affine update with b≥0 is an/(an+b); E is an isometry and O strictly contracts the rapidity distance between different synchronized positive starts.
+
+For two n<m following the same length-L parity word, the distance after an odd step is half log[(3m+1)/(3n+1)] instead of half log(m/n); the exact distance loss is (1/2)log[(1+1/(3n))/(1+1/(3m))]. If n_j,m_j are the two running values, their ordinary gap is multiplied by 3/2 at odd steps and 1/2 at even steps. Consequently the full affine composition has form (3^o n+B)/2^L and two integer starts sharing that word satisfy 2^L | (m−n) (since their integer output difference is 3^o(m−n)/2^L). This gives a sharp finite precision cost for any proposed synchronous joining construction, and distinct integers cannot share an infinite itinerary. For arbitrarily long finite cylinders, the derivative loss at each odd step can be arbitrarily small by scaling the starting representatives. Hence no uniform strict contraction follows merely from rapidity. For the full word on a positive real interval, derivative of the w-map is 3^o n/(3^o n+B), exposing the precise additive carry instead of a constant drift.
+
+This reconciles the Cayley geometry with the earlier signed table and prime-local height compiler, and separates the actual parity information from its continuous map. It is not a proof of global integer Collatz descent.

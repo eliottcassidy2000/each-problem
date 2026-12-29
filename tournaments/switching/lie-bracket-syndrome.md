@@ -1,0 +1,15 @@
+# The actual Lie bracket on the signed simplex
+
+Archive: [S18i](https://github.com/eliottcassidy2000/math/commit/d2b5cccbfd7ade9610572232b1df5e9a946b6d03). The numerical equality dim E6=78=binom(13,2) is real; the natural signed-simplex Lie algebra is instead so(13), of type B6. Here is the exact orientation information its named bracket retains.
+
+For a labeled tournament let s_ij=-s_ji in {+1,-1} be its orientation signs. For ordered distinct i,j put X_ij=s_ij(E_ij-E_ji), so X_ij=X_ji. These form a real basis of so(n) indexed by unordered pairs. For distinct i,j,k,
+[
+[X_{ij},X_{jk}]=s_{ij}s_{jk}s_{ik}X_{ik}.
+]
+Indeed the ordinary elementary skew bracket is E_ik-E_ki. In particular associativity of matrix multiplication and Jacobi hold for every orientation. No exceptional Lie algebra is forced by a directed triangle.
+
+For fixed i<j<k retain the bracket sign b_ijk=s_ij s_jk s_ik. Changing every sign across a cut (vertex switching, s'_ij=u_i u_j s_ij) preserves all b. Conversely equal bracket signs for two boards imply their edge ratios r_ij satisfy r_ij r_jk r_ik=1. Fix root 0, u_0=1, u_i=r_0i. Every edge ratio is u_i u_j. Therefore the full named sign register is exactly the switching quotient with 2^{binom(n-1,2)} possible patterns. It obeys the tetrahedron relation product of all four triangle signs =1, and these relations suffice: choose arbitrary triangles on a root and reconstruct the remaining ones.
+
+**Sharp robustness.** For n>=3 this binary sign code has minimum Hamming distance n-2. If a nonzero difference syndrome contains triangle abc, then for each outside vertex v the four-face relation forces at least one of abv, acv, bcv also nonzero. These are distinct coordinates, giving at least n-2. Flipping a single edge attains precisely n-2. For n>=4 every minimum-weight pattern is the syndrome of a single flipped edge: averaging incidences across vertices shows some root belongs to at most floor(3(n-2)/n)<=2 bad triples. Using root gauge, only those one or two non-root edges can differ. Two distinct edges generate at least 2(n-2)-2=2n-6 bad triples, strictly more than n-2 for n>4. At n=4 a weight-two pattern consists of two faces sharing an edge, hence is also a single-edge syndrome. Thus nearest decoding corrects floor((n-3)/2) arbitrary corrupt bracket signs, uniformly in orientation.
+
+At n=13, B6 and E6 both have rank 6 and dimension 78, but B6 has two root lengths while E6 is simply laced. The named commutator chart supplies an exact structural distinction rather than a dimension coincidence. The 4-face relation is a literal tetrahedral parity law, linking the archive's Pythagorean 3+1 theme and the Rule 90/XOR theme. It is a switching invariant, not a complete tournament isomorphism invariant, and cannot determine Hamilton counts since cut switching can change them.

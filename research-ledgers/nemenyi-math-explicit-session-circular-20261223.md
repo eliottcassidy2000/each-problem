@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **803 = kind-pasteur:2026-03-22:S20an**, completed **1205/5432**.
+The audit recovery is complete. Current next index **806 = kind-pasteur:2026-03-22:S20aq**, completed **1208/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1635,3 +1635,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1203 | 800 | kind-pasteur:2026-03-22:S20ak | [Exact source neighborhood and self-converse antidiagonal at all orders](../tournament-structure/nemenyi-1203-source-blue-antidiagonal.md) — 3a1f3572ce9dbbda6c6933ccc80ba7da9ea7a77c |
 | 1204 | 801 | kind-pasteur:2026-03-22:S20al | [All staircase tiles flipped gives an exact Tribonacci composition law](../tournament-structure/nemenyi-1204-full-flipped-tribonacci.md) — 687dd0a1d8d73b54346672b54e770a1a51b14cc4 |
 | 1205 | 802 | kind-pasteur:2026-03-22:S20am | [Staircase amplification has exact cutoff seven; repaired binary observer has optimal weight-two code](../tournament-structure/nemenyi-1205-staircase-capacity-and-joint-bit-optimum.md) — 6cb5a213605f88c728ae716e9cad25857d299442 |
+| 1206 | 803 | kind-pasteur:2026-03-22:S20an | [Exact staircase susceptibility versus actual sorting information](../tournament-structure/nemenyi-transfer-1206-s20an.md) — 2531c9c3162399d24102be5c60263538142ab6e4 |
+| 1207 | 804 | kind-pasteur:2026-03-22:S20ao | [Nonadaptive top-k comparison certificate and correct five-item sorting](../tournament-structure/nemenyi-transfer-1207-s20ao.md) — 438e10fc9e74fd1279c601efefb4896f17a59a2f |
+| 1208 | 805 | kind-pasteur:2026-03-22:S20ap | [Hamilton path optimal query order and exact triangle pivotality](../tournament-structure/nemenyi-transfer-1208-s20ap.md) — 7418c96a3bbfbe393763e2726c91ab43d2c3f005 |

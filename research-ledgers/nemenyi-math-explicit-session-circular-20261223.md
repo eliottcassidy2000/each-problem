@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **572 = opus:2026-03-16:S90dc**, completed **974/5432**.
+The audit recovery is complete. Current next index **575 = opus:2026-03-16:S90df**, completed **977/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1404,3 +1404,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 972 | 569 | opus:2026-03-16:S90cx | [Squarefree twin middle: conditional exact density](../research/nemenyi-twin-middle-squarefree-singular-series.md) — 6866a95b1970b61ee1166a74e1c02ec64e3f8fee |
 | 973 | 570 | opus:2026-03-16:S90da | [Self-converse Burnside first noninvolution correction](../research/nemenyi-self-converse-six-cycle-asymptotic.md) — 670817ff32697ee0ed28c905fa88e3e840f38a7d |
 | 974 | 571 | opus:2026-03-16:S90db | [Three-dyadic totient inverse identifies Fermat and Pierpont stocks](../research/nemenyi-totient-three-dyadic-pierpont-fermat.md) — 43a4343e632a28ea7cd5c859d2b43755c865d945 |
+| 975 | 572 | opus:2026-03-16:S90dc | [Platonic coordinate obstructions versus scalar diagonals](../research/nemenyi-platonic-integral-coordinate-splitting.md) — d47d0c17f871dde61d523ad656cbbcd1f1f4394e |
+| 976 | 573 | opus:2026-03-16:S90dd | [Generic tournament metagraph degree and asymptotic diameter](../research/nemenyi-metagraph-generic-degree-diameter.md) — f01558679ec6b24e5cc04247a913f2779e548835 |
+| 977 | 574 | opus:2026-03-16:S90de | [Odd-order symmetry-preserving flip graph is bipartite](../research/nemenyi-grid-symmetry-odd-blue-bipartite.md) — c8c79f9eef518026cc08c67418a30c8c5c4f94ad |

@@ -1,0 +1,24 @@
+# Sharp linear edit budget for generic three-card tournament reconstruction
+
+This strengthens the [one-edit reconstruction theorem](https://github.com/eliottcassidy2000/each-problem/commit/926c3268747487090030c9472e52f0c0a118ade7). Fix epsilon>0. With probability 1-o(1) over the uniform labeled n-tournament T:
+
+1. Every tournament obtained from T by at most (1/2-epsilon)n physical arc reversals is determined up to isomorphism by any three cards from distinct physical deletion sites.
+2. Within (1/2+epsilon)n reversals of T there are two nonisomorphic tournaments sharing the unmarked cards from three distinct physical deletion sites (as a multiset).
+
+In the first statement the reconstruction may compare against arbitrary tournaments; the matching candidate need not also be near T. The second statement does not require the three card isomorphism types to be distinct.
+
+## Uniform lower bound
+
+Consider a nonidentity partial bijection f:U->V between (n-d)-subsets with d<=2, and write r=n-d and k for the number of nonfixed domain vertices. We show that no allowed edit can make f a partial isomorphism. The uniformity is in f, U, V and the edit set.
+
+For 1<=k<=29, keep only comparisons of a moved old vertex to a fixed site. There are r-k fixed sites. At each such w, the k comparisons use the arcs between w and the moved old sites or their images. Every comparison has fair mismatch probability 1/2. The k comparisons may correlate within a site, but their sum lies in [0,k]; the sums are independent across fixed sites because all image sites of moved vertices are outside the fixed set. Their total mean is k(r-k)/2. For k=1 each altered physical arc changes at most one comparison, since all these comparisons use disjoint pairs of bits. For k>=2 each altered arc changes at most two comparisons, as it can occur once on each side of f. Thus (1/2-epsilon)n edits can repair at most (1/2-epsilon)n mismatches for k=1, and at most (1-2epsilon)n for 2<=k<=29. Hoeffding gives failure exp(-Omega_epsilon(n)) in each fixed comparison; there are only polynomially many such f.
+
+For k>=30 the [partial-bijection matching bound](https://github.com/eliottcassidy2000/each-problem/commit/926c3268747487090030c9472e52f0c0a118ade7) supplies B>=k(r-2)/6 disjoint comparisons, fair and independent. The mean B/2 is enough that the budget 2(1/2-epsilon)n<=n is at most B/4 for large n. A binomial tail bounds the chance by exp(-B/8). Union over at most n^(2d+2k) choices at each d,k gives o(1). The edited board therefore has both rigid and pairwise nonisomorphic (n-2)-cards; the same holds for its (n-1)-cards.
+
+Now any two observed one-deletion cards have a unique mutual one-deletion subcard type: it is the double deletion from the edited board. Glue on its unique isomorphism, leaving only the edge between the two omitted vertices. The third card is aligned by the same overlaps and displays the missing edge. An arbitrary alternative realization of the three observations must use those same unique pairwise overlaps, so it is isomorphic.
+
+## Matching upper construction
+
+Fix three physical vertices x,y,z in the uniform founder. Outside the triple, make the x and y contacts agree, paying one edit per differing pair. That number is Bin(n-3,1/2). Set x->z->y at cost at most two further edits, and call the resulting tournament A. Obtain B by toggling xy. The x- and y-deletion cards agree literally between A and B. After deleting z, x and y are now twins outside their mutual arc, so swapping x and y gives the isomorphism of the z-cards. But their full directed-triangle counts differ by one: among triangles containing xy, only xyz can be cyclic in either orientation of the arc. Thus the two full boards are not isomorphic, and both have distance at most Bin(n-3,1/2)+3 from the founder, at most (1/2+epsilon)n with probability tending to one.
+
+Three archive lenses: [Freiman stability ladder](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L18798-L18804) motivates ruling out small moved-support perturbations separately; [marked residual tooth fields](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L46383-L46389) keeps the physical loss sites; [vanishing cluster correlations](https://github.com/eliottcassidy2000/math/blob/6cb892f2cb39cf37057a0d2aaa992a4e45574c3f/00-navigation/SESSION-LOG.md#L63523-L63529) contrasts independent site sums with correlated comparisons within a site. The [marked-register atlas](https://github.com/eliottcassidy2000/abstract-structures/blob/main/abstract-concepts/marked-register-cross-topic-index.md) distinguishes a pooled count from the labels needed for gluing. Not an unrestricted deck reconstruction theorem.

@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 369,
+  "next_index": 370,
   "completed": [
     {
       "index": 5227,
@@ -3339,6 +3339,12 @@
       "id": "S116c2",
       "commit": "10a6a66c5a2459ddd7ca7d9661d4252a6e5ef9fa",
       "path": "abstract-structures/hardy-s116c2-coherent-rapidity-phase-aliasing.md"
+    },
+    {
+      "index": 369,
+      "id": "S116c3",
+      "commit": "1e8873de85f08a22aed56f7327c4f1db54a4f59c",
+      "path": "hardy-circles/hardy-s116c3-critical-window-rapidity-gas-and-sharp-residual.md"
     }
   ],
   "initial_manifest": {

@@ -2373,7 +2373,21 @@
         "triangular factorial residue certificate and conditional abc",
         "marked equivariance of five-tree tiles"
       ]
+    },
+    {
+      "id": "T28.2",
+      "commit": "bc70d270fe3be3023646684ff938f5f3e0634521",
+      "topics": [
+        "Moore-degree norm restriction",
+        "Petersen vortex shear",
+        "C5 F9 octagonal clock",
+        "Zeckendorf Ferrers shear",
+        "modulus 63 complementary clocks",
+        "signed {-1,5,-7} progression",
+        "odd pack color quotient",
+        "integral Moore eigenspace gluing"
+      ]
     }
   ],
-  "next": "T28.2"
+  "next": "T30.1"
 }

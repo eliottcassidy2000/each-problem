@@ -1,0 +1,11 @@
+# A primitive rational-witness escape with exact clearance
+
+Source: [klein S62](https://github.com/eliottcassidy2000/math/commit/9f39a21105d53b2eac3f72021f432c6f3135feef). The old binding-first obstruction examined individual small moduli. Even the entire finite union of rational probes can be defeated simultaneously by a primitive covering bank.
+
+Fix n>=4 and any finite collection T of rational times. Choose an even L divisible by lcm(2,...,n) and every denominator in T, with L>=2. Let S={1,L,2L,...,(n-2)L}. It has n-1 distinct speeds, gcd=1 and contains a multiple of every q=2,...,n. Every t in T has minimum clearance zero, because Lt is integral. Yet M(S)=1/(n-1) exactly. Indeed the consecutive subbank L,...,(n-2)L forces M<=1/(n-1) by circular pigeonhole. At t=1/2+1/[L(n-1)], each jL has norm min(j,n-1-j)/(n-1), and the speed 1 has norm 1/2-1/[L(n-1)]>=1/(n-1) for n>=4 and L>=2. Thus this is a maximum-clearance escape, not merely a spurious local feasibility.
+
+In particular no speed-independent finite rational witness bank can establish a positive lower bound for the maximal clearance of all primitive covering sets by detecting a good probe for each set. Adding more rational cuts without tying denominators to the speeds cannot solve the unrestricted problem. Irrational times also admit simultaneous small multiples by elementary Dirichlet approximation; choosing L divisible by the required fixed factor gives arbitrarily small clearance on any finite set of real probes while retaining exact M.
+
+The last assertion: among Q^k+1 multiples of the vector of k times scaled by the required even L0, two share a box of side 1/Q; their positive difference yields L with ||Lt||<=1/Q at every probe. Multiples of that L can be used only with care; the direct construction already permits arbitrarily large Q. This is a limitation of fixed physical sampling, not a counterexample to LRC or the primitive covering minimum.
+
+Compare [moving-window Fejér deviation](https://github.com/eliottcassidy2000/math/commit/8f7b15fc25946eaac4763aa097eebd0940be0ee9) and [the exact finite-grid normalization guard](https://github.com/eliottcassidy2000/math/commit/692d3e8da73b331f9a0db00af617097f857dd938).

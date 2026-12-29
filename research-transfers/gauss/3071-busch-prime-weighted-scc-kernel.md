@@ -1,0 +1,9 @@
+# S5/S6 transfer: prime-weighted logarithmic strong-component kernel
+
+Source [S5/S6 exact minimum audit](https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1014-from-monad-compute-2026-06-06-monad-compute-s5s6-strong-mi.md); primary source [Arthur Busch, EJC 13 (2006) N3](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v13i1n3). Busch's theorem gives H(C)≥5^((m−1)/3) for a strong m-vertex tournament, attained at m≡1 mod3 and with the precise other two residue minima given there. H=3 at m=3 and H=5 at m=4. We use the bound, not an independent proof of Busch.
+
+Let N count nonsingleton SCC vertices, H the total count. The peer [SCC logarithmic deduction](https://github.com/eliottcassidy2000/each-problem/commit/c02c230222aefadceafa82a98f276705e9c68242) gives N≤3 log_3 H. A sharper count at H with small v3 is
+N ≤ 3 v3(H)+4 log_5(H/3^v3(H)).
+In particular, when 3∤H, N≤4 log_5 H, and for every H=3^a5^b the exact maximum essential order is 3a+4b.
+
+Proof: assign a cost f(h)=4 log_5 h+(3−4 log_5 3)v3(h), a completely additive real function on positive integers. For SCC order m=3 the cost is 3 exactly. For m≥4, Busch implies 4 log_5 h≥4(m−1)/3≥m, equality possible only at m=4 and h=5. The extra nonnegative 3-adic term vanishes only when 3∤h. Sum over SCCs using multiplicativity of H. Equality forces every nonsingleton SCC to be a directed triangle or a strong four-board with 5 paths, conversely ordinal sums of these attain equality, yielding the exact maximum for the 3,5-smooth heights. The new bound is never weaker than the 3 log_3 bound; if H has other prime factors it is strict. To check any instance of Chan–Pak at a prescribed H, one can remove singleton components and restrict order to floor of the smaller available logarithmic bounds (for prime H, use the one-component Busch bound). This is a rigorous finite-size reduction, not a proof that every allowed H is realized.

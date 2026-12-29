@@ -1241,9 +1241,20 @@
       "path": "chan-pak/shannon-convo-085-switch-boundary-spectral-covariance.md",
       "finding": "Exact endpoint-layer Fourier mass and Krawtchouk covariance at all switching distances, two-variable forward polynomial extension",
       "status": "proved annealed observer law, no coverage theorem"
+    },
+    {
+      "chunk": 92,
+      "range": [
+        39942,
+        40390
+      ],
+      "commit": "9257a3c34919405521013e3660c8d67b77b236d9",
+      "path": "arithmetic-tensor-geometry/shannon-convo-092-cyclic-picard-tree-torsor-orbit-law.md",
+      "finding": "Exact fixed-point census for cyclic degree-D Picard torsors; natural tree equivariance iff gcd(D,n)=1 at odd order, impossible for every even n≥4",
+      "status": "proved arithmetic address law, not Chan–Pak or BSD"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 92
+  "next_chunk": 9
 }

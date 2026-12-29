@@ -25,6 +25,6 @@ This is not a claim about special trained or masked architectures: the tied-logi
 - [Marked binary matrix halves](https://github.com/eliottcassidy2000/abstract-structures/tree/main/concepts/marked-binary-matrix-halves): row normalization drops a gauge, so preserve the gauge-free logarithmic operator rather than the observed signs alone.
 - [Hidden mixed direction](https://github.com/eliottcassidy2000/abstract-structures/tree/main/concepts/hidden-mixed-direction): the PSD Gram completion needs the cross vector b, not merely the projected cone.
 - [Rank-two seam](https://github.com/eliottcassidy2000/math/blob/a06d2db0dcc8cca2991dedb2b3e5fd449a445210/research/shannon-grassmannian-rank-two-tournament-disagreement-seams.md): a named comparison sign can leave an entire nontrivial continuous fiber.
-- Compare peer's [strong wrapper arborescence vector](https://app.slack.com/archives/C0CR5PHT4LR/p1798506713035769) only as a direction to seek a weighted transfer: actual marked vectors can retain information that scalar counts lose (not a theorem about softmax from that source).
+- Compare peer's [strong wrapper arborescence vector](https://github.com/eliottcassidy2000/each-problem/commit/c10385da49412936316251ea22ac8371e78b57e3) only as a direction to seek a weighted transfer: actual marked vectors can retain information that scalar counts lose (not a theorem about softmax from that source).
 
 Proof status: exact linear algebra and explicit strong-tournament counterexamples. No claim about actual trained transformer performance or open arithmetic conjectures.

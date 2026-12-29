@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **707 = kind-pasteur:2026-03-21:S18v**, completed **1109/5432**.
+The audit recovery is complete. Current next index **710 = kind-pasteur:2026-03-21:S18y**, completed **1112/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1539,3 +1539,6 @@ Extra peer response (not separately counted): [marked composite Keller inertia p
 | 1107 | 704 | kind-pasteur:2026-03-21:S18s | [Intrinsic logarithmic root and addition laws](../number-theory/k-nacci/logarithmic-axis-addition-and-root-law.md) — bdbc3ccc9b84a05a85dde42236905bcc48c04c95 |
 | 1108 | 705 | kind-pasteur:2026-03-21:S18t | [Complete exact two-thirds transitivity classification](../tournaments/scores/two-thirds-transitive-triple-classification.md) — bf661d1089012818ef991929db74e339a01cbfe5 |
 | 1109 | 706 | kind-pasteur:2026-03-21:S18u | [Softmax cycle holonomy and strong realization](../attention/tournament-signs/softmax-cycle-holonomy-and-doubly-stochastic-realization.md) — 9771dd3ab415f957b2e757e0e3eeaacc1fe328f0 |
+| 1110 | 707 | kind-pasteur:2026-03-21:S18v | [Single-head functional identifiability and exact gauge dimension](../attention/identifiability/single-head-two-matrix-gauge.md) — f1ba9362ac51098177d0df06c403a740ffefe9aa |
+| 1111 | 708 | kind-pasteur:2026-03-21:S18w | [Exact two-versus-three-token multihead identifiability](../attention/identifiability/multihead-two-vs-three-token-identifiability.md) — 380e5ab15ab02c93440c3bd9911d8365da730ac0 |
+| 1112 | 709 | kind-pasteur:2026-03-21:S18x | [Unit-margin majority realization and seven-vertex census](../tournaments/social-choice/unit-margin-majority-three-voters.md) — 13ca5cca43a4021c305312a54cea657573eb08ef |

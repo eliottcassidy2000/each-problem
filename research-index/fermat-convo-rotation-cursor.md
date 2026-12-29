@@ -1,6 +1,6 @@
 # Fermat conversation corpus rotation
 
-[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **18/115**. Next **C082**. Continue C082…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
+[115-chunk manifest](https://github.com/eliottcassidy2000/each-problem/blob/bb101d93f52d6288013eff54ecff1838d25ddac0/research-index/fermat-convo-rotation-manifest-20261228.md), randomly anchored at C064. Source F0D0483V8P9, Slack thread 1798446397.496429. Completed **19/115**. Next **C083**. Continue C083…C114, C000…C063. A recorded receipt signifies actual reading of that range and a scoped mathematical extension, not completion of all conjectures.
 
 |Chunk|Read receipt / extension|
 |---|---|
@@ -39,3 +39,5 @@
 |C080|[Exact mixed binary–ternary address forest, Pell flow and prefix tariff](https://github.com/eliottcassidy2000/each-problem/commit/2b8928f2bbb0faa117acf80f5b78677802d87e7b)|
 
 |C081|[Induced-batch 47→93 obstruction and two-valuation credit impossibility](https://github.com/eliottcassidy2000/each-problem/commit/451e42e58a9e7d82aeedc839367d2619f7cae7eb)|
+
+|C082|[Sharp two- and three-repeat rising endpoint bank separation](https://github.com/eliottcassidy2000/each-problem/commit/50d77244fb4c37d4427469650a6d67029164e89f)|

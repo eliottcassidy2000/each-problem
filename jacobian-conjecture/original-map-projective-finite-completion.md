@@ -19,6 +19,6 @@ At a common root with v≠0, G′(v)=v P′(1/v) by differentiating G(v)=−v³P
 
 The global complex nonproper-value set is exactly the projective cubic discriminant:
      
-    16 b²−16 c b³−512a+576cab−432c²a² = 0.
+    4 b²−4 c b³−64a+72cab−108c²a² = 0.
      
 For necessity, over a compact target neighborhood the finite incidence is proper. Any escaping physical sequence must tend, after passage to a subsequence in the incidence, to a removed point. For sufficiency, every repeated-root point is a limit of simple-root points on Y. Indeed the charts V≠0 and U≠0 are smooth affine graphs solving respectively for a and c, and the derivative is not identically zero on either chart. An approaching sequence of physical inverse points cannot remain bounded, since its projective address would then limit to a physical simple root. This proves the equality. In particular the sheet disappearing at c=0 in an affine root count is not necessarily a lost physical sheet: the projective root at v=0 is always simple and retained. Actual losses occur exactly at the marked discriminant. No claim about planar Keller maps follows.

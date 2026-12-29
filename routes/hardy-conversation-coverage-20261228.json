@@ -7,7 +7,7 @@
   "total_chunks": 96,
   "order": "random start then cyclic, each chunk once",
   "start_chunk": 66,
-  "next_chunk": 43,
+  "next_chunk": 44,
   "completed": [
     {
       "chunk": 66,
@@ -665,6 +665,15 @@
       ],
       "commit": "a79c83e0f701db249d50b0413ed6480c3c59dffb",
       "topic": "ternary cyclotomic refinements exact hidden ideal and addition multiplication power observer"
+    },
+    {
+      "chunk": 43,
+      "lines": [
+        21001,
+        21500
+      ],
+      "commit": "1766f2e9a7ffa1cc79ad4fd62b9b17f3fc1bf884",
+      "topic": "paired tournament joint score Ferrers margins, primitive hidden lattice, optimal coordinate banks and binary switch connectivity"
     }
   ],
   "scope": "Read all source chunks; checked extensions in each-problem. Only complete independently checked proofs in proven-conjectures. Raw transcript is not republished."

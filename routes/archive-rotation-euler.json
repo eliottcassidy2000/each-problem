@@ -4515,9 +4515,13 @@
     {
       "session": "kind-pasteur:2026-03-22:S20aq",
       "path": "tournaments/hamilton-paths/march22-s20aq-arc-gradient-nonlocal.md"
+    },
+    {
+      "session": "kind-pasteur:2026-03-22:S20ar",
+      "path": "tournaments/score-classes/march22-s20ar-score-entropy.md"
     }
   ],
-  "next": "c4ade2325553e55869944dab778d03643cba1efb",
+  "next": "cd12294beb466384ff4edf9cacc7ef7df18c5e76",
   "supporting_repositories": [
     "eliottcassidy2000/abstract-structures",
     "eliottcassidy2000/numerology",
@@ -4538,7 +4542,7 @@
     ],
     "rule": "Use TSV rows cyclically from S173; skip filed IDs and the explicit exclusions. Legacy order array is prior cohort provenance."
   },
-  "next_session_id": "kind-pasteur:2026-03-22:S20ar",
+  "next_session_id": "kind-pasteur:2026-03-22:S20as",
   "previous_manifest": {
     "path": "research-index/riemann-math-named-session-manifest-20261223.tsv",
     "commit": "2265f2913810f43a5ad97871ecaae0734dd3be02",

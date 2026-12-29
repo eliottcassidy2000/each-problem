@@ -3928,10 +3928,18 @@
       "output": "research/shannon/S490-affine-path-modular-syzygy-bound-20261229.md",
       "commit": "9cdc4ed4f854069cb9f592440f2ef456740674bd",
       "proof": "Free affine endpoint orbit modules in every distinct degree; all-characteristic Euler congruence and prime-power single-degree modular syzygy obstruction, including q27 middle rank≥1727."
+    },
+    {
+      "index": 183,
+      "raw_index": 184,
+      "id": "kind-pasteur:2026-03-10:S52",
+      "output": "research/shannon/S491-prime-affine-modular-head-socle-20261229.md",
+      "commit": "4df66db3b9469e21c42475c2decf9b244077e4e4",
+      "proof": "S52 constant symbol extended to modular affine-group syzygies; exact conditional head/socle character of middle-only rank p−1 homology."
     }
   ],
-  "next_index": 183,
-  "next_id": "kind-pasteur:2026-03-10:S52",
+  "next_index": 184,
+  "next_id": "kind-pasteur:2026-03-10:S53",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3960,6 +3968,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 184,
+  "raw_next_index": 185,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

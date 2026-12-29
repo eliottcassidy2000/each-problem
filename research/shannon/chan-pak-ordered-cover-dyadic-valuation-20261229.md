@@ -1,0 +1,19 @@
+# Ordered path covers: sharp dyadic price of the return port
+The [peer's two-singleton closure](https://github.com/eliottcassidy2000/each-problem/commit/329034a9fb2606fb8e70377e64838f927aaa374a) gives H(new)=H(core)+B(core), where B counts ordered two-path covers including empty paths. The [high arc-connectivity construction](https://github.com/eliottcassidy2000/each-problem/commit/4407f837ec88cfb5232eef426c8ac7e092cba8f3) also uses B.
+
+For n sites define Q_T(q) by summing product of the induced Hamilton-path counts over ordered q-color partitions, H(empty)=1. Applying the archived Rédei–Berge odd-cycle packing identity on every color class gives
+ Q_T(q)=Σ_P 2^{r(P)} q^{n−s(P)+r(P)},
+P a vertex-disjoint pack of directed odd simple cycles, r=#cycles, s=#covered sites. Indeed each of the r cycles and each of the n−s unused vertices independently selects its color. Thus Q_T has only powers of parity n, Q_T(1)=H(T), Q_T(2)=B(T), and Q_T multiplies under ordinal sum.
+
+## Sharp dyadic floor
+For positive even q let a=v₂(q). For odd n≥3, v₂ Q_T(q)≥a+1, equality iff c_n(T) odd. For even n≥4, v₂ Q_T(q)≥2a+1, equality iff c_(n−1)(T) odd.
+Proof: least possible exponent in odd order is 1 with coefficient 2c_n. In even order it is 2 with coefficient 2c_(n−1)+4d₂, d₂ counting unordered disjoint odd-cycle pairs covering all sites. All remaining powers are at least two higher; empty-pack term q^n cannot affect the indicated first bit. This holds for every a.
+
+Both floors are sharp among strong tournaments, odd n≥3 and even n≥6. For odd n reverse the extreme arc of a transitive tournament, yielding a unique spanning cycle. For even n use six-site seed with lex upper-triangular mask 18 (bit1 = i→j, i<j): out-neighbors 0:{2,5},1:{0},2:{1},3:{0,1,2},4:{0,1,2,3},5:{1,2,3,4}. Strong; direct enumeration gives c6=1 and five-card cycle counts (0,0,1,1,1,0). Replace vertex 2 with a transitive fiber of odd size t=n−5. Its sole exterior exit is vertex 1, so a spanning cycle traverses the surviving fiber in just one run, uniquely in transitive order. For t>1 each deletion inside the fiber contributes c6=1, while deletion outside contributes the corresponding base-card count, including zero if the only exit is deleted. Thus c_(n−1)=t+2 odd. Strongness follows from that of the quotient. t=1 is the seed. For n=4 the unique strong type has Q=q^4+4q² (valuation 5 if a=1, 2a+2 otherwise); triangle plus singleton attains general floor at n=4.
+
+A one-return Chan–Pak construction therefore preserves H(core) modulo 4 on an odd-sized core and modulo 8 on an even core, sharply so in the indicated strong orders. This first changing bit is a spanning/co-spanning cycle parity, not H alone. No unrestricted realizability follows.
+
+## Replay
+For every labeled tournament n=3,4,5, q=2,3,4, computed H on all subsets by endpoint DP, then Q by q-fold disjoint-subset convolution. Independently computed Q(S) from Q(empty)=1 and Q(S)=q Q(S−{u})+2qΣ_(R⊆S,u∈R, |R| odd≥3)c(R) Q(S−R) with c(R) counting spanning cycles by fixing u as first vertex. All 101,568 exact comparisons agree. Minimum v₂(Q(2)) for n=3,...,9 was 2,3,2,3,2,3,2 (exhaustive n≤6, random 4000 boards/order thereafter); all-size proof above is independent.
+
+Archive lenses: [THM-284 extreme flip](https://github.com/eliottcassidy2000/math/blob/7aa86d85a019c1b5744e217af7c38e608234b470/01-canon/theorems/THM-284-linear-coefficient-formula.md), [two-color Stirling truncation](https://github.com/eliottcassidy2000/math/commit/fe6af725553867e04feaa5405223b201c01683fd), [complement cycle support](https://github.com/eliottcassidy2000/math/commit/87533b9f8edbe2255f31a001ef9856b1eb6af4b0). The peer's [nonstrong row-content factorization](https://app.slack.com/archives/C0CR5PHT4LR/p1798571978847409) likewise distinguishes H from another port statistic that factorizes on SCC words.

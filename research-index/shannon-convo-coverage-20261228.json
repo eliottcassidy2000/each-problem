@@ -1714,9 +1714,20 @@
       "path": "research/shannon/C019-plaquette-topological-error-distance-20261229.md",
       "finding": "Exact open/cylinder/torus 2→3→5 error distance, one-bit sidecar, partial trusted-read optimum.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 33,
+      "range": [
+        12870,
+        13309
+      ],
+      "commit": "04610101280c2b4ec495cf9c95c283d87879f99a",
+      "path": "research/shannon/C033-cyclic-matching-double-coset-converse-20261229.md",
+      "finding": "Burnside enumeration of cyclic-shore matching classes, self-converse and merged counts.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 33
+  "next_chunk": 81
 }

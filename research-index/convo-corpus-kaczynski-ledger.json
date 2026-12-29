@@ -1389,6 +1389,22 @@
         "quarter-quarter-half covariance",
         "Gaussian eighth-wedge sensitivity"
       ]
+    },
+    {
+      "chunk": 108,
+      "lines": [
+        43201,
+        43600
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/a0a97883719cb767af4b4f9108b15f1f3faa5550",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/180aec201d6920eb8ab04ee7e5a242e32a77c716",
+      "topics": [
+        "same-radius curvature multiscale Gram floor",
+        "eighth-turn averaging contraction",
+        "cyclotomic weighted Hamilton decoder",
+        "Pythagorean 63/64 defect",
+        "four exponentials rank-one argument"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

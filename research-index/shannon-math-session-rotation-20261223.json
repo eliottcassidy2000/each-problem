@@ -3776,10 +3776,18 @@
       "output": "research/shannon/S471-critical-HP-isolation-counterexample-20261229.md",
       "commit": "b5f7efb821ef5d5e3098c6e85f0fb88db30a9c35",
       "proof": "Integral mask41 single-HP isolation fails; six signed paths recover all critical coordinates."
+    },
+    {
+      "index": 164,
+      "raw_index": 165,
+      "id": "opus:2026-03-09:S51f",
+      "output": "research/shannon/S472-harmonic-lift-contact-independence-20261229.md",
+      "commit": "22f5f5261fb97bb56455f554e2b4efb360bddf4c",
+      "proof": "Sufficient contact criterion for joint harmonic lift independence; quotient blindness automatic."
     }
   ],
-  "next_index": 164,
-  "next_id": "opus:2026-03-09:S51f",
+  "next_index": 165,
+  "next_id": "opus:2026-03-09:S51g",
   "previous_manifests": [
     {
       "source": "https://github.com/eliottcassidy2000/each-problem/blob/04b263aea4c9bf15bf80235f6ef69625df9d4e74/research-index/hardy-math-archive-rotation-manifest-20261223.json",
@@ -3808,6 +3816,6 @@
     "kind-pasteur:2026-06-22:s36"
   ],
   "raw_start_index": 5111,
-  "raw_next_index": 165,
+  "raw_next_index": 166,
   "indexing_rule": "Filter excluded_ids from the immutable TSV before assigning zero-based logical indexes; use raw_index for literal TSV lookup. Retain the original randomly selected S95 anchor."
 }

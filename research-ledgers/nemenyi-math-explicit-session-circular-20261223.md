@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **971 = kind-pasteur:2026-03-23:s20dm**, completed **1373/5432**.
+The audit recovery is complete. Current next index **974 = kind-pasteur:2026-03-23:s20du**, completed **1376/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1806,3 +1806,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1371 | 968 | kind-pasteur:2026-03-23:S20dj | [Complex-neutral flip darts are exponentially rarer than twin darts](../tournaments/nemenyi-transfer-1371-s20dj.md) — c192abc347073178da5c28fdeb48955367838a7e |
 | 1372 | 969 | kind-pasteur:2026-03-23:s20dk | [Signed Walsh motif census explains the missing irreducible sectors](../tournaments/nemenyi-transfer-1372-s20dk.md) — 4bcff47f3312a786416b93b712b5a1525005e5a0 |
 | 1373 | 970 | kind-pasteur:2026-03-23:s20dl | [Rédei–Berge principal specialization is real-rooted exactly for transitive tournaments](../tournaments/nemenyi-transfer-1373-s20dl.md) — 360afb4a5024f7db00f7fe26f25a2b134acd4a13 |
+| 1374 | 971 | kind-pasteur:2026-03-23:s20dm | [Sharp parallel nonloop orbit surplus: exactly two leading four-site carriers](../tournaments/nemenyi-transfer-1374-s20dm.md) — 063f03dba8d1393e10d6a3e508ea0560a183fdeb |
+| 1375 | 972 | kind-pasteur:2026-03-23:s20do | [Odd self-converse fixed-anti-map flip components have exact pair-graph Burnside census](../tournaments/nemenyi-transfer-1375-s20do.md) — 1612ba3203c7e8520af32cb6a0d2343b19875136 |
+| 1376 | 973 | kind-pasteur:2026-03-23:s20dr | [Twin flip laws require a signed edge-state action; unsigned changes cannot be neutral](../tournaments/nemenyi-transfer-1376-s20dr.md) — 595e1f6c5ad4293b7b9370b051671cf8116edc65 |

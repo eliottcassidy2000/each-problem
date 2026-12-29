@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2652,
-  "next_id": "mac-mini:2026-06-30:S47",
+  "next_index": 2653,
+  "next_id": "mac-mini:2026-06-30:S48",
   "completed": [
     {
       "index": 2283,
@@ -6556,6 +6556,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02651-farey-to-periodic-comb.md",
           "commit": "70a8713e71b37b9673d7fc22b95b6d6b5b040319",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2652,
+      "id": "mac-mini:2026-06-30:S47",
+      "source": "f41af37b21ba02f3bc28e442ecaeef98365bd655",
+      "output": "lonely-runner/erdos-named-02652-mac-mini-s47-convergent-beaters-exact-hitting-set.md",
+      "commit": "72f860e19b887415dc8f202c5fb2113012f1717c",
+      "proof": "Exact primitive hitting-set reduction; new convergent beaters n10,11 with minimum speed caps 30,19; bounded n14 excludes cap56; all-height antipodal unit-cover wall.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/guarded-computation/erdos-02652-exact-hitting-set-covering-bank.md",
+          "commit": "2014c98c8ba281004832869dd9be4d4ff6c994ed",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02652-two-new-subconvergents.md",
+          "commit": "f1c08676ce1a930c894776abebdd92b4526b1c09",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02652-physical-phase-to-hitting-set.md",
+          "commit": "288749cf9fc9dd488e5dd743c817190e1ad27f61",
           "verified": true
         }
       ]

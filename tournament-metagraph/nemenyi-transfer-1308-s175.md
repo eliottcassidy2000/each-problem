@@ -1,0 +1,7 @@
+# Joint two-edge score-neutrality and corrected relaxation constant
+
+Source https://github.com/eliottcassidy2000/math/commit/3e6397780eea1406409fb94a60a0810ed2c7483b . Reversing a directed arc u→v preserves the sorted score multiset iff d_u=d_v+1. In a fair labelled tournament, d_u−d_v=1+X where X=Bin(2(n−2),1/2)−(n−2), conditional on u→v. Hence f_n=binom(2(n−2),n−2)/4^(n−2) exactly, asymptotic 1/sqrt(pi n). For two specified disjoint arcs define m=n−4 and P_j=binom(2m,m+j)/4^m (zero outside range). Both individual reversals are score-neutral in the ORIGINAL board with probability J=(P0²+2P1²+P0P2)/4. Proof: the independent outside-four-vertex score differences each have this centered binomial distribution. The 2×2 cross-arc sign matrix has row and column differences (R,C); among sixteen placements the multiplicities are 4 at (0,0), 2 at each (±1,±1), and 1 at each (±2,0),(0,±2). Average P_R P_C. The marginal is (3P0+4P1+P2)/8=f_n. Using P1/P0=m/(m+1), P2/P0=m(m−1)/[(m+1)(m+2)] yields exact covariance
+J−f_n²=P0²(7−8m−8m²)/[16(m+1)²(m+2)²].
+It is positive at n4 but strictly negative for n≥5, asymptotic −1/(2pi n³). This is a joint local obstruction to treating disjoint flips as independent, despite the simple marginal central binomial factor.
+
+The weighted class walk relaxation time is M/4, M=binom(n,2), for n≥4 by the exact Walsh gap 4/M. Therefore tau_relax*f_n²/n→1/(8pi), not tau*f_n²→1/(2pi). This is a normalized asymptotic constant, not a mixing-time equality or genus of a geometric two-sheeted cover.

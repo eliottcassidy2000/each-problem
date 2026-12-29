@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2598,
-  "next_id": "mac-mini:2026-06-29:S19",
+  "next_index": 2599,
+  "next_id": "mac-mini:2026-06-29:S20",
   "completed": [
     {
       "index": 2283,
@@ -5038,6 +5038,34 @@
           "repo": "translations",
           "path": "lonely-runner/erdos-mac-s18-dense-core-to-short-integer-window.md",
           "commit": "8df9df7705fc60c3298da77dc0d525bb9250b7fd",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2598,
+      "id": "mac-mini:2026-06-29:S19",
+      "source": "34f52b19c823a784420e3fb0afc058fdce4de650",
+      "output": "tournament-metagraph/erdos-named-02598-mac-mini-s19-rare-symmetry-spectral-shell.md",
+      "commit": "03ee1709cf0fee426a4c3690012b677c3e8f3d1c",
+      "proof": "Signed weighted metagraph spectrum rare-shell asymptotics, variance correction and sharp binomial TV via transposition first difference; integer partition replay n<=22",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/exact-vs-noisy-traces/erdos-mac-s19-signed-rare-spectral-shell.md",
+          "commit": "87d3f4f9964dde2d269611037359f047ede90ad3",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "2/erdos-mac-s19-transposition-shell-two-powers.md",
+          "commit": "d6238ca737cd4d45d37793180ccda44578895184",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "tournament-metagraph/erdos-mac-s19-cycle-index-to-signed-binomial-derivative.md",
+          "commit": "5d61eded4c9020eeadcf3f739a45d8e99af9ca36",
           "verified": true
         }
       ]

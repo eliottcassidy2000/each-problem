@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2696,
-  "next_id": "kind-pasteur:2026-07-01:S4",
+  "next_index": 2697,
+  "next_id": "kind-pasteur:2026-07-01:S5",
   "completed": [
     {
       "index": 2283,
@@ -7788,6 +7788,34 @@
           "repo": "translations",
           "path": "research/erdos-02695-localized-comb-dual-translation.md",
           "commit": "91b9ab1030e90b1b48cc316e0c6a8635a7e7d2dc",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2696,
+      "id": "kind-pasteur:2026-07-01:S4",
+      "source": "3eceda8b403e651136da71ed5b2aa7b8c74fb4cd",
+      "output": "lonely-runner/erdos-02696-signed-pair-covariance-and-fourteen-mark-dual.md",
+      "commit": "e725c273dd857226084c4e2b52a990918e14b1c8",
+      "proof": "Sharp global covariance extrema 1:13 and 1:2; corrected CS and joint-period tail; exact fourteen-mark covariance program closes six-far stress core, not general LRC",
+      "support": [
+        {
+          "repo": "abstract-structures",
+          "path": "concepts/weighted-cover/erdos-02696-covariance-dual-program.md",
+          "commit": "6ff56b9e6518403d80b5b4a70a94b1da783db642",
+          "verified": true
+        },
+        {
+          "repo": "numerology",
+          "path": "research/erdos-02696-one-thirteen-and-one-two-covariance.md",
+          "commit": "7e1314d5ea3527f5bc070f28c1fe7109c54faf1d",
+          "verified": true
+        },
+        {
+          "repo": "translations",
+          "path": "research/erdos-02696-signed-correction-to-marked-covariance.md",
+          "commit": "cd34af0116dff046705c476c2a5300963e808dad",
           "verified": true
         }
       ]

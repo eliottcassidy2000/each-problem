@@ -1,0 +1,9 @@
+# S79 transfer: an all-height q6 contraction formula for dense bounded bases
+
+Source [S79 boundary audit](https://github.com/eliottcassidy2000/math/blob/main/agents/broadcast/MSG-1250-from-monad-explorer-2026-06-21-codex-s79-q6-boundary-envelop.md). Let q≥6, B⊆{1,…,2q} with |B|≥q+1, b=max B. The all-sector-zero set {x∈[0,1): {e x}<1/q for all e∈B} is exactly [0,1/(qb)), apart from irrelevant endpoints.
+
+Proof: B contains two consecutive integers. Their phase difference forces x<1/q or x>1−1/q (or x=0). In the first range, x<1/(2q) makes every e x<1, giving precisely x<1/(qb). If 1/(2q)≤x<1/q, the successful e lie in at most two intervals [0,1/(qx)) and [1/x,(1+1/q)/x); each has length ≤2, hence at most 3 integer sites, so ≤6 successes, impossible. In the other range put y=1−x∈(0,1/q). A success needs {e y}>1−1/q or e y integral; including the latter endpoints, e y lies in [1−1/q,1] or [2−1/q,2], since 0<ey<2. If any success exists, y≥(1−1/q)/(2q). The two e-intervals each have length ≤2q/(q−1)<3, hence at most 3 integer sites apiece, again ≤6. This handles q≥6.
+
+For a new positive f>b, exact ratio of all-zero measures is
+q0(B∪{f})/q0(B) = (b/f)[floor(f/(qb))+min(q{f/(qb)},1)].
+This follows by intersecting the single interval with the f-periodic teeth. In b<f≤qb it is precisely b/f (including equality at qb); beyond that range it oscillates about 1/q with a nonnegative error ≤(1−1/q)b/f. In particular for q=7, |B|≥8, b≤14 and f≥15 the all-height maximum ratio is 14/15, attained at b=14,f=15, no exhaustive search required. For a sequence of far additions, the formula only applies as long as the zero-atom base is a single interval; after adding f≤qb it remains a single interval controlled by f. The archive's unqualified proposal ≤b/f is false for f>qb, while its finite observed boundary and its large-f 1/7 limit both follow exactly. This is the true all-missed q6 atom in S79, not the global gK8 cap.

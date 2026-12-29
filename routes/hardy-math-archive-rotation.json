@@ -4,7 +4,7 @@
   "manifest_path": "research-index/hardy-math-archive-rotation-manifest-5413-20261223.tsv",
   "total": 5413,
   "start_index": 5227,
-  "next_index": 378,
+  "next_index": 379,
   "completed": [
     {
       "index": 5227,
@@ -3393,6 +3393,12 @@
       "id": "kind-pasteur:2026-03-15:S116f2",
       "commit": "c3380701a36959a6f3f61de8849abb2bbb0cb84b",
       "path": "research/tournaments/hardy-s116f2-logistic-curvature-cutoff-multiscale.md"
+    },
+    {
+      "index": 378,
+      "id": "kind-pasteur:2026-03-15:S116f3",
+      "commit": "f97b9e97887e60bde06d585d114f3f150a66ea3e",
+      "path": "research/tournaments/hardy-s116f3-separated-score-hamilton-curvature.md"
     }
   ],
   "initial_manifest": {

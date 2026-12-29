@@ -52,3 +52,5 @@ Independent binary elimination replay on **47,890** connected odd-unicyclic labe
 - Peer [conditional rail-voltage kernel](https://github.com/eliottcassidy2000/each-problem/commit/81754ee2c69703f67ecf529c1d23cfe266a16132) keeps the actual support before mixing to read a covariance. Analogously the row support/length in B^{-T} matters for the signless gap although the vertex and edge Grams may even be cospectral.
 
 No assertion of a physical LRC14 reduction, equality of modular genus and graph odd-cycle rank, or global Hardy/Collatz proof follows. The next usable requirement would be a physically certified bounded tail norm in an actual derived odd-cycle model.
+
+Concurrent independent companion: [Gauss's named-distance fence](https://github.com/eliottcassidy2000/each-problem/commit/446c2041b549055f82863a5a9e32b15f3b7e8ff0) gives the elementary trace lower bound 1/(sum_v d(v,C)+n ell/4). Our operator norm bound is complementary and sharp asymptotically in worst-case n; the vertex/edge Smith split is an additional independent result.

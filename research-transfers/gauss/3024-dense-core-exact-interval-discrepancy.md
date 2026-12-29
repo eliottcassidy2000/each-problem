@@ -1,0 +1,7 @@
+# Exact discrepancy of the dense-core phase cloud, including optimal origins
+
+Source [Klein S85](https://github.com/eliottcassidy2000/math/commit/db8ca7176d2d1600234a69d1135b1ab6d4fec428). Set N=n−1, D=nN+1, h=n/D. At the dense-core binding the sorted cloud of N points on the circle is p_j=jh (1≤j≤N−1) and p_N=1−h. Its normalized star discrepancy at origin0 is exactly h, and its interval discrepancy for arbitrary arcs is exactly 2h.
+
+Indeed for j≤N−1, j/N−p_j=j/(ND), and p_j−(j−1)/N=1/N−j/(ND), maximal at j=1 where it equals h. At last point the two endpoint differences are h and 1/(ND). Thus the star discrepancy is h and the discrepancy function has min−h and max+h. The gap of length2h containing zero proves the interval discrepancy≥2h, and any interval error is the difference of two cumulative errors, giving ≤2h.
+
+A translated origin t has star discrepancy max(h−Δ(t),h+Δ(t))=h+|Δ(t)|, using the left-limit discrepancy Δ(t)=#([0,t))/N−t and its jump convention. Therefore the optimal origins are exactly t=j/N, j=0,…,N−1: the zero condition requires these lattice points, and each lies in the appropriate gap (p_j<j/N<p_{j+1} for j=1,…,N−1). No point coincides with a grid origin. The full gap range and the best star discrepancy are exact, all n≥4. This is a property of the stated cloud, not a bound on arbitrary runner configurations or their live-time measure.

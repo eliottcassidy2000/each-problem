@@ -1582,9 +1582,20 @@
       "path": "research/shannon/C024-converse-equivariant-Walsh-matching-coupling-20261229.md",
       "finding": "Converse-paired Walsh matching with canonical orthostochastic marginals and exact block rounding.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 80,
+      "range": [
+        34941,
+        35481
+      ],
+      "commit": "d3501868cc06b7e899cc6ab3aad6dafb94990407",
+      "path": "research/shannon/C080-Moore-mod3-Smith-and-three-shore-rank-bound-20261229.md",
+      "finding": "Hypothetical degree57 Moore adjacency mod3 rank at least166 via three branch matchings; conditional exact Smith profile.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 80
+  "next_chunk": 31
 }

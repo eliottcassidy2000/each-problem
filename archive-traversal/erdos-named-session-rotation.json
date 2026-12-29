@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2643,
-  "next_id": "mac-mini:2026-06-30:S38",
+  "next_index": 2644,
+  "next_id": "mac-mini:2026-06-30:S39",
   "completed": [
     {
       "index": 2283,
@@ -6304,6 +6304,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02642-odd-cycle-gap-to-mask-products.md",
           "commit": "7befe54ec2f5938aa86952818c2a90c7d3dcf377",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2643,
+      "id": "mac-mini:2026-06-30:S38",
+      "source": "ff20a35c17e54271a5faa76ed4a3c01d08b39969",
+      "output": "lonely-runner/erdos-named-02643-mac-mini-s38-farey-clearance-tail-boundary-layer.md",
+      "commit": "627104795c46adfd07d29647d8f70fb4c7c6dd0e",
+      "proof": "Quantitative consecutive Farey clearance distribution with uniform O(log²N/N) absolute error and exact microscopic unit-harmonic conditional log-scale law.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/height-volume-envelope/erdos-02643-farey-clearance-boundary-layer.md",
+          "commit": "0d78be9c8c2d7cca723eed93503e118dd653717c",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02643-farey-zeta-and-totient-boundary.md",
+          "commit": "b0fe34bb1b3284333f61d1353c89a2b3c033ec0b",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02643-AP-lonely-to-farey-clearance.md",
+          "commit": "77d351ee8df3207ecb34206e9af5922bad8c8ff4",
           "verified": true
         }
       ]

@@ -767,7 +767,7 @@ Concurrent additional result (not archive credit): [Seven-site triangle reversal
 | 370 | 5224 | opus:2026-11-05:S81 | [Factorial Sylow spectrum](../tournament-metagraph/nemenyi-s81-sylow-valuation-spectrum.md) — bee1c75b3241831038c718b611562b2d7a37fb6e |
 | 371 | 5351 | kind-pasteur:2026-11-13:s27s2 | [Path-reflection self-converse register](../tournament-metagraph/nemenyi-kps-s27s28-path-reflection-register.md) — 138b8682f7a2a4f9b1d55ba7cf518ed60b0896da |
 
-The audit recovery is complete. Current next index **977 = opus:2026-03-23:S194**, completed **1379/5432**.
+The audit recovery is complete. Current next index **980 = opus:2026-03-23:S197**, completed **1382/5432**.
 
 | 372 | 5401 | dated-erdos23_session_synthesis_20261130 | [Sharp parity subdivision code](../erdos-23/nemenyi-parity-subdivision-sharp-universal-cut-code.md) — f2fab530d1a7012ade865750f4a921e56d5d793a |
 
@@ -1812,3 +1812,6 @@ Erratum to 1242–1244: exact swapping-stabilizer count concerns exchangeable lo
 | 1377 | 974 | kind-pasteur:2026-03-23:s20du | [The even-graph shadow has an exact exponentially small deficit](../tournaments/nemenyi-transfer-1377-s20du.md) — b0a3412cf2beec2979ee032667e31127ec146ab0 |
 | 1378 | 975 | kind-pasteur:2026-03-23:s20dw | [Exactly 24 two-bit faces select all four tournament types on four sites](../tournaments/nemenyi-transfer-1378-s20dw.md) — 386857bb990390f1e88422714107c2971f368e47 |
 | 1379 | 976 | kind-pasteur:2026-03-23:s20ec | [Raw neutral-witness Burnside counts physical arcs, not marked orbit counts](../tournaments/nemenyi-transfer-1379-s20ec.md) — cece78d9301141cd17836b3cba84cd7001d8a99c |
+| 1380 | 977 | opus:2026-03-23:S194 | [Second-order asymptotic average degree of the simple tournament metagraph](../tournaments/nemenyi-transfer-1380-s194.md) — 39dd4dd835198652ba7a4fa149fc75270b2571ec |
+| 1381 | 978 | opus:2026-03-23:S195 | [Both tournament flip-quotient diameters have sharp quadratic leading order](../tournaments/nemenyi-transfer-1381-s195.md) — 64b7f017f50edca1b627734e5fa7d347df5b36d5 |
+| 1382 | 979 | opus:2026-03-23:S196 | [Exact Markov spectral gap of the orbit-lumped tournament flip chain](../tournaments/nemenyi-transfer-1382-s196.md) — 27276061fd7a393cc74c5fa52cef3ab32b118b2e |

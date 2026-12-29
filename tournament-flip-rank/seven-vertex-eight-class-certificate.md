@@ -42,3 +42,18 @@ for(let x=0;x<N;x++)if(!seen[x]){
 }
 if(count!==456||pop(1485121)!==9)throw Error("wrong upper dimensions");
 ```
+
+## Irredundancy within this bank
+
+The eight-class bank is inclusion-minimal, though not proved minimum among all banks. In the bank order above, these pairs (ten-edge mask F, projected orientation y) are hit by all seven other classes and missed by the named class:
+
+    6879 531
+    40566 33840
+    7087 810
+    7870 5262
+    15797 2452
+    15797 13344
+    7932 3120
+    7869 5260
+
+The numbers of ten-edge mask orbits with at least one such private witness are respectively 84, 13, 44, 11, 7, 5, 5, 1. Each pair can be checked directly by masking the eight orbits produced by the replay.

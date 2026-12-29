@@ -1,0 +1,11 @@
+# Transfer 1047 — Bernoulli denominator closure
+Source: [S9](https://github.com/eliottcassidy2000/math/commit/3ac069aa23c52352bcbe4b2ad13c943da312cd6f).
+Define D(n)=∏_{p−1|n}p (for positive even n, the von Staudt–Clausen denominator of B_n). The archived 6→42→1806→1806 is stronger than a numerical fixed point.
+
+**Theorem.** 1806 is the unique positive even fixed point. Moreover every even starting n has D^j(n)→1806 in the topology of named prime-membership bits (equivalently, each fixed finite prime bank eventually agrees). This does not imply eventual equality in integer size.
+
+Proof: D produces squarefree even integers; the chain starting 2 is 2→6→42→1806. The divisors of 1806 are 1,2,3,6,7,14,21,42,43,86,129,258,301,602,903,1806; only 1,2,6,42 give a prime after adding 1 (259=7·37,1807=13·139; the other composite successors are even or divisible by 3 or 5). Hence D(1806)=1806. D is monotone for divisibility, so any fixed point contains 1806. Were a fixed point to have an extra prime q, take the least such prime. Since q−1 divides that squarefree fixed point, all its prime factors are smaller than q and in 1806, and q−1 itself divides 1806. This contradicts D(1806)=1806.
+
+For local attraction use induction on primes q. After the first iterate all integers are squarefree. If q−1 is not squarefree, q is absent from the second iterate onward. Otherwise q membership at the next step is exactly the AND of membership of its smaller prime dependencies (empty AND for 2). By induction those bits stabilize to the bits of 1806. A quantitative bank bound is one initial step plus the maximum dependency depth: the recursion h(2)=1, h(q)=1 for nonsquarefree q−1, and h(q)=1+max_{r|q−1}h(r) otherwise suffices. In particular h(q)≤1+floor(log₂(q−1)) for q≥3, because a prime factor of q−1 is at most (q−1)/2 except at q=3. Thus every fixed prime bank has a finite settling time. This is precisely a triangular Boolean sieve, not a global height bound on D^j(n).
+
+The same argument works for any finite fixed stock of a squarefree dependency closure that every fixed point must contain. Here the first four stock primes {2,3,7,43} are forced, not numerological. It is a useful counterpoint to Fermat-prime cutoff: a genuine smaller-coordinate dependency rule supplies the termination of every named bit, which the Fermat problem lacks.

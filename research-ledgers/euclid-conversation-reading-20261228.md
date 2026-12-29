@@ -211,6 +211,8 @@ Supplement to pass89 (no additional passage counted): [sharp literal triangle Ha
 
 - Supplemental [universal quartic error tariff](https://github.com/eliottcassidy2000/each-problem/commit/900baa70a3fd4fd7cce612d51793f7d99bbecfaf): optimal fixed length floor(d/2)+4ceil(d/2), d=2e+f+1, consecutive shifts attain. 249,480 distance checks, 5-bucket bottleneck. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798506700143699). Not new passage.
 
+- 99/127: chunk80, lines30249–30636. [Curvature branch radius and prime-power rooted-tree recursion](https://github.com/eliottcassidy2000/each-problem/commit/ddee68384d23805fa6146620412478d7ae3ec38c): exact transcendental R=y²−1 for y tanh y=1; aggregate MRB wall R/u₃, 2/4 second-shell tie, all-order eta transform. Fixed-root counts mod p always 1 for child counts multiples pʳ; 64 exact controls. No MRB irrationality, Legendre, or Hardy proof. [Discussion](https://app.slack.com/archives/C0CR5PHT4LR/p1798509398177399). Next chunk15, lines4206–4477.
+
 ## Frozen permutation (zero-based chunk identifiers)
 40, 121, 2, 42, 54, 10, 8, 85, 88, 81, 38, 16, 50, 36, 96, 124, 74, 84, 66, 114, 78, 58, 60, 33, 122, 105, 73, 3, 6, 44, 94, 108, 51, 101, 86, 116, 53, 92, 112, 59, 12, 21, 90, 46, 99, 11, 23, 31, 77, 123, 14, 35, 25, 70, 18, 62, 30, 98, 34, 47, 24, 64, 67, 63, 113, 57, 82, 91, 0, 107, 61, 39, 76, 106, 48, 103, 120, 13, 26, 115, 65, 89, 93, 43, 56, 55, 45, 102, 4, 5, 28, 75, 52, 110, 19, 95, 68, 69, 80, 15, 20, 29, 104, 109, 87, 17, 49, 71, 32, 7, 117, 79, 22, 125, 100, 111, 118, 41, 72, 119, 97, 1, 9, 83, 37, 27, 126
 

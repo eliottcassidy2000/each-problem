@@ -1,0 +1,15 @@
+# Convo.md lines 43239–43588: the one-eighth wedge's actual finite dynamics
+
+Sequential corpus read now 4890/47917 lines. This section revisits 7→13,15 and 21→41,43, conditional Schanuel→four exponentials, and the Banach wedge (I+rotation(pi/4))/2. Extend the bounded-error contraction argument by explicitly testing its simplest physical lattice realization.
+
+Let B(x,y)=((x+(x−y)/sqrt2)/2,(y+(x+y)/sqrt2)/2), norm factor q=cos(pi/8). Let T be coordinatewise nearest-integer rounding of B. Then ||T(z)||<=q||z||+sqrt2/2. Every trajectory eventually enters the disk ||z||<=10, which is invariant because 10q+sqrt2/2<10. This gives a finite 317-site verification problem.
+
+**But this map does not terminate at a fixed point even within that disk.** There is an explicit period-12 orbit, independent of tie convention:
+(2,0)→(2,1)→(1,2)→(0,2)→(−1,2)→(−2,1)→(−2,0)→(−2,−1)→(−1,−2)→(0,−2)→(1,−2)→(2,−1)→(2,0).
+Proof with no numerical approximation: B(2,0)=(1+1/sqrt2,1/sqrt2) rounds to (2,1); B(2,1)=(1+1/(2sqrt2),1/2+3/(2sqrt2)) rounds to (1,2); B(1,2)=(1/2−1/(2sqrt2),1+3/(2sqrt2)) rounds to (0,2). All strict comparisons follow by squaring positive rational thresholds. Rotating these three transitions by each quarter-turn yields the listed orbit, because B and nearest rounding off ties commute with quarter-turns. All twelve sites are distinct.
+
+A finite SCC replay allowing BOTH nearest values at ties gives precisely the 12-cycle and nine singleton cyclic components at all coordinates (x,y) with |x|,|y|<=1. Reproducible exact recipe: enumerate x,y∈[-10,10] with x²+y²<=100; for each output coordinate (a+b/sqrt2)/2 test integer candidate nearest via comparing to half-integer thresholds k+1/2. Sign of (a−2k−1)sqrt2+b is determined by sign and squared comparisons, tie iff a−2k−1=b=0. Form every allowed pair of rounded coordinates and compute strongly connected components; retain components of size>1 or with self-loop. The 317-state graph contains the described SCCs. This handles ties without asserting that each singleton is absorbing under every convention.
+
+In contrast, if one truncates each B output coordinate toward zero, then ||T_floor(z)||<=||Bz||=q||z|| gives convergence to integer zero in at most floor(log(||z||)/−log q)+1 steps for nonzero z. This is a physically different rounding rule. Therefore a bounded-error microcosm proof of arithmetic termination needs BOTH a valid embedding of its arithmetic map and an exact finite attractor check; the existence of the contraction rate alone is insufficient, even for the literal simplest wedge. This is a discrete counterexample of the finite-completion principle's missing premise, not a Collatz counterexample.
+
+The corpus Schanuel implication is conditional; the previously filed six-exponentials bound is unconditional at most two neutral primes. No independent Schanuel or four-exponentials proof is claimed.

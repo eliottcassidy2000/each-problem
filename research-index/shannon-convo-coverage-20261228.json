@@ -1670,9 +1670,20 @@
       "path": "research/shannon/C071-gaussian-collision-bonferroni-obstruction-20261229.md",
       "finding": "Every fixed odd Gaussian collision truncation fails on infinitely many square shells, even with inert-prime term.",
       "status": "proved scoped"
+    },
+    {
+      "chunk": 21,
+      "range": [
+        7659,
+        8305
+      ],
+      "commit": "eb7141a42b96a716f9e47025f0e62364961a5261",
+      "path": "research/shannon/C021-golden-ferrers-lucas-dilation-cutoff-20261229.md",
+      "finding": "Exact Lucas cutoff for golden Ferrers scale and parity-dependent three-step transport.",
+      "status": "proved scoped"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 21
+  "next_chunk": 39
 }

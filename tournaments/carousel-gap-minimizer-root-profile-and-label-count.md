@@ -1,0 +1,11 @@
+# Root profile and automorphisms of the unique packing-gap minimizer
+
+Use the [unique class](https://github.com/eliottcassidy2000/each-problem/commit/7ca2a8f19dd919dccde837cab986c4630bcd7ad2) given by reversing {0,2,m+1} in the order-(2m+1) carousel. Let C(v) be the combined cyclic triangle count of the in- and out-shores of v.
+
+For every m≥3, C(2)=2(m−2), C(v)=m−2 at v∈{0,1,m+1,m+2}, and C(v)=1 everywhere else. The entries overlap numerically at m=3 but the named formula is unambiguous.
+
+An unflipped root has exactly two of the three reversed vertices on one shore; the third is on the other shore, since original carousel shores are transitive. The only changed shore edge then yields one triangle per intervening vertex. The pair {0,m+1} cannot be in one m-site shore (shorter circular distance m); the pair {2,m+1} fills the endpoints of exactly one m-site interval, visible from roots 1 and m+2. The remaining pair {0,2} has one intervening vertex.
+
+At root 0, the in-shore is [m+2,2m] plus 2; vertex 2 beats only the first site m+2 in that interval, giving m−2 directed triples. Its out-shore is transitive (the new site m+1 loses to all surviving old sites). At root m+1 the same interval and added vertex occur on the out-shore, and its in-shore is transitive. At root 2 the out-shore [3,m+2] minus m+1 gains vertex 0, beating the first m−2 sites and losing to the last. The in-shore [m+3,2m],1 gains m+1, again beating the first m−2 sites and losing to the last. This gives 2(m−2).
+
+For m≥4, every automorphism fixes vertex 2, the unique largest C-site. Each of its two shores contains exactly two sites of C=m−2, so these pairs are fixed pointwise (or just use the orientation of the single edge within each pair). All remaining sites on each shore form a transitive interval and are fixed pointwise. For m=3 the fixed maximum site has two triangular shores. The cross orientation from its out-shore to its in-shore is the complement of a perfect matching, by degree regularity, so the rotations must be synchronized and the group has size 3. Consequently the exact numbers of labeled gap minimizers are 7!/3 at n=7 and n! at every odd n≥9. Direct rooted-count replay through m=18 agrees. This is an automorphism result for the packing-gap family, not a Hamilton-path count.

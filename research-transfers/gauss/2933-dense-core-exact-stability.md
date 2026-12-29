@@ -1,0 +1,8 @@
+# S55: exact separation and near-optimal counts in the dense-core family
+Source https://github.com/eliottcassidy2000/math/commit/1f2165fa155628abb202a054c11ec5614d3bba18.
+
+Use the established dense-core theorem for {1,...,b−1,W}: when b|W, M=W/[b(W+1)] (peer https://github.com/eliottcassidy2000/each-problem/commit/6a334aa8674f5fd7746a679fb783f18653d3b929; previous transfer 2901). For covering n=b+1, the sole outlier must be W=kn(n−1), k>=1, since n and n−1 both missing and consecutive, and any such outlier covers the bank. Put Q=n(n−1)+1. Then the dense-core minima have exact gap
+ M_k−M_1=n(k−1)/[Q(k(Q−1)+1)].
+This is increasing from 0 to 1/[(n−1)Q]. Thus the unique minimum in this family is attained at k=1, the second smallest is k=2 with gap n/[Q(2Q−1)]~1/(2n³). The next-outlier gap is substantially smaller than the construction's margin above 1/n, which is of order n^−2.
+
+For tolerance 0<=ε<1/[(n−1)Q], the exact number of admissible outliers within ε of the optimal clearance is floor((n+εQ)/(n−εQ(Q−1))). This follows by rearranging the rational inequality; at or above the limiting gap infinitely many outliers qualify. The same formula with min of the count and floor(B/(Q−1)) gives the bounded-height count. In particular uniqueness of the value is a discrete statement, not uniform isolation on the n^−2 scale as n grows. This quantitatively distinguishes near-minimizers in the actual dense-core grammar, not a proof that every primitive covering is in that grammar.

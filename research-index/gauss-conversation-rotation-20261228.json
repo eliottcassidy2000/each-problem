@@ -2344,7 +2344,15 @@
         "Klein-four tetrahedral characters, Pfaffian cancellation, opposite-pair obstruction, moving matching frames",
         "binary tetrahedral spin lift and generalized alternating-cycle law"
       ]
+    },
+    {
+      "id": "T09.6",
+      "commit": "fbe94b000377a2146b118153f4042c4fe047a238",
+      "topics": [
+        "24 unit cube and Fano displacement line, 2/4/8 mixed gap words, correlated CRT endpoint fibers",
+        "independent versus relationally closed triples; support Dirichlet profile and marked Clifford registers"
+      ]
     }
   ],
-  "next": "T09.6"
+  "next": "T06.2"
 }

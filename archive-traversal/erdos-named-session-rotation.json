@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2632,
-  "next_id": "klein:2026-06-30:S54",
+  "next_index": 2633,
+  "next_id": "klein:2026-06-30:S55",
   "completed": [
     {
       "index": 2283,
@@ -5990,6 +5990,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02631-dilated-core-fiber-equivalence.md",
           "commit": "0f501af64ce9db54a68482ad86d48bfe5fcce0e3",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2632,
+      "id": "klein:2026-06-30:S54",
+      "source": "5a0cb59c611a0d56ea340b4b5845bdb18961c69c",
+      "output": "lonely-runner/erdos-named-02632-klein-s54-all-top-half-patch-law.md",
+      "commit": "03f81435870cfb66e4e6dcc7a3bcb08922785ae6",
+      "proof": "Exact every-height upper-half one-patch clearance, Jacobsthal tightness criterion for unbounded multipliers, unique reflected maxima above floor",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/rooted-cycle-observations/erdos-02632-farey-deletion-two-flank-law.md",
+          "commit": "619647a50f5161679cc29e49bf768e91354912f8",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02632-32-30-90-tight-tripling.md",
+          "commit": "bbad489191a66558ddd24584d54e3dfd846d3eff",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02632-upper-half-patch-jacobsthal.md",
+          "commit": "5c8dfda778795b3800c25159c3e0c2b3e6a2f019",
           "verified": true
         }
       ]

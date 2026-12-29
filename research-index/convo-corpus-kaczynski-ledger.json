@@ -1505,6 +1505,21 @@
         "Hamilton directed mixed contraction",
         "permanent determinant parity"
       ]
+    },
+    {
+      "chunk": 1,
+      "lines": [
+        401,
+        800
+      ],
+      "proof": "https://github.com/eliottcassidy2000/each-problem/commit/fd72cea4e6d65df137480ab02435fca70953250b",
+      "related_proof": "https://github.com/eliottcassidy2000/each-problem/commit/347f9848b1c9fcc9c74782972bb1c164da6ebaa9",
+      "topics": [
+        "cut versus cyclic three-step clock",
+        "eight-state phase projection",
+        "boundary permutation and exact nilpotent ranks",
+        "rank-one forced-root seam"
+      ]
     }
   ],
   "source_sha256": "1caebcd12ad5ff85a57081e1ab4094de4a76d9a45525e7692138751b101d4674",

@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2634,
-  "next_id": "klein:2026-06-30:S56",
+  "next_index": 2635,
+  "next_id": "klein:2026-06-30:S57",
   "completed": [
     {
       "index": 2283,
@@ -6046,6 +6046,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02633-runner-radius-two-cycle-language.md",
           "commit": "6dcbc8759b7c8984dc2714f1dce7ef6149bad3d6",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2634,
+      "id": "klein:2026-06-30:S56",
+      "source": "0f62a92fe91106e8a2e5cfcbacea22591cfc024f",
+      "output": "lonely-runner/erdos-named-02634-klein-s56-hexagonal-dedekind-rigidity.md",
+      "commit": "db3facec0a16731bdf0e5a214ca99d4092a5022d",
+      "proof": "All-modulus square/hexagonal Dedekind special-value iff, integral separation and exact CRT information loss.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/divisor-symmetry-unit-quotient/erdos-02634-dedekind-cyclotomic-fibers.md",
+          "commit": "0f321bfba722a3d9587de5eea1ffbf4723505143",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02634-minus-one-twelfth-hexagonal-fibers.md",
+          "commit": "306f24fb96c03344b33997f6a646a51444dce4e9",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02634-dedekind-polynomial-special-values.md",
+          "commit": "d182ca0ecf1d143f310aa73ffb7f282055069332",
           "verified": true
         }
       ]

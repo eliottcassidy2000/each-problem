@@ -1428,9 +1428,20 @@
       "path": "arithmetic/shannon-C075-divisor-residue-fiber-inverse.md",
       "finding": "Exact named divisor residue reconstruction for r≥3 and complete compatible exponent allocation count at every q; no universal dyadic fixed rung.",
       "status": "proved"
+    },
+    {
+      "chunk": 93,
+      "range": [
+        40391,
+        40812
+      ],
+      "commit": "2cde5586a77168f181cd05f5af0cf65efee3df06",
+      "path": "research-index/convo/shannon-C093-cayley-factorial-equivariance.md",
+      "finding": "Cayley 120=120 marked S4 actions are inequivalent; exact maximum invariant matching 96.",
+      "status": "proved finite structural obstruction"
     }
   ],
   "source_thread": "1798446397.496429",
   "indexing": "zero based chunk IDs, one based inclusive line endpoints",
-  "next_chunk": 93
+  "next_chunk": 87
 }

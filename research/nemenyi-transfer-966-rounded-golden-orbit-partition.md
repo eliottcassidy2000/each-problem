@@ -1,0 +1,9 @@
+# Round(phi*n) is an exact one-dimensional Fibonacci orbit partition
+
+[Source S90co](https://github.com/eliottcassidy2000/math/commit/0fc0da3b79d9436bfd55938aac3b6de011848c4f) lists telescope types, including rounded golden multiplication. It is not an exhaustive classification of growth processes. The exact golden example is stronger than one seed's Fibonacci sequence.
+
+Let T(n)=nearest integer to phi*n for n positive. If m=T(n), write e=m−phi*n, |e|<1/2. Then phi*m−(m+n)=e/phi, so T(m)=m+n exactly. Consequently for every seed n, its whole orbit obeys n_(j+2)=n_(j+1)+n_j and n_j=F_j T(n)+F_(j−1)n for j>=1. No rounding ambiguity occurs; irrational phi times a positive integer is never half-integral. Thus the map is injective and strictly increasing, and the inverse iteration must terminate at a missing-image root.
+
+**Exact roots.** For integer M>=1, image points <=M number floor((M+1/2)/phi) (the positive n satisfying phi*n<M+1/2). Therefore roots <=M number M−floor((M+1/2)/phi)=ceil(M/phi²−1/(2phi)). The kth root is floor(phi²(k−1)+phi/2)+1, k>=1, by solving that strict inequality. This is a disjoint complete partition of positive integers into Fibonacci recurrence rays, with root density 1/phi². Their error shrinks by alternating factor −1/phi at every step: e_(j+1)=−e_j/phi. Hence there is an exact contracted error coordinate, but it does not certify primality or Collatz descent.
+
+This is an actual countable telescope with a named inverse root and a Beatty-address root index. The arbitrary recurrence seeds are distinct, not extra Fibonacci primes. No general fast-growing hierarchy exhaustiveness follows.

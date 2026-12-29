@@ -4,8 +4,8 @@
   "count": 5399,
   "anchor_index": 2283,
   "anchor_id": "mac-mini:2026-06-22:S28",
-  "next_index": 2672,
-  "next_id": "mac-mini:2026-06-30:S67",
+  "next_index": 2673,
+  "next_id": "mac-mini:2026-06-30:S68",
   "completed": [
     {
       "index": 2283,
@@ -7116,6 +7116,34 @@
           "repo": "eliottcassidy2000/translations",
           "path": "research/erdos-02671-touchpoints-to-root-lattice.md",
           "commit": "731c232eb4daca1f3c97f50f60cf525f1a8dee4b",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "index": 2672,
+      "id": "mac-mini:2026-06-30:S67",
+      "source": "a6369550857de08fcd04d786a7e9d10fd808ef71",
+      "output": "geometry/erdos-named-02672-mac-mini-s67-hexagonal-dedekind-perfect-residue-code.md",
+      "commit": "653e0189ace5aee4932f49727d050ab591f053f0",
+      "proof": "Order-six root ideal norm k, exact first-collision hexagonal radius floor((H(g)−1)/2), perfect codes k=1+6T_R balanced (R,R+1); same Dedekind and Euclidean radii but different physical threshold at k91. 297 roots, 3512 injection tests.",
+      "support": [
+        {
+          "repo": "eliottcassidy2000/abstract-structures",
+          "path": "concepts/primitive-root-lattices/erdos-02672-hexagonal-ideal-residue-code.md",
+          "commit": "046ba8fc5990cd7880d791be48b22ebb569f790a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/numerology",
+          "path": "research/erdos-02672-hexagonal-triangular-ninety-one.md",
+          "commit": "37e45c67f2ce7dd36dc44209d889341d637aa92a",
+          "verified": true
+        },
+        {
+          "repo": "eliottcassidy2000/translations",
+          "path": "research/erdos-02672-dedekind-to-hexagonal-residue-gate.md",
+          "commit": "0c24808bded6bc297a15c81877a98e05d02ec69a",
           "verified": true
         }
       ]
